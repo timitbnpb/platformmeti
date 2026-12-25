@@ -1,0 +1,64 @@
+{
+ "no": 28,
+ "nama": "terdampak",
+ "periode": "2019 sampai 2021",
+ "catatan": "Satuan berbeda antar baris; aduan belum berarti terbukti.",
+ "sumber": [
+  {
+   "id": "cis",
+   "nama": "World Bank: review of LARAP implementation, Upper Cisokan",
+   "url": "https://documents1.worldbank.org/curated/en/477401621859395728/pdf/Review-of-Land-Acquisition-and-Resettlement-LARAP-Implementation-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System-Project-P172256.pdf",
+   "lisensi": "Dokumen publik Bank Dunia; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "dieng",
+   "nama": "ADB 52282-001 Social Monitoring Report Jul-Des 2021 (Geo Dipa: Dieng-2 dan Patuha-2)",
+   "url": "https://www.adb.org/sites/default/files/project-documents/52282/52282-001-smr-en_0.pdf",
+   "lisensi": "Dokumen peminjam di situs ADB; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mek1",
+   "nama": "ADB: cara mengajukan pengaduan",
+   "url": "https://www.adb.org/who-we-are/accountability-mechanism/how-file-complaint",
+   "lisensi": "-",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mek2",
+   "nama": "AIIB Project-affected People’s Mechanism",
+   "url": "https://www.aiib.org/en/about-aiib/who-we-are/project-affected-peoples-mechanism/index.html",
+   "lisensi": "-",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mek3",
+   "nama": "World Bank Inspection Panel",
+   "url": "https://www.inspectionpanel.org",
+   "lisensi": "-",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mek5",
+   "nama": "IFC/MIGA CAO",
+   "url": "https://www.cao-ombudsman.org",
+   "lisensi": "-",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "kunci": "cisokan_milik",
+   "v": 1549
+  },
+  {
+   "kunci": "cisokan_hutan",
+   "v": 514
+  },
+  {
+   "kunci": "dieng2",
+   "v": 28
+  }
+ ]
+}

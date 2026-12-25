@@ -1,0 +1,108 @@
+{
+ "no": 3,
+ "sumber": [
+  {
+   "id": "ember2024",
+   "nama": "Ember (2024), Uncovering Indonesia's hidden methane problem",
+   "url": "https://ember-energy.org/app/uploads/2024/03/EN-Report-Uncovering-Indonesias-hidden-methane-problem.pdf",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "CC BY 4.0 (pernyataan situs Ember)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ember2025",
+   "nama": "Ember (2025), Chasing volume, losing value",
+   "url": "https://ember-energy.org/app/uploads/2025/11/EN-Chasing-volume-losing-value-the-cost-of-coal-over-expansion-in-Indonesia-PDF.pdf",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "CC BY-SA 4.0 (tertulis di PDF)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ember2026",
+   "nama": "Ember (2026), Beyond emission factors: Advancing coal mine methane measurement in Indonesia",
+   "url": "https://ember-energy.org/app/uploads/2026/12/Beyond-emission-factors_-Advancing-coal-mine-methane-measurement-in-Indonesia.pdf",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "CC BY 4.0 (pernyataan situs Ember; tidak dicek di PDF)",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "ukuran": "cmm_resmi",
+   "tahun": 2019,
+   "kt": 128,
+   "label": {
+    "id": "Resmi 2019, tambang terbuka",
+    "en": "Official 2019, surface mines",
+    "zh": "2019年官方值（露天矿）"
+   },
+   "sumber_id": "ember2024"
+  },
+  {
+   "ukuran": "cmm_resmi",
+   "tahun": 2022,
+   "kt": 151,
+   "label": {
+    "id": "Resmi 2022",
+    "en": "Official 2022",
+    "zh": "2022年官方值"
+   },
+   "sumber_id": "ember2026"
+  },
+  {
+   "ukuran": "cmm_satelit",
+   "tahun": 2019,
+   "kt": 750,
+   "label": {
+    "id": "Estimasi satelit 2019, batas atas",
+    "en": "Satellite estimate 2019, upper figure",
+    "zh": "2019年卫星估算（上限）"
+   },
+   "sumber_id": "ember2024"
+  },
+  {
+   "ukuran": "cmm_tingkat_tambang",
+   "tahun": 2019,
+   "kt": 875,
+   "label": {
+    "id": "Data tingkat tambang 2019, batas atas",
+    "en": "Mine-level data 2019, upper figure",
+    "zh": "2019年矿井级数据估算（上限）"
+   },
+   "sumber_id": "ember2024"
+  },
+  {
+   "ukuran": "cmm_ember",
+   "tahun": 2024,
+   "kt": 722,
+   "label": {
+    "id": "Estimasi gabungan Ember 2024",
+    "en": "Ember composite estimate 2024",
+    "zh": "2024年Ember综合估算"
+   },
+   "sumber_id": "ember2025"
+  },
+  {
+   "ukuran": "tambang_bawah_tanah_baru",
+   "tahun": 2024,
+   "kt": 35,
+   "label": {
+    "id": "Satu tambang bawah tanah baru di Kalimantan Selatan, 2024",
+    "en": "One new underground mine in South Kalimantan, 2024",
+    "zh": "南加里曼丹一座新井工矿（2024年）"
+   },
+   "sumber_id": "ember2025"
+  },
+  {
+   "ukuran": "tambang_bawah_tanah_baru",
+   "tahun": 2030,
+   "kt": 332,
+   "label": {
+    "id": "Tambang yang sama pada kapasitas penuh, proyeksi 2030",
+    "en": "The same mine at full capacity, 2030 projection",
+    "zh": "同一矿井满产时（2030年预测）"
+   },
+   "sumber_id": "ember2025"
+  }
+ ]
+}

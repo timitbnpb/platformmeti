@@ -1,0 +1,124 @@
+{
+ "no": 19,
+ "sumber": [
+  {
+   "id": "ember",
+   "nama": "Ember 2026, perdagangan listrik Indonesia-Singapura",
+   "url": "https://ember-energy.org/latest-insights/investor-certainty-and-community-support-are-key-to-indonesia-singapore-power-trade/",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "detik",
+   "nama": "Detik, 6 Jul 2026",
+   "url": "https://finance.detik.com/energi/d-8562770/rencana-ri-ekspor-listrik-ke-singapura-tapi-harga-belum-win-win",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "kompas",
+   "nama": "Kompas, 2 Nov 2026",
+   "url": "https://money.kompas.com/read/2026/11/02/154056226/tegaskan-tak-ekspor-listrik-ke-singapura-bahlil-izin-di-esdm-bukan-danantara",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "bbt",
+   "nama": "Bloomberg Technoz, Des 2026",
+   "url": "https://www.bloombergtechnoz.com/detail-news/129588/bahlil-mau-izinkan-ekspor-listrik-ke-singapura-tapi-tarif-27-sen",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "antara",
+   "nama": "ANTARA, pendanaan AZEC Muara Laboh Unit 2",
+   "url": "https://en.antaranews.com/news/354121/indonesia-secures-499-mln-from-azec-for-geothermal-project",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "tahap",
+   "tahap": "semua",
+   "gw": 3.4,
+   "label": {
+    "id": "Tujuh proyek, seluruh kapasitas",
+    "en": "Seven projects, total capacity",
+    "zh": "七个项目合计"
+   },
+   "sumber_id": "ember"
+  },
+  {
+   "jenis": "tahap",
+   "tahap": "lisensi",
+   "gw": 3.0,
+   "label": {
+    "id": "Lisensi bersyarat (enam proyek)",
+    "en": "Conditional licence (six projects)",
+    "zh": "有条件许可（六个项目）"
+   },
+   "sumber_id": "ember"
+  },
+  {
+   "jenis": "tahap",
+   "tahap": "persetujuan",
+   "gw": 0.4,
+   "label": {
+    "id": "Persetujuan bersyarat (satu proyek)",
+    "en": "Conditional approval (one project)",
+    "zh": "有条件批准（一个项目）"
+   },
+   "sumber_id": "ember"
+  },
+  {
+   "jenis": "kabar",
+   "tanggal": "2026-07-06",
+   "gw": 3.4,
+   "label": {
+    "id": "Ekspor ke Singapura: Danantara, Keppel, Sembcorp bekerja sama dan harga dinegosiasikan; tahap awal disebut 0,6 sampai 1,2 GW",
+    "en": "Export to Singapore: Danantara, Keppel and Sembcorp cooperate, price under negotiation; first phase cited as 0.6 to 1.2 GW",
+    "zh": "对新加坡出口：Danantara、Keppel与Sembcorp合作，电价谈判中；首期据称0.6至1.2吉瓦"
+   },
+   "sumber_id": "detik"
+  },
+  {
+   "jenis": "kabar",
+   "tanggal": "2026-11-02",
+   "gw": null,
+   "label": {
+    "id": "Menteri ESDM: belum ada ekspor listrik dalam waktu dekat",
+    "en": "Energy minister: no power exports in the near term",
+    "zh": "能矿部长：短期内不出口电力"
+   },
+   "sumber_id": "kompas"
+  },
+  {
+   "jenis": "kabar",
+   "tanggal": "2026-12-02",
+   "gw": null,
+   "label": {
+    "id": "Menteri ESDM: ekspor mensyaratkan harga 27 sen per kWh",
+    "en": "Energy minister: export requires a price of 27 cents per kWh",
+    "zh": "能矿部长：出口电价须达每千瓦时27美分"
+   },
+   "sumber_id": "bbt"
+  },
+  {
+   "jenis": "kabar",
+   "tanggal": "2025-05-05",
+   "gw": null,
+   "label": {
+    "id": "AZEC Jepang: pendanaan PLTP Muara Laboh Unit 2 diumumkan",
+    "en": "Japan AZEC: financing for Muara Laboh geothermal unit 2 announced",
+    "zh": "日本AZEC：宣布为Muara Laboh地热二期融资"
+   },
+   "sumber_id": "antara"
+  }
+ ]
+}

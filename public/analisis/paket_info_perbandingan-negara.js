@@ -50,3 +50,14 @@ const JADI = {
   "mobil": "mobil-listrik:mobil",
 };
 for (const [f, daftar] of Object.entries(JADI)) for (const [id, k] of daftar.split(" ").map((x) => x.split(":"))) hitung["in-pn-" + id] = (d) => d["informasi/perbandingan-negara-" + f + ".json"][k];
+
+/* Kartu rekomendasi (data dari scripts/pipa/informasi/rek_aturan.mjs). */
+const rk19 = (d, jenis) => d["informasi/rek-19-ekspor.json"].baris.filter((r) => r.jenis === jenis);
+hitung["rk19-ekspor-tahap"] = (d) => {
+  const t = rk19(d, "tahap");
+  return hasil(t.map((r) => ({ label: r.label, v: r.gw })), t.find((r) => r.tahap === "lisensi").gw);
+};
+hitung["rk19-kabar"] = (d, p) => {
+  const b = rk19(d, "kabar").map((r) => ({ label: n(`${r.tanggal}. ${r.label.id}`, `${r.tanggal}. ${r.label.en}`, `${r.tanggal}。${r.label.zh}`), h: Math.round((Date.parse(p.kini) - Date.parse(r.tanggal)) / 864e5), g: r.gw })).toSorted((x, y) => x.h - y.h);
+  return hasil(b, b[0].h, null, { kolom: [{ k: "h", judul: n("Hari sejak kabar", "Days since", "距今天数") }, { k: "g", judul: n("GW disebut", "GW cited", "提及吉瓦"), d: 1 }] });
+};

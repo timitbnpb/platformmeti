@@ -1,0 +1,429 @@
+{
+ "no": 11,
+ "sumber": [
+  {
+   "id": "csv",
+   "nama": "JCM, data proyek (CSV resmi)",
+   "url": "https://www.jcm.go.jp/jc/wp-content/uploads/sites/3/JCM_Projects_data.csv",
+   "tingkat_bukti": "resmi",
+   "lisensi": "syarat pakai situs JCM belum diperiksa; muat fakta dan tautan",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "p10",
+   "nama": "Permen LH/BPLH 10/2026 Sistem Registri Unit Karbon (2 Juli 2026)",
+   "url": "https://peraturan.bpk.go.id/Download/417062/Permen%20KLHBPH%20Nomor%2010%20Tahun%202026.pdf",
+   "tingkat_bukti": "resmi",
+   "lisensi": "peraturan, bebas hak cipta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "klh",
+   "nama": "KLH/BPLH: MRA dengan GCC dan Plan Vivo (16 Sep 2025)",
+   "url": "https://kemenlh.go.id/news/detail/indonesia-teguhkan-kepemimpinan-perdagangan-karbon-global-klhbplh-tanda-tangani-mra-dengan-gcc-dan-plan-vivo-foundation-1",
+   "tingkat_bukti": "resmi",
+   "lisensi": "publikasi pemerintah",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "ref": "ID042",
+   "judul": "3.5MW Mini Hydro Power Plant at Pungga River in North Sumatra",
+   "status": "Open for Public Inputs",
+   "penurunan_2025_tco2": null,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID041",
+   "judul": "6MW Mini Hydro Power Plant Project in Besay River; Lampung Province",
+   "status": "Open for Public Inputs",
+   "penurunan_2025_tco2": 19138.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID040",
+   "judul": "Introduction of Gas Co-generation System and Absorption Chiller to Motor Parts Factory",
+   "status": "Validation",
+   "penurunan_2025_tco2": 3840.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID039",
+   "judul": "Introduction of 3.1MW Rooftop Solar Power System to Fast-Moving Consumer Goods and Printing Factories in Java Island",
+   "status": "Validation",
+   "penurunan_2025_tco2": 2671.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID038",
+   "judul": "Introduction of High-efficiency Once-through Boiler System to Chemical Factory",
+   "status": "Validation",
+   "penurunan_2025_tco2": 1411.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID037",
+   "judul": "6MW Mini Hydro Power Plant Project in West Pasaman, West Sumatra",
+   "status": "Validation",
+   "penurunan_2025_tco2": 18474.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID036",
+   "judul": "Introduction of 2.1MW Rooftop Solar Power System in Woodworking Factories",
+   "status": "Validation",
+   "penurunan_2025_tco2": 1565.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID035",
+   "judul": "Rehabilitation Project of Power Generation System at Karai 7 Mini Hydro Power Plant",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 3849.0,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID034",
+   "judul": "Energy Saving by Introducing High Efficiency Autoclave to Infusion Manufacturing Factory 2",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 7626.0,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID033",
+   "judul": "4.2MW Rooftop Solar Power Project to Pharmaceutical Factories, Vehicles Dealers, and Timber Factories",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 3820.0,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID032",
+   "judul": "Introduction of CNG-Diesel Hybrid Equipment to Public Bus in Semarang",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID031",
+   "judul": "Installation of Aerator for Industrial Wastewater Treatment Facility in Rubber Factory",
+   "status": "Validation",
+   "penurunan_2025_tco2": 303.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID030",
+   "judul": "Installation of all-electric injection molding machine with power regeneration to plastics & packaging manufacturing plants",
+   "status": "Validation",
+   "penurunan_2025_tco2": 2973.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID029",
+   "judul": "Energy Saving by Introducing High Efficiency Autoclave to Infusion Manufacturing Factory",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 207.0,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID028",
+   "judul": "Introduction of Gas Co-generation System and Absorption Chiller to Motor Parts Factory",
+   "status": "Validation",
+   "penurunan_2025_tco2": 4049.0,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID027",
+   "judul": "10MW Mini Hydro Power Plant Project in North Sumatra",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 32807.0,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID026",
+   "judul": "Introduction of LED Lighting to UNIQLO Sales Stores",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 38.0,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID025",
+   "judul": "Energy Saving for Industrial Park with Smart LED Street Lighting System",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "18-Dec-24",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID024",
+   "judul": "Introduction of Absorption Chiller to Chemical Factory",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 712.0,
+   "registrasi": "30-Mar-20",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID023",
+   "judul": "Installation of Solar Power System and Storage Battery to Commercial Facility",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 0.0,
+   "registrasi": "17-Feb-21",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID022",
+   "judul": "Introduction of High Efficiency Once-through Boiler in Golf Ball Factory",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 74.0,
+   "registrasi": "3-Sep-19",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID021",
+   "judul": "Introduction of High-efficiency Once-through Boiler in Film Factory",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 759.0,
+   "registrasi": "31-Oct-19",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID020",
+   "judul": "Introduction of High-Efficiency Looms in Weaving Mill",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 215.0,
+   "registrasi": "3-Sep-19",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID019",
+   "judul": "Installation of gas engine cogeneration system to supply electricity and heat to the vehicle manufacturing factory of PT. Toyota Motor Manufacturing Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 21793.0,
+   "registrasi": "9-May-19",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID018",
+   "judul": "1.6MW Solar PV Power Plant Project in Jakabaring Sport City",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 917.0,
+   "registrasi": "7-Mar-19",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID017",
+   "judul": "Introduction of 0.5MW Solar Power System to Aroma and Food Ingredients Factory",
+   "status": "Project registered",
+   "penurunan_2025_tco2": 399.0,
+   "registrasi": "7-Mar-19",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID016",
+   "judul": "Installation of Tribrid System to mobile communication’s Base Transceiver Stations in Republic of Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "10-Jul-18",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID015",
+   "judul": "Reducing GHG emission at textile factories by upgrading to air-saving loom",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "24-Aug-18",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID014",
+   "judul": "Energy saving by optimum operation at an oil refinery",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "10-Jul-18",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID013",
+   "judul": "Power generation by waste heat recovery in the PT Semen Indonesia (Persero) Tbk factory in Tuban",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "10-Jul-18",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID012",
+   "judul": "GHG emission reductions through utility facility operation optimization system for refineries in the Republic of Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "10-Jul-18",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID011",
+   "judul": "Reduction of Energy Consumption by Introducing an Energy-Efficient Waste Paper Processing System into a Packaging Paper Factory in Bekasi, West Java",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "22-Dec-17",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID010",
+   "judul": "Energy saving through introduction of Regenerative Burners for aluminum holding furnaces of the automotive components manufacture in the Republic of Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "30-Mar-20",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID009",
+   "judul": "Energy Saving for Air-Conditioning at Shopping Mall with High Efficiency Centrifugal Chiller",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "4-Dec-17",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID008",
+   "judul": "Introducing double-bundle modular electric heat pumps at AXIA SOUTH CIKARANG Tower 2",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "10-Feb-17",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID007",
+   "judul": "Energy saving through introduction of Regenerative Burners for aluminum holding furnaces of the automotive components manufacture in the Republic of Indonesia",
+   "status": "Request for Registration withdrawn",
+   "penurunan_2025_tco2": null,
+   "registrasi": null,
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID006",
+   "judul": "Installation of Inverter-type Air Conditioning System, LED Lighting and Separate Type Fridge Freezer Showcase to Grocery Stores in Republic of Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "3-Jun-16",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID005",
+   "judul": "Energy Saving for Air-Conditioning at Textile Factory by Introducing High-efficiency Centrifugal Chiller in Batang, Central Java (Phase 2)",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "24-Mar-16",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID004",
+   "judul": "Energy Saving for Air-Conditioning at Textile Factory by Introducing High-efficiency Centrifugal Chiller in Karawang West Java",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "24-Mar-16",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID003",
+   "judul": "Project of Introducing High Efficiency Refrigerator to a Frozen Food Processing Plant in Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "29-Mar-15",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID002",
+   "judul": "Project of Introducing High Efficiency Refrigerator to a Food Industry Cold Storage in Indonesia",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "29-Mar-15",
+   "sumber_id": "csv"
+  },
+  {
+   "ref": "ID001",
+   "judul": "Energy Saving for Air-Conditioning and Process Cooling by Introducing High-efficiency Centrifugal Chiller",
+   "status": "Project registered",
+   "penurunan_2025_tco2": null,
+   "registrasi": "31-Oct-14",
+   "sumber_id": "csv"
+  },
+  {
+   "jenis": "mra",
+   "standar": "Gold Standard",
+   "tanggal": "2025-05",
+   "sumber_id": "klh"
+  },
+  {
+   "jenis": "mra",
+   "standar": "Global Carbon Council",
+   "tanggal": "2025-09-16",
+   "sumber_id": "klh"
+  },
+  {
+   "jenis": "mra",
+   "standar": "Plan Vivo",
+   "tanggal": "2025-09-16",
+   "sumber_id": "klh"
+  },
+  {
+   "jenis": "otorisasi",
+   "teks": {
+    "id": "Perlu otorisasi dan corresponding adjustment: perdagangan emisi yang terhubung internasional, offset Artikel 6.2 dan 6.4, dan offset sukarela untuk kewajiban internasional lain",
+    "en": "Authorisation and corresponding adjustment required: internationally linked emissions trading, Article 6.2 and 6.4 offsets, and voluntary offsets used for other international obligations",
+    "zh": "需要授权并作相应调整：与国际挂钩的排放交易、第6.2条和第6.4条抵消信用，以及用于其他国际义务的自愿抵消"
+   },
+   "tanggal": "2026-07-02",
+   "pasal_teks": "Pasal 8 ayat (5) huruf a",
+   "sumber_id": "p10"
+  },
+  {
+   "jenis": "otorisasi",
+   "teks": {
+    "id": "Tidak perlu otorisasi: offset yang tidak dipakai untuk NDC atau kewajiban internasional lain, termasuk pasar sukarela",
+    "en": "No authorisation needed: offsets not used towards an NDC or other international obligations, including voluntary trades",
+    "zh": "无需授权：不用于国家自主贡献或其他国际义务的抵消信用，包括自愿市场交易"
+   },
+   "tanggal": "2026-07-02",
+   "pasal_teks": "Pasal 8 ayat (5) huruf b",
+   "sumber_id": "p10"
+  },
+  {
+   "jenis": "otorisasi",
+   "teks": {
+    "id": "Alur: rekomendasi Menteri Terkait, permohonan, rekomendasi otorisasi lewat registri SRUK, otorisasi Menteri Lingkungan Hidup paling lama 15 hari kerja, lalu corresponding adjustment dicatat",
+    "en": "Steps: sector ministry endorsement, request, authorisation recommendation through the SRUK registry, Environment Minister authorisation within 15 working days, corresponding adjustment recorded",
+    "zh": "流程：主管部长背书、提出申请、经SRUK登记系统建议授权、环境部长在15个工作日内授权、记录相应调整"
+   },
+   "tanggal": "2026-07-02",
+   "pasal_teks": "Pasal 17",
+   "sumber_id": "p10"
+  },
+  {
+   "jenis": "otorisasi",
+   "teks": {
+    "id": "Permohonan bisa diajukan sebelum atau sesudah unit diterbitkan",
+    "en": "A request can be filed before or after units are issued",
+    "zh": "可在单位签发前或签发后提出申请"
+   },
+   "tanggal": "2026-07-02",
+   "pasal_teks": "Pasal 18",
+   "sumber_id": "p10"
+  }
+ ]
+}

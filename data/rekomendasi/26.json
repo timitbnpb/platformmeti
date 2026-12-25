@@ -1,0 +1,89 @@
+{
+ "no": 26,
+ "nama": "batu-bara-daerah",
+ "periode": "2025",
+ "catatan": "Indeks dan kehilangan kerja adalah hasil olahan dan model, bukan hitungan pekerja.",
+ "sumber": [
+  {
+   "id": "wb25",
+   "nama": "World Bank Policy Research Working Paper 11188: Spatial Analysis of Coal Transition Vulnerability in Indonesia (Agu 2025)",
+   "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/52b0515f-c06f-4f2f-b11c-3e860efb7ccc/content",
+   "lisensi": "Lisensi tidak terbaca di teks PDF; kutip angka dengan atribusi",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "iisd25",
+   "nama": "IISD, Coal Transition Impacts and Inclusive Just Transition Policies in Indonesia (2025)",
+   "url": "https://www.iisd.org/system/files/2025-11/just-transition-coal-indonesia.pdf",
+   "lisensi": "CC BY-NC-SA 4.0 (nonkomersial); hanya beberapa angka dikutip",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "rentan",
+   "kode": "63",
+   "nilai": 44
+  },
+  {
+   "jenis": "rentan",
+   "kode": "62",
+   "nilai": 26
+  },
+  {
+   "jenis": "rentan",
+   "kode": "64",
+   "nilai": 52
+  },
+  {
+   "jenis": "rentan",
+   "kode": "65",
+   "nilai": 27
+  },
+  {
+   "jenis": "rentan",
+   "kode": "16",
+   "nilai": 37
+  },
+  {
+   "jenis": "rentan",
+   "kode": "15",
+   "nilai": 28
+  },
+  {
+   "jenis": "rentan",
+   "kode": "17",
+   "nilai": 26
+  },
+  {
+   "jenis": "rentan",
+   "kode": "13",
+   "nilai": 24
+  },
+  {
+   "jenis": "rentan",
+   "kode": "36",
+   "nilai": 20
+  },
+  {
+   "jenis": "rentan",
+   "kode": "33",
+   "nilai": 23
+  },
+  {
+   "jenis": "hilang",
+   "kode": "16",
+   "nilai": 474702
+  },
+  {
+   "jenis": "hilang",
+   "kode": "63",
+   "nilai": 276866
+  },
+  {
+   "jenis": "hilang",
+   "kode": "62",
+   "nilai": 315560
+  }
+ ]
+}

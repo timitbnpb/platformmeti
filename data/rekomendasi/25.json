@@ -1,0 +1,170 @@
+{
+ "no": 25,
+ "nama": "insiden",
+ "periode": "2021 sampai 2026",
+ "catatan": "Daftar kurasi, tidak lengkap. Tanpa nama korban. Angka ITSS adalah angka awal.",
+ "sumber": [
+  {
+   "id": "esdm21",
+   "nama": "ESDM: hasil investigasi lapangan paparan H2S PLTP Sorik Marapi",
+   "url": "https://www.esdm.go.id/en/berita-unit/directorate-general-ebtke/hasil-investigasi-lapangan-terkait-kejadian-diduga-paparan-gas-h2s-pada-pltp-sorik-marapi",
+   "lisensi": "Siaran pemerintah",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "kata22",
+   "nama": "Katadata: investigasi kebocoran gas PLTP Dieng (14 Mar 2022)",
+   "url": "https://katadata.co.id/happyfajrian/ekonomi-hijau/622eeba7044d2/kementerian-esdm-investigasi-penyebab-kebocoran-gas-di-pltp-dieng",
+   "lisensi": "Hak cipta media; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "esdm22a",
+   "nama": "ESDM: respons well kick PLTP Sorik Marapi (25 Apr 2022)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/respon-kementerian-esdm-atas-kejadian-well-kick-di-proyek-panas-bumi-sorik-marapi",
+   "lisensi": "Siaran pemerintah",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "esdm22b",
+   "nama": "ESDM: kronologis dugaan paparan H2S Wellpad T (Sep 2022)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/kronologis-kejadian-diduga-paparan-gas-h2s-area-wellpad-t-pltp-sorik-marapi",
+   "lisensi": "Siaran pemerintah",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "detik22",
+   "nama": "detikcom: rentetan peristiwa di PT GNI Morowali Utara",
+   "url": "https://www.detik.com/sulsel/berita/d-6957481/rentetan-peristiwa-mengerikan-pt-gni-morowali-utara-sudah-6-orang-tewas",
+   "lisensi": "Hak cipta media; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "detik23",
+   "nama": "detikcom: ledakan slag smelter PT GNI (28 Sep 2023)",
+   "url": "https://www.detik.com/sulsel/hukum-dan-kriminal/d-6956224/awal-mula-tungku-smelter-pt-gni-morowali-utara-meledak-tewaskan-1-pekerja",
+   "lisensi": "Hak cipta media; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "antara23",
+   "nama": "ANTARA: ledakan tungku smelter ITSS, kawasan IMIP",
+   "url": "https://www.antaranews.com/berita/3887430/pengamat-tekankan-penerapan-standar-k3-soal-ledakan-smelter-morowali",
+   "lisensi": "Hak cipta ANTARA; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mong24",
+   "nama": "Mongabay Indonesia: panas bumi Sorik Marapi (16 Mar 2024)",
+   "url": "https://www.mongabay.co.id/2024/03/16/jatuh-korban-berulang-mengapa-panas-bumi-sorik-marapi-terus-jalan/",
+   "lisensi": "Lisensi artikel tidak diperiksa; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ant24",
+   "nama": "ANTARA Lampung: petugas jaringan tersengat listrik (10 Sep 2024)",
+   "url": "https://lampung.antaranews.com/berita/741491/petugas-pln-tewas-akibat-tersengat-listrik-di-pesisir-barat",
+   "lisensi": "Hak cipta ANTARA; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ant26",
+   "nama": "ANTARA Kalbar: kecelakaan kerja PLTU Ketapang (2026)",
+   "url": "https://kalbar.antaranews.com/berita/685962/dua-pekerja-meninggal-dunia-pltu-ketapang-diingatkan-soal-keselamatan-pekerja",
+   "lisensi": "Hak cipta ANTARA; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "sumber_id": "esdm21",
+   "tanggal": "2021-01-25",
+   "fasilitas": "PLTP Sorik Marapi",
+   "jenis_fasilitas": "PLTP",
+   "meninggal_pekerja": null,
+   "meninggal_warga": 5,
+   "terdampak_lain": 50
+  },
+  {
+   "sumber_id": "kata22",
+   "tanggal": "2022-03-12",
+   "fasilitas": "PLTP Dieng (PAD 28)",
+   "jenis_fasilitas": "PLTP",
+   "meninggal_pekerja": 1,
+   "meninggal_warga": null,
+   "terdampak_lain": 8
+  },
+  {
+   "sumber_id": "esdm22a",
+   "tanggal": "2022-04-24",
+   "fasilitas": "PLTP Sorik Marapi",
+   "jenis_fasilitas": "PLTP",
+   "meninggal_pekerja": null,
+   "meninggal_warga": null,
+   "terdampak_lain": 21
+  },
+  {
+   "sumber_id": "esdm22b",
+   "tanggal": "2022-09-27",
+   "fasilitas": "PLTP Sorik Marapi",
+   "jenis_fasilitas": "PLTP",
+   "meninggal_pekerja": null,
+   "meninggal_warga": null,
+   "terdampak_lain": 79
+  },
+  {
+   "sumber_id": "detik22",
+   "tanggal": "2022-12",
+   "fasilitas": "Smelter PT GNI, Morowali Utara",
+   "jenis_fasilitas": "smelter nikel",
+   "meninggal_pekerja": 2,
+   "meninggal_warga": null,
+   "terdampak_lain": null
+  },
+  {
+   "sumber_id": "detik23",
+   "tanggal": "2023-09-28",
+   "fasilitas": "Smelter PT GNI, Morowali Utara",
+   "jenis_fasilitas": "smelter nikel",
+   "meninggal_pekerja": 1,
+   "meninggal_warga": null,
+   "terdampak_lain": null
+  },
+  {
+   "sumber_id": "antara23",
+   "tanggal": "2023-12-24",
+   "fasilitas": "Smelter PT ITSS, kawasan IMIP",
+   "jenis_fasilitas": "smelter nikel",
+   "meninggal_pekerja": 13,
+   "meninggal_warga": null,
+   "terdampak_lain": 39
+  },
+  {
+   "sumber_id": "mong24",
+   "tanggal": "2024-02-22",
+   "fasilitas": "PLTP Sorik Marapi",
+   "jenis_fasilitas": "PLTP",
+   "meninggal_pekerja": null,
+   "meninggal_warga": null,
+   "terdampak_lain": 75
+  },
+  {
+   "sumber_id": "ant24",
+   "tanggal": "2024-09-09",
+   "fasilitas": "Jaringan distribusi, Pesisir Barat",
+   "jenis_fasilitas": "jaringan",
+   "meninggal_pekerja": 1,
+   "meninggal_warga": null,
+   "terdampak_lain": null
+  },
+  {
+   "sumber_id": "ant26",
+   "tanggal": "2026-01-21",
+   "fasilitas": "PLTU Ketapang (Sukabangun)",
+   "jenis_fasilitas": "PLTU",
+   "meninggal_pekerja": 2,
+   "meninggal_warga": null,
+   "terdampak_lain": 2
+  }
+ ]
+}

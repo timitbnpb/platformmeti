@@ -121,3 +121,32 @@ hitung["in-eik-mitigasi-esdm"] = (d) => {
   const t = b.at(-1);
   return hasil(b, t.a, tahunKe(t.label), { kepA: n("Mitigasi dilaporkan ESDM", "Reported mitigation", "报告的减排量"), kepB: n("Kenaikan emisi listrik", "Rise in power emissions", "电力排放增量") });
 };
+
+/* Kartu rekomendasi (data dari scripts/pipa/informasi/rek_aturan.mjs). */
+const rk3 = (d) => d["informasi/rek-3-metana.json"].baris;
+const rk11 = (d, jenis) => d["informasi/rek-11-jcm.json"].baris.filter((r) => (jenis ? r.jenis === jenis : r.ref));
+const JCM_STATUS = { "Project registered": n("Terdaftar", "Registered", "已注册"), Validation: n("Validasi", "Validation", "审定中"), "Open for Public Inputs": n("Menunggu masukan publik", "Open for public inputs", "公开征求意见"), "Request for Registration withdrawn": n("Permohonan ditarik", "Request withdrawn", "注册申请撤回") };
+hitung["rk3-resmi-lawan-estimasi"] = (d) => {
+  const r = rk3(d).filter((x) => x.ukuran !== "tambang_bawah_tanah_baru"), v = (u) => r.find((x) => x.ukuran === u && x.tahun === 2019).kt;
+  return hasil(r.map((x) => ({ label: x.label, v: x.kt })), v("cmm_tingkat_tambang") / v("cmm_resmi"), tahunKe(2019));
+};
+hitung["rk3-satu-tambang"] = (d) => {
+  const r = rk3(d).filter((x) => x.ukuran === "tambang_bawah_tanah_baru" || (x.ukuran === "cmm_resmi" && x.tahun === 2022));
+  return hasil(r.map((x) => ({ label: x.label, v: x.kt })), r.find((x) => x.tahun === 2030).kt);
+};
+hitung["rk11-jcm-status"] = (d) => {
+  const p = rk11(d), baris = turun(Object.entries(JCM_STATUS).map(([k, label]) => ({ label, v: p.filter((r) => r.status === k).length })));
+  return hasil(baris, p.filter((r) => r.status === "Project registered").length, `${p.length}`);
+};
+hitung["rk11-jcm-proyek"] = (d) => {
+  const p = rk11(d).filter((r) => r.penurunan_2025_tco2 !== null);
+  return hasil(turun(p.map((r) => ({ label: `${r.ref}. ${r.judul}`, t: r.penurunan_2025_tco2 })), (r) => r.t), jumlah(p, (r) => r.penurunan_2025_tco2), null, { kolom: [{ k: "t", judul: n("Ton CO2 pada 2025", "Tonnes of CO2 in 2025", "2025年吨CO2") }] });
+};
+hitung["rk11-pintu-pembeli"] = (d, p) => {
+  const umur = (t) => (+p.kini.slice(0, 4) - +t.slice(0, 4)) * 12 + +p.kini.slice(5, 7) - +t.slice(5, 7);
+  const mra = rk11(d, "mra"), baris = [
+    ...rk11(d, "otorisasi").map((r) => ({ label: n(`${r.teks.id} (${r.pasal_teks})`, `${r.teks.en} (${r.pasal_teks.replace("Pasal", "article")})`, `${r.teks.zh}（${r.pasal_teks.replace("Pasal", "条款")}）`), b: umur(r.tanggal) })),
+    ...mra.map((r) => ({ label: n(`Pengakuan setara diumumkan: ${r.standar}`, `Mutual recognition announced: ${r.standar}`, `已宣布互认：${r.standar}`), b: umur(r.tanggal) })),
+  ];
+  return hasil(baris, mra.length, null, { kolom: [{ k: "b", judul: n("Umur, bulan", "Age, months", "距今月数") }] });
+};

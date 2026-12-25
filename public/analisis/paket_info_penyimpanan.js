@@ -172,3 +172,25 @@ Object.assign(hitung, {
     return { baris, seri: [{ k: "m", nama: n("Pumped storage murni", "Pure pumped storage", "纯抽水蓄能") }, { k: "c", nama: n("PLTA campuran", "Mixed hydro", "混合式水电") }, { k: "h", nama: n("Hidro biasa", "Conventional hydro", "常规水电") }], ringkas: { nilai: b1(th.m + th.c), nama: NEG.THA } };
   },
 });
+
+/* Potensi pumped hydro di luar sungai (rekomendasi 45). Data: scripts/pipa/informasi/rek_sistem.mjs. */
+const R45 = "informasi/rek-45-pompa.json";
+const WIL45 = { Sumatera: n("Sumatera", "Sumatra", "苏门答腊"), Jawa: n("Jawa", "Java", "爪哇"), "Bali Nusa Tenggara": n("Bali, Nusa Tenggara", "Bali, Nusa Tenggara", "巴厘与努沙登加拉"), Kalimantan: n("Kalimantan", "Kalimantan", "加里曼丹"), Sulawesi: n("Sulawesi", "Sulawesi", "苏拉威西"), Maluku: n("Maluku", "Maluku", "马鲁古"), "Maluku Papua": n("Maluku, Papua", "Maluku, Papua", "马鲁古与巴布亚"), Papua: n("Papua", "Papua", "巴布亚"), Indonesia: n("Indonesia", "Indonesia", "印度尼西亚") };
+
+Object.assign(hitung, {
+  "rk45-cukup": (d) => {
+    const w = d[R45].baris.filter((r) => r.jenis === "wilayah_vs_2050"), id = w.find((r) => r.wilayah === "Indonesia");
+    return { baris: w.filter((r) => r !== id).map((r) => ({ label: WIL45[r.wilayah], a: r.kebutuhan_2050_twh, b: r.tersedia_ab_twh })), kepA: n("Kebutuhan 2050 (batas atas)", "2050 need (upper bound)", "2050需求(上限)"), kepB: n("Potensi kelas A, B", "Class A and B potential", "A、B级潜力"), ringkas: { nilai: id.rasio } };
+  },
+  "rk45-provinsi": (d) => {
+    const baris = d[R45].baris.filter((r) => r.jenis === "provinsi").map((r) => ({ label: r.wilayah, v: r.tersedia_ab_twh }));
+    const u = baris.toSorted((a, z) => z.v - a.v);
+    return { baris: u, ringkas: { nilai: u[0].v, nama: u[0].label } };
+  },
+  "rk45-ukuran": (d) => {
+    const s = d[R45].baris.filter((r) => r.jenis === "situs_per_ukuran"), ukuran = [5, 15, 50, 150];
+    const kolom = ukuran.map((u) => ({ k: `u${u}`, judul: n(`Situs ${u} GWh`, `${u} GWh sites`, `${u} GWh 站点`), d: 0 }));
+    const baris = [...new Set(s.map((r) => r.wilayah))].filter((w) => w !== "Indonesia").map((w) => ({ label: WIL45[w], ...Object.fromEntries(ukuran.map((u) => [`u${u}`, s.find((r) => r.wilayah === w && r.ukuran_gwh === u).jumlah_situs_ab])) }));
+    return { baris: baris.toSorted((a, z) => z.u150 - a.u150), kolom, ringkas: { nilai: jumlah(s.filter((r) => r.wilayah === "Indonesia"), (r) => r.jumlah_situs_ab) } };
+  },
+});

@@ -1,0 +1,144 @@
+{
+ "no": 8,
+ "judul": "Biaya modal terukur per teknologi",
+ "sumber": [
+  {
+   "id": "iea1",
+   "nama": "IEA, grafik WACC PLTS skala utilitas negara terpilih 2024",
+   "url": "https://www.iea.org/commentaries/high-cost-of-capital-and-limited-project-pipeline-hinder-clean-energy-investment-in-southeast-asia",
+   "lisensi": "CC BY 4.0 (kredit grafik IEA)",
+   "diakses": "2026-12-25"
+  },
+  {
+   "id": "iea2",
+   "nama": "IEA, Weighted Average Cost of Capital by technology in Indonesia, Viet Nam and the Philippines, 2024",
+   "url": "https://www.iea.org/data-and-statistics/charts/weighted-average-cost-of-capital-by-technology-in-indonesia-viet-nam-and-the-philippines-2024",
+   "lisensi": "CC BY 4.0",
+   "diakses": "2026-12-25"
+  },
+  {
+   "id": "pvm",
+   "nama": "pv magazine: IEA says cost of capital for solar remains high in Southeast Asia",
+   "url": "https://www.pv-magazine.com/2025/10/09/iea-says-cost-of-capital-for-solar-remains-high-in-southeast-asia/",
+   "lisensi": "hak cipta media; angka saja",
+   "diakses": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "negara": "Indonesia",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 8.5,
+   "tinggi_persen": 11,
+   "median_persen": 9.4,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Viet Nam",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 8.5,
+   "tinggi_persen": 10,
+   "median_persen": 9,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Filipina",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 7,
+   "tinggi_persen": 8.5,
+   "median_persen": 8,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Malaysia",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 6,
+   "tinggi_persen": 7,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Thailand",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 6,
+   "tinggi_persen": 8,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "India",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 10,
+   "tinggi_persen": 11.5,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Brasil",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 11.5,
+   "tinggi_persen": 12.5,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Afrika Selatan",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 11,
+   "tinggi_persen": 13.5,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Negara maju",
+   "teknologi": "PLTS skala utilitas",
+   "rendah_persen": 5,
+   "tinggi_persen": 6.5,
+   "sumber_id": "iea1"
+  },
+  {
+   "negara": "Indonesia",
+   "teknologi": "Baterai (BESS)",
+   "rendah_persen": 9.5,
+   "tinggi_persen": 11,
+   "sumber_id": "iea2"
+  },
+  {
+   "negara": "Indonesia",
+   "teknologi": "Gas (pembanding)",
+   "rendah_persen": 9,
+   "tinggi_persen": 10,
+   "sumber_id": "iea2"
+  },
+  {
+   "negara": "Indonesia",
+   "teknologi": "Bayu lepas pantai",
+   "rendah_persen": 10.5,
+   "tinggi_persen": 11.5,
+   "sumber_id": "iea2"
+  },
+  {
+   "negara": "Viet Nam",
+   "teknologi": "Baterai (BESS)",
+   "rendah_persen": 9.5,
+   "tinggi_persen": 10.5,
+   "sumber_id": "iea2"
+  },
+  {
+   "negara": "Viet Nam",
+   "teknologi": "Gas (pembanding)",
+   "rendah_persen": 10,
+   "tinggi_persen": 10.5,
+   "sumber_id": "iea2"
+  },
+  {
+   "negara": "Viet Nam",
+   "teknologi": "Bayu lepas pantai",
+   "rendah_persen": 10.5,
+   "tinggi_persen": 12,
+   "sumber_id": "iea2"
+  },
+  {
+   "negara": "Filipina",
+   "teknologi": "Bayu lepas pantai",
+   "rendah_persen": 9,
+   "tinggi_persen": 10,
+   "sumber_id": "iea2"
+  }
+ ]
+}

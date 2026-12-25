@@ -186,6 +186,11 @@
       "manual"
      ]
     },
+    {"skrip": "scripts/pipa/informasi/rek_aturan.mjs", "jadwal": ["manual"]},
+    {"skrip": "scripts/pipa/informasi/rek_sistem.mjs", "jadwal": ["manual"]},
+    {"skrip": "scripts/pipa/informasi/rek_teknologi.mjs", "jadwal": ["manual"]},
+    {"skrip": "scripts/pipa/informasi/rek_uang.mjs", "jadwal": ["manual"]},
+    {"skrip": "scripts/pipa/informasi/rek_warga.mjs", "jadwal": ["manual"]},
     {
      "skrip": "scripts/pipa/katalog_data.mjs",
      "jadwal": [

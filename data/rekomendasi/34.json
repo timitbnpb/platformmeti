@@ -1,0 +1,87 @@
+{
+ "no": 34,
+ "nama": "b50-e10",
+ "periode": "Juni sampai Desember 2026",
+ "catatan": "Klaim pejabat, ahli, pelaku usaha dan pabrikan lewat media; bukan nasihat teknis.",
+ "sumber": [
+  {
+   "id": "detik",
+   "nama": "detikOto, 9 September 2026, penjelasan Dirjen EBTKE soal B50",
+   "url": "https://oto.detik.com/berita/d-8655383/esdm-sebut-b50-nggak-bikin-sering-ganti-filter-ini-alasannya",
+   "lisensi": "hak cipta penerbit; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "merdeka",
+   "nama": "Merdeka.com, mengutip ANTARA, filter kendaraan tua",
+   "url": "https://www.merdeka.com/uang/aturan-b50-mulai-diterapkan-peneliti-ungkap-efeknya-pada-kendaraan-diesel-587396-mvk.html",
+   "lisensi": "kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ant",
+   "nama": "ANTARA Otomotif, aturan B50 mulai diterapkan (peneliti ITB)",
+   "url": "https://otomotif.antaranews.com/berita/5631049/aturan-penggunaan-b50-mulai-diterapkan-apa-efeknya-pada-kendaraan",
+   "lisensi": "hak cipta ANTARA; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "kompas_b50",
+   "nama": "Kompas Otomotif, 30 Juni 2026, syarat mobil diesel pakai B50 (pemilik bengkel)",
+   "url": "https://otomotif.kompas.com/read/2026/06/30/152200115/mobil-diesel-mau-pakai-b50-ini-syarat-yang-harus-dipenuhi",
+   "lisensi": "kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "kompas_e10",
+   "nama": "Kompas Otomotif, 5 Juni 2026, keamanan bioetanol",
+   "url": "https://otomotif.kompas.com/read/2026/06/05/094200315/bbm-wajib-dicampur-bioetanol-apakah-aman-untuk-kendaraan-?page=all",
+   "lisensi": "kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "den",
+   "nama": "ANTARA, DEN soal kecocokan E10 (Desember 2026)",
+   "url": "https://www.antaranews.com/berita/5931647/den-sebut-kendaraan-di-indonesia-cocok-untuk-konsumsi-bioetanol-e10",
+   "lisensi": "hak cipta ANTARA; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "filter",
+   "kunci": "biasa",
+   "v": 10000
+  },
+  {
+   "jenis": "filter",
+   "kunci": "dipakai",
+   "v": 37000
+  },
+  {
+   "jenis": "filter",
+   "kunci": "diuji",
+   "v": 50000
+  },
+  {
+   "jenis": "etanol",
+   "tahun": 2027,
+   "v": 10
+  },
+  {
+   "jenis": "etanol",
+   "tahun": 2028,
+   "v": 20
+  },
+  {
+   "jenis": "etanol",
+   "tahun": 2029,
+   "v": 30
+  },
+  {
+   "jenis": "etanol",
+   "tahun": 2030,
+   "v": 50
+  }
+ ]
+}

@@ -214,3 +214,24 @@ export const hitung = {
     return { baris, kolom: [{ k: "jml", judul: n("Sertifikat aktif", "Active certificates", "有效认证") }, ...kat.map((k) => ({ k, judul: TKDN[k], d: 1 }))], ringkas: { nilai: m.size } };
   },
 };
+
+/* Kartu rekomendasi 50 (data dari scripts/pipa/informasi/rek_teknologi.mjs). Hanya total nasional dan tiga provinsi teratas. */
+const rk50 = (d, jenis) => d["informasi/rek-50-neraca-mineral.json"].baris.filter((r) => r.jenis === jenis);
+const RK50 = { Nikel: n("Nikel", "Nickel", "镍"), Tembaga: n("Tembaga", "Copper", "铜"), Kobal: n("Kobal", "Cobalt", "钴"), Bauksit: n("Bauksit (alumina)", "Bauxite (alumina)", "铝土矿（氧化铝）"), Timah: n("Timah", "Tin", "锡"), "Logam tanah jarang": n("Logam tanah jarang", "Rare earths", "稀土") };
+hitung["rk50-neraca-mineral"] = (d) => {
+  const a = rk50(d, "nasional"), juta = (t) => (t === null ? null : t / 1e6);
+  const baris = turun(a.map((r) => ({ label: RK50[r.komoditas], sd: juta(r.sumber_daya_t), cad: juta(r.cadangan_t) })), (r) => r.sd);
+  return { baris, kolom: [{ k: "sd", judul: n("Sumber daya, juta ton", "Resources, million tonnes", "资源量（百万吨）"), d: 2 }, { k: "cad", judul: n("Cadangan, juta ton", "Reserves, million tonnes", "储量（百万吨）"), d: 2 }], ringkas: { nilai: juta(a.find((r) => r.komoditas === "Nikel").cadangan_t), nama: RK50.Nikel } };
+};
+const rk50Porsi = (d, mineral, ukuran) => {
+  const total = rk50(d, "nasional").find((r) => r.komoditas === mineral)[ukuran + "_t"];
+  return rk50(d, "provinsi_teratas").filter((r) => r.komoditas === mineral && r.ukuran === ukuran).map((r) => ({ label: r.provinsi, v: (r.nilai_t / total) * 100 }));
+};
+hitung["rk50-provinsi-teratas"] = (d, p) => {
+  const mineral = RK50[p.mineral] ? p.mineral : "Nikel", baris = rk50Porsi(d, mineral, "sumber_daya");
+  return { baris, ringkas: { nilai: jumlah(baris, (r) => r.v), nama: RK50[mineral] } };
+};
+hitung["rk50-cadangan-terpusat"] = (d) => {
+  const baris = turun(Object.keys(RK50).flatMap((m) => rk50Porsi(d, m, "cadangan").slice(0, 1).map((r) => ({ label: n(`${RK50[m].id}: ${r.label}`, `${RK50[m].en}: ${r.label}`, `${RK50[m].zh}：${r.label}`), v: r.v }))));
+  return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+};

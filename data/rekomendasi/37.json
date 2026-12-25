@@ -1,0 +1,41 @@
+{
+ "no": 37,
+ "nama": "kompensasi",
+ "periode": "Permen ESDM 2/2025",
+ "catatan": "Persentase dari biaya beban atau rekening minimum, bukan seluruh tagihan.",
+ "sumber": [
+  {
+   "id": "permen2",
+   "nama": "Permen ESDM 2/2025 (teks hasil ekstraksi di hukum/permen/2025 repo, asal JDIH ESDM)",
+   "url": "https://jdih.esdm.go.id/dokumen/view?id=2517",
+   "lisensi": "peraturan, bebas hak cipta (UU 28/2014 Pasal 42)",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "syarat": "Sampai 2 jam di atas standar",
+   "v": 50
+  },
+  {
+   "syarat": "Lebih dari 2 sampai 4 jam di atas standar",
+   "v": 75
+  },
+  {
+   "syarat": "Lebih dari 4 sampai 8 jam di atas standar",
+   "v": 100
+  },
+  {
+   "syarat": "Lebih dari 8 sampai 16 jam di atas standar",
+   "v": 200
+  },
+  {
+   "syarat": "Lebih dari 16 sampai 40 jam di atas standar",
+   "v": 300
+  },
+  {
+   "syarat": "Lebih dari 40 jam di atas standar",
+   "v": 500
+  }
+ ]
+}

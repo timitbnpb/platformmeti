@@ -1,0 +1,82 @@
+{
+ "no": 15,
+ "judul": "Register harga PPA yang benar-benar disepakati",
+ "sumber": [
+  {
+   "id": "nse",
+   "nama": "NS Energy: Cirata Floating Solar PV (dibuka 25 Des 2026; juga dipakai lelang.json)",
+   "url": "https://www.nsenergybusiness.com/projects/cirata-floating-solar-photovoltaic-power-plant-indonesia",
+   "lisensi": "hak cipta media; fakta saja",
+   "diakses": "2026-12-25"
+  },
+  {
+   "id": "cnbc",
+   "nama": "CNBC Indonesia (17 Nov 2022): tarif PLTB terendah",
+   "url": "https://www.cnbcindonesia.com/news/20221117143201-4-388985/harga-listrik-tenaga-angin-terendah-sepanjang-masa-kok-bisa",
+   "lisensi": "hak cipta media; fakta saja",
+   "diakses": "2026-12-25"
+  },
+  {
+   "id": "4in",
+   "nama": "4initia newsletter: floating solar di Indonesia dan Vietnam",
+   "url": "https://newsletter.4initia.de/en/floating-solar-pv-synergy-from-its-application-and-the-current-market-development-in-indonesia-and-vietnam/",
+   "lisensi": "hak cipta penerbit; fakta saja",
+   "diakses": "2026-12-25"
+  },
+  {
+   "id": "p112",
+   "nama": "Perpres 112/2022 Lampiran I (transkripsi di public/data/keuangan.json)",
+   "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+   "lisensi": "peraturan",
+   "diakses": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "proyek": "PLTS Terapung Cirata",
+   "kapasitas_mw": 145,
+   "harga_sen_usd_kwh": 5.8179,
+   "tahun_harga": 2020,
+   "status_harga": "PPA disepakati",
+   "patokan_p112_thn1_10_sen": 6.95,
+   "selisih_sen": -1.13,
+   "sumber_id": "nse"
+  },
+  {
+   "proyek": "PLTB Tanah Laut",
+   "kapasitas_mw": 70,
+   "harga_sen_usd_kwh": 5.5,
+   "tahun_harga": 2022,
+   "status_harga": "harga pemenang lelang; PJBL diteken Mei 2023, harga di kontrak tidak diumumkan terpisah",
+   "patokan_p112_thn1_10_sen": 9.54,
+   "selisih_sen": -4.04,
+   "sumber_id": "cnbc"
+  },
+  {
+   "proyek": "PLTS Terapung Saguling",
+   "kapasitas_mw": 60,
+   "harga_sen_usd_kwh": 3.75,
+   "tahun_harga": 2020,
+   "status_harga": "harga penawaran, bukan harga kontrak",
+   "patokan_p112_thn1_10_sen": 6.95,
+   "selisih_sen": -3.2,
+   "sumber_id": "4in"
+  },
+  {
+   "proyek": "PLTS Terapung Singkarak",
+   "kapasitas_mw": 90,
+   "harga_sen_usd_kwh": 3.68,
+   "tahun_harga": 2020,
+   "status_harga": "harga penawaran, bukan harga kontrak",
+   "patokan_p112_thn1_10_sen": 6.95,
+   "selisih_sen": -3.27,
+   "sumber_id": "4in"
+  },
+  {
+   "proyek": "PLTB Sidrap",
+   "harga_sen_usd_kwh": 11.0,
+   "status_harga": "disebut CNBC sebagai penawaran terendah saat itu; proyek sudah beroperasi",
+   "sumber_id": "cnbc"
+  }
+ ]
+}

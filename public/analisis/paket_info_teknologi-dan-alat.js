@@ -307,3 +307,47 @@ Object.assign(hitung, {
     return { baris, tengahNama: n("median", "median", "中位数"), ringkas: { nilai: akhir(baris).t, nama: dasawarsa(2020) } };
   },
 });
+
+/* Kartu rekomendasi 43 dan 47 (data dari scripts/pipa/informasi/rek_teknologi.mjs). */
+const rk43 = (d) => {
+  const a = d["informasi/rek-43-limbah-surya.json"].baris, perMw = a.find((r) => r.butir.startsWith("massa per daya")).nilai;
+  return a.filter((r) => r.jenis === "masukan_model_kapasitas_surya_rencana").map((r) => ({ prov: r.butir, cod: r.tahun, ton: r.nilai * perMw }));
+};
+hitung["rk43-limbah-per-tahun"] = (d, p) => {
+  const umur = +(p.umur || 30), m = new Map();
+  for (const r of rk43(d)) m.set(r.cod + umur, (m.get(r.cod + umur) ?? 0) + r.ton);
+  const baris = [...m].toSorted((x, y) => x[0] - y[0]).map(([t, v]) => ({ label: String(t), v: bulat(v, 0) }));
+  return { baris, ringkas: { nilai: bulat(jumlah(rk43(d), (r) => r.ton), 0) } };
+};
+hitung["rk43-limbah-provinsi"] = (d) => {
+  const m = new Map();
+  for (const r of rk43(d)) if (r.prov !== "tanpa provinsi") m.set(r.prov, (m.get(r.prov) ?? 0) + r.ton);
+  const baris = turun([...m].map(([label, v]) => ({ label, v: bulat(v, 0) })));
+  return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+};
+const rk47 = (d) => d["informasi/rek-47-kinerja-panel.json"].baris;
+const RK47_SISTEM = {
+  "atap rumah multiorientasi 5 kWp": n("atap rumah 5 kWp", "5 kWp home rooftop", "5 kWp住宅屋顶"),
+  "CIS 1 MW, inverter string": n("CIS 1 MW, inverter string", "CIS 1 MW, string inverters", "CIS 1 MW组串逆变器"),
+  "CIS 1 MW, inverter sentral": n("CIS 1 MW, inverter sentral", "CIS 1 MW, central inverter", "CIS 1 MW集中逆变器"),
+};
+const rk47Nama = (r, ekor = n("", "", "")) => {
+  const kota = r.lokasi.split(",")[0], th = r.studi.match(/\d{4}$/)[0], s = RK47_SISTEM[r.sistem] ?? n(...Array(3).fill(r.sistem.replace(/ \(.*/, "")));
+  return n(`${kota}, ${s.id} (studi ${th})${ekor.id}`, `${kota}, ${s.en} (${th} study)${ekor.en}`, `${kota}，${s.zh}（${th}年研究）${ekor.zh}`);
+};
+hitung["rk47-performa"] = (d) => {
+  const baris = rk47(d).map((r) => ({ label: rk47Nama(r), pr: r.pr_pct, laju: r.laju_perubahan_pct_per_tahun, kwp: r.kapasitas_kwp }));
+  const k = [{ k: "pr", judul: n("Performance ratio, %", "Performance ratio, %", "性能比 %"), d: 2 }, { k: "laju", judul: n("Perubahan per tahun, %", "Change per year, %", "年变化 %"), d: 2 }, { k: "kwp", judul: n("Kapasitas, kWp", "Capacity, kWp", "容量 kWp"), d: 2 }];
+  return { baris, kolom: k, ringkas: { nilai: Math.min(...baris.map((r) => r.pr)) } };
+};
+hitung["rk47-degradasi"] = (d) => {
+  const [pku, cirata2020, cirata2019] = rk47(d);
+  const baris = [
+    [pku, pku.laju_perubahan_pct_per_tahun, n(", sensor tahun ke tahun", ", sensor year-on-year", "，传感器同比法")],
+    [pku, pku.laju_clear_sky, n(", langit cerah tahun ke tahun", ", clear-sky year-on-year", "，晴空同比法")],
+    [pku, pku.laju_stl, n(", dekomposisi STL", ", STL decomposition", "，STL分解法")],
+    [cirata2020, cirata2020.laju_perubahan_pct_per_tahun, n(", dekomposisi STL", ", STL decomposition", "，STL分解法")],
+    [cirata2019, cirata2019.laju_perubahan_pct_per_tahun, n(", tahun ke tahun", ", year-on-year", "，同比法")],
+  ].map(([r, v, cara]) => ({ label: rk47Nama(r, cara), v }));
+  return { baris, ringkas: { nilai: Math.min(...baris.map((r) => r.v)) } };
+};
