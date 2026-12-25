@@ -1028,9 +1028,9 @@
   "lokasi_uji": {
    "kota": "Bantul",
    "provinsi": "Daerah Istimewa Yogyakarta",
-   "lat": -7.888,
-   "lng": 110.329,
-   "presisi": "kota"
+   "lat": -7.987,
+   "lng": 110.222,
+   "presisi": "lokasi"
   },
   "klaim": null,
   "sumber": [

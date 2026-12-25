@@ -1,0 +1,2140 @@
+{
+ "ringkas": {
+  "id": "Hibrida surya, angin, baterai, dan diesel atau mikrohidro dipakai di pulau dan desa terpencil, dengan syarat beban, sumber daya, dan pengelolaan dihitung sejak awal. Surya lebih mudah diandalkan daripada angin kecil. Kendali canggih yang ditemukan sebagian besar masih simulasi atau purwarupa, sedangkan masalah lapangan banyak berasal dari perawatan, iuran, dan pertumbuhan beban.",
+  "en": "Solar, wind, battery and diesel or micro-hydro hybrids are used on islands and in remote villages, provided load, resource and operation are planned from the start. Solar has proved easier to rely on than small wind. The advanced control found is mostly simulation or prototype, while many field problems come from upkeep, fees and load growth."
+ },
+ "arsitektur": [
+  {
+   "id": "sambungan-dc",
+   "nama": {
+    "id": "Sambungan DC",
+    "en": "DC coupling"
+   },
+   "kapan": {
+    "id": "Sistem kecil baru yang banyak menyimpan energi lewat baterai, misalnya desa atau menara terpencil.",
+    "en": "Small new systems that route much energy through batteries, such as villages or remote towers."
+   },
+   "kelebihan": {
+    "id": "Konversi lebih sedikit ketika energi lewat baterai (klaim panduan pembuat).",
+    "en": "Fewer conversions when energy passes through the battery (vendor guide claim)."
+   },
+   "kekurangan": {
+    "id": "Lebih sulit diperluas dan disambungkan ke jaringan AC yang sudah ada.",
+    "en": "Harder to expand and to tie into an existing AC grid."
+   },
+   "sumber": [
+    "hb47",
+    "hb48"
+   ]
+  },
+  {
+   "id": "sambungan-ac",
+   "nama": {
+    "id": "Sambungan AC",
+    "en": "AC coupling"
+   },
+   "kapan": {
+    "id": "Menambah surya atau baterai ke jaringan diesel yang sudah ada, atau sistem besar yang akan diperluas.",
+    "en": "Adding solar or storage to an existing diesel grid, or larger systems that will grow."
+   },
+   "kelebihan": {
+    "id": "Mudah diperluas dan cocok dengan genset serta beban AC siang hari.",
+    "en": "Easy to expand and compatible with generators and daytime AC loads."
+   },
+   "kekurangan": {
+    "id": "Energi yang disimpan melewati lebih banyak konversi.",
+    "en": "Stored energy passes through more conversions."
+   },
+   "sumber": [
+    "hb47",
+    "hb48"
+   ]
+  },
+  {
+   "id": "sambungan-gabungan",
+   "nama": {
+    "id": "Sambungan gabungan",
+    "en": "Hybrid AC and DC coupling"
+   },
+   "kapan": {
+    "id": "Sumber DC dan AC dipakai bersama, misalnya surya di bus DC dengan genset di bus AC.",
+    "en": "When DC and AC sources are combined, for example solar on a DC bus and diesel on the AC bus."
+   },
+   "kelebihan": {
+    "id": "Setiap sumber masuk lewat jalur yang paling sesuai.",
+    "en": "Each source connects through the path that suits it."
+   },
+   "kekurangan": {
+    "id": "Perlu konverter dua arah dan koordinasi kendali yang lebih rumit.",
+    "en": "Needs bidirectional converters and more complex coordination."
+   },
+   "sumber": [
+    "hb47",
+    "hb41"
+   ]
+  }
+ ],
+ "kendali": [
+  {
+   "id": "mppt",
+   "nama": {
+    "id": "Pelacak daya maksimum",
+    "en": "Maximum power point tracking"
+   },
+   "tingkat": "primer",
+   "cara": {
+    "id": "Mengubah titik kerja konverter sedikit demi sedikit untuk mencari daya tertinggi.",
+    "en": "Perturbs the converter operating point to find peak power."
+   },
+   "butuh_data": {
+    "id": "Tegangan dan arus panel.",
+    "en": "Panel voltage and current."
+   },
+   "hasil": {
+    "id": "Uji perangkat keras P&O termodifikasi: efisiensi rata-rata 96,89%. Purwarupa lain: 86% menjadi 89% dengan tambahan fuzzy.",
+    "en": "Modified P&O hardware test averaged 96.89% efficiency. Another prototype rose from 86% to 89% with fuzzy logic."
+   },
+   "nilai": 96.89,
+   "satuan": {
+    "id": "persen efisiensi pelacakan",
+    "en": "percent tracking efficiency"
+   },
+   "jenis_bukti": "purwarupa",
+   "sumber": [
+    "hb35",
+    "hb34"
+   ]
+  },
+  {
+   "id": "droop",
+   "nama": {
+    "id": "Kendali droop",
+    "en": "Droop control"
+   },
+   "tingkat": "primer",
+   "cara": {
+    "id": "Tiap inverter menurunkan frekuensi dan tegangan sebanding dengan beban, sehingga daya terbagi tanpa komunikasi penting.",
+    "en": "Each inverter lowers frequency and voltage with load, sharing power without critical communication."
+   },
+   "butuh_data": {
+    "id": "Ukuran daya dan tegangan setempat.",
+    "en": "Local power and voltage measurements."
+   },
+   "hasil": {
+    "id": "Sudah diuji pada demonstrasi komersial. Frekuensi dan tegangan bergeser mengikuti beban sehingga perlu koreksi sekunder.",
+    "en": "Tested in commercial demonstrations. Frequency and voltage drift with load, so secondary correction is needed."
+   },
+   "nilai": null,
+   "satuan": null,
+   "jenis_bukti": "lapangan",
+   "sumber": [
+    "hb31",
+    "hb32"
+   ]
+  },
+  {
+   "id": "pembentuk-jaringan",
+   "nama": {
+    "id": "Inverter pembentuk jaringan",
+    "en": "Grid-forming inverter"
+   },
+   "tingkat": "primer",
+   "cara": {
+    "id": "Inverter baterai menjadi sumber tegangan penentu; jenisnya droop, mesin sinkron maya, dan osilator maya.",
+    "en": "The battery inverter sets voltage and frequency; variants are droop, virtual synchronous machine and virtual oscillator."
+   },
+   "butuh_data": {
+    "id": "Tegangan dan arus di terminal, kapasitas baterai.",
+    "en": "Terminal voltage and current, battery capacity."
+   },
+   "hasil": {
+    "id": "Studi NREL atas Borrego Springs melaporkan uji perangkat keras dalam simulasi sebelum penerapan, bukan pengukuran lapangan.",
+    "en": "The NREL study of Borrego Springs reports hardware-in-the-loop tests run to de-risk deployment, not field measurements."
+   },
+   "nilai": null,
+   "satuan": null,
+   "jenis_bukti": "purwarupa",
+   "sumber": [
+    "hb32",
+    "hb33"
+   ]
+  },
+  {
+   "id": "sekunder-pemulih",
+   "nama": {
+    "id": "Koreksi sekunder frekuensi dan tegangan",
+    "en": "Secondary restoration control"
+   },
+   "tingkat": "sekunder",
+   "cara": {
+    "id": "Pengendali pusat mengembalikan frekuensi dan tegangan ke nilai acuan.",
+    "en": "A central controller restores frequency and voltage to set values."
+   },
+   "butuh_data": {
+    "id": "Frekuensi dan tegangan titik sambung, jalur komunikasi.",
+    "en": "Frequency and voltage at the coupling point, a communication link."
+   },
+   "hasil": {
+    "id": "Menghapus penyimpangan droop; rancangan bertingkat dijelaskan dalam makalah rujukan.",
+    "en": "Removes droop deviation; the hierarchy is described in the reference paper."
+   },
+   "nilai": null,
+   "satuan": null,
+   "jenis_bukti": "simulasi",
+   "sumber": [
+    "hb31"
+   ]
+  },
+  {
+   "id": "aturan-bertingkat",
+   "nama": {
+    "id": "Aturan dispatch: ikuti beban atau isi siklus",
+    "en": "Rule-based dispatch: load following or cycle charging"
+   },
+   "tingkat": "tersier",
+   "cara": {
+    "id": "Urutan tetap menentukan kapan genset menyala, mengisi baterai, atau berhenti.",
+    "en": "A fixed rule set decides when the diesel starts, charges or stops."
+   },
+   "butuh_data": {
+    "id": "Beban, keluaran surya, isi baterai, kurva bahan bakar genset.",
+    "en": "Load, solar output, state of charge, diesel fuel curve."
+   },
+   "hasil": {
+    "id": "Simulasi 20 tahun Dulah Laut: porsi diesel 47,73% pada jadwal tetap, 40,41% ikuti beban, 56,85% isi siklus, 42,76% strategi optimal.",
+    "en": "20-year Dulah Laut simulation: diesel share 47.73% fixed schedule, 40.41% load following, 56.85% cycle charging, 42.76% optimised."
+   },
+   "nilai": 40.41,
+   "satuan": {
+    "id": "persen porsi diesel, ikuti beban",
+    "en": "percent diesel share, load following"
+   },
+   "jenis_bukti": "simulasi",
+   "sumber": [
+    "hb41"
+   ]
+  },
+  {
+   "id": "logika-fuzzy",
+   "nama": {
+    "id": "Logika fuzzy",
+    "en": "Fuzzy logic"
+   },
+   "tingkat": "tersier",
+   "cara": {
+    "id": "Aturan bertingkat lunak memilih sumber dan mengurangi pergantian saklar.",
+    "en": "Soft rules select the source and reduce switching."
+   },
+   "butuh_data": {
+    "id": "Tegangan baterai, keluaran surya dan turbin.",
+    "en": "Battery voltage, solar and turbine output."
+   },
+   "hasil": {
+    "id": "Purwarupa 200 W surya dan turbin Savonius selama 7 hari: pergantian relai sekitar 40% lebih sedikit.",
+    "en": "A 200 W solar plus Savonius prototype over 7 days switched relays about 40% less."
+   },
+   "nilai": 40,
+   "satuan": {
+    "id": "persen lebih sedikit pergantian relai",
+    "en": "percent fewer relay switchings"
+   },
+   "jenis_bukti": "purwarupa",
+   "sumber": [
+    "hb36"
+   ]
+  },
+  {
+   "id": "prediktif",
+   "nama": {
+    "id": "Kendali prediktif berbasis model",
+    "en": "Model predictive control"
+   },
+   "tingkat": "tersier",
+   "cara": {
+    "id": "Mengoptimalkan jadwal beberapa jam ke depan, lalu menghitung ulang tiap langkah.",
+    "en": "Optimises a rolling horizon and recomputes at each step."
+   },
+   "butuh_data": {
+    "id": "Model sistem, prakiraan beban dan cuaca, harga bahan bakar.",
+    "en": "System model, load and weather forecasts, fuel price."
+   },
+   "hasil": {
+    "id": "Simulasi tersambung jaringan: biaya operasi hingga 43% lebih rendah daripada aturan tetap. Belum ada bukti lapangan Indonesia.",
+    "en": "Grid-connected simulation: up to 43% lower operating cost than rules. No Indonesian field evidence found."
+   },
+   "nilai": 43,
+   "satuan": {
+    "id": "persen penurunan biaya operasi, maksimum",
+    "en": "percent operating cost reduction, maximum"
+   },
+   "jenis_bukti": "simulasi",
+   "sumber": [
+    "hb37",
+    "hb38"
+   ]
+  },
+  {
+   "id": "prakiraan-mesin",
+   "nama": {
+    "id": "Pembelajaran mesin untuk prakiraan",
+    "en": "Machine learning forecasting"
+   },
+   "tingkat": "tersier",
+   "cara": {
+    "id": "Model LSTM mempelajari deret waktu kecepatan angin untuk memperkirakan periode berikutnya.",
+    "en": "An LSTM learns wind speed time series to forecast the next periods."
+   },
+   "butuh_data": {
+    "id": "Data angin panjang, idealnya pengukuran di lokasi.",
+    "en": "Long wind records, ideally measured on site."
+   },
+   "hasil": {
+    "id": "Jeneponto, data reanalisis ERA5 tiap 6 jam 2000 sampai 2024, bukan pengukuran lokasi: RMSE 0,0541 dan 0,0567 untuk dua komponen angin, pada data yang dinormalkan menurut makalah; belum diuji mengendalikan pembangkit.",
+    "en": "Jeneponto, 6-hourly ERA5 reanalysis 2000 to 2024, not site measurement: RMSE 0.0541 and 0.0567 for two wind components, on data normalised per the paper; not tested in plant control."
+   },
+   "nilai": 0.0541,
+   "satuan": {
+    "id": "RMSE komponen angin timur barat, skala dinormalkan",
+    "en": "RMSE of the east-west wind component, normalised scale"
+   },
+   "jenis_bukti": "simulasi",
+   "sumber": [
+    "hb39"
+   ]
+  },
+  {
+   "id": "kamera-langit",
+   "nama": {
+    "id": "Kamera langit untuk prakiraan awan",
+    "en": "Sky imager cloud forecasting"
+   },
+   "tingkat": "tersier",
+   "cara": {
+    "id": "Kamera memantau awan agar cadangan disiapkan sebelum keluaran surya turun.",
+    "en": "A sky camera watches clouds so reserve is ready before solar drops."
+   },
+   "butuh_data": {
+    "id": "Citra langit dan data daya.",
+    "en": "Sky images and power data."
+   },
+   "hasil": {
+    "id": "Uji lapangan tambang Agnew: manfaat tidak nyata karena baterai sudah cukup dan porsi surya kecil.",
+    "en": "Agnew mine field result: no significant benefit because storage was adequate and solar share small."
+   },
+   "nilai": null,
+   "satuan": null,
+   "jenis_bukti": "lapangan",
+   "sumber": [
+    "hb29"
+   ]
+  },
+  {
+   "id": "penguatan",
+   "nama": {
+    "id": "Pembelajaran penguatan",
+    "en": "Reinforcement learning"
+   },
+   "tingkat": "tersier",
+   "cara": {
+    "id": "Agen belajar kebijakan dispatch dari lingkungan tiruan.",
+    "en": "An agent learns a dispatch policy in a simulated environment."
+   },
+   "butuh_data": {
+    "id": "Riwayat beban, cuaca, harga, dan model tiruan sistem.",
+    "en": "Load, weather, price history and a system model."
+   },
+   "hasil": {
+    "id": "Simulasi: biaya operasi 9,55% lebih rendah daripada kendali prediktif pembanding.",
+    "en": "Simulation: 9.55% lower operating cost than the predictive control benchmark."
+   },
+   "nilai": 9.55,
+   "satuan": {
+    "id": "persen penurunan biaya terhadap kendali prediktif",
+    "en": "percent cost reduction against predictive control"
+   },
+   "jenis_bukti": "simulasi",
+   "sumber": [
+    "hb40"
+   ]
+  },
+  {
+   "id": "kelola-beban",
+   "nama": {
+    "id": "Pengelolaan dan pembuangan beban",
+    "en": "Load management and dump load"
+   },
+   "tingkat": "sekunder",
+   "cara": {
+    "id": "Pembatas energi per rumah, pelepasan beban, resistor buang, dan roda gila menjaga keseimbangan.",
+    "en": "Household energy limiters, load shedding, dump resistors and flywheels keep balance."
+   },
+   "butuh_data": {
+    "id": "Daya tiap beban atau penyulang, isi baterai.",
+    "en": "Load or feeder power, state of charge."
+   },
+   "hasil": {
+    "id": "Flinders: tanpa diesel hingga sekitar 100 jam beruntun. Catatan MENTARI: pembatas 400 sampai 600 Wh per hari tidak menyerap kelebihan daya.",
+    "en": "Flinders: zero diesel for up to about 100 continuous hours. MENTARI notes 400 to 600 Wh per day limiters leave surplus unused."
+   },
+   "nilai": 100,
+   "satuan": {
+    "id": "jam tanpa diesel beruntun, Flinders",
+    "en": "continuous diesel-free hours, Flinders"
+   },
+   "jenis_bukti": "lapangan",
+   "sumber": [
+    "hb22",
+    "hb18"
+   ]
+  }
+ ],
+ "kasus_indonesia": [
+  {
+   "id": "pandansimo",
+   "nama": "PLTH Pantai Baru Pandansimo",
+   "lokasi": {
+    "id": "Bantul",
+    "en": "Bantul"
+   },
+   "prov": "DI Yogyakarta",
+   "lat": -7.987,
+   "lng": 110.222,
+   "susunan": {
+    "surya_kw": 34,
+    "angin_kw": 56,
+    "baterai_kwh": 201.6,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": 2011,
+   "status": "terpasang, kinerja belum maksimal menurut laman 2017",
+   "hasil": {
+    "id": "Menurut ESDM 2017: sekitar 90 kW, 56 kW dari 34 kincir, total kebutuhan 22,5 kW; optimalisasi angin baru 30%, surya hingga 80%. Angka surya dan baterai dihitung dari sumber. Studi 2014 mencatat tahap sebelumnya 17 kW surya dan 45 kW angin; angka biaya studi itu hasil simulasi.",
+    "en": "Per the energy ministry in 2017: about 90 kW, 56 kW from 34 turbines, 22.5 kW total demand; wind optimisation only 30%, solar up to 80%. Solar and battery figures are derived. A 2014 study lists an earlier 17 kW solar and 45 kW wind; its cost figures are simulated."
+   },
+   "pelajaran": {
+    "id": "Udara bergaram mengorosi bilah dan rumah generator, petir pernah merusak inverter, dan pengelola berganti beberapa kali.",
+    "en": "Salt air corroded blades and generator casings, lightning once damaged an inverter, and management changed hands several times."
+   },
+   "sumber": [
+    "hb1",
+    "hb2"
+   ]
+  },
+  {
+   "id": "suana",
+   "nama": "PLTS dan baterai Suana, Nusa Penida",
+   "lokasi": {
+    "id": "Desa Suana, Klungkung",
+    "en": "Suana village, Klungkung"
+   },
+   "prov": "Bali",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 3500,
+    "angin_kw": 0,
+    "baterai_kwh": 3000,
+    "diesel_kw": null,
+    "hidro_kw": 0
+   },
+   "tahun": 2022,
+   "status": "terpasang",
+   "hasil": {
+    "id": "3,5 MWac surya terpadu dengan diesel. Kapasitas baterai berbeda antar sumber: 3 MWh menurut pemasok (2022), 1,8 MWh menurut berita 2025. Produksi 6.779 MWh per tahun adalah perkiraan pemasok.",
+    "en": "3.5 MWac solar integrated with diesel. Sources differ on storage: 3 MWh per the supplier (2022), 1.8 MWh per a 2025 report. 6,779 MWh a year is a supplier estimate."
+   },
+   "pelajaran": {
+    "id": "Baterai meredam naik turun surya dan membantu genset berbagi beban.",
+    "en": "The battery smooths solar swings and helps generators share load."
+   },
+   "sumber": [
+    "hb3",
+    "hb4",
+    "hb51"
+   ]
+  },
+  {
+   "id": "suana-baru",
+   "nama": "PLTS hibrida dan baterai Nusa Penida tahap baru",
+   "lokasi": {
+    "id": "Desa Suana, Klungkung",
+    "en": "Suana village, Klungkung"
+   },
+   "prov": "Bali",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 4500,
+    "angin_kw": 0,
+    "baterai_kwh": 9000,
+    "diesel_kw": null,
+    "hidro_kw": 0
+   },
+   "tahun": 2026,
+   "status": "dibangun",
+   "hasil": {
+    "id": "4,5 MW surya, baterai LFP 9 MWh, pengelola energi dan SCADA; beban puncak pulau 18 MW.",
+    "en": "4.5 MW solar, 9 MWh LFP storage, EMS and SCADA; island peak load 18 MW."
+   },
+   "pelajaran": {
+    "id": "Pertumbuhan beban menuntut perluasan bertahap.",
+    "en": "Load growth calls for staged expansion."
+   },
+   "sumber": [
+    "hb5"
+   ]
+  },
+  {
+   "id": "puncak-mundi",
+   "nama": "Turbin angin Puncak Mundi",
+   "lokasi": {
+    "id": "Nusa Penida",
+    "en": "Nusa Penida"
+   },
+   "prov": "Bali",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": null,
+    "angin_kw": 160,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": 2006,
+   "status": "berhenti",
+   "hasil": {
+    "id": "Dua turbin hingga 80 kW tersambung jaringan bersama diesel sejak 2006, menghasilkan 164,7 MWh sampai September 2007. Tulisan perjalanan 2020 menyebutnya hanya beroperasi sekitar setahun lalu mangkrak.",
+    "en": "Two turbines of up to 80 kW on the grid with diesel from 2006, producing 164.7 MWh by September 2007. A 2020 travel article says they ran about a year and then sat idle."
+   },
+   "pelajaran": {
+    "id": "Pemilik dan anggaran perawatan perlu siap sejak awal; keterangan terbengkalai berasal dari satu tulisan perjalanan.",
+    "en": "Ownership and an upkeep budget need to be ready from the start; the idle report rests on a single travel article."
+   },
+   "sumber": [
+    "hb6",
+    "hb7"
+   ]
+  },
+  {
+   "id": "baron",
+   "nama": "PLTH Baron Technopark",
+   "lokasi": {
+    "id": "Gunungkidul",
+    "en": "Gunungkidul"
+   },
+   "prov": "DI Yogyakarta",
+   "lat": -8.132,
+   "lng": 110.544,
+   "susunan": {
+    "surya_kw": 36,
+    "angin_kw": 5,
+    "baterai_kwh": 288,
+    "diesel_kw": 20,
+    "hidro_kw": null
+   },
+   "tahun": null,
+   "status": "terpasang, turbin bermasalah",
+   "hasil": {
+    "id": "Studi 2024 mencatat turbin angin tidak berfungsi dengan baik. Angka biaya dalam studi itu hasil optimasi simulasi.",
+    "en": "A 2024 study notes the wind generator was not functioning properly. Its cost figures come from simulated optimisation."
+   },
+   "pelajaran": {
+    "id": "Turbin kecil perlu pemantauan dan suku cadang.",
+    "en": "Small turbines need monitoring and spares."
+   },
+   "sumber": [
+    "hb8"
+   ]
+  },
+  {
+   "id": "nemberala",
+   "nama": "Sistem hibrida Nemberala",
+   "lokasi": {
+    "id": "Rote",
+    "en": "Rote"
+   },
+   "prov": "Nusa Tenggara Timur",
+   "lat": -10.884,
+   "lng": 122.83,
+   "susunan": {
+    "surya_kw": 40,
+    "angin_kw": 40,
+    "baterai_kwh": 700,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": 2008,
+   "status": "terpasang pada 2008, kondisi kini tidak diketahui",
+   "hasil": {
+    "id": "Sekitar 300 rumah, beroperasi sejak Maret 2008, diesel 135 kVA. Kenaikan layanan 12 ke 24 jam dan biaya US$0,55 per kWh (US$0,514 di isi makalah) adalah perkiraan simulasi.",
+    "en": "About 300 households, operating since March 2008, with 135 kVA diesel. The 12 to 24 hour service and US$0.55 per kWh (US$0.514 in the paper body) are simulation expectations."
+   },
+   "pelajaran": {
+    "id": "Hasil lapangan jangka panjang tidak ditemukan.",
+    "en": "No long-term field results were found."
+   },
+   "sumber": [
+    "hb9"
+   ]
+  },
+  {
+   "id": "kamanggih",
+   "nama": "Turbin angin desa Kamanggih",
+   "lokasi": {
+    "id": "Sumba Timur",
+    "en": "East Sumba"
+   },
+   "prov": "Nusa Tenggara Timur",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": null,
+    "angin_kw": 10,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": null,
+   "status": "beroperasi per 2015, kondisi kini tidak diketahui",
+   "hasil": {
+    "id": "20 turbin 500 W melayani sekitar 20 rumah; sumber hanya menyebut angin.",
+    "en": "Twenty 500 W turbines serving about 20 houses; the source describes wind only."
+   },
+   "pelajaran": {
+    "id": "Turbin sangat kecil cocok untuk beban rumah tangga ringan.",
+    "en": "Very small turbines suit light household loads."
+   },
+   "sumber": [
+    "hb10"
+   ]
+  },
+  {
+   "id": "rengit",
+   "nama": "Technopark energi hijau Pulau Rengit",
+   "lokasi": {
+    "id": "Belitung",
+    "en": "Belitung"
+   },
+   "prov": "Kepulauan Bangka Belitung",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 78,
+    "angin_kw": null,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": 2026,
+   "status": "terpasang, masih dievaluasi",
+   "hasil": {
+    "id": "Surya 78 kWp, baterai, turbin angin, dan sel bahan bakar hidrogen; layanan naik dari 12 ke 24 jam untuk sekitar 44 sampai 45 keluarga. Penurunan biaya pokok Rp16.700 ke Rp12.300 per kWh adalah klaim PLN.",
+    "en": "78 kWp solar, battery, wind turbine and hydrogen fuel cell; service rose from 12 to 24 hours for about 44 to 45 households. The drop from Rp16,700 to Rp12,300 per kWh is a PLN claim."
+   },
+   "pelajaran": {
+    "id": "Keandalan 24 jam masih perlu dibuktikan lewat pemantauan.",
+    "en": "Round-the-clock reliability still needs monitoring evidence."
+   },
+   "sumber": [
+    "hb11",
+    "hb12"
+   ]
+  },
+  {
+   "id": "berau",
+   "nama": "PLTS hibrida tiga desa Berau",
+   "lokasi": {
+    "id": "Merabu, Long Beliu, Teluk Sumbang",
+    "en": "Merabu, Long Beliu, Teluk Sumbang"
+   },
+   "prov": "Kalimantan Timur",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 1200,
+    "angin_kw": 0,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": 30
+   },
+   "tahun": 2018,
+   "status": "diresmikan 2018, kondisi kini tidak diketahui",
+   "hasil": {
+    "id": "Surya 1,2 MWp, baterai, mikrohidro 30 kW, dan genset untuk 400 rumah dan 41 fasilitas umum.",
+    "en": "1.2 MWp solar, battery, 30 kW micro-hydro and generator for 400 houses and 41 public facilities."
+   },
+   "pelajaran": {
+    "id": "Pengelolaan diserahkan ke perusahaan listrik kampung.",
+    "en": "Operation was handed to village power companies."
+   },
+   "sumber": [
+    "hb13"
+   ]
+  },
+  {
+   "id": "palue",
+   "nama": "PLTS komunal Palue",
+   "lokasi": {
+    "id": "Sikka",
+    "en": "Sikka"
+   },
+   "prov": "Nusa Tenggara Timur",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 760,
+    "angin_kw": 0,
+    "baterai_kwh": 1680,
+    "diesel_kw": 0,
+    "hidro_kw": 0
+   },
+   "tahun": 2021,
+   "status": "terpasang, gagal melayani 24 jam",
+   "hasil": {
+    "id": "Tanpa diesel; beban puncak malam naik lebih dari 600% dalam enam bulan pertama dan layanan 24 jam gagal. Perbaikan dengan baterai 2.800 kWh dan diesel 190 kW baru usulan simulasi.",
+    "en": "No diesel; night peak load rose by more than 600% in the first six months and 24 hour supply failed. The fix with 2,800 kWh storage and 190 kW diesel is only a simulated proposal."
+   },
+   "pelajaran": {
+    "id": "Rancang untuk pertumbuhan permintaan dan siapkan cadangan.",
+    "en": "Design for demand growth and keep a backup."
+   },
+   "sumber": [
+    "hb14"
+   ]
+  },
+  {
+   "id": "wawama",
+   "nama": "PLTS hibrida Wawama, Morotai",
+   "lokasi": {
+    "id": "Morotai",
+    "en": "Morotai"
+   },
+   "prov": "Maluku Utara",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 350,
+    "angin_kw": null,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": 2016,
+   "status": "diresmikan 2016, kondisi kini tidak diketahui",
+   "hasil": {
+    "id": "350 kW surya mendukung PLTD Daruba.",
+    "en": "350 kW solar supporting the Daruba diesel plant."
+   },
+   "pelajaran": {
+    "id": "Surya dapat ditambahkan ke jaringan diesel yang ada.",
+    "en": "Solar can be added to an existing diesel grid."
+   },
+   "sumber": [
+    "hb15"
+   ]
+  },
+  {
+   "id": "messah",
+   "nama": "PLTS dan baterai Pulau Messah",
+   "lokasi": {
+    "id": "Manggarai Barat",
+    "en": "West Manggarai"
+   },
+   "prov": "Nusa Tenggara Timur",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 530,
+    "angin_kw": null,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": null,
+   "status": "beroperasi",
+   "hasil": {
+    "id": "530 kWp dengan baterai untuk sekitar 2.180 warga; sumber tidak menyebut angin atau diesel.",
+    "en": "530 kWp with storage for about 2,180 residents; the source mentions neither wind nor diesel."
+   },
+   "pelajaran": {
+    "id": "Pulau kecil dapat dilayani surya berbaterai; kapasitas baterai tidak diterbitkan.",
+    "en": "Small islands can be served by solar with storage; battery size not published."
+   },
+   "sumber": [
+    "hb16"
+   ]
+  }
+ ],
+ "kasus_dunia": [
+  {
+   "id": "king-island",
+   "nama": "King Island Renewable Energy Integration Project",
+   "lokasi": {
+    "id": "Tasmania",
+    "en": "Tasmania"
+   },
+   "negara": "Australia",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 100,
+    "angin_kw": 2450,
+    "baterai_kwh": 1600,
+    "diesel_kw": 6000,
+    "hidro_kw": 0
+   },
+   "tahun": null,
+   "status": "beroperasi",
+   "hasil": {
+    "id": "Dirancang memasok lebih dari 65% kebutuhan tahunan dari energi terbarukan (target pengembang); pada November 2015 pernah hampir 33 jam 100% terbarukan. Ada roda gila dan resistor dinamis.",
+    "en": "Designed to supply over 65% of annual demand from renewables (developer target); in November 2015 it ran nearly 33 hours at 100%. Uses a flywheel and dynamic resistor."
+   },
+   "pelajaran": {
+    "id": "Baterai aliran yang dipasang 2003 gagal dan diganti; integrasi angin ditopang baterai, roda gila, dan resistor.",
+    "en": "The flow battery installed in 2003 failed and was replaced; wind integration relies on a battery, flywheel and resistor."
+   },
+   "sumber": [
+    "hb19",
+    "hb20",
+    "hb21",
+    "hb50"
+   ]
+  },
+  {
+   "id": "flinders",
+   "nama": "Flinders Island Hybrid Energy Hub",
+   "lokasi": {
+    "id": "Tasmania",
+    "en": "Tasmania"
+   },
+   "negara": "Australia",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 200,
+    "angin_kw": 900,
+    "baterai_kwh": 266,
+    "diesel_kw": null,
+    "hidro_kw": 0
+   },
+   "tahun": null,
+   "status": "beroperasi",
+   "hasil": {
+    "id": "Porsi terbarukan hingga 60%, tanpa diesel sekitar separuh tahun; resistor 1,5 MW dan diesel-UPS roda gila 850 kVA.",
+    "en": "Up to 60% renewable, diesel off about half the year; 1.5 MW resistor and 850 kVA flywheel diesel-UPS."
+   },
+   "pelajaran": {
+    "id": "Baterai, roda gila, dan resistor dirancang modular agar banyak pengujian bisa dilakukan di pabrik; pengendali otomatis menjadi kunci.",
+    "en": "Battery, flywheel and resistor were designed as modules so much commissioning could happen in the factory; the automated controller was key."
+   },
+   "sumber": [
+    "hb22"
+   ]
+  },
+  {
+   "id": "el-hierro",
+   "nama": "Gorona del Viento",
+   "lokasi": {
+    "id": "Kepulauan Canaria",
+    "en": "Canary Islands"
+   },
+   "negara": "Spanyol",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 0,
+    "angin_kw": 11500,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": null
+   },
+   "tahun": 2014,
+   "status": "beroperasi",
+   "hasil": {
+    "id": "Angin dan pompa air; 43,7% terbarukan pada 2024, 1.049 jam 100% pada 2025.",
+    "en": "Wind and pumped hydro; 43.7% renewable in 2024, 1,049 hours at 100% in 2025."
+   },
+   "pelajaran": {
+    "id": "Penyimpanan air tidak cukup sepanjang tahun; surya dan baterai masih rencana.",
+    "en": "Water storage does not cover the whole year; solar and batteries are still planned."
+   },
+   "sumber": [
+    "hb23",
+    "hb24"
+   ]
+  },
+  {
+   "id": "tau",
+   "nama": "Microgrid Ta'u",
+   "lokasi": {
+    "id": "Samoa Amerika",
+    "en": "American Samoa"
+   },
+   "negara": "Amerika Serikat",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 1400,
+    "angin_kw": 0,
+    "baterai_kwh": 6000,
+    "diesel_kw": null,
+    "hidro_kw": 0
+   },
+   "tahun": 2016,
+   "status": "dipasang 2016, data kinerja lanjutan tidak ditemukan",
+   "hasil": {
+    "id": "Surya 1,4 MW dan baterai 6 MWh; penghematan sekitar 110.000 galon per tahun adalah klaim pembuat.",
+    "en": "1.4 MW solar and 6 MWh storage; about 110,000 gallons a year saved is a maker claim."
+   },
+   "pelajaran": {
+    "id": "Baterai besar dipasang agar beban kecil dapat dilayani surya; hasil operasinya belum terverifikasi.",
+    "en": "Large storage was installed so solar could serve a small load; operating results are unverified."
+   },
+   "sumber": [
+    "hb25"
+   ]
+  },
+  {
+   "id": "graciosa",
+   "nama": "Graciosa Hybrid Renewable Power Plant",
+   "lokasi": {
+    "id": "Azores",
+    "en": "Azores"
+   },
+   "negara": "Portugal",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 1000,
+    "angin_kw": 4500,
+    "baterai_kwh": 3200,
+    "diesel_kw": null,
+    "hidro_kw": 0
+   },
+   "tahun": null,
+   "status": "beroperasi per 2021",
+   "hasil": {
+    "id": "Porsi terbarukan 15% menjadi 65% dan lebih dari 52 hari 100% pada tahun pertama (klaim pemasok).",
+    "en": "Renewable share from 15% to 65% and over 52 days at 100% in year one (supplier claim)."
+   },
+   "pelajaran": {
+    "id": "Baterai 6 MW dan pengelola energi memungkinkan mesin diesel dimatikan.",
+    "en": "A 6 MW battery and controller let engines shut down."
+   },
+   "sumber": [
+    "hb26"
+   ]
+  },
+  {
+   "id": "kodiak",
+   "nama": "Kodiak Electric Association",
+   "lokasi": {
+    "id": "Alaska",
+    "en": "Alaska"
+   },
+   "negara": "Amerika Serikat",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 0,
+    "angin_kw": 9000,
+    "baterai_kwh": null,
+    "diesel_kw": null,
+    "hidro_kw": 30000
+   },
+   "tahun": 2014,
+   "status": "beroperasi",
+   "hasil": {
+    "id": "Lebih dari 99% terbarukan sejak 2014: hidro sekitar 30 MW, angin 9 MW, baterai 3 MW, dan dua roda gila.",
+    "en": "Over 99% renewable since 2014: about 30 MW hydro, 9 MW wind, 3 MW battery and two flywheels."
+   },
+   "pelajaran": {
+    "id": "Hidro yang dapat diatur menjadi penopang; roda gila menangani lonjakan derek 2 MW.",
+    "en": "Dispatchable hydro is the backbone; flywheels absorb a 2 MW crane."
+   },
+   "sumber": [
+    "hb27",
+    "hb28"
+   ]
+  },
+  {
+   "id": "agnew",
+   "nama": "Microgrid tambang emas Agnew",
+   "lokasi": {
+    "id": "Australia Barat",
+    "en": "Western Australia"
+   },
+   "negara": "Australia",
+   "lat": null,
+   "lng": null,
+   "susunan": {
+    "surya_kw": 4000,
+    "angin_kw": 18000,
+    "baterai_kwh": 4000,
+    "diesel_kw": 3200,
+    "hidro_kw": 0
+   },
+   "tahun": 2020,
+   "status": "beroperasi",
+   "hasil": {
+    "id": "Angin 18 MW, surya 4 MW, baterai 13 MW/4 MWh, mesin gas 18 MW dan diesel cadangan; porsi terbarukan 54,6% setahun (Juli 2020 sampai Juni 2021), bulanan 47 sampai 59%.",
+    "en": "18 MW wind, 4 MW solar, 13 MW/4 MWh battery, 18 MW gas engines and backup diesel; 54.6% renewable over July 2020 to June 2021, 47 to 59% by month."
+   },
+   "pelajaran": {
+    "id": "Prakiraan awan tidak memberi manfaat berarti dan pelepasan beban belum pernah dipakai, menurut laporan akhir.",
+    "en": "Cloud forecasting gave no significant benefit and load shedding had never been triggered, per the final report."
+   },
+   "sumber": [
+    "hb29",
+    "hb30"
+   ]
+  }
+ ],
+ "saling_isi": [
+  {
+   "wilayah": {
+    "id": "Sumba bagian selatan timur",
+    "en": "Sumba"
+   },
+   "prov": "Nusa Tenggara Timur",
+   "surya_bulan": [
+    0.98,
+    1.01,
+    1.01,
+    0.97,
+    0.89,
+    0.83,
+    0.88,
+    1.01,
+    1.12,
+    1.17,
+    1.13,
+    1.01
+   ],
+   "angin_bulan": [
+    0.96,
+    0.92,
+    0.75,
+    0.93,
+    1.17,
+    1.32,
+    1.34,
+    1.27,
+    1.09,
+    0.9,
+    0.67,
+    0.69
+   ],
+   "korelasi": -0.61,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Rote",
+    "en": "Rote"
+   },
+   "prov": "Nusa Tenggara Timur",
+   "surya_bulan": [
+    0.94,
+    0.99,
+    0.96,
+    1.0,
+    0.91,
+    0.84,
+    0.9,
+    1.02,
+    1.13,
+    1.17,
+    1.16,
+    0.99
+   ],
+   "angin_bulan": [
+    1.0,
+    0.97,
+    0.77,
+    0.95,
+    1.23,
+    1.39,
+    1.34,
+    1.19,
+    0.94,
+    0.83,
+    0.68,
+    0.71
+   ],
+   "korelasi": -0.68,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Jeneponto",
+    "en": "Jeneponto"
+   },
+   "prov": "Sulawesi Selatan",
+   "surya_bulan": [
+    0.84,
+    0.89,
+    0.97,
+    0.99,
+    0.96,
+    0.9,
+    0.97,
+    1.12,
+    1.22,
+    1.2,
+    1.08,
+    0.86
+   ],
+   "angin_bulan": [
+    1.2,
+    1.09,
+    0.87,
+    0.73,
+    0.91,
+    1.09,
+    1.22,
+    1.24,
+    1.12,
+    0.92,
+    0.69,
+    0.9
+   ],
+   "korelasi": -0.06,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Sidrap",
+    "en": "Sidrap"
+   },
+   "prov": "Sulawesi Selatan",
+   "surya_bulan": [
+    0.97,
+    1.01,
+    1.03,
+    1.01,
+    0.96,
+    0.88,
+    0.9,
+    1.01,
+    1.11,
+    1.12,
+    1.05,
+    0.95
+   ],
+   "angin_bulan": [
+    1.11,
+    1.0,
+    0.89,
+    0.81,
+    0.96,
+    1.1,
+    1.22,
+    1.24,
+    1.1,
+    0.88,
+    0.74,
+    0.96
+   ],
+   "korelasi": -0.41,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Pesisir Bantul",
+    "en": "Bantul coast"
+   },
+   "prov": "DI Yogyakarta",
+   "surya_bulan": [
+    0.93,
+    0.91,
+    0.95,
+    0.98,
+    0.97,
+    0.94,
+    0.98,
+    1.1,
+    1.17,
+    1.12,
+    1.02,
+    0.92
+   ],
+   "angin_bulan": [
+    0.94,
+    0.88,
+    0.78,
+    0.87,
+    1.06,
+    1.12,
+    1.21,
+    1.22,
+    1.15,
+    1.03,
+    0.91,
+    0.84
+   ],
+   "korelasi": 0.55,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Sukabumi selatan",
+    "en": "South Sukabumi"
+   },
+   "prov": "Jawa Barat",
+   "surya_bulan": [
+    0.99,
+    0.98,
+    1.0,
+    0.99,
+    0.95,
+    0.92,
+    0.95,
+    1.09,
+    1.13,
+    1.08,
+    0.97,
+    0.95
+   ],
+   "angin_bulan": [
+    0.98,
+    0.93,
+    0.84,
+    0.77,
+    0.88,
+    0.95,
+    1.14,
+    1.23,
+    1.26,
+    1.15,
+    0.97,
+    0.9
+   ],
+   "korelasi": 0.7,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Tanah Laut",
+    "en": "Tanah Laut"
+   },
+   "prov": "Kalimantan Selatan",
+   "surya_bulan": [
+    0.92,
+    0.94,
+    1.0,
+    1.02,
+    1.01,
+    0.95,
+    0.99,
+    1.1,
+    1.11,
+    1.05,
+    1.0,
+    0.91
+   ],
+   "angin_bulan": [
+    1.04,
+    0.9,
+    0.78,
+    0.72,
+    0.92,
+    1.05,
+    1.22,
+    1.31,
+    1.26,
+    1.05,
+    0.79,
+    0.96
+   ],
+   "korelasi": 0.43,
+   "sumber": [
+    "hb46"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Nusa Penida",
+    "en": "Nusa Penida"
+   },
+   "prov": "Bali",
+   "surya_bulan": [
+    0.95,
+    0.98,
+    0.99,
+    0.99,
+    0.93,
+    0.89,
+    0.91,
+    1.03,
+    1.14,
+    1.17,
+    1.09,
+    0.94
+   ],
+   "angin_bulan": [
+    0.95,
+    0.86,
+    0.74,
+    0.8,
+    1.03,
+    1.15,
+    1.23,
+    1.26,
+    1.19,
+    1.06,
+    0.87,
+    0.85
+   ],
+   "korelasi": 0.07,
+   "sumber": [
+    "hb46"
+   ]
+  }
+ ],
+ "param": {
+  "capex_surya_usd_kw": {
+   "nilai": 1000,
+   "min": 1000,
+   "maks": 1200,
+   "satuan": {
+    "id": "USD per kW",
+    "en": "USD per kW"
+   },
+   "dasar": {
+    "id": "Katalog 2024, tahun dasar 2023: darat 1,0 juta, industri 1,1, atap 1,2 juta USD per MW. Pulau terpencil bisa jauh lebih mahal.",
+    "en": "2024 catalogue, 2023 base: ground 1.0, industrial 1.1, rooftop 1.2 million USD per MW. Remote islands can cost much more."
+   },
+   "bukti": "resmi",
+   "sumber": [
+    "hb42"
+   ]
+  },
+  "capex_angin_usd_kw": {
+   "nilai": 4200,
+   "min": 1700,
+   "maks": 4200,
+   "satuan": {
+    "id": "USD per kW",
+    "en": "USD per kW"
+   },
+   "dasar": {
+    "id": "Angin darat kecil (contoh 13 MW) 4,2 juta; besar (70 MW) 1,7 juta USD per MW. Turbin di bawah 1 MW tidak tercakup.",
+    "en": "Small onshore wind (13 MW case) 4.2 million; large (70 MW) 1.7 million USD per MW. Sub-MW turbines not covered."
+   },
+   "bukti": "resmi",
+   "sumber": [
+    "hb42"
+   ]
+  },
+  "capex_baterai_usd_kwh": {
+   "nilai": 470,
+   "min": 230,
+   "maks": 470,
+   "satuan": {
+    "id": "USD per kWh",
+    "en": "USD per kWh"
+   },
+   "dasar": {
+    "id": "Ion litium 0,47 juta USD per MWh; batas bawah adalah proyeksi 2050.",
+    "en": "Lithium-ion 0.47 million USD per MWh; the low bound is the 2050 projection."
+   },
+   "bukti": "resmi",
+   "sumber": [
+    "hb42"
+   ]
+  },
+  "capex_kendali_usd": {
+   "nilai": 155000,
+   "min": 6200,
+   "maks": 470000,
+   "satuan": {
+    "id": "USD per MW pembangkit terdistribusi",
+    "en": "USD per MW of distributed resources"
+   },
+   "dasar": {
+    "id": "Rata-rata dan rentang pengendali microgrid Amerika Serikat, 2018; bukan harga Indonesia dan bukan per proyek.",
+    "en": "US microgrid controller mean and range, 2018; not an Indonesian price and not per project."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "hb43"
+   ]
+  },
+  "opex_persen": {
+   "nilai": 1.5,
+   "min": 0.75,
+   "maks": 2.4,
+   "satuan": {
+    "id": "persen capex per tahun",
+    "en": "percent of capex per year"
+   },
+   "dasar": {
+    "id": "Hitungan kami dari biaya operasi tetap: surya 0,75%, diesel 1,0%, angin kecil 2,0%, angin besar 2,4%. Nilai tengah dipilih sebagai asumsi.",
+    "en": "Our ratio of fixed O&M to capex: solar 0.75%, diesel 1.0%, small wind 2.0%, large wind 2.4%. The central value is an assumption."
+   },
+   "bukti": "asumsi",
+   "sumber": [
+    "hb42"
+   ]
+  },
+  "diesel_liter_kwh": {
+   "nilai": 0.27,
+   "min": 0.255,
+   "maks": 0.316,
+   "satuan": {
+    "id": "liter per kWh",
+    "en": "litres per kWh"
+   },
+   "dasar": {
+    "id": "Konsumsi spesifik tiga ukuran genset Dulah Laut: 0,255, 0,271, 0,316.",
+    "en": "Specific fuel use of three Dulah Laut gensets: 0.255, 0.271, 0.316."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "hb41"
+   ]
+  },
+  "harga_solar_usd_liter": {
+   "nilai": 1.29,
+   "min": 1.29,
+   "maks": 1.37,
+   "satuan": {
+    "id": "USD per liter",
+    "en": "USD per litre"
+   },
+   "dasar": {
+    "id": "Dexlite Rp23.700 dan Pertamina Dex Rp25.200 eceran nonsubsidi 1 Desember 2026, dibagi kurs Rp18.426. Harga industri dan ongkos angkut pulau tidak termasuk.",
+    "en": "Retail non-subsidised Dexlite Rp23,700 and Pertamina Dex Rp25,200 on 1 December 2026 divided by Rp18,426. Excludes industrial pricing and island freight."
+   },
+   "bukti": "media",
+   "sumber": [
+    "hb44",
+    "hb45"
+   ]
+  },
+  "umur_tahun": {
+   "nilai": 27,
+   "min": 15,
+   "maks": 27,
+   "satuan": {
+    "id": "tahun",
+    "en": "years"
+   },
+   "dasar": {
+    "id": "Surya dan angin 27 tahun; baterai 15 tahun sehingga perlu diganti dalam umur proyek.",
+    "en": "Solar and wind 27 years; batteries 15 years so they need replacement within project life."
+   },
+   "bukti": "resmi",
+   "sumber": [
+    "hb42"
+   ]
+  },
+  "efisiensi_baterai": {
+   "nilai": 0.92,
+   "min": 0.92,
+   "maks": 0.936,
+   "satuan": {
+    "id": "pecahan bolak balik",
+    "en": "round-trip fraction"
+   },
+   "dasar": {
+    "id": "Katalog 92%; terukur 93,6% di Agnew.",
+    "en": "Catalogue 92%; 93.6% measured at Agnew."
+   },
+   "bukti": "resmi",
+   "sumber": [
+    "hb42",
+    "hb30"
+   ]
+  },
+  "kedalaman_pakai": {
+   "nilai": 0.8,
+   "min": 0.8,
+   "maks": 0.8,
+   "satuan": {
+    "id": "pecahan kapasitas",
+    "en": "fraction of capacity"
+   },
+   "dasar": {
+    "id": "Sekitar 80% menurut katalog.",
+    "en": "About 80% per the catalogue."
+   },
+   "bukti": "resmi",
+   "sumber": [
+    "hb42"
+   ]
+  },
+  "hemat_kendali_persen": {
+   "nilai": 10,
+   "min": 0,
+   "maks": 15,
+   "satuan": {
+    "id": "persen pengurangan porsi diesel",
+    "en": "percent reduction in diesel share"
+   },
+   "dasar": {
+    "id": "Dari simulasi Dulah Laut: strategi optimal mengurangi porsi diesel sekitar 10% relatif terhadap mode dasar, ikuti beban sekitar 15%, isi siklus justru lebih buruk.",
+    "en": "From the Dulah Laut simulation: optimised dispatch cuts diesel share about 10% relative to baseline, load following about 15%, cycle charging is worse."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "hb41"
+   ]
+  }
+ },
+ "rancang": [
+  {
+   "urut": 1,
+   "isi": {
+    "id": "Ukur beban per jam minimal satu tahun atau survei rinci, termasuk perkiraan pertumbuhan setelah listrik 24 jam.",
+    "en": "Measure hourly load for a year or survey carefully, including growth once power runs all day."
+   }
+  },
+  {
+   "urut": 2,
+   "isi": {
+    "id": "Ukur surya dan angin di lokasi; data satelit hanya untuk saringan awal.",
+    "en": "Measure sun and wind on site; satellite data is for screening only."
+   }
+  },
+  {
+   "urut": 3,
+   "isi": {
+    "id": "Tentukan sumber penopang: diesel, mikrohidro, atau baterai berinverter pembentuk jaringan.",
+    "en": "Choose the backbone: diesel, micro-hydro or a battery with grid-forming inverter."
+   }
+  },
+  {
+   "urut": 4,
+   "isi": {
+    "id": "Pilih sambungan AC, DC, atau gabungan sesuai jaringan yang sudah ada dan rencana perluasan.",
+    "en": "Pick AC, DC or mixed coupling from the existing grid and expansion plans."
+   }
+  },
+  {
+   "urut": 5,
+   "isi": {
+    "id": "Hitung ukuran dengan simulasi per jam dan uji kepekaan terhadap angin lemah, harga solar, dan beban naik.",
+    "en": "Size with hourly simulation and test low wind, fuel price and load growth."
+   }
+  },
+  {
+   "urut": 6,
+   "isi": {
+    "id": "Mulai dengan aturan dispatch yang sederhana dan teruji; kendali canggih ditambahkan setelah data terkumpul.",
+    "en": "Start with simple proven dispatch rules; add advanced control once data exists."
+   }
+  },
+  {
+   "urut": 7,
+   "isi": {
+    "id": "Rancang perlindungan petir, korosi garam, dan akses suku cadang.",
+    "en": "Design for lightning, salt corrosion and spare parts access."
+   }
+  },
+  {
+   "urut": 8,
+   "isi": {
+    "id": "Tetapkan operator terlatih, iuran, meter, dana ganti baterai, dan pemantauan jarak jauh sebelum serah terima.",
+    "en": "Fix trained operators, tariffs, metering, battery replacement fund and remote monitoring before handover."
+   }
+  }
+ ],
+ "gagal_karena": [
+  {
+   "isi": {
+    "id": "Korosi garam dan petir merusak bilah, generator, dan inverter.",
+    "en": "Salt corrosion and lightning damaged blades, generators and inverters."
+   },
+   "cegah": {
+    "id": "Pilih bahan tahan laut, penangkal petir, dan jadwal periksa.",
+    "en": "Use marine-grade parts, surge protection and inspections."
+   },
+   "sumber": [
+    "hb1"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Beban tumbuh melampaui rancangan.",
+    "en": "Load outgrew the design."
+   },
+   "cegah": {
+    "id": "Rancang bertahap, batasi beban puncak, siapkan cadangan.",
+    "en": "Design in stages, limit peaks and keep backup."
+   },
+   "sumber": [
+    "hb14",
+    "hb18"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Iuran macet dan operator bukan warga setempat.",
+    "en": "Fees failed and the operator was not local."
+   },
+   "cegah": {
+    "id": "Latih operator setempat dan sepakati iuran dengan badan usaha desa.",
+    "en": "Train local operators and agree fees with a village enterprise."
+   },
+   "sumber": [
+    "hb17",
+    "hb18"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Tenaga terampil berada di kota sehingga perawatan mahal.",
+    "en": "Skilled staff sit in cities, so upkeep is costly."
+   },
+   "cegah": {
+    "id": "Kontrak operasi beberapa tahun dan meter pintar untuk pantauan.",
+    "en": "Multi-year operation contracts and smart meters for monitoring."
+   },
+   "sumber": [
+    "hb18"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Turbin atau pembangkit kecil berhenti atau menurun setelah beberapa waktu.",
+    "en": "Small turbines or plants stopped or degraded after a while."
+   },
+   "cegah": {
+    "id": "Tetapkan pemilik aset dan anggaran perawatan sejak awal.",
+    "en": "Assign asset owner and maintenance budget at the start."
+   },
+   "sumber": [
+    "hb7",
+    "hb1"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Teknologi baterai yang belum matang gagal.",
+    "en": "An immature battery technology failed."
+   },
+   "cegah": {
+    "id": "Pilih teknologi berrekam jejak dengan jaminan pemasok.",
+    "en": "Choose proven technology with supplier guarantees."
+   },
+   "sumber": [
+    "hb21"
+   ]
+  }
+ ],
+ "pemain": [
+  {
+   "nama": "PT PLN (Persero)",
+   "peran": {
+    "id": "Pemilik dan operator sistem pulau",
+    "en": "Owner and operator of island systems"
+   },
+   "negara": "Indonesia",
+   "url": "https://rri.co.id/regional/2673939/pln-resmikan-ekosistem-energi-hijau-di-pulau-rengit",
+   "sumber": [
+    "hb11"
+   ]
+  },
+  {
+   "nama": "PT PLN Indonesia Power",
+   "peran": {
+    "id": "Pengembang PLTS hibrida Nusa Penida",
+    "en": "Developer of Nusa Penida hybrid solar"
+   },
+   "negara": "Indonesia",
+   "url": "https://industri.kontan.co.id/news/pln-indonesia-power-bangun-plts-hybrid-45-mw-dan-bess-9-mwh-di-nusa-penida",
+   "sumber": [
+    "hb5"
+   ]
+  },
+  {
+   "nama": "PT Surya Energi Indotama",
+   "peran": {
+    "id": "Mitra pelaksana microgrid Nusa Penida",
+    "en": "Delivery partner for the Nusa Penida microgrid"
+   },
+   "negara": "Indonesia",
+   "url": "https://www.hitachienergy.com/at/de/news-and-events/features/2022/12/hitachi-energy-s-microgrid-powers-nusa-penida-island-and-g20-summit-in-bali",
+   "sumber": [
+    "hb3"
+   ]
+  },
+  {
+   "nama": "IBEKA",
+   "peran": {
+    "id": "Mikrohidro, surya, angin dengan kepemilikan komunitas",
+    "en": "Micro-hydro, solar, wind with community ownership"
+   },
+   "negara": "Indonesia",
+   "url": "https://www.ibeka.or.id",
+   "sumber": [
+    "hb49"
+   ]
+  },
+  {
+   "nama": "BRIN (pelanjut BPPT)",
+   "peran": {
+    "id": "Riset sistem hibrida",
+    "en": "Hybrid system research"
+   },
+   "negara": "Indonesia",
+   "url": "https://karya.brin.go.id/12373/1/310.pdf",
+   "sumber": [
+    "hb9"
+   ]
+  },
+  {
+   "nama": "Hitachi Energy",
+   "peran": {
+    "id": "Pemasok baterai dan pengendali microgrid",
+    "en": "Battery and microgrid control supplier"
+   },
+   "negara": "Swiss",
+   "url": "https://www.hitachienergy.com/at/de/news-and-events/features/2022/12/hitachi-energy-s-microgrid-powers-nusa-penida-island-and-g20-summit-in-bali",
+   "sumber": [
+    "hb3"
+   ]
+  },
+  {
+   "nama": "Hydro Tasmania",
+   "peran": {
+    "id": "Operator sistem hibrida pulau",
+    "en": "Island hybrid system operator"
+   },
+   "negara": "Australia",
+   "url": "https://www.hydro.com.au/our-energy-system/our-power-stations/bass-strait-islands",
+   "sumber": [
+    "hb20"
+   ]
+  },
+  {
+   "nama": "Wartsila",
+   "peran": {
+    "id": "Pemasok penyimpanan dan pengendali pembangkit",
+    "en": "Storage and plant controller supplier"
+   },
+   "negara": "Finlandia",
+   "url": "https://www.wartsila.com/docs/default-source/power-plants-documents/downloads/reference-sheets/graciosa-island-grid.pdf",
+   "sumber": [
+    "hb26"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Tidak ditemukan hasil lapangan terukur untuk kendali fuzzy, prediktif, atau pembelajaran penguatan pada pembangkit hibrida di Indonesia.",
+   "en": "No measured field results found for fuzzy, predictive or reinforcement learning control of hybrid plants in Indonesia."
+  },
+  {
+   "id": "Wakatobi: hanya ditemukan jejak studi kelayakan yang tidak dapat dibuka; tidak dimasukkan sebagai kasus terpasang.",
+   "en": "Wakatobi: only a feasibility study trace that could not be opened; not listed as an installed case."
+  },
+  {
+   "id": "Kapasitas turbin angin dan baterai Rengit tidak disebut di laman yang dibaca.",
+   "en": "Rengit wind and battery capacities are not stated in the pages read."
+  },
+  {
+   "id": "Biaya pengendali hanya tersedia dari Amerika Serikat; harga solar industri dan ongkos angkut pulau tidak ditemukan.",
+   "en": "Controller cost is US only; industrial diesel price and island freight were not found."
+  },
+  {
+   "id": "Pola bulanan surya dan angin adalah hitungan kami dari reanalisis NASA yang kasar, bukan pengukuran lokasi; daya angin berayun jauh lebih besar daripada kecepatannya.",
+   "en": "Monthly solar and wind patterns are our calculation from coarse NASA reanalysis, not site measurement; wind power swings far more than speed."
+  },
+  {
+   "id": "Data kinerja multi tahun Ta'u tidak ditemukan; angka Graciosa berasal dari pemasok.",
+   "en": "No multi-year performance data for Ta'u; Graciosa figures come from the supplier."
+  },
+  {
+   "id": "Perbandingan arsitektur AC dan DC bersandar pada panduan pembuat peralatan, bukan kajian mini grid independen.",
+   "en": "The AC versus DC comparison rests on equipment maker guides, not an independent mini-grid study."
+  },
+  {
+   "id": "Kondisi terkini Nemberala, Kamanggih, Berau, dan Wawama belum terverifikasi.",
+   "en": "Current condition of Nemberala, Kamanggih, Berau and Wawama is unverified."
+  },
+  {
+   "id": "Koordinat hanya diisi untuk Pandansimo, Baron, dan Nemberala dari makalah; kasus lain perlu diisi dari sumber peta.",
+   "en": "Coordinates are filled only for Pandansimo, Baron and Nemberala from the papers; other cases need a map source."
+  },
+  {
+   "id": "Baterai microgrid Suana tercatat 3 MWh oleh pemasok dan 1,8 MWh oleh berita 2025; data inovasi platform memakai 1,8 MWh dan tahun 2025.",
+   "en": "The Suana microgrid battery is 3 MWh per the supplier and 1.8 MWh per a 2025 report; the platform innovation entry uses 1.8 MWh and 2025."
+  }
+ ],
+ "sumber": {
+  "hb1": {
+   "judul": "Tamasya energi hibrida di Daerah Istimewa",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2017,
+   "tanggal": "2017-09-28",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/tamasya-energi-hibrida-di-daerah-istimewa"
+  },
+  "hb2": {
+   "judul": "Makalah PLTH Pantai Baru, Suhartanto, JNTETI vol 3 no 1",
+   "penerbit": "JNTETI UGM",
+   "tahun": 2014,
+   "tanggal": null,
+   "url": "https://jurnal.ugm.ac.id/v3/JNTETI/article/download/3107/1074"
+  },
+  "hb3": {
+   "judul": "Hitachi Energy microgrid powers Nusa Penida and G20 summit in Bali",
+   "penerbit": "Hitachi Energy",
+   "tahun": 2022,
+   "tanggal": null,
+   "url": "https://www.hitachienergy.com/at/de/news-and-events/features/2022/12/hitachi-energy-s-microgrid-powers-nusa-penida-island-and-g20-summit-in-bali"
+  },
+  "hb4": {
+   "judul": "PLN IP jaga energi bersih untuk pariwisata di Bali",
+   "penerbit": "Metro TV News",
+   "tahun": 2025,
+   "tanggal": "2025-06-25",
+   "url": "https://www.metrotvnews.com/read/KXyCQM5Y-pln-ip-jaga-energi-bersih-untuk-pariwisata-di-bali"
+  },
+  "hb5": {
+   "judul": "PLN IP bangun PLTS hybrid 4,5 MW dan BESS 9 MWh di Nusa Penida",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-11-17",
+   "url": "https://industri.kontan.co.id/news/pln-indonesia-power-bangun-plts-hybrid-45-mw-dan-bess-9-mwh-di-nusa-penida"
+  },
+  "hb6": {
+   "judul": "Puncak Mundi, desa wisata energi di puncak Nusa Penida",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2007,
+   "tanggal": "2007-12-03",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/puncak-mundi-desa-wisata-energi-di-puncak-nusa-penida"
+  },
+  "hb7": {
+   "judul": "Yang mangkrak dan yang bergerak: berwisata energi ke Nusa Penida",
+   "penerbit": "Tatkala",
+   "tahun": 2020,
+   "tanggal": "2020-12-07",
+   "url": "https://tatkala.co/2020/12/07/yang-mangkrak-dan-yang-bergerak-berwisata-energi-ke-nusa-penida"
+  },
+  "hb8": {
+   "judul": "Makalah PLTH Baron Technopark, Buletin Poltanesa",
+   "penerbit": "Politani Samarinda",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://e-journal.politanisamarinda.ac.id/index.php/tanesa/article/download/3192/787"
+  },
+  "hb9": {
+   "judul": "Makalah sistem hibrida Nemberala, Rote (Rezavidi dkk)",
+   "penerbit": "BPPT, salinan di BRIN",
+   "tahun": 2008,
+   "tanggal": null,
+   "url": "https://karya.brin.go.id/12373/1/310.pdf"
+  },
+  "hb10": {
+   "judul": "Andalkan angin, warga pelosok Sumba bisa nikmati listrik",
+   "penerbit": "detikFinance",
+   "tahun": 2015,
+   "tanggal": "2015-04-08",
+   "url": "https://finance.detik.com/energi/d-2880859/andalkan-angin-warga-pelosok-sumba-bisa-nikmati-listrik"
+  },
+  "hb11": {
+   "judul": "PLN resmikan ekosistem energi hijau di Pulau Rengit",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-08-23",
+   "url": "https://rri.co.id/regional/2673939/pln-resmikan-ekosistem-energi-hijau-di-pulau-rengit"
+  },
+  "hb12": {
+   "judul": "PLTS PLN bawa harapan baru ke Pulau Rengit Belitung",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-01",
+   "url": "https://www.cnbcindonesia.com/news/20260901134549-4-764001/plts-pln-bawa-harapan-baru-ke-pulau-rengit-belitung"
+  },
+  "hb13": {
+   "judul": "Tiga pembangkit listrik tenaga hybrid di Berau siap beroperasi",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2018,
+   "tanggal": "2018-04-27",
+   "url": "https://esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/tiga-pembangkit-listrik-tenaga-hybrid-di-berau-siap-beroperasi"
+  },
+  "hb14": {
+   "judul": "Reliability-based optimization of a PV hybrid microgrid (Palue), Noor dan Dwiyantoro",
+   "penerbit": "Atlantis Press",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.atlantis-press.com/article/126024482.pdf"
+  },
+  "hb15": {
+   "judul": "Pembangkit listrik baru terbarukan menjadi solusi penyediaan listrik",
+   "penerbit": "Sekretariat Kabinet",
+   "tahun": 2016,
+   "tanggal": "2016-04-05",
+   "url": "https://setkab.go.id/pembangkit-listrik-baru-terbarukan-menjadi-solusi-penyediaan-listrik/"
+  },
+  "hb16": {
+   "judul": "PLN hadirkan akses energi bersih lewat PLTS di NTT",
+   "penerbit": "BCA Sekuritas (IQPlus)",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://bcasekuritas.co.id/latest-news/news/pln-hadirkan-akses-energi-bersih-lewat-plts-di-ntt"
+  },
+  "hb17": {
+   "judul": "Membangun PLTS bukan sekadar dipasang lalu ditinggal",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2025,
+   "tanggal": "2025-05-18",
+   "url": "https://lestari.kompas.com/read/2025/05/18/100000486/membangun-plts-bukan-sekadar-dipasang-lalu-ditinggal?page=1"
+  },
+  "hb18": {
+   "judul": "Paparan MENTARI di Asia Clean Energy Forum",
+   "penerbit": "ADB",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2023/06/Dedy-Haning-1.pdf"
+  },
+  "hb19": {
+   "judul": "King Island Renewable Energy Integration Project",
+   "penerbit": "ARENA",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://arena.gov.au/projects/king-island-renewable-energy-integration-project"
+  },
+  "hb20": {
+   "judul": "Bass Strait Islands power stations",
+   "penerbit": "Hydro Tasmania",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.hydro.com.au/our-energy-system/our-power-stations/bass-strait-islands"
+  },
+  "hb21": {
+   "judul": "Huxley Hill Wind Farm",
+   "penerbit": "Wikipedia",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://en.wikipedia.org/wiki/Huxley_Hill_Wind_Farm"
+  },
+  "hb22": {
+   "judul": "Flinders Island Hybrid Energy Hub",
+   "penerbit": "ARENA",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://arena.gov.au/knowledge-bank/flinders-island-hybrid-energy-hub"
+  },
+  "hb23": {
+   "judul": "The island of El Hierro 100% powered by renewable energy for 24 consecutive days",
+   "penerbit": "Red Electrica de Espana",
+   "tahun": 2019,
+   "tanggal": null,
+   "url": "https://www.ree.es/en/press-office/news/press-releases/2019/08/island-el-hierro-100-powered-renewable-energy-24-consecutive-days"
+  },
+  "hb24": {
+   "judul": "Cara kerja Gorona del Viento dan rencana perluasannya",
+   "penerbit": "Hibridos y Electricos",
+   "tahun": 2026,
+   "tanggal": "2026-08-31",
+   "url": "https://www.hibridosyelectricos.com/energia/central-energia-renovable-mas-original-ha-sobrevivido-anos-sin-petroleo-seguira-haciendo-con-mas-eolica-mas-fotovoltaica-baterias_88902_102.html"
+  },
+  "hb25": {
+   "judul": "Tesla and SolarCity ready diesel-reducing microgrid in American Samoa",
+   "penerbit": "Utility Dive",
+   "tahun": 2016,
+   "tanggal": "2016-11-23",
+   "url": "https://www.utilitydive.com/news/tesla-solarcity-ready-diesel-reducing-microgrid-in-american-samoa/431053/"
+  },
+  "hb26": {
+   "judul": "Graciosa island grid reference sheet",
+   "penerbit": "Wartsila",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://www.wartsila.com/docs/default-source/power-plants-documents/downloads/reference-sheets/graciosa-island-grid.pdf"
+  },
+  "hb27": {
+   "judul": "An Alaskan island goes one hundred percent renewable",
+   "penerbit": "RMI",
+   "tahun": 2015,
+   "tanggal": "2015-05-19",
+   "url": "https://rmi.org/resources/blog_2015_05_19_an_alaskan_island_goes_one_hundred_percent_renewable/"
+  },
+  "hb28": {
+   "judul": "With some sci-fi tech, Kodiak has almost 100 percent renewable power",
+   "penerbit": "Alaska Public Media",
+   "tahun": 2017,
+   "tanggal": "2017-09-15",
+   "url": "https://alaskapublic.org/news/2017-09-15/with-some-sci-fi-tech-kodiak-has-almost-100-percent-renewable-power"
+  },
+  "hb29": {
+   "judul": "Gold Fields Agnew gold mine renewable microgrid, final report",
+   "penerbit": "ARENA",
+   "tahun": 2022,
+   "tanggal": null,
+   "url": "https://arena.gov.au/assets/2022/03/gold-fields-agnew-gold-mine-final-report.pdf"
+  },
+  "hb30": {
+   "judul": "Gold Fields Agnew gold mine fact sheet",
+   "penerbit": "ARENA",
+   "tahun": 2022,
+   "tanggal": null,
+   "url": "https://arena.gov.au/assets/2022/03/gold-fields-agnew-gold-mine-fact-sheet.pdf"
+  },
+  "hb31": {
+   "judul": "Hierarchical control of droop-controlled AC and DC microgrids (Guerrero dkk)",
+   "penerbit": "IEEE TIE, salinan Aalborg",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://vbn.aau.dk/ws/files/72262277/ALL_11_0935_TIE_Part_I.pdf"
+  },
+  "hb32": {
+   "judul": "Research Roadmap on Grid-Forming Inverters",
+   "penerbit": "NREL",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://docs.nlr.gov/docs/fy21osti/73476.pdf"
+  },
+  "hb33": {
+   "judul": "Preprint uji perangkat keras dalam simulasi, microgrid Borrego Springs (Pratt dkk)",
+   "penerbit": "NREL",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.osti.gov/servlets/purl/3011839"
+  },
+  "hb34": {
+   "judul": "Perbandingan MPPT P&O dan P&O-fuzzy (Effendy dkk)",
+   "penerbit": "JNTETI UGM",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://journal.ugm.ac.id/v3/JNTETI/article/download/2897/910"
+  },
+  "hb35": {
+   "judul": "Modified perturb and observe MPPT, uji perangkat keras",
+   "penerbit": "Coventry University, salinan Brunel University",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/21109/1/FullText.pdf"
+  },
+  "hb36": {
+   "judul": "Purwarupa hibrida PV dan Savonius berlogika fuzzy (Azwardi dkk), JESA 59(6)",
+   "penerbit": "IIETA",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.iieta.org/download/file/fid/195430"
+  },
+  "hb37": {
+   "judul": "Model predictive control microgrid (Amar dan Yusupov), Processes 13(9)",
+   "penerbit": "MDPI",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://mdpi-res.com/d_attachment/processes/processes-13-02883/article_deploy/processes-13-02883.pdf"
+  },
+  "hb38": {
+   "judul": "MPC PV, angin, diesel, baterai (Tazvinga dkk), Energy",
+   "penerbit": "University of Pretoria",
+   "tahun": 2014,
+   "tanggal": null,
+   "url": "https://repository.up.ac.za/bitstream/2263/45791/3/Tazvinga_Energy_2014.pdf"
+  },
+  "hb39": {
+   "judul": "Prakiraan kecepatan angin Jeneponto dengan LSTM (Rachma dkk)",
+   "penerbit": "Unindra",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://proceeding.unindra.ac.id/index.php/DPNPMunindra/article/download/8304/3053"
+  },
+  "hb40": {
+   "judul": "Kendali pembelajaran penguatan untuk microgrid",
+   "penerbit": "Frontiers in Energy Research",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fenrg.2023.1163053/pdf"
+  },
+  "hb41": {
+   "judul": "Optimasi dispatch PV, baterai, diesel Pulau Dulah Laut (Nugroho dkk)",
+   "penerbit": "IJECBE UI",
+   "tahun": 2025,
+   "tanggal": "2025-12-30",
+   "url": "https://ijecbe.ui.ac.id/go/article/download/144/87/1801"
+  },
+  "hb42": {
+   "judul": "Technology cost perspectives in the Indonesian power sector",
+   "penerbit": "Danish Energy Agency dan mitra Indonesia",
+   "tahun": 2024,
+   "tanggal": "2024-05",
+   "url": "https://ens.dk/media/5064/download"
+  },
+  "hb43": {
+   "judul": "Phase I Microgrid Cost Study, NREL/TP-5D00-67821",
+   "penerbit": "NREL",
+   "tahun": 2018,
+   "tanggal": "2018-10",
+   "url": "https://docs.nlr.gov/docs/fy19osti/67821.pdf"
+  },
+  "hb44": {
+   "judul": "Cek harga BBM nonsubsidi per 1 Desember 2026",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://katadata.co.id/berita/energi/6b0e2a3c4c161/cek-harga-bbm-nonsubsidi-dari-pertamax-hingga-pertamina-dex-per-1-desember-2026"
+  },
+  "hb45": {
+   "judul": "Kurs rupiah 21 Desember 2026 (JISDOR Rp18.426)",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://pusatdata.kontan.co.id/news/kurs-rupiah-bertahan-di-angka-rp-18402-per-dolar-as-senin-2112"
+  },
+  "hb46": {
+   "judul": "POWER climatology API, rata-rata 2001 sampai 2025",
+   "penerbit": "NASA",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://power.larc.nasa.gov/api/temporal/climatology/point"
+  },
+  "hb47": {
+   "judul": "DC coupling vs AC coupling (panduan pembuat)",
+   "penerbit": "Sungrow",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.sungrowpower.com/en/blog-detail/5983/dc-coupling-vs-ac-coupling-which-solar-system-to-choose"
+  },
+  "hb48": {
+   "judul": "DC coupling vs AC coupling (panduan pembuat)",
+   "penerbit": "Hoymiles",
+   "tahun": 2022,
+   "tanggal": "2022-11-22",
+   "url": "https://www.hoymiles.com/solar-insider/dc-coupling-vs-ac-coupling.html"
+  },
+  "hb49": {
+   "judul": "Situs IBEKA",
+   "penerbit": "IBEKA",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.ibeka.or.id"
+  },
+  "hb50": {
+   "judul": "Round the clock milestone for renewable energy",
+   "penerbit": "Hydro Tasmania",
+   "tahun": 2015,
+   "tanggal": "2015-11-11",
+   "url": "https://www.hydro.com.au/articles/media-releases/round-clock-milestone-renewable-energy"
+  },
+  "hb51": {
+   "judul": "PLN aktifkan smart microgrid di Nusa Penida",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-11-14",
+   "url": "https://listrikindonesia.com/detail/18427/pln-aktifkan-smart-microgrid-di-nusa-penida"
+  }
+ }
+}
