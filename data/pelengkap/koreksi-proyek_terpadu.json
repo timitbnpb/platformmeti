@@ -105,6 +105,23 @@
    ]
   },
   {
+   "id": "pj_0235",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Star Energy Geothermal",
+     "org_id": "p_7a803f3b71",
+     "logo": "/img/logo/org/p_7a803f3b71.png",
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://worldgeothermal.org/pdf/IGAstandard/WGC/2026/country-updates/WGC2026_CU_Indonesia.pdf"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
    "id": "gem_hydropower_L100000602132",
    "sumber": {
     "cod_terbaru": "https://www.dunia-energi.com/kayan-hydropower-akan-kebut-proyek-plta-mentarang-pertengahan-2025/",
