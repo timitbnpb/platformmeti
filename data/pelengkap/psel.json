@@ -34,9 +34,6 @@
       "catatan": "perusahaan pengembang proyek"
      }
     ],
-    "cod_target": [
-     2027
-    ],
     "nilai_investasi": [
      {
       "nilai": 3000000000000,
@@ -48,7 +45,6 @@
    "sumber": {
     "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
     "pengembang": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
-    "cod_target": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
     "nilai_investasi": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
    }
   },
@@ -57,14 +53,10 @@
    "isi": {
     "kapasitas_mw": [
      28.9
-    ],
-    "cod_target": [
-     2027
     ]
    },
    "sumber": {
-    "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
-    "cod_target": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
+    "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
    }
   },
   {

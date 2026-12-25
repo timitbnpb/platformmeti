@@ -1,0 +1,27 @@
+{"id":{
+"md.irr_rentang":"IRR menurut biaya pasang",
+"md.rentang":"{a} sampai {b}",
+"md.ket_rentang":"Biaya pasang {r} sampai {t} US$/kW: IRR {a} sampai {b}",
+"md.capex":"Biaya pasang utama: {n} US$/kW (rentang {r} sampai {t}), Technology Data for the Indonesian Power Sector 2024, ESDM dan DEA, nilai 2023.",
+"md.banding":"Pembanding: {x}.",
+"md.strip_j":"IRR di atas diskonto {d}%: {x}",
+"md.bagian":"{tek} {a} dari {n}",
+"md.strip_k":"Satu titik satu proyek, luas titik menurut MW. Pita: IRR tengah (median) pada biaya pasang tinggi sampai rendah. IRR proyek tanpa utang dalam persen, asumsi per {tgl}, hipotesis. Sumber: Ruang investasi METI; biaya pasang dari katalog teknologi ESDM 2024.",
+"md.sebar_j":"{a} dari {n} proyek punya LCOE di bawah BPP daerahnya: {x}",
+"md.sebar_k":"Rp/kWh. Sumbu datar BPP pembangkitan daerah {t} (Kepmen ESDM 169.K/2021), sumbu tegak LCOE proyek dari asumsi (hipotesis). Titik di bawah garis putus-putus lebih murah daripada biaya PLN setempat. Luas titik menurut MW.",
+"md.lcoe":"LCOE (Rp/kWh)",
+"md.bpp":"BPP daerah {t} (Rp/kWh)"
+},"en":{
+"md.irr_rentang":"IRR by installed cost",
+"md.rentang":"{a} to {b}",
+"md.ket_rentang":"Installed cost {r} to {t} US$/kW: IRR {a} to {b}",
+"md.capex":"Main installed cost: {n} US$/kW (range {r} to {t}), Technology Data for the Indonesian Power Sector 2024, MEMR and DEA, 2023 values.",
+"md.banding":"For comparison: {x}.",
+"md.strip_j":"IRR above the {d}% discount rate: {x}",
+"md.bagian":"{tek} {a} of {n}",
+"md.strip_k":"One dot per project, dot area follows MW. Band: median IRR from high to low installed cost. Project IRR without debt in percent, assumptions as of {tgl}, hypothesis. Source: METI investment room; installed cost from the 2024 MEMR technology catalogue.",
+"md.sebar_j":"{a} of {n} projects have an LCOE below the regional BPP: {x}",
+"md.sebar_k":"Rp/kWh. Horizontal axis: regional generation BPP {t} (MEMR Decree 169.K/2021), vertical axis: project LCOE from assumptions (hypothesis). Dots under the dashed line are cheaper than the local PLN cost. Dot area follows MW.",
+"md.lcoe":"LCOE (Rp/kWh)",
+"md.bpp":"Regional BPP {t} (Rp/kWh)"
+}}

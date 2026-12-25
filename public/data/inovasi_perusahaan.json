@@ -1,0 +1,1695 @@
+{
+ "dibangun_pada": "2026-12-25",
+ "kelompok": [
+  {
+   "id": "surya",
+   "nama": {
+    "id": "Surya",
+    "en": "Solar"
+   },
+   "lead": {
+    "id": "Pembuat panel berlomba menaikkan efisiensi, yaitu bagian sinar matahari yang menjadi listrik, terutama dengan sel tandem (dua lapis penyerap bertumpuk).",
+    "en": "Panel makers are competing to raise efficiency, the share of sunlight turned into power, mainly with tandem cells (two stacked absorber layers)."
+   },
+   "perusahaan": [
+    {
+     "id": "longi",
+     "nama": "LONGi Green Energy",
+     "negara": "CN",
+     "situs": "https://www.longi.com",
+     "ringkas": {
+      "id": "Pembuat wafer, sel, dan panel surya asal Tiongkok.",
+      "en": "Chinese maker of solar wafers, cells and panels."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Sel tandem perovskit di atas silikon",
+        "en": "Perovskite on silicon tandem cell"
+       },
+       "tahap": "riset",
+       "tahun": 2025,
+       "isi": {
+        "id": "Lapisan perovskit (bahan kristal penyerap cahaya) ditumpuk di atas sel silikon sehingga lebih banyak warna cahaya terpakai dibanding sel silikon tunggal. Hasilnya diuji NREL, laboratorium energi terbarukan Amerika Serikat.",
+        "en": "A perovskite layer (a light absorbing crystal) sits on top of a silicon cell, so more of the spectrum is used than in a single silicon cell. The result was certified by the US National Renewable Energy Laboratory (NREL)."
+       },
+       "angka": {
+        "nilai": "34,85%",
+        "nilai_en": "34.85%",
+        "label": {
+         "id": "efisiensi sel di laboratorium",
+         "en": "laboratory cell efficiency"
+        }
+       },
+       "sumber": {
+        "url": "https://eu.longi.com/press/longi-sets-dual-world-records-in-solar-cell-efficiency-for-hibc-and-tandem-technologies",
+        "judul": "LONGi Sets Dual World Records in Solar Cell Efficiency for HIBC and Tandem Technologies",
+        "penerbit": "LONGi",
+        "tanggal": "2025-04-22"
+       }
+      },
+      {
+       "judul": {
+        "id": "Sel silikon dengan kontak di punggung (HIBC)",
+        "en": "Back contact silicon cell (HIBC)"
+       },
+       "tahap": "riset",
+       "tahun": 2026,
+       "isi": {
+        "id": "Semua kontak listrik dipindah ke sisi belakang sel, jadi bagian depan tidak terhalang garis logam. Efisiensinya diuji ISFH, lembaga riset surya di Hamelin, Jerman.",
+        "en": "All electrical contacts move to the back of the cell, so no metal lines shade the front. The efficiency was certified by ISFH, a solar research institute in Hamelin, Germany."
+       },
+       "angka": {
+        "nilai": "28,13%",
+        "nilai_en": "28.13%",
+        "label": {
+         "id": "efisiensi sel silikon",
+         "en": "silicon cell efficiency"
+        }
+       },
+       "sumber": {
+        "url": "https://www.aap.com.au/aapreleases/cision20260429ae45334/",
+        "judul": "28.13%, 26.4%! LONGi Sets New World Records for Crystalline Silicon Solar Cell and Module Efficiency",
+        "penerbit": "AAP (siaran pers LONGi)",
+        "tanggal": "2026-04-29"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "LONGi dan Pertamina NRE pada Juni 2025 merencanakan pabrik sel dan panel surya berkapasitas 1,4 GW di Deltamas, Cikarang, Jawa Barat.",
+       "en": "In June 2025 LONGi and Pertamina NRE announced plans for a 1.4 GW solar cell and panel factory in Deltamas, Cikarang, West Java."
+      },
+      "sumber": {
+       "url": "https://www.pv-magazine.com/2025/06/24/longi-pertamina-begin-work-on-1-4-gw-solar-cell-module-factory-in-indonesia/",
+       "judul": "Longi, Pertamina plan 1.4 GW solar cell, module factory in Indonesia",
+       "penerbit": "pv magazine",
+       "tanggal": "2025-06-24"
+      }
+     }
+    },
+    {
+     "id": "jinkosolar",
+     "nama": "JinkoSolar",
+     "negara": "CN",
+     "situs": "https://www.jinkosolar.com",
+     "ringkas": {
+      "id": "Pembuat panel surya asal Tiongkok yang banyak memakai sel TOPCon, jenis silikon dengan lapisan penahan rugi muatan.",
+      "en": "Chinese panel maker that relies on TOPCon cells, a silicon design with a layer that cuts charge losses."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Sel tandem perovskit di atas TOPCon",
+        "en": "Perovskite on TOPCon tandem cell"
+       },
+       "tahap": "riset",
+       "tahun": 2026,
+       "isi": {
+        "id": "Perovskit ditumpuk di atas sel silikon TOPCon tipe n. Menurut perusahaan, hasilnya disertifikasi lembaga SIMIT di bawah Akademi Sains Tiongkok.",
+        "en": "Perovskite is stacked on an n-type TOPCon silicon cell. The company says the result was certified by SIMIT, an institute of the Chinese Academy of Sciences."
+       },
+       "angka": {
+        "nilai": "35,24%",
+        "nilai_en": "35.24%",
+        "label": {
+         "id": "efisiensi sel di laboratorium",
+         "en": "laboratory cell efficiency"
+        }
+       },
+       "sumber": {
+        "url": "https://www.pv-magazine.com/2026/11/20/jinkosolar-claims-35-24-efficiency-for-perovskite-silicon-tandem-solar-cell/",
+        "judul": "JinkoSolar claims 35.24% efficiency for perovskite-silicon tandem solar cell",
+        "penerbit": "pv magazine",
+        "tanggal": "2026-11-20"
+       }
+      },
+      {
+       "judul": {
+        "id": "Rekor sel TOPCon satu lapis",
+        "en": "Single junction TOPCon record"
+       },
+       "tahap": "riset",
+       "tahun": 2025,
+       "isi": {
+        "id": "Menurut perusahaan, lapisan oksida silikon yang sangat tipis dan kontak polisilikon mengurangi muatan listrik yang hilang di sel. Efisiensinya diverifikasi ISFH di Jerman, naik dari 27,02% pada Juni 2025.",
+        "en": "The company says an ultrathin silicon oxide layer and polysilicon contacts cut the loss of electric charge in the cell. ISFH in Germany verified the efficiency, up from 27.02% in June 2025."
+       },
+       "angka": {
+        "nilai": "27,79%",
+        "nilai_en": "27.79%",
+        "label": {
+         "id": "efisiensi sel TOPCon",
+         "en": "TOPCon cell efficiency"
+        }
+       },
+       "sumber": {
+        "url": "https://www.pv-magazine.com/2025/11/27/jinkosolar-achieves-world-record-efficiency-of-27-79-for-topcon-solar-cell/",
+        "judul": "JinkoSolar achieves world record efficiency of 27.79% for TOPCon solar cell",
+        "penerbit": "pv magazine",
+        "tanggal": "2025-11-27"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "trinasolar",
+     "nama": "Trinasolar",
+     "negara": "CN",
+     "situs": "https://www.trinasolar.com",
+     "ringkas": {
+      "id": "Pembuat panel surya dan sistem penyimpanan asal Tiongkok.",
+      "en": "Chinese maker of solar panels and storage systems."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Sel tandem ukuran industri",
+        "en": "Industrial size tandem cell"
+       },
+       "tahap": "riset",
+       "tahun": 2026,
+       "isi": {
+        "id": "Sel tandem dibuat pada potongan wafer 210 mm, ukuran yang dipakai pabrik, bukan sampel kecil. Diuji Fraunhofer ISE CalLab di Jerman dan dikembangkan bersama Huairou Laboratory.",
+        "en": "The tandem cell is built on a 210 mm cut wafer, the size factories use, rather than a tiny sample. Certified by Fraunhofer ISE CalLab and developed with Huairou Laboratory."
+       },
+       "angka": {
+        "nilai": "32,6%",
+        "nilai_en": "32.6%",
+        "label": {
+         "id": "efisiensi sel 210 mm",
+         "en": "210 mm cell efficiency"
+        }
+       },
+       "sumber": {
+        "url": "https://www.trinasolar.com/en-glb/newsroom202601261109/",
+        "judul": "Trinasolar sets new tandem cell efficiency and module power output record",
+        "penerbit": "Trinasolar",
+        "tanggal": "2026-01-26"
+       }
+      },
+      {
+       "judul": {
+        "id": "Panel tandem berdaya 865 W",
+        "en": "865 W tandem panel"
+       },
+       "tahap": "uji",
+       "tahun": 2026,
+       "isi": {
+        "id": "Panel ukuran standar industri seluas 3,1 meter persegi berisi sel tandem, sehingga satu panel menghasilkan daya lebih besar. Daya puncaknya diuji TÜV SÜD.",
+        "en": "A standard industrial size panel of 3.1 square metres uses tandem cells, so each panel delivers more power. Peak output was certified by TÜV SÜD."
+       },
+       "angka": {
+        "nilai": "865 W",
+        "nilai_en": "865 W",
+        "label": {
+         "id": "daya puncak satu panel",
+         "en": "peak power per panel"
+        }
+       },
+       "sumber": {
+        "url": "https://www.trinasolar.com/en-glb/newsroom202601261109/",
+        "judul": "Trinasolar sets new tandem cell efficiency and module power output record",
+        "penerbit": "Trinasolar",
+        "tanggal": "2026-01-26"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "Usaha patungannya, PT Trina Mas Agra Indonesia, punya pabrik panel surya 1 GW di Kawasan Industri Kendal, Jawa Tengah.",
+       "en": "Its joint venture, PT Trina Mas Agra Indonesia, runs a 1 GW solar panel factory in the Kendal Industrial Park, Central Java."
+      },
+      "sumber": {
+       "url": "https://news.mongabay.com/2025/10/with-red-tape-canceled-rebates-indonesia-risks-missing-chinese-renewables-investment/",
+       "judul": "With red tape, canceled rebates, Indonesia risks missing Chinese renewables investment",
+       "penerbit": "Mongabay",
+       "tanggal": "2025-10-06"
+      }
+     }
+    },
+    {
+     "id": "oxford-pv",
+     "nama": "Oxford PV",
+     "negara": "GB",
+     "situs": "https://oxfordpv.com",
+     "ringkas": {
+      "id": "Perusahaan asal Inggris, lahir dari Universitas Oxford, yang membuat sel tandem perovskit di Jerman.",
+      "en": "British company spun out of Oxford University that makes perovskite tandem cells in Germany."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Panel tandem perovskit pertama yang dikirim ke pelanggan",
+        "en": "First perovskite tandem panels shipped to a customer"
+       },
+       "tahap": "dijual",
+       "tahun": 2024,
+       "isi": {
+        "id": "Panel 72 sel dikirim ke pelanggan di Amerika Serikat untuk pembangkit skala besar. Menurut perusahaan, panel ini bisa menghasilkan energi sampai 20% lebih banyak dari panel silikon biasa.",
+        "en": "72 cell panels were shipped to a US customer for a utility scale plant. The company says they can produce up to 20% more energy than a standard silicon panel."
+       },
+       "angka": {
+        "nilai": "24,5%",
+        "nilai_en": "24.5%",
+        "label": {
+         "id": "efisiensi panel menurut perusahaan",
+         "en": "panel efficiency claimed by the company"
+        }
+       },
+       "sumber": {
+        "url": "https://oxfordpv.com/news/20-more-powerful-tandem-solar-panels-enter-commercial-use-first-time-us",
+        "judul": "20% more powerful tandem solar panels enter commercial use for the first time in the US",
+        "penerbit": "Oxford PV",
+        "tanggal": "2024-09-05"
+       }
+      },
+      {
+       "judul": {
+        "id": "Panel tandem ukuran atap rumah",
+        "en": "Residential size tandem panel"
+       },
+       "tahap": "uji",
+       "tahun": 2024,
+       "isi": {
+        "id": "Panel 60 sel dengan dua lapis kaca, seukuran panel atap rumah, memakai sel tandem. Efisiensinya diukur Fraunhofer CalLab di Jerman.",
+        "en": "A double glass 60 cell panel, the size used on home roofs, built with tandem cells. Its efficiency was measured by Fraunhofer CalLab."
+       },
+       "angka": {
+        "nilai": "26,9%",
+        "nilai_en": "26.9%",
+        "label": {
+         "id": "efisiensi panel",
+         "en": "panel efficiency"
+        }
+       },
+       "sumber": {
+        "url": "https://www.eenewseurope.com/en/oxford-pv-ships-first-tandem-perovskite-solar-panels",
+        "judul": "Oxford PV ships first tandem perovskite solar panels",
+        "penerbit": "eeNews Europe",
+        "tanggal": "2024-09-06"
+       }
+      }
+     ],
+     "indonesia": null
+    }
+   ]
+  },
+  {
+   "id": "angin",
+   "nama": {
+    "id": "Angin",
+    "en": "Wind"
+   },
+   "lead": {
+    "id": "Turbin makin besar, sebagian dipasang di platform terapung untuk laut dalam, dan bilahnya mulai dirancang agar bisa didaur ulang.",
+    "en": "Turbines keep growing, some now float in deep water, and blades are starting to be made recyclable."
+   },
+   "perusahaan": [
+    {
+     "id": "vestas",
+     "nama": "Vestas",
+     "negara": "DK",
+     "situs": "https://www.vestas.com",
+     "ringkas": {
+      "id": "Pembuat turbin angin darat dan lepas pantai asal Denmark.",
+      "en": "Danish maker of onshore and offshore wind turbines."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Turbin lepas pantai 15 MW",
+        "en": "15 MW offshore turbine"
+       },
+       "tahap": "dijual",
+       "tahun": 2025,
+       "isi": {
+        "id": "Unit komersial pertama turbin 15 MW ini dipasang di He Dreiht, Jerman, ladang angin lepas pantai 960 MW milik EnBW dengan rencana 64 turbin.",
+        "en": "The first commercial unit of this 15 MW turbine went up at He Dreiht, EnBW's 960 MW offshore wind farm in Germany, which is planned to have 64 turbines."
+       },
+       "angka": {
+        "nilai": "15 MW",
+        "nilai_en": "15 MW",
+        "label": {
+         "id": "daya per turbin",
+         "en": "power per turbine"
+        }
+       },
+       "sumber": {
+        "url": "https://reneweconomy.com.au/vestas-installs-huge-15-mw-wind-turbine-first-of-64-at-german-offshore-project/",
+        "judul": "Vestas installs huge 15 MW wind turbine, first of 64 at German offshore project",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2025-05-06"
+       }
+      },
+      {
+       "judul": {
+        "id": "Daur ulang bilah berbahan epoksi",
+        "en": "Recycling for epoxy blades"
+       },
+       "tahap": "uji",
+       "tahun": 2023,
+       "isi": {
+        "id": "Proses kimia mengurai resin epoksi pada bilah lama menjadi bahan baku, tanpa perlu mengubah rancangan bilah. Menurut perusahaan, cara ini masih dimatangkan bersama Olin dan Stena Recycling.",
+        "en": "A chemical process breaks the epoxy resin in old blades back into raw material without redesigning the blade. The company says it is still being matured with Olin and Stena Recycling."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://news.cision.com/vestas-wind-systems-a-s/r/vestas-unveils-circularity-solution-to-end-landfill-for-turbine-blades,c3710818",
+        "judul": "Vestas unveils circularity solution to end landfill for turbine blades",
+        "penerbit": "Vestas",
+        "tanggal": "2023-02-08"
+       }
+      },
+      {
+       "judul": {
+        "id": "Menara dari baja rendah emisi",
+        "en": "Towers from low emission steel"
+       },
+       "tahap": "dijual",
+       "tahun": 2024,
+       "isi": {
+        "id": "Baja menara dibuat dari 100% besi bekas yang dilebur di tanur listrik bertenaga angin, bukan dari bijih besi dengan batu bara. Pemasoknya ArcelorMittal.",
+        "en": "Tower steel is made from 100% scrap melted in a wind powered electric furnace instead of iron ore and coal. ArcelorMittal supplies it."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://reneweconomy.com.au/vestas-rolls-out-wind-turbines-made-from-low-emission-steel/",
+        "judul": "Vestas rolls out wind turbine towers made from low-emission steel",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2024-01-22"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "siemens-gamesa",
+     "nama": "Siemens Gamesa",
+     "negara": "ES",
+     "situs": "https://www.siemensgamesa.com",
+     "ringkas": {
+      "id": "Pembuat turbin angin bagian dari Siemens Energy, berkantor pusat di Spanyol.",
+      "en": "Wind turbine maker owned by Siemens Energy, headquartered in Spain."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Bilah yang bisa didaur ulang",
+        "en": "Recyclable blades"
+       },
+       "tahap": "dijual",
+       "tahun": 2025,
+       "isi": {
+        "id": "Resin bilah dapat dilarutkan di akhir umur pakai sehingga bahannya bisa dipisah dan dipakai lagi. Di ladang angin Sofia milik RWE di Inggris, 50 dari 100 turbin dipasangi bilah ini.",
+        "en": "The blade resin can be dissolved at end of life, so the materials can be separated and reused. At RWE's Sofia wind farm in the UK, 50 of the 100 turbines are being fitted with them."
+       },
+       "angka": {
+        "nilai": "50",
+        "nilai_en": "50",
+        "label": {
+         "id": "turbin Sofia berbilah daur ulang",
+         "en": "Sofia turbines with recyclable blades"
+        }
+       },
+       "sumber": {
+        "url": "https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2025-08-21-sofia-is-the-uks-first-offshore-wind-farm-to-use-recyclable-rotor-blades/",
+        "judul": "RWE's Sofia is the UK's first offshore wind farm to use recyclable rotor blades",
+        "penerbit": "RWE",
+        "tanggal": "2025-08-21"
+       }
+      },
+      {
+       "judul": {
+        "id": "Purwarupa turbin 21,5 MW",
+        "en": "21.5 MW prototype turbine"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Turbin dengan baling-baling berdiameter 276 meter dipasang di pusat uji Østerild, Denmark, untuk diuji sebelum dijual.",
+        "en": "A turbine with a 276 metre rotor was installed at the Østerild test centre in Denmark for trials before any sale."
+       },
+       "angka": {
+        "nilai": "21,5 MW",
+        "nilai_en": "21.5 MW",
+        "label": {
+         "id": "daya purwarupa",
+         "en": "prototype rating"
+        }
+       },
+       "sumber": {
+        "url": "https://www.powermag.com/siemens-gamesa-installs-worlds-most-powerful-wind-turbine-at-denmark-test-site",
+        "judul": "Siemens Gamesa Installs World's Most Powerful Wind Turbine at Denmark Test Site",
+        "penerbit": "POWER Magazine",
+        "tanggal": "2025-04-03"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "goldwind",
+     "nama": "Goldwind",
+     "negara": "CN",
+     "situs": "https://www.goldwind.com",
+     "ringkas": {
+      "id": "Pembuat turbin angin asal Tiongkok.",
+      "en": "Chinese wind turbine maker."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Turbin terapung 16 MW",
+        "en": "16 MW floating turbine"
+       },
+       "tahap": "uji",
+       "tahun": 2026,
+       "isi": {
+        "id": "Turbin Goldwind dipasang di platform setengah tenggelam milik China Three Gorges, 70 km lepas pantai Guangdong, untuk laut yang terlalu dalam bagi fondasi tancap.",
+        "en": "A Goldwind turbine sits on a China Three Gorges semi submersible platform 70 km off Guangdong, for water too deep for fixed foundations."
+       },
+       "angka": {
+        "nilai": "16 MW",
+        "nilai_en": "16 MW",
+        "label": {
+         "id": "daya turbin terapung",
+         "en": "floating turbine rating"
+        }
+       },
+       "sumber": {
+        "url": "https://reneweconomy.com.au/china-completes-installation-of-worlds-largest-single-rotor-floating-wind-turbine/",
+        "judul": "China completes installation of world's largest single-rotor floating wind turbine",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2026-05-11"
+       }
+      },
+      {
+       "judul": {
+        "id": "Turbin lepas pantai 22 MW",
+        "en": "22 MW offshore turbine"
+       },
+       "tahap": "uji",
+       "tahun": 2024,
+       "isi": {
+        "id": "Unit pertama selesai diproduksi di Shantou dengan baling-baling berdiameter 300 meter, dirancang untuk kedalaman 50 sampai 70 meter.",
+        "en": "The first unit was built in Shantou with a 300 metre rotor, designed for water 50 to 70 metres deep."
+       },
+       "angka": {
+        "nilai": "22 MW",
+        "nilai_en": "22 MW",
+        "label": {
+         "id": "daya rancangan",
+         "en": "rated power"
+        }
+       },
+       "sumber": {
+        "url": "https://reneweconomy.com.au/a-weapon-for-deep-sea-wind-power-goldwind-rolls-first-22mw-offshore-turbine/",
+        "judul": "Goldwind rolls out first 22MW offshore turbine",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2024-12-18"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "mingyang",
+     "nama": "Mingyang Smart Energy",
+     "negara": "CN",
+     "situs": "https://www.myse.com.cn",
+     "ringkas": {
+      "id": "Pembuat turbin angin asal Tiongkok yang mengembangkan platform terapung berturbin ganda.",
+      "en": "Chinese turbine maker developing floating platforms that carry two turbines."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "OceanX, dua turbin di satu platform",
+        "en": "OceanX, two turbines on one platform"
+       },
+       "tahap": "uji",
+       "tahun": 2024,
+       "isi": {
+        "id": "Dua turbin dipasang pada menara berbentuk V di satu platform terapung. Platformnya selesai dirakit di dermaga Guangzhou pada Juli 2024.",
+        "en": "Two turbines sit on a V shaped tower on a single floating platform. Assembly of the platform was completed at a Guangzhou dock in July 2024."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://reneweconomy.com.au/mingyang-debuts-two-headed-wind-turbine-on-floating-offshore-platform/",
+        "judul": "Mingyang debuts two-headed wind turbine on floating offshore platform",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2024-07-17"
+       }
+      },
+      {
+       "judul": {
+        "id": "Rancangan platform 50 MW",
+        "en": "50 MW platform concept"
+       },
+       "tahap": "riset",
+       "tahun": 2025,
+       "isi": {
+        "id": "Versi lebih besar dari platform ganda dengan baling-baling 290 meter. Masih berupa rancangan, belum dibangun.",
+        "en": "A larger version of the twin platform with 290 metre rotors. It is a concept and has not been built."
+       },
+       "angka": {
+        "nilai": "50 MW",
+        "nilai_en": "50 MW",
+        "label": {
+         "id": "daya rancangan",
+         "en": "design rating"
+        }
+       },
+       "sumber": {
+        "url": "https://balkangreenenergynews.com/mingyang-presents-ultralarge-floating-twin-wind-turbine-concept/",
+        "judul": "Mingyang presents ultralarge floating twin wind turbine concept",
+        "penerbit": "Balkan Green Energy News",
+        "tanggal": "2025-10-28"
+       }
+      }
+     ],
+     "indonesia": null
+    }
+   ]
+  },
+  {
+   "id": "baterai",
+   "nama": {
+    "id": "Baterai",
+    "en": "Batteries"
+   },
+   "lead": {
+    "id": "Baterai menyimpan listrik surya dan angin untuk dipakai nanti. Arah barunya wadah berkapasitas lebih besar, bahan selain litium, dan simpanan berhari-hari.",
+    "en": "Batteries hold solar and wind power for later. New work targets bigger units, materials other than lithium and storage lasting days."
+   },
+   "perusahaan": [
+    {
+     "id": "catl",
+     "nama": "CATL",
+     "negara": "CN",
+     "situs": "https://www.catl.com",
+     "ringkas": {
+      "id": "Pembuat baterai asal Tiongkok untuk kendaraan dan penyimpanan listrik.",
+      "en": "Chinese battery maker for vehicles and grid storage."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Penyimpanan baterai natrium",
+        "en": "Sodium ion storage system"
+       },
+       "tahap": "uji",
+       "tahun": 2026,
+       "isi": {
+        "id": "Natrium, bahan garam yang jauh lebih melimpah, menggantikan litium. Menurut perusahaan, produksi batch sudah berjalan dan kiriman pertama menuju proyek percontohan 100 MW/400 MWh di Tiongkok.",
+        "en": "Sodium, far more abundant than lithium, replaces it. The company says batch production has started and the first units went to a 100 MW/400 MWh pilot project in China."
+       },
+       "angka": {
+        "nilai": "15.000",
+        "nilai_en": "15,000",
+        "label": {
+         "id": "siklus isi ulang menurut perusahaan",
+         "en": "charge cycles claimed by the company"
+        }
+       },
+       "sumber": {
+        "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems",
+        "judul": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
+        "penerbit": "CnEVPost",
+        "tanggal": "2026-12-10"
+       }
+      },
+      {
+       "judul": {
+        "id": "TENER Stack 9 MWh",
+        "en": "TENER Stack 9 MWh"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Sistem susun ini, menurut perusahaan, memakai ruang 45% lebih baik daripada peti kemas 20 kaki biasa sehingga lahan yang dibutuhkan berkurang. Saat diumumkan, menurut perusahaan, sistem ini disiapkan untuk produksi massal.",
+        "en": "The company says this stacked design uses space 45% better than a standard 20 foot container, so it needs less land. At launch the company said it was set for mass production."
+       },
+       "angka": {
+        "nilai": "9 MWh",
+        "nilai_en": "9 MWh",
+        "label": {
+         "id": "kapasitas satu sistem",
+         "en": "capacity per system"
+        }
+       },
+       "sumber": {
+        "url": "https://www.aap.com.au/aapreleases/cision20250507ae82459",
+        "judul": "CATL Launches World's First 9MWh Ultra-Large Capacity TENER Stack Energy Storage System Solution",
+        "penerbit": "AAP (siaran pers CATL)",
+        "tanggal": "2025-05-08"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "Pabrik sel baterai CATL bersama ANTAM dan Indonesia Battery Corporation di Karawang diresmikan pada 2026 dengan kapasitas tahap pertama 6,9 GWh per tahun.",
+       "en": "The battery cell plant CATL built with ANTAM and Indonesia Battery Corporation in Karawang was inaugurated in 2026 with a first phase capacity of 6.9 GWh a year."
+      },
+      "sumber": {
+       "url": "https://chemxplore.com/news/catl-indonesia-battery-plant-inauguration",
+       "judul": "CATL inaugurates 6.9 GWh battery plant in Indonesia",
+       "penerbit": "ChemXplore",
+       "tanggal": "2026-12-09"
+      }
+     }
+    },
+    {
+     "id": "byd",
+     "nama": "BYD",
+     "negara": "CN",
+     "situs": "https://www.byd.com",
+     "ringkas": {
+      "id": "Pembuat baterai dan kendaraan listrik asal Tiongkok.",
+      "en": "Chinese maker of batteries and electric vehicles."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Blade Battery generasi kedua",
+        "en": "Second generation Blade Battery"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Baterai berbentuk bilah ini dirancang untuk diisi sangat cepat. Menurut perusahaan, pengisian 10% ke 70% butuh 5 menit dengan pengisi khususnya.",
+        "en": "This blade shaped battery is built for very fast charging. The company says 10% to 70% takes 5 minutes on its own chargers."
+       },
+       "angka": {
+        "nilai": "5 menit",
+        "nilai_en": "5 minutes",
+        "label": {
+         "id": "isi 10% ke 70% menurut perusahaan",
+         "en": "10% to 70% charge claimed by the company"
+        }
+       },
+       "sumber": {
+        "url": "https://www.byd.com/mea/news-list/BYD%20Unveils%202nd%20Generation%20Blade%20Battery%20and%20FLASH%20Charging%20Technology",
+        "judul": "BYD Unveils 2nd Generation Blade Battery and FLASH Charging Technology",
+        "penerbit": "BYD",
+        "tanggal": "2026-03-05"
+       }
+      },
+      {
+       "judul": {
+        "id": "HaoHan, unit penyimpanan 14,5 MWh",
+        "en": "HaoHan 14.5 MWh storage unit"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Satu blok arus searah menyimpan lebih dari dua kali unit 6 sampai 7 MWh yang lazim, sehingga jumlah peralatan di lokasi berkurang. Angka ini berasal dari perusahaan.",
+        "en": "One direct current block stores more than twice the usual 6 to 7 MWh unit, cutting equipment on site. The figure comes from the company."
+       },
+       "angka": {
+        "nilai": "14,5 MWh",
+        "nilai_en": "14.5 MWh",
+        "label": {
+         "id": "kapasitas satu unit",
+         "en": "capacity per unit"
+        }
+       },
+       "sumber": {
+        "url": "https://www.pv-magazine-india.com/2025/09/22/byd-unveils-14-5-mwh-storage-system-worlds-largest-yet/",
+        "judul": "BYD unveils 14.5 MWh storage system, world's largest yet",
+        "penerbit": "pv magazine India",
+        "tanggal": "2025-09-22"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "tesla",
+     "nama": "Tesla Energy",
+     "negara": "US",
+     "situs": "https://www.tesla.com",
+     "ringkas": {
+      "id": "Unit penyimpanan dan energi milik Tesla, pembuat baterai skala jaringan Megapack.",
+      "en": "Tesla's energy unit, maker of the Megapack grid battery."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Megapack 3",
+        "en": "Megapack 3"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Kapasitas satu unit naik dari 3,9 menjadi 5 MWh dengan sel baru dan sambungan 78% lebih sedikit. Saat diumumkan, produksi direncanakan mulai akhir 2026 di Houston.",
+        "en": "Capacity per unit rises from 3.9 to 5 MWh with a new cell and 78% fewer connections. At launch, production was planned for late 2026 in Houston."
+       },
+       "angka": {
+        "nilai": "5 MWh",
+        "nilai_en": "5 MWh",
+        "label": {
+         "id": "kapasitas satu unit",
+         "en": "capacity per unit"
+        }
+       },
+       "sumber": {
+        "url": "https://reneweconomy.com.au/tesla-unveils-megapack-3-and-new-megablock-says-they-will-be-40-pct-cheaper-to-build/",
+        "judul": "Tesla unveils Megapack 3 and new Megablock that will slash construction costs by 40 pct",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2025-09-10"
+       }
+      },
+      {
+       "judul": {
+        "id": "Megablock",
+        "en": "Megablock"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Empat Megapack, trafo, dan sakelar dirakit di pabrik menjadi satu blok 20 MWh. Menurut perusahaan, waktu pasang turun 23% dan biaya konstruksi turun 40%.",
+        "en": "Four Megapacks, a transformer and switchgear are preassembled into one 20 MWh block. The company says installation is 23% faster and construction cost 40% lower."
+       },
+       "angka": {
+        "nilai": "20 MWh",
+        "nilai_en": "20 MWh",
+        "label": {
+         "id": "kapasitas satu blok",
+         "en": "capacity per block"
+        }
+       },
+       "sumber": {
+        "url": "https://reneweconomy.com.au/tesla-unveils-megapack-3-and-new-megablock-says-they-will-be-40-pct-cheaper-to-build/",
+        "judul": "Tesla unveils Megapack 3 and new Megablock that will slash construction costs by 40 pct",
+        "penerbit": "RenewEconomy",
+        "tanggal": "2025-09-10"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "form-energy",
+     "nama": "Form Energy",
+     "negara": "US",
+     "situs": "https://formenergy.com",
+     "ringkas": {
+      "id": "Perusahaan asal Amerika Serikat yang membuat baterai besi-udara untuk simpanan berhari-hari.",
+      "en": "US company making iron air batteries for multi day storage."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Baterai besi-udara 100 jam",
+        "en": "100 hour iron air battery"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Baterai besi-udara ini dirancang melepas listrik selama 100 jam. Perusahaan mulai mengirim unit komersial pertamanya ke proyek penyimpanan Great River Energy di Minnesota.",
+        "en": "This iron-air battery is designed to discharge for 100 hours. The company began deploying its first commercial units to Great River Energy's storage project in Minnesota."
+       },
+       "angka": {
+        "nilai": "100 jam",
+        "nilai_en": "100 hours",
+        "label": {
+         "id": "lama melepas daya",
+         "en": "discharge duration"
+        }
+       },
+       "sumber": {
+        "url": "https://econdev.greatriverenergy.com/news/p/item/66011/latitude-media-forms-first-100hour-batteries-are-hitting-the-grid",
+        "judul": "Latitude Media: Form's first 100-hour batteries are hitting the grid",
+        "penerbit": "Great River Energy",
+        "tanggal": "2025-10-29"
+       }
+      },
+      {
+       "judul": {
+        "id": "Pesanan 30 GWh untuk pusat data",
+        "en": "30 GWh order for a data centre"
+       },
+       "tahap": "uji",
+       "tahun": 2026,
+       "isi": {
+        "id": "Baterai besi-udara 30 GWh akan memasok sebagian listrik pusat data baru Google di Minnesota, pemakaian yang butuh cadangan lebih lama dari baterai biasa.",
+        "en": "A 30 GWh iron air battery will partly power a new Google data centre in Minnesota, a use that needs longer backup than ordinary batteries give."
+       },
+       "angka": {
+        "nilai": "30 GWh",
+        "nilai_en": "30 GWh",
+        "label": {
+         "id": "kapasitas yang dipesan",
+         "en": "capacity ordered"
+        }
+       },
+       "sumber": {
+        "url": "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid",
+        "judul": "Form Energy raises $750M to build more 100-hour batteries for the grid",
+        "penerbit": "TechCrunch",
+        "tanggal": "2026-08-12"
+       }
+      }
+     ],
+     "indonesia": null
+    }
+   ]
+  },
+  {
+   "id": "jaringan-hidrogen",
+   "nama": {
+    "id": "Jaringan dan hidrogen",
+    "en": "Grid and hydrogen"
+   },
+   "lead": {
+    "id": "Listrik terbarukan butuh transmisi jarak jauh, gardu yang lebih bersih, dan elektroliser, yaitu alat pemecah air menjadi hidrogen.",
+    "en": "Renewable power needs long distance transmission, cleaner substations and electrolysers, the devices that split water into hydrogen."
+   },
+   "perusahaan": [
+    {
+     "id": "hitachi-energy",
+     "nama": "Hitachi Energy",
+     "negara": "CH",
+     "situs": "https://www.hitachienergy.com",
+     "ringkas": {
+      "id": "Pemasok peralatan transmisi listrik berkantor pusat di Swiss.",
+      "en": "Swiss based supplier of power transmission equipment."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Gardu gas 550 kV tanpa SF6",
+        "en": "SF6 free 550 kV gas insulated switchgear"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Gas SF6, gas rumah kaca yang sangat kuat, diganti campuran gas lain pada gardu 550 kV. Unit pertama dipesan sebagai percontohan untuk State Grid Tiongkok.",
+        "en": "SF6, a very strong greenhouse gas, is replaced by another gas mixture in 550 kV switchgear. The first unit is a pilot for China's State Grid."
+       },
+       "angka": {
+        "nilai": "550 kV",
+        "nilai_en": "550 kV",
+        "label": {
+         "id": "tegangan tanpa SF6",
+         "en": "SF6 free voltage"
+        }
+       },
+       "sumber": {
+        "url": "https://www.hitachienergy.com/news-and-events/press-releases/2025/05/hitachi-energy-to-deliver-the-world-s-first-sf6-free-550-kv-gas-insulated-switchgear",
+        "judul": "Hitachi Energy to deliver the world's first SF6-free 550 kV gas-insulated switchgear",
+        "penerbit": "Hitachi Energy",
+        "tanggal": "2025-05-07"
+       }
+      },
+      {
+       "judul": {
+        "id": "Pemutus sirkuit 420 kV tanpa SF6",
+        "en": "SF6 free 420 kV circuit breaker"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Pemutus sirkuit EconiQ 420 kV yang sanggup memutus arus gangguan 80 kA tanpa SF6 sudah dipesan operator jaringan TenneT Jerman.",
+        "en": "The EconiQ 420 kV live tank breaker, rated 80 kA without SF6, has been ordered by grid operator TenneT Germany."
+       },
+       "angka": {
+        "nilai": "80 kA",
+        "nilai_en": "80 kA",
+        "label": {
+         "id": "arus gangguan yang bisa diputus",
+         "en": "fault current it can break"
+        }
+       },
+       "sumber": {
+        "url": "https://www.hitachienergy.com/news-and-events/press-releases/2026/08/hitachi-energy-helps-customers-accelerate-sf6-free-grid-modernization-with-new-econiq-wins",
+        "judul": "Hitachi Energy helps customers accelerate SF6-free grid modernization with new EconiQ wins",
+        "penerbit": "Hitachi Energy",
+        "tanggal": "2026-08-24"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "Hitachi Energy punya nota kesepahaman dengan PLN sejak 2023 tentang transmisi arus searah tegangan tinggi (HVDC), antara lain untuk rencana sambungan Sumatra-Jawa.",
+       "en": "Hitachi Energy has had an agreement with PLN since 2023 on high voltage direct current (HVDC) transmission, including for the planned Sumatra to Java link."
+      },
+      "sumber": {
+       "url": "https://www.hitachienergy.com/news-and-events/features/2025/10/enabling-indonesia-energy-transition-with-hvdc",
+       "judul": "Enabling Indonesia's Energy Transition with HVDC",
+       "penerbit": "Hitachi Energy",
+       "tanggal": "2025-10-10"
+      }
+     }
+    },
+    {
+     "id": "schneider-electric",
+     "nama": "Schneider Electric",
+     "negara": "FR",
+     "situs": "https://www.se.com",
+     "ringkas": {
+      "id": "Pembuat peralatan listrik dan otomasi asal Prancis.",
+      "en": "French maker of electrical and automation equipment."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "GM AirSeT, gardu primer berisolasi udara",
+        "en": "GM AirSeT primary switchgear with air insulation"
+       },
+       "tahap": "dijual",
+       "tahun": 2025,
+       "isi": {
+        "id": "Udara murni dipakai sebagai isolasi dan ruang hampa untuk memadamkan busur listrik, menggantikan gas SF6. Sensor di dalamnya memantau kondisi alat.",
+        "en": "Pure air insulates and vacuum interrupts the arc, replacing SF6 gas. Built in sensors monitor the equipment's condition."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-launches-future-ready-sf%E2%82%86-free-primary-switchgear-technology-691aff74428c3029a1055e83",
+        "judul": "Schneider Electric Launches Future-Ready SF6-Free Primary Switchgear Technology",
+        "penerbit": "Schneider Electric",
+        "tanggal": "2025-11-17"
+       }
+      },
+      {
+       "judul": {
+        "id": "Sakelar tanpa SF6 untuk jaringan E.ON",
+        "en": "SF6 free switchgear for E.ON grids"
+       },
+       "tahap": "dijual",
+       "tahun": 2025,
+       "isi": {
+        "id": "Perjanjian jangka panjang memasok sakelar tegangan menengah tanpa SF6, primer dan sekunder, ke operator jaringan E.ON di Eropa.",
+        "en": "A long term agreement supplies SF6 free medium voltage primary and secondary switchgear to European grid operator E.ON."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://www.se.com/ie/en/about-us/newsroom/news/press-releases/schneider-electric-and-e-on-sign-long-term-agreement-to-accelerate-the-energy-transition-with-sf%E2%82%86-free-medium-voltage-switchgear-68906dbe971d5d4cad0c0d08",
+        "judul": "Schneider Electric and E.ON Sign Long-Term Agreement to Accelerate the Energy Transition with SF6-Free Medium Voltage Switchgear",
+        "penerbit": "Schneider Electric",
+        "tanggal": "2025-11-03"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "Schneider punya pabrik di Batam yang sejak 2017 diubah menjadi pabrik pintar berbasis sensor dan data.",
+       "en": "Schneider has a factory in Batam that it began turning into a sensor and data driven smart factory in 2017."
+      },
+      "sumber": {
+       "url": "https://lestari.kompas.com/read/2026/03/28/091400786/berkunjung-ke-pabrik-pintar-schneider-electric-di-batam-kolaborasi-manusia",
+       "judul": "Berkunjung ke Pabrik Pintar Schneider Electric di Batam, Kolaborasi Manusia dan AI",
+       "penerbit": "Kompas",
+       "tanggal": "2026-03-28"
+      }
+     }
+    },
+    {
+     "id": "thyssenkrupp-nucera",
+     "nama": "thyssenkrupp nucera",
+     "negara": "DE",
+     "situs": "https://www.thyssenkrupp-nucera.com",
+     "ringkas": {
+      "id": "Pembuat elektroliser asal Jerman.",
+      "en": "German electrolyser maker."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Modul standar 20 MW untuk NEOM",
+        "en": "Standard 20 MW modules for NEOM"
+       },
+       "tahap": "dijual",
+       "tahun": 2024,
+       "isi": {
+        "id": "Elektroliser dibuat sebagai modul seragam yang dirangkai seperti balok susun, sehingga proyek besar lebih cepat dipasang. Menurut perusahaan, per September 2024 sekitar separuh dari lebih dari 2 GW sudah dikirim ke NEOM, Arab Saudi.",
+        "en": "Electrolysers are built as identical modules assembled like building blocks, speeding up large projects. The company said about half of more than 2 GW had reached NEOM, Saudi Arabia, by September 2024."
+       },
+       "angka": {
+        "nilai": "20 MW",
+        "nilai_en": "20 MW",
+        "label": {
+         "id": "kapasitas satu modul",
+         "en": "capacity per module"
+        }
+       },
+       "sumber": {
+        "url": "https://guest.meed.com/thyssenkrupp-delivers-1gw-electrolyser-capacity-to-neom",
+        "judul": "Thyssenkrupp Nucera delivers 1GW electrolyser capacity to Neom",
+        "penerbit": "MEED",
+        "tanggal": "2024-12-17"
+       }
+      },
+      {
+       "judul": {
+        "id": "Kontrak 300 MW di Spanyol",
+        "en": "300 MW contract in Spain"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Unit elektroliser alkali 300 MW akan dipasok untuk Project Onuba milik Moeve di Andalusia, tahap pertama kawasan hidrogen hijau di sana.",
+        "en": "300 MW of alkaline electrolyser units will supply Moeve's Project Onuba in Andalusia, the first phase of a green hydrogen hub there."
+       },
+       "angka": {
+        "nilai": "300 MW",
+        "nilai_en": "300 MW",
+        "label": {
+         "id": "kapasitas elektroliser",
+         "en": "electrolyser capacity"
+        }
+       },
+       "sumber": {
+        "url": "https://ammoniaenergy.org/articles/thyssenkrupp-nucera-electrolyzers-for-projects-in-spain-india",
+        "judul": "thyssenkrupp nucera: electrolyzers for projects in Spain, India",
+        "penerbit": "Ammonia Energy Association",
+        "tanggal": "2026-04-07"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "topsoe",
+     "nama": "Topsoe",
+     "negara": "DK",
+     "situs": "https://www.topsoe.com",
+     "ringkas": {
+      "id": "Perusahaan teknologi proses dan katalis asal Denmark.",
+      "en": "Danish process technology and catalyst company."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Pabrik elektroliser suhu tinggi (SOEC)",
+        "en": "High temperature electrolyser (SOEC) factory"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "SOEC memecah air memakai sel oksida padat pada suhu tinggi, dan menurut perusahaan lebih efisien daripada elektroliser biasa. Pabrik tumpukan selnya di Herning, Denmark.",
+        "en": "SOEC splits water with solid oxide cells at high temperature, which the company says is more efficient than ordinary electrolysers. Its stack factory is in Herning, Denmark."
+       },
+       "angka": {
+        "nilai": "500 MW",
+        "nilai_en": "500 MW",
+        "label": {
+         "id": "kapasitas produksi per tahun",
+         "en": "annual manufacturing capacity"
+        }
+       },
+       "sumber": {
+        "url": "https://www.topsoe.com/news/topsoe-inaugurates-europes-largest-soec-manufacturing-facility",
+        "judul": "Topsoe inaugurates Europe's largest SOEC manufacturing facility",
+        "penerbit": "Topsoe",
+        "tanggal": "2025-10-30"
+       }
+      },
+      {
+       "judul": {
+        "id": "Amonia hijau yang mengikuti naik turunnya angin dan surya",
+        "en": "Green ammonia that follows wind and solar swings"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Pabrik peraga di Ramme, Denmark, mengatur produksi amonia mengikuti pasokan listrik tanpa tangki penyimpan hidrogen. Dikerjakan bersama Skovgaard Energy dan Vestas.",
+        "en": "A demonstration plant in Ramme, Denmark, adjusts ammonia output to the power supply without hydrogen storage. Built with Skovgaard Energy and Vestas."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://www.topsoe.com/news/worlds-first-dynamic-green-ammonia-plant-starts-operations-in-denmark",
+        "judul": "World's first dynamic green ammonia production plant starts operations in Denmark",
+        "penerbit": "Topsoe",
+        "tanggal": "2025-12-22"
+       }
+      }
+     ],
+     "indonesia": null
+    }
+   ]
+  },
+  {
+   "id": "panas-bumi-air",
+   "nama": {
+    "id": "Panas bumi dan air",
+    "en": "Geothermal and water"
+   },
+   "lead": {
+    "id": "Panas dari dalam bumi dan arus laut memberi listrik yang tidak bergantung pada cuaca harian.",
+    "en": "Heat from underground and tidal currents give power that does not depend on the day's weather."
+   },
+   "perusahaan": [
+    {
+     "id": "ormat",
+     "nama": "Ormat Technologies",
+     "negara": "US",
+     "situs": "https://www.ormat.com",
+     "ringkas": {
+      "id": "Pengembang dan pembuat pembangkit panas bumi asal Amerika Serikat.",
+      "en": "US developer and equipment maker for geothermal plants."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Panas bumi rekayasa bersama SLB",
+        "en": "Enhanced geothermal with SLB"
+       },
+       "tahap": "riset",
+       "tahun": 2025,
+       "isi": {
+        "id": "Air dialirkan ke batuan panas yang dibuat berongga (EGS), sehingga tidak perlu reservoir alami. Kedua perusahaan sepakat merancang dan membangun percontohan di salah satu lokasi Ormat.",
+        "en": "Water is circulated through hot rock that has been opened up (EGS), so no natural reservoir is needed. The two firms agreed to design and build a pilot at an Ormat site."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://www.slb.com/news-and-insights/newsroom/press-release/2025/pr-2025-1002-slb-ormat-geothermal-asset-development",
+        "judul": "SLB and Ormat Partner to Accelerate Integrated Geothermal Asset Development and Enhanced Geothermal Systems",
+        "penerbit": "SLB",
+        "tanggal": "2025-10-27"
+       }
+      },
+      {
+       "judul": {
+        "id": "PLTP Ijen 35 MW",
+        "en": "Ijen 35 MW geothermal plant"
+       },
+       "tahap": "dijual",
+       "tahun": 2025,
+       "isi": {
+        "id": "Pembangkit panas bumi pertama di Jawa Timur, dikerjakan usaha patungan Ormat dan Medco Power, mulai memasok listrik komersial.",
+        "en": "East Java's first geothermal plant, built by a joint venture of Ormat and Medco Power, started commercial supply."
+       },
+       "angka": {
+        "nilai": "35 MW",
+        "nilai_en": "35 MW",
+        "label": {
+         "id": "daya tahap pertama",
+         "en": "first phase capacity"
+        }
+       },
+       "sumber": {
+        "url": "https://www.thinkgeoenergy.com/indonesias-35-mw-ijen-geothermal-power-plant-starts-commercial-operations/",
+        "judul": "Indonesia's 35-MW Ijen geothermal power plant starts commercial operations",
+        "penerbit": "ThinkGeoEnergy",
+        "tanggal": "2025-02-10"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "Ormat memiliki usaha patungan dengan Medco Power yang mengoperasikan PLTP Ijen 35 MW di Jawa Timur.",
+       "en": "Ormat co-owns with Medco Power the venture that runs the 35 MW Ijen geothermal plant in East Java."
+      },
+      "sumber": {
+       "url": "https://www.thinkgeoenergy.com/indonesias-35-mw-ijen-geothermal-power-plant-starts-commercial-operations/",
+       "judul": "Indonesia's 35-MW Ijen geothermal power plant starts commercial operations",
+       "penerbit": "ThinkGeoEnergy",
+       "tanggal": "2025-02-10"
+      }
+     }
+    },
+    {
+     "id": "fervo",
+     "nama": "Fervo Energy",
+     "negara": "US",
+     "situs": "https://fervoenergy.com",
+     "ringkas": {
+      "id": "Perusahaan asal Amerika Serikat yang memakai teknik pengeboran migas untuk panas bumi.",
+      "en": "US company that applies oil and gas drilling methods to geothermal."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Listrik pertama Cape Station",
+        "en": "First power at Cape Station"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Teknik panas bumi rekayasa (EGS) membuka jalur air di batuan panas, sehingga listrik bisa dibuat di tempat tanpa uap alami. Pembangkit di Utah mulai mengirim listrik ke jaringan pada September 2026.",
+        "en": "Enhanced geothermal (EGS) opens water paths in hot rock, so power can be made where there is no natural steam. The Utah plant began sending power to the grid in September 2026."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://www.thinkgeoenergy.com/fervo-energy-reports-first-power-generation-at-cape-station-enhanced-geothermal-site-utah/",
+        "judul": "Fervo Energy reports first power generation at Cape Station enhanced geothermal site, Utah",
+        "penerbit": "ThinkGeoEnergy",
+        "tanggal": "2026-09-24"
+       }
+      },
+      {
+       "judul": {
+        "id": "Perluasan 396 MW untuk Google",
+        "en": "396 MW expansion for Google"
+       },
+       "tahap": "uji",
+       "tahun": 2026,
+       "isi": {
+        "id": "Kontrak jual beli listrik jangka panjang membiayai perluasan Cape Station, dengan operasi diperkirakan 2028 dan opsi tambahan sekitar 600 MW.",
+        "en": "A long term power purchase deal funds the Cape Station expansion, due online in 2028, with an option for about 600 MW more."
+       },
+       "angka": {
+        "nilai": "396 MW",
+        "nilai_en": "396 MW",
+        "label": {
+         "id": "daya yang dikontrak",
+         "en": "contracted capacity"
+        }
+       },
+       "sumber": {
+        "url": "https://jpt.spe.org/fervo-google-sign-396-mw-agreement",
+        "judul": "Fervo, Google Sign 396-MW Agreement",
+        "penerbit": "Journal of Petroleum Technology",
+        "tanggal": "2026-09-07"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "pge",
+     "nama": "Pertamina Geothermal Energy",
+     "negara": "ID",
+     "situs": "https://pge.pertamina.com",
+     "ringkas": {
+      "id": "Perusahaan panas bumi anak usaha Pertamina.",
+      "en": "Pertamina's listed geothermal subsidiary."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Flow2Max, pengukur aliran dua fase",
+        "en": "Flow2Max two phase flow meter"
+       },
+       "tahap": "uji",
+       "tahun": 2024,
+       "isi": {
+        "id": "Alat mengukur campuran uap dan air dari sumur secara langsung. Perusahaan menandatangani nota kesepahaman dengan Ecolab untuk mengembangkan dan memasarkannya.",
+        "en": "The device measures the steam and water mix from a well in real time. The company signed an agreement with Ecolab to develop and sell it."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://www.thinkgeoenergy.com/pertamina-geothermal-launches-real-time-two-phase-flow-measurement-technology/",
+        "judul": "Pertamina Geothermal launches real-time two-phase flow measurement technology",
+        "penerbit": "ThinkGeoEnergy",
+        "tanggal": "2024-08-16"
+       }
+      },
+      {
+       "judul": {
+        "id": "Hidrogen hijau dari listrik panas bumi di Ulubelu",
+        "en": "Green hydrogen from geothermal power at Ulubelu"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "Listrik PLTP Ulubelu, Lampung, menjalankan elektroliser membran penukar anion (AEM). Pembangunan dimulai September 2025 dan operasi ditargetkan 2026.",
+        "en": "Power from the Ulubelu geothermal plant in Lampung runs an anion exchange membrane (AEM) electrolyser. Construction started in September 2025 with operation targeted for 2026."
+       },
+       "angka": {
+        "nilai": "100 kg",
+        "nilai_en": "100 kg",
+        "label": {
+         "id": "hidrogen per hari, rancangan",
+         "en": "hydrogen per day, design"
+        }
+       },
+       "sumber": {
+        "url": "https://www.thejakartapost.com/business/2025/09/10/pertamina-breaks-ground-on-3m-green-hydrogen-project.html",
+        "judul": "Pertamina breaks ground on $3m green hydrogen project",
+        "penerbit": "The Jakarta Post",
+        "tanggal": "2025-09-10"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "orbital",
+     "nama": "Orbital Marine Power",
+     "negara": "GB",
+     "situs": "https://www.orbitalmarine.com",
+     "ringkas": {
+      "id": "Perusahaan asal Skotlandia pembuat turbin arus pasang surut terapung.",
+      "en": "Scottish maker of floating tidal stream turbines."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Turbin pasang surut terapung O2",
+        "en": "O2 floating tidal turbine"
+       },
+       "tahap": "uji",
+       "tahun": 2021,
+       "isi": {
+        "id": "Turbin ini terapung dan ditambatkan di perairan Orkney, lalu menyalurkan listrik ke jaringan setempat lewat kabel bawah laut.",
+        "en": "The turbine floats, anchored in Orkney waters, and sends power to the local grid through a subsea cable."
+       },
+       "angka": {
+        "nilai": "2 MW",
+        "nilai_en": "2 MW",
+        "label": {
+         "id": "daya satu unit",
+         "en": "power per unit"
+        }
+       },
+       "sumber": {
+        "url": "https://www.power-eng.com/operations-maintenance/orbital-marine-powers-o2-tidal-turbine-starts-generating-power-at-emec/",
+        "judul": "Orbital Marine Power's O2 tidal turbine starts generating power at EMEC",
+        "penerbit": "Power Engineering",
+        "tanggal": "2021-08-03"
+       }
+      },
+      {
+       "judul": {
+        "id": "Deretan turbin EURO-TIDES",
+        "en": "EURO-TIDES turbine array"
+       },
+       "tahap": "riset",
+       "tahun": 2026,
+       "isi": {
+        "id": "Tiga turbin O2-X generasi baru dan satu O2 akan disambung sebagai satu ladang di pusat uji EMEC. Targetnya terpasang 2028, menunggu pendanaan selesai.",
+        "en": "Three next generation O2-X turbines and one O2 are to run as one farm at the EMEC test centre. Deployment is targeted for 2028, subject to completing funding."
+       },
+       "angka": {
+        "nilai": "4",
+        "nilai_en": "4",
+        "label": {
+         "id": "turbin dalam satu deretan",
+         "en": "turbines in the array"
+        }
+       },
+       "sumber": {
+        "url": "https://www.energyglobal.com/other-renewables/12102026/orbital-marine-power-secures-european-commission-approval-for-tidal-energy-array/",
+        "judul": "Orbital Marine Power secures European Commission approval for tidal energy array",
+        "penerbit": "Energy Global",
+        "tanggal": "2026-10-12"
+       }
+      }
+     ],
+     "indonesia": null
+    }
+   ]
+  },
+  {
+   "id": "pembeli-besar",
+   "nama": {
+    "id": "Pembeli dan pengguna besar",
+    "en": "Large buyers and users"
+   },
+   "lead": {
+    "id": "Perusahaan teknologi dan utilitas ikut menentukan teknologi mana yang dibangun lewat kontrak pembelian jangka panjang dan proyeknya sendiri.",
+    "en": "Tech firms and utilities shape which technologies get built through long term purchase contracts and their own projects."
+   },
+   "perusahaan": [
+    {
+     "id": "google",
+     "nama": "Google",
+     "negara": "US",
+     "situs": "https://sustainability.google",
+     "ringkas": {
+      "id": "Perusahaan teknologi yang membeli listrik bersih untuk pusat datanya.",
+      "en": "Technology company buying clean power for its data centres."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Panas bumi rekayasa di Nevada",
+        "en": "Enhanced geothermal in Nevada"
+       },
+       "tahap": "dijual",
+       "tahun": 2023,
+       "isi": {
+        "id": "Proyek bersama Fervo mengalirkan listrik panas bumi ke jaringan yang memasok pusat data Google, sumber yang menyala saat surya dan angin turun.",
+        "en": "The project with Fervo feeds geothermal power into the grid serving Google's data centres, a source that runs when solar and wind drop."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://blog.google/outreach-initiatives/sustainability/google-fervo-geothermal-energy-partnership/",
+        "judul": "Google and Fervo launch first-of-its-kind geothermal project",
+        "penerbit": "Google",
+        "tanggal": "2023-11-28"
+       }
+      },
+      {
+       "judul": {
+        "id": "Simpanan berhari-hari di Minnesota",
+        "en": "Multi day storage in Minnesota"
+       },
+       "tahap": "uji",
+       "tahun": 2026,
+       "isi": {
+        "id": "Untuk pusat data baru, Google memesan baterai besi-udara Form Energy 30 GWh. Nilainya sekitar 1 miliar dolar Amerika menurut laporan TechCrunch.",
+        "en": "For a new data centre Google ordered a 30 GWh Form Energy iron air battery, worth about 1 billion US dollars according to TechCrunch."
+       },
+       "angka": {
+        "nilai": "30 GWh",
+        "nilai_en": "30 GWh",
+        "label": {
+         "id": "kapasitas baterai",
+         "en": "battery capacity"
+        }
+       },
+       "sumber": {
+        "url": "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid",
+        "judul": "Form Energy raises $750M to build more 100-hour batteries for the grid",
+        "penerbit": "TechCrunch",
+        "tanggal": "2026-08-12"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "microsoft",
+     "nama": "Microsoft",
+     "negara": "US",
+     "situs": "https://www.microsoft.com",
+     "ringkas": {
+      "id": "Perusahaan teknologi pembeli listrik terbarukan dalam jumlah besar.",
+      "en": "Technology company that buys renewable power at large scale."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Kontrak 40 GW energi terbarukan baru",
+        "en": "40 GW of new renewable contracts"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Kontrak jangka panjang dengan pengembang membiayai pembangkit baru di 26 negara. Menurut perusahaan, 19 GW sudah beroperasi.",
+        "en": "Long term contracts with developers fund new plants in 26 countries. The company says 19 GW is already online."
+       },
+       "angka": {
+        "nilai": "40 GW",
+        "nilai_en": "40 GW",
+        "label": {
+         "id": "daya yang dikontrak sejak 2020",
+         "en": "capacity contracted since 2020"
+        }
+       },
+       "sumber": {
+        "url": "https://blogs.microsoft.com/blog/2026/02/18/a-milestone-achievement-in-our-journey-to-carbon-negative/",
+        "judul": "A milestone achievement in our journey to carbon negative",
+        "penerbit": "Microsoft",
+        "tanggal": "2026-02-18"
+       }
+      },
+      {
+       "judul": {
+        "id": "Panel surya berbagi lahan dengan pertanian",
+        "en": "Solar panels sharing land with farming"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Lewat kontrak dengan Sol Systems, tanaman pangan ditanam atau domba digembalakan di bawah deretan panel di Illinois, sehingga lahan tetap menghasilkan.",
+        "en": "Under a deal with Sol Systems, crops grow or sheep graze beneath panel rows in Illinois, so the land keeps producing."
+       },
+       "angka": {
+        "nilai": "270 MW",
+        "nilai_en": "270 MW",
+        "label": {
+         "id": "daya puncak kebun surya Eldorado",
+         "en": "peak capacity of the Eldorado solar farm"
+        }
+       },
+       "sumber": {
+        "url": "https://news.microsoft.com/source/features/sustainability/6-projects-that-helped-microsoft-meet-its-renewable-energy-goal/",
+        "judul": "6 projects that helped Microsoft meet its renewable energy goal",
+        "penerbit": "Microsoft Source",
+        "tanggal": "2026-02-18"
+       }
+      }
+     ],
+     "indonesia": null
+    },
+    {
+     "id": "amazon",
+     "nama": "Amazon",
+     "negara": "US",
+     "situs": "https://sustainability.aboutamazon.com",
+     "ringkas": {
+      "id": "Perusahaan perdagangan daring dan komputasi awan yang membeli listrik bebas karbon.",
+      "en": "E-commerce and cloud company that buys carbon free power."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "Baterai di kebun surya",
+        "en": "Batteries at solar farms"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Listrik siang disimpan untuk malam atau jam puncak. Di Baldy Mesa, California, perangkat lunak pembelajaran mesin mengatur kapan baterai mengisi dan melepas.",
+        "en": "Daytime power is stored for night and peak hours. At Baldy Mesa in California, machine learning software decides when the battery charges and discharges."
+       },
+       "angka": {
+        "nilai": "11",
+        "nilai_en": "11",
+        "label": {
+         "id": "proyek baterai skala besar",
+         "en": "utility scale battery projects"
+        }
+       },
+       "sumber": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-leading-corporate-carbon-free-energy-purchaser",
+        "judul": "Amazon among world's leading corporate purchasers of carbon-free energy",
+        "penerbit": "Amazon",
+        "tanggal": "2026-02-19"
+       }
+      },
+      {
+       "judul": {
+        "id": "Campuran sumber bebas karbon",
+        "en": "A mix of carbon free sources"
+       },
+       "tahap": "dijual",
+       "tahun": 2026,
+       "isi": {
+        "id": "Selain surya dan angin, portofolionya memuat empat perjanjian nuklir dan enam ladang angin lepas pantai di Eropa, menurut perusahaan.",
+        "en": "Besides solar and wind, the portfolio includes four nuclear agreements and six offshore wind farms in Europe, according to the company."
+       },
+       "angka": {
+        "nilai": "300+",
+        "nilai_en": "300+",
+        "label": {
+         "id": "kebun surya dan angin skala besar",
+         "en": "utility scale solar and wind farms"
+        }
+       },
+       "sumber": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-leading-corporate-carbon-free-energy-purchaser",
+        "judul": "Amazon among world's leading corporate purchasers of carbon-free energy",
+        "penerbit": "Amazon",
+        "tanggal": "2026-02-19"
+       }
+      }
+     ],
+     "indonesia": {
+      "isi": {
+       "id": "Pada November 2022 PLN mengumumkan perjanjian dengan Amazon untuk empat proyek surya berkapasitas total 210 MW di Indonesia.",
+       "en": "In November 2022 PLN announced an agreement with Amazon for four solar projects totalling 210 MW in Indonesia."
+      },
+      "sumber": {
+       "url": "https://w.media/pln-amazon-to-develop-210-mw-of-solar-projects-in-indonesia/",
+       "judul": "PLN & Amazon to Develop 210 MW of Solar Projects in Indonesia",
+       "penerbit": "w.media",
+       "tanggal": "2022-11-14"
+      }
+     }
+    },
+    {
+     "id": "pln",
+     "nama": "PLN",
+     "negara": "ID",
+     "situs": "https://web.pln.co.id",
+     "ringkas": {
+      "id": "Perusahaan listrik milik negara Indonesia.",
+      "en": "Indonesia's state owned electricity company."
+     },
+     "inovasi": [
+      {
+       "judul": {
+        "id": "PLTS terapung Cirata",
+        "en": "Cirata floating solar plant"
+       },
+       "tahap": "dijual",
+       "tahun": 2023,
+       "isi": {
+        "id": "Panel surya mengapung di waduk Cirata di Purwakarta, Jawa Barat, bukan dipasang di darat. Diresmikan November 2023.",
+        "en": "The solar panels float on the Cirata reservoir in Purwakarta, West Java, instead of sitting on land. It opened in November 2023."
+       },
+       "angka": {
+        "nilai": "192 MWp",
+        "nilai_en": "192 MWp",
+        "label": {
+         "id": "kapasitas puncak",
+         "en": "peak capacity"
+        }
+       },
+       "sumber": {
+        "url": "https://setkab.go.id/en/president-jokowi-inaugurates-cirata-floating-solar-power-plant/",
+        "judul": "President Jokowi Inaugurates Cirata Floating Solar Power Plant",
+        "penerbit": "Sekretariat Kabinet RI",
+        "tanggal": "2023-11-09"
+       }
+      },
+      {
+       "judul": {
+        "id": "Hidrogen hijau di Muara Karang",
+        "en": "Green hydrogen at Muara Karang"
+       },
+       "tahap": "uji",
+       "tahun": 2023,
+       "isi": {
+        "id": "Pembangkit Muara Karang, Jakarta, mulai membuat hidrogen dengan listrik terbarukan, pabrik hidrogen hijau pertama di Indonesia.",
+        "en": "The Muara Karang power station in Jakarta began making hydrogen with renewable power, Indonesia's first green hydrogen plant."
+       },
+       "angka": {
+        "nilai": "51 ton",
+        "nilai_en": "51 tonnes",
+        "label": {
+         "id": "hidrogen per tahun",
+         "en": "hydrogen per year"
+        }
+       },
+       "sumber": {
+        "url": "https://www.thejakartapost.com/business/2023/10/10/pln-starts-green-hydrogen-production.html",
+        "judul": "PLN starts green hydrogen production",
+        "penerbit": "The Jakarta Post",
+        "tanggal": "2023-10-10"
+       }
+      },
+      {
+       "judul": {
+        "id": "Stasiun pengisian hidrogen Senayan",
+        "en": "Senayan hydrogen refuelling station"
+       },
+       "tahap": "uji",
+       "tahun": 2025,
+       "isi": {
+        "id": "PLN Indonesia Power membuka stasiun pengisian untuk kendaraan berbahan bakar hidrogen di Senayan, Jakarta, yang pertama di Indonesia.",
+        "en": "PLN Indonesia Power opened a refuelling station for hydrogen vehicles in Senayan, Jakarta, the first in Indonesia."
+       },
+       "angka": null,
+       "sumber": {
+        "url": "https://rri.co.id/en/national/1478128/ri-launches-first-hydrogen-refueling-station-eyes-green-future",
+        "judul": "RI Launches First Hydrogen Refueling Station, Eyes Green Future",
+        "penerbit": "RRI",
+        "tanggal": "2025-04-27"
+       }
+      }
+     ],
+     "indonesia": null
+    }
+   ]
+  }
+ ]
+}

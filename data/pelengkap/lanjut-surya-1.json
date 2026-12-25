@@ -1,0 +1,298 @@
+{
+ "berkas": "global/pemasok_surya.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_e7d96993c7",
+   "isi": {
+    "tahun_berdiri": 1997,
+    "kantor_pusat": {
+     "kota": "Hefei",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Sungrow",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Sungrow"
+   }
+  },
+  {
+   "id": "en_897708503e",
+   "isi": {
+    "tahun_berdiri": 2015
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Tesla_Energy"
+   }
+  },
+  {
+   "id": "en_5cf57f047c",
+   "isi": {
+    "tahun_berdiri": 2012,
+    "kantor_pusat": {
+     "kota": "Norwalk",
+     "negara_iso2": "US"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.gamechangeenergy.com/about",
+    "kantor_pusat": "https://www.gamechangeenergy.com/about"
+   }
+  },
+  {
+   "id": "en_34d6683e4e",
+   "isi": {
+    "tahun_berdiri": 2005,
+    "kantor_pusat": {
+     "kota": "Ningbo",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.solisinverters.com/global/companyprofile.html",
+    "kantor_pusat": "https://www.solisinverters.com/global/contactus.html"
+   }
+  },
+  {
+   "id": "en_ccdb90d43c",
+   "isi": {
+    "tahun_berdiri": 1987,
+    "kantor_pusat": {
+     "kota": "Llíria",
+     "negara_iso2": "ES"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://power-electronics.com/about",
+    "kantor_pusat": "https://power-electronics.com/contact"
+   }
+  },
+  {
+   "id": "en_78cfd62fd8",
+   "isi": {
+    "tahun_berdiri": 1998,
+    "kapasitas": [
+     {
+      "kutipan": "Pada 2019 kapasitas harian 5.400 ton.",
+      "segmen": [
+       "kaca"
+      ],
+      "nilai": 5400,
+      "satuan": "t/hari",
+      "jenis": "kapasitas-produksi",
+      "periode": "2019",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://en.wikipedia.org/wiki/Flat_Glass_Group",
+      "sumber_judul": "Flat Glass Group",
+      "sumber_penerbit": "Wikipedia",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Flat_Glass_Group",
+    "kapasitas": "https://en.wikipedia.org/wiki/Flat_Glass_Group"
+   }
+  },
+  {
+   "id": "en_b5f47719ed",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Jiangyin",
+     "negara_iso2": "CN"
+    },
+    "kapasitas": [
+     {
+      "kutipan": "Proyek silikon monokristalin 40 GW milik Shuangliang Silicon Materials (Baotou) mulai melepas kapasitas pada 2022.",
+      "segmen": [
+       "wafer"
+      ],
+      "nilai": 40,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "2022",
+      "cakupan": "proyek Baotou",
+      "sumber_url": "https://www.shuangliang.com/cn/about/aboutus/",
+      "sumber_judul": "公司简介",
+      "sumber_penerbit": "Shuangliang Eco-Energy (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.shuangliangglobal.com/",
+    "kapasitas": "https://www.shuangliang.com/cn/about/aboutus/"
+   }
+  },
+  {
+   "id": "en_623de51d6c",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Xiamen",
+     "negara_iso2": "CN"
+    },
+    "kapasitas": [
+     {
+      "kutipan": "Pabrik perakitan modul dan sistem penyimpanan baterai di Mesquite, Texas, berkapasitas 10 GWh per tahun.",
+      "segmen": [
+       "bess"
+      ],
+      "nilai": 10,
+      "satuan": "GWh/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "pabrik Mesquite, Texas",
+      "sumber_url": "https://www.hithium.com/about/plants.html",
+      "sumber_judul": "Manufacturing Bases",
+      "sumber_penerbit": "HiTHIUM (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.hithium.com/about/plants.html",
+    "kapasitas": "https://www.hithium.com/about/plants.html"
+   }
+  },
+  {
+   "id": "en_4943f59989",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Xianyang",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "http://www.irico.com.cn/"
+   }
+  },
+  {
+   "id": "en_78058d49da",
+   "isi": {
+    "situs": "https://www.meyerburger.com/en/"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Meyer_Burger"
+   }
+  },
+  {
+   "id": "en_4c0257e314",
+   "isi": {
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas produksi baterai litium ion 31 GWh per tahun menurut situs perusahaan.",
+      "segmen": [
+       "bess"
+      ],
+      "nilai": 31,
+      "satuan": "GWh/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://en.lishen.com.cn/",
+      "sumber_judul": "Lishen Battery",
+      "sumber_penerbit": "Lishen (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://en.lishen.com.cn/"
+   }
+  },
+  {
+   "id": "en_0ed28ca920",
+   "isi": {
+    "kapasitas": [
+     {
+      "kutipan": "OCI membenahi pabrik polisilikon Malaysia menjadi berkapasitas 30.000 ton dalam tiga tahun sesudah dibeli pada 2017.",
+      "segmen": [
+       "polisilikon"
+      ],
+      "nilai": 30000,
+      "satuan": "t/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "sekitar 2020",
+      "cakupan": "pabrik Malaysia",
+      "sumber_url": "https://www.bernreuter.com/polysilicon/manufacturers/",
+      "sumber_judul": "Polysilicon Manufacturers",
+      "sumber_penerbit": "Bernreuter Research",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://www.bernreuter.com/polysilicon/manufacturers/"
+   }
+  },
+  {
+   "id": "en_ba044ce3f7",
+   "isi": {
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT Wärtsilä Indonesia",
+      "lokasi": "Kebayoran Lama, Jakarta",
+      "provinsi": "DKI Jakarta",
+      "kategori": "baterai",
+      "sumber_url": "https://www.wartsila.com/idn",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "mitra_indonesia": [
+     {
+      "kutipan": "Wärtsilä memulai operasi di Indonesia pada 1978 dengan diwakili PT Stowindo Power.",
+      "badan_usaha": [
+       "PT Stowindo Power"
+      ],
+      "peran": "perwakilan awal di Indonesia",
+      "sejak": "1978",
+      "sumber_url": "https://www.wartsila.com/idn",
+      "sumber_judul": "Wärtsilä di Indonesia",
+      "sumber_penerbit": "Wärtsilä (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_indonesia": "https://www.wartsila.com/idn",
+    "mitra_indonesia": "https://www.wartsila.com/idn"
+   }
+  },
+  {
+   "id": "en_eb7ac55bdd",
+   "isi": {
+    "mitra_indonesia": [
+     {
+      "kutipan": "PT Aneka Tambang (Antam) disebut berencana bermitra dengan CATL dan LG Energy Solution dalam dua proyek baterai.",
+      "badan_usaha": [
+       "PT Aneka Tambang Tbk"
+      ],
+      "peran": "rencana mitra proyek baterai",
+      "sumber_url": "https://en.wikipedia.org/wiki/Aneka_Tambang",
+      "sumber_judul": "Aneka Tambang",
+      "sumber_penerbit": "Wikipedia",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "mitra_indonesia": "https://en.wikipedia.org/wiki/Aneka_Tambang"
+   }
+  }
+ ]
+}

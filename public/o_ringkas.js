@@ -64,6 +64,8 @@ export function ringkasHtml(o, S, { tombolIkuti, tombolKoreksi }) {
     ubin("tag", t("oj.f.kategori"), { nilai: esc(o.kategori?.label || "") }),
     ubin("petir", t("oj.f.sektor"), { nilai: sek?.startsWith("lain") ? "" : esc(namaSek(sek)), pil: `<span class="oj-pil" title="${esc(t("oj.tip.turunan"))}" tabindex="0">${esc(t("so.pil.est"))}</span>`, tip: t(r.ps.length ? "oj.k.sektor_proyek" : "oj.k.sektor") }),
     ubin("tahun", t("oj.f.tahun"), { nilai: o.tahun_berdiri ? esc(o.tahun_berdiri) : "", dom }),
+    ubin("gedung", t("p19.m.induk"), { nilai: o.induk ? esc(o.induk) : "", dom: domain(o.sumber_isian?.induk || "") }),
+    ubin("orang", t("p19.m.karyawan"), { nilai: o.karyawan?.nilai ? esc(angka(o.karyawan.nilai)) : "", dom: domain(o.sumber_isian?.karyawan || ""), tip: o.karyawan?.per ? tanggal(o.karyawan.per) : "" }),
     ubin("grafik", t("oj.f.saham"), { nilai: o.kode_saham ? esc(o.kode_saham) : "", dom }),
     ...["pendapatan", "laba bersih"].map((m) => { const k = keuTerbaru(o, m); return ubin(m === "pendapatan" ? "kartu" : "grafik", t("oj.f.keu_" + (m === "pendapatan" ? "pendapatan" : "laba"), { tahun: k?.tahun ?? "" }).trim(), { nilai: k ? esc(angka(k.nilai)) : "", satuan: k?.satuan, pil: uangPil(k), dom: k ? domain(k.sumber_url) : "", tip: k ? t("oj.k.keu") : "" }); }),
     ubin("lencana", t("oj.f.aplsi"), { nilai: r.aplsi ? esc(t("oj.ya")) : "", dom: "aplsi.or.id" }),

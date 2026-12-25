@@ -1,0 +1,18 @@
+#!/bin/sh
+# Pindai rahasia di baris yang akan didorong. Dipanggil pre-push.
+# Argumen 1: commit dasar (bawaan: upstream cabang ini, atau seluruh riwayat bila belum ada upstream).
+# Yang dicari: kunci privat, token AWS, Anthropic, OpenAI, GitHub, Slack, Google, dan berkas .dev.vars.
+# Isi rahasia tidak dicetak; hanya nama berkasnya.
+dasar="${1:-$(git rev-parse --verify -q '@{u}' 2>/dev/null || git hash-object -t tree /dev/null)}"
+pola='-----BEGIN [A-Z ]*PRIVATE KEY-----|AKIA[0-9A-Z]{16}|sk-ant-[A-Za-z0-9_-]{20,}|sk-(proj-)?[A-Za-z0-9]{32,}|gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{40,}|xox[abprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{35}'
+kena=$(git diff -U0 "$dasar" HEAD -- . ':(exclude).githooks/pindai-rahasia' ':(exclude)tests/dorong.test.mjs' | awk -v pola="$pola" '
+  /^\+\+\+ / { f = substr($0, 7); next }
+  /^\+/ && $0 ~ pola { print f }' | sort -u)
+vars=$(git diff --name-only "$dasar" HEAD | grep -E '(^|/)\.dev\.vars$')
+if [ -n "$kena$vars" ]; then
+  echo "Push dibatalkan: ada yang mirip rahasia (kunci atau token) di berkas berikut:"
+  printf '%s\n' $kena $vars | sed 's/^/  /'
+  echo "Hapus dari commit, simpan rahasia sebagai secret Cloudflare atau GitHub, lalu cabut token yang sempat ter-commit."
+  exit 1
+fi
+exit 0

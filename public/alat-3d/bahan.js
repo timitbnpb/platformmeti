@@ -12,6 +12,7 @@ export function buatBahan(THREE) {
     perakBelah: std(0xe6e9ec, 0.28, 0.8, { side: THREE.DoubleSide }),
     lumpur: tembus(0x6b4f22, 0.55, 0.4), gas: tembus(0xe8c84a, 0.26, 0.3), api: std(0x3f8cff, 0.4, 0, { emissive: 0x1e5ae0, emissiveIntensity: 0.9 }),
     kaca: tembus(0xbfe0ee, 0.2, 0.05), perekat: tembus(0xf2efe2, 0.16, 0.5), minyak: tembus(0xc98a12, 0.28, 0.15),
+    airJernih: tembus(0x3f9be8, 0.5, 0.15), laut: tembus(0x1d6f9e, 0.42, 0.2), bara: std(0xff8a2a, 0.6, 0, { emissive: 0xd9480f, emissiveIntensity: 0.9 }),
   };
 
   /** Gabungkan banyak geometri jadi satu mesh (satu panggilan gambar). */
@@ -30,11 +31,35 @@ export function buatBahan(THREE) {
     mesh.castShadow = !m.transparent; mesh.receiveShadow = !m.transparent;
     return mesh;
   };
-  bahan.kotak = (l, t, p, x = 0, y = 0, z = 0) => new THREE.BoxGeometry(l, t, p).translate(x, y, z);
-  bahan.tabung = (r, t, x = 0, y = 0, z = 0, sisi = 16) => new THREE.CylinderGeometry(r, r, t, sisi).translate(x, y, z);
+  /** Bentuk dasar bertepi tumpul: tepi siku tidak menangkap kilau, jadi benda terlihat seperti kertas. Normal sisi dipertahankan supaya tepinya tampak membulat. */
+  const bentuk = (pos, nor, sudut) => {
+    const a = [], b = [], n = [], g = new THREE.BufferGeometry(), v = (i) => new THREE.Vector3().fromArray(pos, i * 3);
+    for (const [i, j, k] of sudut) { const p = v(i), q = v(j), r = v(k), balik = q.clone().sub(p).cross(r.clone().sub(p)).dot(p.clone().add(q).add(r)) < 0; a.push(i, balik ? k : j, balik ? j : k); }
+    for (const i of a) { b.push(...pos.slice(i * 3, i * 3 + 3)); n.push(...nor.slice(i * 3, i * 3 + 3)); }
+    g.setAttribute("position", new THREE.Float32BufferAttribute(b, 3)); g.setAttribute("normal", new THREE.Float32BufferAttribute(n, 3));
+    return g;
+  };
+  bahan.kotak = (l, t, p, x = 0, y = 0, z = 0) => {
+    const s = [l / 2, t / 2, p / 2], kecil = Math.min(l, t, p), c = kecil * 0.08;
+    if (kecil < Math.max(l, t, p) * 0.012) return new THREE.BoxGeometry(l, t, p).translate(x, y, z).toNonIndexed(); // lembaran tipis: tepinya tak terlihat
+    const pos = [], nor = [], T = [], id = (o, a) => o * 3 + a; // o = sudut 0..7, a = sumbu sisi yang memiliki titik ini
+    for (let o = 0; o < 8; o++) for (let a = 0; a < 3; a++) for (let k = 0; k < 3; k++) { const m = o >> k & 1 ? 1 : -1; pos.push(m * (k === a ? s[k] : s[k] - c)); nor.push(k === a ? m : 0); }
+    for (let a = 0; a < 3; a++) {
+      const b = 1 << (a + 1) % 3, d = 1 << (a + 2) % 3;
+      for (const o of [0, 1 << a]) T.push([id(o, a), id(o | b, a), id(o | b | d, a)], [id(o, a), id(o | b | d, a), id(o | d, a)]);
+      for (const o of [0, b, d, b | d]) { const e = o | 1 << a, m = (a + 1) % 3, n = (a + 2) % 3; T.push([id(o, m), id(e, m), id(e, n)], [id(o, m), id(e, n), id(o, n)]); }
+    }
+    for (let o = 0; o < 8; o++) T.push([id(o, 0), id(o, 1), id(o, 2)]);
+    return bentuk(pos, nor, T).translate(x, y, z);
+  };
+  bahan.tabung = (r, t, x = 0, y = 0, z = 0, sisi = 28) => {
+    const c = Math.min(r, t) * 0.08, pos = [], nor = [], T = [];
+    for (let i = 0; i < sisi; i++) { const q = i / sisi * Math.PI * 2, a = Math.cos(q), b = Math.sin(q); for (const [k, h, ny] of [[r - c, t / 2, 1], [r, t / 2 - c, 0], [r, c - t / 2, 0], [r - c, -t / 2, -1]]) { pos.push(a * k, h, b * k); nor.push(ny ? 0 : a, ny, ny ? 0 : b); } }
+    for (let i = 0; i < sisi; i++) { const a = i * 4, b = (i + 1) % sisi * 4; for (let k = 0; k < 3; k++) T.push([a + k, b + k, b + k + 1], [a + k, b + k + 1, a + k + 1]); if (i > 0 && i < sisi - 1) T.push([0, a, a + 4], [3, a + 3, a + 7]); }
+    return bentuk(pos, nor, T).translate(x, y, z);
+  };
   /** Perakit model: tambah(kunci, geometri, bahan) menaruh satu mesh ke bagian; pusatkan() menaruh titik asal di tengah alas. */
-  bahan.rakit = () => {
-    const akar = new THREE.Group(), bagian = {};
+  bahan.rakit = (akar = new THREE.Group(), bagian = {}) => { // beri akar dan bagian model lain untuk menambahinya
     const tambah = (kunci, geo, m) => {
       const g = bagian[kunci] ?? (bagian[kunci] = new THREE.Group());
       g.add(bahan.gabung([].concat(geo), m)); akar.add(g);

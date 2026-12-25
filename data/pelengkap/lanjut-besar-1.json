@@ -1,0 +1,172 @@
+{
+ "berkas": "proyek_besar.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0078",
+   "isi": {
+    "induk": "Kalla Group"
+   },
+   "sumber": {
+    "induk": "https://katadata.co.id/amp/berita/energi/5e9a5597d37c0/pln-teken-perjanjian-jual-beli-listrik-dengan-perusahaan-grup-kalla"
+   }
+  },
+  {
+   "id": "pj_0080",
+   "isi": {
+    "induk": "PLN"
+   },
+   "sumber": {
+    "induk": "https://id.wikipedia.org/wiki/PLN_Nusantara_Power"
+   }
+  },
+  {
+   "id": "pj_0142",
+   "isi": {
+    "prov": "Sulawesi Tengah",
+    "induk": "Kalla Group"
+   },
+   "sumber": {
+    "prov": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/presiden-jokowi-resmikan-plta-poso-energy-dan-malea-energy",
+    "induk": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/635d17eb1b738/grup-kalla-bangun-plta-di-sulawesi-dan-sumatra-1230-mw"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100001045705",
+   "isi": {
+    "induk": "Kalla Group"
+   },
+   "sumber": {
+    "induk": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/635d17eb1b738/grup-kalla-bangun-plta-di-sulawesi-dan-sumatra-1230-mw"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100001045707",
+   "isi": {
+    "induk": "Kalla Group"
+   },
+   "sumber": {
+    "induk": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/635d17eb1b738/grup-kalla-bangun-plta-di-sulawesi-dan-sumatra-1230-mw"
+   }
+  },
+  {
+   "id": "pj_0154",
+   "isi": {
+    "porsi": 100,
+    "induk": "PLN"
+   },
+   "sumber": {
+    "porsi": "https://www.power-technology.com/marketdata/koto-panjang-indonesia/",
+    "induk": "https://www.power-technology.com/marketdata/koto-panjang-indonesia/"
+   }
+  },
+  {
+   "id": "pj_0158",
+   "isi": {
+    "induk": "MIND ID"
+   },
+   "sumber": {
+    "induk": "https://mind.id/en/news/investasi-lingkungan-progresif-dari-mind-id-group-diharapkan-jadi-barometer-sektor-pertambangan"
+   }
+  },
+  {
+   "id": "pj_0159",
+   "isi": {
+    "induk": "MIND ID"
+   },
+   "sumber": {
+    "induk": "https://mind.id/en/news/investasi-lingkungan-progresif-dari-mind-id-group-diharapkan-jadi-barometer-sektor-pertambangan"
+   }
+  },
+  {
+   "id": "pj_0190",
+   "isi": {
+    "induk": "PLN"
+   },
+   "sumber": {
+    "induk": "https://www.power-technology.com/marketdata/singkarak-indonesia/"
+   }
+  },
+  {
+   "id": "pj_0214",
+   "isi": {
+    "induk": "MIND ID"
+   },
+   "sumber": {
+    "induk": "https://finance.detik.com/ekonomi-hijau/d-7482491/inalum-genjot-produksi-aluminium-pakai-energi-terbarukan"
+   }
+  },
+  {
+   "id": "pj_0216",
+   "isi": {
+    "induk": "MIND ID"
+   },
+   "sumber": {
+    "induk": "https://finance.detik.com/ekonomi-hijau/d-7482491/inalum-genjot-produksi-aluminium-pakai-energi-terbarukan"
+   }
+  },
+  {
+   "id": "pj_0229",
+   "isi": {
+    "tahun_operasi": 2000
+   },
+   "sumber": {
+    "tahun_operasi": "https://en.wikipedia.org/wiki/Darajat_Power_Station"
+   }
+  },
+  {
+   "id": "pj_0230",
+   "isi": {
+    "tahun_operasi": 1994
+   },
+   "sumber": {
+    "tahun_operasi": "https://www.power-technology.com/marketdata/power-plant-profile-gunung-salak-geothermal-power-plant-indonesia/"
+   }
+  },
+  {
+   "id": "pj_0231",
+   "isi": {
+    "tahun_operasi": 1997
+   },
+   "sumber": {
+    "tahun_operasi": "https://www.acenrenewables.com/?p=33842"
+   }
+  },
+  {
+   "id": "pj_0241",
+   "isi": {
+    "tahun_operasi": 2000
+   },
+   "sumber": {
+    "tahun_operasi": "https://en.wikipedia.org/wiki/Geothermal_power_in_Indonesia"
+   }
+  },
+  {
+   "id": "pj_0249",
+   "isi": {
+    "induk": "PLN"
+   },
+   "sumber": {
+    "induk": "https://www.thejakartapost.com/news/2017/06/16/pertamina-completes-us397-million-geothermal-units-in-lampung.html"
+   }
+  },
+  {
+   "id": "pj_0272",
+   "isi": {
+    "induk": "Kaishan Group"
+   },
+   "sumber": {
+    "induk": "https://www.thinkgeoenergy.com/kaishan-acquires-100-stake-at-sorik-marapi-geothermal-power-indonesia/"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100000602102",
+   "isi": {
+    "induk": "PLN"
+   },
+   "sumber": {
+    "induk": "https://www.power-technology.com/marketdata/bakaru-indonesia/"
+   }
+  }
+ ]
+}

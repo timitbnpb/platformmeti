@@ -2,6 +2,7 @@
    Butir ringkas: j judul, s sub, u tautan, x teks cari tambahan (alias, singkatan, nomor), b tingkat bukti, e=1 tautan luar,
    l=1 logo organisasi, p kode lambang provinsi, t teknologi, st status, k kunci i18n (halaman). Normalisasi + peringkat ada di public/inti/cari_rumus.js.
    Pakai: node scripts/pipa/indeks_cari.mjs   (hukum: public/data/hukum/katalog.json dipakai bila ada) */
+import { TEMA } from "../../public/analisis/alat.js";
 import { SEMUA, kodeHal } from "../../public/inti/peta_situs.js";
 import { ALAT } from "../../public/alat/registri.js";
 import { rumahTek, rumahTopik } from "../../public/inti/rumah_tek.js";
@@ -94,6 +95,8 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
 
   for (const i of data("inovasi")?.inovasi || []) tambah("inovasi", b(i.nama, [i.jenis, i.status].filter(Boolean).join(", "), "/direktori?tampil=inovasi", [...(i.sektor || []), ...(i.pembuat || []).map((x) => x?.nama), String(i.ringkasan || "").slice(0, 160)]));
 
+  for (const i of baris(data("inovasi_depan"))) tambah("inovasi", b(i.nama.id, "Inovasi ke depan", `/teknologi?iv=${i.id}#inovasi-depan`, [i.nama.en, i.apa.id], { n: { en: i.nama.en } }));
+
   for (const d of data("pendanaan")?.pendanaan || []) tambah("pendanaan", b(d.nama, [d.pemberi, d.jenis].filter(Boolean).join(", "), "/direktori?tampil=pendanaan", [d.pemberi, ...(d.sektor || []), ...(d.sasaran || [])], { b: d.tingkat_bukti }));
 
   for (const g of baris(data("program_analisis"))) tambah("program", b(g.nama?.id, g.tahap_ket?.id ? String(g.tahap_ket.id).slice(0, 90) : "", "/program/" + encodeURIComponent(g.kode), ["program nasional", g.nama?.en]));
@@ -122,6 +125,10 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
 
   for (const a of baris(data("alat"))) tambah("halaman", b(a.nama.id, "Alat dalam 3D", "/alat-3d/" + a.id, [a.nama.en, a.ringkas.id]));
   for (const d of baris(data("alat_denah"))) tambah("halaman", b(d.nama.id, "Denah hidup 3D", "/alat-3d/denah/" + d.id, [d.nama.en, d.ringkas.id]));
+  for (const k of data("jenis_pembangkit")?.keluarga || []) for (const j of k.jenis) tambah("halaman", b(j.nama.id, "Jenis pembangkit 3D", "/jenis-pembangkit#" + j.id, [j.nama.en, j.ringkas.id]));
+  for (const d of baris(data("berkas_proyek/indeks"))) tambah("halaman", b(d.nama.id, "Berkas proyek", "/berkas-proyek#" + d.id, [d.nama.en, d.ringkas.id], { n: { en: d.nama.en, zh: d.nama.zh } }));
+  for (const k of data("inovasi_perusahaan")?.kelompok || []) for (const p of k.perusahaan) for (const i of p.inovasi) tambah("halaman", b(i.judul.id, p.nama, "/inovasi#p-" + p.id, [i.judul.en, p.nama, k.nama.id]));
+  for (const [f, l] of [["iklim", "butir"], ["biaya", "banding"], ["unggul", "unggul"], ["unggul", "batas"], ["hidup", "jalur"]]) for (const x of data("kenapa/" + f)?.[l] || []) { const j = x.judul ?? x.energi; if (j) tambah("halaman", b(j.id, "Kenapa energi terbarukan", `/kenapa#${f}${x.k ? "-" + x.k : ""}`, [j.en], { n: { en: j.en, zh: j.zh } })); }
 
   for (const [href, k, kata] of HALAMAN) tambah("halaman", b(id[k] || href, "", href, kata ?? href.slice(1), { k }));
   const ada = new Set(HALAMAN.map(([h]) => h));
@@ -140,11 +147,11 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
   }
 
   // analisis (Ruang analisis), alat hitung (/alat), dan angka kunci
-  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok"]) for (const a of baris(data(f)))
+  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok", ...TEMA.map((t) => "ruang_analisis_info_" + t)]) for (const a of baris(data(f)))
     tambah("analisis", b(a.judul.id, a.tanya?.id, "/ruang-analisis?a=" + encodeURIComponent(a.id), [a.judul.en, a.tanya?.en, a.grup], { n: { en: a.judul.en, zh: a.judul.zh }, sn: a.tanya?.en, b: a.bukti }));
   for (const a of ALAT) tambah("alat", b(id[`alat.${a.id}.judul`], id[`alat.${a.id}.ringkas`], "/alat?a=" + a.id, ["alat hitung kalkulator", a.id], { k: `alat.${a.id}.judul` }));
-  for (const k of ["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"]) { const d = data("pengetahuan/" + k);
-    for (const p of d?.butir || []) tambah("pengetahuan", b(p.judul.id, d.nama.id, `/pengetahuan#${k}-${p.k}`, [p.judul.en, p.isi.id.slice(0, 160)], { n: { en: p.judul.en, zh: p.judul.zh }, sn: d.nama.en })); }
+  for (const k of ["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"]) { const d = data("pengetahuan/" + k), l = data(`pengetahuan/${k}-lanjut`);
+    for (const p of [...(d?.butir || []), ...(l?.butir || [])]) tambah("pengetahuan", b(p.judul.id, d.nama.id, `/pengetahuan#${k}-${p.k}`, [p.judul.en, p.isi.id.slice(0, 160)], { n: { en: p.judul.en, zh: p.judul.zh }, sn: d.nama.en })); }
   for (const a of data("angka_kunci")?.angka || []) if (a.nilai != null)
     tambah("angka", b(a.nama.id, `${a.nilai.toLocaleString("id-ID")} ${a.satuan} (${a.tahun})`, a.dipakai_di?.[0] || "/insight", [a.nama.en, a.definisi?.id], { n: { en: a.nama.en, zh: a.nama.zh }, b: a.tingkat_bukti }));
 

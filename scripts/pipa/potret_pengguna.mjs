@@ -82,6 +82,8 @@ export function bandingProvinsi(W = J('wilayah.json'), P = J('peluang.json'), A 
       jaringan: {
         rasio_elektrifikasi_persen: w.rasio_elektrifikasi?.nilai ?? null, tahun_rasio: w.rasio_elektrifikasi?.tahun ?? null,
         desa_berlistrik_persen: a?.persen_berlistrik ?? null, desa_non_pln_persen: a?.persen_non_pln ?? null, jumlah_desa: a?.jumlah_desa ?? null, tahun_desa: A.tahun_data ?? null,
+        // Basis kedua: rumah tangga menurut sumber penerangan (BPS Susenas), beda definisi dari rasio elektrifikasi ESDM.
+        rt_pln_persen: w.penerangan?.pln ?? null, rt_non_pln_persen: w.penerangan?.non_pln ?? null, rt_tanpa_listrik_persen: w.penerangan?.tanpa ?? null, tahun_rt: w.penerangan?.tahun ?? null,
         sumber_id: 'statlistrik2024',
       },
     };
@@ -89,6 +91,7 @@ export function bandingProvinsi(W = J('wilayah.json'), P = J('peluang.json'), A 
   const sumber = [
     { id: 'heesi2025', judul: 'Handbook of Energy and Economic Statistics of Indonesia 2025, Tabel 6.4.9', url: 'https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'statlistrik2024', judul: 'Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (Tabel 7, 9, 22)', url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
+    { id: 'bps-penerangan', judul: 'BPS Susenas, Persentase Rumah Tangga Menurut Provinsi dan Sumber Penerangan 2025', url: 'https://www.bps.go.id/id/statistics-table/2/NzgxIzI=/persentase-rumah-tangga-menurut-provinsi-dan-sumber--penerangan--persen-.html', tanggal: '2026-12-25', tingkat_bukti: 'resmi' },
     { id: 'kepmen-bpp', judul: 'Kepmen ESDM 169.K/HK.02/MEM.M/2021 (BPP pembangkitan 2020), transkripsi di data peluang METI', url: 'https://jdih.esdm.go.id/', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'perpres112', judul: 'Perpres 112/2022 Lampiran II (faktor lokasi F)', url: 'https://peraturan.bpk.go.id/Details/225308', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
   ];

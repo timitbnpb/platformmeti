@@ -32,6 +32,7 @@ export const KATALOG = {
   laju_terlampaui: [429, "Terlalu sering. Coba lagi nanti."],
   server: [500, "Terjadi kesalahan di server."],
   layanan: [503, "Layanan belum siap."],
+  gangguan: [503, "Sebagian layanan sedang terganggu. Coba lagi beberapa saat lagi."],
 };
 
 export class Galat extends Error {
@@ -241,3 +242,11 @@ export function peringatSalt(nama, env, rahasia) {
 // Ganti <title> pada HTML cangkang; teks di-escape (bukan dibuang).
 export const escHtml = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 export const gantiJudul = (html, judul) => html.replace(/<title[^>]*>[^<]*<\/title>/, () => `<title>${escHtml(judul)}</title>`);
+
+export function bacaCookie(req, nama = "sesi") {
+  for (const c of (req.headers.get("cookie") || "").split(";")) {
+    const [k, ...v] = c.trim().split("=");
+    if (k === nama) return v.join("=");
+  }
+  return null;
+}

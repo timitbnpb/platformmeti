@@ -1,0 +1,647 @@
+{
+ "baris": [
+  {
+   "id": "in-sos-masak-desa-kota",
+   "grup": "kebijakan",
+   "bentuk": "garis",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_bank-dunia.json"
+   ],
+   "judul": {
+    "id": "Memasak bersih: desa mengejar kota",
+    "en": "Clean cooking: villages catching up with cities",
+    "zh": "清洁炊事：农村追赶城市"
+   },
+   "tanya": {
+    "id": "Berapa selisih akses memasak bersih antara desa dan kota di Indonesia sejak 2000?",
+    "en": "How big is the gap in clean cooking access between rural and urban Indonesia since 2000?",
+    "zh": "2000年以来印尼城乡清洁炊事普及差距多大？"
+   },
+   "inti": {
+    "id": "selisih poin persen antara kota dan desa pada tahun terakhir",
+    "en": "urban minus rural gap in the latest year, in percentage points",
+    "zh": "最新年份城乡差距（百分点）"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Akses bahan bakar dan teknologi memasak bersih, desa dan kota (Bank Dunia, sumber asal WHO). Angkanya perkiraan.",
+    "en": "Access to clean cooking fuels and technologies, rural and urban (World Bank, from WHO). Modelled estimates."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/country/indonesia",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "persen penduduk",
+    "en": "percent of population",
+    "zh": "占人口%"
+   }
+  },
+  {
+   "id": "in-sos-bahan-bakar",
+   "grup": "kebijakan",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Dari minyak tanah ke gas di dapur",
+    "en": "From kerosene to gas in the kitchen",
+    "zh": "厨房从煤油转向燃气"
+   },
+   "tanya": {
+    "id": "Bahan bakar apa yang dipakai rumah tangga Indonesia untuk memasak, dan bagaimana bergeser?",
+    "en": "What fuels do Indonesian households cook with, and how has that shifted?",
+    "zh": "印尼家庭用什么燃料做饭，如何变化？"
+   },
+   "inti": {
+    "id": "porsi penduduk yang memasak dengan gas pada tahun terakhir",
+    "en": "share of people cooking with gas in the latest year",
+    "zh": "最新年份用燃气做饭的人口比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO porsi penduduk menurut bahan bakar utama memasak, tiap dua tahun.",
+    "en": "WHO estimates of population by primary cooking fuel, every two years."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-orang-polusi",
+   "grup": "kebijakan",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Berapa orang masih memasak dengan bahan bakar berasap?",
+    "en": "How many still cook with smoky fuels?",
+    "zh": "还有多少人用污染燃料做饭？"
+   },
+   "tanya": {
+    "id": "Berapa juta orang Indonesia masih memasak dengan bahan bakar berpolusi, di desa dan di kota?",
+    "en": "How many million Indonesians still cook with polluting fuels, rural and urban?",
+    "zh": "印尼城乡各有多少百万人仍用污染燃料做饭？"
+   },
+   "inti": {
+    "id": "total nasional menurut WHO pada tahun terakhir",
+    "en": "WHO national total in the latest year",
+    "zh": "WHO公布的最新年份全国总数"
+   },
+   "satuan": {
+    "id": "juta orang",
+    "en": "million people",
+    "zh": "百万人"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO penduduk yang terutama memakai bahan bakar berpolusi (kayu, arang, batu bara, minyak tanah). Jumlah desa dan kota pada grafik tidak persis sama dengan total nasional WHO.",
+    "en": "WHO estimate of people relying mainly on polluting fuels. Rural plus urban in the chart does not exactly equal the WHO national total."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-penyakit-dapur",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Penyakit dari asap dapur",
+    "en": "Diseases from cooking smoke",
+    "zh": "厨房油烟导致的疾病"
+   },
+   "tanya": {
+    "id": "Penyakit apa yang menyebabkan kematian akibat asap dapur di Indonesia?",
+    "en": "Which diseases cause the deaths linked to cooking smoke in Indonesia?",
+    "zh": "印尼厨房油烟相关死亡由哪些疾病造成？"
+   },
+   "inti": {
+    "id": "kematian dari lima penyakit ini pada tahun perkiraan WHO",
+    "en": "deaths from these five diseases in WHO's estimate year",
+    "zh": "WHO估计年份这五种疾病的死亡数"
+   },
+   "satuan": {
+    "id": "kematian per tahun",
+    "en": "deaths per year",
+    "zh": "人/年"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan model WHO 2023 untuk kematian yang dapat dikaitkan dengan polusi udara rumah tangga.",
+    "en": "WHO 2023 modelled deaths attributable to household air pollution."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-dapur-vs-luar",
+   "grup": "kebijakan",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Asap dapur dan udara luar",
+    "en": "Cooking smoke and outdoor air",
+    "zh": "厨房油烟与室外空气"
+   },
+   "tanya": {
+    "id": "Mana yang lebih mematikan di Indonesia: asap dapur atau polusi udara luar?",
+    "en": "Which kills more in Indonesia: cooking smoke or outdoor air pollution?",
+    "zh": "在印尼，厨房油烟与室外污染哪个致死更多？"
+   },
+   "inti": {
+    "id": "kematian udara luar dibanding asap dapur untuk lima penyakit yang sama",
+    "en": "outdoor-air deaths relative to cooking-smoke deaths for the same five diseases",
+    "zh": "同样五种疾病下室外污染死亡与油烟死亡之比"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO 2023. Kedua risiko tumpang tindih, jadi angkanya tidak untuk dijumlahkan.",
+    "en": "WHO 2023 estimates. The two risks overlap, so do not add them."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "kematian",
+    "en": "deaths",
+    "zh": "死亡数"
+   }
+  },
+  {
+   "id": "in-sos-perempuan-lelaki",
+   "grup": "kebijakan",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Asap dapur: perempuan dan laki-laki",
+    "en": "Cooking smoke: women and men",
+    "zh": "厨房油烟：女性与男性"
+   },
+   "tanya": {
+    "id": "Apakah perempuan dan laki-laki menanggung kematian akibat asap dapur sama banyak?",
+    "en": "Do women and men bear cooking-smoke deaths equally?",
+    "zh": "女性和男性承受的油烟死亡一样多吗？"
+   },
+   "inti": {
+    "id": "porsi perempuan dari kematian lima penyakit tersebut",
+    "en": "women's share of deaths from the five diseases",
+    "zh": "五种疾病死亡中女性占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO 2023 menurut jenis kelamin. Angka jumlah, belum disesuaikan dengan umur.",
+    "en": "WHO 2023 estimates by sex, counts not age-adjusted."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "kematian",
+    "en": "deaths",
+    "zh": "死亡数"
+   }
+  },
+  {
+   "id": "in-sos-laju-asean",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Risiko asap dapur di ASEAN",
+    "en": "Cooking-smoke risk across ASEAN",
+    "zh": "东盟厨房油烟风险"
+   },
+   "tanya": {
+    "id": "Negara ASEAN mana yang angka kematian akibat asap dapurnya paling tinggi?",
+    "en": "Which ASEAN country has the highest death rate from cooking smoke?",
+    "zh": "东盟哪个国家油烟死亡率最高？"
+   },
+   "inti": {
+    "id": "angka kematian Indonesia, disesuaikan umur",
+    "en": "Indonesia's age-standardized death rate",
+    "zh": "印尼年龄标化死亡率"
+   },
+   "satuan": {
+    "id": "per 100 ribu penduduk",
+    "en": "per 100,000 people",
+    "zh": "每10万人"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO 2023, angka kematian akibat polusi udara rumah tangga disesuaikan umur.",
+    "en": "WHO 2023 age-standardized household air pollution death rates."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-kematian-twh",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_owid.json"
+   ],
+   "judul": {
+    "id": "Kematian per unit listrik",
+    "en": "Deaths per unit of electricity",
+    "zh": "每单位电力的死亡数"
+   },
+   "tanya": {
+    "id": "Berapa kematian per TWh untuk tiap sumber listrik?",
+    "en": "How many deaths per TWh does each power source cause?",
+    "zh": "各类电源每太瓦时造成多少死亡？"
+   },
+   "inti": {
+    "id": "sumber dengan angka tertinggi di daftar",
+    "en": "the source with the highest figure on the list",
+    "zh": "列表中最高的电源"
+   },
+   "satuan": {
+    "id": "kematian per TWh",
+    "en": "deaths per TWh",
+    "zh": "人/太瓦时"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rata-rata kajian (banyak dari Eropa) atas kecelakaan dan polusi udara; dampak di negara dengan PLTU tanpa pengendali emisi bisa jauh lebih besar.",
+    "en": "Literature averages (largely Europe) of accidents and air pollution; impacts can be far higher where coal lacks controls."
+   },
+   "tautan": [
+    "/teknologi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, death rates per unit of electricity (Markandya dan Wilkinson; Sovacool dkk.)",
+     "url": "https://ourworldindata.org/grapher/death-rates-from-energy-production-per-twh",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-rugi-polusi",
+   "grup": "kebijakan",
+   "bentuk": "garis",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_bank-dunia.json"
+   ],
+   "judul": {
+    "id": "Kerugian akibat polusi partikel",
+    "en": "Cost of particulate pollution",
+    "zh": "颗粒物污染的经济损失"
+   },
+   "tanya": {
+    "id": "Berapa besar kerugian akibat polusi partikel dibanding pendapatan nasional?",
+    "en": "How large is particulate pollution damage relative to national income?",
+    "zh": "颗粒物污染损失占国民收入多大？"
+   },
+   "inti": {
+    "id": "bagian pendapatan nasional bruto pada tahun terakhir data",
+    "en": "share of gross national income in the latest year of data",
+    "zh": "最新数据年份占国民总收入的比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Penyusutan neto Bank Dunia untuk kerusakan emisi partikel (NY.ADJ.DPEM.GN.ZS); cakupan metodenya sempit.",
+    "en": "World Bank adjusted-savings particulate damage (NY.ADJ.DPEM.GN.ZS); a narrow measure."
+   },
+   "tautan": [
+    "/kebijakan"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/country/indonesia",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-sekolah",
+   "grup": "kebijakan",
+   "bentuk": "garis",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Sekolah yang berlistrik",
+    "en": "Schools with electricity",
+    "zh": "通电学校"
+   },
+   "tanya": {
+    "id": "Jenjang sekolah mana yang paling sering belum punya listrik?",
+    "en": "Which school level most often lacks electricity?",
+    "zh": "哪个学段最常缺电？"
+   },
+   "inti": {
+    "id": "porsi SD yang berlistrik pada tahun terakhir",
+    "en": "share of primary schools with electricity in the latest year",
+    "zh": "最新年份通电小学比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Indikator SDG 4.a.1 (UNESCO UIS). Tahun kosong tidak diisi. Sambungan listrik tidak sama dengan pasokan andal.",
+    "en": "SDG indicator 4.a.1 (UNESCO UIS). Missing years stay blank. Connection is not reliable supply."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-subsidi-orang",
+   "grup": "kebijakan",
+   "bentuk": "kolom",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Subsidi bahan bakar fosil per orang",
+    "en": "Fossil-fuel subsidy per person",
+    "zh": "人均化石燃料补贴"
+   },
+   "tanya": {
+    "id": "Berapa subsidi bahan bakar fosil Indonesia per orang tiap tahun?",
+    "en": "How much fossil-fuel subsidy per person does Indonesia give each year?",
+    "zh": "印尼每年人均化石燃料补贴多少？"
+   },
+   "inti": {
+    "id": "dolar AS per orang pada tahun terakhir data",
+    "en": "US dollars per person in the latest year of data",
+    "zh": "最新数据年份人均美元"
+   },
+   "satuan": {
+    "id": "USD per orang",
+    "en": "USD per person",
+    "zh": "美元/人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Indikator SDG 12.c.1 dari IEA dan OECD, dolar berjalan. Mencakup subsidi konsumsi dan produksi menurut definisi sumber, bukan angka APBN.",
+    "en": "SDG 12.c.1 from IEA and OECD, current dollars; source definition, not budget figures."
+   },
+   "tautan": [
+    "/kebijakan"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-subsidi-asean",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Subsidi fosil dibanding ekonomi",
+    "en": "Fossil subsidies relative to the economy",
+    "zh": "化石补贴相对经济规模"
+   },
+   "tanya": {
+    "id": "Berapa subsidi fosil Indonesia sebagai porsi PDB dibanding negara ASEAN?",
+    "en": "How do Indonesia's fossil subsidies compare as a share of GDP across ASEAN?",
+    "zh": "印尼化石补贴占GDP比重在东盟中如何？"
+   },
+   "inti": {
+    "id": "porsi PDB Indonesia pada 2024",
+    "en": "Indonesia's share of GDP in 2024",
+    "zh": "2024年印尼占GDP比重"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Indikator SDG 12.c.1 (IEA, OECD) tahun 2024; negara tanpa angka tidak digambar.",
+    "en": "SDG 12.c.1 (IEA, OECD), 2024; countries without data are omitted."
+   },
+   "tautan": [
+    "/kebijakan"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-subsidi-vs-dana",
+   "grup": "kebijakan",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Subsidi fosil dan dana energi bersih",
+    "en": "Fossil subsidies and clean-energy money",
+    "zh": "化石补贴与清洁能源资金"
+   },
+   "tanya": {
+    "id": "Seberapa besar subsidi bahan bakar fosil dibanding dana internasional energi bersih yang diterima Indonesia?",
+    "en": "How do fossil subsidies compare with international clean-energy funds received by Indonesia?",
+    "zh": "印尼化石补贴与所获国际清洁能源资金相比如何？"
+   },
+   "inti": {
+    "id": "subsidi dibagi dana masuk pada tahun terakhir; nilai dolar tidak sama basisnya",
+    "en": "subsidy divided by inflow in the latest year; dollar bases differ",
+    "zh": "最新年份补贴与流入资金之比；两者美元基准不同"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Subsidi dalam dolar berjalan, aliran dana (SDG 7.a.1) dalam dolar tetap 2023; rasio hanya gambaran kasar.",
+    "en": "Subsidy in current dollars, flows (SDG 7.a.1) in constant 2023 dollars; the ratio is indicative only."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   }
+  },
+{"id":"in-sos-luar-penyakit","grup":"data","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_who2.json"],"judul":{"id":"Penyakit akibat polusi udara luar","en":"Illnesses from outdoor air pollution","zh":"室外空气污染所致疾病"},"tanya":{"id":"Penyakit apa yang menyebabkan kematian akibat polusi udara luar di Indonesia?","en":"Which illnesses drive deaths from outdoor air pollution in Indonesia?","zh":"印尼室外空气污染致死主要来自哪些疾病？"},"inti":{"id":"setahun akibat polusi udara luar dari lima penyakit ini","en":"a year from outdoor air pollution across these five illnesses","zh":"这五类疾病每年因室外污染致死"},"satuan":{"id":"kematian","en":"deaths","zh":"人"},"desimal":0,"bukti":"resmi","metode":{"id":"Perkiraan model WHO untuk Indonesia, 2023, kedua jenis kelamin. Lima penyakit yang dihitung WHO untuk polusi udara.","en":"WHO model estimates for Indonesia, 2023, both sexes; the five illnesses WHO attributes to air pollution."},"tautan":["/akses-energi"],"rujukan":[{"nama":"WHO Global Health Observatory","url":"https://www.who.int/data/gho/data/themes/air-pollution","tanggal":"2026-12-25"}]},
+{"id":"in-sos-laju-dunia","grup":"data","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_dunia.json"],"judul":{"id":"Kematian polusi udara: Indonesia di ASEAN dan dunia","en":"Air pollution deaths: Indonesia against ASEAN and the world","zh":"空气污染死亡率：印尼对比东盟与全球"},"tanya":{"id":"Berapa angka kematian akibat polusi udara Indonesia dibanding rata-rata dunia?","en":"How does Indonesia's air pollution death rate compare with the world average?","zh":"印尼空气污染死亡率与全球平均相比如何？"},"inti":{"id":"kematian akibat polusi udara di Indonesia","en":"deaths from air pollution in Indonesia","zh":"印尼空气污染死亡率"},"satuan":{"id":"per 100 ribu penduduk","en":"per 100,000 people","zh":"每十万人"},"desimal":0,"bukti":"resmi","metode":{"id":"Laju disesuaikan umur, gabungan polusi rumah tangga dan udara luar, 2019 (WHO lewat Our World in Data).","en":"Age-standardised rate for household and outdoor pollution combined, 2019 (WHO via Our World in Data)."},"tautan":["/akses-energi"],"rujukan":[{"nama":"Our World in Data (data WHO)","url":"https://ourworldindata.org/grapher/death-rate-household-and-ambient-air-pollution","tanggal":"2026-12-25"}]},
+{"id":"in-sos-masak-listrik","grup":"data","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_who2.json"],"judul":{"id":"Memasak dengan listrik masih langka di Indonesia","en":"Cooking with electricity is still rare in Indonesia","zh":"印尼用电做饭仍很少见"},"tanya":{"id":"Berapa porsi penduduk yang memasak utama dengan listrik di Indonesia dibanding Asia?","en":"What share of people cook mainly with electricity in Indonesia compared with Asia?","zh":"印尼以电为主要炊事能源的人口比例与亚洲相比如何？"},"inti":{"id":"penduduk Indonesia memasak utama dengan listrik menurut perkiraan WHO","en":"of Indonesians cook mainly with electricity, per WHO estimates","zh":"是WHO估计的印尼以电为主做饭人口比例"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":1,"bukti":"hipotesis","metode":{"id":"Perkiraan model WHO 2023 untuk bahan bakar utama memasak; penanak nasi listrik tidak membuat listrik menjadi bahan bakar utama. Hanya negara Asia dalam data yang diunduh.","en":"WHO 2023 model estimates of the main cooking fuel; an electric rice cooker does not make electricity the main fuel. Only Asian countries in the download."},"tautan":["/akses-energi"],"rujukan":[{"nama":"WHO Global Health Observatory","url":"https://www.who.int/data/gho/data/themes/air-pollution","tanggal":"2026-12-25"}]},
+{"id":"in-sos-masak-naik","grup":"data","bentuk":"dumbbell","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_who2.json"],"judul":{"id":"Dapur bersih naik cepat di sebagian negara Asia","en":"Clean cooking has risen fast in some Asian countries","zh":"部分亚洲国家清洁炊事普及很快"},"tanya":{"id":"Negara Asia mana yang menaikkan akses memasak gas atau listrik paling cepat dalam sepuluh tahun?","en":"Which Asian countries raised gas or electric cooking fastest in ten years?","zh":"十年间哪些亚洲国家燃气或电炊普及最快？"},"inti":{"id":"kenaikan Indonesia dalam memasak gas atau listrik selama sepuluh tahun","en":"Indonesia's ten-year rise in gas or electric cooking","zh":"印尼十年间燃气或电炊增幅"},"satuan":{"id":"poin","en":"points","zh":"个百分点"},"desimal":1,"bukti":"turunan","metode":{"id":"Porsi penduduk dengan bahan bakar utama gas atau listrik, 2013 dibanding 2023, perkiraan model WHO. Hanya negara Asia dalam data yang diunduh. Malaysia tidak digambar karena rentang ketidakpastian modelnya terlalu lebar.","en":"Share of people whose main fuel is gas or electricity, 2013 against 2023, WHO model estimates. Asian countries in the download only. Malaysia is left out because its model uncertainty range is too wide."},"tautan":["/akses-energi"],"rujukan":[{"nama":"WHO Global Health Observatory","url":"https://www.who.int/data/gho/data/themes/air-pollution","tanggal":"2026-12-25"}],"satuanNilai":{"id":"%","en":"%","zh":"%"}},
+{"id":"in-sos-minyak-peta","grup":"data","bentuk":"peta","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Minyak tanah dominan di dapur Indonesia timur pada 2019","en":"Kerosene dominated eastern Indonesian kitchens in 2019","zh":"2019年印尼东部厨房以煤油为主"},"tanya":{"id":"Di provinsi mana minyak tanah dipakai untuk memasak pada 2019?","en":"In which provinces was kerosene used for cooking in 2019?","zh":"2019年哪些省份用煤油做饭？"},"inti":{"id":"rumah tangga Indonesia memakai kompor minyak tanah pada 2019","en":"of Indonesian households used a kerosene stove in 2019","zh":"的印尼家庭在2019年使用煤油炉"},"satuan":{"id":"% rumah tangga","en":"% of households","zh":"家庭%"},"desimal":1,"bukti":"resmi","metode":{"id":"Survei CLASP 2019. Angka provinsi dari contoh yang kecil, jadi kasar; provinsi yang tidak ada di tabel dikosongkan, bukan nol.","en":"CLASP survey 2019. Provincial samples are small, so figures are rough; provinces missing from the table are left blank, not zero."},"tautan":["/akses-energi"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-kayu-peta","grup":"data","bentuk":"peta","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Tungku kayu paling banyak di Nusa Tenggara Timur","en":"Wood stoves are most common in East Nusa Tenggara","zh":"东努沙登加拉柴灶最普遍"},"tanya":{"id":"Di provinsi mana tungku biomassa masih paling banyak dipakai?","en":"In which provinces are biomass stoves still most used?","zh":"哪些省份生物质炉灶仍最常用？"},"inti":{"id":"rumah tangga Indonesia memakai tungku biomassa","en":"of Indonesian households use a biomass stove","zh":"的印尼家庭使用生物质炉灶"},"satuan":{"id":"% rumah tangga","en":"% of households","zh":"家庭%"},"desimal":1,"bukti":"resmi","metode":{"id":"Survei CLASP 2019, porsi dari seluruh rumah tangga tiap provinsi. Angka provinsi dari contoh yang kecil, jadi kasar; provinsi yang tidak ada di tabel dikosongkan, bukan nol.","en":"CLASP survey 2019, share of all households in each province. Provincial samples are small, so figures are rough; provinces missing from the table are left blank, not zero."},"tautan":["/akses-energi"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-gaskota","grup":"data","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Gas kota sudah dipakai di sebagian provinsi, masih jarang","en":"City gas has reached some provinces but is still rare","zh":"城市燃气已进入部分省份但仍少见"},"tanya":{"id":"Di provinsi mana gas kota sudah dipakai rumah tangga, dan seberapa luas?","en":"Where do households use city gas, and how widely?","zh":"哪些省份家庭已用城市燃气，普及到什么程度？"},"inti":{"id":"rumah tangga Indonesia memakai gas kota","en":"of Indonesian households use city gas","zh":"的印尼家庭使用城市燃气"},"satuan":{"id":"% rumah tangga","en":"% of households","zh":"家庭%"},"desimal":1,"bukti":"resmi","metode":{"id":"Survei CLASP 2019; hanya provinsi yang punya gas kota dalam tabel. Angka provinsi dari contoh yang kecil, jadi kasar; provinsi yang tidak ada di tabel dikosongkan, bukan nol.","en":"CLASP survey 2019; only provinces with city gas in the table. Provincial samples are small, so figures are rough; provinces missing from the table are left blank, not zero."},"tautan":["/akses-energi"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-biomassa-jenis","grup":"data","bentuk":"wafel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Kayu adalah bahan bakar tungku yang paling lazim","en":"Wood is the usual fuel for biomass stoves","zh":"柴灶主要烧木柴"},"tanya":{"id":"Jenis biomassa apa yang dibakar di tungku rumah tangga?","en":"Which biomass do households burn in their stoves?","zh":"家庭炉灶烧的是哪类生物质？"},"inti":{"id":"pemakaian tungku biomassa berupa kayu","en":"of biomass stove use is wood","zh":"的生物质炉灶使用以木柴为燃料"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":1,"bukti":"resmi","metode":{"id":"Survei CLASP 2019, 293 responden pemakai tungku biomassa.","en":"CLASP survey 2019, 293 respondents using biomass stoves."},"tautan":["/bioenergi"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-kompor-hari","grup":"data","bentuk":"tabel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Kompor LPG ada di sebagian besar rumah dan dipakai hampir tiap hari","en":"LPG stoves are in most homes and used nearly daily","zh":"多数家庭有液化气炉且几乎天天用"},"tanya":{"id":"Berapa hari sebulan kompor dan lampu bahan bakar dipakai, dan seberapa luas jangkauannya?","en":"How many days a month are fuel stoves and lamps used, and how widespread are they?","zh":"燃料炉灶和灯每月用几天，普及面多大？"},"inti":{"id":"pemakaian kompor LPG di rumah yang memilikinya","en":"how often homes with an LPG stove use it","zh":"有液化气炉家庭的使用频率"},"satuan":{"id":"hari per bulan","en":"days a month","zh":"天/月"},"desimal":0,"bukti":"resmi","metode":{"id":"Survei CLASP 2019: porsi rumah yang memiliki dan rata-rata hari pemakaian per bulan pada pemiliknya.","en":"CLASP survey 2019: share of homes owning each and average days used a month among owners."},"tautan":["/akses-energi"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-beli","grup":"data","bentuk":"dumbbell","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Saat membeli lampu, kota paling memikirkan hemat energi","en":"City households weigh energy saving most when buying lamps","zh":"城市家庭买灯最看重节能"},"tanya":{"id":"Apa yang paling dipertimbangkan rumah tangga desa dan kota saat membeli lampu?","en":"What do rural and urban households weigh most when buying lamps?","zh":"城乡家庭买灯最看重什么？"},"inti":{"id":"rumah tangga kota menyebut hemat energi sebagai pertimbangan utama saat membeli lampu","en":"of urban households name energy saving as the main factor when buying lamps","zh":"的城市家庭买灯时把节能当首要考虑"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":0,"bukti":"resmi","metode":{"id":"Survei CLASP 2019, pertimbangan yang dipilih saat membeli lampu, desa dibanding kota. Jawaban lisan; belum tentu sama dengan pilihan di toko.","en":"CLASP survey 2019, factor chosen when buying lamps, rural against urban. Stated answers may differ from what is bought."},"tautan":["/alat"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-belanja-bahan","grup":"data","bentuk":"garis","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_survei.json"],"judul":{"id":"Rumah berpengeluaran rendah lebih sering memasak dengan kayu","en":"Lower-spending households cook with wood more often","zh":"支出低的家庭更常烧柴做饭"},"tanya":{"id":"Apakah rumah tangga berpengeluaran rendah lebih sering memasak dengan kayu atau minyak tanah?","en":"Do lower-spending households cook with wood or kerosene more often?","zh":"低支出家庭是否更常用柴或煤油做饭？"},"inti":{"id":"rumah dengan belanja bulanan paling kecil memakai tungku biomassa","en":"of the lowest-spending households use a biomass stove","zh":"的最低支出家庭使用生物质炉灶"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":0,"bukti":"resmi","metode":{"id":"Survei CLASP 2019, porsi pemilik tiap kompor menurut pengeluaran pokok bulanan.","en":"CLASP survey 2019, stove ownership by monthly primary spending."},"tautan":["/akses-energi"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"in-sos-sambung","grup":"data","bentuk":"kolom","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_dunia.json"],"judul":{"id":"Usaha makin cepat mendapat sambungan listrik baru","en":"Firms are getting new power connections faster","zh":"企业接电越来越快"},"tanya":{"id":"Berapa hari yang dibutuhkan usaha untuk memperoleh sambungan listrik baru?","en":"How many days does a firm need for a new power connection?","zh":"企业新装电需要多少天？"},"inti":{"id":"untuk memperoleh sambungan listrik pada survei terakhir","en":"to get a power connection in the latest survey","zh":"最近一次调查接电所需时间"},"satuan":{"id":"hari","en":"days","zh":"天"},"desimal":1,"bukti":"resmi","metode":{"id":"Bank Dunia, indikator IC.ELC.DURS untuk Indonesia; hanya tahun yang punya data, jarak antartahun tidak sama dan metode survei bisa berubah.","en":"World Bank indicator IC.ELC.DURS for Indonesia; only years with data, unevenly spaced, and survey methods may have changed."},"tautan":["/akses-energi"],"rujukan":[{"nama":"World Bank Enterprise Surveys, hari untuk mendapat sambungan listrik (IC.ELC.DURS)","url":"https://www.enterprisesurveys.org/","tanggal":"2026-12-25"}]},
+{"id":"in-sos-alat-golongan","grup":"data","bentuk":"panas","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/sosial-kesehatan-dan-akses_golongan.json"],"judul":{"id":"Rumah berdaya lebih besar lebih banyak punya alat listrik","en":"Homes with more power capacity more often own appliances","zh":"供电容量更大的住宅拥有电器更多"},"tanya":{"id":"Berapa porsi rumah 450 VA yang punya alat listrik utama dibanding golongan di atasnya?","en":"How many 450 VA homes own key appliances compared with higher classes?","zh":"450伏安家庭拥有主要电器的比例与更高类别相比如何？"},"inti":{"id":"rumah golongan daya paling kecil punya kulkas","en":"of homes in the smallest power class have a refrigerator","zh":"的最小供电容量家庭有冰箱"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":0,"bukti":"resmi","metode":{"id":"Survei CLASP 2019, porsi pemilik tiap alat menurut golongan daya PLN. Golongan R-2 dan R-3 punya contoh sangat kecil.","en":"CLASP survey 2019, ownership of each appliance by PLN power class. The R-2 and R-3 sample is very small."},"tautan":["/alat"],"rujukan":[{"nama":"CLASP, Indonesia Residential End-Use Survey (2020)","url":"https://www.clasp.ngo/wp-content/uploads/2021/01/Indonesia-Residential-End-Use-Survey.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk24-mati","grup":"proyek","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-24-pltu-kesehatan.json"],"judul":{"id":"Model: Cilacap, Cirebon dan Suralaya paling tinggi dampak kesehatannya","en":"Model: Cilacap, Cirebon and Suralaya carry the largest health toll","zh":"模型：Cilacap、Cirebon和Suralaya燃煤电厂健康代价最高"},"tanya":{"id":"PLTU mana yang menurut model paling banyak menimbulkan kematian dini tiap tahun?","en":"Which coal plants does the model link to the most premature deaths each year?","zh":"模型显示哪些燃煤电厂每年造成的过早死亡最多？"},"inti":{"id":"perkiraan kematian dini orang dewasa per tahun pada PLTU tertinggi","en":"modelled adult premature deaths a year at the highest plant","zh":"最高电厂每年成人过早死亡估计"},"satuan":{"id":"jiwa per tahun","en":"deaths per year","zh":"人/年"},"desimal":0,"bukti":"hipotesis","metode":{"id":"Laporan CREA, CELIOS dan Trend Asia (2025) untuk 20 PLTU. Angka hasil model sebaran polusi dan hubungan dosis dengan dampak, dengan nilai tengah; bukan korban yang tercatat. Ini tidak mewakili seluruh PLTU.","en":"CREA, CELIOS and Trend Asia report (2025) covering 20 coal plants. Figures come from dispersion and dose-response models (central values); they are not recorded victims. Not all coal plants are covered."},"tautan":["/transisi-pltu"],"rujukan":[{"nama":"CREA, CELIOS dan Trend Asia: Toxic Twenty (versi Inggris, 2025)","url":"https://energyandcleanair.org/wp/wp-content/uploads/2026/02/ENG-CREA_TOXIC-20.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk24-mw","grup":"proyek","bentuk":"sebar","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-24-pltu-kesehatan.json"],"judul":{"id":"Kapasitas besar tidak selalu berarti dampak kesehatan terbesar","en":"The biggest plants are not always the deadliest in the model","zh":"装机最大的电厂健康影响未必最大"},"tanya":{"id":"Apakah perkiraan kematian dini naik seiring kapasitas PLTU?","en":"Do modelled premature deaths rise with plant capacity?","zh":"模型估计的过早死亡是否随装机容量上升？"},"inti":{"id":"MW kapasitas PLTU dengan perkiraan kematian tertinggi","en":"MW capacity of the plant with the highest modelled deaths","zh":"过早死亡估计最高电厂的装机MW"},"satuan":{"id":"MW","en":"MW","zh":"MW"},"desimal":0,"bukti":"hipotesis","metode":{"id":"Laporan CREA, CELIOS dan Trend Asia (2025) untuk 20 PLTU. Angka hasil model sebaran polusi dan hubungan dosis dengan dampak, dengan nilai tengah; bukan korban yang tercatat. Ini tidak mewakili seluruh PLTU.","en":"CREA, CELIOS and Trend Asia report (2025) covering 20 coal plants. Figures come from dispersion and dose-response models (central values); they are not recorded victims. Not all coal plants are covered."},"tautan":["/transisi-pltu"],"rujukan":[{"nama":"CREA, CELIOS dan Trend Asia: Toxic Twenty (versi Inggris, 2025)","url":"https://energyandcleanair.org/wp/wp-content/uploads/2026/02/ENG-CREA_TOXIC-20.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk24-hindar","grup":"kebijakan","bentuk":"tabel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-24-pltu-kesehatan.json"],"judul":{"id":"Model: kematian yang terhindar bila PLTU dipensiunkan mengikuti jalur 1,5 C","en":"Model: deaths avoided if plants retire on the 1.5 C pathway","zh":"模型：按1.5 C路径退役可避免的死亡"},"tanya":{"id":"Berapa kematian dan biaya kesehatan yang terhindar menurut skenario pensiun 1,5 C?","en":"How many deaths and health costs would the 1.5 C retirement scenario avoid?","zh":"1.5 C退役情景可避免多少死亡和健康成本？"},"inti":{"id":"kematian kumulatif terhindar pada PLTU tertinggi","en":"cumulative deaths avoided at the highest plant","zh":"最高电厂累计可避免死亡"},"satuan":{"id":"jiwa","en":"deaths","zh":"人"},"desimal":0,"bukti":"hipotesis","metode":{"id":"Laporan CREA, CELIOS dan Trend Asia (2025) untuk 20 PLTU. Angka hasil model sebaran polusi dan hubungan dosis dengan dampak, dengan nilai tengah; bukan korban yang tercatat. Ini tidak mewakili seluruh PLTU. Angka terhindar bersifat kumulatif menurut skenario pensiun laporan. Beban terhindar Pangkalan Susu dikosongkan karena angka cetaknya saling bertentangan.","en":"CREA, CELIOS and Trend Asia report (2025) covering 20 coal plants. Figures come from dispersion and dose-response models (central values); they are not recorded victims. Not all coal plants are covered. Avoided figures are cumulative under the report retirement scenario. The avoided burden for Pangkalan Susu is left blank because the printed figures conflict."},"tautan":["/transisi-pltu"],"rujukan":[{"nama":"CREA, CELIOS dan Trend Asia: Toxic Twenty (versi Inggris, 2025)","url":"https://energyandcleanair.org/wp/wp-content/uploads/2026/02/ENG-CREA_TOXIC-20.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk23-bersih","grup":"kebijakan","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-23-survei-opini.json"],"judul":{"id":"93% menilai surya bersih, 25% menilai nuklir bersih","en":"93% call solar clean, 25% call nuclear clean","zh":"93%认为太阳能清洁，25%认为核能清洁"},"tanya":{"id":"Sumber listrik mana yang dinilai bersih oleh responden Indonesia?","en":"Which power sources do Indonesians consider clean?","zh":"印尼受访者认为哪些电源清洁？"},"inti":{"id":"responden menilai surya sangat atau agak bersih","en":"of respondents rate solar very or somewhat clean","zh":"受访者认为太阳能非常或比较清洁"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":0,"bukti":"turunan","metode":{"id":"Yale PCCC 2025: tatap muka, sampel probabilitas nasional 2.000 orang usia 18 tahun ke atas, galat 2,2 poin, didanai The Rockefeller Foundation. Pertanyaannya sama untuk keempat sumber.","en":"Yale PCCC 2025: face to face, national probability sample of 2,000 adults, margin 2.2 points, funded by The Rockefeller Foundation. Same question for all four sources."},"tautan":["/isu","/surya"],"rujukan":[{"nama":"Yale PCCC, Climate Change and Energy in the Indonesian Mind (2025)","url":"https://climatecommunication.yale.edu/app/uploads/2025/12/climate-change-and-energy-in-the-indonesian-mind-b.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk23-batubara","grup":"kebijakan","bentuk":"wafel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-23-survei-opini.json"],"judul":{"id":"Survei daring: paling banyak memilih beralih lalu menutup PLTU","en":"Online survey: the largest group would transition and then close coal plants","zh":"网络调查：最多人选择转型后关闭煤电"},"tanya":{"id":"Apa pandangan responden Indonesia tentang pemakaian PLTU batu bara?","en":"What do Indonesian respondents think about using coal power?","zh":"印尼受访者如何看待煤电？"},"inti":{"id":"memilih beralih ke sumber lain lalu menutup PLTU yang ada","en":"chose to transition and close existing coal plants","zh":"选择转向其他电源并关闭现有煤电"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":1,"bukti":"turunan","metode":{"id":"SEA Climate Outlook 2026 (ISEAS dan LKYCIC): daring, sampel tidak acak, 364 responden Indonesia usia 16 tahun ke atas. Angka ini tidak mewakili penduduk dan tidak dapat dibandingkan langsung dengan survei lain.","en":"SEA Climate Outlook 2026 (ISEAS and LKYCIC): online convenience sample of 364 Indonesian respondents aged 16 and over. It does not represent the population and cannot be compared directly with other surveys."},"tautan":["/isu","/transisi-pltu"],"rujukan":[{"nama":"ISEAS dan LKYCIC, Southeast Asia Climate Outlook 2026","url":"https://www.iseas.edu.sg/wp-content/uploads/2026/10/iseas-climate-outlook-02102026.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk23-nuklir","grup":"kebijakan","bentuk":"tabel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-23-survei-opini.json"],"judul":{"id":"Angka dukungan PLTN bergantung pada siapa yang bertanya dan apa pertanyaannya","en":"Nuclear figures depend on who asked and what was asked","zh":"核电支持率取决于谁问、问什么"},"tanya":{"id":"Survei apa saja yang dipakai untuk bicara soal penerimaan nuklir?","en":"Which surveys are cited on public acceptance of nuclear?","zh":"讨论核电接受度时引用了哪些调查？"},"inti":{"id":"setuju PLTN menurut survei yang dibuat untuk BATAN","en":"support nuclear in the survey made for BATAN","zh":"BATAN委托调查中的赞成比例"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":1,"bukti":"turunan","metode":{"id":"Tiga angka ini tidak setara. Research Sigma dibuat untuk BATAN (pihak berkepentingan) dan dikutip media. Klaim Dewan Energi Nasional dikutip media tanpa metode, tahun lapangan atau jumlah responden. Yale bertanya apakah nuklir bersih, bukan apakah responden setuju PLTN.","en":"The three figures are not equivalent. The Research Sigma poll was made for BATAN (an interested party) and reported by media. The National Energy Council claim was reported without method, fieldwork year or sample size. Yale asked whether nuclear is clean, not whether respondents support plants."},"tautan":["/nuklir","/isu"],"rujukan":[{"nama":"Yale PCCC, Climate Change and Energy in the Indonesian Mind (2025)","url":"https://climatecommunication.yale.edu/app/uploads/2025/12/climate-change-and-energy-in-the-indonesian-mind-b.pdf","tanggal":"2026-12-25"},{"nama":"VIVA: survei PT Research Sigma untuk BATAN (2015)","url":"https://www.viva.co.id/arsip/716032-survei-75-warga-ri-setuju-pembangkit-listrik-tenaga-nuklir","tanggal":"2026-12-25"},{"nama":"Listrik Indonesia: klaim Dewan Energi Nasional (22 Jan 2024)","url":"https://listrikindonesia.com/detail/12457/dewan-energi-nasional-klaim-73-persen-masyarakat-setuju-pembangkit-nuklir","tanggal":"2026-12-25"}]},
+{"id":"rk25-dirawat","grup":"proyek","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-25-insiden.json"],"judul":{"id":"Paparan gas panas bumi berulang di Sorik Marapi","en":"Gas exposure recurred at Sorik Marapi geothermal","zh":"Sorik Marapi地热气体暴露事件反复发生"},"tanya":{"id":"Berapa orang dirawat atau terluka pada insiden gas panas bumi yang tercatat?","en":"How many people were hospitalised or injured in recorded geothermal gas incidents?","zh":"记录在案的地热气体事件中有多少人就医或受伤？"},"inti":{"id":"orang dirawat atau terluka pada insiden terbesar dalam daftar","en":"people hospitalised or injured in the largest listed incident","zh":"清单中最大事件的就医或受伤人数"},"satuan":{"id":"orang","en":"people","zh":"人"},"desimal":0,"bukti":"turunan","metode":{"id":"Daftar kurasi dari siaran ESDM dan berita, tidak lengkap: tidak boleh dipakai untuk menghitung tren atau membandingkan perusahaan. Nama korban tidak dimuat. Sorik Marapi 2021 dan 2022 bersumber ESDM; Dieng 2022 dan Sorik Marapi 2024 bersumber media. Insiden Maret 2022 di Sorik Marapi tidak dimuat karena angkanya berbeda antar sumber.","en":"A curated list from ministry releases and news, far from complete: do not use it to count trends or compare companies. No victim names. Sorik Marapi 2021 and 2022 come from the energy ministry; Dieng 2022 and Sorik Marapi 2024 from media. The March 2022 Sorik Marapi incident is left out because counts differ between sources."},"tautan":["/panas-bumi","/risiko"],"rujukan":[{"nama":"ESDM: hasil investigasi lapangan paparan H2S PLTP Sorik Marapi","url":"https://www.esdm.go.id/en/berita-unit/directorate-general-ebtke/hasil-investigasi-lapangan-terkait-kejadian-diduga-paparan-gas-h2s-pada-pltp-sorik-marapi","tanggal":"2026-12-25"},{"nama":"Katadata: investigasi kebocoran gas PLTP Dieng (14 Mar 2022)","url":"https://katadata.co.id/happyfajrian/ekonomi-hijau/622eeba7044d2/kementerian-esdm-investigasi-penyebab-kebocoran-gas-di-pltp-dieng","tanggal":"2026-12-25"},{"nama":"ESDM: respons well kick PLTP Sorik Marapi (25 Apr 2022)","url":"https://www.esdm.go.id/id/media-center/arsip-berita/respon-kementerian-esdm-atas-kejadian-well-kick-di-proyek-panas-bumi-sorik-marapi","tanggal":"2026-12-25"},{"nama":"ESDM: kronologis dugaan paparan H2S Wellpad T (Sep 2022)","url":"https://www.esdm.go.id/id/media-center/arsip-berita/kronologis-kejadian-diduga-paparan-gas-h2s-area-wellpad-t-pltp-sorik-marapi","tanggal":"2026-12-25"},{"nama":"detikcom: rentetan peristiwa di PT GNI Morowali Utara","url":"https://www.detik.com/sulsel/berita/d-6957481/rentetan-peristiwa-mengerikan-pt-gni-morowali-utara-sudah-6-orang-tewas","tanggal":"2026-12-25"},{"nama":"detikcom: ledakan slag smelter PT GNI (28 Sep 2023)","url":"https://www.detik.com/sulsel/hukum-dan-kriminal/d-6956224/awal-mula-tungku-smelter-pt-gni-morowali-utara-meledak-tewaskan-1-pekerja","tanggal":"2026-12-25"},{"nama":"Mongabay Indonesia: panas bumi Sorik Marapi (16 Mar 2024)","url":"https://www.mongabay.co.id/2024/03/16/jatuh-korban-berulang-mengapa-panas-bumi-sorik-marapi-terus-jalan/","tanggal":"2026-12-25"},{"nama":"Lampungpro: petugas PLN tersengat listrik di Way Krui (11 Sep 2024)","url":"https://lampungpro.co/news/petugas-pln-meninggal-tersengat-listrik-saat-perbaiki-jaringan-di-way-krui-pesisir-barat","tanggal":"2026-12-25"},{"nama":"Suara Ketapang: kecelakaan maut PLTU Sukabangun (21 Jan 2026)","url":"https://ketapang.suarakalbar.co.id/2026/01/kecelakaan-maut-di-pltu-sukabangun.html","tanggal":"2026-12-25"}]},
+{"id":"rk25-korban","grup":"proyek","bentuk":"tabel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-25-insiden.json"],"judul":{"id":"Korban jiwa tercatat di fasilitas energi dan smelter, 2021 sampai 2026","en":"Recorded deaths at energy and smelter sites, 2021 to 2026","zh":"2021至2026年能源与冶炼设施记录在案的死亡"},"tanya":{"id":"Insiden mana saja yang tercatat menelan korban jiwa?","en":"Which recorded incidents caused deaths?","zh":"哪些记录在案的事件造成死亡？"},"inti":{"id":"meninggal pada insiden terbesar dalam daftar","en":"deaths in the largest listed incident","zh":"清单中最大事件的死亡人数"},"satuan":{"id":"jiwa","en":"deaths","zh":"人"},"desimal":0,"bukti":"turunan","metode":{"id":"Daftar kurasi dari siaran ESDM dan berita, tidak lengkap: tidak boleh dipakai untuk menghitung tren atau membandingkan perusahaan. Nama korban tidak dimuat. Angka ledakan smelter ITSS 2023 menurut pengelola kawasan IMIP per 2 Januari 2024. Jumlah luka kejadian itu tidak dimuat karena hitungan awalnya sudah berubah. Meninggal menggabungkan pekerja dan warga. Kejadian smelter disertakan karena smelter nikel memakai pembangkit sendiri. Longsor tailing 2025 tidak dimuat karena sumbernya bertentangan. Sebagian besar baris bersumber media.","en":"A curated list from ministry releases and news, far from complete: do not use it to count trends or compare companies. No victim names. The 2023 ITSS smelter figure is from the park operator IMIP as of 2 January 2024. Its injured count is left out because the early tally has since changed. Deaths combine workers and residents. Smelter incidents are included because nickel smelters run their own power plants. A 2025 tailings slide is left out because sources conflict. Most rows come from media."},"tautan":["/risiko"],"rujukan":[{"nama":"ESDM: hasil investigasi lapangan paparan H2S PLTP Sorik Marapi","url":"https://www.esdm.go.id/en/berita-unit/directorate-general-ebtke/hasil-investigasi-lapangan-terkait-kejadian-diduga-paparan-gas-h2s-pada-pltp-sorik-marapi","tanggal":"2026-12-25"},{"nama":"Katadata: investigasi kebocoran gas PLTP Dieng (14 Mar 2022)","url":"https://katadata.co.id/happyfajrian/ekonomi-hijau/622eeba7044d2/kementerian-esdm-investigasi-penyebab-kebocoran-gas-di-pltp-dieng","tanggal":"2026-12-25"},{"nama":"ESDM: respons well kick PLTP Sorik Marapi (25 Apr 2022)","url":"https://www.esdm.go.id/id/media-center/arsip-berita/respon-kementerian-esdm-atas-kejadian-well-kick-di-proyek-panas-bumi-sorik-marapi","tanggal":"2026-12-25"},{"nama":"ESDM: kronologis dugaan paparan H2S Wellpad T (Sep 2022)","url":"https://www.esdm.go.id/id/media-center/arsip-berita/kronologis-kejadian-diduga-paparan-gas-h2s-area-wellpad-t-pltp-sorik-marapi","tanggal":"2026-12-25"},{"nama":"detikcom: rentetan peristiwa di PT GNI Morowali Utara","url":"https://www.detik.com/sulsel/berita/d-6957481/rentetan-peristiwa-mengerikan-pt-gni-morowali-utara-sudah-6-orang-tewas","tanggal":"2026-12-25"},{"nama":"detikcom: ledakan slag smelter PT GNI (28 Sep 2023)","url":"https://www.detik.com/sulsel/hukum-dan-kriminal/d-6956224/awal-mula-tungku-smelter-pt-gni-morowali-utara-meledak-tewaskan-1-pekerja","tanggal":"2026-12-25"},{"nama":"Bloomberg Technoz: korban meninggal smelter ITSS menjadi 21 orang, keterangan IMIP (2 Jan 2024)","url":"https://www.bloombergtechnoz.com/detail-news/25434/bertambah-2-korban-meninggal-smelter-itss-jadi-21-orang","tanggal":"2026-12-25"},{"nama":"Mongabay Indonesia: panas bumi Sorik Marapi (16 Mar 2024)","url":"https://www.mongabay.co.id/2024/03/16/jatuh-korban-berulang-mengapa-panas-bumi-sorik-marapi-terus-jalan/","tanggal":"2026-12-25"},{"nama":"Lampungpro: petugas PLN tersengat listrik di Way Krui (11 Sep 2024)","url":"https://lampungpro.co/news/petugas-pln-meninggal-tersengat-listrik-saat-perbaiki-jaringan-di-way-krui-pesisir-barat","tanggal":"2026-12-25"},{"nama":"Suara Ketapang: kecelakaan maut PLTU Sukabangun (21 Jan 2026)","url":"https://ketapang.suarakalbar.co.id/2026/01/kecelakaan-maut-di-pltu-sukabangun.html","tanggal":"2026-12-25"}]},
+{"id":"rk28-rumah","grup":"proyek","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-28-terdampak.json"],"judul":{"id":"PLTA pompa Cisokan menyentuh lebih dari seribu rumah tangga pemilik lahan","en":"The Cisokan pumped storage project touched over a thousand landowning households","zh":"Cisokan抽水蓄能项目涉及逾千户土地所有者"},"tanya":{"id":"Berapa rumah tangga terdampak menurut dokumen proyek energi berpendana lembaga?","en":"How many households do lender documents list as affected?","zh":"贷款机构文件列出多少户受影响？"},"inti":{"id":"rumah tangga pemilik lahan terdampak di Upper Cisokan","en":"landowning households affected at Upper Cisokan","zh":"Upper Cisokan受影响的土地所有户"},"satuan":{"id":"rumah tangga","en":"households","zh":"户"},"desimal":0,"bukti":"turunan","metode":{"id":"Hanya proyek yang dokumennya menyebut jumlah: Upper Cisokan (tinjauan rencana pembebasan lahan Bank Dunia, termasuk 514 rumah tangga di lahan kehutanan sebagai baris terpisah) dan PLTP Dieng-2 (laporan pemantauan sosial Jul sampai Des 2021, 102 jiwa, di luar 4 koordinator sewa). Kategorinya berbeda, jangan dijumlahkan. Tinjauan kepatuhan Jawa-1 (ADB) dan Suralaya Jawa 9 dan 10 (CAO) juga berjalan tanpa angka terdampak di halaman yang dibaca. Aduan belum berarti terbukti. Tautan mekanisme pengaduan ada di rujukan.","en":"Only projects whose documents state a number: Upper Cisokan (World Bank review of the land acquisition plan, with 514 households on forestry land shown separately) and Dieng-2 geothermal (social monitoring report Jul to Dec 2021, 102 people, excluding 4 lease coordinators). Categories differ, do not add them. Compliance cases on Jawa-1 (ADB) and Suralaya Jawa 9 and 10 (CAO) are also open, with no affected count on the pages read. A complaint is not a proven finding. Grievance mechanism links are in the references."},"tautan":["/proyek","/risiko"],"rujukan":[{"nama":"World Bank: review of LARAP implementation, Upper Cisokan","url":"https://documents1.worldbank.org/curated/en/477401621859395728/pdf/Review-of-Land-Acquisition-and-Resettlement-LARAP-Implementation-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System-Project-P172256.pdf","tanggal":"2026-12-25"},{"nama":"ADB 52282-001 Social Monitoring Report Jul-Des 2021 (Geo Dipa: Dieng-2 dan Patuha-2)","url":"https://www.adb.org/sites/default/files/project-documents/52282/52282-001-smr-en_0.pdf","tanggal":"2026-12-25"},{"nama":"ADB: cara mengajukan pengaduan","url":"https://www.adb.org/who-we-are/accountability-mechanism/how-file-complaint","tanggal":"2026-12-25"},{"nama":"AIIB Project-affected People’s Mechanism","url":"https://www.aiib.org/en/about-aiib/who-we-are/project-affected-peoples-mechanism/index.html","tanggal":"2026-12-25"},{"nama":"World Bank Inspection Panel","url":"https://www.inspectionpanel.org","tanggal":"2026-12-25"},{"nama":"IFC/MIGA CAO","url":"https://www.cao-ombudsman.org","tanggal":"2026-12-25"}]},
+{"id":"rk30-gas-tren","grup":"kebijakan","bentuk":"garis","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-30-bahan-bakar-masak.json"],"judul":{"id":"Sembilan dari sepuluh rumah tangga memasak dengan gas","en":"Nine in ten households cook with gas","zh":"十户中有九户用燃气做饭"},"tanya":{"id":"Bagaimana porsi bahan bakar memasak rumah tangga sejak 2024?","en":"How have household cooking fuel shares moved since 2024?","zh":"2024年以来家庭炊事燃料占比如何变化？"},"inti":{"id":"rumah tangga memakai LPG, gas kota atau biogas pada periode terakhir","en":"of households used LPG, city gas or biogas in the latest period","zh":"最新一期使用液化气、管道气或沼气的家庭"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":1,"bukti":"turunan","metode":{"id":"Susenas menurut BPS, dikutip lewat media karena tabel resmi BPS tidak terbaca. Gas mencakup LPG, gas kota dan biogas. Kayu bakar dan minyak tanah 2025 tidak ada di sumber yang dibaca.","en":"National survey (Susenas) figures from BPS, quoted through media because the official table could not be read. Gas includes LPG, city gas and biogas. The 2025 source did not give firewood or kerosene."},"tautan":["/akses-energi"],"rujukan":[{"nama":"Databoks Katadata, LPG mendominasi bahan bakar rumah tangga awal 2026 (mengutip BPS)","url":"https://databoks.katadata.co.id/energi/statistik/6ac5ef171d5be/lpg-mendominasi-bahan-bakar-rumah-tangga-indonesia-awal-2026","tanggal":"2026-12-25"},{"nama":"Databoks Katadata (terjemahan), Maret 2025, mengutip Statistik Kesejahteraan Rakyat 2025 BPS","url":"https://databoks.katadata.co.id/en/energy/statistics/68feeedad4d22/lpg-indonesias-main-household-cooking-fuel-early-2025","tanggal":"2026-12-25"},{"nama":"GoodStats, mengutip Indikator Perumahan dan Kesehatan Lingkungan 2024 BPS","url":"https://data.goodstats.id/statistic/88-masyarakat-indonesia-gunakan-gas-untuk-memasak-Lv67I","tanggal":"2026-12-25"}]},
+{"id":"rk30-gas-provinsi","grup":"wilayah","bentuk":"batang","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-30-bahan-bakar-masak.json"],"judul":{"id":"Pemakaian gas untuk memasak timpang: Maluku dan NTT masih sekitar dua persen","en":"Cooking gas use is uneven: Maluku and East Nusa Tenggara sit near two percent","zh":"燃气炊事差异大：马鲁古和东努沙登加拉仅约百分之二"},"tanya":{"id":"Di provinsi mana rumah tangga paling jarang memasak dengan gas?","en":"In which provinces do households least often cook with gas?","zh":"哪些省份家庭最少用燃气做饭？"},"inti":{"id":"rumah tangga memakai gas di provinsi terendah dalam daftar","en":"of households use gas in the lowest listed province","zh":"清单中最低省份的燃气使用家庭"},"satuan":{"id":"%","en":"%","zh":"%"},"desimal":1,"bukti":"turunan","metode":{"id":"Hanya sebagian provinsi, dari artikel Good News From Indonesia yang mengutip BPS tanpa menyebut tahun (angka nasionalnya sama dengan Maret 2025, jadi kemungkinan periode itu). Provinsi lain tidak ada di daftar.","en":"Only some provinces, from a Good News From Indonesia article quoting BPS without stating the year (its national figure matches March 2025, so likely that period). Other provinces are not in the list."},"tautan":["/akses-energi","/wilayah"],"rujukan":[{"nama":"Good News From Indonesia, 89,71% rumah tangga pakai LPG (mengutip BPS, tahun tidak disebut)","url":"https://www.goodnewsfromindonesia.id/indonesiana/nasional/89-71-rumah-tangga-indonesia-sudah-pakai-lpg-untuk-memasak-kaltim-paling-tinggi","tanggal":"2026-12-25"}]},
+{"id":"rk33-prospek","grup":"proyek","bentuk":"dumbbell","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-33-hibah-luar-jaringan.json"],"judul":{"id":"Prospek hibah energi desa memburuk antara dua penilaian","en":"Outlook for village energy grants worsened between two rounds","zh":"两轮评估间乡村能源赠款前景变差"},"tanya":{"id":"Bagaimana penilaian keberlanjutan hibah berubah dari 2019/2020 ke 2021/2022?","en":"How did sustainability ratings change from 2019/2020 to 2021/2022?","zh":"可持续性评级从2019/2020到2021/2022如何变化？"},"inti":{"id":"hibah berprospek buruk pada penilaian 2021/2022","en":"grants rated poor in the 2021/2022 round","zh":"2021/2022评估中前景差的赠款"},"satuan":{"id":"hibah","en":"grants","zh":"项"},"desimal":0,"bukti":"turunan","metode":{"id":"Evaluasi akhir Social Impact untuk MCC atas 23 hibah energi terbarukan berbasis masyarakat di luar jaringan (hibah 2013 sampai 2018). Prospek keberlanjutan adalah penilaian evaluator, bukan status nyala hari ini, dan tidak mewakili semua proyek desa.","en":"Social Impact endline evaluation for MCC of 23 community off-grid renewable energy grants (2013 to 2018). Sustainability outlook is the evaluator rating, not current operating status, and it does not represent all village projects."},"tautan":["/desa-energi"],"rujukan":[{"nama":"Social Impact untuk MCC, Endline Evaluation Report CBOG RE Grant Portfolio (salinan RWI Essen)","url":"https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Projektberichte/Endline_Evaluation_Report_Indonesia_Green_Prosperity_Project_Community-Based_OffGrid_Renewable_Energy_Grant_Portfolio.pdf","tanggal":"2026-12-25"},{"nama":"MCC Evaluation Brief, Oktober 2022","url":"https://assets.mcc.gov/content/uploads/evalbrief-20220022736-idn-off-grid-renewable-energy.pdf","tanggal":"2026-12-25"}]},
+{"id":"rk33-dana","grup":"proyek","bentuk":"tabel","modul":"paket_info_sosial-kesehatan-dan-akses","sumber":["informasi/rek-33-hibah-luar-jaringan.json"],"judul":{"id":"Sebagian besar hibah bernilai terbesar berprospek buruk","en":"Most of the largest grants were rated poor","zh":"金额最大的赠款多数前景差"},"tanya":{"id":"Berapa dana tiap hibah dan bagaimana prospeknya?","en":"How much did each grant receive and what was its outlook?","zh":"每项赠款金额多少、前景如何？"},"inti":{"id":"USD dana energi terbarukan cair untuk hibah berprospek buruk","en":"USD disbursed to grants rated poor","zh":"前景差赠款的已拨付美元"},"satuan":{"id":"USD","en":"USD","zh":"美元"},"desimal":0,"bukti":"turunan","metode":{"id":"Evaluasi akhir Social Impact untuk MCC atas 23 hibah energi terbarukan berbasis masyarakat di luar jaringan (hibah 2013 sampai 2018). Prospek keberlanjutan adalah penilaian evaluator, bukan status nyala hari ini, dan tidak mewakili semua proyek desa. Jumlah dana hibah berprospek buruk dihitung dari tabel laporan. Total portofolio berbeda antar sumber (laporan dan Duke 56,4 juta USD untuk 24 hibah, ringkasan MCC 85,3 juta USD untuk 23 hibah). Sebab dominan yang dilaporkan: kerusakan besar tidak diperbaiki, baterai gagal, permintaan rendah, dan masuknya jaringan PLN.","en":"Social Impact endline evaluation for MCC of 23 community off-grid renewable energy grants (2013 to 2018). Sustainability outlook is the evaluator rating, not current operating status, and it does not represent all village projects. The total for poor-rated grants is summed from the report table. Portfolio totals differ between sources (report and Duke: USD 56.4 million for 24 grants; MCC brief: USD 85.3 million for 23). Main reported causes: major damage left unrepaired, battery failure, low demand and arrival of the PLN grid."},"tautan":["/desa-energi"],"rujukan":[{"nama":"Social Impact untuk MCC, Endline Evaluation Report CBOG RE Grant Portfolio (salinan RWI Essen)","url":"https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Projektberichte/Endline_Evaluation_Report_Indonesia_Green_Prosperity_Project_Community-Based_OffGrid_Renewable_Energy_Grant_Portfolio.pdf","tanggal":"2026-12-25"},{"nama":"MCC Evaluation Brief, Oktober 2022","url":"https://assets.mcc.gov/content/uploads/evalbrief-20220022736-idn-off-grid-renewable-energy.pdf","tanggal":"2026-12-25"},{"nama":"Duke Energy Access, ringkasan evaluasi, September 2023","url":"https://energyaccess.duke.edu/the-elusive-quest-for-sustainable-off-grid-electrification-new-evidence-from-indonesia","tanggal":"2026-12-25"}]}
+]}

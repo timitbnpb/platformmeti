@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Pemanen daftar terbitan resmi -> antrean tinjau data/bot/panen/<kode>.json. Tidak menulis public/data dan tidak menyatakan
 // aturan berlaku: aturan baru berstatus "perlu_tinjau", orang yang memindahkannya ke data situs.
-//   node scripts/panen/daftar_resmi.mjs <kode sumber>
+//   node scripts/panen/daftar_resmi.mjs <kode sumber> | --pulihkan
 // Keluar 0 ok; 1 hasil rusak atau jaringan gagal (berkas lama tidak disentuh); 2 robots/403/429/daftar hitam.
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { buatBot, GalatBot } from './_bot.mjs';
 import { RELEVAN } from './panen_regulasi.mjs';
@@ -132,6 +133,14 @@ export function gabung(lama, mentah, { kode, kini, regulasi = [] }) {
   return { sumber: s.nama, url: [...new Set(s.minta.map((m) => m.url))], mentah_terakhir: mentah.length, baris: [...baru, ...(lama?.baris || [])] };
 }
 
+// Antrean di main (tempat orang menandai tinjauan) menang; dari data-bot hanya diambil entri yang belum ada di main.
+export function satukanAntrean(main, bot) {
+  if (!main) return bot;
+  if (!Array.isArray(main.baris) || !Array.isArray(bot?.baris)) return main;
+  const ada = new Set(main.baris.map((x) => x.id)), tambah = bot.baris.filter((x) => !ada.has(x.id));
+  return tambah.length ? { ...main, mentah_terakhir: bot.mentah_terakhir ?? main.mentah_terakhir, baris: [...tambah, ...main.baris] } : main;
+}
+
 export async function panen(kode, { bot = buatBot(), kini, akar = ROOT }) {
   const s = SUMBER[kode]; if (!s) throw new Error('sumber tidak dikenal: ' + kode);
   const mentah = [];
@@ -148,7 +157,19 @@ export async function panen(kode, { bot = buatBot(), kini, akar = ROOT }) {
   return { mentah: mentah.length, baru: isi.baris.length - (lama?.baris.length || 0) };
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+// --pulihkan: awal putaran di runner. Antrean data-bot yang belum digabung ditambahkan ke antrean main, bukan menimpanya.
+function pulihkanAntrean() {
+  const git = (...a) => execFileSync('git', a, { cwd: ROOT, encoding: 'utf-8', maxBuffer: 5e7, stdio: ['ignore', 'pipe', 'ignore'] });
+  let daftar = []; try { daftar = git('ls-tree', '-r', '--name-only', 'origin/data-bot', 'data/bot/panen/').split('\n').filter((p) => /^data\/bot\/panen\/[a-z0-9_]+\.json$/.test(p)); } catch { return 0; } // cabang belum ada
+  for (const p of daftar) {
+    const f = path.join(ROOT, p), bot = JSON.parse(git('show', 'origin/data-bot:' + p));
+    tulisAtom(f, satukanAntrean(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf-8')) : null, bot));
+  }
+  return daftar.length;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv[2] === '--pulihkan') console.log('antrean dipulihkan:', pulihkanAntrean());
+else if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const kode = process.argv[2], kini = process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10);
   try { const r = await panen(kode, { kini }); console.log(`${kode}: ${r.mentah} baris dibaca, ${r.baru} baru masuk antrean`); }
   catch (e) { console.error(`${kode}: ${e.message}`); process.exit(e instanceof GalatBot && e.kode !== 'gagal' ? 2 : 1); }

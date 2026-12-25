@@ -1,0 +1,16 @@
+/* /jenis-pembangkit. Kartu, panggung 3D, dan tombolnya memakai .alat- (alat-3d.css). */
+.jp-keluarga{margin:0 0 36px;scroll-margin-top:calc(var(--top) + 16px)}
+.jp-keluarga h2{margin:0 0 6px;color:var(--head)}
+.jp-keluarga>p{max-width:75ch;margin:0 0 14px;color:var(--ink2)}
+.jp-keluarga details{margin-top:14px}
+.jp-keluarga summary{min-height:var(--target);font-weight:600;cursor:pointer}
+.jp-loncat{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.jp-dua{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.jp-dua h3{margin:0 0 6px;color:var(--head);font-size:var(--t-h3)}
+.jp-dua ul{margin:0;padding-left:20px}
+.jp-bagian{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.jp-bagian button{min-height:var(--target);padding:6px 14px;border:1px solid var(--line-ctl);border-radius:var(--r-sm);background:var(--card);color:var(--ink);font:600 var(--t-body)/var(--lh-rapat) var(--font);cursor:pointer}
+.jp-bagian button[aria-pressed="true"]{background:var(--accent-isi);border-color:var(--accent-isi);color:var(--on-accent)}
+.jp-geser{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:20px}
+.alat-cara button{vertical-align:top}
+.alat-cara li::marker{font-weight:700}

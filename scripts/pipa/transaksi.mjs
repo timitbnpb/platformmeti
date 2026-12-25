@@ -5,6 +5,13 @@ import { logoOrg } from '../../public/inti/logo_org.js';
 const baca = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'));
 const NAMA_JENIS = ['ma', 'ipo', 'obligasi', 'pembiayaan', 'pma', 'jv'];
 
+/** meta.diperbarui lama dipertahankan bila isi selain tanggal itu sama. */
+export function pertahankanDiperbarui(baru, lama) {
+  const tanpa = (d) => JSON.stringify({ ...d, meta: { ...d?.meta, diperbarui: null } });
+  if (lama?.meta && tanpa(baru) === tanpa(lama)) baru.meta.diperbarui = lama.meta.diperbarui;
+  return baru;
+}
+
 /** Baris yang isinya tidak berubah tetap memakai tanggal_ambil lamanya: membangun ulang bukan mengambil ulang. */
 export function pertahankanTanggal(baru, lama) {
   const tanpa = ({ tanggal_ambil, ...r }) => JSON.stringify(r), per = new Map(lama.baris.map((r) => [r.id, r]));

@@ -559,13 +559,46 @@
   {
    "id": "o_a6d0668363",
    "isi": {
-    "ringkasan": "Pandu Sjahrir pernah menjabat Chief Investment Officer Danantara. Pengunduran dirinya berlaku efektif 30 November 2026."
+    "ringkasan": "Pandu Sjahrir pernah menjabat Chief Investment Officer Danantara. Pengunduran dirinya berlaku efektif 30 November 2026.",
+    "jabatan": [
+     {
+      "organisasi_id": "l_41bf1f0b41",
+      "organisasi": "Masyarakat Energi Terbarukan Indonesia (METI)",
+      "jabatan": "Anggota Dewan Penasihat",
+      "mulai": "2026",
+      "kini": true,
+      "sumber_url": "https://direktori.metiires.or.id/tentang",
+      "selesai": null,
+      "tanggal_akses": "2026-11-07"
+     },
+     {
+      "organisasi_id": "l_43f00f6a72",
+      "organisasi": "Badan Pengelola Investasi Daya Anagata Nusantara",
+      "jabatan": "Direktur Investasi",
+      "kini": false,
+      "sumber_url": "https://www.metrotvnews.com/read/N4ECv0DO-pandu-sjahrir-steps-down-as-cio-danantara",
+      "mulai": null,
+      "selesai": "2026-11",
+      "tanggal_akses": "2026-12-25"
+     }
+    ],
+    "jabatan_terkini": "Anggota Dewan Penasihat",
+    "organisasi_terkini": "Masyarakat Energi Terbarukan Indonesia (METI)",
+    "organisasi_id": "l_41bf1f0b41"
    },
    "sumber": {
-    "ringkasan": "https://www.metrotvnews.com/read/N4ECv0DO-pandu-sjahrir-steps-down-as-cio-danantara"
+    "ringkasan": "https://www.metrotvnews.com/read/N4ECv0DO-pandu-sjahrir-steps-down-as-cio-danantara",
+    "jabatan": "https://www.metrotvnews.com/read/N4ECv0DO-pandu-sjahrir-steps-down-as-cio-danantara",
+    "jabatan_terkini": "https://direktori.metiires.or.id/tentang",
+    "organisasi_terkini": "https://direktori.metiires.or.id/tentang",
+    "organisasi_id": "https://direktori.metiires.or.id/tentang"
    },
    "ganti": [
-    "ringkasan"
+    "ringkasan",
+    "jabatan",
+    "jabatan_terkini",
+    "organisasi_terkini",
+    "organisasi_id"
    ]
   },
   {

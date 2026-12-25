@@ -1,0 +1,65 @@
+{
+ "berkas": "transaksi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "arkora-endorshine-2025",
+   "isi": {
+    "tanggal": "2026-08-24",
+    "presisi": "hari",
+    "tahun": 2026,
+    "catatan": "Akuisisi 99,9 persen saham efektif 24 Agustus 2026 lewat PT Arkora Tenaga Matahari; nilai tidak disebut."
+   },
+   "sumber": {
+    "tanggal": "https://www.dunia-energi.com/arkora-hydro-buka-jalan-ke-energi-surya-akuisisi-plts-213-mwp-di-batam-bintan/",
+    "presisi": "https://www.dunia-energi.com/arkora-hydro-buka-jalan-ke-energi-surya-akuisisi-plts-213-mwp-di-batam-bintan/",
+    "tahun": "https://www.dunia-energi.com/arkora-hydro-buka-jalan-ke-energi-surya-akuisisi-plts-213-mwp-di-batam-bintan/",
+    "catatan": "https://www.dunia-energi.com/arkora-hydro-buka-jalan-ke-energi-surya-akuisisi-plts-213-mwp-di-batam-bintan/"
+   },
+   "ganti": [
+    "tanggal",
+    "presisi",
+    "tahun",
+    "catatan"
+   ]
+  },
+  {
+   "id": "pln-pinjaman-hijau-2020",
+   "isi": {
+    "sumber": {
+     "judul": "PLN secures $500m green loan for hydro, geothermal plants",
+     "penerbit": "The Jakarta Post",
+     "url": "https://www.thejakartapost.com/news/2020/12/30/pln-secures-500m-green-loan-for-hydro-geothermal-plants.html"
+    },
+    "catatan": "Pinjaman dari konsorsium JPMorgan, OCBC, KfW IPEX-Bank, dan SMBC dengan jaminan MIGA (Grup Bank Dunia)."
+   },
+   "sumber": {
+    "sumber": "https://www.thejakartapost.com/news/2020/12/30/pln-secures-500m-green-loan-for-hydro-geothermal-plants.html",
+    "catatan": "https://www.thejakartapost.com/news/2020/12/30/pln-secures-500m-green-loan-for-hydro-geothermal-plants.html"
+   },
+   "ganti": [
+    "sumber",
+    "catatan"
+   ]
+  },
+  {
+   "id": "darajat-egco-2017",
+   "isi": {
+    "proyek_id": [
+     "pj_0229"
+    ],
+    "proyek_nama": [
+     "PLTP Darajat unit 2 dan 3"
+    ]
+   },
+   "sumber": {
+    "proyek_id": "https://geothermalresourcescouncil.blogspot.com/2017/09/indonesia-geothermal_28.html",
+    "proyek_nama": "https://geothermalresourcescouncil.blogspot.com/2017/09/indonesia-geothermal_28.html"
+   },
+   "ganti": [
+    "proyek_id",
+    "proyek_nama"
+   ]
+  }
+ ]
+}

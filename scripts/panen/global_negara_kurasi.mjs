@@ -5,6 +5,7 @@
 // Yang tidak ditemukan DIKOSONGKAN dan dicatat di CELAH; jangan diisi dari ingatan.
 export const TGL = '2026-11-08';
 const f = (uraian, nilai, satuan, tahun, url, bukti, catatan = null) => ({ uraian, nilai, satuan, tahun, sumber_url: url, tingkat_bukti: bukti, tanggal: TGL, catatan });
+// tanggal baris ditimpa bila negaranya diperiksa belakangan (lihat NEGARA[].tanggal di bawah)
 const T = 'via-pihak-ketiga';
 
 export const NEGARA = [
@@ -53,6 +54,22 @@ export const NEGARA = [
     local_content: [f('Salah satu dari dua lelang baterai Desember 2026 khusus proyek berkonten nasional', null, null, 2026, 'https://eixos.com.br/energia-eletrica/mme-marca-dois-primeiros-leiloes-de-bateria-para-dezembro/', T, 'Persentase konten lokal tidak ditemukan pada sumber yang dibaca.')] },
   { iso2: 'ZA', iso3: 'ZAF', nama: 'Afrika Selatan', nama_en: 'South Africa', kelompok: 'pembanding',
     target: [], skema: [f('REIPPPP (lelang IPP): Bid Window 7 menargetkan 5.000 MW (3.200 MW bayu darat, sisanya surya); tak satu pun bayu menang karena tarif di atas ambang', '5.000', 'MW', 2024, 'https://www.energize.co.za/article/reipppp-reallocates-wind-capacity-to-solar-in-bid-window-7', T)], local_content: [] },
+  { iso2: 'JP', iso3: 'JPN', nama: 'Jepang', nama_en: 'Japan', kelompok: 'pembanding', tanggal: '2026-12-25',
+    target: [f("Pangsa energi terbarukan dalam pembangkitan listrik tahun fiskal 2040 (Rencana Energi Strategis ke-7, disetujui Februari 2025)", "40 sampai 50", "% pembangkitan", 2040, 'https://www.enerdata.net/publications/daily-energy-news/japans-7th-strategic-energy-plan-focuses-nuclear-and-renewables-through-2040.html', 'via-pihak-ketiga', null)],
+    skema: [],
+    local_content: [] },
+  { iso2: 'KR', iso3: 'KOR', nama: 'Korea Selatan', nama_en: 'Republic of Korea', kelompok: 'pembanding', tanggal: '2026-12-25',
+    target: [f("Pembangkitan terbarukan 2038 menurut Rencana Dasar Listrik ke-11: 205,7 TWh", "29,2", "% pembangkitan", 2038, 'https://www.iea.org/policies/28827', 'resmi', "Ringkasan basis data kebijakan IEA.")],
+    skema: [],
+    local_content: [] },
+  { iso2: 'US', iso3: 'USA', nama: 'Amerika Serikat', nama_en: 'United States', kelompok: 'pembanding', tanggal: '2026-12-25',
+    target: [],
+    skema: [f("Kredit pajak 45Y dan 48E berakhir untuk PLTS dan PLTB yang beroperasi setelah 31 Desember 2027 bila konstruksinya mulai sesudah 4 Juli 2026", null, null, 2025, 'https://www.irs.gov/pub/irs-drop/n-25-42.pdf', 'resmi', "IRS Notice 2025-42.")],
+    local_content: [] },
+  { iso2: 'DE', iso3: 'DEU', nama: 'Jerman', nama_en: 'Germany', kelompok: 'pembanding', tanggal: '2026-12-25',
+    target: [f("Pangsa energi terbarukan dalam konsumsi listrik 2030 (EEG 2023), paling sedikit", "80", "% konsumsi listrik", 2030, 'https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2022/10/05-neuer-schwung-fuer-erneuerbare-energien.html', 'resmi', null)],
+    skema: [f("Lelang surya darat (batas penawaran 1 Des 2026): harga rata-rata tertimbang menang 4,48 ct EUR/kWh, 2.231 MW", "4,48", "ct EUR/kWh", 2026, 'https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/', 'via-pihak-ketiga', "Ronde sebelumnya (1 Jul 2026) 4,79 ct/kWh menurut Bundesnetzagentur.")],
+    local_content: [] },
   { iso2: 'CL', iso3: 'CHL', nama: 'Chile', nama_en: 'Chile', kelompok: 'pembanding',
     target: [f('Pangsa EBT listrik 2030 (nol emisi 100% pada 2050)', '80', '% listrik', 2030, 'https://www.latercera.com/nacional/noticia/acuerdo-de-paris-chile-se-compromete-a-generar-un-80-de-energia-electrica-renovable-al-2030/', T, 'NDC 2025 mengulang 80%.'),
       f('Penyimpanan energi: 2.000 MW (2030) dan 6.000 MW (2050)', '2.000 / 6.000', 'MW', 2050, 'https://eixos.com.br/eolica/chile-acelera-armazenamento-e-quer-chegar-a-6-gw-em-baterias-ate-2030/', T, 'Sumber ini menulis 6 GW pada 2030; angka 2.000 MW/2030 dan 6.000 MW/2050 dari hasil pencarian lain, tidak disatukan.'),
@@ -65,7 +82,10 @@ export const NEGARA = [
     local_content: [] },
 ];
 
+for (const n of NEGARA) if (n.tanggal) for (const t of [...n.target, ...n.skema]) t.tanggal = n.tanggal;
+
 export const CELAH_NEGARA = [
+  'Jepang, Korea Selatan, Amerika Serikat, Jerman: investasi publik IRENA belum diambil (belum ada data); harga kontrak atau lelang hanya terisi untuk Jerman.',
   'Harga PPA / tarif feed-in per negara (mata uang lokal per kWh): tidak ditemukan pada sumber terbuka yang dibaca selain hasil lelang dunia; kolom harga tidak diisi.',
   'Biaya rata-rata (LCOE per negara, IRENA Renewable Power Generation Costs / IEA): basis data biaya IRENA tidak tersedia lewat PxWeb IRENASTAT (hanya Power Capacity, Heat, Finance); tidak diisi.',
   'Investasi tahunan: yang tersedia hanya investasi PUBLIK (IRENA Public Investments, juta USD 2023) menurut negara penerima dan teknologi; Filipina dan Australia tidak ada di tabel itu. Investasi swasta total tidak tersedia terbuka.',

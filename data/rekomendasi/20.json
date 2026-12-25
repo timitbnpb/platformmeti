@@ -1,0 +1,142 @@
+{
+ "no": 20,
+ "sumber": [
+  {
+   "id": "bpk17",
+   "nama": "Katadata 7 Apr 2017, mengutip IHPS II 2016 BPK",
+   "url": "https://katadata.co.id/berita/2017/04/07/bpk-temukan-penyimpangan-dan-kerugian-pembangkit-listrik-mangkrak",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "rida",
+   "nama": "ESDM, penjelasan Dirjen EBTKE atas temuan BPK",
+   "url": "https://esdm.go.id/en/media-center/news-archives/penjelasan-dirjen-ebtke-mengenai-isu-pembangunan-pembangkit-energi-terbarukan",
+   "tingkat_bukti": "resmi",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "kata",
+   "nama": "Katadata, sorotan KPK atas PLTS 100 GWp",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6ae841b1b79c8/kpk-sorot-proyek-plts-100-gwp-ingatkan-praktik-korupsi-proyek-serupa",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "detikbpk",
+   "nama": "detikFinance, 2 Apr 2021, mengutip temuan BPK",
+   "url": "https://finance.detik.com/energi/d-5517791/menteri-esdm-dapat-pr-dari-bpk-ini-daftarnya",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "lembaga": "BPK",
+   "tahun_temuan": 2016,
+   "nilai_idr": 609540000000,
+   "sebab": [
+    "perencanaan"
+   ],
+   "label": {
+    "id": "Pemborosan. BPK 2016: Lima PLTU program 10.000 MW mangkrak",
+    "en": "Wasted spending. BPK 2016: five coal plants of the 10,000 MW programme stalled",
+    "zh": "浪费支出。BPK 2016年：1万兆瓦计划中五座煤电停滞"
+   },
+   "sumber_id": "bpk17"
+  },
+  {
+   "lembaga": "BPK",
+   "tahun_temuan": 2016,
+   "nilai_idr": 704870000000,
+   "sebab": [
+    "serah terima",
+    "perencanaan"
+   ],
+   "label": {
+    "id": "Denda belum dikenakan. BPK 2016: 12 proyek PLTU program 10.000 MW: denda keterlambatan belum dikenakan",
+    "en": "Fines not imposed. BPK 2016: 12 coal projects of the 10,000 MW programme, late penalties not imposed",
+    "zh": "罚款未收。BPK 2016年：1万兆瓦计划中12个煤电项目未收滞纳罚款"
+   },
+   "sumber_id": "bpk17"
+  },
+  {
+   "lembaga": "BPK",
+   "tahun_temuan": 2016,
+   "nilai_idr": 74800000000,
+   "sebab": [
+    "lahan"
+   ],
+   "label": {
+    "id": "Pemborosan. BPK 2016: Lahan PLTU Sewa Kariangau, Kalimantan Timur: pembangunan dibatalkan",
+    "en": "Wasted spending. BPK 2016: Kariangau coal plant land, East Kalimantan, construction cancelled",
+    "zh": "浪费支出。BPK 2016年：东加里曼丹Kariangau煤电用地，建设取消"
+   },
+   "sumber_id": "bpk17"
+  },
+  {
+   "lembaga": "BPK",
+   "tahun_temuan": 2017,
+   "nilai_idr": 1044000000000,
+   "sebab": [
+    "serah terima"
+   ],
+   "label": {
+    "id": "Nilai kegiatan. BPK 2017: 126 unit pembangkit EBT dari APBN belum diserahterimakan ke daerah; angka ini nilai kegiatan, bukan kerugian. ESDM: istilah mangkrak tidak tepat, seluruh kegiatan selesai dibangun",
+    "en": "Activity value. BPK 2017: 126 state-budget renewable units not handed over to regions; activity value, not a loss. Ministry: 'abandoned' is the wrong word, all were built",
+    "zh": "项目金额。BPK 2017年：国家预算建设的126套可再生能源机组未移交地方；此为项目金额，非损失。能矿部：称废弃不妥，均已建成"
+   },
+   "sumber_id": "rida"
+  },
+  {
+   "lembaga": "BPK",
+   "tahun_temuan": 2017,
+   "nilai_idr": 305000000000,
+   "sebab": [
+    "mutu",
+    "O&M",
+    "bencana"
+   ],
+   "label": {
+    "id": "Nilai kegiatan. BPK 2017: 68 kegiatan pembangkit EBT rusak (55 ringan, 13 berat); nilai kegiatan, bukan kerugian. ESDM: 55 unit rusak ringan masih beroperasi",
+    "en": "Activity value. BPK 2017: 68 renewable plant activities damaged (55 lightly, 13 heavily); activity value, not a loss. Ministry: the 55 lightly damaged units still operate",
+    "zh": "项目金额。BPK 2017年：68个可再生能源电站项目损坏（55轻、13重）；项目金额，非损失。能矿部：55套轻微损坏机组仍在运行"
+   },
+   "sumber_id": "rida"
+  },
+  {
+   "lembaga": "KPK",
+   "tahun_temuan": null,
+   "nilai_idr": 2500000000000,
+   "sebab": [
+    "mutu",
+    "O&M",
+    "serah terima"
+   ],
+   "label": {
+    "id": "Potensi kerugian. KPK: 629 PLTS ESDM anggaran 2023: dugaan penggelembungan harga dan kolusi TKDN, sebagian besar tidak berjalan; potensi kerugian menurut KPK, belum dipastikan pengadilan. Tanggapan ESDM tidak ditemukan",
+    "en": "Potential loss. KPK: 629 ministry solar systems of the 2023 budget, alleged mark-ups and local-content collusion, most not working; potential loss per KPK, not established by a court. No ministry response found",
+    "zh": "潜在损失。KPK：能矿部2023年预算的629套光伏，涉嫌抬价与本地含量串通，多数未运行；为KPK所称潜在损失，未经法院认定。未查到能矿部回应"
+   },
+   "sumber_id": "kata"
+  },
+  {
+   "lembaga": "BPK",
+   "tahun_temuan": null,
+   "nilai_idr": 821880000000,
+   "sebab": [
+    "penagihan"
+   ],
+   "label": {
+    "id": "Denda belum diterima. BPK: Penyaluran bahan bakar nabati 2018: denda administratif belum diterima",
+    "en": "Fines not received. BPK: 2018 biofuel distribution, administrative fines not received",
+    "zh": "罚款未到账。BPK：2018年生物燃料分销，行政罚款未收到"
+   },
+   "sumber_id": "detikbpk"
+  }
+ ]
+}

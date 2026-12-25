@@ -194,6 +194,16 @@ LOCATION:Melbourne
 URL:https://www.all-energy.com.au
 END:VEVENT
 BEGIN:VEVENT
+UID:forum_windeuropeannualevent@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:WindEurope Annual Event 20-22 Apr
+DESCRIPTION:WindEurope
+LOCATION:Copenhagen
+URL:https://windeurope.org/annual2027/information/
+END:VEVENT
+BEGIN:VEVENT
 UID:forum_windenergyhamburg@meti
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20280926
@@ -254,6 +264,26 @@ LOCATION:Detroit
 URL:https://www.thebatteryshow.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:forum_chinainternationalbatteryfair@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:China International Battery Fair 12-14 Mei
+DESCRIPTION:China Industrial Association of Power Sources
+LOCATION:Shenzhen
+URL:http://www.cibf.org.cn
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_interbattery@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:InterBattery 10-12 Mar
+DESCRIPTION:Korea Battery Industry Association\, COEX\, KOTRA
+LOCATION:Seoul
+URL:https://www.coex.co.kr/en/exhibitions/interbattery-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:forum_worldhydrogensummitandexhibition@meti
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -293,6 +323,16 @@ DESCRIPTION:Aqua-Media
 URL:https://hydropower-dams.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:forum_europeanbiomassconferenceandexhibition@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:European Biomass Conference and Exhibition 25-28 Mei
+DESCRIPTION:ETA-Florence Renewable Energies
+LOCATION:Reims
+URL:https://www.etaflorence.it/newsletter_templates/1st_HTML_Newsletter_2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:forum_distributechinternational@meti
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -301,6 +341,16 @@ SUMMARY:DISTRIBUTECH International 1-4 Mar
 DESCRIPTION:Clarion Events
 LOCATION:Atlanta
 URL:https://chargedevs.com/event/distributech-international-dtech-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_enliteurope@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Enlit Europe 16-18 Nov
+DESCRIPTION:Clarion Events
+LOCATION:Paris
+URL:https://www.enlit.world/enlit-europe
 END:VEVENT
 BEGIN:VEVENT
 UID:forum_enlitasia@meti
@@ -361,5 +411,15 @@ SUMMARY:ASEAN Sustainable Energy Week 7-9 Jul
 DESCRIPTION:Informa Markets
 LOCATION:Bangkok
 URL:https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_solarstorageliveindonesia@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271112
+SUMMARY:Solar & Storage Live Indonesia 10-11 Nov
+DESCRIPTION:Terrapinn
+LOCATION:Tangerang
+URL:https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index.stm
 END:VEVENT
 END:VCALENDAR

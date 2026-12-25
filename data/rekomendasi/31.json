@@ -1,0 +1,101 @@
+{
+ "no": 31,
+ "nama": "subsidi-desil",
+ "periode": "Susenas 2015 dan 2023",
+ "catatan": "Ukuran berbeda antar sumber; tidak boleh dijumlahkan.",
+ "sumber": [
+  {
+   "id": "g20",
+   "nama": "Kementerian ESDM dan Kementerian Keuangan RI, G20 peer review self report subsidi bahan bakar fosil (analisis Kemenkeu atas Susenas 2015)",
+   "url": "https://www.mase.gov.it/portale/documents/d/guest/indonesia_g20_self_report_ffs-pdf",
+   "lisensi": "tidak dinyatakan; kutip angka",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "csis",
+   "nama": "CSIS Indonesia, Energy Subsidy Reform Report 2024 (Susenas 2023)",
+   "url": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/CSIS_Research_Report_2024_-_Energy_Subsidy_Reform_Report.pdf",
+   "lisensi": "hak cipta CSIS, all rights reserved; kutip angka saja",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "LPG 3 kg",
+   "kelompok": "desil 1",
+   "nilai": 3.6,
+   "satuan": "% pengeluaran bulanan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "LPG 3 kg",
+   "kelompok": "desil 10",
+   "nilai": 0.4,
+   "satuan": "% pengeluaran bulanan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "LPG 3 kg",
+   "kelompok": "desil 1",
+   "nilai": 2.98,
+   "satuan": "USD per rumah tangga per bulan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "LPG 3 kg",
+   "kelompok": "desil 10",
+   "nilai": 1.82,
+   "satuan": "USD per rumah tangga per bulan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 1",
+   "nilai": 6.7,
+   "satuan": "% pengeluaran bulanan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 10",
+   "nilai": 3.9,
+   "satuan": "% pengeluaran bulanan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 1",
+   "nilai": 5.76,
+   "satuan": "USD per rumah tangga per bulan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 10",
+   "nilai": 14.8,
+   "satuan": "USD per rumah tangga per bulan",
+   "sumber_id": "g20"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 1-3",
+   "nilai": 86,
+   "satuan": "% rumah tangga",
+   "sumber_id": "csis"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 7",
+   "nilai": 68,
+   "satuan": "% rumah tangga",
+   "sumber_id": "csis"
+  },
+  {
+   "jenis": "Listrik",
+   "kelompok": "desil 10",
+   "nilai": 29,
+   "satuan": "% rumah tangga",
+   "sumber_id": "csis"
+  }
+ ]
+}

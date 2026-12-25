@@ -5,7 +5,7 @@ import { B, muat, t, num, bukti, juta } from "/bio_umum.js";
 
 const TAB = [
   { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
-  { k: "bahan", ikon: "desa", g: "sumber" }, { k: "neraca", ikon: "grafik", g: "sumber" },
+  { k: "bahan", ikon: "desa", g: "sumber" }, { k: "neraca", ikon: "grafik", g: "sumber" }, { k: "alam", ikon: "tek-bio", g: "sumber", teks: "ptn.na.tab" },
   { k: "biodiesel", ikon: "pabrik", g: "bbn" }, { k: "bioetanol", ikon: "air-energi", g: "bbn" }, { k: "saf", ikon: "kapal", g: "bbn" },
   { k: "listrik", ikon: "petir", g: "listrik" }, { k: "biogas", ikon: "tek-listrik", g: "listrik" }, { k: "pelet", ikon: "koper", g: "listrik" },
   { k: "dana", ikon: "kartu", g: "aturan" },

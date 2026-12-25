@@ -3,6 +3,8 @@
 // Masukan: data-panen/wilayah/{provinsi,asean}.jsonl, data-panen/perusahaan/perusahaan.jsonl, public/data/{proyek,regulasi,organisasi,orang,program}.json.
 //   node scripts/pipa/potret_wilayah.mjs            bangun
 //   node scripts/pipa/potret_wilayah.mjs --selftest
+//   node scripts/pipa/potret_wilayah.mjs emisi      hanya emisi pembangkit per provinsi (tanpa data-panen)
+//   node scripts/pipa/potret_wilayah.mjs bps        hanya penduduk, PDRB, penerangan BPS dari data/wilayah_bps.json
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -71,6 +73,24 @@ export function mwProyek(ps) {
   return { mw_proyek: jml((x) => terbarukan({ tek: x.teknologi })), mw_penyimpanan: jml((x) => x.teknologi === 'penyimpanan'), mw_nuklir: jml((x) => x.teknologi === 'nuklir') };
 }
 
+/* Penduduk, PDRB, dan sumber penerangan resmi BPS (data/wilayah_bps.json) menggantikan angka kutipan Wikipedia; ibu kota dan luas tetap. */
+export function terapkanBps(baris, bps) {
+  const urut = [...baris].sort((a, b) => (bps.baris[b.kode]?.pdrb_miliar ?? 0) - (bps.baris[a.kode]?.pdrb_miliar ?? 0)).map((b) => b.kode);
+  return baris.map((b) => {
+    const x = bps.baris[b.kode];
+    if (!x) throw new Error('tanpa baris BPS: ' + b.kode);
+    const src = (k) => ({ ...bps.sumber[k], tahun: bps.tahun, tanggal: bps.tanggal_ambil, tingkat_bukti: 'resmi' });
+    return {
+      ...b,
+      identitas: { ...b.identitas, penduduk: x.penduduk, penduduk_tahun: bps.tahun, penduduk_sumber: src('penduduk'),
+        pdrb: { triliun: Math.round(x.pdrb_miliar / 100) / 10, tahun: bps.tahun, peringkat: urut.indexOf(b.kode) + 1, ...src('pdrb') },
+        pdrb_per_kapita_juta: Math.round(x.pdrb_per_kapita_ribu / 100) / 10, pdrb_per_kapita_sumber: src('pdrb_per_kapita') },
+      penerangan: { pln: x.rt_pln, non_pln: x.rt_non_pln, tanpa: x.rt_tanpa_listrik, ...src('penerangan') },
+    };
+  });
+}
+const BPS = () => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/wilayah_bps.json'), 'utf8'));
+
 export function bangunWilayah() {
   const ruedPub = fs.existsSync(path.join(ROOT, 'public/data/rued.json')) ? pub('rued.json').baris : [];
   const prov = jsonl('data-panen/wilayah/provinsi.jsonl');
@@ -104,7 +124,7 @@ export function bangunWilayah() {
       surya_atlas: atlas.get(String(p.kode)) ? (({ titik, surya_pvout_kwh_per_kwp_tahun: pvout, ghi_kwh_per_m2_tahun: ghi, dni_kwh_per_m2_tahun: dni, gti_optimal_kwh_per_m2_tahun: gti, sudut_optimal_derajat: sudut, suhu_udara_c: suhu, lat, lon, sumber, sumber_url, tanggal_periksa, lisensi, tingkat_bukti, catatan }) => ({ label: 'indikasi satu titik (' + titik + '), BUKAN rata-rata provinsi', titik: { lat, lng: lon, keterangan: titik }, pvout_kwh_per_kwp_tahun: pvout, ghi_kwh_per_m2_tahun: ghi, dni_kwh_per_m2_tahun: dni, gti_optimal_kwh_per_m2_tahun: gti, sudut_optimal_derajat: sudut, suhu_udara_c: suhu != null ? Math.round(suhu * 10) / 10 : null, sumber, url: sumber_url, tanggal: tanggal_periksa, lisensi, tingkat_bukti, catatan }))(atlas.get(String(p.kode))) : null,
     };
   });
-  return { lapis: 'publik', dibangun_pada: TANGGAL, jumlah: baris.length, proyek_tanpa_provinsi: terlacak.tanpa, baris };
+  return { lapis: 'publik', dibangun_pada: TANGGAL, jumlah: baris.length, proyek_tanpa_provinsi: terlacak.tanpa, baris: terapkanBps(baris, BPS()) };
 }
 
 /* ---------- detail per provinsi: public/data/wilayah/<kode>.json (berita, kalender, emisi, pakar; dimuat hanya di halaman profil) ---------- */
@@ -119,24 +139,50 @@ export function dalam(lng, lat, g) {
   const poli = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates);
   return poli.some((p) => ring(p[0]) && !p.slice(1).some(ring));
 }
+/* Garis pantai provinsi.json disederhanakan: titik pesisir bisa jatuh tepat di luar poligon. Jarak (km) titik ke tepi poligon. */
+export const BATAS_PESISIR_KM = 10;
+export function jarakKm(lng, lat, g) {
+  const kx = 111.32 * Math.cos((lat * Math.PI) / 180), ky = 110.57;
+  let min = Infinity;
+  for (const poli of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of poli) for (let i = 1; i < r.length; i++) {
+    const ax = (r[i - 1][0] - lng) * kx, ay = (r[i - 1][1] - lat) * ky, dx = (r[i][0] - lng) * kx - ax, dy = (r[i][1] - lat) * ky - ay, L = dx * dx + dy * dy;
+    const t = L ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / L)) : 0;
+    min = Math.min(min, Math.hypot(ax + t * dx, ay + t * dy));
+  }
+  return min;
+}
+/** Kode provinsi satu titik: poligon yang memuatnya, jika tidak ada yang tepinya terdekat (maks BATAS_PESISIR_KM); selebihnya null. */
+export function provinsiTitik(lng, lat, geo) {
+  const f = geo.find((x) => dalam(lng, lat, x.geometry));
+  if (f) return String(f.properties.kode);
+  let kode = null, min = BATAS_PESISIR_KM;
+  for (const x of geo) { const d = jarakKm(lng, lat, x.geometry); if (d <= min) { min = d; kode = String(x.properties.kode); } }
+  return kode;
+}
+/** Emisi pembangkit per provinsi: tiap pembangkit masuk paling banyak satu provinsi. */
+export function emisiProvinsi(karbon, geo) {
+  const per = new Map();
+  for (const x of karbon) { const k = provinsiTitik(x.lng, x.lat, geo); if (k) (per.get(k) || per.set(k, []).get(k)).push(x); }
+  return new Map([...per].map(([k, em]) => [k, {
+    jumlah: em.length, total_tco2e: Math.round(em.reduce((s, x) => s + (x.emisi_tco2e || 0), 0)), tahun: em[0].tahun, sumber: em[0].sumber, url: 'https://climatetrace.org/', lisensi: em[0].lisensi, tanggal: em[0].tanggal, tingkat_bukti: em[0].tingkat_bukti,
+    pembangkit: em.sort((a, b) => (b.emisi_tco2e || 0) - (a.emisi_tco2e || 0)).map((x) => ({ nama: x.nama, jenis: x.jenis_aset, mw: x.kapasitas_mw, emisi: x.emisi_tco2e, tahun: x.tahun, lat: x.lat, lng: x.lng })),
+  }]));
+}
+const muatEmisi = () => emisiProvinsi(pub('karbon.json').baris.filter((x) => x.kelompok === 'pembangkit' && x.lat != null), JSON.parse(fs.readFileSync(path.join(ROOT, 'public/geo/provinsi.json'), 'utf8')).features);
+
 export function bangunDetail() {
   const prov = jsonl('data-panen/wilayah/provinsi.jsonl');
-  const berita = pub('berita.json').baris, kal = pub('kalender.json').baris, karbon = pub('karbon.json').baris.filter((x) => x.kelompok === 'pembangkit' && x.lat != null);
-  const geo = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/geo/provinsi.json'), 'utf8')).features;
+  const berita = pub('berita.json').baris, kal = pub('kalender.json').baris, emisi = muatEmisi();
   const pakar = jsonl('data-panen/orang/pakar.jsonl');
   const out = {};
   for (const p of prov) {
-    const kode = String(p.kode), re = polaProv(p.nama), f = geo.find((x) => String(x.properties.kode) === kode);
-    const em = f ? karbon.filter((x) => dalam(x.lng, x.lat, f.geometry)) : [];
+    const kode = String(p.kode), re = polaProv(p.nama);
     const pk = pakar.filter((x) => x.afiliasi?.provinsi === kode).sort((a, b) => (b.h_index || 0) - (a.h_index || 0));
     out[kode] = {
       kode, nama: p.nama, dibangun_pada: TANGGAL,
       berita: berita.filter((b) => re.test(b.judul)).sort((a, b) => String(b.terbit).localeCompare(String(a.terbit))).slice(0, 8).map((b) => ({ judul: b.judul, url: b.url, media: b.media, terbit: String(b.terbit).slice(0, 10), kepakaran: b.kepakaran || [] })),
       kalender: kal.filter((k) => re.test(k.judul + ' ' + (k.mitra || ''))).map((k) => ({ tanggal: k.tanggal, judul: k.judul, jenis: k.jenis, url: k.sumber?.url || null })),
-      emisi: em.length ? {
-        jumlah: em.length, total_tco2e: Math.round(em.reduce((s, x) => s + (x.emisi_tco2e || 0), 0)), tahun: em[0].tahun, sumber: em[0].sumber, url: 'https://climatetrace.org/', lisensi: em[0].lisensi, tanggal: em[0].tanggal, tingkat_bukti: em[0].tingkat_bukti,
-        pembangkit: em.sort((a, b) => (b.emisi_tco2e || 0) - (a.emisi_tco2e || 0)).map((x) => ({ nama: x.nama, jenis: x.jenis_aset, mw: x.kapasitas_mw, emisi: x.emisi_tco2e, tahun: x.tahun, lat: x.lat, lng: x.lng })),
-      } : null,
+      emisi: emisi.get(kode) || null,
       pakar: { jumlah: pk.length, sumber: 'OpenAlex (afiliasi institusi terkini)', url: 'https://openalex.org/', tanggal: TANGGAL, daftar: pk.slice(0, 12).map((x) => ({ nama: x.nama, institusi: x.afiliasi?.institusi || null, topik: (x.kepakaran || []).map((k) => k.kode), h: x.h_index ?? null, url: x.sumber_url || null })) },
     };
   }
@@ -213,6 +259,19 @@ if (langsung && process.argv.includes('--selftest')) {
   assert.ok(w.baris.every((b) => b.rued.perda || b.rued.nilai === null));
   assert.ok(!JSON.stringify([w, a, r]).match(/[\w.]+@[\w.]+/), 'tanpa surel');
   console.log('selftest ok');
+} else if (langsung && process.argv.includes('emisi')) {
+  // Hanya blok emisi di wilayah/<kode>.json, dari karbon.json: tidak butuh data-panen.
+  const emisi = muatEmisi(), dir = path.join(ROOT, 'public/data/wilayah');
+  for (const f of fs.readdirSync(dir).filter((x) => /^\d+\.json$/.test(x))) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    d.emisi = emisi.get(d.kode) || null;
+    fs.writeFileSync(path.join(dir, f), JSON.stringify(d) + '\n');
+  }
+} else if (langsung && process.argv.includes('bps')) {
+  // Hanya identitas dan penerangan di wilayah.json, format berkas dipertahankan.
+  const teks = fs.readFileSync(path.join(ROOT, 'public/data/wilayah.json'), 'utf8'), w = JSON.parse(teks);
+  w.baris = terapkanBps(w.baris, BPS());
+  fs.writeFileSync(path.join(ROOT, 'public/data/wilayah.json'), JSON.stringify(w, null, /^\{\s*\n/.test(teks) ? 1 : 0) + (teks.endsWith('\n') ? '\n' : ''));
 } else if (langsung) {
   tulis('wilayah.json', bangunWilayah());
   fs.mkdirSync(path.join(ROOT, 'public/data/wilayah'), { recursive: true });

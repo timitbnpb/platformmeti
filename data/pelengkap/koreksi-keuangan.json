@@ -1,0 +1,34 @@
+{
+ "berkas": "keuangan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pd_wb_P501217",
+   "isi": {
+    "status": "konstruksi",
+    "nilai_usd": 600000000,
+    "tahun": 2025,
+    "tanggal_persetujuan": "2025-06-12"
+   },
+   "sumber": {
+    "status": "https://search.worldbank.org/api/v3/projects?format=json&id=P501217&fl=*",
+    "nilai_usd": "https://www.worldbank.org/en/news/press-release/2025/06/16/world-bank-approves-investments-to-boost-indonesia-s-economic-growth-and-access-to-clean-energy",
+    "tahun": "https://search.worldbank.org/api/v3/projects?format=json&id=P501217&fl=*",
+    "tanggal_persetujuan": "https://search.worldbank.org/api/v3/projects?format=json&id=P501217&fl=*"
+   },
+   "ganti": [
+    "status",
+    "nilai_usd",
+    "tahun",
+    "tanggal_persetujuan"
+   ]
+  },
+  {
+   "id": "pd_wb_P003835",
+   "buang": "Komponen utamanya PLTU batu bara Suralaya.",
+   "sumber": {
+    "buang": "https://search.worldbank.org/api/v3/projects?format=json&id=P003835&fl=*"
+   }
+  }
+ ]
+}

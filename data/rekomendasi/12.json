@@ -1,0 +1,374 @@
+{
+ "no": 12,
+ "judul": "Dukungan fiskal fosil lawan energi terbarukan",
+ "sumber": [
+  {
+   "id": "nk26",
+   "nama": "Kemenkeu, Buku II Nota Keuangan RAPBN TA 2026",
+   "url": "https://media.kemenkeu.go.id/getmedia/0d55974c-45ad-48f4-8db3-3804b37d195e/Buku-II-Nota-Keuangan-RAPBN-TA-2026.pdf",
+   "lisensi": "publikasi pemerintah; angka dengan atribusi",
+   "diakses": "2026-12-25"
+  },
+  {
+   "id": "iisd",
+   "nama": "IISD, Energy Support Measures in Indonesia by Energy Source: Data and References Annex (Feb 2026)",
+   "url": "https://www.iisd.org/system/files/2026-02/indonesia-energy-support-measures-annex.pdf",
+   "lisensi": "hak cipta IISD; syarat lisensi tidak tercantum",
+   "diakses": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "tahun": 2021,
+   "kelompok": "APBN",
+   "pos": "subsidi BBM tertentu dan LPG 3 kg",
+   "nilai_rp_triliun": 83.79,
+   "status_angka": "realisasi",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "APBN",
+   "pos": "subsidi BBM tertentu dan LPG 3 kg",
+   "nilai_rp_triliun": 101.8,
+   "status_angka": "realisasi",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2025,
+   "kelompok": "APBN",
+   "pos": "subsidi BBM tertentu dan LPG 3 kg",
+   "nilai_rp_triliun": 94.8,
+   "status_angka": "outlook",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2026,
+   "kelompok": "APBN",
+   "pos": "subsidi BBM tertentu dan LPG 3 kg",
+   "nilai_rp_triliun": 105.41,
+   "status_angka": "RAPBN (rencana)",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "APBN",
+   "pos": "subsidi listrik",
+   "nilai_rp_triliun": 56.61,
+   "status_angka": "realisasi",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "APBN",
+   "pos": "subsidi listrik",
+   "nilai_rp_triliun": 75.82,
+   "status_angka": "realisasi",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2025,
+   "kelompok": "APBN",
+   "pos": "subsidi listrik",
+   "nilai_rp_triliun": 89.08,
+   "status_angka": "outlook",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2026,
+   "kelompok": "APBN",
+   "pos": "subsidi listrik",
+   "nilai_rp_triliun": 104.65,
+   "status_angka": "RAPBN (rencana)",
+   "sumber_id": "nk26"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "IISD",
+   "pos": "subsidi BBM (solar)",
+   "nilai_rp_triliun": 13.51,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "IISD",
+   "pos": "subsidi BBM (solar)",
+   "nilai_rp_triliun": 10.13,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "IISD",
+   "pos": "subsidi BBM (solar)",
+   "nilai_rp_triliun": 16.57,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "IISD",
+   "pos": "subsidi BBM (solar)",
+   "nilai_rp_triliun": 17.12,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "IISD",
+   "pos": "subsidi minyak tanah",
+   "nilai_rp_triliun": 2.67,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "IISD",
+   "pos": "subsidi minyak tanah",
+   "nilai_rp_triliun": 5.1,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "IISD",
+   "pos": "subsidi minyak tanah",
+   "nilai_rp_triliun": 4.72,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "IISD",
+   "pos": "subsidi minyak tanah",
+   "nilai_rp_triliun": 4.47,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "IISD",
+   "pos": "subsidi LPG 3 kg",
+   "nilai_rp_triliun": 67.62,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "IISD",
+   "pos": "subsidi LPG 3 kg",
+   "nilai_rp_triliun": 100.39,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "IISD",
+   "pos": "subsidi LPG 3 kg",
+   "nilai_rp_triliun": 74.3,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "IISD",
+   "pos": "subsidi LPG 3 kg",
+   "nilai_rp_triliun": 80.21,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "IISD",
+   "pos": "kompensasi BBM Pertamina Patra Niaga dan AKR",
+   "nilai_rp_triliun": 68.64,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "IISD",
+   "pos": "kompensasi BBM Pertamina Patra Niaga dan AKR",
+   "nilai_rp_triliun": 275.33,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "IISD",
+   "pos": "kompensasi BBM Pertamina Patra Niaga dan AKR",
+   "nilai_rp_triliun": 126.87,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "IISD",
+   "pos": "kompensasi BBM Pertamina Patra Niaga dan AKR",
+   "nilai_rp_triliun": 116.07,
+   "status_angka": "estimasi IISD dari data Kemenkeu",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "EBT",
+   "pos": "PPh ditanggung pemerintah panas bumi",
+   "nilai_rp_triliun": 2.4,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "EBT",
+   "pos": "PPh ditanggung pemerintah panas bumi",
+   "nilai_rp_triliun": 3.21,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "EBT",
+   "pos": "PPh ditanggung pemerintah panas bumi",
+   "nilai_rp_triliun": 3.48,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "EBT",
+   "pos": "PPh ditanggung pemerintah panas bumi",
+   "nilai_rp_triliun": 2.97,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "EBT",
+   "pos": "dana infrastruktur panas bumi",
+   "nilai_rp_triliun": 2.86,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "EBT",
+   "pos": "dana infrastruktur panas bumi",
+   "nilai_rp_triliun": 3.0,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "EBT",
+   "pos": "dana infrastruktur panas bumi",
+   "nilai_rp_triliun": 3.19,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "EBT",
+   "pos": "dana infrastruktur panas bumi",
+   "nilai_rp_triliun": 3.52,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "EBT",
+   "pos": "proyek EBT lewat green sukuk",
+   "nilai_rp_triliun": 1.37,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "EBT",
+   "pos": "proyek EBT lewat green sukuk",
+   "nilai_rp_triliun": 1.01,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "EBT",
+   "pos": "proyek EBT lewat green sukuk",
+   "nilai_rp_triliun": 1.23,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "EBT",
+   "pos": "proyek EBT lewat green sukuk",
+   "nilai_rp_triliun": 1.08,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "EBT",
+   "pos": "PPN impor dibebaskan",
+   "nilai_rp_triliun": 0.26,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "EBT",
+   "pos": "PPN impor dibebaskan",
+   "nilai_rp_triliun": 0.03,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "EBT",
+   "pos": "PPN impor dibebaskan",
+   "nilai_rp_triliun": 0.46,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "EBT",
+   "pos": "PPN impor dibebaskan",
+   "nilai_rp_triliun": 0.33,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2021,
+   "kelompok": "EBT",
+   "pos": "bea masuk dibebaskan",
+   "nilai_rp_triliun": 0.18,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2022,
+   "kelompok": "EBT",
+   "pos": "bea masuk dibebaskan",
+   "nilai_rp_triliun": 0.02,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2023,
+   "kelompok": "EBT",
+   "pos": "bea masuk dibebaskan",
+   "nilai_rp_triliun": 0.32,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  },
+  {
+   "tahun": 2024,
+   "kelompok": "EBT",
+   "pos": "bea masuk dibebaskan",
+   "nilai_rp_triliun": 0.23,
+   "status_angka": "estimasi IISD",
+   "sumber_id": "iisd"
+  }
+ ]
+}

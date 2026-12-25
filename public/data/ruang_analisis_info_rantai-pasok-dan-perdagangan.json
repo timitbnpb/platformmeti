@@ -1,0 +1,1944 @@
+{
+ "baris": [
+  {
+   "id": "in-rp-silikon-asal",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Asal silikon murni yang diimpor",
+    "en": "Where imported high-purity silicon comes from",
+    "zh": "进口高纯硅的来源"
+   },
+   "tanya": {
+    "id": "Dari negara mana silikon murni yang diimpor Indonesia datang?",
+    "en": "Which countries supply Indonesia's high-purity silicon?",
+    "zh": "印尼进口的高纯硅来自哪些国家?"
+   },
+   "inti": {
+    "id": "porsi negara asal terbesar dalam nilai impor 2025",
+    "en": "share of the largest origin in 2025 import value",
+    "zh": "2025年进口额中最大来源国的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan impor Indonesia di UN Comtrade, HS 280461 (silikon kemurnian tinggi), 2025. Negara di bawah setengah persen tidak digambar.",
+    "en": "Indonesian import records in UN Comtrade, HS 280461 (high-purity silicon), 2025. Origins below half a percent are not drawn."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-wafer-asal",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Asal wafer dan keping silikon terdoping",
+    "en": "Where doped wafers and discs come from",
+    "zh": "掺杂硅片的来源"
+   },
+   "tanya": {
+    "id": "Dari mana wafer dan keping terdoping yang masuk Indonesia?",
+    "en": "Where do the doped wafers entering Indonesia come from?",
+    "zh": "进入印尼的掺杂晶片来自哪里?"
+   },
+   "inti": {
+    "id": "porsi negara asal terbesar dalam nilai impor 2025",
+    "en": "share of the largest origin in 2025 import value",
+    "zh": "2025年进口额中最大来源国的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan impor Indonesia di UN Comtrade, HS 381800, 2025. Kode ini memuat wafer untuk elektronik, bukan hanya surya.",
+    "en": "Indonesian import records in UN Comtrade, HS 381800, 2025. The code includes electronics wafers, not only solar."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-kaca-asal",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Pemasok kaca tempered",
+    "en": "Suppliers of tempered glass",
+    "zh": "钢化玻璃供应国"
+   },
+   "tanya": {
+    "id": "Siapa pemasok kaca pengaman tempered Indonesia, bahan penutup modul?",
+    "en": "Who supplies Indonesia's tempered safety glass, the module cover material?",
+    "zh": "印尼的钢化安全玻璃(组件盖板材料)由谁供应?"
+   },
+   "inti": {
+    "id": "porsi negara asal terbesar dalam nilai impor 2025",
+    "en": "share of the largest origin in 2025 import value",
+    "zh": "2025年进口额中最大来源国的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan impor Indonesia di UN Comtrade, HS 700719, 2025. Kode ini juga mencakup kaca untuk pemakaian lain seperti bangunan.",
+    "en": "Indonesian import records in UN Comtrade, HS 700719, 2025. The code also covers glass for other uses such as buildings."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-sel-harga",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Harga sel surya impor menurut asal",
+    "en": "Imported solar cell price by origin",
+    "zh": "按来源的进口电池片价格"
+   },
+   "tanya": {
+    "id": "Berapa harga per kg sel surya impor menurut negara asal?",
+    "en": "What is the price per kg of imported solar cells by origin?",
+    "zh": "按来源国,进口电池片每公斤价格是多少?"
+   },
+   "inti": {
+    "id": "harga rata-rata sel asal Tiongkok pada 2025",
+    "en": "average price of cells from China in 2025",
+    "zh": "2025年中国电池片的平均价格"
+   },
+   "satuan": {
+    "id": "US$ per kg",
+    "en": "US$ per kg",
+    "zh": "美元/公斤"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Harga = nilai impor dibagi berat bersih. Campuran mutu dan ukuran berbeda antarnegara, jadi ini harga rata-rata per kg, bukan harga satu barang yang sama. HS 854142, 2025, asal bernilai minimal US$1 juta.",
+    "en": "Price is import value divided by net weight. Product mix differs by origin, so this is an average per kg, not the price of one identical item. HS 854142, 2025, origins worth at least US$1 million."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-modul-harga",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Harga modul surya impor menurut asal",
+    "en": "Imported solar module price by origin",
+    "zh": "按来源的进口组件价格"
+   },
+   "tanya": {
+    "id": "Berapa harga per kg modul surya impor menurut negara asal?",
+    "en": "What is the price per kg of imported solar modules by origin?",
+    "zh": "按来源国,进口光伏组件每公斤价格是多少?"
+   },
+   "inti": {
+    "id": "harga rata-rata modul asal Tiongkok pada 2025",
+    "en": "average price of modules from China in 2025",
+    "zh": "2025年中国组件的平均价格"
+   },
+   "satuan": {
+    "id": "US$ per kg",
+    "en": "US$ per kg",
+    "zh": "美元/公斤"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Harga = nilai impor dibagi berat bersih. Campuran mutu dan ukuran berbeda antarnegara, jadi ini harga rata-rata per kg, bukan harga satu barang yang sama. HS 854143, 2025, asal berberat minimal 100 ton.",
+    "en": "Price is import value divided by net weight. Product mix differs by origin, so this is an average per kg, not the price of one identical item. HS 854143, 2025, origins of at least 100 tonnes."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-modul-porsi",
+   "grup": "teknologi",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Porsi negara asal dalam impor modul",
+    "en": "Origin shares of module imports",
+    "zh": "组件进口来源占比"
+   },
+   "tanya": {
+    "id": "Bagaimana porsi tiap asal dalam impor modul berubah dari 2024 ke 2025?",
+    "en": "How did each origin's share of module imports change from 2024 to 2025?",
+    "zh": "2024到2025年各来源在组件进口中的占比如何变化?"
+   },
+   "inti": {
+    "id": "porsi Tiongkok dalam nilai impor modul 2025",
+    "en": "China's share of 2025 module import value",
+    "zh": "2025年组件进口额中中国的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan impor Indonesia di UN Comtrade, HS 854143, porsi nilai. Baris Indonesia berarti barang asal Indonesia yang tercatat masuk lagi.",
+    "en": "Indonesian import records in UN Comtrade, HS 854143, value shares. The Indonesia row means goods of Indonesian origin recorded as coming back in."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-menara-asal",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Asal menara baja kisi",
+    "en": "Where lattice steel towers come from",
+    "zh": "钢制格构塔的来源"
+   },
+   "tanya": {
+    "id": "Dari mana menara baja kisi yang diimpor Indonesia?",
+    "en": "Where do Indonesia's imported lattice steel towers come from?",
+    "zh": "印尼进口的钢格构塔来自哪里?"
+   },
+   "inti": {
+    "id": "porsi negara asal terbesar dalam nilai impor 2025",
+    "en": "share of the largest origin in 2025 import value",
+    "zh": "2025年进口额中最大来源国的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan impor Indonesia di UN Comtrade, HS 730820, 2025. Mencakup menara transmisi listrik dan telekomunikasi.",
+    "en": "Indonesian import records in UN Comtrade, HS 730820, 2025. Covers both power transmission and telecom towers."
+   },
+   "tautan": [
+    "/jaringan",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-trafo-asal",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Asal trafo daya besar",
+    "en": "Where large power transformers come from",
+    "zh": "大型电力变压器的来源"
+   },
+   "tanya": {
+    "id": "Dari negara mana trafo daya besar Indonesia diimpor?",
+    "en": "Which countries supply Indonesia's large power transformers?",
+    "zh": "印尼的大型电力变压器从哪些国家进口?"
+   },
+   "inti": {
+    "id": "porsi negara asal terbesar dalam nilai impor 2025",
+    "en": "share of the largest origin in 2025 import value",
+    "zh": "2025年进口额中最大来源国的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan impor Indonesia di UN Comtrade, HS 850422 dan 850423 (trafo minyak di atas 650 kVA), 2025.",
+    "en": "Indonesian import records in UN Comtrade, HS 850422 and 850423 (liquid-filled transformers above 650 kVA), 2025."
+   },
+   "tautan": [
+    "/jaringan",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-baterai-harga",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Harga baterai litium impor menurut asal",
+    "en": "Imported lithium battery price by origin",
+    "zh": "按来源的进口锂电池价格"
+   },
+   "tanya": {
+    "id": "Berapa harga per kg baterai litium-ion impor menurut negara asal?",
+    "en": "What is the price per kg of imported lithium-ion batteries by origin?",
+    "zh": "按来源国,进口锂离子电池每公斤价格是多少?"
+   },
+   "inti": {
+    "id": "harga rata-rata baterai asal Tiongkok pada 2025",
+    "en": "average price of batteries from China in 2025",
+    "zh": "2025年中国电池的平均价格"
+   },
+   "satuan": {
+    "id": "US$ per kg",
+    "en": "US$ per kg",
+    "zh": "美元/公斤"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Harga = nilai impor dibagi berat bersih. Campuran mutu dan ukuran berbeda antarnegara, jadi ini harga rata-rata per kg, bukan harga satu barang yang sama. HS 850760 untuk semua kegunaan, 2025, asal bernilai minimal US$1 juta. Digambar paling banyak delapan asal: tujuh termahal dan Tiongkok.",
+    "en": "Price is import value divided by net weight. Product mix differs by origin, so this is an average per kg, not the price of one identical item. HS 850760, all uses, 2025, origins worth at least US$1 million. At most eight origins are drawn: the seven most expensive and China."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-ekspor-impor-harga",
+   "grup": "teknologi",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Harga per kg barang ekspor dan impor",
+    "en": "Price per kg of exports and imports",
+    "zh": "出口与进口的每公斤价格"
+   },
+   "tanya": {
+    "id": "Berapa harga per kg barang energi bersih yang diekspor dan diimpor Indonesia?",
+    "en": "What is the price per kg of the clean-energy goods Indonesia exports and imports?",
+    "zh": "印尼进出口清洁能源产品每公斤价格是多少?"
+   },
+   "inti": {
+    "id": "harga rata-rata modul surya yang diekspor pada 2025",
+    "en": "average price of exported solar modules in 2025",
+    "zh": "2025年出口光伏组件的平均价格"
+   },
+   "satuan": {
+    "id": "US$ per kg",
+    "en": "US$ per kg",
+    "zh": "美元/公斤"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai dibagi berat bersih, 2025, semua mitra. Ekspor tercatat FOB dan impor CIF, dan jenis barang di dalam satu kode berbeda, jadi selisih bukan margin.",
+    "en": "Value divided by net weight, 2025, all partners. Exports are FOB and imports CIF, and product mix within a code differs, so the gap is not a margin."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-nikel-nilai-ton",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Nilai per ton olahan nikel yang diekspor",
+    "en": "Value per tonne of exported nickel products",
+    "zh": "出口镍产品的每吨价值"
+   },
+   "tanya": {
+    "id": "Berapa nilai per ton tiap jenis olahan nikel yang diekspor?",
+    "en": "What is each exported nickel product worth per tonne?",
+    "zh": "各类出口镍产品每吨价值多少?"
+   },
+   "inti": {
+    "id": "nilai rata-rata per ton paduan besi yang diekspor pada 2025",
+    "en": "average value per tonne of exported ferro-alloys in 2025",
+    "zh": "2025年出口铁合金的每吨平均价值"
+   },
+   "satuan": {
+    "id": "US$ per ton",
+    "en": "US$ per tonne",
+    "zh": "美元/吨"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor dibagi berat produk (bukan berat nikel murni), 2025. HS 7202 memuat semua paduan besi, termasuk feronikel. Nikel oksida dan hidroksida volumenya sangat kecil.",
+    "en": "Export value divided by product weight (not contained nickel), 2025. HS 7202 includes all ferro-alloys, ferronickel among them. Nickel oxide and hydroxide volumes are very small."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-nikel-tahap",
+   "grup": "teknologi",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Nilai ekspor olahan nikel per jenis",
+    "en": "Nickel product export value by type",
+    "zh": "各类镍产品出口额"
+   },
+   "tanya": {
+    "id": "Jenis olahan nikel mana yang nilai ekspornya terbesar, dan bagaimana bergeser?",
+    "en": "Which nickel products earn the most in exports, and how has that shifted?",
+    "zh": "哪类镍产品出口额最大,变化如何?"
+   },
+   "inti": {
+    "id": "jumlah ekspor empat jenis olahan pada 2025",
+    "en": "combined exports of the four product types in 2025",
+    "zh": "2025年四类产品出口合计"
+   },
+   "satuan": {
+    "id": "US$ miliar",
+    "en": "US$ billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "HS 7202, 7501, 7502, dan 283324. HS 7202 memuat semua paduan besi, bukan hanya feronikel. Nikel oksida dan hidroksida tidak dimasukkan karena tidak ada catatan 2024.",
+    "en": "HS 7202, 7501, 7502 and 283324. HS 7202 covers all ferro-alloys, not only ferronickel. Nickel oxide and hydroxide are left out because there is no 2024 record."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-nikel-tujuan",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Tujuan ekspor olahan nikel",
+    "en": "Destinations of nickel product exports",
+    "zh": "镍产品出口目的地"
+   },
+   "tanya": {
+    "id": "Ke negara mana olahan nikel Indonesia diekspor?",
+    "en": "Where do Indonesia's processed nickel exports go?",
+    "zh": "印尼的加工镍产品出口到哪里?"
+   },
+   "inti": {
+    "id": "porsi tujuan terbesar dalam nilai ekspor 2025",
+    "en": "share of the largest destination in 2025 export value",
+    "zh": "2025年出口额中最大目的地的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Gabungan HS 7202 (semua paduan besi), 7501, 7502, 283324, dan 282540, 2025. Dihitung dari sepuluh tujuan terbesar tiap kode; sisanya masuk Lainnya.",
+    "en": "HS 7202 (all ferro-alloys), 7501, 7502, 283324 and 282540 combined, 2025. Built from the ten largest destinations per code; the rest is Others."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-modul-tujuan",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Tujuan ekspor modul surya",
+    "en": "Destinations of solar module exports",
+    "zh": "光伏组件出口目的地"
+   },
+   "tanya": {
+    "id": "Ke mana modul surya yang diekspor Indonesia pergi?",
+    "en": "Where do Indonesia's solar module exports go?",
+    "zh": "印尼出口的光伏组件去往哪里?"
+   },
+   "inti": {
+    "id": "porsi tujuan terbesar dalam nilai ekspor 2025",
+    "en": "share of the largest destination in 2025 export value",
+    "zh": "2025年出口额中最大目的地的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan ekspor Indonesia, HS 854143, 2025. Kebijakan dagang negara tujuan bisa mengubah arah ini sesudah tahun data.",
+    "en": "Indonesian export records, HS 854143, 2025. Trade policy in destination countries can change this after the data year."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-baterai-tujuan",
+   "grup": "teknologi",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-comtrade.json"
+   ],
+   "judul": {
+    "id": "Tujuan ekspor baterai litium",
+    "en": "Destinations of lithium battery exports",
+    "zh": "锂电池出口目的地"
+   },
+   "tanya": {
+    "id": "Ke mana baterai litium-ion yang diekspor Indonesia pergi?",
+    "en": "Where do Indonesia's lithium-ion battery exports go?",
+    "zh": "印尼出口的锂离子电池去往哪里?"
+   },
+   "inti": {
+    "id": "porsi tujuan terbesar dalam nilai ekspor 2025",
+    "en": "share of the largest destination in 2025 export value",
+    "zh": "2025年出口额中最大目的地的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Catatan ekspor Indonesia, HS 850760, semua kegunaan, 2025.",
+    "en": "Indonesian export records, HS 850760, all uses, 2025."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "UN Comtrade, pelapor Indonesia, agregat olahan",
+     "url": "https://uncomtrade.org/",
+     "lisensi": "Data publik UN Comtrade, dikutip dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-rp-cn-ri-tahun",
+   "grup": "teknologi",
+   "bentuk": "kolom",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-ember.json"
+   ],
+   "judul": {
+    "id": "Ekspor teknologi bersih Tiongkok ke Indonesia",
+    "en": "China's clean-tech exports to Indonesia",
+    "zh": "中国对印尼清洁技术出口"
+   },
+   "tanya": {
+    "id": "Berapa nilai teknologi bersih yang diekspor Tiongkok ke Indonesia tiap tahun?",
+    "en": "How much clean technology does China export to Indonesia each year?",
+    "zh": "中国每年对印尼出口多少清洁技术产品?"
+   },
+   "inti": {
+    "id": "nilai gabungan pada tahun penuh terakhir",
+    "en": "combined value in the latest full year",
+    "zh": "最近一个完整年度的合计金额"
+   },
+   "satuan": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor yang dicatat bea cukai Tiongkok, diolah Ember. Bisa jauh berbeda dari catatan impor Indonesia. Gabungan surya, baterai, kendaraan listrik, jaringan, angin, pemanas dan pendingin; nominal.",
+    "en": "Export values recorded by China Customs, compiled by Ember. They can differ widely from Indonesia's import records. Solar, batteries, EVs, grid, wind, heating and cooling combined; nominal."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, China's clean technology exports",
+     "url": "https://ember-energy.org/data/china-cleantech-exports-data-explorer/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-cn-ri-teknologi",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-ember.json"
+   ],
+   "judul": {
+    "id": "Isi belanja teknologi bersih dari Tiongkok",
+    "en": "What Indonesia buys in clean tech from China",
+    "zh": "印尼从中国购买哪些清洁技术"
+   },
+   "tanya": {
+    "id": "Teknologi apa yang paling besar dalam ekspor Tiongkok ke Indonesia?",
+    "en": "Which technology is largest in China's exports to Indonesia?",
+    "zh": "中国对印尼出口中哪类技术最多?"
+   },
+   "inti": {
+    "id": "nilai kelompok terbesar pada 2025",
+    "en": "value of the largest group in 2025",
+    "zh": "2025年最大类别的金额"
+   },
+   "satuan": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor yang dicatat bea cukai Tiongkok, diolah Ember. Bisa jauh berbeda dari catatan impor Indonesia. Tahun 2025.",
+    "en": "Export values recorded by China Customs, compiled by Ember. They can differ widely from Indonesia's import records. Year 2025."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, China's clean technology exports",
+     "url": "https://ember-energy.org/data/china-cleantech-exports-data-explorer/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-asean-surya",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-ember.json"
+   ],
+   "judul": {
+    "id": "Pembeli ASEAN panel surya Tiongkok",
+    "en": "ASEAN buyers of Chinese solar",
+    "zh": "购买中国光伏的东盟国家"
+   },
+   "tanya": {
+    "id": "Negara ASEAN mana yang paling banyak membeli produk surya dari Tiongkok?",
+    "en": "Which ASEAN country buys the most solar products from China?",
+    "zh": "哪个东盟国家从中国购买光伏产品最多?"
+   },
+   "inti": {
+    "id": "nilai pembeli terbesar pada 2025",
+    "en": "value bought by the largest buyer in 2025",
+    "zh": "2025年最大买家的金额"
+   },
+   "satuan": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor yang dicatat bea cukai Tiongkok, diolah Ember. Bisa jauh berbeda dari catatan impor Indonesia. Kategori surya Ember, 2025.",
+    "en": "Export values recorded by China Customs, compiled by Ember. They can differ widely from Indonesia's import records. Ember's solar category, 2025."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, China's clean technology exports",
+     "url": "https://ember-energy.org/data/china-cleantech-exports-data-explorer/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-asean-jaringan",
+   "grup": "teknologi",
+   "bentuk": "garis",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-ember.json"
+   ],
+   "judul": {
+    "id": "Peralatan jaringan dari Tiongkok",
+    "en": "Grid equipment from China",
+    "zh": "来自中国的电网设备"
+   },
+   "tanya": {
+    "id": "Berapa pembelian peralatan jaringan dari Tiongkok oleh negara ASEAN?",
+    "en": "How much grid equipment do ASEAN countries buy from China?",
+    "zh": "东盟国家从中国购买多少电网设备?"
+   },
+   "inti": {
+    "id": "jumlah sebelas negara ASEAN pada tahun terakhir",
+    "en": "total for the eleven ASEAN countries in the latest year",
+    "zh": "最新年度东盟十一国合计"
+   },
+   "satuan": {
+    "id": "US$ juta",
+    "en": "US$ million",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor yang dicatat bea cukai Tiongkok, diolah Ember. Bisa jauh berbeda dari catatan impor Indonesia. Kategori jaringan; grafik memuat lima pembeli terbesar tahun terakhir.",
+    "en": "Export values recorded by China Customs, compiled by Ember. They can differ widely from Indonesia's import records. Grid category; the chart shows the five largest buyers in the latest year."
+   },
+   "tautan": [
+    "/jaringan",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, China's clean technology exports",
+     "url": "https://ember-energy.org/data/china-cleantech-exports-data-explorer/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-kawasan-baterai",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-ember.json"
+   ],
+   "judul": {
+    "id": "Pertumbuhan belanja baterai Tiongkok per kawasan",
+    "en": "Growth of Chinese battery purchases by region",
+    "zh": "各地区购买中国电池的增长"
+   },
+   "tanya": {
+    "id": "Kawasan mana yang pembelian baterainya dari Tiongkok paling cepat tumbuh?",
+    "en": "Which region's battery purchases from China grew fastest?",
+    "zh": "哪个地区从中国购买电池增长最快?"
+   },
+   "inti": {
+    "id": "pengganda kawasan tercepat, nilai 2025 dibanding 2021",
+    "en": "multiple of the fastest region, 2025 value against 2021",
+    "zh": "增长最快地区的倍数,2025年对比2021年"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor yang dicatat bea cukai Tiongkok, diolah Ember. Bisa jauh berbeda dari catatan impor Indonesia. Nilai 2025 dibagi nilai 2021, nominal. Kawasan menurut Ember, tidak termasuk Tiongkok sendiri.",
+    "en": "Export values recorded by China Customs, compiled by Ember. They can differ widely from Indonesia's import records. 2025 value divided by 2021 value, nominal. Regions as defined by Ember, excluding China itself."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, China's clean technology exports",
+     "url": "https://ember-energy.org/data/china-cleantech-exports-data-explorer/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-porsi-asean",
+   "grup": "teknologi",
+   "bentuk": "garis",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-ember.json"
+   ],
+   "judul": {
+    "id": "Porsi Indonesia dalam pembelian ASEAN",
+    "en": "Indonesia's share of ASEAN purchases",
+    "zh": "印尼在东盟采购中的占比"
+   },
+   "tanya": {
+    "id": "Seberapa besar porsi Indonesia dalam ekspor teknologi bersih Tiongkok ke ASEAN?",
+    "en": "How large is Indonesia's share of China's clean-tech exports to ASEAN?",
+    "zh": "中国对东盟清洁技术出口中印尼占多大比重?"
+   },
+   "inti": {
+    "id": "porsi Indonesia untuk surya pada tahun terakhir",
+    "en": "Indonesia's share for solar in the latest year",
+    "zh": "最新年度印尼在光伏中的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai ekspor yang dicatat bea cukai Tiongkok, diolah Ember. Bisa jauh berbeda dari catatan impor Indonesia. Penyebut adalah sebelas negara ASEAN, termasuk Timor-Leste.",
+    "en": "Export values recorded by China Customs, compiled by Ember. They can differ widely from Indonesia's import records. The denominator is the eleven ASEAN countries, Timor-Leste included."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, China's clean technology exports",
+     "url": "https://ember-energy.org/data/china-cleantech-exports-data-explorer/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-lpi-komponen",
+   "grup": "data",
+   "bentuk": "tabel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Komponen logistik dibanding tetangga",
+    "en": "Logistics components against neighbours",
+    "zh": "与邻国的物流分项对比"
+   },
+   "tanya": {
+    "id": "Di komponen logistik mana Indonesia paling tertinggal dari Vietnam, Thailand, dan Malaysia?",
+    "en": "In which logistics component does Indonesia trail Vietnam, Thailand and Malaysia most?",
+    "zh": "在哪个物流分项上印尼落后越南、泰国和马来西亚最多?"
+   },
+   "inti": {
+    "id": "selisih terbesar dengan rata-rata ketiga negara itu",
+    "en": "largest gap to the average of those three",
+    "zh": "与这三国平均值的最大差距"
+   },
+   "satuan": {
+    "id": "poin",
+    "en": "points",
+    "zh": "分"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "LPI Bank Dunia, skala 1 sampai 5 dari survei pelaku logistik; tahun data 2022 diterbitkan sebagai LPI 2023. Selisih = rata-rata sederhana Vietnam, Thailand, Malaysia dikurangi Indonesia.",
+    "en": "World Bank LPI, scale 1 to 5 from a survey of logistics practitioners; 2022 data published as LPI 2023. Gap = simple average of Vietnam, Thailand and Malaysia minus Indonesia."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "World Bank, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/LP.LPI.OVRL.XQ",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-lpi-tren",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Skor logistik dari waktu ke waktu",
+    "en": "Logistics score over time",
+    "zh": "物流得分的变化"
+   },
+   "tanya": {
+    "id": "Apakah skor logistik Indonesia membaik sejak 2007?",
+    "en": "Has Indonesia's logistics score improved since 2007?",
+    "zh": "自2007年以来印尼物流得分改善了吗?"
+   },
+   "inti": {
+    "id": "skor keseluruhan Indonesia pada edisi terakhir",
+    "en": "Indonesia's overall score in the latest edition",
+    "zh": "最新一期印尼总体得分"
+   },
+   "satuan": {
+    "id": "skor",
+    "en": "score",
+    "zh": "分"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "LPI Bank Dunia, skala 1 sampai 5 dari survei pelaku logistik; tahun data 2022 diterbitkan sebagai LPI 2023. Cakupan negara dan cara hitung berubah antaredisi, jadi selisih kecil jangan dibaca sebagai perubahan nyata.",
+    "en": "World Bank LPI, scale 1 to 5 from a survey of logistics practitioners; 2022 data published as LPI 2023. Country coverage and method change between editions, so do not read small differences as real change."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "World Bank, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/LP.LPI.OVRL.XQ",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-tarif",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Tarif impor rata-rata",
+    "en": "Average import tariff",
+    "zh": "平均进口关税"
+   },
+   "tanya": {
+    "id": "Berapa tarif impor rata-rata Indonesia dibanding negara pembuat panel dan baterai?",
+    "en": "What is Indonesia's average import tariff compared with panel and battery makers?",
+    "zh": "与组件和电池生产国相比,印尼平均进口关税是多少?"
+   },
+   "inti": {
+    "id": "tarif rata-rata tertimbang Indonesia pada 2022",
+    "en": "Indonesia's weighted average tariff in 2022",
+    "zh": "2022年印尼加权平均关税"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tarif terpakai rata-rata tertimbang untuk semua barang, bukan khusus panel atau baterai. Tahun data 2022.",
+    "en": "Applied weighted mean tariff over all goods, not specific to panels or batteries. Data year 2022."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "World Bank, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/TM.TAX.MRCH.WM.AR.ZS",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-nikel-umur",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Cadangan nikel dibanding laju tambang",
+    "en": "Nickel reserves against mining rate",
+    "zh": "镍储量与开采速度"
+   },
+   "tanya": {
+    "id": "Berapa tahun cadangan nikel tiap negara habis pada laju produksi 2025?",
+    "en": "How many years would each country's nickel reserves last at 2025 output?",
+    "zh": "按2025年产量,各国镍储量可开采多少年?"
+   },
+   "inti": {
+    "id": "tahun untuk Indonesia bila produksi tetap",
+    "en": "years for Indonesia at constant output",
+    "zh": "产量不变时印尼的年数"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Cadangan dibagi produksi tambang 2025. Bukan ramalan habis: cadangan dan produksi terus berubah.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Reserves divided by 2025 mine output. Not a depletion forecast: both reserves and output change."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-kobalt",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Posisi Indonesia dalam kobalt",
+    "en": "Indonesia's place in cobalt",
+    "zh": "印尼在钴中的位置"
+   },
+   "tanya": {
+    "id": "Di urutan berapa Indonesia untuk produksi kobalt dunia?",
+    "en": "Where does Indonesia rank in world cobalt production?",
+    "zh": "印尼钴产量全球排名第几?"
+   },
+   "inti": {
+    "id": "peringkat Indonesia dalam produksi kobalt 2025",
+    "en": "Indonesia's rank in 2025 cobalt production",
+    "zh": "2025年印尼钴产量排名"
+   },
+   "satuan": {
+    "id": "di dunia",
+    "en": "in the world",
+    "zh": "(全球名次)"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Produksi tambang 2025 dalam ton kandungan kobalt, delapan negara terbesar.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. 2025 mine output in tonnes of contained cobalt, eight largest countries."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ton",
+    "en": "tonnes",
+    "zh": "吨"
+   }
+  },
+  {
+   "id": "in-rp-tembaga",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Tembaga: ditambang dan dimurnikan",
+    "en": "Copper: mined and refined",
+    "zh": "铜:开采与精炼"
+   },
+   "tanya": {
+    "id": "Berapa tembaga yang ditambang Indonesia dibanding yang dimurnikan?",
+    "en": "How much copper does Indonesia mine compared with what it refines?",
+    "zh": "印尼铜的开采量与精炼量相比如何?"
+   },
+   "inti": {
+    "id": "produksi kilang Indonesia dibanding produksi tambangnya pada 2025",
+    "en": "Indonesia's refinery output relative to its mine output in 2025",
+    "zh": "2025年印尼精炼产量相对矿山产量"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Ribu ton tembaga. Kilang dapat memakai konsentrat atau skrap impor, jadi perbandingan ini bukan porsi bijih sendiri yang dimurnikan.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Thousand tonnes of copper. Refineries can use imported concentrate or scrap, so this is not the share of domestic ore refined at home."
+   },
+   "tautan": [
+    "/jaringan",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ribu ton",
+    "en": "thousand tonnes",
+    "zh": "千吨"
+   }
+  },
+  {
+   "id": "in-rp-bauksit",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Cadangan bauksit dan produksi alumina",
+    "en": "Bauxite reserves and alumina output",
+    "zh": "铝土矿储量与氧化铝产量"
+   },
+   "tanya": {
+    "id": "Seberapa besar cadangan bauksit Indonesia dibanding produksi alumina-nya?",
+    "en": "How do Indonesia's bauxite reserves compare with its alumina output?",
+    "zh": "印尼铝土矿储量与氧化铝产量相比如何?"
+   },
+   "inti": {
+    "id": "porsi Indonesia dalam produksi alumina dunia pada 2025",
+    "en": "Indonesia's share of world alumina output in 2025",
+    "zh": "2025年印尼在全球氧化铝产量中的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Porsi dari total dunia. Delapan negara dengan cadangan terbesar di antara yang juga memproduksi alumina.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Shares of world totals. The eight largest reserve holders among countries that also produce alumina."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-silikon-logam",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Produksi silikon logam dunia",
+    "en": "World silicon metal output",
+    "zh": "全球工业硅产量"
+   },
+   "tanya": {
+    "id": "Negara mana yang menguasai produksi silikon logam?",
+    "en": "Which countries dominate silicon metal production?",
+    "zh": "哪些国家主导工业硅生产?"
+   },
+   "inti": {
+    "id": "porsi produsen terbesar pada 2025",
+    "en": "share of the largest producer in 2025",
+    "zh": "2025年最大生产国占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Ribu ton. Total dan porsi tidak memuat Amerika Serikat.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Thousand tonnes. The total and shares exclude the United States."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ribu ton",
+    "en": "thousand tonnes",
+    "zh": "千吨"
+   }
+  },
+  {
+   "id": "in-rp-grafit",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Produksi grafit alam dunia",
+    "en": "World natural graphite output",
+    "zh": "全球天然石墨产量"
+   },
+   "tanya": {
+    "id": "Negara mana yang menguasai produksi grafit alam?",
+    "en": "Which countries dominate natural graphite production?",
+    "zh": "哪些国家主导天然石墨生产?"
+   },
+   "inti": {
+    "id": "porsi produsen terbesar pada 2025",
+    "en": "share of the largest producer in 2025",
+    "zh": "2025年最大生产国占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Produksi tambang dalam ton; grafit sintetis tidak termasuk.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Mine output in tonnes; synthetic graphite excluded."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ton",
+    "en": "tonnes",
+    "zh": "吨"
+   }
+  },
+  {
+   "id": "in-rp-litium",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Litium: produksi dan cadangan",
+    "en": "Lithium: production and reserves",
+    "zh": "锂:产量与储量"
+   },
+   "tanya": {
+    "id": "Di mana litium ditambang dan di mana cadangannya?",
+    "en": "Where is lithium mined and where are the reserves?",
+    "zh": "锂在哪里开采,储量在哪里?"
+   },
+   "inti": {
+    "id": "porsi produsen terbesar dalam produksi 2025",
+    "en": "share of the largest producer in 2025 output",
+    "zh": "2025年产量中最大生产国占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Porsi dari total dunia; total produksi tidak memuat Amerika Serikat, dan Amerika Serikat tidak digambar.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Shares of world totals; the production total excludes the United States, which is not drawn."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-tanah-jarang",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Tambang unsur tanah jarang",
+    "en": "Rare earth mining",
+    "zh": "稀土开采"
+   },
+   "tanya": {
+    "id": "Seberapa terpusat tambang tanah jarang, bahan magnet generator angin?",
+    "en": "How concentrated is rare earth mining, the source of wind generator magnets?",
+    "zh": "风电发电机磁体所需稀土的开采有多集中?"
+   },
+   "inti": {
+    "id": "porsi produsen terbesar pada 2025",
+    "en": "share of the largest producer in 2025",
+    "zh": "2025年最大生产国占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Ton setara oksida tanah jarang, produksi tambang; pemurnian tidak termasuk.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Tonnes of rare earth oxide equivalent, mine output; refining excluded."
+   },
+   "tautan": [
+    "/angin",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ton",
+    "en": "tonnes",
+    "zh": "吨"
+   }
+  },
+  {
+   "id": "in-rp-perak",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Produksi perak dunia",
+    "en": "World silver output",
+    "zh": "全球白银产量"
+   },
+   "tanya": {
+    "id": "Negara mana produsen perak terbesar, bahan pasta sel surya?",
+    "en": "Which countries produce the most silver, used in solar cell paste?",
+    "zh": "哪些国家是白银(光伏银浆原料)最大产地?"
+   },
+   "inti": {
+    "id": "porsi produsen terbesar pada 2025",
+    "en": "share of the largest producer in 2025",
+    "zh": "2025年最大生产国占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Produksi tambang 2025, delapan negara terbesar yang dirinci USGS.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. 2025 mine output, the eight largest countries USGS lists."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ton",
+    "en": "tonnes",
+    "zh": "吨"
+   }
+  },
+  {
+   "id": "in-rp-galium",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Kapasitas produksi galium",
+    "en": "Gallium production capacity",
+    "zh": "镓的产能"
+   },
+   "tanya": {
+    "id": "Seberapa besar kapasitas produksi galium di luar Tiongkok?",
+    "en": "How much gallium production capacity is there outside China?",
+    "zh": "中国以外的镓产能有多大?"
+   },
+   "inti": {
+    "id": "porsi kapasitas di luar Tiongkok pada 2025",
+    "en": "share of capacity outside China in 2025",
+    "zh": "2025年中国以外的产能占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Kapasitas produksi primer dalam kg, bukan produksi.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Primary production capacity in kg, not output."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "kg",
+    "en": "kg",
+    "zh": "公斤"
+   }
+  },
+  {
+   "id": "in-rp-mangan",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Produksi mangan dunia",
+    "en": "World manganese output",
+    "zh": "全球锰产量"
+   },
+   "tanya": {
+    "id": "Negara mana penghasil mangan terbesar untuk katoda baterai?",
+    "en": "Which countries produce the most manganese for battery cathodes?",
+    "zh": "哪些国家是电池正极用锰的最大产地?"
+   },
+   "inti": {
+    "id": "porsi produsen terbesar pada 2025",
+    "en": "share of the largest producer in 2025",
+    "zh": "2025年最大生产国占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Ribu ton. Indonesia tidak dirinci terpisah oleh USGS; bukan berarti tidak memproduksi.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Thousand tonnes. USGS does not list Indonesia separately; that does not mean it produces none."
+   },
+   "tautan": [
+    "/baterai-ev",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ribu ton",
+    "en": "thousand tonnes",
+    "zh": "千吨"
+   }
+  },
+  {
+   "id": "in-rp-timah",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Timah Indonesia di pasar dunia",
+    "en": "Indonesian tin in the world",
+    "zh": "全球锡中的印尼"
+   },
+   "tanya": {
+    "id": "Berapa bagian produksi tambang timah dunia, bahan solder panel, berasal dari Indonesia?",
+    "en": "What share of world tin mine output, used in panel solder, comes from Indonesia?",
+    "zh": "用于组件焊料的锡矿产量中印尼占多少?"
+   },
+   "inti": {
+    "id": "porsi Indonesia dalam produksi tambang timah 2025",
+    "en": "Indonesia's share of 2025 tin mine output",
+    "zh": "2025年锡矿产量中印尼占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Produksi tambang dalam ton. Sebagian besar timah dipakai di luar panel surya.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Mine output in tonnes. Most tin is used outside solar panels."
+   },
+   "tautan": [
+    "/surya",
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "ton",
+    "en": "tonnes",
+    "zh": "吨"
+   }
+  },
+  {
+   "id": "in-rp-larangan",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Pembatasan ekspor mineral",
+    "en": "Mineral export restrictions",
+    "zh": "矿产出口限制"
+   },
+   "tanya": {
+    "id": "Berapa negara membatasi ekspor bahan mineral, dan dengan cara apa?",
+    "en": "How many countries restrict exports of mineral materials, and how?",
+    "zh": "多少国家限制矿产原料出口,方式如何?"
+   },
+   "inti": {
+    "id": "negara tercatat membatasi ekspor bahan mineral, Indonesia di antaranya",
+    "en": "countries listed as restricting mineral material exports, Indonesia among them",
+    "zh": "国家被列为限制矿产原料出口,印尼在其中"
+   },
+   "satuan": {
+    "id": "negara",
+    "en": "countries",
+    "zh": "国"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Tabel USGS atas pembatasan yang berlaku untuk Januari 2026; yang sudah dicabut tidak dihitung. Indonesia tercatat melarang ekspor bijih nikel, bauksit, dan konsentrat tembaga. Tiongkok memakai izin ekspor untuk galium, germanium, grafit, tanah jarang, dan lain-lain. Daftarnya juga memuat pembatasan atas skrap logam dan pasir.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. USGS table of restrictions in effect for January 2026; lifted ones excluded. Indonesia is listed for bans on nickel ore, bauxite and copper concentrate. China uses export licensing for gallium, germanium, graphite, rare earths and others. The list also includes restrictions on metal scrap and sand."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-harga-mineral",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "informasi/rantai-pasok-dan-perdagangan-usgs.json"
+   ],
+   "judul": {
+    "id": "Mineral energi bersih yang harganya naik",
+    "en": "Clean-energy minerals with rising prices",
+    "zh": "价格上涨的清洁能源矿产"
+   },
+   "tanya": {
+    "id": "Di antara mineral pilihan untuk teknologi energi bersih, mana yang harganya naik paling cepat pada 2021 sampai 2025?",
+    "en": "Among selected clean-energy technology minerals, which had the fastest price rises from 2021 to 2025?",
+    "zh": "在选定的清洁能源技术矿产中,2021至2025年哪些价格涨得最快?"
+   },
+   "inti": {
+    "id": "kenaikan rata-rata per tahun mineral tercepat dalam daftar pilihan",
+    "en": "average yearly rise of the fastest mineral in the selected list",
+    "zh": "选定清单中涨幅最快矿产的年均涨幅"
+   },
+   "satuan": {
+    "id": "persen per tahun",
+    "en": "percent per year",
+    "zh": "%/年"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "USGS Mineral Commodity Summaries 2026; angka 2025 adalah perkiraan. Laju majemuk tahunan menurut USGS. Hanya daftar pilihan mineral yang dipakai teknologi energi bersih, bukan seluruh tabel USGS; di luar daftar ini ada yang naik lebih cepat, antara lain bismut dan antimon. Grafik hanya memuat yang naik; nikel, litium, kobalt, silikon, grafit, mangan, neodimium, disprosium, dan timah turun atau datar.",
+    "en": "USGS Mineral Commodity Summaries 2026; 2025 figures are estimates. Compound annual rate per USGS. Only a selected list of minerals used in clean-energy technology, not the whole USGS table; some outside it rose faster, among them bismuth and antimony. Only risers are drawn; nickel, lithium, cobalt, silicon, graphite, manganese, neodymium, dysprosium and tin fell or were flat."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "rujukan": [
+    {
+     "nama": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.sciencebase.gov/catalog/item/696a75d5d4be0228872d3bf8",
+     "lisensi": "Domain publik (pemerintah AS)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-rp-tkdn-pusat",
+   "grup": "teknologi",
+   "bentuk": "batang",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Pemusatan sertifikat TKDN",
+    "en": "Concentration of local-content certificates",
+    "zh": "本地成分认证的集中度"
+   },
+   "tanya": {
+    "id": "Seberapa terpusat sertifikat TKDN aktif pada tiga pabrikan teratas?",
+    "en": "How concentrated are active local-content certificates in the top three makers?",
+    "zh": "有效本地成分认证在前三家厂商中有多集中?"
+   },
+   "inti": {
+    "id": "porsi tiga pabrikan teratas pada kategori paling terpusat",
+    "en": "share of the top three makers in the most concentrated category",
+    "zh": "集中度最高类别中前三家的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Sertifikat aktif dalam daftar hasil pencarian kata kunci, bukan sensus. Ejaan nama pabrikan disatukan. Kategori dengan kurang dari lima pabrikan tidak digambar. Jumlah sertifikat bukan pangsa pasar. Status aktif per 8 November 2026.",
+    "en": "Active certificates from keyword searches, not a census. Maker name spellings are merged. Categories with fewer than five makers are not drawn. Certificate counts are not market share. Active status as of 8 November 2026."
+   },
+   "tautan": [
+    "/rantai-global"
+   ]
+  },
+  {
+   "id": "in-rp-tkdn-provinsi",
+   "grup": "teknologi",
+   "bentuk": "tabel",
+   "modul": "paket_info_rantai-pasok-dan-perdagangan",
+   "sumber": [
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Provinsi produsen bersertifikat TKDN",
+    "en": "Maker provinces with local-content certificates",
+    "zh": "拥有本地成分认证的生产省份"
+   },
+   "tanya": {
+    "id": "Di provinsi mana produsen bersertifikat TKDN berada, dan setinggi apa TKDN-nya?",
+    "en": "In which provinces are the certified makers, and how high is their local content?",
+    "zh": "获认证的厂商在哪些省份,本地成分有多高?"
+   },
+   "inti": {
+    "id": "provinsi yang punya sertifikat aktif",
+    "en": "provinces with an active certificate",
+    "zh": "拥有有效认证的省份数"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "个省"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Sertifikat aktif dalam daftar hasil pencarian kata kunci. Tabel memuat sepuluh provinsi dengan sertifikat terbanyak; angka kolom teknologi adalah persen TKDN tertinggi. Sel kosong berarti tidak ada di daftar, bukan nol. Kategori kabel juga memuat perlengkapan bukan kabel. Status aktif per 8 November 2026.",
+    "en": "Active certificates from keyword searches. Shows the ten provinces with the most certificates; technology columns are the highest local-content percent. An empty cell means none in the list, not zero. The cable category also holds non-cable accessories. Active status as of 8 November 2026."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "satuanNilai": {
+    "id": "sertifikat atau persen TKDN",
+    "en": "certificates or local-content percent",
+    "zh": "认证数或本地成分百分比"
+   }
+  },
+{"id": "rk50-neraca-mineral", "grup": "data", "bentuk": "tabel", "modul": "paket_info_rantai-pasok-dan-perdagangan", "sumber": ["informasi/rek-50-neraca-mineral.json"], "judul": {"id": "Sumber daya dan cadangan mineral teknologi energi", "en": "Resources and reserves of energy technology minerals", "zh": "能源技术矿产的资源量与储量"}, "tanya": {"id": "Berapa sumber daya dan cadangan mineral yang dipakai teknologi energi bersih?", "en": "How large are the resources and reserves of minerals used in clean energy technology?", "zh": "清洁能源技术所用矿产的资源量和储量有多大？"}, "inti": {"id": "cadangan logam nikel menurut neraca status Desember 2025", "en": "nickel metal reserves in the December 2025 balance", "zh": "2025年末矿产平衡表中的镍金属储量"}, "satuan": {"id": "juta ton", "en": "million tonnes", "zh": "百万吨"}, "desimal": 2, "bukti": "resmi", "metode": {"id": "Badan Geologi, neraca 2026 dengan data termutakhirkan Desember 2025. Angka adalah kandungan logam, kecuali bauksit (alumina). Sumber daya sudah mencakup cadangan, jadi jangan dijumlahkan; cadangan adalah bagian yang layak ditambang. Kobal sebagian besar ikut dalam bijih nikel laterit. Cadangan logam tanah jarang tidak tercantum pada tabel yang dibaca, jadi kosong. Buku melarang reproduksi tanpa izin, sehingga hanya total nasional dan tiga provinsi teratas yang dikutip.", "en": "Geological Agency, 2026 balance with data updated to December 2025. Figures are metal content, except bauxite (alumina). Resources already include reserves, so do not add them; reserves are the mineable part. Cobalt mostly occurs within laterite nickel ore. No reserve for rare earths is listed in the table read, so it is blank. The book forbids reproduction without permission, so only national totals and the top three provinces are quoted."}, "tautan": ["/rantai-global", "/baterai-ev"], "rujukan": [{"nama": "Badan Geologi, Neraca Sumber Daya dan Cadangan Mineral, Batubara dan Panas Bumi Indonesia Tahun 2026 (data termutakhirkan Desember 2025)", "url": "https://geologi.esdm.go.id/storage/publikasi/AKijEZKYbBQAPFKd6COxlYRslcg1FPwVqTRsrUwv.pdf", "lisensi": "Hak cipta; dilarang mereproduksi tanpa izin tertulis. Hanya fakta yang dikutip.", "tanggal": "2026-12-25"}]},
+{"id": "rk50-provinsi-teratas", "grup": "wilayah", "bentuk": "batang", "modul": "paket_info_rantai-pasok-dan-perdagangan", "sumber": ["informasi/rek-50-neraca-mineral.json"], "judul": {"id": "Tiga provinsi dengan sumber daya terbesar", "en": "Three provinces with the largest resources", "zh": "资源量最大的三个省份"}, "tanya": {"id": "Di provinsi mana sumber daya tiap mineral paling banyak?", "en": "In which provinces are each mineral's resources concentrated?", "zh": "各矿产资源集中在哪些省份？"}, "inti": {"id": "porsi tiga provinsi teratas dari sumber daya nasional", "en": "share of the top three provinces in national resources", "zh": "前三省占全国资源量的比重"}, "satuan": {"id": "persen", "en": "percent", "zh": "%"}, "desimal": 1, "bukti": "turunan", "metode": {"id": "Porsi adalah hitungan platform: sumber daya provinsi dibagi total nasional pada neraca Badan Geologi (data Desember 2025). Hanya tiga provinsi teratas yang dimuat karena buku melarang reproduksi; tabel provinsi lengkap ada di buku aslinya.", "en": "Shares are a platform calculation: provincial resources divided by the national total in the Geological Agency balance (data to December 2025). Only the top three provinces are shown because the book forbids reproduction; the full provincial tables are in the original."}, "tautan": ["/rantai-global", "/baterai-ev"], "pilihan": [{"k": "mineral", "judul": {"id": "Mineral", "en": "Mineral", "zh": "矿产"}, "opsi": [["Nikel", {"id": "Nikel", "en": "Nickel", "zh": "镍"}], ["Tembaga", {"id": "Tembaga", "en": "Copper", "zh": "铜"}], ["Kobal", {"id": "Kobal", "en": "Cobalt", "zh": "钴"}], ["Bauksit", {"id": "Bauksit", "en": "Bauxite", "zh": "铝土矿"}], ["Timah", {"id": "Timah", "en": "Tin", "zh": "锡"}], ["Logam tanah jarang", {"id": "Logam tanah jarang", "en": "Rare earths", "zh": "稀土"}]]}], "rujukan": [{"nama": "Badan Geologi, Neraca Sumber Daya dan Cadangan Mineral, Batubara dan Panas Bumi Indonesia Tahun 2026 (data termutakhirkan Desember 2025)", "url": "https://geologi.esdm.go.id/storage/publikasi/AKijEZKYbBQAPFKd6COxlYRslcg1FPwVqTRsrUwv.pdf", "lisensi": "Hak cipta; dilarang mereproduksi tanpa izin tertulis. Hanya fakta yang dikutip.", "tanggal": "2026-12-25"}]},
+{"id": "rk50-cadangan-terpusat", "grup": "wilayah", "bentuk": "batang", "modul": "paket_info_rantai-pasok-dan-perdagangan", "sumber": ["informasi/rek-50-neraca-mineral.json"], "judul": {"id": "Seberapa terpusat cadangan di satu provinsi", "en": "How concentrated reserves are in one province", "zh": "储量在单一省份的集中程度"}, "tanya": {"id": "Berapa porsi cadangan nasional yang ada di provinsi teratas?", "en": "What share of national reserves sits in the leading province?", "zh": "居首省份占全国储量多大比重？"}, "inti": {"id": "porsi tertinggi satu provinsi atas cadangan nasional", "en": "highest share of national reserves held by one province", "zh": "单一省份占全国储量的最高比重"}, "satuan": {"id": "persen", "en": "percent", "zh": "%"}, "desimal": 1, "bukti": "turunan", "metode": {"id": "Hitungan platform: cadangan provinsi teratas dibagi cadangan nasional pada neraca Badan Geologi (data Desember 2025). Logam tanah jarang tidak punya cadangan pada tabel yang dibaca, jadi tidak ditampilkan.", "en": "Platform calculation: reserves of the leading province divided by national reserves in the Geological Agency balance (data to December 2025). Rare earths have no reserve in the table read, so they are not shown."}, "tautan": ["/rantai-global"], "rujukan": [{"nama": "Badan Geologi, Neraca Sumber Daya dan Cadangan Mineral, Batubara dan Panas Bumi Indonesia Tahun 2026 (data termutakhirkan Desember 2025)", "url": "https://geologi.esdm.go.id/storage/publikasi/AKijEZKYbBQAPFKd6COxlYRslcg1FPwVqTRsrUwv.pdf", "lisensi": "Hak cipta; dilarang mereproduksi tanpa izin tertulis. Hanya fakta yang dikutip.", "tanggal": "2026-12-25"}]}
+]
+}

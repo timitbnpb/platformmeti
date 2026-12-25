@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const baca = (f) => JSON.parse(readFileSync(new URL(`../public/data/${f}.json`, import.meta.url), "utf8"));
-const ISIAN = ["prinsip", "kriteria", "cara", "lembaga", "lama", "biaya", "masa"];
+const ISIAN = ["prinsip", "kriteria", "dokumen", "cara", "lembaga", "lama", "biaya", "masa"];
 const sah = (s) => /^https:\/\//.test(s?.url) && /^\d{4}-\d{2}-\d{2}$/.test(s?.tanggal_periksa) && !!s.judul;
 export const cacat = (d) => d.skema.flatMap((k) => ISIAN.filter((f) => k[f] && !(k[f].id && k[f].en && sah(d.sumber[k[f].s]))).map((f) => `${k.id}.${f}`));
 

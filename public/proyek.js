@@ -20,7 +20,9 @@ import { pasangKeputusan } from "/proyek_keputusan.js";
 import { pasangTender } from "/proyek_tender.js";
 import { peristiwaPopupHtml } from "/peristiwa_komitmen.js";
 import { mwProyek } from "/inti/mw.js";
-import { buatGrafik, warnai } from "/proyek_grafik.js";
+import { buatGrafik, warnai, legTumpukHtml, tumpukTegakHtml } from "/proyek_grafik.js";
+import { lipatan } from "/inti/lipatan_porto.js";
+import { janjiRuptl, KAT_JANJI } from "/inti/portofolio_proyek.js";
 import { statusProyek } from "/inti/status_proyek.js";
 import "/inti/tip_grafik.js";
 import { aktif, barisRinci, terbarukan } from "/inti/agregat_proyek.js";
@@ -236,6 +238,18 @@ function gambarCorong() {
 
 const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", ditunda: "--data4", dibatalkan: "--bad", pembiayaan: "--ink2", [TIDAK]: "--ink2" };
 const { batangHtml, gambarCod } = buatGrafik({ $, num, labTek, labSt, TAHUN, WARNA_ST, ambilTampil: () => tampil, tgl: () => DATA.dibangun_pada, dok: () => dokSumber() });
+
+/* ---------- janji COD RUPTL lawan kenyataan (lipatan, data diambil saat dibuka) ---------- */
+const TOKEN_JANJI = { beroperasi: "--ok", konstruksi: "--warn", rencana: "--info", berhenti: "--bad", tanpa_kabar: "--line-ctl", tak_tertaut: "--ink2" };
+const wadahJanji = document.createElement("div");
+$("exTelat").after(wadahJanji);
+lipatan(wadahJanji, "janji.ringkas", ["ruptl", "proyek_terpadu"], (tt, ruptl, terpadu) => {
+  const d = janjiRuptl(ruptl, terpadu), mw = (v) => num(v, 0), jalan = d.jatuh.kat.beroperasi || 0;
+  const judul = tt("janji.j", { total: mw(d.jatuh.total), tahun: d.tahunData, jalan: mw(jalan), persen: num(d.jatuh.total ? (jalan / d.jatuh.total) * 100 : 0, 0) });
+  const kolom = d.tahun.map((t1) => ({ label: String(t1.tahun), total: t1.total, teks: mw(t1.total), bagian: KAT_JANJI.map((k) => ({ token: TOKEN_JANJI[k], v: t1.kat[k] || 0, tip: `${t1.tahun}, ${tt("kat." + k)}: ${mw(t1.kat[k] || 0)} MW` })) }));
+  const u = ruptl.sumber?.[0]?.url;
+  return `<h3>${esc(judul)}</h3>${legTumpukHtml(KAT_JANJI.map((k) => [TOKEN_JANJI[k], `${tt("kat." + k)}: ${mw(d.jatuh.kat[k] || 0)} MW ${"≤"} ${d.tahunData}`]))}${tumpukTegakHtml(kolom, judul)}<p class="jm-bantu">${esc(tt("janji.ket", { tanggal: tanggal(terpadu.dibangun_pada) }))}${urlAman(u) ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(tt("sumber"))}</a>` : ""}</p>`;
+}, warnai);
 
 /* ---------- tabel (urut + paging) ---------- */
 const selNama = (r) => `<span class="jm-id"><b>${r.p.profil ? `<a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a>` : `<span class="jm-pj-nm">${esc(r.nama)}</span>`}</b>${r.p.nama_perlu_tinjau ? `<span class="jm-pj-tinjau">${esc(t("pj.tinjau"))}</span>` : ""}</span>`;

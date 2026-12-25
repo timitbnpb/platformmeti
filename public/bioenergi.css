@@ -27,3 +27,14 @@
 .bn-daftar li{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .bn-daftar .jm-ik{flex:none;margin-top:2px;color:var(--accent)}
 .bn-daftar p{margin:4px 0 0}
+/* bagian Berbasis alam dan hayati (bio_alam.js) */
+.bn-alam-dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.bn-alam-dua section{padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.bn-alam-dua h3,.bn-alam-kep h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.bn-alam-dua h3 .jm-ik{flex:none;color:var(--accent)}
+.bn-alam-dua p,.bn-alam-kisi p{margin:0 0 8px}
+.bn-alam-kisi{margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.bn-alam-dl{display:grid;gap:10px;margin:0}
+.bn-alam-dl dt{color:var(--ink2);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.bn-alam-dl dd{margin:2px 0 0}
+.bn-alam-src{margin:0;color:var(--ink2);font-size:var(--t-kecil);overflow-wrap:anywhere}

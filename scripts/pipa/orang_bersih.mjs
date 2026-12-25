@@ -118,6 +118,10 @@ const PERSIS = { // jabatan korporat Inggris, dicocokkan utuh
   "Managing Director, Office of The Board": "Direktur Pelaksana, Kantor Dewan",
   "Managing Director, Legal & Compliance": "Direktur Pelaksana, Hukum dan Kepatuhan",
   "Managing Director, Technology Advancement": "Direktur Pelaksana, Pengembangan Teknologi",
+  "Direktur Operation Gas Power Plant": "Direktur Operasi Pembangkit Gas",
+  "Direktur Operation Coal Power Plant": "Direktur Operasi Pembangkit Batubara",
+  "Direktur Business Development & Commerce": "Direktur Pengembangan Bisnis dan Niaga",
+  "Direktur Utama Perusahaan Listrik Negara": "Direktur Utama",
 };
 export function labelJabatan(s) {
   let t = rapi(s); if (!t) return t;
@@ -133,8 +137,9 @@ export function labelJabatan(s) {
 const kunciJab = (t) => {
   let s = lat(labelJabatan(t)).replace(/\(.*?\)/g, ' ').replace(/\bke ?-? ?\d+\b/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const db = s.match(/^duta besar (?:indonesia )?untuk ([a-z ]+?)(?: dan .*)?$/); if (db) return 'duta besar ' + db[1].trim();
-  return s.replace(/\bindonesia\b/g, '').replace(/\bri\b/g, '').replace(/\s+/g, ' ').trim();
+  return s.replace(/\bmanajemen human capital\b|\bhuman capital( management)?\b/g, 'sumber daya manusia').replace(/\bindonesia\b/g, '').replace(/\bri\b/g, '').replace(/\s+/g, ' ').trim();
 };
+const tanpaWww = (u) => String(u).replace(/^(https?:\/\/)www\./, '$1').replace(/\/$/, '');
 const ALIAS_ORG = [[/kementerian (energi dan sumber daya mineral|esdm)/, 'kementerian esdm'], [/dewan perwakilan rakyat( ri| republik indonesia)?( komisi xii)?/, (m) => 'dpr ri' + (m[2] ? ' komisi xii' : '')]];
 const kunciOrg = (o) => { if (!o) return ''; let s = lat(o).replace(/\(persero\)|\btbk\b|\bpt\b/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim(); for (const [re, to] of ALIAS_ORG) { const m = s.match(re); if (m) return typeof to === 'function' ? to(m) : to; } return s; };
 
@@ -149,13 +154,14 @@ const tumpang = (a, b) => { // rentang waktu bersinggungan (tahun); tanpa tangga
 };
 
 export function gabungJabatan(daftar, tgl, labelOrg = (x) => x) {
-  const baris = (daftar || []).map((j) => ({ ...j, jabatan: labelJabatan(j.jabatan), organisasi: j.organisasi ? rapi(labelOrg(j.organisasi)) : j.organisasi, mulai: nul(j.mulai), selesai: nul(j.selesai) })).filter((j) => j.jabatan);
+  // "Direktur Utama; Plt. Direktur X" = dua jabatan, supaya yang pertama menyatu dengan entri lamanya
+  const baris = (daftar || []).flatMap((j) => String(j.jabatan || '').split(/;\s*(?=Plt\.)/).map((jabatan) => ({ ...j, jabatan }))).map((j) => ({ ...j, jabatan: labelJabatan(j.jabatan), organisasi: j.organisasi ? rapi(labelOrg(j.organisasi)) : j.organisasi, mulai: nul(j.mulai), selesai: nul(j.selesai) })).filter((j) => j.jabatan);
   const hasil = [];
   for (const j of baris) {
     const k = kunciJab(j.jabatan), ko = kunciOrg(j.organisasi);
     const sama = hasil.find((h) => h._k === k && (!ko || !h._ko || ko === h._ko || (j.organisasi_id && j.organisasi_id === h.organisasi_id)) && tumpang(h, j));
     if (!sama) { hasil.push({ ...j, _k: k, _ko: ko, _src: [j.sumber_url].filter(Boolean), _mu: [j] }); continue; }
-    sama._mu.push(j); if (j.sumber_url && !sama._src.includes(j.sumber_url)) sama._src.push(j.sumber_url);
+    sama._mu.push(j); if (j.sumber_url && !sama._src.some((u) => tanpaWww(u) === tanpaWww(j.sumber_url))) sama._src.push(j.sumber_url);
   }
   return hasil.map((h) => {
     const mu = h._mu.sort((a, b) => bobotSumber(a.sumber_url) - bobotSumber(b.sumber_url) || (b.organisasi ? 1 : 0) - (a.organisasi ? 1 : 0));
@@ -168,7 +174,7 @@ export function gabungJabatan(daftar, tgl, labelOrg = (x) => x) {
     for (const f of ['mulai', 'selesai']) { const s = lengkap(f); const pu = utama[f]; out[f] = pu && s.every((v) => thn(v) === thn(pu)) ? (presisi(pu) >= presisi(s[0]) ? pu : s[0]) : pu || s[0] || null; }
     out.kini = out.selesai ? false : mu.some((x) => x.kini);
     const urut = mu.find((x) => x.urutan)?.urutan; if (urut) out.urutan = urut; else delete out.urutan;
-    out.sumber_url = utama.sumber_url ?? null; const lain = h._src.filter((u) => u !== out.sumber_url); if (lain.length) out.sumber_lain = lain; else delete out.sumber_lain;
+    out.sumber_url = utama.sumber_url ?? null; const lain = [...new Set([...h._src, ...mu.flatMap((x) => x.sumber_lain || [])])].filter((u) => tanpaWww(u) !== tanpaWww(out.sumber_url || '')); if (lain.length) out.sumber_lain = lain; else delete out.sumber_lain;
     out.tanggal_akses = utama.tanggal_akses || tgl;
     for (const x of ['_k', '_ko', '_src', '_mu']) delete out[x];
     if (!out.organisasi) delete out.organisasi; if (!out.organisasi_id) delete out.organisasi_id;
@@ -383,6 +389,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.equal(labelJabatan('Independent Commissioner'), 'Komisaris Independen'); assert.equal(labelJabatan('Managing Director, Finance'), 'Direktur Pelaksana, Keuangan');
     const g = gabungOrang({ baris: [{ id: 'x', nama: 'Ani', foto: null }, { id: 'y', nama: 'Ani Wijaya', foto: '/f.webp', jabatan: [{ jabatan: 'A' }] }] }, { y: 'x' });
     assert.equal(g.baris.length, 1); assert.equal(g.baris[0].id, 'x'); assert.equal(g.baris[0].nama, 'Ani Wijaya'); assert.equal(g.baris[0].foto, '/f.webp');
+    const pln = gabungJabatan([{ organisasi: 'PT PLN Nusantara Power', jabatan: 'Direktur Operasi Pembangkit Gas', kini: true, sumber_url: 'https://www.a.id/d' }, { organisasi: 'PT PLN Nusantara Power', jabatan: 'Direktur Operation Gas Power Plant', kini: true, sumber_url: 'https://a.id/d' }], 't');
+    assert.equal(pln.length, 1); assert.equal(pln[0].sumber_lain, undefined);
+    assert.equal(gabungJabatan([{ organisasi: 'PLN', jabatan: 'Direktur Utama' }, { organisasi: 'PLN', jabatan: 'Direktur Utama; Plt. Direktur X' }], 't').length, 2);
     console.log('orang_bersih selftest ok'); process.exit(0);
   }
   if (process.argv[2] !== 'terapkan') { console.error('pakai: terapkan | --selftest'); process.exit(1); }

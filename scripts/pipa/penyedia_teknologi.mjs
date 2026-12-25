@@ -125,14 +125,34 @@ export function bangun(org, tkdn, rantai, tanggal, aesi = { baris: [] }, proyek 
   return baris;
 }
 
+// Kapasitas tidak sejenis (sel dan modul, terpasang dan rencana): tiap angka diberi komponen dan statusnya supaya tidak dijumlahkan.
+export function tandaiKapasitas(baris, rantai) {
+  const pab = new Map(rantai.pabrikan.map((p) => [kunciNama(p.nama), p]));
+  const fas = new Map(rantai.fasilitas_lain.filter((f) => f.satuan === 'MWp/tahun').map((f) => [kunciNama(f.nama.replace(/\s*\(.*$/, '')), f]));
+  return baris.map(({ kapasitas_komponen, kapasitas_status, ...b }) => {
+    if (b.kapasitas_mwp_tahun == null) return b;
+    const k = kunciNama(b.nama), f = b.kandidat_baru && !pab.has(k) ? fas.get(k) : null;
+    if (f) return { ...b, kapasitas_mwp_tahun: f.kapasitas, kapasitas_komponen: (f.komponen || []).includes('sel surya') ? 'sel' : 'lain', kapasitas_status: f.status };
+    return { ...b, kapasitas_komponen: 'modul', kapasitas_status: pab.has(k) ? 'daftar-djebtke' : 'profil-organisasi' };
+  });
+}
+const CATATAN_KAPASITAS = 'Kapasitas jangan dijumlahkan: sel dan modul dipisah di kapasitas_komponen, dan kapasitas_status membedakan daftar pemerintah, beroperasi, dan belum dipastikan. Pembanding Kemenperin (Mei 2026): 34 pabrik modul surya, 10.944 MWp.';
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || '').slice(k.length + 3) || d;
   const dir = arg('data', path.join(ROOT, 'public/data'));
   const rd = (n) => JSON.parse(fs.readFileSync(path.join(dir, n), 'utf-8'));
   const org = rd('organisasi.json'), tkdn = rd('tkdn.json'), rantai = rd('rantai_plts.json'), proyek = rd('proyek.json');
   const aesi = JSON.parse(fs.readFileSync(arg('aesi', path.join(ROOT, 'data/penyedia_aesi.json')), 'utf-8'));
+  if (process.argv.includes('--kapasitas')) { // hanya tandai ulang kapasitas pada berkas terbit
+    const f = path.join(dir, 'penyedia_teknologi.json'), d = rd('penyedia_teknologi.json');
+    d.baris = tandaiKapasitas(d.baris, rantai);
+    d.celah = [...d.celah.filter((c) => !c.startsWith('Kapasitas jangan')), CATATAN_KAPASITAS];
+    fs.writeFileSync(f, JSON.stringify(d, null, 1) + '\n');
+    process.exit(0);
+  }
   const tanggal = org.dibangun_pada || '2026-11-07';
-  const baris = bangun(org, tkdn, rantai, tanggal, aesi, proyek);
+  const baris = tandaiKapasitas(bangun(org, tkdn, rantai, tanggal, aesi, proyek), rantai);
   const hitung = (f) => baris.reduce((m, b) => { for (const k of f(b)) m[k] = (m[k] || 0) + 1; return m; }, {});
   const out = {
     lapis: 'publik', dibangun_pada: tanggal, jumlah: baris.length, terhubung: baris.filter((b) => b.organisasi_id).length, kandidat_baru: baris.filter((b) => b.kandidat_baru).length,
@@ -145,6 +165,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       'Kebutuhan yang dilayani, layanan, jangkauan, serta penyebutan ISO atau SNI hanya dari teks nama/deskripsi/produk yang ada; deskripsi hanya ada di sekitar sepertiga organisasi, jadi kebanyakan kosong (bukan berarti tidak melayani).',
       'Kontak hanya surel/telepon kantor berpola umum; surel berpola nama orang dibuang. Proyek rujukan hanya dari direktori organisasi (16 organisasi).',
       'Kandidat baru belum masuk direktori organisasi; tanpa situs/kontak sampai ada langkah sambung.',
+      CATATAN_KAPASITAS,
     ],
     baris,
   };

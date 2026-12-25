@@ -44,9 +44,13 @@ test("campuran dua teknologi dibagi menurut bobot", () => {
 });
 
 test("data repo: beban gabungan dibagi dan semua provinsi punya nilai awal", () => {
+  const kaltim = bebanDasar("64", data), kaltara = bebanDasar("65", data);
+  assert.ok(kaltim.dibagi && kaltara.dibagi);
+  dekat(kaltim.gwh + kaltara.gwh, data.statistik_pln.wilayah_pln.find((w) => w.id === "kaltimtara").penjualan_gwh);
+  // Jateng dan DIY punya angka resmi sendiri; jumlahnya tetap sama dengan wilayah PLN gabungannya
   const jateng = bebanDasar("33", data), jogja = bebanDasar("34", data);
-  assert.ok(jateng.dibagi && jogja.dibagi);
-  dekat(jateng.gwh + jogja.gwh, data.statistik_pln.wilayah_pln.find((w) => w.id === "jateng-diy").penjualan_gwh);
+  assert.ok(!jateng.dibagi && !jogja.dibagi);
+  assert.ok(Math.abs(jateng.gwh + jogja.gwh - data.statistik_pln.wilayah_pln.find((w) => w.id === "jateng-diy").penjualan_gwh) < 0.1);
   for (const p of data.potensi_atlas.baris) {
     assert.ok(bebanDasar(p.kode, data).gwh > 100, p.provinsi);
     const e = ebtAwal(p.kode, data);

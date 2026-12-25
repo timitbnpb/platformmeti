@@ -1,0 +1,1716 @@
+{
+ "sektor": [
+  {
+   "kode": "hidro",
+   "nama": {
+    "id": "PLTA dan PLTMH",
+    "en": "Hydropower and mini hydro"
+   },
+   "risiko": [
+    {
+     "id": "hidro-biaya",
+     "nama": {
+      "id": "Biaya membengkak",
+      "en": "Cost overrun"
+     },
+     "jenis": "biaya",
+     "tahap": "bangun",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sebagian besar bendungan besar dunia melewati anggaran dan sebagian sampai berlipat. Untuk PLTM kecil belum ada datanya.",
+      "en": "Most large dams worldwide exceed their budget, some several times over. There is no data for small hydro."
+     },
+     "bukti": {
+      "id": "Studi 245 bendungan besar dunia (1934-2007, 186 di antaranya hidro): 3 dari 4 melewati anggaran, rata-rata 96% di atas perkiraan, median 27%.",
+      "en": "A study of 245 large dams worldwide (1934-2007, 186 of them hydropower): 3 in 4 exceeded budget, by 96% on average, median 27%."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Anggaran memakai acuan proyek sejenis, survei geologi lebih rinci sebelum keputusan investasi, dan dana cadangan.",
+      "en": "Budget against comparable past projects, more detailed geological surveys before the investment decision, and contingency funds."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemberi pinjaman",
+      "en": "Developer and lenders"
+     },
+     "sumber": [
+      "hidro-panasbumi-3",
+      "hidro-panasbumi-4",
+      "hidro-panasbumi-5"
+     ]
+    },
+    {
+     "id": "hidro-jadwal",
+     "nama": {
+      "id": "Jadwal konstruksi molor",
+      "en": "Construction delay"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 5,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "8 dari 10 bendungan besar di dunia terlambat, dan ada contoh Indonesia yang molor puluhan tahun.",
+      "en": "8 in 10 large dams worldwide run late, and there is an Indonesian case delayed by decades."
+     },
+     "bukti": {
+      "id": "Studi 245 bendungan besar dunia (1934-2007): rata-rata jadwal 44% atau 2,3 tahun lebih lama dari rencana.",
+      "en": "A study of 245 large dams worldwide (1934-2007): schedules ran on average 44%, or 2.3 years, longer than planned."
+     },
+     "contoh_indonesia": {
+      "id": "PLTA Peusangan di Aceh mulai disiapkan pada 1990-an, sempat berhenti pada 1996, dilanjutkan 2011, dan unit 1 baru sinkron pada 31 Oktober 2026.",
+      "en": "Peusangan in Aceh started preparation in the 1990s, stopped in 1996, resumed in 2011, and unit 1 was only synchronised on 31 October 2026."
+     },
+     "mitigasi": {
+      "id": "Selesaikan lahan dan masalah sosial sebelum kontrak konstruksi, serta pantau jalur kritis.",
+      "en": "Settle land and social issues before the construction contract and track the critical path."
+     },
+     "penanggung": {
+      "id": "Pengembang dan kontraktor",
+      "en": "Developer and contractor"
+     },
+     "sumber": [
+      "hidro-panasbumi-3",
+      "hidro-panasbumi-15",
+      "hidro-panasbumi-16"
+     ]
+    },
+    {
+     "id": "hidro-air",
+     "nama": {
+      "id": "Debit air turun saat kemarau panjang",
+      "en": "Low water flow in long droughts"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sudah terjadi pada 2023 dan dilaporkan lagi pada 2026 di sistem yang sama.",
+      "en": "It happened in 2023 and was reported again in 2026 on the same grid."
+     },
+     "bukti": {
+      "id": "Di Sulawesi Bagian Selatan daya mampu hidro turun dari sekitar 850 MW ke 200 MW pada 2023, dan ke 250 MW menurut laporan September 2026.",
+      "en": "In southern Sulawesi hydro capability fell from about 850 MW to 200 MW in 2023, and to 250 MW according to a September 2026 report."
+     },
+     "contoh_indonesia": {
+      "id": "PLTA Bili-bili di Gowa berhenti hampir dua bulan pada 2023.",
+      "en": "Bili-bili hydro plant in Gowa stopped for almost two months in 2023."
+     },
+     "mitigasi": {
+      "id": "Rancang produksi dengan skenario tahun kering, siapkan pembangkit cadangan, rawat daerah tangkapan air.",
+      "en": "Design output for dry-year scenarios, keep backup capacity, protect the catchment."
+     },
+     "penanggung": {
+      "id": "Pengelola pembangkit dan PLN",
+      "en": "Plant operator and PLN"
+     },
+     "sumber": [
+      "hidro-panasbumi-12",
+      "hidro-panasbumi-13",
+      "hidro-panasbumi-14"
+     ]
+    },
+    {
+     "id": "hidro-bencana",
+     "nama": {
+      "id": "Banjir bandang dan longsor merusak pembangkit atau jaringan",
+      "en": "Flash floods and landslides damage plant or grid"
+     },
+     "jenis": "cuaca-bencana",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Tapak hidro berada di sungai dan lereng; kejadian ekstrem jarang tetapi kerusakannya besar.",
+      "en": "Hydro sites sit on rivers and slopes; extreme events are rare but damaging."
+     },
+     "bukti": {
+      "id": "Banjir November 2025 merobohkan lima menara transmisi PLTA Batang Toru dan menunda uji operasi.",
+      "en": "The November 2025 flood toppled five Batang Toru transmission towers and delayed commissioning."
+     },
+     "contoh_indonesia": {
+      "id": "PLTA Batang Toru, Sumatera Utara.",
+      "en": "Batang Toru hydro, North Sumatra."
+     },
+     "mitigasi": {
+      "id": "Peta bahaya longsor untuk tapak dan jalur transmisi, pondasi diperkuat, asuransi bencana.",
+      "en": "Landslide hazard mapping for site and line route, stronger foundations, disaster insurance."
+     },
+     "penanggung": {
+      "id": "Pengembang dan PLN",
+      "en": "Developer and PLN"
+     },
+     "sumber": [
+      "hidro-panasbumi-17",
+      "hidro-panasbumi-19"
+     ]
+    },
+    {
+     "id": "hidro-izin",
+     "nama": {
+      "id": "Izin kawasan hutan dan izin lingkungan dicabut atau tertahan",
+      "en": "Forest and environmental permits revoked or held"
+     },
+     "jenis": "aturan",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Pernah terjadi pada proyek besar Indonesia dan menghentikan pekerjaan.",
+      "en": "It happened to a major Indonesian project and halted work."
+     },
+     "bukti": {
+      "id": "Izin pengembang Batang Toru dicabut Januari 2026 terkait pelanggaran kawasan hutan dan dampak banjir; sanksi administratif lingkungan dicabut Maret 2026 dan konstruksi disetujui lanjut. Pengembang membayar denda sekitar Rp74 miliar.",
+      "en": "The Batang Toru developer's permit was revoked in January 2026 over forest-area violations and flood impacts; the environmental administrative sanction was lifted in March 2026 and construction was allowed to resume. The developer paid a fine of about Rp74 billion."
+     },
+     "contoh_indonesia": {
+      "id": "PLTA Batang Toru (510 MW).",
+      "en": "Batang Toru hydro (510 MW)."
+     },
+     "mitigasi": {
+      "id": "Kepatuhan izin hutan sejak awal, audit lingkungan berkala, pemantauan terbuka.",
+      "en": "Comply with forest permits from the start, audit regularly, publish monitoring."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "hidro-panasbumi-18",
+      "hidro-panasbumi-17",
+      "hidro-panasbumi-19"
+     ]
+    },
+    {
+     "id": "hidro-sosial",
+     "nama": {
+      "id": "Lahan dan penerimaan warga",
+      "en": "Land and community acceptance"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Masalah sosial politik pernah menghentikan proyek bertahun-tahun.",
+      "en": "Social and political problems have stopped projects for years."
+     },
+     "bukti": {
+      "id": "PLN menyebut Peusangan sempat terhenti pada 1996 karena masalah sosial politik; APPLTA menyebut kesiapan lokasi dan perizinan sebagai hambatan yang sering muncul.",
+      "en": "PLN said Peusangan stopped in 1996 for social and political reasons; APPLTA lists site readiness and permits as frequent obstacles."
+     },
+     "contoh_indonesia": {
+      "id": "PLTA Peusangan, Aceh Tengah.",
+      "en": "Peusangan hydro, Central Aceh."
+     },
+     "mitigasi": {
+      "id": "Musyawarah sejak studi, ganti rugi jelas, saluran pengaduan.",
+      "en": "Consult from the study stage, clear compensation, grievance channel."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemerintah daerah",
+      "en": "Developer and local government"
+     },
+     "sumber": [
+      "hidro-panasbumi-15",
+      "hidro-panasbumi-11"
+     ]
+    },
+    {
+     "id": "hidro-studi",
+     "nama": {
+      "id": "Studi hidrologi dan geologi lemah",
+      "en": "Weak hydrology and geology studies"
+     },
+     "jenis": "teknologi",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Asosiasi pengembang menyebutnya hambatan berulang; dampaknya pada desain dan produksi adalah penilaian analis.",
+      "en": "The developers' association calls it a recurring obstacle; the effect on design and output is an analyst judgement."
+     },
+     "bukti": {
+      "id": "APPLTA menyebut mutu studi kelayakan hidrologi dan geologi sebagai hambatan yang sering ditemui.",
+      "en": "APPLTA lists the quality of hydrology and geology feasibility studies as a frequent obstacle."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Data debit jangka panjang, pemboran geoteknik, telaah pihak ketiga.",
+      "en": "Long flow records, geotechnical drilling, third-party review."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "hidro-panasbumi-11"
+     ]
+    },
+    {
+     "id": "hidro-dana",
+     "nama": {
+      "id": "Pendanaan tidak tercapai",
+      "en": "Financing not reached"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Lebih dari separuh kontrak energi terbarukan 2017 belum mendapat pendanaan setahun lebih kemudian; tanpa pendanaan proyek tidak berjalan.",
+      "en": "More than half of the 2017 renewable contracts still lacked financing about a year later; without it a project does not proceed."
+     },
+     "bukti": {
+      "id": "Per November 2018, 38 dari 70 proyek energi terbarukan berkontrak belum financial close (semua jenis, banyak di antaranya hidro kecil).",
+      "en": "As of November 2018, 38 of 70 contracted renewable projects had not reached financial close (all types, many of them small hydro)."
+     },
+     "contoh_indonesia": {
+      "id": "Dua kontrak energi terbarukan (4,2 MW; jenisnya tidak disebut) sudah diputus per Juli 2019.",
+      "en": "Two renewable energy contracts (4.2 MW; technology not stated) had been terminated by July 2019."
+     },
+     "mitigasi": {
+      "id": "Studi yang layak bagi bank sebelum menandatangani PPA, mitra berekuitas cukup, penjaminan.",
+      "en": "Bankable studies before signing the PPA, partners with enough equity, guarantees."
+     },
+     "penanggung": {
+      "id": "Pengembang dan lembaga pembiayaan",
+      "en": "Developer and financiers"
+     },
+     "sumber": [
+      "hidro-panasbumi-9",
+      "hidro-panasbumi-10"
+     ]
+    },
+    {
+     "id": "hidro-ppa",
+     "nama": {
+      "id": "Tarif, syarat PPA, dan kepastian pengadaan",
+      "en": "Tariff, PPA terms and procurement certainty"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "PLN pembeli tunggal, sehingga jadwal pengadaan dan struktur tarif menentukan kelayakan.",
+      "en": "PLN is the single buyer, so procurement timing and tariff structure decide viability."
+     },
+     "bukti": {
+      "id": "APPLTA mencantumkan jadwal pengadaan, struktur tarif, PPA, dan pembagian risiko sebagai hambatan.",
+      "en": "APPLTA lists procurement schedule, tariff structure, PPA and risk allocation as obstacles."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Kepastian jadwal lelang, pembagian risiko yang seimbang, klausul penyesuaian.",
+      "en": "Firm tender schedule, balanced risk sharing, adjustment clauses."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and the energy ministry"
+     },
+     "sumber": [
+      "hidro-panasbumi-11"
+     ]
+    },
+    {
+     "id": "hidro-jaringan",
+     "nama": {
+      "id": "Jaringan transmisi belum siap atau terputus",
+      "en": "Transmission not ready or cut"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Tapak hidro sering jauh dari beban sehingga bergantung pada satu jalur.",
+      "en": "Hydro sites are often remote and depend on a single line."
+     },
+     "bukti": {
+      "id": "Robohnya menara transmisi Batang Toru menahan penyaluran listrik dan perbaikannya masih berjalan pada Juli 2026.",
+      "en": "The fallen Batang Toru towers blocked evacuation of power, with repairs still under way in July 2026."
+     },
+     "contoh_indonesia": {
+      "id": "PLTA Batang Toru.",
+      "en": "Batang Toru hydro."
+     },
+     "mitigasi": {
+      "id": "Rencanakan jalur transmisi bersamaan dengan pembangkit dan siapkan menara darurat.",
+      "en": "Plan the line together with the plant and keep emergency towers ready."
+     },
+     "penanggung": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "sumber": [
+      "hidro-panasbumi-17"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "hidro-anggaran",
+     "ukuran": {
+      "id": "Bendungan besar selesai tanpa melewati anggaran",
+      "en": "Large dams completed without cost overrun"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 25,
+     "tahun": "1934-2007",
+     "batas": {
+      "id": "245 bendungan besar (186 hidro, sisanya irigasi, banjir, air baku), bukan PLTM; biaya tidak termasuk inflasi dan bunga.",
+      "en": "245 large dams (186 hydropower, the rest irrigation, flood or water supply), not small hydro; costs exclude inflation and interest."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "id": "hidro-waktu",
+     "ukuran": {
+      "id": "Bendungan besar selesai sesuai jadwal",
+      "en": "Large dams completed on schedule"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 20,
+     "tahun": "1934-2007",
+     "batas": {
+      "id": "Sampel jadwal 239 bendungan; bukan khusus Indonesia.",
+      "en": "Schedule sample of 239 dams; not specific to Indonesia."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "id": "hidro-fc",
+     "ukuran": {
+      "id": "Kontrak energi terbarukan yang sudah konstruksi atau beroperasi",
+      "en": "Contracted renewable projects in construction or operating"
+     },
+     "wilayah": "Indonesia",
+     "n": 31,
+     "dari": 70,
+     "persen": 44.3,
+     "tahun": "2018",
+     "batas": {
+      "id": "Semua jenis energi terbarukan, bukan hanya hidro; potret sekitar setahun setelah PPA. 27 konstruksi dan 4 beroperasi.",
+      "en": "All renewable types, not only hydro; a snapshot about a year after signing. 27 in construction, 4 operating."
+     },
+     "bukti": "media",
+     "sumber": [
+      "hidro-panasbumi-9"
+     ]
+    },
+    {
+     "id": "hidro-cod",
+     "ukuran": {
+      "id": "Kontrak energi terbarukan 2017-2018 yang disebut sudah beroperasi komersial (di luar yang sedang konstruksi)",
+      "en": "2017-2018 renewable energy contracts reported as in commercial operation (excluding those under construction)"
+     },
+     "wilayah": "Indonesia",
+     "n": 8,
+     "dari": 75,
+     "persen": 10.7,
+     "tahun": "2019",
+     "batas": {
+      "id": "Sumber menulis 'beroperasi komersial atau financial close' untuk 8 proyek ini; 35 konstruksi, 30 persiapan pendanaan, 2 diputus. Semua jenis energi terbarukan; potret Juli 2019, bukan angka gagal.",
+      "en": "The source words these 8 projects as 'commercial operation or financial close'; 35 were under construction, 30 preparing financing, 2 terminated. All renewable types; a July 2019 snapshot, not a failure rate."
+     },
+     "bukti": "media",
+     "sumber": [
+      "hidro-panasbumi-10"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Rata-rata pembengkakan biaya bendungan besar",
+      "en": "Mean cost overrun of large dams"
+     },
+     "nilai": 96,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "1934-2007",
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Median pembengkakan biaya bendungan besar",
+      "en": "Median cost overrun of large dams"
+     },
+     "nilai": 27,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "1934-2007",
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata keterlambatan bendungan besar",
+      "en": "Mean schedule overrun of large dams"
+     },
+     "nilai": 2.3,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "dunia",
+     "tahun": "1934-2007",
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata pembengkakan biaya bendungan hidro besar yang dimulai dan selesai sejak 2000",
+      "en": "Average cost overrun of large hydropower dams started and completed since 2000"
+     },
+     "nilai": 33,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "sejak 2000",
+     "sumber": [
+      "hidro-panasbumi-4"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata keterlambatan jadwal bendungan hidro besar yang dimulai dan selesai sejak 2000",
+      "en": "Average schedule overrun of large hydropower dams started and completed since 2000"
+     },
+     "nilai": 18,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "sejak 2000",
+     "sumber": [
+      "hidro-panasbumi-4"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "PLTA Peusangan: keterlambatan panjang",
+      "en": "Peusangan hydro: very long delay"
+     },
+     "tempat": {
+      "id": "Aceh Tengah",
+      "en": "Aceh Tengah"
+     },
+     "tahun": "1995-2026",
+     "sebab": {
+      "id": "Terhenti 1996 karena masalah sosial politik, lanjut 2011, lalu jadwal masih bergeser.",
+      "en": "Stopped in 1996 for social and political reasons, resumed in 2011, then slipped again."
+     },
+     "pelajaran": {
+      "id": "Risiko sosial politik bisa menambah belasan tahun.",
+      "en": "Social and political risk can add well over a decade."
+     },
+     "sumber": [
+      "hidro-panasbumi-15",
+      "hidro-panasbumi-16"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA Batang Toru: banjir dan pencabutan izin",
+      "en": "Batang Toru hydro: flood and permit revocation"
+     },
+     "tempat": {
+      "id": "Sumatera Utara",
+      "en": "Sumatera Utara"
+     },
+     "tahun": "2025-2026",
+     "sebab": {
+      "id": "Banjir merobohkan menara transmisi dan izin sempat dicabut; uji operasi yang dijadwalkan Desember 2025 mundur.",
+      "en": "Flood toppled towers and the permit was revoked; commissioning planned for December 2025 slipped."
+     },
+     "pelajaran": {
+      "id": "Risiko lingkungan dan bencana bisa muncul di ujung konstruksi.",
+      "en": "Environmental and disaster risk can strike at the very end of construction."
+     },
+     "sumber": [
+      "hidro-panasbumi-17",
+      "hidro-panasbumi-18",
+      "hidro-panasbumi-19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Krisis pasokan hidro saat kemarau",
+      "en": "Hydro supply shortfall in drought"
+     },
+     "tempat": {
+      "id": "Sulawesi Bagian Selatan",
+      "en": "Sulawesi Bagian Selatan"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "El Nino menurunkan debit sehingga terjadi pemadaman bergilir.",
+      "en": "El Nino cut river flow and caused rolling blackouts."
+     },
+     "pelajaran": {
+      "id": "Sistem yang bertumpu pada hidro perlu cadangan untuk tahun kering.",
+      "en": "A hydro-heavy grid needs backup for dry years."
+     },
+     "sumber": [
+      "hidro-panasbumi-13",
+      "hidro-panasbumi-14"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTA Jatigede 110 MW",
+      "en": "Jatigede hydro 110 MW"
+     },
+     "tempat": {
+      "id": "Sumedang, Jawa Barat",
+      "en": "Sumedang, Jawa Barat"
+     },
+     "tahun": "2025",
+     "kunci": {
+      "id": "Memanfaatkan bendungan Jatigede yang sudah ada dan diresmikan Januari 2025. Penilaian kunci ini adalah simpulan analis.",
+      "en": "Uses the existing Jatigede dam and was inaugurated in January 2025. Naming this as the key is the analyst's inference."
+     },
+     "sumber": [
+      "hidro-panasbumi-20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA Asahan III 174 MW",
+      "en": "Asahan III hydro 174 MW"
+     },
+     "tempat": {
+      "id": "Toba, Sumatera Utara",
+      "en": "Toba, Sumatera Utara"
+     },
+     "tahun": "2025",
+     "kunci": {
+      "id": "Diresmikan Januari 2025 di hulu Sungai Asahan. Kementerian ESDM menyebutnya proyek PLTA tercepat tanpa menjelaskan ukuran atau faktornya.",
+      "en": "Inaugurated in January 2025 upstream on the Asahan River. The energy ministry calls it the fastest hydropower project without giving the measure or the factors."
+     },
+     "sumber": [
+      "hidro-panasbumi-20"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "3 dari 4 bendungan besar di dunia (1934-2007) menghabiskan biaya melebihi anggaran.",
+      "en": "3 in 4 large dams worldwide (1934-2007) cost more than budgeted."
+     },
+     "n": 3,
+     "dari": 4,
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "8 dari 10 bendungan besar di dunia (1934-2007) selesai terlambat.",
+      "en": "8 in 10 large dams worldwide (1934-2007) finished late."
+     },
+     "n": 8,
+     "dari": 10,
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "2 dari 10 bendungan besar di dunia (1934-2007) menghabiskan lebih dari dua kali anggaran.",
+      "en": "2 in 10 large dams worldwide (1934-2007) cost more than twice the budget."
+     },
+     "n": 2,
+     "dari": 10,
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "1 dari 10 bendungan besar di dunia (1934-2007) menghabiskan lebih dari tiga kali anggaran.",
+      "en": "1 in 10 large dams worldwide (1934-2007) cost more than three times the budget."
+     },
+     "n": 1,
+     "dari": 10,
+     "sumber": [
+      "hidro-panasbumi-3"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "38 dari 70 proyek energi terbarukan berkontrak di Indonesia belum mendapat pendanaan per November 2018.",
+      "en": "38 of 70 contracted renewable projects in Indonesia had no financing as of November 2018."
+     },
+     "n": 38,
+     "dari": 70,
+     "sumber": [
+      "hidro-panasbumi-9"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 3 dari 4 daya mampu PLTA Sulawesi Bagian Selatan hilang saat kemarau 2023.",
+      "en": "About 3 quarters of southern Sulawesi hydro capability was lost in the 2023 drought."
+     },
+     "n": 3,
+     "dari": 4,
+     "sumber": [
+      "hidro-panasbumi-13"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "panas-bumi",
+   "nama": {
+    "id": "Panas bumi",
+    "en": "Geothermal"
+   },
+   "risiko": [
+    {
+     "id": "pb-eksplorasi",
+     "nama": {
+      "id": "Sumur eksplorasi tidak produktif",
+      "en": "Unproductive exploration wells"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Sumur pertama rata-rata hanya berpeluang separuh, dan biayanya keluar sebelum ada pendapatan.",
+      "en": "The first well averages only even odds, and its cost is spent before any revenue."
+     },
+     "bukti": {
+      "id": "IFC, data dunia sampai 2011: keberhasilan sumur pertama rata-rata 50%, lima sumur pertama 59%.",
+      "en": "IFC, global data to 2011: average success of 50% for the first well and 59% for the first five wells."
+     },
+     "contoh_indonesia": {
+      "id": "Studi Indonesia atas 215 sumur: sekitar 38% di bawah 2 MW sehingga tidak komersial (semua tahap).",
+      "en": "Indonesian study of 215 wells: about 38% below 2 MW and non-commercial (all stages)."
+     },
+     "mitigasi": {
+      "id": "Survei permukaan lengkap, pengeboran bertahap dengan titik henti, fasilitas pembagian risiko atau pengeboran pemerintah.",
+      "en": "Full surface surveys, staged drilling with stop points, risk-sharing facility or government drilling."
+     },
+     "penanggung": {
+      "id": "Pengembang, PT SMI, dan Kementerian ESDM",
+      "en": "Developer, PT SMI and the energy ministry"
+     },
+     "sumber": [
+      "hidro-panasbumi-1",
+      "hidro-panasbumi-2",
+      "hidro-panasbumi-7"
+     ]
+    },
+    {
+     "id": "pb-pengembangan",
+     "nama": {
+      "id": "Sumur pengembangan gagal atau berdaya rendah",
+      "en": "Failed or weak development wells"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Peluang gagal turun jauh setelah eksplorasi tetapi masih sekitar 1 dari 4.",
+      "en": "Failure odds drop after exploration but remain about 1 in 4."
+     },
+     "bukti": {
+      "id": "IFC: keberhasilan 74% pada tahap pengembangan.",
+      "en": "IFC: 74% success in the development phase."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Model reservoir diperbarui tiap sumur, anggaran memuat sumur cadangan.",
+      "en": "Update the reservoir model after each well and budget spare wells."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "hidro-panasbumi-1",
+      "hidro-panasbumi-2"
+     ]
+    },
+    {
+     "id": "pb-biaya",
+     "nama": {
+      "id": "Biaya eksplorasi dan pengeboran tinggi",
+      "en": "High exploration and drilling cost"
+     },
+     "jenis": "biaya",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Satu sumur bernilai jutaan dolar dan perkiraan biaya per MW naik.",
+      "en": "One well costs millions of dollars and the per-MW estimate has risen."
+     },
+     "bukti": {
+      "id": "Biaya rata-rata eksplorasi US$7,6 juta per sumur (Purwanto 2019, dikutip 2023); asumsi World Bank naik dari US$3 juta ke US$4 juta per MW.",
+      "en": "Average exploration well cost US$7.6 million (Purwanto 2019, cited 2023); World Bank assumption rose from US$3 million to US$4 million per MW."
+     },
+     "contoh_indonesia": {
+      "id": "Proyek pengembangan hulu World Bank di Indonesia diperkecil dari 65 MW ke 10 MW.",
+      "en": "A World Bank upstream project in Indonesia was scaled down from 65 MW to 10 MW."
+     },
+     "mitigasi": {
+      "id": "Hibah atau pinjaman berbagi risiko, kampanye bor gabungan, sumur diameter kecil untuk konfirmasi.",
+      "en": "Risk-sharing grants or loans, pooled drilling campaigns, slim holes for confirmation."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemerintah",
+      "en": "Developer and government"
+     },
+     "sumber": [
+      "hidro-panasbumi-7",
+      "hidro-panasbumi-8"
+     ]
+    },
+    {
+     "id": "pb-teknis-bor",
+     "nama": {
+      "id": "Pengeboran gagal mencapai target",
+      "en": "Drilling fails to reach target"
+     },
+     "jenis": "teknologi",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Terjadi pada pengeboran pemerintah 2021-2022; dua sumur tidak mencapai target.",
+      "en": "It happened in government drilling in 2021-2022; two wells fell short of target."
+     },
+     "bukti": {
+      "id": "Sumur CKK 01 berhenti di 223 m dan CKK 01A di 821,65 m dari target 2.000 m; pejabat menyebut kendala runtuhan formasi dan pipa terjepit.",
+      "en": "Well CKK 01 stopped at 223 m and CKK 01A at 821.65 m against a 2,000 m target; an official cited formation collapse and stuck pipe."
+     },
+     "contoh_indonesia": {
+      "id": "Pengeboran slim hole Cisolok, Jawa Barat.",
+      "en": "Cisolok slim hole drilling, West Java."
+     },
+     "mitigasi": {
+      "id": "Kontraktor berpengalaman panas bumi, rencana penanganan lubang bermasalah, kontrak berbasis hasil.",
+      "en": "Geothermal-experienced contractors, a plan for hole problems, performance-based contracts."
+     },
+     "penanggung": {
+      "id": "Badan Geologi atau pengembang dan kontraktor bor",
+      "en": "Geological Agency or developer and drilling contractor"
+     },
+     "sumber": [
+      "hidro-panasbumi-26"
+     ]
+    },
+    {
+     "id": "pb-gas",
+     "nama": {
+      "id": "Kebocoran gas H2S dan keselamatan sumur",
+      "en": "H2S release and well safety"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Sudah menelan korban jiwa di dua lapangan Indonesia dan memicu penghentian.",
+      "en": "It has killed people at two Indonesian fields and triggered suspension."
+     },
+     "bukti": {
+      "id": "Paparan gas di Sorik Marapi Januari 2021 menewaskan lima orang; kebocoran di Dieng Maret 2022 menewaskan satu pekerja.",
+      "en": "A gas release at Sorik Marapi in January 2021 killed five people; a Dieng leak in March 2022 killed one worker."
+     },
+     "contoh_indonesia": {
+      "id": "PLTP Sorik Marapi dan PLTP Dieng.",
+      "en": "Sorik Marapi and Dieng plants."
+     },
+     "mitigasi": {
+      "id": "Sirene dan detektor di permukiman, evakuasi sebelum uji sumur, audit keselamatan independen.",
+      "en": "Sirens and detectors in villages, evacuation before well tests, independent safety audit."
+     },
+     "penanggung": {
+      "id": "Pengembang dan Kementerian ESDM",
+      "en": "Developer and energy ministry"
+     },
+     "sumber": [
+      "hidro-panasbumi-22",
+      "hidro-panasbumi-23"
+     ]
+    },
+    {
+     "id": "pb-sosial",
+     "nama": {
+      "id": "Penolakan warga dan hilangnya pendana",
+      "en": "Community opposition and lender withdrawal"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Penolakan tercatat di beberapa wilayah dan pernah diikuti mundur atau tertundanya pendana.",
+      "en": "Opposition is recorded in several areas and has been followed by lenders withdrawing or suspending."
+     },
+     "bukti": {
+      "id": "World Bank membatalkan pembiayaan eksplorasi Wae Sano (2023) di tengah penolakan warga; KfW menyatakan menangguhkan pembiayaan infrastruktur Ulumbu (Poco Leok) sejak akhir 2024 dan menyarankan perbaikan proses informasi dan persetujuan warga.",
+      "en": "The World Bank cancelled funding for Wae Sano exploration (2023) amid local opposition; KfW says it has suspended funding for the Ulumbu (Poco Leok) infrastructure since end-2024 and recommended better information and consent processes."
+     },
+     "contoh_indonesia": {
+      "id": "Wae Sano dan Poco Leok di Flores, serta Bedugul di Bali.",
+      "en": "Wae Sano and Poco Leok on Flores, and Bedugul in Bali."
+     },
+     "mitigasi": {
+      "id": "Persetujuan warga sebelum penetapan tapak, manfaat lokal, pemantauan air bersama.",
+      "en": "Community consent before siting, local benefits, joint water monitoring."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemerintah daerah",
+      "en": "Developer and local government"
+     },
+     "sumber": [
+      "hidro-panasbumi-24",
+      "hidro-panasbumi-27",
+      "hidro-panasbumi-25",
+      "hidro-panasbumi-29"
+     ]
+    },
+    {
+     "id": "pb-hutan",
+     "nama": {
+      "id": "Tapak tumpang tindih kawasan hutan dan izin lama",
+      "en": "Forest overlap and slow permits"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sebagian besar sumber daya berada di kawasan berhutan dan izin yang lambat pernah menahan proyek.",
+      "en": "Most resources lie in forest areas and slow permits have held projects back."
+     },
+     "bukti": {
+      "id": "Kajian 2023 menyebut sebagian besar sumber daya panas bumi Indonesia di kawasan hutan; laporan 2015 mencatat keluhan pengembang soal keterlambatan izin dan lahan.",
+      "en": "A 2023 paper says most Indonesian resources are in forest areas; a 2015 report records developer complaints about permit and land delays."
+     },
+     "contoh_indonesia": {
+      "id": "Bedugul berada di kawasan hutan.",
+      "en": "Bedugul lies in a forest area."
+     },
+     "mitigasi": {
+      "id": "Cek status hutan sebelum lelang dan urus izin kehutanan paralel dengan eksplorasi.",
+      "en": "Check forest status before tender and process forestry permits alongside exploration."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, Kementerian Kehutanan, pengembang",
+      "en": "Energy ministry, forestry ministry, developer"
+     },
+     "sumber": [
+      "hidro-panasbumi-7",
+      "hidro-panasbumi-6",
+      "hidro-panasbumi-25"
+     ]
+    },
+    {
+     "id": "pb-tarif",
+     "nama": {
+      "id": "Tarif tidak menutup risiko dan negosiasi PPA berlarut",
+      "en": "Tariff does not cover risk, long PPA talks"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Proyek pernah macet karena tarif lama tidak lagi masuk akal.",
+      "en": "Projects have stalled because old tariffs no longer made sense."
+     },
+     "bukti": {
+      "id": "Laporan ADB dan World Bank 2015 mencatat proyek tertahan karena tarif tidak memadai dan negosiasi setelah lelang yang lama.",
+      "en": "The 2015 ADB and World Bank report records projects stalled by inadequate tariffs and lengthy post-tender negotiation."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Draf PPA dan rumus penyesuaian tarif diberikan saat lelang.",
+      "en": "Publish the draft PPA and escalation formula at tender."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and energy ministry"
+     },
+     "sumber": [
+      "hidro-panasbumi-6"
+     ]
+    },
+    {
+     "id": "pb-dana",
+     "nama": {
+      "id": "Modal eksplorasi harus dari ekuitas sendiri",
+      "en": "Exploration must be equity funded"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Bank umumnya baru masuk setelah sumber daya terbukti.",
+      "en": "Banks usually enter only after the resource is proven."
+     },
+     "bukti": {
+      "id": "Beberapa sumur harus dibor dengan modal pengembang sebelum ada akses pembiayaan luar.",
+      "en": "Several wells must be drilled with developer equity before external financing is available."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Fasilitas mitigasi risiko sumber daya, pinjaman campuran, pengeboran pemerintah.",
+      "en": "Resource risk mitigation facility, blended loans, government drilling."
+     },
+     "penanggung": {
+      "id": "Pengembang, Kementerian Keuangan, PT SMI",
+      "en": "Developer, finance ministry, PT SMI"
+     },
+     "sumber": [
+      "hidro-panasbumi-7"
+     ]
+    },
+    {
+     "id": "pb-penurunan",
+     "nama": {
+      "id": "Produksi sumur menurun, kerak, dan korosi",
+      "en": "Well decline, scaling and corrosion"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Penurunan hampir selalu terjadi, tetapi bisa direncanakan.",
+      "en": "Decline almost always occurs but can be planned for."
+     },
+     "bukti": {
+      "id": "Kajian Stanford Geothermal Workshop 2023: kapasitas sumur produksi hampir selalu turun, dan ada risiko kerak mineral serta fluida asam.",
+      "en": "A 2023 Stanford Geothermal Workshop paper: production well capacity almost always declines, with risks of mineral scaling and acidic fluids."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Cadangan kapasitas, sumur tambahan, pengolahan fluida.",
+      "en": "Spare capacity, make-up wells, fluid treatment."
+     },
+     "penanggung": {
+      "id": "Pengelola pembangkit",
+      "en": "Plant operator"
+     },
+     "sumber": [
+      "hidro-panasbumi-7"
+     ]
+    },
+    {
+     "id": "pb-waktu",
+     "nama": {
+      "id": "Masa pengembangan panjang",
+      "en": "Long development time"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Jarak lelang ke operasi bertahun-tahun sehingga biaya dan aturan bisa berubah.",
+      "en": "Years pass between tender and operation, so costs and rules can change."
+     },
+     "bukti": {
+      "id": "Laporan 2015 memakai asumsi operasi sekitar 6 sampai 8 tahun setelah lelang.",
+      "en": "The 2015 report assumes operation about 6 to 8 years after tender."
+     },
+     "contoh_indonesia": {
+      "id": "Di Karaha, sumur produksi pernah dibiarkan tertutup satu dekade atau lebih.",
+      "en": "At Karaha, production wells were left shut for a decade or more."
+     },
+     "mitigasi": {
+      "id": "Pengembangan bertahap dengan unit kecil di kepala sumur, jadwal izin terpadu.",
+      "en": "Phased development with small wellhead units, integrated permit schedule."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "hidro-panasbumi-6"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "pb-sumur1",
+     "ukuran": {
+      "id": "Sumur pertama di suatu lapangan berhasil",
+      "en": "First well in a field succeeds"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 50,
+     "tahun": "sampai 2011",
+     "batas": {
+      "id": "Lapangan yang ditinggalkan setelah beberapa sumur gagal tidak terwakili, sehingga angka cenderung terlalu tinggi.",
+      "en": "Fields abandoned after a few failed wells are missing, so figures lean high."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "id": "pb-eksplorasi",
+     "ukuran": {
+      "id": "Sumur eksplorasi (lima sumur pertama) berhasil",
+      "en": "Exploration wells (first five) succeed"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 59,
+     "tahun": "sampai 2011",
+     "batas": {
+      "id": "Definisi berhasil terutama daya listrik sumur, bukan keekonomian.",
+      "en": "Success is mainly well power output, not economics."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "id": "pb-kembang",
+     "ukuran": {
+      "id": "Sumur tahap pengembangan berhasil",
+      "en": "Development phase wells succeed"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 74,
+     "tahun": "sampai 2011",
+     "batas": {
+      "id": "Hanya sumur yang statusnya bisa diverifikasi.",
+      "en": "Only wells with verifiable status."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "id": "pb-operasi",
+     "ukuran": {
+      "id": "Sumur tahap operasi berhasil",
+      "en": "Operation phase wells succeed"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 83,
+     "tahun": "sampai 2011",
+     "batas": {
+      "id": "Basis data condong ke lapangan besar.",
+      "en": "Database leans to large fields."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "id": "pb-lapangan",
+     "ukuran": {
+      "id": "Lapangan yang lebih dari separuh sumur eksplorasinya berhasil",
+      "en": "Fields where over half the exploration wells succeed"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 63,
+     "tahun": "sampai 2011",
+     "batas": {
+      "id": "Ukuran per lapangan, bukan peluang proyek sampai beroperasi.",
+      "en": "A per-field measure, not the odds of a project reaching operation."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "id": "pb-indonesia",
+     "ukuran": {
+      "id": "Sumur panas bumi Indonesia yang komersial (semua tahap)",
+      "en": "Commercial geothermal wells in Indonesia (all stages)"
+     },
+     "wilayah": "Indonesia",
+     "n": null,
+     "dari": null,
+     "persen": 62,
+     "tahun": "2011",
+     "batas": {
+      "id": "215 sumur; mencampur eksplorasi sampai sumur tambahan, data rinci pengembang rahasia.",
+      "en": "215 wells; mixes exploration to make-up wells, developer data confidential."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "hidro-panasbumi-2"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Kenaikan asumsi biaya per MW pada proyek hulu World Bank (US$3 juta ke US$4 juta)",
+      "en": "Rise in per-MW cost assumption in a World Bank upstream project (US$3m to US$4m)"
+     },
+     "nilai": 33,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2024",
+     "sumber": [
+      "hidro-panasbumi-8"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Waktu dari lelang ke operasi komersial (asumsi laporan, batas bawah 6, atas 8)",
+      "en": "Time from tender to commercial operation (report assumption, range 6 to 8)"
+     },
+     "nilai": 6,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2015",
+     "sumber": [
+      "hidro-panasbumi-6"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Biaya rata-rata eksplorasi per sumur",
+      "en": "Average exploration cost per well"
+     },
+     "nilai": 7.6,
+     "satuan": {
+      "id": "juta dolar AS",
+      "en": "million US dollars"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2019",
+     "sumber": [
+      "hidro-panasbumi-7"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "PLTP Mataloko",
+      "en": "Mataloko geothermal"
+     },
+     "tempat": {
+      "id": "Ngada, Nusa Tenggara Timur",
+      "en": "Ngada, Nusa Tenggara Timur"
+     },
+     "tahun": "sejak 2000",
+     "sebab": {
+      "id": "Ketua Komisi XII DPR menyebutnya persoalan lama kegagalan teknis; forum warga menyatakan proyek awal 2,5 MW tidak beroperasi dan melaporkan semburan uap.",
+      "en": "The head of parliament's Commission XII calls it a long-standing technical failure; a residents' forum says the initial 2.5 MW project does not operate and reports steam eruptions."
+     },
+     "pelajaran": {
+      "id": "Sumur yang gagal harus ditutup tuntas dan dipantau.",
+      "en": "Failed wells must be fully plugged and monitored."
+     },
+     "sumber": [
+      "hidro-panasbumi-21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Slim hole Cisolok",
+      "en": "Cisolok slim hole"
+     },
+     "tempat": {
+      "id": "Sukabumi, Jawa Barat",
+      "en": "Sukabumi, Jawa Barat"
+     },
+     "tahun": "2021-2022",
+     "sebab": {
+      "id": "Dua lubang berhenti jauh di atas target kedalaman; pejabat menyebut runtuhan formasi dan pipa terjepit.",
+      "en": "Two holes stopped well short of target depth; an official cited formation collapse and stuck pipe."
+     },
+     "pelajaran": {
+      "id": "Pengeboran pemerintah juga menanggung risiko teknis.",
+      "en": "Government drilling carries technical risk too."
+     },
+     "sumber": [
+      "hidro-panasbumi-26"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kecelakaan gas Sorik Marapi",
+      "en": "Sorik Marapi gas accident"
+     },
+     "tempat": {
+      "id": "Mandailing Natal, Sumatera Utara",
+      "en": "Mandailing Natal, Sumatera Utara"
+     },
+     "tahun": "2021",
+     "sebab": {
+      "id": "Gas diduga H2S lepas saat uji alir sumur; lima orang meninggal dan operasi dihentikan sementara.",
+      "en": "Gas presumed to be H2S escaped during a well discharge; five people died and operations were suspended."
+     },
+     "pelajaran": {
+      "id": "Uji sumur perlu zona aman dan peringatan warga.",
+      "en": "Well tests need exclusion zones and community warning."
+     },
+     "sumber": [
+      "hidro-panasbumi-22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kebocoran gas PLTP Dieng",
+      "en": "Dieng plant gas leak"
+     },
+     "tempat": {
+      "id": "Jawa Tengah",
+      "en": "Jawa Tengah"
+     },
+     "tahun": "2022",
+     "sebab": {
+      "id": "Kebocoran H2S menewaskan satu orang dan melukai lima.",
+      "en": "An H2S leak killed one and injured five."
+     },
+     "pelajaran": {
+      "id": "Keselamatan kerja perlu diawasi terus pada lapangan yang sudah beroperasi.",
+      "en": "Operating fields still need constant safety oversight."
+     },
+     "sumber": [
+      "hidro-panasbumi-23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Eksplorasi Wae Sano",
+      "en": "Wae Sano exploration"
+     },
+     "tempat": {
+      "id": "Manggarai Barat, Nusa Tenggara Timur",
+      "en": "Manggarai Barat, Nusa Tenggara Timur"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "World Bank membatalkan pembiayaan di tengah penolakan warga; pemerintah daerah menyatakan proyek dilanjutkan dengan skema dana pemerintah.",
+      "en": "The World Bank cancelled its funding amid local opposition; the regency government said the project would continue under a government financing scheme."
+     },
+     "pelajaran": {
+      "id": "Penerimaan warga menentukan akses dana.",
+      "en": "Community acceptance decides access to funding."
+     },
+     "sumber": [
+      "hidro-panasbumi-24",
+      "hidro-panasbumi-29"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTP Bedugul",
+      "en": "Bedugul geothermal"
+     },
+     "tempat": {
+      "id": "Tabanan, Bali",
+      "en": "Tabanan, Bali"
+     },
+     "tahun": "2000-an",
+     "sebab": {
+      "id": "Terhenti setelah eksplorasi karena penolakan publik.",
+      "en": "Halted after exploration because of public opposition."
+     },
+     "pelajaran": {
+      "id": "Penerimaan publik, status hutan, dan risiko lingkungan perlu disaring sejak awal.",
+      "en": "Public acceptance, forest status and environmental risk need to be screened from the start."
+     },
+     "sumber": [
+      "hidro-panasbumi-25"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "Lapangan Kamojang",
+      "en": "Kamojang field"
+     },
+     "tempat": {
+      "id": "Jawa Barat",
+      "en": "West Java"
+     },
+     "tahun": "sejak 1983",
+     "kunci": {
+      "id": "Lapangan operasi tertua di Indonesia, dengan keberhasilan sumur tahap pengembangan dan operasi sekitar 73% (studi 2011).",
+      "en": "Indonesia's oldest operating field, with about 73% well success in development and operation (2011 study)."
+     },
+     "sumber": [
+      "hidro-panasbumi-2",
+      "hidro-panasbumi-7"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTP Ijen 35 MW",
+      "en": "Ijen geothermal plant, 35 MW"
+     },
+     "tempat": {
+      "id": "Jawa Timur",
+      "en": "Jawa Timur"
+     },
+     "tahun": "2025",
+     "kunci": {
+      "id": "Beroperasi komersial Februari 2025 dengan PPA 30 tahun ke jaringan Jawa dan dukungan pembiayaan PT SMI serta DFC; target awalnya akhir 2024.",
+      "en": "Began commercial operation in February 2025 with a 30-year PPA to the Java grid and financing support from PT SMI and DFC; the original target was end-2024."
+     },
+     "sumber": [
+      "hidro-panasbumi-28"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di lapangan panas bumi dunia (data sampai 2011), rata-rata 1 dari 2 sumur pertama tidak berhasil.",
+      "en": "In geothermal fields worldwide (data to 2011), on average 1 in 2 first wells did not succeed."
+     },
+     "n": 1,
+     "dari": 2,
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 4 dari 10 sumur eksplorasi (lima sumur pertama tiap lapangan) di dunia tidak berhasil, data sampai 2011.",
+      "en": "About 4 in 10 exploration wells (the first five per field) worldwide did not succeed, data to 2011."
+     },
+     "n": 4,
+     "dari": 10,
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 3 dari 4 sumur tahap pengembangan di dunia berhasil, data sampai 2011.",
+      "en": "About 3 in 4 development wells worldwide succeeded, data to 2011."
+     },
+     "n": 3,
+     "dari": 4,
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 8 dari 10 sumur tahap operasi di dunia berhasil, data sampai 2011.",
+      "en": "About 8 in 10 operation-phase wells worldwide succeeded, data to 2011."
+     },
+     "n": 8,
+     "dari": 10,
+     "sumber": [
+      "hidro-panasbumi-1"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 4 dari 10 sumur panas bumi Indonesia dalam data 2011 tidak komersial.",
+      "en": "About 4 in 10 Indonesian geothermal wells in 2011 data were non-commercial."
+     },
+     "n": 4,
+     "dari": 10,
+     "sumber": [
+      "hidro-panasbumi-2"
+     ]
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Belum ditemukan rasio keberhasilan proyek dari eksplorasi sampai beroperasi untuk panas bumi maupun hidro di Indonesia; angka panas bumi adalah keberhasilan sumur, bukan proyek.",
+   "en": "No project-level success ratio from exploration to operation was found for geothermal or hydro in Indonesia; geothermal figures are well success, not project success."
+  },
+  {
+   "id": "Tidak ada data pembengkakan biaya, keterlambatan, atau tingkat kegagalan khusus PLTM dan PLTMH.",
+   "en": "No cost overrun, delay or failure data specific to mini and micro hydro."
+  },
+  {
+   "id": "Angka pendanaan dan operasi kontrak (2018, 2019) mencakup semua energi terbarukan dan sudah lama; status terbaru belum ditemukan.",
+   "en": "Contract financing and operation figures (2018, 2019) cover all renewables and are old; no current status found."
+  },
+  {
+   "id": "Tidak ada rata-rata pembengkakan biaya panas bumi Indonesia; angka 33% adalah perubahan asumsi satu proyek.",
+   "en": "No average geothermal cost overrun for Indonesia; the 33% figure is one project's assumption change."
+  },
+  {
+   "id": "Angka rata-rata khusus hidro dari Sovacool dkk. 2014 tidak terbaca karena hanya abstrak yang terbuka; abstraknya hanya menyebut bendungan menonjol pada eskalasi biaya dalam nilai dolar.",
+   "en": "Sovacool et al. 2014 hydro averages could not be read, only the abstract; it says dams stand out for dollar cost escalation."
+  },
+  {
+   "id": "Hasil pengeboran pemerintah Cisolok hanya dari satu media kecil; laporan resmi Badan Geologi tidak ditemukan.",
+   "en": "Cisolok government drilling results come from one small outlet; no official Geological Agency report found."
+  },
+  {
+   "id": "Status COD Batang Toru dan Peusangan per 25 Desember 2026 belum dipastikan.",
+   "en": "Commercial operation status of Batang Toru and Peusangan as of 25 December 2026 is unconfirmed."
+  }
+ ],
+ "sumber": {
+  "hidro-panasbumi-1": {
+   "judul": "Success of Geothermal Wells: A Global Study",
+   "penerbit": "International Finance Corporation",
+   "tahun": 2013,
+   "tanggal": null,
+   "url": "https://documents1.worldbank.org/curated/en/305681468168834775/pdf/782300WP0Succe00Box0377330B0PUBLIC0.pdf"
+  },
+  "hidro-panasbumi-2": {
+   "judul": "Geothermal Resource Risk in Indonesia: A Statistical Inquiry",
+   "penerbit": "Stanford Geothermal Workshop (Sanyal dkk.)",
+   "tahun": 2011,
+   "tanggal": null,
+   "url": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2011/sanyal2.pdf"
+  },
+  "hidro-panasbumi-3": {
+   "judul": "Should we build more large dams? The actual costs of hydropower megaproject development",
+   "penerbit": "Energy Policy, salinan arXiv (Ansar dkk.)",
+   "tahun": 2014,
+   "tanggal": null,
+   "url": "https://arxiv.org/pdf/1409.0002"
+  },
+  "hidro-panasbumi-4": {
+   "judul": "Cost and schedule overruns in large hydropower dams: projects completed since 2000",
+   "penerbit": "International Journal of Water Resources Development (Braeckman dkk.)",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://ideas.repec.org/a/taf/cijwxx/v36y2020i5p839-854.html"
+  },
+  "hidro-panasbumi-5": {
+   "judul": "Risk, innovation, electricity infrastructure and construction cost overruns",
+   "penerbit": "Energy (Sovacool dkk.)",
+   "tahun": 2014,
+   "tanggal": null,
+   "url": "https://econpapers.repec.org/RePEc:eee:energy:v:74:y:2014:i:c:p:906-917"
+  },
+  "hidro-panasbumi-6": {
+   "judul": "Unlocking Indonesia's Geothermal Potential",
+   "penerbit": "Asian Development Bank dan World Bank",
+   "tahun": 2015,
+   "tanggal": null,
+   "url": "https://www.adb.org/sites/default/files/publication/157824/unlocking-indonesias-geothermal-potential.pdf"
+  },
+  "hidro-panasbumi-7": {
+   "judul": "Geothermal Business Outlook in Indonesia",
+   "penerbit": "Stanford Geothermal Workshop (Alhusni dkk.)",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2023/Habibi.pdf"
+  },
+  "hidro-panasbumi-8": {
+   "judul": "Implementation Status and Results Report: Geothermal Energy Upstream Development (P155047)",
+   "penerbit": "World Bank",
+   "tahun": 2024,
+   "tanggal": "2024-06-28",
+   "url": "https://documents1.worldbank.org/curated/en/099062824170538461/pdf/P1550471a5b02206719b88162ee6e4d125e.pdf"
+  },
+  "hidro-panasbumi-9": {
+   "judul": "Terganjal aturan, sebanyak 38 pengembang listrik swasta belum financial close",
+   "penerbit": "Kontan",
+   "tahun": 2018,
+   "tanggal": "2018-11-15",
+   "url": "https://industri.kontan.co.id/news/terganjal-aturan-sebanyak-38-pengembang-listrik-swasta-belum-financial-close"
+  },
+  "hidro-panasbumi-10": {
+   "judul": "Terminasi kontrak pembangkit EBT skala kecil PPA tahun 2017 tergantung PLN Regional",
+   "penerbit": "Kontan",
+   "tahun": 2019,
+   "tanggal": "2019-07-14",
+   "url": "https://industri.kontan.co.id/news/terminasi-kontrak-pembangkit-ebt-skala-kecil-ppa-tahun-2017-tergantung-pln-regional?page=all"
+  },
+  "hidro-panasbumi-11": {
+   "judul": "Ada potensi 95 GW, pengembang ungkap tantangan utama PLTA",
+   "penerbit": "KabarBursa",
+   "tahun": 2026,
+   "tanggal": "2026-09-05",
+   "url": "https://www.kabarbursa.com/ekonomi-hijau/ada-potensi-95-gw-pengembang-ungkap-tantangan-utama-plta.md"
+  },
+  "hidro-panasbumi-12": {
+   "judul": "Pasokan listrik tertekan, daya mampu PLTA Sulawesi Bagian Selatan anjlok 600 MW",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-15",
+   "url": "https://katadata.co.id/berita/energi/6aa8d15145207/pasokan-listrik-tertekan-daya-mampu-plta-sulawesi-bagian-selatan-anjlok-600-mw"
+  },
+  "hidro-panasbumi-13": {
+   "judul": "PLN Sulselrabar target akhiri pemadaman listrik bergilir 1 Januari 2024",
+   "penerbit": "detikSulsel",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.detik.com/sulsel/berita/d-7028150/pln-sulselrabar-target-akhiri-pemadaman-listrik-bergilir-1-januari-2024"
+  },
+  "hidro-panasbumi-14": {
+   "judul": "Gegara El Nino, PLTA Bili-bili dua bulan tidak beroperasi",
+   "penerbit": "Investortrust",
+   "tahun": 2023,
+   "tanggal": "2023-11-22",
+   "url": "https://investortrust.id/business/9497/gegara-el-nino-plta-bili-bili-dua-bulan-tidak-beroperasi"
+  },
+  "hidro-panasbumi-15": {
+   "judul": "Dibangun sejak 1994, akhirnya PLTA pertama di Aceh operasi akhir tahun",
+   "penerbit": "detikFinance",
+   "tahun": 2024,
+   "tanggal": "2024-04-25",
+   "url": "https://finance.detik.com/energi/d-7309928/dibangun-sejak-1994-akhirnya-plta-pertama-di-aceh-operasi-akhir-tahun"
+  },
+  "hidro-panasbumi-16": {
+   "judul": "PLN UIP Sumbagut sukses kawal first synchronization PLTA Peusangan 1",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-07",
+   "url": "https://listrikindonesia.com/detail/21724/pln-uip-sumbagut-sukses-kawal-first-synchronization-plta-peusangan-1"
+  },
+  "hidro-panasbumi-17": {
+   "judul": "Menara transmisi roboh kena banjir, perbaikan PLTA Batang Toru dikebut",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://finance.detik.com/energi/d-8598277/menara-transmisi-roboh-kena-banjir-perbaikan-plta-batang-toru-dikebut"
+  },
+  "hidro-panasbumi-18": {
+   "judul": "PLTA Batang Toru siap beroperasi akhir 2026",
+   "penerbit": "RMOL",
+   "tahun": 2026,
+   "tanggal": "2026-10-11",
+   "url": "https://rmol.id/read/2026/10/11/724589/plta-batang-toru-siap-beroperasi-akhir-2026"
+  },
+  "hidro-panasbumi-19": {
+   "judul": "Usai izinnya dicabut Prabowo, NSHE ajukan audit ulang proyek PLTA Batang Toru",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-01-21",
+   "url": "https://katadata.co.id/amp/berita/energi/6970bd0973bc0/usai-izinnya-dicabut-prabowo-nshe-ajukan-audit-ulang-proyek-plta-batang-toru/"
+  },
+  "hidro-panasbumi-20": {
+   "judul": "Proyek ketenagalistrikan 3,2 GW diresmikan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-01-20",
+   "url": "https://esdm.go.id/en/media-center/news-archives/proyek-ketenagalistrikan-32-gw-diresmikan-presiden-prabowo-hasil-kerja-putra-putri-bangsa"
+  },
+  "hidro-panasbumi-21": {
+   "judul": "Komisi XII: PLN harus tuntaskan masalah lama PLTP Mataloko",
+   "penerbit": "DPR RI",
+   "tahun": 2026,
+   "tanggal": "2026-07-14",
+   "url": "https://emedia.dpr.go.id/news/2026/07/14/komisi-xii-pln-harus-tuntaskan-masalah-lama-pltp-mataloko-dan-audit-dana-csr"
+  },
+  "hidro-panasbumi-22": {
+   "judul": "Energy Ministry suspends Sorik Marapi geothermal power plant",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2021,
+   "tanggal": "2021-01-25",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/investigasi-paparan-gas-h2s-kementerian-esdm-hentikan-sementara-aktivitas-pltp-sorik-marapi-"
+  },
+  "hidro-panasbumi-23": {
+   "judul": "Activists call for better geothermal safety after accident",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2022,
+   "tanggal": "2022-03-15",
+   "url": "https://www.thejakartapost.com/paper/2022/03/15/activists-call-for-better-geothermal-safety-after-accident"
+  },
+  "hidro-panasbumi-24": {
+   "judul": "World Bank pulls out of Wae Sano geothermal project",
+   "penerbit": "Petromindo",
+   "tahun": 2023,
+   "tanggal": "2023-11-14",
+   "url": "https://www.petromindo.com/news/article/world-bank-pulls-out-of-wae-sano-geothermal-project"
+  },
+  "hidro-panasbumi-25": {
+   "judul": "Bali project still not advancing",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2014,
+   "tanggal": "2014-07-16",
+   "url": "https://www.thinkgeoenergy.com/bali-project-still-not-advancing/"
+  },
+  "hidro-panasbumi-26": {
+   "judul": "Pengeboran panas bumi Cisolok dan Nage gagal capai target",
+   "penerbit": "Medikom Online",
+   "tahun": 2022,
+   "tanggal": "2022-07-25",
+   "url": "https://medikomonline.com/berita/hukum-peristiwa/pengeboran-panas-bumi-cisolok-dan-nage-gagal-capai-target---inspektur-jenderal-kementerian-esdm-akhmad-syakhroza-bungkam-"
+  },
+  "hidro-panasbumi-27": {
+   "judul": "KfW response to Business and Human Rights Centre: Poco Leok Ulumbu",
+   "penerbit": "KfW",
+   "tahun": 2025,
+   "tanggal": "2025-12-16",
+   "url": "https://media.business-humanrights.org/media/documents/KfW_response_to_Business__Human_Rights_Centre_Poco_Leok_Ulumbu_December_2025.pdf"
+  },
+  "hidro-panasbumi-28": {
+   "judul": "Indonesia's 35 MW Ijen geothermal power plant starts commercial operations",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2025,
+   "tanggal": "2025-02-10",
+   "url": "https://www.thinkgeoenergy.com/indonesias-35-mw-ijen-geothermal-power-plant-starts-commercial-operations/"
+  },
+  "hidro-panasbumi-29": {
+   "judul": "World Bank pulls out of Indonesia's disputed power project",
+   "penerbit": "Sunday Examiner (UCA News)",
+   "tahun": 2023,
+   "tanggal": "2023-11-03",
+   "url": "https://www.examiner.org.hk/2023/11/03/world-bank-pulls-out-of-indonesias-disputed-power-project/news/"
+  }
+ }
+}

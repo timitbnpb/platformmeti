@@ -46,7 +46,7 @@ export const BUTIR_INSENTIF = ['if_bea_masuk_pembangkit', 'if_bea_masuk_mesin'];
 export const CELAH = [
   'BMAD/BMTP Indonesia (KPPI/KADI) atas komponen EBT dan larangan-pembatasan impor modul/sel (Permendag): belum ditemukan dokumen resmi yang terverifikasi; tidak ada butir sampai ada tautan resmi.',
   'India ALMM (MNRE): belum ada butir. Penerbit resminya MNRE (mnre.gov.in).',
-  'Nilai ekspor terdampak memakai Comtrade HS 854143 (pelaporan Indonesia); bukan nilai per perusahaan.',
+  'Nilai ekspor terdampak memakai Comtrade HS 854143 (modul) dan 854142 (sel), pelaporan Indonesia; bukan nilai per perusahaan.',
 ];
 const ISO = /^[a-z]{2}$/;
 export function sahkan(b, sumber = SUMBER) {
@@ -58,7 +58,7 @@ export function sahkan(b, sumber = SUMBER) {
   return null;
 }
 // komponen: isi dagang_komponen.json; insentif: isi insentif_fiskal.json; orgIds: Set id organisasi. Tanggal dari masukan.
-export function bangun({ komponen, insentif, orgIds, tanggal }) {
+export function bangun({ komponen, insentif, orgIds, tanggal, jalur }) {
   const baris = [], ditolak = [];
   for (const b of BUTIR) {
     const g = sahkan(b);
@@ -72,10 +72,13 @@ export function bangun({ komponen, insentif, orgIds, tanggal }) {
     baris.push({ id: 'id_' + id, negara: 'id', jenis: 'pembebasan-bea-masuk', sasaran: [{ negara: null, catatan: 'importir barang modal pembangkit' }], produk: r.instrumen, hs: [], besaran: 'pembebasan bea masuk', status: r.status_berlaku, tanggal_efektif: r.tanggal_berlaku, tanggal_putusan: r.tanggal_penetapan, sumber_id: r.sumber_id, sumber_url: r.sumber_url, tanggal, tingkat_bukti: r.tingkat_bukti, regulasi_id: r.regulasi_id, insentif_id: r.id });
   }
   const ekspor = (komponen.tahunan || []).filter((t) => t.alir === 'ekspor' && t.komponen === 'surya' && t.hs === '854143').sort((a, c) => a.tahun - c.tahun);
+  // sel (HS 854142) tidak ada di dagang_komponen: dibaca dari jalur_dagang.json (Comtrade yang sama)
+  const sel = (jalur?.barang || []).find((b) => b.k === 'sel')?.data?.ekspor || {};
   const dampak = {
     hs: '854143',
     ekspor_surya_ke_as: ekspor.map((t) => ({ tahun: t.tahun, usd_as: (t.mitra.find((m) => m.kode === 842) || {}).usd || 0, usd_total: t.usd })),
-    sumber_nilai: 'public/data/dagang_komponen.json (UN Comtrade)',
+    ekspor_sel_ke_as: Object.entries(sel).map(([t, v]) => ({ tahun: Number(t), usd_as: v.m.find(([n]) => n === 'us')?.[1] || 0, usd_total: v.usd })).sort((a, c) => a.tahun - c.tahun),
+    sumber_nilai: 'UN Comtrade, ekspor Indonesia HS 854143 (modul) dan HS 854142 (sel)',
     perusahaan_terdampak: [...new Set(baris.filter((b) => b.negara === 'us').flatMap((b) => b.sasaran).filter((x) => x.negara === 'id' && x.perusahaan).map((x) => x.perusahaan))],
   };
   return { lapis: 'publik', dibangun_pada: tanggal, jumlah: baris.length, sumber: [...Object.entries(SUMBER).map(([id, s]) => ({ id, ...s, tingkat_bukti: 'resmi' })), ...(insentif.sumber || []).filter((s) => baris.some((b) => b.sumber_id === s.id))], baris, dampak, celah: CELAH, ditolak };

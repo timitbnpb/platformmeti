@@ -3,1283 +3,431 @@
  "baris": [
   {
    "id": "plts-bess",
-   "nama": {
-    "id": "PLTS dan baterai",
-    "en": "Solar plant with battery"
-   },
-   "ringkas": {
-    "id": "Listrik dari modul surya diubah menjadi arus bolak-balik, dinaikkan tegangannya, lalu dikirim ke jaringan atau disimpan di baterai.",
-    "en": "Power from solar modules is turned into alternating current, stepped up, then sent to the grid or stored in a battery."
-   },
+   "nama": {"id": "PLTS dan baterai", "en": "Solar plant with battery"},
+   "ringkas": {"id": "Listrik dari modul surya diubah menjadi arus bolak-balik, dinaikkan tegangannya, lalu dikirim ke jaringan atau disimpan di baterai.", "en": "Power from solar modules is turned into alternating current, stepped up, then sent to the grid or stored in a battery."},
    "simpul": [
-    {
-     "k": "modul",
-     "alat": "modul-surya",
-     "pos": [
-      -11,
-      0
-     ],
-     "nama": {
-      "id": "Deretan modul surya",
-      "en": "Solar module rows"
-     },
-     "ket": {
-      "id": "Mengubah cahaya matahari menjadi listrik arus searah.",
-      "en": "Turn sunlight into direct current."
-     },
-     "n": [
-      4,
-      3,
-      1.3,
-      3.2
-     ]
-    },
-    {
-     "k": "penggabung",
-     "bentuk": "penggabung",
-     "pos": [
-      -6.5,
-      0
-     ],
-     "nama": {
-      "id": "Kotak penggabung",
-      "en": "Combiner box"
-     },
-     "ket": {
-      "id": "Menyatukan kabel dari banyak deretan modul dan memberi pengaman.",
-      "en": "Joins the cables from many module strings and protects them."
-     }
-    },
-    {
-     "k": "inverter",
-     "alat": "inverter-string",
-     "pos": [
-      -3.5,
-      0
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Mengubah arus searah dari modul menjadi arus bolak-balik.",
-      "en": "Converts the direct current from the modules into alternating current."
-     }
-    },
-    {
-     "k": "trafo",
-     "alat": "trafo-distribusi",
-     "pos": [
-      -0.5,
-      0
-     ],
-     "nama": {
-      "id": "Trafo penaik",
-      "en": "Step-up transformer"
-     },
-     "ket": {
-      "id": "Menaikkan tegangan agar daya bisa dikirim dengan rugi kecil. Modelnya memakai trafo distribusi.",
-      "en": "Raises the voltage so power travels with low losses. Shown with the distribution transformer model."
-     }
-    },
-    {
-     "k": "panel",
-     "alat": "panel-tegangan-menengah",
-     "pos": [
-      3,
-      0
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Menyambung dan memutus aliran ke jaringan dan baterai, dan mengamankannya.",
-      "en": "Switches and protects the connection to the grid and the battery."
-     }
-    },
-    {
-     "k": "bess",
-     "alat": "wadah-bess",
-     "pos": [
-      3,
-      -5.5
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Menyimpan sebagian listrik siang untuk dipakai saat matahari turun.",
-      "en": "Stores part of the daytime power for use after the sun goes down."
-     }
-    },
-    {
-     "k": "jaringan",
-     "bentuk": "jaringan",
-     "pos": [
-      10,
-      0
-     ],
-     "nama": {
-      "id": "Jaringan listrik",
-      "en": "Power grid"
-     },
-     "ket": {
-      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
-      "en": "The utility network that takes or supplies power."
-     }
-    }
+    {"k": "modul", "alat": "modul-surya", "pos": [-11, 0], "nama": {"id": "Deretan modul surya", "en": "Solar module rows"}, "ket": {"id": "Mengubah cahaya matahari menjadi listrik arus searah.", "en": "Turn sunlight into direct current."}, "n": [4, 3, 1.3, 3.2]},
+    {"k": "penggabung", "bentuk": "penggabung", "pos": [-6.5, 0], "nama": {"id": "Kotak penggabung", "en": "Combiner box"}, "ket": {"id": "Menyatukan kabel dari banyak deretan modul dan memberi pengaman.", "en": "Joins the cables from many module strings and protects them."}},
+    {"k": "inverter", "alat": "inverter-string", "pos": [-3.5, 0], "nama": null, "ket": {"id": "Mengubah arus searah dari modul menjadi arus bolak-balik.", "en": "Converts the direct current from the modules into alternating current."}},
+    {"k": "trafo", "alat": "trafo-distribusi", "pos": [-0.5, 0], "nama": {"id": "Trafo penaik", "en": "Step-up transformer"}, "ket": {"id": "Menaikkan tegangan agar daya bisa dikirim dengan rugi kecil. Modelnya memakai trafo distribusi.", "en": "Raises the voltage so power travels with low losses. Shown with the distribution transformer model."}},
+    {"k": "panel", "alat": "panel-tegangan-menengah", "pos": [3, 0], "nama": null, "ket": {"id": "Menyambung dan memutus aliran ke jaringan dan baterai, dan mengamankannya.", "en": "Switches and protects the connection to the grid and the battery."}},
+    {"k": "bess", "alat": "wadah-bess", "pos": [3, -5.5], "nama": null, "ket": {"id": "Menyimpan sebagian listrik siang untuk dipakai saat matahari turun. Baterai menyimpan arus searah, jadi ada inverter baterai (PCS) di antaranya.", "en": "Stores part of the daytime power for use after the sun goes down. Batteries hold direct current, so a battery inverter (PCS) sits in between."}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [10, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid"}, "ket": {"id": "Jaringan milik operator listrik yang menerima atau memasok daya.", "en": "The utility network that takes or supplies power."}}
    ],
    "alur": [
-    {
-     "dari": "modul",
-     "ke": "penggabung",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik DC",
-      "en": "DC power"
-     }
-    },
-    {
-     "dari": "penggabung",
-     "ke": "inverter",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik DC",
-      "en": "DC power"
-     }
-    },
-    {
-     "dari": "inverter",
-     "ke": "trafo",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     }
-    },
-    {
-     "dari": "trafo",
-     "ke": "panel",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan menengah",
-      "en": "Medium voltage"
-     }
-    },
-    {
-     "dari": "panel",
-     "ke": "bess",
-     "label_geser": [3, 0],
-     "jenis": "listrik",
-     "label": {
-      "id": "Isi dan lepas baterai",
-      "en": "Battery charge and discharge"
-     }
-    },
-    {
-     "dari": "panel",
-     "ke": "jaringan",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan menengah",
-      "en": "Medium voltage"
-     }
-    }
+    {"dari": "modul", "ke": "penggabung", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "penggabung", "ke": "inverter", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "inverter", "ke": "trafo", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "trafo", "ke": "panel", "jenis": "listrik", "label": {"id": "Tegangan menengah", "en": "Medium voltage"}},
+    {"dari": "panel", "ke": "bess", "label_geser": [3, 0], "jenis": "listrik", "label": {"id": "Lewat inverter baterai", "en": "Via battery inverter"}},
+    {"dari": "panel", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan menengah", "en": "Medium voltage"}}
+   ],
+   "ubah": {"id": "Sinar matahari menjadi listrik arus searah, lalu listrik arus bolak-balik, dan sebagian disimpan sebagai energi kimia di baterai.", "en": "Sunlight becomes direct current, then alternating current, and part of it is stored as chemical energy in the battery.", "zh": "阳光变成直流电，再变成交流电，其中一部分以化学能形式存入电池。"},
+   "langkah": [
+    {"teks": {"id": "Cahaya matahari mengenai modul dan menghasilkan listrik arus searah.", "en": "Sunlight hits the modules and produces direct current.", "zh": "阳光照到组件上，产生直流电。"}, "sorot": "modul"},
+    {"teks": {"id": "Kabel dari banyak deretan modul disatukan di kotak penggabung.", "en": "Cables from many module strings are joined in the combiner box.", "zh": "多串组件的电缆在汇流箱中合并。"}, "sorot": "penggabung"},
+    {"teks": {"id": "Inverter mengubah arus searah menjadi arus bolak-balik.", "en": "The inverter converts direct current into alternating current.", "zh": "逆变器把直流电转换成交流电。"}, "sorot": "inverter"},
+    {"teks": {"id": "Trafo menaikkan tegangan supaya rugi di kabel kecil.", "en": "The transformer raises the voltage to cut losses in the cables.", "zh": "变压器升高电压，减少线路损耗。"}, "sorot": "trafo"},
+    {"teks": {"id": "Sebagian listrik siang mengisi baterai dan dikeluarkan lagi setelah matahari turun.", "en": "Part of the daytime power charges the battery and is released after sunset.", "zh": "白天的部分电能充入电池，日落后再放出。"}, "sorot": "bess"},
+    {"teks": {"id": "Sisanya mengalir ke jaringan listrik.", "en": "The rest flows into the power grid.", "zh": "其余电能送入电网。"}, "sorot": "jaringan"}
    ]
   },
   {
    "id": "pltb",
-   "nama": {
-    "id": "PLTB (tenaga angin)",
-    "en": "Wind farm"
-   },
-   "ringkas": {
-    "id": "Angin memutar bilah, generator di nasel membuat listrik, lalu trafo di kaki menara dan gardu menaikkan tegangannya.",
-    "en": "Wind turns the blades, the generator in the nacelle makes power, and transformers at the tower base and substation raise the voltage."
-   },
+   "nama": {"id": "PLTB (tenaga angin)", "en": "Wind farm"},
+   "ringkas": {"id": "Angin memutar bilah, generator di nasel membuat listrik, lalu trafo di kaki menara dan gardu menaikkan tegangannya.", "en": "Wind turns the blades, the generator in the nacelle makes power, and transformers at the tower base and substation raise the voltage."},
    "simpul": [
-    {
-     "k": "turbin",
-     "alat": "turbin-angin",
-     "pos": [
-      -9,
-      -3
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Mengubah gerak angin menjadi listrik. Tiga turbin digambar, ladang angin sebenarnya bisa berisi lebih banyak.",
-      "en": "Turns wind into electricity. Three turbines are drawn; a real wind farm can have many more."
-     },
-     "n": [
-      3,
-      1,
-      7,
-      0
-     ],
-     "skala": 0.7
-    },
-    {
-     "k": "trafo_menara",
-     "alat": "trafo-distribusi",
-     "pos": [
-      -2,
-      3
-     ],
-     "nama": {
-      "id": "Trafo menara",
-      "en": "Turbine transformer"
-     },
-     "ket": {
-      "id": "Menaikkan tegangan keluaran turbin sebelum masuk kabel pengumpul. Modelnya memakai trafo distribusi.",
-      "en": "Raises the turbine output voltage before the collector cable. Shown with the distribution transformer model."
-     }
-    },
-    {
-     "k": "gardu",
-     "alat": "trafo-daya",
-     "pos": [
-      6,
-      3
-     ],
-     "nama": {
-      "id": "Trafo gardu",
-      "en": "Substation transformer"
-     },
-     "ket": {
-      "id": "Menaikkan tegangan lagi ke tingkat jaringan transmisi.",
-      "en": "Raises the voltage again to transmission level."
-     }
-    },
-    {
-     "k": "jaringan",
-     "bentuk": "jaringan",
-     "pos": [
-      14,
-      3
-     ],
-     "nama": {
-      "id": "Jaringan listrik",
-      "en": "Power grid"
-     },
-     "ket": {
-      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
-      "en": "The utility network that takes or supplies power."
-     }
-    }
+    {"k": "turbin", "alat": "turbin-angin", "pos": [-9, -3], "nama": null, "ket": {"id": "Mengubah gerak angin menjadi listrik. Tiga turbin digambar, ladang angin sebenarnya bisa berisi lebih banyak.", "en": "Turns wind into electricity. Three turbines are drawn; a real wind farm can have many more."}, "n": [3, 1, 7, 0], "skala": 0.7},
+    {"k": "trafo_menara", "alat": "trafo-distribusi", "pos": [-2, 3], "nama": {"id": "Trafo menara", "en": "Turbine transformer"}, "ket": {"id": "Menaikkan tegangan keluaran turbin sebelum masuk kabel pengumpul. Tiap turbin punya trafo sendiri; di sini digambar satu. Modelnya memakai trafo distribusi.", "en": "Raises the turbine output voltage before the collector cable. Each turbine has its own; one is drawn here. Shown with the distribution transformer model."}},
+    {"k": "gardu", "alat": "trafo-daya", "pos": [6, 3], "nama": {"id": "Trafo gardu", "en": "Substation transformer"}, "ket": {"id": "Menaikkan tegangan lagi ke tingkat jaringan transmisi.", "en": "Raises the voltage again to transmission level."}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [14, 3], "nama": {"id": "Jaringan listrik", "en": "Power grid"}, "ket": {"id": "Jaringan milik operator listrik yang menerima atau memasok daya.", "en": "The utility network that takes or supplies power."}}
    ],
+   "titik": {"ujung_kiri": [-16, -3]},
    "alur": [
-    {
-     "dari": "turbin",
-     "ke": "trafo_menara",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     },
-     "lewat": [
-      [
-       -2,
-       -3
-      ]
-     ]
-    },
-    {
-     "dari": "trafo_menara",
-     "ke": "gardu",
-     "jenis": "listrik",
-     "label": {
-      "id": "Kabel pengumpul",
-      "en": "Collector cable"
-     }
-    },
-    {
-     "dari": "gardu",
-     "ke": "jaringan",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan tinggi",
-      "en": "High voltage"
-     }
-    }
+    {"dari": "ujung_kiri", "ke": "turbin", "jenis": "listrik", "label": {"id": "Antar turbin", "en": "Between turbines"}},
+    {"dari": "turbin", "ke": "trafo_menara", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[-2, -3]]},
+    {"dari": "trafo_menara", "ke": "gardu", "jenis": "listrik", "label": {"id": "Kabel pengumpul", "en": "Collector cable"}},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
+   ],
+   "ubah": {"id": "Gerak angin menjadi gerak putar, lalu listrik arus bolak-balik.", "en": "Moving air becomes rotation, then alternating current.", "zh": "风的运动变成旋转，再变成交流电。"},
+   "langkah": [
+    {"teks": {"id": "Angin mendorong bilah sehingga rotor berputar.", "en": "Wind pushes the blades and the rotor turns.", "zh": "风推动叶片，风轮旋转。"}, "sorot": "turbin"},
+    {"teks": {"id": "Poros memutar generator di dalam nasel dan listrik dihasilkan.", "en": "The shaft spins the generator inside the nacelle and power is produced.", "zh": "主轴带动机舱内的发电机发电。"}, "sorot": "turbin"},
+    {"teks": {"id": "Trafo di kaki menara menaikkan tegangannya.", "en": "The transformer at the tower base raises the voltage.", "zh": "塔底变压器升高电压。"}, "sorot": "trafo_menara"},
+    {"teks": {"id": "Listrik dari semua turbin dikumpulkan di gardu lalu tegangannya dinaikkan lagi.", "en": "Power from all turbines is collected at the substation and stepped up again.", "zh": "各风机的电汇集到升压站，再次升压。"}, "sorot": "gardu"},
+    {"teks": {"id": "Jaringan membawa listrik ke pemakai.", "en": "The grid carries the power to users.", "zh": "电网把电送到用户。"}, "sorot": "jaringan"}
    ]
   },
   {
    "id": "pltp",
-   "nama": {
-    "id": "PLTP (panas bumi)",
-    "en": "Geothermal plant"
-   },
-   "ringkas": {
-    "id": "Uap dari dalam bumi dipisahkan dari air panas, memutar turbin, diembunkan, lalu airnya dikembalikan ke bawah tanah.",
-    "en": "Steam from underground is separated from hot water, drives a turbine, is condensed, and the water goes back underground."
-   },
+   "nama": {"id": "PLTP (panas bumi)", "en": "Geothermal plant"},
+   "ringkas": {"id": "Uap dari dalam bumi dipisahkan dari air panas, memutar turbin, diembunkan, lalu airnya dikembalikan ke bawah tanah.", "en": "Steam from underground is separated from hot water, drives a turbine, is condensed, and the water goes back underground."},
    "simpul": [
-    {
-     "k": "sumur",
-     "alat": "kepala-sumur-panas-bumi",
-     "pos": [
-      -12,
-      0
-     ],
-     "nama": {
-      "id": "Sumur produksi",
-      "en": "Production well"
-     },
-     "ket": {
-      "id": "Membuka dan mengatur aliran uap bercampur air panas dari reservoir.",
-      "en": "Opens and throttles the mix of steam and hot water from the reservoir."
-     }
-    },
-    {
-     "k": "pemisah",
-     "bentuk": "pemisah",
-     "pos": [
-      -6,
-      0
-     ],
-     "nama": {
-      "id": "Pemisah uap",
-      "en": "Steam separator"
-     },
-     "ket": {
-      "id": "Memisahkan uap dari air panas. Uap ke turbin, air panas disuntikkan kembali.",
-      "en": "Splits steam from hot water. Steam goes to the turbine, the water is reinjected."
-     }
-    },
-    {
-     "k": "injeksi",
-     "bentuk": "injeksi",
-     "pos": [
-      -6,
-      6
-     ],
-     "nama": {
-      "id": "Sumur injeksi",
-      "en": "Injection well"
-     },
-     "ket": {
-      "id": "Mengembalikan air ke reservoir agar tekanannya terjaga.",
-      "en": "Returns water to the reservoir to keep up its pressure."
-     }
-    },
-    {
-     "k": "turbin",
-     "bentuk": "turbin_uap",
-     "pos": [
-      0,
-      0
-     ],
-     "nama": {
-      "id": "Turbin uap dan generator",
-      "en": "Steam turbine and generator"
-     },
-     "ket": {
-      "id": "Uap memutar sudu turbin, turbin memutar generator.",
-      "en": "Steam turns the turbine blades and the turbine turns the generator."
-     }
-    },
-    {
-     "k": "kondensor",
-     "bentuk": "kondensor",
-     "pos": [
-      0,
-      -5
-     ],
-     "nama": {
-      "id": "Kondensor",
-      "en": "Condenser"
-     },
-     "ket": {
-      "id": "Mengembunkan uap bekas menjadi air dengan bantuan air dingin.",
-      "en": "Condenses the spent steam back into water using cool water."
-     }
-    },
-    {
-     "k": "menara",
-     "bentuk": "menara_pendingin",
-     "pos": [
-      7,
-      -5
-     ],
-     "nama": {
-      "id": "Menara pendingin",
-      "en": "Cooling tower"
-     },
-     "ket": {
-      "id": "Membuang panas air pendingin ke udara lalu mengalirkannya kembali.",
-      "en": "Releases heat from the cooling water into the air and sends it back."
-     }
-    },
-    {
-     "k": "gardu",
-     "alat": "trafo-daya",
-     "pos": [
-      7,
-      2
-     ],
-     "nama": {
-      "id": "Trafo gardu",
-      "en": "Substation transformer"
-     },
-     "ket": {
-      "id": "Menaikkan tegangan listrik dari generator ke tingkat jaringan.",
-      "en": "Raises the generator voltage to grid level."
-     }
-    },
-    {
-     "k": "jaringan",
-     "bentuk": "jaringan",
-     "pos": [
-      15,
-      2
-     ],
-     "nama": {
-      "id": "Jaringan listrik",
-      "en": "Power grid"
-     },
-     "ket": {
-      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
-      "en": "The utility network that takes or supplies power."
-     }
-    }
+    {"k": "sumur", "alat": "kepala-sumur-panas-bumi", "pos": [-12, 0], "nama": {"id": "Sumur produksi", "en": "Production well"}, "ket": {"id": "Membuka dan mengatur aliran uap bercampur air panas dari reservoir.", "en": "Opens and throttles the mix of steam and hot water from the reservoir."}},
+    {"k": "pemisah", "bentuk": "pemisah", "pos": [-6, 0], "nama": {"id": "Pemisah uap", "en": "Steam separator"}, "ket": {"id": "Memisahkan uap dari air panas. Uap ke turbin, air panas disuntikkan kembali.", "en": "Splits steam from hot water. Steam goes to the turbine, the water is reinjected."}},
+    {"k": "injeksi", "bentuk": "injeksi", "pos": [-6, 6], "nama": {"id": "Sumur injeksi", "en": "Injection well"}, "ket": {"id": "Mengembalikan air ke reservoir agar tekanannya terjaga.", "en": "Returns water to the reservoir to keep up its pressure."}},
+    {"k": "turbin", "bentuk": "turbin_uap", "pos": [0, 0], "nama": {"id": "Turbin uap dan generator", "en": "Steam turbine and generator"}, "ket": {"id": "Uap memutar sudu turbin, turbin memutar generator.", "en": "Steam turns the turbine blades and the turbine turns the generator."}},
+    {"k": "kondensor", "bentuk": "kondensor", "pos": [0, -5], "nama": {"id": "Kondensor", "en": "Condenser"}, "ket": {"id": "Mengembunkan uap bekas menjadi air dengan bantuan air dingin.", "en": "Condenses the spent steam back into water using cool water."}},
+    {"k": "menara", "bentuk": "menara_pendingin", "pos": [7, -5], "nama": {"id": "Menara pendingin", "en": "Cooling tower"}, "ket": {"id": "Membuang panas air pendingin ke udara lalu mengalirkannya kembali.", "en": "Releases heat from the cooling water into the air and sends it back."}},
+    {"k": "gardu", "alat": "trafo-daya", "pos": [7, 2], "nama": {"id": "Trafo gardu", "en": "Substation transformer"}, "ket": {"id": "Menaikkan tegangan listrik dari generator ke tingkat jaringan.", "en": "Raises the generator voltage to grid level."}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [15, 2], "nama": {"id": "Jaringan listrik", "en": "Power grid"}, "ket": {"id": "Jaringan milik operator listrik yang menerima atau memasok daya.", "en": "The utility network that takes or supplies power."}}
    ],
    "alur": [
-    {
-     "dari": "sumur",
-     "ke": "pemisah",
-     "jenis": "uap",
-     "label": {
-      "id": "Uap dan air panas",
-      "en": "Steam and hot water"
-     }
-    },
-    {
-     "dari": "pemisah",
-     "ke": "turbin",
-     "jenis": "uap",
-     "label": {
-      "id": "Uap",
-      "en": "Steam"
-     }
-    },
-    {
-     "dari": "pemisah",
-     "ke": "injeksi",
-     "label_geser": [-4.6, 1.2],
-     "jenis": "panas",
-     "label": {
-      "id": "Air panas kembali",
-      "en": "Hot water back"
-     }
-    },
-    {
-     "dari": "turbin",
-     "ke": "kondensor",
-     "label_geser": [-2.6, 0],
-     "jenis": "uap",
-     "label": {
-      "id": "Uap bekas",
-      "en": "Spent steam"
-     }
-    },
-    {
-     "dari": "kondensor",
-     "ke": "menara",
-     "label_geser": [0, -1.8],
-     "jenis": "panas",
-     "label": {
-      "id": "Air hangat",
-      "en": "Warm water"
-     },
-     "lewat": [
-      [
-       0,
-       -6.4
-      ],
-      [
-       7,
-       -6.4
-      ]
-     ]
-    },
-    {
-     "dari": "menara",
-     "ke": "kondensor",
-     "label_geser": [0, 1.6],
-     "jenis": "air",
-     "label": {
-      "id": "Air dingin",
-      "en": "Cool water"
-     },
-     "lewat": [
-      [
-       7,
-       -3.8
-      ],
-      [
-       0,
-       -3.8
-      ]
-     ]
-    },
-    {
-     "dari": "turbin",
-     "ke": "gardu",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     },
-     "lewat": [
-      [
-       2,
-       2
-      ]
-     ]
-    },
-    {
-     "dari": "gardu",
-     "ke": "jaringan",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan tinggi",
-      "en": "High voltage"
-     }
-    }
+    {"dari": "sumur", "ke": "pemisah", "jenis": "uap", "label": {"id": "Uap dan air panas", "en": "Steam and hot water"}},
+    {"dari": "pemisah", "ke": "turbin", "jenis": "uap", "label": {"id": "Uap", "en": "Steam"}},
+    {"dari": "pemisah", "ke": "injeksi", "label_geser": [-4.6, 1.2], "jenis": "panas", "label": {"id": "Air panas kembali", "en": "Hot water back"}},
+    {"dari": "turbin", "ke": "kondensor", "label_geser": [-2.6, 0], "jenis": "uap", "label": {"id": "Uap bekas", "en": "Spent steam"}},
+    {"dari": "kondensor", "ke": "menara", "label_geser": [0, -1.8], "jenis": "panas", "label": {"id": "Air hangat", "en": "Warm water"}, "lewat": [[0, -6.4], [7, -6.4]]},
+    {"dari": "menara", "ke": "kondensor", "label_geser": [0, 1.6], "jenis": "air", "label": {"id": "Air dingin", "en": "Cool water"}, "lewat": [[7, -3.8], [0, -3.8]]},
+    {"dari": "turbin", "ke": "gardu", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[2, 2]]},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
+   ],
+   "ubah": {"id": "Panas dari dalam bumi menjadi tekanan uap, lalu gerak putar, lalu listrik.", "en": "Heat from underground becomes steam pressure, then rotation, then electricity.", "zh": "地下热量变成蒸汽压力，再变成旋转，最后变成电。"},
+   "langkah": [
+    {"teks": {"id": "Sumur produksi membawa campuran uap dan air panas dari dalam bumi.", "en": "The production well brings up a mix of steam and hot water.", "zh": "生产井把汽水混合物从地下引出。"}, "sorot": "sumur"},
+    {"teks": {"id": "Pemisah uap memisahkan uap dari air panas.", "en": "The separator splits steam from hot water.", "zh": "分离器把蒸汽与热水分开。"}, "sorot": "pemisah"},
+    {"teks": {"id": "Uap memutar turbin yang menggerakkan generator.", "en": "Steam spins the turbine that drives the generator.", "zh": "蒸汽推动汽轮机，带动发电机。"}, "sorot": "turbin"},
+    {"teks": {"id": "Uap bekas didinginkan di kondensor sampai menjadi air. Panasnya dibuang lewat menara pendingin.", "en": "Used steam is cooled in the condenser until it turns to water. The cooling tower releases the heat.", "zh": "乏汽在凝汽器中冷却成水。冷却塔把热量排出。"}, "sorot": "kondensor"},
+    {"teks": {"id": "Air panas dari pemisah dikembalikan ke dalam bumi lewat sumur injeksi.", "en": "Hot water from the separator goes back underground through the injection well.", "zh": "分离出的热水经回灌井送回地下。"}, "sorot": "injeksi"},
+    {"teks": {"id": "Gardu menaikkan tegangan listrik sebelum masuk jaringan.", "en": "The substation raises the voltage before the power enters the grid.", "zh": "变电站升压后送入电网。"}, "sorot": "gardu"}
    ]
   },
   {
    "id": "plta",
-   "nama": {
-    "id": "PLTA (tenaga air)",
-    "en": "Hydropower plant"
-   },
-   "ringkas": {
-    "id": "Air ditahan bendung, turun lewat pipa pesat, memutar turbin dan generator, lalu kembali ke sungai.",
-    "en": "Water is held by a weir, drops through a penstock, turns the turbine and generator, then returns to the river."
-   },
+   "nama": {"id": "PLTA (tenaga air)", "en": "Hydropower plant"},
+   "ringkas": {"id": "Air ditahan bendung, turun lewat pipa pesat, memutar turbin dan generator, lalu kembali ke sungai.", "en": "Water is held by a weir, drops through a penstock, turns the turbine and generator, then returns to the river."},
    "simpul": [
-    {
-     "k": "bendung",
-     "bentuk": "bendung",
-     "pos": [
-      -11,
-      0
-     ],
-     "nama": {
-      "id": "Bendung",
-      "en": "Weir or dam"
-     },
-     "ket": {
-      "id": "Menahan dan mengarahkan air sungai ke pipa.",
-      "en": "Holds the river and guides water into the pipe."
-     }
-    },
-    {
-     "k": "pipa",
-     "bentuk": "pipa_pesat",
-     "pos": [
-      -5.5,
-      0
-     ],
-     "nama": {
-      "id": "Pipa pesat",
-      "en": "Penstock"
-     },
-     "ket": {
-      "id": "Membawa air turun sehingga tekanannya naik.",
-      "en": "Carries water downhill so its pressure builds up."
-     }
-    },
-    {
-     "k": "turbin",
-     "alat": "turbin-francis",
-     "pos": [
-      1.5,
-      0
-     ],
-     "nama": {
-      "id": "Turbin Francis dan generator",
-      "en": "Francis turbine and generator"
-     },
-     "ket": {
-      "id": "Air bertekanan memutar roda turbin; generator di atasnya membuat listrik.",
-      "en": "Pressurised water spins the runner; the generator above makes power."
-     }
-    },
-    {
-     "k": "gardu",
-     "alat": "trafo-daya",
-     "pos": [
-      8,
-      0
-     ],
-     "nama": {
-      "id": "Trafo gardu",
-      "en": "Substation transformer"
-     },
-     "ket": {
-      "id": "Menaikkan tegangan ke tingkat jaringan.",
-      "en": "Raises the voltage to grid level."
-     }
-    },
-    {
-     "k": "jaringan",
-     "bentuk": "jaringan",
-     "pos": [
-      15,
-      0
-     ],
-     "nama": {
-      "id": "Jaringan listrik",
-      "en": "Power grid"
-     },
-     "ket": {
-      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
-      "en": "The utility network that takes or supplies power."
-     }
-    }
+    {"k": "bendung", "bentuk": "bendung", "pos": [-11, 0], "nama": {"id": "Bendung", "en": "Weir or dam"}, "ket": {"id": "Menahan dan mengarahkan air sungai ke pipa.", "en": "Holds the river and guides water into the pipe."}},
+    {"k": "pipa", "bentuk": "pipa_pesat", "pos": [-5.5, 0], "tinggi": 2.05, "nama": {"id": "Pipa pesat", "en": "Penstock"}, "ket": {"id": "Membawa air turun sehingga tekanannya naik.", "en": "Carries water downhill so its pressure builds up."}},
+    {"k": "turbin", "alat": "turbin-francis", "pos": [1.5, 0], "nama": {"id": "Turbin Francis dan generator", "en": "Francis turbine and generator"}, "ket": {"id": "Air bertekanan memutar roda turbin; generator di atasnya membuat listrik.", "en": "Pressurised water spins the runner; the generator above makes power."}},
+    {"k": "gardu", "alat": "trafo-daya", "pos": [8, 0], "nama": {"id": "Trafo gardu", "en": "Substation transformer"}, "ket": {"id": "Menaikkan tegangan ke tingkat jaringan.", "en": "Raises the voltage to grid level."}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [15, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid"}, "ket": {"id": "Jaringan milik operator listrik yang menerima atau memasok daya.", "en": "The utility network that takes or supplies power."}}
    ],
-   "gedung": [
-    [
-     1.5,
-     0,
-     6,
-     7
-    ]
-   ],
+   "gedung": [[1.5, 0, 6, 7]],
    "alur": [
-    {
-     "dari": "bendung",
-     "ke": "pipa",
-     "jenis": "air",
-     "label": {
-      "id": "Air masuk",
-      "en": "Water intake"
-     }
-    },
-    {
-     "dari": "pipa",
-     "ke": "turbin",
-     "jenis": "air",
-     "label": {
-      "id": "Air bertekanan",
-      "en": "Pressurised water"
-     }
-    },
-    {
-     "dari": "turbin",
-     "ke": "sungai",
-     "jenis": "air",
-     "label": {
-      "id": "Air kembali ke sungai",
-      "en": "Water back to the river"
-     }
-    },
-    {
-     "dari": "turbin",
-     "ke": "gardu",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     },
-     "lewat": [
-      [
-       4,
-       -1.5
-      ],
-      [
-       8,
-       -1.5
-      ]
-     ]
-    },
-    {
-     "dari": "gardu",
-     "ke": "jaringan",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan tinggi",
-      "en": "High voltage"
-     }
-    }
+    {"dari": "bendung", "ke": "pipa", "jenis": "air", "label": {"id": "Air masuk", "en": "Water intake"}, "lewat": [[-10, 0, 2.75], [-7, 0, 2.55]]},
+    {"dari": "pipa", "ke": "turbin", "jenis": "air", "label": {"id": "Air bertekanan", "en": "Pressurised water"}, "lewat": [[-3.5, 0, 1.35], [-0.9, 0, 1.25]]},
+    {"dari": "turbin", "ke": "sungai", "jenis": "air", "label": {"id": "Air kembali ke sungai", "en": "Water back to the river"}},
+    {"dari": "turbin", "ke": "gardu", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[4, -1.5], [8, -1.5]]},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
    ],
-   "titik": {
-    "sungai": [
-     1.5,
-     7
-    ]
-   }
+   "titik": {"sungai": [1.5, 7]},
+   "air": [[1.5, 7.6, 14, 2.4]],
+   "ubah": {"id": "Ketinggian air menjadi tekanan dan gerak, lalu gerak putar, lalu listrik.", "en": "The height of water becomes pressure and motion, then rotation, then electricity.", "zh": "水的落差变成压力和流动，再变成旋转，最后变成电。"},
+   "langkah": [
+    {"teks": {"id": "Bendung menahan air sungai dan menjaga ketinggiannya.", "en": "The weir holds back the river and keeps the water level up.", "zh": "拦水坝挡住河水，保持水位。"}, "sorot": "bendung"},
+    {"teks": {"id": "Pipa pesat mengalirkan air turun dengan tekanan tinggi.", "en": "The penstock carries water down under high pressure.", "zh": "压力钢管把水高压引向下游。"}, "sorot": "pipa"},
+    {"teks": {"id": "Air memutar turbin Francis dan generator, lalu kembali ke sungai.", "en": "Water spins the Francis turbine and generator, then returns to the river.", "zh": "水推动混流式水轮机和发电机，然后回到河里。"}, "sorot": "turbin"},
+    {"teks": {"id": "Gardu menaikkan tegangan listrik dari generator.", "en": "The substation raises the generator voltage.", "zh": "变电站升高发电机电压。"}, "sorot": "gardu"},
+    {"teks": {"id": "Listrik dikirim ke jaringan.", "en": "The power goes to the grid.", "zh": "电能送入电网。"}, "sorot": "jaringan"}
+   ]
   },
   {
    "id": "biogas",
-   "nama": {
-    "id": "Pembangkit biogas",
-    "en": "Biogas plant"
-   },
-   "ringkas": {
-    "id": "Bakteri di digester membuat gas, gasnya dibersihkan, dibakar di mesin yang memutar generator, lalu listrik dibagi lewat panel.",
-    "en": "Bacteria in the digester make gas, the gas is cleaned and burned in an engine that turns a generator, and a panel distributes the power."
-   },
+   "nama": {"id": "Pembangkit biogas", "en": "Biogas plant"},
+   "ringkas": {"id": "Bakteri di digester membuat gas, gasnya dibersihkan, dibakar di mesin yang memutar generator, lalu listrik dibagi lewat panel.", "en": "Bacteria in the digester make gas, the gas is cleaned and burned in an engine that turns a generator, and a panel distributes the power."},
    "simpul": [
-    {
-     "k": "digester",
-     "alat": "digester-biogas",
-     "pos": [
-      -9,
-      0
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Tangki tertutup tempat bakteri mengurai kotoran atau sisa makanan menjadi gas.",
-      "en": "A sealed tank where bacteria turn manure or food waste into gas."
-     }
-    },
-    {
-     "k": "pembersih",
-     "bentuk": "pembersih",
-     "pos": [
-      -2.5,
-      0
-     ],
-     "nama": {
-      "id": "Pembersih gas",
-      "en": "Gas cleaner"
-     },
-     "ket": {
-      "id": "Mengurangi uap air dan hidrogen sulfida yang merusak mesin.",
-      "en": "Removes water vapour and hydrogen sulphide that damage engines."
-     }
-    },
-    {
-     "k": "mesin",
-     "alat": "genset",
-     "pos": [
-      2.5,
-      0
-     ],
-     "nama": {
-      "id": "Mesin gas dan generator",
-      "en": "Gas engine and generator"
-     },
-     "ket": {
-      "id": "Membakar biogas untuk memutar generator. Modelnya memakai genset.",
-      "en": "Burns biogas to turn a generator. Shown with the generator set model."
-     }
-    },
-    {
-     "k": "panel",
-     "alat": "panel-tegangan-menengah",
-     "pos": [
-      7.5,
-      0
-     ],
-     "nama": {
-      "id": "Panel listrik",
-      "en": "Electrical panel"
-     },
-     "ket": {
-      "id": "Membagi dan mengamankan listrik. Modelnya memakai panel tegangan menengah.",
-      "en": "Distributes and protects the power. Shown with the medium voltage switchgear model."
-     }
-    },
-    {
-     "k": "beban",
-     "bentuk": "rumah",
-     "pos": [
-      13,
-      0
-     ],
-     "nama": {
-      "id": "Pemakai listrik",
-      "en": "Power users"
-     },
-     "ket": {
-      "id": "Rumah, kandang, atau pabrik yang memakai listriknya.",
-      "en": "Homes, barns or factories that use the power."
-     }
-    }
+    {"k": "digester", "alat": "digester-biogas", "pos": [-9, 0], "nama": null, "ket": {"id": "Tangki tertutup tempat bakteri mengurai kotoran atau sisa makanan menjadi gas.", "en": "A sealed tank where bacteria turn manure or food waste into gas."}},
+    {"k": "pembersih", "bentuk": "pembersih", "pos": [-2.5, 0], "nama": {"id": "Pembersih gas", "en": "Gas cleaner"}, "ket": {"id": "Mengurangi uap air dan hidrogen sulfida yang merusak mesin.", "en": "Removes water vapour and hydrogen sulphide that damage engines."}},
+    {"k": "mesin", "alat": "genset", "pos": [2.5, 0], "nama": {"id": "Mesin gas dan generator", "en": "Gas engine and generator"}, "ket": {"id": "Membakar biogas untuk memutar generator. Modelnya memakai genset.", "en": "Burns biogas to turn a generator. Shown with the generator set model."}},
+    {"k": "panel", "alat": "panel-tegangan-menengah", "pos": [7.5, 0], "nama": {"id": "Panel listrik", "en": "Electrical panel"}, "ket": {"id": "Membagi dan mengamankan listrik. Modelnya memakai panel tegangan menengah.", "en": "Distributes and protects the power. Shown with the medium voltage switchgear model."}},
+    {"k": "beban", "bentuk": "rumah", "pos": [13, 0], "nama": {"id": "Pemakai listrik", "en": "Power users"}, "ket": {"id": "Rumah, kandang, atau pabrik yang memakai listriknya.", "en": "Homes, barns or factories that use the power."}}
    ],
    "alur": [
-    {
-     "dari": "digester",
-     "ke": "pembersih",
-     "jenis": "gas",
-     "label": {
-      "id": "Biogas kotor",
-      "en": "Raw biogas"
-     }
-    },
-    {
-     "dari": "pembersih",
-     "ke": "mesin",
-     "jenis": "gas",
-     "label": {
-      "id": "Biogas bersih",
-      "en": "Clean biogas"
-     }
-    },
-    {
-     "dari": "mesin",
-     "ke": "panel",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     }
-    },
-    {
-     "dari": "panel",
-     "ke": "beban",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     }
-    }
+    {"dari": "digester", "ke": "pembersih", "jenis": "gas", "label": {"id": "Biogas kotor", "en": "Raw biogas"}},
+    {"dari": "pembersih", "ke": "mesin", "jenis": "gas", "label": {"id": "Biogas bersih", "en": "Clean biogas"}},
+    {"dari": "mesin", "ke": "panel", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "panel", "ke": "beban", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}}
+   ],
+   "ubah": {"id": "Energi kimia dalam kotoran dan sisa organik menjadi gas metana, lalu panas dan gerak, lalu listrik.", "en": "Chemical energy in manure and organic waste becomes methane gas, then heat and motion, then electricity.", "zh": "粪便和有机废弃物中的化学能变成沼气，再变成热和机械运动，最后变成电。"},
+   "langkah": [
+    {"teks": {"id": "Bakteri mengurai kotoran dan sisa organik tanpa udara sehingga keluar biogas.", "en": "Bacteria break down manure and organic waste without air and release biogas.", "zh": "细菌在无氧条件下分解粪便和有机物，产生沼气。"}, "sorot": "digester"},
+    {"teks": {"id": "Gas dibersihkan dari air dan belerang yang merusak mesin.", "en": "Water and sulphur that damage the engine are removed from the gas.", "zh": "去除会损坏发动机的水分和硫。"}, "sorot": "pembersih"},
+    {"teks": {"id": "Mesin gas membakar biogas dan memutar generator.", "en": "The gas engine burns the biogas and turns the generator.", "zh": "燃气发动机燃烧沼气，带动发电机。"}, "sorot": "mesin"},
+    {"teks": {"id": "Panel listrik membagi dan mengamankan aliran.", "en": "The switchboard distributes and protects the power.", "zh": "配电盘分配并保护电路。"}, "sorot": "panel"},
+    {"teks": {"id": "Listrik dipakai rumah dan usaha di sekitarnya.", "en": "Nearby homes and businesses use the power.", "zh": "附近住户和商户用电。"}, "sorot": "beban"}
    ]
   },
   {
    "id": "plts-desa",
-   "nama": {
-    "id": "PLTS desa dengan genset",
-    "en": "Village solar with diesel backup"
-   },
-   "ringkas": {
-    "id": "Di desa tanpa jaringan, modul surya mengisi baterai dan melayani rumah; genset menyala saat matahari dan baterai tidak cukup.",
-    "en": "In a village without a grid, solar modules charge a battery and serve homes; the generator runs when sun and storage fall short."
-   },
+   "nama": {"id": "PLTS desa dengan genset", "en": "Village solar with diesel backup"},
+   "ringkas": {"id": "Di desa tanpa jaringan, modul surya mengisi baterai dan melayani rumah; genset menyala saat matahari dan baterai tidak cukup.", "en": "In a village without a grid, solar modules charge a battery and serve homes; the generator runs when sun and storage fall short."},
    "simpul": [
-    {
-     "k": "modul",
-     "alat": "modul-surya",
-     "pos": [
-      -9,
-      0
-     ],
-     "nama": {
-      "id": "Modul surya",
-      "en": "Solar modules"
-     },
-     "ket": {
-      "id": "Sumber utama listrik pada siang hari.",
-      "en": "The main source of power during the day."
-     },
-     "n": [
-      4,
-      2,
-      1.3,
-      3.2
-     ]
-    },
-    {
-     "k": "inverter",
-     "alat": "inverter-string",
-     "pos": [
-      -3,
-      0
-     ],
-     "nama": {
-      "id": "Inverter",
-      "en": "Inverter"
-     },
-     "ket": {
-      "id": "Mengubah arus searah menjadi arus bolak-balik dan mengatur isi baterai. Modelnya memakai inverter string.",
-      "en": "Converts direct to alternating current and manages the battery. Shown with the string inverter model."
-     }
-    },
-    {
-     "k": "baterai",
-     "alat": "wadah-bess",
-     "pos": [
-      -3,
-      -5
-     ],
-     "nama": {
-      "id": "Baterai",
-      "en": "Battery"
-     },
-     "ket": {
-      "id": "Menyimpan listrik siang untuk malam. Modelnya memakai wadah BESS.",
-      "en": "Stores daytime power for the night. Shown with the BESS container model."
-     },
-     "skala": 0.6
-    },
-    {
-     "k": "genset",
-     "alat": "genset",
-     "pos": [
-      -3,
-      5
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Cadangan saat matahari dan baterai tidak cukup.",
-      "en": "Backup when sun and battery are not enough."
-     }
-    },
-    {
-     "k": "beban",
-     "bentuk": "rumah",
-     "pos": [
-      6,
-      0
-     ],
-     "nama": {
-      "id": "Rumah warga",
-      "en": "Village homes"
-     },
-     "ket": {
-      "id": "Pemakai listrik: lampu, pompa, dan peralatan rumah.",
-      "en": "The users: lights, pumps and household appliances."
-     }
-    }
+    {"k": "modul", "alat": "modul-surya", "pos": [-9, 0], "nama": {"id": "Modul surya", "en": "Solar modules"}, "ket": {"id": "Sumber utama listrik pada siang hari.", "en": "The main source of power during the day."}, "n": [4, 2, 1.3, 3.2]},
+    {"k": "inverter", "alat": "inverter-string", "pos": [-3, 0], "nama": {"id": "Inverter", "en": "Inverter"}, "ket": {"id": "Mengubah arus searah menjadi arus bolak-balik dan mengatur isi baterai. Modelnya memakai inverter string.", "en": "Converts direct to alternating current and manages the battery. Shown with the string inverter model."}},
+    {"k": "baterai", "alat": "wadah-bess", "pos": [-3, -5], "nama": {"id": "Baterai", "en": "Battery"}, "ket": {"id": "Menyimpan listrik siang untuk malam. Modelnya memakai wadah BESS.", "en": "Stores daytime power for the night. Shown with the BESS container model."}, "skala": 0.6},
+    {"k": "genset", "alat": "genset", "pos": [-3, 5], "nama": null, "ket": {"id": "Cadangan saat matahari dan baterai tidak cukup.", "en": "Backup when sun and battery are not enough."}},
+    {"k": "beban", "bentuk": "rumah", "pos": [6, 0], "nama": {"id": "Rumah warga", "en": "Village homes"}, "ket": {"id": "Pemakai listrik: lampu, pompa, dan peralatan rumah.", "en": "The users: lights, pumps and household appliances."}}
    ],
    "alur": [
-    {
-     "dari": "modul",
-     "ke": "inverter",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik DC",
-      "en": "DC power"
-     }
-    },
-    {
-     "dari": "inverter",
-     "ke": "baterai",
-     "label_geser": [3, 0],
-     "jenis": "listrik",
-     "label": {
-      "id": "Isi dan lepas baterai",
-      "en": "Battery charge and discharge"
-     }
-    },
-    {
-     "dari": "genset",
-     "ke": "inverter",
-     "label_geser": [2.8, 2],
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik cadangan",
-      "en": "Backup power"
-     }
-    },
-    {
-     "dari": "inverter",
-     "ke": "beban",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     }
-    }
+    {"dari": "modul", "ke": "inverter", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "inverter", "ke": "baterai", "label_geser": [3, 0], "jenis": "listrik", "label": {"id": "Isi dan lepas baterai", "en": "Battery charge and discharge"}},
+    {"dari": "genset", "ke": "inverter", "label_geser": [2.8, 2], "jenis": "listrik", "label": {"id": "Listrik cadangan", "en": "Backup power"}},
+    {"dari": "inverter", "ke": "beban", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}}
+   ],
+   "ubah": {"id": "Sinar matahari menjadi listrik, disimpan di baterai, dengan genset sebagai cadangan.", "en": "Sunlight becomes electricity, is stored in a battery, with a genset as backup.", "zh": "阳光变成电，存入电池，柴油发电机作备用。"},
+   "langkah": [
+    {"teks": {"id": "Modul mengubah sinar matahari menjadi listrik arus searah.", "en": "The modules turn sunlight into direct current.", "zh": "组件把阳光变成直流电。"}, "sorot": "modul"},
+    {"teks": {"id": "Inverter mengubahnya menjadi arus bolak-balik untuk rumah.", "en": "The inverter turns it into alternating current for homes.", "zh": "逆变器把它变成家用交流电。"}, "sorot": "inverter"},
+    {"teks": {"id": "Kelebihan listrik siang disimpan di baterai untuk malam.", "en": "Surplus daytime power is stored in the battery for the night.", "zh": "白天多余的电存入电池供夜间使用。"}, "sorot": "baterai"},
+    {"teks": {"id": "Saat baterai hampir habis, genset menyala.", "en": "When the battery runs low, the genset starts.", "zh": "电池电量不足时，发电机启动。"}, "sorot": "genset"},
+    {"teks": {"id": "Rumah warga memakai listrik siang dan malam.", "en": "Households use power day and night.", "zh": "村民昼夜都能用电。"}, "sorot": "beban"}
    ]
   },
   {
    "id": "pusat-data",
-   "nama": {
-    "id": "Pusat data berlistrik hijau",
-    "en": "Green powered data centre"
-   },
-   "ringkas": {
-    "id": "Listrik dari jaringan dan surya melewati trafo, panel, dan UPS ke rak server; baterai dan genset menahan saat padam, pendingin membuang panasnya.",
-    "en": "Grid and solar power pass through the transformer, switchgear and UPS to the server racks; battery and generator cover outages, and cooling removes the heat."
-   },
+   "nama": {"id": "Pusat data berlistrik hijau", "en": "Green powered data centre"},
+   "ringkas": {"id": "Listrik dari jaringan dan surya melewati trafo, panel, dan UPS ke rak server; baterai dan genset menahan saat padam, pendingin membuang panasnya.", "en": "Grid and solar power pass through the transformer, switchgear and UPS to the server racks; battery and generator cover outages, and cooling removes the heat."},
    "simpul": [
-    {
-     "k": "jaringan",
-     "bentuk": "jaringan",
-     "pos": [
-      -13,
-      -3
-     ],
-     "nama": {
-      "id": "Jaringan listrik",
-      "en": "Power grid"
-     },
-     "ket": {
-      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
-      "en": "The utility network that takes or supplies power."
-     }
-    },
-    {
-     "k": "surya",
-     "alat": "modul-surya",
-     "pos": [
-      -12,
-      4
-     ],
-     "nama": {
-      "id": "Modul surya",
-      "en": "Solar modules"
-     },
-     "ket": {
-      "id": "Menambah pasokan listrik pada siang hari. Inverternya tidak digambar.",
-      "en": "Adds supply during the day. Its inverter is not drawn."
-     },
-     "n": [
-      3,
-      2,
-      1.3,
-      3.2
-     ]
-    },
-    {
-     "k": "trafo",
-     "alat": "trafo-daya",
-     "pos": [
-      -6,
-      0
-     ],
-     "nama": {
-      "id": "Trafo",
-      "en": "Transformer"
-     },
-     "ket": {
-      "id": "Menurunkan tegangan masuk.",
-      "en": "Steps the incoming voltage down."
-     },
-     "skala": 0.7
-    },
-    {
-     "k": "panel",
-     "alat": "panel-tegangan-menengah",
-     "pos": [
-      -1,
-      0
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Membagi daya ke UPS dan pendingin, dan memilih sumber saat padam.",
-      "en": "Feeds the UPS and cooling, and switches sources during an outage."
-     }
-    },
-    {
-     "k": "genset",
-     "alat": "genset",
-     "pos": [
-      -1,
-      6
-     ],
-     "nama": null,
-     "ket": {
-      "id": "Mengambil alih bila jaringan padam lama.",
-      "en": "Takes over if the grid stays down."
-     }
-    },
-    {
-     "k": "ups",
-     "bentuk": "ups",
-     "pos": [
-      3.5,
-      0
-     ],
-     "nama": {
-      "id": "UPS",
-      "en": "UPS"
-     },
-     "ket": {
-      "id": "Menjaga server tetap menyala tanpa jeda sampai genset siap.",
-      "en": "Keeps servers running without a break until the generator is ready."
-     }
-    },
-    {
-     "k": "baterai",
-     "alat": "wadah-bess",
-     "pos": [
-      3.5,
-      6
-     ],
-     "nama": {
-      "id": "Baterai",
-      "en": "Battery"
-     },
-     "ket": {
-      "id": "Cadangan daya untuk UPS. Modelnya memakai wadah BESS.",
-      "en": "Stored energy behind the UPS. Shown with the BESS container model."
-     },
-     "skala": 0.6
-    },
-    {
-     "k": "rak",
-     "bentuk": "rak",
-     "pos": [
-      9,
-      0
-     ],
-     "nama": {
-      "id": "Rak server",
-      "en": "Server racks"
-     },
-     "ket": {
-      "id": "Komputer yang memakai listrik dan mengeluarkan panas.",
-      "en": "The computers that use the power and give off heat."
-     }
-    },
-    {
-     "k": "pendingin",
-     "bentuk": "pendingin",
-     "pos": [
-      9,
-      -6
-     ],
-     "nama": {
-      "id": "Pendingin",
-      "en": "Cooling plant"
-     },
-     "ket": {
-      "id": "Memompa air dingin ke ruang server dan membuang panas ke luar.",
-      "en": "Pumps cool water to the server hall and rejects the heat outdoors."
-     }
-    }
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [-13, -3], "nama": {"id": "Jaringan listrik", "en": "Power grid"}, "ket": {"id": "Jaringan milik operator listrik yang menerima atau memasok daya.", "en": "The utility network that takes or supplies power."}},
+    {"k": "surya", "alat": "modul-surya", "pos": [-12, 4], "nama": {"id": "Modul surya", "en": "Solar modules"}, "ket": {"id": "Menambah pasokan listrik pada siang hari. Inverternya tidak digambar.", "en": "Adds supply during the day. Its inverter is not drawn."}, "n": [3, 2, 1.3, 3.2]},
+    {"k": "inverter", "alat": "inverter-string", "pos": [-8, 4], "skala": 1.8, "nama": {"id": "Inverter surya", "en": "Solar inverter"}, "ket": {"id": "Mengubah arus searah dari modul menjadi arus bolak-balik.", "en": "Converts the direct current from the modules into alternating current."}},
+    {"k": "trafo", "alat": "trafo-daya", "pos": [-6, 0], "nama": {"id": "Trafo", "en": "Transformer"}, "ket": {"id": "Menurunkan tegangan masuk.", "en": "Steps the incoming voltage down."}, "skala": 0.7},
+    {"k": "panel", "alat": "panel-tegangan-menengah", "pos": [-1, 0], "nama": null, "ket": {"id": "Membagi daya ke UPS dan pendingin, dan memilih sumber saat padam.", "en": "Feeds the UPS and cooling, and switches sources during an outage."}},
+    {"k": "genset", "alat": "genset", "pos": [-1, 6], "nama": null, "ket": {"id": "Mengambil alih bila jaringan padam lama.", "en": "Takes over if the grid stays down."}},
+    {"k": "ups", "bentuk": "ups", "pos": [3.5, 0], "nama": {"id": "UPS", "en": "UPS"}, "ket": {"id": "Menjaga server tetap menyala tanpa jeda sampai genset siap.", "en": "Keeps servers running without a break until the generator is ready."}},
+    {"k": "baterai", "alat": "wadah-bess", "pos": [3.5, 6], "nama": {"id": "Baterai", "en": "Battery"}, "ket": {"id": "Cadangan daya untuk UPS. Modelnya memakai wadah BESS.", "en": "Stored energy behind the UPS. Shown with the BESS container model."}, "skala": 0.6},
+    {"k": "rak", "bentuk": "rak", "pos": [9, 0], "nama": {"id": "Rak server", "en": "Server racks"}, "ket": {"id": "Komputer yang memakai listrik dan mengeluarkan panas.", "en": "The computers that use the power and give off heat."}},
+    {"k": "pendingin", "bentuk": "pendingin", "pos": [9, -6], "nama": {"id": "Pendingin", "en": "Cooling plant"}, "ket": {"id": "Memompa air dingin ke ruang server dan membuang panas ke luar.", "en": "Pumps cool water to the server hall and rejects the heat outdoors."}}
    ],
-   "gedung": [
-    [
-     6.5,
-     -0.5,
-     10,
-     7
-    ]
+   "gedung": [[6.5, -0.5, 10, 7]],
+   "alur": [
+    {"dari": "jaringan", "ke": "trafo", "label_geser": [-2.4, 0.4], "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}, "lewat": [[-9, -3], [-9, 0]]},
+    {"dari": "surya", "ke": "inverter", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "inverter", "ke": "panel", "label_geser": [-1.6, 1.4], "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[-3, 4], [-3, 0.8]]},
+    {"dari": "trafo", "ke": "panel", "jenis": "listrik", "label": {"id": "Tegangan menengah", "en": "Medium voltage"}},
+    {"dari": "genset", "ke": "panel", "label_geser": [2.6, 0], "jenis": "listrik", "label": {"id": "Listrik cadangan", "en": "Backup power"}},
+    {"dari": "panel", "ke": "ups", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "baterai", "ke": "ups", "label_geser": [2.8, 1.8], "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "ups", "ke": "rak", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "panel", "ke": "pendingin", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[-1, -6]]},
+    {"dari": "pendingin", "ke": "rak", "jenis": "air", "label": {"id": "Air dingin", "en": "Cool water"}, "lewat": [[6.4, -6], [6.4, 0]]},
+    {"dari": "rak", "ke": "pendingin", "jenis": "panas", "label": {"id": "Air hangat", "en": "Warm water"}, "lewat": [[11.8, 0], [11.8, -6]]}
+   ],
+   "ubah": {"id": "Listrik dari jaringan dan surya dipakai server, lalu keluar lagi sebagai panas yang harus dibuang.", "en": "Power from the grid and solar runs the servers and leaves again as heat that must be removed.", "zh": "电网和光伏的电供服务器使用，最终变成必须排走的热量。"},
+   "langkah": [
+    {"teks": {"id": "Pasokan utama datang dari jaringan listrik dan diturunkan tegangannya di trafo.", "en": "The main supply comes from the grid and is stepped down by the transformer.", "zh": "主电源来自电网，经变压器降压。"}, "sorot": "jaringan"},
+    {"teks": {"id": "Modul surya menambah pasokan pada siang hari lewat inverter.", "en": "Solar modules add supply during the day.", "zh": "白天光伏组件补充供电。"}, "sorot": "surya"},
+    {"teks": {"id": "UPS dan baterai menjaga server tetap hidup saat pasokan terputus.", "en": "The UPS and battery keep the servers running when supply is cut.", "zh": "停电时不间断电源和电池维持服务器运行。"}, "sorot": "ups"},
+    {"teks": {"id": "Genset mengambil alih bila gangguan berlangsung lama.", "en": "The genset takes over if the outage lasts.", "zh": "停电时间长时由发电机接替。"}, "sorot": "genset"},
+    {"teks": {"id": "Server memakai listrik dan melepaskan panas.", "en": "The servers use the power and give off heat.", "zh": "服务器耗电并放出热量。"}, "sorot": "rak"},
+    {"teks": {"id": "Pendingin membuang panas itu dengan putaran air dingin.", "en": "The cooling unit removes the heat with a chilled water loop.", "zh": "冷却装置通过冷水循环带走热量。"}, "sorot": "pendingin"}
+   ]
+  },
+  {
+   "id": "plts-atap",
+   "nama": {"id": "PLTS atap rumah", "en": "Rooftop solar home", "zh": "屋顶光伏"},
+   "ringkas": {"id": "Modul di atap membuat listrik untuk rumah sendiri. Selisihnya dengan jaringan dicatat meter.", "en": "Modules on the roof power the house. A meter records the exchange with the grid.", "zh": "屋顶组件为自家供电，与电网的电量往来由电表记录。"},
+   "simpul": [
+    {"k": "modul", "bentuk": "rumah_atap", "pos": [-8, 0], "nama": {"id": "Modul surya di atap", "en": "Solar modules on the roof", "zh": "屋顶光伏组件"}, "ket": {"id": "Sepuluh modul mengubah cahaya matahari menjadi listrik arus searah.", "en": "Ten modules turn sunlight into direct current.", "zh": "十块组件把阳光变成直流电。"}},
+    {"k": "inverter", "alat": "inverter-string", "pos": [-2.8, 0], "nama": {"id": "Inverter", "en": "Inverter", "zh": "逆变器"}, "ket": {"id": "Mengubah arus searah menjadi arus bolak-balik yang dipakai alat rumah.", "en": "Converts direct current into the alternating current that appliances use.", "zh": "把直流电变成家电使用的交流电。"}, "skala": 1.8},
+    {"k": "kotak", "bentuk": "kotak_listrik", "pos": [0.8, 0], "nama": {"id": "Kotak listrik rumah", "en": "Home breaker box", "zh": "家用配电箱"}, "ket": {"id": "Membagi listrik ke tiap sirkuit dan memutus bila ada gangguan.", "en": "Splits power into circuits and trips on a fault.", "zh": "把电分到各回路，故障时跳闸。"}},
+    {"k": "beban", "bentuk": "peralatan", "pos": [0.8, -4.5], "nama": {"id": "Alat di rumah", "en": "Household appliances", "zh": "家用电器"}, "ket": {"id": "Kulkas, televisi, lampu, dan alat lain.", "en": "Fridge, television, lamps and other appliances.", "zh": "冰箱、电视、灯具等。"}},
+    {"k": "meter", "bentuk": "meter", "pos": [4.4, 0], "nama": {"id": "Meter kWh", "en": "kWh meter", "zh": "电能表"}, "ket": {"id": "Mencatat listrik yang diambil dari jaringan dan yang dikirim ke jaringan.", "en": "Records power taken from and sent to the grid.", "zh": "记录从电网取用和送入电网的电量。"}},
+    {"k": "jaringan", "bentuk": "tiang", "pos": [8.6, 0], "nama": {"id": "Tiang jaringan", "en": "Utility pole", "zh": "电线杆"}, "ket": {"id": "Memasok rumah pada malam hari dan saat mendung.", "en": "Supplies the house at night and in cloudy weather.", "zh": "夜间和阴天为房屋供电。"}}
    ],
    "alur": [
-    {
-     "dari": "jaringan",
-     "ke": "trafo",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan tinggi",
-      "en": "High voltage"
-     },
-     "lewat": [
-      [
-       -9,
-       -3
-      ],
-      [
-       -9,
-       0
-      ]
-     ]
-    },
-    {
-     "dari": "surya",
-     "ke": "panel",
-     "label_geser": [-2.6, 1.4],
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC lewat inverter",
-      "en": "AC power via inverter"
-     },
-     "lewat": [
-      [
-       -8,
-       4
-      ],
-      [
-       -3,
-       4
-      ],
-      [
-       -3,
-       0.8
-      ]
-     ]
-    },
-    {
-     "dari": "trafo",
-     "ke": "panel",
-     "jenis": "listrik",
-     "label": {
-      "id": "Tegangan menengah",
-      "en": "Medium voltage"
-     }
-    },
-    {
-     "dari": "genset",
-     "ke": "panel",
-     "label_geser": [2.6, 0],
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik cadangan",
-      "en": "Backup power"
-     }
-    },
-    {
-     "dari": "panel",
-     "ke": "ups",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     }
-    },
-    {
-     "dari": "baterai",
-     "ke": "ups",
-     "label_geser": [2.8, 1.8],
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik DC",
-      "en": "DC power"
-     }
-    },
-    {
-     "dari": "ups",
-     "ke": "rak",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     }
-    },
-    {
-     "dari": "panel",
-     "ke": "pendingin",
-     "jenis": "listrik",
-     "label": {
-      "id": "Listrik AC",
-      "en": "AC power"
-     },
-     "lewat": [
-      [
-       -1,
-       -6
-      ]
-     ]
-    },
-    {
-     "dari": "pendingin",
-     "ke": "rak",
-     "jenis": "air",
-     "label": {
-      "id": "Air dingin",
-      "en": "Cool water"
-     },
-     "lewat": [
-      [
-       6.4,
-       -6
-      ],
-      [
-       6.4,
-       0
-      ]
-     ]
-    },
-    {
-     "dari": "rak",
-     "ke": "pendingin",
-     "jenis": "panas",
-     "label": {
-      "id": "Air hangat",
-      "en": "Warm water"
-     },
-     "lewat": [
-      [
-       11.8,
-       0
-      ],
-      [
-       11.8,
-       -6
-      ]
-     ]
-    }
+    {"dari": "modul", "ke": "inverter", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "inverter", "ke": "kotak", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "kotak", "ke": "beban", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "kotak", "ke": "meter", "jenis": "listrik", "label": {"id": "Kelebihan atau kekurangan", "en": "Surplus or shortfall"}},
+    {"dari": "meter", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}}
+   ],
+   "ubah": {"id": "Sinar matahari menjadi listrik arus searah, lalu listrik arus bolak-balik yang dipakai di rumah.", "en": "Sunlight becomes direct current, then the alternating current used at home.", "zh": "阳光变成直流电，再变成家用交流电。"},
+   "langkah": [
+    {"teks": {"id": "Cahaya matahari mengenai modul di atap dan menghasilkan arus searah.", "en": "Sunlight hits the roof modules and produces direct current.", "zh": "阳光照到屋顶组件上，产生直流电。"}, "sorot": "modul"},
+    {"teks": {"id": "Inverter mengubahnya menjadi arus bolak-balik.", "en": "The inverter turns it into alternating current.", "zh": "逆变器把它变成交流电。"}, "sorot": "inverter"},
+    {"teks": {"id": "Kotak listrik rumah membagi aliran ke tiap ruangan.", "en": "The breaker box sends power to each room.", "zh": "配电箱把电送到各房间。"}, "sorot": "kotak"},
+    {"teks": {"id": "Alat di rumah memakai listrik dari atap lebih dulu.", "en": "Appliances use the rooftop power first.", "zh": "家电优先使用屋顶发的电。"}, "sorot": "beban"},
+    {"teks": {"id": "Meter mencatat kelebihan yang keluar dan kekurangan yang diambil.", "en": "The meter records surplus sent out and shortfall taken in.", "zh": "电表记录送出的余电和取用的缺口。"}, "sorot": "meter"},
+    {"teks": {"id": "Pada malam hari rumah mengambil listrik dari jaringan.", "en": "At night the house draws power from the grid.", "zh": "夜间房屋从电网取电。"}, "sorot": "jaringan"}
+   ]
+  },
+  {
+   "id": "plts-terapung",
+   "nama": {"id": "PLTS terapung", "en": "Floating solar", "zh": "水上漂浮光伏"},
+   "ringkas": {"id": "Modul surya dipasang di atas pelampung di waduk, ditambat dengan jangkar, lalu listriknya dibawa ke darat.", "en": "Solar modules sit on floats on a reservoir, held by moorings, and the power is brought ashore.", "zh": "光伏组件架在水库的浮体上，用锚固定，电力送到岸上。"},
+   "air": [[-8, 0, 13, 12]],
+   "simpul": [
+    {"k": "apung", "bentuk": "terapung", "pos": [-9, 0], "nama": {"id": "Modul di atas pelampung", "en": "Modules on floats", "zh": "浮体上的组件"}, "ket": {"id": "Modul mengubah cahaya menjadi listrik. Pelampung menahannya di air dan jangkar menjaga posisinya.", "en": "Modules turn light into power. Floats hold them up and moorings keep them in place.", "zh": "组件把光变成电，浮体托住组件，锚固定位置。"}},
+    {"k": "penggabung", "bentuk": "penggabung", "pos": [-3, 0], "nama": {"id": "Kotak penggabung", "en": "Combiner box", "zh": "汇流箱"}, "ket": {"id": "Menyatukan kabel dari banyak deretan modul.", "en": "Joins the cables from many module strings.", "zh": "合并多串组件的电缆。"}},
+    {"k": "inverter", "alat": "inverter-string", "pos": [1, 0], "nama": {"id": "Inverter di darat", "en": "Onshore inverter", "zh": "岸上逆变器"}, "ket": {"id": "Mengubah arus searah menjadi arus bolak-balik.", "en": "Converts direct current into alternating current.", "zh": "把直流电变成交流电。"}, "skala": 1.8},
+    {"k": "gardu", "alat": "trafo-daya", "skala": 0.65, "pos": [6, 0], "nama": {"id": "Trafo gardu", "en": "Substation transformer", "zh": "升压变压器"}, "ket": {"id": "Menaikkan tegangan sebelum listrik masuk jaringan.", "en": "Raises the voltage before the power enters the grid.", "zh": "送入电网前升高电压。"}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [12, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid", "zh": "电网"}, "ket": {"id": "Jaringan milik operator listrik yang meneruskan daya ke pemakai.", "en": "The utility network that carries power to users.", "zh": "把电力输送给用户的公共电网。"}}
+   ],
+   "alur": [
+    {"dari": "apung", "ke": "penggabung", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "penggabung", "ke": "inverter", "jenis": "listrik", "label": {"id": "Kabel ke darat", "en": "Cable to shore"}},
+    {"dari": "inverter", "ke": "gardu", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
+   ],
+   "ubah": {"id": "Sinar matahari menjadi listrik arus searah, lalu listrik arus bolak-balik.", "en": "Sunlight becomes direct current, then alternating current.", "zh": "阳光变成直流电，再变成交流电。"},
+   "langkah": [
+    {"teks": {"id": "Modul di atas pelampung menerima cahaya matahari dan menghasilkan arus searah.", "en": "Modules on floats catch sunlight and produce direct current.", "zh": "浮体上的组件接收阳光，产生直流电。"}, "sorot": "apung"},
+    {"teks": {"id": "Tali jangkar menahan susunan agar tidak hanyut saat angin dan muka air berubah.", "en": "Mooring lines stop the array drifting when wind and water level change.", "zh": "锚索防止阵列在风和水位变化时漂移。"}, "sorot": "apung"},
+    {"teks": {"id": "Kabel dari tiap deretan disatukan lalu dibawa ke darat.", "en": "Cables from each row are joined and run ashore.", "zh": "各排电缆汇合后引到岸上。"}, "sorot": "penggabung"},
+    {"teks": {"id": "Inverter di darat mengubahnya menjadi arus bolak-balik.", "en": "The onshore inverter turns it into alternating current.", "zh": "岸上逆变器把它变成交流电。"}, "sorot": "inverter"},
+    {"teks": {"id": "Trafo menaikkan tegangan untuk dikirim.", "en": "The transformer raises the voltage for transmission.", "zh": "变压器升压以便输送。"}, "sorot": "gardu"},
+    {"teks": {"id": "Listrik masuk ke jaringan.", "en": "The power enters the grid.", "zh": "电能进入电网。"}, "sorot": "jaringan"}
+   ]
+  },
+  {
+   "id": "pltmh",
+   "nama": {"id": "PLTMH (mikrohidro)", "en": "Micro hydro", "zh": "微型水电站"},
+   "ringkas": {"id": "Sebagian air sungai dibelokkan, dijatuhkan lewat pipa untuk memutar turbin kecil, lalu dikembalikan ke sungai.", "en": "Part of a stream is diverted, dropped through a pipe to spin a small turbine, then returned to the river.", "zh": "引部分溪水经管道下落推动小水轮机，再放回河中。"},
+   "titik": {"sungai": [3, 6]},
+   "air": [[-6, 6, 19, 2.4], [-13, 2, 2.4, 6]],
+   "simpul": [
+    {"k": "bendung", "bentuk": "bendung_kecil", "pos": [-13, 0], "nama": {"id": "Bendung dan pintu ambil", "en": "Weir and intake", "zh": "拦水堰和进水口"}, "ket": {"id": "Bendung rendah membelokkan sebagian air sungai lewat saringan.", "en": "A low weir diverts part of the stream through a screen.", "zh": "低堰把部分溪水经拦污栅引走。"}},
+    {"k": "pengendap", "bentuk": "bak_pengendap", "pos": [-9, 0], "nama": {"id": "Bak pengendap", "en": "Settling basin", "zh": "沉沙池"}, "ket": {"id": "Air diperlambat supaya pasir dan kerikil mengendap.", "en": "Water slows so sand and gravel settle.", "zh": "水流减缓，泥沙沉淀。"}},
+    {"k": "penenang", "bentuk": "bak_penenang", "pos": [-4.6, 0], "nama": {"id": "Bak penenang", "en": "Forebay tank", "zh": "压力前池"}, "ket": {"id": "Menampung air di atas bukit dan menyaring sampah sebelum masuk pipa.", "en": "Holds water uphill and screens debris before the pipe.", "zh": "在高处蓄水，进管前拦住杂物。"}, "tinggi": 3},
+    {"k": "pipa", "bentuk": "pipa_miring", "pos": [-1, 0], "nama": {"id": "Pipa pesat", "en": "Penstock", "zh": "压力管道"}, "ket": {"id": "Membawa air turun sehingga tekanannya naik.", "en": "Carries water downhill so its pressure builds.", "zh": "引水下山，水压升高。"}, "tinggi": 2},
+    {"k": "turbin", "bentuk": "rumah_turbin", "pos": [3, 0], "nama": {"id": "Turbin arus silang dan generator", "en": "Crossflow turbine and generator", "zh": "双击式水轮机和发电机"}, "ket": {"id": "Air memukul sudu turbin, sabuk memutar generator.", "en": "Water strikes the turbine blades and a belt drives the generator.", "zh": "水冲击水轮叶片，皮带带动发电机。"}},
+    {"k": "beban", "bentuk": "rumah", "pos": [10, 0], "nama": {"id": "Rumah warga", "en": "Village homes", "zh": "村民住房"}, "ket": {"id": "Listrik disalurkan lewat kabel desa.", "en": "Power reaches homes over village lines.", "zh": "电力经村内线路送到各户。"}}
+   ],
+   "alur": [
+    {"dari": "bendung", "ke": "pengendap", "jenis": "air", "label": {"id": "Air sungai", "en": "River water"}},
+    {"dari": "pengendap", "ke": "penenang", "jenis": "air", "label": {"id": "Air bersih", "en": "Settled water"}, "lewat": [[-7.4, 0]]},
+    {"dari": "penenang", "ke": "pipa", "jenis": "air", "label": {"id": "Air turun", "en": "Falling water"}, "lewat": [[-3.2, 0, 3]]},
+    {"dari": "pipa", "ke": "turbin", "jenis": "air", "label": {"id": "Air bertekanan", "en": "Pressurised water"}, "lewat": [[0.8, 0, 1.3]]},
+    {"dari": "turbin", "ke": "sungai", "jenis": "air", "label": {"id": "Kembali ke sungai", "en": "Back to the river"}, "lewat": [[3, 3]]},
+    {"dari": "turbin", "ke": "beban", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}}
+   ],
+   "ubah": {"id": "Ketinggian air menjadi tekanan, lalu gerak putar, lalu listrik.", "en": "The height of water becomes pressure, then rotation, then electricity.", "zh": "水的落差变成压力，再变成旋转，最后变成电。"},
+   "langkah": [
+    {"teks": {"id": "Bendung rendah membelokkan sebagian air sungai.", "en": "A low weir diverts part of the stream.", "zh": "低堰引走部分溪水。"}, "sorot": "bendung"},
+    {"teks": {"id": "Pasir dan kerikil diendapkan supaya turbin tidak cepat aus.", "en": "Sand and gravel settle so the turbine wears slowly.", "zh": "沉淀泥沙，减少水轮机磨损。"}, "sorot": "pengendap"},
+    {"teks": {"id": "Bak penenang menjaga pipa selalu penuh.", "en": "The forebay keeps the pipe full.", "zh": "前池保证管道满水。"}, "sorot": "penenang"},
+    {"teks": {"id": "Air jatuh lewat pipa pesat dan tekanannya naik.", "en": "Water drops through the penstock and gains pressure.", "zh": "水经压力管下落，压力升高。"}, "sorot": "pipa"},
+    {"teks": {"id": "Air memutar turbin dan generator, lalu kembali ke sungai.", "en": "Water spins the turbine and generator, then returns to the river.", "zh": "水推动水轮机和发电机后回到河里。"}, "sorot": "turbin"},
+    {"teks": {"id": "Listrik mengalir ke rumah warga.", "en": "Power flows to village homes.", "zh": "电力送到村民家中。"}, "sorot": "beban"}
+   ]
+  },
+  {
+   "id": "pltbm",
+   "nama": {"id": "PLTBm (biomassa)", "en": "Biomass power plant", "zh": "生物质电厂"},
+   "ringkas": {"id": "Serpih kayu dan sisa panen dibakar untuk membuat uap yang memutar turbin.", "en": "Wood chips and crop residue are burned to make steam that spins a turbine.", "zh": "燃烧木片和农业剩余物产生蒸汽，推动汽轮机。"},
+   "simpul": [
+    {"k": "gudang", "bentuk": "gudang_biomassa", "pos": [-12, 0], "nama": {"id": "Gudang bahan bakar", "en": "Fuel store", "zh": "燃料仓"}, "ket": {"id": "Menyimpan serpih kayu, batang, dan sisa panen agar tetap kering.", "en": "Keeps wood chips, logs and crop residue dry.", "zh": "存放木片、木材和农业剩余物并保持干燥。"}},
+    {"k": "ketel", "bentuk": "ketel", "pos": [-5, 0], "nama": {"id": "Tungku dan ketel", "en": "Furnace and boiler", "zh": "炉膛和锅炉"}, "ket": {"id": "Bahan dibakar di tungku, panasnya mendidihkan air di dalam ketel.", "en": "Fuel burns in the furnace and the heat boils water in the boiler.", "zh": "燃料在炉膛燃烧，热量把锅炉里的水烧开。"}},
+    {"k": "turbin", "bentuk": "turbin_uap", "pos": [1.5, 0], "nama": {"id": "Turbin uap dan generator", "en": "Steam turbine and generator", "zh": "汽轮发电机"}, "ket": {"id": "Uap bertekanan memutar turbin yang menggerakkan generator.", "en": "Pressurised steam spins the turbine that drives the generator.", "zh": "高压蒸汽推动汽轮机带动发电机。"}},
+    {"k": "kondensor", "bentuk": "kondensor", "pos": [1.5, -5], "nama": {"id": "Kondensor", "en": "Condenser", "zh": "凝汽器"}, "ket": {"id": "Mendinginkan uap bekas menjadi air, lalu air itu dipompa kembali ke ketel.", "en": "Cools used steam into water, which is pumped back to the boiler.", "zh": "把乏汽冷却成水，再泵回锅炉。"}},
+    {"k": "penyaring", "bentuk": "penyaring", "nomor": [-0.9, 4.3], "pos": [-5, -6], "nama": {"id": "Penyaring gas buang dan cerobong", "en": "Flue gas filter and stack", "zh": "烟气净化器和烟囱"}, "ket": {"id": "Menangkap debu dan zat berbahaya sebelum gas keluar lewat cerobong.", "en": "Captures dust and harmful substances before the gas leaves the stack.", "zh": "在烟气排出烟囱前捕集粉尘和有害物质。"}},
+    {"k": "gardu", "alat": "trafo-daya", "pos": [8, 0], "nama": {"id": "Trafo gardu", "en": "Substation transformer", "zh": "升压变压器"}, "ket": {"id": "Menaikkan tegangan sebelum listrik masuk jaringan.", "en": "Raises the voltage before the power enters the grid.", "zh": "送入电网前升高电压。"}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [14, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid", "zh": "电网"}, "ket": {"id": "Jaringan milik operator listrik yang meneruskan daya ke pemakai.", "en": "The utility network that carries power to users.", "zh": "把电力输送给用户的公共电网。"}}
+   ],
+   "alur": [
+    {"dari": "gudang", "ke": "ketel", "jenis": "bahan", "label": {"id": "Bahan bakar", "en": "Fuel"}},
+    {"dari": "ketel", "ke": "turbin", "jenis": "uap", "label": {"id": "Uap", "en": "Steam"}},
+    {"dari": "turbin", "ke": "kondensor", "jenis": "uap", "label": {"id": "Uap bekas", "en": "Used steam"}},
+    {"dari": "kondensor", "ke": "ketel", "jenis": "air", "label": {"id": "Air kembali", "en": "Return water"}, "lewat": [[-2.6, -5], [-2.6, -1]]},
+    {"dari": "ketel", "ke": "penyaring", "label_geser": [-2.8, 0], "jenis": "gas", "label": {"id": "Gas buang", "en": "Flue gas"}},
+    {"dari": "turbin", "ke": "gardu", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[3.5, 2.4], [8, 2.4]]},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
+   ],
+   "ubah": {"id": "Energi kimia dalam biomassa menjadi panas, lalu tekanan uap, lalu gerak putar, lalu listrik.", "en": "Chemical energy in biomass becomes heat, then steam pressure, then rotation, then electricity.", "zh": "生物质中的化学能变成热，再变成蒸汽压力和旋转，最后变成电。"},
+   "langkah": [
+    {"teks": {"id": "Serpih kayu dan sisa panen dikirim dari gudang ke tungku.", "en": "Wood chips and residue move from the store to the furnace.", "zh": "木片和剩余物从燃料仓送入炉膛。"}, "sorot": "gudang"},
+    {"teks": {"id": "Api memanaskan air di ketel sampai menjadi uap bertekanan.", "en": "The fire heats water in the boiler into pressurised steam.", "zh": "炉火把锅炉水变成高压蒸汽。"}, "sorot": "ketel"},
+    {"teks": {"id": "Uap memutar turbin dan generator.", "en": "Steam spins the turbine and generator.", "zh": "蒸汽推动汽轮发电机。"}, "sorot": "turbin"},
+    {"teks": {"id": "Uap bekas didinginkan menjadi air lalu dipakai lagi.", "en": "Used steam is cooled into water and reused.", "zh": "乏汽冷却成水后循环使用。"}, "sorot": "kondensor"},
+    {"teks": {"id": "Gas buang disaring dari debu sebelum keluar cerobong.", "en": "Flue gas is filtered of dust before leaving the stack.", "zh": "烟气除尘后经烟囱排出。"}, "sorot": "penyaring"},
+    {"teks": {"id": "Listrik dinaikkan tegangannya dan masuk jaringan.", "en": "The power is stepped up and enters the grid.", "zh": "电能升压后送入电网。"}, "sorot": "gardu"}
+   ]
+  },
+  {
+   "id": "psel",
+   "nama": {"id": "PSEL (listrik dari sampah kota)", "en": "Waste to energy plant", "zh": "垃圾发电厂"},
+   "ringkas": {"id": "Sampah kota dibakar pada suhu tinggi untuk membuat uap. Gas buangnya disaring dan abunya ditampung.", "en": "City waste is burned at high temperature to make steam. The flue gas is filtered and the ash collected.", "zh": "城市垃圾高温焚烧产生蒸汽，烟气经过净化，灰渣收集处理。"},
+   "simpul": [
+    {"k": "bunker", "bentuk": "bunker_sampah", "pos": [-12, 0], "nama": {"id": "Bak penerima sampah", "en": "Waste bunker", "zh": "垃圾仓"}, "ket": {"id": "Truk menuang sampah ke bak, derek mencapit dan mencampurnya.", "en": "Trucks tip waste into the pit and a crane grabs and mixes it.", "zh": "卡车把垃圾倒入仓内，抓斗吊抓取混合。"}},
+    {"k": "ketel", "bentuk": "ketel", "pos": [-5, 0], "nama": {"id": "Tungku dan ketel", "en": "Incinerator and boiler", "zh": "焚烧炉和锅炉"}, "ket": {"id": "Sampah dibakar di atas kisi bergerak, panasnya membuat uap.", "en": "Waste burns on a moving grate and the heat makes steam.", "zh": "垃圾在移动炉排上燃烧，热量产生蒸汽。"}},
+    {"k": "turbin", "bentuk": "turbin_uap", "pos": [1.5, 0], "nama": {"id": "Turbin uap dan generator", "en": "Steam turbine and generator", "zh": "汽轮发电机"}, "ket": {"id": "Uap bertekanan memutar turbin yang menggerakkan generator.", "en": "Pressurised steam spins the turbine that drives the generator.", "zh": "高压蒸汽推动汽轮机带动发电机。"}},
+    {"k": "kondensor", "bentuk": "kondensor", "pos": [1.5, -5], "nama": {"id": "Kondensor", "en": "Condenser", "zh": "凝汽器"}, "ket": {"id": "Mendinginkan uap bekas menjadi air, lalu air itu dipompa kembali ke ketel.", "en": "Cools used steam into water, which is pumped back to the boiler.", "zh": "把乏汽冷却成水，再泵回锅炉。"}},
+    {"k": "penyaring", "bentuk": "penyaring", "nomor": [-0.9, 4.3], "pos": [-5, -6], "nama": {"id": "Penyaring gas buang dan cerobong", "en": "Flue gas filter and stack", "zh": "烟气净化器和烟囱"}, "ket": {"id": "Menangkap debu dan zat berbahaya sebelum gas keluar lewat cerobong.", "en": "Captures dust and harmful substances before the gas leaves the stack.", "zh": "在烟气排出烟囱前捕集粉尘和有害物质。"}},
+    {"k": "abu", "bentuk": "abu", "pos": [-5, 5], "nama": {"id": "Penampung abu", "en": "Ash pit", "zh": "灰渣池"}, "ket": {"id": "Abu sisa bakar ditampung untuk diolah atau ditimbun dengan aman.", "en": "Ash is collected for treatment or safe disposal.", "zh": "收集灰渣，处理或安全填埋。"}},
+    {"k": "gardu", "alat": "trafo-daya", "pos": [8, 0], "nama": {"id": "Trafo gardu", "en": "Substation transformer", "zh": "升压变压器"}, "ket": {"id": "Menaikkan tegangan sebelum listrik masuk jaringan.", "en": "Raises the voltage before the power enters the grid.", "zh": "送入电网前升高电压。"}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [14, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid", "zh": "电网"}, "ket": {"id": "Jaringan milik operator listrik yang meneruskan daya ke pemakai.", "en": "The utility network that carries power to users.", "zh": "把电力输送给用户的公共电网。"}}
+   ],
+   "alur": [
+    {"dari": "bunker", "ke": "ketel", "jenis": "bahan", "label": {"id": "Sampah", "en": "Waste"}},
+    {"dari": "ketel", "ke": "abu", "jenis": "bahan", "label": {"id": "Abu", "en": "Ash"}},
+    {"dari": "ketel", "ke": "turbin", "jenis": "uap", "label": {"id": "Uap", "en": "Steam"}},
+    {"dari": "turbin", "ke": "kondensor", "jenis": "uap", "label": {"id": "Uap bekas", "en": "Used steam"}},
+    {"dari": "kondensor", "ke": "ketel", "jenis": "air", "label": {"id": "Air kembali", "en": "Return water"}, "lewat": [[-2.6, -5], [-2.6, -1]]},
+    {"dari": "ketel", "ke": "penyaring", "label_geser": [-2.8, 0], "jenis": "gas", "label": {"id": "Gas buang", "en": "Flue gas"}},
+    {"dari": "turbin", "ke": "gardu", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[3.5, 2.4], [8, 2.4]]},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
+   ],
+   "ubah": {"id": "Energi kimia dalam sampah menjadi panas, lalu tekanan uap, lalu listrik.", "en": "Chemical energy in waste becomes heat, then steam pressure, then electricity.", "zh": "垃圾中的化学能变成热，再变成蒸汽压力，最后变成电。"},
+   "langkah": [
+    {"teks": {"id": "Truk menuang sampah dan derek mencampurnya supaya pembakaran merata.", "en": "Trucks tip the waste and a crane mixes it so it burns evenly.", "zh": "卡车卸下垃圾，抓斗混合使燃烧均匀。"}, "sorot": "bunker"},
+    {"teks": {"id": "Sampah dibakar pada suhu tinggi dan air di ketel menjadi uap.", "en": "Waste burns at high temperature and boiler water turns to steam.", "zh": "垃圾高温燃烧，锅炉水变成蒸汽。"}, "sorot": "ketel"},
+    {"teks": {"id": "Uap memutar turbin dan generator.", "en": "Steam spins the turbine and generator.", "zh": "蒸汽推动汽轮发电机。"}, "sorot": "turbin"},
+    {"teks": {"id": "Uap bekas kembali menjadi air dan dipompa ke ketel.", "en": "Used steam returns to water and is pumped to the boiler.", "zh": "乏汽变回水并泵回锅炉。"}, "sorot": "kondensor"},
+    {"teks": {"id": "Debu dan zat berbahaya ditangkap sebelum gas keluar cerobong.", "en": "Dust and harmful substances are captured before the gas leaves the stack.", "zh": "排放前捕集粉尘和有害物质。"}, "sorot": "penyaring"},
+    {"teks": {"id": "Abu sisa bakar dikumpulkan dan ditangani terpisah.", "en": "Leftover ash is collected and handled separately.", "zh": "灰渣单独收集处理。"}, "sorot": "abu"}
+   ]
+  },
+  {
+   "id": "hidrogen",
+   "nama": {"id": "Hidrogen hijau", "en": "Green hydrogen", "zh": "绿氢"},
+   "ringkas": {"id": "Listrik terbarukan memecah air menjadi hidrogen dan oksigen. Hidrogennya disimpan, lalu dipakai pabrik atau dibuat listrik lagi.", "en": "Renewable power splits water into hydrogen and oxygen. The hydrogen is stored, then used by industry or turned back into power.", "zh": "可再生电力把水分解成氢和氧。氢气储存后供工业使用或再发电。"},
+   "simpul": [
+    {"k": "surya", "alat": "modul-surya", "pos": [-13, 0], "nama": {"id": "Sumber listrik surya", "en": "Solar power source", "zh": "光伏电源"}, "ket": {"id": "Memberi listrik untuk memecah air.", "en": "Supplies the power that splits the water.", "zh": "为电解水供电。"}, "n": [3, 2, 1.3, 3.2]},
+    {"k": "air", "bentuk": "tangki_air", "pos": [-7.5, -6], "nama": {"id": "Tangki air bersih", "en": "Clean water tank", "zh": "纯水罐"}, "ket": {"id": "Menampung air yang sudah dimurnikan.", "en": "Holds purified water.", "zh": "储存纯水。"}},
+    {"k": "elektroliser", "alat": "elektroliser-pem", "pos": [-7.5, 0], "nama": {"id": "Elektroliser PEM", "en": "PEM electrolyser", "zh": "PEM电解槽"}, "ket": {"id": "Arus listrik memecah air menjadi hidrogen dan oksigen.", "en": "Electric current splits water into hydrogen and oxygen.", "zh": "电流把水分解成氢气和氧气。"}},
+    {"k": "kompresor", "bentuk": "kompresor", "pos": [-2, 0], "nama": {"id": "Kompresor", "en": "Compressor", "zh": "压缩机"}, "ket": {"id": "Menekan gas hidrogen supaya muat di tangki.", "en": "Squeezes hydrogen so more fits in the tanks.", "zh": "压缩氢气以便装入储罐。"}},
+    {"k": "tangki", "bentuk": "tangki_h2", "pos": [3.5, 0], "nama": {"id": "Tangki hidrogen", "en": "Hydrogen tanks", "zh": "储氢罐"}, "ket": {"id": "Menyimpan gas bertekanan sampai dibutuhkan.", "en": "Stores the pressurised gas until needed.", "zh": "储存高压气体备用。"}},
+    {"k": "sel", "bentuk": "sel_bahan_bakar", "pos": [10, 0], "nama": {"id": "Sel bahan bakar", "en": "Fuel cell", "zh": "燃料电池"}, "ket": {"id": "Menggabungkan hidrogen dengan oksigen udara menjadi listrik arus searah, panas, dan air. Inverter mengubahnya menjadi arus bolak-balik.", "en": "Combines hydrogen with oxygen from air into direct current, heat and water. An inverter turns it into alternating current.", "zh": "让氢与空气中的氧结合，产生直流电、热和水。逆变器再把它变成交流电。"}},
+    {"k": "industri", "bentuk": "industri", "pos": [3.5, -6], "nama": {"id": "Pabrik pemakai hidrogen", "en": "Industrial user", "zh": "用氢工厂"}, "ket": {"id": "Memakai hidrogen sebagai bahan baku, misalnya untuk pupuk atau baja.", "en": "Uses hydrogen as a feedstock, for example for fertiliser or steel.", "zh": "把氢作原料，例如生产化肥或钢铁。"}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [15.5, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid", "zh": "电网"}, "ket": {"id": "Jaringan milik operator listrik yang meneruskan daya ke pemakai.", "en": "The utility network that carries power to users.", "zh": "把电力输送给用户的公共电网。"}}
+   ],
+   "alur": [
+    {"dari": "surya", "ke": "elektroliser", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
+    {"dari": "air", "ke": "elektroliser", "label_geser": [-2.2, 0], "jenis": "air", "label": {"id": "Air", "en": "Water"}},
+    {"dari": "elektroliser", "ke": "kompresor", "jenis": "gas", "label": {"id": "Hidrogen", "en": "Hydrogen"}},
+    {"dari": "kompresor", "ke": "tangki", "jenis": "gas", "label": {"id": "Hidrogen bertekanan", "en": "Compressed hydrogen"}},
+    {"dari": "tangki", "ke": "sel", "jenis": "gas", "label": {"id": "Hidrogen", "en": "Hydrogen"}},
+    {"dari": "tangki", "ke": "industri", "label_geser": [2.6, -0.6], "jenis": "gas", "label": {"id": "Ke pabrik", "en": "To industry"}},
+    {"dari": "sel", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Lewat inverter", "en": "Via inverter"}}
+   ],
+   "ubah": {"id": "Listrik menjadi energi kimia dalam hidrogen, lalu kembali menjadi listrik di sel bahan bakar atau dipakai industri.", "en": "Electricity becomes chemical energy in hydrogen, then turns back into power in a fuel cell or is used by industry.", "zh": "电能变成氢中的化学能，再由燃料电池变回电，或供工业使用。"},
+   "langkah": [
+    {"teks": {"id": "Modul surya menghasilkan listrik.", "en": "Solar modules produce electricity.", "zh": "光伏组件发电。"}, "sorot": "surya"},
+    {"teks": {"id": "Air dimurnikan supaya elektroliser awet.", "en": "Water is purified to protect the electrolyser.", "zh": "水经过纯化以保护电解槽。"}, "sorot": "air"},
+    {"teks": {"id": "Arus listrik memecah air menjadi hidrogen dan oksigen.", "en": "Electric current splits water into hydrogen and oxygen.", "zh": "电流把水分解成氢气和氧气。"}, "sorot": "elektroliser"},
+    {"teks": {"id": "Kompresor menekan hidrogen.", "en": "The compressor squeezes the hydrogen.", "zh": "压缩机压缩氢气。"}, "sorot": "kompresor"},
+    {"teks": {"id": "Hidrogen disimpan di tangki untuk dipakai kemudian.", "en": "The hydrogen is stored in tanks for later.", "zh": "氢气存入储罐备用。"}, "sorot": "tangki"},
+    {"teks": {"id": "Sel bahan bakar mengubahnya kembali menjadi listrik dengan air sebagai sisanya, atau gasnya dikirim ke pabrik.", "en": "The fuel cell turns it back into power with water as the by-product, or the gas goes to industry.", "zh": "燃料电池把氢变回电，副产物是水；氢气也可送往工厂。"}, "sorot": "sel"}
+   ]
+  },
+  {
+   "id": "arus-laut",
+   "nama": {"id": "PLT arus laut", "en": "Tidal stream power", "zh": "潮流发电"},
+   "ringkas": {"id": "Arus pasang surut memutar turbin di dasar laut, lalu kabel bawah laut membawa listrik ke darat.", "en": "Tidal currents spin a turbine on the seabed and a subsea cable brings the power ashore.", "zh": "潮流推动海底水轮机，海缆把电送上岸。"},
+   "air": [[-8, 0, 11, 8, 5.4]],
+   "simpul": [
+    {"k": "turbin", "bentuk": "turbin_arus", "skala": 1.35, "pos": [-9, 0], "nama": {"id": "Turbin arus laut", "en": "Tidal turbine", "zh": "潮流水轮机"}, "ket": {"id": "Rotor di bawah air diputar arus. Kaki berpemberat menahannya di dasar laut.", "en": "The current turns the underwater rotor. Weighted feet hold it on the seabed.", "zh": "水下叶轮随潮流转动，重力底座固定在海床。"}},
+    {"k": "hub", "bentuk": "hub_laut", "pos": [-4.4, 0], "nama": {"id": "Kotak sambung bawah laut", "en": "Subsea connection hub", "zh": "海底接线盒"}, "ket": {"id": "Menerima kabel turbin dan meneruskannya ke kabel menuju darat.", "en": "Takes the turbine cable and passes power to the shore cable.", "zh": "接入水轮机电缆，再经海缆送往岸上。"}},
+    {"k": "kontrol", "bentuk": "rumah_kontrol", "pos": [1.5, 0], "nama": {"id": "Rumah kontrol di pantai", "en": "Shore control house", "zh": "岸上控制室"}, "ket": {"id": "Menyetarakan listrik turbin dengan jaringan dan memantau alat di laut.", "en": "Conditions the turbine power for the grid and monitors the equipment at sea.", "zh": "把水轮机电力调整到并网要求，并监控海上设备。"}},
+    {"k": "gardu", "alat": "trafo-daya", "skala": 0.65, "pos": [7, 0], "nama": {"id": "Trafo gardu", "en": "Substation transformer", "zh": "升压变压器"}, "ket": {"id": "Menaikkan tegangan sebelum listrik masuk jaringan.", "en": "Raises the voltage before the power enters the grid.", "zh": "送入电网前升高电压。"}},
+    {"k": "jaringan", "bentuk": "jaringan", "pos": [13, 0], "nama": {"id": "Jaringan listrik", "en": "Power grid", "zh": "电网"}, "ket": {"id": "Jaringan milik operator listrik yang meneruskan daya ke pemakai.", "en": "The utility network that carries power to users.", "zh": "把电力输送给用户的公共电网。"}}
+   ],
+   "alur": [
+    {"dari": "turbin", "ke": "hub", "jenis": "listrik", "label": {"id": "Kabel turbin", "en": "Turbine cable"}, "lewat": [[-7, 1.6]]},
+    {"dari": "hub", "ke": "kontrol", "jenis": "listrik", "label": {"id": "Kabel bawah laut", "en": "Subsea cable"}},
+    {"dari": "kontrol", "ke": "gardu", "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}},
+    {"dari": "gardu", "ke": "jaringan", "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}}
+   ],
+   "ubah": {"id": "Gerak air laut menjadi gerak putar, lalu listrik.", "en": "Moving sea water becomes rotation, then electricity.", "zh": "海水流动变成旋转，再变成电。"},
+   "langkah": [
+    {"teks": {"id": "Arus pasang surut mendorong bilah sehingga rotor berputar. Arah arusnya berbalik mengikuti pasang dan surut.", "en": "Tidal current pushes the blades and the rotor turns. The flow reverses with the tide.", "zh": "潮流推动叶片使叶轮旋转，水流方向随涨落潮反转。"}, "sorot": "turbin"},
+    {"teks": {"id": "Generator di dalam nasel mengubah putaran menjadi listrik.", "en": "The generator in the nacelle turns rotation into power.", "zh": "机舱内的发电机把旋转变成电。"}, "sorot": "turbin"},
+    {"teks": {"id": "Kabel di dasar laut membawa listrik ke kotak sambung.", "en": "A seabed cable carries power to the connection hub.", "zh": "海床电缆把电送到接线盒。"}, "sorot": "hub"},
+    {"teks": {"id": "Di pantai, listrik disesuaikan dengan frekuensi jaringan.", "en": "On shore the power is matched to the grid frequency.", "zh": "在岸上把电调整到电网频率。"}, "sorot": "kontrol"},
+    {"teks": {"id": "Trafo menaikkan tegangan.", "en": "The transformer raises the voltage.", "zh": "变压器升压。"}, "sorot": "gardu"},
+    {"teks": {"id": "Listrik masuk ke jaringan.", "en": "The power enters the grid.", "zh": "电能进入电网。"}, "sorot": "jaringan"}
    ]
   }
  ]

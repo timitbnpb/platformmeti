@@ -1,0 +1,1899 @@
+{
+ "ringkas": {
+  "id": "Surya, angin, air, dan panas bumi unggul pada emisi, kesehatan, dan tidak perlu membeli bahan bakar impor. Surya dan angin juga cepat dibangun dan kini murah. Batasnya nyata: keluarannya mengikuti cuaca, sebagian butuh lahan luas, bendungan dan biomassa bisa merusak bila salah dikelola, dan batu bara lama masih murah. Nuklir rendah emisi tetapi tidak terbarukan.",
+  "en": "Solar, wind, hydro and geothermal do well on emissions, health and needing no imported fuel. Solar and wind also build fast and are now cheap. The limits are real: output follows the weather, some need wide land, dams and biomass can do harm if badly managed, and old coal plants are still cheap. Nuclear is low in emissions but not renewable.",
+  "zh": "太阳能、风能、水电和地热在排放、健康和无需进口燃料方面占优，光伏和风电还建设快、如今价格低。局限同样真实：出力随天气变化，部分需要大量土地，水坝和生物质管理不当会造成破坏，老煤电仍然便宜。核电排放低，但不属于可再生能源。"
+ },
+ "sumber_energi": [
+  {
+   "k": "surya",
+   "nama": {
+    "id": "Surya",
+    "en": "Solar",
+    "zh": "太阳能"
+   },
+   "terbarukan": true
+  },
+  {
+   "k": "bayu",
+   "nama": {
+    "id": "Angin",
+    "en": "Wind",
+    "zh": "风能"
+   },
+   "terbarukan": true
+  },
+  {
+   "k": "hidro",
+   "nama": {
+    "id": "Air (hidro)",
+    "en": "Hydropower",
+    "zh": "水电"
+   },
+   "terbarukan": true
+  },
+  {
+   "k": "panas-bumi",
+   "nama": {
+    "id": "Panas bumi",
+    "en": "Geothermal",
+    "zh": "地热"
+   },
+   "terbarukan": true
+  },
+  {
+   "k": "bioenergi",
+   "nama": {
+    "id": "Bioenergi",
+    "en": "Bioenergy",
+    "zh": "生物质能"
+   },
+   "terbarukan": true
+  },
+  {
+   "k": "batubara",
+   "nama": {
+    "id": "Batu bara",
+    "en": "Coal",
+    "zh": "煤炭"
+   },
+   "terbarukan": false
+  },
+  {
+   "k": "gas",
+   "nama": {
+    "id": "Gas",
+    "en": "Gas",
+    "zh": "天然气"
+   },
+   "terbarukan": false
+  },
+  {
+   "k": "diesel",
+   "nama": {
+    "id": "Diesel",
+    "en": "Diesel",
+    "zh": "柴油"
+   },
+   "terbarukan": false
+  },
+  {
+   "k": "nuklir",
+   "nama": {
+    "id": "Nuklir",
+    "en": "Nuclear",
+    "zh": "核能"
+   },
+   "terbarukan": false
+  }
+ ],
+ "kriteria": [
+  {
+   "k": "biaya",
+   "nama": {
+    "id": "Biaya listrik sepanjang umur",
+    "en": "Lifetime cost of electricity",
+    "zh": "全寿命度电成本"
+   },
+   "arti": {
+    "id": "Biaya membangun dan menjalankan pembangkit dibagi listriknya. Cakupan tiap sumber beda, jadi selisih kecil jangan dibaca. Rentang digambar di titik tengah.",
+    "en": "Build and running cost divided by output. Sources differ in scope, so ignore small gaps. Ranges are plotted at the midpoint.",
+    "zh": "建设与运行成本除以发电量。各来源口径不同，小差距不宜比较。区间按中点绘制。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "sen USD per kWh",
+    "en": "US cents per kWh",
+    "zh": "美分/千瓦时"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 4.4,
+     "teks": {
+      "id": "Rata-rata dunia 2025",
+      "en": "World average 2025",
+      "zh": "2025年全球平均"
+     }
+    },
+    "bayu": {
+     "angka": 3.3,
+     "teks": {
+      "id": "Darat, rata-rata dunia 2025",
+      "en": "Onshore, world average 2025",
+      "zh": "陆上，2025年全球平均"
+     }
+    },
+    "hidro": {
+     "angka": 6.2,
+     "teks": {
+      "id": "Rata-rata dunia 2025",
+      "en": "World average 2025",
+      "zh": "2025年全球平均"
+     }
+    },
+    "panas-bumi": {
+     "angka": 8.9,
+     "teks": {
+      "id": "Rata-rata dunia 2025",
+      "en": "World average 2025",
+      "zh": "2025年全球平均"
+     }
+    },
+    "bioenergi": {
+     "angka": 8.6,
+     "teks": {
+      "id": "Rata-rata dunia 2025",
+      "en": "World average 2025",
+      "zh": "2025年全球平均"
+     }
+    },
+    "batubara": {
+     "angka": 12.2,
+     "teks": {
+      "id": "7,1 sampai 17,3 (AS, tanpa subsidi, Lazard)",
+      "en": "7.1 to 17.3 (US, unsubsidised, Lazard)",
+      "zh": "7.1至17.3（美国，无补贴，Lazard）"
+     }
+    },
+    "gas": {
+     "angka": 7.85,
+     "teks": {
+      "id": "4,8 sampai 10,9 (AS, siklus gabungan)",
+      "en": "4.8 to 10.9 (US, combined cycle)",
+      "zh": "4.8至10.9（美国，联合循环）"
+     }
+    },
+    "diesel": {
+     "angka": 47,
+     "teks": {
+      "id": "29 sampai 65 (PLTD di Indonesia, IEEFA)",
+      "en": "29 to 65 (diesel plants in Indonesia, IEEFA)",
+      "zh": "29至65（印尼柴油电站，IEEFA）"
+     }
+    },
+    "nuklir": {
+     "angka": 18.05,
+     "teks": {
+      "id": "14,1 sampai 22 (AS, unit baru, Lazard)",
+      "en": "14.1 to 22 (US, new build, Lazard)",
+      "zh": "14.1至22（美国，新建，Lazard）"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "Lazard, Levelized Cost of Energy+ (Juni 2025)",
+     "url": "https://www.lazard.com/media/5tlbhyla/lazards-lcoeplus-june-2025-_vf.pdf",
+     "tanggal": "2025-06"
+    },
+    {
+     "nama": "Gridwatch, Indonesia's 100 GW solar and BESS plan advances (biaya PLTD menurut IEEFA)",
+     "url": "https://gridwatch.ph/indonesias-100-gw-solar-and-bess-plan-advances-as-middle-east-crisis-exposes-diesel-dependency/",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "emisi",
+   "nama": {
+    "id": "Emisi gas rumah kaca daur hidup",
+    "en": "Life-cycle greenhouse gas emissions",
+    "zh": "全生命周期温室气体排放"
+   },
+   "arti": {
+    "id": "Emisi dari tambang, pabrik, pembangunan, bahan bakar, dan pembongkaran, dibagi listriknya. Angka median.",
+    "en": "Emissions from mining, manufacturing, construction, fuel and decommissioning, per unit of power. Median values.",
+    "zh": "采矿、制造、建设、燃料和退役的排放，按发电量计。取中位数。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "gram CO2e per kWh",
+    "en": "grams CO2e per kWh",
+    "zh": "克二氧化碳当量/千瓦时"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 48,
+     "teks": {
+      "id": "PLTS skala besar; atap 41",
+      "en": "Utility scale; rooftop 41",
+      "zh": "大型电站；屋顶41"
+     }
+    },
+    "bayu": {
+     "angka": 11,
+     "teks": {
+      "id": "Darat; lepas pantai 12",
+      "en": "Onshore; offshore 12",
+      "zh": "陆上；海上12"
+     }
+    },
+    "hidro": {
+     "angka": 24,
+     "teks": {
+      "id": "Median; waduk tertentu jauh lebih tinggi",
+      "en": "Median; some reservoirs are far higher",
+      "zh": "中位数；个别水库高得多"
+     }
+    },
+    "panas-bumi": {
+     "angka": 38,
+     "teks": {
+      "id": "Median, rentang 6 sampai 79",
+      "en": "Median, range 6 to 79",
+      "zh": "中位数，区间6至79"
+     }
+    },
+    "bioenergi": {
+     "angka": 230,
+     "teks": {
+      "id": "Biomassa khusus, rentang 130 sampai 420",
+      "en": "Dedicated biomass, range 130 to 420",
+      "zh": "专用生物质，区间130至420"
+     }
+    },
+    "batubara": {
+     "angka": 820,
+     "teks": {
+      "id": "Batu bara serbuk",
+      "en": "Pulverised coal",
+      "zh": "煤粉电厂"
+     }
+    },
+    "gas": {
+     "angka": 490,
+     "teks": {
+      "id": "Siklus gabungan",
+      "en": "Combined cycle",
+      "zh": "联合循环"
+     }
+    },
+    "diesel": {
+     "angka": 840,
+     "teks": {
+      "id": "Angka untuk minyak (SRREN)",
+      "en": "Figure for oil (SRREN)",
+      "zh": "燃油数值（SRREN）"
+     }
+    },
+    "nuklir": {
+     "angka": 12,
+     "teks": {
+      "id": "Median, rentang 3,7 sampai 110",
+      "en": "Median, range 3.7 to 110",
+      "zh": "中位数，区间3.7至110"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IPCC AR5 Working Group III, Annex III: cost and performance parameters",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+     "tanggal": "2014"
+    },
+    {
+     "nama": "IPCC SRREN, Annex II: Methodology (Tabel A.II.4)",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/03/Annex-II-Methodology-1.pdf",
+     "tanggal": "2011"
+    }
+   ]
+  },
+  {
+   "k": "kematian",
+   "nama": {
+    "id": "Kematian per listrik yang dihasilkan",
+    "en": "Deaths per unit of electricity",
+    "zh": "单位发电量死亡数"
+   },
+   "arti": {
+    "id": "Kematian akibat kecelakaan dan polusi udara untuk tiap terawatt-jam. Data historis, sebagian besar dari Eropa dan catatan kecelakaan dunia.",
+    "en": "Deaths from accidents and air pollution per terawatt-hour. Historical data, much of it from Europe and global accident records.",
+    "zh": "每太瓦时因事故和空气污染造成的死亡。为历史数据，多来自欧洲和全球事故记录。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "kematian per TWh",
+    "en": "deaths per TWh",
+    "zh": "死亡数/太瓦时"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 0.02,
+     "teks": {
+      "id": "Sangat rendah",
+      "en": "Very low",
+      "zh": "极低"
+     }
+    },
+    "bayu": {
+     "angka": 0.04,
+     "teks": {
+      "id": "Sangat rendah",
+      "en": "Very low",
+      "zh": "极低"
+     }
+    },
+    "hidro": {
+     "angka": 1.3,
+     "teks": {
+      "id": "Termasuk runtuhnya bendungan Banqiao 1975",
+      "en": "Includes the 1975 Banqiao dam failure",
+      "zh": "含1975年板桥溃坝"
+     }
+    },
+    "panas-bumi": {
+     "angka": null,
+     "teks": {
+      "id": "Tidak dimuat di data ini",
+      "en": "Not covered by this dataset",
+      "zh": "该数据未收录"
+     }
+    },
+    "bioenergi": {
+     "angka": 4.6,
+     "teks": {
+      "id": "Biomassa",
+      "en": "Biomass",
+      "zh": "生物质"
+     }
+    },
+    "batubara": {
+     "angka": 24.6,
+     "teks": {
+      "id": "Terutama polusi udara",
+      "en": "Mostly air pollution",
+      "zh": "主要来自空气污染"
+     }
+    },
+    "gas": {
+     "angka": 2.8,
+     "teks": {
+      "id": "Terutama polusi udara",
+      "en": "Mostly air pollution",
+      "zh": "主要来自空气污染"
+     }
+    },
+    "diesel": {
+     "angka": 18.4,
+     "teks": {
+      "id": "Angka untuk minyak",
+      "en": "Figure for oil",
+      "zh": "燃油数值"
+     }
+    },
+    "nuklir": {
+     "angka": 0.03,
+     "teks": {
+      "id": "Termasuk Chernobyl dan Fukushima",
+      "en": "Includes Chernobyl and Fukushima",
+      "zh": "含切尔诺贝利和福岛"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, What are the safest and cleanest sources of energy?",
+     "url": "https://ourworldindata.org/safest-sources-of-energy",
+     "tanggal": "2020-02-10"
+    }
+   ]
+  },
+  {
+   "k": "lahan",
+   "nama": {
+    "id": "Lahan terpakai",
+    "en": "Land use",
+    "zh": "土地占用"
+   },
+   "arti": {
+    "id": "Lahan sepanjang daur hidup, termasuk tambang, per listrik yang dihasilkan. Lokasi membuat angkanya sangat berbeda.",
+    "en": "Life-cycle land, including mines, per unit of power. Site conditions change the figures a lot.",
+    "zh": "全生命周期用地（含矿山）按发电量计。场址条件使数值差别很大。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "m2 tahun per MWh",
+    "en": "m2-years per MWh",
+    "zh": "平方米年/兆瓦时"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 19,
+     "teks": {
+      "id": "Panel silikon di tanah; di atap 3",
+      "en": "Silicon on ground; rooftop 3",
+      "zh": "地面硅组件；屋顶3"
+     }
+    },
+    "bayu": {
+     "angka": 0.4,
+     "teks": {
+      "id": "Tapak turbin saja; seluruh kawasan sekitar 99",
+      "en": "Turbine footprint only; whole site about 99",
+      "zh": "仅风机占地；整个场区约99"
+     }
+    },
+    "hidro": {
+     "angka": 14,
+     "teks": {
+      "id": "PLTA besar; kecil sampai menengah 33",
+      "en": "Large plants; small and medium 33",
+      "zh": "大型水电；中小型33"
+     }
+    },
+    "panas-bumi": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "bioenergi": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "batubara": {
+     "angka": 15,
+     "teks": {
+      "id": "Sebagian besar dari tambang",
+      "en": "Mostly mining",
+      "zh": "主要为采矿用地"
+     }
+    },
+    "gas": {
+     "angka": 1,
+     "teks": {
+      "id": "Pembangkit gas",
+      "en": "Gas plant",
+      "zh": "燃气电厂"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "nuklir": {
+     "angka": 0.3,
+     "teks": {
+      "id": "Paling hemat lahan",
+      "en": "Least land",
+      "zh": "占地最少"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, How does the land use of different electricity sources compare? (data UNECE 2021)",
+     "url": "https://ourworldindata.org/land-use-per-energy-source",
+     "tanggal": "2022-06-16"
+    }
+   ]
+  },
+  {
+   "k": "air",
+   "nama": {
+    "id": "Air yang habis dipakai",
+    "en": "Water consumption",
+    "zh": "耗水量"
+   },
+   "arti": {
+    "id": "Air yang menguap atau tidak kembali. Median data Amerika Serikat, pendingin menara untuk pembangkit panas.",
+    "en": "Water evaporated or not returned. US median values, cooling towers for thermal plants.",
+    "zh": "蒸发或不回流的水。美国数据中位数，火电按冷却塔计。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "liter per MWh",
+    "en": "litres per MWh",
+    "zh": "升/兆瓦时"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 4,
+     "teks": {
+      "id": "Panel skala besar",
+      "en": "Utility scale PV",
+      "zh": "大型光伏"
+     }
+    },
+    "bayu": {
+     "angka": 0,
+     "teks": {
+      "id": "Hampir tidak ada",
+      "en": "Almost none",
+      "zh": "几乎为零"
+     }
+    },
+    "hidro": {
+     "angka": 17000,
+     "teks": {
+      "id": "Penguapan waduk, rentang sangat lebar",
+      "en": "Reservoir evaporation, very wide range",
+      "zh": "水库蒸发，区间极大"
+     }
+    },
+    "panas-bumi": {
+     "angka": 57,
+     "teks": {
+      "id": "Flash; sistem biner bisa sekitar 1.000",
+      "en": "Flash; binary can be about 1,000",
+      "zh": "闪蒸；双工质约1000"
+     }
+    },
+    "bioenergi": {
+     "angka": 2090,
+     "teks": {
+      "id": "Turbin uap",
+      "en": "Steam turbine",
+      "zh": "蒸汽轮机"
+     }
+    },
+    "batubara": {
+     "angka": 2600,
+     "teks": {
+      "id": "Menara pendingin",
+      "en": "Cooling tower",
+      "zh": "冷却塔"
+     }
+    },
+    "gas": {
+     "angka": 780,
+     "teks": {
+      "id": "Siklus gabungan",
+      "en": "Combined cycle",
+      "zh": "联合循环"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "nuklir": {
+     "angka": 2540,
+     "teks": {
+      "id": "Menara pendingin",
+      "en": "Cooling tower",
+      "zh": "冷却塔"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "Macknick dkk., Operational water consumption and withdrawal factors, Environmental Research Letters 7",
+     "url": "https://openei.org/datasets/files/969/pub/1748-9326_7_4_045802.pdf",
+     "tanggal": "2012"
+    }
+   ]
+  },
+  {
+   "k": "waktu-bangun",
+   "nama": {
+    "id": "Lama konstruksi",
+    "en": "Construction time",
+    "zh": "建设周期"
+   },
+   "arti": {
+    "id": "Asumsi lama pembangunan fisik dalam kajian tenaga kerja. Izin, lahan, dan sambungan jaringan belum dihitung.",
+    "en": "Assumed physical construction time in a jobs study. Permits, land and grid connection are not included.",
+    "zh": "就业研究中假定的实体建设时间，不含审批、土地和并网。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 1,
+     "teks": {
+      "id": "Sekitar 1 tahun",
+      "en": "About 1 year",
+      "zh": "约1年"
+     }
+    },
+    "bayu": {
+     "angka": 2,
+     "teks": {
+      "id": "Darat 2; lepas pantai 4",
+      "en": "Onshore 2; offshore 4",
+      "zh": "陆上2年；海上4年"
+     }
+    },
+    "hidro": {
+     "angka": 2,
+     "teks": {
+      "id": "Asumsi kajian; bendungan besar sering lebih lama",
+      "en": "Study assumption; big dams often take longer",
+      "zh": "研究假设；大坝常更久"
+     }
+    },
+    "panas-bumi": {
+     "angka": 2,
+     "teks": {
+      "id": "Di luar eksplorasi sumur",
+      "en": "Excludes well exploration",
+      "zh": "不含钻井勘探"
+     }
+    },
+    "bioenergi": {
+     "angka": 2,
+     "teks": {
+      "id": "Sekitar 2 tahun",
+      "en": "About 2 years",
+      "zh": "约2年"
+     }
+    },
+    "batubara": {
+     "angka": 5,
+     "teks": {
+      "id": "Sekitar 5 tahun",
+      "en": "About 5 years",
+      "zh": "约5年"
+     }
+    },
+    "gas": {
+     "angka": 2,
+     "teks": {
+      "id": "Sekitar 2 tahun",
+      "en": "About 2 years",
+      "zh": "约2年"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "nuklir": {
+     "angka": 10,
+     "teks": {
+      "id": "Sekitar 10 tahun",
+      "en": "About 10 years",
+      "zh": "约10年"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "Rutovitz dkk. (UTS), Calculating global energy sector jobs: 2015 methodology update",
+     "url": "https://opus.lib.uts.edu.au/bitstream/10453/43718/1/Rutovitzetal2015Calculatingglobalenergysectorjobsmethodology.pdf",
+     "tanggal": "2015-08"
+    }
+   ]
+  },
+  {
+   "k": "impor",
+   "nama": {
+    "id": "Ketergantungan bahan bakar impor di Indonesia",
+    "en": "Imported fuel dependence in Indonesia",
+    "zh": "印尼燃料进口依赖"
+   },
+   "arti": {
+    "id": "Apakah pembangkit butuh bahan bakar dari luar negeri setelah dibangun. Peralatan impor tidak dihitung.",
+    "en": "Whether the plant needs fuel from abroad once built. Imported equipment is not counted.",
+    "zh": "建成后是否需要进口燃料。不计进口设备。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "keterangan",
+    "en": "description",
+    "zh": "说明"
+   },
+   "nilai": {
+    "surya": {
+     "angka": null,
+     "teks": {
+      "id": "Tanpa bahan bakar",
+      "en": "No fuel",
+      "zh": "无需燃料"
+     }
+    },
+    "bayu": {
+     "angka": null,
+     "teks": {
+      "id": "Tanpa bahan bakar",
+      "en": "No fuel",
+      "zh": "无需燃料"
+     }
+    },
+    "hidro": {
+     "angka": null,
+     "teks": {
+      "id": "Air setempat",
+      "en": "Local water",
+      "zh": "本地水源"
+     }
+    },
+    "panas-bumi": {
+     "angka": null,
+     "teks": {
+      "id": "Uap setempat",
+      "en": "Local steam",
+      "zh": "本地蒸汽"
+     }
+    },
+    "bioenergi": {
+     "angka": null,
+     "teks": {
+      "id": "Umumnya biomassa dalam negeri",
+      "en": "Mostly domestic biomass",
+      "zh": "多为国内生物质"
+     }
+    },
+    "batubara": {
+     "angka": null,
+     "teks": {
+      "id": "Tidak: 65% produksi 2025 diekspor",
+      "en": "No: 65% of 2025 output was exported",
+      "zh": "否：2025年产量65%出口"
+     }
+    },
+    "gas": {
+     "angka": null,
+     "teks": {
+      "id": "Sebagian besar pasokan dalam negeri",
+      "en": "Mostly domestic supply",
+      "zh": "以国内供应为主"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Ya: impor solar 5 juta kiloliter pada 2025",
+      "en": "Yes: 5 million kl of diesel imported in 2025",
+      "zh": "是：2025年进口柴油500万千升"
+     }
+    },
+    "nuklir": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada PLTN; uranium baru sebatas sumber daya",
+      "en": "No nuclear plants yet; uranium is only a resource",
+      "zh": "尚无核电站；铀仅为资源量"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "Katadata, Impor solar Indonesia turun 39% pada 2025",
+     "url": "https://katadata.co.id/amp/berita/energi/69606cf1d897c/impor-solar-indonesia-turun-39-pada-2025-bahlil-sebut-karena-biodiesel-b40/",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "Kementerian ESDM, Capaian Positif Tahun 2025",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "World Nuclear Association, Nuclear Power in Indonesia",
+     "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/indonesia",
+     "tanggal": "2026-10-23"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ]
+  },
+  {
+   "k": "faktor-kapasitas",
+   "nama": {
+    "id": "Faktor kapasitas",
+    "en": "Capacity factor",
+    "zh": "容量因子"
+   },
+   "arti": {
+    "id": "Listrik yang benar dihasilkan dibanding bila jalan penuh sepanjang tahun. Angka rendah pada diesel juga karena mesinnya jarang dinyalakan.",
+    "en": "Actual output against running flat out all year. Low values for diesel also reflect that the engines are rarely run.",
+    "zh": "实际发电量与全年满发的比值。柴油数值低也因为机组很少启用。"
+   },
+   "arah": "tinggi",
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 16,
+     "teks": {
+      "id": "Dunia 2025; bergantung matahari",
+      "en": "World 2025; depends on sunshine",
+      "zh": "2025年全球；取决于日照"
+     }
+    },
+    "bayu": {
+     "angka": 36,
+     "teks": {
+      "id": "Darat, dunia 2025",
+      "en": "Onshore, world 2025",
+      "zh": "陆上，2025年全球"
+     }
+    },
+    "hidro": {
+     "angka": 43,
+     "teks": {
+      "id": "Dunia 2025; bergantung musim",
+      "en": "World 2025; seasonal",
+      "zh": "2025年全球；随季节变化"
+     }
+    },
+    "panas-bumi": {
+     "angka": 85,
+     "teks": {
+      "id": "Dunia 2025",
+      "en": "World 2025",
+      "zh": "2025年全球"
+     }
+    },
+    "bioenergi": {
+     "angka": 78,
+     "teks": {
+      "id": "Dunia 2025",
+      "en": "World 2025",
+      "zh": "2025年全球"
+     }
+    },
+    "batubara": {
+     "angka": 42.6,
+     "teks": {
+      "id": "Amerika Serikat 2024",
+      "en": "United States 2024",
+      "zh": "美国2024年"
+     }
+    },
+    "gas": {
+     "angka": 60.5,
+     "teks": {
+      "id": "Siklus gabungan, AS 2024",
+      "en": "Combined cycle, US 2024",
+      "zh": "联合循环，美国2024年"
+     }
+    },
+    "diesel": {
+     "angka": 1.8,
+     "teks": {
+      "id": "Mesin diesel AS 2024, dipakai cadangan",
+      "en": "US engines 2024, used as backup",
+      "zh": "美国2024年内燃机组，作备用"
+     }
+    },
+    "nuklir": {
+     "angka": 90.8,
+     "teks": {
+      "id": "Amerika Serikat 2024",
+      "en": "United States 2024",
+      "zh": "美国2024年"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "US EIA, Electric Power Monthly Tabel 6.07.A (faktor kapasitas pembangkit fosil)",
+     "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_a",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "US EIA, Electric Power Monthly Tabel 6.07.B (faktor kapasitas pembangkit non-fosil)",
+     "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_b",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "bisa-diatur",
+   "nama": {
+    "id": "Bisa diatur sesuai kebutuhan",
+    "en": "Can follow demand",
+    "zh": "可按需调节"
+   },
+   "arti": {
+    "id": "Apakah keluaran bisa dinaikkan dan diturunkan saat diminta.",
+    "en": "Whether output can be raised and lowered when needed.",
+    "zh": "出力能否按需增减。"
+   },
+   "arah": "tinggi",
+   "satuan": {
+    "id": "keterangan",
+    "en": "description",
+    "zh": "说明"
+   },
+   "nilai": {
+    "surya": {
+     "angka": null,
+     "teks": {
+      "id": "Tidak, kecuali dengan baterai",
+      "en": "No, unless paired with batteries",
+      "zh": "否，除非配电池"
+     }
+    },
+    "bayu": {
+     "angka": null,
+     "teks": {
+      "id": "Tidak, kecuali dengan penyimpanan",
+      "en": "No, unless paired with storage",
+      "zh": "否，除非配储能"
+     }
+    },
+    "hidro": {
+     "angka": null,
+     "teks": {
+      "id": "Ya, terbatas air",
+      "en": "Yes, within water limits",
+      "zh": "可以，受水量限制"
+     }
+    },
+    "panas-bumi": {
+     "angka": null,
+     "teks": {
+      "id": "Ya, umumnya beban dasar",
+      "en": "Yes, usually baseload",
+      "zh": "可以，通常带基荷"
+     }
+    },
+    "bioenergi": {
+     "angka": null,
+     "teks": {
+      "id": "Ya",
+      "en": "Yes",
+      "zh": "可以"
+     }
+    },
+    "batubara": {
+     "angka": null,
+     "teks": {
+      "id": "Ya, lambat; kontrak bisa mengikat",
+      "en": "Yes, slowly; contracts can bind it",
+      "zh": "可以但慢；受合同限制"
+     }
+    },
+    "gas": {
+     "angka": null,
+     "teks": {
+      "id": "Ya",
+      "en": "Yes",
+      "zh": "可以"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Ya, cepat",
+      "en": "Yes, quickly",
+      "zh": "可以，响应快"
+     }
+    },
+    "nuklir": {
+     "angka": null,
+     "teks": {
+      "id": "Terbatas; ekonomis bila jalan terus",
+      "en": "Limited; economic when run flat out",
+      "zh": "有限；持续运行才经济"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "IEA, Integrating Solar and Wind in Southeast Asia, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/integrating-solar-and-wind-in-southeast-asia/executive-summary",
+     "tanggal": "2025"
+    },
+    {
+     "nama": "World Nuclear Association, Economics of Nuclear Power",
+     "url": "https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power",
+     "tanggal": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "k": "tenaga-kerja",
+   "nama": {
+    "id": "Tenaga kerja saat membangun",
+    "en": "Construction jobs",
+    "zh": "建设期就业"
+   },
+   "arti": {
+    "id": "Tahun kerja orang untuk memasang 1 MW, faktor negara OECD. Lebih banyak kerja juga berarti ada upah yang harus dibayar.",
+    "en": "Job-years to install 1 MW, OECD factors. More jobs also mean more wages to pay.",
+    "zh": "安装1兆瓦所需人年，经合组织系数。就业多也意味着工资支出多。"
+   },
+   "arah": "tinggi",
+   "satuan": {
+    "id": "orang-tahun per MW",
+    "en": "job-years per MW",
+    "zh": "人年/兆瓦"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 13,
+     "teks": {
+      "id": "Belum termasuk pabrik panel",
+      "en": "Excludes manufacturing",
+      "zh": "不含制造环节"
+     }
+    },
+    "bayu": {
+     "angka": 3.2,
+     "teks": {
+      "id": "Turbin darat",
+      "en": "Onshore",
+      "zh": "陆上风电"
+     }
+    },
+    "hidro": {
+     "angka": 7.4,
+     "teks": {
+      "id": "PLTA besar; kecil 15,8",
+      "en": "Large hydro; small 15.8",
+      "zh": "大水电；小水电15.8"
+     }
+    },
+    "panas-bumi": {
+     "angka": 6.8,
+     "teks": {
+      "id": "Pembangkit listrik",
+      "en": "Power plants",
+      "zh": "发电项目"
+     }
+    },
+    "bioenergi": {
+     "angka": 14,
+     "teks": {
+      "id": "Juga butuh pekerja bahan bakar",
+      "en": "Fuel supply needs workers too",
+      "zh": "燃料供应另需人力"
+     }
+    },
+    "batubara": {
+     "angka": 11.2,
+     "teks": {
+      "id": "Belum termasuk tambang",
+      "en": "Excludes mining",
+      "zh": "不含采煤"
+     }
+    },
+    "gas": {
+     "angka": 1.3,
+     "teks": {
+      "id": "Paling sedikit",
+      "en": "Fewest",
+      "zh": "最少"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "nuklir": {
+     "angka": 11.8,
+     "teks": {
+      "id": "Konstruksi panjang",
+      "en": "Long construction",
+      "zh": "建设期长"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "Rutovitz dkk. (UTS), Calculating global energy sector jobs: 2015 methodology update",
+     "url": "https://opus.lib.uts.edu.au/bitstream/10453/43718/1/Rutovitzetal2015Calculatingglobalenergysectorjobsmethodology.pdf",
+     "tanggal": "2015-08"
+    }
+   ]
+  },
+  {
+   "k": "limbah",
+   "nama": {
+    "id": "Limbah utama",
+    "en": "Main waste",
+    "zh": "主要废弃物"
+   },
+   "arti": {
+    "id": "Sisa yang harus dikelola selama operasi atau sesudah umur habis.",
+    "en": "Residue to manage during operation or at end of life.",
+    "zh": "运行中或退役后需要处理的废物。"
+   },
+   "arah": "rendah",
+   "satuan": {
+    "id": "keterangan",
+    "en": "description",
+    "zh": "说明"
+   },
+   "nilai": {
+    "surya": {
+     "angka": null,
+     "teks": {
+      "id": "Panel bekas, perlu daur ulang",
+      "en": "Old panels needing recycling",
+      "zh": "废旧组件需回收"
+     }
+    },
+    "bayu": {
+     "angka": null,
+     "teks": {
+      "id": "Bilah dan beton bekas",
+      "en": "Old blades and concrete",
+      "zh": "废叶片和混凝土"
+     }
+    },
+    "hidro": {
+     "angka": null,
+     "teks": {
+      "id": "Sedimen waduk",
+      "en": "Reservoir sediment",
+      "zh": "水库淤积"
+     }
+    },
+    "panas-bumi": {
+     "angka": null,
+     "teks": {
+      "id": "Lumpur dan air sumur",
+      "en": "Sludge and well fluids",
+      "zh": "污泥和地热流体"
+     }
+    },
+    "bioenergi": {
+     "angka": null,
+     "teks": {
+      "id": "Abu dan asap pembakaran",
+      "en": "Ash and flue gas",
+      "zh": "灰渣和烟气"
+     }
+    },
+    "batubara": {
+     "angka": null,
+     "teks": {
+      "id": "Abu dalam jumlah besar, wajib dikelola",
+      "en": "Large volumes of ash that must be managed",
+      "zh": "大量灰渣，必须处置"
+     }
+    },
+    "gas": {
+     "angka": null,
+     "teks": {
+      "id": "Sedikit padatan; emisi ke udara",
+      "en": "Little solid waste; air emissions",
+      "zh": "固废少；气体排放"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Oli bekas dan asap",
+      "en": "Used oil and exhaust",
+      "zh": "废油和尾气"
+     }
+    },
+    "nuklir": {
+     "angka": null,
+     "teks": {
+      "id": "Bahan bakar bekas radioaktif",
+      "en": "Radioactive spent fuel",
+      "zh": "放射性乏燃料"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IEA-PVPS dan IRENA, End-of-Life Management: Solar Photovoltaic Panels",
+     "url": "https://iea-pvps.org/key-topics/irena-iea-pvps-end-of-life-solar-pv-panels-2016/",
+     "tanggal": "2016"
+    },
+    {
+     "nama": "Detikcom, KLHK jelaskan PP 22/2021 tentang abu batu bara",
+     "url": "https://news.detik.com/berita/d-5491006/klhk-jelaskan-pp-22-2021-tegaskan-masih-ada-abu-batu-bara-yang-termasuk-b3",
+     "tanggal": "2021-03-12"
+    },
+    {
+     "nama": "World Nuclear Association, Economics of Nuclear Power",
+     "url": "https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power",
+     "tanggal": "2026-12-22"
+    },
+    {
+     "nama": "IPCC AR5 Working Group III, Annex III: cost and performance parameters",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+     "tanggal": "2014"
+    }
+   ]
+  },
+  {
+   "k": "umur",
+   "nama": {
+    "id": "Umur pembangkit",
+    "en": "Plant lifetime",
+    "zh": "电厂寿命"
+   },
+   "arti": {
+    "id": "Umur yang diasumsikan IPCC saat menghitung biaya. Umur nyata bisa lebih panjang dengan perawatan.",
+    "en": "Lifetime assumed by the IPCC in cost calculations. Real life can be longer with maintenance.",
+    "zh": "IPCC成本计算采用的寿命。维护得当可更长。"
+   },
+   "arah": "tinggi",
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "nilai": {
+    "surya": {
+     "angka": 25,
+     "teks": {
+      "id": "25 tahun",
+      "en": "25 years",
+      "zh": "25年"
+     }
+    },
+    "bayu": {
+     "angka": 25,
+     "teks": {
+      "id": "25 tahun",
+      "en": "25 years",
+      "zh": "25年"
+     }
+    },
+    "hidro": {
+     "angka": 50,
+     "teks": {
+      "id": "50 tahun",
+      "en": "50 years",
+      "zh": "50年"
+     }
+    },
+    "panas-bumi": {
+     "angka": 30,
+     "teks": {
+      "id": "30 tahun",
+      "en": "30 years",
+      "zh": "30年"
+     }
+    },
+    "bioenergi": {
+     "angka": 40,
+     "teks": {
+      "id": "40 tahun",
+      "en": "40 years",
+      "zh": "40年"
+     }
+    },
+    "batubara": {
+     "angka": 40,
+     "teks": {
+      "id": "40 tahun",
+      "en": "40 years",
+      "zh": "40年"
+     }
+    },
+    "gas": {
+     "angka": 30,
+     "teks": {
+      "id": "30 tahun",
+      "en": "30 years",
+      "zh": "30年"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Belum ada angka dari sumber yang dipakai",
+      "en": "No figure in the sources used",
+      "zh": "所用来源没有数据"
+     }
+    },
+    "nuklir": {
+     "angka": 60,
+     "teks": {
+      "id": "60 tahun",
+      "en": "60 years",
+      "zh": "60年"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IPCC AR5 Working Group III, Annex III: cost and performance parameters",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+     "tanggal": "2014"
+    }
+   ]
+  },
+  {
+   "k": "harga-tetap",
+   "nama": {
+    "id": "Biaya tahan terhadap harga bahan bakar",
+    "en": "Protection from fuel price swings",
+    "zh": "成本不受燃料价格影响"
+   },
+   "arti": {
+    "id": "Seberapa jauh biaya listrik berubah bila harga bahan bakar naik.",
+    "en": "How much the power cost moves when fuel prices rise.",
+    "zh": "燃料涨价时发电成本变化多大。"
+   },
+   "arah": "tinggi",
+   "satuan": {
+    "id": "keterangan",
+    "en": "description",
+    "zh": "说明"
+   },
+   "nilai": {
+    "surya": {
+     "angka": null,
+     "teks": {
+      "id": "Tinggi: tanpa bahan bakar",
+      "en": "High: no fuel",
+      "zh": "高：无燃料"
+     }
+    },
+    "bayu": {
+     "angka": null,
+     "teks": {
+      "id": "Tinggi: tanpa bahan bakar",
+      "en": "High: no fuel",
+      "zh": "高：无燃料"
+     }
+    },
+    "hidro": {
+     "angka": null,
+     "teks": {
+      "id": "Tinggi, tetapi terpengaruh kekeringan",
+      "en": "High, but drought matters",
+      "zh": "高，但受干旱影响"
+     }
+    },
+    "panas-bumi": {
+     "angka": null,
+     "teks": {
+      "id": "Tinggi: uap dari sumur sendiri",
+      "en": "High: own steam wells",
+      "zh": "高：自有蒸汽井"
+     }
+    },
+    "bioenergi": {
+     "angka": null,
+     "teks": {
+      "id": "Sedang: biomassa harus dibeli",
+      "en": "Medium: biomass must be bought",
+      "zh": "中：需购买生物质"
+     }
+    },
+    "batubara": {
+     "angka": null,
+     "teks": {
+      "id": "Rendah, kecuali harga dipatok",
+      "en": "Low, unless prices are capped",
+      "zh": "低，除非价格受限"
+     }
+    },
+    "gas": {
+     "angka": null,
+     "teks": {
+      "id": "Rendah: bahan bakar mendominasi",
+      "en": "Low: fuel dominates",
+      "zh": "低：燃料占主导"
+     }
+    },
+    "diesel": {
+     "angka": null,
+     "teks": {
+      "id": "Sangat rendah: ikut harga minyak",
+      "en": "Very low: follows oil prices",
+      "zh": "很低：随油价波动"
+     }
+    },
+    "nuklir": {
+     "angka": null,
+     "teks": {
+      "id": "Tinggi: porsi bahan bakar kecil",
+      "en": "High: small fuel share",
+      "zh": "高：燃料占比小"
+     }
+    }
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "World Nuclear Association, Economics of Nuclear Power",
+     "url": "https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power",
+     "tanggal": "2026-12-22"
+    },
+    {
+     "nama": "Gridwatch, Indonesia's 100 GW solar and BESS plan advances (biaya PLTD menurut IEEFA)",
+     "url": "https://gridwatch.ph/indonesias-100-gw-solar-and-bess-plan-advances-as-middle-east-crisis-exposes-diesel-dependency/",
+     "tanggal": "2026"
+    }
+   ]
+  }
+ ],
+ "unggul": [
+  {
+   "k": "tanpa-bahan-bakar",
+   "judul": {
+    "id": "Surya, angin, dan air tidak membeli bahan bakar",
+    "en": "Solar, wind and water buy no fuel",
+    "zh": "太阳能、风能和水电无需购买燃料"
+   },
+   "isi": {
+    "id": "Setelah dibangun, matahari, angin, dan aliran air tidak ditagih per ton atau per liter. IRENA menaksir energi terbarukan menghindarkan biaya bahan bakar fosil USD 480 miliar di dunia pada 2025. Biaya terbesarnya ada di awal, sehingga bunga pinjaman sangat menentukan, dan hasilnya tetap bergantung cuaca.",
+    "en": "Once built, sunshine, wind and flowing water are not billed by the tonne or litre. IRENA estimates renewables avoided USD 480 billion of fossil fuel costs worldwide in 2025. Most of the cost comes up front, so interest rates matter a lot, and output still depends on the weather.",
+    "zh": "建成之后，阳光、风和水流不按吨或升收费。IRENA估计，2025年可再生能源在全球避免了4800亿美元化石燃料支出。成本主要在前期，因此利率影响很大，出力仍取决于天气。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "biaya-turun",
+   "judul": {
+    "id": "Surya dan angin baru termasuk listrik termurah",
+    "en": "New solar and wind are among the cheapest power",
+    "zh": "新建太阳能和风电属于最便宜的电力"
+   },
+   "isi": {
+    "id": "IRENA mencatat rata-rata dunia 2025 untuk surya 4,4 sen dan angin darat 3,3 sen per kWh. Sejak 2010 biaya surya turun 89% dan angin darat 71%. Angka ini untuk energi yang dihasilkan. Baterai, jaringan, dan cadangan dihitung terpisah, dan kondisi Indonesia tidak selalu sama dengan rata-rata dunia.",
+    "en": "IRENA puts the 2025 world average at 4.4 US cents per kWh for solar and 3.3 for onshore wind. Since 2010 solar costs fell 89% and onshore wind 71%. These figures cover energy produced. Batteries, grids and backup are counted separately, and Indonesia does not always match the world average.",
+    "zh": "IRENA数据显示，2025年全球平均度电成本：光伏4.4美分，陆上风电3.3美分。自2010年以来，光伏成本下降89%，陆上风电下降71%。这些数字只计发电量，电池、电网和备用另算，印尼情况也不总与全球平均一致。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": "/surya"
+  },
+  {
+   "k": "emisi-rendah",
+   "judul": {
+    "id": "Emisi daur hidupnya jauh di bawah batu bara",
+    "en": "Life-cycle emissions are far below coal",
+    "zh": "全生命周期排放远低于煤电"
+   },
+   "isi": {
+    "id": "Dengan memasukkan tambang dan pabrik sekalipun, median IPCC untuk angin 11 gram CO2e per kWh, air 24, panas bumi 38, dan surya 48. Gas 490 dan batu bara 820. Bioenergi khusus 230, jadi tidak setara dengan yang lain. Nuklir juga rendah, 12 gram, meski tidak tergolong terbarukan.",
+    "en": "Even counting mines and factories, IPCC medians are 11 g CO2e per kWh for wind, 24 for hydro, 38 for geothermal and 48 for solar. Gas is 490 and coal 820. Dedicated bioenergy is 230, so it is not on par. Nuclear is also low at 12 g, though not renewable.",
+    "zh": "即使计入采矿和制造，IPCC中位数为：风电每千瓦时11克二氧化碳当量，水电24，地热38，光伏48；天然气490，煤电820。专用生物质为230，不可同等看待。核电也很低，仅12克，但不属于可再生能源。"
+   },
+   "sumber": [
+    {
+     "nama": "IPCC AR5 Working Group III, Annex III: cost and performance parameters",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+     "tanggal": "2014"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "udara-lebih-sehat",
+   "judul": {
+    "id": "Udara lebih bersih, korban lebih sedikit",
+    "en": "Cleaner air, fewer deaths",
+    "zh": "空气更清洁，死亡更少"
+   },
+   "isi": {
+    "id": "Per terawatt-jam, batu bara dikaitkan dengan sekitar 24,6 kematian dan minyak 18,4, terutama karena polusi udara. Surya sekitar 0,02 dan angin 0,04. WHO menaksir polusi udara luar ruang menyebabkan 4,5 juta kematian dini pada 2023, dari semua sumber, termasuk transportasi, industri, dan listrik.",
+    "en": "Per terawatt-hour, coal is linked to about 24.6 deaths and oil to 18.4, mostly from air pollution. Solar is about 0.02 and wind 0.04. WHO estimates outdoor air pollution caused 4.5 million premature deaths in 2023, counting all sources: transport, industry and power among them.",
+    "zh": "每太瓦时，煤电约对应24.6人死亡，燃油18.4人，主要源于空气污染；光伏约0.02人，风电0.04人。世卫组织估计，2023年室外空气污染造成450万人过早死亡，来源包括交通、工业和电力等。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, What are the safest and cleanest sources of energy?",
+     "url": "https://ourworldindata.org/safest-sources-of-energy",
+     "tanggal": "2020-02-10"
+    },
+    {
+     "nama": "WHO, Ambient (outdoor) air pollution, lembar fakta",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+     "tanggal": "2026-12-23"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "kurangi-impor",
+   "judul": {
+    "id": "Bisa mengurangi solar yang dibeli dari luar",
+    "en": "Can cut imported diesel",
+    "zh": "可减少进口柴油"
+   },
+   "isi": {
+    "id": "Indonesia mengimpor 5 juta kiloliter solar pada 2025, turun dari 8,3 juta pada 2024, terutama karena biodiesel B40. Angka itu mencakup semua pemakai, termasuk kendaraan dan industri. Di pulau yang masih memakai PLTD, tiap kWh dari surya, air, atau angin setempat mengurangi solar yang harus dikirim.",
+    "en": "Indonesia imported 5 million kl of diesel in 2025, down from 8.3 million in 2024, mainly due to B40 biodiesel. That covers all users, including vehicles and industry. On islands still running diesel, each kWh from local solar, water or wind reduces the fuel that must be shipped in.",
+    "zh": "印尼2025年进口柴油500万千升，低于2024年的830万千升，主要因为B40生物柴油。该数字涵盖车辆、工业等所有用户。在仍靠柴油发电的岛屿上，当地光伏、水电或风电每发一度电，就少运一些燃油。"
+   },
+   "sumber": [
+    {
+     "nama": "Katadata, Impor solar Indonesia turun 39% pada 2025",
+     "url": "https://katadata.co.id/amp/berita/energi/69606cf1d897c/impor-solar-indonesia-turun-39-pada-2025-bahlil-sebut-karena-biodiesel-b40/",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": "/akses-energi"
+  },
+  {
+   "k": "pulau-terpencil",
+   "judul": {
+    "id": "Di pulau berdiesel, surya dan baterai lebih murah",
+    "en": "On diesel islands, solar with batteries is cheaper",
+    "zh": "柴油供电岛屿上，光储更便宜"
+   },
+   "isi": {
+    "id": "IEEFA menaksir listrik PLTD di Indonesia 29 sampai 65 sen per kWh, sedangkan PLTS dengan baterai 8 sampai 20 sen. IESR, untuk enam sistem di Papua Barat Daya dan Nusa Tenggara Timur, mendapat 17,9 sampai 26,6 sen untuk sistem hibrida, semuanya di atas batas harga beli Perpres 112/2022 (11,0 sampai 17,2 sen). Hasil tiap pulau bergantung beban, lokasi, dan perawatan.",
+    "en": "IEEFA estimates diesel power in Indonesia at 29 to 65 US cents per kWh against 8 to 20 cents for solar with batteries. IESR, modelling six systems in Southwest Papua and East Nusa Tenggara, found 17.9 to 26.6 cents for hybrids, all above the Presidential Regulation 112/2022 price ceilings (11.0 to 17.2 cents). Results on each island depend on load, site and maintenance.",
+    "zh": "IEEFA估计印尼柴油发电成本为每千瓦时29至65美分，光伏加电池为8至20美分。IESR对西南巴布亚和东努沙登加拉六个系统建模，混合系统为17.9至26.6美分，均高于2022年第112号总统条例规定的电价上限（11.0至17.2美分）。各岛结果取决于负荷、场址和运维。"
+   },
+   "sumber": [
+    {
+     "nama": "Gridwatch, Indonesia's 100 GW solar and BESS plan advances (biaya PLTD menurut IEEFA)",
+     "url": "https://gridwatch.ph/indonesias-100-gw-solar-and-bess-plan-advances-as-middle-east-crisis-exposes-diesel-dependency/",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/hitung"
+  },
+  {
+   "k": "cepat-dibangun",
+   "judul": {
+    "id": "Surya dan angin darat cepat dibangun",
+    "en": "Solar and onshore wind build quickly",
+    "zh": "光伏和陆上风电建设快"
+   },
+   "isi": {
+    "id": "Sebuah kajian tenaga kerja UTS memakai asumsi konstruksi sekitar 1 tahun untuk surya dan 2 tahun untuk angin darat, dibanding 5 tahun untuk batu bara dan 10 tahun untuk nuklir. Izin, pembebasan lahan, dan sambungan jaringan belum termasuk, dan di lapangan sering lebih lama daripada konstruksinya.",
+    "en": "A UTS jobs study assumes about 1 year of construction for solar and 2 for onshore wind, against 5 for coal and 10 for nuclear. Permits, land acquisition and grid connection are excluded, and in practice they often take longer than building.",
+    "zh": "悉尼科技大学的一项就业研究假定建设周期：光伏约1年，陆上风电2年，煤电5年，核电10年。审批、征地和并网未计入，实际中往往比施工更耗时。"
+   },
+   "sumber": [
+    {
+     "nama": "Rutovitz dkk. (UTS), Calculating global energy sector jobs: 2015 methodology update",
+     "url": "https://opus.lib.uts.edu.au/bitstream/10453/43718/1/Rutovitzetal2015Calculatingglobalenergysectorjobsmethodology.pdf",
+     "tanggal": "2015-08"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "hemat-air",
+   "judul": {
+    "id": "Surya dan angin hampir tidak menghabiskan air",
+    "en": "Solar and wind use almost no water",
+    "zh": "光伏和风电几乎不耗水"
+   },
+   "isi": {
+    "id": "Menurut data Amerika Serikat, panel surya menghabiskan sekitar 4 liter air per MWh dan turbin angin hampir nol. Pembangkit batu bara dan nuklir dengan menara pendingin sekitar 2.500 liter. Keunggulan ini tidak berlaku untuk PLTA berwaduk, yang air waduknya menguap dalam jumlah besar.",
+    "en": "US data show solar panels consume about 4 litres of water per MWh and wind almost none. Coal and nuclear plants with cooling towers use about 2,500 litres. This advantage does not apply to reservoir hydro, which loses large volumes to evaporation.",
+    "zh": "美国数据显示，光伏每兆瓦时耗水约4升，风电几乎为零；采用冷却塔的煤电和核电约2500升。这一优势不适用于水库式水电，水库蒸发损失很大。"
+   },
+   "sumber": [
+    {
+     "nama": "Macknick dkk., Operational water consumption and withdrawal factors, Environmental Research Letters 7",
+     "url": "https://openei.org/datasets/files/969/pub/1748-9326_7_4_045802.pdf",
+     "tanggal": "2012"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "lapangan-kerja",
+   "judul": {
+    "id": "Membuka banyak pekerjaan, terutama saat memasang",
+    "en": "Creates many jobs, mainly during installation",
+    "zh": "带来大量就业，主要在安装期"
+   },
+   "isi": {
+    "id": "IRENA dan ILO mencatat sekitar 16,6 juta pekerjaan energi terbarukan di dunia pada 2024, naik 2,3%. China menampung sekitar 44%. Memasang 1 MW surya butuh sekitar 13 orang-tahun, batu bara 11,2, angin darat 3,2, dan gas 1,3. Angka ini per kapasitas terpasang, bukan per listrik yang dihasilkan. Sebagian besar pekerjaan pasang bersifat sementara dan tidak otomatis jatuh ke warga setempat.",
+    "en": "IRENA and ILO count about 16.6 million renewable energy jobs worldwide in 2024, up 2.3%. China hosts about 44%. Installing 1 MW of solar takes about 13 job-years, coal 11.2, onshore wind 3.2 and gas 1.3. These are per unit of capacity, not per unit of power produced. Most installation work is temporary and does not automatically go to local people.",
+    "zh": "IRENA与ILO统计，2024年全球可再生能源就业约1660万，增长2.3%，其中约44%在中国。安装1兆瓦光伏约需13人年，煤电11.2，陆上风电3.2，燃气1.3。这些按装机容量计算，而非按发电量。安装岗位多为临时性，也不会自动给当地人。"
+   },
+   "sumber": [
+    {
+     "nama": "ILO, laporan IRENA-ILO Renewable Energy and Jobs: Annual Review 2025",
+     "url": "https://www.ilo.org/resource/news/new-report-calls-stronger-public-role-building-domestic-supply-chains-and",
+     "tanggal": "2026-01-11"
+    },
+    {
+     "nama": "Rutovitz dkk. (UTS), Calculating global energy sector jobs: 2015 methodology update",
+     "url": "https://opus.lib.uts.edu.au/bitstream/10453/43718/1/Rutovitzetal2015Calculatingglobalenergysectorjobsmethodology.pdf",
+     "tanggal": "2015-08"
+    }
+   ],
+   "href": "/kerja"
+  }
+ ],
+ "batas": [
+  {
+   "k": "malam-dan-cuaca",
+   "tanya": {
+    "id": "Matahari tidak bersinar malam hari dan angin tidak selalu bertiup",
+    "en": "The sun does not shine at night and wind is not constant",
+    "zh": "夜里没有太阳，风也时有时无"
+   },
+   "jawab": {
+    "id": "Benar. Faktor kapasitas rata-rata surya hanya 16%. Jaringan perlu baterai, pembangkit yang bisa diatur, prakiraan cuaca, dan aturan operasi yang lebih luwes. IEA menilai hampir semua negara ASEAN masih di tahap awal integrasi dan banyak langkahnya murah. Di Indonesia, kontrak jangka panjang batu bara dan gas membatasi keluwesan itu.",
+    "en": "True. Solar's average capacity factor is only 16%. Grids need batteries, dispatchable plants, weather forecasts and more flexible operating rules. The IEA finds nearly all ASEAN countries are still in early integration phases, where many steps are cheap. In Indonesia, long-term coal and gas contracts limit that flexibility.",
+    "zh": "确实如此。光伏平均容量因子仅16%。电网需要电池、可调电源、气象预测和更灵活的运行规则。IEA认为几乎所有东盟国家仍处于并网初期，许多措施成本不高。在印尼，煤电和燃气长期合同限制了灵活性。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "IEA, Integrating Solar and Wind in Southeast Asia, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/integrating-solar-and-wind-in-southeast-asia/executive-summary",
+     "tanggal": "2025"
+    }
+   ],
+   "href": "/hitung"
+  },
+  {
+   "k": "boros-lahan",
+   "tanya": {
+    "id": "Butuh lahan luas",
+    "en": "It needs a lot of land",
+    "zh": "占地太多"
+   },
+   "jawab": {
+    "id": "Sebagian benar. Panel surya di tanah memakai sekitar 19 m2 per MWh, sedikit di atas batu bara (15) dan jauh di atas nuklir (0,3). Di atap hanya 3. Turbin angin tapaknya kecil, tetapi kawasannya luas dan masih bisa ditanami. Sengketa lahan tetap bisa terjadi, jadi warga perlu dilibatkan sejak awal.",
+    "en": "Partly true. Ground-mounted solar uses about 19 m2 per MWh, slightly above coal (15) and far above nuclear (0.3). Rooftop uses only 3. Wind turbines have a small footprint but spread over wide areas that can still be farmed. Land disputes can still happen, so communities need to be involved early.",
+    "zh": "部分正确。地面光伏每兆瓦时约占19平方米，略高于煤电（15），远高于核电（0.3）；屋顶光伏仅3。风机本身占地小，但分布范围广，土地仍可耕作。土地纠纷仍可能发生，需尽早让居民参与。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, How does the land use of different electricity sources compare? (data UNECE 2021)",
+     "url": "https://ourworldindata.org/land-use-per-energy-source",
+     "tanggal": "2022-06-16"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "mineral-kritis",
+   "tanya": {
+    "id": "Hanya memindahkan ketergantungan dari minyak ke mineral",
+    "en": "It just swaps oil dependence for mineral dependence",
+    "zh": "只是把对石油的依赖换成对矿产的依赖"
+   },
+   "jawab": {
+    "id": "Ada benarnya. Baterai, jaringan, dan panel butuh tembaga, litium, nikel, dan mineral lain. IEA memperingatkan pasokan tembaga bisa kurang 30% pada 2035, dan pemurnian terpusat di sedikit negara. Bedanya, mineral dipakai saat membangun, bukan dibakar tiap hari. Tambangnya, termasuk nikel di Indonesia, tetap membawa dampak lingkungan yang harus dikendalikan.",
+    "en": "There is truth in it. Batteries, grids and panels need copper, lithium, nickel and other minerals. The IEA warns copper supply could fall 30% short by 2035, and refining is concentrated in few countries. The difference is that minerals are used to build rather than burned daily. Mining, including nickel in Indonesia, still causes harm that must be controlled.",
+    "zh": "有一定道理。电池、电网和组件需要铜、锂、镍等矿产。IEA警告，到2035年铜供应可能短缺30%，且精炼集中在少数国家。区别在于矿产用于建设，而非每天燃烧。采矿（包括印尼的镍矿）仍有环境影响，必须管控。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA, Global Critical Minerals Outlook 2025, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+     "tanggal": "2025"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "limbah-panel",
+   "tanya": {
+    "id": "Panel bekas akan menjadi gunung sampah",
+    "en": "Old panels will pile up as waste",
+    "zh": "废旧组件会堆成山"
+   },
+   "jawab": {
+    "id": "Masalahnya nyata. IEA-PVPS dan IRENA memperkirakan limbah panel dunia bisa mencapai 78 juta ton pada 2050. Bahannya, sebagian besar kaca, bisa dipulihkan bila ada pengumpulan dan daur ulang, yang perlu disiapkan sejak sekarang. Batu bara juga meninggalkan abu setiap hari operasi, yang di Indonesia sebagian sudah digolongkan limbah non-B3 sejak 2021.",
+    "en": "The problem is real. IEA-PVPS and IRENA project global panel waste could reach 78 million tonnes by 2050. The material, mostly glass, can be recovered if collection and recycling exist, which needs preparing now. Coal also leaves ash every operating day, part of which Indonesia has classed as non-hazardous since 2021.",
+    "zh": "问题确实存在。IEA-PVPS与IRENA预计，到2050年全球组件废弃物可达7800万吨。若建立收集和回收体系，这些以玻璃为主的材料可以回收，现在就应准备。煤电在运行的每一天也产生灰渣，印尼自2021年起已将其中一部分列为非危险废物。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA-PVPS dan IRENA, End-of-Life Management: Solar Photovoltaic Panels",
+     "url": "https://iea-pvps.org/key-topics/irena-iea-pvps-end-of-life-solar-pv-panels-2016/",
+     "tanggal": "2016"
+    },
+    {
+     "nama": "Detikcom, KLHK jelaskan PP 22/2021 tentang abu batu bara",
+     "url": "https://news.detik.com/berita/d-5491006/klhk-jelaskan-pp-22-2021-tegaskan-masih-ada-abu-batu-bara-yang-termasuk-b3",
+     "tanggal": "2021-03-12"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "bendungan-menggusur",
+   "tanya": {
+    "id": "Bendungan menenggelamkan kampung",
+    "en": "Dams drown villages",
+    "zh": "水坝淹没村庄"
+   },
+   "jawab": {
+    "id": "Ini pernah terjadi dalam skala besar. World Commission on Dams pada 2000 menaksir bendungan besar di dunia, yang tidak semuanya untuk listrik, telah memindahkan 40 sampai 80 juta orang. PLTA baru perlu persetujuan warga, ganti rugi yang memulihkan penghidupan, dan kajian sungai. Pembangkit aliran sungai tanpa waduk besar umumnya berdampak lebih kecil.",
+    "en": "This has happened on a large scale. In 2000 the World Commission on Dams estimated large dams worldwide, not all of them built for power, had displaced 40 to 80 million people. New hydro needs community consent, compensation that restores livelihoods and river studies. Run-of-river plants without big reservoirs usually have smaller impacts.",
+    "zh": "这种情况曾大规模发生。世界水坝委员会2000年估计，全球大型水坝（并非都用于发电）已迫使4000万至8000万人迁移。新建水电需要征得居民同意、给予能恢复生计的补偿并做河流评估。无大型水库的径流式电站影响通常较小。"
+   },
+   "sumber": [
+    {
+     "nama": "Environmental Defense Fund, siaran pers atas laporan akhir World Commission on Dams",
+     "url": "https://www.edf.org/media/environmental-defense-applauds-dam-commissions-damning-report",
+     "tanggal": "2000-11-16"
+    }
+   ],
+   "href": "/hidro"
+  },
+  {
+   "k": "bioenergi-tidak-bersih",
+   "tanya": {
+    "id": "Membakar biomassa sama saja merusak hutan",
+    "en": "Burning biomass just destroys forests",
+    "zh": "烧生物质等于毁林"
+   },
+   "jawab": {
+    "id": "Bisa terjadi, tergantung asal bahannya. Limbah pertanian dan pabrik berbeda dengan kebun energi yang membuka hutan. Trend Asia memperkirakan co-firing di PLTU PLN butuh sekitar 2,3 juta hektar hutan tanaman energi dan berisiko deforestasi 625 ribu sampai 2,1 juta hektar. Itu proyeksi, bukan kerusakan yang sudah terukur. Asal bahan baku perlu dilacak.",
+    "en": "It can, depending on the feedstock. Farm and mill residues differ from energy plantations that clear forest. Trend Asia estimates co-firing at PLN coal plants would need about 2.3 million hectares of energy plantations, risking 625,000 to 2.1 million hectares of deforestation. These are projections, not measured losses. Feedstock must be traceable.",
+    "zh": "有可能，取决于原料来源。农业和工厂废弃物与毁林开辟的能源林不同。Trend Asia估计，PLN煤电厂掺烧需约230万公顷能源林，毁林风险为62.5万至210万公顷。这是预测，并非已测得的破坏。原料来源必须可追溯。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia, Mempertanyakan label transisi energi untuk PLTU co-firing (kajian Trend Asia)",
+     "url": "https://mongabay.co.id/2024/02/03/merpetanyakan-label-transisi-energi-untuk-pltu-co-firing-2/",
+     "tanggal": "2024-02-03"
+    },
+    {
+     "nama": "IPCC AR5 Working Group III, Annex III: cost and performance parameters",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+     "tanggal": "2014"
+    }
+   ],
+   "href": "/bioenergi"
+  },
+  {
+   "k": "panas-bumi-berisiko",
+   "tanya": {
+    "id": "Panas bumi mahal dan berisiko",
+    "en": "Geothermal is costly and risky",
+    "zh": "地热又贵又有风险"
+   },
+   "jawab": {
+    "id": "Sebagian benar. Bank Dunia menyebut biaya dan risiko pengeboran eksplorasi sebagai hambatan utama: sumur bisa gagal sebelum ada pendapatan. Rata-rata dunia IRENA 8,9 sen per kWh, di atas surya dan angin. Imbalannya, pasokan hampir sepanjang waktu dengan faktor kapasitas 85%. Lokasi di kawasan hutan dan dekat warga perlu dikaji dengan hati-hati.",
+    "en": "Partly true. The World Bank names the cost and risk of exploration drilling as the main barrier: wells can fail before any revenue. IRENA's world average is 8.9 cents per kWh, above solar and wind. In return it supplies almost around the clock at an 85% capacity factor. Sites in forests or near communities need careful study.",
+    "zh": "部分正确。世界银行指出，勘探钻井的成本和风险是主要障碍：可能在有收入前就打出失败井。IRENA全球平均成本为每千瓦时8.9美分，高于光伏和风电。回报是几乎全天供电，容量因子85%。位于林区或靠近居民的场址需谨慎评估。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, The Global Geothermal Development Plan: Mitigating Upstream Cost and Risk",
+     "url": "https://www.worldbank.org/en/results/2020/11/10/the-global-geothermal-development-plan-mitigating-upstream-cost-and-risk",
+     "tanggal": "2020-11-10"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": "/panas-bumi"
+  },
+  {
+   "k": "pekerja-batubara",
+   "tanya": {
+    "id": "Pekerja dan daerah batu bara akan jatuh",
+    "en": "Coal workers and regions will suffer",
+    "zh": "煤炭工人和产区会受冲击"
+   },
+   "jawab": {
+    "id": "Risikonya besar. Skenario penutupan tambang dalam kajian IISD menaksir lebih dari 490 ribu pekerjaan hilang di Kalimantan Timur saja, provinsi yang sangat bergantung pada batu bara. Pekerjaan energi terbarukan belum tentu muncul di tempat dan waktu yang sama. Perlu rencana ekonomi daerah, pelatihan ulang, dan jaring pengaman sebelum tambang ditutup.",
+    "en": "The risk is large. A mine closure scenario in an IISD study estimates more than 490,000 jobs lost in East Kalimantan alone, a province heavily dependent on coal. Renewable jobs may not appear in the same place or time. Regional economic plans, retraining and safety nets are needed before mines close.",
+    "zh": "风险很大。IISD研究的矿山关闭情景估计，仅高度依赖煤炭的东加里曼丹省就将失去超过49万个岗位。可再生能源岗位未必在同一地点、同一时间出现。关矿之前需要地区经济规划、再培训和社会保障。"
+   },
+   "sumber": [
+    {
+     "nama": "IISD, Just Transition of Coal in Indonesia",
+     "url": "https://www.iisd.org/system/files/2025-11/just-transition-coal-indonesia.pdf",
+     "tanggal": "2025-11"
+    }
+   ],
+   "href": "/transisi-pltu"
+  },
+  {
+   "k": "belum-tentu-murah",
+   "tanya": {
+    "id": "Di Indonesia batu bara masih lebih murah",
+    "en": "In Indonesia coal is still cheaper",
+    "zh": "在印尼煤电仍更便宜"
+   },
+   "jawab": {
+    "id": "Untuk sebagian keadaan, ya. PLTU yang sudah berdiri, dengan harga batu bara domestik dibatasi, sering lebih murah daripada surya berbaterai pada malam hari. Untuk pengganti diesel hitungannya sering berbalik, dan menurut IRENA lebih dari 90% pembangkit terbarukan skala besar baru pada 2025 lebih murah daripada pilihan fosil baru. Itu angka dunia, bukan khusus Indonesia. Jawabannya berbeda menurut lokasi, jam, dan sistem, sehingga perlu dihitung per kasus.",
+    "en": "In some cases, yes. Existing coal plants with capped domestic coal prices are often cheaper than solar with batteries at night. For diesel replacement the result often flips, and IRENA finds over 90% of new utility-scale renewables in 2025 were cheaper than the new fossil option. That is a world figure, not specific to Indonesia. The answer differs by place, hour and system, so it has to be worked out case by case.",
+    "zh": "部分情况下是的。在国内煤价受限的条件下，现有煤电厂夜间常比光伏加电池便宜。但在替代柴油方面结果常常相反；IRENA还指出，2025年超过90%的新建大型可再生能源项目比新建化石能源方案便宜。这是全球数字，并非印尼专属。答案因地点、时段和电网而异，需逐案测算。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Asia News Network (The Jakarta Post), Coal price cap must be revoked for energy transition",
+     "url": "https://asianews.network/?p=123966",
+     "tanggal": "2023-11-27"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": "/hitung"
+  }
+ ]
+}

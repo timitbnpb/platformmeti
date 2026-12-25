@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { urai, gabung, panen, SUMBER } from '../scripts/panen/daftar_resmi.mjs';
+import { urai, gabung, satukanAntrean, panen, SUMBER } from '../scripts/panen/daftar_resmi.mjs';
 import { gabung as gabungTkdn } from '../scripts/panen/kemenperin_tkdn.mjs';
 import { parseTkdn } from '../scripts/panen/panen_keuangan.mjs';
 
@@ -62,4 +62,11 @@ test('tkdn: hanya menambah; baris lama tetap; hasil rusak ditolak', () => {
   assert.equal(gabungTkdn(baru, halaman, { kini }), null, 'tidak ada yang baru, berkas tidak ditulis');
   assert.throws(() => gabungTkdn({ ...lama, baris: Array(10).fill(tua) }, halaman, { kini }), /ambang 5/);
   assert.throws(() => gabungTkdn(lama, [{ url: 'x', rows: rows.map((r) => ({ ...r, berlaku_sd: null })) }], { kini }), /masa berlaku/);
+});
+
+test('antrean: tinjauan orang di main menang; data-bot hanya menambah entri yang belum ada', () => {
+  const main = { baris: [{ id: 'a', status: 'diterima' }], mentah_terakhir: 5 }, bot = { baris: [{ id: 'b', status: 'baru' }, { id: 'a', status: 'perlu_tinjau' }], mentah_terakhir: 9 };
+  assert.deepEqual(satukanAntrean(main, bot).baris, [{ id: 'b', status: 'baru' }, { id: 'a', status: 'diterima' }]);
+  assert.equal(satukanAntrean(main, { baris: [{ id: 'a', status: 'perlu_tinjau' }] }), main);
+  assert.equal(satukanAntrean(null, bot), bot);
 });

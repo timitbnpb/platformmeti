@@ -9,7 +9,7 @@ import { rapikanPeta, pasangBatas, geoProvinsi, BATAS_ID } from "/inti/peta_indo
 import { geserPanel } from "/inti/panel_geser.js";
 import { namaProvinsiKode } from "/inti/tautan.js";
 import { batangHtml, pasangBar } from "/analisis.js";
-import { N, saring, kartuIsu, pilTema, pilStatus } from "/isu_umum.js";
+import { N, saring, kartuIsu, pilTema, pilStatusHtml } from "/isu_umum.js";
 
 const $ = (id) => document.getElementById(id);
 const warna = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || "gray";
@@ -73,7 +73,7 @@ function panel() {
   }
   const ar = saring(D.baris, S).filter((i) => i.prov.includes(pilih));
   el.innerHTML = `<div class="isu-panel-k">${lamb(pilih)}<div><b>${esc(namaProvinsiKode(pilih))}</b><small>${esc(t("isu.panel.n", { n: N(ar.length) }))}</small></div><a class="jm-lihat" href="/wilayah/${esc(pilih)}">${ikon("wilayah", 16)}<span>${esc(t("isu.d.wilayah"))}</span></a></div>
-    ${ar.length ? `<ul class="isu-panel-daftar">${ar.map((i) => `<li><a href="#${esc(i.id)}" class="isu-panel-i isu-t-${esc(i.tema)}"><span class="isu-pil-baris">${pilTema(i.tema)}${pilStatus(i.status)}</span><b>${esc(i.judul)}</b></a></li>`).join("")}</ul>` : `<p class="isu-panel-p">${esc(t("isu.panel.kosong"))}</p>`}`;
+    ${ar.length ? `<ul class="isu-panel-daftar">${ar.map((i) => `<li><a href="#${esc(i.id)}" class="isu-panel-i isu-t-${esc(i.tema)}"><span class="isu-pil-baris">${pilTema(i.tema)}${pilStatusHtml(i.status, i)}</span><b>${esc(i.judul)}</b></a></li>`).join("")}</ul>` : `<p class="isu-panel-p">${esc(t("isu.panel.kosong"))}</p>`}`;
 }
 function pilihProv(k) {
   pilih = k === pilih ? "" : k;

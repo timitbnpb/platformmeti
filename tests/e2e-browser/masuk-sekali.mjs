@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const BERKAS_KUE = join(dirname(fileURLToPath(import.meta.url)), "../../.wrangler/e2e-browser-hasil/kue-asap.json");
+export const BERKAS_KUE = join(process.env.E2E_HASIL || join(dirname(fileURLToPath(import.meta.url)), "../../.wrangler/e2e-browser-hasil"), "kue-asap.json");
 
 export default async function () {
   if (!process.env.E2E_SANDI) return;

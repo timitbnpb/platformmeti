@@ -1,0 +1,15 @@
+{"no":44,"sumber":[{"id": "lbl2024", "nama": "LBNL, Industry Decarbonization Roadmaps for Indonesia", "url": "https://eta-publications.lbl.gov/sites/default/files/industry_decarbonization_roadmaps_for_indonesia-final-rev2.pdf", "tanggal_ambil": "2026-12-25", "halaman": "14, 30, 52, 68, 80, 82, 94, 98; bagian 4.4.2", "tingkat_bukti": "akademik", "lisensi": "hak cipta LBNL; lisensi untuk pemerintah AS saja"}],"baris":[
+{"jenis": "intensitas_energi", "subsektor": "besi dan baja", "butir": "tanur tiup dan BOF", "tahun": 2020, "nilai": 20.4, "satuan": "GJ/t baja", "teks": "Energi total proses, bukan hanya panas", "sumber_id": "lbl2024"},
+{"jenis": "intensitas_energi", "subsektor": "besi dan baja", "butir": "EAF besi tua", "tahun": 2020, "nilai": 2.3, "satuan": "GJ/t baja", "teks": "Energi total proses, bukan hanya panas", "sumber_id": "lbl2024"},
+{"jenis": "intensitas_energi", "subsektor": "besi dan baja", "butir": "DRI-EAF", "tahun": 2020, "nilai": 10.7, "satuan": "GJ/t baja", "teks": "Energi total proses, bukan hanya panas", "sumber_id": "lbl2024"},
+{"jenis": "intensitas_energi", "subsektor": "besi dan baja", "butir": "pengerolan", "tahun": 2020, "nilai": 2.1, "satuan": "GJ/t baja", "teks": "Energi total proses, bukan hanya panas", "sumber_id": "lbl2024"},
+{"jenis": "intensitas_energi", "subsektor": "besi dan baja", "butir": "rata-rata tertimbang", "tahun": 2020, "nilai": 12.1, "satuan": "GJ/t baja", "teks": "Energi total proses, bukan hanya panas", "sumber_id": "lbl2024"},
+{"jenis": "pita_suhu", "subsektor": "semen", "butir": "kalsinasi", "tahun": null, "nilai": 1450, "satuan": "°C", "teks": "", "sumber_id": "lbl2024"},
+{"jenis": "pita_suhu", "subsektor": "amonia", "butir": "sintesis Haber-Bosch", "tahun": null, "nilai": null, "satuan": "°C", "teks": "400 sampai 600", "sumber_id": "lbl2024"},
+{"jenis": "pita_suhu", "subsektor": "tekstil", "butir": "panas proses", "tahun": null, "nilai": 150, "satuan": "°C maksimum", "teks": "", "sumber_id": "lbl2024"},
+{"jenis": "teknologi_pengganti", "subsektor": "tekstil", "butir": "ketel listrik, pompa panas <100 °C (komersial), sampai 150 °C (baru), surya termal", "tahun": null, "nilai": null, "satuan": "", "teks": "", "sumber_id": "lbl2024"},
+{"jenis": "teknologi_pengganti", "subsektor": "semen", "butir": "limbah padat dan biomassa, hidrogen hijau, klinker lebih rendah, CCS", "tahun": null, "nilai": null, "satuan": "", "teks": "", "sumber_id": "lbl2024"},
+{"jenis": "teknologi_pengganti", "subsektor": "besi dan baja", "butir": "EAF besi tua, DRI hidrogen, biomassa", "tahun": null, "nilai": null, "satuan": "", "teks": "", "sumber_id": "lbl2024"},
+{"jenis": "teknologi_pengganti", "subsektor": "amonia", "butir": "hidrogen elektrolisis", "tahun": null, "nilai": null, "satuan": "", "teks": "", "sumber_id": "lbl2024"},
+{"jenis": "teknologi_pengganti", "subsektor": "pulp dan kertas", "butir": "ketel listrik dan hibrida, pompa panas industri", "tahun": null, "nilai": null, "satuan": "", "teks": "", "sumber_id": "lbl2024"}
+]}

@@ -95,7 +95,7 @@ async function mulai() {
   await mulaiHalaman();
   $("isi").innerHTML = hantuHtml(3);
   try { d = await muatData("pasar_hijau.json"); } catch (e) { tampilGalat($("isi"), mulai); return; }
-  [km, orgs] = await Promise.all([muatKomitmen(), muatData("organisasi.json").then((o) => o.baris).catch(() => [])]);
+  [km, orgs] = await Promise.all([muatKomitmen(), muatData("organisasi_ringkas.json").then((o) => o.baris).catch(() => [])]);
   const gambar = () => { ubin(); rangka(); bagan(); };
   gambar();
   saatBahasa(gambar);

@@ -85,26 +85,32 @@ export function bangun() {
   const nPasar = minmaks(kb.map(([, a]) => lg(a.proyek_mw))), nAmdal = minmaks(kb.map(([, a]) => lg(a.amdal_n))), nPerda = minmaks(kb.map(([, a]) => lg(a.perda_n)));
   const normaKab = new Map(kb.map(([kode, a], i) => [kode, { mentah: a, norma: { pasar: nPasar[i], amdal: nAmdal[i], perda: nPerda[i] } }]));
 
-  const baris = kab.filter((k) => provinsi[k.prov]).map((k) => {
+  /* PVOUT per kabupaten (titik pusat, Global Solar Atlas), sama dengan atlas; norma min-maks antar kabupaten */
+  const atlKab = new Map(J('public/data/global/potensi_atlas.json').baris.map((b) => [b.kode, b.surya?.pvout_kwh_per_kwp_tahun ?? null]));
+  const dipakai = kab.filter((k) => provinsi[k.prov]);
+  const nPv = minmaks(dipakai.map((k) => atlKab.get(k.kode) ?? null));
+  const baris = dipakai.map((k, i) => {
     const nk = normaKab.get(k.kode), pn = provinsi[k.prov].norma;
-    const semua = skorTek('semua', pn, nk?.norma).skor;
-    const st = Object.fromEntries(TEK.map((t) => [t, skorTek(t, pn, nk?.norma).skor]));
-    return { kode: k.kode, nama: k.nama, jenis: k.jenis, prov: k.prov, dasar: nk ? 'provinsi+kabupaten' : 'provinsi', skor: semua, skor_tek: st, ...(nk ? { kab: nk.mentah, kab_norma: nk.norma } : {}) };
+    const kn = { ...(nk?.norma ?? {}), ...(nPv[i] === null ? {} : { pvout: nPv[i] }) };
+    const semua = skorTek('semua', pn, kn).skor;
+    const st = Object.fromEntries(TEK.map((t) => [t, skorTek(t, pn, kn).skor]));
+    return { kode: k.kode, nama: k.nama, jenis: k.jenis, prov: k.prov, dasar: nk ? 'provinsi+kabupaten' : 'provinsi', skor: semua, skor_tek: st, pvout: atlKab.get(k.kode) ?? null, kab_norma: kn, ...(nk ? { kab: nk.mentah } : {}) };
   });
   return {
     lapis: 'publik', dibangun_pada: TGL, jumlah: baris.length, tingkat_bukti: 'hipotesis',
-    metode: { rumus: 'Skor 0-100 = jumlah (bobot x norma 0-1) komponen yang ADA; komponen tanpa data dikeluarkan dan bobot dihitung ulang; minimal 5 komponen (semua teknologi) atau 4 (satu teknologi). Norma = min-maks antar 38 provinsi (celah, pasar, AMDAL, Perda memakai log(1+x)).', bobot_semua: BOBOT_SEMUA, bobot_tek: BOBOT_TEK, min_komponen: { semua: 5, tek: 4 } },
+    metode: { rumus: 'Skor 0-100 = jumlah (bobot x norma 0-1) komponen yang ADA; komponen tanpa data dikeluarkan dan bobot dihitung ulang; minimal 5 komponen (semua teknologi) atau 4 (satu teknologi). Norma = min-maks antar 38 provinsi, kecuali PVOUT antar kabupaten/kota (celah, pasar, AMDAL, Perda memakai log(1+x)).', bobot_semua: BOBOT_SEMUA, bobot_tek: BOBOT_TEK, min_komponen: { semua: 5, tek: 4 } },
     sumber: [
       { id: 'daftar', judul: 'Daftar kabupaten/kota Kemendagri (Wilayah-Administratif-Indonesia, regencies.csv), 514 baris; provinsi Papua dipetakan ke 6 provinsi berlaku dari nama', url: SUMBER_DAFTAR, lisensi: 'MIT', tanggal: TGL },
       { id: 'peluang', judul: 'data peluang METI: potensi RUEN 2015, terpasang HEESI 2025, BPP Kepmen ESDM 2020, faktor lokasi Perpres 112/2022', url: '/investasi#peluang', tanggal: '2026-11-07' },
       { id: 'atlas', judul: 'Global Solar Atlas 2.0 (PVOUT), satu titik per provinsi', url: 'https://globalsolaratlas.info/', tanggal: '2026-11-08' },
+      { id: 'atlas-kab', judul: 'Global Solar Atlas 2.0 (PVOUT), satu titik pusat per kabupaten/kota', url: 'https://globalsolaratlas.info/', tanggal: '2026-11-08' },
       { id: 'akses', judul: 'Statistik Ketenagalistrikan 2024 (desa non-PLN dan belum berlistrik) dan IDM Kemendes', url: '/data/desa_akses.json', tanggal: '2026-11-08' },
       { id: 'paket', judul: 'paket pemda METI: MW proyek, dokumen AMDAL, dan Perda yang menyebut kabupaten/kota (hasil pembacaan teks, dicocokkan lewat nama)', url: '/data/paket_pemda.json', tanggal: '2026-11-07' },
     ],
     celah: [
       'Peta koroplet per kabupaten tidak tersedia: batas wilayah dan koordinat kabupaten belum tersedia. Peta menampilkan provinsi (rata-rata skor kabupatennya) dan tabel menampilkan 514 kabupaten/kota.',
       'Kecepatan angin dan jaringan/gardu per kabupaten tidak masuk skor: tidak ada raster angin dan tidak ada titik gardu yang bisa dipetakan ke kabupaten tanpa poligon.',
-      'Komponen sumber daya, BPP, harga patokan, dan akses desa bernilai sama untuk semua kabupaten dalam satu provinsi (diwarisi); hanya pasar, AMDAL, dan Perda yang membedakan kabupaten, dan hanya untuk kabupaten yang namanya cocok di paket pemda METI.',
+      'Celah potensi, BPP, harga patokan, dan akses desa bernilai sama untuk semua kabupaten dalam satu provinsi (diwarisi). PVOUT dihitung per titik pusat kabupaten/kota; pasar, AMDAL, dan Perda hanya untuk kabupaten yang namanya cocok di paket pemda METI.',
       'Potensi RUEN bertahun 2015; BPP terbaru yang ada di berkas adalah BPP 2020.',
     ],
     provinsi, baris,

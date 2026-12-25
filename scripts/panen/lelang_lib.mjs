@@ -1,4 +1,5 @@
 /* /lelang: perakit dan pemeriksa public/data/lelang.json. Murni (tanpa jaringan); sumbernya seed terkurasi + tender.json + regulasi.json. */
+import { pasang, bacaPelengkap } from "../pipa/pelengkap.mjs";
 import { kodeProv } from "../../public/inti/prov_singkat.js";
 
 export const TAHAP = ["rencana", "pengumuman", "prakualifikasi", "penawaran", "pemenang", "ppa", "cod", "batal"];
@@ -28,12 +29,12 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
     const h = seed.HASIL_TENDER?.[p.id];
     if (h) Object.assign(p, h, { riwayat: [...p.riwayat, h.riwayat], sumber_id: h.riwayat.sumber_id, tingkat_bukti: "media" });
   }
-  const putaran = [...seed.PUTARAN, ...dariTender].map((p) => ({ ...p, tanggal: (p.riwayat.filter((x) => !x.tentatif).at(-1) || p.riwayat.at(-1)).tanggal }));
+  const putaran = [...seed.PUTARAN, ...dariTender].map((p) => ({ ...structuredClone(p), tanggal: (p.riwayat.filter((x) => !x.tentatif).at(-1) || p.riwayat.at(-1)).tanggal }));
   const peristiwa = seed.PERISTIWA.map((e) => {
     const r = e.regulasi_id && reg.get(e.regulasi_id);
     return { ...e, tanggal: e.tanggal || r?.tanggal_ditetapkan || null };
   });
-  return {
+  const hasil = {
     lapis: "publik", dibangun_pada: tanggal || seed.TGL_AMBIL, jumlah: putaran.length,
     meta: {
       metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
@@ -47,6 +48,8 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
     tautan: nama({ putaran, peristiwa, reg, proyek, program }),
     sumber, putaran, dpt: seed.DPT, peristiwa,
   };
+  for (const x of bacaPelengkap("lelang.json")) pasang(hasil.putaran, x);
+  return hasil;
 }
 
 const KODE = { perpres: "Perpres", permen: "Permen" };

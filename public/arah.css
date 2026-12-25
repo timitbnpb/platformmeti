@@ -11,3 +11,14 @@
 .ar-isi > button { justify-self: end; }
 .ar-saring, .ar-geser { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .ar-saring select, .ar-geser input { font: inherit; min-height: 36px; }
+.ar-lini { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.ar-lini > li { border-inline-start: 3px solid var(--brand); padding-inline-start: 16px; }
+.ar-lini h3 { margin: 0 0 8px; font-size: var(--t-body); }
+.ar-lini ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); }
+.ar-lini ul > li { display: grid; gap: 6px; align-content: start; }
+.ar-siapa { display: flex; flex-wrap: wrap; gap: 4px; }
+.ar-sel:disabled { cursor: default; color: var(--ink); border-style: dashed; }
+.ar-sel small { display: block; font-size: var(--t-label); }
+.pp-2 { background: color-mix(in srgb, var(--brand) 8%, transparent); }
+.pp-3 { background: color-mix(in srgb, var(--brand) 16%, transparent); }
+.pp-4 { background: color-mix(in srgb, var(--brand) 26%, transparent); }

@@ -142,7 +142,7 @@
   {
    "kode": "pengadaan",
    "angka": {
-    "nilai": 1,
+    "nilai": 2,
     "satuan": "tahap",
     "label": "2026-T1",
     "sumber": {
@@ -156,17 +156,23 @@
    "banding": {
     "sebelum": 2,
     "label_sebelum": "2025-T4",
-    "sekarang": 1,
+    "sekarang": 2,
     "label_sekarang": "2026-T1"
    },
    "seri": null,
-   "jumlah_peristiwa": 1,
+   "jumlah_peristiwa": 2,
    "peristiwa": [
     {
      "tanggal": "2026-01-08",
-     "judul": "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu): Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.",
+     "judul": "Lelang WKP panas bumi Telaga Ranu: Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.",
      "url": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
      "sumber": "Kontan"
+    },
+    {
+     "tanggal": "2026-01",
+     "judul": "Lelang PSPE panas bumi Cubadak Panti: PT Pertamina Geothermal Energy Tbk diumumkan sebagai calon pelaksana PSPE.",
+     "url": "https://www.petromindo.com/news/article/pge-wins-cubadak-panti-geothermal-pspe-mandate-in-west-sumatra",
+     "sumber": "Petromindo"
     }
    ]
   },

@@ -25,7 +25,6 @@ export function bangun(baris, asean) {
       bauran_listrik_persen: Object.fromEntries(Object.entries(KOLOM).map(([k, c]) => [k, nilai(c)])),
       pembangkitan_twh: nilai('electricity_generation'),
       intensitas_karbon_gco2_kwh: nilai('carbon_intensity_elec'),
-      kebijakan_kunci: null, tarif_feed_in_atau_lelang: null, target_ebt_nasional: null,
       sumber_url: 'https://github.com/owid/energy-data', tanggal_periksa: TANGGAL, tingkat_bukti: 'via-pihak-ketiga',
     };
   });

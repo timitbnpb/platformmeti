@@ -1,6 +1,6 @@
 {
  "lapis": "keberlanjutan",
- "dibangun_pada": "2026-11-08",
+ "dibangun_pada": "2026-12-25",
  "catatan": "Angka dibaca dari PDF laporan resmi; PDF asli ada pada tautan sumber. Cakupan baru sebagian: lihat jumlah.",
  "jumlah": 6,
  "org": {
@@ -691,7 +691,52 @@
      "judul": "Pernyataan penjaminan laporan keberlanjutan 2024"
     }
    ],
-   "metrik": [],
+   "metrik": [
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2024,
+     "nilai": 5117829.86,
+     "satuan": "tCO2e",
+     "sumber": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf",
+     "hal": 24,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "EST. jumlah segmen migas dan listrik (hitungan sendiri)"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2024,
+     "nilai": 74310.35,
+     "satuan": "tCO2e",
+     "sumber": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf",
+     "hal": 26,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "EST. jumlah segmen migas dan listrik (hitungan sendiri), berbasis lokasi"
+    },
+    {
+     "kunci": "emisi_s3",
+     "tahun": 2024,
+     "nilai": 25207283.02,
+     "satuan": "tCO2e",
+     "sumber": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf",
+     "hal": 27,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "EST. jumlah segmen migas dan listrik (hitungan sendiri)"
+    },
+    {
+     "kunci": "intensitas",
+     "tahun": 2024,
+     "nilai": 0.5,
+     "satuan": "tCO2e/MWh",
+     "sumber": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf",
+     "hal": 29,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "cakupan 1, pembangkit listrik saja"
+    }
+   ],
    "pasar": []
   },
   "ix_toba": {
@@ -704,7 +749,48 @@
      "url": "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf"
     }
    ],
-   "metrik": [],
+   "metrik": [
+    {
+     "kunci": "tenaga_kerja",
+     "tahun": 2020,
+     "nilai": 690,
+     "satuan": "orang",
+     "sumber": "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf",
+     "hal": 126,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "tenaga_kerja",
+     "tahun": 2021,
+     "nilai": 644,
+     "satuan": "orang",
+     "sumber": "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf",
+     "hal": 126,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "tenaga_kerja",
+     "tahun": 2022,
+     "nilai": 678,
+     "satuan": "orang",
+     "sumber": "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf",
+     "hal": 126,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "fatalitas",
+     "tahun": 2022,
+     "nilai": 1,
+     "satuan": "kasus",
+     "sumber": "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf",
+     "hal": 136,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    }
+   ],
    "pasar": []
   }
  }

@@ -1,0 +1,2175 @@
+{
+ "baris": [
+  {
+   "id": "in-pn-vietnam-surya",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Lonjakan surya Vietnam: apa yang bergeser?",
+    "en": "Vietnam's solar surge: what moved?",
+    "zh": "越南光伏激增：什么变了？"
+   },
+   "tanya": {
+    "id": "Apa yang terjadi pada porsi surya, batu bara, dan hidro Vietnam sebelum dan sesudah lonjakan suryanya?",
+    "en": "What happened to Vietnam's solar, coal and hydro shares before and after its solar surge?",
+    "zh": "越南光伏激增前后，光伏、煤电和水电占比如何变化？"
+   },
+   "inti": {
+    "id": "porsi surya dalam listrik Vietnam pada tahun terakhir data; bandingkan arah garis batu bara dan hidro",
+    "en": "solar share of Vietnam's electricity in the latest year; compare the direction of the coal and hydro lines",
+    "zh": "最新年份越南光伏发电占比；请对照煤电和水电曲线的走向"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi pembangkitan tahunan Ember untuk Vietnam. Garis surya menunjukkan bahwa lonjakan terjadi dalam waktu singkat; porsi tidak sama dengan jumlah TWh.",
+    "en": "Ember annual generation shares for Vietnam. Shares are not the same as TWh amounts."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-surya-satu-lima",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Dari porsi surya 1% ke 5%",
+    "en": "From 1% to 5% solar",
+    "zh": "光伏占比从1%到5%"
+   },
+   "tanya": {
+    "id": "Berapa tahun negara ASEAN dan pembanding membutuhkan untuk naik dari porsi surya 1 persen ke 5 persen?",
+    "en": "How many years did ASEAN and comparison countries need to go from a 1 percent to a 5 percent solar share?",
+    "zh": "东盟及对照国家的光伏占比从百分之一升到百分之五用了几年？"
+   },
+   "inti": {
+    "id": "waktu tercepat di antara negara yang sudah mencapainya; Indonesia belum tercantum karena porsi suryanya belum mencapai ambang awal",
+    "en": "the fastest time among countries that got there; Indonesia is absent because its solar share has not reached the first threshold",
+    "zh": "已达到该水平国家中用时最短者；印度尼西亚尚未达到起始门槛，故未列入"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih antara tahun pertama porsi surya mencapai 1% dan tahun pertama mencapai 5% menurut Ember. Negara ASEAN, Tiongkok, India, Jepang, dan dunia; hanya yang sudah mencapai keduanya yang tampil. Indonesia, Thailand, Malaysia, dan Singapura belum mencapai 5% sampai 2025.",
+    "en": "Years between first reaching 1% and first reaching 5% solar share (Ember). ASEAN, China, India, Japan and the world; only those that reached both are shown. Indonesia, Thailand, Malaysia and Singapore had not reached 5% by 2025."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-surya-pdb",
+   "grup": "data",
+   "bentuk": "sebar",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_pdb.json"
+   ],
+   "judul": {
+    "id": "Porsi surya dan tingkat pendapatan",
+    "en": "Solar share and income level",
+    "zh": "光伏占比与收入水平"
+   },
+   "tanya": {
+    "id": "Di mana porsi surya Indonesia dibanding negara lain menurut PDB per orang?",
+    "en": "Where does Indonesia's solar share sit against other countries by GDP per person?",
+    "zh": "按人均GDP比较，印度尼西亚的光伏占比处于什么位置？"
+   },
+   "inti": {
+    "id": "porsi surya Indonesia dalam listrik; negara dengan pendapatan serupa atau lebih rendah bisa dilihat di sumbu datar",
+    "en": "Indonesia's solar share of electricity; countries with similar or lower income can be read on the horizontal axis",
+    "zh": "印度尼西亚光伏发电占比；可在横轴上对照收入相近或更低的国家"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi surya (Ember) dan PDB per orang dolar berjalan (Bank Dunia) tahun 2024 untuk negara G20, ASEAN, dan dua tetangga Asia Selatan. Hubungan bukan bukti sebab-akibat.",
+    "en": "2024 solar share (Ember) and current-dollar GDP per person (World Bank). Correlation only."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia (PDB per orang) dan Ember (porsi surya)",
+     "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-bersih-permintaan",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Apakah listrik bersih mengejar permintaan?",
+    "en": "Is clean power keeping up with demand?",
+    "zh": "清洁电力跟得上需求吗？"
+   },
+   "tanya": {
+    "id": "Apakah tambahan listrik bersih negara ASEAN cukup menutup tambahan permintaan 2019 sampai 2024?",
+    "en": "Did added clean power cover added demand in ASEAN countries from 2019 to 2024?",
+    "zh": "2019至2024年，东盟各国新增清洁电力能否覆盖新增需求？"
+   },
+   "inti": {
+    "id": "bagian tambahan permintaan Indonesia yang tertutup tambahan listrik bersih",
+    "en": "share of Indonesia's added demand covered by added clean power",
+    "zh": "印度尼西亚新增需求中由新增清洁电力覆盖的比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih permintaan dan pembangkitan bersih (terbarukan plus nuklir) 2024 terhadap 2019, TWh, dari Ember.",
+    "en": "Change in demand and clean generation (renewables plus nuclear), 2019 to 2024, TWh, Ember."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   }
+  },
+  {
+   "id": "in-pn-puncak-batubara",
+   "grup": "data",
+   "bentuk": "tabel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Batu bara yang sudah melewati puncak",
+    "en": "Coal that has passed its peak",
+    "zh": "煤电已过峰值的国家"
+   },
+   "tanya": {
+    "id": "Di negara mana pembangkitan batu bara sudah melewati puncaknya, dan kapan?",
+    "en": "In which countries has coal generation passed its peak, and when?",
+    "zh": "哪些国家的煤电发电量已过峰值，峰值在何时？"
+   },
+   "inti": {
+    "id": "penurunan terbesar dari puncak di antara negara yang ditinjau",
+    "en": "the largest fall from peak among the countries reviewed",
+    "zh": "所考察国家中较峰值降幅最大者"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Puncak = tahun dengan pembangkitan batu bara tertinggi dalam data Ember sejak 2000, minimal tiga tahun sebelum data terakhir dan minimal 10 TWh; tahun puncak ditulis dalam kurung. Puncak sebelum 2000 tidak terlihat.",
+    "en": "Peak = highest coal generation since 2000, at least three years old and at least 10 TWh; peak year in brackets. Earlier peaks are not visible."
+   },
+   "tautan": [
+    "/transisi-pltu"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-ganti-batubara",
+   "grup": "data",
+   "bentuk": "panas",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Apa pengganti batu bara?",
+    "en": "What replaces coal?",
+    "zh": "什么替代了煤电？"
+   },
+   "tanya": {
+    "id": "Di negara yang porsi batu baranya turun paling banyak, sumber mana yang porsinya naik?",
+    "en": "In the countries where coal's share fell the most, which sources gained?",
+    "zh": "煤电占比降幅最大的国家，哪些电源占比上升？"
+   },
+   "inti": {
+    "id": "kenaikan porsi terbesar satu sumber di satu negara, antara 2015 dan 2024",
+    "en": "the largest share gain by one source in one country, 2015 to 2024",
+    "zh": "2015至2024年单一国家单一电源的最大占比增幅"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Enam negara (G20 dan ASEAN) dengan penurunan porsi batu bara terbesar 2015-2024. Angka negatif berarti porsi sumber itu juga turun. Minyak dan sumber kecil lain tidak ditampilkan.",
+    "en": "Six G20 or ASEAN countries with the largest fall in coal share 2015-2024. Negative means that source also fell. Oil and other minor sources are not shown."
+   },
+   "tautan": [
+    "/transisi-pltu"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-permintaan-tumbuh",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Seberapa cepat listrik yang diminta tumbuh?",
+    "en": "How fast is electricity demand growing?",
+    "zh": "电力需求增长有多快？"
+   },
+   "tanya": {
+    "id": "Seberapa cepat permintaan listrik Indonesia tumbuh dibanding Vietnam, India, Filipina, dan Tiongkok?",
+    "en": "How fast has Indonesia's electricity demand grown compared with Vietnam, India, the Philippines and China?",
+    "zh": "与越南、印度、菲律宾和中国相比，印度尼西亚电力需求增长有多快？"
+   },
+   "inti": {
+    "id": "indeks permintaan Indonesia pada tahun terakhir, dengan 2015 sebagai dasar indeks",
+    "en": "Indonesia's demand index in the latest year, with 2015 as the base year",
+    "zh": "最新年份印度尼西亚需求指数，以2015年为基期"
+   },
+   "satuan": {
+    "id": "indeks",
+    "en": "index",
+    "zh": "指数"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Permintaan listrik Ember tiap negara dibagi permintaan 2015, dikali 100.",
+    "en": "Each country's Ember demand divided by its 2015 value, times 100."
+   },
+   "tautan": [
+    "/sistem"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-porsi-asean",
+   "grup": "data",
+   "bentuk": "mekko",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Siapa besar di listrik ASEAN, dan isinya apa",
+    "en": "Who is big in ASEAN power, and with what",
+    "zh": "东盟电力谁体量大、靠什么"
+   },
+   "tanya": {
+    "id": "Berapa bagian Indonesia dalam listrik ASEAN, dan dari sumber apa?",
+    "en": "How large is Indonesia's part of ASEAN electricity, and from which sources?",
+    "zh": "印度尼西亚在东盟电力中占多大比重，来自哪些电源？"
+   },
+   "inti": {
+    "id": "bagian Indonesia dari pembangkitan delapan negara ASEAN yang digambar",
+    "en": "Indonesia's part of generation among the eight ASEAN countries shown",
+    "zh": "在图示八个东盟国家发电量中印度尼西亚所占比重"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Pembangkitan 2024 menurut Ember untuk delapan negara; Kamboja dan Brunei tidak digambar karena kecil.",
+    "en": "2024 Ember generation for eight countries; Cambodia and Brunei are small and omitted."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   }
+  },
+  {
+   "id": "in-pn-faktor-batubara",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Seberapa sibuk PLTU batu bara di Asia?",
+    "en": "How busy are Asia's coal plants?",
+    "zh": "亚洲煤电厂利用率多高？"
+   },
+   "tanya": {
+    "id": "Berapa faktor kapasitas batu bara tersirat di negara Asia, dan di mana Indonesia?",
+    "en": "What is the implied coal capacity factor across Asian countries, and where is Indonesia?",
+    "zh": "亚洲各国推算的煤电容量因子是多少，印度尼西亚处于何处？"
+   },
+   "inti": {
+    "id": "faktor kapasitas tersirat PLTU Indonesia pada 2024",
+    "en": "Indonesia's implied coal capacity factor in 2024",
+    "zh": "2024年印度尼西亚推算煤电容量因子"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Pembangkitan 2024 dibagi (kapasitas akhir tahun dikali 8.784 jam). Kapasitas yang baru masuk di tengah tahun dan pembangkit captive dapat menggeser hasil.",
+    "en": "2024 generation divided by end-year capacity times 8,784 hours. Mid-year additions and captive units can shift the result."
+   },
+   "tautan": [
+    "/transisi-pltu"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-fosil-asean",
+   "grup": "data",
+   "bentuk": "rentang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Porsi fosil ASEAN: menyempit atau melebar?",
+    "en": "ASEAN fossil shares: converging or spreading?",
+    "zh": "东盟化石电力占比：趋同还是分化？"
+   },
+   "tanya": {
+    "id": "Seberapa jauh jarak porsi listrik fosil terendah dan tertinggi di ASEAN, dan di mana Indonesia?",
+    "en": "How far apart are the lowest and highest fossil shares in ASEAN, and where is Indonesia?",
+    "zh": "东盟化石电力占比最低与最高相差多大，印度尼西亚在哪里？"
+   },
+   "inti": {
+    "id": "porsi fosil Indonesia pada tahun terakhir yang digambar",
+    "en": "Indonesia's fossil share in the latest year shown",
+    "zh": "图示最新年份印度尼西亚化石电力占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai minimum dan maksimum porsi fosil negara ASEAN per empat tahun dari Ember; garis tegak Indonesia.",
+    "en": "Minimum and maximum fossil share among ASEAN countries every four years (Ember); tick shows Indonesia."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-emisi-asean",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Bagian tiap negara dalam emisi listrik ASEAN",
+    "en": "Each country's part of ASEAN power emissions",
+    "zh": "东盟电力排放各国占比"
+   },
+   "tanya": {
+    "id": "Berapa bagian tiap negara dalam emisi listrik ASEAN?",
+    "en": "What part of ASEAN power-sector emissions does each country account for?",
+    "zh": "各国占东盟电力部门排放多少？"
+   },
+   "inti": {
+    "id": "bagian Indonesia dari emisi pembangkitan sepuluh negara ASEAN",
+    "en": "Indonesia's part of generation emissions across ten ASEAN countries",
+    "zh": "印度尼西亚在东盟十国发电排放中的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Emisi pembangkitan 2024 menurut Ember (setara CO2). Lima negara terbesar dan sisanya digabung.",
+    "en": "2024 generation emissions (Ember, CO2e). Top five and the rest combined."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "juta ton CO2e",
+    "en": "Mt CO2e",
+    "zh": "百万吨CO2当量"
+   }
+  },
+  {
+   "id": "in-pn-tambahan-dunia",
+   "grup": "data",
+   "bentuk": "jembatan",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Dari mana tambahan listrik dunia datang?",
+    "en": "Where did the world's added electricity come from?",
+    "zh": "全球新增电力从何而来？"
+   },
+   "tanya": {
+    "id": "Sumber mana yang memenuhi tambahan listrik dunia pada 2025 dibanding 2024?",
+    "en": "Which sources met the world's added electricity in 2025 compared with 2024?",
+    "zh": "2025年较2024年的全球新增电力由哪些电源提供？"
+   },
+   "inti": {
+    "id": "bagian tambahan yang datang dari surya; batang fosil di bawah nol berarti pembangkitan fosil turun",
+    "en": "part of the addition that came from solar; a fossil step below zero means fossil generation fell",
+    "zh": "新增部分中太阳能所占比例；化石能源为负表示化石发电下降"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih pembangkitan dunia 2025 dan 2024 per sumber dari Ember. Data 2025 masih bisa direvisi.",
+    "en": "World generation change 2024 to 2025 by source (Ember). 2025 data may be revised."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   }
+  },
+  {
+   "id": "in-pn-hidro-mekong",
+   "grup": "data",
+   "bentuk": "panel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Hidro di daratan ASEAN naik turun",
+    "en": "Hydro in mainland ASEAN swings",
+    "zh": "东盟大陆国家水电起伏"
+   },
+   "tanya": {
+    "id": "Seberapa sering hidro negara Mekong anjlok?",
+    "en": "How often does hydro fall sharply in Mekong countries?",
+    "zh": "湄公河国家水电多久出现一次大幅下滑？"
+   },
+   "inti": {
+    "id": "tahun dengan hidro anjlok tajam sejak 2000, di negara yang paling sering mengalaminya",
+    "en": "years with a sharp hydro fall since 2000, in the country that had the most",
+    "zh": "2000年以来水电大幅下滑的年数（出现最多的国家）"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "satuanNilai": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Pembangkitan hidro tahunan Ember 2000-2025 (sebagian negara belum punya angka 2025). Anjlok = turun lebih dari 10% dari tahun sebelumnya. Bisa karena curah hujan, operasi waduk, atau cara pencatatan; data tidak membedakannya.",
+    "en": "Annual hydro generation 2000-2025 (Ember; some countries lack 2025). A sharp fall is a drop of more than 10% from the previous year. It may reflect rainfall, reservoir operation or reporting; the data does not say."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-lewat-surya",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara_ember.json"
+   ],
+   "judul": {
+    "id": "Negara yang melewati porsi surya 10%",
+    "en": "Countries past 10% solar",
+    "zh": "光伏占比超过10%的国家"
+   },
+   "tanya": {
+    "id": "Berapa negara yang sudah memperoleh sepersepuluh atau lebih listriknya dari surya?",
+    "en": "How many countries get a tenth or more of their electricity from solar?",
+    "zh": "有多少国家的十分之一以上电力来自太阳能？"
+   },
+   "inti": {
+    "id": "jumlah negara dan wilayah pada tahun terakhir yang digambar",
+    "en": "number of countries and territories in the latest year shown",
+    "zh": "图示最新年份的国家和地区数量"
+   },
+   "satuan": {
+    "id": "negara",
+    "en": "countries",
+    "zh": "个国家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hitungan entitas negara di Ember dengan porsi surya minimal 10% pada tiap tahun; termasuk pulau dan sistem kecil. Data 2024.",
+    "en": "Count of Ember country entities with at least 10% solar share each year, including small island systems."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-bara-turun",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Porsi batu bara: siapa yang turun",
+    "en": "Coal share: who is falling",
+    "zh": "煤电占比：谁在下降"
+   },
+   "tanya": {
+    "id": "Bagaimana porsi batu bara berubah di negara yang pernah sangat bergantung padanya, dibanding Indonesia?",
+    "en": "How has coal's share changed in countries that once relied heavily on it, compared with Indonesia?",
+    "zh": "曾高度依赖煤电的国家，煤电占比如何变化？与印尼相比呢？"
+   },
+   "inti": {
+    "id": "porsi batu bara dalam listrik Indonesia pada tahun terakhir data",
+    "en": "coal share of Indonesia's electricity in the latest year",
+    "zh": "最新年份印尼电力中的煤电占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi pembangkitan tahunan menurut Ember untuk Indonesia, Tiongkok, India, Afrika Selatan, Polandia, dan Australia. Daftar negara dipilih, bukan seluruh negara berbatu bara.",
+    "en": "Ember annual generation shares for a selected set of coal-heavy countries, not all of them."
+   },
+   "tautan": [
+    "/transisi-pltu"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-surya-lompat",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Tambahan surya terbesar dalam setahun",
+    "en": "Biggest one-year solar addition",
+    "zh": "单年最大光伏增量"
+   },
+   "tanya": {
+    "id": "Berapa tambahan kapasitas surya terbesar dalam satu tahun yang pernah dicapai tiap negara ASEAN?",
+    "en": "What is the largest one-year solar capacity addition each ASEAN country has achieved?",
+    "zh": "东盟各国单年新增光伏装机的最高纪录是多少？"
+   },
+   "inti": {
+    "id": "rekor tambahan setahun Indonesia",
+    "en": "Indonesia's one-year record",
+    "zh": "印尼的单年最高增量"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "GW"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih kapasitas surya dua tahun berurutan menurut Ember, diambil yang terbesar sejak 2016; tahunnya ada di label. Data tahun terakhir tiap negara tidak sama.",
+    "en": "Largest year-on-year change in Ember solar capacity since 2016; the year is shown in the label."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-pakistan-surya",
+   "grup": "data",
+   "bentuk": "panel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Lompatan surya Pakistan",
+    "en": "Pakistan's solar jump",
+    "zh": "巴基斯坦的光伏跃升"
+   },
+   "tanya": {
+    "id": "Seberapa besar lompatan surya Pakistan dibanding Indonesia, dan apakah permintaan listriknya ikut turun?",
+    "en": "How big is Pakistan's solar jump next to Indonesia, and did its electricity demand fall?",
+    "zh": "与印尼相比，巴基斯坦光伏增长多大？其用电需求是否下降？"
+   },
+   "inti": {
+    "id": "tambahan listrik surya Pakistan sejak 2021; bandingkan dengan panel permintaannya",
+    "en": "solar generation Pakistan added since 2021; compare with its demand panel",
+    "zh": "2021年以来巴基斯坦新增的光伏发电量；请对照其需求分图"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Listrik surya dan permintaan tahunan menurut Ember. Tiap panel memakai skala sendiri, jadi tinggi garis antarpanel tidak sebanding.",
+    "en": "Ember annual solar generation and demand. Each panel has its own scale."
+   },
+   "tautan": [
+    "/surya"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-tanpa-hidro",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Terbarukan di luar hidro",
+    "en": "Renewables beyond hydro",
+    "zh": "水电以外的可再生能源"
+   },
+   "tanya": {
+    "id": "Negara mana yang porsi listrik terbarukan di luar hidronya naik paling banyak dalam sembilan tahun, dan di mana Indonesia?",
+    "en": "Which countries raised their non-hydro renewable share the most over nine years, and where is Indonesia?",
+    "zh": "九年间哪些国家非水可再生电力占比提升最多？印尼排在哪里？"
+   },
+   "inti": {
+    "id": "perubahan porsi terbarukan non-hidro Indonesia 2015 sampai 2024",
+    "en": "change in Indonesia's non-hydro renewable share, 2015 to 2024",
+    "zh": "2015至2024年印尼非水可再生占比的变化"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi surya, angin, bioenergi, dan terbarukan lain (termasuk panas bumi) 2024 dikurangi 2015. Peringkat hanya di antara negara Ember dengan pembangkitan minimal 50 TWh pada 2024. Tujuh teratas dan Indonesia.",
+    "en": "Solar, wind, bioenergy and other renewables share in 2024 minus 2015, ranked among countries generating at least 50 TWh."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-tambah-angin-surya",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Tambahan angin dan surya",
+    "en": "Wind and solar added",
+    "zh": "风光新增电量"
+   },
+   "tanya": {
+    "id": "Negara mana yang menambah listrik angin dan surya paling banyak selama 2019 sampai 2024, dan di urutan berapa Indonesia?",
+    "en": "Which countries added the most wind and solar power from 2019 to 2024, and where does Indonesia rank?",
+    "zh": "2019至2024年哪些国家新增风光发电量最多？印尼排第几？"
+   },
+   "inti": {
+    "id": "tambahan listrik angin dan surya Indonesia",
+    "en": "wind and solar generation Indonesia added",
+    "zh": "印尼新增的风光发电量"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Pembangkitan angin ditambah surya 2024 dikurangi 2019 menurut Ember, di antara semua negara yang punya data kedua tahun. Tujuh teratas dan Indonesia.",
+    "en": "Ember wind plus solar generation in 2024 minus 2019, across all countries with data for both years."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-impor-asean",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Impor listrik ASEAN",
+    "en": "ASEAN electricity imports",
+    "zh": "东盟电力进口"
+   },
+   "tanya": {
+    "id": "Berapa bagian permintaan listrik tiap negara ASEAN yang dipenuhi impor bersih, dan siapa pengekspor bersih?",
+    "en": "What share of each ASEAN country's demand is met by net imports, and who is a net exporter?",
+    "zh": "东盟各国用电需求中净进口占多少？谁是净出口国？"
+   },
+   "inti": {
+    "id": "porsi impor bersih dalam permintaan Indonesia",
+    "en": "net imports as a share of Indonesia's demand",
+    "zh": "净进口占印尼需求的比重"
+   },
+   "satuan": {
+    "id": "persen permintaan",
+    "en": "percent of demand",
+    "zh": "%（占需求）"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Impor bersih dibagi permintaan menurut Ember, 2015 dan 2024. Nilai minus berarti pengekspor bersih. Laos, pengekspor bersih terbesar (minus 143% pada 2015, minus 235% pada 2024), tidak digambar supaya negara lain terbaca.",
+    "en": "Ember net imports divided by demand, 2015 and 2024. Negative means net exporter. Laos, the largest net exporter (minus 143% in 2015, minus 235% in 2024), is left off the chart so the others can be read."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-gas-asean",
+   "grup": "data",
+   "bentuk": "panel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Porsi gas di ASEAN",
+    "en": "Gas share in ASEAN",
+    "zh": "东盟气电占比"
+   },
+   "tanya": {
+    "id": "Berapa porsi gas dalam listrik negara ASEAN, dan siapa yang sedang menaikkan atau menurunkannya?",
+    "en": "What share of ASEAN electricity comes from gas, and who is raising or lowering it?",
+    "zh": "东盟各国电力中天然气占多少？谁在提高、谁在降低？"
+   },
+   "inti": {
+    "id": "porsi gas Indonesia pada tahun terakhir data",
+    "en": "Indonesia's gas share in the latest year",
+    "zh": "最新年份印尼气电占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi pembangkitan gas tahunan menurut Ember. Panel memakai skala yang sama; tahun terakhir tiap negara bisa berbeda.",
+    "en": "Ember annual gas generation shares on a common scale; latest year differs by country."
+   },
+   "tautan": [
+    "/gas"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-pulau-angin-surya",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Angin dan surya di negara kepulauan",
+    "en": "Wind and solar in island nations",
+    "zh": "岛国的风光发电"
+   },
+   "tanya": {
+    "id": "Berapa porsi angin dan surya Indonesia dibanding Filipina, Jepang, Selandia Baru, dan Sri Lanka?",
+    "en": "How does Indonesia's wind and solar share compare with the Philippines, Japan, New Zealand and Sri Lanka?",
+    "zh": "印尼的风光占比与菲律宾、日本、新西兰和斯里兰卡相比如何？"
+   },
+   "inti": {
+    "id": "porsi angin dan surya dalam listrik Indonesia 2024",
+    "en": "wind and solar share of Indonesia's electricity in 2024",
+    "zh": "2024年印尼电力中风光占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi pembangkitan angin dan surya menurut Ember 2010 sampai 2024. Negara pembanding dipilih karena sama-sama negara pulau.",
+    "en": "Ember wind and solar generation shares, 2010 to 2024, for selected island countries."
+   },
+   "tautan": [
+    "/angin"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-sistem-surya",
+   "grup": "data",
+   "bentuk": "gelembung",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Ukuran sistem dan porsi surya",
+    "en": "System size and solar share",
+    "zh": "系统规模与光伏占比"
+   },
+   "tanya": {
+    "id": "Apakah porsi surya tinggi hanya ada di negara berjaringan besar, dan di mana Indonesia?",
+    "en": "Is a high solar share only found in large power systems, and where is Indonesia?",
+    "zh": "高光伏占比是否只出现在大型电力系统？印尼在哪里？"
+   },
+   "inti": {
+    "id": "porsi surya Indonesia 2024; bandingkan dengan negara yang permintaannya lebih kecil",
+    "en": "Indonesia's 2024 solar share; compare with countries with smaller demand",
+    "zh": "2024年印尼光伏占比；请对照需求更小的国家"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Permintaan listrik (skala log), porsi surya, dan listrik surya 2024 menurut Ember untuk negara pilihan, bukan seluruh dunia. Besar lingkaran adalah listrik surya.",
+    "en": "2024 demand (log scale), solar share and solar generation from Ember for selected countries. Bubble size is solar generation."
+   },
+   "tautan": [
+    "/surya"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-bio-asean",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Kapasitas bioenergi ASEAN",
+    "en": "ASEAN bioenergy capacity",
+    "zh": "东盟生物质装机"
+   },
+   "tanya": {
+    "id": "Berapa kapasitas listrik bioenergi tiap negara ASEAN, dan siapa yang tumbuh?",
+    "en": "How much bioenergy power capacity does each ASEAN country have, and who grew?",
+    "zh": "东盟各国生物质发电装机多少？谁在增长？"
+   },
+   "inti": {
+    "id": "kapasitas bioenergi Indonesia 2024",
+    "en": "Indonesia's bioenergy capacity in 2024",
+    "zh": "2024年印尼生物质装机"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kapasitas bioenergi (biomassa, biogas, sampah) menurut Ember, 2015 dan 2024, dibulatkan sumber ke 10 MW. Negara tanpa kapasitas tercatat dilewati.",
+    "en": "Ember bioenergy capacity for 2015 and 2024, rounded by the source to 10 MW."
+   },
+   "tautan": [
+    "/bioenergi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-tambahan-terbarukan",
+   "grup": "data",
+   "bentuk": "panas",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Porsi terbarukan dalam kapasitas baru",
+    "en": "Renewable share of new capacity",
+    "zh": "新增装机中的可再生占比"
+   },
+   "tanya": {
+    "id": "Berapa porsi kapasitas pembangkit baru yang terbarukan di tiap negara ASEAN tiap tahun?",
+    "en": "What share of new power capacity was renewable in each ASEAN country each year?",
+    "zh": "东盟各国每年新增装机中可再生能源占多少？"
+   },
+   "inti": {
+    "id": "porsi terbarukan dalam kapasitas tambahan Indonesia pada tahun terakhir yang ada",
+    "en": "renewable share of Indonesia's added capacity in the latest year",
+    "zh": "印尼最新年份新增装机中的可再生占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya kenaikan kapasitas per teknologi menurut Ember yang dijumlahkan; penghentian tidak dikurangkan. Sel kosong berarti tambahan kurang dari 0,05 GW.",
+    "en": "Only year-on-year capacity increases by technology are counted; retirements are not netted. Blank cells mean less than 0.05 GW added."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-nuklir-baru",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Pendatang baru nuklir",
+    "en": "New nuclear countries",
+    "zh": "核电新兴国家"
+   },
+   "tanya": {
+    "id": "Seberapa cepat nuklir mengisi listrik negara yang baru memakainya (UEA, Belarus, Iran)?",
+    "en": "How quickly has nuclear filled the power mix of newer users (UAE, Belarus, Iran)?",
+    "zh": "新兴核电国家（阿联酋、白俄罗斯、伊朗）的核电占比提升多快？"
+   },
+   "inti": {
+    "id": "porsi nuklir Uni Emirat Arab pada tahun terakhir data",
+    "en": "nuclear share of the UAE in the latest year",
+    "zh": "最新年份阿联酋核电占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi pembangkitan nuklir menurut Ember sejak 2010 untuk tiga negara yang reaktornya baru menyala dalam periode ini atau sesaat sebelumnya.",
+    "en": "Ember nuclear generation shares since 2010 for three newer nuclear countries."
+   },
+   "tautan": [
+    "/nuklir"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-jepang-nuklir",
+   "grup": "data",
+   "bentuk": "jembatan",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Saat nuklir Jepang berhenti",
+    "en": "When Japan's nuclear stopped",
+    "zh": "日本核电停摆之后"
+   },
+   "tanya": {
+    "id": "Ketika listrik nuklir Jepang hilang antara 2010 dan 2014, apa yang menggantikannya?",
+    "en": "When Japan's nuclear power vanished between 2010 and 2014, what replaced it?",
+    "zh": "2010至2014年日本核电归零，靠什么弥补？"
+   },
+   "inti": {
+    "id": "listrik nuklir yang hilang; batang naik adalah penggantinya, sisanya pembangkitan total turun",
+    "en": "nuclear power lost; rising bars replaced it, the rest came out of lower total generation",
+    "zh": "消失的核电量；上升柱为替代来源，其余为总发电量下降"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih pembangkitan per sumber 2014 dikurangi 2010 menurut Ember. Perbandingan dua tahun, bukan bukti bahwa tiap tambahan semata-mata menggantikan nuklir.",
+    "en": "Ember generation by source, 2014 minus 2010. A two-year comparison, not proof of direct substitution."
+   },
+   "tautan": [
+    "/nuklir"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-cina-surya",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Porsi Tiongkok dalam surya baru",
+    "en": "China's share of new solar",
+    "zh": "新增光伏中的中国份额"
+   },
+   "tanya": {
+    "id": "Berapa porsi Tiongkok dalam tambahan listrik surya dunia tiap tahun?",
+    "en": "What share of the world's added solar generation is China's each year?",
+    "zh": "每年全球新增光伏发电中中国占多少？"
+   },
+   "inti": {
+    "id": "porsi Tiongkok dalam tambahan surya dunia pada tahun terakhir",
+    "en": "China's share of the world's added solar in the latest year",
+    "zh": "最新年份中国占全球光伏增量的比重"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tambahan pembangkitan surya Tiongkok dibagi tambahan dunia, tahun ke tahun, menurut Ember. Ini listrik yang dihasilkan, bukan kapasitas terpasang.",
+    "en": "China's year-on-year solar generation increase divided by the world's (Ember). Generation, not capacity."
+   },
+   "tautan": [
+    "/surya"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-jarak-angin-surya",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_tren.json"
+   ],
+   "judul": {
+    "id": "Jarak Indonesia dari rata-rata",
+    "en": "Indonesia's gap to the average",
+    "zh": "印尼与平均水平的差距"
+   },
+   "tanya": {
+    "id": "Seberapa jauh porsi angin dan surya Indonesia dari rata-rata ASEAN dan dunia, tahun demi tahun?",
+    "en": "How far is Indonesia's wind and solar share from the ASEAN and world averages, year by year?",
+    "zh": "印尼风光占比与东盟及全球平均的差距逐年如何？"
+   },
+   "inti": {
+    "id": "selisih porsi dunia dan Indonesia pada tahun terakhir",
+    "en": "gap between the world and Indonesia in the latest year",
+    "zh": "最新年份全球与印尼的占比差"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "satuanNilai": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi angin dan surya menurut Ember, 2000 sampai 2025.",
+    "en": "Ember wind and solar shares, 2000 to 2025."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-jetp-terbarukan",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Negara peserta JETP",
+    "en": "JETP countries",
+    "zh": "JETP 参与国"
+   },
+   "tanya": {
+    "id": "Bagaimana porsi listrik terbarukan di negara peserta JETP (Indonesia, Vietnam, Afrika Selatan, Senegal) sejak 2018?",
+    "en": "How has the renewable share moved in the JETP countries (Indonesia, Vietnam, South Africa, Senegal) since 2018?",
+    "zh": "2018年以来 JETP 参与国（印尼、越南、南非、塞内加尔）可再生电力占比如何变化？"
+   },
+   "inti": {
+    "id": "porsi listrik terbarukan Indonesia pada tahun terakhir data",
+    "en": "Indonesia's renewable share in the latest year",
+    "zh": "最新年份印尼可再生电力占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi terbarukan menurut Ember. Kemitraan JETP disepakati pada 2021 sampai 2023, jadi perubahan sebelum itu bukan akibatnya. Senegal berhenti di 2024.",
+    "en": "Ember renewable shares. JETP deals date from 2021 to 2023, so earlier changes are not their effect. Senegal ends in 2024."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-g20-terbarukan",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Terbarukan G20, dulu dan kini",
+    "en": "G20 renewables, then and now",
+    "zh": "G20可再生占比今昔"
+   },
+   "tanya": {
+    "id": "Berapa porsi listrik terbarukan tiap negara G20 sekarang dibanding sembilan tahun sebelumnya?",
+    "en": "How does each G20 country's renewable share compare with nine years earlier?",
+    "zh": "G20 各国可再生电力占比与九年前相比如何？"
+   },
+   "inti": {
+    "id": "porsi listrik terbarukan Indonesia 2024",
+    "en": "Indonesia's renewable share in 2024",
+    "zh": "2024年印尼可再生电力占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi terbarukan menurut Ember, 2015 dan 2024, untuk negara anggota G20.",
+    "en": "Ember renewable shares in 2015 and 2024 for G20 member countries."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-bersih-orang",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Listrik bersih per orang",
+    "en": "Clean power per person",
+    "zh": "人均清洁电力"
+   },
+   "tanya": {
+    "id": "Berapa listrik rendah karbon per orang di tiap negara ASEAN?",
+    "en": "How much low-carbon electricity per person does each ASEAN country produce?",
+    "zh": "东盟各国人均低碳电力是多少？"
+   },
+   "inti": {
+    "id": "listrik rendah karbon per orang di Indonesia 2024",
+    "en": "low-carbon power per person in Indonesia, 2024",
+    "zh": "2024年印尼人均低碳电力"
+   },
+   "satuan": {
+    "id": "kWh per orang",
+    "en": "kWh per person",
+    "zh": "千瓦时/人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Pembangkitan bersih (terbarukan dan nuklir) 2024 menurut Ember dibagi penduduk menurut OWID.",
+    "en": "2024 clean generation (renewables and nuclear, Ember) divided by population (OWID)."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-emisi-listrik-orang",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Emisi listrik per orang",
+    "en": "Power emissions per person",
+    "zh": "人均电力排放"
+   },
+   "tanya": {
+    "id": "Berapa emisi sektor listrik per orang di negara G20 dan ASEAN?",
+    "en": "What are power-sector emissions per person in G20 and ASEAN countries?",
+    "zh": "G20 与东盟国家人均电力排放是多少？"
+   },
+   "inti": {
+    "id": "emisi listrik per orang di Indonesia 2024",
+    "en": "Indonesia's power emissions per person, 2024",
+    "zh": "2024年印尼人均电力排放"
+   },
+   "satuan": {
+    "id": "ton setara CO2 per orang",
+    "en": "tonnes CO2e per person",
+    "zh": "吨CO2当量/人"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Emisi pembangkitan listrik 2024 menurut Ember dibagi penduduk menurut OWID.",
+    "en": "2024 power emissions (Ember) divided by population (OWID)."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-puncak-emisi-listrik",
+   "grup": "data",
+   "bentuk": "tabel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Sudah turun dari puncak",
+    "en": "Past the emissions peak",
+    "zh": "已过排放峰值"
+   },
+   "tanya": {
+    "id": "Negara G20 atau ASEAN mana yang emisi listriknya sudah turun jauh dari puncaknya?",
+    "en": "Which G20 or ASEAN countries have power emissions well below their peak?",
+    "zh": "哪些 G20 或东盟国家的电力排放已大幅低于峰值？"
+   },
+   "inti": {
+    "id": "yang emisinya sudah paling sedikit sepersepuluh di bawah puncak",
+    "en": "at least a tenth below their peak",
+    "zh": "较峰值下降至少一成"
+   },
+   "satuan": {
+    "id": "negara",
+    "en": "countries",
+    "zh": "个国家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Emisi listrik 2024 dibanding angka tertinggi sejak 2000 menurut Ember. Hanya negara G20 dan ASEAN dengan puncak minimal 5 juta ton. Indonesia tidak tercantum karena belum turun sejauh itu.",
+    "en": "2024 power emissions against the highest value since 2000 (Ember), G20 and ASEAN countries with a peak of at least 5 million tonnes."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-kapasitas-beban",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Kapasitas dibanding beban rata-rata",
+    "en": "Capacity versus average load",
+    "zh": "装机与平均负荷之比"
+   },
+   "tanya": {
+    "id": "Berapa kali kapasitas terpasang negara ASEAN dibanding permintaan listrik rata-ratanya?",
+    "en": "How many times larger is installed capacity than average demand in ASEAN countries?",
+    "zh": "东盟各国装机容量是平均用电负荷的多少倍？"
+   },
+   "inti": {
+    "id": "kapasitas terpasang Indonesia dibagi permintaan rata-rata 2024",
+    "en": "Indonesia's capacity divided by average demand, 2024",
+    "zh": "2024年印尼装机与平均负荷之比"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kapasitas 2024 dibagi permintaan setahun per jam, keduanya dari Ember. Bukan cadangan daya: puncak beban dan pembangkit yang tak selalu tersedia tidak dihitung. Laos mengekspor, jadi nilainya tinggi.",
+    "en": "2024 capacity divided by average hourly demand (Ember). Not a reserve margin; peak load and availability are ignored."
+   },
+   "tautan": [
+    "/sistem"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-konsentrasi-sumber",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Bergantung pada satu sumber?",
+    "en": "Reliant on one source?",
+    "zh": "是否依赖单一电源？"
+   },
+   "tanya": {
+    "id": "Seberapa bergantung negara ASEAN pada satu sumber listrik, dulu dan sekarang?",
+    "en": "How dependent are ASEAN countries on a single power source, then and now?",
+    "zh": "东盟各国对单一电源的依赖过去和现在如何？"
+   },
+   "inti": {
+    "id": "konsentrasi sumber listrik Indonesia 2024; makin dekat satu, makin bergantung pada satu sumber",
+    "en": "Indonesia's 2024 concentration index; closer to one means more reliance on a single source",
+    "zh": "2024年印尼集中度指数；越接近一越依赖单一来源"
+   },
+   "satuan": {
+    "id": "indeks 0 sampai 1",
+    "en": "index from 0 to 1",
+    "zh": "指数（0至1）"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Jumlah kuadrat porsi sembilan sumber (indeks Herfindahl) dari data Ember, 2000 dan 2024.",
+    "en": "Sum of squared shares of nine sources (Herfindahl index) from Ember, 2000 and 2024."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-setara-surya",
+   "grup": "data",
+   "bentuk": "tabel",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Kapan negara lain di posisi Indonesia?",
+    "en": "When others were where Indonesia is",
+    "zh": "别国何时处于印尼现在的水平"
+   },
+   "tanya": {
+    "id": "Kapan negara lain pertama kali mencapai porsi surya setara Indonesia sekarang, dan berapa porsinya kini?",
+    "en": "When did other countries first reach Indonesia's current solar share, and where are they now?",
+    "zh": "其他国家何时首次达到印尼目前的光伏占比？现在又是多少？"
+   },
+   "inti": {
+    "id": "porsi surya Indonesia saat ini, acuan tabel ini",
+    "en": "Indonesia's current solar share, the benchmark for this table",
+    "zh": "印尼目前的光伏占比，即本表基准"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tahun pertama sejak 2000 porsi surya negara itu sama atau melampaui porsi Indonesia 2025, menurut Ember. Hanya 12 negara pilihan, bukan seluruh negara. Laju negara lain tidak menjamin laju Indonesia.",
+    "en": "First year since 2000 each country's solar share reached Indonesia's 2025 level (Ember). Only 12 selected countries, not all. Their pace does not predict Indonesia's."
+   },
+   "tautan": [
+    "/surya"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-afsel-surya-angin",
+   "grup": "data",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Surya dan angin Afrika Selatan",
+    "en": "South Africa's solar and wind",
+    "zh": "南非的风光发电"
+   },
+   "tanya": {
+    "id": "Bagaimana listrik surya dan angin Afrika Selatan tumbuh sejak program pengadaan swastanya dimulai?",
+    "en": "How have South Africa's solar and wind grown since its private procurement programme began?",
+    "zh": "南非启动独立电力采购计划后风光发电如何增长？"
+   },
+   "inti": {
+    "id": "listrik surya dan angin Afrika Selatan pada tahun terakhir",
+    "en": "South Africa's solar and wind generation in the latest year",
+    "zh": "最新年份南非风光发电量"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Pembangkitan surya dan angin menurut Ember 2010 sampai 2025. Grafik menunjukkan waktu, bukan membuktikan bahwa program pengadaan satu-satunya sebab.",
+    "en": "Ember solar and wind generation, 2010 to 2025. Timing only, not proof the programme was the sole cause."
+   },
+   "tautan": [
+    "/lelang"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-mayoritas-terbarukan",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Negara bermayoritas terbarukan",
+    "en": "Majority-renewable countries",
+    "zh": "可再生电力过半的国家"
+   },
+   "tanya": {
+    "id": "Berapa negara yang listriknya lebih dari separuh terbarukan, dan bertumpu pada sumber apa?",
+    "en": "How many countries get more than half their power from renewables, and on which source do they rely?",
+    "zh": "有多少国家可再生电力过半？主要靠什么？"
+   },
+   "inti": {
+    "id": "dengan porsi terbarukan di atas separuh pada 2024",
+    "en": "above half renewable in 2024",
+    "zh": "2024年可再生占比过半"
+   },
+   "satuan": {
+    "id": "negara",
+    "en": "countries",
+    "zh": "个国家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Negara Ember dengan porsi terbarukan 2024 di atas 50 persen, dikelompokkan menurut sumber terbarukan terbesarnya.",
+    "en": "Ember countries above 50 percent renewable in 2024, grouped by their largest renewable source."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-tambahan-orang",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-ember_orang.json"
+   ],
+   "judul": {
+    "id": "Listrik tambahan per orang",
+    "en": "Extra power per person",
+    "zh": "人均新增电量"
+   },
+   "tanya": {
+    "id": "Selama sepuluh tahun, berapa tambahan listrik per orang di negara ASEAN, dari fosil dan dari sumber bersih?",
+    "en": "Over ten years, how much extra power per person did ASEAN countries add, from fossil and from clean sources?",
+    "zh": "十年间东盟各国人均新增电量中，化石与清洁来源各多少？"
+   },
+   "inti": {
+    "id": "porsi fosil dalam tambahan listrik per orang di Indonesia",
+    "en": "fossil share of Indonesia's added power per person",
+    "zh": "印尼人均新增电量中化石能源占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "kWh per orang",
+    "en": "kWh per person",
+    "zh": "千瓦时/人"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Pembangkitan per orang 2024 dikurangi 2014, dipisah fosil dan bersih (Ember, penduduk OWID). Myanmar dan negara lain tampil bila kedua tahun tersedia.",
+    "en": "Generation per person in 2024 minus 2014, split into fossil and clean (Ember, OWID population)."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-energi-orang",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-co2.json"
+   ],
+   "judul": {
+    "id": "Energi per orang",
+    "en": "Energy per person",
+    "zh": "人均能源消费"
+   },
+   "tanya": {
+    "id": "Berapa energi primer per orang di Indonesia dibanding negara ASEAN, India, dan Tiongkok?",
+    "en": "How does primary energy per person in Indonesia compare with ASEAN peers, India and China?",
+    "zh": "印尼人均一次能源与东盟邻国、印度和中国相比如何？"
+   },
+   "inti": {
+    "id": "energi primer per orang Indonesia pada tahun terakhir data",
+    "en": "Indonesia's primary energy per person in the latest year",
+    "zh": "最新年份印尼人均一次能源"
+   },
+   "satuan": {
+    "id": "kWh per orang",
+    "en": "kWh per person",
+    "zh": "千瓦时/人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Energi primer (bukan hanya listrik) per orang menurut OWID, dengan metode substitusi untuk sumber non-fosil.",
+    "en": "Primary energy (not just electricity) per person from OWID, substitution method."
+   },
+   "tautan": [
+    "/kebutuhan"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-co2-orang",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-co2.json"
+   ],
+   "judul": {
+    "id": "CO2 per orang: Indonesia dan dunia",
+    "en": "CO2 per person: Indonesia and the world",
+    "zh": "人均CO2：印尼与世界"
+   },
+   "tanya": {
+    "id": "Berapa CO2 fosil per orang di Indonesia dibanding Vietnam, Thailand, India, Tiongkok, dan dunia?",
+    "en": "How does fossil CO2 per person in Indonesia compare with Vietnam, Thailand, India, China and the world?",
+    "zh": "印尼人均化石CO2与越南、泰国、印度、中国及世界相比如何？"
+   },
+   "inti": {
+    "id": "CO2 fosil per orang Indonesia 2024",
+    "en": "Indonesia's fossil CO2 per person, 2024",
+    "zh": "2024年印尼人均化石CO2"
+   },
+   "satuan": {
+    "id": "ton CO2 per orang",
+    "en": "tonnes CO2 per person",
+    "zh": "吨CO2/人"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "CO2 dari bahan bakar fosil dan semen per orang menurut OWID (Global Carbon Project). Perubahan lahan tidak dihitung.",
+    "en": "Fossil and cement CO2 per person from OWID. Land-use change excluded."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-lepas-kaitan",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-co2.json"
+   ],
+   "judul": {
+    "id": "Ekonomi naik, emisi ikut?",
+    "en": "Economy up, emissions too?",
+    "zh": "经济增长，排放也增长吗？"
+   },
+   "tanya": {
+    "id": "Apakah PDB per orang naik tanpa CO2 per orang ikut naik sebesar itu di negara pembanding?",
+    "en": "Did GDP per person rise without CO2 per person rising as much in comparison countries?",
+    "zh": "对照国家的人均GDP增长时，人均CO2是否增长得更少？"
+   },
+   "inti": {
+    "id": "kenaikan CO2 per orang Indonesia 2012 sampai 2022; bandingkan dengan titik PDB",
+    "en": "rise in Indonesia's CO2 per person, 2012 to 2022; compare with the GDP dot",
+    "zh": "2012至2022年印尼人均CO2涨幅；请对照GDP圆点"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perubahan persen 2012 ke 2022 untuk PDB per orang (dolar internasional) dan CO2 fosil per orang, dari OWID. Dua tahun ujung saja.",
+    "en": "Percent change 2012 to 2022 in GDP per person and fossil CO2 per person (OWID). Endpoints only."
+   },
+   "tautan": [
+    "/banding"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-angin-lepas-asia",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-irena.json"
+   ],
+   "judul": {
+    "id": "Angin lepas pantai Asia",
+    "en": "Asian offshore wind",
+    "zh": "亚洲海上风电"
+   },
+   "tanya": {
+    "id": "Berapa kapasitas angin lepas pantai di negara Asia pada 2015 dan 2025?",
+    "en": "How much offshore wind capacity did Asian countries have in 2015 and 2025?",
+    "zh": "2015年和2025年亚洲各国海上风电装机是多少？"
+   },
+   "inti": {
+    "id": "kapasitas Tiongkok, terbesar di Asia pada 2025; Indonesia belum tercatat punya",
+    "en": "capacity of China, Asia's leader in 2025; Indonesia has none recorded",
+    "zh": "2025年中国的装机，亚洲第一；印尼尚无记录"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "GW"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kapasitas angin lepas pantai menurut IRENA untuk Tiongkok, Taiwan, Vietnam, Jepang, Korea, dan India yang punya angka 2025.",
+    "en": "IRENA offshore wind capacity for Asian countries with a 2025 figure."
+   },
+   "tautan": [
+    "/angin"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA, IRENASTAT (nonkomersial, dengan atribusi)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/",
+     "lisensi": "IRENA: nonkomersial dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-panas-bumi",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-irena.json"
+   ],
+   "judul": {
+    "id": "Balapan panas bumi",
+    "en": "The geothermal race",
+    "zh": "地热装机竞赛"
+   },
+   "tanya": {
+    "id": "Berapa kapasitas panas bumi Indonesia dan negara pemakai besar lainnya pada 2015 dan 2025?",
+    "en": "How much geothermal capacity did Indonesia and other major users have in 2015 and 2025?",
+    "zh": "2015年和2025年印尼及其他主要地热国家装机是多少？"
+   },
+   "inti": {
+    "id": "kapasitas panas bumi Indonesia 2025",
+    "en": "Indonesia's geothermal capacity in 2025",
+    "zh": "2025年印尼地热装机"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kapasitas panas bumi menurut IRENA untuk sepuluh negara pilihan. Angka IRENA bisa berbeda dari angka ESDM.",
+    "en": "IRENA geothermal capacity for ten selected countries; may differ from national figures."
+   },
+   "tautan": [
+    "/panas-bumi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA, IRENASTAT (nonkomersial, dengan atribusi)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/",
+     "lisensi": "IRENA: nonkomersial dengan atribusi",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-pn-mobil-listrik",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_perbandingan-negara",
+   "sumber": [
+    "informasi/perbandingan-negara-mobil.json"
+   ],
+   "judul": {
+    "id": "Porsi mobil listrik baru",
+    "en": "Electric share of new cars",
+    "zh": "新车中的电动车占比"
+   },
+   "tanya": {
+    "id": "Berapa porsi mobil listrik dalam penjualan mobil baru Indonesia dibanding negara Asia dan dunia?",
+    "en": "What share of new car sales is electric in Indonesia, compared with Asian peers and the world?",
+    "zh": "印尼新车销量中电动车占比多少？与亚洲各国和世界相比呢？"
+   },
+   "inti": {
+    "id": "porsi mobil listrik dalam mobil baru di Indonesia pada tahun terakhir",
+    "en": "electric share of Indonesia's new cars in the latest year",
+    "zh": "最新年份印尼新车中的电动车占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Persen mobil baru yang listrik (baterai dan hibrida colok) menurut IEA lewat OWID, 2019 sampai 2025.",
+    "en": "Percent of new cars that are electric (battery and plug-in hybrid), IEA via OWID, 2019 to 2025."
+   },
+   "tautan": [
+    "/baterai-ev"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, electric car sales share (IEA)",
+     "url": "https://ourworldindata.org/grapher/electric-car-sales-share",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {"id":"rk19-ekspor-tahap","grup":"proyek","bentuk":"batang","modul":"paket_info_perbandingan-negara","sumber":["informasi/rek-19-ekspor.json"],"judul":{"id":"Listrik untuk Singapura: sampai tahap mana","en":"Power for Singapore: how far along","zh":"对新加坡供电：进展到哪一步"},"tanya":{"id":"Berapa kapasitas proyek Indonesia untuk Singapura di tiap tahap izin?","en":"How much Indonesian capacity for Singapore is at each licensing stage?","zh":"印尼对新加坡供电项目在各审批阶段的容量是多少?"},"inti":{"id":"berlisensi bersyarat di Singapura, belum ada yang mengekspor","en":"conditionally licensed in Singapore, none exporting yet","zh":"在新加坡获有条件许可，尚无项目出口"},"satuan":{"id":"GW","en":"GW","zh":"吉瓦"},"desimal":1,"bukti":"turunan","metode":{"id":"Dari Ember 2026. Lisensi dan persetujuan bersyarat diberikan regulator Singapura; keduanya bukan izin ekspor dari Indonesia dan bukan operasi. Rincian per perusahaan tidak ditampilkan karena halaman regulator Singapura tidak bisa dibuka.","en":"From Ember 2026. Conditional licences and approvals are granted by the Singapore regulator; neither is an Indonesian export permit nor operation. Per-company detail is not shown because the Singapore regulator's pages could not be opened."},"rujukan":[{"nama":"Ember 2026, perdagangan listrik Indonesia-Singapura","url":"https://ember-energy.org/latest-insights/investor-certainty-and-community-support-are-key-to-indonesia-singapore-power-trade/","tanggal":"2026-12-25"}],"tautan":["/pasar-listrik-hijau","/investasi"]},
+  {"id":"rk19-kabar","grup":"proyek","bentuk":"tabel","modul":"paket_info_perbandingan-negara","sumber":["informasi/rek-19-ekspor.json"],"judul":{"id":"Kabar terakhir kesepakatan listrik lintas negara","en":"Latest news on cross-border energy deals","zh":"跨境能源协议最新动态"},"tanya":{"id":"Kapan kabar terakhir ekspor listrik ke Singapura dan proyek AZEC, dan apa isinya?","en":"When was the latest news on power exports to Singapore and AZEC projects, and what did it say?","zh":"对新加坡电力出口和AZEC项目的最新消息是何时、内容是什么?"},"inti":{"id":"hari sejak kabar terbaru","en":"days since the newest item","zh":"天，距最近一条消息"},"satuan":{"id":"hari","en":"days","zh":"天"},"desimal":0,"bukti":"turunan","metode":{"id":"Sumbernya media (Detik, Kompas, Bloomberg Technoz) dan siaran pengembang Supreme Energy; pernyataan pejabat bisa berubah nada dari bulan ke bulan dan semuanya dicatat. Daftar resmi kesepakatan AZEC belum bisa dibuka, jadi ini bukan daftar lengkap. Hari dihitung dari tanggal kabar sampai hari ini.","en":"The sources are media (Detik, Kompas, Bloomberg Technoz) and a release by the developer, Supreme Energy; official statements have shifted in tone between months and all are listed. The official list of AZEC agreements could not be opened, so this is not complete. Days count from the news date to today."},"rujukan":[{"nama":"Detik, 6 Jul 2026","url":"https://finance.detik.com/energi/d-8562770/rencana-ri-ekspor-listrik-ke-singapura-tapi-harga-belum-win-win","tanggal":"2026-12-25"},{"nama":"Kompas, 2 Nov 2026","url":"https://money.kompas.com/read/2026/11/02/154056226/tegaskan-tak-ekspor-listrik-ke-singapura-bahlil-izin-di-esdm-bukan-danantara","tanggal":"2026-12-25"},{"nama":"Bloomberg Technoz, Des 2026","url":"https://www.bloombergtechnoz.com/detail-news/129588/bahlil-mau-izinkan-ekspor-listrik-ke-singapura-tapi-tarif-27-sen","tanggal":"2026-12-25"},{"nama":"Supreme Energy (pengembang), 5 Mei 2025: financial close Muara Laboh Unit 2","url":"https://www.supreme-energy.com/en/publication_/financial-close-reached-for-muara-laboh-geothermal-power-plant-unit-2-indonesia","tanggal":"2026-12-25"}],"tautan":["/pasar-listrik-hijau","/investasi"]}
+ ]
+}

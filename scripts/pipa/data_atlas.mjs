@@ -1,6 +1,7 @@
 // public/data/potensi_atlas.json: ringkasan Global Solar Atlas per provinsi (diturunkan dari public/data/wilayah.json, tanpa jaringan).
 // Angin (Global Wind Atlas): tidak ada ringkasan publik tanpa formulir/API terdokumentasi -> dicatat sebagai celah.
 //   node scripts/pipa/data_atlas.mjs <YYYY-MM-DD>
+import { pertahankanDiperbarui } from './transaksi.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,5 +20,6 @@ export function bangun(wilayah, tanggal) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tgl = process.argv[2] || process.env.TANGGAL_BANGUN; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('pakai: data_atlas.mjs YYYY-MM-DD');
   const o = bangun(JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/wilayah.json'), 'utf8')), tgl);
+  pertahankanDiperbarui(o, JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/potensi_atlas.json'), 'utf8')));
   fs.writeFileSync(path.join(ROOT, 'public/data/potensi_atlas.json'), JSON.stringify(o) + '\n'); console.log(o.baris.length, 'provinsi');
 }

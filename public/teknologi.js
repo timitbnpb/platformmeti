@@ -20,7 +20,7 @@ const KARTU = [
   { kode: "biomassa-sampah", foto: "biomassa-bantargebang", reg: ["bioenergi"] }, { kode: "penyimpanan", foto: "penyimpanan-baterai", reg: ["penyimpanan"] }, { kode: "hidrogen", foto: "hidrogen-spbu", reg: ["hidrogen"] },
   { kode: "nuklir", foto: "nuklir-siwabessy", reg: ["nuklir"] }, { kode: "gas", ik: "gas" }, { kode: "pltu", foto: "transisi-berkeadilan", ik: "industri" },
 ];
-const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"], ["/sertifikasi", "sert.nav", "lencana"]];
+const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"], ["/sertifikasi", "sert.nav", "lencana"], ["/penerapan#inovasi", "int.tab", "labu"]];
 let PRY, RG, PLTU, GAS, AK;
 /* angka terpasang nasional = angka utama situs (LAKIN EBTKE 2025) dari angka_kunci.json */
 const TERPASANG = { surya: "kapasitas_surya", bayu: "kapasitas_bayu", hidro: "kapasitas_hidro", "panas-bumi": "kapasitas_panas_bumi", bioenergi: "kapasitas_bioenergi" };
@@ -82,4 +82,9 @@ export async function pasang() {
   amat.observe($("tkTren"));
   /* potensi dan arah tiap energi (P6) */
   import("/arah.js").then((x) => x.saatDekat($("tkArah"), x.pasangPotensi, ["potensi-arah"])).catch((e) => console.error(e));
+  /* patokan dunia lawan Indonesia (P17); wadah dibuat di sini supaya teknologi.html tidak berubah */
+  $("tkArah").insertAdjacentHTML("afterend", '<div id="tkSota"></div>');
+  import("/arah.js").then((x) => x.saatDekat($("tkSota"), (w) => import("/sota_teknologi.js").then((y) => y.pasang(w)), ["sota"])).catch((e) => console.error(e));
+  /* inovasi ke depan (LEMBAR-LENGKAP §8): modul dan data baru diunduh saat mendekati layar */
+  import("/arah.js").then((x) => x.saatDekat($("inovasi-depan"), (w) => import("/inovasi_depan.js").then((m) => m.pasang(w)), ["inovasi-depan"])).catch((e) => console.error(e));
 }

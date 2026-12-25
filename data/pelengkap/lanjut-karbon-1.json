@@ -1,0 +1,123 @@
+{
+ "berkas": "karbon_registri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kr_vcs1477",
+   "isi": {
+    "luas_ha": 157875
+   },
+   "sumber": {
+    "luas_ha": "https://katinganmentaya.com/news-and-stories/en/kmp-returns-to-the-global-carbon-market-with-issuance-of-173m-aarated-credits"
+   }
+  },
+  {
+   "id": "kr_vcs1899",
+   "isi": {
+    "luas_ha": 22920
+   },
+   "sumber": {
+    "luas_ha": "https://forestcarbon.com/projects/sumatra-merang-peatland-project"
+   }
+  },
+  {
+   "id": "kr_vcs5799",
+   "isi": {
+    "luas_ha": 19752
+   },
+   "sumber": {
+    "luas_ha": "https://www.wildlifeworks.com/redd-projects-gerbang-barito-indonesia"
+   }
+  },
+  {
+   "id": "kr_gs13164",
+   "isi": {
+    "luas_ha": 11800
+   },
+   "sumber": {
+    "luas_ha": "https://public-api.goldstandard.org/projects?query=GS13164"
+   }
+  },
+  {
+   "id": "kr_gs942",
+   "isi": {
+    "kapasitas_mw": 2
+   },
+   "sumber": {
+    "kapasitas_mw": "https://finance.detik.com/energi/d-3177515/pln-dan-perusahaan-sawit-kerja-sama-salurkan-listrik-dari-pembangkit-biogas"
+   }
+  },
+  {
+   "id": "kr_gs423",
+   "isi": {
+    "kapasitas_mw": 1
+   },
+   "sumber": {
+    "kapasitas_mw": "https://hpnet.org/blog/archives/09-2020"
+   }
+  },
+  {
+   "id": "kr_vcs3297",
+   "isi": {
+    "kapasitas_mw": 3
+   },
+   "sumber": {
+    "kapasitas_mw": "https://gree-energy.com/project/hamparan"
+   }
+  },
+  {
+   "id": "kr_spe_10_pr_iv_2024_17599",
+   "isi": {
+    "validator": "PT TUV NORD Indonesia",
+    "verifikator": "PT TUV NORD Indonesia",
+    "metodologi": "MSEP-014"
+   },
+   "sumber": {
+    "validator": "https://api.srnmenlh.id/api/statistic/mitigation/b6646af0-4463-4446-a1a0-6c7d170461d3",
+    "verifikator": "https://api.srnmenlh.id/api/statistic/mitigation/b6646af0-4463-4446-a1a0-6c7d170461d3",
+    "metodologi": "https://asset.srnmenlh.id/srn-menlhk/files/b0cd388c-cd26-4415-9ef8-4e1d152a853e.pdf"
+   }
+  },
+  {
+   "id": "kr_spe_11_pr_vi_2024_16141",
+   "isi": {
+    "validator": "PT SUCOFINDO",
+    "verifikator": "PT SUCOFINDO",
+    "metodologi": "MSEP-008",
+    "kapasitas_mw": 440
+   },
+   "sumber": {
+    "validator": "https://api.srnmenlh.id/api/statistic/mitigation/ab108506-809b-4dc6-8aaf-d01b65d93e46",
+    "verifikator": "https://api.srnmenlh.id/api/statistic/mitigation/ab108506-809b-4dc6-8aaf-d01b65d93e46",
+    "metodologi": "https://asset.srnmenlh.id/srn-menlhk/files/20032a56-c391-411c-999f-22732c017cbd.pdf",
+    "kapasitas_mw": "https://asset.srnmenlh.id/srn-menlhk/files/20032a56-c391-411c-999f-22732c017cbd.pdf"
+   }
+  },
+  {
+   "id": "kr_spe_11_pr_v_2023_10867",
+   "isi": {
+    "validator": "PT Mutuagung Lestari",
+    "verifikator": "PT Mutuagung Lestari",
+    "metodologi": "MSEP-009"
+   },
+   "sumber": {
+    "validator": "https://api.srnmenlh.id/api/statistic/mitigation/0088e9e7-eca0-41db-adc8-06574a31af73",
+    "verifikator": "https://api.srnmenlh.id/api/statistic/mitigation/0088e9e7-eca0-41db-adc8-06574a31af73",
+    "metodologi": "https://asset.srnmenlh.id/srn-menlhk/files/60da2670-62d5-4b7c-a1b2-752fed38a870.pdf"
+   }
+  },
+  {
+   "id": "kr_spe_10_pr_x_2023_16887",
+   "isi": {
+    "validator": "PT SUCOFINDO",
+    "verifikator": "PT SUCOFINDO",
+    "metodologi": "MSEP-001"
+   },
+   "sumber": {
+    "validator": "https://api.srnmenlh.id/api/statistic/mitigation/edda5dd0-97a1-479c-910a-08b5b6c7ee27",
+    "verifikator": "https://api.srnmenlh.id/api/statistic/mitigation/edda5dd0-97a1-479c-910a-08b5b6c7ee27",
+    "metodologi": "https://asset.srnmenlh.id/srn-menlhk/files/46c88537-22c8-4502-bb28-0592f5306890.pdf"
+   }
+  }
+ ]
+}

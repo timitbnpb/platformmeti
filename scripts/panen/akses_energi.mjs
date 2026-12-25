@@ -5,10 +5,11 @@
 // Tidak ada pengambilan jaringan di sini: halaman sumber dibaca satu per satu (robots/jeda/UA METI) lalu dikurasi ke panen.json.
 import fs from 'node:fs';
 import path from 'node:path';
+import { pasang, bacaPelengkap } from '../pipa/pelengkap.mjs';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, f), 'utf-8'));
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-12-25').slice(10);
 const pct = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : null);
 
 export function bangun() {
@@ -42,7 +43,7 @@ export function bangun() {
   });
   const t = p.efisiensi.tenaga;
   const nas = k.meta.nasional;
-  return {
+  const hasil = {
     lapis: 'akses_energi', dibangun_pada: TANGGAL, tahun_data: 2026,
     nasional: {
       re_2024_persen: nas.rasio_elektrifikasi_persen, re_2026: p.re_nasional_2026,
@@ -72,6 +73,8 @@ export function bangun() {
       { id: 'Jumlah manajer dan auditor energi bersertifikat terbaru, serta pangsa perempuan sektor EBT Indonesia, tidak terbit; angka tertua 2021 dan global IRENA dipakai sebagai pembanding.', en: 'Latest certified energy managers and auditors, and the women share of Indonesia\'s RE sector, are not published; the 2021 figures and the global IRENA figure serve as benchmarks.' },
     ],
   };
+  for (const x of bacaPelengkap('akses_energi.json')) pasang(hasil, x);
+  return hasil;
 }
 
 export function periksa(o) {

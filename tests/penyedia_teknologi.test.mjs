@@ -55,3 +55,12 @@ test('bangun: anggota AESI cocok nama jadi terhubung, sisanya kandidat; kebutuha
 test('tiap baris punya bidang direktori baru', () => {
   for (const x of d.baris) for (const f of ['keanggotaan', 'kebutuhan_dilayani', 'layanan_terdeteksi', 'jangkauan_layanan', 'iso_sni_disebut', 'proyek_rujukan']) assert.ok(Array.isArray(x[f]), x.id + ' ' + f);
 });
+
+test('kapasitas berlabel komponen dan status; SEG sel mengikuti rantai_plts, bukan rencana 5 GW', async () => {
+  const { tandaiKapasitas } = await import('../scripts/pipa/penyedia_teknologi.mjs');
+  for (const b of d.baris) assert.equal(!!b.kapasitas_komponen, b.kapasitas_mwp_tahun != null, b.id);
+  assert.deepEqual(d.baris.filter((b) => b.nama === 'SEG Solar Indonesia').map((b) => [b.kapasitas_mwp_tahun, b.kapasitas_komponen]), [[2000, 'sel']]);
+  const r = { pabrikan: [], fasilitas_lain: [{ nama: 'X (sel)', satuan: 'MWp/tahun', kapasitas: 7, komponen: ['sel surya'], status: 'rencana' }] };
+  assert.equal(tandaiKapasitas([{ nama: 'X', kandidat_baru: true, kapasitas_mwp_tahun: 9 }], r)[0].kapasitas_status, 'rencana');
+  assert.equal(tandaiKapasitas([{ nama: 'Y', kapasitas_mwp_tahun: null }], r)[0].kapasitas_komponen, undefined);
+});

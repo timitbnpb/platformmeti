@@ -9,6 +9,7 @@ import { exHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { pilTek } from "/inti/ikon_tek.js";
 import { batang } from "/grafik.js";
+import { muatTeks, tt } from "/info_kerangka.js";
 import { kapasitasPerOrang, bauranEbt, TEK_BAURAN, rentangTahun, lantai2 } from "/tertaut.js";
 import { muatData, tampilGalat, sumberHtml, sumberLipat, pasangAksi, kartuHtml, batangHtml, pasangBar, temuanHtml, heroVisual, ubinHtml, pil, teksTek, teksStatus, num, saatBahasa, amanUrl } from "/analisis.js";
 
@@ -275,7 +276,7 @@ function figPerOrang() {
   const w = (v) => num(v, v < 100 ? 1 : 0) + " W", thKap = rentangTahun(D.baris, "kapasitas_tahun"), thPend = rentangTahun(D.baris, "penduduk_tahun"), src = D.sumber[0];
   figur("f-orang", "orang", "wpr.orang.ey", hlHtml("wpr.orang.j", { nama: top.nama, nas: w(r.acuan) }, w(top.w)),
     `${esc(t("wpr.orang.sub", { a: thKap, b: thPend, n: r.rows.length, total: data.baris.length }))} ${pil("an.est")}`,
-    sumberLipat([{ sumber: src.judul, url: src.url, tahun: src.tahun, tanggal: D.meta.diperbarui }, { sumber: t("wpr.orang.penduduk"), tahun: thPend, tanggal: data.dibangun_pada }]),
+    sumberLipat([{ sumber: src.judul, url: src.url, tahun: src.tahun, tanggal: D.meta.diperbarui }, { sumber: tt("wil.penduduk"), url: data.baris[0]?.identitas?.penduduk_sumber?.url, tahun: thPend, tanggal: data.baris[0]?.identitas?.penduduk_sumber?.tanggal }]),
     batang(r.rows.map((x) => ({ label: namaPendek(x.nama), v: x.w, teks: w(x.w) })), { ref: r.acuan, teksRef: t("wpr.orang.ref", { v: w(r.acuan) }), label: t("wpr.orang.ey") }));
 }
 
@@ -312,10 +313,17 @@ function gambarFigur() {
 
 function pasangFigur() {
   const ids = ["f-orang", "f-bauran", "f-emisi"];
+  const lahan = new IntersectionObserver(async (e) => {
+    if (!e.some((x) => x.isIntersecting)) return;
+    lahan.disconnect();
+    try { await (await import("/wilayah_tumpang.js")).figTumpang("f-tumpang"); } catch { $("f-tumpang")?.remove(); }
+  }, { rootMargin: "600px" });
+  lahan.observe($("f-tumpang"));
   for (const id of ids) $(id).innerHTML = hantuHtml(3);
   const obs = new IntersectionObserver(async (e) => {
     if (!e.some((x) => x.isIntersecting)) return;
     obs.disconnect();
+    await muatTeks("wilayah").catch(() => {});
     const [kl, em] = await Promise.all(["kelistrikan.json", "emisi_peringkat.json"].map((n) => muatData(n).catch(() => null)));
     FIG = { kl, em };
     gambarFigur();

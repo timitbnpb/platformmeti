@@ -94,6 +94,8 @@ export function muatKarbon() {
   return { berkas: f, baris };
 }
 
+export const bisaDinilai = (p) => p.presisi === 'titik_persis';
+
 export function bangun() {
   const K = J_abs(path.join(AKAR, 'data/lahan/kabupaten.json')).hasil, kodeKab = Object.keys(K);
   const kabId = new Uint16Array(W * H), bit = new Uint8Array(W * H), idLayer = { hti: new Uint16Array(W * H), hph: new Uint16Array(W * H), sawit: new Uint16Array(W * H) };
@@ -136,7 +138,9 @@ export function bangun() {
     proyek.push({ id: p.id, jenis, nama: p.nama, kab, prov: kab ? K[kab].prov : p.prov_kode || null, lat: p.lat ?? p.lng, lng: p.lng, r_km: Math.round(rKm * 10) / 10, perkiraan: hip, hit, konsesi: nm });
   };
   for (const p of baris) if (p.lat != null) tambah('karbon', p, p.luas_ha ? Math.sqrt(p.luas_ha / Math.PI / 100) : 3, !p.luas_ha);
-  for (const p of ebt) tambah('ebt', p, 1, true);
+  // Proyek EBT berpresisi kabupaten hanya punya titik tengah kabupaten: didaftar, tetapi tidak diiriskan dengan lapisan mana pun.
+  for (const p of ebt) { if (bisaDinilai(p)) tambah('ebt', p, 1, true); else proyek.push({ id: p.id, jenis: 'ebt', nama: p.nama, kab: kabDi(cakram(p.lng, p.lat, 1)), prov: null, tak_dinilai: true, hit: {}, konsesi: {} }); }
+  for (const p of proyek) if (p.tak_dinilai) p.prov = p.kab ? K[p.kab].prov : null;
 
   // keluaran
   const bulat = (n) => Math.round(n);
@@ -156,6 +160,7 @@ export function bangun() {
     P.n_konsesi = new Set(Object.entries(akum.filter((_, i) => K[kodeKab[i]].prov === pr).reduce((m, a) => Object.assign(m, a.pk), {})).map((x) => x[0])).size;
     const pp = proyek.filter((p) => p.prov === pr);
     P.karbon = pp.filter((p) => p.jenis === 'karbon').length; P.ebt = pp.filter((p) => p.jenis === 'ebt').length;
+    P.ebt_tak_dinilai = pp.filter((p) => p.tak_dinilai).length;
   }
   const status = [
     { id: 'konsesi', ok: true, sumber: 'KLHK via Global Forest Watch (HTI gfw_wood_fiber v202106, HPH/IUPHHK gfw_logging v202106, sawit gfw_oil_palm v20191031)', lisensi: 'data portal KLHK/GFW, CC BY 4.0 di GFW', tahun: 2021 },
@@ -167,7 +172,7 @@ export function bangun() {
     { id: 'gambut', ok: true, sumber: 'dipakai ulang oleh /risiko (public/data/geo/risiko_gambut.geojson), tidak digandakan di sini' },
   ];
   const nasional = { ha: {}, tumpang: {} }; for (const P of Object.values(provOut)) { for (const [k, v] of Object.entries(P.ha)) nasional.ha[k] = (nasional.ha[k] || 0) + v; for (const [k, v] of Object.entries(P.tumpang)) nasional.tumpang[k] = (nasional.tumpang[k] || 0) + v; }
-  const out = { lapis: 'publik', dibangun_pada: TGL, tingkat_bukti: 'hipotesis', metode: { grid_derajat: RES, catatan: 'Luas dan tumpang tindih dihitung dari raster sel 0,01 derajat (sekitar 120 ha) atas poligon yang disederhanakan: PERKIRAAN, bukan batas hukum. Proyek berupa titik diberi radius perkiraan (karbon tanpa luas: 3 km; EBT: 1 km), label Hipotesis. Lubang poligon dibuang.' }, registri_karbon: berkas, status, lapis: LAPIS.map(({ id, ikon, warna }) => ({ id, ikon, warna })), nasional: { ha: Object.fromEntries(Object.entries(nasional.ha).map(([k, v]) => [k, bulat(v)])), tumpang: Object.fromEntries(Object.entries(nasional.tumpang).map(([k, v]) => [k, bulat(v)])) }, provinsi: provOut, kabupaten: kabOut, proyek: proyek.filter((p) => p.jenis === 'karbon' || Object.keys(p.hit).length) };
+  const out = { lapis: 'publik', dibangun_pada: TGL, tingkat_bukti: 'hipotesis', metode: { grid_derajat: RES, catatan: 'Luas dan tumpang tindih dihitung dari raster sel 0,01 derajat (sekitar 120 ha) atas poligon yang disederhanakan: PERKIRAAN, bukan batas hukum. Proyek berupa titik diberi radius perkiraan (karbon tanpa luas: 3 km; EBT bertitik persis: 1 km), label Hipotesis. Proyek EBT yang lokasinya hanya diketahui sampai kabupaten tidak diiriskan. Lubang poligon dibuang.' }, ebt_dinilai: proyek.filter((p) => p.jenis === 'ebt' && !p.tak_dinilai).length, ebt_tak_dinilai: proyek.filter((p) => p.tak_dinilai).length, registri_karbon: berkas, status, lapis: LAPIS.map(({ id, ikon, warna }) => ({ id, ikon, warna })), nasional: { ha: Object.fromEntries(Object.entries(nasional.ha).map(([k, v]) => [k, bulat(v)])), tumpang: Object.fromEntries(Object.entries(nasional.tumpang).map(([k, v]) => [k, bulat(v)])) }, provinsi: provOut, kabupaten: kabOut, proyek: proyek.filter((p) => p.jenis === 'karbon' || p.tak_dinilai || Object.keys(p.hit).length) };
   fs.writeFileSync(path.join(AKAR, 'public/data/klaim_lahan.json'), JSON.stringify(out));
   console.log('klaim_lahan.json', (fs.statSync(path.join(AKAR, 'public/data/klaim_lahan.json')).size / 1024).toFixed(0), 'KB', 'prov', Object.keys(provOut).length, 'kab', kodeKab.length, 'proyek', out.proyek.length, 'nasional', out.nasional.ha);
 }

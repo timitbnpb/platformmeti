@@ -876,8 +876,8 @@
       "en": "How many hydro projects are in the METI database?"
      },
      "j": {
-      "id": "182 proyek dengan total 23257 MW (rencana, konstruksi, dan beroperasi); 41 berstatus beroperasi.",
-      "en": "182 projects totalling 23257 MW (planned, under construction and operating); 41 are operating."
+      "id": "182 proyek dengan total 23265 MW (rencana, konstruksi, dan beroperasi); 41 berstatus beroperasi.",
+      "en": "182 projects totalling 23265 MW (planned, under construction and operating); 41 are operating."
      },
      "bab": 10
     },
@@ -1933,8 +1933,8 @@
      "kode": "32",
      "u": "/wilayah?prov=32",
      "proyek": 18,
-     "mw": 2883,
-     "operasi_mw": 1936,
+     "mw": 2891,
+     "operasi_mw": 1943,
      "terpasang_mw": 2285,
      "potensi_mw": 2861,
      "potensi2_mw": 647
@@ -2379,6 +2379,18 @@
      "mw": 0
     },
     {
+     "nama": "Perum Jasa Tirta II",
+     "id": "pm_2bf70x9366e",
+     "u": "/o/pm_2bf70x9366e",
+     "singkatan": "-",
+     "kategori": "BUMN",
+     "peran": "pengembang",
+     "relevansi": "teknologi",
+     "negara": "ID",
+     "proyek": 2,
+     "mw": 374
+    },
+    {
      "nama": "China Gezhouba Group",
      "id": "in_3b887e9870",
      "u": "/o/in_3b887e9870",
@@ -2413,18 +2425,6 @@
      "negara": "ID",
      "proyek": 1,
      "mw": 120
-    },
-    {
-     "nama": "PT Jasa Tirta II",
-     "id": "pm_2bf70x9366e",
-     "u": "/o/pm_2bf70x9366e",
-     "singkatan": "-",
-     "kategori": "BUMN",
-     "peran": "pengembang",
-     "relevansi": "teknologi",
-     "negara": "ID",
-     "proyek": 1,
-     "mw": 186
     },
     {
      "nama": "PT Binsar Natorang Energi",
@@ -2760,7 +2760,7 @@
      "relevansi": "pemilik proyek",
      "negara": "ID",
      "proyek": 93,
-     "mw": 2981
+     "mw": 2801
     },
     {
      "nama": "IGIS Asset Management",
@@ -3155,7 +3155,7 @@
      "kode": "65",
      "mw": 1375,
      "status": "konstruksi",
-     "cod": null,
+     "cod": 2030,
      "pemilik": "PT Kayan Hydro Energy",
      "id_organisasi": "p_cab3e74cce",
      "uo": "/o/p_cab3e74cce",
@@ -3443,6 +3443,20 @@
     },
     {
      "nama": "PLTA Jatiluhur",
+     "id": "pj_0081",
+     "u": "/p/pj_0081",
+     "prov": "Jawa Barat",
+     "kode": "32",
+     "mw": 187.5,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "Perum Jasa Tirta II",
+     "id_organisasi": "pm_2bf70x9366e",
+     "uo": "/o/pm_2bf70x9366e",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTA Jatiluhur",
      "id": "pj_0082",
      "u": "/p/pj_0082",
      "prov": "Jawa Barat",
@@ -3493,20 +3507,6 @@
      "status": "tidak tercatat",
      "cod": null,
      "pemilik": "PT. PLN",
-     "id_organisasi": "su_ed074ff5",
-     "uo": "/o/su_ed074ff5",
-     "bukti": "media"
-    },
-    {
-     "nama": "PLTA Jatiluhur",
-     "id": "pj_0081",
-     "u": "/p/pj_0081",
-     "prov": "Jawa Barat",
-     "kode": "32",
-     "mw": 180,
-     "status": "beroperasi",
-     "cod": null,
-     "pemilik": "PT PLN (Persero)",
      "id_organisasi": "su_ed074ff5",
      "uo": "/o/su_ed074ff5",
      "bukti": "media"
@@ -4248,8 +4248,8 @@
      "en": "The Indonesian hydro market is single-buyer: PLN buys from its own plants and from IPPs. Large IPP examples are Poso Energy (515 MW) and Malea Energy (90 MW), inaugurated together on 25 February 2022."
     },
     {
-     "id": "RUPTL 2025-2034 memuat 108 proyek hidro bernama (2658,13 MW) dan 50 proyek penyimpanan (6080.034 MW), termasuk PLTA pompa; tahun COD memakai skenario RE Base.",
-     "en": "The 2025-2034 RUPTL lists 108 named hydro projects (2658.13 MW) and 50 storage projects (6080.034 MW), including pumped storage; COD years follow the RE Base scenario."
+     "id": "RUPTL 2025-2034 memuat 108 proyek hidro bernama (2658,13 MW) dan 50 proyek penyimpanan bernama (6080 MW), termasuk PLTA pompa (proyek bernama di lampiran, bukan seluruh rencana penyimpanan 10,3 GW skenario ARED); tahun COD memakai skenario RE Base.",
+     "en": "The 2025-2034 RUPTL lists 108 named hydro projects (2658.13 MW) and 50 named storage projects (6080 MW), including pumped storage (named annex projects, not the full 10.3 GW ARED scenario storage plan); COD years follow the RE Base scenario."
     },
     {
      "id": "Kebutuhan pasar RUPTL 2025-2034: 2.658 MW hidro dalam 108 proyek, puncak 2025 sebesar 752 MW (basis proyek RUPTL, EST).",
@@ -4985,6 +4985,46 @@
      "pembuat": "Universitas Diponegoro",
      "trl": null,
      "url": "https://undip.ac.id/post/60077/pompa-hidram-inovasi-sekolah-vokasi-undip-hadirkan-solusi-irigasi-hemat-energi-bagi-petani-pesanggem.html"
+    },
+    {
+     "nama": "Pengatur beban mikrohidro berbasis internet PNUP",
+     "id": "in_kendali_beban_iot_pnup",
+     "jenis": "alat",
+     "status": "purwarupa",
+     "tahun": "2025",
+     "pembuat": "Politeknik Negeri Ujung Pandang",
+     "trl": null,
+     "url": "https://jurnal.poliupg.ac.id/index.php/Sinergi/article/download/5012/4519/16798"
+    },
+    {
+     "nama": "PLTMH Cinta Mekar, bagi hasil listrik antara koperasi dan investor",
+     "id": "in_koperasi_pltmh_cinta_mekar",
+     "jenis": "layanan",
+     "status": "terpasang",
+     "tahun": "2004",
+     "pembuat": "IBEKA, Koperasi Mekar Sari",
+     "trl": null,
+     "url": "https://ejournal.undip.ac.id/index.php/gema_teknologi/article/download/19154/13328"
+    },
+    {
+     "nama": "Pemantauan PLTMH lewat internet di Desa Argamukti",
+     "id": "in_pemantauan_iot_pltmh_argamukti",
+     "jenis": "sistem",
+     "status": "terpasang",
+     "tahun": "2025",
+     "pembuat": "Universitas Majalengka",
+     "trl": null,
+     "url": "https://jurnalpasca.unram.ac.id/index.php/UJCS/article/view/782"
+    },
+    {
+     "nama": "Pikohidro turbin ulir Archimedes untuk saluran irigasi",
+     "id": "in_turbin_ulir_pikohidro_ums",
+     "jenis": "alat",
+     "status": "purwarupa",
+     "tahun": "-",
+     "pembuat": "Universitas Muhammadiyah Surakarta",
+     "trl": null,
+     "url": "https://eprints.ums.ac.id/147834/1/NasPub%20Rizaldy%20acc%20Eprint.pdf"
     }
    ],
    "catatan": {
@@ -5697,7 +5737,7 @@
      "nama": "Matenggeng Hydropower Pumped Storage Project",
      "id": "pw_P178779",
      "pemberi": "World Bank (IBRD/IDA)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "batal",
      "nilai_usd": 826000000,
      "iso2": "ID",
@@ -5747,7 +5787,7 @@
      "nama": "Sustainable Hydropower",
      "id": "pi_DE_1_201568252",
      "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 256147710,
      "iso2": "ID",
@@ -5777,7 +5817,7 @@
      "nama": "Sustainable Hydropower",
      "id": "pi_DE_1_201468040",
      "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 169379980,
      "iso2": "ID",
@@ -5797,7 +5837,7 @@
      "nama": "プサンガン水力発電所建設事業（第二期）",
      "id": "pi_XM_DAC_701_8_202004819",
      "pemberi": "Japan International Cooperation Agency (JICA)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "selesai",
      "nilai_usd": 101874850,
      "iso2": "ID",
@@ -5827,7 +5867,7 @@
      "nama": "PNPM Micro-Hydro programme",
      "id": "pi_NL_1_PPR_18737",
      "pemberi": "Ministry of Foreign Affairs of the Netherlands",
-     "jenis": "proyek",
+     "jenis": "hibah",
      "status": "selesai",
      "nilai_usd": 14760968,
      "iso2": "ID",
@@ -6198,8 +6238,8 @@
     },
     {
      "d": {
-      "id": "RUPTL 2025-2034, penyimpanan (termasuk PLTA pompa)",
-      "en": "RUPTL 2025-2034, storage (incl. pumped hydro)"
+      "id": "RUPTL 2025-2034, penyimpanan bernama di lampiran (termasuk PLTA pompa)",
+      "en": "RUPTL 2025-2034, named annex storage (incl. pumped hydro)"
      },
      "v": 6080.034,
      "sat": "MW"

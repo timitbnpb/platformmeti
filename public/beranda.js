@@ -1,11 +1,11 @@
 /* Beranda (E-11): kondisi nasional, yang berubah minggu ini, peluang proyek. Tamu hanya melihat angka agregat (E-02); berita, peluang, dan agenda diambil sesudah masuk.
    Data: angka_kunci.json (angka nasional), beranda.json dan beranda_rinci.json (scripts/pipa/beranda.mjs), beranda_peta.json (jalur peta). Tidak ada angka nasional tertanam di sini. */
+import * as bhs from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, ada, angka, tanggal, namaBulan, bahasa } from "/i18n.js";
 import { esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { pasangBasi } from "/inti/umur.js";
-import { pasangTahukah } from "/inti/tahukah.js";
 import { pilStatus } from "/inti/ikon_tek.js";
 import { rumahTek } from "/inti/rumah_tek.js";
 import { muatAngka, angkaKunci } from "/inti/angka_kunci.js";
@@ -178,10 +178,16 @@ async function main() {
   document.addEventListener("jm:bahasa", () => B && nanti(gambar));
   if (SAYA?.masuk) {
     gambarPilihan().catch(() => {});
-    nanti(() => pasangTahukah($("tahukah")));
+    // kartu di dasar halaman: modul, gaya, dan datanya baru diminta saat kaki halaman mendekat (anggaran permintaan)
+    new IntersectionObserver((es, io) => {
+      if (!es.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/inti/tahukah.css"; document.head.append(l);
+      import("/inti/tahukah.js").then((m) => m.pasangTahukah($("tahukah"), bhs)).catch(() => {});
+      import("/inti/produk_meti.js").then((m) => m.pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 })).catch(() => {});
+    }, { rootMargin: "400px" }).observe($("kaki"));
     import("/inti/beranda_peran.js").then((m) => m.pasangBerandaPeran($("berandaPeran"), SAYA)).catch(() => {});
     import("/inti/tur.js").then((m) => m.pasangTur()).catch(() => {});
-    import("/inti/produk_meti.js").then((m) => m.pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 })).catch(() => {});
   }
 }
 main();

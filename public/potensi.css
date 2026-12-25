@@ -1,0 +1,41 @@
+/* /potensi dan panel analisis provinsi di /wilayah (potensi_prov.js). Warna hanya token tema.css; kerangka panel, kartu, pil, dan butir memakai .pnr-* dari penerapan.css. */
+.ptn-ringkas{margin:0 0 12px;max-width:80ch}
+.ptn-sub{display:flex;align-items:center;gap:8px;margin:20px 0 10px;font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.ptn-sub svg{flex:none;color:var(--accent)}
+.ptn-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.ptn-daftar{margin-top:12px}
+.ptn-daftar .jm-pag{margin-top:12px}
+.ptn-kisi h4,.ptn-rantai h4{margin:0;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.ptn-kisi header small{color:var(--ink2);font-size:var(--t-kecil)}
+.ptn-besar{padding-left:12px;border-left:3px solid var(--accent);color:var(--ink2);font-size:var(--t-kecil)}
+.ptn-klaim blockquote{margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.ptn-butir{display:grid;gap:8px;margin:0;padding-left:20px}
+.ptn-masalah{max-width:90ch}
+.ptn-kab{display:flex;gap:6px;color:var(--ink2);font-size:var(--t-kecil)}
+.ptn-kab svg{flex:none;margin-top:2px}
+.ptn-dua,.ptn-tiga{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.ptn-kolom{min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.ptn-kolom h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.ptn-kolom h3 svg{flex:none;color:var(--accent)}
+.ptn-rantai{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.ptn-rantai li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px}
+.ptn-rantai p{margin:2px 0 0}
+.ptn-rantai svg{margin-top:2px}
+.ptn-agenda{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.ptn-agenda li{display:grid;gap:4px;padding-top:12px;border-top:1px solid var(--line)}
+.ptn-agenda li:first-child{padding-top:0;border-top:0}
+.ptn-agenda p{margin:0}
+.ptn-papan tbody th{padding:7px 14px;min-width:180px;border-bottom:1px solid var(--line-cell);color:var(--ink);font-weight:400;text-align:left;white-space:normal;vertical-align:top}
+.ptn-papan td{vertical-align:top}
+.ptn-papan small{display:block;color:var(--ink2);font-size:var(--t-kecil);font-weight:400}
+.ptn-papan td span{color:var(--ink2);font-size:var(--t-kecil)}
+.ptn-matriks td{white-space:nowrap}
+.ptn-matriks td:last-child{white-space:normal;min-width:280px}
+.pnr-angka+.ptn-ringkas{margin-top:16px}
+.ptn-pilih{min-height:var(--target);padding:0;border:0;background:none;color:var(--accent);font:700 var(--t-body)/var(--lh-rapat) var(--font);text-align:left;cursor:pointer}
+.ptn-pilih:hover{text-decoration:underline;text-underline-offset:3px}
+.ptn-pilih[aria-pressed="true"]{color:var(--head)}
+.ptn-pilih:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+#ptnPeta .inf-pv.on{stroke:var(--ink);stroke-width:2}
+@media (min-width:768px){.ptn-dua{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.ptn-tiga{grid-template-columns:repeat(3,minmax(0,1fr))}}

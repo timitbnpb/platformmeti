@@ -1,0 +1,227 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_02aac3d818",
+   "isi": {
+    "tahun_berdiri": 2008
+   },
+   "sumber": {
+    "tahun_berdiri": "https://peraturan.bpk.go.id/Download/111168/Perda%2003%20Thn%202018%20ttg%20PENYERTAAN%20MODAL_KE_BUMD%20PT%20MOW.pdf"
+   }
+  },
+  {
+   "id": "en_10e07ea893",
+   "isi": {
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.yakopi.org/contact"
+   }
+  },
+  {
+   "id": "en_2b3a981f9c",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://finance.detik.com/berita-ekonomi-bisnis/d-7571696/biomassa-jadi-andalan-gorontalo-genjot-pad"
+   }
+  },
+  {
+   "id": "en_4724b6068e",
+   "isi": {
+    "tahun_berdiri": 2006,
+    "lokasi": {
+     "kota": "Suqian (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.znshinesolar.com/aboutus.html",
+    "lokasi": "https://www.znshinesolar.com/contact-us.html"
+   }
+  },
+  {
+   "id": "en_5aa83987ec",
+   "isi": {
+    "deskripsi": "Climate Quest Sdn Bhd adalah perusahaan pemilik proyek karbon biomassa terdaftar Verra di Penang, Malaysia, yang mengolah limbah sawit menjadi energi terbarukan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.thestar.com.my/esg/2026/08/28/biomass-carbon-credits-to-be-auctioned-on-bcx-in-september"
+   }
+  },
+  {
+   "id": "en_689b909574",
+   "isi": {
+    "tahun_berdiri": 2017
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.hoganlovellsbase.com/hl-base-training-2021-social-entrepreneur-biographies-gmt-simon-jd-schillebeeckx-and-jem-co"
+   }
+  },
+  {
+   "id": "en_a7b76f883c",
+   "isi": {
+    "tahun_berdiri": 2013
+   },
+   "sumber": {
+    "tahun_berdiri": "https://imip.co.id/faq/"
+   }
+  },
+  {
+   "id": "en_b24e776dbd",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.keppelseghers.com/en/contact-us/"
+   }
+  },
+  {
+   "id": "en_c6aeacccfb",
+   "isi": {
+    "deskripsi": "Pasifik Agro Sentosa adalah perusahaan agribisnis dalam jaringan usaha Artha Graha yang juga tercatat menjalankan kegiatan konservasi."
+   },
+   "sumber": {
+    "deskripsi": "https://arthagraha.net/network-detail/pasifik-agro-sentosa"
+   }
+  },
+  {
+   "id": "en_d529dc5c3b",
+   "isi": {
+    "tahun_berdiri": 2008,
+    "lokasi": {
+     "kota": "Changshu (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://static.cninfo.com.cn/finalpage/enpage/300393_2.pdf",
+    "lokasi": "https://static.cninfo.com.cn/finalpage/enpage/300393_2.pdf"
+   }
+  },
+  {
+   "id": "en_e966348c26",
+   "isi": {
+    "lokasi": {
+     "kota": "Kuala Lumpur (Malaysia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://gentari.com/contact"
+   }
+  },
+  {
+   "id": "en_f4a7aafbc7",
+   "isi": {
+    "lokasi": {
+     "kota": "Kabupaten Serang",
+     "provinsi": "Banten"
+    },
+    "situs": "https://www.modern-cikande.co.id/"
+   },
+   "sumber": {
+    "lokasi": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_09-1.pdf",
+    "situs": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_09-1.pdf"
+   }
+  },
+  {
+   "id": "in_1ce0e724c8",
+   "isi": {
+    "tahun_berdiri": 2004
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.hkexnews.hk/listedco/listconews/sehk/2006/0327/01088/F123.pdf"
+   }
+  },
+  {
+   "id": "in_43cfaca072",
+   "isi": {
+    "situs": "http://jj-lapp.com"
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-jj-lapp-indonesia"
+   }
+  },
+  {
+   "id": "kp_1ab37221b2",
+   "isi": {
+    "situs": "https://kopsaepujon.com/"
+   },
+   "sumber": {
+    "situs": "https://kopsaepujon.com/"
+   }
+  },
+  {
+   "id": "l_2c27d00604",
+   "isi": {
+    "tahun_berdiri": 1994
+   },
+   "sumber": {
+    "tahun_berdiri": "https://energy.eng.ui.ac.id/history/"
+   }
+  },
+  {
+   "id": "p_5380eeb9d6",
+   "isi": {
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat"
+    },
+    "situs": "https://eleskaiatki.com/"
+   },
+   "sumber": {
+    "lokasi": "https://eleskaiatki.com/",
+    "situs": "https://aesi.or.id/anggota/pt-eleska-iatki/"
+   }
+  },
+  {
+   "id": "p_ac80578463",
+   "isi": {
+    "tahun_berdiri": 2024
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-bintan-cellular-indonesia/"
+   }
+  },
+  {
+   "id": "p_c029c82e47",
+   "isi": {
+    "tahun_berdiri": 2020,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "http://www.xolare.id"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-bumiraya-energi-hijau",
+    "lokasi": "https://aesi.or.id/anggota/pt-bumiraya-energi-hijau",
+    "situs": "https://aesi.or.id/anggota/pt-bumiraya-energi-hijau"
+   }
+  },
+  {
+   "id": "p_fa5d521131",
+   "isi": {
+    "tahun_berdiri": 2020
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-alam-energy-renewables/"
+   }
+  },
+  {
+   "id": "su_fcd84267",
+   "isi": {
+    "deskripsi": "Satuplatform adalah penyedia layanan manajemen karbon serta pelaporan lingkungan, sosial, dan tata kelola untuk perusahaan di berbagai sektor industri."
+   },
+   "sumber": {
+    "deskripsi": "https://satuplatform.com"
+   }
+  }
+ ]
+}

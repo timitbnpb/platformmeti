@@ -17,9 +17,9 @@ function provHtml() {
   const tombolHtml = () => `<p class="inf-pasal"><a href="/perizinan">${esc(tt("jl.buka_perizinan"))}</a>${r ? `<a href="/wilayah?prov=${esc(r.kode)}">${esc(tt("jl.buka_wilayah"))}</a>` : ""}</p>`;
   if (!r) return tombolHtml();
   const k = r.komponen;
-  return `<ul class="iv-jl-pil">${pilHtml(tt("jl.prov.skor", { skor: r.skor == null ? "-" : num(r.skor) }))}<li><span class="jm-pil jm-pil-warn">${esc(tt("jl.hipotesis"))}</span></li>${pilHtml(tt(k.rued.nilai ? "jl.prov.rued" : "jl.prov.rued_tidak"))}${pilHtml(tt("jl.prov.perda", { n: num(k.perda.nilai?.n) }))}${S.tek === "panas-bumi" && k.wkp.nilai ? pilHtml(tt("jl.prov.wkp", { n: num(k.wkp.nilai.n) })) : ""}</ul>${tombolHtml()}`;
+  return `<ul class="iv-jl-pil">${pilHtml(tt(k.rued.nilai ? "jl.prov.rued" : "jl.prov.rued_tidak"))}${pilHtml(tt("jl.prov.perda", { n: num(k.perda.nilai?.n) }))}${S.tek === "panas-bumi" && k.wkp.nilai ? pilHtml(tt("jl.prov.wkp", { n: num(k.wkp.nilai.n) })) : ""}</ul>${tombolHtml()}`;
 }
-const milikHtml = (m) => `<div class="iv-penafian iv-jl-milik" role="note">${ikon("peringatan", 22)}<div><p><b>${esc(tt("jl.belum"))}.</b> ${esc(tt("jl.milik"))}</p><ul>${m.peraturan.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div></div>`;
+const milikHtml = (m) => `<div class="iv-penafian iv-jl-milik" role="note">${ikon("peringatan", 22)}<div><p><b>${esc(tt("jl.belum"))}.</b> ${esc(tt("jl.milik"))}</p><ul>${(m.dibaca?.butir || []).map((b) => `<li>${esc(L(b))} ${tautanHtml(b.sumber_url, tt("jl.cek_naskah"))}</li>`).join("")}${m.peraturan.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div></div>`;
 function langkahHtml(x) {
   return `<li><p class="iv-jl-ins">${esc(L(x.instansi))}</p><h3>${esc(L(x.judul))}</h3>${x.isi ? `<p>${esc(L(x.isi))}</p>` : ""}${x.kepemilikan ? milikHtml(x.kepemilikan) : ""}${x.provinsi ? provHtml() : ""}
     ${x.tanya.length ? `<p class="jm-bantu">${esc(tt("jl.izin"))}</p><div class="inf-qa">${x.tanya.map((q) => tanyaHtml(q)).join("")}</div>` : ""}

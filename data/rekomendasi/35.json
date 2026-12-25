@@ -1,0 +1,131 @@
+{
+ "no": 35,
+ "nama": "kuota-atap",
+ "periode": "2024 sampai 2028",
+ "catatan": "Tiga versi kuota berbeda dan ditampilkan terpisah. Sisa dan antrean per sistem tidak diterbitkan.",
+ "sumber": [
+  {
+   "id": "li279",
+   "nama": "Listrik Indonesia, lampiran Kepdirjen Ketenagalistrikan 279.K/TL.03/DJL.2/2024 kuota PLTS atap PLN 2024-2028",
+   "url": "https://listrikindonesia.com/detail/13338/tok-kuota-plts-atap-pln-20242028-seluruh-indonesia-ditetapkan",
+   "lisensi": "keputusan pemerintah; kutip angka",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ruptl",
+   "nama": "RUPTL PLN 2025-2034, Tabel 2.6",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+   "lisensi": "dokumen pemerintah",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "kontan",
+   "nama": "Kontan, 15 Desember 2026, antrean PLTS atap industri (data AESI)",
+   "url": "https://industri.kontan.co.id/news/antrean-plts-atap-industri-218-mw-skema-pendaftaran-baru-dinilai-jadi-angin-segar",
+   "lisensi": "hak cipta penerbit; kutip angka",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "sistem",
+   "sistem": "Sumatera",
+   "mw": 60.0
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Kalimantan Barat",
+   "mw": 16.4
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Kalseltengtim",
+   "mw": 58.7
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Kalimantan Utara",
+   "mw": 1.9
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Jawa Madura Bali",
+   "mw": 910.0
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Sulutgo",
+   "mw": 0.6
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Sulbagsel",
+   "mw": 12.0
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Maluku dan Maluku Utara",
+   "mw": 1.2
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Papua dan Papua Barat",
+   "mw": 1.3
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Nusa Tenggara Barat",
+   "mw": 1.5
+  },
+  {
+   "jenis": "sistem",
+   "sistem": "Nusa Tenggara Timur",
+   "mw": 0.9
+  },
+  {
+   "jenis": "nasional",
+   "tahun": 2024,
+   "mw": 901.0
+  },
+  {
+   "jenis": "nasional",
+   "tahun": 2025,
+   "mw": 1004.0
+  },
+  {
+   "jenis": "nasional",
+   "tahun": 2026,
+   "mw": 1065.0
+  },
+  {
+   "jenis": "nasional",
+   "tahun": 2027,
+   "mw": 1183.0
+  },
+  {
+   "jenis": "nasional",
+   "tahun": 2028,
+   "mw": 1539.0
+  },
+  {
+   "jenis": "ruptl",
+   "mw": 160
+  },
+  {
+   "jenis": "ruptl",
+   "mw": 15
+  },
+  {
+   "jenis": "ruptl",
+   "mw": 32
+  },
+  {
+   "jenis": "ruptl",
+   "mw": 3
+  },
+  {
+   "jenis": "aesi",
+   "mw": 485
+  }
+ ]
+}

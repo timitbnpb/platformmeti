@@ -1,14 +1,15 @@
 #!/usr/bin/env node
-// G45-502: peringatan proyek macet (fitur 71), ALGORITMA §2. Membaca public/data/{proyek,proyek_peristiwa,risiko_proyek}.json (dan
+// G45-502: peringatan proyek macet (fitur 71), ALGORITMA §2. Membaca public/data/{proyek_terpadu,proyek,proyek_peristiwa,risiko_proyek}.json (status dan daftar dari proyek_terpadu, E-37; rincian dari proyek.json; dan
 // proyek_ajuan_status.json bila ada), menulis public/data/proyek_macet.json. Rumus hanya di public/inti/macet_rumus.js.
 // TIDAK membaca D1: ajuan status proyek yang disetujui masuk lewat potret `proyek_ajuan_status.json` ({ baris: [{ proyek_id, tanggal }] }) bila
 // kelak dibangun dari kurasi_baca.mjs; tanpa berkas itu komponen bukti memakai sumber dan peristiwa saja (tercatat di meta.celah).
-// Deterministik: tanggal bangun = proyek.json.dibangun_pada; `naik` terhadap potret sebelumnya (berkas keluaran lama), dan tidak berubah
+// Deterministik: tanggal bangun = proyek_terpadu.json.dibangun_pada; `naik` terhadap potret sebelumnya (berkas keluaran lama), dan tidak berubah
 // bila dijalankan ulang pada tanggal bangun yang sama. Hasil adalah Hipotesis: "diduga macet", bukan tuduhan.
 //   node scripts/pipa/proyek_macet.mjs
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { hitungMacet, naikKelas, BOBOT_MACET, BATAS_KELAS } from '../../public/inti/macet_rumus.js';
+import { barisRinci } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 const bacaOpsional = (rel) => { try { return JSON.parse(fs.readFileSync(AKAR + 'public/data/' + rel, 'utf8')); } catch { return null; } };
@@ -25,7 +26,10 @@ function indeksBukti(proyek, peristiwa, ajuan) {
   return m;
 }
 
-export function bangun({ proyek, peristiwa, risiko, ajuan = [], sebelumnya = null }) {
+export function bangun({ proyek: rinci, terpadu = null, peristiwa, risiko, ajuan = [], sebelumnya: potretLama = null }) {
+  const proyek = terpadu ? { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, rinci) } : rinci;
+  // potret dari daftar lain bukan pembanding: `naik` akan palsu karena sumbernya berganti, bukan proyeknya
+  const sebelumnya = terpadu && !potretLama?.meta?.sumber?.includes('proyek_terpadu.json') ? null : potretLama;
   const T = proyek.dibangun_pada;
   const bukti = indeksBukti(proyek.baris, peristiwa.baris, ajuan);
   const skorRisiko = new Map(risiko.baris.filter((r) => Number.isFinite(r.skor)).map((r) => [r.id, r.skor]));
@@ -44,7 +48,7 @@ export function bangun({ proyek, peristiwa, risiko, ajuan = [], sebelumnya = nul
     baris.push({
       id: p.id, nama: p.nama, teknologi: p.teknologi, provinsi: p.lokasi?.provinsi ?? null, status, skor: h.skor, kelas: h.kelas, komponen: h.komponen,
       bukti_terakhir: tgl.at(-1) ?? null, cod_target: [...new Set((p.cod_target ?? []).map((c) => c.nilai))].sort(),
-      kelas_sebelumnya: sebelum, naik: naikKelas(h.kelas, sebelum), status_skor: 'Hipotesis',
+      kelas_sebelumnya: sebelum, naik: naikKelas(h.kelas, sebelum), status_skor: 'Hipotesis', ...(p.profil === false && { profil: false }),
     });
   }
   baris.sort((a, b) => b.skor - a.skor || a.id.localeCompare(b.id));
@@ -56,7 +60,7 @@ export function bangun({ proyek, peristiwa, risiko, ajuan = [], sebelumnya = nul
       kelas: { normal: per('normal'), waspada: per('waspada'), tinggi: per('tinggi'), kritis: per('kritis') },
       bobot: BOBOT_MACET, ambang: BATAS_KELAS, status_bobot: 'Hipotesis',
       metode: 'Skor 0 sampai 1 = rata-rata berbobot komponen yang punya data (terlambat dari target COD, lama tanpa kabar, target bergeser antar sumber, tahap tertinggal, risiko tapak); komponen tanpa data dikeluarkan; dinilai bila minimal dua komponen dan salah satunya COD atau kabar. Bobot dan ambang kelas Hipotesis: skor menandai proyek yang diduga macet agar ditinjau, bukan menyatakan proyek gagal.',
-      sumber: ['proyek.json', 'proyek_peristiwa.json', 'risiko_proyek.json'].concat(ajuan.length ? ['proyek_ajuan_status.json'] : []),
+      sumber: (terpadu ? ['proyek_terpadu.json'] : []).concat('proyek.json', 'proyek_peristiwa.json', 'risiko_proyek.json').concat(ajuan.length ? ['proyek_ajuan_status.json'] : []),
       celah: ['Tanggal bukti terakhir memakai tanggal periksa sumber, tanggal peristiwa berita (semua perlu tinjau), dan ajuan status disetujui bila ada; tanggal periksa sumber bukan bukti kemajuan proyek, jadi komponen "kabar" cenderung rendah sampai kurator menambah bukti.', ajuan.length ? null : 'Ajuan status proyek yang disetujui belum masuk potret (proyek_ajuan_status.json belum ada).'].filter(Boolean),
     },
     baris,
@@ -64,7 +68,7 @@ export function bangun({ proyek, peristiwa, risiko, ajuan = [], sebelumnya = nul
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const d = bangun({ proyek: bacaWajib('proyek.json'), peristiwa: bacaWajib('proyek_peristiwa.json'), risiko: bacaWajib('risiko_proyek.json'), ajuan: bacaOpsional('proyek_ajuan_status.json')?.baris ?? [], sebelumnya: bacaOpsional('proyek_macet.json') });
+  const d = bangun({ proyek: bacaWajib('proyek.json'), terpadu: bacaWajib('proyek_terpadu.json'), peristiwa: bacaWajib('proyek_peristiwa.json'), risiko: bacaWajib('risiko_proyek.json'), ajuan: bacaOpsional('proyek_ajuan_status.json')?.baris ?? [], sebelumnya: bacaOpsional('proyek_macet.json') });
   fs.writeFileSync(AKAR + 'public/data/proyek_macet.json', JSON.stringify(d) + '\n');
   console.log(JSON.stringify(d.meta.kelas), 'dinilai', d.meta.jumlah, 'tak_dinilai', d.meta.tak_dinilai, 'naik', d.meta.naik);
 }

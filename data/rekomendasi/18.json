@@ -1,0 +1,281 @@
+{
+ "no": 18,
+ "sumber": [
+  {
+   "id": "s-kontan-giga1",
+   "nama": "Kontan: PLN luncurkan Giga One PLTS 1,22 GW, catat jadwal tender dan target proyeknya",
+   "url": "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-listrik-7plts",
+   "nama": "Listrik Indonesia: Bahlil buka 7 proyek PLTS untuk swasta, ini daftarnya",
+   "url": "https://listrikindonesia.com/detail/21012/bahlil-buka-7-proyek-plts-untuk-swasta-ini-daftarnya",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-warta-tobelo",
+   "nama": "Warta Ekonomi: KEEN menang tender PLTS Tobelo 10 MW dari PLN",
+   "url": "https://wartaekonomi.co.id/read592539/keen-menang-tender-plts-tobelo-10-mw-dari-pln",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-kontan-bali",
+   "nama": "Kontan: PLN sudah dapatkan pemenang lelang PLTS Bali Barat dan Bali Timur di tahun lalu",
+   "url": "https://industri.kontan.co.id/news/pln-sudah-dapatkan-pemenang-lelang-plts-bali-barat-dan-bali-timur-di-tahun-lalu",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-dunia-hijaunesia",
+   "nama": "Dunia Energi: PLN Indonesia Power kebut pembangunan PLTS 500 MW dari proyek Hijaunesia",
+   "url": "https://www.dunia-energi.com/?p=64882",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-cnbc-adb300",
+   "nama": "CNBC Indonesia: PLN gandeng ADB garap 3 PLTS berkapasitas 300 MW",
+   "url": "https://www.cnbcindonesia.com/news/20251104152449-4-682209/pln-gandeng-adb-garap-3-plts-berkapasitas-300-mw",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-pvtech-masdar",
+   "nama": "PV Tech: Masdar, PLN sign two floating PV agreements for Indonesian projects",
+   "url": "https://www.pv-tech.org/masdar-pln-sign-two-indonesian-floating-pv-deals",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-nse-cirata",
+   "nama": "NS Energy: Cirata Floating Solar PV Power Plant, Indonesia",
+   "url": "https://www.nsenergybusiness.com/projects/cirata-floating-solar-photovoltaic-power-plant-indonesia",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-cnbc-lelang2proyek",
+   "nama": "CNBC Indonesia: PLTS Terapung Cirata sukses, RI bakal lelang 2 proyek lagi",
+   "url": "https://www.cnbcindonesia.com/news/20231110113125-4-488006/plts-terapung-cirata-sukses-ri-bakal-lelang-2-proyek-lagi",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-petro-sumatra",
+   "nama": "Petromindo: PLN to launch first 350 MW tranche of GIGA ONE Sumatra Hydro project",
+   "url": "https://www.petromindo.com/news/article/pln-to-launch-first-350-mw-tranche-of-giga-one-sumatra-hydro-project",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-petro-sulawesi",
+   "nama": "Petromindo: PLN to launch tender for 200 MW hydropower plants in Sulawesi",
+   "url": "https://www.petromindo.com/news/article/pln-to-launch-tender-for-200-mw-hydropower-plants-in-sulawesi",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-bisnis-bren",
+   "nama": "Bisnis.com: Manuver BREN Prajogo Pangestu incar tender proyek pembangkit listrik PLN",
+   "url": "https://market.bisnis.com/read/20250221/192/1841464/manuver-bren-prajogo-pangestu-incar-tender-proyek-pembangkit-listrik-pln",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-cnbc-lelang-2025",
+   "nama": "CNBC Indonesia: Bahlil lelang 10 wilayah panas bumi RI tahun 2025, ini daftarnya",
+   "url": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-kontan-telaga",
+   "nama": "Kontan: Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera",
+   "url": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-11-08"
+  },
+  {
+   "id": "s-rmol-ranau",
+   "nama": "RMOL: Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang",
+   "url": "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "putaran": "lel_tdw_wkp_telaga_ranau",
+   "pengumuman": "2025-09-17",
+   "penetapan": "2026-01-08",
+   "sumber_id": "s-kontan-telaga"
+  },
+  {
+   "putaran": "lel_tdw_wkp_danau_ranau",
+   "pengumuman": "2026-12-21",
+   "sumber_id": "s-rmol-ranau"
+  },
+  {
+   "putaran": "lel_cirata_2019",
+   "pengumuman": "2017-11",
+   "rfp": "2019-07-12",
+   "ppa": "2020",
+   "cod": "2023-11",
+   "sumber_id": "s-nse-cirata"
+  },
+  {
+   "putaran": "lel_bali_barat_2019",
+   "penetapan": "2019",
+   "sumber_id": "s-kontan-bali"
+  },
+  {
+   "putaran": "lel_bali_timur_2019",
+   "penetapan": "2019",
+   "sumber_id": "s-kontan-bali"
+  },
+  {
+   "putaran": "lel_hijaunesia_2023",
+   "rfp": "2024-04",
+   "penetapan": "2025-04",
+   "sumber_id": "s-pvtech-masdar"
+  },
+  {
+   "putaran": "lel_hijaunesia_500",
+   "rfp": "2024-04-06",
+   "sumber_id": "s-dunia-hijaunesia"
+  },
+  {
+   "putaran": "lel_hijaunesia_adb300",
+   "penetapan": "2025-11-04",
+   "sumber_id": "s-cnbc-adb300"
+  },
+  {
+   "putaran": "lel_jatigede_2025",
+   "pengumuman": "2025-04-14",
+   "sumber_id": "s-pvtech-masdar"
+  },
+  {
+   "putaran": "lel_cirata_ii",
+   "pengumuman": "2025-04-14",
+   "sumber_id": "s-pvtech-masdar"
+  },
+  {
+   "putaran": "lel_singkarak_2023",
+   "pengumuman": "2023-11-09",
+   "sumber_id": "s-cnbc-lelang2proyek"
+  },
+  {
+   "putaran": "lel_saguling_2023",
+   "pengumuman": "2023-11-09",
+   "sumber_id": "s-cnbc-lelang2proyek"
+  },
+  {
+   "putaran": "lel_tobelo_2025",
+   "penetapan": "2025-12-05",
+   "sumber_id": "s-warta-tobelo"
+  },
+  {
+   "putaran": "lel_giga_mentari1",
+   "pengumuman": "2026-04-30",
+   "sumber_id": "s-kontan-giga1"
+  },
+  {
+   "putaran": "lel_giga_hidro_sumatra",
+   "sumber_id": "s-petro-sumatra"
+  },
+  {
+   "putaran": "lel_giga_hidro_sulbase1",
+   "rencana": "2026-08-05",
+   "sumber_id": "s-petro-sumatra"
+  },
+  {
+   "putaran": "lel_giga_hidro_sulbase2",
+   "rencana": "2026-08-05",
+   "sumber_id": "s-petro-sumatra"
+  },
+  {
+   "putaran": "lel_giga_hidro_kalbase",
+   "rencana": "2026-08-05",
+   "sumber_id": "s-petro-sumatra"
+  },
+  {
+   "putaran": "lel_giga_hidro_kalpeaker",
+   "rencana": "2026-08-05",
+   "sumber_id": "s-petro-sumatra"
+  },
+  {
+   "putaran": "lel_hidro_sulawesi_2024",
+   "rencana": "2024-06-15",
+   "sumber_id": "s-petro-sulawesi"
+  },
+  {
+   "putaran": "lel_pltb_sulbagsel_2025",
+   "rencana": "2025-02-21",
+   "sumber_id": "s-bisnis-bren"
+  },
+  {
+   "putaran": "lel_plts7_pemerintah_2026",
+   "pengumuman": "2026-08-26",
+   "sumber_id": "s-listrik-7plts"
+  },
+  {
+   "putaran": "lel_tdw_pspe_bandar_baru_sepa",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_pspe_cisurupan_kertasari",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_pspe_cubudak_panti",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_pspe_gunung_tampomas",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_pspe_jenawi",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_pspe_kadidia",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_pspe_tuang",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  },
+  {
+   "putaran": "lel_tdw_wkp_songgoriti",
+   "pengumuman": "2025-09-17",
+   "sumber_id": "s-cnbc-lelang-2025"
+  }
+ ]
+}

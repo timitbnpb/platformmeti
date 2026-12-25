@@ -1,0 +1,724 @@
+{
+ "id": "psel",
+ "nama": {
+  "id": "Sampah kota jadi listrik atau RDF",
+  "en": "Municipal waste to power or RDF",
+  "zh": "城市垃圾发电或制衍生燃料"
+ },
+ "ringkas": {
+  "id": "Sampah kota yang tidak bisa dikurangi atau didaur ulang dibakar untuk listrik (PSEL) atau diolah jadi bahan bakar padat (RDF). Contoh: 1.000 ton per hari dengan pembakaran.",
+  "en": "Municipal waste that cannot be avoided or recycled is burned for power or processed into solid fuel (RDF). The example is 1,000 tonnes a day with incineration.",
+  "zh": "无法减量或回收的城市垃圾焚烧发电或制成固体燃料（RDF）。本例为日处理1,000吨的焚烧项目。"
+ },
+ "ikon": "sampah-energi",
+ "teknologi": [
+  "bioenergi"
+ ],
+ "alat": "sampah",
+ "isian": {
+  "prov": "32",
+  "ton_hari": 1000,
+  "jalur": "insinerasi"
+ },
+ "kata": [
+  "psel",
+  "pltsa",
+  "sampah energi",
+  "waste to energy",
+  "rdf",
+  "insinerasi",
+  "tpa",
+  "municipal solid waste",
+  "perpres 109"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Sebagian besar sampah belum dikelola",
+    "en": "Most waste is still unmanaged",
+    "zh": "多数垃圾仍未得到处理"
+   },
+   "isi": {
+    "id": "Pada Maret 2025 Menteri Lingkungan Hidup menyatakan pengelolaan sampah baru 39%, dan pemberitaan yang sama mencatat 343 TPA dengan pembuangan terbuka. Kompas menyebut biaya lahan urug saniter sekitar Rp250.000 per ton.",
+    "en": "In March 2025 the environment minister said only 39% of waste was managed, and the same report counts 343 landfills still dumping in the open. Kompas puts the cost of a sanitary landfill at about Rp250,000 per tonne.",
+    "zh": "2025年3月环境部长称垃圾处理率仅39%，同一报道称有343个填埋场仍露天堆放。Kompas称卫生填埋成本约为每吨25万印尼盾。"
+   },
+   "sumber": [
+    {
+     "nama": "Kompas Lestari: pengelolaan sampah baru 39 persen (keterangan Menteri LH)",
+     "url": "https://lestari.kompas.com/read/2025/03/10/174800786/pengelolaan-sampah-baru-39-persen-klh-targetkan-tuntas-2029",
+     "tanggal": "2025-03-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Ada tarif dan pembeli yang ditetapkan",
+    "en": "There is a set tariff and buyer",
+    "zh": "已有法定电价和购电方"
+   },
+   "isi": {
+    "id": "Perpres 109/2025 menugaskan PLN membeli listrik PSEL seharga 20 sen dolar AS per kWh untuk 30 tahun, tanpa negosiasi dan tanpa kenaikan; menteri energi dapat meninjau harga dalam keadaan tertentu. Syaratnya daerah memasok paling sedikit 1.000 ton sampah per hari dan meminjamkan lahan tanpa biaya.",
+    "en": "Perpres 109/2025 requires PLN to buy PSEL power at 20 US cents per kWh for 30 years, with no negotiation or escalation, though the energy minister may review the price in certain circumstances. The region must supply at least 1,000 tonnes of waste a day and lend the land free of charge.",
+    "zh": "第109/2025号总统条例要求PLN以每千瓦时20美分收购垃圾发电30年，不议价、不递增，但特定情况下能源部长可复审电价。地方须每日供应至少1,000吨垃圾并无偿提供土地。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 109/2025 penanganan sampah perkotaan menjadi energi terbarukan",
+     "url": "https://www.peraturan.go.id/files/perpres-no-109-tahun-2025.pdf",
+     "tanggal": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Gelombang pertama tersendat",
+    "en": "The first wave stalled",
+    "zh": "首批项目进展受阻"
+   },
+   "isi": {
+    "id": "Per Maret 2025 hanya dua PLTSa di 12 kota sasaran yang beroperasi, di Surabaya dan Solo. Kunjungan DPR ke Solo pada November 2025 menemukan tarif yang berubah, tidak ada biaya layanan sampah, dan komposisi sampah yang tidak cocok dengan mesin.",
+    "en": "By March 2025 only two of the 12 target cities had a plant running, Surabaya and Solo. A parliamentary visit to Solo in November 2025 found a changed tariff, no tipping fee and waste that did not suit the machinery.",
+    "zh": "截至2025年3月，12个目标城市中仅泗水和梭罗两座电厂运行。国会2025年11月考察梭罗发现电价变动、无处理费且垃圾成分与设备不匹配。"
+   },
+   "sumber": [
+    {
+     "nama": "Kompas Lestari: dari 12 kota hanya 2 PLTSa beroperasi",
+     "url": "https://lestari.kompas.com/read/2025/03/13/130000786/pemerintah-akan-evaluasi-pltsa-dari-12-kota-hanya-2-yang-beroperasi",
+     "tanggal": "2025-03-13"
+    },
+    {
+     "nama": "Listrik Indonesia: kunjungan Komisi XII DPR ke PLTSa Putri Cempo",
+     "url": "https://listrikindonesia.com/detail/18451/pltsa-putri-cempo-mandek-apa-yang-sebenarnya-terjadi",
+     "tanggal": "2025-11-17"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Insinerasi dengan turbin uap",
+    "en": "Incineration with a steam turbine",
+    "zh": "焚烧配汽轮机"
+   },
+   "isi": {
+    "id": "Sampah dibakar di tungku dan uapnya memutar turbin. Teknologi ini sudah lama dipakai di banyak negara, tetapi modalnya tinggi dan sampah basah menurunkan nilai kalor. Abu dan gas buang harus ditangani.",
+    "en": "Waste is burned and the steam drives a turbine. The technology is long established but capital heavy, and wet waste lowers heating value. Ash and flue gas must be managed.",
+    "zh": "垃圾焚烧产生蒸汽推动汽轮机。技术成熟但投资高，湿垃圾降低热值，炉渣和烟气必须处理。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Kota dengan pasokan di atas 1.000 ton per hari",
+    "en": "Cities supplying over 1,000 tonnes a day",
+    "zh": "日供垃圾超1,000吨的城市"
+   },
+   "sumber": [
+    {
+     "nama": "Technology Data for the Indonesian Power Sector 2024",
+     "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+     "tanggal": "2024-03"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "RDF untuk pabrik semen",
+    "en": "RDF for cement kilns",
+    "zh": "供水泥窑的RDF"
+   },
+   "isi": {
+    "id": "Sampah dicacah, dikeringkan, dan dipilah menjadi bahan bakar padat. Di Cilacap pengeringan hayati menurunkan kadar air dari 55% ke 24% dengan nilai kalor sekitar 15 MJ/kg, meski mutunya masih perlu ditingkatkan.",
+    "en": "Waste is shredded, dried and sorted into solid fuel. In Cilacap biodrying cut moisture from 55% to 24% with a heating value of about 15 MJ/kg, though quality still needs work.",
+    "zh": "垃圾经破碎、干化和分选制成固体燃料。芝拉扎通过生物干化将含水率从55%降至24%，热值约15 MJ/kg，但品质仍需提高。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Daerah dekat pabrik semen yang mau membeli",
+    "en": "Areas near a willing cement buyer",
+    "zh": "邻近愿购买的水泥厂的地区"
+   },
+   "sumber": [
+    {
+     "nama": "Jurnal Teknologi Lingkungan BRIN: evaluasi RDF Cilacap",
+     "url": "https://ejournal.brin.go.id/JTL/article/view/1008",
+     "tanggal": "2024-07-31"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Gas TPA",
+    "en": "Landfill gas",
+    "zh": "填埋气发电"
+   },
+   "isi": {
+    "id": "Metana dari timbunan disedot dan dipakai mesin gas. Modalnya lebih kecil, hasil listriknya juga kecil dan turun seiring waktu.",
+    "en": "Methane is drawn from the fill and burned in gas engines. Capital is lower, output is small and declines over time.",
+    "zh": "抽取填埋体甲烷供燃气机使用。投资较小，发电量也小且逐年下降。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "TPA lama yang akan ditutup",
+    "en": "Old sites due for closure",
+    "zh": "即将封场的旧填埋场"
+   },
+   "sumber": [
+    {
+     "nama": "Technology Data for the Indonesian Power Sector 2024",
+     "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+     "tanggal": "2024-03"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Gasifikasi",
+    "en": "Gasification",
+    "zh": "气化"
+   },
+   "isi": {
+    "id": "Sampah diubah menjadi gas bakar. PLTSa Solo memakai gasifikasi plasma atas briket dari sampah yang dipilah dan dikeringkan. Pada November 2025 pasokan bahan bakar 500 ton per hari yang disyaratkan belum pernah tercapai.",
+    "en": "Waste is turned into fuel gas. The Solo plant uses plasma gasification of briquettes made from sorted, dried waste. As of November 2025 the required fuel supply of 500 tonnes a day had never been reached.",
+    "zh": "将垃圾转化为可燃气。梭罗电厂对分选干化垃圾制成的压块做等离子气化。截至2025年11月，所要求的每日500吨燃料供应从未达到。"
+   },
+   "matang": "demonstrasi",
+   "cocok": {
+    "id": "Hanya bila pemilahan dan pengeringan sudah berjalan",
+    "en": "Only where sorting and drying already work",
+    "zh": "仅在分选干化已稳定时"
+   },
+   "sumber": [
+    {
+     "nama": "CNN Indonesia: PLTSa Putri Cempo Solo resmi beroperasi",
+     "url": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+     "tanggal": "2023-10-31"
+    },
+    {
+     "nama": "Listrik Indonesia: kunjungan Komisi XII DPR ke PLTSa Putri Cempo",
+     "url": "https://listrikindonesia.com/detail/18451/pltsa-putri-cempo-mandek-apa-yang-sebenarnya-terjadi",
+     "tanggal": "2025-11-17"
+    }
+   ]
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa nilai kalor sampah kota ini sepanjang tahun?",
+    "en": "What is this city's waste heating value through the year?",
+    "zh": "本市垃圾全年热值是多少？"
+   },
+   "isi": {
+    "id": "Sampah basah bisa membuat tungku butuh bahan bakar tambahan. Ambil sampel komposisi dan kadar air tiap bulan, termasuk musim hujan, sebelum memilih teknologi.",
+    "en": "Wet waste can force the furnace to burn extra fuel. Sample composition and moisture monthly, including the rainy season, before choosing technology.",
+    "zh": "湿垃圾可能迫使焚烧炉添加辅助燃料。选型前应逐月（含雨季）抽测成分和含水率。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apa pengaruh kontrak pasokan pada pengurangan sampah?",
+    "en": "Does the supply commitment work against waste reduction?",
+    "zh": "供料承诺是否妨碍减量？"
+   },
+   "isi": {
+    "id": "Komitmen tonase 30 tahun bisa berbenturan dengan pilah dan daur ulang. Buat proyeksi timbulan dengan beberapa skenario pengurangan dan uji klausul kompensasi.",
+    "en": "A 30 year tonnage commitment can clash with sorting and recycling. Project waste under several reduction scenarios and stress test the compensation clause.",
+    "zh": "30年的吨位承诺可能与分类回收冲突。应按多种减量情景预测产量并检验补偿条款。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Ke mana abu dan residu dibuang?",
+    "en": "Where do ash and residue go?",
+    "zh": "炉渣与残渣去向何处？"
+   },
+   "isi": {
+    "id": "Abu terbang bisa tergolong limbah berbahaya. Uji pelindian abu dari sampah setempat dan siapkan lahan khusus sebelum operasi.",
+    "en": "Fly ash may count as hazardous waste. Run leaching tests on ash from local waste and prepare a dedicated cell before operation.",
+    "zh": "飞灰可能属危险废物。应对本地垃圾焚烧灰做浸出试验，投运前备好专用填埋区。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Pembelian listrik dan pemilihan badan usaha",
+    "en": "Power purchase and developer selection",
+    "zh": "购电与开发商遴选"
+   },
+   "isi": {
+    "id": "Perpres 109/2025 memberi peran Danantara memilih badan usaha pengembang, mewajibkan PLN menandatangani perjanjian jual beli listrik, dan memberi kompensasi ke PLN bila biaya pokoknya naik.",
+    "en": "Perpres 109/2025 gives Danantara a role in selecting developers, requires PLN to sign the power purchase agreement and compensates PLN if its supply cost rises.",
+    "zh": "第109/2025号条例让Danantara参与遴选开发商，要求PLN签署购电协议，并在其供电成本上升时给予补偿。"
+   },
+   "href": "/jaringan",
+   "sumber": [
+    {
+     "nama": "Perpres 109/2025 penanganan sampah perkotaan menjadi energi terbarukan",
+     "url": "https://www.peraturan.go.id/files/perpres-no-109-tahun-2025.pdf",
+     "tanggal": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Baku mutu emisi pembakaran sampah",
+    "en": "Emission standard for thermal treatment",
+    "zh": "垃圾热处理排放标准"
+   },
+   "isi": {
+    "id": "PermenLHK P.70/2016 mengatur parameter emisi termasuk dioksin dan furan, serta pemantauan terus menerus untuk kapasitas di atas 1.000 ton per hari. Di bawah itu, jadwal uji tetap harus masuk izin.",
+    "en": "Regulation P.70/2016 sets emission parameters including dioxins and furans, with continuous monitoring above 1,000 tonnes a day. Below that, a test schedule still belongs in the permit.",
+    "zh": "P.70/2016号部长条例规定包括二噁英和呋喃在内的排放指标，日处理超1,000吨须连续监测。低于此规模也应在许可中列明检测计划。"
+   },
+   "href": "/perizinan",
+   "sumber": [
+    {
+     "nama": "PermenLHK P.70/2016 baku mutu emisi pengolahan sampah secara termal",
+     "url": "https://peraturan.go.id/files/bn1311-2016.pdf",
+     "tanggal": "2016"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Bagian dari sistem sampah daerah",
+    "en": "Part of the regional waste system",
+    "zh": "纳入地区垃圾体系"
+   },
+   "isi": {
+    "id": "UU 18/2008 menempatkan pengurangan dan penanganan sampah sebagai tugas pemerintah daerah. PSEL hanya berjalan bila pengumpulan, pengangkutan, retribusi, dan anggaran APBD disiapkan lebih dulu.",
+    "en": "Law 18/2008 makes waste reduction and handling a local government duty. A plant only works if collection, transport, fees and the regional budget are ready first.",
+    "zh": "第18/2008号法律将垃圾减量和处理定为地方政府职责。只有收运、收费和地方预算先行到位，电厂才能运转。"
+   },
+   "href": "/pemda",
+   "sumber": [
+    {
+     "nama": "JDIH BPK: UU 18/2008 Pengelolaan Sampah",
+     "url": "https://peraturan.bpk.go.id/Details/39067/uu-no-18-tahun-2008",
+     "tanggal": "2008-05-07"
+    },
+    {
+     "nama": "Perpres 109/2025 penanganan sampah perkotaan menjadi energi terbarukan",
+     "url": "https://www.peraturan.go.id/files/perpres-no-109-tahun-2025.pdf",
+     "tanggal": "2025-10-10"
+    }
+   ]
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Warga sekitar lokasi",
+    "en": "Residents near the site",
+    "zh": "厂址周边居民"
+   },
+   "bayar": {
+    "id": "Bau lindi, lalu lintas truk, bising, dan cemas soal asap.",
+    "en": "Leachate odour, truck traffic, noise and worry over smoke.",
+    "zh": "渗滤液臭味、卡车往来、噪声和烟气担忧。"
+   },
+   "dapat": {
+    "id": "TPA lebih kecil dan sampah terbuka berkurang.",
+    "en": "A smaller landfill and less open dumping.",
+    "zh": "填埋场缩小、露天堆放减少。"
+   },
+   "jaga": {
+    "id": "Konsultasi sejak awal, data emisi terbuka, truk tertutup, dan aduan yang ditindaklanjuti.",
+    "en": "Early consultation, open emission data, sealed trucks and complaints acted on.",
+    "zh": "尽早协商、公开排放数据、密闭运输并落实投诉。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemerintah daerah",
+    "en": "Local government",
+    "zh": "地方政府"
+   },
+   "bayar": {
+    "id": "APBD untuk kumpul angkut, lahan, dan kompensasi bila pasokan kurang.",
+    "en": "Budget for collection, land and compensation if supply falls short.",
+    "zh": "收运预算、土地及供料不足时的补偿。"
+   },
+   "dapat": {
+    "id": "Umur TPA lebih panjang dan layanan kebersihan lebih baik.",
+    "en": "Longer landfill life and better sanitation.",
+    "zh": "填埋场寿命延长、环卫改善。"
+   },
+   "jaga": {
+    "id": "Hitung kewajiban 30 tahun sebelum tanda tangan.",
+    "en": "Cost the 30 year obligations before signing.",
+    "zh": "签约前测算30年义务。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemulung dan pelaku daur ulang",
+    "en": "Waste pickers and recyclers",
+    "zh": "拾荒者与回收业者"
+   },
+   "bayar": {
+    "id": "Kehilangan bahan bernilai bila semua sampah masuk tungku.",
+    "en": "Loss of saleable material if everything goes to the furnace.",
+    "zh": "若垃圾全部入炉则失去可售物料。"
+   },
+   "dapat": {
+    "id": "Peluang kerja di unit pilah dengan upah tetap.",
+    "en": "Paid jobs at sorting units.",
+    "zh": "分拣站的固定薪酬岗位。"
+   },
+   "jaga": {
+    "id": "Daftarkan mereka sejak studi awal dan pilah sebelum bakar.",
+    "en": "Register them early and sort before burning.",
+    "zh": "研究阶段即登记，先分拣后焚烧。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pembayar listrik atau negara",
+    "en": "PLN, ratepayers and the state",
+    "zh": "PLN、电费缴纳者与国家"
+   },
+   "bayar": {
+    "id": "Harga listrik di atas biaya pokok dibayar lewat kompensasi.",
+    "en": "Power priced above supply cost is covered by compensation.",
+    "zh": "高于供电成本的电价由补偿承担。"
+   },
+   "dapat": {
+    "id": "Kapasitas terbarukan dan sampah kota berkurang.",
+    "en": "Renewable capacity and less city waste.",
+    "zh": "可再生装机增加、城市垃圾减少。"
+   },
+   "jaga": {
+    "id": "Umumkan nilai kompensasi tiap tahun.",
+    "en": "Publish the compensation each year.",
+    "zh": "每年公布补偿金额。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengembang dan pemberi pinjaman",
+    "en": "Developers and lenders",
+    "zh": "开发商与贷款方"
+   },
+   "bayar": {
+    "id": "Modal besar dan risiko sampah basah atau pasokan kurang.",
+    "en": "Heavy capital and risk of wet or short supply.",
+    "zh": "巨额投资及垃圾过湿或不足风险。"
+   },
+   "dapat": {
+    "id": "Kontrak listrik 30 tahun.",
+    "en": "A 30 year power contract.",
+    "zh": "30年购电合同。"
+   },
+   "jaga": {
+    "id": "Uji sampah setahun dan klausul kinerja yang jelas.",
+    "en": "A year of waste testing and clear performance clauses.",
+    "zh": "一年垃圾检测与明确的绩效条款。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Kerja sama daerah dan badan usaha pengembang",
+    "en": "Region and developer agreement",
+    "zh": "地方与开发企业合作"
+   },
+   "isi": {
+    "id": "Perjanjian memuat lahan pinjam pakai tanpa biaya, komitmen angkut, jangka waktu, wanprestasi, kompensasi bila sampah kurang, dan status aset setelah selesai.",
+    "en": "The agreement covers free land use, haulage commitment, term, default, compensation if waste falls short and ownership of assets at the end.",
+    "zh": "协议涵盖无偿用地、收运承诺、期限、违约、垃圾不足补偿和期满资产归属。"
+   },
+   "peran": {
+    "id": "Daerah: sampah dan lahan. Badan usaha: modal dan operasi. PLN: pembeli.",
+    "en": "Region: waste and land. Developer: capital and operation. PLN: buyer.",
+    "zh": "地方供垃圾与土地，企业出资运营，PLN购电。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 109/2025 penanganan sampah perkotaan menjadi energi terbarukan",
+     "url": "https://www.peraturan.go.id/files/perpres-no-109-tahun-2025.pdf",
+     "tanggal": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Gabungan beberapa kabupaten dan kota",
+    "en": "Several regions combined",
+    "zh": "多市县联合"
+   },
+   "isi": {
+    "id": "Daerah yang sampahnya tidak cukup bisa bergabung dengan tetangga lewat koordinasi provinsi agar mencapai pasokan minimum.",
+    "en": "A region with too little waste can combine with neighbours through provincial coordination to reach the minimum supply.",
+    "zh": "垃圾量不足的地区可经省级协调与邻区联合，达到最低供料量。"
+   },
+   "peran": {
+    "id": "Provinsi: koordinator. Kabupaten dan kota: pasokan dan biaya angkut.",
+    "en": "Province: coordinator. Regions: supply and haulage cost.",
+    "zh": "省级协调，市县供料并承担运费。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 109/2025 penanganan sampah perkotaan menjadi energi terbarukan",
+     "url": "https://www.peraturan.go.id/files/perpres-no-109-tahun-2025.pdf",
+     "tanggal": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kontrak RDF dengan pabrik semen",
+    "en": "RDF contract with a cement maker",
+    "zh": "与水泥厂签RDF合同"
+   },
+   "isi": {
+    "id": "Kajian di Cilacap menilai RDF cukup layak untuk pabrik semen, tetapi mutunya masih perlu dinaikkan. Kontrak perlu menyebut mutu, kadar air, harga, dan tonase.",
+    "en": "A Cilacap study found the RDF fairly suitable for cement plants, though its quality still needs to rise. A contract should state quality, moisture, price and tonnage.",
+    "zh": "芝拉扎研究认为RDF基本适合水泥厂，但品质仍需提高。合同应写明品质、含水率、价格和吨位。"
+   },
+   "peran": {
+    "id": "Daerah: sampah. Pabrik: mutu, operasi, pembelian.",
+    "en": "Region: waste. Cement maker: quality, operation, offtake.",
+    "zh": "地方供垃圾，水泥厂管品质、运营与收购。"
+   },
+   "sumber": [
+    {
+     "nama": "Jurnal Teknologi Lingkungan BRIN: evaluasi RDF Cilacap",
+     "url": "https://ejournal.brin.go.id/JTL/article/view/1008",
+     "tanggal": "2024-07-31"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Kenali sampahnya",
+    "en": "Know the waste",
+    "zh": "摸清垃圾底数"
+   },
+   "isi": {
+    "id": "Timbang, pilah sampel, dan ukur kadar air selama setahun.",
+    "en": "Weigh, sample sort and measure moisture for a year.",
+    "zh": "称重、抽样分选并测含水率满一年。"
+   },
+   "syarat": {
+    "id": "Tonase dan nilai kalor terbukti.",
+    "en": "Tonnage and heating value proven.",
+    "zh": "吨位和热值经证实。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Siapkan daerah",
+    "en": "Prepare the region",
+    "zh": "地方准备"
+   },
+   "isi": {
+    "id": "Lahan, armada angkut, retribusi, anggaran, dan musyawarah warga.",
+    "en": "Land, fleet, fees, budget and community consultation.",
+    "zh": "落实土地、车队、收费、预算和居民协商。"
+   },
+   "syarat": {
+    "id": "Peraturan daerah dan anggaran disahkan.",
+    "en": "Bylaw and budget approved.",
+    "zh": "地方法规和预算获批。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kaji dan bangun",
+    "en": "Assess and build",
+    "zh": "评估与建设"
+   },
+   "isi": {
+    "id": "Amdal, rancangan pengendalian emisi dan lindi, lalu konstruksi.",
+    "en": "Environmental impact study, emission and leachate design, then construction.",
+    "zh": "环评、烟气与渗滤液设计，然后施工。"
+   },
+   "syarat": {
+    "id": "Persetujuan lingkungan terbit dan pembiayaan tertutup.",
+    "en": "Environmental approval and financial close.",
+    "zh": "取得环评批准并完成融资。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi terpantau",
+    "en": "Monitored operation",
+    "zh": "受监控运行"
+   },
+   "isi": {
+    "id": "Uji emisi, abu, dan air keluaran; laporkan tonase dan listrik.",
+    "en": "Test emissions, ash and water; report tonnage and power.",
+    "zh": "检测烟气、炉渣和出水，报告吨位与电量。"
+   },
+   "syarat": {
+    "id": "Setahun penuh memenuhi baku mutu.",
+    "en": "A full year within standards.",
+    "zh": "全年达标。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Sampah terlalu basah",
+    "en": "Waste too wet",
+    "zh": "垃圾过湿"
+   },
+   "isi": {
+    "id": "Pisahkan sisa makanan di sumber, tiriskan di bunker, dan hitung kelayakan dengan nilai kalor terendah.",
+    "en": "Separate food waste at source, drain in the bunker and test viability at the lowest heating value.",
+    "zh": "源头分出厨余，料仓沥水，按最低热值测算。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Emisi berbahaya",
+    "en": "Harmful emissions",
+    "zh": "有害排放"
+   },
+   "isi": {
+    "id": "WHO menyebut dioksin sangat beracun dan pembakaran tidak sempurna sumber lepasan besar. Jaga suhu di atas 850 C, pasang pengendali gas buang, dan umumkan hasil uji. Pekerjaan bertekanan dan bertegangan oleh orang bersertifikat.",
+    "en": "WHO calls dioxins highly toxic and incomplete burning a major source. Keep temperatures above 850 C, fit flue gas controls and publish results. Pressure and electrical work needs certified people.",
+    "zh": "WHO指出二噁英毒性极高，不完全燃烧是主要来源。应保持850度以上、配烟气净化并公开结果。压力与电气作业须持证。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Penolakan warga",
+    "en": "Community opposition",
+    "zh": "居民反对"
+   },
+   "isi": {
+    "id": "Keluhan bau membuat Gubernur Jakarta meminta uji coba RDF Rorotan dihentikan sementara pada November 2025, dan pada 2024 warga Solo memprotes limbah PLTSa. Tutup truk dan bunker, tangani lindi, libatkan warga sejak studi.",
+    "en": "Odour complaints led the Jakarta governor to ask for a pause in the Rorotan RDF trials in November 2025, and in 2024 Solo residents protested against waste from the plant. Seal trucks and bunkers, handle leachate and involve residents from the study stage.",
+    "zh": "2025年11月因臭味投诉，雅加达省长要求暂停Rorotan的RDF试运行；2024年梭罗居民抗议电厂废物。应密闭车辆和料仓、处理渗滤液并让居民早期参与。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pasokan atau kontrak gagal",
+    "en": "Supply or contract failure",
+    "zh": "供料或合同失败"
+   },
+   "isi": {
+    "id": "Uji jaminan tonase, rumus kompensasi, dan dana cadangan daerah sebelum tanda tangan.",
+    "en": "Test the tonnage guarantee, compensation formula and regional reserves before signing.",
+    "zh": "签约前检验吨位保证、补偿公式和地方储备金。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Sampah diolah",
+    "en": "Waste processed",
+    "zh": "处理量"
+   },
+   "satuan": {
+    "id": "ton per hari",
+    "en": "tonnes per day",
+    "zh": "吨/日"
+   },
+   "cara": {
+    "id": "Jembatan timbang di gerbang, harian.",
+    "en": "Gate weighbridge, daily.",
+    "zh": "入厂地磅，逐日。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Listrik terjual atau RDF terkirim",
+    "en": "Power sold or RDF delivered",
+    "zh": "售电量或RDF交付量"
+   },
+   "satuan": {
+    "id": "MWh atau ton per bulan",
+    "en": "MWh or tonnes per month",
+    "zh": "兆瓦时或吨/月"
+   },
+   "cara": {
+    "id": "Meter transaksi atau bukti terima pembeli.",
+    "en": "Revenue meter or buyer receipts.",
+    "zh": "结算电表或买方收货单。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Emisi cerobong",
+    "en": "Stack emissions",
+    "zh": "烟囱排放"
+   },
+   "satuan": {
+    "id": "mg per Nm3; dioksin ng TEQ per Nm3",
+    "en": "mg per Nm3; dioxin ng TEQ per Nm3",
+    "zh": "mg/Nm3；二噁英ng TEQ/Nm3"
+   },
+   "cara": {
+    "id": "Pemantauan terus menerus dan uji laboratorium.",
+    "en": "Continuous monitoring and laboratory tests.",
+    "zh": "连续监测与实验室检测。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sampah ke TPA",
+    "en": "Waste to landfill",
+    "zh": "进填埋场量"
+   },
+   "satuan": {
+    "id": "ton per bulan",
+    "en": "tonnes per month",
+    "zh": "吨/月"
+   },
+   "cara": {
+    "id": "Timbang residu dan abu, bulanan.",
+    "en": "Weigh residue and ash monthly.",
+    "zh": "每月称量残渣和炉渣。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Aduan warga diselesaikan",
+    "en": "Complaints resolved",
+    "zh": "投诉办结率"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "cara": {
+    "id": "Daftar aduan dengan tanggal terima dan selesai.",
+    "en": "Complaint log with receipt and closure dates.",
+    "zh": "投诉台账记录受理与办结日期。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 0,
+  "kerja": 150,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 40504,
+  "sampah": 292000,
+  "lahan": 0,
+  "capex": 3393630976366,
+  "opex": 249384592275,
+  "ganti": 0,
+  "ganti_tahun": 0,
+  "umur": 25
+ },
+ "sroi_ket": {
+  "id": "Semua contoh: 1.000 ton per hari di Jawa Barat dengan komposisi bawaan alat. Biaya dan 40.504 tCO2 per tahun dari alat hitung sampah. Sampah 292.000 ton adalah 1.000 ton kali 365 hari dikurangi abu 20% yang masih harus ditimbun (angka abu itu hipotesis alat). Pekerja 150 orang adalah hipotesis. Manfaat kesehatan tidak diisi karena belum ada ukurannya.",
+  "en": "All illustrative: 1,000 tonnes a day in West Java with the calculator's default composition. Costs and 40,504 tCO2 a year come from the waste calculator. The 292,000 tonnes are 1,000 tonnes times 365 days less 20% ash that still goes to landfill (the ash share is the calculator's assumption). The 150 workers are an assumption. Health benefits are left out for lack of measurement.",
+  "zh": "均为示例：西爪哇日处理1,000吨，采用工具默认成分。成本及每年40,504吨二氧化碳来自垃圾计算工具。29.2万吨为1,000吨乘365天，扣除仍需填埋的20%灰渣（灰渣比例为工具假设）。150名工人为假设。健康效益因无测量数据未计入。"
+ }
+}

@@ -36,7 +36,8 @@ export function jelaskan(bentuk, h, { L, fmt, satuan, bukti }) {
   const s = bentuk === "dumbbell" && satuan === "%" ? ` ${poin}` : satuan === "%" ? "%" : ` ${satuan}`, n = (v) => (bentuk === "sebar" || bentuk === "tabel" ? fmt(v) : fmt(v) + s);
   const out = [];
   if (ukur) out.push(["jls.ukur", { ukur }]);
-  if (butir.length === 1) out.push(["jls.satu", { nama: atas[0], nilai: n(atas[1]) }]);
+  if (bentuk === "tabel" && h.kolom[0].mini === false) {} // kolom pertama bukan besaran sebanding (nomor pasal, umur, jenis nilai berbeda)
+  else if (butir.length === 1) out.push(["jls.satu", { nama: atas[0], nilai: n(atas[1]) }]);
   else {
     out.push(["jls.besar", { nama: atas[0], nilai: n(atas[1]) }], ["jls.kecil", { nama: bawah[0], nilai: n(bawah[1]) }]);
     const persen = satuan === "%" && bentuk !== "sebar" && bentuk !== "tabel";

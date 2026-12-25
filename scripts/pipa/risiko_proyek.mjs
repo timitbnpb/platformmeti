@@ -62,10 +62,12 @@ export function bangun() {
   const per = {};
   for (const r of dinilai) { const t = per[r.tek] ||= { n: 0, jumlah: 0, kelas: { rendah: 0, sedang: 0, tinggi: 0, 'sangat-tinggi': 0 } }; t.n++; t.jumlah += r.skor; t.kelas[r.kelas]++; }
   for (const t of Object.values(per)) t.rata = Math.round(t.jumlah / t.n); 
+  // cakupan pada proyek yang belum jadi (rencana, izin, konstruksi): di situ risiko tapak paling berguna
+  const pipa = new Set(terpadu.baris.filter((r) => !r.ragu && ['rencana', 'izin', 'konstruksi'].includes(r.status)).map((r) => r.id));
   return {
     lapis: 'risiko_proyek', dibangun_pada: new Date().toISOString().slice(0, 10), tanggal_ambil: mentah.tanggal_ambil, tingkat_bukti: 'kajian',
     meta: {
-      jumlah: baris.length, tak_dinilai: terpadu.baris.filter((r) => !r.ragu && !mentah.titik[r.id]).length, dinilai: dinilai.length, belum_cukup: baris.length - dinilai.length, bobot: BOBOT, ambang: Object.fromEntries(AMBANG), status_bobot: 'Hipotesis',
+      jumlah: baris.length, tak_dinilai: terpadu.baris.filter((r) => !r.ragu && !mentah.titik[r.id]).length, dinilai: dinilai.length, pipa: { n: pipa.size, dinilai: dinilai.filter((r) => pipa.has(r.id)).length }, belum_cukup: baris.length - dinilai.length, bobot: BOBOT, ambang: Object.fromEntries(AMBANG), status_bobot: 'Hipotesis',
       nilai_hutan: NILAI_HUTAN,
       metode: 'Skor 0-100 = rata-rata berbobot komponen yang punya data: kawasan hutan (konservasi dan lindung 100, produksi tetap dan terbatas 50, produksi konversi 30, areal penggunaan lain 0), gambut (intensitas piksel GFW 0-100), wilayah adat LandMark (kena 100; tanpa poligon tidak dihitung karena cakupan belum lengkap), indeks multi-bahaya InaRISK (0-1 dikali 100). Komponen tanpa data dikeluarkan dan bobot sisa dinormalkan; minimal dua komponen. Skor nol tanpa bacaan bahaya yang memadai (kurang dari dua lapis InaRISK) tidak diberi kelas: belum cukup data. Bobot dan ambang kelas Hipotesis; hasil EST: titik berpresisi kabupaten (pusat perkiraan) dapat meleset beberapa kilometer, dan titik berpresisi provinsi tidak dinilai.',
       sumber: [

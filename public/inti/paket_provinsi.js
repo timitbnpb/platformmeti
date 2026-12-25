@@ -5,7 +5,7 @@ import { esc, ikon } from "/inti/umum.js";
 import { kabar, unduhBlob } from "/inti/aksi_ex.js";
 import { kodeBukti } from "/inti/bukti.js";
 import { buatXlsx } from "/inti/xlsx.js";
-import { katalog, hitungAnalisis } from "/inti/analisis_kartu.js";
+import { katalog, analisisPenuh, hitungAnalisis } from "/inti/analisis_kartu.js";
 import { tabelData, L } from "/inti/analisis_grafik.js";
 import { katalogData } from "/inti/papan_sumber.js";
 import { muatData } from "/analisis.js";
@@ -48,12 +48,12 @@ async function isiPaket(p, dibangun) {
     (x.program || []).map((g) => nama("pj.pn.", g)).join(", "), x.peng?.nama || "", x.profil === false ? "" : URL_PENUH("/p/" + encodeURIComponent(x.id))]);
   const regulasi = p.perda.toSorted((a, z) => (z.tahun || 0) - (a.tahun || 0)).map((x) => [x.nomor, x.tahun ?? "", x.judul, x.status || "", URL_PENUH(x.url)]);
 
-  const pakai = (await katalog()).filter((a) => a.pilihan?.some((q) => q.opsi === "provinsi"));
+  const pakai = await Promise.all((await katalog()).filter((a) => a.pilihan?.some((q) => q.opsi === "provinsi")).map((a) => analisisPenuh(a.id)));
   const analisis = [], berkas = new Map();
   for (const a of pakai) {
     const k = a.pilihan.find((q) => q.opsi === "provinsi").k, h = await hitungAnalisis(a, { [k]: p.kode });
     analisis.push([L(a.judul), t("met.tb." + kodeBukti(a.bukti) + ".j"), URL_PENUH(`/ruang-analisis?a=${a.id}&${k}=${p.kode}`)]);
-    if (h.baris.length) analisis.push([`${angka(h.ringkas.nilai, { desimal: a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`], ...tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan)));
+    if (h.baris.length) analisis.push([`${angka(h.ringkas.nilai, { desimal: h.ringkas.d ?? a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`], ...tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan)));
     else analisis.push([t("ra.belum")]);
     analisis.push([]);
     for (const f of [...a.sumber, ...(h.sumber_tambahan || [])]) berkas.set(f, L(a.judul));

@@ -259,14 +259,14 @@
     "id": "Penyediaan listrik dan gas, rata-rata nasional",
     "en": "Electricity and gas supply, national average"
    },
-   "nilai": null,
+   "nilai": 5002548,
    "periode": {
     "id": "Agustus 2026",
     "en": "August 2026"
    },
-   "terbit": null,
-   "penerbit": "BPS",
-   "sumber_url": "https://www.bps.go.id/id/statistics-table/2/MjgxOSMy/kbli-2025-rata-rata-upah-gaji-bersih-sebulan-buruh-karyawan-pegawai-menurut-provinsi-dan-lapangan-usaha-di-17-sektor.html",
+   "terbit": "2026-11-08",
+   "penerbit": "Kontan, mengutip BPS",
+   "sumber_url": "https://nasional.kontan.co.id/news/bps-rilis-daftar-gaji-pekerja-agustus-2026-ini-10-sektor-teratas",
    "tanggal_periksa": "2026-12-25"
   }
  ]

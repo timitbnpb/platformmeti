@@ -6,9 +6,9 @@ import { t, bahasa } from "/i18n.js";
 import { esc } from "/inti/umum.js";
 
 const KUNCI = "jm.istilah", MAKS = 60, PER_BAGIAN = 1, JEDA = 500;
-const LEWATI = "a,button,input,textarea,select,option,code,pre,kbd,h1,h2,h3,h4,h5,h6,th,summary,label,script,style,svg,noscript,[contenteditable],[data-no-ist],.jm-ist,.jm-ist-pop,.top,.jm-kaki,.jm-pag,.jm-kh-ey,.jm-kh-ubin,.jm-kh-sisi,[class*=kpi],[class*=-lb],[role=tab],[role=tablist],[role=button],[role=status]";
+export const LEWATI = "a,button,input,textarea,select,option,code,pre,kbd,h1,h2,h3,h4,h5,h6,th,summary,label,script,style,svg,noscript,[contenteditable],[data-no-ist],.jm-ist,.jm-ist-pop,.top,.jm-kaki,.jm-pag,.jm-kh-ey,.jm-kh-ubin,.jm-kh-sisi,[class*=kpi],[class*=-lb],[role=tab],[role=tablist],[role=button],[role=status]";
 const BLOK = "p,li,td,dd,blockquote,figcaption";
-const BAGIAN = "section,article,[role=region],.jm-tp-bab,details";
+export const BAGIAN = "section,article,[role=region],.jm-tp-bab,details";
 
 let D = null, ISI = null, RE = { sing: null, kata: null }, aktif = false, jumlah = 0, obs = null, jadwal = 0, antre = new Set(), pop = null, tutup = 0;
 const sudah = new WeakSet(), bagian = new WeakMap();
@@ -173,5 +173,8 @@ function awal() {
   if (!halamanLayak()) return;
   pasangEvent();
   idle(() => mulai());
+  /* nama lembaga, proyek, provinsi, regulasi di prosa: indeksnya tidak ikut muatan awal, menunggu gerak pertama pembaca */
+  const pemicu = ["scroll", "pointermove", "pointerdown", "keydown"], taut = () => { for (const e of pemicu) removeEventListener(e, taut); idle(() => import("/inti/taut_otomatis.js").then((m) => m.mulai()).catch(() => {})); };
+  for (const e of pemicu) addEventListener(e, taut, { passive: true });
 }
 if (document.readyState === "complete") awal(); else addEventListener("load", awal, { once: true });

@@ -1,0 +1,142 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pw_P180992",
+   "isi": {
+    "status": "disetujui",
+    "tahun": 2025,
+    "selesai": 2032
+   },
+   "sumber": {
+    "status": "https://www.worldbank.org/en/news/press-release/2025/09/25/new-world-bank-support-to-help-indonesia-transform-its-electricity-grid-benefiting-millions",
+    "tahun": "https://www.worldbank.org/en/news/press-release/2025/09/25/new-world-bank-support-to-help-indonesia-transform-its-electricity-grid-benefiting-millions",
+    "selesai": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*"
+   },
+   "ganti": [
+    "status",
+    "tahun",
+    "selesai"
+   ]
+  },
+  {
+   "id": "pd_vcs_3297",
+   "isi": {
+    "tahun": 2023
+   },
+   "sumber": {
+    "tahun": "https://registry.verra.org/app/projectDetail/VCS/3297"
+   },
+   "ganti": [
+    "tahun"
+   ]
+  },
+  {
+   "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+   "isi": {
+    "nilai_usd": 26000000,
+    "nilai_catatan": "USD26 juta menurut AIIB (disetujui 16 November 2026, nonsovereign)",
+    "status": "disetujui",
+    "tahun": 2026,
+    "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "sumber_url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "sumber": [
+     {
+      "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+      "tanggal": "2026-12-25"
+     }
+    ],
+    "tanggal_periksa": "2026-12-25"
+   },
+   "sumber": {
+    "nilai_usd": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "nilai_catatan": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "status": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "tahun": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "sumber_url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "sumber": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "tanggal_periksa": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
+   },
+   "ganti": [
+    "nilai_usd",
+    "nilai_catatan",
+    "status",
+    "tahun",
+    "url",
+    "sumber_url",
+    "sumber",
+    "tanggal_periksa"
+   ]
+  },
+  {
+   "id": "pi_US_GOV_1_AID_OAA_TO_14_00006",
+   "isi": {
+    "nama": "Sector Reform and Utility Commercialization (SRUC), task order Deloitte Consulting di bawah Clean Energy IQC",
+    "tahun": 2014
+   },
+   "sumber": {
+    "nama": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1400006_7200_AIDOAAI1300018_7200",
+    "tahun": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1400006_7200_AIDOAAI1300018_7200"
+   },
+   "ganti": [
+    "nama",
+    "tahun"
+   ]
+  },
+  {
+   "id": "pi_XM_DAC_701_8_202004819",
+   "isi": {
+    "tahun": 2023
+   },
+   "sumber": {
+    "tahun": "https://www.jica.go.jp/english/information/press/2023/20230406_10e.html"
+   },
+   "ganti": [
+    "tahun"
+   ]
+  },
+  {
+   "id": "pd_jetp_35",
+   "isi": {
+    "penerima": "PLN IP and ACWA Power"
+   },
+   "sumber": {
+    "penerima": "https://jetp-id.org/portfolio-sub/project/saguling-floating-solar-pv-power-plant"
+   },
+   "ganti": [
+    "penerima"
+   ]
+  },
+  {
+   "id": "pd_wb_P501217",
+   "isi": {
+    "status": "disetujui",
+    "tahun": 2025
+   },
+   "sumber": {
+    "status": "https://www.worldbank.org/en/news/press-release/2025/06/16/world-bank-approves-investments-to-boost-indonesia-s-economic-growth-and-access-to-clean-energy",
+    "tahun": "https://search.worldbank.org/api/v3/projects?format=json&id=P501217&fl=*"
+   },
+   "ganti": [
+    "status",
+    "tahun"
+   ]
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP190",
+   "buang": "Dana untuk air, sanitasi, dan laut di banyak negara, bukan energi terbarukan Indonesia.",
+   "sumber": {
+    "buang": "https://www.greenclimate.fund/project/FP190"
+   }
+  },
+  {
+   "id": "pd_wb_P003835",
+   "buang": "Komponen utamanya PLTU batu bara Suralaya.",
+   "sumber": {
+    "buang": "https://search.worldbank.org/api/v3/projects?format=json&id=P003835&fl=*"
+   }
+  }
+ ]
+}

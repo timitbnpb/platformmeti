@@ -1,0 +1,3300 @@
+{
+ "sumber_daya": [
+  {
+   "id": "nikel",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Nikel",
+    "en": "Nickel"
+   },
+   "ringkas": {
+    "id": "Sekitar 67 persen nikel yang ditambang di dunia pada 2025 berasal dari Indonesia, sehingga kebijakan kuota dan hilirisasinya ikut menentukan harga bahan baja nirkarat dan baterai.",
+    "en": "About 67 percent of the nickel mined worldwide in 2025 came from Indonesia, so its quota and downstreaming policies help set the price of stainless steel and battery feedstock."
+   },
+   "ukuran": [
+    {
+     "jenis": "produksi",
+     "nilai": 2.6,
+     "satuan": {
+      "id": "juta ton kandungan nikel, tambang",
+      "en": "million tonnes of contained nickel, mine output"
+     },
+     "pangsa_dunia_persen": 66.7,
+     "peringkat_dunia": 1,
+     "tahun": 2025,
+     "sumber": [
+      "m1"
+     ],
+     "catatan": "Perkiraan USGS; dunia 3,9 juta ton. IEA menyebut hampir dua pertiga."
+    },
+    {
+     "jenis": "cadangan",
+     "nilai": 62,
+     "satuan": {
+      "id": "juta ton kandungan nikel",
+      "en": "million tonnes of contained nickel"
+     },
+     "pangsa_dunia_persen": 44,
+     "peringkat_dunia": 1,
+     "tahun": 2025,
+     "sumber": [
+      "m1"
+     ],
+     "catatan": "Cadangan dunia lebih dari 140 juta ton, jadi pangsa paling tinggi sekitar 44 persen. Pembanding: Badan Geologi status Desember 2025 mencatat 52,47 juta ton logam dalam 5,31 miliar ton bijih."
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 188.1,
+     "satuan": {
+      "id": "juta ton logam nikel dalam 17,38 miliar ton bijih",
+      "en": "million tonnes of nickel metal in 17.38 billion tonnes of ore"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ],
+     "catatan": "Status Desember 2025. Tidak dibandingkan langsung dengan sumber daya dunia USGS karena sistem klasifikasinya berbeda."
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 320.4,
+     "satuan": {
+      "id": "juta ton bijih nikel",
+      "en": "million tonnes of nickel ore"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": null,
+     "satuan": {
+      "id": "pangsa nikel olahan (pemurnian) dunia, persen",
+      "en": "share of world refined nickel, percent"
+     },
+     "pangsa_dunia_persen": 45,
+     "peringkat_dunia": 1,
+     "tahun": 2025,
+     "sumber": [
+      "m10"
+     ],
+     "catatan": "IEA: hampir separuh, sekitar 45 persen. Angka tonase nikel olahan Indonesia tidak diambil."
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 9.72,
+     "satuan": {
+      "id": "miliar dolar AS, nikel dan barang daripadanya",
+      "en": "billion US dollars, nickel and articles thereof"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m17"
+     ],
+     "catatan": "Mengutip BPS; hanya kelompok nikel, belum termasuk feronikel dan baja nirkarat yang tercatat di kelompok besi dan baja."
+    }
+   ],
+   "negara": {
+    "jenis": "produksi tambang nikel",
+    "satuan": {
+     "id": "ribu ton",
+     "en": "thousand tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 2600
+     },
+     {
+      "iso2": "PH",
+      "nama": {
+       "id": "Filipina",
+       "en": "Philippines"
+      },
+      "nilai": 270
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 200
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 140
+     },
+     {
+      "iso2": "NC",
+      "nama": {
+       "id": "Kaledonia Baru",
+       "en": "New Caledonia"
+      },
+      "nilai": 140
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 120
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 70
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 45
+     },
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 10
+     }
+    ],
+    "sumber": [
+     "m1"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia memiliki 33 persen nikel dunia.",
+      "en": "Indonesia holds 33 percent of the world's nickel."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Tidak ada ukuran terbaru yang menghasilkan 33 persen. Cadangan 2025 menurut USGS 62 dari lebih dari 140 juta ton (sekitar 44 persen), produksi tambang 2,6 dari 3,9 juta ton (sekitar 67 persen), dan produksi olahan sekitar 45 persen menurut IEA. Ketiganya lebih besar dari 33 persen dan tidak boleh dicampur.",
+      "en": "No current measure gives 33 percent. USGS 2025 reserves are 62 of more than 140 million tonnes (about 44 percent), mine output is 2.6 of 3.9 million tonnes (about 67 percent), and refined output is about 45 percent according to the IEA. All three exceed 33 percent and must not be mixed."
+     },
+     "sumber": [
+      "m1",
+      "m10"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Cadangan nikel Indonesia masih cukup untuk puluhan tahun.",
+      "en": "Indonesia's nickel reserves will last for decades."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Membagi cadangan bijih 5,31 miliar ton dengan produksi 320 juta ton memberi sekitar 17 tahun (hitungan sederhana, tanpa temuan baru). Asosiasi penambang pada November 2026 memperingatkan sekitar 10 tahun bila produksi 300 juta ton basah per tahun. Eksplorasi bisa menambah cadangan.",
+      "en": "Dividing 5.31 billion tonnes of ore reserves by 320 million tonnes of output gives about 17 years (simple calculation, no new discoveries). The miners' association warned in November 2026 of about 10 years at 300 million wet tonnes a year. Exploration can add reserves."
+     },
+     "sumber": [
+      "m9",
+      "m16"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Larangan ekspor bijih membuat Indonesia sudah menguasai rantai baterai.",
+      "en": "The ore export ban means Indonesia already controls the battery chain."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "IEA mencatat Indonesia hanya menghasilkan sekitar 10 persen nikel sulfat dunia dan masih mengekspor produk antara ke Tiongkok; 75 ribu ton matte dikirim ke sana pada 2025.",
+      "en": "The IEA reports that Indonesia produces only about 10 percent of world nickel sulphate and still exports intermediates to China; 75 thousand tonnes of matte went there in 2025."
+     },
+     "sumber": [
+      "m10"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Cadangan laterit terbesar di dunia; pangsa cadangan global naik dari sekitar 5 persen pada 2010 menjadi lebih dari 40 persen pada 2025 menurut IEA.",
+     "en": "The world's largest laterite reserves; the IEA says the share of global reserves rose from about 5 percent in 2010 to more than 40 percent in 2025."
+    },
+    {
+     "id": "Kawasan industri terpadu di Morowali, Weda Bay, dan Pomalaa dengan skala ekonomi besar.",
+     "en": "Integrated industrial parks in Morowali, Weda Bay and Pomalaa with large economies of scale."
+    },
+    {
+     "id": "Rantai pengolahan sudah berjalan dari bijih ke feronikel, matte, endapan hidroksida campuran (MHP), dan sel baterai.",
+     "en": "A processing chain already runs from ore to ferronickel, matte, mixed hydroxide precipitate (MHP) and battery cells."
+    },
+    {
+     "id": "Sulawesi Tenggara, Sulawesi Tengah, dan Maluku Utara memuat hampir seluruh cadangan: sekitar 20,3, 11,2, dan 17,5 juta ton logam.",
+     "en": "Southeast Sulawesi, Central Sulawesi and North Maluku hold almost all reserves: about 20.3, 11.2 and 17.5 million tonnes of metal."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Listrik batu bara di kawasan industri",
+      "en": "Coal power inside industrial parks"
+     },
+     "isi": {
+      "id": "Pertumbuhan pembangkit batu bara captive terkonsentrasi di pusat nikel, sehingga nikel untuk transisi energi membawa jejak karbon tinggi.",
+      "en": "Captive coal growth is concentrated in the nickel hubs, so nickel for the energy transition carries a high carbon footprint."
+     },
+     "besar": {
+      "id": "19,3 GW beroperasi (semua industri), bertambah 4,49 GW dalam setahun sampai Juli 2025",
+      "en": "19.3 GW operating (all industries), up 4.49 GW in the year to July 2025"
+     },
+     "sumber": [
+      "m11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Cadangan terkuras cepat",
+      "en": "Fast depletion"
+     },
+     "isi": {
+      "id": "Kapasitas smelter tumbuh lebih cepat daripada cadangan; bijih harus mulai diimpor.",
+      "en": "Smelter capacity has grown faster than reserves and ore is now being imported."
+     },
+     "besar": {
+      "id": "hampir 300 ribu ton setara logam diimpor dari Filipina pada 2025",
+      "en": "almost 300 thousand tonnes of metal equivalent imported from the Philippines in 2025"
+     },
+     "sumber": [
+      "m10",
+      "m16"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kelebihan pasokan dan harga rendah",
+      "en": "Oversupply and low prices"
+     },
+     "isi": {
+      "id": "Pasokan dari Indonesia mendorong pasar dunia surplus; kuota 2026 dipotong untuk menopang harga.",
+      "en": "Indonesian supply pushed the world market into surplus; the 2026 quota was cut to support prices."
+     },
+     "besar": {
+      "id": "surplus dunia sekitar 200 ribu ton pada 2025; kuota 260 sampai 270 juta ton bijih (2026) dibanding 379 juta ton (2025)",
+      "en": "world surplus about 200 thousand tonnes in 2025; quota 260 to 270 million tonnes of ore (2026) against 379 million (2025)"
+     },
+     "sumber": [
+      "m10",
+      "m15"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hutan dan keanekaragaman hayati",
+      "en": "Forests and biodiversity"
+     },
+     "isi": {
+      "id": "Pembukaan hutan di dalam konsesi nikel dan tumpang tindih dengan kawasan penting keanekaragaman hayati di Sulawesi dan Maluku.",
+      "en": "Forest clearing inside nickel concessions and overlap with key biodiversity areas in Sulawesi and Maluku."
+     },
+     "besar": {
+      "id": "sedikitnya 76.031 hektare hutan hilang di dalam 329 konsesi sejak izin terbit (analisis Mighty Earth 2023; tidak semuanya pasti akibat tambang)",
+      "en": "at least 76,031 hectares of forest lost inside 329 concessions since permits were issued (Mighty Earth 2023 analysis; not all necessarily caused by mining)"
+     },
+     "sumber": [
+      "m13",
+      "m26"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Keselamatan kerja dan limbah",
+      "en": "Worker safety and waste"
+     },
+     "isi": {
+      "id": "Longsor di area limbah tailing fasilitas asam bertekanan tinggi di Morowali pada Februari 2026 menewaskan pekerja dan memicu rencana pencabutan persetujuan lingkungan.",
+      "en": "A landslide at a high pressure acid leaching tailings area in Morowali in February 2026 killed a worker and prompted a plan to revoke the environmental approval."
+     },
+     "besar": null,
+     "sumber": [
+      "m14"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Ketergantungan pada satu pasar dan modal",
+      "en": "Dependence on one market and one source of capital"
+     },
+     "isi": {
+      "id": "Ekspor nikel sangat terpusat ke Tiongkok, yang juga sumber utama modal dan teknologi smelter.",
+      "en": "Nickel exports are heavily concentrated on China, which is also the main source of smelter capital and technology."
+     },
+     "besar": {
+      "id": "7,86 dari 9,72 miliar dolar AS ekspor kelompok nikel 2025",
+      "en": "7.86 of 9.72 billion US dollars of 2025 nickel group exports"
+     },
+     "sumber": [
+      "m17",
+      "m10"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang bijih",
+      "en": "Ore mining"
+     },
+     "posisi_indonesia": {
+      "id": "Pemimpin dunia, sekitar dua pertiga produksi.",
+      "en": "World leader, about two thirds of output."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "m1"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Feronikel, NPI, dan matte",
+      "en": "Ferronickel, NPI and matte"
+     },
+     "posisi_indonesia": {
+      "id": "Sangat kuat; sebagian besar mengalir ke baja nirkarat, sekitar 80 persen menurut asosiasi penambang.",
+      "en": "Very strong; most of it goes into stainless steel, about 80 percent according to the miners' association."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "m10",
+      "m16"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "MHP (bahan antara baterai)",
+      "en": "MHP (battery intermediate)"
+     },
+     "posisi_indonesia": {
+      "id": "Tumbuh cepat lewat pelindian asam bertekanan tinggi, bergantung pada belerang impor.",
+      "en": "Growing fast through high pressure acid leaching, dependent on imported sulphur."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Nikel sulfat, prekursor, katoda",
+      "en": "Nickel sulphate, precursor, cathode"
+     },
+     "posisi_indonesia": {
+      "id": "Lemah; sekitar 10 persen nikel sulfat dunia.",
+      "en": "Weak; about 10 percent of world nickel sulphate."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Sel baterai untuk kendaraan listrik dan penyimpanan energi terbarukan",
+      "en": "Battery cells for electric vehicles and renewable energy storage"
+     },
+     "posisi_indonesia": {
+      "id": "Baru mulai: pabrik Karawang 10 GWh (2024) dan 6,9 GWh (2026).",
+      "en": "Just starting: Karawang plants of 10 GWh (2024) and 6.9 GWh (2026)."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m29",
+      "m30"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Nikel sulfat dan prekursor di dalam negeri",
+      "en": "Domestic nickel sulphate and precursor"
+     },
+     "isi": {
+      "id": "Mengolah MHP sampai bahan katoda sebelum diekspor.",
+      "en": "Process MHP into cathode materials before export."
+     },
+     "ukuran": {
+      "id": "bagian Indonesia baru sekitar 10 persen nikel sulfat dunia",
+      "en": "Indonesia has only about 10 percent of world nickel sulphate"
+     },
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Nikel rendah karbon",
+      "en": "Low carbon nickel"
+     },
+     "isi": {
+      "id": "Memasok smelter dengan hidro, surya, dan panas bumi ditambah penyimpanan, lalu menjual produk dengan jejak karbon terverifikasi.",
+      "en": "Supply smelters with hydro, solar and geothermal plus storage, then sell output with a verified carbon footprint."
+     },
+     "ukuran": {
+      "id": "menggantikan sebagian dari 19,3 GW batu bara captive",
+      "en": "replacing part of the 19.3 GW of captive coal"
+     },
+     "sumber": [
+      "m11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Daur ulang baterai dan limbah",
+      "en": "Battery and residue recycling"
+     },
+     "isi": {
+      "id": "Mengambil kembali nikel dan kobalt dari baterai bekas dan sisa proses.",
+      "en": "Recover nickel and cobalt from used batteries and process residues."
+     },
+     "ukuran": {
+      "id": "volume Indonesia belum tersedia",
+      "en": "no Indonesian volume available"
+     },
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Permintaan jangka panjang",
+      "en": "Long term demand"
+     },
+     "isi": {
+      "id": "IEA memperkirakan pasar mulai kekurangan pasokan setelah akhir 2020-an.",
+      "en": "The IEA expects supply gaps to emerge from the late 2020s."
+     },
+     "ukuran": {
+      "id": "celah 1,9 juta ton nikel pada 2040 dalam kasus dasar",
+      "en": "a 1.9 million tonne nickel gap by 2040 in the base case"
+     },
+     "sumber": [
+      "m10"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Ganti sebagian batu bara captive dengan kontrak listrik energi terbarukan dan baterai, mulai dari beban siang hari.",
+     "en": "Replace part of captive coal with renewable power contracts and batteries, starting with daytime load."
+    },
+    {
+     "id": "Investasi pada tahap sulfat, prekursor, dan daur ulang, bukan menambah lini nickel pig iron.",
+     "en": "Invest in sulphate, precursor and recycling rather than more nickel pig iron lines."
+    },
+    {
+     "id": "Pasang ketelusuran asal bijih dan laporan emisi per ton yang diaudit pihak ketiga.",
+     "en": "Put in ore traceability and third party audited emissions per tonne."
+    },
+    {
+     "id": "Kelola tailing kering atau penimbunan yang diuji kestabilannya pada curah hujan tinggi, dengan pemantauan terbuka.",
+     "en": "Manage tailings with dry or stability tested stacking under high rainfall, with open monitoring."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Kaitkan kuota RKAB dan izin smelter baru dengan umur cadangan yang diumumkan tiap tahun.",
+     "en": "Tie RKAB quotas and new smelter permits to reserve life published every year."
+    },
+    {
+     "id": "Hentikan izin pembangkit batu bara captive baru untuk proyek yang belum dibangun dan buka akses jaringan serta penyewaan jaringan untuk energi terbarukan.",
+     "en": "Stop permitting new captive coal for unbuilt projects and open grid access and wheeling for renewable energy."
+    },
+    {
+     "id": "Lindungi pulau kecil, kawasan bernilai keanekaragaman tinggi, dan wilayah adat dari konsesi.",
+     "en": "Keep concessions out of small islands, high biodiversity areas and customary land."
+    },
+    {
+     "id": "Wajibkan standar tailing, keselamatan kerja, dan publikasi data kecelakaan.",
+     "en": "Require tailings and worker safety standards and publication of accident data."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Deforestasi, sedimentasi pesisir, longsor tailing, pencemaran udara dari batu bara captive, dan tekanan pada pulau kecil seperti kasus Raja Ampat, tempat empat izin tambang dicabut pada Juni 2025.",
+    "en": "Deforestation, coastal sedimentation, tailings landslides, air pollution from captive coal, and pressure on small islands as in Raja Ampat, where four mining permits were revoked in June 2025."
+   }
+  },
+  {
+   "id": "kobalt",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Kobalt",
+    "en": "Cobalt"
+   },
+   "ringkas": {
+    "id": "Indonesia menghasilkan sekitar 44 ribu ton atau 14 persen kobalt tambang dunia pada 2025, pemasok terbesar kedua setelah Kongo, sebagai hasil ikutan nikel.",
+    "en": "Indonesia produced about 44 thousand tonnes, or 14 percent, of mined cobalt in 2025, second only to DR Congo, as a by-product of nickel."
+   },
+   "ukuran": [
+    {
+     "jenis": "produksi",
+     "nilai": 44,
+     "satuan": {
+      "id": "ribu ton kandungan kobalt",
+      "en": "thousand tonnes of contained cobalt"
+     },
+     "pangsa_dunia_persen": 14.2,
+     "peringkat_dunia": 2,
+     "tahun": 2025,
+     "sumber": [
+      "m2"
+     ],
+     "catatan": "Perkiraan USGS; dunia 310 ribu ton."
+    },
+    {
+     "jenis": "cadangan",
+     "nilai": 760,
+     "satuan": {
+      "id": "ribu ton kandungan kobalt",
+      "en": "thousand tonnes of contained cobalt"
+     },
+     "pangsa_dunia_persen": 6.3,
+     "peringkat_dunia": 4,
+     "tahun": 2025,
+     "sumber": [
+      "m2"
+     ],
+     "catatan": "Dunia 12 juta ton. Pembanding: Badan Geologi mencatat cadangan logam 1,19 juta ton (status Desember 2025)."
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 4.67,
+     "satuan": {
+      "id": "juta ton logam kobalt",
+      "en": "million tonnes of cobalt metal"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "produksi tambang kobalt",
+    "satuan": {
+     "id": "ton",
+     "en": "tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "CD",
+      "nama": {
+       "id": "Republik Demokratik Kongo",
+       "en": "DR Congo"
+      },
+      "nilai": 230000
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 44000
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 7700
+     },
+     {
+      "iso2": "MG",
+      "nama": {
+       "id": "Madagaskar",
+       "en": "Madagascar"
+      },
+      "nilai": 3900
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 3700
+     },
+     {
+      "iso2": "PH",
+      "nama": {
+       "id": "Filipina",
+       "en": "Philippines"
+      },
+      "nilai": 3700
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 3500
+     },
+     {
+      "iso2": "PG",
+      "nama": {
+       "id": "Papua Nugini",
+       "en": "Papua New Guinea"
+      },
+      "nilai": 2800
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 2000
+     },
+     {
+      "iso2": "CU",
+      "nama": {
+       "id": "Kuba",
+       "en": "Cuba"
+      },
+      "nilai": 2000
+     }
+    ],
+    "sumber": [
+     "m2"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia produsen kobalt nomor dua dunia.",
+      "en": "Indonesia is the world's second largest cobalt producer."
+     },
+     "nilai": "benar",
+     "penjelasan": {
+      "id": "USGS 2025: Kongo 73 persen, Indonesia 14 persen.",
+      "en": "USGS 2025: DR Congo 73 percent, Indonesia 14 percent."
+     },
+     "sumber": [
+      "m2"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Produksi kobalt Indonesia bisa dinaikkan kapan saja saat harga tinggi.",
+      "en": "Indonesian cobalt output can be raised whenever prices are high."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Kobalt adalah ikutan pengolahan nikel limonit, jadi volumenya terikat pada produksi nikel, kuota tambang, dan pasokan belerang.",
+      "en": "Cobalt is a by-product of limonite nickel processing, so volume is tied to nickel output, mining quotas and sulphur supply."
+     },
+     "sumber": [
+      "m10"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Produsen kedua terbesar dan yang tumbuh paling cepat menurut IEA.",
+     "en": "Second largest and fastest growing producer according to the IEA."
+    },
+    {
+     "id": "Menjadi alternatif pasokan saat Kongo membatasi ekspor lewat kuota 2026 dan 2027.",
+     "en": "An alternative supplier while DR Congo restricts exports through 2026 and 2027 quotas."
+    },
+    {
+     "id": "Diproduksi bersama nikel di kawasan yang sudah ada, tanpa tambang terpisah.",
+     "en": "Produced with nickel in existing parks, without separate mines."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Terikat pada nikel",
+      "en": "Tied to nickel"
+     },
+     "isi": {
+      "id": "Tambahan kobalt hanya datang bila produksi nikel naik, saat harga nikel rendah.",
+      "en": "More cobalt requires more nickel output at a time of low nickel prices."
+     },
+     "besar": {
+      "id": "IEA: produksi tambang diperkirakan hampir dua kali lipat pada 2035 dalam kasus dasar",
+      "en": "IEA: mine output expected to almost double by 2035 in the base case"
+     },
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bergantung pada belerang impor",
+      "en": "Dependence on imported sulphur"
+     },
+     "isi": {
+      "id": "Gangguan pasokan asam sulfat memperlambat produksi MHP pada 2026.",
+      "en": "Sulphuric acid supply disruption slowed MHP production in 2026."
+     },
+     "besar": null,
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Diekspor sebagai bahan antara",
+      "en": "Exported as an intermediate"
+     },
+     "isi": {
+      "id": "Kobalt sebagian besar keluar dalam MHP; pemurnian akhir dunia dikuasai Tiongkok.",
+      "en": "Cobalt mostly leaves in MHP; final refining is dominated by China."
+     },
+     "besar": null,
+     "sumber": [
+      "m2",
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Harga acuan dan royalti berubah",
+      "en": "Changing benchmark price and royalty"
+     },
+     "isi": {
+      "id": "Sejak April 2026 kandungan kobalt dihitung dalam harga patokan bijih nikel dan dikenai royalti, menaikkan biaya pelindian.",
+      "en": "Since April 2026 cobalt content is priced into the nickel ore benchmark and carries a royalty, raising leaching costs."
+     },
+     "besar": {
+      "id": "tarif royalti kobalt ikutan 2 persen",
+      "en": "2 percent royalty on associated cobalt"
+     },
+     "sumber": [
+      "m10"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang limonit",
+      "en": "Limonite mining"
+     },
+     "posisi_indonesia": {
+      "id": "Kuat, ikut nikel.",
+      "en": "Strong, with nickel."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m2"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "MHP",
+      "en": "MHP"
+     },
+     "posisi_indonesia": {
+      "id": "Kuat dan tumbuh.",
+      "en": "Strong and growing."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kobalt sulfat dan logam",
+      "en": "Cobalt sulphate and metal"
+     },
+     "posisi_indonesia": {
+      "id": "Terbatas; Tiongkok memimpin dunia.",
+      "en": "Limited; China leads the world."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m2"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Baterai untuk kendaraan dan penyimpanan energi terbarukan",
+      "en": "Batteries for vehicles and renewable energy storage"
+     },
+     "posisi_indonesia": {
+      "id": "Pabrik sel baru mulai; kimia tanpa kobalt (LFP) mengurangi kebutuhan.",
+      "en": "Cell plants are just starting; cobalt free chemistry (LFP) reduces demand."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m2",
+      "m29"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Pemurnian kobalt dalam negeri",
+      "en": "Domestic cobalt refining"
+     },
+     "isi": {
+      "id": "Memisahkan kobalt dari MHP sebelum diekspor.",
+      "en": "Separate cobalt from MHP before export."
+     },
+     "ukuran": {
+      "id": "44 ribu ton per tahun tersedia sebagai bahan",
+      "en": "44 thousand tonnes a year available as feed"
+     },
+     "sumber": [
+      "m2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pasokan bagi pembeli yang mencari sumber selain Kongo",
+      "en": "Supply for buyers seeking non Congo sources"
+     },
+     "isi": {
+      "id": "Kontrak jangka panjang dengan syarat lingkungan yang bisa diaudit.",
+      "en": "Long term contracts with auditable environmental terms."
+     },
+     "ukuran": {
+      "id": "IEA memperkirakan pasar defisit mulai 2026",
+      "en": "the IEA expects a deficit from 2026"
+     },
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Daur ulang",
+      "en": "Recycling"
+     },
+     "isi": {
+      "id": "Kobalt dari baterai bekas melengkapi pasokan tambang.",
+      "en": "Cobalt from used batteries complements mine supply."
+     },
+     "ukuran": {
+      "id": "skrap sudah 25 persen konsumsi kobalt Amerika Serikat",
+      "en": "scrap already covers 25 percent of United States cobalt consumption"
+     },
+     "sumber": [
+      "m2"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Bangun unit pemisahan kobalt di kawasan HPAL.",
+     "en": "Build cobalt separation units at HPAL parks."
+    },
+    {
+     "id": "Amankan pasokan belerang dari lebih dari satu kawasan atau pakai gas buang smelter.",
+     "en": "Secure sulphur from more than one region or capture smelter off gas."
+    },
+    {
+     "id": "Terapkan audit rantai pasok yang diterima pembeli Eropa dan Amerika.",
+     "en": "Adopt supply chain audits accepted by European and American buyers."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Publikasikan produksi dan ekspor kobalt terpisah dari nikel.",
+     "en": "Publish cobalt output and exports separately from nickel."
+    },
+    {
+     "id": "Beri insentif pemurnian hanya pada proyek dengan listrik rendah karbon.",
+     "en": "Grant refining incentives only to projects with low carbon power."
+    },
+    {
+     "id": "Masukkan kobalt dalam cadangan mineral strategis dan perjanjian dagang.",
+     "en": "Include cobalt in strategic mineral reserves and trade agreements."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Sama dengan nikel limonit: volume tailing HPAL besar, risiko longsor di daerah hujan tinggi, dan pembukaan hutan.",
+    "en": "Same as limonite nickel: large HPAL tailings volumes, landslide risk in high rainfall areas and forest clearing."
+   }
+  },
+  {
+   "id": "bauksit_aluminium",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Bauksit dan aluminium",
+    "en": "Bauxite and aluminium"
+   },
+   "ringkas": {
+    "id": "Indonesia memegang 2,9 miliar ton cadangan bauksit, sekitar 10 persen dunia dan peringkat empat, bahan dasar aluminium untuk rangka panel surya dan kabel jaringan.",
+    "en": "Indonesia holds 2.9 billion tonnes of bauxite reserves, about 10 percent of the world and fourth ranked, the basis of aluminium for solar frames and grid cables."
+   },
+   "ukuran": [
+    {
+     "jenis": "cadangan",
+     "nilai": 2900,
+     "satuan": {
+      "id": "juta ton bauksit",
+      "en": "million tonnes of bauxite"
+     },
+     "pangsa_dunia_persen": 10.0,
+     "peringkat_dunia": 4,
+     "tahun": 2025,
+     "sumber": [
+      "m3"
+     ],
+     "catatan": "Dunia 29 miliar ton. Badan Geologi: 2,77 miliar ton bijih (status Desember 2025)."
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 7290,
+     "satuan": {
+      "id": "juta ton bijih bauksit",
+      "en": "million tonnes of bauxite ore"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 10,
+     "satuan": {
+      "id": "juta ton bauksit kering",
+      "en": "million tonnes of dry bauxite"
+     },
+     "pangsa_dunia_persen": 2.3,
+     "peringkat_dunia": 6,
+     "tahun": 2025,
+     "sumber": [
+      "m3"
+     ],
+     "catatan": "Badan Geologi mencatat 33,7 juta ton bijih mentah (crude) untuk 2025; dasar hitung berbeda."
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 1.5,
+     "satuan": {
+      "id": "juta ton alumina (ekuivalen kalsinasi)",
+      "en": "million tonnes of alumina (calcined equivalent)"
+     },
+     "pangsa_dunia_persen": 1.0,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m3"
+     ],
+     "catatan": "Perkiraan USGS."
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 815,
+     "satuan": {
+      "id": "ribu ton aluminium primer",
+      "en": "thousand tonnes of primary aluminium"
+     },
+     "pangsa_dunia_persen": 1.1,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m20"
+     ],
+     "catatan": "Perkiraan Goldman Sachs dikutip Reuters (Oktober 2025), dibagi total dunia USGS 74 juta ton."
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 414.6,
+     "satuan": {
+      "id": "ribu ton aluminium primer, Januari sampai Oktober",
+      "en": "thousand tonnes of primary aluminium, January to October"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m19"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "cadangan bauksit",
+    "satuan": {
+     "id": "juta ton",
+     "en": "million tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "GN",
+      "nama": {
+       "id": "Guinea",
+       "en": "Guinea"
+      },
+      "nilai": 7400
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 3700
+     },
+     {
+      "iso2": "VN",
+      "nama": {
+       "id": "Vietnam",
+       "en": "Vietnam"
+      },
+      "nilai": 3100
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 2900
+     },
+     {
+      "iso2": "JM",
+      "nama": {
+       "id": "Jamaika",
+       "en": "Jamaica"
+      },
+      "nilai": 2000
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 1700
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 710
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 650
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 650
+     },
+     {
+      "iso2": "SA",
+      "nama": {
+       "id": "Arab Saudi",
+       "en": "Saudi Arabia"
+      },
+      "nilai": 180
+     }
+    ],
+    "sumber": [
+     "m3"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Cadangan bauksit Indonesia cukup untuk ratusan tahun.",
+      "en": "Indonesia's bauxite reserves will last for centuries."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Angka 343 tahun dihitung dari produksi 2024 yang rendah, 8,4 juta ton. Dengan produksi 2025 sebesar 33,7 juta ton, 2,77 miliar ton setara sekitar 82 tahun (hitungan sederhana). CREA memperingatkan cadangan terbukti 1 miliar ton bisa habis dalam kurang dari 12 tahun bila kebutuhan naik ke 65 juta ton per tahun.",
+      "en": "The 343 year figure used low 2024 output of 8.4 million tonnes. At 2025 output of 33.7 million tonnes, 2.77 billion tonnes equals about 82 years (simple calculation). CREA warns the 1 billion tonne proven reserve could run out in under 12 years if demand reaches 65 million tonnes a year."
+     },
+     "sumber": [
+      "m31",
+      "m9",
+      "m12"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Larangan ekspor bauksit otomatis melahirkan industri aluminium.",
+      "en": "The bauxite export ban automatically creates an aluminium industry."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Larangan berlaku sejak Juni 2023; produksi tambang sempat jatuh tajam. Kilang alumina dan smelter baru bermunculan pada 2025 dan 2026, tetapi ditopang banyak pembangkit batu bara.",
+      "en": "The ban dates from June 2023 and mining fell sharply. New alumina refineries and smelters appeared in 2025 and 2026, but they lean heavily on coal power."
+     },
+     "sumber": [
+      "m3",
+      "m12",
+      "m19"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Cadangan peringkat empat dunia, terpusat di Kalimantan Barat (2,31 miliar ton bijih) dan Kepulauan Riau.",
+     "en": "Fourth largest reserves, concentrated in West Kalimantan (2.31 billion tonnes of ore) and the Riau Islands."
+    },
+    {
+     "id": "Kilang alumina besar sudah berjalan di Bintan, Kalimantan Barat, dan Mempawah.",
+     "en": "Large alumina refineries already operate in Bintan, West Kalimantan and Mempawah."
+    },
+    {
+     "id": "Sudah menjadi pengekspor bersih aluminium primer sejak 2024.",
+     "en": "A net exporter of primary aluminium since 2024."
+    },
+    {
+     "id": "Potensi hidro Kalimantan Utara dapat memasok peleburan yang butuh listrik besar.",
+     "en": "North Kalimantan hydro potential can supply power hungry smelting."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Peleburan bertumpu pada batu bara captive",
+      "en": "Smelting relies on captive coal"
+     },
+     "isi": {
+      "id": "Ekspansi aluminium mengulang pola nikel.",
+      "en": "Aluminium expansion repeats the nickel pattern."
+     },
+     "besar": {
+      "id": "9,8 GW batu bara captive terkait aluminium, 1,8 GW sudah beroperasi",
+      "en": "9.8 GW of captive coal linked to aluminium, 1.8 GW operating"
+     },
+     "sumber": [
+      "m12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pasokan bauksit bisa jadi rebutan",
+      "en": "Bauxite supply squeeze"
+     },
+     "isi": {
+      "id": "Kapasitas kilang tumbuh lebih cepat daripada tambang.",
+      "en": "Refining capacity is growing faster than mining."
+     },
+     "besar": {
+      "id": "kebutuhan bijih dari 14 menjadi 65 juta ton per tahun",
+      "en": "ore demand rising from 14 to 65 million tonnes a year"
+     },
+     "sumber": [
+      "m12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Risiko kelebihan pasokan",
+      "en": "Oversupply risk"
+     },
+     "isi": {
+      "id": "Lembaga keuangan memperkirakan surplus aluminium dunia didorong tambahan Indonesia.",
+      "en": "Banks expect a world aluminium surplus driven by Indonesian additions."
+     },
+     "besar": {
+      "id": "surplus 1,5 juta ton (2026) dan 2 juta ton (2027), perkiraan Goldman Sachs",
+      "en": "1.5 million tonnes (2026) and 2 million tonnes (2027) surplus, Goldman Sachs forecast"
+     },
+     "sumber": [
+      "m20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik bersih belum siap tepat waktu",
+      "en": "Clean power not ready in time"
+     },
+     "isi": {
+      "id": "Fase awal smelter Kalimantan Utara berjalan sebelum PLTA besar tersedia.",
+      "en": "The first North Kalimantan smelter phase runs before large hydro is available."
+     },
+     "besar": {
+      "id": "PLTA Mentarang baru mulai 2030",
+      "en": "Mentarang hydro only from 2030"
+     },
+     "sumber": [
+      "m33",
+      "m19"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang bauksit",
+      "en": "Bauxite mining"
+     },
+     "posisi_indonesia": {
+      "id": "Cadangan kuat, produksi sedang pulih.",
+      "en": "Strong reserves, output recovering."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m3"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kilang alumina",
+      "en": "Alumina refining"
+     },
+     "posisi_indonesia": {
+      "id": "Berkembang cepat.",
+      "en": "Expanding fast."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "m3",
+      "m27"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Peleburan aluminium",
+      "en": "Aluminium smelting"
+     },
+     "posisi_indonesia": {
+      "id": "Masih kecil di dunia, sekitar 1 persen, tetapi naik cepat.",
+      "en": "Still about 1 percent of the world but rising quickly."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "m20",
+      "m19"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Produk hilir: ekstrusi, rangka surya, kabel",
+      "en": "Downstream: extrusions, solar frames, cables"
+     },
+     "posisi_indonesia": {
+      "id": "Belum ada data kapasitas untuk kebutuhan energi terbarukan.",
+      "en": "No capacity data for renewable energy uses."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m27"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Aluminium berbasis hidro",
+      "en": "Hydro based aluminium"
+     },
+     "isi": {
+      "id": "Peleburan yang dipasok PLTA bernilai lebih tinggi di pasar yang menghitung karbon.",
+      "en": "Hydro powered smelting is worth more in carbon pricing markets."
+     },
+     "ukuran": {
+      "id": "smelter Kalimantan Utara fase satu 500 ribu ton per tahun",
+      "en": "North Kalimantan phase one smelter 500 thousand tonnes a year"
+     },
+     "sumber": [
+      "m19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Rangka panel, struktur, dan konduktor buatan dalam negeri",
+      "en": "Domestic solar frames, structures and conductors"
+     },
+     "isi": {
+      "id": "Menyambungkan aluminium primer ke proyek surya dan jaringan nasional.",
+      "en": "Connect primary aluminium to national solar and grid projects."
+     },
+     "ukuran": {
+      "id": "primer diperkirakan 1,55 juta ton pada 2026",
+      "en": "primary output expected at 1.55 million tonnes in 2026"
+     },
+     "sumber": [
+      "m19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Aluminium daur ulang",
+      "en": "Recycled aluminium"
+     },
+     "isi": {
+      "id": "Mengolah skrap aluminium sebagai sumber logam kedua.",
+      "en": "Process aluminium scrap as a second metal source."
+     },
+     "ukuran": {
+      "id": "volume Indonesia belum tersedia",
+      "en": "no Indonesian volume available"
+     },
+     "sumber": [
+      "m4"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Kaitkan keputusan investasi peleburan baru dengan kontrak listrik terbarukan.",
+     "en": "Link new smelter investment decisions to renewable power contracts."
+    },
+    {
+     "id": "Bangun pabrik ekstrusi dan kabel untuk proyek surya dan transmisi.",
+     "en": "Build extrusion and cable plants for solar and transmission projects."
+    },
+    {
+     "id": "Rehabilitasi lahan bekas tambang secara bertahap dan kelola residu bauksit.",
+     "en": "Rehabilitate mined land progressively and manage bauxite residue."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Atur laju izin kilang dan peleburan sesuai cadangan bauksit.",
+     "en": "Pace refinery and smelter permits to bauxite reserves."
+    },
+    {
+     "id": "Percepat transmisi dan PLTA Kalimantan, tolak batu bara baru untuk peleburan.",
+     "en": "Speed up Kalimantan transmission and hydro, refuse new coal for smelting."
+    },
+    {
+     "id": "Publikasikan neraca bauksit, alumina, dan aluminium tahunan.",
+     "en": "Publish an annual bauxite, alumina and aluminium balance."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Pembukaan lahan tambang, residu lumpur merah dari kilang, dan emisi besar dari batu bara captive.",
+    "en": "Land clearing, red mud residue from refining and large emissions from captive coal."
+   }
+  },
+  {
+   "id": "tembaga",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Tembaga",
+    "en": "Copper"
+   },
+   "ringkas": {
+    "id": "Indonesia memiliki sekitar 21 juta ton cadangan dan menambang 710 ribu ton tembaga pada 2025, logam yang dibutuhkan setiap kabel, trafo, dan motor listrik.",
+    "en": "Indonesia has about 21 million tonnes of reserves and mined 710 thousand tonnes of copper in 2025, a metal every cable, transformer and electric motor needs."
+   },
+   "ukuran": [
+    {
+     "jenis": "cadangan",
+     "nilai": 21,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "pangsa_dunia_persen": 2.1,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m5"
+     ],
+     "catatan": "Dunia 980 juta ton. Badan Geologi: 25,2 juta ton logam (status Desember 2025)."
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 710,
+     "satuan": {
+      "id": "ribu ton tembaga, tambang",
+      "en": "thousand tonnes of copper, mine output"
+     },
+     "pangsa_dunia_persen": 3.1,
+     "peringkat_dunia": 9,
+     "tahun": 2025,
+     "sumber": [
+      "m5"
+     ],
+     "catatan": "Turun dari 1.010 ribu ton (2024) setelah longsor Grasberg September 2025. Peringkat setara Kazakhstan."
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 400,
+     "satuan": {
+      "id": "ribu ton tembaga, pemurnian",
+      "en": "thousand tonnes of refined copper"
+     },
+     "pangsa_dunia_persen": 1.4,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m5"
+     ]
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 71.5,
+     "satuan": {
+      "id": "juta ton logam tembaga",
+      "en": "million tonnes of copper metal"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "produksi tambang tembaga",
+    "satuan": {
+     "id": "ribu ton",
+     "en": "thousand tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "CL",
+      "nama": {
+       "id": "Cile",
+       "en": "Chile"
+      },
+      "nilai": 5300
+     },
+     {
+      "iso2": "CD",
+      "nama": {
+       "id": "Republik Demokratik Kongo",
+       "en": "DR Congo"
+      },
+      "nilai": 3200
+     },
+     {
+      "iso2": "PE",
+      "nama": {
+       "id": "Peru",
+       "en": "Peru"
+      },
+      "nilai": 2700
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 1800
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 1300
+     },
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 1000
+     },
+     {
+      "iso2": "ZM",
+      "nama": {
+       "id": "Zambia",
+       "en": "Zambia"
+      },
+      "nilai": 940
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 730
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 710
+     },
+     {
+      "iso2": "KZ",
+      "nama": {
+       "id": "Kazakhstan",
+       "en": "Kazakhstan"
+      },
+      "nilai": 710
+     }
+    ],
+    "sumber": [
+     "m5"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Seluruh konsentrat tembaga Indonesia sudah dimurnikan di dalam negeri dan smelter baru berjalan penuh.",
+      "en": "All Indonesian copper concentrate is now refined at home and the new smelter runs at full capacity."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Smelter Manyar berhenti setelah longsor Grasberg dan baru dipasok lagi Agustus 2026 dengan sekitar 5 ribu ton katoda pada bulan itu; proyeksi akhir 2026 sekitar 57 ribu ton.",
+      "en": "Manyar stopped after the Grasberg landslide and was fed again only in August 2026, with about 5 thousand tonnes of cathode that month; about 57 thousand tonnes are projected by end 2026."
+     },
+     "sumber": [
+      "m22"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Indonesia termasuk raksasa tembaga dunia.",
+      "en": "Indonesia is one of the world's copper giants."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Grasberg salah satu tambang terbesar, tetapi secara negara pangsa produksi 2025 hanya sekitar 3 persen.",
+      "en": "Grasberg is one of the largest mines, but the national share of 2025 output was only about 3 percent."
+     },
+     "sumber": [
+      "m5",
+      "m10"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Grasberg, tambang tembaga terbesar kedua di dunia menurut IEA.",
+     "en": "Grasberg, the world's second largest copper mine according to the IEA."
+    },
+    {
+     "id": "Smelter Manyar berkapasitas 1,7 juta ton konsentrat per tahun menambah pemurnian dalam negeri.",
+     "en": "The Manyar smelter, 1.7 million tonnes of concentrate a year, adds domestic refining."
+    },
+    {
+     "id": "Menghasilkan emas, perak, dan logam ikutan dari lumpur anoda.",
+     "en": "Gold, silver and other by-products are recovered from anode slimes."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Gangguan tambang tunggal",
+      "en": "Single mine disruption"
+     },
+     "isi": {
+      "id": "Satu longsor memangkas produksi nasional dan menghentikan smelter baru.",
+      "en": "One landslide cut national output and idled the new smelter."
+     },
+     "besar": {
+      "id": "produksi turun dari 1.010 ke 710 ribu ton",
+      "en": "output fell from 1,010 to 710 thousand tonnes"
+     },
+     "sumber": [
+      "m5",
+      "m22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hilir manufaktur tipis",
+      "en": "Thin downstream manufacturing"
+     },
+     "isi": {
+      "id": "Katoda belum otomatis menjadi kawat, trafo, dan komponen jaringan.",
+      "en": "Cathode does not automatically become wire, transformers and grid parts."
+     },
+     "besar": null,
+     "sumber": [
+      "m28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kebutuhan kabel untuk energi terbarukan belum terukur",
+      "en": "Cable demand for renewables not measured"
+     },
+     "isi": {
+      "id": "Neraca pasokan platform tidak menghitung kabel karena faktor kebutuhan per MW tidak bersumber, sehingga industri sulit merencanakan.",
+      "en": "The platform supply balance omits cables because no sourced demand factor per MW exists, so industry planning is hard."
+     },
+     "besar": null,
+     "sumber": [
+      "m28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Umur cadangan terbatas",
+      "en": "Limited reserve life"
+     },
+     "isi": {
+      "id": "Cadangan bijih relatif pendek dibanding bauksit.",
+      "en": "Ore reserve life is short compared with bauxite."
+     },
+     "besar": {
+      "id": "4,27 miliar ton bijih dibanding produksi 102 juta ton pada 2025, sekitar 42 tahun (hitungan sederhana)",
+      "en": "4.27 billion tonnes of ore against 102 million tonnes mined in 2025, about 42 years (simple calculation)"
+     },
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang",
+      "en": "Mining"
+     },
+     "posisi_indonesia": {
+      "id": "Sedang, terkonsentrasi di sedikit tambang.",
+      "en": "Moderate, concentrated in few mines."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "m5"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Smelter dan katoda",
+      "en": "Smelting and cathode"
+     },
+     "posisi_indonesia": {
+      "id": "Kapasitas naik, pemakaian belum penuh.",
+      "en": "Capacity up, not yet fully used."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "m22"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kawat, kabel, dan trafo",
+      "en": "Wire, cable and transformers"
+     },
+     "posisi_indonesia": {
+      "id": "Belum terukur; kapasitas trafo lokal tidak terbaca di sumber publik.",
+      "en": "Not measured; local transformer capacity is not published."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m28"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Jaringan dan pembangkit energi terbarukan",
+      "en": "Grids and renewable power plants"
+     },
+     "posisi_indonesia": {
+      "id": "Kebutuhan naik bersama RUPTL.",
+      "en": "Demand rises with the national power plan."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m28"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Industri kawat, batang, dan foil tembaga",
+      "en": "Copper rod, wire and foil industry"
+     },
+     "isi": {
+      "id": "Memakai katoda dalam negeri untuk transmisi dan baterai.",
+      "en": "Use domestic cathode for transmission and batteries."
+     },
+     "ukuran": {
+      "id": "pemurnian 400 ribu ton pada 2025 dan bertambah",
+      "en": "400 thousand tonnes refined in 2025 and growing"
+     },
+     "sumber": [
+      "m5"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Komponen jaringan untuk energi terbarukan",
+      "en": "Grid components for renewable energy"
+     },
+     "isi": {
+      "id": "Trafo dan kabel bawah laut untuk menghubungkan pulau.",
+      "en": "Transformers and subsea cable to link islands."
+     },
+     "ukuran": {
+      "id": "RUPTL 2025 sampai 2034 menambah 42,6 GW pembangkit energi terbarukan",
+      "en": "The 2025 to 2034 RUPTL adds 42.6 GW of renewable generation"
+     },
+     "sumber": [
+      "m28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pemulihan asam sulfat",
+      "en": "Sulphuric acid recovery"
+     },
+     "isi": {
+      "id": "Asam sulfat dari smelter tembaga memasok pelindian nikel.",
+      "en": "Acid from copper smelting can feed nickel leaching."
+     },
+     "ukuran": {
+      "id": "Indonesia pengimpor besar asam sulfat",
+      "en": "Indonesia is a large sulphuric acid importer"
+     },
+     "sumber": [
+      "m10",
+      "m22"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Investasi batang dan kawat tembaga dekat Gresik.",
+     "en": "Invest in copper rod and wire near Gresik."
+    },
+    {
+     "id": "Pasok asam sulfat smelter ke fasilitas HPAL.",
+     "en": "Sell smelter acid to HPAL plants."
+    },
+    {
+     "id": "Perkuat pemantauan geoteknik tambang bawah tanah.",
+     "en": "Strengthen geotechnical monitoring underground."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Cocokkan kebijakan hilir dengan daftar komponen jaringan yang masih diimpor.",
+     "en": "Match downstream policy with the list of imported grid components."
+    },
+    {
+     "id": "Dorong eksplorasi tembaga baru dengan data geologi terbuka.",
+     "en": "Encourage new copper exploration with open geological data."
+    },
+    {
+     "id": "Awasi tailing dan publikasikan pemantauan sungai.",
+     "en": "Regulate tailings and publish river monitoring."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Tailing volume besar, longsor tambang bawah tanah, dan dampak pada sungai serta pesisir.",
+    "en": "Large tailings volumes, underground mudflows and impacts on rivers and coasts."
+   }
+  },
+  {
+   "id": "timah",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Timah",
+    "en": "Tin"
+   },
+   "ringkas": {
+    "id": "Indonesia memiliki cadangan timah terbesar di dunia, 1,4 juta ton, dan menambang sekitar 21 persen produksi 2025, bahan solder untuk elektronik dan panel surya.",
+    "en": "Indonesia has the world's largest tin reserves, 1.4 million tonnes, and mined about 21 percent of 2025 output, the solder of electronics and solar panels."
+   },
+   "ukuran": [
+    {
+     "jenis": "cadangan",
+     "nilai": 1400,
+     "satuan": {
+      "id": "ribu ton timah",
+      "en": "thousand tonnes of tin"
+     },
+     "pangsa_dunia_persen": 23,
+     "peringkat_dunia": 1,
+     "tahun": 2025,
+     "sumber": [
+      "m6"
+     ],
+     "catatan": "Dunia lebih dari 6 juta ton, jadi pangsa paling tinggi sekitar 23 persen. Badan Geologi: 1,28 juta ton logam."
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 61,
+     "satuan": {
+      "id": "ribu ton timah, tambang",
+      "en": "thousand tonnes of tin, mine output"
+     },
+     "pangsa_dunia_persen": 21,
+     "peringkat_dunia": 2,
+     "tahun": 2025,
+     "sumber": [
+      "m6"
+     ],
+     "catatan": "Perkiraan USGS. Badan Geologi mencatat 55,0 ribu ton logam."
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 2.68,
+     "satuan": {
+      "id": "juta ton logam timah",
+      "en": "million tonnes of tin metal"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 53.05,
+     "satuan": {
+      "id": "ribu ton timah",
+      "en": "thousand tonnes of tin"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m24"
+     ],
+     "catatan": "Dikutip dari laporan PT Timah."
+    }
+   ],
+   "negara": {
+    "jenis": "cadangan timah",
+    "satuan": {
+     "id": "ribu ton",
+     "en": "thousand tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 1400
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 1200
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 700
+     },
+     {
+      "iso2": "MM",
+      "nama": {
+       "id": "Myanmar",
+       "en": "Myanmar"
+      },
+      "nilai": 700
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 570
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 460
+     },
+     {
+      "iso2": "BO",
+      "nama": {
+       "id": "Bolivia",
+       "en": "Bolivia"
+      },
+      "nilai": 400
+     },
+     {
+      "iso2": "PE",
+      "nama": {
+       "id": "Peru",
+       "en": "Peru"
+      },
+      "nilai": 150
+     },
+     {
+      "iso2": "CD",
+      "nama": {
+       "id": "Republik Demokratik Kongo",
+       "en": "DR Congo"
+      },
+      "nilai": 91
+     },
+     {
+      "iso2": "VN",
+      "nama": {
+       "id": "Vietnam",
+       "en": "Vietnam"
+      },
+      "nilai": 23
+     }
+    ],
+    "sumber": [
+     "m6"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia nomor satu dalam timah dunia.",
+      "en": "Indonesia is number one in world tin."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Nomor satu untuk cadangan (1,4 juta ton), nomor dua untuk produksi tambang setelah Tiongkok (61 lawan 71 ribu ton).",
+      "en": "First in reserves (1.4 million tonnes), second in mine output after China (61 against 71 thousand tonnes)."
+     },
+     "sumber": [
+      "m6"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Produksi timah nasional sama dengan produksi PT Timah.",
+      "en": "National tin output equals PT Timah output."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Ekspor PT Timah hanya sekitar 24 persen dari total ekspor timah 2025.",
+      "en": "PT Timah exports were only about 24 percent of total 2025 tin exports."
+     },
+     "sumber": [
+      "m24"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Cadangan terbesar, sekitar 90 persen di Kepulauan Bangka Belitung.",
+     "en": "Largest reserves, about 90 percent in Bangka Belitung."
+    },
+    {
+     "id": "Sudah mengekspor logam timah, bukan bijih.",
+     "en": "Already exports refined tin, not ore."
+    },
+    {
+     "id": "Permintaan naik dari semikonduktor, kecerdasan buatan, kendaraan listrik, dan panel surya.",
+     "en": "Demand rising from semiconductors, artificial intelligence, electric vehicles and solar panels."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Tambang ilegal",
+      "en": "Illegal mining"
+     },
+     "isi": {
+      "id": "Penambangan tanpa izin di darat dan laut menekan produksi resmi.",
+      "en": "Unlicensed mining on land and at sea depresses official output."
+     },
+     "besar": {
+      "id": "produksi bijih PT Timah 18.635 ton pada 2025, turun 4 persen",
+      "en": "PT Timah ore output 18,635 tonnes in 2025, down 4 percent"
+     },
+     "sumber": [
+      "m24"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kerusakan pesisir dan lahan",
+      "en": "Coastal and land damage"
+     },
+     "isi": {
+      "id": "Kapal isap dan ponton di laut merusak dasar laut dan karang; tambang darat meninggalkan lubang dan sedimentasi.",
+      "en": "Offshore suction vessels and pontoons damage the seabed and corals; onshore mines leave pits and sediment."
+     },
+     "besar": {
+      "id": "pendapatan nelayan turun separuh di satu kawasan dekat Bangka (studi 2021)",
+      "en": "fishers' income halved in one area near Bangka (2021 study)"
+     },
+     "sumber": [
+      "m32"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Cadangan perusahaan negara menipis",
+      "en": "State miner reserves running low"
+     },
+     "isi": {
+      "id": "PT Timah menyebut cadangan bijihnya perlu diperbarui lewat eksplorasi.",
+      "en": "PT Timah says its ore reserves need renewal through exploration."
+     },
+     "besar": {
+      "id": "sisa sekitar 10 tahun",
+      "en": "about 10 years left"
+     },
+     "sumber": [
+      "m25"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hilir solder dan kimia timah kecil",
+      "en": "Small solder and tin chemical industry"
+     },
+     "isi": {
+      "id": "Sebagian besar timah diekspor sebagai logam batangan.",
+      "en": "Most tin is exported as ingots."
+     },
+     "besar": {
+      "id": "ekspor PT Timah 95 persen dari penjualannya",
+      "en": "exports are 95 percent of PT Timah sales"
+     },
+     "sumber": [
+      "m24"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang",
+      "en": "Mining"
+     },
+     "posisi_indonesia": {
+      "id": "Kuat.",
+      "en": "Strong."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "m6"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Peleburan logam",
+      "en": "Refined metal"
+     },
+     "posisi_indonesia": {
+      "id": "Kuat.",
+      "en": "Strong."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m24"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Solder dan bahan kimia timah",
+      "en": "Solder and tin chemicals"
+     },
+     "posisi_indonesia": {
+      "id": "Lemah; tidak ada data kapasitas yang dibaca.",
+      "en": "Weak; no capacity data read."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m24"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Perakitan elektronik dan modul surya",
+      "en": "Electronics and solar module assembly"
+     },
+     "posisi_indonesia": {
+      "id": "Ada pabrik modul surya, pemakaian timah lokal tidak diketahui.",
+      "en": "Solar module plants exist; local tin use unknown."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m28"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Solder untuk modul surya dan elektronik",
+      "en": "Solder for solar modules and electronics"
+     },
+     "isi": {
+      "id": "Memasok pabrik modul dalam negeri.",
+      "en": "Supply domestic module factories."
+     },
+     "ukuran": {
+      "id": "timah dipakai lebih dari separuhnya sebagai solder",
+      "en": "more than half of tin use is solder"
+     },
+     "sumber": [
+      "m10",
+      "m28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Daur ulang timah",
+      "en": "Tin recycling"
+     },
+     "isi": {
+      "id": "Memulihkan timah dari skrap elektronik.",
+      "en": "Recover tin from electronic scrap."
+     },
+     "ukuran": {
+      "id": "sepertiga pasokan dunia dari daur ulang (2023)",
+      "en": "a third of world supply came from recycling (2023)"
+     },
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Mineral ikutan",
+      "en": "Associated minerals"
+     },
+     "isi": {
+      "id": "Monasit dan mineral berisi tanah jarang dari sisa pengolahan.",
+      "en": "Monazite and rare earth bearing minerals from residues."
+     },
+     "ukuran": {
+      "id": "sumber daya monasit 186.663 ton logam",
+      "en": "monazite resources 186,663 tonnes of metal"
+     },
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Bangun pabrik solder bebas timbal bersertifikat.",
+     "en": "Build certified lead free solder plants."
+    },
+    {
+     "id": "Beli hanya dari sumber berizin dan bisa ditelusuri.",
+     "en": "Buy only from licensed, traceable sources."
+    },
+    {
+     "id": "Reklamasi lahan bekas tambang dengan target terbuka.",
+     "en": "Reclaim mined land with public targets."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Tindak penyelundupan dan tambang ilegal secara konsisten.",
+     "en": "Act consistently against smuggling and illegal mining."
+    },
+    {
+     "id": "Sediakan jalur legal bagi penambang rakyat dengan syarat lingkungan.",
+     "en": "Offer a legal route for small miners with environmental conditions."
+    },
+    {
+     "id": "Wajibkan pemulihan pesisir dan publikasikan kemajuannya.",
+     "en": "Require coastal restoration and publish progress."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Kerusakan dasar laut, terumbu, dan lahan darat di Bangka Belitung serta konflik dengan nelayan.",
+    "en": "Damage to seabed, reefs and land in Bangka Belitung and conflicts with fishers."
+   }
+  },
+  {
+   "id": "mangan",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Mangan",
+    "en": "Manganese"
+   },
+   "ringkas": {
+    "id": "Badan Geologi mencatat 58 juta ton cadangan logam mangan, bahan baja dan katoda baterai, sementara produksi tercatat Indonesia masih sangat kecil.",
+    "en": "The Geological Agency records 58 million tonnes of manganese metal reserves, used in steel and battery cathodes, while recorded Indonesian output is still very small."
+   },
+   "ukuran": [
+    {
+     "jenis": "cadangan",
+     "nilai": 58.4,
+     "satuan": {
+      "id": "juta ton logam dalam 135,7 juta ton bijih",
+      "en": "million tonnes of metal in 135.7 million tonnes of ore"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ],
+     "catatan": "Status Desember 2025. Tidak dibandingkan dengan cadangan dunia USGS (1,8 miliar ton kandungan) karena klasifikasi berbeda."
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 90.4,
+     "satuan": {
+      "id": "juta ton logam dalam 213,6 juta ton bijih",
+      "en": "million tonnes of metal in 213.6 million tonnes of ore"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 16.95,
+     "satuan": {
+      "id": "ribu ton bijih mangan",
+      "en": "thousand tonnes of manganese ore"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ],
+     "catatan": "Badan Geologi, sampai Desember 2025. Tidak dibandingkan dengan USGS yang memakai kandungan mangan."
+    }
+   ],
+   "negara": {
+    "jenis": "produksi tambang mangan (kandungan)",
+    "satuan": {
+     "id": "juta ton",
+     "en": "million tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "ZA",
+      "nama": {
+       "id": "Afrika Selatan",
+       "en": "South Africa"
+      },
+      "nilai": 7.6
+     },
+     {
+      "iso2": "GA",
+      "nama": {
+       "id": "Gabon",
+       "en": "Gabon"
+      },
+      "nilai": 5.0
+     },
+     {
+      "iso2": "GH",
+      "nama": {
+       "id": "Ghana",
+       "en": "Ghana"
+      },
+      "nilai": 2.0
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 1.6
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 0.8
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 0.79
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 0.7
+     },
+     {
+      "iso2": "CI",
+      "nama": {
+       "id": "Pantai Gading",
+       "en": "Ivory Coast"
+      },
+      "nilai": 0.35
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": null
+     }
+    ],
+    "sumber": [
+     "m7"
+    ],
+    "catatan": "USGS tidak menulis Indonesia tersendiri; nilai Indonesia kosong, bukan nol."
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia kaya mangan untuk baterai.",
+      "en": "Indonesia is rich in manganese for batteries."
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Ada cadangan tercatat, tetapi produksi yang tercatat kecil dan tidak ada data pemurnian mangan kelas baterai yang ditemukan.",
+      "en": "Reserves are recorded, but output is small and no battery grade manganese refining data was found."
+     },
+     "sumber": [
+      "m9",
+      "m7"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Cadangan tercatat yang dapat melengkapi nikel dan kobalt untuk katoda.",
+     "en": "Recorded reserves that could complement nickel and cobalt in cathodes."
+    },
+    {
+     "id": "Sumber daya masih bertambah lewat eksplorasi.",
+     "en": "Resources still growing through exploration."
+    },
+    {
+     "id": "Pabrik sel baterai sudah ada sebagai calon pembeli.",
+     "en": "Battery cell plants already exist as potential buyers."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Produksi sangat kecil",
+      "en": "Very small output"
+     },
+     "isi": {
+      "id": "Cadangan belum menjadi pasokan industri.",
+      "en": "Reserves have not become industrial supply."
+     },
+     "besar": {
+      "id": "sekitar 17 ribu ton bijih pada 2025, dibanding cadangan 135,7 juta ton bijih",
+      "en": "about 17 thousand tonnes of ore in 2025, against 135.7 million tonnes of ore reserves"
+     },
+     "sumber": [
+      "m9",
+      "m7"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Tidak ada data pemurnian kelas baterai",
+      "en": "No battery grade refining data"
+     },
+     "isi": {
+      "id": "Rantai dari bijih ke mangan sulfat tidak terlihat.",
+      "en": "The ore to manganese sulphate chain is not visible."
+     },
+     "besar": null,
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Data publik tipis",
+      "en": "Thin public data"
+     },
+     "isi": {
+      "id": "USGS tidak memuat Indonesia tersendiri, sehingga posisi dunia sulit dibandingkan.",
+      "en": "USGS does not list Indonesia separately, so its world position is hard to compare."
+     },
+     "besar": null,
+     "sumber": [
+      "m7"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Deposit tersebar",
+      "en": "Scattered deposits"
+     },
+     "isi": {
+      "id": "Deposit kecil dan tersebar menyulitkan skala ekonomi dan pengawasan.",
+      "en": "Small scattered deposits make scale and oversight hard."
+     },
+     "besar": null,
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang",
+      "en": "Mining"
+     },
+     "posisi_indonesia": {
+      "id": "Sangat kecil.",
+      "en": "Very small."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m7"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Feromangan dan paduan",
+      "en": "Ferromanganese alloys"
+     },
+     "posisi_indonesia": {
+      "id": "Belum ada data yang dibaca.",
+      "en": "No data read."
+     },
+     "kekuatan": 0,
+     "sumber": [
+      "m7"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Mangan sulfat kelas baterai",
+      "en": "Battery grade manganese sulphate"
+     },
+     "posisi_indonesia": {
+      "id": "Belum terlihat; Tiongkok memimpin.",
+      "en": "Not visible; China leads."
+     },
+     "kekuatan": 0,
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Katoda dan sel",
+      "en": "Cathode and cells"
+     },
+     "posisi_indonesia": {
+      "id": "Sel sudah dirakit, bahan mangan lokal belum diketahui.",
+      "en": "Cells are made, local manganese input unknown."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m29"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Eksplorasi rinci",
+      "en": "Detailed exploration"
+     },
+     "isi": {
+      "id": "Menaikkan sumber daya tereka menjadi cadangan teruji.",
+      "en": "Upgrade inferred resources to tested reserves."
+     },
+     "ukuran": {
+      "id": "sumber daya 213,6 juta ton bijih",
+      "en": "resources of 213.6 million tonnes of ore"
+     },
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Mangan sulfat untuk katoda",
+      "en": "Manganese sulphate for cathodes"
+     },
+     "isi": {
+      "id": "Melengkapi rantai baterai nikel mangan.",
+      "en": "Complete the nickel manganese battery chain."
+     },
+     "ukuran": {
+      "id": "kajian kelayakan belum ditemukan",
+      "en": "no feasibility study found"
+     },
+     "sumber": [
+      "m10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Paduan untuk baja dalam negeri",
+      "en": "Alloys for domestic steel"
+     },
+     "isi": {
+      "id": "Memasok industri baja termasuk menara dan struktur energi terbarukan.",
+      "en": "Supply steel used in renewable energy towers and structures."
+     },
+     "ukuran": {
+      "id": "cadangan 58,4 juta ton logam",
+      "en": "58.4 million tonnes of metal reserves"
+     },
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Lakukan uji metalurgi bijih sebelum membangun pabrik.",
+     "en": "Run metallurgical tests before building plants."
+    },
+    {
+     "id": "Gandeng produsen sel untuk kontrak pembelian.",
+     "en": "Partner cell makers for offtake contracts."
+    },
+    {
+     "id": "Publikasikan produksi dan asal bijih.",
+     "en": "Publish output and ore origin."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Danai eksplorasi dan buka datanya.",
+     "en": "Fund exploration and open the data."
+    },
+    {
+     "id": "Masukkan mangan dalam neraca produksi dan ekspor tahunan yang jelas.",
+     "en": "Report manganese output and exports clearly every year."
+    },
+    {
+     "id": "Tertibkan tambang kecil di pulau kecil.",
+     "en": "Regulate small mines on small islands."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Tambang kecil terbuka di pulau dan daerah kering dapat merusak sumber air dan lahan.",
+    "en": "Small open pits on islands and in dry areas can damage water sources and land."
+   }
+  },
+  {
+   "id": "pasir_silika",
+   "kelompok": "mineral",
+   "nama": {
+    "id": "Pasir silika",
+    "en": "Silica sand"
+   },
+   "ringkas": {
+    "id": "Badan Geologi mencatat 7,9 miliar ton cadangan pasir kuarsa, bahan awal kaca surya dan silikon, tetapi tahap polisilikon belum ditemukan di Indonesia.",
+    "en": "The Geological Agency records 7.9 billion tonnes of quartz sand reserves, the start of solar glass and silicon, but no Indonesian polysilicon stage was found."
+   },
+   "ukuran": [
+    {
+     "jenis": "cadangan",
+     "nilai": 7.89,
+     "satuan": {
+      "id": "miliar ton pasir kuarsa",
+      "en": "billion tonnes of quartz sand"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9",
+      "m23"
+     ],
+     "catatan": "Status Desember 2025. Petromindo, mengutip data ESDM saat peluncuran peta jalan Kemenperin, menyebut sekitar 7,8 miliar ton."
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 27.43,
+     "satuan": {
+      "id": "miliar ton pasir kuarsa",
+      "en": "billion tonnes of quartz sand"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "m9"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "produksi logam silikon",
+    "satuan": {
+     "id": "ribu ton",
+     "en": "thousand tonnes"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 4000
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 180
+     },
+     {
+      "iso2": "NO",
+      "nama": {
+       "id": "Norwegia",
+       "en": "Norway"
+      },
+      "nilai": 130
+     },
+     {
+      "iso2": "FR",
+      "nama": {
+       "id": "Prancis",
+       "en": "France"
+      },
+      "nilai": 68
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 47
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 35
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 34
+     },
+     {
+      "iso2": "IS",
+      "nama": {
+       "id": "Islandia",
+       "en": "Iceland"
+      },
+      "nilai": 16
+     },
+     {
+      "iso2": "DE",
+      "nama": {
+       "id": "Jerman",
+       "en": "Germany"
+      },
+      "nilai": 13
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": null
+     }
+    ],
+    "sumber": [
+     "m8"
+    ],
+    "catatan": "Cadangan silika antarnegara tidak tersedia di USGS. Pembanding memakai logam silikon; Indonesia tidak dicantumkan, jadi kosong, bukan nol. Amerika Serikat dirahasiakan USGS."
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Karena punya banyak pasir silika, Indonesia sudah bisa membuat panel surya dari hulu.",
+      "en": "Because it has abundant silica sand, Indonesia can already make solar panels from raw material."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Pabrik modul dan sel sudah ada dan pabrik wafer 3 GW sedang dibangun, tetapi tidak ditemukan pabrik polisilikon yang beroperasi. Peta jalan silika 2025 sampai 2045 masih rencana.",
+      "en": "Module and cell plants exist and a 3 GW wafer plant is being built, but no operating polysilicon plant was found. The 2025 to 2045 silica roadmap is still a plan."
+     },
+     "sumber": [
+      "m23",
+      "m28"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Cadangan pasir kuarsa otomatis cocok untuk silikon kelas surya.",
+      "en": "All quartz sand reserves suit solar grade silicon."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Kadar silika deposit berkisar 51,32 sampai 99,79 persen. Hanya sebagian titik di Kepulauan Bangka Belitung, Kepulauan Riau, dan Kalimantan Tengah yang melebihi 99 persen dan memenuhi syarat bahan baku kaca dan polisilikon; tonasenya tidak disebut.",
+      "en": "Deposit silica grades range from 51.32 to 99.79 percent. Only some sites in Bangka Belitung, Riau Islands and Central Kalimantan exceed 99 percent and meet glass and polysilicon feedstock specifications; the tonnage is not stated."
+     },
+     "sumber": [
+      "m9",
+      "m8"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Cadangan besar, dengan Kalimantan Tengah sebagai wilayah sumber daya terbesar.",
+     "en": "Large reserves, with Central Kalimantan holding the biggest resources."
+    },
+    {
+     "id": "Kapasitas modul surya terpasang (nameplate) sekitar 24,9 GWp, sebagian besar bisa memakai bahan lokal bila kaca dan sel tersedia.",
+     "en": "Solar module nameplate capacity about 24.9 GWp that could use local inputs if glass and cells are available."
+    },
+    {
+     "id": "Sel surya sudah diproduksi (2 GW di Batang dan 1 GW di Kendal) dan wafer menyusul.",
+     "en": "Solar cells are already made (2 GW Batang and 1 GW Kendal) and wafers are next."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Mata rantai polisilikon kosong",
+      "en": "Missing polysilicon link"
+     },
+     "isi": {
+      "id": "Bahan sel tetap diimpor.",
+      "en": "Cell feedstock is still imported."
+     },
+     "besar": null,
+     "sumber": [
+      "m28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Tonase bermutu tinggi belum diketahui",
+      "en": "High-purity tonnage unknown"
+     },
+     "isi": {
+      "id": "Neraca memberi rentang kadar, tetapi tidak menyebut berapa cadangan yang di atas 99 persen.",
+      "en": "The resource balance gives a grade range but not how much of the reserve is above 99 percent."
+     },
+     "besar": {
+      "id": "kadar silika 51,32 sampai 99,79 persen",
+      "en": "silica grade 51.32 to 99.79 percent"
+     },
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Butuh listrik besar dan bersih",
+      "en": "Needs large clean power"
+     },
+     "isi": {
+      "id": "Silikon dan polisilikon boros listrik; bila berbasis batu bara, panel membawa emisi tinggi.",
+      "en": "Silicon and polysilicon are power hungry; coal based output gives high embodied emissions."
+     },
+     "besar": null,
+     "sumber": [
+      "m8",
+      "m11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kapasitas modul lebih besar dari pasar lokal",
+      "en": "Module capacity exceeds local market"
+     },
+     "isi": {
+      "id": "Banyak pabrik modul berorientasi ekspor.",
+      "en": "Many module plants target export."
+     },
+     "besar": {
+      "id": "13,95 GWp dari 24,86 GWp untuk ekspor",
+      "en": "13.95 of 24.86 GWp is export only"
+     },
+     "sumber": [
+      "m28"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Tambang pasir kuarsa",
+      "en": "Quartz sand mining"
+     },
+     "posisi_indonesia": {
+      "id": "Sumber daya kuat.",
+      "en": "Strong resource base."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kaca surya",
+      "en": "Solar glass"
+     },
+     "posisi_indonesia": {
+      "id": "Sebagian pasir memenuhi spesifikasi kaca; kapasitas kaca surya yang beroperasi belum ditemukan.",
+      "en": "Some sand meets glass specifications; no operating solar glass capacity was found."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "m9"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Logam silikon dan polisilikon",
+      "en": "Silicon metal and polysilicon"
+     },
+     "posisi_indonesia": {
+      "id": "Kosong.",
+      "en": "Missing."
+     },
+     "kekuatan": 0,
+     "sumber": [
+      "m8",
+      "m23"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Wafer dan sel",
+      "en": "Wafers and cells"
+     },
+     "posisi_indonesia": {
+      "id": "Sel beroperasi, wafer dibangun.",
+      "en": "Cells operating, wafers under construction."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "m28"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Modul surya",
+      "en": "Solar modules"
+     },
+     "posisi_indonesia": {
+      "id": "Kapasitas besar.",
+      "en": "Large capacity."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "m28"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Kaca surya",
+      "en": "Solar glass"
+     },
+     "isi": {
+      "id": "Tahap paling dekat dari pasir ke panel.",
+      "en": "The closest step from sand to panel."
+     },
+     "ukuran": {
+      "id": "kebutuhan modul lokal mengikuti RUPTL",
+      "en": "local module demand follows the power plan"
+     },
+     "sumber": [
+      "m9",
+      "m28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Logam silikon dan polisilikon berbasis hidro",
+      "en": "Hydro based silicon and polysilicon"
+     },
+     "isi": {
+      "id": "Ditempatkan dekat PLTA agar panel rendah karbon.",
+      "en": "Sited near hydro for low carbon panels."
+     },
+     "ukuran": {
+      "id": "peta jalan 2025 sampai 2045",
+      "en": "roadmap 2025 to 2045"
+     },
+     "sumber": [
+      "m23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Sel dan wafer untuk pasar nasional",
+      "en": "Cells and wafers for the national market"
+     },
+     "isi": {
+      "id": "Mengurangi impor sel.",
+      "en": "Reduce cell imports."
+     },
+     "ukuran": {
+      "id": "wafer 3 GW dibangun; sel 7,5 GW diumumkan",
+      "en": "3 GW wafers building; 7.5 GW of cells announced"
+     },
+     "sumber": [
+      "m28"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Uji kemurnian deposit sebelum investasi pemurnian.",
+     "en": "Test deposit purity before investing in refining."
+    },
+    {
+     "id": "Mulai dari kaca surya dengan kontrak pembeli modul.",
+     "en": "Start with solar glass backed by module maker offtake."
+    },
+    {
+     "id": "Gandeng pemilik teknologi untuk polisilikon di lokasi berlistrik hidro.",
+     "en": "Partner technology owners for polysilicon at hydro sites."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Petakan mutu silika per deposit dan publikasikan.",
+     "en": "Map silica quality by deposit and publish it."
+    },
+    {
+     "id": "Beri permintaan yang pasti lewat jadwal lelang surya.",
+     "en": "Give firm demand through a solar auction schedule."
+    },
+    {
+     "id": "Larang pengerukan di pulau kecil dan pesisir rentan.",
+     "en": "Bar dredging on small islands and vulnerable coasts."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Abrasi, kekeruhan perairan, dan hilangnya vegetasi pantai; peleburan silikon beremisi tinggi bila memakai batu bara.",
+    "en": "Erosion, turbid water and loss of coastal vegetation; silicon smelting is emission heavy if coal powered."
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Cadangan dan sumber daya pasir silika, mangan, dan data lain belum dapat dibandingkan antarnegara: USGS tidak memuat cadangan silika per negara dan klasifikasi Badan Geologi berbeda dari USGS.",
+   "en": "Silica and manganese reserves cannot be compared across countries: USGS gives no silica reserves by country and the Geological Agency classification differs."
+  },
+  {
+   "id": "Produksi aluminium primer Indonesia 2025 berbeda antarsumber: 815 ribu ton (Goldman Sachs) dan sekitar 840 ribu ton (jumlah perkiraan per smelter dari Argus). Belum ada angka resmi.",
+   "en": "Indonesia's 2025 primary aluminium output differs by source: 815 thousand tonnes (Goldman Sachs) and about 840 thousand tonnes (sum of Argus smelter estimates). No official figure yet."
+  },
+  {
+   "id": "Produksi alumina 2025 hanya tersedia sebagai perkiraan USGS 1,5 juta ton, padahal CRU memperkirakan kapasitas 7 juta ton pada 2026. Angka produksi resmi belum diambil.",
+   "en": "2025 alumina output is only available as a USGS estimate of 1.5 million tonnes, while CRU expects 7 million tonnes of capacity by 2026. No official output figure was retrieved."
+  },
+  {
+   "id": "Ekspor 2025 untuk kobalt, bauksit dan alumina, tembaga, mangan, serta pasir silika belum diambil dari BPS.",
+   "en": "2025 exports of cobalt, bauxite and alumina, copper, manganese and silica sand were not taken from BPS."
+  },
+  {
+   "id": "Status revisi royalti mineral (PP 19/2025) setelah penundaan Mei 2026 tidak ditemukan.",
+   "en": "Status of the mineral royalty revision (PP 19/2025) after the May 2026 delay was not found."
+  },
+  {
+   "id": "Tidak ditemukan data kapasitas polisilikon, kaca surya, solder timah, kawat tembaga, dan mangan kelas baterai di Indonesia.",
+   "en": "No capacity data found for polysilicon, solar glass, tin solder, copper wire or battery grade manganese."
+  },
+  {
+   "id": "Dampak tailing tambang tembaga di Papua tidak diriset sehingga tidak dimasukkan sebagai temuan.",
+   "en": "Copper tailings impacts in Papua were not researched and are not listed as a finding."
+  },
+  {
+   "id": "Angka kuota nikel 2026 setelah revisi belum pasti: 260 sampai 270 juta ton disetujui (Februari), 300 juta ton disebut pada akhir 2026.",
+   "en": "The revised 2026 nickel quota is uncertain: 260 to 270 million tonnes approved (February), 300 million cited late 2026."
+  },
+  {
+   "id": "Pangsa 65 persen panas bumi tidak diperiksa di berkas mineral ini.",
+   "en": "The 65 percent geothermal claim is not checked in this mineral file."
+  }
+ ],
+ "sumber": {
+  "m1": {
+   "judul": "Mineral Commodity Summaries 2026: Nickel",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf"
+  },
+  "m2": {
+   "judul": "Mineral Commodity Summaries 2026: Cobalt",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf"
+  },
+  "m3": {
+   "judul": "Mineral Commodity Summaries 2026: Bauxite and Alumina",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf"
+  },
+  "m4": {
+   "judul": "Mineral Commodity Summaries 2026: Aluminum",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf"
+  },
+  "m5": {
+   "judul": "Mineral Commodity Summaries 2026: Copper",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+  },
+  "m6": {
+   "judul": "Mineral Commodity Summaries 2026: Tin",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf"
+  },
+  "m7": {
+   "judul": "Mineral Commodity Summaries 2026: Manganese",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf"
+  },
+  "m8": {
+   "judul": "Mineral Commodity Summaries 2026: Silicon",
+   "penerbit": "U.S. Geological Survey",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf"
+  },
+  "m9": {
+   "judul": "Neraca Sumber Daya dan Cadangan Mineral, Batubara dan Panas Bumi Indonesia Tahun 2026 (data Desember 2025)",
+   "penerbit": "Badan Geologi, Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026",
+   "url": "https://geologi.esdm.go.id/storage/publikasi/AKijEZKYbBQAPFKd6COxlYRslcg1FPwVqTRsrUwv.pdf"
+  },
+  "m10": {
+   "judul": "Global Critical Minerals Outlook 2026",
+   "penerbit": "International Energy Agency",
+   "tahun": 2026,
+   "tanggal": "2026",
+   "url": "https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf"
+  },
+  "m11": {
+   "judul": "Out of sight, out of control: 31 GW of captive coal",
+   "penerbit": "CREA dan Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://energyandcleanair.org/wp/wp-content/uploads/2026/02/EN-CREA_GEM_Indonesia-captive-coal-in-2025_REV.pdf"
+  },
+  "m12": {
+   "judul": "Indonesia's aluminium downstream: following nickel into a captive coal boom",
+   "penerbit": "CREA",
+   "tahun": 2026,
+   "tanggal": "2026-07-02",
+   "url": "https://energyandcleanair.org/publication/indonesias-aluminium-downstream-following-nickel-into-a-captive-coal-boom/"
+  },
+  "m13": {
+   "judul": "Nickel boom puts Indonesia's biodiversity goals under pressure: study",
+   "penerbit": "Eco-Business (memuat ulang Mongabay)",
+   "tahun": 2026,
+   "tanggal": "2026-08-28",
+   "url": "https://www.eco-business.com/news/nickel-boom-puts-indonesias-biodiversity-goals-under-pressure-study/"
+  },
+  "m14": {
+   "judul": "Indonesia mulls revoking license for nickel company after fatal landslide",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "tanggal": "2026-02-24",
+   "url": "https://www.thejakartapost.com/business/2026/02/24/indonesia-mulls-revoking-license-for-nickel-company-after-fatal-landslide"
+  },
+  "m15": {
+   "judul": "Di Bawah RKAB, Target Produksi Nikel RI 2026 Dipatok 209 Juta Ton",
+   "penerbit": "Indonesian Mining Association (mengutip Bloomberg Technoz)",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://ima-api.org/di-bawah-rkab-target-produksi-nikel-ri-2026-dipatok-209-juta-ton/"
+  },
+  "m16": {
+   "judul": "APNI warns Indonesia's nickel reserves may last only about 10 years",
+   "penerbit": "Mysteel",
+   "tahun": 2026,
+   "tanggal": "2026-11-24",
+   "url": "https://www.mysteel.net/news/5150373-flash-apni-warns-indonesias-nickel-reserves-may-last-only-10-years-at-current-production-rate-80-still-flows-to-stainless-steel"
+  },
+  "m17": {
+   "judul": "Weight and Value of Indonesian Nickel Exports Set New Record in 2025",
+   "penerbit": "Databoks Katadata (data BPS)",
+   "tahun": 2026,
+   "tanggal": "2026",
+   "url": "https://databoks.katadata.co.id/en/trade/statistics/6a9e3e4c4b67d/weight-and-value-of-indonesian-nickel-exports-set-new-record-in-2025"
+  },
+  "m19": {
+   "judul": "Viewpoint: Asean aluminium output to reach 2.7mn t",
+   "penerbit": "Argus Media",
+   "tahun": 2025,
+   "tanggal": "2025-12",
+   "url": "https://www.argusmedia.com/news-and-insights/latest-market-news/2768506-viewpoint-asean-aluminium-output-to-reach-2.7mn-t"
+  },
+  "m20": {
+   "judul": "Chinese firms drive aluminum expansion in Indonesia, raise surplus fears",
+   "penerbit": "Reuters via Kitco",
+   "tahun": 2025,
+   "tanggal": "2025-10-28",
+   "url": "https://www.kitco.com/news/off-the-wire/2025-10-28/chinese-firms-drive-aluminum-expansion-indonesia-raise-surplus-fears"
+  },
+  "m22": {
+   "judul": "Smelter Manyar Freeport Mulai Beroperasi Kembali Usai Longsor di Grasberg",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-15",
+   "url": "https://katadata.co.id/berita/energi/6aa9133500524/smelter-manyar-freeport-mulai-beroperasi-kembali-usai-longsor-di-grasberg"
+  },
+  "m23": {
+   "judul": "Indonesia launches silica downstreaming roadmap",
+   "penerbit": "Petromindo",
+   "tahun": 2025,
+   "tanggal": "2025-12-15",
+   "url": "https://www.petromindo.com/news/article/indonesia-launches-silica-downstreaming-roadmap"
+  },
+  "m24": {
+   "judul": "Produksi Logam Timah TINS Turun jadi 17.815 Metrik Ton Sepanjang 2025",
+   "penerbit": "Indonesian Mining Association (mengutip Bisnis)",
+   "tahun": 2026,
+   "tanggal": "2026-04-23",
+   "url": "https://ima-api.org/produksi-logam-timah-tins-turun-jadi-17-815-metrik-ton-sepanjang-2025/"
+  },
+  "m25": {
+   "judul": "Cadangan Bijih TINS Sisa 10 Tahun, Eksplorasi Digencarkan",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026",
+   "url": "https://www.bloombergtechnoz.com/detail-news/110789/cadangan-bijih-tins-sisa-10-tahun-eksplorasi-digencarkan/2"
+  },
+  "m26": {
+   "judul": "Indonesia cancels several nickel mining permits in Raja Ampat",
+   "penerbit": "AFP via Fortune",
+   "tahun": 2025,
+   "tanggal": "2025-06-10",
+   "url": "https://fortune.com/asia/2025/06/10/indonesia-revokes-nickel-mining-permits-raja-ampat/"
+  },
+  "m27": {
+   "judul": "Indonesia's aluminium output surpasses domestic demand, says CRU",
+   "penerbit": "Petromindo",
+   "tahun": 2025,
+   "tanggal": "2025-11-12",
+   "url": "https://www.petromindo.com/news/article/indonesia-s-aluminium-output-surpasses-domestic-demand-says-cru"
+  },
+  "m28": {
+   "judul": "Neraca pasokan rantai energi terbarukan 2025 sampai 2034 (RUPTL, daftar produsen)",
+   "penerbit": "Data platform METI Network",
+   "tahun": 2026,
+   "tanggal": "2026-11-08",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "m29": {
+   "judul": "Kurasi smelter dan baterai (sel Karawang, smelter aluminium Kaltara)",
+   "penerbit": "Data platform METI Network",
+   "tahun": 2026,
+   "tanggal": "2026-11-08",
+   "url": "https://inside.lgensol.com/en/2025/04/world-battery-tour-with-lg-energy-solution-karawang-indonesia/"
+  },
+  "m30": {
+   "judul": "Prabowo resmikan pabrik baterai CATIB di Karawang, kapasitas awal 6,9 GWh",
+   "penerbit": "Investortrust (dari data platform)",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh"
+  },
+  "m31": {
+   "judul": "Cadangan Minerba RI: Bauksit Bisa Bertahan 343 Tahun, Nikel Hanya 34 Tahun",
+   "penerbit": "Listrik Indonesia (data Badan Geologi)",
+   "tahun": 2025,
+   "tanggal": "2025-08-08",
+   "url": "https://listrikindonesia.com/detail/17492/cadangan-minerba-ri-bauksit-bisa-bertahan-343-tahun-nikel-hanya-34-tahun"
+  },
+  "m32": {
+   "judul": "Illegal tin mining in Indonesia (tahun perkiraan, tanggal terbit tidak terbaca)",
+   "penerbit": "The Gecko Project",
+   "tahun": 2025,
+   "tanggal": "2025",
+   "url": "https://thegeckoproject.org/articles/illegal-tin-mining/"
+  },
+  "m33": {
+   "judul": "Adaro (AlamTri) aluminium smelter and Mentarang Induk hydro timeline",
+   "penerbit": "Shanghai Metals Market",
+   "tahun": 2025,
+   "tanggal": "2025-07-10",
+   "url": "https://news.metal.com/pt/newscontent/103421612"
+  }
+ }
+}

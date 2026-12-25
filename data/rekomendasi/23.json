@@ -1,0 +1,119 @@
+{
+ "no": 23,
+ "nama": "survei-opini",
+ "periode": "2015 sampai 2026",
+ "catatan": "Pertanyaan, sampel dan metode antar survei berbeda; jangan dirata-ratakan.",
+ "sumber": [
+  {
+   "id": "yale25",
+   "nama": "Yale PCCC, Climate Change and Energy in the Indonesian Mind (2025)",
+   "url": "https://climatecommunication.yale.edu/app/uploads/2025/12/climate-change-and-energy-in-the-indonesian-mind-b.pdf",
+   "lisensi": "Hak cipta YPCCC (situs: all rights reserved); kutip angka saja",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "seaco26",
+   "nama": "ISEAS dan LKYCIC, Southeast Asia Climate Outlook 2026",
+   "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/10/iseas-climate-outlook-02102026.pdf",
+   "lisensi": "All rights reserved; kutip angka saja",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "sigma15",
+   "nama": "VIVA: survei PT Research Sigma untuk BATAN (2015)",
+   "url": "https://www.viva.co.id/arsip/716032-survei-75-warga-ri-setuju-pembangkit-listrik-tenaga-nuklir",
+   "lisensi": "Hak cipta media; kutip angka saja",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "den24",
+   "nama": "Listrik Indonesia: klaim Dewan Energi Nasional (22 Jan 2024)",
+   "url": "https://listrikindonesia.com/detail/12457/dewan-energi-nasional-klaim-73-persen-masyarakat-setuju-pembangkit-nuklir",
+   "lisensi": "Hak cipta media; kutip angka saja",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "bersih",
+   "topik": "surya",
+   "nilai": 93
+  },
+  {
+   "jenis": "bersih",
+   "topik": "panas_bumi",
+   "nilai": 61
+  },
+  {
+   "jenis": "bersih",
+   "topik": "nuklir",
+   "nilai": 25
+  },
+  {
+   "jenis": "bersih",
+   "topik": "batu_bara",
+   "nilai": 44
+  },
+  {
+   "jenis": "pandangan",
+   "jawaban": {
+    "id": "Hentikan segera",
+    "en": "Stop immediately"
+   },
+   "nilai": 8.5
+  },
+  {
+   "jenis": "pandangan",
+   "jawaban": {
+    "id": "Beralih ke sumber lain lalu tutup PLTU yang ada",
+    "en": "Transition and close existing plants"
+   },
+   "nilai": 39.0
+  },
+  {
+   "jenis": "pandangan",
+   "jawaban": {
+    "id": "Terus pakai tetapi turunkan emisi",
+    "en": "Continue but reduce emissions"
+   },
+   "nilai": 28.8
+  },
+  {
+   "jenis": "pandangan",
+   "jawaban": {
+    "id": "Terus pakai tetapi tanpa PLTU baru",
+    "en": "Keep using, no new plants"
+   },
+   "nilai": 15.1
+  },
+  {
+   "jenis": "pandangan",
+   "jawaban": {
+    "id": "Bangun lebih banyak PLTU",
+    "en": "Build more coal plants"
+   },
+   "nilai": 8.5
+  },
+  {
+   "jenis": "nuklir",
+   "survei": "yale25",
+   "nilai": 25,
+   "tahun": 2025,
+   "n": 2000
+  },
+  {
+   "jenis": "nuklir",
+   "survei": "sigma15",
+   "nilai": 75.3,
+   "tahun": 2015,
+   "n": 4000
+  },
+  {
+   "jenis": "nuklir",
+   "survei": "den24",
+   "nilai": 73.37,
+   "tahun": null,
+   "n": null
+  }
+ ]
+}

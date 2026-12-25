@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { satukanAntrean } from '../panen/daftar_resmi.mjs';
 
 export const CABANG = 'data-bot';
 export const CABANG_BERITA = 'data-bot-berita'; // bukan data-bot/berita: git tidak bisa menyimpan ref data-bot dan data-bot/x bersamaan
@@ -46,6 +47,9 @@ export function ringkasan({ jadwal, kini, berubah, status, rangkai, tinjau }) {
   ].join('\n');
 }
 
+// Baris yang diisi tangan dari sumber bertautan (pelengkap.mjs) menandai diri dengan sumber_isian; pembangun ulang tidak boleh membuangnya.
+export const hitungIsian = (teks) => ((teks || '').match(/"sumber_isian"/g) || []).length;
+
 export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabungBerita = false, ujiLulus = false }) {
   const dasar = jalan('git', ['rev-parse', 'HEAD']).trim();
   pulihkan({ jalan, hanya: (p) => !(gabungBerita && beritaBoleh(p)) });
@@ -68,7 +72,9 @@ export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabung
   for (const p of baris) {
     if (!p.endsWith('.json')) continue;
     const lama = jalan('git', ['show', 'HEAD:' + p], { toleran: true });
-    if (lama && tanpaCap(lama, p) === tanpaCap(fs.readFileSync(p, 'utf-8'), p)) jalan('git', ['checkout', 'HEAD', '--', p]);
+    const kini = fs.existsSync(p) ? fs.readFileSync(p, 'utf-8') : '';
+    if (lama && tanpaCap(lama, p) === tanpaCap(kini, p)) jalan('git', ['checkout', 'HEAD', '--', p]);
+    else if (hitungIsian(kini) < hitungIsian(lama)) { log(`${p}: isian bersumber berkurang, versi lama dipertahankan`); jalan('git', ['checkout', 'HEAD', '--', p]); }
   }
   const berubah = jalan('git', ['status', '--porcelain', '-uall']).split('\n').filter(Boolean).map((l) => l.slice(3).replace(/^"|"$/g, ''));
   if (!berubah.length) { log('tidak ada perubahan nyata, tidak ada PR'); return { berubah: [], isu }; }
@@ -111,8 +117,14 @@ export function pulihkan({ jalan = sh, hanya = () => true } = {}) {
     const lama = jalan('git', ['show', 'HEAD:' + p], { toleran: true });
     return !fs.existsSync(p) || (lama && tanpaCap(lama, p) === tanpaCap(fs.readFileSync(p, 'utf-8'), p));
   });
-  if (pulih.length) jalan('git', ['checkout', 'origin/' + CABANG, '--', ...pulih]);
-  return pulih;
+  // antrean tinjau tidak ditimpa: status yang ditandai orang di main menang, data-bot hanya menambah entri yang belum ada
+  const antrean = file.filter((p) => p.startsWith('data/bot/panen/') && fs.existsSync(p)).flatMap((p) => {
+    try { const kini = JSON.parse(fs.readFileSync(p, 'utf-8')), bot = JSON.parse(jalan('git', ['show', `origin/${CABANG}:${p}`], { toleran: true })); return Array.isArray(kini.baris) && Array.isArray(bot.baris) ? [[p, satukanAntrean(kini, bot)]] : []; } catch { return []; }
+  });
+  const digabung = new Set(antrean.map(([p]) => p)), utuh = pulih.filter((p) => !digabung.has(p));
+  if (utuh.length) jalan('git', ['checkout', 'origin/' + CABANG, '--', ...utuh]);
+  for (const [p, isi] of antrean) fs.writeFileSync(p, JSON.stringify(isi, null, 1) + '\n');
+  return [...utuh, ...digabung];
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

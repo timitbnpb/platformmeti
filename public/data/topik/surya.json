@@ -2137,8 +2137,8 @@
      "kode": "52",
      "u": "/wilayah?prov=52",
      "proyek": 5,
-     "mw": 48,
-     "operasi_mw": 48,
+     "mw": 57,
+     "operasi_mw": 57,
      "terpasang_mw": 50,
      "potensi_mw": 9931,
      "pvout": 1503,
@@ -2229,7 +2229,7 @@
      "u": "/wilayah?prov=71",
      "proyek": 3,
      "mw": 43,
-     "operasi_mw": 22,
+     "operasi_mw": 43,
      "terpasang_mw": 23,
      "potensi_mw": 2113,
      "pvout": 1474,
@@ -2751,7 +2751,7 @@
      "mw": 0
     },
     {
-     "nama": "Nusantara Embesi Baru Energi",
+     "nama": "PT Nusantara Tembesi Baru Energi",
      "id": "pm_98da7xe7dc6",
      "u": "/o/pm_98da7xe7dc6",
      "singkatan": "-",
@@ -3588,9 +3588,23 @@
      "mw": 36,
      "status": "konstruksi",
      "cod": null,
-     "pemilik": "Nusantara Embesi Baru Energi",
+     "pemilik": "PT Nusantara Tembesi Baru Energi",
      "id_organisasi": "pm_98da7xe7dc6",
      "uo": "/o/pm_98da7xe7dc6",
+     "bukti": "kajian"
+    },
+    {
+     "nama": "PLTS Batu Hijau AMMAN",
+     "id": "gem_solar_L100001024237",
+     "u": "/p/gem_solar_L100001024237",
+     "prov": "Nusa Tenggara Barat",
+     "kode": "52",
+     "mw": 26.8,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "-",
+     "id_organisasi": null,
+     "uo": null,
      "bukti": "kajian"
     },
     {
@@ -3650,13 +3664,13 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTS Silungkang",
+     "nama": "PLTS Likupang",
      "id": "pj_0387",
      "u": "/p/pj_0387",
      "prov": "Sulawesi Utara",
      "kode": "71",
      "mw": 21,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "-",
      "id_organisasi": null,
@@ -3698,20 +3712,6 @@
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 17.8,
-     "status": "beroperasi",
-     "cod": null,
-     "pemilik": "-",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "kajian"
-    },
-    {
-     "nama": "PLTS Sumbawa Barat",
-     "id": "gem_solar_L100001024237",
-     "u": "/p/gem_solar_L100001024237",
-     "prov": "Nusa Tenggara Barat",
-     "kode": "52",
-     "mw": 17.5,
      "status": "beroperasi",
      "cod": null,
      "pemilik": "-",
@@ -4452,8 +4452,8 @@
      "en": "Indonesian module factory capacity of 24,863 MWp equals 3.5 percent of 2024 global shipments of 703 GW (EST; factory capacity is not shipments)."
     },
     {
-     "id": "Pendanaan: 12 skema dan proyek pendanaan bertag surya atau terhubung ke proyek surya di basis METI, dengan nilai tercatat USD 21.088 juta (nilai sebagian butir tidak diumumkan).",
-     "en": "Financing: 12 funding schemes and projects tagged solar or linked to solar projects in the METI base, with recorded value of USD 21,088 million (some items have undisclosed values)."
+     "id": "Pendanaan: 12 skema dan proyek pendanaan bertag surya atau terhubung ke proyek surya di basis METI, dengan nilai tercatat USD 21.093 juta (nilai sebagian butir tidak diumumkan).",
+     "en": "Financing: 12 funding schemes and projects tagged solar or linked to solar projects in the METI base, with recorded value of USD 21,093 million (some items have undisclosed values)."
     }
    ]
   },
@@ -5199,6 +5199,16 @@
    ],
    "baris": [
     {
+     "nama": "Aerator tambak otomatis bertenaga surya hibrida ITS",
+     "id": "in_aerator_hibrida_iot_its",
+     "jenis": "alat",
+     "status": "terpasang",
+     "tahun": "2025",
+     "pembuat": "Institut Teknologi Sepuluh Nopember",
+     "trl": null,
+     "url": "https://www.its.ac.id/news/tingkatkan-produktivitas-tambak-its-inovasikan-aerator-cerdas-berbasis-iot/"
+    },
+    {
      "nama": "Sistem pengisian motor listrik berbasis agri-photovoltaic",
      "id": "in_agrivoltaik_pengisian_motor",
      "jenis": "sistem",
@@ -5207,6 +5217,16 @@
      "pembuat": "IPB University",
      "trl": null,
      "url": "https://www.ipb.ac.id/news/index/2026/06/ipb-university-korea-selatan-siap-kembangkan-sistem-pengisian-motor-listrik-berbasis-agri-photovoltaic/"
+    },
+    {
+     "nama": "Bintang Laut, pembangkit hibrida terapung untuk bagan nelayan",
+     "id": "in_bintang_laut_its_orela",
+     "jenis": "sistem",
+     "status": "purwarupa",
+     "tahun": "2025",
+     "pembuat": "Tim Bintang Laut ITS, Orela Shipyard",
+     "trl": null,
+     "url": "https://www.its.ac.id/tkelautan/its-kuatkan-riset-pesisir-tim-dtk-lakukan-survei-bagan-dan-kualitas-air-laut-di-ujungpangkah/"
     },
     {
      "nama": "Buggy car hybrid tenaga surya",
@@ -5319,6 +5339,26 @@
      "url": "https://www.pens.ac.id/2026/08/07/tingkatkan-akses-penerangan-pens-implementasikan-sistem-penyimpanan-energi-di-desa-sajen/"
     },
     {
+     "nama": "Lampu jalan hibrida surya dan angin berpemantauan internet UMS",
+     "id": "in_pju_hibrida_iot_ums",
+     "jenis": "alat",
+     "status": "purwarupa",
+     "tahun": "-",
+     "pembuat": "Universitas Muhammadiyah Surakarta",
+     "trl": null,
+     "url": "https://eprints.ums.ac.id/146454/1/NASPUB_SANDY%20TRIYANSYAH%20PUTRA_D400220026.pdf"
+    },
+    {
+     "nama": "Lampu jalan hibrida angin dan surya berbilah pelepah lontar",
+     "id": "in_pju_hibrida_lontar_polban",
+     "jenis": "alat",
+     "status": "purwarupa",
+     "tahun": "2026",
+     "pembuat": "Politeknik Negeri Bandung",
+     "trl": null,
+     "url": "https://rri.co.id/en/education/2902203/bandung-polytechnic-develops-hybrid-wind-solar-street-lighting"
+    },
+    {
      "nama": "PJU berbasis PLTS Masjid At-Taqwa",
      "id": "in_pju_plts_cukir",
      "jenis": "sistem",
@@ -5339,6 +5379,26 @@
      "url": "https://www.pens.ac.id/2026/08/07/dukung-energi-bersih-pens-terapkan-pju-panel-surya-di-kawasan-peternakan-kecamatan-pacet/"
     },
     {
+     "nama": "PLTH Pantai Baru, hibrida angin dan surya di pesisir Bantul",
+     "id": "in_plth_pantai_baru",
+     "jenis": "sistem",
+     "status": "terpasang",
+     "tahun": "2010",
+     "pembuat": "Kementerian Riset dan Teknologi, Pemerintah Kabupaten Bantul",
+     "trl": null,
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/tamasya-energi-hibrida-di-daerah-istimewa"
+    },
+    {
+     "nama": "Pembangkit hibrida portabel untuk pesisir Kalimantan Tengah",
+     "id": "in_plth_portabel_kalteng",
+     "jenis": "alat",
+     "status": "purwarupa",
+     "tahun": "-",
+     "pembuat": "Harie Setiyadi Jaya dan rekan, Universitas Palangka Raya",
+     "trl": null,
+     "url": "https://e-journal.upr.ac.id/index.php/JPTM/article/download/20308/7711/53999"
+    },
+    {
      "nama": "PLTS hybrid pompa kolam lele",
      "id": "in_plts_hybrid_lele_jombang",
      "jenis": "sistem",
@@ -5349,6 +5409,46 @@
      "url": "https://www.pens.ac.id/2026/10/31/plts-hybrid-pens-bantu-pembudidaya-lele-di-jombang-tekan-biaya-operasional-dan-jaga-sirkulasi-air-kolam/"
     },
     {
+     "nama": "Pembangkit hibrida surya dan angin berkendali cerdas ITS",
+     "id": "in_pv_angin_kendali_cerdas_its",
+     "jenis": "sistem",
+     "status": "uji lapangan",
+     "tahun": "2026",
+     "pembuat": "Imam Abadi, Teknik Fisika ITS",
+     "trl": null,
+     "url": "https://www.its.ac.id/news/dukung-swasembada-energi-profesor-its-ciptakan-pv-wind-turbin/"
+    },
+    {
+     "nama": "Smart microgrid Nusa Penida",
+     "id": "in_smart_microgrid_nusa_penida",
+     "jenis": "sistem",
+     "status": "terpasang",
+     "tahun": "2025",
+     "pembuat": "PT PLN (Persero)",
+     "trl": null,
+     "url": "https://listrikindonesia.com/detail/18427/pln-aktifkan-smart-microgrid-di-nusa-penida"
+    },
+    {
+     "nama": "Solar2Wave, purwarupa PLTS terapung di laut",
+     "id": "in_solar2wave_its",
+     "jenis": "sistem",
+     "status": "purwarupa",
+     "tahun": "2024",
+     "pembuat": "Institut Teknologi Sepuluh Nopember",
+     "trl": null,
+     "url": "https://www.its.ac.id/news/?p=89093"
+    },
+    {
+     "nama": "SuperSUN, listrik surya bermeter untuk daerah belum berlistrik",
+     "id": "in_supersun_pln",
+     "jenis": "sistem",
+     "status": "terpasang",
+     "tahun": "-",
+     "pembuat": "PLN Puslitbang Ketenagalistrikan",
+     "trl": null,
+     "url": "https://listrikindonesia.com/detail/17711/supersun-pln-puslitbang-hadir-jawab-tantangan-elektrifikasi-di-wilayah-3t"
+    },
+    {
      "nama": "Tenda Darurat Pintar Bertenaga Panel Surya (Tedapis)",
      "id": "in_tedapis_ipb",
      "jenis": "alat",
@@ -5357,6 +5457,16 @@
      "pembuat": "IPB University",
      "trl": null,
      "url": "https://www.ipb.ac.id/news/index/2019/07/mahasiswa-ipb-university-ciptakan-tenda-darurat-pintar-bertenaga-panel-surya-sediakan-energi-listrik-di-tempat-bencana/db2e07a5b98f62882174b7d601b0b2b6/"
+    },
+    {
+     "nama": "Terangin, turbin angin dan surya untuk lampu perangkap hama",
+     "id": "in_terangin_its",
+     "jenis": "alat",
+     "status": "dikomersialkan",
+     "tahun": "2026",
+     "pembuat": "Terangin, perusahaan rintisan mahasiswa ITS",
+     "trl": null,
+     "url": "https://www.its.ac.id/news/raih-top-6-di-as-terangin-its-menjadi-solusi-cerdas-untuk-petani/"
     },
     {
      "nama": "Inverter Gridtech Indonesia",
@@ -5389,7 +5499,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=inverter&page=6"
     },
     {
-     "nama": "Soleilight (modul surya)",
+     "nama": "Soleilight (lampu tenaga surya)",
      "id": "in_tkdn_030",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5479,7 +5589,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "PLP (modul surya)",
+     "nama": "PLP (penyangga modul surya)",
      "id": "in_tkdn_047",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5489,7 +5599,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "pylar (modul surya)",
+     "nama": "pylar (rangka panel surya)",
      "id": "in_tkdn_049",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5509,7 +5619,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "Sankelux (modul surya)",
+     "nama": "Sankelux (penyangga panel surya atap)",
      "id": "in_tkdn_056",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5519,7 +5629,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "G Force Bell dan eSUN (modul surya)",
+     "nama": "G Force Bell dan eSUN (lampu tenaga surya)",
      "id": "in_tkdn_060",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5559,7 +5669,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "Sungrow (modul surya)",
+     "nama": "Sungrow (pelampung panel surya)",
      "id": "in_tkdn_064",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5619,7 +5729,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=pembangkit%20listrik%20tenaga"
     },
     {
-     "nama": "UTOMO ERPO Floater (modul surya)",
+     "nama": "UTOMO ERPO Floater (pelampung panel surya)",
      "id": "in_tkdn_077",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -6454,7 +6564,7 @@
      "nama": "Energy Transition Program",
      "id": "pi_CA_3_P006167001",
      "pemberi": "Foreign Affairs, Trade and Development Canada (DFATD)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 163590942,
      "iso2": "ID",
@@ -6481,6 +6591,16 @@
      "url": "https://jetp-id.org/portfolio-sub/index"
     },
     {
+     "nama": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
+     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+     "pemberi": "Asian Infrastructure Investment Bank",
+     "jenis": "proyek",
+     "status": "disetujui",
+     "nilai_usd": 26000000,
+     "iso2": "ID",
+     "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
+    },
+    {
      "nama": "Proyek Hijaunesia Staple Financing - Banyuwangi 100 MW Solar PV Project",
      "id": "pd_aiib_proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project",
      "pemberi": "Asian Infrastructure Investment Bank",
@@ -6489,16 +6609,6 @@
      "nilai_usd": 21000000,
      "iso2": "ID",
      "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project.html"
-    },
-    {
-     "nama": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
-     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
-     "pemberi": "Asian Infrastructure Investment Bank",
-     "jenis": "proyek",
-     "status": "persiapan",
-     "nilai_usd": 21000000,
-     "iso2": "ID",
-     "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
     },
     {
      "nama": "Proyek Hijaunesia Staple Financing - Pasuruan 100 MW Solar PV Project",
@@ -6716,6 +6826,20 @@
      "iso2": "ID"
     },
     {
+     "p": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
+     "o": {
+      "id": "Asian Infrastructure Investment Bank, status disetujui",
+      "en": "Asian Infrastructure Investment Bank, status disetujui"
+     },
+     "n": {
+      "id": "USD 26 juta (USD26 juta menurut AIIB (disetujui 16 November 2026, nonsovereign))",
+      "en": "USD 26 million (USD26 juta menurut AIIB (disetujui 16 November 2026, nonsovereign))"
+     },
+     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+     "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+     "iso2": "ID"
+    },
+    {
      "p": "Proyek Hijaunesia Staple Financing - Banyuwangi 100 MW Solar PV Project",
      "o": {
       "id": "Asian Infrastructure Investment Bank, status persiapan",
@@ -6727,20 +6851,6 @@
      },
      "id": "pd_aiib_proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project",
      "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project.html",
-     "iso2": "ID"
-    },
-    {
-     "p": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
-     "o": {
-      "id": "Asian Infrastructure Investment Bank, status persiapan",
-      "en": "Asian Infrastructure Investment Bank, status persiapan"
-     },
-     "n": {
-      "id": "USD 21 juta (USD21 million menurut AIIB (diusulkan))",
-      "en": "USD 21 million (USD21 million menurut AIIB (diusulkan))"
-     },
-     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
-     "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
      "iso2": "ID"
     },
     {

@@ -1,0 +1,53 @@
+{
+ "berkas": "orang.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "o_26f989d9a9",
+   "isi": {
+    "organisasi_terkini": "Kementerian Koordinator Bidang Perekonomian"
+   },
+   "sumber": {
+    "organisasi_terkini": "https://ekon.go.id/struktur-organisasi/2/sekretariat"
+   }
+  },
+  {
+   "id": "o_8f88abc28a",
+   "isi": {
+    "jabatan_terkini": "Ketua Umum Pengurus Pusat",
+    "organisasi_terkini": "Ikatan Alumni Institut Teknologi Sepuluh Nopember (IKA ITS)"
+   },
+   "sumber": {
+    "jabatan_terkini": "https://www.biskom.web.id/2026/04/11/funfest-ika-its-2026-dorong-aksi-nyata-dan-silaturahmi.bwi",
+    "organisasi_terkini": "https://www.biskom.web.id/2026/04/11/funfest-ika-its-2026-dorong-aksi-nyata-dan-silaturahmi.bwi"
+   }
+  },
+  {
+   "id": "o_a6d0668363",
+   "isi": {
+    "ringkasan": "Pandu Patria Sjahrir menjabat sebagai Chief Investment Officer Badan Pengelola Investasi Daya Anagata Nusantara (Danantara) sampai 30 November 2026. Sebelum bergabung dengan Danantara, ia pernah menjadi Wakil Presiden Direktur PT TBS Energi Utama Tbk."
+   },
+   "sumber": {
+    "ringkasan": "https://katadata.co.id/finansial/korporasi/6b0e7df79523c/jejak-pandu-sjahrir-di-kursi-cio-danantara-rekam-investasi-hingga-mundur"
+   }
+  },
+  {
+   "id": "ot_4c16b3fae4",
+   "isi": {
+    "organisasi_terkini": "Universitas Udayana"
+   },
+   "sumber": {
+    "organisasi_terkini": "https://garuda.kemdiktisaintek.go.id/author/view/403769"
+   }
+  },
+  {
+   "id": "ot_d18c888551",
+   "isi": {
+    "organisasi_terkini": "PT Supreme Energy"
+   },
+   "sumber": {
+    "organisasi_terkini": "https://www.supreme-energy.com/en/founder-and-chairman"
+   }
+  }
+ ]
+}

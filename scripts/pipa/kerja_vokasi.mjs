@@ -27,9 +27,14 @@ export const PRODI = [
   { nama: 'S1 Teknik Energi Terbarukan', kampus: 'Universitas Pendidikan Indonesia', jenis: 'perguruan-tinggi', provinsi: '32', sumber_url: 'https://kurikulum.upi.edu/struktur/prodi/E575', catatan: 'Fakultas Pendidikan Teknologi dan Industri', tanggal_periksa: '2026-12-25' },
 ].map((p) => ({ ...p, lulusan_per_tahun: null, tanggal_periksa: p.tanggal_periksa ?? TGL, tingkat_bukti: 'resmi' }));
 
+// Lisensi yang dibaca ulang di bnsp.go.id sesudah panen potret (menimpa potret prodi_pelatihan.json).
+const CEK_ULANG = {
+  'geo-mineral-batubara-dan-energi': { berlaku_sampai: '2031-12-04', tanggal_periksa: '2026-12-25' },
+  'teknik-listrik': { status_lisensi: 'Kedaluwarsa', tanggal_periksa: '2026-12-25' },
+};
 export function lspBaris(pp) {
-  return pp.lsp.filter((l) => l.status_lisensi === 'Aktif' && l.skema_ebt?.length).map((l) => ({
-    nama: l.nama, jenis: l.jenis, provinsi: kodeProvLokasi(l.alamat) || '', skema_ebt: l.skema_ebt.slice(0, 6),
+  return pp.lsp.map((l) => ({ ...l, ...CEK_ULANG[l.slug] })).filter((l) => l.status_lisensi === 'Aktif' && l.skema_ebt?.length).map((l) => ({
+    nama: l.nama, jenis: l.jenis, provinsi: kodeProvLokasi(l.alamat) || '', skema_ebt: l.skema_ebt.slice(0, 6), ...(l.berlaku_sampai ? { berlaku_sampai: l.berlaku_sampai } : {}),
     sumber_url: l.sumber_url, tanggal_periksa: l.tanggal_periksa, tingkat_bukti: 'resmi',
   }));
 }

@@ -6,7 +6,8 @@ import { exHtml, sumberHtml } from "/inti/komponen.js";
 import { siapTautan, tautOrg, tautRegulasi, tautProyek, tautProvinsi, namaProvinsiKode } from "/inti/tautan.js";
 import { petaKoroplet, pasangPeta } from "/peta_koroplet.js";
 import { pasangTabel } from "/proyek_besar_umum.js";
-import { N, tgl, pilTema, pilStatus, pilBukti, kartuIsu, TEMA } from "/isu_umum.js";
+import { N, tgl, pilTema, pilStatusHtml, pilBukti, kartuIsu, TEMA, posisiProgramHtml } from "/isu_umum.js";
+import { tt } from "/info_kerangka.js";
 import { tanggal } from "/i18n.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
 
@@ -26,7 +27,7 @@ export async function tampilDetail(el, D, id) {
   const catatan = ["lahan", "sosial", "lingkungan"].includes(i.tema) && i.bukti === "media" ? `<p class="isu-catatan">${ikon("info", 16)}<span>${esc(t("isu.d.catatan"))}</span></p>` : "";
   const kepala = `<a class="jm-lihat isu-kembali" href="${balik}">${ikon("panah-kiri", 16)}<span>${esc(t("isu.d.kembali"))}</span></a>
     <article class="isu-ringkas isu-t-${esc(i.tema)}"><span class="isu-lg isu-lg-b">${ikon(TEMA[i.tema] || "info", 32)}</span><div>
-      <span class="isu-pil-baris">${pilTema(i.tema)}${pilStatus(i.status)}${pilBukti(i.bukti)}</span>
+      <span class="isu-pil-baris">${pilTema(i.tema)}${pilStatusHtml(i.status, i)}${pilBukti(i.bukti)}</span>
       <h2 class="isu-d-j">${esc(i.judul)}</h2><p class="isu-d-r">${esc(i.ringkas)}</p>${catatan}
       <p class="isu-meta"><span>${ikon("kalender", 14)}${esc(t("isu.d.diambil", { tgl: tanggal(D.tanggal_ambil) }))}</span><span>${ikon("buku", 14)}${esc(t("isu.k.sumber", { n: N(i.sumber.length) }))}</span></p>
     </div></article>`;
@@ -34,6 +35,7 @@ export async function tampilDetail(el, D, id) {
   if (i.konsultasi) blok.push(grup("isu.d.konsultasi", "palu", `<p>${esc(t("isu.d.konsultasi.s", { tahap: i.konsultasi.tahap, instansi: i.konsultasi.instansi }))}${i.konsultasi.tautan ? ` <a class="isu-sl" href="${esc(i.konsultasi.tautan)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 14)}<span>${esc(new URL(i.konsultasi.tautan).hostname.replace(/^www\./, ""))}</span></a>` : ""}</p>`));
   blok.push(grup("isu.d.lini", "linimasa", i.linimasa.length ? `<ol class="isu-lini isu-lini-d">${i.linimasa.map((e) => `<li class="isu-lini-li isu-t-${esc(i.tema)}"><time class="isu-lini-t" datetime="${esc(e.tanggal)}">${esc(tgl(e.tanggal))}</time><span class="isu-lini-titik" aria-hidden="true"></span><div class="isu-lini-k"><p>${esc(e.peristiwa)}</p>${e.sumber != null ? sumberLink(i, e.sumber) : ""}</div></li>`).join("")}</ol>` : `<p class="jm-kosong-teks">${esc(t("isu.d.lini.kosong"))}</p>`));
   if (i.posisi_meti) blok.push(grup("isu.d.meti", "bintang", `<blockquote class="isu-meti"><p>${esc(i.posisi_meti.ringkas)}</p><footer>${[i.posisi_meti.tanggal ? tgl(i.posisi_meti.tanggal) : "", i.posisi_meti.sumber_teks || (i.posisi_meti.sumber != null && i.sumber[i.posisi_meti.sumber] ? i.sumber[i.posisi_meti.sumber].penerbit : "")].filter(Boolean).map(esc).join(" - ")}</footer></blockquote>`, esc(t("isu.d.meti.s"))));
+  if (i.posisi_program) blok.push(exHtml({ ikon: "bintang", topik: tt("atr.posisi.judul"), judulHtml: esc(tt("atr.posisi.judul")), subHtml: esc(tt("atr.posisi.sub")), isiHtml: posisiProgramHtml(i.posisi_program), tingkat: "h3" }));
   blok.push(grup("isu.d.pihak", "orang", `<div id="isuPihak"></div>`));
   const ent = [];
   if (i.regulasi_ids.length) ent.push(`<h4 class="isu-sub">${ikon("regulasi", 16)}${esc(t("isu.d.regulasi"))}</h4><ul class="isu-chips">${i.regulasi_ids.map((r) => chip(tautRegulasi(r))).join("")}</ul>`);

@@ -1,0 +1,1458 @@
+{
+ "id": "telekomunikasi-data",
+ "nama": {
+  "id": "Telekomunikasi dan pusat data",
+  "en": "Telecommunications and data centres"
+ },
+ "lead": {
+  "id": "Menara seluler harus menyala terus, juga di daerah tanpa listrik, dan kebutuhan listrik pusat data Indonesia diproyeksikan naik dari 6,7 TWh pada 2024 menjadi 26 TWh pada 2030. Jawabannya gabungan surya dan baterai di menara, efisiensi pendingin, serta pasokan energi terbarukan yang bisa dibuktikan untuk pusat data.",
+  "en": "Mobile towers must stay on, including where there is no grid, and Indonesia's data centre demand is projected to rise from 6.7 TWh in 2024 to 26 TWh in 2030. The answer combines solar and batteries at towers, efficient cooling, and verifiable renewable supply for data centres."
+ },
+ "angka": [
+  {
+   "label": {
+    "id": "Kapasitas pusat data yang beroperasi (Februari)",
+    "en": "Operating data centre capacity (February)"
+   },
+   "nilai": 307,
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "tahun": 2025,
+   "lingkup": "Indonesia",
+   "sumber": "s1"
+  },
+  {
+   "label": {
+    "id": "Kebutuhan listrik pusat data",
+    "en": "Data centre electricity demand"
+   },
+   "nilai": 6.7,
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s1"
+  },
+  {
+   "label": {
+    "id": "Proyeksi kebutuhan listrik pusat data 2030",
+    "en": "Projected data centre demand in 2030"
+   },
+   "nilai": 26,
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year"
+   },
+   "tahun": 2030,
+   "lingkup": "Indonesia",
+   "sumber": "s1"
+  },
+  {
+   "label": {
+    "id": "Listrik yang dipakai pusat data dunia",
+    "en": "Electricity used by data centres worldwide"
+   },
+   "nilai": 415,
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year"
+   },
+   "tahun": 2024,
+   "lingkup": "dunia",
+   "sumber": "s2"
+  },
+  {
+   "label": {
+    "id": "Menara BTS program BAKTI yang sudah dibangun (September)",
+    "en": "BTS towers built under the BAKTI programme (September)"
+   },
+   "nilai": 4879,
+   "satuan": {
+    "id": "menara",
+    "en": "towers"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s8"
+  },
+  {
+   "label": {
+    "id": "Di antaranya bertenaga surya atau hibrida surya dan genset",
+    "en": "Of which solar or solar-genset hybrid"
+   },
+   "nilai": 4716,
+   "satuan": {
+    "id": "menara",
+    "en": "towers"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s8"
+  },
+  {
+   "label": {
+    "id": "BTS Telkomsel bertenaga surya",
+    "en": "Solar-powered Telkomsel BTS"
+   },
+   "nilai": 274,
+   "satuan": {
+    "id": "menara",
+    "en": "towers"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s9"
+  }
+ ],
+ "rantai": [
+  {
+   "tahap": "kebutuhan",
+   "isi": {
+    "id": "Menara seluler umumnya butuh daya di bawah 10 kW tetapi harus menyala terus. Pusat data menyerap listrik besar untuk server dan pendingin; porsi pendingin sekitar 7% pada pusat data besar yang efisien dan lebih dari 30% pada ruang server yang kurang efisien.",
+    "en": "Mobile towers typically need under 10 kW but must run nonstop. Data centres draw large loads for servers and cooling; cooling is about 7% in efficient hyperscale sites and over 30% in less efficient enterprise rooms."
+   },
+   "pelaku": {
+    "id": "Operator seluler, pengelola menara, pengelola pusat data, pelanggan digital",
+    "en": "Mobile operators, tower companies, data centre operators, digital customers"
+   },
+   "sumber": [
+    "s12",
+    "s3"
+   ]
+  },
+  {
+   "tahap": "sumber_daya",
+   "isi": {
+    "id": "Surya tersedia di hampir semua lokasi menara; air sungai dan panas bumi hanya di tempat tertentu. Untuk pusat data, air pendingin dan kapasitas jaringan sama pentingnya dengan sumber listrik. Di Batam, PLN menyepakati pasokan 450 MW untuk satu pusat data hyperscale tanpa menyebut porsi energi terbarukan.",
+    "en": "Solar is available at almost every tower site; rivers and geothermal only in some places. For data centres, cooling water and grid capacity matter as much as the power source. In Batam, PLN agreed 450 MW for one hyperscale data centre with no renewable share stated."
+   },
+   "pelaku": {
+    "id": "PLN, pemerintah daerah, pengelola sumber air",
+    "en": "PLN, local governments, water authorities"
+   },
+   "sumber": [
+    "s12",
+    "s15",
+    "s17"
+   ]
+  },
+  {
+   "tahap": "teknologi",
+   "isi": {
+    "id": "Panel surya, baterai, genset cadangan, pengatur hibrida, fitur hemat daya pada jaringan radio, pendingin cair atau evaporatif, dan suhu ruang server yang dinaikkan bertahap.",
+    "en": "Solar panels, batteries, backup gensets, hybrid controllers, radio network power saving, liquid or evaporative cooling, and gradually raised server room temperatures."
+   },
+   "pelaku": {
+    "id": "Pemasok perangkat telekomunikasi dan pendingin, integrator surya",
+    "en": "Telecom and cooling equipment vendors, solar integrators"
+   },
+   "sumber": [
+    "s10",
+    "s7",
+    "s5"
+   ]
+  },
+  {
+   "tahap": "pemasok",
+   "isi": {
+    "id": "Perangkat surya dan baterai dipasok integrator lokal dan pabrikan. Perusahaan menara dapat menjual listrik sebagai layanan kepada penyewa menara sehingga operator tidak perlu memiliki pembangkit sendiri.",
+    "en": "Solar and battery equipment comes from local integrators and manufacturers. Tower companies can sell power as a service to tenants so operators need not own the generator."
+   },
+   "pelaku": {
+    "id": "Perusahaan menara, penyedia energi sebagai layanan",
+    "en": "Tower companies, energy-as-a-service providers"
+   },
+   "sumber": [
+    "s12",
+    "s11"
+   ]
+  },
+  {
+   "tahap": "pembiayaan",
+   "isi": {
+    "id": "Belanja modal operator, sewa di lokasi (leasing atau perjanjian jual beli listrik di tempat), dan sertifikat energi terbarukan dari PLN. Di Indonesia pembelian listrik langsung dari pembangkit di luar lokasi belum tersedia karena PLN terintegrasi.",
+    "en": "Operator capital spending, on-site leasing or power purchase agreements, and renewable energy certificates from PLN. Off-site direct power purchase is not yet available in Indonesia because PLN is vertically integrated."
+   },
+   "pelaku": {
+    "id": "Operator, bank, PLN, BAKTI untuk wilayah 3T",
+    "en": "Operators, banks, PLN, BAKTI for remote regions"
+   },
+   "sumber": [
+    "s12",
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "tahap": "pemasangan",
+   "isi": {
+    "id": "Di menara terpencil panel dipasang di lahan tapak; pada program BAKTI kapasitas panel 750 sampai 1.800 W per lokasi. Di pusat data surya dipasang di atap atau lahan kampus dan hanya memasok sebagian beban.",
+    "en": "At remote towers panels sit on the site plot; BAKTI sites use 750 to 1,800 W of panels. At data centres solar goes on roofs or campus land and covers only part of the load."
+   },
+   "pelaku": {
+    "id": "Kontraktor pemasang, BAKTI, pengelola pusat data",
+    "en": "Installers, BAKTI, data centre operators"
+   },
+   "sumber": [
+    "s8",
+    "s6"
+   ]
+  },
+  {
+   "tahap": "operasi",
+   "isi": {
+    "id": "Panel perlu dibersihkan dan baterai dipantau dari jauh. Di Ghana, perawatan dan pembersihan panel menaikkan produksi mingguan 27%. Saat jaringan listrik padam berkepanjangan, menara tanpa cadangan ikut mati.",
+    "en": "Panels need cleaning and batteries need remote monitoring. In Ghana, maintenance and panel cleaning raised weekly output by 27%. In long grid outages, towers without backup go down."
+   },
+   "pelaku": {
+    "id": "Teknisi lapangan, pusat kendali jaringan",
+    "en": "Field technicians, network operation centres"
+   },
+   "sumber": [
+    "s13",
+    "s19"
+   ]
+  },
+  {
+   "tahap": "hasil",
+   "isi": {
+    "id": "Solar yang dihemat, sinyal yang tetap ada di daerah tanpa jaringan PLN, dan emisi listrik yang turun. Mitratel melaporkan hemat biaya 15 sampai 20% dari pemakaian panel surya. Untuk pusat data Asia Tenggara, IEA menilai batu bara masih penopang utama dan energi terbarukan diperkirakan melampauinya pada 2035.",
+    "en": "Diesel saved, coverage where there is no grid, and lower power emissions. Mitratel reports 15 to 20% cost savings from solar. For Southeast Asian data centres, the IEA sees coal still a key pillar, with renewables projected to overtake it by 2035."
+   },
+   "pelaku": {
+    "id": "Operator, warga, sekolah, layanan publik",
+    "en": "Operators, residents, schools, public services"
+   },
+   "sumber": [
+    "s11",
+    "s13",
+    "s4"
+   ]
+  },
+  {
+   "tahap": "akhir_pakai",
+   "isi": {
+    "id": "Baterai dan panel yang habis umur harus masuk rencana penggantian dan penanganan limbah sejak awal pengadaan. Sumber yang dibuka tidak memuat data daur ulang khusus sektor ini.",
+    "en": "End-of-life batteries and panels should be planned for at procurement, including waste handling. The sources opened give no sector-specific recycling data."
+   },
+   "pelaku": {
+    "id": "Operator, pengelola limbah berizin",
+    "en": "Operators, licensed waste handlers"
+   },
+   "sumber": [
+    "s12"
+   ]
+  }
+ ],
+ "penerapan": [
+  {
+   "id": "bts-surya-3t",
+   "nama": {
+    "id": "BTS surya di daerah tanpa jaringan",
+    "en": "Solar BTS off the grid"
+   },
+   "kegiatan": {
+    "id": "Layanan seluler di desa 3T",
+    "en": "Mobile service in remote villages"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan"
+   ],
+   "cara_kerja": {
+    "id": "Panel mengisi baterai pada siang hari; baterai memasok perangkat radio dan transmisi sepanjang malam.",
+    "en": "Panels charge batteries by day; batteries run radio and transmission gear overnight."
+   },
+   "skala": {
+    "id": "Panel 750 sampai 1.800 W per lokasi pada program BAKTI",
+    "en": "750 to 1,800 W of panels per BAKTI site"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Tidak bergantung pada pasokan solar yang mahal dan sering terlambat.",
+    "en": "No dependence on costly, often delayed diesel."
+   },
+   "cocok_bila": {
+    "id": "Beban menara kecil, lahan terbuka, dan akses logistik sulit.",
+    "en": "Small tower load, open land, hard logistics."
+   },
+   "hindari_bila": {
+    "id": "Lokasi teduh atau tidak ada petugas yang bisa datang saat baterai rusak.",
+    "en": "Shaded sites or nobody able to respond when batteries fail."
+   },
+   "perawatan": {
+    "id": "Bersihkan panel, cek baterai dan kabel, pantau dari jauh.",
+    "en": "Clean panels, check batteries and cabling, monitor remotely."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s8"
+   ]
+  },
+  {
+   "id": "menara-hibrida",
+   "nama": {
+    "id": "Menara hibrida surya, baterai, dan genset",
+    "en": "Solar, battery and genset hybrid tower"
+   },
+   "kegiatan": {
+    "id": "Menara di lokasi listrik lemah atau tanpa listrik",
+    "en": "Towers with weak or no grid"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan"
+   ],
+   "cara_kerja": {
+    "id": "Surya dan baterai menjadi sumber utama; genset hanya hidup saat cadangan menipis.",
+    "en": "Solar and battery carry the load; the genset runs only when reserves run low."
+   },
+   "skala": {
+    "id": "Satu menara sampai ratusan lokasi per program",
+    "en": "One tower to hundreds of sites per programme"
+   },
+   "biaya": {
+    "id": "Contoh Ghana: 409 lokasi dihibridkan pada 2023 sampai 2024; biaya tidak diumumkan.",
+    "en": "Ghana example: 409 sites hybridised in 2023 to 2024; cost not published."
+   },
+   "manfaat": {
+    "id": "Sekitar 50.000 liter solar dihemat di Ghana sampai Juli 2025.",
+    "en": "About 50,000 litres of diesel saved in Ghana by July 2025."
+   },
+   "cocok_bila": {
+    "id": "Genset sudah ada dan biaya solarnya tinggi.",
+    "en": "A genset already exists and diesel is expensive."
+   },
+   "hindari_bila": {
+    "id": "Jaringan PLN andal dan murah sudah tersedia.",
+    "en": "A reliable, cheap grid is already there."
+   },
+   "perawatan": {
+    "id": "Pembersihan panel, servis genset, penggantian baterai berkala.",
+    "en": "Panel cleaning, genset service, periodic battery replacement."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s13",
+    "s8"
+   ]
+  },
+  {
+   "id": "bts-mikrohidro",
+   "nama": {
+    "id": "Menara bertenaga mikrohidro",
+    "en": "Micro-hydro powered tower"
+   },
+   "kegiatan": {
+    "id": "Layanan seluler di perbukitan",
+    "en": "Mobile service in hilly areas"
+   },
+   "teknologi": [
+    "hidro"
+   ],
+   "cara_kerja": {
+    "id": "Aliran sungai kecil memutar turbin yang memasok menara terus-menerus.",
+    "en": "A small stream drives a turbine that powers the tower continuously."
+   },
+   "skala": {
+    "id": "Satu lokasi Telkomsel di Sijunjung, Sumatera Barat",
+    "en": "One Telkomsel site in Sijunjung, West Sumatra"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Listrik tersedia siang malam tanpa baterai besar.",
+    "en": "Day and night supply without a large battery."
+   },
+   "cocok_bila": {
+    "id": "Ada aliran air sepanjang tahun dekat menara.",
+    "en": "Year-round water flow near the tower."
+   },
+   "hindari_bila": {
+    "id": "Sungai kering di kemarau atau sering banjir bandang.",
+    "en": "Streams that dry up or flash-flood."
+   },
+   "perawatan": {
+    "id": "Bersihkan saringan intake, cek turbin dan generator.",
+    "en": "Clear intake screens, check turbine and generator."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": true,
+   "sumber": [
+    "s9"
+   ]
+  },
+  {
+   "id": "hemat-daya-radio",
+   "nama": {
+    "id": "Penghematan daya jaringan radio",
+    "en": "Radio access network power saving"
+   },
+   "kegiatan": {
+    "id": "Operasi BTS harian",
+    "en": "Daily BTS operation"
+   },
+   "teknologi": [
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Perangkat radio menyesuaikan daya dengan lalu lintas, misalnya mengurangi daya saat jam sepi.",
+    "en": "Radio gear adjusts power to traffic, for example dialling down in quiet hours."
+   },
+   "skala": {
+    "id": "Seluruh jaringan operator",
+    "en": "Across an operator network"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Listrik turun tanpa membangun pembangkit baru; diterapkan Telkomsel sejak 2023.",
+    "en": "Less electricity without new generation; applied by Telkomsel since 2023."
+   },
+   "cocok_bila": {
+    "id": "Perangkat mendukung fitur hemat daya.",
+    "en": "Equipment supports power saving features."
+   },
+   "hindari_bila": {
+    "id": "Menara tunggal penjangkau darurat yang tidak boleh turun kapasitas.",
+    "en": "Sole emergency coverage towers that cannot lose capacity."
+   },
+   "perawatan": {
+    "id": "Atur ulang ambang lewat pusat kendali jaringan.",
+    "en": "Tune thresholds from the network operation centre."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s10"
+   ]
+  },
+  {
+   "id": "surya-pusat-data",
+   "nama": {
+    "id": "Surya di atap dan lahan pusat data",
+    "en": "On-site solar at data centres"
+   },
+   "kegiatan": {
+    "id": "Kampus pusat data",
+    "en": "Data centre campuses"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Panel di lokasi memasok sebagian beban; sisanya dari jaringan PLN.",
+    "en": "On-site panels supply part of the load; the grid covers the rest."
+   },
+   "skala": {
+    "id": "Karawang: gedung H2-02 didukung surya; pembangkit suryanya disebut dapat mencapai 30 MW di lahan 30 ha",
+    "en": "Karawang: the H2-02 building has solar support; its solar facilities are stated to reach up to 30 MW on 30 ha"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Mengurangi pembelian listrik jaringan pada siang hari.",
+    "en": "Cuts daytime grid purchases."
+   },
+   "cocok_bila": {
+    "id": "Ada atap atau lahan luas di kawasan yang sama.",
+    "en": "Spare roof or land on the same site."
+   },
+   "hindari_bila": {
+    "id": "Mengharapkan surya atap memenuhi seluruh beban.",
+    "en": "Expecting rooftop solar to meet the whole load."
+   },
+   "perawatan": {
+    "id": "Bersihkan panel, periksa inverter.",
+    "en": "Clean panels, inspect inverters."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s6"
+   ]
+  },
+  {
+   "id": "rec-pusat-data",
+   "nama": {
+    "id": "Sertifikat energi terbarukan dari PLN",
+    "en": "Renewable energy certificates from PLN"
+   },
+   "kegiatan": {
+    "id": "Pusat data dan operator tanpa lahan pembangkit",
+    "en": "Data centres and operators without generation land"
+   },
+   "teknologi": [
+    "panas-bumi",
+    "hidro"
+   ],
+   "cara_kerja": {
+    "id": "Pengguna membeli sertifikat atas listrik pembangkit terbarukan sebagai klaim pemakaian; listrik fisik tetap dari jaringan.",
+    "en": "The user buys certificates for renewable generation as a consumption claim; physical power still comes from the grid."
+   },
+   "skala": {
+    "id": "EDGE1 Jakarta mengklaim 100%",
+    "en": "EDGE1 Jakarta claims 100%"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Cepat dijalankan tanpa bangun pembangkit.",
+    "en": "Quick to adopt without building plants."
+   },
+   "cocok_bila": {
+    "id": "Butuh klaim terbarukan sekarang sambil menyiapkan pasokan langsung.",
+    "en": "Need a renewable claim now while arranging direct supply."
+   },
+   "hindari_bila": {
+    "id": "Dijadikan satu-satunya langkah; IESR meminta porsi energi terbarukan langsung.",
+    "en": "Treated as the only measure; IESR asks for a direct renewable share."
+   },
+   "perawatan": {
+    "id": "Perbarui pembelian tiap periode dan audit klaim.",
+    "en": "Renew purchases each period and audit claims."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s7",
+    "s16",
+    "s10",
+    "s20"
+   ]
+  },
+  {
+   "id": "pendingin-cair",
+   "nama": {
+    "id": "Pendinginan cair atau evaporatif berbasis membran",
+    "en": "Membrane-based liquid or evaporative cooling"
+   },
+   "kegiatan": {
+    "id": "Pendinginan ruang server",
+    "en": "Server hall cooling"
+   },
+   "teknologi": [
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Panas server dipindahkan lewat cairan dan penguapan terkendali sehingga kompresor lebih jarang bekerja.",
+    "en": "Server heat moves through liquid and controlled evaporation so compressors work less."
+   },
+   "skala": {
+    "id": "EDGE2 Jakarta, rancangan PUE 1,27",
+    "en": "EDGE2 Jakarta, design PUE 1.27"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "PUE rancangan lebih rendah daripada rata-rata dunia 1,55 yang disebut operator.",
+    "en": "Design PUE below the 1.55 world average the operator cites."
+   },
+   "cocok_bila": {
+    "id": "Beban panas tinggi dan pasokan air jelas.",
+    "en": "High heat density and secured water."
+   },
+   "hindari_bila": {
+    "id": "Daerah krisis air bila memakai sistem yang menguapkan banyak air.",
+    "en": "Water-stressed areas if the system evaporates much water."
+   },
+   "perawatan": {
+    "id": "Jaga kualitas air, cek membran dan pompa.",
+    "en": "Manage water quality, check membranes and pumps."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s7",
+    "s16"
+   ]
+  },
+  {
+   "id": "naik-suhu",
+   "nama": {
+    "id": "Menaikkan suhu ruang server bertahap",
+    "en": "Raising server room temperature in steps"
+   },
+   "kegiatan": {
+    "id": "Operasi pusat data dan ruang perangkat",
+    "en": "Data centre and equipment room operation"
+   },
+   "teknologi": [
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Titik setel suhu dinaikkan 1 C demi 1 C sambil memantau perangkat.",
+    "en": "Set points rise 1 C at a time while equipment is monitored."
+   },
+   "skala": {
+    "id": "Dari ruang server kecil sampai pusat data besar",
+    "en": "From small server rooms to large data centres"
+   },
+   "biaya": {
+    "id": "Hampir tanpa modal; perlu sensor dan pemantauan.",
+    "en": "Almost no capital; needs sensors and monitoring."
+   },
+   "manfaat": {
+    "id": "Hemat energi pendingin 2 sampai 5% per 1 C.",
+    "en": "2 to 5% cooling energy saved per 1 C."
+   },
+   "cocok_bila": {
+    "id": "Perangkat berizin suhu lebih tinggi dan aliran udara tertata.",
+    "en": "Equipment rated for higher temperatures and tidy airflow."
+   },
+   "hindari_bila": {
+    "id": "Perangkat lama sensitif panas atau tanpa pemantauan.",
+    "en": "Old heat-sensitive gear or no monitoring."
+   },
+   "perawatan": {
+    "id": "Pantau titik panas dan kelembapan.",
+    "en": "Watch hot spots and humidity."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": true,
+   "sumber": [
+    "s5"
+   ]
+  },
+  {
+   "id": "pd-panas-bumi",
+   "nama": {
+    "id": "Pusat data bertenaga panas bumi",
+    "en": "Geothermal-powered data centre"
+   },
+   "kegiatan": {
+    "id": "Komputasi yang butuh pasokan tetap",
+    "en": "Computing that needs firm supply"
+   },
+   "teknologi": [
+    "panas-bumi"
+   ],
+   "cara_kerja": {
+    "id": "Pusat data ditempatkan dekat lapangan panas bumi dan dipasok listrik yang menyala terus.",
+    "en": "A data centre sits near a geothermal field and takes round-the-clock power."
+   },
+   "skala": {
+    "id": "Rencana uji coba 5 MW dari Kamojang",
+    "en": "Planned 5 MW pilot from Kamojang"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Pasokan stabil tanpa bergantung pada cuaca.",
+    "en": "Firm supply independent of weather."
+   },
+   "cocok_bila": {
+    "id": "Dekat pembangkit panas bumi dan serat optik.",
+    "en": "Near geothermal plant and fibre."
+   },
+   "hindari_bila": {
+    "id": "Jauh dari serat optik atau pengguna yang butuh jeda sangat pendek.",
+    "en": "Far from fibre or latency-sensitive users."
+   },
+   "perawatan": {
+    "id": "Mengikuti perawatan pembangkit dan pusat data.",
+    "en": "Follows plant and data centre maintenance."
+   },
+   "kesiapan": "uji-coba",
+   "tepat_guna": false,
+   "sumber": [
+    "s18"
+   ]
+  },
+  {
+   "id": "cadangan-bencana",
+   "nama": {
+    "id": "Cadangan listrik menara untuk masa bencana",
+    "en": "Tower backup power for disasters"
+   },
+   "kegiatan": {
+    "id": "Menjaga sinyal saat jaringan PLN padam",
+    "en": "Keeping coverage during grid outages"
+   },
+   "teknologi": [
+    "penyimpanan",
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Menara prioritas diberi baterai lebih besar dan panel atau paket surya yang bisa dipindahkan, supaya tidak bergantung pada pengiriman solar saat jalan putus.",
+    "en": "Priority towers get larger batteries and panels or movable solar kits, so they do not depend on fuel delivery when roads are cut."
+   },
+   "skala": {
+    "id": "Menara prioritas di dekat posko, puskesmas, dan kantor pemerintah",
+    "en": "Priority towers near command posts, clinics and government offices"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Komunikasi darurat tetap hidup.",
+    "en": "Emergency communication stays up."
+   },
+   "cocok_bila": {
+    "id": "Daerah rawan banjir, gempa, atau longsor.",
+    "en": "Flood, quake or landslide-prone areas."
+   },
+   "hindari_bila": {
+    "id": "Panel atau baterai ditaruh di titik yang bisa terendam.",
+    "en": "Panels or batteries placed where they can flood."
+   },
+   "perawatan": {
+    "id": "Uji cadangan berkala dan isi ulang sebelum musim hujan.",
+    "en": "Test backup regularly and top up before the wet season."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s19",
+    "s12"
+   ]
+  },
+  {
+   "id": "surya-sewa",
+   "nama": {
+    "id": "Surya sebagai layanan di kantor sentral dan lokasi menara",
+    "en": "Solar as a service at exchanges and tower sites"
+   },
+   "kegiatan": {
+    "id": "Kantor, sentral, dan menara bersambungan PLN",
+    "en": "Grid-connected offices, exchanges and towers"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan"
+   ],
+   "cara_kerja": {
+    "id": "Penyedia membiayai, memasang, dan merawat; pengguna membayar listrik atau sewa bulanan.",
+    "en": "A provider finances, installs and maintains; the user pays for power or a monthly lease."
+   },
+   "skala": {
+    "id": "Gabungan banyak lokasi kecil agar layak dibiayai",
+    "en": "Many small sites aggregated to be financeable"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Tanpa belanja modal besar di awal.",
+    "en": "No large upfront capital."
+   },
+   "cocok_bila": {
+    "id": "Punya banyak lokasi dengan atap atau lahan.",
+    "en": "Many sites with roof or land."
+   },
+   "hindari_bila": {
+    "id": "Kontrak sewa lokasi lebih pendek daripada kontrak energi.",
+    "en": "Site lease shorter than the energy contract."
+   },
+   "perawatan": {
+    "id": "Ditanggung penyedia sesuai kontrak.",
+    "en": "Carried by the provider under contract."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s12"
+   ]
+  }
+ ],
+ "kasus": [
+  {
+   "id": "bakti-3t",
+   "nama": {
+    "id": "BTS surya dan hibrida BAKTI",
+    "en": "BAKTI solar and hybrid towers"
+   },
+   "lokasi": {
+    "id": "Wilayah 3T seluruh Indonesia, antara lain Anambas",
+    "en": "Remote regions nationwide, including Anambas"
+   },
+   "provinsi": null,
+   "negara": "id",
+   "tahun": 2024,
+   "kapasitas": {
+    "id": "4.716 menara surya atau hibrida",
+    "en": "4,716 solar or hybrid towers"
+   },
+   "hasil": {
+    "id": "Dari 4.879 BTS terbangun, 4.716 memakai surya atau hibrida surya dan genset.",
+    "en": "Of 4,879 towers built, 4,716 use solar or solar-genset hybrid."
+   },
+   "pelajaran": {
+    "id": "Surya sudah jadi pilihan baku untuk menara di luar jaringan.",
+    "en": "Solar is already the default for off-grid towers."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s8"
+   ]
+  },
+  {
+   "id": "telkom-surya",
+   "nama": {
+    "id": "BTS surya dan mikrohidro Telkom Group",
+    "en": "Telkom Group solar and micro-hydro towers"
+   },
+   "lokasi": {
+    "id": "Berbagai daerah; mikrohidro di Sijunjung",
+    "en": "Various regions; micro-hydro in Sijunjung"
+   },
+   "provinsi": null,
+   "negara": "id",
+   "tahun": 2024,
+   "kapasitas": {
+    "id": "274 BTS surya dan 1 mikrohidro",
+    "en": "274 solar BTS and 1 micro-hydro"
+   },
+   "hasil": {
+    "id": "Pada 2024 surya dan mikrohidro Telkomsel tercatat 9.559 GJ. Mitratel, anak usaha menara, mengganti genset dengan surya; 1,6% energinya (3.590 GJ) dari surya.",
+    "en": "In 2024 Telkomsel recorded 9,559 GJ from solar and micro-hydro. Mitratel, the tower subsidiary, is replacing gensets with solar; 1.6% of its energy (3,590 GJ) came from solar."
+   },
+   "pelajaran": {
+    "id": "Porsi surya masih kecil dibanding total energi, jadi efisiensi tetap penting.",
+    "en": "Solar is still a small share of total energy, so efficiency still matters."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s9"
+   ]
+  },
+  {
+   "id": "mitratel-menara",
+   "nama": {
+    "id": "Panel surya pada menara Mitratel",
+    "en": "Solar panels on Mitratel towers"
+   },
+   "lokasi": {
+    "id": "Sebagian besar di Maluku; juga Klungkung dan Brebes",
+    "en": "Mostly Maluku; also Klungkung and Brebes"
+   },
+   "provinsi": null,
+   "negara": "id",
+   "tahun": 2023,
+   "kapasitas": {
+    "id": "615 lokasi menara",
+    "en": "615 tower sites"
+   },
+   "hasil": {
+    "id": "Efisiensi biaya 15 sampai 20%.",
+    "en": "15 to 20% cost efficiency."
+   },
+   "pelajaran": {
+    "id": "Surya di lokasi menara bisa memangkas biaya listrik, juga di lokasi yang sudah bersambungan PLN dengan genset cadangan.",
+    "en": "Solar at tower sites can cut power costs, including at grid-connected sites that keep a backup genset."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s11"
+   ]
+  },
+  {
+   "id": "dci-karawang",
+   "nama": {
+    "id": "Pusat data DCI Karawang didukung surya",
+    "en": "Solar-supported DCI data centre in Karawang"
+   },
+   "lokasi": {
+    "id": "Karawang",
+    "en": "Karawang"
+   },
+   "provinsi": "Jawa Barat",
+   "negara": "id",
+   "tahun": 2023,
+   "kapasitas": {
+    "id": "Tenaga surya dapat mencapai 30 MW di lahan 30 ha",
+    "en": "Solar capacity can reach 30 MW on 30 ha"
+   },
+   "hasil": {
+    "id": "Diresmikan 22 Juni 2023 dengan dukungan tenaga surya.",
+    "en": "Opened on 22 June 2023 with solar support."
+   },
+   "pelajaran": {
+    "id": "Surya di lokasi memasok sebagian, bukan seluruh beban; porsinya perlu diumumkan.",
+    "en": "On-site solar covers part, not all, of the load; the share should be disclosed."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s6"
+   ]
+  },
+  {
+   "id": "edge-jakarta",
+   "nama": {
+    "id": "EDGE1 dan EDGE2 Jakarta",
+    "en": "EDGE1 and EDGE2 Jakarta"
+   },
+   "lokasi": {
+    "id": "Jakarta",
+    "en": "Jakarta"
+   },
+   "provinsi": "DKI Jakarta",
+   "negara": "id",
+   "tahun": 2023,
+   "kapasitas": null,
+   "hasil": {
+    "id": "EDGE1 memakai 100% sertifikat energi terbarukan PLN; EDGE2, saat diumumkan masih dibangun, dirancang memakai pendingin cair dengan PUE 1,27.",
+    "en": "EDGE1 uses 100% PLN renewable certificates; EDGE2, still under construction when announced, was designed with liquid cooling and a PUE of 1.27."
+   },
+   "pelajaran": {
+    "id": "Sertifikat dan efisiensi pendingin bisa jalan bersamaan; PUE rancangan perlu dibuktikan saat operasi.",
+    "en": "Certificates and cooling efficiency can go together; design PUE needs proof in operation."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s7"
+   ]
+  },
+  {
+   "id": "bdx-jatiluhur",
+   "nama": {
+    "id": "Pusat data AI BDx Jatiluhur dihentikan sementara",
+    "en": "BDx Jatiluhur AI data centre suspended"
+   },
+   "lokasi": {
+    "id": "Jatiluhur, Purwakarta",
+    "en": "Jatiluhur, Purwakarta"
+   },
+   "provinsi": "Jawa Barat",
+   "negara": "id",
+   "tahun": 2026,
+   "kapasitas": {
+    "id": "Sampai 640 MW",
+    "en": "Up to 640 MW"
+   },
+   "hasil": {
+    "id": "Dihentikan sementara oleh pemerintah provinsi karena belum punya Amdal dan persetujuan bangunan; kebutuhan air awal 6.000 m3 per hari.",
+    "en": "Halted by the provincial government for lacking environmental assessment and building approval; initial water need 6,000 m3 a day."
+   },
+   "pelajaran": {
+    "id": "Izin lingkungan, air, dan sumber listrik harus beres sebelum konstruksi.",
+    "en": "Environmental permits, water and power must be settled before construction."
+   },
+   "status": "berhenti",
+   "proyek_id": null,
+   "sumber": [
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "id": "aceh-bts-banjir",
+   "nama": {
+    "id": "Menara seluler padam saat banjir Sumatera",
+    "en": "Cell towers down in the Sumatra floods"
+   },
+   "lokasi": {
+    "id": "Aceh, dibandingkan Sumatera Utara dan Sumatera Barat",
+    "en": "Aceh, compared with North and West Sumatra"
+   },
+   "provinsi": "Aceh",
+   "negara": "id",
+   "tahun": 2025,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Hanya 1.127 dari 3.414 BTS di Aceh normal pada saat pelaporan karena listrik padam; Sumut 9.292 dari 9.612.",
+    "en": "Only 1,127 of 3,414 towers in Aceh were normal at reporting time due to power outage; North Sumatra 9,292 of 9,612."
+   },
+   "pelajaran": {
+    "id": "Sinyal ikut jatuh bila cadangan listrik menara tidak cukup untuk padam panjang.",
+    "en": "Coverage falls when tower backup cannot last through long outages."
+   },
+   "status": "selesai",
+   "proyek_id": null,
+   "sumber": [
+    "s19"
+   ]
+  },
+  {
+   "id": "ghana-helios",
+   "nama": {
+    "id": "Hibridisasi surya menara Helios Towers",
+    "en": "Helios Towers solar hybridisation"
+   },
+   "lokasi": {
+    "id": "Ghana",
+    "en": "Ghana"
+   },
+   "provinsi": null,
+   "negara": "gh",
+   "tahun": 2024,
+   "kapasitas": {
+    "id": "409 lokasi menara",
+    "en": "409 tower sites"
+   },
+   "hasil": {
+    "id": "1,47 GWh sampai Juli 2025 dan sekitar 50.000 liter solar dihemat; produksi mingguan naik 27% setelah perawatan.",
+    "en": "1.47 GWh by July 2025 and about 50,000 litres of diesel saved; weekly output up 27% after maintenance."
+   },
+   "pelajaran": {
+    "id": "Perawatan rutin menentukan hasil, bukan hanya pemasangan.",
+    "en": "Routine maintenance, not installation alone, decides results."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s13"
+   ]
+  },
+  {
+   "id": "sg-suhu",
+   "nama": {
+    "id": "Menaikkan suhu pusat data tropis di Singapura",
+    "en": "Raising tropical data centre temperatures in Singapore"
+   },
+   "lokasi": {
+    "id": "Singapura",
+    "en": "Singapore"
+   },
+   "provinsi": null,
+   "negara": "sg",
+   "tahun": 2023,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Selama empat bulan sampai Oktober 2023 operator menaikkan titik setel 1 C demi 1 C; suhu ruang server naik 2 C, dengan sasaran akhir 26 C atau lebih.",
+    "en": "Over four months to October 2023 an operator raised set points in 1 C steps; the data hall temperature rose by 2 C, aiming eventually for 26 C or more."
+   },
+   "pelajaran": {
+    "id": "Penghematan pendingin bisa didapat tanpa alat baru bila bertahap dan dipantau.",
+    "en": "Cooling savings are possible without new equipment if done gradually and monitored."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s5"
+   ]
+  }
+ ],
+ "potensi": [
+  {
+   "nama": {
+    "id": "Kebutuhan pusat data 2030 yang bisa dipenuhi surya dan bayu lewat jaringan",
+    "en": "2030 data centre demand that wind and solar could meet through the grid"
+   },
+   "nilai": 7.8,
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year"
+   },
+   "dasar": {
+    "id": "Hitungan: 26 TWh x 30%. Asumsi: porsi 30% yang dihitung Ember untuk ASEAN tanpa baterai berlaku sama untuk Indonesia; kenyataannya bisa lebih rendah.",
+    "en": "Calculation: 26 TWh x 30%. Assumption: Ember's ASEAN-wide 30% without batteries applies to Indonesia; it may be lower."
+   },
+   "bukti": "hitungan",
+   "sumber": [
+    "s1"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Energi terbarukan langsung untuk pusat data bila usulan 35% diterapkan",
+    "en": "Direct renewables for data centres if the 35% proposal applied"
+   },
+   "nilai": 9.1,
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year"
+   },
+   "dasar": {
+    "id": "Hitungan: 26 TWh x 35%. Asumsi: proyeksi Ember 2030 tepat dan usulan IESR (minimal 35% langsung pada 2030) berlaku untuk semua pusat data.",
+    "en": "Calculation: 26 TWh x 35%. Assumption: Ember's 2030 projection holds and IESR's proposal (at least 35% direct by 2030) applies to all data centres."
+   },
+   "bukti": "hitungan",
+   "sumber": [
+    "s1",
+    "s16"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perkiraan batas bawah kapasitas panel pada menara BAKTI",
+    "en": "Lower-bound estimate of panel capacity on BAKTI towers"
+   },
+   "nilai": 3.5,
+   "satuan": {
+    "id": "MWp",
+    "en": "MWp"
+   },
+   "dasar": {
+    "id": "Hitungan: 4.716 lokasi x 0,75 kW = 3,5 MWp; batas atas 4.716 x 1,8 kW = 8,5 MWp. Asumsi: semua lokasi surya dan hibrida punya panel dalam rentang itu.",
+    "en": "Calculation: 4,716 sites x 0.75 kW = 3.5 MWp; upper bound 4,716 x 1.8 kW = 8.5 MWp. Assumption: all solar and hybrid sites have panels in that range."
+   },
+   "bukti": "hitungan",
+   "sumber": [
+    "s8"
+   ]
+  }
+ ],
+ "model_usaha": [
+  {
+   "nama": {
+    "id": "Perusahaan menara menjual listrik ke penyewa",
+    "en": "Tower company sells power to tenants"
+   },
+   "isi": {
+    "id": "Perusahaan menara memiliki dan merawat surya serta baterai, lalu menagih operator bersama sewa menara.",
+    "en": "The tower company owns and maintains solar and batteries and bills operators with the tower lease."
+   },
+   "contoh": {
+    "id": "Mitratel memasang surya di 615 lokasi.",
+    "en": "Mitratel has solar at 615 sites."
+   },
+   "sumber": [
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Energi sebagai layanan untuk gabungan lokasi",
+    "en": "Aggregated energy as a service"
+   },
+   "isi": {
+    "id": "Satu penyedia membiayai banyak lokasi kecil sekaligus dan dibayar per kWh atau per bulan.",
+    "en": "One provider finances many small sites and is paid per kWh or monthly."
+   },
+   "contoh": null,
+   "sumber": [
+    "s12"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pembelian sertifikat energi terbarukan",
+    "en": "Buying renewable certificates"
+   },
+   "isi": {
+    "id": "Pengguna membayar tambahan kepada PLN untuk klaim listrik terbarukan.",
+    "en": "Users pay PLN a premium for a renewable power claim."
+   },
+   "contoh": {
+    "id": "EDGE1 Jakarta dan Telkomsel.",
+    "en": "EDGE1 Jakarta and Telkomsel."
+   },
+   "sumber": [
+    "s7",
+    "s10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Program negara untuk wilayah 3T",
+    "en": "State programme for remote regions"
+   },
+   "isi": {
+    "id": "BAKTI membiayai pembangunan menara di daerah yang tidak menarik secara komersial, termasuk sumber listriknya.",
+    "en": "BAKTI funds towers where the commercial case is weak, including their power."
+   },
+   "contoh": {
+    "id": "4.879 BTS terbangun sampai September 2024.",
+    "en": "4,879 towers built by September 2024."
+   },
+   "sumber": [
+    "s8"
+   ]
+  }
+ ],
+ "regulasi": [
+  {
+   "id": "perpres-112-2022",
+   "guna": {
+    "id": "Dasar percepatan pembangkit terbarukan yang menentukan pasokan untuk pusat data.",
+    "en": "Basis for accelerating renewable plants that determine data centre supply."
+   }
+  },
+  {
+   "id": "permen-esdm-2-2024",
+   "guna": {
+    "id": "Aturan PLTS atap untuk kantor, sentral, dan pusat data yang tersambung PLN; ada kuota dan meter pintar.",
+    "en": "Rooftop solar rules for grid-connected offices, exchanges and data centres; quota and smart meter apply."
+   }
+  },
+  {
+   "id": "pp-33-2023",
+   "guna": {
+    "id": "Pengguna energi besar, termasuk gedung mulai 500 setara ton minyak per tahun, wajib manajemen energi.",
+    "en": "Large users, including buildings from 500 tonnes of oil equivalent a year, must manage energy."
+   }
+  },
+  {
+   "id": "permen-esdm-1-2026",
+   "guna": {
+    "id": "Mengatur usaha jasa konservasi energi untuk audit dan proyek efisiensi pendingin.",
+    "en": "Governs energy service companies for audits and cooling efficiency projects."
+   }
+  },
+  {
+   "id": "permen-esdm-11-2021",
+   "guna": {
+    "id": "Izin pembangkit untuk dipakai sendiri, relevan bagi menara dan pusat data.",
+    "en": "Licensing of own-use generation, relevant to towers and data centres."
+   }
+  },
+  {
+   "id": "pp-40-2025",
+   "guna": {
+    "id": "Arah kebijakan energi jangka panjang menuju emisi nol bersih 2060.",
+    "en": "Long-term energy policy direction toward net zero in 2060."
+   }
+  }
+ ],
+ "hambatan": [
+  {
+   "masalah": {
+    "id": "Pembelian listrik langsung dari pembangkit terbarukan di luar lokasi belum tersedia.",
+    "en": "Off-site direct renewable power purchase is not available."
+   },
+   "jalan_keluar": {
+    "id": "Gabungkan surya di lokasi, sertifikat PLN, dan usulan skema pasokan khusus bersama PLN.",
+    "en": "Combine on-site solar, PLN certificates, and a proposed dedicated supply scheme with PLN."
+   },
+   "sumber": [
+    "s12"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Air pendingin dan kapasitas jaringan untuk pusat data besar.",
+    "en": "Cooling water and grid capacity for large data centres."
+   },
+   "jalan_keluar": {
+    "id": "Kaji air dan jaringan sejak pemilihan lokasi, pakai pendingin tanpa penguapan atau sirkuit tertutup di daerah rawan air.",
+    "en": "Assess water and grid at site selection; use closed-loop or waterless cooling in water-stressed areas."
+   },
+   "sumber": [
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Listrik padam panjang mematikan menara saat bencana.",
+    "en": "Long outages knock out towers in disasters."
+   },
+   "jalan_keluar": {
+    "id": "Tetapkan daftar menara prioritas dengan cadangan lebih lama dan paket surya yang bisa dikirim.",
+    "en": "Define priority towers with longer backup and deployable solar kits."
+   },
+   "sumber": [
+    "s19"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Panel kotor dan baterai tak terpantau menurunkan hasil.",
+    "en": "Dirty panels and unmonitored batteries cut output."
+   },
+   "jalan_keluar": {
+    "id": "Masukkan jadwal pembersihan dan pemantauan jarak jauh ke kontrak.",
+    "en": "Write cleaning schedules and remote monitoring into contracts."
+   },
+   "sumber": [
+    "s13"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Pemasangan PLTS atap dibatasi kuota dan tanpa kompensasi ekspor.",
+    "en": "Rooftop solar faces quotas and no export credit."
+   },
+   "jalan_keluar": {
+    "id": "Rancang kapasitas sesuai beban siang dan tambah baterai bila perlu.",
+    "en": "Size to daytime load and add batteries where needed."
+   },
+   "sumber": [
+    "s21"
+   ]
+  }
+ ],
+ "langkah": [
+  {
+   "siapa": {
+    "id": "Operator dan perusahaan menara",
+    "en": "Operators and tower companies"
+   },
+   "isi": {
+    "id": "Data tiap lokasi: beban, jam padam, liter solar, dan akses; urutkan yang biaya solarnya paling tinggi.",
+    "en": "Record each site's load, outage hours, diesel litres and access; rank by diesel cost."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Perusahaan menara",
+    "en": "Tower companies"
+   },
+   "isi": {
+    "id": "Uji hibrida surya dan baterai di 10 lokasi termahal selama satu musim hujan dan satu kemarau sebelum diperluas.",
+    "en": "Pilot solar-battery hybrids at the 10 costliest sites over a wet and a dry season before scaling."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pengelola pusat data",
+    "en": "Data centre operators"
+   },
+   "isi": {
+    "id": "Ukur PUE dan air bulanan, lalu mulai dari yang murah: aliran udara dan titik setel suhu.",
+    "en": "Measure PUE and water monthly, then start cheap: airflow and temperature set points."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pengelola pusat data",
+    "en": "Data centre operators"
+   },
+   "isi": {
+    "id": "Susun rencana porsi energi terbarukan bertahap dan bicarakan pasokan dengan PLN sejak pemilihan lokasi.",
+    "en": "Plan a staged renewable share and discuss supply with PLN at site selection."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pemerintah daerah dan BPBD",
+    "en": "Local governments and disaster agencies"
+   },
+   "isi": {
+    "id": "Sepakati dengan operator daftar menara prioritas dan titik pengisian saat bencana.",
+    "en": "Agree with operators on priority towers and charging points for disasters."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Warga dan pengurus desa",
+    "en": "Residents and village officials"
+   },
+   "isi": {
+    "id": "Laporkan menara mati, jaga lokasi dari pencurian baterai, dan sediakan warga untuk perawatan ringan bila dikontrak.",
+    "en": "Report dead towers, guard batteries, and offer paid local upkeep where contracted."
+   }
+  }
+ ],
+ "sumber": {
+  "s1": {
+   "judul": "From AI to emissions: aligning ASEAN's digital growth with energy transition goals",
+   "penerbit": "Ember",
+   "tahun": 2025,
+   "url": "https://ember-energy.org/app/uploads/2025/05/Report-From-AI-to-emissions-ASEAN.pdf"
+  },
+  "s2": {
+   "judul": "Energy and AI: executive summary",
+   "penerbit": "International Energy Agency",
+   "tahun": 2025,
+   "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+  },
+  "s3": {
+   "judul": "Energy and AI: energy demand from AI",
+   "penerbit": "International Energy Agency",
+   "tahun": 2025,
+   "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+  },
+  "s4": {
+   "judul": "Energy and AI: energy supply for AI",
+   "penerbit": "International Energy Agency",
+   "tahun": 2025,
+   "url": "https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai"
+  },
+  "s5": {
+   "judul": "Green Data Centre Roadmap",
+   "penerbit": "Infocomm Media Development Authority Singapura",
+   "tahun": 2024,
+   "url": "https://www.imda.gov.sg/assets/c99c4fa7-8fe9-4082-9969-1e86f69375e4.pdf"
+  },
+  "s6": {
+   "judul": "DCI Indonesia and Salim Group inaugurate second data center in Karawang",
+   "penerbit": "DCI Indonesia",
+   "tahun": 2023,
+   "url": "https://dci-indonesia.com/news/dci-indonesia-and-salim-group-inaugurate-second-data-center-in-karawang-pioneering-the-first-solar-powered-data-center-in-indonesia"
+  },
+  "s7": {
+   "judul": "EDGE DC becomes the first operator in Indonesia to deploy 100% REC and StatePoint liquid cooling",
+   "penerbit": "Digital Edge",
+   "tahun": 2023,
+   "url": "https://id.digitaledgedc.com/esg/edge-dc-becomes-the-first-operator-in-indonesia-to-deploy-100-rec-and-statepoint-liquid-cooling-technology"
+  },
+  "s8": {
+   "judul": "Bangun tower BTS di wilayah 3T, dari mana sumber listriknya?",
+   "penerbit": "detikINET",
+   "tahun": 2024,
+   "url": "https://inet.detik.com/telecommunication/d-7644836/bangun-tower-bts-di-wilayah-3t-dari-mana-sumber-listriknya"
+  },
+  "s9": {
+   "judul": "Sustainability Report 2024",
+   "penerbit": "Telkom Indonesia",
+   "tahun": 2025,
+   "url": "https://www.telkom.co.id/minio/show/data/lampiran/1745313838938_original_SR%20Telkom%202024_Bahasa_lowres.pdf"
+  },
+  "s10": {
+   "judul": "Climate action",
+   "penerbit": "Telkomsel",
+   "tahun": 2025,
+   "url": "https://www.telkomsel.com/en/about-us/sustainability/protect-environment/climate-action"
+  },
+  "s11": {
+   "judul": "Mitratel hemat biaya hingga 20 persen dari pemakaian solar panel di BTS",
+   "penerbit": "Liputan6",
+   "tahun": 2023,
+   "url": "https://www.liputan6.com/saham/read/5235298/mitratel-hemat-biaya-hingga-20-persen-dari-pemakaian-solar-panel-di-bts"
+  },
+  "s12": {
+   "judul": "Renewable Energy for Mobile Networks in Asia",
+   "penerbit": "GSMA",
+   "tahun": 2026,
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2026/07/Renewable-Energy-for-Mobile-Networks-in-Asia.pdf"
+  },
+  "s13": {
+   "judul": "Decarbonising critical connectivity through solar hybridisation",
+   "penerbit": "MTN",
+   "tahun": 2026,
+   "url": "https://www.mtn.com/case-study/decarbonising-critical-connectivity-through-solar-hybridisation/"
+  },
+  "s14": {
+   "judul": "Data center BDx disetop sementara, IESR desak kajian lingkungan menyeluruh",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "url": "https://katadata.co.id/digital/teknologi/6abdfedc27c0f/data-center-bdx-disetop-sementara-iesr-desak-kajian-lingkungan-menyeluruh"
+  },
+  "s15": {
+   "judul": "Water concerns trigger suspension of Indonesia's West Java data centre project",
+   "penerbit": "Asia News Network",
+   "tahun": 2026,
+   "url": "https://asianews.network/water-concerns-triggers-suspension-of-indonesias-west-java-data-centre-project/"
+  },
+  "s16": {
+   "judul": "Data center di Jatiluhur disorot, IESR menilai perlu ada aturan khusus",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "url": "https://katadata.co.id/digital/teknologi/6abe0997bef5a/data-center-di-jatiluhur-disorot-iesr-menilai-perlu-ada-aturan-khusus"
+  },
+  "s17": {
+   "judul": "BP Batam, PLN sign deal to power city's second hyperscale data center",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "url": "https://www.thejakartapost.com/business/2026/04/20/bp-batam-pln-sign-deal-to-power-citys-second-hyperscale-data-center"
+  },
+  "s18": {
+   "judul": "Pertamina eyes first geothermal-powered green data center pilot in Indonesia",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2026,
+   "url": "https://www.thinkgeoenergy.com/pertamina-eyes-first-geothermal-powered-green-data-center-pilot-in-indonesia/"
+  },
+  "s19": {
+   "judul": "Menara internet di Sumut dan Sumbar hampir 100% pulih, Aceh terkendala listrik",
+   "penerbit": "Katadata",
+   "tahun": 2025,
+   "url": "https://katadata.co.id/digital/teknologi/693bbe4188cd2/menara-internet-di-sumut-dan-sumbar-hampir-100-pulih-aceh-terkendala-listrik/"
+  },
+  "s20": {
+   "judul": "10 pembangkit listrik pemasok Renewable Energy Certificate Indonesia",
+   "penerbit": "GoodStats",
+   "tahun": 2026,
+   "url": "https://data.goodstats.id/statistic/10-pembangkit-listrik-pemasok-renewable-energy-certificate-indonesia-puw54"
+  },
+  "s21": {
+   "judul": "Peraturan Menteri ESDM Nomor 2 Tahun 2024 tentang PLTS atap",
+   "penerbit": "JDIH BPK",
+   "tahun": 2024,
+   "url": "https://peraturan.bpk.go.id/Details/288519"
+  }
+ }
+}

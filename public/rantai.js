@@ -3,7 +3,8 @@ import { nanti, esc, hantuHtml, debounce, ikon } from "/inti/umum.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { kolomSvg, batangSvg as batangIh, tipHtml, tabel as tabelIh, n1 } from "/info_hijau.js";
-import { t, tanggal } from "/i18n.js";
+import { t, tanggal, bahasaData } from "/i18n.js";
+import { habisTkdn } from "/rantai_tkdn_habis.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import { PROV } from "/penerbit.js";
 import { namaBaku } from "/inti/nama_baku.js";
@@ -16,7 +17,9 @@ const KELAS = { lokal: "jm-an-b1", ekspor: "jm-an-b2", keduanya: "jm-an-b4" };
 const WARNA = { lokal: "--data1", ekspor: "--data3", keduanya: "--data4" };
 let d = null, dp = null, tek = "surya", fProv = "", fKomp = "", horizon = 3, urut = { k: "mwp", arah: -1 }, cari = new URLSearchParams(location.search).get("cari") || "", fPasar = "", fApamsi = "", fBin = null;
 let mPasar = "", mApamsi = "", sel = null, urutKota = { k: "mwp", arah: -1 };
-let halK = 1, hal = 1, balaiPer = 10, tkdnDat = null, popIdx = -1, daftarKini = [];
+let halK = 1, hal = 1, balaiPer = 10, popIdx = -1, daftarKini = [];
+let TK = {};
+const tk = (k, p = {}) => String(TK[bahasaData()]?.[k] ?? "").replace(/\{(\w+)\}/g, (_, n) => p[n] ?? "");
 let tkdn2 = null, fKat = "", cariS = "";
 /* katalog per produk (butir 62): tampilan per pabrikan atau per produk, dan saringan masa berlaku. Kedaluwarsa dihitung dari tanggal hari ini, bukan dari bendera saat data dibangun. */
 let tkMode = "pab", fStatus = "";
@@ -374,8 +377,10 @@ async function bukaPop(i) {
     dlg.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") bukaPop(popIdx - 1); else if (e.key === "ArrowRight") bukaPop(popIdx + 1); });
     document.body.append(dlg);
   }
-  if (!tkdnDat) { try { tkdnDat = await muatData("tkdn.json"); } catch (e) { tkdnDat = { baris: [] }; } }
-  const x = daftarKini[i], sert = tkdnDat.baris.filter((r) => r.produsen_org_id === x.org_id || r.produsen_org_id === x.id);
+  const x = daftarKini[i], milik = (id) => !!id && (id === x.org_id || id === x.id);
+  let sert = tkdn2.baris.filter((r) => milik(r.pabrikan_org_id));
+  // Sebagian pabrikan hanya ada di daftar lama (tkdn.json): dimuat saat dibutuhkan saja.
+  if (!sert.length) { sert = ((await muatData("tkdn.json").catch(() => null))?.baris ?? []).filter((r) => milik(r.produsen_org_id)); if (popIdx !== i) return; }
   const fakta = [[t("rt.col.mwp"), x.mwp == null ? "-" : num(x.mwp)], [t("rt.col.tkdn"), tkdnPil(x.tkdn)], ...(x.bmp != null ? [[t("rt.col.bmp"), esc(num(x.bmp, 1))]] : []), [t("rt.col.daerah"), daerahHtml(x)]];
   dlg.innerHTML = `<header class="jm-rt-pop-h">${logoHtml(x, "jm-rt-lgb")}<div class="jm-rt-pop-j"><h2>${esc(x.nama)}</h2><p>${daerahHtml(x)}</p><p class="jm-rt-pop-pil">${x.pasar ? pasarPil(x.pasar) : ""}${tek === "surya" ? `<span class="jm-pil ${x.apamsi ? "jm-pil-ok" : "jm-an-pasar"}">APAMSI: ${esc(x.apamsi ? t("rt.ya") : t("rt.tidak"))}</span>` : ""}</p></div><button type="button" class="jm-rt-x" data-pop="tutup" aria-label="${esc(t("jm.tutup"))}">${ikon("silang", 18)}</button></header>
     <div class="jm-rt-pop-bd"><div><h3>${esc(t("rt.pop.komp"))}</h3><p class="jm-rt-pilcelah">${x.komp.map((k) => `<span class="jm-pil jm-an-pasar">${esc(t("rt.komp." + k))}</span>`).join("")}</p>
@@ -510,6 +515,7 @@ function pasang() {
 async function mulai() {
   $("kartu").innerHTML = hantuHtml(2);
   try { [d, dp] = await Promise.all([muatData("rantai_plts.json"), muatData("rantai_pasok.json")]); tkdn2 = await muatData("tkdn_produk.json").catch(() => ({ baris: [], sumber: [], meta: {} })); } catch (e) { tampilGalat($("kartu"), mulai); return; }
+  TK = await muatData("teks_tkdn.json").catch(() => ({}));
   /* butir program 100 GW: bawaan = tahun target dikurangi tahun peluncuran (surya_modul), bukan angka tetap */
   const sm = await muatData("surya_modul.json").catch(() => null), pr = sm?.program;
   horizon = pr?.target?.tahun_selesai - Number(pr?.peluncuran?.tanggal?.slice(0, 4)) || horizon;
@@ -523,7 +529,7 @@ mulai();
 /* ---------- C3: pasokan vs kebutuhan RUPTL, TKDN per kategori, sertifikat TKDN (data/tkdn_produk.json) ---------- */
 const KAT = { modul: "surya", baterai: "penyimpanan", inverter: "elektrifikasi", kabel: "jaringan", trafo: "industri", struktur: "efisiensi", turbin: "bayu" };
 const UMUM = new Set(["kabel", "trafo", "struktur"]); // dipakai lintas sektor, bukan khusus energi (EST: penggolongan kami)
-const pilKat = (k) => `<span class="jm-pil-tek rt2-c-${esc(k)}">${ikonTek(KAT[k])}${esc(t("rt2.kat." + k))}</span>`;
+const pilKatHtml = (k) => `<span class="jm-pil-tek rt2-c-${esc(k)}">${ikonTek(KAT[k])}${esc(t("rt2.kat." + k))}</span>`;
 const pilUmum = (k) => (UMUM.has(k) ? `<span class="jm-pil-tek rt2-umum" title="${esc(t("rt2.umum_cat"))}">${ikon("info", 14)}${esc(t("rt2.umum"))}</span>` : "");
 const srcTkdn = () => sumberLipat((tkdn2.sumber || []).map((s) => ({ sumber: s.judul, tanggal: s.tanggal_akses, url: s.url })), "");
 const ubin2 = (ik, nilai, satuan, label) => `<div class="rt2-ub"><span class="jm-kpi-ik">${ikon(ik, 20)}</span><div><b>${esc(nilai)}${satuan ? `<span>${esc(satuan)}</span>` : ""}</b><small>${esc(label)}</small></div></div>`;
@@ -545,7 +551,7 @@ function rt2Pasok() {
 
 function statKat() {
   const m = new Map();
-  for (const r of tkdn2.baris) { const o = m.get(r.kategori) || { k: r.kategori, n: 0, aktif: 0, tk: [], pab: new Set() }; o.n++; if (r.aktif) o.aktif++; if (r.tkdn_persen != null) o.tk.push(r.tkdn_persen); o.pab.add(r.pabrikan_org_id || r.pabrikan); m.set(r.kategori, o); }
+  for (const r of tkdn2.baris) { const o = m.get(r.kategori) || { k: r.kategori, n: 0, aktif: 0, tk: [], pab: new Set() }; o.n++; if (!lewat(r)) o.aktif++; if (r.tkdn_persen != null) o.tk.push(r.tkdn_persen); o.pab.add(r.pabrikan_org_id || r.pabrikan); m.set(r.kategori, o); }
   return [...m.values()].map((o) => ({ ...o, rata: o.tk.length ? o.tk.reduce((a, v) => a + v, 0) / o.tk.length : 0, maks: o.tk.length ? Math.max(...o.tk) : 0 })).sort((a, b) => b.rata - a.rata);
 }
 
@@ -559,11 +565,34 @@ function rt2Sisa() {
   akar.innerHTML =
     exHtml({ id: "h-kat", ikon: "tingkat", topik: t("rt2.ey.kat"), judulHtml: hlHtml("rt2.t.kat", t("rt2.kat." + top.k), { v: n1(top.rata, 1) }) + " " + pil("an.est"), subHtml: esc(t("rt2.s.kat")), aksiHtml: aksiHtml({ csv: false }), tingkat: "h2",
       isiHtml: `<div class="ih-bagan" id="rt2-g-kat"></div><p class="jm-bantu">${esc(t("rt2.cat.kat"))}</p>${srcTkdn()}` }) +
+    habisHtml() +
     exHtml({ id: "h-sert", ikon: "tabel", topik: t("rt2.ey.sert"), judulHtml: hlHtml("rt2.t.sert", num(tkdn2.baris.length), { n: num(pab) }), subHtml: esc(t("rt2.s.sert")), aksiHtml: aksiHtml({ csv: true }), tingkat: "h2",
       isiHtml: `${modeHtml}${filterHtml}<div id="rt2-tabel" class="ih-tabel"></div><p class="jm-bantu">${esc(t("rt2.cat.sert"))}</p>${srcTkdn()}` });
   const gk = $("rt2-g-kat"); gk.innerHTML = batangIh({ baris, seri: S.map((o) => ({ k: o.k, kelas: "rt2-c-" + o.k })), satuan: "%", el: gk, d: 1, label: t("rt2.s.kat"), ref: { nilai: 40, label: t("rt.tk.batas") } });
+  habisGambar();
   $("rt2-cari").value = cariS;
   rt2Tabel();
+}
+
+/* kalender habisnya sertifikat: batang per kuartal menurut kategori dan pabrikan yang habis dalam 6 bulan */
+function habisHtml() {
+  const h = habisTkdn(tkdn2.baris, HARI_INI);
+  if (!TK.id) return "";
+  const per = new Map(); for (const r of h.segera) per.set(r.kategori, (per.get(r.kategori) || 0) + 1);
+  const top = [...per].sort((a, b) => b[1] - a[1])[0], nama = (c) => tk("tk.kuartal", c);
+  return exHtml({ id: "h-habis", ikon: "kalender", topik: tk("tk.ey"), judulHtml: esc(top ? tk("tk.j", { n: num(h.segera.length), tgl: tanggal(h.batas), k: num(top[1]), kat: t("rt2.kat." + top[0]).toLowerCase() }) : tk("tk.j0", { tgl: tanggal(h.batas) })), subHtml: esc(tk("tk.s", { a: nama(h.kolom[0]), b: nama(h.kolom.at(-1)), l: num(h.lewat) })), tingkat: "h2",
+    isiHtml: `<div class="ih-bagan" id="rt2-g-habis"></div><p class="rt2-pils">${Object.keys(KAT).map((k) => pilKatHtml(k)).join("")}</p><h3>${esc(tk("tk.daftar"))}</h3><div id="rt2-t-habis" class="ih-tabel"></div><p class="jm-bantu">${esc(tk("tk.sumber", { t: tanggal(tkdn2.meta?.diperbarui || tkdn2.dibangun_pada) }))}</p>${srcTkdn()}` });
+}
+function habisGambar() {
+  const el = $("rt2-g-habis"); if (!el) return;
+  const h = habisTkdn(tkdn2.baris, HARI_INI), seri = Object.keys(KAT).map((k) => ({ k, kelas: "rt2-c-" + k }));
+  el.innerHTML = kolomSvg({ el, seri, satuan: tk("tk.satuan"), label: tk("tk.ey"), kategori: h.kolom.map((c) => { const label = tk("tk.kuartal", c), rinci = seri.filter((s) => c.n[s.k]).map((s) => `${t("rt2.kat." + s.k)} ${num(c.n[s.k])}`).join(", "); return { label, tip: `${label}: ${rinci || "0"}`, nilai: c.n }; }) });
+  tabelIh($("rt2-t-habis"), { satuan: "rt2.u.pabrikan", per: 10, urutAwal: 3, menurun: false, kolom: [
+    { label: tk("tk.pabrikan"), v: (r) => r.nama, f: (r) => (r.id ? `<a href="/o/${esc(r.id)}">${esc(r.nama)}</a>` : esc(r.nama)) },
+    { label: tk("tk.kat"), v: (r) => r.kat.size, f: (r) => `<span class="rt2-pils">${[...r.kat].map((k) => pilKatHtml(k)).join("")}</span>` },
+    { label: tk("tk.n"), num: true, v: (r) => r.n, f: (r) => esc(num(r.n)) },
+    { label: tk("tk.awal"), num: true, v: (r) => r.awal, f: (r) => esc(tanggal(r.awal)) },
+  ], baris: kelompokPab(h.segera) });
 }
 
 /* satu baris per pabrikan (varian penulisan nama disatukan), bukan per sertifikat */
@@ -572,9 +601,10 @@ function kelompokPab(B) {
   const m = new Map();
   for (const r of B) {
     const k = r.pabrikan_org_id || kunciPab(r.pabrikan), o = m.get(k) || { nama: namaBaku(r.pabrikan).nama, id: r.pabrikan_org_id, n: 0, aktif: 0, kat: new Set(), tk: null, sd: "", lok: "", produk: [] };
-    o.id = o.id || r.pabrikan_org_id; o.n++; if (r.aktif) o.aktif++; o.kat.add(r.kategori);
+    o.id = o.id || r.pabrikan_org_id; o.n++; if (!lewat(r)) o.aktif++; o.kat.add(r.kategori);
     if (r.tkdn_persen != null && (o.tk == null || r.tkdn_persen > o.tk)) o.tk = r.tkdn_persen;
     if (r.berlaku_sampai && r.berlaku_sampai > o.sd) o.sd = r.berlaku_sampai;
+    if (r.berlaku_sampai && (!o.awal || r.berlaku_sampai < o.awal)) o.awal = r.berlaku_sampai;
     if (!o.lok) o.lok = [r.lokasi, r.provinsi].filter(Boolean).join(", ");
     if (!o.produk.includes(r.produk)) o.produk.push(r.produk);
     m.set(k, o);
@@ -589,7 +619,7 @@ function rt2Tabel() {
     return tabelIh($("rt2-tabel"), { satuan: "rt2.u.sertifikat", per: 10, urutAwal: 3, kolom: [
       { label: t("rt2.c.produk"), v: (r) => r.produk, f: (r) => `<span class="rt2-prod"><b>${esc(r.produk || t("rt2.tanpa_produk"))}</b>${r.merk || r.tipe ? `<small>${esc([r.merk, r.tipe].filter(Boolean).join(" "))}</small>` : ""}</span>` },
       { label: t("rt2.c.pabrikan"), v: (r) => r.pabrikan, f: (r) => { const isi = `<span class="jm-id"><b>${esc(namaBaku(r.pabrikan).nama)}</b><small>${esc([r.lokasi, r.provinsi].filter(Boolean).join(", ") || "-")}</small></span>`; return r.pabrikan_org_id ? `<a class="jm-an-nama" href="/o/${esc(r.pabrikan_org_id)}">${isi}</a>` : `<span class="jm-an-nama">${isi}</span>`; } },
-      { label: t("rt2.c.kat"), v: (r) => t("rt2.kat." + r.kategori), f: (r) => `<span class="rt2-pils">${pilKat(r.kategori)}</span>` },
+      { label: t("rt2.c.kat"), v: (r) => t("rt2.kat." + r.kategori), f: (r) => `<span class="rt2-pils">${pilKatHtml(r.kategori)}</span>` },
       { label: t("rt.col.tkdn"), num: true, v: (r) => r.tkdn_persen, f: (r) => (r.tkdn_persen == null ? "-" : `<span class="rt2-nilai${r.tkdn_persen >= 40 ? " rt2-ok" : ""}">${esc(n1(r.tkdn_persen, 2))}</span>`) },
       { label: t("rt2.c.sampai"), num: true, v: (r) => r.berlaku_sampai, f: (r) => (r.berlaku_sampai ? esc(tanggal(r.berlaku_sampai)) : "-") },
       { label: t("rt2.c.status"), v: (r) => (lewat(r) ? 0 : 1), f: (r) => { const l = lewat(r); return `<span class="jm-pil ${l ? "jm-pil-bad" : "jm-pil-ok"}">${ikon(l ? "silang" : "centang", 14)}${esc(t(l ? "rt2.lewat" : "rt2.aktif"))}</span>`; } },
@@ -601,7 +631,7 @@ function rt2Tabel() {
   tabelIh($("rt2-tabel"), { satuan: "rt2.u.pabrikan", per: 10, urutAwal: 3, kolom: [
     { label: t("rt.col.nama"), v: (r) => r.nama, f: (r) => { const lg = logoHtml({ id: r.id, nama: r.nama, logo: r.id }), isi = `${lg}<span class="jm-id"><b>${esc(r.nama)}</b><small>${esc(r.lok || "-")}</small></span>`; return r.id ? `<a class="jm-an-nama" href="/o/${esc(r.id)}">${isi}</a>` : `<span class="jm-an-nama">${isi}</span>`; } },
     { label: t("rt2.c.produk"), v: (r) => r.produk[0], f: (r) => `<span class="rt2-prod"><b>${esc(r.produk[0])}</b>${r.produk.length > 1 ? `<small>${esc(t("rt2.lain", { n: r.produk.length - 1 }))}</small>` : ""}</span>` },
-    { label: t("rt2.c.kat"), v: (r) => r.kat.size, f: (r) => `<span class="rt2-pils">${[...r.kat].map((k) => pilKat(k)).join("")}</span>` },
+    { label: t("rt2.c.kat"), v: (r) => r.kat.size, f: (r) => `<span class="rt2-pils">${[...r.kat].map((k) => pilKatHtml(k)).join("")}</span>` },
     { label: t("rt2.c.jumlah"), num: true, v: (r) => r.n, f: (r) => esc(num(r.n)) },
     { label: t("rt.col.tkdn"), num: true, v: (r) => r.tk, f: (r) => (r.tk == null ? "-" : `<span class="rt2-nilai${r.tk >= 40 ? " rt2-ok" : ""}">${esc(n1(r.tk, 2))}</span>`) },
     { label: t("rt2.c.sampai"), num: true, v: (r) => r.sd, f: (r) => (r.sd ? esc(tanggal(r.sd)) : "-") },

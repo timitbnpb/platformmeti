@@ -21,10 +21,10 @@ test('pembanding: investasi publik memisah EBT dan non-EBT; bauran memilih tahun
   const b = bangunBauran(parseCsv('country,year,iso_code,renewables_share_elec\nChina,2023,CHN,30\nChina,2024,CHN,33'));
   assert.equal(b.CHN.tahun_terbaru, 2024); assert.equal(b.CHN.persen_terbaru.ebt_total, 33);
 });
-test('pembanding: berkas terbangun konsisten (12 negara, iso2 unik, tautan lelang tertaut, bukti sah)', () => {
+test('pembanding: berkas terbangun konsisten (16 negara, iso2 unik, tautan lelang tertaut, bukti sah)', () => {
   const d = J('public/data/global/negara_pembanding.json'), l = J('public/data/global/lelang_dunia.json');
-  assert.equal(d.baris.length, 12); assert.equal(new Set(d.baris.map((b) => b.iso2)).size, 12);
-  for (const n of ['VN', 'PH', 'TH', 'MY', 'IN', 'CN', 'AU', 'BR', 'ZA', 'CL', 'SA', 'ID']) assert.ok(d.baris.some((b) => b.iso2 === n), n);
+  assert.equal(d.baris.length, 16); assert.equal(new Set(d.baris.map((b) => b.iso2)).size, 16);
+  for (const n of ['VN', 'PH', 'TH', 'MY', 'IN', 'CN', 'AU', 'BR', 'ZA', 'CL', 'SA', 'ID', 'JP', 'KR', 'US', 'DE']) assert.ok(d.baris.some((b) => b.iso2 === n), n);
   const idL = new Set(l.baris.map((b) => b.id)); assert.equal(idL.size, l.baris.length);
   for (const b of d.baris) { for (const id of b.lelang_ids) assert.ok(idL.has(id)); for (const t of [...b.target, ...b.skema, ...b.local_content]) { assert.match(t.sumber_url, /^https:\/\//); assert.ok(BUKTI.has(t.tingkat_bukti)); assert.match(t.tanggal, TGL); } }
   for (const x of l.baris) { assert.ok(d.baris.some((b) => b.iso2 === x.iso2), x.id); assert.match(x.sumber_url, /^https:\/\//); assert.ok(BUKTI.has(x.tingkat_bukti)); assert.match(x.tanggal, TGL); }

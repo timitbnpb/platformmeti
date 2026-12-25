@@ -1,6 +1,7 @@
 // public/data/kelistrikan.json: 38 provinsi. Tanpa jaringan; tanggal dari masukan.
 // Masukan: data/strategis/kelistrikan_2024.json (Statistik Ketenagalistrikan 2024: Tabel 7, 37, 42, 38) + public/data/wilayah.json (penduduk, PDRB, kapasitas).
 //   node scripts/pipa/data_kelistrikan.mjs <tgl>
+import { pertahankanDiperbarui } from './transaksi.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +10,7 @@ const baca = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const URL_STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
 export const SUMBER = [
   { id: 'stat-ketenagalistrikan-2024', judul: 'Statistik Ketenagalistrikan Tahun 2024 (Tabel 7, 22, 37, 38, 42)', penerbit: 'Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM', tahun: 2024, url: URL_STAT },
-  { id: 'wilayah-json', judul: 'Penduduk dan PDRB provinsi (data wilayah METI; Wikipedia id mengutip BPS)', penerbit: 'METI Network (via Wikipedia, sumber asli BPS)', tahun: 2025, url: '/data/wilayah.json' },
+  { id: 'wilayah-json', judul: 'Penduduk dan PDRB provinsi 2025 (tabel BPS, dirangkum di data wilayah METI)', penerbit: 'Badan Pusat Statistik', tahun: 2025, url: '/data/wilayah.json' },
 ];
 export function bangun(seed, wilayah, tanggal) {
   const wp = new Map(); for (const g of seed.wilayah_pln) for (const p of g.provinsi) if (g.id !== 'batam') wp.set(p, g);
@@ -28,6 +29,7 @@ export function bangun(seed, wilayah, tanggal) {
       kapasitas_terpasang_mw: w?.listrik?.kapasitas_jenis_mw?.total ?? null, kapasitas_tahun: w?.listrik?.kapasitas_jenis_mw?.tahun ?? null,
       konsumsi_per_kapita_kwh_est: penjualan && penduduk ? Math.round((penjualan * 1e6) / penduduk) : null,
       sumber: { rasio_elektrifikasi: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.rasio }, penjualan_pelanggan: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.penjualan + '; ' + seed.halaman.pelanggan }, penduduk_pdrb: { sumber_id: 'wilayah-json', tahun: 2025 }, kapasitas: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: 'Tabel 22 hlm 22' } },
+      penerangan_bps: w?.penerangan ? { pln: w.penerangan.pln, non_pln: w.penerangan.non_pln, tanpa: w.penerangan.tanpa, tahun: w.penerangan.tahun, url: w.penerangan.url } : null,
       tingkat_bukti: 'resmi',
     };
   });
@@ -40,7 +42,7 @@ export function bangun(seed, wilayah, tanggal) {
       celah: [
         'Penjualan (GWh) dan pelanggan hanya terbit per wilayah PLN (Tabel 37 dan 42), sebagian gabungan beberapa provinsi; provinsi di wilayah gabungan bernilai null dan merujuk wilayah PLN-nya. Jumlah pelanggan dan penjualan tahun 2024 saja.',
         'Konsumsi per kapita resmi hanya nasional (1.411 kWh, 2024); angka provinsi di sini EST dari penjualan PLN per penduduk, hanya untuk wilayah PLN satu provinsi, dan lebih rendah dari konsumsi sebenarnya (tanpa non-PLN).',
-        'Penduduk dan PDRB berasal dari Wikipedia yang mengutip BPS (via pihak ketiga); angka belum diambil langsung dari BPS.',
+        'Penduduk dan PDRB 2025 dari tabel BPS; penduduk adalah jumlah enam kolom generasi pada tabel BPS 2025.',
         'Rasio elektrifikasi PLN Batam termasuk Kepulauan Riau; Kepulauan Riau digabung dengan Riau pada wilayah PLN.',
       ],
     },
@@ -49,6 +51,6 @@ export function bangun(seed, wilayah, tanggal) {
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tgl = process.argv[2] || process.env.TANGGAL_BANGUN; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('pakai: data_kelistrikan.mjs YYYY-MM-DD');
-  fs.writeFileSync(path.join(ROOT, 'public/data/kelistrikan.json'), JSON.stringify(bangun(baca('data/strategis/kelistrikan_2024.json'), baca('public/data/wilayah.json'), tgl)) + '\n');
+  fs.writeFileSync(path.join(ROOT, 'public/data/kelistrikan.json'), JSON.stringify(pertahankanDiperbarui(bangun(baca('data/strategis/kelistrikan_2024.json'), baca('public/data/wilayah.json'), tgl), baca('public/data/kelistrikan.json'))) + '\n');
   console.log('kelistrikan.json ok');
 }

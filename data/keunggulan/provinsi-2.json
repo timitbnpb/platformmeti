@@ -1,0 +1,1856 @@
+{
+ "provinsi": [
+  {
+   "kode": "18",
+   "nama": "Lampung",
+   "ringkas": {
+    "id": "Lampung menghasilkan 7,52 juta ton singkong pada 2025 (45,85% nasional) dan punya potensi panas bumi 1.732 MW dengan baru 229 MW terpasang. Hambatan utamanya pasokan listrik lokal sekitar 800 MW terhadap beban puncak 1.200 sampai 1.300 MW, serta harga singkong yang pernah jatuh di bawah biaya tanam.",
+    "en": "Lampung grew 7.52 million tonnes of cassava in 2025 (45.85% of the national total) and has 1,732 MW of geothermal potential with only 229 MW installed. The main constraints are about 800 MW of local supply against a 1,200 to 1,300 MW peak, and cassava prices that have fallen below growing cost."
+   },
+   "unggulan": [
+    "singkong",
+    "panas-bumi",
+    "tebu",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "singkong",
+     "isi": {
+      "id": "Produksi 2025 sebesar 7,52 juta ton, turun dari 7,91 juta ton pada 2024. Lahannya hampir 500 ribu hektare di tujuh kabupaten. Pasar utamanya pabrik tapioka; bioetanol berbasis singkong masih dalam rencana.",
+      "en": "2025 output was 7.52 million tonnes, down from 7.91 million tonnes in 2024. Nearly 500 thousand hectares are planted across seven regencies. The main market is tapioca mills; cassava-based bioethanol is still at the planning stage."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2kayu",
+      "p2ekon"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.732 MW, terpasang 229 MW (13,2%) dari PLTP Ulubelu di Tanggamus. RUPTL memuat Rajabasa 2 x 110 MW dengan target operasi 2031 dan 2033. Izin pakai kawasan hutan sudah ada dan pekerjaan fisik direncanakan mulai awal 2027.",
+      "en": "Resources plus reserves are 1,732 MW, with 229 MW installed (13.2%) at the Ulubelu plant in Tanggamus. The RUPTL lists Rajabasa at 2 x 110 MW with operation targeted for 2031 and 2033. The forest use permit is in place and physical work is planned from early 2027."
+     },
+     "kabkota": [
+      "1802",
+      "1803"
+     ],
+     "sumber": [
+      "p2heesi",
+      "p2ruptl",
+      "p2raja"
+     ]
+    },
+    {
+     "sumber_daya": "tebu",
+     "isi": {
+      "id": "Produksi tebu 648,3 ribu ton pada 2023 menurut tabel BPS, terbesar kedua setelah Jawa Timur. Molase dan biomassa tebu bisa menjadi bahan baku etanol; volume molase provinsi belum ditemukan.",
+      "en": "Cane output was 648,300 tonnes in 2023 per the BPS table, second after East Java. Molasses and cane biomass can feed ethanol; provincial molasses volume was not found."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2tebu",
+      "p2bio1"
+     ],
+     "catatan": {
+      "id": "Angka BPS ini tampaknya setara gula, bukan bobot batang tebu; satuannya perlu diperiksa.",
+      "en": "This BPS figure appears to be sugar-equivalent rather than cane weight; the unit needs checking."
+     }
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 2.238 MW (RUEN, data 2015), terpasang 7,78 MW pada 2025. RUPTL memuat sekitar 389 MW PLTS dan 375 MW baterai. Pemprov mengkaji PLTS 200 MW senilai sekitar Rp3,22 triliun.",
+      "en": "Potential is 2,238 MW (RUEN, 2015 data) with 7.78 MW installed in 2025. RUPTL lists about 389 MW of solar and 375 MW of batteries. The province is studying a 200 MW project worth about Rp3.22 trillion."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2ruptl",
+      "p2lpgplts"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi CPO 461.900 ton pada 2023. Cangkang, serat, tandan kosong, dan limbah cair pabrik menjadi sumber biomassa dan biogas; potensi listriknya belum dihitung per pabrik.",
+      "en": "CPO output was 461,900 tonnes in 2023. Shells, fibre, empty bunches and mill effluent are biomass and biogas feedstock; electricity potential has not been assessed mill by mill."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2sawit"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kemampuan pembangkit lokal sekitar 800 MW sedangkan beban puncak 1.200 sampai 1.300 MW; selisih sekitar 500 MW dipasok dari Sumatera Selatan.",
+      "en": "Local plants supply about 800 MW against a 1,200 to 1,300 MW peak; roughly 500 MW is imported from South Sumatra."
+     },
+     "sumber": [
+      "p2lpgplts"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Harga singkong sempat Rp600 sampai Rp700 per kg, di bawah biaya petani sekitar Rp740 per kg. Pasokan etanol tidak akan stabil bila petani beralih tanaman.",
+      "en": "Cassava prices fell to Rp600 to 700 per kg against a farm cost of about Rp740. Ethanol feedstock will not be secure if farmers switch crops."
+     },
+     "sumber": [
+      "p2ekon"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Jadwal pabrik bioetanol bergeser: April 2026 menyebut konstruksi paruh kedua 2026, Juni 2026 menyebut kuartal III 2027 dengan operasi kuartal IV 2028.",
+      "en": "The ethanol plant schedule has moved: April 2026 pointed to construction in the second half of 2026, June 2026 to Q3 2027 with operation in Q4 2028."
+     },
+     "sumber": [
+      "p2bio2",
+      "p2bio1"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Pabrik bioetanol multi bahan baku",
+      "en": "Multi-feedstock bioethanol plant"
+     },
+     "skala": {
+      "id": "60.000 kiloliter per tahun, didahului percontohan 60 kiloliter per tahun dan 6.000 hektare sorgum",
+      "en": "60,000 kilolitres a year, preceded by a 60 kilolitre pilot and 6,000 hectares of sorghum"
+     },
+     "kabkota": [
+      "1809",
+      "1803"
+     ],
+     "pemakai": {
+      "id": "Pertamina untuk campuran bensin E10",
+      "en": "Pertamina for E10 petrol blending"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2bio1",
+      "p2bio2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTP Rajabasa",
+      "en": "Rajabasa geothermal plant"
+     },
+     "skala": {
+      "id": "2 x 110 MW",
+      "en": "2 x 110 MW"
+     },
+     "kabkota": [
+      "1803"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sumatera",
+      "en": "PLN, Sumatra grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2raja"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS skala utilitas dengan baterai",
+      "en": "Utility solar with batteries"
+     },
+     "skala": {
+      "id": "200 MW dalam kajian; sekitar 389 MW dalam RUPTL",
+      "en": "200 MW under study; about 389 MW in RUPTL"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN untuk menutup kekurangan pasokan lokal",
+      "en": "PLN to close the local supply gap"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2lpgplts",
+      "p2ruptl"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Kontrak beli singkong, sorgum, atau molase jangka panjang dengan harga dasar sebelum membangun pabrik etanol.",
+     "en": "Sign long-term cassava, sorghum or molasses offtake with a floor price before building ethanol capacity."
+    },
+    {
+     "id": "Pabrik tapioka dan sawit memasang penangkap biogas dari limbah cair untuk memasok uap dan listrik sendiri.",
+     "en": "Tapioca and palm mills should capture biogas from effluent for their own steam and power."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Terbitkan harga, pembeli, dan insentif bioetanol yang pasti sebelum keputusan investasi pabrik Lampung.",
+     "en": "Fix ethanol pricing, offtake and incentives before the Lampung plant's investment decision."
+    },
+    {
+     "id": "Selesaikan amendemen perjanjian jual beli listrik Rajabasa agar pekerjaan fisik mulai 2027.",
+     "en": "Finalise the amendment to the Rajabasa power purchase agreement so physical work can start in 2027."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Jaga standar timbangan dan kadar pati singkong agar petani punya kepastian harga.",
+     "en": "Enforce weighing and starch-content standards so farmers have price certainty."
+    },
+    {
+     "id": "Libatkan warga sekitar Rajabasa sejak awal dan selesaikan persoalan sosial sebelum konstruksi.",
+     "en": "Engage Rajabasa communities early and resolve social issues before construction."
+    }
+   ]
+  },
+  {
+   "kode": "19",
+   "nama": "Kepulauan Bangka Belitung",
+   "ringkas": {
+    "id": "PT Timah memproduksi 18.883 ton bijih timah (kandungan Sn) pada Januari sampai September 2026, naik 55%. Sistem listrik masih bergantung pada diesel, gas, batu bara, dan 100 MW kiriman kabel laut dari Sumatera.",
+    "en": "PT Timah produced 18,883 tonnes of tin-in-ore in January to September 2026, up 55%. Power still relies on diesel, gas, coal and 100 MW sent by submarine cable from Sumatra."
+   },
+   "unggulan": [
+    "timah",
+    "sawit",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "timah",
+     "isi": {
+      "id": "Produksi bijih 18.883 ton Sn dan logam 16.190 ton pada sembilan bulan 2026. Ini angka produksi PT Timah, bukan seluruh provinsi. Peleburan dan tambang adalah pemakai energi yang bisa dipasok energi terbarukan.",
+      "en": "Nine-month 2026 output was 18,883 tonnes of tin-in-ore and 16,190 tonnes of metal. These are PT Timah figures, not the whole province. Smelting and mining are loads that renewables could serve."
+     },
+     "kabkota": [
+      "1901",
+      "1903"
+     ],
+     "sumber": [
+      "p2timah"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi CPO 890.583 ton pada 2023 dari sekitar 255.717 hektare. Perkiraan turunan cangkang 244.910 ton per tahun.",
+      "en": "CPO output was 890,583 tonnes in 2023 from about 255,717 hectares. A derived estimate puts palm kernel shell at 244,910 tonnes a year."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2sawit"
+     ],
+     "catatan": {
+      "id": "Volume cangkang adalah turunan dari CPO memakai faktor konversi, bukan data terukur.",
+      "en": "Shell volume is derived from CPO using conversion factors, not measured."
+     }
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "Terpasang 126,11 MW pada 2025 menurut HEESI. PLTU Air Anyir (2 x 30 MW) mencampur biomassa sejak 2022 dengan target sampai 25%.",
+      "en": "Installed capacity was 126.11 MW in 2025 per HEESI. The 2 x 30 MW Air Anyir coal plant has co-fired biomass since 2022, targeting up to 25%."
+     },
+     "kabkota": [
+      "1901"
+     ],
+     "sumber": [
+      "p2heesi",
+      "p2anyir"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 2.810 MW (RUEN, data 2015), terpasang 2,85 MW pada 2025. RUPTL 2025-2034 memuat sekitar 51 MW PLTS, termasuk 10 MW dengan baterai di Belitung. PLTS Pulau Rengit diresmikan Agustus 2026.",
+      "en": "Potential is 2,810 MW (RUEN, 2015 data), with 2.85 MW installed in 2025. The 2025-2034 RUPTL lists about 51 MW of solar, including 10 MW with batteries in Belitung. The Rengit Island solar plant was inaugurated in August 2026."
+     },
+     "kabkota": [
+      "1902"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2ruptl",
+      "p2plts14"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Produksi PLN 2024 sebesar 1.347 GWh, dengan diesel 319 GWh, gas 378 GWh, dan uap 578 GWh. Biaya pokok sistem Bangka Rp2.007 per kWh pada 2020, hampir dua kali rata-rata nasional.",
+      "en": "PLN generated 1,347 GWh in 2024, including 319 GWh from diesel, 378 GWh from gas and 578 GWh from steam units. Bangka's 2020 generation cost was Rp2,007 per kWh, almost double the national average."
+     },
+     "sumber": [
+      "p2stat",
+      "p2bpp"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Sistem Bangka bertumpu pada kabel laut Sumatera untuk 100 MW dari daya mampu 338,91 MW, dengan beban puncak 229 MW.",
+      "en": "Bangka leans on the Sumatra submarine cable for 100 MW of its 338.91 MW available capacity, against a 229 MW peak."
+     },
+     "sumber": [
+      "p2babel"
+     ]
+    },
+    {
+     "isi": {
+      "id": "RUPTL memuat PLTN 250 MW (bukan energi terbarukan) untuk sistem Sumatera Bangka pada skenario ARED, lokasinya belum dikunci. Pengusul Thorcon Indonesia dilaporkan bubar pada Oktober 2026 dan izin tapak belum terbit.",
+      "en": "The RUPTL ARED scenario lists a 250 MW nuclear plant (not renewable) for the Sumatra-Bangka system, with no fixed site. The proponent Thorcon Indonesia was reported dissolved in October 2026 and no site licence has been issued."
+     },
+     "sumber": [
+      "p2ruptl",
+      "p2thor"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Biogas dan biomassa dari pabrik sawit",
+      "en": "Palm mill biogas and biomass"
+     },
+     "skala": {
+      "id": "RUPTL memuat sekitar 22 MW pembangkit biomassa dan biogas di Bangka Belitung; potensi per pabrik belum dikaji",
+      "en": "The RUPTL lists about 22 MW of biomass and biogas plants in Bangka Belitung; per-mill potential has not been assessed"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN dan pabrik sawit sendiri",
+      "en": "PLN and the mills themselves"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p2sawit",
+      "p2ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS dengan baterai pengganti diesel",
+      "en": "Solar plus storage to replace diesel"
+     },
+     "skala": {
+      "id": "10 MW di Belitung dan PLTS isolated kecil menurut RUPTL",
+      "en": "10 MW on Belitung plus small isolated systems per RUPTL"
+     },
+     "kabkota": [
+      "1902"
+     ],
+     "pemakai": {
+      "id": "PLN dan warga pulau kecil",
+      "en": "PLN and small-island households"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik terbarukan untuk rantai timah",
+      "en": "Renewable power for the tin chain"
+     },
+     "skala": {
+      "id": "Belum ada angka kebutuhan",
+      "en": "Demand not quantified"
+     },
+     "kabkota": [
+      "1903"
+     ],
+     "pemakai": {
+      "id": "PT Timah dan peleburan swasta",
+      "en": "PT Timah and private smelters"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2timah"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Peleburan timah memasang PLTS di atap dan lahan bekas tambang yang sudah dipastikan layak secara geoteknik.",
+     "en": "Tin smelters should add rooftop solar and use mined land that passes geotechnical checks."
+    },
+    {
+     "id": "Pemilik pabrik sawit menawarkan kelebihan listrik biogas ke PLN lewat kontrak jangka panjang.",
+     "en": "Palm mills should offer surplus biogas power to PLN under long-term contracts."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Prioritaskan penggantian diesel Babel dan penguatan kabel laut Sumatera Bangka.",
+     "en": "Prioritise diesel replacement in Babel and reinforcement of the Sumatra to Bangka cable."
+    },
+    {
+     "id": "Terbitkan status resmi rencana PLTN 250 MW dan rencana penggantinya bila batal.",
+     "en": "Publish the official status of the 250 MW nuclear plan and its replacement if dropped."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Petakan lahan bekas tambang yang bisa dipakai untuk PLTS, lengkap dengan status izinnya.",
+     "en": "Map post-mining land suitable for solar, with its permit status."
+    },
+    {
+     "id": "Siapkan pasokan biomassa dari limbah, bukan pembukaan kebun energi baru di kawasan hutan.",
+     "en": "Supply biomass from residues, not new energy plantations in forest areas."
+    }
+   ]
+  },
+  {
+   "kode": "21",
+   "nama": "Kepulauan Riau",
+   "ringkas": {
+    "id": "Kepulauan Riau bersama Provinsi Riau menampung tujuh proyek ekspor listrik surya ke Singapura sebesar 3,4 GW, enam di antaranya (3 GW) sudah mendapat izin bersyarat Singapura. Hambatan utamanya izin ekspor yang praktiknya lima tahun dan sikap pemerintah yang mendahulukan kebutuhan dalam negeri.",
+    "en": "Riau Islands, with Riau Province, host seven solar export projects to Singapore totalling 3.4 GW, six of which (3 GW) hold Singapore conditional licences. The main obstacles are export permits limited in practice to five years and a government stance that puts domestic demand first."
+   },
+   "unggulan": [
+    "pasar-listrik",
+    "surya",
+    "bauksit",
+    "industri"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 7.763 MW (RUEN, data 2015), terpasang 28,09 MW pada 2025. Ember memperkirakan pusat ekspor di Riau dan Kepri membutuhkan sekitar 17 GW surya dengan baterai. PLTS Tembesi Batam 46 MWp berprogres 65% pada Agustus 2026.",
+      "en": "Potential is 7,763 MW (RUEN, 2015 data) with 28.09 MW installed in 2025. Ember estimates the Riau export hub needs about 17 GW of solar with storage. The 46 MWp Tembesi plant in Batam was 65% built in August 2026."
+     },
+     "kabkota": [
+      "2171",
+      "2101",
+      "2102"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2ember",
+      "p2plts14"
+     ]
+    },
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "BP Batam memproyeksikan kebutuhan sembilan proyek pusat data naik dari sekitar 800 MW menjadi 3.000 MW. DayOne menandatangani kontrak pasokan 511 MVA pada April 2026. Ekspor ke Singapura menambah pasar 3,4 GW kapasitas kabel.",
+      "en": "BP Batam projects nine data centre projects rising from about 800 MW to 3,000 MW. DayOne signed a 511 MVA supply contract in April 2026. Exports to Singapore add 3.4 GW of cable capacity."
+     },
+     "kabkota": [
+      "2171"
+     ],
+     "sumber": [
+      "p2batam2",
+      "p2batam1",
+      "p2ember"
+     ]
+    },
+    {
+     "sumber_daya": "bauksit",
+     "isi": {
+      "id": "Pabrik alumina Bintan di KEK Galang Batang berkapasitas 2 juta ton per tahun dan ditambah 2 juta ton pada 2026. Peleburan aluminium tahap pertama 250 ribu ton per tahun sedang dibangun menuju 1 juta ton pada 2028. Listriknya bertumpu pada PLTU batu bara 160 MW, dengan rencana tambahan dari jaringan PLN dan surya.",
+      "en": "The Bintan alumina refinery in the Galang Batang special economic zone has 2 million tonnes a year of capacity, with another 2 million tonnes being added in 2026. A first 250 thousand tonne aluminium smelter phase is under construction, heading to 1 million tonnes by 2028. It relies on a 160 MW coal plant, with PLN grid and solar supply planned."
+     },
+     "kabkota": [
+      "2102"
+     ],
+     "sumber": [
+      "p2crea"
+     ],
+     "catatan": {
+      "id": "CREA menyebut 2 juta ton beroperasi ditambah 2 juta ton perluasan pada 2026.",
+      "en": "CREA reports 2 million tonnes operating plus a 2 million tonne expansion in 2026."
+     }
+    },
+    {
+     "sumber_daya": "laut",
+     "isi": {
+      "id": "Potensi praktis arus laut 6.027 MW, teknis 24.108 MW (RUEN, data 2015). Belum ada kapasitas terpasang.",
+      "en": "Practical ocean energy potential is 6,027 MW, technical 24,108 MW (RUEN, 2015 data). Nothing is installed."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2ruen",
+      "p2heesi"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Izin ekspor listrik praktiknya lima tahun, padahal pemberi pinjaman butuh 20 sampai 25 tahun. Dalam skenario tanpa perpanjangan, biaya surya plus baterai naik dari 111 menjadi 238 dolar AS per MWh.",
+      "en": "Export permits run five years in practice while lenders need 20 to 25. Without renewal, the cost of solar plus storage rises from US$111 to US$238 per MWh."
+     },
+     "sumber": [
+      "p2ember"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pada November 2026 pemerintah menyatakan ekspor belum bisa dilakukan karena kebutuhan dalam negeri harus dipastikan dulu, dan harga masih dirundingkan.",
+      "en": "In November 2026 the government said exports cannot proceed until domestic demand is secured, with price still under negotiation."
+     },
+     "sumber": [
+      "p2jp"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Listrik Kepulauan Riau pada 2024 masih bertumpu pada gas (665 MW), diesel (329 MW), dan batu bara (324 MW). PLN Batam menambah 2 x 150 MW gas, sementara pusat data dan alumina menambah beban.",
+      "en": "In 2024 Riau Islands power still rested on gas (665 MW), diesel (329 MW) and coal (324 MW). PLN Batam is adding 2 x 150 MW of gas while data centres and alumina add load."
+     },
+     "sumber": [
+      "p2batam3",
+      "p2stat",
+      "p2batam2"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Pusat ekspor surya dan baterai",
+      "en": "Solar and storage export hub"
+     },
+     "skala": {
+      "id": "3,4 GW kapasitas kabel, sekitar 17 GW surya, diusulkan 20% hasil untuk dalam negeri",
+      "en": "3.4 GW of cable capacity, about 17 GW of solar, with a proposed 20% of output for domestic use"
+     },
+     "kabkota": [
+      "2171",
+      "2101",
+      "2102"
+     ],
+     "pemakai": {
+      "id": "Pembeli listrik di Singapura dan industri setempat",
+      "en": "Buyers in Singapore and local industry"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2ember"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS terapung untuk pusat data Batam",
+      "en": "Floating solar for Batam data centres"
+     },
+     "skala": {
+      "id": "200 MWp, tahap nota kesepahaman",
+      "en": "200 MWp, at memorandum stage"
+     },
+     "kabkota": [
+      "2171"
+     ],
+     "pemakai": {
+      "id": "Operator pusat data melalui PLN Batam",
+      "en": "Data centre operators via PLN Batam"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2batam1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik surya untuk alumina dan aluminium Bintan",
+      "en": "Solar power for Bintan alumina and aluminium"
+     },
+     "skala": {
+      "id": "Sekitar 100 MW surya dilaporkan direncanakan",
+      "en": "About 100 MW of solar reported planned"
+     },
+     "kabkota": [
+      "2102"
+     ],
+     "pemakai": {
+      "id": "PT Bintan Alumina Indonesia dan PT Bintan Electrolytic Aluminium",
+      "en": "PT Bintan Alumina Indonesia and PT Bintan Electrolytic Aluminium"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2crea"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Rantai pasok modul dan baterai di Batam Bintan Karimun",
+      "en": "Module and battery supply chain in Batam, Bintan and Karimun"
+     },
+     "skala": {
+      "id": "Bagian dari 303 ribu lebih tahun kerja yang diperkirakan Ember",
+      "en": "Part of the 303,000 job-years Ember estimates"
+     },
+     "kabkota": [
+      "2171"
+     ],
+     "pemakai": {
+      "id": "Proyek ekspor dan program PLTS nasional",
+      "en": "Export projects and the national solar programme"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2ember"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang ekspor menyertakan porsi listrik untuk Batam dan pulau yang listriknya belum andal dalam desain proyek.",
+     "en": "Export developers should design in supply for Batam and for outer islands lacking reliable power."
+    },
+    {
+     "id": "Operator pusat data dan alumina meneken kontrak listrik terbarukan jangka panjang, tidak menambah pembangkit batu bara sendiri.",
+     "en": "Data centre and alumina operators should sign long-term renewable contracts instead of adding captive coal."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Terbitkan aturan pelaksana yang membuat masa izin ekspor sepanjang umur pembiayaan, dengan kriteria perpanjangan yang terbuka.",
+     "en": "Issue implementing rules that align export licences with loan tenors, with published renewal criteria."
+    },
+    {
+     "id": "Percepat interkoneksi Sumatera Batam Bintan agar pasar dalam negeri ikut menyerap.",
+     "en": "Accelerate the Sumatra to Batam and Bintan link so the domestic market can absorb output."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Saring awal lokasi lahan dan perairan bersama nelayan dan petani; utamakan sewa jangka panjang daripada pembebasan lahan.",
+     "en": "Screen land and water sites early with fishers and farmers; prefer long leases to land purchase."
+    },
+    {
+     "id": "Selaraskan rencana air, lahan, dan listrik untuk pusat data di Batam.",
+     "en": "Align water, land and power planning for Batam data centres."
+    }
+   ]
+  },
+  {
+   "kode": "31",
+   "nama": "DKI Jakarta",
+   "ringkas": {
+    "id": "Jakarta memakai 38.198 GWh listrik PLN pada 2024, sehingga kekuatannya ada di sisi pasar, atap, dan sampah sekitar 9.000 ton per hari. Kapasitas energi terbarukan di dalam provinsi hanya 41 MW dari 5.437 MW (0,8%) karena lahannya terbatas.",
+    "en": "Jakarta bought 38,198 GWh of PLN power in 2024, so its strength is demand, rooftops and about 9,000 tonnes of waste a day. In-province renewables are only 41 MW of 5,437 MW (0.8%) because land is scarce."
+   },
+   "unggulan": [
+    "pasar-listrik",
+    "surya",
+    "bioenergi"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "Penjualan PLN 38.198 GWh pada 2024. Permintaan ini dapat ditutup dengan listrik terbarukan dari luar provinsi lewat jaringan Jawa Bali.",
+      "en": "PLN sales were 38,198 GWh in 2024. This demand could be met with renewable power from outside the province over the Java-Bali grid."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2stat"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 225 MW (RUEN, data 2015). Terpasang 65,33 MW pada 2025 menurut HEESI, sedangkan pemprov menyebut 34 MWp pada September 2025 dari data registrasi PLN. Target Perda: 200 MWp pada 2050.",
+      "en": "Potential is 225 MW (RUEN, 2015 data). HEESI reports 65.33 MW installed in 2025, while the province cited 34 MWp in September 2025 from PLN registrations. The regional regulation targets 200 MWp by 2050."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2rued_dki",
+      "p2jktplts"
+     ],
+     "catatan": {
+      "id": "Kompas mengutip Pemprov: 34 MWp pada September 2025; cakupan datanya berbeda dengan HEESI.",
+      "en": "Kompas quotes the city at 34 MWp in September 2025; its coverage differs from HEESI."
+     }
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "Sampah hingga 9.000 ton per hari dan 87% masih ditumpuk. RUPTL memuat 185 MW listrik sampah: Sunter 35 MW (2028) dan 150 MW kuota Jawa Bali (2029). Fasilitas percontohan Bantargebang, di Kota Bekasi, hanya berkapasitas masuk 100 ton per hari.",
+      "en": "Jakarta produces up to 9,000 tonnes of waste a day and 87% is still dumped. The RUPTL lists 185 MW of waste-to-energy: Sunter 35 MW (2028) and a 150 MW Java-Bali quota (2029). The Bantargebang pilot, in Bekasi city, takes only 100 tonnes a day."
+     },
+     "kabkota": [
+      "3175"
+     ],
+     "sumber": [
+      "p2psel",
+      "p2ruptl"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Target bauran energi terbarukan 2025 sebesar 4,4% belum tercapai bila diukur dengan porsi kapasitas 0,8% pada 2024; dua ukuran ini tidak persis setara.",
+      "en": "The 4.4% renewable target for 2025 looks unmet against a 0.8% capacity share in 2024, although the two measures are not identical."
+     },
+     "sumber": [
+      "p2rued_dki",
+      "p2stat"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Hampir seluruh produksi listrik di dalam kota berasal dari pembangkit gas (17.219 dari 17.608 GWh pada 2024).",
+      "en": "Nearly all in-city generation is gas fired (17,219 of 17,608 GWh in 2024)."
+     },
+     "sumber": [
+      "p2stat"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Listrik sampah belum dibangun: dua lokasi diajukan Mei 2026 dan persoalan lahan Bantargebang baru disepakati 1 Desember 2026, dengan target operasi paling lambat pertengahan 2028.",
+      "en": "Waste-to-energy is not yet under construction: two sites were proposed in May 2026 and the Bantargebang land issue was only settled on 1 December 2026, with operation targeted by mid-2028 at the latest."
+     },
+     "sumber": [
+      "p2psel",
+      "p2bg"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PSEL Bantargebang dan Tanjungan Kamal Muara",
+      "en": "Bantargebang and Kamal Muara waste-to-energy"
+     },
+     "skala": {
+      "id": "Dua lokasi; Bantargebang (di Kota Bekasi) 2.000 ton per hari; RUPTL memuat 185 MW untuk Jakarta",
+      "en": "Two sites; Bantargebang (in Bekasi city) 2,000 tonnes a day; the RUPTL lists 185 MW for Jakarta"
+     },
+     "kabkota": [
+      "3175"
+     ],
+     "pemakai": {
+      "id": "PLN, dengan layanan olah sampah untuk Pemprov",
+      "en": "PLN, plus a disposal service for the city"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2psel",
+      "p2bg",
+      "p2ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS atap gedung publik, sekolah, dan komersial",
+      "en": "Rooftop solar on public, school and commercial buildings"
+     },
+     "skala": {
+      "id": "Menuju 200 MWp pada 2050; bisa lebih cepat bila kuota longgar",
+      "en": "Towards 200 MWp by 2050; faster if quotas open up"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "Pemilik gedung untuk pemakaian sendiri",
+      "en": "Building owners for own use"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p2rued_dki",
+      "p2jktplts",
+      "p2ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pembelian listrik terbarukan dari luar provinsi",
+      "en": "Renewable power procurement from outside the province"
+     },
+     "skala": {
+      "id": "Terbuka sampai skala ratusan GWh; belum ada angka resmi",
+      "en": "Potentially hundreds of GWh; no official figure"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "Perkantoran, pusat data, transportasi listrik",
+      "en": "Offices, data centres, electric transport"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2stat",
+      "p2rued_dki"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pemilik gedung besar dan pergudangan memasang PLTS atap lewat skema sewa tanpa modal awal.",
+     "en": "Large building and warehouse owners should use zero-capex leasing for rooftop solar."
+    },
+    {
+     "id": "Operator limbah menyiapkan pemilahan agar pasokan sampah ke PSEL sesuai spesifikasi.",
+     "en": "Waste operators should set up sorting so PSEL feedstock meets specification."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Longgarkan dan permudah kuota PLTS atap Jawa Madura Bali; RUPTL menulis 160 MW untuk 2026 dan 250 MW untuk 2027.",
+     "en": "Ease the Java-Madura-Bali rooftop quota; RUPTL sets 160 MW for 2026 and 250 MW for 2027."
+    },
+    {
+     "id": "Sediakan produk listrik hijau yang bisa ditelusuri asalnya bagi pelanggan besar.",
+     "en": "Offer traceable green power products to large customers."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Wajibkan PLTS atap bertahap pada aset dan sekolah milik Pemprov.",
+     "en": "Phase in mandatory rooftop solar on city buildings and schools."
+    },
+    {
+     "id": "Terbitkan jadwal PSEL, pasokan sampah, dan hasil uji emisi secara terbuka.",
+     "en": "Publish the PSEL schedule, waste supply and emissions results."
+    }
+   ]
+  },
+  {
+   "kode": "32",
+   "nama": "Jawa Barat",
+   "ringkas": {
+    "id": "Jawa Barat punya potensi panas bumi 4.420 MW dengan 1.261 MW terpasang serta rencana PLTS terapung sekitar 3,6 GWp di tiga waduk. Hambatan utamanya proyek besar yang berulang kali mundur dan pembangkit batu bara yang masih menghasilkan sekitar separuh listrik PLN provinsi.",
+    "en": "West Java has 4,420 MW of geothermal potential with 1,261 MW installed and about 3.6 GWp of floating solar planned on three reservoirs. The main constraints are repeated project slippage and coal still producing about half of the province's PLN generation."
+   },
+   "unggulan": [
+    "panas-bumi",
+    "surya",
+    "hidro",
+    "industri"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Potensi 4.420 MW dan terpasang 1.260,68 MW (28,5%), produksi PLN 9.125 GWh pada 2024. RUPTL memuat tambahan 848 MW sampai 2034, termasuk kuota yang lokasinya indikatif. Wayang Windu 3 (30 MW) dan Salak 7 (40 MW) menargetkan operasi Desember 2026.",
+      "en": "Potential is 4,420 MW with 1,260.68 MW installed (28.5%) and 9,125 GWh of PLN output in 2024. The RUPTL lists 848 MW of additions to 2034, including quota capacity with indicative sites. Wayang Windu 3 (30 MW) and Salak 7 (40 MW) target operation in December 2026."
+     },
+     "kabkota": [
+      "3201",
+      "3202",
+      "3204",
+      "3205"
+     ],
+     "sumber": [
+      "p2heesi",
+      "p2stat",
+      "p2ruptl",
+      "p2ww"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 9.099 MW (RUEN, data 2015), terpasang 630,85 MW pada 2025. Program 100 GWp menyiapkan tender terapung Jatiluhur 1.688 MWp, Cirata 1.250 MWp, dan Jatigede 636 MWp, serta 69 MWp di lahan Bank Tanah Purwakarta. Saguling 92 MWp sedang dibangun.",
+      "en": "Potential is 9,099 MW (RUEN, 2015 data) with 630.85 MW installed in 2025. The 100 GWp programme is preparing floating tenders at Jatiluhur (1,688 MWp), Cirata (1,250 MWp) and Jatigede (636 MWp), plus 69 MWp on Land Bank land in Purwakarta. Saguling (92 MWp) is under construction."
+     },
+     "kabkota": [
+      "3214",
+      "3211",
+      "3217"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2plts14",
+      "p2sag"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Tenaga air terpasang (PLTA, mini, dan mikro) 2.299 MW; potensi PLTA 2.861 MW dan mini mikrohidro 647 MW (RUEN, data 2015). PLTA pompa Cisokan 1.040 MW sedang dibangun.",
+      "en": "Installed hydro (large, mini and micro) is 2,299 MW; potential is 2,861 MW for large hydro and 647 MW for mini and micro (RUEN, 2015 data). The 1,040 MW Cisokan pumped storage plant is under construction."
+     },
+     "kabkota": [
+      "3217"
+     ],
+     "sumber": [
+      "p2heesi",
+      "p2ruen",
+      "p2ruptl",
+      "p2cis"
+     ],
+     "catatan": {
+      "id": "RUPTL menulis operasi Cisokan 2028, Petromindo (Januari 2025) 2029.",
+      "en": "RUPTL puts Cisokan operation in 2028, Petromindo (January 2025) in 2029."
+     }
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "PLN menjual 61.637 GWh pada 2024. Karawang punya pabrik sel baterai CATIB berkapasitas awal 6,9 GWh yang diresmikan 9 Desember 2026, menjadikan provinsi ini pasar sekaligus pemasok penyimpanan energi.",
+      "en": "PLN sold 61,637 GWh in 2024. Karawang hosts the CATIB battery cell plant, 6.9 GWh initial capacity, opened on 9 December 2026, making the province both a market and a supplier of storage."
+     },
+     "kabkota": [
+      "3215",
+      "3216"
+     ],
+     "sumber": [
+      "p2stat",
+      "p2catl"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "PLTU menghasilkan 22.683 dari 44.382 GWh produksi PLN di provinsi ini pada 2024.",
+      "en": "Steam plants produced 22,683 of 44,382 GWh of PLN generation in the province in 2024."
+     },
+     "sumber": [
+      "p2stat"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Proyek besar mundur: Saguling yang di RUPTL bertahun 2025 kini menargetkan April 2027, dan Cisokan bertahun 2028 di RUPTL atau 2029 menurut laporan industri.",
+      "en": "Large projects have slipped: Saguling, dated 2025 in the RUPTL, now targets April 2027, and Cisokan is dated 2028 in the RUPTL or 2029 in industry reporting."
+     },
+     "sumber": [
+      "p2sag",
+      "p2cis",
+      "p2ruptl"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Potensi angin 7.036 MW belum menghasilkan satu MW pun.",
+      "en": "The 7,036 MW wind potential has yet to produce a single megawatt."
+     },
+     "sumber": [
+      "p2ruen",
+      "p2heesi"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS terapung Jatiluhur, Cirata, Jatigede",
+      "en": "Floating solar at Jatiluhur, Cirata and Jatigede"
+     },
+     "skala": {
+      "id": "Sekitar 3.574 MWp",
+      "en": "About 3,574 MWp"
+     },
+     "kabkota": [
+      "3214",
+      "3211",
+      "3217"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Jawa Madura Bali",
+      "en": "PLN, Java-Madura-Bali grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2plts14"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perluasan panas bumi",
+      "en": "Geothermal expansion"
+     },
+     "skala": {
+      "id": "848 MW dalam RUPTL sampai 2034",
+      "en": "848 MW in the RUPTL to 2034"
+     },
+     "kabkota": [
+      "3201",
+      "3202",
+      "3204",
+      "3205"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Jawa Madura Bali",
+      "en": "PLN, Java-Madura-Bali grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PSEL Legok Nangka",
+      "en": "Legok Nangka waste-to-energy"
+     },
+     "skala": {
+      "id": "40,79 MW, 2.000 ton sampah per hari, target akhir 2029",
+      "en": "40.79 MW, 2,000 tonnes a day, targeted end 2029"
+     },
+     "kabkota": [
+      "3204"
+     ],
+     "pemakai": {
+      "id": "PLN, dengan pemda Bandung Raya sebagai pengirim sampah",
+      "en": "PLN, with Greater Bandung governments supplying waste"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2nangka"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik terbarukan untuk kawasan industri Bekasi Karawang",
+      "en": "Renewable supply for Bekasi and Karawang estates"
+     },
+     "skala": {
+      "id": "Bagian dari 61.637 GWh penjualan provinsi",
+      "en": "Part of 61,637 GWh of provincial sales"
+     },
+     "kabkota": [
+      "3215",
+      "3216"
+     ],
+     "pemakai": {
+      "id": "Pabrik baterai, otomotif, pusat data",
+      "en": "Battery, automotive and data centre users"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p2stat",
+      "p2catl"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pabrik di kawasan Bekasi, Karawang, dan Subang memasang PLTS atap dan membeli listrik hijau untuk memenuhi syarat pembeli ekspor.",
+     "en": "Factories in Bekasi, Karawang and Subang should add rooftop solar and buy green power for export buyers."
+    },
+    {
+     "id": "Konsorsium tender PLTS terapung menyertakan baterai dan modul buatan dalam negeri sejak penawaran.",
+     "en": "Floating solar bidders should include storage and local modules from the outset."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Tender terbuka Jatiluhur, Cirata, dan Jatigede dengan jadwal jaringan dan batas luas permukaan waduk yang jelas.",
+     "en": "Run open tenders for the three reservoirs with clear grid timing and surface-area limits."
+    },
+    {
+     "id": "Selesaikan Cisokan agar tambahan surya punya penyimpanan.",
+     "en": "Finish Cisokan so added solar has storage."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Libatkan pembudidaya ikan waduk sebelum penetapan area PLTS terapung.",
+     "en": "Consult reservoir fish farmers before fixing floating solar areas."
+    },
+    {
+     "id": "Perbarui RUED: porsi kapasitas energi terbarukan 27,4% pada 2024 sudah di atas target bauran 17% untuk 2025, meski kedua ukuran tidak setara.",
+     "en": "Update the regional energy plan: the 27.4% renewable capacity share in 2024 already tops the 17% mix target for 2025, although the measures differ."
+    }
+   ]
+  },
+  {
+   "kode": "33",
+   "nama": "Jawa Tengah",
+   "ringkas": {
+    "id": "Jawa Tengah punya potensi surya 8.753 MW, panas bumi 1.341 MW dengan baru 73 MW terpasang, dan pabrik panel surya berkapasitas 5 GW modul per tahun di Batang. PLTU batu bara masih menghasilkan 92% listrik PLN provinsi pada 2024.",
+    "en": "Central Java has 8,753 MW of solar potential, 1,341 MW of geothermal with only 73 MW installed, and a solar factory in Batang with 5 GW of modules a year. Coal still produced 92% of the province's PLN power in 2024."
+   },
+   "unggulan": [
+    "surya",
+    "panas-bumi",
+    "industri",
+    "hidro"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 8.753 MW (RUEN, data 2015), terpasang 108,61 MW pada 2025. PLTS terapung Gajah Mungkur 134,2 MWp masuk tahap peletakan batu pertama Agustus 2026. Kedungombo 100 MWac sudah meneken jual beli listrik 25 tahun pada 4 Desember 2026, target operasi akhir 2028, sekitar 206 GWh per tahun.",
+      "en": "Potential is 8,753 MW (RUEN, 2015 data) with 108.61 MW installed in 2025. The 134.2 MWp Gajah Mungkur floating plant broke ground in August 2026. The 100 MWac Kedungombo project signed a 25-year power purchase on 4 December 2026, targeting end 2028 and about 206 GWh a year."
+     },
+     "kabkota": [
+      "3312",
+      "3309",
+      "3314",
+      "3315"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2plts14",
+      "p2kdo"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Potensi 1.341 MW, terpasang 72,8 MW (5,4%). Dieng Unit 2 55 MW mulai dibangun Juni 2026, target operasi komersial Maret 2028. Gunung Ungaran 55 MW masih eksplorasi, sekitar 300 juta dolar AS, target 2031. RUPTL memuat tambahan 790 MW sampai 2034, termasuk kedua proyek itu.",
+      "en": "Potential is 1,341 MW with 72.8 MW installed (5.4%). Construction of the 55 MW Dieng Unit 2 began in June 2026, with commercial operation targeted for March 2028. The 55 MW Ungaran prospect is still at exploration, at about USD 300 million, targeting 2031. The RUPTL lists 790 MW of additions to 2034, including both projects."
+     },
+     "kabkota": [
+      "3304",
+      "3307",
+      "3322",
+      "3324"
+     ],
+     "sumber": [
+      "p2heesi",
+      "p2dieng",
+      "p2ungar",
+      "p2ruptl",
+      "p2dieng2"
+     ]
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "PT SEG Solar di Kawasan Industri Terpadu Batang membangun pabrik terpadu berkapasitas sekitar 5 GW sel dan 5 GW modul per tahun. Kawasan Batang dan Kendal menjadi calon pembeli listrik bersih.",
+      "en": "PT SEG Solar at Batang Industrial Park is building an integrated plant of about 5 GW of cells and 5 GW of modules a year. The Batang and Kendal estates are prospective clean power buyers."
+     },
+     "kabkota": [
+      "3325",
+      "3324"
+     ],
+     "sumber": [
+      "p2seg"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Potensi PLTA 813 MW dan mini mikrohidro 1.044 MW (RUEN, data 2015), terpasang 372,79 MW. RUPTL memuat PLTA pompa Matenggeng 943 MW pada 2032.",
+      "en": "Large hydro potential is 813 MW and small hydro 1,044 MW (RUEN, 2015 data), with 372.79 MW installed. RUPTL lists the 943 MW Matenggeng pumped storage for 2032."
+     },
+     "kabkota": [
+      "3301"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2ruptl"
+     ],
+     "catatan": {
+      "id": "Matenggeng berada di perbatasan Jawa Tengah dan Jawa Barat.",
+      "en": "Matenggeng sits on the Central and West Java border."
+     }
+    },
+    {
+     "sumber_daya": "singkong",
+     "isi": {
+      "id": "Produksi 2,37 juta ton pada 2025, terbesar kedua setelah Lampung. Pemakaian untuk energi belum berjalan.",
+      "en": "Output was 2.37 million tonnes in 2025, second after Lampung. There is no energy use yet."
+     },
+     "kabkota": [],
+     "sumber": [
+      "p2kayu"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "PLTU menghasilkan 65.663 dari 71.068 GWh produksi PLN di provinsi ini pada 2024.",
+      "en": "Coal steam plants produced 65,663 of 71,068 GWh of PLN generation in 2024."
+     },
+     "sumber": [
+      "p2stat"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Porsi kapasitas energi terbarukan 4,1% pada 2024, jauh di bawah target 21,32% untuk 2025; ukuran kapasitas tidak sama dengan bauran energi primer yang diklaim dinas.",
+      "en": "Renewables were 4.1% of capacity in 2024, far below the 21.32% target for 2025; capacity share differs from the primary mix the province reports."
+     },
+     "sumber": [
+      "p2stat",
+      "p2rued_jtg",
+      "p2ungar"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Sumber panas bumi berada di kawasan pegunungan berpenduduk; beberapa prospek seperti Baturaden dan Guci belum bergerak.",
+      "en": "Geothermal prospects sit in populated mountain areas, and some such as Baturaden and Guci are stalled."
+     },
+     "sumber": [
+      "p2ungar"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS terapung waduk",
+      "en": "Reservoir floating solar"
+     },
+     "skala": {
+      "id": "Gajah Mungkur 134,2 MWp dan Kedungombo 100 MWac",
+      "en": "Gajah Mungkur 134.2 MWp and Kedungombo 100 MWac"
+     },
+     "kabkota": [
+      "3312",
+      "3309",
+      "3314",
+      "3315"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Jawa Madura Bali",
+      "en": "PLN, Java-Madura-Bali grid"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p2plts14",
+      "p2kdo"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Dieng Unit 2 dan Ungaran",
+      "en": "Dieng Unit 2 and Ungaran"
+     },
+     "skala": {
+      "id": "2 x 55 MW",
+      "en": "2 x 55 MW"
+     },
+     "kabkota": [
+      "3304",
+      "3307",
+      "3322",
+      "3324"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Jawa Madura Bali",
+      "en": "PLN, Java-Madura-Bali grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2dieng",
+      "p2ungar"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS untuk kawasan industri Batang dan Kendal",
+      "en": "Solar for Batang and Kendal estates"
+     },
+     "skala": {
+      "id": "Modul dipasok dari pabrik setempat; kebutuhan belum terhitung",
+      "en": "Modules from local factories; demand not quantified"
+     },
+     "kabkota": [
+      "3325",
+      "3324"
+     ],
+     "pemakai": {
+      "id": "Tenan kawasan industri berorientasi ekspor",
+      "en": "Export-oriented estate tenants"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p2seg"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA pompa Matenggeng",
+      "en": "Matenggeng pumped storage"
+     },
+     "skala": {
+      "id": "943 MW",
+      "en": "943 MW"
+     },
+     "kabkota": [
+      "3301"
+     ],
+     "pemakai": {
+      "id": "PLN untuk menampung surya siang hari",
+      "en": "PLN, to store midday solar"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "p2ruptl"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengelola kawasan Batang dan Kendal menawarkan paket listrik surya dengan modul buatan setempat kepada tenan.",
+     "en": "Batang and Kendal estate operators should offer tenants solar packages using local modules."
+    },
+    {
+     "id": "Pabrik tekstil dan makanan memasang PLTS atap dan mengganti batu bara boiler dengan biomassa limbah.",
+     "en": "Textile and food plants should add rooftop solar and replace boiler coal with residue biomass."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Rencanakan penurunan produksi PLTU bersamaan dengan masuknya surya, panas bumi, dan penyimpanan.",
+     "en": "Plan coal output reduction alongside new solar, geothermal and storage."
+    },
+    {
+     "id": "Tanggung risiko eksplorasi panas bumi untuk prospek yang mandek.",
+     "en": "Share exploration risk for stalled geothermal prospects."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Jalankan dengar pendapat publik Ungaran dengan data air dan lingkungan yang terbuka.",
+     "en": "Hold Ungaran public hearings with open water and environmental data."
+    },
+    {
+     "id": "Terbitkan bauran dengan definisi yang sama setiap tahun agar capaian RUED bisa diperiksa.",
+     "en": "Publish the energy mix with a consistent definition each year so the regional plan can be checked."
+    }
+   ]
+  },
+  {
+   "kode": "34",
+   "nama": "DI Yogyakarta",
+   "ringkas": {
+    "id": "DI Yogyakarta punya potensi angin 1.079 MW, surya 996 MW, dan proyek listrik sampah 18 sampai 20 MW di Piyungan. Kapasitas pembangkit di provinsi hanya 14 MW, sehingga hampir seluruh listrik datang dari jaringan Jawa Bali.",
+    "en": "Yogyakarta has 1,079 MW of wind potential, 996 MW of solar and an 18 to 20 MW waste-to-energy project at Piyungan. In-province capacity is only 14 MW, so nearly all power comes from the Java-Bali grid."
+   },
+   "unggulan": [
+    "surya",
+    "bioenergi",
+    "bayu"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 996 MW (RUEN, data 2015), terpasang 4,17 MW pada 2025. Cocok untuk atap rumah, kampus, hotel, dan pompa air pertanian.",
+      "en": "Potential is 996 MW (RUEN, 2015 data) with 4.17 MW installed in 2025. Suits homes, campuses, hotels and farm water pumping."
+     },
+     "kabkota": [
+      "3403",
+      "3402"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi"
+     ]
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "Terpasang 3,8 MW pada 2025. PSEL Piyungan dirancang mengolah 1.000 ton sampah per hari dari Kota Yogyakarta, Sleman, dan Bantul menjadi 18 sampai 20 MW, dengan investasi Rp2,5 sampai Rp3 triliun di lahan 5,7 hektare.",
+      "en": "Installed capacity was 3.8 MW in 2025. Piyungan waste-to-energy is designed to take 1,000 tonnes a day from Yogyakarta city, Sleman and Bantul for 18 to 20 MW, investing Rp2.5 to 3 trillion on 5.7 hectares."
+     },
+     "kabkota": [
+      "3402",
+      "3404",
+      "3471"
+     ],
+     "sumber": [
+      "p2heesi",
+      "p2diy1",
+      "p2diy2"
+     ]
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Potensi 1.079 MW (RUEN, data 2015), belum ada kapasitas terpasang. RUPTL 2025-2034 memuat kuota PLTB di DIY: 50 MW pada skenario dasar (2033) dan sampai 450 MW pada skenario ARED, dengan lokasi masih indikatif.",
+      "en": "Potential is 1,079 MW (RUEN, 2015 data), with nothing installed. The 2025-2034 RUPTL carries a wind quota for Yogyakarta: 50 MW in the base scenario (2033) and up to 450 MW in the ARED scenario, with sites still indicative."
+     },
+     "kabkota": [
+      "3402"
+     ],
+     "sumber": [
+      "p2ruen",
+      "p2heesi",
+      "p2ruptl"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Pembangkit di provinsi hanya 14 MW dan produksi PLN 3,64 GWh pada 2024.",
+      "en": "The province has only 14 MW of capacity and produced 3.64 GWh of PLN power in 2024."
+     },
+     "sumber": [
+      "p2stat"
+     ]
+    },
+    {
+     "isi": {
+      "id": "PSEL Piyungan butuh pasokan sedikitnya 1.000 ton per hari. Jadwal mulai konstruksi bergeser dari akhir 2026 (Juli) ke awal 2027 (Agustus), dengan target selesai 2028.",
+      "en": "Piyungan waste-to-energy needs at least 1,000 tonnes a day. The construction start moved from late 2026 (July) to early 2027 (August), with completion targeted for 2028."
+     },
+     "sumber": [
+      "p2diy1",
+      "p2diy2"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Perda RUED tidak memuat persentase target bauran energi terbarukan, sehingga capaian sulit diukur.",
+      "en": "The regional energy plan sets no renewable percentage target, so progress is hard to measure."
+     },
+     "sumber": [
+      "p2rued_diy"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PSEL Yogyakarta Raya di Piyungan",
+      "en": "Piyungan waste-to-energy"
+     },
+     "skala": {
+      "id": "18 sampai 20 MW, 1.000 ton per hari",
+      "en": "18 to 20 MW, 1,000 tonnes a day"
+     },
+     "kabkota": [
+      "3402"
+     ],
+     "pemakai": {
+      "id": "PLN, dengan tiga pemda sebagai pengirim sampah",
+      "en": "PLN, with three local governments supplying waste"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2diy1",
+      "p2diy2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS atap kampus, hotel, dan gedung publik",
+      "en": "Rooftop solar on campuses, hotels and public buildings"
+     },
+     "skala": {
+      "id": "Skala puluhan sampai ratusan kWp per gedung",
+      "en": "Tens to hundreds of kWp per building"
+     },
+     "kabkota": [
+      "3404",
+      "3471"
+     ],
+     "pemakai": {
+      "id": "Pemilik gedung untuk pemakaian sendiri",
+      "en": "Building owners for own use"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p2ruen",
+      "p2ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTB pesisir selatan dari kuota RUPTL",
+      "en": "South coast wind from the RUPTL quota"
+     },
+     "skala": {
+      "id": "50 MW pada skenario dasar, sampai 450 MW pada skenario ARED; perlu pengukuran angin di lokasi",
+      "en": "50 MW in the base scenario, up to 450 MW in ARED; needs on-site wind measurement"
+     },
+     "kabkota": [
+      "3402"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Jawa Madura Bali",
+      "en": "PLN, Java-Madura-Bali system"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p2ruptl",
+      "p2ruen"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Hotel dan kampus memakai PLTS atap dan pemanas air surya.",
+     "en": "Hotels and campuses should use rooftop solar and solar water heating."
+    },
+    {
+     "id": "Koperasi desa mengelola PLTS pompa air dan pengering hasil tani dengan biaya perawatan yang dianggarkan.",
+     "en": "Village cooperatives should run solar pumps and crop dryers with budgeted maintenance."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Pastikan kuota PLTS atap tersedia untuk sistem Jawa Tengah dan DIY serta jelas pembagiannya.",
+     "en": "Ensure rooftop quota is available and clearly allocated for the Central Java and Yogyakarta system."
+    },
+    {
+     "id": "Kawal keekonomian PSEL Piyungan agar beban biaya pemda transparan.",
+     "en": "Oversee Piyungan economics so local government costs are transparent."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Tetapkan target persentase energi terbarukan dalam perubahan RUED.",
+     "en": "Add a renewable percentage target when revising the regional plan."
+    },
+    {
+     "id": "Bangun pemilahan dan pengangkutan sampah tiga daerah sebelum PSEL selesai.",
+     "en": "Build sorting and hauling across the three areas before the plant is finished."
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Potensi surya, angin, hidro, bioenergi, dan laut per provinsi masih data RUEN 2015; belum ada pembaruan resmi per provinsi yang dibaca. Hidro Lampung dan laut Lampung serta Jawa Barat hanya tersedia per kelompok wilayah.",
+   "en": "Provincial solar, wind, hydro, bioenergy and ocean potential still use 2015 RUEN data. Hydro for Lampung and ocean energy for Lampung and West Java exist only as regional groups."
+  },
+  {
+   "id": "Kapasitas terpasang memakai HEESI 2025, produksi dan penjualan memakai statistik 2024, sehingga tahunnya berbeda.",
+   "en": "Installed capacity is from HEESI 2025 while generation and sales are from 2024 statistics."
+  },
+  {
+   "id": "Lampung: status Sekincau, Way Ratai, dan rencana tambahan Ulubelu tidak diteliti; volume molase dan kabupaten sentra singkong serta tebu tidak ditemukan.",
+   "en": "Lampung: Sekincau, Way Ratai and further Ulubelu plans were not researched; molasses volume and lead cassava and cane regencies were not found."
+  },
+  {
+   "id": "Bangka Belitung: produksi timah seluruh provinsi, kebutuhan listrik peleburan, cadangan monasit, dan potensi listrik biogas sawit per pabrik tidak ditemukan.",
+   "en": "Bangka Belitung: province-wide tin output, smelter power demand, monazite reserves and mill-level biogas potential were not found."
+  },
+  {
+   "id": "Kepulauan Riau: penjualan listrik provinsi tidak terpisah dari Riau; daftar proyek ekspor per lokasi dan kabupaten tidak dibuka; harga ekspor belum disepakati.",
+   "en": "Riau Islands: electricity sales are not separated from Riau; project-by-project locations were not opened; export price is not agreed."
+  },
+  {
+   "id": "DKI Jakarta: pemenang operator PSEL, kuota PLTS atap khusus Jakarta, dan data bus listrik terbaru tidak terverifikasi.",
+   "en": "Jakarta: PSEL operator award, a Jakarta-specific rooftop quota and current electric bus figures were not verified."
+  },
+  {
+   "id": "Jawa Barat: konfirmasi operasi Wayang Windu 3 dan Salak 7 serta jadwal Patuha 2 tidak ditemukan; kemajuan terbaru Cisokan sesudah longsor Mei 2026 tidak dibuka.",
+   "en": "West Java: no confirmation that Wayang Windu 3 or Salak 7 are operating, nor a firm Patuha 2 date; Cisokan progress after the May 2026 landslide was not opened."
+  },
+  {
+   "id": "Jawa Tengah dan DIY: penjualan PLN tergabung (34.283 GWh pada 2024) dan tidak dibagi per provinsi.",
+   "en": "Central Java and Yogyakarta: PLN sales are combined (34,283 GWh in 2024) and not split by province."
+  },
+  {
+   "id": "DIY: status proyek angin Samas 2026 tidak ditemukan, sehingga tidak disimpulkan.",
+   "en": "Yogyakarta: no 2026 status for the Samas wind project was found, so none is assumed."
+  }
+ ],
+ "sumber": {
+  "p2ruen": {
+   "judul": "Rencana Umum Energi Nasional (Perpres 22/2017), Lampiran I, potensi per provinsi (data 2015)",
+   "penerbit": "Pemerintah RI",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/68772"
+  },
+  "p2heesi": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  },
+  "p2stat": {
+   "judul": "Statistik Ketenagalistrikan Tahun 2024",
+   "penerbit": "Ditjen Ketenagalistrikan ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  "p2ruptl": {
+   "judul": "RUPTL PT PLN (Persero) 2025-2034",
+   "penerbit": "PLN, disahkan Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "p2sawit": {
+   "judul": "Statistik Kelapa Sawit Indonesia 2023",
+   "penerbit": "Badan Pusat Statistik",
+   "tahun": 2024,
+   "tanggal": "2024-11-29",
+   "url": "https://www.bps.go.id/id/publication/2024/11/29/d5dcb42ab730df1be4339c34/statistik-kelapa-sawit-indonesia-2023"
+  },
+  "p2bio1": {
+   "judul": "Proyek bioetanol 60 ribu liter di Lampung dikebut",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-06-10",
+   "url": "https://finance.detik.com/energi/d-8526208/proyek-bioetanol-60-ribu-liter-di-lampung-dikebut"
+  },
+  "p2bio2": {
+   "judul": "Ditargetkan operasi 2028, pemerintah bangun pabrik bioetanol Lampung",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-04-20",
+   "url": "https://investortrust.id/business/100655/ditargetkan-operasi-2028-pemerintah-bangun-pabrik-bioetanol-lampung-dengan-gandeng-toyota"
+  },
+  "p2kayu": {
+   "judul": "Tepung tapioka mahal: produksi singkong RI 16 juta ton tak cukup?",
+   "penerbit": "CNBC Indonesia Research",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://www.cnbcindonesia.com/research/20261221115452-128-795946/harga-tapioka-mahal-produksi-singkong-ri-16-juta-ton-gak-cukup"
+  },
+  "p2ekon": {
+   "judul": "Pemerintah mendorong penyelesaian permasalahan ubi kayu di Lampung",
+   "penerbit": "Kemenko Perekonomian",
+   "tahun": 2025,
+   "tanggal": "2025-09-18",
+   "url": "https://ekon.go.id/publikasi/detail/6564/pemerintah-mendorong-penyelesaian-permasalahan-ubi-kayu-yang-dihadapi-petani-di-lampung"
+  },
+  "p2tebu": {
+   "judul": "Volume produksi tebu menurut provinsi (data BPS 2023)",
+   "penerbit": "Databoks Katadata",
+   "tahun": 2024,
+   "tanggal": "2024-07-25",
+   "url": "https://databoks.katadata.co.id/en/agroindustri/multiple/d6137e8060f526e/volume-produksi-tebu-menurut-provinsi"
+  },
+  "p2lpgplts": {
+   "judul": "Lampung kaji PLTS 200 MW, investasi Rp3,22 triliun",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-11",
+   "url": "https://listrikindonesia.com/detail/20890/lampung-kaji-plts-200-mw-investasi-capai-rp322-triliun"
+  },
+  "p2raja": {
+   "judul": "Permitting and community work progressing for Rajabasa geothermal project",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2026,
+   "tanggal": "2026-10-08",
+   "url": "https://www.thinkgeoenergy.com/permitting-and-community-work-progressing-for-rajabasa-geothermal-project-in-lampung-indonesia/"
+  },
+  "p2timah": {
+   "judul": "Produksi bijih naik 55%, laba PT Timah di kuartal III 2026",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-10-30",
+   "url": "https://katadata.co.id/berita/energi/6ae482600aff8/produksi-bijih-naik-55-laba-pt-timah-di-kuartal-iii-2026-capai-rp4-12-triliun"
+  },
+  "p2thor": {
+   "judul": "Rekam jejak Thorcon di RI: ambisi PLTN terapung hingga dibubarkan",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026-10-26",
+   "url": "https://www.bloombergtechnoz.com/detail-news/125794/rekam-jejak-thorcon-di-ri-ambisi-pltn-terapung-hingga-dibubarkan/2"
+  },
+  "p2anyir": {
+   "judul": "PLN EPI jamin pengelolaan energi primer di PLTU Air Anyir",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-11-30",
+   "url": "https://www.metrotvnews.com/read/b3JC9dpY-pln-epi-jamin-pengelolaan-energi-primer-di-pltu-air-anyir"
+  },
+  "p2babel": {
+   "judul": "PLN Babel gelar forum bisnis dan energi",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-05-13",
+   "url": "https://rri.co.id/sungailiat/ekonomi/bisnis/2411766/pln-babel-gelar-forum-bisnis-dan-energi"
+  },
+  "p2plts14": {
+   "judul": "14 PLTS dibangun, target hemat APBN Rp4,6 triliun tiap tahun",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://katadata.co.id/amp/berita/energi/6a8d7b860157a/14-plts-dibangun-target-hemat-apbn-rp-4-6-triliun-tiap-tahun"
+  },
+  "p2ember": {
+   "judul": "Investor certainty and community support are key to Indonesia-Singapore power trade",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": "2026-11-30",
+   "url": "https://ember-energy.org/app/uploads/2026/11/Investor-certainty-and-community-support-are-key-to-Indonesia-Singapore-power-trade.pdf"
+  },
+  "p2jp": {
+   "judul": "Singapore power export delay risks derailing solar projects",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "tanggal": "2026-11-16",
+   "url": "https://www.thejakartapost.com/business/2026/11/16/singapore-power-export-delay-risks-derailing-solar-projects"
+  },
+  "p2batam1": {
+   "judul": "Bidik investasi pusat data, Bahlil dorong energi bersih",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-10-20",
+   "url": "https://katadata.co.id/amp/berita/energi/6ad69a0705f23/bidik-investasi-pusat-data-bahlil-dorong-energi-bersih-dan-kemitraan-pengusaha"
+  },
+  "p2batam2": {
+   "judul": "Industri data center Batam butuh pasokan listrik besar",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-08",
+   "url": "https://listrikindonesia.com/index.php/detail/21120/industri-data-center-batam-butuh-pasokan-listrik-besar"
+  },
+  "p2batam3": {
+   "judul": "Batam secures 300 MW power boost to support industrial growth",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-07-17",
+   "url": "https://rri.co.id/en/business/2575935/batam-secures-300-mw-power-boost-to-support-industrial-growth"
+  },
+  "p2crea": {
+   "judul": "Indonesia's aluminium downstream: following nickel into a captive coal boom",
+   "penerbit": "CREA",
+   "tahun": 2026,
+   "tanggal": "2026-07-02",
+   "url": "https://energyandcleanair.org/wp/wp-content/uploads/2026/07/EN-Indonesias-aluminium-downstream_-Following-nickel-into-a-captive-coal-boom.pdf"
+  },
+  "p2psel": {
+   "judul": "Teken kerja sama dengan Danantara, DKI Jakarta ajukan dua lokasi PSEL",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-05-04",
+   "url": "https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/69f86c9c4e417/teken-kerja-sama-dengan-danantara-dki-jakarta-ajukan-dua-lokasi-psel"
+  },
+  "p2jktplts": {
+   "judul": "Kapasitas PLTS terpasang di Jakarta capai 34 MWp",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "tanggal": "2025-09-25",
+   "url": "https://lestari.kompas.com/read/2025/09/25/090500286/kapasitas-plts-terpasang-di-jakarta-capai-34-mwp-disumbang-oleh-perkantoran"
+  },
+  "p2sag": {
+   "judul": "PLTS terapung Saguling sudah 47 persen, ditargetkan beroperasi April 2027",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-30",
+   "url": "https://listrikindonesia.com/detail/21042/plts-terapung-saguling-sudah-47-persen-ditargetkan-beroperasi-april-2027"
+  },
+  "p2cis": {
+   "judul": "Upper Cisokan hydropower project progresses towards 2029 completion",
+   "penerbit": "Petromindo",
+   "tahun": 2025,
+   "tanggal": "2025-01-07",
+   "url": "https://www.petromindo.com/news/article/upper-cisokan-hydropower-project-progresses-towards-2029-completion"
+  },
+  "p2ww": {
+   "judul": "Preparations ongoing for grid synchronization of Wayang Windu 3",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2026,
+   "tanggal": "2026-10-14",
+   "url": "https://www.thinkgeoenergy.com/preparations-ongoing-for-grid-synchornization-of-wayang-windu-3-geothermal-power-plant-indonesia/"
+  },
+  "p2nangka": {
+   "judul": "PSEL Legok Nangka ditargetkan beroperasi akhir 2029",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-07-29",
+   "url": "https://www.metrotvnews.com/read/K5nCRB3o-psel-legok-nangka-ditargetkan-beroperasi-akhir-2029-olah-2-000-ton-sampah-hari"
+  },
+  "p2catl": {
+   "judul": "Prabowo resmikan pabrik baterai CATIB di Karawang, kapasitas awal 6,9 GWh",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh"
+  },
+  "p2dieng": {
+   "judul": "PLTP Dieng Unit 2 mulai dibangun, segini kapasitasnya",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-06-28",
+   "url": "https://finance.detik.com/energi/d-8550378/pltp-dieng-unit-2-mulai-dibangun-segini-kapasitasnya"
+  },
+  "p2ungar": {
+   "judul": "Jateng incar potensi panas bumi 55 MW di Gunung Ungaran",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-08-31",
+   "url": "https://katadata.co.id/berita/daerah/6a94f4d189385/jateng-incar-potensi-panas-bumi-55-mw-di-gunung-ungaran"
+  },
+  "p2kdo": {
+   "judul": "PLN siap serap listrik PLTS terapung Kedungombo berkapasitas 100 MWac",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://katadata.co.id/berita/energi/6b18e135c7dac/pln-siap-serap-listrik-plts-terapung-kedungombo-berkapasitas-100-mwac"
+  },
+  "p2seg": {
+   "judul": "Industri hijau di Jateng terus tumbuh",
+   "penerbit": "Pemerintah Provinsi Jawa Tengah",
+   "tahun": 2025,
+   "tanggal": "2025-08-08",
+   "url": "https://jatengprov.go.id/publik/industri-hijau-di-jateng-terus-tumbuh/"
+  },
+  "p2diy1": {
+   "judul": "Survei lokasi rampung, konstruksi PSEL Piyungan dibidik dimulai akhir tahun",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-07-22",
+   "url": "https://rri.co.id/yogyakarta/regional/2597138/survei-lokasi-rampung-konstruksi-psel-piyungan-dibidik-dimulai-akhir-tahun"
+  },
+  "p2diy2": {
+   "judul": "D.I Yogyakarta bakal bangun PSEL",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-12",
+   "url": "https://listrikindonesia.com/detail/20900/di-yogyakarta-bakal-bangun-psel"
+  },
+  "p2rued_diy": {
+   "judul": "Perda DIY 6/2020 tentang Rencana Umum Energi Daerah 2020-2050",
+   "penerbit": "Pemerintah Daerah DIY",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/146550"
+  },
+  "p2rued_dki": {
+   "judul": "Perda DKI Jakarta 5/2023 tentang Rencana Umum Energi Daerah",
+   "penerbit": "Pemerintah Provinsi DKI Jakarta",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/274973"
+  },
+  "p2rued_jtg": {
+   "judul": "Perda Jawa Tengah 12/2018 tentang Rencana Umum Energi Daerah",
+   "penerbit": "Pemerintah Provinsi Jawa Tengah",
+   "tahun": 2018,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/194929"
+  },
+  "p2bpp": {
+   "judul": "Kepmen ESDM 169.K/HK.02/MEM.M/2021 tentang besaran BPP pembangkitan PLN 2020",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://jdih.esdm.go.id/"
+  },
+  "p2bg": {
+   "judul": "Pemprov DKI capai kesepakatan lahan PSEL Bantargebang",
+   "penerbit": "Metrotvnews",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://www.metrotvnews.com/read/bVDC60Dq-pemprov-dki-capai-kesepakatan-lahan-psel-bantargebang"
+  },
+  "p2rued_jbr": {
+   "judul": "Perda Jawa Barat 2/2019 tentang Rencana Umum Energi Daerah 2018-2050",
+   "penerbit": "Pemerintah Provinsi Jawa Barat",
+   "tahun": 2019,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/174175"
+  },
+  "p2dieng2": {
+   "judul": "Groundbreaking PLTP Dieng Unit 2 dimulai, target operasi Maret 2028",
+   "penerbit": "Dunia Energi",
+   "tahun": 2026,
+   "tanggal": "2026-06-25",
+   "url": "https://www.dunia-energi.com/groundbreaking-pltp-dieng-unit-2-dimulai-target-operasi-maret-2028-serap-800-tenaga-kerja/"
+  }
+ }
+}

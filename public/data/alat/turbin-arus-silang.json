@@ -1,0 +1,401 @@
+{
+ "id": "turbin-arus-silang",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Turbin arus silang",
+  "en": "Cross-flow turbine"
+ },
+ "apa": {
+  "id": "Turbin Michell-Banki: air menyembur ke roda berbentuk silinder bersudu lengkung, masuk lalu keluar lagi.",
+  "en": "The Michell-Banki turbine: water jets into a drum of curved blades, passes in and then out again."
+ },
+ "guna": {
+  "id": "Dipakai di pembangkit mikrohidro dan minihidro, umumnya di bawah 1.000 kW.",
+  "en": "Used in micro and mini hydro plants, mostly below 1,000 kW."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Pipa bulat diubah menjadi mulut segi empat selebar roda.",
+    "en": "The round pipe changes into a rectangular mouth as wide as the runner."
+   },
+   "sorot": [
+    "adaptor"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sudu pengarah mengatur debit dan bisa menutup aliran.",
+    "en": "The guide vane sets the flow and can shut it off."
+   },
+   "sorot": [
+    "sudu_pengarah"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Air mengenai bilah saat masuk, lalu sekali lagi saat keluar.",
+    "en": "Water hits the blades on the way in, and again on the way out."
+   },
+   "sorot": [
+    "pancaran",
+    "bilah",
+    "roda"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sabuk menaikkan putaran ke generator.",
+    "en": "A belt steps the speed up to the generator."
+   },
+   "sorot": [
+    "puli",
+    "generator"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rangka",
+   "nama": {
+    "id": "Fondasi",
+    "en": "Foundation"
+   },
+   "ket": {
+    "id": "Menahan turbin dan generator.",
+    "en": "Carries turbine and generator."
+   }
+  },
+  {
+   "kunci": "rumah",
+   "nama": {
+    "id": "Rumah turbin",
+    "en": "Casing"
+   },
+   "ket": {
+    "id": "Menahan cipratan; dinding depan dibuka.",
+    "en": "Contains the spray; front wall removed."
+   }
+  },
+  {
+   "kunci": "adaptor",
+   "nama": {
+    "id": "Adaptor pipa",
+    "en": "Inlet adaptor"
+   },
+   "ket": {
+    "id": "Mengubah aliran bulat menjadi pipih.",
+    "en": "Flattens the round flow."
+   }
+  },
+  {
+   "kunci": "sudu_pengarah",
+   "nama": {
+    "id": "Sudu pengarah",
+    "en": "Guide vane"
+   },
+   "ket": {
+    "id": "Katup pengatur di dalam mulut.",
+    "en": "Control vane inside the nozzle."
+   }
+  },
+  {
+   "kunci": "roda",
+   "nama": {
+    "id": "Cakram ujung",
+    "en": "End discs"
+   },
+   "ket": {
+    "id": "Memegang kedua ujung bilah.",
+    "en": "Hold both ends of the blades."
+   }
+  },
+  {
+   "kunci": "bilah",
+   "nama": {
+    "id": "Bilah lengkung",
+    "en": "Curved blades"
+   },
+   "ket": {
+    "id": "Potongan pipa melengkung mengelilingi poros.",
+    "en": "Curved strips around the shaft."
+   }
+  },
+  {
+   "kunci": "pancaran",
+   "nama": {
+    "id": "Jalur air",
+    "en": "Water path"
+   },
+   "ket": {
+    "id": "Menunjukkan air menyilang roda.",
+    "en": "Shows water crossing the wheel."
+   }
+  },
+  {
+   "kunci": "poros",
+   "nama": {
+    "id": "Poros",
+    "en": "Shaft"
+   },
+   "ket": {
+    "id": "Meneruskan putaran ke generator.",
+    "en": "Passes the rotation to the generator."
+   }
+  },
+  {
+   "kunci": "bantalan",
+   "nama": {
+    "id": "Bantalan",
+    "en": "Bearings"
+   },
+   "ket": {
+    "id": "Menahan poros yang berputar.",
+    "en": "Carry the rotating shaft."
+   }
+  },
+  {
+   "kunci": "puli",
+   "nama": {
+    "id": "Puli dan sabuk",
+    "en": "Pulleys and belt"
+   },
+   "ket": {
+    "id": "Penyalur putaran.",
+    "en": "Transmit the rotation."
+   }
+  },
+  {
+   "kunci": "generator",
+   "nama": {
+    "id": "Generator",
+    "en": "Generator"
+   },
+   "ket": {
+    "id": "Mengubah putaran poros menjadi listrik.",
+    "en": "Turns shaft rotation into electricity."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Roda utuh",
+    "en": "Single cell runner"
+   },
+   "kelebihan": {
+    "id": "Paling sederhana dibuat.",
+    "en": "The simplest to build."
+   },
+   "kekurangan": {
+    "id": "Efisiensi puncak di bawah Pelton, Francis, dan Kaplan.",
+    "en": "Peak efficiency below Pelton, Francis and Kaplan."
+   },
+   "angka": {
+    "id": "Daya umumnya di bawah 1.000 kW, beda tinggi di bawah 200 m",
+    "en": "Mostly below 1,000 kW and 200 m head"
+   },
+   "sumber": [
+    "wp_cross"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Roda terbagi",
+    "en": "Split runner"
+   },
+   "kelebihan": {
+    "id": "Efisiensi bertahan sampai sekitar seperenam debit penuh.",
+    "en": "Efficiency holds down to about one sixth of full flow."
+   },
+   "kekurangan": {
+    "id": "Rumah dan katupnya lebih rumit.",
+    "en": "Casing and valves are more complex."
+   },
+   "angka": {
+    "id": "Keluaran bisa 33, 66, atau 100%",
+    "en": "Output steps of 33, 66 or 100%"
+   },
+   "sumber": [
+    "wp_cross"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Mikrohidro desa dengan bengkel lokal",
+    "en": "Village micro hydro with a local workshop"
+   },
+   "jenis": {
+    "id": "Arus silang",
+    "en": "Cross-flow"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Debit sangat berubah menurut musim",
+    "en": "Flow varies strongly by season"
+   },
+   "jenis": {
+    "id": "Arus silang roda terbagi",
+    "en": "Split runner cross-flow"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beda tinggi ratusan meter",
+    "en": "Head of several hundred metres"
+   },
+   "jenis": {
+    "id": "Pelton",
+    "en": "Pelton"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Bendung dan pipa pesat",
+    "en": "Intake and penstock"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Panel kontrol dan jaringan desa",
+    "en": "Control panel and village grid"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Heksa Prakarsa Teknik (Heksa Hydro)",
+   "negara": "ID",
+   "sumber": [
+    "ep_daftar"
+   ]
+  },
+  {
+   "nama": "PT Kramatraya Sejahtera",
+   "negara": "ID",
+   "sumber": [
+    "ep_daftar"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Daya dan beda tinggi",
+    "en": "Output and head"
+   },
+   "nilai": {
+    "id": "Umumnya di bawah 1.000 kW dan di bawah 200 m",
+    "en": "Mostly below 1,000 kW and 200 m"
+   },
+   "sumber": [
+    "wp_cross"
+   ]
+  },
+  {
+   "label": {
+    "id": "Jumlah bilah",
+    "en": "Blade count"
+   },
+   "nilai": {
+    "id": "Sampai 37",
+    "en": "Up to 37"
+   },
+   "sumber": [
+    "wp_cross"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Turbin buatan lokal (2001)",
+    "en": "Locally made turbine (2001)"
+   },
+   "nilai": {
+    "id": "US$30 per kW (tipe T14, Indonesia)",
+    "en": "US$30 per kW (T14 type, Indonesia)"
+   },
+   "sumber": [
+    "ep_buat"
+   ]
+  },
+  {
+   "label": {
+    "id": "Peralatan listrik dan mekanik lengkap (2001)",
+    "en": "Complete electromechanical set (2001)"
+   },
+   "nilai": {
+    "id": "US$407 per kW dengan keahlian lokal",
+    "en": "US$407 per kW with local know-how"
+   },
+   "sumber": [
+    "ep_buat"
+   ]
+  }
+ ],
+ "standar": [],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": {
+    "id": "Hanya tiga bagian berputar dan dua bantalan; daun dan rumput terbawa keluar sehingga roda jarang perlu dibersihkan.",
+    "en": "Only three rotating parts and two bearings; leaves and grass are washed out, so the runner rarely needs cleaning."
+   },
+   "sumber": [
+    "wp_cross"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "wp_cross": {
+   "judul": "Wikipedia, Cross-flow turbine",
+   "url": "https://en.wikipedia.org/wiki/Cross-flow_turbine",
+   "diakses": "2026-12-25"
+  },
+  "ep_buat": {
+   "judul": "Energypedia, Mini and Micro Hydropower Turbine Manufacturing in Indonesia",
+   "url": "https://energypedia.info/wiki/Mini_/_Micro_Hydropower_Turbine_Manufacturing_in_Indonesia",
+   "diakses": "2026-12-25"
+  },
+  "ep_daftar": {
+   "judul": "Energypedia, Micro Hydro Power Manufacturers worldwide",
+   "url": "https://energypedia.info/wiki/Micro_Hydro_Power_-_Manufacturers_worldwide",
+   "diakses": "2026-12-25"
+  }
+ }
+}

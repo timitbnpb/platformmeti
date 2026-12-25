@@ -20,7 +20,7 @@ const warna = (v) => getComputedStyle(document.documentElement).getPropertyValue
 const gelap = () => document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme:dark)").matches);
 const gaya = () => "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron");
 const HP = () => innerWidth < 700;
-const S = { on: new Set(), tek: "", st: "", q: "" };
+const S = { on: new Set(), tek: "", st: "", q: "", sd: "" };
 const L = new Map(); // id -> { def, status: idle|memuat|siap|galat|segera, rec, fc, koro, semua }
 let IDX, peta = null, siap = false, popup = null, ctlAttr = null;
 const GAMBAR = new Map();
@@ -47,6 +47,7 @@ let view = null;
   for (const id of awal) if (L.has(id) && L.get(id).status !== "segera") S.on.add(id);
   if (TEK.includes(p.get("tek"))) S.tek = p.get("tek");
   if (ST.includes(p.get("st"))) S.st = p.get("st");
+  S.sd = p.get("sd") || "";
   const v = (p.get("v") || "").split(",").map(Number);
   if (v.length === 3 && v.every(Number.isFinite) && Math.abs(v[0]) <= 180 && Math.abs(v[1]) <= 90) view = v;
 }
@@ -63,7 +64,7 @@ async function muat(id) {
     const ad = adapterDari(l.def);
     if (l.def.jenis === "titik") { l.rec = ad.baca(d, l.def); l.rec.forEach((r, i) => { r.i = i; }); l.semua = ad.semua ? ad.semua(d) : null; l.ad = ad; if (!l.rec.length) throw new Error("kosong"); }
     else if (l.def.jenis === "garis" || l.def.jenis === "poligon") { l.fc = ad.baca(d, l.def); l.ad = ad; if (!l.fc.features.length) throw new Error("kosong"); }
-    else { l.koro = ad.baca(d, l.def); l.ad = ad; if (kosongKoro(l.koro)) throw new Error("kosong"); }
+    else { l.koro = ad.baca(d, l.def); l.ad = ad; if (ad.pilih && S.sd) l.koro = ad.pilih(l.koro, S.sd); if (kosongKoro(l.koro) && !l.koro.pilihan) throw new Error("kosong"); }
     l.status = "siap";
   } catch (e) {
     l.status = e.message === "kosong" && l.def.menanti ? "segera" : "galat";
@@ -182,7 +183,7 @@ function tip(f, pt) {
   const el = $("pnTip"), l = f && lapisDari(f);
   if (!l || (popup && popup.isOpen()) || (f.properties.cluster_id != null)) { el.hidden = true; return; }
   let h;
-  if (f.layer.id === "koro-fill") { const kode = String(f.properties.kode), x = l.koro.peta.get(kode); h = `<b>${esc(PROV[kode] ? PROV[kode][0] : kode)}</b><span>${esc(x && x.v != null ? teksNilai(l.koro, x.v) : t("pn2.tanpa_data"))}</span>`; }
+  if (f.layer.id === "koro-fill") { const kode = String(f.properties.kode), x = l.koro.peta.get(kode); h = `<b>${esc(PROV[kode] ? PROV[kode][0] : kode)}</b><span>${esc(x && x.v != null ? teksNilai(l.koro, x.v) : t(l.koro.pilihan ? "ptn.tanpa" : "pn2.tanpa_data"))}</span>`; }
   else if (l.def.jenis !== "titik") h = l.ad.tip(f.properties);
   else { const r = l.rec[f.properties.i]; h = r ? l.ad.tip(r) : ""; }
   if (!h) { el.hidden = true; return; }
@@ -222,6 +223,7 @@ function simpanUrl() {
   p.set("l", [...S.on].join(","));
   if (S.tek) p.set("tek", S.tek);
   if (S.st) p.set("st", S.st);
+  if (S.sd && S.on.has("potensi")) p.set("sd", S.sd);
   if (peta && siap) { const c = peta.getCenter(); p.set("v", [c.lng.toFixed(2), c.lat.toFixed(2), peta.getZoom().toFixed(1)].join(",")); }
   try { history.replaceState(null, "", location.pathname + "?" + p.toString()); } catch (e) { /* sandbox */ }
 }
@@ -239,7 +241,9 @@ function legenda(l) {
   if (d.jenis === "poligon") return `${ket}<ul class="pn-leg-d"><li><i class="pn-p pn-p-${esc(d.id)}" aria-hidden="true"></i><span>${esc(t("pn2.l." + d.id))}</span></li></ul>`;
   if (d.jenis === "garis") return `${ket}<ul class="pn-leg-d">${[["500", "bad"], ["275", "warn"], ["150", "info"]].map(([kv, c]) => `<li><i class="pn-g pn-g-${c}" aria-hidden="true"></i><span>${kv} kV${kv === "150" ? " " + esc(t("pn2.kv.ke_bawah")) : kv === "500" ? " " + esc(t("pn2.kv.ke_atas")) : ""}</span></li>`).join("")}</ul>`;
   const k = l.koro;
-  return `${ket}<div class="pn-ramp pn-ramp-${k.ramp}" aria-hidden="true"></div><div class="pn-ramp-n"><b>${esc(N(k.min, k.des))}</b><span>${esc(k.satuan || "")}</span><b>${esc(N(k.max, k.des))}</b></div><ul class="pn-leg-d"><li><i class="pn-d pn-d-kosong" aria-hidden="true"></i><span>${esc(t("pn2.tanpa_data"))}</span></li></ul>`;
+  /* lapisan berpemilih (potensi): satu koroplet, sumber dayanya dipilih di sini; legenda menyebut satuan dan tahun */
+  const pemilihHtml = () => (k.pilihan ? `<label class="pn-sd"><span>${esc(t("ptn.peta.pilih"))}</span><select id="pnSd" data-asli>${k.pilihan.map(([v, n]) => `<option value="${esc(v)}"${v === k.sd ? " selected" : ""}>${esc(n)}</option>`).join("")}</select></label><p class="pn-leg-j">${esc(t("ptn.peta.ket", { nama: k.nama, satuan: k.satuan, tahun: k.tahun ?? t("ptn.belum") }))}</p>` : "");
+  return `${ket}${pemilihHtml()}${k.pilihan && kosongKoro(k) ? `<p class="pn-leg-j">${esc(t("ptn.tanpa"))}</p>` : `<div class="pn-ramp pn-ramp-${k.ramp}" aria-hidden="true"></div><div class="pn-ramp-n"><b>${esc(N(k.min, k.des))}</b><span>${esc(k.satuan || "")}</span><b>${esc(N(k.max, k.des))}</b></div><ul class="pn-leg-d"><li><i class="pn-d pn-d-kosong" aria-hidden="true"></i><span>${esc(t(k.pilihan ? "ptn.tanpa" : "pn2.tanpa_data"))}</span></li></ul>`}`;
 }
 function baris(l) {
   const d = l.def, nama = t("pn2.l." + d.id), on = S.on.has(d.id) && l.status !== "segera";
@@ -373,6 +377,11 @@ function pasangEvent() {
     b.setAttribute("aria-pressed", String(nyala));   // chrome seketika; muat + gambar menyusul
     nanti(() => aktifkan(id, nyala));
   });
+  $("pnLapisIsi").addEventListener("change", (e) => {
+    if (e.target.id !== "pnSd") return;
+    const l = L.get("potensi"); S.sd = e.target.value; l.koro = l.ad.pilih(l.koro, S.sd);
+    nanti(() => { popup?.remove(); terapKoro(l); gambarPanel(); simpanUrl(); $("pnSd")?.focus({ preventScroll: true }); });
+  });
   $("pnBagi").addEventListener("click", async () => {
     simpanUrl();
     try { await navigator.clipboard.writeText(location.href); kabar(t("pn2.disalin")); } catch (e) { kabar(t("aksi.gagal")); }
@@ -392,4 +401,12 @@ function mulai() {
 /* terpadu selalu dimuat: kepala, saringan, dan pencarian bergantung padanya, walau lapisannya dimatikan */
 await Promise.all([muat("proyek_terpadu"), ...[...S.on].map(muat)]);
 mulai();
-document.addEventListener("jm:bahasa", () => { if (peta) { peta.remove(); peta = null; siap = false; ctlAttr = null; popup = null; } mulai(); });
+/* datang dari tautan ?l=: legenda lapisan yang diminta langsung terlihat, bukan tersembunyi di bawah gulir panel */
+const lapisMinta = new URLSearchParams(location.search).get("l");
+if (lapisMinta) {
+  const panel = $("pnLapis");
+  if (lapisMinta === "potensi") { panel.open = true; $("pnPeta").scrollIntoView({ block: "end" }); }
+  const b = $("pnLapisIsi").querySelector('.pn-lap[aria-pressed="true"]')?.closest(".pn-item");
+  if (b) panel.scrollTop += b.getBoundingClientRect().top - panel.getBoundingClientRect().top - 56; // 56: judul panel yang menempel
+}
+document.addEventListener("jm:bahasa", () => { if (peta) { peta.remove(); peta = null; siap = false; ctlAttr = null; popup = null; } for (const l of L.values()) if (l.koro?.pilihan) l.koro = l.ad.pilih(l.koro, l.koro.sd); mulai(); }); // nama dan satuan pilihan ikut bahasa

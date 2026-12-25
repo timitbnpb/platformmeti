@@ -6,7 +6,7 @@ Keadaan 25 Desember 2026. Peta per berkas: `data/cakupan_panen.json` (dijaga `te
 
 1. Workflow `.github/workflows/panen-{harian,mingguan,bulanan,kuartalan}.yml` memanggil `scripts/pipa/rangkai.mjs --jadwal ...`.
 2. Panen dulu (`scripts/panen/_bot.mjs` atas `data/sumber_jadwal.json`): UA jujur, robots dipatuhi, jeda, berhenti di 403/429.
-3. Lalu pembangun turunan menurut `data/rangkai.json`, hulu dulu. `pelengkap.mjs` sesudah hilirisasi/psel/proyek_terpadu.
+3. Lalu pembangun turunan menurut `data/rangkai.json`, hulu dulu. `pelengkap.mjs` dan pembangun yang hasilnya ia lengkapi (hilirisasi, psel, proyek_terpadu, transaksi) dijalankan tangan: isiannya belum selaras dengan koreksi terbaru. `bot_pr.mjs` mengembalikan berkas yang kehilangan `sumber_isian`.
 4. `pantau_sumber.mjs` (mingguan) memeriksa sumber data kurasi dan menandai yang perlu ditinjau; angka tidak diubah.
 5. Uji dijalankan, lalu `bot_pr.mjs` membuat PR cabang `data-bot` untuk ditinjau. Hanya berita yang digabung otomatis (D25). Panen antrean ada di `data/bot/panen/`.
 
@@ -14,7 +14,7 @@ Jam (UTC): harian 17.30; mingguan Senin 18.00; bulanan tanggal 3 02.00; kuartala
 
 ## Cakupan (jumlah berkas di public/data)
 
-- belum: 677, kurasi: 724, turunan: 206, tetap: 28, panen: 6 
+- belum: 683, kurasi: 962, turunan: 210, tetap: 39, panen: 6 
 
 Sebelum pekerjaan ini 870 berkas berstatus belum.
 
@@ -40,17 +40,17 @@ Status "basi" di registri tidak ditulis di sini; jadwal `manual` berarti tidak b
 | djpk_kemenkeu | manual | belum ada |  |
 | kemenperin_tkdn | mingguan | panen/kemenperin_tkdn.mjs |  |
 | bkpm_realisasi | kuartalan | panen/data_pemerintah_bkpm.mjs |  |
-| ojk_taksonomi_hijau | kuartalan | pipa/taksonomi_ojk.mjs |  |
-| idxcarbon | harian | panen/registri_karbon.mjs |  |
+| ojk_taksonomi_hijau | kuartalan | belum ada | `pipa/taksonomi_ojk.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
+| idxcarbon | harian | belum ada | `panen/registri_karbon.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | srn_ppi | manual | belum ada |  |
-| amdalnet | mingguan | pipa/amdal.mjs |  |
-| psn_kppip | kuartalan | panen/psn_permenko.mjs |  |
+| amdalnet | mingguan | belum ada | `pipa/amdal.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
+| psn_kppip | kuartalan | belum ada | `panen/psn_permenko.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | jetp_sekretariat | kuartalan | panen/daftar_resmi.mjs |  |
 | open_tender | mingguan | pipa/data_tender.mjs |  |
 | ember | bulanan | pipa/ember_bulanan.mjs | perlu EMBER_KUNCI |
 | irena_pxweb | bulanan | panen/daftar_resmi.mjs |  |
-| gem_tracker | bulanan | panen/gem_xlsx.py |  |
-| worldbank_wdi | bulanan | panen/panen_wilayah.mjs |  |
+| gem_tracker | bulanan | belum ada | `panen/gem_xlsx.py` dijalankan tangan (butuh berkas mentah atau argumen) |
+| worldbank_wdi | bulanan | belum ada | `panen/panen_wilayah.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | worldbank_proyek | bulanan | panen/daftar_resmi.mjs |  |
 | adb_iati | bulanan | belum ada |  |
 | aiib | kuartalan | panen/daftar_resmi.mjs |  |
@@ -68,15 +68,15 @@ Status "basi" di registri tidak ditulis di sini; jadwal `manual` berarti tidak b
 | rmi | bulanan | belum ada |  |
 | pycenter | bulanan | belum ada |  |
 | berita_energi | harian | pipa/berita_harian.mjs |  |
-| jdih_bpk | mingguan | panen/panen_regulasi.mjs |  |
+| jdih_bpk | mingguan | belum ada | `panen/panen_regulasi.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | peraturan_go_id | mingguan | panen/daftar_resmi.mjs |  |
 | jdih_setneg | mingguan | panen/daftar_resmi.mjs |  |
 | jdihn | mingguan | belum ada |  |
 | dpr_prolegnas | mingguan | panen/dpr_energi.mjs |  |
-| climate_trace | bulanan | pipa/karbon_registri.mjs |  |
+| climate_trace | bulanan | belum ada | `pipa/karbon_registri.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | osm_overpass | bulanan | panen/osm_jaringan.mjs | blokir |
 | iati_dportal | bulanan | panen/pendanaan_int.mjs |  |
-| sbti | bulanan | panen/korporat_ambil.mjs |  |
+| sbti | bulanan | belum ada | `panen/korporat_ambil.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | kek_kawasan_industri | manual | panen/kawasan_industri.mjs |  |
 | bnsp_lsp | manual | pipa/kerja_vokasi.mjs |  |
 | garuda | bulanan | panen/daftar_resmi.mjs |  |
@@ -85,7 +85,7 @@ Status "basi" di registri tidak ditulis di sini; jadwal `manual` berarti tidak b
 | aiddata | kuartalan | panen/daftar_resmi.mjs |  |
 | wikidata | mingguan | belum ada | blokir |
 
-Sumber "belum ada" dan alasannya ada di `catatan` tiap sumber pada registri. Beberapa skrip sumber terjadwal masih keluar tanpa memperbarui data terbit karena butuh argumen atau berkas mentah: amdal, ember_bulanan, karbon_registri, registri_karbon, psn_permenko, korporat_ambil, gem_xlsx.py, panen_wilayah, panen_regulasi, taksonomi_ojk.
+Sumber "belum ada" dan alasannya ada di `catatan` tiap sumber pada registri. Yang berskrip tetapi butuh berkas mentah atau argumen tidak dipanggil bot, supaya tidak tercatat "ok" atau "blokir" palsu. `ember_bulanan` menunggu kunci.
 
 ## Skrip turunan yang sengaja tidak dijadwalkan
 
@@ -126,7 +126,7 @@ Dibaca skrip yang belum dijadwalkan (belum ada di workflow): `LENS_API_TOKEN` (p
 4. Settings, Secrets and variables, Actions, tab Variables: buat `BOT_AKTIF` = `true`.
 5. Actions, jalankan `panen-harian` lewat "Run workflow" sekali, periksa PR-nya, baru lanjut mingguan.
 
-Matikan dengan menghapus `BOT_AKTIF`. Workflow belum pernah diuji di GitHub. PR mingguan pertama akan memuat isian `pelengkap` yang belum terpasang (`regulasi.json`, `global/pemasok_surya.json`).
+Matikan dengan menghapus `BOT_AKTIF`. Workflow belum pernah diuji di GitHub. Tinjauan antrean (`status` di `data/bot/panen/*.json`) ditandai di `main`; tanda di `main` menang atas isi `data-bot`.
 
 ## Keputusan yang menunggu pemilik
 

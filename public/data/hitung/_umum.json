@@ -193,7 +193,9 @@
   "alat.pendanaan.nama": "Banding skema pendanaan",
   "alat.pendanaan.ringkas": "Tunai, pinjaman, sewa, PPA, hibah, dan obligasi hijau.",
   "alat.karbon.nama": "Karbon dan sertifikat energi",
-  "alat.karbon.ringkas": "Ton CO2 dihindari, nilai kredit karbon dan REC."
+  "alat.karbon.ringkas": "Ton CO2 dihindari, nilai kredit karbon dan REC.",
+  "alat.sroi.nama": "SROI, nilai sosial proyek",
+  "alat.sroi.ringkas": "Ubah dampak bagi warga menjadi rupiah, lalu bandingkan dengan biayanya."
  },
  "en": {
   "judul.halaman": "Renewable energy calculators | METI Directory",
@@ -389,6 +391,8 @@
   "alat.pendanaan.nama": "Financing scheme comparison",
   "alat.pendanaan.ringkas": "Cash, loans, lease, PPA, grant and green bond.",
   "alat.karbon.nama": "Carbon and energy certificates",
-  "alat.karbon.ringkas": "Tonnes of CO2 avoided, carbon credit and REC value."
+  "alat.karbon.ringkas": "Tonnes of CO2 avoided, carbon credit and REC value.",
+  "alat.sroi.nama": "SROI, social value of a project",
+  "alat.sroi.ringkas": "Turn impact on residents into rupiah and compare it with the cost."
  }
 }

@@ -281,11 +281,14 @@
    "wilayah_pln": [
     "aceh"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 675,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "12",
@@ -324,11 +327,14 @@
    "wilayah_pln": [
     "sumut"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 2181,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "13",
@@ -367,11 +373,14 @@
    "wilayah_pln": [
     "sumbar"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 699,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "14",
@@ -410,11 +419,14 @@
    "wilayah_pln": [
     "riau-kepri"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 1073,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "15",
@@ -453,11 +465,14 @@
    "wilayah_pln": [
     "s2jb"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 519,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "16",
@@ -496,11 +511,14 @@
    "wilayah_pln": [
     "s2jb"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 1221,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "17",
@@ -539,11 +557,14 @@
    "wilayah_pln": [
     "s2jb"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 254,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "18",
@@ -582,11 +603,14 @@
    "wilayah_pln": [
     "lampung"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 1318,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "19",
@@ -625,11 +649,14 @@
    "wilayah_pln": [
     "babel"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 325.29,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
   },
   {
    "kode": "21",
@@ -711,11 +738,14 @@
    "wilayah_pln": [
     "dki"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 5917,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "32",
@@ -754,11 +784,14 @@
    "wilayah_pln": [
     "jabar"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 8725,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "33",
@@ -797,11 +830,14 @@
    "wilayah_pln": [
     "jateng-diy"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 4296,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "34",
@@ -840,11 +876,14 @@
    "wilayah_pln": [
     "jateng-diy"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 622,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "35",
@@ -883,11 +922,14 @@
    "wilayah_pln": [
     "jatim"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 6937,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "36",
@@ -926,11 +968,14 @@
    "wilayah_pln": [
     "banten"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 4143,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "51",
@@ -969,11 +1014,14 @@
    "wilayah_pln": [
     "bali"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 1164,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "52",
@@ -1012,11 +1060,14 @@
    "wilayah_pln": [
     "ntb"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 617.53,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
   },
   {
    "kode": "53",
@@ -1055,11 +1106,14 @@
    "wilayah_pln": [
     "ntt"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 367.81,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
   },
   {
    "kode": "61",
@@ -1571,11 +1625,14 @@
    "wilayah_pln": [
     "maluku-malut"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 228.5,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
   },
   {
    "kode": "82",
@@ -1614,11 +1671,14 @@
    "wilayah_pln": [
     "maluku-malut"
    ],
-   "beban_puncak_mw": null,
+   "beban_puncak_mw": 114.15,
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
   },
   {
    "kode": "91",

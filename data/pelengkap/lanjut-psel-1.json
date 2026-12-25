@@ -1,0 +1,262 @@
+{
+ "berkas": "psel.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "psel_pj_0038",
+   "isi": {
+    "teknologi": "Insinerator moving grate",
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": null,
+      "nama": "Zhejiang Weiming Environment Protection",
+      "peran": "mitra operator, bersama Denera (peran pemasok peralatan belum dikonfirmasi sumber)"
+     }
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://www.metrotvnews.com/read/kpLCQjRX-fakta-fakta-psel-bali-psn-pengolah-sampah-jadi-energi-listrik-pertama-di-indonesia",
+    "penyedia_teknologi": "https://industri.kontan.co.id/news/progres-psel-danantara-di-bali-capai-27-ditargetkan-rampung-akhir-2027"
+   }
+  },
+  {
+   "id": "psel_pj_0039",
+   "isi": {
+    "status": "rencana",
+    "kapasitas_ton_hari": [
+     1000
+    ]
+   },
+   "sumber": {
+    "status": "https://www.metrotvnews.com/read/KXyCWEa7-pemkot-tangerang-siapkan-5-hektare-lahan-psel-mandiri-di-jatiuwung",
+    "kapasitas_ton_hari": "https://www.metrotvnews.com/read/KXyCWEa7-pemkot-tangerang-siapkan-5-hektare-lahan-psel-mandiri-di-jatiuwung"
+   }
+  },
+  {
+   "id": "psel_pj_0041",
+   "isi": {
+    "cod_target": [
+     2028
+    ]
+   },
+   "sumber": {
+    "cod_target": "https://industri.kontan.co.id/news/dki-targetkan-groundbreaking-psel-setelah-bali-operasi-komersial-awal-2028"
+   }
+  },
+  {
+   "id": "psel_pj_0043",
+   "isi": {
+    "tipping_fee": [
+     {
+      "nilai": 386000,
+      "satuan": "IDR/ton",
+      "catatan": "rencana sumber pendapatan proyek"
+     }
+    ],
+    "harga_ppa": [
+     {
+      "nilai": 0.0692,
+      "satuan": "USD/kWh",
+      "catatan": "tahun 1 sampai 2, kesepakatan B2B dengan PLN"
+     },
+     {
+      "nilai": 0.1144,
+      "satuan": "USD/kWh",
+      "catatan": "tahun 3 sampai 20, Perpres 35/2018"
+     }
+    ],
+    "cod_target": [
+     2029
+    ]
+   },
+   "sumber": {
+    "tipping_fee": "https://www.bloombergtechnoz.com/detail-news/117064/pltsa-legok-nangka-beroperasi-2029-listrik-40-79-mw-diserap-pln/2",
+    "harga_ppa": "https://www.bloombergtechnoz.com/detail-news/117064/pltsa-legok-nangka-beroperasi-2029-listrik-40-79-mw-diserap-pln/2",
+    "cod_target": "https://www.bloombergtechnoz.com/detail-news/117064/pltsa-legok-nangka-beroperasi-2029-listrik-40-79-mw-diserap-pln"
+   }
+  },
+  {
+   "id": "psel_pj_0044",
+   "isi": {
+    "teknologi": "Insinerator moving grate",
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": null,
+      "nama": "Wangneng Environment",
+      "peran": "mitra operator terpilih"
+     }
+    ],
+    "harga_ppa": [
+     {
+      "nilai": 0.2,
+      "satuan": "USD/kWh",
+      "catatan": "PJBL PSEL Kota Bekasi"
+     }
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://katadata.co.id/finansial/korporasi/6a8e98cb4cf3d/danantara-resmikan-proyek-wte-bekasi-bakal-olah-500-ribu-sampah-per-tahun",
+    "penyedia_teknologi": "https://katadata.co.id/amp/finansial/korporasi/69aa80e44be08/siapa-kuasai-tender-wte-danantara-bali-dan-bekasi-ini-profil-pemenang-proyeknya/",
+    "harga_ppa": "https://katadata.co.id/finansial/korporasi/6a8e98cb4cf3d/danantara-resmikan-proyek-wte-bekasi-bakal-olah-500-ribu-sampah-per-tahun"
+   }
+  },
+  {
+   "id": "psel_pj_0046",
+   "isi": {
+    "status": "beroperasi",
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": null,
+      "nama": "Badan Pengkajian dan Penerapan Teknologi (BPPT)",
+      "peran": "perancang teknologi proses termal"
+     }
+    ]
+   },
+   "sumber": {
+    "status": "https://rri.co.id/en/technology/2339140/brin-develops-merah-putih-waste-to-energy-plant-for-urban-solutions",
+    "penyedia_teknologi": "https://www.thejakartapost.com/news/2019/03/28/waste-energy-plant-produce-700-kw.html"
+   }
+  },
+  {
+   "id": "psel_pj_0047",
+   "isi": {
+    "teknologi": "Insinerator",
+    "kapasitas_mw": [
+     18.6,
+     19.3
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://kemenkopangan.go.id/assets/images/artikel/541706_tinjau-tpa-jatibarang-menko-pangan-dorong-percepatan-psel-semarang-raya_20260105153834.pdf",
+    "kapasitas_mw": "https://katadata.co.id/ekonomi-hijau/energi-baru/6aaa8aece7cde/psel-jatibarang-tarik-puluhan-investor-global-ini-persiapan-semarang"
+   }
+  },
+  {
+   "id": "psel_pj_0048",
+   "isi": {
+    "teknologi": "Gasifikasi",
+    "status": "beroperasi",
+    "pengembang": [
+     {
+      "nama": "PT Solo Citra Metro Plasma Power",
+      "organisasi_id": null,
+      "catatan": "pengembang PLTSa Putri Cempo; proyek yang sama dengan PSN Surakarta"
+     }
+    ],
+    "kapasitas_mw": [
+     5
+    ],
+    "cod_target": [
+     2022
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "status": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "pengembang": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/",
+    "kapasitas_mw": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltsa-putri-cempo-targetkan-produksi-listrik-hingga-10-mw",
+    "cod_target": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi"
+   }
+  },
+  {
+   "id": "psel_pj_0049",
+   "isi": {
+    "harga_ppa": [
+     {
+      "nilai": 0.1355,
+      "satuan": "USD/kWh",
+      "catatan": "PPA dengan PLN akhir 2018; sumber lain menyebut sekitar 13,5 sen"
+     }
+    ],
+    "cod_target": [
+     2022
+    ]
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "cod_target": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi"
+   }
+  },
+  {
+   "id": "psel_pj_0051",
+   "isi": {
+    "harga_ppa": [
+     {
+      "nilai": 0.1335,
+      "satuan": "USD/kWh",
+      "catatan": "kerja sama PLN dan PT Sumber Organik sampai 2032"
+     }
+    ]
+   },
+   "sumber": {
+    "harga_ppa": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/"
+   }
+  },
+  {
+   "id": "psel_pj_0052",
+   "isi": {
+    "teknologi": "Insinerator",
+    "kapasitas_mw": [
+     35
+    ],
+    "cod_target": [
+     2028
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/6a2beabfe1c35/mepet-pemukiman-pengembang-pltsa-makassar-jawab-risiko-kesehatan-hingga-izin",
+    "kapasitas_mw": "https://www.detik.com/sulsel/makassar/d-7556458/proyek-psel-makassar-senilai-rp-3-1-triliun-groundbreaking-akhir-2024",
+    "cod_target": "https://www.cnnindonesia.com/ekonomi/20260508132200-532-1356509/purbaya-sentil-proyek-psel-makassar-kusut-pantes-enggak-jalan"
+   }
+  },
+  {
+   "id": "psel_pj_0054",
+   "isi": {
+    "tipping_fee": [
+     {
+      "nilai": 400000,
+      "satuan": "IDR/ton",
+      "catatan": "komponen pembiayaan dalam masa transisi ke Perpres 109/2025; Rp90.000 dari Pemkot, sisanya diharapkan dari bantuan pusat"
+     }
+    ]
+   },
+   "sumber": {
+    "tipping_fee": "https://listrikindonesia.com/detail/21731/psel-palembang-20-mw-siap-beroperasi-desember-2026"
+   }
+  },
+  {
+   "id": "psel_pjb_001",
+   "isi": {
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": null,
+      "nama": "Zhejiang Weiming Environment Protection",
+      "peran": "mitra pengelola (operator) terpilih"
+     }
+    ],
+    "harga_ppa": [
+     {
+      "nilai": 0.2,
+      "satuan": "USD/kWh",
+      "catatan": "tarif PJBL seluruh PSEL Perpres 109/2025; PJBL Bogor Raya 1 diteken menurut https://investortrust.id/business/116556/investasi-rp-2-8-triliun-psel-bogor-raya-1-bakal-olah-500000-ton-sampah-per-tahun"
+     }
+    ]
+   },
+   "sumber": {
+    "penyedia_teknologi": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/69b3e9114b09d/danantara-umumkan-zhejiang-weiming-jadi-pemenang-operator-psel-di-bogor-raya",
+    "harga_ppa": "https://katadata.co.id/finansial/korporasi/6a8e98cb4cf3d/danantara-resmikan-proyek-wte-bekasi-bakal-olah-500-ribu-sampah-per-tahun"
+   }
+  },
+  {
+   "id": "psel_pjb_004",
+   "isi": {
+    "kapasitas_ton_hari": [
+     1000
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://rri.co.id/regional/2599613/pemkab-bekasi-pastikan-psel-beroperasi-tanpa-biaya-tipping-fee"
+   }
+  }
+ ]
+}

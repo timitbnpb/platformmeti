@@ -16,6 +16,7 @@ import { kartu } from "/wilayah_profil_kartu.js";
 import { pakarHtml, pasangPakar, muatRujukPakar } from "/wilayah_pakar.js";
 import { namaBaku } from "/inti/nama_baku.js";
 import { klaimTempat, isiKlaim } from "/wilayah_klaim.js";
+import { muatTeks, tt } from "/info_kerangka.js";
 import { bagianWilayah, ruptlPerTahun, statusDesa, STATUS_DESA, lantai2 } from "/tertaut.js";
 import { kolomSvg, legendaHtml } from "/info_hijau.js";
 import { tombolPosterHtml } from "/inti/poster_hitung.js";
@@ -30,8 +31,8 @@ const TEK = ["hidro", "panas-bumi", "surya", "bayu", "bioenergi"];
 const FOSIL = ["pltu", "pltg", "pltd"];
 const EBT = ["plta", "pltb", "plt_bio", "pltp", "plts"];
 let TGL = "", PEL = null, PELTGL = "", DATA = null;
-const kos = (alasan) => `<span class="jm-wp-kos" title="${esc(alasan || t("wp.kos"))}" aria-label="${esc(alasan || t("wp.kos"))}">-</span>`;
-const nilaiAtau = (v, f) => (v == null ? kos() : f(v));
+const kosHtml = (alasan) => `<span class="jm-wp-kos" title="${esc(alasan || t("wp.kos"))}" aria-label="${esc(alasan || t("wp.kos"))}">-</span>`;
+const nilaiAtau = (v, f) => (v == null ? kosHtml() : f(v));
 const median = (a) => { const s = a.toSorted((x, y) => x - y), m = s.length >> 1; return s.length ? (s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2) : null; };
 const tautan = (u, teks) => (amanUrl(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(teks)}</a>` : esc(teks));
 const REG = new Map();
@@ -109,14 +110,14 @@ function ringkasan(p) {
   const isi = dl([
     [t("wp.k.ibu"), nilaiAtau(id.ibu_kota, esc)],
     [t("wp.k.luas"), nilaiAtau(id.luas_km2, (v) => `${esc(num(v, 0))} km²`)],
-    [t("wp.k.kab"), id.kabupaten != null ? esc(t("wp.k.kab_isi", { kab: num(id.kabupaten), kota: num(id.kota ?? 0) })) : kos()],
+    [t("wp.k.kab"), id.kabupaten != null ? esc(t("wp.k.kab_isi", { kab: num(id.kabupaten), kota: num(id.kota ?? 0) })) : kosHtml()],
     [t("wp.k.pend"), nilaiAtau(id.penduduk, (v) => `${esc(num(v))}${id.penduduk_tahun ? ` <small>(${id.penduduk_tahun})</small>` : ""}`)],
-    [t("wp.k.kepad"), id.penduduk != null && id.luas_km2 ? `${esc(num(id.penduduk / id.luas_km2, 0))} ${esc(t("wp.jiwa_km"))} <small>(${esc(t("an.est"))})</small>` : kos()],
+    [t("wp.k.kepad"), id.penduduk != null && id.luas_km2 ? `${esc(num(id.penduduk / id.luas_km2, 0))} ${esc(t("wp.jiwa_km"))} <small>(${esc(t("an.est"))})</small>` : kosHtml()],
     [t("wp.k.pdrb"), nilaiAtau(id.pdrb, (v) => `${esc(t("wp.n_triliun", { n: num(v.triliun, 0) }))} <small>(${v.tahun})</small>`)],
-    [t("wp.k.pdrbk"), nilaiAtau(id.pdrb_per_kapita_juta, (v) => `${esc(t("wp.n_jt_rp", { n: num(v, 1) }))} <small>(${esc(t("an.est"))})</small>`)],
+    [t("wp.k.pdrbk"), nilaiAtau(id.pdrb_per_kapita_juta, (v) => `${esc(t("wp.n_jt_rp", { n: num(v, 1) }))} <small>(${esc(id.pdrb?.tahun ?? "-")})</small>`)],
   ]);
-  const kaki = `<p class="jm-bantu">${esc(t("wp.cat.identitas"))}</p>`;
-  return seksi({ id: "ringkasan", ikon: "wilayah", topik: t("wp.ey.ringkasan"), judulHtml: j, aksiHtml: aksiHtml() + sumberDari(id.sumber, id.pdrb), isiHtml: isi, kakiHtml: kaki });
+  const kaki = `<p class="jm-bantu">${esc(tt("wil.identitas"))}</p>`;
+  return seksi({ id: "ringkasan", ikon: "wilayah", topik: t("wp.ey.ringkasan"), judulHtml: j, aksiHtml: aksiHtml() + sumberDari(id.sumber, id.penduduk_sumber, id.pdrb, id.pdrb_per_kapita_sumber), isiHtml: isi, kakiHtml: kaki });
 }
 
 /* ---------- 2. kelistrikan: SATU sumber utama (Statistik Ketenagalistrikan); HEESI jadi pembanding di ikon info ---------- */
@@ -141,7 +142,15 @@ function kelistrikan(p) {
   const grafik = jenis.length ? `<div class="jm-wp-box jm-wp-gbox">${grafikRapat(jenis.map((k) => ({ k: JENIS_K[k][0], ik: JENIS_K[k][1], label: t("wp.jenis." + k), a: kj[k] })), { satuan: "MW", label: t("wp.listrik.grafik") })}</div>` : "";
   const pl = pltp ? `<h3 class="jm-wp-h3">${esc(t("wp.pltp"))}</h3><ul class="jm-wp-pltp">${pltp.daftar.map((x) => `<li class="jm-wp-pk"><b>${esc(x.nama)}</b>${x.org ? `<a class="jm-wp-op" href="/o/${encodeURIComponent(x.org.id)}">${x.org.logo && /^\/img\//.test(x.org.logo) ? `<img src="${esc(x.org.logo)}" width="24" height="24" alt="" loading="lazy" decoding="async">` : ""}<span>${esc(x.org.nama)}</span></a>` : `<span class="jm-wp-op">${tautOrg(x.pemilik)}</span>`}${pilStatus("beroperasi")}</li>`).join("")}</ul>` : "";
   const kaki = kj ? `<p>${esc(t("wp.cat.dua_sumber", { a: kj.tahun, b: p.terpasang_mw?.tahun ?? "-", mw: p.terpasang_mw ? num(p.terpasang_mw.nilai, 1) : "-" }))}</p>` : "";
-  return seksi({ id: "kelistrikan", ikon: "analisis", topik: t("wp.ey.listrik"), judulHtml: j, aksiHtml: aksiHtml() + sumberDari(kj, desa, rs, pltp), isiHtml: `${st}${donut || grafik ? `<div class="jm-wp-dua">${donut}${grafik}</div>` : ""}${pl}`, kakiHtml: kaki });
+  return seksi({ id: "kelistrikan", ikon: "analisis", topik: t("wp.ey.listrik"), judulHtml: j, aksiHtml: aksiHtml() + sumberDari(kj, desa, rs, pltp, p.penerangan), isiHtml: `${st}${aksesDuaBasis(p)}${donut || grafik ? `<div class="jm-wp-dua">${donut}${grafik}</div>` : ""}${pl}`, kakiHtml: kaki });
+}
+
+/* Dua basis akses listrik berdampingan: rasio elektrifikasi (ESDM) dan sumber penerangan rumah tangga (BPS). Definisinya berbeda, keduanya ditampilkan. */
+function aksesDuaBasis(p) {
+  const b = p.penerangan, r = p.rasio_elektrifikasi;
+  if (!b) return "";
+  const baris = [[tt("wil.akses.esdm", { tahun: r?.tahun ?? "-" }), r?.nilai], [tt("wil.akses.pln", { tahun: b.tahun }), b.pln], [tt("wil.akses.non_pln", { tahun: b.tahun }), b.non_pln], [tt("wil.akses.tanpa", { tahun: b.tahun }), b.tanpa]];
+  return `<h3 class="jm-wp-h3">${esc(tt("wil.akses.j", { tanpa: num(b.tanpa, 2), esdm: r ? num(r.nilai, 2) : "-" }))}</h3><div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr><th>${esc(tt("wil.akses.basis"))}</th><th class="jm-num">%</th></tr></thead><tbody>${baris.map(([l, v]) => `<tr><td data-label="${esc(tt("wil.akses.basis"))}">${esc(l)}</td><td class="jm-num" data-label="%">${v == null ? "-" : esc(num(v, 2))}</td></tr>`).join("")}</tbody></table></div><p class="jm-bantu">${esc(tt("wil.akses.beda"))}</p>`;
 }
 
 /* ---------- status desa dibanding nasional (desa_energi.json) ---------- */
@@ -214,11 +223,11 @@ function potensi(p) {
   const j = adaPot && totPot > 0 ? hlHtml("wp.j.pot2", num(totPot, 0) + " MW", { nama: p.nama, persen: num((terpDiPot / totPot) * 100, 1) + "%" })
     : pb && !(pt["panas-bumi"] > 0) ? hlHtml("wp.j.potensi_nol", num(pb.nilai, 0) + " MW", { nama: p.nama }) : hlHtml("wp.j.potensi0", num(p.terpasang_mw.nilai, 1) + " MW", { nama: p.nama });
   const grafik = grafikRapat(baris.map((r) => ({ k: r.k, label: namaTek(r.k), a: r.mw, b: r.pot })), { satuan: "MW", label: t("wp.pot.grafik"), dua: [t("wp.col.terpasang"), t("wp.col.potensi")] });
-  const pilR = (v) => (v == null ? kos(t("wp.kos.real")) : `<span class="jm-pil ${v >= 50 ? "jm-pil-ok" : v >= 10 ? "jm-pil-warn" : ""}">${esc(num(v, 1))}%</span>`);
-  const mwTd = (v, alasan) => (v == null ? kos(alasan) : `<span class="jm-wp-v">${esc(num(v, v < 10 ? 1 : 0))} MW</span>`);
+  const pilR = (v) => (v == null ? kosHtml(t("wp.kos.real")) : `<span class="jm-pil ${v >= 50 ? "jm-pil-ok" : v >= 10 ? "jm-pil-warn" : ""}">${esc(num(v, 1))}%</span>`);
+  const mwTd = (v, alasan) => (v == null ? kosHtml(alasan) : `<span class="jm-wp-v">${esc(num(v, v < 10 ? 1 : 0))} MW</span>`);
   const L = (k) => esc(t(k));
   const tabel = `<div class="jm-gulir"><table class="jm-tabel jm-wp-tp"><colgroup><col class="jm-wp-tp-c1"><col><col><col><col></colgroup><thead><tr><th>${L("wl.col.tek")}</th><th class="jm-num">${L("wp.col.terpasang")}</th><th class="jm-num">${L("wp.col.potensi")}</th><th class="jm-num">${L("wp.col.sisa")}</th><th class="jm-num">${L("wp.col.real")}</th></tr></thead><tbody>${baris.map((r) =>
-    `<tr><td data-label="${L("wl.col.tek")}">${r.tp ? pilTekTaut(r.tp) : labelTek(r.k, namaTek(r.k))}</td><td data-label="${L("wp.col.terpasang")}" class="jm-num">${mwTd(r.mw, r.tp ? t("wp.kos.terpasang") : t("wp.kos.laut"))}</td><td data-label="${L("wp.col.potensi")}" class="jm-num">${r.pot != null ? `<span class="jm-wp-v"${r.parsial ? ` title="${esc(r.alasan)}"` : ""}>${esc(num(r.pot, 0))} MW${r.parsial ? "*" : ""}</span>` : kos(r.alasan)}</td><td data-label="${L("wp.col.sisa")}" class="jm-num">${mwTd(r.sisa, r.alasan || t("wp.kos.sisa"))}</td><td data-label="${L("wp.col.real")}" class="jm-num">${pilR(r.real)}</td></tr>`).join("")}</tbody></table></div>`;
+    `<tr><td data-label="${L("wl.col.tek")}">${r.tp ? pilTekTaut(r.tp) : labelTek(r.k, namaTek(r.k))}</td><td data-label="${L("wp.col.terpasang")}" class="jm-num">${mwTd(r.mw, r.tp ? t("wp.kos.terpasang") : t("wp.kos.laut"))}</td><td data-label="${L("wp.col.potensi")}" class="jm-num">${r.pot != null ? `<span class="jm-wp-v"${r.parsial ? ` title="${esc(r.alasan)}"` : ""}>${esc(num(r.pot, 0))} MW${r.parsial ? "*" : ""}</span>` : kosHtml(r.alasan)}</td><td data-label="${L("wp.col.sisa")}" class="jm-num">${mwTd(r.sisa, r.alasan || t("wp.kos.sisa"))}</td><td data-label="${L("wp.col.real")}" class="jm-num">${pilR(r.real)}</td></tr>`).join("")}</tbody></table></div>`;
   const induk = Object.values(B?.potensi || {}).find((c) => c.induk_kode);
   const pita = baris.some((r) => r.pra) ? t("wl.pita.pra") : induk ? t("wp.pita.ind", { induk: DATA?.baris.find((b) => b.kode === induk.induk_kode)?.nama || "" }) : "";
   const sur = atlas?.pvout_kwh_per_kwp_tahun ? `<p>${esc(t("wp.surya_atlas", { pv: num(atlas.pvout_kwh_per_kwp_tahun), ghi: num(atlas.ghi_kwh_per_m2_tahun ?? 0) }))}</p>` : "";
@@ -239,7 +248,7 @@ function rued(p, C) {
   const j = c?.status ? esc(t("wp.cap.j", { nama: p.nama, status: t("wp.cap.st." + c.status).toLocaleLowerCase(), r: num(c.rasio_persen, 0) })) : r.target_ebt_persen != null ? hlHtml("wp.j.rued_t", num(r.target_ebt_persen, 0) + "%", { nama: p.nama, perda: r.perda }) : hlHtml("wp.j.rued", "Perda " + r.perda, { nama: p.nama });
   const dok = unduhRegHtml({ judul: r.perda, url_sumber: r.url, url_pdf: c?.url_pdf, ...(reg || {}) });
   const perda = `<div class="jm-wp-pd">${lambang(p, 56)}<div class="jm-wp-pd-t"><b>${esc(t("wl.rued_ada", { perda: r.perda }))}</b><span>${esc(x?.judul ? namaBaku(x.judul).nama : t("wp.ey.rued"))}${th ? `, ${esc(th)}` : ""}</span></div><span class="jm-wp-pd-a">${dok}</span></div>`;
-  const ubin = (v, sub2) => `<div class="jm-wp-tg"><b>${v == null ? kos(t("wp.kos.target")) : esc(num(v, 0)) + "%"}</b><span>${esc(sub2)}</span>${v != null && tinjau ? `<em class="jm-pil jm-pil-warn">${esc(t("wp.rued.belum_tinjau"))}</em>` : ""}</div>`;
+  const ubin = (v, sub2) => `<div class="jm-wp-tg"><b>${v == null ? kosHtml(t("wp.kos.target")) : esc(num(v, 0)) + "%"}</b><span>${esc(sub2)}</span>${v != null && tinjau ? `<em class="jm-pil jm-pil-warn">${esc(t("wp.rued.belum_tinjau"))}</em>` : ""}</div>`;
   const target = `<div class="jm-wp-tgs">${ubin(k2025, t("wp.rued.tahun", { th: 2025 }))}${ubin(akhir?.persen ?? null, t("wp.rued.tahun", { th: akhir?.tahun ?? 2050 }))}</div>`;
   const rows = [{ k: "tgt", label: t("wp.rued.tahun", { th: 2025 }), a: k2025 }, { k: "tgt2", label: t("wp.rued.tahun", { th: akhir?.tahun ?? 2050 }), a: akhir?.persen ?? null }, { k: "real", label: t("wp.cap.real_p", { tahun: c?.realisasi_tahun ?? kj?.tahun ?? "" }), a: porsi }]
     .map((q) => ({ ...q, labelHtml: `<span class="jm-wp-tl jm-gb-${q.k}">${esc(q.label)}</span>`, aTeks: q.a == null ? null : num(q.a, 1) + "%" }));
@@ -258,11 +267,11 @@ function proyek(p) {
   const mw = p.mw_proyek ?? 0;
   const hit = (f) => { const m = new Map(); for (const x of A) m.set(f(x), (m.get(f(x)) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
   const rinci = `<div class="jm-wp-pil">${hit((x) => x.teknologi).map(([k, n]) => `<span class="jm-wp-pilgrup">${pilTek(k)} <b>${n}</b></span>`).join("")}${hit((x) => x.status || ST0).map(([k, n]) => `<span class="jm-wp-pilgrup">${pilStatus(k)} <b>${n}</b></span>`).join("")}</div>`;
-  const progPil = (a) => (a || []).map((g) => `<span class="jm-pil jm-wp-prog">${esc(ada("pj.pn." + g) ? t("pj.pn." + g) : g)}</span>`).join(" ");
-  const pengTd = (x) => (x.peng ? (x.peng.id && !x.peng.generik ? `<a href="/o/${encodeURIComponent(x.peng.id)}">${esc(x.peng.nama)}</a>` : x.peng.generik ? `<span class="jm-wp-redup">${esc(x.peng.nama)}</span>` : esc(x.peng.nama)) : kos());
+  const progPilHtml = (a) => (a || []).map((g) => `<span class="jm-pil jm-wp-prog">${esc(ada("pj.pn." + g) ? t("pj.pn." + g) : g)}</span>`).join(" ");
+  const pengTd = (x) => (x.peng ? (x.peng.id && !x.peng.generik ? `<a href="/o/${encodeURIComponent(x.peng.id)}">${esc(x.peng.nama)}</a>` : x.peng.generik ? `<span class="jm-wp-redup">${esc(x.peng.nama)}</span>` : esc(x.peng.nama)) : kosHtml());
   const L = (k) => esc(t(k));
   const tb = `<div class="jm-gulir"><table class="jm-tabel"><thead><tr><th>${L("wl.col.proyek")}</th><th>${L("wl.col.tek")}</th><th>${L("wp.col.program")}</th><th>${L("wp.col.peng")}</th><th class="jm-num">${L("wl.col.kap")}</th><th>${L("wl.col.status")}</th></tr></thead><tbody>${A.map((x, i) =>
-    `<tr${i >= PER_PROYEK ? " hidden" : ""}><td data-label="${L("wl.col.proyek")}">${x.profil === false ? esc(namaBersih(x)) : `<a href="/p/${encodeURIComponent(x.id)}">${esc(namaBersih(x))}</a>`}</td><td data-label="${L("wl.col.tek")}">${pilTekTaut(x.teknologi)}</td><td data-label="${L("wp.col.program")}">${x.program?.length ? progPil(x.program) : kos()}</td><td data-label="${L("wp.col.peng")}">${pengTd(x)}</td><td data-label="${L("wl.col.kap")}" class="jm-num">${x.mw == null ? kos() : esc(num(x.mw, 1) + " " + (x.satuan || "MW"))}</td><td data-label="${L("wl.col.status")}">${pilStatus(x.status || ST0)}</td></tr>`).join("")}</tbody></table></div>` + navLokal({ total: A.length, per: PER_PROYEK, satuan: "jm.pag.u.proyek" });
+    `<tr${i >= PER_PROYEK ? " hidden" : ""}><td data-label="${L("wl.col.proyek")}">${x.profil === false ? esc(namaBersih(x)) : `<a href="/p/${encodeURIComponent(x.id)}">${esc(namaBersih(x))}</a>`}</td><td data-label="${L("wl.col.tek")}">${pilTekTaut(x.teknologi)}</td><td data-label="${L("wp.col.program")}">${x.program?.length ? progPilHtml(x.program) : kosHtml()}</td><td data-label="${L("wp.col.peng")}">${pengTd(x)}</td><td data-label="${L("wl.col.kap")}" class="jm-num">${x.mw == null ? kosHtml() : esc(num(x.mw, 1) + " " + (x.satuan || "MW"))}</td><td data-label="${L("wl.col.status")}">${pilStatus(x.status || ST0)}</td></tr>`).join("")}</tbody></table></div>` + navLokal({ total: A.length, per: PER_PROYEK, satuan: "jm.pag.u.proyek" });
   return seksi({ id: "proyek", ikon: "proyek", topik: t("wp.ey.proyek"), judulHtml: hlHtml("wp.j.proyek", num(A.length), { nama: p.nama, mw: num(mw, 0) }), aksiHtml: aksiHtml({ csv: true }) + sumberDari({ sumber: t("wl.sumber_proyek"), tanggal: "" }), isiHtml: rinci + tb, kakiHtml: `<p class="jm-bantu">${esc(t("wp.cat.proyek"))}</p>` });
 }
 
@@ -314,23 +323,25 @@ async function isiMetiWilayah(p) {
 let RAPOR = null, raporTerpasang = false;
 export async function profilProvinsi(p, data, $) {
   ringkasPonsel({ per: 5, daftar: ".jm-wp-orgs" });
-  const K = kartu({ seksi, sumberDari, namaBersih, peringkat, UKUR, fmt, satuan, kos, juta, hlHtml, aksiHtml });
+  const K = kartu({ seksi, sumberDari, namaBersih, peringkat, UKUR, fmt, satuan, kos: kosHtml, juta, hlHtml, aksiHtml });
   document.title = t("wl.profil_title", { nama: p.nama }); TGL = data.dibangun_pada; DATA = data;
   try { const pl = await muatData("peluang.json"); PELTGL = pl.meta.diperbarui; PEL = new Map(pl.baris.map((b) => [b.kode, b])); } catch (e) { /* tanpa RUEN: tabel potensi memakai panas bumi saja */ }
   try { for (const r of (await muatData("regulasi.json")).baris) REG.set(r.id, r); } catch (e) { /* tautan sumber saja */ }
   await muatRujukPakar();
+  await muatTeks("wilayah").catch(() => {});
   let d = null, cap = null;
   try { cap = await muatData("rued_capaian.json"); } catch (e) { /* kartu capaian disembunyikan */ }
   try { d = await muatData("wilayah/" + encodeURIComponent(p.kode) + ".json"); } catch (e) { /* bagian tambahan disembunyikan */ }
   let ds = null;
   try { ds = await muatData("desa_energi.json"); } catch (e) { /* bagian status desa disembunyikan */ }
-  $("profil-isi").innerHTML = kepala(data, p) + [ringkasan(p), kelistrikan(p), desa(p, ds), potensi(p), '<div id="wpr-ruptl" class="jm-hantu"></div>', '<div class="tp-wadah" id="tpAnalisis"></div>', rued(p, cap), K.petaSeksi(p), klaimTempat(), proyek(p), K.organisasi(p), '<div id="wp-meti"></div>', pakar(p, d), regulasi(p), K.emisi(p, d), await bagianWilayah(p.kode, p.nama).catch(() => ""), berita(p, d), '<div class="tp-wadah" id="tpWaktu"></div>', K.banding(data, p), '<div class="tp-wadah" id="tpRapor"></div>', await terkaitHtml("provinsi", String(p.kode), { kecuali: ["proyek", "org", "berita"] })].join("");
+  $("profil-isi").innerHTML = kepala(data, p) + [ringkasan(p), kelistrikan(p), desa(p, ds), potensi(p), '<div id="wp-ptn"></div>', '<div id="wpr-ruptl" class="jm-hantu"></div>', '<div class="tp-wadah" id="tpAnalisis"></div>', rued(p, cap), K.petaSeksi(p), klaimTempat(), proyek(p), K.organisasi(p), '<div id="wp-meti"></div>', pakar(p, d), regulasi(p), K.emisi(p, d), await bagianWilayah(p.kode, p.nama).catch(() => ""), berita(p, d), '<div class="tp-wadah" id="tpWaktu"></div>', K.banding(data, p), '<div class="tp-wadah" id="tpRapor"></div>', await terkaitHtml("provinsi", String(p.kode), { kecuali: ["proyek", "org", "berita"] })].join("");
   $("cara").innerHTML = `<p>${esc(t("wl.cara_profil"))}</p>${["potensi", "sisa", "capaian", "peringkat", "emisi"].map((k) => `<p><b>${esc(t("met.pw." + k + ".j"))}.</b> ${esc(t("met.pw." + k))}</p>`).join("")}<p><a href="/metode#peta-wilayah">${esc(t("wl.cara_link"))}</a></p>`;
   $("profil-isi").querySelector(".jm-wp-nama .jm-ex-aksi")?.insertAdjacentHTML("afterbegin", tombolIkuti({ jenis: "provinsi", id: p.kode, nama: p.nama }));
   pasangIkuti($("profil-isi"));
   pasangBar($("profil-isi")); warnaiDesa($("profil-isi")); petaMini(p);
   isiRuptl(p, document.getElementById("wpr-ruptl"));
   isiMetiWilayah(p); isiKlaim(p);
+  import("/potensi_prov.js").then((m) => m.pasangDiWilayah(document.getElementById("wp-ptn"), p.kode)).catch(() => {}); /* analisis Potensi Indonesia (E-49); berkas belum terbit = kartu tidak tampil */
   K.pasang($("profil-isi")); pasangPakar($("profil-isi"));
   RAPOR = { p, C: cap }; if (!raporTerpasang) { raporTerpasang = true; pasangRapor($("profil-isi"), () => RAPOR); }
   K.bukaPeta(p);

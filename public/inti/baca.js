@@ -1,5 +1,5 @@
 /* Kontras tinggi dan tiga ukuran huruf (GM-13). Keadaan: localStorage jm-kontras dan jm-huruf, atribut di <html>.
-   Sebelum cat pertama dipasang /tema.js (yang juga memuat /inti/baca.css); modul ini hanya kontrol di kaki. */
+   Sebelum cat pertama dipasang /tema.js. Lembar /inti/baca.css hanya dimuat bila salah satunya menyala. */
 export const UKURAN = ["", "besar", "sangat"];
 const ATUR = { kontras: ["jm-kontras", ["", "tinggi"]], huruf: ["jm-huruf", UKURAN] };
 
@@ -7,6 +7,7 @@ const ATUR = { kontras: ["jm-kontras", ["", "tinggi"]], huruf: ["jm-huruf", UKUR
 export function atur(akar, jenis, nilai, penyimpan) {
   const [kunci, sah] = ATUR[jenis], v = sah.includes(nilai) ? nilai : "";
   if (v) akar.dataset[jenis] = v; else delete akar.dataset[jenis];
+  if (v && akar.ownerDocument && !akar.querySelector('link[href="/inti/baca.css"]')) akar.ownerDocument.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/inti/baca.css">');
   try { const p = penyimpan || localStorage; if (v) p.setItem(kunci, v); else p.removeItem(kunci); } catch (e) {}
   return v;
 }

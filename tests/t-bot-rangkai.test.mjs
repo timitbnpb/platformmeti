@@ -27,14 +27,14 @@ test('T06 satu langkah gagal tidak menggagalkan putaran; turunan berhenti; masuk
   const lap = await rangkai({ jadwal: 'bulanan', kini: '2026-11-11', tulis: false, ada: () => false, lariFn, panenFn, log: () => {} });
   assert.deepEqual(lap.panen.gagal, ['a']);
   assert.match(lap['bangun:data_atlas.mjs'], /^gagal exit 1/);
-  assert.match(lap['bangun:data_kelistrikan.mjs'], /dilewati|ok/);
-  assert.ok(dipanggil.length === 0 || dipanggil.some((x) => x.endsWith('data_kelistrikan.mjs')), 'langkah bangun lain tetap jalan');
+  assert.match(lap['bangun:perizinan_indeks.mjs'], /dilewati|ok/);
+  assert.ok(dipanggil.length === 0 || dipanggil.some((x) => x.endsWith('perizinan_indeks.mjs')), 'langkah bangun lain tetap jalan');
   assert.match(lap['sambung:data_direktori.mjs'], /dilewati: masukan tidak ada/, 'data-panen tidak ada di runner');
   assert.match(lap['potret:potret.mjs'], /dilewati/);
 });
 test('T06 jadwal harian tidak menjalankan langkah bulanan', async () => {
   const lap = await rangkai({ jadwal: 'harian', kini: '2026-11-11', kering: true, panenFn: async () => ({ hasil: [], isu: [] }), log: () => {} });
-  assert.deepEqual(Object.keys(lap), ['panen', 'bangun:berita_turunan.mjs', 'bangun:rekonsiliasi.mjs', 'bangun:proyek_macet.mjs', 'bangun:apa_baru.mjs', 'salin:beranda.mjs', 'salin:kalender_rilis.mjs', 'salin:beda_potret.mjs', 'salin:riwayat_angka.mjs']);
+  assert.deepEqual(Object.keys(lap), ['panen', 'bangun:berita_turunan.mjs', 'bangun:rekonsiliasi.mjs', 'bangun:proyek_macet.mjs', 'bangun:apa_baru.mjs', 'salin:beranda.mjs', 'salin:kalender_rilis.mjs', 'salin:riwayat_angka.mjs']);
 });
 
 // bot_pr dengan git nyata
@@ -85,6 +85,15 @@ test('T06 bot_pr: isu tidak dobel bila sudah terbuka; putaran kedua menumpuk di 
   dalam(t.kerja, () => jalankanPr({ jadwal: 'mingguan', kini: '2026-11-12', jalan: t.jalan, log: () => {} }));
   const isi = git(t.asal, 'ls-tree', '-r', '--name-only', 'data-bot');
   assert.match(isi, /public\/data\/b\.json/); assert.match(isi, /public\/data\/c\.json/);
+});
+test('T06 bot_pr: berkas yang kehilangan isian bersumber dikembalikan, perubahan lain tetap masuk', () => {
+  const t = siapkan(), f = path.join(t.kerja, 'public/data/isian.json');
+  fs.writeFileSync(f, '{"baris":[{"mw":5,"sumber_isian":{"mw":"https://x.id"}}]}');
+  git(t.kerja, 'add', '-A'); git(t.kerja, '-c', 'user.name=u', '-c', 'user.email=u@x.id', 'commit', '-q', '-m', 'isian'); git(t.kerja, 'push', '-q', 'origin', 'HEAD:main');
+  fs.writeFileSync(f, '{"baris":[{"mw":null}]}'); fs.writeFileSync(path.join(t.kerja, 'public/data/d.json'), '{"baris":[1]}');
+  const r = dalam(t.kerja, () => jalankanPr({ jadwal: 'mingguan', kini: '2026-11-11', jalan: t.jalan, log: () => {} }));
+  assert.deepEqual(r.berubah, ['public/data/d.json']);
+  assert.match(fs.readFileSync(f, 'utf-8'), /sumber_isian/);
 });
 test('T06 jalur putih-daftar dan normalisasi cap', () => {
   assert.ok(jalurBoleh('public/data/a.json') && jalurBoleh('hukum/uu/2007/x.md') && !jalurBoleh('src/worker.js') && !jalurBoleh('public/data/../../src/x') && !jalurBoleh('.github/workflows/x.yml'));

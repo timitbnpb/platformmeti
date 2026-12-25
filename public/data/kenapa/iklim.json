@@ -1,0 +1,1451 @@
+{
+ "ringkas": {
+  "id": "Pemanasan global disebabkan manusia, terutama dari batubara, minyak, gas, dan pembukaan lahan. Di Indonesia dampaknya menyangkut pesisir, air, pangan, dan kesehatan, sementara asap dan partikel dari pembakaran sudah merugikan sekarang. Energi menyumbang sekitar separuh emisi Indonesia, dan energi terbarukan dapat memangkas sebagiannya; kendaraan, industri, dan kebocoran bahan bakar juga perlu langkah lain. Di luar energi, perlu urusan hutan, pertanian, limbah, serta adaptasi.",
+  "en": "Global warming is caused by people, mainly through coal, oil, gas and land clearing. In Indonesia it affects coasts, water, food and health, while smoke and particles from burning already do harm today. Energy is about half of Indonesia's emissions, and renewable energy can cut part of that; vehicles, industry and fuel leaks need other measures too. Outside energy, work is needed on forests, farming, waste and adaptation.",
+  "zh": "全球变暖由人类造成，主要来自煤炭、石油、天然气和土地开垦。在印尼，它影响沿海、水资源、粮食和健康，而燃烧产生的烟尘和颗粒物现在就在造成危害。能源约占印尼排放的一半，可再生能源能减少其中一部分；车辆、工业和燃料泄漏还需要其他措施。能源之外，还需在森林、农业、废弃物和适应方面下功夫。"
+ },
+ "butir": [
+  {
+   "k": "sebab-pemanasan",
+   "judul": {
+    "id": "Pemanasan sekarang disebabkan kegiatan manusia",
+    "en": "Current warming is caused by human activity",
+    "zh": "当前的变暖由人类活动造成"
+   },
+   "isi": {
+    "id": "Panel ilmiah PBB (IPCC) menyatakan manusia, terutama lewat emisi gas rumah kaca, sudah jelas menyebabkan pemanasan global. Sumbernya pembakaran batubara, minyak, dan gas, penebangan dan perubahan lahan, pertanian, serta limbah. Untuk 2010 sampai 2019, perkiraan terbaik kenaikan suhu akibat manusia 1,07 derajat C (rentang 0,8 sampai 1,3). Pengaruh matahari dan gunung api hanya sekitar minus 0,1 sampai plus 0,1 derajat.",
+    "en": "The UN science panel (IPCC) states that human activities, mainly greenhouse gas emissions, have unequivocally caused global warming. The sources are burning coal, oil and gas, clearing and changing land, farming and waste. For 2010 to 2019 the best estimate of human-caused warming is 1.07 degrees C (range 0.8 to 1.3). Solar and volcanic drivers account for only about minus 0.1 to plus 0.1 degrees.",
+    "zh": "联合国政府间气候变化专门委员会（IPCC）认定，人类活动（主要是温室气体排放）毫无疑问导致了全球变暖。排放来自燃烧煤炭、石油和天然气，毁林和土地利用变化，农业以及废弃物。2010至2019年人为升温的最佳估计为1.07摄氏度（范围0.8至1.3）。太阳和火山因素仅约负0.1至正0.1摄氏度。"
+   },
+   "sumber": [
+    {
+     "nama": "IPCC, AR6 Synthesis Report: Summary for Policymakers",
+     "url": "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf",
+     "tanggal": "2023-03"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "suhu-naik",
+   "judul": {
+    "id": "2015 sampai 2025 adalah sebelas tahun terpanas yang pernah tercatat",
+    "en": "2015 to 2025 were the eleven warmest years on record",
+    "zh": "2015至2025年是有记录以来最热的十一年"
+   },
+   "isi": {
+    "id": "Menurut Organisasi Meteorologi Dunia (WMO), suhu rata-rata bumi pada 2025 berada 1,43 derajat C (plus minus 0,13) di atas rata-rata 1850 sampai 1900. Tahun 2025 menjadi tahun terpanas kedua atau ketiga, tergantung kumpulan datanya. Rekor masih dipegang 2024 dengan 1,55 derajat. Satu tahun di atas 1,5 derajat belum berarti batas Perjanjian Paris terlampaui, karena batas itu dinilai dari rata-rata jangka panjang.",
+    "en": "According to the World Meteorological Organization (WMO), global mean temperature in 2025 was 1.43 degrees C (plus or minus 0.13) above the 1850 to 1900 average. It was the second or third warmest year, depending on the dataset. The record is still 2024 at 1.55 degrees. A single year above 1.5 degrees does not mean the Paris Agreement limit has been breached, because that limit is judged on a long-term average.",
+    "zh": "世界气象组织（WMO）指出，2025年全球平均气温比1850至1900年平均值高1.43摄氏度（正负0.13）。按不同数据集，它是第二或第三热的年份。最热纪录仍是2024年的1.55摄氏度。单一年份超过1.5摄氏度并不等于突破《巴黎协定》限值，因为该限值按长期平均值判断。"
+   },
+   "sumber": [
+    {
+     "nama": "WMO, State of the Global Climate 2025",
+     "url": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "karbon-dioksida",
+   "judul": {
+    "id": "CO2 di udara sekitar separuh lebih tinggi daripada sebelum industri",
+    "en": "CO2 in the air is about half again as high as before industry",
+    "zh": "大气中二氧化碳比工业化前高出约一半"
+   },
+   "isi": {
+    "id": "Konsentrasi CO2 global pada 2024 mencapai 423,9 ppm, atau 152% dari tingkat sekitar 1750. Di stasiun Mauna Loa, rata-rata 2025 tercatat 427,35 ppm, naik dari 316,91 ppm pada 1960. Emisi CO2 dari bahan bakar fosil diproyeksikan 38,1 miliar ton pada 2025, rekor baru. CO2 bertahan lama di atmosfer, jadi yang menentukan suhu adalah jumlah emisi yang menumpuk sejak awal industri.",
+    "en": "Global CO2 concentration reached 423.9 ppm in 2024, 152% of the level around 1750. At the Mauna Loa station the 2025 mean was 427.35 ppm, up from 316.91 ppm in 1960. Fossil CO2 emissions were projected at 38.1 billion tonnes in 2025, a new record. CO2 stays in the atmosphere for a long time, so temperature follows the total that has piled up since industry began.",
+    "zh": "2024年全球二氧化碳浓度达423.9 ppm，是约1750年水平的152%。莫纳罗亚观测站2025年均值为427.35 ppm，1960年为316.91 ppm。2025年化石燃料二氧化碳排放预计达381亿吨，创新高。二氧化碳在大气中停留很久，因此气温取决于工业化以来累积的排放总量。"
+   },
+   "sumber": [
+    {
+     "nama": "WMO, State of the Global Climate 2025",
+     "url": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "NOAA Global Monitoring Laboratory, Mauna Loa annual mean CO2",
+     "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Global Carbon Project, Global Carbon Budget 2025 (press release)",
+     "url": "https://www.cger.nies.go.jp/gcp/pdf/20251113/GCB%202025%20press%20release.pdf",
+     "tanggal": "2025-11-13"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "porsi-energi",
+   "judul": {
+    "id": "Energi menyumbang sekitar tiga perempat emisi dunia, di Indonesia sekitar separuh",
+    "en": "Energy is about three quarters of world emissions and about half of Indonesia's",
+    "zh": "能源约占全球排放的四分之三，在印尼约占一半"
+   },
+   "isi": {
+    "id": "Pada 2023, pembakaran bahan bakar dan kebocorannya menyumbang 76,7% emisi gas rumah kaca dunia. Di Indonesia porsinya 48,6%, disusul perubahan lahan dan kehutanan 29,8%, pertanian 9,8%, limbah 9,1%, dan proses industri 2,7%. Listrik dan panas saja sekitar 354 juta ton setara CO2. Jadi energi terbarukan penting, tetapi tidak menyelesaikan emisi dari hutan, gambut, sawah, ternak, dan sampah.",
+    "en": "In 2023, burning fuels and fuel leaks produced 76.7% of world greenhouse gas emissions. In Indonesia the share was 48.6%, followed by land-use change and forestry at 29.8%, agriculture 9.8%, waste 9.1% and industrial processes 2.7%. Electricity and heat alone were about 354 million tonnes of CO2 equivalent. Renewable energy therefore matters, but it does not solve emissions from forests, peat, rice fields, livestock and waste.",
+    "zh": "2023年，燃料燃烧及泄漏占全球温室气体排放的76.7%。印尼这一比例为48.6%，其次是土地利用变化和林业29.8%、农业9.8%、废弃物9.1%、工业过程2.7%。仅电力和热力就约354百万吨二氧化碳当量。可再生能源很重要，但解决不了森林、泥炭地、稻田、牲畜和垃圾的排放。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, greenhouse gas emissions by sector (Climate Watch)",
+     "url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/teknologi"
+  },
+  {
+   "k": "laut-naik",
+   "judul": {
+    "id": "Laut naik lebih cepat, dan pesisir Indonesia termasuk yang paling terpapar",
+    "en": "Seas are rising faster and Indonesia's coasts are among the most exposed",
+    "zh": "海平面上升加快，印尼沿海属暴露程度最高之列"
+   },
+   "isi": {
+    "id": "Muka laut rata-rata dunia pada akhir 2025 sekitar 11 cm di atas Januari 1993. Lajunya 2,65 mm per tahun pada 1993 sampai 2011 dan 4,75 mm pada 2012 sampai 2025. Indonesia berada di urutan kelima dunia untuk jumlah penduduk di pesisir rendah. Tanpa adaptasi, pada 2070 sampai 2100 sekitar 1,4 juta (emisi rendah) sampai 4,2 juta orang (emisi tinggi) bisa terkena banjir pesisir setiap tahun. Penurunan tanah, antara lain akibat pengambilan air tanah, memperparahnya.",
+    "en": "Global mean sea level at the end of 2025 was about 11 cm above January 1993. It rose 2.65 mm a year in 1993 to 2011 and 4.75 mm a year in 2012 to 2025. Indonesia ranks fifth in the world for population in low-lying coastal zones. Without adaptation, about 1.4 million (low emissions) to 4.2 million people (high emissions) could be flooded on the coast each year in 2070 to 2100. Land subsidence, partly from groundwater pumping, makes it worse.",
+    "zh": "2025年底全球平均海平面比1993年1月高约11厘米。1993至2011年每年上升2.65毫米，2012至2025年为4.75毫米。印尼低海拔沿海地区人口居世界第五。若不采取适应措施，2070至2100年每年约有140万（低排放）至420万人（高排放）遭受沿海洪水。地面沉降（部分因抽取地下水）使情况更糟。"
+   },
+   "sumber": [
+    {
+     "nama": "WMO, State of the Global Climate 2025",
+     "url": "https://heathealth.info/wp-content/uploads/WMO-1391-2025_en.pdf",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "World Bank Group and ADB, Climate Risk Country Profile: Indonesia",
+     "url": "https://www.adb.org/sites/default/files/publication/700411/climate-risk-country-profile-indonesia.pdf",
+     "tanggal": "2021"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "panas-banjir-kekeringan",
+   "judul": {
+    "id": "Indonesia diproyeksikan lebih panas, dengan banjir dan kekeringan lebih berat",
+    "en": "Indonesia is projected to be hotter, with heavier floods and droughts",
+    "zh": "预计印尼将更热，洪水和干旱更严重"
+   },
+   "isi": {
+    "id": "Data ERA5 menunjukkan 2024 sebagai tahun terpanas Indonesia sejak 1940, sekitar 0,88 derajat di atas rata-rata 1991 sampai 2020. Kajian World Bank dan ADB (2021) memproyeksikan tambahan pemanasan 0,8 sampai 1,4 derajat pada 2050-an. Penduduk yang terkena banjir sungai ekstrem bisa bertambah sekitar 1,4 juta pada 2035 sampai 2044 dibanding 1971 sampai 2004 (kisaran 0,8 sampai 2,5 juta). Peluang kekeringan parah dalam setahun, kini sekitar 4%, bisa kira-kira berlipat dua pada 2090-an. Proyeksi curah hujan masih sangat bervariasi antarwilayah.",
+    "en": "ERA5 data show 2024 as Indonesia's warmest year since 1940, about 0.88 degrees above the 1991 to 2020 average. A World Bank and ADB study (2021) projects further warming of 0.8 to 1.4 degrees by the 2050s. The population hit by extreme river floods could grow by about 1.4 million in 2035 to 2044 compared with 1971 to 2004 (range 0.8 to 2.5 million). The yearly chance of severe drought, now about 4%, could roughly double by the 2090s. Rainfall projections still vary widely between regions.",
+    "zh": "ERA5数据显示，2024年是印尼1940年以来最热的一年，比1991至2020年平均值高约0.88摄氏度。世界银行与亚行2021年的研究预计，到2050年代将再升温0.8至1.4摄氏度。2035至2044年受极端河流洪水影响的人口可能比1971至2004年增加约140万（范围80万至250万）。每年发生严重干旱的概率目前约4%，到2090年代可能大致翻倍。各地区降雨预测仍差异很大。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, annual temperature anomalies (Copernicus ERA5)",
+     "url": "https://ourworldindata.org/grapher/annual-temperature-anomalies",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "World Bank Group and ADB, Climate Risk Country Profile: Indonesia",
+     "url": "https://www.adb.org/sites/default/files/publication/700411/climate-risk-country-profile-indonesia.pdf",
+     "tanggal": "2021"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "pangan-ikan-karang",
+   "judul": {
+    "id": "Padi, ikan, dan terumbu karang ikut terancam",
+    "en": "Rice, fisheries and coral reefs are also at risk",
+    "zh": "水稻、渔业和珊瑚礁同样面临风险"
+   },
+   "isi": {
+    "id": "Perubahan pola El Nino bisa menggeser awal dan lama musim hujan, sedangkan suhu yang lebih tinggi diproyeksikan menurunkan hasil padi. Sejumlah model memperkirakan potensi tangkapan ikan di perairan Indonesia turun sekitar 13% sampai 29% pada 2050, tergantung emisi, meski di selatan Jawa ada model yang menunjukkan kenaikan. Pada 2100, tutupan karang bisa hilang 25% (emisi menengah) sampai 82% (emisi tinggi). Angka ini proyeksi model dengan ketidakpastian besar.",
+    "en": "Changing El Nino patterns may shift the onset and length of the rainy season, and higher temperatures are projected to cut rice yields. Some models put the drop in fish catch potential in Indonesian waters at about 13% to 29% by 2050, depending on emissions, although some show gains south of Java. By 2100, coral cover could fall by 25% (medium emissions) to 82% (high emissions). These are model projections with large uncertainty.",
+    "zh": "厄尔尼诺格局变化可能改变雨季的开始时间和长度，气温升高预计会降低水稻产量。部分模型估计，到2050年印尼海域渔获潜力将下降约13%至29%（取决于排放），但也有模型显示爪哇南部会增加。到2100年，珊瑚覆盖可能减少25%（中等排放）至82%（高排放）。这些是模型预测，不确定性很大。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank Group and ADB, Climate Risk Country Profile: Indonesia",
+     "url": "https://www.adb.org/sites/default/files/publication/700411/climate-risk-country-profile-indonesia.pdf",
+     "tanggal": "2021"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "polusi-udara",
+   "judul": {
+    "id": "Udara kotor diperkirakan memotong rata-rata umur orang Indonesia 1,3 tahun",
+    "en": "Dirty air is estimated to cut the average Indonesian life by 1.3 years",
+    "zh": "据估计空气污染使印尼人平均寿命缩短1.3年"
+   },
+   "isi": {
+    "id": "State of Global Air memperkirakan polusi udara terkait 7,9 juta kematian di dunia pada 2023, termasuk 4,9 juta dari partikel halus di luar ruang dan 2,8 juta dari asap di dalam rumah. Indonesia mencatat lebih dari 100.000. Indeks AQLI memperkirakan penduduk Indonesia rata-rata bisa hidup 1,3 tahun lebih lama bila PM2.5 memenuhi pedoman WHO 5 mikrogram per meter kubik. Polusi datang dari banyak sumber, antara lain kendaraan, industri, pembangkit, dan pembakaran.",
+    "en": "State of Global Air estimates that air pollution was linked to 7.9 million deaths worldwide in 2023, including 4.9 million from outdoor fine particles and 2.8 million from household smoke. Indonesia had more than 100,000. The AQLI index estimates the average Indonesian could live 1.3 years longer if PM2.5 met the WHO guideline of 5 micrograms per cubic metre. Pollution has many sources, including vehicles, industry, power plants and burning.",
+    "zh": "《全球空气状况》估计，2023年全球有790万人的死亡与空气污染有关，其中490万来自室外细颗粒物，280万来自室内烟尘；印尼超过10万人。AQLI指数估计，若PM2.5达到世卫组织每立方米5微克的指导值，印尼人平均可多活1.3年。污染来源很多，包括车辆、工业、电厂和露天焚烧。"
+   },
+   "sumber": [
+    {
+     "nama": "Health Effects Institute, State of Global Air 2025",
+     "url": "https://www.stateofglobalair.org/sites/default/files/documents/2025-10/soga-2025-report.pdf",
+     "tanggal": "2025-10-23"
+    },
+    {
+     "nama": "EPIC University of Chicago, AQLI Indonesia Fact Sheet 2025",
+     "url": "https://aqli.epic.uchicago.edu/files/Indonesia%20FactSheet_2025.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "polusi-pltu",
+   "judul": {
+    "id": "PLTU batubara diperkirakan terkait 10.500 kematian per tahun di Indonesia",
+    "en": "Coal power is estimated to cause 10,500 deaths a year in Indonesia",
+    "zh": "估计煤电在印尼每年导致10500人死亡"
+   },
+   "isi": {
+    "id": "Pemodelan CREA dan IESR memperkirakan emisi udara PLTU batubara pada 2022 menyebabkan 10.500 kematian (rentang 6.500 sampai 16.400) dan biaya kesehatan 7,4 miliar dolar AS. Dalam skenario kebijakan saat itu, angkanya naik menjadi sekitar 16.600 per tahun menjelang puncak kapasitas. Ini hasil model, bukan hitungan korban satu per satu. Pensiun PLTU hanya menambah manfaat bila listrik penggantinya lebih bersih dan pasokannya tetap andal.",
+    "en": "Modelling by CREA and IESR estimates that coal power air emissions in 2022 caused 10,500 deaths (range 6,500 to 16,400) and health costs of USD 7.4 billion. Under the policies of the time, the toll rises to about 16,600 a year as capacity peaks. These are model results, not a count of individual victims. Retiring coal plants only delivers the benefit if the replacement power is cleaner and supply stays reliable.",
+    "zh": "CREA与IESR的模型估计，2022年燃煤电厂的大气排放导致10500人死亡（范围6500至16400），健康成本74亿美元。按当时政策情景，装机达峰前后每年死亡约16600人。这是模型结果，并非逐一统计的受害者。只有替代电力更清洁且供应可靠，煤电退役才能带来这一收益。"
+   },
+   "sumber": [
+    {
+     "nama": "CREA and IESR, Health benefits of just energy transition and coal phase-out in Indonesia",
+     "url": "https://energyandcleanair.org/wp/wp-content/uploads/2023/07/CREA_IESR_Health-Benefits-of-Just-Energy-Transition-and-Coal-Phase-out-in-Indonesia_EN_07.2023.pdf",
+     "tanggal": "2023-07"
+    }
+   ],
+   "href": "/transisi-pltu"
+  },
+  {
+   "k": "anggaran-karbon",
+   "judul": {
+    "id": "Sisa anggaran karbon 1,5 derajat hampir habis",
+    "en": "The remaining carbon budget for 1.5 degrees is nearly gone",
+    "zh": "1.5摄氏度的剩余碳预算几近耗尽"
+   },
+   "isi": {
+    "id": "Anggaran karbon adalah jumlah CO2 yang masih boleh dilepas sebelum batas suhu tertentu terlampaui. Global Carbon Budget 2025 memperkirakan sisa untuk 1,5 derajat tinggal 170 miliar ton, setara empat tahun emisi 2025. IPCC, dihitung dari awal 2020, menyebut 500 miliar ton untuk peluang 50% di 1,5 derajat dan 1.150 miliar ton untuk peluang 67% di 2 derajat. Tiap 1.000 miliar ton CO2 menambah suhu sekitar 0,45 derajat (kisaran 0,27 sampai 0,63).",
+    "en": "A carbon budget is the amount of CO2 that can still be released before a temperature limit is crossed. The Global Carbon Budget 2025 puts what is left for 1.5 degrees at 170 billion tonnes, four years of 2025 emissions. The IPCC, counting from early 2020, gave 500 billion tonnes for a 50% chance of 1.5 degrees and 1,150 billion for a 67% chance of 2 degrees. Each 1,000 billion tonnes of CO2 adds about 0.45 degrees (likely 0.27 to 0.63).",
+    "zh": "碳预算是在突破某一温度限值前还能排放的二氧化碳量。《2025年全球碳预算》估计1.5摄氏度的剩余额度为1700亿吨，相当于2025年排放量的四年。IPCC自2020年初起算：50%概率控制在1.5摄氏度为5000亿吨，67%概率控制在2摄氏度为11500亿吨。每排放1万亿吨二氧化碳约升温0.45摄氏度（可能范围0.27至0.63）。"
+   },
+   "sumber": [
+    {
+     "nama": "Global Carbon Project, Global Carbon Budget 2025 (press release)",
+     "url": "https://www.cger.nies.go.jp/gcp/pdf/20251113/GCB%202025%20press%20release.pdf",
+     "tanggal": "2025-11-13"
+    },
+    {
+     "nama": "IPCC, AR6 Synthesis Report: Summary for Policymakers",
+     "url": "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf",
+     "tanggal": "2023-03"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "komitmen-indonesia",
+   "judul": {
+    "id": "Komitmen 2035 Indonesia masih membolehkan emisi naik",
+    "en": "Indonesia's 2035 pledge still allows emissions to rise",
+    "zh": "印尼2035年承诺仍允许排放上升"
+   },
+   "isi": {
+    "id": "Indonesia menyerahkan NDC kedua pada Oktober 2025, dengan tujuan net zero 2060 atau lebih cepat. Menurut Climate Action Tracker, sasaran 2035 bersyarat berada 10% (pertumbuhan rendah) sampai 30% (pertumbuhan tinggi) di atas emisi 2019 sebesar 1.145 juta ton, dan sasaran tanpa syarat 56% di atasnya. Angka ini mencakup lahan dan hutan. Lembaga itu juga mencatat tidak ada komitmen menghentikan batubara, dan penurunan tajam diletakkan setelah 2035.",
+    "en": "Indonesia submitted its second NDC in October 2025, aiming for net zero by 2060 or sooner. According to Climate Action Tracker, the conditional 2035 targets are 10% (low growth) to 30% (high growth) above 2019 emissions of 1,145 million tonnes, and the unconditional target is 56% above. These figures include land and forests. The tracker also notes there is no commitment to phase out coal and that steep cuts are left until after 2035.",
+    "zh": "印尼于2025年10月提交第二份国家自主贡献，目标是2060年或更早实现净零。据气候行动追踪组织，2035年有条件目标比2019年的11.45亿吨高10%（低增长）至30%（高增长），无条件目标高56%。数字包含土地和森林。该组织还指出，文件没有淘汰煤炭的承诺，大幅减排被推到2035年以后。"
+   },
+   "sumber": [
+    {
+     "nama": "Climate Action Tracker, Indonesia 2035 NDC",
+     "url": "https://climateactiontracker.org/countries/indonesia/2035-ndc/",
+     "tanggal": "2025-11"
+    }
+   ],
+   "href": "/target"
+  },
+  {
+   "k": "belum-pasti",
+   "judul": {
+    "id": "Yang belum pasti adalah seberapa besar dan seberapa cepat",
+    "en": "What remains uncertain is how large and how fast",
+    "zh": "尚不确定的是幅度和速度"
+   },
+   "isi": {
+    "id": "Arah pemanasan tidak diragukan, tetapi besarnya pada akhir abad ini (2081 sampai 2100) bergantung pada emisi: perkiraan terbaik IPCC 1,4 derajat untuk jalur sangat rendah sampai 4,4 derajat untuk sangat tinggi. Dampak lokal lebih kabur lagi, terutama hujan, banjir sungai, dan hasil panen. Angka polusi juga bergantung metode: indikator World Bank menunjukkan paparan PM2.5 Indonesia turun sejak 1990, sedangkan AQLI menyebut tingkatnya 61,7% lebih tinggi daripada 1998. Proyeksi Indonesia di atas memakai model generasi sebelum AR6.",
+    "en": "The direction of warming is not in doubt, but its size at the end of this century (2081 to 2100) depends on emissions: IPCC best estimates run from 1.4 degrees on a very low pathway to 4.4 degrees on a very high one. Local effects are less clear still, especially rain, river floods and harvests. Pollution figures also depend on method: the World Bank indicator shows Indonesia's PM2.5 exposure falling since 1990, while AQLI says it is 61.7% higher than in 1998. The Indonesia projections above use models that predate AR6.",
+    "zh": "变暖的方向无可置疑，但本世纪末（2081至2100年）的幅度取决于排放：IPCC最佳估计从极低排放路径的1.4摄氏度到极高排放路径的4.4摄氏度。地方影响更不清晰，尤其是降雨、河流洪水和收成。污染数字也取决于方法：世界银行指标显示印尼PM2.5暴露自1990年以来下降，而AQLI称其比1998年高61.7%。上述印尼预测使用的是早于AR6的模型。"
+   },
+   "sumber": [
+    {
+     "nama": "IPCC, AR6 Synthesis Report: Summary for Policymakers",
+     "url": "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf",
+     "tanggal": "2023-03"
+    },
+    {
+     "nama": "World Bank Group and ADB, Climate Risk Country Profile: Indonesia",
+     "url": "https://www.adb.org/sites/default/files/publication/700411/climate-risk-country-profile-indonesia.pdf",
+     "tanggal": "2021"
+    },
+    {
+     "nama": "World Bank, indicator EN.ATM.PM25.MC.M3 (PM2.5 exposure)",
+     "url": "https://api.worldbank.org/v2/country/IDN/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=200",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "EPIC University of Chicago, AQLI Indonesia Fact Sheet 2025",
+     "url": "https://aqli.epic.uchicago.edu/files/Indonesia%20FactSheet_2025.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "href": null
+  }
+ ],
+ "deret": [
+  {
+   "k": "co2-atmosfer",
+   "bentuk": "garis",
+   "judul": {
+    "id": "CO2 di udara naik dari 317 ppm (1960) ke 427 ppm (2025)",
+    "en": "CO2 in the air rose from 317 ppm (1960) to 427 ppm (2025)",
+    "zh": "大气二氧化碳从1960年的317 ppm升至2025年的427 ppm"
+   },
+   "satuan": {
+    "id": "ppm, rata-rata tahunan Mauna Loa",
+    "en": "ppm, Mauna Loa annual mean",
+    "zh": "ppm，莫纳罗亚年均值"
+   },
+   "x": [
+    "1959",
+    "1960",
+    "1961",
+    "1962",
+    "1963",
+    "1964",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1971",
+    "1972",
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "CO2",
+      "en": "CO2",
+      "zh": "二氧化碳"
+     },
+     "y": [
+      315.98,
+      316.91,
+      317.64,
+      318.45,
+      318.99,
+      319.62,
+      320.04,
+      321.37,
+      322.18,
+      323.05,
+      324.62,
+      325.68,
+      326.32,
+      327.46,
+      329.68,
+      330.19,
+      331.13,
+      332.03,
+      333.84,
+      335.41,
+      336.83,
+      338.76,
+      340.12,
+      341.48,
+      343.15,
+      344.87,
+      346.35,
+      347.61,
+      349.31,
+      351.69,
+      353.2,
+      354.45,
+      355.7,
+      356.54,
+      357.21,
+      358.96,
+      360.97,
+      362.74,
+      363.88,
+      366.84,
+      368.54,
+      369.71,
+      371.32,
+      373.45,
+      375.98,
+      377.7,
+      379.98,
+      382.09,
+      384.02,
+      385.83,
+      387.64,
+      390.1,
+      391.85,
+      394.06,
+      396.74,
+      398.81,
+      401.01,
+      404.41,
+      406.76,
+      408.72,
+      411.65,
+      414.21,
+      416.41,
+      418.53,
+      421.08,
+      424.61,
+      427.35
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Garisnya naik tiap tahun tanpa pernah turun, dan makin curam.",
+    "en": "The line rises every single year and gets steeper.",
+    "zh": "曲线逐年上升，从未回落，且越来越陡。"
+   },
+   "sumber": [
+    {
+     "nama": "NOAA Global Monitoring Laboratory, Mauna Loa annual mean CO2",
+     "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "suhu-global",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Suhu bumi naik sekitar 1,4 derajat dibanding dekade 1880",
+    "en": "Earth has warmed by about 1.4 degrees since the 1880s",
+    "zh": "地球气温较1880年代升高约1.4摄氏度"
+   },
+   "satuan": {
+    "id": "derajat C terhadap rata-rata 1951 sampai 1980",
+    "en": "degrees C vs the 1951 to 1980 mean",
+    "zh": "摄氏度（相对1951至1980年均值）"
+   },
+   "x": [
+    "1880",
+    "1881",
+    "1882",
+    "1883",
+    "1884",
+    "1885",
+    "1886",
+    "1887",
+    "1888",
+    "1889",
+    "1890",
+    "1891",
+    "1892",
+    "1893",
+    "1894",
+    "1895",
+    "1896",
+    "1897",
+    "1898",
+    "1899",
+    "1900",
+    "1901",
+    "1902",
+    "1903",
+    "1904",
+    "1905",
+    "1906",
+    "1907",
+    "1908",
+    "1909",
+    "1910",
+    "1911",
+    "1912",
+    "1913",
+    "1914",
+    "1915",
+    "1916",
+    "1917",
+    "1918",
+    "1919",
+    "1920",
+    "1921",
+    "1922",
+    "1923",
+    "1924",
+    "1925",
+    "1926",
+    "1927",
+    "1928",
+    "1929",
+    "1930",
+    "1931",
+    "1932",
+    "1933",
+    "1934",
+    "1935",
+    "1936",
+    "1937",
+    "1938",
+    "1939",
+    "1940",
+    "1941",
+    "1942",
+    "1943",
+    "1944",
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949",
+    "1950",
+    "1951",
+    "1952",
+    "1953",
+    "1954",
+    "1955",
+    "1956",
+    "1957",
+    "1958",
+    "1959",
+    "1960",
+    "1961",
+    "1962",
+    "1963",
+    "1964",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1971",
+    "1972",
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Anomali suhu global",
+      "en": "Global temperature anomaly",
+      "zh": "全球温度距平"
+     },
+     "y": [
+      -0.17,
+      -0.09,
+      -0.11,
+      -0.17,
+      -0.29,
+      -0.34,
+      -0.32,
+      -0.36,
+      -0.18,
+      -0.11,
+      -0.36,
+      -0.23,
+      -0.28,
+      -0.31,
+      -0.31,
+      -0.23,
+      -0.11,
+      -0.11,
+      -0.28,
+      -0.18,
+      -0.09,
+      -0.16,
+      -0.29,
+      -0.37,
+      -0.47,
+      -0.26,
+      -0.22,
+      -0.38,
+      -0.42,
+      -0.48,
+      -0.43,
+      -0.44,
+      -0.37,
+      -0.35,
+      -0.16,
+      -0.14,
+      -0.36,
+      -0.46,
+      -0.3,
+      -0.28,
+      -0.27,
+      -0.19,
+      -0.29,
+      -0.27,
+      -0.27,
+      -0.22,
+      -0.11,
+      -0.22,
+      -0.2,
+      -0.36,
+      -0.16,
+      -0.09,
+      -0.16,
+      -0.29,
+      -0.13,
+      -0.2,
+      -0.15,
+      -0.03,
+      0.0,
+      -0.02,
+      0.12,
+      0.18,
+      0.06,
+      0.09,
+      0.2,
+      0.09,
+      -0.07,
+      -0.03,
+      -0.11,
+      -0.11,
+      -0.17,
+      -0.07,
+      0.01,
+      0.08,
+      -0.13,
+      -0.14,
+      -0.19,
+      0.05,
+      0.06,
+      0.03,
+      -0.02,
+      0.06,
+      0.03,
+      0.05,
+      -0.2,
+      -0.11,
+      -0.06,
+      -0.02,
+      -0.08,
+      0.05,
+      0.03,
+      -0.08,
+      0.01,
+      0.16,
+      -0.07,
+      -0.01,
+      -0.1,
+      0.18,
+      0.07,
+      0.16,
+      0.26,
+      0.32,
+      0.14,
+      0.31,
+      0.16,
+      0.12,
+      0.18,
+      0.32,
+      0.39,
+      0.27,
+      0.45,
+      0.41,
+      0.22,
+      0.23,
+      0.31,
+      0.45,
+      0.33,
+      0.47,
+      0.61,
+      0.38,
+      0.39,
+      0.54,
+      0.63,
+      0.62,
+      0.54,
+      0.68,
+      0.64,
+      0.67,
+      0.55,
+      0.66,
+      0.73,
+      0.61,
+      0.65,
+      0.68,
+      0.75,
+      0.9,
+      1.01,
+      0.92,
+      0.85,
+      0.98,
+      1.01,
+      0.85,
+      0.89,
+      1.17,
+      1.28,
+      1.19
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Naik turun tahunan itu biasa; yang dilihat adalah kenaikan menetap sejak sekitar 1970.",
+    "en": "Year-to-year swings are normal; look at the sustained rise since about 1970.",
+    "zh": "年际波动属正常，应看约1970年以来的持续上升。"
+   },
+   "sumber": [
+    {
+     "nama": "NASA GISS, GISTEMP v4 global annual means",
+     "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "suhu-indonesia",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Indonesia menghangat; 2024 tahun terpanas sejak 1940",
+    "en": "Indonesia is warming; 2024 was its hottest year since 1940",
+    "zh": "印尼正在变暖，2024年是1940年以来最热年份"
+   },
+   "satuan": {
+    "id": "derajat C terhadap rata-rata 1991 sampai 2020",
+    "en": "degrees C vs the 1991 to 2020 mean",
+    "zh": "摄氏度（相对1991至2020年均值）"
+   },
+   "x": [
+    "1940",
+    "1941",
+    "1942",
+    "1943",
+    "1944",
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949",
+    "1950",
+    "1951",
+    "1952",
+    "1953",
+    "1954",
+    "1955",
+    "1956",
+    "1957",
+    "1958",
+    "1959",
+    "1960",
+    "1961",
+    "1962",
+    "1963",
+    "1964",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1971",
+    "1972",
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印尼"
+     },
+     "y": [
+      -1.07,
+      -1.15,
+      -1.48,
+      -1.47,
+      -1.33,
+      -1.44,
+      -1.18,
+      -1.19,
+      -1.11,
+      -0.92,
+      -1.16,
+      -0.99,
+      -0.9,
+      -0.91,
+      -1.25,
+      -1.23,
+      -1.29,
+      -0.94,
+      -0.62,
+      -0.95,
+      -0.91,
+      -0.9,
+      -0.92,
+      -0.84,
+      -0.98,
+      -1.05,
+      -1.21,
+      -1.23,
+      -1.12,
+      -0.82,
+      -0.88,
+      -1.22,
+      -0.83,
+      -0.67,
+      -0.99,
+      -0.97,
+      -0.93,
+      -0.73,
+      -0.61,
+      -0.52,
+      -0.45,
+      -0.51,
+      -0.52,
+      -0.24,
+      -0.76,
+      -0.68,
+      -0.59,
+      -0.27,
+      -0.31,
+      -0.6,
+      -0.42,
+      -0.51,
+      -0.55,
+      -0.41,
+      -0.4,
+      -0.29,
+      -0.28,
+      -0.1,
+      0.32,
+      -0.33,
+      -0.29,
+      -0.19,
+      -0.04,
+      -0.07,
+      -0.08,
+      -0.0,
+      -0.03,
+      -0.02,
+      -0.2,
+      0.17,
+      0.3,
+      -0.02,
+      0.05,
+      0.17,
+      0.22,
+      0.33,
+      0.64,
+      0.31,
+      0.31,
+      0.44,
+      0.54,
+      0.35,
+      0.3,
+      0.61,
+      0.88,
+      0.37
+     ]
+    },
+    {
+     "nama": {
+      "id": "Dunia",
+      "en": "World",
+      "zh": "全球"
+     },
+     "y": [
+      -0.69,
+      -0.64,
+      -0.73,
+      -0.73,
+      -0.53,
+      -0.67,
+      -0.67,
+      -0.63,
+      -0.69,
+      -0.66,
+      -0.77,
+      -0.63,
+      -0.65,
+      -0.57,
+      -0.77,
+      -0.79,
+      -0.85,
+      -0.6,
+      -0.53,
+      -0.57,
+      -0.61,
+      -0.54,
+      -0.6,
+      -0.56,
+      -0.77,
+      -0.71,
+      -0.63,
+      -0.62,
+      -0.68,
+      -0.55,
+      -0.58,
+      -0.73,
+      -0.6,
+      -0.49,
+      -0.77,
+      -0.74,
+      -0.81,
+      -0.53,
+      -0.58,
+      -0.43,
+      -0.3,
+      -0.26,
+      -0.46,
+      -0.27,
+      -0.48,
+      -0.52,
+      -0.43,
+      -0.28,
+      -0.25,
+      -0.36,
+      -0.13,
+      -0.19,
+      -0.42,
+      -0.37,
+      -0.34,
+      -0.16,
+      -0.29,
+      -0.17,
+      0.02,
+      -0.25,
+      -0.25,
+      -0.09,
+      0.0,
+      -0.01,
+      -0.07,
+      0.09,
+      0.04,
+      0.04,
+      -0.1,
+      0.03,
+      0.13,
+      -0.01,
+      0.04,
+      0.07,
+      0.11,
+      0.26,
+      0.44,
+      0.34,
+      0.26,
+      0.4,
+      0.43,
+      0.27,
+      0.3,
+      0.6,
+      0.72,
+      0.59
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Nol berarti setara rata-rata 1991 sampai 2020, jadi nilai di dekat nol pun sudah hangat.",
+    "en": "Zero means the 1991 to 2020 average, so values near zero are already warm.",
+    "zh": "零值代表1991至2020年均值，接近零已属偏暖。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, annual temperature anomalies (Copernicus ERA5)",
+     "url": "https://ourworldindata.org/grapher/annual-temperature-anomalies",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "co2-fosil-indonesia",
+   "bentuk": "garis",
+   "judul": {
+    "id": "CO2 batubara Indonesia naik dari 7 juta ton (1990) ke 463 juta ton (2025)",
+    "en": "Indonesia's coal CO2 rose from 7 million tonnes (1990) to 463 million (2025)",
+    "zh": "印尼煤炭二氧化碳从1990年的700万吨增至2025年的4.63亿吨"
+   },
+   "satuan": {
+    "id": "juta ton CO2 per tahun",
+    "en": "million tonnes CO2 per year",
+    "zh": "百万吨二氧化碳/年"
+   },
+   "x": [
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Batubara",
+      "en": "Coal",
+      "zh": "煤炭"
+     },
+     "y": [
+      6.9,
+      13.5,
+      12.5,
+      21.3,
+      26.6,
+      25.2,
+      27.6,
+      29.4,
+      32.1,
+      37.2,
+      50.9,
+      64.6,
+      66.7,
+      89.5,
+      82.2,
+      94.2,
+      111.6,
+      140.1,
+      121.8,
+      128.3,
+      152.7,
+      181.3,
+      187.2,
+      164.2,
+      173.6,
+      197.8,
+      206.3,
+      221.1,
+      262.2,
+      315.4,
+      300.5,
+      303.2,
+      404.6,
+      399.1,
+      436.0,
+      462.8
+     ]
+    },
+    {
+     "nama": {
+      "id": "Minyak",
+      "en": "Oil",
+      "zh": "石油"
+     },
+     "y": [
+      89.7,
+      99.6,
+      114.8,
+      114.7,
+      110.9,
+      111.5,
+      123.7,
+      142.2,
+      142.9,
+      149.5,
+      158.5,
+      168.5,
+      160.1,
+      165.6,
+      178.0,
+      180.1,
+      158.6,
+      172.7,
+      164.8,
+      188.2,
+      199.7,
+      216.1,
+      223.2,
+      234.4,
+      231.3,
+      228.6,
+      216.4,
+      231.3,
+      225.9,
+      228.5,
+      209.7,
+      212.9,
+      232.8,
+      223.8,
+      229.3,
+      233.4
+     ]
+    },
+    {
+     "nama": {
+      "id": "Gas",
+      "en": "Gas",
+      "zh": "天然气"
+     },
+     "y": [
+      44.1,
+      43.5,
+      52.4,
+      57.7,
+      60.3,
+      64.6,
+      79.0,
+      82.0,
+      48.0,
+      83.7,
+      48.6,
+      61.2,
+      59.8,
+      62.7,
+      61.9,
+      54.5,
+      57.4,
+      57.1,
+      60.3,
+      64.5,
+      73.7,
+      81.6,
+      80.1,
+      64.8,
+      62.4,
+      94.3,
+      91.2,
+      84.3,
+      84.1,
+      87.9,
+      81.2,
+      83.8,
+      84.0,
+      87.2,
+      94.8,
+      92.7
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Batubara melampaui minyak sebagai sumber CO2 terbesar pada 2018. Angka 2025 masih perkiraan.",
+    "en": "Coal overtook oil as the largest CO2 source in 2018. The 2025 figures are estimates.",
+    "zh": "2018年起煤炭超过石油成为最大的二氧化碳来源。2025年为估计值。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, CO2 dataset (Global Carbon Project)",
+     "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "emisi-sektor-indonesia",
+   "bentuk": "batang",
+   "judul": {
+    "id": "Energi 48,6% dan lahan 29,8% emisi Indonesia (2023)",
+    "en": "Energy is 48.6% and land use 29.8% of Indonesia's emissions (2023)",
+    "zh": "能源占印尼排放48.6%，土地利用占29.8%（2023年）"
+   },
+   "satuan": {
+    "id": "juta ton setara CO2",
+    "en": "million tonnes CO2 equivalent",
+    "zh": "百万吨二氧化碳当量"
+   },
+   "x": [
+    {
+     "id": "Energi",
+     "en": "Energy",
+     "zh": "能源"
+    },
+    {
+     "id": "Lahan dan hutan",
+     "en": "Land and forests",
+     "zh": "土地与林业"
+    },
+    {
+     "id": "Pertanian",
+     "en": "Agriculture",
+     "zh": "农业"
+    },
+    {
+     "id": "Limbah",
+     "en": "Waste",
+     "zh": "废弃物"
+    },
+    {
+     "id": "Proses industri",
+     "en": "Industrial processes",
+     "zh": "工业过程"
+    }
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Emisi 2023",
+      "en": "2023 emissions",
+      "zh": "2023年排放"
+     },
+     "y": [
+      763,
+      468,
+      154,
+      144,
+      42
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Energi terbesar, tetapi lahan dan hutan juga besar dan angkanya berubah tajam antar tahun.",
+    "en": "Energy is largest, but land and forests are also large and swing sharply between years.",
+    "zh": "能源最大，但土地与林业同样很大，且年际波动剧烈。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, greenhouse gas emissions by sector (Climate Watch)",
+     "url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "banjir-pesisir",
+   "bentuk": "batang",
+   "judul": {
+    "id": "Adaptasi pesisir bisa memangkas korban banjir rob dari jutaan ke ribuan",
+    "en": "Coastal adaptation could cut flood victims from millions to thousands",
+    "zh": "沿海适应措施可将受灾人数从数百万降至数千"
+   },
+   "satuan": {
+    "id": "orang terkena banjir per tahun, 2070 sampai 2100",
+    "en": "people flooded per year, 2070 to 2100",
+    "zh": "每年受洪水影响人数（2070至2100年）"
+   },
+   "x": [
+    {
+     "id": "Emisi rendah, tanpa adaptasi",
+     "en": "Low emissions, no adaptation",
+     "zh": "低排放，无适应"
+    },
+    {
+     "id": "Emisi tinggi, tanpa adaptasi",
+     "en": "High emissions, no adaptation",
+     "zh": "高排放，无适应"
+    },
+    {
+     "id": "Emisi rendah, dengan adaptasi",
+     "en": "Low emissions, adaptation",
+     "zh": "低排放，有适应"
+    },
+    {
+     "id": "Emisi tinggi, dengan adaptasi",
+     "en": "High emissions, adaptation",
+     "zh": "高排放，有适应"
+    }
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Penduduk",
+      "en": "People",
+      "zh": "人口"
+     },
+     "y": [
+      1377530,
+      4215690,
+      2850,
+      5930
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Menurunkan emisi mengurangi risiko; tanggul, tata ruang, dan kendali air tanah tetap diperlukan.",
+    "en": "Lower emissions reduce risk; sea defences, spatial planning and groundwater control are still needed.",
+    "zh": "减排可降低风险，但仍需海堤、空间规划和地下水管控。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank Group and ADB, Climate Risk Country Profile: Indonesia",
+     "url": "https://www.adb.org/sites/default/files/publication/700411/climate-risk-country-profile-indonesia.pdf",
+     "tanggal": "2021"
+    }
+   ]
+  }
+ ]
+}

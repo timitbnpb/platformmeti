@@ -1,0 +1,443 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "p_38d70bebaa",
+   "isi": {
+    "nama": "PT Daya Mas Agra Sejahtera",
+    "nama_lain": [
+     "Daya Mas"
+    ]
+   },
+   "sumber": {
+    "nama": "https://aesi.or.id/anggota/pt-daya-mas-agra-sejahtera/",
+    "nama_lain": "https://aesi.or.id/anggota/pt-daya-mas-agra-sejahtera/"
+   },
+   "ganti": [
+    "nama",
+    "nama_lain"
+   ]
+  },
+  {
+   "id": "en_872fddc5ba",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "siaran-pers",
+      "url": "https://www.eco-business.com/press-releases/clenergy-celebrates-the-grand-opening-of-its-china-headquarters-clenergy-technology-park/",
+      "keterangan": "siaran pers Clenergy (berdiri 2007, sistem pemasangan panel surya)",
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://www.eco-business.com/press-releases/clenergy-celebrates-the-grand-opening-of-its-china-headquarters-clenergy-technology-park/"
+   },
+   "ganti": [
+    "sumber"
+   ]
+  },
+  {
+   "id": "p_790960a282",
+   "isi": {
+    "profil": {
+     "ringkasan": "PT Hit International adalah perusahaan swasta berkantor pusat di Jakarta. Tercatat di direktori ini pada bidang surya, industri dengan peran manufaktur.",
+     "tkdn": [
+      {
+       "produk": "Modul Surya",
+       "tkdn_persen": 33.5,
+       "berlaku_sampai": "21 Agu 2027",
+       "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya&page=3"
+      }
+     ],
+     "tanggal_periksa": "2026-11-07"
+    }
+   },
+   "sumber": {
+    "profil": "https://hit-int.com/",
+    "situs": "https://hit-int.com/",
+    "kontak": "https://hit-int.com/",
+    "logo": "https://hit-int.com/"
+   },
+   "ganti": [
+    "profil"
+   ],
+   "hapus": [
+    "situs",
+    "kontak",
+    "logo"
+   ]
+  },
+  {
+   "id": "en_8a7adde233",
+   "isi": {
+    "deskripsi": "Bekas anak usaha Toshiba di Jepang yang bergerak di bidang sistem dan solusi energi. Perusahaan ini dilebur ke Toshiba Corporation pada 1 April 2026 sehingga tidak lagi berdiri sendiri."
+   },
+   "sumber": {
+    "deskripsi": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%8A%9D%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_7ae7ce1fa9",
+   "sumber": {
+    "situs": "https://inoxsolar.us/company/inoxsolar",
+    "logo": "https://inoxsolar.us/company/inoxsolar"
+   },
+   "hapus": [
+    "situs",
+    "logo"
+   ]
+  },
+  {
+   "id": "p_1d8a12c158",
+   "isi": {
+    "lokasi": {
+     "provinsi": "Sumatera Barat",
+     "lat": -0.89531,
+     "lng": 100.43588,
+     "presisi": "kota"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.aprobi.or.id/about-us/members/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "pm_06e29x94a26",
+   "isi": {
+    "nama": "PT Dizamatra Powerindo",
+    "nama_lain": [
+     "PT. Dizamatra Powerindo (IPP)"
+    ],
+    "situs": "https://dizamatra.com/",
+    "profil": {
+     "ringkasan": "PT Dizamatra Powerindo adalah perusahaan swasta. Tercatat di direktori ini pada bidang panas bumi dengan peran pengembang. Terhubung dengan 1 proyek di 1 provinsi.",
+     "wilayah_operasi": [
+      "Sumatera Utara"
+     ]
+    }
+   },
+   "sumber": {
+    "nama": "https://db.thinkgeoenergy.com/plants/3188",
+    "nama_lain": "https://db.thinkgeoenergy.com/plants/3188",
+    "situs": "https://dizamatra.com/",
+    "profil": "https://db.thinkgeoenergy.com/plants/3188"
+   },
+   "ganti": [
+    "nama",
+    "nama_lain",
+    "situs",
+    "profil"
+   ]
+  },
+  {
+   "id": "p_b390d1f2e3",
+   "isi": {
+    "deskripsi": "PT Altiora Cahaya Nusantara adalah kontraktor EPC pembangkit listrik tenaga surya untuk sektor komersial, industri, dan skala utilitas, mencakup rancangan, pengadaan, pemasangan, dan uji operasi."
+   },
+   "sumber": {
+    "deskripsi": "https://altiora.id/about.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_856a3ffec8",
+   "isi": {
+    "lokasi": {
+     "provinsi": "DKI Jakarta",
+     "alamat": "Menara Tekno, Jln. H. Fachrudin No. 19, RT 1/RW 7, Kampung Bali, Jakarta Pusat 10250",
+     "sumber_url": "https://www.sunterra.id/",
+     "tingkat_bukti": "situs-sendiri",
+     "kota": "Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.sunterra.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "tk_7dd282ce",
+   "isi": {
+    "profil": {
+     "ringkasan": "PT Nusa Solar Indonesia adalah perusahaan swasta berkantor pusat di Kota Batam. Tercatat di direktori ini pada bidang surya dengan peran manufaktur.",
+     "tkdn": [
+      {
+       "produk": "Modul Surya",
+       "tkdn_persen": 61,
+       "berlaku_sampai": "14 Apr 2031",
+       "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
+      }
+     ],
+     "tanggal_periksa": "2026-11-07"
+    },
+    "sumber": [
+     {
+      "id": "tkdn",
+      "jenis": "sertifikat-tkdn",
+      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya",
+      "tingkat_bukti": "resmi",
+      "tanggal": "2026-11-07"
+     }
+    ]
+   },
+   "sumber": {
+    "profil": "https://www.nusasolar.com/contact-us",
+    "sumber": "https://www.nusasolar.com/contact-us",
+    "situs": "https://www.nusasolar.com/contact-us",
+    "deskripsi": "https://www.nusasolar.com/contact-us",
+    "logo": "https://www.nusasolar.com/contact-us"
+   },
+   "ganti": [
+    "profil",
+    "sumber"
+   ],
+   "hapus": [
+    "situs",
+    "deskripsi",
+    "logo"
+   ]
+  },
+  {
+   "id": "pm_98da7xe7dc6",
+   "isi": {
+    "nama": "PT Nusantara Tembesi Baru Energi",
+    "nama_lain": [
+     "Nusantara Embesi Baru Energi"
+    ],
+    "profil": {
+     "ringkasan": "PT Nusantara Tembesi Baru Energi adalah perusahaan swasta. Tercatat di direktori ini pada bidang surya dengan peran pengembang. Terhubung dengan 1 proyek di 1 provinsi.",
+     "wilayah_operasi": [
+      "Kepulauan Riau"
+     ]
+    }
+   },
+   "sumber": {
+    "nama": "https://industri.kontan.co.id/news/progres-plts-terapung-tembesi-di-batam-sudah-mencapai-74",
+    "nama_lain": "https://www.petromindo.com/news/article/pln-nr-bts-set-up-jv-company-to-develop-batam-floating-solar-pv-project",
+    "profil": "https://industri.kontan.co.id/news/progres-plts-terapung-tembesi-di-batam-sudah-mencapai-74"
+   },
+   "ganti": [
+    "nama",
+    "nama_lain",
+    "profil"
+   ]
+  },
+  {
+   "id": "tk_7ffb6866",
+   "isi": {
+    "deskripsi": "PT Adyawinsa Electrical and Power adalah produsen di Kabupaten Bekasi dengan sertifikat TKDN untuk produk merek Adyasolar, antara lain modul surya, penyangga modul surya, dan inverter."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_18a9ec31f4",
+   "isi": {
+    "deskripsi": "Kantor Kelompok Bank Dunia di Indonesia yang bermitra dengan Indonesia untuk memperkuat ketahanan ekonomi, memperbaiki infrastruktur, mengembangkan modal manusia, dan menjaga pengelolaan sumber daya alam."
+   },
+   "sumber": {
+    "deskripsi": "https://www.worldbank.org/ext/en/country/indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_1b033f82e6",
+   "isi": {
+    "deskripsi": "Perangkat daerah Provinsi Maluku yang melaksanakan urusan pemerintahan bidang energi dan sumber daya mineral yang menjadi kewenangan provinsi, termasuk merumuskan dan menjalankan kebijakan, evaluasi, serta pembinaan teknis."
+   },
+   "sumber": {
+    "deskripsi": "https://peraturan.bpk.go.id/Download/208403/PERGUB%20NO%2026%20TAHUN%202016.pdf"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_b20a2fe35d",
+   "isi": {
+    "deskripsi": "Kokam adalah produsen sel baterai litium ion dan sistem penyimpanan energi asal Korea Selatan yang mayoritas sahamnya diakuisisi SolarEdge pada 2018. Pada 27 November 2024 SolarEdge mengumumkan penghentian seluruh kegiatan divisi penyimpanan energinya."
+   },
+   "sumber": {
+    "deskripsi": "https://energystorage.solaredge.com/energy_storage"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_2bf70x9366e",
+   "isi": {
+    "nama": "Perum Jasa Tirta II",
+    "nama_lain": [
+     "Jasa Tirta II"
+    ],
+    "profil": {
+     "ringkasan": "Perum Jasa Tirta II adalah badan usaha milik negara. Tercatat di direktori ini pada bidang hidro dengan peran pengembang. Terhubung dengan 1 proyek di 1 provinsi.",
+     "wikidata": {
+      "qid": "Q11212460",
+      "url": "https://www.wikidata.org/wiki/Q11212460",
+      "cocok": "label+negara-Indonesia",
+      "induk": [],
+      "anak_usaha": [],
+      "bursa": [],
+      "kode_bursa": [],
+      "kantor_pusat": [
+       {
+        "qid": "Q10378",
+        "nama": "Purwakarta"
+       }
+      ],
+      "sumber": "Wikidata",
+      "lisensi_data": "CC0 1.0",
+      "tanggal_periksa": "2026-11-08"
+     },
+     "wilayah_operasi": [
+      "Jawa Barat"
+     ]
+    }
+   },
+   "sumber": {
+    "nama": "https://ekonomi.republika.co.id/berita/tnelud490/pjt-ii-siapkan-pengembangan-plts-terapung-di-2-waduk-ini-daftarnya",
+    "nama_lain": "https://ekonomi.republika.co.id/berita/tnelud490/pjt-ii-siapkan-pengembangan-plts-terapung-di-2-waduk-ini-daftarnya",
+    "profil": "https://ekonomi.republika.co.id/berita/tnelud490/pjt-ii-siapkan-pengembangan-plts-terapung-di-2-waduk-ini-daftarnya"
+   },
+   "ganti": [
+    "nama",
+    "nama_lain",
+    "profil"
+   ]
+  },
+  {
+   "id": "p_d3e1711a7d",
+   "buang": "Bukan lembaga: teks pengganti gambar bendera yang ikut terbaca.",
+   "sumber": {
+    "buang": "https://aesi.or.id/anggota/"
+   }
+  },
+  {
+   "id": "en_346f788186",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "situs-resmi",
+      "url": "https://www.jacobs.com/",
+      "keterangan": "beranda resmi",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25"
+     },
+     {
+      "id": "tambah-2",
+      "jenis": "registri-proyek",
+      "url": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+      "keterangan": "Wikipedia (CC BY-SA)",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://en.wikipedia.org/wiki/Jacobs_Solutions"
+   },
+   "ganti": [
+    "sumber"
+   ]
+  },
+  {
+   "id": "en_7bdbd04e39",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "situs-resmi",
+      "url": "https://www.equis.com/about-us-2/",
+      "keterangan": "situs itu kini milik Equis Development, hasil restrukturisasi 2019",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://www.equis.com/about-us-2/",
+    "situs": "https://www.equis.com/about-us-2/"
+   },
+   "ganti": [
+    "sumber"
+   ],
+   "hapus": [
+    "situs"
+   ]
+  },
+  {
+   "id": "en_9699f6cf4b",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "registri-proyek",
+      "url": "https://fr.wikipedia.org/wiki/Total_Eren",
+      "keterangan": "Wikipedia bahasa Prancis (CC BY-SA)",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://fr.wikipedia.org/wiki/Total_Eren",
+    "situs": "https://total-eren.com/",
+    "logo": "https://total-eren.com/"
+   },
+   "ganti": [
+    "sumber"
+   ],
+   "hapus": [
+    "situs",
+    "logo"
+   ]
+  },
+  {
+   "id": "en_c47cc7c2a2",
+   "isi": {
+    "situs": "https://retc-ca.com/",
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "situs-resmi",
+      "url": "https://retc-ca.com/",
+      "keterangan": "beranda resmi",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "situs": "https://retc-ca.com/",
+    "sumber": "https://retc-ca.com/"
+   },
+   "ganti": [
+    "situs",
+    "sumber"
+   ]
+  }
+ ]
+}

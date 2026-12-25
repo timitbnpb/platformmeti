@@ -48,7 +48,7 @@ jobs:
         run: |
           git fetch origin data-bot || true
           git checkout origin/data-bot -- data/bot/status.json || true
-          git checkout origin/data-bot -- data/bot/panen || true
+          node scripts/panen/daftar_resmi.mjs --pulihkan
       - name: Panen dan rangkai
         env:
           SUMBER: ${{ inputs.sumber }}

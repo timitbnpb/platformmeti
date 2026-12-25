@@ -358,7 +358,7 @@
       "jeda_rilis_hari": 0,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/pipa/taksonomi_ojk.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -377,7 +377,7 @@
       "jeda_rilis_hari": 0,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/panen/registri_karbon.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -419,7 +419,7 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/pipa/amdal.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -438,7 +438,7 @@
       "jeda_rilis_hari": 30,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/panen/psn_permenko.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -540,7 +540,7 @@
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/panen/gem_xlsx.py",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -559,7 +559,7 @@
       "jeda_rilis_hari": 10,
       "dataset": [],
       "utama": true,
-      "skrip": "scripts/panen/panen_wilayah.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -922,7 +922,7 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": true,
-      "skrip": "scripts/panen/panen_regulasi.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -1027,7 +1027,7 @@
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/pipa/karbon_registri.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -1085,7 +1085,7 @@
       "jeda_rilis_hari": 10,
       "dataset": [],
       "utama": false,
-      "skrip": "scripts/panen/korporat_ambil.mjs",
+      "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"

@@ -1,0 +1,2003 @@
+{
+ "posisi": {
+  "ringkas": {
+   "id": "Satu PSEL insinerator sudah beroperasi (Palembang, diresmikan 7 Desember 2026). Tiga proyek tahap pertama sedang dibangun dengan kemajuan 18 sampai 27 persen, delapan lokasi tahap kedua menargetkan mulai konstruksi awal 2027. Target terbaru pemerintah 21 lokasi di 44 kabupaten dan kota dengan lebih dari 30.000 ton per hari.",
+   "en": "One incineration waste-to-energy plant is operating (Palembang, inaugurated 7 December 2026). Three first-phase projects are under construction at 18 to 27 percent progress, and eight second-phase sites aim to start building in early 2027. The latest government target is 21 sites in 44 regencies and cities handling more than 30,000 tonnes a day."
+  },
+  "tanggal": "2026-12-25",
+  "angka": [
+   {
+    "label": {
+     "id": "PSEL insinerator beroperasi",
+     "en": "Incineration plants operating"
+    },
+    "nilai": 1,
+    "satuan": {
+     "id": "fasilitas",
+     "en": "plants"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a4",
+     "a7"
+    ]
+   },
+   {
+    "label": {
+     "id": "Target lokasi terbaru",
+     "en": "Latest site target"
+    },
+    "nilai": 21,
+    "satuan": {
+     "id": "lokasi",
+     "en": "sites"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a4",
+     "a6"
+    ]
+   },
+   {
+    "label": {
+     "id": "Target kapasitas olah gabungan (lebih dari)",
+     "en": "Combined treatment target (more than)"
+    },
+    "nilai": 30000,
+    "satuan": {
+     "id": "ton per hari",
+     "en": "tonnes per day"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a4",
+     "a6"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kemajuan konstruksi Denpasar Raya per 1 Desember",
+     "en": "Denpasar construction progress at 1 December"
+    },
+    "nilai": 27.2,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a6",
+     "a7"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kemajuan konstruksi Kota Bekasi",
+     "en": "Bekasi city construction progress"
+    },
+    "nilai": 18.86,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a6",
+     "a7"
+    ]
+   },
+   {
+    "label": {
+     "id": "Investasi delapan proyek tahap kedua (batas atas)",
+     "en": "Investment for eight second-phase projects (upper bound)"
+    },
+    "nilai": 25,
+    "satuan": {
+     "id": "triliun rupiah",
+     "en": "trillion rupiah"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a8"
+    ]
+   },
+   {
+    "label": {
+     "id": "Harga beli listrik oleh PLN",
+     "en": "PLN purchase tariff"
+    },
+    "nilai": 20,
+    "satuan": {
+     "id": "sen dolar AS per kWh",
+     "en": "US cents per kWh"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "a1"
+    ]
+   },
+   {
+    "label": {
+     "id": "Timbulan sampah nasional",
+     "en": "National waste generation"
+    },
+    "nilai": 144148,
+    "satuan": {
+     "id": "ton per hari",
+     "en": "tonnes per day"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a15"
+    ]
+   },
+   {
+    "label": {
+     "id": "Sampah yang sudah terkelola",
+     "en": "Share of waste managed"
+    },
+    "nilai": 24.7,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a15"
+    ]
+   }
+  ],
+  "status_hukum": {
+   "id": "Perpres 109/2025 (berlaku sejak 10 Oktober 2025) mencabut Perpres 35/2018, menetapkan tarif 0,20 dolar AS per kWh, menugaskan PLN membeli listrik dengan kompensasi, masa operasi 30 tahun, syarat pasokan paling sedikit 1.000 ton per hari, dan lahan pinjam pakai tanpa biaya dari pemda. Kemenko Pangan menyebut program ini dijalankan lewat Perpres tersebut; KSP menyebutnya proyek strategis nasional. Proyek lama tertentu tetap mengikuti Perpres 35/2018 sampai dialihkan.",
+   "en": "Presidential Regulation 109/2025 (in force since 10 October 2025) revoked Regulation 35/2018, set a tariff of USD 0.20 per kWh, assigned PLN to buy the power with compensation, set a 30-year operating term, requires at least 1,000 tonnes a day of supply and free borrowed land from local government. The programme is described as a national strategic project. Some earlier projects stay under Regulation 35/2018 until migrated."
+  },
+  "tonggak": [
+   {
+    "tanggal": "2025-10-10",
+    "isi": {
+     "id": "Perpres 109/2025 diundangkan.",
+     "en": "Regulation 109/2025 promulgated."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a1"
+    ]
+   },
+   {
+    "tanggal": "2026-03-31",
+    "isi": {
+     "id": "Kemenko Pangan memaparkan rencana 33 lokasi, 61 kabupaten dan kota, 39.450 ton per hari.",
+     "en": "Coordinating ministry set out 33 sites, 61 regencies and cities, 39,450 tonnes a day."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a2"
+    ]
+   },
+   {
+    "tanggal": "2026-07-20",
+    "isi": {
+     "id": "Surat penunjukan bersyarat untuk delapan mitra tahap kedua.",
+     "en": "Conditional award letters issued to eight second-phase partners."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a9"
+    ]
+   },
+   {
+    "tanggal": "2026-07-29",
+    "isi": {
+     "id": "PSEL Legok Nangka diresmikan mulai dibangun; 2.131 ton per hari, 40,79 MW.",
+     "en": "Legok Nangka ground-breaking; 2,131 tonnes a day, 40.79 MW."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a11",
+     "a12"
+    ]
+   },
+   {
+    "tanggal": "2026-11-22",
+    "isi": {
+     "id": "COP31 ditutup: sampah menjadi agenda presidensi (target sukarela memangkas separuh pertumbuhan timbulan pada 2035); konferensi berakhir tanpa komitmen iklim utama yang baru.",
+     "en": "COP31 closed: waste was a presidency priority (a voluntary target to halve waste growth by 2035); the conference ended without a major new climate commitment."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a29",
+     "a31",
+     "a32"
+    ]
+   },
+   {
+    "tanggal": "2026-12-01",
+    "isi": {
+     "id": "Kemajuan konstruksi: Denpasar 27,2 persen, Bekasi 18,86 persen, Bogor Raya 1 18,41 persen.",
+     "en": "Progress: Denpasar 27.2 percent, Bekasi 18.86 percent, Bogor 1 18.41 percent."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a7"
+    ]
+   },
+   {
+    "tanggal": "2026-12-07",
+    "isi": {
+     "id": "PSEL Palembang diresmikan beroperasi komersial, 1.000 ton per hari.",
+     "en": "Palembang plant inaugurated for commercial operation, 1,000 tonnes a day."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a4",
+     "a5"
+    ]
+   },
+   {
+    "tanggal": "2027-01",
+    "isi": {
+     "id": "Target mulai konstruksi delapan lokasi tahap kedua (kuartal I) dan Bantargebang.",
+     "en": "Target construction start for eight second-phase sites (first quarter) and Bantargebang."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a4",
+     "a8",
+     "a7",
+     "a17"
+    ]
+   },
+   {
+    "tanggal": "2027-12",
+    "isi": {
+     "id": "Target operasi Denpasar, Bekasi, dan Bogor Raya 1; sumber lain menyebut 2028.",
+     "en": "Target operation of Denpasar, Bekasi and Bogor 1; other reports say 2028."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a6",
+     "a7"
+    ]
+   },
+   {
+    "tanggal": "2028-06",
+    "isi": {
+     "id": "Target operasi PSEL Bantargebang (paling lambat pertengahan 2028).",
+     "en": "Target operation of the Bantargebang plant by mid 2028."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a6",
+     "a7"
+    ]
+   },
+   {
+    "tanggal": "2028-12",
+    "isi": {
+     "id": "Target rampung delapan proyek tahap kedua.",
+     "en": "Target completion of the eight second-phase projects."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a17",
+     "a10"
+    ]
+   },
+   {
+    "tanggal": "2029-12",
+    "isi": {
+     "id": "Target operasi PSEL Legok Nangka dan target nasional sampah terkelola 100 persen.",
+     "en": "Target operation of Legok Nangka and the national 100 percent waste management goal."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a11",
+     "a3"
+    ]
+   }
+  ]
+ },
+ "rantai": [
+  {
+   "tahap": {
+    "id": "Pengurangan, pemilahan, dan mutu sampah",
+    "en": "Reduction, sorting and waste quality"
+   },
+   "kebutuhan": {
+    "id": "Sampah terkelola 100 persen pada 2029 dengan komposisi yang layak dibakar.",
+    "en": "100 percent of waste managed by 2029 with a combustible mix."
+   },
+   "sekarang": {
+    "id": "24,7 persen terkelola; sampah didominasi organik basah.",
+    "en": "24.7 percent managed; waste dominated by wet organics."
+   },
+   "nilai_butuh": 100,
+   "nilai_kini": 24.7,
+   "satuan": {
+    "id": "persen sampah terkelola",
+    "en": "percent of waste managed"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Jarak ke target masih besar dan nilai kalor belum terbukti per lokasi. Panduan Bank Dunia mensyaratkan nilai kalor bawah rata-rata paling sedikit 7 MJ per kg.",
+    "en": "The gap is large and heating value is unproven site by site. World Bank guidance asks for an average lower heating value of at least 7 MJ per kg."
+   },
+   "sumber": [
+    "a15",
+    "a3",
+    "a27",
+    "a20"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pengumpulan dan pasokan ke fasilitas",
+    "en": "Collection and feedstock supply"
+   },
+   "kebutuhan": {
+    "id": "Paling sedikit 1.000 ton per hari per lokasi selama 30 tahun; lebih dari 30.000 ton per hari seluruh program.",
+    "en": "At least 1,000 tonnes a day per site for 30 years; more than 30,000 tonnes a day across the programme."
+   },
+   "sekarang": {
+    "id": "Baru Palembang (1.000 ton per hari) yang beroperasi.",
+    "en": "Only Palembang (1,000 tonnes a day) is operating."
+   },
+   "nilai_butuh": 30000,
+   "nilai_kini": 1000,
+   "satuan": {
+    "id": "ton per hari kapasitas beroperasi",
+    "en": "tonnes per day operating"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Pasokan bergantung pada armada dan anggaran angkut pemda.",
+    "en": "Supply depends on local fleets and haulage budgets."
+   },
+   "sumber": [
+    "a1",
+    "a4"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Lahan, tata ruang, dan penerimaan warga",
+    "en": "Land, spatial plan and community consent"
+   },
+   "kebutuhan": {
+    "id": "Lahan siap di 21 lokasi.",
+    "en": "Ready land at 21 sites."
+   },
+   "sekarang": {
+    "id": "Empat lokasi Perpres 109 atau peralihan sudah membangun atau beroperasi (Palembang, Denpasar, Bekasi, Bogor Raya 1); Makassar, Jakarta, dan Tangerang masih menuntaskan lahan atau akses.",
+    "en": "Four sites are building or operating (Palembang, Denpasar, Bekasi, Bogor 1); Makassar, Jakarta and Tangerang are still settling land or access."
+   },
+   "nilai_butuh": 21,
+   "nilai_kini": 4,
+   "satuan": {
+    "id": "lokasi membangun atau beroperasi",
+    "en": "sites building or operating"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Lahan adalah hambatan yang paling sering disebut. Legok Nangka (skema Perpres 35) tidak dihitung karena pendanaannya belum tuntas.",
+    "en": "Land is the most frequently cited obstacle. Legok Nangka (Perpres 35 scheme) is not counted because its financing has not closed."
+   },
+   "sumber": [
+    "a7",
+    "a25",
+    "a28"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pemilihan mitra dan pendanaan",
+    "en": "Partner selection and finance"
+   },
+   "kebutuhan": {
+    "id": "Mitra terpilih dan pendanaan tuntas untuk 21 lokasi; sekitar 70 persen dari pemberi pinjaman pada tahap kedua.",
+    "en": "Partners and financial close for 21 sites; about 70 percent from lenders in phase two."
+   },
+   "sekarang": {
+    "id": "Sekitar 12 lokasi punya mitra atau pengembang (Palembang, tiga tahap pertama, delapan tahap kedua); pendanaan tuntas tahap kedua belum diumumkan.",
+    "en": "About 12 sites have a partner (Palembang, three first-phase, eight second-phase); no second-phase financial close announced."
+   },
+   "nilai_butuh": 21,
+   "nilai_kini": 12,
+   "satuan": {
+    "id": "lokasi dengan mitra",
+    "en": "sites with a partner"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Seleksi cepat, tetapi penunjukan masih bersyarat.",
+    "en": "Selection was fast but awards remain conditional."
+   },
+   "sumber": [
+    "a9",
+    "a8",
+    "a7"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Perizinan dan konstruksi",
+    "en": "Permits and construction"
+   },
+   "kebutuhan": {
+    "id": "Seluruh kapasitas terbangun paling lambat akhir 2028.",
+    "en": "All capacity built by the end of 2028."
+   },
+   "sekarang": {
+    "id": "Tiga proyek tahap pertama (sekitar 4.350 ton per hari) pada 18 sampai 27 persen; tahap kedua masih menyiapkan Amdal dan KKPR.",
+    "en": "Three first-phase projects (about 4,350 tonnes a day) at 18 to 27 percent; phase two still preparing environmental and spatial permits."
+   },
+   "nilai_butuh": 30000,
+   "nilai_kini": 4350,
+   "satuan": {
+    "id": "ton per hari dalam konstruksi",
+    "en": "tonnes per day under construction"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Jadwal tahap kedua sudah bergeser dari November 2026 ke awal 2027.",
+    "en": "Phase-two start has slipped from November 2026 to early 2027."
+   },
+   "sumber": [
+    "a2",
+    "a7",
+    "a8"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Sambungan jaringan dan jual beli listrik",
+    "en": "Grid connection and power purchase"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 600 MW tersambung bila 30.000 ton per hari tercapai (turunan 19,5 MW per 1.000 ton).",
+    "en": "About 600 MW connected at 30,000 tonnes a day (derived at 19.5 MW per 1,000 tonnes)."
+   },
+   "sekarang": {
+    "id": "Palembang tersambung 17,7 MW; tarif dan kewajiban beli sudah diatur.",
+    "en": "Palembang connected at 17.7 MW; tariff and purchase obligation are set."
+   },
+   "nilai_butuh": 585,
+   "nilai_kini": 17.7,
+   "satuan": {
+    "id": "MW tersambung",
+    "en": "MW connected"
+   },
+   "kesiapan": 3,
+   "alasan": {
+    "id": "Kerangka jual beli jelas; pekerjaan jaringan per lokasi belum dipublikasikan.",
+    "en": "The purchase framework is clear; site-level grid works are not published."
+   },
+   "sumber": [
+    "a1",
+    "a4",
+    "a13"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Operasi, emisi, dan pemantauan",
+    "en": "Operation, emissions and monitoring"
+   },
+   "kebutuhan": {
+    "id": "Ketersediaan tinggi dan emisi memenuhi baku mutu dengan data terbuka.",
+    "en": "High availability and emissions within limits with open data."
+   },
+   "sekarang": {
+    "id": "Belum ada data kinerja setahun penuh untuk PSEL insinerator; fasilitas gasifikasi lama perlu penyesuaian operasi.",
+    "en": "No full-year performance data for incineration plants; older gasification plants need operational fixes."
+   },
+   "nilai_butuh": null,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "persen ketersediaan",
+    "en": "percent availability"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Rekam jejak domestik masih sangat pendek.",
+    "en": "The domestic track record is very short."
+   },
+   "sumber": [
+    "a7",
+    "a1"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Abu dan residu",
+    "en": "Ash and residues"
+   },
+   "kebutuhan": {
+    "id": "Tempat aman untuk abu dasar dan abu terbang, sekitar seperempat massa masukan (sekitar 7.500 ton per hari pada target).",
+    "en": "Safe disposal for bottom and fly ash, about a quarter of input mass (about 7,500 tonnes a day at target)."
+   },
+   "sekarang": {
+    "id": "Kapasitas penampungan abu per lokasi tidak ditemukan.",
+    "en": "Ash disposal capacity per site was not found."
+   },
+   "nilai_butuh": 7500,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "ton per hari",
+    "en": "tonnes per day"
+   },
+   "kesiapan": 0,
+   "alasan": {
+    "id": "Tidak ada rencana residu nasional yang ditemukan.",
+    "en": "No national residue plan was found."
+   },
+   "sumber": [
+    "a21",
+    "a25"
+   ]
+  }
+ ],
+ "ideal": {
+  "isi": [
+   {
+    "id": "Lebih dari 30.000 ton sampah per hari di 21 lokasi diolah stabil, dengan pasokan minimum 1.000 ton per hari per fasilitas terpenuhi sepanjang tahun.",
+    "en": "More than 30,000 tonnes a day treated steadily at 21 sites, each meeting the 1,000 tonne minimum all year."
+   },
+   {
+    "id": "PSEL hanya mengolah residu: pengurangan, pemilahan, daur ulang, dan pengolahan organik berjalan lebih dulu.",
+    "en": "Plants burn residuals only: reduction, sorting, recycling and organics treatment come first."
+   },
+   {
+    "id": "Emisi cerobong dipantau terus menerus dan hasilnya terbuka bagi warga.",
+    "en": "Stack emissions monitored continuously with results open to residents."
+   },
+   {
+    "id": "Abu dasar dimanfaatkan atau ditimbun aman; abu terbang dikelola sebagai limbah berbahaya.",
+    "en": "Bottom ash reused or safely landfilled; fly ash managed as hazardous waste."
+   },
+   {
+    "id": "Biaya selisih tarif diketahui di muka, dianggarkan, dan diumumkan setiap tahun.",
+    "en": "The tariff gap is known in advance, budgeted and published every year."
+   },
+   {
+    "id": "Wilayah di bawah 1.000 ton per hari memakai jalur lain seperti biogas, bahan bakar dari sampah, atau kompos.",
+    "en": "Areas below 1,000 tonnes a day use other routes such as biogas, refuse-derived fuel or compost."
+   }
+  ],
+  "sumber": [
+   "a1",
+   "a4",
+   "a17",
+   "a2",
+   "a20",
+   "a18"
+  ]
+ },
+ "kesenjangan": [
+  {
+   "nama": {
+    "id": "Jarak dari rencana ke fasilitas jadi",
+    "en": "Gap from plan to built plants"
+   },
+   "besar": {
+    "id": "1 beroperasi dari target 21 lokasi.",
+    "en": "1 operating against 21 sites."
+   },
+   "akar": {
+    "id": "Sebagian besar lokasi baru pada tahap mitra, izin, atau lahan.",
+    "en": "Most sites are still at partner, permit or land stage."
+   },
+   "penutup": {
+    "id": "Papan kendali bulanan per lokasi dengan jalur kritis lahan, Amdal, pendanaan, dan jaringan.",
+    "en": "A monthly site-by-site tracker covering land, permits, finance and grid."
+   },
+   "penanggung": {
+    "id": "Kemenko Pangan bersama Denera",
+    "en": "Coordinating Ministry for Food with Denera"
+   },
+   "tenggat": {
+    "id": "Maret 2027",
+    "en": "March 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a4",
+    "a6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pasokan dan mutu sampah",
+    "en": "Feedstock volume and quality"
+   },
+   "besar": {
+    "id": "Hanya 24,7 persen sampah terkelola.",
+    "en": "Only 24.7 percent of waste is managed."
+   },
+   "akar": {
+    "id": "Pengangkutan dan pemilahan bergantung pada anggaran daerah; sampah basah bernilai kalor rendah.",
+    "en": "Haulage and sorting rely on local budgets; wet waste has low heating value."
+   },
+   "penutup": {
+    "id": "Audit komposisi dan nilai kalor 12 bulan sebelum desain final, serta perjanjian pasokan dengan anggaran angkut yang terkunci.",
+    "en": "A 12-month composition and heating value audit before final design, plus supply agreements with ring-fenced haulage budgets."
+   },
+   "penanggung": {
+    "id": "Pemda dan pengembang",
+    "en": "Local governments and developers"
+   },
+   "tenggat": {
+    "id": "Desember 2027",
+    "en": "December 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a15",
+    "a1",
+    "a27",
+    "a20"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lahan dan akses",
+    "en": "Land and access"
+   },
+   "besar": {
+    "id": "Makassar kurang sekitar 2 hektare; Bantargebang baru disepakati untuk 36 bulan.",
+    "en": "Makassar is about 2 hectares short; Bantargebang land is agreed for 36 months only."
+   },
+   "akar": {
+    "id": "Lahan kota terbatas dan lokasi dekat permukiman.",
+    "en": "Urban land is scarce and sites sit near homes."
+   },
+   "penutup": {
+    "id": "Sertifikasi lahan dan jalan akses sebagai syarat sebelum jadwal konstruksi diumumkan.",
+    "en": "Certify land and access roads before any construction date is announced."
+   },
+   "penanggung": {
+    "id": "Pemda",
+    "en": "Local governments"
+   },
+   "tenggat": {
+    "id": "Juni 2027",
+    "en": "June 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a7",
+    "a25"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penerimaan warga dan keterbukaan",
+    "en": "Public consent and transparency"
+   },
+   "besar": {
+    "id": "Penolakan di Makassar; WALHI meminta percepatan dihentikan.",
+    "en": "Opposition in Makassar; WALHI wants the acceleration stopped."
+   },
+   "akar": {
+    "id": "Akses dokumen dan konsultasi awal dinilai lemah; kekhawatiran emisi dan abu.",
+    "en": "Weak access to documents and early consultation; concerns over emissions and ash."
+   },
+   "penutup": {
+    "id": "Buka Amdal, data emisi waktu nyata, dan mekanisme aduan; libatkan pemulung dan pengangkut.",
+    "en": "Publish environmental assessments and live emissions data, run a grievance channel, include waste pickers and haulers."
+   },
+   "penanggung": {
+    "id": "Pengembang, pemda, kementerian lingkungan",
+    "en": "Developers, local governments, environment ministry"
+   },
+   "tenggat": {
+    "id": "Sebelum konstruksi tiap lokasi",
+    "en": "Before construction at each site"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a25",
+    "a26",
+    "a27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Beban fiskal tarif tetap",
+    "en": "Fiscal load of the fixed tariff"
+   },
+   "besar": {
+    "id": "20 sen dolar per kWh selama 30 tahun; selisihnya dikompensasi ke PLN. Besaran tahunan tidak ditemukan.",
+    "en": "20 US cents per kWh for 30 years with PLN compensated. No official annual figure found."
+   },
+   "akar": {
+    "id": "Biaya pengolahan dipindah dari tipping fee daerah ke tarif listrik.",
+    "en": "Treatment cost moved from local tipping fees into the power tariff."
+   },
+   "penutup": {
+    "id": "Umumkan proyeksi kompensasi 30 tahun dan syarat peninjauan tarif berbasis kinerja.",
+    "en": "Publish a 30-year compensation projection and performance-based tariff review terms."
+   },
+   "penanggung": {
+    "id": "Kementerian Keuangan dan ESDM",
+    "en": "Finance and energy ministries"
+   },
+   "tenggat": {
+    "id": "RAPBN 2028",
+    "en": "2028 state budget"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a1",
+    "a24",
+    "a23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pendanaan tahap kedua",
+    "en": "Phase-two finance"
+   },
+   "besar": {
+    "id": "Rp20 sampai 25 triliun, sekitar 70 persen dari pinjaman.",
+    "en": "Rp20 to 25 trillion, about 70 percent debt."
+   },
+   "akar": {
+    "id": "Delapan lokasi masih mengurus Amdal, kesesuaian ruang, dan izin; pendanaan tuntas belum diumumkan. Komitmen 34 bank sekitar 3,5 miliar dolar AS baru bersifat indikatif.",
+    "en": "The eight sites are still obtaining environmental approval, spatial conformity and permits; no financial close has been announced. Commitments of about USD 3.5 billion from 34 banks are only indicative."
+   },
+   "penutup": {
+    "id": "Paket dokumen standar dan uji tuntas bersama pemberi pinjaman.",
+    "en": "Standard document package and joint lender due diligence."
+   },
+   "penanggung": {
+    "id": "Denera, konsorsium, bank",
+    "en": "Denera, consortia, banks"
+   },
+   "tenggat": {
+    "id": "Desember 2027",
+    "en": "December 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a8",
+    "a35"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Abu dan residu",
+    "en": "Ash and residues"
+   },
+   "besar": {
+    "id": "Sekitar seperempat massa masukan menjadi abu.",
+    "en": "About a quarter of input mass becomes ash."
+   },
+   "akar": {
+    "id": "Rencana penampungan tidak dipublikasikan.",
+    "en": "No disposal plan is published."
+   },
+   "penutup": {
+    "id": "Wajibkan rencana abu dengan lahan penimbunan berizin dalam dokumen lingkungan.",
+    "en": "Require an ash plan with permitted disposal in environmental documents."
+   },
+   "penanggung": {
+    "id": "Kementerian lingkungan dan pengembang",
+    "en": "Environment ministry and developers"
+   },
+   "tenggat": {
+    "id": "Desember 2027",
+    "en": "December 2027"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a21",
+    "a20"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Sampah di luar jangkauan PSEL",
+    "en": "Waste outside the programme's reach"
+   },
+   "besar": {
+    "id": "PSEL paling banyak sekitar 22 sampai 24 persen timbulan.",
+    "en": "Plants cover only about 22 to 24 percent of generation."
+   },
+   "akar": {
+    "id": "Daerah di bawah 1.000 ton per hari tidak ekonomis untuk listrik.",
+    "en": "Areas under 1,000 tonnes a day are not economic for power."
+   },
+   "penutup": {
+    "id": "Peta jalan teknologi per daerah: organik, TPS3R, bahan bakar dari sampah, biogas.",
+    "en": "A regional technology roadmap: organics, sorting facilities, refuse-derived fuel, biogas."
+   },
+   "penanggung": {
+    "id": "Kemenko Pangan, KLH, pemda",
+    "en": "Coordinating ministry, environment ministry, local governments"
+   },
+   "tenggat": {
+    "id": "2029",
+    "en": "2029"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a2",
+    "a3",
+    "a17"
+   ]
+  }
+ ],
+ "peran": [
+  {
+   "pihak": "pemerintah-pusat",
+   "tugas": [
+    {
+     "id": "Kawal izin dan keputusan lintas kementerian per lokasi.",
+     "en": "Drive permits and cross-ministry decisions site by site."
+    },
+    {
+     "id": "Anggarkan dan umumkan kompensasi PLN.",
+     "en": "Budget and publish PLN compensation."
+    },
+    {
+     "id": "Tetapkan baku emisi, pelaporan, dan pengelolaan abu.",
+     "en": "Set emission, reporting and ash rules."
+    },
+    {
+     "id": "Jalankan peta jalan untuk sampah di luar PSEL.",
+     "en": "Run the roadmap for waste outside the plants."
+    }
+   ],
+   "ukuran": {
+    "id": "Lokasi yang mulai dan beroperasi sesuai jadwal.",
+    "en": "Sites starting and operating on schedule."
+   },
+   "sumber": [
+    "a1",
+    "a2",
+    "a4"
+   ]
+  },
+  {
+   "pihak": "pemda",
+   "tugas": [
+    {
+     "id": "Sediakan lahan pinjam pakai dan jalan akses.",
+     "en": "Provide land and access roads."
+    },
+    {
+     "id": "Jamin pasokan minimum 1.000 ton per hari.",
+     "en": "Guarantee at least 1,000 tonnes a day."
+    },
+    {
+     "id": "Anggarkan pengumpulan dan angkut, susun perda retribusi kebersihan.",
+     "en": "Budget collection and haulage and pass a sanitation fee bylaw."
+    },
+    {
+     "id": "Jalankan pemilahan dan konsultasi warga.",
+     "en": "Run sorting and community consultation."
+    }
+   ],
+   "ukuran": {
+    "id": "Tonase terkirim harian terhadap kontrak.",
+    "en": "Daily tonnage delivered against contract."
+   },
+   "sumber": [
+    "a1"
+   ]
+  },
+  {
+   "pihak": "bumn",
+   "tugas": [
+    {
+     "id": "PLN: tandatangani perjanjian jual beli dan bangun sambungan.",
+     "en": "PLN: sign power purchase agreements and build connections."
+    },
+    {
+     "id": "Masukkan PSEL ke rencana penyediaan listrik.",
+     "en": "Include the plants in the electricity supply plan."
+    },
+    {
+     "id": "Danantara dan Denera: pilih mitra, investasi, dan operasikan.",
+     "en": "Danantara and Denera: select partners, invest and operate."
+    },
+    {
+     "id": "Kembangkan kredit karbon dengan metodologi terverifikasi.",
+     "en": "Develop carbon credits with verified methods."
+    }
+   ],
+   "ukuran": {
+    "id": "Sambungan siap sebelum uji operasi; pendanaan tuntas per proyek.",
+    "en": "Grid ready before commissioning; financial close per project."
+   },
+   "sumber": [
+    "a1",
+    "a9",
+    "a19"
+   ]
+  },
+  {
+   "pihak": "swasta",
+   "tugas": [
+    {
+     "id": "Selesaikan studi kelayakan berbasis komposisi sampah nyata.",
+     "en": "Complete feasibility studies on measured waste composition."
+    },
+    {
+     "id": "Pasok teknologi pembakaran dan pengendali emisi yang cocok untuk sampah basah.",
+     "en": "Supply combustion and flue-gas technology suited to wet waste."
+    },
+    {
+     "id": "Bangun rantai pasok dan jasa perawatan lokal.",
+     "en": "Build local supply and maintenance chains."
+    },
+    {
+     "id": "Laporkan emisi, abu, dan ketersediaan secara terbuka.",
+     "en": "Report emissions, ash and availability openly."
+    }
+   ],
+   "ukuran": {
+    "id": "Proyek beroperasi tepat waktu dengan ketersediaan sesuai rancangan.",
+    "en": "On-time operation at design availability."
+   },
+   "sumber": [
+    "a1",
+    "a9",
+    "a20"
+   ]
+  },
+  {
+   "pihak": "lembaga-keuangan",
+   "tugas": [
+    {
+     "id": "Biayai porsi utang dengan syarat lingkungan yang jelas.",
+     "en": "Lend the debt share with clear environmental conditions."
+    },
+    {
+     "id": "Uji risiko pasokan dan pembayaran sebelum pencairan.",
+     "en": "Test supply and payment risk before disbursement."
+    },
+    {
+     "id": "Bank dalam negeri ikut sindikasi.",
+     "en": "Domestic banks join syndications."
+    }
+   ],
+   "ukuran": {
+    "id": "Jumlah proyek yang mencapai pendanaan tuntas.",
+    "en": "Number of projects at financial close."
+   },
+   "sumber": [
+    "a8",
+    "a18"
+   ]
+  },
+  {
+   "pihak": "petani-koperasi-masyarakat",
+   "tugas": [
+    {
+     "id": "Pilah sampah dari rumah.",
+     "en": "Sort waste at home."
+    },
+    {
+     "id": "Koperasi dan bank sampah kelola bahan daur ulang dan organik.",
+     "en": "Cooperatives and waste banks handle recyclables and organics."
+    },
+    {
+     "id": "Pemulung dan pengangkut masuk dalam skema kerja.",
+     "en": "Waste pickers and haulers are brought into the scheme."
+    },
+    {
+     "id": "Awasi emisi dan sampaikan aduan.",
+     "en": "Monitor emissions and file complaints."
+    }
+   ],
+   "ukuran": {
+    "id": "Persentase rumah tangga memilah dan aduan yang tertangani.",
+    "en": "Share of households sorting and complaints resolved."
+   },
+   "sumber": [
+    "a4",
+    "a26"
+   ]
+  },
+  {
+   "pihak": "perguruan-tinggi",
+   "tugas": [
+    {
+     "id": "Ukur komposisi dan nilai kalor sampah per musim.",
+     "en": "Measure composition and heating value by season."
+    },
+    {
+     "id": "Uji independen emisi dan abu.",
+     "en": "Independently test emissions and ash."
+    },
+    {
+     "id": "Latih operator dan teliti pemanfaatan abu dasar.",
+     "en": "Train operators and research bottom-ash reuse."
+    }
+   ],
+   "ukuran": {
+    "id": "Data terbuka tersedia untuk setiap lokasi.",
+    "en": "Open data available for every site."
+   },
+   "sumber": [
+    "a20",
+    "a21"
+   ]
+  },
+  {
+   "pihak": "asosiasi-meti",
+   "tugas": [
+    {
+     "id": "2027: susun direktori proyek PSEL dengan status per lokasi.",
+     "en": "2027: publish a directory of projects with site status."
+    },
+    {
+     "id": "2027: terbitkan panduan keterlibatan bagi industri anggota.",
+     "en": "2027: publish an engagement guide for member industry."
+    },
+    {
+     "id": "2028: evaluasi proyek pertama yang beroperasi; Palembang bisa mulai dipantau sejak 2027.",
+     "en": "2028: evaluate the first operating projects; Palembang can be tracked from 2027."
+    },
+    {
+     "id": "Wadahi dialog pemda, pengembang, pemberi pinjaman, dan warga.",
+     "en": "Host dialogue among local governments, developers, lenders and residents."
+    }
+   ],
+   "ukuran": {
+    "id": "Direktori diperbarui berkala, panduan terbit 2027, laporan evaluasi 2028.",
+    "en": "Directory updated, guide out in 2027, evaluation report in 2028."
+   },
+   "sumber": [
+    "a4",
+    "a5"
+   ]
+  },
+  {
+   "pihak": "mitra-luar",
+   "tugas": [
+    {
+     "id": "Alih teknologi dan pelatihan operasi.",
+     "en": "Transfer technology and train operators."
+    },
+    {
+     "id": "Pinjaman pembangunan berbiaya rendah.",
+     "en": "Low-cost development finance."
+    },
+    {
+     "id": "Dukungan pengurangan metana sektor sampah.",
+     "en": "Support for waste-sector methane reduction."
+    }
+   ],
+   "ukuran": {
+    "id": "Nilai pembiayaan dan tenaga lokal terlatih.",
+    "en": "Finance committed and local staff trained."
+   },
+   "sumber": [
+    "a8",
+    "a33"
+   ]
+  }
+ ],
+ "peta_jalan": [
+  {
+   "fase": {
+    "id": "Fase 1: kunci kesiapan",
+    "en": "Phase 1: lock readiness"
+   },
+   "mulai": 2027,
+   "akhir": 2027,
+   "fokus": {
+    "id": "Lahan, pasokan, izin, pendanaan tahap kedua; direktori dan panduan METI.",
+    "en": "Land, supply, permits, phase-two finance; METI directory and guide."
+   },
+   "hasil": [
+    {
+     "id": "Direktori proyek PSEL dan panduan industri.",
+     "en": "Project directory and industry guide."
+    },
+    {
+     "id": "Delapan lokasi tahap kedua mulai konstruksi.",
+     "en": "Eight second-phase sites start building."
+    },
+    {
+     "id": "Proyeksi kompensasi diumumkan.",
+     "en": "Compensation projection published."
+    }
+   ],
+   "gerbang": {
+    "id": "Lahan bersertifikat, audit sampah, Amdal disetujui, dan pendanaan tuntas per lokasi.",
+    "en": "Certified land, waste audit, approved assessment and financial close per site."
+   }
+  },
+  {
+   "fase": {
+    "id": "Fase 2: operasikan gelombang pertama dan evaluasi",
+    "en": "Phase 2: run the first wave and evaluate"
+   },
+   "mulai": 2028,
+   "akhir": 2028,
+   "fokus": {
+    "id": "Operasi Denpasar, Bekasi, Bogor Raya 1; evaluasi METI atas proyek pertama.",
+    "en": "Operate Denpasar, Bekasi, Bogor 1; METI evaluates first projects."
+   },
+   "hasil": [
+    {
+     "id": "Laporan evaluasi kinerja, emisi, abu, dan biaya.",
+     "en": "Evaluation of performance, emissions, ash and cost."
+    },
+    {
+     "id": "Data operasi terbuka.",
+     "en": "Open operating data."
+    }
+   ],
+   "gerbang": {
+    "id": "Dua belas bulan data menunjukkan pasokan, ketersediaan, dan emisi sesuai syarat.",
+    "en": "Twelve months of data show supply, availability and emissions meet requirements."
+   }
+  },
+  {
+   "fase": {
+    "id": "Fase 3: tuntaskan lokasi tersisa",
+    "en": "Phase 3: finish remaining sites"
+   },
+   "mulai": 2029,
+   "akhir": 2030,
+   "fokus": {
+    "id": "Lokasi sisa, Legok Nangka, dan teknologi lain untuk daerah kecil.",
+    "en": "Remaining sites, Legok Nangka and other technologies for smaller areas."
+   },
+   "hasil": [
+    {
+     "id": "Mendekati 30.000 ton per hari beroperasi.",
+     "en": "Close to 30,000 tonnes a day operating."
+    },
+    {
+     "id": "Tarif ditinjau berdasarkan data kinerja.",
+     "en": "Tariff reviewed on performance data."
+    }
+   ],
+   "gerbang": {
+    "id": "Biaya per ton dan dampak lingkungan dinilai independen sebelum menambah lokasi.",
+    "en": "Independent review of cost per tonne and impact before adding sites."
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "nama": {
+    "id": "Jadwal mundur karena lahan dan izin",
+    "en": "Delay from land and permits"
+   },
+   "peluang": 5,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Jadwal hanya diumumkan setelah lahan dan akses siap.",
+    "en": "Announce dates only once land and access are ready."
+   },
+   "sumber": [
+    "a7",
+    "a25",
+    "a2"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Sampah terlalu basah atau pasokan kurang",
+    "en": "Waste too wet or supply short"
+   },
+   "peluang": 4,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Audit komposisi, pra-pengolahan, perjanjian pasokan.",
+    "en": "Composition audit, pre-treatment, supply agreements."
+   },
+   "sumber": [
+    "a27",
+    "a20",
+    "a1"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Beban kompensasi PLN membesar",
+    "en": "PLN compensation grows"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Proyeksi terbuka, batas volume, peninjauan tarif.",
+    "en": "Open projection, volume caps, tariff review."
+   },
+   "sumber": [
+    "a1",
+    "a24",
+    "a23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penolakan warga dan gugatan",
+    "en": "Community opposition and lawsuits"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Keterbukaan dokumen, jarak aman, aduan.",
+    "en": "Open documents, safe buffers, grievance channel."
+   },
+   "sumber": [
+    "a25",
+    "a26",
+    "a27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Emisi atau abu melampaui syarat",
+    "en": "Emissions or ash exceed limits"
+   },
+   "peluang": 2,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Pemantauan menerus dan pemeriksaan independen.",
+    "en": "Continuous monitoring and independent checks."
+   },
+   "sumber": [
+    "a1",
+    "a21"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Peralihan dari Perpres 35 ke 109 berlarut",
+    "en": "Slow migration from Regulation 35 to 109"
+   },
+   "peluang": 3,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Pedoman pengakhiran kontrak lama yang seragam.",
+    "en": "Standard guidance for closing old contracts."
+   },
+   "sumber": [
+    "a1",
+    "a25",
+    "a13"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pendanaan tahap kedua tidak tuntas",
+    "en": "Phase-two finance not closing"
+   },
+   "peluang": 2,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Dokumen standar, mitra cadangan.",
+    "en": "Standard documents, reserve partners."
+   },
+   "sumber": [
+    "a8",
+    "a9"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Fasilitas bermasalah seperti gasifikasi lama",
+    "en": "Underperformance as at older gasification plants"
+   },
+   "peluang": 2,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Uji teknologi pada sampah setempat dan jaminan kinerja.",
+    "en": "Test technology on local waste and require performance guarantees."
+   },
+   "sumber": [
+    "a7",
+    "a23"
+   ]
+  }
+ ],
+ "model": {
+  "param": {
+   "fasilitas_beroperasi": {
+    "nilai": 1,
+    "min": 1,
+    "maks": 3,
+    "satuan": {
+     "id": "fasilitas",
+     "en": "plants"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "PSEL insinerator Palembang. Batas atas menghitung dua fasilitas gasifikasi lama (Surabaya, Surakarta) yang kapasitas nyatanya jauh lebih kecil.",
+     "en": "Palembang incineration plant. The upper bound counts two older gasification plants with far smaller real throughput."
+    },
+    "sumber": [
+     "a4",
+     "a3"
+    ]
+   },
+   "fasilitas_target": {
+    "nilai": 21,
+    "min": 21,
+    "maks": 33,
+    "satuan": {
+     "id": "lokasi",
+     "en": "sites"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Angka resmi terbaru (7 Desember 2026). Paparan Maret 2026 dan peta jalan METI menyebut 33; KSP April 2026 menyebut 30. Apakah Palembang termasuk dalam 21 tidak dinyatakan jelas.",
+     "en": "Latest official figure (7 December 2026). March 2026 and the METI roadmap say 33; April 2026 said 30. Whether Palembang is inside the 21 is unclear."
+    },
+    "sumber": [
+     "a4",
+     "a2",
+     "a3"
+    ]
+   },
+   "tahun_awal": {
+    "nilai": 2026,
+    "min": 2026,
+    "maks": 2026,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Posisi per 25 Desember 2026.",
+     "en": "Position at 25 December 2026."
+    },
+    "sumber": [
+     "a4"
+    ]
+   },
+   "tahun_target": {
+    "nilai": 2028,
+    "min": 2027,
+    "maks": 2029,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Pernyataan Desember 2026: selesai 2027 sampai 2028. Peta jalan menyebut 2029.",
+     "en": "December 2026 statements say 2027 to 2028. The roadmap says 2029."
+    },
+    "sumber": [
+     "a17",
+     "a6",
+     "a3"
+    ]
+   },
+   "mulai_bangun_per_tahun": {
+    "nilai": 4,
+    "min": 2,
+    "maks": 16,
+    "satuan": {
+     "id": "fasilitas per tahun",
+     "en": "plants per year"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Pada 2026 mulai dibangun Denpasar, Bekasi, Bogor Raya 1, dan Legok Nangka. Batas atas adalah kebutuhan untuk mengejar target.",
+     "en": "2026 saw starts at Denpasar, Bekasi, Bogor 1 and Legok Nangka. Upper bound is what the target would require."
+    },
+    "sumber": [
+     "a7",
+     "a11"
+    ]
+   },
+   "lama_bangun_tahun": {
+    "nilai": 2,
+    "min": 1.25,
+    "maks": 3.5,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Rencana Yogyakarta Januari 2027 sampai akhir 2028; Legok Nangka 41 bulan; proyek tahap pertama ditargetkan sekitar 18 bulan.",
+     "en": "Yogyakarta planned January 2027 to end 2028; Legok Nangka 41 months; first-phase projects aim at about 18 months."
+    },
+    "sumber": [
+     "a10",
+     "a11",
+     "a6"
+    ]
+   },
+   "ton_hari_per_fasilitas": {
+    "nilai": 1430,
+    "min": 1000,
+    "maks": 2131,
+    "satuan": {
+     "id": "ton per hari",
+     "en": "tonnes per day"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "30.000 ton dibagi 21 lokasi; minimum Perpres 1.000 dan terbesar Legok Nangka 2.131.",
+     "en": "30,000 tonnes over 21 sites; legal minimum 1,000, largest Legok Nangka 2,131."
+    },
+    "sumber": [
+     "a4",
+     "a1",
+     "a12"
+    ]
+   },
+   "mw_per_1000_ton_hari": {
+    "nilai": 19,
+    "min": 15,
+    "maks": 25,
+    "satuan": {
+     "id": "MW per 1.000 ton per hari",
+     "en": "MW per 1,000 tonnes per day"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Turunan dari Legok Nangka 19,1, Denpasar 21, Bekasi 19, Bogor 19, Palembang 18. KSP menyebut rata-rata 25.",
+     "en": "Derived from Legok Nangka 19.1, Denpasar 21, Bekasi 19, Bogor 19, Palembang 18. KSP cites an average of 25."
+    },
+    "sumber": [
+     "a7",
+     "a11",
+     "a13",
+     "a3"
+    ]
+   },
+   "faktor_kapasitas": {
+    "nilai": 0.85,
+    "min": 0.5,
+    "maks": 0.9,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "310 GWh per tahun dari 40,79 MW sama dengan 0,87; panduan Bank Dunia memakai 7.500 jam operasi (0,86). Batas bawah asumsi untuk operasi bermasalah.",
+     "en": "310 GWh a year from 40.79 MW equals 0.87; World Bank guidance uses 7,500 hours (0.86). Lower bound is an assumption for troubled operation."
+    },
+    "sumber": [
+     "a11",
+     "a20"
+    ]
+   },
+   "capex_usd_juta_per_1000_ton_hari": {
+    "nilai": 130,
+    "min": 105,
+    "maks": 190,
+    "satuan": {
+     "id": "juta dolar AS per 1.000 ton per hari",
+     "en": "USD million per 1,000 tonnes per day"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Denera menyebut sekitar 130 juta dolar untuk fasilitas 1.000 ton per hari pada tahap kedua (rata-rata 165 juta per unit). Turunan proyek lain: tahap pertama sekitar Rp3 triliun untuk 1.400 sampai 1.500 ton (sekitar 109 sampai 116), Palembang 160 juta (laporan lain 120) untuk 1.000 ton, Legok Nangka 400 juta untuk 2.131 ton (188).",
+     "en": "Denera states about USD 130 million for a 1,000 tonne a day phase-two plant (USD 165 million average per unit). Derived from other projects: phase one about IDR 3 trillion for 1,400 to 1,500 tonnes (about 109 to 116), Palembang USD 160 million (another report 120) for 1,000 tonnes, Legok Nangka USD 400 million for 2,131 tonnes (188)."
+    },
+    "sumber": [
+     "a35",
+     "a7",
+     "a13",
+     "a14",
+     "a11",
+     "a34"
+    ]
+   },
+   "biaya_operasi_usd_t": {
+    "nilai": 30,
+    "min": 20,
+    "maks": 50,
+    "satuan": {
+     "id": "dolar AS per ton",
+     "en": "USD per tonne"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Panduan Bank Dunia 1999: tetap 2 persen investasi, perawatan 1 sampai 2,5 persen, variabel 12 dolar per ton; dihitung pada capex 130 juta dan 330.000 ton per tahun. Belum dikoreksi inflasi.",
+     "en": "World Bank 1999 guide: fixed 2 percent of investment, maintenance 1 to 2.5 percent, variable USD 12 a tonne; applied to USD 130 million capex and 330,000 tonnes a year. Not inflation-adjusted."
+    },
+    "sumber": [
+     "a20"
+    ]
+   },
+   "timbulan_t_hari": {
+    "nilai": 144148,
+    "min": 140000,
+    "maks": 146780,
+    "satuan": {
+     "id": "ton per hari",
+     "en": "tonnes per day"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "SIPSN 2026 lewat Kemendagri, 18 Desember. Pembanding: 141.926 (April); angka 36.270 di satu laporan tampaknya cakupan berbeda dan tidak dipakai.",
+     "en": "SIPSN 2026 via the Home Affairs Ministry, 18 December. Compare 141,926 (April); a 36,270 figure in one report appears to use a different coverage and is not used."
+    },
+    "sumber": [
+     "a15",
+     "a3",
+     "a16"
+    ]
+   },
+   "pertumbuhan_timbulan": {
+    "nilai": 0.015,
+    "min": 0.006,
+    "maks": 0.02,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "LPEM: sampah per kapita perkotaan naik 1,3 persen dan penduduk kota 0,67 persen per tahun. Proyeksi pemerintah 146.780 ton pada 2029 menyiratkan sekitar 0,6 persen.",
+     "en": "LPEM: urban waste per head grows 1.3 percent and urban population 0.67 percent a year. The government's 146,780 tonnes in 2029 implies about 0.6 percent."
+    },
+    "sumber": [
+     "a22",
+     "a2"
+    ]
+   },
+   "harga_listrik_usd_kwh": {
+    "nilai": 0.2,
+    "min": 0.1335,
+    "maks": 0.2,
+    "satuan": {
+     "id": "dolar AS per kWh",
+     "en": "USD per kWh"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Perpres 109/2025; batas bawah tarif Perpres 35/2018 (13,35 sen). Pengecualian: Legok Nangka, skema lama, diberitakan 6,92 lalu 11,4 sen.",
+     "en": "Perpres 109/2025; lower bound is the Perpres 35/2018 tariff (13.35 cents). Exception: Legok Nangka, under the old scheme, is reported at 6.92 and later 11.4 cents."
+    },
+    "sumber": [
+     "a1",
+     "a23",
+     "a11"
+    ]
+   },
+   "emisi_dihindari_t_per_t": {
+    "nilai": 0.5,
+    "min": 0.3,
+    "maks": 1.5,
+    "satuan": {
+     "id": "ton CO2e per ton sampah",
+     "en": "tonnes CO2e per tonne of waste"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Denera 5,8 juta ton per tahun setara sekitar 0,5 pada 30.000 ton per hari; Danantara menyebut 1,8 turun ke 0,3 (selisih 1,5). Belum diverifikasi independen.",
+     "en": "Denera's 5.8 million tonnes a year is about 0.5 at 30,000 tonnes a day; Danantara cites 1.8 falling to 0.3 (1.5). Not independently verified."
+    },
+    "sumber": [
+     "a19",
+     "a18"
+    ]
+   },
+   "residu_abu": {
+    "nilai": 0.25,
+    "min": 0.18,
+    "maks": 0.33,
+    "satuan": {
+     "id": "pecahan massa",
+     "en": "mass fraction"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Abu dasar 20 sampai 30 persen dan residu gas buang 2 sampai 3 persen dari masukan (data Eropa).",
+     "en": "Bottom ash 20 to 30 percent and flue-gas residue 2 to 3 percent of input (European data)."
+    },
+    "sumber": [
+     "a21"
+    ]
+   },
+   "peluang_batal": {
+    "nilai": 0.2,
+    "min": 0.05,
+    "maks": 0.6,
+    "satuan": {
+     "id": "pecahan proyek",
+     "en": "fraction of projects"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tidak ada angka resmi. Pada skema lama, dari 12 proyek yang dicanangkan baru dua yang beroperasi; skema baru memberi tarif lebih tinggi dan mitra sudah dipilih, sehingga diasumsikan 20 persen.",
+     "en": "No official figure. Under the old scheme only two of 12 planned projects operate; the new scheme pays a higher tariff and partners are already selected, so 20 percent is assumed."
+    },
+    "sumber": [
+     "a36",
+     "a3",
+     "a2"
+    ]
+   },
+   "kurs_rp_usd": {
+    "nilai": 18429,
+    "min": 16500,
+    "maks": 19500,
+    "satuan": {
+     "id": "rupiah per dolar AS",
+     "en": "rupiah per USD"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Kurs acuan 24 Desember 2026; rentang adalah asumsi.",
+     "en": "Reference rate of 24 December 2026; the range is an assumption."
+    },
+    "sumber": [
+     "a34"
+    ]
+   }
+  },
+  "skenario": [
+   {
+    "id": "tren",
+    "nama": {
+     "id": "Tren sekarang",
+     "en": "Current trend"
+    },
+    "cerita": {
+     "id": "Sekitar empat proyek mulai dibangun per tahun dengan masa bangun dua setengah tahun; lahan dan izin tetap memperlambat.",
+     "en": "About four projects start a year with a 2.5-year build; land and permits keep slowing things."
+    },
+    "ubah": {
+     "mulai_bangun_per_tahun": 4,
+     "lama_bangun_tahun": 2.5,
+     "peluang_batal": 0.2
+    }
+   },
+   {
+    "id": "dasar",
+    "nama": {
+     "id": "Dasar",
+     "en": "Base"
+    },
+    "cerita": {
+     "id": "Sebagian besar delapan lokasi tahap kedua mulai pada 2027, lahan beres bertahap, pendanaan tuntas dalam setahun.",
+     "en": "Most of the eight phase-two sites start in 2027, land is settled in stages and finance closes within a year."
+    },
+    "ubah": {
+     "mulai_bangun_per_tahun": 6,
+     "lama_bangun_tahun": 2,
+     "peluang_batal": 0.15
+    }
+   },
+   {
+    "id": "cepat",
+    "nama": {
+     "id": "Dipercepat",
+     "en": "Accelerated"
+    },
+    "cerita": {
+     "id": "Delapan lokasi tahap kedua, Bantargebang, dan Tangerang mulai 2027 dengan lahan siap dan izin serentak.",
+     "en": "The eight phase-two sites, Bantargebang and Tangerang start in 2027 with land ready and permits in parallel."
+    },
+    "ubah": {
+     "mulai_bangun_per_tahun": 10,
+     "lama_bangun_tahun": 1.75,
+     "peluang_batal": 0.1
+    }
+   },
+   {
+    "id": "target",
+    "nama": {
+     "id": "Target resmi tercapai",
+     "en": "Official target met"
+    },
+    "cerita": {
+     "id": "Sekitar 16 lokasi mulai dibangun pada 2027 dan selesai dalam 15 sampai 18 bulan tanpa ada yang batal. Sangat menuntut dibanding rekam jejak.",
+     "en": "About 16 sites start in 2027 and finish in 15 to 18 months with none cancelled. Very demanding against the record."
+    },
+    "ubah": {
+     "mulai_bangun_per_tahun": 16,
+     "lama_bangun_tahun": 1.5,
+     "peluang_batal": 0.05
+    }
+   }
+  ]
+ },
+ "celah": [
+  {
+   "id": "Angka target tidak seragam: 33 lokasi (Maret 2026), 30 (April), 21 (Desember), 24 sampai 34 titik darurat (pernyataan 21 Desember). Kemenko Pangan pada Maret 2026 menyebut operasi akhir 2027, tetapi tahap kedua saat itu pun ditargetkan Mei 2028.",
+   "en": "Targets differ: 33 sites (March 2026), 30 (April), 21 (December), 24 to 34 emergency points (21 December statement). In March 2026 the Coordinating Ministry for Food spoke of operation by end 2027, yet phase two was even then targeted for May 2028."
+  },
+  {
+   "id": "Beban kompensasi PLN per tahun untuk PSEL tidak ditemukan dalam sumber resmi.",
+   "en": "No official annual PLN compensation figure for the plants was found."
+  },
+  {
+   "id": "Komposisi, kadar air, dan nilai kalor sampah per lokasi PSEL tidak ditemukan.",
+   "en": "Site-level composition, moisture and heating value were not found."
+  },
+  {
+   "id": "Data kinerja dan emisi PSEL Palembang setelah operasi komersial belum ada.",
+   "en": "No post-commissioning performance or emissions data for Palembang yet."
+  },
+  {
+   "id": "Kapasitas penampungan abu dan rencana abu terbang per lokasi tidak ditemukan.",
+   "en": "Ash disposal capacity and fly-ash plans per site were not found."
+  },
+  {
+   "id": "Pendanaan tuntas tahap kedua dan Legok Nangka tidak terkonfirmasi. Konstruksi tahap kedua belum terlihat per 25 Desember 2026.",
+   "en": "Financial close for phase two and Legok Nangka is unconfirmed. No phase-two construction seen as at 25 December 2026."
+  },
+  {
+   "id": "Sumber bertentangan untuk tanggal operasi Bekasi dan Bogor (akhir 2027 atau 2028), kapasitas Denpasar (1.200, 1.400, atau 1.500 ton), daya Palembang (17,7 sampai 21 MW), dan investasi Palembang (120 atau 160 juta dolar).",
+   "en": "Sources conflict on Bekasi and Bogor operation dates, Denpasar capacity, Palembang output and Palembang investment."
+  },
+  {
+   "id": "Hasil COP31: target memangkas separuh pertumbuhan timbulan sampah dunia pada 2035 adalah agenda presidensi COP31 dan bersifat sukarela. Teks keputusan UNFCCC tentang sampah tidak ditemukan, sehingga status adopsi resmi tidak dipastikan.",
+   "en": "COP31 outcome: halving global waste growth by 2035 is a voluntary COP31 presidency agenda. No UNFCCC decision text on waste was found, so formal adoption is not established."
+  },
+  {
+   "id": "Biaya operasi memakai panduan 1999 karena tidak ada data Indonesia.",
+   "en": "Operating cost relies on a 1999 guide because no Indonesian data exists."
+  },
+  {
+   "id": "Kemajuan PSEL Legok Nangka dan jadwal sambungan jaringan per lokasi tidak ditemukan.",
+   "en": "Legok Nangka progress and site grid schedules were not found."
+  }
+ ],
+ "sumber": {
+  "a1": {
+   "judul": "Peraturan Presiden Nomor 109 Tahun 2025",
+   "penerbit": "Sekretariat Negara (peraturan.go.id)",
+   "tahun": 2025,
+   "tanggal": "2025-10-10",
+   "url": "https://peraturan.go.id/files/perpres-no-109-tahun-2025.pdf"
+  },
+  "a2": {
+   "judul": "Pemerintah percepat penanganan sampah nasional, PSEL ditargetkan operasional akhir 2027",
+   "penerbit": "Kemenko Pangan",
+   "tahun": 2026,
+   "tanggal": "2026-03-31",
+   "url": "https://www.kemenkopangan.go.id/detail-artikel/pemerintah-percepat-penanganan-sampah-nasional-psel-ditargetkan-operasional-akhir-2027"
+  },
+  "a3": {
+   "judul": "KSP: target 100 persen sampah terkelola 2029, PSEL jadi solusi utama",
+   "penerbit": "InfoPublik",
+   "tahun": 2026,
+   "tanggal": "2026-04-22",
+   "url": "https://infopublik.id/kategori/prioritas-nasional-2026/967108/ksp-pemerintah-targetkan-100-persen-sampah-terkelola-2029-psel-jadi-solusi-utama"
+  },
+  "a4": {
+   "judul": "PSEL insinerator pertama diresmikan di Palembang",
+   "penerbit": "Kemenko Pangan",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://www.kemenkopangan.go.id/detail-artikel/psel-insinerator-pertama-diresmikan-di-palembang-pemerintah-mulai-ubah-sampah-kota-menjadi-listrik"
+  },
+  "a5": {
+   "judul": "Presiden Prabowo resmikan PSEL Palembang",
+   "penerbit": "Sekretariat Negara",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://setneg.go.id/baca/index/presiden_prabowo_resmikan_psel_palembang_ubah_sampah_menjadi_energi_listrik"
+  },
+  "a6": {
+   "judul": "Zulhas lapor Prabowo progres PSEL",
+   "penerbit": "detikcom",
+   "tahun": 2026,
+   "tanggal": "2026-12-04",
+   "url": "https://news.detik.com/berita/d-8782836/zulhas-lapor-prabowo-progres-psel-target-olah-30-ribu-ton-sampah-hari"
+  },
+  "a7": {
+   "judul": "Denera pastikan tak ada proyek PSEL yang mangkrak",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261201181323-85-1433799/denera-pastikan-tak-ada-proyek-olah-sampah-jadi-listrik-yang-mangkrak"
+  },
+  "a8": {
+   "judul": "Investasi PSEL tahap II capai Rp25 triliun",
+   "penerbit": "investortrust.id",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://investortrust.id/business/124219/anak-usaha-danantara-investasi-psel-tahap-ii-capai-rp-25-triliun-70-pendanaan-dari-bank-asing"
+  },
+  "a9": {
+   "judul": "Danantara tunjuk 8 konsorsium pengembang PSEL tahap II",
+   "penerbit": "investortrust.id",
+   "tahun": 2026,
+   "tanggal": "2026-07-21",
+   "url": "https://investortrust.id/business/110165/danantara-tunjuk-8-konsorsium-pengembang-psel-tahap-ii"
+  },
+  "a10": {
+   "judul": "Danantara pastikan PSEL Yogyakarta groundbreaking Desember 2026",
+   "penerbit": "Pantau.com",
+   "tahun": 2026,
+   "tanggal": "2026-08-11",
+   "url": "https://www.pantau.com/ekonomi/359360/danantara-pastikan-psel-yogyakarta-groundbreaking-desember-2026-investasi-capai-rp3-triliun"
+  },
+  "a11": {
+   "judul": "PSEL Legok Nangka di Bandung bisa listriki 40.000 rumah",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-07-29",
+   "url": "https://money.kompas.com/read/2026/07/29/192619926/psel-legok-nangka-di-bandung-bisa-listriki-40000-rumah?page=all"
+  },
+  "a12": {
+   "judul": "PSEL Legok Nangka dibangun, 2.131 ton sampah diolah per hari",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-07-29",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pengolah-sampah-menjadi-energi-listrik-legok-nangka-dibangun-2131-ton-sampah-diolah-per-hari"
+  },
+  "a13": {
+   "judul": "PSEL Palembang hampir rampung, 1.000 ton sampah diolah per hari",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-05",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261105184809-97-1423822/psel-palembang-hampir-rampung-1000-ton-sampah-diolah-per-hari"
+  },
+  "a14": {
+   "judul": "Prabowo resmikan PSEL Palembang, mampu olah 1.000 ton sampah per hari",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://katadata.co.id/amp/finansial/makro/6b1680ffbc940/prabowo-resmikan-psel-palembang-mampu-olah-1000-ton-sampah-per-hari"
+  },
+  "a15": {
+   "judul": "Kemendagri dorong 30 daerah perkuat pengelolaan sampah lewat LSDP",
+   "penerbit": "Liputan6",
+   "tahun": 2026,
+   "tanggal": "2026-12-18",
+   "url": "https://www.liputan6.com/news/read/8356677/kemendagri-dorong-30-daerah-perkuat-pengelolaan-sampah-lewat-program-lsdp"
+  },
+  "a16": {
+   "judul": "KLH awasi 1.806 usaha",
+   "penerbit": "Suara.com",
+   "tahun": 2026,
+   "tanggal": "2026-12-23",
+   "url": "https://www.suara.com/news/2026/12/23/111539/klh-awasi-1806-usaha-kemendagri-dorong-penyebarluasan-capaian-pemerintah"
+  },
+  "a17": {
+   "judul": "Prabowo mau bersih-bersih, sampah disulap jadi listrik dan BBM",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://www.cnbcindonesia.com/news/20261221102905-4-795904/prabowo-mau-bersih-bersih-sampah-disulap-jadi-listrik-bbm"
+  },
+  "a18": {
+   "judul": "Waste to Energy",
+   "penerbit": "Danantara Indonesia",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.danantaraindonesia.co.id/id/dim/investment-project/waste-to-energy"
+  },
+  "a19": {
+   "judul": "PLN dan Denera bidik kredit karbon 165 juta ton",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-17",
+   "url": "https://www.cnbcindonesia.com/news/20261217131206-4-795092/sampah-bisa-jadi-cuan-pln-denera-bidik-kredit-karbon-165-juta-ton"
+  },
+  "a20": {
+   "judul": "Municipal Solid Waste Incineration: decision makers' guide",
+   "penerbit": "World Bank",
+   "tahun": 1999,
+   "tanggal": "1999-08-01",
+   "url": "https://sswm.info/sites/default/files/reference_attachments/WORLDBANK%201999%20Municipal%20Solid%20Waste%20Incineration.pdf"
+  },
+  "a21": {
+   "judul": "Incineration residues in the EU: quantities and fates",
+   "penerbit": "Zero Waste Europe",
+   "tahun": 2022,
+   "tanggal": "2022-09-01",
+   "url": "https://zerowasteeurope.eu/wp-content/uploads/2022/09/ZWE_2022_Report_Incineration_residues_EU_quantities_fates-1.pdf"
+  },
+  "a22": {
+   "judul": "Policy brief: urban waste in Indonesia",
+   "penerbit": "LPEM FEB UI",
+   "tahun": 2026,
+   "tanggal": "2026-06-01",
+   "url": "https://lpem.org/wp-content/uploads/2026/06/EN-Policy-Brief_Waste-Management.pdf"
+  },
+  "a23": {
+   "judul": "Naskah kebijakan pengolahan sampah menjadi energi listrik",
+   "penerbit": "Tenggara Strategics",
+   "tahun": 2026,
+   "tanggal": "2026-01-01",
+   "url": "https://asset.tenggara.id/assets/source/file-research/2026-wte/%5BNaskah%20Kebijakan%5D%20Pengolahan%20Sampah%20Menjadi%20Energi%20Listrik.pdf"
+  },
+  "a24": {
+   "judul": "Pemerintah bakal subsidi PLN serap listrik dari proyek waste to energy",
+   "penerbit": "kumparan",
+   "tahun": 2025,
+   "tanggal": "2025-09-30",
+   "url": "https://kumparan.com/kumparanbisnis/pemerintah-bakal-subsidi-pln-serap-listrik-dari-proyek-waste-to-energy-25xHntseOjy"
+  },
+  "a25": {
+   "judul": "PSEL Makassar belum jelas: regulasi, lahan, penolakan warga",
+   "penerbit": "Trotoar.id",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://trotoar.id/2026/12/10/psel-makassar-belum-jelas-appi-buka-bukaan-soal-regulasi-lahan-hingga-penolakan-warga/"
+  },
+  "a26": {
+   "judul": "LBH Makassar desak evaluasi izin PSEL Tamalanrea",
+   "penerbit": "IDN Times",
+   "tahun": 2026,
+   "tanggal": "2026-12-23",
+   "url": "https://sulsel.idntimes.com/news/sulawesi-selatan/lbh-makassar-desak-evaluasi-izin-psel-tamalanrea-00-ghkwk-2vgz12"
+  },
+  "a27": {
+   "judul": "WALHI tolak percepatan pembangunan PSEL",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2026,
+   "tanggal": "2026-01-09",
+   "url": "https://ecobiz.asia/walhi-tolak-percepatan-pembangunan-psel-dinilai-bukan-solusi-krisis-sampah/"
+  },
+  "a28": {
+   "judul": "Denera beber kendala proyek olah sampah jadi listrik di Jakarta",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-10-20",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261019171622-85-1417178/denera-beber-kendala-proyek-olah-sampah-jadi-listrik-di-jakarta"
+  },
+  "a29": {
+   "judul": "Waste draws attention at COP31 amid $480M methane commitment",
+   "penerbit": "Waste Dive",
+   "tahun": 2026,
+   "tanggal": "2026-11-23",
+   "url": "https://www.wastedive.com/news/cop31-methane-reduction-zero-waste-pledge/875478/"
+  },
+  "a31": {
+   "judul": "Rethinking how the world uses resources can help cut waste",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": "2026-11-11",
+   "url": "https://www.iea.org/news/rethinking-how-the-world-uses-resources-can-help-cut-waste-strengthen-economies-and-lower-emissions"
+  },
+  "a32": {
+   "judul": "Clean electricity, waste and construction set to top COP31 agenda",
+   "penerbit": "Health Policy Watch",
+   "tahun": 2026,
+   "tanggal": "2026-06-18",
+   "url": "https://healthpolicy-watch.news/cop31-electricity-waste-and-construction-sector-to-top-cop31-agenda/"
+  },
+  "a33": {
+   "judul": "COP31 day 3: world leaders spotlight zero waste",
+   "penerbit": "Climate and Clean Air Coalition",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.ccacoalition.org/news/cop31-day-3-world-leaders-spotlight-zero-waste-global-methane-pledge-ministerial-pushes-action"
+  },
+  "a34": {
+   "judul": "Kurs acuan USD ke IDR 24 Desember 2026",
+   "penerbit": "Bank Sentral Eropa lewat Frankfurter",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://api.frankfurter.dev/v1/2026-12-24?base=USD&symbols=IDR"
+  },
+  "a35": {
+   "judul": "Danantara targetkan proyek pembangkit sampah Bali rampung akhir 2027",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-03",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6b10032005dcc/danantara-targetkan-proyek-pembangkit-sampah-bali-rampung-akhir-2027"
+  },
+  "a36": {
+   "judul": "Rekam jejak PLTSa Benowo dan Putri Cempo",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-01-27",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/"
+  }
+ }
+}

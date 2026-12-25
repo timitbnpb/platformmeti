@@ -930,7 +930,12 @@
    "mw_rata": 43,
    "faktor_emisi": 1.06,
    "intensitas_tco2e_per_ton": 9.5,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Ford Motor Company (kerangka pasokan nikel MHP)",
+     "iso": "us"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -945,7 +950,10 @@
      "judul": "Mining.com: Vale Indonesia, kuota 2026",
      "url": "https://www.mining.com/web/vale-indonesia-says-2026-mining-quota-wont-be-enough-to-meet-demand-from-new-smelters"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "pembeli": "https://www.nsenergybusiness.com/news/pt-vale-indonesia-huayou-agreement-ford/"
+   }
   },
   {
    "id": "vale-bahodopi",
@@ -1073,7 +1081,12 @@
    "mw_rata": 1323,
    "faktor_emisi": 1.001,
    "intensitas_tco2e_per_ton": 38,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Pembeli di Tiongkok (hampir 90% pasokan Harita Nickel)",
+     "iso": "cn"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -1084,7 +1097,10 @@
      "judul": "Bisnis: Harita Nickel kebut tiga proyek strategis di Pulau Obi",
      "url": "https://market.bisnis.com/read/20260701/192/1984517/harita-nickel-nckl-kebut-tiga-proyek-strategis-di-pulau-obi"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "pembeli": "https://investortrust.id/market/124660/harita-nickel-bets-on-long-range-evs-and-stainless-steel-from-obi-hub"
+   }
   },
   {
    "id": "harita-hpal",
@@ -1112,7 +1128,7 @@
     ],
     "ket": "Sumber berbeda dan tahunnya tidak sama; produksi 2024 63.431 ton MHP"
    },
-   "ton_logam_tahun": null,
+   "ton_logam_tahun": 120000,
    "teknologi": "HPAL",
    "pemilik": [
     {
@@ -1152,7 +1168,12 @@
    "mw_rata": null,
    "faktor_emisi": 1.001,
    "intensitas_tco2e_per_ton": 9,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Pembeli di Tiongkok (hampir 90% pasokan Harita Nickel)",
+     "iso": "cn"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -1175,7 +1196,11 @@
      "judul": "GEM Wiki: PT Halmahera Persada Lygend Nickel Smelter power station",
      "url": "https://www.gem.wiki/PT_Halmahera_Persada_Lygend_Nickel_Smelter_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "pembeli": "https://investortrust.id/market/124660/harita-nickel-bets-on-long-range-evs-and-stainless-steel-from-obi-hub",
+    "ton_logam_tahun": "https://ima-api.org/produksi-smelter-hpal-harita-nckl-stabil-meski-harga-mhp-lesu/"
+   }
   },
   {
    "id": "nic-rkef",
@@ -1225,7 +1250,24 @@
    "mw_rata": 542,
    "faktor_emisi": 0.92,
    "intensitas_tco2e_per_ton": 35,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Shanghai Decent (grup Tsingshan)",
+     "iso": "cn"
+    },
+    {
+     "nama": "PT Qing Feng Ferrochrome",
+     "iso": "id"
+    },
+    {
+     "nama": "PT Indonesia Stainless Steel",
+     "iso": "id"
+    },
+    {
+     "nama": "PT Indonesia Guang Ching Nickel and Stainless Steel Industry",
+     "iso": "id"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -1236,7 +1278,10 @@
      "judul": "Nickel Industries, laporan tahunan 2025 dan pengumuman ASX",
      "url": "https://announcements.asx.com.au/asxpdf/20260223/pdf/06wm4x116x1lxg.pdf"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "pembeli": "https://announcements.asx.com.au/asxpdf/20260223/pdf/06wm4x116x1lxg.pdf"
+   }
   },
   {
    "id": "nic-enc",
@@ -1409,7 +1454,20 @@
    "mw_rata": 123,
    "faktor_emisi": 1.06,
    "intensitas_tco2e_per_ton": 42.4,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Pembeli feronikel di Korea Selatan",
+     "iso": "kr"
+    },
+    {
+     "nama": "Pembeli feronikel di India",
+     "iso": "in"
+    },
+    {
+     "nama": "Pembeli feronikel di Tiongkok",
+     "iso": "cn"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -1432,7 +1490,10 @@
      "judul": "GEM Wiki: Pomalaa Nickel power station",
      "url": "https://www.gem.wiki/Pomalaa_Nickel_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "pembeli": "https://www.mysteel.net/news/5112475-flash-antam-reports-4329-year-on-year-decline-in-ferronickel-production-for-q4-2025"
+   }
   },
   {
    "id": "itss-imip",
@@ -1600,7 +1661,12 @@
    "mw_rata": null,
    "faktor_emisi": 0.986,
    "intensitas_tco2e_per_ton": 37.5,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Pembeli feronikel di Tiongkok (ekspor perdana 2022)",
+     "iso": "cn"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -1613,7 +1679,8 @@
     }
    ],
    "sumber_isian": {
-    "kapasitas": "https://katadata.co.id/berita/industri/63c63c2d05f49/smelter-pt-gni-morowali-olah-21-juta-ton-bijih-nikel-diekspor-ke-cina"
+    "kapasitas": "https://katadata.co.id/berita/industri/63c63c2d05f49/smelter-pt-gni-morowali-olah-21-juta-ton-bijih-nikel-diekspor-ke-cina",
+    "pembeli": "https://industri.kontan.co.id/news/gunbuster-nickel-industry-lakukan-ekspor-perdana-13650-ton-hasil-olahan-nikel"
    }
   },
   {
@@ -1662,7 +1729,12 @@
    "mw_rata": null,
    "faktor_emisi": 0.987,
    "intensitas_tco2e_per_ton": 37.5,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Pembeli NPI di Tiongkok (ekspor perdana 2017)",
+     "iso": "cn"
+    }
+   ],
    "ekspor_utama": [
     "cn"
    ],
@@ -1675,7 +1747,8 @@
     }
    ],
    "sumber_isian": {
-    "kapasitas": "https://kemenperin.go.id/artikel/20345/Industri-Smelter-Nikel-Senilai-USD-1-Miliar-Beroperasi-di-Konawe"
+    "kapasitas": "https://kemenperin.go.id/artikel/20345/Industri-Smelter-Nikel-Senilai-USD-1-Miliar-Beroperasi-di-Konawe",
+    "pembeli": "https://www.industry.co.id/read/48708/menperin-resmikan-industri-smelter-nikel-senilai-usd-1-miliar-di-konawe"
    }
   },
   {
@@ -1875,8 +1948,15 @@
    "mw_rata": null,
    "faktor_emisi": null,
    "intensitas_tco2e_per_ton": null,
-   "pembeli": [],
-   "ekspor_utama": [],
+   "pembeli": [
+    {
+     "nama": "Pabrik Toyota di India",
+     "iso": "in"
+    }
+   ],
+   "ekspor_utama": [
+    "in"
+   ],
    "org_id": null,
    "tingkat_bukti": "laporan-publik",
    "sumber": [
@@ -1896,7 +1976,11 @@
      "judul": "Gasgoo: proyek CATL groundbreaking",
      "url": "https://autonews.gasgoo.com/articles/news/catl-led-nickel-battery-project-breaks-ground-in-indonesia-70037994"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "pembeli": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/indonesias-president-prabowo-opens-catls-first-southeast-asian-battery-cell-plant",
+    "ekspor_utama": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/indonesias-president-prabowo-opens-catls-first-southeast-asian-battery-cell-plant"
+   }
   },
   {
    "id": "lg-ibc-gp",
@@ -2011,7 +2095,10 @@
    "faktor_emisi": 0.95,
    "intensitas_tco2e_per_ton": 13.8,
    "pembeli": [],
-   "ekspor_utama": [],
+   "ekspor_utama": [
+    "us",
+    "kr"
+   ],
    "org_id": "p_7f829f524e",
    "tingkat_bukti": "laporan-publik",
    "sumber": [
@@ -2027,7 +2114,10 @@
      "judul": "GEM Wiki: AlamTri Aluminum Smelter power station",
      "url": "https://www.gem.wiki/AlamTri_Aluminum_Smelter_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "ekspor_utama": "https://industri.kontan.co.id/news/smelter-alamtri-adro-mulai-ekspor-aluminium-pasok-perdana-ke-amerika-serikat"
+   }
   },
   {
    "id": "nanshan-bintan",
@@ -2074,7 +2164,20 @@
    "mw_rata": null,
    "faktor_emisi": null,
    "intensitas_tco2e_per_ton": null,
-   "pembeli": [],
+   "pembeli": [
+    {
+     "nama": "Pelanggan alumina di Hong Kong",
+     "iso": "hk"
+    },
+    {
+     "nama": "Pelanggan alumina di Malaysia",
+     "iso": "my"
+    },
+    {
+     "nama": "Pelanggan alumina di India",
+     "iso": "in"
+    }
+   ],
    "ekspor_utama": [],
    "org_id": null,
    "tingkat_bukti": "laporan-publik",
@@ -2085,7 +2188,8 @@
     }
    ],
    "sumber_isian": {
-    "kapasitas": "https://en.nanshan.com.cn/News_1/189.html"
+    "kapasitas": "https://en.nanshan.com.cn/News_1/189.html",
+    "pembeli": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602896.pdf"
    }
   },
   {
@@ -2100,7 +2204,7 @@
     "jenis": "terpasang",
     "ket": "Kapasitas desain; satu laporan Jakarta Post 2025 menulis 1,3 juta (kemungkinan tertukar dengan PT Smelting)"
    },
-   "ton_logam_tahun": null,
+   "ton_logam_tahun": 480000,
    "teknologi": "Peleburan flash",
    "pemilik": [
     {
@@ -2120,7 +2224,7 @@
    "kawasan_id": "kek_gresik",
    "provinsi": "Jawa Timur",
    "kode_prov": "35",
-   "sumber_listrik": null,
+   "sumber_listrik": "jaringan",
    "tautan_listrik": null,
    "pembangkit_ids": [],
    "mw_pembangkit": 0,
@@ -2168,7 +2272,9 @@
    ],
    "sumber_isian": {
     "ekspor_utama": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim",
-    "pembeli": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim"
+    "pembeli": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim",
+    "ton_logam_tahun": "https://www.kitco.com/news/off-the-wire/2026-11-18/freeport-indonesia-offers-manyar-copper-china-158ton-premium-2027",
+    "sumber_listrik": "https://investortrust.id/business/29888/pln-tambah-pasok-daya-sebesar-170-mva-ke-smelter-freeport-di-gresik"
    }
   }
  ]

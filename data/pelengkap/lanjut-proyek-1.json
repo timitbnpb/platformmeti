@@ -1,0 +1,144 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0241",
+   "isi": {
+    "cod_terbaru": 2000
+   },
+   "sumber": {
+    "cod_terbaru": "https://www.fujielectric.com/products/geothermal_power_generation/box/doc/01A3-E-0020.pdf"
+   }
+  },
+  {
+   "id": "gem-solar-L100001020724",
+   "isi": {
+    "cod_rencana": 2027
+   },
+   "sumber": {
+    "cod_rencana": "https://www.renewableenergymagazine.com/pv_solar/a-imip-develops-largescale-solar-power-plant-20261210"
+   }
+  },
+  {
+   "id": "pj_0121",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "pj_0136",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "pj_0149",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Pegunungan"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+    "prov": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "pj_0031",
+   "isi": {
+    "prov": "Papua Barat"
+   },
+   "sumber": {
+    "prov": "https://id.wikipedia.org/wiki/Kabupaten_Kaimana"
+   }
+  },
+  {
+   "id": "kor_patuha_3",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Geo Dipa Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/672efe1e2c1db/geo-dipa-energi-bakal-tambah-7-unit-pltp-lagi-di-gunung-patuha-bandung/"
+   }
+  },
+  {
+   "id": "pj_0210",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Terregra Asia Energy Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://emitennews.com/news/bangun-7-proyek-pembangkit-listrik-terregra-asia-tgra-siapkan-investasi-rp1238-triliun"
+   }
+  },
+  {
+   "id": "pj_0377",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Pertamina New & Renewable Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://investortrust.id/business/114189/di-hadapan-prabowo-pertamina-pamerkan-plts-pulau-sembur-dukung-plts-100-gwp"
+   }
+  },
+  {
+   "id": "pj_0072",
+   "isi": {
+    "mw": 291,
+    "prov": "Jawa Timur"
+   },
+   "sumber": {
+    "mw": "https://industri.kontan.co.id/news/plta-sutami-jadi-andalan-pemulihan-sistem-listrik-jawa-madura-bali",
+    "prov": "https://industri.kontan.co.id/news/plta-sutami-jadi-andalan-pemulihan-sistem-listrik-jawa-madura-bali"
+   }
+  },
+  {
+   "id": "pj_0330",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Medco Solar Bali Barat",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://dinsights.katadata.co.id/read/2022/03/24/medco-power-and-pln-sign-ppa-for-solar-plants-in-bali"
+   }
+  }
+ ]
+}

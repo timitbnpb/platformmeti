@@ -27,6 +27,10 @@ export const METRIK_PROV = [
   { k: "pangsa_ebt", ikon: "sistem-listrik", sat: "%", d: 1, lanjut: true, bagian: "sistem", est: true },
   { k: "bpp", ikon: "kartu", sat: "Rp/kWh", d: 0, lanjut: true, bagian: "tarif", indikasi: true, netral: true },
   { k: "elektrifikasi", ikon: "colokan", sat: "%", d: 2, lanjut: true, bagian: "jaringan" },
+  /* basis BPS (rumah tangga menurut sumber penerangan): teks dari teks_wilayah.json; non-PLN tidak diberi piala */
+  { k: "rt_pln", ikon: "colokan", sat: "%", d: 2, lanjut: true, bagian: "jaringan", teks: "wil.akses.pln_pendek", kunci: "rt_pln_persen", tahunKunci: "tahun_rt", sumber: "bps-penerangan" },
+  { k: "rt_non_pln", ikon: "colokan", sat: "%", d: 2, lanjut: true, bagian: "jaringan", teks: "wil.akses.non_pln_pendek", kunci: "rt_non_pln_persen", tahunKunci: "tahun_rt", sumber: "bps-penerangan", netral: true },
+  { k: "rt_gelap", ikon: "colokan", sat: "%", d: 2, lanjut: true, bagian: "jaringan", teks: "wil.akses.tanpa_pendek", kunci: "rt_tanpa_listrik_persen", tahunKunci: "tahun_rt", sumber: "bps-penerangan", netral: true },
 ];
 /* kunci tahun per bagian banding_provinsi.json */
 const TAHUN_BAGIAN = { ebt: "tahun", sistem: "tahun", tarif: "tahun_bpp", jaringan: "tahun_rasio" };
@@ -37,8 +41,8 @@ export function metrikLanjut(b) {
   const m = {}, ket = {};
   for (const mt of METRIK_PROV.filter((x) => x.lanjut)) {
     const g = b?.[mt.bagian];
-    m[mt.k] = angkaAtau(TEK_EBT[mt.k] ? g?.per_teknologi_mw?.[TEK_EBT[mt.k]] : mt.k === "pangsa_ebt" ? g?.pangsa_ebt_persen : mt.k === "bpp" ? g?.bpp_rp_kwh : g?.rasio_elektrifikasi_persen);
-    if (g) ket[mt.k] = { sumber_id: g.sumber_id ?? null, tahun: g[TAHUN_BAGIAN[mt.bagian]] ?? null };
+    m[mt.k] = mt.kunci ? angkaAtau(g?.[mt.kunci]) : angkaAtau(TEK_EBT[mt.k] ? g?.per_teknologi_mw?.[TEK_EBT[mt.k]] : mt.k === "pangsa_ebt" ? g?.pangsa_ebt_persen : mt.k === "bpp" ? g?.bpp_rp_kwh : g?.rasio_elektrifikasi_persen);
+    if (g) ket[mt.k] = { sumber_id: mt.sumber ?? g.sumber_id ?? null, tahun: g[mt.tahunKunci ?? TAHUN_BAGIAN[mt.bagian]] ?? null };
   }
   if (b?.ebt) ket.terpasang = { sumber_id: b.ebt.sumber_id ?? null, tahun: b.ebt.tahun ?? null };
   return { m, ket };

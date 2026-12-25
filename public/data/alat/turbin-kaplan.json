@@ -1,0 +1,477 @@
+{
+ "id": "turbin-kaplan",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Turbin Kaplan",
+  "en": "Kaplan turbine"
+ },
+ "apa": {
+  "id": "Turbin berbentuk baling-baling yang sudut bilah dan bukaan pintunya diatur bersama.",
+  "en": "A propeller type turbine whose blade angle and gate opening are adjusted together."
+ },
+ "guna": {
+  "id": "Dipakai di PLTA beda tinggi rendah, misalnya di bendung sungai besar.",
+  "en": "Used in low head hydro plants such as large river barrages."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Air masuk rumah spiral dan mengelilingi turbin.",
+    "en": "Water enters the spiral casing and flows around the turbine."
+   },
+   "sorot": [
+    "rumah_siput"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sudu tetap dan sudu atur mengarahkan air; sudu atur menentukan debit.",
+    "en": "Stay vanes and guide vanes direct the water; the guide vanes set the flow."
+   },
+   "sorot": [
+    "sudu_tetap",
+    "sudu_atur",
+    "cincin_atur"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Air turun melewati bilah dan memutarnya.",
+    "en": "The water drops through the blades and turns them."
+   },
+   "sorot": [
+    "bilah",
+    "hub"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Piston di hub memutar bilah mengikuti debit supaya efisiensi tetap tinggi.",
+    "en": "A piston in the hub turns the blades with the flow to keep efficiency high."
+   },
+   "sorot": [
+    "servo_bilah",
+    "bilah"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Poros memutar rotor di dalam stator.",
+    "en": "The shaft spins the rotor inside the stator."
+   },
+   "sorot": [
+    "poros",
+    "rotor",
+    "stator"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pipa hisap melambatkan air sebelum keluar.",
+    "en": "The draft tube slows the water before it leaves."
+   },
+   "sorot": [
+    "pipa_hisap"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rumah_siput",
+   "nama": {
+    "id": "Rumah spiral beton",
+    "en": "Concrete spiral casing"
+   },
+   "ket": {
+    "id": "Membagi air ke sekeliling turbin.",
+    "en": "Spreads water around the turbine."
+   }
+  },
+  {
+   "kunci": "sudu_tetap",
+   "nama": {
+    "id": "Sudu tetap",
+    "en": "Stay vanes"
+   },
+   "ket": {
+    "id": "Menahan beban dan mengarahkan air.",
+    "en": "Carry load and guide the water."
+   }
+  },
+  {
+   "kunci": "sudu_atur",
+   "nama": {
+    "id": "Sudu atur",
+    "en": "Guide vanes"
+   },
+   "ket": {
+    "id": "Membuka dan menutup aliran.",
+    "en": "Open and close the flow."
+   }
+  },
+  {
+   "kunci": "cincin_atur",
+   "nama": {
+    "id": "Cincin pengatur",
+    "en": "Regulating ring"
+   },
+   "ket": {
+    "id": "Menggerakkan semua sudu atur sekaligus.",
+    "en": "Moves all guide vanes together."
+   }
+  },
+  {
+   "kunci": "tutup_atas",
+   "nama": {
+    "id": "Tutup atas",
+    "en": "Head cover"
+   },
+   "ket": {
+    "id": "Menutup ruang turbin.",
+    "en": "Closes the turbine chamber."
+   }
+  },
+  {
+   "kunci": "hub",
+   "nama": {
+    "id": "Hub roda",
+    "en": "Runner hub"
+   },
+   "ket": {
+    "id": "Pusat baling-baling.",
+    "en": "Centre of the propeller."
+   }
+  },
+  {
+   "kunci": "bilah",
+   "nama": {
+    "id": "Bilah roda",
+    "en": "Runner blades"
+   },
+   "ket": {
+    "id": "Lima bilah pada model ini.",
+    "en": "Five blades in this model."
+   }
+  },
+  {
+   "kunci": "servo_bilah",
+   "nama": {
+    "id": "Penggerak bilah",
+    "en": "Blade servo"
+   },
+   "ket": {
+    "id": "Piston minyak pemutar bilah.",
+    "en": "Oil piston that turns the blades."
+   }
+  },
+  {
+   "kunci": "cincin_buang",
+   "nama": {
+    "id": "Cincin buang",
+    "en": "Discharge ring"
+   },
+   "ket": {
+    "id": "Selubung di sekeliling bilah.",
+    "en": "The shroud around the blades."
+   }
+  },
+  {
+   "kunci": "poros",
+   "nama": {
+    "id": "Poros",
+    "en": "Shaft"
+   },
+   "ket": {
+    "id": "Meneruskan putaran ke generator.",
+    "en": "Passes the rotation to the generator."
+   }
+  },
+  {
+   "kunci": "bantalan",
+   "nama": {
+    "id": "Bantalan",
+    "en": "Bearings"
+   },
+   "ket": {
+    "id": "Menahan poros yang berputar.",
+    "en": "Carry the rotating shaft."
+   }
+  },
+  {
+   "kunci": "rotor",
+   "nama": {
+    "id": "Rotor generator",
+    "en": "Generator rotor"
+   },
+   "ket": {
+    "id": "Kutub magnet yang berputar.",
+    "en": "Rotating magnet poles."
+   }
+  },
+  {
+   "kunci": "stator",
+   "nama": {
+    "id": "Stator generator",
+    "en": "Generator stator"
+   },
+   "ket": {
+    "id": "Kumparan diam tempat listrik timbul.",
+    "en": "Fixed windings where current is induced."
+   }
+  },
+  {
+   "kunci": "pipa_hisap",
+   "nama": {
+    "id": "Pipa hisap",
+    "en": "Draft tube"
+   },
+   "ket": {
+    "id": "Saluran keluar yang melebar.",
+    "en": "Widening outlet channel."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Kaplan tegak",
+    "en": "Vertical Kaplan"
+   },
+   "kelebihan": {
+    "id": "Efisiensi tinggi pada rentang debit lebar.",
+    "en": "High efficiency over a wide flow range."
+   },
+   "kekurangan": {
+    "id": "Penggalian dan bangunan sipilnya dalam.",
+    "en": "Needs deep civil works."
+   },
+   "angka": {
+    "id": "Efisiensi umumnya di atas 90%",
+    "en": "Efficiency typically above 90%"
+   },
+   "sumber": [
+    "wp_kaplan"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bilah tetap (propeller)",
+    "en": "Fixed blade propeller"
+   },
+   "kelebihan": {
+    "id": "Lebih sederhana tanpa mekanisme bilah.",
+    "en": "Simpler, with no blade mechanism."
+   },
+   "kekurangan": {
+    "id": "Efisien hanya pada rentang debit sempit.",
+    "en": "Efficient only in a narrow flow range."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "wp_kaplan"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Beda tinggi rendah, debit berubah-ubah",
+    "en": "Low head, varying flow"
+   },
+   "jenis": {
+    "id": "Kaplan dengan bilah atur",
+    "en": "Adjustable Kaplan"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Debit hampir tetap",
+    "en": "Nearly constant flow"
+   },
+   "jenis": {
+    "id": "Propeller bilah tetap",
+    "en": "Fixed blade propeller"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beda tinggi menengah",
+    "en": "Medium head"
+   },
+   "jenis": {
+    "id": "Francis",
+    "en": "Francis"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Pintu air dan saringan",
+    "en": "Intake gate and trash rack"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "ANDRITZ",
+   "negara": "AT",
+   "org_id": "en_eb48793c13",
+   "sumber": [
+    "andritz"
+   ]
+  },
+  {
+   "nama": "Voith",
+   "negara": "DE",
+   "org_id": "en_a3c5388685",
+   "sumber": [
+    "voith"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Beda tinggi",
+    "en": "Head"
+   },
+   "nilai": {
+    "id": "10 sampai 70 m lazimnya; satu pabrikan menyebut sampai 90 m",
+    "en": "Typically 10 to 70 m; one maker states up to 90 m"
+   },
+   "sumber": [
+    "wp_kaplan",
+    "andritz"
+   ]
+  },
+  {
+   "label": {
+    "id": "Daya per unit",
+    "en": "Unit output"
+   },
+   "nilai": {
+    "id": "5 sampai 200 MW lazimnya; sampai lebih dari 230 MW",
+    "en": "Typically 5 to 200 MW; up to more than 230 MW"
+   },
+   "sumber": [
+    "wp_kaplan",
+    "andritz"
+   ]
+  },
+  {
+   "label": {
+    "id": "Diameter roda",
+    "en": "Runner diameter"
+   },
+   "nilai": {
+    "id": "2 sampai 11 m",
+    "en": "2 to 11 m"
+   },
+   "sumber": [
+    "wp_kaplan"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga turbin",
+    "en": "Turbine price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 60193:2019",
+   "ket": {
+    "id": "Uji terima model turbin air di atas 5 MW atau diameter di atas 3 m.",
+    "en": "Model acceptance tests for hydraulic turbines above 5 MW or 3 m diameter."
+   },
+   "sumber": [
+    "iec60193"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": {
+    "id": "Sekat bantalan minyak bilah harus dijaga supaya minyak tidak masuk sungai.",
+    "en": "The oil bearing seals on the blades must be kept tight so no oil reaches the river."
+   },
+   "sumber": [
+    "wp_kaplan"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Penempatan yang kurang dalam memicu kavitasi; ikan bisa cedera saat melewati roda.",
+    "en": "Setting the unit too high causes cavitation; fish can be injured passing the runner."
+   },
+   "sumber": [
+    "wp_kaplan"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "wp_kaplan": {
+   "judul": "Wikipedia, Kaplan turbine",
+   "url": "https://en.wikipedia.org/wiki/Kaplan_turbine",
+   "diakses": "2026-12-25"
+  },
+  "andritz": {
+   "judul": "ANDRITZ, turbines for hydropower plants",
+   "url": "https://www.andritz.com/products-en/group/products/turbines-hydropower",
+   "diakses": "2026-12-25"
+  },
+  "iec60193": {
+   "judul": "IEC Webstore, IEC 60193:2019",
+   "url": "https://webstore.iec.ch/en/publication/60951",
+   "tanggal": "2019-04-25",
+   "diakses": "2026-12-25"
+  },
+  "voith": {
+   "judul": "Voith, Kaplan Turbines",
+   "url": "https://www.voith.com/corp-en/Kaplan_Turbine.pdf",
+   "diakses": "2026-12-25"
+  }
+ }
+}

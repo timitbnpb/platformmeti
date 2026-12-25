@@ -1,0 +1,658 @@
+{
+ "no": 16,
+ "sumber": [
+  {
+   "id": "gp911",
+   "nama": "Greenpeace Indonesia, siaran pers kasasi data emisi PLTU",
+   "url": "https://www.greenpeace.org/indonesia/siaran-pers/67771/publik-menang-kasasi-ditolak-pln-wajib-buka-data-emisi-pltu/",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "gpruptl",
+   "nama": "Greenpeace Indonesia, putusan gugatan RUPTL",
+   "url": "https://www.greenpeace.org/indonesia/siaran-pers/67478/inkonsistensi-putusan-gugatan-ruptl-koalisi-bersihkan-indonesia-ajukan-banding/",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "indra2",
+   "nama": "Mongabay, gugatan RUKN dan RUPTL",
+   "url": "https://mongabay.co.id/2026/03/06/koalisi-masyarakat-sipil-gugat-perpanjangan-operasi-pltu-batubara/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "elaw52",
+   "nama": "Salinan putusan 52/G/LH/2022/PTUN.BDG (E-LAW)",
+   "url": "https://elaw.org/system/files/attachments/publicresource/salinan_putusan_52_G_LH_2022_PTUN_BDG.pdf",
+   "tingkat_bukti": "resmi",
+   "lisensi": "putusan pengadilan, bukan objek hak cipta (UU 28/2014 ps. 42)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "tj25",
+   "nama": "Mongabay, putusan PLTU Tanjung Jati",
+   "url": "https://mongabay.co.id/2025/05/18/menyoal-putusan-gugatan-pltu-tanjung-jati/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "adbcb",
+   "nama": "Salinan putusan 2/G/LH/2018/PTUN.DPS (ADB LPR)",
+   "url": "https://lpr.adb.org/sites/default/files/resource/792/indonesia-ketut-mangku-wijana-et-al-v-governor-of-bali-denpasar-admin-court-decision-no-2-g-lh-2018-ptun-dps.pdf",
+   "tingkat_bukti": "resmi",
+   "lisensi": "putusan pengadilan, bukan objek hak cipta (UU 28/2014 ps. 42)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "sepang",
+   "nama": "Mongabay, putusan PTUN Bengkulu",
+   "url": "https://mongabay.co.id/2019/12/23/putusan-majelis-hakim-tidak-berpihak-pada-masyarakat-teluk-sepang-bagian-1/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "bt",
+   "nama": "Mongabay, putusan PLTA Batang Toru",
+   "url": "https://mongabay.co.id/2019/03/08/hakim-tolak-gugatan-izin-lingkungan-plta-batang-toru-walhi-sumut-banding/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "tampur2",
+   "nama": "Mongabay, putusan banding PLTA Tampur",
+   "url": "https://mongabay.co.id/2020/01/11/pengadilan-tolak-banding-pemerintah-aceh-terkait-izin-pakai-hutan-leuser-untuk-plta-tampur/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ombilin",
+   "nama": "Mongabay, putusan PTUN PLTU Ombilin",
+   "url": "https://www.mongabay.co.id/2025/02/10/kala-ptun-tolak-gugatan-cemaran-pltu-ombilin-terus-berlanjut/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "morosi",
+   "nama": "Mongabay, putusan PN Unaaha PLTU Morosi",
+   "url": "https://mongabay.co.id/2025/08/11/warga-morosi-menang-gugatan-lawan-pltu-industri-nikel/",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "flores",
+   "nama": "Investortrust, HUM panas bumi Flores",
+   "url": "https://investortrust.id/business/126371/ma-nyatakan-gugatan-geothermal-flores-tidak-dapat-diterima-pengembangan-energi-bersih-didorong",
+   "tingkat_bukti": "media",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ma46",
+   "nama": "Pasal.id, teks Putusan MA 46 P/HUM/2025",
+   "url": "https://pasal.id/peraturan/putusan-ma/ma-46-p-hum-2025",
+   "tingkat_bukti": "resmi",
+   "lisensi": "putusan pengadilan, bukan objek hak cipta (UU 28/2014 ps. 42)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ma38",
+   "nama": "JDIH ESDM, Putusan MA 38 P/HUM/2020",
+   "url": "https://jdih.esdm.go.id/dokumen/download?id=19_putusan_38_p_hum_2020_20221121115406.pdf",
+   "tingkat_bukti": "resmi",
+   "lisensi": "putusan pengadilan, bukan objek hak cipta (UU 28/2014 ps. 42)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mk39",
+   "nama": "Pasal.id, teks Putusan MK 39/PUU-XXI/2023",
+   "url": "https://pasal.id/peraturan/putusan-mk/puu-mk-39-2023",
+   "tingkat_bukti": "resmi",
+   "lisensi": "putusan pengadilan, bukan objek hak cipta (UU 28/2014 ps. 42)",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "mk111",
+   "nama": "MK, Putusan 111/PUU-XIII/2015",
+   "url": "https://www.mkri.id/public/content/persidangan/putusan/111_PUU-XIII_2015.pdf",
+   "tingkat_bukti": "resmi",
+   "lisensi": "putusan pengadilan, bukan objek hak cipta (UU 28/2014 ps. 42)",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "nomor": "911 K/PDT.SUS-KIP/2026",
+   "pengadilan": {
+    "id": "Mahkamah Agung",
+    "en": "Supreme Court",
+    "zh": "最高法院"
+   },
+   "kategori": {
+    "id": "Keterbukaan data",
+    "en": "Data disclosure",
+    "zh": "信息公开"
+   },
+   "objek": {
+    "id": "Informasi emisi PLTU milik PLN",
+    "en": "PLN coal plant emissions data",
+    "zh": "PLN燃煤电厂排放数据"
+   },
+   "amar": {
+    "id": "Kasasi PLN ditolak",
+    "en": "PLN cassation rejected",
+    "zh": "驳回PLN上诉"
+   },
+   "status": {
+    "id": "Berkekuatan hukum tetap",
+    "en": "Final",
+    "zh": "已具法律效力"
+   },
+   "tanggal_putusan": "2026-08-26",
+   "url": "https://www.greenpeace.org/indonesia/siaran-pers/67771/publik-menang-kasasi-ditolak-pln-wajib-buka-data-emisi-pltu/",
+   "sumber_id": "gp911"
+  },
+  {
+   "nomor": "1371/Pdt.Sus-KIP/2025/PN.Jkt.Sel",
+   "pengadilan": {
+    "id": "PN Jakarta Selatan",
+    "en": "South Jakarta District Court",
+    "zh": "南雅加达地方法院"
+   },
+   "kategori": {
+    "id": "Keterbukaan data",
+    "en": "Data disclosure",
+    "zh": "信息公开"
+   },
+   "objek": {
+    "id": "Keberatan atas putusan KIP soal data emisi PLTU",
+    "en": "Appeal of Information Commission ruling on emissions data",
+    "zh": "对信息委员会关于排放数据裁决的异议"
+   },
+   "amar": {
+    "id": "Putusan KIP dibatalkan, PLN diperintahkan membuka informasi",
+    "en": "Commission ruling annulled; PLN ordered to disclose",
+    "zh": "撤销委员会裁决，责令PLN公开信息"
+   },
+   "status": {
+    "id": "Dikuatkan MA (911 K)",
+    "en": "Upheld by Supreme Court (911 K)",
+    "zh": "经最高法院维持 (911 K)"
+   },
+   "tanggal_putusan": "2026-04-13",
+   "url": "https://www.greenpeace.org/indonesia/siaran-pers/67771/publik-menang-kasasi-ditolak-pln-wajib-buka-data-emisi-pltu/",
+   "sumber_id": "gp911"
+  },
+  {
+   "nomor": "400/G/LH/2025/PTUN.JKT",
+   "pengadilan": {
+    "id": "PTUN Jakarta",
+    "en": "Jakarta Administrative Court",
+    "zh": "雅加达行政法院"
+   },
+   "kategori": {
+    "id": "RUPTL",
+    "en": "PLN supply plan (RUPTL)",
+    "zh": "供电业务计划 (RUPTL)"
+   },
+   "objek": {
+    "id": "Penetapan RUPTL PLN 2025-2034",
+    "en": "Approval of PLN RUPTL 2025-2034",
+    "zh": "PLN《2025-2034年供电业务计划》的核定"
+   },
+   "amar": {
+    "id": "Gugatan tidak dapat diterima (RUPTL dinilai bukan objek gugatan)",
+    "en": "Inadmissible (plan held not reviewable)",
+    "zh": "起诉不予受理（认定该计划不属可诉对象）"
+   },
+   "status": {
+    "id": "Penggugat menyatakan akan banding; hasil banding belum ditemukan",
+    "en": "Plaintiffs announced appeal; outcome not found",
+    "zh": "原告表示将上诉；未查到上诉结果"
+   },
+   "tanggal_putusan": "2026-08-05",
+   "url": "https://www.greenpeace.org/indonesia/siaran-pers/67478/inkonsistensi-putusan-gugatan-ruptl-koalisi-bersihkan-indonesia-ajukan-banding/",
+   "sumber_id": "gpruptl"
+  },
+  {
+   "nomor": "327/G/LH/2025/PTUN.JKT",
+   "pengadilan": {
+    "id": "PTUN Jakarta",
+    "en": "Jakarta Administrative Court",
+    "zh": "雅加达行政法院"
+   },
+   "kategori": {
+    "id": "RUKN",
+    "en": "National electricity plan (RUKN)",
+    "zh": "国家电力总体规划 (RUKN)"
+   },
+   "objek": {
+    "id": "Penetapan RUKN 2025-2060",
+    "en": "Approval of national electricity plan 2025-2060",
+    "zh": "《2025-2060年国家电力总体规划》的核定"
+   },
+   "amar": null,
+   "status": {
+    "id": "Masih diperiksa per sumber Maret 2026; hasil belum ditemukan",
+    "en": "Pending as of March 2026; outcome not found",
+    "zh": "据2026年3月来源仍在审理；未查到结果"
+   },
+   "tanggal_putusan": null,
+   "url": "https://mongabay.co.id/2026/03/06/koalisi-masyarakat-sipil-gugat-perpanjangan-operasi-pltu-batubara/",
+   "sumber_id": "indra2"
+  },
+  {
+   "nomor": "52/G/LH/2022/PTUN.BDG",
+   "pengadilan": {
+    "id": "PTUN Bandung",
+    "en": "Bandung Administrative Court",
+    "zh": "万隆行政法院"
+   },
+   "kategori": {
+    "id": "Izin lingkungan PLTU",
+    "en": "Coal plant environmental permit",
+    "zh": "煤电环境许可"
+   },
+   "objek": {
+    "id": "Izin lingkungan PLTU Tanjung Jati A 2x660 MW, Cirebon",
+    "en": "Environmental permit, Tanjung Jati A 2x660 MW",
+    "zh": "井里汶Tanjung Jati A 2x660兆瓦煤电环境许可"
+   },
+   "amar": {
+    "id": "Gugatan dikabulkan seluruhnya; izin dibatalkan",
+    "en": "Claim granted; permit annulled",
+    "zh": "支持全部诉求，撤销许可"
+   },
+   "status": {
+    "id": "Dilaporkan inkrah, tergugat tidak banding",
+    "en": "Reported final, no appeal",
+    "zh": "据报道已生效，被告未上诉"
+   },
+   "tanggal_putusan": "2022-10-10",
+   "url": "https://elaw.org/system/files/attachments/publicresource/salinan_putusan_52_G_LH_2022_PTUN_BDG.pdf",
+   "sumber_id": "elaw52"
+  },
+  {
+   "nomor": "455/G/TF/LH/2024/PTUN.JKT",
+   "pengadilan": {
+    "id": "PTUN Jakarta",
+    "en": "Jakarta Administrative Court",
+    "zh": "雅加达行政法院"
+   },
+   "kategori": {
+    "id": "RUPTL",
+    "en": "PLN supply plan (RUPTL)",
+    "zh": "供电业务计划 (RUPTL)"
+   },
+   "objek": {
+    "id": "Rencana PLTU Tanjung Jati A dalam RUPTL",
+    "en": "Tanjung Jati A in RUPTL",
+    "zh": "RUPTL中的Tanjung Jati A煤电计划"
+   },
+   "amar": {
+    "id": "Penggugat dinilai tidak punya kepentingan hukum",
+    "en": "Plaintiff held to lack standing",
+    "zh": "认定原告无诉的利益"
+   },
+   "status": {
+    "id": "Penggugat menyatakan akan banding (Mei 2025)",
+    "en": "Plaintiff said it would appeal (May 2025)",
+    "zh": "原告表示将上诉（2025年5月）"
+   },
+   "tanggal_putusan": null,
+   "url": "https://mongabay.co.id/2025/05/18/menyoal-putusan-gugatan-pltu-tanjung-jati/",
+   "sumber_id": "tj25"
+  },
+  {
+   "nomor": "2/G/LH/2018/PTUN.DPS",
+   "pengadilan": {
+    "id": "PTUN Denpasar",
+    "en": "Denpasar Administrative Court",
+    "zh": "登巴萨行政法院"
+   },
+   "kategori": {
+    "id": "Izin lingkungan PLTU",
+    "en": "Coal plant environmental permit",
+    "zh": "煤电环境许可"
+   },
+   "objek": {
+    "id": "Izin lingkungan perluasan PLTU Celukan Bawang, Bali",
+    "en": "Permit for Celukan Bawang coal expansion",
+    "zh": "巴厘Celukan Bawang煤电扩建环境许可"
+   },
+   "amar": {
+    "id": "Gugatan tidak dapat diterima",
+    "en": "Inadmissible",
+    "zh": "起诉不予受理"
+   },
+   "status": {
+    "id": "Dikuatkan PT TUN Surabaya (221/B/LH/2018); kasasi 224 K/TUN/LH/2019 ditolak",
+    "en": "Upheld on appeal; cassation 224 K/TUN/LH/2019 rejected",
+    "zh": "二审维持 (221/B/LH/2018)；三审224 K/TUN/LH/2019被驳回"
+   },
+   "tanggal_putusan": "2018-08-16",
+   "url": "https://lpr.adb.org/sites/default/files/resource/792/indonesia-ketut-mangku-wijana-et-al-v-governor-of-bali-denpasar-admin-court-decision-no-2-g-lh-2018-ptun-dps.pdf",
+   "sumber_id": "adbcb"
+  },
+  {
+   "nomor": "112/G/LH/2019/PTUN.BKL",
+   "pengadilan": {
+    "id": "PTUN Bengkulu",
+    "en": "Bengkulu Administrative Court",
+    "zh": "明古鲁行政法院"
+   },
+   "kategori": {
+    "id": "Izin lingkungan PLTU",
+    "en": "Coal plant environmental permit",
+    "zh": "煤电环境许可"
+   },
+   "objek": {
+    "id": "Izin lingkungan PLTU Teluk Sepang 2x100 MW",
+    "en": "Permit, Teluk Sepang 2x100 MW",
+    "zh": "Teluk Sepang 2x100兆瓦煤电环境许可"
+   },
+   "amar": {
+    "id": "Gugatan ditolak (penggugat tidak punya kedudukan hukum)",
+    "en": "Rejected for lack of standing",
+    "zh": "驳回（原告无起诉资格）"
+   },
+   "status": {
+    "id": "Banding 48/B/LH/2020/PT.TUN-MDN (9 April 2020) tidak mengubah; kasasi diajukan, hasil belum ditemukan",
+    "en": "Appeal lost; cassation filed, outcome not found",
+    "zh": "二审48/B/LH/2020/PT.TUN-MDN（2020年4月9日）未改判；已提起三审，未查到结果"
+   },
+   "tanggal_putusan": "2019-12-17",
+   "url": "https://mongabay.co.id/2019/12/23/putusan-majelis-hakim-tidak-berpihak-pada-masyarakat-teluk-sepang-bagian-1/",
+   "sumber_id": "sepang"
+  },
+  {
+   "nomor": null,
+   "pengadilan": {
+    "id": "PTUN Medan",
+    "en": "Medan Administrative Court",
+    "zh": "棉兰行政法院"
+   },
+   "kategori": {
+    "id": "Izin PLTA",
+    "en": "Hydro permits",
+    "zh": "水电许可"
+   },
+   "objek": {
+    "id": "Perubahan izin lingkungan PLTA Batang Toru",
+    "en": "Amended permit, Batang Toru hydro",
+    "zh": "Batang Toru水电环境许可变更"
+   },
+   "amar": {
+    "id": "Gugatan ditolak seluruhnya",
+    "en": "Claim rejected",
+    "zh": "驳回全部诉求"
+   },
+   "status": {
+    "id": "Penggugat banding; hasil belum ditemukan",
+    "en": "Appealed; outcome not found",
+    "zh": "原告已上诉；未查到结果"
+   },
+   "tanggal_putusan": "2019-03-04",
+   "url": "https://mongabay.co.id/2019/03/08/hakim-tolak-gugatan-izin-lingkungan-plta-batang-toru-walhi-sumut-banding/",
+   "sumber_id": "bt"
+  },
+  {
+   "nomor": "7/G/LH/2019/PTUN.BNA",
+   "pengadilan": {
+    "id": "PTUN Banda Aceh",
+    "en": "Banda Aceh Administrative Court",
+    "zh": "班达亚齐行政法院"
+   },
+   "kategori": {
+    "id": "Izin PLTA",
+    "en": "Hydro permits",
+    "zh": "水电许可"
+   },
+   "objek": {
+    "id": "IPPKH PLTA Tampur-I 443 MW",
+    "en": "Forest use permit, Tampur-I 443 MW hydro",
+    "zh": "Tampur-I 443兆瓦水电的林地使用许可"
+   },
+   "amar": {
+    "id": "Gugatan dikabulkan seluruhnya; izin dibatalkan",
+    "en": "Claim granted; permit annulled",
+    "zh": "支持全部诉求，撤销许可"
+   },
+   "status": {
+    "id": "Dikuatkan PT TUN Medan 264/B/LH/2019 (7 Januari 2020); tahap sesudahnya belum terverifikasi",
+    "en": "Upheld on appeal (264/B/LH/2019); later stages not verified",
+    "zh": "二审维持 (264/B/LH/2019，2020年1月7日)；此后阶段未核实"
+   },
+   "tanggal_putusan": "2019-08-28",
+   "url": "https://mongabay.co.id/2020/01/11/pengadilan-tolak-banding-pemerintah-aceh-terkait-izin-pakai-hutan-leuser-untuk-plta-tampur/",
+   "sumber_id": "tampur2"
+  },
+  {
+   "nomor": "211/G/TF/2024/PTUN.JKT",
+   "pengadilan": {
+    "id": "PTUN Jakarta",
+    "en": "Jakarta Administrative Court",
+    "zh": "雅加达行政法院"
+   },
+   "kategori": {
+    "id": "Sanksi dan pencemaran PLTU",
+    "en": "Coal plant sanctions and pollution",
+    "zh": "煤电处罚与污染"
+   },
+   "objek": {
+    "id": "Gugatan agar izin PLTU Ombilin dicabut",
+    "en": "Suit to revoke Ombilin coal plant permit",
+    "zh": "要求吊销Ombilin煤电许可"
+   },
+   "amar": {
+    "id": "Gugatan ditolak",
+    "en": "Claim rejected",
+    "zh": "驳回诉求"
+   },
+   "status": {
+    "id": "Organisasi menyatakan akan banding",
+    "en": "Appeal announced",
+    "zh": "组织表示将上诉"
+   },
+   "tanggal_putusan": "2025-01-21",
+   "url": "https://www.mongabay.co.id/2025/02/10/kala-ptun-tolak-gugatan-cemaran-pltu-ombilin-terus-berlanjut/",
+   "sumber_id": "ombilin"
+  },
+  {
+   "nomor": "28/Pdt.Sus-LH/2024/PN Unh",
+   "pengadilan": {
+    "id": "PN Unaaha",
+    "en": "Unaaha District Court",
+    "zh": "乌纳哈地方法院"
+   },
+   "kategori": {
+    "id": "Sanksi dan pencemaran PLTU",
+    "en": "Coal plant sanctions and pollution",
+    "zh": "煤电处罚与污染"
+   },
+   "objek": {
+    "id": "Pencemaran PLTU kawasan industri nikel Morosi",
+    "en": "Pollution from captive coal plant, Morosi",
+    "zh": "Morosi镍工业园自备煤电污染"
+   },
+   "amar": {
+    "id": "Dikabulkan sebagian; pemulihan lingkungan diperintahkan",
+    "en": "Partly granted; remediation ordered",
+    "zh": "部分支持，责令环境修复"
+   },
+   "status": {
+    "id": "Status banding belum ditemukan",
+    "en": "Appeal status not found",
+    "zh": "未查到上诉状态"
+   },
+   "tanggal_putusan": null,
+   "url": "https://mongabay.co.id/2025/08/11/warga-morosi-menang-gugatan-lawan-pltu-industri-nikel/",
+   "sumber_id": "morosi"
+  },
+  {
+   "nomor": "43 P/HUM/2026",
+   "pengadilan": {
+    "id": "Mahkamah Agung",
+    "en": "Supreme Court",
+    "zh": "最高法院"
+   },
+   "kategori": {
+    "id": "Panas bumi",
+    "en": "Geothermal",
+    "zh": "地热"
+   },
+   "objek": {
+    "id": "Uji materiil penetapan WKP dan Pulau Panas Bumi Flores",
+    "en": "Review of Flores geothermal designations",
+    "zh": "弗洛勒斯地热工作区及地热岛认定的审查"
+   },
+   "amar": {
+    "id": "Tidak dapat diterima",
+    "en": "Inadmissible",
+    "zh": "不予受理"
+   },
+   "status": {
+    "id": "Final (hak uji materiil)",
+    "en": "Final (judicial review)",
+    "zh": "终局（司法审查）"
+   },
+   "tanggal_putusan": "2026-12-08",
+   "url": "https://investortrust.id/business/126371/ma-nyatakan-gugatan-geothermal-flores-tidak-dapat-diterima-pengembangan-energi-bersih-didorong",
+   "sumber_id": "flores"
+  },
+  {
+   "nomor": "46 P/HUM/2025",
+   "pengadilan": {
+    "id": "Mahkamah Agung",
+    "en": "Supreme Court",
+    "zh": "最高法院"
+   },
+   "kategori": {
+    "id": "Uji materiil aturan",
+    "en": "Review of regulations",
+    "zh": "法规司法审查"
+   },
+   "objek": {
+    "id": "Perpres 112/2022 Pasal 3 ayat (4) huruf b (pengecualian PLTU baru)",
+    "en": "Perpres 112/2022 art. 3(4)b coal exemption",
+    "zh": "第112号总统条例第3条第4款b项（新建煤电例外）"
+   },
+   "amar": {
+    "id": "Permohonan ditolak",
+    "en": "Petition rejected",
+    "zh": "驳回申请"
+   },
+   "status": {
+    "id": "Final (hak uji materiil)",
+    "en": "Final (judicial review)",
+    "zh": "终局（司法审查）"
+   },
+   "tanggal_putusan": "2026-05-06",
+   "url": "https://pasal.id/peraturan/putusan-ma/ma-46-p-hum-2025",
+   "sumber_id": "ma46"
+  },
+  {
+   "nomor": "38 P/HUM/2020",
+   "pengadilan": {
+    "id": "Mahkamah Agung",
+    "en": "Supreme Court",
+    "zh": "最高法院"
+   },
+   "kategori": {
+    "id": "Uji materiil aturan",
+    "en": "Review of regulations",
+    "zh": "法规司法审查"
+   },
+   "objek": {
+    "id": "Permen ESDM 8/2020 (harga gas bumi tertentu untuk industri)",
+    "en": "MEMR Reg 8/2020 (industrial gas price)",
+    "zh": "能矿部2020年第8号条例（工业用气价格）"
+   },
+   "amar": {
+    "id": "Permohonan ditolak",
+    "en": "Petition rejected",
+    "zh": "驳回申请"
+   },
+   "status": {
+    "id": "Final (hak uji materiil)",
+    "en": "Final (judicial review)",
+    "zh": "终局（司法审查）"
+   },
+   "tanggal_putusan": "2020-08-26",
+   "url": "https://jdih.esdm.go.id/dokumen/download?id=19_putusan_38_p_hum_2020_20221121115406.pdf",
+   "sumber_id": "ma38"
+  },
+  {
+   "nomor": "39/PUU-XXI/2023",
+   "pengadilan": {
+    "id": "Mahkamah Konstitusi",
+    "en": "Constitutional Court",
+    "zh": "宪法法院"
+   },
+   "kategori": {
+    "id": "Uji undang-undang listrik",
+    "en": "Constitutional review, electricity law",
+    "zh": "电力法违宪审查"
+   },
+   "objek": {
+    "id": "Pasal ketenagalistrikan dalam UU 6/2023 (Cipta Kerja)",
+    "en": "Electricity provisions of the Job Creation Law",
+    "zh": "《创造就业法》(2023年第6号法) 中的电力条款"
+   },
+   "amar": {
+    "id": "Dikabulkan sebagian",
+    "en": "Partly granted",
+    "zh": "部分支持"
+   },
+   "status": {
+    "id": "Final dan mengikat",
+    "en": "Final and binding",
+    "zh": "终局且具约束力"
+   },
+   "tanggal_putusan": null,
+   "url": "https://pasal.id/peraturan/putusan-mk/puu-mk-39-2023",
+   "sumber_id": "mk39"
+  },
+  {
+   "nomor": "111/PUU-XIII/2015",
+   "pengadilan": {
+    "id": "Mahkamah Konstitusi",
+    "en": "Constitutional Court",
+    "zh": "宪法法院"
+   },
+   "kategori": {
+    "id": "Uji undang-undang listrik",
+    "en": "Constitutional review, electricity law",
+    "zh": "电力法违宪审查"
+   },
+   "objek": {
+    "id": "UU 30/2009 Pasal 10 ayat (2) dan 11 ayat (1) (unbundling)",
+    "en": "Law 30/2009 unbundling provisions",
+    "zh": "2009年第30号法第10条第2款和第11条第1款（厂网分离）"
+   },
+   "amar": {
+    "id": "Dikabulkan sebagian",
+    "en": "Partly granted",
+    "zh": "部分支持"
+   },
+   "status": {
+    "id": "Final dan mengikat",
+    "en": "Final and binding",
+    "zh": "终局且具约束力"
+   },
+   "tanggal_putusan": "2016-12-14",
+   "url": "https://www.mkri.id/public/content/persidangan/putusan/111_PUU-XIII_2015.pdf",
+   "sumber_id": "mk111"
+  }
+ ]
+}

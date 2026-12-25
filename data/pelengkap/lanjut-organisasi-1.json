@@ -1,0 +1,270 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_019951981a",
+   "isi": {
+    "deskripsi": "Bagian dari KIS Group (Knowledge Integration Services), perusahaan teknologi bersih berkantor pusat di Singapura yang menggarap biogas dan pengolahan limbah menjadi energi.",
+    "lokasi": {
+     "kota": "Singapura"
+    },
+    "situs": "https://kisgroup.net/"
+   },
+   "sumber": {
+    "deskripsi": "https://www.responsability.com/en/magazine/kis-group-turning-waste-into-cleaner-fuel-in-indonesia",
+    "lokasi": "https://kisgroup.net/",
+    "situs": "https://kisgroup.net/"
+   }
+  },
+  {
+   "id": "en_5523a34681",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.amman.co.id/contact-us"
+   }
+  },
+  {
+   "id": "en_76c93c11fe",
+   "isi": {
+    "tahun_berdiri": 2003,
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Navigat_Organic_Energy_Indonesia_en_22152485.html",
+    "lokasi": "https://www.emis.com/php/company-profile/ID/Pt_Navigat_Organic_Energy_Indonesia_en_22152485.html"
+   }
+  },
+  {
+   "id": "en_8018f73fd6",
+   "isi": {
+    "lokasi": {
+     "kota": "Kabupaten Gresik",
+     "provinsi": "Jawa Timur"
+    },
+    "situs": "https://www.jiipe.com/"
+   },
+   "sumber": {
+    "lokasi": "https://www.jiipe.com/en",
+    "situs": "https://www.jiipe.com/en"
+   }
+  },
+  {
+   "id": "en_872fddc5ba",
+   "isi": {
+    "lokasi": {
+     "kota": "Xiamen (Tiongkok)"
+    },
+    "situs": "https://www.clenergy.com/"
+   },
+   "sumber": {
+    "lokasi": "https://www.eco-business.com/press-releases/clenergy-named-top-20-solar-mounting-system-manufacturer/",
+    "situs": "https://www.eco-business.com/press-releases/clenergy-named-top-20-solar-mounting-system-manufacturer/"
+   }
+  },
+  {
+   "id": "en_98df522cd8",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.prnewswire.com/news-releases/leading-asia-pacific-hybrid-cloud-data-center-provider-big-data-exchange-bdx-moves-its-global-headquarters-to-singapore-301508434.html"
+   }
+  },
+  {
+   "id": "en_b20a2fe35d",
+   "isi": {
+    "lokasi": {
+     "kota": "Siheung (Korea Selatan)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.wikidata.org/wiki/Q1565320"
+   }
+  },
+  {
+   "id": "en_e764a8086b",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://trucarbon.co/"
+   },
+   "sumber": {
+    "lokasi": "https://trucarbon.co/",
+    "situs": "https://trucarbon.co/"
+   }
+  },
+  {
+   "id": "en_f4a26ccd39",
+   "isi": {
+    "lokasi": {
+     "kota": "Kabupaten Karawang",
+     "provinsi": "Jawa Barat"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_03-3.pdf"
+   }
+  },
+  {
+   "id": "in_1cae38753a",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.argusmedia.com/en/news/2323287-firms-partner-to-export-clean-electricity-to-singapore"
+   }
+  },
+  {
+   "id": "in_4096448e08",
+   "isi": {
+    "tahun_berdiri": 2021,
+    "lokasi": {
+     "kota": "Houston (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.segsolar.com/about",
+    "lokasi": "https://www.segsolar.com/about"
+   }
+  },
+  {
+   "id": "in_8ad0a593f5",
+   "isi": {
+    "tahun_berdiri": 2021
+   },
+   "sumber": {
+    "tahun_berdiri": "https://pt.wikipedia.org/wiki/Greenvolt"
+   }
+  },
+  {
+   "id": "in_c62a1082c9",
+   "isi": {
+    "deskripsi": "Organisasi nirlaba bebas pajak di Amerika Serikat, terdaftar sebagai GSMA Mobile For Development Foundation Inc dan beralamat di Atlanta, Georgia.",
+    "lokasi": {
+     "kota": "Atlanta (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://projects.propublica.org/nonprofits/api/v2/organizations/371552838.json",
+    "lokasi": "https://projects.propublica.org/nonprofits/api/v2/organizations/371552838.json"
+   }
+  },
+  {
+   "id": "in_fe6aa1aba4",
+   "isi": {
+    "lokasi": {
+     "kota": "Makati (Filipina)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.solarphilippines.ph/"
+   }
+  },
+  {
+   "id": "p_38d70bebaa",
+   "isi": {
+    "deskripsi": "PT Daya Mas Agra Sejahtera, pengembang yang menawarkan sistem tenaga surya atap untuk sektor industri dan komersial melalui Dian Solar.",
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://dssa.co.id/id/business/new-and-renewable-energy"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-daya-mas/",
+    "lokasi": "https://aesi.or.id/anggota/pt-daya-mas/",
+    "situs": "https://aesi.or.id/anggota/pt-daya-mas/"
+   }
+  },
+  {
+   "id": "p_68919c25c9",
+   "isi": {
+    "tahun_berdiri": 2014,
+    "lokasi": {
+     "kota": "Kabupaten Bandung",
+     "provinsi": "Jawa Barat"
+    },
+    "situs": "https://www.ppt-indonesia.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-prima-perkasa-teknik-indonesia/",
+    "lokasi": "https://aesi.or.id/anggota/pt-prima-perkasa-teknik-indonesia/",
+    "situs": "https://aesi.or.id/anggota/pt-prima-perkasa-teknik-indonesia/"
+   }
+  },
+  {
+   "id": "p_77262177a9",
+   "isi": {
+    "lokasi": {
+     "kota": "Kota Tangerang Selatan",
+     "provinsi": "Banten"
+    },
+    "situs": "https://jarwinn.co.id/"
+   },
+   "sumber": {
+    "lokasi": "https://aesi.or.id/anggota/pt-jarwinn-feliciti-hotapea/",
+    "situs": "https://aesi.or.id/anggota/pt-jarwinn-feliciti-hotapea/"
+   }
+  },
+  {
+   "id": "p_93533849b8",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-utomo-juragan-atap-surya-indonesia/"
+   }
+  },
+  {
+   "id": "p_e67d3df2d3",
+   "isi": {
+    "deskripsi": "Distributor yang semula melayani purnajual resmi produk elektronik dan kini mengembangkan lini usaha pemasaran produk PLTS untuk berbagai keperluan.",
+    "tahun_berdiri": 2008,
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "http://www.primalayan.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-primalayan-citra-mandiri/",
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-primalayan-citra-mandiri/",
+    "lokasi": "https://aesi.or.id/anggota/pt-primalayan-citra-mandiri/",
+    "situs": "https://aesi.or.id/anggota/pt-primalayan-citra-mandiri/"
+   }
+  },
+  {
+   "id": "pm_1c66exc8e3f",
+   "isi": {
+    "situs": "https://archiindonesia.com/"
+   },
+   "sumber": {
+    "situs": "https://id.wikipedia.org/wiki/Archi_Indonesia"
+   }
+  },
+  {
+   "id": "su_e4428409",
+   "isi": {
+    "tahun_berdiri": 2018
+   },
+   "sumber": {
+    "tahun_berdiri": "https://infokomputer.grid.id/read/123995346/schneider-electric-suntik-dana-ke-startup-solarkita-berapa-nilainya"
+   }
+  }
+ ]
+}

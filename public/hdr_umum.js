@@ -9,7 +9,7 @@ import { crf, lcoe, kelasMw } from "/hdr_hitung.js";
 export { t, ada, tanggal, ex, bukti, luar, bendera, namaNegara, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, logoHtml, tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan, tabel, batangSvg, kolomSvg, tipHtml, legendaHtml, crf, lcoe, kelasMw };
 
 export const B = {};
-const BERKAS = { hd: "hidro.json", pt: "proyek_terpadu.json", ae: "air_energi.json", ps: "riset/pumped_storage_offshore.json", rup: "ruptl.json", bb: "biaya_bangun.json", pend: "pendanaan.json", lain: "global/pemasok_lain.json", isu: "isu.json", reg: "regulasi.json", org: "organisasi.json", tp: "topik/hidro.json" };
+const BERKAS = { hd: "hidro.json", pt: "proyek_terpadu.json", ae: "air_energi.json", ps: "riset/pumped_storage_offshore.json", rup: "ruptl.json", bb: "biaya_bangun.json", pend: "pendanaan.json", lain: "global/pemasok_lain.json", isu: "isu.json", reg: "regulasi.json", org: "organisasi_ringkas.json", tp: "topik/hidro.json" };
 export async function muat() {
   await Promise.all(Object.entries(BERKAS).map(async ([k, f]) => { try { const r = await fetch("/data/" + f, { credentials: "same-origin" }); B[k] = r.ok ? await r.json() : null; } catch { B[k] = null; } }));
   R.orgAda = new Set((B.org?.baris || []).map((b) => b.id));

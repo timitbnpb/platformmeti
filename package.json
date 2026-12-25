@@ -8,10 +8,12 @@
     "node": ">=22"
   },
   "scripts": {
-    "uji": "node --test --test-concurrency=4",
+    "uji": "node --test --test-concurrency=4 tests/*.test.mjs tests/e2e/*.test.mjs",
     "uji:browser": "node tests/e2e-browser/jalan.mjs",
     "uji:live": "node scripts/mesin/uji_asap_live.mjs",
     "dev": "wrangler dev",
+    "prepare": "git config core.hooksPath .githooks || true",
+    "dorong": "sh scripts/agents/dorong.sh",
     "agents:build": "node scripts/agents/build.mjs",
     "agents:check": "node scripts/agents/build.mjs --cek",
     "token:ukur": "node scripts/token-ukur.mjs",

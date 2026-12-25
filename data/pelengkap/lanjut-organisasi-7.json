@@ -1,0 +1,294 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_0b9249e6a5",
+   "isi": {
+    "tahun_berdiri": 2008
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/PT_Supreme_Energy_Muara_Laboh_en_7303135.html"
+   }
+  },
+  {
+   "id": "en_180361c530",
+   "isi": {
+    "tahun_berdiri": 1988,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Schneider_Indonesia_en_14642237.html",
+    "lokasi": "https://www.emis.com/php/company-profile/ID/Pt_Schneider_Indonesia_en_14642237.html"
+   }
+  },
+  {
+   "id": "en_27a061875e",
+   "isi": {
+    "tahun_berdiri": 1984
+   },
+   "sumber": {
+    "tahun_berdiri": "https://bta-international.de/en/company/about-us"
+   }
+  },
+  {
+   "id": "en_72f22943cd",
+   "isi": {
+    "tahun_berdiri": 1925
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.martin-ag.com/de/"
+   }
+  },
+  {
+   "id": "en_7d673079d9",
+   "isi": {
+    "lokasi": {
+     "kota": "Darwin (Australia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.suncable.energy/contact-us"
+   }
+  },
+  {
+   "id": "en_8dc29e8ca8",
+   "isi": {
+    "lokasi": {
+     "kota": "Shanghai (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.dqsolar.com/IR-Contacts"
+   }
+  },
+  {
+   "id": "en_a2e9a0f561",
+   "isi": {
+    "lokasi": {
+     "kota": "Changshu (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.talesun.com/contact.html"
+   }
+  },
+  {
+   "id": "en_49e0a4128a",
+   "isi": {
+    "tahun_berdiri": 2008,
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "situs": "https://pur.co/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://pur.co/",
+    "lokasi": "https://pur.co/legal-notice",
+    "situs": "https://pur.co/legal-notice"
+   }
+  },
+  {
+   "id": "en_bc6871b611",
+   "isi": {
+    "lokasi": {
+     "kota": "Luksemburg"
+    },
+    "situs": "https://livelihoods.eu/"
+   },
+   "sumber": {
+    "lokasi": "https://innpact.com/references/lcf3-livelihoods-carbon-fund/",
+    "situs": "https://innpact.com/references/lcf3-livelihoods-carbon-fund/"
+   }
+  },
+  {
+   "id": "en_cc83afac5e",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://id.wikipedia.org/wiki/Freeport_Indonesia"
+   }
+  },
+  {
+   "id": "en_e3c5384e9b",
+   "isi": {
+    "lokasi": {
+     "kota": "Karawang",
+     "provinsi": "Jawa Barat"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://suryacipta.com/contact-us/"
+   }
+  },
+  {
+   "id": "en_f10414c4af",
+   "isi": {
+    "tahun_berdiri": 2023
+   },
+   "sumber": {
+    "tahun_berdiri": "https://da.wikipedia.org/wiki/Danmarks_Eksport-_og_Investeringsfond"
+   }
+  },
+  {
+   "id": "in_114f742f83",
+   "isi": {
+    "situs": "https://www.plp.com/"
+   },
+   "sumber": {
+    "situs": "https://www.plp.com/"
+   }
+  },
+  {
+   "id": "in_36e9277a82",
+   "isi": {
+    "situs": "https://www.shanghai-electric.com/"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Shanghai_Electric"
+   }
+  },
+  {
+   "id": "in_70b9963319",
+   "isi": {
+    "situs": "https://um.fi/"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Ministry_for_Foreign_Affairs_(Finland)"
+   }
+  },
+  {
+   "id": "in_b1b68a3e6f",
+   "isi": {
+    "situs": "https://usaid.gov/"
+   },
+   "sumber": {
+    "situs": "https://www.wikidata.org/wiki/Q217072"
+   }
+  },
+  {
+   "id": "in_f1af67d742",
+   "isi": {
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.akuoenergy.com/contactez-nous"
+   }
+  },
+  {
+   "id": "p_214ed0e7e3",
+   "isi": {
+    "tahun_berdiri": 2019,
+    "lokasi": {
+     "kota": "Kota Bekasi",
+     "provinsi": "Jawa Barat"
+    },
+    "situs": "https://pradananusaenergi.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://pradananusaenergi.com/tentang",
+    "lokasi": "https://pradananusaenergi.com/",
+    "situs": "https://pradananusaenergi.com/"
+   }
+  },
+  {
+   "id": "p_4c271cb5c5",
+   "isi": {
+    "tahun_berdiri": 1984,
+    "situs": "https://www.permatagroup.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Permata_Hijau_Palm_Oleo_en_7313087.html",
+    "situs": "https://www.emis.com/php/company-profile/ID/Pt_Permata_Hijau_Palm_Oleo_en_7313087.html"
+   }
+  },
+  {
+   "id": "p_6347e2ad8b",
+   "isi": {
+    "tahun_berdiri": 2017
+   },
+   "sumber": {
+    "tahun_berdiri": "https://atwsolar.com/about/"
+   }
+  },
+  {
+   "id": "p_75703b5fda",
+   "isi": {
+    "deskripsi": "EnergiHub, nama usaha PT Energi Teknologi Indonesia, bergerak di bidang rekayasa dan teknologi dengan spesialisasi layanan pembangkit listrik tenaga surya.",
+    "tahun_berdiri": 2018,
+    "lokasi": {
+     "kota": "Jakarta Timur",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://www.energihub.id/"
+   },
+   "sumber": {
+    "deskripsi": "https://www.energihub.id/about",
+    "tahun_berdiri": "https://www.energihub.id/about",
+    "lokasi": "https://www.energihub.id/about",
+    "situs": "https://www.energihub.id/about"
+   }
+  },
+  {
+   "id": "p_a583775fbb",
+   "isi": {
+    "tahun_berdiri": 2004
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Delta_Jaya_Engineering_en_22158000.html"
+   }
+  },
+  {
+   "id": "p_b6a6de514d",
+   "isi": {
+    "tahun_berdiri": 1995,
+    "situs": "https://www.apicalgroup.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/PT_Sari_Dumai_Sejati_en_14067936.html",
+    "situs": "https://www.emis.com/php/company-profile/ID/PT_Sari_Dumai_Sejati_en_14067936.html"
+   }
+  },
+  {
+   "id": "p_cab3e74cce",
+   "isi": {
+    "tahun_berdiri": 2011
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Kayan_Hydro_Energy_en_14809957.html"
+   }
+  },
+  {
+   "id": "p_f1c33cc9b8",
+   "isi": {
+    "situs": "https://www.bestindustrygroup.com/"
+   },
+   "sumber": {
+    "situs": "https://www.emis.com/php/company-profile/ID/PT_Batara_Elok_Semesta_Terpadu_en_9291095.html"
+   }
+  },
+  {
+   "id": "pm_895aax201f5",
+   "isi": {
+    "tahun_berdiri": 1994,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Bakrie_Power_en_14603221.html",
+    "lokasi": "https://www.emis.com/php/company-profile/ID/Pt_Bakrie_Power_en_14603221.html"
+   }
+  }
+ ]
+}

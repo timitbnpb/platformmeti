@@ -1,0 +1,796 @@
+{
+ "id": "plts-desa",
+ "nama": {
+  "id": "PLTS dan baterai untuk listrik desa",
+  "en": "Village solar and battery power",
+  "zh": "村级光伏与储能供电"
+ },
+ "ringkas": {
+  "id": "Panel surya, baterai, dan genset cadangan melayani satu desa lewat jaringan kecil. Operator, iuran, dan dana ganti baterai menentukan apakah listriknya masih menyala sesudah lima tahun.",
+  "en": "Solar panels, batteries and a backup genset serve one village over a small grid. The operator, the fee and a battery fund decide whether it still runs after five years.",
+  "zh": "光伏、蓄电池和备用柴油机通过小型电网为一个村庄供电。运维人员、电费和电池更换基金决定五年后是否仍能供电。"
+ },
+ "ikon": "tek-surya",
+ "teknologi": [
+  "surya",
+  "penyimpanan"
+ ],
+ "alat": "desa-mandiri",
+ "isian": {
+  "prov": "53",
+  "rumah": 100,
+  "produktif": 20,
+  "baterai_jam": 14
+ },
+ "kata": [
+  "plts desa",
+  "listrik desa",
+  "mikrogrid",
+  "mini grid",
+  "baterai",
+  "plts komunal",
+  "off-grid",
+  "koperasi desa"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Ribuan desa belum tersambung jaringan PLN",
+    "en": "Thousands of villages are not on the PLN grid",
+    "zh": "数千村庄尚未接入国家电网"
+   },
+   "isi": {
+    "id": "Kementerian ESDM pada September 2025 menargetkan listrik untuk 5.758 desa yang belum tersambung jaringan PLN, sekitar 1,2 juta rumah tangga, pada 2025 sampai 2029. Caranya gabungan: perluasan jaringan bagi desa dekat jalur PLN dan sistem terpisah, termasuk PLTS, bagi desa terpencil.",
+    "en": "In September 2025 the energy ministry set out to bring power to 5,758 villages not connected to the PLN grid, about 1.2 million households, over 2025 to 2029. The approach mixes grid extension near PLN lines with off-grid systems, including solar, in remote areas.",
+    "zh": "能源与矿产资源部于2025年9月提出,2025至2029年为5758个未接入国家电网的村庄(约120万户)供电。做法是:靠近线路的村庄延伸电网,偏远地区采用包括光伏在内的离网系统。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, prioritas akses listrik desa",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+     "tanggal": "2025-09-02"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "PLTS desa pernah berhenti dalam setahun",
+    "en": "A village solar plant has stopped within a year",
+    "zh": "有村级光伏电站一年内停运"
+   },
+   "isi": {
+    "id": "Mongabay melaporkan PLTS bantuan di Desa Gajah Makmur, Bengkulu, mulai beroperasi awal 2017 untuk 221 rumah dan 14 fasilitas umum, lalu berhenti akhir 2017. Keluhan baterai tidak ditangani dan tanggung jawab perbaikan tidak jelas. Karena itu proyek baru perlu operator, dana, dan penanggung jawab sebelum panel dipasang.",
+    "en": "Mongabay reports that a granted solar plant in Gajah Makmur village, Bengkulu, started in early 2017 serving 221 homes and 14 public facilities, then stopped in late 2017. Battery complaints went unanswered and repair duty was unclear. A new project needs an operator, money and an owner of repairs before panels go up.",
+    "zh": "据Mongabay报道,明古鲁省Gajah Makmur村的援建光伏电站2017年初投运,供221户和14处公共设施用电,2017年底停运。电池问题无人处理,维修责任不清。因此新项目应在安装前落实运维人员、资金和责任方。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia, PLTS Gajah Makmur",
+     "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+     "tanggal": "2020-10-03"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Rencana PLTS desa skala besar sedang disusun",
+    "en": "A large village solar plan is being drawn up",
+    "zh": "大规模村级光伏计划正在制定"
+   },
+   "isi": {
+    "id": "PLN pada November 2026 menyampaikan rencana PLTS 100 kW per desa di sekitar 80.000 desa: koperasi desa menjadi operator dan PLN membeli listriknya, dengan model bisnis yang belum selesai. IESR sebelumnya mengingatkan proyek seperti ini sering terbengkalai bila warga tidak dilibatkan sejak awal.",
+    "en": "In November 2026 PLN described a plan for 100 kW of solar per village across about 80,000 villages, with village cooperatives as operators and PLN buying the power, its business model still unfinished. IESR had warned that such projects are often abandoned when residents are not involved from the start.",
+    "zh": "PLN于2026年11月表示,计划在约8万个村庄各建100千瓦光伏,由村合作社运营、PLN购电,商业模式尚未确定。IESR此前提醒,若不从一开始让村民参与,此类项目常被废弃。"
+   },
+   "sumber": [
+    {
+     "nama": "Katadata, PLN gandeng Kopdes operasikan PLTS",
+     "url": "https://katadata.co.id/berita/energi/6b079e365da7d/pln-gandeng-kopdes-operasikan-plts-komisi-rp-2-ribu-per-transaksi-token",
+     "tanggal": "2026-11-26"
+    },
+    {
+     "nama": "Kompas Lestari, IESR soal PLTS Koperasi Merah Putih",
+     "url": "https://lestari.kompas.com/read/2025/09/03/081400186/proyek-plts-untuk-koperasi-merah-putih-iesr-ingatkan-risiko-mangkrak",
+     "tanggal": "2025-09-03"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "PLTS, baterai, dan genset cadangan dalam jaringan desa",
+    "en": "Solar, battery and backup genset on a village grid",
+    "zh": "光伏、储能和备用柴油机组成村级电网"
+   },
+   "isi": {
+    "id": "Surya mengisi beban siang dan baterai, genset menyala saat mendung panjang. Ukuran baterai menentukan berapa banyak solar yang masih dibeli.",
+    "en": "Solar covers daytime load and charges the battery, the genset runs in long cloudy spells. Battery size sets how much diesel is still bought.",
+    "zh": "光伏供应白天负荷并给电池充电,连续阴天时启动柴油机。电池容量决定仍需购买多少柴油。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Desa berumah rapat yang jauh dari jaringan PLN",
+    "en": "Clustered villages far from the PLN grid",
+    "zh": "房屋集中且远离国家电网的村庄"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, prioritas akses listrik desa",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+     "tanggal": "2025-09-02"
+    },
+    {
+     "nama": "World Bank, Mini Grids for Half a Billion People",
+     "url": "https://www.worldbank.org/en/topic/energy/publication/mini-grids-for-half-a-billion-people",
+     "tanggal": "2019-06-25"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Sistem surya per rumah",
+    "en": "Solar home systems",
+    "zh": "户用光伏系统"
+   },
+   "isi": {
+    "id": "Tiap rumah punya panel dan baterai sendiri, tanpa tiang dan kabel. Daya terbatas sehingga usaha yang butuh motor listrik sulit dilayani.",
+    "en": "Each home has its own panel and battery, with no poles or cables. Power is limited, so motor driven businesses are hard to serve.",
+    "zh": "每户有独立的光伏板和电池,无需电杆电缆。功率有限,难以支持用电动机的生产经营。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Rumah berpencar dengan beban kecil",
+    "en": "Scattered homes with small loads",
+    "zh": "住户分散、负荷较小的地区"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "PLTS desa yang menjual listrik ke PLN",
+    "en": "Village solar selling to PLN",
+    "zh": "向PLN售电的村级光伏"
+   },
+   "isi": {
+    "id": "Di desa berjaringan, koperasi mengoperasikan PLTS dan PLN membeli listriknya. Harga beli dan pembagian risiko belum diumumkan sebagai model final.",
+    "en": "In grid connected villages a cooperative runs the plant and PLN buys the output. No final price or risk sharing model has been announced.",
+    "zh": "在已通电的村庄,合作社运营电站、PLN购电。购电价格和风险分担的最终模式尚未公布。"
+   },
+   "matang": "demonstrasi",
+   "cocok": {
+    "id": "Desa berjaringan dengan lahan dan koperasi yang aktif",
+    "en": "Grid villages with land and an active cooperative",
+    "zh": "已通电、有土地且合作社活跃的村庄"
+   },
+   "sumber": [
+    {
+     "nama": "Katadata, PLN gandeng Kopdes operasikan PLTS",
+     "url": "https://katadata.co.id/berita/energi/6b079e365da7d/pln-gandeng-kopdes-operasikan-plts-komisi-rp-2-ribu-per-transaksi-token",
+     "tanggal": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pemantauan jarak jauh dan meter prabayar",
+    "en": "Remote monitoring and prepaid meters",
+    "zh": "远程监测与预付费电表"
+   },
+   "isi": {
+    "id": "Data tegangan, muatan baterai, dan pemakaian tiap rumah terbaca dari luar desa, sehingga kerusakan diketahui sebelum listrik padam total.",
+    "en": "Voltage, battery charge and household use can be read from outside the village, so faults show up before a full blackout.",
+    "zh": "村外可读取电压、电池电量和各户用电,在全面停电前发现故障。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Semua sistem komunal dengan pengelola di kabupaten",
+    "en": "Any community system with district level support",
+    "zh": "由县级提供支持的各类社区系统"
+   },
+   "sumber": []
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa iuran yang sanggup dibayar rumah tangga, dan berapa selisihnya dengan biaya sebenarnya?",
+    "en": "What fee can households pay, and how far is it from the real cost?",
+    "zh": "住户能承担多少电费,与实际成本相差多少?"
+   },
+   "isi": {
+    "id": "Pada contoh alat hitung, iuran impas sekitar Rp358.000 per rumah per bulan, jauh di atas contoh iuran Rp75.000. Uji dengan survei pengeluaran minyak, genset, dan pulsa sebelum proyek.",
+    "en": "In the calculator example the break even fee is about Rp358,000 per home per month, far above the Rp75,000 example fee. Test with a survey of current spending on kerosene, gensets and charging.",
+    "zh": "计算器示例中,保本电费约为每户每月35.8万印尼盾,远高于示例收费7.5万。应在项目前调查目前的煤油、发电机和充电支出。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa lama baterai bertahan pada suhu dan pola pakai desa?",
+    "en": "How long do batteries last under village heat and use?",
+    "zh": "在村庄的温度和用电方式下电池能用多久?"
+   },
+   "isi": {
+    "id": "Umur baterai menentukan biaya terbesar kedua. Catat siklus, suhu ruang, dan kapasitas tersisa tiap enam bulan lalu bandingkan dengan garansi.",
+    "en": "Battery life drives the second largest cost. Log cycles, room temperature and remaining capacity every six months and compare with the warranty.",
+    "zh": "电池寿命影响第二大成本。每六个月记录循环次数、室温和剩余容量,并与质保对照。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah beban produktif siang hari menaikkan kemampuan bayar?",
+    "en": "Does daytime productive load raise ability to pay?",
+    "zh": "白天的生产用电能否提高支付能力?"
+   },
+   "isi": {
+    "id": "Es, penggilingan, dan bengkel memakai listrik saat surya melimpah. Uji dengan meter terpisah dan catatan pendapatan usaha sebelum dan sesudah, dibandingkan desa serupa.",
+    "en": "Ice making, milling and workshops use power when sun is plentiful. Test with separate meters and business income records before and after, against a similar village.",
+    "zh": "制冰、碾米和修理作坊在日照充足时用电。用独立电表和经营收入前后记录,并与相似村庄对照。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Model pengelola mana yang paling jarang gagal?",
+    "en": "Which operator model fails least?",
+    "zh": "哪种运营模式最少失败?"
+   },
+   "isi": {
+    "id": "Bandingkan koperasi, BUMDes, PLN, dan swasta dengan jam padam, tunggakan iuran, dan waktu perbaikan yang dicatat dengan cara sama.",
+    "en": "Compare cooperatives, village enterprises, PLN and private firms using outage hours, arrears and repair time recorded the same way.",
+    "zh": "用同一口径记录停电时数、欠费和修复时间,比较合作社、村企、PLN和私营企业。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Masuk daftar dan peta listrik desa",
+    "en": "Enter the village electrification list",
+    "zh": "纳入农村电气化清单"
+   },
+   "isi": {
+    "id": "Cocokkan desa dengan rencana listrik desa 2025 sampai 2029 agar PLTS terpisah tidak dibangun di lokasi yang akan segera tersambung jaringan.",
+    "en": "Check the village against the 2025 to 2029 village power plan so a standalone plant is not built where the grid is about to arrive.",
+    "zh": "对照2025至2029年农村供电计划,避免在即将通网的村庄建独立电站。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, prioritas akses listrik desa",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+     "tanggal": "2025-09-02"
+    }
+   ],
+   "href": "/akses-energi"
+  },
+  {
+   "judul": {
+    "id": "Rancang agar bisa disambung ke jaringan",
+    "en": "Design for later grid connection",
+    "zh": "按可并网设计"
+   },
+   "isi": {
+    "id": "Pakai standar kabel, proteksi, dan meter yang bisa diperiksa PLN, dan sepakati sejak awal nasib aset serta operator bila jaringan datang.",
+    "en": "Use cable, protection and metering standards PLN can inspect, and agree early what happens to assets and operators when the grid arrives.",
+    "zh": "采用PLN可查验的线缆、保护和计量标准,并事先约定电网到达后资产和运维人员如何安排。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, Mini Grids for Half a Billion People",
+     "url": "https://www.worldbank.org/en/topic/energy/publication/mini-grids-for-half-a-billion-people",
+     "tanggal": "2019-06-25"
+    }
+   ],
+   "href": "/jaringan"
+  },
+  {
+   "judul": {
+    "id": "Ikut program koperasi desa dan PLTS 100 GWp",
+    "en": "Link to cooperative solar and the 100 GWp programme",
+    "zh": "衔接合作社光伏与100吉瓦计划"
+   },
+   "isi": {
+    "id": "Program PLTS 100 GWp diluncurkan pada Agustus 2026, dan PLN menyebut koperasi desa sebagai calon operator. Periksa aturan yang sudah terbit sebelum menjanjikan pembelian listrik.",
+    "en": "The 100 GWp solar programme was launched in August 2026 and PLN names village cooperatives as operators. Check which rules are issued before promising power sales.",
+    "zh": "100吉瓦光伏计划于2026年8月启动,PLN将村合作社列为运营方。承诺售电前应核实已发布的规定。"
+   },
+   "sumber": [
+    {
+     "nama": "Sekretariat Kabinet, peluncuran program PLTS 100 GWp",
+     "url": "https://setkab.go.id/kclh",
+     "tanggal": "2026-08-25"
+    },
+    {
+     "nama": "Katadata, PLN gandeng Kopdes operasikan PLTS",
+     "url": "https://katadata.co.id/berita/energi/6b079e365da7d/pln-gandeng-kopdes-operasikan-plts-komisi-rp-2-ribu-per-transaksi-token",
+     "tanggal": "2026-11-26"
+    }
+   ],
+   "href": "/program"
+  },
+  {
+   "judul": {
+    "id": "Sambungkan dengan puskesmas, sekolah, dan air desa",
+    "en": "Connect clinic, school and water loads",
+    "zh": "接入卫生所、学校和供水负荷"
+   },
+   "isi": {
+    "id": "Layanan umum menjadi pelanggan siang hari yang tetap, asal tagihannya dianggarkan instansi pemiliknya.",
+    "en": "Public services make steady daytime customers if their owning agency budgets the bill.",
+    "zh": "公共服务机构可成为稳定的白天用户,前提是主管部门列支电费。"
+   },
+   "sumber": [
+    {
+     "nama": "WHO, Electricity in health-care facilities",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
+     "tanggal": "2026-10-15"
+    }
+   ],
+   "href": "/desa-energi"
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Rumah tangga desa",
+    "en": "Village households",
+    "zh": "村民家庭"
+   },
+   "bayar": {
+    "id": "Iuran bulanan, biaya instalasi dalam rumah, dan jam padam bila sistem rusak",
+    "en": "Monthly fee, house wiring and dark hours when the system fails",
+    "zh": "每月电费、户内接线费用,以及故障时的停电"
+   },
+   "dapat": {
+    "id": "Penerangan malam, pengisian ponsel, dan alat rumah tangga",
+    "en": "Night light, phone charging and appliances",
+    "zh": "夜间照明、手机充电和家电使用"
+   },
+   "jaga": {
+    "id": "Tarif diputuskan di musyawarah, tarif kecil untuk rumah termiskin, catatan kas terbuka",
+    "en": "Set fees in a village meeting, a lifeline rate for the poorest, open accounts",
+    "zh": "经村民会议定价,为最贫困户设低价档,账目公开"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operator lokal",
+    "en": "Local operator",
+    "zh": "本地运维员"
+   },
+   "bayar": {
+    "id": "Waktu kerja dan risiko sengatan listrik",
+    "en": "Working time and electric shock risk",
+    "zh": "工作时间和触电风险"
+   },
+   "dapat": {
+    "id": "Upah tetap dan keterampilan teknis",
+    "en": "A steady wage and technical skill",
+    "zh": "固定工资和技术技能"
+   },
+   "jaga": {
+    "id": "Latih dua orang, gaji masuk anggaran, pekerjaan bertegangan hanya oleh orang bersertifikat",
+    "en": "Train two people, budget the wage, live electrical work only by certified staff",
+    "zh": "培训两人,工资列入预算,带电作业只由持证人员进行"
+   }
+  },
+  {
+   "judul": {
+    "id": "Koperasi atau BUMDes",
+    "en": "Cooperative or village enterprise",
+    "zh": "合作社或村办企业"
+   },
+   "bayar": {
+    "id": "Tunggakan, dana ganti alat, dan tanggung jawab pembukuan",
+    "en": "Arrears, replacement fund and bookkeeping duty",
+    "zh": "欠费、设备更换基金和记账责任"
+   },
+   "dapat": {
+    "id": "Pengelolaan aset dan pendapatan jasa",
+    "en": "Control of the asset and service income",
+    "zh": "资产经营权和服务收入"
+   },
+   "jaga": {
+    "id": "Rekening dana ganti terpisah dan diperiksa tiap tahun",
+    "en": "A separate replacement account audited yearly",
+    "zh": "更换基金单独设账并每年审计"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemilik lahan dan tetangga lokasi",
+    "en": "Landowners and neighbours",
+    "zh": "土地所有者和周边居民"
+   },
+   "bayar": {
+    "id": "Lahan yang dipakai dan kebisingan genset",
+    "en": "Land taken and genset noise",
+    "zh": "占用的土地和柴油机噪声"
+   },
+   "dapat": {
+    "id": "Sewa atau kompensasi serta listrik",
+    "en": "Rent or compensation, and power",
+    "zh": "租金或补偿,以及用电"
+   },
+   "jaga": {
+    "id": "Perjanjian tertulis untuk seumur proyek, genset jauh dari rumah",
+    "en": "Written agreement for the project life, genset away from homes",
+    "zh": "签订覆盖项目全周期的书面协议,柴油机远离住户"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemerintah daerah dan pusat",
+    "en": "District and national government",
+    "zh": "地方和中央政府"
+   },
+   "bayar": {
+    "id": "Modal, pendampingan, dan selisih biaya yang tidak tertutup iuran",
+    "en": "Capital, support and the gap fees do not cover",
+    "zh": "投资、技术支持和电费无法覆盖的缺口"
+   },
+   "dapat": {
+    "id": "Akses listrik bertambah dan solar berkurang",
+    "en": "More access and less diesel",
+    "zh": "用电覆盖提高、柴油减少"
+   },
+   "jaga": {
+    "id": "Tulis pemilik aset dan sumber dana perbaikan di berita acara serah terima",
+    "en": "Name the asset owner and repair budget in the handover record",
+    "zh": "在移交文件中写明资产所有者和维修经费来源"
+   }
+  },
+  {
+   "judul": {
+    "id": "Penjual solar dan pemilik genset",
+    "en": "Diesel sellers and genset owners",
+    "zh": "柴油销售者和发电机主"
+   },
+   "bayar": {
+    "id": "Penjualan solar dan sewa sambungan berkurang",
+    "en": "Lower fuel sales and connection rent",
+    "zh": "柴油销量和转供收入减少"
+   },
+   "dapat": {
+    "id": "Peluang menjadi operator atau pemasok jasa",
+    "en": "A chance to become operator or service supplier",
+    "zh": "成为运维员或服务商的机会"
+   },
+   "jaga": {
+    "id": "Ajak bicara sejak awal dan tawarkan pelatihan",
+    "en": "Consult early and offer training",
+    "zh": "尽早协商并提供培训"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Koperasi desa sebagai operator",
+    "en": "Cooperative as operator",
+    "zh": "村合作社负责运营"
+   },
+   "isi": {
+    "id": "Mengikuti rencana PLN: koperasi menjalankan PLTS, PLN membeli listriknya. Untuk desa tanpa jaringan diperlukan kontrak layanan lain.",
+    "en": "Following the PLN plan, a cooperative runs the plant and PLN buys output. Off grid villages need a different service contract.",
+    "zh": "按PLN的设想,合作社运营、PLN购电。未通网村庄需另订服务合同。"
+   },
+   "peran": {
+    "id": "Koperasi: operasi harian dan iuran. PLN: pembelian dan pembinaan teknis.",
+    "en": "Cooperative: daily operation and fees. PLN: purchase and technical support.",
+    "zh": "合作社负责日常运行和收费;PLN负责购电和技术支持。"
+   },
+   "sumber": [
+    {
+     "nama": "Katadata, PLN gandeng Kopdes operasikan PLTS",
+     "url": "https://katadata.co.id/berita/energi/6b079e365da7d/pln-gandeng-kopdes-operasikan-plts-komisi-rp-2-ribu-per-transaksi-token",
+     "tanggal": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pendamping teknis kabupaten",
+    "en": "District technical backstop",
+    "zh": "县级技术支持"
+   },
+   "isi": {
+    "id": "Satu teknisi kabupaten melayani beberapa desa, membawa suku cadang, dan membaca data pantauan.",
+    "en": "One district technician serves several villages, carries spares and reads the monitoring data.",
+    "zh": "一名县级技术员服务多个村庄,携带备件并查看监测数据。"
+   },
+   "peran": {
+    "id": "Pemda: anggaran teknisi. Pemasok: garansi dan waktu tanggap tertulis.",
+    "en": "District: technician budget. Supplier: written warranty and response time.",
+    "zh": "地方政府列支技术员经费;供应商书面承诺质保和响应时间。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia, PLTS Gajah Makmur",
+     "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+     "tanggal": "2020-10-03"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Mitra pendanaan untuk pemakaian produktif",
+    "en": "Partner finance for productive use",
+    "zh": "生产性用电的合作融资"
+   },
+   "isi": {
+    "id": "Lembaga keuangan mikro atau program CSR membiayai alat usaha agar pemakaian siang dan kemampuan bayar naik.",
+    "en": "Microfinance or company social programmes fund equipment so daytime use and ability to pay rise.",
+    "zh": "由小额信贷或企业公益项目资助生产设备,提高白天用电和支付能力。"
+   },
+   "peran": {
+    "id": "Pemodal: kredit alat. Koperasi: penagihan. Pendamping: pelatihan usaha.",
+    "en": "Lender: equipment credit. Cooperative: collection. Mentor: business training.",
+    "zh": "资金方提供设备贷款;合作社收款;辅导方培训经营。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, Mini Grids for Half a Billion People",
+     "url": "https://www.worldbank.org/en/topic/energy/publication/mini-grids-for-half-a-billion-people",
+     "tanggal": "2019-06-25"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Survei dan kesepakatan warga",
+    "en": "Survey and village agreement",
+    "zh": "调查与村民协议"
+   },
+   "isi": {
+    "id": "Data beban, kemampuan bayar, lahan, rencana jaringan PLN, dan calon operator.",
+    "en": "Load, ability to pay, land, PLN grid plans and candidate operators.",
+    "zh": "调查负荷、支付能力、土地、电网规划和运维人选。"
+   },
+   "syarat": {
+    "id": "Musyawarah menyetujui iuran dan pengelola, desa tidak akan tersambung jaringan dalam waktu dekat",
+    "en": "A meeting approves fees and operator and the grid is not due soon",
+    "zh": "村民会议通过收费和运营方,且近期不会通网"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bangun dan uji",
+    "en": "Build and test",
+    "zh": "建设与调试"
+   },
+   "isi": {
+    "id": "Desain, pemasangan, uji laik operasi, dan pelatihan operator.",
+    "en": "Design, installation, operating acceptance tests and operator training.",
+    "zh": "设计、安装、投运验收和运维员培训。"
+   },
+   "syarat": {
+    "id": "Lulus uji laik, operator terlatih, rekening dana ganti dibuka",
+    "en": "Tests passed, operators trained, replacement account opened",
+    "zh": "验收合格、人员培训完成、更换基金账户开立"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi setahun penuh",
+    "en": "One full year of operation",
+    "zh": "整年运行"
+   },
+   "isi": {
+    "id": "Catat jam padam, iuran tertagih, solar terpakai, dan perbaikan.",
+    "en": "Record outages, fee collection, diesel use and repairs.",
+    "zh": "记录停电、收费、柴油消耗和维修。"
+   },
+   "syarat": {
+    "id": "Satu musim hujan terlewati dan tunggakan terkendali",
+    "en": "One rainy season passed and arrears under control",
+    "zh": "经历一个雨季且欠费可控"
+   }
+  },
+  {
+   "judul": {
+    "id": "Perluasan beban dan desa lain",
+    "en": "Add loads and villages",
+    "zh": "扩展负荷与村庄"
+   },
+   "isi": {
+    "id": "Tambah panel atau baterai mengikuti data pemakaian, lalu tiru model di desa tetangga.",
+    "en": "Add panels or batteries following measured use, then repeat in nearby villages.",
+    "zh": "依据实测用电增加组件或电池,再推广到邻村。"
+   },
+   "syarat": {
+    "id": "Dana ganti baterai terisi sesuai jadwal",
+    "en": "Battery fund filled on schedule",
+    "zh": "电池更换基金按期到位"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Baterai rusak tanpa dana pengganti",
+    "en": "Battery dies with no money to replace it",
+    "zh": "电池损坏而无更换资金"
+   },
+   "isi": {
+    "id": "Sisihkan tiap bulan, batasi pengosongan, jaga suhu ruang baterai, dan minta garansi tertulis.",
+    "en": "Save monthly, limit depth of discharge, keep the battery room cool and get a written warranty.",
+    "zh": "按月储备,限制放电深度,控制电池房温度,取得书面质保。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Beban tumbuh melampaui kapasitas",
+    "en": "Demand outgrows capacity",
+    "zh": "负荷超过装机容量"
+   },
+   "isi": {
+    "id": "Pasang pembatas daya tiap rumah dan tinjau beban tiap tahun.",
+    "en": "Fit a power limiter per home and review demand yearly.",
+    "zh": "每户装限流器,每年复核负荷。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sengatan, kebakaran, dan petir",
+    "en": "Shock, fire and lightning",
+    "zh": "触电、火灾和雷击"
+   },
+   "isi": {
+    "id": "Proteksi dan pembumian sesuai standar, pekerjaan bertegangan dan di ketinggian oleh orang bersertifikat.",
+    "en": "Protection and earthing to standard, live work and work at height by certified people.",
+    "zh": "按标准设置保护和接地,带电和高处作业由持证人员完成。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Iuran macet",
+    "en": "Fees go unpaid",
+    "zh": "电费拖欠"
+   },
+   "isi": {
+    "id": "Meter prabayar, aturan sambung ulang yang disepakati, dan laporan kas yang dibaca warga.",
+    "en": "Prepaid meters, agreed reconnection rules and accounts residents can read.",
+    "zh": "采用预付费电表,约定复电规则,向村民公开账目。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Aset tanpa pemilik sesudah serah terima",
+    "en": "Asset with no owner after handover",
+    "zh": "移交后资产无人负责"
+   },
+   "isi": {
+    "id": "Tetapkan pemilik, penanggung perbaikan, dan anggarannya sebelum konstruksi.",
+    "en": "Fix owner, repair duty and budget before construction.",
+    "zh": "开工前明确所有者、维修责任和预算。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Jam padam",
+    "en": "Hours without power",
+    "zh": "停电时数"
+   },
+   "satuan": {
+    "id": "jam per bulan",
+    "en": "hours per month",
+    "zh": "小时/月"
+   },
+   "cara": {
+    "id": "Catatan pengendali atau pemantauan jarak jauh, dirangkum tiap bulan",
+    "en": "Controller log or remote monitoring, summed monthly",
+    "zh": "控制器记录或远程监测,按月汇总"
+   }
+  },
+  {
+   "judul": {
+    "id": "Listrik terjual ke pelanggan",
+    "en": "Energy delivered to customers",
+    "zh": "供给用户的电量"
+   },
+   "satuan": {
+    "id": "kWh per bulan",
+    "en": "kWh per month",
+    "zh": "千瓦时/月"
+   },
+   "cara": {
+    "id": "Baca meter pelanggan tiap bulan",
+    "en": "Read customer meters monthly",
+    "zh": "每月抄录用户电表"
+   }
+  },
+  {
+   "judul": {
+    "id": "Solar untuk genset",
+    "en": "Genset diesel",
+    "zh": "柴油机油耗"
+   },
+   "satuan": {
+    "id": "liter per bulan",
+    "en": "litres per month",
+    "zh": "升/月"
+   },
+   "cara": {
+    "id": "Buku isi bahan bakar dan jam nyala genset",
+    "en": "Fuel fill book and genset run hours",
+    "zh": "加油台账和柴油机运行时间"
+   }
+  },
+  {
+   "judul": {
+    "id": "Iuran tertagih",
+    "en": "Fee collection",
+    "zh": "电费收缴率"
+   },
+   "satuan": {
+    "id": "persen dari tagihan",
+    "en": "percent of billed",
+    "zh": "占应收百分比"
+   },
+   "cara": {
+    "id": "Buku kas koperasi tiap bulan",
+    "en": "Cooperative cash book monthly",
+    "zh": "每月核对合作社账簿"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kapasitas baterai tersisa",
+    "en": "Remaining battery capacity",
+    "zh": "电池剩余容量"
+   },
+   "satuan": {
+    "id": "persen dari awal",
+    "en": "percent of initial",
+    "zh": "占初始百分比"
+   },
+   "cara": {
+    "id": "Uji pengosongan terukur tiap enam bulan oleh teknisi",
+    "en": "Measured discharge test every six months by a technician",
+    "zh": "技术员每六个月做放电测试"
+   }
+  },
+  {
+   "judul": {
+    "id": "Usaha yang memakai listrik",
+    "en": "Businesses using power",
+    "zh": "用电经营户"
+   },
+   "satuan": {
+    "id": "unit",
+    "en": "units",
+    "zh": "户"
+   },
+   "cara": {
+    "id": "Pendataan tiap tahun, dicatat mana yang baru",
+    "en": "Yearly census noting new ones",
+    "zh": "每年普查并记录新增户"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 100,
+  "bbm": 42900,
+  "usaha": 3,
+  "kerja": 2,
+  "waktu": 50,
+  "sakit": 10,
+  "emisi": 115.9,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 3057099660,
+  "opex": 174175698,
+  "ganti": 1137099660,
+  "ganti_tahun": 12,
+  "umur": 27
+ },
+ "sroi_ket": {
+  "id": "Modal, biaya tahunan, solar yang dihemat, dan emisi berasal dari alat hitung desa mandiri dengan isian contoh: 100 rumah di NTT, 2 kWh per rumah per hari, baterai 14 jam, jaringan 3 km. Penghematan solar dihitung terhadap desa yang sama bila dilayani genset sepanjang hari; desa yang sebelumnya gelap tidak menghemat solar sebanyak itu, jadi turunkan angkanya. Biaya ganti menjumlahkan baterai dan inverter, dihitung tiap 12 tahun (tahun ke-12 dan ke-24). Ini lebih berat daripada alat desa mandiri, yang menjadwalkan baterai sesudah tahun ke-12. Usaha, kerja, jam hemat, dan kasus sakit adalah contoh yang dibuat rendah dan harus diganti hasil survei.",
+  "en": "Capital, yearly cost, diesel saved and emissions come from the village power calculator with example inputs: 100 homes in East Nusa Tenggara, 2 kWh per home per day, 14 hour battery, 3 km of lines. Diesel saved is measured against the same village served by a genset all day; a village that was dark before saves far less, so lower it. Replacement cost adds battery and inverter every 12 years (years 12 and 24). This is stricter than the village calculator, which schedules the battery later than year 12. Businesses, jobs, hours saved and illness cases are low example values to be replaced by survey results.",
+  "zh": "投资、年费用、节省柴油和排放来自村级供电计算器的示例:东努沙登加拉100户,每户每天2千瓦时,电池14小时,线路3公里。节油量以同一村庄全天用柴油机供电为基准;原本无电的村庄节油远少于此,应下调。更换费用为电池与逆变器之和,按每12年一次计算(第12年和第24年)。这比村级供电计算器更保守,计算器中电池更换晚于第12年。经营户、就业、节省时间和病例数是偏低的示例值,应以调查结果替换。"
+ }
+}

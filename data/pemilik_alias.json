@@ -1,0 +1,44 @@
+{
+ "_catatan": "Ejaan pemilik di sumber proyek yang merujuk organisasi yang sudah ada di public/data/organisasi.json (kunci = nama di sumber, nilai = id organisasi). Dibaca scripts/pipa/proyek_terpadu.mjs.",
+ "alias": {
+  "PLN": "su_ed074ff5",
+  "PT PLN (Persero)": "su_ed074ff5",
+  "PT. Pembangkitan Jawa Bali": "p_ff7a390a42",
+  "PT Pembangkitan Jawa Bali": "p_ff7a390a42",
+  "PLN IP": "p_5a2e7d0c63",
+  "Sunseap Group Pte Ltd": "in_89f1a09a87",
+  "ib vogt gmbH": "in_f702e0408e",
+  "Sembcorp Industries Ltd": "p_9a9db35b05",
+  "Kalla Group": "pm_96562xbec1f",
+  "PacificLight Power Pte Ltd": "in_12838779f4",
+  "PT. Inalum": "p_bd4e2d9bd2",
+  "Korea Midland Power CO LTD (KOMIPO)": "in_4f5283b206",
+  "Korea Midland Power Co Ltd": "in_4f5283b206",
+  "Barito Renewables": "p_bdd0f2d140",
+  "ENGIE SA": "p_1c9eb202dd",
+  "KS Orka Renewables Pte Ltd": "in_4828a8b867",
+  "SN Aboitiz Power": "in_034df13777",
+  "ACWA Power Co": "p_0e6d34a26d",
+  "China Guodian Corp": "in_f512e81630",
+  "Marubeni Corp": "p_4322497a63",
+  "INPEX Corp": "in_ec6d8569f9",
+  "Scatec ASA": "in_7906ed1464",
+  "UPC Renewables Indonesia Limited": "in_0b9f1d6242",
+  "Kansai Electric Power Co": "in_9a7fdc6930",
+  "Ormat Technology Inc": "in_c699a709bf",
+  "Pertamina Geothermal Energy": "p_dda1e51dae",
+  "Pertamina NRE": "p_10e0dde689",
+  "PT Geo Dipa Energi (GDE)": "p_7b70728bb7"
+ },
+ "grup_pln": [
+  "su_ed074ff5",
+  "p_ff7a390a42",
+  "p_5a2e7d0c63",
+  "en_9d908c0d85",
+  "p_e0f3886341"
+ ],
+ "bukan_ipp": {
+  "pm_129dbx35045": "listrik dipakai sendiri (captive)",
+  "p_bd4e2d9bd2": "listrik dipakai sendiri (captive)"
+ }
+}

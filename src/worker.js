@@ -70,7 +70,8 @@ import { halamanProfil } from "./profil.js";
 import { halamanSiaran } from "./siaran.js";
 import { halamanOg, sisipOg } from "./og.js";
 import { halamanSematan } from "./sematan.js";
-import { bacaPotret, gagal, gantiJudul, halamanHtml, json, NAMA_TEKNOLOGI, peringatSalt, PRIVAT, sha } from "./util.js";
+import { AKUN_BACA, galatSementara, halamanGangguan, jagaSah, kukiJaga, navigasi, TERTUTUP_DARURAT } from "./tahan.js";
+import { bacaCookie, bacaPotret, gagal, gantiJudul, halamanHtml, json, NAMA_TEKNOLOGI, peringatSalt, PRIVAT, sha } from "./util.js";
 
 const rutePemilik = {
   // Publik; satu SELECT 1 lewat hak.js.
@@ -169,28 +170,24 @@ export function csrfSah(req, url) {
 // sendBeacon tak bisa memasang x-pb: rute statistik publik cukup dengan asal sama-situs.
 const asalSama = (req, url) => req.headers.get("origin") === url.origin || req.headers.get("sec-fetch-site") === "same-origin";
 
-export function bacaCookie(req, nama = "sesi") {
-  for (const c of (req.headers.get("cookie") || "").split(";")) {
-    const [k, ...v] = c.trim().split("=");
-    if (k === nama) return v.join("=");
-  }
-  return null;
-}
+export { bacaCookie };
 
 // Sesi tak sah, akun nonaktif, peran tak dikenal, atau galat baca = tamu (tidak pernah fail-open ke hak lebih).
 export async function muatSesi(req, env) {
   const token = bacaCookie(req);
   if (!token || !RE_TOKEN.test(token)) return { sesi: null, akun: null };
+  const idHash = await sha(token);
   try {
-    const idHash = await sha(token);
-    const s = await hak.bacaSesi(env, idHash);
+    const s = await hak.bacaSesiTahan(env, idHash);
     if (!s || s.status !== "aktif" || s.sampai <= Date.now() / 1000) return { sesi: null, akun: null };
     return { sesi: { idHash, sampai: s.sampai }, akun: {
       id: s.akun_id ?? s.id, peran: s.peran, nama: s.nama, bahasa: s.bahasa, cakupan_prov: s.cakupan_prov ?? null,
       wajib_ganti: !!s.wajib_ganti, surel: s.surel,
     } };
-  } catch {
-    return { sesi: null, akun: null };
+  } catch (e) {
+    // D1 mati bukan berarti sesi habis: tidak ada hak yang diberikan, tetapi orangnya juga tidak dikeluarkan (src/tahan.js).
+    console.error("sesi: D1 galat", e?.message);
+    return { sesi: null, akun: null, gangguan: true, baca: await jagaSah(env, req, idHash).catch(() => false) };
   }
 }
 
@@ -382,10 +379,12 @@ async function api(req, env, ctx, url) {
   }
   if (!ada) return metodeLain ? gagal("metode") : gagal("tidak_ditemukan");
   if (TULIS.has(req.method) && !(["/api/statistik", "/api/trafik"].includes(url.pathname) ? asalSama(req, url) : url.pathname === "/api/daftar/midtrans/notifikasi" || csrfSah(req, url))) return gagal("dilarang");
-  const { sesi, akun } = await muatSesi(req, env);
+  const { sesi, akun, gangguan, baca } = await muatSesi(req, env);
+  if (gangguan && baca && req.method === "GET" && url.pathname === "/api/saya") return json({ masuk: true, ...AKUN_BACA }, 200, PRIVAT);
+  if (gangguan && (url.pathname === "/api/saya" || (!API_PUBLIK.has(url.pathname) && !API_KTA_PUBLIK.test(url.pathname)))) return gagal("gangguan", 503, { ...PRIVAT, "retry-after": "30" });
   if (!akun && !API_PUBLIK.has(url.pathname) && !API_KTA_PUBLIK.test(url.pathname)) return gagal("belum_masuk", 401, PRIVAT);
   if (akun?.wajib_ganti && !BOLEH_WAJIB_GANTI.has(url.pathname)) return gagal("dilarang");
-  const res = await ada.fn(req, env, ctx, { params, sesi, akun });
+  const res = await ada.fn(req, env, ctx, { params, sesi, akun, gangguan });
   const r = new Response(res.body, res);
   // Semua respons API kini berautentikasi. "public, max-age=N" milik handler (dipakai Cache API Worker) keluar sebagai "private, max-age=N".
   const cc = (r.headers.get("cache-control") || "").match(/^(?:public|private), (max-age=\d+(?:, immutable)?)$/);
@@ -404,11 +403,27 @@ export default {
     const idMinta = req.headers.get("cf-ray") || crypto.randomUUID();
     try {
       const url = new URL(req.url);
-      res = url.pathname.startsWith("/api/") ? await api(req, env, ctx, url) : await sisipOg(await halaman(req, env, url, asetPublik(req, url) ? null : (await muatSesi(req, env)).akun), req, url);
+      if (url.pathname.startsWith("/api/")) res = await api(req, env, ctx, url);
+      else {
+        const s = asetPublik(req, url) ? {} : await muatSesi(req, env);
+        if (s.gangguan && !PUBLIK.test(url.pathname) && !/^\/(og|sematan)\//.test(url.pathname) && (!s.baca || !["GET", "HEAD"].includes(req.method) || TERTUTUP_DARURAT.test(url.pathname))) {
+          res = navigasi(req) ? await halamanGangguan(env, url) : gagal("gangguan", 503, { ...PRIVAT, "retry-after": "30" });
+        } else {
+          res = await sisipOg(await halaman(req, env, url, s.akun ?? (s.baca ? AKUN_BACA : null)), req, url);
+          // Kuki jaga hanya untuk halaman orang yang baru dibuktikan D1; sandi wajib ganti tidak mendapatkannya.
+          const jaga = s.akun && !s.akun.wajib_ganti && navigasi(req) ? await kukiJaga(env, req, s.sesi) : null;
+          if (jaga) { res = new Response(res.body, res); res.headers.append("set-cookie", jaga); }
+        }
+      }
     } catch (e) {
       if (e?.kode === "fitur_belum_aktif") res = json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT); // skema belum dimigrasi (hak.js tanpaTabel sudah mencatat)
       else if (e?.kode && Number.isInteger(e.status)) res = gagal(e.kode, e.status);
-      else { console.error("galat-tak-terduga", idMinta, e?.name, e?.message); res = gagal("server"); }
+      else {
+        console.error("galat-tak-terduga", idMinta, e?.name, e?.message);
+        const sementara = galatSementara(e);
+        res = !new URL(req.url).pathname.startsWith("/api/") && navigasi(req) ? await halamanGangguan(env, new URL(req.url), sementara ? 503 : 500).catch(() => gagal("server"))
+          : sementara ? gagal("gangguan", 503, { ...PRIVAT, "retry-after": "30" }) : gagal("server");
+      }
     }
     res = new Response(res.body, res);
     if (!res.headers.has("x-content-type-options")) res.headers.set("x-content-type-options", "nosniff");

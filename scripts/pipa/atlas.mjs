@@ -7,6 +7,7 @@ import path from "node:path";
 import { gzipSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { dalamGeometri } from "../../public/inti/geo_titik.js";
+import { aktif, barisRinci, terbarukan } from "../../public/inti/agregat_proyek.js";
 
 const AKAR = path.join(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const J = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, f), "utf8"));
@@ -41,9 +42,9 @@ export function hitungProyek(proyek, prov, kab, batas = null) {
   let tanpaKab = 0;
   const tambah = (m, kode, mw) => { const o = m.get(kode) ?? { proyek: 0, mw_proyek: null }; o.proyek++; if (mw !== null) o.mw_proyek = (o.mw_proyek ?? 0) + mw; m.set(kode, o); };
   for (const x of proyek) {
-    if (x.teknologi === "penyimpanan" || x.status?.[0]?.nilai === "dibatalkan") continue;
+    if (!terbarukan({ tek: x.teknologi }) || !aktif({ status: x.status?.[0]?.nilai })) continue; // E-37
     const kp = kodeProv.get(kunci(x.lokasi?.provinsi)); if (!kp) continue;
-    const mw = x.kapasitas?.[0]?.satuan === "MW" && Number.isFinite(x.kapasitas[0].nilai) ? x.kapasitas[0].nilai : null;
+    const mw = /^MWp?$/.test(x.kapasitas?.[0]?.satuan) && Number.isFinite(x.kapasitas[0].nilai) ? x.kapasitas[0].nilai : null;
     tambah(P, kp, mw);
     const diProv = kab.filter((b) => b.prov === kp);
     let kode = [...new Set([x.lokasi.kabupaten_kota ?? []].flat().map((n) => cariKab(n.nilai ?? n, diProv)).filter(Boolean))];
@@ -127,7 +128,7 @@ export function bangun(d, geo = null, batasTanggal = TITIK_DIAMBIL) {
   });
   const s = (id) => d.atlasKab.sumber.find((x) => x.id === id);
   const ambil = (x) => ({ judul: x.judul, url: x.url, lisensi: x.lisensi, tanggal: x.tanggal });
-  const proyekSumber = { judul: "Direktori proyek EBT METI (sumber tiap proyek di halaman proyek)", url: "/proyek", tanggal: d.proyek.dibangun_pada };
+  const proyekSumber = { judul: "Pelacak proyek terpadu METI: proyek terbarukan, tanpa yang ditunda dan dibatalkan (sumber tiap proyek di pelacak)", url: "/proyek", tanggal: d.proyek.dibangun_pada };
   const esdm = (k) => { const o = d.wilayah.baris.find((p) => p[k])?.[k]; return { judul: o?.sumber, url: o?.url, tanggal: o?.tanggal }; };
   return {
     keluar: {
@@ -153,7 +154,9 @@ export function periksa(o) {
   return o;
 }
 
-export const masukan = () => ({ wilayah: J("public/data/wilayah.json"), radar: J("public/data/radar_kabupaten.json"), proyek: J("public/data/proyek.json"), atlasProv: J("public/data/potensi_atlas.json"), atlasKab: J("public/data/global/potensi_atlas.json") });
+/** Daftar proyek = proyek_terpadu (E-37), tanpa baris ragu; rincian lokasi dari proyek.json. */
+const proyekTerpadu = () => { const t = J("public/data/proyek_terpadu.json"); return { dibangun_pada: t.dibangun_pada, baris: barisRinci(t, J("public/data/proyek.json")) }; };
+export const masukan = () => ({ wilayah: J("public/data/wilayah.json"), radar: J("public/data/radar_kabupaten.json"), proyek: proyekTerpadu(), atlasProv: J("public/data/potensi_atlas.json"), atlasKab: J("public/data/global/potensi_atlas.json") });
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const i = process.argv.indexOf("--batas");

@@ -61,7 +61,7 @@ function dariOlahan(sudah) {
   return out;
 }
 
-const IRENA_TEK = { surya: ["4"], angin: ["5", "21"], air: ["3"], panas: ["15"], bio: ["8", "10", "12"] };
+const IRENA_TEK = { surya: ["4"], angin: ["5", "21"], air: ["3"], panas: ["15"], bio: ["8", "10", "12"], simpan: ["13"] };
 export function sepuluh(lama, baru, iso2) {
   const nilai = (d) => {
     const C = d.dimension["Country/area"].category.index, T = d.dimension.Technology.category.index, n = Object.keys(T).length;
@@ -69,7 +69,7 @@ export function sepuluh(lama, baru, iso2) {
   };
   const a = nilai(lama), z = nilai(baru), negara = Object.keys(baru.dimension["Country/area"].category.index);
   const bulat = (v) => Math.round(v);
-  return Object.entries(IRENA_TEK).map(([k, kode]) => {
+  return Object.entries(IRENA_TEK).filter(([, kode]) => kode.some((k) => k in baru.dimension.Technology.category.index)).map(([k, kode]) => {
     const urut = negara.map((c) => [c, z(c, kode)]).sort((x, y) => y[1] - x[1]);
     const baris = (c) => [urut.findIndex((u) => u[0] === c) + 1, iso2.get(c), bulat(a(c, kode)), bulat(z(c, kode))];
     return { k, baris: urut.slice(0, 10).map(([c]) => baris(c)), id: baris("IDN") };

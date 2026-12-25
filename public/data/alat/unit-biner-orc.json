@@ -1,0 +1,403 @@
+{
+ "id": "unit-biner-orc",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Unit biner (ORC)",
+  "en": "Binary ORC unit"
+ },
+ "apa": {
+  "id": "Siklus tertutup: air panas bumi memanaskan fluida organik yang mendidih pada suhu rendah dan memutar turbin.",
+  "en": "A closed cycle: geothermal brine heats an organic fluid that boils at low temperature and spins a turbine."
+ },
+ "guna": {
+  "id": "Dipakai untuk sumber di bawah 180 °C atau untuk memanfaatkan air sisa dari PLTP uap.",
+  "en": "Used for resources below 180 °C or to recover heat from the brine of steam plants."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Air panas bumi mengalir di pemanas awal dan evaporator, lalu diinjeksikan kembali.",
+    "en": "Brine flows through preheater and evaporator, then is reinjected."
+   },
+   "sorot": [
+    "pipa_panas",
+    "pemanas_awal",
+    "evaporator"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Fluida organik menguap dan memutar turbin.",
+    "en": "The organic fluid vaporises and turns the turbine."
+   },
+   "sorot": [
+    "evaporator",
+    "pipa_fluida",
+    "turbin"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Turbin memutar generator.",
+    "en": "The turbine drives the generator."
+   },
+   "sorot": [
+    "turbin",
+    "generator"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Uap fluida didinginkan udara sampai cair lagi.",
+    "en": "Air cooling condenses the vapour back to liquid."
+   },
+   "sorot": [
+    "kondensor",
+    "kipas"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pompa mengembalikan cairan ke pemanas.",
+    "en": "The pump returns the liquid to the heaters."
+   },
+   "sorot": [
+    "tangki_fluida",
+    "pompa"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rangka",
+   "nama": {
+    "id": "Pelat dasar",
+    "en": "Base"
+   },
+   "ket": {
+    "id": "Tumpuan seluruh unit.",
+    "en": "Carries the unit."
+   }
+  },
+  {
+   "kunci": "evaporator",
+   "nama": {
+    "id": "Evaporator",
+    "en": "Evaporator"
+   },
+   "ket": {
+    "id": "Penukar panas tempat fluida mendidih.",
+    "en": "Heat exchanger where the fluid boils."
+   }
+  },
+  {
+   "kunci": "pemanas_awal",
+   "nama": {
+    "id": "Pemanas awal",
+    "en": "Preheater"
+   },
+   "ket": {
+    "id": "Menghangatkan fluida lebih dulu.",
+    "en": "Warms the fluid first."
+   }
+  },
+  {
+   "kunci": "turbin",
+   "nama": {
+    "id": "Turbin",
+    "en": "Turbine"
+   },
+   "ket": {
+    "id": "Diputar uap fluida organik.",
+    "en": "Turned by organic vapour."
+   }
+  },
+  {
+   "kunci": "generator",
+   "nama": {
+    "id": "Generator",
+    "en": "Generator"
+   },
+   "ket": {
+    "id": "Mengubah putaran poros menjadi listrik.",
+    "en": "Turns shaft rotation into electricity."
+   }
+  },
+  {
+   "kunci": "kondensor",
+   "nama": {
+    "id": "Kondensor udara",
+    "en": "Air cooled condenser"
+   },
+   "ket": {
+    "id": "Pipa bersirip pelepas panas.",
+    "en": "Finned tubes that shed heat."
+   }
+  },
+  {
+   "kunci": "kipas",
+   "nama": {
+    "id": "Kipas",
+    "en": "Fans"
+   },
+   "ket": {
+    "id": "Menarik udara lewat kondensor.",
+    "en": "Draw air through the condenser."
+   }
+  },
+  {
+   "kunci": "tangki_fluida",
+   "nama": {
+    "id": "Tangki fluida",
+    "en": "Fluid receiver"
+   },
+   "ket": {
+    "id": "Menampung cairan.",
+    "en": "Holds the liquid."
+   }
+  },
+  {
+   "kunci": "pompa",
+   "nama": {
+    "id": "Pompa umpan",
+    "en": "Feed pump"
+   },
+   "ket": {
+    "id": "Menaikkan tekanan cairan.",
+    "en": "Raises the liquid pressure."
+   }
+  },
+  {
+   "kunci": "pipa_panas",
+   "nama": {
+    "id": "Pipa air panas bumi",
+    "en": "Brine pipes"
+   },
+   "ket": {
+    "id": "Sisi panas.",
+    "en": "The hot side."
+   }
+  },
+  {
+   "kunci": "pipa_fluida",
+   "nama": {
+    "id": "Pipa fluida kerja",
+    "en": "Working fluid pipes"
+   },
+   "ket": {
+    "id": "Sirkuit tertutup.",
+    "en": "The closed loop."
+   }
+  },
+  {
+   "kunci": "lemari_kontrol",
+   "nama": {
+    "id": "Lemari kontrol",
+    "en": "Control cabinet"
+   },
+   "ket": {
+    "id": "Pengatur unit.",
+    "en": "Runs the unit."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Rankine organik (ORC)",
+    "en": "Organic Rankine cycle"
+   },
+   "kelebihan": {
+    "id": "Teknologi biner yang dipakai di banyak pembangkit.",
+    "en": "The binary technology used at many plants."
+   },
+   "kekurangan": {
+    "id": "Efisiensi rendah karena suhu sumbernya rendah.",
+    "en": "Low efficiency because the source is cool."
+   },
+   "angka": {
+    "id": "Efisiensi nyata sekitar 10 sampai 13%",
+    "en": "Real efficiency about 10 to 13%"
+   },
+   "sumber": [
+    "wp_biner"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kalina",
+    "en": "Kalina"
+   },
+   "kelebihan": {
+    "id": "Campuran air dan amonia mengikuti kurva pemanasan lebih rapat.",
+    "en": "Water and ammonia mixture matches the heating curve closely."
+   },
+   "kekurangan": {
+    "id": "Jarang dipakai.",
+    "en": "Rarely used."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "wp_biner"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Suhu di bawah 180 °C",
+    "en": "Temperature below 180 °C"
+   },
+   "jenis": {
+    "id": "Siklus biner",
+    "en": "Binary cycle"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Suhu tinggi dengan banyak uap",
+    "en": "Hot resource with plenty of steam"
+   },
+   "jenis": {
+    "id": "Siklus uap (flash)",
+    "en": "Flash steam cycle"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Pemisah uap (air sisa)",
+    "en": "Steam separator (spent brine)"
+   },
+   "id": "pemisah-uap"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Ormat",
+   "negara": "US",
+   "org_id": "en_35453c105a",
+   "sumber": [
+    "ormat"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Suhu sumber",
+    "en": "Resource temperature"
+   },
+   "nilai": {
+    "id": "Di bawah 180 °C",
+    "en": "Below 180 °C"
+   },
+   "sumber": [
+    "wp_biner"
+   ]
+  },
+  {
+   "label": {
+    "id": "Contoh di Indonesia",
+    "en": "Examples in Indonesia"
+   },
+   "nilai": {
+    "id": "Pilot 500 kW di Lahendong; PLTP Ijen 35 MW memakai unit Ormat (operasi 2025)",
+    "en": "500 kW pilot at Lahendong; 35 MW Ijen plant uses Ormat units (online 2025)"
+   },
+   "sumber": [
+    "tge",
+    "ormat"
+   ]
+  },
+  {
+   "label": {
+    "id": "Armada dunia (2014)",
+    "en": "World fleet (2014)"
+   },
+   "nilai": {
+    "id": "203 pembangkit biner di 15 negara, sekitar 1.250 MW",
+    "en": "203 binary plants in 15 countries, about 1,250 MW"
+   },
+   "sumber": [
+    "wp_biner"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga",
+    "en": "Price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "wp_biner": {
+   "judul": "Wikipedia, Binary cycle",
+   "url": "https://en.wikipedia.org/wiki/Binary_cycle",
+   "diakses": "2026-12-25"
+  },
+  "tge": {
+   "judul": "ThinkGeoEnergy, Pertamina and Ormat on binary technology",
+   "url": "https://www.thinkgeoenergy.com/pertamina-and-ormat-to-collaborate-on-developing-binary-geothermal-technology/",
+   "diakses": "2026-12-25"
+  },
+  "ormat": {
+   "judul": "Ormat, commercial operation of the 35 MW Ijen facility",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2025/Ormat-Commences-Commercial-Operation-of-35-MW-Ijen-Geothermal-Facility-in-Indonesia-Delivering-Low-Carbon-Geothermal-Power/default.aspx",
+   "tanggal": "2025-02-10",
+   "diakses": "2026-12-25"
+  }
+ }
+}

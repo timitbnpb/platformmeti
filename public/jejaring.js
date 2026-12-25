@@ -4,13 +4,14 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import { t, angka, ada } from "/i18n.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
-import { cariHtml, hitungHtml } from "/inti/komponen.js";
+import { cariHtml, hitungHtml, pilihHtml } from "/inti/komponen.js";
 import { grafJejaring, bangun } from "/inti/tautan.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import "/inti/tip_grafik.js";
+import { jalur, calon } from "/jejaring_jalur.js";
 
-const JENIS = ["org", "pendana", "proyek", "provinsi", "regulasi", "orang"];
-const IKON = { org: "direktori", pendana: "analisis", proyek: "proyek", provinsi: "wilayah", regulasi: "regulasi", orang: "orang" };
+const JENIS = ["org", "pendana", "proyek", "provinsi", "regulasi", "orang", "teknologi", "pakar", "riset"];
+const IKON = { org: "direktori", pendana: "analisis", proyek: "proyek", provinsi: "wilayah", regulasi: "regulasi", orang: "orang", teknologi: "petir", pakar: "wisuda", riset: "kajian" };
 const MAKS = 140, L = 1000, H = 620;
 let G, S = { aktif: new Set(JENIS), q: "", pilih: null, fokus: false }, tetangga, derajat;
 
@@ -57,13 +58,22 @@ function gambarGraf() {
   const nodes = pilihTampil(), pak = new Set(nodes.map((n) => n.k));
   const edges = G.sisi.filter((e) => pak.has(e.a) && pak.has(e.b));
   const P = tata(nodes, edges), at = new Map(P.map((p) => [p.n.k, p]));
-  const tampilLabel = (p) => S.pilih?.k === p.n.k || S.q || derajat.get(p.n.k) >= 14;
+  /* nama: yang paling terhubung dulu; nama yang menindih nama lain disembunyikan (tetap ada di tip dan pembaca layar) */
+  const jari = (p) => 5 + Math.sqrt(derajat.get(p.n.k) || 1) * 1.8, terpakai = [], berlabel = new Set();
+  for (const p of P.toSorted((x, y) => (y.n.k === S.pilih?.k) - (x.n.k === S.pilih?.k) || (derajat.get(y.n.k) || 0) - (derajat.get(x.n.k) || 0))) {
+    if (S.pilih?.k !== p.n.k && !S.q && (derajat.get(p.n.k) || 0) < 14) continue;
+    const w = Math.min(p.n.nama.length, 30) * 3.9, y = p.y + jari(p) + 7, k = [p.x - w, p.x + w, y - 9, y + 9];
+    if (terpakai.some((q) => k[0] < q[1] && k[1] > q[0] && k[2] < q[3] && k[3] > q[2])) continue;
+    terpakai.push(k); berlabel.add(p.n.k);
+  }
   const garis = edges.map((e) => { const a = at.get(e.a), b = at.get(e.b), sorot = S.pilih && (e.a === S.pilih.k || e.b === S.pilih.k); return `<line class="jj-sisi${sorot ? " jj-sorot" : ""}" data-a="${esc(e.a)}" data-b="${esc(e.b)}" x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}"/>`; }).join("");
   const bulat = P.map((p) => {
-    const r = 5 + Math.sqrt(derajat.get(p.n.k) || 1) * 1.8, on = S.pilih?.k === p.n.k;
-    return `<g class="jj-n jj-n-${p.n.j}${on ? " jj-on" : ""}" data-k="${esc(p.n.k)}" tabindex="0" role="button" aria-label="${esc(p.n.nama)}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r.toFixed(1)}"/>${p.n.j === "provinsi" ? `<image href="/img/provinsi/${esc(p.n.id)}.png" x="${(p.x - r).toFixed(1)}" y="${(p.y - r).toFixed(1)}" width="${(2 * r).toFixed(1)}" height="${(2 * r).toFixed(1)}" preserveAspectRatio="xMidYMid meet"/>` : ""}<title>${esc(`${p.n.nama}: ${t("jj.k." + p.n.j)}, ${t("jj.sisi")} ${angka(derajat.get(p.n.k) || 0)}`)}</title>${tampilLabel(p) ? `<text x="${p.x.toFixed(1)}" y="${(p.y + r + 11).toFixed(1)}" text-anchor="middle">${esc(p.n.nama.length > 28 ? p.n.nama.slice(0, 27) + "..." : p.n.nama)}</text>` : ""}</g>`;
+    const r = jari(p), on = S.pilih?.k === p.n.k;
+    return `<g class="jj-n jj-n-${p.n.j}${on ? " jj-on" : ""}" data-k="${esc(p.n.k)}" tabindex="0" role="button" aria-label="${esc(p.n.nama)}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r.toFixed(1)}"/>${p.n.j === "provinsi" ? `<image href="/img/provinsi/${esc(p.n.id)}.png" x="${(p.x - r).toFixed(1)}" y="${(p.y - r).toFixed(1)}" width="${(2 * r).toFixed(1)}" height="${(2 * r).toFixed(1)}" preserveAspectRatio="xMidYMid meet"/>` : ""}<title>${esc(`${p.n.nama}: ${t("jj.k." + p.n.j)}, ${t("jj.sisi")} ${angka(derajat.get(p.n.k) || 0)}`)}</title></g>`;
   }).join("");
-  document.getElementById("jjKanvas").innerHTML = nodes.length ? `<svg class="jj-svg jm-gx" viewBox="0 0 ${L} ${H}" role="img" aria-label="${esc(t("jj.graf"))}">${garis}${bulat}</svg>` : `<p class="jm-kosong">${esc(t("jj.kosong"))}</p>`;
+  /* nama digambar sesudah semua titik supaya tidak tertutup */
+  const namaHtml = P.filter((p) => berlabel.has(p.n.k)).map((p) => `<text x="${esc(p.x.toFixed(1))}" y="${esc((p.y + jari(p) + 11).toFixed(1))}" text-anchor="middle">${esc(p.n.nama.length > 28 ? p.n.nama.slice(0, 27) + "..." : p.n.nama)}</text>`).join("");
+  document.getElementById("jjKanvas").innerHTML = nodes.length ? `<svg class="jj-svg jm-gx" viewBox="0 0 ${L} ${H}" role="img" aria-label="${esc(t("jj.graf"))}">${garis}${bulat}<g class="jj-nama" aria-hidden="true">${namaHtml}</g></svg>` : `<p class="jm-kosong">${esc(t("jj.kosong"))}</p>`;
   document.getElementById("jjKet").textContent = t("jj.ket", { n: angka(nodes.length), m: angka(edges.length), maks: angka(MAKS) });
   document.getElementById("jjHitung").textContent = t("jj.hitung", { n: angka(nodes.length), total: angka(derajat.size) });
 }
@@ -77,7 +87,7 @@ function gambarPanel() {
   for (const m of tetangga.get(n.k) || []) { if (!grup.has(m.n.j)) grup.set(m.n.j, []); grup.get(m.n.j).push(m); }
   const peran = (r) => (r && ada("pf.peran." + r) ? ` <small>${esc(t("pf.peran." + r))}</small>` : "");
   el.innerHTML = `<h3>${ikon(IKON[n.j], 18)}<span>${esc(n.nama)}</span></h3><p><span class="jm-pil">${esc(t("jj.k." + n.j))}</span>${n.info ? ` <small>${esc(n.info)}</small>` : ""}</p>
-<p class="jj-profil">${bangun(j, id, t("jj.buka"))}</p>
+<p class="jj-profil">${n.url ? `<a href="${esc(/^https:\/\//.test(n.url) ? n.url : "")}" target="_blank" rel="noopener noreferrer">${esc(t("jj.buka_sumber"))}</a>` : bangun(j, id, t("jj.buka"))}</p>
 ${[...grup].map(([jn, arr]) => `<section><h4>${esc(t("jj.k." + jn))} <b>${arr.length}</b></h4><ul>${arr.slice(0, 12).map((m) => `<li><button type="button" class="jj-tombol" data-k="${esc(m.n.k)}">${esc(m.n.nama)}</button>${peran(m.r)}</li>`).join("")}${arr.length > 12 ? `<li class="jm-bantu">${esc(t("terkait.lagi", { n: arr.length - 12 }))}</li>` : ""}</ul></section>`).join("") || `<p class="jm-bantu">${esc(t("jj.tanpa"))}</p>`}`;
 }
 
@@ -88,6 +98,27 @@ function gambarSaring() {
   document.getElementById("jjQ").value = S.q;
 }
 
+/* ---------- lewat siapa, dan siapa yang bisa diajak ---------- */
+const A = { tek: "surya", prov: "", dari: null, ke: null };
+const simpulHtml = (n) => `<button type="button" class="jj-tombol" data-k="${esc(n.k)}">${ikon(IKON[n.j], 16)} ${esc(n.nama)}</button>`;
+function calonHtml() {
+  const c = calon(G.simpul, tetangga, A.tek, A.prov);
+  const alasanHtml = (a) => [a.proyek ? t("jj.a.proyek", { n: angka(a.proyek) }) : "", a.prov ? t("jj.a.prov") : ""].filter(Boolean).map((x) => `<small>${esc(x)}</small>`).join(" ");
+  return `<div class="jj-calon">${["org", "pendana", "pakar", "proyek"].map((j) => `<section><h3>${ikon(IKON[j], 18)}<span>${esc(t("jj.c." + j))}</span></h3>${c[j].length ? `<ul>${c[j].map((x) => `<li>${simpulHtml(x.n)} ${alasanHtml(x.alasan)}</li>`).join("")}</ul>` : `<p class="jm-bantu">${esc(t("jj.tanpa"))}</p>`}</section>`).join("")}</div>`;
+}
+function jalurHtml() {
+  if (!A.dari || !A.ke) return `<p class="jm-bantu">${esc(t("jj.jalur_isi"))}</p>`;
+  const j = jalur(tetangga, A.dari, A.ke);
+  if (!j.length) return `<p class="jm-bantu">${esc(t("jj.jalur_kosong"))}</p>`;
+  return `<p>${esc(t(j[0].length === 2 ? "jj.jalur_langsung" : "jj.jalur_n", { n: angka(j[0].length - 2) }))}</p>${j.map((x) => `<ol class="jj-jalur">${x.map((n) => `<li>${simpulHtml(n)}<small>${esc(t("jj.k." + n.j))}</small></li>`).join("")}</ol>`).join("")}`;
+}
+function gambarMitra() {
+  const tek = G.simpul.filter((n) => n.j === "teknologi").map((n) => [n.id, n.nama]), prov = G.simpul.filter((n) => n.j === "provinsi").map((n) => [n.id, n.nama]).toSorted((a, b) => a[1].localeCompare(b[1]));
+  const orang = G.simpul.filter((n) => ["org", "pendana", "proyek", "orang", "pakar"].includes(n.j) && derajat.get(n.k));
+  const isianHtml = (id, n) => `<label class="jj-isian"><span>${esc(t("jj." + id))}</span><input class="jm-isian" type="text" list="jjNama" data-ujung="${esc(id)}" value="${esc(n?.nama ?? "")}" autocomplete="off"></label>`;
+  document.getElementById("jjMitra").innerHTML = `<div class="jm-saring">${pilihHtml({ id: "jjTek", ikon: "petir", label: t("jj.k.teknologi"), nilai: A.tek, opsi: tek })}${pilihHtml({ id: "jjProv", ikon: "wilayah", label: t("jj.k.provinsi"), nilai: A.prov, opsi: [["", t("jj.semua_prov")], ...prov] })}</div><div id="jjCalon" aria-live="polite">${calonHtml()}</div>`;
+  document.getElementById("jjLewat").innerHTML = `<div class="jj-dua">${isianHtml("dari", A.dari)}${isianHtml("ke", A.ke)}</div><datalist id="jjNama">${orang.map((n) => `<option value="${esc(n.nama)}"></option>`).join("")}</datalist><div id="jjHasil" aria-live="polite">${jalurHtml()}</div>`;
+}
 function semua() { gambarGraf(); gambarPanel(); }
 /* Kendali urgent (panel, penanda, kelas), subtree berat (tata letak + SVG) ditunda ke frame berikut. */
 function tundaGraf() { clearTimeout(tundaGraf.d); tundaGraf.d = setTimeout(() => nanti(gambarGraf), 0); }
@@ -109,6 +140,15 @@ async function mulai() {
   { const qs = new URLSearchParams(location.search), k = qs.get("proyek") ? "proyek:" + qs.get("proyek") : qs.get("org") ? "org:" + qs.get("org") : ""; const n = k && (G.per.get(k) || (qs.get("org") && G.per.get("pendana:" + qs.get("org")))); if (n) { S.pilih = n; S.fokus = true; } }
   gambarSaring();
   semua();
+  { const k = new URLSearchParams(location.search).get("tek"), n = G.per.get("teknologi:" + k); if (n) A.tek = k; }
+  nanti(gambarMitra);
+  const NAMA = new Map(G.simpul.filter((n) => derajat.get(n.k)).map((n) => [norm(n.nama), n]));
+  const kawan = document.getElementById("jjKawan");
+  kawan.addEventListener("change", (e) => {
+    if (e.target.id === "jjTek") A.tek = e.target.value; else if (e.target.id === "jjProv") A.prov = e.target.value;
+    else if (e.target.dataset.ujung) { A[e.target.dataset.ujung] = NAMA.get(norm(e.target.value.trim())) ?? null; nanti(() => { const hasilHtml = jalurHtml(); document.getElementById("jjHasil").innerHTML = hasilHtml; }); return; } else return;
+    nanti(() => { const hasilHtml = calonHtml(); document.getElementById("jjCalon").innerHTML = hasilHtml; });
+  });
   const dok = document.getElementById("jjSaring");
   dok.addEventListener("input", (e) => { if (e.target.id !== "jjQ") return; clearTimeout(mulai.d); mulai.d = setTimeout(() => { S.q = norm(e.target.value.trim()); if (S.q) S.fokus = false; gambarPanel(); tundaGraf(); }, 160); });
   dok.addEventListener("click", (e) => {
@@ -122,7 +162,8 @@ async function mulai() {
     if (document.querySelector(`#jjKanvas .jj-n[data-k="${CSS.escape(k)}"]`)) sorotPilih(); else tundaGraf(); // simpul sudah tampil: cukup sorot, tanpa tata ulang
   };
   geserPanel(document.getElementById("jjPanel"), { kunci: "panel", batas: document.querySelector(".jj-kisi") });
+  kawan.addEventListener("click", (e) => { if (e.target.closest("[data-k]")) { pilih(e); document.getElementById("jjKanvas").scrollIntoView({ block: "center" }); } });
   for (const id of ["jjKanvas", "jjPanelIsi"]) { const el = document.getElementById(id); el.addEventListener("click", pilih); el.addEventListener("keydown", pilih); }
-  document.addEventListener("jm:bahasa", () => { gambarSaring(); semua(); });
+  document.addEventListener("jm:bahasa", () => { gambarSaring(); gambarMitra(); semua(); });
 }
 mulaiHalaman().then(mulai);

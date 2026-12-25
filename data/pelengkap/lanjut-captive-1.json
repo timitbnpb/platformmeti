@@ -1,0 +1,33 @@
+{
+ "berkas": "captive_power.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "L100000104617",
+   "isi": {
+    "kota": "Konawe Regency"
+   },
+   "sumber": {
+    "kota": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.52.-10-PSN-di-Sulawesi-Tenggara-Bergerak-di-Sektor-Pertambangan-Nilai-Investasi-Rp4549-Triliun.pdf"
+   }
+  },
+  {
+   "id": "L100000104834",
+   "isi": {
+    "kota": "Serang Regency"
+   },
+   "sumber": {
+    "kota": "https://ens.dk/media/7275/download"
+   }
+  },
+  {
+   "id": "L100000104400",
+   "isi": {
+    "kota": "Medan"
+   },
+   "sumber": {
+    "kota": "https://www.thejakartapost.com/news/2014/02/27/gunung-gahapi-nanjing-build-steel-mill.html"
+   }
+  }
+ ]
+}
