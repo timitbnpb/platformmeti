@@ -30,6 +30,7 @@ import { rute as ruteSurel } from "./surel.js";
 import { rute as ruteHukum } from "./hukum.js";
 import { tujuanAlihTek } from "./alih_tek.js";
 import { rute as ruteTanya } from "./tanya.js";
+import { rute as ruteWa } from "./wa.js";
 import { rute as ruteKeyakinan } from "./keyakinan.js";
 import { rute as ruteSurvei } from "./survei.js";
 import { rute as ruteAkademi } from "./akademi.js";
@@ -42,11 +43,27 @@ import { rute as ruteStatistikAnggota } from "./statistik_anggota.js";
 import { rute as ruteMacet } from "./macet.js";
 import { rute as ruteSikap } from "./sikap.js";
 import { rute as ruteKlub } from "./klub.js";
+import { rute as ruteSetoran } from "./setoran.js";
+import { rute as ruteHalamanLembaga } from "./halaman_lembaga.js";
+import { rute as ruteSurat } from "./surat.js";
+import { rute as ruteDiskusi } from "./diskusi.js";
+import { rute as rutePengumuman } from "./pengumuman.js";
+import { rute as ruteSuara } from "./suara.js";
+import { rute as ruteRuangKerja } from "./ruang_kerja.js";
+import { rute as ruteSaran } from "./saran.js";
+import { rute as ruteTrafik } from "./trafik.js";
+import { rute as rutePokja } from "./pokja.js";
+import { rute as ruteKas } from "./kas.js";
+import { rute as ruteAcaraMateri } from "./acara_materi.js";
+import { rute as ruteDirektoriAnggota } from "./direktori_anggota.js";
+import { rute as ruteEventUsul } from "./event_usul.js";
+import { rute as ruteIuranIngat } from "./iuran_ingat.js";
 import { rute as ruteBeranda } from "./beranda_saya.js";
 import { rute as ruteRilis } from "./rilis.js";
 import { icsLengkap } from "./kalender_ics.js";
 import { rute as ruteSurelKeluar, jalankanPengingat, buletinTerjadwal } from "./surel_keluar.js";
 import { catatHit, perbaruiRentang } from "./lalin.js";
+import { rute as rutePantau, catatTugas } from "./kesehatan.js";
 import * as hak from "./hak.js";
 import { halamanProfil } from "./profil.js";
 import { halamanSiaran } from "./siaran.js";
@@ -78,7 +95,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteWa, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteSetoran, ...ruteHalamanLembaga, ...ruteSurat, ...ruteDiskusi, ...rutePengumuman, ...ruteSuara, ...ruteRuangKerja, ...ruteSaran, ...ruteTrafik, ...rutePokja, ...ruteKas, ...ruteAcaraMateri, ...ruteDirektoriAnggota, ...ruteEventUsul, ...ruteIuranIngat, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePantau, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });
@@ -124,11 +141,13 @@ async function icsSah(env, t) {
 }
 
 // Seluruh situs di balik login (KEPUTUSAN 7 Nov 2026): hanya alur masuk, aset yang dibutuhkannya, dan API masuk yang terbuka.
-const PUBLIK = /^\/((masuk|aktivasi|ganti-sandi|404)(\.html)?|masuk\.js|kta_v\.js|sertifikat_v\.js|kta\.css|tema\.js|i18n\.js|404\.js|langganan(\.html|\.js|\.css)?|daftar(\.html|\.js|\.css)?|daftar\/lacak(\/[0-9a-f]{64})?|berhenti|favicon[^/]*|robots\.txt)$|^\/inti\/[^/]+\.(css|js)$|^\/i18n\/|^\/img\/(logo|ikon)[^/]*$|^\/img\/logo\/meti(-vertikal-611)?\.png$|^\/img\/logo\/(org|mitra)\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/mitra\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/bendera\/(id|gb|us|cn)\.svg$|^\/img\/beranda\/[^/]+\.webp$|^\/fonts\/|^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$|^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$|^\/data\/keanggotaan\.json$/;
+const PUBLIK = /^\/(index\.html|beranda\.(js|css))?$|^\/data\/(beranda|beranda_peta|angka_kunci)\.json$|^\/spekulasi\.json$|^\/a\/[\w.-]+$|^\/((masuk|aktivasi|ganti-sandi|404)(\.html)?|masuk\.js|kta_v\.js|sertifikat_v\.js|kta\.css|tema\.js|i18n\.js|404\.js|langganan(\.html|\.js|\.css)?|daftar(\.html|\.js|\.css)?|daftar\/lacak(\/[0-9a-f]{64})?|berhenti|favicon[^/]*|robots\.txt)$|^\/inti\/[^/]+\.(css|js)$|^\/i18n\/|^\/img\/(logo|ikon)[^/]*$|^\/img\/logo\/meti(-vertikal-611)?\.png$|^\/img\/logo\/(org|mitra)\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/mitra\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/bendera\/(id|gb|us|cn)\.svg$|^\/img\/beranda\/[^/]+\.webp$|^\/fonts\/|^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$|^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$|^\/data\/keanggotaan\.json$/;
 // /api/langganan(/berhenti): ajakan publik newsletter (K19 turunan); rute lain di langganan.js tetap menagih sesi lewat perlu().
 const API_PUBLIK = new Set(["/api/masuk", "/api/masuk/totp", "/api/masuk/google", "/api/masuk/google/kembali", "/api/keluar", "/api/status", "/api/aktivasi", "/api/saya", "/api/langganan", "/api/langganan/berhenti",
   // Pendaftaran anggota mandiri (8 Nov 2026): tamu boleh mendaftar, melacak lewat token (di badan), dan mengunggah bukti iuran.
-  "/api/daftar", "/api/daftar/foto", "/api/daftar/lacak", "/api/daftar/bukti", "/api/daftar/bayar-online", "/api/daftar/midtrans/notifikasi"]);
+  "/api/daftar", "/api/daftar/foto", "/api/daftar/lacak", "/api/daftar/bukti", "/api/daftar/bayar-online", "/api/daftar/midtrans/notifikasi",
+  // Bot WhatsApp: tanpa sesi, dijaga secret WA_RAHASIA dan batas laju di src/wa.js.
+  "/api/wa/tanya", "/api/wa/pengumuman"]);
 
 // Verifikasi KTA publik (token HMAC di jalur; salah = 404 seragam): satu-satunya rute data terbuka selain alur masuk.
 const API_KTA_PUBLIK = /^\/api\/(kta\/verifikasi|event\/sertifikat|akademi\/sertifikat)\/[^/]+$/; // + verifikasi sertifikat acara dan akademi: token rusak tetap 404 seragam (bukan 401), jadi segmen terakhir tidak dipersempit di sini; rute bertuan tetap ditagih perlu().
@@ -180,9 +199,17 @@ const TERKUNCI = [
 ];
 const NAMA_BIDANG = { organisasi: "Organisasi & antarlembaga", advokasi: "Advokasi & regulasi", sdm: "SDM & sertifikasi", pendanaan: "Pendanaan & investasi", umkm: "UMKM & koperasi", esg: "ESG", komunikasi: "Komunikasi publik", internasional: "Kerja sama internasional", data: "Data & digital" };
 const TIDAK_ADA = () => new Response("Tidak ditemukan", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
+/* profil atau halaman yang alamatnya sah tetapi isinya tidak ada: halaman 404 situs, bukan teks polos */
+async function tidakAdaHalaman(env, url) {
+  const r = await env.ASSETS.fetch(new Request(new URL("/404", url)));
+  if (!r.ok && r.status !== 404) return TIDAK_ADA();
+  const h = new Headers(r.headers); h.set("cache-control", "no-store"); h.delete("etag");
+  return new Response(r.body, { status: 404, headers: h });
+}
 const LANGSUNG_404 = /^\/(direktori|admin)\.html$/;
 // Halaman yang digabung (Peluang+Kelayakan, Kalender+Event, Galeri+Video+Podcast): tautan lama dialihkan 301 ke tab barunya, query dipertahankan.
-const ALIH_GABUNG = { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/proyek#tender", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau" };
+// Tujuan ?tab= (bukan #) dipakai bila halaman lama punya jangkar sendiri (#lahan, #<besaran>): peramban membawanya ke alamat baru.
+const ALIH_GABUNG = { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/proyek#tender", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau", "/indeks-keyakinan": "/indeks?tab=keyakinan", "/asean": "/banding?tab=asean", "/lembar": "/data?tab=lembar", "/rekonsiliasi": "/data?tab=rekonsiliasi", "/izin-kontrak": "/perizinan?tab=izin", "/kuadran": "/sektor?tab=kuadran", "/pelacak": "/teknologi?tab=pelacak" };
 
 function halamanPrivat(res) {
   const r = new Response(res.body, res);
@@ -230,19 +257,21 @@ async function halaman(req, env, url, akun) {
   if (path === "/kalender.ics" && (req.method === "GET" || req.method === "HEAD") && (akun || (await icsSah(env, url.searchParams.get("t"))))) return halamanPrivat(await icsLengkap(env, req, url));
   if (!akun && !PUBLIK.test(path)) {
     if (path === "/kalender.ics") return gagal("belum_masuk", 401, PRIVAT);
-    return new Response(null, { status: 302, headers: { location: "/masuk?ke=" + encodeURIComponent(path + url.search), ...PRIVAT } });
+    return new Response(null, { status: 302, headers: { location: "/masuk?ke=" + encodeURIComponent(path + url.search), ...PRIVAT,
+      ...(/(?:^|;\s*)sesi=\w/.test(req.headers.get("cookie") || "") && { "clear-site-data": '"cache"' }) } });
   }
-  if (ALIH_GABUNG[path] && (req.method === "GET" || req.method === "HEAD")) {
-    const [dasar, hash] = ALIH_GABUNG[path].split("#"), [ke, qsBaru = ""] = dasar.split("?");
-    const q = new URLSearchParams(url.search); for (const [k, v] of new URLSearchParams(qsBaru)) q.set(k, v);
-    return new Response(null, { status: 301, headers: { location: ke + (q.size ? "?" + q : "") + (hash ? "#" + hash : "") } });
-  }
-  // /sektor?id=<id> (rincian satu sektor) dialihkan ke /direktori; /sektor tanpa id tetap peta sektor.
-  if (path === "/sektor" && url.searchParams.has("id") && (req.method === "GET" || req.method === "HEAD")) return new Response(null, { status: 301, headers: { location: "/direktori" } });
   if (req.method === "GET" || req.method === "HEAD") {
     const ke = tujuanAlihTek(url);
     if (ke) return new Response(null, { status: 301, headers: { location: ke } });
   }
+  if (ALIH_GABUNG[path] && (req.method === "GET" || req.method === "HEAD")) {
+    const [dasar, hash] = ALIH_GABUNG[path].split("#"), [ke, qsBaru = ""] = dasar.split("?");
+    const q = new URLSearchParams(url.search); for (const [k, v] of new URLSearchParams(qsBaru)) q.set(k, v);
+    if (path === "/kuadran" && q.has("id")) { q.set("pemain", q.get("id")); q.delete("id"); } // ?id= di /sektor berarti satu sektor
+    return new Response(null, { status: 301, headers: { location: ke + (q.size ? "?" + q : "") + (hash ? "#" + hash : "") } });
+  }
+  // /sektor?id=<id> (rincian satu sektor) dialihkan ke /direktori; /sektor tanpa id tetap peta sektor.
+  if (path === "/sektor" && url.searchParams.has("id") && (req.method === "GET" || req.method === "HEAD")) return new Response(null, { status: 301, headers: { location: "/direktori" } });
   for (const k of TERKUNCI) {
     if (!k.re.test(path)) continue;
     if (k.peran && !k.peran.includes(akun.peran)) return halamanPrivat(new Response("Dilarang", { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } }));
@@ -250,7 +279,7 @@ async function halaman(req, env, url, akun) {
   }
   let m;
   if ((m = path.match(/^\/([op])\/([^/]+)$/)) && (req.method === "GET" || req.method === "HEAD")) {
-    return (await halamanProfil(req, env, url, m[1], m[2])) ?? TIDAK_ADA();
+    return (await halamanProfil(req, env, url, m[1], m[2])) ?? tidakAdaHalaman(env, url);
   }
   // Tautan berhenti newsletter (terbuka, bertoken di query): halaman yang sama dengan /langganan, mode dipilih skrip dari jalurnya.
   // Token lacak hidup di fragmen (/daftar/lacak#<token>), tidak pernah dikirim ke server. Rute lama bertoken di jalur dialihkan ke versi fragmen.
@@ -260,29 +289,29 @@ async function halaman(req, env, url, akun) {
   if (/^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$/.test(path) && (req.method === "GET" || req.method === "HEAD")) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/sertifikat_v", url), { method: req.method })));
   if (/^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$/.test(path) && (req.method === "GET" || req.method === "HEAD")) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/kta_v", url), { method: req.method })));
   if ((m = path.match(/^\/siaran-pers\/([^/]+)$/)) && (req.method === "GET" || req.method === "HEAD")) {
-    return (await halamanSiaran(req, env, url, m[1])) ?? TIDAK_ADA();
+    return (await halamanSiaran(req, env, url, m[1])) ?? tidakAdaHalaman(env, url);
   }
   // /meti-wilayah/<kode BPS>: halaman yang sama dengan /meti-wilayah, judul diisi dari katalog (SSR judul); kode tak dikenal = 404.
   if ((m = path.match(/^\/meti-wilayah\/(\d{2})\/kelola$/)) && namaProvinsi(m[1])) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/meti-wilayah-kelola", url), req)));
   if ((m = path.match(/^\/meti-wilayah\/([^/]+)$/))) {
     const nama = namaProvinsi(m[1]);
-    if (!nama) return TIDAK_ADA();
+    if (!nama) return tidakAdaHalaman(env, url);
     const res = await env.ASSETS.fetch(new Request(new URL("/meti-wilayah", url), req));
     if (!res.ok || req.method === "HEAD") return res;
     return halamanPrivat(halamanHtml(gantiJudul(await res.text(), `METI Wilayah ${nama} | Direktori METI`), res));
   }
   if ((m = path.match(/^\/wilayah\/([^/]+)$/))) {
-    if (!/^\d{2}$/.test(m[1])) return TIDAK_ADA();
+    if (!/^\d{2}$/.test(m[1])) return tidakAdaHalaman(env, url);
     return env.ASSETS.fetch(new Request(new URL("/wilayah", url), req));
   }
   if ((m = path.match(/^\/event\/([a-z0-9][a-z0-9-]{0,78})$/))) return env.ASSETS.fetch(new Request(new URL("/event_detail", url), req));
   if ((m = path.match(/^\/video\/([\w-]{11})$/))) return halamanVideo(req, env, url, m[1]);
   // Profil anggota lain: cangkang statis /anggota (public/anggota.html); data dari /api/profil/<id> menurut privasi.
   if ((m = path.match(/^\/anggota\/\d{1,12}$/))) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/anggota", url), req)));
-  if ((m = path.match(/^\/(event|video)\/.+$/))) return TIDAK_ADA();
+  if ((m = path.match(/^\/(event|video)\/.+$/))) return tidakAdaHalaman(env, url);
   if ((m = path.match(/^\/teknologi\/([^/]+)$/))) {
     const nama = NAMA_TEKNOLOGI[m[1]];
-    if (!nama) return TIDAK_ADA();
+    if (!nama) return tidakAdaHalaman(env, url);
     const res = await env.ASSETS.fetch(new Request(new URL("/teknologi", url), req));
     if (!res.ok || req.method === "HEAD") return res;
     return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
@@ -290,7 +319,7 @@ async function halaman(req, env, url, akun) {
   // Ruang bidang METI (menu Bidang): satu cangkang statis /bidang, isi dari public/bidang.js menurut slug.
   if ((m = path.match(/^\/bidang\/([a-z]{2,20})$/))) {
     const nama = NAMA_BIDANG[m[1]];
-    if (!nama) return TIDAK_ADA();
+    if (!nama) return tidakAdaHalaman(env, url);
     const res = await env.ASSETS.fetch(new Request(new URL("/bidang", url), req));
     if (!res.ok || req.method === "HEAD") return res;
     return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
@@ -298,7 +327,12 @@ async function halaman(req, env, url, akun) {
   if ((m = path.match(/^\/program\/([a-z0-9-]{1,40})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanProgram(req, env, url, m[1]);
   // /sistem/<id> dan /kawasan/<id>: cangkang statis, <title> diisi dari potret; id tak dikenal = 404.
   if ((m = path.match(/^\/(sistem|kawasan)\/([a-z0-9_.-]{1,80})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanSistemKawasan(req, env, url, m[1], m[2]);
-  return env.ASSETS.fetch(req);
+  const aset = await env.ASSETS.fetch(req);
+  // /a/* disimpan peramban setahun (_headers); saat versi berganti, berkas yang belum atau sudah tidak ada jangan ikut tersimpan sebagai 404
+  if (path.startsWith("/a/") && !aset.ok && aset.status !== 304) { const h = new Headers(aset.headers); h.set("Cache-Control", "no-store"); return new Response(aset.body, { status: aset.status, headers: h }); }
+  // Data beralamat versi (?v= dipasang hasil terbit) tidak pernah berubah isi: simpan 30 hari di peramban ini saja; keluar akun membersihkannya (clear-site-data di /api/keluar), begitu juga sesi yang dicabut. Data orang dan lembaga cukup sehari, sebab sesi yang habis sendiri tidak meninggalkan tanda.
+  if (aset.ok && /^\/(data|geo)\//.test(path) && /^[0-9a-f]{10}$/.test(url.searchParams.get("v") || "")) { const r = new Response(aset.body, aset); r.headers.set("cache-control", `private, max-age=${/\/(orang|organisasi|pengurus|pakar)[\w.-]*\.json$|\/cari\/(orang|org|pakar)/.test(path) ? 86400 : 2592000}, immutable`); return r; }
+  return aset;
 }
 
 // /sistem/<id> (sistem_pln.json) dan /kawasan/<id> (kawasan_industri.json): judul dari potret, kode tak dikenal = 404.
@@ -307,7 +341,7 @@ export async function halamanSistemKawasan(req, env, url, jenis, id) {
   try {
     nama = (await petaNama(env, url, jenis === "sistem" ? "sistem_pln" : "kawasan_industri", "id", namaStr)).get(id) ?? null;
   } catch { nama = null; }
-  if (!nama) return TIDAK_ADA();
+  if (!nama) return tidakAdaHalaman(env, url);
   const res = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url), req));
   if (!res.ok || req.method === "HEAD") return res;
   return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | ${jenis === "sistem" ? "Sistem kelistrikan PLN" : "Kawasan industri dan KEK"} | Direktori METI`), res);
@@ -317,7 +351,7 @@ export async function halamanSistemKawasan(req, env, url, jenis, id) {
 export async function halamanProgram(req, env, url, kode) {
   let nama = null;
   nama = (await petaNama(env, url, "program_analisis", "kode", (g) => g.nama?.id)).get(kode) ?? null;
-  if (!nama) return TIDAK_ADA();
+  if (!nama) return tidakAdaHalaman(env, url);
   const res = await env.ASSETS.fetch(new Request(new URL("/program", url), req));
   if (!res.ok || req.method === "HEAD") return res;
   return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | Program energi METI`), res);
@@ -333,7 +367,7 @@ async function api(req, env, ctx, url) {
     metodeLain = true;
   }
   if (!ada) return metodeLain ? gagal("metode") : gagal("tidak_ditemukan");
-  if (TULIS.has(req.method) && !(url.pathname === "/api/statistik" ? asalSama(req, url) : url.pathname === "/api/daftar/midtrans/notifikasi" || csrfSah(req, url))) return gagal("dilarang");
+  if (TULIS.has(req.method) && !(["/api/statistik", "/api/trafik"].includes(url.pathname) ? asalSama(req, url) : url.pathname === "/api/daftar/midtrans/notifikasi" || csrfSah(req, url))) return gagal("dilarang");
   const { sesi, akun } = await muatSesi(req, env);
   if (!akun && !API_PUBLIK.has(url.pathname) && !API_KTA_PUBLIK.test(url.pathname)) return gagal("belum_masuk", 401, PRIVAT);
   if (akun?.wajib_ganti && !BOLEH_WAJIB_GANTI.has(url.pathname)) return gagal("dilarang");
@@ -370,13 +404,15 @@ export default {
     return res;
   },
   async scheduled(ev, env, ctx) {
-    ctx?.waitUntil?.(hak.sistem.sapu(env).catch((e) => console.error("sapu", e?.message)));
-    ctx?.waitUntil?.(hak.sapuGagalMasuk(env));
-    ctx?.waitUntil?.(perbaruiRentang(env).catch((e) => console.error("rentang-ip", e?.message)));
-    ctx?.waitUntil?.(catatStatusRegulasi(env).then((h) => console.log("regulasi-status", JSON.stringify(h))).catch((e) => console.error("regulasi-status", e?.message)));
-    ctx?.waitUntil?.(perbaruiSosmed(env).then((h) => console.log("sosmed", JSON.stringify(h))).catch((e) => console.error("sosmed", e?.message)));
+    // B73: tiap tugas dicatat (mulai, lama, berhasil atau gagal); galat satu tugas tidak menghentikan yang lain.
+    const tugas = (nama, fn) => ctx?.waitUntil?.(catatTugas(env, nama, fn));
+    tugas("sapu", async () => { await hak.sistem.sapu(env); });
+    tugas("sapu-gagal-masuk", () => hak.sapuGagalMasuk(env));
+    tugas("rentang-ip", async () => { await perbaruiRentang(env); });
+    tugas("regulasi-status", () => catatStatusRegulasi(env));
+    tugas("sosmed", () => perbaruiSosmed(env));
     // F65-215, 216: hanya MENGANTREKAN pengingat dan MERAKIT draf buletin (Senin). Tidak ada pengiriman surel di sini (K19).
-    ctx?.waitUntil?.(jalankanPengingat(env).then((h) => console.log("pengingat", JSON.stringify(h))).catch((e) => console.error("pengingat", e?.message)));
-    ctx?.waitUntil?.(buletinTerjadwal(env).then((h) => console.log("buletin", JSON.stringify(h))).catch((e) => console.error("buletin", e?.message)));
+    tugas("pengingat", () => jalankanPengingat(env));
+    tugas("buletin", () => buletinTerjadwal(env));
   },
 };

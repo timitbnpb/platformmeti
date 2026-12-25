@@ -9,13 +9,13 @@ import { legendaHtml } from "/info_hijau.js";
 import { perProvinsi, perKelas } from "/inv_jalur_hitung.js";
 import { exHtml, cariHtml, pilihHtml, hapusHtml, hitungHtml, sumberHtml, pasangUrutTabel } from "/inti/komponen.js";
 import { hlHtml, kabar } from "/inti/aksi_ex.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { BOBOT, KELAS_UKURAN, AMBANG } from "/inti/investasi_rumus.js";
 import { KOMP, N, pct, rpkwh, usd, hipPil, pilTek, pilTahap, pilTingkat, skorHtml, lokasiHtml, pemilikHtml } from "/investasi_umum.js";
 import { lembarHtml, cetakHtml, bandingHtml } from "/investasi_lembar.js";
 
 const $ = (id) => document.getElementById(id);
-const PER = 12, MAKS_BANDING = 3;
+const PER = perLayar(12), MAKS_BANDING = 3;
 const S = { q: "", tek: "", prov: "", ukuran: "", skor: "", uk: "skor", hal: 1, banding: [] };
 let D, CTX, isi;
 
@@ -87,13 +87,13 @@ function daftar() {
 const tunda = () => nanti(daftar);
 
 /* ---------- kerangka ---------- */
-const opsiTek = () => [["", t("iv.f.semua_tek"), "tek:surya"], ...["surya", "hidro", "bayu", "panas-bumi", "bioenergi"].filter((k) => D.baris.some((b) => b.tek === k)).map((k) => [k, t("pj.tek." + k), "tek:" + k, D.baris.filter((b) => b.tek === k).length])];
+const opsiTek = () => [["", t("iv.f.tek"), "tek:surya"], ...["surya", "hidro", "bayu", "panas-bumi", "bioenergi"].filter((k) => D.baris.some((b) => b.tek === k)).map((k) => [k, t("pj.tek." + k), "tek:" + k, D.baris.filter((b) => b.tek === k).length])];
 const opsiProv = () => {
   const m = new Map(D.baris.map((b) => [b.prov_kode, b.prov]));
-  return [["", t("iv.f.semua_prov"), "peta"], ...[...m].sort((a, z) => a[1].localeCompare(z[1], "id")).map(([k, n]) => [k, n, "prov:" + k, D.baris.filter((b) => b.prov_kode === k).length])];
+  return [["", t("iv.f.prov"), "peta"], ...[...m].sort((a, z) => a[1].localeCompare(z[1], "id")).map(([k, n]) => [k, n, "prov:" + k, D.baris.filter((b) => b.prov_kode === k).length])];
 };
-const opsiUkuran = () => [["", t("iv.f.semua_ukuran"), "petir"], ...KELAS_UKURAN.map(([k]) => [k, t("iv.uk." + k), "petir", D.baris.filter((b) => b.ukuran === k).length])];
-const opsiSkor = () => [["", t("iv.f.semua_skor"), "grafik"], ...["t", "s", "r"].map((k) => [k, t("iv.sk." + k, { a: AMBANG.tinggi, b: AMBANG.sedang }), "grafik", D.baris.filter((b) => b.tingkat === k).length])];
+const opsiUkuran = () => [["", t("iv.f.ukuran"), "petir"], ...KELAS_UKURAN.map(([k]) => [k, t("iv.uk." + k), "petir", D.baris.filter((b) => b.ukuran === k).length])];
+const opsiSkor = () => [["", t("iv.f.skor"), "grafik"], ...["t", "s", "r"].map((k) => [k, t("iv.sk." + k, { a: AMBANG.tinggi, b: AMBANG.sedang }), "grafik", D.baris.filter((b) => b.tingkat === k).length])];
 const opsiUrut = () => Object.keys(URUT).map((k) => [k, t("iv.urut." + k), "tabel"]);
 
 function kerangka() {

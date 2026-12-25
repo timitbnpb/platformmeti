@@ -1,0 +1,106 @@
+/* Kerangka modul energi (/inti/modul.js): kepala ringkas, tab satu baris, lalu blok bersama: angka, daftar, isu, pemain, grafik, kaki sumber.
+   Aturan khusus satu modul tetap di CSS modulnya dan dimuat sesudah berkas ini, jadi menang. */
+/* kepala ringkas: judul, satu kalimat, tiga sampai empat angka sebaris */
+.jm-kh.jm-md-kepala{grid-template-columns:minmax(0,1fr);gap:12px;margin:12px 0;padding:14px 16px}
+.jm-kh.jm-md-kepala .jm-kh-teks{position:relative;gap:4px}
+.jm-kh.jm-md-kepala h1{font-size:var(--t-h2);line-height:var(--lh-judul);text-wrap:balance}
+.jm-kh.jm-md-kepala .jm-kh-lead{max-width:none;font-size:var(--t-kecil);line-height:var(--lh-rapat);text-wrap:pretty}
+.jm-kh.jm-md-kepala .jm-kh-ey{min-height:24px;padding-right:96px}
+.jm-kh.jm-md-kepala .jm-pres-kh{display:flex;position:absolute;top:-2px;right:0;margin:0;gap:6px;flex-wrap:nowrap}
+.jm-kh.jm-md-kepala .jm-pres-tb{min-height:32px;min-width:40px;padding:0 10px;justify-content:center}
+.jm-kh.jm-md-kepala .jm-pres-tb span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.jm-kh.jm-md-kepala .jm-kh-ubin{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))!important;margin:0}
+.jm-kh.jm-md-kepala .jm-kh-ub{position:relative;display:flex;flex-direction:column;gap:2px;padding:8px 10px;box-shadow:none}
+.jm-kh.jm-md-kepala .jm-kpi-ik{display:none}
+.jm-kh.jm-md-kepala .jm-kh-angka{flex-wrap:wrap;white-space:normal;column-gap:4px}
+.jm-kh.jm-md-kepala .jm-kh-angka b{font-size:var(--t-h2);line-height:var(--lh-judul);white-space:nowrap}
+.jm-kh.jm-md-kepala .jm-kh-angka span{font-size:var(--t-kecil)}
+.jm-kh.jm-md-kepala .jm-kh-lbl{font-size:var(--t-kecil);line-height:var(--lh-rapat);white-space:normal!important;overflow:visible;text-overflow:clip}
+.jm-kh.jm-md-kepala .rg3-ub-bukti{margin-top:auto;padding-top:2px}
+@media (min-width:768px){.jm-kh.jm-md-kepala .jm-kh-ubin{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media (min-width:1000px){.jm-kh.jm-md-kepala{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;padding:14px 20px}}
+
+/* tab: satu baris, melebar penuh bila muat, digeser bila tidak (id menang atas penegak tab di jm.css) */
+#jmdTab{display:flex!important;flex-wrap:nowrap;gap:4px;margin:0 0 16px;padding:4px;overflow-x:auto!important;scrollbar-width:thin;overscroll-behavior-x:contain;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg)}
+#jmdTab>button{flex:1 0 auto;width:auto!important;min-height:var(--target);margin:0;padding:0 14px;justify-content:center;white-space:nowrap!important;border:0;border-radius:var(--r-sm)}
+#jmdTab>button[aria-selected="true"]{background:var(--brand);color:var(--on-brand)}
+.jm-md-panel[hidden]{display:none}
+.jm-md-panel>.jm-ex+.jm-ex{margin-top:16px}
+.jm-md-panel .rg3-kisi>.rg3-kartu:only-child{grid-column:1/-1}
+
+/* blok bersama */
+.jm-md-sumber{display:inline-flex}
+.jm-md-angka{margin:0;font:700 var(--t-h2)/var(--lh-rapat) var(--display);color:var(--head)}
+.jm-md-angka b{font:700 var(--t-angka)/var(--lh-rapat) var(--display);color:var(--head);overflow-wrap:anywhere}
+.jm-md-angka span{color:var(--ink2);font-size:var(--t-kecil)}
+.jm-md-ubin{align-content:start}
+.jm-md-baris{display:inline-flex;align-items:center;gap:8px}
+.jm-md-daftar{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.jm-md-daftar li{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.jm-md-daftar .jm-ik{flex:none;margin-top:2px;color:var(--accent)}
+.jm-md-daftar p{margin:0 0 6px}
+.jm-md-st-ok{--wc:var(--ok)}
+.jm-md-st-info{--wc:var(--info)}
+.jm-md-st-warn{--wc:var(--warn)}
+.jm-md-st-bad{--wc:var(--bad)}
+.jm-md-st-x{--wc:var(--ink2)}
+.jm-md-it-tinggi{--wc:var(--bad)}
+.jm-md-it-sedang{--wc:var(--warn)}
+.jm-md-it-rendah{--wc:var(--ok)}
+.jm-md-isu-ik{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:var(--r-sm);background:color-mix(in srgb,var(--wc,var(--info)) 14%,var(--card));color:var(--wc,var(--info))}
+.jm-md-isu{display:grid;gap:8px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:var(--r);background:var(--card)}
+.jm-md-pin-g{background:var(--data5)}
+.jm-md-pin-l{background:var(--isi-data)}
+.jm-md-tl{list-style:none;margin:0;padding:0;display:grid;gap:12px;border-left:2px solid var(--line);padding-left:16px}
+.jm-md-tl-i{position:relative;display:grid;gap:6px;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
+.jm-md-tl-i::before{content:"";position:absolute;left:-24px;top:20px;width:12px;height:12px;border-radius:var(--r-pil);background:var(--brand);border:2px solid var(--card)}
+.jm-md-tl-i p{margin:0}
+.jm-md-tl-t{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.jm-md-angka small{font:600 var(--t-kecil)/1 var(--font);color:var(--ink2)}
+.jm-md-kaki{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:var(--t-kecil);color:var(--ink2)}
+.jm-md-sem-ok{--wc:var(--ok)}
+.jm-md-sem-info{--wc:var(--info)}
+.jm-md-sem-warn{--wc:var(--warn)}
+.jm-md-sem-bad{--wc:var(--bad)}
+.jm-md-sem-x{--wc:var(--ink2)}
+.jm-md-pin-beroperasi{background:var(--ok)}
+.jm-md-pin-konstruksi{background:var(--info)}
+.jm-md-pin-izin{background:var(--data5)}
+.jm-md-pin-rencana{background:var(--warn)}
+.jm-md-pin-ditunda{background:var(--ink2)}
+.jm-md-pin-tidak-diketahui{background:var(--ink2)}
+.jm-md-keterangan{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:8px 16px}
+.jm-md-leg{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-kecil);background:none!important;color:var(--ink2)}
+.jm-md-leg .jm-ik{padding:3px;box-sizing:content-box;border-radius:50%;color:var(--on-accent)}
+.jm-md-leg.jm-md-pin-beroperasi .jm-ik{background:var(--ok)}
+.jm-md-leg.jm-md-pin-konstruksi .jm-ik{background:var(--info)}
+.jm-md-leg.jm-md-pin-izin .jm-ik{background:var(--data5)}
+.jm-md-leg.jm-md-pin-rencana .jm-ik{background:var(--warn)}
+.jm-md-leg.jm-md-pin-ditunda .jm-ik{background:var(--ink2)}
+.jm-md-pin{display:grid;place-items:center;color:var(--on-accent)}
+.jm-md-mini{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:var(--t-kecil)}
+.jm-md-pemain-kisi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.jm-md-pemain{display:grid;gap:12px;align-content:start;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
+.jm-md-pemain-k{display:flex;align-items:center;gap:12px}
+.jm-md-pemain-k h3{margin:0 0 4px;font:700 var(--t-h3)/var(--lh-rapat) var(--display)}
+.jm-md-ang{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}
+.jm-md-ang div{padding:8px 12px;border-radius:var(--r-sm);background:var(--soft-hijau)}
+.jm-md-ang dt{font-size:var(--t-kecil);color:var(--ink2)}
+.jm-md-ang dd{margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head)}
+.jm-md-proyek{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:var(--t-kecil)}
+.jm-md-proyek li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.jm-md-proyek li>span:first-child{min-width:0;overflow-wrap:anywhere}
+.jm-md-proyek li>span:last-child{display:inline-flex;align-items:center;gap:6px;flex:none}
+.jm-md-isu-daftar{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.jm-md-isu p{margin:0}
+.jm-md-isu-k{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.jm-md-isu-k>span{display:inline-flex;flex-wrap:wrap;gap:6px}
+.jm-md-isu-b{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;font-size:var(--t-kecil);color:var(--ink2)}
+.jm-md-isu-b>span:first-child{display:inline-flex;align-items:center;gap:6px}
+.jm-md-lokasi{display:flex;align-items:center;gap:6px;margin:0;font-size:var(--t-kecil);color:var(--ink2)}
+.jm-md-kisi .rg3-kartu{height:100%}
+.jm-md-kisi .jm-bantu{display:flex;flex-wrap:wrap;gap:4px 16px}
+.jm-md-kisi .rg3-kartu>:is(button,.jm-pil,.jm-bukti,[class*="bukti"]){justify-self:start}
+@media (max-width:899px){.jm-md-pemain-kisi{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.jm-md-ang{grid-template-columns:minmax(0,1fr)}}
+.jm-kh.jm-md-kepala .jm-kh-lbl span:first-child{white-space:normal;overflow:visible}

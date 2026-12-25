@@ -36,7 +36,7 @@ export async function bukaPeta(el, pasang, { pusat = [118, -2.4], zoom = 3.9, bo
   const gaya = () => "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron");
   const polos = () => ({ version: 8, sources: {}, glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf", layers: [{ id: "latar", type: "background", paint: { "background-color": token("--soft-hijau") } }] });
   const ada = await fetch(gaya()).then((r) => r.ok).catch(() => false);
-  const peta = new maplibregl.Map({ container: el, style: ada ? gaya() : polos(), ...(bounds ? { bounds, fitBoundsOptions: { padding } } : { center: pusat, zoom }), minZoom: 3, maxZoom: maksZoom, dragRotate: false, pitchWithRotate: false, attributionControl: false });
+  const peta = new maplibregl.Map({ container: el, style: ada ? gaya() : polos(), ...(bounds ? { bounds, fitBoundsOptions: { padding } } : { center: pusat, zoom }), minZoom: 2, maxZoom: maksZoom, dragRotate: false, pitchWithRotate: false, attributionControl: false });
   peta.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: "© OpenStreetMap (ODbL)" }), "bottom-right");
   peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), kontrol);
   peta.on("style.load", () => pasang(peta));

@@ -158,8 +158,8 @@ test("admin: daftar berpaginasi + filter, rincian, lihat bukti dari R2, terima/t
 
 test("setujui: akun anggota menunggu + tautan aktivasi sekali pakai + jejak; lunas = tanpa tanda; kedua kali 409", async () => {
   const r = await panggil(`/api/admin/pendaftaran/${id}/setujui`, "POST", "pengurus", { catatan: "oke" });
-  assert.equal(r.status, 200); assert.match(r.tautan_aktivasi, /\/aktivasi\?token=[0-9a-f]{64}$/);
-  const tk = r.tautan_aktivasi.split("token=")[1];
+  assert.equal(r.status, 200); assert.match(r.tautan_aktivasi, /\/aktivasi#t=[0-9a-f]{64}$/);
+  const tk = r.tautan_aktivasi.split("#t=")[1];
   const a = await E.DB.prepare("SELECT * FROM akun WHERE surel = 'budi@contoh.id'").first();
   assert.equal(a.peran, "anggota"); assert.equal(a.status, "menunggu"); assert.equal(a.aktivasi_hash, await sha(tk)); assert.equal(a.sandi, null);
   const p = await E.DB.prepare("SELECT status, akun_id, tanpa_lunas FROM pendaftaran WHERE id = ?").bind(id).first();
@@ -218,6 +218,14 @@ test("Midtrans: tanpa secret 503 (tombol tidak tampil); webhook verifikasi SHA51
     assert.equal((await kirimNotif(notif())).status, 200);
     assert.equal((await E.DB.prepare("SELECT bayar FROM pendaftaran WHERE id = ?").bind(pid).first()).bayar, "lunas");
     assert.equal((await E.DB.prepare("SELECT status FROM pembayaran_online WHERE order_id = ?").bind(order).first()).status, "lunas");
+    // surel sudah terdaftar: tautan bayar terlihat sama, dan uang yang masuk tetap punya jejak untuk admin (sekali saja)
+    const g = await daftar({ surel: "online@contoh.id" });
+    assert.equal((await panggil("/api/daftar/bayar-online", "POST", null, { token: g.token }, { ip: "203.0.113.77" })).status, 200);
+    const orderG = JSON.parse(dikirim.o.body).transaction_details.order_id;
+    assert.equal(await E.DB.prepare("SELECT 1 FROM pembayaran_online WHERE order_id = ?").bind(orderG).first(), null);
+    assert.equal((await kirimNotif(notif({ order_id: orderG }))).status, 200);
+    assert.equal((await kirimNotif(notif({ order_id: orderG }))).status, 404, "notifikasi ulang tidak menggandakan jejak");
+    assert.equal((await E.DB.prepare("SELECT COUNT(*) n FROM jejak WHERE tabel = 'pembayaran_online' AND baris_id = ?").bind(orderG).first()).n, 1);
   } finally { globalThis.fetch = asli; delete E.MIDTRANS_SERVER_KEY; }
 });
 

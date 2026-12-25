@@ -3,7 +3,7 @@
    INP: chrome filter/ubin/urut berubah seketika; badan tabel digambar ulang lewat nanti(). */
 import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
 import { esc, nanti, debounce, ikon } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { sumberHtml, exHtml } from "/inti/komponen.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { PROV } from "/penerbit.js";
@@ -12,7 +12,7 @@ import { logoOrgSatu } from "/inti/logo_org.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { estPil } from "/inti/bukti.js";
 
-const BATAS = 15, UJUNG = "…", TAHUN = new Date().getFullYear();
+const BATAS = perLayar(15), UJUNG = "…", TAHUN = new Date().getFullYear();
 const TEKS = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "penyimpanan", "nuklir"];
 const GOL = [["a", "kalender"], ["b", "blokir"], ["c", "linimasa"]];
 const SIS = ["sum", "jmb", "kal", "smpnt"];

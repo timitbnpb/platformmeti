@@ -16,6 +16,48 @@ export const ALIAS = {
 
 export const kata = (s) => norm(s).split(" ").filter(Boolean);
 
+/* sinonim energi dua arah (B38): tiap anggota menemukan anggota lain, sebagai frasa utuh */
+export const SINONIM = [
+  ["plts", "surya", "panel surya", "solar panel", "solar", "fotovoltaik", "photovoltaic"],
+  ["pltb", "angin", "bayu", "wind"],
+  ["pltp", "panas bumi", "geothermal", "geotermal"],
+  ["plta", "hidro", "tenaga air", "pltm", "pltmh"],
+  ["ebt", "energi terbarukan", "renewable"],
+  ["baterai", "penyimpanan", "bess", "battery"],
+  ["cpo", "biodiesel", "minyak sawit"],
+  ["cod", "beroperasi"],
+  ["pltsa", "sampah energi", "waste to energy", "wte"],
+  ["nuklir", "pltn"],
+  ["hidrogen", "hydrogen"],
+  ["ev", "kendaraan listrik", "mobil listrik"],
+  ["bioenergi", "biomassa"],
+  ["pltu", "batubara", "batu bara"],
+];
+/* "solar" sebagai bahan bakar bukan surya */
+const BBM = new Set(["subsidi", "nonsubsidi", "bbm", "minyak", "bersubsidi"]);
+const SOLAR_BBM = /\b(solar (ber)?subsidi|solar nonsubsidi|bbm solar|minyak solar)\b/g;
+/* kata tanya yang tidak ikut dicari selama masih ada kata lain */
+const PENGISI = /^(berapa|apa|apakah|siapa|mana|yang|di|ke|dari|dan|untuk)$/;
+const inti = (qk) => { const a = qk.filter((w) => !PENGISI.test(w)); return a.length ? a : qk; };
+
+/* pecah kata kueri jadi satuan: frasa sinonim terpanjang jadi satu satuan beserta padanannya */
+export function satuan(qk) {
+  const out = [];
+  for (let i = 0; i < qk.length;) {
+    let kena = null;
+    for (const grup of SINONIM) for (const f of grup) {
+      const p = f.split(" ");
+      if (p.every((w, k) => qk[i + k] === w) && (!kena || p.length > kena.p.length)) kena = { p, f, grup };
+    }
+    if (kena && kena.f === "solar" && qk.some((w) => BBM.has(w))) kena = null;
+    if (kena) out.push({ q: kena.f, kata: kena.p, lain: kena.grup.filter((f) => f !== kena.f) });
+    else out.push({ q: qk[i], kata: [qk[i]], lain: [] });
+    i += kena ? kena.p.length : 1;
+  }
+  return out;
+}
+const adaFrasa = (teks, f) => ` ${f === "solar" ? teks.replace(SOLAR_BBM, "") : teks} `.includes(` ${f} `);
+
 /* teks pencarian satu butir: normalisasi + perluasan singkatan yang muncul di teks */
 export function jerami(...bagian) {
   const n = norm(bagian.filter(Boolean).join(" ")), tambah = [];
@@ -57,9 +99,11 @@ export function skor(qKata, hay, judulNorm = "", idf = null, avgdl = 12) {
   const kh = hay.split(" "), kj = judulNorm ? judulNorm.split(" ") : [];
   const K1 = 1.2, B = 0.5, dl = kh.length;
   let s = 0;
-  for (const q of qKata) {
-    const ekspansi = ALIAS[q] ? ALIAS[q].split(" ")[0] : null;
-    let mj = cocokKata(q, kj), mh = cocokKata(q, kh);
+  for (const u of satuan(qKata)) {
+    const q = u.q, ekspansi = ALIAS[q] ? ALIAS[q].split(" ")[0] : null;
+    let mj = Math.min(...u.kata.map((w) => cocokKata(w, kj))), mh = Math.min(...u.kata.map((w) => cocokKata(w, kh)));
+    if (mj < 0.8 && u.lain.some((f) => adaFrasa(judulNorm, f))) mj = 0.8;
+    if (mh < 0.8 && u.lain.some((f) => adaFrasa(hay, f))) mh = 0.8;
     if (!mj && !mh && ekspansi && hay.includes(ALIAS[q])) mh = 0.5;
     const m = Math.max(mj * 3, mh);
     if (!m) return 0;
@@ -73,13 +117,13 @@ export function skor(qKata, hay, judulNorm = "", idf = null, avgdl = 12) {
 
 /* kembalikan maks `per` butir per grup, terurut skor lalu judul terpendek */
 export function cari(indeks, q, per = 6) {
-  const qk = kata(q), keluar = new Map();
+  const qk = inti(kata(q)), keluar = new Map();
   if (!qk.length) return keluar;
   // idf per kata kueri: df = banyak butir yang kata/awalan-nya cocok; log((N - df + .5)/(df + .5) + 1)
-  const N = indeks.length || 1, df = Object.fromEntries(qk.map((k) => [k, 0]));
+  const us = satuan(qk), N = indeks.length || 1, df = Object.fromEntries(us.map((u) => [u.q, 0]));
   let tot = 0;
-  for (const it of indeks) { tot += it.h.length; for (const k of qk) if (it.h.includes(k)) df[k]++; }
-  const idf = Object.fromEntries(qk.map((k) => [k, Math.log((N - df[k] + 0.5) / (df[k] + 0.5) + 1)]));
+  for (const it of indeks) { tot += it.h.length; for (const u of us) if (it.h.includes(u.q) || u.lain.some((f) => it.h.includes(f))) df[u.q]++; }
+  const idf = Object.fromEntries(us.map((u) => [u.q, Math.log((N - df[u.q] + 0.5) / (df[u.q] + 0.5) + 1)]));
   const avgdl = Math.max(4, tot / N / 6.5);
   for (const it of indeks) {
     const s = skor(qk, it.h, it.j, idf, avgdl) * (BOBOT_JENIS[it.g] ?? 1);
@@ -105,6 +149,34 @@ export function saranKetik(indeks, q, n = 5) {
     if (w !== qn && !/ \d+$/.test(w)) hit.set(w, (hit.get(w) || 0) + 1);   // lanjutan berupa angka saja ("plts 100") bukan saran yang berguna
   }
   return [...hit].sort((x, y) => y[1] - x[1] || x[0].length - y[0].length || x[0].localeCompare(y[0])).slice(0, n).map((x) => x[0]);
+}
+
+/* jarak edit (Levenshtein), berhenti bila sudah melewati batas */
+function jarak(a, b, batas) {
+  if (Math.abs(a.length - b.length) > batas) return batas + 1;
+  let p = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const n = [i];
+    for (let j = 1; j <= b.length; j++) n[j] = Math.min(n[j - 1] + 1, p[j] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (Math.min(...n) > batas) return batas + 1;
+    p = n;
+  }
+  return p[b.length];
+}
+/* ejaan terdekat (B41): tiap kata kueri yang tidak ada di judul mana pun diganti kata judul paling dekat dan paling sering. "" = tidak ada saran. */
+export function saranEjaan(indeks, q) {
+  const kamus = new Map();
+  for (const it of indeks) for (const w of (it.j || "").split(" ")) if (w.length > 2) kamus.set(w, (kamus.get(w) || 0) + 1);
+  let ubah = false;
+  const hasil = kata(q).map((w) => {
+    if (kamus.has(w) || w.length < 4 || /^\d+$/.test(w)) return w;
+    const batas = w.length >= 6 ? 2 : 1;
+    let best = w, bj = batas + 1, bn = 0;
+    for (const [c, n] of kamus) { const d = jarak(w, c, batas); if (d <= batas && (d < bj || (d === bj && n > bn))) { best = c; bj = d; bn = n; } }
+    if (best !== w) ubah = true;
+    return best;
+  });
+  return ubah ? hasil.join(" ") : "";
 }
 
 /* sorot: bungkus awalan kata yang cocok dengan <mark>; teks di-escape lebih dulu */

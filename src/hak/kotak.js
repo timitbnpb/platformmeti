@@ -13,22 +13,39 @@ const KOTAK = {
   gantisurel: "SELECT CAST(g.id AS TEXT) AS id, a.nama AS judul, NULL AS ref, g.surel_baru AS sub, g.dibuat, g.status FROM ganti_surel g JOIN akun a ON a.id = g.akun_id WHERE g.status = 'baru'",
   pendaftaran: "SELECT CAST(id AS TEXT) AS id, nama AS judul, NULL AS ref, jenis AS sub, dibuat, status FROM pendaftaran WHERE status = 'menunggu'",
   lowongan: "SELECT CAST(id AS TEXT) AS id, judul, 'organisasi:' || organisasi_id AS ref, organisasi_nama AS sub, dibuat, status FROM lowongan WHERE status = 'menunggu'",
+  setoran: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, penerbit AS sub, dibuat, status FROM setoran WHERE status = 'menunggu'",
+  halaman: "SELECT CAST(id AS TEXT) AS id, ref AS judul, jenis || ':' || ref AS ref, jenis AS sub, COALESCE(dikirim_pada, diubah) AS dibuat, status FROM halaman_draf WHERE status = 'menunggu'",
+  surat: "SELECT CAST(id AS TEXT) AS id, alasan AS judul, NULL AS ref, NULL AS sub, dibuat, status FROM surat_lapor WHERE status = 'baru'",
+  diskusi: "SELECT CAST(k.id AS TEXT) AS id, substr(k.isi, 1, 120) AS judul, NULL AS ref, k.jenis AS sub, MIN(l.dibuat) AS dibuat, 'baru' AS status FROM diskusi_lapor l JOIN diskusi_komentar k ON k.id = l.komentar_id WHERE l.selesai = 0 AND k.dihapus = 0 GROUP BY k.id",
+  suara: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, jenis AS sub, dibuat, status FROM suara_acara WHERE status = 'draf'",
+  bayar_acara: "SELECT CAST(b.id AS TEXT) AS id, b.event_id AS judul, NULL AS ref, a.nama AS sub, b.dibuat, b.status FROM acara_bayar b JOIN akun a ON a.id = b.akun_id WHERE b.status = 'baru'",
+  pokja: "SELECT a.pokja_id || ':' || a.akun_id AS id, k.nama AS judul, NULL AS ref, p.nama AS sub, a.dibuat, a.status FROM pokja_anggota a JOIN pokja p ON p.id = a.pokja_id JOIN akun k ON k.id = a.akun_id WHERE a.status = 'minta'",
+  sertifikat: "SELECT CAST(s.id AS TEXT) AS id, s.nama AS judul, NULL AS ref, a.nama AS sub, s.dibuat, s.status FROM dir_sertifikat s JOIN akun a ON a.id = s.akun_id WHERE s.status = 'belum'",
+  saran: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, topik AS sub, dibuat, status FROM saran WHERE status = 'baru'",
+  eventusul: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, organisasi_nama AS sub, COALESCE(dikirim_pada, diubah) AS dibuat, status FROM event_usul WHERE status = 'menunggu'",
 };
 export const KOTAK_JENIS = [...Object.keys(KOTAK), "statis"];
 const KOTAK_BATAS = 300;
 const RE_BUTIR = /^[A-Za-z0-9_.:\/-]{1,120}$/;
 
+// Hanya hitungan, untuk lencana sidebar admin: satu baca per jenis, tanpa isi baris.
+const sqlUntuk = (jenis, dasar, akun) => (jenis === "gantisurel" && akun.peran !== "super" ? dasar + " AND a.peran <> 'super'" : dasar); // pengajuan super hanya untuk super
+export async function kotakHitung(env, akun) {
+  gerbangAdm(akun);
+  const n = await Promise.all(Object.entries(KOTAK).map(async ([jenis, dasar]) => [jenis, (await tanpaTabel(() => env.DB.prepare(`SELECT COUNT(*) AS n FROM (${sqlUntuk(jenis, dasar, akun)})`).first(), true))?.n ?? 0]));
+  return { hitung: Object.fromEntries(n) };
+}
 export async function kotakAdmin(env, akun) {
   gerbangAdm(akun);
   const per = await Promise.all(Object.entries(KOTAK).map(async ([jenis, dasar]) => {
-    const sql = jenis === "gantisurel" && akun.peran !== "super" ? dasar + " AND a.peran <> 'super'" : dasar; // pengajuan super hanya untuk super
+    const sql = sqlUntuk(jenis, dasar, akun);
     const [b, c] = (await tanpaTabel(() => env.DB.batch([
       env.DB.prepare(`SELECT * FROM (${sql}) ORDER BY dibuat ASC LIMIT ${KOTAK_BATAS}`),
       env.DB.prepare(`SELECT COUNT(*) AS n FROM (${sql})`),
     ]), true)) ?? [{ results: [] }, { results: [{ n: 0 }] }];
     return { jenis, baris: b.results.map((r) => ({ ...r, jenis })), n: c.results[0].n };
   }));
-  const tugas = (await tanpaTabel(async () => (await env.DB.prepare("SELECT t.jenis, t.butir, t.akun_id, a.nama FROM kotak_tugas t JOIN akun a ON a.id = t.akun_id").all()).results)) ?? [];
+  const tugas = (await tanpaTabel(async () => (await env.DB.prepare("SELECT t.jenis, t.butir, t.akun_id, a.nama FROM kotak_tugas t JOIN akun a ON a.id = t.akun_id").all()).results, true)) ?? [];
   return {
     saya: akun.id,
     hitung: Object.fromEntries(per.map((x) => [x.jenis, x.n])),

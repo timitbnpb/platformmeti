@@ -196,3 +196,4 @@ body:has(.met-tata){overflow-x:clip}
 @media (max-width:999px){.met-ar{grid-template-columns:repeat(2,minmax(0,1fr))}.met-ar-k,.met-ar-k:nth-child(n+4){grid-column:auto}.met-ar-k:last-child{grid-column:1/-1}.met-toc ol{grid-template-columns:none}}
 @media (max-width:639px){.met-ar{grid-template-columns:minmax(0,1fr)}.met-ar-k:last-child{grid-column:auto}}
 .met-kutip{margin-top:16px}
+@media (max-width:767px){.met-isi #semua-w>:not(.met-aktif){display:none!important}}

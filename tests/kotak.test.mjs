@@ -28,19 +28,33 @@ test("hak: tamu 401, anggota/pengurus/kurator 403 di tiga rute kotak", async () 
   }
 });
 
+const NOL = Object.fromEntries(["koreksi", "portal", "surel", "gantisurel", "pendaftaran", "lowongan", "setoran", "halaman", "surat", "diskusi", "suara", "bayar_acara", "sertifikat", "pokja", "saran", "eventusul"].map((k) => [k, 0]));
 test("kotak: kosong, lalu butir nyata dari semua tabel antrean dengan hitungan tepat", async () => {
   const nol = await panggil("/api/admin/kotak", "GET", "admin");
   assert.equal(nol.status, 200);
-  assert.deepEqual(nol.hitung, { koreksi: 0, portal: 0, surel: 0, gantisurel: 0, pendaftaran: 0, lowongan: 0 });
+  assert.deepEqual(nol.hitung, NOL);
   await E.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan) VALUES ('organisasi', 'meti', 'situs', 'https://a.id', 'pindah')").run();
   await E.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, status, diputus_pada, diputus_oleh) VALUES ('proyek', 'x1', 'nama', 'B', 'a', 'tolak', 1, ?)").bind(id.admin).run();
   await E.DB.prepare("INSERT INTO org_klaim (akun_id, organisasi_id) VALUES (?, 'meti')").bind(id.anggota).run();
   await E.DB.prepare("INSERT INTO surel_minta (akun_id, nama_lokal, alasan, organisasi) VALUES (?, 'budi.s', 'perlu', 'METI')").bind(id.anggota).run();
   await E.DB.prepare("INSERT INTO pendaftaran (token_hash, jenis, nama, surel, hp, setuju_pdp) VALUES (?, 'individu', 'Calon Satu', 'c1@uji.test', '0811111111', 1)").bind("9".repeat(64)).run();
   await E.DB.prepare("INSERT INTO lowongan (akun_id, organisasi_id, organisasi_nama, judul, teknologi, jenjang, tautan) VALUES (?, 'meti', 'METI', 'Teknisi surya', 'surya', 'pemula', 'https://k.example/1')").bind(id.anggota).run();
+  const isi = (sql, ...v) => E.DB.prepare(sql).bind(...v).run();
+  await isi("INSERT INTO setoran (akun_id, judul, jenis, topik, tahun, penerbit, uraian, kunci, tipe, ukuran, hak, berbagi) VALUES (?, 'Kajian surya', 'kajian', 'surya', 2026, 'Uji', 'uraian cukup panjang', 'setoran/uji-1', 'pdf', 10, 1, 'semua')", id.anggota);
+  await isi("INSERT INTO halaman_draf (jenis, ref, isi, status, dikirim_pada) VALUES ('organisasi', 'meti', '{}', 'menunggu', 5)");
+  await isi("INSERT INTO suara_acara (jenis, judul, uraian, pemilih, mulai, selesai, dibuat_oleh) VALUES ('jajak', 'Jajak uji', 'uraian cukup panjang', 'akun', 1, 99999, ?)", id.admin);
+  await isi("INSERT INTO saran (akun_id, jenis, topik, judul, isi) VALUES (?, 'saran', 'fitur', 'Saran uji', 'isi yang cukup panjang')", id.anggota);
+  await isi("INSERT INTO acara_bayar (event_id, akun_id, jumlah, kunci, tipe) VALUES ('ev1', ?, 1000, 'acara/uji', 'image/png')", id.anggota);
+  await isi("INSERT INTO dir_sertifikat (akun_id, nama, penerbit, nomor) VALUES (?, 'Sertifikat uji', 'LSP', '1')", id.anggota);
+  await isi("INSERT INTO pokja (id, nama, uraian, bidang, dibuat_oleh) VALUES (1, 'Pokja uji', 'uraian cukup panjang', 'umum', ?)", id.admin);
+  await isi("INSERT INTO pokja_anggota (pokja_id, akun_id) VALUES (1, ?)", id.anggota);
+  await isi("INSERT INTO event_usul (slug, akun_id, judul, jenis, tanggal, akhir, mode, lokasi, uraian) VALUES ('u-event-uji-1', ?, 'Event uji', 'seminar', '2099-01-01', '2099-01-01', 'tatap_muka', 'Jakarta', 'uraian cukup panjang')", id.anggota);
+  await isi("UPDATE event_usul SET status = 'menunggu'");
+  const cepat = await panggil("/api/admin/kotak?hitung=1", "GET", "admin");
   const r = await panggil("/api/admin/kotak", "GET", "super");
-  assert.deepEqual(r.hitung, { koreksi: 1, portal: 1, surel: 1, gantisurel: 0, pendaftaran: 1, lowongan: 1 }, "koreksi yang sudah diputus tidak ikut");
-  assert.equal(r.butir.length, 5); assert.equal(r.saya, id.super);
+  assert.deepEqual(cepat.hitung, r.hitung, "lencana sidebar sama dengan isi kotak");
+  assert.deepEqual(r.hitung, { ...NOL, koreksi: 1, portal: 1, surel: 1, pendaftaran: 1, lowongan: 1, setoran: 1, halaman: 1, suara: 1, saran: 1, bayar_acara: 1, sertifikat: 1, pokja: 1, eventusul: 1 }, "koreksi yang sudah diputus tidak ikut");
+  assert.equal(r.butir.length, 13); assert.equal(r.saya, id.super);
   const k = r.butir.find((b) => b.jenis === "koreksi");
   assert.equal(k.ref, "organisasi:meti"); assert.equal(k.judul, "situs"); assert.ok(k.dibuat > 0);
   assert.equal(r.butir.find((b) => b.jenis === "portal").sub, "klaim");

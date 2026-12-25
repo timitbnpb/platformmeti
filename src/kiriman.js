@@ -237,6 +237,7 @@ export const rute = {
   "POST /api/event/:id/stan": async (req, env, ctx, p) => {
     const akun = perlu(p);
     if (!RE_SLUG.test(p.params.id)) return gagal("tidak_ditemukan");
+    if (p.params.id.startsWith("u-") && !(await hak.eventUsulLihat(env, akun, p.params.id))?.length) return gagal("tidak_ditemukan"); // event buatan anggota yang bukan untuk akun ini
     const d = periksaStan(await bacaBody(req, 4096));
     const atur = await hak.baca(env, akun, "event_atur", { where: { event_id: p.params.id } });
     if (!atur?.length) return gagal("tidak_ditemukan");

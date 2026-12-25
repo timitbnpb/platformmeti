@@ -4,7 +4,8 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
 import { t, ada, angka, tanggal, bahasa, bahasaData } from "/i18n.js";
-import { navLokal, pasangLokal } from "/inti/paginasi.js";
+import { navLokal, pasangLokal, perLayar } from "/inti/paginasi.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, sumberHtml, pilihHtml, cariHtml, hapusHtml, hitungHtml, unduhRegHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -25,7 +26,7 @@ const IK_KEL = { regulator: "regulasi", pelaksana: "proyek", pengembang: "rantai
 const IK_ISU = { regulasi: "regulasi", lahan: "peta", pendanaan: "kartu", teknis: "analisis", sosial: "orang", tarif: "tabel" };
 const BOBOT = { tinggi: 0, sedang: 1, rendah: 2 };
 const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", dibatalkan: "--bad", "tidak-diketahui": "--ink2" };
-const BATAS_PROYEK = 20;
+const BATAS_PROYEK = perLayar(20);
 const segmen = decodeURIComponent(location.pathname.split("/").filter(Boolean)[1] || "");
 const HARI_INI = new Date().toISOString().slice(0, 10);
 let D, PSN = null, NAS = null;
@@ -88,7 +89,7 @@ function gambarIndeks() {
   ].filter(Boolean));
   $("ubin").style.gridTemplateColumns = "repeat(2, minmax(0, 1fr))"; /* 4 ubin = 2x2, tanpa ubin yatim */
   const cacah = (k) => semua.filter((g) => g.tahap === k).length;
-  const saring = `<div class="jm-saring" role="group" aria-label="${esc(t("pg.f.grup"))}">${cariHtml({ id: "pgQ", label: t("pg.cari") })}${pilihHtml({ id: "pgT", ikon: "status", label: t("pg.f.tahap"), opsi: [["", t("pg.f.semua")], ...TAHAP.map((k) => [k, t("pg.tahap." + k), "st:" + ST_IK[k], cacah(k)])] })}${hapusHtml({ id: "pgHapus", label: t("jm.kosong.reset") })}${hitungHtml({ id: "pgHitung", teks: "" })}</div>`;
+  const saring = `<div class="jm-saring" role="group" aria-label="${esc(t("pg.f.grup"))}">${cariHtml({ id: "pgQ", label: t("pg.cari") })}${pilihHtml({ id: "pgT", ikon: "status", label: t("pg.f.tahap"), opsi: [["", t("pg.f.tahap")], ...TAHAP.map((k) => [k, t("pg.tahap." + k), "st:" + ST_IK[k], cacah(k)])] })}${hapusHtml({ id: "pgHapus", label: t("jm.kosong.reset") })}${hitungHtml({ id: "pgHitung", teks: "" })}</div>`;
   $("pgIsi").innerHTML = statusHtml() + exHtml({
     id: "pgDaftar", ikon: "proyek", topik: t("pg.s.daftar.ey"), judulHtml: hlHtml("pg.s.daftar.j", num(semua.length), { tinggi: num(nBerat) }), subHtml: esc(t("pg.s.daftar.sub")),
     aksiHtml: aksiHtml({}), isiHtml: `${saring}<div class="jm-pk-grid" id="pgGrid"></div>`,
@@ -100,6 +101,7 @@ function gambarIndeks() {
     nanti(() => import("/psn.js").then(() => { if (location.hash.startsWith("#psn")) $("psn").scrollIntoView(); }).catch(() => { $("psnIsi").innerHTML = galatHtml("jaringan"); $("psnIsi").querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload()); }));
   } else $("psn").remove();
   const q = $("pgQ"), tp = $("pgT"), hapus = $("pgHapus"), hitung = $("pgHitung");
+  ringkasPonsel({ buka: 2, per: 6, daftar: "#pgGrid" });
   const isi = () => {
     const kata = norm(q.value.trim());
     const f = semua.filter((g) => (!tp.value || g.tahap === tp.value) && (!kata || norm(`${L(g.nama)} ${L(g.ringkasan)}`).includes(kata)));
@@ -319,7 +321,7 @@ function bukaPeta(g) {
     if (!el.isConnected) return;
     const b = new maplibregl.LngLatBounds();
     for (const p of pts) b.extend([p.lng, p.lat]);
-    peta = new maplibregl.Map({ container: el, style: gaya(), bounds: b, fitBoundsOptions: { padding: { top: 100, bottom: 48, left: 40, right: 40 }, maxZoom: 9 }, minZoom: 3, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
+    peta = new maplibregl.Map({ container: el, style: gaya(), bounds: b, fitBoundsOptions: { padding: { top: 100, bottom: 48, left: 40, right: 40 }, maxZoom: 9 }, minZoom: 2, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     peta.on("style.load", () => {
       rapikan(peta);

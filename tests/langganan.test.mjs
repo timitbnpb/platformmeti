@@ -29,12 +29,12 @@ before(async () => {
 });
 after(async () => { await tutup?.(); });
 
-test("tamu boleh membuka /langganan, asetnya, dan /berhenti; halaman lain tetap 302 ke masuk", async () => {
-  for (const j of ["/langganan", "/langganan.js", "/langganan.css", "/berhenti?t=" + "a".repeat(64), "/i18n.js"]) {
+test("tamu boleh membuka beranda publik (E-02), /langganan, asetnya, dan /berhenti; halaman lain tetap 302 ke masuk", async () => {
+  for (const j of ["/", "/langganan", "/langganan.js", "/langganan.css", "/berhenti?t=" + "a".repeat(64), "/i18n.js"]) {
     const r = await res(j, "GET", null);
     assert.equal(r.status, 200, j);
   }
-  for (const j of ["/", "/direktori", "/proyek", "/berita", "/admin", "/tentang"]) {
+  for (const j of ["/direktori", "/proyek", "/berita", "/admin", "/tentang"]) {
     const r = await res(j, "GET", null);
     assert.equal(r.status, 302, j);
     assert.match(r.headers.get("location"), /^\/masuk\?ke=/);

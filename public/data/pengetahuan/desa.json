@@ -1,0 +1,2001 @@
+{
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "desa",
+  "nama": {
+    "id": "Pemerintah Daerah dan Komunitas Desa",
+    "en": "Local Governments and Village Communities",
+    "zh": "地方政府与村庄社区"
+  },
+  "tema": [
+    {
+      "k": "lembaga",
+      "nama": {
+        "id": "Kelembagaan dan musyawarah",
+        "en": "Institutions and deliberation",
+        "zh": "组织与议事"
+      }
+    },
+    {
+      "k": "uang",
+      "nama": {
+        "id": "Iuran dan keuangan",
+        "en": "Fees and finance",
+        "zh": "收费与财务"
+      }
+    },
+    {
+      "k": "teknis",
+      "nama": {
+        "id": "Teknis dan perawatan",
+        "en": "Technical and upkeep",
+        "zh": "技术与维护"
+      }
+    },
+    {
+      "k": "produktif",
+      "nama": {
+        "id": "Usaha produktif",
+        "en": "Productive uses",
+        "zh": "生产性用电"
+      }
+    },
+    {
+      "k": "dana",
+      "nama": {
+        "id": "Sumber pendanaan",
+        "en": "Funding sources",
+        "zh": "资金来源"
+      }
+    },
+    {
+      "k": "daerah",
+      "nama": {
+        "id": "Peran pemerintah daerah",
+        "en": "Local government roles",
+        "zh": "地方政府职责"
+      }
+    },
+    {
+      "k": "catat",
+      "nama": {
+        "id": "Perencanaan dan pencatatan",
+        "en": "Planning and records",
+        "zh": "规划与记录"
+      }
+    }
+  ],
+  "butir": [
+    {
+      "n": 1,
+      "k": "kelembagaan-bumdes-kdkmp",
+      "tema": "lembaga",
+      "judul": {
+        "id": "BUMDes dan Koperasi Desa Merah Putih sebagai pengelola",
+        "en": "BUMDes and Merah Putih village co-ops as operators",
+        "zh": "村企业(BUMDes)与红白村合作社作为运营者"
+      },
+      "isi": {
+        "id": "BUMDes (badan usaha milik desa) dan koperasi boleh mengelola usaha listrik desa. Koperasi Desa atau Kelurahan Merah Putih (KDKMP) juga bisa menjadi pengelola, pemilik aset, atau mitra PLTS desa. Sebelum membangun, sepakati lewat musyawarah desa siapa pemilik aset, lalu periksa izin yang sesuai dengan kapasitas pembangkit.",
+        "en": "BUMDes (village-owned enterprises) and co-operatives may run village power businesses. A Koperasi Desa/Kelurahan Merah Putih (KDKMP, government-backed village co-op) can also manage, own or partner in a village solar plant. Before building, agree at a village meeting who owns the assets, then check the permit that matches the plant size.",
+        "zh": "BUMDes(村属企业)和合作社可以经营村级电力业务。KDKMP(政府推动的村级红白合作社)也可担任村级光伏的管理者、资产所有者或合作伙伴。建设前应经村民大会议定资产归属,并核实与装机容量相应的许可。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "UU 30/2009 tentang Ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/38767",
+          "tanggal": "2009"
+        },
+        {
+          "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+          "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+          "tanggal": "2021-02-02"
+        },
+        {
+          "nama": "Diberitakan Investortrust: tiga model pengelolaan PLTS desa menurut IESR",
+          "url": "https://investortrust.id/business/104842/iesr-ungkap-tiga-model-pengelolaan-plts-untuk-desa-indonesia",
+          "tanggal": "2026-05-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Desa energi dan koperasi",
+            "en": "Village energy and co-ops",
+            "zh": "能源村与合作社"
+          },
+          "href": "/desa-energi"
+        },
+        {
+          "label": {
+            "id": "Basis regulasi energi",
+            "en": "Energy regulation database",
+            "zh": "能源法规库"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "k": "tiga-model-iesr",
+      "tema": "lembaga",
+      "judul": {
+        "id": "Tiga model pengelolaan PLTS desa menurut IESR",
+        "en": "Three village solar models from IESR",
+        "zh": "IESR提出的三种村级光伏运营模式"
+      },
+      "isi": {
+        "id": "IESR memetakan tiga model. Pertama, koperasi mengelola layanan listrik, aset milik pihak ketiga. Kedua, koperasi memiliki panel dan baterai. Ketiga, koperasi menjual layanan energi, cocok bagi desa tanpa jaringan PLN dengan usaha produktif. Model pertama cocok bila pengurus masih baru.",
+        "en": "IESR maps three models. First, the co-op runs the electricity service while a third party owns the assets. Second, the co-op owns the panels and battery. Third, the co-op sells energy as a service, suited to off-grid villages with productive loads. The first model fits a new management team.",
+        "zh": "IESR提出三种模式:一是合作社经营供电服务,资产归第三方;二是合作社拥有光伏板和储能电池;三是合作社以能源服务方式供能,适合有生产性负荷的无电网村庄。管理团队经验不足时适合第一种。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Diberitakan Investortrust: tiga model pengelolaan PLTS desa menurut IESR",
+          "url": "https://investortrust.id/business/104842/iesr-ungkap-tiga-model-pengelolaan-plts-untuk-desa-indonesia",
+          "tanggal": "2026-05-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        },
+        {
+          "label": {
+            "id": "Desa energi dan koperasi",
+            "en": "Village energy and co-ops",
+            "zh": "能源村与合作社"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "k": "iuran-berbasis-biaya",
+      "tema": "uang",
+      "judul": {
+        "id": "Iuran warga dihitung dari biaya operasi dan perawatan",
+        "en": "Set fees from operating and upkeep costs",
+        "zh": "按运行维护成本设定电费"
+      },
+      "isi": {
+        "id": "Iuran harus menutup gaji operator, perawatan, penggantian baterai dan inverter, serta cadangan kerusakan. Hitung biaya tahunan, bagi per sambungan, lalu umumkan rinciannya kepada warga. Sebagai contoh, di Talang Aro warga membayar Rp15.000 per bulan, sedangkan Karangtengah membayar Rp500 per kWh. Angka contoh ini bukan patokan untuk desa Anda.",
+        "en": "Fees must cover operator pay, maintenance, battery and inverter replacement and a repair reserve. Work out yearly costs, split them per connection and publish the breakdown. For example, Talang Aro households pay Rp15,000 a month while Karangtengah charges Rp500 per kWh. These examples are not a benchmark for your village.",
+        "zh": "电费应覆盖操作员工资、维护、电池与逆变器更换以及维修储备。先算年度成本,按户分摊,并向村民公开明细。例如Talang Aro村每户每月15,000印尼盾,Karangtengah村每度500印尼盾。这些案例不是您所在村庄的定价标准。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: berdaulat energi surya dari Dusun Talang Aro",
+          "url": "https://mongabay.co.id/2023/02/21/berdaulat-energi-surya-dari-dusun-talang-aro/",
+          "tanggal": "2023-02-21"
+        },
+        {
+          "nama": "Mongabay Indonesia: Karangtengah mandiri energi dari aliran sungai",
+          "url": "https://mongabay.co.id/2022/08/26/cerita-masyarakat-karangtengah-mandiri-energi-dari-aliran-sungai/",
+          "tanggal": "2022-08-26"
+        },
+        {
+          "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+          "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+          "tanggal": "2021-02-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        },
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "k": "pembinaan-operator-lokal",
+      "tema": "teknis",
+      "judul": {
+        "id": "Latih operator desa sejak awal",
+        "en": "Train local operators from the start",
+        "zh": "从一开始就培训本地操作员"
+      },
+      "isi": {
+        "id": "Banyak pembangkit hibah berhenti karena tidak ada yang merawat. Di Gajah Makmur, pengisian air aki tidak tertangani dan tanggung jawabnya tidak jelas. Minta pelatihan teknisi warga, buku perawatan, dan daftar pemasok suku cadang sebagai syarat serah terima.",
+        "en": "Many granted plants stop because nobody maintains them. At Gajah Makmur, battery water top-ups were not handled and responsibility was unclear. Require training for village technicians, a maintenance manual and a spare parts supplier list as handover conditions.",
+        "zh": "许多捐建电站因无人维护而停运。例如Gajah Makmur村蓄电池补水无人处理,责任归属不清。应把培训村级技术员、维护手册和备件供应商名单列为移交条件。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+          "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+          "tanggal": "2020-10-03"
+        },
+        {
+          "nama": "Mongabay Indonesia: Muara Enggelam, desa percontohan PLTS komunal",
+          "url": "https://mongabay.co.id/2023/08/16/muara-enggelam-desa-role-model-plts-komunal-di-kalimantan-timur/",
+          "tanggal": "2023-08-16"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        },
+        {
+          "label": {
+            "id": "Kerja dan pelatihan",
+            "en": "Jobs and training",
+            "zh": "就业与培训"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "k": "rekening-terpisah",
+      "tema": "uang",
+      "judul": {
+        "id": "Pisahkan uang listrik dari kas desa",
+        "en": "Keep electricity money separate",
+        "zh": "电费收入与村财政分账"
+      },
+      "isi": {
+        "id": "Buat rekening dan buku kas khusus untuk unit listrik, terpisah dari kas umum desa. Sisihkan dana penggantian baterai tiap bulan dan laporkan saldonya di musyawarah desa.",
+        "en": "Open a separate bank account and cash book for the electricity unit, apart from the village general fund. Set money aside every month for battery replacement and report the balance at the village meeting.",
+        "zh": "为供电单元单独开设账户和现金账，与村级一般资金分开。每月提存电池更换资金，并在村民大会上通报余额。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "k": "musyawarah-desa",
+      "tema": "lembaga",
+      "judul": {
+        "id": "Putuskan lokasi, sambungan, dan tarif di Musdes",
+        "en": "Decide site, connections and tariff at the village meeting",
+        "zh": "在村民大会决定选址、接户与电价"
+      },
+      "isi": {
+        "id": "Sepakati lokasi instalasi, pembagian sambungan rumah, pemilik aset, dan struktur tarif di Musyawarah Desa (Musdes). Catat keputusannya dalam berita acara. Bila memakai Dana Desa, usulan juga harus disepakati di Musdes.",
+        "en": "Agree the site, household connections, asset owner and tariff structure at the Musyawarah Desa (village deliberation meeting) and record it in minutes. Proposals funded by Dana Desa (village funds) must also be agreed there.",
+        "zh": "在村民大会(Musyawarah Desa)议定选址、接户分配、资产归属和电价结构,并写入会议记录。使用村级基金(Dana Desa)的项目也须经大会通过。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        },
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "k": "status-lahan",
+      "tema": "teknis",
+      "judul": {
+        "id": "Pastikan status lahan sebelum membangun",
+        "en": "Secure land status before building",
+        "zh": "开工前确认土地权属"
+      },
+      "isi": {
+        "id": "Siapkan dokumen hibah atau sewa jangka panjang untuk lahan rumah pembangkit, saluran air PLTMH, dan susunan panel, atas nama desa atau BUMDes. Tanyakan ke dinas kehutanan apakah lahan masuk kawasan hutan dan persetujuan apa yang perlu diurus. Lampirkan dokumennya pada proposal.",
+        "en": "Prepare a grant deed or long-term lease, in the name of the village or BUMDes (village-owned enterprise), for the powerhouse land, the micro-hydro water channel and the panel array. Ask the forestry office whether the land lies in a forest area and which approval is needed. Attach the documents to your proposal.",
+        "zh": "为电站机房、微水电引水渠和光伏阵列用地备好赠与或长期租赁文件，以村或BUMDes（村办企业）名义签订。向林业部门确认土地是否位于林区以及需要办理何种审批，并将文件附在申请书中。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Licensing",
+            "zh": "许可办理"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": "koperasi-energi-shu",
+      "tema": "uang",
+      "judul": {
+        "id": "Koperasi energi dan pembagian SHU",
+        "en": "Energy co-ops and surplus sharing",
+        "zh": "能源合作社与盈余分配"
+      },
+      "isi": {
+        "id": "Bila listrik dikelola koperasi desa, sisa hasil usaha (SHU) sesudah dana cadangan dapat dibagikan kepada anggota sesuai jasa usahanya, berdasarkan keputusan Rapat Anggota. Sisihkan dulu biaya perawatan dan cadangan penggantian baterai sebelum menghitung SHU.",
+        "en": "If a village co-op runs the power service, the sisa hasil usaha (SHU, annual surplus) left after reserves can go to members in proportion to their transactions, as the members' meeting decides. Set aside maintenance and battery reserves before calculating it.",
+        "zh": "如由村合作社经营供电,扣除储备金后的盈余(SHU)可依社员大会决议按交易贡献分配给社员。计算盈余前应先提取维护费与电池更换储备。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "UU 25/1992 tentang Perkoperasian, Pasal 45",
+          "url": "https://peraturan.bpk.go.id/Details/46650/uu-no-25-tahun-1992",
+          "tanggal": "1992"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Desa energi dan koperasi",
+            "en": "Village energy and co-ops",
+            "zh": "能源村与合作社"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "k": "adart-sop",
+      "tema": "lembaga",
+      "judul": {
+        "id": "Tulis AD/ART dan SOP pengelolaan",
+        "en": "Write bylaws and operating procedures",
+        "zh": "制定章程与操作规程"
+      },
+      "isi": {
+        "id": "Atur batas daya per rumah, cara menangani tunggakan, jadwal pemeriksaan, siapa yang boleh memutus sambungan, dan cara mengadu. Sahkan lewat peraturan desa atau keputusan pengurus. Di Muara Enggelam, PLTS komunal dikelola BUMDes lewat peraturan desa dengan retribusi bulanan dan masih menyala setelah delapan tahun beroperasi, menurut liputan Agustus 2023.",
+        "en": "Set household power limits, arrears handling, inspection schedule, who may disconnect and how to complain, then adopt it by village regulation or board decision. In Muara Enggelam, a BUMDes-run solar plant under a village regulation and monthly levy was still working after eight years, as reported in August 2023.",
+        "zh": "规定每户用电功率上限、欠费处理、巡检排班、停电权限和投诉办法,并以村规或理事会决议通过。Muara Enggelam村的社区光伏由BUMDes依村规管理、按月收费,据2023年8月报道,运行八年后仍在供电。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: Muara Enggelam, desa percontohan PLTS komunal",
+          "url": "https://mongabay.co.id/2023/08/16/muara-enggelam-desa-role-model-plts-komunal-di-kalimantan-timur/",
+          "tanggal": "2023-08-16"
+        },
+        {
+          "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+          "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+          "tanggal": "2021-02-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "k": "mitra-kampus-asosiasi",
+      "tema": "teknis",
+      "judul": {
+        "id": "Cari pendamping dari kampus atau asosiasi",
+        "en": "Find help from universities or associations",
+        "zh": "寻求高校或协会协助"
+      },
+      "isi": {
+        "id": "Ajukan pendampingan audit sistem ke program pengabdian masyarakat perguruan tinggi terdekat atau ke asosiasi energi terbarukan. Siapkan data beban dan foto lokasi. Tanyakan langsung ke METI apakah ada pengurus di provinsi Anda.",
+        "en": "Ask a nearby university community service programme or a renewable energy association for a system audit. Bring load data and site photos. Ask METI (Indonesian Renewable Energy Society) directly whether it has a chapter in your province.",
+        "zh": "可向附近高校的社区服务项目或可再生能源协会申请系统评估，并准备负荷数据和现场照片。所在省份是否有METI（印尼可再生能源协会）分会，请直接向METI查询。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "k": "subsidi-silang-rentan",
+      "tema": "uang",
+      "judul": {
+        "id": "Lindungi rumah tangga kurang mampu",
+        "en": "Protect low-income households",
+        "zh": "保护困难家庭"
+      },
+      "isi": {
+        "id": "Susun tarif bertingkat: usaha produktif dan rumah mampu membayar sedikit lebih tinggi agar keluarga miskin membayar lebih ringan. Di Gajah Makmur, warga sepakat keluarga kurang mampu membayar setengah harga. Sepakati kriteria penerima di Musdes dan tinjau tiap tahun. Jika sudah ada listrik PLN, cek juga bantuan BPBL.",
+        "en": "Use tiered fees: businesses and better-off homes pay a bit more so poor families pay less. In Gajah Makmur, residents agreed that poorer families pay half price. Agree eligibility at the village meeting and review yearly. Where PLN supplies power, also check the BPBL connection aid.",
+        "zh": "实行阶梯收费:生产性用户和富裕家庭稍多缴,让贫困家庭少缴。Gajah Makmur村民曾议定困难家庭按半价缴费。在村民大会议定资格标准并每年复核。已通PLN电网的地区还可查询BPBL接电补助。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+          "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+          "tanggal": "2020-10-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "k": "koordinasi-grid-pln",
+      "tema": "teknis",
+      "judul": {
+        "id": "Sinkronkan rencana dengan PLN sebelum membangun",
+        "en": "Coordinate with PLN before building",
+        "zh": "建设前与PLN对接"
+      },
+      "isi": {
+        "id": "Tanyakan ke PLN dan dinas ESDM kapan jaringan akan masuk. Bila jaringan datang, pembangkit desa bisa ditinggalkan: di Meratus, sebuah PLTMH yang menyala 12 tahun tidak terawat sesudah PLN tiba. Sepakati sejak awal apakah aset dipakai sebagai cadangan, disambung ke jaringan, atau dipindah.",
+        "en": "Ask PLN and the provincial energy office when the grid will arrive. When it does, village plants may be abandoned: in Meratus a micro-hydro that ran 12 years fell into disrepair after PLN arrived. Agree early whether assets become backup, connect to the grid or move.",
+        "zh": "向PLN和能源部门了解电网接入时间。电网一到,村级电站可能被弃用:Meratus地区一座运行12年的微水电在PLN接入后失修。应事先约定资产转作备用、并网还是迁移。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: upaya warga Meratus mandiri energi",
+          "url": "https://mongabay.co.id/2026/02/26/ketika-upaya-warga-meratus-mandiri-energi-minim-dukungan-pemerintah/",
+          "tanggal": "2026-02-26"
+        },
+        {
+          "nama": "UU 30/2009 tentang Ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/38767",
+          "tanggal": "2009"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Data akses listrik",
+            "en": "Electricity access data",
+            "zh": "用电普及数据"
+          },
+          "href": "/akses-energi"
+        },
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Licensing",
+            "zh": "许可办理"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "k": "bonus-produksi-panas-bumi",
+      "tema": "dana",
+      "judul": {
+        "id": "Bonus produksi panas bumi disetor ke kas daerah",
+        "en": "Geothermal production bonus goes to the regional treasury",
+        "zh": "地热生产分红缴入地方财政"
+      },
+      "isi": {
+        "id": "Bonus produksi dibayar pengusaha panas bumi ke rekening kas umum daerah penghasil, bukan langsung ke desa. Paling sedikit 50 persen diprioritaskan bagi masyarakat sekitar PLTP, dan kabupaten atau kota menetapkan kriteria desanya. Minta perbup atau perwali tentang pemanfaatannya lalu usulkan jalan tani atau sarana warga lewat Musdes.",
+        "en": "Geothermal developers pay the bonus into the producing region's treasury, not directly to villages. At least 50 percent is prioritised for communities around the plant, and the regency or city sets which villages qualify. Ask for the local regulation on its use and propose farm roads or public works through the village meeting.",
+        "zh": "地热企业将生产分红缴入产地地方金库,并非直接拨给村庄。至少50%优先用于电站周边社区,具体村庄范围由县市确定。可索取地方使用规定,并经村民大会提出农用道路或公共设施项目。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan memberi kesan desa mengalokasikan sendiri bonusnya. Dana masuk kas daerah dan pemerintah kabupaten atau kota yang mengatur.",
+        "en": "The material implied villages allocate the bonus themselves. It goes to the regional treasury and the regency or city sets the rules.",
+        "zh": "原材料让人以为由村庄自行分配。实际款项进入地方财政,由县市政府规定。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM: bonus produksi panas bumi untuk pengembangan masyarakat",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/panas-bumi-sumbang-bonus-produksi-hampir-rp1-triliun-untuk-pengembangan-masyarakat-",
+          "tanggal": "2024-09-05"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panas bumi",
+            "en": "Geothermal",
+            "zh": "地热"
+          },
+          "href": "/panas-bumi"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "k": "catat-penerima-jam-nyala",
+      "tema": "catat",
+      "judul": {
+        "id": "Catat jumlah rumah dan jam nyala",
+        "en": "Record households served and hours of supply",
+        "zh": "记录受益户数与供电时长"
+      },
+      "isi": {
+        "id": "Catat tiap bulan jumlah rumah tersambung, jam nyala per hari, pemadaman, dan biaya perbaikan. Data ini berguna saat meminta bantuan. Listrik sepanjang hari adalah sasaran yang baik, tetapi tidak semua sistem surya desa dirancang untuk itu.",
+        "en": "Every month, record the number of connected homes, hours of supply per day, outages and repair costs. The data helps when you ask for support. Round-the-clock power is a good goal, but not every village solar system is designed for it.",
+        "zh": "每月记录通电户数、每日供电时长、停电情况和维修费用。申请支持时这些数据很有用。全天供电是好目标，但并非所有村级光伏系统都按此设计。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Buku Panduan Pengoperasian dan Pemeliharaan PLTS Off-Grid, Ditjen EBTKE ESDM",
+          "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/buku-panduan-pengoperasian-dan-pemeliharaan-pembangkit-listrik-tenaga-surya-plts-off-grid",
+          "tanggal": "2018-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Data akses listrik",
+            "en": "Electricity access data",
+            "zh": "用电普及数据"
+          },
+          "href": "/akses-energi"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "k": "kemitraan-swasta-mikro",
+      "tema": "dana",
+      "judul": {
+        "id": "Kemitraan dengan investor untuk beban besar",
+        "en": "Investor partnership for larger loads",
+        "zh": "大负荷村庄与投资者合作"
+      },
+      "isi": {
+        "id": "Untuk desa berbeban besar, BUMDes dapat menyediakan lahan dan menagih iuran, sedangkan swasta membiayai dan merawat alat. Tulis kontrak yang jelas soal tarif, masa kerja sama, dan nasib aset di akhir. Periksa izin usaha penyediaan listrik yang dibutuhkan.",
+        "en": "In villages with large loads, a BUMDes can provide land and collect fees while a private firm pays for and maintains equipment. Write a clear contract on tariff, term and asset transfer at the end, and check which electricity business licence is needed.",
+        "zh": "负荷较大的村庄可由BUMDes提供土地并收费，由私企出资和维护设备。合同应写明电价、期限和到期资产归属，并核实所需的供电经营许可。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Licensing",
+            "zh": "许可办理"
+          },
+          "href": "/perizinan"
+        },
+        {
+          "label": {
+            "id": "Basis regulasi energi",
+            "en": "Energy regulation database",
+            "zh": "能源法规库"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "k": "dukungan-pemda-perpres112",
+      "tema": "daerah",
+      "judul": {
+        "id": "Pemda diminta mendukung izin, insentif, dan lahan",
+        "en": "Local governments support permits, incentives and land",
+        "zh": "地方政府应支持许可、优惠与用地"
+      },
+      "isi": {
+        "id": "Pasal 23 Perpres 112/2022 meminta pemerintah daerah memberi kemudahan perizinan, insentif, dan jaminan ketersediaan lahan sesuai peruntukan. Insentif itu berupa keringanan pajak bumi dan bangunan, khususnya untuk bidang usaha dan wilayah tertentu. Tanyakan ke dinas penanaman modal dan badan pendapatan daerah apa yang sudah diatur.",
+        "en": "Article 23 of Perpres 112/2022 (Presidential Regulation) asks regional governments to ease permits, give incentives and secure land consistent with spatial plans. The incentive is relief on land and building tax (PBB), mainly for certain sectors and areas. Ask your regional investment and revenue offices what is already in force.",
+        "zh": "第112/2022号总统条例第23条要求地方政府简化许可、给予优惠并按用地规划保障土地。优惠为土地与建筑物税(PBB)减免,主要针对特定行业和地区。可向地方投资与税务部门查询现行规定。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022, Pasal 23",
+          "url": "https://peraturan.go.id/files/Salinan+Perpres+Nomor+112+Tahun+2022.pdf",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Basis regulasi energi",
+            "en": "Energy regulation database",
+            "zh": "能源法规库"
+          },
+          "href": "/regulasi"
+        },
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Licensing",
+            "zh": "许可办理"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "k": "jaga-das-hulu",
+      "tema": "teknis",
+      "judul": {
+        "id": "Jaga hutan hulu agar PLTMH tetap berair",
+        "en": "Protect the upstream forest for micro-hydro",
+        "zh": "保护上游森林以维持微水电水量"
+      },
+      "isi": {
+        "id": "Debit PLTMH turun saat hutan daerah aliran sungai (DAS) rusak atau kemarau panjang. Catat debit tiap bulan, sepakati larangan menebang di hulu lewat peraturan desa, dan lindungi mata air. Di Tepal, debit sungai turun saat kemarau, sedangkan banjir membawa kayu dan lumpur yang menyumbat turbin.",
+        "en": "Micro-hydro flow drops when the watershed (DAS) forest is damaged or the dry season is long. Log flow monthly, ban upstream felling by village regulation and protect springs. In Tepal, river flow falls in the dry season, while floods carry wood and mud that clog the turbine.",
+        "zh": "流域(DAS)森林受损或旱季过长会使微水电流量下降。应每月记录流量,以村规禁止上游砍伐并保护水源。在Tepal村,旱季河水减少,洪水则带来木头和泥沙堵塞水轮机。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: jalan terjal Desa Tepal wujudkan kemandirian energi",
+          "url": "https://mongabay.co.id/2026/04/02/jalan-terjal-desa-tepal-wujudkan-kemandirian-energi/",
+          "tanggal": "2026-04-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tenaga air",
+            "en": "Hydropower",
+            "zh": "水电"
+          },
+          "href": "/hidro"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "k": "cold-storage",
+      "tema": "produktif",
+      "judul": {
+        "id": "Cold storage untuk ikan dan hasil tani",
+        "en": "Cold storage for fish and farm produce",
+        "zh": "渔获与农产品冷库"
+      },
+      "isi": {
+        "id": "Listrik terbarukan bisa menyalakan cold storage koperasi, tetapi alat ini perlu listrik sepanjang hari. Siapkan baterai, penyimpan dingin, atau sumber cadangan. Permendesa PDT 11/2026 mencontohkan mesin pembuat es dari air laut untuk Dana Desa, tetapi tidak menyebut cold storage; tanyakan dulu ke pendamping desa. Hitung volume hasil tiap musim dan pendapatan dari jasa simpan sebelum membeli.",
+        "en": "Renewable power can run a co-op cold store, but it needs electricity all day, so plan batteries, thermal storage or backup. Permendesa PDT 11/2026 lists seawater ice makers as a Dana Desa example but does not name cold storage, so ask your village facilitator first. Estimate seasonal volume and storage fee income before buying.",
+        "zh": "可再生电力可供合作社冷库使用,但冷库需全天用电,应配电池、蓄冷或备用电源。Permendesa PDT 11/2026将海水制冰机列为村级基金示例,但未提及冷库,请先咨询村级协理员。购置前估算各季货量和仓储收入。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Aturan Dana Desa tidak menyebut cold storage. Kebutuhan baterai, penyimpan dingin, atau cadangan adalah saran teknis.",
+        "en": "The Dana Desa rule does not name cold storage. The battery, thermal storage or backup need is technical advice.",
+        "zh": "村级基金规定未提及冷库。配电池、蓄冷或备用电源属技术建议。"
+      },
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        },
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "k": "pompa-irigasi-surya",
+      "tema": "produktif",
+      "judul": {
+        "id": "Pompa irigasi tenaga surya",
+        "en": "Solar irrigation pumps",
+        "zh": "光伏灌溉泵"
+      },
+      "isi": {
+        "id": "Pompa surya bekerja siang hari dan airnya bisa ditampung, sehingga cocok mengganti pompa diesel. Hitung liter solar yang dihemat, debit yang dibutuhkan, dan tinggi angkat air. Irigasi berskala desa termasuk contoh kegiatan yang dapat diprioritaskan Dana Desa.",
+        "en": "Solar pumps run by day and water can be stored, so they suit replacing diesel pumps. Estimate diesel saved, required flow and lift height. Village-scale irrigation is an example activity that Dana Desa can prioritise.",
+        "zh": "光伏水泵白天运行、水可蓄存,适合替代柴油泵。应估算节油量、所需流量和扬程。村级灌溉是村级基金可优先支持的活动之一。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        },
+        {
+          "label": {
+            "id": "Air dan energi",
+            "en": "Water and energy",
+            "zh": "水与能源"
+          },
+          "href": "/air-energi"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "k": "penggilingan-padi",
+      "tema": "produktif",
+      "judul": {
+        "id": "Penggilingan padi dan pengolahan hasil",
+        "en": "Rice milling and crop processing",
+        "zh": "碾米与农产加工"
+      },
+      "isi": {
+        "id": "Daya kecil dapat menggerakkan penggilingan, pengering, atau mesin pakan. Catat daya mesin dan lonjakan saat motor menyala, karena pembangkit dan inverter harus sanggup arus awal. Teknologi tepat guna seperti penggilingan padi disebut dalam aturan Dana Desa.",
+        "en": "Small power supplies can drive rice mills, dryers or feed machines. Note motor ratings and start-up surge, because the plant and inverter must handle it. Appropriate technology such as rice mills is named in Dana Desa rules.",
+        "zh": "小型电源可带动碾米机、烘干机或饲料机。记录电机功率和启动冲击电流,电站和逆变器须能承受。碾米等适用技术在村级基金规定中有提及。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        },
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "k": "booster-panas-bumi",
+      "tema": "produktif",
+      "judul": {
+        "id": "Booster tanaman dari endapan panas bumi",
+        "en": "Crop booster from geothermal deposits",
+        "zh": "地热沉积物制作作物促生剂"
+      },
+      "isi": {
+        "id": "Peneliti UGM bersama PT Pertamina Geothermal Energy membuat booster cair bernama Katrili dari endapan silika panas bumi Lahendong dan mengujinya pada tanaman di Minahasa. Ini produk riset, belum berarti siap dipakai di desa Anda. Tanyakan ke penelitinya soal ketersediaan dan izin edar.",
+        "en": "UGM researchers with PT Pertamina Geothermal Energy made a liquid booster called Katrili from Lahendong geothermal silica and tested it on crops in Minahasa. It is research output, not necessarily ready for your village; ask the team about supply and marketing permits.",
+        "zh": "加查马达大学与PT Pertamina Geothermal Energy用Lahendong地热硅沉积物制成液体促生剂Katrili,并在Minahasa试验。这是研究成果,未必可直接用于您的村庄,请向团队了解供应与登记许可。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Universitas Gadjah Mada: inovasi geotermal bantu panen raya di Minahasa",
+          "url": "https://ugm.ac.id/id/berita/inovasi-geotermal-ugm-bantu-panen-raya-di-minahasa/",
+          "tanggal": "2025-05-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panas bumi",
+            "en": "Geothermal",
+            "zh": "地热"
+          },
+          "href": "/panas-bumi"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "k": "klinik-logistik-desa",
+      "tema": "produktif",
+      "judul": {
+        "id": "Listrik andal untuk klinik dan kantor koperasi",
+        "en": "Reliable power for clinics and co-op offices",
+        "zh": "保障诊所与合作社办公用电"
+      },
+      "isi": {
+        "id": "Pisahkan beban yang tidak boleh padam, seperti lemari vaksin, alat klinik, dan server kasir, lalu beri cadangan baterai. Susun daftar daya dan jam pakai tiap alat. Tentukan siapa yang membayar listrik fasilitas umum. Serahkan pemasangannya kepada tenaga listrik bersertifikat.",
+        "en": "Separate loads that must not fail, such as vaccine fridges, clinic equipment and the cashier system, and give them battery backup. List each device's power and hours, and decide who pays for public facility power. Leave the installation to certified electrical workers.",
+        "zh": "把不能断电的负荷（疫苗冰箱、诊疗设备、收银系统）单独供电并配备电池。列出各设备功率和使用时长，并明确公共设施电费由谁承担。安装工作应交由持证电工完成。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "k": "wisata-desa",
+      "tema": "produktif",
+      "judul": {
+        "id": "Lampu surya dan homestay untuk wisata desa",
+        "en": "Solar lights and homestays for village tourism",
+        "zh": "光伏路灯与民宿助力乡村旅游"
+      },
+      "isi": {
+        "id": "Lampu jalan surya dan homestay berlistrik bersih bisa menambah nyaman pengunjung. Hitung dulu biaya perawatan lampu dan baterai, lalu masukkan dalam tarif atau retribusi wisata. Jangan berharap wisata ramai hanya karena ada panel.",
+        "en": "Solar street lights and cleanly powered homestays can make visits more comfortable. Budget lamp and battery upkeep in the visitor fee first, and do not expect tourism just because there are panels.",
+        "zh": "光伏路灯和清洁供电的民宿可提升游客体验。先把灯具与电池维护费计入门票或收费中，也不要指望装了光伏板游客自然就来。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "k": "biogas-ternak",
+      "tema": "produktif",
+      "judul": {
+        "id": "Biogas komunal dari kotoran ternak",
+        "en": "Communal biogas from livestock manure",
+        "zh": "牲畜粪便社区沼气"
+      },
+      "isi": {
+        "id": "Kotoran ternak bisa jadi gas masak. Pastikan jumlah ternak cukup dan stabil, ada air, dan ada yang mengisi serta merawat digester. Di Samirono, seorang warga kembali memakai LPG setelah sapinya berkurang, biogas komunalnya berhenti, dan kompornya rusak; pada 2021 biogas di desa itu masih dipakai 152 keluarga. Dana Desa dapat dipakai untuk instalasi biogas dari limbah peternakan.",
+        "en": "Manure can become cooking gas. Make sure there are enough and steady animals, water and someone to feed and maintain the digester. In Samirono, one resident went back to LPG after selling cattle, when the communal digester stopped and the stove broke; in 2021 biogas there still served 152 families. Dana Desa may fund biogas units using livestock waste.",
+        "zh": "牲畜粪便可制成炊事燃气。需确保存栏量充足稳定、有水源,并有人投料维护沼气池。在Samirono村,一位村民因牛只减少、社区沼气停用、炉具损坏而重新使用液化气;2021年该村仍有152户使用沼气。村级基金可用于利用畜禽废弃物的沼气装置。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Dana Desa untuk biogas tidak dibatasi pada desa yang belum berlistrik; Permendesa mencantumkannya dalam pemanfaatan energi terbarukan.",
+        "en": "Dana Desa for biogas is not limited to villages without power; the regulation lists it under renewable energy use.",
+        "zh": "村级基金支持沼气不限于未通电村庄;条例将其列入可再生能源利用。"
+      },
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        },
+        {
+          "nama": "Mongabay Indonesia: warga Samirono beralih ke biogas dan gas rawa",
+          "url": "https://www.mongabay.co.id/2022/08/12/cerita-warga-samirono-bantar-beralih-ke-biogas-dan-gas-rawa/",
+          "tanggal": "2022-08-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Bioenergi",
+            "en": "Bioenergy",
+            "zh": "生物能源"
+          },
+          "href": "/bioenergi"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "k": "limbah-perkebunan-biomassa",
+      "tema": "produktif",
+      "judul": {
+        "id": "Limbah perkebunan untuk biomassa",
+        "en": "Plantation residue for biomass",
+        "zh": "种植园废弃物用于生物质能"
+      },
+      "isi": {
+        "id": "Desa penghasil sekam, cangkang sawit, atau tongkol jagung bisa menjajaki pasokan biomassa. Hitung tonase per bulan, jarak angkut, kadar air, dan calon pembeli sebelum membeli alat. Pastikan tidak ada pemakaian lain yang lebih penting, misalnya pakan atau pupuk.",
+        "en": "Villages with rice husk, palm shells or corn cobs can explore biomass supply. Estimate monthly tonnage, haul distance, moisture and buyers before buying equipment, and check that feed or fertiliser uses are not more important.",
+        "zh": "有稻壳、棕榈壳或玉米芯的村庄可探索生物质供应。购置设备前估算月产量、运距、含水率和买家，并确认饲料或肥料等用途是否更重要。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Bioenergi",
+            "en": "Bioenergy",
+            "zh": "生物能源"
+          },
+          "href": "/bioenergi"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "k": "beban-siang",
+      "tema": "produktif",
+      "judul": {
+        "id": "Arahkan pemakaian besar ke siang hari",
+        "en": "Shift heavy loads to daytime",
+        "zh": "大功率用电安排在白天"
+      },
+      "isi": {
+        "id": "Jalankan bengkel, penggilingan, dan pompa saat matahari terik. Beban siang tidak perlu disimpan di baterai, sehingga kebutuhan baterai dan biayanya lebih kecil. Buat jadwal pakai bersama antar pelaku usaha.",
+        "en": "Run workshops, mills and pumps when the sun is strong. Daytime use needs no battery storage, so the battery and its cost can be smaller. Agree a shared usage schedule among businesses.",
+        "zh": "让修理铺、碾米机和水泵在日照强时运行。白天直接用电无需电池储存，可减小电池容量和成本。商户之间应商定用电时间表。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        },
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "k": "spklu-desa",
+      "tema": "produktif",
+      "judul": {
+        "id": "Pengisian kendaraan listrik di desa wisata",
+        "en": "EV charging in tourism villages",
+        "zh": "旅游村电动车充电"
+      },
+      "isi": {
+        "id": "Titik pengisian kecil bisa menjadi pendapatan tambahan hanya bila ada kendaraan listrik yang lewat dan daya pembangkit tersisa. Survei lalu lintas dulu dan tanyakan izin usaha pengisian ke dinas ESDM atau PLN. Jangan mengurangi listrik rumah demi pengisian.",
+        "en": "A small charger earns money only if electric vehicles pass by and there is spare generation. Survey traffic first and ask the energy office or PLN about charging business permits. Do not cut household supply to run it.",
+        "zh": "只有当有电动车经过且电站有富余电力时，小型充电点才能增收。先做车流调查，向能源部门或PLN咨询充电经营许可，不可挤占居民用电。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan kendaraan listrik",
+            "en": "Batteries and EVs",
+            "zh": "电池与电动车"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "k": "tambak-udang-plts",
+      "tema": "produktif",
+      "judul": {
+        "id": "Listrik surya dan baterai untuk tambak",
+        "en": "Solar and battery for fish and shrimp ponds",
+        "zh": "养殖塘的光伏加储能"
+      },
+      "isi": {
+        "id": "Aerasi tambak tetap berjalan malam hari, saat panel surya tidak menghasilkan listrik. Hitung daya dan jam pakai tiap kincir sebelum menentukan kapasitas baterai. Siapkan sumber cadangan dan alarm agar udang tidak mati saat listrik putus. Serahkan pemasangan listrik di dekat air kepada tenaga bersertifikat.",
+        "en": "Pond aerators keep running at night, when solar panels produce nothing. Work out the power and running hours of each paddle wheel before sizing the battery. Keep a backup source and an alarm so shrimp do not die when power fails. Leave electrical installation near water to certified workers.",
+        "zh": "养殖塘增氧机夜间仍需运行，而此时光伏板不发电。确定电池容量前，应先核算每台水车式增氧机的功率和运行时长。备好应急电源和报警装置，避免停电导致虾死亡。水边的电气安装应交由持证人员完成。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "k": "umkm-listrik-andal",
+      "tema": "produktif",
+      "judul": {
+        "id": "Listrik andal untuk UMKM desa",
+        "en": "Reliable power for village small businesses",
+        "zh": "稳定电力支持乡村小微企业"
+      },
+      "isi": {
+        "id": "Pasokan yang stabil membantu usaha olahan makanan, jahit, dan pemasaran produk unggulan. Tanyakan pelaku usaha jam dan alat yang mereka pakai, lalu masukkan dalam rencana daya. Pengelolaan energi terbarukan termasuk pengembangan produk unggulan desa dalam aturan Dana Desa.",
+        "en": "Stable supply helps food processing, tailoring and marketing of village products. Ask businesses what equipment they use and when, and include it in the power plan. Renewable energy management is part of village flagship product development under Dana Desa rules.",
+        "zh": "稳定供电有利于食品加工、缝纫和特色产品营销。向商户了解设备与用电时段并纳入供电规划。村级基金规定把可再生能源管理纳入村特色产品发展。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "k": "rencana-beban-produktif",
+      "tema": "catat",
+      "judul": {
+        "id": "Rencanakan beban produktif sejak desain",
+        "en": "Plan productive loads at design stage",
+        "zh": "设计阶段就规划生产负荷"
+      },
+      "isi": {
+        "id": "Jangan hanya merancang untuk lampu rumah. Daftar usaha yang akan dilayani pada tahun pertama beserta daya, jam, dan musimnya. Kapasitas yang menganggur membuat iuran mahal, sedangkan pemakaian melebihi kapasitas membuat sistem padam atau rusak. Di Laigoma, PLTS berhenti dan warga menduga inverternya hangus.",
+        "en": "Do not design only for lamps. List the businesses to be served in year one with their power, hours and seasons. Idle capacity raises fees, while overloading can trip or damage the system. In Laigoma the solar plant stopped and residents suspected a burnt inverter.",
+        "zh": "不能只按照明设计。列出第一年服务的经营户及功率、时段和季节。容量闲置会抬高电费,超载则可能使系统停机或损坏。Laigoma村光伏停运,村民怀疑逆变器烧毁。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Penyebab kerusakan di Laigoma adalah dugaan warga, bukan hasil pemeriksaan teknis. Bagian perencanaan beban adalah saran.",
+        "en": "The cause in Laigoma is what residents suspected, not a technical finding. The load planning part is advice.",
+        "zh": "Laigoma故障原因为村民推测,并非技术检测结论。负荷规划部分为建议。"
+      },
+      "sumber": [
+        {
+          "nama": "Mongabay Indonesia: PLTS di Halmahera Selatan perlu dirawat agar tidak rusak",
+          "url": "https://mongabay.co.id/2023/08/13/tidak-hanya-terpasang-plts-di-halmahera-selatan-perlu-dirawat-agar-tidak-rusak/",
+          "tanggal": "2023-08-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        },
+        {
+          "label": {
+            "id": "Desa energi dan koperasi",
+            "en": "Village energy and co-ops",
+            "zh": "能源村与合作社"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "k": "edukasi-hemat-daya",
+      "tema": "teknis",
+      "judul": {
+        "id": "Latih pelaku usaha memakai alat hemat listrik",
+        "en": "Train users on efficient equipment",
+        "zh": "培训经营户使用节能设备"
+      },
+      "isi": {
+        "id": "Ajarkan warga memilih alat berdaya efisien, menyalakan motor besar bergantian, dan tidak melebihi batas daya rumah. Peralatan inverter menurunkan lonjakan saat menyala. Tempel aturan pemakaian di balai desa.",
+        "en": "Teach people to choose efficient appliances, start large motors one at a time and respect household limits. Inverter-type equipment reduces start-up surges. Post the usage rules at the village hall.",
+        "zh": "指导村民选用节能电器，大电机错峰启动，不超过户用功率上限。变频设备可降低启动冲击。把用电规则张贴在村公所。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "k": "pangan-air-bersih",
+      "tema": "produktif",
+      "judul": {
+        "id": "Gabungkan listrik dengan pompa air bersih",
+        "en": "Pair power with clean water supply",
+        "zh": "供电与清洁用水结合"
+      },
+      "isi": {
+        "id": "Di desa pesisir dan pulau terluar, listrik surya bisa menggerakkan pompa dan pengolahan air pada siang hari, dengan tandon sebagai simpanan. Uji mutu air sumbernya dulu, lalu masukkan biaya filter dan membran dalam iuran.",
+        "en": "In coastal and outer island villages, solar can run pumps and water treatment by day with tanks as storage. Test the raw water first and include filter and membrane costs in the fee.",
+        "zh": "在沿海和外岛村庄，光伏可在白天驱动水泵和水处理设备，以水箱蓄水。先检测原水水质，并把滤芯和膜的费用计入收费。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Air dan energi",
+            "en": "Water and energy",
+            "zh": "水与能源"
+          },
+          "href": "/air-energi"
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "k": "tenaga-kerja-lokal",
+      "tema": "catat",
+      "judul": {
+        "id": "Libatkan tenaga desa saat konstruksi",
+        "en": "Hire village labour during construction",
+        "zh": "施工阶段雇用本村劳动力"
+      },
+      "isi": {
+        "id": "Minta dalam kontrak agar pekerjaan sipil, pemasangan dasar, dan angkutan material melibatkan warga. Pekerjaan listrik harus tetap dilakukan tenaga bersertifikat. Warga yang ikut membangun lebih mudah dilatih menjadi operator.",
+        "en": "Require in the contract that civil works, basic installation and material haulage involve residents, while electrical work stays with certified staff. Builders are easier to train as operators later.",
+        "zh": "合同中约定土建、基础安装和材料运输吸纳村民，电气作业仍须由持证人员完成。参与建设的村民更容易培训为操作员。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kerja dan pelatihan",
+            "en": "Jobs and training",
+            "zh": "就业与培训"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "k": "ukur-dampak",
+      "tema": "catat",
+      "judul": {
+        "id": "Ukur dampak sebelum dan sesudah",
+        "en": "Measure impact before and after",
+        "zh": "测量实施前后的效果"
+      },
+      "isi": {
+        "id": "Sebelum proyek, catat belanja solar dan minyak tanah, jam usaha, dan jumlah usaha. Ulangi enam dan dua belas bulan sesudah menyala. Hasilnya menjadi bukti saat mengajukan dukungan lanjutan.",
+        "en": "Before the project, record diesel and kerosene spending, business hours and number of businesses. Repeat six and twelve months after switch-on; the results support later funding requests.",
+        "zh": "项目前记录柴油和煤油支出、营业时长与商户数。通电后6个月和12个月复查，结果可作为申请后续支持的依据。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "k": "dana-desa-energi",
+      "tema": "dana",
+      "judul": {
+        "id": "Dana Desa untuk listrik desa, tetapi porsinya terbatas",
+        "en": "Village funds for power, with limited room",
+        "zh": "村级基金可用于供电但空间有限"
+      },
+      "isi": {
+        "id": "Dana Desa bisa dipakai untuk energi terbarukan dan, bagi desa belum berlistrik, listrik alternatif seperti mikrohidro, panel surya, biogas, dan jaringan distribusi, lewat Musdes. Untuk 2026, sebagian besar (sekitar 58 persen, diberitakan) diarahkan ke Koperasi Desa Merah Putih, jadi cek sisa anggaran desa Anda dulu.",
+        "en": "Village funds may pay for renewable energy and, in villages without power, micro-hydro, solar, biogas and distribution lines, via the village meeting. For 2026 a large share (reported at about 58 percent) is directed to Merah Putih co-ops, so check what remains first.",
+        "zh": "村级基金可用于可再生能源;未通电村庄还可建微水电、光伏、沼气和配电线路,须经村民大会。2026年较大部分(据报道约58%)定向用于红白合作社,请先核实余额。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan tidak menyebut bahwa sebagian besar Dana Desa 2026 sudah diarahkan ke koperasi desa. Angka persentase dari pemberitaan.",
+        "en": "The material omits that much of the 2026 village fund is earmarked for village co-ops. The percentage is from news reports.",
+        "zh": "原材料未提及2026年村级基金大部分已定向村合作社。比例来自媒体报道。"
+      },
+      "sumber": [
+        {
+          "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+          "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+          "tanggal": "2026-11-13"
+        },
+        {
+          "nama": "Permendesa PDT 16/2025 tentang fokus Dana Desa 2026",
+          "url": "https://peraturan.bpk.go.id/Details/343678/permendesa-pdt-kemendesa-pdt-no-16-tahun-2025",
+          "tanggal": "2025-12-29"
+        },
+        {
+          "nama": "Diberitakan Kontan: aturan 58 persen Dana Desa 2026 untuk Koperasi Desa Merah Putih",
+          "url": "https://nasional.kontan.co.id/news/aturan-baru-menkeu-purbaya-wajibkan-58-dana-desa-2026-untuk-koperasi-merah-putih",
+          "tanggal": "2026-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Desa energi dan koperasi",
+            "en": "Village energy and co-ops",
+            "zh": "能源村与合作社"
+          },
+          "href": "/desa-energi"
+        },
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "k": "dak-energi",
+      "tema": "dana",
+      "judul": {
+        "id": "Periksa dulu apakah DAK energi masih dibuka",
+        "en": "Check whether energy DAK is still open",
+        "zh": "先确认能源专项转移是否仍开放"
+      },
+      "isi": {
+        "id": "Dana Alokasi Khusus (DAK) Fisik pernah memiliki bidang Infrastruktur Energi Terbarukan dengan petunjuk teknis di Perpres 57/2024. Perpres 71/2025 mengubah aturan itu dan menyatakan petunjuk teknis lama bidang ini masih dipakai untuk pelaporan DAK Fisik tahun anggaran 2024. Jangan menganggap dananya masih tersedia. Tanyakan ke Bappeda apakah bidang ini dibuka pada tahun anggaran yang Anda tuju.",
+        "en": "The DAK Fisik (physical special allocation fund) has had a Renewable Energy Infrastructure field, with technical guidelines in Presidential Regulation (Perpres) 57/2024. Perpres 71/2025 amended those rules and states that the old guidelines for this field remain usable for reporting on the 2024 budget year. Do not assume the money is still available. Ask Bappeda (regional planning agency) whether this field is open in the budget year you are targeting.",
+        "zh": "实体专项转移支付（DAK Fisik）曾设有可再生能源基础设施领域，其技术指南见总统条例（Perpres）57/2024。Perpres 71/2025修订了该规定，并说明该领域原技术指南仍可用于2024预算年度的报告。不要默认这笔资金仍然可用。请向Bappeda（地方规划局）确认您拟申请的预算年度是否开放该领域。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Dasar aturan ditambahkan. Contoh desa dari liputan media dihapus karena halamannya tidak dapat dibuka saat pemeriksaan. Dibuka tidaknya bidang ini pada tahun berjalan belum dipastikan.",
+        "en": "The legal basis was added. A village example from media coverage was removed because the page could not be opened during checking. Whether this field is open in the current year is not confirmed.",
+        "zh": "已补充法规依据。媒体报道中的村庄实例因核查时网页无法打开而删除。本年度该领域是否开放尚未确认。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 71/2025 tentang Perubahan Perpres 57/2024",
+          "url": "https://peraturan.bpk.go.id/Details/338421",
+          "tanggal": "2025-06-16"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Basis regulasi energi",
+            "en": "Energy regulation database",
+            "zh": "能源法规库"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "k": "hibah-infrastruktur-esdm",
+      "tema": "dana",
+      "judul": {
+        "id": "Hibah aset dari Kementerian ESDM: Rp90,89 miliar, bukan Rp908,9 miliar",
+        "en": "ESDM asset grants: Rp90.89 billion, not Rp908.9 billion",
+        "zh": "能源部资产移交:908.9亿盾,而非9089亿盾"
+      },
+      "isi": {
+        "id": "ESDM menyerahkan 6.680 unit infrastruktur senilai Rp90,89 miliar kepada 17 provinsi dan 24 kabupaten atau kota (diberitakan Desember 2026), antara lain PLTS atap, PLTS terpadu, dan lampu jalan surya. Di Kubu Raya, PLTS senilai lebih dari Rp26 miliar dihibahkan pemkab kepada tiga desa pada 2021 untuk dikelola BUMDes.",
+        "en": "ESDM (energy ministry) handed over 6,680 units worth Rp90.89 billion to 17 provinces and 24 regencies or cities (reported December 2026), including rooftop and integrated solar and solar street lights. In Kubu Raya, the regency granted solar assets worth over Rp26 billion to three villages in 2021 for BUMDes to run.",
+        "zh": "能源矿产部向17个省及24个县市移交6,680套设施,价值908.9亿印尼盾(2026年12月报道),包括屋顶光伏、综合光伏和太阳能路灯。Kubu Raya县2021年将价值逾260亿盾的光伏资产赠与三个村庄,由BUMDes管理。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Nilai hibah 6.680 unit adalah Rp90,89 miliar, sepersepuluh dari angka bahan. Hibah Kubu Raya berasal dari pemerintah kabupaten, bukan langsung dari ESDM.",
+        "en": "The value of the 6,680 units is Rp90.89 billion, one tenth of the material's figure. The Kubu Raya grant came from the regency, not directly from ESDM.",
+        "zh": "6,680套设施价值为908.9亿盾,是原材料数字的十分之一。Kubu Raya的赠与来自县政府,并非能源部直接赠与。"
+      },
+      "sumber": [
+        {
+          "nama": "Diberitakan Kontan: ESDM serahkan hibah infrastruktur ke 17 provinsi",
+          "url": "https://industri.kontan.co.id/news/esdm-serahkan-hibah-infrastruktur-ebt-ke-17-provinsi-senilai-rp-9089-miliar",
+          "tanggal": "2026-12-07"
+        },
+        {
+          "nama": "Catatan berita BPK Perwakilan Kalimantan Barat: hibah PLTS tiga desa di Kubu Raya",
+          "url": "https://kalbar.bpk.go.id/wp-content/uploads/2022/01/Catatan-berita-Desember-Anggarkan-Hibah-PLTS.pdf",
+          "tanggal": "2021-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Desa energi dan koperasi",
+            "en": "Village energy and co-ops",
+            "zh": "能源村与合作社"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "k": "lisdes-2025-2029",
+      "tema": "dana",
+      "judul": {
+        "id": "Listrik Desa 2025 sampai 2029: masukkan data desa Anda",
+        "en": "Village electrification 2025 to 2029: get your village listed",
+        "zh": "2025至2029年农村通电计划:上报本村数据"
+      },
+      "isi": {
+        "id": "Program Lisdes menyasar desa yang belum dilayani PLN. ESDM menyebut 5.758 desa dan sekitar 1,2 juta rumah tangga (September 2025). Rencana awal pada Mei 2025 menyebut 780 ribu rumah tangga dan sekitar Rp50 triliun. Pemetaan lama yang dikutip sejak Mei 2025 dan lagi pada Juli 2026 menyebut 10.068 desa dan dusun belum berlistrik. Pemda perlu mengirim daftar lokasi, jumlah keluarga, dan koordinat ke dinas ESDM dan PLN.",
+        "en": "The Lisdes programme targets villages not served by PLN. ESDM cited 5,758 villages and about 1.2 million households (September 2025); an earlier May 2025 plan cited 780,000 households and about Rp50 trillion. A mapping quoted since May 2025, and again in July 2026, lists 10,068 villages and hamlets without power. Regions should send site lists, household counts and coordinates to the energy office and PLN.",
+        "zh": "Lisdes计划面向PLN未覆盖的村庄。能源部称涉及5,758个村、约120万户(2025年9月);2025年5月的最初规划为78万户、约50万亿盾。自2025年5月起引用、2026年7月再次引用的摸底数据为10,068个村及自然村未通电。地方应向能源部门和PLN报送地点清单、户数和坐标。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka 780 ribu rumah tangga dan Rp50,01 triliun berasal dari rencana Mei 2025; ESDM kemudian menyebut 1,2 juta rumah tangga. Angka 10.068 bukan data baru Juli 2026.",
+        "en": "The 780,000 households and Rp50.01 trillion come from the May 2025 plan; ESDM later cited 1.2 million households. The 10,068 figure is not new July 2026 data.",
+        "zh": "78万户和50.01万亿盾出自2025年5月规划;能源部其后称为120万户。10,068并非2026年7月的新数据。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM: peningkatan akses listrik desa, menjangkau 1,2 juta rumah tangga",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+          "tanggal": "2025-09-02"
+        },
+        {
+          "nama": "Diberitakan detikFinance: Lisdes 2025 sampai 2029 untuk 780 ribu rumah tangga",
+          "url": "https://finance.detik.com/energi/d-7939592/pln-siap-terangi-780-ribu-rumah-tangga-lewat-program-lisdes-2025-2029",
+          "tanggal": "2025-05"
+        },
+        {
+          "nama": "Diberitakan Kontan: 10.068 lokasi belum berlistrik (keterangan ESDM)",
+          "url": "https://industri.kontan.co.id/news/masih-ada-10068-lokasi-belum-berlistrik-ini-strategi-pemerintah-kejar-target-2029",
+          "tanggal": "2026-07-06"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Data akses listrik",
+            "en": "Electricity access data",
+            "zh": "用电普及数据"
+          },
+          "href": "/akses-energi"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "k": "bpbl-pasang-gratis",
+      "tema": "dana",
+      "judul": {
+        "id": "Pasang baru listrik gratis (BPBL)",
+        "en": "Free new connection aid (BPBL)",
+        "zh": "免费新装电补助(BPBL)"
+      },
+      "isi": {
+        "id": "Bantuan Pasang Baru Listrik (BPBL) untuk rumah tangga tidak mampu di wilayah berjaringan mencakup instalasi, sertifikat laik operasi, biaya sambung ke PLN, dan token pertama. Bantu warga menyiapkan KTP, kartu keluarga, dan data kesejahteraan, lalu usulkan lewat kepala desa. Syarat terkini ada di Permen ESDM 3/2022 dan petunjuk teknisnya.",
+        "en": "The Bantuan Pasang Baru Listrik (BPBL) for poor households in grid areas covers wiring, the fitness certificate, PLN connection fee and the first token. Help residents prepare ID, family card and welfare data and submit via the village head. Current criteria are in Permen ESDM 3/2022 and its technical guidance.",
+        "zh": "贫困家庭新装电补助(BPBL)覆盖室内布线、运行合格证、PLN接入费和首次充值。协助村民准备身份证、户口卡和贫困数据,经村长申报。现行条件见能源部2022年第3号部令及实施细则。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 3/2022 tentang Bantuan Pasang Baru Listrik",
+          "url": "https://peraturan.go.id/files/bn87-2022.pdf",
+          "tanggal": "2022"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Data akses listrik",
+            "en": "Electricity access data",
+            "zh": "用电普及数据"
+          },
+          "href": "/akses-energi"
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "k": "csr-tjsl",
+      "tema": "dana",
+      "judul": {
+        "id": "Ajukan CSR atau TJSL perusahaan",
+        "en": "Apply for corporate CSR",
+        "zh": "申请企业社会责任资金"
+      },
+      "isi": {
+        "id": "Perseroan yang usahanya terkait sumber daya alam wajib menjalankan tanggung jawab sosial dan lingkungan, tetapi besaran dan penerimanya diputuskan perusahaan. Ajukan proposal yang memuat kebutuhan, pengelola, dan biaya perawatan lima tahun, bukan hanya biaya beli alat.",
+        "en": "Companies whose business relates to natural resources must carry out social and environmental responsibility (TJSL), but the company decides amounts and recipients. Submit a proposal with need, operator and five-year upkeep costs, not only equipment.",
+        "zh": "业务涉及自然资源的公司须履行社会与环境责任(TJSL),但金额和受益方由公司决定。申请书应包含需求、运营方和五年维护费,而非只有设备费。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "UU 40/2007 tentang Perseroan Terbatas, Pasal 74",
+          "url": "https://peraturan.bpk.go.id/Download/29563/UU%20Nomor%2040%20Tahun%202007.pdf/",
+          "tanggal": "2007"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "k": "kredit-koperasi",
+      "tema": "dana",
+      "judul": {
+        "id": "Pinjaman koperasi untuk usaha produktif",
+        "en": "Co-op loans for productive uses",
+        "zh": "合作社贷款支持生产项目"
+      },
+      "isi": {
+        "id": "Cold storage atau penggilingan yang punya pendapatan lebih mudah dibiayai daripada lampu rumah. Susun arus kas sederhana: pendapatan, biaya operasi, dan cicilan. Tanyakan ke koperasi simpan pinjam, bank daerah, dan BPDLH soal syarat dan bunganya.",
+        "en": "A cold store or mill with income is easier to finance than house lighting. Draft a simple cash flow of revenue, operating cost and instalments, and ask savings co-ops, regional banks and BPDLH (environment fund agency) about terms and interest.",
+        "zh": "有收入的冷库或碾米机比照明更容易融资。编制收入、运行成本和还款的简易现金流，并向储蓄信贷合作社、地方银行和BPDLH（环境基金管理局）咨询条件与利率。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        },
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "k": "bantuan-studi-kelayakan",
+      "tema": "dana",
+      "judul": {
+        "id": "Cari bantuan studi kelayakan",
+        "en": "Seek feasibility study support",
+        "zh": "申请可行性研究援助"
+      },
+      "isi": {
+        "id": "Coba tanyakan dukungan penyiapan proyek ke lembaga donor dan pengelola dana lingkungan. Perpres 77/2018 membolehkan dana lingkungan hidup disalurkan lewat hibah, pinjaman, atau subsidi. Tanyakan ke BPDLH, badan pengelola dana itu, jendela yang sedang dibuka, syarat lembaga pemohon, dan dokumen awal yang diminta.",
+        "en": "Try asking donors and environment fund managers about project preparation support. Perpres 77/2018 (Presidential Regulation) allows environment funds to be channelled as grants, loans or subsidies. Ask BPDLH, the agency managing those funds, which windows are open, who may apply and which starting documents are needed.",
+        "zh": "可向援助机构和环境基金管理方咨询项目前期支持。第77/2018号总统条例允许环境基金以赠款、贷款或补贴方式发放。请向该基金管理机构BPDLH咨询当前开放的窗口、申请主体资格和初始材料。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Tidak ditemukan bukti ada jendela BPDLH khusus studi kelayakan energi desa, jadi tidak dinyatakan tersedia.",
+        "en": "No evidence was found of a BPDLH window specifically for village energy feasibility studies, so none is claimed.",
+        "zh": "未找到BPDLH专设村级能源可行性研究窗口的证据,故不作此表述。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 77/2018 tentang Pengelolaan Dana Lingkungan Hidup, Pasal 6",
+          "url": "https://peraturan.bpk.go.id/Details/94707/perpres-no-77-tahun-2018",
+          "tanggal": "2018-09-17"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kebutuhan Anda",
+            "en": "Your needs",
+            "zh": "按需查找"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "k": "solar-simulator-aesi",
+      "tema": "catat",
+      "judul": {
+        "id": "Hitung kasar dengan Solar Simulator AESI",
+        "en": "Rough sizing with AESI Solar Simulator",
+        "zh": "用AESI太阳能模拟器做初步估算"
+      },
+      "isi": {
+        "id": "Asosiasi Energi Surya Indonesia (AESI) punya halaman Solar Simulator di situsnya. Menurut bahan METI, Anda memilih lokasi, mengisi jumlah rumah tangga, lalu melihat perkiraan panel, baterai, dan biaya. Pakai hasilnya hanya sebagai angka awal, lalu minta survei lapangan.",
+        "en": "The Indonesian Solar Energy Association (AESI) has a Solar Simulator page on its website. According to METI material, you pick a location, enter the number of households and see estimated panels, battery and cost. Treat the result only as a first figure, then commission a site survey.",
+        "zh": "印尼太阳能协会(AESI)网站设有太阳能模拟器页面。据METI材料,选择地点并输入户数后,可查看光伏板、电池和费用估算。结果仅作初步数字,之后仍须现场勘察。"
+      },
+      "periksa": "belum",
+      "catatan": {
+        "id": "Halaman simulatornya ada, tetapi isian dan hasilnya tidak terbaca saat diperiksa. Unduhan laporan juga tidak dapat dipastikan.",
+        "en": "The simulator page exists, but its inputs and results could not be read when checked. Report download is also unconfirmed.",
+        "zh": "模拟器页面存在,但核查时无法读取其输入项和结果,也无法确认能否下载报告。"
+      },
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        },
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "koordinasi-lintas-dinas",
+      "tema": "daerah",
+      "judul": {
+        "id": "Satukan dinas ESDM, Bappeda, PMD, dan Koperasi",
+        "en": "Coordinate energy, planning, village and co-op offices",
+        "zh": "能源、规划、村务与合作社部门协同"
+      },
+      "isi": {
+        "id": "Bentuk tim kecil berisi Dinas ESDM provinsi, Bappeda, Dinas Pemberdayaan Masyarakat dan Desa (PMD), dan Dinas Koperasi. Sepakati satu daftar desa sasaran, pembagian peran, dan jadwal rapat. Perpres 11/2023 memberi provinsi urusan tambahan, termasuk pengelolaan energi dari sinar matahari, angin, dan aliran air di wilayahnya, jadi libatkan provinsi sejak awal.",
+        "en": "Form a small team of the provincial energy office, Bappeda (regional planning agency), the village empowerment (PMD) office and the cooperative office. Agree one list of target villages, roles and a meeting schedule. Perpres (Presidential Regulation) 11/2023 gave provinces additional duties, including managing energy from sunlight, wind and flowing water in their territory, so involve the province from the start.",
+        "zh": "组建由省能源局、Bappeda（地方规划局）、村社赋权（PMD）部门和合作社部门组成的小组，统一目标村清单、分工和会议日程。总统条例（Perpres）11/2023赋予省级更多事权，包括管理本省范围内的太阳能、风能和水流能源，因此应从一开始就让省参与。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Pernyataan bahwa kewenangan energi banyak berada di provinsi diganti dengan dasar aturannya.",
+        "en": "The broad statement that much energy authority sits with provinces was replaced by its legal basis.",
+        "zh": "将“能源事权多在省级”的笼统说法改为具体法规依据。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 11/2023 tentang Urusan Pemerintahan Konkuren Tambahan di Bidang ESDM pada Subbidang Energi Baru Terbarukan (Pasal 4)",
+          "url": "https://peraturan.bpk.go.id/Details/241778/perpres-no-11-tahun-2023",
+          "tanggal": "2023-01-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Basis regulasi energi",
+            "en": "Energy regulation database",
+            "zh": "能源法规库"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "k": "target-ebt-perencanaan",
+      "tema": "daerah",
+      "judul": {
+        "id": "Masukkan pembangkit desa ke dokumen perencanaan",
+        "en": "Put village plants into regional plans",
+        "zh": "将村级电站纳入地方规划"
+      },
+      "isi": {
+        "id": "Tulis rencana pembangkit desa dan biaya perawatannya dalam RPJMD, rencana kerja dinas, dan rencana umum energi daerah (RUED). Tujuannya agar biaya perawatan ikut dibahas saat anggaran disusun. Sertakan indikator sederhana, seperti jumlah sambungan yang menyala.",
+        "en": "Write village plants and their upkeep into the RPJMD (regional medium-term plan), agency work plans and the RUED (regional energy general plan). The aim is for upkeep costs to be discussed when budgets are drawn up. Add simple indicators such as working connections.",
+        "zh": "将村级电站及维护费写入RPJMD（地方中期规划）、部门工作计划和RUED（地方能源总体规划）。这样编制预算时就能一并讨论维护费。还应设简单指标，如正常供电户数。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Basis regulasi energi",
+            "en": "Energy regulation database",
+            "zh": "能源法规库"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "k": "serah-terima-aset-hibah",
+      "tema": "daerah",
+      "judul": {
+        "id": "Siapkan serah terima aset hibah",
+        "en": "Prepare to take over granted assets",
+        "zh": "做好受赠资产移交准备"
+      },
+      "isi": {
+        "id": "Sebelum menandatangani berita acara, siapkan pencatatan aset, anggaran perawatan tahunan, dan perjanjian pengelolaan dengan BUMDes. Periksa alat bekerja dan minta dokumen garansi. Pemerintah pusat mengharapkan daerah memelihara aset yang diserahkan.",
+        "en": "Before signing the handover, set up asset records, a yearly maintenance budget and a management agreement with the BUMDes. Test the equipment and request warranty papers. Central government expects regions to maintain transferred assets.",
+        "zh": "签署移交文件前,应建立资产台账、年度维护预算以及与BUMDes的管理协议,测试设备并索取保修文件。中央政府要求地方维护移交资产。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Diberitakan Kontan: ESDM serahkan hibah infrastruktur ke 17 provinsi",
+          "url": "https://industri.kontan.co.id/news/esdm-serahkan-hibah-infrastruktur-ebt-ke-17-provinsi-senilai-rp-9089-miliar",
+          "tanggal": "2026-12-07"
+        },
+        {
+          "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+          "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+          "tanggal": "2020-10-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "k": "waspadai-pengadaan-murah",
+      "tema": "teknis",
+      "judul": {
+        "id": "Jangan beli murah tanpa garansi",
+        "en": "Do not buy cheap without warranty",
+        "zh": "勿贪便宜购买无保修设备"
+      },
+      "isi": {
+        "id": "Saat memakai Dana Desa atau APBD, minta produk ber-SNI bila standarnya berlaku, garansi tertulis, ketersediaan teknisi, dan suku cadang. Bandingkan biaya lima tahun, bukan harga beli saja. Pengadaan desa tetap mengikuti aturan pengadaan barang dan jasa.",
+        "en": "When using village or regional budgets, require SNI-certified products where standards apply, written warranty, available technicians and spare parts. Compare five-year cost, not just price. Village procurement still follows procurement rules.",
+        "zh": "使用村级基金或地方预算时,应要求有适用标准的产品具备SNI认证,提供书面保修、技术人员和备件。比较五年成本而非仅看售价。村级采购仍须遵守采购法规。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 46/2025 tentang perubahan aturan pengadaan barang dan jasa pemerintah",
+          "url": "https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025",
+          "tanggal": "2025-04-30"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "k": "kesiapan-lokasi",
+      "tema": "catat",
+      "judul": {
+        "id": "Lengkapi berkas kesiapan lokasi",
+        "en": "Complete the site readiness file",
+        "zh": "备齐场址准备材料"
+      },
+      "isi": {
+        "id": "Lampirkan koordinat, foto akses angkut, jumlah kepala keluarga, daftar beban produktif, status lahan, dan nama pengelola beserta operatornya. Berkas lengkap memudahkan penilaian pemberi dana. Minta daftar syarat resmi dari tiap sumber dana.",
+        "en": "Attach coordinates, access photos, household count, productive load list, land status and the operator's name and staff. A complete file eases assessment; ask each funder for its official checklist.",
+        "zh": "附上坐标、运输道路照片、户数、生产负荷清单、土地权属及运营单位和操作员姓名。材料齐全便于审核，请向各出资方索取正式清单。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan pembangkit komunal desa",
+            "en": "Village power plant guide",
+            "zh": "村级电站指南"
+          },
+          "href": "/panduan#g-desa-komunal"
+        },
+        {
+          "label": {
+            "id": "Setor dokumen",
+            "en": "Submit a document",
+            "zh": "提交文件"
+          },
+          "href": "/setor-dokumen"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "k": "katalog-tkdn-sni",
+      "tema": "teknis",
+      "judul": {
+        "id": "Cari produk ber-TKDN dan SNI",
+        "en": "Look for TKDN and SNI certified products",
+        "zh": "选用TKDN与SNI认证产品"
+      },
+      "isi": {
+        "id": "Aturan pengadaan pemerintah memberi prioritas pada produk dalam negeri dengan tingkat komponen dalam negeri (TKDN). Aturan itu juga mencakup pengadaan desa yang dibiayai APB Desa. Cek sertifikat di situs TKDN Kementerian Perindustrian dan status SNI di BSN sebelum memesan.",
+        "en": "Government procurement rules prioritise domestic products by local content level (TKDN), including village procurement funded by the village budget. Check the certificate on the Ministry of Industry TKDN site and SNI status with BSN before ordering.",
+        "zh": "政府采购规定按本地成分(TKDN)优先采购国产产品,村级预算采购亦适用。下单前在工业部TKDN网站核验证书,并向国家标准局(BSN)核实SNI状态。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 46/2025 tentang perubahan aturan pengadaan barang dan jasa pemerintah",
+          "url": "https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025",
+          "tanggal": "2025-04-30"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "k": "lapor-status-aset",
+      "tema": "catat",
+      "judul": {
+        "id": "Laporkan kondisi pembangkit desa",
+        "en": "Report the condition of village plants",
+        "zh": "报告村级电站状况"
+      },
+      "isi": {
+        "id": "Catat status tiap pembangkit: aktif, perlu perbaikan, atau perlu diperbesar, beserta tanggal dan foto. Platform METI belum punya formulir khusus untuk laporan ini. Anda dapat menyetor dokumen laporan, dan sampaikan juga ke dinas ESDM daerah.",
+        "en": "Record each plant as working, needing repair or needing expansion, with date and photos. The METI platform has no dedicated form for this yet; you can submit the report as a document and also send it to the regional energy office.",
+        "zh": "记录每座电站状态（运行、待修或待扩容），附日期和照片。METI平台尚无专门表单，可作为文件提交，并同时报送地方能源部门。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Setor dokumen",
+            "en": "Submit a document",
+            "zh": "提交文件"
+          },
+          "href": "/setor-dokumen"
+        }
+      ]
+    }
+  ],
+  "tabel": [
+    {
+      "judul": {
+        "id": "Angka akses listrik desa yang perlu dibaca dengan definisinya",
+        "en": "Village electricity figures and their definitions",
+        "zh": "村级用电数字及其定义"
+      },
+      "kolom": [
+        {
+          "id": "Angka",
+          "en": "Figure",
+          "zh": "数字"
+        },
+        {
+          "id": "Artinya",
+          "en": "Meaning",
+          "zh": "含义"
+        },
+        {
+          "id": "Waktu",
+          "en": "As of",
+          "zh": "时间"
+        }
+      ],
+      "baris": [
+        [
+          "99,92%",
+          {
+            "id": "Desa berlistrik dari PLN atau sumber lain",
+            "en": "Villages with power from PLN or others",
+            "zh": "由PLN或其他来源供电的村庄比例"
+          },
+          "2024"
+        ],
+        [
+          "5.751",
+          {
+            "id": "Desa berlistrik non-PLN",
+            "en": "Villages powered by non-PLN sources",
+            "zh": "由非PLN来源供电的村庄"
+          },
+          "2024"
+        ],
+        [
+          "70",
+          {
+            "id": "Desa belum berlistrik menurut statistik tahunan",
+            "en": "Villages without power per annual statistics",
+            "zh": "年度统计中未通电村庄"
+          },
+          "2024"
+        ],
+        [
+          "5.758",
+          {
+            "id": "Desa belum dilayani PLN, sasaran Listrik Desa",
+            "en": "Villages not served by PLN, the Lisdes target",
+            "zh": "PLN未覆盖村庄,Lisdes目标"
+          },
+          "2025-09"
+        ],
+        [
+          "10.068",
+          {
+            "id": "Desa dan dusun belum berlistrik (sumber tidak memisahkan)",
+            "en": "Villages and hamlets without power (not split by source)",
+            "zh": "未通电村及自然村(来源未区分)"
+          },
+          "2025-05"
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM, Tabel 8 dan 9",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+          "tanggal": "2024"
+        },
+        {
+          "nama": "Kementerian ESDM: peningkatan akses listrik desa, menjangkau 1,2 juta rumah tangga",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+          "tanggal": "2025-09-02"
+        },
+        {
+          "nama": "Diberitakan Kontan: 10.068 lokasi belum berlistrik (keterangan ESDM)",
+          "url": "https://industri.kontan.co.id/news/masih-ada-10068-lokasi-belum-berlistrik-ini-strategi-pemerintah-kejar-target-2029",
+          "tanggal": "2026-07-06"
+        }
+      ],
+      "catatan": {
+        "id": "Angka berbeda definisi; jangan dijumlahkan atau dibandingkan langsung.",
+        "en": "The figures use different definitions; do not add or compare them directly.",
+        "zh": "各数字定义不同,不可相加或直接比较。"
+      }
+    }
+  ]
+}

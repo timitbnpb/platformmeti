@@ -1,0 +1,260 @@
+{
+"id": {
+"tabel.no": "No",
+"w.topik": "Sepuluh besar dunia",
+"w.tek": "Teknologi",
+"w.t.surya": "Surya",
+"w.t.angin": "Angin",
+"w.t.air": "Air",
+"w.t.panas": "Panas bumi",
+"w.t.bio": "Bioenergi",
+"w.t.simpan": "Penyimpanan",
+"w.judul": "{tek}: {a} di urutan pertama dengan {gw} GW pada 2025",
+"w.judul_simpan": "Penyimpanan: peringkat negara belum ada data",
+"w.sub": "Kapasitas listrik terpasang, GW, 2015 dan 2025 (IRENA).",
+"w.negara": "Negara",
+"w.k2015": "GW 2015",
+"w.k2025": "GW 2025",
+"w.kali": "Pertumbuhan sejak 2015",
+"w.x": "{n} kali",
+"w.id": "Indonesia: urutan {r}, {a} GW pada 2015 menjadi {b} GW pada 2025.",
+"w.simpan_kosong": "Belum ada data: ekstrak IRENA yang dipakai tidak memuat peringkat kapasitas baterai atau PLTA pompa.",
+"w.n.air": "PLTA terbarukan, tanpa PLTA pompa murni.",
+"w.n.angin": "Angin darat dan lepas pantai.",
+"w.n.bio": "Biomassa padat, biogas, dan sampah terbarukan.",
+"w.n.surya": "PLTS fotovoltaik.",
+"w.n.panas": "Panas bumi.",
+"w.praktik": "Praktik yang bisa ditiru",
+"w.kebijakan": "Kebijakan",
+"w.hasil": "Hasil terukur",
+"w.proyeksi": "Proyeksi IEA",
+"w.tiru": "Yang bisa ditiru Indonesia",
+"w.syarat": "Syaratnya",
+"w.usulan": "Kolom tiru dan syarat adalah analisis penyusun situs, bukan sikap resmi METI.",
+"w.periksa": "Diperiksa {t}.",
+"p.surya-cn.judul": "Dari tarif tetap ke lelang",
+"p.surya-cn.kebijakan": "Pada 2025 Tiongkok mengganti tarif tetap surya dan angin, yang dipatok ke harga batu bara provinsi, dengan lelang provinsi berbentuk kontrak selisih harga.",
+"p.surya-cn.hasil": "belum ada data",
+"p.surya-cn.proyeksi": "IEA memperkirakan keuntungan investor turun dan memangkas proyeksi Tiongkok 5 persen (129 GW).",
+"p.surya-cn.tiru": "Lelang dengan kontrak selisih harga setelah pasar punya cukup pengembang.",
+"p.surya-cn.syarat": "Perlu harga acuan pasar grosir. Indonesia belum memilikinya.",
+"p.surya-in.judul": "Volume lelang besar dan program atap",
+"p.surya-in.kebijakan": "India melelang kapasitas surya skala utilitas dan angin darat dalam jumlah rekor pada 2024, disertai skema baru PLTS atap. Target lelang tahunan dihentikan pada Januari 2026 karena proyek menumpuk tanpa pembeli.",
+"p.surya-in.hasil": "belum ada data",
+"p.surya-in.proyeksi": "IEA menaikkan proyeksi India hampir 10 persen.",
+"p.surya-in.tiru": "Jadwal lelang yang diumumkan di muka dan disesuaikan dengan permintaan pembeli, ditambah program atap.",
+"p.surya-in.syarat": "Perlu pembeli yang sanggup menandatangani kontrak dan jaringan yang siap menampung.",
+"p.angin-gb.judul": "Lelang kontrak selisih harga",
+"p.angin-gb.kebijakan": "Inggris melelang kontrak selisih harga untuk angin lepas pantai. Hasil putaran 7 terbit 14 Januari 2026.",
+"p.angin-gb.hasil": "8.437,5 MW terpilih, 8.245 MW di antaranya fondasi tetap. Harga Inggris dan Wales £91,20 per MWh (harga 2024).",
+"p.angin-gb.tiru": "Harga dipatok lewat lelang, pendapatan dijamin selisihnya, tahun operasi ditetapkan di muka.",
+"p.angin-gb.syarat": "Perlu data angin terukur di lokasi dan lembaga yang menanggung selisih harga.",
+"p.air-br.judul": "Menambah daya PLTA yang sudah ada",
+"p.air-br.kebijakan": "Lelang kapasitas cadangan Brasil pada 18 Maret 2026 membuka ruang bagi PLTA.",
+"p.air-br.hasil": "Partisipasi PLTA berupa modernisasi dan penambahan daya, bukan bendungan besar baru. Volume per teknologi: belum ada data.",
+"p.air-br.tiru": "Bayar tambahan kapasitas dari unit baru di PLTA lama.",
+"p.air-br.syarat": "Perlu pasar atau kontrak yang membayar kapasitas, terpisah dari energi.",
+"p.panas-tr.judul": "Tarif berjangka, dukungan eksplorasi, dan bonus komponen lokal",
+"p.panas-tr.kebijakan": "Türkiye memberi tarif jangka panjang lewat YEKDEM, dukungan eksplorasi, pembiayaan lunak, dan bonus untuk peralatan buatan dalam negeri.",
+"p.panas-tr.hasil": "Menurut pernyataan wakil menteri pada 2025: 50 pembuat komponen, 350 pemasok turunan, dan lokalisasi sekitar 55 persen.",
+"p.panas-tr.tiru": "Bagi risiko pengeboran dan beri bonus tarif berbatas waktu untuk komponen lokal.",
+"p.panas-tr.syarat": "Butuh dana eksplorasi publik dan batas waktu insentif yang jelas. Tarif Türkiye kemudian diturunkan.",
+"p.bio-br.judul": "Kredit dekarbonisasi wajib (RenovaBio)",
+"p.bio-br.kebijakan": "Brasil mewajibkan distributor bahan bakar membeli dan memensiunkan kredit dekarbonisasi (CBIO) dari produsen biofuel bersertifikat.",
+"p.bio-br.hasil": "2025: 43,15 juta CBIO terbit (setara 43,15 juta ton CO2 dihindari); 40,06 juta dipensiunkan, 99,2 persen dari target 40,39 juta.",
+"p.bio-br.tiru": "Kewajiban di distributor dengan kredit yang dihitung dari intensitas karbon.",
+"p.bio-br.syarat": "Perlu sertifikasi asal bahan baku agar kredit tidak mendorong pembukaan lahan.",
+"p.simpan-cn.judul": "PLTA pompa untuk menampung surya dan angin",
+"p.simpan-cn.kebijakan": "Tiongkok membangun PLTA pompa dalam skala besar seiring bertambahnya surya dan angin.",
+"p.simpan-cn.hasil": "218 GW PLTA pompa sedang dibangun (terbit 24 Juni 2026). Dunia menambah 11,7 GW pada 2025.",
+"p.simpan-cn.tiru": "Rencanakan PLTA pompa bersama rencana surya skala besar.",
+"p.simpan-cn.syarat": "Perlu lokasi beda tinggi, studi lingkungan, dan pembayaran untuk jasa jaringan.",
+"p.simpan-us.judul": "Kredit pajak investasi untuk penyimpanan",
+"p.simpan-us.kebijakan": "Amerika Serikat memberi kredit pajak investasi bagi teknologi penyimpanan yang beroperasi setelah 31 Desember 2024: dasar 6 persen, bertambah bila memenuhi syarat upah, magang, komponen domestik, atau wilayah.",
+"p.simpan-us.hasil": "Rekor 15 GW baterai terpasang pada 2025; pengembang merencanakan 24 GW pada 2026. Sumber EIA tidak mengaitkan angka ini dengan kredit pajak.",
+"p.simpan-us.tiru": "Insentif yang juga berlaku untuk baterai berdiri sendiri.",
+"p.simpan-us.syarat": "Perlu aturan yang mengizinkan baterai menjual jasa ke jaringan."
+},
+"en": {
+"tabel.no": "No",
+"w.topik": "World top ten",
+"w.tek": "Technology",
+"w.t.surya": "Solar",
+"w.t.angin": "Wind",
+"w.t.air": "Hydro",
+"w.t.panas": "Geothermal",
+"w.t.bio": "Bioenergy",
+"w.t.simpan": "Storage",
+"w.judul": "{tek}: {a} ranks first with {gw} GW in 2025",
+"w.judul_simpan": "Storage: no country ranking data yet",
+"w.sub": "Installed electricity capacity, GW, 2015 and 2025 (IRENA).",
+"w.negara": "Country",
+"w.k2015": "GW 2015",
+"w.k2025": "GW 2025",
+"w.kali": "Growth since 2015",
+"w.x": "{n} times",
+"w.id": "Indonesia: rank {r}, from {a} GW in 2015 to {b} GW in 2025.",
+"w.simpan_kosong": "No data yet: the IRENA extract used here has no country ranking for battery or pumped storage capacity.",
+"w.n.air": "Renewable hydropower, excluding pure pumped storage.",
+"w.n.angin": "Onshore and offshore wind.",
+"w.n.bio": "Solid biomass, biogas, and renewable waste.",
+"w.n.surya": "Solar photovoltaic.",
+"w.n.panas": "Geothermal.",
+"w.praktik": "Practices worth copying",
+"w.kebijakan": "Policy",
+"w.hasil": "Measured result",
+"w.proyeksi": "IEA forecast",
+"w.tiru": "What Indonesia can copy",
+"w.syarat": "Conditions",
+"w.usulan": "The copy and conditions entries are the site editors' analysis, not an official METI position.",
+"w.periksa": "Checked {t}.",
+"p.surya-cn.judul": "From fixed tariffs to auctions",
+"p.surya-cn.kebijakan": "In 2025 China replaced fixed solar and wind tariffs, pegged to provincial coal prices, with provincial contract-for-difference auctions.",
+"p.surya-cn.hasil": "no data yet",
+"p.surya-cn.proyeksi": "The IEA expects lower investor profitability and cut its China forecast by 5 percent (129 GW).",
+"p.surya-cn.tiru": "Contract-for-difference auctions once enough developers are active.",
+"p.surya-cn.syarat": "It needs a wholesale reference price. Indonesia does not have one yet.",
+"p.surya-in.judul": "Large auction volumes and rooftop support",
+"p.surya-in.kebijakan": "India auctioned record utility-scale solar and onshore wind capacity in 2024, alongside a new rooftop solar scheme. Annual auction targets were dropped in January 2026 as unsold projects piled up.",
+"p.surya-in.hasil": "no data yet",
+"p.surya-in.proyeksi": "The IEA raised its India forecast by almost 10 percent.",
+"p.surya-in.tiru": "A published auction calendar matched to buyer demand, plus a rooftop programme.",
+"p.surya-in.syarat": "It needs a buyer able to sign contracts and a grid ready to absorb the output.",
+"p.angin-gb.judul": "Contract-for-difference auctions",
+"p.angin-gb.kebijakan": "The UK auctions contracts for difference for offshore wind. Round 7 results were published on 14 January 2026.",
+"p.angin-gb.hasil": "8,437.5 MW was awarded, 8,245 MW of it fixed-bottom. The England and Wales price was £91.20 per MWh (2024 prices).",
+"p.angin-gb.tiru": "Price set by auction, revenue backed by the difference payment, delivery years fixed in advance.",
+"p.angin-gb.syarat": "It needs measured wind data at the site and an institution that carries the price difference.",
+"p.air-br.judul": "Uprating existing hydro",
+"p.air-br.kebijakan": "Brazil held a reserve capacity auction on 18 March 2026 that was open to hydro.",
+"p.air-br.hasil": "Hydro participation was modernisation and uprates rather than new large dams. Volume by technology: no data yet.",
+"p.air-br.tiru": "Pay for extra capacity from new units at existing hydro plants.",
+"p.air-br.syarat": "It needs a market or contract that pays for capacity separately from energy.",
+"p.panas-tr.judul": "Long-term tariff, exploration support, and local content bonus",
+"p.panas-tr.kebijakan": "Türkiye offered long-term tariffs under YEKDEM, exploration support, concessional finance, and a bonus for locally made equipment.",
+"p.panas-tr.hasil": "According to a deputy minister statement in 2025: 50 component makers, 350 subsuppliers, and about 55 percent localisation.",
+"p.panas-tr.tiru": "Share drilling risk and give a time-limited tariff bonus for local components.",
+"p.panas-tr.syarat": "It needs public exploration funding and a clear end date for incentives. Türkiye later lowered its tariffs.",
+"p.bio-br.judul": "Mandatory decarbonisation credits (RenovaBio)",
+"p.bio-br.kebijakan": "Brazil requires fuel distributors to buy and retire decarbonisation credits (CBIO) from certified biofuel producers.",
+"p.bio-br.hasil": "2025: 43.15 million CBIOs issued (43.15 million tonnes of CO2 avoided); 40.06 million retired, 99.2 percent of the 40.39 million target.",
+"p.bio-br.tiru": "An obligation on distributors with credits based on carbon intensity.",
+"p.bio-br.syarat": "It needs feedstock origin certification so credits do not drive land clearing.",
+"p.simpan-cn.judul": "Pumped storage to absorb solar and wind",
+"p.simpan-cn.kebijakan": "China is building pumped storage at scale as solar and wind grow.",
+"p.simpan-cn.hasil": "218 GW of pumped storage is under construction (published 24 June 2026). The world added 11.7 GW in 2025.",
+"p.simpan-cn.tiru": "Plan pumped storage together with large solar plans.",
+"p.simpan-cn.syarat": "It needs sites with elevation difference, environmental study, and payment for grid services.",
+"p.simpan-us.judul": "Investment tax credit for storage",
+"p.simpan-us.kebijakan": "The US gives an investment tax credit to energy storage placed in service after 31 December 2024: a 6 percent base, higher when wage, apprenticeship, domestic content, or location conditions are met.",
+"p.simpan-us.hasil": "A record 15 GW of batteries was added in 2025; developers planned 24 GW for 2026. The EIA source does not attribute these figures to the tax credit.",
+"p.simpan-us.tiru": "An incentive that also covers standalone batteries.",
+"p.simpan-us.syarat": "It needs rules that let batteries sell services to the grid."
+},
+"praktik": [
+{
+"k": "surya-cn",
+"tek": "surya",
+"negara": "cn",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "IEA, Renewables 2025",
+"sumber_url": "https://www.iea.org/reports/renewables-2025/renewable-electricity"
+}
+]
+},
+{
+"k": "surya-in",
+"tek": "surya",
+"negara": "in",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "IEA, Renewables 2025",
+"sumber_url": "https://www.iea.org/reports/renewables-2025/renewable-electricity"
+},
+{
+"judul": "Outlook Business, 27 Januari 2026",
+"sumber_url": "https://www.outlookbusiness.com/planet/industry/india-halts-annual-clean-energy-tender-targets-project-backlog"
+}
+]
+},
+{
+"k": "angin-gb",
+"tek": "angin",
+"negara": "gb",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "GOV.UK, hasil Contracts for Difference putaran 7",
+"sumber_url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results/contracts-for-difference-allocation-round-7-results-accessible-webpage"
+}
+]
+},
+{
+"k": "air-br",
+"tek": "air",
+"negara": "br",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "US Trade.gov, hasil lelang energi Brasil",
+"sumber_url": "https://www.trade.gov/market-intelligence/brazil-energy-auction-results"
+}
+]
+},
+{
+"k": "panas-tr",
+"tek": "panas",
+"negara": "tr",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "ThinkGeoEnergy, ringkasan kajian KAPSARC",
+"sumber_url": "https://www.thinkgeoenergy.com/turkiyes-geothermal-growth-lessons-insights-by-kapsarc/"
+}
+]
+},
+{
+"k": "bio-br",
+"tek": "bio",
+"negara": "br",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "Kementerian Pertambangan dan Energi Brasil, laporan tahunan RenovaBio 2025",
+"sumber_url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/renovabio-1/relatorios-anuais-do-renovabio/relatorio-anual-renovabio-2025"
+}
+]
+},
+{
+"k": "simpan-cn",
+"tek": "simpan",
+"negara": "cn",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "International Hydropower Association, World Hydropower Outlook 2026",
+"sumber_url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw"
+}
+]
+},
+{
+"k": "simpan-us",
+"tek": "simpan",
+"negara": "us",
+"diperiksa": "2026-12-25",
+"sumber": [
+{
+"judul": "US EIA, Today in Energy 20 Februari 2026",
+"sumber_url": "https://www.eia.gov/todayinenergy/detail.php?id=67205"
+},
+{
+"judul": "US IRS, Clean Electricity Investment Credit",
+"sumber_url": "https://www.irs.gov/credits-deductions/clean-electricity-investment-credit"
+}
+]
+}
+]
+}

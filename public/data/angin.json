@@ -357,7 +357,7 @@
   },
   {
    "id": "comtrade-angin",
-   "judul": "UN Comtrade, impor Indonesia HS 850231 (pembangkit listrik tenaga angin), lewat dagang_komponen.json",
+   "judul": "UN Comtrade, impor Indonesia HS 850231 (pembangkit listrik tenaga angin), lewat data dagang komponen",
    "penerbit": "United Nations Statistics Division (UN Comtrade)",
    "url": "/data/dagang_komponen.json",
    "tahun": 2026,
@@ -1383,13 +1383,13 @@
   }
  ],
  "celah": [
-  "Persentase TKDN minimum per komponen PLTB (bilah, menara, nacelle) tidak ditemukan di sumber yang boleh dibaca; tkdn_produk.json tidak memuat produk turbin angin.",
+  "Persentase TKDN minimum per komponen PLTB (bilah, menara, nacelle) tidak ditemukan di sumber yang boleh dibaca; data TKDN produk tidak memuat produk turbin angin.",
   "Pelabuhan bongkar bilah Sidrap tidak disebut sumber; hanya jalur Tolo lewat Pelabuhan Soekarno-Hatta Makassar dan catatan modifikasi pelabuhan yang tidak dinamai.",
   "Kapasitas produksi tahunan pabrik menara Kenertec tidak disebut sumber.",
   "Pabrik bilah, nacelle, dan perakitan turbin di Indonesia tidak ditemukan.",
   "Pemenang paket lelang PLTB Sulawesi Bagian Selatan 2025 (60 MW dan 70 MW) belum ditemukan; portal pengadaan PLN berCAPTCHA tidak dibaca.",
   "Status terbaru PLTB Tanah Laut (terminasi atau financial close) belum terverifikasi; sumber yang dibaca berhenti di bayang-bayang terminasi Juli 2025.",
-  "Capex PLTB Indonesia tidak ada di biaya_bangun.json; LCOE dihitung dari capex global IRENA 2024 dan Sidrap (USD 2 juta/MW, EST), asumsi biaya modal dan opex berlabel Hipotesis.",
+  "Capex PLTB Indonesia tidak ada di katalog biaya bangun METI; LCOE dihitung dari capex global IRENA 2024 dan Sidrap (USD 2 juta/MW, EST), asumsi biaya modal dan opex berlabel Hipotesis.",
   "Tidak ada regulasi khusus lepas pantai, proyek lepas pantai, atau tarif patokan lepas pantai yang tercatat; potensi lepas pantai berbeda jauh (94,2 GW versus 277 GW).",
   "Potensi angin per kabupaten/kota dari Global Wind Atlas adalah satu titik pusat wilayah (rata-rata jendela 5x5 piksel), bukan statistik zonal; bukan studi kelayakan.",
   "Proyek terpadu memuat Tolo dua kali (pj_0005 Jeneponto, status tidak diketahui, dan Tolo GEM, beroperasi); modul tidak menjumlahkan keduanya.",

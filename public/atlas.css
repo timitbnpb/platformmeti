@@ -8,4 +8,4 @@
 .atl-titik:hover,.atl-titik:focus-visible,.atl-titik.on{stroke-width:2.6;outline:none}
 .atl-batas{fill:none;stroke:var(--line-ctl);stroke-width:1;pointer-events:none}
 .atl-kosong{color:var(--ink2)}
-@media (max-width:600px){.atl-titik{r:18px}.atl-nas .atl-titik{r:7px}}
+@media (max-width:599px){.atl-titik{r:18px}.atl-nas .atl-titik{r:7px}}

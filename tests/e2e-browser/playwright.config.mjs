@@ -8,7 +8,9 @@ export default defineConfig({
   timeout: 30000,
   outputDir: "../../.wrangler/e2e-browser-hasil",
   reporter: [["list"]],
-  use: { baseURL: process.env.E2E_DASAR, viewport: { width: 1440, height: 900 }, locale: "id-ID" },
+  use: {
+    channel: process.env.E2E_KANAL || undefined, // E2E_KANAL=chrome memakai Chrome terpasang bila Chromium Playwright belum diunduh
+    baseURL: process.env.E2E_DASAR, viewport: { width: 1440, height: 900 }, locale: "id-ID" },
   // alur jalan sendirian dulu (login via UI rentan beban paralel), lalu asap diparalelkan.
   // totp memakai CF-Connecting-IP uji tersendiri, jadi tiga masuknya tidak memakan jatah 10 masuk per 15 menit per IP milik setup dan alur.
   projects: [

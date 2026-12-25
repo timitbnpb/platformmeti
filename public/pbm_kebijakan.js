@@ -6,7 +6,7 @@ export function mulai(el) {
   const baris = B.pb.rujukan.regulasi_ids.map((id) => B.reg.baris.find((r) => r.id === id)).filter(Boolean);
   el.innerHTML = ex({ id: "pbm-k-reg", ikon: "palu", topik: t("pbm.k.ey"), judulHtml: esc(t("pbm.k.j", { n: baris.length })), subHtml: esc(t("pbm.k.s")), isiHtml: `<div id="pbm-k-tab"></div>${catatan("pbm.k.n")}<p class="jm-bantu"><a href="/regulasi">${esc(t("pbm.k.semua"))}</a></p>`, kakiHtml: kakiSumber(["uu21", "pp7", "perpres112", "pp49"]) });
   tabel(el.querySelector("#pbm-k-tab"), { satuan: "pbm.u.reg", per: 8, urutAwal: 2, menurun: true, kolom: [
-    { label: t("pbm.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}/${r.tahun}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}/${r.tahun}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
+    { label: t("pbm.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
     { label: t("pbm.c.tentang"), v: (r) => r.judul, f: (r) => `<span class="rg3-teks">${esc(r.judul)}</span>` },
     { label: t("pbm.c.tahun"), num: true, v: (r) => r.tahun, f: (r) => esc(String(r.tahun)) },
     { label: t("pbm.c.status"), v: (r) => r.status, f: (r) => pil("pbm.rst.", r.status) },

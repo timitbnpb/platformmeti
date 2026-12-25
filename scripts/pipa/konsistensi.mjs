@@ -4,6 +4,7 @@
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = join(AKAR, 'public', 'data');
@@ -14,7 +15,7 @@ const daftar = (d) => d.baris ?? d.pendanaan ?? d.inovasi ?? [];
 // Muat semua berkas yang dipakai pemeriksa. Dipisah agar uji bisa menyuntik data jahat.
 export function muat() {
   const nama = ['proyek', 'organisasi', 'orang', 'regulasi', 'program', 'berita', 'karbon',
-    'karbon_proyek', 'pendanaan', 'inovasi', 'wilayah', 'ringkas', 'video', 'keuangan'];
+    'karbon_proyek', 'pendanaan', 'inovasi', 'wilayah', 'ringkas', 'video', 'keuangan', 'proyek_terpadu'];
   const d = {};
   for (const n of nama) d[n] = baca(n + '.json');
   d.topik = {};
@@ -120,7 +121,7 @@ export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)
 
   // 2a. hitungan ringkas harus nol selisih
   const panjang = {
-    proyek: daftar(d.proyek).length, organisasi: daftar(d.organisasi).length,
+    proyek: d.proyek_terpadu ? kanonik(d.proyek_terpadu).length : daftar(d.proyek).length, organisasi: daftar(d.organisasi).length,
     orang: daftar(d.orang).length, regulasi: daftar(d.regulasi).length,
     program: daftar(d.program).length, berita: daftar(d.berita).length,
     video: daftar(d.video).length, keuangan: daftar(d.keuangan).length, karbon: daftar(d.karbon).length,
@@ -130,19 +131,14 @@ export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)
     if (r !== n) gagal.selisih_ringkas.push({ kunci: k, ringkas: r, berkas: n, selisih: (r ?? 0) - n });
   }
 
-  // 2b. MW total: beda definisi ditandai, bukan gagal
-  const mw = (p) => {
-    const k = (p.kapasitas ?? []).find((x) => x.satuan === 'MW' || x.satuan === 'MWp');
-    return k ? Number(k.nilai) || 0 : 0;
-  };
-  const jumlahMw = daftar(d.proyek).reduce((a, p) => a + mw(p), 0);
+  // 2b. MW ringkas harus sama dengan agregat proyek kanonik (satu definisi: public/inti/agregat_proyek.js)
   const kartu = (d.ringkas.kartu ?? []).find((x) => x.kode === 'kapasitas');
-  if (kartu && Math.round(jumlahMw) !== Math.round(kartu.nilai)) {
-    peringatan.beda_definisi.push({
-      hal: 'MW total ringkas vs jumlah kapasitas proyek.json (nilai pertama bersatuan MW/MWp)',
-      ringkas: kartu.nilai, dihitung: Math.round(jumlahMw), catatan_kartu: kartu.catatan,
-    });
+  if (kartu && d.proyek_terpadu) {
+    const n = agregat(kanonik(d.proyek_terpadu)).mw;
+    if (n !== kartu.nilai) gagal.selisih_ringkas.push({ kunci: 'mw', ringkas: kartu.nilai, berkas: n, selisih: kartu.nilai - n });
   }
+
+  const mw = (p) => Number((p.kapasitas ?? []).find((x) => x.satuan === 'MW' || x.satuan === 'MWp')?.nilai) || 0;
 
   // 2c. angka kunci topik "kapasitas ... terpasang" vs jumlah proyek beroperasi teknologi sama
   const tekn = { surya: 'surya', bayu: 'bayu', hidro: 'hidro', panas_bumi: 'panas-bumi' };

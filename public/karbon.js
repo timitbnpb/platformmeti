@@ -362,7 +362,7 @@ function hindarHtml() {
 /* ---------- hukum NEK ---------- */
 function panelHukum() {
   const h = P.hukum_nek, sumber = sumberHtml(esc(t("kb2.sumber.hukum")));
-  const kartu = (d) => `<li class="kb-hk"><span class="jm-lm-jn">${esc(d.jenis)}</span><b>${esc(`${d.nomor}/${d.tahun}`)}</b><span class="kb-hk-j">${esc(d.judul)}</span><span class="kb-hk-a"><a class="jm-tbl jm-tbl-utama" href="${esc(d.href)}">${ikon("palu", 16)}${esc(t("kb2.hk.baca"))}</a>${unduhRegHtml({ judul: d.judul, url_pdf: d.pdf, url_sumber: d.url })}</span></li>`;
+  const kartu = (d) => `<li class="kb-hk"><span class="jm-lm-jn">${esc(d.jenis)}</span><b>${esc(`${d.nomor}${d.tahun ? "/" + d.tahun : ""}`)}</b><span class="kb-hk-j">${esc(d.judul)}</span><span class="kb-hk-a"><a class="jm-tbl jm-tbl-utama" href="${esc(d.href)}">${ikon("palu", 16)}${esc(t("kb2.hk.baca"))}</a>${unduhRegHtml({ judul: d.judul, url_pdf: d.pdf, url_sumber: d.url })}</span></li>`;
   const reg = h.regulasi.map((d) => `<li class="kb-hk"><span class="jm-lm-jn">${esc("Perpres")}</span><b>${esc("110/2025")}</b><span class="kb-hk-j">${esc(d.judul)}</span><span class="kb-hk-a"><a class="jm-tbl jm-tbl-utama" href="${esc(d.href)}">${ikon("regulasi", 16)}${esc(t("kb2.hk.regulasi"))}</a></span></li>`);
   const n = h.pustaka.length + h.regulasi.length;
   const tautan = (href, ik, j, s) => `<a class="kb-tautan" href="${href}">${ikon(ik, 22)}<span><b>${esc(t(j))}</b><small>${esc(t(s))}</small></span></a>`;

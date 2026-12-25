@@ -159,7 +159,7 @@
   },
   {
    "id": "ruptl",
-   "judul": "RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 (diolah repo: public/data/ruptl.json)",
+   "judul": "RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 (data RUPTL METI)",
    "penerbit": "PLN, ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
    "tahun": 2025,
@@ -168,7 +168,7 @@
   },
   {
    "id": "kap",
-   "judul": "IRENA, kapasitas terpasang dan pembangkitan Indonesia (diolah repo: public/data/kapasitas_tren.json)",
+   "judul": "IRENA, kapasitas terpasang dan pembangkitan Indonesia (data tren kapasitas METI)",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Data",
    "tahun": 2026,

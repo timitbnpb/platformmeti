@@ -5,6 +5,7 @@ import { bahasaData } from "/i18n.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
 import { tampilGalat } from "/analisis.js";
 import { urutkan } from "/hitung/nalar.js";
+import { PADANAN } from "/alat/padanan.js";
 
 /* Satu-satunya daftar alat (galeri dan pandu). Kartu tampil bila public/hitung/alat/<id>.js sudah ada. */
 const ALAT = [
@@ -42,7 +43,7 @@ function kartu() {
   const daftar = urutkan(ALAT.filter((a) => ada.has(a.id)), siapa, tujuan);
   $("hit-kartu").innerHTML = daftar.map((a) => {
     const alasan = a.skor ? tt(a.cocokTujuan && a.cocokSiapa ? "alasan.dua" : a.cocokTujuan ? "alasan.tujuan" : "alasan.siapa", { siapa: siapa && tt("pandu.siapa." + siapa), tujuan: tujuan && tt("pandu.tujuan." + tujuan) }) : "";
-    return `<li><a class="hit-kartu${a.skor ? " hit-cocok" : ""}" href="#${esc(a.id)}">${ikon(a.ikon, 28)}<h3>${esc(tt(`alat.${a.id}.nama`))}</h3><p>${esc(tt(`alat.${a.id}.ringkas`))}</p>${alasan ? `<p class="hit-alasan">${esc(alasan)}</p>` : ""}</a></li>`;
+    return `<li><a class="jm-petak hit-item${a.skor ? " hit-cocok" : ""}" href="#${esc(a.id)}">${ikon(a.ikon, 28)}<h3>${esc(tt(`alat.${a.id}.nama`))}</h3><p>${esc(tt(`alat.${a.id}.ringkas`))}</p>${alasan ? `<p class="hit-alasan">${esc(alasan)}</p>` : ""}</a></li>`;
   }).join("");
 }
 
@@ -67,9 +68,16 @@ function galeri() {
   kartu();
 }
 
+/* tautan ke /alat: kalkulator cepat untuk topik alat yang terbuka, atau seluruh Kotak alat */
+function cepat() {
+  const a = PADANAN[location.hash.slice(1).split("?")[0]]?.[0];
+  $("cepat").innerHTML = `<a class="jm-tbl" href="${esc(a ? `/alat?a=${a}` : "/alat")}">${ikon("tablet", 16)} ${esc(tt(a ? "cepat.topik" : "cepat.semua"))}</a>`;
+}
+
 async function ikutiHash() {
   const [id, query = ""] = location.hash.slice(1).split("?"), n = ++urutan, hidup = () => n === urutan;
   terbuka = null;
+  cepat();
   if (!ada.has(id)) { galeri(); return; }
   $("isi").onclick = $("isi").oninput = null;
   $("isi").innerHTML = hantuHtml(6);
@@ -96,6 +104,6 @@ async function ikutiHash() {
   } catch { tampilGalat($("isi"), () => location.reload()); return; }
   teksHalaman();
   addEventListener("hashchange", ikutiHash);
-  document.addEventListener("jm:bahasa", () => { teksHalaman(); if (terbuka) terbuka.bahasaBaru(); else galeri(); });
+  document.addEventListener("jm:bahasa", () => { teksHalaman(); cepat(); if (terbuka) terbuka.bahasaBaru(); else galeri(); });
   ikutiHash();
 })();

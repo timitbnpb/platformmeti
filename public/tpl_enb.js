@@ -219,6 +219,6 @@ export async function mulai(panel) {
   const dlg = $("lembar");
   dlg.addEventListener("click", (e) => {
     if (e.target === dlg || e.target.closest("[data-aksi=tutup]")) { dlg.close(); return; }
-    const pb = e.target.closest("[data-pltu]"); if (pb) { dlg.close(); document.querySelector("#tplTab [data-tab=armada]")?.click(); }
+    const pb = e.target.closest("[data-pltu]"); if (pb) { dlg.close(); document.querySelector("#jmdTab [data-tab=armada]")?.click(); }
   });
 }

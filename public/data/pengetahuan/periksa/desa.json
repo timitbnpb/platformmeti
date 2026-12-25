@@ -1,0 +1,520 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "kesiapan-lokasi-proposal",
+   "judul": {
+    "id": "Kesiapan lokasi dan berkas proposal",
+    "en": "Site readiness and proposal file",
+    "zh": "场址准备与项目申请材料"
+   },
+   "ringkas": {
+    "id": "Siapkan kesepakatan warga, data lokasi, dan hitungan biaya sebelum mengajukan pembangkit desa.",
+    "en": "Prepare community agreement, site data and cost figures before proposing a village power plant.",
+    "zh": "在申报村级电站前，备齐村民共识、场址数据和费用测算。"
+   },
+   "acuan": null,
+   "butir": [
+    {
+     "k": "cek-pln",
+     "teks": {
+      "id": "Tanyakan ke PLN dan dinas ESDM kapan jaringan listrik akan masuk desa",
+      "en": "Ask PLN and the energy office when the grid will reach your village",
+      "zh": "向国家电力公司(PLN)和能源部门询问电网何时通到本村"
+     },
+     "ket": {
+      "id": "Sepakati sejak awal apakah aset nanti menjadi cadangan, disambung ke jaringan, atau dipindah.",
+      "en": "Agree early whether assets will later serve as backup, connect to the grid or be moved.",
+      "zh": "事先约定资产日后作备用、并网还是搬迁。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "data-lokasi",
+     "teks": {
+      "id": "Catat daftar lokasi, jumlah keluarga, dan titik koordinat yang akan dilayani",
+      "en": "Record the sites, number of households and coordinates to be served",
+      "zh": "记录拟供电的地点、户数和坐标"
+     },
+     "ket": {
+      "id": "Data ini dapat diteruskan pemerintah daerah ke dinas ESDM dan PLN untuk program listrik desa.",
+      "en": "The local government can pass this to the energy office and PLN for the village electrification programme.",
+      "zh": "地方政府可将数据转交能源部门和PLN，用于农村通电计划。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "daftar-beban",
+     "teks": {
+      "id": "Daftar usaha yang akan dilayani beserta daya, jam pakai, dan musimnya",
+      "en": "List the businesses to be served with their power, hours and seasons",
+      "zh": "列出拟服务的经营户及其功率、用电时段和季节"
+     },
+     "ket": {
+      "id": "Ikut hitung lonjakan arus saat motor menyala.",
+      "en": "Include the start-up surge of motors.",
+      "zh": "须计入电机启动时的冲击电流。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "musdes",
+     "teks": {
+      "id": "Bila memakai Dana Desa, sepakati usulan pembangkit di Musyawarah Desa",
+      "en": "If using Dana Desa (village fund), agree the plant proposal at the village meeting",
+      "zh": "使用村庄基金(Dana Desa)时，电站申请须经村民大会议定"
+     },
+     "ket": {
+      "id": "Bahas juga lokasi, sambungan rumah, pemilik aset, dan tarif, lalu catat dalam berita acara.",
+      "en": "Also discuss the site, household connections, asset owner and tariff, and record it in the minutes.",
+      "zh": "同时商定场址、入户连接、资产归属和电价，并写入会议纪要。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "pengelola",
+     "teks": {
+      "id": "Tentukan pengelola: BUMDes, koperasi desa, atau mitra",
+      "en": "Choose the operator: village enterprise (BUMDes), village co-op or partner",
+      "zh": "确定运营方：村企业(BUMDes)、合作社或合作伙伴"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "izin",
+     "teks": {
+      "id": "Periksa izin usaha listrik yang sesuai dengan kapasitas pembangkit",
+      "en": "Check the electricity business permit that matches the plant capacity",
+      "zh": "核对与电站容量相应的电力经营许可"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "sisa-dana",
+     "teks": {
+      "id": "Cek sisa anggaran Dana Desa yang masih bisa dipakai untuk energi terbarukan",
+      "en": "Check how much village fund is still available for renewable energy",
+      "zh": "查明村庄基金中还有多少可用于可再生能源"
+     },
+     "ket": {
+      "id": "Untuk 2026 sebagian besar, sekitar 58 persen menurut pemberitaan, diarahkan ke Koperasi Desa Merah Putih.",
+      "en": "For 2026 a large share, reported at about 58 percent, goes to Merah Putih village co-ops.",
+      "zh": "据报道，2026年约58%的资金投向红白村合作社。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "biaya-tahunan",
+     "teks": {
+      "id": "Hitung biaya tahunan dan iuran per sambungan, lalu umumkan rinciannya",
+      "en": "Work out yearly costs and the fee per connection, then publish the breakdown",
+      "zh": "测算年度费用和每户收费，并公开明细"
+     },
+     "ket": {
+      "id": "Masukkan gaji operator, perawatan, penggantian baterai dan inverter, serta cadangan kerusakan.",
+      "en": "Include operator pay, maintenance, battery and inverter replacement and a repair reserve.",
+      "zh": "包括操作员工资、维护、电池和逆变器更换及维修准备金。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "proposal-lima-tahun",
+     "teks": {
+      "id": "Susun proposal berisi kebutuhan, pengelola, dan biaya perawatan lima tahun",
+      "en": "Write a proposal covering needs, operator and five years of maintenance costs",
+      "zh": "编写申请书，写明需求、运营方和五年维护费用"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia: upaya warga Meratus mandiri energi",
+     "url": "https://mongabay.co.id/2026/02/26/ketika-upaya-warga-meratus-mandiri-energi-minim-dukungan-pemerintah/",
+     "tanggal": "2026-02-26"
+    },
+    {
+     "nama": "UU 30/2009 tentang Ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/38767",
+     "tanggal": "2009"
+    },
+    {
+     "nama": "Kementerian ESDM: peningkatan akses listrik desa, menjangkau 1,2 juta rumah tangga",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+     "tanggal": "2025-09-02"
+    },
+    {
+     "nama": "Diberitakan detikFinance: Lisdes 2025 sampai 2029 untuk 780 ribu rumah tangga",
+     "url": "https://finance.detik.com/energi/d-7939592/pln-siap-terangi-780-ribu-rumah-tangga-lewat-program-lisdes-2025-2029",
+     "tanggal": "2025-05"
+    },
+    {
+     "nama": "Diberitakan Kontan: 10.068 lokasi belum berlistrik (keterangan ESDM)",
+     "url": "https://industri.kontan.co.id/news/masih-ada-10068-lokasi-belum-berlistrik-ini-strategi-pemerintah-kejar-target-2029",
+     "tanggal": "2026-07-06"
+    },
+    {
+     "nama": "Mongabay Indonesia: PLTS di Halmahera Selatan perlu dirawat agar tidak rusak",
+     "url": "https://mongabay.co.id/2023/08/13/tidak-hanya-terpasang-plts-di-halmahera-selatan-perlu-dirawat-agar-tidak-rusak/",
+     "tanggal": "2023-08-13"
+    },
+    {
+     "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+     "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+     "tanggal": "2026-11-13"
+    },
+    {
+     "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+     "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+     "tanggal": "2021-02-02"
+    },
+    {
+     "nama": "Diberitakan Investortrust: tiga model pengelolaan PLTS desa menurut IESR",
+     "url": "https://investortrust.id/business/104842/iesr-ungkap-tiga-model-pengelolaan-plts-untuk-desa-indonesia",
+     "tanggal": "2026-05-31"
+    },
+    {
+     "nama": "Permendesa PDT 16/2025 tentang fokus Dana Desa 2026",
+     "url": "https://peraturan.bpk.go.id/Details/343678/permendesa-pdt-kemendesa-pdt-no-16-tahun-2025",
+     "tanggal": "2025-12-29"
+    },
+    {
+     "nama": "Diberitakan Kontan: aturan 58 persen Dana Desa 2026 untuk Koperasi Desa Merah Putih",
+     "url": "https://nasional.kontan.co.id/news/aturan-baru-menkeu-purbaya-wajibkan-58-dana-desa-2026-untuk-koperasi-merah-putih",
+     "tanggal": "2026-02"
+    },
+    {
+     "nama": "Mongabay Indonesia: berdaulat energi surya dari Dusun Talang Aro",
+     "url": "https://mongabay.co.id/2023/02/21/berdaulat-energi-surya-dari-dusun-talang-aro/",
+     "tanggal": "2023-02-21"
+    },
+    {
+     "nama": "Mongabay Indonesia: Karangtengah mandiri energi dari aliran sungai",
+     "url": "https://mongabay.co.id/2022/08/26/cerita-masyarakat-karangtengah-mandiri-energi-dari-aliran-sungai/",
+     "tanggal": "2022-08-26"
+    },
+    {
+     "nama": "UU 40/2007 tentang Perseroan Terbatas, Pasal 74",
+     "url": "https://peraturan.bpk.go.id/Download/29563/UU%20Nomor%2040%20Tahun%202007.pdf/",
+     "tanggal": "2007"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "serah-terima",
+   "judul": {
+    "id": "Serah terima pembangkit",
+    "en": "Plant handover",
+    "zh": "电站移交验收"
+   },
+   "ringkas": {
+    "id": "Periksa alat, dokumen, dan tanggung jawab sebelum menandatangani berita acara.",
+    "en": "Check equipment, documents and responsibilities before signing the handover record.",
+    "zh": "签署移交记录前，核查设备、文件和责任。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal serah terima yang direncanakan",
+     "en": "Planned handover date",
+     "zh": "计划移交日期"
+    },
+    "arah": "mundur"
+   },
+   "butir": [
+    {
+     "k": "spesifikasi",
+     "teks": {
+      "id": "Minta produk ber-SNI bila standarnya berlaku, teknisi, dan suku cadang",
+      "en": "Require SNI-compliant products where the standard applies, technicians and spare parts",
+      "zh": "适用标准时要求产品符合印尼国家标准(SNI)，并保证技术员和备件"
+     },
+     "ket": {
+      "id": "Bandingkan biaya lima tahun, bukan harga beli saja.",
+      "en": "Compare five-year costs, not just the purchase price.",
+      "zh": "比较五年总费用，而非仅看购价。"
+     },
+     "hari": 60,
+     "dasar": "saran"
+    },
+    {
+     "k": "pengadaan",
+     "teks": {
+      "id": "Ikuti aturan pengadaan barang dan jasa untuk pengadaan desa",
+      "en": "Follow public procurement rules for village purchases",
+      "zh": "村级采购须遵守政府采购规定"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "pelatihan",
+     "teks": {
+      "id": "Latih teknisi warga sebagai syarat serah terima",
+      "en": "Train local technicians as a condition of handover",
+      "zh": "把培训本村技术员列为移交条件"
+     },
+     "ket": null,
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "uji-fungsi",
+     "teks": {
+      "id": "Periksa bersama bahwa semua alat bekerja",
+      "en": "Check together that all equipment works",
+      "zh": "共同确认所有设备运转正常"
+     },
+     "ket": null,
+     "hari": 7,
+     "dasar": "saran"
+    },
+    {
+     "k": "slo",
+     "teks": {
+      "id": "Pastikan instalasi memiliki Sertifikat Laik Operasi (SLO)",
+      "en": "Make sure the installation holds an operating worthiness certificate (SLO)",
+      "zh": "确认装置持有运行合格证书(SLO)"
+     },
+     "ket": {
+      "id": "Cocokkan nomornya di layanan cek sertifikat siujang.esdm.go.id.",
+      "en": "Match its number on the certificate check page at siujang.esdm.go.id.",
+      "zh": "在siujang.esdm.go.id证书查询页面核对编号。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "garansi",
+     "teks": {
+      "id": "Minta dokumen garansi, buku perawatan, dan daftar pemasok suku cadang",
+      "en": "Collect warranty papers, the maintenance manual and a list of spare part suppliers",
+      "zh": "索取质保文件、维护手册和备件供应商名单"
+     },
+     "ket": null,
+     "hari": 0,
+     "dasar": "saran"
+    },
+    {
+     "k": "aset",
+     "teks": {
+      "id": "Siapkan pencatatan aset dan anggaran perawatan tahunan",
+      "en": "Set up the asset record and yearly maintenance budget",
+      "zh": "建立资产台账和年度维护预算"
+     },
+     "ket": null,
+     "hari": 0,
+     "dasar": "saran"
+    },
+    {
+     "k": "perjanjian",
+     "teks": {
+      "id": "Tanda tangani perjanjian pengelolaan dengan BUMDes atau pengelola",
+      "en": "Sign a management agreement with the village enterprise or operator",
+      "zh": "与村企业或运营方签订管理协议"
+     },
+     "ket": null,
+     "hari": 0,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Diberitakan Kontan: ESDM serahkan hibah infrastruktur ke 17 provinsi",
+     "url": "https://industri.kontan.co.id/news/esdm-serahkan-hibah-infrastruktur-ebt-ke-17-provinsi-senilai-rp-9089-miliar",
+     "tanggal": "2026-12-07"
+    },
+    {
+     "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+     "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+     "tanggal": "2020-10-03"
+    },
+    {
+     "nama": "Mongabay Indonesia: Muara Enggelam, desa percontohan PLTS komunal",
+     "url": "https://mongabay.co.id/2023/08/16/muara-enggelam-desa-role-model-plts-komunal-di-kalimantan-timur/",
+     "tanggal": "2023-08-16"
+    },
+    {
+     "nama": "Perpres 46/2025 tentang perubahan aturan pengadaan barang dan jasa pemerintah",
+     "url": "https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025",
+     "tanggal": "2025-04-30"
+    },
+    {
+     "nama": "UU 30/2009 tentang Ketenagalistrikan (Pasal 44 ayat 4)",
+     "url": "https://peraturan.bpk.go.id/Download/28096/UU%20Nomor%2030%20Tahun%202009.pdf",
+     "tanggal": "2009-09-23"
+    },
+    {
+     "nama": "Kementerian ESDM, Pentingnya NIDI untuk Keselamatan Ketenagalistrikan",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/pentingnya-nidi-untuk-keselamatan-ketenagalistrikan",
+     "tanggal": "2022-02-03"
+    },
+    {
+     "nama": "SI UJANG Gatrik, cek validitas sertifikat",
+     "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "catatan": {
+    "id": "Jumlah hari sebelum serah terima adalah saran perkiraan waktu kerja, bukan tenggat aturan.",
+    "en": "The number of days before handover is a suggested work estimate, not a legal deadline.",
+    "zh": "移交前的天数仅为建议的工作时间估计，并非法定期限。"
+   }
+  },
+  {
+   "id": "pengelolaan",
+   "judul": {
+    "id": "Pengelolaan sesudah serah terima",
+    "en": "Operation after handover",
+    "zh": "移交后的运营管理"
+   },
+   "ringkas": {
+    "id": "Sahkan aturan layanan, jaga iuran dan perawatan, serta pantau sumber energinya.",
+    "en": "Adopt service rules, keep fees and maintenance on track and watch the energy source.",
+    "zh": "确立服务规则，做好收费与维护，并关注能源来源。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal serah terima",
+     "en": "Handover date",
+     "zh": "移交日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "sop",
+     "teks": {
+      "id": "Sahkan aturan batas daya, tunggakan, pemeriksaan, pemutusan, dan aduan",
+      "en": "Adopt rules on power limits, arrears, inspections, disconnection and complaints",
+      "zh": "确立限电、欠费、巡检、断电和投诉规则"
+     },
+     "ket": {
+      "id": "Sahkan lewat peraturan desa atau keputusan pengurus.",
+      "en": "Adopt them by village regulation or board decision.",
+      "zh": "以村规或理事会决定的形式通过。"
+     },
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "tarif-rentan",
+     "teks": {
+      "id": "Sepakati kriteria tarif ringan bagi keluarga miskin di Musdes",
+      "en": "Agree at the village meeting who gets a reduced tariff",
+      "zh": "在村民大会上议定低价电费的适用条件"
+     },
+     "ket": null,
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "debit",
+     "teks": {
+      "id": "Untuk PLTMH, catat debit air tiap bulan dan lindungi daerah hulu",
+      "en": "For micro hydro, record water flow monthly and protect the upper catchment",
+      "zh": "微水电须每月记录水量并保护上游"
+     },
+     "ket": null,
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "tarif-tinjau",
+     "teks": {
+      "id": "Tinjau iuran dan penerima keringanan tiap tahun",
+      "en": "Review fees and discount recipients every year",
+      "zh": "每年复核收费标准和优惠对象"
+     },
+     "ket": null,
+     "hari": 365,
+     "dasar": "saran"
+    },
+    {
+     "k": "cadangan",
+     "teks": {
+      "id": "Sisihkan biaya perawatan dan cadangan baterai sebelum menghitung SHU",
+      "en": "Set aside maintenance and battery reserves before calculating co-op surplus",
+      "zh": "计算合作社盈余前先提留维护费和电池准备金"
+     },
+     "ket": null,
+     "hari": 365,
+     "dasar": "saran"
+    },
+    {
+     "k": "shu",
+     "teks": {
+      "id": "Bagikan SHU koperasi sesudah dana cadangan berdasarkan Rapat Anggota",
+      "en": "Distribute co-op surplus after reserves, as decided by the members' meeting",
+      "zh": "合作社盈余提取公积金后，按社员大会决定分配"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "limbah",
+     "teks": {
+      "id": "Serahkan baterai rusak yang tergolong limbah B3 kepada pihak berizin",
+      "en": "Give damaged batteries classed as hazardous waste to a licensed handler",
+      "zh": "属危险废物(B3)的报废电池须交持证单位处理"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia: Muara Enggelam, desa percontohan PLTS komunal",
+     "url": "https://mongabay.co.id/2023/08/16/muara-enggelam-desa-role-model-plts-komunal-di-kalimantan-timur/",
+     "tanggal": "2023-08-16"
+    },
+    {
+     "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+     "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+     "tanggal": "2021-02-02"
+    },
+    {
+     "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+     "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+     "tanggal": "2020-10-03"
+    },
+    {
+     "nama": "Mongabay Indonesia: jalan terjal Desa Tepal wujudkan kemandirian energi",
+     "url": "https://mongabay.co.id/2026/04/02/jalan-terjal-desa-tepal-wujudkan-kemandirian-energi/",
+     "tanggal": "2026-04-02"
+    },
+    {
+     "nama": "UU 25/1992 tentang Perkoperasian, Pasal 45",
+     "url": "https://peraturan.bpk.go.id/Details/46650/uu-no-25-tahun-1992",
+     "tanggal": "1992"
+    },
+    {
+     "nama": "Permen LHK 6/2021, tata cara pengelolaan limbah B3 (Pasal 99 dan 100)",
+     "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+     "tanggal": "2021-04-01"
+    }
+   ],
+   "catatan": {
+    "id": "Jarak hari sesudah serah terima adalah saran, bukan tenggat aturan.",
+    "en": "The days after handover are suggestions, not legal deadlines.",
+    "zh": "移交后的天数为建议，并非法定期限。"
+   }
+  }
+ ]
+}

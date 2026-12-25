@@ -20,11 +20,11 @@ function grafik() {
   g.innerHTML = batangSvg({ el: g, d: 0, satuan: "MW", label: t("hdr.m.j.graf"), seri: [{ k: "v", kelas: "hdr-s-mw" }],
     baris: psBaris().filter((b) => b.kapasitas_mw_ruptl != null).map((b) => ({ label: b.nama, tip: b.nama, th: tipHtml(b.nama, [[t("hdr.c.mw_ruptl"), num(b.kapasitas_mw_ruptl, 1)], [t("hdr.c.mw_gem"), b.kapasitas_mw_gem != null ? num(b.kapasitas_mw_gem, 0) : "-"], [t("hdr.c.cod_ruptl"), (b.cod_ruptl || []).join(", ") || "-"]]), bagian: [{ k: "v", nilai: b.kapasitas_mw_ruptl }] })) });
 }
-const butir = () => `<ul class="hdr-daftar">${B.hd.pumped.butir.map((x) => { const p = x.proyek_id ? proyekById(x.proyek_id) : null; return `<li>${ikon("baterai", 18)}<div><p>${esc(tx(x.teks))}</p>${p ? `<p class="jm-bantu">${esc(t("hdr.m.proyek"))}: ${esc(p.nama)}${p.mw != null ? ` (${esc(num(p.mw, 0))} MW)` : ""}</p>` : ""}${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`; }).join("")}</ul>`;
+const butir = () => `<ul class="jm-md-daftar">${B.hd.pumped.butir.map((x) => { const p = x.proyek_id ? proyekById(x.proyek_id) : null; return `<li>${ikon("baterai", 18)}<div><p>${esc(tx(x.teks))}</p>${p ? `<p class="jm-bantu">${esc(t("hdr.m.proyek"))}: ${esc(p.nama)}${p.mw != null ? ` (${esc(num(p.mw, 0))} MW)` : ""}</p>` : ""}${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`; }).join("")}</ul>`;
 function dana() {
   const ids = B.hd.rujukan.pendanaan_ids.filter((i) => /wb_P|pw_P|aiib_dev/.test(i)), rows = ids.map((i) => (B.pend?.pendanaan || []).find((x) => x.id === i)).filter(Boolean);
   if (!rows.length) return "";
-  return `<ul class="hdr-daftar">${rows.map((x) => `<li>${ikon("kartu", 18)}<div><p><b>${x.url ? luar(x.url, x.nama) : esc(x.nama)}</b></p><p class="jm-bantu">${esc(x.pemberi)}${x.nilai_usd ? `, US$ ${esc(num(x.nilai_usd / 1e6, 0))} ${esc(t("hdr.juta"))}` : ""} ${pil("hdr.st.", x.status || "x")}</p>${bukti(x.tingkat_bukti === "resmi" ? "resmi" : "via-pihak-ketiga", { sumber: x.pemberi, tanggal: x.tanggal_periksa || "" })}</div></li>`).join("")}</ul>`;
+  return `<ul class="jm-md-daftar">${rows.map((x) => `<li>${ikon("kartu", 18)}<div><p><b>${x.url ? luar(x.url, x.nama) : esc(x.nama)}</b></p><p class="jm-bantu">${esc(x.pemberi)}${x.nilai_usd ? `, US$ ${esc(num(x.nilai_usd / 1e6, 0))} ${esc(t("hdr.juta"))}` : ""} ${pil("hdr.st.", x.status || "x")}</p>${bukti(x.tingkat_bukti === "resmi" ? "resmi" : "via-pihak-ketiga", { sumber: x.pemberi, tanggal: x.tanggal_periksa || "" })}</div></li>`).join("")}</ul>`;
 }
 export function mulai(el) {
   if (!B.hd) { el.innerHTML = kosongTab("hdr.kosong"); return; }

@@ -58,7 +58,7 @@ function ikutiHash() {
 }
 
 function galeri() {
-  $("isi").innerHTML = `<ul class="ce-galeri" aria-label="${esc(tt("galeri"))}">${d.cerita.map((c) => `<li><a class="ce-kartu" href="#${esc(c.slug)}"><span class="ce-ik">${ikon(c.ikon, 28)}</span><h2>${esc(tt(c.slug + ".judul"))}</h2><p>${esc(tt(c.slug + ".hook"))}</p><span class="jm-bantu">${esc(tt("kartu.panel", { n: c.panel.length }))}</span></a></li>`).join("")}</ul>
+  $("isi").innerHTML = `<ul class="ce-galeri" aria-label="${esc(tt("galeri"))}">${d.cerita.map((c) => `<li><a class="jm-petak ce-item" href="#${esc(c.slug)}"><span class="ce-ik">${ikon(c.ikon, 28)}</span><h2>${esc(tt(c.slug + ".judul"))}</h2><p>${esc(tt(c.slug + ".hook"))}</p><span class="jm-bantu">${esc(tt("kartu.panel", { n: c.panel.length }))}</span></a></li>`).join("")}</ul>
 <p class="jm-bantu">${esc(tt("beku", { tanggal: tanggal(d.dibangun_pada) }))}</p>`;
 }
 function gambar() {
@@ -77,7 +77,7 @@ function gambar() {
   $("isi").innerHTML = hantuHtml(5);
   try { [d] = await Promise.all([muatData("cerita.json"), muatTeks("cerita")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   gambar();
-  $("isi").addEventListener("click", (e) => { if (e.target.closest(".ce-kartu")) didorong = true; });
+  $("isi").addEventListener("click", (e) => { if (e.target.closest(".ce-item")) didorong = true; });
   dlg.addEventListener("click", (e) => { if (e.target.closest(".ce-tutup")) dlg.close(); });
   dlg.addEventListener("close", () => {
     $("jm-aksi-kabar")?.remove();

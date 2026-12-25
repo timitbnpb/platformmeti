@@ -8,6 +8,8 @@
   --soft-biru:#E3F3FA; --soft-hijau:#E2F3EC; --akun-isi:#E4F3EE; --akun-krem:#FBF1DC; --akun-biru:#BFE3F4;
   --line:#D3E3DC; --line-cell:#DCE9E3; --line-ctl:#667C73;
   --ink:#0E1B17; --ink2:#46594F; --head:#0B3D31;
+  --isi-data:var(--brand); /* isi peta, batang, garis data; di tema gelap --brand menyatu dengan kartu */
+  --hitam:black; --putih:white;   /* warna mutlak: kontras tinggi dan cetak */
   --brand:#0A5C47; --brand2:#12896B;
   --accent:#00705A; --accent-isi:#108569; --on-accent:#FFFFFF; /* putih di --accent-isi 4,58:1 (dulu #12896B 4,36:1); gelap: #020A08 di #12896B 4,59:1 (dulu #08201A 3,91:1). Rumus WCAG 2.x, dijaga tests/gerbang-kontras-aksen.test.mjs */
   --on-brand:#FFFFFF;   /* teks di atas pita hijau METI */
@@ -27,7 +29,7 @@
   --font:"Inter",Arial,system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif; /* cadangan CJK untuk zh, tanpa unduhan fon */
   /* Skala tipografi tunggal (gerbang-tipografi): CSS lain WAJIB memakai token ini, bukan px literal.
      peran: h1/h2 Inter 700, h3 Inter 600, angka Inter 700, eyebrow Inter 700 label kapital .08em, isi Inter 400 body, bantu Inter 400 kecil, tombol/pil Inter 600 tombol. */
-  --t-display:30px; --t-h1:24px; --t-h2:18px; --t-h3:17px; --t-angka:28px; --t-body:15px; --t-tombol:13px; --t-kecil:12.5px; --t-label:11px; --t-th:14px; --t-masukan:16px; --t-presentasi:clamp(30px,4.4vw,64px); --ic:var(--ink2);
+  --t-raksasa:clamp(52px,6.4vw,92px); /* satu angka utama per halaman */ --t-display:30px; --t-h1:24px; --t-h2:18px; --t-h3:17px; --t-angka:28px; --t-body:15px; --t-tombol:13px; --t-kecil:12.5px; --t-label:12px; --t-th:14px; --t-masukan:16px; --t-presentasi:clamp(30px,4.4vw,64px); --ic:var(--ink2);
   --lh-judul:1.2; --lh-rapat:1.35; --lh-isi:1.5; --ls-label:.08em;
 
   /* palet topik/teknologi: tiap topik warna sendiri (pemilik 8 Nov 2026) */
@@ -43,6 +45,7 @@
   --soft-biru:#153A4A; --soft-hijau:#123A2F; --akun-isi:#153A4A; --akun-krem:#3A2E1C; --akun-biru:#1E5E78;
   --line:#25403A; --line-cell:#25403A; --line-ctl:#7E9A8F;
   --ink:#E8F2EE; --ink2:#A7BDB4; --head:#FFFFFF;
+  --isi-data:var(--accent);
   --brand:#0B3D31; --brand2:#12896B;
   --accent:#4FD3AD; --accent-isi:#12896B; --on-accent:#020A08;
   --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB;
@@ -61,6 +64,7 @@
   --soft-biru:#153A4A; --soft-hijau:#123A2F; --akun-isi:#153A4A; --akun-krem:#3A2E1C; --akun-biru:#1E5E78;
   --line:#25403A; --line-cell:#25403A; --line-ctl:#7E9A8F;
   --ink:#E8F2EE; --ink2:#A7BDB4; --head:#FFFFFF;
+  --isi-data:var(--accent);
   --brand:#0B3D31; --brand2:#12896B;
   --accent:#4FD3AD; --accent-isi:#12896B; --on-accent:#020A08;
   --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB;

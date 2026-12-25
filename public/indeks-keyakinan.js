@@ -1,7 +1,6 @@
 /* /indeks-keyakinan: survei triwulanan keyakinan bisnis EBT. Data lewat /api/keyakinan (src/keyakinan.js, hak.js, migrasi 0031).
    Agregat hanya bila n >= 5 (server yang menyaring; klien menampilkan apa adanya). INP: pilihan skala berubah seketika (CSS :checked);
    grafik tren digambar ulang lewat nanti(). */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, api, galatTeks } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
@@ -11,7 +10,6 @@ import { buktiHtml } from "/inti/bukti.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { batang, garis } from "/grafik.js";
 
-await mulaiHalaman();
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
 const IK_BUTIR = { kondisi: "insight", pipeline: "proyek", pembiayaan: "kartu", perizinan: "lencana", harga: "tag", regulasi: "regulasi", investasi: "transaksi", tenaga: "koper" };
@@ -21,18 +19,8 @@ const hip = () => buktiHtml("hipotesis");
 const ex = (o) => exHtml({ tingkat: "h2", ...o });
 const namaPeriode = (p) => { const [th, q] = p.split("-Q"); return t("ky.periode", { q, tahun: th }); };
 const isi = $("kyIsi");
-isi.innerHTML = hantuHtml(6);
-
-let D;
-try { D = await api("/api/keyakinan"); } catch (e) {
-  isi.innerHTML = e.kode === "fitur_belum_aktif" ? `<div class="ky-kosong">${ikon("info", 28)}<p>${esc(t("ky.belum_aktif"))}</p></div>` : galatHtml(e.kode === "jaringan" ? "jaringan" : "umum");
-  isi.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
-  throw e;
-}
-const BUTIR = D.butir;
-let TERLIHAT = D.agregat.filter((a) => !a.tersembunyi);
+let D, BUTIR, TERLIHAT, S;
 const iniDari = () => D.agregat.find((a) => a.periode === D.periode) ?? { periode: D.periode, n: 0, tersembunyi: true };
-const S = { pilih: Object.fromEntries(BUTIR.map((k) => [k, D.jawaban?.[k] ?? 0])), butir: "" };
 
 function ubin() {
   const ini = iniDari();
@@ -43,8 +31,6 @@ function ubin() {
     { ikon: ini.tersembunyi ? "kunci" : "grafik", nilai: ini.tersembunyi ? t("ky.u4.tutup") : N(ini.indeks, 1), label: t("ky.u4") },
   ]);
 }
-ubin();
-
 /* ---------- survei ---------- */
 const opsiHtml = (k, [v, ik]) => `<label class="ky-opsi ky-v${v}"><input type="radio" name="ky-${esc(k)}" value="${v}"${S.pilih[k] === v ? " checked" : ""} required><span class="ky-opsi-k">${ikon(ik, 18)}<b>${v}</b><span>${esc(t("ky.skala." + v))}</span></span></label>`;
 const butirHtml = (k, i) => `<div class="ky-butir ky-tk-${k}" role="group" aria-labelledby="kyl-${k}"><span class="ky-ik">${ikon(IK_BUTIR[k], 20)}</span><span class="ky-no">${i + 1}</span><span class="ky-q" id="kyl-${k}"><b>${esc(t("ky.b." + k))}</b><small>${esc(t("ky.q." + k))}</small></span><div class="ky-skala" role="radiogroup" aria-labelledby="kyl-${k}">${SKALA.map((o) => opsiHtml(k, o)).join("")}</div></div>`;
@@ -114,6 +100,18 @@ function gambarTren() {
   el.innerHTML = garis(lab, seri, { d: 1, label: t("ky.grafik.tren") });
 }
 
-rangka();
-gambarHasil();
-document.addEventListener("jm:bahasa", () => location.reload());
+export async function pasang() {
+  isi.innerHTML = hantuHtml(6);
+  try { D = await api("/api/keyakinan"); } catch (e) {
+    isi.innerHTML = e.kode === "fitur_belum_aktif" ? `<div class="ky-kosong">${ikon("info", 28)}<p>${esc(t("ky.belum_aktif"))}</p></div>` : galatHtml(e.kode === "jaringan" ? "jaringan" : "umum");
+    isi.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
+    return;
+  }
+  BUTIR = D.butir;
+  TERLIHAT = D.agregat.filter((a) => !a.tersembunyi);
+  S = { pilih: Object.fromEntries(BUTIR.map((k) => [k, D.jawaban?.[k] ?? 0])), butir: "" };
+  ubin();
+  rangka();
+  gambarHasil();
+  document.addEventListener("jm:bahasa", () => location.reload());
+}

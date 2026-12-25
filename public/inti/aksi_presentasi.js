@@ -4,7 +4,7 @@ import { t, tanggal } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { renderPng, kabar, judul, sumberTeks, idSeksi, unduhBlob, dataUrl, jenisSematan } from "/inti/aksi_ex.js";
 
-export const semua = () => [...document.querySelectorAll(".jm-ex")].filter((e) => e.querySelector(".jm-aksi") && e.querySelector(".jm-ex-j"));
+export const semua = () => [...document.querySelectorAll(".jm-ex")].filter((e) => e.querySelector(".jm-aksi:not(.jm-aksi-auto)") && e.querySelector(".jm-ex-j"));
 const judulHalaman = () => document.querySelector("h1")?.textContent.trim() || document.title;
 
 /* ---- Presentasi layar penuh ---- */

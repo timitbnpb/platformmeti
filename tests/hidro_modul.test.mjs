@@ -38,7 +38,7 @@ test("sembilan tab punya modul dengan mulai(), halaman, CSS, ikon, dan kunci tab
   for (const k of TAB) { assert.match(baca(`public/hdr_${k}.js`), /export (async )?function mulai\(/, k); assert.match(baca("public/hidro.js"), new RegExp(`k: "${k}"`)); }
   for (const f of ["hidro.html", "hidro.css", "hidro.js", "hdr_umum.js"]) assert.ok(existsSync(new URL("../public/" + f, import.meta.url)), f);
   assert.match(baca("public/img/ikon.svg"), /id="i-hidro"/);
-  assert.match(baca("public/hidro.html"), /rg3-tab/);
+  assert.match(baca("public/hidro.html"), /id="jmdTab"/);
 });
 test("CSS dan modul hidro: tanpa hex, tanpa px pada font, tanpa style=, tanpa em dash, tanpa toLocaleString", () => {
   const c = baca("public/hidro.css");

@@ -63,7 +63,7 @@ export const peristiwaPabrik = (baris = []) => baris
   .map((b) => ({ ...b, status: statusPabrik(b.ringkas) }))
   .sort((a, b) => b.tanggal.localeCompare(a.tanggal));
 
-const URUT_FAS = ["beroperasi", "konstruksi", "rencana"];
+const URUT_FAS = ["beroperasi", "konstruksi", "rencana", "belum-dipastikan"];
 /** Fasilitas di Indonesia yang punya status dan tanggal sumber; yang beroperasi dulu. */
 export const fasilitasPabrik = (daftar = []) => daftar
   .filter((f) => f.status && f.sumber?.[0]?.tanggal)

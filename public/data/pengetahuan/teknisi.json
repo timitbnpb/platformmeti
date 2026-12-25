@@ -1,0 +1,1626 @@
+{
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "teknisi",
+  "nama": {
+    "id": "Teknisi operasi dan pemeliharaan",
+    "en": "Operations and maintenance technicians",
+    "zh": "运维技术人员"
+  },
+  "tema": [
+    {
+      "k": "jaringan",
+      "nama": {
+        "id": "Sambungan dan jaringan",
+        "en": "Grid connection",
+        "zh": "并网"
+      }
+    },
+    {
+      "k": "proteksi",
+      "nama": {
+        "id": "Proteksi dan instalasi",
+        "en": "Protection and installation",
+        "zh": "保护与安装"
+      }
+    },
+    {
+      "k": "mutu",
+      "nama": {
+        "id": "Mutu daya",
+        "en": "Power quality",
+        "zh": "电能质量"
+      }
+    },
+    {
+      "k": "kinerja",
+      "nama": {
+        "id": "Kinerja dan inspeksi",
+        "en": "Performance and inspection",
+        "zh": "性能与巡检"
+      }
+    },
+    {
+      "k": "operasi",
+      "nama": {
+        "id": "Operasi dan suku cadang",
+        "en": "Operations and spares",
+        "zh": "运维与备件"
+      }
+    },
+    {
+      "k": "baterai",
+      "nama": {
+        "id": "Baterai",
+        "en": "Batteries",
+        "zh": "电池"
+      }
+    },
+    {
+      "k": "keselamatan",
+      "nama": {
+        "id": "Keselamatan kerja",
+        "en": "Work safety",
+        "zh": "作业安全"
+      }
+    },
+    {
+      "k": "limbah",
+      "nama": {
+        "id": "Limbah B3",
+        "en": "Hazardous waste",
+        "zh": "危险废物"
+      }
+    }
+  ],
+  "butir": [
+    {
+      "n": 1,
+      "k": "integrasi-on-grid",
+      "tema": "jaringan",
+      "judul": {
+        "id": "Menyambung ke jaringan PLN tanpa mengganggu",
+        "en": "Connecting to the PLN grid without disturbing it",
+        "zh": "并网而不干扰电网"
+      },
+      "isi": {
+        "id": "Pengguna PLTS atap wajib menjaga keamanan dan keandalan jaringan pemegang izin usaha listrik (PLN atau lainnya). Instalasinya harus mengikuti SNI atau standar internasional. Sebelum pasang, ajukan permohonan ke pemegang jaringan dan cek kuota serta kewajiban Sertifikat Laik Operasi (SLO).",
+        "en": "Rooftop solar users must keep the security and reliability of the grid operator (PLN or another licence holder). Installations must follow SNI (Indonesian national standards) or international standards. Before installing, apply to the grid operator and check the quota and the Sertifikat Laik Operasi (SLO, operating-worthiness certificate) obligation.",
+        "zh": "屋顶光伏用户必须保障电网持证企业（PLN 或其他）的安全与可靠运行。安装须符合 SNI（印尼国家标准）或国际标准。安装前向电网方提交申请，并核对配额和 SLO（运行合格证书）要求。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Pasal 5 Permen ESDM 2/2024 hanya mengatur PLTS atap. Pembangkit lain tunduk pada aturan jaringan (grid code) Permen ESDM 20/2020.",
+        "en": "Article 5 of Permen ESDM 2/2024 covers rooftop solar only. Other plants follow the grid code, Permen ESDM 20/2020.",
+        "zh": "Permen ESDM 2/2024 第5条仅适用于屋顶光伏；其他电站适用并网规程 Permen ESDM 20/2020。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        },
+        {
+          "nama": "Permen ESDM 20/2020 Aturan Jaringan, Aturan Penyambungan CC 4.4.2",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/PM%20ESDM%20No%2020%20Tahun%202020.pdf",
+          "tanggal": "2020"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        },
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "k": "anti-islanding",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Proteksi anti-islanding pada inverter",
+        "en": "Anti-islanding protection on inverters",
+        "zh": "逆变器防孤岛保护"
+      },
+      "isi": {
+        "id": "Inverter PLTS atap wajib punya fungsi anti-islanding, yaitu berhenti memasok jaringan saat listrik PLN padam agar petugas lapangan aman. Ujilah saat komisioning bersama uji sinkronisasi, dan simpan lembar data inverter. Sistem berbaterai tetap harus mempertahankan proteksi ini.",
+        "en": "Rooftop solar inverters must have anti-islanding: they stop feeding the grid when PLN power is down, keeping line workers safe. Test it at commissioning together with grid synchronisation and keep the inverter data sheet. Battery-backed systems must keep this protection.",
+        "zh": "屋顶光伏逆变器必须具备防孤岛功能：PLN 停电时停止向电网送电，以保护现场人员。调试时与并网同步一起测试，并保存逆变器数据表。带电池的系统同样须保留该保护。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "k": "zero-export",
+      "tema": "jaringan",
+      "judul": {
+        "id": "Perangkat zero export dan kelebihan listrik",
+        "en": "Zero export devices and surplus power",
+        "zh": "零出口装置与余电"
+      },
+      "isi": {
+        "id": "Untuk PLTS atap, kelebihan listrik yang masuk ke jaringan tidak diperhitungkan dalam tagihan Anda. Jadi ekspor tidak menghasilkan potongan. Perangkat pembatas ekspor tidak disebut sebagai kewajiban di Permen ESDM 2/2024, tetapi bisa diminta dalam persetujuan PLN atau kajian teknis. Tanyakan dulu, lalu uji fungsinya bila dipasang.",
+        "en": "For rooftop solar, surplus electricity sent to the grid is not counted in your bill, so exporting earns no credit. Permen ESDM 2/2024 does not list an export limiter as mandatory, although PLN approval or a technical study may require one. Ask first, then test it if installed.",
+        "zh": "屋顶光伏送入电网的余电不计入电费结算，因此出口没有抵扣。Permen ESDM 2/2024 未把出口限制装置列为强制要求，但 PLN 批复或技术评估可能要求安装。请先询问；若安装须测试功能。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyiratkan ekspor dilarang. Aturannya: kelebihan ekspor tidak diperhitungkan (Pasal 13).",
+        "en": "The material implies export is banned. The rule says surplus is not counted (Article 13).",
+        "zh": "原文暗示禁止出口；法规实际是余电不予结算（第13条）。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "k": "hibrida-genset",
+      "tema": "jaringan",
+      "judul": {
+        "id": "Sinkronisasi PLTS hibrida dengan genset",
+        "en": "Synchronising hybrid solar with a genset",
+        "zh": "光伏与柴油机组混合运行"
+      },
+      "isi": {
+        "id": "Pada sistem gabungan PLTS dan genset, pengendali perlu menurunkan daya PLTS agar beban genset tidak jatuh di bawah batas minimumnya. Satu panduan pabrikan menyebut batas yang lazim sekitar 30% dari daya nominal genset untuk menghindari keausan berlebih. Angka yang Anda pakai tetap harus dari pabrikan genset Anda: minta secara tertulis, lalu uji saat beban siang rendah.",
+        "en": "In a combined solar and genset system, the controller needs to reduce solar output so the genset load does not fall below its minimum. One manufacturer guide gives a typical floor of about 30% of the genset's nominal power to avoid excessive wear. The figure you use must still come from your genset maker: ask for it in writing, then test when daytime load is low.",
+        "zh": "在光伏与柴油发电机组合系统中，控制器需要降低光伏出力，使发电机负载不低于其最低限值。一份厂商指南给出的常见下限约为发电机额定功率的30%，以避免过度磨损。实际采用的数值仍须以您发电机厂商的为准：请索取书面数据，并在白天负载较低时进行测试。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Ditambahkan angka lazim dari panduan pabrikan. Klaim bahwa hal ini wajib diatur sejak desain dibuang karena tidak ada dasar kewajibannya.",
+        "en": "Added the typical figure from a manufacturer guide. The claim that this is mandatory from design was removed because no obligation was found.",
+        "zh": "补充了厂商指南中的常见数值。删除了“设计阶段必须规定”的说法，因为未找到相应的强制依据。"
+      },
+      "sumber": [
+        {
+          "nama": "Fronius PV System Controller, Easy Commissioning Guide (arsip komunitas Victron)",
+          "url": "https://communityarchive.victronenergy.com/storage/attachments/se-qg-easy-commissioning-guide-pv-system-controlle.pdf",
+          "tanggal": "2017-02"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 5,
+      "k": "ats",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Saklar pindah otomatis (ATS) untuk beban kritis",
+        "en": "Automatic transfer switch (ATS) for critical loads",
+        "zh": "关键负荷的自动转换开关"
+      },
+      "isi": {
+        "id": "Bila sistem hibrida memasok beban kritis, pertimbangkan saklar pindah otomatis (ATS) agar perpindahan antara PLN, inverter baterai, dan genset tidak bertabrakan. Minta diagram pengunci antarsumber, sepakati waktu pindahnya, lalu uji pemadaman secara berkala. Serahkan pemasangannya kepada instalatir listrik berizin.",
+        "en": "If a hybrid system supplies critical loads, consider an automatic transfer switch (ATS) so that changeovers between PLN, the battery inverter and the genset do not collide. Ask for the source interlock diagram, agree on the transfer time, then run outage tests periodically. Leave the installation to a licensed electrical contractor.",
+        "zh": "如果混合系统为关键负载供电，可考虑安装自动转换开关（ATS），避免PLN、电池逆变器和发电机之间切换时发生冲突。请索取各电源之间的联锁图，约定切换时间，并定期做停电测试。安装应交由持证电气承包商完成。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 6,
+      "k": "proteksi-dc-ac",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Proteksi berlapis di sisi DC dan AC",
+        "en": "Layered protection on DC and AC sides",
+        "zh": "直流与交流侧分层保护"
+      },
+      "isi": {
+        "id": "Inverter PLTS atap minimal punya anti-islanding, proteksi frekuensi dan tegangan lebih atau kurang, panas lebih, surge arrester, arus lebih, dan deteksi gangguan tanah DC. Sakelar, gawai proteksi, dan pembumian mengikuti SNI 0225:2020 (PUIL). Minta daftar pemutus DC, SPD, dan MCB atau MCCB di diagram satu garis.",
+        "en": "Rooftop solar inverters must at least provide anti-islanding, over and under frequency and voltage, over-temperature, surge arrester, overcurrent and DC ground fault detection. Switches, protective devices and earthing follow SNI 0225:2020 (PUIL, the general electrical installation requirements). Ask for DC isolators, SPDs and breakers to be shown on the single-line diagram.",
+        "zh": "屋顶光伏逆变器至少须具备防孤岛、过欠频与过欠压、过热、浪涌保护、过流和直流接地故障检测。开关、保护装置和接地按 SNI 0225:2020（PUIL，电气安装通用要求）执行。请在单线图上标明直流隔离开关、SPD 和断路器。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Daftar bahan bukan daftar minimum resmi; daftar resmi adalah fungsi proteksi inverter dan rujukan PUIL.",
+        "en": "The material's list is not the official minimum; the official one covers inverter functions plus PUIL.",
+        "zh": "原文清单并非官方最低要求；官方要求是逆变器保护功能并引用 PUIL。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "k": "pembumian",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Pembumian dan proteksi petir",
+        "en": "Earthing and lightning protection",
+        "zh": "接地与防雷"
+      },
+      "isi": {
+        "id": "Ukur tahanan pembumian saat komisioning, dan semua bagian konduktif terbuka dihubungkan ke satu titik pembumian. Instalasi mengikuti SNI 0225:2020. Sesudah itu, jadwalkan pengukuran ulang, terutama setelah sambaran petir, dan catat nilainya supaya perubahan terlihat.",
+        "en": "Measure earth resistance at commissioning and bond all exposed conductive parts to a single earth point, following SNI 0225:2020. Afterwards schedule re-measurement, especially after lightning strikes, and log the values so changes show.",
+        "zh": "调试时测量接地电阻，所有外露导电部件连接到同一接地点，并按 SNI 0225:2020 执行。之后定期复测，尤其在雷击后，记录数值以便发现变化。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": "tahanan-isolasi",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Uji tahanan isolasi kabel DC",
+        "en": "Insulation resistance testing of DC cables",
+        "zh": "直流电缆绝缘电阻测试"
+      },
+      "isi": {
+        "id": "Uji tahanan isolasi sistem termasuk syarat komisioning PLTS atap. Ulangi saat inspeksi berkala karena sinar UV dan panas merusak isolasi kabel luar ruangan. Lakukan oleh teknisi kompeten, bandingkan dengan hasil awal, dan ganti bagian yang nilainya turun jauh.",
+        "en": "Insulation resistance testing is part of rooftop solar commissioning. Repeat it at periodic inspections because UV and heat degrade outdoor cable insulation. Have a competent technician do it, compare with the initial results and replace parts whose values fall sharply.",
+        "zh": "绝缘电阻测试是屋顶光伏调试要求之一。由于紫外线和高温会损伤户外电缆绝缘，定期检查时应重复测试。由合格技术人员操作，与初始值比较，更换明显下降的部分。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "k": "konektor-mc4",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Konektor MC4 satu merek dan sambungan rapat",
+        "en": "Same-brand MC4 connectors and tight joints",
+        "zh": "同品牌 MC4 连接器与可靠连接"
+      },
+      "isi": {
+        "id": "Pasang konektor DC dari jenis dan pabrikan yang sama di kedua sisi. Stäubli, pembuat konektor MC4, menyatakan campuran merek tidak diizinkan karena dapat menimbulkan gangguan tersembunyi sampai kebakaran, meski bentuknya tampak cocok. Krimping dengan alat yang dianjurkan pabrikan dan minta teknisi yang kompeten memeriksa sambungan dengan kamera termal saat beban tinggi.",
+        "en": "Fit DC connectors of the same type from the same manufacturer on both sides. Stäubli, maker of the MC4 connector, states that mixing brands is not permitted because it can cause hidden faults and even fire, even when the shapes appear to fit. Crimp with the tool the manufacturer recommends and have a competent technician check the joints with a thermal camera under high load.",
+        "zh": "两端应使用同一厂商、同一型号的直流连接器。MC4连接器厂商Stäubli指出，不允许混用不同品牌，即使外形看似匹配，也可能引发隐蔽故障乃至火灾。请使用厂商推荐的压接工具，并请合格技术人员在高负载时用热像仪检查接头。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Peringatan campuran merek terbukti dari tulisan pabrikan. Saran alat krimping dan kamera termal adalah saran praktis.",
+        "en": "The mixed brand warning is confirmed by the manufacturer's own article. The crimping tool and thermal camera points are practical advice.",
+        "zh": "混用品牌的警告已由厂商文章证实。压接工具和热像仪部分为实用建议。"
+      },
+      "sumber": [
+        {
+          "nama": "Stäubli, Avoid Cross-mating of PV Connectors (AltEnergyMag)",
+          "url": "https://altenergymag.com/article/2022/04/avoid-cross-mating-of-pv-connectors/37093",
+          "tanggal": "2022-04-21"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 10,
+      "k": "manajemen-kabel",
+      "tema": "proteksi",
+      "judul": {
+        "id": "Kabel di bawah panel",
+        "en": "Cable management under the panels",
+        "zh": "组件下方的线缆管理"
+      },
+      "isi": {
+        "id": "Ikat kabel PV rapi dengan klem tahan UV, jauhkan dari tepi logam tajam dan genangan. Ikat plastik bisa getas, jadi masukkan pengecekan klem ke jadwal pemeliharaan. Ganti yang putus sebelum kabel menggantung atau tergesek.",
+        "en": "Tie PV cables neatly with UV-resistant clips, away from sharp metal edges and standing water. Plastic ties can turn brittle, so include clip checks in the maintenance schedule and replace broken ones before cables sag or chafe.",
+        "zh": "用耐紫外线线夹整齐固定光伏电缆，远离锋利金属边缘和积水。塑料扎带会老化变脆，应把线夹检查列入维护计划，在电缆下垂或磨损前更换。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 11,
+      "k": "faktor-daya",
+      "tema": "mutu",
+      "judul": {
+        "id": "Faktor daya dan biaya kVArh",
+        "en": "Power factor and kVArh charges",
+        "zh": "功率因数与无功电费"
+      },
+      "isi": {
+        "id": "Pada golongan tarif yang dikenai kVArh, seperti B-3, I-3, dan I-4, biaya kelebihan daya reaktif berlaku bila faktor daya rata-rata bulanan di bawah 0,85. PLTS yang hanya memasok daya aktif (kW) mengurangi kWh dari PLN, sehingga faktor daya terukur bisa turun. Bandingkan kVArh dan kWh di tagihan sebelum dan sesudah pasang, lalu pertimbangkan kapasitor bank atau pengaturan daya reaktif inverter.",
+        "en": "In tariff classes subject to kVArh, such as B-3, I-3 and I-4, excess reactive power is charged when the monthly average power factor is below 0.85. Solar that supplies only active power (kW) cuts PLN kWh, so the metered power factor can drop. Compare kVArh and kWh on bills before and after installation, then consider capacitor banks or inverter reactive power control.",
+        "zh": "在适用 kVArh 的电价类别（如 B-3、I-3、I-4）中，月平均功率因数低于 0.85 时收取超额无功（kVArh）费用。只供有功（kW）的光伏会减少 PLN 电量，使计量功率因数下降。请比较安装前后账单的 kVArh 与 kWh，再考虑电容器组或逆变器无功调节。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 7/2024 tentang Tarif Tenaga Listrik (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%207%20Tahun%202024.pdf",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 12,
+      "k": "thd-harmonik",
+      "tema": "mutu",
+      "judul": {
+        "id": "Memantau distorsi harmonik (THD)",
+        "en": "Monitoring harmonic distortion (THD)",
+        "zh": "监测谐波畸变（THD）"
+      },
+      "isi": {
+        "id": "Aturan jaringan membatasi distorsi harmonik tegangan total (THD) di titik sambung: 5,0% pada 66 kV, 2,5% pada 150 kV, dan 1,5% pada 500 kV. Sambungan distribusi diatur dalam aturan distribusi, jadi tanyakan batasnya ke PLN. Minta laporan uji THD inverter dan ukur di titik sambung bila ada keluhan.",
+        "en": "The grid code caps total voltage harmonic distortion (THD) at the connection point: 5.0% at 66 kV, 2.5% at 150 kV and 1.5% at 500 kV. Distribution connections follow the distribution code, so ask PLN for the limit. Request the inverter THD test report and measure at the connection point if there are complaints.",
+        "zh": "并网规程限定并网点总电压谐波畸变率（THD）：66 kV 为 5.0%，150 kV 为 2.5%，500 kV 为 1.5%。配电侧接入适用配电规程，限值请向 PLN 询问。索取逆变器 THD 测试报告；如有投诉，在并网点测量。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 20/2020 Aturan Jaringan, Aturan Penyambungan CC 3.3.1",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/PM%20ESDM%20No%2020%20Tahun%202020.pdf",
+          "tanggal": "2020"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 13,
+      "k": "string-sizing",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Orientasi seragam dan ukuran string",
+        "en": "Uniform orientation and string sizing",
+        "zh": "组串朝向一致与设计"
+      },
+      "isi": {
+        "id": "Susun modul dalam satu string dengan arah, kemiringan, dan bayangan yang serupa agar modul teduh tidak menurunkan seluruh rangkaian. Pisahkan bidang atap yang berbeda ke masukan MPPT yang berbeda, dan cek tegangan string pada suhu terendah di lokasi terhadap batas inverter.",
+        "en": "Group modules in one string with similar orientation, tilt and shading so that a shaded module does not drag down the whole string. Put different roof faces on different MPPT inputs, and check string voltage at the lowest site temperature against the inverter limits.",
+        "zh": "同一组串内的组件应朝向、倾角和遮挡情况相近，避免被遮挡的组件拖累整串。不同屋面分接到不同的MPPT输入，并对照逆变器限值核对当地最低气温下的组串电压。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 14,
+      "k": "rasio-dc-ac",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Kapasitas menurut inverter dan oversizing DC",
+        "en": "Capacity by inverter and DC oversizing",
+        "zh": "按逆变器计容量与直流超配"
+      },
+      "isi": {
+        "id": "Untuk PLTS atap, kapasitas sistem ditentukan dari total kapasitas inverter, bukan daya modul. Ketentuan ini sudah berlaku sejak Permen ESDM 2/2024. Oversizing modul tetap dibatasi spesifikasi inverter: cek tegangan, arus, dan daya DC maksimum di lembar data.",
+        "en": "For rooftop solar, system capacity is set by total inverter capacity, not module power. This has applied since Permen ESDM 2/2024. Module oversizing is still limited by the inverter specification: check maximum DC voltage, current and power on the data sheet.",
+        "zh": "屋顶光伏的系统容量按逆变器总容量确定，而非组件功率。该规定自 Permen ESDM 2/2024 起即已适用。组件超配仍受逆变器规格限制：请查数据表的最大直流电压、电流和功率。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut pembaruan 2026; dasarnya sudah ada di Pasal 19 dan 27 aturan 2024.",
+        "en": "The material cites a 2026 update; the basis is already in Articles 19 and 27 of the 2024 rule.",
+        "zh": "原文称 2026 年更新；依据实为 2024 年法规第19、27条。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi surya",
+            "en": "Solar energy",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "k": "dokumentasi-panel",
+      "tema": "operasi",
+      "judul": {
+        "id": "Dokumen teknis di ruang panel",
+        "en": "Technical documents in the panel room",
+        "zh": "配电室内的技术资料"
+      },
+      "isi": {
+        "id": "Simpan diagram satu garis terbaru (as built), denah atap, data peralatan, nomor darurat, cara mematikan sistem, dan manual inverter di tempat yang mudah dijangkau. Perbarui setiap ada penggantian komponen dan sediakan salinan digital.",
+        "en": "Keep the current as-built single-line diagram, roof layout, equipment data, emergency contacts, shutdown steps and inverter manuals within easy reach. Update them after every replacement and keep a digital copy.",
+        "zh": "将最新竣工单线图、屋面布置图、设备资料、应急电话、停机步骤和逆变器手册放在易取处。每次更换部件后更新，并保留电子副本。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 16,
+      "k": "monitoring-alarm",
+      "tema": "operasi",
+      "judul": {
+        "id": "Sistem pemantauan dan alarm",
+        "en": "Monitoring system and alarms",
+        "zh": "监控系统与告警"
+      },
+      "isi": {
+        "id": "Atur alarm otomatis untuk komunikasi putus, gangguan inverter, dan produksi turun mendadak. Tentukan siapa menerima alarm, berapa lama harus ditanggapi, dan catat tindakannya. Uji alarm secara berkala agar tidak diam saat dibutuhkan.",
+        "en": "Set automatic alarms for lost communication, inverter faults and sudden production drops. Define who receives them, the response time, and log actions. Test the alarms periodically so they do not stay silent when needed.",
+        "zh": "设置通信中断、逆变器故障和发电量骤降的自动告警。明确接收人、响应时限并记录处置。定期测试告警，避免关键时刻失灵。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 17,
+      "k": "kimia-baterai",
+      "tema": "baterai",
+      "judul": {
+        "id": "Memilih kimia baterai: LFP atau NMC",
+        "en": "Choosing battery chemistry: LFP or NMC",
+        "zh": "电池体系选择：LFP 或 NMC"
+      },
+      "isi": {
+        "id": "Untuk penyimpanan diam, LFP banyak dipilih karena umumnya lebih stabil terhadap panas dibanding NMC atau NCA. Semua baterai lithium tetap bisa mengalami thermal runaway, yaitu panas berantai yang berujung api. Minta sertifikat keselamatan seperti IEC 62619 untuk sel dan baterai industri.",
+        "en": "For stationary storage, LFP is often chosen because it is generally more heat stable than NMC or NCA. Every lithium battery can still go into thermal runaway, a self-heating chain that ends in fire. Ask for safety certification such as IEC 62619 for industrial cells and batteries.",
+        "zh": "固定式储能常选 LFP，因其热稳定性一般优于 NMC 或 NCA。但任何锂电池仍可能发生热失控，即自加热连锁反应最终起火。请索取安全认证，如工业电芯和电池适用的 IEC 62619。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Sandia National Laboratories, Battery Concerns for BESS Batteries",
+          "url": "https://www.sandia.gov/app/uploads/sites/273/2026/08/Battery-Concerns-for-BESS-Batteries-cgs-R4.pdf",
+          "tanggal": "2026-08"
+        },
+        {
+          "nama": "IEC 62619:2022, IEC Webstore",
+          "url": "https://webstore.iec.ch/en/publication/64073",
+          "tanggal": "2022"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "k": "bms",
+      "tema": "baterai",
+      "judul": {
+        "id": "Memantau Battery Management System (BMS)",
+        "en": "Monitoring the battery management system (BMS)",
+        "zh": "监控电池管理系统（BMS）"
+      },
+      "isi": {
+        "id": "Minta tim perawatan memantau pengisian, kesehatan sel, tegangan, dan suhu tiap modul baterai lewat sistem pengelola baterai (BMS), sesuai rentang aman pabrikan. Pasang alarm suhu dan tegangan, unduh catatan secara rutin, dan jangan mematikan proteksi BMS.",
+        "en": "Have the maintenance team monitor charge, cell health, voltage and temperature of each battery module through the battery management system (BMS), within the maker's safe ranges. Set temperature and voltage alarms, download logs regularly and never disable BMS protection.",
+        "zh": "请运维团队通过电池管理系统（BMS）监控各电池模块的电量、电芯健康、电压和温度，使其保持在厂商规定的安全范围内。设置温度和电压报警，定期下载日志，切勿关闭BMS保护。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "k": "depth-of-discharge",
+      "tema": "baterai",
+      "judul": {
+        "id": "Kedalaman pengosongan (DoD) dan umur baterai",
+        "en": "Depth of discharge (DoD) and battery life",
+        "zh": "放电深度（DoD）与电池寿命"
+      },
+      "isi": {
+        "id": "Kedalaman pengosongan memengaruhi umur siklus baterai: makin sering dikuras habis, makin cepat aus. Ikuti batas DoD pabrikan dan baca syarat garansinya, karena sebagian garansi dibatasi jumlah siklus pada DoD tertentu.",
+        "en": "Depth of discharge affects cycle life: the more often a battery is drained deeply, the faster it wears. Follow the maker's DoD limit and read the warranty, since some warranties are capped by cycles at a given DoD.",
+        "zh": "放电深度影响循环寿命：深度放电越频繁，老化越快。遵守厂家 DoD 限值并阅读质保条款，部分质保按特定 DoD 下的循环次数限定。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "k": "suhu-ruang-baterai",
+      "tema": "baterai",
+      "judul": {
+        "id": "Suhu dan ventilasi ruang baterai",
+        "en": "Battery room temperature and ventilation",
+        "zh": "电池室温度与通风"
+      },
+      "isi": {
+        "id": "Suhu tinggi mempercepat penurunan kapasitas baterai. Jaga suhu dan aliran udara sesuai spesifikasi pabrikan, pasang pemantau suhu ruang, dan beri jarak servis. Cek filter pendingin secara berkala.",
+        "en": "High temperature speeds up battery capacity loss. Keep temperature and airflow within the maker's specification, monitor room temperature, leave service clearance and check cooling filters regularly.",
+        "zh": "高温会加速电池容量衰减。按厂家规格控制温度与气流，监测室温，预留检修空间，并定期检查冷却滤网。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "k": "ramp-rate",
+      "tema": "jaringan",
+      "judul": {
+        "id": "Meredam perubahan produksi mendadak",
+        "en": "Smoothing sudden output changes",
+        "zh": "平滑出力骤变"
+      },
+      "isi": {
+        "id": "Pembangkit energi terbarukan intermiten yang tersambung ke jaringan harus bisa mengatur daya aktif, termasuk membatasi daya dan laju perubahan atas perintah pengelola sistem. Pada PLTS skala besar, baterai dapat dipakai untuk menahan turun naik akibat awan. Sepakati batas laju perubahan dengan PLN sebelum desain baterai.",
+        "en": "Grid-connected intermittent renewable plants must control active power, including limiting output and ramp rate on the system operator's instruction. In large solar plants, batteries can absorb swings caused by clouds. Agree ramp limits with PLN before sizing the battery.",
+        "zh": "并网的波动性可再生能源电站须能调节有功功率，包括按调度指令限制出力和爬坡率。大型光伏可用电池缓冲云层造成的波动。设计电池前请与 PLN 商定爬坡限值。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 20/2020 Aturan Jaringan, Aturan Penyambungan CC 4.4.2",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/PM%20ESDM%20No%2020%20Tahun%202020.pdf",
+          "tanggal": "2020"
+        },
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "k": "prakiraan-produksi",
+      "tema": "jaringan",
+      "judul": {
+        "id": "Perkiraan produksi untuk PLN",
+        "en": "Production forecasts for PLN",
+        "zh": "向 PLN 报送发电预测"
+      },
+      "isi": {
+        "id": "Produsen listrik swasta yang punya perjanjian jual beli dengan PLN untuk pembangkit intermiten wajib menyampaikan perkiraan produksi bulanan dan tahunan. Siapkan data historis, alat pencatat yang memadai, dan metode yang disepakati dengan pengatur sistem (dispatcher), lalu pantau selisih perkiraan dengan hasil nyata.",
+        "en": "Independent producers with a PLN power purchase agreement for intermittent plants must submit monthly and annual production estimates. Prepare historical data, adequate recording equipment and a method agreed with the dispatcher, then track forecast error.",
+        "zh": "与 PLN 签订购电协议的独立发电商，其波动性电站须报送月度和年度发电量预测。准备历史数据、合格的记录设备及与调度商定的方法，并跟踪预测偏差。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 Pasal 38 (salinan di Pasal.id)",
+          "url": "https://pasal.id/peraturan/permen/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar peraturan",
+            "en": "Regulation list",
+            "zh": "法规清单"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "k": "cadangan-vs-peak-shaving",
+      "tema": "baterai",
+      "judul": {
+        "id": "Cadangan pemadaman dan peak shaving",
+        "en": "Backup reserve and peak shaving",
+        "zh": "备用电量与削峰"
+      },
+      "isi": {
+        "id": "Bila satu baterai dipakai untuk memangkas beban puncak sekaligus cadangan saat listrik padam, tetapkan batas sisa isi minimum. Hitung dari daya beban kritis dikali lama cadangan yang Anda butuhkan, lalu tambah margin untuk penurunan kapasitas.",
+        "en": "If one battery is used both for peak shaving and for backup during outages, set a minimum state of charge. Calculate it from critical load power times the backup duration you need, then add a margin for capacity fade.",
+        "zh": "如果同一组电池既用于削峰又用于停电备用，应设定最低剩余电量。按关键负载功率乘以所需备用时长计算，再为容量衰减留出余量。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "k": "modul-baterai-campuran",
+      "tema": "baterai",
+      "judul": {
+        "id": "Mencampur modul baterai lama dan baru",
+        "en": "Mixing old and new battery modules",
+        "zh": "新旧电池模块混用"
+      },
+      "isi": {
+        "id": "Jangan memparalel modul baterai lama dan baru yang tingkat ausnya berbeda tanpa persetujuan tertulis pabrikan. Saat menambah kapasitas, minta konfirmasi kecocokan model, versi perangkat lunak BMS, dan dampaknya pada garansi.",
+        "en": "Do not parallel old and new battery modules with different wear without the maker's written approval. When adding capacity, ask for confirmation of model compatibility, BMS software version and the effect on warranty.",
+        "zh": "未经厂商书面同意，不要将老化程度不同的新旧电池模块并联。扩容时请确认型号兼容性、BMS软件版本以及对质保的影响。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 25,
+      "k": "kalibrasi-sensor",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Kalibrasi sensor radiasi dan suhu",
+        "en": "Calibrating irradiance and temperature sensors",
+        "zh": "辐照与温度传感器校准"
+      },
+      "isi": {
+        "id": "Sensor radiasi yang kotor atau meleset membuat rasio performa terlihat salah. Bersihkan sensor bersama jadwal cuci panel, kalibrasi ulang sesuai anjuran pabrikan, dan catat tanggalnya. Pada pembangkit besar, tambahkan sensor sesuai luas lahan.",
+        "en": "A dirty or drifting irradiance sensor makes performance ratio look wrong. Clean sensors along with panel washing, recalibrate as the maker advises and record the dates. Large plants should add sensors in proportion to their area.",
+        "zh": "辐照传感器脏污或漂移会使性能比失真。随组件清洗一并清洁传感器，按厂家建议复校并记录日期。大型电站应按面积增设传感器。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 26,
+      "k": "performance-ratio",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Analisis Performance Ratio tiap bulan",
+        "en": "Monthly performance ratio analysis",
+        "zh": "每月性能比分析"
+      },
+      "isi": {
+        "id": "Performance Ratio membandingkan kWh yang dihasilkan dengan yang seharusnya dari radiasi terukur. Hitung tiap bulan dengan cara yang sama (merujuk IEC 61724), lalu bandingkan dengan tahun sebelumnya. Penurunan bisa berasal dari kotoran, bayangan, atau komponen rusak; telusuri satu per satu.",
+        "en": "Performance ratio compares kWh produced with what measured irradiance should give. Calculate it monthly the same way (see IEC 61724) and compare year on year. A drop may come from soiling, shading or faulty parts; check each.",
+        "zh": "性能比是实际发电量与按实测辐照应发电量之比。每月用同一方法计算（参照 IEC 61724）并做同比。下降可能来自积灰、遮挡或部件故障，应逐项排查。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 27,
+      "k": "vegetasi-bayangan",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Bayangan musiman dan tanaman",
+        "en": "Seasonal shading and vegetation",
+        "zh": "季节性遮挡与植被"
+      },
+      "isi": {
+        "id": "Posisi matahari berubah sepanjang tahun dan pohon terus tumbuh, jadi bayangan baru bisa muncul. Jadwalkan inspeksi dan pemangkasan beberapa bulan sekali, lebih sering saat musim hujan. Foto dari titik yang sama agar perubahannya terlihat.",
+        "en": "The sun's position changes through the year and trees keep growing, so new shade can appear. Schedule inspection and trimming every few months, more often in the rainy season. Photograph from the same spots to see changes.",
+        "zh": "太阳位置随季节变化，树木持续生长，可能出现新的遮挡。每隔数月检查修剪，雨季更频繁。在固定点位拍照以便对比。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 28,
+      "k": "suku-cadang",
+      "tema": "operasi",
+      "judul": {
+        "id": "Persediaan suku cadang kritis",
+        "en": "Stocking critical spare parts",
+        "zh": "关键备件储备"
+      },
+      "isi": {
+        "id": "Simpan sekring DC, konektor, SPD, dan kipas inverter yang sesuai model di lokasi. Dalam kontrak pemeliharaan, minta daftar suku cadang minimum, stok awal, serta siapa yang menyimpan dan mengisi ulang. Periksa stok setiap kali terpakai.",
+        "en": "Keep matching DC fuses, connectors, SPDs and inverter fans on site. In the maintenance contract, require a minimum spares list, initial stock and who stores and replenishes. Check stock after each use.",
+        "zh": "现场储备与型号匹配的直流熔断器、连接器、SPD 和逆变器风扇。运维合同中要求最低备件清单、初始库存及保管与补货责任。每次领用后盘点。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "IEA PVPS Task 13, Guidelines for O&M of PV Power Plants in Different Climates",
+          "url": "https://iea-pvps.org/wp-content/uploads/2022/11/IEA-PVPS-Report-T13-25-2022-OandM-Guidelines.pdf",
+          "tanggal": "2022"
+        },
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 29,
+      "k": "frekuensi-cuci",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Menentukan frekuensi cuci panel",
+        "en": "Deciding how often to wash panels",
+        "zh": "确定清洗频次"
+      },
+      "isi": {
+        "id": "Tidak ada satu jadwal yang cocok untuk semua lokasi. Di area berdebu atau dekat pantai, ukur penurunan produksi, lalu cuci bila nilai kWh yang kembali lebih besar daripada biaya cuci. Kajian NREL menunjukkan cuci tidak selalu menguntungkan, apalagi bila hujan sering.",
+        "en": "No single schedule suits all sites. In dusty or coastal areas, measure the production loss and wash when recovered kWh is worth more than the cost. NREL notes cleaning is not always economic, especially with frequent rain.",
+        "zh": "没有适用于所有场地的固定周期。在多尘或近海地区，测量发电损失，当挽回电量价值高于清洗费用时再清洗。NREL 指出清洗并非总是划算，尤其降雨频繁时。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 30,
+      "k": "korosi-pesisir",
+      "tema": "operasi",
+      "judul": {
+        "id": "Korosi di daerah pesisir",
+        "en": "Corrosion in coastal areas",
+        "zh": "沿海地区腐蚀"
+      },
+      "isi": {
+        "id": "Udara laut mempercepat korosi dan pengotoran. Pilih baut dan rangka yang tahan karat sesuai spesifikasi perancang, hindari logam berbeda bersentuhan langsung, dan periksa kekencangan serta karat lebih sering daripada di pedalaman.",
+        "en": "Sea air speeds corrosion and soiling. Choose corrosion-resistant bolts and structures to the designer's specification, avoid direct contact of dissimilar metals and check tightness and rust more often than inland.",
+        "zh": "海风加速腐蚀与积污。按设计规格选用耐蚀螺栓和支架，避免异种金属直接接触，检查紧固和锈蚀的频率应高于内陆。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Kata wajib untuk baut baja tahan karat tidak punya dasar aturan yang ditemukan; ini praktik yang disarankan.",
+        "en": "No regulation was found making stainless bolts mandatory; it is recommended practice.",
+        "zh": "未找到强制使用不锈钢螺栓的法规；这是建议做法。"
+      },
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 31,
+      "k": "emergency-stop",
+      "tema": "keselamatan",
+      "judul": {
+        "id": "Menguji tombol darurat (E-Stop)",
+        "en": "Testing the emergency stop",
+        "zh": "测试急停按钮"
+      },
+      "isi": {
+        "id": "Pastikan tombol pemutus darurat di dekat ruang inverter atau baterai dan akses atap berfungsi, lalu sertakan ujinya dalam inspeksi rutin. Tulis langkah mematikan sistem di dekat tombol dan latih petugas jaga. Minta teknisi yang kompeten melakukan ujinya, dan anggap kabel DC dari panel tetap bertegangan selama ada cahaya.",
+        "en": "Make sure the emergency stop buttons near the inverter or battery room and the roof access work, and include testing them in routine inspections. Post the shutdown steps next to each button and train duty staff. Have a competent technician carry out the test, and treat the DC cables from the panels as live whenever there is light.",
+        "zh": "确保逆变器室或电池室以及屋顶通道附近的急停按钮功能正常，并将其测试纳入例行巡检。在按钮旁张贴停机步骤，并培训值班人员。测试应由合格技术人员进行；只要有光照，就应视组件侧直流电缆为带电。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 32,
+      "k": "mikrogrid-desa",
+      "tema": "jaringan",
+      "judul": {
+        "id": "Pembatasan daya pada mikrogrid desa",
+        "en": "Power limiting in village microgrids",
+        "zh": "村级微网限功率"
+      },
+      "isi": {
+        "id": "Pada PLTS dan baterai komunal tanpa PLN, pertimbangkan pembatas arus atau daya di tiap rumah agar pemakaian bersamaan tidak membuat inverter utama trip. Sepakati batas pemakaian dengan warga dan jelaskan alat mana yang boros daya.",
+        "en": "For a communal solar and battery system without PLN, consider a current or power limiter at each house so that simultaneous use does not trip the main inverter. Agree usage limits with residents and explain which appliances draw a lot of power.",
+        "zh": "对于没有PLN供电的村级光伏加储能系统，可考虑在每户安装限流或限功率装置，避免同时用电使主逆变器跳闸。与村民商定用电上限，并说明哪些电器耗电大。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 33,
+      "k": "cuci-panel-aman",
+      "tema": "keselamatan",
+      "judul": {
+        "id": "Cara aman membersihkan panel",
+        "en": "Cleaning panels safely",
+        "zh": "安全清洗组件"
+      },
+      "isi": {
+        "id": "Ikuti petunjuk pabrikan. Pedoman IEA PVPS menganjurkan air demineral dan deterjen lembut bila perlu. Jangan menginjak modul, hindari menyiram kaca panas dengan air dingin, dan pakai pelindung jatuh di atap. Frekuensinya ditentukan dari kondisi lokasi, bukan angka tetap.",
+        "en": "Follow the maker's instructions. IEA PVPS guidance suggests demineralised water with mild detergent where needed. Do not step on modules, avoid cold water on hot glass and use fall protection on roofs. Frequency depends on site conditions, not a fixed number.",
+        "zh": "遵循厂家说明。IEA PVPS 指南建议用除盐水，必要时加温和清洁剂。勿踩踏组件，避免冷水浇热玻璃，屋面作业须防坠落。清洗频次取决于现场条件，而非固定数字。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menetapkan sekitar dua bulan sekali dan tanpa deterjen; frekuensi tetap tidak didukung sumber dan deterjen lembut diperbolehkan. Anjuran tidak menyiram kaca panas adalah saran umum, belum terbaca di kedua pedoman.",
+        "en": "The material fixes about every two months and no detergent; no source supports a fixed interval, and mild detergent is allowed. The advice against cold water on hot glass is general; it was not found in either guide.",
+        "zh": "原文称约两月一次且不用清洁剂；固定周期无来源支持，温和清洁剂是允许的。避免冷水浇热玻璃为一般建议，两份指南中未读到。"
+      },
+      "sumber": [
+        {
+          "nama": "IEA PVPS Task 13, Guidelines for O&M of PV Power Plants in Different Climates",
+          "url": "https://iea-pvps.org/wp-content/uploads/2022/11/IEA-PVPS-Report-T13-25-2022-OandM-Guidelines.pdf",
+          "tanggal": "2022"
+        },
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 34,
+      "k": "termografi-drone",
+      "tema": "kinerja",
+      "judul": {
+        "id": "Audit termal dengan drone",
+        "en": "Drone thermal audits",
+        "zh": "无人机热成像检查"
+      },
+      "isi": {
+        "id": "Foto termal dari udara cepat menemukan string mati, modul, atau sel panas pada atap luas. Lakukan saat radiasi cukup, gunakan operator yang memahami aturan terbang drone, lalu konfirmasi temuan dengan pengukuran listrik di lapangan.",
+        "en": "Aerial thermal imaging quickly finds dead strings, modules or hot cells on large arrays. Fly in adequate sunlight with an operator who knows drone rules, then confirm findings with electrical measurements.",
+        "zh": "航拍热成像能快速发现大型阵列中的失效组串、组件或热点电池。在光照充足时由熟悉无人机法规的操作员执行，并用电气测量确认。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 35,
+      "k": "kebakaran-baterai",
+      "tema": "baterai",
+      "judul": {
+        "id": "Risiko kebakaran baterai",
+        "en": "Battery fire risk",
+        "zh": "电池火灾风险"
+      },
+      "isi": {
+        "id": "Baterai lithium yang mengalami thermal runaway melepas gas mudah terbakar dan sulit dipadamkan. Sediakan detektor, ventilasi, sekat tahan api, dan rencana tanggap darurat yang dibahas dengan pemadam setempat. Acuan yang dipakai luas adalah NFPA 855 dan uji UL 9540A.",
+        "en": "A lithium battery in thermal runaway releases flammable gas and is hard to extinguish. Provide detection, ventilation, fire barriers and an emergency plan agreed with the local fire service. Widely used references are NFPA 855 and the UL 9540A test.",
+        "zh": "锂电池热失控会释放可燃气体且难以扑灭。应配置探测、通风、防火分隔，并与当地消防制定应急预案。常用依据为 NFPA 855 和 UL 9540A 测试。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "US EPA, Battery Energy Storage Systems (EPA 530-F-25-013)",
+          "url": "https://www.epa.gov/system/files/documents/2025-08/battery_energy_storage_systems_fact_sheet.pdf",
+          "tanggal": "2025"
+        },
+        {
+          "nama": "Sandia National Laboratories, Battery Concerns for BESS Batteries",
+          "url": "https://www.sandia.gov/app/uploads/sites/273/2026/08/Battery-Concerns-for-BESS-Batteries-cgs-R4.pdf",
+          "tanggal": "2026-08"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "k": "rambu-tegangan",
+      "tema": "keselamatan",
+      "judul": {
+        "id": "Rambu tegangan DC tinggi",
+        "en": "High-voltage DC warning labels",
+        "zh": "高压直流警示标识"
+      },
+      "isi": {
+        "id": "Pasang label peringatan dan nama sumber pada combiner box, inverter, pemutus, dan panel utama. Label harus tahan cuaca dan sama dengan diagram satu garis, sehingga petugas tahu sumber mana yang harus dimatikan. Cek keberadaannya saat inspeksi.",
+        "en": "Label combiner boxes, inverters, breakers and main panels with warnings and source names. Labels should be weatherproof and match the single-line diagram so staff know which source to isolate. Check them at inspections.",
+        "zh": "在汇流箱、逆变器、断路器和总配电柜上张贴警示与电源名称。标识须耐候并与单线图一致，便于确认应断开的电源。检查时核对是否完好。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 37,
+      "k": "apd",
+      "tema": "keselamatan",
+      "judul": {
+        "id": "Alat pelindung diri untuk listrik dan ketinggian",
+        "en": "PPE for electrical work and heights",
+        "zh": "电气与高处作业防护"
+      },
+      "isi": {
+        "id": "Permenaker PER.08/MEN/VII/2010 tentang alat pelindung diri (APD) mewajibkan pekerja memakai APD sesuai potensi bahaya. Untuk pekerjaan PLTS di atap, siapkan helm pengaman, sarung tangan pelindung arus listrik, sepatu keselamatan, pelindung mata, dan sabuk pengaman tubuh (harness) berikut tali pengait. Cocokkan kemampuan sarung tangan dengan tegangan DC sistem dan periksa harness sebelum dipakai.",
+        "en": "Manpower Ministry Regulation (Permenaker) PER.08/MEN/VII/2010 on personal protective equipment (PPE) requires workers to wear PPE suited to the hazards. For rooftop solar work, prepare a safety helmet, gloves that protect against electric current, safety shoes, eye protection and a body harness with lanyard. Match the glove rating to the system's DC voltage and check the harness before use.",
+        "zh": "劳工部长条例（Permenaker）PER.08/MEN/VII/2010关于个人防护用品（APD）规定，工人须按危害类型佩戴防护用品。屋顶光伏作业应备好安全帽、防电流手套、安全鞋、护目装备以及带系绳的全身式安全带。手套等级应与系统直流电压匹配，安全带使用前应检查。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Dasar kewajiban APD dan jenis alatnya ditambahkan dari peraturan. Kesesuaian tegangan sarung tangan adalah saran praktis.",
+        "en": "Added the legal basis and equipment types from the regulation. Matching glove voltage is practical advice.",
+        "zh": "根据条例补充了佩戴义务和用品类型。手套电压匹配为实用建议。"
+      },
+      "sumber": [
+        {
+          "nama": "Permenakertrans PER.08/MEN/VII/2010 tentang APD (peraturan.go.id)",
+          "url": "https://www.peraturan.go.id/files/bn330-2010.pdf",
+          "tanggal": "2010"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 38,
+      "k": "loto",
+      "tema": "keselamatan",
+      "judul": {
+        "id": "Lock-Out Tag-Out (LOTO)",
+        "en": "Lock-out tag-out (LOTO)",
+        "zh": "上锁挂牌（LOTO）"
+      },
+      "isi": {
+        "id": "Sebelum membuka combiner box, mengganti inverter, atau memeriksa baterai, matikan sumber PV, baterai, dan AC, kunci sakelarnya, dan beri label nama petugas. Uji tidak ada tegangan sebelum menyentuh. Ingat sisi PV tetap bertegangan selama terkena cahaya.",
+        "en": "Before opening a combiner box, replacing an inverter or checking batteries, switch off PV, battery and AC sources, lock them and tag with the worker's name. Verify zero voltage before touching. The PV side stays live while lit.",
+        "zh": "打开汇流箱、更换逆变器或检查电池前，断开光伏、电池和交流电源，上锁并挂上作业人姓名牌。接触前验电。注意光伏侧只要受光就带电。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 39,
+      "k": "pasca-badai",
+      "tema": "operasi",
+      "judul": {
+        "id": "Pemeriksaan sesudah badai atau gempa",
+        "en": "Inspection after storms or quakes",
+        "zh": "风暴与地震后检查"
+      },
+      "isi": {
+        "id": "Anggap sistem masih bertegangan dan serahkan pemeriksaan ke teknisi kompeten. Sesudah angin kencang, hujan es, gempa, atau petir besar, periksa rangka, baut, kaca retak, kabel, dan atap sebelum menyalakan kembali. Lanjutkan dengan uji isolasi dan pembumian bila ada kerusakan, dan foto semuanya untuk klaim asuransi.",
+        "en": "Treat the system as still live and leave checks to competent technicians. After high wind, hail, an earthquake or a major lightning strike, check structure, bolts, cracked glass, cables and roof before restarting. Follow with insulation and earthing tests if damaged, and photograph everything for insurance.",
+        "zh": "应视系统仍带电，由合格技术人员检查。强风、冰雹、地震或强雷击后，重启前检查支架、螺栓、玻璃裂纹、电缆和屋面。如有损坏，做绝缘与接地测试，并拍照用于保险理赔。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 40,
+      "k": "kode-limbah-baterai",
+      "tema": "limbah",
+      "judul": {
+        "id": "Kode limbah aki dan baterai bekas",
+        "en": "Waste codes for used batteries",
+        "zh": "废电池的废物代码"
+      },
+      "isi": {
+        "id": "Lampiran IX PP 22/2021 mencantumkan aki dan baterai bekas sebagai limbah B3 (bahan berbahaya dan beracun) berkode A102d, kategori bahaya 1. Limbah elektronik termasuk papan sirkuit (PCB) berkode B107d, kategori bahaya 2. Cocokkan kode dengan tabel resmi sebelum mengisi dokumen.",
+        "en": "Annex IX of Government Regulation (PP) 22/2021 lists used accumulators and batteries as B3 (hazardous and toxic) waste with code A102d, hazard category 1. Electronic waste including printed circuit boards (PCB) has code B107d, hazard category 2. Check the codes against the official table before filling in documents.",
+        "zh": "政府条例（PP）22/2021附件九将废旧蓄电池和电池列为B3（危险有毒）废物，代码A102d，危害类别1。包括印刷电路板（PCB）在内的电子废物代码为B107d，危害类别2。填写文件前请对照官方表格核对代码。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PP 22/2021, Lampiran IX (salinan JDIH di Pemprov Banten)",
+          "url": "https://gistaru.bantenprov.go.id/assets/uploads/regulasi/PP%20Nomor%2022%20Tahun%202021.pdf",
+          "tanggal": "2021-02-02"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 41,
+      "k": "logam-berat",
+      "tema": "limbah",
+      "judul": {
+        "id": "Kandungan berbahaya pada baterai bekas",
+        "en": "Hazardous contents of used batteries",
+        "zh": "废电池中的有害成分"
+      },
+      "isi": {
+        "id": "Baterai Li-ion mengandung bahan seperti kobalt, grafit, dan litium, dapat terbakar bila rusak atau terhimpit, dan baterai bekas tergolong limbah B3 di Indonesia. Jangan membuangnya ke tempat sampah atau membongkar sendiri. Tutup terminalnya, simpan di wadah terlindung, lalu serahkan ke pengelola berizin atau pemasangnya. Bila baterai menggembung, panas, atau rusak, jauhkan orang dan hubungi pabrikan atau pemasangnya.",
+        "en": "Li-ion batteries contain materials such as cobalt, graphite and lithium, can catch fire if damaged or crushed, and used batteries count as B3 (hazardous) waste in Indonesia. Do not put them in the trash or take them apart yourself. Cover the terminals, keep them in a protected container, then hand them to a licensed handler or the installer. If a battery is swollen, hot or damaged, keep people away and contact the manufacturer or installer.",
+        "zh": "锂离子电池含有钴、石墨和锂等材料，受损或被挤压时可能起火，在印度尼西亚废电池属于B3（危险）废物。请勿丢入垃圾桶或自行拆解。封好端子，存放在有防护的容器中，交给持证处理单位或安装商。如果电池鼓胀、发热或损坏，请让人员远离，并联系厂商或安装商。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Rincian nikel, mangan, dan asam sulfat dibuang karena tidak ada di sumber yang dibaca. Risiko kebakaran ditambahkan.",
+        "en": "Details on nickel, manganese and sulfuric acid were removed as they were not in the sources read. Fire risk was added.",
+        "zh": "删除了镍、锰和硫酸的内容，因为所读来源未提及。补充了起火风险。"
+      },
+      "sumber": [
+        {
+          "nama": "US EPA, Used Lithium-Ion Batteries",
+          "url": "https://epa.gov/recycle/used-lithium-ion-batteries",
+          "tanggal": "2026-03-20"
+        },
+        {
+          "nama": "PP 22/2021, Lampiran IX (salinan JDIH di Pemprov Banten)",
+          "url": "https://gistaru.bantenprov.go.id/assets/uploads/regulasi/PP%20Nomor%2022%20Tahun%202021.pdf",
+          "tanggal": "2021-02-02"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 42,
+      "k": "tps-limbah-b3",
+      "tema": "limbah",
+      "judul": {
+        "id": "Tempat penyimpanan limbah B3",
+        "en": "Storage for hazardous waste",
+        "zh": "危险废物暂存场所"
+      },
+      "isi": {
+        "id": "Lokasinya bebas banjir dan tidak rawan bencana. Bangunan tertutup, beratap bahan tidak mudah terbakar, berventilasi, berlantai kedap air, punya saluran dan bak penampung tumpahan, alat pemadam, serta simbol B3. Kemasan logam atau plastik yang tidak bocor dan berlabel; peralatan elektronik utuh dikecualikan dari kemasan.",
+        "en": "The site must be flood-free and not disaster-prone. The building is enclosed with a non-combustible roof, ventilation, impermeable floor, spill drain and sump, fire equipment and B3 symbols. Use leak-free labelled metal or plastic packaging; whole electronic equipment is exempt from packaging.",
+        "zh": "场地须无洪水且非灾害易发区。建筑应封闭、屋顶不燃、通风、地面防渗，设泄漏导流槽和收集池、消防器材及 B3 标识。使用不渗漏、贴标签的金属或塑料包装；完整电子设备免包装。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
+          "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+          "tanggal": "2021-04-01"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 43,
+      "k": "baterai-rusak",
+      "tema": "limbah",
+      "judul": {
+        "id": "Baterai rusak atau menggelembung",
+        "en": "Damaged or swollen batteries",
+        "zh": "损坏或鼓包电池"
+      },
+      "isi": {
+        "id": "Baterai yang rusak, bocor, atau menggelembung berisiko terbakar. Jangan ditekan, ditusuk, atau diisi ulang. Bila panas, berasap, atau berdesis, menjauh dan panggil pemadam. Bila dingin dan stabil, minta teknisi menutup terminalnya dengan isolasi, menjauhkannya dari bahan mudah terbakar, dan menghubungi pabrikan sebelum diangkut.",
+        "en": "Damaged, leaking or swollen batteries can catch fire. Do not press, puncture or recharge them. If one is hot, smoking or hissing, move away and call the fire service. If it is cool and stable, have a technician tape the terminals, keep it away from flammables and contact the maker before transport.",
+        "zh": "损坏、漏液或鼓包电池有起火风险。切勿挤压、刺穿或再充电。若发热、冒烟或发出嘶声，应远离并报火警。若已冷却且稳定，请技术人员用绝缘胶带封住端子，远离可燃物，运输前联系厂家。"
+      },
+      "periksa": "sesuai",
+      "catatan": {
+        "id": "Isolasi terminal dan menghubungi pabrikan berasal dari EPA. Larangan menekan, menusuk, atau mengisi ulang serta anjuran menjauh adalah kehati-hatian umum.",
+        "en": "Taping terminals and contacting the maker come from the EPA. Not pressing, puncturing or recharging, and moving away, are general precautions.",
+        "zh": "封住端子和联系厂家来自美国环保署；勿挤压、刺穿、再充电及远离为一般预防措施。"
+      },
+      "sumber": [
+        {
+          "nama": "US EPA, Used Lithium-Ion Batteries",
+          "url": "https://epa.gov/recycle/used-lithium-ion-batteries",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "pengangkut-berizin",
+      "tema": "limbah",
+      "judul": {
+        "id": "Serahkan hanya ke pihak berizin",
+        "en": "Hand over only to licensed parties",
+        "zh": "仅交给持证单位"
+      },
+      "isi": {
+        "id": "Pengangkutan limbah B3 wajib oleh pengangkut berizin usaha, dengan rekomendasi pengangkutan dan Festronik. Minta salinan izin pengolah juga. Menghasilkan limbah B3 tanpa mengelolanya diancam penjara 1 sampai 3 tahun dan denda Rp1 miliar sampai Rp3 miliar.",
+        "en": "Hazardous waste may only be moved by a licensed transporter with a transport recommendation and Festronik (electronic manifest). Also get a copy of the processor's licence. Producing B3 waste without managing it carries 1 to 3 years in prison and Rp1 billion to Rp3 billion in fines.",
+        "zh": "危险废物只能由持营业许可的运输商运输，并须有运输推荐书和 Festronik（电子联单）。同时索取处理方许可副本。产生 B3 废物而不依法管理，可处 1 至 3 年监禁和 10 亿至 30 亿印尼盾罚金。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
+          "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+          "tanggal": "2021-04-01"
+        },
+        {
+          "nama": "UU 32/2009 Pasal 103 (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/storage/document/UU%2032%20Tahun%202009%20(PPLH).pdf",
+          "tanggal": "2009-10-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "k": "festronik",
+      "tema": "limbah",
+      "judul": {
+        "id": "Manifes elektronik Festronik",
+        "en": "Festronik electronic manifest",
+        "zh": "Festronik 电子联单"
+      },
+      "isi": {
+        "id": "Festronik adalah dokumen elektronik serah terima limbah B3 pada pengangkutan. Pastikan penghasil, pengangkut, dan penerima mengonfirmasi data jenis dan jumlah yang sama, lalu simpan buktinya untuk audit lingkungan.",
+        "en": "Festronik is the electronic handover document for hazardous waste transport. Make sure generator, transporter and receiver confirm the same waste type and quantity, and keep the record for environmental audits.",
+        "zh": "Festronik 是危险废物运输的电子交接单。确保产生方、运输方和接收方确认一致的种类与数量，并保存记录备环保审核。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
+          "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+          "tanggal": "2021-04-01"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 46,
+      "k": "speed-2",
+      "tema": "limbah",
+      "judul": {
+        "id": "Pelaporan lewat SPEED 2.0 mulai 2027",
+        "en": "Reporting through SPEED 2.0 from 2027",
+        "zh": "2027 年起使用 SPEED 2.0 申报"
+      },
+      "isi": {
+        "id": "Kementerian Lingkungan Hidup menjadwalkan SPEED 2.0 meluncur 1 Januari 2027 untuk pelaporan limbah B3 dan nonB3. SPEED 1.0 masih bisa dipakai selama masa transisi. Siapkan akun perusahaan, rapikan data limbah, dan pantau pengumuman resmi.",
+        "en": "The Environment Ministry schedules SPEED 2.0 to launch on 1 January 2027 for B3 and non-B3 waste reporting. SPEED 1.0 stays available during transition. Prepare your company account, tidy waste data and watch official announcements.",
+        "zh": "环境部计划于 2027 年 1 月 1 日上线 SPEED 2.0，用于 B3 与非 B3 废物申报。过渡期内仍可使用 SPEED 1.0。请备好企业账户、整理废物数据并关注官方通知。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian Lingkungan Hidup, SPEED 2.0 siap diluncurkan 2027",
+          "url": "https://kemenlh.go.id/news/detail/satu-platform-untuk-pelaporan-limbah-nasional-speed-20-siap-diluncurkan-2027",
+          "tanggal": "2026-12-11"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 47,
+      "k": "second-life",
+      "tema": "limbah",
+      "judul": {
+        "id": "Pakai ulang atau daur ulang baterai",
+        "en": "Reuse or recycle batteries",
+        "zh": "电池梯次利用或回收"
+      },
+      "isi": {
+        "id": "Sebelum baterai purna pakai dibuang, minta penilaian apakah masih layak dipakai ulang untuk beban ringan. Bila tidak, serahkan ke pendaur ulang berizin supaya kobalt, litium, dan bahan penting lain bisa diambil kembali. Status limbah B3 tetap berlaku.",
+        "en": "Before discarding retired batteries, have them assessed for reuse in lighter duty. Otherwise send them to a licensed recycler to recover cobalt, lithium and other critical materials. Hazardous waste rules still apply.",
+        "zh": "退役电池处置前，先评估能否用于较轻负荷的梯次利用。否则交持证回收商回收钴、锂等关键材料。危险废物规定仍适用。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "US EPA, Used Lithium-Ion Batteries",
+          "url": "https://epa.gov/recycle/used-lithium-ion-batteries",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+          "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+          "tanggal": "2018-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan penyimpanan",
+            "en": "Batteries and storage",
+            "zh": "电池与储能"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "k": "limbah-panel",
+      "tema": "limbah",
+      "judul": {
+        "id": "Panel surya bekas",
+        "en": "End-of-life solar panels",
+        "zh": "废旧光伏组件"
+      },
+      "isi": {
+        "id": "Pengelolaan limbah B3 di Indonesia diatur antara lain dalam PP 22/2021. Simpan panel surya bekas dalam keadaan utuh di tempat terlindung, tanyakan klasifikasinya ke dinas lingkungan hidup, dan serahkan ke pengelola limbah berizin.",
+        "en": "Hazardous waste management in Indonesia is governed by, among others, Government Regulation (PP) 22/2021. Keep used solar panels intact in a sheltered place, ask the local environment agency how they are classified, and hand them to a licensed waste handler.",
+        "zh": "印度尼西亚的危险废物管理由政府条例（PP）22/2021等规定。将废旧光伏板完整存放在有遮蔽处，向当地环保部门咨询其分类，并交给持证废物处理单位。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Pernyataan bahwa belum ada aturan khusus limbah panel surya dibuang karena tidak bisa dipastikan.",
+        "en": "The statement that there is no specific rule for solar panel waste was removed because it could not be confirmed.",
+        "zh": "删除了“尚无光伏板废物专门规定”的说法，因为无法确认。"
+      },
+      "sumber": [
+        {
+          "nama": "PP 22/2021, Lampiran IX (salinan JDIH di Pemprov Banten)",
+          "url": "https://gistaru.bantenprov.go.id/assets/uploads/regulasi/PP%20Nomor%2022%20Tahun%202021.pdf",
+          "tanggal": "2021-02-02"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 49,
+      "k": "logbook-neraca",
+      "tema": "limbah",
+      "judul": {
+        "id": "Logbook dan neraca limbah B3",
+        "en": "Hazardous waste logbook and balance",
+        "zh": "危废台账与平衡表"
+      },
+      "isi": {
+        "id": "Catat jenis, sumber, jumlah, tanggal masuk, dan penyerahan limbah, lalu susun neraca limbah B3. Laporkan secara elektronik paling sedikit sekali dalam 6 bulan. Simpan juga riwayat penggantian komponen untuk klaim garansi.",
+        "en": "Record waste type, source, quantity, entry and handover dates and compile a B3 waste balance. Report electronically at least once every 6 months. Also keep component replacement history for warranty claims.",
+        "zh": "记录废物种类、来源、数量、入库与移交日期，编制 B3 废物平衡表。至少每 6 个月电子申报一次。同时保存部件更换记录用于质保索赔。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
+          "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+          "tanggal": "2021-04-01"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 50,
+      "k": "latihan-darurat",
+      "tema": "keselamatan",
+      "judul": {
+        "id": "Latihan tanggap darurat",
+        "en": "Emergency response drills",
+        "zh": "应急演练"
+      },
+      "isi": {
+        "id": "Lakukan latihan evakuasi dan pemadaman awal kebakaran listrik atau baterai bersama petugas keamanan gedung secara berkala. Tentukan titik kumpul, nomor darurat, dan batas kapan petugas harus mundur dan memanggil pemadam kebakaran. Pada kebakaran baterai, utamakan evakuasi dan jangan menghirup asapnya.",
+        "en": "Regularly run drills with building security on evacuation and first response to electrical or battery fires. Set the assembly point, emergency numbers and the point at which staff must pull back and call the fire brigade. In a battery fire, put evacuation first and do not breathe in the smoke.",
+        "zh": "定期与大楼安保人员一起演练疏散以及电气或电池火灾的初期处置。确定集合点、紧急电话，以及人员必须撤离并呼叫消防队的界限。发生电池火灾时，应优先疏散，切勿吸入烟雾。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    }
+  ],
+  "tabel": [
+    {
+      "judul": {
+        "id": "Batas waktu menyimpan limbah B3 di tempat penghasil",
+        "en": "Time limits for storing hazardous waste on site",
+        "zh": "产废单位危废暂存期限"
+      },
+      "kolom": [
+        {
+          "id": "Keadaan limbah",
+          "en": "Waste situation",
+          "zh": "废物情形"
+        },
+        {
+          "id": "Paling lama",
+          "en": "Maximum",
+          "zh": "最长期限"
+        }
+      ],
+      "baris": [
+        [
+          {
+            "id": "Dihasilkan 50 kg per hari atau lebih",
+            "en": "Generated at 50 kg per day or more",
+            "zh": "日产生量 50 千克及以上"
+          },
+          {
+            "id": "90 hari",
+            "en": "90 days",
+            "zh": "90 天"
+          }
+        ],
+        [
+          {
+            "id": "Kurang dari 50 kg per hari, kategori 1",
+            "en": "Under 50 kg per day, category 1",
+            "zh": "日产不足 50 千克，第1类"
+          },
+          {
+            "id": "180 hari",
+            "en": "180 days",
+            "zh": "180 天"
+          }
+        ],
+        [
+          {
+            "id": "Kurang dari 50 kg per hari, kategori 2 sumber tidak spesifik atau spesifik umum",
+            "en": "Under 50 kg per day, category 2 from non-specific or general specific sources",
+            "zh": "日产不足 50 千克，第2类非特定源或一般特定源"
+          },
+          {
+            "id": "365 hari",
+            "en": "365 days",
+            "zh": "365 天"
+          }
+        ],
+        [
+          {
+            "id": "Kategori 2 dari sumber spesifik khusus",
+            "en": "Category 2 from special specific sources",
+            "zh": "第2类特殊特定源"
+          },
+          {
+            "id": "365 hari",
+            "en": "365 days",
+            "zh": "365 天"
+          }
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
+          "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+          "tanggal": "2021-04-01"
+        }
+      ],
+      "catatan": {
+        "id": "Dihitung sejak limbah dihasilkan (Pasal 79).",
+        "en": "Counted from when the waste is generated (Article 79).",
+        "zh": "自废物产生之日起计算（第79条）。"
+      }
+    }
+  ]
+}

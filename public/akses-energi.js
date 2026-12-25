@@ -6,11 +6,11 @@ import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisi
 import { t, tanggal } from "/i18n.js";
 import { buktiHtml } from "/inti/bukti.js";
 import { unduhRegHtml } from "/inti/komponen.js";
-import { tabHalaman } from "/inti/tab_halaman.js";
+import { tabModul } from "/inti/modul.js";
 import { muatTeks, L, num, persen, seksi, catatan, narasi, sumber, tabel, petaHtml, lambang, saatBahasa, garisSvg } from "/info_kerangka.js";
 
 const $ = (id) => document.getElementById(id);
-let d = null, hukum = null, efis = null, tab = null;
+let d = null, hukum = null, efis = null;
 const nama = (k) => d.provinsi.find((p) => p.kode === k)?.nama ?? k;
 const namaL = (p) => `<span class="inf-nama">${lambang(p.kode)}${esc(p.nama)}</span>`;
 const pilNada = (nada, teks) => `<span class="akn-pil akn-p-${nada}"><i></i>${esc(teks)}</span>`;
@@ -24,13 +24,11 @@ const WARNA = ["jm-an-c1", "jm-an-c2", "jm-an-c3", "jm-an-c4", "jm-an-id"];
 
 /* ---------- kepala ---------- */
 function ubin() {
-  const lokasi = d.lokasi_belum_berlistrik, sp = d.spklu.deret[d.spklu.deret.length - 1], ed = d.efisiensi.edge;
+  const lokasi = d.lokasi_belum_berlistrik, sp = d.spklu.deret[d.spklu.deret.length - 1];
   $("ubin").innerHTML = ubinHtml([
     { ikon: "tek-listrik", nilai: persen(d.nasional.re_2026.re_persen, 2), label: t("akn.u.re", { pln: persen(d.nasional.re_2026.re_pln_persen, 2), lama: persen(d.nasional.re_2024_persen, 2) }), href: "#listrik" },
     { ikon: "lokasi", nilai: num(lokasi.nasional), label: t("akn.u.lokasi"), href: "#desa" },
     { ikon: "petir", nilai: num(sp.jumlah), label: t("akn.u.spklu"), href: "#kendaraan" },
-    { ikon: "kalkulator", nilai: `${num(ed.proyek_lebih_dari)}+`, label: t("akn.u.edge"), href: "#efisiensi" },
-    { ikon: "gedung", nilai: num(d.efisiensi.greenship.gedung), label: t("akn.u.gbci"), href: "#efisiensi" },
     { ikon: "orang", nilai: persen(d.gender.irena.penuh_waktu, 0), label: t("akn.u.gender"), href: "#gender" },
   ]);
 }
@@ -135,7 +133,7 @@ async function bagEfisiensi() {
   ], { label: t("akn.e.tn.b") });
   const legT = ket([pilNada("ok", t("akn.e.tn.laki")), pilNada("info", t("akn.e.tn.p"))]);
   const reg = (hukum?.dok ?? []).filter((r) => ["pp-33-2023", "permen-esdm-8-2025", "permen-esdm-14-2012"].includes(r.id));
-  const kartuReg = reg.map((r) => `<article class="akn-reg-k"><header><h3>${esc(`${r.singkatan} ${r.nomor}/${r.tahun}`)}</h3>${r.status === "dicabut" ? pilNada("bad", t("akn.e.reg.dicabut")) : pilNada("ok", t("akn.e.reg.berlaku"))}</header><p>${esc(r.judul)}</p>${unduhRegHtml({ url_pdf: r.pdf?.[0], url_sumber: r.url, judul: `${r.nomor}/${r.tahun}` })}</article>`).join("");
+  const kartuReg = reg.map((r) => `<article class="akn-reg-k"><header><h3>${esc(`${r.singkatan} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</h3>${r.status === "dicabut" ? pilNada("bad", t("akn.e.reg.dicabut")) : pilNada("ok", t("akn.e.reg.berlaku"))}</header><p>${esc(r.judul)}</p>${unduhRegHtml({ url_pdf: r.pdf?.[0], url_sumber: r.url, judul: `${r.nomor}${r.tahun ? "/" + r.tahun : ""}` })}</article>`).join("");
   const kunciE = (efis?.kunci ?? []).slice(0, 3);
   const faktaE = kunciE.map((k) => ({ nilai: num(k.nilai, k.d ?? 0), label: `${L(k.label)} (${L(k.satuan)})` }));
   el.innerHTML =
@@ -185,13 +183,10 @@ const muat = (id) => async () => { if (selesai.has(id)) return; selesai.add(id);
 
 async function isiSemua() {
   ubin(); bagBawah();
-  tab = tabHalaman("tabHal", { label: "akn.tab", tab: [
-    { k: "listrik", ikon: "tek-listrik", teks: "akn.tab.listrik", panel: "pnListrik", muat: muat("pnListrik") },
-    { k: "desa", ikon: "lokasi", teks: "akn.tab.desa", panel: "pnDesa", muat: muat("pnDesa") },
-    { k: "kendaraan", ikon: "petir", teks: "akn.tab.kendaraan", panel: "pnKendaraan", muat: muat("pnKendaraan") },
-    { k: "efisiensi", ikon: "gedung", teks: "akn.tab.efisiensi", panel: "pnEfisiensi", muat: muat("pnEfisiensi") },
-    { k: "gender", ikon: "orang", teks: "akn.tab.gender", panel: "pnGender", muat: muat("pnGender") },
-  ] });
+  tabModul({ kode: "akn", tab: [["listrik", "tek-listrik"], ["desa", "lokasi"], ["kendaraan", "petir"], ["efisiensi", "gedung"], ["gender", "orang"]].map(([k, ik]) => {
+    const panel = "pn" + k[0].toUpperCase() + k.slice(1);
+    return { k, ikon: ik, panel, muat: muat(panel) };
+  }) });
 }
 
 (async () => {

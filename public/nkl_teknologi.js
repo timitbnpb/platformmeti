@@ -15,7 +15,7 @@ function tabVendor() {
     { label: t("nkl.c.status"), v: (v) => v.status, f: (v) => pil("nkl.st.", v.status) },
     { label: t("nkl.c.pihak"), v: (v) => (v.org_tambahan || []).length, f: (v) => ((v.org_tambahan || []).length ? v.org_tambahan.map((id) => orgLogoSel(id)).join("") : "-") },
     { label: t("nkl.c.uraian"), v: (v) => tx(v.ket), f: (v) => `<span class="rg3-teks">${esc(tx(v.ket))}</span>` },
-    { label: t("nkl.c.bukti"), v: (v) => v.tingkat_bukti, f: (v) => `${buktiS(v.sumber_id, v.tingkat_bukti)}<span class="nkl-sumber">${idSumber(v).filter(Boolean).slice(0, 2).map(sumberLink).join("")}</span>` },
+    { label: t("nkl.c.bukti"), v: (v) => v.tingkat_bukti, f: (v) => `${buktiS(v.sumber_id, v.tingkat_bukti)}<span class="jm-md-sumber">${idSumber(v).filter(Boolean).slice(0, 2).map(sumberLink).join("")}</span>` },
   ], baris });
   siapTautan("org").then(() => naikkan(el));
 }

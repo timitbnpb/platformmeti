@@ -37,7 +37,7 @@ function tabelId() {
     { label: t("sur.c.lokasi"), v: (b) => b.kota || "", f: (b) => esc([b.kota, b.provinsi].filter(Boolean).join(", ") || "-") },
     { label: t("sur.c.mwp"), num: true, v: (b) => b.mwp ?? -1, f: (b) => (b.mwp != null ? `<b>${esc(num(b.mwp, 0))}</b> MWp/${esc(t("sur.u.th"))}` : "-") },
     { label: t("sur.c.pasar"), v: (b) => b.pasar || "", f: (b) => (b.pasar ? chip("rg3-w" + (b.pasar === "ekspor" ? 1 : b.pasar === "lokal" ? 2 : 3), "", t("sur.pasar." + b.pasar)) : "-") },
-    { label: t("sur.c.status"), v: (b) => b.status || "", f: (b) => chip("sur-st-" + (STATUS[b.status] || "x"), "", t("sur.st." + (b.status || "x"))) },
+    { label: t("sur.c.status"), v: (b) => b.status || "", f: (b) => chip("jm-md-st-" + (STATUS[b.status] || "x"), "", t("sur.st." + (b.status || "x"))) },
   ], baris: barisPabrikId() });
 }
 async function gambarPeta(el) {
@@ -50,7 +50,7 @@ async function gambarPeta(el) {
   const kota = X.rantaiPlts?.kota || [], kotak = new maplibregl.LngLatBounds();
   for (const k of kota) {
     kotak.extend([k.lng, k.lat]);
-    const m = document.createElement("div"); m.className = "rg3-mk rg3-pin sur-pin-l"; m.tabIndex = 0; m.setAttribute("role", "img"); m.setAttribute("aria-label", `${k.kota}, ${k.pabrik}`); m.innerHTML = ikon("pabrik", 16);
+    const m = document.createElement("div"); m.className = "rg3-mk rg3-pin jm-md-pin-l"; m.tabIndex = 0; m.setAttribute("role", "img"); m.setAttribute("aria-label", `${k.kota}, ${k.pabrik}`); m.innerHTML = ikon("pabrik", 16);
     new maplibregl.Marker({ element: m }).setLngLat([k.lng, k.lat]).addTo(pm);
     const pop = new maplibregl.Popup({ closeButton: false, offset: 14, className: "rg3-pop", maxWidth: "300px" }).setHTML(`<div class="rg3-tipm"><b>${esc(k.kota)}</b><span><em>${esc(t("sur.c.pabrik"))}</em><strong>${esc(num(k.pabrik))}</strong></span><span><em>${esc(t("sur.c.mwp"))}</em><strong>${esc(num(k.mwp, 0))}</strong></span></div>`);
     const buka = () => pop.setLngLat([k.lng, k.lat]).addTo(pm), tutup = () => pop.remove();
@@ -65,7 +65,7 @@ function gambarNeraca(el) {
   const s = barisNeraca(), b = (X.neraca?.baris || []).find((x) => x.id === nk); if (!s || !b) { w.innerHTML = kosongTab("sur.kosong_data"); return; }
   const pk = s.reduce((a, r) => (r.celah > a.celah ? r : a), s[0]);
   el.querySelector("#sur-r-nu").innerHTML = [[t("sur.r.u.puncak", { th: pk.tahun }), num(pk.kebutuhan, 0), b.satuan], [t("sur.r.u.celah", { th: pk.tahun }), num(pk.celah, 0), b.satuan], [t("sur.r.u.impor"), num(pk.impor_tersirat_pct, 0), "%"]]
-    .map(([l, v, u]) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${bukti("hipotesis", { cara: t("sur.r.rumus") })}</span></div>`).join("");
+    .map(([l, v, u]) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${bukti("hipotesis", { cara: t("sur.r.rumus") })}</span></div>`).join("");
   w.innerHTML = kolomSvg({ el: w, satuan: b.satuan, label: t("sur.r.j.neraca"),
     seri: [{ k: "dalam", kelas: "sur-s-kap" }, { k: "celah", kelas: "sur-s-butuh" }],
     kategori: s.map((r) => { const dalam = Math.min(r.kebutuhan, r.kapasitas); return { label: String(r.tahun), nilai: { dalam, celah: Math.max(0, r.kebutuhan - r.kapasitas) }, tip: `${r.tahun}: ${num(r.kebutuhan, 0)} ${b.satuan}`, th: tipHtml(String(r.tahun), [[t("sur.r.kebutuhan"), `${num(r.kebutuhan, 0)} ${b.satuan}`], [t("sur.r.kapasitas"), `${num(r.kapasitas, 0)} ${b.satuan}`], [t("sur.r.celah"), `${num(r.celah, 0)} ${b.satuan}`], [t("sur.r.impor"), `${num(r.impor_tersirat_pct, 0)}%`]]) }; }) });

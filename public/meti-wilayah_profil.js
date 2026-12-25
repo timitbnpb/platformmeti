@@ -8,6 +8,7 @@ import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { t, angka } from "/i18n.js";
 import { api, esc, ikon, nanti, galatTeks, pesanHtml, hantuHtml, GalatApi } from "/inti/umum.js";
 import { exHtml, sumberHtml } from "/inti/komponen.js";
+import { pasangHalaman } from "/inti/halaman_lembaga.js";
 import { lambang, pilStatus, namaWilayah, tgl } from "/meti-wilayah.js";
 
 const TAHAP = ["diajukan", "ditinjau", "sk_terbit", "pelantikan", "berdiri"];
@@ -60,7 +61,7 @@ function sekretariatHtml(b) {
     [t("mw.surel"), b.kontak_surel ? `<a href="mailto:${esc(b.kontak_surel)}">${esc(b.kontak_surel)}</a>` : kos("mw.belum_ada")],
     [t("mw.telp"), b.kontak_telp ? `<a href="tel:${esc(b.kontak_telp.replace(/[^\d+]/g, ""))}">${esc(b.kontak_telp)}</a>` : kos("mw.belum_ada")],
   ]);
-  return seksi({ id: "sekretariat", ikon: "peta", topik: t("mw.ey.sekretariat"), judulHtml: esc(t("mw.sekretariat")),
+  return seksi({ id: "mw-sekretariat", ikon: "peta", topik: t("mw.ey.sekretariat"), judulHtml: esc(t("mw.sekretariat")),
     isiHtml: `<div class="mw-sat"><div>${kontak}<p class="jm-bantu">${esc(t("mw.kontak_resmi"))}</p></div><div class="mw-mini" id="mini" role="img" aria-label="${esc(t("mw.peta_mini", { prov: b.nama }))}"></div></div>` });
 }
 
@@ -241,11 +242,12 @@ export async function profilWilayah(kode, S, saya, akar) {
   try { det = await api("/api/meti-wilayah/" + encodeURIComponent(kode)); } catch (e) { akar.innerHTML = `<div class="jm-galat" role="alert">${esc(galatTeks(e.kode || "umum"))}</div>`; return; }
   const w = { ...b, ...(det.wilayah || {}), bidang: det.wilayah?.bidang || [] };
   const { html, ub } = kepalaHtml(w, det.wilayah, det.anggota);
-  akar.innerHTML = html + `<div class="mw-isi">${[skHtml(w), sekretariatHtml(w), pengurusHtml(w, saya), bidangHtml(w), anggotaHtml(det.anggota, kode, saya), kegiatanHtml(), proyekHtml(w), kitHtml(w), w.status === "berdiri" ? "" : ajakanHtml(w, det.wilayah, det.ajuan_saya)].join("")}</div>`;
+  akar.innerHTML = html + `<div class="mw-isi"><div class="hl-wadah" id="hlHalaman"></div>${[skHtml(w), sekretariatHtml(w), pengurusHtml(w, saya), bidangHtml(w), anggotaHtml(det.anggota, kode, saya), kegiatanHtml(), proyekHtml(w), kitHtml(w), w.status === "berdiri" ? "" : ajakanHtml(w, det.wilayah, det.ajuan_saya)].join("")}</div>`;
   khUbin("ubin-p", ub);
   const k10 = akar.querySelector(".jm-kh-ub b"); if (k10 && det.anggota.individu == null) k10.title = t("mw.kurang10");
   pasangIkuti(akar);
   muatPembaruanWilayah(kode, akar.querySelector(".mw-isi"));
+  pasangHalaman(akar.querySelector("#hlHalaman"), { jenis: "wilayah", ref: b.kode });
   pasangFoto(akar); pasangKit(akar, w);
   pasangForm(akar, w, () => profilWilayah(kode, S, saya, akar));
   nanti(() => { petaMini(kode); isiKegiatan(w); isiProyek(w); });

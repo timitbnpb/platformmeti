@@ -1,0 +1,385 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "bik-keb-ken",
+  "bik-keb-dua-ukuran",
+  "target-capaian",
+  "bik-keb-intensitas",
+  "bik-keb-karbon",
+  "bik-keb-biodiesel",
+  "cod-ruptl",
+  "bik-keb-peta-ruptl",
+  "bik-keb-atap",
+  "desa-belum-listrik",
+  "daerah-pltu-umur"
+ ],
+ "poin": {
+  "pp40-kebijakan-energi": "bik-keb-ken",
+  "metode-hitung-bauran": "bik-keb-dua-ukuran",
+  "bauran-triwulan-2026": "bik-keb-dua-ukuran",
+  "faktor-emisi-listrik": "bik-keb-intensitas",
+  "pajak-karbon-subsidi": "bik-keb-karbon",
+  "mandatori-b50": "bik-keb-biodiesel",
+  "transparansi-kuota-atap": "bik-keb-atap",
+  "ketimpangan-antarpulau": "bik-keb-peta-ruptl",
+  "rukn-acuan-ruptl": "target-capaian",
+  "distribusi-tambahan-ruptl": "cod-ruptl",
+  "listrik-desa": "desa-belum-listrik"
+ },
+ "diagram": [
+  {
+   "id": "keb-linimasa-transisi",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Tonggak kebijakan transisi",
+    "en": "Transition policy milestones",
+    "zh": "转型政策里程碑"
+   },
+   "ringkas": {
+    "id": "Dari rencana kelistrikan sampai kewajiban baru.",
+    "en": "From power plans to new obligations.",
+    "zh": "从电力规划到新义务。"
+   },
+   "isi": [
+    {
+     "ikon": "menara",
+     "judul": {
+      "id": "RUKN ditetapkan",
+      "en": "National power plan set",
+      "zh": "国家电力总体规划出台"
+     },
+     "ket": {
+      "id": "Kepmen 85.K/TL.01/MEM.L/2025 menjadi acuan RUPTL.",
+      "en": "Decree 85.K/TL.01/MEM.L/2025 guides the RUPTL.",
+      "zh": "85.K号部长令成为RUPTL依据。"
+     },
+     "waktu": "2025-03-05"
+    },
+    {
+     "ikon": "proyek",
+     "judul": {
+      "id": "RUPTL 2025 sampai 2034",
+      "en": "RUPTL 2025 to 2034",
+      "zh": "RUPTL 2025至2034"
+     },
+     "ket": {
+      "id": "Rencana PLN menambah 69,5 GW.",
+      "en": "PLN plans 69.5 GW of additions.",
+      "zh": "PLN计划新增69.5吉瓦。"
+     },
+     "waktu": "2025-05-26"
+    },
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "PP 40/2025",
+      "en": "PP 40/2025",
+      "zh": "政府条例40/2025"
+     },
+     "ket": {
+      "id": "Kebijakan Energi Nasional baru menggantikan PP 79/2014.",
+      "en": "The new National Energy Policy replaces PP 79/2014.",
+      "zh": "新国家能源政策取代PP 79/2014。"
+     },
+     "waktu": "2025-09-15"
+    },
+    {
+     "ikon": "bioenergi",
+     "judul": {
+      "id": "Mandatori B50",
+      "en": "B50 mandate",
+      "zh": "B50强制掺混"
+     },
+     "ket": {
+      "id": "Campuran biodiesel 50 persen pada solar mulai berlaku.",
+      "en": "The 50 percent biodiesel blend takes effect.",
+      "zh": "柴油掺混50%生物柴油开始实施。"
+     },
+     "waktu": "2026-07-01"
+    },
+    {
+     "ikon": "globe",
+     "judul": {
+      "id": "EUDR berlaku",
+      "en": "EUDR applies",
+      "zh": "欧盟毁林条例适用"
+     },
+     "ket": {
+      "id": "Untuk pelaku besar dan menengah; sebagian pelaku kecil menyusul 30 Juni 2027.",
+      "en": "For large and medium operators; some small ones follow on 30 June 2027.",
+      "zh": "适用于大中型企业，部分小企业2027年6月30日跟进。"
+     },
+     "waktu": "2026-12-30"
+    },
+    {
+     "ikon": "daur",
+     "judul": {
+      "id": "SPEED 2.0 dijadwalkan",
+      "en": "SPEED 2.0 scheduled",
+      "zh": "SPEED 2.0计划启用"
+     },
+     "ket": {
+      "id": "Pelaporan limbah B3 dan non-B3 pindah ke platform baru.",
+      "en": "Hazardous and other waste reporting moves to the new platform.",
+      "zh": "危险和一般废物申报迁至新平台。"
+     },
+     "waktu": "2027-01-01"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Listrik Indonesia, RUKN ditetapkan",
+     "url": "https://listrikindonesia.com/detail/16120/pemerintah-tetapkan-rukn-2060-ini-proyeksi-kelistrikan-nasional",
+     "tanggal": "2025"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "PP 40/2025 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/328789",
+     "tanggal": "2025-09-15"
+    },
+    {
+     "nama": "Kontan, Kepmen B50",
+     "url": "https://industri.kontan.co.id/news/bahlil-resmi-terbitkan-kepmen-soal-b50-yang-berlaku-1-juli-begini-poin-pentingnya",
+     "tanggal": "2026-06-30"
+    },
+    {
+     "nama": "Komisi Eropa, penundaan EUDR",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation",
+     "tanggal": "2026-01-28"
+    },
+    {
+     "nama": "Kementerian Lingkungan Hidup, SPEED 2.0",
+     "url": "https://kemenlh.go.id/news/detail/satu-platform-untuk-pelaporan-limbah-nasional-speed-20-siap-diluncurkan-2027",
+     "tanggal": "2026-12-11"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "keb-tahap-hidrogen",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Tiga tahap peta jalan hidrogen",
+    "en": "Three stages of the hydrogen roadmap",
+    "zh": "氢能路线图三阶段"
+   },
+   "ringkas": {
+    "id": "RHAN diluncurkan ESDM pada April 2025.",
+    "en": "The ministry launched RHAN in April 2025.",
+    "zh": "能源部于2025年4月发布RHAN。"
+   },
+   "isi": [
+    {
+     "ikon": "hidrogen",
+     "judul": {
+      "id": "Inisiasi, 2025 sampai 2034",
+      "en": "Initiation, 2025 to 2034",
+      "zh": "启动期 2025至2034"
+     },
+     "ket": {
+      "id": "Proyek awal dan pembeli yang sudah memakai hidrogen.",
+      "en": "Early projects and buyers already using hydrogen.",
+      "zh": "早期项目和现有氢气用户。"
+     }
+    },
+    {
+     "ikon": "industri",
+     "judul": {
+      "id": "Pengembangan, 2035 sampai 2045",
+      "en": "Development, 2035 to 2045",
+      "zh": "发展期 2035至2045"
+     },
+     "ket": {
+      "id": "Pemakaian diperluas ke lebih banyak sektor.",
+      "en": "Use widens to more sectors.",
+      "zh": "应用扩展到更多行业。"
+     }
+    },
+    {
+     "ikon": "globe",
+     "judul": {
+      "id": "Percepatan, 2045 sampai 2060",
+      "en": "Acceleration, 2045 to 2060",
+      "zh": "加速期 2045至2060"
+     },
+     "ket": {
+      "id": "Skala besar menuju net zero 2060.",
+      "en": "Large scale toward net zero in 2060.",
+      "zh": "大规模应用，迈向2060净零。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Listrik Indonesia, sosialisasi RHAN",
+     "url": "https://listrikindonesia.com/detail/18479/esdm-gelar-sosialisasi-rhan-dan-persiapan-road-to-ghes-2026-untuk-perkuat-ekosistem-hidrogen-nasional",
+     "tanggal": "2025"
+    }
+   ],
+   "catatan": {
+    "id": "Isi tiap tahap diringkas; nama dan rentang tahun mengikuti peluncuran.",
+    "en": "Stage contents are summarised; names and years follow the launch.",
+    "zh": "各阶段内容为概述，名称和年份以发布为准。"
+   }
+  },
+  {
+   "id": "keb-siklus-trilema",
+   "jenis": "siklus",
+   "judul": {
+    "id": "Uji kebijakan dengan trilema energi",
+    "en": "Test policy with the energy trilemma",
+    "zh": "用能源三难检验政策"
+   },
+   "ringkas": {
+    "id": "Ulangi setiap kali data baru terbit.",
+    "en": "Repeat whenever new data is published.",
+    "zh": "每当新数据发布时重复。"
+   },
+   "isi": [
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "Ketahanan",
+      "en": "Security",
+      "zh": "能源安全"
+     },
+     "ket": {
+      "id": "Apakah pasokan tetap andal dan paparan impor turun?",
+      "en": "Does supply stay reliable and import exposure fall?",
+      "zh": "供应是否可靠、进口风险是否下降？"
+     }
+    },
+    {
+     "ikon": "orang",
+     "judul": {
+      "id": "Pemerataan",
+      "en": "Equity",
+      "zh": "公平可及"
+     },
+     "ket": {
+      "id": "Apakah listrik terjangkau dan sampai ke semua wilayah?",
+      "en": "Is power affordable and reaching every region?",
+      "zh": "电力是否可负担并覆盖各地区？"
+     }
+    },
+    {
+     "ikon": "karbon",
+     "judul": {
+      "id": "Kelestarian",
+      "en": "Sustainability",
+      "zh": "环境可持续"
+     },
+     "ket": {
+      "id": "Apakah emisi dan pencemaran udara berkurang?",
+      "en": "Do emissions and air pollution fall?",
+      "zh": "排放和空气污染是否减少？"
+     }
+    },
+    {
+     "ikon": "analisis",
+     "judul": {
+      "id": "Tulis yang dikorbankan",
+      "en": "State the trade-off",
+      "zh": "写明取舍"
+     },
+     "ket": {
+      "id": "Sebut sisi mana yang dikorbankan, lalu pantau dan perbaiki.",
+      "en": "Name the side that gives way, then monitor and adjust.",
+      "zh": "指出牺牲的一方，持续监测并调整。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "World Energy Council, Energy Trilemma",
+     "url": "https://www.worldenergy.org/transition-toolkit/world-energy-trilemma-framework",
+     "tanggal": "2026"
+    }
+   ],
+   "catatan": {
+    "id": "Langkah keempat adalah saran pemakaian, bukan bagian kerangka asli.",
+    "en": "The fourth step is usage advice, not part of the original framework.",
+    "zh": "第四步为使用建议，不属于原框架。"
+   }
+  },
+  {
+   "id": "keb-dua-bauran",
+   "jenis": "banding",
+   "judul": {
+    "id": "Bauran primer dan bauran listrik",
+    "en": "Primary mix versus power mix",
+    "zh": "一次能源结构与电力结构"
+   },
+   "ringkas": {
+    "id": "Tulis jenis dan periode di setiap angka.",
+    "en": "State the type and period with every figure.",
+    "zh": "每个数字都应注明口径和时期。"
+   },
+   "isi": [
+    {
+     "ikon": "air-energi",
+     "judul": {
+      "id": "Energi primer",
+      "en": "Primary energy",
+      "zh": "一次能源"
+     },
+     "ket": {
+      "id": "Seluruh pasokan energi, termasuk bahan bakar transportasi. ESDM: 15,75 persen terbarukan pada 2025.",
+      "en": "All energy supply, including transport fuels. Ministry: 15.75 percent renewables in 2025.",
+      "zh": "全部能源供应，含交通燃料。能源部：2025年可再生占15.75%。"
+     }
+    },
+    {
+     "ikon": "petir",
+     "judul": {
+      "id": "Listrik",
+      "en": "Electricity",
+      "zh": "电力"
+     },
+     "ket": {
+      "id": "Hanya pembangkitan. Target RUPTL 34,3 persen pada 2034.",
+      "en": "Generation only. RUPTL targets 34.3 percent in 2034.",
+      "zh": "仅计发电。RUPTL目标2034年34.3%。"
+     }
+    },
+    {
+     "ikon": "banding",
+     "judul": {
+      "id": "Jangan dicampur",
+      "en": "Do not mix them",
+      "zh": "不可混用"
+     },
+     "ket": {
+      "id": "Membandingkan capaian primer dengan target listrik memberi kesimpulan salah.",
+      "en": "Comparing a primary outcome with a power target misleads.",
+      "zh": "用一次能源成果对比电力目标会误导。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "RUPTL PLN 2025 sampai 2034",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

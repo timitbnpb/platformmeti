@@ -28,7 +28,7 @@ export default function pasang(INTI) {
     if (PT_PR.map) { PT_PR.map.resize(); petaProyekSegar(); return; }
     try { await muatMapLib(); } catch (e) { $("akPrMap").innerHTML = '<p class="ak-khampa">Peta tidak bisa dimuat.</p>'; return; }
     const gelap = () => document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    let g0 = gelap(); const m = PT_PR.map = new maplibregl.Map({container: "akPrMap", style: "https://tiles.openfreemap.org/styles/" + (g0 ? "dark" : "positron"), bounds: [[94, -11.5], [141.5, 6.5]], minZoom: 3, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: {compact: true}});
+    let g0 = gelap(); const m = PT_PR.map = new maplibregl.Map({container: "akPrMap", style: "https://tiles.openfreemap.org/styles/" + (g0 ? "dark" : "positron"), bounds: [[94, -11.5], [141.5, 6.5]], minZoom: 2, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: {compact: true}});
     m.addControl(new maplibregl.NavigationControl({showCompass: false}), "bottom-right");
     const lapis = () => { m.addSource("prj", {type: "geojson", data: geoProyek(), cluster: true, clusterRadius: 38, clusterMaxZoom: 9});
       m.addLayer({id: "prj-k", type: "circle", source: "prj", filter: ["has", "point_count"], paint: {"circle-color": rv("var(--data2)"), "circle-radius": ["step", ["get", "point_count"], 14, 10, 18, 40, 26], "circle-stroke-color": rv("var(--on-brand)"), "circle-stroke-width": 2}});

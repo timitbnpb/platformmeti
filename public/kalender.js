@@ -1,5 +1,5 @@
 import { khUbin } from "/inti/kh.js";
-import { t, ada, angka, tanggal } from "/i18n.js";
+import { t, ada, angka, tanggal, namaBulan as namaBulanDari } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, kosongHtml, galatHtml, api } from "/inti/umum.js";
 import { pilihHtml, exHtml, sumberHtml } from "/inti/komponen.js";
 import { tautOrg, siapTautan, rinci } from "/inti/tautan.js";
@@ -11,13 +11,14 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { muat, label, urlAman } from "/publik.js";
 import { urlIcs as icsUrl, cabutHtml, terapkanTautan, pasangTautanKalender } from "/kalender_tautan.js";
 
-const IKON_JENIS = { seminar: "video", konferensi: "orang", audiensi: "perisai", lokakarya: "metode", regulasi: "regulasi", tenggat: "linimasa" };
-const JENIS = ["seminar", "konferensi", "audiensi", "lokakarya", "regulasi", "tenggat"];
+const IKON_JENIS = { seminar: "video", konferensi: "orang", audiensi: "perisai", lokakarya: "metode", regulasi: "regulasi", tenggat: "linimasa", rilis: "unduh" };
+const JENIS = ["seminar", "konferensi", "audiensi", "lokakarya", "regulasi", "tenggat", "rilis"];
 const IKON_ADMIN = { rapat: "orang", kunjungan: "lokasi", lainnya: "kalender" }; // jenis tambahan dari kegiatan yang ditambahkan admin
 const HP = matchMedia("(max-width:639px)");
 const S = { tampil: "bulan", jenis: "", bulan: "" }; // bulan = "YYYY-MM"
 let D = null, KINI = "", ROWS = [], OPENER = null;
 let LIBUR = new Map(); // "YYYY-MM-DD" -> { nama, singkat, jenis } dari SKB 3 Menteri (data/libur.json); tidak ikut ekspor .ics, Google Calendar, atau CSV
+let RILIS = []; // perkiraan rilis data resmi (data/kalender_rilis.json): tanpa tanggal, jadi tidak masuk petak bulan atau .ics
 let BUKTI = new Map(); // kegiatan_ref -> { ada_notulensi, jumlah_foto }; kosong untuk publik
 
 const MAKS_LANE = 3;
@@ -26,7 +27,7 @@ const bulanDari = (tgl) => tgl.slice(0, 7);
 const utc = (s) => { const [y, m, h] = s.split("-").map(Number); return Date.UTC(y, m - 1, h); };
 const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 const hariKe = (s) => (new Date(utc(s)).getUTCDay() + 6) % 7; // 0 = Senin
-const namaBulan = (ym) => tanggal(ym + "-01", { gaya: "panjang" }).split(" ").slice(1, -1).join(" ");
+const namaBulan = (ym) => namaBulanDari(ym + "-01", "panjang");
 const geser = (ym, n) => { const [y, m] = ym.split("-").map(Number); return new Date(Date.UTC(y, m - 1 + n, 1)).toISOString().slice(0, 7); };
 const efektif = () => (HP.matches ? "agenda" : S.tampil);
 
@@ -124,7 +125,7 @@ function pekanHtml(rows) {
 /* ---------- agenda ---------- */
 function barisHtml(b) {
   const rentang = b.akhir > b.tanggal, d = b.tanggal;
-  const tgl = `<span class="kal-tgl"><b class="${rentang ? "kal-rg" : ""}">${rentang ? `${+d.slice(8)}-${+b.akhir.slice(8)}` : +d.slice(8)}</b><span>${esc(tanggal(d).split(" ")[1])}</span><small>${esc(t("kal.hari." + hariKe(d)))}</small></span>`;
+  const tgl = `<span class="kal-tgl"><b class="${rentang ? "kal-rg" : ""}">${rentang ? `${+d.slice(8)}-${+b.akhir.slice(8)}` : +d.slice(8)}</b><span>${esc(namaBulanDari(d))}</span><small>${esc(t("kal.hari." + hariKe(d)))}</small></span>`;
   const sm = sumberTeks(b.sumber, FMT), mt = mitraTeks(b), th = thumb(b);
   return `<li><button type="button" class="kal-baris${th ? " kal-baris-g" : ""}" id="acara-${esc(b.id)}" data-acara="${esc(b.id)}">${tgl}<span class="kal-isi"><strong>${esc(b.judul)}</strong>
     ${mt ? `<span class="kal-meta">${ikon("orang", 16)}<span>${esc(mt)}</span></span>` : ""}
@@ -214,14 +215,15 @@ async function bukaBukti(ref, fokus) {
 }
 /** Diam bila 401/403/galat: publik tidak melihat apa pun yang baru (DS prinsip 5). Kegiatan sumber "admin" digabung sebagai acara METI. */
 async function muatBukti() {
-  let d = null;
-  try { d = await api("/api/agenda"); } catch (e) { BUKTI = new Map(); }
+  let d = null, usul = [];
+  await Promise.all([api("/api/agenda").then((x) => { d = x; }, () => { BUKTI = new Map(); }), api("/api/event-usul/tayang").then((x) => { usul = x.baris; }, () => {})]);
   const butir = (Array.isArray(d) ? d : (d && (d.daftar || d.kegiatan || d.items)) || []).map((x) => ({ ...x, ref: x.ref || x.kegiatan_ref }));
   const lama = (d && Array.isArray(d.bukti) ? d.bukti : []).map((x) => ({ ...x, ref: x.kegiatan_ref }));
   BUKTI = new Map([...lama, ...butir].map((x) => [x.ref, { ref: x.ref, ada_notulensi: !!x.ada_notulensi, jumlah_foto: x.foto_n ?? x.jumlah_foto ?? 0, dok_n: x.dok_n ?? 0 }]));
   const ada = new Set(D.baris.map((b) => b.id));
   const tambah = butir.filter((x) => (x.sumber === "admin" || /^k-/.test(x.ref)) && x.tanggal && !ada.has(x.ref))
-    .map((x) => ({ id: x.ref, judul: x.judul, tanggal: x.tanggal, tanggal_selesai: x.tanggal_selesai || "", jenis: x.jenis || "lainnya", lokasi: x.tempat || "", penyelenggara: ["METI"], sumber: { label: "admin" } }));
+    .map((x) => ({ id: x.ref, judul: x.judul, tanggal: x.tanggal, tanggal_selesai: x.tanggal_selesai || "", jenis: x.jenis || "lainnya", lokasi: x.tempat || "", penyelenggara: ["METI"], sumber: { label: "admin" } }))
+    .concat(usul.filter((x) => !ada.has(x.id)).map((x) => ({ ...x, tanggal_selesai: x.akhir, daftar_url: `${location.origin}/event/${x.slug}` })));
   if (tambah.length) {
     D = { ...D, baris: [...D.baris, ...tambah].sort((a, c) => a.tanggal.localeCompare(c.tanggal)) };
     for (const x of tambah) if (!JENIS.includes(x.jenis)) { JENIS.push(x.jenis); IKON_JENIS[x.jenis] = IKON_ADMIN[x.jenis] || "kalender"; }
@@ -277,12 +279,21 @@ function legendaJenis() {
   const ada = new Set(D.baris.map((b) => b.jenis));
   return `<ul class="kal-legenda" aria-label="${esc(t("kal.legenda"))}">${JENIS.filter((j) => ada.has(j)).map((j) => `<li><span class="kal-titik"><i class="kal-t-${j}"></i></span>${ikon(IKON_JENIS[j], 16)}<span>${esc(label("kal.jenis.", j))}</span></li>`).join("")}<li class="kal-lg-sep" aria-hidden="true"></li><li><i class="kal-ket-akhir"></i><span>${esc(t("kal.libur.akhir"))}</span></li><li><i class="kal-ket-libur"></i><span>${esc(t("kal.libur.nasional"))}</span></li><li><i class="kal-ket-cuti"></i><span>${esc(t("kal.libur.cuti"))}</span></li></ul>`;
 }
+function rilisHtml() {
+  if (!RILIS.length) return "";
+  const kiraHtml = (r) => (r.perkiraan === null ? esc(t("kal.rilis.tak_tetap")) : `${esc(r.bulan ? `${namaBulan(`${r.perkiraan}-${String(r.bulan).padStart(2, "0")}`)} ${r.perkiraan}` : String(r.perkiraan))} <span class="jm-pil jm-pil-warn">${esc(t("kal.rilis.perkiraan"))}</span>${r.lewat ? `<br><small>${esc(t("kal.rilis.lewat"))}</small>` : ""}`);
+  const lbl = (k) => esc(t("kal.rilis." + k)), orgHtml = (n) => tautOrg(n, n);
+  const tb = `<div class="jm-gulir"><table class="jm-tabel"><thead><tr><th scope="col">${lbl("terbitan")}</th><th scope="col">${lbl("penerbit")}</th><th scope="col">${lbl("edisi")}</th><th scope="col">${lbl("berikut")}</th></tr></thead><tbody>${RILIS.map((r) =>
+    `<tr><td data-label="${lbl("terbitan")}">${urlAman(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.nama)}</a>` : esc(r.nama)}</td><td data-label="${lbl("penerbit")}">${orgHtml(r.penerbit)}</td><td data-label="${lbl("edisi")}">${esc(String(r.edisi))}</td><td data-label="${lbl("berikut")}">${kiraHtml(r)}</td></tr>`).join("")}</tbody></table></div>`;
+  return exHtml({ id: "ex-rilis", ikon: IKON_JENIS.rilis, topik: t("kal.jenis.rilis"), judulHtml: esc(t("kal.rilis.j")), subHtml: esc(t("kal.rilis.sub")), isiHtml: tb });
+}
 function gambarIsi() {
+  if (S.jenis === "rilis") { ROWS = []; document.getElementById("isi").innerHTML = rilisHtml(); return; }
   const rows = acaraDari(D.baris.filter((b) => !S.jenis || b.jenis === S.jenis));
   const v = efektif();
   ROWS = rows;
   const atas = v === "bulan" ? bulanHtml(rows) : HP.matches ? pekanHtml(rows) : "";
-  document.getElementById("isi").innerHTML = atas + (atas ? liburHtml() : "") + agendaHtml(rows);
+  document.getElementById("isi").innerHTML = atas + (atas ? liburHtml() : "") + agendaHtml(rows) + (S.jenis ? "" : rilisHtml());
 }
 
 /* ---------- popup acara / hari (dialog modal; di HP jadi lembar bawah lewat CSS) ---------- */
@@ -312,7 +323,7 @@ function sumberHtmlPop(b) {
 }
 function kartuTerkait(x) {
   const th = thumb(x), mt = mitraTeks(x);
-  return `<li><button type="button" class="kal-trk" data-acara="${esc(x.id)}"><span class="kal-tgl"><b>${+x.tanggal.slice(8)}</b><span>${esc(tanggal(x.tanggal).split(" ")[1])}</span></span>
+  return `<li><button type="button" class="kal-trk" data-acara="${esc(x.id)}"><span class="kal-tgl"><b>${+x.tanggal.slice(8)}</b><span>${esc(namaBulanDari(x.tanggal))}</span></span>
     <span class="kal-isi"><strong>${esc(x.judul)}</strong>${mt ? `<span class="kal-meta">${ikon("orang", 16)}<span>${esc(mt)}</span></span>` : ""}${pilJenis(x.jenis)}</span>${th}</button></li>`;
 }
 function bukaAcara(id, opener) {
@@ -398,10 +409,10 @@ export async function pasang(saya) {
   const isi = document.getElementById("isi");
   const mulai = async () => {
     isi.innerHTML = hantuHtml(5);
-    try { [D] = await Promise.all([muat("kalender"), siapTautan("org")]); LIBUR = await muat("libur").then((l) => new Map(l.baris.sort((a, c) => (a.jenis === "libur_nasional" ? 1 : 0) - (c.jenis === "libur_nasional" ? 1 : 0)).map((b) => [b.tanggal, b])), () => new Map()); } catch (e) { isi.innerHTML = galatHtml("layanan"); return; }
+    try { [D] = await Promise.all([muat("kalender"), siapTautan("org")]); RILIS = await fetch("/data/kalender_rilis.json").then((r) => (r.ok ? r.json() : { baris: [] })).then((d) => d.baris, () => []); LIBUR = await muat("libur").then((l) => new Map(l.baris.sort((a, c) => (a.jenis === "libur_nasional" ? 1 : 0) - (c.jenis === "libur_nasional" ? 1 : 0)).map((b) => [b.tanggal, b])), () => new Map()); } catch (e) { isi.innerHTML = galatHtml("layanan"); return; }
     const deep = /^#acara-(.+)$/.exec(location.hash)?.[1], tuju = deep && D.baris.find((b) => b.id === deep);
     if (tuju) S.bulan = bulanDari(tuju.tanggal);
-    else if (!S.bulan) { const kini = KINI.slice(0, 7); S.bulan = D.baris.some((b) => bulanDari(b.tanggal) === kini) ? kini : bulanDari(D.baris.filter((b) => b.tanggal <= KINI).pop()?.tanggal || D.baris[D.baris.length - 1].tanggal); }
+    else if (!S.bulan) { const kini = KINI.slice(0, 7); S.bulan = D.baris.some((b) => bulanDari(b.tanggal) === kini) ? kini : bulanDari((D.baris.find((b) => b.tanggal >= KINI) || D.baris[D.baris.length - 1]).tanggal); }
     gambarKepala(); gambarIsi();
     if (tuju) bukaAcara(deep);
     if (!saya || saya.masuk !== false) { muatBukti(); pasangTautanKalender(); }
@@ -411,7 +422,7 @@ export async function pasang(saya) {
   isi.addEventListener("click", (e) => e.target.closest("[data-aksi=ulang]") && mulai());
   const ulang = () => nanti(() => { tulisUrl(); gambarIsi(); });
   const akar = document.getElementById("kal");
-  document.addEventListener("jm:csv", (e) => { const ex = e.target.closest?.(".jm-ex"); if (ex && akar.contains(ex)) e.detail.baris = csvBaris(); }, true);
+  document.addEventListener("jm:csv", (e) => { const ex = e.target.closest?.(".jm-ex"); if (ex && ex.id !== "ex-rilis" && akar.contains(ex)) e.detail.baris = csvBaris(); }, true);
   addEventListener("click", (e) => {
     if (!D || e.target.closest("dialog")) return;
     const q = (s) => e.target.closest(s);

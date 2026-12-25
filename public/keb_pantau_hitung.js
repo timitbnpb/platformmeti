@@ -12,7 +12,7 @@ export function sumberPemerintah(u) {
 }
 
 const terakhir = (a) => a.filter(Boolean).sort().at(-1) || null;
-const regNama = (r) => `${String(r.jenis || "").toUpperCase()} ${r.nomor}/${r.tahun}`;
+const regNama = (r) => `${String(r.jenis || "").toUpperCase()} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`;
 
 /* tiap set: (data mentah, L = pemilih bahasa) -> {baris, keluar, periksa}. ke = rumah di situs ini (null = hanya sumber). */
 const hasil = (semua, periksa) => ({ baris: urutTerbaru(semua.filter((r) => sumberPemerintah(r.sumber))), keluar: semua.filter((r) => !sumberPemerintah(r.sumber)).length, periksa });

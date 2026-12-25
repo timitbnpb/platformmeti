@@ -136,7 +136,7 @@ const padPanel = () => {
 function bukaPeta() {
   muatMapLibre().then(() => {
     const pusat = Number.isFinite(S.lat) && Number.isFinite(S.lon);
-    peta = new maplibregl.Map({ container: "klPeta", style: gaya(), bounds: BATAS_ID, minZoom: 3, maxZoom: 14, dragRotate: false, pitchWithRotate: false, attributionControl: false, ...(pusat ? { bounds: undefined, center: [S.lon, S.lat], zoom: 6 } : {}) });
+    peta = new maplibregl.Map({ container: "klPeta", style: gaya(), bounds: BATAS_ID, minZoom: 2, maxZoom: 14, dragRotate: false, pitchWithRotate: false, attributionControl: false, ...(pusat ? { bounds: undefined, center: [S.lon, S.lat], zoom: 6 } : {}) });
     peta.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-left");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     peta.on("style.load", pasangLapisan);

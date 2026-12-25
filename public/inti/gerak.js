@@ -1,7 +1,7 @@
 /* Gerak halaman bersama: blok muncul halus saat terlihat, angka menghitung naik sekali, grafik tumbuh saat terlihat.
    Tanpa JS, atau dengan reduced-motion, semua isi langsung tampil. Hanya transform dan opacity, dan
    kelas dilepas sesudah selesai supaya elemen fixed/sticky di dalam blok tidak terganggu. */
-const TANPA = new Set(["admin", "otorisasi", "aktivasi", "ganti-sandi", "kta", "kta-v", "masuk", "meti-wilayah-kelola"]);
+const TANPA = new Set(["beranda", "admin", "otorisasi", "aktivasi", "ganti-sandi", "kta", "kta-v", "masuk", "meti-wilayah-kelola"]);
 const BLOK = "main > section, main .jm-ex, main .jm-kartu";
 const ANGKA = "main .jm-kh-angka b, main .jm-angka";
 const GRAFIK = "main .jm-gf svg, main svg[viewBox], main .jm-batang, main .jm-an-batang";
@@ -27,7 +27,7 @@ function hitung(el) {
   let terakhir = simpul.data = bentukAngka(akhir, 0);
   const langkah = (kini) => {
     if (el.firstChild !== simpul || simpul.data !== terakhir) return; // halaman sudah menggambar ulang angkanya
-    const p = Math.min(1, (kini - mulai) / 800);
+    const p = Math.min(1, Math.max(0, kini - mulai) / 800); // cap waktu bingkai bisa lebih awal daripada mulai
     terakhir = simpul.data = p < 1 ? bentukAngka(akhir, 1 - (1 - p) ** 3) : akhir;
     if (p < 1) requestAnimationFrame(langkah);
   };

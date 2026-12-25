@@ -14,14 +14,3 @@ export function pasangBasi(el, tgl, teks, batas = 14, kini = Date.now()) {
   p.hidden = !(n > batas);
   p.textContent = p.hidden ? "" : teks(n);
 }
-/** kesegaran_publik.json dengan umur dan status per hari ini. */
-export function segarKini(K, kini = Date.now()) {
-  const ringkas = { segar: 0, lambat: 0, gagal: 0 };
-  const baris = K.baris.map((b) => {
-    const u = umurHari(b.tanggal_panen_terakhir, kini), target = b.jadwal?.target_hari, basi = b.jadwal?.basi_hari ?? target * 3;
-    const status = u == null || target == null ? b.status : u <= target ? "segar" : u <= basi ? "lambat" : "gagal";
-    ringkas[status]++;
-    return { ...b, umur_hari: u, status };
-  });
-  return { ...K, baris, ringkas };
-}

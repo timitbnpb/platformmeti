@@ -20,7 +20,7 @@ export const src = (id) => (B.sw?.sumber || []).find((s) => s.id === id) || null
 /** Lencana bukti satu butir: tingkat dari butir, penerbit + tanggal dari sumbernya. */
 export const buktiS = (id, tingkat) => { const s = src(id), k = tingkat || s?.tingkat_bukti; return bukti(k === "editorial" ? "kajian" : k, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "", cara: s?.judul || "" }); };
 export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}, ${s.tahun}`) : ""; };
-export const kakiSumber = (ids) => `<div class="swe-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="swe-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
+export const kakiSumber = (ids) => `<div class="jm-md-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="jm-md-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
 export const orgBaris = (id) => (B.org?.baris || []).find((b) => b.id === id) || null;
 export const orgNama = (id) => orgBaris(id)?.nama || id;
 export const orgLogo = (id) => { const l = orgBaris(id)?.logo; return typeof l === "string" && l.startsWith("/img/") ? l : ""; };
@@ -36,6 +36,6 @@ export const negaraIso = (r) => String(r || "").toLowerCase();
 export const gelap = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
 /** Pil: warna semantik untuk status dikenal (ok/info/warn/bad), selain itu warna stabil per nilai. */
 const SEM = { beroperasi: "ok", konstruksi: "info", rencana: "warn", aktif: "bad", berlaku: "ok", dicabut: "x", "tidak-diketahui": "x", "perlu-sumber": "x", x: "x", resmi: "ok", media: "info" };
-export const pil = (awalan, k, ik) => chip(SEM[k] ? "swe-sem-" + SEM[k] : "rg3-w" + warnaIdx(k), ik ? ikon(ik, 14) : "", ada(awalan + k) ? t(awalan + k) : String(k).replace(/[-_]/g, " "));
+export const pil = (awalan, k, ik) => chip(SEM[k] ? "jm-md-sem-" + SEM[k] : "rg3-w" + warnaIdx(k), ik ? ikon(ik, 14) : "", ada(awalan + k) ? t(awalan + k) : String(k).replace(/[-_]/g, " "));
 /** Kunci wilayah dua digit dari kode BPS kota/kabupaten. */
 export const kodeProv = (r) => String(r.kode_bps || "").slice(0, 2);

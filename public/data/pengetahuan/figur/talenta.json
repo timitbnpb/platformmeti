@@ -1,0 +1,386 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "kt-kerja-tahun",
+  "kt-kerja-tek",
+  "sertifikasi-teknologi",
+  "kt-lsp-peran",
+  "lsp-provinsi",
+  "kt-kerja-provinsi",
+  "kt-kerja-tetap",
+  "kt-lsp-habis",
+  "kampus-topik",
+  "riset-proyek",
+  "tk-simpanan-sistem"
+ ],
+ "poin": {
+  "sertifikasi-plts": "kt-lsp-peran",
+  "lsp-ebtke": "sertifikasi-teknologi",
+  "waspada-pelatihan": "kt-lsp-habis",
+  "sertifikasi-jenjang": "kt-lsp-peran",
+  "keahlian-baterai": "tk-simpanan-sistem",
+  "kerja-hidro-surya-desa": "kt-kerja-tek",
+  "luar-jawa": "kt-kerja-provinsi",
+  "om-technician": "kt-kerja-tahun",
+  "solar-engineer": "kt-kerja-tahun",
+  "tugas-akhir-riset": "kampus-topik"
+ },
+ "diagram": [
+  {
+   "id": "jalur-sertifikat",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Dari memilih peran sampai bersertifikat",
+    "en": "From choosing a role to certified",
+    "zh": "从选择岗位到取得证书"
+   },
+   "ringkas": {
+    "id": "Urutan yang aman sebelum membayar uji kompetensi.",
+    "en": "A safe order before paying for a competency test.",
+    "zh": "支付考核费用前的稳妥顺序。"
+   },
+   "isi": [
+    {
+     "ikon": "sasaran",
+     "judul": {
+      "id": "Pilih peran",
+      "en": "Pick a role",
+      "zh": "选定岗位"
+     },
+     "ket": {
+      "id": "Pasang, rawat, rancang, atau audit. Skema mengikuti pekerjaan Anda, bukan sebaliknya.",
+      "en": "Install, maintain, design or audit. The scheme follows your work, not the other way round.",
+      "zh": "安装、运维、设计或审计。方案应随工作而定。"
+     }
+    },
+    {
+     "ikon": "cari2",
+     "judul": {
+      "id": "Cek lembaga",
+      "en": "Check the body",
+      "zh": "核实机构"
+     },
+     "ket": {
+      "id": "Cek status aktif, masa berlaku lisensi, dan nama skema di BNSP.",
+      "en": "Check active status, licence end date and scheme name at BNSP.",
+      "zh": "在BNSP核实在册状态、许可期限和方案名称。"
+     }
+    },
+    {
+     "ikon": "akademi",
+     "judul": {
+      "id": "Latihan dan bukti",
+      "en": "Practise and collect proof",
+      "zh": "练习并留存证明"
+     },
+     "ket": {
+      "id": "Kumpulkan bukti kerja: foto pemasangan, diagram satu garis, dan laporan gangguan.",
+      "en": "Collect work evidence: installation photos, single line diagrams and fault reports.",
+      "zh": "收集工作证明：安装照片、单线图和故障报告。"
+     }
+    },
+    {
+     "ikon": "medali",
+     "judul": {
+      "id": "Ikuti uji kompetensi",
+      "en": "Take the test",
+      "zh": "参加考核"
+     },
+     "ket": {
+      "id": "Tenaga teknik ketenagalistrikan wajib bersertifikat kompetensi (UU 30/2009).",
+      "en": "Electrical technical workers must hold a competency certificate (Law 30/2009).",
+      "zh": "电力技术人员必须持有能力证书（第30/2009号法律）。"
+     }
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Periksa catatan",
+      "en": "Verify the record",
+      "zh": "核对记录"
+     },
+     "ket": {
+      "id": "Pastikan sertifikat ketenagalistrikan Anda tercatat di siujang.esdm.go.id.",
+      "en": "Make sure your electricity certificate is recorded at siujang.esdm.go.id.",
+      "zh": "确认电力证书已登记于 siujang.esdm.go.id。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, LSP PPSDM KEBTKE",
+     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
+     "tanggal": "2018-09-03"
+    },
+    {
+     "nama": "BNSP, daftar LSP",
+     "url": "https://bnsp.go.id/lsp",
+     "tanggal": "2026-11-08"
+    },
+    {
+     "nama": "UU 30/2009",
+     "url": "https://peraturan.bpk.go.id/Details/38767",
+     "tanggal": "2009-09-23"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "aturan-dibaca",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Aturan yang membentuk pekerjaan Anda",
+    "en": "Rules that shape your work",
+    "zh": "塑造您工作的法规"
+   },
+   "ringkas": {
+    "id": "Baca teks resmi dan periksa apakah sudah diubah.",
+    "en": "Read the official text and check for amendments.",
+    "zh": "请阅读官方文本并核实是否已修订。"
+   },
+   "isi": [
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "UU Ketenagalistrikan",
+      "en": "Electricity Law",
+      "zh": "电力法"
+     },
+     "ket": {
+      "id": "UU 30/2009, yang sudah diubah, mewajibkan sertifikat kompetensi tenaga teknik.",
+      "en": "Law 30/2009, since amended, requires competency certificates for technical workers.",
+      "zh": "第30/2009号法律（已修订）要求技术人员持证。"
+     },
+     "waktu": "2009-09-23"
+    },
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "K3 di ketinggian",
+      "en": "Work at height safety",
+      "zh": "高处作业安全"
+     },
+     "ket": {
+      "id": "Permenaker 9/2016 mengatur syarat kerja pada ketinggian.",
+      "en": "Manpower Regulation 9/2016 governs work at height.",
+      "zh": "第9/2016号劳工部条例规范高处作业。"
+     },
+     "waktu": "2016-03-10"
+    },
+    {
+     "ikon": "palu",
+     "judul": {
+      "id": "Perpres 112/2022",
+      "en": "Presidential Reg. 112/2022",
+      "zh": "第112/2022号总统令"
+     },
+     "ket": {
+      "id": "Percepatan pengembangan energi terbarukan untuk tenaga listrik.",
+      "en": "Acceleration of renewable energy for electricity.",
+      "zh": "加快可再生能源发电发展。"
+     },
+     "waktu": "2022-09-13"
+    },
+    {
+     "ikon": "tek-surya",
+     "judul": {
+      "id": "PLTS atap",
+      "en": "Rooftop solar",
+      "zh": "屋顶光伏"
+     },
+     "ket": {
+      "id": "Permen ESDM 2/2024 mengatur kuota, permohonan, dan proteksi PLTS atap.",
+      "en": "ESDM Reg. 2/2024 sets rooftop quotas, applications and protection.",
+      "zh": "能矿部第2/2024号条例规定屋顶光伏配额、申请与保护。"
+     },
+     "waktu": "2024-01-29"
+    },
+    {
+     "ikon": "transaksi",
+     "judul": {
+      "id": "Jual beli listrik",
+      "en": "Power purchase",
+      "zh": "购电协议"
+     },
+     "ket": {
+      "id": "Permen ESDM 5/2025 mengatur perjanjian jual beli listrik energi terbarukan.",
+      "en": "ESDM Reg. 5/2025 governs renewable power purchase agreements.",
+      "zh": "能矿部第5/2025号条例规范可再生购电协议。"
+     },
+     "waktu": "2025-02-27"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "UU 30/2009",
+     "url": "https://peraturan.bpk.go.id/Details/38767",
+     "tanggal": "2009-09-23"
+    },
+    {
+     "nama": "Permenaker 9/2016",
+     "url": "https://peraturan.bpk.go.id/Details/146109/permenaker-no-9-tahun-2016",
+     "tanggal": "2016-03-10"
+    },
+    {
+     "nama": "Perpres 112/2022",
+     "url": "https://peraturan.bpk.go.id/Details/225308",
+     "tanggal": "2022-09-13"
+    },
+    {
+     "nama": "Permen ESDM 2/2024",
+     "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+     "tanggal": "2024-01"
+    },
+    {
+     "nama": "Permen ESDM 5/2025",
+     "url": "https://peraturan.bpk.go.id/Details/317619",
+     "tanggal": "2025-02-27"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "tiga-pintu-belajar",
+   "jenis": "banding",
+   "judul": {
+    "id": "Tiga pintu belajar",
+    "en": "Three ways to learn",
+    "zh": "三种学习途径"
+   },
+   "ringkas": {
+    "id": "Kelas, uji kompetensi, dan kampus punya hasil yang berbeda.",
+    "en": "Classes, competency tests and campuses give different results.",
+    "zh": "课程、考核与院校带来不同结果。"
+   },
+   "isi": [
+    {
+     "ikon": "laptop",
+     "judul": {
+      "id": "Kelas mandiri",
+      "en": "Self study class",
+      "zh": "自学课程"
+     },
+     "ket": {
+      "id": "Cepat dan fleksibel. Sertifikat kelas bukan pengganti sertifikat kompetensi resmi.",
+      "en": "Fast and flexible. A class certificate does not replace an official competency certificate.",
+      "zh": "快速灵活。课程证书不能替代官方能力证书。"
+     }
+    },
+    {
+     "ikon": "medali",
+     "judul": {
+      "id": "Uji kompetensi",
+      "en": "Competency test",
+      "zh": "能力考核"
+     },
+     "ket": {
+      "id": "Lewat LSP berlisensi. Menilai bukti bahwa Anda bisa mengerjakan tugas tertentu.",
+      "en": "Through a licensed body. Assesses proof that you can do specific tasks.",
+      "zh": "经持牌机构进行，评估您能否完成特定任务。"
+     }
+    },
+    {
+     "ikon": "wisuda",
+     "judul": {
+      "id": "Pendidikan vokasi",
+      "en": "Vocational study",
+      "zh": "职业教育"
+     },
+     "ket": {
+      "id": "ESDM mengumumkan D4 spesialisasi energi terbarukan satu tahun di lima politeknik mulai 2022; cek masih dibuka.",
+      "en": "ESDM announced a one year renewable D4 at five polytechnics from 2022; check it still runs.",
+      "zh": "能矿部宣布2022年起五所理工学院开设可再生能源D4，请核实是否仍招生。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "BNSP, daftar LSP",
+     "url": "https://bnsp.go.id/lsp",
+     "tanggal": "2026-11-08"
+    },
+    {
+     "nama": "Kementerian ESDM, D4 energi terbarukan",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/program-d4-spesialisasi-1-tahun-energi-terbarukan-dibuka-di-5-politeknik-ini",
+     "tanggal": "2022"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "putaran-keterampilan",
+   "jenis": "siklus",
+   "judul": {
+    "id": "Putaran memperbarui keterampilan",
+    "en": "The skill refresh loop",
+    "zh": "技能更新循环"
+   },
+   "ringkas": {
+    "id": "Aturan dan teknologi berubah, jadi ulangi tiap enam bulan.",
+    "en": "Rules and technology change, so repeat every six months.",
+    "zh": "法规与技术在变，建议每半年复盘。"
+   },
+   "isi": [
+    {
+     "ikon": "cari2",
+     "judul": {
+      "id": "Pindai perubahan",
+      "en": "Scan for change",
+      "zh": "查看变化"
+     },
+     "ket": {
+      "id": "Aturan yang diubah, standar baru, dan masa berlaku sertifikat.",
+      "en": "Amended rules, new standards and certificate end dates.",
+      "zh": "修订的法规、新标准和证书有效期。"
+     }
+    },
+    {
+     "ikon": "banding",
+     "judul": {
+      "id": "Ukur celah",
+      "en": "Measure the gap",
+      "zh": "找出差距"
+     },
+     "ket": {
+      "id": "Bandingkan tugas sekarang dengan skema sertifikasi terdekat.",
+      "en": "Compare current tasks with the closest certification scheme.",
+      "zh": "将现有工作与最接近的认证方案对比。"
+     }
+    },
+    {
+     "ikon": "akademi",
+     "judul": {
+      "id": "Belajar dan praktik",
+      "en": "Learn and practise",
+      "zh": "学习与实践"
+     },
+     "ket": {
+      "id": "Ambil modul, magang, atau proyek kecil yang menutup celah.",
+      "en": "Take a module, internship or small project that closes the gap.",
+      "zh": "通过课程、实习或小项目补足差距。"
+     }
+    },
+    {
+     "ikon": "unggah",
+     "judul": {
+      "id": "Catat di portofolio",
+      "en": "Log it in your portfolio",
+      "zh": "记入作品集"
+     },
+     "ket": {
+      "id": "Simpan asumsi, hitungan, dan hasil sebagai bukti.",
+      "en": "Keep assumptions, calculations and results as evidence.",
+      "zh": "保存假设、计算与结果作为证明。"
+     }
+    }
+   ],
+   "sumber": [],
+   "catatan": {
+    "id": "Saran praktik, bukan ketentuan resmi.",
+    "en": "A practice suggestion, not an official requirement.",
+    "zh": "实务建议，并非官方要求。"
+   }
+  }
+ ]
+}

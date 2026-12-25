@@ -3,7 +3,7 @@
 import * as hak from "./hak.js";
 import { acak, bacaBody, gagal, ipHash, json, perlu, PRIVAT, RE_EMAIL, sha } from "./util.js";
 import { rute as ruteJejak } from "./jejak.js";
-import { rute as ruteKelola, periksaAlasan, batasKelola } from "./akun_kelola.js";
+import { rute as ruteKelola, pengelola, periksaAlasan, batasKelola } from "./akun_kelola.js";
 
 const ADM = ["admin", "super"];
 const PERAN_AKUN = ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
@@ -17,7 +17,7 @@ const ip = (env, req) => ipHash(env, req).catch(() => null);
 async function tautanBaru(req) {
   const token = acak(32);
   const sampai = Math.floor(Date.now() / 1000) + BERLAKU;
-  return { hash: await sha(token), sampai, tautan: `${new URL(req.url).origin}/aktivasi?token=${token}` };
+  return { hash: await sha(token), sampai, tautan: `${new URL(req.url).origin}/aktivasi#t=${token}` };
 }
 
 export const rute = {
@@ -36,7 +36,7 @@ export const rute = {
 
   // POST /api/admin/akun {surel, nama, peran, cakupan_prov?}: akun 'menunggu' + tautan aktivasi SEKALI.
   "POST /api/admin/akun": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const b = await bacaBody(req);
     const surel = typeof b.surel === "string" ? b.surel.trim().toLowerCase() : "";
     if (!RE_EMAIL.test(surel) || surel.length < 5 || surel.length > 120) return gagal("masukan_salah", 422);
@@ -53,7 +53,7 @@ export const rute = {
 
   // PATCH /api/admin/akun/:id {nama?, peran?, cakupan_prov?, status?}; nonaktif mencabut semua sesi dalam batch yang sama.
   "PATCH /api/admin/akun/:id": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const b = await bacaBody(req);
     if (b.status !== undefined && !STATUS.includes(b.status)) return gagal("masukan_salah", 422);
     // Aktifkan lagi: akun yang belum pernah punya sandi kembali ke 'menunggu' (perlu tautan aktivasi).
@@ -64,7 +64,7 @@ export const rute = {
 
   // POST /api/admin/akun/:id/aktivasi {alasan?}: tautan baru (aktivasi ulang / reset sandi), sekali tampil, 72 jam. Akun aktif = reset: alasan wajib.
   "POST /api/admin/akun/:id/aktivasi": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const b = req.headers.get("content-type") ? await bacaBody(req, 2048) : {};
     const s = await hak.akunSasaranKelola(env, akun, p.params.id);
     const alasan = s.status === "aktif" ? periksaAlasan(b.alasan) : null;
@@ -76,7 +76,7 @@ export const rute = {
 
   // DELETE /api/admin/akun/:id/sesi: cabut semua sesi akun itu.
   "DELETE /api/admin/akun/:id/sesi": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     await hak.tulis(env, akun, "sesi", "cabut", {}, p.params.id, { ipHash: await ip(env, req) });
     return json({ ok: true }, 200, PRIVAT);
   },

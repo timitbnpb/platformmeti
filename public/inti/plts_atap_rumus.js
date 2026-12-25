@@ -1,5 +1,5 @@
 /* Rumus PLTS atap (fungsi murni, tanpa DOM; dipakai /peluang#plts-atap dan uji Node). Semua asumsi masukan berlabel Hipotesis (lihat plts_atap_hitung.json).
-   Alur: tagihan / tarif = kWh per bulan; kWp = kebutuhan / (PVOUT x porsi pakai sendiri), dibatasi daya tersambung (Permen ESDM 2/2024: maks 100%);
+   Alur: tagihan / tarif = kWh per bulan; kWp = kebutuhan / (PVOUT x porsi pakai sendiri), dibatasi daya tersambung (kehati-hatian kami; Permen ESDM 2/2024 tidak memuat batas itu);
    penghematan = energi pakai sendiri x tarif - O&M (energi ekspor tidak dihargai); balik modal = tahun kumulatif arus kas bersih menutup capex. */
 
 /** Daya tersambung (VA) dari nama golongan; "di atas"/"ke atas"/tanpa angka = null (tidak ada batas yang bisa dipastikan). */

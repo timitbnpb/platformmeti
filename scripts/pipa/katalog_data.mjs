@@ -10,18 +10,39 @@ const DATA = path.join(AKAR, 'public/data'), PUB = path.join(AKAR, 'public');
 const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
 const DIRI = 'katalog_data.json';
 
+// Delapan tema = kode grup public/inti/peta_situs.js yang punya data (pintu dan akun tidak). Tiap berkas tepat satu tema,
+// tanpa "lainnya": berkas baru wajib didaftarkan di sini (atau lewat foldernya), kalau tidak periksa() gagal.
+const daftar = (s) => s.trim().split(/\s+/);
 export const TEMA = [
-  { id: 'listrik', ikon: 'tek-listrik', re: /listrik|sistem_pln|statistik_pln|ember|akses_energi|kelistrikan|desa_|gardu|transmisi|jaringan|ruptl|keandalan|captive|dedieselisasi|kinerja_pembangkit/ },
-  { id: 'pembangkit', ikon: 'tek-surya', re: /rued|tkdn|energi_baru|transisi|air_energi|surya|plts|bayu|hidro|panas|bio|pltu|gem|gppd|pembangkit|proyek|psel|psn|sampah|hidrogen|nuklir|penyimpanan|teknologi|kapasitas|potensi|hilirisasi|amdal|inovasi|paten|dagang_komponen|harga_komponen|benchmark/ },
-  { id: 'karbon', ikon: 'karbon', re: /karbon|emisi|iklim|komitmen|integritas|jetp/ },
-  { id: 'keuangan', ikon: 'kartu', re: /keuangan|pendanaan|obligasi|insentif|biaya|harga|hibah|pasar|pajak|investasi|keberlanjutan_dana/ },
-  { id: 'regulasi', ikon: 'regulasi', re: /hukum|dpr_|taksonomi|target|regulasi|izin|perizinan|kebijakan|peraturan|target_realisasi|paket_pemda/ },
-  { id: 'wilayah', ikon: 'peta', re: /^wilayah|^geo|peta|kawasan|lahan|provinsi|asean|global|negara|radar_kabupaten|neraca|lokasi|risiko/ },
-  { id: 'pelaku', ikon: 'orang', re: /orang|organisasi|pakar|pengurus|anggota|mitra|korporat|rantai|kampus|penyedia|pemangku|pusat_studi|lembaga|kerja|prodi|konsultasi|keanggotaan/ },
-  { id: 'pengetahuan', ikon: 'buku', re: /istilah|pustaka|riset|dokumen|topik|berita|galeri|kalender|podcast|event|libur|angka|indeks|cari|metode|kuadran|rapor|riwayat|teks_|aset|dataset|sumber/ },
+  { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir panas_bumi pltu transisi_pltu sampah_energi surya_modul
+    plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten`) },
+  { id: 'wilayah', ikon: 'peta', berkas: daftar(`wilayah asean asean_energi banding_provinsi emisi_provinsi kawasan kawasan_industri lokasi_hijau paket_pemda radar_kabupaten
+    peta_lapisan potensi_atlas atlas dunia10 emisi_peringkat pasar_listrik sistem_pln statistik_pln kelistrikan keandalan jaringan_modul kinerja_pembangkit akses_energi air_energi desa_akses desa_energi
+    desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan`) },
+  { id: 'proyek', ikon: 'proyek', berkas: daftar(`proyek proyek_besar proyek_macet proyek_peristiwa proyek_rekon proyek_terpadu gem_pembangkit gppd pembangkit_osm psel psn lelang tender
+    investasi biaya_bangun pendanaan pendanaan_internasional pendana_profil keuangan keuangan_hijau obligasi_hijau transaksi peluang jalur_masuk karbon karbon_pasar karbon_proyek
+    karbon_registri integritas_karbon pasar_hijau hilirisasi rantai_pasok rantai_plts dagang_komponen jalur_dagang tkdn tkdn_produk captive_power wkp`) },
+  { id: 'kebijakan', ikon: 'palu', berkas: daftar(`regulasi kebijakan_info kebijakan_proses izin_kontrak perizinan_provinsi amdal insentif insentif_fiskal taksonomi_ojk tarif_harga
+    target target_realisasi rued rued_capaian ruptl ruptl_pengembang program program_analisis jetp_cipp komitmen_iklim isu dpr_energi kewenangan konsultasi
+    keberlanjutan teks_izin teks_kebijakan teks_pemda`) },
+  { id: 'pelaku', ikon: 'direktori', berkas: daftar(`orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
+    orang_alias foto_orang foto_pakar forum_dunia org_nama kuadran kerja kerja_karier kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
+  { id: 'data', ikon: 'analisis', berkas: daftar(`basis_angka cerita angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren kesegaran kesegaran_publik
+    konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data terpadu aset_riset dataset_riset hibah_riset riset riset_ebt
+    topik_riset pustaka pustaka_ulasan buku_ebt poin300 panduan sejarah transisi analisis_kartu ruang_analisis analisis_dampak analisis_finansial analisis_macet analisis_proyeksi analisis_siap ruang_analisis_daerah ruang_analisis_buku_warga_usaha ruang_analisis_buku_investor_kebijakan ruang_analisis_buku_kerja_teknik ruang_analisis_buku_desa_pemasok ruang_analisis_ekosistem ruang_analisis_investor alat_asumsi perubahan_data riwayat_angka rilis_platform pasar kebutuhan beranda beranda_peta beranda_rinci hitung_asumsi teks_asean_banding teks_atlas teks_cerita teks_dunia teks_investasi teks_kematangan teks_rapor teks_rg3_negara teks_ringkasan teks_risiko_kebijakan teks_tahukah teks_treemap teks_akses_energi teks_desa teks_katalog teks_panduan teks_dunia10 teks_jalur teks_sejarah teks_tur`) },
+  { id: 'kabar', ikon: 'berita', berkas: daftar(`berita berita_foto siaran_pers kalender kalender_rilis libur media_tier podcast video video_kanal galeri sosmed_pilihan kredit_foto kredit-foto
+    tentang-kredit event_mitra peristiwa_ebt`) },
+  { id: 'meti', ikon: 'perisai', berkas: daftar(`akademi meti-wilayah mitra-meti pengurus-meti produk_meti roadmap`) },
 ];
-const temaDari = (rel) => (TEMA.find((t) => t.re.test(rel.toLowerCase())) || { id: 'lainnya', ikon: 'tabel' }).id;
-export const IKON_TEMA = Object.fromEntries([...TEMA.map((t) => [t.id, t.ikon]), ['lainnya', 'tabel']]);
+const FOLDER = { pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', hukum: 'kebijakan',
+  dokumen: 'kebijakan', hitung: 'data', cari: 'data', istilah: 'data', rapor: 'data', resmi: 'data', riwayat: 'data', pemerintah: 'data' };
+export function temaDari(rel) {
+  const [kepala, ...ekor] = rel.split('/');
+  if (ekor.length) return FOLDER[kepala] ?? null;
+  const nama = rel.replace(/\.json$/, '');
+  return nama.startsWith('analisis_') ? 'data' : (TEMA.find((t) => t.berkas.includes(nama))?.id ?? null);
+}
+export const IKON_TEMA = Object.fromEntries(TEMA.map((t) => [t.id, t.ikon]));
 
 const KUNCI_KONTAK = /^(surel|email|e_mail|telepon|telp|hp|whatsapp|wa|kontak|nik|nip|sandi|password|token|akun)$/i;
 const POLA_KONTAK = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[a-z]{2,}|(?<![\d.])(?:\+62|08)\d{8,11}(?!\d)/;
@@ -134,6 +155,8 @@ export function bangun() {
   const rels = semuaAbs.map((p) => path.relative(DATA, p));
   const pemakai = petaPemakai(rels);
   const tolak = daftarTolak();
+  let ditahan = new Set();
+  try { ditahan = new Set(JSON.parse(fs.readFileSync(path.join(DATA, DIRI), 'utf-8')).dikecualikan.filter((x) => x.alasan === 'daftar-tolak').map((x) => x.berkas)); } catch { /* katalog pertama */ }
   const berkas = [], dikecualikan = [];
   for (const [i, abs] of semuaAbs.entries()) {
     if (/^(istilah|kembaran\/inti|kembaran\/fakta)\//.test(rels[i])) { dikecualikan.push({ berkas: rels[i], alasan: 'potongan' }); continue; } // turunan potong_data.mjs dari berkas utuh yang sudah tercatat
@@ -143,7 +166,8 @@ export function bangun() {
     try { d = JSON.parse(teks); } catch { dikecualikan.push({ berkas: rel, alasan: 'bukan-json' }); continue; }
     if (adaKunciKontak(d) || POLA_KONTAK.test(teks)) { dikecualikan.push({ berkas: rel, alasan: 'kontak-atau-akun' }); continue; }
     if (rel.startsWith('pribadi/')) { dikecualikan.push({ berkas: rel, alasan: 'pribadi' }); continue; }
-    if (memuatNamaTolak(teks, tolak)) { dikecualikan.push({ berkas: rel, alasan: 'daftar-tolak' }); continue; }
+    // tanpa daftar tolak (CI, klon bersih) keputusan lama dipertahankan, supaya berkas yang pernah ditahan tidak terbit lagi
+    if (memuatNamaTolak(teks, tolak) || (!tolak && ditahan.has(rel))) { dikecualikan.push({ berkas: rel, alasan: 'daftar-tolak' }); continue; }
     const m = d && typeof d === 'object' && !Array.isArray(d) ? d : {};
     const { jalur, baris, kamus } = barisDari(d);
     const csv = jalur != null && datar(baris) ? jalur : null;
@@ -171,7 +195,7 @@ export function bangun() {
     lapis: 'katalog_data', dibangun_pada: TANGGAL,
     jumlah: berkas.length, jumlah_dikecualikan: dikecualikan.length,
     daftar_tolak_diperiksa: !!tolak,
-    tema: TEMA.map((t) => ({ id: t.id, ikon: t.ikon })).concat([{ id: 'lainnya', ikon: 'tabel' }]),
+    tema: TEMA.map((t) => ({ id: t.id, ikon: t.ikon })),
     kebijakan: {
       id: 'Berkas yang memuat surel, telepon, atau akun dikecualikan. Bila daftar tolak lokal tersedia, berkas yang memuat nama di dalamnya juga dikecualikan. Lisensi kosong berarti sumber tidak menyatakannya di berkas; ikuti ketentuan sumber asli.',
       en: 'Files containing emails, phone numbers or accounts are excluded. When the local deny list is available, files containing a listed name are excluded too. An empty licence means the source states none in the file; follow the original source terms.',
@@ -186,6 +210,7 @@ export function periksa(o) {
   const u = new Set(o.berkas.map((b) => b.berkas));
   if (u.size !== o.berkas.length) g.push('berkas ganda');
   if (u.has(DIRI)) g.push('katalog memuat dirinya');
+  for (const b of o.berkas) if (!o.tema.some((t) => t.id === b.tema)) g.push('tanpa tema ' + b.berkas);
   for (const b of o.berkas) { if (!b.judul.id || !b.deskripsi.id) g.push('kosong ' + b.berkas); if (b.sumber.url && !/^https:\/\//.test(b.sumber.url)) g.push('url ' + b.berkas); }
   if (JSON.stringify(o).includes('—')) g.push('em dash');
   const s = JSON.stringify(o.berkas);

@@ -1,4 +1,4 @@
-// src/hak/akun.js: kelola akun oleh admin, pengajuan ganti surel, riwayat masuk, usul surel METI, pemberitahuan (0057). Modul lain hanya mengimpor ../hak.js.
+// src/hak/akun.js: kelola akun oleh admin, pengajuan ganti surel, riwayat masuk, usul surel METI, pemberitahuan (0075). Modul lain hanya mengimpor ../hak.js.
 import { samarSurel } from "../util.js";
 import { HALAMAN_ADM, gerbangAdm, gerbangMasuk, ip16, jagaSasaran, jejakAdm, kini, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { ikutiPerubahan } from "./ikuti.js";

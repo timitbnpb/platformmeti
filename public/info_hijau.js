@@ -62,7 +62,7 @@ export function kolomSvg({ kategori, seri, satuan, el, ref, label }) {
 const GR = new Map(); let gidN = 0;
 /** Garis. seri: [{id, kelas, label, titik:[{x, y, tip}]}]. Opsi: skalaLog (sumbu log, tick pangkat 10), anot: [x] (tandai titik seri pertama dengan "x: nilai"),
     ringkas(x, y) -> teks kecil di tooltip (hanya satu seri), xTick. Tanpa label ujung (legenda yang menamai); crosshair + tooltip semua seri diurutkan nilai. */
-export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, anot = [], ringkas }) {
+export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, anot = [], ringkas, xTeks = String }) {
   const W = lebar(el), H = W < 500 ? 270 : 320, L = 52, R = 16, T = 18, B = 28;
   const semua = seri.flatMap((s) => s.titik), x0 = Math.min(...semua.map((p) => p.x)), x1 = Math.max(...semua.map((p) => p.x));
   const ys = semua.map((p) => p.y), lo = Math.floor(Math.log10(Math.min(...ys.filter((v) => v > 0)))), hi = Math.ceil(Math.log10(Math.max(...ys)));
@@ -71,7 +71,7 @@ export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, ano
   const y = (v) => T + (1 - (skalaLog ? (Math.log10(Math.max(v, 10 ** lo)) - lo) / Math.max(1, hi - lo) : v / atas)) * (H - T - B);
   const dc = skalaLog ? 0 : dec(sk.tick[1]);
   const grid = sk.tick.map((v) => `<line class="ih-grid" x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}"/><text class="ih-lbl" x="${L - 6}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end">${esc(n1(v, skalaLog && v < 1 ? 1 : dc))}</text>`).join("");
-  const sb = (xTick || [x0, Math.round((x0 + x1) / 2), x1]).map((a) => `<text class="ih-lbl" x="${x(a).toFixed(1)}" y="${H - 8}" text-anchor="middle">${a}</text>`).join("");
+  const sb = (xTick || [x0, Math.round((x0 + x1) / 2), x1]).map((a) => `<text class="ih-lbl" x="${x(a).toFixed(1)}" y="${H - 8}" text-anchor="middle">${esc(xTeks(a))}</text>`).join("");
   const mati = new Set([...(el?.closest?.(".jm-ex")?.querySelectorAll(".ih-leg-b[aria-pressed=false]") ?? [])].map((b) => b.dataset.s));
   const g = seri.map((s) => {
     const pts = s.titik.map((p) => `${x(p.x).toFixed(1)},${y(p.y).toFixed(1)}`).join(" ");
@@ -80,7 +80,7 @@ export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, ano
   }).join("");
   const an = anot.filter((a) => W >= 500 || a === anot[0]).map((a) => { const p = seri[0].titik.find((q) => q.x === a); if (!p) return ""; const px = x(p.x), py = y(p.y), fin = px > W * 0.7, bawah = fin && py + 20 < H - B - 6; return `<g class="ih-g ${seri[0].kelas}"><circle class="ih-an" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="6"/></g><text class="ih-lbl ih-lbl-an" x="${(fin ? px - 8 : px + 9).toFixed(1)}" y="${(bawah ? py + 20 : py - 10).toFixed(1)}" text-anchor="${fin ? "end" : "start"}">${esc(`${a}: ${n1(p.y, p.y < 10 ? 2 : 0)}`)}</text>`; }).join("");
   const id = ++gidN;
-  GR.set(String(id), { W, H, X: x, Y: y, xs: [...new Set(semua.map((p) => p.x))].sort((a, b) => a - b), seri: seri.map((s) => ({ ...s, pts: s.titik.toSorted((a, b) => a.x - b.x) })), satuan, ringkas, T, B });
+  GR.set(String(id), { W, H, X: x, Y: y, xs: [...new Set(semua.map((p) => p.x))].sort((a, b) => a - b), seri: seri.map((s) => ({ ...s, pts: s.titik.toSorted((a, b) => a.x - b.x) })), satuan, ringkas, xTeks, T, B });
   if (GR.size > 40) GR.delete(GR.keys().next().value);
   return `<svg class="ih-svg ih-garis" data-gid="${id}" viewBox="0 0 ${W} ${H}" role="group" tabindex="0" aria-label="${esc(label || satuan)}" focusable="false"><text class="ih-lbl" x="${L}" y="9">${esc(satuan)}</text>${grid}${sb}${g}${an}<line class="ih-xh" hidden x1="0" x2="0" y1="${T}" y2="${H - B}"/><g class="ih-hov"></g></svg>`;
 }
@@ -98,7 +98,7 @@ function garisTampil(svg, idx, cx, cy, sy) {
   for (const e of svg.querySelectorAll(".ih-g[data-s]")) e.classList.toggle("ih-g-on", e.dataset.s === dekat.s.id);
   const dv = (b) => { if (!b.p) return ""; const p = ((b.v - b.p.y) / b.p.y) * 100; return `<small class="ih-ub-k ${p > 0.5 ? "ih-naik" : p < -0.5 ? "ih-turun" : ""}">${esc(`${p > 0 ? "+" : ""}${n1(p, 0)}%`)}</small>`; };
   const ring = g.seri.length === 1 && g.ringkas ? `<small class="ih-ring">${esc(g.ringkas(xv, baris[0].v, baris[0].p))}</small>` : "";
-  isiTip(`<b>${esc(String(xv))}</b>${baris.map((b) => `<span class="ih-tr${b === dekat ? " ih-tr-on" : ""}"><em><i class="ih-sw ${b.s.kelas}"></i>${esc(b.s.label)}</em><strong>${esc(n1(b.v, b.v < 10 ? 2 : 1))} ${esc(g.satuan)}${dv(b)}</strong></span>`).join("")}${ring}`);
+  isiTip(`<b>${esc(g.xTeks(xv))}</b>${baris.map((b) => `<span class="ih-tr${b === dekat ? " ih-tr-on" : ""}"><em><i class="ih-sw ${b.s.kelas}"></i>${esc(b.s.label)}</em><strong>${esc(n1(b.v, b.v < 10 ? 2 : 1))} ${esc(g.satuan)}${dv(b)}</strong></span>`).join("")}${ring}`);
   svg.dataset.k = idx; taruh(cx, cy);
 }
 function garisGerak(svg, ev) {
@@ -117,17 +117,21 @@ function garisSembunyi(svg) {
     Label berikon (pilih salah satu per baris): bendera:"id" -> /img/bendera/id.svg; logo:"/img/..." (hanya jalur /img/); ikon:"tek:surya" (sprite tek-surya) atau "globe", dengan kelasIkon
     (mis. "ih-s1") untuk warna. Label dipotong elipsis, nama lengkap ada di tooltip: th (html dari tipHtml) atau tip (teks). */
 export function batangSvg({ baris, seri, satuan, el, label, d = 0, ref }) {
-  const W = lebar(el), rh = W < 520 ? 32 : 30, adaIk = baris.some((b) => b.bendera || b.logo || b.ikon), L = W < 520 ? (adaIk ? 138 : 118) : adaIk ? 240 : 190, R = 64, dua = String(satuan || "").length * 6 > L - 16, T = dua ? 36 : 22, B = ref ? 20 : 4, H = T + baris.length * rh + B;
+  const W = lebar(el), adaIk = baris.some((b) => b.bendera || b.logo || b.ikon), R = 64, B = ref ? 20 : 4;
+  let rh = W < 520 ? 32 : 30, L = W < 520 ? (adaIk ? 138 : 118) : adaIk ? 240 : 190;
+  let T = String(satuan || "").length * 6 > L - 16 ? 36 : 22, H = T + baris.length * rh + B;
   const maks = Math.max(...baris.map((b) => b.bagian.reduce((a, p) => a + p.nilai, 0)), ref?.nilai || 0), { atas, tick } = skala(maks), dc = dec(tick[1]);
-  const x = (v) => L + (v / atas) * (W - L - R), mx = Math.floor((L - (adaIk ? 44 : 14)) / 5.9), pot = (s) => (s.length > mx ? s.slice(0, mx - 1) + "…" : s);
-  // satuan panjang turun ke baris sendiri; di plot sempit angka skala dijarangkan supaya tidak bertumpuk
+  const tumpuk = baris.some((b) => b.label.length > Math.floor((L - (adaIk ? 44 : 14)) / 6.4)); // label panjang: di atas batang, bukan dipotong
+  if (tumpuk) { L = 4; rh = 46; T = 36; H = T + baris.length * rh + B; }
+  const x = (v) => L + (v / atas) * (W - L - R), mx = Math.floor((W - (adaIk ? 44 : 14)) / 6.4), pot = (s) => (s.length > mx ? s.slice(0, mx - 1) + "…" : s);
+  // di plot sempit angka skala dijarangkan supaya tidak bertumpuk
   const tiap = Math.max(1, Math.ceil((n1(atas, dc).length * 6 + 8) / ((W - L - R) / (tick.length - 1))));
   const garisTegak = tick.map((v) => `<line class="ih-grid" x1="${x(v).toFixed(1)}" x2="${x(v).toFixed(1)}" y1="${T - 4}" y2="${T + baris.length * rh}"/>`).join("");
   const yAngka = (T - 12).toFixed(0);
   const angkaSkala = tick.filter((_, i) => i % tiap === 0).map((v) => `<text class="ih-lbl" x="${x(v).toFixed(1)}" y="${esc(yAngka)}" text-anchor="middle">${esc(n1(v, dc))}</text>`).join("");
   const grid = garisTegak + angkaSkala;
   const gambar = (b, y0) => {
-    const u = y0 + (rh - 14) / 2 - 1;
+    const u = tumpuk ? y0 + 2 : y0 + (rh - 14) / 2 - 1;
     if (b.bendera) return `<image class="ih-fl" href="/img/bendera/${esc(b.bendera)}.svg" x="6" y="${u}" width="22" height="16" preserveAspectRatio="xMidYMid slice"/>`;
     if (b.logo && String(b.logo).startsWith("/img/")) return `<image class="ih-fl" href="${esc(b.logo)}" x="6" y="${u - 1}" width="18" height="18" preserveAspectRatio="xMidYMid meet"/>`;
     if (b.ikon) return `<svg class="${esc(b.kelasIkon || "")}" x="6" y="${u - 1}" width="18" height="18" aria-hidden="true"><use href="/img/ikon.svg#i-${esc(String(b.ikon).replace(/^tek:/, "tek-"))}"/></svg>`;
@@ -135,9 +139,9 @@ export function batangSvg({ baris, seri, satuan, el, label, d = 0, ref }) {
   };
   const isi = baris.map((b, i) => {
     const y0 = T + i * rh; let dasar = 0; const tot = b.bagian.reduce((a, p) => a + p.nilai, 0), tp = tip(b.tip || b.label);
-    const bag = b.bagian.map((p) => { if (!p.nilai) return ""; const s = seri.find((q) => q.k === p.k), xa = x(dasar), xb = x(dasar + p.nilai); dasar += p.nilai; return `<rect class="ih-bar ${s.kelas}" x="${xa.toFixed(1)}" y="${y0 + 5}" width="${Math.max(1, xb - xa).toFixed(1)}" height="${rh - 10}" rx="3"/>`; }).join("");
-    const lab = adaIk ? `${gambar(b, y0)}<text class="ih-lbl ih-lbl-b" x="34" y="${y0 + rh / 2 + 4}">${esc(pot(b.label))}</text>` : `<text class="ih-lbl ih-lbl-b" x="${L - 8}" y="${y0 + rh / 2 + 4}" text-anchor="end">${esc(pot(b.label))}</text>`;
-    return `<g class="ih-baris${b.sorot ? " ih-sorot" : ""}" tabindex="0" data-tip="${tp}"${b.th ? ` data-th="${esc(b.th)}"` : ""} aria-label="${tp}"><rect class="ih-hit" x="0" y="${y0}" width="${W}" height="${rh}"/>${lab}${bag}<text class="ih-lbl ih-lbl-v" x="${(x(tot) + 6).toFixed(1)}" y="${y0 + rh / 2 + 4}">${esc(n1(tot, d))}</text></g>`;
+    const bag = b.bagian.map((p) => { if (!p.nilai) return ""; const s = seri.find((q) => q.k === p.k), xa = x(dasar), xb = x(dasar + p.nilai); dasar += p.nilai; return `<rect class="ih-bar ${s.kelas}" x="${xa.toFixed(1)}" y="${Number(y0 + (tumpuk ? 22 : 5))}" width="${Math.max(1, xb - xa).toFixed(1)}" height="${Number(tumpuk ? 18 : rh - 10)}" rx="3"/>`; }).join("");
+    const lab = adaIk || tumpuk ? `${gambar(b, y0)}<text class="ih-lbl ih-lbl-b" x="${Number(adaIk ? 34 : 4)}" y="${Number(tumpuk ? y0 + 15 : y0 + rh / 2 + 4)}">${esc(pot(b.label))}</text>` : `<text class="ih-lbl ih-lbl-b" x="${L - 8}" y="${y0 + rh / 2 + 4}" text-anchor="end">${esc(pot(b.label))}</text>`;
+    return `<g class="ih-baris${b.sorot ? " ih-sorot" : ""}" tabindex="0" data-tip="${tp}"${b.th ? ` data-th="${esc(b.th)}"` : ""} aria-label="${tp}"><rect class="ih-hit" x="0" y="${y0}" width="${W}" height="${rh}"/>${lab}${bag}<text class="ih-lbl ih-lbl-v" x="${(x(tot) + 6).toFixed(1)}" y="${Number(tumpuk ? y0 + 36 : y0 + rh / 2 + 4)}">${esc(n1(tot, d))}</text></g>`;
   }).join("");
   const rx = ref ? Math.min(Math.max(x(ref.nilai), L + 50), W - R - 30) : 0;
   const garisRef = ref ? `<line class="ih-ref" x1="${x(ref.nilai).toFixed(1)}" x2="${x(ref.nilai).toFixed(1)}" y1="${T - 4}" y2="${T + baris.length * rh}"/><text class="ih-lbl ih-lbl-ref" x="${rx.toFixed(1)}" y="${H - 4}" text-anchor="middle">${esc(ref.label)}</text>` : "";

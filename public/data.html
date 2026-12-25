@@ -16,11 +16,15 @@
 <link rel="stylesheet" href="/analisis.css">
 <link rel="stylesheet" href="/info.css">
 <link rel="stylesheet" href="/data.css">
+<link rel="stylesheet" href="/lembar.css">
+<link rel="stylesheet" href="/rekonsiliasi.css">
 <script src="/tema.js"></script>
 </head>
 <body>
 <header class="top" id="kepala"></header>
 <main class="jm-halaman jm-wadah jm-an">
+<div id="tabHal"></div>
+<div id="pnUtama" class="jm-gab jm-an">
 <section class="jm-kh" aria-labelledby="judul">
   <div class="jm-kh-teks">
     <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-csv"/></svg><span data-i18n="kdt.ey">Portal data terbuka</span></p>
@@ -30,8 +34,25 @@
   <div class="jm-kh-ubin" id="ubin" aria-live="polite"></div>
 </section>
 <div id="isi" class="kdt-isi"></div>
+</div>
+<div id="pnLembar" class="jm-gab" hidden>
+  <section class="jm-kh jm-kh-satu" aria-labelledby="lbJudul"><div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-ringkasan"/></svg><span data-i18n="lb.eyebrow">Lembar fakta</span></p>
+    <h1 id="lbJudul" data-i18n="lb.judul">Lembar fakta energi terbarukan</h1>
+    <p class="jm-kh-lead" data-i18n="lb.lead">Satu halaman angka bersumber untuk Indonesia, tiap provinsi, dan tiap teknologi. Tiap angka memuat sumber dan tanggal periksanya, siap dikutip atau dicetak.</p>
+  </div></section>
+  <div id="lbIsi" class="lb-isi"><div class="jm-hantu" role="status"><i></i><i></i><i></i></div></div>
+</div>
+<div id="pnRekon" class="jm-gab" hidden>
+  <section class="jm-kh" aria-labelledby="rknJudul"><div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-banding"/></svg><span data-i18n="rkn.eyebrow">Rekonsiliasi angka</span></p>
+    <h1 id="rknJudul" data-i18n="rkn.judul">Angka yang berbeda antarsumber, disandingkan</h1>
+    <p class="jm-kh-lead" data-i18n="rkn.lead">Tiap besaran menampilkan semua sumbernya, selisihnya, sebab yang bisa dijelaskan, dan angka rujukan yang dipakai platform ini. Tidak ada angka yang dirata-rata.</p>
+  </div><div class="jm-kh-ubin" id="rknUbin" aria-live="polite"></div></section>
+  <div id="rknIsi" class="rkn-isi"><div class="jm-hantu" role="status"><i></i><i></i><i></i></div></div>
+</div>
 </main>
 <footer class="jm-kaki" id="kaki"></footer>
-<script type="module" src="/data.js"></script>
+<script type="module" src="/data_halaman.js"></script>
 </body>
 </html>

@@ -19,7 +19,7 @@ export const diffAman = (raw) => raw.split('\n').filter(Boolean).every((l) => /^
 // Daftar berkas PR dari API (status\tjalur): hanya added/modified dan semuanya dalam daftar berita.
 export const apiAman = (tsv) => { const b = tsv.split('\n').filter(Boolean).map((l) => l.split('\t')); return b.length > 0 && b.every(([st, f]) => ['added', 'modified'].includes(st) && beritaBoleh(f)); };
 export const beritaBoleh = (p) => BERITA_BOLEH.some((r) => r.test(p));
-export const PUTIH = ['public/data/', 'data/direktori/', 'data/bot/', 'hukum/'];
+export const PUTIH = ['public/data/', 'data/direktori/', 'data/bot/', 'data/riwayat_angka_kunci.json', 'hukum/'];
 export const jalurBoleh = (p) => !p.includes('..') && !path.isAbsolute(p) && PUTIH.some((x) => p.startsWith(x));
 const CAP = ['dibangun_pada'], CAP_BOT = ['dibangun_pada', 'dicek', 'tanggal', 'rinci'];
 

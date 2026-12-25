@@ -1,0 +1,517 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "jumlah": 12,
+ "baris": [
+  {
+   "id": "wu-tarif-keekonomian",
+   "grup": "kebijakan",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "Seberapa jauh tarif rumah tangga dari tarif keekonomian?",
+    "en": "How far are home tariffs from the cost-reflective tariff?",
+    "zh": "家庭电价与经济电价相差多少？"
+   },
+   "tanya": {
+    "id": "Untuk tiap golongan rumah tangga, berapa tarif yang dibayar dibanding tarif keekonomian?",
+    "en": "For each household class, what is paid compared with the cost-reflective tariff?",
+    "zh": "各类家庭用户实付电价与经济电价相比如何？"
+   },
+   "inti": {
+    "id": "dari tarif keekonomian yang dibayar pelanggan R-1 450 VA",
+    "en": "of the cost-reflective tariff is paid by R-1 450 VA users",
+    "zh": "R-1 450 VA用户实付占经济电价的比例"
+   },
+   "satuan": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Tarif dan tarif keekonomian per golongan rumah tangga menurut Statistik Ketenagalistrikan, tahun terakhir yang tersedia (2024). Makin kecil tarif yang dibayar, makin kecil nilai listrik yang dihemat PLTS atap.",
+    "en": "Tariff paid and cost-reflective tariff per household class from the electricity statistics, latest year available (2024). The lower the tariff, the less each rooftop kWh saves."
+   },
+   "tautan": [
+    "/pasar-listrik-hijau",
+    "/surya"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "wu-plts-hemat-provinsi",
+   "grup": "teknologi",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "peta",
+   "sumber": [
+    "plts_atap_hitung.json",
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "Berapa hemat setahun dari 1 kWp di provinsi Anda?",
+    "en": "What does 1 kWp save a year in your province?",
+    "zh": "1千瓦峰在您所在省份每年节省多少？"
+   },
+   "tanya": {
+    "id": "Berapa rupiah tagihan yang dihemat 1 kWp dalam setahun pada tarif R-1 1.300-2.200 VA?",
+    "en": "How many rupiah does 1 kWp save in a year on the R-1 1,300-2,200 VA tariff?",
+    "zh": "按R-1 1300-2200 VA电价，1千瓦峰一年节省多少？"
+   },
+   "inti": {
+    "id": "ribu rupiah hemat setahun per kWp di provinsi tengah",
+    "en": "thousand rupiah saved a year per kWp in the median province",
+    "zh": "中位省份每千瓦峰年节省（千印尼盾）"
+   },
+   "satuan": {
+    "id": "Rp ribu per kWp per tahun",
+    "en": "Rp thousand per kWp a year",
+    "zh": "每千瓦峰每年千印尼盾"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q3 2026.",
+    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q3 2026."
+   },
+   "tautan": [
+    "/surya",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "wu-plts-arus-kas",
+   "grup": "teknologi",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "garis",
+   "sumber": [
+    "plts_atap_hitung.json",
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "Kapan hemat PLTS atap rumah menyalip biayanya?",
+    "en": "When do home rooftop savings overtake the cost?",
+    "zh": "家庭屋顶光伏何时回本？"
+   },
+   "tanya": {
+    "id": "Bagaimana hemat kumulatif 1 kWp dibanding biaya pasang dan rawat selama 25 tahun?",
+    "en": "How do cumulative savings from 1 kWp compare with install and upkeep cost over 25 years?",
+    "zh": "25年内1千瓦峰的累计节省与成本相比如何？"
+   },
+   "inti": {
+    "id": "tahun sampai balik modal pada provinsi tengah",
+    "en": "years to pay back in the median province",
+    "zh": "中位省份回本年数"
+   },
+   "satuan": {
+    "id": "Rp juta per kWp",
+    "en": "Rp million per kWp",
+    "zh": "每千瓦峰百万印尼盾"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q3 2026.",
+    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q3 2026."
+   },
+   "tautan": [
+    "/surya",
+    "/alat"
+   ],
+   "satuanNilai": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   }
+  },
+  {
+   "id": "wu-plts-pakai-sendiri",
+   "grup": "teknologi",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "panas",
+   "sumber": [
+    "plts_atap_hitung.json",
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "Seberapa besar pengaruh pemakaian siang hari pada balik modal?",
+    "en": "How much does daytime use change the payback?",
+    "zh": "白天自用比例对回本影响多大？"
+   },
+   "tanya": {
+    "id": "Berapa tahun balik modal menurut golongan tarif dan porsi listrik yang dipakai sendiri?",
+    "en": "How many years to pay back by tariff class and share of output used at home?",
+    "zh": "按电价类别和自用比例，回本需要几年？"
+   },
+   "inti": {
+    "id": "tahun balik modal R-1 1.300-2.200 VA bila semua produksi terpakai",
+    "en": "years to pay back for R-1 1,300-2,200 VA if all output is used",
+    "zh": "R-1 1300-2200 VA全部自用时的回本年数"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q3 2026. Porsi pakai sendiri diubah dari 40% sampai 100%. Angka di atas 25 tahun berarti belum balik modal selama umur sistem.",
+    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q3 2026. Self-use share varied from 40% to 100%. A figure above 25 years means no payback within the system life."
+   },
+   "tautan": [
+    "/surya",
+    "/alat"
+   ],
+   "satuanNilai": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   }
+  },
+  {
+   "id": "wu-kuota-plts",
+   "grup": "kebijakan",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "plts_atap.json"
+   ],
+   "judul": {
+    "id": "Berapa kuota PLTS atap yang disediakan tiap tahun?",
+    "en": "How much rooftop solar quota is set each year?",
+    "zh": "每年屋顶光伏配额是多少？"
+   },
+   "tanya": {
+    "id": "Berapa MW kuota PLTS atap PLN per tahun dan per wilayah?",
+    "en": "How many MW of PLN rooftop quota are there per year and region?",
+    "zh": "PLN各年度各区域的屋顶光伏配额是多少兆瓦？"
+   },
+   "inti": {
+    "id": "MW total kuota 2025 sampai 2034",
+    "en": "MW total quota 2025 to 2034",
+    "zh": "2025至2034年配额合计兆瓦"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Kuota per regional dari lampiran RUPTL PLN 2025-2034 (Tabel 2.6). Ini batas yang disediakan, bukan pemasangan yang terjadi; angka dapat berubah saat evaluasi tahunan.",
+    "en": "Regional quota from the PLN RUPTL 2025-2034 annex (Table 2.6). This is the allowance, not installations; figures can change at the yearly review."
+   },
+   "tautan": [
+    "/surya",
+    "/perizinan"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "wu-harga-baterai",
+   "grup": "teknologi",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "kolom",
+   "sumber": [
+    "harga_komponen.json"
+   ],
+   "judul": {
+    "id": "Seberapa turun harga paket baterai sejak 2018?",
+    "en": "How far have battery pack prices fallen since 2018?",
+    "zh": "2018年以来电池包价格下降了多少？"
+   },
+   "tanya": {
+    "id": "Berapa rata-rata harga paket baterai lithium-ion dunia per kWh tiap tahun?",
+    "en": "What is the world average lithium-ion pack price per kWh each year?",
+    "zh": "全球锂离子电池包每年平均价格是多少？"
+   },
+   "inti": {
+    "id": "penurunan harga paket dari tahun pertama ke tahun terakhir",
+    "en": "fall in pack price from the first to the latest year",
+    "zh": "从首年到最近一年电池包价格降幅"
+   },
+   "satuan": {
+    "id": "USD/kWh",
+    "en": "USD/kWh",
+    "zh": "美元/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rata-rata berbobot volume semua segmen menurut survei BNEF, dolar riil tahun survei masing-masing, 2022 tidak dimuat. Ini harga paket di pabrik, bukan harga sistem baterai terpasang di rumah atau usaha.",
+    "en": "Volume-weighted average of all segments from BNEF surveys, in each survey year's real dollars; 2022 is not included. This is the factory pack price, not an installed home or business system."
+   },
+   "tautan": [
+    "/baterai-ev"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "wu-tarif-triwulan",
+   "grup": "kebijakan",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "garis",
+   "sumber": [
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "Seberapa sering tarif listrik nonsubsidi berubah sejak 2017?",
+    "en": "How often have non-subsidised tariffs changed since 2017?",
+    "zh": "2017年以来非补贴电价变动多频繁？"
+   },
+   "tanya": {
+    "id": "Bagaimana tarif per triwulan tiap kelompok golongan nonsubsidi?",
+    "en": "How did quarterly tariffs move for each non-subsidised group?",
+    "zh": "各非补贴类别的季度电价如何变化？"
+   },
+   "inti": {
+    "id": "perubahan tarif R-2, R-3, dan P-1 dari awal 2017 ke triwulan terakhir",
+    "en": "change in the R-2, R-3 and P-1 tariff from early 2017 to the latest quarter",
+    "zh": "2017年初至最近季度R-2、R-3和P-1电价变化"
+   },
+   "satuan": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai tiap triwulan adalah tarif yang berlaku pada hari pertama triwulan, disusun dari peristiwa perubahan tarif (bukan tabel resmi per triwulan). Tarif dasar, tanpa pajak daerah dan tanpa faktor waktu beban puncak. Garis B-3 dan I-3 memakai angka Rp1.114,74 yang lazim diumumkan; menurut struktur tarif, itu biaya kVArh dan LWBP-nya Rp1.035,78.",
+    "en": "Each quarter shows the tariff in force on its first day, built from tariff change events rather than an official quarterly table. Base tariff, excluding local tax and peak-time factors. The B-3 and I-3 line uses the commonly announced Rp1,114.74; in the tariff structure that is the kVArh charge and the off-peak rate is Rp1,035.78."
+   },
+   "tautan": [
+    "/pasar-listrik-hijau"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "wu-usaha-plts-200",
+   "grup": "teknologi",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "tabel",
+   "sumber": [
+    "plts_atap_hitung.json",
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "PLTS atap 200 kWp: berapa hematnya untuk golongan usaha Anda?",
+    "en": "200 kWp rooftop: what does your business class save?",
+    "zh": "200千瓦峰屋顶光伏：您的用电类别能省多少？"
+   },
+   "tanya": {
+    "id": "Berapa hemat tahun pertama dan lama balik modal sistem 200 kWp menurut golongan tarif?",
+    "en": "What are first-year savings and payback for a 200 kWp system by tariff class?",
+    "zh": "按电价类别，200千瓦峰系统首年节省和回本期是多少？"
+   },
+   "inti": {
+    "id": "tahun balik modal untuk golongan B-3 dan I-3",
+    "en": "years to pay back for classes B-3 and I-3",
+    "zh": "B-3和I-3类回本年数"
+   },
+   "satuan": {
+    "id": "Rp juta",
+    "en": "Rp million",
+    "zh": "百万印尼盾"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi (hipotesis): harga Rp11 juta per kWp, rawat 1% per tahun, 95% produksi dipakai di siang hari, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. Sinar matahari memakai nilai tengah provinsi. Tarif Q3 2026 tanpa faktor waktu beban puncak. Untuk B-3 dan I-3 dipakai tarif LWBP Rp1.035,78 per kWh; angka Rp1.114,74 adalah biaya daya reaktif (kVArh). Daya B-2 paling besar 200 kVA, jadi baris B-2 hanya pembanding.",
+    "en": "Assumptions (hypothesis): Rp11 million per kWp, 1% upkeep a year, 95% used during the day, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. Sunshine uses the median province. Q3 2026 tariff without peak-time factor. B-3 and I-3 use the off-peak (LWBP) rate of Rp1,035.78 per kWh; Rp1,114.74 is the reactive power (kVArh) charge. B-2 connections are capped at 200 kVA, so the B-2 row is for comparison only."
+   },
+   "tautan": [
+    "/surya",
+    "/alat"
+   ],
+   "satuanNilai": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   }
+  },
+  {
+   "id": "wu-usaha-lcoe-atap",
+   "grup": "teknologi",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "batang",
+   "sumber": [
+    "plts_atap_hitung.json",
+    "pasar_listrik.json"
+   ],
+   "judul": {
+    "id": "Apakah listrik atap pabrik lebih murah dari tarif PLN?",
+    "en": "Is factory rooftop power cheaper than the PLN tariff?",
+    "zh": "工厂屋顶电力是否比PLN电价便宜？"
+   },
+   "tanya": {
+    "id": "Berapa biaya per kWh PLTS atap industri di tiap provinsi dibanding tarif B-3 dan I-3?",
+    "en": "What does industrial rooftop solar cost per kWh in each province against the B-3 and I-3 tariff?",
+    "zh": "各省工业屋顶光伏度电成本与B-3和I-3电价相比如何？"
+   },
+   "inti": {
+    "id": "rupiah per kWh biaya PLTS atap di provinsi tengah",
+    "en": "rupiah per kWh rooftop cost in the median province",
+    "zh": "中位省份屋顶光伏度电成本（印尼盾）"
+   },
+   "satuan": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi (hipotesis): harga Rp11 juta per kWp, rawat 1% per tahun, 95% produksi dipakai di siang hari, tanpa degradasi panel, ganti inverter 8% modal di tahun ke-12. Biaya per kWh terpakai dengan bunga 8% selama 25 tahun, ganti inverter diratakan. Garis acuan adalah tarif LWBP B-3 dan I-3 Rp1.035,78 per kWh; Rp1.114,74 adalah biaya kVArh.",
+    "en": "Assumptions (hypothesis): Rp11 million per kWp, 1% upkeep a year, 95% used during the day, no panel degradation, inverter replacement at 8% of capex in year 12. Cost per used kWh at 8% over 25 years, inverter replacement spread evenly. Reference line is the B-3 and I-3 off-peak (LWBP) rate of Rp1,035.78 per kWh; Rp1,114.74 is the reactive power (kVArh) charge."
+   },
+   "tautan": [
+    "/surya",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "wu-emisi-jaringan",
+   "grup": "wilayah",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "batang",
+   "sumber": [
+    "karbon_pasar.json"
+   ],
+   "judul": {
+    "id": "Berapa emisi tiap kWh listrik di jaringan pabrik Anda?",
+    "en": "How much CO2 does each grid kWh carry where your plant is?",
+    "zh": "您工厂所在电网每度电排放多少？"
+   },
+   "tanya": {
+    "id": "Berapa intensitas emisi tiap sistem listrik, dibanding PLTU batubara?",
+    "en": "What is each power system's emission intensity against a coal plant?",
+    "zh": "各电力系统排放强度与燃煤电厂相比如何？"
+   },
+   "inti": {
+    "id": "kg CO2 per kWh di sistem Jawa-Bali",
+    "en": "kg CO2 per kWh on the Java-Bali system",
+    "zh": "爪哇-巴厘系统每度电二氧化碳（千克）"
+   },
+   "satuan": {
+    "id": "kg CO2 per kWh",
+    "en": "kg CO2 per kWh",
+    "zh": "千克二氧化碳/千瓦时"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan intensitas emisi 2025 per sistem menurut proyeksi skenario RE Base di RUPTL 2025-2034, bukan hasil ukur dan bukan faktor emisi resmi untuk pelaporan. Garis acuan adalah rata-rata armada PLTU batubara menurut Climate TRACE. Garis acuan berasal dari metode lain, jadi sistem di atas garis belum tentu lebih kotor daripada PLTU.",
+    "en": "Estimated 2025 emission intensity per system from the RUPTL 2025-2034 RE Base projection, not a measurement or an official reporting factor. Reference line is the coal fleet average from Climate TRACE. The reference line comes from a different method, so a system above it is not necessarily dirtier than coal plants."
+   },
+   "tautan": [
+    "/karbon",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "wu-harga-karbon",
+   "grup": "kebijakan",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "batang",
+   "sumber": [
+    "karbon_pasar.json",
+    "alat_asumsi.json"
+   ],
+   "judul": {
+    "id": "Berapa harga satu ton emisi menurut tiap instrumen?",
+    "en": "What is a tonne of emissions priced at by each instrument?",
+    "zh": "各类工具对一吨排放的定价是多少？"
+   },
+   "tanya": {
+    "id": "Bagaimana pajak karbon, bursa karbon, dan sertifikat CBAM dibandingkan per ton CO2e?",
+    "en": "How do the carbon tax, the carbon exchange and CBAM certificates compare per tonne?",
+    "zh": "碳税、碳交易所和CBAM证书每吨价格如何比较？"
+   },
+   "inti": {
+    "id": "kali harga CBAM dibanding harga rata-rata IDXCarbon",
+    "en": "times the CBAM price is above the IDXCarbon average",
+    "zh": "CBAM价格为IDXCarbon均价的倍数"
+   },
+   "satuan": {
+    "id": "Rp per ton CO2e",
+    "en": "Rp per tonne CO2e",
+    "zh": "印尼盾/吨二氧化碳当量"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tiga instrumen dengan dasar berbeda, ditampilkan berdampingan sebagai skala harga, bukan pengganti satu sama lain. Pajak karbon: tarif minimum UU 7/2021, belum berlaku. IDXCarbon: nilai dibagi volume 12 bulan terakhir. CBAM: harga triwulan III 2026 dikurs Rp19.710 per euro.",
+    "en": "Three instruments with different bases, shown side by side as a price scale, not as substitutes. Carbon tax: statutory floor of Law 7/2021, not in force. IDXCarbon: value over volume, last 12 months. CBAM: Q3 2026 price at Rp19,710 per euro."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "satuanNilai": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   }
+  },
+  {
+   "id": "wu-idxcarbon",
+   "grup": "kebijakan",
+   "modul": "paket_buku_warga_usaha",
+   "bentuk": "kolom",
+   "sumber": [
+    "karbon_pasar.json"
+   ],
+   "judul": {
+    "id": "Seberapa stabil harga di bursa karbon Indonesia?",
+    "en": "How steady is the price on Indonesia's carbon exchange?",
+    "zh": "印尼碳交易所价格有多稳定？"
+   },
+   "tanya": {
+    "id": "Berapa harga rata-rata transaksi IDXCarbon tiap bulan?",
+    "en": "What is the average IDXCarbon trade price each month?",
+    "zh": "IDXCarbon每月平均成交价是多少？"
+   },
+   "inti": {
+    "id": "rupiah per ton pada bulan terakhir",
+    "en": "rupiah per tonne in the latest month",
+    "zh": "最近一个月每吨价格（印尼盾）"
+   },
+   "satuan": {
+    "id": "Rp per ton CO2e",
+    "en": "Rp per tonne CO2e",
+    "zh": "印尼盾/吨二氧化碳当量"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Harga rata-rata = nilai transaksi dibagi volume bulan itu, semua jenis unit. Volume bulanan sangat berbeda, jadi bulan sepi mudah melonjak. Ini bukan harga sertifikat energi terbarukan (REC).",
+    "en": "Average price = traded value over volume for the month, all unit types. Monthly volume varies widely, so thin months swing easily. This is not a renewable energy certificate (REC) price."
+   },
+   "tautan": [
+    "/karbon"
+   ]
+  }
+ ]
+}

@@ -7,3 +7,29 @@ function kirim(jenis, kunci) {
 let sudah = false;
 export function catatHalaman() { if (sudah) return; sudah = true; if (!location.pathname.startsWith("/admin")) kirim("halaman", location.pathname.slice(0, 120)); }
 export const catatCari = (q) => { const k = String(q || "").trim().toLowerCase().replace(/\s+/g, " "); if (k.length >= 3) kirim("cari", k.slice(0, 80)); };
+
+/* Kunjungan per sesi tab untuk tab Trafik /admin: tampilan, waktu aktif, dan tanda alat otomatis. Tanpa akun, tanpa isi layar, tanpa rekaman. */
+const JEDA = 5, DIAM = 30e3, KIRIM = 60;
+export function pantauSesi() {
+  if (tolak() || !navigator.sendBeacon) return;
+  let s; try { s = sessionStorage.getItem("jm-tr"); if (!s) { s = [...crypto.getRandomValues(new Uint8Array(8))].map((x) => x.toString(16).padStart(2, "0")).join(""); sessionStorage.setItem("jm-tr", s); } } catch (e) { return; }
+  let v = 1, aktif = 0, total = 0, ruas = [], akhir = Date.now(), skrip = 0, skripBaru = false;
+  const w = navigator.webdriver ? 1 : 0;
+  for (const n of ["pointerdown", "pointermove", "keydown", "scroll", "touchstart"]) addEventListener(n, () => { akhir = Date.now(); }, { passive: true, capture: true });
+  addEventListener("pointerdown", (e) => { if (!e.isTrusted) { skrip = 1; skripBaru = true; } }, { passive: true, capture: true });
+  const kirimSesi = () => {
+    if (!v && !total) return;
+    const r = ruas.slice(-24).map(([k, n]) => k + n).join("");
+    try { navigator.sendBeacon("/api/trafik", new Blob([JSON.stringify({ s, v, a: aktif, t: total, r, w, k: skrip })], { type: "text/plain" })); } catch (e) { /* diam */ }
+    v = 0; aktif = 0; total = 0; ruas = [];
+  };
+  setInterval(() => {
+    if (document.visibilityState !== "visible") return;
+    const k = Date.now() - akhir > DIAM ? "d" : w || skripBaru ? "a" : "h";
+    skripBaru = false; total += JEDA; if (k !== "d") aktif += JEDA;
+    const x = ruas.at(-1); if (x?.[0] === k) x[1] += JEDA; else ruas.push([k, JEDA]);
+    if (total >= KIRIM) kirimSesi();
+  }, JEDA * 1000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") kirimSesi(); });
+  setTimeout(kirimSesi, 3000);
+}

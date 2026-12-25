@@ -77,7 +77,8 @@ test('kamus /i18n/kuadran.json: id dan en setara, parameter sama, tanpa em dash/
   for (const e of D.entitas) for (const l of e.aliran?.lini || []) assert.ok('aliran.' + l.kunci in K.id);
 });
 
-test('kuadran.html: tanpa style=, memuat kuadran.js dan css', () => {
-  const h = fs.readFileSync(new URL('../public/kuadran.html', import.meta.url), 'utf8');
-  assert.doesNotMatch(h, /\sstyle\s*=/); assert.match(h, /kuadran\.js/); assert.match(h, /kuadran\.css/);
+test('tab kuadran di /sektor: tanpa style=, memuat kuadran.js dan css', () => {
+  const h = fs.readFileSync(new URL('../public/sektor.html', import.meta.url), 'utf8');
+  assert.doesNotMatch(h, /\sstyle\s*=/); assert.match(h, /kuadran\.css/);
+  assert.match(fs.readFileSync(new URL('../public/sektor_halaman.js', import.meta.url), 'utf8'), /kuadran\.js/);
 });

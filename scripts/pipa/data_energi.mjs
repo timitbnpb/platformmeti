@@ -16,7 +16,7 @@ export const SUMBER = {
   'ruptl-2025': { id: 'ruptl-2025', judul: 'RUPTL PT PLN (Persero) 2025-2034 (lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 tanggal 26 Mei 2025)', penerbit: 'PT PLN (Persero); disahkan Kementerian ESDM', tahun: 2025, url: URL_RUPTL },
   'permen-esdm-2-2024': { id: 'permen-esdm-2-2024', judul: 'Permen ESDM 2/2024 tentang PLTS Atap yang Terhubung pada Jaringan Tenaga Listrik IUPTLU untuk Kepentingan Umum', penerbit: 'Kementerian ESDM', tahun: 2024, url: 'https://jdih.esdm.go.id/' },
   'jica-hululais-2026': { id: 'jica-hululais-2026', judul: 'JICA, siaran pers perjanjian pinjaman PLTP Hululais', penerbit: 'JICA', tahun: 2026, url: 'https://www.jica.go.jp/english/information/press/2025/20260330_11.html' },
-  'proyek-json': { id: 'proyek-json', judul: 'Data proyek METI (public/data/proyek.json; Wikipedia/Wikidata/RUPTL)', penerbit: 'METI Network', tahun: 2026, url: '/data/proyek.json' },
+  'proyek-json': { id: 'proyek-json', judul: 'Data proyek METI ( Wikipedia/Wikidata/RUPTL)', penerbit: 'METI Network', tahun: 2026, url: '/data/proyek.json' },
 };
 const TEK_REGIONAL = (sek) => { const [, h, n] = sek.match(/^([ABC])(\d+)$/); const k = +n; return h === 'B' ? 'jmb' : h === 'A' ? (k <= 10 ? 'sum' : 'kal') : 'smpnt'; };
 const norm = (s) => String(s || '').toLowerCase().replace(/\(ftp2\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -134,7 +134,7 @@ export function bangunWkp(seed, bt, proyekIds, orgIds) {
         'Kapasitas terpasang hanya Kamojang (data proyek Wikipedia/Wikidata); lainnya null, belum ada sumber resmi per WKP.',
         'Hasil lelang 2025 (pemenang) belum ditemukan; pemegang null.',
         'Tingkat bukti media untuk semua entri berita; status mengikuti judul/isi berita, bukan Kepmen.',
-        'Geo Dipa Energi belum ada di organisasi.json; organisasi_id null.',
+        'Geo Dipa Energi belum ada di data organisasi METI; organisasi_id null.',
       ],
     },
     sumber: [...sumber.values()].sort((a, b) => a.id.localeCompare(b.id)),

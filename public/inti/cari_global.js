@@ -5,14 +5,15 @@ import { norm, jerami, cari, saranKetik } from "/inti/cari_rumus.js";
 import { catatCari } from "/inti/statistik.js";
 import { JENIS as GRUP, muatBanyak } from "/inti/cari_indeks.js";
 import { barisCari } from "/inti/cari_baris.js";
+import { riwayatHtml, simpan, hapusSatu, lupa } from "/inti/cari_riwayat.js";
+import { kartuAngka } from "/inti/cari_jawab.js";
+import { kosongCari } from "/inti/cari_kosong.js";
+import { bukaBantuan, aktif as pintasanAktif, sedangKetik } from "/inti/pintasan.js";
 
 const PINTAS = [["/proyek", "nav.proyek", "proyek"], ["/wilayah", "nav.wilayah_peta", "peta"], ["/regulasi", "nav.regulasi", "regulasi"], ["/pustaka", "nav.pustaka", "buku"],
   ["/direktori", "nav.direktori", "direktori"], ["/berita", "nav.berita", "berita"], ["/program", "nav.program", "kompas"], ["/indeks", "nav.indeks", "grafik"]];
 const CONTOH = ["cari.c1", "cari.c2", "cari.c3", "cari.c4", "cari.c5"];
-const BATAS = 5, BATAS_SEMUA = 50, KUNCI = "jm.cari.terakhir";
-const terakhir = () => { try { const a = JSON.parse(localStorage.getItem(KUNCI) || "[]"); return Array.isArray(a) ? a.filter((x) => typeof x === "string").slice(0, 6) : []; } catch { return []; } };
-const simpan = (q) => { q = q.trim(); if (norm(q).length < 2) return; try { localStorage.setItem(KUNCI, JSON.stringify([q, ...terakhir().filter((x) => x !== q)].slice(0, 6))); } catch { /* penyimpanan dilarang: abaikan */ } };
-const lupa = () => { try { localStorage.removeItem(KUNCI); } catch { /* abaikan */ } };
+const BATAS = 5, BATAS_SEMUA = 50;
 const MAC = /mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || "");
 
 let indeks = [], logo = null, dimuat = null;
@@ -37,7 +38,7 @@ function pasang() {
     <div class="jm-cari-chips" role="group" aria-label="${esc(t("cari.saring"))}">${chip("semua", t("cari.chip.semua"), "cari2")}${GRUP.filter(([g]) => g !== "halaman").map(([g, k, ik]) => chip(g, t(k), ik)).join("")}</div>
     <div class="jm-cari-hasil" id="jm-cari-daftar" role="listbox" aria-label="${esc(t("cari.judul"))}"></div>
     <div class="jm-cari-tanya" id="jm-cari-tanya" hidden></div>
-    <a class="jm-cari-penuh" href="/cari">${ikon("cari2", 16)}<span>${esc(t("cari.penuh"))}</span>${ikon("panah-kanan", 14)}</a>
+    <div class="jm-cari-bawah"><a class="jm-cari-penuh" href="/cari">${ikon("cari2", 16)}<span>${esc(t("cari.penuh"))}</span>${ikon("panah-kanan", 14)}</a><button type="button" class="jm-cari-pintasan" data-pintasan>${ikon("ubah", 16)}<span>${esc(t("cari.pintasan.judul"))}</span></button></div>
     <div class="jm-cari-kaki" aria-hidden="true"><span>${kbd("↑", "↓")}${esc(t("cari.k.pilih"))}</span><span>${kbd("↵")}${esc(t("cari.k.buka"))}</span><span>${kbd("Esc")}${esc(t("cari.k.tutup"))}</span><span class="jm-cari-kaki-k">${kbd(MAC ? "⌘" : "Ctrl", "K")}</span></div>`;
   document.body.append(dlg);
   const isi = dlg.querySelector("input"), hasil = dlg.querySelector(".jm-cari-hasil"), chips = [...dlg.querySelectorAll(".jm-cari-chip")];
@@ -51,8 +52,7 @@ function pasang() {
   };
   const pesan = (k, rusak) => { hasil.innerHTML = `<p class="jm-cari-info"${rusak ? ' role="alert"' : ""}>${esc(t(k))}</p>`; };
   const awal = () => {
-    const rc = terakhir();
-    hasil.innerHTML = `${rc.length ? `<section class="jm-cari-bag"><h3>${ikon("jejak", 16)}<span>${esc(t("cari.terakhir"))}</span><button type="button" class="jm-cari-semua" data-hapus>${esc(t("cari.hapus"))}</button></h3>${rc.map((x) => `<button type="button" class="jm-cari-lalu" data-q="${esc(x)}">${ikon("cari", 16)}<span>${esc(x)}</span></button>`).join("")}</section>` : ""}
+    hasil.innerHTML = `${riwayatHtml()}
       <section class="jm-cari-bag"><h3>${ikon("tautan", 16)}<span>${esc(t("cari.pintas"))}</span></h3><div class="jm-cari-pintas">${PINTAS.map(([h, k, ik]) => `<a href="${h}">${ikon(ik, 20)}<span>${esc(t(k))}</span></a>`).join("")}</div></section>
       <section class="jm-cari-bag"><h3>${ikon("bintang", 16)}<span>${esc(t("cari.coba"))}</span></h3><div class="jm-cari-contoh">${CONTOH.map((k) => `<button type="button" data-q="${esc(t(k))}">${esc(t(k))}</button>`).join("")}</div></section>`;
     isi.removeAttribute("aria-activedescendant"); aktif = -1;
@@ -69,7 +69,7 @@ function pasang() {
     const ph = t(m === "tanya" ? "tny.placeholder" : "cari.placeholder");
     isi.placeholder = ph; isi.setAttribute("aria-label", ph);
     const tn = m === "tanya";
-    chipsEl.hidden = hasil.hidden = penuh.hidden = tn; panelT.hidden = !tn;
+    chipsEl.hidden = hasil.hidden = penuh.parentElement.hidden = tn; panelT.hidden = !tn;
     if (tn) { if (!kartu) awalTanya(); } else if (norm(isi.value)) gambar(); else awal();
     isi.focus();
   };
@@ -94,7 +94,12 @@ function pasang() {
     clearTimeout(tCatat); tCatat = setTimeout(() => catatCari(q), 1500);
     if (!ada) { awal(); return; }
     const gr = GRUP.filter(([g]) => per.has(g) && (fil === "semua" || fil === g));
-    if (!gr.length) { hasil.innerHTML = `<p class="jm-cari-info">${ikon("cari2", 28)}<span>${esc(t(sedangMuat ? "cari.memuat" : "cari.kosong", { q }))}</span></p>`; aktif = -1; return; }
+    const jawaban = kartuAngka(q);
+    if (!gr.length) {
+      if (sedangMuat) pesan("cari.memuat"); else hasil.replaceChildren(kosongCari(indeks, q));
+      if (jawaban) hasil.prepend(jawaban);
+      aktif = -1; return;
+    }
     let n = 0;
     const frag = document.createDocumentFragment();
     for (const [g, kunci, ik] of gr) {
@@ -114,16 +119,18 @@ function pasang() {
       for (const x of sr) { const b = document.createElement("button"); b.type = "button"; b.dataset.q = x; b.textContent = x; w.append(b); }
       frag.prepend(w);
     }
+    if (jawaban) frag.prepend(jawaban);
     hasil.replaceChildren(frag);
     pilih(0);
   };
   hasil.addEventListener("error", (e) => { if (e.target.tagName === "IMG" && logo && !e.target.dataset.cad) { e.target.dataset.cad = "1"; e.target.src = logo.GEDUNG; } }, true);
-  isi.addEventListener("input", () => { if (mode === "tanya") return; clearTimeout(tunda); tunda = setTimeout(() => nanti(gambar), 120); });
+  isi.addEventListener("input", () => { if (mode === "tanya") return; clearTimeout(tunda); tunda = setTimeout(() => { tunda = 0; nanti(gambar); }, 120); });
   isi.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown") { e.preventDefault(); pilih(aktif + 1); }
     else if (e.key === "ArrowUp") { e.preventDefault(); pilih(aktif - 1); }
+    else if (e.key === "Enter" && e.isComposing) return;
     else if (e.key === "Enter" && mode === "tanya") { e.preventDefault(); kirimTanya(); }
-    else if (e.key === "Enter") { const o = opsi()[aktif]; if (o && !e.shiftKey) { e.preventDefault(); o.click(); } else if (norm(isi.value)) { e.preventDefault(); simpan(isi.value); location.href = penuh.href; } }
+    else if (e.key === "Enter") { if (tunda) { clearTimeout(tunda); tunda = 0; gambar(); } const o = opsi()[aktif]; if (o && !e.shiftKey) { e.preventDefault(); o.click(); } else if (norm(isi.value)) { e.preventDefault(); simpan(isi.value); location.href = penuh.href; } }
   });
   dlg.addEventListener("click", (e) => {
     const c = e.target, md = c.closest?.("[data-mode]"), tq = c.closest?.("[data-tq]"), f = c.closest?.("[data-fil]"), s = c.closest?.("[data-semua]"), q = c.closest?.("[data-q]");
@@ -134,6 +141,8 @@ function pasang() {
     else if (s) { buka.add(s.dataset.semua); nanti(gambar); }
     else if (q) { isi.value = q.dataset.q; isi.focus(); gambar(); }
     else if (c.closest("[data-hapus]")) { lupa(); gambar(); }
+    else if (c.closest("[data-hapus-q]")) { hapusSatu(c.closest("[data-hapus-q]").dataset.hapusQ); gambar(); isi.focus(); }
+    else if (c.closest("[data-pintasan]")) { dlg.close(); bukaBantuan(); }
     else if (c.closest("a")) { if (mode === "cari") simpan(isi.value); dlg.close(); }
   });
   dlg.addEventListener("close", () => { document.documentElement.classList.remove("jm-cari-buka"); });
@@ -168,10 +177,10 @@ function muatTab(saya, tiap) {
 export function pasangCari(kepala, saya) {
   let dlg = null;
   const buka = () => { dlg ||= pasang(); muatTab(saya, dlg.susul); dlg.buka(); };
-  kepala.querySelector("#cari")?.addEventListener("click", buka);
+  kepala.querySelector("#kepalaCari")?.addEventListener("click", buka);
   document.addEventListener("keydown", (e) => {
-    const k = e.key, el = e.target, ketik = el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName);
-    if ((k === "k" || k === "K") && (e.ctrlKey || e.metaKey) && !e.altKey) { e.preventDefault(); buka(); }
-    else if (k === "/" && !ketik && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); buka(); }
+    const k = e.key;
+    if ((k === "k" || k === "K") && (e.ctrlKey || e.metaKey) && !e.altKey) { e.preventDefault(); if (!document.querySelector("dialog.ra-pameran[open]")) buka(); }
+    else if (k === "/" && pintasanAktif() && !sedangKetik(e.target) && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); buka(); }
   });
 }

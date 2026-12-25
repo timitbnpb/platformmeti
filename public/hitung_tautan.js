@@ -21,10 +21,11 @@ if (daftar && kepala) fetch("/data/hitung/_umum.json").then((r) => (r.ok ? r.jso
   if (!umum) return;
   const nav = document.createElement("nav");
   nav.className = "jm-aksi";
+  /* kunci disusun dengan join: awalan alat di sini membuat bangun.mjs ikut membawa 51 KB kamus /alat */
   const gambar = () => {
     const t = umum[bahasaData()] ?? umum.id;
     nav.setAttribute("aria-label", t["tautan.judul"]);
-    nav.innerHTML = `<b>${esc(t["tautan.judul"])}</b> ` + daftar.map((id) => `<a class="jm-tbl" href="/hitung#${esc(id)}">${ikon("kalkulator", 16)} ${esc(t[`alat.${id}.nama`])}</a>`).join(" ");
+    nav.innerHTML = `<b>${esc(t["tautan.judul"])}</b> ` + daftar.map((id) => `<a class="jm-tbl" href="/hitung#${esc(id)}">${ikon("kalkulator", 16)} ${esc(t[["alat", id, "nama"].join(".")])}</a>`).join(" ");
   };
   gambar();
   kepala.after(nav);

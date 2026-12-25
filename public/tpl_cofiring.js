@@ -5,7 +5,7 @@ const E = (id) => (B.enb?.baris || []).find((b) => b.id === id);
 const kartu = (b) => {
   const plt = (b.pltu_ids || []).map(pltuById).filter(Boolean);
   const s = (B.enb.sumber || []).find((x) => x.id === (b.sumber_ids || [])[0]);
-  return `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(b.id.startsWith("cf") ? "tek-bio" : "petir", 22)}<b>${esc(tx(b.nama))}</b></div><p class="tpl-baris">${pilJenis("tpl.cf.st.", b.status)} ${b.prov ? tautProvinsi(b.prov) : ""}</p>
+  return `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(b.id.startsWith("cf") ? "tek-bio" : "petir", 22)}<b>${esc(tx(b.nama))}</b></div><p class="jm-md-baris">${pilJenis("tpl.cf.st.", b.status)} ${b.prov ? tautProvinsi(b.prov) : ""}</p>
     <p>${esc(tx(b.ringkas))}</p>${(b.angka || []).length ? `<ul class="tpl-daftar">${b.angka.slice(0, 3).map((a) => `<li><span><b>${esc(num(a.nilai, a.nilai % 1 ? 2 : 0))}</b> ${esc(a.satuan || "")}<p class="jm-bantu">${esc(tx(a.label))}</p></span></li>`).join("")}</ul>` : ""}
     ${plt.length ? `<p class="jm-bantu">${esc(t("tpl.cf.pltu"))}: ${plt.map((p) => `<b>${esc(p.nama)}</b> (${num(p.mw_operasi || 0, 0)} MW)`).join(", ")}</p>` : ""}
     ${bukti(b.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: b.tanggal_periksa })} ${s ? luar(s.url, t("tpl.buka")) : ""}</div>`;

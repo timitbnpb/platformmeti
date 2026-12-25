@@ -1,12 +1,12 @@
 /* /data: bagian "Kesegaran data" (kesegaran_publik.json) dan "Riwayat perubahan" (riwayat_publik.json).
    Status selalu bertulisan + berikon (bukan hanya warna). Riwayat: 500 baris terbaru, paginasi bernomor, tiap baris menaut ke profil
    entitasnya bila jenisnya punya halaman profil. Nilai lama/baru hanya ditampilkan bila barisnya memang membawanya (jenis "ubah"). */
+import { segarkan } from "/inti/kesegaran.js";
 import { esc, ikon, debounce } from "/inti/umum.js";
 import { t, ada, tanggal, angka } from "/i18n.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { seksi, catatan, tabel, L } from "/info_kerangka.js";
 import { hrefEntitas, IKON_DS } from "/inti/riwayat.js";
-import { segarKini } from "/inti/umur.js";
 
 const $ = (id) => document.getElementById(id);
 const STATUS = { segar: ["ok", "centang"], lambat: ["warn", "jam"], gagal: ["bad", "peringatan"] };
@@ -15,8 +15,8 @@ const statusHtml = (s) => { const [warna, ik] = STATUS[s] || STATUS.lambat; retu
 const MAKS_SUMBER = 4; // sisanya diringkas "+n lainnya" (daftar lengkap di title dan di CSV)
 const sumberSelHtml = (r) => (r.sumber?.length ? `<ul class="kdt-sum">${r.sumber.slice(0, MAKS_SUMBER).map((s) => `<li>${esc(s)}</li>`).join("")}${r.sumber.length > MAKS_SUMBER ? `<li class="kdt-sum-l" title="${esc(r.sumber.slice(MAKS_SUMBER).join(", "))}">${esc(t("kdt.seg.sumber_lain", { n: angka(r.sumber.length - MAKS_SUMBER) }))}</li>` : ""}</ul>` : stripHtml("kdt.seg.tanpa_sumber"));
 
-export function kesegaranBagian(el, data) {
-  const K = segarKini(data);
+export function kesegaranBagian(el, potret) {
+  const K = segarkan(potret);
   const n = K.baris.length, r = K.ringkas || {};
   el.innerHTML = seksi({ id: "kesegaran", ik: "jam", topik: t("kdt.seg.t"), judul: t("kdt.seg.j", { n: angka(r.segar ?? 0), total: angka(n) }), turunan: false, csv: true,
     sub: t("kdt.seg.s", { lambat: angka(r.lambat ?? 0), gagal: angka(r.gagal ?? 0), tgl: tanggal(K.dibangun_pada) }),
@@ -55,7 +55,7 @@ export function riwayatBagian(el, K) {
   const ds = [...hitung("dataset")].sort((a, z) => z[1] - a[1]), jn = [...hitung("jenis")];
   el.innerHTML = seksi({ id: "riwayat", ik: "linimasa", topik: t("kdt.rw.t"), judul: t("kdt.rw.j", { n: angka(K.baris.length) }), turunan: false, csv: true,
     sub: t("kdt.rw.s", { total: angka(K.jumlah_total_30_hari ?? K.baris.length), awal: tanggal(K.awal), tgl: tanggal(K.dibangun_pada) }),
-    isi: `<div class="jm-saring kdt-sar">${cariHtml({ id: "kdtRwQ", label: t("kdt.rw.cari"), placeholder: t("kdt.rw.cari.ph") })}${pilihHtml({ id: "kdtRwDs", ikon: "tabel", label: t("kdt.rw.k.dataset"), opsi: [["", t("kdt.rw.semua_ds")], ...ds.map(([d, n]) => [d, dsTeks(d), "", n])] })}${pilihHtml({ id: "kdtRwJ", ikon: "linimasa", label: t("kdt.rw.k.jenis"), opsi: [["", t("kdt.rw.semua_j")], ...jn.map(([j, n]) => [j, t("rw.j." + (JENIS[j] ? j : "ubah")), "", n])] })}${hitungHtml({ id: "kdtRwN", teks: "" })}${hapusHtml({ id: "kdtRwHapus", label: t("kdt.hapus") })}</div><div id="kdtRw"></div>${catatan(t("kdt.rw.c"))}` });
+    isi: `<div class="jm-saring kdt-sar">${cariHtml({ id: "kdtRwQ", label: t("kdt.rw.cari"), placeholder: t("kdt.rw.cari.ph") })}${pilihHtml({ id: "kdtRwDs", ikon: "tabel", label: t("kdt.rw.k.dataset"), opsi: [["", t("kdt.rw.k.dataset")], ...ds.map(([d, n]) => [d, dsTeks(d), "", n])] })}${pilihHtml({ id: "kdtRwJ", ikon: "linimasa", label: t("kdt.rw.k.jenis"), opsi: [["", t("kdt.rw.k.jenis")], ...jn.map(([j, n]) => [j, t("rw.j." + (JENIS[j] ? j : "ubah")), "", n])] })}${hitungHtml({ id: "kdtRwN", teks: "" })}${hapusHtml({ id: "kdtRwHapus", label: t("kdt.hapus") })}</div><div id="kdtRw"></div>${catatan(t("kdt.rw.c"))}` });
   const ex = $("riwayat");
   let csvFn = null;
   const isi = () => {

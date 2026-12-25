@@ -1,0 +1,310 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "sertifikasi-kompetensi",
+   "judul": {
+    "id": "Menyiapkan sertifikasi kompetensi",
+    "en": "Preparing for competency certification",
+    "zh": "准备能力认证"
+   },
+   "ringkas": {
+    "id": "Dari memilih skema sampai menyimpan sertifikat.",
+    "en": "From choosing a scheme to keeping your certificate.",
+    "zh": "从选择认证方案到保存证书。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal uji kompetensi yang ditargetkan",
+     "en": "Target competency test date",
+     "zh": "计划的能力考核日期"
+    },
+    "arah": "mundur"
+   },
+   "butir": [
+    {
+     "k": "pilih-skema",
+     "teks": {
+      "id": "Pilih skema sertifikasi yang sesuai dengan pekerjaan dan jenjang Anda",
+      "en": "Choose a certification scheme that fits your job and level",
+      "zh": "选择与您的岗位和级别相符的认证方案"
+     },
+     "ket": {
+      "id": "Contoh di BNSP: pemasangan, pemeliharaan, operator, inspektur, dan perancang PLTS; auditor dan manajer energi.",
+      "en": "BNSP examples: PV installation, maintenance, operator, inspector and designer; energy auditor and manager.",
+      "zh": "BNSP示例：光伏安装、维护、运行、检验、设计；能源审计师和能源经理。"
+     },
+     "hari": 60,
+     "dasar": "saran"
+    },
+    {
+     "k": "wajib-serkom",
+     "teks": {
+      "id": "Pastikan Anda memegang sertifikat kompetensi bila bekerja sebagai tenaga teknik ketenagalistrikan",
+      "en": "Hold a competency certificate if you work as an electricity technical worker",
+      "zh": "从事电力技术工作必须持有能力证书"
+     },
+     "ket": {
+      "id": "UU 30/2009 Pasal 44 ayat 6. Uji kompetensinya mengacu pada SKTTK.",
+      "en": "Law 30/2009 Article 44(6). The test follows the SKTTK competency standard.",
+      "zh": "第30/2009号法律第44条第6款。考核依据SKTTK能力标准。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "cek-lembaga",
+     "teks": {
+      "id": "Cek penyelenggara uji berlisensi atau diakui, status aktifnya, dan skema yang ditawarkan",
+      "en": "Check the test body is licensed or recognised, still active, and lists the scheme offered",
+      "zh": "核实考核机构已获许可或认可、状态有效并列有该方案"
+     },
+     "ket": {
+      "id": "LSP berlisensi BNSP atau lembaga sertifikasi yang diakui Ditjen Ketenagalistrikan.",
+      "en": "A BNSP-licensed LSP or a certification body recognised by the Directorate General of Electricity.",
+      "zh": "BNSP许可的LSP，或电力总局认可的认证机构。"
+     },
+     "hari": 45,
+     "dasar": "saran"
+    },
+    {
+     "k": "minta-tertulis",
+     "teks": {
+      "id": "Minta biaya, jadwal, syarat peserta, nama skema, dan nomor lisensi secara tertulis",
+      "en": "Ask in writing for fees, schedule, entry requirements, scheme name and licence number",
+      "zh": "书面索取费用、时间、报名条件、方案名称和许可证号"
+     },
+     "ket": null,
+     "hari": 40,
+     "dasar": "saran"
+    },
+    {
+     "k": "bukti-latihan",
+     "teks": {
+      "id": "Kumpulkan bukti latihan dan pengalaman sesuai skema",
+      "en": "Collect evidence of practice and experience for the scheme",
+      "zh": "按认证方案收集实操和经验证明"
+     },
+     "ket": {
+      "id": "Misalnya foto dan catatan memasang modul, merangkai DC, dan menghubungkan inverter.",
+      "en": "For example photos and notes of mounting modules, DC wiring and connecting inverters.",
+      "zh": "例如安装组件、直流接线和连接逆变器的照片与记录。"
+     },
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "latih-k3",
+     "teks": {
+      "id": "Latih prosedur isolasi listrik dan kerja di ketinggian dengan alat pelindung diri",
+      "en": "Practise electrical isolation and work at height with protective equipment",
+      "zh": "佩戴防护装备练习电气隔离和高处作业"
+     },
+     "ket": {
+      "id": "Permenaker 9/2016 mengatur K3 pekerjaan pada ketinggian; sebagian dicabut Permenaker 11/2026.",
+      "en": "Permenaker 9/2016 governs safety for work at height; parts were revoked by Permenaker 11/2026.",
+      "zh": "第9/2016号劳工部长条例规范高处作业安全；部分条款已被第11/2026号废止。"
+     },
+     "hari": 21,
+     "dasar": "saran"
+    },
+    {
+     "k": "simpan-cek",
+     "teks": {
+      "id": "Simpan sertifikat dan periksa apakah tercatat di siujang.esdm.go.id",
+      "en": "Keep the certificate and check that it is recorded at siujang.esdm.go.id",
+      "zh": "保存证书并查询是否已在siujang.esdm.go.id登记"
+     },
+     "ket": {
+      "id": "Berlaku untuk sertifikat ketenagalistrikan; lakukan sesudah sertifikat terbit.",
+      "en": "For electricity certificates; do this after the certificate is issued.",
+      "zh": "适用于电力类证书；证书签发后查询。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
+     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
+     "tanggal": "2018-09-03"
+    },
+    {
+     "nama": "UU 30/2009 Ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/38767",
+     "tanggal": "2009-09-23"
+    },
+    {
+     "nama": "BNSP, LSP Energi Terbarukan",
+     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+     "tanggal": "2026-11-08"
+    },
+    {
+     "nama": "BNSP, LSP EBTKE Indonesia",
+     "url": "https://bnsp.go.id/lsp/ebtke-indonesia",
+     "tanggal": "2026-11-08"
+    },
+    {
+     "nama": "Permenaker 9/2016 K3 Pekerjaan pada Ketinggian",
+     "url": "https://peraturan.bpk.go.id/Details/146109/permenaker-no-9-tahun-2016",
+     "tanggal": "2016-03-10"
+    },
+    {
+     "nama": "Permenaker 11/2026, daftar ketentuan yang dicabut (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026",
+     "tanggal": "2026"
+    }
+   ],
+   "catatan": {
+    "id": "Jarak hari adalah saran perencanaan, bukan tenggat resmi. Jadwal tiap lembaga sertifikasi berbeda; tanyakan langsung.",
+    "en": "Day offsets are planning suggestions, not official deadlines. Schedules differ between certification bodies; ask them directly.",
+    "zh": "天数间隔仅为规划建议，并非官方期限。各认证机构时间安排不同，请直接咨询。"
+   }
+  },
+  {
+   "id": "lamaran-kerja",
+   "judul": {
+    "id": "Menyiapkan lamaran kerja energi terbarukan",
+    "en": "Preparing a renewable energy job application",
+    "zh": "准备可再生能源岗位申请"
+   },
+   "ringkas": {
+    "id": "Berkas, contoh karya, dan pertanyaan sebelum menerima tawaran.",
+    "en": "Documents, work samples and questions before accepting an offer.",
+    "zh": "材料、作品样例以及接受录用前要问的问题。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal lamaran akan dikirim",
+     "en": "Date you plan to send the application",
+     "zh": "计划投递申请的日期"
+    },
+    "arah": "mundur"
+   },
+   "butir": [
+    {
+     "k": "pilih-peran",
+     "teks": {
+      "id": "Tentukan peran sasaran dan catat tugas serta sertifikat yang diminta",
+      "en": "Pick a target role and note its tasks and required certificates",
+      "zh": "确定目标岗位，记下职责和所需证书"
+     },
+     "ket": {
+      "id": "Contoh: solar engineer, teknisi operasi dan perawatan, project engineer.",
+      "en": "Examples: solar engineer, operation and maintenance technician, project engineer.",
+      "zh": "例如光伏工程师、运维技术员、项目工程师。"
+     },
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "portofolio",
+     "teks": {
+      "id": "Susun studi kasus desain PLTS berisi beban, ukuran, produksi, biaya, dan asumsi dalam PDF",
+      "en": "Write a PV design case study with load, sizing, output, cost and assumptions as a PDF",
+      "zh": "将含负荷、容量、发电量、成本和假设的光伏设计案例做成PDF"
+     },
+     "ket": null,
+     "hari": 21,
+     "dasar": "saran"
+    },
+    {
+     "k": "contoh-survei",
+     "teks": {
+      "id": "Siapkan contoh laporan survei atap dan diagram garis tunggal",
+      "en": "Prepare a sample roof survey report and a single line diagram",
+      "zh": "准备屋顶勘察报告样例和单线图"
+     },
+     "ket": {
+      "id": "Relevan untuk peran perancangan dan pengawasan PLTS.",
+      "en": "Relevant for PV design and supervision roles.",
+      "zh": "适用于光伏设计和现场监督岗位。"
+     },
+     "hari": 14,
+     "dasar": "saran"
+    },
+    {
+     "k": "daftar-sertifikat",
+     "teks": {
+      "id": "Cantumkan sertifikat beserta nama skema, lembaga penerbit, dan masa berlakunya",
+      "en": "List certificates with scheme name, issuing body and validity period",
+      "zh": "列出证书的方案名称、发证机构和有效期"
+     },
+     "ket": null,
+     "hari": 7,
+     "dasar": "saran"
+    },
+    {
+     "k": "cek-magang",
+     "teks": {
+      "id": "Cari jalur magang atau program kampus yang terhubung dengan industri",
+      "en": "Look for internships or campus programmes linked to industry",
+      "zh": "寻找实习或与产业对接的校园项目"
+     },
+     "ket": {
+      "id": "Misalnya MoU METI dengan Institut Teknologi PLN, atau program keterampilan Indonesia dan Swiss di politeknik.",
+      "en": "For example the METI and PLN Institute of Technology MoU, or the Indonesia-Swiss polytechnic skills programme.",
+      "zh": "例如METI与PLN理工学院的合作备忘录，或印尼与瑞士的理工学院技能项目。"
+     },
+     "hari": 21,
+     "dasar": "saran"
+    },
+    {
+     "k": "siap-penempatan",
+     "teks": {
+      "id": "Putuskan kesediaan ditempatkan di luar Jawa dan tulis dalam lamaran",
+      "en": "Decide whether you can be posted outside Java and say so in the application",
+      "zh": "决定是否接受派往爪哇以外地区，并在申请中写明"
+     },
+     "ket": null,
+     "hari": 3,
+     "dasar": "saran"
+    },
+    {
+     "k": "tanya-gaji",
+     "teks": {
+      "id": "Bandingkan beberapa sumber gaji dan siapkan pertanyaan rentang gaji untuk wawancara",
+      "en": "Compare several pay sources and prepare to ask for the salary range at interview",
+      "zh": "比较多个薪酬来源，准备在面试时询问薪资范围"
+     },
+     "ket": {
+      "id": "Rilis upah BPS memuat rata-rata nasional, bukan upah per profesi energi terbarukan.",
+      "en": "BPS wage releases give a national average, not pay by renewable energy occupation.",
+      "zh": "BPS工资数据为全国平均值，不分可再生能源职业。"
+     },
+     "hari": 3,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "BNSP, LSP Energi Terbarukan",
+     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+     "tanggal": "2026-11-08"
+    },
+    {
+     "nama": "Kementerian ESDM, kerja sama Indonesia dan Swiss tahap II",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/indonesia-swiss-kolaborasi-bangun-talenta-unggul-di-sektor-energi-bersih",
+     "tanggal": "2026-01-22"
+    },
+    {
+     "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
+     "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
+     "tanggal": "2026-09-03"
+    },
+    {
+     "nama": "BPS, upah buruh Agustus 2026",
+     "url": "https://www.bps.go.id/id/pressrelease/2026/11/05/169961/tingkat-pengangguran-terbuka--tpt--sebesar-4-75-persen---rata-rata-upah-buruh-sebesar-3-42-juta-rupiah.html",
+     "tanggal": "2026-11-05"
+    }
+   ],
+   "catatan": {
+    "id": "Semua butir dan jarak hari adalah saran, bukan syarat resmi. Ikuti ketentuan tiap lowongan.",
+    "en": "All items and day offsets are suggestions, not official requirements. Follow each vacancy's terms.",
+    "zh": "所有事项和天数均为建议，并非官方要求。请以各招聘公告为准。"
+   }
+  }
+ ]
+}

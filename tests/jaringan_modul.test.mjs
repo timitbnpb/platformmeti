@@ -112,6 +112,6 @@ test("halaman /jaringan: berkas ada, tab sesuai modul, ikon baru ada di sprite",
   for (const m of js.matchAll(/mod: "\/([\w]+\.js)"/g)) assert.ok(existsSync(new URL("../public/" + m[1], import.meta.url)), m[1]);
   const svg = readFileSync(new URL("../public/img/ikon.svg", import.meta.url), "utf8");
   for (const i of ["menara", "baterai", "sambung"]) assert.ok(svg.includes(`id="i-${i}"`), i);
-  const kepala = readFileSync(new URL("../public/inti/kepala.js", import.meta.url), "utf8");
-  assert.match(kepala, /href: "\/jaringan"/);
+  const situs = readFileSync(new URL("../public/inti/peta_situs.js", import.meta.url), "utf8");
+  assert.match(situs, /"\/jaringan"/);
 });

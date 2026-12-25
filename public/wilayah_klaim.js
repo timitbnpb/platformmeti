@@ -46,7 +46,7 @@ async function bukaPeta(p, K, proy) {
     const [g] = await Promise.all([geoProvinsi(), muatMapLibre()]);
     const f = g.features.find((x) => String(x.properties.kode) === p.kode);
     const b = new maplibregl.LngLatBounds(); for (const poli of f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates) for (const [x, y] of poli[0]) b.extend([x, y]);
-    const peta = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), bounds: b, fitBoundsOptions: { padding: 24 }, minZoom: 3, maxZoom: 13, dragRotate: false, pitchWithRotate: false, cooperativeGestures: true, attributionControl: { compact: true } });
+    const peta = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), bounds: b, fitBoundsOptions: { padding: 24 }, minZoom: 2, maxZoom: 13, dragRotate: false, pitchWithRotate: false, cooperativeGestures: true, attributionControl: { compact: true } });
     new ResizeObserver(() => peta.resize()).observe(el);
     let cadang = false; // peta dasar tak terjangkau: tetap tampilkan lapisan di atas latar polos
     const polos = () => { if (cadang || peta.isStyleLoaded()) return; cadang = true; peta.setStyle({ version: 8, sources: {}, layers: [{ id: "latar", type: "background", paint: { "background-color": warna("--surface") || "#F2F8F5" } }] }); };

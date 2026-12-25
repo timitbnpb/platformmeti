@@ -92,7 +92,7 @@ test("kunci tt('...') di JS halaman ada di kamus; kunci dinamis berprefiks terse
     const k = J(`teks_${nama}.json`).id, src = S(js) + kerangka;
     for (const m of src.matchAll(/\btt\(\s*"([\w.\-]+)"\s*[,)]/g)) assert.ok(m[1] in k, `${js}: tt("${m[1]}") tak ada di teks_${nama}.json`);
     for (const m of src.matchAll(/\btt\(\s*"([\w.\-]+\.)"\s*\+/g)) assert.ok(Object.keys(k).some((x) => x.startsWith(m[1])), `${js}: prefiks ${m[1]} tanpa kunci`);
-    const html = S(js.replace(/\.js$/, ".html"));
+    const html = S(js === "izin-kontrak.js" ? "perizinan.html" : js.replace(/\.js$/, ".html")); // izin = tab di /perizinan
     for (const m of html.matchAll(/data-k="([\w.]+)"/g)) assert.ok(m[1] in k, `${js}: data-k ${m[1]}`);
   }
 });
@@ -116,7 +116,7 @@ test("data dinamis: tiap nilai berprefiks punya kunci kamus", () => {
   for (const x of ["umum", "surya", "hidro", "panas-bumi", "bioenergi"]) assert.ok("jn." + x in iz);
 });
 test("HTML halaman: tanpa style= dan skrip sebaris, kepala .jm-kh berikon dengan ubin kanan", () => {
-  for (const f of ["pemda.html", "kebijakan.html", "desa-energi.html", "izin-kontrak.html"]) {
+  for (const f of ["pemda.html", "kebijakan.html", "desa-energi.html", "perizinan.html"]) {
     const h = S(f);
     assert.doesNotMatch(h, /\sstyle\s*=/i, f);
     assert.doesNotMatch(h, /\son[a-z]+\s*=/i, f);

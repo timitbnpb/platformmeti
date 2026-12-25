@@ -54,7 +54,7 @@ export async function eventHadirSaya(env, akun) {
 // rute WAJIB membandingkan token (waktu tetap) sebelum memakai satu kolom pun, dan hanya meneruskan nama peserta. false = tidak ada.
 export async function eventDaftarUntukToken(env, daftarId) {
   return tanpaTabel(async () => (await env.DB.prepare(
-    `SELECT d.id, d.event_id, d.status, d.waktu, d.jumlah, a.nama, h.hadir_pada, t.ditutup
+    `SELECT d.id, d.akun_id, d.event_id, d.status, d.waktu, d.jumlah, a.nama, h.hadir_pada, t.ditutup
      FROM event_daftar d JOIN akun a ON a.id = d.akun_id LEFT JOIN event_hadir h ON h.daftar_id = d.id LEFT JOIN event_tutup t ON t.event_id = d.event_id
      WHERE d.id = ?`).bind(Number(daftarId)).first()) ?? false);
 }

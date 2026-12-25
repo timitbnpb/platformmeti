@@ -387,7 +387,7 @@ async function muat() {
   isi.innerHTML = hantuHtml(6);
   const ambil = async (n) => (await fetch(`/data/${n}.json`, { credentials: "same-origin" })).json();
   try { [D, K] = await Promise.all([ambil("kerja"), ambil("kerja_karier")]); } catch { isi.innerHTML = `<p class="jm-pesan jm-pesan-galat" role="alert">${esc(t("kj.galat"))}</p>`; return; }
-  const muatOrg = ambil("org_nama").then((o) => { ORG = new Map((o.baris || []).map((x) => [x.id, x.nama])); }).catch(() => {});
+  const muatOrg = fetch("/data/org_nama.json", { credentials: "same-origin" }).then((r) => r.json()).then((o) => { ORG = new Map((o.baris || []).map((x) => [x.id, x.nama])); }).catch(() => {});
   [geo, V] = await Promise.all([geoProvinsi(), ambil("kerja_vokasi").catch(() => null), muatAnggota(), muatSaya(), muatOrg]).then((x) => [x[0], x[1]]);
   ubin(semuaLowongan());
   grafikSiap = false;

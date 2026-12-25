@@ -4,13 +4,15 @@
 import { t, angka, tanggal, tanggalDariUnix, jam as jamTeks } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { muatAcara, hariIni, urlEvent } from "/event_umum.js";
+import { dialogAcara, antreanBayar } from "/admin_acara_materi.js";
 
 export function panelEvent(el) {
   const S = { acara: [], api: { atur: {}, terdaftar: {} }, slug: "" };
   const $ = (id) => el.querySelector("#" + id);
   const dlg = document.getElementById("dlg");
   const kabar = (jenis, teks) => { const s = $("evStatus"); if (s) s.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
-  el.innerHTML = `<div id="evHost"></div><div id="evStatus" aria-live="polite"></div>`;
+  el.innerHTML = `<div id="evBayar"></div><div id="evHost"></div><div id="evStatus" aria-live="polite"></div>`;
+  nanti(() => antreanBayar($("evBayar")));
   const host = $("evHost");
   host.addEventListener("click", klik);
   dlg.addEventListener("submit", simpan);
@@ -32,12 +34,15 @@ export function panelEvent(el) {
         <td class="jm-num" data-l="${esc(t("adm.event.k.terdaftar"))}">${esc(angka(n))}</td><td class="jm-num" data-l="${esc(t("adm.event.k.kuota"))}">${a && a.kuota != null ? esc(angka(a.kuota)) : "-"}</td><td class="jm-nowrap" data-l="${esc(t("adm.event.k.batas"))}">${a && a.batas ? esc(tanggal(a.batas)) : "-"}</td>
         <td data-l="${esc(t("adm.event.k.aksi"))}"><button type="button" class="jm-tbl jm-tbl-kecil" data-m="atur" data-slug="${esc(b.slug)}">${ikon("ubah", 16)}<span>${esc(t("adm.event.atur"))}</span></button>
           <button type="button" class="jm-tbl jm-tbl-kecil" data-m="hadir" data-slug="${esc(b.slug)}">${ikon("centang", 16)}<span>${esc(t("adm.event.h.tombol"))}</span></button>
+          <button type="button" class="jm-tbl jm-tbl-kecil" data-m="biaya" data-slug="${esc(b.slug)}">${ikon("kartu", 16)}<span>${esc(t("acm.a.tombol"))}</span></button>
           <a class="jm-tbl jm-tbl-kecil" href="/api/event/${encodeURIComponent(b.slug)}/peserta.csv" download>${ikon("csv", 16)}<span>${esc(t("adm.event.csv"))}</span></a></td></tr>`;
     }).join("")}</tbody></table></div>`;
   }
   function klik(e) {
     const b = e.target.closest("[data-m=atur]"), h = e.target.closest("[data-m=hadir]");
-    if (b) bukaAtur(b.dataset.slug);
+    const bi = e.target.closest("[data-m=biaya]");
+    if (bi) dialogAcara(S.acara.find((x) => x.slug === bi.dataset.slug));
+    else if (b) bukaAtur(b.dataset.slug);
     else if (h) bukaHadir(h.dataset.slug);
     else if (e.target.closest("[data-aksi=ulang]")) muat();
   }
@@ -119,7 +124,7 @@ export function panelEvent(el) {
       const r = await api(`/api/event/${encodeURIComponent(S.slug)}/hadir`, { metode: "POST", badan: { kode } });
       out.innerHTML = pesanHtml("ok", t(r.baru ? "adm.event.h.ok" : "adm.event.h.sudah", { nama: r.nama, n: angka(r.jumlah), waktu: jam(r.hadir_pada) }));
       m.value = ""; nanti(isiLaporan);
-    } catch (err) { out.innerHTML = pesanHtml("galat", err.kode === "tidak_ditemukan" ? t("adm.event.h.tak_sah") : galatTeks(err.kode || "umum")); }
+    } catch (err) { out.innerHTML = pesanHtml("galat", err.kode === "belum_lunas" ? t("acm.a.belum_lunas") : err.kode === "tidak_ditemukan" ? t("adm.event.h.tak_sah") : galatTeks(err.kode || "umum")); }
     tbl.disabled = false; m.focus();
   }
   async function klikHadir(e) {

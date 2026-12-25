@@ -2,7 +2,6 @@
    Pilih dengan pencarian berlambang/berlogo; angka kunci berdampingan dengan pemenang tersorot; batang berkelompok dan radar interaktif;
    URL berbagi memuat pilihan (?m=prov&p=11,32 atau ?m=org&o=a,b); unduh CSV. Tanpa data = "-" bertooltip, tidak pernah 0 karangan.
    Hitungan murni ada di banding_hitung.js (diuji). Teks layar dari kamus (bd2.*). INP: segmen dan pilihan berubah seketika, render berat lewat nanti(). */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import "/inti/tip_grafik.js";
 import { t, angka, ada as adaKunci } from "/i18n.js";
@@ -110,7 +109,7 @@ function pilihHtml() {
   const slot = (n) => Array.from({ length: n }, () => `<li class="bd-pilih-kosong"><button type="button" data-fokus-cari>${ikon("tambah", 18)}<span>${esc(t("bd2.slot"))}</span></button></li>`).join("");
   const seg = MODE.map((m) => `<button type="button" role="tab" data-mode="${m}" aria-selected="${S.mode === m}">${ikon(IK_MODE[m], 16)}<span>${esc(t("bd2.mode." + m))}</span></button>`).join("");
   const isi = `<div class="jm-tab jm-tab-rata bd-seg" role="tablist" aria-label="${esc(t("bd2.mode"))}">${seg}</div>
-    ${S.mode === "org" ? `<div class="bd-komp">${pilihSaring({ id: "bdKomponen", ikon: "centang", label: t("bd2.komponen"), opsi: [["", t("bd2.komponen_semua")], ...KOMPONEN.map((k) => [k, t("rt2.kat." + k), "", S.D.org?.perKomponen?.[k]?.size ?? ""])], nilai: S.komponen })}</div>` : ""}
+    ${S.mode === "org" ? `<div class="bd-komp">${pilihSaring({ id: "bdKomponen", ikon: "centang", label: t("bd2.komponen"), opsi: [["", t("bd2.komponen")], ...KOMPONEN.map((k) => [k, t("rt2.kat." + k), "", S.D.org?.perKomponen?.[k]?.size ?? ""])], nilai: S.komponen })}</div>` : ""}
     <div class="bd-cari-w"><label class="jm-cari bd-cari">${ikon("cari2", 18)}<span class="sr">${esc(t("bd2.cari"))}</span><input id="bdCari" type="search" autocomplete="off" role="combobox" aria-expanded="${S.buka && !penuh}" aria-controls="bdHasil" value="${esc(S.q)}" placeholder="${esc(t(penuh ? "bd2.penuh" : "bd2.cari_" + S.mode))}"${penuh ? " disabled" : ""}></label>
       <div id="bdHasil" class="bd-hasil-w" ${S.buka && !penuh ? "" : "hidden"}>${S.buka && !penuh ? hasilHtml() : ""}</div></div>
     <ul class="bd-pilih" data-n="${Math.max(MIN, ent.length)}">${ent.map((e, i) => kartuPilih(e, i, ring(e))).join("")}${slot(kosong)}</ul>
@@ -219,7 +218,6 @@ async function gantiMode(mode) {
 }
 
 async function mulai() {
-  await mulaiHalaman();
   const dari = bacaUrl(location.search);
   S.mode = dari.mode; S.ids = dari.ids; S.komponen = dari.komponen || "";
   $("isi").innerHTML = hantuHtml(6);
@@ -228,7 +226,8 @@ async function mulai() {
     S.D.ringkas = ringkas;
     const sah = new Set(D.daftar.map((x) => x.id));
     S.ids = S.ids.filter((id) => sah.has(id) && lolosKomponen(D, { id }));
-    if (S.ids.length < MIN) S.ids = awal(D, S.mode);
+    /* datang dari tombol Bandingkan di profil: pilihan dipertahankan, sisanya dilengkapi */
+    if (S.ids.length < MIN) S.ids = [...new Set([...S.ids, ...awal(D, S.mode)])].slice(0, 3);
     if (S.mode !== "prov") muatMode("prov").catch(() => {}); /* untuk ubin kepala */
   } catch (e) { return tampilGalat($("isi"), mulai); }
   simpanUrl(); ubinKepala(); gambar();
@@ -252,5 +251,7 @@ async function mulai() {
 }
 function ubahBuka() { const w = $("bdHasil"); if (!w) return; const penuh = S.ids.length >= MAKS; w.hidden = !(S.buka && !penuh); w.innerHTML = S.buka && !penuh ? hasilHtml() : ""; $("bdCari")?.setAttribute("aria-expanded", String(S.buka && !penuh)); }
 
-saatBahasa(() => { if (S.D[S.mode]) { ubinKepala(); gambar(); } });
-mulai();
+export function pasang() {
+  saatBahasa(() => { if (S.D[S.mode]) { ubinKepala(); gambar(); } });
+  return mulai();
+}

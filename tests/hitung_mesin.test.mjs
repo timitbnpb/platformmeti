@@ -43,7 +43,7 @@ test("pandu: tujuan lebih berat daripada pelaku, urutan asal bila seri", () => {
 test("halaman /hitung terdaftar di rute, menu, dan indeks cari", () => {
   assert.ok(existsSync(new URL("hitung.html", P)));
   assert.match(readFileSync(new URL("../src/lalin.js", import.meta.url), "utf8"), /"hitung"/);
-  assert.match(baca("inti/kepala.js"), /href: "\/hitung"/);
+  assert.match(baca("inti/peta_situs.js"), /\["\/hitung",/);
   assert.match(baca("data/cari/halaman.json"), /"\/hitung"/);
 });
 

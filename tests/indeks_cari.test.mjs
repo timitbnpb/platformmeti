@@ -65,7 +65,7 @@ test("kabupaten/kota masuk jenis wilayah dengan nama provinsi", () => {
 test("indeks halaman terbit sama dengan bangunIndeks(), tanpa akhiran situs atau halaman non-tujuan", () => {
   assert.deepEqual(JSON.parse(readFileSync(PUB + "data/cari/halaman.json", "utf8")), ix.halaman);
   const u = new Set(ix.halaman.map((e) => e.u));
-  for (const h of ["/cerita", "/sikap", "/kebijakan#pantau", "/kebijakan#matriks", "/asean#banding", "/investasi#jalur", "/risiko#isu-kebijakan", "/sejarah#balapan"]) assert.ok(u.has(h), h);
+  for (const h of ["/cerita", "/sikap", "/kebijakan#pantau", "/kebijakan#matriks", "/banding?tab=asean#banding", "/investasi#jalur", "/risiko#isu-kebijakan", "/sejarah#balapan"]) assert.ok(u.has(h), h);
   for (const h of ["/offline", "/sertifikat_v", "/masuk"]) assert.ok(!u.has(h), h);
   for (const e of ix.halaman) assert.ok(!/\|\s*METI\s*$/.test(e.j) && !e.j.startsWith("/"), e.j);
 });

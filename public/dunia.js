@@ -1,4 +1,4 @@
-/* Pemain dunia (/asean#dunia, /direktori?tampil=dunia, profil /o/<id>) dan forum dunia (/kalender#dunia). Data bersumber dari /data/global/lanskap_dunia.json dan
+/* Pemain dunia (/banding?tab=asean#dunia, /direktori?tampil=dunia, profil /o/<id>) dan forum dunia (/kalender#dunia). Data bersumber dari /data/global/lanskap_dunia.json dan
    /data/forum_dunia.json, dimuat hanya saat dibuka. Teks: /data/teks_dunia.json. Tabel, urut, halaman, dan CSV dari info_kerangka. */
 import { muatTeks, tt, L, num, tgl, tautan, seksi, tabel, catatan as catatanHtml } from "/info_kerangka.js";
 import { bahasa } from "/i18n.js";
@@ -131,7 +131,7 @@ export async function profilDunia(el, id, tambah = false) {
   let d;
   try { d = await siapkan("/data/global/lanskap_dunia.json"); } catch { if (!tambah) galat(el, () => profilDunia(el, id)); return; }
   const cocok = Object.keys(KELOMPOK).flatMap((j) => d[j].filter((r) => (r.org_id || r.id) === id).map((r) => [j, r]));
-  if (!cocok.length) { if (!tambah) el.innerHTML = `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(tt("dn.tak_ada"))}</p><a class="jm-tbl" href="/asean#dunia">${esc(tt("dn.topik"))}</a></div>`; return; }
+  if (!cocok.length) { if (!tambah) el.innerHTML = `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(tt("dn.tak_ada"))}</p><a class="jm-tbl" href="/banding?tab=asean#dunia">${esc(tt("dn.topik"))}</a></div>`; return; }
   const wadah = tambah ? el.appendChild(document.createElement("div")) : el;
   const gambar = () => {
     if (!tambah) document.title = cocok[0][1].nama;
@@ -140,7 +140,7 @@ export async function profilDunia(el, id, tambah = false) {
       const isi = j === "perusahaan" ? [...kolom, K("jejak", () => null)] : kolom;
       return seksi({ id: `dunia-${j}-${i}`, ik: "analisis", topik: tt("dn.tab." + j), judul: r.nama, turunan: false, sub: tt("dn.periksa", { t: tgl(r.tanggal_periksa) }),
         isi: `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><tbody>${isi.map((c) => `<tr><th scope="row">${esc(c.label)}</th><td>${selHtml(c, r)}</td></tr>`).join("")}</tbody></table></div>` });
-    }).join("") + `<p class="inf-cat">${situsHtml(cocok[0][1])}<a href="/asean#dunia">${esc(tt("dn.topik"))}</a>, <a href="/kalender#dunia">${esc(tt("dn.f.topik"))}</a>, <a href="/direktori?tampil=dunia">${esc(tt("dn.direktori"))}</a></p>`;
+    }).join("") + `<p class="inf-cat">${situsHtml(cocok[0][1])}<a href="/banding?tab=asean#dunia">${esc(tt("dn.topik"))}</a>, <a href="/kalender#dunia">${esc(tt("dn.f.topik"))}</a>, <a href="/direktori?tampil=dunia">${esc(tt("dn.direktori"))}</a></p>`;
   };
   gambar();
   document.addEventListener("jm:bahasa", gambar);

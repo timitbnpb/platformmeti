@@ -6,6 +6,7 @@ import { bagikanHtml, sumberHtml, terkaitHtml } from "/inti/komponen.js";
 import { urlAman, muat } from "/publik.js";
 import { khSisi } from "/inti/kh.js";
 import { logoLokal } from "/inti/nama_media.js";
+import { pasangDiskusi } from "/inti/diskusi.js";
 import { muatSiaran, sampulHtml, jenisHtml, judulKartu, urlRinci, atrTaut, topikLabel, pasangGalatFoto, urlFoto } from "/siaran_umum.js";
 
 const id = decodeURIComponent(location.pathname.split("/").filter(Boolean)[1] || "");
@@ -54,6 +55,11 @@ ${chips(r, orgNama) ? `<div class="sp-chips" aria-label="${esc(t("sp.topik"))}">
 <section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("berita", 18)}${esc(t("sp.terbaru"))}</h2></div></header><div class="jm-ex-bd"><ul class="sp-minis">${terbaru.map((x) => barisKecil(x, D.foto)).join("")}</ul></div></section>
 ${terkait.length ? `<section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("tautan", 18)}${esc(t("sp.terkait"))}</h2></div></header><div class="jm-ex-bd"><ul class="sp-minis">${terkait.map((x) => barisKecil(x, D.foto)).join("")}</ul></div></section>` : ""}
 <section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("info", 18)}${esc(t("sp.info"))}</h2></div></header><div class="jm-ex-bd"><dl class="sp-info">${info.map(([k, v]) => `<dt>${esc(t(k))}</dt><dd>${esc(v)}</dd>`).join("")}</dl>${u ? `<a class="sp-asli" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}${esc(t("sp.tautan_sumber"))}</a>` : ""}<a class="sp-asli" href="/siaran-pers?jenis=${r.jenis}">${ikon("panah-kiri", 16)}${esc(t("sp.kembali"))}</a></div></section>`;
+  // panel diskusi di luar #artikel supaya tidak terpasang ulang saat halaman digambar ulang
+  if (!document.getElementById("diskusi")) {
+    document.getElementById("artikel").insertAdjacentHTML("afterend", `<section id="diskusi" aria-label="${esc(t("ds.diskusi"))}"><h2 class="sp-sub">${ikon("diskusi", 18)}${esc(t("ds.diskusi"))}</h2><div></div></section>`);
+    pasangDiskusi(document.querySelector("#diskusi > div"), { jenis: "siaran", id: r.id, judul: j, url: href });
+  }
   terkaitHtml("siaran", r.id).then((h) => { document.getElementById("terkait")?.remove(); if (h) document.getElementById("artikel")?.insertAdjacentHTML("beforeend", h); });
 }
 

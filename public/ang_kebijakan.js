@@ -6,7 +6,7 @@ function tabReg() {
   const el = document.getElementById("ang-k-tab"); if (!el) return;
   const baris = B.ang.rujukan.regulasi_ids.map((id) => B.reg.baris.find((r) => r.id === id)).filter(Boolean);
   tabel(el, { satuan: "ang.u.reg", per: 8, urutAwal: 2, menurun: true, kolom: [
-    { label: t("ang.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}/${r.tahun}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}/${r.tahun}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
+    { label: t("ang.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
     { label: t("ang.c.tentang"), v: (r) => r.judul, f: (r) => `<span class="rg3-teks">${esc(r.judul)}</span>` },
     { label: t("ang.c.tahun"), num: true, v: (r) => r.tahun, f: (r) => esc(String(r.tahun)) },
     { label: t("ang.c.status"), v: (r) => r.status, f: (r) => pil("ang.rst.", r.status) },

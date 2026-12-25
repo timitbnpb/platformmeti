@@ -275,4 +275,4 @@ isi.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " "
 document.addEventListener("jm:bahasa", () => nanti(tampil));
 
 if (!saya.masuk) location.replace("/masuk?ke=" + encodeURIComponent("/kta"));
-else muat();
+else { muat(); import("/iuran_ingat.js").then((m) => m.pasangIngatIuran(document.getElementById("ingatIuran"))); }

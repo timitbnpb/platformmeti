@@ -57,7 +57,8 @@ function kartuRiwayat() {
     : kosongHtml("pt.ajuan_kosong");
   return exHtml({ id: "riwayat", ikon: "linimasa", judulHtml: esc(t("pt.riwayat")), isiHtml: isi });
 }
-const gambar = () => { akar.innerHTML = kartuForm() + kartuRiwayat(); };
+const tombolHalaman = () => `<p><a class="jm-tbl" href="/kelola-halaman?jenis=wilayah&id=${encodeURIComponent(S.kode)}">${ikon("ubah", 16)}<span>${esc(t("hl.kelola"))}</span></a></p>`;
+const gambar = () => { akar.innerHTML = tombolHalaman() + kartuForm() + kartuRiwayat(); };
 const v = (id) => (document.getElementById(id)?.value ?? "").trim();
 const daftar = (s) => s.split(",").map((x) => x.trim()).filter(Boolean);
 const angka = (s) => (s === "" ? null : Number(s));

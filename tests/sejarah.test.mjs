@@ -40,4 +40,4 @@ test("berkas halaman: tanpa style=, tanpa hex di CSS, tanpa em dash", () => {
   assert.ok(!/#[0-9a-fA-F]{3,8}\b/.test(baca("sejarah.css")));
   for (const f of ["sejarah.html", "sejarah.js", "sejarah.css", "data/teks_sejarah.json"]) assert.ok(!/[–—]/.test(baca(f)), f);
 });
-test("menu Pustaka memuat /sejarah", () => assert.match(baca("inti/kepala.js"), /href: "\/sejarah", kunci: "sjr\.nav"/));
+test("menu memuat /sejarah", () => assert.match(baca("inti/peta_situs.js"), /\["\/sejarah", "/));

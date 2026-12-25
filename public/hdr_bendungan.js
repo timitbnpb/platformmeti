@@ -2,7 +2,7 @@
 import { B, t, ex, num, esc, ikon, tx, bukti, buktiS, kakiSumber, tabel, batangSvg, tipHtml, kosongTab, daftarCelah, pil, tautProvinsi, proyekById, orgLogoSel, siapTautan, naikkan, catatan } from "/hdr_umum.js";
 
 function angka() {
-  const kartu = (x) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(x.k === "fpv" ? "tek-surya" : "air-energi", 22)}<b>${esc(t("hdr.b.k." + x.k))}</b></div><p class="hdr-angka">${esc(num(x.nilai, x.nilai % 1 ? 1 : 0))} <small>${esc(x.satuan)}</small></p>${x.n ? `<p class="jm-bantu">${esc(t("hdr.b.n_bendungan", { n: x.n }))}</p>` : ""}<p class="jm-bantu">${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div>`;
+  const kartu = (x) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(x.k === "fpv" ? "tek-surya" : "air-energi", 22)}<b>${esc(t("hdr.b.k." + x.k))}</b></div><p class="jm-md-angka">${esc(num(x.nilai, x.nilai % 1 ? 1 : 0))} <small>${esc(x.satuan)}</small></p>${x.n ? `<p class="jm-bantu">${esc(t("hdr.b.n_bendungan", { n: x.n }))}</p>` : ""}<p class="jm-bantu">${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div>`;
   return B.hd.bendungan.angka.map(kartu).join("");
 }
 function grafik() {
@@ -28,7 +28,7 @@ export function mulai(el) {
   el.innerHTML = [
     ex({ id: "hdr-d-angka", ikon: "air-energi", topik: t("hdr.b.ey.angka"), judulHtml: esc(t("hdr.b.j.angka")), subHtml: esc(t("hdr.b.s.angka")), isiHtml: `<div id="hdr-d-graf" class="hdr-grafik"></div><div class="rg3-kisi">${angka()}</div>${catatan("hdr.b.n.angka")}`, kakiHtml: kakiSumber(B.hd.bendungan.angka.map((x) => x.sumber_id)) }),
     ex({ id: "hdr-d-prioritas", ikon: "kawasan", topik: t("hdr.b.ey.prioritas"), judulHtml: esc(t("hdr.b.j.prioritas", { n: B.hd.bendungan.prioritas.length })), subHtml: esc(t("hdr.b.s.prioritas")), isiHtml: `<div id="hdr-d-tab"></div>${catatan("hdr.b.n.prioritas")}${daftarCelah([B.hd.celah[1]])}`, kakiHtml: kakiSumber(["it-10bendungan"]) }),
-    ex({ id: "hdr-d-contoh", ikon: "petir", topik: t("hdr.b.ey.contoh"), judulHtml: esc(t("hdr.b.j.contoh")), subHtml: esc(t("hdr.b.s.contoh")), isiHtml: `<ul class="hdr-daftar">${contoh}</ul><p class="jm-bantu"><a href="${esc(B.hd.rujukan.air_energi_href)}">${esc(t("hdr.s.air_energi"))}</a></p>` }),
+    ex({ id: "hdr-d-contoh", ikon: "petir", topik: t("hdr.b.ey.contoh"), judulHtml: esc(t("hdr.b.j.contoh")), subHtml: esc(t("hdr.b.s.contoh")), isiHtml: `<ul class="jm-md-daftar">${contoh}</ul><p class="jm-bantu"><a href="${esc(B.hd.rujukan.air_energi_href)}">${esc(t("hdr.s.air_energi"))}</a></p>` }),
   ].join("");
   grafik(); tabPrioritas();
   siapTautan("org", "provinsi").then(() => naikkan(el));

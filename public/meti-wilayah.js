@@ -2,6 +2,7 @@
    Satu sumber status: tabel D1 pilihan admin (/api/meti-wilayah); nama provinsi dari katalog /data/meti-wilayah.json.
    INP: filter mengubah chrome (aria-pressed) seketika; peta dan kartu digambar ulang lewat nanti(). */
 import { mulaiHalaman } from "/inti/kepala.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { khUbin } from "/inti/kh.js";
@@ -164,6 +165,7 @@ function pasangFilter() {
 
 async function mulai() {
   const saya = await mulaiHalaman();
+  ringkasPonsel({ buka: 2, per: 8, daftar: "#kisi" });
   document.addEventListener("error", sembunyiLambang, true);
   const m = location.pathname.match(/^\/meti-wilayah\/(\d{2})\/?$/);
   const tampilGalat = (e) => { const el = m ? $("profil") : $("kisi"); if (m) { $("daftar").hidden = true; el.hidden = false; } el.innerHTML = galatHtml(e.kode || "umum"); el.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload()); };

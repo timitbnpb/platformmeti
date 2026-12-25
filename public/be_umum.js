@@ -35,7 +35,7 @@ export const kapTeks = (k) => {
   return "-";
 };
 export const STATUS = { operasi: "ok", komisioning: "info", konstruksi: "info", rencana: "warn", batal: "bad", "belum-pasti": "x", "tidak-diketahui": "x" };
-export const chipStatus = (s) => chip("bev-st-" + (STATUS[s] || "x"), "", lbl("bev.st.", s));
+export const chipStatus = (s) => chip("jm-md-st-" + (STATUS[s] || "x"), "", lbl("bev.st.", s));
 export const chipKelompok = (k) => chip(k === "global" ? "rg3-g-dunia" : "rg3-g-id", ikon(k === "global" ? "globe" : "lokasi", 14), t("bev.kel." + k));
 export const peta = {}; // peta aktif per tahap
 export const gelap = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";

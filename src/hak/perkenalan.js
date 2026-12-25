@@ -1,6 +1,7 @@
 // src/hak/perkenalan.js: fungsi domain perkenalan di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
 import { KUOTA_PERKENALAN_AKTIF, KUOTA_PERKENALAN_BULAN, MASA_PERKENALAN, PK_HIDUP, RE_ID, gDaftar, gerbangAdm, gerbangMasuk, kini, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { RE_ID_ORG } from "./ikuti.js";
+import { idSetara } from "./klaim.js";
 import { jejakOrgA, orgBerhak } from "./org.js";
 
 /* ========================= Gelombang 4, fitur 68 (migrasi 0046): permintaan perkenalan lewat sekretariat ========================= */
@@ -24,7 +25,7 @@ export async function perkenalanBuat(env, akun, d, kini_ = kini()) {
   return tanpaTabel(async () => {
     // sasaran punya akun? orang: klaim profil yang disetujui; organisasi: pemilik aktif pertama
     const t = d.jenis === "orang"
-      ? await env.DB.prepare("SELECT akun_id FROM orang_klaim WHERE orang_id = ? AND status = 'setuju'").bind(d.ref).first()
+      ? await env.DB.prepare("SELECT akun_id FROM orang_klaim WHERE orang_id IN (SELECT value FROM json_each(?)) AND status = 'setuju'").bind(idSetara(d.ref)).first()
       : await env.DB.prepare("SELECT akun_id FROM org_anggota WHERE organisasi_id = ? AND peran_org = 'pemilik' AND status = 'aktif' ORDER BY id LIMIT 1").bind(d.ref).first();
     const targetAkun = t?.akun_id ?? null;
     if (targetAkun === akun.id || (d.jenis === "organisasi" && (await orgBerhak(env, akun.id, d.ref)))) return { tolak: "tidak_tersedia" };

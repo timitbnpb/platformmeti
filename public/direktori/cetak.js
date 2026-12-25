@@ -3,16 +3,7 @@
    keadaan bersama); keadaan inti yang berubah dibaca dan ditulis lewat INTI.<nama> supaya selalu nilai terkini. Kontraknya dijaga tests/muat-malas.test.mjs. Semua teks dari luar di-escape. */
 export default function pasang(INTI) {
   const {$, FOTO_PAKAR, IK_GEDUNG, KAT, PERLU_KEY, SEKTOR, SIL, SKALA_L, ambilData, angka, chainLogo, dlist, emailDari, esc, hostDari2, ikon, indeksRiset, izinStatus, kapital, logoK, logoOrg, modeL, pakarRiset, pesanDp, potongC, prodiDari, provNama, provO, provT, rapiJudul, setDp, strs, telF, tglID, urlOk, urlOrcid} = INTI;
-  /* ---------- ekspor daftar pendek: pustaka dimuat malas saat klik, versi sama dengan unduh_tabel.js ---------- */
-  const NAVY = [5, 28, 44], NAVY_HEX = "051C2C";
-  const LIB = {
-    xlsx: ["https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js", () => window.XLSX, "sha384-vtjasyidUo0kW94K5MXDXntzOJpQgBKXmE7e2Ga4LG0skTTLeBi97eFAXsqewJjw"],
-    docx: ["https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js", () => window.docx, "sha384-4xaIisuLEy2lo2HkB2C4rEf7v8jbTb2kuogX6TkuEt9feTWKBSFSOzsqNNbV+sKh"],
-    pdf: ["https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js", () => window.jspdf, "sha384-JcnsjUPPylna1s1fvi1u12X5qjY5OL56iySh75FdtrwhO/SWXgMjoVqcKyIIWOLk"],
-    tabel: ["https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js", () => window.jspdf?.jsPDF?.API?.autoTable, "sha384-fCAW/rDWORTbQXSiB7mOg0QtQ5c+r0f544y6XoKjuVva0nMBlCpNUjiFeG5iMdS3"]};
-  const janji = {};
-  const muat = k => janji[k] ||= new Promise((ok, gagal) => { const [src, ada, sri] = LIB[k]; if (ada()) return ok();
-    const sc = document.createElement("script"); if (sri) { sc.integrity = sri; sc.crossOrigin = "anonymous"; } sc.src = src; sc.onload = ok; sc.onerror = () => { delete janji[k]; gagal(new Error("Gagal memuat pustaka " + k)); }; document.head.append(sc); });
+  /* ---------- ekspor daftar pendek: Excel dan Word ditulis /inti/xlsx.js (dimuat saat klik, tanpa pustaka luar); PDF lewat dialog cetak ---------- */
   const KOL = ["No", "Nama", "Kampus", "Program studi", "Provinsi", "Sektor", "h-index", "Karya", "Sitasi", "Email", "ORCID", "SINTA"];
   function dataDp() {
     const wib = new Date(Date.now() + 7 * 36e5), iso = wib.toISOString().slice(0, 10), perlu = $("akDpPerlu").value.trim();
@@ -22,25 +13,13 @@ export default function pasang(INTI) {
     return {judul: "Daftar Pendek Pakar Energi terbarukan", iso, perlu, baris, berkas: "daftar-pendek-pakar", kol: KOL, lebar: [5, 26, 34, 28, 18, 28, 9, 9, 10, 32, 38, 48], kanan: [0, 6, 7, 8],
       tanggal: tglID(wib.toISOString().slice(0, 10)) + ", " + wib.toISOString().slice(11, 16).replace(":", ".") + " WIB"};
   }
-  async function xlsx(L) { await muat("xlsx"); const X = window.XLSX, wb = X.utils.book_new();
-    const ws = X.utils.aoa_to_sheet([[L.judul], [L.tanggal], ...(L.perlu ? [["Keperluan: " + L.perlu]] : []), [], L.kol, ...L.baris]);
-    ws["!cols"] = L.lebar.map(w => ({wch: w}));
-    L.kol.forEach((_, c) => { const h = ws[X.utils.encode_cell({r: L.perlu ? 4 : 3, c})]; if (h) h.s = {alignment: {horizontal: "center", vertical: "center"}, font: {bold: true}}; });   // ponytail: SheetJS CE mengabaikan gaya sel; kepala baru benar-benar rata tengah bila pustaka diganti yang mendukung gaya (xlsx-js-style/ExcelJS) X.utils.book_append_sheet(wb, ws, "Daftar pendek");
-    return new Blob([X.write(wb, {bookType: "xlsx", type: "array"})], {type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}); }
-  async function docx(L) { await muat("docx"); const D = window.docx, P = (x, o = {}) => new D.Paragraph({spacing: {after: 80}, ...o, children: [new D.TextRun({text: x, ...(o.run || {})})]});
-    const KANAN = new Set(L.kanan);
-    const sel = (x, i, kepala) => new D.TableCell({shading: kepala ? {type: D.ShadingType.CLEAR, fill: NAVY_HEX, color: "auto"} : undefined, margins: {top: 40, bottom: 40, left: 60, right: 60},
-      children: [new D.Paragraph({alignment: kepala ? D.AlignmentType.CENTER : KANAN.has(i) ? D.AlignmentType.RIGHT : D.AlignmentType.LEFT, children: [new D.TextRun({text: String(x), bold: kepala, color: kepala ? "FFFFFF" : undefined, size: 14})]})]});
-    const anak = [P(L.judul, {run: {bold: true, size: 36, color: NAVY_HEX}}), P(L.tanggal), ...(L.perlu ? [P("Keperluan: " + L.perlu, {run: {bold: true}})] : []),
-      new D.Table({width: {size: 100, type: D.WidthType.PERCENTAGE}, rows: [new D.TableRow({tableHeader: true, children: L.kol.map((x, i) => sel(x, i, true))}), ...L.baris.map(r => new D.TableRow({cantSplit: true, children: r.map((x, i) => sel(x, i))}))]})];
-    return D.Packer.toBlob(new D.Document({sections: [{properties: {page: {size: {orientation: D.PageOrientation.LANDSCAPE}, margin: {top: 720, bottom: 720, left: 720, right: 720}}}, children: anak}]})); }
-  async function pdf(L) { await muat("pdf"); await muat("tabel"); const d = new window.jspdf.jsPDF({unit: "pt", format: "a4", orientation: "landscape"});
-    d.setFont("helvetica", "bold").setFontSize(18).setTextColor(...NAVY).text(L.judul, 36, 44);
-    d.setFont("helvetica", "normal").setFontSize(10).setTextColor(60).text(L.tanggal, 36, 62); let y = 76;
-    if (L.perlu) { d.setFont("helvetica", "bold").text("Keperluan: " + L.perlu, 36, y); y += 14; }
-    d.autoTable({startY: y + 6, margin: {left: 36, right: 36, bottom: 36}, head: [L.kol], body: L.baris, styles: {fontSize: 7, cellPadding: 3, textColor: 30, overflow: "linebreak"},
-      headStyles: {fillColor: NAVY, textColor: 255, fontStyle: "bold", halign: "center"}, columnStyles: Object.fromEntries(L.kanan.map(i => [i, i ? {halign: "right"} : {halign: "right", cellWidth: 22}]))});
-    return d.output("blob"); }
+  const TIPE = {xlsx: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document"};
+  async function berkasEkspor(f, L) {
+    const {buatXlsx, buatDocx} = await import("/inti/xlsx.js"), kepala = [L.judul, L.tanggal, ...(L.perlu ? ["Keperluan: " + L.perlu] : [])];
+    if (f === "xlsx") return new Blob([buatXlsx({nama: "Daftar pendek", judul: kepala, kol: L.kol, lebar: L.lebar, baris: L.baris})], {type: TIPE.xlsx});
+    const total = L.lebar.reduce((a, b) => a + b, 0);   // lebar kolom dibagi proporsional ke 15.000 dxa (A4 lanskap)
+    return new Blob([buatDocx({judul: L.judul, subjudul: kepala.slice(1).join(". "), kolom: L.kol.map((judul, i) => ({judul, lebar: Math.round(L.lebar[i] / total * 15000)})), baris: L.baris})], {type: TIPE.docx});
+  }
   /* PDF daftar pendek pakar: halaman cetak HTML meniru bahasa visual pangantara/lib/pdf/kit.ts (band navy gradien, garis aksen 2 px, kepala kolom navy rata tengah berulang, zebra, grid, "Hal n dari m"); foto dan logo tampil tanpa CORS lewat iframe + window.print() */
   const CSS_CETAK = `@page{size:A4 landscape;margin:12mm 12mm 16mm;@bottom-left{content:"Direktori METI. Sumber data: OpenAlex, SINTA, ORCID";font:8px Roboto,Arial,sans-serif;color:var(--line-ctl)}@bottom-right{content:"Hal " counter(page) " dari " counter(pages);font:8px Roboto,Arial,sans-serif;color:var(--line-ctl)}}
 *{box-sizing:border-box}body{margin:0;font:9.5px/1.35 Roboto,Arial,Helvetica,sans-serif;color:var(--data1);-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -79,8 +58,11 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
   }
   /* halaman cetak bersama (pakar, lembaga): iframe tanpa CORS, tunggu gambar lewat addEventListener, lalu print */
   async function cetakHalaman(html) {
-    const f = document.createElement("iframe"); f.setAttribute("aria-hidden", "true"); f.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0"; f.srcdoc = html; document.body.append(f);
+    let css = ""; const isi = html.replace(/<style>([\s\S]*?)<\/style>/, (_, c) => { css = c; return '<link rel="stylesheet" href="/inti/tema.css">'; });
+    const f = document.createElement("iframe"); f.setAttribute("aria-hidden", "true"); f.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0"; f.srcdoc = isi; document.body.append(f);
     await new Promise(r => { f.addEventListener("load", r, {once: true}); });
+    const d = f.contentDocument, lembar = new f.contentWindow.CSSStyleSheet(); lembar.replaceSync(css); d.adoptedStyleSheets = [lembar];   // bukan <style>: CSP style-src 'self'
+    d.querySelectorAll("[data-st]").forEach(e => { e.style.cssText = e.dataset.st; });
     const im = [...f.contentDocument.images]; im.forEach(i => i.complete && !i.naturalWidth && i.remove()); await Promise.race([Promise.all(im.map(i => i.complete ? 0 : new Promise(r => { i.addEventListener("load", r); i.addEventListener("error", r); }))), new Promise(r => setTimeout(r, 6000))]);
     f.contentWindow.addEventListener("afterprint", () => f.remove()); f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.isConnected && f.remove(), 120000);
   }
@@ -99,12 +81,11 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
     return cetakTabel({judul: L.judul, tanggal: L.tanggal, perlu: L.perlu, band: [["Lembaga", angka(ls.length)], ...(prov.size ? [["Provinsi", angka(prov.size)]] : [])], kol: ["No", "Lembaga", "Kategori", "Wilayah", "Kontak", "Diperiksa"], lebar: [4, 32, 14, 18, 24, 8],
       baris: ls.map(x => [`<div class="o2">${lgCetak(x)}<div><span class="nm">${esc(x.nama)}</span>${x.singkatan ? `<div class="pr">${esc(x.singkatan)}</div>` : ""}</div></div>`, esc(KAT[x.kategori]?.[0] || x.kategori || ""), esc([x.kab, provT(x.prov)].filter(Boolean).join(", ") || kapital(SKALA_L[x._skala] || x._skala || "nasional")), `<span class="em">${kontakCetak(x)}</span>`, esc(x.diperiksa ? tglID(x.diperiksa) : "")]), catatan: "Sumber: direktori lembaga mitra; tiap nomor bertaut ke sumbernya di layar."});
   }
-  const FORMAT = {xlsx, docx, pdf};
   async function eksporDp(f) {
     if (INTI.sibuk || !setDp().size) return; INTI.sibuk = true; pesanDp("Menyiapkan berkas"); await new Promise(r => setTimeout(r, 0));
     if (f === "pdf") { try { await (modeL() ? cetakDpl() : cetakDp()); pesanDp("Jendela cetak dibuka, pilih Simpan sebagai PDF"); } catch (e) { console.error(e); pesanDp(e.message || "Gagal membuat berkas"); } finally { INTI.sibuk = false; } return; }
     try { const L = modeL() ? dataDpl() : dataDp(); try { localStorage.setItem(PERLU_KEY, L.perlu); } catch (e) {}
-      const blob = await FORMAT[f](L), u = URL.createObjectURL(blob), a = document.createElement("a");
+      const blob = await berkasEkspor(f, L), u = URL.createObjectURL(blob), a = document.createElement("a");
       a.href = u; a.download = `${L.berkas}-${L.iso}.${f}`; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4e4); pesanDp("Berkas siap"); }
     catch (e) { console.error(e); pesanDp(e.message || "Gagal membuat berkas"); }
     finally { INTI.sibuk = false; } }

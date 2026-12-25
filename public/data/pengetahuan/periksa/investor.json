@@ -1,0 +1,393 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "klausul-pjbl",
+   "judul": {
+    "id": "Klausul PJBL yang wajib dibaca",
+    "en": "Power purchase contract clauses to read",
+    "zh": "购电协议必读条款"
+   },
+   "ringkas": {
+    "id": "Periksa draf perjanjian jual beli listrik (PJBL) sebelum Anda menandatangani atau mengajukan pembiayaan.",
+    "en": "Check the draft power purchase agreement (PJBL) before you sign or seek financing.",
+    "zh": "在签约或申请融资前，请核查购电协议（PJBL）草案。"
+   },
+   "acuan": null,
+   "butir": [
+    {
+     "k": "jangka",
+     "teks": {
+      "id": "Pastikan jangka kontrak dan syarat perpanjangannya.",
+      "en": "Confirm the contract term and the extension conditions.",
+      "zh": "确认合同期限和续期条件。"
+     },
+     "ket": {
+      "id": "Paling lama 30 tahun sejak COD (tanggal operasi komersial). PLN menentukan jangka menurut keekonomian dan jenis pembangkit.",
+      "en": "At most 30 years from COD (commercial operation date). PLN sets the term by economics and plant type.",
+      "zh": "自商业运营日（COD）起最长30年。PLN按经济性和电站类型确定期限。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "energi-dibeli",
+     "teks": {
+      "id": "Cek energi yang diperjanjikan (CE) atau faktor ketersediaan (AF) dan cara menghitungnya.",
+      "en": "Check contracted energy (CE) or availability factor (AF) and how it is calculated.",
+      "zh": "核对约定电量（CE）或可用率（AF）及其计算方法。"
+     },
+     "ket": {
+      "id": "Pasal 16 mewajibkan PLN membeli sesuai CE atau AF dengan harga di PJBL.",
+      "en": "Article 16 requires PLN to buy according to CE or AF at the contract price.",
+      "zh": "第16条要求PLN按CE或AF以合同价购电。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "kelebihan",
+     "teks": {
+      "id": "Jangan masukkan kelebihan produksi sebagai pendapatan pasti.",
+      "en": "Do not book excess output as guaranteed revenue.",
+      "zh": "不要把超发电量计为确定收入。"
+     },
+     "ket": {
+      "id": "Kelebihan dibayar paling besar 80 persen dari harga PJBL dan hanya bila sistem membutuhkan.",
+      "en": "Excess is paid at no more than 80 percent of the contract price, and only if the system needs it.",
+      "zh": "超发部分最多按合同价的80%支付，且仅在系统需要时。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "deemed-dispatch",
+     "teks": {
+      "id": "Baca klausul deemed dispatch: sebab yang dicakup, masa tenggang, dan cara hitung.",
+      "en": "Read the deemed dispatch clause: covered causes, grace period and calculation.",
+      "zh": "阅读视同调度条款：涵盖原因、宽限期和计算方法。"
+     },
+     "ket": {
+      "id": "Berlaku bila PLN membatasi karena pemeliharaan, perbaikan, atau darurat sistem. Gugur bila Anda melanggar grid code. Rundingkan juga kasus transmisi terbatas.",
+      "en": "Applies when PLN curtails for maintenance, repair or emergency. Lost if you breach the grid code. Also negotiate transmission limits.",
+      "zh": "适用于PLN因检修、维修或系统紧急情况限电。若您违反电网规范则丧失。输电受限情形也应谈判。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "lahan-izin",
+     "teks": {
+      "id": "Hitung risiko lahan dan perizinan sebagai tanggungan Anda.",
+      "en": "Treat land and permit risk as yours to carry.",
+      "zh": "将土地和许可风险视为由您承担。"
+     },
+     "ket": {
+      "id": "Pasal 9 menempatkan risiko ini, termasuk izin lingkungan dan tata ruang, pada pengembang.",
+      "en": "Article 9 places this risk, including environmental and spatial permits, on the developer.",
+      "zh": "第9条规定该风险（含环境和空间规划许可）由开发商承担。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "kurs",
+     "teks": {
+      "id": "Lindungi selisih waktu kurs antara tagihan, belanja impor, dan cicilan valas.",
+      "en": "Hedge the currency timing gap between payments, imports and foreign debt service.",
+      "zh": "对冲收款、进口支出和外币还贷之间的汇率时间差。"
+     },
+     "ket": {
+      "id": "Volatilitas kurs ada pada PLN, konvertibilitas pada pengembang. Pembayaran rupiah memakai JISDOR satu hari sebelum pembayaran.",
+      "en": "PLN carries exchange rate volatility, the developer convertibility. Rupiah payments use JISDOR one day before payment.",
+      "zh": "汇率波动风险由PLN承担，兑换风险由开发商承担。以印尼盾支付，按付款前一日的JISDOR汇率。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "penyambungan",
+     "teks": {
+      "id": "Pisahkan biaya penyambungan dan tetapkan siapa membangun jalur ke gardu induk.",
+      "en": "Separate grid connection cost and fix who builds the line to the substation.",
+      "zh": "单列并网成本，并明确由谁建设至变电站的线路。"
+     },
+     "ket": {
+      "id": "Harga patokan berlaku di busbar pembangkit, di luar fasilitas jaringan.",
+      "en": "The benchmark price applies at the plant busbar, excluding grid facilities.",
+      "zh": "基准电价适用于电站母线处，不含电网设施。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "denda-cod",
+     "teks": {
+      "id": "Baca denda keterlambatan COD dan masukkan ke uji sensitivitas.",
+      "en": "Read the late COD penalty and include it in your sensitivity test.",
+      "zh": "阅读COD延误罚款并纳入敏感性分析。"
+     },
+     "ket": {
+      "id": "Pasal 14 memungkinkan denda harian sampai 180 hari.",
+      "en": "Article 14 allows a daily penalty for up to 180 days.",
+      "zh": "第14条规定可按日罚款，最长180天。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "pengalihan-hak",
+     "teks": {
+      "id": "Cocokkan klausul pengalihan saham dan hak dengan syarat bank Anda.",
+      "en": "Match share and rights transfer clauses with your lender’s terms.",
+      "zh": "将股权和权利转让条款与贷款方要求对照。"
+     },
+     "ket": {
+      "id": "Sebelum COD sangat dibatasi dan perlu persetujuan tertulis PLN. Pengecualian antara lain afiliasi milik sponsor di atas 90 persen atau pemberi pinjaman saat wanprestasi.",
+      "en": "Tightly limited before COD and needs PLN’s written consent. Exceptions include affiliates over 90 percent sponsor owned, or lenders on default.",
+      "zh": "COD前严格限制，需PLN书面同意。例外包括发起人持股超过90%的关联方，或违约时的贷款方。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "perubahan-aturan",
+     "teks": {
+      "id": "Tulis perubahan aturan yang ingin dilindungi, termasuk TKDN.",
+      "en": "Write down which regulatory changes you want protection for, including local content.",
+      "zh": "写明希望获得保护的法规变化，包括本地含量（TKDN）。"
+     },
+     "ket": {
+      "id": "Pasal 28 mencakup pajak, lingkungan, PNBP, dan hal lain yang disepakati. TKDN tidak disebut khusus.",
+      "en": "Article 28 covers tax, environment, non-tax state revenue and agreed matters. Local content is not named.",
+      "zh": "第28条涵盖税收、环境、非税国家收入及约定事项，未专门提及本地含量。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "atribut-lingkungan",
+     "teks": {
+      "id": "Tulis pemilik kredit karbon dan sertifikat energi terbarukan di PJBL.",
+      "en": "State in the contract who owns carbon credits and renewable energy certificates.",
+      "zh": "在合同中写明碳信用和可再生能源证书的归属。"
+     },
+     "ket": {
+      "id": "Bila belum ada aturan yang mengatur haknya, kepemilikan mengikuti kesepakatan para pihak (Pasal 34).",
+      "en": "Where no rule assigns the rights, ownership follows the parties’ agreement (Article 34).",
+      "zh": "若无法规规定权利归属，则按双方约定（第34条）。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "prakiraan",
+     "teks": {
+      "id": "Anggarkan prakiraan produksi bulanan dan tahunan bila pembangkit Anda intermiten.",
+      "en": "Budget for monthly and yearly output forecasts if your plant is intermittent.",
+      "zh": "若为间歇性电站，请为月度和年度发电预测编列预算。"
+     },
+     "ket": {
+      "id": "Pasal 38 mewajibkan pembangkit intermiten menyampaikan estimasi produksi kepada PLN.",
+      "en": "Article 38 requires intermittent plants to submit output estimates to PLN.",
+      "zh": "第38条要求间歇性电站向PLN提交发电量预估。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+     "tanggal": "2025-03-04"
+    },
+    {
+     "nama": "Perpres 112/2022 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+     "tanggal": "2022-09-13"
+    }
+   ],
+   "catatan": {
+    "id": "Ini alat bantu baca. Bunyi draf PJBL dan nasihat hukum tetap menentukan.",
+    "en": "This is a reading aid. The draft contract wording and legal advice prevail.",
+    "zh": "本清单仅供阅读参考，以合同草案文本和法律意见为准。"
+   }
+  },
+  {
+   "id": "uji-tuntas-proyek",
+   "judul": {
+    "id": "Uji tuntas proyek sebelum operasi",
+    "en": "Project due diligence before operation",
+    "zh": "投运前项目尽职调查"
+   },
+   "ringkas": {
+    "id": "Isi tanggal operasi yang ditargetkan untuk melihat kapan tiap pekerjaan sebaiknya dimulai.",
+    "en": "Enter your target operation date to see when each task should start.",
+    "zh": "填入目标投运日期，查看各项工作建议何时启动。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal operasi yang ditargetkan",
+     "en": "Target operation date",
+     "zh": "目标投运日期"
+    },
+    "arah": "mundur"
+   },
+   "butir": [
+    {
+     "k": "ruptl",
+     "teks": {
+      "id": "Pastikan proyek dan lokasinya sesuai daftar RUPTL wilayah itu.",
+      "en": "Check the project and site against the regional RUPTL list.",
+      "zh": "核对项目及选址是否符合该地区RUPTL清单。"
+     },
+     "ket": null,
+     "hari": 1095,
+     "dasar": "saran"
+    },
+    {
+     "k": "sumber-daya",
+     "teks": {
+      "id": "Kumpulkan data sumber daya jangka panjang yang diterima pemberi pinjaman.",
+      "en": "Collect long-term resource data that lenders accept.",
+      "zh": "收集贷款方认可的长期资源数据。"
+     },
+     "ket": {
+      "id": "Panas bumi: pemegang izin sudah selesai eksplorasi dan punya cadangan terbukti (Perpres 112/2022 Pasal 19). Biomassa: amankan pasokan selama PJBL.",
+      "en": "Geothermal: exploration complete and reserves proven (PR 112/2022 Article 19). Biomass: secure fuel for the contract term.",
+      "zh": "地热：许可持有人须完成勘探并有探明储量（第112/2022号总统条例第19条）。生物质：确保合同期燃料供应。"
+     },
+     "hari": 1095,
+     "dasar": "saran"
+    },
+    {
+     "k": "jaringan",
+     "teks": {
+      "id": "Ukur jarak ke gardu induk dan tanyakan jadwal serta sisa kapasitasnya.",
+      "en": "Measure distance to the substation and ask about its schedule and spare capacity.",
+      "zh": "测量至变电站距离，并询问建设进度和剩余容量。"
+     },
+     "ket": {
+      "id": "Rencana transmisi di RUPTL belum berarti jaringan sudah tersedia.",
+      "en": "A transmission plan in the RUPTL does not mean the grid is available.",
+      "zh": "RUPTL中的输电规划不代表电网已经可用。"
+     },
+     "hari": 1095,
+     "dasar": "saran"
+    },
+    {
+     "k": "lahan",
+     "teks": {
+      "id": "Cek status kawasan hutan dan tata ruang sebelum mengunci lokasi.",
+      "en": "Check forest area status and spatial plan before locking the site.",
+      "zh": "锁定场址前，核查林区地位和空间规划。"
+     },
+     "ket": null,
+     "hari": 912,
+     "dasar": "saran"
+    },
+    {
+     "k": "warga",
+     "teks": {
+      "id": "Libatkan warga sejak awal dan buka saluran aduan.",
+      "en": "Engage residents early and open a grievance channel.",
+      "zh": "尽早让当地居民参与，并设立申诉渠道。"
+     },
+     "ket": null,
+     "hari": 912,
+     "dasar": "saran"
+    },
+    {
+     "k": "lingkungan",
+     "teks": {
+      "id": "Tentukan dokumen lingkungan (Amdal atau UKL-UPL) sebelum menyusun jadwal.",
+      "en": "Decide the environmental document (Amdal or UKL-UPL) before scheduling.",
+      "zh": "排定进度前，确定环境文件类型（Amdal或UKL-UPL）。"
+     },
+     "ket": {
+      "id": "PP 22/2021 mewajibkan persetujuan lingkungan sesuai skala dan dampak.",
+      "en": "GR 22/2021 requires environmental approval according to scale and impact.",
+      "zh": "第22/2021号政府条例要求按规模和影响取得环境许可。"
+     },
+     "hari": 912,
+     "dasar": "saran"
+    },
+    {
+     "k": "pengadaan",
+     "teks": {
+      "id": "Pastikan jalur pengadaan dan urus seleksi penyedia PLN lebih awal.",
+      "en": "Confirm the procurement route and apply early for PLN supplier pre-selection.",
+      "zh": "确认采购方式，并尽早办理PLN供应商预选。"
+     },
+     "ket": {
+      "id": "Pemilihan langsung: paling lama 180 hari kalender dari pemasukan dokumen sampai PJBL. Daftar penyedia terseleksi terbit tiap 3 bulan.",
+      "en": "Direct selection: at most 180 calendar days from bid submission to contract. The pre-selected list is issued every 3 months.",
+      "zh": "直接遴选：自递交文件至签约最长180个日历日。预选名单每3个月发布一次。"
+     },
+     "hari": 730,
+     "dasar": "saran"
+    },
+    {
+     "k": "model",
+     "teks": {
+      "id": "Uji ROI, DSCR, dan IRR terhadap COD terlambat, logistik laut, dan biaya modal.",
+      "en": "Stress ROI, DSCR and IRR for late COD, sea logistics and cost of capital.",
+      "zh": "就COD延误、海运和资本成本对ROI、DSCR、IRR做压力测试。"
+     },
+     "ket": null,
+     "hari": 730,
+     "dasar": "saran"
+    },
+    {
+     "k": "insentif",
+     "teks": {
+      "id": "Jangan hitung tax holiday sebelum ada aturan baru.",
+      "en": "Do not count a tax holiday until a new rule exists.",
+      "zh": "新规出台前，不要计入免税期优惠。"
+     },
+     "ket": {
+      "id": "Pengajuan menurut PMK 69/2024 ditutup 31 Desember 2025; per September 2026 penggantinya diberitakan belum terbit.",
+      "en": "Applications under MoF Reg. 69/2024 closed 31 December 2025; as of September 2026 no replacement was reported.",
+      "zh": "依财政部第69/2024号条例的申请已于2025年12月31日截止；截至2026年9月，据报道替代规定尚未发布。"
+     },
+     "hari": 730,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+     "tanggal": "2022-09-13"
+    },
+    {
+     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+     "tanggal": "2025-03-04"
+    },
+    {
+     "nama": "PLN, RUPTL 2025 sampai 2034",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "PP 22/2021 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/161852/pp-no-22-tahun-2021",
+     "tanggal": "2021-02-02"
+    },
+    {
+     "nama": "Diberitakan Suara.com: kebijakan tax holiday berakhir",
+     "url": "https://www.suara.com/bisnis/2026/09/10/103234/kebijakan-tax-holiday-resmi-berakhir",
+     "tanggal": "2026-09-10"
+    }
+   ],
+   "catatan": {
+    "id": "Jarak hari di daftar ini adalah saran perencanaan, bukan tenggat resmi. Sesuaikan dengan jenis dan skala proyek Anda.",
+    "en": "The day offsets here are planning suggestions, not official deadlines. Adjust to your project type and scale.",
+    "zh": "本清单的天数仅为规划建议，并非法定期限。请按项目类型和规模调整。"
+   }
+  }
+ ]
+}

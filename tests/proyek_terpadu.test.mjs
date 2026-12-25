@@ -51,3 +51,38 @@ test('kurasi: baris ganda tidak muncul lagi, PLTS 100 GWp dan panas bumi Jawa Ba
   for (const [id, st] of Object.entries(STATUS_BERITA)) assert.equal(by.get(id).status, st, id);
   for (const id of ['pj_0239', 'pj_0228', 'pj_0235']) assert.equal(by.get(id).status, 'beroperasi', id);
 });
+
+test('kembar tegas: dua sumber digabung; fase, pemilik beda, atau sumber sama tidak', async () => {
+  const { kembarTegas } = await import('../scripts/pipa/proyek_terpadu.mjs');
+  const a = B({ nama: 'Saguling hydro', tek: 'hidro', mw: 701, asal: ['wikipedia'], pemilik: { nama: 'PT. Indonesia Power' } });
+  const b = { ...a, nama: 'Saguling hydroelectric plant', asal: ['gem'], pemilik: { nama: 'PT PLN Indonesia Power' } };
+  assert.ok(kembarTegas(a, b));
+  assert.ok(!kembarTegas(a, { ...b, nama: 'Saguling hydro II' }));
+  assert.ok(!kembarTegas(a, { ...b, mw: 600 }));
+  assert.ok(!kembarTegas(a, { ...b, pemilik: { nama: 'Vale' } }));
+  assert.ok(!kembarTegas(a, { ...b, asal: ['wikipedia'] }));
+  const d = J('public/data/proyek_terpadu.json'), id = new Set(d.baris.map((r) => r.id));
+  assert.ok(d.baris.every((r) => (r.id_kembar || []).every((x) => !id.has(x))));
+});
+
+test("titik proyek tidak jatuh jauh di luar provinsinya; tahap Cisokan tidak dihitung dua kali", async () => {
+  const { batasProvinsi, jarakKeWilayah, BATAS_LUAR_KM } = await import("../scripts/pipa/proyek_terpadu.mjs");
+  const B = batasProvinsi(JSON.parse(readFileSync("public/geo/provinsi.json", "utf8"))), d = J("public/data/proyek_terpadu.json");
+  assert.equal(jarakKeWilayah([5, 5], [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]]), 0);
+  assert.ok(Math.abs(jarakKeWilayah([11, 0], [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]]) - 111.3) < 0.5);
+  const luar = d.baris.filter((r) => r.lat != null && r.presisi !== "provinsi" && B.has(r.prov_kode) && jarakKeWilayah([r.lng, r.lat], B.get(r.prov_kode)) > BATAS_LUAR_KM);
+  assert.deepEqual(luar.map((r) => r.id), []);
+  assert.ok(Array.isArray(d.titik_ditolak));
+  const c = d.baris.filter((r) => /cisokan/i.test(r.nama));
+  assert.equal(c.length, 1); assert.equal(c[0].mw, 1040); assert.equal(c[0].cod_rencana, 2028);
+});
+
+test('titik terkoreksi disalin ke proyek.json sekali, titik sumber tetap tersimpan', async () => {
+  const { samakanTitik } = await import('../scripts/pipa/proyek_terpadu.mjs');
+  const baris = [{ id: 'a', lokasi: { lat: 1, lng: 2, presisi: 'kabupaten' } }, { id: 'b', lokasi: { lat: 5, lng: 6, presisi: 'titik_persis' } }];
+  const d = { titik_ditolak: [{ id: 'a' }], baris: [{ id: 'a', lat: -3, lng: 120, presisi: 'provinsi' }, { id: 'b', lat: 9, lng: 9, presisi: 'provinsi' }] };
+  assert.equal(samakanTitik(baris, d), 1);
+  assert.equal(samakanTitik(baris, d), 0);
+  assert.deepEqual(baris[0].lokasi, { lat: -3, lng: 120, presisi: 'provinsi', titik_asli: { lat: 1, lng: 2, presisi: 'kabupaten' } });
+  assert.equal(baris[1].lokasi.lat, 5);
+});

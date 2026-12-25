@@ -25,7 +25,7 @@ test("sematan: tamu tanpa sesi boleh, bisa dibingkai, atribusi + tautan balik, n
 });
 
 test("sematan: id tak dikenal, jenis liar, metode tulis = 404 seragam", async () => {
-  for (const p of ["/sematan/organisasi/tidak-ada-xyz", "/sematan/rahasia/x", "/sematan/organisasi/a%3Cb", "/sematan/", "/sematan/organisasi/" + org.id + "/x"]) assert.equal((await ambil(p)).status, 404, p);
+  for (const p of ["/sematan/organisasi/tidak-ada-xyz", "/sematan/rahasia/x", "/sematan/orang/" + JSON.parse(readFileSync(new URL("data/orang.json", PUB))).baris[0].id, "/sematan/organisasi/a%3Cb", "/sematan/", "/sematan/organisasi/" + org.id + "/x"]) assert.equal((await ambil(p)).status, 404, p);
   const r = await worker.fetch(new Request("https://uji.example/sematan/organisasi/" + org.id, { method: "POST" }), env);
   assert.equal(r.status, 404);
 });

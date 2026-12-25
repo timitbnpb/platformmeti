@@ -116,11 +116,26 @@ Empat golongan, saling lepas. Kolom Infra: **A** = aset statik + potret JSON (ta
 | `/potensi` | Seberapa jauh realisasi dari potensi dan RUED? | Wilayah | JM-Q01 | F2 |
 | `/kesiapan` | Provinsi mana paling siap investasi? | Wilayah | JM-Q02 | F3 |
 | `/manfaat` | Apa dampak emisi, kerja, devisa? | Proyek, Wilayah | JM-Q10, Q11 | F2 |
-| `/asean` | Di mana posisi Indonesia? | Wilayah (negara) | JM-Q14 | F2 |
+| `/banding?tab=asean` | Di mana posisi Indonesia? | Wilayah (negara) | JM-Q14 | F2 |
 | `/bumn` | Bagaimana posisi BUMN energi? | Organisasi | F03 | F2 |
 | `/data-center`, `/desa` | Tema lintas program | Program, Proyek | F04, F05 | F2 |
 
 Rotasi jabatan (Q07) dan isu sosial (Q13) bukan halaman: keduanya laci di profil Organisasi/Orang dan Proyek, plus notifikasi.
+
+#### Halaman yang digabung (E-06, 24 Des 2026)
+
+Dua halaman yang menjawab satu keluarga pertanyaan menjadi satu halaman bertab (`public/<induk>_halaman.js` + `inti/tab_halaman.js`). Alamat lama 301 (`ALIH_GABUNG` di `src/worker.js`); query dan jangkar lama terbawa. Panel tamu dimuat saat tabnya pertama dibuka.
+
+| Induk | Tab | Alamat lama |
+| --- | --- | --- |
+| `/indeks` | `keyakinan` | `/indeks-keyakinan` |
+| `/banding` | `asean` | `/asean` |
+| `/data` | `lembar`, `rekonsiliasi` | `/lembar`, `/rekonsiliasi` |
+| `/perizinan` | `izin` | `/izin-kontrak` |
+| `/sektor` | `kuadran` (`?id=` lama menjadi `?pemain=`) | `/kuadran` |
+| `/teknologi` | `pelacak` | `/pelacak` (`?tek=` yang punya modul tetap ke modulnya) |
+
+`/kredit-foto` tidak digabung: kredit lisensi, bukan keluarga halaman lain.
 
 ### 3.4 Terbitan dan rujukan
 | Rute | Fungsi | Infra |

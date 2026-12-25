@@ -12,7 +12,7 @@ export const PENAFIAN = T(
   "This guide is a general summary to help you ask the right questions. It is not legal, tax or financial advice; rules and procedures change. Always check the official text and confirm with PLN, the provincial energy office or a professional adviser before deciding.");
 
 export const PANDUAN = [
-  { id: "plts-rumah", ikon: "laptop", audiens: T("Rumah tangga", "Households"),
+  { id: "plts-rumah", ikon: "beranda", audiens: T("Rumah tangga", "Households"),
     judul: T("Memasang PLTS atap di rumah", "Installing rooftop solar at home"),
     ringkas: T("Dari menghitung kebutuhan sampai pengajuan ke PLN, dengan aturan terbaru: tanpa ekspor-impor dan dengan kuota.", "From sizing to applying with PLN, under the newest rules: no export-import and with quotas."),
     durasi: T("Perkiraan: beberapa minggu sampai beberapa bulan, tergantung kuota dan antrean PLN setempat", "Estimate: a few weeks to a few months, depending on quota and local PLN queue"),
@@ -70,7 +70,7 @@ export const PANDUAN = [
     faq: [{ q: T("Siapa yang merawat setelah selesai?", "Who maintains it afterwards?"), a: T("Pelajaran dari kasus desa: sistem yang tidak punya petugas dan dana perawatan paling sering mati. Tulis penanggung jawab dalam kontrak.", "Lesson from village cases: systems with no caretaker or upkeep budget die most often. Write the owner into the contract.") }],
     sumber: [BPK_2_2024, PLN_DAFTAR] },
 
-  { id: "plts-ibadah", ikon: "denah", audiens: T("Pesantren dan rumah ibadah", "Islamic boarding schools and places of worship"),
+  { id: "plts-ibadah", ikon: "gedung", audiens: T("Pesantren dan rumah ibadah", "Islamic boarding schools and places of worship"),
     judul: T("PLTS atap untuk pesantren dan rumah ibadah", "Rooftop solar for pesantren and places of worship"),
     ringkas: T("Atap luas dan pemakaian yang teratur; pendanaan sering dari dana sosial dan CSR, dengan pengelola yang jelas.", "Large roofs and regular use; funding often from social funds and CSR, with a clear manager."),
     durasi: T("Perkiraan: 3 sampai 9 bulan", "Estimate: 3 to 9 months"),
@@ -87,7 +87,7 @@ export const PANDUAN = [
     faq: [{ q: T("Apakah boleh memakai dana sosial?", "May social funds be used?"), a: T("Itu kebijakan pengelola dana dan pemuka agama setempat; tanyakan sebelum menyusun anggaran.", "That is for the fund managers and local religious leaders to decide; ask before drawing up a budget.") }],
     sumber: [BPK_2_2024, PLN_DAFTAR] },
 
-  { id: "izin-ipp", ikon: "kunci", audiens: T("Pengembang pembangkit (IPP)", "Power developers (IPP)"),
+  { id: "izin-ipp", ikon: "koper", audiens: T("Pengembang pembangkit (IPP)", "Power developers (IPP)"),
     judul: T("Mengurus izin pembangkit EBT untuk dijual ke PLN (IPP)", "Permitting a renewable plant to sell to PLN (IPP)"),
     ringkas: T("Urutan umum dari lokasi, izin berusaha, lingkungan, sampai kontrak jual beli dan SLO. Rujuk halaman Izin dan kontrak serta Perizinan.", "The usual order from site to business permit, environment, power purchase agreement and SLO. See the Permits and contracts and Permitting pages."),
     durasi: T("Lama proses AMDAL ke COD dibaca dari data proyek di halaman Izin dan kontrak", "AMDAL-to-COD lead time is read from project data on the Permits and contracts page"),
@@ -102,7 +102,7 @@ export const PANDUAN = [
     ],
     dokumen: [T("Akta perusahaan dan NIB", "Company deed and NIB"), T("Studi kelayakan dan studi interkoneksi", "Feasibility and interconnection studies"), T("Dokumen lingkungan (UKL-UPL/AMDAL)", "Environmental documents (UKL-UPL/AMDAL)"), T("Bukti penguasaan lahan", "Proof of land rights"), T("Draf PJBL dan rencana pembiayaan", "Draft PPA and financing plan")],
     regulasi: ["pp-28-2025", "permen-esdm-7-2026", "permen-esdm-11-2021", "permen-esdm-5-2025", "perpres-112-2022", "uu-30-2009"], org: ["l_7278e0528a", "l_11621e2b6c", "su_ed074ff5", "l_05301f48a5"], istilah: ["ipp", "ppa", "ruptl", "nib", "ukl-upl", "amdal", "slo", "take-or-pay"],
-    halaman: [{ href: "/izin-kontrak", ikon: "palu", label: T("Izin dan kontrak listrik", "Power permits and contracts") }, { href: "/perizinan", ikon: "lencana", label: T("Indeks perizinan provinsi", "Provincial permitting index") }, { href: "/regulasi", ikon: "regulasi", label: T("Basis data regulasi", "Regulation database") }],
+    halaman: [{ href: "/perizinan?tab=izin", ikon: "palu", label: T("Izin dan kontrak listrik", "Power permits and contracts") }, { href: "/perizinan", ikon: "lencana", label: T("Indeks perizinan provinsi", "Provincial permitting index") }, { href: "/regulasi", ikon: "regulasi", label: T("Basis data regulasi", "Regulation database") }],
     faq: [{ q: T("Berapa lama prosesnya?", "How long does it take?"), a: T("Tidak ada angka tunggal. Halaman Izin dan kontrak menghitung selisih tanggal AMDAL ke COD dari proyek yang datanya tersedia; baca di sana beserta jumlah sampelnya.", "There is no single number. The Permits and contracts page computes the AMDAL-to-COD gap from projects with data; read it there with its sample size.") }],
     sumber: [
       R("UU 30/2009 tentang Ketenagalistrikan", "JDIH BPK", "https://peraturan.bpk.go.id/Details/38767", "resmi"),

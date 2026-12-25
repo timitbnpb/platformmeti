@@ -14,25 +14,25 @@ function tabelWilayah() {
   const el = document.getElementById("sur-b-w"); if (!el) return;
   const prov = new Map((X.atlas?.baris || []).map((b) => [b.kode, b.provinsi]));
   tabel(el, { satuan: "sur.u.prov", per: 8, urutAwal: 1, menurun: true, kolom: [
-    { label: t("sur.c.provinsi"), v: (w) => w.nama, f: (w) => `<span class="sur-baris">${ikon("lokasi", 16)}<b>${esc(prov.get(w.kode_prov) || w.nama)}</b></span>` },
+    { label: t("sur.c.provinsi"), v: (w) => w.nama, f: (w) => `<span class="jm-md-baris">${ikon("lokasi", 16)}<b>${esc(prov.get(w.kode_prov) || w.nama)}</b></span>` },
     { label: t("sur.c.sd_hipotetik"), num: true, v: (w) => w.sd_hipotetik_ton ?? -1, f: (w) => (w.sd_hipotetik_ton ? `${esc(t("sur.lebih"))} ${esc(ton(w.sd_hipotetik_ton))}` : esc(t("sur.tak_ada_angka"))) },
-    { label: t("sur.c.spesifikasi"), v: (w) => (w.memenuhi_spesifikasi ? 1 : 0), f: (w) => (w.memenuhi_spesifikasi ? chip("sur-st-ok", ikon("info", 14), t("sur.memenuhi")) : "-") },
+    { label: t("sur.c.spesifikasi"), v: (w) => (w.memenuhi_spesifikasi ? 1 : 0), f: (w) => (w.memenuhi_spesifikasi ? chip("jm-md-st-ok", ikon("info", 14), t("sur.memenuhi")) : "-") },
     { label: t("sur.c.catatan"), v: (w) => L(w.catatan), f: (w) => `<span class="rg3-teks">${esc(L(w.catatan) || "-")}</span>` },
     { label: t("sur.c.bukti"), v: (w) => w.tingkat_bukti, f: (w) => buktiSy(w) },
   ], baris: B().wilayah });
 }
 function hilir() {
   const el = document.getElementById("sur-b-h"); if (!el) return;
-  el.innerHTML = `<div class="rg3-kisi">${B().hilir.map((h) => `<div class="rg3-kartu sur-ubin"><div class="rg3-k-kep">${ikon("pabrik", 22)}<b>${h.org_id ? namaOrg(h.org_id, L(h.nama)) : esc(L(h.nama))}</b></div>
+  el.innerHTML = `<div class="rg3-kisi">${B().hilir.map((h) => `<div class="rg3-kartu jm-md-ubin"><div class="rg3-k-kep">${ikon("pabrik", 22)}<b>${h.org_id ? namaOrg(h.org_id, L(h.nama)) : esc(L(h.nama))}</b></div>
     <p class="sur-angka"><b>US$ ${esc(num(h.nilai_usd_miliar, 1))}</b><span>${esc(t("sur.u.miliar_usd"))}</span></p>
-    <p class="jm-bantu">${esc(L(h.catatan))}</p><span class="rg3-ab">${chip("sur-st-" + (h.status === "rencana" ? "info" : "warn"), "", t("sur.st." + h.status))}${buktiSy(h)}</span></div>`).join("")}</div>`;
+    <p class="jm-bantu">${esc(L(h.catatan))}</p><span class="rg3-ab">${chip("jm-md-st-" + (h.status === "rencana" ? "info" : "warn"), "", t("sur.st." + h.status))}${buktiSy(h)}</span></div>`).join("")}</div>`;
 }
 export async function mulai(el) {
   await muat(["atlas", "org"]);
   const b = B(), p = b.produksi;
   el.innerHTML = [
     ex({ id: "sur-b-cad", ikon: "grafik", topik: t("sur.b.ey.cad"), judulHtml: esc(t("sur.b.j.cad")), subHtml: esc(t("sur.b.s.cad")),
-      isiHtml: `<div id="sur-b-g" class="ih-bagan"></div><div class="rg3-kisi"><div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(t("sur.b.produksi", { th: p.tahun }))}</span><p class="sur-angka"><b>${esc(num(p.ton / 1e6, 1))}</b><span>${esc(t("sur.u.juta_t"))}</span></p><span class="rg3-ab">${buktiSy(p)}</span></div></div>${catatan("sur.b.n.cad")}`,
+      isiHtml: `<div id="sur-b-g" class="ih-bagan"></div><div class="rg3-kisi"><div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(t("sur.b.produksi", { th: p.tahun }))}</span><p class="sur-angka"><b>${esc(num(p.ton / 1e6, 1))}</b><span>${esc(t("sur.u.juta_t"))}</span></p><span class="rg3-ab">${buktiSy(p)}</span></div></div>${catatan("sur.b.n.cad")}`,
       kakiHtml: kakiSy(b.nasional.map((r) => r.sumber_id).concat(p.sumber_id)) }),
     ex({ id: "sur-b-wil", ikon: "peta", topik: t("sur.b.ey.wil"), judulHtml: esc(t("sur.b.j.wil", { n: num(b.wilayah.length) })), subHtml: esc(t("sur.b.s.wil")), isiHtml: `<div id="sur-b-w"></div>${catatan("sur.b.n.wil")}`, kakiHtml: kakiSy(b.wilayah.map((w) => w.sumber_id)) }),
     ex({ id: "sur-b-hil", ikon: "pabrik", topik: t("sur.b.ey.hil"), judulHtml: esc(t("sur.b.j.hil")), subHtml: esc(t("sur.b.s.hil")), isiHtml: `<div id="sur-b-h"></div><p class="jm-bantu"><a href="${esc(bukaTab("rantai"))}" data-pindah="rantai">${esc(t("sur.b.ke_rantai"))}</a></p>`, kakiHtml: kakiSy(b.hilir.map((h) => h.sumber_id)) }),

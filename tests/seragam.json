@@ -1,0 +1,13 @@
+{
+  "catatan": "Utang keseragaman CSS. batas = jumlah saat dicatat, hanya boleh turun. cakupan: luar-inti = public/**/*.css tanpa public/inti, semua = tanpa tema.css.",
+  "aturan": [
+    { "id": "SR-001", "judul": "Aturan kartu di luar inti", "cakupan": "luar-inti", "jenis": "selektor", "pola": "\\.[\\w-]*(kartu|card)(?![a-z])", "batas": 275 },
+    { "id": "SR-002", "judul": "Aturan tombol di luar inti", "cakupan": "luar-inti", "jenis": "selektor", "pola": "\\.[\\w-]*(tombol|btn)(?![a-z])|\\.[\\w-]+-tb(?![\\w])", "batas": 225 },
+    { "id": "SR-003", "judul": "Aturan tab di luar inti", "cakupan": "luar-inti", "jenis": "selektor", "pola": "\\.[\\w-]*-tab(?![a-z])|\\[role=\"?tab", "batas": 125 },
+    { "id": "SR-004", "judul": "Aturan pil di luar inti", "cakupan": "luar-inti", "jenis": "selektor", "pola": "\\.[\\w-]*(pil|chip)(?![a-z])", "batas": 588 },
+    { "id": "SR-005", "judul": "Warna literal di luar tema.css (rgb, hsl, nama)", "cakupan": "semua", "jenis": "isi", "pola": "\\b(rgba?|hsla?)\\(|:\\s*(white|black|red|green|blue|gray|grey)\\b", "batas": 127 },
+    { "id": "SR-006", "judul": "Token hex: hex hanya di tema.css", "cakupan": "semua", "jenis": "isi", "pola": ":[^;{}]*#[0-9a-fA-F]{3,8}\\b", "batas": 4 },
+    { "id": "SR-007", "judul": "font-size literal (pakai --t-*)", "cakupan": "semua", "jenis": "isi", "pola": "font(-size)?\\s*:[^;{}]*?\\d(\\.\\d+)?(px|rem|em)\\b", "batas": 4 },
+    { "id": "SR-008", "judul": "Breakpoint di luar daftar baku (480, 600, 640, 768, 900, 1000, 1100, 1200)", "cakupan": "semua", "jenis": "isi", "pola": "(max-width:\\s*(?!(479|599|639|767|899|999|1099|1199)px)\\d+px|min-width:\\s*(?!(480|600|640|768|900|1000|1100|1200)px)\\d+px)(?=\\)[^{;]*\\{)", "batas": 489 }
+  ]
+}

@@ -1,7 +1,7 @@
 /* /baru (G45-1504) dan pengelolaan catatan rilis di /admin (G45-1505). Hanya token tema. */
 .br2-isi{display:grid;gap:var(--gap);min-width:0}
 .br2-isi>*{min-width:0}
-.br2-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.br2-bar{display:flex;margin-bottom:16px;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 .br2-seg{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .br2-seg>button{min-height:var(--target);padding:0 16px}
 .br2-seg>button b{font-variant-numeric:tabular-nums}

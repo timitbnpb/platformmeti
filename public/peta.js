@@ -1,6 +1,7 @@
 /* /peta: peta nasional terpadu. Satu peta MapLibre, lapisan dinyalakan dari panel geser (inti/panel_geser.js), dimuat malas saat dinyalakan.
    Indeks lapisan = /data/peta_lapisan.json; adapter, legenda, dan pop-up = peta_lapis.js. Keadaan (lapisan, saringan, tampilan) ada di URL.
    INP: klik lapisan menyalakan chrome seketika, muat data + gambar peta menyusul lewat nanti(). */
+import { agregat } from "/inti/agregat_proyek.js";
 import { t, ada } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, debounce } from "/inti/umum.js";
@@ -256,10 +257,10 @@ function gambarPanel() {
 }
 function gambarKepala() {
   const tp = L.get("proyek_terpadu"), rows = tp && tp.semua ? tp.semua.filter((r) => (!S.tek || r.tek === S.tek) && (!S.st || r.status === S.st)) : null;
-  const nOn = [...S.on].filter((id) => L.get(id).status === "siap").length;
+  const nOn = [...S.on].filter((id) => L.get(id).status === "siap").length, ag = rows && agregat(rows);
   khUbin("pnAngka", [
-    { ikon: "proyek", nilai: rows ? N(rows.length) : "-", label: t("pn2.kh.proyek") },
-    { ikon: "petir", nilai: rows ? N(rows.reduce((s, r) => s + (r.mw || 0), 0) / 1000, 1) : "-", satuan: "GW", label: t("pn2.kh.mw") },
+    { ikon: "proyek", nilai: ag ? N(ag.jumlah) : "-", label: t("pn2.kh.proyek") },
+    { ikon: "petir", nilai: ag ? N(ag.mw / 1000, 1) : "-", satuan: "GW", label: t("pn2.kh.mw") },
     { ikon: "peta", nilai: N(nOn), satuan: t("pn2.kh.dari", { m: N(ADA().length) }), label: t("pn2.kh.lapisan") },
     { ikon: "wilayah", nilai: rows ? N(new Set(rows.map((r) => r.prov_kode).filter(Boolean)).size) : "-", satuan: t("pn2.kh.dari", { m: N(Object.keys(PROV).length) }), label: t("pn2.kh.provinsi") },
   ]);
@@ -273,8 +274,8 @@ function kerangka() {
   const cTek = {}, cSt = {}; for (const r of rows) { cTek[r.tek] = (cTek[r.tek] || 0) + 1; cSt[r.status] = (cSt[r.status] || 0) + 1; }
   const saring = `<div class="jm-saring pn-saring" id="pnSaring" role="group" aria-label="${esc(t("pn2.saring"))}">
     <div class="pn-cari">${cariHtml({ id: "pnQ", label: t("pn2.cari"), placeholder: t("pn2.cari.ph") })}<ul class="pn-hasil" id="pnHasil" role="listbox" aria-label="${esc(t("pn2.cari"))}" hidden></ul></div>
-    ${pilihHtml({ id: "pnTek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pt2.semua.tek")], ...TEK.filter((k) => cTek[k]).map((k) => [k, labTek(k), IKON_ADA.has(k) && k !== "batubara" ? "tek:" + k : "", cTek[k]])], nilai: S.tek })}
-    ${pilihHtml({ id: "pnSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("pt2.semua.st")], ...ST.filter((k) => cSt[k]).map((k) => [k, t("pj.st." + k), k === "ditunda" ? "jam" : "st:" + k, cSt[k]])], nilai: S.st })}
+    ${pilihHtml({ id: "pnTek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pj.f.tek")], ...TEK.filter((k) => cTek[k]).map((k) => [k, labTek(k), IKON_ADA.has(k) && k !== "batubara" ? "tek:" + k : "", cTek[k]])], nilai: S.tek })}
+    ${pilihHtml({ id: "pnSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("pj.f.status")], ...ST.filter((k) => cSt[k]).map((k) => [k, t("pj.st." + k), k === "ditunda" ? "jam" : "st:" + k, cSt[k]])], nilai: S.st })}
     ${hapusHtml({ id: "pnHapus", label: t("pt2.f.hapus") })}</div>`;
   const bagi = `<button type="button" class="jm-aksi-b" id="pnBagi" aria-label="${esc(t("pn2.bagi"))}" title="${esc(t("pn2.bagi"))}">${ikon("bagikan", 24)}</button>`;
   const sumber = sumberHtml(`${[...new Set(IDX.lapisan.map((d) => "pn2.a." + (d.id === "gardu" ? "transmisi" : d.id)).filter(ada))].map((k) => esc(t(k))).join("<br>")}<br>${esc(t("pn2.a.dasar"))}`);

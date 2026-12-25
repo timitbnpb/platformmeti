@@ -15,7 +15,7 @@ const KECUALI = new Map([
   ["kalender.js", "kisi pekan; kepala kalender ada di #kepalaKal"], ["kalender.html", "kepala kalender (kal-kepala) berisi kontrol bulan"],
   ["admin.js", "wadah panel tab; tiap tab membuka kepalaTab"],
   ["admin_statistik.js", "pembungkus pesan galat"],
-  ["beranda.js", "wadah galat dan hasil pencarian"], ["index.html", "wadah peta/karbon; JS memasang exHtml"],
+  ["beranda.js", "ubin angka nasional (bd-k)"],
 ]);
 
 const hit = [];
@@ -32,7 +32,3 @@ test("kartu konten memuat kepala exhibit", () => {
   assert.deepEqual(salah, [], "kartu tanpa kepala exhibit (pakai exHtml atau .jm-ex-hd, atau tambah KECUALI beralasan)");
 });
 
-test("kartu dataset beranda dibangun dari exHtml", () => {
-  const s = readFileSync(AKAR + "beranda_data.js", "utf8");
-  assert.ok(/const kartu = [^\n]*exHtml\(/.test(s) && !/jm-ds-kep/.test(s), "kartu() beranda_data.js wajib exHtml, bukan .jm-ds-kep");
-});

@@ -8,12 +8,15 @@ export function tabAdmin(peran, g4) {
   const ad = (...x) => (adm ? x : []);
   const st = (...x) => (STAF.includes(peran) ? x : []), untuk = (boleh, ...x) => (boleh.includes(peran) ? x : []);
   return [
+    // Kelompok meniru pusat admin Sistem Pabrik: perlu tindakan dulu, lalu orang, organisasi, isi situs, data, komunikasi, pemantauan.
     ...ad(["hariini", "adm.hi.tab", "lonceng", "hariini"], ["kotak", "kt.tab", "daftar", "hariini"]),
-    ...ad(["persetujuan", "pd.tab", "daftar", "anggota"], ["akun", "admin.tab.akun", "orang", "anggota"]), ...st(["anggota", "adm.anggota.tab", "daftar", "anggota"]),
-    ...ad(["kta", "adm.kta.tab", "kartu", "anggota"], ["metiwilayah", "adm.mw.tab", "wilayah", "anggota"], ["portal", "ap.tab", "centang", "anggota"], ["kiriman", "akr.tab", "daftar", "anggota"], ["surel", "sm.ad.tab", "surel", "anggota"], ["keamanan", "kam.tab", "kunci", "anggota"], ["klub", "akb.tab", "petir", "anggota"]), ...untuk(g4.perkenalan, ["perkenalan", "apk.tab", "sambung", "anggota"]),
+    ...ad(["persetujuan", "pd.tab", "centang", "anggota"], ["akun", "admin.tab.akun", "orang", "anggota"]), ...st(["anggota", "adm.anggota.tab", "direktori", "anggota"]),
+    ...ad(["kta", "adm.kta.tab", "kartu", "anggota"], ["iuran", "ii.a.j", "kalender", "anggota"], ["sertifikat", "dang.a.j", "medali", "anggota"], ["pokja", "apk2.tab", "sambung", "organisasi"], ["kas", "aks.tab", "transaksi", "organisasi"]), ...untuk(g4.keanggotaan, ["keanggotaan", "kgt.tab", "grafik", "anggota"]), ...ad(["surel", "sm.ad.tab", "surel", "anggota"], ["keamanan", "kam.tab", "kunci", "anggota"]),
+    ...ad(["suara", "asv.tab", "survei", "organisasi"], ["metiwilayah", "adm.mw.tab", "wilayah", "organisasi"], ["portal", "ap.tab", "gedung", "organisasi"], ["halaman", "ahl.tab", "ubah", "organisasi"], ["klub", "akb.tab", "petir", "organisasi"]), ...untuk(g4.perkenalan, ["perkenalan", "apk.tab", "sambung", "organisasi"]),
+    ...ad(["setoran", "ast.tab", "unggah", "data"]), ...st(["koreksi", "admin.tab.koreksi", "ubah", "data"]), ...ad(["kiriman", "akr.tab", "kamera", "data"]), ...untuk(g4.macet, ["macet", "amc.tab", "peringatan", "data"]), ...st(["kesehatan", "admin.tab.kesehatan", "perisai", "data"], ["kesegaran", "kes.tab", "jam", "data"]),
     ...ad(["beranda", "admin.tab.beranda", "beranda", "konten"], ["pustaka", "adm.pu.tab", "unduh", "konten"]), ...st(["agenda", "adm.agenda.tab", "kalender", "konten"]),
-    ...ad(["event", "adm.event.tab", "kalender-bintang", "konten"], ["sosmed", "adm.so.tab", "tautan", "konten"], ["konsultasi", "kf.ad.tab", "palu", "konten"], ["metiberita", "adm.bm.tab", "berita", "konten"], ["dokpustaka", "adm.dp.tab", "buku", "konten"], ["rilis", "ari.tab", "bintang", "konten"]),
-    ...st(["koreksi", "admin.tab.koreksi", "ubah", "data"]), ...untuk(g4.macet, ["macet", "amc.tab", "peringatan", "data"]), ...ad(["jejak", "admin.tab.jejak", "jejak", "data"]), ...st(["kesehatan", "admin.tab.kesehatan", "centang", "data"], ["kesegaran", "kes.tab", "jam", "data"]),
-    ...ad(["pesan", "admin.tab.pesan", "info", "komunikasi"], ["langganan", "admin.tab.langganan", "berita", "komunikasi"], ["statistik", "admin.tab.statistik", "analisis", "analitik"]), ...untuk(g4.keanggotaan, ["keanggotaan", "kgt.tab", "kartu", "analitik"]),
+    ...ad(["event", "adm.event.tab", "kalender-bintang", "konten"], ["eventusul", "aeu.tab", "tiket", "konten"], ["metiberita", "adm.bm.tab", "berita", "konten"], ["dokpustaka", "adm.dp.tab", "buku", "konten"], ["sosmed", "adm.so.tab", "tautan", "konten"], ["rilis", "ari.tab", "bintang", "konten"]),
+    ...ad(["pengumuman", "apn.tab", "siaran", "komunikasi"], ["saran", "asr.tab", "kutip", "komunikasi"], ["pesan", "admin.tab.pesan", "info", "komunikasi"], ["surat", "asu.tab", "surel", "komunikasi"], ["diskusi", "adk.tab", "diskusi", "komunikasi"], ["konsultasi", "kf.ad.tab", "palu", "komunikasi"], ["langganan", "admin.tab.langganan", "berita", "komunikasi"]),
+    ...ad(["trafik", "atr.tab", "globe", "analitik"], ["statistik", "admin.tab.statistik", "analisis", "analitik"], ["jejak", "admin.tab.jejak", "jejak", "analitik"], ["lapis", "lap.tab", "perisai", "analitik"]),
   ];
 }

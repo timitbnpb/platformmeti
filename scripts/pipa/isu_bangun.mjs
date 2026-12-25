@@ -66,9 +66,9 @@ export function turunan({ prov, desa, rued, besar, risiko, psel, proyekAda, regA
     const reg = b.perda_id && regAda.has(b.perda_id) ? [b.perda_id] : [];
     out.push({
       id: 'rued-tertinggal-' + b.kode, tema: 'rued', status: 'aktif', bukti: 'kajian', wilayah: [b.kode],
-      judul: `Pangsa kapasitas EBT ${b.provinsi} di bawah angka target bauran RUED`,
-      ringkas: `Perda RUED ${b.provinsi} (${b.perda}) menargetkan bauran EBT ${koma(b.target_2025_persen)}% pada 2025, sedangkan pangsa kapasitas terpasang EBT ${b.realisasi_tahun} baru ${koma(b.realisasi_persen)}% (rasio ${b.rasio_persen}% dari target). Ukuran target (bauran energi primer) dan realisasi (kapasitas) berbeda, sehingga penilaian berstatus Hipotesis.`,
-      linimasa: [{ t: String(b.realisasi_tahun), p: `Realisasi pangsa kapasitas EBT ${koma(b.realisasi_persen)}% (${b.ebt_mw} dari ${b.total_mw} MW).`, s: 0 }],
+      judul: `Pangsa kapasitas energi terbarukan ${b.provinsi} di bawah angka target bauran RUED`,
+      ringkas: `Perda RUED ${b.provinsi} (${b.perda}) menargetkan bauran energi terbarukan ${koma(b.target_2025_persen)}% pada 2025, sedangkan pangsa kapasitas terpasang EBT ${b.realisasi_tahun} baru ${koma(b.realisasi_persen)}% (rasio ${b.rasio_persen}% dari target). Ukuran target (bauran energi primer) dan realisasi (kapasitas) berbeda, sehingga penilaian berstatus Hipotesis.`,
+      linimasa: [{ t: String(b.realisasi_tahun), p: `Realisasi pangsa kapasitas energi terbarukan ${koma(b.realisasi_persen)}% (${b.ebt_mw} dari ${b.total_mw} MW).`, s: 0 }],
       pihak: [], regulasi: reg, sumber: [{ j: `Perda RUED ${b.provinsi} ${b.perda}`, p: 'peraturan.bpk.go.id', u: b.sumber_url, t: b.tanggal_periksa }, ...(b.realisasi_sumber_url ? [{ j: 'Statistik Ketenagalistrikan 2024', p: 'Kementerian ESDM', u: b.realisasi_sumber_url, t: null }] : [])],
     });
   }
@@ -80,7 +80,7 @@ export function turunan({ prov, desa, rued, besar, risiko, psel, proyekAda, regA
     const S = [...sum.values()], idx = new Map(S.map((s, n) => [s.u, n]));
     out.push({
       id: 'proyek-henti-' + k, tema: 'proyek', status: 'aktif', bukti: ar.every((b) => b.bukti === 'resmi') ? 'resmi' : 'media', wilayah: [k],
-      judul: `Proyek EBT berhenti atau mundur dari jadwal di ${nama.get(k)}`,
+      judul: `Proyek energi terbarukan berhenti atau mundur dari jadwal di ${nama.get(k)}`,
       ringkas: `${ar.length} proyek di ${nama.get(k)} (${Math.round(ar.reduce((s, b) => s + (b.mw || 0), 0))} MW) tercatat berhenti, batal, atau lewat target operasi komersial: ${ar.slice(0, 4).map((b) => b.nama).join('; ')}${ar.length > 4 ? ' dan lainnya' : ''}.`,
       linimasa: ar.map((b) => ({ t: String(b.tanggal || b.tahun || b.cod), p: `${b.nama}: ${b.jenis === 'mundur' ? 'mundur dari target COD' : b.jenis} (status asli ${b.status_asli || '-'})`, s: idx.get(b.sumber_url) })).filter((e) => e.t && e.t !== 'undefined'),
       pihak: [], regulasi: [], proyek: ar.map((b) => b.id).filter((id) => proyekAda.has(id)), sumber: S,
@@ -92,7 +92,7 @@ export function turunan({ prov, desa, rued, besar, risiko, psel, proyekAda, regA
   for (const [k, ar] of rPer) {
     out.push({
       id: 'risiko-sosial-lingkungan-' + k, tema: 'lingkungan', status: 'aktif', bukti: 'kajian', wilayah: [k],
-      judul: `Proyek EBT berisiko sosial-lingkungan sangat tinggi di ${nama.get(k)}`,
+      judul: `Proyek energi terbarukan berisiko sosial-lingkungan sangat tinggi di ${nama.get(k)}`,
       ringkas: `${ar.length} proyek di ${nama.get(k)} mendapat skor risiko 65 atau lebih (kelas sangat tinggi) dari tumpang tindih dengan kawasan hutan, gambut, wilayah adat, dan bahaya bencana: ${ar.slice(0, 3).map((b) => `${b.nama} (${b.skor})`).join('; ')}. Skor berbobot Hipotesis dan titik berpresisi kabupaten dapat meleset.`,
       linimasa: [], pihak: [], regulasi: [], proyek: ar.map((b) => b.id).filter((id) => proyekAda.has(id)),
       sumber: [{ j: 'Peta risiko sosial dan lingkungan proyek', p: 'Platform Jaringan METI (olahan dari KLHK/GFW, LandMark, InaRISK)', u: 'https://platformmeti.timitbnpb.workers.dev/risiko', t: risiko.tanggal_ambil }],

@@ -1,11 +1,11 @@
 /* /data: portal data terbuka. Katalog /data/katalog_data.json (scripts/pipa/katalog_data.mjs): judul, deskripsi, baris, sumber, tanggal,
    lisensi, halaman pemakai; unduh JSON langsung, CSV dikonversi di klien untuk larik datar; sitasi. Teks di kamus i18n (awalan kdt.). */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, hantuHtml, ikon, debounce } from "/inti/umum.js";
 import { muatData, tampilGalat, ubinHtml } from "/analisis.js";
 import { t, bahasa, tanggal } from "/i18n.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { kabar, unduhBlob } from "/inti/aksi_ex.js";
+import { perLayar } from "/inti/paginasi.js";
 import { muatTeks, L, num, seksi, catatan, narasi, tabel, saatBahasa } from "/info_kerangka.js";
 import { keCsv, barisDari, bahanSitasi } from "/data_unduh.js";
 import { kesegaranBagian, riwayatBagian } from "/data_kesegaran.js";
@@ -38,10 +38,19 @@ const sarHtml = () => {
 };
 
 const chip = (h) => `<a href="/${esc(h)}">${esc("/" + h)}</a>`;
+/* analisis Ruang Analisis yang membaca berkas ini (B50), dari katalog analisisnya sendiri */
+let AN = new Map();
+const anHtml = (b) => (AN.has(b.berkas) ? `<details class="kdt-an"><summary>${esc(t("tp.data.analisis", { n: num(AN.get(b.berkas).length) }))}</summary><ul>${AN.get(b.berkas).map((a) => `<li><a href="/ruang-analisis?a=${encodeURIComponent(a.id)}">${esc(L(a.judul))}</a></li>`).join("")}</ul></details>` : "");
+async function muatAnalisis() {
+  const { katalog: semua } = await import("/inti/analisis_kartu.js");
+  for (const a of await semua()) for (const f of a.sumber) AN.set(f, [...(AN.get(f) || []), a]);
+  if (AN.size) isiTabel();
+}
 function halHtml(b) {
+  if (!b.halaman.length && AN.has(b.berkas)) return anHtml(b);
   if (!b.halaman.length) return `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_halaman"))}">-</span>`;
   const lebih = b.halaman.length > 4 ? `<span class="jm-bantu">+${num(b.halaman.length - 4)}</span>` : "";
-  return `<div class="kdt-hal">${b.halaman.slice(0, 4).map(chip).join("")}${lebih}</div>`;
+  return `<div class="kdt-hal">${b.halaman.slice(0, 4).map(chip).join("")}${lebih}</div>${anHtml(b)}`;
 }
 function unduhHtml(b) {
   const nm = esc(b.berkas), judulJ = esc(t("kdt.json.u", { ukuran: ukuran(b.ukuran) }));
@@ -63,7 +72,7 @@ function isiTabel() {
   const wadah = document.createElement("div"); // wadah baru tiap saring: tanpa pendengar ganda pada tabel lama
   $("kdtTabel").replaceChildren(wadah);
   if (!a.length) { wadah.innerHTML = `<p class="jm-bantu">${esc(t("kdt.kosong"))}</p>`; return; }
-  tabel(wadah, { baris: a, per: 10, urut: { k: "berkas", arah: 1 }, label: t("kdt.kat.t"), kolom: [
+  tabel(wadah, { baris: a, per: perLayar(10) < 10 ? 5 : 10, urut: { k: "berkas", arah: 1 }, label: t("kdt.kat.t"), kolom: [
     { k: "berkas", label: t("kdt.k.berkas"), v: (b) => L(b.judul), f: (b) => `<div class="kdt-brk"><b>${esc(L(b.judul))}</b><code>${esc(b.berkas)}</code><p>${esc(L(b.deskripsi))}</p></div>` },
     { k: "tema", label: t("kdt.k.tema"), tengah: true, v: (b) => t("kdt.tema." + b.tema), f: (b) => `<span class="kdt-tp">${ikon(ikTema(b.tema), 14)}${esc(t("kdt.tema." + b.tema))}</span>` },
     { k: "baris", label: t("kdt.k.baris"), num: true, v: (b) => b.baris, f: (b) => (b.baris == null ? `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_baris"))}">-</span>` : num(b.baris)) },
@@ -124,12 +133,12 @@ function gambar() {
   for (const [id, d, fn] of [["kdtSeg0", SEG, kesegaranBagian], ["kdtRw0", RW, riwayatBagian]]) { const el = $(id).cloneNode(false); $(id).replaceWith(el); if (d?.baris) fn(el, d); else tampilGalat(el, () => location.reload()); }
 }
 
-(async () => {
-  await mulaiHalaman();
+export async function pasang() {
   $("isi").innerHTML = hantuHtml(6);
   try { [K, , SEG, RW] = await Promise.all([muatData("katalog_data.json"), muatTeks("katalog"), muatData("kesegaran_publik.json").catch(() => null), muatData("riwayat_publik.json").catch(() => null)]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();
   gambar();
+  muatAnalisis().catch(() => {}); // pelengkap: gagal = kolom tanpa daftar analisis
   saatBahasa(() => { st.q = ""; st.tema = ""; gambar(); });
   if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
-})();
+}

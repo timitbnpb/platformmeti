@@ -1,7 +1,7 @@
 /* Kerangka halaman informasi (paket pemda, kebijakan, desa energi, izin dan kontrak): kamus teks per halaman (/data/teks_<nama>.json,
    id+en), seksi exhibit, tabel urut berpaginasi bernomor, peta provinsi berlambang, kartu "butuh unduhan pemilik", sumber bertanggal.
    Hanya informasi: tidak ada kalkulator atau alat. Teks UI tinggal di kamus JSON, bukan di JS. */
-import { bahasa, angka, tanggal, bahasaData } from "/i18n.js";
+import { bahasa, angka, tanggal, namaBulan, bahasaData } from "/i18n.js";
 import { esc, ikon, nanti } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { exHtml } from "/inti/komponen.js";
@@ -24,7 +24,8 @@ export function tt(k, p) {
 }
 export const L = (o) => (o && typeof o === "object" ? o[bahasaData()] ?? o.id ?? "" : o ?? "");
 export const num = (v, d = 0) => angka(v, { desimal: d });
-export const tgl = (s) => tanggal(s);
+/* tanggal penuh, bulan ("2026-04"), atau tahun saja, menurut ketelitian sumbernya */
+export const tgl = (s) => (/^\d{4}-\d{2}$/.test(s) ? `${namaBulan(s + "-01")} ${s.slice(0, 4)}` : /^\d{4}$/.test(s) ? s : tanggal(s));
 /* https, atau jalur internal ("/x", bukan "//", "/\", atau berisi karakter kendali yang dibuang peramban) */
 export const url = (u) => (/^(https:\/\/|\/(?![/\\])[^\x00-\x1f]*$)/.test(u || "") ? u : null);
 export const tautan = (u, teks) => (url(u) ? `<a href="${esc(u)}"${u.startsWith("/") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(teks)}</a>` : esc(teks));
@@ -77,8 +78,15 @@ export function tabel(akar, { kolom, baris, per = 10, satuan = "jm.pag.u.data", 
     }
   });
   gambar();
-  // CSV penuh (bukan hanya halaman terlihat)
-  akar.closest(".jm-ex")?.addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("tabel.no"), ...kolom.map((c) => c.label)], ...susun().map((r, i) => [i + 1, ...kolom.map((c) => c.v(r) ?? "")])]; });
+  // CSV penuh (bukan hanya halaman terlihat). c.v bisa berupa kunci urut (status 0, jumlah penyebab 3), jadi kolom teks diambil dari yang tampil.
+  const nilaiEkspor = (c, r) => {
+    if (c.num || !c.f) return c.v(r) ?? "";
+    const w = document.createElement("template"); w.innerHTML = c.f(r);
+    for (const x of w.content.querySelectorAll("[aria-hidden=true]")) x.remove();
+    for (const x of w.content.querySelectorAll("small, br, p, li")) x.before(" ");
+    return w.content.textContent.replace(/\s+/g, " ").trim();
+  };
+  akar.closest(".jm-ex")?.addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("tabel.no"), ...kolom.map((c) => c.label)], ...susun().map((r, i) => [i + 1, ...kolom.map((c) => nilaiEkspor(c, r))])]; });
   return { ulang: gambar };
 }
 

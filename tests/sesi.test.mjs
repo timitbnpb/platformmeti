@@ -1,4 +1,5 @@
 // sesi.js + router (JM-A05, JM-B03) di D1 lokal NYATA (workerd/miniflare via wrangler), bukan mock.
+import { readFileSync } from "node:fs";
 import test, { before, after } from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/worker.js";
@@ -237,8 +238,24 @@ test("R13 halaman dinamis: slug dan kode provinsi divalidasi, halaman publik lew
   assert.equal((await kirim(minta("/", { cookie: c }))).status, 200);
 });
 
-test("R15 seluruh situs di balik login: tamu 302/401, alur masuk dan aset login 200, token ICS", async () => {
-  for (const j of ["/", "/data/proyek.json", "/o/x", "/geo/x.json", "/sitemap.xml", "/kalender", "/teknologi/surya"]) {
+test("E-02 ringkasan publik: beranda dan tiga potretnya terbuka, tanpa orang, kontak, atau baris rinci", async () => {
+  for (const j of ["/", "/beranda.js", "/beranda.css", "/data/beranda.json", "/data/angka_kunci.json", "/data/beranda_peta.json"]) assert.equal((await kirim(minta(j))).status, 200, j);
+  const teks = readFileSync(new URL("../public/data/beranda.json", import.meta.url), "utf8"), b = JSON.parse(teks), orang = JSON.parse(readFileSync(new URL("../public/data/orang.json", import.meta.url), "utf8")).baris;
+  assert.doesNotMatch(teks, /[\w.+-]+@[\w-]+\.\w+|\+62|"(surel|email|telepon|hp|kontak)"/i);
+  const isi = JSON.stringify(b);
+  for (const k of ["minggu", "peluang", "agenda", "logo"]) assert.ok(!(k in b), k + " baris rinci, hanya di beranda_rinci.json");
+  assert.equal((await kirim(minta("/data/beranda_rinci.json"))).status, 302);
+  assert.deepEqual(orang.filter((o) => o.nama?.split(" ").length > 1 && isi.includes(o.nama)).map((o) => o.nama), []);
+  assert.ok(Buffer.byteLength(teks) < 40 * 1024);
+});
+
+test("sesi yang dicabut: pengalihan ke /masuk membersihkan salinan data di peramban; tamu tanpa kuki tidak", async () => {
+  assert.equal((await kirim(minta("/proyek", { cookie: "sesi=tokenmati" }))).headers.get("clear-site-data"), '"cache"');
+  assert.equal((await kirim(minta("/proyek"))).headers.get("clear-site-data"), null);
+});
+
+test("R15 rincian di balik login: tamu 302/401, alur masuk dan aset login 200, token ICS", async () => {
+  for (const j of ["/data/proyek.json", "/data/orang.json", "/data/organisasi.json", "/o/x", "/geo/x.json", "/sitemap.xml", "/kalender", "/teknologi/surya"]) {
     const r = await kirim(minta(j));
     assert.equal(r.status, 302, j);
     assert.equal(r.headers.get("location"), "/masuk?ke=" + encodeURIComponent(j));

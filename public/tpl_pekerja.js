@@ -34,9 +34,9 @@ export function mulai(el) {
   if (!B.tp || !B.pasar || !B.pltu) { el.innerHTML = kosongTab("tpl.kosong"); return; }
   el.innerHTML = [
     ex({ id: "tpl-k-fak", ikon: "orang", topik: t("tpl.pk.ey.fak"), judulHtml: esc(t("tpl.pk.j.fak")), subHtml: esc(t("tpl.pk.s.fak")),
-      isiHtml: `<div class="tpl-kisi">${B.tp.pekerja.faktor.map((f) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("orang", 22)}<b class="tpl-angka">${esc(num(f.nilai, 0))} <small>${esc(f.satuan)}</small></b></div><p>${esc(tx(f.label))}</p><p class="jm-bantu">${esc(tx(f.catatan))}</p>${buktiS(f.sumber_id, f.tingkat_bukti)}</div>`).join("")}</div>`, kakiHtml: kakiSumber(B.tp.pekerja.faktor.map((f) => f.sumber_id)) }),
+      isiHtml: `<div class="tpl-kisi">${B.tp.pekerja.faktor.map((f) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("orang", 22)}<b class="jm-md-angka">${esc(num(f.nilai, 0))} <small>${esc(f.satuan)}</small></b></div><p>${esc(tx(f.label))}</p><p class="jm-bantu">${esc(tx(f.catatan))}</p>${buktiS(f.sumber_id, f.tingkat_bukti)}</div>`).join("")}</div>`, kakiHtml: kakiSumber(B.tp.pekerja.faktor.map((f) => f.sumber_id)) }),
     ex({ id: "tpl-k-skex", ikon: "kalkulator", topik: t("tpl.pk.ey.sk"), judulHtml: esc(t("tpl.pk.j.sk")), subHtml: esc(t("tpl.pk.s.sk", { th: B.pasar.analisis.tahunan.at(-1).tahun, v: num(B.pasar.analisis.tahunan.at(-1).volume_pembangkit_juta_t, 1) })), isiHtml: `<div id="tpl-k-sk"></div>${catatan("tpl.pk.n.sk")}` }),
-    ex({ id: "tpl-k-provex", ikon: "wilayah", topik: t("tpl.pk.ey.prov"), judulHtml: esc(t("tpl.pk.j.prov")), subHtml: esc(t("tpl.pk.s.prov")), isiHtml: `<div id="tpl-k-prov"></div>${catatan("tpl.pk.n.prov")}`, kakiHtml: `<div class="tpl-kaki"><span class="tpl-sumber"><a class="rg3-tautan" href="/kerja">${esc(t("tpl.pk.lihat_kerja"))}</a></span></div>` }),
+    ex({ id: "tpl-k-provex", ikon: "wilayah", topik: t("tpl.pk.ey.prov"), judulHtml: esc(t("tpl.pk.j.prov")), subHtml: esc(t("tpl.pk.s.prov")), isiHtml: `<div id="tpl-k-prov"></div>${catatan("tpl.pk.n.prov")}`, kakiHtml: `<div class="jm-md-kaki"><span class="jm-md-sumber"><a class="rg3-tautan" href="/kerja">${esc(t("tpl.pk.lihat_kerja"))}</a></span></div>` }),
     daftarCelah([tx({ id: B.tp.meta.celah[0], en: B.tp.meta.celah_en[0] }), tx({ id: B.tp.meta.celah[1], en: B.tp.meta.celah_en[1] })]),
   ].join("");
   skenario(); tabProv();

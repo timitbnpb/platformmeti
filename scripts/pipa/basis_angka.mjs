@@ -16,7 +16,7 @@ export function bangun() {
   const E = (k) => eks.angka.find((a) => a.kode === k);
   const L = (id) => lembar.lembar[0].angka.find((a) => a.id === id);
   const T = (id) => tr.target.find((t) => t.id === id);
-  const beranda = /const BAURAN = \{ nilai: ([\d.]+), tahun: (\d{4})/.exec(teks('public/beranda.js'));
+  const beranda = baca('angka_kunci').angka.find((a) => a.id === 'bauran_energi_primer'); // angka yang tayang di beranda
   const jml = (a) => Math.round(a.reduce((s, x) => s + (x || 0), 0) * 100) / 100;
   const sah = terpadu.baris.filter((r) => !r.ragu);
   const angin = rekon.besaran.find((b) => b.id === 'pembangkitan-bayu-2024');
@@ -34,7 +34,7 @@ export function bangun() {
 
   const mix = bi('Bauran EBT', 'Renewable share');
   b(mix, bi('Energi primer, Energy Institute', 'Primary energy, Energy Institute'), T('ken-2030').terbaru.v, '%', Number(T('ken-2030').terbaru.tanggal), bi('Energi primer, metode substitusi. Bukan angka resmi ESDM.', 'Primary energy, substitution method. Not the official ESDM figure.'), 'Energy Institute via Our World in Data', '/target');
-  b(mix, bi('Energi primer, ESDM', 'Primary energy, ESDM'), beranda ? Number(beranda[1]) : null, '%', beranda ? Number(beranda[2]) : null, bi('Energi primer, capaian yang dikutip media.', 'Primary energy, as quoted by the media.'), 'ESDM via katadata.co.id', '/');
+  b(mix, bi('Energi primer, ESDM', 'Primary energy, ESDM'), beranda?.nilai ?? null, '%', beranda?.tahun ?? null, bi('Energi primer, capaian yang dikutip media.', 'Primary energy, as quoted by the media.'), 'ESDM via katadata.co.id', '/');
   b(mix, bi('Produksi listrik, Ember', 'Electricity output, Ember'), T('rukn-2030').terbaru.v, '%', Number(T('rukn-2030').terbaru.tanggal), bi('Pembangkitan listrik termasuk captive.', 'Electricity generation including captive.'), 'Ember', '/target');
   b(mix, bi('Produksi listrik, IRENA', 'Electricity output, IRENA'), L('pangsa_pembangkitan').nilai, '%', L('pangsa_pembangkitan').tahun, bi('Pembangkitan listrik, definisi IRENA.', 'Electricity generation, IRENA definition.'), 'IRENASTAT', '/lembar');
   b(mix, bi('Produksi listrik, Our World in Data', 'Electricity output, Our World in Data'), E('bauran').nilai, '%', E('bauran').tahun, bi('Pembangkitan listrik, olahan data Ember.', 'Electricity generation, derived from Ember.'), 'Our World in Data', '/ringkasan, /asean, /kebijakan');

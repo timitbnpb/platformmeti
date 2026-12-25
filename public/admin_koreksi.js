@@ -59,10 +59,10 @@ export function panelKoreksi(panel) {
 
   const rec = (r) => S.P[r.entitas]?.get(r.entitas_id);
   const namaEnt = (r) => rec(r)?.nama || rec(r)?.judul || r.entitas_id;
-  const sekarang = (r) => r.nilai_sekarang ?? nilaiKolom(rec(r), r.kolom);
+  const sekarang = (r) => r.nilai_sekarang ?? r.nilai_tampil ?? nilaiKolom(rec(r), r.kolom);
   const labelEnt = (v) => (ada("kor.e." + v) ? t("kor.e." + v) : v);
   const bandingHtml = (r) => `<div class="jm-adm-banding"><span><small>${esc(t("kor.f.sekarang"))}</small>${esc(sekarang(r) || t("kor.kosong"))}</span><span class="jm-adm-usul"><small>${esc(t("kor.f.usulan"))}</small>${esc(r.nilai_usulan)}</span></div>`;
-  const sumberHtml = (r) => { const u = aman(r.sumber_url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40))}</a>` : "-"; };
+  const sumberHtml = (r) => { const u = aman(r.sumber_url); const dok = r.dokumen_nama ? `<a class="jm-tbl jm-tbl-kecil" href="/api/koreksi/${encodeURIComponent(r.id)}/dokumen" target="_blank" rel="noopener">${ikon("tautan", 16)}${esc(t("kor.dok_buka"))}</a>` : ""; return (u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40))}</a>` : "-") + dok; };
   const putusHtml = (r) => (r.status !== "baru" ? pilSt(r.status) : `<div class="jm-sel-aksi"><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-aksi="setuju" data-id="${esc(r.id)}">${ikon("centang", 16)}${esc(t("kor.setujui"))}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-aksi="tolak" data-id="${esc(r.id)}">${ikon("silang", 16)}${esc(t("kor.tolak"))}</button></div>`);
   function gambar() {
     const el = $("kDaftar"); if (!el) return;
@@ -72,9 +72,9 @@ export function panelKoreksi(panel) {
       { k: "entitas", judul: t("kor.c.entitas"), saring: true, nilai: namaEnt, faset: (r) => r.entitas, label: labelEnt, teks: (r) => `${namaEnt(r)} ${labelEnt(r.entitas)}`, tampil: (r) => entitasSel(r, S.P) },
       { k: "kolom", judul: t("kor.c.kolom"), saring: true, label: labelKolom, tampil: (r) => esc(labelKolom(r.kolom)) },
       { k: "banding", judul: t("kor.c.banding"), nilai: (r) => r.nilai_usulan, teks: (r) => `${sekarang(r) || ""} ${r.nilai_usulan}`, tampil: bandingHtml },
-      { k: "alasan", judul: t("kor.c.alasan"), tampil: (r) => esc(r.alasan || "-") },
+      { k: "alasan", judul: t("kor.c.alasan"), tampil: (r) => `${esc(r.alasan || "-")}${r.pengusul ? `<small>${esc(t("kor.c.pengusul"))}: ${esc(r.pengusul)}</small>` : ""}` },
       { k: "sumber", judul: t("kor.c.sumber"), nilai: (r) => r.sumber_url, tampil: sumberHtml },
-      { k: "waktu", judul: t("kor.c.waktu"), num: true, kls: "jm-nowrap", nilai: (r) => detik(r.dibuat ?? r.dibuat_pada ?? r.waktu) || null, teks: (r) => tglTeks(r.dibuat ?? r.dibuat_pada ?? r.waktu), tampil: (r) => tglHtml(r.dibuat ?? r.dibuat_pada ?? r.waktu) },
+      { k: "waktu", judul: t("kor.c.waktu"), num: true, kls: "jm-nowrap", nilai: (r) => detik(r.dibuat_pada ?? r.dibuat ?? r.waktu) || null, teks: (r) => tglTeks(r.dibuat_pada ?? r.dibuat ?? r.waktu), tampil: (r) => tglHtml(r.dibuat_pada ?? r.dibuat ?? r.waktu) },
       { k: "status", judul: t("kor.f.status"), sembunyi: true, saring: true, label: (v) => (ada("kor.s." + v) ? t("kor.s." + v) : v) },
       { k: "aksi", judul: t("admin.k.aksi"), urut: false, cari: false, csv: false, nilai: () => null, tampil: putusHtml },
     ] });
@@ -95,7 +95,7 @@ export function panelKoreksi(panel) {
     try {
       await api(`/api/admin/koreksi/${encodeURIComponent(S.pilih.id)}`, { metode: "POST", badan: { aksi: S.pilih.aksi, catatan: dlg.querySelector("#kCatatan").value.trim() } });
       dlg.close(); muat();
-    } catch (err) { tbl.disabled = false; dlg.querySelector("#kPesan").innerHTML = pesanHtml("galat", err.kode === "fitur_belum_aktif" ? t("adm.belum_aktif") : err.status === 409 ? t("kor.sudah_diputus") : galatTeks(err.kode || "umum")); }
+    } catch (err) { tbl.disabled = false; dlg.querySelector("#kPesan").innerHTML = pesanHtml("galat", err.kode === "fitur_belum_aktif" ? t("adm.belum_aktif") : err.status === 409 ? t("kor.sudah_diputus") : err.status === 403 ? t("kor.sendiri") : galatTeks(err.kode || "umum")); }
   }
 }
 

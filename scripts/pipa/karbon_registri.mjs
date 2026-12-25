@@ -7,6 +7,12 @@ import { fileURLToPath } from 'node:url';
 import { muat, indeksOrg, cocokOrg, provinsi, token, jaccard, mwDariNama } from './_cocok.mjs';
 import { statusBaku } from './karbon_proyek.mjs';
 
+/** Titik di luar kotak Indonesia dibuang; bila hanya tanda lintang yang terbalik (salah ketik di registri), tandanya dibetulkan. */
+export function koordinatIndonesia(lat, lng) {
+  const a = lat == null ? NaN : Number(lat), o = lng == null ? NaN : Number(lng), dalam = (y) => y >= -11.5 && y <= 6.5 && o >= 94.5 && o <= 141.5;
+  return dalam(a) ? { lat: a, lng: o } : dalam(-a) ? { lat: -a, lng: o } : { lat: null, lng: null };
+}
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BULAN_EN = { Jan: '01', Feb: '02', Mar: '03', Apr: '04', May: '05', Jun: '06', Jul: '07', Aug: '08', Sep: '09', Oct: '10', Nov: '11', Dec: '12' };
 export const tglSerial = (n) => (Number.isFinite(+n) && +n > 20000 ? new Date(Date.UTC(1899, 11, 30) + Math.round(+n) * 864e5).toISOString().slice(0, 10) : null);
@@ -69,7 +75,7 @@ export function barisGs(gs, vrod) {
       sumber_registri: 'gs', registri: [{ nama: 'Gold Standard', id: 'GS' + gsid, url: g.sustaincert_url || `https://registry.goldstandard.org/projects?q=gs${gsid}` }], nama: String(g.name).replace(/\s+,/g, ','), pengembang: dev,
       verifikator: null, validator: null, metodologi: g.methodology || modus(iss.map((r) => r.Methodology)),
       sektor: sektorDari({ nama: g.name + ' ' + (g.description || '').slice(0, 300), metode: g.methodology || '', tipe: g.type || '' }), lingkup_asal: g.type || null,
-      lokasi: { provinsi: provinsi(g.state) || provinsi(g.name), kabupaten: null, lat: g.latitude != null ? Number(g.latitude) : null, lng: g.longitude != null ? Number(g.longitude) : null, teks_asal: g.state || null },
+      lokasi: { provinsi: provinsi(g.state) || provinsi(g.name), kabupaten: null, ...koordinatIndonesia(g.latitude, g.longitude), teks_asal: g.state || null },
       luas_ha: null, kapasitas_mw: mwDariNama(g.name), status: STATUS_GS[String(g.status).toLowerCase().replace(/_/g, ' ')] || STATUS_GS[String(g.status).toLowerCase()] || 'lainnya', status_asli: g.status,
       kredit: { diterbitkan: sum('t'), dipensiunkan: sum('p'), per_tahun: per, taksiran_tahunan: Number(g.estimated_annual_credits) || null, satuan: 'tCO2e' },
       periode_kredit: { mulai: g.crediting_period_start_date || null, akhir: g.crediting_period_end_date || null }, tanggal_registrasi: null,

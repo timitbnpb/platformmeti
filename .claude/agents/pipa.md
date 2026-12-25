@@ -48,6 +48,7 @@ Berkas milikmu (glob paling spesifik menang):
 - `scripts/hukum/**`
 - `hukum/**`
 - `scripts/direktori/**`
+- `scripts/wa/**`
 - `scripts/mesin/**`
 - `data/**`
 - `.github/workflows/panen-*.yml`

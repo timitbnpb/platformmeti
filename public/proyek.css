@@ -80,7 +80,7 @@ a.jm-pj-pk:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .jm-pj-pk-bar{flex:1}
 .jm-pj-tumpuk{display:flex;height:8px;border-radius:var(--r-pil);overflow:hidden;background:var(--surface)}
 .jm-pj-tumpuk i{display:block;height:100%}
-.jm-pj-s-rencana{background:var(--data3)}.jm-pj-s-pembiayaan{background:var(--ink2)}.jm-pj-s-izin{background:var(--data5)}.jm-pj-s-pendanaan{background:var(--data1)}.jm-pj-s-konstruksi{background:var(--warn)}.jm-pj-s-beroperasi{background:var(--ok)}.jm-pj-s-tidak-diketahui{background:var(--line-ctl)}
+.jm-pj-s-rencana{background:var(--data3)}.jm-pj-s-pembiayaan{background:var(--ink2)}.jm-pj-s-izin{background:var(--data5)}.jm-pj-s-pendanaan{background:var(--data1)}.jm-pj-s-konstruksi{background:var(--warn)}.jm-pj-s-ditunda{background:var(--data4)}.jm-pj-s-beroperasi{background:var(--ok)}.jm-pj-s-tidak-diketahui{background:var(--line-ctl)}
 .jm-pj-leg{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:var(--t-kecil);color:var(--ink2)}
 .jm-pj-leg li{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .jm-pj-leg li>span:not([class*="jm-pil"]){width:8px;height:8px;border-radius:50%}
@@ -591,7 +591,7 @@ dialog.jm-pj-sheet{height:fit-content;min-height:0}@media (max-width:599px){dial
 .jm-kp-sb{fill:var(--ink2);font:500 var(--t-kecil) var(--font)}
 .jm-kp-hit{fill:transparent;cursor:pointer}
 .jm-kp-hit:hover,.jm-kp-hit:focus-visible{fill:color-mix(in srgb,var(--ink) 7%,transparent);outline:none}
-.jm-kp-hit:focus-visible{stroke:var(--brand);stroke-width:2}
+.jm-kp-hit:focus-visible{stroke:var(--isi-data);stroke-width:2}
 .jm-kp-tip{position:absolute;top:8px;left:0;z-index:2;min-width:180px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);box-shadow:var(--shadow);font:500 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink);pointer-events:none}
 .jm-kp-tip[hidden]{display:none}
 .jm-kp-tip ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:4px}

@@ -1,0 +1,1 @@
+{ "prefetch": [{ "source": "document", "where": { "and": [{ "href_matches": "/*" }, { "not": { "href_matches": "/api/*" } }, { "not": { "href_matches": "/admin*" } }, { "not": { "href_matches": "/berhenti*" } }, { "not": { "href_matches": "/daftar/lacak*" } }, { "not": { "selector_matches": "[target=_blank], [download]" } }] }, "eagerness": "moderate" }] }

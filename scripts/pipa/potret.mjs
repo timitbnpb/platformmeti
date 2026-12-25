@@ -22,6 +22,7 @@ import { bangunKonteks, perkaya } from '../panen/berita_wilayah.mjs';
 import { bangunOrang, orangDari, bangunLembaga, lembagaDari } from '../panen/berita_kenal.mjs';
 
 import { periksaLonjakan, gerbangLonjakan } from './jaga_lonjakan.mjs';
+import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');
 const OUT = path.join(DP, 'potret');
@@ -668,6 +669,14 @@ export function bangun(masukan = {}) {
     { kode: 'orang', label: 'Profesional dan tokoh', nilai: orangOut.publik.length, satuan: 'orang', catatan: 'jabatan publik bersumber' },
     { kode: 'regulasi', label: 'Regulasi berlaku', nilai: berlaku, satuan: 'aturan', catatan: `dari ${regOut.publik.length} aturan tercatat` },
   ], proyek_per_teknologi: cnt((x) => x.teknologi), proyek_per_status: cnt((x) => x.status?.[0]?.nilai), berita_terbaru: bAll.slice(0, 5).map((b) => b.id) };
+  // angka proyek mengikuti dataset terpadu dan fungsi agregat yang sama dengan /proyek, /peta, dan angka kunci
+  const fTerpadu = path.join(ROOT, 'public/data/proyek_terpadu.json');
+  const terpadu = masukan.terpadu || (!masukan.proyek && fs.existsSync(fTerpadu) ? JSON.parse(fs.readFileSync(fTerpadu, 'utf8')) : null);
+  if (terpadu) {
+    const ag = agregat(kanonik(terpadu)), n = (m) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k, v.n]));
+    hitungPub.proyek = ag.jumlah; ringkasPub.proyek_per_teknologi = n(ag.tek); ringkasPub.proyek_per_status = n(ag.status);
+    for (const k of ringkasPub.kartu) if (k.kode === 'proyek') k.nilai = ag.jumlah; else if (k.kode === 'kapasitas') { k.nilai = ag.mw; k.catatan = 'MW dan MWp proyek terlacak, semua status; bukan kapasitas terpasang'; }
+  }
 
   // logo organisasi hasil panen_logo.mjs (berkas ada = tautan); logo kurasi lama (public/img/logo/*.png) tetap dipakai beranda dan menang
   for (const o of [...organisasi.publik, ...orgAng, ...orgPen]) if (/^[A-Za-z0-9_-]+$/.test(o.id) && fs.existsSync(path.join(ROOT, 'public/img/logo/org', o.id + '.png'))) o.logo = `/img/logo/org/${o.id}.png`;

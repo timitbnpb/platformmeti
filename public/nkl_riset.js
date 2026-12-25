@@ -13,7 +13,7 @@ function tabReaktor() {
     { label: t("nkl.c.bukti"), v: (r) => r.tingkat_bukti, f: (r) => buktiS(r.sumber_id, r.tingkat_bukti) },
   ], baris: B.nk.riset.reaktor });
 }
-const keterangan = () => `<ul class="nkl-daftar">${B.nk.riset.reaktor.map((r) => `<li>${ikon("labu", 18)}<div><p><b>${esc(r.nama)}</b>: ${esc(tx(r.ket))}</p>${buktiS(r.sumber_id, r.tingkat_bukti)}</div></li>`).join("")}</ul>`;
+const keterangan = () => `<ul class="jm-md-daftar">${B.nk.riset.reaktor.map((r) => `<li>${ikon("labu", 18)}<div><p><b>${esc(r.nama)}</b>: ${esc(tx(r.ket))}</p>${buktiS(r.sumber_id, r.tingkat_bukti)}</div></li>`).join("")}</ul>`;
 export function mulai(el) {
   if (!B.nk) { el.innerHTML = kosongTab("nkl.kosong"); return; }
   const R = B.nk.riset, rsg = R.reaktor[0];

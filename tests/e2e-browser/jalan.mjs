@@ -12,9 +12,9 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const NEGARA = process.env.E2E_NEGARA || join(AKAR, ".wrangler/e2e-browser"); // E2E_NEGARA: folder D1 sendiri bila dua uji jalan bersamaan. .wrangler/ sudah di .gitignore
-const sh = (args) => spawnSync("npx", args, { cwd: AKAR, encoding: "utf8" });
+const sh = (args) => spawnSync("npx", args, { cwd: AKAR, encoding: "utf8", maxBuffer: 64 << 20 }); // wrangler mencetak ulang tabel semua migrasi untuk tiap migrasi: 74 berkas sudah lewat 1 MB bawaan
 const wajib = (r, apa) => {
-  if (r.status !== 0) { console.error(`SETUP GAGAL (${apa}), bukan asersi uji:\n${r.stdout ?? ""}${r.stderr ?? ""}`); process.exit(2); }
+  if (r.status !== 0) { console.error(`SETUP GAGAL (${apa}${r.error ? ", " + r.error.code : ""}), bukan asersi uji:\n${r.stdout ?? ""}${r.stderr ?? ""}`); process.exit(2); }
 };
 const bebas = () => new Promise((ok) => {
   const s = createServer().listen(0, "127.0.0.1", () => { const p = s.address().port; s.close(() => ok(p)); });

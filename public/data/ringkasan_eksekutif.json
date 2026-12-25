@@ -48,18 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 70,
+   "nilai": 67,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
     "terlambat": 45,
-    "dasar": 251,
-    "total": 594,
+    "dasar": 250,
+    "total": 590,
     "beroperasi": 135
    },
    "sumber": {
-    "judul": "Proyek terlacak (594); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (590); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -190,7 +190,7 @@
    "ikon": "peringatan",
    "angka": {
     "lambat": 45,
-    "dari": 251,
+    "dari": 250,
     "persen": 18,
     "tahun": 2026
    }

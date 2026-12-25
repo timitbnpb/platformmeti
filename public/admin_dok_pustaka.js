@@ -53,7 +53,7 @@ export function panelDokPustaka(el) {
     S.ref = ""; S.antre = []; S.sibuk = false;
     host.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("buku", 20)}<h3>${esc(t("adm.dp.judul_kartu"))}</h3>${hitungHtml({ id: "dpHitung", teks: "" })}<button type="button" class="jm-tbl jm-tbl-utama jm-tbl-kecil jm-ag-tambah" data-m="tambah">${ikon("unduh", 16)}${esc(t("adm.dp.tambah"))}</button></header>
       <div class="jm-adm-isi"><div class="jm-saring jm-ag-bar">${cariHtml({ id: "dpCari", label: t("adm.dp.cari") })}
-        ${pilihHtml({ id: "dpJenisF", ikon: "jenis", label: t("adm.dp.f.jenis"), opsi: [["", t("adm.dp.semua_jenis")], ...JENIS.map((j) => [j, labelJenis(j)])], nilai: S.jenis })}</div>
+        ${pilihHtml({ id: "dpJenisF", ikon: "jenis", label: t("adm.dp.f.jenis"), opsi: [["", t("adm.dp.f.jenis")], ...JENIS.map((j) => [j, labelJenis(j)])], nilai: S.jenis })}</div>
       <div id="dpDaftar" aria-live="polite"></div></div></section>`;
     $("dpCari").value = S.cari;
     isiTabel();

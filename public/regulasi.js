@@ -1,6 +1,6 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
-import { tombolKoreksi } from "/inti/koreksi.js";
+import { tombolKoreksi, catatanDikoreksi } from "/inti/koreksi.js";
 import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { khUbin } from "/inti/kh.js";
 import { t, angka, tanggal } from "/i18n.js";
@@ -14,6 +14,7 @@ import { tabHalaman } from "/inti/tab_halaman.js";
 import { batangHtml, pasangBar, muatData as muatBerkas } from "/analisis.js";
 import { perdaProvinsi, sumbuCacah, topikStatus, topikTahun } from "/keb_pantau_hitung.js";
 import { lapisAnggota, anggotaDl, muat, label, urlAman, norm, namaRegulasi, kelasStatus, SINGKAT } from "/publik.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const HAL = 25;
 const S = { q: "", jenis: "", tahun: "", status: "", topik: "", tingkat: "", tampil: "daftar", hal: 1, uk: "", ua: 1 };
@@ -82,12 +83,17 @@ function dokHtml(r) {
   return pdf || src ? `<span class="jm-reg-iks">${pdf}${src}</span>` : `<span class="jm-redup" title="${esc(t("reg.tanpa_dok"))}">-</span>`;
 }
 
+/* ekspor: semua baris yang lolos saringan dengan nilai mentah, bukan hanya halaman yang tampil */
+let BARIS_EKSPOR = [];
+const csvRegulasi = () => [[t("reg.col.no"), t("reg.col.aturan"), t("reg.col.judul"), t("reg.col.penerbit"), t("reg.col.tanggal"), t("reg.col.status"), "PDF", t("reg.naskah")],
+  ...BARIS_EKSPOR.map((r, i) => [i + 1, namaRegulasi(r), r.judul, r.instansi_penerbit || "", r.tanggal_ditetapkan || "", label("reg.status.", r.status), r.url_pdf || "", r.url_sumber || ""])];
 function gambarDaftar(rows) {
   const maks = Math.max(1, Math.ceil(rows.length / HAL));
   S.hal = Math.min(S.hal, maks);
   /* urut seluruh data sebelum dipotong halaman (pemilik: semua tabel bisa diurutkan) */
   const KUNCI = { aturan: (r) => namaRegulasi(r), penerbit: (r) => r.instansi_penerbit || "", tanggal: (r) => r.tanggal_ditetapkan || String(r.tahun || ""), status: (r) => r.status || "", dok: (r) => (r.url_pdf ? 2 : r.url_sumber ? 1 : 0) };
   if (S.uk && KUNCI[S.uk]) { const f = KUNCI[S.uk]; rows = rows.toSorted((a, b) => { const x = f(a), y = f(b); return (typeof x === "number" ? x - y : String(x).localeCompare(String(y), "id", { numeric: true })) * S.ua; }); }
+  BARIS_EKSPOR = rows;
   const potong = rows.slice((S.hal - 1) * HAL, S.hal * HAL);
   const th = (k, kelas = "", uk = "") => uk ? `<th class="${kelas}" aria-sort="${S.uk === uk ? (S.ua > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-urut" data-uk="${uk}">${esc(t(k))}</button></th>` : `<th class="${kelas}">${esc(t(k))}</th>`;
   document.getElementById("isi").innerHTML = potong.length ? `<div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap jm-reg-tabel" data-urut="tidak"><thead><tr>${th("reg.col.no", "jm-no")}${th("reg.col.aturan", "", "aturan")}${th("reg.col.penerbit", "", "penerbit")}${th("reg.col.tanggal", "", "tanggal")}${th("reg.col.status", "", "status")}${th("reg.col.dok", "", "dok")}</tr></thead><tbody>${potong.map((r, i) => barisHtml(r, (S.hal - 1) * HAL + i)).join("")}</tbody></table></div>` : kosongHtml("jm.kosong.cocok", { data: "reset", kunci: "jm.kosong.reset" });
@@ -107,7 +113,7 @@ function itemHtml(r, tersembunyi) {
   const [hr, bln] = r.tanggal_ditetapkan ? tanggal(r.tanggal_ditetapkan).split(" ") : [];
   return `<li class="jm-lm-item jm-lm-s-${esc(warnaStatus[r.status] || "ok")}" data-id="${esc(r.id)}"${tersembunyi ? " hidden" : ""}>
     <span class="jm-lm-tgl">${hr ? `<b>${esc(hr)}</b><small>${esc(bln || "")}</small>` : "-"}</span>
-    <span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(SINGKAT[r.jenis] || label("reg.jenis.", r.jenis))}</span><b class="jm-lm-no">${esc(`${r.nomor}/${r.tahun}`)}</b>
+    <span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(SINGKAT[r.jenis] || label("reg.jenis.", r.jenis))}</span><b class="jm-lm-no">${esc(`${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</b>
     <span class="jm-lm-judul"><span class="jm-lm-j2" title="${esc(r.judul)}">${esc(r.judul)}</span>${rel ? `<span class="jm-tl-rel">${rel}</span>` : ""}</span>
     <span class="jm-lm-pen">${r.instansi_penerbit ? penerbitHtml(r.instansi_penerbit, 28) : "-"}</span>
     <span class="jm-lm-ting">${esc(label("reg.tingkat.", tingkatDari(r)))}</span><span class="jm-lm-sts">${pil(r)}</span><span class="jm-lm-dok">${unduhRegHtml(r)}</span></li>`;
@@ -303,6 +309,7 @@ function bukaProfil(id) {
   if (!r) return;
   dlg.innerHTML = profilHtml(r);
   pasangIkuti(dlg);
+  catatanDikoreksi("regulasi", id, dlg.querySelector(".jm-rgb-kiri"));
   terkaitHtml("regulasi", id).then((h) => { const a = dlg.querySelector(".jm-rgb-kanan"); if (h && a && dlg.open && !a.querySelector("#terkait")) a.insertAdjacentHTML("beforeend", h); });
   if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
@@ -410,11 +417,13 @@ function klikGrafik(e) {
 function gambarSemua() {
   gambarKepala();
   gambarSaring(); gambarIsi(); gambarRuu(); gambarGrafik();
+  document.getElementById("ex-reg").addEventListener("jm:csv", (e) => { if (S.tampil === "daftar") e.detail.baris = csvRegulasi(); });
   document.querySelector("#ex-reg .jm-ex-aksi").innerHTML = aksiHtml({ csv: true }) + sumberHtml(esc(t("reg.sumber", { tanggal: tanggal(D.diambil) })));
 }
 
 async function main() {
   await mulaiHalaman();
+  ringkasPonsel({ buka: "#ex-reg", per: 5, daftar: ".jm-rg-baru-daftar,.jm-rg-ubah" });
   pasangProdukTerkait("produkReg", { halaman: "regulasi" });
   /* tiga tab: Daftar (isi halaman ini), Diskusi (konsultasi.js) dan Pustaka hukum (hukum_isi.js), dua terakhir dimuat malas */
   /* panel Kewenangan (F65-110) dibuat di sini supaya tabnya punya wadah; isinya dimuat malas */

@@ -45,7 +45,7 @@ test("sembilan tab punya modul dengan mulai(), halaman, CSS, dan ikon gas unik",
   for (const k of TAB) { assert.match(baca(`public/gsj_${k}.js`), /export (async )?function mulai\(/, k); assert.match(baca("public/gas.js"), new RegExp(`k: "${k}"`)); }
   for (const f of ["gas.html", "gas.css", "gas.js", "gsj_umum.js"]) assert.ok(existsSync(new URL("../public/" + f, import.meta.url)), f);
   assert.equal((baca("public/img/ikon.svg").match(/id="i-gas"/g) || []).length, 1);
-  assert.match(baca("public/gas.js"), /rg3-tab|gsjTab/); assert.match(baca("public/gas.html"), /class="rg3-tab"/);
+  assert.match(baca("public/gas.js"), /halamanModul\(/); assert.match(baca("public/gas.html"), /id="jmdTab"/);
 });
 test("CSS dan modul gas: tanpa hex, tanpa px pada font, tanpa style=, tanpa em dash, tanpa titik tengah, tanpa toLocaleString", () => {
   const c = baca("public/gas.css");

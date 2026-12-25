@@ -21,7 +21,6 @@ const gagal = (tok, teks, latar) => { const r = rasio(tok[teks], tok[latar]); re
 // Aturan yang berisi ikon, logo, atau foto saja: bukan teks (ambang teks 4,5 tidak berlaku). Kunci "berkas|selektor".
 const BUKAN_TEKS = {
   "analisis.css|.jm-wp-pkb:hover": "tombol hanya ikon SVG bernama aria-label",
-  "beranda_bawah.css|.jm-bb-foto": "kartu foto; teks duduk di atas foto, surface hanya latar sebelum gambar termuat",
   "direktori.css|.ak-brt-t": "kotak gambar kecil atau ikon pengganti",
   'direktori.css|.ak-dkepala .ak-ib[aria-pressed="true"],.ak-dkepala .ak-ib.aktif': "tombol hanya ikon SVG",
   "metode.css|.met-lg": "kotak logo; huruf pengganti memakai warna kelas .met-mN",

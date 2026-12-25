@@ -91,7 +91,7 @@ export async function gambarPeta(id, el, ik) {
   const rows = pemainTahap(id).filter((r) => r.lokasi), kotak = new maplibregl.LngLatBounds();
   for (const r of rows) {
     kotak.extend([r.lokasi.lng, r.lokasi.lat]);
-    const m = document.createElement("div"); m.className = "rg3-mk rg3-pin bev-pin-" + (r.kelompok === "global" ? "g" : "l"); m.tabIndex = 0; m.setAttribute("role", "img"); m.setAttribute("aria-label", `${r.nama}, ${r.lokasi.nama || ""}`); m.innerHTML = ikon(ik, 16);
+    const m = document.createElement("div"); m.className = "rg3-mk rg3-pin jm-md-pin-" + (r.kelompok === "global" ? "g" : "l"); m.tabIndex = 0; m.setAttribute("role", "img"); m.setAttribute("aria-label", `${r.nama}, ${r.lokasi.nama || ""}`); m.innerHTML = ikon(ik, 16);
     new maplibregl.Marker({ element: m }).setLngLat([r.lokasi.lng, r.lokasi.lat]).addTo(pm);
     const pop = new maplibregl.Popup({ closeButton: false, offset: 14, className: "rg3-pop", maxWidth: "320px" }).setHTML(`<div class="rg3-tipm"><b>${r.negara ? bendera(r.negara, 20) : ""}${esc(r.nama)}</b><span><em>${esc(t("bev.c.lokasi"))}</em><strong>${esc(r.lokasi.nama || "-")}</strong></span><span><em>${esc(t("bev.c.kapasitas"))}</em><strong>${esc(kapTeks(r.kap))}</strong></span><span><em>${esc(t("bev.c.status"))}</em><strong>${esc(t("bev.st." + r.status))}</strong></span></div>`);
     const buka = () => pop.setLngLat([r.lokasi.lng, r.lokasi.lat]).addTo(pm), tutup = () => pop.remove();

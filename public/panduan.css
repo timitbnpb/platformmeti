@@ -68,7 +68,7 @@ a.pd-taut:hover{border-color:var(--accent)}
 /* cetak hanya panduan yang tampil: sembunyikan semua selain panel, leluhurnya, dan isinya */
 @media print{
   body:has(#pnPanduan:not([hidden]) .pd-panel) :not(:has(.pd-panel),.pd-panel,.pd-panel *),.pd-alat>:not(p){display:none!important}
-  .pd-panel,.pd-panel *{color:black!important;background-color:white!important;box-shadow:none!important}
+  .pd-panel,.pd-panel *{color:var(--hitam)!important;background-color:var(--putih)!important;box-shadow:none!important}
   .pd-panel{border:0;padding:0;display:block}
   .pd-panel>*{margin-bottom:12px}
   .pd-langkah li,.pd-fk,.pd-mitos{break-inside:avoid}
@@ -80,3 +80,6 @@ a.pd-taut:hover{border-color:var(--accent)}
   .pd-faq p{padding-left:14px}
 }
 @media (prefers-reduced-motion:reduce){.pd-chip{transition:none}}
+.l3-poin{list-style:none;margin:0;padding:0 14px 14px;display:grid;gap:14px}
+.l3-poin li{display:grid;gap:4px;justify-items:start;padding-top:12px;border-top:1px solid var(--line)}
+.l3-poin p{margin:0}

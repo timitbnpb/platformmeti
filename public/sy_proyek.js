@@ -16,7 +16,7 @@ function gambarAtap(el) {
     seri: [{ id: "kuota", kelas: "sur-s-kuota", label: t("sur.p.s.kuota"), titik: kuota }, { id: "real", kelas: "sur-s-realisasi", label: t("sur.p.s.real"), titik: real }] });
   const k = el.querySelector("#sur-p-ak");
   tabel(k, { satuan: "sur.u.klaster", per: 11, urutAwal: 5, menurun: true, kolom: [
-    { label: t("sur.c.klaster"), v: (c) => c.nama, f: (c) => `<span class="sur-baris">${ikon("lokasi", 16)}<b>${esc(c.nama)}</b></span>` },
+    { label: t("sur.c.klaster"), v: (c) => c.nama, f: (c) => `<span class="jm-md-baris">${ikon("lokasi", 16)}<b>${esc(c.nama)}</b></span>` },
     ...a.tahun.map((th, i) => ({ label: String(th), num: true, v: (c) => c.mw[i], f: (c) => esc(num(c.mw[i], c.mw[i] % 1 ? 1 : 0)) })),
   ], baris: a.klaster });
   const r = el.querySelector("#sur-p-ar");
@@ -37,7 +37,7 @@ function bagianAtap() {
   ];
   const aturan = X.atapHitung?.aturan;
   return ex({ id: "sur-p-atap", ikon: "panel-surya", topik: t("sur.p.ey.atap"), judulHtml: esc(t("sur.p.j.atap")), subHtml: esc(t("sur.p.s.atap")),
-    isiHtml: `<div class="rg3-kisi">${ub.map(([l, v, u, b]) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${b}</span></div>`).join("")}</div>
+    isiHtml: `<div class="rg3-kisi">${ub.map(([l, v, u, b]) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${b}</span></div>`).join("")}</div>
       <h3 class="rg3-sub">${esc(t("sur.p.h.kuota"))}</h3><p class="rg3-info">${ikon("info", 18)}<span>${esc(L(a.dasar.nama))}. ${esc(L(j.catatan))}</span></p>
       ${legendaHtml([{ id: "kuota", kelas: "sur-s-kuota", label: t("sur.p.s.kuota") }, { id: "real", kelas: "sur-s-realisasi", label: t("sur.p.s.real") }])}<div id="sur-p-ag" class="ih-bagan"></div><div id="sur-p-ak"></div>${catatan("sur.p.n.kuota")}<p class="jm-bantu ih-catatan">${esc(L(a.catatan))}</p>
       <h3 class="rg3-sub">${esc(t("sur.p.h.real"))}</h3><div id="sur-p-ar"></div><p class="rg3-info rg3-info-bad">${ikon("tanya", 18)}<span>${esc(L(a.klaim_belum_rekonsiliasi[0].ket))} ${buktiSy(a.klaim_belum_rekonsiliasi[0])}</span></p><p class="jm-bantu ih-catatan">${esc(L(a.catatan_industri))}</p>
@@ -52,7 +52,7 @@ function bagianCni() {
   if (!ppa.length && !ag.length) return "";
   const b = (o) => bukti(o.tingkat_bukti, { sumber: o.sumber?.penerbit || "", tanggal: o.tanggal || o.sumber?.terbit || "", cara: o.sumber?.judul || "" });
   return ex({ id: "sur-p-cni", ikon: "gedung", topik: t("sur.p.ey.cni"), judulHtml: esc(t("sur.p.j.cni", { n: num(ppa.length) })), subHtml: esc(t("sur.p.s.cni")),
-    isiHtml: `${ag.length ? `<div class="rg3-kisi">${ag.map((x) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(x.label)}</span><p class="sur-angka"><b>${esc(num(x.nilai, x.nilai % 1 ? 1 : 0))}</b><span>${esc(x.satuan)}</span></p><span class="rg3-ab">${b(x)}${x.sumber?.url ? luar(x.sumber.url, x.sumber.penerbit) : ""}</span></div>`).join("")}</div>` : ""}<div id="sur-p-cn"></div>${catatan("sur.p.n.cni")}`, kakiHtml: "" });
+    isiHtml: `${ag.length ? `<div class="rg3-kisi">${ag.map((x) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(x.label)}</span><p class="sur-angka"><b>${esc(num(x.nilai, x.nilai % 1 ? 1 : 0))}</b><span>${esc(x.satuan)}</span></p><span class="rg3-ab">${b(x)}${x.sumber?.url ? luar(x.sumber.url, x.sumber.penerbit) : ""}</span></div>`).join("")}</div>` : ""}<div id="sur-p-cn"></div>${catatan("sur.p.n.cni")}`, kakiHtml: "" });
 }
 function tabelCni() {
   const el = document.getElementById("sur-p-cn"); if (!el) return;
@@ -75,7 +75,7 @@ function bagianUtilitas() {
   const per = {}; for (const p of S) { const s = p.status?.[0]?.nilai || "tidak-diketahui"; per[s] = (per[s] || 0) + (kapMw(p) || 0); }
   const mw = Object.values(per).reduce((a, v) => a + v, 0);
   return ex({ id: "sur-p-util", ikon: "proyek", topik: t("sur.p.ey.util"), judulHtml: esc(t("sur.p.j.util", { n: num(S.length), g: num(mw / 1000, 1) })), subHtml: esc(t("sur.p.s.util")),
-    isiHtml: `<div class="rg3-kisi">${Object.entries(per).sort((a, b) => b[1] - a[1]).map(([s, v]) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(t("sur.st." + s))}</span><p class="sur-angka"><b>${esc(num(v, 0))}</b><span>MW</span></p><span class="rg3-ab">${chip("sur-st-" + (stProy[s] || "x"), "", num(S.filter((p) => (p.status?.[0]?.nilai || "tidak-diketahui") === s).length) + " " + t("sur.u.proyek"))}</span></div>`).join("")}</div><div id="sur-p-ut"></div><p class="jm-bantu"><a class="rg3-tautan" href="/proyek?tek=surya">${esc(t("sur.p.ke_proyek"))}</a></p>` });
+    isiHtml: `<div class="rg3-kisi">${Object.entries(per).sort((a, b) => b[1] - a[1]).map(([s, v]) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(t("sur.st." + s))}</span><p class="sur-angka"><b>${esc(num(v, 0))}</b><span>MW</span></p><span class="rg3-ab">${chip("jm-md-st-" + (stProy[s] || "x"), "", num(S.filter((p) => (p.status?.[0]?.nilai || "tidak-diketahui") === s).length) + " " + t("sur.u.proyek"))}</span></div>`).join("")}</div><div id="sur-p-ut"></div><p class="jm-bantu"><a class="rg3-tautan" href="/proyek?tek=surya">${esc(t("sur.p.ke_proyek"))}</a></p>` });
 }
 function tabelUtilitas() {
   const el = document.getElementById("sur-p-ut"); if (!el) return;
@@ -83,7 +83,7 @@ function tabelUtilitas() {
   tabel(el, { satuan: "sur.u.proyek", per: 8, urutAwal: 3, menurun: true, kolom: [
     { label: t("sur.c.proyek"), v: (p) => p.nama, f: (p) => `<a class="rg3-tautan" href="/p/${encodeURIComponent(p.id)}"><b>${esc(p.nama)}</b></a>` },
     { label: t("sur.c.provinsi"), v: (p) => p.lokasi?.provinsi || "", f: (p) => esc(p.lokasi?.provinsi || "-") },
-    { label: t("sur.c.status"), v: (p) => p.status?.[0]?.nilai || "", f: (p) => { const s = p.status?.[0]?.nilai || "tidak-diketahui"; return chip("sur-st-" + (stProy[s] || "x"), "", t("sur.st." + s)); } },
+    { label: t("sur.c.status"), v: (p) => p.status?.[0]?.nilai || "", f: (p) => { const s = p.status?.[0]?.nilai || "tidak-diketahui"; return chip("jm-md-st-" + (stProy[s] || "x"), "", t("sur.st." + s)); } },
     { label: "MW", num: true, v: (p) => kapMw(p) ?? -1, f: (p) => `<b>${esc(num(kapMw(p), 0))}</b>` },
     { label: t("sur.c.bukti"), v: (p) => p.tingkat_bukti || "", f: (p) => bukti(p.tingkat_bukti, { sumber: p.sumber?.[0]?.penerbit || "", tanggal: p.sumber?.[0]?.tanggal || "" }) },
   ], baris });
@@ -92,7 +92,7 @@ function bagianTerapung() {
   const T = X.terapung; if (!T?.baris?.length) return "";
   const r = T.ringkasan || {};
   return ex({ id: "sur-p-tp", ikon: "air-energi", topik: t("sur.p.ey.tp"), judulHtml: esc(t("sur.p.j.tp", { n: num(r.jumlah_waduk || T.baris.length), g: num((r.potensi_mw_20persen_luas || 0) / 1000, 1) })), subHtml: esc(t("sur.p.s.tp")),
-    isiHtml: `<div class="rg3-kisi">${[[t("sur.p.u.waduk"), num(r.jumlah_waduk || T.baris.length), ""], [t("sur.p.u.potensi"), num((r.potensi_mw_20persen_luas || 0) / 1000, 1), "GW"], [t("sur.p.u.klaim"), num(r.klaim_ruptl_gw || 0, 1), "GW"]].map(([l, v, u]) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${bukti("est", { sumber: "RUPTL 2025-2034", cara: t("sur.p.cara_tp") })}</span></div>`).join("")}</div><div id="sur-p-tt"></div>${catatan("sur.p.n.tp")}<p class="jm-bantu"><a class="rg3-tautan" href="/surya?tab=ringkasan">${esc(t("sur.p.ke_tek"))}</a></p>` });
+    isiHtml: `<div class="rg3-kisi">${[[t("sur.p.u.waduk"), num(r.jumlah_waduk || T.baris.length), ""], [t("sur.p.u.potensi"), num((r.potensi_mw_20persen_luas || 0) / 1000, 1), "GW"], [t("sur.p.u.klaim"), num(r.klaim_ruptl_gw || 0, 1), "GW"]].map(([l, v, u]) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${bukti("est", { sumber: "RUPTL 2025-2034", cara: t("sur.p.cara_tp") })}</span></div>`).join("")}</div><div id="sur-p-tt"></div>${catatan("sur.p.n.tp")}<p class="jm-bantu"><a class="rg3-tautan" href="/surya?tab=ringkasan">${esc(t("sur.p.ke_tek"))}</a></p>` });
 }
 function tabelTerapung() {
   const el = document.getElementById("sur-p-tt"); if (!el) return;

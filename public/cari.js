@@ -6,6 +6,9 @@ import { esc, ikon, nanti, debounce } from "/inti/umum.js";
 import { norm, cari } from "/inti/cari_rumus.js";
 import { JENIS, muatBanyak } from "/inti/cari_indeks.js";
 import { barisCari } from "/inti/cari_baris.js";
+import { riwayatHtml, simpan, hapusSatu, lupa } from "/inti/cari_riwayat.js";
+import { kartuAngka } from "/inti/cari_jawab.js";
+import { kosongCari } from "/inti/cari_kosong.js";
 import { exHtml, cariHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { khUbin } from "/inti/kh.js";
@@ -21,12 +24,12 @@ const rangka = () => {
     subHtml: esc(t("cari.petunjuk")),
     isiHtml: `<div class="cari-alat">${cariHtml({ id: "cariQ", label: t("cari.placeholder"), placeholder: t("cari.placeholder") })}
       <div class="jm-seg cari-seg" id="cariSeg" role="group" aria-label="${esc(t("cari.saring"))}"></div></div>
-      <div class="cari-hasil" id="cariHasil" role="listbox" aria-label="${esc(t("cari.judul"))}"></div><div id="cariPag"></div>` });
+      <div id="cariJawab"></div><div class="cari-hasil" id="cariHasil" role="listbox" aria-label="${esc(t("cari.judul"))}"></div><div id="cariPag"></div>` });
   $("cariQ").value = S.q;
 };
 const segHtml = () => {
   const n = (g) => (g === "semua" ? [...per.values()].reduce((a, b) => a + b.length, 0) : (per.get(g) || []).length), ada = !!norm(S.q);
-  return [["semua", "cari.chip.semua", "cari2"], ...JENIS.filter(([g]) => g !== "halaman")].map(([g, k, ik]) =>
+  return [["semua", "cari.chip.semua", "cari2"], ...JENIS.filter(([g]) => g !== "halaman" && (!ada || n(g) || g === S.j))].map(([g, k, ik]) =>
     `<button type="button" data-j="${g}" aria-pressed="${g === S.j}">${ikon(ik, 14)}<span>${esc(t(k))}</span>${ada ? `<b>${angka(n(g))}</b>` : ""}</button>`).join("");
 };
 const sinkronUrl = debounce(() => { const p = new URLSearchParams(); if (S.q.trim()) p.set("q", S.q.trim()); if (S.j !== "semua") p.set("j", S.j); if (S.hal > 1) p.set("hal", S.hal); history.replaceState(null, "", location.pathname + (p.size ? "?" + p : "")); }, 400);
@@ -39,9 +42,12 @@ function render() {
   $("cariJ").textContent = ada ? (total ? t("cari.hasil_untuk", { n: angka(total), q: S.q.trim() }) : t(sedangMuat ? "cari.memuat" : "cari.kosong", { q: S.q.trim() })) : t("cari.mulai");
   khUbin("cariUbin", [{ ikon: "daftar", nilai: angka(indeks.length), label: t("cari.kh.butir") }, { ikon: "jenis", nilai: angka(new Set(indeks.map((x) => x.g)).size), label: t("cari.kh.jenis") }, { ikon: "cari2", nilai: ada ? angka(total) : "-", label: t("cari.kh.hasil") }]);
   aktif = -1; sinkronUrl();
+  const jawaban = ada ? kartuAngka(S.q) : null;
+  $("cariJawab").replaceChildren(...(jawaban ? [jawaban] : []));
   if (!ada || !total) {
-    hasil.innerHTML = ada ? `<p class="jm-cari-info">${ikon("cari2", 28)}<span>${esc(t(sedangMuat ? "cari.memuat" : "cari.kosong", { q: S.q.trim() }))}</span></p>`
-      : `<div class="jm-cari-contoh">${["cari.c1", "cari.c2", "cari.c3", "cari.c4", "cari.c5"].map((k) => `<button type="button" data-q="${esc(t(k))}">${esc(t(k))}</button>`).join("")}</div>`;
+    if (!ada) hasil.innerHTML = `${riwayatHtml()}<div class="jm-cari-contoh">${["cari.c1", "cari.c2", "cari.c3", "cari.c4", "cari.c5"].map((k) => `<button type="button" data-q="${esc(t(k))}">${esc(t(k))}</button>`).join("")}</div>`;
+    else if (sedangMuat) hasil.innerHTML = `<p class="jm-cari-info">${ikon("cari2", 28)}<span>${esc(t("cari.memuat"))}</span></p>`;
+    else hasil.replaceChildren(kosongCari(indeks, S.q));
     pag.replaceChildren(); return;
   }
   const frag = document.createDocumentFragment();
@@ -73,10 +79,14 @@ function pasang() {
   q.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown") { e.preventDefault(); pilih(aktif + 1); }
     else if (e.key === "ArrowUp") { e.preventDefault(); pilih(aktif - 1); }
-    else if (e.key === "Enter") { const o = [...$("cariHasil").querySelectorAll("[role=option]")][aktif]; if (o) { e.preventDefault(); o.click(); } }
+    else if (e.key === "Enter" && !e.isComposing) { simpan(q.value); const o = [...$("cariHasil").querySelectorAll("[role=option]")][aktif]; if (o) { e.preventDefault(); o.click(); } }
   });
   $("cariIsi").addEventListener("click", (e) => {
-    const j = e.target.closest("[data-j]"), c = e.target.closest("[data-q]"), h = e.target.closest("[data-hal]");
+    if (e.target.closest("a.jm-cari-baris, .jm-jawab a")) simpan(S.q);
+    const buang = e.target.closest("[data-hapus-q]");
+    if (buang) { hapusSatu(buang.dataset.hapusQ); nanti(() => { render(); $("cariQ")?.focus(); }); return; }
+    if (e.target.closest("[data-hapus]")) { lupa(); nanti(render); return; }
+    const j = e.target.closest("[data-j]"), c = e.target.closest("button[data-q]"), h = e.target.closest("[data-hal]");
     if (j) { S.j = j.dataset.j; S.hal = 1; $("cariSeg").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === j))); nanti(render); }
     else if (c) { q.value = S.q = c.dataset.q; S.hal = 1; q.focus(); nanti(render); }
     else if (h) { S.hal = +h.dataset.hal; sorotHalaman(h, S.hal); nanti(() => { render(); $("cariIsi").scrollIntoView({ block: "start" }); }); }

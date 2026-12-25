@@ -1,6 +1,5 @@
-/* /izin-kontrak: tanya jawab izin per jenis pembangkit, lead time AMDAL ke COD (olahan), kamus klausul PPA/PJBL beserta risikonya.
+/* /perizinan?tab=izin: tanya jawab izin per jenis pembangkit, lead time AMDAL ke COD (olahan), kamus klausul PPA/PJBL beserta risikonya.
    Data /data/izin_kontrak.json (scripts/pipa/izin_kontrak.mjs); teks /data/teks_izin.json. Hanya informasi. */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, hantuHtml, nanti } from "/inti/umum.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
@@ -17,7 +16,7 @@ const TINGKAT = ["semua", "tinggi", "sedang", "rendah"];
 const SUM = () => ["p112", "m11", "m2", "uu25"].map((k) => ({ sumber: dok(k).nama, url: dok(k).url, tanggal: d.dibangun_pada }));
 
 function ubin() {
-  $("ubin").innerHTML = ubinHtml([
+  $("izUbin").innerHTML = ubinHtml([
     { ikon: "palu", nilai: num(d.tanya.length), label: tt("ubin.tanya"), href: "#tanya" },
     { ikon: "linimasa", nilai: d.lead_time.ringkas.median == null ? "-" : num(d.lead_time.ringkas.median, 0), satuan: tt("satuan.bulan"), label: tt("ubin.lead", { n: d.lead_time.ringkas.n }), href: "#leadtime", turunan: true },
     { ikon: "kunci", nilai: num(d.klausul.length), label: tt("ubin.klausul"), href: "#klausul" },
@@ -101,32 +100,30 @@ function bagKlausul() {
 }
 
 function bagMetode() {
-  $("s-metode").innerHTML = seksi({ id: "metode", ik: "metode", topik: tt("metode.topik"), judul: tt("metode.judul"), turunan: false, sub: tt("metode.sub"), isi: `${narasi(tt("metode.isi"))}${catatan(tt("metode.tanggal", { tanggal: d.dibangun_pada }))}` });
+  $("s-izmetode").innerHTML = seksi({ id: "iz-metode", ik: "metode", topik: tt("metode.topik"), judul: tt("metode.judul"), turunan: false, sub: tt("metode.sub"), isi: `${narasi(tt("metode.isi"))}${catatan(tt("metode.tanggal", { tanggal: d.dibangun_pada }))}` });
 }
 
 async function gambar() {
   ubin();
-  for (const id of ["s-tanya", "s-alur", "s-lahan", "s-lead", "s-klausul", "s-metode"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
+  for (const id of ["s-tanya", "s-alur", "s-lahan", "s-lead", "s-klausul", "s-izmetode"]) if (!$(id)) $("izPanel").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
   bagTanya(); bagAlur(); bagLahan(); bagLead(); bagKlausul(); bagMetode();
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
-  document.title = tt("judul.halaman");
 }
 
 function pasangSegmen() {
-  $("isi").addEventListener("change", (e) => {
+  $("izPanel").addEventListener("change", (e) => {
     if (e.target.id === "pilih-jenis" && e.target.value !== jenis) { jenis = e.target.value; nanti(isiTanya); }
     else if (e.target.id === "pilih-alur" && e.target.value !== alur) { alur = e.target.value; nanti(isiAlur); }
     else if (e.target.id === "pilih-tingkat" && e.target.value !== tingkat) { tingkat = e.target.value; nanti(isiKlausul); }
   });
 }
 
-(async () => {
-  await mulaiHalaman();
-  $("isi").innerHTML = hantuHtml(6);
-  try { [d] = await Promise.all([muatData("izin_kontrak.json"), muatTeks("izin")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
-  $("isi").replaceChildren();
+export async function pasang() {
+  $("izPanel").innerHTML = hantuHtml(6);
+  try { [d] = await Promise.all([muatData("izin_kontrak.json"), muatTeks("izin")]); } catch (e) { tampilGalat($("izPanel"), () => location.reload()); return; }
+  $("izPanel").replaceChildren();
   await gambar();
   pasangSegmen();
   saatBahasa(() => gambar());
   if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
-})();
+}

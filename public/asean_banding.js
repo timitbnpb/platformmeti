@@ -1,4 +1,4 @@
-/* /asean#banding: banding 2 sampai 4 negara (URL ?banding=ID,VN), Indonesia disorot, tahun dan sumber per sel.
+/* /banding?tab=asean#as-banding: banding 2 sampai 4 negara (URL ?banding=ID,VN), Indonesia disorot, tahun dan sumber per sel.
    Data berat (negara_pembanding.json) baru dimuat saat bagian mendekati layar. Teks: /data/teks_asean_banding.json. */
 import { nanti, esc, hantuHtml, galatHtml } from "/inti/umum.js";
 import { bahasaData } from "/i18n.js";

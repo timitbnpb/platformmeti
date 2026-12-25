@@ -1,0 +1,360 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "dokumen-modul",
+   "judul": {
+    "id": "Dokumen modul surya sebelum membeli",
+    "en": "Solar module documents before buying",
+    "zh": "购买光伏组件前须核对的文件"
+   },
+   "ringkas": {
+    "id": "Cocokkan sertifikat SNI, TKDN, lokasi uji, dan asal barang dengan modul yang ditawarkan.",
+    "en": "Match SNI and local content certificates, test location and origin against the modules offered.",
+    "zh": "将SNI证书、本地成分证书、测试地点和原产地与所报组件逐一核对。"
+   },
+   "acuan": null,
+   "butir": [
+    {
+     "k": "nomor-sni",
+     "teks": {
+      "id": "Cocokkan SNI IEC 61215-1, 61215-2, dan 61215-1-1 tahun 2016 di sertifikat",
+      "en": "Match SNI IEC 61215-1, 61215-2 and 61215-1-1 of 2016 on the certificate",
+      "zh": "核对证书上的SNI IEC 61215-1、61215-2和61215-1-1(2016版)"
+     },
+     "ket": {
+      "id": "Wajib untuk modul silikon kristalin lokal dan impor menurut Permen ESDM 2/2021.",
+      "en": "Mandatory for local and imported crystalline silicon modules under Permen ESDM 2/2021.",
+      "zh": "按能源部条例2/2021，国产和进口晶硅组件均须符合。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "sppt-sni",
+     "teks": {
+      "id": "Minta SPPT-SNI milik produsen atau importir",
+      "en": "Ask for the producer's or importer's SNI marking certificate (SPPT-SNI)",
+      "zh": "索取生产商或进口商的SNI标志使用产品认证证书(SPPT-SNI)"
+     },
+     "ket": {
+      "id": "Terbit dari Lembaga Sertifikasi Produk yang diakreditasi KAN.",
+      "en": "Issued by a product certification body accredited by KAN, the national accreditation committee.",
+      "zh": "由经国家认可委员会(KAN)认可的产品认证机构签发。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "lokasi-uji",
+     "teks": {
+      "id": "Tanyakan laboratorium penguji, lokasinya, dan tipe modul yang diuji",
+      "en": "Ask which laboratory tested, where it is and which module types were tested",
+      "zh": "询问测试实验室、所在地点以及受测组件型号"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "tkdn",
+     "teks": {
+      "id": "Periksa sertifikat TKDN di situs Kementerian Perindustrian",
+      "en": "Check the local content (TKDN) certificate on the Industry Ministry site",
+      "zh": "在工业部网站查验本地成分(TKDN)证书"
+     },
+     "ket": {
+      "id": "Nilai TKDN pada sertifikat berlaku 5 tahun sejak terbit. Pastikan masih berlaku sampai serah terima.",
+      "en": "The TKDN value is valid for 5 years from issue. Check it still holds at handover.",
+      "zh": "TKDN数值自签发起有效5年，须确认移交时仍有效。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "tipe",
+     "teks": {
+      "id": "Cocokkan tipe di sertifikat TKDN dan SNI dengan faktur dan label",
+      "en": "Match the type on the TKDN and SNI certificates with the invoice and label",
+      "zh": "核对TKDN和SNI证书型号与发票及铭牌一致"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "asal",
+     "teks": {
+      "id": "Cocokkan lokasi pabrik dengan dokumen pengapalan dan minta daftar asal komponen",
+      "en": "Match the factory location with shipping papers and ask for component origins",
+      "zh": "核对工厂地点与装运单据，并索取部件原产地清单"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "uji-garansi",
+     "teks": {
+      "id": "Periksa hasil uji, syarat garansi, dan keuangan pabrikan",
+      "en": "Check test results, warranty terms and the maker's finances",
+      "zh": "审查测试结果、质保条款和厂商财务状况"
+     },
+     "ket": {
+      "id": "Status Tier 1 BloombergNEF bukan ukuran mutu.",
+      "en": "BloombergNEF Tier 1 status is not a measure of quality.",
+      "zh": "BloombergNEF的Tier 1名单并非质量评级。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "tanda-sni",
+     "teks": {
+      "id": "Saat barang datang, periksa Tanda SNI pada setiap modul",
+      "en": "On delivery, check the SNI mark on every module",
+      "zh": "到货时检查每块组件上的SNI标志"
+     },
+     "ket": {
+      "id": "Tanda harus ada di modul, bukan hanya di kardus.",
+      "en": "The mark must be on the module, not just the box.",
+      "zh": "标志须在组件本体上，而非仅在包装箱上。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
+     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+     "tanggal": "2021-01-07"
+    },
+    {
+     "nama": "Permenperin 35/2025, ketentuan dan tata cara sertifikasi TKDN",
+     "url": "https://peraturan.bpk.go.id/Details/333003/permenperin-no-35-tahun-2025",
+     "tanggal": "2025-09-11"
+    },
+    {
+     "nama": "Permenperin 35/2025, ketentuan dan tata cara sertifikasi TKDN dan BMP (Pasal 44)",
+     "url": "https://peraturan.bpk.go.id/Details/333003",
+     "tanggal": "2025-09-11"
+    },
+    {
+     "nama": "BloombergNEF, metodologi Tier 1 (dokumen pabrikan inverter)",
+     "url": "https://assets.bnef.com/public/tiering/invertermethodology",
+     "tanggal": "2026"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "jadwal-pengadaan",
+   "judul": {
+    "id": "Jadwal pengadaan mundur dari tanggal operasi",
+    "en": "Procurement schedule counted back from operation date",
+    "zh": "从投运日期倒排的采购计划"
+   },
+   "ringkas": {
+    "id": "Urutkan pemeriksaan aturan, kontrak, pengiriman, dan uji sebelum sistem beroperasi.",
+    "en": "Sequence rule checks, contracting, delivery and testing before the system starts up.",
+    "zh": "在系统投运前，依次安排合规核查、签约、运输和测试。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal operasi yang ditargetkan",
+     "en": "Target operation date",
+     "zh": "目标投运日期"
+    },
+    "arah": "mundur"
+   },
+   "butir": [
+    {
+     "k": "cakupan-tkdn",
+     "teks": {
+      "id": "Periksa apakah proyek masuk cakupan wajib produk dalam negeri",
+      "en": "Check whether the project falls under the local product requirement",
+      "zh": "确认项目是否属于强制使用国产产品的范围"
+     },
+     "ket": {
+      "id": "Permen ESDM 11/2024 mencakup pembangkit energi terbarukan yang dibangun untuk kepentingan umum.",
+      "en": "Permen ESDM 11/2024 covers renewable energy plants built for public supply.",
+      "zh": "能源部条例11/2024涵盖为公共供电而建的可再生能源电站。"
+     },
+     "hari": 180,
+     "dasar": "saran"
+    },
+    {
+     "k": "buku-apresiasi",
+     "teks": {
+      "id": "Bila tercakup, pakai buku apresiasi produk dalam negeri saat pengadaan",
+      "en": "If covered, use the domestic product appreciation book in procurement",
+      "zh": "如属适用范围，采购时须使用国产产品目录"
+     },
+     "ket": {
+      "id": "Bila buku belum tersedia, pakai daftar produk dalam negeri Kementerian Perindustrian.",
+      "en": "If the book is not available, use the Industry Ministry's domestic product list.",
+      "zh": "目录尚未发布时，使用工业部国产产品清单。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "bea-masuk",
+     "teks": {
+      "id": "Bila memenuhi syarat, ajukan pembebasan bea masuk sebelum impor",
+      "en": "If eligible, apply for the import duty exemption before importing",
+      "zh": "符合条件的，须在进口前申请免征关税"
+     },
+     "ket": {
+      "id": "PMK 66/PMK.010/2015 untuk pembangkit kepentingan umum. Keputusan tidak berlaku surut.",
+      "en": "PMK 66/PMK.010/2015 covers public supply plants. The decision is not retroactive.",
+      "zh": "财政部条例66/PMK.010/2015适用于公共供电电站，决定不溯及既往。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "izin-kontraktor",
+     "teks": {
+      "id": "Cek IUJPTL, SBUJPTL, dan sertifikat kompetensi tenaga teknik kontraktor",
+      "en": "Check the contractor's service licence, business certificate and staff competency",
+      "zh": "核查承包商的电力服务许可、企业资质和技术人员资格"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "klausul",
+     "teks": {
+      "id": "Bila tercakup, cantumkan sanksi administratif TKDN dalam kontrak",
+      "en": "If covered, write the TKDN administrative sanctions into the contract",
+      "zh": "如属适用范围，合同须写明TKDN行政处罚条款"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "angkut",
+     "teks": {
+      "id": "Sepakati kemasan modul dan minta ringkasan uji UN 38.3 untuk baterai",
+      "en": "Agree module packing and ask for the UN 38.3 test summary for batteries",
+      "zh": "约定组件包装要求，并索取电池UN 38.3测试摘要"
+     },
+     "ket": null,
+     "hari": 45,
+     "dasar": "saran"
+    },
+    {
+     "k": "k3",
+     "teks": {
+      "id": "Siapkan prosedur tertulis dan tenaga bersertifikat untuk kerja di ketinggian",
+      "en": "Prepare written procedures and certified workers for work at height",
+      "zh": "为高处作业准备书面程序和持证人员"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "komisioning",
+     "teks": {
+      "id": "Lakukan uji komisioning mengacu IEC 62446-1 dan rekam nomor seri",
+      "en": "Commission to IEC 62446-1 and record serial numbers",
+      "zh": "按IEC 62446-1进行调试测试并记录序列号"
+     },
+     "ket": null,
+     "hari": 14,
+     "dasar": "saran"
+    },
+    {
+     "k": "verifikasi-tkdn",
+     "teks": {
+      "id": "Bila tercakup, selesaikan verifikasi TKDN sebelum serah terima proyek",
+      "en": "If covered, complete TKDN verification before project handover",
+      "zh": "如属适用范围，须在项目移交前完成TKDN核查"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "slo",
+     "teks": {
+      "id": "Pastikan SLO terbit sebelum instalasi beroperasi",
+      "en": "Make sure the operating worthiness certificate (SLO) is issued before start-up",
+      "zh": "确保投运前取得运行合格证书(SLO)"
+     },
+     "ket": null,
+     "hari": 0,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/296563",
+     "tanggal": "2024-07-30"
+    },
+    {
+     "nama": "PMK 66/PMK.010/2015, bea masuk barang modal pembangkit",
+     "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
+     "tanggal": "2015-03-27"
+    },
+    {
+     "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/175261",
+     "tanggal": "2021-06-11"
+    },
+    {
+     "nama": "49 CFR 173.185, Lithium cells and batteries (Cornell LII)",
+     "url": "https://www.law.cornell.edu/cfr/text/49/173.185",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "IEA PVPS Task 13, Review of Failures of Photovoltaic Modules",
+     "url": "https://iea-pvps.org/key-topics/review-of-failures-of-photovoltaic-modules-final/",
+     "tanggal": "2014"
+    },
+    {
+     "nama": "Permenaker 9/2016, K3 dalam pekerjaan pada ketinggian (Pasal 2, 3, 32 dan bab prosedur kerja)",
+     "url": "https://peraturan.go.id/files/bn386-2016.pdf",
+     "tanggal": "2016-03-10"
+    },
+    {
+     "nama": "IEC 62446-1, pengujian, dokumentasi, dan komisioning PLTS tersambung jaringan",
+     "url": "https://webstore.iec.ch/en/publication/63726",
+     "tanggal": "2018"
+    },
+    {
+     "nama": "Perpres 112/2022, percepatan energi terbarukan",
+     "url": "https://peraturan.bpk.go.id/Details/225308",
+     "tanggal": "2022-09-13"
+    },
+    {
+     "nama": "UU 30/2009 tentang Ketenagalistrikan (Pasal 44 ayat 4)",
+     "url": "https://peraturan.bpk.go.id/Download/28096/UU%20Nomor%2030%20Tahun%202009.pdf",
+     "tanggal": "2009-09-23"
+    },
+    {
+     "nama": "Kementerian ESDM, Pentingnya NIDI untuk Keselamatan Ketenagalistrikan",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/pentingnya-nidi-untuk-keselamatan-ketenagalistrikan",
+     "tanggal": "2022-02-03"
+    },
+    {
+     "nama": "SI UJANG Gatrik, cek validitas sertifikat",
+     "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "catatan": {
+    "id": "Jumlah hari pada butir saran adalah perkiraan lama kerja, bukan tenggat aturan; sesuaikan dengan jadwal kirim dan kontrak Anda. Butir aturan tidak diberi hitungan hari, kecuali SLO: paling lambat pada tanggal operasi.",
+    "en": "Day counts on suggested items are work estimates, not legal deadlines; adjust them to your delivery schedule and contract. Rule items have no day count, except the SLO: no later than the operation date.",
+    "zh": "建议项的天数为工作时间估计，并非法定期限，请按您的交货和合同安排调整。法规项不设天数，SLO除外：最迟于投运日取得。"
+   }
+  }
+ ]
+}

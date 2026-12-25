@@ -3,8 +3,10 @@
    Hash proyek (#<id proyek>) tetap membuka lembar proyek di tab Proyek; hash lama (#hitung, #plts-atap, #harga-komponen, #obligasi) menunjuk tab pemiliknya lewat cocok(). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 await mulaiHalaman();
+ringkasPonsel({ per: 5 });
 tabHalaman("tabInv", { label: "ivh.tab", tab: [
   { k: "proyek", ikon: "proyek", teks: "ivh.tab.proyek", panel: "pnProyek", cocok: (h) => !/^#(jalur|model|peluang|hitung|plts-atap|pembiayaan|obligasi|jetp|insentif|taksonomi|komitmen|matriks|biaya|harga-komponen)$/.test(h), muat: () => import("/investasi.js") },
   { k: "jalur", ikon: "linimasa", teks: "ivh.tab.jalur", panel: "pnJalur", muat: () => import("/inv_jalur.js").then((m) => m.mulai()) },

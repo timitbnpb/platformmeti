@@ -11,6 +11,7 @@ import { paginasiHtml } from "/inti/paginasi.js";
 import { batangHtml, pasangBar } from "/analisis.js";
 import { kolom } from "/grafik.js";
 import { perTahun, temaBukti, BUKTI } from "/cerita_hitung.js";
+import { pasangDiskusi } from "/inti/diskusi.js";
 import { TEMA, STATUS, N, muatIsu, tgl, lengkap, pilTema, kartuIsu, saring, hitung } from "/isu_umum.js";
 
 // gaya grafik.js dipasang di sini karena halaman ini tidak memuatnya
@@ -48,8 +49,8 @@ function saringHtml(p) {
   const tm = hitung(D.baris, "tema"), st = hitung(D.baris, "status");
   return `<div class="jm-saring pt2-saring" role="group" aria-label="${esc(t("isu.saring"))}" data-pre="${p}">
     ${cariHtml({ id: p + "Q", label: t("isu.cari"), placeholder: t("isu.cari.ph") })}
-    ${pilihHtml({ id: p + "Tema", ikon: "jenis", label: t("isu.f.tema"), opsi: [["", t("isu.semua.tema")], ...Object.keys(TEMA).filter((k) => tm[k]).map((k) => [k, t("isu.tema." + k), TEMA[k], tm[k]])], nilai: S.tema })}
-    ${pilihHtml({ id: p + "St", ikon: "status", label: t("isu.f.status"), opsi: [["", t("isu.semua.status")], ...STATUS.filter((k) => st[k]).map((k) => [k, t("isu.st." + k), k === "aktif" ? "petir" : k === "mereda" ? "jam" : "centang", st[k]])], nilai: S.status })}
+    ${pilihHtml({ id: p + "Tema", ikon: "jenis", label: t("isu.f.tema"), opsi: [["", t("isu.f.tema")], ...Object.keys(TEMA).filter((k) => tm[k]).map((k) => [k, t("isu.tema." + k), TEMA[k], tm[k]])], nilai: S.tema })}
+    ${pilihHtml({ id: p + "St", ikon: "status", label: t("isu.f.status"), opsi: [["", t("isu.f.status")], ...STATUS.filter((k) => st[k]).map((k) => [k, t("isu.st." + k), k === "aktif" ? "petir" : k === "mereda" ? "jam" : "centang", st[k]])], nilai: S.status })}
     ${hapusHtml({ id: p + "Hapus", label: t("isu.f.hapus") })}</div>`;
 }
 function pasangSaring(p) {
@@ -160,7 +161,13 @@ async function rute() {
   if (!mode) { document.title = t("isu.title"); return; }
   for (const p of ["isuNasional", "isuDaerah", "isuLini", "isuFakta"]) $(p).hidden = true;
   det.innerHTML = hantuHtml(5);
-  try { await (await import("/isu_detail.js")).tampilDetail(det, D, h); } catch { det.innerHTML = galatHtml("layanan"); }
+  try { await (await import("/isu_detail.js")).tampilDetail(det, D, h);
+    const i = D.baris.find((x) => x.id === h);
+    if (i && dariHash() === h) {
+      det.insertAdjacentHTML("beforeend", exHtml({ id: "isu-d-diskusi", ikon: "diskusi", topik: t("ds.diskusi"), judulHtml: esc(t("ds.diskusi.isu")), subHtml: " ", isiHtml: `<div id="isuDiskusi"></div>`, tingkat: "h3" }));
+      pasangDiskusi($("isuDiskusi"), { jenis: "isu", id: h, judul: i.judul, url: "/isu#" + h });
+    }
+  } catch { det.innerHTML = galatHtml("layanan"); }
   scrollTo({ top: 0 });
 }
 

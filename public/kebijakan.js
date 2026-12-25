@@ -3,6 +3,7 @@
    Data /data/kebijakan_info.json (scripts/pipa/kebijakan_info.mjs); teks /data/teks_kebijakan.json. Hanya informasi. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, hantuHtml } from "/inti/umum.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { muatTeks, tt, L, num, tgl, tautan, url, seksi, catatan, narasi, sumber, butuhDaftar, tabel, labelPil, garisSvg, bendera, saatBahasa } from "/info_kerangka.js";
 import { bagPantau, bagMatriks, gayaGrafik, batasiGrafik } from "/keb_pantau.js";
@@ -60,7 +61,7 @@ function bagDampak() {
   pasangBar($("s-dampak"));
   tabel($("t-dampak"), { baris: d.regulasi_terbaru, per: 8, urut: { k: "tanggal", arah: -1 }, label: tt("dampak.topik"), kolom: [
     { k: "tanggal", label: tt("tabel.tanggal"), v: (r) => r.tanggal, f: (r) => esc(tgl(r.tanggal)) },
-    { k: "aturan", label: tt("tabel.aturan"), v: (r) => `${tt("jr." + r.jenis)} ${r.nomor}/${r.tahun}`, f: (r) => tautan(r.url, `${tt("jr." + r.jenis)} ${r.nomor}/${r.tahun}`) },
+    { k: "aturan", label: tt("tabel.aturan"), v: (r) => `${tt("jr." + r.jenis)} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`, f: (r) => tautan(r.url, `${tt("jr." + r.jenis)} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`) },
     { k: "judul", label: tt("tabel.judul"), v: (r) => r.judul },
     { k: "bidang", label: tt("tabel.bidang"), v: (r) => r.topik.length, f: (r) => (r.topik.length ? r.topik.map((t) => labelPil("bd." + t, "ok")).join(" ") : esc(tt("dampak.umum"))) },
     { k: "pdf", label: tt("tabel.naskah"), tengah: true, v: () => null, f: (r) => (url(r.pdf) ? tautan(r.pdf, "PDF") : "-") },
@@ -72,7 +73,7 @@ function bagAsean() {
   const bar = batangHtml(ada.map((n) => ({ id: n.iso3, label: n.nama, labelHtml: bendera(n.iso3, n.nama), sorot: n.iso3 === "IDN", bagian: [{ nilai: n.karbon.nilai, kelas: n.iso3 === "IDN" ? "jm-an-id" : "jm-an-c2" }], teks: `${num(n.karbon.nilai, 0)} g/kWh (${n.karbon.tahun})` })), { label: tt("asean.bar"), satuan: "g" });
   $("s-asean").innerHTML = seksi({
     id: "asean", ik: "asean", topik: tt("asean.topik"), judul: tt("asean.judul", { r: idn, n: ada.length, v: num(ada[idn - 1].karbon.nilai, 0) }), sub: tt("asean.sub"), csv: true,
-    isi: `${narasi(tt("asean.narasi"))}<p class="inf-narasi"><a href="/asean">${esc(tt("asean.tautan"))}</a></p><h3 class="jm-bantu">${esc(tt("asean.bar"))}</h3>${bar}<div id="t-asean"></div>${butuhDaftar(d.butuh_unduhan, ["kebijakan_asean"])}${sumber([{ sumber: "Our World in Data energy-data (memuat Ember)", url: "https://github.com/owid/energy-data", tanggal: d.dibangun_pada, tahun: 2025 }])}`,
+    isi: `${narasi(tt("asean.narasi"))}<p class="inf-narasi"><a href="/banding?tab=asean">${esc(tt("asean.tautan"))}</a></p><h3 class="jm-bantu">${esc(tt("asean.bar"))}</h3>${bar}<div id="t-asean"></div>${butuhDaftar(d.butuh_unduhan, ["kebijakan_asean"])}${sumber([{ sumber: "Our World in Data energy-data (memuat Ember)", url: "https://github.com/owid/energy-data", tanggal: d.dibangun_pada, tahun: 2025 }])}`,
   });
   pasangBar($("s-asean"));
   tabel($("t-asean"), { baris: ada, per: 10, urut: { k: "karbon", arah: -1 }, label: tt("asean.topik"), kolom: [
@@ -121,7 +122,7 @@ function bagRingkas() {
     isi: `${narasi(tt("ringkas.narasi"))}<div class="inf-sel"><span></span><button type="button" class="jm-tbl" id="cetak-ringkas">${esc(tt("ringkas.cetak"))}</button></div><article class="inf-lembar">
       <div class="inf-lembar-kop"><div><h3>${esc(tt("ringkas.kop"))}</h3><p class="jm-bantu">${esc(tt("ringkas.periode", { tanggal: tgl(d.dibangun_pada) }))}</p></div></div>
       <div><h4>${esc(tt("ringkas.satu"))}</h4><p>${esc(tt("ringkas.b_target", { mw: num(rup.min), tahun: rup.tahun, per: num(c.per_tahun_mw), hist: num(c.laju_historis_mw_per_tahun_2015_2024, 1), x: num(c.kali_laju_historis, 1) }))}</p></div>
-      <div><h4>${esc(tt("ringkas.dua"))}</h4><p>${esc(tt("ringkas.b_aturan"))}</p><p>${kunci.map((r) => tautan(r.url, `${tt("jr." + r.jenis)} ${r.nomor}/${r.tahun}`)).join(", ")}</p></div>
+      <div><h4>${esc(tt("ringkas.dua"))}</h4><p>${esc(tt("ringkas.b_aturan"))}</p><p>${kunci.map((r) => tautan(r.url, `${tt("jr." + r.jenis)} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)).join(", ")}</p></div>
       <div><h4>${esc(tt("ringkas.tiga"))}</h4><p>${esc(tt("ringkas.b_ruu", { nama: ruu.nama, tahap: tt("lk." + ruu.tahap), tanggal: tgl(ruu.tanggal) }))} ${labelPil("pelacak.belum_dpr")}</p></div>
       <div><h4>${esc(tt("ringkas.empat"))}</h4><p>${esc(tt("ringkas.b_kosong"))}</p></div>
       <p class="jm-bantu">${esc(tt("ringkas.kaki"))}</p></article>${sumber(SUM())}`,
@@ -147,6 +148,7 @@ async function gambar() {
 
 (async () => {
   await mulaiHalaman();
+  ringkasPonsel({ per: 5 });
   $("isi").innerHTML = hantuHtml(6);
   try { [d] = await Promise.all([muatData("kebijakan_info.json"), muatTeks("kebijakan")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();

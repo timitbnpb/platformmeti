@@ -20,7 +20,7 @@ function tabKonsorsium() {
 function tabPengembang() {
   const el = document.getElementById("swe-c-peng"); if (!el) return;
   const baris = pselRows().filter((r) => r.pengembang.length);
-  tabel(el, { satuan: "swe.u.proyek", per: 8, urutAwal: 0, menurun: false, kolom: [
+  tabel(el, { satuan: "swe.u.proyek_k", per: 8, urutAwal: 0, menurun: false, kolom: [
     { label: t("swe.c.proyek_kota"), v: (r) => r.kota, f: (r) => `<span class="rg3-idk"><b>${esc(r.kota)}</b><small>${esc(r.provinsi)}</small></span>` },
     { label: t("swe.c.pengembang"), v: (r) => r.pengembang.map((p) => p.nama).join(), f: (r) => r.pengembang.map((p) => orgLogoSel(p.organisasi_id, p.nama.replace(/^Badan Pengelola Investasi Daya Anagata Nusantara \(Danantara\)$/, "Danantara"))).join("") },
     { label: t("swe.c.status"), v: (r) => statusDari(r), f: (r) => pil("swe.st.", statusDari(r)) },
@@ -33,7 +33,7 @@ export function mulai(el) {
   const P = B.sw.program, ik = { t1: "kawasan", dpt: "orang", t2: "gedung", lima: "bendera" };
   const kartu = (x) => `<li>${ikon(ik[x.k] || "info", 18)}<div><p><b>${esc(t("swe.c.tahap." + x.k))}</b></p><p>${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`;
   el.innerHTML = [
-    ex({ id: "swe-c-tahap", ikon: "kawasan", topik: t("swe.c.ey.tahap"), judulHtml: esc(t("swe.c.j.tahap", { kota: P.ringkas.kota })), subHtml: esc(tx(P.ringkas.ket)), isiHtml: `<ul class="swe-daftar">${P.tahap.map(kartu).join("")}</ul>${catatan("swe.c.n.tahap")}`, kakiHtml: kakiSumber([P.ringkas.sumber_id, P.ringkas.sumber_id2, ...P.tahap.flatMap((x) => [x.sumber_id, x.sumber_id2])]) }),
+    ex({ id: "swe-c-tahap", ikon: "kawasan", topik: t("swe.c.ey.tahap"), judulHtml: esc(t("swe.c.j.tahap", { kota: P.ringkas.kota })), subHtml: esc(tx(P.ringkas.ket)), isiHtml: `<ul class="jm-md-daftar">${P.tahap.map(kartu).join("")}</ul>${catatan("swe.c.n.tahap")}`, kakiHtml: kakiSumber([P.ringkas.sumber_id, P.ringkas.sumber_id2, ...P.tahap.flatMap((x) => [x.sumber_id, x.sumber_id2])]) }),
     ex({ id: "swe-c-kons", ikon: "gedung", topik: t("swe.c.ey.kons"), judulHtml: esc(t("swe.c.j.kons", { n: P.konsorsium.length })), subHtml: esc(t("swe.c.s.kons")), isiHtml: `<div id="swe-c-tab"></div>${catatan("swe.c.n.kons")}`, kakiHtml: kakiSumber(["tahap2"]) }),
     ex({ id: "swe-c-pengembang", ikon: "tabel", topik: t("swe.c.ey.peng"), judulHtml: esc(t("swe.c.j.peng")), subHtml: esc(t("swe.c.s.peng")), isiHtml: `<div id="swe-c-peng"></div>`, kakiHtml: kakiSumber(["bali", "bekasi", "bogor"]) }),
     ex({ id: "swe-c-celah", ikon: "tanya", topik: t("swe.ey.celah"), judulHtml: esc(t("swe.j.celah")), isiHtml: daftarCelah([B.sw.celah[1], B.sw.celah[5]]) }),

@@ -119,13 +119,8 @@ test("/masuk: graf impor statis masuk.js kecil dan tidak menarik kepala situs", 
   assert.match(masuk, /await mulaiBahasa\(saya\.bahasa\)/);
 });
 
-test("beranda: muatan awal tidak menarik data berat bagian bawah", () => {
-  const s = baca("beranda.js"), awal = s.slice(s.indexOf("async function main()"), s.indexOf('document.addEventListener("jm:bahasa"'));
-  assert.ok(awal.includes("pasangBawah(R)"), "penjaga: blok muatan awal terbaca");
-  assert.doesNotMatch(awal, /gambarDataset/, "dataset digambar pasangBawah saat digulir");
-  assert.doesNotMatch(awal, /muat\("regulasi"\)/, "kartu digambar dari ringkas");
-  assert.match(awal, /saatDekat\("eko", \[[^\]]*\], gambarEkosistem\)/);
-  assert.match(awal, /saatDekat\("jalur", \["ekoJalur"\], gambarJalur\)/);
-  assert.doesNotMatch(awal, /gambar(Ekosistem|Jalur)\(/);
-  assert.match(s, /new IntersectionObserver\(/);
+test("beranda: muatan awal tidak menarik data berat", () => {
+  const s = baca("beranda.js");
+  assert.match(s, /ambil\("\/data\/beranda\.json"\)/, "penjaga: beranda membaca potret kecilnya");
+  assert.doesNotMatch(s, /(regulasi|proyek|organisasi|proyek_terpadu)\.json|muat\("(regulasi|proyek|organisasi)"\)/);
 });

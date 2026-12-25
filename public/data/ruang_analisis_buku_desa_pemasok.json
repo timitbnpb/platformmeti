@@ -1,0 +1,576 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "jumlah": 14,
+ "baris": [
+  {
+   "id": "desa-gelap-peta",
+   "grup": "wilayah",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "peta",
+   "sumber": [
+    "desa_listrik.json"
+   ],
+   "judul": {
+    "id": "Di provinsi mana masih ada desa tanpa listrik sama sekali?",
+    "en": "Which provinces still have villages with no power at all?",
+    "zh": "哪些省份仍有完全无电的村庄？"
+   },
+   "tanya": {
+    "id": "Berapa desa di tiap provinsi yang belum berlistrik pada 2024?",
+    "en": "How many villages per province had no electricity in 2024?",
+    "zh": "2024年各省有多少村庄未通电？"
+   },
+   "inti": {
+    "id": "di seluruh Indonesia belum berlistrik pada 2024",
+    "en": "across Indonesia had no electricity in 2024",
+    "zh": "是2024年全国未通电村庄"
+   },
+   "satuan": {
+    "id": "desa",
+    "en": "villages",
+    "zh": "个村"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Statistik Ketenagalistrikan 2024, Ditjen Gatrik ESDM. Hitungan desa, bukan dusun atau rumah tangga. Provinsi bernilai 0 memang tercatat 0.",
+    "en": "ESDM electricity statistics 2024. Counts villages, not hamlets or households. A zero is a recorded zero."
+   },
+   "tautan": [
+    "/akses-energi",
+    "/desa-energi"
+   ]
+  },
+  {
+   "id": "desa-gelap-tren",
+   "grup": "wilayah",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "kolom",
+   "sumber": [
+    "desa_listrik.json"
+   ],
+   "judul": {
+    "id": "Seberapa cepat desa tanpa listrik berkurang?",
+    "en": "How fast is the number of unpowered villages falling?",
+    "zh": "无电村庄减少得有多快？"
+   },
+   "tanya": {
+    "id": "Berapa desa belum berlistrik tiap tahun, 2019 sampai 2024?",
+    "en": "How many villages had no power each year, 2019 to 2024?",
+    "zh": "2019至2024年每年有多少村庄无电？"
+   },
+   "inti": {
+    "id": "belum berlistrik pada tahun terakhir data",
+    "en": "had no power in the latest data year",
+    "zh": "是最近数据年份的无电村庄"
+   },
+   "satuan": {
+    "id": "desa",
+    "en": "villages",
+    "zh": "个村"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Jumlah desa dikurangi desa terlistriki, per tahun, dari Statistik Ketenagalistrikan 2024. Jumlah desa berubah antartahun karena pemekaran.",
+    "en": "Total villages minus electrified villages per year, from the 2024 electricity statistics. The village count changes across years."
+   },
+   "tautan": [
+    "/akses-energi"
+   ]
+  },
+  {
+   "id": "desa-lokasi-gelap",
+   "grup": "wilayah",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "batang",
+   "sumber": [
+    "akses_energi.json"
+   ],
+   "judul": {
+    "id": "Di wilayah mana dusun dan desa masih gelap?",
+    "en": "Where are hamlets and villages still unpowered?",
+    "zh": "哪些地区的村落仍无电？"
+   },
+   "tanya": {
+    "id": "Bagaimana sebaran lokasi (desa dan dusun) belum berlistrik menurut wilayah, Juli 2026?",
+    "en": "How are unpowered locations (villages and hamlets) spread by region, July 2026?",
+    "zh": "2026年7月无电地点按地区如何分布？"
+   },
+   "inti": {
+    "id": "desa dan dusun belum berlistrik menurut data Juli 2026",
+    "en": "villages and hamlets without power in July 2026 data",
+    "zh": "是2026年7月数据中的无电村落"
+   },
+   "satuan": {
+    "id": "lokasi",
+    "en": "locations",
+    "zh": "个地点"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Keterangan Ditjen Gatrik yang diberitakan Kontan. Lokasi mencakup desa dan dusun, jadi tidak bisa dibandingkan dengan hitungan desa 2024.",
+    "en": "ESDM statement reported by Kontan. Locations include hamlets, so they are not comparable with the 2024 village count."
+   },
+   "tautan": [
+    "/akses-energi"
+   ]
+  },
+  {
+   "id": "desa-solar-bpp",
+   "grup": "teknologi",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "dedieselisasi.json"
+   ],
+   "judul": {
+    "id": "Di pulau mana PLTS plus baterai bisa lebih murah dari listrik PLN?",
+    "en": "On which islands could solar plus battery undercut PLN supply cost?",
+    "zh": "哪些海岛上光伏加储能可能低于PLN供电成本？"
+   },
+   "tanya": {
+    "id": "Bagaimana biaya PLTS plus baterai (asumsi) dibanding biaya pokok pembangkitan sistem terpencil?",
+    "en": "How does assumed solar plus battery cost compare with isolated-system supply cost?",
+    "zh": "假设的光伏加储能成本与偏远系统供电成本相比如何？"
+   },
+   "inti": {
+    "id": "sistem terpencil punya biaya pokok di atas asumsi rendah PLTS plus baterai",
+    "en": "isolated systems have supply cost above the low solar plus battery assumption",
+    "zh": "个偏远系统的供电成本高于光伏加储能低位假设值"
+   },
+   "satuan": {
+    "id": "sistem",
+    "en": "systems",
+    "zh": "个系统"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi rendah PLTS plus baterai 14 sen USD per kWh, kurs Rp16.000. Dengan asumsi dasar 18 sen (Rp2.880), tidak ada sistem bernama di data ini yang melampauinya. Biaya pokok 2020 menurut Kepmen ESDM. Grafik memuat 14 biaya tertinggi; pulau dengan tarif gabungan sistem kecil lainnya tidak dipakai. Bukan studi kelayakan.",
+    "en": "Low assumption of 14 US cents per kWh for solar plus battery at Rp16,000 per USD. At the 18 cent base case (Rp2,880) no named system in this data exceeds it. 2020 supply cost per ESDM decree. Shows the 14 highest; islands sharing the generic small-system figure are excluded. Not a feasibility study."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "satuanNilai": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   }
+  },
+  {
+   "id": "desa-umur-mati",
+   "grup": "wilayah",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "kolom",
+   "sumber": [
+    "desa_energi_mandiri.json"
+   ],
+   "judul": {
+    "id": "Berapa lama pembangkit desa bertahan sebelum berhenti?",
+    "en": "How long do village power plants last before stopping?",
+    "zh": "村级电站停运前能维持多久？"
+   },
+   "tanya": {
+    "id": "Dari kasus yang diberitakan, berapa tahun jarak antara dibangun dan berhenti?",
+    "en": "In reported cases, how many years between building and stopping?",
+    "zh": "在报道案例中，建成到停运相隔几年？"
+   },
+   "inti": {
+    "id": "tahun median sampai berhenti pada kasus yang diberitakan",
+    "en": "median years to stoppage in reported cases",
+    "zh": "是报道案例中到停运的年数中位数"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Kasus rusak atau mati yang tahun bangun dan tahun berhentinya diketahui, dari liputan media. Bukan sensus; kasus gagal lebih sering diberitakan.",
+    "en": "Broken or stopped cases with known build and stop years, from media coverage. Not a census; failures are reported more often."
+   },
+   "tautan": [
+    "/desa-energi"
+   ],
+   "satuanNilai": {
+    "id": "kasus",
+    "en": "cases",
+    "zh": "个案例"
+   }
+  },
+  {
+   "id": "desa-nasib-jenis",
+   "grup": "wilayah",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "desa_energi_mandiri.json"
+   ],
+   "judul": {
+    "id": "Pembangkit desa mana yang masih hidup?",
+    "en": "Which village plants are still running?",
+    "zh": "哪些村级电站仍在运行？"
+   },
+   "tanya": {
+    "id": "Bagaimana status PLTS, PLTMH, dan biogas desa dalam kasus yang dikumpulkan?",
+    "en": "What is the status of village solar, hydro and biogas in collected cases?",
+    "zh": "收集案例中村级光伏、微水电和沼气状态如何？"
+   },
+   "inti": {
+    "id": "kasus yang diberitakan sudah rusak atau mati",
+    "en": "reported cases are broken or stopped",
+    "zh": "个报道案例已损坏或停运"
+   },
+   "satuan": {
+    "id": "kasus",
+    "en": "cases",
+    "zh": "个案例"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Kasus dikurasi dari liputan terbuka, bukan sensus, jadi tidak menunjukkan tingkat kegagalan nasional. Status dicatat saat kasus diberitakan, belum tentu keadaan sekarang.",
+    "en": "Cases curated from open media coverage, not a census, so not a national failure rate. Status is as reported at the time, not necessarily today's."
+   },
+   "tautan": [
+    "/desa-energi"
+   ]
+  },
+  {
+   "id": "desa-mikrohidro",
+   "grup": "teknologi",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "batang",
+   "sumber": [
+    "peluang.json"
+   ],
+   "judul": {
+    "id": "Provinsi mana punya potensi air kecil terbesar untuk desa?",
+    "en": "Which provinces have the most small-hydro potential for villages?",
+    "zh": "哪些省份的村级小水电潜力最大？"
+   },
+   "tanya": {
+    "id": "Di mana potensi minihidro dan mikrohidro menurut RUEN paling besar?",
+    "en": "Where is mini and micro hydro potential largest per the national energy plan?",
+    "zh": "按国家能源总体规划，小微水电潜力何处最大？"
+   },
+   "inti": {
+    "id": "potensi minihidro dan mikrohidro nasional menurut data 2015",
+    "en": "national mini and micro hydro potential per 2015 data",
+    "zh": "是按2015年数据的全国小微水电潜力"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "resmi",
+   "metode": {
+    "id": "RUEN (Perpres 22/2017) Tabel 40, data potensi 2015 untuk 34 provinsi. Potensi teoretis, belum tentu layak di desa Anda. Data repo memuat angka untuk 31 provinsi.",
+    "en": "National energy plan (Perpres 22/2017) table 40, 2015 potential for 34 provinces. Theoretical potential, not site feasibility. The repo data holds values for 31 provinces."
+   },
+   "tautan": [
+    "/hidro",
+    "/desa-energi"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   }
+  },
+  {
+   "id": "pasok-pabrik-peta",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "peta",
+   "sumber": [
+    "rantai_plts.json"
+   ],
+   "judul": {
+    "id": "Di provinsi mana pabrik modul surya berada?",
+    "en": "Which provinces host solar module factories?",
+    "zh": "光伏组件工厂位于哪些省份？"
+   },
+   "tanya": {
+    "id": "Berapa kapasitas pabrik modul per tahun di tiap provinsi?",
+    "en": "How much module capacity per year does each province have?",
+    "zh": "各省组件年产能是多少？"
+   },
+   "inti": {
+    "id": "kapasitas pabrik modul ada di provinsi teratas",
+    "en": "of module capacity sits in the top province",
+    "zh": "的组件产能位于第一大省"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Daftar pabrikan modul DJEBTKE ESDM. Pabrik tanpa angka kapasitas tidak ikut dijumlah. Satuan grafik MWp per tahun. Sumber lain menyebut total jauh lebih rendah: Kemenperin 4.300 MWp (2025), Kemenko Perekonomian 10.994 MWp (2026).",
+    "en": "ESDM list of module makers. Factories without a capacity figure are not summed. Chart in MWp per year. Other sources report far lower totals: Ministry of Industry 4,300 MWp (2025), Coordinating Ministry for Economic Affairs 10,994 MWp (2026)."
+   },
+   "tautan": [
+    "/industri"
+   ],
+   "satuanNilai": {
+    "id": "MWp/tahun",
+    "en": "MWp/year",
+    "zh": "MWp/年"
+   }
+  },
+  {
+   "id": "pasok-pabrik-pasar",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "rantai_plts.json"
+   ],
+   "judul": {
+    "id": "Berapa kapasitas modul yang melayani pasar dalam negeri?",
+    "en": "How much module capacity serves the domestic market?",
+    "zh": "有多少组件产能服务国内市场？"
+   },
+   "tanya": {
+    "id": "Di tiap kota, berapa kapasitas untuk dalam negeri, keduanya, atau ekspor saja?",
+    "en": "By city, how much capacity is domestic, both, or export only?",
+    "zh": "各城市的产能中，内销、兼营、仅出口各多少？"
+   },
+   "inti": {
+    "id": "kapasitas pabrik modul hanya untuk ekspor",
+    "en": "of module factory capacity is export only",
+    "zh": "的组件产能仅供出口"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Daftar pabrikan modul DJEBTKE ESDM, menurut pasar yang dicatat. Kapasitas terpasang pabrik, bukan produksi nyata. Tujuh kota terbesar. Sumber lain menyebut total jauh lebih rendah: Kemenperin 4.300 MWp (2025), Kemenko Perekonomian 10.994 MWp (2026).",
+    "en": "ESDM list of module makers by recorded market. Nameplate factory capacity, not output. Seven largest cities. Other sources report far lower totals: Ministry of Industry 4,300 MWp (2025), Coordinating Ministry for Economic Affairs 10,994 MWp (2026)."
+   },
+   "tautan": [
+    "/industri"
+   ],
+   "satuanNilai": {
+    "id": "MWp/tahun",
+    "en": "MWp/year",
+    "zh": "MWp/年"
+   }
+  },
+  {
+   "id": "pasok-pabrik-besar",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "batang",
+   "sumber": [
+    "rantai_plts.json"
+   ],
+   "judul": {
+    "id": "Pabrikan modul mana yang kapasitasnya paling besar?",
+    "en": "Which module makers have the largest capacity?",
+    "zh": "哪些组件厂商产能最大？"
+   },
+   "tanya": {
+    "id": "Seberapa terpusat kapasitas modul pada beberapa pabrikan?",
+    "en": "How concentrated is module capacity in a few makers?",
+    "zh": "组件产能在少数厂商中有多集中？"
+   },
+   "inti": {
+    "id": "kapasitas dipegang lima pabrikan terbesar",
+    "en": "of capacity is held by the five largest makers",
+    "zh": "的产能由前五大厂商掌握"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Daftar pabrikan modul DJEBTKE ESDM, hanya yang punya angka kapasitas. MWp per tahun. Masuk daftar bukan bukti sertifikat SNI atau TKDN. Sumber lain menyebut total jauh lebih rendah: Kemenperin 4.300 MWp (2025), Kemenko Perekonomian 10.994 MWp (2026).",
+    "en": "ESDM list of module makers with a capacity figure, MWp per year. Listing is not proof of SNI or TKDN certification. Other sources report far lower totals: Ministry of Industry 4,300 MWp (2025), Coordinating Ministry for Economic Affairs 10,994 MWp (2026)."
+   },
+   "tautan": [
+    "/industri"
+   ],
+   "satuanNilai": {
+    "id": "MWp/tahun",
+    "en": "MWp/year",
+    "zh": "MWp/年"
+   }
+  },
+  {
+   "id": "pasok-tkdn-rentang",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Berapa TKDN yang lazim dicapai tiap komponen?",
+    "en": "What local content does each component typically reach?",
+    "zh": "各部件通常达到多高的本地含量？"
+   },
+   "tanya": {
+    "id": "Berapa median dan nilai tertinggi TKDN sertifikat yang masih berlaku per komponen?",
+    "en": "What are the median and highest local content of valid certificates by component?",
+    "zh": "各部件有效证书的本地含量中位数和最高值是多少？"
+   },
+   "inti": {
+    "id": "median TKDN sertifikat modul surya yang masih berlaku",
+    "en": "median local content of valid solar module certificates",
+    "zh": "是有效光伏组件证书的本地含量中位数"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Sertifikat TKDN barang Kemenperin yang masih berlaku, hasil pencarian kata kunci, bukan sensus. Kategori dengan sedikit sertifikat (turbin, inverter) tidak mewakili.",
+    "en": "Valid Industry Ministry local-content certificates found by keyword search, not a census. Thin categories (turbines, inverters) are not representative."
+   },
+   "tautan": [
+    "/industri"
+   ]
+  },
+  {
+   "id": "pasok-pabrikan-tkdn",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "tabel",
+   "sumber": [
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Cukupkah pilihan pabrikan untuk punya dua pemasok?",
+    "en": "Are there enough makers to keep two suppliers?",
+    "zh": "厂商是否足够支撑双供应商？"
+   },
+   "tanya": {
+    "id": "Berapa pabrikan, sertifikat, dan provinsi asal per komponen ber-TKDN?",
+    "en": "How many makers, certificates and home provinces per certified component?",
+    "zh": "各认证部件有多少厂商、证书和来源省份？"
+   },
+   "inti": {
+    "id": "kategori komponen punya kurang dari lima pabrikan",
+    "en": "component categories have fewer than five makers",
+    "zh": "个部件类别的厂商少于五家"
+   },
+   "satuan": {
+    "id": "kategori",
+    "en": "categories",
+    "zh": "个类别"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Sertifikat TKDN barang Kemenperin yang masih berlaku, hasil pencarian kata kunci. Pabrikan dihitung menurut nama di sertifikat. Ejaan nama yang hanya berbeda tanda baca atau awalan PT dan CV digabung.",
+    "en": "Valid Industry Ministry certificates found by keyword search. Makers counted by the name on the certificate. Name spellings differing only in punctuation or the PT and CV prefix are merged."
+   },
+   "tautan": [
+    "/industri"
+   ]
+  },
+  {
+   "id": "pasok-impor-negara",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "dagang_komponen.json"
+   ],
+   "judul": {
+    "id": "Dari negara mana komponen surya diimpor?",
+    "en": "Which countries supply imported solar components?",
+    "zh": "光伏部件从哪些国家进口？"
+   },
+   "tanya": {
+    "id": "Berapa nilai impor sel dan modul, pengubah daya, dan baterai litium menurut negara asal pada tahun terakhir?",
+    "en": "What did imports of cells and modules, power converters and lithium batteries come to by origin in the latest year?",
+    "zh": "最近一年电池组件、变流器和锂电池按来源国进口额是多少？"
+   },
+   "inti": {
+    "id": "nilai impor tiga kelompok barang itu berasal dari Tiongkok",
+    "en": "of import value in these three groups comes from China",
+    "zh": "的三类进口额来自中国"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "UN Comtrade, pelapor Indonesia. Kode HS lebih luas dari PLTS: pengubah daya mencakup semua konverter statis, baterai mencakup semua baterai litium-ion.",
+    "en": "UN Comtrade, Indonesia as reporter. HS codes are wider than solar: converters include all static converters, batteries all lithium-ion batteries."
+   },
+   "tautan": [
+    "/industri"
+   ],
+   "satuanNilai": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "pasok-impor-tren",
+   "grup": "pelaku",
+   "modul": "paket_buku_desa_pemasok",
+   "bentuk": "garis",
+   "sumber": [
+    "dagang_komponen.json"
+   ],
+   "judul": {
+    "id": "Apakah impor inverter dan baterai masih naik?",
+    "en": "Are inverter and battery imports still rising?",
+    "zh": "逆变器和电池进口仍在增长吗？"
+   },
+   "tanya": {
+    "id": "Bagaimana nilai impor pengubah daya dan baterai litium tiap tahun?",
+    "en": "How have imports of power converters and lithium batteries moved by year?",
+    "zh": "变流器和锂电池进口额逐年如何变化？"
+   },
+   "inti": {
+    "id": "nilai impor kedua kelompok barang pada tahun terakhir data",
+    "en": "imported in both groups in the latest data year",
+    "zh": "是最近数据年份两类进口额"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "USD million",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "UN Comtrade, USD nominal. HS 850440 (semua konverter statis) dan 850760 (semua baterai litium-ion). Sel dan modul surya tidak dimasukkan karena kode HS-nya berubah pada 2022.",
+    "en": "UN Comtrade, nominal USD. HS 850440 (all static converters) and 850760 (all lithium-ion). Solar cells and modules are left out because their HS code changed in 2022."
+   },
+   "tautan": [
+    "/industri"
+   ]
+  }
+ ]
+}

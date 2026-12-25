@@ -2,7 +2,7 @@
    INP: chrome filter/sort berubah seketika; peta, corong, tabel menyusul lewat nanti(); tabel dipaging 50 baris. */
 import { buktiHtml, estPil } from "/inti/bukti.js";
 import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { esc, nanti, debounce, hantuHtml, galatHtml, ikon } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
@@ -22,14 +22,17 @@ import { mwProyek } from "/inti/mw.js";
 import { buatGrafik, warnai } from "/proyek_grafik.js";
 import { statusProyek } from "/inti/status_proyek.js";
 import "/inti/tip_grafik.js";
+import { barisRinci } from "/inti/agregat_proyek.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const $ = (id) => document.getElementById(id);
 const TAHUN = new Date().getFullYear();
 const TAHAP = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi"];
-const URUT_ST = [...TAHAP, "dibatalkan", "pembiayaan"];
+const URUT_ST = [...TAHAP, "ditunda", "dibatalkan"];
+URUT_ST.push("pembiayaan"); // entri Bank Dunia tanpa teknologi (inti/status_proyek.js)
 const TIDAK = "tidak-diketahui";
 const TEK_WARNA = { surya: "--data4", bayu: "--data3", hidro: "--data5", "panas-bumi": "--warn", bioenergi: "--data2", "biomassa-sampah": "--data1", penyimpanan: "--ink2", nuklir: "--bad" };
-const BATAS = 15;
+const BATAS = perLayar(15) < 15 ? 6 : 15; // di ponsel satu baris jadi kartu tinggi
 const PIN = '<svg class="jm-ik" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
 
 const lab = (awal, k) => (ada(awal + k) ? t(awal + k) : k || "-");
@@ -45,13 +48,14 @@ const lambat = {};
 const lazy = (u) => (lambat[u] ??= ambil(u).catch((e) => { delete lambat[u]; throw e; }));
 
 await mulaiHalaman();
+ringkasPonsel({ buka: "#exDaftar .jm-ex", per: 5 });
 pasangTender();
 const isi = $("isi");
 
 let DATA, PROG;
 try {
-  const [p, g] = await Promise.all([ambil("/data/proyek.json"), ambil("/data/program.json")]);
-  DATA = p; PROG = g;
+  const [p, g, tp] = await Promise.all([ambil("/data/proyek.json"), ambil("/data/program.json"), ambil("/data/proyek_terpadu.json")]);
+  DATA = { dibangun_pada: tp.dibangun_pada, baris: barisRinci(tp, p) }; PROG = g;
 } catch (e) {
   isi.innerHTML = `<div class="jm-kartu">${galatHtml("jaringan")}</div>`;
   isi.querySelector("[data-aksi=ulang]").addEventListener("click", () => location.reload());
@@ -93,7 +97,7 @@ const SEMUA = DATA.baris.map((p) => {
     psn: /\(PSN nomor \d+\)/i.test(p.nama || ""), peng: pengembang(p),
     cod: cods.length ? Math.min(...cods) : null, ada: Number.isFinite(L.lat) && Number.isFinite(L.lng),
   };
-  r.telat = r.cod !== null && r.cod < TAHUN && r.st !== "beroperasi" ? TAHUN - r.cod : 0;
+  r.telat = Math.max(0, p.telat || 0);   // definisi satu: scripts/pipa/proyek_terpadu.mjs keterlambatan()
   r.cari = [r.nama, pemilik, r.prov, kab, ...(p.nama_lain || [])].join(" ").toLowerCase();
   return r;
 });
@@ -140,23 +144,22 @@ function kepalaSeksi() {
   kepalaTabel();
 }
 function kepalaTabel() {
+  const smb = sumberHtml(`${esc(t("pj.sumber", { tgl: tanggal(DATA.dibangun_pada, { gaya: "panjang" }), dok: dokSumber() }))}<br>${esc(t("pj.sumber.rinci"))}`);
   const mw = jumlahMW(tampil), telat = tampil.filter((r) => r.telat).length, cr = hitung(tampil, (r) => r.st);
-  ex("exTahap", { ikon: "status", topik: t("pj.ex.tahap"), judulHtml: `${hl(num(cr.konstruksi || 0))} ${esc(t("pj.ex.tahap.j"))}`, subHtml: esc(`${t("pj.ex.tahap.s")} (${t("ap.daftar_rinci")})`), aksiHtml: aksiHtml() });
-  ex("exTelat", { ikon: "kalender", topik: t("pj.ex.telat"), judulHtml: `${hl(num(telat))} ${esc(t("pj.ex.telat.j"))}`, subHtml: esc(t("pj.telat.ket", { tahun: TAHUN })), aksiHtml: aksiHtml({ csv: true }) });
-  ex("exDaftar", { ikon: "tabel", topik: t("pj.ex.daftar"), judulHtml: `${hl(num(tampil.length))} ${esc(t("pj.ex.daftar.j"))}`, subHtml: `${esc(t("pj.ex.daftar.s", { mw: num(mw, 0) }))} ${estPil()}`, aksiHtml: aksiHtml({ csv: true }) });
+  ex("exTahap", { ikon: "status", topik: t("pj.ex.tahap"), judulHtml: `${hl(num(cr.konstruksi || 0))} ${esc(t("pj.ex.tahap.j"))}`, subHtml: esc(t("pj.ex.tahap.s")), aksiHtml: aksiHtml() });
+  ex("exTelat", { ikon: "kalender", topik: t("pj.ex.telat"), judulHtml: `${hl(num(telat))} ${esc(t("pj.ex.telat.j"))}`, subHtml: esc(t("pj.telat.ket", { tahun: TAHUN })), aksiHtml: aksiHtml({ csv: true }) + smb });
+  ex("exDaftar", { ikon: "tabel", topik: t("pj.ex.daftar"), judulHtml: `${hl(num(tampil.length))} ${esc(t("pj.ex.daftar.j"))}`, subHtml: `${esc(t("pj.ex.daftar.s", { mw: num(mw, 0) }))} ${estPil()}`, aksiHtml: aksiHtml({ csv: true }) + smb });
 }
 const dokSumber = () => [...new Set(SEMUA.flatMap((r) => (r.p.sumber || []).map((s) => String(s.jenis || s.dokumen).toUpperCase())))].slice(0, 4).join(", ");
 
 /* ---------- hero: kartu KPI, batang status, batang program ---------- */
 const progNamaPendek = (id) => (ada("pj.pn." + id) ? t("pj.pn." + id) : progNama(id));
-let REKON = null, RINGKAS = null; /* konstruksi dan beroperasi satu basis dengan kartu "proyek terlacak": proyek_terpadu lewat ringkasan_eksekutif.json */
-ambil("/data/ringkasan_eksekutif.json").then((d) => { RINGKAS = d.angka.find((a) => a.kode === "proyek"); gambarHero(); }).catch(() => {});
+let REKON = null;
 muatRekon().then((r) => { REKON = r; if (r) { const el = document.getElementById("pjCakupan"); if (el) el.innerHTML = cakupanHtml(r, { id: "selisih" }); gambarHero(); if (location.hash === "#selisih") document.getElementById("selisih")?.scrollIntoView(); } });
 function gambarHero() {
-  const n = REKON?.angka_proyek?.terlacak ?? SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
+  const n = SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
   const [kv, ks] = mw >= 10000 ? [num(mw / 1000, 1), "GW"] : [num(mw, 0), "MW"];
-  const rinci = (s) => `${s} ${t("ap.daftar_rinci")}`, terpadu = Number.isFinite(RINGKAS?.tambahan?.beroperasi);
-  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(terpadu ? RINGKAS.nilai : st.konstruksi || 0), label: terpadu ? labSt("konstruksi") : rinci(labSt("konstruksi")) }, { ikon: "centang", nilai: num(terpadu ? RINGKAS.tambahan.beroperasi : st.beroperasi || 0), label: terpadu ? labSt("beroperasi") : rinci(labSt("beroperasi")) }, { ikon: "kalender", nilai: num(terpadu ? RINGKAS.tambahan.terlambat : SEMUA.filter((r) => r.telat).length), label: terpadu ? t("pj.k.telat") : rinci(t("pj.k.telat")) }]);
+  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(st.konstruksi || 0), label: labSt("konstruksi") }, { ikon: "centang", nilai: num(st.beroperasi || 0), label: labSt("beroperasi") }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: t("pj.k.telat") }]);
   segarHero(); kepalaSeksi();
 }
 function segarHero() {
@@ -229,11 +232,11 @@ function gambarCorong() {
   gambarCod();
 }
 
-const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", dibatalkan: "--bad", pembiayaan: "--ink2", [TIDAK]: "--ink2" };
+const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", ditunda: "--data4", dibatalkan: "--bad", pembiayaan: "--ink2", [TIDAK]: "--ink2" };
 const { batangHtml, gambarCod } = buatGrafik({ $, num, labTek, labSt, TAHUN, WARNA_ST, ambilTampil: () => tampil, tgl: () => DATA.dibangun_pada, dok: () => dokSumber() });
 
 /* ---------- tabel (urut + paging) ---------- */
-const selNama = (r) => `<span class="jm-id"><b><a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a></b>${r.p.nama_perlu_tinjau ? `<span class="jm-pj-tinjau">${esc(t("pj.tinjau"))}</span>` : ""}</span>`;
+const selNama = (r) => `<span class="jm-id"><b>${r.p.profil ? `<a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a>` : `<span class="jm-pj-nm">${esc(r.nama)}</span>`}</b>${r.p.nama_perlu_tinjau ? `<span class="jm-pj-tinjau">${esc(t("pj.tinjau"))}</span>` : ""}</span>`;
 const progIds = (r) => (r.psn && !r.prog.includes("psn") ? [...r.prog, "psn"] : r.prog);
 const PROG_PIL = { ruptl: "RUPTL", "plts-100gw": "PLTS 100 GWp", wte: "WtE", psn: "PSN", jetp: "JETP", b50: "B50", e20: "E20" };
 const selProg = (r) => {
@@ -455,7 +458,7 @@ for (const id of ["pjLapis", "pjDrawer"]) { $(id).addEventListener("toggle", () 
 if (innerWidth >= 1000) { geserPanel($("pjLapis"), { kunci: "lapis" }); geserPanel($("pjDrawer"), { kunci: "drawer" }); }
 function bukaPeta() {
   muatMapLibre().then(() => {
-    peta = new maplibregl.Map({ container: "pjPeta", style: gaya(), bounds: [[94, -11.5], [141.5, 6.5]], fitBoundsOptions: { padding: padPanel() }, minZoom: 3, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
+    peta = new maplibregl.Map({ container: "pjPeta", style: gaya(), bounds: [[94, -11.5], [141.5, 6.5]], fitBoundsOptions: { padding: padPanel() }, minZoom: 2, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     peta.on("style.load", () => { rapikanPeta(peta); pasangLapisan(); pasangBatas(); petaSiap = true; });
     peta.addControl(new maplibregl.ScaleControl({ unit: "metric", maxWidth: 90 }), "bottom-left");
@@ -537,7 +540,7 @@ $("pjPanel").addEventListener("click", (e) => {
 });
 
 /* ---------- program ---------- */
-const ST_BAR = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi", "dibatalkan", TIDAK];
+const ST_BAR = [...URUT_ST, TIDAK];
 const IMG = (f) => `/img/beranda/${f}.webp`;
 const IMG_PROG = { "plts-100gw": IMG("surya-cirata"), wte: IMG("sampah-psel"), b50: IMG("bioenergi-sawit"), e20: IMG("bioetanol-tebu"), ruptl: IMG("hidro-saguling"), psn: IMG("panas-bumi-sibayak"), jetp: IMG("bayu-sidrap") };
 const IMG_TEK = { surya: IMG("surya-cirata"), bayu: IMG("bayu-sidrap"), hidro: IMG("hidro-saguling"), "panas-bumi": IMG("panas-bumi-sibayak"), bioenergi: IMG("bioenergi-sawit"), "biomassa-sampah": IMG("biomassa-bantargebang"), nuklir: IMG("nuklir-siwabessy"), penyimpanan: IMG("penyimpanan-baterai") };
@@ -660,7 +663,7 @@ function miniPeta(r) {
     const geo = prov && kode ? await (geoProv ??= ambil("/geo/provinsi.json").catch(() => null)) : null;
     const fit = geo ? geo.features.find((f) => String(f.properties.kode) === String(kode)) : null;
     const z = { titik_persis: 11, kabupaten: 8 }[L.presisi] || 5;
-    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [L.lng, L.lat], zoom: z, minZoom: 3, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
+    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [L.lng, L.lat], zoom: z, minZoom: 2, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
     petaMini.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     if (fit) {
       const b = new maplibregl.LngLatBounds();
@@ -727,7 +730,7 @@ function miniProgram(g) {
   if (!pts.length) { el.textContent = t("pj.presisi.tak"); el.classList.add("jm-bantu"); return; }
   muatMapLibre().then(() => {
     if (!el.isConnected) return;
-    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [pts[0].p.lokasi.lng, pts[0].p.lokasi.lat], zoom: 6, minZoom: 3, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
+    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [pts[0].p.lokasi.lng, pts[0].p.lokasi.lat], zoom: 6, minZoom: 2, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
     const b = new maplibregl.LngLatBounds(); for (const r of pts) b.extend([r.p.lokasi.lng, r.p.lokasi.lat]);
     const pas = () => { petaMini.resize(); if (pts.length > 1) petaMini.fitBounds(b, { padding: 36, maxZoom: 9, duration: 0 }); else petaMini.jumpTo({ center: b.getCenter(), zoom: 9 }); };
     pas();

@@ -1,8 +1,11 @@
 /* /admin tab Ringkasan (kunci tab tetap "hariini"): pita periode, Angka utama (periode vs pembanding), Perlu tindakan, Papan wilayah.
    Satu panggilan GET /api/admin/ringkas?dari=&sampai=. Kunci yang belum dikirim server (undefined/null) tampil "Belum ada data", bukan nol.
    INP: chrome pita (aria-pressed, label, tanggal) berubah sinkron di handler; ambil data dan gambar ulang menyusul lewat nanti(). */
+import { segarkan } from "/inti/kesegaran.js";
 import { t, angka, tanggal } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, ikon } from "/inti/umum.js";
+import { esc, api, nanti, hantuHtml, kosongHtml, ikon } from "/inti/umum.js";
+import { exHtml } from "/inti/komponen.js";
+import { batangHtml, pasangBar } from "/analisis.js";
 import { kepalaTab, ubinKepala, keadaan, data } from "/admin_umum.js";
 
 const KUNCI_SIMPAN = "meti.adm.periode";
@@ -66,6 +69,20 @@ function pilDelta(n, banding) {
 const sel = (judul, tgl, nilai, pilHtml, kuat) => `<div class="jm-rs-sel${kuat ? " jm-rs-sel-kuat" : ""}"><small>${esc(judul)}</small><span class="jm-rs-tgl">${esc(tgl)}</span>${kosongKunci(nilai)
   ? `<span class="jm-pil jm-rs-nodata">${esc(t("adm.rs.belum"))}</span>` : `<strong class="${nilai ? "" : "jm-rs-nol"}">${esc(angka(nilai))}</strong>`}${pilHtml}</div>`;
 
+/* B75: kunjungan halaman 14 hari terakhir dari statistik internal. Hari tanpa catatan tidak digambar (bukan 0). */
+async function tren() {
+  if (!document.getElementById("analisisCss")) document.head.append(Object.assign(document.createElement("link"), { id: "analisisCss", rel: "stylesheet", href: "/analisis.css" }));
+  const d = await api("/api/admin/statistik?hari=14").catch(() => null);
+  const h = (d?.harian || []).filter((x) => x.halaman > 0);
+  return (el) => {
+    if (!el?.isConnected || !d) return;
+    const total = h.reduce((s, x) => s + x.halaman, 0);
+    el.innerHTML = exHtml({ ikon: "analisis", topik: t("adm.tren.ey"), tingkat: "h2", judulHtml: esc(t("adm.tren.j")), subHtml: esc(t("adm.tren.sub", { n: angka(total) })), aksiHtml: `<a class="jm-tbl" ${taut("statistik")}>${esc(t("adm.tren.rinci"))}</a>`,
+      isiHtml: h.length ? batangHtml(h.map((x) => ({ label: tanggal(x.tanggal), teks: angka(x.halaman), bagian: [{ nilai: x.halaman, kelas: "jm-an-c1" }] })), { label: t("adm.tren.j") }) : kosongHtml("adm.tren.kosong") });
+    pasangBar(el);
+  };
+}
+
 export function panelHariIni(panel, { tabAda }) {
   const s = baca() || {};
   const H = hariIni();
@@ -76,6 +93,7 @@ export function panelHariIni(panel, { tabAda }) {
   let urutan = 0;
   panel.innerHTML = `${kepalaTab("ringkasan", "adm.rs.ey", "adm.rs.j", "adm.rs.d").replace("jm-kh-tab", "jm-kh-tab jm-kh-gelap")}
     <div class="jm-rs-pita" id="rsPita"></div><div class="jm-adm-rapat" id="rsIsi">${hantuHtml(5)}</div>`;
+  const gambarTren = tabAda("statistik") ? tren() : null;   // diambil sekali; ditempel ulang tiap periode digambar
   const pita = panel.querySelector("#rsPita"), isi = panel.querySelector("#rsIsi");
 
   const rentang = () => rentangDari(K.mode, K.ref, K.ren);
@@ -110,11 +128,12 @@ export function panelHariIni(panel, { tabAda }) {
     isi.setAttribute("aria-busy", "true");
     nanti(() => {
       if (no !== urutan || !isi.isConnected) return;
-      Promise.all([api("/api/admin/ringkas?" + new URLSearchParams({ dari: a, sampai: b })).catch((e) => ({ galat: e.kode || "umum" })), data("kesegaran").catch(() => null), api("/api/pemberitahuan").catch(() => null)])
+      Promise.all([api("/api/admin/ringkas?" + new URLSearchParams({ dari: a, sampai: b })).catch((e) => ({ galat: e.kode || "umum" })), data("kesegaran").then((k) => segarkan(k)).catch(() => null), api("/api/pemberitahuan").catch(() => null)])
         .then(([r, kes, pb]) => nanti(() => {
           if (no !== urutan || !isi.isConnected) return;
           isi.removeAttribute("aria-busy");
           isi.innerHTML = r.galat ? keadaan(r.galat) : gambar(r, kes, pb, [a, b]);
+          gambarTren?.then((pasang) => pasang(isi.querySelector("#rsTren")));
         }));
     });
   }
@@ -159,7 +178,7 @@ export function panelHariIni(panel, { tabAda }) {
     const pTindak = tindak.length ? `<aside class="jm-rs-tindak" aria-labelledby="rsTj"><h2 id="rsTj">${ikon("lonceng", 20)}${esc(t("adm.rs.tindak"))}<span class="jm-pil jm-pil-bad">${esc(angka(totalTindak))}</span></h2><ul>${tindak.map(([n, ik, ke, nada, j, sub, saring]) => `<li><a ${taut(ke, saring)}><b class="jm-rs-ang jm-rs-${nada}">${esc(angka(n))}</b><span class="jm-rs-tt"><strong>${esc(j)}</strong><small>${esc(sub)}</small></span>${ikon("panah-kanan", 16)}</a></li>`).join("")}</ul></aside>` : "";
     const sat = (kes && kes.ringkas) || {};
     ubinKepala(panel, [{ ikon: "lonceng", nilai: totalTindak, label: t("adm.hi.k.menunggu") }, { ikon: "orang", nilai: kosongKunci(A.pengunjung) ? "-" : A.pengunjung.n, label: t("adm.rs.k.pengunjung") }, { ikon: "centang", nilai: sat.basi || 0, label: t("adm.hi.k.data") }]);
-    return `<div class="jm-rs-grid${tindak.length ? "" : " jm-rs-satu"}"><section class="jm-rs-utama" aria-labelledby="rsUj"><h2 id="rsUj" class="jm-rs-h">${ikon("ringkasan", 20)}${esc(t("adm.rs.utama"))}</h2><div class="jm-rs-kartu">${kartu}</div></section>${pTindak}</div>${papan(r.papan_wilayah)}`;
+    return `<div class="jm-rs-grid${tindak.length ? "" : " jm-rs-satu"}"><section class="jm-rs-utama" aria-labelledby="rsUj"><h2 id="rsUj" class="jm-rs-h">${ikon("ringkasan", 20)}${esc(t("adm.rs.utama"))}</h2><div class="jm-rs-kartu">${kartu}</div></section>${pTindak}</div><div id="rsTren"></div>${papan(r.papan_wilayah)}`;
   }
 
   function papan(daftar) {

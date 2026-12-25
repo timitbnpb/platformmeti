@@ -13,7 +13,7 @@ function tabelIsu() {
   const el = document.getElementById("sur-i-t"); if (!el) return;
   const baris = semua().filter((i) => !tahap || i.tahap === tahap);
   tabel(el, { satuan: "sur.u.isu", per: 5, urutAwal: 0, menurun: false, kolom: [
-    { label: t("sur.c.tingkat"), v: (i) => ({ tinggi: 0, sedang: 1, rendah: 2 })[i.tingkat] ?? 3, f: (i) => `<span class="sur-baris sur-it-${esc(i.tingkat)}">${chip("sur-it-" + i.tingkat, "", t("sur.it." + i.tingkat))}</span>` },
+    { label: t("sur.c.tingkat"), v: (i) => ({ tinggi: 0, sedang: 1, rendah: 2 })[i.tingkat] ?? 3, f: (i) => `<span class="jm-md-baris jm-md-it-${esc(i.tingkat)}">${chip("jm-md-it-" + i.tingkat, "", t("sur.it." + i.tingkat))}</span>` },
     { label: t("sur.c.tahap"), v: (i) => i.tahap, f: (i) => chip("rg3-w" + (TAHAP.findIndex((x) => x[0] === i.tahap) + 1), ikon(TAHAP.find((x) => x[0] === i.tahap)?.[1] || "info", 14), t("sur.tab." + (i.tahap === "atap" || i.tahap === "program" ? "proyek" : i.tahap))) },
     { label: t("sur.c.isu"), v: (i) => L(i.judul), f: (i) => `<span class="rg3-idk"><b>${esc(L(i.judul))}</b><small>${esc(L(i.isi))}</small></span>` },
     { label: t("sur.c.pihak"), v: (i) => i.pihak || "", f: (i) => `<span class="rg3-teks">${esc(i.pihak || "-")}</span>` },

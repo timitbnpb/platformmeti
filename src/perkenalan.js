@@ -3,6 +3,7 @@
 import * as hak from "./hak.js";
 import { teks } from "./portal.js";
 import { bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
+import orangAlias from "../public/data/orang_alias.json" with { type: "json" };
 
 const RE_REF = /^[A-Za-z0-9_-]{2,60}$/, RE_ID = /^\d{1,12}$/;
 const SEKRETARIAT = ["pengurus", "admin", "super"];
@@ -35,9 +36,10 @@ export const rute = {
     const pesan = teks(b.pesan, 500, { baris: true, wajib: true }); // menolak surel, telepon, dan kata kunci data pribadi
     if (pesan.length < 20) return salah();
     if ((await hak.catatLaju(env, "koreksi:pk" + akun.id, 3600)) > 5) return gagal("laju_terlampaui");
-    const nama = await namaSasaran(env, req, b.jenis, b.ref);
+    const ref = (b.jenis === "orang" && orangAlias.alias[b.ref]) || b.ref; // id orang lama dialihkan
+    const nama = await namaSasaran(env, req, b.jenis, ref);
     if (!nama) return TIDAK_TERSEDIA();
-    const r = await hak.perkenalanBuat(env, akun, { jenis: b.jenis, ref: b.ref, nama, tujuan: b.tujuan, rujukan: b.rujukan ?? null, pesan });
+    const r = await hak.perkenalanBuat(env, akun, { jenis: b.jenis, ref, nama, tujuan: b.tujuan, rujukan: b.rujukan ?? null, pesan });
     if (r.tolak === "kuota_aktif" || r.tolak === "kuota_bulan") return kuotaPenuh(r.tolak);
     if (r.tolak) return TIDAK_TERSEDIA();
     return json({ id: r.id, status: "baru" }, 201, PRIVAT);

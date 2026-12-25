@@ -1,17 +1,17 @@
 /* Kepala situs navy bersama + pita draf + kaki (DS §5). Dipakai semua halaman buatan layar:
    const saya = await mulaiHalaman();
    Halaman memberi <header class="top" id="kepala"></header>, opsional <div id="pita"></div> dan <footer class="jm-kaki" id="kaki"></footer>. */
-import { MODUL_TEK } from "/inti/rumah_tek.js";
+import { SITUS, rumah, kodeHal } from "/inti/peta_situs.js";
 import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
-import { t, angka, mulaiBahasa, gantiBahasa, bahasa } from "/i18n.js";
+import { t, angka, mulaiBahasa, gantiBahasa, bahasa, pilihBahasa } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
-import { subnavHtml, diBagianInsight } from "/inti/komponen.js";
+import { subnavHtml } from "/inti/komponen.js";
 import { pasangRel } from "/inti/rel.js";
 import { pasangGerak } from "/inti/gerak.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { pasangCari } from "/inti/cari_global.js";
 import { pasangBukti } from "/inti/bukti.js";
-import { catatHalaman } from "/inti/statistik.js";
+import { catatHalaman, pantauSesi } from "/inti/statistik.js";
 import { sosmedHtml } from "/inti/sosmed.js";
 import { teksLencana } from "/inti/pesan_umum.js";
 import { akunMenuHtml, pasangAkunMenu } from "/inti/akun_menu.js";
@@ -21,35 +21,27 @@ import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
 import "/inti/istilah.js";
+import "/inti/pantau.js";
 
 export const PITA_DRAF = false; // pemilik 7 Nov 2026: pita draf tidak ditampilkan
 const STAF = ["pengurus", "kurator", "admin", "super"];
-
-/* Satu tabel halaman. Tambah baris saat halamannya benar-benar ada (F1, F2). hak: null = semua, "masuk", "staf". */
-const TAB = [
-  /* Navigasi 7 menu (pemilik 8 Nov 2026, desain disetujui): Beranda, Tentang METI, EBT Indonesia, Bidang, Kewilayahan, Pustaka, Media. Ikon unik di seluruh nav (gerbang-ikon-nav). */
-  { href: "/", kunci: "nav.beranda", ikon: "beranda", hak: null },
-  { kunci: "n7.tentang", ikon: "perisai", hak: null, grup: [
-    { href: "/tentang", kunci: "n7.profil", ikon: "info" }, { href: "/roadmap", kunci: "n7.roadmap", ikon: "kompas" }, { href: "/produk-meti", kunci: "n7.produk", ikon: "lencana" }, { href: "/meti-wilayah", kunci: "nav.meti_wilayah", ikon: "lokasi" }, { href: "/kalender", kunci: "n7.agenda", ikon: "kalender" }, { href: "/galeri", kunci: "nav.foto", ikon: "gambar" }, { href: "/siaran-pers", kunci: "n7.meti_berita", ikon: "mikrofon" }, { href: "/sikap", kunci: "crk.nav_sikap", ikon: "kutip" }] },
-  { kunci: "n7.ebt", ikon: "insight", hak: null, grup: [
-    { href: "/insight", kunci: "n7.gambaran", ikon: "kajian" }, { href: "/teknologi", kunci: "n7.teknologi", ikon: "tek-bio" }, { href: "/sistem", kunci: "sp2.nav", ikon: "sistem-listrik" }, { href: "/jaringan", kunci: "jr.nav", ikon: "menara" }, { href: "/target", kunci: "n7.target", ikon: "bendera" }, { href: "/program", kunci: "n7.program_psn", ikon: "bintang" }, { href: "/industri", kunci: "in3.nav", ikon: "industri" }, { href: "/lelang", kunci: "lel.nav", ikon: "lelang" }, { href: "/investasi", kunci: "iv.nav", ikon: "medali" }, { href: "/hitung", kunci: "hit.nav", ikon: "kalkulator" }] },
-  { kunci: "n7.bidang", ikon: "direktori", hak: null, grup: [
-    { href: "/bidang/organisasi", kunci: "bid.n.organisasi", ikon: "gedung" }, { href: "/bidang/advokasi", kunci: "bid.n.advokasi", ikon: "parlemen" }, { href: "/bidang/sdm", kunci: "bid.n.sdm", ikon: "akademi" }, { href: "/bidang/pendanaan", kunci: "bid.n.pendanaan", ikon: "kartu" }, { href: "/bidang/umkm", kunci: "bid.n.umkm", ikon: "tag" }, { href: "/bidang/esg", kunci: "bid.n.esg", ikon: "karbon" }, { href: "/bidang/komunikasi", kunci: "bid.n.komunikasi", ikon: "presentasi" }, { href: "/bidang/internasional", kunci: "bid.n.internasional", ikon: "asean" }, { href: "/bidang/data", kunci: "bid.n.data", ikon: "tabel" }] },
-  { kunci: "n7.wilayah", ikon: "wilayah", hak: null, grup: [
-    { href: "/peta", kunci: "nav.peta", ikon: "globe", juga: ["/wilayah", "/cek-lokasi"] }, { href: "/proyek", kunci: "nav.proyek", ikon: "proyek" }, { href: "/kawasan", kunci: "kw2.nav", ikon: "kawasan" }] },
-  { kunci: "nav.pustaka", ikon: "buku", hak: null, grup: [
-    { href: "/pustaka", kunci: "nav.dokumen", ikon: "pdf" }, { href: "/direktori?tampil=riset", kunci: "nav.d_riset", ikon: "wisuda" }, { href: "/direktori?tampil=inovasi", kunci: "nav.d_inovasi", ikon: "tek-surya" }, { href: "/topik", kunci: "nav.topik", ikon: "topik" }, { href: "/regulasi", kunci: "nav.regulasi", ikon: "regulasi" }, { href: "/sejarah", kunci: "sjr.nav", ikon: "linimasa" }, { href: "/panduan", kunci: "pdu.nav", ikon: "daftar2" }, { href: "/cerita", kunci: "cer.nav", ikon: "grafik" }] },
-  // Media = kabar EBT umum (/berita); siaran pers dan liputan METI ada di Tentang METI (pemilik 8 Nov 2026)
-  { href: "/berita", kunci: "nav.media", ikon: "kamera", hak: null },
-];
 
 const PILIHAN_BAHASA = [["id", "Bahasa Indonesia"], ["zh", "中文"], ["en", "English"]]; // urutan persis: Indonesia, Mandarin, Inggris
 const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "en" ? "gb" : "id"}.svg" alt="" width="24" height="24">`;
 
 const boleh = (hak, s) => hak === null || (hak === "masuk" && s.masuk) || (hak === "staf" && s.masuk && STAF.includes(s.peran)) || (hak === "admin" && s.masuk && ["admin", "super"].includes(s.peran));
 
+/* Salinan data akun untuk tab ini: halaman berikutnya langsung tampil, lalu dicocokkan dengan server; bila berbeda, halaman dimuat ulang.
+   Hanya tampilan yang memakainya: hak tetap diperiksa server di tiap permintaan. Dihapus saat keluar (bersihkanPerangkat) dan mati bersama tab. */
+const KUNCI_SAYA = "jm-saya", POKOK = ["masuk", "peran", "nama", "bahasa", "wajib_ganti", "perlu_totp"];
+const simpanSaya = (s) => { try { s?.masuk ? sessionStorage.setItem(KUNCI_SAYA, JSON.stringify(s)) : sessionStorage.removeItem(KUNCI_SAYA); } catch (e) {} };
 async function ambilSaya() {
-  try { return await api("/api/saya"); } catch (e) { return { masuk: false, galat: true }; }
+  const baru = api("/api/saya").then((s) => (simpanSaya(s), s), () => ({ masuk: false, galat: true }));
+  let lama = null;
+  try { lama = JSON.parse(sessionStorage.getItem(KUNCI_SAYA)); } catch (e) {}
+  if (!lama?.masuk || !document.getElementById("kepala")) return baru;
+  baru.then((s) => { if (!s.galat && POKOK.some((k) => s[k] !== lama[k])) location.reload(); });
+  return lama;
 }
 
 const temaEfektif = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -67,14 +59,13 @@ function sasaranIsi(kepala) {
 
 function gambarKepala(el, saya) {
   const jalur = location.pathname;
-  /* modul per teknologi tak lagi di menu: rumahnya di bawah entri Teknologi, jadi entri itu tetap menyala di jalur modul */
-  const cocok = (h) => (h === "/" ? jalur === "/" || jalur === "/index.html" : jalur === h || jalur.startsWith(h + "/") || (h === "/teknologi" && Object.values(MODUL_TEK).includes(jalur)));
-  const tab = TAB.filter((x) => boleh(x.hak, saya)).map((x) => {
-    if (x.grup) {
-      const aktif = x.grup.some((g) => cocok(g.href) || (g.juga || []).some(cocok)), id = "grup-" + x.kunci.replace(/\./g, "-");
-      return `<div class="jm-grup"><button type="button" class="jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${aktif ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}<span data-i18n="${x.kunci}">${t(x.kunci)}</span><svg class="jm-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="jm-sub" id="${id}" hidden>${x.grup.map((g) => `<a href="${g.href}"${cocok(g.href) || (g.juga || []).some(cocok) ? ' aria-current="page"' : ""}>${ikon(g.ikon, 18)}<span data-i18n="${g.kunci}">${t(g.kunci)}</span></a>`).join("")}</div></div>`;
-    }
-    return `<a href="${x.href}" data-kunci="${x.kunci}" title="${t(x.kunci)}"${cocok(x.href) ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}<span data-i18n="${x.kunci}">${t(x.kunci)}</span></a>`;
+  const kini = rumah(jalur), CARET = '<svg class="jm-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  const teks = (k) => `<span data-i18n="${k}">${t(k)}</span>`;
+  const butir = (x) => `<a href="${x[0]}"${kini?.jalur === x[0] ? ' aria-current="page"' : ""}>${ikon(x[1], 18)}${teks("ps.h." + kodeHal(x[0]))}</a>`;
+  /* menu dari peta situs: satu grup satu panel, satu subkelompok satu kolom; grup pintu dan akun tidak masuk menu */
+  const tab = `<a class="jm-nav-a" href="/"${kini?.jalur === "/" ? ' aria-current="page"' : ""}>${ikon("beranda", 18)}${teks("ps.g.pintu")}</a>` + SITUS.filter((g) => g.k !== "pintu" && g.k !== "akun").map((g) => {
+    const id = "grup-" + g.k, sub = g.sub.map((s) => [s, s.hal.filter((x) => x[2]?.menu !== 0)]).filter(([, h]) => h.length);
+    return `<div class="jm-grup"><button type="button" class="jm-nav-a jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${kini?.grup === g.k ? ' aria-current="true"' : ""}>${ikon(g.ikon, 18)}${teks("ps.g." + g.k)}${CARET}</button><div class="jm-sub" id="${id}" data-kolom="${sub.length}" hidden>${sub.map(([s, h]) => `<div class="jm-sub-k"><p class="jm-sub-j" data-i18n="ps.s.${s.k}">${t("ps.s." + s.k)}</p>${h.map(butir).join("")}</div>`).join("")}</div></div>`;
   }).join("");
   const b = bahasa();
   const akun = saya.masuk
@@ -83,10 +74,10 @@ function gambarKepala(el, saya) {
   el.innerHTML = `
     <a class="jm-lewati" href="#${esc(sasaranIsi(el))}" data-i18n="jm.lewati">${t("jm.lewati")}</a>
     <button type="button" class="iconbtn" id="burger" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:jm.menu;title:jm.menu" aria-label="${t("jm.menu")}" title="${t("jm.menu")}">${ikon("burger", 22)}</button>
-    <a class="jm-merek" href="/" aria-label="${t("jm.merek")}"><img src="/img/logo-meti-tanda.png" width="42" height="40" alt=""><span data-i18n="jm.merek">${t("jm.merek")}</span></a>
+    <a class="jm-merek" href="/" aria-label="${t("jm.merek")}"><img src="/img/logo-meti-tanda-96.webp" width="42" height="40" alt=""><span data-i18n="jm.merek">${t("jm.merek")}</span></a>
     <nav class="tabs" id="menu" data-i18n-attr="aria-label:jm.menu" aria-label="${t("jm.menu")}">${tab}</nav>
     <div class="jm-sisi">
-      <button type="button" class="iconbtn jm-bulat jm-cari-kotak" id="cari" aria-haspopup="dialog" data-i18n-attr="aria-label:cari.tombol;title:cari.tombol" aria-label="${t("cari.tombol")}" title="${t("cari.tombol")}">${ikon("cari", 20)}<span class="jm-cari-kotak-t" data-i18n="cari.kotak">${t("cari.kotak")}</span><span class="jm-cari-kotak-k" aria-hidden="true"><kbd>${/mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || "") ? "⌘" : "Ctrl"}</kbd><kbd>K</kbd></span></button>
+      <button type="button" class="iconbtn jm-bulat jm-cari-kotak" id="kepalaCari" aria-haspopup="dialog" data-i18n-attr="aria-label:cari.tombol;title:cari.tombol" aria-label="${t("cari.tombol")}" title="${t("cari.tombol")}">${ikon("cari", 20)}<span class="jm-cari-kotak-t" data-i18n="cari.kotak">${t("cari.kotak")}</span><span class="jm-cari-kotak-k" aria-hidden="true"><kbd>${/mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || "") ? "⌘" : "Ctrl"}</kbd><kbd>K</kbd></span></button>
       <div class="jm-bhs"><button type="button" class="iconbtn jm-bulat jm-bahasa" id="bahasa" aria-haspopup="true" aria-expanded="false" aria-controls="bahasaMenu" data-i18n-attr="aria-label:jm.ganti_bahasa;title:jm.ganti_bahasa" aria-label="${t("jm.ganti_bahasa")}" title="${t("jm.ganti_bahasa")}">${benderaImg(b)}</button>
       <div class="jm-bhs-menu" id="bahasaMenu" role="group" hidden>${PILIHAN_BAHASA.map(([k, n]) => `<button type="button" data-b="${k}" aria-pressed="${b === k}">${benderaImg(k)}<span>${n}</span></button>`).join("")}</div></div>
       <button type="button" class="iconbtn jm-bulat" id="tema" data-i18n-attr="aria-label:jm.tema;title:jm.tema" aria-label="${t("jm.tema")}" title="${t("jm.tema")}">${ikon("tema", 20)}</button>
@@ -141,12 +132,12 @@ const MI = "https://metiires.or.id";
 const SVG = (d, u = 18) => `<svg viewBox="0 0 24 24" width="${u}" height="${u}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 const IK = { kunci: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>', surel: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>', web: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>', instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/>', atas: '<path d="M12 19V5M5 12l7-7 7 7"/>' };
-/* ikon tiap tautan kaki (pemilik 8 Nov 2026: "kasih icon semua") */
-const IK_KAKI = { "jm.kaki.siapa": "info", "jm.kaki.pengurus": "orang", "jm.kaki.gabung": "tambah", "jm.kaki.kemitraan": "tautan", "jm.kaki.berita_l": "berita", "jm.kaki.event": "kalender-bintang", "jm.kaki.evoting": "centang", "jm.kaki.materi": "pdf", "jm.kaki.d_proyek": "proyek", "jm.kaki.d_org": "gedung", "jm.kaki.d_orang": "direktori", "jm.kaki.d_reg": "regulasi", "jm.kaki.d_pustaka": "buku" };
+/* kaki dari peta situs (E-04: platform ini rumah resminya); ikon dan label sama dengan menu */
 const KOLOM = [
-  ["jm.kaki.tentang", [["jm.kaki.siapa", `${MI}/about`], ["jm.kaki.pengurus", `${MI}/about/meettheteam`], ["jm.kaki.gabung", `${MI}/membership`], ["jm.kaki.kemitraan", `${MI}/about/partnership`]]],
-  ["jm.kaki.berita", [["jm.kaki.berita_l", `${MI}/news`], ["jm.kaki.event", `${MI}/news/events`], ["jm.kaki.evoting", `${MI}/login?redirect=/news/evoting`, 1], ["jm.kaki.materi", `${MI}/login?redirect=/news/materials`, 1]]],
-  ["jm.kaki.direktori", [["jm.kaki.d_proyek", "/proyek"], ["jm.kaki.d_org", "/direktori?tampil=lembaga"], ["jm.kaki.d_orang", "/direktori?tampil=pakar"], ["jm.kaki.d_reg", "/regulasi"], ["jm.kaki.d_pustaka", "/pustaka"]]],
+  ["ps.g.meti", ["/tentang", "/roadmap", "/produk-meti", "/meti-wilayah"]],
+  ["ps.g.kabar", ["/berita", "/siaran-pers", "/kalender", "/galeri"]],
+  ["ps.g.data", ["/insight", "/ruang-analisis", "/data", "/metode"]],
+  ["ps.g.pelaku", ["/direktori", "/proyek", "/regulasi", "/daftar"]],
 ];
 const KONTAK = [
   ["jm.kaki.kantor", "Taman Sari Parama Lt. 10, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340", IK.pin, "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Taman Sari Parama, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340")],
@@ -154,10 +145,10 @@ const KONTAK = [
   ["jm.kaki.situs", "metiires.or.id", IK.web, "https://metiires.or.id"],
 ];
 function kakiHtml() {
-  const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map(([k, u, kunci]) => `<li><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${IK_KAKI[k] ? ikon(IK_KAKI[k], 16) : ""}<span data-i18n="${k}">${t(k)}</span>${kunci ? `<span class="jm-kaki-kunci" title="${t("jm.kaki.perlu_masuk")}" data-i18n-attr="title:jm.kaki.perlu_masuk">${SVG(IK.kunci, 13)}<span class="sr" data-i18n="jm.kaki.perlu_masuk">${t("jm.kaki.perlu_masuk")}</span></span>` : ""}</a></li>`).join("")}</ul></nav>`).join("");
+  const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map((j) => { const k = "ps.h." + kodeHal(j); return `<li><a href="${j}">${ikon(rumah(j).ikon, 16)}<span data-i18n="${k}">${t(k)}</span></a></li>`; }).join("")}</ul></nav>`).join("");
   const kontak = KONTAK.map(([k, v, ik, u]) => `<li><span class="jm-kaki-ik">${SVG(ik, 16)}</span><span><small data-i18n="${k}">${t(k)}</small><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${v}</a></span></li>`).join("");
   return `<div class="jm-kaki-isi jm-wadah">
-    <div class="jm-kaki-k1"><div class="jm-kaki-merek"><span class="jm-kaki-logo"><img src="/img/logo-meti-tanda.png" width="40" height="38" alt=""></span><div><strong>METI</strong><span data-i18n="jm.kaki_org_pendek">${t("jm.kaki_org_pendek")}</span></div></div>
+    <div class="jm-kaki-k1"><div class="jm-kaki-merek"><span class="jm-kaki-logo"><img src="/img/logo-meti-tanda-96.webp" width="40" height="38" alt=""></span><div><strong>METI</strong><span data-i18n="jm.kaki_org_pendek">${t("jm.kaki_org_pendek")}</span></div></div>
       <ul class="jm-kaki-stat" id="kakiStat"><li title="${t("jm.kaki.sumber_berdiri")}" data-i18n-attr="title:jm.kaki.sumber_berdiri"><i>${ikon("kalender", 18)}</i><b>1999</b><span data-i18n="jm.kaki.berdiri">${t("jm.kaki.berdiri")}</span></li></ul></div>
     ${kol}
   </div>
@@ -221,7 +212,7 @@ function lencanaAdmin(kepala, saya) {
 if (typeof window !== "undefined" && !window.__jmPageshow) {
   window.__jmPageshow = true;
   addEventListener("pageshow", (e) => {
-    if (!e.persisted || /^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|kta\/v\/)/.test(location.pathname)) return;
+    if (!e.persisted || /^\/$|^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|kta\/v\/)/.test(location.pathname)) return;
     fetch("/api/saya", { credentials: "same-origin", cache: "no-store" }).then((r) => r.json()).then((s) => {
       if (s && s.masuk === false) location.replace("/masuk?ke=" + encodeURIComponent(location.pathname + location.search));
     }).catch(() => {});
@@ -243,13 +234,27 @@ export function gulirKeHash({ doc = document, win = window, hash = win.location.
   return henti;
 }
 
+/* Ponsel: halaman yang ternyata lebih dari sepuluh layar diringkas sendiri (ringkas_ponsel.js), selama pembaca masih di atas.
+   Halaman yang memanggil ringkasPonsel dengan pilihannya sendiri tidak terpengaruh. */
+function ringkasOtomatis() {
+  const utama = document.querySelector("main");
+  if (!utama || location.pathname === "/" || !matchMedia("(max-width:767px)").matches) return;
+  const o = new ResizeObserver(() => {
+    if (utama.scrollHeight < innerHeight * 10) return;
+    o.disconnect();
+    if (scrollY < innerHeight) import("/inti/ringkas_ponsel.js").then((m) => m.ringkasPonsel({ buka: 2, per: 8 })).catch(() => {});
+  });
+  o.observe(utama);
+}
+
 export async function mulaiHalaman() {
   gulirKeHash();
-  const saya = await ambilSaya();
-  await mulaiBahasa(saya.bahasa);
+  /* akun dan kamus diminta bersamaan; kamus kedua hanya bila bahasa akun berbeda dan belum ada pilihan di perangkat */
+  const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
+  if (pilihBahasa(saya.bahasa) !== bahasa()) await mulaiBahasa(saya.bahasa);
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
-  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/langganan/.test(location.pathname));
+  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|index\.html)?$/.test(location.pathname));
   /* server memastikan tidak ada sesi (habis, dicabut, atau baru keluar): KTA offline dan cache akun sebelumnya tidak boleh tertinggal di perangkat ini */
   if (saya?.masuk === false && !saya?.galat) navigator.serviceWorker?.getRegistration().then((r) => r && bersihkanPerangkat()).catch(() => {});
   if (fokusAkun) {
@@ -257,9 +262,14 @@ export async function mulaiHalaman() {
     kepala?.remove(); document.getElementById("kaki")?.remove(); document.getElementById("pita")?.remove(); document.getElementById("subnav")?.remove();
     return saya;
   }
-  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala, saya); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); lonceng(kepala, saya); } }
+  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); saya.masuk ? pasangCari(kepala, saya) : kepala.querySelector("#kepalaCari")?.remove(); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); lonceng(kepala, saya); } }
   pasangBukti();
-  if (kepala && diBagianInsight(location.pathname) && !document.getElementById("subnav")) { kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname, location.hash)); addEventListener("hashchange", () => { const s = document.getElementById("subnav"); if (s) s.outerHTML = subnavHtml(location.pathname, location.hash); }); }
+  if (kepala && !document.getElementById("subnav")) {
+    kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname));
+    /* halaman aktif terlihat walau deretnya lebih lebar dari layar */
+    const s = document.querySelector("#subnav .jm-tab"), a = s?.querySelector("[aria-current]");
+    if (a) s.scrollLeft = a.offsetLeft - (s.clientWidth - a.offsetWidth) / 2;
+  }
   const pita = document.getElementById("pita");
   if (pita && PITA_DRAF) {
     pita.className = "jm-pita";
@@ -270,9 +280,10 @@ export async function mulaiHalaman() {
   if (kaki) { kaki.innerHTML = kakiHtml(); pasangBaca(kaki, nanti); kakiIsi(kaki, saya); }
   pasangRel();
   pasangGerak();
-  if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
+  if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
-  catatHalaman();
+  if (saya.masuk) { catatHalaman(); pantauSesi(); }
+  ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});
   return saya;
 }

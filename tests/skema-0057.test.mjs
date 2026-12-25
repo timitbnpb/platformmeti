@@ -1,24 +1,21 @@
-// Skema 0057 di D1 LOKAL nyata: jalan ulang aman, constraint dan trigger menolak yang salah.
+// Skema 0057 (ai_log) di D1 LOKAL nyata: jalan dua kali, CHECK menolak, dan tanpa kolom isi pertanyaan atau akun.
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { buatEnv, pecahSql } from "./_bantu.mjs";
 
-let E, tutup, id;
-before(async () => {
-  ({ env: E, tutup } = await buatEnv());
-  id = (await q("INSERT INTO akun (surel, nama) VALUES ('s@uji.test', 'S')").run()).meta.last_row_id;
-});
+let DB, tutup;
+before(async () => { const e = await buatEnv(); DB = e.env.DB; tutup = e.tutup; });
 after(async () => { await tutup?.(); });
-const q = (s, ...p) => E.DB.prepare(s).bind(...p);
-const tolak = (s, ...p) => assert.rejects(() => q(s, ...p).run(), /CHECK|constraint|UNIQUE/i, s);
+const q = (s, ...p) => DB.prepare(s).bind(...p);
 
-test("0057 jalan ulang; status asing, surel rusak, dua pengajuan aktif, IP mentah DITOLAK", async () => {
-  await q("INSERT INTO ganti_surel (akun_id, surel_baru, alasan) VALUES (?, 'baru@uji.test', 'alasan')", id).run();
-  for (const s of pecahSql(readFileSync(new URL("../migrations/0057_akun_kelola.sql", import.meta.url), "utf8"))) await q(s).run();
-  await tolak("INSERT INTO ganti_surel (akun_id, surel_baru, alasan) VALUES (?, 'lagi@uji.test', 'alasan')", id);
-  await tolak("UPDATE ganti_surel SET status = 'retas' WHERE akun_id = ?", id);
-  await tolak("UPDATE ganti_surel SET status = 'setuju' WHERE akun_id = ?", id);
-  await tolak("UPDATE ganti_surel SET surel_baru = 'x y@uji.test' WHERE akun_id = ?", id);
-  await tolak("INSERT INTO masuk_gagal_akun (akun_id, ip_hash) VALUES (?, '203.0.113.7')", id);
+test("0057 jalan dua kali; baris lama tetap; kolom hanya metrik; CHECK menolak", async () => {
+  await q("INSERT INTO ai_log (fitur, model, ok, sidik) VALUES ('tanya', 'm', 1, '0123456789abcdef')").run();
+  for (const s of pecahSql(readFileSync(new URL("../migrations/0057_ai_log.sql", import.meta.url), "utf8"))) await q(s).run();
+  assert.equal((await q("SELECT COUNT(*) AS n FROM ai_log").first()).n, 1);
+  assert.deepEqual((await q("SELECT name FROM pragma_table_info('ai_log')").all()).results.map((r) => r.name),
+    ["id", "waktu", "fitur", "model", "ms", "ok", "sidik", "panjang", "sah", "dibuang"]);
+  assert.ok(await q("SELECT 1 AS x FROM sqlite_master WHERE type = 'index' AND name = 'ai_log_waktu'").first());
+  for (const s of ["INSERT INTO ai_log (fitur, model, ok) VALUES ('', 'm', 1)", "INSERT INTO ai_log (fitur, model, ok) VALUES ('f', 'm', 2)", "INSERT INTO ai_log (fitur, model, ok, sidik) VALUES ('f', 'm', 1, 'pertanyaan utuh')"])
+    await assert.rejects(() => q(s).run(), /CHECK|constraint/i, s);
 });

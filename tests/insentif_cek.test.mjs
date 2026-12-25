@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { TANYA, syaratDari, nilaiInsentif, kelompokkan } from "../public/inti/insentif_cek.js";
+import { TANYA, syaratDari, nilaiInsentif, kelompokkan, tahunLewat } from "../public/inti/insentif_cek.js";
 
 const baca = (f) => readFileSync(new URL("../public/" + f, import.meta.url), "utf8");
 const D = JSON.parse(baca("data/insentif_fiskal.json"));
@@ -46,11 +46,11 @@ test("tiga kelompok: cocok, beda, belum dijawab; aturan tidak berlaku selalu tid
 test("kelompokkan: jumlah tetap 14; jawaban kendaraan listrik saja", () => {
   const kosong = kelompokkan(D.baris, {});
   assert.equal(kosong.ya.length, 0);
-  assert.equal(kosong.tidak.length, D.baris.filter((r) => r.status_berlaku !== "berlaku").length);
+  assert.equal(kosong.tidak.length, D.baris.filter((r) => r.status_berlaku !== "berlaku" || tahunLewat(r)).length);
   assert.equal(kosong.ya.length + kosong.tidak.length + kosong.cek.length, D.baris.length);
   const kbl = kelompokkan(D.baris, { pembangkit: false, panas_bumi: false, industri: false, kbl: true });
   assert.equal(kbl.cek.length, 0);
-  assert.deepEqual(kbl.ya.map((x) => x.r.id).sort(), D.baris.filter((r) => r.status_berlaku === "berlaku" && r.teknologi.includes("kendaraan listrik")).map((r) => r.id).sort());
+  assert.deepEqual(kbl.ya.map((x) => x.r.id).sort(), D.baris.filter((r) => r.status_berlaku === "berlaku" && !tahunLewat(r) && r.teknologi.includes("kendaraan listrik")).map((r) => r.id).sort());
 });
 
 test("teks layar tidak pernah menjanjikan hak", () => {
@@ -60,4 +60,10 @@ test("teks layar tidak pernah menjanjikan hak", () => {
     assert.ok(teks.length > 200, b + ": kunci ic. belum ada");
     assert.doesNotMatch(teks, /\bberhak\b|\beligible\b|\bentitled\b/i);
   }
+});
+
+test("fasilitas tahun anggaran lampau tidak memenuhi walau aturannya belum dicabut", () => {
+  const r = cari("if_ppn_dtp_kbl_8_2024");
+  assert.equal(r.status_berlaku, "berlaku"); assert.equal(tahunLewat(r, 2024), false); assert.equal(tahunLewat(r, 2025), true); assert.equal(tahunLewat(cari("if_tax_holiday"), 2030), false);
+  assert.equal(nilaiInsentif(r, { kbl: true }).alasan, "tahun_lewat");
 });

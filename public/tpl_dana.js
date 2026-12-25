@@ -3,7 +3,7 @@ import { B, t, ex, num, esc, ikon, tx, bukti, buktiS, kakiSumber, tabel, kolomSv
 
 const BARA = () => (B.biaya?.baris || []).filter((b) => b.teknologi === "batubara" && b.nilai_usd_juta);
 function kartu() {
-  return B.tp.pendanaan.angka.map((a) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("kartu", 22)}<b class="tpl-angka">${a.nilai == null ? "-" : esc(num(a.nilai, a.nilai % 1 ? 1 : 0))} <small>${esc(a.satuan)}</small></b></div><p>${esc(tx(a.label))}</p><p class="jm-bantu">${esc(tx(a.catatan))}</p>${buktiS(a.sumber_id, a.tingkat_bukti)}</div>`).join("");
+  return B.tp.pendanaan.angka.map((a) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("kartu", 22)}<b class="jm-md-angka">${a.nilai == null ? "-" : esc(num(a.nilai, a.nilai % 1 ? 1 : 0))} <small>${esc(a.satuan)}</small></b></div><p>${esc(tx(a.label))}</p><p class="jm-bantu">${esc(tx(a.catatan))}</p>${buktiS(a.sumber_id, a.tingkat_bukti)}</div>`).join("");
 }
 function portofolio() {
   const el = document.getElementById("tpl-d-jetp"); if (!el) return;
@@ -37,7 +37,7 @@ export function mulai(el) {
   if (!B.tp) { el.innerHTML = kosongTab("tpl.kosong"); return; }
   const tot = BARA().reduce((a, b) => a + b.nilai_usd_juta, 0) / 1000;
   el.innerHTML = [
-    ex({ id: "tpl-d-jetpex", ikon: "kartu", topik: t("tpl.dn.ey.jetp"), judulHtml: esc(t("tpl.dn.j.jetp")), subHtml: esc(t("tpl.dn.s.jetp")), isiHtml: `<div class="tpl-kisi">${kartu()}</div>`, kakiHtml: kakiSumber(B.tp.pendanaan.angka.map((a) => a.sumber_id)) + `<span class="tpl-sumber"><a class="rg3-tautan" href="/investasi#pembiayaan">${esc(t("tpl.dn.lihat"))}</a></span>` }),
+    ex({ id: "tpl-d-jetpex", ikon: "kartu", topik: t("tpl.dn.ey.jetp"), judulHtml: esc(t("tpl.dn.j.jetp")), subHtml: esc(t("tpl.dn.s.jetp")), isiHtml: `<div class="tpl-kisi">${kartu()}</div>`, kakiHtml: kakiSumber(B.tp.pendanaan.angka.map((a) => a.sumber_id)) + `<span class="jm-md-sumber"><a class="rg3-tautan" href="/investasi#pembiayaan">${esc(t("tpl.dn.lihat"))}</a></span>` }),
     B.jetp ? ex({ id: "tpl-d-portex", ikon: "daftar2", topik: t("tpl.dn.ey.port"), judulHtml: esc(t("tpl.dn.j.port", { n: B.jetp.baris.length })), subHtml: esc(t("tpl.dn.s.port")), isiHtml: `<div id="tpl-d-jetp"></div>${catatan("tpl.dn.n.port")}` }) : "",
     B.biaya ? ex({ id: "tpl-d-riwex", ikon: "grafik", topik: t("tpl.dn.ey.riw"), judulHtml: esc(t("tpl.dn.j.riw_n", { n: num(tot, 0), k: BARA().length })), subHtml: esc(t("tpl.dn.s.riw")), isiHtml: `<div id="tpl-d-riw" class="ih-bagan"></div><div id="tpl-d-tab"></div>${catatan("tpl.dn.n.riw")}` }) : "",
   ].join("");

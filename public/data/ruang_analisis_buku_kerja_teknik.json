@@ -1,0 +1,493 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "jumlah": 12,
+ "baris": [
+  {
+   "id": "kt-kerja-tahun",
+   "grup": "pelaku",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "garis",
+   "sumber": [
+    "kerja.json"
+   ],
+   "judul": {
+    "id": "Kapan pekerjaan konstruksi memuncak, dan kapan pekerjaan perawatan menyusul?",
+    "en": "When do construction jobs peak and O&M jobs catch up?",
+    "zh": "建设岗位何时见顶，运维岗位何时接续？"
+   },
+   "tanya": {
+    "id": "Berapa pekerja diperkirakan dibutuhkan tiap tahun untuk membangun dan merawat proyek terbarukan di RUPTL?",
+    "en": "How many workers are estimated per year to build and run the RUPTL renewable projects?",
+    "zh": "RUPTL可再生项目每年预计需要多少建设和运维人员？"
+   },
+   "inti": {
+    "id": "pekerja konstruksi pada tahun puncak",
+    "en": "construction workers in the peak year",
+    "zh": "峰值年建设人员"
+   },
+   "satuan": {
+    "id": "pekerja",
+    "en": "workers",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Perkiraan: kapasitas proyek terbarukan bernama di RUPTL 2025-2034 (tanpa penyimpanan) dikali faktor kerja per MW Rutovitz 2015 dengan pengali Asia 2,4. Bukan lowongan dan bukan angka resmi RUPTL. Konstruksi turun ke nol pada 2034 karena daftar proyek RUPTL berakhir di tahun itu, bukan berarti pembangunan berhenti.",
+    "en": "Estimate: named renewable projects in RUPTL 2025-2034 (storage excluded) times Rutovitz 2015 job factors per MW with an Asia multiplier of 2.4. Not vacancies and not an official RUPTL figure. Construction falls to zero in 2034 because the RUPTL project list ends that year, not because building stops."
+   },
+   "tautan": [
+    "/kerja"
+   ]
+  },
+  {
+   "id": "kt-kerja-tek",
+   "grup": "pelaku",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "kerja.json"
+   ],
+   "judul": {
+    "id": "Teknologi mana yang menyerap paling banyak tahun kerja?",
+    "en": "Which technology absorbs the most work-years?",
+    "zh": "哪种技术吸纳的工作年最多？"
+   },
+   "tanya": {
+    "id": "Dari perkiraan tahun kerja 2025-2034, berapa bagian tiap teknologi?",
+    "en": "How are the estimated 2025-2034 work-years split by technology?",
+    "zh": "2025-2034年预计工作年在各技术间如何分布？"
+   },
+   "inti": {
+    "id": "tahun kerja ada di teknologi teratas",
+    "en": "of work-years are in the top technology",
+    "zh": "工作年集中于首位技术"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Perkiraan: kapasitas proyek terbarukan bernama di RUPTL 2025-2034 (tanpa penyimpanan) dikali faktor kerja per MW Rutovitz 2015 dengan pengali Asia 2,4. Bukan lowongan dan bukan angka resmi RUPTL. Hidro kecil dikenali dari nama proyek (PLTM atau mikro, asumsi) dan faktor perawatannya jauh lebih besar daripada PLTA besar.",
+    "en": "Estimate: named renewable projects in RUPTL 2025-2034 (storage excluded) times Rutovitz 2015 job factors per MW with an Asia multiplier of 2.4. Not vacancies and not an official RUPTL figure. Small hydro is recognised by project name (PLTM or micro, an assumption) and its O&M factor is far higher than for large hydro."
+   },
+   "tautan": [
+    "/kerja",
+    "/teknologi"
+   ],
+   "satuanNilai": {
+    "id": "tahun kerja",
+    "en": "work-years",
+    "zh": "工作年"
+   }
+  },
+  {
+   "id": "kt-kerja-provinsi",
+   "grup": "wilayah",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "peta",
+   "sumber": [
+    "kerja.json"
+   ],
+   "judul": {
+    "id": "Di provinsi mana tahun kerja proyek terbarukan menumpuk?",
+    "en": "Which provinces hold the renewable project work-years?",
+    "zh": "可再生项目的工作年集中在哪些省份？"
+   },
+   "tanya": {
+    "id": "Ke provinsi mana Anda mungkin ditempatkan menurut proyek RUPTL?",
+    "en": "Where might you be posted based on RUPTL projects?",
+    "zh": "按RUPTL项目您可能被派往哪里？"
+   },
+   "inti": {
+    "id": "tahun kerja ada di luar Jawa",
+    "en": "of work-years are outside Java",
+    "zh": "工作年位于爪哇以外"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Perkiraan: kapasitas proyek terbarukan bernama di RUPTL 2025-2034 (tanpa penyimpanan) dikali faktor kerja per MW Rutovitz 2015 dengan pengali Asia 2,4. Bukan lowongan dan bukan angka resmi RUPTL.",
+    "en": "Estimate: named renewable projects in RUPTL 2025-2034 (storage excluded) times Rutovitz 2015 job factors per MW with an Asia multiplier of 2.4. Not vacancies and not an official RUPTL figure."
+   },
+   "tautan": [
+    "/kerja",
+    "/wilayah"
+   ],
+   "satuanNilai": {
+    "id": "tahun kerja",
+    "en": "work-years",
+    "zh": "工作年"
+   }
+  },
+  {
+   "id": "kt-kerja-tetap",
+   "grup": "wilayah",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "tabel",
+   "sumber": [
+    "kerja.json"
+   ],
+   "judul": {
+    "id": "Di mana pekerjaan perawatan yang menetap akan terkumpul?",
+    "en": "Where will lasting maintenance jobs gather?",
+    "zh": "长期运维岗位将集中在哪里？"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang pada 2034 punya pekerja operasi dan perawatan terbanyak, dibanding puncak konstruksinya?",
+    "en": "Which provinces have the most O&M workers in 2034, against their construction peak?",
+    "zh": "2034年哪些省份运维人员最多，对比其建设峰值如何？"
+   },
+   "inti": {
+    "id": "pekerja operasi dan perawatan di provinsi teratas pada 2034",
+    "en": "O&M workers in the top province in 2034",
+    "zh": "2034年首位省份运维人员"
+   },
+   "satuan": {
+    "id": "pekerja",
+    "en": "workers",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Perkiraan: kapasitas proyek terbarukan bernama di RUPTL 2025-2034 (tanpa penyimpanan) dikali faktor kerja per MW Rutovitz 2015 dengan pengali Asia 2,4. Bukan lowongan dan bukan angka resmi RUPTL. Hidro kecil dikenali dari nama proyek (PLTM atau mikro, asumsi) dan faktor perawatannya jauh lebih besar daripada PLTA besar.",
+    "en": "Estimate: named renewable projects in RUPTL 2025-2034 (storage excluded) times Rutovitz 2015 job factors per MW with an Asia multiplier of 2.4. Not vacancies and not an official RUPTL figure. Small hydro is recognised by project name (PLTM or micro, an assumption) and its O&M factor is far higher than for large hydro."
+   },
+   "tautan": [
+    "/kerja"
+   ]
+  },
+  {
+   "id": "kt-lsp-peran",
+   "grup": "pelaku",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "panas",
+   "sumber": [
+    "prodi_pelatihan.json"
+   ],
+   "judul": {
+    "id": "Peran apa yang bisa diuji di tiap teknologi?",
+    "en": "Which roles can be certified in each technology?",
+    "zh": "各技术有哪些岗位可以认证？"
+   },
+   "tanya": {
+    "id": "Berapa LSP berlisensi aktif punya skema pasang, rawat, rancang, atau periksa untuk tiap teknologi?",
+    "en": "How many active certification bodies offer install, operate, design or inspect schemes per technology?",
+    "zh": "各技术有多少在册认证机构提供安装、运维、设计或检查类方案？"
+   },
+   "inti": {
+    "id": "LSP aktif punya skema bernama surya",
+    "en": "active bodies have a scheme naming solar",
+    "zh": "家在册机构设有太阳能方案"
+   },
+   "satuan": {
+    "id": "LSP",
+    "en": "bodies",
+    "zh": "家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "LSP berstatus Aktif di BNSP yang punya skema energi terbarukan. Teknologi dan peran dibaca dari nama skema; satu skema bisa masuk lebih dari satu peran. Skema umum seperti manajer energi tidak dihitung.",
+    "en": "Active BNSP certification bodies with renewable schemes. Technology and role are read from scheme names; one scheme may count in more than one role. Generic schemes such as energy manager are excluded."
+   },
+   "tautan": [
+    "/kerja"
+   ]
+  },
+  {
+   "id": "kt-lsp-habis",
+   "grup": "pelaku",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "kolom",
+   "sumber": [
+    "prodi_pelatihan.json"
+   ],
+   "judul": {
+    "id": "Lisensi LSP energi terbarukan berakhir kapan?",
+    "en": "When do certification body licences end?",
+    "zh": "认证机构的许可何时到期？"
+   },
+   "tanya": {
+    "id": "Berapa lisensi LSP yang berakhir tiap tahun, sehingga perlu Anda cek sebelum mendaftar uji?",
+    "en": "How many licences end each year, so you should check before booking an exam?",
+    "zh": "每年有多少机构许可到期，报名前需核实？"
+   },
+   "inti": {
+    "id": "lisensi tercatat sudah lewat tanggalnya",
+    "en": "recorded licences are past their end date",
+    "zh": "个记录在册的许可已过期"
+   },
+   "satuan": {
+    "id": "LSP",
+    "en": "bodies",
+    "zh": "家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tanggal berlaku lisensi menurut halaman LSP di BNSP saat diperiksa 8 November 2026. Lisensi yang lewat bisa saja sudah diperpanjang.",
+    "en": "Licence end dates from BNSP pages as checked on 8 November 2026. A lapsed licence may have been renewed since."
+   },
+   "tautan": [
+    "/kerja"
+   ]
+  },
+  {
+   "id": "tk-iradiasi",
+   "grup": "teknologi",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "peta",
+   "sumber": [
+    "plts_atap_hitung.json"
+   ],
+   "judul": {
+    "id": "Seberapa beda hasil 1 kWp antarprovinsi?",
+    "en": "How much does 1 kWp yield differ by province?",
+    "zh": "各省每kWp发电量差多少？"
+   },
+   "tanya": {
+    "id": "Berapa kWh per kWp setahun yang wajar Anda harapkan di tiap provinsi?",
+    "en": "How many kWh per kWp a year can you expect in each province?",
+    "zh": "各省每kWp每年可期望多少千瓦时？"
+   },
+   "inti": {
+    "id": "lebih tinggi hasil provinsi terbaik dibanding yang terendah",
+    "en": "higher yield in the best province than the lowest",
+    "zh": "最佳省份发电量高于最低省份"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Potensi listrik surya (PVOUT) tahunan per provinsi. Rata-rata jangka panjang, bukan hasil satu atap: arah, bayangan, suhu, dan kotoran mengubahnya. Tidak ada data per bulan.",
+    "en": "Annual photovoltaic output potential (PVOUT) per province. A long-term average, not the yield of one roof: orientation, shade, heat and dirt change it. No monthly data."
+   },
+   "tautan": [
+    "/surya",
+    "/alat"
+   ],
+   "satuanNilai": {
+    "id": "kWh/kWp",
+    "en": "kWh/kWp",
+    "zh": "千瓦时/千瓦峰"
+   }
+  },
+  {
+   "id": "tk-baterai-jam",
+   "grup": "teknologi",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "kolom",
+   "sumber": [
+    "alat_asumsi.json"
+   ],
+   "judul": {
+    "id": "Berapa kWh baterai untuk tiap kW beban kritis?",
+    "en": "How many battery kWh per kW of critical load?",
+    "zh": "每千瓦关键负载需要多少千瓦时电池？"
+   },
+   "tanya": {
+    "id": "Bila listrik padam 2 sampai 48 jam, berapa kapasitas nominal baterai yang perlu dipasang?",
+    "en": "For outages of 2 to 48 hours, what nominal battery capacity is needed?",
+    "zh": "停电2至48小时需要多大的电池标称容量？"
+   },
+   "inti": {
+    "id": "kWh nominal per kW beban untuk padam 4 jam",
+    "en": "nominal kWh per kW of load for a 4 h outage",
+    "zh": "停电4小时每千瓦负载的标称千瓦时"
+   },
+   "satuan": {
+    "id": "kWh",
+    "en": "kWh",
+    "zh": "千瓦时"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi: kedalaman pengosongan 80 persen dan efisiensi baterai 90 persen. kWh nominal = 1 kW x jam / (0,8 x 0,9). Belum termasuk penurunan kapasitas karena umur dan suhu; ikuti data pabrikan.",
+    "en": "Assumption: 80 percent depth of discharge and 90 percent battery efficiency. Nominal kWh = 1 kW x hours / (0.8 x 0.9). Ageing and heat losses are excluded; follow maker data."
+   },
+   "tautan": [
+    "/alat"
+   ]
+  },
+  {
+   "id": "tk-biaya-rawat",
+   "grup": "teknologi",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "garis",
+   "sumber": [
+    "biaya_bangun.json"
+   ],
+   "judul": {
+    "id": "Berapa biaya rawat PLTS atap yang menumpuk dalam 25 tahun?",
+    "en": "How much rooftop solar upkeep adds up over 25 years?",
+    "zh": "屋顶光伏25年累计运维费用是多少？"
+   },
+   "tanya": {
+    "id": "Berapa juta rupiah per kWp yang perlu disiapkan untuk perawatan dan ganti inverter?",
+    "en": "How many million rupiah per kWp should be set aside for upkeep and an inverter swap?",
+    "zh": "每kWp需为运维和更换逆变器预留多少百万印尼盾？"
+   },
+   "inti": {
+    "id": "dari modal awal habis untuk rawat atap rumah dalam 25 tahun",
+    "en": "of the upfront cost goes to home rooftop upkeep over 25 years",
+    "zh": "住宅屋顶25年运维占初始投资"
+   },
+   "satuan": {
+    "id": "Rp juta/kWp",
+    "en": "IDR m/kWp",
+    "zh": "百万印尼盾/kWp"
+   },
+   "desimal": 2,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Asumsi: perawatan 1 persen modal per tahun dan ganti inverter pada tahun ke-12 senilai 8 persen modal. Data industri tidak memuat ganti inverter, jadi dipakai angka rumah. Modal tengah dari berkas biaya bangun, tanpa inflasi.",
+    "en": "Assumption: upkeep of 1 percent of capex a year and an inverter swap in year 12 at 8 percent of capex. The industrial data has no swap figure, so the home figure is used. Mid capex from the build cost file, no inflation."
+   },
+   "tautan": [
+    "/surya",
+    "/alat"
+   ]
+  },
+  {
+   "id": "tk-tkdn-alat",
+   "grup": "teknologi",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Sertifikat TKDN produk mana yang masih berlaku?",
+    "en": "Which product local-content certificates are still valid?",
+    "zh": "哪些产品的本地成分证书仍有效？"
+   },
+   "tanya": {
+    "id": "Saat memeriksa vendor, berapa produk tiap jenis alat yang sertifikat TKDN-nya masih berlaku?",
+    "en": "When vetting vendors, how many products per equipment type still hold a valid certificate?",
+    "zh": "审查供应商时，各类设备有多少产品证书仍有效？"
+   },
+   "inti": {
+    "id": "produk bersertifikat yang terkumpul sudah lewat masa berlakunya",
+    "en": "of collected certified products have an expired certificate",
+    "zh": "已收集认证产品的证书已过期"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Sertifikat TKDN Kementerian Perindustrian yang terkumpul, per baris produk, dinilai terhadap tanggal hari ini. Bukan seluruh produk di pasar. TKDN tidak sama dengan uji mutu SNI IEC.",
+    "en": "Ministry of Industry local-content certificates collected, per product row, judged against today. Not every product on the market. Local content is not an SNI IEC quality test."
+   },
+   "tautan": [
+    "/rantai-global"
+   ],
+   "satuanNilai": {
+    "id": "produk",
+    "en": "products",
+    "zh": "项"
+   }
+  },
+  {
+   "id": "tk-diesel-beban",
+   "grup": "teknologi",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "batang",
+   "sumber": [
+    "kinerja_pembangkit.json"
+   ],
+   "judul": {
+    "id": "Berapa faktor kapasitas diesel di tiap provinsi?",
+    "en": "What is the diesel capacity factor in each province?",
+    "zh": "各省柴油机组容量系数是多少？"
+   },
+   "tanya": {
+    "id": "Berapa faktor kapasitas PLTD, sebagai petunjuk ruang hibrida dengan surya dan baterai?",
+    "en": "What is the diesel capacity factor, a hint for hybrids with solar and batteries?",
+    "zh": "柴油电站容量系数是多少，可提示光储混合空间？"
+   },
+   "inti": {
+    "id": "faktor kapasitas gabungan PLTD di provinsi yang dihitung",
+    "en": "combined diesel capacity factor in the provinces counted",
+    "zh": "所计省份柴油综合容量系数"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Produksi PLTD dibagi kapasitas kali jam setahun, data ESDM. Hanya provinsi dengan PLTD minimal 20 MW dan produksi tercatat lebih dari nol. Faktor kapasitas tahunan bukan beban sesaat genset dan bisa rendah karena unit cadangan: beban minimum tetap harus diminta ke pabrikan.",
+    "en": "Diesel output divided by capacity times hours in a year, ESDM data. Only provinces with at least 20 MW of diesel and recorded output above zero. An annual capacity factor is not instantaneous genset load and can be low because of standby units: ask the maker for the minimum load."
+   },
+   "tautan": [
+    "/kinerja"
+   ]
+  },
+  {
+   "id": "tk-simpanan-sistem",
+   "grup": "teknologi",
+   "modul": "paket_buku_kerja_teknik",
+   "bentuk": "batang",
+   "sumber": [
+    "keandalan.json"
+   ],
+   "judul": {
+    "id": "Di sistem listrik mana penyimpanan paling banyak direncanakan?",
+    "en": "Which power system plans the most storage?",
+    "zh": "哪个电力系统规划的储能最多？"
+   },
+   "tanya": {
+    "id": "Berapa MW penyimpanan direncanakan RUPTL di tiap sistem?",
+    "en": "How many MW of storage does the RUPTL plan per system?",
+    "zh": "RUPTL在各系统规划多少兆瓦储能？"
+   },
+   "inti": {
+    "id": "MW penyimpanan RUPTL ada di sistem teratas",
+    "en": "of RUPTL storage MW is in the top system",
+    "zh": "RUPTL储能兆瓦集中于首位系统"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Penyimpanan per sistem menurut RUPTL PLN 2025-2034, gabungan baterai dan pompa air; keduanya butuh keahlian berbeda. Sistem tanpa angka tidak ditampilkan.",
+    "en": "Storage per system in PLN RUPTL 2025-2034, batteries and pumped hydro combined; they need different skills. Systems without a figure are not shown."
+   },
+   "tautan": [
+    "/keandalan",
+    "/baterai-ev"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  }
+ ]
+}

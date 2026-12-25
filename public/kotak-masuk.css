@@ -1,0 +1,29 @@
+/* /kotak-masuk: dua panel di desktop, satu panel di ponsel. Hanya token tema. */
+.srt{display:grid;gap:16px;min-width:0}
+.srt-atur{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.srt-atur b{font:600 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink)}
+.srt-kisi{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,2fr);gap:16px;align-items:start}
+.srt-panel{display:grid;gap:12px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
+.srt-panel h2{margin:0;color:var(--head);font-size:var(--t-body);overflow-wrap:anywhere}
+.srt-daftar{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.srt-butir{display:grid;gap:4px;width:100%;min-height:44px;padding:12px;border:1px solid var(--line);border-radius:var(--r-sm);background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.srt-butir[aria-current=true]{border-color:var(--accent);background:var(--info-bg)}
+.srt-butir b{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--head);overflow-wrap:anywhere}
+.srt-butir small{overflow:hidden;color:var(--ink2);font-size:var(--t-kecil);white-space:nowrap;text-overflow:ellipsis}
+.srt-kepala{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.srt-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.srt-pesan{display:flex;flex-direction:column;gap:12px;max-height:min(60vh,560px);overflow-y:auto;overscroll-behavior:contain;margin:0;padding:4px 0;list-style:none}
+.srt-pesan li{display:grid;gap:4px;justify-items:start;align-self:flex-start;max-width:85%;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);overflow-wrap:anywhere}
+.srt-pesan li.srt-milik{align-self:flex-end;background:var(--info-bg)}
+.srt-pesan p{margin:0;white-space:pre-wrap;line-height:var(--lh-isi)}
+.srt-pesan small{color:var(--ink2);font-size:var(--t-kecil)}
+.srt-pesan a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.srt-tulis{display:grid;gap:12px}
+.srt-tulis textarea{min-height:96px;resize:vertical}
+.srt-tulis input[type=file]{min-height:44px;max-width:100%}
+.srt .srt-kembali{display:none;justify-self:start}
+@media (max-width:767px){
+  .srt-kisi{grid-template-columns:minmax(0,1fr)}
+  .srt-kisi[data-buka="1"] .srt-kiri,.srt-kisi[data-buka="0"] .srt-kanan{display:none}
+  .srt .srt-kembali{display:inline-flex}
+}

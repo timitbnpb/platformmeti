@@ -1,5 +1,6 @@
 /* /admin: tab Kesegaran data (G1). Membaca kesegaran.json, riwayat/perubahan_terbaru.json, dan konsistensi.json; tanpa panggilan server.
    Status: segar (hijau) / perlu diperbarui (kuning) / basi (merah) menurut ambang tiap dataset; grafik perubahan punya tooltip bersama. */
+import { segarkan } from "/inti/kesegaran.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, nanti, hantuHtml, kosongHtml, ikon } from "/inti/umum.js";
 import { data, kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
@@ -28,7 +29,7 @@ export async function panelKesegaran(panel) {
   try {
     [kes, ter, kons] = await Promise.all([data("kesegaran"), data("riwayat/perubahan_terbaru").catch(() => null), data("konsistensi").catch(() => null)]);
   } catch (e) { badan.innerHTML = kosongHtml("kes.kosong"); return; }
-  nanti(() => gambar(kes, ter, kons));
+  nanti(() => gambar(segarkan(kes), ter, kons));
 
   function gambar(kes, ter, kons) {
     const n = kes.ringkas || {};

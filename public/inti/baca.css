@@ -1,20 +1,20 @@
 /* GM-13: kontras tinggi (data-kontras) dan ukuran huruf (data-huruf) di <html>, dipasang /tema.js. Hanya token dan warna bernama. */
 html:root[data-kontras="tinggi"]{
-  --ink:black; --ink2:color-mix(in srgb,black 90%,white); --head:black; --line:color-mix(in srgb,black 60%,white); --line-cell:color-mix(in srgb,black 50%,white); --line-ctl:black;
-  --accent:color-mix(in srgb,var(--meti-navy) 70%,black); --accent-isi:color-mix(in srgb,var(--meti-navy) 70%,black); --on-accent:white; --on-brand:white;
-  --brand:color-mix(in srgb,var(--meti-navy) 70%,black); --brand2:color-mix(in srgb,var(--meti-navy) 80%,black); --kaki-bg:black; --fokus:black;
+  --ink:var(--hitam); --ink2:color-mix(in srgb,black 90%,white); --head:var(--hitam); --line:color-mix(in srgb,black 60%,white); --line-cell:color-mix(in srgb,black 50%,white); --line-ctl:var(--hitam);
+  --accent:color-mix(in srgb,var(--meti-navy) 70%,black); --accent-isi:color-mix(in srgb,var(--meti-navy) 70%,black); --on-accent:var(--putih); --on-brand:var(--putih);
+  --brand:color-mix(in srgb,var(--meti-navy) 70%,black); --brand2:color-mix(in srgb,var(--meti-navy) 80%,black); --kaki-bg:var(--hitam); --fokus:var(--hitam);
   --ok:color-mix(in srgb,var(--meti-navy) 75%,black); --warn:color-mix(in srgb,var(--meti-oranye) 55%,black); --bad:color-mix(in srgb,red 55%,black); --info:color-mix(in srgb,var(--meti-petrol) 50%,black);
 }
 @media (prefers-color-scheme:dark){html:root[data-kontras="tinggi"]:not([data-theme="light"]){
-  --paper:black; --surface:color-mix(in srgb,white 8%,black); --card:color-mix(in srgb,white 8%,black);
-  --ink:white; --ink2:color-mix(in srgb,white 93%,black); --head:white; --line:color-mix(in srgb,white 60%,black); --line-cell:color-mix(in srgb,white 45%,black); --line-ctl:white;
-  --accent:color-mix(in srgb,var(--meti-lime) 60%,white); --accent-isi:color-mix(in srgb,var(--meti-lime) 60%,white); --on-accent:black; --fokus:white;
+  --paper:var(--hitam); --surface:color-mix(in srgb,white 8%,black); --card:color-mix(in srgb,white 8%,black);
+  --ink:var(--putih); --ink2:color-mix(in srgb,white 93%,black); --head:var(--putih); --line:color-mix(in srgb,white 60%,black); --line-cell:color-mix(in srgb,white 45%,black); --line-ctl:var(--putih);
+  --accent:color-mix(in srgb,var(--meti-lime) 60%,white); --accent-isi:color-mix(in srgb,var(--meti-lime) 60%,white); --on-accent:var(--hitam); --fokus:var(--putih);
   --ok:color-mix(in srgb,var(--meti-lime) 55%,white); --warn:color-mix(in srgb,var(--meti-oranye) 40%,white); --bad:color-mix(in srgb,red 30%,white); --info:color-mix(in srgb,var(--meti-cyan) 45%,white);
 }}
 html:root[data-kontras="tinggi"][data-theme="dark"]{
-  --paper:black; --surface:color-mix(in srgb,white 8%,black); --card:color-mix(in srgb,white 8%,black);
-  --ink:white; --ink2:color-mix(in srgb,white 93%,black); --head:white; --line:color-mix(in srgb,white 60%,black); --line-cell:color-mix(in srgb,white 45%,black); --line-ctl:white;
-  --accent:color-mix(in srgb,var(--meti-lime) 60%,white); --accent-isi:color-mix(in srgb,var(--meti-lime) 60%,white); --on-accent:black; --fokus:white;
+  --paper:var(--hitam); --surface:color-mix(in srgb,white 8%,black); --card:color-mix(in srgb,white 8%,black);
+  --ink:var(--putih); --ink2:color-mix(in srgb,white 93%,black); --head:var(--putih); --line:color-mix(in srgb,white 60%,black); --line-cell:color-mix(in srgb,white 45%,black); --line-ctl:var(--putih);
+  --accent:color-mix(in srgb,var(--meti-lime) 60%,white); --accent-isi:color-mix(in srgb,var(--meti-lime) 60%,white); --on-accent:var(--hitam); --fokus:var(--putih);
   --ok:color-mix(in srgb,var(--meti-lime) 55%,white); --warn:color-mix(in srgb,var(--meti-oranye) 40%,white); --bad:color-mix(in srgb,red 30%,white); --info:color-mix(in srgb,var(--meti-cyan) 45%,white);
 }
 html[data-kontras="tinggi"] .jm-kaki :is(a,span,small,p){color:var(--on-brand)} html .jm-kaki .jm-baca button span{color:inherit}

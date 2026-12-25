@@ -1,0 +1,47 @@
+/* /alat: tata letak daftar alat, formulir, dan hasil. Kartu, tombol, dan isian memakai inti. */
+.al-cari{max-width:520px}
+.al-klp{display:grid;gap:14px;margin-top:20px}
+.al-daftar{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.al-daftar li{display:grid}
+.al-daftar li[hidden],.al-klp[hidden]{display:none}
+.al-butir{display:grid;gap:8px;align-content:start;justify-items:start;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow);color:var(--ink);text-decoration:none}
+.al-butir:hover{border-color:var(--accent)}
+.al-butir:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+#isiAlat{display:grid;gap:var(--gap);justify-items:stretch}
+#isiAlat>p{margin:0}
+.al-grid{display:grid;gap:var(--gap);grid-template-columns:minmax(0,1fr);grid-template-areas:"isi" "hasil" "cara";align-items:start}
+.al-grid>*{min-width:0;margin:0}
+.al-ex-isi{grid-area:isi}
+.al-ex-hasil{grid-area:hasil}
+.al-ex-cara{grid-area:cara}
+@media (min-width:900px){.al-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:"isi hasil" "cara hasil"}}
+.al-form,.al-cara{display:grid;gap:14px;align-content:start}
+.al-medan{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));align-items:start}
+.al-medan .jm-medan{align-content:start}
+.al-angka{display:flex;align-items:center;gap:8px}
+.al-angka .jm-isian{flex:1;min-width:0}
+.al-sat{color:var(--ink2);font-size:var(--t-kecil);white-space:nowrap}
+.al-label{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--ink2)}
+.al-utama{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
+.al-utama b{font:700 var(--t-display)/var(--lh-judul) var(--display);color:var(--head);font-variant-numeric:tabular-nums;white-space:nowrap}
+.al-utama span{color:var(--ink2);font-weight:600}
+.al-rinci{margin:12px 0 0;display:grid}
+.al-rinci div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.al-rinci dt{color:var(--ink2);min-width:0}
+.al-rinci dd{margin:0;font-weight:600;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#alHasil h3{margin:14px 0 6px}
+.al-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.al-rumus,.al-asal{margin:0;padding-left:20px;display:grid;gap:8px}
+.al-asal a{color:var(--accent);overflow-wrap:anywhere}
+/* nilai tertulis di batang; angka sumbu rupiah saling tindih di layar sempit */
+#alHasil .jm-bar-ax{display:none}
+.al-periksa{display:grid;gap:14px}
+.al-periksa fieldset{margin:0;padding:0;border:0;min-width:0}
+.al-periksa legend{padding:0;font-weight:700;color:var(--head)}
+.al-cek{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.al-cek input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+.al-cek span{display:grid;gap:4px;min-width:0}
+.al-cek a{color:var(--accent)}
+#alHasil .jm-bar-trek{background-image:none;border-right:0}
+.al-aksi{margin-top:12px}
+#alMaju{margin-bottom:12px}

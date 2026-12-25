@@ -12,6 +12,8 @@ PUSTAKA_RAHASIA=
 # Masuk dua langkah (TOTP, opt-in). Kunci enkripsi rahasia TOTP, acak >= 32 karakter, JANGAN diganti sesudah ada akun ber-TOTP
 # (rahasia lama tak terbaca lagi; hanya kode pemulihan yang jalan). Kosong = fitur dua langkah mati.
 TOTP_RAHASIA=
+# Admin dan super wajib memasang dua langkah. "1" mematikan paksaan itu (hanya untuk lokal atau darurat).
+TOTP_LONGGAR=
 
 # Masuk dengan Google (OIDC). Kosong = tombol Google tidak tampil.
 GOOGLE_CLIENT_ID=
@@ -33,3 +35,5 @@ OPENALEX_MAILTO=
 # Lain-lain. SAMPEL_BOT = catat 1 dari N kunjungan bot (bawaan 10). VERSI = label versi di /api/sehat.
 SAMPEL_BOT=
 VERSI=
+# "1" = pendaftaran yang ditolak lebih dari 90 hari dihapus permanen beserta foto dan buktinya. Kosong = tidak dihapus.
+RETENSI_DAFTAR=

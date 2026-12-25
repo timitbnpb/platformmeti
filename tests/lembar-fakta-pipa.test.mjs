@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { bangun } from '../scripts/pipa/lembar_fakta.mjs';
 
 const j = (f) => JSON.parse(fs.readFileSync(new URL('../public/data/' + f, import.meta.url), 'utf8'));
-const masukan = () => ({ tren: j('kapasitas_tren.json'), wilayah: j('wilayah.json'), proyek: j('proyek.json'), target: j('target_realisasi.json'), rekon: j('rekonsiliasi.json') });
+const masukan = () => ({ tren: j('kapasitas_tren.json'), wilayah: j('wilayah.json'), proyek: j('proyek.json'), terpadu: j('proyek_terpadu.json'), target: j('target_realisasi.json'), rekon: j('rekonsiliasi.json') });
 
 test('potret terbit sama dengan hasil bangun; dua jalan sama byte', () => {
   const terbit = j('lembar_fakta.json');

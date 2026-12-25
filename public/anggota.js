@@ -16,7 +16,7 @@ async function muat() {
     isiKepala(p);
     const aksi = p.diri
       ? `<a class="jm-tbl jm-tbl-utama" href="/profil-saya">${ikon("ubah", 18)}<span>${esc(t("ag.ubah_saya"))}</span></a>`
-      : `<button type="button" class="jm-tbl jm-tbl-utama" data-aksi="pesan">${ikon("surel", 18)}<span>${esc(t("ag.pesan"))}</span></button>`;
+      : `<a class="jm-tbl jm-tbl-utama" href="/kotak-masuk?ke=akun:${Number(id)}">${ikon("surel", 18)}<span>${esc(t("srt.kirim_pesan"))}</span></a>`;
     const catatan = p.lengkap && !p.diri ? `<div class="jm-pesan jm-pesan-info" role="note">${ikon("info", 18)}<span>${esc(t("ag.catatan_admin"))}</span></div>` : "";
     panel.innerHTML = `<div class="pf-aksi">${aksi}</div>${catatan}<div class="pf-kisi">${tampilHtml(p, prov)}</div>`;
   } catch (e) {
@@ -27,8 +27,6 @@ panel.addEventListener("click", (e) => {
   const b = e.target.closest("[data-aksi]");
   if (!b) return;
   if (b.dataset.aksi === "ulang") muat();
-  // Chat admin (widget): bila belum termuat atau fitur belum aktif, tombol tidak berefek apa pun.
-  else if (b.dataset.aksi === "pesan") document.getElementById("psFab")?.click();
 });
 document.addEventListener("jm:bahasa", muat);
 muat();

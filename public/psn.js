@@ -5,7 +5,7 @@ import { t, angka, tanggal } from "/i18n.js";
 import "/inti/tip_grafik.js";
 import "/inti/galat_gambar.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, debounce } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { exHtml, pilihHtml, cariHtml, hapusHtml, sumberHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { buktiHtml } from "/inti/bukti.js";
@@ -19,7 +19,7 @@ import { SEKTOR, IKON_SEKTOR, STATUS, IKON_STATUS, DANA, IKON_DANA, NEGARA, sari
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
-const PER = 15, URL_AMAN = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
+const PER = perLayar(15), URL_AMAN = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 const WARNA_SEKTOR = { energi: "--tp-listrik", kawasan: "--tp-industri", teknologi: "--tp-hidrogen", program: "--tp-kebijakan" };
 const bukti = (k) => buktiHtml(k === "resmi" ? "resmi" : k === "media" ? "media" : "est");
 const ikonStatus = (s) => ikon(IKON_STATUS[s] || "tanya", 16);
@@ -46,11 +46,11 @@ let HASIL = SEMUA;
 const energiInti = SEMUA.filter((b) => b.energi === "inti");
 
 /* ---------- kerangka ---------- */
-const opsiSektor = [["", t("psn.f.semua"), "daftar2", SEMUA.length], ...SEKTOR.map((s) => [s, t("psn.sektor." + s), IKON_SEKTOR[s], SEMUA.filter((b) => b.sektor === s).length])];
+const opsiSektor = [["", t("psn.f.sektor"), "daftar2", SEMUA.length], ...SEKTOR.map((s) => [s, t("psn.sektor." + s), IKON_SEKTOR[s], SEMUA.filter((b) => b.sektor === s).length])];
 const provAda = [...new Set(SEMUA.flatMap((b) => b.prov_kode))].sort();
-const opsiProv = [["", t("psn.f.semua"), "wilayah"], ...provAda.map((k) => [k, provNama(k), "prov:" + k, SEMUA.filter((b) => b.prov_kode.includes(k)).length])];
-const opsiStatus = [["", t("psn.f.semua"), "daftar2"], ...STATUS.map((s) => [s, t("psn.status." + s), IKON_STATUS[s], SEMUA.filter((b) => b.status === s).length])];
-const opsiDana = [["", t("psn.f.semua"), "daftar2"], ...DANA.map((s) => [s, t("psn.dana." + s), IKON_DANA[s], SEMUA.filter((b) => b.dana.includes(s)).length])];
+const opsiProv = [["", t("psn.f.prov"), "wilayah"], ...provAda.map((k) => [k, provNama(k), "prov:" + k, SEMUA.filter((b) => b.prov_kode.includes(k)).length])];
+const opsiStatus = [["", t("psn.f.status"), "daftar2"], ...STATUS.map((s) => [s, t("psn.status." + s), IKON_STATUS[s], SEMUA.filter((b) => b.status === s).length])];
+const opsiDana = [["", t("psn.f.dana"), "daftar2"], ...DANA.map((s) => [s, t("psn.dana." + s), IKON_DANA[s], SEMUA.filter((b) => b.dana.includes(s)).length])];
 const ex = (o) => exHtml({ tingkat: "h2", ...o });
 
 function rangka() {
@@ -126,9 +126,9 @@ function gambarTabel() {
   const awal = (S.hal - 1) * PER, hal = urut.slice(awal, awal + PER);
   const th = (k, uk, kelas = "") => `<th class="${kelas}" aria-sort="${S.uk === uk ? (S.ua > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-urut" data-uk="${uk}">${esc(t(k))}</button></th>`;
   $("psnTabelIsi").innerHTML = hal.length ? `<div class="jm-gulir"><table class="jm-tabel psn-tabel" data-urut="tidak"><thead><tr>${th("psn.col.no", "no", "jm-no")}${th("psn.col.nama", "nama")}${th("psn.col.sektor", "sektor")}<th>${esc(t("psn.col.lokasi"))}</th>${th("psn.col.status", "status")}${th("psn.col.invest", "invest")}${th("psn.col.cod", "cod")}<th>${esc(t("psn.col.bukti"))}</th></tr></thead><tbody>${hal.map((b) => `<tr>
-    <td class="jm-no">${b.tipe === "proyek" ? b.no : "P" + b.no}</td><td><button type="button" class="psn-nama" data-buka="${esc(b.id)}">${esc(b.nama)}</button></td><td>${pilSektor(b.sektor)}</td>
-    <td>${b.prov_kode.length ? b.prov_kode.slice(0, 2).map((k) => `<span class="psn-prov"><img src="/img/provinsi/${esc(k)}.png" width="18" height="18" alt="" loading="lazy" decoding="async" data-galat="hapus">${esc(provNama(k))}</span>`).join(" ") + (b.prov_kode.length > 2 ? ` +${b.prov_kode.length - 2}` : "") : esc(b.lokasi.length > 28 ? b.lokasi.slice(0, 27) + "…" : b.lokasi)}</td>
-    <td>${pilStatus(b.status)}</td><td class="psn-ang">${esc(nilaiInvest(b.investasi) || "-")}</td><td class="psn-ang">${b.cod ?? "-"}</td><td>${bukti(b.tingkat_bukti)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="jm-kosong">${ikon("cari2", 32)}<p>${esc(t("psn.kosong"))}</p></div>`;
+    <td class="jm-no">${b.tipe === "proyek" ? b.no : "P" + b.no}</td><td data-label="${esc(t("psn.col.nama"))}"><button type="button" class="psn-nama" data-buka="${esc(b.id)}">${esc(b.nama)}</button></td><td data-label="${esc(t("psn.col.sektor"))}">${pilSektor(b.sektor)}</td>
+    <td data-label="${esc(t("psn.col.lokasi"))}">${b.prov_kode.length ? b.prov_kode.slice(0, 2).map((k) => `<span class="psn-prov"><img src="/img/provinsi/${esc(k)}.png" width="18" height="18" alt="" loading="lazy" decoding="async" data-galat="hapus">${esc(provNama(k))}</span>`).join(" ") + (b.prov_kode.length > 2 ? ` +${b.prov_kode.length - 2}` : "") : esc(b.lokasi.length > 28 ? b.lokasi.slice(0, 27) + "…" : b.lokasi)}</td>
+    <td data-label="${esc(t("psn.col.status"))}">${pilStatus(b.status)}</td><td class="psn-ang" data-label="${esc(t("psn.col.invest"))}">${esc(nilaiInvest(b.investasi) || "-")}</td><td class="psn-ang" data-label="${esc(t("psn.col.cod"))}">${b.cod ?? "-"}</td><td data-label="${esc(t("psn.col.bukti"))}">${bukti(b.tingkat_bukti)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="jm-kosong">${ikon("cari2", 32)}<p>${esc(t("psn.kosong"))}</p></div>`;
   $("psnPag").innerHTML = paginasiHtml({ hal: S.hal, total: urut.length, per: PER, satuan: "psn.satuan" });
 }
 

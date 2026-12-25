@@ -63,7 +63,7 @@ export async function panggil(env, P, rute, { peran = null, metode, csrf = true,
 
 export const TULIS = new Set(["POST", "PATCH", "PUT", "DELETE"]);
 // Dikecualikan dari penjaga CSRF x-pb oleh worker.js (sendBeacon statistik dan webhook Midtrans).
-export const TANPA_CSRF = new Set(["POST /api/statistik", "POST /api/daftar/midtrans/notifikasi"]);
+export const TANPA_CSRF = new Set(["POST /api/statistik", "POST /api/trafik" /* sendBeacon tanpa kepala; asal lain ditolak, tests/trafik.test.mjs */, "POST /api/daftar/midtrans/notifikasi"]);
 const cocokPola = (pola, jalur) => {
   const a = pola.split("/"), b = jalur.split("/");
   return a.length === b.length && a.every((x, i) => x[0] === ":" || x === b[i]);

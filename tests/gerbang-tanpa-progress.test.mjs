@@ -8,8 +8,6 @@ import { join, relative } from "node:path";
 const AKAR = new URL("../public", import.meta.url).pathname;
 // Pengecualian SEMENTARA: berkas milik agent lain yang sedang dipegang; hapus entrinya begitu dibersihkan.
 const KECUALI = new Set([
-  "beranda_bawah.css",
-  "beranda_bawah.js",
   "rantai.css",
   "rantai.js",
   "direktori.css",

@@ -6,6 +6,7 @@ import { exHtml, sumberHtml, terkaitHtml } from "/inti/komponen.js";
 import { muat, label, urlAman } from "/publik.js";
 import { khSisi } from "/inti/kh.js";
 import { svgSosmed } from "/inti/sosmed.js";
+import { pasangAcara } from "/acara_materi.js";
 import { muatAcara, hariIni, hariKe, urlEvent, urlMutlak, posterHtml, pilJenis, pilStatus, lokasiTeks, jamTeks, tglRentang, selesai, topikDari, tagHtml, bagikanHtml, pasangSalin,
   gcalUrl, unduhIcs, qrSvg, logoMitra, mitraHtml, pemutarHtml, pasangPemutar, durasiTeks, thumbUrl, utc, IKON_JENIS } from "/event_umum.js";
 
@@ -39,7 +40,7 @@ function rsvpHtml() {
   const buka = a && a.terbuka && !(a.batas && hariIni() > a.batas);
   const luar = B.daftar_url && urlAman(B.daftar_url) ? `<a class="jm-tbl" href="${esc(B.daftar_url)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 18)}<span>${esc(t("ev.daftar_luar"))}</span></a>` : "";
   if (!API) return `<div class="ev-rsvp">${luar}</div>`;
-  if (mine && mine.status === "terdaftar") return `<div class="ev-rsvp ev-rsvp-ok"><p>${ikon("centang", 18)}<span>${esc(t("ev.rsvp.ok", { n: angka(mine.jumlah) }))}</span></p><div class="ev-rsvp-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-rsvp="buka">${ikon("ubah", 16)}<span>${esc(t("ev.rsvp.ubah"))}</span></button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-rsvp="batal">${ikon("silang", 16)}<span>${esc(t("ev.rsvp.batal"))}</span></button></div></div>`;
+  if (mine && mine.status === "terdaftar") return `<div class="ev-rsvp ev-rsvp-ok"><p>${ikon("centang", 18)}<span>${esc(t("ev.rsvp.ok", { n: angka(mine.jumlah) }))}</span></p>${urlAman(mine.tautan) ? `<a class="jm-tbl jm-tbl-utama" href="${esc(mine.tautan)}" target="_blank" rel="noopener noreferrer">${ikon("video", 18)}<span>${esc(t("evu.gabung"))}</span></a>` : ""}<div class="ev-rsvp-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-rsvp="buka">${ikon("ubah", 16)}<span>${esc(t("ev.rsvp.ubah"))}</span></button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-rsvp="batal">${ikon("silang", 16)}<span>${esc(t("ev.rsvp.batal"))}</span></button></div></div>`;
   if (!buka) return `<div class="ev-rsvp"><p class="ev-rsvp-info">${ikon("info", 16)}<span>${esc(t(a && a.terbuka ? "ev.rsvp.lewat" : "ev.rsvp.tutup"))}</span></p>${luar}</div>`;
   const batas = a.batas ? `<small>${esc(t("ev.rsvp.batas", { tanggal: tanggal(a.batas) }))}</small>` : "";
   const kuota = sisa === null ? "" : `<small>${esc(t("ev.rsvp.sisa", { n: angka(sisa), total: angka(a.kuota) }))}</small>`;
@@ -60,7 +61,7 @@ function formHtml() {
   const sisa = sisaKuota(), maks = Math.min(20, sisa ?? 20) || 1;
   const f = (id, k, isi, kls = "") => `<div class="jm-medan ${kls}"><label for="${id}">${esc(t(k))}</label>${isi}</div>`;
   return `<form class="ev-form" novalidate><header class="ev-dlg-kep"><h2 id="evDlgJ">${esc(t(mine && mine.status === "terdaftar" ? "ev.rsvp.ubah_j" : "ev.rsvp.j"))}</h2><button type="button" class="ev-bulat" data-tutup aria-label="${esc(t("jm.tutup"))}">${ikon("tutup", 18)}</button></header>
-    <p class="jm-bantu">${esc(B.judulTampil)} - ${esc(tglRentang(B))}</p>
+    <p class="jm-bantu">${esc(B.judulTampil)} - ${esc(tglRentang(B))}</p>${B.usul ? `<p class="jm-bantu">${esc(t("evu.data_peserta"))}</p>` : ""}
     ${f("rNama", "ev.f.nama", `<input class="jm-isian" id="rNama" value="${esc(API.akun.nama)}" readonly>`)}${f("rSurel", "ev.f.surel", `<input class="jm-isian" id="rSurel" value="${esc(API.akun.surel)}" readonly>`)}
     ${f("rInstansi", "ev.f.instansi", `<input class="jm-isian" id="rInstansi" name="instansi" maxlength="120" autocomplete="organization" value="${esc((mine || terakhir).instansi || "")}">`)}
     ${f("rTelepon", "ev.f.telepon", `<input class="jm-isian" id="rTelepon" name="telepon" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" value="${esc((mine || terakhir).telepon || "")}">`)}
@@ -97,7 +98,8 @@ async function batal() {
     catch (err) { const g = d.querySelector("#rGalat"); g.textContent = galatTeks(err.kode || "umum"); g.hidden = false; }
   });
 }
-function segarkanPanel() { const r = document.querySelector(".ev-rsvp"); if (r) r.outerHTML = rsvpHtml() || '<div class="ev-rsvp"></div>'; const k = document.getElementById("evKontak"); if (k) k.innerHTML = kontakIsi(); nanti(muatTiket); }
+function segarkanPanel() { const r = document.querySelector(".ev-rsvp"); if (r) r.outerHTML = rsvpHtml() || '<div class="ev-rsvp"></div>'; const k = document.getElementById("evKontak"); if (k) k.innerHTML = kontakIsi(); nanti(muatTiket); nanti(muatAcm); }
+const muatAcm = () => pasangAcara(document.getElementById("evAcara"), slug);
 
 /* ---------- tiket, hadir, sertifikat, survei (F65-201..203): hanya untuk akun yang terdaftar di acara ini ---------- */
 const BUTIR_SV = ["puas", "relevan", "selenggara", "minat"];
@@ -152,7 +154,7 @@ function panelHtml() {
     ${mundurHtml()}
     <ul class="ev-info">${baris("tahun", "ev.tanggal", `<b>${esc(t("kal.hari." + hariKe(B.tanggal)))}, ${esc(tglRentang(B))}</b>`)}${baris("jejak", "ev.waktu", `<b>${esc(jamTeks(B) || t("ev.waktu_menyusul"))}</b>`)}${baris("lokasi", "ev.lokasi", lokasiTeks(B) ? `<b>${esc(lokasiTeks(B))}</b>` : `<b>${esc(t("ev.waktu_menyusul"))}</b>`)}${baris(IKON_JENIS[B.jenis] || "jenis", "ev.kategori", pilJenis(B.jenis))}</ul>
     ${peta}
-    <div class="ev-blok"><h3>${esc(t("ev.penyelenggara"))}</h3><ul class="ev-mitras" id="evPen">${pen.map((x) => mitraHtml(x.n, "")).join("") || `<li class="ev-mitra">-</li>`}</ul>${mit.length ? `<h3>${esc(t("ev.mitra"))}</h3><ul class="ev-mitras" id="evMit">${mit.map((x) => mitraHtml(x.n, "")).join("")}</ul>` : ""}</div>
+    <div class="ev-blok"><h3>${esc(t("ev.penyelenggara"))}</h3><ul class="ev-mitras" id="evPen">${pen.map((x) => mitraHtml(x.n, "")).join("") || `<li class="ev-mitra">-</li>`}</ul>${B.usul ? `<p class="jm-bantu">${esc(t("evu.oleh", { nama: B.daftarPen[0] }))}</p>` : ""}${mit.length ? `<h3>${esc(t("ev.mitra"))}</h3><ul class="ev-mitras" id="evMit">${mit.map((x) => mitraHtml(x.n, "")).join("")}</ul>` : ""}</div>
     <div class="ev-rsvp"></div>
     <div class="ev-blok ev-kal"><a class="jm-tbl jm-tbl-kecil" href="${esc(gcalUrl(B))}" target="_blank" rel="noopener noreferrer">${ikon("kalender", 16)}<span>${esc(t("kal.pop.gcal"))}</span></a><button type="button" class="jm-tbl jm-tbl-kecil" data-ics>${ikon("unduh", 16)}<span>${esc(t("kal.pop.ics"))}</span></button></div>
     <div class="ev-blok"><h3>${esc(t("ev.bagikan"))}</h3>${bagikanHtml(urlMutlak(B), B.judulTampil)}<div class="ev-qr" id="evQr" aria-live="polite"></div><small>${esc(t("ev.qr_bantu"))}</small></div>
@@ -213,7 +215,7 @@ async function gambar() {
     : { fakta: [{ ikon: "kalender", label: t("kh.tgl"), nilai: tglRentang(B) }, { ikon: "lokasi", label: t("kh.lokasi"), nilai: lokasiTeks(B) }, { ikon: "jenis", label: t("kh.jenis"), nilai: label("kal.jenis.", B.jenis) }, { ikon: "orang", label: t("kh.mitra"), nilai: mitra }] });
   isi.innerHTML = `<div class="ev-detail-kisi"><div class="ev-utama"><figure class="ev-besar">${posterHtml(B, "ev-poster-besar")}${B.poster ? `<figcaption class="jm-bantu">${esc(t("ev.poster.hak", { hak: B.poster.hak }))}${urlAman(B.poster.url_sumber) ? ` <a href="${esc(B.poster.url_sumber)}" target="_blank" rel="noopener noreferrer">${esc(t("ev.poster.sumber"))}</a>` : ""}</figcaption>` : ""}</figure><div id="evBagian">${hantuHtml(3)}</div></div>${panelHtml()}</div>`;
   document.querySelector(".ev-rsvp").outerHTML = rsvpHtml() || '<div class="ev-rsvp"></div>';
-  document.querySelector(".ev-rsvp").insertAdjacentHTML("afterend", '<div id="evTiket" aria-live="polite"></div>'); nanti(muatTiket);
+  document.querySelector(".ev-rsvp").insertAdjacentHTML("afterend", '<div id="evAcara"></div><div id="evTiket" aria-live="polite"></div>'); nanti(muatTiket); nanti(muatAcm);
   tik(); clearInterval(WAKTU); WAKTU = setInterval(tik, 1000);
   qrSvg(urlMutlak(B)).then((s) => { const q = document.getElementById("evQr"); if (q) q.innerHTML = s; }, () => {});
   for (const [id, daftar] of [["evPen", B.daftarPen], ["evMit", B.daftarMitra]]) {

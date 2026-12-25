@@ -63,8 +63,8 @@ export function panelAgenda(el, saya) {
     const jenis = [...new Set(S.acara.map((b) => b.jenis).filter(Boolean))].sort();
     host.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("kalender", 20)}<h3>${esc(t("adm.agenda.judul_kartu"))}</h3>${hitungHtml({ id: "agHitung", teks: "" })}${bisaTulis ? `<button type="button" class="jm-tbl jm-tbl-utama jm-tbl-kecil jm-ag-tambah" data-m="tambah">${ikon("tambah", 16)}${esc(t("adm.agenda.tambah"))}</button>` : ""}</header>
       <div class="jm-adm-isi"><div class="jm-saring jm-ag-bar">${cariHtml({ id: "agCari", label: t("adm.agenda.cari") })}
-        ${pilihHtml({ id: "agJenis", ikon: "jenis", label: t("adm.agenda.f.jenis"), opsi: [["", t("adm.agenda.semua_jenis")], ...jenis.map((j) => [j, label(j)])], nilai: S.jenis })}
-        ${pilihHtml({ id: "agNot", ikon: "status", label: t("adm.agenda.f.notulen"), opsi: [["", t("adm.agenda.semua_notulen")], ["ada", t("adm.agenda.notulen_ada")], ["belum", t("adm.agenda.notulen_belum")]], nilai: S.notulen })}</div>
+        ${pilihHtml({ id: "agJenis", ikon: "jenis", label: t("adm.agenda.f.jenis"), opsi: [["", t("adm.agenda.f.jenis")], ...jenis.map((j) => [j, label(j)])], nilai: S.jenis })}
+        ${pilihHtml({ id: "agNot", ikon: "status", label: t("adm.agenda.f.notulen"), opsi: [["", t("adm.agenda.f.notulen")], ["ada", t("adm.agenda.notulen_ada")], ["belum", t("adm.agenda.notulen_belum")]], nilai: S.notulen })}</div>
       <div id="agDaftar" aria-live="polite"></div></div></section>`;
     $("agCari").value = S.cari;
     isiTabel();

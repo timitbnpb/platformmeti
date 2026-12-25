@@ -31,7 +31,7 @@ const dengar = () => ({ addEventListener(n, f) { this["on" + n] = f; } });
 /* Panel tiruan: isi asli tetap, galat disisipkan di depannya (seperti insertAdjacentHTML "afterbegin"). */
 const panel = (isi) => {
   const p = {
-    isi, galat: null, hidden: false,
+    isi, galat: null, hidden: false, setAttribute() {},
     querySelectorAll: () => (p.isi.includes("jm-hantu") ? [{ remove() { p.isi = ""; } }] : []),
     querySelector: (s) => (s === ":scope > .jm-galat-tab" ? p.galat : null),
     insertAdjacentHTML(di, html) { const tombol = dengar(); p.galat = { html, classList: { add() {} }, tombol, querySelector: () => tombol, remove() { p.galat = null; } }; },
@@ -83,7 +83,7 @@ test("urut: fokus kembali ke tombol kolom yang sama sesudah gambar ulang", async
 
 test("CSS ponsel: label kartu tidak ditimpa, urut tampil, batang membungkus", () => {
   const jm = baca("inti/jm.css"), an = baca("analisis.css");
-  assert.ok(jm.includes(".jm-tabel td:is([data-label],[data-l]),.jm-tabel--kartu td{width:auto;white-space:normal}"));
+  assert.match(jm, /:has\(td\[data-label\]\),:has\(td\[data-l\]\)\) td\{display:flex;[^}]*width:auto;[^}]*white-space:normal/);
   assert.ok(jm.includes("thead:has(.jm-urut) th:not(:has(.jm-urut)){display:none}"));
-  assert.ok(an.includes(".jm-bar-trek .jm-bar-val{position:static;transform:none;flex-basis:100%;color:var(--ink)}"));
+  assert.ok(an.includes(".jm-bar-val{position:static;transform:none;flex:0 0 100%;color:var(--ink);white-space:normal}"));
 });

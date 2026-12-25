@@ -1,6 +1,7 @@
 // profil_akun.js: Profil saya (migrasi 0018). Akun menyunting profil, riwayat, foto, dan privasinya sendiri; anggota lain membaca sesuai privasi; admin membaca semua.
 // Foto: R2 BERKAS profil/<akun_id>.webp, jenis dari magic byte (bukan dari klien), maks 2 MB. D1 hanya lewat hak.js. Nilai di-escape di klien.
 import * as hak from "./hak.js";
+import { adaMetadata } from "./agenda.js";
 import { bacaBiner, bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -148,6 +149,7 @@ export const rute = {
     if (data.length > MAKS_FOTO) throw new Galat("terlalu_besar");
     const tipe = sniff(data);
     if (!tipe) throw new Galat("masukan_salah", 415);
+    if (adaMetadata(data, tipe === "image/jpeg" ? "jpg" : tipe.slice(6))) throw SALAH(); // EXIF/GPS tidak boleh tersimpan
     const kunci = `profil/${akun.id}.webp`;
     await env.BERKAS.put(kunci, data, { httpMetadata: { contentType: tipe } });
     const r = await hak.profilFotoSet(env, akun, kunci);

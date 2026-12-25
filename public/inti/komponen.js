@@ -2,6 +2,7 @@
    Contoh filter: `<div class="jm-saring">${cariHtml({id:"q",label:t("reg.cari")})}${pilihHtml({id:"jenis",ikon:"jenis",label:t("reg.jenis"),opsi:[["","Semua"],["uu","UU"]]})}${hapusHtml({id:"hapus",label:t("jm.hapus_filter")})}${hitungHtml({id:"hitung",teks:"430 dari 430"})}</div>` */
 import { t, tanggal, angka } from "/i18n.js";
 import { esc, ikon, judulHuruf } from "/inti/umum.js";
+import { saudara, rumah, kodeHal } from "/inti/peta_situs.js";
 import { paginasiHtml } from "/inti/paginasi.js";
 import { kabar } from "/inti/aksi_ex.js";
 import { ikonTek, pilStatus } from "/inti/ikon_tek.js";
@@ -37,35 +38,12 @@ export const hitungHtml = ({ id, teks }) =>
 export const tabTautan = (items) =>
   `<div class="jm-tab">${items.map((x) => `<a href="${esc(x.href)}"${x.aktif ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}<span>${esc(x.label)}</span></a>`).join("")}</div>`;
 
-/** Subnav bagian Insight; dipasang otomatis oleh mulaiHalaman() di halaman bagian ini. */
-export const BAGIAN_INSIGHT = [
-  { href: "/insight", ikon: "kajian", kunci: "nav.sub.ringkasan" },
-  { href: "/insight#tren", ikon: "linimasa", kunci: "nav.sub.tren" },
-  { href: "/insight#ringkasan", ikon: "ringkasan", kunci: "ins.tab.ringkasan" },
-  { href: "/rantai-global?tab=tkdn", ikon: "rantai", kunci: "nav.rantai" },
-  { href: "/asean", ikon: "asean", kunci: "nav.asean" },
-  { href: "/metode", ikon: "metode", kunci: "nav.sub.metode" },
-];
-/** Subnav bagian Peta: tiga halaman peta tetap terpisah, satu entri "Peta" di menu. */
-export const BAGIAN_PETA = [
-  { href: "/peta", ikon: "globe", kunci: "nav.sub.peta" },
-  { href: "/wilayah", ikon: "peta", kunci: "nav.sub.provinsi" },
-  { href: "/atlas", ikon: "analisis", kunci: "nav.sub.atlas" },
-  { href: "/cek-lokasi", ikon: "sasaran", kunci: "nav.sub.cek_titik" },
-];
-const SUBNAV = [{ aria: "nav.insight", daftar: BAGIAN_INSIGHT }, { aria: "nav.peta_sub", daftar: BAGIAN_PETA }];
-const cocokJalur = (x, jalur) => { const p = x.href.split("#")[0].split("?")[0]; return jalur === p || jalur.startsWith(p + "/"); };
-const bagianDari = (jalur) => SUBNAV.find((b) => b.daftar.some((x) => !x.href.includes("#") && cocokJalur(x, jalur)));
-export function subnavHtml(jalur, hash = "") {
-  const bg = bagianDari(jalur);
-  const aktif = (x) => {
-    const [dasar, h] = x.href.split("#"), p = dasar.split("?")[0];
-    if (p === "/insight") return jalur === "/insight" && (h ? hash === "#" + h : hash !== "#tren" && hash !== "#ringkasan");
-    return cocokJalur(x, jalur);
-  };
-  return `<nav class="jm-subnav" id="subnav" aria-label="${esc(t(bg.aria))}">${tabTautan(bg.daftar.map((x) => ({ href: x.href, ikon: x.ikon, label: t(x.kunci), aktif: aktif(x) })))}</nav>`;
+/** Subnav: halaman lain di subkelompok yang sama, dari peta situs. Kosong bila hanya satu halaman. */
+export function subnavHtml(jalur) {
+  const daftar = saudara(jalur), kini = rumah(jalur);
+  if (daftar.length < 2) return "";
+  return `<nav class="jm-subnav" id="subnav" aria-label="${esc(t("ps.subnav", { grup: t("ps.s." + kini.sub) }))}">${tabTautan(daftar.map((x) => ({ href: x.jalur, ikon: x.ikon, label: t("ps.h." + kodeHal(x.jalur)), aktif: x === kini })))}</nav>`;
 }
-export const diBagianInsight = (jalur) => !!bagianDari(jalur);
 
 /* Sumber: ikon "!" dalam lingkaran, klik membuka catatan sumber (permintaan pemilik 7 Nov 2026).
    isiHtml sudah di-escape oleh pemanggil. Pakai: sumberHtml(`${esc(teks)} <a href="...">...</a>`). */
@@ -381,6 +359,6 @@ export async function pasangAngkaLain(akar = document) {
   const ada = await potretRekon;
   for (const k of kartu) {
     k.dataset.besaranSiap = "1";
-    if (ada.has(k.dataset.besaran)) k.insertAdjacentHTML("beforeend", `<a class="jm-angka-lain" href="/rekonsiliasi#${encodeURIComponent(k.dataset.besaran)}">${ikon("banding", 14)}<span>${esc(t("rkn.angka_lain"))}</span></a>`);
+    if (ada.has(k.dataset.besaran)) k.insertAdjacentHTML("beforeend", `<a class="jm-angka-lain" href="/data?tab=rekonsiliasi#${encodeURIComponent(k.dataset.besaran)}">${ikon("banding", 14)}<span>${esc(t("rkn.angka_lain"))}</span></a>`);
   }
 }

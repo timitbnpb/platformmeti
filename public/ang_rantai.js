@@ -8,7 +8,7 @@ const pemasok = () => (B.lain?.baris || []).filter((b) => (b.segmen || []).inclu
 const subDari = (k) => B.ang.rantai.komponen.find((x) => x.k === k).subsegmen;
 function kartuKomponen(c) {
   const p = pemasok().filter((b) => (b.subsegmen || []).some((s) => c.subsegmen.includes(s))), neg = [...new Set(p.map((b) => b.negara_iso2))], d = B.ang.rantai.domestik.find((x) => x.k === c.k);
-  return `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(IK[c.k] || "info", 22)}<b>${esc(t("ang.r.k." + c.k))}</b></div><p class="ang-angka">${esc(num(p.length, 0))} <small>${esc(t("ang.r.pemasok_k"))}</small></p>
+  return `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(IK[c.k] || "info", 22)}<b>${esc(t("ang.r.k." + c.k))}</b></div><p class="jm-md-angka">${esc(num(p.length, 0))} <small>${esc(t("ang.r.pemasok_k"))}</small></p>
     <p class="jm-bantu">${esc(p.slice(0, 4).map((b) => b.nama).join(", "))}${p.length > 4 ? ", ..." : ""}</p><div class="rg3-ab">${neg.map((n) => bendera(n, 18)).join(" ")}</div>
     <p class="jm-bantu">${esc(d ? tx(d.ket) : t("ang.r.domestik_belum"))}</p>${d ? buktiS(d.sumber_id, d.tingkat_bukti) : bukti("hipotesis", { sumber: "METI", cara: t("ang.r.cara_belum") })}</div>`;
 }
@@ -19,7 +19,7 @@ function tabPemasok() {
     { label: t("ang.c.pemasok"), v: (b) => b.nama, f: (b) => orgLogoSel(b.organisasi_id, b.nama) },
     { label: t("ang.c.negara"), v: (b) => b.negara_iso2, f: (b) => `<span class="rg3-neg">${bendera(b.negara_iso2, 20)}<span>${esc(namaNegara(b.negara_iso2))}</span></span>` },
     { label: t("ang.c.komponen"), v: (b) => (b.subsegmen || []).join(), f: (b) => (b.subsegmen || []).filter((s) => sub.includes(s)).map((s) => `<span class="jm-pil">${esc(t("ang.sub." + s))}</span>`).join(" ") },
-    { label: t("ang.c.unit"), v: (b) => (U.some((u) => u.org_pemasok === b.organisasi_id) ? 1 : 0), f: (b) => { const u = U.filter((x) => x.org_pemasok === b.organisasi_id); return u.length ? `<ul class="ang-mini">${u.map((x) => `<li>${esc(tx(x.unit))} ${buktiS(x.sumber_id, x.tingkat_bukti)}</li>`).join("")}</ul>` : `<span class="jm-bantu">${esc(t("ang.r.unit_belum"))}</span>`; } },
+    { label: t("ang.c.unit"), v: (b) => (U.some((u) => u.org_pemasok === b.organisasi_id) ? 1 : 0), f: (b) => { const u = U.filter((x) => x.org_pemasok === b.organisasi_id); return u.length ? `<ul class="jm-md-mini">${u.map((x) => `<li>${esc(tx(x.unit))} ${buktiS(x.sumber_id, x.tingkat_bukti)}</li>`).join("")}</ul>` : `<span class="jm-bantu">${esc(t("ang.r.unit_belum"))}</span>`; } },
     { label: t("ang.c.situs"), v: () => "", f: (b) => luar(b.situs, t("ang.situs")) },
   ], baris: pemasok().filter((b) => (b.subsegmen || []).some((s) => sub.includes(s))) });
 }

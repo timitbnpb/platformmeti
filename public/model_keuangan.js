@@ -195,7 +195,7 @@ function chartHtml(b, umur) {
 
 /* tornado: dua sisi (peubah turun / naik w persen) di sekitar nilai dasar */
 function tornadoHtml(h) {
-  const { dasar, baris } = h.tr, W = 760, rh = 34, L = 150, R = 70, T = 12, H = T + baris.length * rh + 30;
+  const { dasar, baris } = h.tr, W = 760, rh = 34, L = 24 + Math.max(...baris.map((r) => t("mk.f." + r.kunci).length)) * 7.2, R = 70, T = 12, H = T + baris.length * rh + 30;
   const nilai = baris.flatMap((r) => [r.rendah, r.tinggi]).filter((x) => x !== null && x !== undefined);
   if (dasar === null || dasar === undefined || !nilai.length) return exHtml({ id: "mk-tornado", ikon: "tingkat", topik: t("mk.to.ey"), judulHtml: esc(t("mk.to.j")), isiHtml: `<p class="jm-bantu">${esc(t("mk.to.kosong"))}</p>` });
   const lo = Math.min(dasar, ...nilai), hi = Math.max(dasar, ...nilai), rg = hi - lo || 1, X = (v) => L + ((v - lo) / rg) * (W - L - R);

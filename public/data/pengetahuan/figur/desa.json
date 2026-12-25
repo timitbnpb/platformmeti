@@ -1,0 +1,445 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "desa-gelap-peta",
+  "desa-lokasi-gelap",
+  "desa-gelap-tren",
+  "desa-solar-bpp",
+  "desa-nasib-jenis",
+  "desa-umur-mati",
+  "daerah-desa-rusak",
+  "desa-mikrohidro",
+  "desa-belum-listrik",
+  "daerah-desa-bpp",
+  "pltd-pangsa"
+ ],
+ "poin": {
+  "lisdes-2025-2029": "desa-lokasi-gelap",
+  "koordinasi-grid-pln": "desa-belum-listrik",
+  "pembinaan-operator-lokal": "desa-umur-mati",
+  "iuran-berbasis-biaya": "daerah-desa-rusak",
+  "serah-terima-aset-hibah": "desa-umur-mati",
+  "jaga-das-hulu": "desa-mikrohidro",
+  "pompa-irigasi-surya": "desa-solar-bpp",
+  "biogas-ternak": "desa-nasib-jenis",
+  "lapor-status-aset": "daerah-desa-rusak"
+ },
+ "diagram": [
+  {
+   "id": "desa-alur-listrik",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Dari usulan desa sampai listrik menyala",
+    "en": "From village proposal to lights on",
+    "zh": "从村级提议到通电"
+   },
+   "ringkas": {
+    "id": "Urutan kerja sebelum dan sesudah membangun pembangkit desa.",
+    "en": "Work order before and after building a village plant.",
+    "zh": "村级电站建设前后的工作顺序。"
+   },
+   "isi": [
+    {
+     "ikon": "diskusi",
+     "judul": {
+      "id": "Sepakati di Musdes",
+      "en": "Agree at village meeting",
+      "zh": "村民大会议定"
+     },
+     "ket": {
+      "id": "Lokasi, pemilik aset, pembagian sambungan, dan tarif dicatat dalam berita acara.",
+      "en": "Record site, asset owner, connections and tariff in the minutes.",
+      "zh": "把选址、资产归属、接户分配和电价写入会议纪要。"
+     }
+    },
+    {
+     "ikon": "menara",
+     "judul": {
+      "id": "Tanyakan rencana PLN",
+      "en": "Ask about PLN plans",
+      "zh": "询问PLN计划"
+     },
+     "ket": {
+      "id": "Cek kapan jaringan masuk dan sepakati nasib aset bila jaringan tiba.",
+      "en": "Check when the grid arrives and agree what happens to the assets then.",
+      "zh": "确认电网何时到达，并约定届时资产如何处置。"
+     }
+    },
+    {
+     "ikon": "lokasi",
+     "judul": {
+      "id": "Lengkapi lahan dan data beban",
+      "en": "Secure land and load data",
+      "zh": "落实土地与负荷数据"
+     },
+     "ket": {
+      "id": "Siapkan dokumen lahan, koordinat, jumlah keluarga, dan daftar usaha yang butuh listrik.",
+      "en": "Prepare land papers, coordinates, household count and businesses needing power.",
+      "zh": "准备土地文件、坐标、户数和用电经营清单。"
+     }
+    },
+    {
+     "ikon": "kalkulator",
+     "judul": {
+      "id": "Hitung biaya dan iuran",
+      "en": "Cost it and set dues",
+      "zh": "核算成本与电费"
+     },
+     "ket": {
+      "id": "Masukkan operator, perawatan, penggantian baterai dan inverter, lalu bagi per sambungan.",
+      "en": "Include operator, upkeep, battery and inverter replacement, then divide per connection.",
+      "zh": "计入操作员、维护、电池与逆变器更换，再按户分摊。"
+     }
+    },
+    {
+     "ikon": "panel-surya",
+     "judul": {
+      "id": "Bangun dengan garansi",
+      "en": "Build with warranty",
+      "zh": "带质保建设"
+     },
+     "ket": {
+      "id": "Minta garansi tertulis, suku cadang, dan pekerja listrik bersertifikat.",
+      "en": "Require written warranty, spare parts and certified electrical workers.",
+      "zh": "要求书面质保、备件和持证电工。"
+     }
+    },
+    {
+     "ikon": "orang",
+     "judul": {
+      "id": "Latih operator desa",
+      "en": "Train village operators",
+      "zh": "培训村级操作员"
+     },
+     "ket": {
+      "id": "Serahkan buku perawatan dan daftar pemasok sejak awal.",
+      "en": "Hand over a maintenance book and supplier list from the start.",
+      "zh": "从一开始移交维护手册和供应商名单。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+     "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+     "tanggal": "2026-11-13"
+    },
+    {
+     "nama": "UU 30/2009 tentang Ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/38767",
+     "tanggal": "2009"
+    },
+    {
+     "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+     "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+     "tanggal": "2020-10-03"
+    }
+   ],
+   "catatan": {
+    "id": "Urutan ini saran praktis yang disusun dari sumber dan butir buku, bukan prosedur resmi.",
+    "en": "This order is practical advice assembled from the sources and book points, not an official procedure.",
+    "zh": "该顺序是根据来源和本书要点整理的实用建议，并非官方程序。"
+   }
+  },
+  {
+   "id": "desa-tiga-model",
+   "jenis": "banding",
+   "judul": {
+    "id": "Tiga model pengelolaan PLTS desa",
+    "en": "Three models for running village solar",
+    "zh": "村级光伏的三种运营模式"
+   },
+   "ringkas": {
+    "id": "Siapa memiliki aset dan apa yang dijual koperasi, menurut IESR.",
+    "en": "Who owns the assets and what the co-op sells, per IESR.",
+    "zh": "按IESR，资产归谁、合作社出售什么。"
+   },
+   "isi": [
+    {
+     "ikon": "orang",
+     "judul": {
+      "id": "Koperasi mengelola layanan",
+      "en": "Co-op runs the service",
+      "zh": "合作社经营服务"
+     },
+     "ket": {
+      "id": "Koperasi mengurus layanan listrik, sedangkan aset milik pihak ketiga.",
+      "en": "The co-op handles the power service while a third party owns the assets.",
+      "zh": "合作社负责供电服务，资产归第三方。"
+     }
+    },
+    {
+     "ikon": "panel-surya",
+     "judul": {
+      "id": "Koperasi memiliki alat",
+      "en": "Co-op owns equipment",
+      "zh": "合作社拥有设备"
+     },
+     "ket": {
+      "id": "Koperasi memiliki panel dan baterai, jadi juga menanggung perawatan dan penggantian.",
+      "en": "The co-op owns panels and batteries, so it also carries upkeep and replacement.",
+      "zh": "合作社拥有组件和电池，因而也承担维护和更换。"
+     }
+    },
+    {
+     "ikon": "petir",
+     "judul": {
+      "id": "Koperasi menjual layanan energi",
+      "en": "Co-op sells energy services",
+      "zh": "合作社出售能源服务"
+     },
+     "ket": {
+      "id": "Cocok bagi desa tanpa jaringan PLN yang punya usaha pemakai listrik.",
+      "en": "Suits off-grid villages with businesses that use power.",
+      "zh": "适合有用电经营的无电网村庄。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Investortrust: tiga model pengelolaan PLTS desa menurut IESR",
+     "url": "https://investortrust.id/business/104842/iesr-ungkap-tiga-model-pengelolaan-plts-untuk-desa-indonesia",
+     "tanggal": "2026-05-31"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "desa-siklus-rawat",
+   "jenis": "siklus",
+   "judul": {
+    "id": "Siklus rawat supaya listrik tidak mati",
+    "en": "Upkeep cycle that keeps power on",
+    "zh": "保持供电的维护循环"
+   },
+   "ringkas": {
+    "id": "Iuran, rekening, perawatan, dan catatan berputar tiap bulan.",
+    "en": "Dues, account, upkeep and records turn every month.",
+    "zh": "电费、账户、维护和记录按月循环。"
+   },
+   "isi": [
+    {
+     "ikon": "tag",
+     "judul": {
+      "id": "Tagih iuran",
+      "en": "Collect dues",
+      "zh": "收取电费"
+     },
+     "ket": {
+      "id": "Iuran dihitung dari biaya. Contoh: Talang Aro Rp15.000 per bulan, bukan patokan untuk desa Anda.",
+      "en": "Dues follow costs. Example: Talang Aro charges Rp15,000 a month, not a benchmark for you.",
+      "zh": "电费按成本计算。例如Talang Aro每月15,000印尼盾，仅供参考。"
+     }
+    },
+    {
+     "ikon": "kunci",
+     "judul": {
+      "id": "Pisahkan uang listrik",
+      "en": "Ring-fence the money",
+      "zh": "专款分账"
+     },
+     "ket": {
+      "id": "Buku kas khusus dan tabungan penggantian baterai, terpisah dari kas desa.",
+      "en": "A separate cash book and battery fund, apart from village cash.",
+      "zh": "单独账簿和电池更换基金，与村财政分开。"
+     }
+    },
+    {
+     "ikon": "palu",
+     "judul": {
+      "id": "Rawat dan perbaiki",
+      "en": "Maintain and repair",
+      "zh": "维护与维修"
+     },
+     "ket": {
+      "id": "Operator memeriksa jadwal, air aki, dan sambungan; suku cadang tersedia.",
+      "en": "The operator checks schedules, battery water and connections with spares on hand.",
+      "zh": "操作员按期检查电瓶液和接线，并备有备件。"
+     }
+    },
+    {
+     "ikon": "daftar",
+     "judul": {
+      "id": "Catat jam nyala",
+      "en": "Log supply hours",
+      "zh": "记录供电时长"
+     },
+     "ket": {
+      "id": "Catat rumah tersambung, jam nyala, pemadaman, dan biaya perbaikan tiap bulan.",
+      "en": "Log connected homes, supply hours, outages and repair costs monthly.",
+      "zh": "每月记录接户数、供电时长、停电和维修费用。"
+     }
+    },
+    {
+     "ikon": "presentasi",
+     "judul": {
+      "id": "Laporkan ke warga",
+      "en": "Report to residents",
+      "zh": "向村民报告"
+     },
+     "ket": {
+      "id": "Umumkan saldo dan kerusakan di musyawarah, lalu tinjau tarif.",
+      "en": "Announce balance and faults at the meeting, then review the tariff.",
+      "zh": "在村民会议公布余额与故障，并复核电价。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia: Dusun Talang Aro dan energi surya",
+     "url": "https://mongabay.co.id/2023/02/21/berdaulat-energi-surya-dari-dusun-talang-aro/",
+     "tanggal": "2023-02-21"
+    },
+    {
+     "nama": "Mongabay Indonesia: padamnya listrik surya di Gajah Makmur",
+     "url": "https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/",
+     "tanggal": "2020-10-03"
+    },
+    {
+     "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+     "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+     "tanggal": "2021-02-02"
+    }
+   ],
+   "catatan": {
+    "id": "Rekening terpisah dan catatan jam nyala adalah praktik yang disarankan, bukan kewajiban dalam aturan yang dibaca.",
+    "en": "A separate account and supply log are recommended practice, not a duty found in the rules read.",
+    "zh": "分账和供电记录是建议做法，所查法规未作强制要求。"
+   }
+  },
+  {
+   "id": "desa-linimasa-aturan",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Aturan dan program listrik desa",
+    "en": "Village power rules and programmes",
+    "zh": "村级用电法规与项目"
+   },
+   "ringkas": {
+    "id": "Urutan aturan dan program yang perlu Anda ketahui.",
+    "en": "Rules and programmes you should know, in order.",
+    "zh": "按时间排列的须知法规与项目。"
+   },
+   "isi": [
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "UU Ketenagalistrikan",
+      "en": "Electricity Law",
+      "zh": "电力法"
+     },
+     "ket": {
+      "id": "Dasar usaha penyediaan listrik, yang terbuka juga bagi koperasi dan swadaya masyarakat.",
+      "en": "Basis for power supply businesses, also open to co-ops and community groups.",
+      "zh": "供电经营的基础，也向合作社和民间组织开放。"
+     },
+     "waktu": "2009"
+    },
+    {
+     "ikon": "gedung",
+     "judul": {
+      "id": "PP BUMDes",
+      "en": "BUMDes regulation",
+      "zh": "村企业条例"
+     },
+     "ket": {
+      "id": "PP 11/2021 mengatur BUMDes sebagai badan usaha desa.",
+      "en": "PP 11/2021 governs village-owned enterprises.",
+      "zh": "第11/2021号政府条例规范村属企业。"
+     },
+     "waktu": "2021-02-02"
+    },
+    {
+     "ikon": "lokasi",
+     "judul": {
+      "id": "Lisdes 2025 sampai 2029",
+      "en": "Rural power 2025 to 2029",
+      "zh": "2025至2029年农村电气化"
+     },
+     "ket": {
+      "id": "ESDM menyebut 5.758 desa dan sekitar 1,2 juta rumah tangga sebagai sasaran.",
+      "en": "The ministry cites 5,758 villages and about 1.2 million households.",
+      "zh": "能源部称目标为5,758个村、约120万户。"
+     },
+     "waktu": "2025-09-02"
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Fokus Dana Desa 2026",
+      "en": "Village Fund focus 2026",
+      "zh": "2026年村基金重点"
+     },
+     "ket": {
+      "id": "Permendesa PDT 16/2025 menetapkan fokus. Sebagian besar dana diberitakan untuk Koperasi Merah Putih.",
+      "en": "Permendesa 16/2025 sets the focus. Most funds reportedly go to Merah Putih co-ops.",
+      "zh": "村部第16/2025号条例设定重点；据报道多数资金投向红白合作社。"
+     },
+     "waktu": "2025-12-29"
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Rincian prioritas Dana Desa",
+      "en": "Village Fund priority details",
+      "zh": "村基金优先事项细则"
+     },
+     "ket": {
+      "id": "Permendesa PDT 11/2026 merinci pemakaian yang dibolehkan lewat Musdes.",
+      "en": "Permendesa 11/2026 details permitted uses agreed through village meetings.",
+      "zh": "村部第11/2026号条例细化经村民大会议定的用途。"
+     },
+     "waktu": "2026-11-13"
+    },
+    {
+     "ikon": "silang",
+     "judul": {
+      "id": "Hibah aset ESDM",
+      "en": "Ministry asset grants",
+      "zh": "能源部资产赠予"
+     },
+     "ket": {
+      "id": "6.680 unit senilai Rp90,89 miliar diserahkan ke daerah; siapkan anggaran rawat.",
+      "en": "6,680 units worth Rp90.89 billion handed to regions; budget for upkeep.",
+      "zh": "6,680套价值908.9亿印尼盾的设施移交地方，需安排维护预算。"
+     },
+     "waktu": "2026-12-07"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "UU 30/2009 tentang Ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/38767",
+     "tanggal": "2009"
+    },
+    {
+     "nama": "PP 11/2021 tentang Badan Usaha Milik Desa",
+     "url": "https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021",
+     "tanggal": "2021-02-02"
+    },
+    {
+     "nama": "Kementerian ESDM: peningkatan akses listrik desa",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+     "tanggal": "2025-09-02"
+    },
+    {
+     "nama": "Permendesa PDT 16/2025 tentang fokus Dana Desa 2026",
+     "url": "https://peraturan.bpk.go.id/Details/343678/permendesa-pdt-kemendesa-pdt-no-16-tahun-2025",
+     "tanggal": "2025-12-29"
+    },
+    {
+     "nama": "Permendesa PDT 11/2026 tentang rincian prioritas Dana Desa",
+     "url": "https://jdih.kemendesa.go.id/public/documents/a6551734-cc14-4d28-b773-d1ca0c87b4c3Peraturan_Menteri_Desa_dan_Pembangunan_Daerah_Tertinggal_Nomor_11_Tahun_2026_tentang_Rincian_Prioritas_Penggunaan_Dana_Desa.pdf",
+     "tanggal": "2026-11-13"
+    },
+    {
+     "nama": "Kontan: ESDM serahkan hibah infrastruktur ke 17 provinsi",
+     "url": "https://industri.kontan.co.id/news/esdm-serahkan-hibah-infrastruktur-ebt-ke-17-provinsi-senilai-rp-9089-miliar",
+     "tanggal": "2026-12-07"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

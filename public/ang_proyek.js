@@ -63,7 +63,7 @@ export async function mulai(el) {
   if (!B.ang || !B.pt) { el.innerHTML = kosongTab("ang.kosong"); return; }
   const P = proyekBayu(), per = urut().map((s) => [s, P.filter((p) => p.status === s)]).filter(([, a]) => a.length), nP = P.filter((p) => p.lat != null && p.status !== "dibatalkan").length;
   const rupMw = (B.ruptl?.baris || []).filter((b) => b.teknologi === "bayu").reduce((s, b) => s + (b.kapasitas_mw || 0), 0), rup = B.ang.potensi.target.find((x) => x.k === "ruptl");
-  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("angin", 22)}<b>${esc(t("ang.st." + s))}</b></div><p class="ang-angka">${esc(num(jumlahMw(a), 0))} <small>MW</small></p><p class="jm-bantu">${esc(t("ang.pr.n", { n: a.length }))}</p></div>`).join("");
+  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("angin", 22)}<b>${esc(t("ang.st." + s))}</b></div><p class="jm-md-angka">${esc(num(jumlahMw(a), 0))} <small>MW</small></p><p class="jm-bantu">${esc(t("ang.pr.n", { n: a.length }))}</p></div>`).join("");
   const opsi = [["", t("ang.semua"), P.length], ...per.map(([s, a]) => [s, t("ang.st." + s), a.length])];
   const leg = ["beroperasi", "konstruksi", "izin", "rencana", "ditunda"].map((s) => `<li class="ang-leg ang-pin-${s}">${ikon("angin", 14)}<span>${esc(t("ang.st." + s))}</span></li>`).join("");
   el.innerHTML = [
@@ -72,7 +72,7 @@ export async function mulai(el) {
     ex({ id: "ang-pr-daftar", ikon: "tabel", topik: t("ang.pr.ey.daftar"), judulHtml: esc(t("ang.pr.j.daftar")), subHtml: esc(t("ang.pr.s.daftar")),
       isiHtml: `<div class="rg3-chips" role="group" aria-label="${esc(t("ang.pr.f"))}">${opsi.map(([k, l, n]) => `<button type="button" class="rg3-chip rg3-chipb" data-st="${esc(k)}" aria-pressed="${st === k}"><span>${esc(l)}</span> <i>${n}</i></button>`).join("")}</div><div id="ang-pr-tab"></div>${catatan("ang.pr.n.daftar")}${daftarCelah([B.ang.celah[9]])}` }),
     ex({ id: "ang-pr-ruptl", ikon: "kalender", topik: t("ang.pr.ey.ruptl"), judulHtml: esc(t("ang.pr.j.ruptl", { n: num(rupMw, 0), r: num(rup.nilai_mw / 1000, 1) })), subHtml: esc(t("ang.pr.s.ruptl")), isiHtml: `<div id="ang-pr-rt"></div>${catatan("ang.pr.n.ruptl")}`, kakiHtml: kakiSumber(["ruptl", "ruptl-faq"]) }),
-    ex({ id: "ang-pr-petab", ikon: "peta", topik: t("ang.pr.ey.peta"), judulHtml: esc(t("ang.pr.j.peta", { n: num(nP, 0) })), subHtml: esc(t("ang.pr.s.peta")), isiHtml: `<ul class="ang-keterangan">${leg}</ul><div id="ang-pr-peta" class="rg3-peta" role="region" aria-label="${esc(t("ang.pr.peta_label"))}"></div>${catatan("ang.pr.n.peta")}` }),
+    ex({ id: "ang-pr-petab", ikon: "peta", topik: t("ang.pr.ey.peta"), judulHtml: esc(t("ang.pr.j.peta", { n: num(nP, 0) })), subHtml: esc(t("ang.pr.s.peta")), isiHtml: `<ul class="jm-md-keterangan">${leg}</ul><div id="ang-pr-peta" class="rg3-peta" role="region" aria-label="${esc(t("ang.pr.peta_label"))}"></div>${catatan("ang.pr.n.peta")}` }),
     ex({ id: "ang-pr-lepas", ikon: "kapal", topik: t("ang.pr.ey.lepas"), judulHtml: esc(t("ang.pr.j.lepas")), subHtml: esc(tx(B.ang.proyek.lepas_pantai.ket)), isiHtml: `${buktiS(B.ang.proyek.lepas_pantai.sumber_id, B.ang.proyek.lepas_pantai.tingkat_bukti)}${daftarCelah([B.ang.celah[7]])}`, kakiHtml: kakiSumber(["esmap", "katadata277"]) }),
   ].join("");
   tabProyek(); tabRuptl(); gambarPeta(el);

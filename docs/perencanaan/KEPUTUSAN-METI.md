@@ -107,6 +107,45 @@ Dua puluh pertanyaan untuk pemilik sebelum mulai membangun. Kolom "Bawaan" dipak
 | C-27 | Verifikasi lencana QR (pemasang, sertifikat) boleh dibuka tanpa login, seperti verifikasi KTA? | Tidak dibuka tanpa login sampai dijawab. | Tambah rute pengecualian D19. |
 | C-29 | Admin boleh menulis catatan pada naskah di Portal otorisasi? MATRIKS memberi admin "T catat", tetapi trigger migrasi 0036 hanya membolehkan pengurus dan super mencatat evaluasi. | Tidak menulis, tetap membaca. Sel admin `naskah_catatan` menjadi `B` (baca saja) sesuai kode yang berjalan; dua kunci tetap: admin memasukkan dan membaca evaluasi untuk merevisi, pengurus menilai. | Migrasi trigger baru dan rute dibuka untuk admin. |
 
+## E. Keputusan pemilik 24 Des 2026 (20 jawaban, menang atas butir lama yang bertentangan)
+
+| ID | Keputusan | Mengubah |
+| --- | --- | --- |
+| E-01 | Pengguna utama ada tiga dan setara: investor dan pengembang, pemerintah dan pemda, anggota METI. | - |
+| E-02 | Ringkasan dibuka tanpa login, rincian tetap di balik login. Halaman publik hanya memuat angka agregat bersumber, tanpa nama orang, kontak, atau baris data rinci. | D19 |
+| E-03 | Platform ini platform resmi METI. | C-01 |
+| E-04 | Platform ini menggantikan metiires.or.id. Tentang, berita, agenda, dan keanggotaan rumahnya di sini. Pemindahan domain dilakukan pemilik. | C-03 |
+| E-05 | Menu mengikuti taksonomi MECE sepuluh kelompok. Satu registri (`public/inti/peta_situs.js`) menjadi sumber menu, subnav, dan pencarian. | menu 8 Nov |
+| E-06 | Halaman yang tumpang tindih digabung, alamat lama dialihkan 301. | - |
+| E-07 | Istilah di layar "energi terbarukan". EBET hanya di teks hukum. | - |
+| E-08 | Warna hijau seperti situs sekarang. `tema.css` menang, DESIGN-SYSTEM.md mengikuti. | C-05 |
+| E-09 | Patokan tampilan ditentukan pengerja. | - |
+| E-10 | Tiga belas halaman energi memakai satu kerangka modul. | - |
+| E-11 | Beranda menjawab berurutan: kondisi energi terbarukan nasional, yang berubah minggu ini, lalu peluang proyek. | - |
+| E-12 | Dikerjakan Opus 5.6 dalam satu sesi. | - |
+| E-13 | Dua ratus fitur baru di luar FITUR-200.md. Daftarnya `FITUR-BARU-200.md`. | - |
+| E-14 | Dibangun sebanyak mungkin, semua memakai data yang sama dan saling terhubung. | - |
+| E-15 | Angka utama dari Kementerian ESDM, sumber lain menjadi pembanding. | - |
+| E-16 | Angka tanpa sumber tetap tampil dengan label. | - |
+| E-17 | Tanya AI tetap Llama di Cloudflare Workers AI, tanpa Claude API, dan boleh dikembangkan. | C-22 |
+| E-18 | Bot WhatsApp dibangun. Hanya nomor terdaftar, mesin di Mac mini, nomor khusus dari pemilik. | - |
+| E-19 | Lima analisis dibangun: proyeksi bauran, kelayakan finansial, risiko proyek macet, kesiapan provinsi, dampak regulasi. Yang belum diuji berlabel hipotesis. | - |
+| E-20 | Rilis sekali di akhir. | - |
+| E-21 | Semua teknik percepatan Sistem Pabrik dibawa ke METI. `public/` tetap sumber tanpa framework dan bisa dijalankan langsung; saat terbit `scripts/mesin/bangun.mjs` menghasilkan `dist/` (modul digabung, nama bersidik, komentar dibuang, kamus per halaman, data beralamat versi). Batas ukuran di `tests/bangun.test.mjs` hanya boleh turun. | D4, ADR-03 |
+| E-22 | Permintaan malam 24 Des 2026: koreksi data wajib memuat nilai yang benar, sumber, dan dokumen; METI Wilayah dan perusahaan mengelola halamannya sendiri; setiap akun bisa menyetor dokumen; semuanya tayang sesudah disetujui admin. | `migrations/0060` sampai `0062`, `/setor-dokumen`, `/kelola-halaman` |
+| E-23 | Kontak langsung antar-akun lewat kotak masuk, serta komentar, suka, dan bagikan pada artikel. Isi pesan hanya terbaca admin bila dilaporkan. | `0063`, `0064`, `/kotak-masuk` |
+| E-24 | Halaman admin meniru model Sistem Pabrik: sidebar berkelompok, satu kotak masuk untuk semua antrean. | `public/admin.js` |
+| E-25 | Pemungutan suara daring satu orang satu suara. Pilihan tidak tersambung ke nama pemilih. Belum boleh dipakai untuk pemilihan pengurus sebelum ada panitia, simulasi, dan pasal AD/ART (hak suara anggota badan usaha dan kuorum). | `0066`, `/pemungutan-suara` |
+| E-26 | Manajemen organisasi: tugas, KPI, tenggat, pendataan, verifikasi, kelompok kerja, buku kas, tarif dan materi acara, direktori anggota yang bersedia tampil, pengingat iuran. | `0067`, `0070` sampai `0073` |
+| E-27 | Pantauan trafik tanpa menyimpan alamat IP atau identitas pengunjung; alat otomatis hanya dikenali dari tanda peramban, jadi hitungannya batas bawah. | `0069`, `/admin?tab=trafik` |
+| E-28 | Jawaban per kebutuhan sepuluh kelompok pengguna dan contoh negara lain jadi satu halaman. Pertanyaan yang belum terjawab ditulis terbuka. | `/kebutuhan` |
+| E-29 | Pusat data pasar: kapasitas dan potensi per provinsi, target lawan capaian, harga teknologi, karbon, dan kurs. Diperbarui berkala, bukan waktu nyata; tiap angka memuat tanggalnya. | `/pasar`, `scripts/pipa/pasar.mjs` |
+| E-30 | Informasi digolongkan ke lapis akses: publik, akun terdaftar, anggota METI, pengelola, admin; ditambah milik pribadi dan rahasia suara. Halaman yang layak dibuka untuk umum baru berupa usulan; gerbang masuk tidak berubah sampai pemilik memutuskan. | `public/inti/lapis.js`, [KLASIFIKASI-INFORMASI.md](KLASIFIKASI-INFORMASI.md) |
+| E-31 | Setiap akun dan perusahaan boleh membuat event dan mengundang anggota METI yang bersedia tampil. Event baru terlihat sesudah admin menyetujui; admin tidak bisa menyetujui eventnya sendiri; menyunting event yang sudah tayang mengembalikannya ke antrean. | `migrations/0074_event_usul.sql`, `src/event_usul.js` |
+| E-32 | Pusat pengetahuan berisi 8 buku x 50 poin dari bahan pemilik. Tiap poin berstatus sesuai sumber, sudah dikoreksi, saran praktis (nasihat tanpa klaim terukur), atau belum terverifikasi; status sesuai dan dikoreksi wajib punya sumber beralamat https. Poin belum terverifikasi tidak dipakai Tanya AI. | `public/data/pengetahuan/*.json`, `tests/pengetahuan.test.mjs`, `scripts/pipa/tanya_indeks.mjs` |
+| E-33 | Tiap buku pengetahuan punya tab Grafik dan diagram: grafik dihitung dari berkas data platform (tidak ada angka diketik di kode), diagram langkah, linimasa, siklus, dan banding bersumber atau bercatatan. Poin yang punya grafik menampilkannya saat dibuka. Hitungan berasumsi berlabel hipotesis. | `public/data/pengetahuan/figur/*.json`, `public/data/ruang_analisis_buku_*.json`, `tests/pengetahuan-figur.test.mjs` |
+| E-34 | Tiap buku pengetahuan punya tab Daftar periksa. Tenggat dihitung dari satu tanggal yang diisi pembaca; butir dibedakan "menurut aturan" (wajib bersumber) dan "saran". Centang dan tanggal hanya tersimpan di peramban pembaca, tidak dikirim ke server. | `public/data/pengetahuan/periksa/*.json`, `public/inti/daftar_periksa.js`, `tests/pengetahuan-periksa.test.mjs` |
+
 ## D. Perubahan sesudah rilis awal
 
 Belum ada rilis. Perubahan keputusan sebelum rilis: D15 (7 Nov 2026, panen 1001startup.id terbatas dijalankan, lihat R13).

@@ -14,11 +14,31 @@ export const bahasaData = () => (aktif === "zh" ? "en" : aktif);
 // rantai cadangan teks: zh -> en -> id
 const RANTAI = { id: ["id"], en: ["en", "id"], zh: ["zh", "en", "id"] };
 const cari = (kunci) => { for (const b of RANTAI[aktif]) if (kunci in kamus[b]) return kamus[b][kunci]; };
-export const ada = (kunci) => cari(kunci) !== undefined;
+/* Hasil terbit (scripts/mesin/bangun.mjs) membawa kamus sepotong per halaman, alamatnya di <html data-kamus>. Kunci yang luput: muat kamus penuh sekali, lalu gambar ulang. */
+let potongan = null;
+const luput = new Set();
+try { potongan = JSON.parse(document.documentElement.dataset.kamus); } catch (e) {}
+function lengkapi(kunci) {
+  if (!potongan && !luput.size) return;
+  if (!Object.keys(kamus.id).length || !/^[a-z][\w-]*\.[\w.-]+$/i.test(kunci)) return;
+  luput.add(kunci);
+  if (!potongan) return;   // sedang atau sudah dimuat penuh
+  const lama = potongan;
+  potongan = null;
+  Promise.all(RANTAI[aktif].map(ambil)).then(() => {
+    const ketemu = [...luput].filter((k) => cari(k) !== undefined);
+    if (!ketemu.length) return;
+    console.warn("i18n-luput", ketemu.slice(0, 5).join(" ")); ketemu.forEach((k) => hilang.delete(k));
+    terapkanDom(); document.dispatchEvent(new CustomEvent("jm:bahasa", { detail: aktif }));
+  }).catch(() => { potongan = lama; });
+}
+/* ada() pada kelompok yang sudah ikut (kunci saudaranya ada) berarti kuncinya memang tidak ada: tidak perlu kamus penuh. */
+const kelompokIkut = (kunci) => { const a = kunci.slice(0, kunci.lastIndexOf(".") + 1); for (const k in kamus.id) if (k.startsWith(a)) return true; return false; };
+export const ada = (kunci) => { if (cari(kunci) !== undefined) return true; if (potongan && !kelompokIkut(kunci)) lengkapi(kunci); return false; };
 
 export function t(kunci, param) {
   const s = cari(kunci);
-  if (s === undefined) { hilang.add(kunci); return kunci; }
+  if (s === undefined) { hilang.add(kunci); lengkapi(kunci); return kunci; }
   return param ? s.replace(/\{(\w+)\}/g, (m, n) => (param[n] !== undefined ? param[n] : m)) : s;
 }
 
@@ -75,6 +95,9 @@ export function tanggal(s, { gaya = "pendek", bahasa: b = aktif } = {}) {
   return `${h} ${(gaya === "panjang" ? BULAN_PANJANG : BULAN)[b === "en" ? "en" : "id"][bln - 1]} ${y}`;
 }
 
+/** Nama bulan saja menurut bahasa aktif: "Nov", "November", "11月". */
+export const namaBulan = (s, gaya = "pendek") => (tanggalSah(s) ? (gaya === "panjang" ? BULAN_PANJANG : BULAN)[aktif]?.[+String(s).slice(5, 7) - 1] ?? "" : "");
+
 const WIB = 7 * 3600;
 /** Detik unix -> "YYYY-MM-DD" zona WIB (tanpa pustaka tanggal). */
 export function tanggalDariUnix(unix) {
@@ -98,11 +121,14 @@ export function pilihBahasa(akunBahasa) {
   return BAHASA.includes(akunBahasa) ? akunBahasa : "id";
 }
 
-async function muat(b) {
-  if (Object.keys(kamus[b]).length) return;
-  const r = await fetch(`/i18n/${b}.json`, { credentials: "same-origin" });
-  if (!r.ok) throw new Error("kamus");
-  kamus[b] = await r.json();
+const muat = async (b) => { if (!Object.keys(kamus[b]).length) await ambil(b); };
+async function ambil(b) {
+  const bagian = await Promise.all((potongan?.[b] ?? [`/i18n/${b}.json`]).map(async (u) => {
+    const r = await fetch(u, { credentials: "same-origin" });
+    if (!r.ok) throw new Error("kamus");
+    return r.json();
+  }));
+  kamus[b] = Object.assign({}, ...bagian);
 }
 
 /** Terapkan teks kamus ke DOM: data-i18n="kunci" (isi), data-i18n-attr="atribut:kunci;atribut:kunci". */

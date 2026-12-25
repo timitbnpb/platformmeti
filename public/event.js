@@ -40,12 +40,12 @@ function slideHtml(b, i, n) {
     <a class="ev-slide-poster" href="${u}" tabindex="-1" aria-hidden="true">${posterUtuh(b)}</a></article>`;
 }
 function karuselHtml() {
-  const dep = mendatang(SEMUA, KINI).slice(0, 8);
-  if (!dep.length) return exHtml({ id: "ev-depan", ikon: "kalender-bintang", topik: t("ev.depan.ey"), judulHtml: esc(t("ev.depan.j0")), subHtml: esc(t("ev.depan.sub")), isiHtml: kosongHtml("ev.depan.kosong") });
+  const dep = mendatang(SEMUA, KINI).slice(0, 8), buatHtml = `<a class="jm-tbl" href="/buat-event">${ikon("tambah", 18)}<span>${esc(t("evu.buat"))}</span></a>`;
+  if (!dep.length) return exHtml({ id: "ev-depan", ikon: "kalender-bintang", topik: t("ev.depan.ey"), judulHtml: esc(t("ev.depan.j0")), subHtml: esc(t("ev.depan.sub")), aksiHtml: buatHtml, isiHtml: kosongHtml("ev.depan.kosong") });
   const nav = dep.length > 1 ? `<div class="ev-kar-nav"><button type="button" class="ev-bulat" data-slide="-1" aria-label="${esc(t("kal.sebelumnya"))}">${ikon("panah-kiri", 22)}</button>
     <div class="ev-titik" role="group" aria-label="${esc(t("ev.slide"))}">${dep.map((b, i) => `<button type="button" data-ke="${i}" aria-label="${esc(t("ev.slide_n", { n: i + 1, total: dep.length }))}"></button>`).join("")}</div>
     <span class="ev-hitung" data-total="${dep.length}" aria-hidden="true"></span><button type="button" class="ev-bulat" data-slide="1" aria-label="${esc(t("kal.berikutnya"))}">${ikon("panah-kanan", 22)}</button></div>` : "";
-  return exHtml({ id: "ev-depan", ikon: "kalender-bintang", topik: t("ev.depan.ey"), judulHtml: hlHtml("ev.depan.j", angka(mendatang(SEMUA, KINI).length)), subHtml: esc(t("ev.depan.sub")),
+  return exHtml({ id: "ev-depan", ikon: "kalender-bintang", topik: t("ev.depan.ey"), judulHtml: hlHtml("ev.depan.j", angka(mendatang(SEMUA, KINI).length)), subHtml: esc(t("ev.depan.sub")), aksiHtml: buatHtml,
     isiHtml: `<div class="ev-karusel" id="evKarusel" tabindex="-1" aria-roledescription="${esc(t("ev.karusel"))}" aria-label="${esc(t("ev.depan.ey"))}"><div class="ev-jalur" id="evJalur">${dep.map((b, i) => slideHtml(b, i, dep.length)).join("")}</div>${nav}</div>` });
 }
 /** Geser sentuh/penunjuk pada jalur dan panah papan ketik pada karusel. */
@@ -119,7 +119,7 @@ function laluIsi() {
 }
 function laluHtml() {
   const { L, tahun } = baruLalu();
-  const saring = `<div class="jm-saring ev-saring">${pilihHtml({ id: "fTahun", ikon: "tahun", label: t("ev.f.tahun"), opsi: [["", t("ev.f.semua_tahun")], ...tahun.map((y) => [y, y])], nilai: S.tahun })}${pilihHtml({ id: "fJenis", ikon: "jenis", label: t("ev.f.jenis"), opsi: [["", t("kal.semua")], ...JENIS_ACARA.map((j) => [j, label("kal.jenis.", j), IKON_JENIS[j]])], nilai: S.jenis })}</div>`;
+  const saring = `<div class="jm-saring ev-saring">${pilihHtml({ id: "fTahun", ikon: "tahun", label: t("ev.f.tahun"), opsi: [["", t("ev.f.tahun")], ...tahun.map((y) => [y, y])], nilai: S.tahun })}${pilihHtml({ id: "fJenis", ikon: "jenis", label: t("ev.f.jenis"), opsi: [["", t("kal.semua")], ...JENIS_ACARA.map((j) => [j, label("kal.jenis.", j), IKON_JENIS[j]])], nilai: S.jenis })}</div>`;
   return exHtml({ id: "ev-lalu", ikon: "jejak", topik: t("ev.lalu.ey"), judulHtml: hlHtml("ev.lalu.j", angka(L.length)), subHtml: esc(t("ev.lalu.sub")), aksiHtml: saring, isiHtml: `<div id="evLaluIsi">${laluIsi()}</div>` });
 }
 

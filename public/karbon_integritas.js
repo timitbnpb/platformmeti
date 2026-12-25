@@ -27,9 +27,9 @@ export async function integritas(el) {
   const sektor = [...new Set(D.baris.map((b) => b.teknologi).filter(Boolean))].sort();
   const provs = [...new Set(D.baris.map((b) => b.prov).filter(Boolean))].sort((a, b) => prov(a).localeCompare(prov(b)));
   const filter = `<div class="kl2-saring">
-    ${pilihHtml({ id: "kl2-fj", ikon: "peringatan", label: t("kl2.i.f_jenis"), opsi: [["", t("kl2.i.semua_jenis"), "peringatan"], ...D.jenis.map((j) => [j.id, t("kl2.i.j." + j.id), j.ikon])] })}
-    ${pilihHtml({ id: "kl2-fp", ikon: "wilayah", label: t("kl2.i.f_prov"), opsi: [["", t("kl2.i.semua_prov"), "wilayah"], ...provs.map((p) => [p, prov(p), "prov:" + prov(p)])] })}
-    ${pilihHtml({ id: "kl2-fs", ikon: "jenis", label: t("kl2.i.f_sektor"), opsi: [["", t("kl2.i.semua_sektor"), "jenis"], ...sektor.map((s) => [s, s.replace(/-/g, " "), "tek:" + s])] })}</div>`;
+    ${pilihHtml({ id: "kl2-fj", ikon: "peringatan", label: t("kl2.i.f_jenis"), opsi: [["", t("kl2.i.f_jenis"), "peringatan"], ...D.jenis.map((j) => [j.id, t("kl2.i.j." + j.id), j.ikon])] })}
+    ${pilihHtml({ id: "kl2-fp", ikon: "wilayah", label: t("kl2.i.f_prov"), opsi: [["", t("kl2.i.f_prov"), "wilayah"], ...provs.map((p) => [p, prov(p), "prov:" + prov(p)])] })}
+    ${pilihHtml({ id: "kl2-fs", ikon: "jenis", label: t("kl2.i.f_sektor"), opsi: [["", t("kl2.i.f_sektor"), "jenis"], ...sektor.map((s) => [s, s.replace(/-/g, " "), "tek:" + s])] })}</div>`;
   const { rows: brs, nihil } = barisBendera(D.hitung, D.jenis);
   const grafik = () => `<h3 class="kl2-h2">${esc(brs.length ? t("kig.in.j", { jenis: t("kl2.i.j." + brs[0][0]), n: brs[0][1], total: D.jumlah_proyek }) : t("kl2.i.kosong"))}</h3>`
     + batangHtml(brs.map(([k, n]) => ({ id: k, label: t("kl2.i.j." + k), labelHtml: pilTingkat(tk[k], t("kl2.i.j." + k)), bagian: [{ nilai: n, kelas: "kb-b-gr" }], teks: `${n} ${t("kl2.i.proyek")}` })), { label: t("kig.in.label") })

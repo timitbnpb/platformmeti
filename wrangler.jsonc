@@ -4,13 +4,15 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-11-01",
   "assets": {
-    "directory": "./public",
+    "directory": "./dist",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
     // Array: semua jalur lewat Worker (situs di balik login) kecuali yang berawalan "!" (publik, regex PUBLIK src/worker.js), dilayani langsung oleh assets.
     "run_worker_first": ["/*", "!/fonts/*", "!/inti/*", "!/i18n/*"]
   },
+  // Langkah terbit: public/ -> dist/ (gabung modul, nama bersidik, kamus per halaman). Sumber tetap public/.
+  "build": { "command": "node scripts/mesin/bangun.mjs", "watch_dir": ["public"] },
   // id D1 bukan rahasia (KEAMANAN-PRIVASI 9 menuntut id kosong; pemilik memutuskan id D1 boleh di repo).
   "d1_databases": [
     { "binding": "DB", "database_name": "jaringan-meti", "database_id": "54954854-9ba2-4752-83ff-412941fb9d52", "migrations_dir": "migrations" }

@@ -1,4 +1,4 @@
-/* /rantai-global: pusat rantai pasok global EBT. Kerangka: kepala + ubin angka, delapan tab ujung ke ujung (?tab=...), tiap tab dimuat malas.
+/* /rantai-global: pusat rantai pasok global EBT. Kerangka: kepala + ubin angka, sembilan tab ujung ke ujung (?tab=...), tiap tab dimuat malas.
    Semua berkas data dibaca saat runtime dan tahan kosong (rg3_umum.js). Tiap tab ada di rg3_<nama>.js. INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khSisi } from "/inti/kh.js";
@@ -9,7 +9,7 @@ const TAB = [
   { k: "pemasok", ikon: "gedung", mod: "/rg3_pemasok.js" }, { k: "produk", ikon: "daftar2", mod: "/rg3_produk.js" }, { k: "harga", ikon: "tag", mod: "/rg3_harga.js" },
   { k: "logistik", ikon: "kapal", mod: "/rg3_logistik.js" }, { k: "kebijakan", ikon: "palu", mod: "/rg3_kebijakan.js" }, { k: "pabrik", ikon: "pabrik", mod: "/rg3_pabrik.js" },
   { k: "risiko", ikon: "peringatan", mod: "/rg3_risiko.js" }, { k: "wte", ikon: "tek-bio", mod: "/rg3_wte.js" },
-  { k: "tkdn", ikon: "bendera", mod: "/rantai_tkdn.js" },
+  { k: "tkdn", ikon: "bendera", mod: "/rantai_tkdn.js" }, { k: "jalur", ikon: "kapal", mod: "/jalur.js" },
 ];
 const siap = new Set(), qsTab = {};
 let kini = "";
@@ -26,7 +26,7 @@ function kepala() {
     { ikon: "gedung", nilai: semua.length ? num(nPem) : "-", label: t("rg3.u.pemasok") },
     { ikon: "globe", nilai: negara.size ? num(negara.size) : "-", label: t("rg3.u.negara") },
     { ikon: "daftar2", nilai: berisi("produk") ? num(D.produk.baris.length) : "-", label: t("rg3.u.produk") },
-    { ikon: "peringatan", nilai: cn ? num(cn.china_pangsa_persen, 1) : "-", satuan: cn ? "%" : "", label: t("rg3.u.cn") },
+    { ikon: "peringatan", nilai: cn ? num(cn.china_pangsa_persen, 1) : "-", satuan: cn ? "%" : "", label: t("rg3.u.cn", { th: cn?.tahun ?? "-" }) },
   ];
   const sisi = khSisi(".jm-kh", { ubin });
   const lencana = [
@@ -71,8 +71,7 @@ async function mulai() {
   $("isi").innerHTML = hantuHtml(3);
   await muatSemua();
   kepala();
-  $("jawab").insertAdjacentHTML("afterend", `<p class="jm-bantu"><a href="/bioenergi?tab=pelet">${esc(t("rg3.lihat_bio"))}</a> <a href="/surya">${esc(t("sur.dari_rantai"))}</a> <a href="/angin">${esc(t("ang.dari_rantai"))}</a></p>`);
-  $("jawab").insertAdjacentHTML("afterend", `<p class="jm-bantu"><a href="/hidrogen">${esc(t("rg3.lihat_h2"))}</a></p>`);
+  $("jawab").insertAdjacentHTML("afterend", `<p class="jm-bantu rg3-lain"><span>${esc(t("rg3.lain"))}</span><a href="/surya">${esc(t("an.tek.surya"))}</a><a href="/angin">${esc(t("an.tek.bayu"))}</a><a href="/bioenergi?tab=pelet">${esc(t("an.tek.bioenergi"))}</a><a href="/hidrogen">${esc(t("an.tek.hidrogen"))}</a><a href="/baterai-ev">${esc(t("an.tek.penyimpanan"))}</a></p>`);
   bangunTab();
   const semuaKosong = TAB.length && Object.entries(D).every(([k, v]) => k === "orgAda" || v == null);
   if (semuaKosong) { $("isi").innerHTML = kosongTab("rg3.kosong_semua"); return; }

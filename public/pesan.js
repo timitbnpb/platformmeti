@@ -1,4 +1,5 @@
-/* Chat ke admin (migrasi 0016): tombol mengambang "Tanya admin" + panel percakapan di semua halaman untuk akun yang masuk.
+/* Tombol mengambang di semua halaman untuk akun yang masuk. Panelnya dua mode: "Tanya halaman ini" (/inti/tanya_hal.js) dan chat ke admin (migrasi 0016).
+   Klik orang membuka Tanya (atau chat bila ada balasan baru); .click() dari halaman lain ("hubungi sekretariat") tetap membuka chat.
    Pembaruan: polling 20 detik HANYA saat panel terbuka dan tab terlihat. INP: panel dan tombol berubah seketika, data menyusul lewat nanti(). */
 import { t, tanggalDariUnix, jam } from "/i18n.js";
 import { esc, api, nanti } from "/inti/umum.js";
@@ -17,12 +18,13 @@ const waktu = (w) => `${tanggalDariUnix(w)} ${jam(w)}`;
 export function pasangPesan() {
   if (document.getElementById("psFab")) return;
   if (!document.querySelector('link[href="/pesan.css"]')) document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/pesan.css">');
-  document.body.insertAdjacentHTML("beforeend", `<button type="button" class="psn-fab" id="psFab" aria-haspopup="dialog" aria-expanded="false" aria-controls="psPn">${IK_PESAN}<span class="psn-fab-l">${esc(t("ps.fab"))}</span><span class="psn-lencana" id="psLencana" hidden></span></button>
+  document.body.insertAdjacentHTML("beforeend", `<button type="button" class="psn-fab" id="psFab" aria-haspopup="dialog" aria-expanded="false" aria-controls="psPn">${IK_PESAN}<span class="psn-fab-l">${esc(t("thal.fab"))}</span><span class="psn-lencana" id="psLencana" hidden></span></button>
     <section class="psn-pn" id="psPn" role="dialog" aria-modal="false" aria-labelledby="psJudul" hidden></section>`);
   const fab = document.getElementById("psFab"), pn = document.getElementById("psPn"), lencana = document.getElementById("psLencana");
   const S = { buka: false, view: "daftar", utas: null, timer: null, n: 0, galat: "" };
 
-  const setBelum = (n) => { lencana.textContent = n > 99 ? "99+" : String(n); lencana.hidden = !n; fab.setAttribute("aria-label", n ? t("ps.fab_belum", { n }) : t("ps.fab")); };
+  const setBelum = (n) => { S.n = n; lencana.textContent = n > 99 ? "99+" : String(n); lencana.hidden = !n; fab.setAttribute("aria-label", n ? t("thal.fab_belum", { n }) : t("thal.judul")); };
+  setBelum(0);
   const muatBelum = () => api("/api/pesan").then((d) => setBelum(d.belum || 0)).catch(() => {});
   muatBelum();
 
@@ -35,9 +37,18 @@ export function pasangPesan() {
     </div><p class="psn-galat" role="alert" id="psGalat">${esc(S.galat)}</p>
     </form>`;
 
+  const modeHtml = (aktif) => `<div class="psn-chip-baris psn-mode" role="group" aria-label="${esc(t("thal.mode"))}">${["tanya", "pesan"].map((m) => `<button type="button" class="psn-chip" data-mode="${esc(m)}" aria-pressed="${esc(m === aktif)}">${esc(t("thal.m." + m))}</button>`).join("")}</div>`;
+  async function gambarTanya() {
+    S.view = "tanya";
+    pn.innerHTML = `${kepala(t("thal.judul"), false, t("thal.sub"))}${modeHtml("tanya")}<div class="psn-isi" id="psTanya"></div>`;
+    const wadah = pn.querySelector("#psTanya");
+    try { (await import("/inti/tanya_hal.js")).pasangTanyaHal(wadah); }
+    catch { wadah.innerHTML = `<p class="psn-galat">${esc(t("ps.err.umum"))}</p>`; }
+  }
+
   async function gambarDaftar() {
     S.view = "daftar";
-    pn.innerHTML = `${kepala(t("ps.judul"), false, t("ps.kep_sub"))}<div class="psn-isi" id="psIsiBox" aria-live="polite"><div id="psDaf"><p class="psn-sub">${esc(t("jm.memuat"))}</p></div><div class="psn-cepat"><span class="psn-cepat-l">${esc(t("ps.baru"))}</span><div class="psn-chip-baris" role="group" aria-label="${esc(t("ps.topik"))}">${CEPAT.map(([k, d]) => `<button type="button" class="psn-chip" data-topik="${k}" aria-pressed="${k === "umum"}">${ikCepat(d)}<span>${esc(t("ps.cepat." + k))}</span></button>`).join("")}</div></div></div>${formHtml(true)}`;
+    pn.innerHTML = `${kepala(t("ps.judul"), false, t("ps.kep_sub"))}${modeHtml("pesan")}<div class="psn-isi" id="psIsiBox" aria-live="polite"><div id="psDaf"><p class="psn-sub">${esc(t("jm.memuat"))}</p></div><div class="psn-cepat"><span class="psn-cepat-l">${esc(t("ps.baru"))}</span><div class="psn-chip-baris" role="group" aria-label="${esc(t("ps.topik"))}">${CEPAT.map(([k, d]) => `<button type="button" class="psn-chip" data-topik="${k}" aria-pressed="${k === "umum"}">${ikCepat(d)}<span>${esc(t("ps.cepat." + k))}</span></button>`).join("")}</div></div></div>${formHtml(true)}`;
     await segarDaftar();
   }
   async function segarDaftar() {
@@ -86,19 +97,30 @@ export function pasangPesan() {
     }, POLING_MS);
   }
   function tutup() { S.buka = false; clearInterval(S.timer); pn.hidden = true; fab.setAttribute("aria-expanded", "false"); fab.focus(); }
-  function bukaPanel() {
+  function bukaPanel(mode) {
     S.buka = true; pn.hidden = false; fab.setAttribute("aria-expanded", "true"); // chrome urgent
-    pn.innerHTML = `${kepala(t("ps.judul"), false, t("ps.kep_sub"))}<div class="psn-isi"><p class="psn-sub">${esc(t("jm.memuat"))}</p></div>`;
+    pn.innerHTML = `${kepala(t(mode === "tanya" ? "thal.judul" : "ps.judul"), false)}<div class="psn-isi"><p class="psn-sub">${esc(t("jm.memuat"))}</p></div>`;
     mulaiPoling();
-    nanti(() => gambarDaftar());
+    nanti(() => (mode === "tanya" ? gambarTanya() : gambarDaftar()));
   }
   document.addEventListener("visibilitychange", () => { if (S.buka && !document.hidden) { if (S.view === "daftar") segarDaftar(); else if (S.view === "utas") gambarUtas(S.utas, false); } });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && S.buka) tutup(); });
-  fab.addEventListener("click", () => (S.buka ? tutup() : bukaPanel()));
+  fab.addEventListener("click", (e) => (S.buka ? tutup() : bukaPanel(e.isTrusted && !S.n ? "tanya" : "pesan")));
+  // Di ponsel tombol menyingkir saat menggulir turun supaya tidak menutupi isi; muncul lagi saat naik.
+  let y0 = scrollY;
+  addEventListener("scroll", () => {
+    if (Math.abs(scrollY - y0) < 8) return;
+    fab.classList.toggle("psn-fab-turun", scrollY > y0 && scrollY > 80 && !S.buka);
+    y0 = scrollY;
+  }, { passive: true });
 
   pn.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-aksi],[data-utas],[data-topik]");
+    const b = e.target.closest("[data-aksi],[data-utas],[data-topik],[data-mode]");
     if (!b) return;
+    if (b.dataset.mode) { // chrome sinkron, isi menyusul
+      for (const c of pn.querySelectorAll("[data-mode]")) c.setAttribute("aria-pressed", String(c === b));
+      return void nanti(() => (b.dataset.mode === "tanya" ? gambarTanya() : gambarDaftar()));
+    }
     if (b.dataset.topik) { // chrome sinkron: pilih topik, fokus ke kotak tulis
       for (const c of pn.querySelectorAll("[data-topik]")) c.setAttribute("aria-pressed", String(c === b));
       pn.querySelector("#psTopik").value = b.dataset.topik; pn.querySelector("#psIsi").focus(); return;
@@ -116,6 +138,7 @@ export function pasangPesan() {
     pn.querySelector("#psNamaBerkas").textContent = k || !f ? "" : f.name;
   });
   pn.addEventListener("submit", async (e) => {
+    if (e.target.id !== "psForm") return; // formulir Tanya punya penangannya sendiri
     e.preventDefault();
     const f = e.target, isi = f.elements.isi.value.trim(), berkas = f.elements.berkas?.files[0] || document.getElementById("psBerkas")?.files[0] || null;
     const g = pn.querySelector("#psGalat"), tbl = pn.querySelector("#psKirim");

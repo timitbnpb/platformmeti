@@ -119,3 +119,11 @@ test('dedup lintas sumber: judul sama ATAU URL kanonik sama, sumber_panen pertam
   assert.equal(h.filter((a) => /desa & koperasi/i.test(a.judul)).length, 1);   // gdelt vs google, URL beda, judul sama
   assert.equal(urlKanon('https://www.X.com/a/?u=1#z'), 'x.com/a');
 });
+
+test('berita harian: judul di luar energi dan berita luar negeri tanpa Indonesia tidak masuk', async () => {
+  const { relevan, gabung } = await import('../scripts/pipa/berita_harian.mjs');
+  const a = (judul, sumber_panen = 'rss:X', bahasa = 'id') => ({ id: judul, url: 'https://contoh.id/' + judul.length, terbit: '2026-12-24T00:00:00.000Z', judul, sumber_panen, bahasa });
+  for (const x of [a('PLN Teken 11 Kontrak Jual Beli EBT'), a('Pertamina Pursues 1 GW Geothermal Power Plant Target', 'rss:Dunia Energi', 'en'), a('Norway to Buy Carbon Offsets from Indonesian Power Projects', 'gdelt', 'en')]) assert.equal(relevan(x), true, x.judul);
+  for (const x of [a('Wamendag Blak-blakan Mayoritas Pelaku Usaha Langgar Perizinan Dagang'), a('MRT Jakarta Kembangkan Bisnis TOD, Pendanaan di Luar APBD'), a('Masdar signs PPA for 400MW floating solar plant in Malaysia', 'gdelt', 'en'), a('Democrats to challenge Trump climate rollback', 'gdelt', 'en')]) assert.equal(relevan(x), false, x.judul);
+  assert.equal(gabung({ baris: [] }, [a('MRT Jakarta Kembangkan Bisnis TOD'), a('Tarif listrik naik')], '2026-12-24').ditambah, 1);
+});

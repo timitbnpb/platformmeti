@@ -1,0 +1,541 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "jumlah": 13,
+ "baris": [
+  {
+   "id": "bik-inv-patokan",
+   "grup": "proyek",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "peluang.json"
+   ],
+   "judul": {
+    "id": "Berapa harga patokan turun sesudah tahun ke-10?",
+    "en": "How far does the ceiling price drop after year 10?",
+    "zh": "第10年后上限电价下降多少？"
+   },
+   "tanya": {
+    "id": "Berapa batas atas harga Perpres 112/2022 per teknologi dan kapasitas pada dua tahap kontrak?",
+    "en": "What is the Perpres 112/2022 ceiling by technology and size in both contract stages?",
+    "zh": "Perpres 112/2022按技术和规模设定的两个合同阶段上限电价是多少？"
+   },
+   "inti": {
+    "id": "penurunan batas harga sesudah tahun ke-10, dihitung pada F = 1",
+    "en": "drop in the ceiling after year 10, at F = 1",
+    "zh": "第10年后上限电价降幅（F=1）"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Angka Lampiran Perpres 112/2022. Tahun 1 sampai 10 adalah koefisien sebelum dikali faktor lokasi F, ditampilkan pada F = 1. Ini batas atas negosiasi, bukan tarif pasti. PLTP memakai harga dasar dengan eskalasi. Angka utama = selisih jumlah semua kelas dibagi jumlah tahap pertama.",
+    "en": "Perpres 112/2022 annex figures. Years 1 to 10 are coefficients before the location factor F, shown at F = 1. This is a negotiation ceiling, not a fixed tariff. Geothermal is a base price with escalation. Headline = summed difference over summed first-stage values."
+   },
+   "tautan": [
+    "/investasi",
+    "/regulasi"
+   ],
+   "satuanNilai": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh",
+    "zh": "美分/千瓦时"
+   }
+  },
+  {
+   "id": "bik-inv-pengembang",
+   "grup": "proyek",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "ruptl.json"
+   ],
+   "judul": {
+    "id": "Siapa yang direncanakan membangun proyek terbarukan bernama di RUPTL?",
+    "en": "Who is planned to build the named RUPTL renewable projects?",
+    "zh": "RUPTL中列名的可再生项目计划由谁建设？"
+   },
+   "tanya": {
+    "id": "Berapa MW yang jatuh ke IPP, PLN, atau anak usaha PLN menurut tahun operasi?",
+    "en": "How many MW go to IPPs, PLN or PLN subsidiaries by commissioning year?",
+    "zh": "按投运年份，独立发电商、PLN及其子公司各多少兆瓦？"
+   },
+   "inti": {
+    "id": "MW proyek bernama berstatus IPP",
+    "en": "of named-project MW is marked IPP",
+    "zh": "列名项目兆瓦标注为独立发电商"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Hanya pembangkit terbarukan dan penyimpanan bernama pada tabel rincian RUPTL 2025-2034, bukan seluruh tambahan 69,5 GW; PLTN tidak ikut. Tahun = COD skenario RE Base. Status pengembang menurut RUPTL.",
+    "en": "Only named renewable and storage plants in the RUPTL 2025-2034 detail tables, not the full 69.5 GW; nuclear is excluded. Year = RE Base COD. Developer status as printed in the RUPTL."
+   },
+   "tautan": [
+    "/proyek"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "bik-inv-wilayah",
+   "grup": "wilayah",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "panas",
+   "sumber": [
+    "ruptl.json"
+   ],
+   "judul": {
+    "id": "Di wilayah dan teknologi mana MW proyek bernama menumpuk?",
+    "en": "Which regions and technologies hold the named-project MW?",
+    "zh": "列名项目装机集中在哪些地区和技术？"
+   },
+   "tanya": {
+    "id": "Berapa MW proyek bernama RUPTL per regional dan teknologi?",
+    "en": "How many MW of named RUPTL projects per region and technology?",
+    "zh": "各地区各技术的RUPTL列名项目有多少兆瓦？"
+   },
+   "inti": {
+    "id": "MW proyek bernama ada di Jawa, Madura, dan Bali",
+    "en": "of named-project MW is in Java, Madura and Bali",
+    "zh": "列名项目兆瓦位于爪哇、马都拉和巴厘"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Hanya proyek bernama pada tabel rincian RUPTL 2025-2034; kuota, proyek tersebar, dan PLTN tidak ikut, sehingga porsinya berbeda dari angka total RUPTL. Nol berarti tidak ada proyek bernama di tabel.",
+    "en": "Named projects in the RUPTL 2025-2034 detail tables only; quota, dispersed items and nuclear are excluded, so shares differ from RUPTL totals. Zero means no named project in the tables."
+   },
+   "tautan": [
+    "/proyek",
+    "/peta"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "bik-inv-lelang",
+   "grup": "proyek",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "lelang.json"
+   ],
+   "judul": {
+    "id": "Lelang yang tercatat: sampai tahap mana tiap tahunnya?",
+    "en": "Recorded tenders: how far did each year's get?",
+    "zh": "已记录的招标：各年度进展到哪一步？"
+   },
+   "tanya": {
+    "id": "Berapa MW putaran pengadaan tercatat per tahun dan tahap terakhirnya?",
+    "en": "How many MW of recorded procurement rounds per year and latest stage?",
+    "zh": "各年度记录的采购轮次有多少兆瓦，处于哪个阶段？"
+   },
+   "inti": {
+    "id": "MW tercatat sudah punya pemenang atau beroperasi",
+    "en": "of recorded MW has a winner or is operating",
+    "zh": "记录的兆瓦已定标或投运"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Daftar kurasi dari halaman terbuka, bukan seluruh pengadaan PLN. Putaran tanpa angka kapasitas tidak dihitung. Induk program Hijaunesia 2023 (1.055 MW) dikeluarkan agar paketnya tidak terhitung dua kali; entri lain masih mungkin tumpang tindih lokasi (mis. Cirata). Satuan sumber MW, MWac, dan MWp dijumlah apa adanya. Tahun = tahun putaran, tahap = tahap terakhir yang tercatat.",
+    "en": "A curated list from open pages, not all PLN procurement. Rounds without a capacity figure are not counted. The Hijaunesia 2023 umbrella (1,055 MW) is left out so its packages are not counted twice; other entries may still overlap by site (e.g. Cirata). MW, MWac and MWp from sources are added as printed. Year = round year, stage = latest recorded."
+   },
+   "tautan": [
+    "/lelang"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "bik-inv-dana-publik",
+   "grup": "proyek",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "keuangan_hijau.json"
+   ],
+   "judul": {
+    "id": "Dana publik internasional masih mengalir ke fosil atau terbarukan?",
+    "en": "Is international public finance going to fossil or renewables?",
+    "zh": "国际公共资金流向化石能源还是可再生能源？"
+   },
+   "tanya": {
+    "id": "Berapa komitmen investasi publik untuk Indonesia per tahun menurut kelompok energi?",
+    "en": "How much public investment was committed to Indonesia per year by energy group?",
+    "zh": "按能源类别，每年对印尼的公共投资承诺是多少？"
+   },
+   "inti": {
+    "id": "komitmen sejak 2010 untuk energi terbarukan",
+    "en": "of commitments since 2010 went to renewables",
+    "zh": "2010年以来的承诺投向可再生能源"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "IRENA Public Finance Database dan OECD DAC, juta USD harga 2023, 2010 sampai 2024. Komitmen, bukan pencairan. Tidak termasuk investasi swasta.",
+    "en": "IRENA Public Finance Database and OECD DAC, USD million at 2023 prices, 2010 to 2024. Commitments, not disbursements. Private investment is not included."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "juta USD 2023",
+    "en": "USD million 2023",
+    "zh": "百万美元（2023年价）"
+   }
+  },
+  {
+   "id": "bik-inv-insentif",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "panas",
+   "sumber": [
+    "insentif_fiskal.json"
+   ],
+   "judul": {
+    "id": "Insentif fiskal apa yang berlaku untuk tiap jenis usaha?",
+    "en": "Which fiscal incentives are in force for each kind of business?",
+    "zh": "各类业务适用哪些现行财政激励？"
+   },
+   "tanya": {
+    "id": "Berapa aturan insentif berstatus berlaku per jenis fasilitas dan sasaran?",
+    "en": "How many in-force incentive rules per facility type and target?",
+    "zh": "按优惠类型和对象，现行激励规定有多少？"
+   },
+   "inti": {
+    "id": "aturan insentif fiskal berstatus berlaku dalam katalog",
+    "en": "fiscal incentive rules in force in the catalogue",
+    "zh": "目录中现行有效的财政激励规定"
+   },
+   "satuan": {
+    "id": "aturan",
+    "en": "rules",
+    "zh": "项规定"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Katalog situs dari JDIH BPK. Jumlah aturan, bukan besaran manfaat; syarat dibaca dari judul, bukan isi aturan. Satu aturan bisa masuk lebih dari satu sasaran. Fasilitas untuk Tahun Anggaran yang sudah lewat (PPN dan PPnBM ditanggung pemerintah) tidak dihitung.",
+    "en": "Site catalogue from the BPK legal database. Counts rules, not benefit size; scope read from titles, not full text. A rule can fall under several targets. Facilities for past budget years (government-borne VAT and luxury tax) are not counted."
+   },
+   "tautan": [
+    "/regulasi"
+   ]
+  },
+  {
+   "id": "bik-keb-ken",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "garis",
+   "sumber": [
+    "target.json"
+   ],
+   "judul": {
+    "id": "Seberapa tinggi target bauran KEN dari 2030 sampai 2060?",
+    "en": "How high do the national energy policy targets go from 2030 to 2060?",
+    "zh": "2030至2060年国家能源政策目标提高到多少？"
+   },
+   "tanya": {
+    "id": "Berapa batas bawah dan atas porsi energi baru dan terbarukan dalam energi primer menurut PP 40/2025?",
+    "en": "What are the lower and upper shares of new and renewable energy in primary energy under PP 40/2025?",
+    "zh": "PP 40/2025规定新能源和可再生能源占一次能源的上下限是多少？"
+   },
+   "inti": {
+    "id": "porsi minimum energi baru dan terbarukan pada 2060",
+    "en": "minimum new and renewable share in 2060",
+    "zh": "2060年新能源和可再生能源最低占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "PP 40/2025 Pasal 10, energi primer. Energi baru dan terbarukan, bukan hanya terbarukan, dan bukan bauran listrik. Ini target, bukan capaian.",
+    "en": "PP 40/2025 article 10, primary energy. New plus renewable energy, not renewables only, and not the power mix. Targets, not outcomes."
+   },
+   "tautan": [
+    "/target",
+    "/regulasi"
+   ]
+  },
+  {
+   "id": "bik-keb-dua-ukuran",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "target.json"
+   ],
+   "judul": {
+    "id": "Mengapa angka bauran terbarukan bisa berbeda jauh?",
+    "en": "Why can renewable share figures differ so much?",
+    "zh": "为什么可再生能源占比数字差别很大？"
+   },
+   "tanya": {
+    "id": "Seberapa jauh porsi terbarukan dalam energi primer dari porsinya dalam listrik tiap tahun?",
+    "en": "How far apart are the renewable shares of primary energy and of electricity each year?",
+    "zh": "每年可再生能源在一次能源和电力中的占比相差多少？"
+   },
+   "inti": {
+    "id": "poin persen selisih kedua ukuran pada tahun terakhir",
+    "en": "percentage points between the two measures in the latest year",
+    "zh": "最近一年两种口径相差的百分点"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Dua ukuran berbeda, sengaja disandingkan dan tidak digabung. Energi primer: Energy Institute lewat Our World in Data, metode substitusi, sehingga berbeda dari angka bauran primer ESDM. Listrik: Ember lewat Our World in Data, termasuk pembangkit untuk industri sendiri.",
+    "en": "Two different measures, shown side by side and not merged. Primary energy: Energy Institute via Our World in Data, substitution method, so it differs from the ministry figure. Electricity: Ember via Our World in Data, including captive plants."
+   },
+   "tautan": [
+    "/target"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "bik-keb-karbon",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "garis",
+   "sumber": [
+    "karbon_pasar.json"
+   ],
+   "judul": {
+    "id": "Harga karbon di bursa dibanding tarif minimum pajak karbon",
+    "en": "Exchange carbon price against the minimum carbon tax rate",
+    "zh": "交易所碳价与碳税最低税率对比"
+   },
+   "tanya": {
+    "id": "Bagaimana harga rata-rata bulanan IDXCarbon terhadap Rp30.000 per ton CO2e?",
+    "en": "How does the monthly IDXCarbon average compare with Rp30,000 per tonne CO2e?",
+    "zh": "IDXCarbon月均价与每吨二氧化碳当量30000印尼盾相比如何？"
+   },
+   "inti": {
+    "id": "rupiah per ton CO2e, harga rata-rata bulan terakhir",
+    "en": "rupiah per tonne CO2e, latest monthly average",
+    "zh": "最近一个月均价（印尼盾/吨二氧化碳当量）"
+   },
+   "satuan": {
+    "id": "Rp/tCO2e",
+    "en": "Rp/tCO2e",
+    "zh": "印尼盾/吨"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Harga rata-rata = nilai dibagi volume perdagangan bulanan IDXCarbon, semua jenis unit; volume bulan tertentu sangat kecil. Tarif minimum menurut UU 7/2021 Pasal 13; pajak karbon belum diberlakukan.",
+    "en": "Average price = monthly IDXCarbon value over volume, all unit types; some months have very small volume. Minimum rate per Law 7/2021 article 13; the carbon tax is not yet in force."
+   },
+   "tautan": [
+    "/karbon"
+   ]
+  },
+  {
+   "id": "bik-keb-intensitas",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "batang",
+   "sumber": [
+    "asean_energi.json"
+   ],
+   "judul": {
+    "id": "Seberapa kotor listrik Indonesia dibanding negara ASEAN?",
+    "en": "How carbon intensive is Indonesia's power compared with ASEAN?",
+    "zh": "与东盟国家相比印尼电力碳强度如何？"
+   },
+   "tanya": {
+    "id": "Berapa gram CO2 per kWh listrik tiap negara ASEAN?",
+    "en": "How many grams of CO2 per kWh in each ASEAN country?",
+    "zh": "东盟各国每千瓦时电力排放多少克二氧化碳？"
+   },
+   "inti": {
+    "id": "gram CO2 per kWh listrik Indonesia",
+    "en": "grams of CO2 per kWh for Indonesian power",
+    "zh": "印尼电力每千瓦时二氧化碳克数"
+   },
+   "satuan": {
+    "id": "gCO2/kWh",
+    "en": "gCO2/kWh",
+    "zh": "克二氧化碳/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Ember lewat Our World in Data, tahun data terbaru tiap negara. Ini rata-rata nasional, bukan faktor emisi resmi per sistem untuk pelaporan.",
+    "en": "Ember via Our World in Data, latest year per country. A national average, not the official per-grid emission factor for reporting."
+   },
+   "tautan": [
+    "/karbon",
+    "/target"
+   ]
+  },
+  {
+   "id": "bik-keb-biodiesel",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "kolom",
+   "sumber": [
+    "bioenergi.json"
+   ],
+   "judul": {
+    "id": "Seberapa besar alokasi biodiesel naik dari B35 ke B50?",
+    "en": "How much did the biodiesel allocation grow from B35 to B50?",
+    "zh": "从B35到B50生物柴油配额增加了多少？"
+   },
+   "tanya": {
+    "id": "Berapa juta kiloliter alokasi biodiesel per tahun?",
+    "en": "How many million kilolitres of biodiesel are allocated each year?",
+    "zh": "每年生物柴油配额是多少百万千升？"
+   },
+   "inti": {
+    "id": "juta kiloliter alokasi tahun terakhir",
+    "en": "million kilolitres allocated in the latest year",
+    "zh": "最近一年配额（百万千升）"
+   },
+   "satuan": {
+    "id": "juta kl",
+    "en": "million kl",
+    "zh": "百万千升"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Alokasi, bukan realisasi. 2023 dan 2024 mandat B35, 2025 B40, 2026 B40 lalu B50 sejak Juli. Angka 2026 dari alokasi yang diumumkan; sebagian sumber berupa pemberitaan.",
+    "en": "Allocation, not actual use. B35 in 2023 and 2024, B40 in 2025, B40 then B50 from July 2026. The 2026 figure is the announced allocation; some sources are news reports."
+   },
+   "tautan": [
+    "/bioenergi"
+   ]
+  },
+  {
+   "id": "bik-keb-atap",
+   "grup": "kebijakan",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "plts_atap.json"
+   ],
+   "judul": {
+    "id": "Berapa kuota PLTS atap yang dibuka tiap tahun dan di mana?",
+    "en": "How much rooftop solar quota opens each year, and where?",
+    "zh": "每年各地区开放多少屋顶光伏配额？"
+   },
+   "tanya": {
+    "id": "Berapa MW kuota PLTS atap per regional PLN dari 2025 sampai 2034?",
+    "en": "How many MW of rooftop quota per PLN region from 2025 to 2034?",
+    "zh": "2025至2034年各PLN区域屋顶光伏配额是多少兆瓦？"
+   },
+   "inti": {
+    "id": "MW kuota PLTS atap 2025 sampai 2034",
+    "en": "MW of rooftop quota for 2025 to 2034",
+    "zh": "2025至2034年屋顶光伏配额兆瓦"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Tabel 2.6 RUPTL 2025-2034. Kuota, bukan kapasitas terpasang; realisasi dan sisa kuota tidak diterbitkan di sumber ini. Angka bisa berubah pada evaluasi tahunan.",
+    "en": "RUPTL 2025-2034 table 2.6. Quota, not installed capacity; actual and remaining quota are not published there. Figures can change at annual review."
+   },
+   "tautan": [
+    "/regulasi"
+   ]
+  },
+  {
+   "id": "bik-keb-peta-ruptl",
+   "grup": "wilayah",
+   "modul": "paket_buku_investor_kebijakan",
+   "bentuk": "peta",
+   "sumber": [
+    "ruptl.json"
+   ],
+   "judul": {
+    "id": "Di provinsi mana proyek terbarukan baru RUPTL akan dibangun?",
+    "en": "In which provinces will the new RUPTL renewables be built?",
+    "zh": "RUPTL新增可再生项目将建在哪些省份？"
+   },
+   "tanya": {
+    "id": "Berapa MW proyek terbarukan dan penyimpanan bernama direncanakan per provinsi?",
+    "en": "How many MW of named renewable and storage projects are planned per province?",
+    "zh": "各省规划的列名可再生与储能项目有多少兆瓦？"
+   },
+   "inti": {
+    "id": "MW proyek bernama ada di lima provinsi teratas",
+    "en": "of named-project MW is in the top five provinces",
+    "zh": "列名项目兆瓦位于前五个省份"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Hanya proyek bernama pada tabel rincian RUPTL 2025-2034 yang provinsinya terbaca; kuota dan proyek tersebar tidak ikut. Provinsi tanpa angka tampil belum terukur, bukan berarti tanpa rencana.",
+    "en": "Named projects in the RUPTL 2025-2034 detail tables with a readable province only; quota and dispersed items are excluded. Provinces without a figure show as not measured, which does not mean nothing is planned."
+   },
+   "tautan": [
+    "/proyek",
+    "/wilayah"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  }
+ ]
+}

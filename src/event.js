@@ -1,6 +1,6 @@
 // event.js: pendaftaran (RSVP) acara METI + pengaturan admin + peserta CSV. D1 hanya lewat hak.js (tabel event_atur, event_daftar).
 // F65-201..204 (migrasi 0038): tiket ber-QR, pencatatan hadir, penutupan acara, sertifikat dengan verifikasi publik, survei pasca acara, laporan.
-// Acara dikenali dari `slug` di public/data/kalender.json (bukan regulasi/tenggat); kuota dijaga rute DAN trigger (atomik).
+// Acara dikenali dari `slug` di public/data/kalender.json (bukan regulasi/tenggat) atau slug "u-..." event buatan anggota (event_usul.js); kuota dijaga rute DAN trigger (atomik).
 import * as hak from "./hak.js";
 import { bacaPotret, peringatSalt, bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
 
@@ -21,8 +21,10 @@ export const kontakTampil = (a) => (a && a.kontak_setuju === 1 && (a.kontak_nama
   ? { nama: a.kontak_nama ?? KONTAK_BAWAAN.nama, peran: a.kontak_peran ?? null, wa: a.kontak_wa ?? null, surel: a.kontak_surel ?? null }
   : KONTAK_BAWAAN);
 
-async function acara(env, req, slug) {
+// akun = yang bertanya: event buatan anggota hanya ada baginya bila tayang dan boleh ia lihat (selain itu null, rute menjawab 404).
+export async function acara(env, req, slug, akun) {
   if (!RE_SLUG.test(slug)) return null;
+  if (slug.startsWith("u-")) return (akun && (await hak.eventUsulLihat(env, akun, slug))?.[0]) ?? null;
   const k = await bacaPotret(env, req, "kalender");
   if (!k) throw new Galat("layanan");
   return (Array.isArray(k?.baris) ? k.baris : []).find((b) => b?.slug === slug && !["regulasi", "tenggat"].includes(b.jenis)) ?? null;
@@ -68,17 +70,22 @@ export const rute = {
   // Semua akun masuk: pengaturan tiap acara (publik: tanpa baris orang lain), jumlah terdaftar, dan pendaftaran milik sendiri.
   "GET /api/event": async (req, env, ctx, p) => {
     const akun = perlu(p);
-    const [atur, hitung, saya, hadir] = await Promise.all([
+    const [semua, hitungSemua, saya, hadir, usul, tautan] = await Promise.all([
       hak.baca(env, akun, "event_atur", {}), hak.eventHitung(env, akun),
-      hak.baca(env, akun, "event_daftar", { where: { akun_id: akun.id } }), hak.eventHadirSaya(env, akun),
+      hak.baca(env, akun, "event_daftar", { where: { akun_id: akun.id } }), hak.eventHadirSaya(env, akun), hak.eventUsulLihat(env, akun), hak.eventUsulTautan(env, akun),
     ]);
+    // Event buatan anggota yang bukan untuk akun ini tidak boleh terlihat keberadaannya, juga lewat pengaturan dan jumlah pendaftar.
+    const lihat = new Set((usul ?? []).map((x) => x.slug)), boleh = (id) => !id.startsWith("u-") || lihat.has(id);
+    const atur = semua.filter((a) => boleh(a.event_id)), hitung = Object.fromEntries(Object.entries(hitungSemua).filter(([id]) => boleh(id)));
     // hadir_pada dan URL verifikasi sertifikat (hadir + acara ditutup, sama dengan /tiket); selain itu null.
     const sert = async (d) => { const h = hadir[d.id]; return h?.ditutup && d.status === "terdaftar" ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", h)), req.url).href : null; };
+    // Acara berbayar: tautan rapat baru keluar sesudah lunas, sama seperti kode tiket.
+    for (const id of Object.keys(tautan)) { const tg = await hak.acaraTagihan(env, id, akun.id); if (tg && !tg.lunas) delete tautan[id]; }
     return json({
       atur: Object.fromEntries(atur.map((a) => [a.event_id, { ...tampilAtur(a), terdaftar: hitung[a.event_id] ?? 0 }])),
       terdaftar: hitung,
       saya: await Promise.all(saya.map(async (d) => ({ event_id: d.event_id, jumlah: d.jumlah, instansi: d.instansi, telepon: d.telepon, catatan: d.catatan, status: d.status, waktu: d.waktu,
-        hadir_pada: (d.status === "terdaftar" && hadir[d.id]?.hadir_pada) || null, sertifikat: await sert(d) }))),
+        hadir_pada: (d.status === "terdaftar" && hadir[d.id]?.hadir_pada) || null, sertifikat: await sert(d), tautan: tautan[d.event_id] ?? null }))),
       akun: { nama: akun.nama, surel: akun.surel },
     }, 200, PRIVAT);
   },
@@ -91,7 +98,7 @@ export const rute = {
     const jumlah = b.jumlah === undefined ? 1 : b.jumlah;
     if (!Number.isInteger(jumlah) || jumlah < 1 || jumlah > 20 || !teksOp(b.instansi, 120) || !teksOp(b.catatan, 500)
       || !(b.telepon == null || b.telepon === "" || (typeof b.telepon === "string" && RE_TEL.test(b.telepon.trim())))) return gagal("masukan_salah", 422);
-    const ac = await acara(env, req, id);
+    const ac = await acara(env, req, id, akun);
     if (!ac) return gagal("tidak_ditemukan");
     if (await lajuLewat(env, akun)) return gagal("laju_terlampaui");
     const atur = await cariAtur(env, akun, id);
@@ -127,7 +134,7 @@ export const rute = {
     const akun = perlu(p, ADM);
     const id = p.params.id;
     const b = await bacaBody(req, 4096);
-    if (!(await acara(env, req, id))) return gagal("tidak_ditemukan");
+    if (!(await acara(env, req, id, akun))) return gagal("tidak_ditemukan");
     const surel = bersih(b.kontak_surel), wa = bersih(b.kontak_wa), batas = bersih(b.batas);
     const kuota = b.kuota === null || b.kuota === undefined || b.kuota === "" ? null : b.kuota;
     if (typeof b.terbuka !== "boolean" || (kuota !== null && !(Number.isInteger(kuota) && kuota >= 1 && kuota <= 100000))
@@ -167,6 +174,9 @@ export const rute = {
     const d = await hak.eventTiketSaya(env, akun, p.params.id);
     if (d === null) return NONAKTIF();
     if (!d || d.status !== "terdaftar") return json({ terdaftar: false }, 200, PRIVAT);
+    // acara berbayar: kode tiket baru keluar sesudah lunas (0072; tabel belum ada = null = seperti acara gratis)
+    const tg = await hak.acaraTagihan(env, p.params.id, akun.id);
+    if (tg && !tg.lunas) return json({ terdaftar: false, belum_lunas: true }, 200, PRIVAT);
     const selesai = !!d.hadir_pada && !!d.ditutup;
     return json({
       terdaftar: true, jumlah: d.jumlah, kode: await tokenEvent(env, "tiket", d), hadir_pada: d.hadir_pada ?? null, ditutup: !!d.ditutup,
@@ -186,6 +196,8 @@ export const rute = {
     if (await lajuHadir(env, akun)) return gagal("laju_terlampaui");
     const d = await daftarDariToken(env, "tiket", b.kode.trim());
     if (!d || d.event_id !== id || d.status !== "terdaftar") return gagal("tidak_ditemukan");
+    const tg = await hak.acaraTagihan(env, id, d.akun_id);
+    if (tg && !tg.lunas) return json({ galat: "Pembayaran belum lunas.", kode: "belum_lunas" }, 409, PRIVAT);
     const r = await hak.eventHadirCatat(env, akun, d.id, id);
     if (r === null) return NONAKTIF();
     if (!r) return gagal("tidak_ditemukan");
@@ -197,7 +209,7 @@ export const rute = {
     const akun = perlu(p, ADM);
     const b = await bacaBody(req, 256);
     if (typeof b.tutup !== "boolean") return gagal("masukan_salah", 422);
-    if (!(await acara(env, req, p.params.id))) return gagal("tidak_ditemukan");
+    if (!(await acara(env, req, p.params.id, akun))) return gagal("tidak_ditemukan");
     if (await lajuLewat(env, akun)) return gagal("laju_terlampaui");
     const r = await hak.eventTutupAtur(env, akun, p.params.id, b.tutup);
     return r === null ? NONAKTIF() : json({ ditutup: r.ditutup }, 200, PRIVAT);
@@ -209,7 +221,8 @@ export const rute = {
     if ((await hak.sistem.catatLaju(env, "koreksi:sv|" + (await ipHash(env, req)), 3600)) > 120) return gagal("laju_terlampaui");
     const d = await daftarDariToken(env, "sert", p.params.token);
     if (!d || d.status !== "terdaftar" || !d.hadir_pada || !d.ditutup) return gagal("tidak_ditemukan");
-    const ac = await acara(env, req, d.event_id);
+    // token sudah cocok: event buatan anggota dibaca tanpa sesi, hanya judul dan tanggalnya
+    const ac = d.event_id.startsWith("u-") ? await hak.eventUsulSertifikat(env, d.event_id) : await acara(env, req, d.event_id);
     if (!ac) return gagal("tidak_ditemukan");
     return json({ acara: ac.judul, tanggal: ac.tanggal, nama: d.nama }, 200, PRIVAT);
   },

@@ -15,7 +15,7 @@ const hasil = [];
 const catat = (kelompok, nama, ok, info = "") => { hasil.push({kelompok, nama, ok, info}); if (!ok) console.log(`GAGAL ${kelompok} ${nama} ${info}`); };
 const ambil = (p, opsi = {}) => fetch(basis + p, {redirect: "manual", ...opsi});
 
-const PUBLIK_HALAMAN = new Set(["masuk", "aktivasi", "ganti-sandi", "langganan", "daftar", "404"]);
+const PUBLIK_HALAMAN = new Set(["masuk", "aktivasi", "ganti-sandi", "langganan", "daftar", "404", "index"]);
 const halaman = readdirSync(path.join(akar, "public")).filter(f => f.endsWith(".html")).map(f => f.slice(0, -5))
   .filter(n => !PUBLIK_HALAMAN.has(n)).map(n => n === "index" ? "/" : "/" + n);
 const rincian = ["/o/x", "/p/x", "/wilayah/11", "/program/psn", "/sistem/x", "/kawasan/x", "/teknologi/surya", "/topik?id=surya", "/pelacak?tek=bayu"];

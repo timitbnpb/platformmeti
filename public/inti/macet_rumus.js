@@ -42,3 +42,25 @@ export function hitungMacet(p, T) {
   const skor = bulat4(ada.reduce((a, n) => a + BOBOT_MACET[n] * k[n], 0) / ada.reduce((a, n) => a + BOBOT_MACET[n], 0));
   return { dinilai: true, skor, kelas: kelasSkor(skor), komponen: Object.fromEntries(KOMPONEN_MACET.map((n) => [n, k[n] == null ? null : bulat4(k[n])])) };
 }
+
+/** Uji balik (E-19): dari proyek yang kemudian ditunda atau dibatalkan, berapa yang masuk K skor tertinggi (K = jumlah proyek bermasalah),
+ *  dibanding pilihan acak dan aturan sederhana "tahun COD sudah lewat". Semua dinilai seolah masih 'rencana', tanpa tanggal bukti
+ *  (tanggal bukti dicatat sesudah status diketahui, jadi membocorkan jawaban).
+ *  baris = [{ id, buruk: bool, cod_target, risiko }]; T = tanggal potret. */
+export function ujiMacet(baris, T, minCukup = 10) {
+  const tahun = Number(String(T).slice(0, 4));
+  const nilai = baris.map((b) => ({
+    id: b.id, buruk: b.buruk,
+    skor: hitungMacet({ status: "rencana", cod_target: b.cod_target, tanggal_bukti: [], risiko: b.risiko }, T).skor,
+    lewat: (b.cod_target ?? []).some((c) => Number(c?.nilai ?? c) < tahun),
+  }));
+  const k = nilai.filter((b) => b.buruk).length, n = nilai.length;
+  const atas = nilai.filter((b) => b.skor != null).toSorted((a, b) => b.skor - a.skor || a.id.localeCompare(b.id)).slice(0, k);
+  const lewat = nilai.filter((b) => b.lewat);
+  const skor = { kena: atas.filter((b) => b.buruk).length, ditandai: atas.length };
+  const aturan = { kena: lewat.filter((b) => b.buruk).length, ditandai: lewat.length };
+  const acak = { kena: n ? (k * atas.length) / n : 0, ditandai: atas.length };
+  const tepat = (x) => (x.ditandai ? x.kena / x.ditandai : 0);
+  const burukTernilai = nilai.filter((b) => b.buruk && b.skor != null).length;
+  return { n, k, burukTernilai, skor, aturan, acak, vonis: burukTernilai < minCukup ? "data_kurang" : tepat(skor) > tepat(aturan) && tepat(skor) > tepat(acak) ? "lebih_baik" : "tidak_lebih_baik" };
+}

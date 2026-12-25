@@ -21,7 +21,7 @@ export const src = (id) => (B.bio?.sumber || []).find((s) => s.id === id) || nul
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "" }); };
 export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}, ${s.tahun}`) : ""; };
 /** Daftar sumber (id) sebagai butir "i" di kepala exhibit. */
-export const kakiSumber = (ids) => `<div class="bn-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="bn-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
+export const kakiSumber = (ids) => `<div class="jm-md-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="jm-md-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
 export const orgBaris = (id) => (B.org?.baris || []).find((b) => b.id === id) || null;
 export const orgNama = (id) => orgBaris(id)?.nama || id;
 export const orgLogo = (id) => { const l = orgBaris(id)?.logo; return typeof l === "string" && l.startsWith("/img/") ? l : ""; };

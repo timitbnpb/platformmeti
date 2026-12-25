@@ -160,7 +160,7 @@ button.brt-bb-r:hover .brt-bb-n{color:var(--accent)}
 
 /* peta berita: penuh lebar, panel mengambang yang bisa digeser */
 #ex-peta>.jm-ex-bd:empty{display:none}
-.brt-peta{position:relative;width:100%;height:max(480px,65vh);margin-top:16px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);overflow:hidden}
+.brt-peta{position:relative;width:100%;height:clamp(380px,48vh,480px);margin-top:16px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);overflow:hidden}
 @media (min-width:1000px){.brt-peta{height:max(560px,75vh)}}
 #r-peta{order:-1}
 .brt-peta>.brt-pm{position:absolute;inset:0}

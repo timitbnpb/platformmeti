@@ -2,6 +2,7 @@
  "catatan": "Berkas kurasi asumsi alat hitung /hitung. Sunting di sini lalu jalankan node scripts/pipa/hitung_asumsi.mjs. catatan (Indonesia) dan catatan_en (Inggris); hipotesis wajib beralasan.",
  "dikurasi_pada": "2026-12-25",
  "sumber": [
+    {"id": "s-ecb-eur", "judul": "European Central Bank via Frankfurter, 24 Des 2026", "penerbit": "European Central Bank", "tahun": 2026, "url": "https://frankfurter.dev/", "lisensi": "Publikasi terbuka; hanya angka dan atribusi"},
   {"id":"s-hipotesis","judul":"Hipotesis tim METI (alasan di tiap angka)","penerbit":"METI","tahun":2026,"url":"https://platformmeti.timitbnpb.workers.dev/","lisensi":"Karya sendiri"},
   {"id":"s-tdc","judul":"Technology Data for the Indonesian Power Sector 2024 (katalog teknologi, Maret 2024)","penerbit":"Kementerian ESDM (DJK), Danish Energy Agency, Ea Energy Analyses","tahun":2024,"url":"https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf","lisensi":"Publikasi terbuka; hanya angka dan atribusi"},
   {"id":"s-repo-biaya","judul":"biaya_bangun.json (kisaran pasar kalkulator platform)","penerbit":"METI","tahun":2026,"url":"https://platformmeti.timitbnpb.workers.dev/data/biaya_bangun.json","lisensi":"Karya sendiri"},
@@ -39,7 +40,7 @@
  ],
  "asumsi": {
   "kurs_rp_usd": {"kelompok":"umum","nilai":18423,"rendah":16000,"tinggi":19000,"satuan":"Rp/USD","sumber_id":"s-jisdor","tanggal":"2026-12-18","tingkat_bukti":"media","catatan":"JISDOR 18 Des 2026. Batas bawah 16.000 adalah kurs yang dipakai modul lama platform.","catatan_en":"JISDOR 18 Dec 2026. The low bound of 16,000 is the rate used by older platform modules."},
-  "kurs_rp_eur": {"kelompok":"umum","nilai":21000,"rendah":19000,"tinggi":23000,"satuan":"Rp/EUR","sumber_id":"s-hipotesis","tanggal":"2026-12-25","tingkat_bukti":"hipotesis","catatan":"Kurs euro diturunkan dari dolar dengan rasio sekitar 1,14; belum dicek ke BI.","catatan_en":"Euro rate derived from the dollar at about 1.14; not checked against BI."},
+  "kurs_rp_eur": {"kelompok": "umum", "nilai": 19710, "rendah": 19000, "tinggi": 23000, "satuan": "Rp/EUR", "sumber_id": "s-ecb-eur", "tanggal": "2026-12-24", "tingkat_bukti": "media", "catatan": "Kurs ECB 24 Des 2026 lewat Frankfurter.", "catatan_en": "ECB rate of 24 Dec 2026 via Frankfurter."},
   "pajak_ppn": {"kelompok":"umum","nilai":11,"rendah":11,"tinggi":12,"satuan":"%","sumber_id":"s-ppn","tanggal":"2025-01-01","tingkat_bukti":"media","catatan":"Tarif efektif barang dan jasa nonmewah; tarif undang-undang 12 persen.","catatan_en":"Effective rate for non-luxury goods; statutory rate is 12 percent."},
   "pajak_badan": {"kelompok":"umum","nilai":22,"rendah":11,"tinggi":22,"satuan":"%","sumber_id":"s-pph","tanggal":"2026-12-25","tingkat_bukti":"media","catatan":"Badan dengan omzet sampai Rp50 miliar mendapat potongan 50 persen atas bagian omzet Rp4,8 miliar.","catatan_en":"Companies with turnover up to IDR 50 billion get a 50 percent cut on the share tied to the first IDR 4.8 billion."},
   "pajak_umkm_final": {"kelompok":"umum","nilai":0.5,"rendah":0.5,"tinggi":0.5,"satuan":"% omzet","sumber_id":"s-pph","tanggal":"2026-12-25","tingkat_bukti":"media","catatan":"Hanya untuk wajib pajak yang memenuhi syarat PP 20/2026.","catatan_en":"Only for taxpayers eligible under GR 20/2026."},

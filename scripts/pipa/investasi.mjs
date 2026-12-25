@@ -69,8 +69,7 @@ export function bangun(D) {
     const dana = (D.pembiayaan.per_proyek[x.id] || []).length ? 'tercatat' : x.asal.includes('jetp-portfolio') ? 'jetp'
       : pl.some((p) => p.peran === 'pengembang') || x.pemilik?.org_id ? 'pengembang' : x.pemilik?.nama ? 'pemilik' : x.asal.includes('ruptl') ? 'ruptl' : 'tidak';
     const sumber = prov ? komponenRadar(x.tek, radar[prov].norma, null).sumber : null;
-    if (jarak != null) jarak = bulat(jarak, 6); // trigonometri dan pow berbeda di digit terakhir antar versi Node
-    const masuk = { status: x.status, izinProv: iz?.skor ?? null, risiko: rk?.skor ?? null, jarakKm: jarak, rasioHarga: bulat(m.rasioHarga, 6), sumber: sumber ?? null, dana };
+    const masuk = { status: x.status, izinProv: iz?.skor ?? null, risiko: rk?.skor ?? null, jarakKm: bulat(jarak, 6), rasioHarga: bulat(m.rasioHarga ?? null, 6), sumber: sumber ?? null, dana };
     const k = komponenSkor(masuk), s = skorKesiapan(k);
     const negara = negaraPemilik(x.pemilik, pelakuOrg);
     const cocok = m.capexUsd ? pendana.map((p) => ({ p, c: cocokPendana({ tek: x.tek, capexUsd: m.capexUsd, negara }, p) })).filter((q) => q.c)
@@ -99,11 +98,11 @@ export function bangun(D) {
       status_bobot: 'Hipotesis', bobot: BOBOT, min_komponen: MIN_KOMPONEN, ambang: AMBANG, batas_gardu_km: BATAS_GARDU_KM, rasio_harga: RASIO_HARGA, bukti_dana: BUKTI_DANA, band_tiket: BAND_TIKET, bobot_cocok: BOBOT_COCOK,
       kelas_ukuran: KELAS_UKURAN.map(([k, b]) => [k, b === Infinity ? null : b]),
       saringan: { status: STATUS_DIPAKAI, tek: TEK_DIPAKAI, mw_min: MW_MIN, tanpa_provinsi: semua.length - kandidat.length },
-      model: 'Model keuangan bawaan /model-keuangan: model bisnis IPP, harga patokan Perpres 112/2022 (tingkat menurut MW dan faktor lokasi), biaya dari biaya_bangun.json, tanpa utang, pajak 22 persen. Sel biaya yang kosong diisi titik tengah rentang bersumber dan ditandai.',
+      model: 'Model keuangan bawaan /model-keuangan: model bisnis IPP, harga patokan Perpres 112/2022 (tingkat menurut MW dan faktor lokasi), biaya dari katalog biaya bangun METI, tanpa utang, pajak 22 persen. Sel biaya yang kosong diisi titik tengah rentang bersumber dan ditandai.',
       celah: [
         'Proyek yang provinsinya tidak terverifikasi di sumbernya dikeluarkan: tanpa provinsi tidak ada faktor lokasi harga patokan, sumber daya, maupun skor izin.',
         'Penyimpanan, nuklir, dan sampah (WtE) tidak masuk: tidak ada dasar biaya dan harga patokan bersumber untuk model otomatis.',
-        'Bioenergi masuk daftar tanpa model keuangan: biaya operasi tidak tersedia di biaya_bangun.json.',
+        'Bioenergi masuk daftar tanpa model keuangan: biaya operasi tidak tersedia di katalog biaya bangun METI.',
         'Lokasi proyek berpresisi provinsi (titik pusat wilayah) tidak dipakai untuk jarak ke gardu; gardu OSM hanya terpanen di sebagian pulau.',
         'Pendana yang cocok adalah kecocokan teknologi, ukuran tiket tipikal, dan negara pemilik; bukan penawaran atau komitmen pendanaan.',
       ],
@@ -117,7 +116,7 @@ export function bangun(D) {
       { id: 'harga', judul: 'Harga patokan Perpres 112/2022', berkas: 'peluang.json', tanggal: D.peluang.dibangun_pada },
       { id: 'biaya', judul: 'Biaya bangun (IRENA, ESDM, proyek Indonesia)', berkas: 'biaya_bangun.json', tanggal: D.bangun.dibangun_pada },
       { id: 'gardu', judul: 'Gardu induk 150 kV ke atas (OpenStreetMap, ODbL)', berkas: 'geo/gardu.json', tanggal: D.gardu.meta.diperbarui },
-      { id: 'pendanaan', judul: 'Skema dan pemberi dana (pendanaan.json, pembiayaan_luar.json, pelaku_global.json)', berkas: 'pendanaan.json', tanggal: D.pendanaan.dibangun_pada },
+      { id: 'pendanaan', judul: 'Skema dan pemberi dana (data pendanaan, pembiayaan luar negeri, pelaku global)', berkas: 'pendanaan.json', tanggal: D.pendanaan.dibangun_pada },
     ],
     ringkas: { mw: Math.round(baris.reduce((a, b) => a + b.mw, 0)), dana_usd_miliar: bulat(baris.reduce((a, b) => a + (b.model.capex_usd_juta || 0), 0) / 1000, 1), skor_median: bulat(median(baris.map((b) => b.skor)), 1), bermodel: baris.filter((b) => !b.model.galat).length },
     pendana: pendana.filter((p) => dipakai.has(p.id)).map((p) => ({ id: p.id, nama: p.nama, jenis: p.jenis, sub: p.sub, negara: p.negara, tek: p.tek, tiket: p.tiket, url: p.url, org_id: p.org_id || null })),

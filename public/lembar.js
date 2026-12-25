@@ -1,17 +1,15 @@
-/* /lembar?j=<ref> (G45-1202; ALUR gelombang 4 §11): lembar fakta nasional, provinsi, dan teknologi dari /data/lembar_fakta.json.
+/* /data?tab=lembar&j=<ref> (G45-1202; ALUR gelombang 4 §11): lembar fakta nasional, provinsi, dan teknologi dari /data/lembar_fakta.json.
    Tanggal beku, tanda EST, blok "Kutip sebagai" (Indonesia atau Inggris), Salin teks, Cetak satu halaman. Tanpa unduhan (Q-09).
    Teks yang disalin = isi blok kutipan yang tampil (textContent), dan blok itu dibangun dari butir yang sama dengan kartu (inti/lembar_teks.js).
    INP: pilihan lembar dan bahasa kutipan berubah seketika; kartu digambar lewat nanti(). */
 import { t, ada, angka, tanggal, bahasaData } from "/i18n.js";
 import { esc, ikon, nanti, hantuHtml, galatHtml, kosongHtml } from "/inti/umum.js";
-import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml, pilihHtml, pasangAngkaLain } from "/inti/komponen.js";
 import { buktiHtml, estPil } from "/inti/bukti.js";
 import { butirLembar, teksSalin } from "/inti/lembar_teks.js";
 import { tombolPosterHtml } from "/inti/poster_hitung.js";
 
-await mulaiHalaman();
-const akar = document.getElementById("isi");
+const akar = document.getElementById("lbIsi");
 const S = { d: null, ref: new URLSearchParams(location.search).get("j") || "indonesia", kutip: bahasaData() };
 const URUT = ["nasional", "teknologi", "provinsi"];
 const namaL = (l, b = bahasaData()) => l.nama?.[b] ?? l.nama?.id ?? l.ref;
@@ -19,7 +17,7 @@ const amanUrl = (u) => (/^https:\/\//.test(u || "") || /^\/[^/]/.test(u || "") ?
 /* f untuk lembar_teks: kata kutipan memakai kunci berbahasa tetap (lb.kutip.<id|en>.*), tidak ikut bahasa antarmuka */
 const fUntuk = (b) => ({ angka, tanggal, satuan: (s, bh) => (ada(`lb.sat.${bh}.${s}`) ? t(`lb.sat.${bh}.${s}`) : s), kata: (k, p) => t(`lb.kutip.${b}.${k}`, p) });
 const lembar = () => S.d.lembar.find((l) => l.ref === S.ref);
-const alamat = (l) => `${location.origin}/lembar?j=${encodeURIComponent(l.ref)}`;
+const alamat = (l) => `${location.origin}/data?tab=lembar&j=${encodeURIComponent(l.ref)}`;
 
 const estHtml = (x) => estPil({ cara: x.cara, sumber: x.sumber, tanggal: x.tanggal });
 function kartuHtml(x) {
@@ -79,7 +77,7 @@ async function salin(tbl) {
 akar.addEventListener("change", (e) => {
   if (e.target.id !== "lbPilih") return;
   S.ref = e.target.value;
-  history.replaceState(null, "", "/lembar?j=" + encodeURIComponent(S.ref));
+  history.replaceState(null, "", "/data?tab=lembar&j=" + encodeURIComponent(S.ref));
   nanti(gambar);
 });
 akar.addEventListener("click", (e) => {
@@ -90,11 +88,13 @@ akar.addEventListener("click", (e) => {
   if (e.target.closest("#lbCetak")) print();
   else if (e.target.closest("[data-aksi=ulang]")) muat();
 });
-document.addEventListener("jm:bahasa", () => { if (S.d) nanti(rangka); });
 
 async function muat() {
   akar.innerHTML = hantuHtml(4);
   try { const r = await fetch("/data/lembar_fakta.json"); if (!r.ok) throw new Error("lembar"); S.d = await r.json(); } catch { akar.innerHTML = galatHtml("umum"); return; }
   nanti(rangka);
 }
-muat();
+export function pasang() {
+  document.addEventListener("jm:bahasa", () => { if (S.d) nanti(rangka); });
+  return muat();
+}

@@ -2,6 +2,7 @@
 // Digabung ke rute akun.js. D1 lewat hak.js; aturan siapa-boleh-siapa di hak (jagaSasaran).
 import * as hak from "./hak.js";
 import { hashSandi, cocokSandi } from "./sandi.js";
+import { perluTotp } from "./totp.js";
 import { bacaBody, Galat, gagal, json, perlu, PRIVAT, RE_EMAIL } from "./util.js";
 
 const ADM = ["admin", "super"];
@@ -9,6 +10,13 @@ const RE_ID = /^\d{1,12}$/;
 const SALAH = () => new Galat("masukan_salah", 422);
 // Tanpa huruf mirip (i l o I L O 0 1). 54 karakter; byte >= 216 dibuang agar rata. 20 karakter = 115 bit.
 const ABJAD = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789";
+
+// Tindakan paling berisiko (kelola akun, kredensial, cabut sesi): admin/super wajib sudah mengaktifkan TOTP.
+export async function pengelola(env, p) {
+  const akun = perlu(p, ADM);
+  if (await perluTotp(env, akun)) throw new hak.Galat("totp_wajib", 403);
+  return akun;
+}
 
 export function sandiAcak(n = 20) {
   let s = "";
@@ -34,7 +42,7 @@ const id = (p) => { if (!RE_ID.test(p.params.id)) throw new Galat("tidak_ditemuk
 export const rute = {
   // Sandi hanya ada di jawaban ini (no-store); D1 menyimpan hash.
   "POST /api/admin/akun/:id/sandi-sementara": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const alasan = periksaAlasan((await bacaBody(req, 2048)).alasan);
     await hak.akunSasaranKelola(env, akun, id(p));
     await batasKelola(env, akun);
@@ -44,7 +52,7 @@ export const rute = {
   },
 
   "PUT /api/admin/akun/:id/surel": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const b = await bacaBody(req, 2048);
     const surel = surelSah(b.surel), alasan = periksaAlasan(b.alasan);
     await batasKelola(env, akun);
@@ -53,7 +61,7 @@ export const rute = {
   },
 
   "POST /api/admin/akun/:id/matikan-dua-langkah": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const alasan = periksaAlasan((await bacaBody(req, 2048)).alasan);
     await batasKelola(env, akun);
     return (await hak.akunMatikanTotp(env, akun, id(p), alasan)) ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
@@ -82,7 +90,7 @@ export const rute = {
   },
 
   "POST /api/admin/ganti-surel/:id": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const b = await bacaBody(req, 2048);
     if (!["setuju", "tolak"].includes(b.aksi)) throw SALAH();
     const catatan = b.aksi === "tolak" || b.catatan ? periksaAlasan(b.catatan) : null;
@@ -93,7 +101,7 @@ export const rute = {
   // ---------------- usul alamat surel METI atas nama anggota ----------------
   // {akun_ids: [..]} atau {butir: [{akun_id, nama?}]}, alasan?, pratinjau? (hanya saran, tidak menyimpan)
   "POST /api/admin/surel-usul": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = await pengelola(env, p);
     const b = await bacaBody(req, 8192);
     const butir = Array.isArray(b.butir) ? b.butir : Array.isArray(b.akun_ids) ? b.akun_ids.map((akun_id) => ({ akun_id })) : null;
     if (!butir || butir.some((x) => !x || typeof x !== "object" || (x.nama != null && typeof x.nama !== "string"))) throw SALAH();

@@ -39,13 +39,14 @@ export const pilTek = (kode) => {
 /* Pil teknologi sebagai tautan ke /teknologi/<kode> (hanya di sel/baris yang tidak berada di dalam <a> lain) */
 export const pilTekTaut = (kode) => (kode && TEK_ADA.has(kode) ? `<a class="jm-pil-taut" href="${esc(rumahTek(kode))}">${pilTek(kode)}</a>` : pilTek(kode));
 
-/* Pil status proyek dengan ikon (rencana, konstruksi, beroperasi, dibatalkan, tidak-diketahui) */
+/* Pil status proyek dengan ikon (rencana, konstruksi, beroperasi, ditunda, dibatalkan, tidak-diketahui) */
 const IK_ST = {
   rencana: '<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/>',
   izin: '<path d="M6 3h9l4 4v14H6zM15 3v4h4M9 13l2 2 4-4"/>',
   pendanaan: '<circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5V8M12 16v1.5"/>',
   konstruksi: '<path d="M4 21h16M7 21V9M7 9l11-5M18 4v6M18 10v2"/><path d="M7 14h4"/>',
   beroperasi: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+  ditunda: '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',
   dibatalkan: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>',
   "tidak-diketahui": '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/>',
 };

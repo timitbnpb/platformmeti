@@ -124,7 +124,7 @@ export function bangun() {
     },
     ruptl: {
       sumber_id: 'ruptl',
-      catatan: L('Angka RUPTL dibaca dari ruptl.json (skenario RE Base); jadwal proyek besar sering bergeser.', 'RUPTL figures are read from ruptl.json (RE Base scenario); schedules of large projects often slip.'),
+      catatan: L('Angka RUPTL dibaca dari data RUPTL METI (skenario RE Base); jadwal proyek besar sering bergeser.', 'RUPTL figures are read from METI RUPTL data (RE Base scenario); schedules of large projects often slip.'),
     },
     biaya: {
       asumsi: { wacc_persen: [6, 8, 10, 12], umur_tahun: 40, opex_persen: [2, 2.5], label: 'Hipotesis',
@@ -155,7 +155,7 @@ export function bangun() {
       ],
     },
     celah: [
-      'Potensi per DAS (MW per daerah aliran sungai) tidak ditemukan dalam sumber terbuka; yang tersedia: potensi per provinsi (topik hidro) dan 44 sub-DAS tempat PLTA berdiri beserta skor kerentanan air (air_energi.json), bukan potensi yang belum dibangun.',
+      'Potensi per DAS (MW per daerah aliran sungai) tidak ditemukan dalam sumber terbuka; yang tersedia: potensi per provinsi (topik hidro) dan 44 sub-DAS tempat PLTA berdiri beserta skor kerentanan air (data air dan energi), bukan potensi yang belum dibangun.',
       'Daftar lengkap bendungan PUPR yang dapat diberi PLTA beserta kapasitas per bendungan tidak ditemukan; yang ada hanya angka agregat (925 MW di 73 bendungan, 250,51 MW di 35 bendungan RUPTL) dan 10 bendungan prioritas KPBU tanpa MW, kecuali Leuwikeris 7,4 MW.',
       'Pemasok turbin dan generator per unit belum terverifikasi: Voith, Andritz, GE Vernova, Toshiba, Harbin, Dongfang, Litostroj, Gilkes, dan Cink terdaftar sebagai pemasok hidro di basis, tetapi pesanan unit untuk proyek Indonesia belum ditemukan; paket elektromekanis Upper Cisokan belum ditemukan.',
       'Jadwal COD Upper Cisokan berbeda antar sumber (2027, 2028, 2030) dan tidak ada pernyataan PLN bertanggal yang membenarkan satu tahun.',

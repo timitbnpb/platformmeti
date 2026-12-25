@@ -2,10 +2,10 @@
 import { mwProyek } from "/inti/mw.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { nanti, esc, hantuHtml, ikon } from "/inti/umum.js";
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, namaBulan } from "/i18n.js";
 import { pasangBagi, IKON_BAGI } from "/insight_bagi.js";
 import { kolom, batang, dumbbell, garis } from "/grafik.js";
-import { pilihHtml } from "/inti/komponen.js";
+import { pilihHtml, tabTautan } from "/inti/komponen.js";
 import { muatData, sumberLipat, pil, num, saatBahasa } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
@@ -203,7 +203,7 @@ function cKarbon() {
   const a = B[B.length - 1], tot = jumlah(B.map((r) => r.volume_tco2e));
   return {
     id: "karbon", topik: "karbon", bobot: 65, est: true,
-    judul: t("ins.kar.j", { v: num(a.volume_tco2e), bulan: a.periode, ytd: num(a.volume_ytd_tco2e), nilai: num(a.nilai_idr / 1e6) }),
+    judul: t("ins.kar.j", { v: num(a.volume_tco2e), bulan: `${namaBulan(a.periode + "-01", "panjang")} ${a.periode.slice(0, 4)}`, ytd: num(a.volume_ytd_tco2e), nilai: num(a.nilai_idr / 1e6) }),
     nilai: num(a.volume_tco2e), satuan: "tCO2e",
     penyebut: t("ins.kar.bulan", { n: B.length, tot: num(tot) }),
     chart: () => kolom(B.map((r) => ({ label: blnPendek(r.periode), v: r.volume_tco2e })), { rata: Math.round(tot / B.length), teksRata: t("ins.g.rata", { v: num(tot / B.length) }), label: t("ins.kar.chart") }),
@@ -406,9 +406,9 @@ const gambarTren = () => { const k = TREN.map((f) => f()).filter(Boolean); pasan
 
 function isiFilter() {
   const tek = [...new Set(proyek().map((p) => p.teknologi).filter(namaTek))].sort((a, b) => namaTek(a).localeCompare(namaTek(b)));
-  const pv = [...new Set(proyek().map(prov).filter(Boolean))].sort(), semua = ["", t("rt.semua")];
+  const pv = [...new Set(proyek().map(prov).filter(Boolean))].sort();
   $("saring-urut").innerHTML = pilihHtml({ id: "urut", ikon: "status", label: t("ins.urut"), nilai: urut, opsi: [["penting", t("ins.urut.penting")], ["topik", t("ins.urut.topik")]] });
-  $("saring-tren").innerHTML = pilihHtml({ id: "f-tek", ikon: "jenis", label: t("ins.f_tek"), nilai: fTek, opsi: [semua, ...tek.map((k) => [k, namaTek(k), "tek:" + k])] }) + pilihHtml({ id: "f-prov", ikon: "wilayah", label: t("ins.f_prov"), nilai: fProv, opsi: [semua, ...pv.map((v) => [v, v])] });
+  $("saring-tren").innerHTML = pilihHtml({ id: "f-tek", ikon: "jenis", label: t("ins.f_tek"), nilai: fTek, opsi: [["", t("ins.f_tek")], ...tek.map((k) => [k, namaTek(k), "tek:" + k])] }) + pilihHtml({ id: "f-prov", ikon: "wilayah", label: t("ins.f_prov"), nilai: fProv, opsi: [["", t("ins.f_prov")], ...pv.map((v) => [v, v])] });
   $("urut").addEventListener("change", (e) => { urut = e.target.value; nanti(gambarTemuan); });
   $("f-tek").addEventListener("change", (e) => { fTek = e.target.value; nanti(gambarTren); });
   $("f-prov").addEventListener("change", (e) => { fProv = e.target.value; nanti(gambarTren); });
@@ -424,10 +424,12 @@ function sorotHash() {
   setTimeout(() => a.classList.remove("jm-ins-sorot"), 3000);
 }
 
-/* Temuan, Tren (#tren) dan Ringkasan eksekutif (#ringkasan, modul ringkasan.js dimuat malas) adalah tampilan terpisah, dipilih lewat subnav Insight. */
+/* Temuan, Tren (#tren) dan Ringkasan eksekutif (#ringkasan, modul ringkasan.js dimuat malas) adalah tampilan terpisah, dipilih lewat tab di kepala halaman. */
+const TAMPIL = [["", "kajian", "nav.sub.ringkasan"], ["tren", "linimasa", "nav.sub.tren"], ["ringkasan", "ringkasan", "ins.tab.ringkasan"]];
 let eksekutif = false;
 function bagian() {
   const h = decodeURIComponent(location.hash.slice(1));
+  $("insTab").innerHTML = tabTautan(TAMPIL.map(([k, ik, l]) => ({ href: "/insight#" + k, ikon: ik, label: t(l), aktif: k === (h === "tren" || h === "ringkasan" ? h : "") })));
   $("pnRingkasan").hidden = h !== "ringkasan"; $("pnTemuan").hidden = h === "ringkasan";
   if (h === "ringkasan" && !eksekutif) { eksekutif = true; import("/ringkasan.js"); }
   const kartu = h.startsWith("ins-") ? document.getElementById(h) : null;

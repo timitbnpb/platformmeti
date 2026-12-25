@@ -10,7 +10,7 @@ export function bagianImporKritis() {
   const kartu = K.map(([hs, ik]) => {
     const S = seriHS(hs).impor, ths = Object.keys(S).map(Number).sort(), th = ths.at(-1); if (!th) return "";
     const v = S[th], p = S[th - 1], top = (v.mitra || [])[0];
-    return `<div class="rg3-kartu bev-ubin"><span class="jm-kh-lbl">${esc(t("bev.hs." + hs))}</span><p class="bev-angka"><b>${esc(juta(v.usd, v.usd < 1e7 ? 2 : 1))}</b><span>${esc(t("bev.ex.u"))}</span></p>${p ? `<span class="rg3-ab">${pilUbah(((v.usd - p.usd) / Math.max(1, p.usd)) * 100)}<small class="rg3-catat">${esc(t("bev.tahun", { th }))}</small></span>` : ""}${top ? `<span class="rg3-neg">${bendera(top.iso, 18)}<small>${esc(t("bev.im.top", { n: namaNegara(top.iso) }))}</small></span>` : ""}${bukti("resmi", { sumber: "UN Comtrade", tanggal: X.be?.dibangun_pada })}</div>`;
+    return `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(t("bev.hs." + hs))}</span><p class="bev-angka"><b>${esc(juta(v.usd, v.usd < 1e7 ? 2 : 1))}</b><span>${esc(t("bev.ex.u"))}</span></p>${p ? `<span class="rg3-ab">${pilUbah(((v.usd - p.usd) / Math.max(1, p.usd)) * 100)}<small class="rg3-catat">${esc(t("bev.tahun", { th }))}</small></span>` : ""}${top ? `<span class="rg3-neg">${bendera(top.iso, 18)}<small>${esc(t("bev.im.top", { n: namaNegara(top.iso) }))}</small></span>` : ""}${bukti("resmi", { sumber: "UN Comtrade", tanggal: X.be?.dibangun_pada })}</div>`;
   }).filter(Boolean);
   if (!kartu.length) return "";
   return ex({ id: "bev-tambang-impor", ikon: "kapal", topik: t("bev.ey.impor"), judulHtml: esc(t("bev.j.impor")), subHtml: esc(t("bev.s.impor")), isiHtml: `<div class="rg3-kisi">${kartu.join("")}</div>${catatan("bev.n.impor")}` });
@@ -73,7 +73,7 @@ export function bagianPenjualan() {
     { l: t("bev.pj.motor", { th: motor.at(-1).tahun }), v: num(motor.at(-1).unit), s: t("bev.pj.unit"), b: buktiBe(motor.at(-1)) },
   ];
   return ex({ id: "bev-kendaraan-jual", ikon: "grafik", topik: t("bev.ey.jual"), judulHtml: esc(t("bev.j.jual", { th: bev25.tahun, n: num(bev25.unit) })), subHtml: esc(t("bev.s.jual")),
-    isiHtml: `<div class="rg3-kisi">${ubin.map((u) => `<div class="rg3-kartu bev-ubin"><span class="jm-kh-lbl">${esc(u.l)}</span><p class="bev-angka"><b>${esc(u.v)}</b><span>${esc(u.s)}</span></p><span class="rg3-ab">${u.b}</span></div>`).join("")}</div>
+    isiHtml: `<div class="rg3-kisi">${ubin.map((u) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(u.l)}</span><p class="bev-angka"><b>${esc(u.v)}</b><span>${esc(u.s)}</span></p><span class="rg3-ab">${u.b}</span></div>`).join("")}</div>
 <h3 class="rg3-sub">${esc(t("bev.pj.mobil"))}</h3>${legendaHtml([{ kelas: "rg3-s-dunia", label: t("bev.pj.s.bev") }, { kelas: "rg3-s-banding", label: t("bev.pj.s.lain") }])}<div id="bev-kendaraan-jg" class="ih-bagan"></div>
 <h3 class="rg3-sub">${esc(t("bev.pj.motor_j"))}</h3><div id="bev-kendaraan-jm" class="ih-bagan"></div>${catatan("bev.n.jual", { n: num(tot?.unit || 0) })}`, kakiHtml: `<span class="bev-sumber">${sumberHtmlBe([...P.bev, ...P.motor, ...P.elektrifikasi].map((r) => r.sumber_id))}</span>` });
 }
@@ -101,7 +101,7 @@ export function bagianSpklu() {
   const std = P.konektor.map((k) => chip("rg3-w" + (k.arus === "AC" ? 4 : k.k === "ccs2" ? 3 : 1), ikon(k.arus === "AC" ? "petir" : "tek-listrik", 14), L(k.label))).join("");
   return [
     ex({ id: "bev-pengisian-ubin", ikon: "lokasi", topik: t("bev.ey.spklu"), judulHtml: esc(t("bev.j.spklu", { n: num(titik?.jumlah || 0) })), subHtml: esc(t("bev.s.spklu")),
-      isiHtml: `<div class="rg3-kisi">${ubin.map((u) => `<div class="rg3-kartu bev-ubin"><span class="jm-kh-lbl">${esc(u.l)}</span><p class="bev-angka"><b>${esc(u.v)}</b><span>${esc(u.s)}</span></p><span class="rg3-ab">${u.b}</span></div>`).join("")}</div><p class="jm-bantu ih-catatan">${esc(L(P.spbklu_catatan))}</p>` }),
+      isiHtml: `<div class="rg3-kisi">${ubin.map((u) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(u.l)}</span><p class="bev-angka"><b>${esc(u.v)}</b><span>${esc(u.s)}</span></p><span class="rg3-ab">${u.b}</span></div>`).join("")}</div><p class="jm-bantu ih-catatan">${esc(L(P.spbklu_catatan))}</p>` }),
     ex({ id: "bev-pengisian-prov", ikon: "wilayah", topik: t("bev.ey.sprov"), judulHtml: esc(t("bev.j.sprov")), subHtml: esc(t("bev.s.sprov", { th: A.spklu.provinsi.periode })), isiHtml: `<div id="bev-pengisian-pv" class="ih-bagan"></div><h3 class="rg3-sub">${esc(t("bev.sp.pulau"))}</h3><div id="bev-pengisian-pl" class="ih-bagan"></div>${catatan("bev.n.sprov")}<p class="jm-bantu ih-catatan">${esc(L(A.spklu.tidak_terbaca))}</p>`, kakiHtml: sumberBerkas({ sumber: Object.entries(A.sumber || {}).filter(([k]) => k.startsWith("spklu")).map(([k, v]) => ({ ...v, id: k, penerbit: v.penerbit, judul: v.judul, url: v.url })) }) }),
     ex({ id: "bev-pengisian-std", ikon: "tek-listrik", topik: t("bev.ey.std"), judulHtml: esc(t("bev.j.std")), subHtml: esc(t("bev.s.std")), isiHtml: `<div class="rg3-chips">${std}</div>${catatan("bev.n.std")}<span class="rg3-ab">${tautSumber("s-konektor")}</span>` }),
   ].join("");

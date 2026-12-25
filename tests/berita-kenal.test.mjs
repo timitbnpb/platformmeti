@@ -69,3 +69,12 @@ test('proyek: alias lokasi + teknologi; ambigu tidak dicocokkan', () => {
   assert.deepEqual(perkaya('Mataloko macet', '', ctx).proyek_ids, []); // tanpa kata teknologi
   assert.deepEqual(perkaya('PLTS Karangkates beroperasi', '', ctx).proyek_ids, ['p3']); // teknologi membedakan
 });
+
+test('nama wilayah yang bertumpuk dibaca sekali, terpanjang lebih dulu', () => {
+  const w = (t) => wilayahDari(t).map((x) => x.kab || x.prov);
+  assert.deepEqual(w('Evaluasi tapak PLTN Bangka Barat'), ['Bangka Barat']);
+  assert.deepEqual(w('Bangka Belitung dan Kalbar jadi lokasi PLTN'), ['Kepulauan Bangka Belitung', 'Kalimantan Barat']);
+  assert.deepEqual(w('PLTS 5 kWp di Papua Barat'), ['Papua Barat']);
+  assert.deepEqual(w('Porsi batu bara ke gas; PLTA Batang Toru siap'), []);
+  assert.deepEqual(w('PLTS di Kabupaten Batu Bara'), ['Batu Bara']);
+});

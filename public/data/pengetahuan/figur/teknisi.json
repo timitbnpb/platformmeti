@@ -1,0 +1,348 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "tk-iradiasi",
+  "tk-baterai-jam",
+  "tk-biaya-rawat",
+  "tk-tkdn-alat",
+  "tk-diesel-beban",
+  "tk-simpanan-sistem",
+  "daerah-saidi",
+  "inv-tkdn-habis",
+  "pltd-pangsa",
+  "kt-lsp-peran",
+  "faktor-kapasitas"
+ ],
+ "poin": {
+  "performance-ratio": "tk-iradiasi",
+  "cadangan-vs-peak-shaving": "tk-baterai-jam",
+  "depth-of-discharge": "tk-baterai-jam",
+  "suku-cadang": "tk-biaya-rawat",
+  "hibrida-genset": "tk-diesel-beban",
+  "ats": "daerah-saidi",
+  "kimia-baterai": "tk-baterai-jam",
+  "mikrogrid-desa": "pltd-pangsa"
+ },
+ "diagram": [
+  {
+   "id": "pasang-plts-atap",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Alur memasang PLTS atap",
+    "en": "Rooftop solar installation flow",
+    "zh": "屋顶光伏安装流程"
+   },
+   "ringkas": {
+    "id": "Dari permohonan sampai serah terima.",
+    "en": "From application to handover.",
+    "zh": "从申请到交付。"
+   },
+   "isi": [
+    {
+     "ikon": "cari2",
+     "judul": {
+      "id": "Survei atap dan beban",
+      "en": "Survey roof and load",
+      "zh": "勘察屋顶与负载"
+     },
+     "ket": {
+      "id": "Catat arah, bayangan, struktur, dan pemakaian listrik.",
+      "en": "Record orientation, shading, structure and electricity use.",
+      "zh": "记录朝向、遮挡、结构和用电。"
+     }
+    },
+    {
+     "ikon": "unggah",
+     "judul": {
+      "id": "Ajukan permohonan",
+      "en": "Apply",
+      "zh": "提交申请"
+     },
+     "ket": {
+      "id": "Ajukan ke pemegang jaringan dan cek kuota serta kewajiban SLO.",
+      "en": "Apply to the grid operator and check the quota and SLO duty.",
+      "zh": "向电网方申请，核实配额与运行适用证书要求。"
+     }
+    },
+    {
+     "ikon": "panel-surya",
+     "judul": {
+      "id": "Pasang",
+      "en": "Install",
+      "zh": "安装"
+     },
+     "ket": {
+      "id": "Ikuti SNI 0225:2020, pakai pelindung jatuh, dan konektor satu merek.",
+      "en": "Follow SNI 0225:2020, use fall protection and matched connectors.",
+      "zh": "遵循SNI 0225:2020，使用防坠保护和同品牌接头。"
+     }
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Komisioning",
+      "en": "Commissioning",
+      "zh": "调试"
+     },
+     "ket": {
+      "id": "Uji isolasi, pembumian, anti-islanding, dan sinkronisasi.",
+      "en": "Test insulation, earthing, anti-islanding and synchronisation.",
+      "zh": "测试绝缘、接地、防孤岛和并网同步。"
+     }
+    },
+    {
+     "ikon": "buku",
+     "judul": {
+      "id": "Serah dokumen",
+      "en": "Hand over documents",
+      "zh": "移交文件"
+     },
+     "ket": {
+      "id": "Diagram satu garis as built, manual, nomor darurat, dan cara mematikan.",
+      "en": "As built single line diagram, manuals, emergency numbers and shutdown steps.",
+      "zh": "竣工单线图、手册、应急电话和停机步骤。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024",
+     "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+     "tanggal": "2024-01"
+    },
+    {
+     "nama": "NREL, praktik terbaik operasi dan perawatan PV",
+     "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+     "tanggal": "2018-12"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "siklus-rawat-plts",
+   "jenis": "siklus",
+   "judul": {
+    "id": "Putaran perawatan PLTS",
+    "en": "The solar maintenance loop",
+    "zh": "光伏运维循环"
+   },
+   "ringkas": {
+    "id": "Pantau, periksa, perbaiki, lalu catat.",
+    "en": "Monitor, inspect, fix, then record.",
+    "zh": "监测、检查、修复、记录。"
+   },
+   "isi": [
+    {
+     "ikon": "sistem-listrik",
+     "judul": {
+      "id": "Pantau",
+      "en": "Monitor",
+      "zh": "监测"
+     },
+     "ket": {
+      "id": "Alarm komunikasi putus, gangguan inverter, dan produksi turun.",
+      "en": "Alarms for lost communication, inverter faults and output drops.",
+      "zh": "对通信中断、逆变器故障和发电下降设告警。"
+     }
+    },
+    {
+     "ikon": "cari2",
+     "judul": {
+      "id": "Periksa",
+      "en": "Inspect",
+      "zh": "检查"
+     },
+     "ket": {
+      "id": "Visual, termal, isolasi, pembumian, bayangan, dan karat.",
+      "en": "Visual, thermal, insulation, earthing, shading and corrosion.",
+      "zh": "外观、热成像、绝缘、接地、遮挡和腐蚀。"
+     }
+    },
+    {
+     "ikon": "kunci",
+     "judul": {
+      "id": "Amankan lalu perbaiki",
+      "en": "Lock out, then repair",
+      "zh": "上锁后维修"
+     },
+     "ket": {
+      "id": "Matikan PV, baterai, dan AC, kunci, lalu uji tidak bertegangan.",
+      "en": "Switch off PV, battery and AC, lock, then verify zero voltage.",
+      "zh": "断开光伏、电池和交流，上锁后验电。"
+     }
+    },
+    {
+     "ikon": "buku",
+     "judul": {
+      "id": "Catat dan hitung PR",
+      "en": "Record and compute PR",
+      "zh": "记录并计算PR"
+     },
+     "ket": {
+      "id": "Catat tindakan dan hitung Performance Ratio tiap bulan dengan cara sama.",
+      "en": "Log actions and compute Performance Ratio monthly the same way.",
+      "zh": "记录处置，按同一方法每月计算性能比。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "NREL, praktik terbaik operasi dan perawatan PV",
+     "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+     "tanggal": "2018-12"
+    },
+    {
+     "nama": "IEA PVPS, pedoman operasi dan perawatan",
+     "url": "https://iea-pvps.org/wp-content/uploads/2022/11/IEA-PVPS-Report-T13-25-2022-OandM-Guidelines.pdf",
+     "tanggal": "2022"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "jalur-limbah-baterai",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Baterai dan komponen bekas",
+    "en": "Used batteries and components",
+    "zh": "废旧电池与部件"
+   },
+   "ringkas": {
+    "id": "Jangan dibuang ke tempat sampah; ikuti jalur limbah B3.",
+    "en": "Never bin them; follow the hazardous waste route.",
+    "zh": "切勿丢弃；按危险废物流程处理。"
+   },
+   "isi": [
+    {
+     "ikon": "peringatan",
+     "judul": {
+      "id": "Pisahkan",
+      "en": "Separate",
+      "zh": "隔离"
+     },
+     "ket": {
+      "id": "Baterai rusak atau menggelembung ditaruh di wadah aman, terminal diisolasi.",
+      "en": "Put damaged or swollen batteries in a safe container and insulate terminals.",
+      "zh": "破损或鼓包电池放入安全容器，端子绝缘。"
+     }
+    },
+    {
+     "ikon": "gedung",
+     "judul": {
+      "id": "Simpan di TPS",
+      "en": "Store properly",
+      "zh": "规范暂存"
+     },
+     "ket": {
+      "id": "Tempat beratap, berventilasi, lantai kedap, bebas banjir, dan berlabel B3.",
+      "en": "Roofed, ventilated, sealed floor, flood free and labelled as hazardous.",
+      "zh": "有顶、通风、地面防渗、无水淹并贴危废标识。"
+     }
+    },
+    {
+     "ikon": "kapal",
+     "judul": {
+      "id": "Serahkan ke pengangkut berizin",
+      "en": "Use a licensed carrier",
+      "zh": "交持证运输方"
+     },
+     "ket": {
+      "id": "Wajib pengangkut berizin dengan manifes elektronik Festronik.",
+      "en": "A licensed carrier with the Festronik e-manifest is mandatory.",
+      "zh": "须由持证运输方承运并使用Festronik电子联单。"
+     }
+    },
+    {
+     "ikon": "unggah",
+     "judul": {
+      "id": "Lapor",
+      "en": "Report",
+      "zh": "申报"
+     },
+     "ket": {
+      "id": "Susun neraca limbah dan lapor elektronik paling sedikit sekali per 6 bulan.",
+      "en": "Keep a waste balance and report electronically at least every 6 months.",
+      "zh": "编制废物台账，至少每6个月电子申报一次。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "PermenLHK 6/2021",
+     "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+     "tanggal": "2021-04-01"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "cuci-atau-tunggu",
+   "jenis": "banding",
+   "judul": {
+    "id": "Cuci panel: kapan perlu",
+    "en": "Panel washing: when",
+    "zh": "何时清洗组件"
+   },
+   "ringkas": {
+    "id": "Frekuensi ditentukan lokasi, bukan angka tetap.",
+    "en": "Frequency depends on the site, not a fixed number.",
+    "zh": "频率取决于场地，而非固定值。"
+   },
+   "isi": [
+    {
+     "ikon": "air-energi",
+     "judul": {
+      "id": "Sering hujan",
+      "en": "Frequent rain",
+      "zh": "降雨频繁"
+     },
+     "ket": {
+      "id": "Hujan bisa cukup membersihkan. Pantau produksi sebelum membayar cuci.",
+      "en": "Rain may clean enough. Watch output before paying for washing.",
+      "zh": "雨水可能足以清洁，付费清洗前先看发电量。"
+     }
+    },
+    {
+     "ikon": "industri",
+     "judul": {
+      "id": "Berdebu atau dekat pantai",
+      "en": "Dusty or coastal",
+      "zh": "多尘或沿海"
+     },
+     "ket": {
+      "id": "Ukur penurunan produksi; cuci bila kWh yang kembali lebih bernilai dari biayanya.",
+      "en": "Measure the drop; wash when recovered kWh is worth more than the cost.",
+      "zh": "测量下降幅度，挽回电量价值高于成本时清洗。"
+     }
+    },
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "Cara aman",
+      "en": "Safe method",
+      "zh": "安全方法"
+     },
+     "ket": {
+      "id": "Air demineral, tidak menginjak modul, tidak menyiram kaca panas, pakai pelindung jatuh.",
+      "en": "Demineralised water, no stepping on modules, no cold water on hot glass, fall protection.",
+      "zh": "用软化水，勿踩组件，勿向热玻璃泼冷水，做好防坠。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "NREL, praktik terbaik operasi dan perawatan PV",
+     "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+     "tanggal": "2018-12"
+    },
+    {
+     "nama": "IEA PVPS, pedoman operasi dan perawatan",
+     "url": "https://iea-pvps.org/wp-content/uploads/2022/11/IEA-PVPS-Report-T13-25-2022-OandM-Guidelines.pdf",
+     "tanggal": "2022"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

@@ -6,17 +6,19 @@ import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita } from "/i
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml, unduhRegHtml, bagikanHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { namaMedia, logoLokal } from "/inti/nama_media.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { volumeSvg, batangMendatar, jumlahJendela } from "/berita_grafik.js";
 import { muat, label, urlAman, norm, namaRegulasi } from "/publik.js";
 import { IKON_TEK as IKT, pilTek } from "/inti/ikon_tek.js";
-import { LOGO_ORG } from "/beranda_data.js";
+import { LOGO_ORG } from "/inti/logo_org.js";
 import { petaHtml, pasangPeta, agregat } from "/berita_peta.js";
 import { gambarAnalisis } from "/berita_analisis.js";
 import { rekapHarian } from "/berita_kamus.js";
 import { beritaRelevan } from "/inti/berita_saring.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
+import { tombolDiskusiHtml, isiHitung, bukaDiskusi } from "/inti/diskusi.js";
 
-const LANJUT = 15; // kartu per halaman (3 baris x 5)
+const LANJUT = perLayar(15) < 15 ? 6 : 15; // kartu per halaman (3 baris x 5; ponsel 6)
 const HARI = 86400000;
 const S = { mode: "hari", tab: "berita", q: "", tek: "", media: "", periode: "", bahasa: "", org: "", n: 1 };
 let DIBANGUN = "", PRG = [], REG = [], B = null, V = null, FOTO = {}, ORG = new Map(), SEKARANG = Date.now();
@@ -170,7 +172,7 @@ const grupDari = (iso) => { const u = umur(iso); return GRUP.find(([, f]) => f(u
 
 function itemBerita(r) {
   const chips = orgHtml(r), bagi = urlAman(r.url) ? `<details class="brt-bagi"><summary title="${esc(t("bagi.grup"))}" aria-label="${esc(t("bagi.grup"))}">${ikon("bagikan", 18)}</summary><div class="brt-bagi-m">${bagikanHtml({ url: urlAman(r.url), judul: r.judul, kelas: "kecil" })}</div></details>` : "";
-  return `<li class="brt-item">${tautan(r, sampul(r, "brt-s169", 320, 180, true), "brt-gbr")}<div class="brt-isi">${tautan(r, esc(r.judul), "brt-judul")}${chipMedia(r)}${chips ? `<div class="brt-label">${chips}</div>` : ""}</div>${bagi}</li>`;
+  return `<li class="brt-item">${tautan(r, sampul(r, "brt-s169", 320, 180, true), "brt-gbr")}<div class="brt-isi">${tautan(r, esc(r.judul), "brt-judul")}${chipMedia(r)}${chips ? `<div class="brt-label">${chips}</div>` : ""}${tombolDiskusiHtml(r.id)}</div>${bagi}</li>`;
 }
 function durasi(d) { const j = Math.floor(d / 3600), m = Math.floor((d % 3600) / 60), s = String(d % 60).padStart(2, "0"); return j ? `${j}:${String(m).padStart(2, "0")}:${s}` : `${m}:${s}`; }
 function itemVideo(r) {
@@ -202,6 +204,7 @@ function gambarIsi() {
   }
   html += paginasiHtml({ hal: S.n, total: rows.length, per: LANJUT, satuan: "jm.pag.u.berita" });
   el.innerHTML = html;
+  if (S.tab === "berita") isiHitung(el, "berita");
 }
 
 function tulisUrl() {
@@ -238,10 +241,13 @@ async function mulai() {
 
 (async () => {
   await mulaiHalaman();
+  ringkasPonsel({ buka: "#ex-peta", per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
   document.getElementById("semua").innerHTML = exHtml({ id: "ex-semua", ikon: "berita", topik: t("brt.ex.semua.ey"), judulHtml: "", subHtml: esc(t("brt.ex.semua.sub")),
     isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-saring" id="saring"></div><div id="isi" role="tabpanel"></div>`, aksiHtml: " " });
   document.getElementById("isi").addEventListener("click", (e) => {
     if (e.target.closest("[data-aksi=ulang]")) return mulai();
+    const ds = e.target.closest("[data-ds]");
+    if (ds) { const r = B.find((x) => x.id === ds.dataset.ds); return bukaDiskusi({ jenis: "berita", id: r.id, judul: r.judul, url: "/diskusi?jenis=berita&id=" + encodeURIComponent(r.id) }, () => isiHitung(ds.parentElement, "berita")); }
     const pg = e.target.closest("[data-hal]"); if (pg) { S.n = Number(pg.dataset.hal); sorotHalaman(pg, S.n); nanti(gambarIsi); return document.getElementById("ex-semua").scrollIntoView({ block: "start" }); }
     const c = e.target.closest("[data-topik]"); if (c) { ubah(() => { S.tek = c.dataset.topik; document.getElementById("f-tek").value = S.tek; }); }
   });

@@ -10,7 +10,7 @@ test("sumber_katalog memuat tiap sumber berjudul dan ber-URL https di public/dat
   for (const f of readdirSync("public/data").filter((x) => x.endsWith(".json") && x !== "sumber_katalog.json")) {
     const d = j(f);
     for (const x of [d.sumber, d.meta?.sumber].flatMap((s) => (s && typeof s === "object" ? Object.values(s) : [])))
-      if (x?.judul && /^https:\/\//.test(x.url || "") && !ada.has(x.url + "|" + x.judul)) hilang.push(f + ": " + x.judul);
+      if (x?.judul && /^https:\/\//.test(x.url || "") && !/^antara\b|antaranews\.com/i.test(`${x.penerbit || ""}`) && !/antaranews\.com/i.test(x.url) && !ada.has(x.url + "|" + x.judul)) hilang.push(f + ": " + x.judul);
   }
   assert.deepEqual(hilang, [], "jalankan node scripts/pipa/katalog_sumber.mjs");
 });

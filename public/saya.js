@@ -15,6 +15,7 @@ import { namaProyek } from "/inti/nama_proyek.js";
 import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { seksiSurelHtml, bukaMintaSurel } from "/inti/surel_minta.js";
 import * as C from "/saya_cocok.js";
+import { labelKolom } from "/inti/koreksi.js";
 import { PERAN_COCOK, indeksProyek, cocokUntuk } from "/inti/cocok_rumus.js";
 
 const saya = await mulaiHalaman();
@@ -30,7 +31,7 @@ const IK_CEK = { foto: "kamera", jabatan: "koper", organisasi: "gedung", lokasi:
 const NOL = () => null;
 
 const S = { p: {}, ikut: [], r: { item: [], baru: 0 }, kerja: [], kons: [], org: [], skema: [], kal: [], proyek: [], prov: [], topik: [], reg: [],
-  tab: { syIkuti: "organisasi", syUntuk: "pendanaan", syCocok: "pembiaya" }, hal: { syBaru: 1, syIkuti: 1, syUntuk: 1, syCocok: 1 }, pabrikan: new Set(), aktif: { ikuti: true, ringkasan: true } };
+  tab: { syIkuti: "organisasi", syUntuk: "pendanaan", syCocok: "pembiaya" }, koreksi: [], hal: { syKoreksi: 1, syBaru: 1, syIkuti: 1, syUntuk: 1, syCocok: 1 }, pabrikan: new Set(), aktif: { ikuti: true, ringkasan: true } };
 let ORG = new Map(), PROY = new Map(), REG = new Map(), KONS = new Map(), D = {};
 
 const muatJson = (n) => fetch(`/data/${n}.json`).then((r) => (r.ok ? r.json() : null)).catch(NOL);
@@ -178,6 +179,17 @@ function seksiAnggota() {
   return exHtml({ id: "syAnggota", ikon: "kartu", topik: t("sy3.topik"), judulHtml: esc(t("sy3.judul")), subHtml: esc(t("sy3.sub")), isiHtml: `<ul class="sy-ang">${k.join("")}</ul>` });
 }
 
+/* ---------- seksi: koreksi saya (status usulan dan catatan putusan) ---------- */
+function seksiKoreksi() {
+  const a = S.koreksi;
+  if (!a.length) return "";
+  const hal = Math.min(S.hal.syKoreksi, Math.ceil(a.length / PER));
+  const baris = (r) => kartu(`${lead("ubah")}${pil("status", t("kor.s." + r.status), r.status === "setuju" ? 2 : r.status === "tolak" ? 5 : 4)}`, `${labelKolom(r.kolom)}: ${r.nilai_usulan}`, r.dokumen_nama ? `/api/koreksi/${encodeURIComponent(r.id)}/dokumen` : "",
+    `<small>${esc(tanggal(tanggalDariUnix(r.dibuat_pada)))}</small>${r.catatan_admin ? `<small>${esc(t("kor.saya.catatan"))}: ${esc(r.catatan_admin)}</small>` : ""}`);
+  const isiHtml = '<div class="sy-kisi">' + potong(a, hal).map((r) => baris(r)).join("") + "</div>" + pag(a, hal);
+  return exHtml({ id: "syKoreksi", ikon: "ubah", topik: t("kor.saya.topik"), judulHtml: esc(t("kor.saya.judul")), subHtml: esc(t("kor.saya.sub")), isiHtml });
+}
+
 /* ---------- seksi: saran ikuti ---------- */
 function seksiSaran() {
   const org = D.saranOrg.map((r) => `<li class="sy-ent">${lead("gedung", logoOrg(r.x.id, r.x.nama, r.x.logo)[0])}<span class="sy-ent-nama"><a href="/o/${encodeURIComponent(r.x.id)}">${esc(r.x.nama)}</a><span class="sy-meta">${r.x.kategori?.label ? pil("gedung", r.x.kategori.label, warna(r.x.kategori.kode)) : ""}${r.bersama.slice(0, 2).map(pilTek).join("")}</span></span>${tombolIkuti({ jenis: "organisasi", id: r.x.id, nama: r.x.nama })}</li>`).join("");
@@ -224,11 +236,11 @@ function hitung() {
 function gambar() {
   hitung();
   gambarKepala();
-  akar.innerHTML = seksiAnggota() + seksiBaru() + seksiIkuti() + seksiUntuk() + seksiCocok() + seksiSurelHtml(S.surel) + seksiSaran();
+  akar.innerHTML = seksiAnggota() + seksiBaru() + seksiIkuti() + seksiUntuk() + seksiCocok() + seksiKoreksi() + seksiSurelHtml(S.surel) + seksiSaran();
   pasangIkuti(akar);
 }
 const ulang = (id) => {
-  const fn = { syBaru: seksiBaru, syIkuti: seksiIkuti, syUntuk: seksiUntuk, syCocok: seksiCocok }[id], el = document.getElementById(id);
+  const fn = { syBaru: seksiBaru, syIkuti: seksiIkuti, syUntuk: seksiUntuk, syCocok: seksiCocok, syKoreksi: seksiKoreksi }[id], el = document.getElementById(id);
   if (!fn || !el) return;
   el.outerHTML = fn();
   pasangIkuti(document.getElementById(id));
@@ -247,6 +259,7 @@ async function muat() {
   S.p = p || {}; S.ikut = ik?.baris || []; S.r = rg || { item: [], baru: 0 }; S.kerja = kj?.baris || []; S.kons = ks?.baris || [];
   S.org = org?.baris || []; S.skema = sk?.pendanaan || []; S.kal = Array.isArray(kal) ? kal : kal?.baris || []; S.proyek = pj?.baris || [];
   S.prov = wl?.provinsi || []; S.topik = tp?.topik || []; S.reg = reg?.baris || [];
+  S.koreksi = (await ambil("/api/koreksi/saya"))?.baris || [];
   await muatRiwayat();
   ORG = new Map(S.org.map((o) => [o.id, o])); PROY = new Map(S.proyek.map((x) => [x.id, x])); REG = new Map(S.reg.map((x) => [x.id, x])); KONS = new Map(S.kons.map((k) => [k.id, k]));
   gambar();
@@ -299,6 +312,13 @@ document.addEventListener("jm:ikuti", () => nanti(segarkanIkuti));
 document.addEventListener("jm:bahasa", () => { if (S.ikut) gambar(); });
 
 await muat();
+/* Pengingat iuran: di atas #isi, tidak ikut digambar ulang. */
+document.getElementById("isi").insertAdjacentHTML("beforebegin", '<div id="syIuranWadah"></div>');
+import("/iuran_ingat.js").then((m) => m.pasangIngatIuran(document.getElementById("syIuranWadah"))).catch(() => {});
+if (location.hash === "#syKoreksi") document.getElementById("syKoreksi")?.scrollIntoView();
+/* Ringkasan tujuh hari (B60): di atas #isi, tidak ikut digambar ulang. */
+document.getElementById("isi").insertAdjacentHTML("beforebegin", '<div id="syMingguWadah" class="sy-isi"></div>');
+import("/saya_ringkas.js").then((m) => m.pasangRingkasSaya(document.getElementById("syMingguWadah"))).catch(() => {});
 /* Perkenalan (G45-206): kartu sendiri di bawah #isi, tidak ikut digambar ulang. */
 document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="syPerkenalanWadah" class="sy-isi sy-pkn"></div>');
 import("/perkenalan.js").then((m) => m.pasangPerkenalanSaya(document.getElementById("syPerkenalanWadah")));

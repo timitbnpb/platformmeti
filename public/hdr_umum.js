@@ -21,7 +21,7 @@ export const src = (id) => (B.hd?.sumber || []).find((s) => s.id === id) || null
 /** Lencana bukti satu butir: tingkat dari butir, penerbit + tanggal dari sumbernya. */
 export const buktiS = (id, tingkat) => { const s = src(id), k = tingkat || s?.tingkat_bukti; return bukti(k === "editorial" ? "kajian" : k, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "", cara: s?.judul || "" }); };
 export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}, ${s.tahun}`) : ""; };
-export const kakiSumber = (ids) => `<div class="hdr-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="hdr-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
+export const kakiSumber = (ids) => `<div class="jm-md-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="jm-md-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
 export const orgBaris = (id) => (B.org?.baris || []).find((b) => b.id === id) || null;
 export const orgNama = (id) => orgBaris(id)?.nama || id;
 export const orgLogo = (id) => { const l = orgBaris(id)?.logo; return typeof l === "string" && l.startsWith("/img/") ? l : ""; };
@@ -34,5 +34,5 @@ export const jumlahMw = (arr) => arr.reduce((s, x) => s + (x.mw || 0), 0);
 export const namaProv = (kode) => (B.tp?.bab?.["8"]?.baris || []).find((r) => r.kode === String(kode))?.prov || String(kode || "-");
 const SEM = { beroperasi: "ok", berlaku: "ok", berhasil: "ok", selesai: "ok", konstruksi: "info", izin: "info", berjalan: "info", diubah: "warn", rencana: "warn", ditunda: "warn", mereda: "info", aktif: "bad", mundur: "warn", mati: "bad", mangkrak: "bad", dibatalkan: "bad", batal: "bad", dicabut: "bad", "tidak-diketahui": "x", x: "x" };
 /** Sel pil: warna semantik untuk status dikenal (ok/info/warn/bad), selain itu warna stabil per nilai. */
-export const pil = (awalan, k, ik) => chip(SEM[k] ? "hdr-sem-" + SEM[k] : "rg3-w" + warnaIdx(k), ik ? ikon(ik, 14) : "", ada(awalan + k) ? t(awalan + k) : String(k).replace(/[-_]/g, " "));
+export const pil = (awalan, k, ik) => chip(SEM[k] ? "jm-md-sem-" + SEM[k] : "rg3-w" + warnaIdx(k), ik ? ikon(ik, 14) : "", ada(awalan + k) ? t(awalan + k) : String(k).replace(/[-_]/g, " "));
 export const gelap = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";

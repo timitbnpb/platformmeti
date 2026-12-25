@@ -55,7 +55,7 @@ export {
   profilRiwayatTambah, profilRiwayatUbah, profilRiwayatHapus, sesiSayaDaftar, sesiSayaCabut, sesiSayaCabutLain
 } from "./hak/profil.js";
 export {
-  KOTAK_JENIS, kotakAdmin, kotakAmbil, kotakLepas
+  KOTAK_JENIS, kotakAdmin, kotakHitung, kotakAmbil, kotakLepas
 } from "./hak/kotak.js";
 export {
   sesiAdminDaftar, sesiAdminCabut, gagalMasukDaftar, matriksHak
@@ -156,3 +156,20 @@ export {
 export {
   SURVEI_TAHUNAN, tahunSurvei, periksaSurveiTahunan, surveiSaya, surveiJawab, surveiAgregat
 } from "./hak/survei.js";
+export { aiCatat, aiNilaiCatat } from "./hak/ai.js";
+export { pantauGalat, pantauCepat, tugasCatat, pantauAdmin } from "./hak/kesehatan.js";
+export * from "./hak/setoran.js";
+export * from "./hak/halaman_lembaga.js";
+export * from "./hak/surat.js";
+export * from "./hak/diskusi.js";
+export * from "./hak/pengumuman.js";
+export * from "./hak/suara.js";
+export * from "./hak/ruang_kerja.js";
+export * from "./hak/saran.js";
+export * from "./hak/trafik.js";
+export * from "./hak/pokja.js";
+export * from "./hak/kas.js";
+export * from "./hak/acara_materi.js";
+export * from "./hak/direktori_anggota.js";
+export * from "./hak/iuran_ingat.js";
+export * from "./hak/event_usul.js";

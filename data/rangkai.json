@@ -23,6 +23,7 @@
       "harian"
      ]
     },
+    {"skrip": "scripts/pipa/pasar.mjs", "args": ["--kurs"], "jadwal": ["mingguan", "manual"]},
     {
      "skrip": "scripts/pipa/apa_baru.mjs",
      "jadwal": [
@@ -115,12 +116,6 @@
     },
     {
      "skrip": "scripts/pipa/kerja_hitung.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/ringkas_hitung.mjs",
      "jadwal": [
       "manual"
      ]
@@ -263,11 +258,66 @@
       "bulanan",
       "manual"
      ]
+    },
+    {
+     "skrip": "scripts/pipa/orang_gabung.mjs",
+     "jadwal": [
+      "bulanan",
+      "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/ringkas_hitung.mjs",
+     "jadwal": [
+      "bulanan",
+      "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/angka_kunci.mjs",
+     "jadwal": [
+      "bulanan",
+      "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/analisis_lima.mjs",
+     "jadwal": [
+      "bulanan",
+      "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/beranda.mjs",
+     "jadwal": [
+      "harian"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/riwayat_angka.mjs",
+     "jadwal": [
+      "harian"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/kalender_rilis.mjs",
+     "jadwal": [
+      "harian"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/beda_potret.mjs",
+     "jadwal": [
+      "harian"
+     ]
     }
    ]
   }
  ],
  "pensiun": {
+  "scripts/mesin/bangun.mjs": "langkah terbit public/ ke dist/ (dijalankan wrangler), bukan pipa data",
+  "scripts/mesin/ukur_muat.mjs": "alat ukur waktu buka halaman di lokal, bukan data",
+  "scripts/pipa/beranda_peta.mjs": "sekali bangun jalur peta dari geo/provinsi.json; diulang hanya bila geometri berubah",
   "scripts/mesin/cek_mobile.mjs": "alat pemeriksa tampilan lokal, bukan data",
   "scripts/mesin/periksa_tulisan.mjs": "pemeriksa gaya tulisan (GAYA-TULIS.md), bukan data",
   "scripts/mesin/seed_lokal.mjs": "benih D1 lokal untuk pengembangan, bukan data produksi",

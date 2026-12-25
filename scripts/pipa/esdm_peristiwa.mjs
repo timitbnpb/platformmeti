@@ -48,7 +48,7 @@ export function kapasitasMw(t) {
   for (const m of t.matchAll(/(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)\s*(GWp?|MWp?|kWp?|megawatt|gigawatt)\b/gi)) {
     const v = +m[1].replace(/\./g, '').replace(',', '.'); const u = m[2].toLowerCase();
     const mw = u.startsWith('g') ? v * 1000 : u.startsWith('k') ? v / 1000 : v;
-    if (mw > 0) out.push({ mw: +mw.toFixed(3), teks: m[0] });
+    if (mw > 0 && !out.some((x) => x.mw === +mw.toFixed(3))) out.push({ mw: +mw.toFixed(3), teks: m[0] });
   }
   return out.slice(0, 3);
 }

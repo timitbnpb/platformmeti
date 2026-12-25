@@ -1,0 +1,1950 @@
+{
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "usaha",
+  "nama": {
+    "id": "Pelaku Usaha dan Industri",
+    "en": "Business and Industry",
+    "zh": "企业与工业用户"
+  },
+  "tema": [
+    {
+      "k": "skema",
+      "nama": {
+        "id": "Skema pembiayaan dan kontrak",
+        "en": "Financing and contracts",
+        "zh": "融资与合同"
+      }
+    },
+    {
+      "k": "tarif",
+      "nama": {
+        "id": "Tarif dan penghematan",
+        "en": "Tariffs and savings",
+        "zh": "电价与节省"
+      }
+    },
+    {
+      "k": "plts",
+      "nama": {
+        "id": "Aturan PLTS atap",
+        "en": "Rooftop solar rules",
+        "zh": "屋顶光伏规定"
+      }
+    },
+    {
+      "k": "teknis",
+      "nama": {
+        "id": "Teknis dan keselamatan",
+        "en": "Engineering and safety",
+        "zh": "技术与安全"
+      }
+    },
+    {
+      "k": "cbam",
+      "nama": {
+        "id": "CBAM dan karbon",
+        "en": "CBAM and carbon",
+        "zh": "CBAM与碳"
+      }
+    },
+    {
+      "k": "emisi",
+      "nama": {
+        "id": "Data emisi dan klaim hijau",
+        "en": "Emissions data and green claims",
+        "zh": "排放数据与绿色声明"
+      }
+    },
+    {
+      "k": "insentif",
+      "nama": {
+        "id": "Insentif pajak",
+        "en": "Tax incentives",
+        "zh": "税收优惠"
+      }
+    }
+  ],
+  "butir": [
+    {
+      "n": 1,
+      "k": "skema-ppa-tanpa-modal",
+      "tema": "skema",
+      "judul": {
+        "id": "Skema PPA tanpa modal awal",
+        "en": "Zero-capex PPA",
+        "zh": "零初始投资的PPA模式"
+      },
+      "isi": {
+        "id": "Bila penyedia menawarkan PPA tanpa modal awal, minta tertulis siapa menanggung studi, izin, alat, pemasangan, dan pemeliharaan, berapa lama kontraknya, serta cara harga listrik dihitung dan naik. Bandingkan dengan tagihan PLN Anda sendiri. Pelanggan PLTS atap tidak boleh memperjualbelikan listrik PLTS atapnya (Pasal 41 Permen ESDM 2/2024), jadi minta penjelasan tertulis tentang dasar hukum kontraknya.",
+        "en": "If a provider offers a PPA with no upfront capital, ask in writing who pays for the study, permits, equipment, installation and maintenance, how long the contract runs, and how the electricity price is set and raised. Compare it with your own PLN bill. Rooftop solar customers may not trade the electricity from their rooftop system (Article 41 of MEMR Regulation 2/2024), so ask for a written explanation of the contract's legal basis.",
+        "zh": "如果供应商提出无需前期投资的 PPA，请要求书面写明研究、许可、设备、安装和维护由谁承担、合同期多长，以及电价如何确定和上调。再与您自己的 PLN 电费账单比较。屋顶光伏用户不得买卖其屋顶光伏所发的电（能源与矿产资源部 2/2024 号条例第 41 条），因此请要求对方书面说明合同的法律依据。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Lama kontrak 15 sampai 20 tahun dan janji harga di bawah tarif PLN dihapus karena tidak bersumber.",
+        "en": "The 15 to 20 year term and the promise of a price below the PLN tariff were removed for lack of a source.",
+        "zh": "15 至 20 年的期限和低于 PLN 电价的说法因无来源已删除。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung PLTS atap",
+            "en": "Rooftop solar calculator",
+            "zh": "屋顶光伏计算"
+          },
+          "href": "/investasi#plts-atap"
+        },
+        {
+          "label": {
+            "id": "Cari aturannya",
+            "en": "Look up the regulations",
+            "zh": "查阅法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "k": "sewa-peralatan-eaas",
+      "tema": "skema",
+      "judul": {
+        "id": "Sewa peralatan atau energy as a service",
+        "en": "Equipment lease or energy as a service",
+        "zh": "设备租赁或能源即服务"
+      },
+      "isi": {
+        "id": "Pada sewa peralatan atau energy as a service, Anda membayar biaya berkala sebagai ganti membeli alat. Jangan andaikan penghematan selalu menutup sewa. Minta simulasi per bulan memakai tagihan PLN Anda, termasuk bulan produksi rendah, lalu bandingkan dengan sewa yang harus dibayar.",
+        "en": "With equipment leasing or energy as a service, you pay a periodic fee instead of buying the equipment. Do not assume the savings will always cover the fee. Ask for a month-by-month simulation using your PLN bills, including low-production months, and compare it with the fee due.",
+        "zh": "采用设备租赁或能源即服务时，您定期付费而不购买设备。不要假定节省的电费一定能覆盖租金。请要求用您的 PLN 账单做逐月测算（包括低发电月份），再与应付租金比较。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung PLTS atap",
+            "en": "Rooftop solar calculator",
+            "zh": "屋顶光伏计算"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "k": "beli-sendiri-epc",
+      "tema": "skema",
+      "judul": {
+        "id": "Membeli sendiri lewat EPC",
+        "en": "Buying outright through EPC",
+        "zh": "通过EPC自购"
+      },
+      "isi": {
+        "id": "Bila membeli sendiri lewat EPC, aset dan hasil penghematannya milik Anda, tetapi modal, perawatan, dan risikonya juga Anda tanggung. Sebelum memutuskan, masukkan biaya perawatan, penggantian inverter, dan asuransi ke dalam arus kas sepanjang umur sistem, bukan hanya harga pasang.",
+        "en": "If you buy the system yourself through an EPC contractor, the asset and its savings are yours, but so are the capital, maintenance and risk. Before deciding, put maintenance, inverter replacement and insurance into the cash flow over the system's life, not just the installed price.",
+        "zh": "若通过 EPC 承包商自行购买，资产和节省收益归您所有，但投资、维护和风险也由您承担。决定前，请把维护、逆变器更换和保险计入系统全寿命现金流，而不只看安装价格。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya sampai akhir umur",
+            "en": "Calculate lifetime cost",
+            "zh": "计算全寿命成本"
+          },
+          "href": "/alat?a=C04"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "k": "pengalihan-aset-ppa",
+      "tema": "skema",
+      "judul": {
+        "id": "Pengalihan aset di akhir PPA",
+        "en": "Asset transfer at the end of a PPA",
+        "zh": "PPA期末资产移交"
+      },
+      "isi": {
+        "id": "Pastikan kontrak PPA menjelaskan apakah dan bagaimana PLTS menjadi milik Anda saat kontrak berakhir. Minta rumusan yang jelas: kapan beralih, berapa biayanya, kondisi alat saat diserahkan, dan siapa membongkar bila Anda tidak mau menerimanya.",
+        "en": "Make sure the PPA states whether and how the solar system becomes yours when the contract ends. Ask for clear wording: when ownership transfers, what it costs, the condition of the equipment at handover, and who removes it if you do not want it.",
+        "zh": "请确保 PPA 写明合同到期时光伏系统是否以及如何归您所有。要求条款清楚：何时移交、费用多少、移交时设备状况，以及您不接收时由谁拆除。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 5,
+      "k": "jaminan-kinerja-ppa",
+      "tema": "skema",
+      "judul": {
+        "id": "Tanggung jawab penyedia bila produksi turun",
+        "en": "Provider duty when output falls",
+        "zh": "发电量下降时的供应方责任"
+      },
+      "isi": {
+        "id": "Periksa klausul jaminan kinerja dan SLA. Tulis produksi minimum per tahun, cara mengukurnya, ganti rugi bila tidak tercapai, batas waktu perbaikan gangguan, serta siapa membayar suku cadang.",
+        "en": "Check the performance guarantee and SLA clauses. Write down the minimum annual output, how it is measured, compensation if it is missed, the deadline for fixing faults, and who pays for spare parts.",
+        "zh": "检查性能保证和服务水平条款。写明年度最低发电量、计量方法、未达标的赔偿、故障修复时限，以及备件费用由谁支付。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 6,
+      "k": "biaya-kapasitas-dihapus",
+      "tema": "plts",
+      "judul": {
+        "id": "Biaya kapasitas PLTS atap sudah dihapus",
+        "en": "Rooftop solar capacity charge removed",
+        "zh": "屋顶光伏容量费已取消"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2024 menghapus biaya kapasitas, dan Pasal 29 menyatakan PLTS atap tidak dikenai biaya operasi paralel. Namun kelebihan listrik yang masuk jaringan tidak mengurangi tagihan, jadi ukur kapasitas menurut pemakaian siang Anda. Pelanggan lama yang sudah memakai skema ekspor impor mendapat masa peralihan.",
+        "en": "MEMR Regulation 2/2024 removed the capacity charge, and Article 29 says rooftop solar pays no parallel operation fee. Surplus sent to the grid does not reduce your bill, though, so size the system to your daytime use. Existing customers on the old export-import scheme have a transition period.",
+        "zh": "能矿部2024年第2号条例取消了容量费，第29条规定屋顶光伏不收并网运行费。但送入电网的余电不抵扣电费，请按白天用电量确定容量。原有净计量用户有过渡期。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung PLTS atap",
+            "en": "Rooftop solar calculator",
+            "zh": "屋顶光伏计算"
+          },
+          "href": "/investasi#plts-atap"
+        },
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "k": "tarif-waktu-pakai",
+      "tema": "tarif",
+      "judul": {
+        "id": "Tarif beban puncak untuk B-3 dan I-3",
+        "en": "Peak-time tariff for B-3 and I-3",
+        "zh": "B-3与I-3的峰时电价"
+      },
+      "isi": {
+        "id": "B-3 dan I-3 di atas 200 kVA dibagi dua waktu: LWBP Rp1.035,78 per kWh dan WBP sebesar K dikali angka itu, plus biaya daya reaktif (kVArh) Rp1.114,74 yang kena bila faktor daya rata-rata bulanan di bawah 0,85. Nilai K tertera pada rekening Anda. Geser mesin ke luar jam puncak, pakai PLTS untuk beban siang, dan pasang kapasitor bila kVArh tinggi.",
+        "en": "B-3 and I-3 above 200 kVA are time-of-use: off-peak (LWBP) Rp1,035.78 per kWh and peak (WBP) K times that, plus a reactive energy (kVArh) charge of Rp1,114.74 when the monthly average power factor is below 0.85. Your bill shows K. Shift machines outside peak hours, use solar for daytime load and fit capacitors if kVArh is high.",
+        "zh": "200 kVA以上的B-3和I-3实行分时电价：谷平时段(LWBP)每kWh 1,035.78印尼盾，峰时(WBP)为该值乘以K系数，另收无功电量(kVArh)费1,114.74印尼盾（月平均功率因数低于0.85时收取）。K值见账单。请错峰开机、以光伏供应白天负荷，无功偏高时加装电容器。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut K umumnya 1,4 sampai 1,6 kali; angka itu tidak kami temukan. Jam WBP ditetapkan PLN. Media sering menulis Rp1.114,74 sebagai tarif per kWh B-3 dan I-3, padahal itu biaya kVArh.",
+        "en": "The material says K is usually 1.4 to 1.6; we did not find that figure. PLN sets the peak hours. Media often list Rp1,114.74 as the B-3 and I-3 price per kWh, but it is the kVArh charge.",
+        "zh": "材料称K一般为1.4至1.6，我们未找到依据。峰时由PLN规定。媒体常把1,114.74印尼盾写成B-3和I-3的每kWh电价，其实是无功电量费。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, bahan sosialisasi Permen ESDM 7/2024 (struktur tarif)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b33bc-bahan-tayang-sosialisasi-permen-esdm-nomor-7-tahun-2024-direktur-pembinaan-pengusahaan-ketenagalistrikan.pdf",
+          "tanggal": "2024"
+        },
+        {
+          "nama": "Permen ESDM 7/2024 tentang Tarif Tenaga Listrik (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%207%20Tahun%202024.pdf",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan alat situs",
+            "en": "Calculate with site tools",
+            "zh": "用网站工具计算"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": "biaya-peluang-modal",
+      "tema": "skema",
+      "judul": {
+        "id": "Timbang biaya peluang modal",
+        "en": "Weigh the opportunity cost of capital",
+        "zh": "权衡资本机会成本"
+      },
+      "isi": {
+        "id": "Bila modal Anda bisa menghasilkan lebih banyak di bisnis utama daripada di PLTS, PPA atau sewa layak dipertimbangkan karena menjaga kas. Bandingkan nilai kini bersih (NPV) kedua pilihan memakai biaya modal Anda sendiri, bukan hanya lama balik modal.",
+        "en": "If your capital can earn more in your core business than in solar, consider a PPA or lease because it preserves cash. Compare the net present value (NPV) of both options using your own cost of capital, not just the payback period.",
+        "zh": "如果资金投在主业上比投在光伏上回报更高，可考虑 PPA 或租赁以保留现金。用您自己的资金成本比较两种方案的净现值（NPV），不要只看回收期。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Banding PPA dan beli sendiri",
+            "en": "Compare PPA and buying",
+            "zh": "比较PPA与自购"
+          },
+          "href": "/alat?a=C03"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "k": "atap-bangunan-sewa",
+      "tema": "skema",
+      "judul": {
+        "id": "PLTS di bangunan sewaan",
+        "en": "Solar on rented premises",
+        "zh": "租赁厂房装光伏"
+      },
+      "isi": {
+        "id": "Untuk pabrik atau gudang sewaan, rundingkan masa sewa atap yang lebih panjang daripada masa kontrak PLTS, atau minta klausul pemindahan aset. Dapatkan izin tertulis pemilik bangunan dan kesepakatan soal kebocoran serta pembongkaran sebelum memasang.",
+        "en": "For a rented factory or warehouse, negotiate a roof lease longer than the solar contract, or ask for an asset relocation clause. Get the building owner's written permission and agree on leaks and dismantling before installing.",
+        "zh": "租用厂房或仓库时，争取屋顶租期长于光伏合同期，或要求加入资产迁移条款。安装前取得业主书面许可，并就漏水和拆除达成约定。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 10,
+      "k": "simulasi-200-kwp",
+      "tema": "tarif",
+      "judul": {
+        "id": "Contoh hemat PLTS 200 kWp",
+        "en": "Example savings from a 200 kWp system",
+        "zh": "200 kWp系统节省示例"
+      },
+      "isi": {
+        "id": "Sistem 200 kWp yang menghasilkan sekitar 25.000 kWh per bulan dan seluruhnya dipakai sendiri, dihargai tarif LWBP I-3 Rp1.035,78, menghemat sekitar Rp25,9 juta per bulan atau Rp310,7 juta per tahun. Ini ilustrasi, belum dikurangi perawatan atau cicilan. Pakai data rekening PLN dan simulasi produksi lokasi Anda.",
+        "en": "A 200 kWp system producing about 25,000 kWh a month, all self-consumed, at the I-3 off-peak rate of Rp1,035.78 saves about Rp25.9 million a month or Rp310.7 million a year. This is an illustration before maintenance or loan payments. Use your own PLN bill and a site yield simulation.",
+        "zh": "200 kWp系统月发电约25,000 kWh且全部自用，按I-3谷平电价1,035.78印尼盾计，每月约省2590万印尼盾，每年约3.107亿印尼盾。这是示例，未扣运维或还款。请用您的账单和当地发电测算。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut I-3 Rp1.114,74 sebagai tarif resmi. Dalam struktur tarif, Rp1.114,74 adalah biaya kVArh, sedangkan LWBP Rp1.035,78. Produksi 25.000 kWh adalah asumsi vendor.",
+        "en": "The material calls Rp1,114.74 the I-3 tariff. In the tariff structure it is the kVArh charge; off-peak is Rp1,035.78. The 25,000 kWh yield is a vendor assumption.",
+        "zh": "材料称I-3电价为1,114.74，实为无功电量费；谷平价为1,035.78。25,000 kWh发电量是供应商假设。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, bahan sosialisasi Permen ESDM 7/2024 (struktur tarif)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b33bc-bahan-tayang-sosialisasi-permen-esdm-nomor-7-tahun-2024-direktur-pembinaan-pengusahaan-ketenagalistrikan.pdf",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung PLTS atap industri",
+            "en": "Industrial rooftop calculator",
+            "zh": "工业屋顶光伏计算"
+          },
+          "href": "/alat?a=B02"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "k": "sewa-jaringan",
+      "tema": "skema",
+      "judul": {
+        "id": "Sewa jaringan (power wheeling)",
+        "en": "Network leasing (power wheeling)",
+        "zh": "电网租用（过网）"
+      },
+      "isi": {
+        "id": "PP 14/2012 mewajibkan usaha transmisi membuka pemanfaatan bersama jaringan lewat sewa, sebatas kemampuan kapasitasnya, dan harga sewanya perlu disetujui Menteri atau pemerintah daerah (Pasal 4). Untuk jaringan distribusi sifatnya boleh, tidak wajib (Pasal 5). Itu belum berarti pabrik bebas membeli listrik lewat jaringan PLN. Jangan masukkan ke rencana pasokan sebelum izin dan harga sewanya pasti.",
+        "en": "GR 14/2012 requires transmission businesses to open their grid to shared use through leasing, within capacity limits, and the lease price needs approval from the minister or regional government (Article 4). For distribution grids it is optional (Article 5). That does not yet mean a factory may freely buy power over PLN's grid. Do not plan supply around it until the licence and lease price are certain.",
+        "zh": "2012年第14号政府条例要求输电企业在容量允许范围内以租赁方式开放电网共用，租价须经部长或地方政府批准（第4条）；配电网则为可选而非强制（第5条）。这并不意味着工厂可自由通过PLN电网购电。在许可与租价明确前，不要纳入供电计划。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyiratkan skema sewa sudah bisa dipakai pabrik. Aturan pelaksana dan praktiknya sampai 2026 belum kami pastikan, dan PP ini pernah diubah; cek teks terbarunya.",
+        "en": "The material implies factories can already use grid leasing. We have not confirmed implementing rules or practice up to 2026, and this regulation has been amended; check the latest text.",
+        "zh": "材料暗示工厂已可使用租赁方案。截至2026年的实施细则和实践我们尚未确认，且该条例已修订，请查阅最新文本。"
+      },
+      "sumber": [
+        {
+          "nama": "PP 14/2012 Kegiatan Usaha Penyediaan Tenaga Listrik (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/storage/document/PP%20No.%2014%20Thn%202012.pdf",
+          "tanggal": "2012"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari aturannya",
+            "en": "Look up the regulations",
+            "zh": "查阅法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "k": "corporate-ppa-kawasan",
+      "tema": "skema",
+      "judul": {
+        "id": "Corporate PPA di kawasan industri",
+        "en": "Corporate PPAs in industrial estates",
+        "zh": "工业园区企业购电协议"
+      },
+      "isi": {
+        "id": "Di Indonesia, pilihan perusahaan untuk membeli listrik terbarukan masih terbatas. Pembangkit swasta umumnya tidak boleh menjual langsung ke konsumen, kecuali pemasoknya memegang izin wilayah usaha listrik, misalnya di kawasan industri. Tanyakan dulu siapa pemegang wilayah usaha di kawasan Anda dan produk hijau apa yang ditawarkannya.",
+        "en": "In Indonesia, companies still have few options for buying renewable electricity. Private generators generally may not sell directly to consumers unless the supplier holds an electricity business area licence, as in some industrial estates. First ask who holds the business area where you are and what green products it offers.",
+        "zh": "在印度尼西亚，企业购买可再生电力的选择仍然有限。私营电厂一般不得直接向用户售电，除非供电方持有电力经营区域（wilayah usaha）许可，例如某些工业园区。请先了解您所在区域由谁持证，以及其提供哪些绿色产品。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Klaim bahwa corporate PPA berkembang pesat di dunia dihapus; keterbatasan di Indonesia sesuai kajian yang dibaca.",
+        "en": "The claim of rapid global growth of corporate PPAs was removed; the limits in Indonesia match the paper read.",
+        "zh": "删除了企业 PPA 在全球迅速增长的说法；印尼的限制与所读研究一致。"
+      },
+      "sumber": [
+        {
+          "nama": "Climate Group RE100, IESR, IEEFA: mempercepat investasi energi terbarukan di Indonesia",
+          "url": "https://www.theclimategroup.org/hubfs/Climate%20Group%2025785%20RE100%20-%20Indonesia%20Power%20Wheeling%20Paper%20-%20Bahasa%20Indonesia.pdf",
+          "tanggal": "2025-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Industri dan rantai pasok",
+            "en": "Industry and supply chain",
+            "zh": "产业与供应链"
+          },
+          "href": "/industri"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "k": "asuransi-proyek",
+      "tema": "teknis",
+      "judul": {
+        "id": "Asuransi selama pasang dan beroperasi",
+        "en": "Insurance during build and operation",
+        "zh": "建设与运行期保险"
+      },
+      "isi": {
+        "id": "Pada skema beli sendiri maupun PPA, tanyakan perlindungan asuransi terhadap kebakaran, kerusakan atap, dan bencana alam, baik saat pemasangan maupun saat beroperasi. Beri tahu penanggung pabrik Anda sebelum memasang, dan pastikan polis menyebut siapa tertanggung atas aset PLTS.",
+        "en": "Whether you buy or use a PPA, ask about insurance against fire, roof damage and natural disasters, both during installation and in operation. Tell your factory's insurer before installing, and make sure the policy states who is insured for the solar assets.",
+        "zh": "无论自购还是采用 PPA，都要了解安装期和运行期针对火灾、屋顶损坏和自然灾害的保险。安装前告知工厂的承保人，并确保保单写明光伏资产的被保险人。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 14,
+      "k": "rec-pln",
+      "tema": "emisi",
+      "judul": {
+        "id": "REC PLN untuk klaim listrik terbarukan",
+        "en": "PLN RECs for renewable claims",
+        "zh": "用PLN的REC声明可再生电力"
+      },
+      "isi": {
+        "id": "Satu unit REC mewakili 1 MWh listrik terbarukan terverifikasi. Diberitakan pada semester I 2025 harganya Rp35.000 per unit. Sebelum membeli, tanyakan harga terbaru, tahun produksi listriknya, dan apakah pembeli atau auditor Anda menerima REC ini.",
+        "en": "One REC stands for 1 MWh of verified renewable electricity. It was reported at Rp35,000 per unit in the first half of 2025. Before buying, ask for the current price, the generation year and whether your buyer or auditor accepts it.",
+        "zh": "一份REC代表1 MWh经核证的可再生电力。据报道2025年上半年价格为每份35,000印尼盾。购买前请询问最新价格、发电年份，以及买家或审计师是否认可。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Diberitakan Kontan, penjualan REC PLN semester I 2025",
+          "url": "https://industri.kontan.co.id/news/pln-catat-penjualan-energi-hijau-tembus-1368-twh-pada-semester-i-2025",
+          "tanggal": "2025-08-07"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "REC dan listrik hijau",
+            "en": "RECs and green power",
+            "zh": "REC与绿电"
+          },
+          "href": "/pasar-listrik-hijau"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "k": "batas-klaim-rec",
+      "tema": "emisi",
+      "judul": {
+        "id": "Kelebihan dan batas REC",
+        "en": "Strengths and limits of RECs",
+        "zh": "REC的优势与局限"
+      },
+      "isi": {
+        "id": "REC cocok bila atap Anda terbatas, tetapi tidak mengurangi kWh pada tagihan seperti PLTS atap. Untuk CBAM, pada 2026 emisi listrik yang dibeli hanya dihitung bagi semen dan pupuk, tidak bagi besi, baja, aluminium, dan hidrogen. Jadi REC tidak menurunkan biaya CBAM baja atau aluminium. Untuk semen dan pupuk, tanyakan verifikator bukti apa yang diterima.",
+        "en": "RECs help when roof space is limited, but they do not cut billed kWh as rooftop solar does. For CBAM in 2026, emissions from purchased electricity count only for cement and fertilisers, not for iron, steel, aluminium or hydrogen. So a REC does not lower CBAM cost for steel or aluminium. For cement and fertilisers, ask your verifier what evidence is accepted.",
+        "zh": "屋顶面积有限时REC较实用，但不像屋顶光伏那样减少账单电量。就CBAM而言，2026年外购电力排放仅对水泥和化肥计入，不计入钢铁、铝和氢，因此REC不会降低钢或铝的CBAM成本。水泥和化肥请向核查机构确认认可的证据。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan tidak menyebut bahwa emisi listrik belum dihitung untuk baja dan aluminium. Penerimaan REC bagi semen dan pupuk belum kami pastikan.",
+        "en": "The material does not say electricity emissions are not yet counted for steel and aluminium. We have not confirmed whether RECs are accepted for cement and fertilisers.",
+        "zh": "材料未说明钢铁和铝暂不计入电力排放。水泥和化肥是否认可REC尚未确认。"
+      },
+      "sumber": [
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "REC dan listrik hijau",
+            "en": "RECs and green power",
+            "zh": "REC与绿电"
+          },
+          "href": "/pasar-listrik-hijau"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "k": "cbam-berlaku-2026",
+      "tema": "cbam",
+      "judul": {
+        "id": "CBAM berlaku penuh sejak 2026",
+        "en": "CBAM in full force since 2026",
+        "zh": "CBAM自2026年全面实施"
+      },
+      "isi": {
+        "id": "Sejak 1 Januari 2026 importir Uni Eropa menanggung biaya sertifikat atas emisi melekat pada semen, besi dan baja, aluminium, pupuk, listrik, dan hidrogen. Importir di atas 50 ton per tahun wajib berstatus deklaran resmi; untuk listrik dan hidrogen keringanan 50 ton itu tidak berlaku. Siapkan data emisi per pabrik karena pembeli akan memintanya.",
+        "en": "Since 1 January 2026 EU importers pay for certificates on the embedded emissions of cement, iron and steel, aluminium, fertilisers, electricity and hydrogen. Importers above 50 tonnes a year must be authorised declarants; the 50 tonne exemption does not apply to electricity or hydrogen. Prepare plant-level emissions data because buyers will ask.",
+        "zh": "自2026年1月1日起，欧盟进口商须为水泥、钢铁、铝、化肥、电力和氢的隐含排放购买证书。年进口超50吨者须为授权申报人；电力和氢不适用50吨豁免。请准备工厂级排放数据，买家会索要。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "European Commission, CBAM definitive regime",
+          "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya CBAM",
+            "en": "CBAM cost calculator",
+            "zh": "CBAM成本计算"
+          },
+          "href": "/alat?a=C01"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "k": "jadwal-cbam",
+      "tema": "cbam",
+      "judul": {
+        "id": "Jadwal sertifikat dan deklarasi CBAM",
+        "en": "CBAM certificate and declaration timeline",
+        "zh": "CBAM证书与申报时间表"
+      },
+      "isi": {
+        "id": "Penjualan sertifikat CBAM dimulai Februari 2027. Deklarasi dan penyerahan sertifikat untuk impor 2026 jatuh tempo paling lambat 30 September 2027. Alokasi gratis EU ETS dikurangi bertahap sejak 2026 dan dijadwalkan habis 2034. Sepakati dengan pembeli kapan data 2026 harus diserahkan.",
+        "en": "CBAM certificate sales start in February 2027. The declaration and surrender for 2026 imports are due by 30 September 2027. EU ETS free allocation is phased out from 2026 and scheduled to end in 2034. Agree with your buyer when 2026 data must be delivered.",
+        "zh": "CBAM证书自2027年2月起出售。2026年进口的申报和证书缴交须在2027年9月30日前完成。欧盟ETS免费配额自2026年起逐步削减，计划2034年归零。请与买家约定2026年数据交付时间。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menulis 31 September 2027; September hanya sampai tanggal 30. Pada 17 Juli 2026 Komisi Eropa mengusulkan penghapusan alokasi gratis diperpanjang sampai 2038; usulan itu belum menjadi aturan.",
+        "en": "The material says 31 September 2027; September has 30 days. On 17 July 2026 the European Commission proposed extending the free allocation phase-out to 2038; that proposal is not yet law.",
+        "zh": "材料写2027年9月31日，但9月只有30天。2026年7月17日欧盟委员会提议将免费配额淘汰期延至2038年，该提议尚未成为法规。"
+      },
+      "sumber": [
+        {
+          "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya CBAM",
+            "en": "CBAM cost calculator",
+            "zh": "CBAM成本计算"
+          },
+          "href": "/alat?a=C01"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "k": "risiko-biaya-cbam",
+      "tema": "cbam",
+      "judul": {
+        "id": "Besaran risiko biaya untuk eksportir",
+        "en": "Cost exposure for exporters",
+        "zh": "出口商的成本风险"
+      },
+      "isi": {
+        "id": "Menurut IISD (2026), hanya 0,4% ekspor Indonesia tercakup CBAM, tetapi sekitar 5% ekspor baja menuju Uni Eropa. Contoh baja canai datar (CN 7210) dengan nilai baku dan harga triwulan II 2026 menghasilkan biaya sekitar 574 euro per ton, setara bea 57%. Data emisi aktual terverifikasi biasanya jauh lebih murah.",
+        "en": "IISD (2026) finds only 0.4% of Indonesian exports are covered by CBAM, but about 5% of steel exports go to the EU. For flat-rolled steel (CN 7210), the default value at Q2 2026 prices implies about 574 euros per tonne, like a 57% duty. Verified actual data usually costs far less.",
+        "zh": "据IISD（2026），印尼出口仅0.4%受CBAM覆盖，但约5%的钢材出口销往欧盟。以扁钢材（CN 7210）为例，按默认值和2026年第二季度价格，成本约每吨574欧元，相当于57%关税。经核证的实际数据通常便宜得多。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka bahan (peringkat 12 G20, €383 juta, €390 per ton, €635 per ton) kami ganti: peringkat dan simulasi IISIA hanya terbaca di media dan memakai data lama.",
+        "en": "We replaced the material's figures (12th in G20, EUR 383 million, EUR 390 and 635 per tonne): the ranking and IISIA simulation appear only in media and use old data.",
+        "zh": "替换了材料中的数字（G20第12位、3.83亿欧元、每吨390和635欧元）：排名与IISIA测算仅见于媒体且数据较旧。"
+      },
+      "sumber": [
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya CBAM",
+            "en": "CBAM cost calculator",
+            "zh": "CBAM成本计算"
+          },
+          "href": "/alat?a=C01"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "k": "data-aktual-vs-baku",
+      "tema": "cbam",
+      "judul": {
+        "id": "Data emisi aktual lebih murah daripada nilai baku",
+        "en": "Actual data beats default values",
+        "zh": "实际数据优于默认值"
+      },
+      "isi": {
+        "id": "Angka emisi aktual hanya dipakai bila diverifikasi pihak terakreditasi. Tanpa itu dipakai nilai baku yang umumnya lebih mahal. Mulai pantau energi dan produksi per proses sekarang, lalu pilih verifikator yang diakui untuk CBAM.",
+        "en": "Actual emissions are used only if verified by an accredited verifier. Otherwise default values apply, which usually cost more. Start monitoring energy and output per process now and choose a verifier recognised for CBAM.",
+        "zh": "实际排放数据须经认可机构核查才可使用，否则按默认值计算，通常更贵。现在就按工序监测能耗与产量，并选择CBAM认可的核查机构。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya CBAM",
+            "en": "CBAM cost calculator",
+            "zh": "CBAM成本计算"
+          },
+          "href": "/alat?a=C01"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "k": "data-prekursor",
+      "tema": "cbam",
+      "judul": {
+        "id": "Pemasok prekursor juga diminta data",
+        "en": "Precursor suppliers need data too",
+        "zh": "前体供应商也需提供数据"
+      },
+      "isi": {
+        "id": "Bila produk Anda menjadi bahan baku barang yang tercakup CBAM (misalnya baja atau aluminium setengah jadi), eksportir hilir perlu emisi melekat Anda sebagai data prekursor. Siapkan angka per produk dan kesepakatan cara mengirimkannya, meski Anda tidak mengekspor.",
+        "en": "If your product feeds a CBAM good (such as semi-finished steel or aluminium), the downstream exporter needs your embedded emissions as precursor data. Prepare per-product figures and agree how to send them, even if you do not export.",
+        "zh": "若您的产品是CBAM货物的原料（如半成品钢或铝），下游出口商需要您的隐含排放作为前体数据。即使不直接出口，也应按产品准备数据并约定提交方式。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung emisi per ton produk",
+            "en": "Emissions per tonne calculator",
+            "zh": "每吨产品排放计算"
+          },
+          "href": "/alat?a=B23"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "k": "mrv-dan-iso",
+      "tema": "cbam",
+      "judul": {
+        "id": "Sistem pengukuran dan verifikasi emisi",
+        "en": "Emissions measurement and verification",
+        "zh": "排放监测与核查"
+      },
+      "isi": {
+        "id": "Untuk CBAM, ikuti metodologi Uni Eropa dan verifikasi oleh verifikator terakreditasi. ISO 14064 berguna sebagai kerangka internal dan pelaporan ESG, tetapi sertifikat ISO saja tidak menggantikan syarat CBAM. Tulis titik ukur, sumber data, dan penanggung jawab dalam satu rencana pemantauan.",
+        "en": "For CBAM, follow the EU methodology and use an accredited verifier. ISO 14064 is useful as an internal and ESG framework, but an ISO certificate alone does not meet CBAM requirements. Put metering points, data sources and owners in one monitoring plan.",
+        "zh": "CBAM须遵循欧盟方法学并由认可机构核查。ISO 14064可作内部及ESG框架，但仅有ISO证书不能满足CBAM要求。请把计量点、数据来源和责任人写进一份监测计划。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyandingkan ISO 14064 dengan metodologi Uni Eropa seolah setara; CBAM memakai metodologinya sendiri.",
+        "en": "The material treats ISO 14064 as equivalent; CBAM uses its own methodology.",
+        "zh": "材料将ISO 14064与欧盟方法等同；CBAM有自己的方法学。"
+      },
+      "sumber": [
+        {
+          "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung emisi per ton produk",
+            "en": "Emissions per tonne calculator",
+            "zh": "每吨产品排放计算"
+          },
+          "href": "/alat?a=B23"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "k": "faktor-emisi-jaringan",
+      "tema": "emisi",
+      "judul": {
+        "id": "Faktor emisi listrik untuk Cakupan 2",
+        "en": "Grid factor for Scope 2",
+        "zh": "范围2电网排放因子"
+      },
+      "isi": {
+        "id": "Data Our World in Data (dari Ember dan Energy Institute) mencatat intensitas karbon listrik Indonesia sekitar 680 g CO2e per kWh pada 2024. Untuk laporan resmi, pakai faktor emisi yang ditetapkan untuk sistem jaringan Anda oleh Kementerian ESDM atau yang diminta standar pelaporan, lalu catat tahun dan sumbernya.",
+        "en": "Our World in Data (from Ember and the Energy Institute) puts Indonesia's electricity carbon intensity at about 680 g CO2e per kWh in 2024. For official reports, use the factor set for your grid by the Energy Ministry or required by your reporting standard, and record year and source.",
+        "zh": "Our World in Data（源自Ember与能源研究院）显示2024年印尼电力碳强度约每kWh 680克CO2e。正式报告应采用能矿部为所在电网规定或报告标准要求的因子，并注明年份和来源。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka bahan 705 g pada 2025 dan 710 g pada 2024 tidak kami temukan. Sumber kami memberi 680 g untuk 2024 dan belum memuat 2025.",
+        "en": "We could not find the material's 705 g (2025) and 710 g (2024). Our source gives 680 g for 2024 and has no 2025 value.",
+        "zh": "未找到材料中2025年705克和2024年710克；本来源2024年为680克，尚无2025年数据。"
+      },
+      "sumber": [
+        {
+          "nama": "Our World in Data, energy dataset (Ember dan Energy Institute)",
+          "url": "https://github.com/owid/energy-data",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung emisi listrik (Cakupan 2)",
+            "en": "Scope 2 calculator",
+            "zh": "范围二排放计算"
+          },
+          "href": "/alat?a=C02"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "k": "pajak-karbon",
+      "tema": "cbam",
+      "judul": {
+        "id": "Status pajak karbon dan CBAM",
+        "en": "Carbon tax status and CBAM",
+        "zh": "碳税现状与CBAM"
+      },
+      "isi": {
+        "id": "UU 7/2021 menetapkan tarif pajak karbon paling rendah Rp30 per kg CO2e (Rp30.000 per ton), tetapi penerapannya belum berjalan luas. Karena itu, anggap belum ada pembayaran karbon dalam negeri yang bisa dikurangkan dari kewajiban CBAM, dan pantau aturan turunannya.",
+        "en": "Law 7/2021 sets a minimum carbon tax of Rp30 per kg CO2e (Rp30,000 per tonne), but it has not been widely applied. So assume there is no domestic carbon payment to deduct from CBAM, and watch for implementing rules.",
+        "zh": "2021年第7号法律规定碳税最低为每kg CO2e 30印尼盾（每吨30,000），但尚未广泛实施。因此应视为暂无可从CBAM扣减的国内碳支出，并关注实施细则。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "UU 7/2021 Harmonisasi Peraturan Perpajakan (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/185162",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Pasar dan pajak karbon",
+            "en": "Carbon market and tax",
+            "zh": "碳市场与碳税"
+          },
+          "href": "/karbon"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "k": "baja-hijau-eaf",
+      "tema": "cbam",
+      "judul": {
+        "id": "Tanur listrik beremisi rendah, tetapi listrik hijau belum dihitung CBAM",
+        "en": "Electric furnaces emit less, but CBAM does not yet count green power",
+        "zh": "电弧炉排放较低，但CBAM暂不计入绿电"
+      },
+      "isi": {
+        "id": "Baja dari tanur busur listrik (EAF) berbahan skrap jauh lebih murah biaya CBAM-nya: contoh IISD 36 euro per ton lawan 574 euro dengan nilai baku. Itu berkat emisi langsung yang rendah dan terverifikasi, bukan listrik hijau, sebab emisi listrik baja belum dihitung CBAM. Usulan memasukkannya sedang dibahas, jadi catat pemakaian listrik Anda dari sekarang.",
+        "en": "Steel from scrap-based electric arc furnaces (EAF) costs far less under CBAM: IISD's example is 36 euros per tonne against 574 euros on default values. That comes from low, verified direct emissions, not green power, because CBAM does not yet count electricity emissions for steel. Including them is under discussion, so start recording your electricity use now.",
+        "zh": "以废钢为原料的电弧炉（EAF）钢CBAM成本低得多：IISD示例为每吨36欧元，而按默认值为574欧元。原因是经核证的直接排放低，而非使用绿电，因为CBAM暂不计入钢铁的电力排放。是否纳入正在讨论，请从现在起记录用电量。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyatakan EAF dengan listrik hijau langsung memperkuat daya saing di Eropa; untuk biaya CBAM 2026 itu tidak tepat. Kapasitas EAF nasional 6 juta ton belum terverifikasi.",
+        "en": "The material says EAFs on green power directly boost competitiveness in the EU; for 2026 CBAM costs that is not accurate. The national EAF capacity of 6 million tonnes is unverified.",
+        "zh": "材料称电弧炉使用绿电可直接提升在欧盟的竞争力；就2026年CBAM成本而言并不准确。全国600万吨电弧炉产能未核实。"
+      },
+      "sumber": [
+        {
+          "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+          "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+          "tanggal": "2026-09"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya CBAM",
+            "en": "CBAM cost calculator",
+            "zh": "CBAM成本计算"
+          },
+          "href": "/alat?a=C01"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "k": "uk-cbam",
+      "tema": "cbam",
+      "judul": {
+        "id": "Inggris juga menerapkan CBAM",
+        "en": "The UK is introducing a CBAM",
+        "zh": "英国也将实施CBAM"
+      },
+      "isi": {
+        "id": "Inggris memberlakukan CBAM mulai 1 Januari 2027 untuk aluminium, semen, pupuk, hidrogen, serta besi dan baja; listrik tidak termasuk. Bila Anda mengekspor ke Inggris, periksa kode barang Anda di panduan resmi dan siapkan data emisi yang sama.",
+        "en": "The UK applies a CBAM from 1 January 2027 to aluminium, cement, fertiliser, hydrogen, and iron and steel; electricity is excluded. If you export to the UK, check your commodity codes in the official guidance and reuse your emissions data.",
+        "zh": "英国自2027年1月1日起对铝、水泥、化肥、氢以及钢铁实施CBAM，不含电力。如出口英国，请在官方指南核对商品编码并沿用排放数据。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "GOV.UK, CBAM policy summary",
+          "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung emisi per ton produk",
+            "en": "Emissions per tonne calculator",
+            "zh": "每吨产品排放计算"
+          },
+          "href": "/alat?a=B23"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "k": "pelaporan-keberlanjutan",
+      "tema": "emisi",
+      "judul": {
+        "id": "Standar pelaporan keberlanjutan PSPK",
+        "en": "PSPK sustainability standards",
+        "zh": "PSPK可持续披露准则"
+      },
+      "isi": {
+        "id": "IAI menetapkan PSPK 1 (umum) dan PSPK 2 (iklim), berlaku efektif 1 Januari 2027. Tanggal itu belum menjawab siapa yang wajib; aturan OJK masih rancangan pada 2026. Mulai uji coba data iklim sekarang, dan tanyakan ke akuntan apakah perusahaan Anda wajib menerapkannya dan sejak kapan.",
+        "en": "IAI has issued PSPK 1 (general) and PSPK 2 (climate), effective 1 January 2027. That date does not settle who must comply; OJK's rule was still a draft in 2026. Start a dry run of climate data now and ask your accountant whether and when your company must apply them.",
+        "zh": "IAI已发布PSPK 1（一般）和PSPK 2（气候），自2027年1月1日生效。该日期并未明确谁必须适用，OJK的规定在2026年仍为草案。现在就试行气候数据收集，并向会计师确认贵公司是否及何时须适用。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut PSAK terkait transisi 2026 sampai 2027; standar yang berlaku adalah PSPK, standar pengungkapan, bukan PSAK.",
+        "en": "The material refers to PSAK; the standards in question are PSPK disclosure standards.",
+        "zh": "材料称PSAK，实际是PSPK披露准则。"
+      },
+      "sumber": [
+        {
+          "nama": "BINUS Accounting, PSPK 1 dan PSPK 2",
+          "url": "https://accounting.binus.ac.id/2026/11/07/2027-tinggal-selangkah-lagi-sudah-siap-hadapi-pspk-1-pspk-2/",
+          "tanggal": "2026-11-07"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari aturannya",
+            "en": "Look up the regulations",
+            "zh": "查阅法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "k": "rencana-90-hari",
+      "tema": "cbam",
+      "judul": {
+        "id": "Rencana 90 hari menghadapi CBAM",
+        "en": "A 90-day CBAM plan",
+        "zh": "应对CBAM的90天计划"
+      },
+      "isi": {
+        "id": "Susun rencana 90 hari: petakan kode CN produk ekspor, sepakati format data dengan pembeli (deklaran CBAM resmi), audit titik ukur energi, pasang meter pada proses beremisi terbesar, lalu bandingkan biaya dengan data aktual dan dengan nilai baku. Beri tiap langkah satu penanggung jawab dan tenggat.",
+        "en": "Draw up a 90-day plan: map the CN codes of your export products, agree a data format with the buyer (the authorised CBAM declarant), audit energy metering points, meter the highest-emitting processes, then compare costs using actual data and default values. Give each step one owner and a deadline.",
+        "zh": "制定 90 天计划：梳理出口产品的 CN 编码，与买方（经授权的 CBAM 申报人）约定数据格式，审查能源计量点，在排放最大的工序装表，再比较使用实际数据和默认值的成本。每一步指定一名负责人和期限。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung emisi per ton produk",
+            "en": "Emissions per tonne calculator",
+            "zh": "每吨产品排放计算"
+          },
+          "href": "/alat?a=B23"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "k": "antrean-kuota-plts",
+      "tema": "plts",
+      "judul": {
+        "id": "Ajukan PLTS atap pada Januari atau Juli",
+        "en": "Apply for rooftop solar in January or July",
+        "zh": "在1月或7月申请屋顶光伏"
+      },
+      "isi": {
+        "id": "Permohonan diajukan pada Januari atau Juli, dan kuota ditetapkan per sistem tenaga listrik lalu dirinci per unit layanan pelanggan (Pasal 9). PLN menjawab paling lama 30 hari kalender setelah batas pengajuan, dan tanpa jawaban dianggap disetujui. Bila kuota habis, Anda masuk daftar tunggu periode berikutnya. Siapkan dokumen jauh sebelum jendela dibuka.",
+        "en": "Applications are filed in January or July, and quotas are set per power system, then broken down by customer service unit (Article 9). PLN answers within 30 calendar days after the window closes, and silence means approval. If quota runs out you join the waiting list for the next period. Prepare documents well ahead.",
+        "zh": "申请须在1月或7月提交，配额按电力系统设定，再细分到客户服务单位（第9条）。PLN须在截止后30个日历日内答复，逾期视为批准。配额用尽则进入下期候补名单。请提前备齐材料。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut kuota per gardu induk dengan siapa cepat dia dapat. Permen memuat kuota per sistem yang dirinci per unit layanan pelanggan dan daftar tunggu, bukan per gardu induk.",
+        "en": "The material says quotas are per substation, first come first served. The regulation sets quotas per system, broken down by customer service unit, with a waiting list, not per substation.",
+        "zh": "材料称配额按变电站先到先得。条例规定按系统设配额并细分到客户服务单位，设候补名单，而非按变电站。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung PLTS atap",
+            "en": "Rooftop solar calculator",
+            "zh": "屋顶光伏计算"
+          },
+          "href": "/investasi#plts-atap"
+        },
+        {
+          "label": {
+            "id": "Alur perizinan",
+            "en": "Permit steps",
+            "zh": "审批流程"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "k": "tanpa-wajib-zero-export",
+      "tema": "plts",
+      "judul": {
+        "id": "Perangkat zero export tidak diwajibkan Permen",
+        "en": "The regulation does not require a zero export device",
+        "zh": "条例未强制防逆流装置"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2024 membolehkan kelebihan listrik mengalir ke jaringan, tetapi tidak diperhitungkan dalam tagihan (Pasal 13). Perangkat zero export atau pembatas daya tidak disebut sebagai kewajiban. Tanyakan PLN setempat apakah ada syarat teknis tambahan sebelum Anda membelinya.",
+        "en": "MEMR Regulation 2/2024 lets surplus flow to the grid but does not count it in your bill (Article 13). It does not make a zero export device mandatory. Ask your local PLN about extra technical requirements before buying one.",
+        "zh": "能矿部2024年第2号条例允许余电流入电网，但不计入电费（第13条），未规定必须安装防逆流装置。购买前请向当地PLN确认是否另有技术要求。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyatakan perangkat dan surat pernyataan zero export wajib. Kami tidak menemukannya di Permen.",
+        "en": "The material says the device and a zero export statement are mandatory. We did not find this in the regulation.",
+        "zh": "材料称装置和声明为强制项，条例中未见。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "k": "izin-di-atas-500kw",
+      "tema": "plts",
+      "judul": {
+        "id": "Izin untuk sistem di atas 500 kW",
+        "en": "Licence above 500 kW",
+        "zh": "500 kW以上许可"
+      },
+      "isi": {
+        "id": "Di atas 500 kW kapasitas inverter pada satu instalasi, Anda wajib punya izin usaha penyediaan tenaga listrik untuk kepentingan sendiri (IUPTLS) dari Menteri atau gubernur. Sampai 500 kW cukup satu kali laporan sebelum pemasangan. Keduanya diproses lewat perizinan berusaha berbasis risiko.",
+        "en": "Above 500 kW of inverter capacity in one installation you need an own-use electricity supply licence (IUPTLS) from the minister or governor. Up to 500 kW a single report before installation is enough. Both go through risk-based business licensing.",
+        "zh": "同一装置逆变器容量超过500 kW须取得自用供电许可（IUPTLS），由部长或省长颁发；500 kW及以下仅需安装前报告一次。两者均经基于风险的营业许可办理。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Alur perizinan",
+            "en": "Permit steps",
+            "zh": "审批流程"
+          },
+          "href": "/perizinan"
+        },
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "k": "integrasi-genset",
+      "tema": "teknis",
+      "judul": {
+        "id": "Selaraskan PLTS dengan genset dan mesin berat",
+        "en": "Coordinate solar with gensets and heavy motors",
+        "zh": "协调光伏与发电机及重载电机"
+      },
+      "isi": {
+        "id": "Inverter PLTS atap minimal punya anti-islanding serta proteksi tegangan, frekuensi, dan arus lebih. Itu belum cukup bila PLTS bekerja bersama genset atau mesin berarus awal besar. Jangan memparalelkan sendiri: minta perencana bersertifikat membuat studi beban, proteksi, dan urutan kerja saat PLN padam, lalu uji sebelum dipakai.",
+        "en": "Rooftop inverters need at least anti-islanding and voltage, frequency and overcurrent protection. That is not enough when solar runs with a genset or machines with high starting current. Never parallel them yourself: have a certified designer study load, protection and the outage sequence, then test before use.",
+        "zh": "屋顶光伏逆变器至少应具备防孤岛及电压、频率、过流保护。但光伏与发电机或大启动电流设备并列运行时仍不够。切勿自行并列：请持证设计者完成负荷、保护和停电切换顺序研究，并在使用前测试。"
+      },
+      "periksa": "sesuai",
+      "catatan": {
+        "id": "Yang bersumber adalah fungsi proteksi inverter (Lampiran I Permen). Saran studi paralel dengan genset adalah praktik keselamatan umum.",
+        "en": "The sourced part is the inverter protection list (Annex I of the regulation). The genset study advice is general safety practice.",
+        "zh": "有来源的是逆变器保护功能（条例附件一）。与发电机并列的研究建议属一般安全做法。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "k": "periksa-struktur-atap",
+      "tema": "teknis",
+      "judul": {
+        "id": "Periksa kekuatan atap sebelum memasang",
+        "en": "Check roof strength before installing",
+        "zh": "安装前检查屋顶承重"
+      },
+      "isi": {
+        "id": "Sebelum memasang modul, minta ahli struktur memeriksa beban atap, rangka, umur penutup atap, dan titik tambat. Simpan laporannya untuk asuransi dan pemilik gedung, lalu perbaiki atap lebih dulu bila sisa umurnya pendek.",
+        "en": "Before installing modules, have a structural engineer check the roof load, frame, age of the roofing and anchor points. Keep the report for the insurer and building owner, and repair the roof first if little service life remains.",
+        "zh": "安装组件前，请结构工程师检查屋顶荷载、框架、屋面材料年限和固定点。保存报告供保险公司和业主使用；若屋面剩余寿命短，应先维修。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 33,
+      "k": "beban-24-jam",
+      "tema": "teknis",
+      "judul": {
+        "id": "Beban 24 jam butuh pasokan gabungan",
+        "en": "Round-the-clock loads need a mix",
+        "zh": "全天负荷需组合供电"
+      },
+      "isi": {
+        "id": "PLTS hanya memasok siang hari, jadi beban malam tetap perlu jaringan PLN, baterai, bioenergi, atau pembangkit lain. Mulai dari data beban per jam sebelum menentukan ukuran sistem, dan minta vendor menunjukkan hitungan penghematannya dari data itu.",
+        "en": "Solar only supplies power in daylight, so night loads still need the PLN grid, batteries, bioenergy or another generator. Start from hourly load data before sizing the system, and ask the vendor to show the savings calculation from that data.",
+        "zh": "光伏只在白天供电，夜间负荷仍需 PLN 电网、电池、生物能源或其他电源。确定系统规模前先收集逐时负荷数据，并要求供应商依据这些数据展示节省测算。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan alat situs",
+            "en": "Calculate with site tools",
+            "zh": "用网站工具计算"
+          },
+          "href": "/alat"
+        },
+        {
+          "label": {
+            "id": "Hitung PLTS atap",
+            "en": "Rooftop solar calculator",
+            "zh": "屋顶光伏计算"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "k": "peak-shaving-baterai",
+      "tema": "teknis",
+      "judul": {
+        "id": "Baterai untuk memangkas beban puncak",
+        "en": "Batteries for peak shaving",
+        "zh": "用电池削峰"
+      },
+      "isi": {
+        "id": "Baterai bisa dipakai untuk menekan pembelian listrik pada jam puncak dan menjaga proses sensitif. Hitung dulu selisih biaya WBP dan LWBP Anda, ukur profil beban per 15 menit, lalu bandingkan penghematan dengan harga, umur siklus, dan biaya ganti baterai.",
+        "en": "Batteries can cut peak-hour purchases and protect sensitive processes. First work out your peak (WBP) versus off-peak (LWBP) cost difference and record the load profile every 15 minutes, then compare the savings with the price, cycle life and replacement cost of the battery.",
+        "zh": "电池可用于减少高峰时段购电并保护敏感工序。先计算峰时（WBP）与非峰时（LWBP）的费用差，按每 15 分钟记录负荷曲线，再把节省额与电池价格、循环寿命和更换成本比较。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung baterai beban puncak",
+            "en": "Peak battery calculator",
+            "zh": "峰时电池计算"
+          },
+          "href": "/alat?a=C06"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "k": "pemantauan-scada",
+      "tema": "teknis",
+      "judul": {
+        "id": "Pantau kinerja secara langsung",
+        "en": "Monitor performance in real time",
+        "zh": "实时监测性能"
+      },
+      "isi": {
+        "id": "Hubungkan PLTS ke dasbor pemantauan (SCADA atau IoT) untuk melihat penurunan kinerja rangkaian panel dan inverter. Tetapkan siapa menerima peringatan, bandingkan produksi dengan perkiraan tiap bulan, dan minta data mentah tetap milik Anda.",
+        "en": "Connect the solar system to a monitoring dashboard (SCADA or IoT) to spot underperforming panel strings and inverters. Decide who receives alerts, compare output with the forecast every month, and require that the raw data remain yours.",
+        "zh": "将光伏系统接入监控看板（SCADA 或物联网），以发现组串和逆变器性能下降。明确谁接收告警，每月对比实际与预测发电量，并要求原始数据归您所有。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 36,
+      "k": "kontraktor-berizin",
+      "tema": "plts",
+      "judul": {
+        "id": "Pakai badan usaha berizin dan urus SLO",
+        "en": "Use a licensed company and get the SLO",
+        "zh": "使用持证企业并办理SLO"
+      },
+      "isi": {
+        "id": "Pemasangan PLTS atap wajib dilakukan badan usaha sesuai aturan ketenagalistrikan (Pasal 21), yang berarti periksa IUJPTL dan sertifikat badan usahanya. Sertifikat Laik Operasi (SLO) wajib untuk sistem di atas 500 kW, dan untuk sistem sampai 500 kW yang panel kontrolnya terpisah (Pasal 24). Sistem kecil yang memenuhi Pasal 25 cukup surat pernyataan dan nomor registrasi Menteri.",
+        "en": "Rooftop solar must be installed by a company complying with electricity rules (Article 21), so check its supporting-services licence (IUJPTL) and business certificate. An operating certificate (SLO) is required above 500 kW, and for systems up to 500 kW with a separate control panel (Article 24). Smaller systems meeting Article 25 need a statement letter and the minister's registration number.",
+        "zh": "屋顶光伏须由符合电力法规的企业安装（第21条），请核查其辅助服务许可（IUJPTL）和企业资质。500 kW以上须取得运行合格证（SLO），500 kW及以下但控制柜分离的系统亦须取得（第24条）。符合第25条的小型系统只需声明书和部长登记号。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Alur perizinan",
+            "en": "Permit steps",
+            "zh": "审批流程"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "k": "proteksi-petir-kebakaran",
+      "tema": "teknis",
+      "judul": {
+        "id": "Pembumian, petir, dan proteksi listrik",
+        "en": "Earthing, surge and electrical protection",
+        "zh": "接地、浪涌与电气保护"
+      },
+      "isi": {
+        "id": "Lampiran Permen ESDM 2/2024 meminta penghantar, proteksi, dan pembumian mengikuti SNI 0225:2020, dan inverter punya proteksi surja, arus lebih, serta gangguan tanah DC. Minta gambar satu garis dan hasil uji pembumian, lalu masukkan pemeriksaan berkala ke program K3.",
+        "en": "The annex to MEMR Regulation 2/2024 requires wiring, protection and earthing to follow SNI 0225:2020, and inverters to have surge, overcurrent and DC ground fault protection. Ask for a single-line diagram and earthing test results, and add checks to your safety programme.",
+        "zh": "能矿部2024年第2号条例附件要求导线、保护和接地遵循SNI 0225:2020，逆变器具备浪涌、过流和直流接地故障保护。请索取单线图和接地测试结果，并纳入安全巡检。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+          "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "k": "bioenergi-pabrik",
+      "tema": "teknis",
+      "judul": {
+        "id": "Bioenergi dari limbah sendiri",
+        "en": "Bioenergy from your own waste",
+        "zh": "利用自身废弃物的生物能源"
+      },
+      "isi": {
+        "id": "Industri perkebunan dan pengolahan dapat menimbang biomassa atau biogas dari limbah organiknya untuk mengurangi bahan bakar fosil. Hitung dulu jumlah, kadar air, dan kesinambungan limbah sepanjang tahun, serta tanyakan persetujuan lingkungan yang diperlukan.",
+        "en": "Plantation and processing industries can consider biomass or biogas from their organic waste to cut fossil fuel use. First measure the quantity, moisture content and year-round continuity of the waste, and ask which environmental approvals are needed.",
+        "zh": "种植和加工企业可考虑利用有机废弃物生产生物质燃料或沼气，以减少化石燃料。先核算废弃物数量、含水率和全年供应稳定性，并了解需要哪些环境许可。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Bioenergi",
+            "en": "Bioenergy",
+            "zh": "生物能源"
+          },
+          "href": "/bioenergi"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "k": "tax-holiday",
+      "tema": "insentif",
+      "judul": {
+        "id": "Tax holiday industri pionir: pengajuan sudah ditutup",
+        "en": "Pioneer tax holiday: applications closed",
+        "zh": "先锋产业免税期：申请已截止"
+      },
+      "isi": {
+        "id": "Fasilitas menurut PMK 130/2020 yang diubah PMK 69/2024 hanya menerima pengajuan sampai 31 Desember 2025. Diberitakan per September 2026 penggantinya belum ditetapkan. Jangan memasukkan tax holiday ke model keuangan proyek baru sebelum aturan pengganti terbit.",
+        "en": "The facility under MoF Reg. 130/2020 as amended by 69/2024 accepted applications only until 31 December 2025. As reported in September 2026, no successor had been issued. Do not put a tax holiday in a new project model until one is.",
+        "zh": "财政部2020年第130号（经2024年第69号修订）条例下的优惠仅受理至2025年12月31日。据2026年9月报道，替代规定尚未出台。出台前不要把免税期计入新项目财务模型。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut fasilitas PMK 130/2020 masih tersedia; masa pengajuannya sudah habis.",
+        "en": "The material presents it as still available; the application window has closed.",
+        "zh": "材料称仍可申请，实际受理期已结束。"
+      },
+      "sumber": [
+        {
+          "nama": "Diberitakan Suara.com, kebijakan tax holiday resmi berakhir",
+          "url": "https://www.suara.com/bisnis/2026/09/10/103234/kebijakan-tax-holiday-resmi-berakhir",
+          "tanggal": "2026-09-10"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "k": "tax-holiday-kek",
+      "tema": "insentif",
+      "judul": {
+        "id": "Tax holiday di Kawasan Ekonomi Khusus",
+        "en": "Tax holiday in Special Economic Zones",
+        "zh": "经济特区免税期"
+      },
+      "isi": {
+        "id": "Di Kawasan Ekonomi Khusus, pelaku usaha pada kegiatan utama dapat memperoleh pengurangan PPh Badan 100% selama 10 tahun (penanaman modal Rp100 miliar sampai di bawah Rp500 miliar), 15 tahun (sampai di bawah Rp1 triliun), atau 20 tahun (Rp1 triliun ke atas), lalu 50% selama 2 tahun berikutnya (Pasal 5 dan 6 PMK 237/PMK.010/2020). PMK ini diubah dengan PMK 33/PMK.010/2021, tetapi kedua pasal itu tidak berubah. Cek syarat terbaru ke administrator KEK sebelum menghitung.",
+        "en": "In Special Economic Zones (KEK), businesses in a main activity can get a 100% corporate income tax reduction for 10 years (investment of Rp100 billion to under Rp500 billion), 15 years (to under Rp1 trillion) or 20 years (Rp1 trillion and above), then 50% for the next 2 years (Articles 5 and 6 of MoF Regulation 237/PMK.010/2020). It was amended by Regulation 33/PMK.010/2021, but these two articles were not changed. Check the latest conditions with the KEK administrator before calculating.",
+        "zh": "在经济特区（KEK），从事主要业务的企业可享受企业所得税 100% 减免：投资额 1000 亿至不足 5000 亿印尼盾为 10 年，不足 1 万亿为 15 年，1 万亿及以上为 20 年；之后 2 年减免 50%（财政部 237/PMK.010/2020 号条例第 5、6 条）。该条例经 33/PMK.010/2021 号条例修订，但这两条未变。测算前请向 KEK 管理机构核实最新条件。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PMK 237/PMK.010/2020 perlakuan perpajakan, kepabeanan, dan cukai di KEK",
+          "url": "https://peraturan.go.id/files/bn1685-2020.pdf",
+          "tanggal": "2020"
+        },
+        {
+          "nama": "PMK 33/PMK.010/2021 perubahan atas PMK 237/PMK.010/2020",
+          "url": "https://peraturan.bpk.go.id/Details/165336/pmk-no-33pmk0102021",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "k": "tax-allowance",
+      "tema": "insentif",
+      "judul": {
+        "id": "Tax allowance PP 78/2019",
+        "en": "Tax allowance under GR 78/2019",
+        "zh": "2019年第78号条例税收津贴"
+      },
+      "isi": {
+        "id": "Untuk bidang usaha tertentu, PP 78/2019 memberi pengurangan penghasilan neto 30% dari nilai aktiva tetap (5% per tahun selama 6 tahun), penyusutan dipercepat, PPh dividen 10% bagi wajib pajak luar negeri, dan kompensasi kerugian lebih lama, sampai 10 tahun. Cocokkan bidang usaha (KBLI) Anda di lampiran dan ajukan sebelum mulai berproduksi komersial (Pasal 5).",
+        "en": "For certain sectors GR 78/2019 gives a 30% net income reduction on fixed assets (5% a year for 6 years), accelerated depreciation, 10% dividend tax for foreign taxpayers and longer loss carry-forward, up to 10 years. Match your business code (KBLI) to the annex and apply before commercial production starts (Article 5).",
+        "zh": "对特定行业，2019年第78号条例给予固定资产投资额30%的净所得扣减（6年每年5%）、加速折旧、外国纳税人股息税10%以及最长10年亏损结转。请对照附件中的KBLI并在商业投产前申请（第5条）。"
+      },
+      "periksa": "sesuai",
+      "catatan": {
+        "id": "Aturan pelaksananya, PMK 11/PMK.010/2020, sudah dicabut dan digantikan PMK 81/2024. Pakai tata cara yang baru.",
+        "en": "Its implementing rule, MoF Reg. 11/2020, was revoked and replaced by MoF Reg. 81/2024. Use the new procedure.",
+        "zh": "其实施细则（财政部2020年第11号）已被2024年第81号取代，请按新程序办理。"
+      },
+      "sumber": [
+        {
+          "nama": "PP 78/2019 Fasilitas PPh untuk Penanaman Modal (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/126141/pp-no-78-tahun-2019",
+          "tanggal": "2019"
+        },
+        {
+          "nama": "PMK 81/2024 (JDIH BPK), daftar aturan yang dicabut",
+          "url": "https://peraturan.bpk.go.id/Details/306614/pmk-no-81-tahun-2024",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "k": "bebas-bea-masuk",
+      "tema": "insentif",
+      "judul": {
+        "id": "Pembebasan bea masuk barang modal",
+        "en": "Import duty exemption for capital goods",
+        "zh": "资本货物进口关税减免"
+      },
+      "isi": {
+        "id": "PMK 176/PMK.011/2009 (terakhir diubah PMK 188/PMK.010/2015) memberi pembebasan bea masuk mesin untuk pembangunan atau pengembangan industri, dengan masa impor 2 tahun. Setelah siap produksi, industri barang bisa mendapat pembebasan bahan paling lama 2 tahun, atau 4 tahun bila memakai mesin dalam negeri paling sedikit 30%. Ajukan ke BKPM sebelum barang dikirim. Pembangkit untuk umum memakai PMK 66/PMK.010/2015.",
+        "en": "MoF Reg. 176/2009 (last amended by 188/2015) exempts import duty on machinery to build or expand an industry, with a 2 year import window. Once ready to produce, goods manufacturers may get relief on materials for up to 2 years, or 4 years if at least 30% of machinery is domestic. Apply to BKPM, the investment agency, before shipping. Public power plants use MoF Reg. 66/2015.",
+        "zh": "财政部2009年第176号条例（最近经2015年第188号修订）对新建或扩建工业所需机器免征进口关税，进口期2年。具备投产条件后，制造企业的原料可免税最长2年；国产机器占比至少30%的为4年。请在发货前向投资部门BKPM申请。公共电站适用2015年第66号条例。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut persetujuan otomatis 5 hari; aturan menyebut paling lambat 7 hari kerja sejak permohonan lengkap (Pasal 9). Kami memakai naskah satu kesatuan per April 2024, jadi cek perubahan sesudahnya.",
+        "en": "The material says automatic approval in 5 days; the rule says within 7 working days of a complete application (Article 9). We used the April 2024 consolidated text, so check later changes.",
+        "zh": "材料称5天自动批准；条例规定自申请齐全起7个工作日内（第9条）。我们使用2024年4月的合并文本，请核查此后修订。"
+      },
+      "sumber": [
+        {
+          "nama": "PMK 176/PMK.011/2009, pembebasan bea masuk penanaman modal (JDIH Kemenkeu)",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1b31ddd2-45c8-4743-9735-8f0b31c7415b/PMK%20176%202009.pdf",
+          "tanggal": "2009"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "k": "bea-masuk-nol-kek",
+      "tema": "insentif",
+      "judul": {
+        "id": "Bea masuk 0% untuk hasil produksi KEK berkandungan lokal 40%",
+        "en": "0% import duty for SEZ products with 40% local value",
+        "zh": "经济特区产品本地价值达40%可零关税"
+      },
+      "isi": {
+        "id": "PP 40/2021 Pasal 95 menetapkan bea masuk 0% bagi barang hasil produksi pelaku usaha KEK yang dijual ke dalam negeri, bila nilai kandungan lokalnya paling sedikit 40%. Syaratnya surat keterangan nilai kandungan lokal dari penerbit surat keterangan asal di KEK. PPN tetap terutang. Pastikan perhitungannya ke administrator KEK dan Bea Cukai.",
+        "en": "Article 95 of GR 40/2021 sets 0% import duty on goods made by SEZ businesses and sold domestically if local value content is at least 40%. You need a local content statement from the SEZ body that issues certificates of origin. VAT is still due. Confirm the calculation with the SEZ administrator and Customs.",
+        "zh": "2021年第40号政府条例第95条规定，经济特区企业生产并销往国内的货物，本地价值含量至少40%的，进口关税为0%。须由特区内原产地证书签发机构出具本地含量证明。增值税仍须缴纳。请向特区管理机构和海关确认算法。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebutnya TKDN. Aturan ini memakai nilai kandungan lokal dengan cara hitung nilai regional (RVC), berbeda dari sertifikat TKDN.",
+        "en": "The material calls it TKDN. This rule uses local value content on a regional value (RVC) method, which differs from a TKDN certificate.",
+        "zh": "材料称之为TKDN。该规定采用区域价值成分（RVC）计算的本地价值含量，与TKDN证书不同。"
+      },
+      "sumber": [
+        {
+          "nama": "PP 40/2021 Penyelenggaraan Kawasan Ekonomi Khusus (JDIH Kemenkeu)",
+          "url": "https://jdih.kemenkeu.go.id/download/1b7b2afe-0492-4675-9f3d-5bd409be14ab/40TAHUN2021PP.pdf",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "ppn-tidak-dipungut-kek",
+      "tema": "insentif",
+      "judul": {
+        "id": "PPN tidak dipungut di KEK",
+        "en": "VAT not collected in SEZs",
+        "zh": "经济特区增值税不征收"
+      },
+      "isi": {
+        "id": "PP 40/2021 memberi fasilitas pajak dalam rangka impor dan PPN atau PPnBM tidak dipungut atas impor serta penyerahan barang tertentu di KEK. Penjualan barang dari KEK ke dalam negeri tetap terutang PPN. Syaratnya berbeda menurut jenis barang dan pelaku, jadi konfirmasi ke administrator KEK dan kantor pajak sebelum bertransaksi.",
+        "en": "GR 40/2021 provides that import taxes and VAT or luxury tax are not collected on certain imports and supplies in SEZs. Sales from an SEZ to the domestic market remain subject to VAT. Conditions vary by goods and business, so confirm with the SEZ administrator and tax office first.",
+        "zh": "2021年第40号政府条例对经济特区内特定进口与货物交付不征进口环节税及增值税、奢侈品税。从特区销往国内仍须缴纳增值税。条件因货物和主体而异，交易前请向特区管理机构和税务部门确认。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PP 40/2021 Penyelenggaraan Kawasan Ekonomi Khusus (JDIH Kemenkeu)",
+          "url": "https://jdih.kemenkeu.go.id/download/1b7b2afe-0492-4675-9f3d-5bd409be14ab/40TAHUN2021PP.pdf",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "k": "pajak-daerah-kek",
+      "tema": "insentif",
+      "judul": {
+        "id": "Keringanan pajak daerah 50% sampai 100% di KEK",
+        "en": "Regional tax relief of 50% to 100% in SEZs",
+        "zh": "经济特区地方税减免50%至100%"
+      },
+      "isi": {
+        "id": "PP 40/2021 meminta pemerintah daerah memberi pengurangan pajak daerah dan retribusi bagi badan usaha dan pelaku usaha di KEK, paling rendah 50% dan paling tinggi 100%, sedikitnya untuk BPHTB dan PBB. Periksa peraturan daerah tempat KEK Anda untuk besaran dan cara mengajukannya.",
+        "en": "GR 40/2021 requires regional governments to reduce regional taxes and levies for businesses in SEZs by at least 50% and at most 100%, including at least land transfer duty and property tax. Check the local regulation for the rate and procedure.",
+        "zh": "2021年第40号条例要求地方政府对经济特区企业的地方税费减免50%至100%，至少涵盖土地取得税和房地产税。具体比例和程序请查阅当地法规。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PP 40/2021 Penyelenggaraan Kawasan Ekonomi Khusus (JDIH Kemenkeu)",
+          "url": "https://jdih.kemenkeu.go.id/download/1b7b2afe-0492-4675-9f3d-5bd409be14ab/40TAHUN2021PP.pdf",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "k": "super-tax-deduction",
+      "tema": "insentif",
+      "judul": {
+        "id": "Super tax deduction vokasi dan riset",
+        "en": "Super deductions for training and research",
+        "zh": "职业培训与研发超额扣除"
+      },
+      "isi": {
+        "id": "PP 45/2019 memberi pengurangan penghasilan bruto sampai 200% dari biaya magang dan vokasi tertentu (PMK 128/2019) dan sampai 300% dari biaya penelitian dan pengembangan tertentu (sejak 2025 diatur PMK 81/2024). Ajukan pemberitahuan atau proposal lewat OSS sebelum kegiatan dimulai, lalu simpan perjanjian kerja sama dan bukti biayanya.",
+        "en": "GR 45/2019 allows deductions of up to 200% of certain apprenticeship and vocational costs (MoF 128/2019) and up to 300% of certain research and development costs (governed by MoF 81/2024 since 2025). File the notification or proposal through OSS before starting, and keep the cooperation agreement and cost evidence.",
+        "zh": "2019年第45号条例允许特定实习和职业培训费用最高按200%扣除（财政部2019年第128号），特定研发费用最高按300%扣除（自2025年起适用2024年第81号）。请在开始前经OSS提交通知或方案，并保存合作协议和费用凭证。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan merujuk PMK 153/2020 untuk riset; aturan itu dicabut PMK 81/2024 sejak 1 Januari 2025. Angka 300% terbaca di abstrak PMK 153/2020; pastikan syarat terbarunya di PMK 81/2024.",
+        "en": "The material cites MoF 153/2020 for research; it was revoked by MoF 81/2024 from 1 January 2025. The 300% figure is from the abstract of MoF 153/2020; confirm current terms in MoF 81/2024.",
+        "zh": "材料引用的研发规定（财政部2020年第153号）自2025年1月1日起被2024年第81号废止。300%见于第153号摘要，请在第81号中确认现行条件。"
+      },
+      "sumber": [
+        {
+          "nama": "EY, Indonesia super deduction update (PMK 128/2019)",
+          "url": "https://ey.com/content/dam/ey-unified-site/ey-com/en-id/services/tax-service/documents/update-on-super-deduction.pdf",
+          "tanggal": "2019"
+        },
+        {
+          "nama": "PMK 153/PMK.010/2020 (JDIH BPK), status dicabut",
+          "url": "https://peraturan.bpk.go.id/Details/148409/pmk-no-153pmk0102020",
+          "tanggal": "2020"
+        },
+        {
+          "nama": "DDTC News, PMK 81/2024 perbarui ketentuan supertax deduction",
+          "url": "https://news.ddtc.co.id/berita/nasional/1807141/pmk-812024-perbarui-ketentuan-supertax-deduction-begini-perinciannya",
+          "tanggal": "2024-11-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "k": "hambatan-administrasi",
+      "tema": "insentif",
+      "judul": {
+        "id": "Antisipasi hambatan administrasi insentif",
+        "en": "Plan for incentive red tape",
+        "zh": "预判优惠政策的行政障碍"
+      },
+      "isi": {
+        "id": "Pusat Studi Energi UGM menilai insentif pajak untuk energi terbarukan belum banyak dimanfaatkan pengembang (DDTC News, Juni 2023). Agar pengajuan Anda lancar, siapkan daftar dokumen, jadwal, dan satu penanggung jawab sebelum mengajukan, serta rapikan pembukuan sejak awal proyek.",
+        "en": "The Centre for Energy Studies at Universitas Gadjah Mada (UGM) judged that developers had made little use of tax incentives for renewable energy (DDTC News, June 2023). To keep your application smooth, prepare a document list, a schedule and one person in charge before filing, and keep the books in order from the start of the project.",
+        "zh": "加查马达大学（UGM）能源研究中心认为，开发商对可再生能源税收优惠的利用还不多（DDTC News，2023年6月）。为使申请顺利，提交前请备好文件清单、时间表并指定一名负责人，并从项目一开始就做好账目。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut kajian Kementerian Keuangan dan temuan BPK tentang alasan pengembang ragu; keduanya tidak ditemukan, jadi diganti dengan penilaian UGM yang bisa dibaca.",
+        "en": "The material cited a Ministry of Finance study and findings by BPK (the state audit board) on why developers hesitate; neither was found, so they were replaced with the UGM assessment that could be read.",
+        "zh": "原资料引用财政部研究和国家审计署（BPK）的结论来说明开发商的顾虑；两者均未找到，已改用可查阅的 UGM 评估。"
+      },
+      "sumber": [
+        {
+          "nama": "DDTC News, pemanfaatan insentif fiskal untuk energi terbarukan belum optimal",
+          "url": "https://news.ddtc.co.id/pemanfaatan-insentif-fiskal-untuk-energi-terbarukan-belum-optimal-1794900",
+          "tanggal": "2023-06-07"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif fiskal",
+            "en": "Fiscal incentives",
+            "zh": "财政激励"
+          },
+          "href": "/investasi#insentif"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "k": "talangan-ppn-impor",
+      "tema": "insentif",
+      "judul": {
+        "id": "Risiko dana talangan PPN impor",
+        "en": "Import VAT bridging risk",
+        "zh": "进口增值税垫资风险"
+      },
+      "isi": {
+        "id": "Bila fasilitas pajak impor terlambat terbit, Anda mungkin harus menalangi pajaknya sehingga arus kas dan imbal hasil proyek terganggu. Masukkan skenario keterlambatan ke arus kas dan ajukan permohonan fasilitas jauh sebelum barang tiba di pelabuhan.",
+        "en": "If an import tax facility is issued late, you may have to advance the tax yourself, hurting cash flow and project returns. Add a delay scenario to your cash flow and apply for the facility well before the goods reach port.",
+        "zh": "若进口税收优惠批复延迟，您可能需要先行垫付税款，影响现金流和项目回报。请在现金流中加入延迟情景，并在货物到港前尽早申请。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan alat situs",
+            "en": "Calculate with site tools",
+            "zh": "用网站工具计算"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "k": "lapor-pajak-tetap",
+      "tema": "insentif",
+      "judul": {
+        "id": "Tetap wajib lapor meski dapat fasilitas",
+        "en": "Reporting duties continue with incentives",
+        "zh": "享受优惠仍须申报"
+      },
+      "isi": {
+        "id": "Fasilitas tidak menghapus kewajiban melapor. Contohnya, pelaku usaha di KEK yang mendapat fasilitas PPh wajib melaporkan realisasi penanaman modal sampai mulai berproduksi komersial, lalu realisasi produksi, setiap tahun pajak dan paling lambat 30 hari setelah tahun pajak berakhir (Pasal 17 PMK 237/PMK.010/2020). Fasilitas dicabut bila laporan tetap tidak disampaikan setelah dua teguran tertulis (Pasal 20). Catat tenggatnya sejak keputusan terbit, dan tetap tertib membukukan serta melapor SPT.",
+        "en": "A facility does not remove reporting duties. For example, businesses in a KEK (Special Economic Zone) that receive an income tax facility must report realised investment until commercial production starts, then realised production, for every tax year and no later than 30 days after it ends (Article 17 of MoF Regulation 237/PMK.010/2020). The facility is revoked if the report is still not filed after two written warnings (Article 20). Note the deadlines from the day the decision is issued, and keep proper books and tax returns.",
+        "zh": "享受优惠并不免除报告义务。例如，在经济特区（KEK）享受所得税优惠的企业，在开始商业生产前须报告投资实现情况，之后须报告生产实现情况，每个纳税年度一次，最迟在年度结束后 30 天内提交（财政部 237/PMK.010/2020 号条例第 17 条）。经两次书面警告仍不提交的，优惠将被撤销（第 20 条）。请自决定下达之日起记录各项期限，并保持账目和纳税申报规范。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Jenis laporan, tenggat 30 hari, dan akibat pencabutan disesuaikan dengan bunyi pasalnya.",
+        "en": "The report types, the 30-day deadline and the revocation were aligned with the wording of the articles.",
+        "zh": "报告类型、30 天期限和撤销后果已按条文原文更正。"
+      },
+      "sumber": [
+        {
+          "nama": "PMK 237/PMK.010/2020 perlakuan perpajakan, kepabeanan, dan cukai di KEK",
+          "url": "https://peraturan.go.id/files/bn1685-2020.pdf",
+          "tanggal": "2020"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 50,
+      "k": "jejaring-asosiasi",
+      "tema": "emisi",
+      "judul": {
+        "id": "Ikuti asosiasi untuk memantau aturan",
+        "en": "Join associations to track rules",
+        "zh": "加入协会跟踪政策"
+      },
+      "isi": {
+        "id": "Bergabung dengan jejaring seperti METI, AESI, atau APLSI dapat membantu Anda memantau perubahan aturan energi, kuota, pasar karbon, dan insentif. Tentukan satu orang yang hadir dan meneruskan ringkasan bulanan ke tim operasi dan keuangan.",
+        "en": "Joining networks such as METI, AESI or APLSI can help you track changes to energy rules, quotas, the carbon market and incentives. Appoint one person to attend and send a monthly summary to the operations and finance teams.",
+        "zh": "加入 METI、AESI 或 APLSI 等行业网络，有助于跟踪能源法规、配额、碳市场和优惠政策的变化。指定一人参加，并每月向运营和财务团队汇总通报。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Direktori organisasi",
+            "en": "Organisation directory",
+            "zh": "机构名录"
+          },
+          "href": "/direktori"
+        }
+      ]
+    }
+  ],
+  "tabel": [
+    {
+      "judul": {
+        "id": "Tarif listrik usaha, triwulan IV 2026 (Rp per kWh)",
+        "en": "Business electricity tariffs, Q4 2026 (Rp per kWh)",
+        "zh": "2026年第四季度企业电价（每kWh印尼盾）"
+      },
+      "kolom": [
+        {
+          "id": "Golongan",
+          "en": "Class",
+          "zh": "类别"
+        },
+        {
+          "id": "Daya",
+          "en": "Capacity",
+          "zh": "容量"
+        },
+        {
+          "id": "Tarif",
+          "en": "Tariff",
+          "zh": "电价"
+        }
+      ],
+      "baris": [
+        [
+          "B-2",
+          {
+            "id": "6.600 VA sampai 200 kVA",
+            "en": "6,600 VA to 200 kVA",
+            "zh": "6,600 VA至200 kVA"
+          },
+          {
+            "id": "1.444,70",
+            "en": "1,444.70",
+            "zh": "1,444.70"
+          }
+        ],
+        [
+          "B-3 / I-3",
+          {
+            "id": "di atas 200 kVA",
+            "en": "above 200 kVA",
+            "zh": "200 kVA以上"
+          },
+          {
+            "id": "LWBP 1.035,78; WBP K x 1.035,78; kVArh 1.114,74",
+            "en": "Off-peak 1,035.78; peak K x 1,035.78; kVArh 1,114.74",
+            "zh": "谷平 1,035.78；峰 K×1,035.78；无功 1,114.74"
+          }
+        ],
+        [
+          "I-4",
+          {
+            "id": "30.000 kVA ke atas",
+            "en": "30,000 kVA and above",
+            "zh": "30,000 kVA及以上"
+          },
+          {
+            "id": "996,74",
+            "en": "996.74",
+            "zh": "996.74"
+          }
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, bahan sosialisasi Permen ESDM 7/2024 (struktur tarif)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b33bc-bahan-tayang-sosialisasi-permen-esdm-nomor-7-tahun-2024-direktur-pembinaan-pengusahaan-ketenagalistrikan.pdf",
+          "tanggal": "2024"
+        },
+        {
+          "nama": "Diberitakan Metro TV News, tarif listrik 26 sampai 31 Oktober 2026",
+          "url": "https://www.metrotvnews.com/read/KYVC0xdL-rincian-lengkap-tarif-listrik-periode-26-31-oktober-2026",
+          "tanggal": "2026-10"
+        },
+        {
+          "nama": "PLN, siaran pers tarif triwulan IV 2026",
+          "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
+          "tanggal": "2026-11-03"
+        }
+      ],
+      "catatan": {
+        "id": "Bahan memuat Rp1.112 untuk I-2; golongan I-2 tidak ada di daftar tarif nonsubsidi yang kami baca. Rp1.114,74 untuk B-3 dan I-3 adalah biaya kVArh, walau media menulisnya per kWh. Periksa rekening Anda.",
+        "en": "The material lists Rp1,112 for I-2, which is not in the non-subsidised list we read. Rp1,114.74 for B-3 and I-3 is the kVArh charge, although media list it per kWh. Check your bill.",
+        "zh": "材料称I-2为1,112，非补贴清单中未见该类别。B-3、I-3的1,114.74为无功电量费（媒体误写为每kWh电价），请核对账单。"
+      }
+    },
+    {
+      "judul": {
+        "id": "Perbandingan skema PLTS",
+        "en": "Solar schemes compared",
+        "zh": "光伏模式比较"
+      },
+      "kolom": [
+        {
+          "id": "Skema",
+          "en": "Scheme",
+          "zh": "模式"
+        },
+        {
+          "id": "Ciri",
+          "en": "Features",
+          "zh": "特点"
+        }
+      ],
+      "baris": [
+        [
+          {
+            "id": "Beli sendiri (EPC)",
+            "en": "Buy outright (EPC)",
+            "zh": "自购(EPC)"
+          },
+          {
+            "id": "Modal sendiri, aset milik Anda, perawatan ditanggung sendiri",
+            "en": "Own capital, you own the asset and maintain it",
+            "zh": "自有资金，资产归您，自行运维"
+          }
+        ],
+        [
+          "PPA",
+          {
+            "id": "Tanpa modal awal, bayar per kWh, kontrak biasanya 15 sampai 20 tahun",
+            "en": "No upfront capital, pay per kWh, usually 15 to 20 years",
+            "zh": "零初始投资，按kWh付费，通常15至20年"
+          }
+        ],
+        [
+          {
+            "id": "Sewa atau EaaS",
+            "en": "Lease or EaaS",
+            "zh": "租赁或EaaS"
+          },
+          {
+            "id": "Biaya bulanan dibayar dari penghematan",
+            "en": "Monthly fee paid from savings",
+            "zh": "用节省额支付月费"
+          }
+        ],
+        [
+          {
+            "id": "Kisaran biaya pasang",
+            "en": "Installed cost range",
+            "zh": "安装成本区间"
+          },
+          {
+            "id": "Menurut bahan Rp10 sampai 16 juta per kWp, hipotesis",
+            "en": "Material says Rp10 to 16 million per kWp, a hypothesis",
+            "zh": "材料称每kWp 1000万至1600万盾，属假设"
+          }
+        ]
+      ],
+      "sumber": [],
+      "catatan": {
+        "id": "Ringkasan dari bahan METI; ciri dan kisaran harga belum diverifikasi dengan penawaran atau survei.",
+        "en": "Summary of METI material; features and price range are not verified against quotes or surveys.",
+        "zh": "METI材料摘要，特点和价格区间未经报价或调查核实。"
+      }
+    }
+  ]
+}

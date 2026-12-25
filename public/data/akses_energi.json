@@ -1947,8 +1947,8 @@
   }
  },
  "metode": {
-  "id": "Rasio elektrifikasi, desa berlistrik 2024, dan konsumsi per kapita memakai kelistrikan.json dan desa_listrik.json (Statistik Ketenagalistrikan 2024); data 2025 dan 2026 dari keterangan resmi yang dimuat media dan diberi label Media. Dua ukuran desa berbeda: \"desa berlistrik\" 2024 menghitung PLN dan non-PLN (PLTS, diesel komunal), \"RD PLN\" 2026 hanya jaringan PLN, sehingga angkanya tidak boleh dibandingkan langsung.",
-  "en": "Electrification ratio, 2024 electrified villages and per-capita use come from kelistrikan.json and desa_listrik.json (Electricity Statistics 2024); 2025 and 2026 data come from official statements reported by media and are labelled Media. Two village measures differ: 2024 \"electrified villages\" counts PLN and non-PLN (solar, communal diesel), 2026 \"RD PLN\" counts the PLN grid only, so they must not be compared directly."
+  "id": "Rasio elektrifikasi, desa berlistrik 2024, dan konsumsi per kapita memakai data kelistrikan METI dan data desa berlistrik (Statistik Ketenagalistrikan 2024); data 2025 dan 2026 dari keterangan resmi yang dimuat media dan diberi label Media. Dua ukuran desa berbeda: \"desa berlistrik\" 2024 menghitung PLN dan non-PLN (PLTS, diesel komunal), \"RD PLN\" 2026 hanya jaringan PLN, sehingga angkanya tidak boleh dibandingkan langsung.",
+  "en": "Electrification ratio, 2024 electrified villages and per-capita use come from METI electricity data and electrified village data (Electricity Statistics 2024); 2025 and 2026 data come from official statements reported by media and are labelled Media. Two village measures differ: 2024 \"electrified villages\" counts PLN and non-PLN (solar, communal diesel), 2026 \"RD PLN\" counts the PLN grid only, so they must not be compared directly."
  },
  "celah": [
   {

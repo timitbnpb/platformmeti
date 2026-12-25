@@ -84,7 +84,7 @@
 .enb-svg{display:block;max-width:100%;height:auto}
 .enb-grid{stroke:var(--line);stroke-width:1}
 .enb-baris{stroke:var(--line-cell);stroke-width:1;stroke-dasharray:3 4}
-.enb-kini{stroke:var(--brand);stroke-width:2;stroke-dasharray:5 4}
+.enb-kini{stroke:var(--isi-data);stroke-width:2;stroke-dasharray:5 4}
 .enb-tx{fill:var(--ink2);font:500 var(--t-kecil) var(--font)}.enb-tx-b{fill:var(--ink);font-weight:700}.enb-tx-v{fill:var(--ink);font-weight:600}
 .enb-dot{fill:var(--c,var(--ink2));stroke:var(--card);stroke-width:2;cursor:pointer;transition:opacity .15s}
 .enb-tgt{fill:var(--card);stroke:var(--c,var(--ink2));stroke-width:2.5}
@@ -94,7 +94,7 @@
 .enb-leg{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--ink2);font-size:var(--t-kecil)}
 .enb-leg li{display:inline-flex;align-items:center;gap:8px}
 .enb-leg i{display:block;width:14px;height:14px;border-radius:4px}
-.enb-leg-p{border-radius:50%!important;background:var(--ink2)}.enb-leg-t{background:var(--card);border:2px solid var(--ink2);transform:rotate(45deg) scale(.8)}.enb-leg-k{height:3px!important;background:var(--brand)}
+.enb-leg-p{border-radius:50%!important;background:var(--ink2)}.enb-leg-t{background:var(--card);border:2px solid var(--ink2);transform:rotate(45deg) scale(.8)}.enb-leg-k{height:3px!important;background:var(--isi-data)}
 .enb-dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
 .enb-h3{margin:0 0 8px;font:700 var(--t-label)/var(--lh-rapat) var(--font);color:var(--ink2)}
 /* rincian, kandidat */

@@ -4,7 +4,7 @@ import { B, t, ex, num, esc, ikon, tx, bukti, buktiS, kakiSumber, tabel, kolomSv
 const K = () => B.pltu.kandidat;
 const resmi = () => K().filter((k) => k.jalur.some((j) => j === "jetp" || j === "etm"));
 function kartu() {
-  return resmi().map((k) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(k.status === "dibatalkan" ? "peringatan" : "linimasa", 22)}<b>${esc(k.nama)}</b></div><p class="tpl-baris">${pilJenis("tpl.pn.st.", k.status)} ${k.jalur.map((j) => pilJenis("tpl.pn.jalur.", j)).join(" ")}</p><p class="tpl-angka">${esc(num(k.mw, 0))} <small>MW</small></p><p>${esc(tx(k.catatan))}</p><p class="jm-bantu">${esc(t("tpl.pn.target", { a: k.tahun_asal ?? k.tahun_target ?? "-", b: k.tahun_target ?? "-" }))}</p>${buktiS((k.sumber_ids || [])[0], k.tingkat_bukti)}</div>`).join("");
+  return resmi().map((k) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(k.status === "dibatalkan" ? "peringatan" : "linimasa", 22)}<b>${esc(k.nama)}</b></div><p class="jm-md-baris">${pilJenis("tpl.pn.st.", k.status)} ${k.jalur.map((j) => pilJenis("tpl.pn.jalur.", j)).join(" ")}</p><p class="jm-md-angka">${esc(num(k.mw, 0))} <small>MW</small></p><p>${esc(tx(k.catatan))}</p><p class="jm-bantu">${esc(t("tpl.pn.target", { a: k.tahun_asal ?? k.tahun_target ?? "-", b: k.tahun_target ?? "-" }))}</p>${buktiS((k.sumber_ids || [])[0], k.tingkat_bukti)}</div>`).join("");
 }
 function biaya() {
   const el = document.getElementById("tpl-p-biaya"); if (!el) return;

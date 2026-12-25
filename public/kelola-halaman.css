@@ -1,0 +1,25 @@
+/* /kelola-halaman: penyunting blok. Hanya token tema. */
+.hl-editor{display:grid;gap:16px;min-width:0;padding-bottom:64px}
+.hl-bilah{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:16px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);box-shadow:var(--shadow)}
+.hl-ket p{margin:0 0 6px;font-size:var(--t-h3);color:var(--head)}
+.hl-bilah .jm-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.hl-editor .jm-tbl{min-height:var(--target);min-width:var(--target);justify-content:center}
+.hl-daftar{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+.hl-sunting{min-width:0;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);box-shadow:var(--shadow)}
+.hl-sunting:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.hl-sunting>header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.hl-sunting h2{margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head)}
+.hl-alat{display:flex;gap:8px}
+.hl-naik .jm-ik,.hl-turun .jm-ik{transform:rotate(90deg)}
+.hl-sunting>.jm-form{padding:16px;gap:16px}
+.hl-sunting textarea{resize:vertical}
+.hl-butir{display:grid;gap:14px;min-width:0;margin:0;padding:14px;border:1px solid var(--line);border-radius:var(--r)}
+.hl-butir legend{padding:0 6px;font-weight:700;color:var(--ink2)}
+.hl-butir>.jm-tbl{justify-self:end}
+.hl-unggah input[type=file]{min-height:var(--target);padding:9px 12px}
+.hl-terpilih{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.hl-terpilih img{width:96px;height:72px;object-fit:cover;border-radius:var(--r-sm)}
+.hl-terpilih span{flex:1;min-width:0;overflow-wrap:anywhere}
+.hl-terpilih b,.hl-terpilih small{display:block}
+.hl-tambah{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px}
+.hl-tambah .jm-medan{min-width:min(100%,280px)}

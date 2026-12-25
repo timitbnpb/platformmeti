@@ -744,7 +744,29 @@ export async function sapu(env, sekarang = kini()) {
   ]).catch(() => {});
   // gelombang 4: undangan organisasi kedaluwarsa (0045) dan perkenalan 30 hari tanpa gerak (0046); tabel belum ada = lewati
   const g4 = { undangan: await orgUndanganSapu(env, sekarang).catch(() => null), perkenalan: await perkenalanSapu(env, sekarang).catch(() => null) };
-  return { sesi: a.meta.changes, laju: b.meta.changes, tautan: c.meta.changes, ...g4 };
+  const daftar = await pendaftaranSapu(env, sekarang).catch(() => null);
+  return { sesi: a.meta.changes, laju: b.meta.changes, tautan: c.meta.changes, daftar, ...g4 };
+}
+
+// Retensi: hanya bila pemilik memasang RETENSI_DAFTAR="1" (bawaan mati, belum diputuskan pemilik). Pendaftaran DITOLAK lebih dari 90 hari dihapus permanen bersama objek R2-nya; bukti dan pembayaran ikut lewat ON DELETE CASCADE.
+// Catatan bayangan (surel sudah terdaftar, daftar.js) berumur sama. Maksimal 100 baris per sapuan.
+export async function pendaftaranSapu(env, sekarang = kini()) {
+  const batas = sekarang - 90 * 86400;
+  const { results } = env.RETENSI_DAFTAR !== "1" ? { results: [] } : await env.DB.prepare("SELECT id, foto_kunci FROM pendaftaran WHERE status = 'ditolak' AND diputus_pada < ? ORDER BY id LIMIT 100").bind(batas).all();
+  let hapus = 0;
+  if (results.length) {
+    const id = results.map((r) => r.id), tanya = id.map(() => "?").join(",");
+    const bukti = (await env.DB.prepare(`SELECT kunci_r2 FROM pendaftaran_bukti WHERE pendaftaran_id IN (${tanya})`).bind(...id).all()).results;
+    const kunci = [...results.map((r) => r.foto_kunci), ...bukti.map((r) => r.kunci_r2)].filter(Boolean);
+    // R2 dulu: bila gagal, barisnya tetap ada dan dicoba lagi besok (tak ada objek yatim). Tanpa binding R2, baris berberkas dibiarkan.
+    if (kunci.length && !env.BERKAS) return { hapus: 0 };
+    if (kunci.length) await env.BERKAS.delete(kunci);
+    await env.DB.prepare(`DELETE FROM pendaftaran WHERE status = 'ditolak' AND id IN (${tanya})`).bind(...id).run();
+    hapus = results.length; // meta.changes D1 ikut menghitung baris cascade
+  }
+  const lama = (await env.BERKAS?.list?.({ prefix: "daftar/bayangan/", limit: 1000 }))?.objects?.filter((o) => o.uploaded.getTime() / 1000 < batas) ?? [];
+  if (lama.length) await env.BERKAS.delete(lama.map((o) => o.key));
+  return { hapus };
 }
 // Rehash diam-diam ke iterasi lebih tinggi saat masuk: sandi sama, TANPA mencabut sesi atau menyentuh status (dipakai sesi.js).
 export async function rehashSandi(env, akunId, hash, garam, iterasi) {

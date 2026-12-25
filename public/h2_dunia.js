@@ -18,7 +18,7 @@ function tabelProyek() {
     { label: t("h2.c.status"), v: (p) => p.status, f: (p) => chipStatus(p.status) },
     { label: t("h2.c.uraian"), v: (p) => tx(p.ket), f: (p) => `<span class="rg3-teks">${esc(tx(p.ket))}</span>` },
     { label: t("h2.c.pihak"), v: (p) => p.org.length, f: (p) => orgDaftar(p.org) },
-    { label: t("h2.c.bukti"), v: (p) => p.tingkat_bukti, f: (p) => `${buktiS(p.sumber_ids[0], p.tingkat_bukti)}<span class="h2-sumber">${sumberLink(p.sumber_ids[0])}</span>` },
+    { label: t("h2.c.bukti"), v: (p) => p.tingkat_bukti, f: (p) => `${buktiS(p.sumber_ids[0], p.tingkat_bukti)}<span class="jm-md-sumber">${sumberLink(p.sumber_ids[0])}</span>` },
   ], baris });
   siapTautan("org").then(() => naikkan(el));
 }

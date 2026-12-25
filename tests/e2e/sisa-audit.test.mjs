@@ -30,7 +30,7 @@ const ASSETS = { fetch: async (req) => {
   return m && DATA[m[1]] ? new Response(JSON.stringify(DATA[m[1]]), { headers: { "content-type": "application/json" } }) : new Response("tidak ada", { status: 404 });
 } };
 
-before(async () => { ({ env: E, tutup } = await buatEnv({ tambahan: { ASSETS } })); P = await semuaPeran(E); });
+before(async () => { ({ env: E, tutup } = await buatEnv({ tambahan: { ASSETS, BERKAS: { put: async () => {}, delete: async () => {} } } })); P = await semuaPeran(E); });
 after(async () => { await tutup?.(); });
 
 /* ---------- 72: Ikuti per teknologi ---------- */
@@ -146,18 +146,27 @@ test("halaman tak terpakai: admin dan super; kunjungan dijumlah per halaman (ter
 });
 
 /* ---------- 6a: koreksi dataset ---------- */
+// Sejak 0060: multipart beserta dokumen bukti.
+const usul = async (cookie, badan) => {
+  const f = new FormData();
+  for (const [k, v] of Object.entries(badan)) f.set(k, v);
+  f.set("dokumen", new File(["%PDF-1.4 uji"], "bukti.pdf"));
+  const r = await worker.fetch(new Request("https://uji.test/api/koreksi", { method: "POST", headers: { cookie, origin: "https://uji.test", "x-pb": "1" }, body: f }), E, { waitUntil() {} });
+  const teks = await r.text();
+  return { status: r.status, json: JSON.parse(teks), teks };
+};
 test("koreksi dataset: berkas katalog + kolom + nilai_tampil tersimpan dan terbaca kurator; berkas di luar katalog 404; nilai_tampil wajib hanya untuk dataset", async () => {
   const c = P.anggota.cookie;
-  const dasar = { entitas: "dataset", entitas_id: "air_energi.json", kolom: "mw", nilai_usulan: "160", alasan: "angka di sumber 160", nilai_tampil: "156" };
-  const r = await j(c, "POST", "/api/koreksi", dasar);
+  const dasar = { entitas: "dataset", entitas_id: "air_energi.json", kolom: "mw", nilai_usulan: "160", alasan: "angka di sumber 160", nilai_tampil: "156", sumber_url: "https://contoh.example/angka" };
+  const r = await usul(c, dasar);
   assert.equal(r.status, 201, r.teks);
   assert.equal((await q("SELECT nilai_tampil FROM koreksi_dataset WHERE koreksi_id = ?", r.json.id).first()).nilai_tampil, "156");
-  assert.equal((await j(c, "POST", "/api/koreksi", { ...dasar, entitas_id: "cari/berita.json" })).status, 201, "berkas berjalur");
-  assert.equal((await j(c, "POST", "/api/koreksi", { ...dasar, entitas_id: "rahasia.json" })).status, 404);
-  assert.equal((await j(c, "POST", "/api/koreksi", { ...dasar, entitas_id: "../x.json" })).status, 422);
+  assert.equal((await usul(c, { ...dasar, entitas_id: "cari/berita.json" })).status, 201, "berkas berjalur");
+  assert.equal((await usul(c, { ...dasar, entitas_id: "rahasia.json" })).status, 404);
+  assert.equal((await usul(c, { ...dasar, entitas_id: "../x.json" })).status, 422);
   const tanpa = { ...dasar }; delete tanpa.nilai_tampil;
-  assert.equal((await j(c, "POST", "/api/koreksi", tanpa)).status, 422);
-  assert.equal((await j(c, "POST", "/api/koreksi", { ...dasar, entitas: "organisasi", entitas_id: "org_x" })).status, 422, "nilai_tampil hanya dataset");
+  assert.equal((await usul(c, tanpa)).status, 422);
+  assert.equal((await usul(c, { ...dasar, entitas: "organisasi", entitas_id: "org_x" })).status, 422, "nilai_tampil hanya dataset");
   const d = (await j(P.kurator.cookie, "GET", "/api/admin/koreksi")).json.baris.find((x) => x.id === r.json.id);
   assert.deepEqual({ entitas: d.entitas, entitas_id: d.entitas_id, kolom: d.kolom, nilai_tampil: d.nilai_tampil }, { entitas: "dataset", entitas_id: "air_energi.json", kolom: "mw", nilai_tampil: "156" });
 });

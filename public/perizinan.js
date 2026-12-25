@@ -1,6 +1,5 @@
 /* /perizinan: indeks kemudahan perizinan per provinsi (Hipotesis). Data /data/perizinan_provinsi.json (scripts/pipa/perizinan_indeks.mjs).
    Peta koroplet interaktif, peringkat berlambang, tabel berpaginasi, rincian komponen dalam pop-up. Teks lewat kamus pz2.*. */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
@@ -106,11 +105,10 @@ async function gambar() {
   document.title = t("pz2.judul_halaman");
 }
 
-(async () => {
-  await mulaiHalaman();
+export async function pasang() {
   $("isi").innerHTML = hantuHtml(6);
   try { d = await muatData("perizinan_provinsi.json"); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   await gambar();
   $("pzDlg").addEventListener("click", (e) => { if (e.target === e.currentTarget || e.target.closest("[data-tutup]")) e.currentTarget.close(); });
   saatBahasa(() => gambar());
-})();
+}

@@ -30,6 +30,7 @@ function bangunIndeks(h) {
 }
 async function muatIndeks() {
   if (D) return true;
+  try { if (!sessionStorage.getItem("jm-saya")) return false; } catch (e) { /* penyimpanan diblokir: coba saja */ }   // tamu: datanya di balik login
   try {
     const r = await fetch("/data/istilah_hover.json", { credentials: "same-origin" });
     if (!r.ok) return false;

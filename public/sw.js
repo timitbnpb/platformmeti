@@ -2,7 +2,7 @@
    jadi tidak ada kode basi sesudah rilis. Yang boleh disimpan hanya kerangka statis (DAFTAR_AWAL dan pola KERANGKA).
    /api/* tidak pernah disentuh, dan halaman (navigasi) tidak pernah disimpan, termasuk halaman bertoken /daftar/lacak, /kta/v, /sertifikat.
    Gerbang: tests/gerbang-pwa-cache.test.mjs menjalankan berkas ini dan merah bila ada simpanan di luar daftar. */
-const VERSI_SW = "1";
+const VERSI_SW = "2";
 const CACHE = "jm-kerangka-" + VERSI_SW;
 const OFFLINE = "/offline";   // tanpa .html: aset Cloudflare mengalihkan /offline.html ke /offline, dan jawaban alihan tidak boleh disimpan
 const DAFTAR_AWAL = [OFFLINE, "/offline.js", "/kta_dompet.js", "/tema.js", "/i18n.js", "/inti/tema.css", "/inti/gaya.css", "/inti/jm.css", "/inti/kh.css", "/inti/offline.css",

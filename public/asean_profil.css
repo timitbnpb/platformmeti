@@ -89,11 +89,6 @@ dialog.jm-asp[open]{animation:jm-asp-pop .22s ease-out}
 
 /* banding 2 sampai 4 negara (#banding) */
 .jm-asb-pilih{display:flex;flex-wrap:wrap;gap:8px}
-.jm-asb-chip{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);padding:0 14px;border:1px solid var(--line-ctl);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
-.jm-asb-chip[aria-pressed="true"]{border-color:var(--accent);background:var(--soft-hijau);color:var(--head)}
-.jm-asb-chip:disabled{cursor:default}
-.jm-asb-chip:disabled[aria-pressed="false"]{opacity:.5}
-.jm-asb-chip:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .jm-asb-tabel td{vertical-align:top;overflow-wrap:anywhere}
 .jm-asb-tabel small{display:block;color:var(--ink2);font-size:var(--t-kecil)}
 .jm-asb-tabel ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}

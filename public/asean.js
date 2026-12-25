@@ -1,5 +1,4 @@
-/* /asean: 10 negara ASEAN, empat metrik, bauran listrik per sumber, tren 10 tahun, Indonesia disorot. Data statis /data/asean.json dan asean_energi.json. */
-import { mulaiHalaman } from "/inti/kepala.js";
+/* /banding?tab=asean: 10 negara ASEAN, empat metrik, bauran listrik per sumber, tren 10 tahun, Indonesia disorot. Data statis /data/asean.json dan asean_energi.json. */
 import { nanti, esc, hantuHtml, ikon } from "/inti/umum.js";
 import { t, tanggal } from "/i18n.js";
 import { pasangProfil } from "/asean_profil.js";
@@ -30,8 +29,8 @@ const idn = () => d.baris.find((n) => n.iso3 === "IDN");
 
 function jawab() {
   const i = idn();
-  $("jawab").textContent = t("as.kh.lead");
-  $("ubin").innerHTML = ubinHtml([
+  $("asJawab").textContent = t("as.kh.lead");
+  $("asUbin").innerHTML = ubinHtml([
     { ikon: "analisis", ikonHtml: bendera(idn(), 32), nilai: `${peringkat("bauran")}/${urutan("bauran").length}`, label: t("as.kh.u1"), href: "#h-band" },
     { ikon: "peta", nilai: num(nilaiN(i, "bauran"), 1), satuan: "%", label: t("as.kh.u2"), href: "#h-band" },
     { ikon: "status", nilai: `${peringkat("kapasitas")}/${urutan("kapasitas").length}`, label: t("as.kh.u3"), href: "#h-tren" },
@@ -112,16 +111,15 @@ function cara() {
 
 function gambar() { $("tab-karbon").textContent = t("arg.karbon.tab"); jawab(); kartu(); band(); bauranSumber(); tren(); cara(); profil?.segar(); }
 
-async function mulai() {
-  await mulaiHalaman();
+export async function pasang(el) {
   $("kartu").innerHTML = hantuHtml(2);
-  try { [d, energi] = await Promise.all([muatData("asean.json"), muatData("asean_energi.json")]); } catch (e) { tampilGalat($("kartu"), mulai); return; }
+  try { [d, energi] = await Promise.all([muatData("asean.json"), muatData("asean_energi.json")]); } catch (e) { tampilGalat($("kartu"), () => pasang(el)); return; }
   for (const n of d.baris) { const k = energi.baris.find((e) => e.iso3 === n.iso3)?.intensitas_karbon_gco2_kwh; n.karbon = k ? { nilai: k.nilai, tahun: k.tahun } : null; }
   pasangAksi(["aksi-tren"]);
   profil = pasangProfil({ data: () => d, M, iso2: ISO2, namaN, sumber });
   gambar();
   saatBahasa(gambar);
-  document.querySelector(".jm-tab").addEventListener("click", (e) => {
+  el.querySelector(".jm-tab").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-m]");
     if (!b || b.dataset.m === metrik) return;
     for (const x of b.parentElement.children) x.setAttribute("aria-selected", String(x === b));
@@ -140,11 +138,10 @@ async function mulai() {
   $("grafik-tren").addEventListener("keydown", (e) => { const g = e.key === "Enter" || e.key === " " ? e.target.closest("g[data-iso]") : null; if (g) { e.preventDefault(); buka(g.dataset.iso, e.target); } });
   $("tabel-tren").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-iso]"); if (tr) buka(tr.dataset.iso, tr.querySelector("button")); });
   profil.dariUrl();
-  pasangBanding($("banding"));
+  pasangBanding($("as-banding"));
   /* Pemain dunia: modul dan datanya baru dimuat saat bagian mendekati layar */
   const dunia = $("dunia");
   const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); import("/dunia.js").then((m) => m.pasangPemain(dunia, { grafik: true })); } }, { rootMargin: "400px" });
   io.observe(dunia);
   if (location.hash === "#dunia") dunia.scrollIntoView();
 }
-mulai();

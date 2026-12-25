@@ -1,0 +1,61 @@
+// Langkah terbit (scripts/mesin/bangun.mjs): bentuk, keutuhan rujukan, dan BATAS UKURAN. Batas hanya boleh turun.
+import { test, before, after } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtempSync, rmSync, readFileSync, existsSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { bangun, kunciDipakai } from "../scripts/mesin/bangun.mjs";
+
+const BATAS = { jsKB: 600, kamusKB: 170, medianJsKB: 200, medianKamusKB: 50, cssKB: 420 };
+let dir, h;
+before(async () => { dir = mkdtempSync(join(tmpdir(), "meti-bangun-")); h = await bangun({ tujuan: dir, diam: true }); });
+after(() => rmSync(dir, { recursive: true, force: true }));
+const halaman = () => readdirSync(dir).filter((f) => f.endsWith(".html") && f !== "offline.html");
+const median = (v) => v.sort((a, b) => a - b)[v.length >> 1];
+
+test("tiap rujukan skrip, gaya, preload, dan kamus di HTML ada berkasnya dan bersidik", () => {
+  for (const f of halaman()) {
+    const s = readFileSync(join(dir, f), "utf8");
+    const u = [...s.matchAll(/(?:src|href)="(\/[^"?#]+\.(?:js|css|json))"/g)].map((m) => m[1]).concat([...JSON.parse(s.match(/data-kamus="([^"]+)"/)[1].replaceAll("&quot;", '"')).id]);
+    assert.ok(u.length > 5, f);
+    for (const x of u) { assert.ok(existsSync(join(dir, x)), `${f}: ${x}`); if (!/^\/(vendor|data)\//.test(x)) assert.match(x, /^\/a\//, `${f}: ${x} tidak bersidik`); }
+  }
+});
+test("modul berstatus tunggal: i18n, kepala, dan umum hanya ada di satu keluaran", () => {
+  for (const m of ["public/i18n.js", "public/inti/kepala.js", "public/inti/umum.js"]) assert.equal([...h.luaran.values()].filter((v) => v.inputs[m]).length, 1, m);
+});
+test("halaman luring tetap memakai berkas asli yang disimpan service worker", () => {
+  assert.doesNotMatch(readFileSync(join(dir, "offline.html"), "utf8"), /\/a\//);
+  assert.doesNotMatch(readFileSync(join(dir, "offline.js"), "utf8"), /\/a\/|\bfrom\s*["']|\bimport\s*["'(]/);   // satu berkas utuh, tanpa pecahan
+});
+test("kamus halaman memuat kunci skrip klasik yang disisipkan (direktori.js)", () => {
+  const s = readFileSync(join(dir, "direktori.html"), "utf8"), peta = JSON.parse(s.match(/data-kamus="([^"]+)"/)[1].replaceAll("&quot;", '"')).id;
+  const ada = Object.assign({}, ...peta.map((u) => JSON.parse(readFileSync(join(dir, u), "utf8"))));
+  for (const k of ["dir.til.sistem_data", "jm.pag.u.pakar", "so.ey"]) assert.ok(k in ada, k);
+});
+test("tiap modul sumber ikut digabung: modul mentah membawa salinan i18n dan umum kedua", () => {
+  const masuk = new Set([...h.luaran.values()].flatMap((v) => Object.keys(v.inputs))), pub = new URL("../public/", import.meta.url);
+  const semua = readdirSync(pub, { recursive: true }).filter((f) => /\.js$/.test(f) && !/^(vendor|data)\//.test(f)).filter((f) => /^\s*(import|export)\s/m.test(readFileSync(new URL(f, pub), "utf8")));
+  const LUAR_HALAMAN = new Set(["offline.js", "inti/anon.js", "inti/rekon_rumus.js", "inti/samar.js"]) /* tiga terakhir hanya dipakai Worker dan pipeline */;
+  assert.deepEqual(semua.filter((f) => !masuk.has("public/" + f) && !LUAR_HALAMAN.has(f)), []);
+});
+test("batas ukuran per halaman (byte sebelum dikompres)", () => {
+  for (const r of h.ringkas) {
+    assert.ok(r.js <= BATAS.jsKB * 1024, `${r.hal}: skrip ${r.js >> 10} KB > ${BATAS.jsKB}`);
+    assert.ok(r.kamus <= BATAS.kamusKB * 1024, `${r.hal}: kamus ${r.kamus >> 10} KB > ${BATAS.kamusKB}`);
+    const css = [...readFileSync(join(dir, r.hal), "utf8").matchAll(/rel="stylesheet" href="([^"]+)"/g)].reduce((n, m) => n + readFileSync(join(dir, m[1])).length, 0);
+    assert.ok(css <= BATAS.cssKB * 1024, `${r.hal}: gaya ${css >> 10} KB > ${BATAS.cssKB}`);
+  }
+  assert.ok(median(h.ringkas.map((r) => r.js)) <= BATAS.medianJsKB * 1024);
+  assert.ok(median(h.ringkas.map((r) => r.kamus)) <= BATAS.medianKamusKB * 1024);
+});
+test("kunciDipakai: kunci utuh, awalan yang disambung, dan kode kerangka modul", () => {
+  const semua = new Set(["a.b", "a.b.j", "a.c.x", "a.c.y", "a.d", "md.tab", "md.tab.isu"]), awalan = new Map([["a", [...semua].filter((k) => k[0] === "a")], ["md", ["md.tab", "md.tab.isu"]]]);
+  const k = (s) => [...kunciDipakai(s, semua, awalan)].sort();
+  assert.deepEqual(k('t("a.d")'), ["a.d"]);
+  assert.deepEqual(k("t(`a.c.${x}`)"), ["a.c.x", "a.c.y"]);
+  assert.deepEqual(k('t("a.c." + x)'), ["a.c.x", "a.c.y"]);
+  assert.deepEqual(k('const m = ["a.b"]'), ["a.b", "a.b.j"]);
+  assert.deepEqual(k('halamanModul({ kode: "md" })'), ["md.tab", "md.tab.isu"]);
+  assert.deepEqual(k('data-i18n-attr="aria-label:a.d;title:a.b"'), ["a.b", "a.b.j", "a.d"]);
+});

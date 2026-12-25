@@ -2,7 +2,7 @@
 import * as hak from "./hak.js";
 import { hashSandi, cocokSandi, hashPalsu, perluRehash, sandiSah } from "./sandi.js";
 import { infoSesi } from "./ua.js";
-import { mintaLangkahDua } from "./totp.js";
+import { mintaLangkahDua, perluTotp } from "./totp.js";
 import { Galat, RE_EMAIL, acak, bacaBody, gagal, ipHash, json, perlu, samarSurel, sha } from "./util.js";
 
 const UMUR = 14 * 86400;
@@ -58,7 +58,8 @@ async function keluar(req, env, ctx, p) {
   perlu(p);
   // Kuki selalu dibersihkan: galat D1 tidak boleh membuat orang tetap masuk setelah menekan Keluar.
   try { await hak.hapusSesi(env, p.sesi.idHash); } catch (e) { console.error("keluar: hapus sesi gagal", e?.message); }
-  return json({ ok: true }, 200, { "set-cookie": cookie("", 0) });
+  // clear-site-data: salinan data di peramban (src/worker.js, ?v=) ikut hilang saat keluar.
+  return json({ ok: true }, 200, { "set-cookie": cookie("", 0), "clear-site-data": '"cache"' });
 }
 
 async function saya(req, env, ctx, p) {
@@ -67,7 +68,8 @@ async function saya(req, env, ctx, p) {
   if (!a) return json({ masuk: false }, 200, kepala);
   // wilayah_kode: provinsi tautan pengurus METI Wilayah (0019) atau null; menentukan tombol "Kelola" di profil wilayah.
   const wk = await hak.wilayahKode(env, a).catch(() => null);
-  return json({ masuk: true, peran: a.peran, nama: a.nama, bahasa: a.bahasa, cakupan_prov: a.cakupan_prov, super: a.peran === "super", wajib_ganti: a.wajib_ganti, wilayah_kode: wk || null }, 200, kepala);
+  const perlu_totp = await perluTotp(env, a);
+  return json({ masuk: true, ...(perlu_totp && { perlu_totp }), peran: a.peran, nama: a.nama, bahasa: a.bahasa, cakupan_prov: a.cakupan_prov, super: a.peran === "super", wajib_ganti: a.wajib_ganti, wilayah_kode: wk || null }, 200, kepala);
 }
 
 async function aktivasi(req, env) {

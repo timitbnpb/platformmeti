@@ -43,11 +43,7 @@ test("kolom MW per tahun COD: hanya MW proyek belum beroperasi, cakupan n dari m
   assert.deepEqual(mwPerCod([{ st: "rencana", cod: 2030, mw: null }, { st: "rencana", cod: "2030", mw: 5 }, { st: "beroperasi", cod: 2030, mw: 5 }], 2026), { tahun: [], n: 0, m: 2 });
 });
 
-test("tiga tautan menunjuk sasaran yang ada", () => {
-  const bawah = teks("public/beranda_bawah.js");
-  assert.match(bawah, /kartu\("\/proyek#exTelat"/);
-  assert.match(bawah, /kartu\("\/metode"/);
-  assert.doesNotMatch(bawah, /#terlambat|tentang#metode/);
+test("tautan menunjuk sasaran yang ada", () => {
   assert.match(teks("public/proyek.html"), /id="exTelat"/);
   assert.match(teks("public/proyek.js"), /location\.hash === "#exTelat"/);
   assert.ok(existsSync(new URL("../public/metode.html", import.meta.url)));

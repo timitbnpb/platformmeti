@@ -44,7 +44,8 @@
   "pb.st.konstruksi": "Konstruksi",
   "pb.st.beroperasi": "Beroperasi",
   "pb.st.rencana": "Rencana",
-  "pb.st.belum_pasti": "Belum pasti"
+  "pb.st.belum_pasti": "Belum pasti",
+  "pb.st.belum-dipastikan": "Belum dipastikan"
  },
  "en": {
   "sk.topik": "US duty scenarios",
@@ -91,6 +92,7 @@
   "pb.st.konstruksi": "Under construction",
   "pb.st.beroperasi": "Operating",
   "pb.st.rencana": "Planned",
-  "pb.st.belum_pasti": "Unconfirmed"
+  "pb.st.belum_pasti": "Unconfirmed",
+  "pb.st.belum-dipastikan": "Not yet confirmed"
  }
 }

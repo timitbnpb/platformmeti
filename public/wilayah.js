@@ -13,7 +13,7 @@ import { kapasitasPerOrang, bauranEbt, TEK_BAURAN, rentangTahun, lantai2 } from 
 import { muatData, tampilGalat, sumberHtml, sumberLipat, pasangAksi, kartuHtml, batangHtml, pasangBar, temuanHtml, heroVisual, ubinHtml, pil, teksTek, teksStatus, num, saatBahasa, amanUrl } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
-const param = new URLSearchParams(location.search).get("prov");
+const param = new URLSearchParams(location.search).get("prov") || location.pathname.match(/^\/wilayah\/(\d{2})$/)?.[1]; /* dua alamat: ?prov=35 dan /wilayah/35 */
 const paramKab = new URLSearchParams(location.search).get("kab"); /* profil kabupaten/kota: modul sendiri (wilayah_kab.js) */
 const REG = new Map();
 let data = null, geo = null, metrik = "terpasang", peta = null, petaSiap = false, tek = "semua";
@@ -46,7 +46,7 @@ const infoSumber = () => {
 const urutM = (m) => data.baris.toSorted((a, b) => (METRIK[m].ambil(b) ?? -1) - (METRIK[m].ambil(a) ?? -1) || a.nama.localeCompare(b.nama));
 const berdata = (m) => data.baris.filter((p) => METRIK[m].ambil(p) !== null);
 const peringkat = (m, p) => urutM(m).findIndex((x) => x.kode === p.kode) + 1;
-const hlHtml = (kunci, v, sorot) => esc(t(kunci, { ...v, hl: "\u0001" + sorot + "\u0002" })).replace("\u0001", '<span class="jm-hl">').replace("\u0002", "</span>");
+const hlHtml = (kunci, v, sorot) => esc(t(kunci, { ...v, hl: "\u0001" + String(sorot).replace(/(\d) (?=(?:[KMG]Wp?|%)$)/, "$1\u00a0") + "\u0002" })).replace("\u0001", '<span class="jm-hl">').replace("\u0002", "</span>");
 const lambang = (p, u = 24) => `<img class="jm-wl-lb" src="/img/provinsi/${esc(p.kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async">`;
 
 /* ---------- daftar ---------- */

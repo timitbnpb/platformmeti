@@ -84,7 +84,9 @@ test('bahan baku: deret Pink Sheet bersumber dan sensitivitas perak dapat dihitu
 });
 test('baru: PVEL resmi, litium USGS, YTD 2026, inverter bersertifikat, katalog >= 30 modul', () => {
   assert.equal(P.pvel_scorecard_2026.pabrikan.length, P.pvel_scorecard_2026.jumlah_nama_tercantum);
-  assert.ok(P.baris.filter((p) => p.kategori === 'modul').length >= 20);
+  // 24 Des 2026: 22 jadi 18 karena rangka modul, baterai rumah, dan dua lampu jalan bersertifikat TKDN dulu terhitung modul
+  assert.ok(P.baris.filter((p) => p.kategori === 'modul').length >= 18);
+  assert.ok(!P.baris.some((p) => p.kategori === 'modul' && /rangka|penyangga|floater|penerangan|baterai/i.test(JSON.stringify(p.nama || p.model || ''))));
   assert.ok(P.baris.filter((p) => p.kategori === 'inverter').length >= 6);
   assert.ok(P.baris.filter((p) => p.kategori === 'inverter' && p.spesifikasi.sertifikat.length).length >= 4);
   assert.equal(P.baris.find((p) => p.id === 'trina-vertex-n-neg21c20q').pvel_2026_tercantum, true);

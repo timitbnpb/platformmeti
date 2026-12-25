@@ -29,7 +29,7 @@ export function pasangTabel(el, opsi) {
   if (cari) el.innerHTML = `<div class="jm-tk-bar" role="search">
       <div class="jm-tk-kotak">${ikon("cari2", 18)}<span class="jm-tk-pils" data-tb-pils></span>
         <input type="search" data-tb-q role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="${esc(idDaftar)}" aria-label="${esc(t("tbl.cari"))}" placeholder="${esc(t("tbl.cari"))}" autocomplete="off" spellcheck="false" value="${esc(st.q)}"></div>
-      <button type="button" class="jm-tbl" data-tb="bersih" hidden>${ikon("silang", 16)}${esc(t("tbl.hapus"))}</button>
+      <button type="button" class="jm-tbl" data-tb="bersih" hidden>${ikon("silang", 16)}${esc(t("tbl.hapus_semua"))}</button>
       ${opsi.csv ? `<button type="button" class="jm-tbl" data-tb="csv">${ikon("csv", 18)}${esc(t("tbl.csv"))}</button>` : ""}
       <ul class="jm-tk-saran" id="${esc(idDaftar)}" role="listbox" hidden></ul></div>
     <div class="jm-tk-chip" data-tb-chip></div><div class="jm-tk-aksi" data-tb-aksi aria-live="polite" hidden></div><div data-tb-isi aria-live="polite"></div>`;

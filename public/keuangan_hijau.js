@@ -10,7 +10,7 @@ import { periodeLuar, kuponBaris, SUMBER_LUAR } from "/inv_pemberi.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { uangHtml } from "/inti/uang.js";
 import { logoUrl } from "/penerbit.js";
-import { TANYA, kelompokkan } from "/inti/insentif_cek.js";
+import { TANYA, kelompokkan, tahunLewat } from "/inti/insentif_cek.js";
 
 const $ = (id) => document.getElementById(id);
 const PENDANAAN = "/direktori?tampil=pendanaan";
@@ -107,7 +107,7 @@ function kolom(el, { kategori, seri, label, band }) {
   const y = (v) => T + (1 - v / atas) * (H - T - B), lb = (W - L - R) / kategori.length, bw = Math.max(5, Math.min(40, lb * 0.66));
   const grid = tick.map((v) => `<line class="ih-grid" x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}"/><text x="${L - 6}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end">${esc(n1(v, 0))}</text>`).join("");
   const langkah = Math.ceil(kategori.length / Math.max(1, Math.floor((W - L - R) / 44)));
-  const bd = band ? (() => { const i0 = kategori.findIndex((c) => c.th >= band[0]), i1 = kategori.findLastIndex((c) => c.th <= band[1]); return i0 < 0 ? "" : `<rect class="kg-band" x="${(L + lb * i0).toFixed(1)}" y="${T - 14}" width="${(lb * (i1 - i0 + 1)).toFixed(1)}" height="${H - T - B + 14}" rx="6"/><text class="kg-bandl" x="${(L + lb * i0 + 6).toFixed(1)}" y="${T - 2}">${esc(t("kg.rentang", { a: band[0], b: band[1] }))}</text>`; })() : "";
+  const bd = band ? (() => { const i0 = kategori.findIndex((c) => c.th >= band[0]), i1 = kategori.findLastIndex((c) => c.th <= band[1]); return i0 < 0 ? "" : `<rect class="kg-band" x="${(L + lb * i0).toFixed(1)}" y="${T - 14}" width="${(lb * (i1 - i0 + 1)).toFixed(1)}" height="${H - T - B + 14}" rx="6"/><text class="kg-bandl" x="${(L + lb * (i1 + 1) - 6).toFixed(1)}" y="${T - 2}" text-anchor="end">${esc(t("kg.rentang", { a: band[0], b: band[1] }))}</text>`; })() : "";
   const kol = kategori.map((c, i) => {
     let dasar = 0; const cx = L + lb * i + lb / 2, id = tipDaftar(c.tip);
     const bag = lihat.map((s) => { const v = c.nilai[s.k] || 0; if (!v) return ""; const y0 = y(dasar), y1 = y(dasar + v); dasar += v; return `<rect class="kg-b ${s.kelas}" x="${(cx - bw / 2).toFixed(1)}" y="${y1.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(0.5, y0 - y1).toFixed(1)}"/>`; }).join("");
@@ -300,8 +300,9 @@ const adaKls = (x) => !!x && !/^N\/A/i.test(x);
 const ambangH = (x) => { const m = /<\s*(\d+)\s*gCO2e\/kWh/.exec(x || ""); return m ? +m[1] : null; };
 const ambangT = (x) => { const m = /(\d+)\s*dan\s*<\s*(\d+)\s*gCO2e\/kWh/.exec(x || ""); return m ? [+m[1], +m[2]] : null; };
 
+const masihPakai = (r) => r.status_berlaku === "berlaku" && !tahunLewat(r);
 function kartuIf(r) {
-  const reg = r.regulasi_id && dReg.baris.find((x) => x.id === r.regulasi_id), ber = r.status_berlaku === "berlaku";
+  const reg = r.regulasi_id && dReg.baris.find((x) => x.id === r.regulasi_id), ber = masihPakai(r);
   const unduh = unduhRegHtml(reg || { judul: r.nomor_aturan, url_sumber: r.sumber_url });
   return `<li class="kg2-kt${ber ? "" : " kg2-mati"}"><div class="kg2-pils">${pilJif(r.jenis_insentif)}${pilK(ber ? "kg2-s-ok" : "kg2-s-no", ikon(ber ? "centang" : "silang", 14), t(ber ? "kg2.berlaku" : "kg2.tidak"))}</div>
     <h3>${esc(r.instrumen)}</h3>
@@ -338,9 +339,9 @@ function icKlik(e) {
 }
 
 function rangka2() {
-  const B = dIf.baris, ber = B.filter((r) => r.status_berlaku === "berlaku").length, TB = dTk.baris, hj = TB.filter((r) => adaKls(r.klasifikasi_hijau_eo1)).length, kr = dTk.meta.kerangka;
+  const B = dIf.baris, ber = B.filter(masihPakai).length, TB = dTk.baris, hj = TB.filter((r) => adaKls(r.klasifikasi_hijau_eo1)).length, kr = dTk.meta.kerangka;
   const ex = (o) => exHtml({ ...o, aksiHtml: aksiHtml({ csv: false }), tingkat: "h2" });
-  const urut = B.toSorted((a, b) => (b.status_berlaku === "berlaku") - (a.status_berlaku === "berlaku"));
+  const urut = B.toSorted((a, b) => masihPakai(b) - masihPakai(a));
   const leg = (kunci, arr, kls) => `<div class="kg2-lg"><small>${esc(t(kunci))}</small><span class="kg2-lgp">${arr.map((x) => `<span class="jm-pil-tek kg-pil ${kls}">${esc(x)}</span>`).join("")}</span></div>`;
   const hasil = (kr.hasil_penilaian || []).map((x) => `<span class="jm-pil-tek kg-pil ${/^Hijau/.test(x) ? "kg2-h" : /^Transisi/.test(x) ? "kg2-t" : "kg2-0"}">${esc(x)}</span>`).join("");
   $("kgIsi").insertAdjacentHTML("beforeend",

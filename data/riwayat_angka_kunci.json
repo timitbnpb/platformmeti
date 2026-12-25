@@ -1,0 +1,421 @@
+{
+ "catatan": "Hanya bertambah (scripts/pipa/riwayat_angka.mjs). Jangan menyunting atau menghapus baris lama.",
+ "baris": [
+  {
+   "id": "bauran_energi_primer",
+   "nama": {
+    "id": "Bauran energi terbarukan (energi primer)",
+    "en": "Renewable share of primary energy"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 15.75,
+   "tahun": 2025,
+   "satuan": "%",
+   "sumber": "Kementerian ESDM, capaian bauran energi terbarukan 2025 (diberitakan Katadata)",
+   "url": "https://katadata.co.id/berita/energi/695f76f7412bc/bauran-ebt-capai-15-75-pada-akhir-2025-plta-masih-yang-terbesar"
+  },
+  {
+   "id": "pangsa_listrik_terbarukan",
+   "nama": {
+    "id": "Listrik dari energi terbarukan",
+    "en": "Electricity from renewables"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 18.1,
+   "tahun": 2024,
+   "satuan": "%",
+   "sumber": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
+   "url": "https://github.com/owid/energy-data"
+  },
+  {
+   "id": "kapasitas_terbarukan",
+   "nama": {
+    "id": "Kapasitas terpasang energi terbarukan",
+    "en": "Installed renewable capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 13856,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "kapasitas_pembangkit_total",
+   "nama": {
+    "id": "Kapasitas pembangkit terpasang, semua jenis",
+    "en": "Installed power capacity, all sources"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 100647,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024, Ditjen Ketenagalistrikan ESDM (Tabel 22 hlm 22, 35 hlm 43, 37 hlm 45, 42 hlm 52)",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "pangsa_kapasitas_terbarukan",
+   "nama": {
+    "id": "Porsi terbarukan dalam kapasitas pembangkit",
+    "en": "Renewable share of installed capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 13.8,
+   "tahun": 2024,
+   "satuan": "%",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "kapasitas_surya",
+   "nama": {
+    "id": "Kapasitas terpasang surya",
+    "en": "Installed solar capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 909,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "kapasitas_hidro",
+   "nama": {
+    "id": "Kapasitas terpasang hidro",
+    "en": "Installed hydro capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 7056,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "kapasitas_panas_bumi",
+   "nama": {
+    "id": "Kapasitas terpasang panas bumi",
+    "en": "Installed geothermal capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 2639,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "kapasitas_bayu",
+   "nama": {
+    "id": "Kapasitas terpasang bayu",
+    "en": "Installed wind capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 152,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "kapasitas_bioenergi",
+   "nama": {
+    "id": "Kapasitas terpasang bioenergi",
+    "en": "Installed bioenergy capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 3100,
+   "tahun": 2024,
+   "satuan": "MW",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "target_ken_2030",
+   "nama": {
+    "id": "Target KEN 2030: bauran energi terbarukan",
+    "en": "2030 national energy policy target"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 19,
+   "tahun": 2030,
+   "satuan": "%",
+   "sumber": "PP 40/2025 tentang Kebijakan Energi Nasional",
+   "url": "https://peraturan.bpk.go.id/Details/328789"
+  },
+  {
+   "id": "target_rukn_2030",
+   "nama": {
+    "id": "Target RUKN 2030: listrik terbarukan",
+    "en": "2030 RUKN renewable electricity target"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 21,
+   "tahun": 2030,
+   "satuan": "%",
+   "sumber": "RUKN, Kepmen ESDM 85.K/TL.01/MEM.L/2025",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/28dd4-rukn.pdf"
+  },
+  {
+   "id": "target_ruptl_2034",
+   "nama": {
+    "id": "Target RUPTL 2034: listrik terbarukan",
+    "en": "2034 RUPTL renewable electricity target"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 34.3,
+   "tahun": 2034,
+   "satuan": "%",
+   "sumber": "RUPTL PT PLN (Persero) 2025-2034 (ringkasan di pustaka, hlm 5)",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  {
+   "id": "tambahan_kapasitas_ruptl",
+   "nama": {
+    "id": "Tambahan kapasitas terbarukan RUPTL 2025 sampai 2034",
+    "en": "RUPTL renewable capacity additions 2025 to 2034"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 42569,
+   "tahun": 2034,
+   "satuan": "MW",
+   "sumber": "RUPTL PT PLN (Persero) 2025-2034 (ringkasan di pustaka, hlm 5)",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  {
+   "id": "proyek_terlacak",
+   "nama": {
+    "id": "Proyek terlacak",
+    "en": "Tracked projects"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 603,
+   "tahun": 2026,
+   "satuan": "proyek",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek",
+   "nama": {
+    "id": "Kapasitas proyek terlacak",
+    "en": "Capacity of tracked projects"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 77110,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek_beroperasi",
+   "nama": {
+    "id": "Kapasitas proyek beroperasi",
+    "en": "Operating project capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 8781,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek_konstruksi",
+   "nama": {
+    "id": "Kapasitas proyek konstruksi",
+    "en": "Project capacity under construction"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 7005,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek_rencana",
+   "nama": {
+    "id": "Kapasitas proyek rencana",
+    "en": "Planned project capacity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 19952,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "rasio_elektrifikasi",
+   "nama": {
+    "id": "Rasio elektrifikasi",
+    "en": "Electrification ratio"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 99.83,
+   "tahun": 2024,
+   "satuan": "%",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024 (Tabel 7, 22, 37, 38, 42)",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "desa_berlistrik",
+   "nama": {
+    "id": "Desa berlistrik",
+    "en": "Villages with electricity"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 99.92,
+   "tahun": 2024,
+   "satuan": "%",
+   "sumber": "Statistik Ketenagalistrikan Tahun 2024, Ditjen Ketenagalistrikan ESDM, Tabel 8 dan 9 (hlm 10)",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  {
+   "id": "emisi_listrik",
+   "nama": {
+    "id": "Emisi pembangkitan listrik",
+    "en": "Power sector emissions"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 372.6,
+   "tahun": 2025,
+   "satuan": "juta ton CO2e",
+   "sumber": "Ember Yearly Electricity Data (release_generation_yearly_global), baris Indonesia",
+   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+  },
+  {
+   "id": "dana_jetp",
+   "nama": {
+    "id": "Komitmen pendanaan JETP",
+    "en": "JETP financing commitment"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 20,
+   "tahun": 2022,
+   "satuan": "miliar USD",
+   "sumber": "Sekretariat JETP Indonesia, CIPP (komitmen yang diumumkan di KTT G20 2022)",
+   "url": "https://jetp-id.org/cipp"
+  },
+  {
+   "id": "jumlah_organisasi",
+   "nama": {
+    "id": "Organisasi di direktori",
+    "en": "Organisations in the directory"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 902,
+   "tahun": 2026,
+   "satuan": "organisasi",
+   "sumber": "Direktori METI",
+   "url": "/data/organisasi.json"
+  },
+  {
+   "id": "jumlah_orang",
+   "nama": {
+    "id": "Profesional dan tokoh di direktori",
+    "en": "People in the directory"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 474,
+   "tahun": 2026,
+   "satuan": "orang",
+   "sumber": "Direktori METI",
+   "url": "/data/orang.json"
+  },
+  {
+   "id": "regulasi_berlaku",
+   "nama": {
+    "id": "Regulasi berlaku tercatat",
+    "en": "Regulations in force on record"
+   },
+   "tanggal": "2026-11-08",
+   "nilai": 335,
+   "tahun": 2026,
+   "satuan": "aturan",
+   "sumber": "Daftar regulasi METI",
+   "url": "/data/regulasi.json"
+  },
+  {
+   "id": "proyek_terlacak",
+   "nama": {
+    "id": "Proyek terlacak",
+    "en": "Tracked projects"
+   },
+   "tanggal": "2026-12-24",
+   "nilai": 602,
+   "tahun": 2026,
+   "satuan": "proyek",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek",
+   "nama": {
+    "id": "Kapasitas proyek terlacak",
+    "en": "Capacity of tracked projects"
+   },
+   "tanggal": "2026-12-24",
+   "nilai": 76600,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek_konstruksi",
+   "nama": {
+    "id": "Kapasitas proyek konstruksi",
+    "en": "Project capacity under construction"
+   },
+   "tanggal": "2026-12-24",
+   "nilai": 6495,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "proyek_terlacak",
+   "nama": {
+    "id": "Proyek terlacak",
+    "en": "Tracked projects"
+   },
+   "tanggal": "2026-12-24",
+   "nilai": 600,
+   "tahun": 2026,
+   "satuan": "proyek",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek",
+   "nama": {
+    "id": "Kapasitas proyek terlacak",
+    "en": "Capacity of tracked projects"
+   },
+   "tanggal": "2026-12-24",
+   "nilai": 75560,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  },
+  {
+   "id": "kapasitas_proyek_konstruksi",
+   "nama": {
+    "id": "Kapasitas proyek konstruksi",
+    "en": "Project capacity under construction"
+   },
+   "tanggal": "2026-12-24",
+   "nilai": 5455,
+   "tahun": 2026,
+   "satuan": "MW",
+   "sumber": "Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)",
+   "url": "/data/proyek_terpadu.json"
+  }
+ ]
+}

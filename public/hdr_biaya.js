@@ -37,7 +37,7 @@ function grafikRincian() {
 export function mulai(el) {
   if (!B.hd || !B.bb || !skala("plta-dunia")) { el.innerHTML = kosongTab("hdr.kosong"); return; }
   const s = skala("plta-dunia"), k = kasus(s), irena = s.lcoe_usd_mwh?.tengah, kurs = B.bb.kurs_rp_usd?.nilai;
-  const kartu = (ik, judul, nilai, satuan, ket) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="hdr-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${bukti("est", { sumber: "METI", tanggal: B.hd.tanggal })}</div>`;
+  const kartu = (ik, judul, nilai, satuan, ket) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="jm-md-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${bukti("est", { sumber: "METI", tanggal: B.hd.tanggal })}</div>`;
   const ubin = [
     kartu("kalkulator", t("hdr.c.k.tengah"), num(k.tengah, 0), "US$/MWh", t("hdr.c.k.tengah_ket", { w: A().wacc_persen[1], u: A().umur_tahun, irena: irena != null ? num(irena, 0) : "-" })),
     kartu("grafik", t("hdr.c.k.rentang"), `${num(k.rendah, 0)} - ${num(k.tinggi, 0)}`, "US$/MWh", t("hdr.c.k.rentang_ket")),

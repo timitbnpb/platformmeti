@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sektor | Direktori METI</title>
-<meta name="description" content="Pemetaan organisasi EBT di Indonesia per teknologi dan per peran rantai nilai, dengan jumlah proyek dan kapasitas terkait." data-i18n-attr="content:sk.deskripsi">
+<meta name="description" content="Pemetaan organisasi energi terbarukan di Indonesia per teknologi dan per peran rantai nilai, dengan jumlah proyek dan kapasitas terkait." data-i18n-attr="content:sk.deskripsi">
 <meta name="theme-color" content="#122B4A">
 <link rel="icon" href="/img/logo-meti-tanda.png" type="image/png">
 <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -14,11 +14,14 @@
 <link rel="stylesheet" href="/inti/jm.css">
 <link rel="stylesheet" href="/inti/kh.css">
 <link rel="stylesheet" href="/sektor.css">
+<link rel="stylesheet" href="/kuadran.css">
 <script src="/tema.js"></script>
 </head>
 <body data-halaman="sektor">
 <header class="top" id="kepala"></header>
 <main class="jm-halaman jm-wadah" id="isi">
+<div id="tabHal"></div>
+<div id="pnUtama" class="jm-gab">
 <section class="jm-kh" aria-labelledby="judul">
   <div class="jm-kh-teks">
     <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-direktori"/></svg><span data-i18n="sk.eyebrow">Sektor</span></p>
@@ -29,8 +32,27 @@
   <div class="jm-kh-ubin" id="ubin" aria-live="polite"></div>
 </section>
 <div id="skIsi"></div>
+</div>
+<div id="pnKuadran" class="jm-gab jm-an" hidden>
+<section class="jm-kh kq-kh" aria-labelledby="kqJudul">
+  <div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-insight"/></svg><span id="kqEy"></span><span class="jm-pil jm-pil-warn" id="kqHip"></span></p>
+    <h1 id="kqJudul"></h1>
+    <p id="kqLead" class="jm-kh-lead"></p>
+  </div>
+  <div class="jm-kh-ubin" id="kqUbin" aria-live="polite"></div>
+</section>
+<section class="kq-alat" id="kqAlat"></section>
+<section class="kq-isi">
+  <div class="kq-plotbungkus" id="kqPlotBungkus"></div>
+  <aside class="kq-sisi" id="kqSiapa" aria-live="polite"></aside>
+</section>
+<section class="kq-bagian" id="kqTabel"></section>
+<section class="kq-bagian" id="kqMetode"></section>
+<dialog class="kq-kartu" id="kqKartu" aria-labelledby="kqKartuJudul"></dialog>
+</div>
 </main>
 <footer class="jm-kaki" id="kaki"></footer>
-<script type="module" src="/sektor.js"></script>
+<script type="module" src="/sektor_halaman.js"></script>
 </body>
 </html>
