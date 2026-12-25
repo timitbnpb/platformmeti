@@ -7950,9 +7950,9 @@
  "abc.ey": "速览统计",
  "abc.j": "数字会说话",
  "abc.sub": "来自平台数据的简单统计。每句话下方都写明原始数字。",
- "abc.p": "{b} 中有 {a}",
- "abc.p_sekitar": "{b} 中约有 {a}",
- "abc.asli": "原始数字：{dari} 中的 {n}（{persen}%）",
+ "abc.p": "{a}/{b}",
+ "abc.p_sekitar": "约 {a}/{b}",
+ "abc.asli": "原始数字：{n}/{dari}（{persen}%）",
  "abc.arti": "含义：",
  "abc.metode": "方法与数据来源",
  "abc.asal": "原始数据",
@@ -10657,12 +10657,6 @@
  "bagi.tg": "分享到 Telegram",
  "bagi.surel": "通过邮件分享",
  "ev.bagi.surel": "通过邮件分享",
- "bc.grup": "阅读显示",
- "bc.kontras": "高对比度",
- "bc.huruf": "字号",
- "bc.h0": "标准字号",
- "bc.h1": "大字号",
- "bc.h2": "特大字号",
  "bd2.nav": "对比",
  "bd2.eyebrow": "对比",
  "bd2.title": "省份、机构与项目对比 | METI 名录",
@@ -27122,5 +27116,6 @@
  "kj.peta.tj.gem": "GEM",
  "alat3d.kel.pengguna": "终端使用",
  "alat3d.pb.biomassa": "生物质",
- "alat3d.negara.dk": "丹麦"
+ "alat3d.negara.dk": "丹麦",
+ "reg.tampil.grup": "显示方式"
 }
