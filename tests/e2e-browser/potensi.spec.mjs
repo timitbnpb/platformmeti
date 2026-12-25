@@ -57,7 +57,7 @@ test("peta, wilayah, bioenergi: lapisan berpemilih, panel provinsi, dan bagian b
   await expect(page).toHaveURL(new RegExp("sd=" + l[1].id));
   await expect(page.locator('[data-l="potensi"]')).toHaveAttribute("aria-pressed", "true");
   await page.goto("/wilayah?prov=35");
-  await expect(page.locator("#potensi-indonesia .ptn-kolom")).toHaveCount(3);
+  await expect(page.locator("#potensi-indonesia .ptn-kolom")).toHaveCount(3, { timeout: 15000 }); // profil provinsi memuat banyak berkas; mesin CI bisa lebih dari 5 detik
   await page.goto("/bioenergi?tab=alam");
   await expect(page.locator("#bn-alam-daftar article")).toHaveCount(n.solusi.length);
   await page.click('[data-gol="berbasis-alam"]');
