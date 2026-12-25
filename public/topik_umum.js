@@ -90,9 +90,13 @@ export function pasangTabel() {
 }
 
 /* ---------- grafik garis dengan titik bertooltip; seri: [{nama, v:[...], sorot, putus}] ---------- */
-export function garisTip(labels, seri, { d = 0, satuan = "", label = "" } = {}) {
-  const M = innerWidth < 640, W = M ? 420 : 680, H = M ? 260 : 240, Lk = 40, Rk = M ? 118 : 150, T = 14, B = H - 28, n = labels.length, fs = M ? 13 : 11.5;
+export function garisTip(labels, seri, { d = 0, satuan = "", label = "", lebar = 0 } = {}) {
+  const M = innerWidth < 640, W = lebar || (M ? 420 : 680), H = M ? 260 : 240, T = 14, B = H - 28, n = labels.length, fs = M ? 13 : 11.5;
   const mx = Math.max(1e-9, ...seri.flatMap((s) => s.v.filter((x) => x != null))) * 1.1;
+  /* margin mengikuti label terpanjang (perkiraan 0,6 em per huruf) supaya angka sumbu dan label ujung garis tidak terpotong */
+  const namaUjung = (s) => (lebar && seri.length === 1 ? "" : s.nama + " "); // satu deret: namanya sudah di judul gambar
+  const px = (teks) => teks.length * (fs - 1) * 0.6, ujungTeks = seri.map((s) => `${namaUjung(s)}${num(s.v.findLast((x) => x != null) ?? 0, d)}${satuan}`);
+  const Lk = Math.max(40, Math.ceil(px(num(mx, d))) + 10), Rk = Math.min(Math.round(W * 0.5), Math.max(lebar ? 0 : M ? 118 : 150, Math.ceil(Math.max(...ujungTeks.map(px))) + 14));
   const X = (i) => Lk + (n > 1 ? (i / (n - 1)) * (W - Lk - Rk) : 0), Y = (v) => B - (v / mx) * (B - T), f = (v) => num(v, d);
   let g = [0, 1 / 3, 2 / 3, 1].map((q) => `<line class="jm-gf-grid" x1="${Lk}" x2="${W - Rk}" y1="${Y(mx * q).toFixed(1)}" y2="${Y(mx * q).toFixed(1)}"/><text class="jm-gf-t2" x="${Lk - 6}" y="${(Y(mx * q) + 4).toFixed(1)}" text-anchor="end" font-size="${fs - 1}">${esc(f(mx * q))}</text>`).join("");
   const langkah = Math.max(1, Math.ceil(n / (M ? 5 : 8)));
@@ -104,7 +108,7 @@ export function garisTip(labels, seri, { d = 0, satuan = "", label = "" } = {}) 
     const z = p.at(-1);
     g += `<polyline class="jm-gf-gar ${s.sorot ? "jm-gf-sorot-g" : "jm-gf-gar-abu"}${s.putus ? " jm-tp-putus" : ""}" points="${p.map((q) => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(" ")}"/>`;
     g += p.map((q) => `<circle class="jm-tp-hit${s.sorot ? " jm-tp-hit-s" : ""}" cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${M ? 8 : 5}"><title>${esc(s.nama)}, ${esc(labels[q[3]])}: ${esc(f(q[2]) + satuan)}</title></circle>`).join("");
-    ujung.push({ y: z[1], x: z[0], on: !!s.sorot, teks: `${s.nama} ${f(z[2])}${satuan}` });
+    ujung.push({ y: z[1], x: z[0], on: !!s.sorot, teks: `${namaUjung(s)}${f(z[2])}${satuan}` });
   }
   ujung.sort((a, b) => a.y - b.y);
   for (let i = 1; i < ujung.length; i++) if (ujung[i].y - ujung[i - 1].y < fs + 3) ujung[i].y = ujung[i - 1].y + fs + 3;

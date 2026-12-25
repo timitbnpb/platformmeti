@@ -113,7 +113,7 @@ export function rentang(h, o) {
   const rows = h.baris.slice(0, o.ringkas ? 9 : 40), W = o.lebar, sempit = W < 560, lk = sempit ? 0 : Math.min(210, W * 0.3), rh = sempit ? 46 : rows.some((r) => lebarTeks(L(r.label)) > lk - 14) ? 40 : 34, atas = h.ref != null ? 22 : 4, maks = atap(Math.max(...rows.map((r) => r.b), h.ref ?? 0)), x = (v) => lk + 44 + (v / maks) * (W - lk - 100);
   let s = "";
   rows.forEach((r, i) => {
-    const y = atas + i * rh, n = L(r.label), by = sempit ? y + 20 : y + 8, tip = `${n}: ${nf(r.a, o.d)} ${t("ra.kg.sampai")} ${nf(r.b, o.d)} ${o.satuan}`, murah = h.ref != null && (r.t ?? (r.a + r.b) / 2) <= h.ref;
+    const y = atas + i * rh, n = L(r.label), by = sempit ? y + 20 : y + 8, tip = `${n}: ${r.a === r.b ? "" : `${nf(r.a, o.d)} ${t("ra.kg.sampai")} `}${nf(r.b, o.d)} ${o.satuan}`, murah = h.ref != null && (r.t ?? (r.a + r.b) / 2) <= h.ref;
     s += (sempit ? teksHtml(0, y + 13, huruf(n, W), "jm-gf-t1") : labelHtml(lk - 12, by + 13, lipat(n, lk - 14), "jm-gf-t1", "end")) + kotakHtml(x(r.a), by, Math.max(x(r.b) - x(r.a), 3), 17, h.ref == null || murah ? "an-s0" : "an-redup", tip);
     if (r.t != null) s += garisHtml(x(r.t), by - 3, x(r.t), by + 20, "an-tengah");
     s += teksHtml(x(r.b) + 6, by + 13, nf(r.b, o.d), "jm-gf-tb an-halo") + (r.a !== r.b ? teksHtml(x(r.a) - 6, by + 13, nf(r.a, o.d), "jm-gf-t2 an-halo", "end") : "");

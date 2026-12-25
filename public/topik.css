@@ -410,3 +410,36 @@ a.jm-tp-ent:hover,.jm-tp-ent a:hover{color:var(--accent)}
 .jm-jl-n i{font-style:normal;color:var(--line)}
 @media (max-width:560px){.jm-jl-dl{grid-template-columns:minmax(0,1fr)}.jm-jl-kartu{grid-template-columns:minmax(0,1fr)}}
 .jm-tp-pilih-topik{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+
+/* lembar lengkap per energi dan potensi belum digarap */
+.jm-le-hub,.jm-pb-seksi{margin-top:32px}
+.jm-pb-seksi{min-height:240px;scroll-margin-top:80px}
+.jm-le .jm-ex-bd{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0}
+.jm-le,.jm-pb{scroll-margin-top:80px}
+.jm-le-butir{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.jm-le-butir li{display:grid;gap:6px;align-content:start;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);min-width:0;overflow-wrap:anywhere}
+.jm-le-butir p{margin:0;line-height:var(--lh-isi)}
+.jm-le-angka{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.jm-le-angka b{font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head)}
+.jm-le-angka small{color:var(--ink2)}
+.jm-le-ubin{margin:0}
+.jm-le-dua{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start}
+.jm-le-dua .jm-le-butir{grid-template-columns:minmax(0,1fr)}
+.jm-le-gf{margin:0;min-width:0;overflow-x:auto}
+.jm-le-gf figcaption{font-weight:700;margin-bottom:8px}
+.jm-le-gf svg{max-width:100%;height:auto}
+.jm-le-bab{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0}
+.jm-le-bab a{white-space:normal;max-width:100%;padding-block:6px}
+.jm-le-ringkas{display:grid;margin:0}
+.jm-le-ringkas div{display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr);gap:4px 16px;padding:8px 0;border-top:1px solid var(--line)}
+.jm-le-ringkas dt{font-weight:700}
+.jm-le-ringkas dd{margin:0;overflow-wrap:anywhere}
+@media (max-width:640px){.jm-le-ringkas div{grid-template-columns:minmax(0,1fr)}}
+.jm-pb-kisi{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));align-items:start;margin:12px 0}
+.jm-pb{min-width:0;overflow-wrap:anywhere}
+.jm-pb summary{cursor:pointer;font-weight:600;color:var(--accent);min-height:32px}
+.jm-pb-metode{display:flex;gap:8px;align-items:flex-start;margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+@media print{.jm-le-ringkas div{padding:4px 0;font-size:10pt}}
+.jm-pb .jm-jl-dl{grid-template-columns:minmax(0,1fr)}
+.jm-tp-pilih-topik [aria-current]{background:var(--soft-hijau);border-color:var(--accent);color:var(--accent);font-weight:700}
+.jm-le-gf svg{max-width:min(100%,680px)}

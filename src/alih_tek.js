@@ -11,7 +11,7 @@ export function tujuanAlihTek(url) {
   if ((m = p.match(/^\/teknologi\/([^/]+)$/)) && Object.hasOwn(MODUL_TEK, m[1])) return MODUL_TEK[m[1]] + "?tab=ringkasan";
   if (p === "/topik" && Object.hasOwn(MODUL_TOPIK, q.get("id") || "")) {
     const id = q.get("id");
-    return MODUL_TOPIK[id] + "?tab=dasar" + (id === "kendaraan-listrik" ? "&topik=" + id : "");
+    return MODUL_TOPIK[id] + "?tab=dasar" + (id === "kendaraan-listrik" ? "&topik=" + id : "") + (q.has("lembar") ? "&lembar=1" : "");
   }
   if (p === "/pelacak" && Object.hasOwn(MODUL_PELACAK, q.get("tek") || "")) return MODUL_PELACAK[q.get("tek")];
   return null;

@@ -6,6 +6,7 @@ import { TEMA } from "../../public/analisis/alat.js";
 import { SEMUA, kodeHal } from "../../public/inti/peta_situs.js";
 import { ALAT } from "../../public/alat/registri.js";
 import { rumahTek, rumahTopik } from "../../public/inti/rumah_tek.js";
+import { ENERGI } from "../../public/inti/lembar.js";
 import { namaGelar } from "../../public/inti/nama_baku.js";
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
@@ -70,6 +71,8 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
     for (const ps of it.pasal || []) { const no = ps.nomor ?? ps.no; if (no == null) continue; tambah("hukum", b(`${nama}, Pasal ${no}`, ps.judul || String(ps.isi || "").slice(0, 90), `/regulasi#hd=${encodeURIComponent(idr)}`, [`pasal ${no}`, ps.isi ? String(ps.isi).slice(0, 400) : ""], { b: "resmi" })); }
   }
 
+  for (const x of baris(data("potensi_belum")?.butir)) tambah("topik", b(x.nama.id, "Potensi belum digarap", "/topik#potensi-" + x.id, [x.energi, ...x.contoh.flatMap((c) => [c.negara.id, c.proyek.id])]));
+
   // topik: judul topik + judul bab + FAQ + glosarium (16 naskah); judul bab dari topik/ui.json
   const ui = JSON.parse(readFileSync(join(dirTopik, "ui.json"), "utf8"));
   const nmTopik = (k) => ui.topik?.[k]?.nama?.id || k;
@@ -79,6 +82,7 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
     if (!tp.bab) continue;
     const url = (bab) => rumahTopik(tid, bab), nm = tp.judul?.id || nmTopik(tid);
     tambah("topik", b(nm, "Topik mendalam", url(), [tp.lead?.id], { b: "kajian" }));
+    if (ENERGI.includes(tid)) tambah("topik", b(`Lembar lengkap ${nm}`, "Dua belas bagian", url() + (url().includes("?") ? "&" : "?") + "lembar=1", ["ringkasan cetak untung menanggung lahan air umur"]));
     for (const [no, bb] of Object.entries(tp.bab)) {
       const jb = ui.bab?.[no]?.j?.id;
       if (jb) tambah("topik", b(jb, nm, url(no), [bb.tipe], { b: "kajian" }));

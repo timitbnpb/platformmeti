@@ -8,7 +8,7 @@
 .ps-alat{display:grid;gap:8px;margin-bottom:12px}
 .ps-segs{display:grid;gap:8px}
 .ps .ps-segs>.jm-seg[hidden]{display:none!important}
-@media (min-width:1024px){.ps-segs{grid-template-columns:repeat(2,minmax(0,1fr))}.ps-segs:has(>:not([hidden]):nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1000px){.ps-segs{grid-template-columns:repeat(2,minmax(0,1fr))}.ps-segs:has(>:not([hidden]):nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}}
 .ps-saring{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px}
 .ps-saring>*{min-width:0}
 
