@@ -40,9 +40,9 @@
     "zh": "原料现成而大多未利用"
    },
    "isi": {
-    "id": "Peneliti BRIN dan lembaga kajian PASPI memperkirakan limbah cair sawit sekitar 125 juta ton per tahun, cukup untuk kira-kira 3,6 miliar m3 biogas. Menurut PASPI baru sekitar 15% yang diolah menjadi biogas. Angka itu perkiraan, bukan hasil pendataan per pabrik.",
-    "en": "Researchers at BRIN and the PASPI institute put palm oil mill effluent at about 125 million tonnes a year, enough for roughly 3.6 billion cubic metres of biogas. PASPI says only about 15% is turned into biogas. These are estimates, not a mill by mill census.",
-    "zh": "BRIN研究人员与PASPI研究所估计棕榈油废水每年约1.25亿吨，可产沼气约36亿立方米。PASPI称目前仅约15%被制成沼气。这些是估算值，并非逐厂普查。"
+    "id": "Lembaga kajian PASPI memperkirakan limbah cair sawit sekitar 125 juta ton per tahun, cukup untuk kira-kira 3,6 miliar m3 biogas, dan baru sekitar 15% yang diolah menjadi biogas. Peneliti BRIN juga menilai peluangnya besar. Angka itu perkiraan, bukan hasil pendataan per pabrik.",
+    "en": "The PASPI institute puts palm oil mill effluent at about 125 million tonnes a year, enough for roughly 3.6 billion cubic metres of biogas, with only about 15% turned into biogas. A BRIN researcher also sees a large opening. These are estimates, not a mill by mill census.",
+    "zh": "PASPI研究所估计棕榈油废水每年约1.25亿吨，可产沼气约36亿立方米，目前仅约15%被制成沼气。BRIN研究人员也认为潜力很大。这些是估算值，并非逐厂普查。"
    },
    "sumber": [
     {
@@ -59,9 +59,9 @@
     "zh": "敞口塘排放甲烷"
    },
    "isi": {
-    "id": "Metana dari kolam limbah adalah gas rumah kaca yang jauh lebih kuat daripada CO2. Salah satu perusahaan sawit di Kalimantan Tengah melaporkan emisi limbahnya turun dari 930.000 menjadi 75.000 ton CO2e per tahun setelah memasang instalasi biogas. Angka itu laporan perusahaan dan belum tentu berlaku untuk pabrik lain.",
-    "en": "Methane from effluent ponds is a far stronger greenhouse gas than CO2. One palm company in Central Kalimantan reports that emissions from its effluent fell from 930,000 to 75,000 tonnes of CO2e a year after it installed a biogas plant. This is the company's own figure and may not apply to other mills.",
-    "zh": "废水塘排出的甲烷是远强于二氧化碳的温室气体。中加里曼丹一家棕榈企业称，建成沼气装置后废水排放由每年93万吨降至7.5万吨二氧化碳当量。这是企业自报数据，未必适用于其他油厂。"
+    "id": "Metana dari kolam limbah adalah gas rumah kaca yang jauh lebih kuat daripada CO2. Satu perusahaan sawit di Kalimantan Tengah melaporkan emisi limbahnya turun tajam setelah memasang instalasi biogas 2 MW. Angka tonase yang diberitakan tidak kami pakai, karena jauh lebih besar daripada yang bisa dijelaskan oleh gas pembangkit sekecil itu menurut hitungan kasar kami.",
+    "en": "Methane from effluent ponds is a far stronger greenhouse gas than CO2. One palm company in Central Kalimantan reports that emissions from its effluent fell sharply after it installed a 2 MW biogas plant. We do not use the reported tonnage, because by our rough estimate it is far more than the gas of a plant that small can explain.",
+    "zh": "废水塘排出的甲烷是远强于二氧化碳的温室气体。中加里曼丹一家棕榈企业称，建成2兆瓦沼气装置后废水排放大幅下降。报道中的减排吨数本文不采用，因为按我们的粗略估算，它远超这样小的电厂用气量所能解释的范围。"
    },
    "sumber": [
     {
@@ -99,9 +99,9 @@
     "zh": "覆膜厌氧塘"
    },
    "isi": {
-    "id": "Kolam limbah ditutup membran kedap gas. Cara ini cocok untuk limbah yang hampir seluruhnya cair seperti limbah pabrik sawit, murah dibangun, tetapi butuh lahan luas dan lumpurnya harus dikuras.",
-    "en": "The effluent pond is sealed with a gas tight membrane. It suits mostly liquid waste such as palm mill effluent and is cheap to build, but it needs land and regular sludge removal.",
-    "zh": "用气密膜覆盖废水塘。适合棕榈油废水等以液体为主的原料，造价低，但占地大且需定期清淤。"
+    "id": "Kolam limbah ditutup membran kedap gas. Cara ini dipakai untuk limbah yang hampir seluruhnya cair seperti limbah pabrik sawit. Penilaian kami, belum diuji dengan data biaya: perlu lahan lebih luas daripada tangki dan lumpurnya harus dikuras.",
+    "en": "The effluent pond is sealed with a gas tight membrane. It is used for mostly liquid waste such as palm mill effluent. Our own assessment, not tested against cost data: it needs more land than a tank and the sludge must be removed.",
+    "zh": "用气密膜覆盖废水塘，适用于棕榈油废水等以液体为主的原料。以下是本文判断，尚未用成本数据验证：占地大于罐式反应器，且需清淤。"
    },
    "matang": "komersial",
    "cocok": {
@@ -124,17 +124,23 @@
     "zh": "搅拌式厌氧反应器"
    },
    "isi": {
-    "id": "Tangki tertutup berpengaduk memberi waktu tinggal lebih pendek dan hasil gas lebih stabil. Biayanya lebih tinggi dan butuh operator yang memantau suhu, keasaman, dan beban umpan setiap hari.",
-    "en": "A sealed stirred tank gives shorter retention and steadier gas output. It costs more and needs operators who check temperature, acidity and loading daily.",
-    "zh": "密闭搅拌罐停留时间短、产气稳定。造价更高，需要操作员每天监测温度、酸度和进料负荷。"
+    "id": "Limbah diurai dalam tangki berpengaduk; pengaduk menjaga bahan berpadatan lebih tinggi (12% ke atas) tetap tercampur. Dugaan kami, belum ada angkanya: biayanya lebih tinggi daripada kolam tertutup dan butuh pemantauan suhu, keasaman, dan beban umpan tiap hari.",
+    "en": "Waste is digested in tanks whose stirrers keep higher solids material (12% and above) mixed. Our assumption, with no figures yet: it costs more than a covered lagoon and needs daily checks of temperature, acidity and loading.",
+    "zh": "原料在带搅拌的罐内发酵，搅拌器使固含量较高（12%及以上）的物料保持混合。以下为本文推测，暂无数据：造价高于覆膜塘，且需每天监测温度、酸度和进料负荷。"
    },
    "matang": "komersial",
    "cocok": {
-    "id": "Lahan sempit atau target gas tinggi",
-    "en": "Tight sites or high gas targets",
-    "zh": "场地紧或要求产气量高"
+    "id": "Bahan berpadatan tinggi",
+    "en": "Feedstock with higher solids",
+    "zh": "固含量较高的原料"
    },
-   "sumber": []
+   "sumber": [
+    {
+     "nama": "Technology Data for the Indonesian Power Sector 2024",
+     "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+     "tanggal": "2024-03"
+    }
+   ]
   },
   {
    "judul": {
@@ -168,9 +174,9 @@
     "zh": "提纯为生物甲烷"
    },
    "isi": {
-    "id": "CO2 dan H2S dipisahkan sehingga gas bisa dipadatkan untuk kendaraan atau industri. Layak bila ada pembeli dekat dengan kontrak panjang; di Indonesia penerapannya masih sedikit.",
-    "en": "CO2 and H2S are removed so the gas can be compressed for vehicles or industry. It pays where a nearby buyer signs a long contract; few plants in Indonesia do it so far.",
-    "zh": "脱除二氧化碳和硫化氢后，沼气可压缩供车辆或工业使用。有邻近买家并签长约时才划算，印尼目前应用很少。"
+    "id": "CO2 dan H2S dipisahkan sehingga gas bisa dipadatkan untuk kendaraan atau industri. Penilaian kami: layak bila ada pembeli dekat dengan kontrak panjang. Data jumlah pabrik yang sudah melakukannya di Indonesia belum kami temukan.",
+    "en": "CO2 and H2S are removed so the gas can be compressed for vehicles or industry. Our assessment: it pays where a nearby buyer signs a long contract. We found no count of Indonesian plants already doing it.",
+    "zh": "脱除二氧化碳和硫化氢后，沼气可压缩供车辆或工业使用。本文判断：有邻近买家并签长约时才划算。尚未找到印尼已实施工厂数量的数据。"
    },
    "matang": "demonstrasi",
    "cocok": {
@@ -360,9 +366,9 @@
     "zh": "分期付款和每日加料劳动。"
    },
    "dapat": {
-    "id": "Gas masak gratis dan ampas untuk pupuk.",
-    "en": "Free cooking gas and slurry fertiliser.",
-    "zh": "免费炊事气和沼渣肥。"
+    "id": "Belanja LPG turun dan ampas untuk pupuk.",
+    "en": "Lower LPG spending and slurry fertiliser.",
+    "zh": "液化气支出减少，沼渣可作肥料。"
    },
    "jaga": {
     "id": "Seleksi pengguna yang cukup ternak dan air, dengan tukang servis di desa.",
@@ -419,14 +425,14 @@
     "zh": "奶业合作社与农户"
    },
    "isi": {
-    "id": "Koperasi mencicilkan digester lewat potongan setoran susu dan menyediakan teknisi. Program Biogas Rumah di Jawa Timur berjalan lewat koperasi susu seperti ini.",
-    "en": "The cooperative recovers instalments from milk payments and provides technicians. The household programme in East Java worked through dairy cooperatives like this.",
-    "zh": "合作社从奶款中扣收分期款并提供技工。东爪哇的家用沼气项目即通过奶业合作社实施。"
+    "id": "Koperasi memberi pinjaman tanpa bunga untuk digester, menagihnya lewat potongan pembayaran susu, dan menugaskan pengawas biogas. Program Biogas Rumah di Jawa Timur berjalan lewat koperasi susu seperti ini.",
+    "en": "The cooperative lends at zero interest for the digester, recovers it from milk payments and assigns a biogas supervisor. The household programme in East Java worked through dairy cooperatives like this.",
+    "zh": "合作社提供无息贷款建沼气池，从奶款中扣还，并指派沼气监督员。东爪哇的家用沼气项目即通过这类奶业合作社实施。"
    },
    "peran": {
-    "id": "Koperasi: kredit dan servis. Peternak: kotoran dan perawatan. Daerah: subsidi awal.",
-    "en": "Cooperative: credit and service. Farmer: manure and care. Region: initial subsidy.",
-    "zh": "合作社管信贷与维修，农户供粪并养护，地方给启动补贴。"
+    "id": "Koperasi: kredit dan pendampingan. Peternak: kotoran dan perawatan. Program: subsidi awal.",
+    "en": "Cooperative: credit and support. Farmer: manure and care. Programme: initial subsidy.",
+    "zh": "合作社管信贷与跟踪，农户供粪并养护，项目给启动补贴。"
    },
    "sumber": [
     {
@@ -533,9 +539,9 @@
     "zh": "有毒气体与爆炸"
    },
    "isi": {
-    "id": "H2S bisa membunuh cepat tanpa bau pada kadar tinggi. Pasang detektor, saring H2S, sediakan flare, dan batasi pekerjaan bejana serta ruang terbatas pada orang bersertifikat.",
-    "en": "At high levels H2S can kill quickly with no smell. Fit detectors, scrub H2S, provide a flare and keep vessel and confined space work to certified people.",
-    "zh": "高浓度硫化氢可在无气味时迅速致命。应装检测仪、脱硫、设火炬，容器和受限空间作业只限持证人员。"
+    "id": "H2S pada kadar tinggi bisa membunuh cepat, dan hidung tidak lagi mendeteksi baunya. Pasang detektor, saring H2S, sediakan flare, dan batasi pekerjaan bejana serta ruang terbatas pada orang bersertifikat.",
+    "en": "At high levels H2S can kill quickly, and the nose no longer detects it. Fit detectors, scrub H2S, provide a flare and keep vessel and confined space work to certified people.",
+    "zh": "高浓度硫化氢可迅速致命，且嗅觉会失灵。应装检测仪、脱硫、设火炬，容器和受限空间作业只限持证人员。"
    }
   },
   {

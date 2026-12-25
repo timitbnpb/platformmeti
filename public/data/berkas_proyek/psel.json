@@ -39,9 +39,9 @@
     "zh": "多数垃圾仍未得到处理"
    },
    "isi": {
-    "id": "Pada Maret 2025 Menteri Lingkungan Hidup menyatakan pengelolaan sampah baru 39% dan ada 343 TPA dengan pembuangan terbuka. Membangun lahan urug saniter disebut butuh sekitar Rp250.000 per ton.",
-    "en": "In March 2025 the environment minister said only 39% of waste was managed and 343 landfills still dumped in the open. A sanitary landfill was put at about Rp250,000 per tonne.",
-    "zh": "2025年3月环境部长称垃圾处理率仅39%，有343个填埋场仍露天堆放。卫生填埋成本约为每吨25万印尼盾。"
+    "id": "Pada Maret 2025 Menteri Lingkungan Hidup menyatakan pengelolaan sampah baru 39%, dan pemberitaan yang sama mencatat 343 TPA dengan pembuangan terbuka. Kompas menyebut biaya lahan urug saniter sekitar Rp250.000 per ton.",
+    "en": "In March 2025 the environment minister said only 39% of waste was managed, and the same report counts 343 landfills still dumping in the open. Kompas puts the cost of a sanitary landfill at about Rp250,000 per tonne.",
+    "zh": "2025年3月环境部长称垃圾处理率仅39%，同一报道称有343个填埋场仍露天堆放。Kompas称卫生填埋成本约为每吨25万印尼盾。"
    },
    "sumber": [
     {
@@ -58,9 +58,9 @@
     "zh": "已有法定电价和购电方"
    },
    "isi": {
-    "id": "Perpres 109/2025 menugaskan PLN membeli listrik PSEL seharga 20 sen dolar AS per kWh untuk 30 tahun, tanpa negosiasi dan tanpa kenaikan. Syaratnya daerah memasok paling sedikit 1.000 ton sampah per hari dan meminjamkan lahan tanpa biaya.",
-    "en": "Perpres 109/2025 requires PLN to buy PSEL power at 20 US cents per kWh for 30 years, with no negotiation or escalation. The region must supply at least 1,000 tonnes of waste a day and lend the land free of charge.",
-    "zh": "第109/2025号总统条例要求PLN以每千瓦时20美分收购垃圾发电30年，不议价、不递增。地方须每日供应至少1,000吨垃圾并无偿提供土地。"
+    "id": "Perpres 109/2025 menugaskan PLN membeli listrik PSEL seharga 20 sen dolar AS per kWh untuk 30 tahun, tanpa negosiasi dan tanpa kenaikan; menteri energi dapat meninjau harga dalam keadaan tertentu. Syaratnya daerah memasok paling sedikit 1.000 ton sampah per hari dan meminjamkan lahan tanpa biaya.",
+    "en": "Perpres 109/2025 requires PLN to buy PSEL power at 20 US cents per kWh for 30 years, with no negotiation or escalation, though the energy minister may review the price in certain circumstances. The region must supply at least 1,000 tonnes of waste a day and lend the land free of charge.",
+    "zh": "第109/2025号总统条例要求PLN以每千瓦时20美分收购垃圾发电30年，不议价、不递增，但特定情况下能源部长可复审电价。地方须每日供应至少1,000吨垃圾并无偿提供土地。"
    },
    "sumber": [
     {
@@ -90,7 +90,7 @@
     {
      "nama": "Listrik Indonesia: kunjungan Komisi XII DPR ke PLTSa Putri Cempo",
      "url": "https://listrikindonesia.com/detail/18451/pltsa-putri-cempo-mandek-apa-yang-sebenarnya-terjadi",
-     "tanggal": "2025-11"
+     "tanggal": "2025-11-17"
     }
    ]
   }
@@ -178,9 +178,9 @@
     "zh": "气化"
    },
    "isi": {
-    "id": "Sampah diubah menjadi gas bakar. Perlu umpan yang seragam dan kering; di Solo pasokan bahan bakar yang disyaratkan tidak pernah tercapai.",
-    "en": "Waste is turned into fuel gas. It needs uniform dry feed; in Solo the required fuel supply was never reached.",
-    "zh": "将垃圾转化为可燃气。需要均匀干燥的原料，梭罗项目所需燃料供应从未达到。"
+    "id": "Sampah diubah menjadi gas bakar. PLTSa Solo memakai gasifikasi plasma atas briket dari sampah yang dipilah dan dikeringkan. Pada November 2025 pasokan bahan bakar 500 ton per hari yang disyaratkan belum pernah tercapai.",
+    "en": "Waste is turned into fuel gas. The Solo plant uses plasma gasification of briquettes made from sorted, dried waste. As of November 2025 the required fuel supply of 500 tonnes a day had never been reached.",
+    "zh": "将垃圾转化为可燃气。梭罗电厂对分选干化垃圾制成的压块做等离子气化。截至2025年11月，所要求的每日500吨燃料供应从未达到。"
    },
    "matang": "demonstrasi",
    "cocok": {
@@ -190,9 +190,14 @@
    },
    "sumber": [
     {
+     "nama": "CNN Indonesia: PLTSa Putri Cempo Solo resmi beroperasi",
+     "url": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+     "tanggal": "2023-10-31"
+    },
+    {
      "nama": "Listrik Indonesia: kunjungan Komisi XII DPR ke PLTSa Putri Cempo",
      "url": "https://listrikindonesia.com/detail/18451/pltsa-putri-cempo-mandek-apa-yang-sebenarnya-terjadi",
-     "tanggal": "2025-11"
+     "tanggal": "2025-11-17"
     }
    ]
   }
@@ -590,9 +595,9 @@
     "zh": "居民反对"
    },
    "isi": {
-    "id": "Keluhan bau menghentikan uji coba RDF Rorotan pada November 2025 dan warga Solo memprotes limbah PLTSa. Tutup truk dan bunker, tangani lindi, libatkan warga sejak studi.",
-    "en": "Odour complaints halted RDF trials at Rorotan in November 2025 and Solo residents protested plant waste. Seal trucks and bunkers, handle leachate and involve residents from the study stage.",
-    "zh": "2025年11月臭味投诉使Rorotan的RDF试运行停止，梭罗居民抗议电厂废物。应密闭车辆料仓、处理渗滤液并让居民早期参与。"
+    "id": "Keluhan bau membuat Gubernur Jakarta meminta uji coba RDF Rorotan dihentikan sementara pada November 2025, dan pada 2024 warga Solo memprotes limbah PLTSa. Tutup truk dan bunker, tangani lindi, libatkan warga sejak studi.",
+    "en": "Odour complaints led the Jakarta governor to ask for a pause in the Rorotan RDF trials in November 2025, and in 2024 Solo residents protested against waste from the plant. Seal trucks and bunkers, handle leachate and involve residents from the study stage.",
+    "zh": "2025年11月因臭味投诉，雅加达省长要求暂停Rorotan的RDF试运行；2024年梭罗居民抗议电厂废物。应密闭车辆和料仓、处理渗滤液并让居民早期参与。"
    }
   },
   {
@@ -703,7 +708,7 @@
   "waktu": 0,
   "sakit": 0,
   "emisi": 40504,
-  "sampah": 365000,
+  "sampah": 292000,
   "lahan": 0,
   "capex": 3393630976366,
   "opex": 249384592275,
@@ -712,8 +717,8 @@
   "umur": 25
  },
  "sroi_ket": {
-  "id": "Semua contoh: 1.000 ton per hari di Jawa Barat dengan komposisi bawaan alat. Biaya dan 40.504 tCO2 per tahun dari alat hitung sampah. Sampah 365.000 ton adalah 1.000 ton kali 365 hari yang tidak ditimbun. Pekerja 150 orang adalah hipotesis. Manfaat kesehatan tidak diisi karena belum ada ukurannya.",
-  "en": "All illustrative: 1,000 tonnes a day in West Java with the calculator's default composition. Costs and 40,504 tCO2 a year come from the waste calculator. The 365,000 tonnes are 1,000 tonnes times 365 days kept out of landfill. The 150 workers are an assumption. Health benefits are left out for lack of measurement.",
-  "zh": "均为示例：西爪哇日处理1,000吨，采用工具默认成分。成本及每年40,504吨二氧化碳来自垃圾计算工具。36.5万吨为1,000吨乘365天的免填埋量。150名工人为假设。健康效益因无测量数据未计入。"
+  "id": "Semua contoh: 1.000 ton per hari di Jawa Barat dengan komposisi bawaan alat. Biaya dan 40.504 tCO2 per tahun dari alat hitung sampah. Sampah 292.000 ton adalah 1.000 ton kali 365 hari dikurangi abu 20% yang masih harus ditimbun (angka abu itu hipotesis alat). Pekerja 150 orang adalah hipotesis. Manfaat kesehatan tidak diisi karena belum ada ukurannya.",
+  "en": "All illustrative: 1,000 tonnes a day in West Java with the calculator's default composition. Costs and 40,504 tCO2 a year come from the waste calculator. The 292,000 tonnes are 1,000 tonnes times 365 days less 20% ash that still goes to landfill (the ash share is the calculator's assumption). The 150 workers are an assumption. Health benefits are left out for lack of measurement.",
+  "zh": "均为示例：西爪哇日处理1,000吨，采用工具默认成分。成本及每年40,504吨二氧化碳来自垃圾计算工具。29.2万吨为1,000吨乘365天，扣除仍需填埋的20%灰渣（灰渣比例为工具假设）。150名工人为假设。健康效益因无测量数据未计入。"
  }
 }
