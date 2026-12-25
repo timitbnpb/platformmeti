@@ -1,5 +1,5 @@
 /* Kartu info tema penyimpanan. Panduan: docs/perencanaan/RUANG-ANALISIS.md. */
-import { n, PROV, median, jumlah, bagi, persen, turun } from "./alat.js";
+import { n, tahunKe, PROV, median, jumlah, bagi, persen, turun } from "./alat.js";
 
 const ATB = "informasi/penyimpanan-atb.json", EIA = "informasi/penyimpanan-eia.json", IRENA = "informasi/penyimpanan-irena.json";
 /* Asumsi hitungan sendiri; disebut di metode tiap kartu. */
@@ -101,3 +101,74 @@ export const hitung = {
     return { baris, kepA: n("Porsi surya", "Solar share", "太阳能占比"), kepB: n("Porsi pumped storage murni", "Pure pumped storage share", "纯抽水蓄能占比"), ringkas: { nilai: median(baris.map((r) => r.b)) } };
   },
 };
+
+/* ---------- gelombang lanjutan ---------- */
+const LE = "informasi/penyimpanan-lanjutan-eia.json", LA = "informasi/penyimpanan-lanjutan-atb.json";
+const NB = {
+  AZ: n("Arizona", "Arizona", "亚利桑那"), CA: n("California", "California", "加利福尼亚"), CO: n("Colorado", "Colorado", "科罗拉多"), FL: n("Florida", "Florida", "佛罗里达"), GA: n("Georgia", "Georgia", "佐治亚"), HI: n("Hawaii", "Hawaii", "夏威夷"),
+  IL: n("Illinois", "Illinois", "伊利诺伊"), IN: n("Indiana", "Indiana", "印第安纳"), MA: n("Massachusetts", "Massachusetts", "马萨诸塞"), NC: n("North Carolina", "North Carolina", "北卡罗来纳"), NM: n("New Mexico", "New Mexico", "新墨西哥"),
+  NV: n("Nevada", "Nevada", "内华达"), NY: n("New York", "New York", "纽约"), OH: n("Ohio", "Ohio", "俄亥俄"), OR: n("Oregon", "Oregon", "俄勒冈"), TX: n("Texas", "Texas", "得克萨斯"), UT: n("Utah", "Utah", "犹他"), VA: n("Virginia", "Virginia", "弗吉尼亚"), WA: n("Washington", "Washington", "华盛顿州"), WI: n("Wisconsin", "Wisconsin", "威斯康星"),
+};
+const teratas = (baris) => ({ baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } });
+const tahunan = (a, f) => a.map((r) => ({ label: String(r.t), ...f(r) }));
+const BUKAN = {
+  "Hydroelectric Pumped Storage": n("Pumped storage", "Pumped storage", "抽水蓄能"), "Solar Thermal with Energy Storage": n("Surya termal simpan panas", "Solar thermal with storage", "带储热的光热"),
+  "Natural Gas with Compressed Air Storage": n("Udara bertekanan (dibantu gas)", "Compressed air with gas", "燃气辅助压缩空气"), Flywheels: n("Roda gila", "Flywheels", "飞轮"),
+};
+const KIMIA = { litium: n("Litium-ion", "Lithium-ion", "锂离子"), natrium: n("Natrium", "Sodium", "钠基"), nikel: n("Nikel", "Nickel", "镍基"), timbal: n("Timbal-asam", "Lead-acid", "铅酸"), aliran: n("Baterai alir", "Flow battery", "液流电池"), lain: n("Lainnya", "Other", "其他") };
+
+Object.assign(hitung, {
+  "simpan-as-wilayah": (d) => {
+    const baris = turun(d[LE].bagian, (r) => r.mwh).slice(0, 8).map((r) => ({ label: NB[r.k], gwh: b1(r.mwh / 1000), gw: b1(r.mw / 1000) }));
+    return { baris, kolom: [{ k: "gwh", judul: n("Energi (GWh)", "Energy (GWh)", "能量(GWh)"), d: 1 }, { k: "gw", judul: n("Daya (GW)", "Power (GW)", "功率(GW)"), d: 1 }], ringkas: { nilai: baris[0].gwh, nama: baris[0].label } };
+  },
+  "simpan-as-antre-banding": (d) => teratas(turun(d[LE].bagian.filter((r) => r.mw >= 200).map((r) => ({ label: NB[r.k], v: b1(r.antre / r.mw) })))),
+  "simpan-as-per-surya": (d) => teratas(turun(d[LE].bagian.filter((r) => r.surya >= 2000).map((r) => ({ label: NB[r.k], v: Math.round((r.mw * 1000) / r.surya) }))).slice(0, 12)),
+  "simpan-as-bukan-baterai": (d) => {
+    const baris = turun(d[LE].lain.map((r) => ({ label: BUKAN[r.k] ?? r.k, v: r.mw })));
+    return { baris, ringkas: { nilai: persen(baris[0].v, jumlah(baris, (r) => r.v)) } };
+  },
+  "simpan-as-kimia": (d) => {
+    const k = d[LE].kimia, baris = turun(k.map((r) => ({ label: KIMIA[r.k], v: r.mw })));
+    return { baris, ringkas: { nilai: persen(baris[0].v, jumlah(k, (r) => r.mw)) } };
+  },
+  "simpan-as-banyak-tugas": (d) => {
+    const a = d[LE].banyak, total = jumlah(a, (r) => r.mw);
+    const label = (k) => (k === "4+" ? n("4 tugas ke atas", "4 services or more", "4项及以上") : n(`${k} tugas`, `${k} services`, `${k}项`));
+    return { baris: a.map((r) => ({ label: label(r.k), v: b1(r.mw / 1000, 2) })), ringkas: { nilai: persen(jumlah(a.filter((r) => !["0", "1"].includes(r.k)), (r) => r.mw), total) } };
+  },
+  "simpan-as-tugas-tahun": (d) => {
+    const a = d[LE].tahun;
+    return { baris: tahunan(a, (r) => ({ f: r.frekuensi, j: r.arbitrase })), seri: [{ k: "f", nama: n("Pengaturan frekuensi", "Frequency regulation", "调频") }, { k: "j", nama: n("Jual beli energi (arbitrase)", "Energy arbitrage", "能量套利") }], ringkas: { nilai: a.at(-1).frekuensi } };
+  },
+  "simpan-as-sambung": (d) => {
+    const s = d[LE].sambung;
+    const baris = [["ac", n("Sisi AC", "AC coupled", "交流耦合")], ["dc", n("Sisi DC", "DC coupled", "直流耦合")], ["dcketat", n("DC erat", "DC tightly coupled", "紧密直流耦合")], ["mandiri", n("Mandiri", "Independent", "独立")]].map(([k, label]) => ({ label, v: s[k] }));
+    return { baris, ringkas: { nilai: persen(s.ac, jumlah(Object.values(s))) } };
+  },
+  "simpan-as-rasio-surya": (d) => {
+    const a = d[LE].rasio;
+    return { baris: tahunan(a, (r) => ({ v: r.median })), ringkas: { nilai: a.at(-1).median } };
+  },
+  "simpan-as-wadah": (d) => {
+    const w = d[LE].wadah, nama = { CS: n("Kontainer tetap", "Stationary container", "固定式集装箱"), CT: n("Kontainer portabel", "Transportable container", "移动式集装箱"), BL: n("Di dalam gedung", "Inside a building", "建筑物内"), OT: n("Lainnya", "Other", "其他") };
+    const isi = Object.entries(w).filter(([k]) => nama[k]);
+    return { baris: turun(isi.map(([k, v]) => ({ label: nama[k], v }))), ringkas: { nilai: persen(w.CS, jumlah(isi, (x) => x[1])) } };
+  },
+  "simpan-as-besar": (d) => {
+    const a = d[LE].besar;
+    return { baris: tahunan(a, (r) => ({ v: r.median })), ringkas: { nilai: a.at(-1).median } };
+  },
+  "simpan-vs-turbin-gas": (d) => {
+    const g = d[LA].gas;
+    return { baris: tahunan(g, (r) => ({ baterai: r.baterai, turbin: r.turbin })), seri: [{ k: "baterai", nama: n("Baterai 4 jam", "4-hour battery", "4小时电池") }, { k: "turbin", nama: n("Turbin gas pemuncak", "Gas peaker", "燃气调峰机组") }], ringkas: { nilai: g[0].baterai - g[0].turbin, nama: tahunKe(g[0].t) } };
+  },
+  "simpan-hidro-jenis": (d) => {
+    const baris = turun(d[IRENA].negara.filter((x) => x.t2025.pompa > 0 || x.t2025.campuran > 0).map((x) => {
+      const t = x.t2025, biasa = t.hidro - (t.campuran ?? 0), total = t.hidro + (t.pompa ?? 0), p = (v) => (v == null ? null : b1(persen(v, total)));
+      return { label: NEG[x.kode], m: p(t.pompa), c: p(t.campuran), h: p(biasa) };
+    }), (r) => (r.m ?? 0) + (r.c ?? 0));
+    const th = baris.find((r) => r.label === NEG.THA);
+    return { baris, seri: [{ k: "m", nama: n("Pumped storage murni", "Pure pumped storage", "纯抽水蓄能") }, { k: "c", nama: n("PLTA campuran", "Mixed hydro", "混合式水电") }, { k: "h", nama: n("Hidro biasa", "Conventional hydro", "常规水电") }], ringkas: { nilai: b1(th.m + th.c), nama: NEG.THA } };
+  },
+});

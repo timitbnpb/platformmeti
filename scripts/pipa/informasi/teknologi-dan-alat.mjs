@@ -44,7 +44,9 @@ function xlsx(berkas, lembarKe) {
     return o;
   });
   const i = baris.findIndex((r) => Object.values(r).includes("Plant Code"));
-  return baris.slice(i + 1).map((r) => Object.fromEntries(Object.entries(baris[i]).map(([k, nama]) => [nama, (r[k] ?? "").trim()])));
+  const semua = baris.slice(i + 1).map((r) => Object.fromEntries(Object.entries(baris[i]).map(([k, nama]) => [nama, (r[k] ?? "").trim()])));
+  /* Lembar Operable EIA (lembar 1) juga memuat unit siaga dan tidak beroperasi: hanya "OP" yang dihitung. */
+  return lembarKe === 1 ? semua.filter((r) => r.Status === undefined || r.Status === "OP") : semua;
 }
 const angka = (s) => (s === "" || s === undefined || !Number.isFinite(+s) ? null : +s);
 
@@ -127,7 +129,7 @@ const META_EIA = { sumber: "U.S. EIA, Form EIA-860 (data 2024)", url: "https://w
     // dua baris bawaan batu bara: ambil tanpa penangkapan karbon. Gas tidak punya baris bawaan.
     if (r.core_metric_parameter === "Fixed O&M" && y === 2030 && (r.technology === "NaturalGas_FE" ? r.techdetail === "NG 2-on-1 Combined Cycle (F-Frame)" : r.default === "1" && !r.techdetail.includes("CCS"))) om[r.technology] = bulat(+r.value);
   }
-  const m = { sumber: "NREL Annual Technology Baseline 2024 (ATBe)", url: "https://atb.nrel.gov/electricity/2024/data", lisensi: "Data terbuka NREL/OEDI, atribusi", periode: "2022-2050", catatan: "Asumsi teknologi untuk Amerika Serikat, skenario Moderate, kasus Market; bukan hasil pengukuran dan bukan angka Indonesia." };
+  const m = { sumber: "NREL Annual Technology Baseline 2024 (ATBe)", url: "https://atb.nlr.gov/electricity/2024/data", lisensi: "Data terbuka NREL/OEDI, atribusi", periode: "2022-2050", catatan: "Asumsi teknologi untuk Amerika Serikat, skenario Moderate, kasus Market; bukan hasil pengukuran dan bukan angka Indonesia." };
   tulis("atb", m, { cf: Object.entries(cf).map(([t, v]) => ({ t: +t, ...v })), om });
 }
 

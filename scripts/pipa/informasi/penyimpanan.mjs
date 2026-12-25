@@ -41,7 +41,7 @@ const skala = { rumah: b(satu("rumah", "CAPEX", "5kW/20kWh Battery Storage", 202
 const psh = Array.from({ length: 15 }, (_, i) => ({ kelas: i + 1, capex: b(satu("psh", "CAPEX", `NatlClass${i + 1}`, 2023)) }));
 tulis("penyimpanan-atb.json", {
   meta: {
-    sumber: "NREL Annual Technology Baseline 2024, berkas ATBe.csv", url: "https://atb.nrel.gov/", lisensi: "data terbuka NREL (Amerika Serikat), dipakai dengan atribusi", diakses: "2026-12-25",
+    sumber: "NREL Annual Technology Baseline 2024, berkas ATBe.csv", url: "https://atb.nlr.gov/", lisensi: "data terbuka NREL (Amerika Serikat), dipakai dengan atribusi", diakses: "2026-12-25",
     periode: "tahun dasar 2023, proyeksi sampai 2050", catatan: "Biaya di Amerika Serikat, dolar 2022, kasus pasar, umur modal 20 tahun. Bukan harga Indonesia.",
   },
   jaringan, lintasan, skala, psh,
@@ -74,7 +74,9 @@ function xlsx(p) {
       return a;
     });
     const h = rows[1].map((x) => String(x ?? "").trim());
-    return rows.slice(2).map((r) => Object.fromEntries(h.map((k, j) => [k, r[j] ?? ""])));
+    const semua = rows.slice(2).map((r) => Object.fromEntries(h.map((k, j) => [k, r[j] ?? ""])));
+    /* Lembar Operable (1) juga memuat unit siaga dan tidak beroperasi: hanya "OP" yang dihitung. */
+    return i === 1 ? semua.filter((r) => r.Status === "OP") : semua;
   };
 }
 const simpan = xlsx(path.join(dari, "3_4_Energy_Storage_Y2024.xlsx")), gen = xlsx(path.join(dari, "3_1_Generator_Y2024.xlsx"));

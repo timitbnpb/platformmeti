@@ -25,6 +25,25 @@ const terbesar = (baris) => turun(baris)[0];
 const kuantil = (a, q) => { const s = a.toSorted((x, y) => x - y), i = (s.length - 1) * q, l = Math.floor(i); return s[l] + (s[Math.ceil(i)] - s[l]) * (i - l); };
 const tahunan = (d, medan) => nasional(d, (x) => x[medan]);
 
+const GSA = "informasi/sumber-daya-dan-potensi-gsa.json";
+const HARIAN = "informasi/sumber-daya-dan-potensi-harian.json", JAM = "informasi/sumber-daya-dan-potensi-jam.json", TITIK = "informasi/sumber-daya-dan-potensi-titik.json";
+const RUEN2 = "informasi/sumber-daya-dan-potensi-ruen2.json", EMBER = "informasi/sumber-daya-dan-potensi-ember.json";
+const HARI = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+const gabungNama = (a, b) => n(`${a.id}, ${b.id}`, `${a.en}, ${b.en}`, `${a.zh} ${b.zh}`);
+const perHari = (x) => x.pvout.map((v, i) => v / HARI[i]);
+const anggota = (a, p) => a.filter((x) => p.re.test(x.kode));
+const panasBulan = (baris, k = 1) => baris.flatMap((x) => x.v.map((v, i) => ({ label: x.label, kolom: BULAN[i], v: b1(v, k) })));
+const tepi = (baris, f = (a, b) => b.v > a.v) => baris.reduce((a, b) => (f(a, b) ? b : a));
+const petaProv = (baris) => turun(baris.map((r) => ({ kode: r.kode, label: PROV[r.kode], v: r.v })));
+const jamAwal = (a, b) => `${String(a).padStart(2, "0")}-${String(b).padStart(2, "0")}`;
+/* Baris panas jam x bulan: rata-rata beberapa jam berurutan supaya muat delapan baris. */
+const jamBulan = (m, mulai, sampai, lebar) => Array.from({ length: (sampai - mulai) / lebar }, (_, i) => mulai + i * lebar).flatMap((j) => m.map((hari, i) => ({ label: jamAwal(j, j + lebar), kolom: BULAN[i], v: b1(rata(hari.slice(j, j + lebar))) })));
+const NEGARA = { IDN: n("Indonesia", "Indonesia", "印度尼西亚"), MYS: n("Malaysia", "Malaysia", "马来西亚"), THA: n("Thailand", "Thailand", "泰国"), VNM: n("Vietnam", "Vietnam", "越南"), PHL: n("Filipina", "Philippines", "菲律宾"), LAO: n("Laos", "Laos", "老挝"), KHM: n("Kamboja", "Cambodia", "柬埔寨"), MMR: n("Myanmar", "Myanmar", "缅甸"), SGP: n("Singapura", "Singapore", "新加坡") };
+const KOTA = { jakarta: n("Jakarta", "Jakarta", "雅加达"), hochiminh: n("Ho Chi Minh", "Ho Chi Minh City", "胡志明市"), delhi: n("Delhi", "Delhi", "德里"), sydney: n("Sydney", "Sydney", "悉尼"), berlin: n("Berlin", "Berlin", "柏林") };
+const LAUT = { jawa: [n("Laut Jawa", "Java Sea", "爪哇海"), "Semarang"], arafura: [n("Laut Arafura", "Arafura Sea", "阿拉弗拉海"), "Merauke"], makassar: [n("Selat Makassar", "Makassar Strait", "望加锡海峡"), "Mamuju"] };
+const SST = { "bali-utara": n("Utara Bali", "North of Bali", "巴厘以北"), banda: n("Laut Banda", "Banda Sea", "班达海"), "laut-sulawesi": n("Laut Sulawesi", "Celebes Sea", "苏拉威西海") };
+const WILAYAH_LAUT = { ntb: n("Nusa Tenggara Barat", "West Nusa Tenggara", "西努沙登加拉"), kepri: n("Kepulauan Riau", "Riau Islands", "廖内群岛"), "jabar-lampung": n("Jawa Barat, Lampung", "West Java, Lampung", "西爪哇、楠榜"), "papua-barat": n("Papua Barat", "West Papua", "西巴布亚"), ntt: n("Nusa Tenggara Timur", "East Nusa Tenggara", "东努沙登加拉"), bali: n("Bali", "Bali", "巴厘") };
+
 export const hitung = {
   "sd-kab-selisih-surya": (d) => {
     const baris = [...kelompok(kab(d).filter(pvout), (a) => a.kode_provinsi)].filter(([, v]) => v.length >= 4)
@@ -127,5 +146,162 @@ export const hitung = {
     const r = d[RUEN].bio;
     const baris = turun(r.map((x) => ({ label: PROV[x.kode], v: b1(persen(x.g, x.a + x.g)) }))).slice(0, 12);
     return { baris, ringkas: { nilai: persen(jumlah(r, (x) => x.g), jumlah(r, (x) => x.a + x.g)) } };
+  },
+  "sd-plts-bulan-terburuk": (d) => {
+    const baris = turun(d[GSA].prov.map((x) => ({ label: PROV[x.kode], v: b1((1 - Math.min(...perHari(x)) / Math.max(...perHari(x))) * 100) })));
+    return { baris, ringkas: { nilai: median(baris.map((r) => r.v)) } };
+  },
+  "sd-panel-miring": (d) => {
+    const p = PULAU.map((q) => ({ label: q.nama, v: BULAN.map((_b, i) => median(anggota(d[GSA].prov, q).map((x) => (x.gti[i] / x.ghi[i] - 1) * 100))) }));
+    const baris = panasBulan(p), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: gabungNama(u.label, u.kolom) } };
+  },
+  "sd-dni-kemarau": (d) => {
+    const baris = petaProv(d[GSA].prov.map((x) => ({ kode: x.kode, v: Math.round(jumlah(x.dni.slice(5, 9))) })));
+    return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+  },
+  "sd-atap-100kwh": (d) => {
+    const baris = turun(d[GSA].prov.map((x) => ({ label: PROV[x.kode], v: b1(100 / (Math.min(...perHari(x)) * (365.25 / 12)), 2) })));
+    return { baris, ringkas: { nilai: median(baris.map((r) => r.v)) } };
+  },
+  "sd-plts-musim": (d) => {
+    const hujan = new Map(d[IKLIM].prov.map((x) => [x.kode, x.hujan]));
+    const hasil = (x, f) => { const i = [...HARI.keys()].filter((j) => f(hujan.get(x.kode)[j])); return i.length ? jumlah(i, (j) => x.pvout[j]) / jumlah(i, (j) => HARI[j]) : null; };
+    const ada = d[GSA].prov.map((x) => ({ kode: x.kode, a: hasil(x, (v) => v < 100), b: hasil(x, (v) => v >= 100) })).filter((x) => x.a !== null && x.b !== null);
+    const baris = PULAU.map((q) => {
+      const x = anggota(ada, q), semua = anggota(d[GSA].prov, q).length;
+      return { label: n(`${q.nama.id} (${x.length}/${semua})`, `${q.nama.en} (${x.length}/${semua})`, `${q.nama.zh}（${x.length}/${semua}省）`), a: b1(median(x.map((r) => r.a)), 2), b: b1(median(x.map((r) => r.b)), 2) };
+    });
+    return { baris, kepA: n("Bulan kering", "Dry months", "旱月"), kepB: n("Bulan basah", "Wet months", "湿月"), ringkas: { nilai: median(ada.map((x) => (x.a / x.b - 1) * 100)) } };
+  },
+  "sd-surya-per-jam": (d) => {
+    const p = d[JAM].pulau.profil, jam = Array.from({ length: 14 }, (_, i) => i + 5);
+    const puncak = tepi(PULAU.map((q) => ({ q, v: Math.max(...p[q.k]) })));
+    return { baris: jam.map((j) => ({ label: String(j).padStart(2, "0"), ...Object.fromEntries(PULAU.map((q) => [q.k, p[q.k][j]])) })), seri: PULAU.map((q) => ({ k: q.k, nama: q.nama })), ringkas: { nilai: puncak.v, nama: puncak.q.nama } };
+  },
+  "sd-surya-jam-kuat": (d) => {
+    const baris = petaProv(d[JAM].prov.map((x) => ({ kode: x.kode, v: x.jam200 })));
+    return { baris, ringkas: { nilai: median(baris.map((r) => r.v)) } };
+  },
+  "sd-angin-jam-ambang": (d) => {
+    const baris = turun(d[JAM].prov.map((x) => ({ label: PROV[x.kode], v: x.angin3 })));
+    return { baris, ringkas: { nilai: median(baris.map((r) => r.v)) } };
+  },
+  "sd-lemah-bersama": (d) => {
+    const baris = PULAU.map((q) => ({ label: q.nama, v: Math.round(d[JAM].pulau.lemah[q.k]) })), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: u.label } };
+  },
+  "sd-pagi-sore": (d) => {
+    const baris = turun(PULAU.map((q) => ({ label: q.nama, v: d[JAM].pulau.pagi[q.k] })));
+    return { baris, ref: 50, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+  },
+  "sd-surya-jam-jawa": (d) => {
+    const baris = jamBulan(d[JAM].surabaya, 6, 18, 2).map((r) => ({ ...r, v: Math.round(r.v) })), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: n(`pukul ${u.label}, ${u.kolom.id}`, `${u.label} h, ${u.kolom.en}`, `${u.kolom.zh} ${u.label}时`) } };
+  },
+  "sd-angin-jam-jeneponto": (d) => {
+    const baris = jamBulan(d[JAM].jeneponto, 0, 24, 3), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: n(`pukul ${u.label}, ${u.kolom.id}`, `${u.label} h, ${u.kolom.en}`, `${u.kolom.zh} ${u.label}时`) } };
+  },
+  "sd-surya-rentetan": (d) => {
+    const baris = PULAU.map((q) => ({ label: q.nama, v: d[HARIAN].pulau.lama[q.k] })), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: u.label } };
+  },
+  "sd-surya-mendung": (d) => {
+    const baris = turun(d[HARIAN].prov.map((x) => ({ label: PROV[x.kode], v: x.mendung })));
+    return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+  },
+  "sd-surya-sebaran": (d) => {
+    const h = d[HARIAN].pulau, seri = [["a", n("Di bawah 3", "Below 3", "低于3")], ["b", n("3 sampai 4", "3 to 4", "3至4")], ["c", n("4 sampai 5", "4 to 5", "4至5")], ["d", n("5 sampai 6", "5 to 6", "5至6")], ["e", n("6 ke atas", "6 and above", "6及以上")]];
+    const baris = PULAU.map((q) => ({ label: q.nama, ...Object.fromEntries(seri.map(([k], i) => [k, h.sebar[q.k][i]])) }));
+    const cerah = bagi(jumlah(PULAU, (q) => (h.sebar[q.k][3] + h.sebar[q.k][4]) * h.n[q.k]), jumlah(PULAU, (q) => h.n[q.k]));
+    return { baris, seri: seri.map(([k, nama]) => ({ k, nama })), ringkas: { nilai: cerah } };
+  },
+  "sd-surya-korelasi": (d) => {
+    const k = d[HARIAN].korelasi, baris = PULAU.flatMap((a) => PULAU.map((b) => ({ label: a.nama, kolom: b.nama, v: k[a.k][b.k] })));
+    return { baris, ringkas: { nilai: rata(PULAU.flatMap((a) => PULAU.filter((b) => b.k !== a.k).map((b) => k[a.k][b.k]))) } };
+  },
+  "sd-hujan-beruntun": (d) => {
+    const h = d[HARIAN].pulau.kering, awal = d[HARIAN].tahun;
+    const u = turun(PULAU.map((q) => ({ q, v: rata(h[q.k]) })))[0];
+    return { baris: h.jaw.map((_v, i) => ({ label: String(awal + i), ...Object.fromEntries(PULAU.map((q) => [q.k, h[q.k][i]])) })), seri: PULAU.map((q) => ({ k: q.k, nama: q.nama })), ringkas: { nilai: u.v, nama: u.q.nama } };
+  },
+  "sd-hujan-sepuluh-hari": (d) => {
+    const baris = turun(d[HARIAN].prov.map((x) => ({ label: PROV[x.kode], v: x.basah })));
+    return { baris, ringkas: { nilai: median(baris.map((r) => r.v)) } };
+  },
+  "sd-surya-tak-tentu": (d) => {
+    const baris = panasBulan(PULAU.map((q) => ({ label: q.nama, v: d[HARIAN].pulau.cvRad[q.k] }))), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: gabungNama(u.label, u.kolom) } };
+  },
+  "sd-hujan-tak-tentu": (d) => {
+    const baris = panasBulan(PULAU.map((q) => ({ label: q.nama, v: d[HARIAN].pulau.cvHujan[q.k] })), 0), u = tepi(baris);
+    return { baris, ringkas: { nilai: u.v, nama: gabungNama(u.label, u.kolom) } };
+  },
+  "sd-angin-rasio-musim": (d) => {
+    const baris = turun(d[IKLIM].prov.map((x) => ({ label: PROV[x.kode], v: b1(Math.max(...x.a50) / Math.min(...x.a50), 2) })));
+    return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+  },
+  "sd-hujan-bulan-pulau": (d) => {
+    const baris = panasBulan(pulau(d, (x) => x.hujan).map((x) => ({ label: x.nama, v: x.v })), 0), u = tepi(baris, (a, b) => b.v < a.v);
+    return { baris, ringkas: { nilai: u.v, nama: gabungNama(u.label, u.kolom) } };
+  },
+  "sd-hujan-surya": (d) => {
+    const h = pulau(d, (x) => x.hujan), r = pulau(d, (x) => x.rad);
+    const baris = h.flatMap((x, j) => x.v.map((v, i) => ({ label: gabungNama(x.nama, BULAN[i]), x: Math.round(v), y: b1(r[j].v[i], 2) })));
+    const mx = rata(baris.map((p) => p.x)), my = rata(baris.map((p) => p.y));
+    const korel = bagi(jumlah(baris, (p) => (p.x - mx) * (p.y - my)), Math.sqrt(jumlah(baris, (p) => (p.x - mx) ** 2) * jumlah(baris, (p) => (p.y - my) ** 2)));
+    return { baris, median: true, sumbu: { x: n("Hujan (mm per bulan)", "Rain (mm a month)", "降雨（毫米/月）"), y: n("Radiasi (kWh/m2/hari)", "Radiation (kWh/m2/day)", "辐射（kWh/m2/日）") }, ringkas: { nilai: korel } };
+  },
+  "sd-surya-kota-dunia": (d) => {
+    const k = d[TITIK].kota;
+    return { baris: BULAN.map((b, i) => ({ label: b, ...Object.fromEntries(k.map((x) => [x.k, x.v[i]])) })), seri: k.map((x) => ({ k: x.k, nama: KOTA[x.k] })), ringkas: { nilai: bagi(jumlah(k[0].v.map((v, i) => v * HARI[i])), 365.25), nama: KOTA.jakarta } };
+  },
+  "sd-angin-laut-darat": (d) => {
+    const l = d[TITIK].laut, seri = l.flatMap((x) => [{ k: `${x.k}l`, nama: LAUT[x.k][0], v: x.laut }, { k: `${x.k}d`, nama: n(LAUT[x.k][1], LAUT[x.k][1], LAUT[x.k][1]), v: x.darat }]);
+    const rasio = l.map((x) => ({ k: x.k, v: jumlah(x.laut) / jumlah(x.darat) }));
+    return { baris: BULAN.map((b, i) => ({ label: b, ...Object.fromEntries(seri.map((s) => [s.k, s.v[i]])) })), seri: seri.map(({ k, nama }) => ({ k, nama })), ringkas: { nilai: median(rasio.map((r) => r.v)) } };
+  },
+  "sd-suhu-laut": (d) => {
+    const s = d[TITIK].sst, baris = panasBulan(s.map((x) => ({ label: SST[x.k], v: x.v })));
+    const u = turun(s.map((x) => ({ k: x.k, v: Math.max(...x.v) - Math.min(...x.v) })))[0];
+    return { baris, ringkas: { nilai: u.v, nama: SST[u.k] } };
+  },
+  "sd-suhu-maksimum": (d) => {
+    const baris = petaProv(d[TITIK].suhuMaks);
+    return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+  },
+  "sd-awan-provinsi": (d) => {
+    const baris = petaProv(d[IKLIM].prov.map((x) => ({ kode: x.kode, v: b1(jumlah(x.cerah.map((v, i) => (v - x.rad[i]) * HARI[i])) / 365.25, 2) })));
+    return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+  },
+  "sd-surya-rencana-ruen": (d) => {
+    const p = d[RUEN2].prov, nas = persen(jumlah(p, (x) => x.rencana), jumlah(p, (x) => x.surya));
+    const baris = turun([...p.map((x) => ({ label: PROV[x.kode], v: b1(persen(x.rencana, x.surya)) })), { label: NEGARA.IDN, v: b1(nas) }]);
+    return { baris, ref: b1(nas), ringkas: { nilai: nas, nama: NEGARA.IDN } };
+  },
+  "sd-hidro-jawa": (d) => {
+    const r = d[RUEN2], besar = (j) => jumlah(r.air.filter((x) => x.jawa === j), (x) => x.mw), mini = (j) => jumlah(r.prov.filter((x) => /^3/.test(x.kode) === Boolean(j)), (x) => x.mini);
+    const jawa = { label: n("Jawa", "Java", "爪哇"), besar: besar(1), mini: mini(1) }, luar = { label: n("Luar Jawa", "Outside Java", "爪哇以外"), besar: besar(0), mini: mini(0) };
+    const total = { label: NEGARA.IDN, besar: jawa.besar + luar.besar, mini: jawa.mini + luar.mini };
+    return { baris: [jawa, luar, total], seri: [{ k: "besar", nama: n("Tenaga air besar", "Large hydro", "大型水电") }, { k: "mini", nama: n("Mini, mikrohidro", "Mini and micro hydro", "小微水电") }], ringkas: { nilai: persen(luar.besar + luar.mini, total.besar + total.mini) } };
+  },
+  "sd-panasbumi-belum-pasti": (d) => {
+    const a = d[RUEN].panasbumi.map((r) => ({ label: PROV[r.kode], x: r.v[0] + r.v[1], y: r.v[2] + r.v[3] + r.v[4] })), atas = turun(a, (r) => r.x - r.y);
+    return { baris: a, sorot: atas.slice(0, 3).map((r) => r.label), sumbu: { x: n("Sumber daya (MW)", "Resources (MW)", "资源量（兆瓦）"), y: n("Cadangan (MW)", "Reserves (MW)", "储量（兆瓦）") }, ringkas: { nilai: atas[0].x - atas[0].y, nama: atas[0].label } };
+  },
+  "sd-laut-saring": (d) => {
+    const s = (k) => jumlah(d[RUEN2].laut, (x) => x[k]), t = s("teori"), p = s("praktis"), gw = (v) => b1(v / 1000);
+    const baris = [{ label: n("Teoretis", "Theoretical", "理论"), v: gw(t), total: true }, { label: n("Gugur saringan teknis", "Lost to technical limits", "技术限制扣减"), v: b1(gw(s("teknis")) - gw(t)) }, { label: n("Gugur saringan praktis", "Lost to practical limits", "实际限制扣减"), v: b1(gw(p) - gw(s("teknis"))) }, { label: n("Praktis", "Practical", "实际可用"), v: gw(p), total: true }];
+    return { baris, ringkas: { nilai: persen(p, t) } };
+  },
+  "sd-laut-wilayah": (d) => {
+    const baris = turun(d[RUEN2].laut.map((x) => ({ label: WILAYAH_LAUT[x.k], v: x.praktis })));
+    return { baris, ringkas: { nilai: persen(baris[0].v, jumlah(baris, (r) => r.v)), nama: baris[0].label } };
+  },
+  "sd-fk-asean": (d) => {
+    const tek = [["Hydro", n("Air", "Hydro", "水电")], ["Solar", n("Surya", "Solar", "太阳能")], ["Wind", n("Angin", "Wind", "风电")]];
+    const baris = d[EMBER].fk.flatMap((r) => tek.filter(([k]) => r[k] !== null).map(([k, nama]) => ({ label: NEGARA[r.iso], kolom: nama, v: r[k] })));
+    return { baris, ringkas: { nilai: d[EMBER].fk.find((r) => r.iso === "IDN").Solar, nama: NEGARA.IDN } };
   },
 };

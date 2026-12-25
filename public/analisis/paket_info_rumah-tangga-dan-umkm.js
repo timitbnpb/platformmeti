@@ -14,6 +14,11 @@ const NEGARA = {
 const alat = (d, f) => turun(d[C].alat.map((a) => ({ label: ALAT[a.k], v: a[f] })));
 const RENTANG = [n("00 sampai 04", "00 to 04", "0时至4时"), n("05 sampai 08", "05 to 08", "5时至8时"), n("09 sampai 16", "09 to 16", "9时至16时"), n("17 sampai 23", "17 to 23", "17时至23时")];
 
+function surveiUsaha(d, medan) {
+  const x = d["informasi/rumah-tangga-dan-umkm-survei.json"], b = turun(x[medan].map((r) => ({ label: Object.fromEntries(Object.entries(x.negara[r.iso]).map(([l, s]) => [l, `${s} (${r.tahun})`])), v: r.v, iso: r.iso })));
+  return { baris: b.map(({ label, v }) => ({ label, v })), ringkas: { nilai: b.find((r) => r.iso === "IDN").v } };
+}
+
 export const hitung = {
   "rtu-alat-boros": (d) => {
     const b = alat(d, "gwh");
@@ -65,5 +70,31 @@ export const hitung = {
   "rtu-energi-jasa": (d) => {
     const j = d[J].jasa, petajoule = (v) => v / 1000;
     return { baris: [["B07_EL", n("Listrik", "Electricity", "电力")], ["B03_OP", n("Produk minyak", "Oil products", "油品")], ["B05_BW", n("Bahan nabati, limbah", "Biofuels and waste", "生物燃料与废弃物")], ["B04_NG", n("Gas bumi", "Natural gas", "天然气")]].map(([k, label]) => ({ label, v: petajoule(j[k]) })), ringkas: { nilai: persen(j.B07_EL, j.B09_TE) } };
+  },
+  "rtu-padam-kali": (d) => surveiUsaha(d, "kali"),
+  "rtu-padam-lama": (d) => surveiUsaha(d, "lama"),
+  "rtu-genset-porsi": (d) => surveiUsaha(d, "genset"),
+  "rtu-pinjaman": (d) => surveiUsaha(d, "pinjaman"),
+  "rtu-kulkas-biaya": (d) => {
+    const a = d[C].alat.find((x) => x.k === "kulkas"), kwh = (a.gwh * 1e6) / ((a.milik / 100) * 65235368);
+    const b = d["plts_atap_hitung.json"].tarif.filter((t) => t.kelompok === "rumah tangga").map((t) => ({ label: t.golongan, v: kwh * t.tarif_idr_per_kwh })).toSorted((x, y) => y.v - x.v);
+    return { baris: b, ringkas: { nilai: b.find((r) => r.label.includes("1.300")).v } };
+  },
+  "rtu-eropa-guna": (d) => {
+    const L = { SH: n("Pemanas ruangan", "Space heating", "取暖"), SC: n("Pendingin ruangan", "Space cooling", "制冷"), WH: n("Air panas", "Water heating", "热水"), CK: n("Memasak", "Cooking", "炊事"), LE: n("Lampu, alat listrik", "Lighting and appliances", "照明与电器"), OE: n("Lain", "Other", "其他") };
+    const g = d["informasi/rumah-tangga-dan-umkm-eropa.json"].guna;
+    return { baris: g.map((x) => ({ label: L[x.k], v: x.v })), ringkas: { nilai: g.find((x) => x.k === "SH").v } };
+  },
+  "rtu-eropa-sejuk": (d) => {
+    const s = d["informasi/rumah-tangga-dan-umkm-eropa.json"].sejuk;
+    return { baris: s.map((x) => ({ label: x.nama, a: x.lama, b: x.baru })), kepA: n("2019", "2019", "2019年"), kepB: n("2024", "2024", "2024年"), ringkas: { nilai: s[0].baru } };
+  },
+  "rtu-tani-listrik": (d) => {
+    const x = d["informasi/rumah-tangga-dan-umkm-tani.json"], b = turun(x.tani.map((r) => ({ label: x.negara[r.iso], v: r.listrik, iso: r.iso })));
+    return { baris: b.map(({ label, v }) => ({ label, v })), ringkas: { nilai: b.find((r) => r.iso === "IDN").v } };
+  },
+  "rtu-dispenser": (d) => {
+    const c = d["informasi/rumah-tangga-dan-umkm-dispenser.json"].cabut;
+    return { baris: [n("Hampir tiap hari", "Daily or nearly", "几乎每天"), n("3 sampai 4 kali seminggu", "3 to 4 times a week", "每周3至4次"), n("1 sampai 2 kali seminggu", "1 to 2 times a week", "每周1至2次"), n("Kurang sekali seminggu", "Less than once a week", "每周不到1次")].map((label, i) => ({ label, v: c[i] })), ringkas: { nilai: c[3] } };
   },
 };

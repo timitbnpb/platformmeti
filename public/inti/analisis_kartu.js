@@ -61,7 +61,7 @@ const tautanHtml = (j) => { const h = SEMUA.find((x) => x.jalur === j); return h
 
 function ringkasHtml(a, h) {
   const r = h.ringkas, dari = /^\d+$/.test(String(r.nama ?? ""));
-  return `<p class="an-angka"><b>${esc(angka(r.nilai, { desimal: a.desimal }))}${satuanHtml(L(a.satuan))}</b><span>${esc(L(a.inti))}${r.nama && !L(a.inti).toLowerCase().includes(L(r.nama).toLowerCase()) ? ` <em>${esc(dari ? t("ra.dari", { n: angka(+r.nama) }) : L(r.nama))}</em>` : ""}</span></p>`;
+  return `<p class="an-angka"><b>${esc(angka(r.nilai, { desimal: r.d ?? a.desimal }))}${satuanHtml(L(a.satuan))}</b><span>${esc(L(a.inti))}${r.nama && !L(a.inti).toLowerCase().includes(L(r.nama).toLowerCase()) ? ` <em>${esc(dari ? t("ra.dari", { n: angka(+r.nama) }) : L(r.nama))}</em>` : ""}</span></p>`;
 }
 
 /* sumber luar (entri katalog `rujukan`): tampil di kaki, ikut unduhan (menu membaca teks .jm-sumber-isi) dan salin laporan */
@@ -85,7 +85,7 @@ function aksiHtml(a) {
 
 async function salinLaporan(a, h, url) {
   const [kepala, ...baris] = tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan));
-  const inti = `${angka(h.ringkas.nilai, { desimal: a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`;
+  const inti = `${angka(h.ringkas.nilai, { desimal: h.ringkas.d ?? a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`;
   const sumber = [`${t("jm.sumber")}: ${a.sumber.map(sumberNama).join(", ")}. ${url}`, ...(a.rujukan || []).map((r) => `${t("ra.rujukan")}: ${r.nama}, ${rujukanKet(r)}`)];
   const teks = [L(a.judul), inti, "", ...[kepala, ...baris].map((r) => r.join("\t")), "", ...sumber].join("\n");
   const thHtml = () => kepala.map((c) => `<th>${esc(c)}</th>`).join("");

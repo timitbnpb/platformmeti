@@ -65,4 +65,17 @@ export const hitung = {
     const a = d["kawasan_industri.json"].baris, g = kelompok(a.filter((x) => x.luas_ha > 0 && x.kode), (x) => x.kode);
     return { baris: turun([...g].map(([kode, x]) => ({ kode, label: PROV[kode] ?? x[0].provinsi, v: jumlah(x, (r) => r.luas_ha) / 1000 }))), ringkas: { nilai: a.filter((x) => !(x.luas_ha > 0)).length } };
   },
+  "ind-listrikkan": (d) => {
+    const t = d["informasi/industri-dan-pusat-data-listrikkan.json"].tahap;
+    return { baris: [{ label: n("Mapan, semua industri", "Established, all industries", "成熟，各行业通用"), v: t[0] }, { label: n("Mapan, khusus proses", "Established, process-specific", "成熟，特定工艺"), v: t[1] }, { label: n("Masih dikembangkan", "Still in development", "仍在研发"), v: t[2] }, { label: n("Sisa tanpa opsi listrik", "Not electrifiable", "尚无法电气化"), v: t[3] }], ringkas: { nilai: t[0] + t[1] } };
+  },
+  "ind-teknologi-tinggi": (d) => {
+    const x = d["informasi/industri-dan-pusat-data-teknologi.json"];
+    const baris = x.teknologi.map((r) => ({ label: String(r.tahun), IDN: r.IDN, MYS: r.MYS, THA: r.THA, VNM: r.VNM, PHL: r.PHL }));
+    return { baris, seri: ["IDN", "MYS", "THA", "VNM", "PHL"].map((k) => ({ k, nama: x.negara[k] })), ringkas: { nilai: x.teknologi.findLast((r) => r.IDN !== null).IDN } };
+  },
+  "ind-pue": (d) => {
+    const p = d["informasi/industri-dan-pusat-data-listrikkan.json"].pue;
+    return { baris: [{ label: "2014", v: p["2014"] }, { label: "2023", v: p["2023"] }, { label: n("2028 batas bawah", "2028 low", "2028年下限"), v: p.rendah2028 }, { label: n("2028 batas atas", "2028 high", "2028年上限"), v: p.tinggi2028 }], ringkas: { nilai: p["2023"] } };
+  },
 };

@@ -40,3 +40,13 @@ export const hitung = {
   },
   "in-pn-lewat-surya": (d) => { const b = E(d).lewat; return hasil(b, b.at(-1).v); },
 };
+
+/* Kartu yang barisnya sudah jadi di data/informasi/perbandingan-negara-<berkas>.json (dibuat scripts/pipa/informasi/perbandingan-negara_dua.mjs): "id:kunci". */
+const JADI = {
+  "ember_tren": "bara-turun:baraTurun surya-lompat:suryaLompat pakistan-surya:pakistan tanpa-hidro:tanpaHidro tambah-angin-surya:tambahAnginSurya impor-asean:impor gas-asean:gas pulau-angin-surya:pulau sistem-surya:kecil bio-asean:bio tambahan-terbarukan:tambahTerbarukan nuklir-baru:nuklirBaru jepang-nuklir:jepang cina-surya:cinaSurya jarak-angin-surya:jarak",
+  "ember_orang": "jetp-terbarukan:jetp g20-terbarukan:g20 bersih-orang:bersihOrang emisi-listrik-orang:emisiOrang puncak-emisi-listrik:puncakEmisi kapasitas-beban:kapasitasBeban konsentrasi-sumber:hhi setara-surya:setaraSurya afsel-surya-angin:afsel mayoritas-terbarukan:mayoritas tambahan-orang:tambahOrang",
+  "co2": "energi-orang:energiOrang co2-orang:co2Orang lepas-kaitan:lepas",
+  "irena": "angin-lepas-asia:lepas panas-bumi:panas",
+  "mobil": "mobil-listrik:mobil",
+};
+for (const [f, daftar] of Object.entries(JADI)) for (const [id, k] of daftar.split(" ").map((x) => x.split(":"))) hitung["in-pn-" + id] = (d) => d["informasi/perbandingan-negara-" + f + ".json"][k];

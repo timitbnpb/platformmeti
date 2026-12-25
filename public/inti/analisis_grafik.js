@@ -131,7 +131,7 @@ function sebar(h, o) {
 function dumbbell(h, o) {
   const rows = o.ringkas ? delapan(h.baris, h.ringkas?.nama ? h.baris.findIndex((r) => L(r.label) === L(h.ringkas.nama)) : 0) : h.baris.slice(0, 60), W = o.lebar, sempit = W < 460, lk = sempit ? 8 : Math.min(220, W * 0.32), rh = sempit || rows.some((r) => L(r.label).length * W1 > lk - 16) ? 40 : 28;
   const semua = rows.flatMap((r) => [r.a, r.b]), maks = atap(Math.max(...semua, 0)), min = Math.min(...semua) < 0 ? -atap(-Math.min(...semua)) : 0, x = (v) => lk + ((v - min) / (maks - min)) * (W - lk - 12), H = rows.length * rh;
-  let s = min ? garisHtml(x(0), 0, x(0), H, "jm-gf-ref") + teksHtml(x(min), H + 16, ringkasAngka(min), "jm-gf-t2", "middle") : "";
+  let s = min ? garisHtml(x(0), 0, x(0), H, "jm-gf-ref") + teksHtml(x(min), H + 16, ringkasAngka(min), "jm-gf-t2", "start") : "";
   for (let i = 0, m = bagi(maks); i <= m; i++) { const v = (maks * i) / m; s += garisHtml(x(v), 0, x(v), H, "jm-gf-grid") + teksHtml(x(v), H + 16, ringkasAngka(v), "jm-gf-t2", i === m ? "end" : "middle"); }
   rows.forEach((r, i) => {
     const y = i * rh + (sempit ? 28 : rh / 2), nama = L(r.label), tip = `${nama}: ${L(h.kepA)} ${nf(r.a, o.d)}, ${L(h.kepB)} ${nf(r.b, o.d)} ${o.satuan}`;

@@ -1,7 +1,7 @@
 /* Kartu info tema emisi-iklim-dan-karbon. Panduan: docs/perencanaan/RUANG-ANALISIS.md. */
-import { n, jumlah, persen, turun } from "./alat.js";
+import { n, jumlah, persen, turun, median, kelompok, tahunKe } from "./alat.js";
 
-const F = (d, x) => d["informasi/emisi-iklim-dan-karbon_" + x + ".json"];
+const F = (d, x) => d["informasi/emisi-iklim-dan-karbon" + (x === "listrik" ? "-" : "_") + x + ".json"];
 const hasil = (baris, nilai, nama, lain) => ({ baris, ringkas: { nilai, ...(nama ? { nama } : {}) }, ...lain });
 const seri = (...a) => a.map(([k, id, en, zh]) => ({ k, nama: n(id, en, zh) }));
 const langkah = (label, v) => ({ label, v });
@@ -59,4 +59,65 @@ export const hitung = {
     return hasil(b, m.at(-1).v - m[0].v, null, { seri: seri(["naik", "Di atas titik terendah", "Above the lowest year", "高于最低年份"]) });
   },
   "in-eik-semua-gas": (d) => { const b = F(d, "co2").perkapita, i = b.find((r) => r.label.id === "Indonesia"); return hasil(b, i.b, i.label, { kepA: n("CO2 fosil saja", "Fossil CO2 only", "仅化石CO2"), kepB: n("Semua gas rumah kaca, lahan", "All greenhouse gases and land", "全部温室气体含土地") }); },
+};
+
+/* Kartu yang barisnya sudah jadi di data/informasi/emisi-iklim-dan-karbon-<berkas>.json (dibuat scripts/pipa/informasi/emisi-iklim-dan-karbon_dua.mjs): "id:kunci". */
+const JADI = {
+  "gas": "tiga-gas:gas suhu-gas:suhuGas co2-per-energi:intensitasEnergi tahun-turun:tahunTurun",
+  "listrik": "intensitas-listrik-tren:intensitas emisi-terhindar:terhindar",
+  "ghg": "bangunan:bangunan limbah-asean:limbah bunker:internasional",
+  "bulan": "suhu-bulan:bulan",
+  "ipcc": "daur-rinci:rinci",
+};
+for (const [f, daftar] of Object.entries(JADI)) for (const [id, k] of daftar.split(" ").map((x) => x.split(":"))) hitung["in-eik-" + id] = (d) => d["informasi/emisi-iklim-dan-karbon-" + f + ".json"][k];
+
+/* Kartu dari data situs (karbon.json, karbon_registri.json, emisi_provinsi.json), dihitung saat dibuka. */
+const plantCt = (d) => d["karbon.json"].baris.filter((r) => r.kelompok === "pembangkit" && Number.isFinite(r.emisi_tco2e));
+const BERSAMA_PLN = n("Bersama PLN", "Joint, with PLN", "与PLN联合持股"), BERSAMA = n("Bersama tanpa PLN", "Joint, without PLN", "不含PLN的联合持股"), TAKTERCATAT = n("Pemilik tak tercatat", "Owner not recorded", "业主未记录"), LAIN = n("Pemilik lain", "Other owners", "其他业主");
+hitung["in-eik-aset-pemilik"] = (d) => {
+  const m = new Map();
+  for (const r of plantCt(d)) {
+    const p = r.pemilik ?? [], k = !p.length ? TAKTERCATAT : p.length > 1 ? (p.some((x) => /\bPLN\b/.test(x)) ? BERSAMA_PLN : BERSAMA) : /\bPLN\b/.test(p[0]) ? "PLN" : p[0];
+    m.set(k, (m.get(k) ?? 0) + r.emisi_tco2e / 1e6);
+  }
+  const semua = jumlah([...m.values()]), satu = turun([...m].filter(([k]) => typeof k === "string" && k !== "PLN").map(([label, v]) => ({ label, v })));
+  const pln = { label: n("Grup PLN", "PLN group", "PLN 集团"), v: m.get("PLN") };
+  const b = [pln, ...[BERSAMA_PLN, BERSAMA, TAKTERCATAT].filter((k) => m.has(k)).map((label) => ({ label, v: m.get(label) })), ...satu.slice(0, 4), { label: LAIN, v: jumlah(satu.slice(4), (r) => r.v) }];
+  return hasil(b, persen(pln.v, semua), pln.label);
+};
+hitung["in-eik-faktor-bahan-bakar"] = (d) => {
+  const b = [["coal", "Batu bara", "Coal", "煤电"], ["gas", "Gas", "Gas", "天然气"], ["oil", "Minyak", "Oil", "燃油"]].map(([k, id, en, zh]) => {
+    const v = plantCt(d).filter((r) => r.jenis_aset === k).map((r) => r.faktor_emisi_tco2e_per_mwh).filter(Number.isFinite);
+    return { label: n(id, en, zh), a: Math.min(...v), b: Math.max(...v), t: median(v) };
+  });
+  return hasil(b, b[0].t, b[0].label, { tengahNama: n("Garis tegak: median", "Tick: median", "竖线：中位数") });
+};
+hitung["in-eik-kredit-metode"] = (d) => {
+  const kode = (s) => [...new Set((s ?? "").match(/\b(?:VM\d{4}|VMR\d{4}|ACM\d{4}|AM\d{4}|AR-[A-Z]+\d{4}|AMS-[IV]+\.[A-Z]+)/g) ?? [])];
+  const m = new Map();
+  for (const r of d["karbon_registri.json"].baris) {
+    const t = r.kredit?.diterbitkan, k = kode(r.metodologi);
+    if (!(t > 0)) continue;
+    const label = k.length > 1 ? n("Gabungan beberapa metodologi", "Several methodologies", "多种方法学组合") : (k[0] ?? n("Metodologi lain, tak tercatat", "Other or not recorded", "其他或未记录"));
+    const kunciM = typeof label === "string" ? label : label.en;
+    m.set(kunciM, { label, v: (m.get(kunciM)?.v ?? 0) + t / 1e6 });
+  }
+  const urut = turun([...m.values()]), b = urut.slice(0, 7), sisa = jumlah(urut.slice(7), (r) => r.v), top = b.find((r) => typeof r.label === "string");
+  if (sisa) b.push({ label: n("Sisanya", "The rest", "其余"), v: sisa });
+  return hasil(b, persen(top.v, jumlah(urut, (r) => r.v)), top.label);
+};
+const SEKTOR = { "energi-terbarukan": n("Energi terbarukan", "Renewable energy", "可再生能源"), redd: n("Hutan (REDD+)", "Forests (REDD+)", "森林（REDD+）"), limbah: n("Limbah", "Waste", "废弃物"), mangrove: n("Mangrove", "Mangroves", "红树林"), gambut: n("Gambut", "Peatland", "泥炭地"), agroforestri: n("Agroforestri", "Agroforestry", "农林复合"), efisiensi: n("Efisiensi energi", "Energy efficiency", "能效"), lain: n("Lainnya", "Other", "其他") };
+hitung["in-eik-kredit-lama"] = (d) => {
+  const p = d["karbon_registri.json"].baris.flatMap((r) => { const { mulai, akhir } = r.periode_kredit ?? {}; return mulai && akhir ? [{ s: r.sektor, lama: (Date.parse(akhir) - Date.parse(mulai)) / 31557600000, akhir: +akhir.slice(0, 4) }] : []; });
+  const b = turun([...kelompok(p, (x) => x.s)].map(([s, a]) => {
+    const v = a.map((x) => x.lama), u = Math.max(...a.map((x) => x.akhir)), l = SEKTOR[s] ?? SEKTOR.lain;
+    return { label: n(`${l.id} (sampai ${u})`, `${l.en} (to ${u})`, `${l.zh}（至${u}年）`), a: Math.min(...v), b: Math.max(...v), t: median(v) };
+  }), (r) => r.t);
+  return hasil(b, median(p.map((x) => x.lama)), null, { tengahNama: n("Garis tegak: median", "Tick: median", "竖线：中位数") });
+};
+hitung["in-eik-mitigasi-esdm"] = (d) => {
+  const e = new Map(F(d, "listrik").emisiListrik.map((r) => [r.tahun, r.juta_ton]));
+  const b = d["emisi_provinsi.json"].nasional.mitigasi_ketenagalistrikan.baris.map((r) => ({ label: String(r.tahun), a: r.juta_ton_co2, b: e.get(r.tahun) - e.get(r.tahun - 1) }));
+  const t = b.at(-1);
+  return hasil(b, t.a, tahunKe(t.label), { kepA: n("Mitigasi dilaporkan ESDM", "Reported mitigation", "报告的减排量"), kepB: n("Kenaikan emisi listrik", "Rise in power emissions", "电力排放增量") });
 };

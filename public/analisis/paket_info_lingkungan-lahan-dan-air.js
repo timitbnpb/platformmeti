@@ -115,4 +115,9 @@ export const hitung = {
     const p = m.find((r) => r.k === "hydropower");
     return { baris, kepA: n("Hutan lindung/konservasi", "Protected or conservation forest", "防护林或保护林"), kepB: n("Mangrove", "Mangrove", "红树林"), ringkas: { nilai: p.hutan, nama: TEK.hidro } };
   },
+  "in-lla-pltu-kota": (d) => {
+    const P = d["informasi/lingkungan_kota.json"].pita;
+    const nama = (r) => (r.sampai === null ? n(`di atas ${r.dari} km`, `over ${r.dari} km`, `${r.dari}公里以外`) : n(`${r.dari} sampai ${r.sampai} km`, `${r.dari} to ${r.sampai} km`, `${r.dari}至${r.sampai}公里`));
+    return { baris: P.map((r) => ({ label: nama(r), v: r.mw })), ringkas: { nilai: persen(jumlah(P.filter((r) => r.sampai !== null && r.sampai <= 25), (r) => r.mw), jumlah(P, (r) => r.mw)) } };
+  },
 };

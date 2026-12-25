@@ -772,6 +772,778 @@
      "tanggal": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": "in-eik-tiga-gas",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-gas.json"
+   ],
+   "judul": {
+    "id": "CO2, metana, dan N2O",
+    "en": "CO2, methane and N2O",
+    "zh": "CO2、甲烷与氧化亚氮"
+   },
+   "tanya": {
+    "id": "Seberapa besar metana dan dinitrogen oksida Indonesia dibanding CO2 fosil sejak 1970?",
+    "en": "How large are Indonesia's methane and nitrous oxide next to its fossil CO2 since 1970?",
+    "zh": "1970年以来印尼甲烷和氧化亚氮相对化石CO2有多大？"
+   },
+   "inti": {
+    "id": "emisi metana Indonesia pada tahun terakhir data",
+    "en": "Indonesia's methane emissions in the latest year",
+    "zh": "最新年份印尼甲烷排放"
+   },
+   "satuan": {
+    "id": "juta ton setara CO2",
+    "en": "million tonnes CO2e",
+    "zh": "百万吨CO2当量"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Deret OWID: CO2 fosil dan semen (juta ton), metana dan dinitrogen oksida (setara CO2, termasuk dari lahan). CO2 perubahan lahan tidak digambar di sini.",
+    "en": "OWID series: fossil and cement CO2, methane and nitrous oxide in CO2e including land sources. Land-use CO2 not shown."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-suhu-gas",
+   "grup": "data",
+   "bentuk": "wafel",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-gas.json"
+   ],
+   "judul": {
+    "id": "Gas mana yang menghangatkan?",
+    "en": "Which gas warms most?",
+    "zh": "哪种气体增温最多？"
+   },
+   "tanya": {
+    "id": "Seberapa besar sumbangan emisi Indonesia pada kenaikan suhu dunia, dan dari gas apa?",
+    "en": "How much have Indonesia's emissions contributed to global warming, and from which gases?",
+    "zh": "印尼排放对全球升温贡献多少？来自哪些气体？"
+   },
+   "inti": {
+    "id": "kenaikan suhu dunia yang ditaksir berasal dari emisi Indonesia sejak zaman praindustri",
+    "en": "estimated global warming due to Indonesia's emissions since preindustrial times",
+    "zh": "自工业化前以来估计由印尼排放导致的全球升温"
+   },
+   "satuan": {
+    "id": "derajat Celsius",
+    "en": "degrees Celsius",
+    "zh": "摄氏度"
+   },
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 3,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Taksiran Jones dkk. lewat OWID: sumbangan CO2 (termasuk lahan), metana, dan dinitrogen oksida. Wafel membagi total itu menurut gas.",
+    "en": "Jones et al. estimates via OWID for CO2 (incl. land), methane and N2O. The waffle splits the total by gas."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-co2-per-energi",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-gas.json"
+   ],
+   "judul": {
+    "id": "Seberapa kotor energinya?",
+    "en": "How carbon-heavy is the energy?",
+    "zh": "能源有多高碳？"
+   },
+   "tanya": {
+    "id": "Apakah CO2 per satuan energi Indonesia naik atau turun sejak 1990, dibanding negara lain?",
+    "en": "Has Indonesia's CO2 per unit of energy risen or fallen since 1990, compared with others?",
+    "zh": "1990年以来印尼单位能源CO2是升是降？与他国相比如何？"
+   },
+   "inti": {
+    "id": "CO2 per kWh energi primer Indonesia pada tahun terakhir",
+    "en": "Indonesia's CO2 per kWh of primary energy in the latest year",
+    "zh": "最新年份印尼每千瓦时一次能源CO2"
+   },
+   "satuan": {
+    "id": "gram CO2 per kWh energi",
+    "en": "grams CO2 per kWh of energy",
+    "zh": "克CO2/千瓦时（能源）"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "CO2 fosil dibagi energi primer menurut OWID; seluruh energi, bukan hanya listrik.",
+    "en": "Fossil CO2 divided by primary energy (OWID); all energy, not only electricity."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-tahun-turun",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-gas.json"
+   ],
+   "judul": {
+    "id": "Tahun ketika emisi turun",
+    "en": "Years emissions fell",
+    "zh": "排放下降的年份"
+   },
+   "tanya": {
+    "id": "Di tahun mana saja sejak 1970 emisi CO2 fosil Indonesia turun, dan sebesar apa?",
+    "en": "In which years since 1970 did Indonesia's fossil CO2 fall, and by how much?",
+    "zh": "1970年以来印尼化石CO2在哪些年份下降？降幅多大？"
+   },
+   "inti": {
+    "id": "banyaknya tahun dengan emisi lebih rendah daripada tahun sebelumnya",
+    "en": "number of years with lower emissions than the year before",
+    "zh": "排放低于上年的年份数"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "satuanNilai": {
+    "id": "persen penurunan",
+    "en": "percent fall",
+    "zh": "降幅（%）"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perubahan tahunan CO2 fosil menurut OWID; tinggi batang adalah besar penurunan. Penurunan terbesar 1998 bertepatan dengan krisis ekonomi dan 2020 dengan pandemi.",
+    "en": "OWID year-on-year change in fossil CO2; bar height is the size of the fall. The 1998 and 2020 drops coincide with the financial crisis and the pandemic."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-intensitas-listrik-tren",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-listrik.json"
+   ],
+   "judul": {
+    "id": "Intensitas karbon listrik",
+    "en": "Carbon intensity of power",
+    "zh": "电力碳强度"
+   },
+   "tanya": {
+    "id": "Seberapa jauh intensitas karbon listrik Indonesia bergeser sejak 2000, dibanding ASEAN dan dunia?",
+    "en": "How far has Indonesia's power carbon intensity moved since 2000, against ASEAN and the world?",
+    "zh": "2000年以来印尼电力碳强度变化多大？与东盟和世界相比呢？"
+   },
+   "inti": {
+    "id": "intensitas listrik Indonesia pada tahun terakhir data",
+    "en": "Indonesia's power intensity in the latest year",
+    "zh": "最新年份印尼电力碳强度"
+   },
+   "satuan": {
+    "id": "gCO2e per kWh",
+    "en": "gCO2e per kWh",
+    "zh": "克CO2当量/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Intensitas emisi pembangkitan menurut Ember (faktor daur hidup).",
+    "en": "Ember generation emissions intensity (lifecycle factors)."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-emisi-terhindar",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-listrik.json"
+   ],
+   "judul": {
+    "id": "Emisi yang dihindari terbarukan",
+    "en": "Emissions avoided by renewables",
+    "zh": "可再生能源避免的排放"
+   },
+   "tanya": {
+    "id": "Berapa emisi listrik yang dihindari terbarukan Indonesia tiap tahun bila digantikan bauran fosil?",
+    "en": "How much power emissions do Indonesia's renewables avoid each year if fossil plants replaced them?",
+    "zh": "若由化石机组替代，印尼可再生能源每年避免多少电力排放？"
+   },
+   "inti": {
+    "id": "taksiran emisi terhindar pada tahun terakhir",
+    "en": "estimated avoided emissions in the latest year",
+    "zh": "最新年份估计避免排放"
+   },
+   "satuan": {
+    "id": "juta ton setara CO2",
+    "en": "million tonnes CO2e",
+    "zh": "百万吨CO2当量"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Pembangkitan terbarukan dikali intensitas rata-rata pembangkit fosil Indonesia tahun itu (Ember). Anggapan penggantian ini belum diuji dan emisi daur hidup terbarukan tidak dikurangkan.",
+    "en": "Renewable generation times that year's average fossil intensity (Ember). The substitution assumption is untested and renewables' own lifecycle emissions are not netted."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-bangunan",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-ghg.json"
+   ],
+   "judul": {
+    "id": "Emisi dari gedung dan rumah",
+    "en": "Emissions from buildings",
+    "zh": "建筑直接排放"
+   },
+   "tanya": {
+    "id": "Berapa emisi bahan bakar yang dibakar langsung di bangunan dan rumah tangga Indonesia?",
+    "en": "What are the emissions from fuel burned directly in Indonesia's buildings and homes?",
+    "zh": "印尼建筑与家庭直接燃烧燃料的排放是多少？"
+   },
+   "inti": {
+    "id": "emisi sektor bangunan pada tahun terakhir data",
+    "en": "building-sector emissions in the latest year",
+    "zh": "最新年份建筑部门排放"
+   },
+   "satuan": {
+    "id": "juta ton setara CO2",
+    "en": "million tonnes CO2e",
+    "zh": "百万吨CO2当量"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Sektor buildings dalam data Climate Watch lewat OWID; listrik yang dipakai gedung tidak termasuk.",
+    "en": "The buildings sector in Climate Watch data via OWID; electricity used by buildings is excluded."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, greenhouse gas emissions by sector (Climate Watch)",
+     "url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-limbah-asean",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-ghg.json"
+   ],
+   "judul": {
+    "id": "Emisi sampah dan limbah",
+    "en": "Waste emissions",
+    "zh": "废弃物排放"
+   },
+   "tanya": {
+    "id": "Berapa emisi limbah per orang di Indonesia dibanding negara ASEAN?",
+    "en": "How do waste emissions per person in Indonesia compare with ASEAN countries?",
+    "zh": "印尼人均废弃物排放与东盟各国相比如何？"
+   },
+   "inti": {
+    "id": "emisi limbah per orang Indonesia pada tahun terakhir data",
+    "en": "Indonesia's waste emissions per person in the latest year",
+    "zh": "最新年份印尼人均废弃物排放"
+   },
+   "satuan": {
+    "id": "ton setara CO2 per orang",
+    "en": "tonnes CO2e per person",
+    "zh": "吨CO2当量/人"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Emisi sektor limbah (Climate Watch lewat OWID) dibagi penduduk tahun yang sama.",
+    "en": "Waste-sector emissions (Climate Watch via OWID) divided by same-year population."
+   },
+   "tautan": [
+    "/sampah-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, greenhouse gas emissions by sector (Climate Watch)",
+     "url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, co2-data",
+     "url": "https://github.com/owid/co2-data",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-bunker",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-ghg.json"
+   ],
+   "judul": {
+    "id": "Penerbangan dan pelayaran internasional",
+    "en": "International aviation and shipping",
+    "zh": "国际航空与航运"
+   },
+   "tanya": {
+    "id": "Berapa emisi penerbangan dan pelayaran internasional yang dikaitkan dengan Indonesia?",
+    "en": "What international aviation and shipping emissions are attributed to Indonesia?",
+    "zh": "归属于印尼的国际航空与航运排放是多少？"
+   },
+   "inti": {
+    "id": "emisi bunker internasional pada tahun terakhir data",
+    "en": "international bunker emissions in the latest year",
+    "zh": "最新年份国际燃料舱排放"
+   },
+   "satuan": {
+    "id": "juta ton setara CO2",
+    "en": "million tonnes CO2e",
+    "zh": "百万吨CO2当量"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Deret aviation and shipping Climate Watch lewat OWID. Emisi ini biasanya tidak masuk target nasional.",
+    "en": "Climate Watch aviation and shipping series via OWID. Usually outside national targets."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, greenhouse gas emissions by sector (Climate Watch)",
+     "url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-suhu-bulan",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-bulan.json"
+   ],
+   "judul": {
+    "id": "Bulan mana paling memanas?",
+    "en": "Which month warmed most?",
+    "zh": "哪个月升温最多？"
+   },
+   "tanya": {
+    "id": "Bulan apa yang paling banyak memanas di Indonesia dibanding 1980-an?",
+    "en": "Which month has warmed the most in Indonesia compared with the 1980s?",
+    "zh": "与1980年代相比，印尼哪个月升温最多？"
+   },
+   "inti": {
+    "id": "kenaikan suhu pada bulan yang paling memanas",
+    "en": "warming in the most-warmed month",
+    "zh": "升温最多月份的增幅"
+   },
+   "satuan": {
+    "id": "derajat Celsius",
+    "en": "degrees Celsius",
+    "zh": "摄氏度"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rata-rata suhu tiap bulan 2016 sampai 2025 dikurangi rata-rata 1981 sampai 1990 (ERA5 lewat OWID), rata-rata seluruh wilayah.",
+    "en": "Mean monthly temperature 2016 to 2025 minus 1981 to 1990 (ERA5 via OWID), country average."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, average monthly surface temperature (Copernicus ERA5)",
+     "url": "https://ourworldindata.org/grapher/average-monthly-surface-temperature",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-daur-rinci",
+   "grup": "data",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "informasi/emisi-iklim-dan-karbon-ipcc.json"
+   ],
+   "judul": {
+    "id": "Dari mana emisi daur hidup?",
+    "en": "Where lifecycle emissions come from",
+    "zh": "全生命周期排放来自哪里"
+   },
+   "tanya": {
+    "id": "Berapa emisi tiap teknologi yang berasal dari pembakaran, pembangunan dan rantai pasok, serta metana?",
+    "en": "How much of each technology's emissions comes from combustion, construction and supply chain, and methane?",
+    "zh": "各类技术排放中，燃烧、建设与供应链、甲烷各占多少？"
+   },
+   "inti": {
+    "id": "porsi pembakaran langsung dalam komponen emisi",
+    "en": "direct combustion share of the emission components",
+    "zh": "直接燃烧在排放分项中的占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "gCO2e per kWh",
+    "en": "gCO2e per kWh",
+    "zh": "克CO2当量/千瓦时"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Median emisi langsung serta nilai tipikal infrastruktur, rantai pasok, dan metana dari IPCC AR5 (terbit 2014). Jumlah komponen tidak persis sama dengan median daur hidup.",
+    "en": "Median direct emissions plus typical infrastructure, supply chain and methane values, IPCC AR5 (2014). Components do not sum exactly to the lifecycle median."
+   },
+   "tautan": [
+    "/teknologi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IPCC AR5 WG3, Annex III",
+     "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-aset-pemilik",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "karbon.json"
+   ],
+   "judul": {
+    "id": "Emisi pembangkit menurut pemilik",
+    "en": "Plant emissions by owner",
+    "zh": "按业主划分的电厂排放"
+   },
+   "tanya": {
+    "id": "Pemilik mana yang pembangkitnya menyumbang emisi terbesar menurut taksiran Climate TRACE?",
+    "en": "Which owners' power plants emit the most according to Climate TRACE estimates?",
+    "zh": "按 Climate TRACE 估算，哪些业主的电厂排放最多？"
+   },
+   "inti": {
+    "id": "porsi emisi dari pembangkit yang dimiliki sendiri oleh grup PLN",
+    "en": "share of recorded plant emissions from plants the PLN group owns alone",
+    "zh": "PLN 集团独资电厂占已记录电厂排放的比重"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "juta ton setara CO2",
+    "en": "million tonnes CO2e",
+    "zh": "百万吨CO2当量"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Emisi 2024 per aset pembangkit menurut model Climate TRACE. Semua nama PLN dan anak usahanya disatukan; aset dengan beberapa pemilik tidak dibagi, tetapi dipisah menurut ada tidaknya PLN di antara pemiliknya.",
+    "en": "2024 modelled emissions per plant (Climate TRACE). PLN and subsidiaries are merged; jointly owned plants are not split but grouped by whether PLN is one of the owners."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Climate TRACE",
+     "url": "https://climatetrace.org/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-faktor-bahan-bakar",
+   "grup": "data",
+   "bentuk": "rentang",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "karbon.json"
+   ],
+   "judul": {
+    "id": "Emisi per MWh menurut bahan bakar",
+    "en": "Emissions per MWh by fuel",
+    "zh": "各燃料的每兆瓦时排放"
+   },
+   "tanya": {
+    "id": "Berapa emisi per MWh pembangkit batu bara, gas, dan minyak di Indonesia menurut taksiran Climate TRACE?",
+    "en": "What are emissions per MWh for coal, gas and oil plants in Indonesia, per Climate TRACE estimates?",
+    "zh": "按 Climate TRACE 估算，印尼煤、气、油电厂每兆瓦时排放多少？"
+   },
+   "inti": {
+    "id": "median pembangkit batu bara",
+    "en": "median for coal plants",
+    "zh": "煤电厂中位数"
+   },
+   "satuan": {
+    "id": "tCO2e per MWh",
+    "en": "tCO2e per MWh",
+    "zh": "吨CO2当量/兆瓦时"
+   },
+   "desimal": 2,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Terendah, median, dan tertinggi faktor emisi aset berbahan bakar tunggal 2024. Ini keluaran model, bukan pengukuran cerobong.",
+    "en": "Lowest, median and highest factor among single-fuel plants in 2024. Model output, not stack measurements."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Climate TRACE",
+     "url": "https://climatetrace.org/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-kredit-metode",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "karbon_registri.json"
+   ],
+   "judul": {
+    "id": "Kredit karbon menurut metodologi",
+    "en": "Carbon credits by methodology",
+    "zh": "按方法学划分的碳信用"
+   },
+   "tanya": {
+    "id": "Metodologi mana yang menghasilkan kredit karbon terbanyak dari proyek Indonesia?",
+    "en": "Which methodologies have issued the most carbon credits from Indonesian projects?",
+    "zh": "哪些方法学在印尼项目中签发的碳信用最多？"
+   },
+   "inti": {
+    "id": "porsi metodologi teratas dari seluruh kredit terbit yang tercatat",
+    "en": "top methodology's share of all recorded issued credits",
+    "zh": "首位方法学占全部已签发信用的比重"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "juta tCO2e",
+    "en": "million tCO2e",
+    "zh": "百万吨CO2当量"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kredit terbit per proyek di registri yang terkumpul, dikelompokkan menurut kode metodologi. Proyek dengan beberapa kode dikelompokkan sebagai gabungan.",
+    "en": "Issued credits per project in the collected registries, grouped by methodology code. Projects with several codes are grouped as combined."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Berkeley Carbon Trading Project, Voluntary Registry Offsets Database, dan registri proyek",
+     "url": "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-kredit-lama",
+   "grup": "data",
+   "bentuk": "rentang",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "karbon_registri.json"
+   ],
+   "judul": {
+    "id": "Berapa lama periode kredit?",
+    "en": "How long are crediting periods?",
+    "zh": "计入期有多长？"
+   },
+   "tanya": {
+    "id": "Berapa lama periode kredit proyek karbon Indonesia menurut sektornya?",
+    "en": "How long are the crediting periods of Indonesian carbon projects by sector?",
+    "zh": "印尼各类碳项目的计入期有多长？"
+   },
+   "inti": {
+    "id": "median lama periode kredit semua proyek yang punya tanggal",
+    "en": "median crediting period across projects with dates",
+    "zh": "有日期项目的计入期中位数"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih tanggal akhir dan mulai periode kredit per proyek. Angka di label adalah tahun berakhir paling jauh tiap sektor. Proyek tanpa tanggal dilewati.",
+    "en": "End minus start of each project's crediting period. The label shows the latest end year per sector. Projects without dates are skipped."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "Berkeley Carbon Trading Project, Voluntary Registry Offsets Database, dan registri proyek",
+     "url": "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-eik-mitigasi-esdm",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_emisi-iklim-dan-karbon",
+   "sumber": [
+    "emisi_provinsi.json",
+    "informasi/emisi-iklim-dan-karbon-listrik.json"
+   ],
+   "judul": {
+    "id": "Klaim pengurangan dan emisi",
+    "en": "Claimed cuts and emissions",
+    "zh": "减排成果与实际排放"
+   },
+   "tanya": {
+    "id": "Berapa capaian penurunan emisi listrik yang dilaporkan ESDM, dibanding kenaikan emisi listrik tiap tahun?",
+    "en": "How do ESDM's reported power-sector emission cuts compare with each year's rise in power emissions?",
+    "zh": "ESDM 报告的电力减排量与每年电力排放增量相比如何？"
+   },
+   "inti": {
+    "id": "capaian mitigasi yang dilaporkan untuk tahun terakhir",
+    "en": "reported mitigation for the latest year",
+    "zh": "最新年份报告的减排量"
+   },
+   "satuan": {
+    "id": "juta ton CO2",
+    "en": "million tonnes CO2",
+    "zh": "百万吨CO2"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Mitigasi ESDM dihitung terhadap skenario tanpa aksi, jadi bukan pengurangan emisi nyata. Kenaikan emisi adalah selisih Ember terhadap tahun sebelumnya (setara CO2).",
+    "en": "ESDM mitigation is measured against a no-action baseline, not an actual fall. The rise is Ember's change from the previous year (CO2e)."
+   },
+   "tautan": [
+    "/karbon"
+   ],
+   "rujukan": [
+    {
+     "nama": "ESDM Gatrik, Statistik Ketenagalistrikan 2024",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Ember, Yearly Electricity Data",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
   }
  ]
 }

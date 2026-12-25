@@ -53,7 +53,7 @@ async function isiPaket(p, dibangun) {
   for (const a of pakai) {
     const k = a.pilihan.find((q) => q.opsi === "provinsi").k, h = await hitungAnalisis(a, { [k]: p.kode });
     analisis.push([L(a.judul), t("met.tb." + kodeBukti(a.bukti) + ".j"), URL_PENUH(`/ruang-analisis?a=${a.id}&${k}=${p.kode}`)]);
-    if (h.baris.length) analisis.push([`${angka(h.ringkas.nilai, { desimal: a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`], ...tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan)));
+    if (h.baris.length) analisis.push([`${angka(h.ringkas.nilai, { desimal: h.ringkas.d ?? a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`], ...tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan)));
     else analisis.push([t("ra.belum")]);
     analisis.push([]);
     for (const f of [...a.sumber, ...(h.sumber_tambahan || [])]) berkas.set(f, L(a.judul));

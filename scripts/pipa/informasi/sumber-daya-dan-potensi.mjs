@@ -51,7 +51,7 @@ const cek = (dapat, harus, j) => { if (Math.abs(dapat - harus) > 2) throw new Er
 cek(BIO.reduce((s, r) => s + r.a, 0), 30051.2, "biomassa"); cek(BIO.reduce((s, r) => s + r.g, 0), 2602.6, "biogas");
 tulis("sumber-daya-dan-potensi-ruen.json", {
   meta: {
-    sumber: "Perpres 22/2017 tentang Rencana Umum Energi Nasional, Lampiran I, Tabel 35 dan 42", url: "https://peraturan.bpk.go.id/Details/73366",
+    sumber: "Perpres 22/2017 tentang Rencana Umum Energi Nasional, Lampiran I, Tabel 35 dan 42", url: "https://peraturan.bpk.go.id/Details/68772",
     lisensi: "peraturan perundang-undangan (tidak dilindungi hak cipta)", diakses: "2026-12-25", periode: "data potensi 2015",
     catatan: "Disalin dari naskah pindaian lalu jumlah tiap kolom diperiksa terhadap baris Total (selisih pembulatan paling banyak 2 MW). Satuan MW.",
   },
