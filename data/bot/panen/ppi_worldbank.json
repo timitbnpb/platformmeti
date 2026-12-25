@@ -1,0 +1,17 @@
+{
+ "sumber": "World Bank PPI Database",
+ "url": [
+  "https://ppi.worldbank.org/en/ppidata"
+ ],
+ "mentah_terakhir": 1,
+ "baris": [
+  {
+   "id": "ppi-2024",
+   "judul": "PPI Database edisi 2024 (berkas lengkap .dta)",
+   "tanggal": null,
+   "url": "https://www.worldbank.org/content/dam/PPI/documents/2024-PPI-Full-DTA.dta",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

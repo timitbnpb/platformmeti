@@ -24,7 +24,7 @@ const WB_TAMBAH = [
   { id: 'P093047', nama: 'Electricity Access for Rural Transformation', nilai: 150e6, status: 'Dropped', penerima: null, proyek: null },
 ];
 
-export function bangun(mentah, { orgs = [], proyekIds = new Set(), idKeuangan = new Set() } = {}) {
+export function bangun(mentah, { orgs = [], proyekIds = new Set(), idKeuangan = new Set(), tgl = TGL } = {}) {
   const idxOrg = new Map(orgs.map((o) => [norm(o.nama), o.id]));
   const orgId = (n) => (n ? idxOrg.get(norm(ORG_ALIAS[String(n).toLowerCase()] || n)) ?? null : null);
   const aktif = new Map();
@@ -46,7 +46,7 @@ export function bangun(mentah, { orgs = [], proyekIds = new Set(), idKeuangan = 
       nilai_usd: Math.round(o.commitment), satuan_nilai: 'USD komitmen aktivitas (konversi oleh d-portal)',
       sektor_dac: [...o.grup.keys()].sort(), porsi_energi_persen: Math.min(100, [...o.grup.values()].reduce((a, b) => a + b, 0)),
       tahun: o.day_start ? Number(hariKeIso(o.day_start).slice(0, 4)) : null, tanggal_mulai: o.day_start ? hariKeIso(o.day_start) : null, tanggal_selesai: selesai,
-      status: selesai ? (selesai < TGL ? 'selesai-menurut-tanggal' : 'berjalan-menurut-tanggal') : 'tidak-dilaporkan', provinsi: null,
+      status: selesai ? (selesai < tgl ? 'selesai-menurut-tanggal' : 'berjalan-menurut-tanggal') : 'tidak-dilaporkan', provinsi: null,
       sumber_id: 's-iati', sumber_url: 'https://d-portal.org/ctrack.html#view=act&aid=' + encodeURIComponent(o.aid), tanggal: TGL, tingkat_bukti: 'resmi',
     }));
   }

@@ -1,0 +1,169 @@
+{
+ "sumber": "Satu Data Kemendes",
+ "url": [
+  "https://satudata.kemendesa.go.id/dataset"
+ ],
+ "mentah_terakhir": 20,
+ "baris": [
+  {
+   "id": "kemendes-data-indeks-desa-tahun-2026",
+   "judul": "Data Indeks Desa Tahun 2026",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/data-indeks-desa-tahun-2026",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-total-desa-yang-dinilai",
+   "judul": "Total desa yang dinilai",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/total-desa-yang-dinilai",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-desa-yang-memiliki-fasilitas-kesehatan-skala-perdesaan",
+   "judul": "Jumlah desa yang memiliki fasilitas kesehatan skala perdesaan",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-desa-yang-memiliki-fasilitas-kesehatan-skala-perdesaan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-perangkat-desa-sekretariskaurkadus-berdasarkan-jenis-kelamin",
+   "judul": "Jumlah Perangkat Desa (Sekretaris/Kaur/Kadus) Berdasarkan Jenis Kelamin",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-perangkat-desa-sekretariskaurkadus-berdasarkan-jenis-kelamin",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-desa-tertinggal-dan-sangat-tertinggal-di-204-kecamatan-perbatasan-prioritas",
+   "judul": "Jumlah desa tertinggal dan sangat tertinggal di 204 kecamatan perbatasan prio...",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-desa-tertinggal-dan-sangat-tertinggal-di-204-kecamatan-perbatasan-prioritas",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-data-jumlah-bumdesa-dan-bumdesma-tahun-2022",
+   "judul": "Jumlah BUM Desa dan BUM Desa Bersama Nasional",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/data-jumlah-bumdesa-dan-bumdesma-tahun-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-data-pelatihan-catrans-tahun-2022",
+   "judul": "Data Calon Transmigrasi yang Telah Difasilitasi Pelatihan dan Sertifikat",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/data-pelatihan-catrans-tahun-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-data-indeks-desa-membangun-tahun-2022",
+   "judul": "Data Indeks Desa Membangun (IDM) tahun 2022",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/data-indeks-desa-membangun-tahun-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-data-jumlah-persebaran-lokasi-transmigrasi-tahun-2022",
+   "judul": "Data Jumlah Persebaran Lokasi Transmigrasi",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/data-jumlah-persebaran-lokasi-transmigrasi-tahun-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-indeks-daerah-tertinggal-tahun-2022",
+   "judul": "Data Indeks Daerah Tertinggal",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/indeks-daerah-tertinggal-tahun-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-persentase-desa-mandiri",
+   "judul": "Persentase Desa Mandiri",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/persentase-desa-mandiri",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-kawasan-perdesaan-prioritas-kpp-dengan-status-berdaya-saing",
+   "judul": "Jumlah Kawasan Perdesaan Prioritas (KPP) dengan status Berdaya Saing",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-kawasan-perdesaan-prioritas-kpp-dengan-status-berdaya-saing",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-total-desa-di-pusat-pertumbuhan-kawasan-perbatasan",
+   "judul": "Jumlah Total Desa di Pusat Pertumbuhan Kawasan Perbatasan",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-total-desa-di-pusat-pertumbuhan-kawasan-perbatasan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-desa-maju-dan-mandiri-di-pusat-pertumbuhan-kawasan-perbatasan",
+   "judul": "Jumlah Desa Maju dan Mandiri di Pusat Pertumbuhan Kawasan Perbatasan",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-desa-maju-dan-mandiri-di-pusat-pertumbuhan-kawasan-perbatasan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-persentase-daerah-tertinggal-sangat-tertinggal-yang-meningkat-status-jadi-berkembang-dan-atau-maju",
+   "judul": "Persentase Daerah Tertinggal & Sangat Tertinggal yang Meningkat Status Jadi B...",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/persentase-daerah-tertinggal-sangat-tertinggal-yang-meningkat-status-jadi-berkembang-dan-atau-maju",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-total-desa-di-204-kecamatan-perbatasan-prioritas",
+   "judul": "Jumlah total desa di 204 kecamatan perbatasan prioritas",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-total-desa-di-204-kecamatan-perbatasan-prioritas",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-persentase-desa-maju-dan-mandiri-di-22-pusat-pertumbuhan-kawasan-perbatasan",
+   "judul": "Persentase Desa Maju dan Mandiri di 22 Pusat Pertumbuhan Kawasan Perbatasan",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/persentase-desa-maju-dan-mandiri-di-22-pusat-pertumbuhan-kawasan-perbatasan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-persentase-desa-tertinggal-dan-sangat-tertinggal-di-204-kecamatan-perbatasan-prioritas",
+   "judul": "Persentase Desa tertinggal dan sangat tertinggal di 204 kecamatan perbatasan ...",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/persentase-desa-tertinggal-dan-sangat-tertinggal-di-204-kecamatan-perbatasan-prioritas",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-jumlah-bumdesa-dan-bumdesa-bersama-berbadan-hukum",
+   "judul": "Jumlah BUMDesa dan BUMDesa Bersama Berbadan Hukum",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/jumlah-bumdesa-dan-bumdesa-bersama-berbadan-hukum",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "kemendes-indeks-pembangunan-kawasan-perdesaan",
+   "judul": "Indeks Pembangunan Kawasan Perdesaan",
+   "tanggal": null,
+   "url": "https://satudata.kemendesa.go.id/dataset/indeks-pembangunan-kawasan-perdesaan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

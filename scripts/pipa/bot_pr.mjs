@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { satukanAntrean } from '../panen/daftar_resmi.mjs';
 
 export const CABANG = 'data-bot';
 export const CABANG_BERITA = 'data-bot-berita'; // bukan data-bot/berita: git tidak bisa menyimpan ref data-bot dan data-bot/x bersamaan
@@ -34,16 +35,20 @@ const sh = (cmd, args, { toleran = false } = {}) => {
   catch (e) { if (toleran) return ''; throw e; }
 };
 
-export function ringkasan({ jadwal, kini, berubah, status, rangkai }) {
+export function ringkasan({ jadwal, kini, berubah, status, rangkai, tinjau }) {
   const g = Object.entries(status).filter(([, s]) => s.status === 'gagal' || s.status === 'blokir' || s.status === 'perlu_kunci');
   return [
     `Panen bot ${jadwal} ${kini}. Tinjau lalu gabung manual; bot tidak pernah auto-merge.`, '',
     `Berkas berubah: ${berubah.length}`, ...berubah.slice(0, 60).map((p) => '- ' + p), '',
     'Sumber bermasalah (dilewati, tidak dipaksa):', ...(g.length ? g.map(([k, s]) => `- ${k}: ${s.status}, gagal berturut ${s.gagal_beruntun || 0}, terakhir diambil ${s.diambil || '-'}`) : ['- tidak ada']), '',
     'Langkah rangkai:', ...Object.entries((rangkai && rangkai.laporan) || {}).filter(([k]) => k !== 'panen').map(([k, v]) => `- ${k}: ${v}`), '',
+    ...(tinjau ? ['Perlu ditinjau (rinci di data/bot/perlu_ditinjau.json): ' + Object.entries(tinjau).map(([k, v]) => `${k} ${v.length}`).join(', '), ''] : []),
     'Gerbang: `npm run uji` sudah lulus di job uji sebelum PR ini dibuka (PR dari GITHUB_TOKEN tidak memicu uji.yml).',
   ].join('\n');
 }
+
+// Baris yang diisi tangan dari sumber bertautan (pelengkap.mjs) menandai diri dengan sumber_isian; pembangun ulang tidak boleh membuangnya.
+export const hitungIsian = (teks) => ((teks || '').match(/"sumber_isian"/g) || []).length;
 
 export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabungBerita = false, ujiLulus = false }) {
   const dasar = jalan('git', ['rev-parse', 'HEAD']).trim();
@@ -67,11 +72,13 @@ export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabung
   for (const p of baris) {
     if (!p.endsWith('.json')) continue;
     const lama = jalan('git', ['show', 'HEAD:' + p], { toleran: true });
-    if (lama && tanpaCap(lama, p) === tanpaCap(fs.readFileSync(p, 'utf-8'), p)) jalan('git', ['checkout', 'HEAD', '--', p]);
+    const kini = fs.existsSync(p) ? fs.readFileSync(p, 'utf-8') : '';
+    if (lama && tanpaCap(lama, p) === tanpaCap(kini, p)) jalan('git', ['checkout', 'HEAD', '--', p]);
+    else if (hitungIsian(kini) < hitungIsian(lama)) { log(`${p}: isian bersumber berkurang, versi lama dipertahankan`); jalan('git', ['checkout', 'HEAD', '--', p]); }
   }
   const berubah = jalan('git', ['status', '--porcelain', '-uall']).split('\n').filter(Boolean).map((l) => l.slice(3).replace(/^"|"$/g, ''));
   if (!berubah.length) { log('tidak ada perubahan nyata, tidak ada PR'); return { berubah: [], isu }; }
-  const rangkai = baca('data/bot/rangkai.json');
+  const rangkai = baca('data/bot/rangkai.json'), tinjau = baca('data/bot/perlu_ditinjau.json');
   const berita = gabungBerita ? berubah.filter(beritaBoleh) : [], lain = berubah.filter((p) => !berita.includes(p));
   let digabung = null;
   const dorong = (cabang, files, judul) => { // satu PR bergulir per cabang; selalu dari dasar (main), tidak pernah push ke main
@@ -81,7 +88,7 @@ export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabung
     jalan('git', ['-c', 'user.name=meti-data-bot', '-c', 'user.email=meti-data-bot@users.noreply.github.com', 'commit', '-m', `${cabang}: ${jadwal} ${kini}`]);
     jalan('git', ['push', '--force-with-lease', 'origin', cabang]);
     const badan = path.join(os.tmpdir(), `badan-pr-${cabang}.md`);
-    fs.writeFileSync(badan, ringkasan({ jadwal, kini, berubah: files, status, rangkai }), 'utf-8');
+    fs.writeFileSync(badan, ringkasan({ jadwal, kini, berubah: files, status, rangkai, tinjau }), 'utf-8');
     const daftar = () => JSON.parse(jalan('gh', ['pr', 'list', '--head', cabang, '--base', 'main', '--state', 'open', '--json', 'number']) || '[]');
     if (daftar().length) jalan('gh', ['pr', 'edit', String(daftar()[0].number), '--title', judul, '--body-file', badan]);
     else jalan('gh', ['pr', 'create', '--base', 'main', '--head', cabang, '--title', judul, '--body-file', badan]);
@@ -110,8 +117,14 @@ export function pulihkan({ jalan = sh, hanya = () => true } = {}) {
     const lama = jalan('git', ['show', 'HEAD:' + p], { toleran: true });
     return !fs.existsSync(p) || (lama && tanpaCap(lama, p) === tanpaCap(fs.readFileSync(p, 'utf-8'), p));
   });
-  if (pulih.length) jalan('git', ['checkout', 'origin/' + CABANG, '--', ...pulih]);
-  return pulih;
+  // antrean tinjau tidak ditimpa: status yang ditandai orang di main menang, data-bot hanya menambah entri yang belum ada
+  const antrean = file.filter((p) => p.startsWith('data/bot/panen/') && fs.existsSync(p)).flatMap((p) => {
+    try { const kini = JSON.parse(fs.readFileSync(p, 'utf-8')), bot = JSON.parse(jalan('git', ['show', `origin/${CABANG}:${p}`], { toleran: true })); return Array.isArray(kini.baris) && Array.isArray(bot.baris) ? [[p, satukanAntrean(kini, bot)]] : []; } catch { return []; }
+  });
+  const digabung = new Set(antrean.map(([p]) => p)), utuh = pulih.filter((p) => !digabung.has(p));
+  if (utuh.length) jalan('git', ['checkout', 'origin/' + CABANG, '--', ...utuh]);
+  for (const [p, isi] of antrean) fs.writeFileSync(p, JSON.stringify(isi, null, 1) + '\n');
+  return [...utuh, ...digabung];
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

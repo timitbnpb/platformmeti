@@ -1,0 +1,273 @@
+{
+ "sumber": "AidData (pembiayaan Tiongkok)",
+ "url": [
+  "https://www.aiddata.org/datasets"
+ ],
+ "mentah_terakhir": 33,
+ "baris": [
+  {
+   "id": "aiddata-chinese-financed-ports-overseas-and-related-terminals-dataset-2-0",
+   "judul": "chinese financed ports overseas and related terminals dataset 2 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinese-financed-ports-overseas-and-related-terminals-dataset-2-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-chinese-financing-for-transition-minerals-dataset-version-2-0",
+   "judul": "aiddatas chinese financing for transition minerals dataset version 2 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-chinese-financing-for-transition-minerals-dataset-version-2-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-loans-and-grants-to-high-income-countries-dataset-1-0",
+   "judul": "chinas loans and grants to high income countries dataset 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-loans-and-grants-to-high-income-countries-dataset-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-loans-and-grants-to-low-and-middle-income-countries-dataset-1-0",
+   "judul": "chinas loans and grants to low and middle income countries dataset 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-loans-and-grants-to-low-and-middle-income-countries-dataset-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-global-loans-and-grants-dataset-1-0",
+   "judul": "chinas global loans and grants dataset 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-global-loans-and-grants-dataset-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-how-china-lends-dataset-version-2-0",
+   "judul": "how china lends dataset version 2 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/how-china-lends-dataset-version-2-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-how-china-collateralizes-dataset-version-1-0",
+   "judul": "how china collateralizes dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/how-china-collateralizes-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddata-chinese-financing-for-transition-minerals-dataset-version-1-0",
+   "judul": "aiddata chinese financing for transition minerals dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddata-chinese-financing-for-transition-minerals-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-geospatial-global-chinese-development-finance-dataset-version-3-0",
+   "judul": "aiddatas geospatial global chinese development finance dataset version 3 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-geospatial-global-chinese-development-finance-dataset-version-3-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-beijings-big-bet-on-the-philippines-decoding-two-decades-of-chinas-financing-for-development-v-1-0",
+   "judul": "beijings big bet on the philippines decoding two decades of chinas financing for development v 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/beijings-big-bet-on-the-philippines-decoding-two-decades-of-chinas-financing-for-development-v-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-2023-perceptions-of-chinese-overseas-development-survey-data-aggregates-version-1-0",
+   "judul": "2023 perceptions of chinese overseas development survey data aggregates version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/2023-perceptions-of-chinese-overseas-development-survey-data-aggregates-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-ai-exports-database-caied",
+   "judul": "chinas ai exports database caied",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-ai-exports-database-caied",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-global-chinese-development-finance-dataset-version-3-0",
+   "judul": "aiddatas global chinese development finance dataset version 3 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-3-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-official-seaport-finance-dataset-2000-2021",
+   "judul": "chinas official seaport finance dataset 2000 2021",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-official-seaport-finance-dataset-2000-2021",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-china-as-an-international-lender-of-last-resort-dataset-version-1-0",
+   "judul": "china as an international lender of last resort dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/china-as-an-international-lender-of-last-resort-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-bri-tagged-chinese-official-finance-dataset-version-1-0",
+   "judul": "bri tagged chinese official finance dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/bri-tagged-chinese-official-finance-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-global-public-diplomacy-indicators-dataset-version-1-6",
+   "judul": "chinas global public diplomacy indicators dataset version 1 6",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-global-public-diplomacy-indicators-dataset-version-1-6",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-global-public-diplomacy-dashboard-dataset-version-3",
+   "judul": "chinas global public diplomacy dashboard dataset version 3",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-global-public-diplomacy-dashboard-dataset-version-3",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-public-diplomacy-in-south-and-central-asia-version-2-0",
+   "judul": "chinas public diplomacy in south and central asia version 2 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-public-diplomacy-in-south-and-central-asia-version-2-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-public-diplomacy-dashboard-dataset-version-2",
+   "judul": "chinas public diplomacy dashboard dataset version 2",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-public-diplomacy-dashboard-dataset-version-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-global-chinese-development-finance-dataset-version-2-0",
+   "judul": "aiddatas global chinese development finance dataset version 2 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-2-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-public-diplomacy-dashboard-dataset-version-1-2",
+   "judul": "chinas public diplomacy dashboard dataset version 1 2",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-public-diplomacy-dashboard-dataset-version-1-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-how-china-lends-dataset-version-1-0",
+   "judul": "how china lends dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/how-china-lends-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-public-diplomacy-in-south-and-central-asia-version-1-0",
+   "judul": "chinas public diplomacy in south and central asia version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-public-diplomacy-in-south-and-central-asia-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-public-diplomacy-dashboard-dataset-version-1-0",
+   "judul": "chinas public diplomacy dashboard dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-public-diplomacy-dashboard-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-geocoded-chinese-global-official-finance-dataset",
+   "judul": "geocoded chinese global official finance dataset",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/geocoded-chinese-global-official-finance-dataset",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinas-public-diplomacy-in-east-asia-and-pacific",
+   "judul": "chinas public diplomacy in east asia and pacific",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinas-public-diplomacy-in-east-asia-and-pacific",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinese-global-official-finance-dataset-version-1-0",
+   "judul": "chinese global official finance dataset version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinese-global-official-finance-dataset-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-chinese-official-finance-to-africa-dataset-version-1-1-1",
+   "judul": "aiddatas chinese official finance to africa dataset version 1 1 1",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-chinese-official-finance-to-africa-dataset-version-1-1-1",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-chinese-official-finance-ecological-sensitive-geocoded-research-release-level-1-v1-0-1",
+   "judul": "chinese official finance ecological sensitive geocoded research release level 1 v1 0 1",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/chinese-official-finance-ecological-sensitive-geocoded-research-release-level-1-v1-0-1",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-chinese-official-finance-to-africa-dataset-2000-2013-version-1-2",
+   "judul": "aiddatas chinese official finance to africa dataset 2000 2013 version 1 2",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-chinese-official-finance-to-africa-dataset-2000-2013-version-1-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-chinese-official-finance-to-africa-dataset-2000-2012-version-1-1",
+   "judul": "aiddatas chinese official finance to africa dataset 2000 2012 version 1 1",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-chinese-official-finance-to-africa-dataset-2000-2012-version-1-1",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "aiddata-aiddatas-chinese-official-finance-to-africa-dataset-2000-2011-version-1-0",
+   "judul": "aiddatas chinese official finance to africa dataset 2000 2011 version 1 0",
+   "tanggal": null,
+   "url": "https://www.aiddata.org/data/aiddatas-chinese-official-finance-to-africa-dataset-2000-2011-version-1-0",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "sumber": "Sekretariat JETP Indonesia",
+ "url": [
+  "https://jetp-id.org/news"
+ ],
+ "mentah_terakhir": 11,
+ "baris": [
+  {
+   "id": "jetp-jetp-reports-2025",
+   "judul": "JETP Progress Report 2025 and Thematic Reports",
+   "tanggal": "2025-12-11",
+   "url": "https://jetp-id.org/news/jetp-reports-2025",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "jetp-launching-e3-study",
+   "judul": "JETP Indonesia Releases Energy Efficiency and Electrification Study to Address Rising Energy Demand and Climate Goals",
+   "tanggal": "2025-12-30",
+   "url": "https://jetp-id.org/news/launching-e3-study",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "jetp-email-notice",
+   "judul": "Notice on JETP Secretariat Email Account Transition",
+   "tanggal": "2025-12-30",
+   "url": "https://jetp-id.org/news/email-notice",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "jetp-clean-energy-as-indonesia-growth-story-jetp-report-launched-with-uk-support",
+   "judul": "Clean Energy as Indonesia’s Growth Story: JETP Report Launched with UK Support",
+   "tanggal": "2025-12-23",
+   "url": "https://jetp-id.org/news/clean-energy-as-indonesia-growth-story-jetp-report-launched-with-uk-support",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "jetp-jetp-secretariat-launches-landmark-captive-power-study-in-indonesia",
+   "judul": "JETP Secretariat Launches Landmark Captive Power Study in Indonesia",
+   "tanggal": "2025-12-17",
+   "url": "https://jetp-id.org/news/jetp-secretariat-launches-landmark-captive-power-study-in-indonesia",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "jetp-captive-power-study",
+   "judul": "Thematic Report #2 - Captive Power Study",
+   "tanggal": "2025-11-19",
+   "url": "https://jetp-id.org/news/captive-power-study",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "jetp-carbon-pricing",
+   "judul": "Thematic Report #6 - Advancing Power Sector Decarbonization Through Carbon Pricing: Policy Choices and Their Implications for Indonesia’s Energy Transition",
+   "tanggal": "2025-11-17",
+   "url": "https://jetp-id.org/news/carbon-pricing",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 // public/data/kelistrikan.json: 38 provinsi. Tanpa jaringan; tanggal dari masukan.
 // Masukan: data/strategis/kelistrikan_2024.json (Statistik Ketenagalistrikan 2024: Tabel 7, 37, 42, 38) + public/data/wilayah.json (penduduk, PDRB, kapasitas).
 //   node scripts/pipa/data_kelistrikan.mjs <tgl>
+import { pertahankanDiperbarui } from './transaksi.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -53,7 +54,7 @@ export function bangun(seed, wilayah, tanggal) {
   };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const tgl = process.argv[2]; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('pakai: data_kelistrikan.mjs YYYY-MM-DD');
-  fs.writeFileSync(path.join(ROOT, 'public/data/kelistrikan.json'), JSON.stringify(bangun(baca('data/strategis/kelistrikan_2024.json'), baca('public/data/wilayah.json'), tgl)) + '\n');
+  const tgl = process.argv[2] || process.env.TANGGAL_BANGUN; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('pakai: data_kelistrikan.mjs YYYY-MM-DD');
+  fs.writeFileSync(path.join(ROOT, 'public/data/kelistrikan.json'), JSON.stringify(pertahankanDiperbarui(bangun(baca('data/strategis/kelistrikan_2024.json'), baca('public/data/wilayah.json'), tgl), baca('public/data/kelistrikan.json'))) + '\n');
   console.log('kelistrikan.json ok');
 }

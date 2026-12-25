@@ -44,3 +44,10 @@ test('i18n tr3.*: kunci id dan en setara, tanpa em dash, tanpa huruf kapital pen
   assert.deepEqual(k(id), k(en)); assert.ok(k(id).length > 80);
   for (const m of SEMUA_I18N) for (const x of k(m)) { assert.ok(!/[–—]/.test(m[x]), x); assert.ok(m[x].length < 4 || m[x] !== m[x].toUpperCase(), x); }
 });
+
+test('meta.diperbarui hanya maju bila isi berubah', async () => {
+  const { pertahankanDiperbarui: p } = await import('../scripts/pipa/transaksi.mjs');
+  const lama = { meta: { diperbarui: '2026-01-01', n: 1 }, baris: [1] };
+  assert.equal(p({ meta: { diperbarui: '2026-02-01', n: 1 }, baris: [1] }, lama).meta.diperbarui, '2026-01-01');
+  assert.equal(p({ meta: { diperbarui: '2026-02-01', n: 1 }, baris: [2] }, lama).meta.diperbarui, '2026-02-01');
+});
