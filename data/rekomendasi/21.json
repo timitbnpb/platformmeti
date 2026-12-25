@@ -1,0 +1,56 @@
+{
+ "no": 21,
+ "sumber": [
+  {
+   "id": "ember",
+   "nama": "Ember 2026, reformasi tata kelola 100 GWp",
+   "url": "https://ember-energy.org/latest-insights/governance-reforms-can-accelerate-the-deployment-of-indonesias-100-gwp-solar-target/",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "etp",
+   "nama": "ETP, Solar PV Mapping and Development Plan JAMALI (Okt 2025)",
+   "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2025/11/2025.10.30-Final-Report_Solar-PV-Mapping-and-Development-Plan-in-JAMALI-1.pdf",
+   "tingkat_bukti": "lembaga",
+   "lisensi": "hak cipta penerbit, hanya fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "label": {
+    "id": "PLTS skala utilitas sampai operasi komersial",
+    "en": "Utility solar up to commercial operation",
+    "zh": "大型光伏直至商业运行"
+   },
+   "min": 48,
+   "maks": 72,
+   "satuan": "bulan",
+   "sumber_id": "ember"
+  },
+  {
+   "label": {
+    "id": "RFP sampai PPA diteken, semua teknologi",
+    "en": "RFP to signed PPA, all technologies",
+    "zh": "从招标书到签署购电协议（各类技术）"
+   },
+   "min": 12,
+   "maks": 24,
+   "satuan": "bulan",
+   "sumber_id": "ember"
+  },
+  {
+   "label": {
+    "id": "Rangkaian perizinan PLTS (lebih dari 15 izin)",
+    "en": "Solar permit chain (more than 15 permits)",
+    "zh": "光伏许可链（超过15项许可）"
+   },
+   "min": 6,
+   "maks": 12,
+   "satuan": "bulan",
+   "sumber_id": "etp"
+  }
+ ]
+}

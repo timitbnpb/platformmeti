@@ -1,0 +1,192 @@
+{
+ "no": 33,
+ "nama": "hibah-luar-jaringan",
+ "periode": "Hibah 2013 sampai 2018, dinilai 2019 sampai 2022",
+ "catatan": "Satu program; prospek keberlanjutan bukan status nyala hari ini.",
+ "sumber": [
+  {
+   "id": "endline",
+   "nama": "Social Impact untuk MCC, Endline Evaluation Report CBOG RE Grant Portfolio (salinan RWI Essen)",
+   "url": "https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Projektberichte/Endline_Evaluation_Report_Indonesia_Green_Prosperity_Project_Community-Based_OffGrid_Renewable_Energy_Grant_Portfolio.pdf",
+   "lisensi": "laporan evaluasi publik pemerintah AS; lisensi ulang tidak dinyatakan, kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "brief",
+   "nama": "MCC Evaluation Brief, Oktober 2022",
+   "url": "https://assets.mcc.gov/content/uploads/evalbrief-20220022736-idn-off-grid-renewable-energy.pdf",
+   "lisensi": "publikasi pemerintah AS",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "duke",
+   "nama": "Duke Energy Access, ringkasan evaluasi, September 2023",
+   "url": "https://energyaccess.duke.edu/the-elusive-quest-for-sustainable-off-grid-electrification-new-evidence-from-indonesia",
+   "lisensi": "kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "hibah": "Puriver Consortium",
+   "teknologi": "PLTS",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 7857419
+  },
+  {
+   "hibah": "Sky Energy Consortium",
+   "teknologi": "PLTS",
+   "prospek_2020": "Baik",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 5786266
+  },
+  {
+   "hibah": "Anekatek",
+   "teknologi": "PLTS",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 9200000
+  },
+  {
+   "hibah": "PT Cahaya Inti Trimanunggal",
+   "teknologi": "PLTS",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 1695632
+  },
+  {
+   "hibah": "Yayasan Dian Tama",
+   "teknologi": "PLTS",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 661104
+  },
+  {
+   "hibah": "Javlec",
+   "teknologi": "PLTS",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 340965
+  },
+  {
+   "hibah": "PEKA",
+   "teknologi": "PLTS",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 530760
+  },
+  {
+   "hibah": "LAKPESDAM PBNU",
+   "teknologi": "SHS dan PLTS",
+   "prospek_2020": "Baik",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 494087
+  },
+  {
+   "hibah": "Hivos",
+   "teknologi": "PLTS dan lampu surya",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 4598510
+  },
+  {
+   "hibah": "Kemitraan",
+   "teknologi": "PLTS",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 94644
+  },
+  {
+   "hibah": "Bumi Manira",
+   "teknologi": "Pompa air surya",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 38264
+  },
+  {
+   "hibah": "Burung/Konsorsium Sumba Hijau",
+   "teknologi": "Pompa air surya",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 184887
+  },
+  {
+   "hibah": "YPK Donders",
+   "teknologi": "Pompa air surya",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 53216
+  },
+  {
+   "hibah": "LATIN",
+   "teknologi": "Digester biogas",
+   "prospek_2020": "Baik",
+   "prospek_2022": "Baik",
+   "dana_et_usd": 61314
+  },
+  {
+   "hibah": "PT Charta Putra Indonesia",
+   "teknologi": "Pembangkit biomassa",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 10294814
+  },
+  {
+   "hibah": "LPPSLH",
+   "teknologi": "PLTMH",
+   "prospek_2020": "Baik",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 589911
+  },
+  {
+   "hibah": "Yayasan Pena Bulu",
+   "teknologi": "PLTMH",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 666663
+  },
+  {
+   "hibah": "IBEKA",
+   "teknologi": "PLTMH",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 1767957
+  },
+  {
+   "hibah": "KKI Warsi Jambi",
+   "teknologi": "PLTMH",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 485071
+  },
+  {
+   "hibah": "IIEE",
+   "teknologi": "PLTMH",
+   "prospek_2020": "Baik",
+   "prospek_2022": "Baik",
+   "dana_et_usd": 808183
+  },
+  {
+   "hibah": "KKI Warsi Sumatera Barat",
+   "teknologi": "PLTMH dan biogas",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 121007
+  },
+  {
+   "hibah": "Akuo Energy",
+   "teknologi": "PLTS dan PLTMH",
+   "prospek_2020": "Buruk",
+   "prospek_2022": "Buruk",
+   "dana_et_usd": 9796525
+  },
+  {
+   "hibah": "CU Keling Kumang",
+   "teknologi": "PLTMH dan SHS",
+   "prospek_2020": "Cukup",
+   "prospek_2022": "Cukup",
+   "dana_et_usd": 312345
+  }
+ ]
+}

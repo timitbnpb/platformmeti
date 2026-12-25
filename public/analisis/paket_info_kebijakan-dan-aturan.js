@@ -170,3 +170,36 @@ export const hitung = {
     return { baris, ringkas: { nilai: bulat(jumlah(a.filter((u) => u.th >= 2023), (u) => u.mw), 0) } };
   },
 };
+
+/* Kartu rekomendasi (data dari scripts/pipa/informasi/rek_aturan.mjs). */
+const rk16 = (d) => d["informasi/rek-16-putusan.json"].baris;
+hitung["rk16-putusan"] = (d, p) => {
+  const b = rk16(d).map((r) => ({ label: r.label, u: +p.kini.slice(0, 4) - r.tahun })).toSorted((x, y) => x.u - y.u);
+  return { baris: b, kolom: [{ k: "u", judul: n("Umur, tahun", "Age, years", "距今年数"), mini: false }], ringkas: { nilai: b.length } };
+};
+hitung["rk16-pokok-perkara"] = (d) => {
+  const m = new Map();
+  for (const r of rk16(d)) m.set(r.kategori.id, { label: r.kategori, v: (m.get(r.kategori.id)?.v ?? 0) + 1 });
+  const baris = turun([...m.values()]);
+  return { baris, ringkas: { nilai: baris[0].v, nama: `${rk16(d).length}` } };
+};
+hitung["rk17-amanat"] = (d) => {
+  const a = d["informasi/rek-17-amanat.json"].baris, B = [["pp", "Peraturan Pemerintah", n("Peraturan Pemerintah", "Government regulation", "政府条例")], ["perpres", "Peraturan Presiden", n("Peraturan Presiden", "Presidential regulation", "总统条例")], ["permen", "Peraturan Menteri", n("Peraturan Menteri", "Ministerial regulation", "部长条例")]];
+  const baris = [...new Set(a.map((r) => r.dasar))].map((dasar) => ({ label: dasar.match(/^\S+ \S+/)[0], ...Object.fromEntries(B.map(([k, bentuk]) => [k, a.filter((r) => r.dasar === dasar && r.bentuk === bentuk).length])) }));
+  return { baris, seri: B.map(([k, , nama]) => ({ k, nama })), ringkas: { nilai: a.length } };
+};
+hitung["rk18-tanggal-tahap"] = (d) => {
+  const a = d["informasi/rek-18-corong.json"].baris, T = [["rencana", n("Rencana", "Plan", "计划")], ["pengumuman", n("Pengumuman", "Announcement", "公告")], ["rfp", n("RFP dikirim", "RFP issued", "发出招标书")], ["penetapan", n("Pemenang ditetapkan", "Winner named", "确定中标方")], ["ppa", n("PPA diteken", "PPA signed", "签署购电协议")], ["financial_close", n("Financial close", "Financial close", "融资关闭")], ["cod", n("Beroperasi (COD)", "Operating (COD)", "投入商运")]];
+  const baris = T.map(([k, label]) => ({ label, v: a.filter((r) => r[k]).length }));
+  return { baris, ringkas: { nilai: a.filter((r) => r.ppa).length, nama: `${a.length}` } };
+};
+hitung["rk20-temuan-audit"] = (d) => {
+  // urut tahun temuan, bukan nilai: jenis nilainya berbeda dan tidak boleh diperingkat
+  const b = d["informasi/rek-20-audit.json"].baris.toSorted((x, y) => (x.tahun_temuan ?? 9999) - (y.tahun_temuan ?? 9999)).map((r) => ({ label: r.label, m: r.nilai_idr / 1e9 }));
+  return { baris: b, kolom: [{ k: "m", judul: n("Nilai, Rp miliar", "Value, Rp billion", "金额（十亿印尼盾）"), d: 1, mini: false }], ringkas: { nilai: b.length } };
+};
+hitung["rk21-lama-tahap"] = (d) => {
+  const a = d["informasi/rek-21-lama.json"].baris, hari = d["izin_kontrak.json"].batas_waktu.map((r) => r.hari);
+  const baris = [...a.map((r) => ({ label: r.label, a: r.min, b: r.maks })), { label: n("Batas aturan: penunjukan, pemilihan langsung", "Legal limit: direct appointment and selection", "法定期限：直接指定与直接遴选"), a: Math.min(...hari) / 30, b: Math.max(...hari) / 30 }];
+  return { baris, ringkas: { nilai: a.find((r) => r.min === 12).maks } };
+};

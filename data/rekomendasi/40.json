@@ -1,0 +1,136 @@
+{
+ "no": 40,
+ "nama": "pendingin-label",
+ "periode": "Skenario 2020 sampai 2040; label 2023",
+ "catatan": "Skenario dan proyeksi, bukan realisasi. Ambang label AC dapat sudah berubah.",
+ "sumber": [
+  {
+   "id": "incap",
+   "nama": "Indonesia National Cooling Action Plan (I-NCAP), ESDM, UNESCAP, UNEP, 2024",
+   "url": "https://repository.unescap.org/server/api/core/bitstreams/4b39e6e4-87d8-4d4e-a48b-a1a77f353db0/content",
+   "lisensi": "tidak dinyatakan; kutip angka dengan atribusi",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "esdm2023",
+   "nama": "Paparan Ditjen EBTKE ESDM 2023, Sosialisasi PP 33/2023 di Kemenperin",
+   "url": "https://www.bea-indonesia.org/newbea/wp-content/uploads/2023/08/Direktur-Sosialisasi-PP-33-di-Kemenperin_R2-1_ESDM-FINAL.pdf",
+   "lisensi": "paparan pemerintah, disalin di situs pihak ketiga; tanpa lisensi tertulis",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "detik2024",
+   "nama": "detikX, Indonesia Banjir AC Impor Boros Energi (2 Jul 2024)",
+   "url": "https://news.detik.com/x/detail/spotlight/20240702/Indonesia-Banjir-AC-Impor-Boros-Energi/",
+   "lisensi": "hak cipta media; fakta saja",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "jenis": "proyeksi",
+   "tahun": 2020,
+   "skenario": "dasar",
+   "nilai": 79
+  },
+  {
+   "jenis": "proyeksi",
+   "tahun": 2030,
+   "skenario": "BAU",
+   "nilai": 183
+  },
+  {
+   "jenis": "proyeksi",
+   "tahun": 2030,
+   "skenario": "intervensi",
+   "nilai": 150
+  },
+  {
+   "jenis": "proyeksi",
+   "tahun": 2040,
+   "skenario": "BAU",
+   "nilai": 265
+  },
+  {
+   "jenis": "proyeksi",
+   "tahun": 2040,
+   "skenario": "intervensi",
+   "nilai": 120
+  },
+  {
+   "jenis": "hemat",
+   "alat": "rice cooker",
+   "nilai": 8247
+  },
+  {
+   "jenis": "hemat",
+   "alat": "lemari pendingin",
+   "nilai": 6262
+  },
+  {
+   "jenis": "hemat",
+   "alat": "televisi",
+   "nilai": 12929
+  },
+  {
+   "jenis": "hemat",
+   "alat": "kipas angin",
+   "nilai": 14364
+  },
+  {
+   "jenis": "hemat",
+   "alat": "AC",
+   "nilai": 34419
+  },
+  {
+   "jenis": "hemat",
+   "alat": "dispenser",
+   "nilai": 6994
+  },
+  {
+   "jenis": "hemat",
+   "alat": "mesin cuci",
+   "nilai": 2037
+  },
+  {
+   "jenis": "hemat",
+   "alat": "setrika",
+   "nilai": 2475
+  },
+  {
+   "jenis": "hemat",
+   "alat": "pompa air",
+   "nilai": 1366
+  },
+  {
+   "jenis": "hemat",
+   "alat": "lampu",
+   "nilai": 9504
+  },
+  {
+   "jenis": "ac",
+   "bintang": 1,
+   "nilai": 3.1
+  },
+  {
+   "jenis": "ac",
+   "bintang": 2,
+   "nilai": 3.4
+  },
+  {
+   "jenis": "ac",
+   "bintang": 3,
+   "nilai": 3.8
+  },
+  {
+   "jenis": "ac",
+   "bintang": 4,
+   "nilai": 4.2
+  },
+  {
+   "jenis": "ac",
+   "bintang": 5,
+   "nilai": 5.0
+  }
+ ]
+}

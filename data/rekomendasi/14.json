@@ -1,0 +1,94 @@
+{
+ "no": 14,
+ "nama": "kredit",
+ "periode": "Dicek 2026-12-25; halaman YLKI tanpa tanggal",
+ "catatan": "Daftar informasi, bukan iklan atau saran keuangan.",
+ "sumber": [
+  {
+   "id": "p9",
+   "nama": "Permenkop 9/2025 (pinjaman LPDB untuk Koperasi Desa/Kelurahan Merah Putih)",
+   "url": "https://www.peraturan.go.id/filespengundangan/permenkop-no-9-tahun-2025.pdf",
+   "lisensi": "peraturan, bebas hak cipta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "bca",
+   "nama": "BCA Sekuritas (berita, 24 Apr 2026): LPDB siapkan Rp2,1 triliun",
+   "url": "https://bcasekuritas.co.id/latest-news/news/dorong-pengembangan-plts-berbasis-koperasi-lpdb-siapkan-rp21-triliun",
+   "lisensi": "hak cipta media; fakta saja",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "ylki",
+   "nama": "Energi YLKI: pembiayaan PLTS",
+   "url": "https://energi.ylki.or.id/dukungan/pembiayaan",
+   "lisensi": "hak cipta YLKI; fakta saja, halaman tanpa tanggal",
+   "tanggal_ambil": "2026-12-25"
+  }
+ ],
+ "baris": [
+  {
+   "penyedia": "LPDB Koperasi",
+   "plafon_min_rp": null,
+   "plafon_maks_rp": null,
+   "bunga_persen_tahun": 4,
+   "tenor_maks_bulan": 72,
+   "perlu_cek_ulang": false,
+   "sumber_id": "p9"
+  },
+  {
+   "penyedia": "LPDB Koperasi",
+   "plafon_min_rp": null,
+   "plafon_maks_rp": null,
+   "bunga_persen_tahun": 3,
+   "tenor_maks_bulan": 72,
+   "perlu_cek_ulang": false,
+   "sumber_id": "p9"
+  },
+  {
+   "penyedia": "LPDB Koperasi",
+   "plafon_min_rp": 500000000,
+   "plafon_maks_rp": 250000000000,
+   "bunga_persen_tahun": 6.5,
+   "tenor_maks_bulan": 120,
+   "perlu_cek_ulang": false,
+   "sumber_id": "bca"
+  },
+  {
+   "penyedia": "BRI, BNI, Bank Mandiri, BTN",
+   "plafon_min_rp": null,
+   "plafon_maks_rp": 500000000,
+   "bunga_persen_tahun": 6,
+   "tenor_maks_bulan": null,
+   "perlu_cek_ulang": true,
+   "sumber_id": "ylki"
+  },
+  {
+   "penyedia": "BTN",
+   "plafon_min_rp": 15000000,
+   "plafon_maks_rp": null,
+   "bunga_persen_tahun": null,
+   "tenor_maks_bulan": 120,
+   "perlu_cek_ulang": true,
+   "sumber_id": "ylki"
+  },
+  {
+   "penyedia": "Bank Mandiri",
+   "plafon_min_rp": 50000000,
+   "plafon_maks_rp": null,
+   "bunga_persen_tahun": null,
+   "tenor_maks_bulan": 120,
+   "perlu_cek_ulang": true,
+   "sumber_id": "ylki"
+  },
+  {
+   "penyedia": "penyedia PLTS dan lembaga keuangan mitra",
+   "plafon_min_rp": null,
+   "plafon_maks_rp": null,
+   "bunga_persen_tahun": 0,
+   "tenor_maks_bulan": 36,
+   "perlu_cek_ulang": true,
+   "sumber_id": "ylki"
+  }
+ ]
+}

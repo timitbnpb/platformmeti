@@ -62,3 +62,8 @@ test("ringkasan potret: jumlah per kumpulan, yang tak berubah dibuang", () => {
   assert.deepEqual([r.kumpulan.map((k) => k.id), r.baru, r.berubah, r.hilang], [["b", "a"], 1, 5, 0]);
   assert.equal(ringkas(null), null);
 });
+
+test("jelaskan: tabel dengan mini:false tidak membandingkan terbesar, terkecil, atau selisih", () => {
+  const h = { kolom: [{ k: "p", judul: "Pasal", mini: false }], baris: [{ label: "a", p: 3 }, { label: "b", p: 9 }] };
+  assert.deepEqual(jelaskan("tabel", h, { L: (x) => x, fmt: String, satuan: "", bukti: "resmi" }).map(([k]) => k), ["jls.ukur", "jls.batas"]);
+});

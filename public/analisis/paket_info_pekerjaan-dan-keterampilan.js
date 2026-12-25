@@ -1,5 +1,5 @@
 /* Kartu info tema pekerjaan-dan-keterampilan. Panduan: docs/perencanaan/RUANG-ANALISIS.md. */
-import { n, tahunKe, turun, jumlah, persen } from "./alat.js";
+import { n, tahunKe, turun, jumlah, persen, PROV } from "./alat.js";
 
 const AWAL = "informasi/pekerjaan-dan-keterampilan";
 const I = (d, nama) => d[`${AWAL}-${nama}.json`];
@@ -141,5 +141,16 @@ export const hitung = {
     const x = I(d, "asean").kerja, idn = x.find((r) => r.iso === "IDN");
     const baris = turun(x.map((r) => ({ label: n(`${r.label.id} ${r.t}`, `${r.label.en} ${r.t}`, `${r.label.zh} ${r.t}`), v: persenB(r.d, r.total, 2) })));
     return { baris, ringkas: { nilai: persenB(idn.d, idn.total, 2), nama: tahunKe(idn.t) } };
+  },
+  /* Rekomendasi warga: data scripts/pipa/informasi/rek_warga.mjs */
+  "rk26-rentan": (d) => {
+    const b0 = d["informasi/rek-26-batu-bara-daerah.json"].baris;
+    const b = turun(b0.filter((r) => r.jenis === "rentan").map((r) => ({ label: PROV[r.kode], v: r.nilai })));
+    return { baris: b, ringkas: { nilai: b[0].v, nama: b[0].label } };
+  },
+  "rk26-hilang": (d) => {
+    const b0 = d["informasi/rek-26-batu-bara-daerah.json"].baris;
+    const b = turun(b0.filter((r) => r.jenis === "hilang").map((r) => ({ label: PROV[r.kode], v: r.nilai })));
+    return { baris: b, ringkas: { nilai: b[0].v, nama: b[0].label } };
   },
 };

@@ -79,4 +79,79 @@ export const hitung = {
     const G = [n("450 VA subsidi", "450 VA subsidised", "450伏安补贴"), n("900 VA subsidi", "900 VA subsidised", "900伏安补贴"), n("900 VA nonsubsidi", "900 VA unsubsidised", "900伏安非补贴"), "1.300 VA", "2.200 VA", "R-2, R-3"];
     return hasil(Object.entries(x.alat).flatMap(([k, a]) => a.map((v, i) => ({ label: L[k], kolom: G[i], v }))), x.alat.kulkas[0]);
   },
+  /* Rekomendasi warga: data scripts/pipa/informasi/rek_warga.mjs */
+  "rk24-mati": (d) => {
+    const b0 = d["informasi/rek-24-pltu-kesehatan.json"].baris;
+    const b = turun(b0.map((r) => ({ label: r.pltu, v: r.kematian_dewasa })));
+    return { baris: b, ringkas: { nilai: b[0].v, nama: b[0].label } };
+  },
+  "rk24-mw": (d) => {
+    const b0 = d["informasi/rek-24-pltu-kesehatan.json"].baris;
+    const t = turun(b0, (r) => r.kematian_dewasa)[0];
+    return { baris: b0.map((r) => ({ label: r.pltu, x: r.mw, y: r.kematian_dewasa })), sumbu: { x: n("Kapasitas, MW", "Capacity, MW", "装机容量 MW"), y: n("Kematian dini dewasa per tahun (model)", "Modelled adult premature deaths a year", "每年成人过早死亡（模型）") }, ringkas: { nilai: t.mw, nama: t.pltu } };
+  },
+  "rk24-hindar": (d) => {
+    const b0 = d["informasi/rek-24-pltu-kesehatan.json"].baris;
+    const b = turun(b0.map((r) => ({ label: r.pltu, mati: r.hindar_mati, biaya: r.hindar_biaya })), (r) => r.mati);
+    return { baris: b, kolom: [{ k: "mati", judul: n("Kematian terhindar", "Deaths avoided", "可避免死亡") }, { k: "biaya", judul: n("Beban terhindar, juta USD", "Burden avoided, USD million", "可避免成本 百万美元") }], ringkas: { nilai: b[0].mati, nama: b[0].label } };
+  },
+  "rk23-bersih": (d) => {
+    const b0 = d["informasi/rek-23-survei-opini.json"].baris;
+    const L = { surya: n("Surya", "Solar", "太阳能"), panas_bumi: n("Panas bumi", "Geothermal", "地热"), batu_bara: n("Batu bara", "Coal", "煤电"), nuklir: n("Nuklir", "Nuclear", "核电") };
+    const b = turun(b0.filter((r) => r.jenis === "bersih").map((r) => ({ label: L[r.topik], v: r.nilai })));
+    return { baris: b, ringkas: { nilai: b[0].v } };
+  },
+  "rk23-batubara": (d) => {
+    const b0 = d["informasi/rek-23-survei-opini.json"].baris;
+    const L = { "Stop immediately": n("Hentikan segera", "Stop immediately", "立即停止"), "Transition and close existing plants": n("Beralih, lalu tutup PLTU lama", "Transition and close existing plants", "转型后关闭现有煤电"), "Continue but reduce emissions": n("Terus pakai, turunkan emisi", "Keep, cut emissions", "继续使用但减排"), "Keep using, no new plants": n("Terus pakai tanpa PLTU baru", "Keep, no new plants", "继续使用，不建新厂"), "Build more coal plants": n("Bangun lebih banyak PLTU", "Build more", "建更多煤电") };
+    const b = b0.filter((r) => r.jenis === "pandangan").map((r) => ({ label: L[r.jawaban.en], v: r.nilai }));
+    return { baris: b, ringkas: { nilai: b[1].v } };
+  },
+  "rk23-nuklir": (d) => {
+    const b0 = d["informasi/rek-23-survei-opini.json"].baris;
+    const L = { sigma15: n("Setuju PLTN (Research Sigma bagi BATAN, 2015)", "Support plants (Research Sigma for BATAN, 2015)", "赞成建核电（Research Sigma受BATAN委托，2015）"), den24: n("Setuju PLTN (klaim Dewan Energi Nasional, 2024)", "Support plants (National Energy Council claim, 2024)", "赞成建核电（国家能源理事会说法，2024）"), yale25: n("Menilai nuklir bersih (Yale, 2025)", "Rate nuclear clean (Yale, 2025)", "认为核能清洁（耶鲁，2025）") };
+    const b = turun(b0.filter((r) => r.jenis === "nuklir").map((r) => ({ label: L[r.survei], v: r.nilai, resp: r.n })));
+    return { baris: b, kolom: [{ k: "v", judul: n("Persen", "Percent", "百分比"), d: 1 }, { k: "resp", judul: n("Responden", "Respondents", "受访人数") }], ringkas: { nilai: b0.find((r) => r.survei === "sigma15").nilai } };
+  },
+  "rk25-dirawat": (d) => {
+    const b0 = d["informasi/rek-25-insiden.json"].baris;
+    const b = b0.filter((r) => r.jenis_fasilitas === "PLTP").map((r) => ({ label: `${r.fasilitas} (${r.tanggal})`, v: r.terdampak_lain }));
+    return { baris: b, ringkas: { nilai: Math.max(...b.map((r) => r.v)) } };
+  },
+  "rk25-korban": (d) => {
+    const b0 = d["informasi/rek-25-insiden.json"].baris;
+    const L = (r) => { const t = r.tanggal.slice(0, 4); return r.jenis_fasilitas === "jaringan" ? n(`Jaringan distribusi, Pesisir Barat (${t})`, `Distribution grid, Pesisir Barat (${t})`, `配电网，Pesisir Barat（${t}）`) : `${r.fasilitas} (${r.tanggal})`; };
+    const x = b0.filter((r) => r.meninggal_pekerja !== null || r.meninggal_warga !== null);
+    const b = turun(x.map((r) => ({ label: L(r), mati: (r.meninggal_pekerja ?? 0) + (r.meninggal_warga ?? 0), luka: r.terdampak_lain })), (r) => r.mati);
+    return { baris: b, kolom: [{ k: "mati", judul: n("Meninggal", "Deaths", "死亡") }, { k: "luka", judul: n("Luka/dirawat", "Injured or hospitalised", "受伤或就医") }], ringkas: { nilai: b[0].mati, nama: b[0].label } };
+  },
+  "rk28-rumah": (d) => {
+    const b0 = d["informasi/rek-28-terdampak.json"].baris;
+    const L = { cisokan_milik: n("Upper Cisokan, lahan milik", "Upper Cisokan, owned land", "Upper Cisokan，自有土地"), cisokan_hutan: n("Upper Cisokan, lahan kehutanan", "Upper Cisokan, forestry land", "Upper Cisokan，林业用地"), dieng2: n("PLTP Dieng-2", "Dieng-2 geothermal", "Dieng-2地热") };
+    const b = b0.map((r) => ({ label: L[r.kunci], v: r.v }));
+    return { baris: b, ringkas: { nilai: b[0].v } };
+  },
+  "rk30-gas-tren": (d) => {
+    const b0 = d["informasi/rek-30-bahan-bakar-masak.json"].baris;
+    const L = { 2024: n("2024", "2024", "2024年"), "Maret 2025": n("Maret 2025", "March 2025", "2025年3月"), "Maret 2026": n("Maret 2026", "March 2026", "2026年3月") };
+    const b = b0.filter((r) => r.jenis === "nasional").map((r) => ({ label: L[r.tahun], gas: r.gas, kayu: r.kayu, minyak: r.minyak_tanah }));
+    return { baris: b, seri: [{ k: "gas", nama: n("Gas", "Gas", "燃气") }, { k: "kayu", nama: n("Kayu bakar", "Firewood", "薪柴") }, { k: "minyak", nama: n("Minyak tanah", "Kerosene", "煤油") }], ringkas: { nilai: b.at(-1).gas } };
+  },
+  "rk30-gas-provinsi": (d) => {
+    const b0 = d["informasi/rek-30-bahan-bakar-masak.json"].baris;
+    const b = turun(b0.filter((r) => r.jenis === "provinsi").map((r) => ({ label: r.wilayah, v: r.gas })));
+    return { baris: b, ringkas: { nilai: b.at(-1).v, nama: b.at(-1).label } };
+  },
+  "rk33-prospek": (d) => {
+    const b0 = d["informasi/rek-33-hibah-luar-jaringan.json"].baris;
+    const x = b0, hitungK = (k, v) => x.filter((r) => r[k] === v).length;
+    const b = [["Baik", n("Baik", "Good", "良好")], ["Cukup", n("Cukup", "Fair", "一般")], ["Buruk", n("Buruk", "Poor", "差")]].map(([v, label]) => ({ label, a: hitungK("prospek_2020", v), b: hitungK("prospek_2022", v) }));
+    return { baris: b, kepA: n("2019/2020", "2019/2020", "2019/2020年"), kepB: n("2021/2022", "2021/2022", "2021/2022年"), ringkas: { nilai: b[2].b } };
+  },
+  "rk33-dana": (d) => {
+    const b0 = d["informasi/rek-33-hibah-luar-jaringan.json"].baris;
+    const P = { Baik: n("baik", "good", "良好"), Cukup: n("cukup", "fair", "一般"), Buruk: n("buruk", "poor", "差") };
+    const b = turun(b0.map((r) => ({ label: n(`${r.hibah} (prospek ${P[r.prospek_2022].id})`, `${r.hibah} (rated ${P[r.prospek_2022].en})`, `${r.hibah}（前景${P[r.prospek_2022].zh}）`), v: r.dana_et_usd })));
+    return { baris: b, kolom: [{ k: "v", judul: n("Dana cair, USD", "Disbursed, USD", "拨付美元") }], ringkas: { nilai: jumlah(b0.filter((r) => r.prospek_2022 === "Buruk"), (r) => r.dana_et_usd) } };
+  },
 };

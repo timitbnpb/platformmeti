@@ -121,3 +121,31 @@ export const hitung = {
     return { baris: P.map((r) => ({ label: nama(r), v: r.mw })), ringkas: { nilai: persen(jumlah(P.filter((r) => r.sampai !== null && r.sampai <= 25), (r) => r.mw), jumlah(P, (r) => r.mw)) } };
   },
 };
+
+/* Paparan bahaya fisik pada pembangkit dan jaringan (rekomendasi 46). Data: scripts/pipa/informasi/rek_sistem.mjs. */
+const R46 = "informasi/rek-46-bahaya.json";
+const SISTEM = { Jamali: n("Jamali", "Java-Madura-Bali", "爪哇、马都拉、巴厘"), Sumatera: n("Sumatera", "Sumatra", "苏门答腊"), "Sistem Kalimantan": n("Sistem Kalimantan", "Kalimantan system", "加里曼丹系统"), Sulbagut: n("Sulbagut", "North Sulawesi", "苏拉威西北部"), Sulbagsel: n("Sulbagsel", "South Sulawesi", "苏拉威西南部") };
+const prov46 = (p) => Object.values(PROV).find((v) => v.toUpperCase() === p) ?? p;
+const tabel46 = (d, kunci, judul, urut) => {
+  const kolom = kunci.map((k, i) => ({ k, judul: judul[i], d: 2 }));
+  const baris = d[R46].provinsi.map((r) => ({ label: prov46(r.provinsi), ...Object.fromEntries(kunci.map((k) => [k, r[k]])) }));
+  return { baris: turun(baris, (r) => r[urut]), kolom };
+};
+const ASET = (awal) => [n(`${awal[0]} pembangkit`, `${awal[1]} plants`, `电厂${awal[2]}`), n(`${awal[0]} gardu`, `${awal[1]} substations`, `变电站${awal[2]}`), n(`${awal[0]} transmisi`, `${awal[1]} lines`, `输电线${awal[2]}`)];
+
+Object.assign(hitung, {
+  "rk46-banjir-longsor": (d) => {
+    const h = tabel46(d, ["flood_gen_risk", "flood_subs_risk", "flood_trans_risk", "landslides_gen_risk", "landslides_subs_risk", "landslides_trans_risk"], [...ASET(["Banjir", "Flood,", "洪水"]), ...ASET(["Longsor", "Landslide,", "滑坡"])], "flood_gen_risk");
+    return { ...h, ringkas: { nilai: h.baris.filter((r) => r.flood_trans_risk > 0.5).length } };
+  },
+  "rk46-rob": (d) => {
+    const h = tabel46(d, ["slr_gen_risk", "slr_subs_risk", "slr_trans_risk"], ASET(["Tergenang", "Inundated", "淹没占比"]), "slr_gen_risk");
+    return { ...h, ringkas: { nilai: h.baris.filter((r) => r.slr_gen_risk + r.slr_subs_risk + r.slr_trans_risk > 0).length } };
+  },
+  "rk46-cadangan": (d) => {
+    const kolom = [["dasar", n("Cadangan rencana, %", "Planned reserve, %", "规划备用率 %")], ["guncangan", n("Terkena guncangan, %", "With shocks, %", "计入冲击 %")], ["gabungan", n("Gabungan, %", "Combined, %", "叠加情景 %")], ["hilang", n("Hilang karena guncangan, MW", "Lost to shocks, MW", "冲击损失 MW")]].map(([k, judul]) => ({ k, judul, d: k === "hilang" ? 0 : 1 }));
+    const baris = d[R46].sistem.map((r) => ({ label: SISTEM[r.sistem], dasar: r.cadangan_dasar_pct, guncangan: r.cadangan_guncangan_pct, gabungan: r.cadangan_gabungan_pct, hilang: r.kehilangan_guncangan_mw }));
+    const u = turun(baris, (r) => r.dasar - r.gabungan)[0];
+    return { baris, kolom, ringkas: { nilai: Math.round((u.dasar - u.gabungan) * 10) / 10, nama: u.label } };
+  },
+});

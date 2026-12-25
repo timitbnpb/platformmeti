@@ -39,7 +39,7 @@ Jangan menyentuh berkas bersama. Sesudah semua pembuat kartu selesai, penggabung
 | sebar | `{label, x, y}` | `sumbu:{x,y}`, `sorot?`, `median?` |
 | panas | `{label, kolom, v}` | |
 | dumbbell | `{label, a, b}` | `kepA`, `kepB` |
-| tabel | `{label, <k>...}` | `kolom:[{k,judul,d?}]` (kolom pertama = batang mini) |
+| tabel | `{label, <k>...}` | `kolom:[{k,judul,d?}]` (kolom pertama = batang mini; `mini:false` bila bukan besaran sebanding: tanpa batang dan tanpa kalimat terbesar/terkecil) |
 
 Bentuk gaya kajian strategi (`public/inti/analisis_konsultan.js`, KEPUTUSAN-METI E-35; dimuat hanya saat dipakai). Pilih menurut pesan, bukan menurut rupa:
 

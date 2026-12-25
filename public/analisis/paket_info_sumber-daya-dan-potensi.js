@@ -305,3 +305,51 @@ export const hitung = {
     return { baris, ringkas: { nilai: d[EMBER].fk.find((r) => r.iso === "IDN").Solar, nama: NEGARA.IDN } };
   },
 };
+
+/* Kartu rekomendasi 38 dan 49 (data dari scripts/pipa/informasi/rek_teknologi.mjs). */
+const rk38 = (d) => d["informasi/rek-38-biomassa.json"].baris;
+hitung["rk38-pasokan-biomassa"] = (d) => {
+  const a = rk38(d), v = (nama, periode) => a.find((r) => r.nama === nama && r.periode.startsWith(periode)).nilai;
+  const baris = [
+    { label: n("2025 pasokan", "2025 supply", "2025年供应"), v: v("Pasokan biomassa PLN Group", "2025") },
+    { label: n("2026 serapan", "2026 uptake", "2026年消纳"), v: v("Biomassa terpakai", "2026") },
+    { label: n("2027 target", "2027 target", "2027年目标"), v: v("Target pasokan", "2027") },
+    { label: n("Jangka panjang, minimal", "Long term, at least", "长期目标下限"), v: v("Target jangka panjang (bawah)", "tanpa") },
+  ];
+  return { baris, ringkas: { nilai: baris[2].v } };
+};
+hitung["rk38-aturan-pemasok"] = (d) => {
+  const k = rk38(d).find((r) => r.jenis === "harga").nilai;
+  const baris = [
+    [2, n("Bahan: pelet, serbuk, serpihan kayu, cangkang, sekam, limbah kehutanan, pertanian, jumputan padat", "Feedstock: pellets, sawdust, wood chips, shells, husks, forestry and farm residues, refuse-derived fuel", "原料：颗粒、锯末、木片、果壳、稻壳、林业和农业废弃物、垃圾衍生燃料")],
+    [3, n("Keberlanjutan: ikuti aturan pertanian, lingkungan, kehutanan", "Sustainability: follow agriculture, environment and forestry rules", "可持续性：遵守农业、环境和林业法规")],
+    [4, n("Mutu: berpedoman pada SNI; bila SNI kosong, standar Ditjen EBTKE", "Quality: follow the national standard (SNI), or the directorate general's standard if none", "质量：遵循国家标准SNI，无则采用总司标准")],
+    [15, n("Cara masuk: pengadaan oleh pelaksana cofiring, lalu kontrak penyediaan", "Entry: procurement by the co-firing operator, then a supply contract", "进入方式：混燃实施方采购，再签供应合同")],
+    [19, n("Harga patokan tertinggi: harga batu bara x koefisien x koreksi nilai kalor", "Ceiling price: coal price x coefficient x calorific correction", "最高限价：煤价乘系数乘热值修正")],
+    [24, n("Kemitraan bersama BUMDes, BUMD, UMKM, koperasi masuk kriteria penghargaan", "Partnering with village or regional enterprises, small firms or cooperatives counts toward an award", "与村企、地方国企、小微企业或合作社合作可计入表彰条件")],
+  ].map(([pasal, label]) => ({ label, pasal }));
+  return { baris, kolom: [{ k: "pasal", judul: n("Pasal", "Article", "条款"), mini: false }], ringkas: { nilai: k } };
+};
+const rk49 = (d, jenis) => d["informasi/rek-49-potensi.json"].baris.filter((r) => r.jenis === jenis);
+const RK49_KODE = Object.fromEntries(Object.entries(PROV).map(([k, v]) => [v, k]));
+RK49_KODE["Daerah Istimewa Yogyakarta"] = "34";
+hitung["rk49-angin-provinsi"] = (d) => {
+  const baris = turun(rk49(d, "angin_darat_provinsi").map((r) => ({ kode: RK49_KODE[r.provinsi], label: r.provinsi, v: r.teknis_twh })));
+  return { baris, ringkas: { nilai: baris[0].v, nama: baris[0].label } };
+};
+hitung["rk49-angin-lahan-terbuka"] = (d) => {
+  const NAMA = { Sumatera: n("Sumatera", "Sumatra", "苏门答腊"), "Jawa + Bali": n("Jawa, Bali", "Java and Bali", "爪哇和巴厘"), Kalimantan: n("Kalimantan", "Kalimantan", "加里曼丹"), Sulawesi: n("Sulawesi", "Sulawesi", "苏拉威西"), "Nusa Tenggara, Maluku, Papua": n("Nusa Tenggara, Maluku, Papua", "Nusa Tenggara, Maluku, Papua", "努沙登加拉、马鲁古、巴布亚") };
+  const a = rk49(d, "angin_darat_pulau");
+  const baris = turun(a.filter((r) => NAMA[r.wilayah]).map((r) => ({ label: NAMA[r.wilayah], a: r.semua_lahan_twh, b: r.hanya_lahan_terbuka_twh })), (r) => r.a);
+  return { baris, kepA: n("Semua lahan", "All land", "全部土地"), kepB: n("Hanya lahan terbuka", "Open land only", "仅空地"), ringkas: { nilai: a.find((r) => r.wilayah === "Indonesia").hanya_lahan_terbuka_twh } };
+};
+const RK49_SKENARIO = [
+  n("Tanpa hutan alam, lindung", "No natural forest or protected areas", "排除天然林与保护区"),
+  n("Juga tanpa kebun kayu, tani", "Also no plantations or farmland", "再排除人工林与农地"),
+  n("Skenario 2, tanpa permukiman", "Scenario 2 without settlements", "情景2再排除居住区"),
+  n("Skenario 2, tanpa semak kering", "Scenario 2 without dry shrub", "情景2再排除干灌丛"),
+];
+hitung["rk49-surya-pengecualian"] = (d) => {
+  const baris = rk49(d, "surya_nasional_iesr").map((r) => ({ label: RK49_SKENARIO[r.skenario - 1], v: r.gwp }));
+  return { baris, ringkas: { nilai: Math.min(...baris.map((r) => r.v)) } };
+};

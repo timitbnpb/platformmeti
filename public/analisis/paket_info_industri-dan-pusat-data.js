@@ -79,3 +79,32 @@ export const hitung = {
     return { baris: [{ label: "2014", v: p["2014"] }, { label: "2023", v: p["2023"] }, { label: n("2028 batas bawah", "2028 low", "2028年下限"), v: p.rendah2028 }, { label: n("2028 batas atas", "2028 high", "2028年上限"), v: p.tinggi2028 }], ringkas: { nilai: p["2023"] } };
   },
 };
+
+/* Kartu rekomendasi 42 dan 44 (data dari scripts/pipa/informasi/rek_teknologi.mjs). */
+const rk42 = (d, jenis) => d["informasi/rek-42-permintaan.json"].baris.filter((r) => r.jenis === jenis);
+hitung["rk42-mobil-listrik"] = (d) => {
+  const a = rk42(d, "kendaraan_listrik"), v = (butir, t) => a.find((r) => r.butir === butir && r.tahun === t)?.nilai ?? null;
+  const baris = [...new Set(a.map((r) => r.tahun))].toSorted().map((t) => ({ label: String(t), mobil: v("proyeksi mobil listrik", t), spklu: v("kebutuhan SPKLU", t) }));
+  return { baris, seri: [{ k: "mobil", nama: n("Mobil listrik", "Electric cars", "电动汽车") }, { k: "spklu", nama: n("SPKLU", "Public charging stations", "公共充电站") }], skalaSendiri: true, ringkas: { nilai: baris.at(-1).mobil } };
+};
+hitung["rk42-beban-puncak"] = (d) => {
+  const NAMA = { "AC rumah tangga": n("Pendingin ruangan rumah tangga", "Household air conditioning", "家庭空调"), "sektor komersial": n("Sektor komersial", "Commercial sector", "商业部门"), "sektor industri": n("Sektor industri", "Industry", "工业部门") };
+  const baris = turun(rk42(d, "beban_puncak_per_pemakaian").map((r) => ({ label: NAMA[r.butir], v: r.nilai, k: r.butir })));
+  return { baris, ringkas: { nilai: baris.find((r) => r.k === "AC rumah tangga").v } };
+};
+const rk44 = (d, jenis) => d["informasi/rek-44-panas.json"].baris.filter((r) => r.jenis === jenis);
+hitung["rk44-energi-baja"] = (d) => {
+  const NAMA = [[/BOF/, n("Tanur tiup, konverter oksigen (BF-BOF)", "Blast furnace and oxygen converter (BF-BOF)", "高炉转炉（BF-BOF）")], [/^EAF/, n("Tungku listrik besi tua (EAF)", "Electric arc furnace with scrap", "废钢电弧炉")], [/^DRI/, n("Reduksi langsung, tungku listrik (DRI-EAF)", "Direct reduction and electric furnace (DRI-EAF)", "直接还原加电炉")], [/^pengerolan/, n("Pengerolan", "Rolling", "轧制")]];
+  const nama = (b) => NAMA.find(([re]) => re.test(b))?.[1];
+  const a = rk44(d, "intensitas_energi");
+  return { baris: turun(a.filter((r) => nama(r.butir)).map((r) => ({ label: nama(r.butir), v: r.nilai }))), ringkas: { nilai: a.find((r) => r.butir === "rata-rata tertimbang").nilai } };
+};
+hitung["rk44-suhu-proses"] = (d) => {
+  const NAMA = {
+    semen: n("Semen: limbah, biomassa, hidrogen, klinker lebih rendah, CCS", "Cement: waste, biomass, hydrogen, less clinker, CCS", "水泥：废弃物、生物质、氢、降低熟料、CCS"),
+    amonia: n("Amonia: hidrogen elektrolisis", "Ammonia: electrolytic hydrogen", "合成氨：电解氢"),
+    tekstil: n("Tekstil: ketel listrik, pompa panas, surya termal", "Textiles: electric boilers, heat pumps, solar thermal", "纺织：电锅炉、热泵、太阳能热"),
+  };
+  const baris = turun(rk44(d, "pita_suhu").map((r) => ({ label: NAMA[r.subsektor], v: r.nilai ?? +r.teks.match(/\d+$/)[0] })));
+  return { baris, ringkas: { nilai: baris[0].v } };
+};
