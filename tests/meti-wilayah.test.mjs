@@ -105,6 +105,9 @@ test("non-admin 403 di rute admin", async () => {
 test("admin menyetujui tiap tahap berurutan; lompat tahap ditolak; jejak tercatat", async () => {
   const tahap = (ke, x = {}) => panggil(`/api/admin/meti-wilayah/ajuan/${ID.ajuan}/tahap`, "POST", "admin", { ke, ...x });
   assert.equal((await tahap("sk_terbit")).status, 409);
+  assert.equal((await tahap("ditinjau")).status, 409); // syarat belum lengkap (0085)
+  for (const kode of ["anggota", "cakupan", "ketua", "sekretaris", "bendahara"])
+    assert.equal((await panggil(`/api/admin/meti-wilayah/ajuan/${ID.ajuan}/syarat`, "POST", "admin", { kode, status: "terpenuhi" })).status, 200);
   assert.equal((await tahap("ditinjau")).status, 200);
   assert.equal((await E.DB.prepare("SELECT status FROM meti_wilayah WHERE kode_prov = '14'").first()).status, "rencana");
   assert.equal((await tahap("ditinjau")).status, 409);

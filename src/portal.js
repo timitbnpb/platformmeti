@@ -173,10 +173,10 @@ export const rute = {
     if (!["klaim", "ajuan", "wilayah", "orang"].includes(p.params.tipe) || !RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
     const b = await bacaBody(req, 2048);
     const catatan = teks(b.catatan, 500);
-    const cabut = b.aksi === "cabut" && p.params.tipe === "orang";
+    const cabut = b.aksi === "cabut" && ["orang", "wilayah"].includes(p.params.tipe);
     if (!(cabut || ["setuju", "tolak"].includes(b.aksi)) || ((b.aksi === "tolak" || cabut) && !catatan)) return gagal("masukan_salah", 422);
     if (cabut) {
-      const c = await hak.orangCabut(env, akun, p.params.id, catatan);
+      const c = p.params.tipe === "wilayah" ? await hak.wilayahAjuanTarik(env, akun, p.params.id, catatan, { pusat: true }) : await hak.orangCabut(env, akun, p.params.id, catatan);
       return !c ? NONAKTIF() : c.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
     }
     const r = await hak.orgPutus(env, akun, p.params.tipe, p.params.id, b.aksi, catatan);

@@ -1,0 +1,86 @@
+/* Uang proyek (Modul B): kartu uang di profil proyek, subtab Biaya per MW dan Tangga harga di /investasi, proyek serupa di lembar investasi.
+   Warna hanya token tema.css; seri grafik lewat kelas warna + currentColor. */
+.up-ubin{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+.up-ub{display:grid;gap:8px;align-content:start;min-width:0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper)}
+.up-ub-kosong{background:var(--surface)}
+.up-ub-l{display:flex;align-items:center;gap:8px;margin:0;font:600 var(--t-label)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.up-ub-l .jm-ik{flex:none;color:var(--accent)}
+.up-ub-n{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0;color:var(--head)}
+.up-ub-n b{font:700 var(--t-h3)/var(--lh-judul) var(--display);font-variant-numeric:tabular-nums}
+.up-ub-ket{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.up-ub-cat{margin:0;font:400 var(--t-kecil)/var(--lh-isi) var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.up-ub-awas{display:flex;gap:6px;align-items:flex-start;color:var(--warn)}
+.up-ub-awas .jm-ik{flex:none;margin-top:2px}
+.up-ub-tak{margin:0;font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.up-isi{display:inline-flex;align-items:center;gap:6px;min-height:32px;justify-self:start;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--accent)}
+.up-isi .jm-ik{flex:none}
+.up-hampa{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0;padding:12px 14px;border-radius:var(--r-sm);background:var(--surface);color:var(--ink2);font:400 var(--t-body)/var(--lh-isi) var(--font)}
+.up-hampa .jm-ik{flex:none}
+.up-pn,.up-lain ul,.up-dn,.up-sr{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.up-pn li,.up-lain li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink);overflow-wrap:anywhere}
+.up-pn small,.up-lain small,.up-dn small{flex-basis:100%;color:var(--ink2)}
+.up-lain{display:grid;gap:8px;margin-top:12px;padding:14px 16px;border:1px dashed var(--line);border-radius:var(--r-sm)}
+.up-dn{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:10px 16px}
+.up-dn li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.up-dn a{font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+#pjUang[hidden]{display:none}
+
+/* alat saring */
+.up-alat{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.up-mw{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper);font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.up-mw input{width:84px;min-height:32px;border:0;background:transparent;color:var(--ink);font:600 var(--t-body)/1 var(--font);text-align:right}
+.up-awas{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border-radius:var(--r-sm);background:var(--surface);color:var(--ink);font:400 var(--t-kecil)/var(--lh-isi) var(--font)}
+.up-awas .jm-ik{flex:none;color:var(--warn)}
+
+/* grafik titik biaya per MW */
+.up-bagan-w{display:grid;gap:10px}
+.up-bagan-hp{display:none}
+.up-pita{fill:var(--data3);opacity:.22}
+.up-tengah{stroke:var(--head);stroke-width:2}
+.ih-svg .up-tengah-l{fill:var(--head);font-weight:700}
+.up-ttk circle{fill:var(--accent);stroke:var(--paper);stroke-width:1.5;transition:r .12s}
+.up-ttk-periksa circle{fill:var(--paper);stroke:var(--warn);stroke-width:2.5}
+.up-ttk-sorot circle{fill:var(--warn);stroke:var(--head);stroke-width:2.5}
+.up-ttk:focus-visible{outline:none}
+.up-ttk:focus-visible circle,.up-ttk.ih-on circle{stroke:var(--head);stroke-width:3}
+.up-lg-ttk{color:var(--accent);border-radius:50%}
+.up-lg-periksa{color:var(--paper);border-radius:50%;outline:2.5px solid var(--warn);outline-offset:-2.5px}
+.up-lg-pita{color:var(--data3);opacity:.45}
+.up-lg-tengah{color:var(--head);width:3px}
+.up-baris-sorot td{background:var(--surface);font-weight:600}
+.up-sorot{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 12px;padding:10px 14px;border-radius:var(--r-sm);background:var(--surface);font:400 var(--t-body)/var(--lh-isi) var(--font)}
+
+/* tangga harga */
+.up-tg,.up-tg ul{display:grid;margin:0;padding:0;list-style:none}
+.up-tg{gap:18px}
+.up-tg-g{display:grid;gap:10px}
+.up-tg-j{display:flex;align-items:center;gap:8px;margin:0;font:700 var(--t-label)/var(--lh-rapat) var(--font);color:var(--head)}
+.up-tg ul{gap:8px}
+.up-tg-b{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) minmax(150px,auto);gap:8px 16px;align-items:center;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper)}
+.up-tg-n{display:grid;gap:4px;min-width:0;font:400 var(--t-body)/var(--lh-rapat) var(--font);overflow-wrap:anywhere}
+.up-tg-n a{color:var(--head)}
+.up-tg-n small{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.up-tg-n .up-tg-ket{display:block}
+.up-tg-bt{height:18px;border-radius:4px;background:var(--surface);overflow:hidden}
+.up-tg-bt i{display:block;height:100%;width:0;border-radius:4px;background:currentColor}
+.up-tg-v{display:flex;align-items:center;justify-content:flex-end;gap:8px;font:400 var(--t-body)/var(--lh-rapat) var(--font);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--head)}
+.up-tg-kosong{margin:0;padding:10px 14px;border:1px dashed var(--line);border-radius:var(--r-sm);color:var(--ink2);font:400 var(--t-kecil)/var(--lh-isi) var(--font)}
+
+/* proyek serupa dan bukti pendana di lembar investasi */
+.up-sr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper);font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.up-sr a{font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head);overflow-wrap:anywhere}
+.up-sr small{color:var(--ink2)}
+.up-sr-v{display:grid;gap:2px;justify-items:end;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.up-bukti{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.up-bukti a{color:var(--accent);font-weight:600}
+
+@media (max-width:767px){
+  .up-bagan-w{display:none}
+  .up-bagan-hp{display:block}
+  .up-tg-b{grid-template-columns:minmax(0,1fr)}
+  .up-tg-v{justify-content:space-between}
+  .up-alat{width:100%}
+  .up-sr li{grid-template-columns:minmax(0,1fr)}
+  .up-sr-v{justify-items:start;text-align:left}
+}
+.up-sr-isi{display:grid;gap:10px}

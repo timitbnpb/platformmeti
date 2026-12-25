@@ -23,6 +23,18 @@ test("tiap rujukan skrip, gaya, preload, dan kamus di HTML ada berkasnya dan ber
     for (const x of u) { assert.ok(existsSync(join(dir, x)), `${f}: ${x}`); if (!/^\/(vendor|data)\//.test(x)) assert.match(x, /^\/a\//, `${f}: ${x} tidak bersidik`); }
   }
 });
+test("kamus modul yang dimuat saat dibuka: berkasnya ada, bersidik, dan tidak mengulang kamus halamannya", () => {
+  const s = readFileSync(join(dir, "admin.html"), "utf8"), baca = (n) => JSON.parse(s.match(new RegExp(`${n}="([^"]+)"`))[1].replaceAll("&quot;", '"')), json = (u) => JSON.parse(readFileSync(join(dir, u), "utf8"));
+  const malas = baca("data-kamus-malas"), hal = Object.assign({}, ...baca("data-kamus").id.map(json));
+  // tiap modul malas membawa satu kunci penanda miliknya: kamusnya memang berisi teks modul itu
+  const PENANDA = { "/admin_iklan.js": "aik.b.letak", "/admin_isian.js": "is.o.status.konstruksi", "/admin_impor_chat.js": "is.o.status.konstruksi", "/admin_unit.js": "uad.b.pimpinan", "/admin_acara.js": "aac.muat_ket", "/admin_anggota_muat.js": "akg.m.peta", "/admin_anggota_kelola.js": "akg.c.j", "/admin_iuran_tagihan.js": "itg.buat", "/admin_mitra_pengurus.js": "amf.j", "/admin_pengetahuan_mitra.js": "apm.nk.izin.d", "/admin_pengurus_jabatan.js": "apj.baru_d", "/admin_anggota_putusan.js": "apt.baru_d", "/admin_kotak_aman.js": "aka.buka_awas", "/persuratan.js": "pst.k.perihal", "/admin_arsip.js": "aar.bantu", "/inti/menu_ket.js": "ps.k.surya" };
+  assert.deepEqual(Object.keys(malas), Object.keys(PENANDA));
+  for (const [modul, u] of Object.entries(malas)) for (const b of ["id", "en", "zh"]) {
+    const k = json(u[b]);
+    assert.match(u[b], /^\/a\/k_/); assert.ok(k[PENANDA[modul]], u[b]);
+    assert.deepEqual(Object.keys(k).filter((x) => x in hal), []);
+  }
+});
 test("modul berstatus tunggal: i18n, kepala, dan umum hanya ada di satu keluaran", () => {
   for (const m of ["public/i18n.js", "public/inti/kepala.js", "public/inti/umum.js"]) assert.equal([...h.luaran.values()].filter((v) => v.inputs[m]).length, 1, m);
 });

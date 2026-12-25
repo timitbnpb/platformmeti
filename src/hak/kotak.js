@@ -23,6 +23,10 @@ const KOTAK = {
   pokja: "SELECT a.pokja_id || ':' || a.akun_id AS id, k.nama AS judul, NULL AS ref, p.nama AS sub, a.dibuat, a.status FROM pokja_anggota a JOIN pokja p ON p.id = a.pokja_id JOIN akun k ON k.id = a.akun_id WHERE a.status = 'minta'",
   sertifikat: "SELECT CAST(s.id AS TEXT) AS id, s.nama AS judul, NULL AS ref, a.nama AS sub, s.dibuat, s.status FROM dir_sertifikat s JOIN akun a ON a.id = s.akun_id WHERE s.status = 'belum'",
   saran: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, topik AS sub, dibuat, status FROM saran WHERE status = 'baru'",
+  isian: "SELECT CAST(id AS TEXT) AS id, substr(COALESCE(isi ->> '$.nama', isi ->> '$.judul', sasaran, jenis), 1, 120) AS judul, CASE WHEN jenis IN ('proyek','organisasi','regulasi') THEN jenis || ':' || sasaran END AS ref, jenis AS sub, dibuat, status FROM isian WHERE status = 'menunggu'",
+  minat_sponsor: "SELECT CAST(id AS TEXT) AS id, lembaga AS judul, NULL AS ref, bentuk AS sub, dibuat, status FROM sponsor_minat WHERE status = 'baru'",
+  // 0090 (K-11): permintaan kerja sama yang lewat batas jawab dan belum dijawab
+  kerja_sama: "SELECT CAST(id AS TEXT) AS id, lembaga AS judul, NULL AS ref, bentuk AS sub, dibuat, status FROM mitra_masuk WHERE status IN ('baru','ditinjau') AND batas_jawab < unixepoch()",
   eventusul: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, organisasi_nama AS sub, COALESCE(dikirim_pada, diubah) AS dibuat, status FROM event_usul WHERE status = 'menunggu'",
 };
 export const KOTAK_JENIS = [...Object.keys(KOTAK), "statis"];

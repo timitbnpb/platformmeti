@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Uji e2e BROWSER (Playwright + Chromium) terhadap Worker LOKAL sungguhan: wrangler dev --local, D1 lokal dimigrasi + seed fiktif.
 // Tidak ikut `npm run uji` (node --test tidak menangkap *.spec.mjs). Jalankan: npm run uji:browser
-// Tidak menyentuh D1/R2 remote. Sandi, IP_SALT, dan TOTP_RAHASIA acak per proses, tidak dicetak, tidak ditulis ke repo.
+// Tidak menyentuh D1/R2 remote. Sandi, IP_SALT, TOTP_RAHASIA, dan KOTAK_RAHASIA acak per proses, tidak dicetak, tidak ditulis ke repo.
 import { spawn, spawnSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import { createServer } from "node:net";
@@ -52,7 +52,7 @@ for (const [benda, isi] of Object.entries(potret)) {
 }
 
 const envBerkas = join(kerja, "env");
-writeFileSync(envBerkas, `IP_SALT=${randomBytes(24).toString("hex")}\nTOTP_RAHASIA=${randomBytes(24).toString("hex")}\n`, { mode: 0o600 });
+writeFileSync(envBerkas, `IP_SALT=${randomBytes(24).toString("hex")}\nTOTP_RAHASIA=${randomBytes(24).toString("hex")}\nKOTAK_RAHASIA=${randomBytes(24).toString("hex")}\n`, { mode: 0o600 });
 const port = await bebas();
 const pekerja = spawn("npx", ["wrangler", "dev", "--local", "--port", String(port), "--persist-to", NEGARA, "--env-file", envBerkas, "--log-level", "warn"], {
   cwd: AKAR, stdio: ["ignore", "inherit", "inherit"], detached: true,

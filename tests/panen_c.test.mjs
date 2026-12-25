@@ -48,7 +48,9 @@ test('statistik_pln: kapasitas dan produksi cocok total nasional sumber', () => 
 
 test('emisi_provinsi: tidak memalsukan emisi dari mitigasi', () => {
   const j = baca('emisi_provinsi.json');
-  assert.deepEqual(j.provinsi, []);
+  // per provinsi hanya dari Climate TRACE, bertanda estimasi, dan tidak pernah memakai kolom mitigasi
+  assert.equal(j.provinsi_sumber.sifat, 'estimasi');
+  for (const p of j.provinsi) { assert.match(p.sumber_url, /climatetrace\.org/); assert.ok(!Object.keys(p).some((k) => /mitigasi/.test(k))); }
   assert.equal(j.nasional.mitigasi_ketenagalistrikan.baris.length, 5);
   assert.ok(j.meta.celah.length >= 2);
 });

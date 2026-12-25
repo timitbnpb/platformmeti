@@ -1,7 +1,7 @@
 /* /admin: tab METI Wilayah. Admin memilih status per provinsi (satu sumber), menyunting profil, dan menyetujui tiap tahap pengajuan
    (diajukan -> ditinjau -> SK terbit -> pelantikan -> berdiri) atau menolak. Hak ditegakkan di server (hak.js); jejak audit otomatis.
    INP: tombol berubah seketika; tabel digambar lewat nanti(). */
-import { t, tanggalDariUnix } from "/i18n.js";
+import { t, tanggalDariUnix, kamusMalas } from "/i18n.js";
 import { esc, api, nanti, debounce, hantuHtml, galatTeks, pesanHtml, ikon, kosongHtml } from "/inti/umum.js";
 import { cariHtml, pilihHtml, hitungHtml } from "/inti/komponen.js";
 import { kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
@@ -38,7 +38,7 @@ export async function panelMetiWilayah(el) {
     const ajuan = D.ajuan.length ? D.ajuan.map(ajuanHtml).join("") : `<div class="jm-kosong">${ikon("daftar", 32)}<p><strong>${esc(t("adm.mw.ajuan_kosong"))}</strong></p><p class="jm-bantu">${esc(t("adm.mw.ajuan_kosong_d"))}</p></div>`;
     ubinKepala(el, [{ ikon: "centang", nilai: jum("berdiri"), label: t("adm.mw.t.berdiri") }, { ikon: "daftar", nilai: D.ajuan.length, label: t("adm.mw.t.ajuan") }, { ikon: "blokir", nilai: jum("belum"), label: t("adm.mw.t.belum") }]);
     host.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("daftar", 20)}<h3>${esc(t("adm.mw.ajuan"))}</h3><span class="jm-hitung">${esc(String(D.ajuan.length))}</span></header><div class="jm-adm-isi">${ajuan}</div></section>
-      <section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("wilayah", 20)}<h3>${esc(t("adm.mw.wilayah"))}</h3>${hitungHtml({ id: "mwHitung", teks: "" })}</header>
+      <section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("wilayah", 20)}<h3>${esc(t("adm.mw.wilayah"))}</h3>${hitungHtml({ id: "mwHitung", teks: "" })}<button type="button" class="jm-tbl jm-tbl-kecil" data-muat>${ikon("unggah", 14)}<span>${esc(t("adm.mw.muat"))}</span></button></header>
         <div class="jm-adm-isi"><div class="jm-saring jm-ag-bar">${cariHtml({ id: "mwCari", label: t("adm.mw.cari") })}
           ${pilihHtml({ id: "mwSt", ikon: "status", label: t("adm.mw.f.saring"), opsi: [["", t("adm.mw.f.saring")], ...STATUS.map((v) => [v, t("mw.st." + v)])], nilai: saringSt })}</div>
         <div id="mwTabel"></div></div></section>`;
@@ -59,6 +59,15 @@ export async function panelMetiWilayah(el) {
       <td class="jm-mw-aksi" data-l="${esc(t("adm.mw.c.aksi"))}"><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="sunting" data-k="${esc(w.kode_prov)}" aria-label="${esc(t("adm.mw.sunting"))}: ${esc(nama(w.kode_prov))}" title="${esc(t("adm.mw.sunting"))}">${ikon("ubah", 16)}</button></td></tr>`).join("")}</tbody></table></div>` : kosongHtml("jm.kosong.cocok");
   }
   const cariTunda = debounce(isiWil);
+  // muat banyak baris dari berkas: pemuat JSON bersama tab Mitra, dimuat saat dipakai
+  host.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-muat]");
+    if (!b) return;
+    b.disabled = true;
+    try { const [m] = await Promise.all([import("/admin_pengetahuan_mitra.js"), kamusMalas("/admin_pengetahuan_mitra.js")]); m.bukaMuat("wilayah", muat); }
+    catch { kabar("galat", galatTeks("jaringan")); }
+    b.disabled = false;
+  });
   host.addEventListener("input", (e) => { if (e.target.id === "mwCari") { cari = e.target.value.trim(); cariTunda(); } });
   host.addEventListener("change", (e) => { if (e.target.id === "mwSt") { saringSt = e.target.value; nanti(isiWil); } });
 

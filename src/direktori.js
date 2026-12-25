@@ -4,7 +4,8 @@
 import * as hak from "./hak.js";
 import { aiJalan } from "./ai_pintu.js";
 import orangAlias from "../public/data/orang_alias.json" with { type: "json" };
-import { Galat, RE_EMAIL, acak, bacaBody, bacaPotret, cacheTepi, gagal, json, perlu } from "./util.js";
+import { Galat, RE_EMAIL, acak, bacaBody, cacheTepi, gagal, json, perlu } from "./util.js";
+import { bacaGabung } from "./isian_saji.js";
 import c_induk from "../data/contoh/induk.json" with { type: "json" };
 import c_kampus from "../data/contoh/kampus.json" with { type: "json" };
 import c_kontak from "../data/contoh/kontak.json" with { type: "json" };
@@ -330,7 +331,7 @@ async function potretBaru(req, env, ctx, p) {
   const akun = perlu(p, ANGGOTA), benda = p.params.benda;
   if (!BENDA_POTRET.includes(benda)) throw new Galat("tidak_ditemukan");
   // Lapis publik dibaca dari berkas yang terbit bersama situs, jadi selalu sama dengan halaman lain; R2 hanya cadangan dan sumber lapis anggota ke atas.
-  const lapis = LAPIS_PERAN(akun), baca = await Promise.all(lapis.map(async (l) => (l === "publik" && env.ASSETS && await bacaPotret(env, req, benda)) || (env.BERKAS ? bacaLapis(env, l, benda) : null)));
+  const lapis = LAPIS_PERAN(akun), baca = await Promise.all(lapis.map(async (l) => (l === "publik" && env.ASSETS && await bacaGabung(env, req, benda)) || (env.BERKAS ? bacaLapis(env, l, benda) : null)));
   if (benda === "orang") for (const d of baca) if (d?.baris) d.baris = alihOrang(d.baris);
   const pub = baca[0];
   if (!pub) throw new Galat("tidak_ditemukan");
@@ -345,7 +346,7 @@ async function potretBaru(req, env, ctx, p) {
 // Dasar R2 + log D1 anggota_ubah (tambah menambah, ubah menimpa kolom, hapus menyembunyikan), digabung per GET.
 // Baris dasar tanpa id diberi "b<indeks>"; indeks bergeser bila pipa potret membangun ulang (ponytail: id stabil dari pipa bila perlu).
 const JENIS_ANGGOTA = new Set(["individu", "utama", "perusahaan", "organisasi", "koperasi", "baru-registrasi"]);
-const STATUS_ANGGOTA = new Set(["aktif", "tidak-ditemukan", "nonaktif"]);
+const STATUS_ANGGOTA = new Set(["aktif", "pasif", "tidak-ditemukan", "nonaktif", "wafat"]);
 const TAHUN_IURAN = /^20(2\d|30)$/;
 const RE_ID_ANGGOTA = /^(b\d{1,6}|m_[0-9a-f]{8,12}|am_[a-z0-9]{8,16})$/;
 const TEKS = { instansi: 200, jabatan: 200, provinsi: 100, wilayah: 100 };
@@ -393,10 +394,17 @@ export function gabungAnggota(dasar, log) {
   }
   return [...baris.values()];
 }
+// Baris D1 (anggota_basis) -> bentuk yang dibaca layar: iuran objek, situs larik.
+export const bentukBasis = (r) => ({ ...r, iuran: JSON.parse(r.iuran || "{}"), situs: r.situs ? [r.situs] : [], diubah: r.diubah != null });
 const iuranNilai = (baru, lama) => { const h = { ...(lama || {}) }; for (const [th, v] of Object.entries(baru || {})) h[th] = v ? "1" : "0"; return h; };
 
 const anggotaMeti = async (req, env, ctx, p) => {
   const akun = perlu(p, ADMIN);
+  // Basis D1 menggantikan potret R2 begitu terisi (P-6).
+  if (await hak.basisAda(env)) {
+    const semua = (await hak.basisSemua(env, akun)).map(bentukBasis).filter((r) => r.tanda !== "hapus");
+    return json({ lapis: "pengurus", baris: semua, jumlah: semua.length, penyunting: true, basis: "d1" }, 200, JSON_HDR);
+  }
   const o = env.BERKAS ? await env.BERKAS.get("potret/pengurus/anggota_meti.json").catch(() => null) : null;
   if (!o) throw new Galat("tidak_ditemukan");
   const d = await o.json(), log = await hak.anggotaLog(env, akun), baris = gabungAnggota(dasarBaris(d), log ?? []);
@@ -411,7 +419,8 @@ const keadaanId = async (env, akun, id) => { // "ada" | "hapus" | null menurut l
 };
 const tulisAnggota = async (req, env, p, aksi) => {
   const akun = perlu(p, ADMIN);
-  if ((await hak.anggotaLog(env, akun)) === null) return NONAKTIF();
+  const d1 = await hak.basisAda(env);
+  if (!d1 && (await hak.anggotaLog(env, akun)) === null) return NONAKTIF();
   const id = aksi === "tambah" ? "am_" + acak(6) : p.params.id;
   if (!RE_ID_ANGGOTA.test(id)) throw new Galat("tidak_ditemukan");
   let data = null, catatan = null;
@@ -421,8 +430,12 @@ const tulisAnggota = async (req, env, p, aksi) => {
     if (aksi === "ubah" && !Object.keys(v.data).length) return json({ galat: "Masukan tidak sah.", kode: "masukan_salah", kolom: { _: "Tidak ada perubahan." } }, 422, PRIVAT);
     data = v.data; catatan = v.catatan;
   }
-  if (aksi !== "tambah" && !(await keadaanId(env, akun, id))) throw new Galat("tidak_ditemukan");
-  await hak.anggotaCatat(env, akun, { anggotaId: id, aksi, data, catatan });
+  if (aksi !== "tambah" && !(d1 ? await hak.basisAdaId(env, akun, id) : await keadaanId(env, akun, id))) throw new Galat("tidak_ditemukan");
+  if (d1) {
+    if (aksi === "hapus") data = { tanda: "hapus" };
+    else if (data.iuran) data.iuran = Object.fromEntries(Object.entries(data.iuran).map(([t, v]) => [t, v ? "1" : "0"]));
+    await hak.basisSimpan(env, akun, id, catatan ? { ...data, catatan } : data, aksi === "tambah");
+  } else await hak.anggotaCatat(env, akun, { anggotaId: id, aksi, data, catatan });
   return json({ ok: true, id }, aksi === "tambah" ? 201 : 200, PRIVAT);
 };
 

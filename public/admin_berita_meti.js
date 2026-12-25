@@ -40,6 +40,9 @@ export function panelBeritaMeti(el) {
       host.innerHTML = galatHtml(e.kode || "umum");
       return;
     }
+    /* ?ref=<ref> (dari tombol "Buat draf berita"): langsung membuka penyunting butir itu, sekali */
+    const ref = new URLSearchParams(location.search).get("ref");
+    if (ref && S.baris.some((b) => b.ref === ref) && !S.refDibuka) { S.refDibuka = true; return void bukaEditor(ref); }
     nanti(rangkaDaftar);
   }
 

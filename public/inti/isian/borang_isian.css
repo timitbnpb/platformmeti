@@ -1,0 +1,25 @@
+/* Formulir isian dari spek (borang_isian.js): galat per medan, pilihan banyak, pencari lembaga, blok sumber. Hanya token tema. */
+.is-kisi,.is-sumber .jm-form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px 20px;align-items:start;min-width:0}
+.is-kisi>*,.is-sumber .jm-form-grid>*{min-width:0}
+.is-kisi>.jm-penuh,.is-sumber .jm-form-grid>.jm-penuh{grid-column:1/-1}
+.is-kisi .jm-bantu,.is-sumber .jm-medan .jm-bantu{margin:0}
+.is-kisi textarea.jm-isian,.is-sumber textarea.jm-isian{padding:10px 12px;min-height:96px;resize:vertical}
+.is-galat{display:flex;gap:6px;margin:0;color:var(--bad);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.is-galat[hidden]{display:none}
+.is-galat::before{content:"!";flex:none;display:grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--bad);color:var(--card);font:700 var(--t-kecil)/1 var(--font)}
+.is-kisi [aria-invalid=true],.is-sumber [aria-invalid=true]{border-color:var(--bad)}
+.is-banyak,.is-sumber{min-width:0;margin:0;padding:0;border:0}
+.is-banyak legend,.is-sumber legend{padding:0;margin-bottom:8px;font:600 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink)}
+.is-banyak[aria-invalid=true] .is-cek-kisi{border-color:var(--bad)}
+.is-cek-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:0 16px;padding:4px 12px;border:1px solid var(--line-ctl);border-radius:var(--r-sm);background:var(--card)}
+.is-cek-kisi .jm-cek{align-items:center;min-height:var(--target);overflow-wrap:anywhere}
+.is-cek-kisi input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--accent)}
+.is-sumber{display:grid;gap:10px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.is-sumber legend{float:left;width:100%;margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head)}
+.is-sumber>p{clear:both;margin:0}
+.is-org{position:relative}
+.is-org-daftar{position:absolute;z-index:5;inset:calc(100% + 4px) 0 auto;max-height:280px;margin:0;padding:4px;overflow:auto;overscroll-behavior:contain;list-style:none;border:1px solid var(--line-ctl);border-radius:var(--r-sm);background:var(--card);box-shadow:var(--shadow-lg)}
+.is-org-daftar li{display:flex;align-items:center;min-height:var(--target);padding:6px 10px;border-radius:var(--r-sm);overflow-wrap:anywhere}
+.is-org-daftar [role=option]{cursor:pointer}
+.is-org-daftar [role=option]:hover,.is-org-daftar [aria-selected=true]{background:var(--soft-hijau);color:var(--head)}
+.is-org-kosong{color:var(--ink2)}

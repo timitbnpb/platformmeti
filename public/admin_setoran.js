@@ -13,7 +13,8 @@ const opsiHtml = (daftar, awalan, nilai) => daftar.map((k) => `<option value="${
 // Teks biasa (belum di-escape): siapa yang bisa melihat bila disetujui, dan provinsinya bila ada.
 const cakupan = (r) => [t("sd.bagi." + r.berbagi), PROV[r.prov]?.[0]].filter(Boolean).join(", ");
 
-export function panelSetoran(wadah) {
+/** dasar dan berkas diganti admin METI Wilayah (/api/wilayah/admin/dokumen); bawaan = rute pusat. */
+export function panelSetoran(wadah, { dasar = "/api/admin/setoran", berkas = (id) => `/api/setoran/${id}/berkas` } = {}) {
   // Pendengar dipasang di anak baru, bukan di panel bersama: buka tab berulang tidak menumpuk dialog.
   const el = document.createElement("div");
   wadah.replaceChildren(el);
@@ -26,7 +27,7 @@ export function panelSetoran(wadah) {
     host.innerHTML = hantuHtml(4);
     const urutan = (S.urutan = (S.urutan || 0) + 1);
     let d;
-    try { d = await api(`/api/admin/setoran?status=${encodeURIComponent(S.status)}&hal=${Number(S.hal)}`); } catch (e) { if (urutan === S.urutan) host.innerHTML = galatHtml(e.kode || "umum"); return; }
+    try { d = await api(`${dasar}?status=${encodeURIComponent(S.status)}&hal=${Number(S.hal)}`); } catch (e) { if (urutan === S.urutan) host.innerHTML = galatHtml(e.kode || "umum"); return; }
     if (urutan !== S.urutan) return; // balasan lama
     if (!d.baris.length && S.hal > 1) { S.hal -= 1; return muat(); } // halaman terakhir habis diputus
     S.d = d;
@@ -39,7 +40,7 @@ export function panelSetoran(wadah) {
       <td data-l="${esc(t("sd.c.judul"))}"><span class="jm-ringkas-sel"><b>${esc(r.judul)}</b><small>${esc(t("sd.jns." + r.jenis))}, ${esc(t("pj.tek." + r.topik))}, ${esc(r.penerbit)}, ${Number(r.tahun)}</small><small>${esc(cakupan(r))}</small></span></td>
       <td data-l="${esc(t("sd.c.penyetor"))}">${esc(r.penyetor)}</td><td class="jm-nowrap" data-l="${esc(t("sd.c.tanggal"))}">${esc(tanggal(tanggalDariUnix(r.dibuat)))}</td>
       <td data-l="${esc(t("sd.c.status"))}"><span class="jm-ringkas-sel"><span class="jm-pil ${esc(PIL[r.status])}">${esc(t("kr.st." + r.status))}</span>${r.alasan ? `<small>${esc(r.alasan)}</small>` : ""}</span></td>
-      <td data-l="${esc(t("sd.c.aksi"))}">${r.status === "ditarik" ? "-" : `<span class="jm-aksi"><a class="jm-tbl jm-tbl-kecil" href="/api/setoran/${Number(r.id)}/berkas" download>${ikon("unduh", 14)}<span>${esc(t("sd.unduh"))}</span></a>${r.status === "disetujui" ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-cabut="${Number(r.id)}">${ikon("silang", 14)}<span>${esc(t("sd.adm.cabut"))}</span></button>` : ""}${r.status !== "menunggu" ? "" : r.milik_sendiri ? `<small>${esc(t("sd.adm.sendiri"))}</small>` : `<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-tinjau="${Number(r.id)}">${ikon("centang", 14)}<span>${esc(t("sd.adm.tinjau"))}</span></button>`}</span>`}</td></tr>`).join("")}</tbody></table></div>
+      <td data-l="${esc(t("sd.c.aksi"))}">${r.status === "ditarik" ? "-" : `<span class="jm-aksi"><a class="jm-tbl jm-tbl-kecil" href="${esc(berkas(Number(r.id)))}" download>${ikon("unduh", 14)}<span>${esc(t("sd.unduh"))}</span></a>${r.status === "disetujui" ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-cabut="${Number(r.id)}">${ikon("silang", 14)}<span>${esc(t("sd.adm.cabut"))}</span></button>` : ""}${r.status !== "menunggu" ? "" : r.milik_sendiri ? `<small>${esc(t("sd.adm.sendiri"))}</small>` : `<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-tinjau="${Number(r.id)}">${ikon("centang", 14)}<span>${esc(t("sd.adm.tinjau"))}</span></button>`}</span>`}</td></tr>`).join("")}</tbody></table></div>
       ${paginasiHtml({ hal: S.hal, total, per, satuan: "jm.pag.u.dokumen" })}`;
   }
   function tinjau(id) {
@@ -61,7 +62,7 @@ export function panelSetoran(wadah) {
       const aksi = b.dataset.putus, alasan = $("#sdDAlasan").value.trim();
       if (aksi === "tolak" && !alasan) { $("#sdDPesan").innerHTML = pesanHtml("galat", t("sd.adm.alasan_wajib")); $("#sdDAlasan").focus(); return; }
       b.disabled = true;
-      try { await api(`/api/admin/setoran/${id}`, { metode: "POST", badan: aksi === "tolak" ? { aksi, alasan } : { aksi, judul: $("#sdDJudul").value, jenis: $("#sdDJenis").value, topik: $("#sdDTopik").value } }); d.close(); muat(); }
+      try { await api(`${dasar}/${id}`, { metode: "POST", badan: aksi === "tolak" ? { aksi, alasan } : { aksi, judul: $("#sdDJudul").value, jenis: $("#sdDJenis").value, topik: $("#sdDTopik").value } }); d.close(); muat(); }
       catch (x) { b.disabled = false; $("#sdDPesan").innerHTML = pesanHtml("galat", galatTeks(x.kode)); }
     });
     d.showModal();
@@ -71,7 +72,7 @@ export function panelSetoran(wadah) {
     if (alasan == null) return;
     if (!alasan) return alert(t("sd.adm.alasan_wajib"));
     b.disabled = true;
-    try { await api(`/api/admin/setoran/${Number(b.dataset.cabut)}`, { metode: "POST", badan: { aksi: "cabut", alasan } }); await muat(); }
+    try { await api(`${dasar}/${Number(b.dataset.cabut)}`, { metode: "POST", badan: { aksi: "cabut", alasan } }); await muat(); }
     catch (x) { b.disabled = false; alert(galatTeks(x.kode)); }
   }
   el.addEventListener("change", (e) => { if (e.target.id === "sdStatus") { S.status = e.target.value; S.hal = 1; nanti(muat); } });

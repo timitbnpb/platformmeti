@@ -7,6 +7,7 @@ import { urlAman, muat } from "/publik.js";
 import { khSisi } from "/inti/kh.js";
 import { logoLokal } from "/inti/nama_media.js";
 import { pasangDiskusi } from "/inti/diskusi.js";
+import { muatBaca, jumlahBaca, dibacaHtml, segarkanBaca, terpopuler, catatBaca, muatIklan, iklanHtml, pantauTayang, pasangPopup, pasangBuletin } from "/siaran_tambah.js";
 import { muatSiaran, sampulHtml, jenisHtml, judulKartu, urlRinci, atrTaut, topikLabel, pasangGalatFoto, urlFoto } from "/siaran_umum.js";
 
 const id = decodeURIComponent(location.pathname.split("/").filter(Boolean)[1] || "");
@@ -29,19 +30,24 @@ const chips = (r, orgNama) => [
   ...(r.org_ids || []).filter((o) => orgNama.has(o)).map((o) => `<a class="sp-chip" href="/o/${encodeURIComponent(o)}">${esc(orgNama.get(o))}</a>`),
 ].join("");
 
-function barisKecil(r, foto) {
-  return `<li class="sp-mini" data-sp-id="${esc(r.id)}"><a href="${esc(urlRinci(r))}"${atrTaut(r)}>${sampulHtml(r, foto, "sp-mini-foto")}<span><b>${esc(judulKartu(r))}</b><time datetime="${esc(r.tanggal)}">${esc(tanggal(r.tanggal))}</time></span></a></li>`;
+function barisKecil(r, foto, dibaca = false) {
+  return `<li class="sp-mini" data-sp-id="${esc(r.id)}"><a href="${esc(urlRinci(r))}"${atrTaut(r)}>${sampulHtml(r, foto, "sp-mini-foto")}<span><b>${esc(judulKartu(r))}</b><time datetime="${esc(r.tanggal)}">${esc(tanggal(r.tanggal))}</time>${dibaca ? dibacaHtml(r.id) : ""}</span></a></li>`;
 }
+const miniDibacaHtml = (r, foto) => barisKecil(r, foto, true);
+// bagian buletin dibuat sekali dan dipasang ulang tiap artikel digambar, supaya isiannya tidak hilang
+const BULETIN = Object.assign(document.createElement("section"), { className: "sp-buletin", hidden: true });
+let IK = { samping: [], popup: [] };
 function gambar(r, D, orgNama) {
   const j = judulKartu(r), href = urlRinci(r);
   document.title = `${j} | ${t("jm.merek")}`;
   document.getElementById("judul").textContent = j;
-  document.getElementById("meta").innerHTML = `${jenisHtml(r)}<time datetime="${esc(r.tanggal)}">${esc(tanggal(r.tanggal, { gaya: "panjang" }))}</time>${r.kota ? `<span>${esc(r.kota)}</span>` : ""}`;
+  document.getElementById("meta").innerHTML = `${jenisHtml(r)}<time datetime="${esc(r.tanggal)}">${esc(tanggal(r.tanggal, { gaya: "panjang" }))}</time>${r.kota ? `<span>${esc(r.kota)}</span>` : ""}${dibacaHtml(r.id, true)}`;
   const penulis = r.penulis ? `<p class="sp-penulis">${ikon("orang", 16)}<span>${esc(t("sp.penulis"))}: <b>${esc(r.penulis)}</b></span></p>` : "";
-  const u = urlAman(r.url_sumber);
+  const u = urlAman(r.url_sumber), populer = terpopuler(D.baris, r.id);
   document.getElementById("artikel").innerHTML = `${isiArtikel(r)}
 <div class="sp-bawah">${penulis}<div class="sp-bagi">${sumberHtml(`${esc(t("sp.sumber_rinci"))} ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(r.media)}</a>` : esc(r.media)}, ${esc(tanggal(D.dibangun))}.`)}</div></div>
 ${chips(r, orgNama) ? `<div class="sp-chips" aria-label="${esc(t("sp.topik"))}">${chips(r, orgNama)}</div>` : ""}`;
+  document.getElementById("artikel").append(BULETIN);
   const media = r.jenis === "liputan_media";
   khSisi(".sp-rkh", {
     gambar: { src: urlFoto(r, D.foto), alt: j, logo: media ? logoLokal(r.url_sumber || r.media) : "/img/logo-meti-tanda.png", judul: media ? r.media : t("jm.merek") },
@@ -53,6 +59,8 @@ ${chips(r, orgNama) ? `<div class="sp-chips" aria-label="${esc(t("sp.topik"))}">
   const info = [["sp.jenis_l", t("sp.jenis." + r.jenis)], ["sp.tanggal", tanggal(r.tanggal, { gaya: "panjang" })], ["sp.kota", r.kota], ["sp.media", r.jenis === "liputan_media" ? r.media : ""], ["sp.penulis", r.penulis]].filter((x) => x[1]);
   document.getElementById("samping").innerHTML = `
 <section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("berita", 18)}${esc(t("sp.terbaru"))}</h2></div></header><div class="jm-ex-bd"><ul class="sp-minis">${terbaru.map((x) => barisKecil(x, D.foto)).join("")}</ul></div></section>
+${populer.length ? `<section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("bintang", 18)}<span data-i18n="sp.populer">${esc(t("sp.populer"))}</span></h2></div></header><div class="jm-ex-bd"><ul class="sp-minis">${populer.map((x) => miniDibacaHtml(x, D.foto)).join("")}</ul></div></section>` : ""}
+${IK.samping.slice(0, 2).map((x) => iklanHtml(x)).join("")}
 ${terkait.length ? `<section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("tautan", 18)}${esc(t("sp.terkait"))}</h2></div></header><div class="jm-ex-bd"><ul class="sp-minis">${terkait.map((x) => barisKecil(x, D.foto)).join("")}</ul></div></section>` : ""}
 <section class="jm-ex sp-panel"><header class="jm-ex-hd"><div class="jm-ex-teks"><h2 class="jm-ex-j">${ikon("info", 18)}${esc(t("sp.info"))}</h2></div></header><div class="jm-ex-bd"><dl class="sp-info">${info.map(([k, v]) => `<dt>${esc(t(k))}</dt><dd>${esc(v)}</dd>`).join("")}</dl>${u ? `<a class="sp-asli" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}${esc(t("sp.tautan_sumber"))}</a>` : ""}<a class="sp-asli" href="/siaran-pers?jenis=${r.jenis}">${ikon("panah-kiri", 16)}${esc(t("sp.kembali"))}</a></div></section>`;
   // panel diskusi di luar #artikel supaya tidak terpasang ulang saat halaman digambar ulang
@@ -60,13 +68,15 @@ ${terkait.length ? `<section class="jm-ex sp-panel"><header class="jm-ex-hd"><di
     document.getElementById("artikel").insertAdjacentHTML("afterend", `<section id="diskusi" aria-label="${esc(t("ds.diskusi"))}"><h2 class="sp-sub">${ikon("diskusi", 18)}${esc(t("ds.diskusi"))}</h2><div></div></section>`);
     pasangDiskusi(document.querySelector("#diskusi > div"), { jenis: "siaran", id: r.id, judul: j, url: href });
   }
+  pantauTayang(document.getElementById("samping"));
   terkaitHtml("siaran", r.id).then((h) => { document.getElementById("terkait")?.remove(); if (h) document.getElementById("artikel")?.insertAdjacentHTML("beforeend", h); });
 }
 
 (async () => {
   await mulaiHalaman();
+  // jumlah dibaca dan iklan ditunggu bersama data supaya panelnya tidak menyisip sesudah halaman tampil (keduanya tidak pernah gagal)
   let D;
-  try { D = await muatSiaran(); } catch { D = null; }
+  [D, IK] = await Promise.all([muatSiaran().catch(() => null), muatIklan(), muatBaca()]);
   const r = D && D.baris.find((x) => x.id === id);
   if (!r) {
     document.getElementById("judul").textContent = t("sp.tidak_ada");
@@ -78,5 +88,9 @@ ${terkait.length ? `<section class="jm-ex sp-panel"><header class="jm-ex-hd"><di
   pasangGalatFoto();
   const orgNama = new Map();
   gambar(r, D, orgNama);
+  catatBaca(r.id);
+  pasangBuletin(BULETIN);
+  pasangPopup(IK.popup);
+  document.addEventListener("jm:bahasa", () => segarkanBaca());
   if ((r.org_ids || []).length) muat("organisasi?ringkas").then((o) => { for (const x of o.baris) if (r.org_ids.includes(x.id)) orgNama.set(x.id, x.singkatan || x.nama); gambar(r, D, orgNama); }).catch(() => {});
 })();

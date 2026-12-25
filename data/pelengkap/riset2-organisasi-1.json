@@ -1,0 +1,2895 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "p_27ae5a4203",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec.mpi@medcoenergi.com"
+     ],
+     "telepon": [
+      "+62212995330"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://medcopower.co.id/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_bdd0f2d140",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corpsec@baritorenewables.co.id"
+     ],
+     "telepon": [
+      "+62215306711"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.baritorenewables.co.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "pm_1c66exc8e3f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@archimining.com"
+     ],
+     "telepon": [
+      "+62215761719"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. H. R. Rasuna Said Kav. B/4, RT 003, RW 07, Setiabudi, South Jakarta, DKI Jakarta 12910, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://archiindonesia.com/",
+    "lokasi": "https://archiindonesia.com/contact-us/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "pm_96562xbec1f",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+624113000103"
+     ]
+    },
+    "lokasi": {
+     "kota": "Makassar",
+     "provinsi": "Sulawesi Selatan",
+     "alamat": "Gedung Wisma Kalla, Jl. Dr Sam Ratulangi No. 8, Makassar, Sulawesi Selatan"
+    }
+   },
+   "sumber": {
+    "kontak": "https://kalla.co.id/contact",
+    "lokasi": "https://kalla.co.id/contact"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "pm_f8479x13a71",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@soma-inc.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Centennial Tower, 39th floor Unit F-G, Jl. Jenderal Gatot Subroto No. 24-25, Jakarta 12930, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.soma-inc.com/",
+    "lokasi": "https://www.soma-inc.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_0ed65b38b8",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corporate.communication@denera.co.id"
+     ],
+     "telepon": [
+      "+622150822026"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "lat": -6.21289,
+     "lng": 106.83745,
+     "presisi": "kota",
+     "alamat": "Graha CIMB Niaga, Lt. 5, Jl. Jend. Sudirman Kav. 58, Jakarta Selatan 12190"
+    }
+   },
+   "sumber": {
+    "kontak": "https://denera.co.id/kontak",
+    "lokasi": "https://denera.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "pm_2bf70x9366e",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62264201972"
+     ]
+    },
+    "lokasi": {
+     "kota": "Purwakarta",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jl. Lurah Kawi No. 1 Jatiluhur, Kab. Purwakarta, Jawa Barat"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.jasatirta2.co.id/",
+    "lokasi": "https://www.jasatirta2.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "in_0552b8f6a9",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+63277306300"
+     ]
+    },
+    "lokasi": {
+     "kota": "Makati (Filipina)",
+     "alamat": "35F Ayala Triangle Gardens Tower 2, Paseo de Roxas cor. Makati Avenue, Makati 1226 Philippines"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.acenrenewables.com",
+    "lokasi": "https://www.acenrenewables.com"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "in_9d25098c0a",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "cs@egco.com",
+      "ir@egco.com"
+     ],
+     "telepon": [
+      "+6629985000"
+     ]
+    },
+    "lokasi": {
+     "kota": "Bangkok (Thailand)",
+     "alamat": "EGCO Tower, 14 th , 15 th Floor, 222, Vibhavadi Rangsit Rd., Tungsonghong, Laksi, Bangkok 10210"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.egco.com/en/home",
+    "lokasi": "https://www.egco.com/en/home"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "in_c699a709bf",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@ormat.com"
+     ],
+     "telepon": [
+      "+17753569029"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ormat.com/en/company/contact/main/"
+   }
+  },
+  {
+   "id": "in_db9052087b",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@cebenvironment.com"
+     ],
+     "telepon": [
+      "+85228041886"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.cebenvironment.com/"
+   }
+  },
+  {
+   "id": "in_fe6aa1aba4",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "inquiries@solarphilippines.ph"
+     ]
+    },
+    "lokasi": {
+     "kota": "Makati (Filipina)",
+     "alamat": "20th Floor Philamlife Tower, 8767 Paseo De Roxas, Makati City, Philippines"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.solarphilippines.ph",
+    "lokasi": "https://www.solarphilippines.ph"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_0e6d34a26d",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corporate.communications@acwapower.com",
+      "media.inquiries@acwapower.com",
+      "ir@acwapower.com"
+     ],
+     "telepon": [
+      "+966112835555"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://acwapower.com/en/contact-us/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_1c9eb202dd",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "ir@engie.com"
+     ],
+     "telepon": [
+      "+33144226629"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.engie.com/investisseurs/agenda-financier-et-contacts/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_45c7d8a27f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "press@masdar.ae"
+     ],
+     "telepon": [
+      "+97126533333"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://masdar.ae"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_15bc360dc3",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@iif.co.id"
+     ],
+     "telepon": [
+      "+622150826600"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://iif.co.id/id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_a235c21f23",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@ptsmi.co.id",
+      "ir@ptsmi.co.id"
+     ],
+     "telepon": [
+      "+622180825288"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ptsmi.co.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "en_019951981a",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "contact@kisgroup.net"
+     ],
+     "telepon": [
+      "+918029605431"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://kisgroup.net/"
+   }
+  },
+  {
+   "id": "en_0430061f85",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62215228122"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "World Trade Centre 1, 17 th Floor, Jl. Jend. Sudirman Kav. 29-31, Jakarta 12920, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.listrindo.com/",
+    "lokasi": "https://www.listrindo.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_06c40b090e",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622129037500"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Equity Tower Building, 17th Floor, Suite F Sudirman Central Business District Lot 9 Jl. Jend. Sudirman Kav. 52-53 Jakarta 12190"
+    }
+   },
+   "sumber": {
+    "kontak": "https://dci-indonesia.com/",
+    "lokasi": "https://dci-indonesia.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_07829d2270",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@symphos-weltraf.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kabupaten Tangerang",
+     "provinsi": "Banten",
+     "alamat": "Jl. Agarindo No.10, Bunder, Kec. Cikupa, Kabupaten Tangerang, Banten 15560"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.symphoselectric.com/en",
+    "lokasi": "https://www.symphoselectric.com/en/contact"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_0b9249e6a5",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622127882222"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Equity Tower, 16th Floor, Jl Jend. Sudirman Kav. 52-53, Jakarta Selatan 12190, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.supreme-energy.com/",
+    "lokasi": "https://www.supreme-energy.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_28323x5315",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@sikabel.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Tangerang",
+     "provinsi": "Banten",
+     "alamat": "Jln. Gatot Subroto Km.7,8, Kel.Pasir Jaya, Kec. Jatiuwung, Tangerang"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.sikabel.com/new/home/index.php",
+    "lokasi": "https://www.sikabel.com/new/home/index.php"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_338e1a0bef",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@sutrakabel.com"
+     ],
+     "telepon": [
+      "+62218753735"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kabupaten Bogor",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jln. Roda Pembangunan No. 5, Ds. Cimandala, Kec. Sukaraja, Kab. Bogor 16710"
+    }
+   },
+   "sumber": {
+    "kontak": "https://sutrakabel.com/",
+    "lokasi": "https://sutrakabel.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_43c1d59ffc",
+   "isi": {
+    "lokasi": {
+     "alamat": "Axa Tower Lantai 45, Jalan Prof. Dr. Satrio, Kuningan, Jakarta Selatan"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://vinfastauto.id/lead-form"
+   }
+  },
+  {
+   "id": "en_4a4ef5d63f",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62218900330"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jln. Abdul Muis 32, Jakarta Pusat 10160, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.fajarpaper.com/contact-us/",
+    "lokasi": "https://www.fajarpaper.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_52cae60ac9",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@nazava.com"
+     ],
+     "telepon": [
+      "+622286670970"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kabupaten Bandung",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jl. Soreang – Cipatik (Cisaat), RT 001 RW 002 No. 147, Jelegong, Kutawaringin, Kabupaten Bandung, Jawa Barat, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.nazava.com/",
+    "lokasi": "https://www.nazava.com/kontak-nazava-water-filters/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_549420030f",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622189971188"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://deltamas.id/"
+   }
+  },
+  {
+   "id": "en_5523a34681",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622125546700"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.amman.co.id/contact-us"
+   }
+  },
+  {
+   "id": "en_6fdced34f8",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@kik.co.id"
+     ],
+     "telepon": [
+      "+622157930329"
+     ]
+    },
+    "lokasi": {
+     "provinsi": "Jawa Tengah",
+     "lat": -6.96645,
+     "lng": 110.18525,
+     "presisi": "kota",
+     "alamat": "Menara Batavia, 29th Floor, Jl. KH. Mas Mansyur Kav. 126, Jakarta 10220, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.kendalindustrialpark.co.id/contact-us/",
+    "lokasi": "https://www.kendalindustrialpark.co.id/contact-us/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_7082cf4e28",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@lippo-cikarang.com",
+      "marketing@lippo-cikarang.com"
+     ],
+     "telepon": [
+      "+62218972484"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.lippo-cikarang.com/contact/"
+   }
+  },
+  {
+   "id": "en_78750x5260",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+60320840888"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kuala Lumpur (Malaysia)",
+     "alamat": "No. 8 Jalan Semantan, Damansara Heights, 50490 Kuala Lumpur"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.tsh.com.my/",
+    "lokasi": "https://www.tsh.com.my/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_79d4b37bfd",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622150288869"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.sinarmas.com/"
+   }
+  },
+  {
+   "id": "en_7aaca4416c",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "inquiry@sumberglobalenergy.com"
+     ],
+     "telepon": [
+      "+62212500120"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Gatot Subroto Kav. 23 Karet Semanggi, Setiabudi, Daerah Khusus Ibukota Jakarta 12930"
+    }
+   },
+   "sumber": {
+    "kontak": "https://sumberglobalenergy.co.id/contact-us",
+    "lokasi": "https://sumberglobalenergy.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_7f029af89a",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@nickelindustries.com"
+     ],
+     "telepon": [
+      "+6129300331"
+     ]
+    },
+    "lokasi": {
+     "kota": "Sydney (Australia)",
+     "alamat": "Level 2, 66 Hunter Street, Sydney, NSW, 2000, Australia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://nickelindustries.com/general-enquiries/",
+    "lokasi": "https://nickelindustries.com/general-enquiries/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_8018f73fd6",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+623198540999"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kabupaten Gresik",
+     "provinsi": "Jawa Timur",
+     "alamat": "Jl. Raya Manyar Km. 11, Manyar-Gresik, East Java 61151"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.jiipe.com/en/home/contact",
+    "lokasi": "https://www.jiipe.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_835bbfc83d",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "communication@tobapulp.com"
+     ],
+     "telepon": [
+      "+62614532088"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.tobapulp.com/"
+   }
+  },
+  {
+   "id": "en_8baf2db693",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@kabelindo.co.id"
+     ],
+     "telepon": [
+      "+62214609065"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Timur",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl.Rawa Girang No.2, Kawasan Industri Pulogadung, Jakarta Timur 13930, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.kabelindo.co.id/",
+    "lokasi": "https://www.kabelindo.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_9248dae6ff",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "pr@korindo.co.id"
+     ],
+     "telepon": [
+      "+62217975959"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Wisma Korindo Building, Jl. MT. Haryono Kav. 62, Jakarta 12780, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.korindo.co.id/",
+    "lokasi": "https://www.korindo.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_9311e10fe9",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@merdekabattery.com",
+      "investor.relations@merdekabattery.com"
+     ],
+     "telepon": [
+      "+622139525581"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://merdekabattery.com/id"
+   }
+  },
+  {
+   "id": "en_9babc68051",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622150843888"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Menara Astra Jl. Jenderal Sudirman Kav 5-6, Jakarta 10250 Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.astra.co.id/contact-us",
+    "lokasi": "https://www.astra.co.id/contact-us"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_aac574f476",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "communications@iwip.co.id"
+     ],
+     "telepon": [
+      "+622150806586"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Sopo Del Office Tower A, Lt. 21, Jl. Mega Kuningan Barat III, Lot 10.1-6, Kawasan Mega Kuningan, Jakarta 12950"
+    }
+   },
+   "sumber": {
+    "kontak": "https://iwip.co.id/",
+    "lokasi": "https://iwip.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_b5391fe87e",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@befa.id",
+      "investor.relations@befa.id"
+     ],
+     "telepon": [
+      "+62218980133"
+     ]
+    },
+    "lokasi": {
+     "provinsi": "Jawa Barat",
+     "lat": -6.27491,
+     "lng": 106.91328,
+     "presisi": "kota",
+     "alamat": "Wisma Argo Manunggal Lt. 10, Jl. Jendral Gatot Subroto Kav. 22, Jakarta 12930"
+    }
+   },
+   "sumber": {
+    "kontak": "https://befa.id/contact-us/",
+    "lokasi": "https://befa.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_bc7a3bb97c",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@magnakabel.com"
+     ],
+     "telepon": [
+      "+62218671231"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://magnakabel.com/"
+   }
+  },
+  {
+   "id": "en_c01ab2a7d0",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@ahp.id"
+     ],
+     "telepon": [
+      "+622125557800"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jalan Jenderal Gatot Subroto Kav. 18, Jakarta 12710, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ahp.id/",
+    "lokasi": "https://www.ahp.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_c1bc33af16",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@kmi.co.id"
+     ],
+     "telepon": [
+      "+62214601733"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Timur",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Raya Bekasi Km 23.1 Cakung, Jakarta 13910"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.kmicable.com/",
+    "lokasi": "https://www.kmicable.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_c675f10bf2",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "investor@cemindo.com"
+     ],
+     "telepon": [
+      "+622121889999"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Gama Tower Lt. 43, Jl. HR. Rasuna Said Kav.C-22, Jakarta Selatan 12940"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.cemindo.com/en",
+    "lokasi": "https://www.cemindo.com/en"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_cc83afac5e",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62212591818"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Jenderal Sudirman Kav. 52-53, Jakarta 12190 Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://ptfi.co.id/id/contact",
+    "lokasi": "https://ptfi.co.id/id/contact"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_cfd1e6172d",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622157944622"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Menara Karya 3rd Floor, Suite D, Jl. HR. Rasuna Said Block X-5; Kav. 1-2, Jakarta 12950 - Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.voksel.co.id/id",
+    "lokasi": "https://www.voksel.co.id/id"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_e3c5384e9b",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@suryacipta.com"
+     ],
+     "telepon": [
+      "+62267440088"
+     ]
+    },
+    "lokasi": {
+     "kota": "Karawang",
+     "provinsi": "Jawa Barat",
+     "alamat": "Suryacipta City of Industry Jalan Surya Utama Kav. C-1, Suryacipta Square Karawang 41363, Jawa Barat, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://suryacipta.com/",
+    "lokasi": "https://suryacipta.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_e6bf020c42",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@jembo.com",
+      "marketing@jembo.com"
+     ],
+     "telepon": [
+      "+62215919442"
+     ]
+    },
+    "lokasi": {
+     "kota": "Tangerang",
+     "provinsi": "Banten",
+     "alamat": "Jl. Pajajaran, Kel. Gandasari, Kec. Jatiuwung Tangerang 15137 - Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://jembo.co.id/id/",
+    "lokasi": "https://jembo.co.id/id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "ix_arko",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corporate.secretary@arkora.com"
+     ],
+     "telepon": [
+      "+622150333144"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Treasury Tower Level 9 Unit G-H, District 8 SCBD Lot 28 Jl. Jend. Sudirman Kav 52-53, Jakarta 12190, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.arkora-hydro.com/en",
+    "lokasi": "https://www.arkora-hydro.com/en/contact"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "ix_toba",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@thisistbs.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Treasury Tower, Level 33 Office District 8, SCBD Lot 28 Jl. Jend. Sudirman Kav. 52-53, Jakarta 12190. Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://thisistbs.com/en",
+    "lokasi": "https://thisistbs.com/en"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_039392b6d9",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@solarkarya.co.id",
+      "info@solarkarya.co.id"
+     ],
+     "telepon": [
+      "+622140642165"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://solarkarya.co.id/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_05568287bd",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@multi-kabel.com"
+     ],
+     "telepon": [
+      "+622158902509"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Barat",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Raya Srengseng No. 9A, Kec. Kembangan, Jakarta Barat, Jakarta - Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://multi-kabel.com/",
+    "lokasi": "https://multi-kabel.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_0df9b8a888",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62212523110"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Summitmas II Building, 15th Floor, JI. Jenderal Sudirman Kav. 61-62, Jakarta 12190 Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.msig.co.id/help-support",
+    "lokasi": "https://www.msig.co.id/help-support"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_11c6f0d460",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62218759261"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://sundaya.com"
+   }
+  },
+  {
+   "id": "p_206b0b2baf",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@meitech.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.meitech.co.id"
+   }
+  },
+  {
+   "id": "p_214ed0e7e3",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622184987154"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kota Bekasi",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jl. Sumatra Blok B No. 85, Komplek Jatibening Indah, Jatibening, Pondok Gede, Kota Bekasi"
+    }
+   },
+   "sumber": {
+    "kontak": "https://pradananusaenergi.com/",
+    "lokasi": "https://pradananusaenergi.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_26bb8a81e4",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622129327915"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://be-cis.com/contact-us/"
+   }
+  },
+  {
+   "id": "p_2869285953",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "contact@inecosolar.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://inecosolar.com/"
+   }
+  },
+  {
+   "id": "p_2b3245fb7a",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@hijau.co.id"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Panglima Polim, Kel. Pulo, Kebayoran Baru, Jakarta Selatan 12150"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.hijau.co.id/",
+    "lokasi": "https://www.hijau.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_2b9ed19302",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "contact@solarvest.com"
+     ],
+     "telepon": [
+      "+60376253211"
+     ]
+    },
+    "lokasi": {
+     "kota": "Petaling Jaya (Malaysia)",
+     "alamat": "No. 5, Jalan 13/6, Seksyen 13, 46200 Petaling Jaya, Selangor, Malaysia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://solarvest.com/",
+    "lokasi": "https://solarvest.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_343e7bc555",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@lifewithsun.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. H. Fachrudin No.19, RT.1/RW.7, Kebon Sirih, Tanah Abang, Central Jakarta, DKI Jakarta 10250"
+    }
+   },
+   "sumber": {
+    "kontak": "https://sunenergy.id/",
+    "lokasi": "https://sunenergy.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_35375c3fcd",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@icongreen.id"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "PLN ICON PLUS Cawang, Kawasan PLN Cawang, Jl. Mayjen Sutoyo No.1, Cililitan, Kramat Jati, Jakarta"
+    }
+   },
+   "sumber": {
+    "kontak": "https://icongreen.id/elementor-205/",
+    "lokasi": "https://icongreen.id/elementor-205/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_36d37582ec",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62217291369"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Sultan Iskandar Muda Kav.30 RT.008/RW.009, Kel. Kebayoran Lama Selatan Kec. Kebayoran Lama Jakarta Selatan, DKI Jakarta 12240"
+    }
+   },
+   "sumber": {
+    "kontak": "https://iml.co.id/",
+    "lokasi": "https://iml.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_3ab080c19c",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622150992901"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Jend. Sudirman Kav. 29-31, 34th, 36th-43rd Floor, Jakarta 12920"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.pwc.com/id/en/about-us/contact-pwc-indonesia.html",
+    "lokasi": "https://www.pwc.com/id/en/about-us/contact-pwc-indonesia.html"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_4c271cb5c5",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "inquiry@permatagroup.com",
+      "marketing@permatagroup.com"
+     ],
+     "telepon": [
+      "+62614577777"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.permatagroup.com/"
+   }
+  },
+  {
+   "id": "p_5380eeb9d6",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622273512360"
+     ]
+    },
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat",
+     "alamat": "The Suite @Metro Parahyangan Business Park, Jl. Soekarno Hatta No. 689 Bandung 40286"
+    }
+   },
+   "sumber": {
+    "kontak": "https://eleskaiatki.com/",
+    "lokasi": "https://eleskaiatki.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_54c31c66e1",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62218934866"
+     ]
+    },
+    "lokasi": {
+     "kota": "Bekasi",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jl. Jababeka Raya Blok V/1, Cikarang Industrial Estate, Cikarang - Bekasi 17530"
+    }
+   },
+   "sumber": {
+    "kontak": "https://plp.com/au/international-operations-overview/asia-pacific/plp-indonesia",
+    "lokasi": "https://plp.com/au/international-operations-overview/asia-pacific/plp-indonesia"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_5909a63fb6",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622139711631"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://sesna.id/"
+   }
+  },
+  {
+   "id": "p_5e8052392f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@apollosolar.co.id"
+     ],
+     "telepon": [
+      "+622139721717"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://apollosolarindonesia.com/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_5fc1234af4",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62217827639"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://bmtasiaindonesia.com/"
+   }
+  },
+  {
+   "id": "p_6347e2ad8b",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@atwsolar.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Iskandarsyah Raya No.1A, RT.3/RW.1, Melawai, Kec. Kby. Baru, Kota Jakarta Selatan, DKI Jakarta 12160"
+    }
+   },
+   "sumber": {
+    "kontak": "https://atwsolar.com/contact-us/",
+    "lokasi": "https://atwsolar.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_6671d875f7",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@wedosolarindonesia.com",
+      "cs@wedosolarindonesia.com"
+     ],
+     "telepon": [
+      "+622129211462"
+     ]
+    },
+    "lokasi": {
+     "kota": "Tangerang Selatan",
+     "provinsi": "Banten",
+     "alamat": "Jl. Alam Sutera Boulevard Blok 10-D No.18 Tangerang 15325, INDONESIA"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.wedosolarindonesia.com/",
+    "lokasi": "https://www.wedosolarindonesia.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_68919c25c9",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@ppt-indonesia.com"
+     ],
+     "telepon": [
+      "+622287837955"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ppt-indonesia.com/"
+   }
+  },
+  {
+   "id": "p_75703b5fda",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@energihub.id"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.energihub.id/"
+   }
+  },
+  {
+   "id": "p_7583f2d0af",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@ampotech.com"
+     ],
+     "telepon": [
+      "+6566106244"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ampotech.com"
+   }
+  },
+  {
+   "id": "p_7f829f524e",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@alamtri.com",
+      "investor.relations@alamtri.com"
+     ],
+     "telepon": [
+      "+622125533000"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Menara Karya Lantai 23, Jl. H.R. Rasuna Said Blok X-5 Kav. 1-2, Jakarta 12950"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.alamtri.com",
+    "lokasi": "https://www.alamtri.com/pages/view/contactus.html"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_83cc0319b3",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62254315001"
+     ]
+    },
+    "lokasi": {
+     "kota": "Cilegon",
+     "provinsi": "Banten",
+     "alamat": "Jl. Amerika I, Kawasan Industri Krakatau, Cilegon 42443 Banten"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.kce.co.id/en",
+    "lokasi": "https://www.kce.co.id/en"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_8d4f51ae1f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@primasinergi.co.id"
+     ],
+     "telepon": [
+      "+627615803343"
+     ]
+    },
+    "lokasi": {
+     "kota": "Pekanbaru",
+     "provinsi": "Riau",
+     "alamat": "Jl. Bakti No.17 A-B, Marpoyan Damai, Pekanbaru, Riau 28292"
+    }
+   },
+   "sumber": {
+    "kontak": "https://primasinergi.co.id/",
+    "lokasi": "https://primasinergi.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_8e8a5c07cc",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@hexamultienergi.com"
+     ],
+     "telepon": [
+      "+62317437168"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://hexamultienergi.com/"
+   }
+  },
+  {
+   "id": "p_951796c62f",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622129953000"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Jend. Sudirman, SCBD lot 11A, Jakarta 12190, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.medcoenergi.com/",
+    "lokasi": "https://www.medcoenergi.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_9cc79df071",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@deltamas-solusindo.com"
+     ],
+     "telepon": [
+      "+622154200431"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://deltamas-solusindo.com/"
+   }
+  },
+  {
+   "id": "p_9e2c1b705c",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622152917485"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.leinpower.com"
+   }
+  },
+  {
+   "id": "p_a0b4bd211a",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+626142778085"
+     ]
+    },
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara",
+     "alamat": "Jl. Jaya II No.23A, Sudirejo II, Kec. Medan Kota, Kota Medan, Sumatera Utara 20226"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.solarjayaenergy.co.id",
+    "lokasi": "https://www.solarjayaenergy.co.id"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_a321da2bd5",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@acidatama.co.id"
+     ],
+     "telepon": [
+      "+622153660777"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://acidatama.co.id/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_a993b93320",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corsec@ptjar.com"
+     ],
+     "telepon": [
+      "+625182090000"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://ptjar.com/"
+   }
+  },
+  {
+   "id": "p_ab4c81173f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@tmlenergy.co.id"
+     ]
+    },
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jl. Soekarno Hatta No. 541 C, Bandung 40275"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.tmlenergy.co.id/",
+    "lokasi": "https://www.tmlenergy.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_aeb31a65a8",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@arkhadaya.co.id"
+     ],
+     "telepon": [
+      "+62217982316"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Gedung Masindo Lt.3 Jl. Mampang Prapatan No.73 A, Kel. Tegal Parang, Kec. Mampang Prapatan, Jakarta Selatan, DKI Jakarta, 12790"
+    }
+   },
+   "sumber": {
+    "kontak": "https://arkhadaya.co.id",
+    "lokasi": "https://arkhadaya.co.id"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_b4ffda4abc",
+   "isi": {
+    "lokasi": {
+     "kota": "Tangerang",
+     "provinsi": "Banten",
+     "lat": -6.15057,
+     "lng": 106.60956,
+     "presisi": "kota",
+     "alamat": "Jl. Pajajaran, Kel. Gandasari, Kec. Jatiuwung Tangerang 15137 - Indonesia"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://jembo.co.id/id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_bf350e845a",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@neiraenergy.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://neiraenergy.com/"
+   }
+  },
+  {
+   "id": "p_c029c82e47",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "contact@xolare.id"
+     ],
+     "telepon": [
+      "+622122702295"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Plaza Simatupang Lt.6, Jl. TB Simatupang Kav. IS No.01, Jakarta Selatan 12310"
+    }
+   },
+   "sumber": {
+    "kontak": "http://www.xolare.id",
+    "lokasi": "http://www.xolare.id"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_c6ffabef89",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@solarion.co"
+     ],
+     "telepon": [
+      "+622158303619"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Barat",
+     "provinsi": "DKI Jakarta",
+     "alamat": "CNI Center (C3) 2nd floor, JL. Puri Indah Blok 02 No.1-3, Kembangan, Jakarta 1160, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://solarion.id/",
+    "lokasi": "https://solarion.id/contact-us/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_cdd8f43abe",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@pteternal.com"
+     ],
+     "telepon": [
+      "+62315683390"
+     ]
+    },
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur",
+     "alamat": "Jl. Joyoboyo No. 51, Wonokromo, Surabaya, Jawa Timur"
+    }
+   },
+   "sumber": {
+    "kontak": "https://eternal.co.id/",
+    "lokasi": "https://eternal.co.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_db9a161e69",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622154363000"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.chint.id/"
+   }
+  },
+  {
+   "id": "p_e6a5cc3fbe",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "lat": -6.12379,
+     "lng": 106.90584,
+     "presisi": "kota",
+     "alamat": "Floor 8-9, Wisma Budi H.R. Rasuna Said Rd. Lot C-6, Jakarta, 12940 – Indonesia"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.tunasbarulampung.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_eac19cc9b7",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@smsolarindo.com"
+     ],
+     "telepon": [
+      "+622518366485"
+     ]
+    },
+    "lokasi": {
+     "kota": "Bogor",
+     "provinsi": "Jawa Barat",
+     "alamat": "Jalan Siliwangi No. 46 B1, Kota Bogor, Jawa Barat 16131"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.smsolarindo.com/",
+    "lokasi": "https://www.smsolarindo.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_f1c33cc9b8",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "marketing@bestindustrygroup.com"
+     ],
+     "telepon": [
+      "+623199093999"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.bestindustrygroup.com/contact_us.php"
+   }
+  },
+  {
+   "id": "p_f339701ed9",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@syntek.co.id"
+     ],
+     "telepon": [
+      "+62217982316"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://syntek.co.id/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_fb9fd602c6",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62215321490"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Barat",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jalan Raya Kebayoran Lama 156, Jakarta 11560, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://sedayu.com/",
+    "lokasi": "https://sedayu.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "su_068a017a",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622123584777"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://katinganmentaya.com/pages/en/contact"
+   }
+  },
+  {
+   "id": "su_3722ed3b",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "office@jejakin.com"
+     ],
+     "telepon": [
+      "+622150203905"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.jejakin.com/en/contact-us"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "su_6936d259",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@xurya.com"
+     ],
+     "telepon": [
+      "+622139506637"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://xurya.com"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "su_6c813304",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@avanieco.com"
+     ],
+     "telepon": [
+      "+623619065555"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://avanieco.com"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "su_e10f75a0",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@starvo.co.id"
+     ],
+     "telepon": [
+      "+622129215000"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://starvo.com/id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "tk_020f819d",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@famindoinovasiteknologi.com"
+     ],
+     "telepon": [
+      "+622184200737"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://famindoinovasiteknologi.com/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "tk_18ad2fe6",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "inquiry@pylarsurya.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://pylarsurya.com/"
+   }
+  },
+  {
+   "id": "tk_1fabef51",
+   "isi": {
+    "lokasi": {
+     "kota": "Kota Tangerang",
+     "provinsi": "Banten",
+     "lat": -6.14617,
+     "lng": 106.66791,
+     "presisi": "kota",
+     "alamat": "Jl. Raya Perancis No. 21, Benda, Kec. Benda, Tangerang, Banten"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.indosun.co.id/contact-us/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "tk_61a53c30",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@gridtech.co.id"
+     ],
+     "telepon": [
+      "+622154350157"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://gridtech.co.id/"
+   }
+  },
+  {
+   "id": "tk_841f573b",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sales@ublix.co.id",
+      "marketing@ublix.co.id"
+     ],
+     "telepon": [
+      "+622152395702"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kota Jakarta Barat",
+     "provinsi": "DKI Jakarta",
+     "lat": -6.11136,
+     "lng": 106.75626,
+     "presisi": "kota",
+     "alamat": "Jl. Kamal Raya No. 88A – Menceng Jakarta Barat 11730"
+    }
+   },
+   "sumber": {
+    "kontak": "https://ublix.co.id/contact/",
+    "lokasi": "https://ublix.co.id/contact/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "tk_ac531297",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "cs@birubatt.co.id"
+     ],
+     "telepon": [
+      "+622122667789"
+     ]
+    },
+    "lokasi": {
+     "kota": "Kota Tangerang",
+     "provinsi": "Banten",
+     "lat": -6.17441,
+     "lng": 106.59262,
+     "presisi": "kota",
+     "alamat": "Jl. Manis Raya No.24, RT.001/RW.004, Manis Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15136"
+    }
+   },
+   "sumber": {
+    "kontak": "https://birubatt.id/",
+    "lokasi": "https://birubatt.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "tk_bac43920",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62216490669"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.sentramitradayautama.com/home"
+   }
+  },
+  {
+   "id": "tk_da2582fe",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@dwidajayatama.com"
+     ],
+     "telepon": [
+      "+622518618889"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://dwidajayatama.com/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "en_5455f1bbf9",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62153654900"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta Barat",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Jl. Taman Anggrek No.2 RW 08, Kemanggisan Jakarta Barat, DKI Jakarta 11480"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.pupuk-indonesia.com/",
+    "lokasi": "https://www.pupuk-indonesia.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "p_039ffe3689",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@ptsi.co.id"
+     ],
+     "telepon": [
+      "+62215265526"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ptsi.co.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "p_476a6bf2fb",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62215209009"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "lat": -6.19971,
+     "lng": 106.75839,
+     "presisi": "kota",
+     "alamat": "Wisma Tugu II Building, 2nd Floor, HR. Rasuna Said, Kav. 7-9 Setiabudi, Kuningan, South Jakarta"
+    }
+   },
+   "sumber": {
+    "kontak": "https://pertaminapatraniaga.com",
+    "lokasi": "https://pertaminapatraniaga.com"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_346f788186",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "media@jacobs.com"
+     ],
+     "telepon": [
+      "+12146380145"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.jacobs.com/contact"
+   }
+  },
+  {
+   "id": "en_35453c105a",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@ormat.com"
+     ],
+     "telepon": [
+      "+17753569029"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ormat.com/en/company/contact/main/"
+   }
+  },
+  {
+   "id": "en_f471cbc18d",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "investor.relation@ksorka.com",
+      "corporate.communications@ksorka.com"
+     ],
+     "telepon": [
+      "+622172787336"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://ksorka-sorikmarapi.com/"
+   }
+  },
+  {
+   "id": "en_05afd6a188",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+625617079405"
+     ]
+    },
+    "lokasi": {
+     "kota": "Pontianak",
+     "provinsi": "Kalimantan Barat",
+     "alamat": "Jl. Dr. Wahidin, Gg. Sepakat 6, Komplek. Mitra Utama 6 No. 5B, Pontianak (78115), Kalimantan Barat – Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak": "https://prcfindonesia.org/kontak-aduan/",
+    "lokasi": "https://prcfindonesia.org/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_10e07ea893",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "admin@yakopi.org"
+     ]
+    },
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara",
+     "alamat": "Jl. Suka Dharma, No 03 Kel. Suka Maju, Kec. Medan Johor, Kota Medan, Sumatera Utara"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.yakopi.org/",
+    "lokasi": "https://www.yakopi.org/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_4e09b94b48",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62213157178"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.gaikindo.or.id/"
+   }
+  },
+  {
+   "id": "en_a12d603d3d",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "office@aprobi.or.id"
+     ],
+     "telepon": [
+      "+622129380882"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "alamat": "Multivision Tower Lt.11, Jl. Kuningan Mulia 9B, Kuningan Jakarta 12980"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.aprobi.or.id/id/",
+    "lokasi": "https://www.aprobi.or.id/id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "kp_4f5b67b1e2",
+   "isi": {
+    "lokasi": {
+     "kota": "Malang",
+     "provinsi": "Jawa Timur",
+     "alamat": "Jl. Suropati No.4-6, Putuk Rejo, Kemantren, Kec. Jabung, Kabupaten Malang, Jawa Timur 65155",
+     "lat": -8.022,
+     "lng": 112.61351,
+     "presisi": "kota"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://kanjabung.com/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "l_09d0bbc3f0",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@del.ac.id"
+     ],
+     "telepon": [
+      "+62632331234"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.del.ac.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_0cbcc8e8b6",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62213143177"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://lpem.org"
+   }
+  },
+  {
+   "id": "l_15e21f04fa",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@ojk.go.id"
+     ],
+     "telepon": [
+      "+622129600000"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ojk.go.id/Default.aspx"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_2f86ba4616",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "sekretariat@kadin.id"
+     ],
+     "telepon": [
+      "+62215274484"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://kadin.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_4cd99ea637",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62561736025"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://esdm.kalbarprov.go.id/"
+   }
+  },
+  {
+   "id": "l_5d0062e04b",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@its.ac.id"
+     ],
+     "telepon": [
+      "+62315994251"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.its.ac.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_60d0957891",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@undip.ac.id"
+     ],
+     "telepon": [
+      "+62247460024"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://undip.ac.id"
+   }
+  },
+  {
+   "id": "l_7f19189f6d",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@universitaspertamina.ac.id"
+     ],
+     "telepon": [
+      "+622150857540"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://universitaspertamina.ac.id"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_8654fb1ba5",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta",
+     "lat": -6.12442,
+     "lng": 106.80168,
+     "presisi": "kota",
+     "alamat": "Jl. Dempo II No. 21, Kebayoran Baru, Jakarta Selatan 12120, Indonesia"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://icel.or.id"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "l_bcf8b93f68",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+6273624467"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://esdm.bengkuluprov.go.id/"
+   }
+  },
+  {
+   "id": "l_c194363a1d",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62254267109"
+     ]
+    },
+    "lokasi": {
+     "kota": "Serang",
+     "provinsi": "Banten",
+     "lat": -6.16124,
+     "lng": 106.18295,
+     "presisi": "kota",
+     "alamat": "Jl. Syech Nawawi Al-Bantani, Kawasan Pusat Pemerintahan Provinsi Banten (KP3B) Kec. Curug, Kota Serang, Provinsi Banten"
+    }
+   },
+   "sumber": {
+    "kontak": "https://desdm.bantenprov.go.id/hubungi-kami",
+    "lokasi": "https://desdm.bantenprov.go.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "l_c7f9927ccc",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622518622642"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ipb.ac.id/"
+   }
+  },
+  {
+   "id": "l_d3dadc789e",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "office@aprobi.or.id"
+     ],
+     "telepon": [
+      "+622129380882"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.aprobi.or.id/id/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_d5ae08392c",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@undip.ac.id",
+      "humas@live.undip.ac.id"
+     ],
+     "telepon": [
+      "+62247460024"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://undip.ac.id/"
+   },
+   "ganti": [
+    "kontak"
+   ]
+  },
+  {
+   "id": "l_daa90bdec6",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62247608203"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://esdm.jatengprov.go.id/"
+   }
+  },
+  {
+   "id": "l_e006174e5f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@pens.ac.id"
+     ],
+     "telepon": [
+      "+62315947280"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.pens.ac.id"
+   }
+  },
+  {
+   "id": "l_e85c3f1dde",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "humas@its.ac.id"
+     ],
+     "telepon": [
+      "+62315994251"
+     ]
+    },
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur",
+     "lat": -7.2819,
+     "lng": 112.7948,
+     "presisi": "tepat",
+     "alamat": "Kampus Sukolilo, Jl. Raya ITS, Surabaya 60111"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.its.ac.id",
+    "lokasi": "https://www.its.ac.id"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "l_e8e29e2356",
+   "isi": {
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur",
+     "lat": -7.3024,
+     "lng": 112.66883,
+     "presisi": "kota",
+     "alamat": "Jl. Tidar No. 123, Surabaya"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://esdm.jatimprov.go.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "l_edbbe37f8b",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+625363221946"
+     ]
+    },
+    "lokasi": {
+     "kota": "Palangka Raya",
+     "provinsi": "Kalimantan Tengah",
+     "lat": -2.01373,
+     "lng": 113.77504,
+     "presisi": "kota",
+     "alamat": "Jl. Tjilik Riwut Km. 5,5, Kec. Jekan Raya, Palangkaraya, Kalimantan Tengah"
+    }
+   },
+   "sumber": {
+    "kontak": "https://desdm.kalteng.go.id/",
+    "lokasi": "https://desdm.kalteng.go.id/"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "om_4a60a6796e",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@sre.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.sre.co.id/"
+   }
+  }
+ ]
+}

@@ -4,6 +4,7 @@ import { esc, ikon, fotoBerita, api } from "/inti/umum.js";
 import { bagikanHtml } from "/inti/komponen.js";
 import { muat, label, urlAman } from "/publik.js";
 import { logoLokal } from "/inti/nama_media.js";
+import { dibacaHtml } from "/siaran_tambah.js";
 
 export const JENIS = ["siaran_pers", "liputan_media", "liputan_kegiatan"];
 export const IKON_JENIS = { siaran_pers: "siaran", liputan_media: "berita", liputan_kegiatan: "kalender" };
@@ -58,18 +59,21 @@ export function pasangGalatFoto(akar = document) {
 
 export const cuplikan = (r) => {
   if (r.ringkasan) return r.ringkasan;
-  const p = (r.isi || []).find((x) => x.p);
-  return p ? p.p.slice(0, 220) : "";
+  const p = (r.isi || []).find((x) => x.p)?.p || "";
+  if (p.length <= 220) return p;
+  // potong di batas kata, bukan di tengah kata
+  const s = p.slice(0, 220), akhir = s.lastIndexOf(" ");
+  return s.slice(0, akhir > 120 ? akhir : 220).replace(/[\s,;:.]+$/, "") + "…";
 };
 export const metaHtml = (r) => `<p class="sp-meta"><time datetime="${esc(r.tanggal)}">${esc(tanggal(r.tanggal))}</time>${r.kota ? `<span>${esc(r.kota)}</span>` : ""}</p>`;
 export const jenisHtml = (r) => `<span class="sp-jenis">${ikon(IKON_JENIS[r.jenis], 14)}${esc(t("sp.jenis." + r.jenis))}</span>`;
 
-/** Kartu kisi: foto, jenis, judul, tanggal, cuplikan dua baris, Selengkapnya, bagikan. */
+/** Kartu kisi: foto, jenis dan tanggal, judul, penulis dan kota, jumlah dibaca, cuplikan tiga baris, tombol Baca, bagikan. Baris meta selalu ada supaya tinggi kartu seragam. */
 export function kartuHtml(r, foto) {
   const href = urlRinci(r), j = judulKartu(r);
   /* pemilik 8 Nov 2026: jenis dan tanggal menumpang di foto */
   const lapis = `<span class="sp-lapis">${jenisHtml(r)}<time class="sp-tgl" datetime="${esc(r.tanggal)}">${ikon("kalender", 14)}${esc(tanggal(r.tanggal))}</time></span>`;
   return `<li class="sp-kartu" data-sp-id="${esc(r.id)}"><div class="sp-foto-bk"><a class="sp-foto-a" href="${esc(href)}"${atrTaut(r)} tabindex="-1" aria-hidden="true">${sampulHtml(r, foto)}</a>${lapis}</div>
-<div class="sp-isi"><h3 class="sp-judul"><a href="${esc(href)}"${atrTaut(r)}>${esc(j)}</a></h3>${r.kota ? `<p class="sp-meta"><span>${ikon("lokasi", 14)}${esc(r.kota)}</span></p>` : ""}<p class="sp-cuplikan">${esc(cuplikan(r))}</p>
-<div class="sp-kaki"><a class="sp-lagi" href="${esc(href)}"${atrTaut(r)}>${esc(t("sp.selengkapnya"))}${ikon("panah-kanan", 16)}</a>${bagikanHtml({ url: href, judul: j, kelas: "kecil" })}</div></div></li>`;
+<div class="sp-isi"><h3 class="sp-judul"><a href="${esc(href)}"${atrTaut(r)}>${esc(j)}</a></h3><p class="sp-meta sp-meta-k">${r.penulis ? `<span class="sp-pen">${ikon("orang", 14)}<b>${esc(r.penulis)}</b></span>` : ""}${r.kota ? `<span class="sp-pen">${ikon("lokasi", 14)}<b>${esc(r.kota)}</b></span>` : ""}${dibacaHtml(r.id)}</p><p class="sp-cuplikan">${esc(cuplikan(r))}</p>
+<div class="sp-kaki"><a class="jm-tbl jm-tbl-kecil sp-baca-k" href="${esc(href)}"${atrTaut(r)}>${ikon("buku", 16)}<span data-i18n="sp.k.baca">${esc(t("sp.k.baca"))}</span><span class="sr">: ${esc(j)}</span></a>${bagikanHtml({ url: href, judul: j, kelas: "kecil" })}</div></div></li>`;
 }

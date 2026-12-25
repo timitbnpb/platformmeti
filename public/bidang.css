@@ -39,3 +39,8 @@
 .bd-png-ag{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .bd-png-ag li{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper)}
 .bd-png .jm-lihat{justify-self:start;margin-left:0}
+/* indeks: kepala kelompok bidang dan unit lain */
+.jm-bd-sek{display:flex;align-items:center;gap:8px;margin:24px 0 12px;font:700 var(--t-h2)/1.25 var(--display);color:var(--head)}
+.jm-bd-sek:first-child{margin-top:0}
+.jm-bd-sek svg{color:var(--accent)}
+#unitHal>[id^="panel"]{margin-top:16px}

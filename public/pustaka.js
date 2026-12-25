@@ -454,6 +454,7 @@ function pasang() {
 
 (async function awal() {
   await mulaiHalaman();
+  import("/pustaka_kebijakan.js").then((m) => m.pasangKebijakan()); // tab Naskah kebijakan: dimuat terpisah supaya koleksi tidak menunggunya
   const isi = document.getElementById("isi");
   bacaUrl();
   try { await muat(); } catch (e) { isi.innerHTML = galatHtml(e.kode || "umum"); isi.addEventListener("click", (x) => { if (x.target.closest("[data-aksi=ulang]")) location.reload(); }); return; }

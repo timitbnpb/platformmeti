@@ -1,9 +1,9 @@
 /* /pustaka: kisi kartu bersampul (3 kolom) + modal detail + dialog konfirmasi unduh. Token dari tema.css; tanpa kapital penuh. */
-.pu-saring{grid-template-columns:minmax(0,1.7fr) repeat(5,minmax(0,1fr));grid-auto-flow:row;margin:0 0 8px}
-.pu-saring .jm-cari{grid-column:auto}
+.pu-saring{grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-flow:row;margin:0 0 8px}
+.pu-saring .jm-cari{grid-column:1/-1}
 .pu-saring .jm-hapus{justify-self:start}
 .pu-saring .jm-hitung{grid-column:1/-1;justify-self:start;color:var(--ink2);font-size:var(--t-kecil)}
-@media (max-width:1100px){.pu-saring{grid-template-columns:repeat(3,minmax(0,1fr))}.pu-saring .jm-cari{grid-column:1/-1}}
+@media (max-width:1100px){.pu-saring{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:639px){.pu-saring{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* ---------- kisi ---------- */
@@ -285,3 +285,5 @@ img.pu-lb{object-fit:contain}
 /* lencana dokumen unggahan METI */
 .pu-ug{background:var(--soft-hijau);color:var(--accent)}
 .pu-ug-baris{margin:0}
+/* tab Naskah kebijakan */
+#puKebijakan .jm-bar{margin-block:12px}

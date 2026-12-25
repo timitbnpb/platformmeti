@@ -11,8 +11,7 @@
 .sp-kartu>li{display:grid;gap:8px;align-content:start;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
 .sp-kartu h3{margin:0;font-size:var(--t-body);color:var(--head)}
 .sp-kartu p{margin:0;color:var(--ink2);font-size:var(--t-kecil)}
-.sp-kartu a.sp-nama{color:var(--head);font-weight:600;text-decoration:none}
-.sp-kartu a.sp-nama:hover{text-decoration:underline}
+
 .sp-baris{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .sp-prov{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .sp-prov a{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:var(--t-kecil)}

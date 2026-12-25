@@ -173,7 +173,7 @@ export async function bukaKelayakan({ lat, lon, tek = "plts", wadah = document.g
     + exHtml({ id: "klAsumsi", ikon: "ubah", topik: t("kl.asumsi"), judulHtml: esc(t("kl.asumsi")), subHtml: esc(t("kl.asumsi.sub")), isiHtml: formAsumsi(s), tingkat: "h3" })
     + `</div>`
     + exHtml({ id: "klDekat", ikon: "proyek", topik: t("kl.dekat"), judulHtml: esc(t("kl.dekat")), subHtml: esc(t("kl.dekat.sub")), isiHtml: dekatHtml(s), tingkat: "h3" })
-    + exHtml({ id: "klCara", ikon: "metode", topik: t("an.cara"), judulHtml: `${esc(t("an.cara"))} ${hip}`, isiHtml: `<div class="jm-an-cara">${[1, 2, 3, 4, 5].map((i) => `<p>${esc(t("kl.cara" + i))}</p>`).join("")}<p><a href="/metode">${esc(t("kl.metode"))}</a></p></div>`, tingkat: "h3" });
+    + exHtml({ jendela: true, id: "klCara", ikon: "metode", subHtml: hip, isiHtml: `<div class="jm-an-cara">${[1, 2, 3, 4, 5].map((i) => `<p>${esc(t("kl.cara" + i))}</p>`).join("")}<p><a href="/metode">${esc(t("kl.metode"))}</a></p></div>`, tingkat: "h3" });
   const ulang = debounce(() => segarkan(wadah, s));
   wadah.querySelector(".jm-kl-form").addEventListener("input", (e) => {
     const i = e.target.closest("input[data-k]"); if (!i) return;

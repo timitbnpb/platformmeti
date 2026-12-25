@@ -1,0 +1,148 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "keterangan": {
+  "id": "Ringkasan dengan kata sendiri dari peraturan, dirujuk menurut pasal. Sebagian pasal UU 10/1997 sudah diubah UU 6/2023.",
+  "en": "Own-words summary of regulations, cited by article. Some articles of Law 10/1997 were amended by Law 6/2023.",
+  "zh": "用自己的话概括法规并按条款引用。1997年第10号法律部分条款已由2023年第6号法律修改。"
+ },
+ "butir": [
+  {
+   "id": "majelis-pertimbangan",
+   "regulasi_id": "uu-10-1997",
+   "pasal": "5",
+   "label": "UU 10/1997 Pasal 5",
+   "judul": {
+    "id": "Majelis pertimbangan",
+    "en": "Advisory council",
+    "zh": "核能咨询委员会"
+   },
+   "ringkas": {
+    "id": "Pemerintah membentuk majelis yang memberi saran dan pertimbangan tentang pemanfaatan tenaga nuklir.",
+    "en": "The government forms a council that advises on the use of nuclear energy.",
+    "zh": "政府设立委员会,就核能利用提供建议。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/45931"
+  },
+  {
+   "id": "pelaksana-reaktor",
+   "regulasi_id": "uu-10-1997",
+   "pasal": "13",
+   "label": "UU 10/1997 Pasal 13 ayat (1) dan (3)",
+   "judul": {
+    "id": "Siapa yang boleh membangun reaktor",
+    "en": "Who may build reactors",
+    "zh": "谁可以建设反应堆"
+   },
+   "ringkas": {
+    "id": "Reaktor nonkomersial dijalankan badan pelaksana milik pemerintah. Reaktor komersial dijalankan BUMN, koperasi, atau badan swasta.",
+    "en": "Non-commercial reactors are run by the government implementing body. Commercial reactors are run by state enterprises, cooperatives, or private companies.",
+    "zh": "非商业反应堆由政府执行机构运行,商业反应堆由国企、合作社或私营机构运行。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/45931"
+  },
+  {
+   "id": "konsultasi-dpr",
+   "regulasi_id": "uu-10-1997",
+   "pasal": "13",
+   "label": "UU 10/1997 Pasal 13 ayat (4)",
+   "judul": {
+    "id": "Penetapan PLTN",
+    "en": "Decision to build a nuclear plant",
+    "zh": "核电站建设决定"
+   },
+   "ringkas": {
+    "id": "Pembangunan reaktor komersial berupa pembangkit listrik ditetapkan Pemerintah sesudah berkonsultasi dengan DPR.",
+    "en": "The government decides on building a commercial power reactor after consulting the House of Representatives.",
+    "zh": "商业核电站的建设由政府在与国会协商后决定。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/45931"
+  },
+  {
+   "id": "perizinan-berusaha",
+   "regulasi_id": "uu-6-2023",
+   "pasal": null,
+   "label": "UU 6/2023 Pasal 43 angka 7 (mengubah Pasal 17 UU 10/1997)",
+   "judul": {
+    "id": "Perizinan sesudah UU Cipta Kerja",
+    "en": "Licensing after the Job Creation Law",
+    "zh": "《创造就业法》后的许可"
+   },
+   "ringkas": {
+    "id": "Membangun, mengoperasikan, dan membongkar reaktor serta instalasi nuklir wajib memenuhi perizinan berusaha dari Pemerintah Pusat.",
+    "en": "Building, operating and decommissioning reactors and nuclear installations requires a business licence from the central government.",
+    "zh": "反应堆及核设施的建设、运行和退役须取得中央政府的经营许可。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/246523"
+  },
+  {
+   "id": "izin-reaktor",
+   "regulasi_id": "pp-2-2014",
+   "pasal": "4",
+   "label": "PP 2/2014 Pasal 4",
+   "judul": {
+    "id": "Urutan izin reaktor",
+    "en": "Reactor licence sequence",
+    "zh": "反应堆许可顺序"
+   },
+   "ringkas": {
+    "id": "Izin pembangunan reaktor terdiri atas izin tapak lalu izin konstruksi; pengoperasian dan pembongkaran berizin tersendiri.",
+    "en": "A construction licence comprises a site licence and then a construction licence; operation and decommissioning are licensed separately.",
+    "zh": "建设许可包括厂址许可和建造许可;运行与退役另行许可。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/5439"
+  },
+  {
+   "id": "lama-izin-tapak",
+   "regulasi_id": "pp-2-2014",
+   "pasal": "19",
+   "label": "PP 2/2014 Pasal 19",
+   "judul": {
+    "id": "Lama penilaian izin tapak",
+    "en": "Site licence review time",
+    "zh": "厂址许可审查时限"
+   },
+   "ringkas": {
+    "id": "Kepala BAPETEN menilai permohonan izin tapak paling lama dua tahun sejak dokumen lengkap; perbaikan dokumen dapat menambah waktu.",
+    "en": "The nuclear regulator assesses a site licence application within two years of a complete file; revisions can add time.",
+    "zh": "核监管机构在文件齐备后两年内完成厂址许可审查,补正可延长时间。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/5439"
+  },
+  {
+   "id": "target-bauran",
+   "regulasi_id": "pp-40-2025",
+   "pasal": "12",
+   "label": "PP 40/2025 Pasal 12",
+   "judul": {
+    "id": "Sasaran porsi nuklir",
+    "en": "Nuclear share targets",
+    "zh": "核能占比目标"
+   },
+   "ringkas": {
+    "id": "Kebijakan Energi Nasional memberi peran nuklir bila keekonomiannya terpenuhi: 0,4 sampai 0,5 persen pada 2032, 2,8 sampai 3,4 persen pada 2040, 6,8 sampai 7,0 persen pada 2050, dan 11,7 sampai 12,1 persen pada 2060.",
+    "en": "The National Energy Policy gives nuclear a role where economics allow: 0.4 to 0.5 percent in 2032, 2.8 to 3.4 percent in 2040, 6.8 to 7.0 percent in 2050, and 11.7 to 12.1 percent in 2060.",
+    "zh": "国家能源政策规定在经济性达标时发展核能:2032年0.4至0.5%,2040年2.8至3.4%,2050年6.8至7.0%,2060年11.7至12.1%。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/328789"
+  },
+  {
+   "id": "syarat-pltn",
+   "regulasi_id": "pp-40-2025",
+   "pasal": "55",
+   "label": "PP 40/2025 Pasal 55",
+   "judul": {
+    "id": "Syarat lokasi dan persetujuan PLTN",
+    "en": "Siting and approval conditions",
+    "zh": "选址与批准条件"
+   },
+   "ringkas": {
+    "id": "Lokasi dipilih dengan mempertimbangkan paling sedikit keamanan dari bencana geologi, daerah tidak padat penduduk, dan bukan lumbung pangan. Pembangunan dan pengoperasian harus disetujui badan pengawas dan berdasarkan rekomendasi organisasi pelaksana program energi nuklir.",
+    "en": "Siting considers at least safety from geological hazards, low population density, and not a food production centre. Construction and operation need the regulator's approval and rest on a recommendation of the nuclear programme organisation.",
+    "zh": "选址至少考虑地质灾害安全、人口不密集且非粮食主产区。建设和运行须经监管机构批准,并以核能计划执行组织的建议为依据。"
+   },
+   "sumber_url": "https://peraturan.bpk.go.id/Details/328789"
+  }
+ ],
+ "jumlah": 8
+}

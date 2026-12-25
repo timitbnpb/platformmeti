@@ -1,11 +1,12 @@
 /* /admin: tab Koreksi (antrean usulan perbaikan) dan tab Jejak audit. Server: /api/admin/koreksi, /api/admin/jejak.
    Cari, saringan, urut, dan halaman diurus tabel bersama (admin_tabel.js); jejak disaring server. */
-import { t, ada, tanggal, tanggalDariUnix, jam } from "/i18n.js";
+import { t, ada, tanggal, tanggalDariUnix, jam, kamusMalas } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { data, kepalaTab, ubinKepala, keadaan, aman, detik, semuaHalaman } from "/admin_umum.js";
 import { pasangTabel } from "/admin_tabel.js";
 import { nilaiKolom, labelKolom } from "/inti/koreksi.js";
+import { PROV } from "/inti/prov_singkat.js";
 
 const STATUS = ["baru", "setuju", "tolak"];
 const BERKAS = { organisasi: "organisasi", proyek: "proyek", regulasi: "regulasi", orang: "orang" };
@@ -28,18 +29,32 @@ function entitasSel(r, P) {
   return `<span class="jm-adm-ent">${ini}<span class="jm-adm-id">${h ? `<a href="${esc(h)}">${esc(nama)}</a>` : `<b>${esc(nama)}</b>`}<small>${esc(ada("kor.e." + r.entitas) ? t("kor.e." + r.entitas) : r.entitas)}</small></span></span>`;
 }
 
+/* Koreksi yang disetujui hanya mengubah statusnya; nilainya baru berubah di layar lewat isian pembetulan (docs/perencanaan/SISTEM-ISIAN.md §6).
+   Usulan berupa teks bebas, jadi hanya yang cocok dengan medan spek yang diisikan; sisanya diisi admin di formulir sebelum dikirim. */
+const MEDAN_ISIAN = { provinsi: "prov", pengembang: "pemilik" };
+function usulIsian(spek, labelOpsi, r) {
+  const v = String(r.nilai_usulan ?? "").trim(), sama = (a) => String(a).toLowerCase() === v.toLowerCase();
+  if (r.kolom === "koordinat") { const [lat, lng] = v.split(/[,;]\s*/).map(Number); return Number.isFinite(lat) && Number.isFinite(lng) ? { lat, lng } : {}; }
+  const m = spek.medan.find((x) => x.nama === (MEDAN_ISIAN[r.kolom] ?? r.kolom));
+  if (!m || !v) return {};
+  const nilai = m.jenis === "prov" ? Object.keys(PROV).find((k) => sama(PROV[k][0])) : m.jenis === "angka" ? parseFloat(v.replace(",", ".")) // ponytail: "1.200 MW" terbaca 1,2; admin memeriksa formulir sebelum mengirim
+    : m.jenis === "pilih" ? m.opsi.find((o) => sama(o) || sama(labelOpsi(m.nama, o))) : ["teks", "panjang", "tautan", "tanggal"].includes(m.jenis) ? v : undefined;
+  return nilai == null || Number.isNaN(nilai) ? {} : { [m.nama]: nilai };
+}
+
 /* ---------------- Koreksi ---------------- */
 export function panelKoreksi(panel) {
   const S = { baris: [], ctl: null, P: {}, pilih: null };
   let tabel = null;
   panel.innerHTML = `${kepalaTab("ubah", "kor.tab.ey", "kor.tab.j", "kor.tab.d")}
-    <div id="kDaftar" aria-live="polite"></div>
+    <div id="kKabar" aria-live="polite"></div><div id="kDaftar" aria-live="polite"></div>
     <dialog class="jm-dlg" id="kTinjau" aria-labelledby="kTinjauJ"></dialog>`;
   const $ = (i) => panel.querySelector("#" + i), dlg = $("kTinjau");
   $("kDaftar").addEventListener("click", (e) => {
     const b = e.target.closest("button"), a = b?.dataset.aksi;
     if (a === "ulang") muat();
     else if (a === "setuju" || a === "tolak") tinjau(a, S.baris.find((r) => String(r.id) === b.dataset.id));
+    else if (a === "terap") terapkan(b, S.baris.find((r) => String(r.id) === b.dataset.id));
   });
   dlg.addEventListener("click", (e) => { if (e.target.closest('[data-aksi="batal"]')) dlg.close(); });
   dlg.addEventListener("submit", kirim);
@@ -63,7 +78,8 @@ export function panelKoreksi(panel) {
   const labelEnt = (v) => (ada("kor.e." + v) ? t("kor.e." + v) : v);
   const bandingHtml = (r) => `<div class="jm-adm-banding"><span><small>${esc(t("kor.f.sekarang"))}</small>${esc(sekarang(r) || t("kor.kosong"))}</span><span class="jm-adm-usul"><small>${esc(t("kor.f.usulan"))}</small>${esc(r.nilai_usulan)}</span></div>`;
   const sumberHtml = (r) => { const u = aman(r.sumber_url); const dok = r.dokumen_nama ? `<a class="jm-tbl jm-tbl-kecil" href="/api/koreksi/${encodeURIComponent(r.id)}/dokumen" target="_blank" rel="noopener">${ikon("tautan", 16)}${esc(t("kor.dok_buka"))}</a>` : ""; return (u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40))}</a>` : "-") + dok; };
-  const putusHtml = (r) => (r.status !== "baru" ? pilSt(r.status) : `<div class="jm-sel-aksi"><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-aksi="setuju" data-id="${esc(r.id)}">${ikon("centang", 16)}${esc(t("kor.setujui"))}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-aksi="tolak" data-id="${esc(r.id)}">${ikon("silang", 16)}${esc(t("kor.tolak"))}</button></div>`);
+  const terapHtml = (r) => (r.status === "setuju" && BERKAS[r.entitas] ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="terap" data-id="${esc(r.id)}">${ikon("ubah", 16)}${esc(t("kor.terap"))}</button>` : "");
+  const putusHtml = (r) => (r.status !== "baru" ? '<div class="jm-sel-aksi">' + pilSt(r.status) + terapHtml(r) + "</div>" : `<div class="jm-sel-aksi"><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-aksi="setuju" data-id="${esc(r.id)}">${ikon("centang", 16)}${esc(t("kor.setujui"))}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-aksi="tolak" data-id="${esc(r.id)}">${ikon("silang", 16)}${esc(t("kor.tolak"))}</button></div>`);
   function gambar() {
     const el = $("kDaftar"); if (!el) return;
     ubinKepala(panel, STATUS.map((x, i) => ({ ikon: ["lonceng", "centang", "silang"][i], nilai: S.baris.filter((r) => r.status === x).length, label: t("kor.k." + x) })));
@@ -78,6 +94,24 @@ export function panelKoreksi(panel) {
       { k: "status", judul: t("kor.f.status"), sembunyi: true, saring: true, label: (v) => (ada("kor.s." + v) ? t("kor.s." + v) : v) },
       { k: "aksi", judul: t("admin.k.aksi"), urut: false, cari: false, csv: false, nilai: () => null, tampil: putusHtml },
     ] });
+  }
+
+  /* Buka pembetulan terisi: nilai yang sekarang tampil ditimpa usulan koreksi. Terbit langsung karena koreksinya sudah disetujui. */
+  async function terapkan(tbl, r) {
+    if (!r) return;
+    const kabar = (jenis, teks) => { $("kKabar").innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
+    tbl.disabled = true; kabar("ok", "");
+    try {
+      const [{ bukaBorangIsian, SPEK, borang: B }] = await Promise.all([import("/admin_isian.js"), kamusMalas("/admin_isian.js")]);
+      const lama = await B.nilaiSekarang(r.entitas, r.entitas_id);
+      if (!lama) { kabar("galat", t("kor.terap.hilang")); return; }
+      bukaBorangIsian({ kode: r.entitas, cara: "ubah", sasaran: r.entitas_id, nilai: { ...lama, ...usulIsian(SPEK.get(r.entitas), B.labelOpsi, r) }, sumber_url: aman(r.sumber_url), catatan: t("kor.terap.catatan", { id: r.id }),
+        kirim: async (d) => {
+          const h = await B.kirimIsian({ jenis: r.entitas, cara: "ubah", sasaran: r.entitas_id, isi: d.isi, sumber_url: d.sumber_url, catatan: d.catatan, terbit: true }, d.berkas || []);
+          kabar(h.berkasGagal ? "galat" : "ok", t(h.berkasGagal ? "kor.terap.gambar" : "kor.terap.ok"));
+        } });
+    } catch (e) { kabar("galat", galatTeks(e.kode || "umum")); }
+    finally { tbl.disabled = false; }
   }
 
   function tinjau(aksi, r) {

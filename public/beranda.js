@@ -6,7 +6,7 @@ import { t, ada, angka, tanggal, namaBulan, bahasa } from "/i18n.js";
 import { esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { pasangBasi } from "/inti/umur.js";
-import { pilStatus } from "/inti/ikon_tek.js";
+import { pilStatus, ikonTek } from "/inti/ikon_tek.js";
 import { rumahTek } from "/inti/rumah_tek.js";
 import { muatAngka, angkaKunci } from "/inti/angka_kunci.js";
 import { kodeHal, SEMUA } from "/inti/peta_situs.js";
@@ -17,7 +17,7 @@ const ambil = (u) => fetch(u, { credentials: "same-origin" }).then((r) => { if (
 const aman = (u) => (/^(https?:\/\/|\/(?!\/))/i.test(u || "") ? u : "");
 const tautanHtml = (u) => `href="${esc(aman(u) || "/")}"${/^https?:/i.test(u || "") ? ' target="_blank" rel="noopener noreferrer"' : ""}`;
 const fmt = (n) => angka(n, { desimal: Number.isInteger(n) ? 0 : n < 20 && Math.abs(n * 10 - Math.round(n * 10)) > 1e-6 ? 2 : 1 });
-let B = null, P = null, SAYA = null, jenis = "semua";
+let B = null, P = null, SAYA = null, jenis = "semua", modePeta = "mw", bawah = null;
 
 /* ---------- kondisi nasional ---------- */
 const sumber = (a) => `<p class="bd-sbr">${a.sumber?.url ? `<a ${tautanHtml(a.sumber.url)}>${esc(a.sumber.pendek || a.sumber.nama)}</a>` : esc(a.sumber?.nama)}${String(a.sumber?.nama).includes(a.tahun) ? "" : ", " + esc(a.tahun)}</p>`;
@@ -51,13 +51,37 @@ function gambarAngka() {
       <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t(p.tahun && p.tahun !== a.tahun ? "bd.banding_th" : "bd.banding", { nama: p.nama, n: fmt(p.nilai) + (a.satuan === "%" ? "%" : " " + a.satuan), tahun: p.tahun }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${a.lewat_jadwal ? `<span class="bd-sbr">${esc(t("bd.k.lewat", { n: angka(a.lewat_jadwal) }))}</span>` : ""}${mini(a.seri)}</a>`;
   }).join("");
 }
+/* strip katalog (pengguna masuk): jumlah yang sama dengan halaman tujuannya, bertanggal potret */
+function gambarStrip() {
+  const el = $("bdStrip"), h = B.hitung;
+  if (!B.katalog || !h) return;
+  const s = [["bd.isi.proyek", h.proyek, "/proyek", "proyek"], ["beranda.k.organisasi", h.organisasi, "/direktori", "gedung"], ["beranda.k.regulasi", angkaKunci("regulasi_berlaku")?.nilai, "/regulasi", "regulasi"], ["bd.isi.dokumen", h.dokumen, "/pustaka", "buku"], ["ps.h.wilayah", B.provinsi.length, "/wilayah", "peta"]].filter((x) => x[1]);
+  el.hidden = false;
+  el.innerHTML = `<ul>${s.map(([k, n, u, ik]) => `<li><a href="${esc(u)}">${ikon(ik, 20)}<b>${esc(angka(n))}</b><span>${esc(t(k))}</span></a></li>`).join("")}</ul><p class="bd-sbr">${esc(t("bd.baru.s", { tanggal: tanggal(B.dibangun_pada) }))}</p>`;
+}
+/** Titik peta dari deret [x, y, x, y, ...] yang sudah diproyeksikan pipa. */
+function lingkarHtml(a, kelas, r) { let s = ""; for (let i = 0; i < a.length; i += 2) s += `<circle class="${esc(kelas)}" cx="${Number(a[i])}" cy="${Number(a[i + 1])}" r="${Number(r)}"/>`; return s; }
+const ovHtml = (href, ik, judul, n, u, rows) => `<a class="bd-ov" href="${esc(href)}"><span class="bd-ov-h">${ikon(ik, 18)}${esc(judul)}</span><span class="bd-ov-n"><b>${esc(n)}</b> ${esc(u)}</span>${rows.map(([a, v]) => `<span class="bd-ov-r"><span>${esc(a)}</span><b>${esc(v)}</b></span>`).join("")}</a>`;
+/** Mode titik peta: institusi dan proyek bertitik, dengan empat kartu cakupan. */
+function petaTitik(el, sakelar) {
+  const K = B.katalog, h = B.hitung, lab = (awal, k) => (ada(awal + k) ? t(awal + k) : k);
+  el.innerHTML = exHtml({
+    ikon: "peta", topik: t("bd.peta.ey"), judulHtml: esc(t("beranda.bt.peta")), subHtml: esc(t("beranda.bt.peta.d") + " " + t("bd.peta.pro", { o: angka(K.titik.n_org), ototal: angka(h.organisasi), n: angka(K.titik.n_proyek), total: angka(h.proyek) })),
+    isiHtml: sakelar + `<svg class="bd-peta bd-peta-polos" viewBox="0 0 ${Number(P.w)} ${Number(P.h)}" role="group" aria-label="${esc(t("beranda.bt.peta"))}">${P.jalur.map(([k, d]) => { const x = B.provinsi.find((y) => String(y.kode) === k); return `<a href="/wilayah/${esc(k)}" aria-label="${esc(x?.nama ?? k)}"><path d="${esc(d)}"><title>${esc(x?.nama ?? k)}</title></path></a>`; }).join("")}${lingkarHtml(K.titik.proyek, "bd-t-p", 2.4)}${lingkarHtml(K.titik.org, "bd-t-o", 3.2)}</svg>
+      <ul class="bd-leg">${[["o", "org"], ["p", "pro"]].map(([c, k]) => `<li><svg class="bd-peta" viewBox="0 0 14 14" aria-hidden="true"><circle class="bd-t-${esc(c)}" cx="7" cy="7" r="5"/></svg>${esc(t("beranda.bt.peta.l." + k))}</li>`).join("")}</ul>
+      <div class="bd-ovs">${ovHtml("/rantai-global", "pabrik", t("beranda.bt.rantai"), angka(K.rantai.mwp / 1000, { desimal: 1 }), "GWp", [[t("beranda.ds.l.lokal"), angka(K.rantai.lokal) + " MWp"], [t("beranda.ds.l.ekspor"), angka(K.rantai.ekspor) + " MWp"]])}${ovHtml("/proyek", "jam", t("bd.peta.lewat"), angka(K.lewat.n), t("beranda.tek.n"), K.lewat.tek.map(([k, n]) => [lab("beranda.tek.", k), angka(n)]))}${ovHtml("/pustaka", "buku", t("beranda.bt.riset"), angka(K.dokumen.n), t("beranda.jn.dokumen"), K.dokumen.jenis.map(([k, n]) => [lab("beranda.bt.j.", k), angka(n)]))}${ovHtml("/metode", "metode", t("beranda.bt.cakupan"), angka(h.proyek + h.organisasi + h.regulasi), t("beranda.bt.cakupan.u"), [[t("bd.peta.c.pro"), angka(h.proyek - K.titik.n_proyek)], [t("beranda.bt.c.org"), angka(h.organisasi - K.titik.n_org)]])}</div>`,
+    kakiHtml: `<p class="bd-sbr">${esc(t("bd.baru.s", { tanggal: tanggal(B.dibangun_pada) }))}</p>` + lihatSemuaHtml("/peta", t("ps.h.peta")),
+  });
+}
 function gambarPeta() {
   const el = $("bdPeta"), prov = B.provinsi.filter((x) => Number.isFinite(x.mw_terpasang)), per = new Map(B.provinsi.map((x) => [String(x.kode), x]));
   const batas = [50, 250, 750], kelas = (v) => (!Number.isFinite(v) ? 0 : 1 + batas.filter((b) => v >= b).length), teratas = prov.toSorted((a, b) => b.mw_terpasang - a.mw_terpasang).slice(0, 6);
   const isi = (x) => (Number.isFinite(x?.mw_terpasang) ? `${angka(x.mw_terpasang, { desimal: 0 })} MW` : t("bd.kosong"));
+  const sakelar = B.katalog ? `<div class="bd-saring bd-saring-2" role="group" aria-label="${esc(t("bd.peta.ey"))}">${["mw", "titik"].map((m) => `<button type="button" data-peta="${esc(m)}" aria-pressed="${esc(m === modePeta)}">${esc(t("bd.peta.m." + m))}</button>`).join("")}</div>` : "";
+  if (sakelar && modePeta === "titik") { petaTitik(el, sakelar); return; }
   el.innerHTML = exHtml({
     ikon: "peta", topik: t("bd.peta.ey"), judulHtml: esc(t("bd.peta.j")), subHtml: esc(t("bd.peta.s", { tahun: Math.max(...B.provinsi.map((x) => x.tahun_terpasang || 0)) }) + (angkaKunci("kapasitas_terbarukan") ? " " + t("bd.peta.beda", { jumlah: angka(prov.reduce((n, x) => n + x.mw_terpasang, 0), { desimal: 0 }), nasional: angka(angkaKunci("kapasitas_terbarukan").nilai) }) : "")),
-    isiHtml: `<svg class="bd-peta" viewBox="0 0 ${P.w} ${P.h}" role="group" aria-label="${esc(t("bd.peta.j"))}">${P.jalur.map(([k, d]) => { const x = per.get(k); return `<a href="/wilayah/${esc(k)}" aria-label="${esc(x?.nama ?? k)}: ${esc(isi(x))}"><path class="k${kelas(x?.mw_terpasang)}" d="${esc(d)}"><title>${esc(x?.nama ?? k)}: ${esc(isi(x))}</title></path></a>`; }).join("")}</svg>
+    isiHtml: sakelar + `<svg class="bd-peta" viewBox="0 0 ${P.w} ${P.h}" role="group" aria-label="${esc(t("bd.peta.j"))}">${P.jalur.map(([k, d]) => { const x = per.get(k); return `<a href="/wilayah/${esc(k)}" aria-label="${esc(x?.nama ?? k)}: ${esc(isi(x))}"><path class="k${kelas(x?.mw_terpasang)}" d="${esc(d)}"><title>${esc(x?.nama ?? k)}: ${esc(isi(x))}</title></path></a>`; }).join("")}</svg>
       <ul class="bd-leg">${[1, 2, 3, 4, 0].map((k) => `<li><svg class="bd-peta" viewBox="0 0 14 14" aria-hidden="true"><path class="k${k}" d="M0 0h14v14H0z"/></svg>${esc(k === 0 ? t("bd.kosong") : k === 1 ? t("bd.leg.bawah", { n: angka(batas[0]) }) : k === 4 ? t("bd.leg.atas", { n: angka(batas[2]) }) : t("bd.leg.antara", { a: angka(batas[k - 2]), b: angka(batas[k - 1]) }))}</li>`).join("")}</ul>
       <ol class="bd-puncak">${teratas.map((x) => `<li><a href="/wilayah/${esc(x.kode)}"><span>${esc(x.nama)}</span><b>${esc(isi(x))}</b></a></li>`).join("")}</ol>`,
     kakiHtml: lihatSemuaHtml("/wilayah", t("bd.peta.semua")),
@@ -103,11 +127,24 @@ function gambarIsi() {
 function gambarAgenda() {
   /* agenda hanya bila ada acara dalam 90 hari; selain itu kolom ini berisi ringkasan isi platform */
   const hari = (n) => new Date(Date.now() + 7 * 36e5 + n * 864e5).toISOString().slice(0, 10), kini = hari(0), batas = hari(90), a = (B.agenda || []).filter((x) => (x.tanggal_selesai || x.tanggal) >= kini && x.tanggal <= batas);
-  if (!a.length) { gambarIsi(); return; }
+  if (!a.length) { if (B.katalog) $("bdAgenda").hidden = true; else gambarIsi(); return; }
   $("bdAgenda").innerHTML = exHtml({
     ikon: "kalender", topik: t("bd.agenda.ey"), judulHtml: esc(t("bd.agenda.j")),
-    isiHtml: `<ul class="bd-d">${a.map((x) => { const h = +x.tanggal.slice(8, 10), b = namaBulan(x.tanggal); return `<li><a class="bd-b" ${tautanHtml(x.tautan || "/kalender")}><time class="bd-tgl" datetime="${esc(x.tanggal)}"><b>${esc(h)}</b>${esc(b)}</time><span><strong>${esc(nama(x.judul))}</strong><small>${esc([tanggal(x.tanggal), x.tempat || x.provinsi].filter(Boolean).join(", "))}</small></span></a></li>`; }).join("")}</ul>`,
+    isiHtml: `<ul class="bd-ag">${a.map((x) => { const h = +x.tanggal.slice(8, 10), b = namaBulan(x.tanggal); return `<li><a class="bd-b" ${tautanHtml(x.tautan || "/kalender")}><time class="bd-tgl" datetime="${esc(x.tanggal)}"><b>${esc(h)}</b>${esc(b)}</time><span><strong>${esc(nama(x.judul))}</strong><small>${esc([tanggal(x.tanggal), x.tempat || x.provinsi].filter(Boolean).join(", "))}</small></span></a></li>`; }).join("")}</ul>`,
     kakiHtml: lihatSemuaHtml("/kalender", t("bd.agenda.semua")),
+  });
+}
+
+/* proyek terbaru di katalog, di samping perubahan terbaru; tiap baris membuka profil proyeknya */
+const barisProyek = (x) => `<li><a href="/p/${encodeURIComponent(x.id)}"><span class="bd-pb-u jm-tek-${esc(x.tek)}">` + ikonTek(x.tek) + `${Number.isFinite(x.mw) ? `<b>${esc(fmt(x.mw))}</b><small>MW</small>` : ""}</span><span class="bd-pb-t"><strong>${esc(x.nama)}</strong><span>` + pilStatus(x.status) + `<small>${esc([ada("beranda.tek." + x.tek) && t("beranda.tek." + x.tek), x.prov].filter(Boolean).join(", "))}</small></span></span></a></li>`;
+const proyekBaruHtml = (p) => p.map(barisProyek).join("");
+function gambarKatalog() {
+  const p = B.katalog?.proyek_baru || [], el = $("bdKatalog");
+  if (!p.length) { el.hidden = true; return; }
+  el.innerHTML = exHtml({
+    ikon: "proyek", topik: t("beranda.proyek.ey"), judulHtml: esc(t("beranda.proyek")), subHtml: esc(t("beranda.proyek.sub")),
+    isiHtml: `<ul class="bd-pb">${proyekBaruHtml(p)}</ul>`,
+    kakiHtml: `<p class="bd-sbr">${esc(t("beranda.ds.diperbarui", { tanggal: tanggal(p[0].tanggal) }))}</p>` + lihatSemuaHtml("/proyek", t("beranda.lihat.proyek")),
   });
 }
 
@@ -121,9 +158,9 @@ function gambarPeluang() {
   });
   const s = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi", "ditunda", "dibatalkan", "tidak-diketahui"].map((k) => [k, B.tahap?.[k]]).filter(([, v]) => v?.n);
   if (!s.length) { $("bdTahap").hidden = true; return; }
-  const n = s.reduce((u, [, v]) => u + v.n, 0);
+  const n = s.reduce((u, [, v]) => u + v.n, 0), tunda = B.tahap.ditunda?.n || 0, batal = B.tahap.dibatalkan?.n || 0; // "aktif" sama dengan angka proyek di puncak halaman
   $("bdTahap").innerHTML = exHtml({
-    ikon: "proyek", topik: t("bd.thp.ey"), judulHtml: esc(t("bd.thp.j", { n: angka(n) })), subHtml: esc(t("bd.thp.s")),
+    ikon: "proyek", topik: t("bd.thp.ey"), judulHtml: esc(t("bd.thp.j", { n: angka(n) })), subHtml: esc(t("bd.thp.s", { aktif: angka(n - tunda - batal), tunda: angka(tunda), batal: angka(batal) })),
     isiHtml: palang(s.map(([k, v]) => ({ href: "/proyek?status=" + k, kepala: pilStatus(k), v: v.mw, ket: t("bd.thp.n", { n: angka(v.n) }) }))),
     kakiHtml: lihatSemuaHtml("/proyek", t("bd.thp.semua")),
   });
@@ -156,13 +193,13 @@ function gambarTamu() {
 }
 
 function gambar() {
-  gambarTamu(); gambarBauran(); gambarAngka(); gambarTek(); gambarPeta(); gambarJelajah();
+  gambarTamu(); gambarBauran(); gambarAngka(); gambarStrip(); gambarTek(); gambarPeta(); gambarJelajah();
   if (!B.minggu) {   // tamu: potretnya tidak memuat baris rinci, jadi isi platform mengisi tempat peluang di samping tahap proyek
     $("bdMinggu").hidden = true; $("bdPeluang").hidden = true; $("bdProyek").append($("bdAgenda"));
     $("bdLead").dataset.i18n = "bd.lead_tamu"; $("bdLead").textContent = t("bd.lead_tamu");
   }
   pasangBasi($("bdAngka"), B.dibangun_pada, (n) => t("umur.basi", { tanggal: tanggal(B.dibangun_pada), n: angka(n) }));
-  nanti(() => { if (B.minggu) gambarMinggu(); gambarAgenda(); gambarPeluang(); });
+  nanti(() => { if (B.minggu) { gambarMinggu(); gambarKatalog(); } gambarAgenda(); gambarPeluang(); bawah?.gambarBawah($("bdBawah"), B, P); });
 }
 async function main() {
   const data = Promise.all([muatAngka(), ambil("/data/beranda.json"), ambil("/data/beranda_peta.json")]);
@@ -175,6 +212,8 @@ async function main() {
   };
   await mulai();
   $("bdBaru").addEventListener("click", (e) => { const b = e.target.closest("[data-j]"); if (!b || b.dataset.j === jenis) return; jenis = b.dataset.j; nanti(() => { gambarMinggu(); $("bdBaru").querySelector(`[data-j="${CSS.escape(jenis)}"]`)?.focus(); }); });
+  // sakelar peta: tombol berganti seketika, peta digambar ulang sesudah satu bingkai
+  $("bdPeta").addEventListener("click", (e) => { const b = e.target.closest("[data-peta]"); if (!b || b.dataset.peta === modePeta) return; modePeta = b.dataset.peta; for (const x of b.parentElement.children) x.setAttribute("aria-pressed", String(x === b)); nanti(() => { gambarPeta(); $("bdPeta").querySelector(`[data-peta="${modePeta}"]`)?.focus(); }); });
   document.addEventListener("jm:bahasa", () => B && nanti(gambar));
   if (SAYA?.masuk) {
     gambarPilihan().catch(() => {});
@@ -186,6 +225,13 @@ async function main() {
       import("/inti/tahukah.js").then((m) => m.pasangTahukah($("tahukah"), bhs)).catch(() => {});
       import("/inti/produk_meti.js").then((m) => m.pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 })).catch(() => {});
     }, { rootMargin: "400px" }).observe($("kaki"));
+    // pelaku, pintu halaman, dan cakupan data: tempatnya dipesan di CSS, isinya baru diminta saat mendekati layar
+    if (B?.katalog) { const w = $("bdBawah"); w.hidden = false; new IntersectionObserver((es, io) => {
+      if (!es.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/beranda_bawah.css"; document.head.append(l);
+      import("/beranda_bawah.js").then((m) => { bawah = m; m.gambarBawah(w, B, P); }).catch(() => { w.hidden = true; });
+    }, { rootMargin: "600px" }).observe(w); }
     import("/inti/beranda_peran.js").then((m) => m.pasangBerandaPeran($("berandaPeran"), SAYA)).catch(() => {});
     import("/inti/tur.js").then((m) => m.pasangTur()).catch(() => {});
   }

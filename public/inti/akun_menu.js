@@ -30,10 +30,12 @@ export function akunMenuHtml(saya) {
       <a role="menuitem" href="/buat-event" id="am-event">${ikon("tiket", 20)}<span data-i18n="am.event">${esc(t("am.event"))}</span><span class="jm-am-lencana" id="amEvent" hidden></span></a>
       ${taut("/ruang-kerja", ikon("koper", 20), "am.ruang")}
       ${taut("/setor-dokumen", ikon("unggah", 20), "am.setor")}
+      ${taut("/isi-data", ikon("ubah", 20), "ps.h.isi-data")}
       ${butir("pesan", IK_PESAN, "am.pesan", '<span class="jm-am-lencana" id="amBelum" hidden></span>')}
       ${taut("/langganan", ikon("surel", 20), "am.langganan")}
       ${butir("surel", ikon("lencana", 20), "am.surel")}
       ${adm ? taut("/admin", ikon("perisai", 20), "nav.admin", "am-kerja") : ""}
+      ${/^\d{2}$/.test(saya.wilayah_kode || "") ? taut(`/meti-wilayah/${saya.wilayah_kode}/kelola`, ikon("wilayah", 20), "am.wilayah_admin") : ""}
       ${taut("/ganti-sandi", ikon("kunci", 20), "am.sandi")}
       ${butir("tur", ikon("tanya", 20), "tur.ulang")}
       <button type="button" role="menuitem" data-am="pasang" id="am-pasang" hidden>${ikon("tambah", 20)}<span data-i18n="am.pasang">${esc(t("am.pasang"))}</span></button>

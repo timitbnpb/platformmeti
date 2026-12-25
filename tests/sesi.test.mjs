@@ -133,7 +133,7 @@ test("R6 GET /api/saya: tamu, masuk, tanpa surel, no-store + Vary Cookie", async
   const r = await kirim(minta("/api/saya", { cookie: c }));
   const j = await r.json();
   assert.ok(Number.isInteger(j.id));
-  assert.deepEqual(j, { masuk: true, id: j.id, peran: "wilayah", nama: "Nama Uji", bahasa: "id", cakupan_prov: "32", super: false, wajib_ganti: false, wilayah_kode: null });
+  assert.deepEqual(j, { masuk: true, id: j.id, peran: "wilayah", nama: "Nama Uji", bahasa: "id", cakupan_prov: "32", super: false, wajib_ganti: false, wilayah_kode: "32" });
   assert.equal(r.headers.get("cache-control"), "private, no-store");
   assert.equal(r.headers.get("vary"), "Cookie");
   assert.ok(!JSON.stringify(j).includes("@"));

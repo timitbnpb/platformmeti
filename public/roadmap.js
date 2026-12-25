@@ -17,6 +17,7 @@ const lbl = (v) => (ada("rm.v." + v) ? t("rm.v." + v) : esc(v));
 const pilKelas = { Pasti: "jm-pil-ok", Bersyarat: "jm-pil-warn", Tinggi: "jm-pil-bad", Sedang: "jm-pil-warn", Rendah: "jm-pil-ok" };
 const pil = (v) => `<span class="jm-pil ${pilKelas[v] || ""}">${lbl(v)}</span>`;
 const des = (x) => (Number.isInteger(x) ? 0 : Number.isInteger(x * 10) ? 1 : 2);
+let RESMI = null; // angka resmi anggota dari /api/anggota-angka; null = belum ditayangkan
 const rp = (juta) => {
   if (juta >= 1000) { const x = juta / 1000; return t("rm.rp_miliar", { n: angka(x, { desimal: des(x) }) }); }
   if (juta < 1) return t("rm.rp_ribu", { n: angka(juta * 1000) });
@@ -264,11 +265,13 @@ function anggaranHtml() {
   const tabel = `<details class="rm-rinci rm-rv"><summary>${ikon("tabel", 18)}<span>${esc(t("rm.ang.tabel"))}</span></summary><div class="rm-gulir-tabel"><table class="jm-tabel"><thead><tr><th>${esc(t("rm.t.kode"))}</th><th>${esc(t("rm.t.program"))}</th><th>${esc(t("rm.t.kelas"))}</th><th>${esc(t("rm.t.dana"))}</th><th>${esc(t("rm.t.anggaran"))}</th></tr></thead><tbody>
     ${D.PROGRAM.map((p) => `<tr><td><a href="#${p.id}">${p.id}</a></td><td>${esc(p.nama)}</td><td>${pil(p.kelas)}</td><td>${esc(p.dana)}</td><td>${esc(rp(p.anggaran))}</td></tr>`).join("")}
     ${["Pasti", "Bersyarat"].map((k) => `<tr class="rm-jumlah"><td colspan="4">${esc(t("rm.d.total"))}: ${lbl(k)}</td><td>${esc(rp(jum(k)))}</td></tr>`).join("")}</tbody></table></div></details>`;
-  const tiga = [[A.pasti, "rm.ang.pasti"], [A.bersyarat, "rm.ang.bersyarat"], [A.iuranMaks, "rm.ang.iuran"]];
+  // Jumlah anggota hanya dari angka resmi (SURAT-ANGGOTA-UNIT.md P-10): sebelum ditayangkan, ubin iuran tidak tampil.
+  const individu = RESMI?.rinci?.jenis?.individu;
+  const tiga = [[A.pasti, t("rm.ang.pasti")], [A.bersyarat, t("rm.ang.bersyarat")], ...(individu ? [[individu * 0.35, t("rm.ang.iuran", { n: angka(individu), tanggal: tanggal(RESMI.tanggal) })]] : [])];
   return bab("anggaran", "", `${kepalaBag("kartu", "anggaran", t("rm.ang.j"), t("rm.ang.lead"))}
     <div class="rm-tumpuk rm-tumpuk-besar rm-rv jm-gx" role="group" aria-label="${esc(t("rm.ang.bar"))}">${ps.map((p, i) => `<a class="rm-s${i % 7}" href="#${p.id}" data-j="${p.anggaran}" data-seg="${p.id}" data-tip="${esc(p.id + " " + p.nama + ": " + t("rm.tip.seg", { n: rp(p.anggaran), p: angka(p.anggaran / D.anggaran.pasti * 100, { desimal: 0 }) }))}" aria-label="${esc(t("rm.prog.buka", { kode: p.id }))}"></a>`).join("")}</div>
     <ul class="rm-biaya rm-biaya-2 rm-rv">${ps.map((p, i) => `<li><a href="#${p.id}" data-seg-l="${p.id}"><i class="rm-sw rm-s${i % 7}"></i><span><b>${p.id}</b> ${esc(p.nama)}</span><b>${esc(rp(p.anggaran))}</b></a></li>`).join("")}</ul>
-    <div class="rm-tiga">${tiga.map(([v, k]) => `<div class="rm-rv"><p class="rm-m-angka">${esc(rp(v))}</p><p class="rm-m-cat">${esc(t(k))}</p></div>`).join("")}</div>${tabel}`);
+    <div class="rm-tiga${tiga.length === 2 ? " rm-tiga-2" : ""}">${tiga.map(([v, teks]) => `<div class="rm-rv"><p class="rm-m-angka">${esc(rp(v))}</p><p class="rm-m-cat">${esc(teks)}</p></div>`).join("")}</div>${tabel}`);
 }
 
 const jalurHtml = (items) => `<ol class="rm-jalur rm-jalur-${Math.min(items.length, 5)}">${items.map((s, i) => `<li class="rm-rv"><span class="rm-j-titik">${i + 1}</span><h3>${esc(s.judul)}</h3>${s.tebal ? `<p class="rm-tebal">${esc(s.tebal)}</p>` : ""}${s.isi ? `<p>${esc(s.isi)}</p>` : ""}${daftar(s.daftar)}${s.kecil ? `<p class="rm-kecil">${esc(s.kecil)}</p>` : ""}${s.luaran ? `<p class="rm-j-luar">${esc(s.luaran)}</p>` : ""}</li>`).join("")}</ol>`;
@@ -470,6 +473,7 @@ function pasang() {
     $("rmIsi").innerHTML = `<div class="rm-galat" role="alert"><p>${esc(t("rm.galat"))}</p><button type="button" class="jm-tbl" data-ulang="halaman">${esc(t("rm.k.ulang"))}</button></div>`;
     return;
   }
+  RESMI = await api("/api/anggota-angka").then((d) => d.angka, () => null);
   gambar(true);
   pasang();
   await muatRingkas();

@@ -1,0 +1,443 @@
+{
+ "berkas": "penyedia_teknologi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pt_p_27ae5a4203",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "corsec.mpi@medcoenergi.com"
+     ],
+     "telepon": [
+      "+62212995330"
+     ],
+     "alamat": "The Energy Building 8th Fl, SCBD Lot 11A, Jl. Jend. Sudirman Kav. 52-53, Jakarta 12190"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://medcopower.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_bdd0f2d140",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "corpsec@baritorenewables.co.id"
+     ],
+     "telepon": [
+      "+62215306711"
+     ],
+     "alamat": "Wisma Barito Pacific II, 23rd Floor, Jl. Let. Jend. S. Parman Kav. 60, Jakarta 11410, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.baritorenewables.co.id"
+   }
+  },
+  {
+   "id": "pt_p_0ed65b38b8",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "corporate.communication@denera.co.id"
+     ],
+     "telepon": [
+      "+622150822026"
+     ],
+     "alamat": "Graha CIMB Niaga, Lt. 5, Jl. Jend. Sudirman Kav. 58, Jakarta Selatan 12190"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://denera.co.id/kontak"
+   }
+  },
+  {
+   "id": "pt_p_45c7d8a27f",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "press@masdar.ae"
+     ],
+     "telepon": [
+      "+97126533333"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://masdar.ae"
+   }
+  },
+  {
+   "id": "pt_p_206b0b2baf",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "marketing@meitech.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.meitech.co.id"
+   }
+  },
+  {
+   "id": "pt_p_214ed0e7e3",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+622184987154"
+     ],
+     "alamat": "Jl. Sumatra Blok B No. 85, Komplek Jatibening Indah, Jatibening, Pondok Gede, Kota Bekasi"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://pradananusaenergi.com/"
+   }
+  },
+  {
+   "id": "pt_p_343e7bc555",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "marketing@lifewithsun.com"
+     ],
+     "alamat": "Jl. H. Fachrudin No.19, RT.1/RW.7, Kebon Sirih, Tanah Abang, Central Jakarta, DKI Jakarta 10250"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://sunenergy.id/"
+   }
+  },
+  {
+   "id": "pt_p_35375c3fcd",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "humas@icongreen.id"
+     ],
+     "alamat": "PLN ICON PLUS Cawang, Kawasan PLN Cawang, Jl. Mayjen Sutoyo No.1, Cililitan, Kramat Jati, Jakarta"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://icongreen.id/elementor-205/"
+   }
+  },
+  {
+   "id": "pt_p_36d37582ec",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62217291369"
+     ],
+     "alamat": "Jl. Sultan Iskandar Muda Kav.30 RT.008/RW.009, Kel. Kebayoran Lama Selatan Kec. Kebayoran Lama Jakarta Selatan, DKI Jakarta 12240"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://iml.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_3ab080c19c",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+622150992901"
+     ],
+     "alamat": "Jl. Jend. Sudirman Kav. 29-31, 34th, 36th-43rd Floor, Jakarta 12920"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.pwc.com/id/en/about-us/contact-pwc-indonesia.html"
+   }
+  },
+  {
+   "id": "pt_p_5380eeb9d6",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+622273512360"
+     ],
+     "alamat": "The Suite @Metro Parahyangan Business Park, Jl. Soekarno Hatta No. 689 Bandung 40286"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://eleskaiatki.com/"
+   }
+  },
+  {
+   "id": "pt_p_5909a63fb6",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+622139711631"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://sesna.id/"
+   }
+  },
+  {
+   "id": "pt_p_68919c25c9",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "marketing@ppt-indonesia.com"
+     ],
+     "telepon": [
+      "+622287837955"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.ppt-indonesia.com/"
+   }
+  },
+  {
+   "id": "pt_p_83cc0319b3",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62254315001"
+     ],
+     "alamat": "Jl. Amerika I, Kawasan Industri Krakatau, Cilegon 42443 Banten"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.kce.co.id/en"
+   }
+  },
+  {
+   "id": "pt_p_8d4f51ae1f",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "info@primasinergi.co.id"
+     ],
+     "telepon": [
+      "+627615803343"
+     ],
+     "alamat": "Jl. Bakti No.17 A-B, Marpoyan Damai, Pekanbaru, Riau 28292"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://primasinergi.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_9e2c1b705c",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+622152917485"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.leinpower.com"
+   }
+  },
+  {
+   "id": "pt_p_b4ffda4abc",
+   "isi": {
+    "kontak_kantor": {
+     "alamat": "Jl. Pajajaran, Kel. Gandasari, Kec. Jatiuwung Tangerang 15137 - Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://jembo.co.id/id/"
+   }
+  },
+  {
+   "id": "pt_p_bf350e845a",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "info@neiraenergy.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://neiraenergy.com/"
+   }
+  },
+  {
+   "id": "pt_p_c029c82e47",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "contact@xolare.id"
+     ],
+     "telepon": [
+      "+622122702295"
+     ],
+     "alamat": "Plaza Simatupang Lt.6, Jl. TB Simatupang Kav. IS No.01, Jakarta Selatan 12310"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "http://www.xolare.id"
+   }
+  },
+  {
+   "id": "pt_p_c6ffabef89",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "info@solarion.co"
+     ],
+     "telepon": [
+      "+622158303619"
+     ],
+     "alamat": "CNI Center (C3) 2nd floor, JL. Puri Indah Blok 02 No.1-3, Kembangan, Jakarta 1160, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://solarion.id/"
+   }
+  },
+  {
+   "id": "pt_tk_841f573b",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "sales@ublix.co.id",
+      "marketing@ublix.co.id"
+     ],
+     "telepon": [
+      "+622152395702"
+     ],
+     "alamat": "Jl. Kamal Raya No. 88A – Menceng Jakarta Barat 11730"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://ublix.co.id/contact/"
+   }
+  },
+  {
+   "id": "pt_tk_ac531297",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "cs@birubatt.co.id"
+     ],
+     "telepon": [
+      "+622122667789"
+     ],
+     "alamat": "Jl. Manis Raya No.24, RT.001/RW.004, Manis Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15136"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://birubatt.id/"
+   }
+  },
+  {
+   "id": "kand_2d95b50052",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+622140080010"
+     ],
+     "alamat": "Jalan Indraprasta No 6, Kawasan Industri Kendal, Wonorejo, Kaliwungu Kendal, Jawa Tengah 51372"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://tmai.co.id/contact"
+   }
+  },
+  {
+   "id": "kand_2faa583af5",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "info@puragroup.com"
+     ],
+     "telepon": [
+      "+62291444361"
+     ],
+     "alamat": "Jl. AKBP Agil Kusumadya No. 203, Kudus"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://puragroup.com/"
+   }
+  },
+  {
+   "id": "kand_9b0730cbad",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62217463860608"
+     ],
+     "alamat": "Jl. Merpati Raya No. 44, Sawah Baru, Bintaro, Tangerang 15413"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://azetsurya.id/"
+   }
+  },
+  {
+   "id": "kand_b5a2fd54eb",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62225202682"
+     ],
+     "alamat": "Jl. Soekarno Hatta 442 Bandung 40254, Jawa Barat, Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.len.co.id/kontak/"
+   }
+  },
+  {
+   "id": "kand_c995ae5ab4",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+623216817841"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://sky.co.id/contactus"
+   }
+  },
+  {
+   "id": "pt_p_4edccffadf",
+   "isi": {
+    "kontak_kantor": {
+     "alamat": "Jl. Kapuk Kamal Kayu Besar No. 14, Penjaringan, Jakarta Utara"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://belsolar.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_790960a282",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "info@hit-int.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://hit-int.com/"
+   }
+  },
+  {
+   "id": "pt_p_a3b5b106e6",
+   "isi": {
+    "kontak_kantor": {
+     "alamat": "Grha Pertamina, Jl. Medan Merdeka Timur No. 11-13, Jakarta 10110 Indonesia"
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+/* Pilihan tampilan Daftar atau Kartu (inti/tampilan.js) dan deret pil saring berhitungan. Dipakai /tentang dan /berita. */
+.jm-tampil>button{display:inline-flex;align-items:center;gap:8px;padding-inline:14px}
+.jm-tampil>button:focus-visible,.jm-pilh:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.jm-pils{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.jm-pils[hidden]{display:none}
+.jm-pilh{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);padding:0 14px;border:1px solid var(--line-ctl);border-radius:var(--r-pil);background:var(--card);color:var(--ink);font:600 var(--t-tombol)/1.2 var(--font);cursor:pointer}
+.jm-pilh>span{white-space:nowrap}
+.jm-pilh>:is(svg,img){flex:none;width:18px;height:18px}
+.jm-pilh b{min-width:24px;padding:3px 7px;border-radius:var(--r-pil);background:var(--soft-hijau);color:var(--accent);font-size:var(--t-kecil);text-align:center;font-variant-numeric:tabular-nums}
+.jm-pilh:hover{border-color:var(--accent)}
+.jm-pilh[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+@media (max-width:599px){.jm-pils{flex-wrap:nowrap;overflow-x:auto;padding:3px;margin-inline:-3px;scroll-snap-type:x proximity}.jm-pilh{flex:none;scroll-snap-align:start}}
+.jm-tampil[hidden]{display:none!important}

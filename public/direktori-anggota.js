@@ -5,6 +5,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { bacaBorang, kirimBorang, medanHtml } from "/inti/borang.js";
+import { pasangCariPeran } from "/peran_anggota.js";
 
 await mulaiHalaman();
 const akar = document.getElementById("isi");
@@ -79,5 +80,6 @@ akar.addEventListener("click", async (e) => {
   catch (err) { x.disabled = false; x.querySelector("span").textContent = galatTeks(err.kode || "umum"); }
 });
 document.addEventListener("jm:bahasa", gambar);
+pasangCariPeran(document.getElementById("dangPeran")); // saringan peran anggota (SURAT-ANGGOTA-UNIT.md §4)
 PROV = ((await fetch("/data/wilayah.json").then((r) => (r.ok ? r.json() : null)).catch(() => null))?.baris || []).map((p) => [p.kode, p.nama]);
 gambar();

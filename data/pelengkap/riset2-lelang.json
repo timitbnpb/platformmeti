@@ -1,0 +1,21 @@
+{
+ "berkas": "lelang.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "lel_jatigede_2025",
+   "isi": {
+    "pemenang": [
+     {
+      "nama": "Masdar",
+      "org_id": null,
+      "negara": "ae"
+     }
+    ]
+   },
+   "sumber": {
+    "pemenang": "https://www.pv-tech.org/masdar-pln-sign-two-indonesian-floating-pv-deals/"
+   }
+  }
+ ]
+}

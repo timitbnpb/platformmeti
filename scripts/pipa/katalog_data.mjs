@@ -14,21 +14,21 @@ const DIRI = 'katalog_data.json';
 // tanpa "lainnya": berkas baru wajib didaftarkan di sini (atau lewat foldernya), kalau tidak periksa() gagal.
 const daftar = (s) => s.trim().split(/\s+/);
 export const TEMA = [
-  { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir panas_bumi pltu transisi_pltu sampah_energi
+  { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir nuklir_ringkas panas_bumi pltu transisi_pltu sampah_energi
     surya_modul plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten alat alat_denah arah teks_arah tren_dunia
-    teks_tren sota_teknologi inovasi_depan energi_laut inovasi_terapan hibrida jenis_pembangkit lembar_energi potensi_belum reaktor_mikro`) },
+    teks_tren sota_teknologi inovasi_depan energi_laut inovasi_terapan hibrida jenis_pembangkit lembar_energi potensi_belum reaktor_mikro panduan_energi`) },
   { id: 'wilayah', ikon: 'peta', berkas: daftar(`wilayah asean asean_energi banding_provinsi emisi_provinsi kawasan kawasan_industri lokasi_hijau paket_pemda radar_kabupaten radar_titik peta_lapisan potensi_atlas
     atlas dunia10 mitra_negara emisi_peringkat pasar_listrik sistem_pln statistik_pln kelistrikan keandalan jaringan_modul kinerja_pembangkit akses_energi
-    air_energi desa_akses desa_energi desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan`) },
+    air_energi desa_akses desa_energi desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan strategi_wilayah`) },
   { id: 'proyek', ikon: 'proyek', berkas: daftar(`proyek proyek_besar proyek_macet proyek_peristiwa proyek_rekon proyek_terpadu gem_pembangkit gppd pembangkit_osm psel psn lelang
-    tender investasi biaya_bangun pendanaan pendanaan_internasional pendana_profil keuangan keuangan_hijau obligasi_hijau transaksi peluang jalur_masuk
+    tender investasi biaya_bangun uang_proyek pendanaan pendanaan_internasional pendana_profil keuangan keuangan_hijau obligasi_hijau transaksi peluang jalur_masuk
     karbon karbon_pasar karbon_proyek karbon_registri integritas_karbon pasar_hijau hilirisasi rantai_pasok rantai_plts dagang_komponen jalur_dagang tkdn
-    tkdn_produk captive_power wkp risiko_sektor nilai_dampak karbon_bursa karbon_pajak pusat_data wtp`) },
+    tkdn_produk captive_power wkp risiko_sektor nilai_dampak karbon_bursa karbon_pajak pusat_data wtp papan_tender`) },
   { id: 'kebijakan', ikon: 'palu', berkas: daftar(`regulasi kebijakan_info kebijakan_proses izin_kontrak perizinan_provinsi amdal insentif insentif_fiskal taksonomi_ojk tarif_harga target target_realisasi
     rued rued_capaian ruptl ruptl_pengembang program program_analisis jetp_cipp komitmen_iklim isu dpr_energi kewenangan konsultasi
-    keberlanjutan teks_izin teks_kebijakan teks_pemda sertifikasi teks_sertifikasi`) },
+    keberlanjutan teks_izin teks_kebijakan teks_pemda sertifikasi teks_sertifikasi kewajiban_regulasi ruu_ebet tarif_kepmen264`) },
   { id: 'pelaku', ikon: 'direktori', berkas: daftar(`peta_pemain peta_startup inovasi_perusahaan jejaring_riset orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
-    orang_alias foto_orang foto_pakar forum_dunia kuadran kerja kerja_karier kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
+    orang_alias foto_orang foto_pakar forum_dunia kuadran kerja kerja_karier kerja_vokasi prodi_pelatihan pusat_studi riset_kampus kerja_hijau`) },
   { id: 'data', ikon: 'analisis', berkas: daftar(`basis_angka cerita angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover nama_zh kapasitas_tren
     kesegaran kesegaran_publik istilah_isi organisasi_nama organisasi_ringkas konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data
     terpadu aset_riset dataset_riset hibah_riset riset riset_ebt topik_riset pustaka pustaka_ulasan buku_ebt poin300 panduan

@@ -1,5 +1,6 @@
-/* /admin: pengingat iuran. KTA yang habis dalam 60, 30, 7 hari atau sudah lewat, dengan surat tagihan yang bisa dicetak. */
-import { t, angka, tanggal } from "/i18n.js";
+/* /admin: iuran. Bagian Pengingat: KTA yang habis dalam 60, 30, 7 hari atau sudah lewat, dengan surat tagihan yang bisa dicetak.
+   Bagian Tagihan dan Hak suara ada di admin_iuran_tagihan.js (SURAT-ANGGOTA-UNIT.md P-9). INP: bagian aktif berubah seketika; isinya menyusul lewat nanti(). */
+import { t, angka, tanggal, kamusMalas } from "/i18n.js";
 import { api, esc, ikon, nanti, hantuHtml, rupiah } from "/inti/umum.js";
 import { kepalaTab, keadaan } from "/admin_umum.js";
 import { pasangTabel } from "/admin_tabel.js";
@@ -17,9 +18,30 @@ function cetak(baris) {
   setTimeout(() => print(), 200); // beri waktu stylesheet dimuat
 }
 
-export function panelIuran(panel) {
+const BAGIAN = [["ingat", "lonceng"], ["tagihan", "transaksi"], ["suara", "survei"]];
+export function panelIuran(panel, saya) {
+  panel.innerHTML = `${kepalaTab("kalender", "ii.a.ey", "ii.a.j", "ii.a.d")}<div class="jm-tab jm-tab-rata" role="tablist" aria-label="${esc(t("itg.tab"))}">${BAGIAN.map(([k, ik]) => `<button type="button" role="tab" data-itg-bagian="${esc(k)}" aria-selected="${esc(k === "ingat")}">${ikon(ik, 16)}<span>${esc(t("itg.t." + k))}</span></button>`).join("")}</div><div data-itg-host></div>`;
+  const host = panel.querySelector("[data-itg-host]");
+  function buka(k) {
+    for (const b of panel.querySelectorAll("[data-itg-bagian]")) b.setAttribute("aria-selected", String(b.dataset.itgBagian === k)); // chrome urgent
+    const isi = document.createElement("div");
+    host.replaceChildren(isi);
+    if (k === "ingat") { nanti(() => bagianIngat(isi)); return; }
+    // tagihan dan hak suara dimuat saat dibuka, bersama kamusnya
+    isi.innerHTML = hantuHtml(4);
+    Promise.all([import("/admin_iuran_tagihan.js"), kamusMalas("/admin_iuran_tagihan.js")]).then(([m]) => { if (isi.isConnected) { isi.replaceChildren(); if (k === "tagihan") m.panelTagihan(isi); else m.panelHakSuara(isi, saya); } }, () => { if (isi.isConnected) isi.innerHTML = keadaan("jaringan"); });
+  }
+  let kini = "ingat";
+  panel.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-itg-bagian]");
+    if (b && b.getAttribute("aria-selected") !== "true") { kini = b.dataset.itgBagian; buka(kini); }
+    else if (e.target.closest('[data-itg-host] > div > .jm-galat [data-aksi="ulang"]')) buka(kini);
+  });
+  buka(kini);
+}
+function bagianIngat(panel) {
   let baris = [];
-  panel.innerHTML = `${kepalaTab("kalender", "ii.a.ey", "ii.a.j", "ii.a.d")}<div class="bo-saring"><button type="button" class="jm-tbl jm-tbl-utama" data-ii="semua">${ikon("unduh", 16)}<span>${esc(t("ii.a.cetak_semua"))}</span></button></div><div id="iiTabel">${hantuHtml(4)}</div>`;
+  panel.innerHTML = `<div class="bo-saring"><button type="button" class="jm-tbl jm-tbl-utama" data-ii="semua">${ikon("unduh", 16)}<span>${esc(t("ii.a.cetak_semua"))}</span></button></div><div id="iiTabel">${hantuHtml(4)}</div>`;
   panel.onclick = (e) => {
     const b = e.target.closest("[data-ii]");
     if (b && baris.length) cetak(b.dataset.ii === "semua" ? baris : baris.filter((r) => r.kta_id === Number(b.dataset.ii)));

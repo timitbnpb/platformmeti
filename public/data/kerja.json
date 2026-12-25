@@ -1748,7 +1748,47 @@
    "diperiksa": "2026-11-08"
   }
  ],
- "lowongan": [],
+ "lowongan": [
+  {
+   "judul": "Asia Programme Director",
+   "organisasi_id": "in_b85adbd893",
+   "organisasi": "Ember",
+   "provinsi": null,
+   "lokasi": "Jarak jauh (Asia)",
+   "teknologi": null,
+   "jenjang": null,
+   "tanggal": null,
+   "batas": "2027-01-04",
+   "tautan": "https://ember-energy.org/latest-updates/asia-programme-director",
+   "sumber_halaman": "https://ember-energy.org/latest-updates/asia-programme-director"
+  },
+  {
+   "judul": "Business Development Manager",
+   "organisasi_id": null,
+   "organisasi": "Ampd Energy",
+   "provinsi": null,
+   "lokasi": "Jakarta",
+   "teknologi": "penyimpanan",
+   "jenjang": null,
+   "tanggal": null,
+   "batas": null,
+   "tautan": "https://jobs.lever.co/ampd-energy/fe8158ed-b98d-4281-b6cc-0b1fa443b92a",
+   "sumber_halaman": "https://jobs.lever.co/ampd-energy/fe8158ed-b98d-4281-b6cc-0b1fa443b92a"
+  },
+  {
+   "judul": "Field Service Engineer",
+   "organisasi_id": null,
+   "organisasi": "Ampd Energy",
+   "provinsi": null,
+   "lokasi": "Jakarta",
+   "teknologi": "penyimpanan",
+   "jenjang": null,
+   "tanggal": null,
+   "batas": null,
+   "tautan": "https://jobs.lever.co/ampd-energy/9b7ab16e-ecd8-4027-b483-20735e369e45",
+   "sumber_halaman": "https://jobs.lever.co/ampd-energy/9b7ab16e-ecd8-4027-b483-20735e369e45"
+  }
+ ],
  "periksa": {
   "situs": 211,
   "diperiksa": 211,

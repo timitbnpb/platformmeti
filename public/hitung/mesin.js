@@ -37,12 +37,12 @@ export async function bukaAlat(wadah, id, query, { umum, ada, hidup }) {
     return `${v < 0 ? "-" : ""}Rp ${angka(a / bagi, { desimal: bagi === 1 ? 0 : des(a / bagi) })}${k ? " " + tt(k) : ""}`;
   };
   const sat = (s) => (ada_("satuan." + s) ? tt("satuan." + s) : s ?? "");
-  const nilaiTeks = (v, s) => {
+  const nilaiTeks = (v, s, d0) => {
     if (v == null || (typeof v === "number" && !Number.isFinite(v))) return "-";
     if (typeof v !== "number") return tt(String(v));
     if (s === "Rp") return rupiah(v);
     if (s === "%") return angka(v, { desimal: des(v) }) + "%";
-    return `${angka(v, { desimal: s === "tahun" ? 1 : des(v) })} ${sat(s)}`.trim();
+    return `${angka(v, { desimal: d0 ?? (s === "tahun" ? 1 : des(v)) })} ${sat(s)}`.trim();
   };
 
   /* ---------- keadaan ---------- */
@@ -91,7 +91,7 @@ ${kontrolHtml(i)}<p class="jm-bantu" id="h-${esc(i.id)}-bantu"><span data-baca><
   const tabel = (kepala, baris, label) => `<div class="jm-gulir"><table class="jm-tabel" aria-label="${esc(label)}"><thead><tr>${kepala.map((k) => `<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>${baris.map((r) => `<tr>${r.map((c, i) => `<td data-label="${esc(kepala[i])}"${i ? ' class="jm-num"' : ""}>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   const kotakHtml = (judulKunci, isiHtml, idx) => (isiHtml ? exHtml({ id: idx, judulHtml: esc(tt(judulKunci)), isiHtml, tingkat: "h3" }) : "");
   const tolakHtml = () => (h.tolak.length ? `<div class="jm-galat" role="alert">${ikon("peringatan", 24)}<ul>${h.tolak.map((t) => `<li>${esc(tt("isian." + t.isian))}: ${esc(tt(t.kunci, t.param))}</li>`).join("")}</ul></div>` : "");
-  const utamaHtml = (besar) => `<dl class="hit-utama">${(h.utama || []).slice(0, besar).map((u) => `<div><dt>${esc(tt("hasil." + u.id))}</dt><dd>${esc(nilaiTeks(u.nilai, u.satuan))}</dd></div>`).join("")}</dl>`;
+  const utamaHtml = (besar) => `<dl class="hit-utama">${(h.utama || []).slice(0, besar).map((u) => `<div><dt>${esc(tt("hasil." + u.id))}</dt><dd>${esc(nilaiTeks(u.nilai, u.satuan, u.desimal))}</dd></div>`).join("")}</dl>`;
   const ingatHtml = () => (h.peringatan?.length ? `<ul class="hit-ingat">${h.peringatan.map((p) => `<li>${ikon("peringatan", 16)}<span>${esc(tt(p.kunci, p.nilai))}</span></li>`).join("")}</ul>` : "");
 
   const grafikHtml = (g) => {
@@ -113,7 +113,7 @@ ${kontrolHtml(i)}<p class="jm-bantu" id="h-${esc(i.id)}-bantu"><span data-baca><
   };
 
   const rancanganHtml = () => {
-    const baris = (h.rancangan || []).map((r) => [tt("rancang." + r.id), r.jumlah == null ? "-" : `${angka(r.jumlah, { desimal: des(r.jumlah) })} ${sat(r.satuan)}`, r.nilai == null ? "-" : typeof r.nilai === "number" ? angka(r.nilai, { desimal: des(r.nilai) }) : tt(r.nilai), r.ket ? tt(r.ket) : ""]);
+    const baris = (h.rancangan || []).map((r) => [tt("rancang." + r.id), r.jumlah == null ? "-" : `${angka(r.jumlah, { desimal: r.desimal ?? des(r.jumlah) })} ${sat(r.satuan)}`, r.nilai == null ? "-" : typeof r.nilai === "number" ? angka(r.nilai, { desimal: des(r.nilai) }) : tt(r.nilai), r.ket ? tt(r.ket) : ""]);
     const p = h.produksi;
     return kotakHtml("kotak.alat", baris.length ? tabel([tt("kol.nama"), tt("kol.jumlah"), tt("kol.spek"), tt("kol.ket")], baris, tt("kotak.alat")) : "", "hit-alat") +
       (p?.tahunan_kwh ? `<p class="hit-produksi">${esc(tt("produksi", { n: nilaiTeks(p.tahunan_kwh, "kWh") }))}</p>` : "") +

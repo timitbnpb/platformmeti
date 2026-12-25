@@ -90,6 +90,8 @@ const Pilih = {
   hias(sel) {
     if (sel.dataset.cantik || sel.hasAttribute("data-asli")) return;
     sel.dataset.cantik = 1;
+    // select yang sedang terfokus (medan pertama dialog) kehilangan fokus saat dipindah; fokusnya diteruskan ke tombol pengganti
+    const fokus = document.activeElement === sel;
     let w = sel.parentElement;
     if (w.matches("label.jm-pil-pilih")) {
       w.classList.add("pc", "pc-pil");
@@ -113,6 +115,7 @@ const Pilih = {
       `<button type="button" class="pc-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="${esc(nama)}"><span class="pc-i"></span><span class="pc-t"></span><i class="pc-chev"></i></button>`,
     );
     this.label(sel);
+    if (fokus) w.querySelector(".pc-btn").focus({ preventScroll: true });
     new MutationObserver(() => this.label(sel)).observe(sel, {
       childList: true,
       subtree: true,

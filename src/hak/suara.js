@@ -1,19 +1,25 @@
 // src/hak/suara.js: pemungutan suara satu orang satu suara (0066). Kerahasiaan: tidak ada catatan jejak, waktu, atau log yang menghubungkan akun dengan pilihannya;
 // partisipasi hanya ditandai di suara_pemilih. Hasil tidak keluar untuk siapa pun (termasuk admin) sebelum masa memilih selesai.
 import { RE_ID, gerbangAdm, gerbangMasuk, jejakAdm, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { hilangSuara, modeHakSuara } from "./anggota_layanan.js";
 
-export const JENIS_SUARA = ["pemilu", "keputusan", "jajak"], PEMILIH_SUARA = ["anggota", "akun"];
+export const JENIS_SUARA = ["pemilu", "keputusan", "jajak"], PEMILIH_SUARA = ["anggota", "akun", "pengurus"];
 export const MIN_KERTAS_TAMPIL = 3; // di bawah ini hasil bisa membuka pilihan orang
 const KOLOM = "a.id, a.jenis, a.judul, a.uraian, a.pemilih, a.maks_pilihan, a.kuorum, a.mulai, a.selesai, a.status, a.alasan, a.dpt_pada";
 /** Tahap dari status dan waktu: draf, terjadwal, berjalan, selesai, batal. */
 export const tahapSuara = (a, w = kini()) => (a.status !== "sah" ? a.status : w < a.mulai ? "terjadwal" : w < a.selesai ? "berjalan" : "selesai");
 const AKTIF_KTA = "k.status = 'aktif' AND (k.berlaku_sampai IS NULL OR k.berlaku_sampai >= date('now'))";
 
+// "pengurus" disimpan sebagai 'akun' + baris suara_lingkup (0087); 0087 belum ada = tidak ada acara pengurus.
+const lingkupPengurus = async (env) => new Set(((await tanpaTabel(async () => (await env.DB.prepare("SELECT acara_id FROM suara_lingkup").all()).results, true)) ?? []).map((r) => r.acara_id));
+const bentuk = (set, a) => (set.has(a.id) ? { ...a, pemilih: "pengurus" } : a);
+
 export async function suaraDaftar(env, akun) {
   gerbangMasuk(akun);
   return tanpaTabel(async () => {
     const r = await env.DB.prepare(`SELECT ${KOLOM}, p.sudah, (p.akun_id IS NOT NULL) AS terdaftar FROM suara_acara a LEFT JOIN suara_pemilih p ON p.acara_id = a.id AND p.akun_id = ? WHERE a.disahkan_pada IS NOT NULL ORDER BY a.selesai DESC LIMIT 100`).bind(akun.id).all();
-    return r.results.map((a) => ({ ...a, terdaftar: !!a.terdaftar, sudah: !!a.sudah, tahap: tahapSuara(a) }));
+    const set = await lingkupPengurus(env);
+    return r.results.map((a) => ({ ...bentuk(set, a), terdaftar: !!a.terdaftar, sudah: !!a.sudah, tahap: tahapSuara(a) }));
   });
 }
 async function hasilSuara(env, a) {
@@ -38,7 +44,7 @@ export async function suaraRinci(env, akun, id) {
     const x = a.results[0];
     if (!x) return undefined;
     const tahap = tahapSuara(x);
-    return { ...x, terdaftar: !!x.terdaftar, sudah: !!x.sudah, tahap, calon: c.results, hasil: tahap === "selesai" ? await hasilSuara(env, x) : null };
+    return { ...bentuk(await lingkupPengurus(env), x), terdaftar: !!x.terdaftar, sudah: !!x.sudah, tahap, calon: c.results, hasil: tahap === "selesai" ? await hasilSuara(env, x) : null };
   });
 }
 /** Memberi suara: tandai pemilih dan masukkan kertas dalam SATU transaksi. kode = kunci acak dari rute. { tanpaHak } | { sudah } | { kode }. */
@@ -76,18 +82,22 @@ export async function suaraAdminDaftar(env, akun) {
       env.DB.prepare(`SELECT ${KOLOM}, a.dibuat_oleh, a.disahkan_pada, x.nama AS pembuat, y.nama AS pengesah, (SELECT COUNT(*) FROM suara_pemilih p WHERE p.acara_id = a.id) AS dpt, (SELECT COUNT(*) FROM suara_pemilih p WHERE p.acara_id = a.id AND p.sudah = 1) AS memilih FROM suara_acara a LEFT JOIN akun x ON x.id = a.dibuat_oleh LEFT JOIN akun y ON y.id = a.disahkan_oleh ORDER BY a.id DESC LIMIT 200`),
       env.DB.prepare("SELECT acara_id, id, urut, nama, uraian FROM suara_calon ORDER BY acara_id, urut LIMIT 6000"),
     ]);
-    return a.results.map((x) => ({ ...x, milik_saya: x.dibuat_oleh === akun.id, tahap: tahapSuara(x), calon: c.results.filter((y) => y.acara_id === x.id) }));
+    const set = await lingkupPengurus(env);
+    return a.results.map((x) => ({ ...bentuk(set, x), milik_saya: x.dibuat_oleh === akun.id, tahap: tahapSuara(x), calon: c.results.filter((y) => y.acara_id === x.id) }));
   });
 }
 export async function suaraBuat(env, akun, d) {
   gerbangAdm(akun);
   return tanpaTabel(async () => {
+    const pengurus = d.pemilih === "pengurus";
+    if (pengurus) await env.DB.prepare("SELECT 1 FROM suara_lingkup LIMIT 1").all(); // gagal sebelum acara terbuat bila 0087 belum ada
     try {
       const { meta } = await env.DB.prepare("INSERT INTO suara_acara (jenis, judul, uraian, pemilih, maks_pilihan, kuorum, mulai, selesai, dibuat_oleh) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)")
-        .bind(d.jenis, d.judul, d.uraian, d.pemilih, d.maks_pilihan, d.kuorum, d.mulai, d.selesai, akun.id).run();
+        .bind(d.jenis, d.judul, d.uraian, pengurus ? "akun" : d.pemilih, d.maks_pilihan, d.kuorum, d.mulai, d.selesai, akun.id).run();
       const id = meta.last_row_id;
       await env.DB.batch([
         ...d.calon.map((c, i) => env.DB.prepare("INSERT INTO suara_calon (acara_id, urut, nama, uraian) VALUES (?, ?, ?, ?)").bind(id, i + 1, c.nama, c.uraian)),
+        ...(pengurus ? [env.DB.prepare("INSERT INTO suara_lingkup (acara_id, lingkup) VALUES (?, 'pengurus')").bind(id)] : []),
         jejakAdm(env, akun, "tambah", "suara_acara", id, `${d.jenis}: ${d.judul}`),
       ]);
       return { id };
@@ -116,10 +126,16 @@ export async function suaraDpt(env, akun, id) {
   return tanpaTabel(async () => {
     const a = await env.DB.prepare("SELECT pemilih FROM suara_acara WHERE id = ? AND status = 'draf'").bind(Number(id)).first();
     if (!a) return { ada: false };
-    const isi = a.pemilih === "akun"
+    // Hak suara menurut iuran hanya mengurangi daftar bila super sudah menegakkannya (P-9); bawaannya keterangan saja.
+    const tegakkan = a.pemilih !== "akun" && (await modeHakSuara(env)) === "tegakkan";
+    // Pengurus: akun aktif berperan pengurus atau sedang memegang jabatan menurut SK.
+    const isi = (await lingkupPengurus(env)).has(Number(id))
+      ? `INSERT INTO suara_pemilih (acara_id, akun_id, anggota_kunci) SELECT ?1, id, 'akun:' || id FROM akun WHERE status = 'aktif' AND (peran = 'pengurus' OR id IN
+          (SELECT akun_id FROM pengurus_jabatan WHERE akun_id IS NOT NULL AND batal = 0 AND mulai <= date('now', '+7 hours') AND (selesai IS NULL OR selesai >= date('now', '+7 hours'))))`
+      : a.pemilih === "akun"
       ? "INSERT INTO suara_pemilih (acara_id, akun_id, anggota_kunci) SELECT ?1, id, 'akun:' || id FROM akun WHERE status = 'aktif'"
       : `INSERT INTO suara_pemilih (acara_id, akun_id, anggota_kunci) SELECT ?1, k.akun_id, MIN(k.anggota_id) FROM kta k JOIN akun a ON a.id = k.akun_id AND a.status = 'aktif'
-         WHERE ${AKTIF_KTA} GROUP BY k.akun_id`;
+         WHERE ${AKTIF_KTA}${tegakkan ? ` AND NOT ${hilangSuara("k.anggota_id")}` : ""} GROUP BY k.akun_id`;
     try {
       const r = await env.DB.batch([
         env.DB.prepare("DELETE FROM suara_pemilih WHERE acara_id = ?").bind(Number(id)),

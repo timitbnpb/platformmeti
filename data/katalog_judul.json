@@ -874,5 +874,33 @@
  "inovasi_depan.json": {
   "id": "Inovasi ke depan untuk energi terbarukan",
   "en": "Innovation ahead for renewables"
+ },
+ "kerja_hijau.json": {
+  "id": "Jabatan hijau, standar kompetensi, dan proyeksi tenaga kerja hijau",
+  "en": "Green occupations, competency standards, and green workforce projections"
+ },
+ "papan_tender.json": {
+  "id": "Papan tender energi terbarukan: jadwal, batas waktu, syarat, tautan resmi",
+  "en": "Renewable energy tender board: schedule, deadlines, requirements, official links"
+ },
+ "strategi_wilayah.json": {
+  "id": "Arah transisi energi per wilayah",
+  "en": "Energy transition direction by region"
+ },
+ "uang_proyek.json": {
+  "id": "Biaya, harga jual listrik, dan pendana per proyek",
+  "en": "Cost, power price, and funders by project"
+ },
+ "kewajiban_regulasi.json": {
+  "id": "Kewajiban dan tenggat dari peraturan energi",
+  "en": "Duties and deadlines in energy regulations"
+ },
+ "nuklir_ringkas.json": {
+  "id": "Ringkasan peraturan tenaga nuklir per pasal",
+  "en": "Nuclear regulations summarised by article"
+ },
+ "ruu_ebet.json": {
+  "id": "RUU Energi Baru dan Energi Terbarukan per pokok bahasan",
+  "en": "New and Renewable Energy Bill by topic"
  }
 }

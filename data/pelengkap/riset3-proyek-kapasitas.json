@@ -1,0 +1,22 @@
+{
+ "berkas": "proyek.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pjb_015",
+   "isi": {
+    "kapasitas": [
+     {
+      "nilai": 0.4466,
+      "satuan": "MWp",
+      "catatan": "446,6 kWp"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://keuangan.kontan.co.id/news/danamart-bidik-pendanaan-rp-10-miliar-untuk-proyek-plts-di-asmat"
+   }
+  }
+ ],
+ "catatan": "Kapasitas dari baris pinjaman Bank Dunia dan JICA sengaja tidak dipasang: pembangkitnya sudah punya baris sendiri (terhitung ganda)."
+}

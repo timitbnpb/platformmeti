@@ -50,8 +50,9 @@ const kapasitas = (b) => { const k = b.kapasitas; if (!k) return ""; if (k.alter
 const ketKap = (b) => (b.kapasitas?.ket ? `<p class="in3-cat">${esc(b.kapasitas.ket)}${(b.kapasitas.alternatif || []).filter((a) => urlAman(a.url)).map((a) => ` <a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.ket)}</a>`).join("")}</p>` : "");
 const orgChip = (o) => {
   const ini = `<span class="in3-ini" aria-hidden="true">${esc(String(o.nama).replace(/^(PT|CV)\s+/i, "").charAt(0).toUpperCase())}</span>`, u = logoOrgSatu(o.org_id, o.nama, o.logo);
-  /* logo menutupi inisial; gambar gagal dimuat dicopot (data-galat) dan inisial tetap terlihat */
-  const mk = u ? `<span class="in3-lg">${ini}<img src="${esc(u)}" width="20" height="20" alt="" loading="lazy" decoding="async" data-galat="hapus"></span>` : ini;
+  /* satu tanda 24px: logo menutupi inisial; gambar gagal dimuat dicopot (data-galat) dan inisial tetap terlihat. Logo grup induk diberi nama. */
+  const grup = u && o.induk_nama ? esc(t("in3.grup_induk", { n: o.induk_nama })) : "";
+  const mk = u ? `<span class="in3-tanda"${grup ? ` role="img" aria-label="${grup}" title="${grup}"` : ""}>${ini}<img class="in3-tanda-img" src="${esc(u)}" width="24" height="24" alt="" loading="lazy" decoding="async" data-galat="hapus"></span>` : ini;
   const isi = `${mk}<span>${esc(o.nama)}</span>${bdr(o.negara, 16)}`;
   return o.org_id ? `<a class="in3-org" href="/o/${esc(o.org_id)}">${isi}</a>` : `<span class="in3-org">${isi}</span>`;
 };
@@ -239,7 +240,7 @@ function analisa() {
   const batang = batangHtml(rows.map(({ z, e }) => ({ id: z.id, label: `${z.nama} (${t("in3.a.pltu")} ${N(z.mw_operasi)} MW, ${N(e.total / z.mw_operasi, 1)}x)`, labelHtml: `${lambang(z.kode, 22)}<span>${esc(z.nama)}</span>`, teks: `${N(e.total)} MW`, bagian: [{ nilai: e.surya, kelas: "in3-s-surya" }, { nilai: e.bayu, kelas: "in3-s-bayu" }, { nilai: e.firm, kelas: "in3-s-firm" }] })), { label: t("in3.a.label"), satuan: "MW" });
   const urut = rows.map(({ z, e }, i) => {
     const prop = KV.filter((k) => k.zona === z.id && ["operating", "construction", "konstruksi", "announced", "pre-construction", "rencana"].includes(k.status)).reduce((s, k) => s + (k.mw || 0), 0);
-    return `<tr><td data-urut="${i + 1}">${i + 1}</td><td>${lambang(z.kode, 20)}<b>${esc(z.nama)}</b><small>${esc(z.prov)}</small></td><td>${N(z.mw_operasi)}</td><td>${N(z.emisi_tco2e / 1e6, 1)}</td><td>${N(e.total)}</td><td>${N(e.total / z.mw_operasi, 1)}x</td><td>${prop ? N(prop) : kosong}</td><td>${prop ? N(Math.min(100, (prop / e.total) * 100)) + "%" : kosong}</td></tr>`;
+    return `<tr><td data-urut="${i + 1}">${i + 1}</td><td data-label="${esc(t("in3.th.kawasan"))}">${lambang(z.kode, 20)}<b>${esc(z.nama)}</b><small>${esc(z.prov)}</small></td><td data-label="${esc(t("in3.th.pltu"))}">${N(z.mw_operasi)}</td><td data-label="${esc(t("in3.th.emisi"))}">${N(z.emisi_tco2e / 1e6, 1)}</td><td data-label="${esc(t("in3.th.ebt"))}">${N(e.total)}</td><td data-label="${esc(t("in3.th.rasio"))}">${N(e.total / z.mw_operasi, 1)}x</td><td data-label="${esc(t("in3.th.proyek"))}">${prop ? N(prop) : kosong}</td><td data-label="${esc(t("in3.th.cakup"))}">${prop ? N(Math.min(100, (prop / e.total) * 100)) + "%" : kosong}</td></tr>`;
   }).join("");
   const top = rows[0];
   $("inCAnalisa").innerHTML = exHtml({ ikon: "kalkulator", topik: t("in3.a"), judulHtml: `${hlHtml("in3.a.j", N(totalE) + " MW", { p: N(totalP), t: N(M.mw_operasi) })} ${estPil()} ${hipPil()}`, subHtml: esc(t("in3.a.s", { k: top.z.nama })), aksiHtml: aksiHtml({ csv: true }),
@@ -259,7 +260,7 @@ function saringPL() {
 }
 function tabelPL() {
   const r = saringPL(), hal = Math.min(C.hal, Math.max(1, Math.ceil(r.length / PER))), baris = r.slice((hal - 1) * PER, hal * PER);
-  const isi = baris.map((p) => `<tr data-pl="${esc(p.id)}"><td><b>${esc(p.nama)}</b><small>${esc([p.kota, p.wilayah].filter(Boolean).join(", "))}</small></td><td><div class="in3-chip">${p.pemilik_org.slice(0, 2).map((o) => orgChip({ ...o, negara: "" })).join("")}</div></td><td>${(p.industri.length ? p.industri : ["lainnya"]).map(pilInd).join(" ")}</td><td>${pilSt(p.status)}</td><td>${N(p.mw_operasi + p.mw_konstruksi + p.mw_rencana)}</td><td>${p.tahun_mulai ? p.tahun_mulai[0] : kosong}</td><td>${p.emisi_tco2e ? N(p.emisi_tco2e / 1e6, 2) : kosong}</td></tr>`).join("");
+  const isi = baris.map((p) => `<tr data-pl="${esc(p.id)}"><td><b>${esc(p.nama)}</b><small>${esc([p.kota, p.wilayah].filter(Boolean).join(", "))}</small></td><td data-label="${esc(t("in3.th.pemilik"))}"><div class="in3-chip">${p.pemilik_org.slice(0, 2).map((o) => orgChip({ ...o, negara: "" })).join("")}</div></td><td data-label="${esc(t("in3.th.industri"))}">${(p.industri.length ? p.industri : ["lainnya"]).map(pilInd).join(" ")}</td><td data-label="${esc(t("in3.th.status"))}">${pilSt(p.status)}</td><td data-label="MW">${N(p.mw_operasi + p.mw_konstruksi + p.mw_rencana)}</td><td data-label="${esc(t("in3.th.tahun"))}">${p.tahun_mulai ? p.tahun_mulai[0] : kosong}</td><td data-label="${esc(t("in3.th.emisi2"))}">${p.emisi_tco2e ? N(p.emisi_tco2e / 1e6, 2) : kosong}</td></tr>`).join("");
   $("inPLIsi").innerHTML = r.length ? `<div class="jm-tabel-bungkus"><table class="jm-tabel in3-tabel in3-tabel-pl" data-urut="tidak"><thead><tr><th>${esc(t("in3.th.pembangkit"))}</th><th>${esc(t("in3.th.pemilik"))}</th><th>${esc(t("in3.th.industri"))}</th><th>${esc(t("in3.th.status"))}</th><th>MW</th><th>${esc(t("in3.th.tahun"))}</th><th>${esc(t("in3.th.emisi2"))}</th></tr></thead><tbody>${isi}</tbody></table></div>${paginasiHtml({ hal, total: r.length, per: PER, satuan: "in3.u.pembangkit" })}` : `<div class="jm-kosong"><p>${esc(t("in3.kosong"))}</p></div>`;
 }
 function kerangkaTabel() {
@@ -280,7 +281,7 @@ function proyekC() {
 function metodeC() {
   const P = CP.parameter;
   const baris = [["fk_batubara", P.fk_batubara], ["fk.surya", P.fk_ebt.surya], ["fk.bayu", P.fk_ebt.bayu], ["fk.firm", P.fk_ebt.firm], ["jam", P.jam]].map(([k, v]) => `<li><span>${esc(t("in3.par." + k))}</span><b>${N(v, v < 10 ? 2 : 0)}</b></li>`).join("");
-  $("inCMetode").innerHTML = exHtml({ ikon: "metode", topik: t("in3.metode"), judulHtml: `${esc(t("in3.metode.j"))} ${estPil()} ${hipPil()}`, isiHtml: `<div class="in3-metode"><div><code>${esc(t("in3.rumus.c"))}</code><p>${esc(t("in3.rumus.c2"))}</p><p>${esc(t("in3.a.catatan"))}</p></div><ul class="in3-par">${baris}</ul></div>` });
+  $("inCMetode").innerHTML = exHtml({ jendela: true, ikon: "metode", topik: t("in3.metode"), judulHtml: `${esc(t("in3.metode.j"))} ${estPil()} ${hipPil()}`, isiHtml: `<div class="in3-metode"><div><code>${esc(t("in3.rumus.c"))}</code><p>${esc(t("in3.rumus.c2"))}</p><p>${esc(t("in3.a.catatan"))}</p></div><ul class="in3-par">${baris}</ul></div>` });
 }
 function pasangC() {
   const root = isiC;
@@ -443,12 +444,12 @@ function kerangkaTabelH() {
 }
 function tabelH() {
   const r = barisH().sort((a, b) => (b.mw_rata ?? -1) - (a.mw_rata ?? -1) || a.nama.localeCompare(b.nama)), hal = Math.min(H.hal, Math.max(1, Math.ceil(r.length / PERH))), baris = r.slice((hal - 1) * PERH, hal * PERH);
-  const isi = baris.map((s) => `<tr data-sm="${esc(s.id)}"><td><b>${esc(s.nama)}</b><small>${esc(s.provinsi || "")}</small></td><td><div class="in3-chip">${s.pemilik.slice(0, 2).map(orgChip).join("")}</div></td><td>${pilRt(s.rantai)}<small>${esc(s.produk)}</small></td><td>${kapasitas(s) || kosong}</td><td>${pilSt(s.status)}</td><td>${s.mw_rata ? N(s.mw_rata) : kosong}</td><td>${pilLs(s.sumber_listrik)}</td><td>${s.intensitas_tco2e_per_ton != null ? N(s.intensitas_tco2e_per_ton, 1) : kosong}</td></tr>`).join("");
+  const isi = baris.map((s) => `<tr data-sm="${esc(s.id)}"><td><b>${esc(s.nama)}</b><small>${esc(s.provinsi || "")}</small></td><td data-label="${esc(t("in3.th.pemilik"))}"><div class="in3-chip">${s.pemilik.slice(0, 2).map(orgChip).join("")}</div></td><td data-label="${esc(t("in3.th.jenis"))}">${pilRt(s.rantai)}<small>${esc(s.produk)}</small></td><td data-label="${esc(t("in3.th.kapasitas"))}">${kapasitas(s) || kosong}</td><td data-label="${esc(t("in3.th.status"))}">${pilSt(s.status)}</td><td data-label="${esc(t("in3.th.listrik"))}">${s.mw_rata ? N(s.mw_rata) : kosong}</td><td data-label="${esc(t("in3.th.sumberl"))}">${pilLs(s.sumber_listrik)}</td><td data-label="${esc(t("in3.th.intens"))}">${s.intensitas_tco2e_per_ton != null ? N(s.intensitas_tco2e_per_ton, 1) : kosong}</td></tr>`).join("");
   $("inHTabelIsi").innerHTML = r.length ? `<div class="jm-tabel-bungkus"><table class="jm-tabel in3-tabel in3-tabel-sm" data-urut="tidak"><thead><tr><th>${esc(t("in3.th.smelter"))}</th><th>${esc(t("in3.th.pemilik"))}</th><th>${esc(t("in3.th.jenis"))}</th><th>${esc(t("in3.th.kapasitas"))}</th><th>${esc(t("in3.th.status"))}</th><th>${esc(t("in3.th.listrik"))}</th><th>${esc(t("in3.th.sumberl"))}</th><th>${esc(t("in3.th.intens"))}</th></tr></thead><tbody>${isi}</tbody></table></div>${paginasiHtml({ hal, total: r.length, per: PERH, satuan: "in3.u.smelter" })}` : `<div class="jm-kosong"><p>${esc(t("in3.kosong"))}</p></div>`;
 }
 function proyekMetodeH() {
   const sk = HI.sumber.map((s) => s), k = SM.filter((s) => s.tingkat_bukti === "perlu-verifikasi").length;
-  $("inH").insertAdjacentHTML("beforeend", `<div id="inHMetode">${exHtml({ ikon: "metode", topik: t("in3.metode"), judulHtml: `${esc(t("in3.hm.j"))} ${hipPil()}`, isiHtml: `<ol class="in3-langkah">${[1, 2, 3, 4].map((i) => `<li><span class="in3-lk-n">${i}</span><h3>${esc(t("in3.hm.t" + i))}</h3><p>${esc(t("in3.hm.p" + i, { n: k }))}</p></li>`).join("")}</ol>` })}</div>`);
+  $("inH").insertAdjacentHTML("beforeend", `<div id="inHMetode">${exHtml({ jendela: true, ikon: "metode", topik: t("in3.metode"), judulHtml: `${esc(t("in3.hm.j"))} ${hipPil()}`, isiHtml: `<ol class="in3-langkah">${[1, 2, 3, 4].map((i) => `<li><span class="in3-lk-n">${i}</span><h3>${esc(t("in3.hm.t" + i))}</h3><p>${esc(t("in3.hm.p" + i, { n: k }))}</p></li>`).join("")}</ol>` })}</div>`);
   void sk;
 }
 function pasangH() {

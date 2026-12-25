@@ -84,3 +84,29 @@
   .top,.jm-kaki,.jm-kh,.hit-kepala,.hit-kepala+nav,.hit-samping,.hit-nav,.hit-aksi,#subnav{display:none!important}
   .hit-isi{display:block}
 }
+
+/* panduan per energi (/hitung#panduan-<id>) */
+#hit-panduan{display:grid;gap:12px;margin-top:28px}
+#hit-panduan h2{margin:0;color:var(--head);font-size:var(--t-h2)}
+#hit-panduan .jm-bantu{margin:0}
+.pe{display:grid;gap:14px;min-width:0}
+.pe>p{margin:0}
+.pe-energi{display:flex;gap:8px;overflow-x:auto;padding:4px 0;scrollbar-width:thin}
+.pe-energi .jm-chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:var(--target);padding:0 14px;border:1px solid var(--line-ctl);border-radius:var(--r-pil);background:var(--card);color:var(--ink);text-decoration:none}
+.pe-energi .jm-chip[aria-current="page"]{background:var(--accent-isi);border-color:var(--accent-isi);color:var(--on-accent)}
+.pe-panel{display:grid;gap:14px;min-width:0;padding-top:14px}
+.pe-cek{display:grid;gap:4px;margin:0;padding:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.pe-cek legend{padding:0 6px;font-weight:700;color:var(--head)}
+.pe-cek label{display:flex;gap:12px;align-items:flex-start;min-height:var(--target);padding:8px 0;cursor:pointer}
+.pe-cek input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}
+.pe-cek small{display:block;color:var(--ink2)}
+.pe-hitung{margin:4px 0 0;font-weight:600;color:var(--head)}
+.pe-butir{display:grid;gap:12px;margin:0;padding-inline-start:20px}
+.pe-butir li p{margin:0 0 2px}
+.pe-vonis{display:flex;gap:8px;align-items:flex-start;margin:0;font-weight:600;color:var(--head)}
+.pe .jm-ex a.jm-tbl{margin-block:2px}
+.pe .hit-form{margin-top:12px}
+#pe-hasil{display:grid;gap:12px;margin-block:16px}
+#pe-hasil>*{margin:0}
+.pe .jm-ex p:has(>a.jm-tbl){display:flex;flex-wrap:wrap;gap:8px}
+.pe .jm-ex a.jm-tbl{height:auto;min-height:var(--target);padding-block:8px;line-height:1.3;text-align:start}

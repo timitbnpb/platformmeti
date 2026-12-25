@@ -63,7 +63,7 @@
   #pt-tb .jm-tabel td::before{content:attr(data-label);font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
 }
 @media (max-width:900px){.lel-saring{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.lel-nl{justify-items:start}.lel-rinci{padding:16px}.lel-rinci-hd{flex-direction:column}.lel-ln-i{grid-template-columns:28px minmax(0,1fr);gap:10px}.lel-ln-ik{width:28px;height:28px}}
+@media (max-width:639px){.lel-nl{justify-items:start}.lel-rinci{padding:16px}.lel-rinci-hd{flex-direction:column}.lel-ln-i{grid-template-columns:28px minmax(0,1fr);gap:10px}.lel-ln-ik{width:28px;height:28px}}
 
 /* saringan tersimpan (butir 77) */
 .lel-simpan{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:-8px 0 24px}
@@ -80,3 +80,28 @@
 .lel-simpan-c:hover,.lel-simpan-x:hover{color:var(--accent)}
 .lel-simpan-c:focus-visible,.lel-simpan-x:focus-visible{outline:2px solid var(--fokus);outline-offset:-2px}
 @media (pointer:coarse){.lel-simpan-c,.lel-simpan-x{min-height:44px}.lel-simpan-x{padding:0 14px}}
+/* papan tender (K-9): kartu tender terbuka, sisa hari, jadwal, syarat, arsip */
+.pt-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.pt-kartu{display:grid;gap:12px;align-content:start;min-width:0;padding:20px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);scroll-margin-top:96px}
+.pt-kartu-hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pt-st{gap:6px}
+.pt-kartu h3{margin:0;font:600 var(--t-h3)/var(--lh-judul) var(--display);color:var(--ink);overflow-wrap:anywhere}
+.pt-kartu h4{margin:4px 0 -4px;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.pt-fakta{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin:0}
+.pt-fakta>div{display:grid;gap:2px;min-width:0}.pt-fakta dt{color:var(--ink2);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}.pt-fakta dd{margin:0;overflow-wrap:anywhere}
+.pt-sisa{display:flex;gap:8px;align-items:flex-start;margin:0;padding:12px;border-radius:var(--r-sm);background:var(--ok-bg);color:var(--ink);line-height:var(--lh-isi);overflow-wrap:anywhere}
+.pt-sisa .jm-ik{flex:none;margin-top:3px}.pt-sisa b{color:var(--ok)}
+.pt-sisa-dekat{background:var(--warn-bg)}.pt-sisa-dekat b{color:var(--warn)}
+.pt-sisa-tak{background:var(--card);border:1px solid var(--line);color:var(--ink2)}
+.pt-jadwal,.pt-syarat{margin:0;padding:0;list-style:none;display:grid;gap:8px;line-height:var(--lh-isi)}
+.pt-jadwal li{display:grid;grid-template-columns:minmax(96px,auto) minmax(0,1fr);gap:12px}
+.pt-jadwal .lel-tg{font-weight:600;color:var(--ink)}
+.pt-syarat li{padding-left:16px;position:relative;overflow-wrap:anywhere}
+.pt-syarat li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.pt-catat{display:flex;gap:8px;align-items:flex-start;margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);max-width:78ch}
+.pt-catat .jm-ik{flex:none;margin-top:2px}
+.pt-kisi+.pt-catat{margin-top:16px}
+.pt-kaki{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0}
+.pt-kaki .jm-tbl{min-height:var(--target);text-decoration:none}
+.pt-sumber{margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);overflow-wrap:anywhere}
+@media (max-width:479px){.pt-kaki .jm-tbl{flex:1 1 100%;justify-content:center}.pt-kartu{padding:16px}}

@@ -29,4 +29,6 @@
 .nkl-org-baris{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:12px}
 @media (max-width:899px){.nkl-pemain-kisi,.nkl-enb-kisi{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.nkl-lin li{grid-template-columns:minmax(0,1fr)}}
+.nkl-ruj{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0;font-size:var(--t-kecil)}
+.nkl-ruj a{display:inline-flex;align-items:center;min-height:var(--target)}
 #nkl-mikro .jm-tabel tbody :is(th,td:last-child){grid-column:1/-1}

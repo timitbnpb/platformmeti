@@ -261,3 +261,8 @@ test("unggah tanpa Content-Length ditolak 411; laju IP dihitung sebelum badan di
   for (let i = 0; i < 10; i++) if ((await unggah("/api/daftar/bukti", "x", PNG, { ip: "203.0.113.91" })).status === 429) n429++;
   assert.ok(n429 > 0, "token tak sah pun menghabiskan jatah IP");
 });
+
+test("persetujuan tidak mengisi basis anggota yang masih kosong (potret R2 tetap dipakai)", async () => {
+  assert.ok((await E.DB.prepare("SELECT COUNT(*) AS n FROM pendaftaran WHERE status = 'disetujui'").first()).n > 0);
+  assert.equal((await E.DB.prepare("SELECT COUNT(*) AS n FROM anggota_basis").first()).n, 0);
+});

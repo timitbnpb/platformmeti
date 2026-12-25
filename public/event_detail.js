@@ -169,7 +169,7 @@ async function isiUtama() {
   if (B.deskripsi || B.tema) bagian.push(exHtml({ id: "ev-latar", ikon: "info", topik: t("ev.latar.ey"), judulHtml: esc(t("ev.latar.j")), isiHtml: `${B.deskripsi ? `<p class="ev-isi">${esc(B.deskripsi)}</p>` : ""}${B.tema ? `<blockquote class="ev-tema"><small>${esc(t("ev.tema"))}</small>${esc(B.tema)}</blockquote>` : ""}${B.tanggal_catatan ? `<p class="jm-bantu">${ikon("info", 14)} ${esc(B.tanggal_catatan)}</p>` : ""}`,
     aksiHtml: sumberHtml((B.sumber || []).map((s) => (urlAman(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(label("kal.sumber.", s.label))}</a>` : esc(label("kal.sumber.", s.label)))).join(", ")) }));
   else bagian.push(exHtml({ id: "ev-latar", ikon: "info", topik: t("ev.latar.ey"), judulHtml: esc(t("ev.latar.j")), isiHtml: kosongHtml("ev.latar.kosong") }));
-  const [vk, gal, ber] = await Promise.all([muat("video_kanal").catch(() => null), muat("galeri").catch(() => null), muat("berita").catch(() => null)]);
+  const [vk, gal, ber, klip] = await Promise.all([muat("video_kanal").catch(() => null), muat("galeri").catch(() => null), muat("berita").catch(() => null), api("/api/kliping?acara=" + encodeURIComponent(slug)).catch(() => null)]);
   const vids = (B.video_ids || []).map((id) => vk?.baris.find((v) => v.id === id)).filter(Boolean);
   if (vids.length) bagian.push(exHtml({ id: "ev-video", ikon: "video", topik: t("ev.video.ey"), judulHtml: esc(t("ev.video.j")), subHtml: esc(t("ev.video.sub")),
     isiHtml: `<div class="ev-video" id="evVideo">${pemutarHtml(vids[0])}<ul class="ev-video-daftar">${vids.map((v) => `<li><a href="/video/${esc(v.id)}"><img src="${esc(thumbUrl(v.id))}" alt="" loading="lazy" decoding="async" width="160" height="90"><span>${esc(v.judul)}${v.durasi_detik ? `<small>${esc(durasiTeks(v.durasi_detik))}</small>` : ""}</span></a></li>`).join("")}</ul></div>` }));
@@ -181,6 +181,10 @@ async function isiUtama() {
   const luar = (B.berita || []).filter((n) => urlAman(n.url));
   if (terkait.length || luar.length) bagian.push(exHtml({ id: "ev-berita", ikon: "berita", topik: t("ev.berita.ey"), judulHtml: esc(t("ev.berita.j")),
     isiHtml: `<ul class="ev-berita">${[...luar.map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(t("ev.berita.liputan", { media: n.label }))}</span>${ikon("tautan", 14)}</a></li>`), ...terkait.map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(n.judul)}</span><small>${esc(n.media)} - ${esc(tanggal(n.terbit.slice(0, 10)))}</small></a></li>`)].join("")}</ul>` }));
+  // Pita kliping (PENGETAHUAN-MITRA K-2): tautan liputan yang dicatat admin untuk acara ini; isi berita tidak disalin.
+  const kliping = (klip?.baris || []).filter((n) => urlAman(n.url));
+  if (kliping.length) bagian.push(exHtml({ id: "ev-kliping", ikon: "berita", topik: t("klp.ey"), judulHtml: esc(t("klp.j")), subHtml: esc(t("klp.sub", { n: klip.total })),
+    isiHtml: `<ul class="ev-berita">${kliping.map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(n.judul)}</span><small>${esc(n.media)}${n.tanggal ? " - " + esc(tanggal(n.tanggal)) : ""}</small></a></li>`).join("")}</ul>` }));
   if (B.sponsor) {
     const sp = await import("/event.js").then((m) => m.sponsorAcara(slug)).catch(() => "");
     if (sp) bagian.splice(1, 0, exHtml({ id: "sponsor", ikon: "bintang", topik: t("ev.sponsor.ey"), judulHtml: esc(t("ev.sponsor.j")), isiHtml: sp }));

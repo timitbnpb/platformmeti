@@ -196,7 +196,10 @@
   "alat.karbon.nama": "Karbon dan sertifikat energi",
   "alat.karbon.ringkas": "Ton CO2 dihindari, nilai kredit karbon dan REC.",
   "alat.sroi.nama": "SROI, nilai sosial proyek",
-  "alat.sroi.ringkas": "Ubah dampak bagi warga menjadi rupiah, lalu bandingkan dengan biayanya."
+  "alat.sroi.ringkas": "Ubah dampak bagi warga menjadi rupiah, lalu bandingkan dengan biayanya.",
+  "alat.tarif.nama": "Harga patokan hibrida dan faktor lokasi",
+  "alat.tarif.ringkas": "Harga patokan tertinggi dan terendah menurut Keputusan Menteri ESDM 264/2026 untuk wilayah Anda.",
+  "tautan.panduan": "Panduan dan cek kelayakan"
  },
  "en": {
   "judul.halaman": "Renewable energy calculators | METI Directory",
@@ -395,6 +398,9 @@
   "alat.karbon.nama": "Carbon and energy certificates",
   "alat.karbon.ringkas": "Tonnes of CO2 avoided, carbon credit and REC value.",
   "alat.sroi.nama": "SROI, social value of a project",
-  "alat.sroi.ringkas": "Turn impact on residents into rupiah and compare it with the cost."
+  "alat.sroi.ringkas": "Turn impact on residents into rupiah and compare it with the cost.",
+  "alat.tarif.nama": "Hybrid benchmark price and location factor",
+  "alat.tarif.ringkas": "Ceiling and floor benchmark prices under Minister of Energy Decree 264/2026 for your region.",
+  "tautan.panduan": "Guide and feasibility check"
  }
 }

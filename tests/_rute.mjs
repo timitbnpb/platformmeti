@@ -27,7 +27,8 @@ export async function ekstrakRute() {
   return { rute: new Map([...rute].sort(([a], [b]) => (a < b ? -1 : 1))), modul };
 }
 
-export const isiJalur = (j) => j.replace(/:[a-z_]+/g, "1");
+// Kode provinsi harus nyata: rute wilayah membalas 404 untuk provinsi tak dikenal sebelum memeriksa peran. 31 = cakupan akun wilayah uji di bawah.
+export const isiJalur = (j) => j.replace("/meti-wilayah/:kode/", "/meti-wilayah/31/").replace(/:[a-z_]+/g, "1");
 
 // Satu akun + sesi per peran di D1 lokal. Sesi dibuat ulang lewat segarkan() karena rute keluar/ganti-sandi mematikannya.
 export async function siapkanPeran(env) {

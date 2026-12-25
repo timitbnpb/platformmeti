@@ -119,7 +119,7 @@ export async function petaHtml(data, { nama, onPilih, pilih = null, lebar = 640 
 export function pasangPeta(akar, onPilih) {
   const f = (e) => { const p = e.target.closest(".inf-pv"); if (p) onPilih(p.dataset.kode); };
   akar.addEventListener("click", f);
-  akar.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); f(e); } });
+  akar.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.closest(".inf-pv")) { e.preventDefault(); f(e); } }); // tombol lain di dalam akar tetap bisa ditekan lewat papan ketik
 }
 /** Bendera negara ASEAN (iso3 -> /img/bendera/<iso2>.svg) di samping nama; tanpa bendera bila iso3 tak dikenal. */
 const ISO2 = { IDN: "id", VNM: "vn", PHL: "ph", THA: "th", MYS: "my", SGP: "sg", LAO: "la", KHM: "kh", MMR: "mm", BRN: "bn", TLS: "tl" };

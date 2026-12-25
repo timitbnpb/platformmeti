@@ -185,9 +185,8 @@ function rincian(kode) {
 /* ---------- metode ringkas ---------- */
 function metode() {
   const bobot = (o) => Object.entries(o).map(([id, w]) => `<li><b>${esc(t("rd2.k." + id))}</b><span>${esc(N(w * 100, 0))}%</span></li>`).join("");
-  $("rdMetode").innerHTML = exHtml({ id: "exRdMetode", ikon: "metode", topik: t("an.cara"), judulHtml: `${esc(t("rd2.metode.j"))} ${hipPil()}`, tingkat: "h2",
-    aksiHtml: sumberHtml(`${esc(tt("wil.radar.rumus"))}`),
-    isiHtml: `<div class="rd2-metode"><section><h3>${ikon("analisis", 16)}<span>${esc(t("rd2.metode.semua"))}</span></h3><ul class="rd2-bobot">${bobot(D.metode.bobot_semua)}</ul></section>
+  $("rdMetode").innerHTML = exHtml({ jendela: true, id: "exRdMetode", ikon: "metode", topik: t("an.cara"), judulHtml: `${esc(t("rd2.metode.j"))} ${hipPil()}`, tingkat: "h2",
+    isiHtml: `<p>${esc(tt("wil.radar.rumus"))}</p><div class="rd2-metode"><section><h3>${ikon("analisis", 16)}<span>${esc(t("rd2.metode.semua"))}</span></h3><ul class="rd2-bobot">${bobot(D.metode.bobot_semua)}</ul></section>
       <section><h3>${ikon("jenis", 16)}<span>${esc(t("rd2.metode.tek"))}</span></h3><ul class="rd2-bobot">${bobot(D.metode.bobot_tek)}</ul></section>
       <section><h3>${ikon("peringatan", 16)}<span>${esc(t("rd2.metode.celah"))}</span></h3><ul class="rd2-celah">${D.celah.map((c, i) => `<li>${ikon("info", 14)}<span>${esc(i === 2 ? tt("wil.radar.celah3") : t("rd2.celah." + (i + 1)))}</span></li>`).join("")}</ul></section></div>` });
 }

@@ -1,0 +1,67 @@
+/* Layar keanggotaan (SURAT-ANGGOTA-UNIT.md §4): tab Anggota METI di /admin, tagihan, mitra diskon, calon pengurus, /manfaat, /calon-pengurus,
+   dan tambahan di /kta, profil saya, serta direktori anggota. Hanya token tema; kelas .kg-*. */
+.kg-papan{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;margin-top:16px}
+.kg-blok{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start;min-width:0}
+.kg-blok>h3,.kg-blok>h2{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font:700 var(--t-h3)/1.3 var(--display);color:var(--head)}
+.kg-blok>h3 svg,.kg-blok>h2 svg{flex:none;color:var(--accent)}
+.kg-blok p{margin:0;line-height:1.55;overflow-wrap:anywhere}
+.kg-kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;align-items:start}
+.kg-kisi>.kg-lebar{grid-column:1/-1}
+.kg-papan td .jm-aksi{flex-wrap:wrap}
+/* wadah status, peta kolom, dan hasil yang masih kosong tidak ikut memakan celah kisi (dulu 48 px di antara dua kartu) */
+.kg-papan>:empty,.kg-blok>:empty{display:none}
+.kg-bar{min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 12px}
+.kg-bar>span{display:flex;flex-wrap:wrap;gap:8px}
+.kg-bar .jm-tbl,.kg-blok .jm-tbl,.kg-dlg .jm-tbl{min-height:var(--target)}
+/* deret angka ringkas: selebar wadah, kolom sama lebar */
+.kg-angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.kg-angka>li{display:grid;gap:2px;padding:10px 12px;border-radius:var(--r-sm);background:var(--surface);min-width:0}
+.kg-angka b{font:700 var(--t-h3)/1.2 var(--display);color:var(--head);font-variant-numeric:tabular-nums}
+.kg-angka span{font:400 var(--t-kecil)/1.3 var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.kg-angka>li.kg-awas{background:var(--warn-bg)}
+.kg-angka>li.kg-awas b,.kg-angka>li.kg-awas span{color:var(--warn)}
+.kg-ikon.jm-tbl{min-width:var(--target);min-height:var(--target);padding:0}
+.kg-pils{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.kg-sel{display:grid;gap:2px;min-width:0}
+.kg-sel b{font:600 var(--t-body)/1.3 var(--font);color:var(--head);overflow-wrap:anywhere}
+.kg-sel small{font:400 var(--t-kecil)/1.4 var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.kg-kemajuan{margin:0;font:600 var(--t-body)/1.4 var(--font);color:var(--ink)}
+/* baris yang perlu dipastikan: tiap pilihan satu baris penuh, target sentuh 44 px */
+.kg-ragu{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.kg-ragu>li{display:grid;gap:8px;padding:12px;border:1px solid var(--line-cell);border-radius:var(--r-sm);min-width:0}
+.kg-ragu fieldset{display:grid;gap:4px;margin:0;padding:0;border:0;min-width:0}
+.kg-ragu legend{padding:0;margin-bottom:4px}
+.kg-pilihan{display:flex;align-items:center;gap:10px;min-height:var(--target);padding:4px 10px;border-radius:var(--r-sm);cursor:pointer}
+.kg-pilihan:hover{background:var(--surface)}
+.kg-pilihan:has(input:checked){background:var(--soft-hijau)}
+.kg-pilihan:has(input:focus-visible){outline:2px solid var(--fokus);outline-offset:2px}
+.kg-pilihan input{flex:none;width:18px;height:18px;accent-color:var(--accent)}
+/* tautan sekali pakai dan pesan siap salin */
+.kg-tautan{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.kg-tautan>li{display:grid;gap:8px;padding:12px;border:1px solid var(--line-cell);border-radius:var(--r-sm);min-width:0}
+.kg-kode{display:block;padding:8px 10px;border-radius:var(--r-sm);background:var(--surface);font:400 var(--t-kecil)/1.5 ui-monospace,monospace;color:var(--ink);overflow-wrap:anywhere;user-select:all}
+dialog.kg-dlg{max-height:min(88dvh,900px);overflow:auto}
+dialog.kg-dlg[open]{display:grid;gap:12px}
+.kg-dlg h2{margin:0;font:700 var(--t-h2)/1.25 var(--display);color:var(--head)}
+.kg-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:0}
+.kg-dl dt{font:600 var(--t-label)/1.3 var(--font);color:var(--ink2)}
+.kg-dl dd{margin:2px 0 0;overflow-wrap:anywhere}
+/* kartu mitra dan manfaat */
+.kg-mitra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin:0;padding:0;list-style:none}
+.kg-mitra>li{display:grid;gap:10px;align-content:start;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.kg-mitra-kepala{display:flex;align-items:center;gap:12px;min-width:0}
+.kg-logo{flex:none;width:56px;height:56px;border-radius:var(--r-sm);object-fit:contain;background:var(--surface)}
+.kg-mitra h3{margin:0;font:700 var(--t-h3)/1.3 var(--display);color:var(--head);overflow-wrap:anywhere}
+.kg-mitra p{margin:0;line-height:1.55;overflow-wrap:anywhere}
+.kg-potongan{font:700 var(--t-h3)/1.2 var(--display);color:var(--accent)}
+.kg-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0}
+@media (max-width:599px){
+  .kg-bar>span,.kg-bar>.jm-tbl{flex:1 1 100%}
+  .kg-bar>span>.jm-tbl{flex:1 1 auto}
+}
+/* wadah bagian di dalam panel admin: tidak boleh melebar mengikuti isi tabel */
+[data-akg-host],[data-akg-host]>div,[data-itg-host],[data-itg-host]>div{min-width:0;max-width:100%}
+/* daftar anggota: satu kolom yang boleh menyusut, supaya tabel bergulir di dalam wadahnya dan halaman tidak melebar di layar sempit */
+#mHost{grid-template-columns:minmax(0,1fr)}
+/* kartu peran di dalam kartu profil: garis tepi saja, tanpa bayangan kedua */
+:is(.jm-kartu,.jm-ex) .jm-kartu.kg-blok{box-shadow:none}

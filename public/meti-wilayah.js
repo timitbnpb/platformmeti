@@ -1,4 +1,4 @@
-/* /meti-wilayah: peta koroplet status METI Wilayah per provinsi + daftar kartu; /meti-wilayah/<kode BPS> membuka profil (meti-wilayah_profil.js).
+/* /meti-wilayah: peta status tiga keadaan (sudah, proses, belum) per provinsi dengan daftar setara, alur pembentukan bertahap, dan daftar kartu; /meti-wilayah/<kode BPS> membuka profil (meti-wilayah_profil.js).
    Satu sumber status: tabel D1 pilihan admin (/api/meti-wilayah); nama provinsi dari katalog /data/meti-wilayah.json.
    INP: filter mengubah chrome (aria-pressed) seketika; peta dan kartu digambar ulang lewat nanti(). */
 import { mulaiHalaman } from "/inti/kepala.js";
@@ -10,6 +10,9 @@ import { t, tanggal, angka } from "/i18n.js";
 import { api, esc, nanti, hantuHtml, galatHtml, GalatApi } from "/inti/umum.js";
 
 export const STATUS = ["berdiri", "segera", "rencana", "belum"];
+/* Peta dan saringan memakai tiga keadaan (R-11): sudah berdiri, dalam proses (segera, rencana, atau ada pengajuan berjalan), belum. Pil kartu tetap status rinci. */
+export const PETA = ["sudah", "proses", "belum"];
+const IKON_PETA = { sudah: "centang", proses: "linimasa", belum: "wilayah" };
 export const PIL = { berdiri: "jm-pil jm-pil-ok", segera: "jm-pil", rencana: "jm-pil jm-pil-warn", belum: "jm-pil mw-pil-nol" };
 const IKON_ST = { berdiri: "centang", segera: "kalender", rencana: "linimasa", belum: "wilayah" };
 const $ = (id) => document.getElementById(id);
@@ -43,28 +46,31 @@ export async function muatDasar() {
     api("/api/meti-wilayah"),
   ]);
   const per = new Map(ap.wilayah.map((w) => [w.kode_prov, w]));
-  const baris = kat.provinsi.map((p) => ({ kode: p.kode, nama: p.nama, individu: p.individu, organisasi: p.organisasi, eko: p.eko, ...(per.get(p.kode) || { status: "belum", bidang: [] }) }));
+  const peta = new Map((ap.peta || []).map((x) => [x.kode, x]));
+  const baris = kat.provinsi.map((p) => { const w = per.get(p.kode) || { status: "belum", bidang: [] }, x = peta.get(p.kode); return { kode: p.kode, nama: p.nama, individu: p.individu, organisasi: p.organisasi, eko: p.eko, ...w, peta: x?.peta ?? (w.status === "berdiri" ? "sudah" : w.status === "belum" ? "belum" : "proses"), tahap: x?.tahap ?? null }; });
   return { kat, ap, baris };
 }
 
 /* ---------- kepala dan sumber ---------- */
 function kepala() {
-  khUbin("ubin", STATUS.map((s) => ({ ikon: IKON_ST[s], nilai: angka(S.ap.hitung[s]), label: t("mw.st." + s) })));
+  khUbin("ubin", PETA.map((s) => ({ ikon: IKON_PETA[s], nilai: angka(nPeta(s)), label: t("mwl.peta." + s) })));
   const a = S.ap;
   $("sumber").textContent = a.sumber ? t("mw.sumber", { tanggal: a.status_per ? tgl(a.status_per) : "-", sumber: a.sumber }) + " " + t("mw.ketua_catatan") : t("mw.sumber_kosong");
 }
 
 /* ---------- peta ---------- */
 const W = 1000, H = 380;
-const dipilih = (b) => !S.filter || b.status === S.filter;
+const dipilih = (b) => !S.filter || b.peta === S.filter;
+const nPeta = (s) => S.baris.filter((b) => b.peta === s).length;
+const ketPeta = (b) => t("mwl.peta." + b.peta) + (b.peta === "proses" && b.tahap ? ", " + t("mwl.alur." + b.tahap) : "");
 
 function warnai() {
   const svg = $("peta").querySelector("svg");
   if (!svg) return;
   for (const pa of svg.querySelectorAll("path[data-k]")) {
     const b = S.baris.find((x) => x.kode === pa.dataset.k);
-    pa.setAttribute("class", `mw-p mw-s-${b.status}${dipilih(b) ? "" : " mw-redup"}`);
-    pa.setAttribute("aria-label", `${namaWilayah(b.nama)}: ${t("mw.st." + b.status)}`);
+    pa.setAttribute("class", `mw-p mw-s-${b.peta}${dipilih(b) ? "" : " mw-redup"}`);
+    pa.setAttribute("aria-label", `${namaWilayah(b.nama)}: ${ketPeta(b)}`);
   }
 }
 
@@ -114,19 +120,28 @@ async function petaSvg() {
 
 /* ---------- legenda dan filter (satu keadaan) ---------- */
 function legenda() {
-  const n = (s) => S.ap.hitung[s];
-  $("legenda").innerHTML = STATUS.map((s) => `<button type="button" class="mw-lg" data-s="${s}"${n(s) ? "" : " data-nol"} aria-pressed="${S.filter === s}"><i class="mw-sw mw-s-${s}" aria-hidden="true">${ik(IKON_PIL[s], 14)}</i><span>${esc(t("mw.st." + s))}</span><b class="mw-n">${angka(n(s))}</b></button>`).join("");
-  $("saring").innerHTML = [["", t("mw.semua"), S.baris.length], ...STATUS.map((s) => [s, t("mw.st." + s), n(s)])]
+  const n = nPeta;
+  $("legenda").innerHTML = PETA.map((s) => `<button type="button" class="mw-lg" data-s="${s}"${n(s) ? "" : " data-nol"} aria-pressed="${S.filter === s}"><i class="mw-sw mw-s-${s}" aria-hidden="true">${ik(IKON_PETA[s], 14)}</i><span>${esc(t("mwl.peta." + s))}</span><b class="mw-n">${angka(n(s))}</b></button>`).join("");
+  $("saring").innerHTML = [["", t("mw.semua"), S.baris.length], ...PETA.map((s) => [s, t("mwl.peta." + s), n(s)])]
     .filter(([v, , c]) => c > 0 || v === S.filter)
-    .map(([v, l, c]) => `<button type="button" class="mw-chip" data-s="${v}" aria-pressed="${S.filter === v}">${ik(v ? IKON_PIL[v] : "daftar")}${esc(l)}<small>${angka(c)}</small></button>`).join("");
+    .map(([v, l, c]) => `<button type="button" class="mw-chip" data-s="${v}" aria-pressed="${S.filter === v}">${ik(v ? IKON_PETA[v] : "daftar")}${esc(l)}<small>${angka(c)}</small></button>`).join("");
+  // daftar setara peta untuk pembaca layar dan papan ketik: 38 tautan berurutan keadaan, tidak bergantung pada bentuk peta
+  $("petaDaftar").innerHTML = `${PETA.map((s) => `<h3>${esc(t("mwl.peta." + s))} (${angka(n(s))})</h3><ul>${S.baris.filter((b) => b.peta === s).map((b) => `<li><a href="/meti-wilayah/${esc(b.kode)}">${esc(b.nama)}: ${esc(ketPeta(b))}</a></li>`).join("") || `<li>${esc(t("mwl.peta_nol"))}</li>`}</ul>`).join("")}`;
 }
 
 /* ---------- kartu ---------- */
 const URUT = Object.fromEntries(STATUS.map((s, i) => [s, i]));
+/* Alur pembentukan bertahap (R-11): enam langkah, syarat minimal, dan jumlah provinsi di tiap langkah. Modul lengkap dimuat sesudah daftar tampil. */
+async function alur() {
+  const { alurHtml, syaratHtml } = await import("/meti-wilayah_lengkap.js"), jumlah = {};
+  for (const b of S.baris) if (b.peta === "proses" && b.tahap) jumlah[b.tahap] = (jumlah[b.tahap] || 0) + 1;
+  jumlah.berdiri = nPeta("sudah");
+  $("alurIsi").innerHTML = `${alurHtml(null, jumlah)}<div class="mw-alur-kaki"><div><h3>${esc(t("mwl.syarat_j"))}</h3>${syaratHtml()}</div><p>${esc(t("mwl.alur_cara"))}</p></div>`;
+}
 function kartu() {
   const q = ($("cari")?.value || "").trim().toLowerCase();
   const isi = S.baris.filter((b) => dipilih(b) && (!q || b.nama.toLowerCase().includes(q))).sort((a, b) => URUT[a.status] - URUT[b.status] || a.nama.localeCompare(b.nama, "id"));
-  $("ringkas").innerHTML = STATUS.filter((s) => S.ap.hitung[s] > 0).map((s) => `<span class="mw-ring">${ik(IKON_PIL[s], 14)}${angka(S.ap.hitung[s])} ${esc(t("mw.st." + s))}</span>`).join("");
+  $("ringkas").innerHTML = PETA.filter((s) => nPeta(s) > 0).map((s) => `<span class="mw-ring">${ik(IKON_PETA[s], 14)}${angka(nPeta(s))} ${esc(t("mwl.peta." + s))}</span>`).join("");
   $("j-kartu").textContent = t("mw.n_prov", { n: angka(S.baris.length) });
   $("kisi").innerHTML = isi.map((b) => {
     const kos = `<span class="mw-kos">${esc(t("mw.belum_dicantum"))}</span>`;
@@ -145,7 +160,7 @@ function catatan() {
 
 /* papan 38 provinsi berdampingan: modul sendiri, dimuat sesudah daftar tampil */
 const papanMuat = () => import("/meti-wilayah_papan.js").then((m) => m.papan($("papanW"), S.baris)).catch(() => {});
-function gambarDaftar() { kepala(); legenda(); kartu(); catatan(); warnai(); nanti(papanMuat); }
+function gambarDaftar() { kepala(); legenda(); kartu(); catatan(); warnai(); nanti(papanMuat); nanti(() => alur().catch(() => {})); }
 
 // lambang provinsi yang berkasnya tak ada disembunyikan (error tidak menggelembung: tangkap di fase capture)
 const sembunyiLambang = (e) => { if (e.target.classList?.contains("mw-lb")) e.target.hidden = true; };

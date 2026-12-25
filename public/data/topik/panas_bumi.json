@@ -2128,7 +2128,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 1031,
-     "wkp": "-"
+     "wkp": "Jaboi, Seulawah Agam, Geureudong",
+     "nama": "Geureudong",
+     "jenis": "PSPE",
+     "pemegang": "PT Hitay Bumi Energy",
+     "status": "Rencana Pengembangan: 50 MW (SK PSPE 6 Agustus 2018 kepada PT Hitay Bumi Energy)",
+     "rencana_mw": 50,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi"
     },
     {
      "provinsi": "Sumatera Utara",
@@ -2139,7 +2146,14 @@
      "operasi_mw": 541,
      "terpasang_mw": 711,
      "potensi_mw": 1866,
-     "wkp": "-"
+     "nama": "Simbolon Samosir",
+     "jenis": "PSPE",
+     "pemegang": "PT Optima Nusantara Energi",
+     "status": "Rencana Pengembangan: 110 MW (SK PSPE 21 Juni 2018 kepada PT Optima Nusantara Energi)",
+     "rencana_mw": 110,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Sibayak Sinabung, Sipoholon Ria-Ria, Sibual Buali (Sarulla), Sorik Marapi, Simbolon Samosir"
     },
     {
      "provinsi": "Sumatera Barat",
@@ -2150,14 +2164,14 @@
      "operasi_mw": 85,
      "terpasang_mw": 89,
      "potensi_mw": 1648,
-     "nama": "Cubadak Panti",
+     "nama": "Tandikat Singgalang",
      "jenis": "PSPE",
-     "pemegang": "PT Pertamina Geothermal Energy Tbk",
-     "status": "PSPE ditugaskan kepada PT Pertamina Geothermal Energy Tbk (SK Menteri ESDM 176.K/EK.04/MEM.E/2026)",
-     "rencana_mw": 40,
-     "bukti": "media",
-     "url_sumber": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
-     "wkp": "Cubadak Panti"
+     "pemegang": "PT Hitay Balai Kaba",
+     "status": "Rencana Pengembangan: 28 MW (SK PSPE 15 Maret 2019 kepada PT Hitay Balai Kaba)",
+     "rencana_mw": 28,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Cubadak Panti, Gunung Talang - Bukit Kili, Liki Pinangawan Muara Laboh, Sumani, Bonjol, Tandikat Singgalang"
     },
     {
      "provinsi": "Riau",
@@ -2179,7 +2193,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 779,
-     "wkp": "-"
+     "nama": "Graho Nyabu",
+     "jenis": "PSPE",
+     "pemegang": "PT EDC Indonesia",
+     "status": "Rencana Pengembangan: 110 MW (SK PSPE 21 Juni 2018 kepada PT EDC Indonesia)",
+     "rencana_mw": 110,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Sungai Penuh, Graho Nyabu"
     },
     {
      "provinsi": "Sumatera Selatan",
@@ -2190,7 +2211,14 @@
      "operasi_mw": 146,
      "terpasang_mw": 213,
      "potensi_mw": 1450,
-     "wkp": "-"
+     "wkp": "Lumut Balai - Margabayur, Rantau Dedap, Tanjung Sakti",
+     "nama": "Tanjung Sakti",
+     "jenis": "PSPE",
+     "pemegang": "PT Hitay Tanjung Sakti Energy",
+     "status": "Rencana Pengembangan: 20 MW (SK PSPE 21 Juni 2018 kepada Hitay Tanjung Sakti Energy)",
+     "rencana_mw": 20,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi"
     },
     {
      "provinsi": "Bengkulu",
@@ -2201,14 +2229,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 838,
-     "nama": "Hululais",
+     "nama": "Kepahiang",
      "jenis": "WKP",
      "pemegang": "PLN",
-     "status": "perjanjian pinjaman JICA ditandatangani 2026-03-30",
+     "status": "WKP Kepahiang: Rencana Pengembangan 110 MW (Eksplorasi oleh PLN); WPSPE Lawang Melintang: Rencana Pengembangan 20 MW (SK PSPE 15 Maret 2019 kepada PT Hitay Lawang Energy)",
      "rencana_mw": 110,
      "bukti": "resmi",
-     "url_sumber": "https://www.jica.go.jp/english/information/press/2025/20260330_11.html",
-     "wkp": "Hululais"
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Hululais, Kepahiang"
     },
     {
      "provinsi": "Lampung",
@@ -2219,14 +2247,14 @@
      "operasi_mw": 110,
      "terpasang_mw": 229,
      "potensi_mw": 1732,
-     "nama": "Ulubelu",
-     "jenis": "WKP",
-     "pemegang": "Pertamina Geothermal Energy",
-     "status": "pengembangan PLTP Ulubelu oleh PGE (berita 2026)",
-     "rencana_mw": 30,
-     "bukti": "media",
-     "url_sumber": "https://katadata.co.id/amp/finansial/bursa/6a8a7d81a7884/pge-pgeo-kebut-bisnis-panas-bumi-garap-3-proyek-di-sumatra-sulawesi",
-     "wkp": "Danau Ranau, Ulubelu"
+     "nama": "Suoh Sekincau",
+     "jenis": "PSPE",
+     "pemegang": "PT Star Energy Geothermal Suoh Sekincau",
+     "status": "Rencana Pengembangan: 220 MW (oleh PT Star Energy Geothermal Suoh Sekincau, berada pada kawasan TRHS)",
+     "rencana_mw": 220,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Danau Ranau, Ulubelu, Way Ratai, Gunung Rajabasa, Suoh Sekincau"
     },
     {
      "provinsi": "Kepulauan Bangka Belitung",
@@ -2270,14 +2298,14 @@
      "operasi_mw": 1132,
      "terpasang_mw": 1261,
      "potensi_mw": 4420,
-     "nama": "Kamojang",
+     "nama": "Gunung Ciremai",
      "jenis": "WKP",
-     "pemegang": "Pertamina Geothermal Energy",
-     "status": "PLTP beroperasi (berita liputan6)",
-     "rencana_mw": 5,
+     "pemegang": "-",
+     "status": "masuk daftar 14 WK panas bumi yang dilelang (CNBC 2 September 2026)",
+     "rencana_mw": 25,
      "bukti": "media",
-     "url_sumber": "https://berita.liputan6.com/peristiwa/read/8318429/menelusuri-pltp-kamojang-saat-panas-bumi-diubah-jadi-listrik",
-     "wkp": "Gunung Tampomas, Cisurupan Kertasari, Patuha, Kamojang"
+     "url_sumber": "https://www.cnbcindonesia.com/news/20260902145257-4-764385/pemerintah-buka-lelang-14-wk-panas-bumi-kapasitasnya-732-mw",
+     "wkp": "Gunung Tampomas, Cisurupan Kertasari, Patuha, Kamojang, Cibeureum Parabakti (Salak), Cisolok Cisukarame, Gunung Gede Pangrango, Cibuni, Gunung Tangkuban Perahu, Karaha Cakrabuana, Gunung Galunggung, Gunung Ciremai"
     },
     {
      "provinsi": "Jawa Tengah",
@@ -2288,14 +2316,14 @@
      "operasi_mw": 60,
      "terpasang_mw": 73,
      "potensi_mw": 1341,
-     "nama": "Gunung Ungaran",
+     "nama": "Gunung Lawu",
      "jenis": "WKP",
-     "pemegang": "PLN",
-     "status": "PLN: masih tahap kajian (berita 2026)",
+     "pemegang": "PT Pertamina Geothermal Energy Tbk",
+     "status": "Rencana Pengembangan: 55 MW (Eksplorasi oleh PGE)",
      "rencana_mw": 55,
-     "bukti": "media",
-     "url_sumber": "https://www.jawapos.com/ekonomi/2609200286/pln-garap-wkp-gunung-ungaran-55-mw-ini-dampak-positif-untuk-ekonomi-lokal",
-     "wkp": "Jenawi, Gunung Ungaran"
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Jenawi, Gunung Ungaran, Baturaden, Guci, Dataran Tinggi Dieng, Candi Umbul Telomoyo, Gunung Lawu"
     },
     {
      "provinsi": "DI Yogyakarta",
@@ -2317,14 +2345,14 @@
      "operasi_mw": 35,
      "terpasang_mw": 34,
      "potensi_mw": 1299,
-     "nama": "Songgoriti",
+     "nama": "Gunung Wilis",
      "jenis": "WKP",
      "pemegang": "-",
-     "status": "dilelang 2025 (WKP)",
+     "status": "masuk daftar 14 WK panas bumi yang dilelang (CNBC 2 September 2026)",
      "rencana_mw": 40,
      "bukti": "media",
-     "url_sumber": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
-     "wkp": "Songgoriti"
+     "url_sumber": "https://www.cnbcindonesia.com/news/20260902145257-4-764385/pemerintah-buka-lelang-14-wk-panas-bumi-kapasitasnya-732-mw",
+     "wkp": "Songgoriti, Telaga Ngebel, Gunung Pandan, Gunung Arjuno Welirang, Iyang Argopuro, Blawan Ijen, Gunung Wilis"
     },
     {
      "provinsi": "Banten",
@@ -2335,7 +2363,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 518,
-     "wkp": "-"
+     "nama": "Gunung Endut",
+     "jenis": "WKP",
+     "pemegang": "-",
+     "status": "masuk daftar 14 WK panas bumi yang dilelang (CNBC 2 September 2026)",
+     "rencana_mw": 35,
+     "bukti": "media",
+     "url_sumber": "https://www.cnbcindonesia.com/news/20260902145257-4-764385/pemerintah-buka-lelang-14-wk-panas-bumi-kapasitasnya-732-mw",
+     "wkp": "Kaldera Danau Banten, Gunung Endut"
     },
     {
      "provinsi": "Bali",
@@ -2346,7 +2381,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 335,
-     "wkp": "-"
+     "nama": "Tabanan (Bedugul)",
+     "jenis": "WKP",
+     "pemegang": "Bali Energy Ltd",
+     "status": "Rencana Pengembangan: 175 MW (Eksploitasi oleh Bali Energy)",
+     "rencana_mw": 175,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Tabanan (Bedugul)"
     },
     {
      "provinsi": "Nusa Tenggara Barat",
@@ -2357,7 +2399,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 78,
-     "wkp": "-"
+     "nama": "Hu'u Daha",
+     "jenis": "PSPE",
+     "pemegang": "PT Sumbawa Timur Mining",
+     "status": "Rencana Pengembangan: 20 MW (PSPE Huu Daha kepada PT Sumbawa Timur Mining)",
+     "rencana_mw": 20,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Sembalun, Hu'u Daha"
     },
     {
      "provinsi": "Nusa Tenggara Timur",
@@ -2368,14 +2417,14 @@
      "operasi_mw": 14,
      "terpasang_mw": 24,
      "potensi_mw": 1195,
-     "nama": "Ulumbu",
+     "nama": "Nage",
      "jenis": "WKP",
      "pemegang": "-",
-     "status": "PLTP beroperasi (berita pascagempa Flores 2026)",
-     "rencana_mw": null,
-     "bukti": "media",
-     "url_sumber": "https://kupang.tribunnews.com/adv/977279/pascagempa-m77-flores-keandalan-pltp-ulumbu-tetap-terjaga",
-     "wkp": "Mataloko, Ulumbu"
+     "status": "Rencana Pengembangan: 20 MW (Persiapan eksplorasi panas bumi oleh Pemerintah)",
+     "rencana_mw": 20,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Mataloko, Ulumbu, Wae Sano, Sokoria, Oka Ile Ange, Atadei, Gunung Sirung, Nage"
     },
     {
      "provinsi": "Kalimantan Barat",
@@ -2441,14 +2490,14 @@
      "operasi_mw": 80,
      "terpasang_mw": 124,
      "potensi_mw": 939,
-     "nama": "Lahendong",
-     "jenis": "WKP",
-     "pemegang": "Pertamina Geothermal Energy",
-     "status": "pengembangan PLTP Lahendong oleh PGE (berita 2026)",
-     "rencana_mw": 15,
-     "bukti": "media",
-     "url_sumber": "https://katadata.co.id/amp/finansial/bursa/6a8a7d81a7884/pge-pgeo-kebut-bisnis-panas-bumi-garap-3-proyek-di-sumatra-sulawesi",
-     "wkp": "Lahendong"
+     "nama": "Klabat Wineru",
+     "jenis": "PSPE",
+     "pemegang": "ORMAT Indonesia",
+     "status": "Rencana Pengembangan: 5 MW (SK PSPE 5 September 2018 kepada ORMAT Indonesia)",
+     "rencana_mw": 5,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Lahendong, Kotamobagu, Klabat Wineru"
     },
     {
      "provinsi": "Sulawesi Tengah",
@@ -2459,14 +2508,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 688,
-     "nama": "Bora Pulu (Sigi)",
+     "nama": "Marana",
      "jenis": "WKP",
-     "pemegang": "PT EDC Indonesia",
-     "status": "rencana pengembangan PLTP, target operasi 2033 (berita 2026)",
-     "rencana_mw": 40,
+     "pemegang": "-",
+     "status": "masuk daftar 14 WK panas bumi yang dilelang (CNBC 2 September 2026)",
+     "rencana_mw": 20,
      "bukti": "media",
-     "url_sumber": "https://bcasekuritas.co.id/latest-news/news/esdm-pastikan-pltp-bora-pulu-hasilkan-pnbp-rp37-miliar-tiap-tahun",
-     "wkp": "Kadidia, Bora Pulu (Sigi)"
+     "url_sumber": "https://www.cnbcindonesia.com/news/20260902145257-4-764385/pemerintah-buka-lelang-14-wk-panas-bumi-kapasitasnya-732-mw",
+     "wkp": "Kadidia, Bora Pulu (Sigi), Marana"
     },
     {
      "provinsi": "Sulawesi Selatan",
@@ -2495,7 +2544,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 316,
-     "wkp": "-"
+     "nama": "Lainea",
+     "jenis": "WKP",
+     "pemegang": "-",
+     "status": "masuk daftar 14 WK panas bumi yang dilelang (CNBC 2 September 2026)",
+     "rencana_mw": 20,
+     "bukti": "media",
+     "url_sumber": "https://www.cnbcindonesia.com/news/20260902145257-4-764385/pemerintah-buka-lelang-14-wk-panas-bumi-kapasitasnya-732-mw",
+     "wkp": "Lainea"
     },
     {
      "provinsi": "Gorontalo",
@@ -2506,7 +2562,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 160,
-     "wkp": "-"
+     "nama": "Pentadio",
+     "jenis": "PSPE",
+     "pemegang": "-",
+     "status": "Rencana Pengembangan: 5 MW (Persiapan eksplorasi panas bumi oleh Pemerintah)",
+     "rencana_mw": 5,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Suwawa, Pentadio"
     },
     {
      "provinsi": "Sulawesi Barat",
@@ -2528,14 +2591,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 564,
-     "nama": "Bandar Baru Sepa",
+     "nama": "Wapsalit",
      "jenis": "PSPE",
-     "pemegang": "-",
-     "status": "dilelang 2025 (PSPE)",
-     "rencana_mw": 40,
-     "bukti": "media",
-     "url_sumber": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
-     "wkp": "Bandar Baru Sepa"
+     "pemegang": "PT Ormat Geothermal Indonesia",
+     "status": "(SK PSPE 17 Januari 2020 kepada PT ORMAT Geothermal Indonesia)",
+     "rencana_mw": null,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Bandar Baru Sepa, Tulehu, Wapsalit"
     },
     {
      "provinsi": "Maluku Utara",
@@ -2546,14 +2609,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 706,
-     "nama": "Telaga Ranu",
-     "jenis": "WKP",
-     "pemegang": "PT Ormat Geothermal Indonesia",
-     "status": "pemenang ditetapkan 8 Januari 2026 (Kepmen 8.K/EK.04/MEM.E/2026)",
-     "rencana_mw": 40,
-     "bukti": "media",
-     "url_sumber": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
-     "wkp": "Telaga Ranu"
+     "nama": "Gunung Hamiding",
+     "jenis": "PSPE",
+     "pemegang": "PT Star Energy Geothermal Indonesia",
+     "status": "Rencana Pengembangan: 20 MW (SK PSPE 21 Juni 2018 kepada PT Star Energy Geothermal Indonesia)",
+     "rencana_mw": 20,
+     "bukti": "resmi",
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Telaga Ranu, Jailolo, Songa Wayaua, Gunung Hamiding"
     },
     {
      "provinsi": "Papua",

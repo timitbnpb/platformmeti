@@ -10,6 +10,8 @@ import { fileURLToPath } from "node:url";
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "migrations");
 const BEKU = {
+  "0086_sekretariat.sql": "96990dd0ccc47ecb20723bf73ed4e59caca44144ffd7337ec2edccaa64315586",
+  "0087_pengurus_jabatan.sql": "75e1dc29209b7511394476de7338fd37184c58060694dcb3b8834cc0ab55960e",
   "0001_akun.sql": "d1634784787eaea5dbe52f3e8323d9798cc017a56657fb8e57b4179c03539551",
   "0002_jejak.sql": "0e3b2a0113e087def9e687b314617756ef8252fb74f9ca48c10fe1e800899436",
   "0003_entitas.sql": "601dce0397735dfd62341d337f0132b39968615530e2bbead09273dfd74635c4",
@@ -86,6 +88,21 @@ const BEKU = {
   "0074_event_usul.sql": "24e29760ccb5b97b85b0bc5774a79cde45838c908213e78b2c899b53b1439bfa",
   "0075_akun_kelola.sql": "1fdc87c19836fc92abd47e00f02a4b15c9b119ac18ae629a632c044023c85d71",
   "0076_media.sql": "5b69f5e765ca4a4219470201077dd7a2a2fd4d7d77f6ccc3dcb924ab337b2411",
+  "0092_isian.sql": "def2aefb3a91f6040834816c9658ebccf77b44e4f1506783ee2885ef7286d4ba",
+  "0077_pelindung_uang_akses.sql": "0ee863b932ae22b9fdf21af71a7a047897c97bfff1ab0e1235c182999bb59ce4",
+  "0078_sponsor.sql": "44e79d5bbc627252e57e431144456959da04499a22ffdf0d1febd141ca6b3dfa",
+  "0081_keanggotaan.sql": "3f3eb0fee333cc9630d9994d1976dbf138b1f5c85a66a29793ae35da4325b59e",
+  "0088_tindak_lanjut.sql": "cca53018d1ef35b2e8bbb594ac04b08961e1cf7938a19506fde18fd5a2d0422b",
+  "0089_kotak_aman.sql": "402bb82e5880f81ca28e5a56d7bd590e7d938299df70e5defecfa36c8d1f7de9",
+  "0090_pengetahuan_mitra.sql": "5c83cd95d46424a59b487a1ed1b70ba701c5ca9ddabfda8eea8b5857e6e18666",
+  "0091_arsip.sql": "a1f62292449a6a7a2d920e08e229e1d15ebbc0385dd9f82cb339e24ab509a792",
+  "0079_wilayah_admin.sql": "61dea0dd469c2b63f451367f1b78a2557e9c7f10f1ce2f81ed121823ddc666aa",
+  "0082_unit.sql": "d13f194e29c41bdb22aca061ac19e1f75ba5097b9011eddf290ad16ec1c4de70",
+  "0080_persuratan.sql": "f377004a0007aa1d31733922d6de20961a331fef2a0cca032eccfa338cd069e5",
+  "0084_ruang_acara.sql": "274cbc836778b0043b49d5b94f8c7ae94c84fa388246717cf119ccaa7bcb43fa",
+  "0085_wilayah_lengkap.sql": "37980796019d4e72048b669525e6fd452b0f342d5fa4a5b866d1e095ca867003",
+  "0083_forum_unit.sql": "b2e31db989d7e0c91dd6836ae0ced8cf5b3c6ec015a10028004581ef29bb70a4",
+  "0093_iklan_baca.sql": "0c5e7649a8a0aeae1879c175d38c5406f7066984d3d813d7f1a3e38b87974c49",
 };
 const berkas = readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort();
 

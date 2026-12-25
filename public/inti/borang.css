@@ -2,6 +2,9 @@
 dialog.jm-dlg.bo-dlg{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:24px}
 .bo-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
 .bo-dlg .jm-form,.bo-form{display:grid;gap:16px;min-width:0}
+/* jarak antarmedan bawaan; :where() tanpa bobot supaya kisi per halaman (ikuti.css, admin.css, acara.css) tetap menang */
+:where(.bo-dlg,.jm-form) :where(.jm-form-grid){display:grid;gap:16px}
+:where(.bo-dlg,.jm-form) :where(.jm-form-grid)>*{min-width:0}
 .bo-dlg h2{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
 .bo-dlg textarea.jm-isian,.bo-form textarea.jm-isian{padding:10px 12px;min-height:110px;resize:vertical}
 .bo-ops{color:var(--ink2);font-weight:400}

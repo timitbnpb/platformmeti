@@ -17,7 +17,7 @@ const LAYANAN = [[/mounting|racking/i, 'mounting'], [/pemboran|drilling/i, 'pemb
 const JANGKAUAN = [[/seluruh indonesia|nasional|nationwide/i, 'nasional'], [/ekspor|internasional|global/i, 'internasional']];
 const tag = (tabel, teks) => uniq(tabel.filter(([re]) => re.test(teks)).map(([, t]) => t));
 const BUKTI = ['resmi', 'situs-sendiri', 'kata-pihak', 'media', 'sedang', 'cuplikan', 'via-pihak-ketiga']; // urut kuat -> lemah
-const KONTAK_UMUM = /^(info|sales|contact|cs|hello|halo|admin|marketing|corporate|corcom|media|ir|support|office|sekretariat|humas|customer|enquiry|inquiry|hrd|recruitment|procurement|cso|csr)([._-].*)?$/i;
+const KONTAK_UMUM = /^(info|sales|contact|cs|hello|halo|admin|marketing|corporate|corcom|media|ir|support|office|sekretariat|humas|customer|enquiry|inquiry|hrd|recruitment|procurement|cso|csr|corsec|corpsec|press)([._-].*)?$/i;
 
 const uniq = (a) => [...new Set(a)].sort();
 export const kuat = (a, b) => (BUKTI.indexOf(a) <= BUKTI.indexOf(b) ? a : b);

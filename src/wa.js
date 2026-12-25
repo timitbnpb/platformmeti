@@ -104,7 +104,7 @@ export async function waTanya(env, { teks, dari }, dasar) {
 export const teksPengumuman = (x, dasar) => rangkai((x.tingkat === "info" ? "Pengumuman METI: " : x.tingkat === "penting" ? "Pengumuman penting METI: " : "Pengumuman mendesak METI: ") + x.judul, [x.isi.length > 600 ? x.isi.slice(0, 597) + "..." : x.isi], penuh(dasar, x.tautan));
 
 /** Pintu bot: tiap percobaan dihitung per koneksi SEBELUM secret dibandingkan, yang benar dikembalikan. Lewat batas, secret tidak diperiksa sama sekali. */
-async function pintuBot(req, env) {
+export async function pintuBot(req, env) {
   if (!env.WA_RAHASIA?.trim()) throw new Galat("layanan");
   const kunci = "ringkasan-ai:wa-gagal-" + (await ipHash(env, req).catch(() => "tanpa-ip"));
   if ((await hak.catatLaju(env, kunci, 3600)) > BATAS_GAGAL) throw new Galat("laju_terlampaui");

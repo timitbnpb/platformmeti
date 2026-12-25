@@ -605,7 +605,7 @@ function profilHtml(r) {
   const kiri = [], kanan = [];
   /* rincian angka */
   const dana = (p.nilai_investasi || []).filter((x) => Number.isFinite(x.nilai));
-  const rinci = [...(p.kapasitas || []).map((x) => `<li><b>${num(x.nilai)} ${esc(x.satuan || "")}</b> <span class="jm-pj-redup">${esc(t("pj.c.kap"))}</span>${x.catatan ? `<small>${esc(x.catatan)}</small>` : ""}${ref(x.sumber_id)}</li>`), ...dana.map((x) => `<li><b>${uang(x)}</b> <span class="jm-pj-redup">${esc(t("pj.l.uang"))}</span>${x.catatan ? `<small>${esc(x.catatan)}</small>` : ""}${ref(x.sumber_id)}</li>`)];
+  const rinci = [...(p.kapasitas || []).map((x) => `<li><b>${num(x.nilai)} ${esc(x.satuan || "")}</b> <span class="jm-pj-redup">${esc(t("pj.c.kap"))}</span>${x.catatan ? `<small>${esc(x.catatan)}</small>` : ""}${ref(x.sumber_id)}</li>`), ...dana.map((x) => `<li data-uang><b>${uang(x)}</b> <span class="jm-pj-redup">${esc(t("pj.l.uang"))}</span>${x.catatan ? `<small>${esc(x.catatan)}</small>` : ""}${ref(x.sumber_id)}</li>`)];
   if (rinci.length > 1 || (p.kapasitas || []).some((x) => x.catatan)) kiri.push(laci("teknis", `<ul class="jm-pj-nilai">${rinci.join("")}</ul>`));
   /* pihak: nama perusahaan nyata saja yang berlogo dan tertaut; "IPP"/"SH-PLN" ditulis apa adanya dan redup */
   const pihak = Object.entries(p.pihak || {}).flatMap(([peran, a]) => (a || []).map((x) => [peran, x])).filter(([, x]) => x.nilai);
@@ -827,7 +827,7 @@ function bukaProfil(id) {
   dlg.innerHTML = profilHtml(r);
   if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
-  nanti(() => { miniPeta(r); isiTerkait(r); isiAnggota(id); });
+  nanti(() => { miniPeta(r); isiTerkait(r); isiAnggota(id); import("/uang_proyek.js").then((m) => m.kartuLembar(dlg, id)).catch(() => {}); }); // kartu uang (UP-06)
 }
 dlg.addEventListener("click", (e) => {
   const tp = e.target.closest("[data-tampil]");

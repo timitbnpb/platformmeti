@@ -1,0 +1,300 @@
+{
+ "catatan": "Grup induk pemilik PLTU captive tanpa logo sendiri. Aturan: pemegang saham >= 50% menurut kolom induk Global Energy Monitor (data/strategis/pltu.json) atau situs resmi grup. Tanpa bukti tidak ditulis. Dibaca scripts/pipa/captive_power.mjs.",
+ "baris": [
+  {
+   "nama": "PT Halmahera Persada Lygend",
+   "induk_nama": "Lygend Resources and Technology",
+   "induk_org_id": "en_84541cf352",
+   "bukti": "GEM: Lygend 55%, Trimegah Bangun Persada (Harita) 45%",
+   "sumber_url": "https://www.gem.wiki/PT_Halmahera_Persada_Lygend_Nickel_Smelter_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Obi Nickel Cobalt",
+   "induk_nama": "Lygend Resources and Technology",
+   "induk_org_id": "en_84541cf352",
+   "bukti": "GEM: Lygend New Power 60%, Trimegah Bangun Persada (Harita) 40%",
+   "sumber_url": "https://www.gem.wiki/PT_Halmahera_Persada_Lygend_Nickel_Smelter_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Megah Surya Pertiwi",
+   "induk_nama": "Harita Nickel (PT Trimegah Bangun Persada Tbk)",
+   "induk_org_id": "en_f99309c07b",
+   "logo": "/img/logo/org/en_f99309c07b_lambang.png",
+   "bukti": "GEM: Trimegah Bangun Persada 50%, ONC 40%",
+   "sumber_url": "https://www.gem.wiki/Xinxing_Ductile_Iron_Pipes_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Sulawesi Mining Investment",
+   "induk_nama": "Tsingshan",
+   "induk_org_id": "in_abdca05a83",
+   "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+   "bukti": "Situs resmi Tsingshan (riwayat 2015.05): smelter Sulawesi Mining Investment; GEM: Dingxin Group 55%",
+   "sumber_url": "https://www.tssgroup.com.cn/about-us/group/",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "kata-pihak"
+  },
+  {
+   "nama": "PT Indonesia Tsingshan Stainless Steel",
+   "induk_nama": "Tsingshan",
+   "induk_org_id": "in_abdca05a83",
+   "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+   "bukti": "GEM: entitas Tsingshan (Tsingshan Holding, Shanghai Decent, Qingshan, Tsingshan Steel) 57,6%",
+   "sumber_url": "https://www.gem.wiki/Sulawesi_Mining_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "Indonesia Eternal Smelting Co",
+   "induk_nama": "Tsingshan",
+   "induk_org_id": "in_abdca05a83",
+   "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+   "bukti": "GEM: Eternal Tsingshan Group 100%",
+   "sumber_url": "https://www.gem.wiki/Sulawesi_Labota_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "Indonesia Morowali Power Co",
+   "induk_nama": "Tsingshan",
+   "induk_org_id": "in_abdca05a83",
+   "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+   "bukti": "GEM: Eternal Tsingshan Group 100%",
+   "sumber_url": "https://www.gem.wiki/Sulawesi_Mining_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Angel Nickel Industry",
+   "induk_nama": "Nickel Industries",
+   "induk_org_id": "en_7f029af89a",
+   "logo": "/img/logo/org/en_7f029af89a.png",
+   "bukti": "GEM: Nickel Industries 80%",
+   "sumber_url": "https://www.gem.wiki/Weda_Bay_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Huayue Nickel Cobalt",
+   "induk_nama": "Zhejiang Huayou Cobalt",
+   "induk_org_id": "en_33adbcf374",
+   "bukti": "GEM: Zhejiang Huayou Cobalt 100%",
+   "sumber_url": "https://www.gem.wiki/Weda_Bay_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Huake Nickel Indonesia",
+   "induk_nama": "Zhejiang Huayou Holding Group",
+   "induk_org_id": null,
+   "bukti": "GEM: Zhejiang Huayou Holding 70%",
+   "sumber_url": "https://www.gem.wiki/Weda_Bay_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Sunny Metal Industry",
+   "induk_nama": "Walsin Lihwa",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_5726ee6d5c.png",
+   "bukti": "GEM: Walsin Lihwa 50,1%",
+   "sumber_url": "https://www.gem.wiki/Weda_Bay_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Walsin Nickel Industrial Indonesia",
+   "induk_nama": "Walsin Lihwa",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_5726ee6d5c.png",
+   "bukti": "GEM: Walsin Lihwa 50%",
+   "sumber_url": "https://www.gem.wiki/Sulawesi_Labota_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Libai Indonesia Metal Co",
+   "induk_nama": "Metallurgical Corporation of China",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_cbebfa5d88.png",
+   "bukti": "GEM: MCC 50%, Tsingshan 20,2%",
+   "sumber_url": "https://www.gem.wiki/Weda_Bay_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Hua Chin Aluminum Indonesia",
+   "induk_nama": "Huafon Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_4d766e8cd2.png",
+   "bukti": "GEM: Huafon 65%",
+   "sumber_url": "https://www.gem.wiki/Sulawesi_Labota_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Bintan Alumina Indonesia",
+   "induk_nama": "Nanshan Aluminium International Holdings",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_370c261bde.png",
+   "bukti": "GEM: Nanshan Aluminium International 72,7%",
+   "sumber_url": "https://www.gem.wiki/Nanshan_Industrial_Park_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Well Harvest Winning Alumina Refinery",
+   "induk_nama": "China Hongqiao Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_df8b3f928c.png",
+   "bukti": "GEM: China Hongqiao 61%",
+   "sumber_url": "https://www.gem.wiki/Ketapang_Smelter_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Lontar Papyrus Pulp & Paper Industry",
+   "induk_nama": "APP Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_13dc383b5e.png",
+   "bukti": "GEM: APP Purinusa Ekapersada 99,2%",
+   "sumber_url": "https://www.gem.wiki/Sinar_Mas_Jambi_Lontar_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Pindo Deli Pulp and Paper Mills",
+   "induk_nama": "APP Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_13dc383b5e.png",
+   "bukti": "GEM: APP Purinusa Ekapersada 99,2%",
+   "sumber_url": "https://www.gem.wiki/Pindo-Deli-Ii_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Semen Gresik",
+   "induk_nama": "PT Semen Indonesia (Persero) Tbk",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_bb5663ca67.png",
+   "bukti": "GEM: Semen Indonesia 100%",
+   "sumber_url": "https://www.gem.wiki/Tonasa_Cement_Plant_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Makmur Sejahtera Wisesa",
+   "induk_nama": "AlamTri Resources Indonesia",
+   "induk_org_id": "p_7f829f524e",
+   "logo": "/img/logo/adaro.png",
+   "bukti": "GEM: AlamTri Resources Indonesia 100%",
+   "sumber_url": "https://www.gem.wiki/Tabalong_Wisesa_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Kaltara Power Indonesia",
+   "induk_nama": "AlamTri Resources Indonesia",
+   "induk_org_id": "p_7f829f524e",
+   "logo": "/img/logo/adaro.png",
+   "bukti": "GEM: AlamTri Resources Indonesia 84%",
+   "sumber_url": "https://www.gem.wiki/AlamTri_Aluminum_Smelter_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Indorama Petrochemicals",
+   "induk_nama": "Indorama Ventures",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_2ef158bc9c.png",
+   "bukti": "GEM: Indorama Ventures 100%",
+   "sumber_url": "https://www.gem.wiki/Cilegon_PTIP_Power_Station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Indo Bharat Rayon",
+   "induk_nama": "Aditya Birla Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_60f1792494.png",
+   "bukti": "GEM: Aditya Birla 100%",
+   "sumber_url": "https://www.gem.wiki/Indo_Bharat_Rayon_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "South Pasific Viscose PT",
+   "induk_nama": "Lenzing AG",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_7dfa22f9b0.png",
+   "bukti": "GEM: Lenzing 99,9%",
+   "sumber_url": "https://www.gem.wiki/South_Pasific_Viscose_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Tanjung Sauh Power",
+   "induk_nama": "Panbil Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_596e2c231d.png",
+   "bukti": "GEM: PT Nusatama Properta Panbil 100%",
+   "sumber_url": "https://www.gem.wiki/Tanjung_Sauh_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Guna Darma Integra",
+   "induk_nama": "PT Petrindo Jaya Kreasi Tbk",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_fd977b4b45.png",
+   "bukti": "GEM: Petrindo Jaya Kreasi 90%",
+   "sumber_url": "https://www.gem.wiki/East_Halmahera_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Tianshan Alumina Indonesia",
+   "induk_nama": "Tianshan Aluminum Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_2f4a6eff36.png",
+   "bukti": "GEM: Tianshan Aluminum Group 100%",
+   "sumber_url": "https://www.gem.wiki/PT_Tianshan_Alumina_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Kalimantan Alumina Nusantara",
+   "induk_nama": "Press Metal",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_b7d4cecb8e.png",
+   "bukti": "GEM: Press Metal 80%",
+   "sumber_url": "https://www.gem.wiki/PT_Kalimantan_Alumina_Nusantara_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Baoshuo Taman Industry Investment Group",
+   "induk_nama": "Zhenshi Holding Group",
+   "induk_org_id": null,
+   "logo": "/img/logo/org/en_ec6d07afbd.png",
+   "bukti": "GEM: Zhenshi 70,3%",
+   "sumber_url": "https://www.gem.wiki/PT_IHIP_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  },
+  {
+   "nama": "PT Gunbuster Nickel Industry",
+   "induk_nama": "Jiangsu Delong Nickel Industry",
+   "induk_org_id": "en_7ac3f73318",
+   "bukti": "GEM: Jiangsu Delong 100%",
+   "sumber_url": "https://www.gem.wiki/Delong_Nickel_Phase_III_power_station",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "via-pihak-ketiga"
+  }
+ ]
+}

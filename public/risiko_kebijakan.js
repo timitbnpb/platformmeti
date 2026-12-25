@@ -1,6 +1,7 @@
 /* /risiko: peta panas isu kebijakan per teknologi. Data /data/{isu,regulasi,proyek}.json dimuat saat bagian mendekati layar.
    INP: sel menyala seketika, daftar isu menyusul lewat nanti(). */
-import { esc, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
+import { t } from "/i18n.js";
+import { esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
 import { muatData } from "/analisis.js";
 import { muatTeks, tt, num, seksi, catatan, sumber, labelPil } from "/info_kerangka.js";
 import { panas, isuSel, tingkat, KOLOM } from "/risiko_kebijakan_hitung.js";
@@ -35,7 +36,7 @@ async function gambar(el) {
   const isi = [`<p>${labelPil("rk.hipotesis")}</p><div class="jm-gulir"><table class="jm-tabel rk-peta" data-urut="tidak" aria-label="${esc(tt("rk.topik"))}"><thead><tr><th scope="col" data-urut="tidak">${esc(tt("rk.k.tek"))}</th>`,
     ...[...KOLOM, "skor"].map((k) => `<th scope="col" data-urut="tidak" class="jm-tengah">${esc(tt("rk.k." + k))}</th>`), `</tr></thead><tbody>`,
     ...h.baris.map(barisHtml),
-    `</tbody></table></div><div class="rk-daftar" aria-live="polite"><p class="jm-bantu">${esc(tt("rk.pilih"))}</p></div><details class="rk-cara" open><summary>${esc(tt("rk.cara.judul"))}</summary>`,
+    `</tbody></table></div><div class="rk-daftar" aria-live="polite"><p class="jm-bantu">${esc(tt("rk.pilih"))}</p></div><details class="rk-cara" data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary>`,
     catatan(tt("rk.cara", { a: num(h.maks.isu), b: num(h.maks.reg), c: num(h.maks.proyek), n: num(h.tanpa) })), `</details>`,
     sumber([{ sumber: tt("rk.sumber.isu"), url: "/isu", tanggal: isu.dibangun_pada }, { sumber: tt("rk.sumber.reg"), url: "/regulasi", tanggal: reg.dibangun_pada }, { sumber: tt("rk.sumber.proyek"), url: "/proyek", tanggal: pj.dibangun_pada }])].join("");
   el.innerHTML = seksi({ id: "isu-kebijakan", ik: "peringatan", topik: tt("rk.topik"), judul: tt("rk.judul", { n: unik, m: h.baris.length }), turunan: false, sub: tt("rk.sub"), csv: true, isi });

@@ -130,9 +130,10 @@ test("METI Wilayah: admin menautkan akun ke provinsi; hanya provinsi sendiri; PD
   assert.equal((await minta("/api/wilayah/terbit/32", { nama: "budi" })).j.sk.length, 0);
 
   const antre = await minta("/api/admin/portal?tipe=wilayah&status=baru", { nama: "adm" });
-  assert.equal(antre.j.total, 3);
+  assert.equal(antre.j.total, 1, "hanya SK yang menunggu pusat; data lain langsung terbit (ADMIN-WILAYAH AW-3)");
+  assert.deepEqual([sk.j.terbit, p.j.terbit], [false, true]);
   assert.ok(antre.j.baris.every((x) => x.kode_prov === "32" && x.pengaju === "wil"));
-  assert.equal(antre.j.baris.find((x) => x.jenis === "pengurus").persetujuan_foto, 1);
+  assert.equal((await minta("/api/admin/portal?tipe=wilayah&status=setuju", { nama: "adm" })).j.baris.find((x) => x.jenis === "pengurus").persetujuan_foto, 1);
   for (const x of antre.j.baris) assert.equal((await minta(`/api/admin/portal/wilayah/${x.id}`, { metode: "POST", json: { aksi: "setuju" }, nama: "adm" })).status, 200);
   const t = (await minta("/api/wilayah/terbit/32", { nama: "budi" })).j;
   assert.equal(t.nama.length > 0, true);
@@ -142,6 +143,10 @@ test("METI Wilayah: admin menautkan akun ke provinsi; hanya provinsi sendiri; PD
   assert.equal(t.pengurus[0].nama, "Siti");
   assert.deepEqual(t.bidang[0].bidang, ["Surya", "Bayu"]);
   assert.equal((await lihat("budi")).status, 200, "disetujui: akun masuk bisa");
+  const cabut = (x, d) => minta(`/api/admin/portal/wilayah/${x}`, { metode: "POST", json: { aksi: "cabut", ...d }, nama: "adm" });
+  assert.equal((await cabut(p.j.id, {})).status, 422, "cabut wajib alasan");
+  assert.equal((await cabut(p.j.id, { catatan: "Bukan pengurus" })).status, 200);
+  assert.equal((await minta("/api/wilayah/terbit/32", { nama: "budi" })).j.pengurus.length, 0, "pusat bisa menarik data yang terbit langsung");
   assert.equal((await minta("/api/wilayah/terbit/31", { nama: "budi" })).j.bidang.length, 0);
   assert.equal((await minta(`/api/admin/wilayah-akun/${id.wil2}`, { metode: "DELETE", nama: "adm" })).status, 200);
   assert.equal((await kirim("wil2", { jenis: "bidang", isi: { bidang: ["X"] }, bukti_url: BUKTI })).status, 403, "tautan dilepas");

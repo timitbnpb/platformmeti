@@ -5,6 +5,8 @@ import { tabHalaman } from "/inti/tab_halaman.js";
 
 const saya = await mulaiHalaman();
 let kal;
+// pengaturan pengingat acara (R-9, R-10): dimuat saat tombolnya ditekan
+document.getElementById("kalIngat")?.addEventListener("click", () => import("/inti/ingatkan.js").then((m) => m.bukaIngat()));
 const event = (mode) => () => import("/event.js").then((m) => m.tampil(mode));
 tabHalaman("tabHal", {
   label: "kal.tab",

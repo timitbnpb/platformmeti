@@ -23,7 +23,7 @@
   "version_metadata": { "binding": "CF_VERSION_METADATA" },
   // "Tanya data": pemilik wajib membuat index lebih dulu (npx wrangler vectorize create meti-tanya --dimensions=1024 --metric=cosine); tanpa index, deploy gagal.
   "vectorize": [{ "binding": "VECTORIZE", "index_name": "meti-tanya" }],
-  "triggers": { "crons": ["0 18 * * *"] },
+  "triggers": { "crons": ["0 18 * * *", "0 * * * *"] },
   "observability": { "enabled": true },
   // Domain publik (zona metiires.or.id di Cloudflare sejak 7 Nov 2026); workers.dev tetap hidup sebagai cadangan.
   "routes": [{ "pattern": "direktori.metiires.or.id", "custom_domain": true }],

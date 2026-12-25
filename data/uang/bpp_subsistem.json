@@ -1,0 +1,321 @@
+{
+ "tanggal": "2026-12-25",
+ "catatan": "BPP 2020 subsistem di luar 31 sistem biaya_listrik.json. Sumber sekunder atas Kepmen ESDM 169.K/HK.02/MEM.M/2021. Dicocokkan: Aceh, Lampung, dan Bali sama dengan angka rupiah yang sudah tampil.",
+ "baris": [
+  {
+   "nama": "Pulau Weh",
+   "prov_kode": "11",
+   "tahun": 2020,
+   "sen": 13.7,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Pulau Simeuleu",
+   "prov_kode": "11",
+   "tahun": 2020,
+   "sen": 14.75,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Nias",
+   "prov_kode": "12",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Kepulauan Mentawai",
+   "prov_kode": "13",
+   "tahun": 2020,
+   "sen": 15.92,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Bintan",
+   "prov_kode": "21",
+   "tahun": 2020,
+   "sen": 12.58,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Tanjung Balai Karimun",
+   "prov_kode": "21",
+   "tahun": 2020,
+   "sen": 10.6,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Natuna",
+   "prov_kode": "21",
+   "tahun": 2020,
+   "sen": 13.53,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Anambas",
+   "prov_kode": "21",
+   "tahun": 2020,
+   "sen": 13.69,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Pulau Enggano",
+   "prov_kode": "17",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Kepulauan Seribu (tidak terhubung kabel Jawa-Bali)",
+   "prov_kode": "31",
+   "tahun": 2020,
+   "sen": 5.82,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Pulau Panjang",
+   "prov_kode": "36",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Karimunjawa",
+   "prov_kode": "33",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Madura (terpisah)",
+   "prov_kode": "35",
+   "tahun": 2020,
+   "sen": 14.09,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Bawean",
+   "prov_kode": "35",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Gili Ketapang",
+   "prov_kode": "35",
+   "tahun": 2020,
+   "sen": 14.66,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Sistem 3 Nusa (Nusa Penida, Lembongan, Ceningan)",
+   "prov_kode": "51",
+   "tahun": 2020,
+   "sen": 13.29,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Toli-toli",
+   "prov_kode": "72",
+   "tahun": 2020,
+   "sen": 13.14,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Tahuna",
+   "prov_kode": "71",
+   "tahun": 2020,
+   "sen": 15.04,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Luwuk",
+   "prov_kode": "72",
+   "tahun": 2020,
+   "sen": 11.42,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Baubau",
+   "prov_kode": "74",
+   "tahun": 2020,
+   "sen": 10.78,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Selayar",
+   "prov_kode": "73",
+   "tahun": 2020,
+   "sen": 16.55,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Tambora (Bima dan Sumbawa)",
+   "prov_kode": "52",
+   "tahun": 2020,
+   "sen": 12.63,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Sumba",
+   "prov_kode": "53",
+   "tahun": 2020,
+   "sen": 14.74,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Flores Bagian Barat",
+   "prov_kode": "53",
+   "tahun": 2020,
+   "sen": 11.22,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Flores Bagian Timur",
+   "prov_kode": "53",
+   "tahun": 2020,
+   "sen": 12.74,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Seram",
+   "prov_kode": "81",
+   "tahun": 2020,
+   "sen": 14.88,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Saparua",
+   "prov_kode": "81",
+   "tahun": 2020,
+   "sen": 17.18,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Buru",
+   "prov_kode": "81",
+   "tahun": 2020,
+   "sen": 16.14,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Sanana",
+   "prov_kode": "82",
+   "tahun": 2020,
+   "sen": 14.47,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Bacan",
+   "prov_kode": "82",
+   "tahun": 2020,
+   "sen": 15.76,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Halmahera (Tobelo, Malifut, Jailolo, Sofifi, Maba)",
+   "prov_kode": "82",
+   "tahun": 2020,
+   "sen": 15.9,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Daruba",
+   "prov_kode": "82",
+   "tahun": 2020,
+   "sen": 17.84,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Tual",
+   "prov_kode": "81",
+   "tahun": 2020,
+   "sen": 8.81,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Dobo",
+   "prov_kode": "81",
+   "tahun": 2020,
+   "sen": 15.21,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Saumlaki",
+   "prov_kode": "81",
+   "tahun": 2020,
+   "sen": 16.36,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Sarmi",
+   "prov_kode": "91",
+   "tahun": 2020,
+   "sen": 17.22,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Biak",
+   "prov_kode": "91",
+   "tahun": 2020,
+   "sen": 13.46,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Serui",
+   "prov_kode": "91",
+   "tahun": 2020,
+   "sen": 15.44,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Timika",
+   "prov_kode": "94",
+   "tahun": 2020,
+   "sen": 13.46,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Tanah Merah",
+   "prov_kode": "93",
+   "tahun": 2020,
+   "sen": 16.47,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Teminabuan",
+   "prov_kode": "96",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Fakfak",
+   "prov_kode": "92",
+   "tahun": 2020,
+   "sen": 14.1,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Kaimana",
+   "prov_kode": "92",
+   "tahun": 2020,
+   "sen": 15.27,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Bintuni",
+   "prov_kode": "92",
+   "tahun": 2020,
+   "sen": 16.49,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "nama": "Raja Ampat",
+   "prov_kode": "96",
+   "tahun": 2020,
+   "sen": 19.25,
+   "url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  }
+ ]
+}

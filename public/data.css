@@ -26,7 +26,7 @@
 .kdt-dua>*{min-width:0}
 .kdt-sub{margin:0 0 12px;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
 .kdt-ket{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}
-.kdt-pil{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:var(--r-pil);font:700 var(--t-kecil)/var(--lh-rapat) var(--font);white-space:nowrap}
+
 .kdt-p-ok{color:var(--ok);background:var(--ok-bg)}
 .kdt-p-warn{color:var(--warn);background:var(--warn-bg)}
 .kdt-ex{display:grid;gap:8px;margin:0;padding:0;list-style:none}

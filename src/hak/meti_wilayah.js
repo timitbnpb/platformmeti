@@ -134,3 +134,51 @@ export async function metiWilayahTahap(env, akun, id, ke, d = {}) {
     try { const r = await env.DB.batch(s); return r[r.length - 2].meta.changes > 0; } catch (e) { throw terjemah(e); }
   });
 }
+
+/* ---------- syarat pembentukan (0085, R-11): langkah "syarat lengkap" di antara diajukan dan ditinjau ---------- */
+export const SYARAT_MW = ["anggota", "cakupan", "ketua", "sekretaris", "bendahara"];
+const N_LENGKAP = `(SELECT COUNT(*) FROM wilayah_syarat s WHERE s.ajuan_id = a.id AND s.status = 'terpenuhi')`;
+
+// Pemilik ajuan atau admin. false = ajuan tak terlihat; null = migrasi belum diterapkan.
+export async function metiWilayahSyarat(env, akun, id) {
+  const a = await metiWilayahAjuanBaca(env, akun, id);
+  if (!a) return a;
+  return tanpaTabel(async () => {
+    const r = (await env.DB.prepare("SELECT kode, status, bukti FROM wilayah_syarat WHERE ajuan_id = ?").bind(id).all()).results;
+    const syarat = SYARAT_MW.map((kode) => r.find((x) => x.kode === kode) ?? { kode, status: "belum", bukti: null });
+    return { ajuan_id: a.id, kode_prov: a.kode_prov, status: a.status, lengkap: syarat.every((x) => x.status === "terpenuhi"), syarat };
+  });
+}
+export async function metiWilayahSyaratSimpan(env, akun, id, { kode, status, bukti }) {
+  gerbangAdm(akun);
+  return tanpaTabel(async () => {
+    try {
+      const [u] = await env.DB.batch([
+        env.DB.prepare(`INSERT INTO wilayah_syarat (ajuan_id, kode, status, bukti, oleh) SELECT id, ?2, ?3, ?4, ?5 FROM meti_wilayah_ajuan WHERE id = ?1 AND status IN ${BUKA_MW}
+          ON CONFLICT (ajuan_id, kode) DO UPDATE SET status = excluded.status, bukti = excluded.bukti, oleh = excluded.oleh, diubah = unixepoch()`).bind(id, kode, status, bukti, akun.id),
+        env.DB.prepare(jejakMw("tinjau", "meti_wilayah_ajuan", "?")).bind(akun.id, akun.peran, String(id), ringkasJ(`syarat ${kode}: ${status}`)),
+      ]);
+      return u.meta.changes > 0;
+    } catch (e) { throw terjemah(e); }
+  });
+}
+// Syarat yang menahan ajuan "diajukan" pindah ke "ditinjau". Tabel 0085 belum ada = tidak menahan (alur lama).
+export async function metiWilayahSyaratKurang(env, akun, id) {
+  gerbangAdm(akun);
+  return (await tanpaTabel(async () => {
+    const r = await env.DB.prepare(`SELECT json_group_array(s.kode) AS ada FROM meti_wilayah_ajuan a LEFT JOIN wilayah_syarat s ON s.ajuan_id = a.id AND s.status = 'terpenuhi' WHERE a.id = ? AND a.status = 'diajukan' GROUP BY a.id`).bind(id).first();
+    return r ? SYARAT_MW.filter((k) => !JSON.parse(r.ada).includes(k)) : [];
+  }, true)) ?? [];
+}
+// Peta: tahap terjauh ajuan terbuka per provinsi. Hanya kode provinsi dan tahap, tanpa data pengaju.
+export async function metiWilayahProses(env, akun) {
+  gerbangMasuk(akun);
+  const q = (n) => env.DB.prepare(`SELECT a.kode_prov, a.status, ${n} AS n FROM meti_wilayah_ajuan a WHERE a.status IN ${BUKA_MW}`).all();
+  const baris = (await tanpaTabel(async () => (await q(N_LENGKAP)).results, true)) ?? (await tanpaTabel(async () => (await q("0")).results));
+  const urut = ["diajukan", "syarat_lengkap", ...TAHAP_MW.slice(1)], hasil = new Map();
+  for (const b of baris) {
+    const t = b.status === "diajukan" && b.n === SYARAT_MW.length ? "syarat_lengkap" : b.status;
+    if (urut.indexOf(t) > urut.indexOf(hasil.get(b.kode_prov))) hasil.set(b.kode_prov, t);
+  }
+  return hasil;
+}

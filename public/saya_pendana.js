@@ -110,7 +110,7 @@ export async function pasangPendanaSaya(el) {
     el.innerHTML = bungkus(`<p class="pd-label">${ikon("info", 18)}<span><strong>${esc(t("pdn.label"))}</strong> ${esc(t("pdn.label_d"))}</span></p>
       <div class="sy-seg pd-seg" role="tablist" aria-label="${esc(t("pdn.tab.label"))}">${["proyek", "pendana"].map((m) => `<button type="button" role="tab" id="pdTab-${esc(m)}" data-pd-mode="${esc(m)}" aria-controls="pdDaftar" aria-selected="${esc(m === S.mode)}"${m === S.mode ? "" : ' tabindex="-1"'}>${ikon(m === "proyek" ? "proyek" : "kartu", 16)}<span>${esc(t("pdn.tab." + m))}</span></button>`).join("")}</div>
       <div id="pdDaftar" role="tabpanel"></div>
-      <details class="pd-cara"><summary>${ikon("metode", 16)}<span>${esc(t("pdn.cara.j"))}</span></summary><p>${esc(t("pdn.cara.d"))}</p><p>${esc(t("pdn.cara.kurs", { kurs: kurs?.usd_idr ? angka(kurs.usd_idr) : "-", tgl: kurs?.tanggal ? tanggal(kurs.tanggal) : "-", data: tanggal(S.profil.dibangun_pada) }))}</p></details>`);
+      <details class="pd-cara" data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary><p>${esc(t("pdn.cara.d"))}</p><p>${esc(t("pdn.cara.kurs", { kurs: kurs?.usd_idr ? angka(kurs.usd_idr) : "-", tgl: kurs?.tanggal ? tanggal(kurs.tanggal) : "-", data: tanggal(S.profil.dibangun_pada) }))}</p></details>`);
     daftar();
   }
 

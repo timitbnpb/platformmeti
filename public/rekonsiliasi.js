@@ -30,7 +30,7 @@ const tersaring = () => S.d.besaran.filter((b) => (!S.kelas || b.kelas === S.kel
 
 function caraHtml() {
   const a = S.d.ambang || {};
-  return `<details class="jm-ex rkn-cara" open><summary class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("metode", 14)}${esc(t("rkn.cara.ey"))}</span><h2 class="jm-ex-j">${esc(t("rkn.cara.j"))}</h2><p class="jm-ex-sub">${esc(t("rkn.cara.sub"))} ${buktiHtml("hipotesis", { tag: "span" })}</p></div></summary>
+  return `<details class="rkn-cara" data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary><h2 class="jm-jd-j">${esc(t("rkn.cara.j"))}</h2><p class="jm-ex-sub">${esc(t("rkn.cara.sub"))} ${buktiHtml("hipotesis", { tag: "span" })}</p>
     <div class="jm-ex-bd"><ol class="rkn-langkah">${[1, 2, 3, 4].map((i) => `<li>${esc(t("rkn.cara." + i, { selaras: angka((a.selaras ?? AMBANG_SELARAS) * 100), kecil: angka((a.kecil ?? AMBANG_KECIL) * 100) }))}</li>`).join("")}</ol>
     <p class="rkn-batas">${ikon("info", 16)}<span>${esc(t("rkn.cara.batas"))}</span></p></div></details>`;
 }

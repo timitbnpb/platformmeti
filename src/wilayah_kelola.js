@@ -115,9 +115,9 @@ export const rute = {
     if (!berkas && !bkt) return gagal("sumber_wajib", 422);
     if ((await hak.catatLaju(env, "koreksi:wj" + akun.id, 3600)) > 30) return gagal("laju_terlampaui");
     const kunci = berkas ? `wilayah/${kode}/${acak(12)}` : null;
-    const r = await denganLampiran(env, berkas, kunci, (meta) => hak.wilayahAjuanBaru(env, akun, { kode, jenis: b.jenis, isi, bukti: bkt, berkas: meta, berkasKunci: kunci, persetujuanFoto: berkas && izin === "foto" ? 1 : 0 }));
+    const r = await denganLampiran(env, berkas, kunci, (meta) => hak.wilayahAjuanBaru(env, akun, { kode, jenis: b.jenis, isi, bukti: bkt, berkas: meta, berkasKunci: kunci, persetujuanFoto: berkas && izin === "foto" ? 1 : 0, langsung: true }));
     if (!r) return NONAKTIF();
-    return json({ id: r.id }, 201, PRIVAT);
+    return json({ id: r.id, terbit: r.terbit }, 201, PRIVAT); // SK menunggu pusat, selebihnya langsung terbit
   },
 
   // Lapisan publik satu wilayah: ajuan yang sudah disetujui, dikelompokkan per jenis; label dan tanggal ditampilkan klien.

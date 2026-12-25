@@ -1,5 +1,5 @@
 /* Kirim formulir berisi berkas (buku kas, dokumen pokja). Gambar digambar ulang lewat kanvas supaya EXIF dan GPS hilang; server tetap menolaknya. */
-async function gambarBersih(file) {
+export async function gambarBersih(file) {
   const bmp = await createImageBitmap(file), skala = Math.min(1, 2400 / Math.max(bmp.width, bmp.height));
   const c = Object.assign(document.createElement("canvas"), { width: Math.round(bmp.width * skala), height: Math.round(bmp.height * skala) });
   c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);

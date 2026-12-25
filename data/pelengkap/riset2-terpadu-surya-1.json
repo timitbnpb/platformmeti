@@ -1,0 +1,366 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0334",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 145000000,
+      "satuan": "USD",
+      "catatan": "kebutuhan pendanaan proyek 145 MWac"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 5.81,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "catatan": "tarif yang disepakati untuk Cirata 145 MWac"
+    },
+    "cod_aktual": [
+     {
+      "nilai": 2023,
+      "catatan": "diresmikan 9 November 2023"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://industri.kontan.co.id/news/plts-terapung-cirata-telan-investasi-us-145-juta-80-dari-lender-asing",
+    "harga_ppa": "https://www.pv-magazine.com/2021/08/05/work-begins-on-145-mw-floating-solar-plant-in-indonesia/",
+    "cod_aktual": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-"
+   }
+  },
+  {
+   "id": "pj_0006",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 150000000,
+      "satuan": "USD",
+      "catatan": "investasi tahap I 75 MW"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 11,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "catatan": "tarif tetap tahap I menurut Menteri ESDM, 2017"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://esdm.go.id/id/media-center/arsip-berita/dukung-rencana-pengembangan-pltb-sidrap-tahap-ii-menteri-esdm-tarif-harus-terjangkau",
+    "harga_ppa": "https://esdm.go.id/id/media-center/arsip-berita/dukung-rencana-pengembangan-pltb-sidrap-tahap-ii-menteri-esdm-tarif-harus-terjangkau"
+   }
+  },
+  {
+   "id": "gem_wind_L100000901004",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 160700000,
+      "satuan": "USD",
+      "catatan": "PLTB Tolo 72 MW"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 11.85,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": 2016,
+     "catatan": "PPA 30 tahun, 14 November 2016"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://setkab.go.id/?p=141008",
+    "harga_ppa": "https://setkab.go.id/?p=141008"
+   }
+  },
+  {
+   "id": "pj_0331",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 20000000,
+      "satuan": "USD",
+      "catatan": "perkiraan biaya proyek Bali Timur 25 MW"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 5.5922,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": 2022,
+     "catatan": "sumber menulis US$5,5922 per kWh; dibaca sen karena berita yang sama menyebut di bawah US$6 sen"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.philstar.com/business/2024/04/08/2345998/solar-philippines-indonesian-partner-secure-14-million-loan-solar-farm",
+    "harga_ppa": "https://www.dunia-energi.com/?p=46643"
+   }
+  },
+  {
+   "id": "pj_0387",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 29200000,
+      "satuan": "USD",
+      "catatan": "total biaya investasi PLTS Likupang"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.esdm.go.id/id/media-center/arsip-berita/menengok-ladang-panel-surya-terbesar-di-indonesia"
+   }
+  },
+  {
+   "id": "pj_0351",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 900000000000,
+      "satuan": "IDR",
+      "catatan": "sekitar Rp900 miliar"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.inews.id/finance/bisnis/jumbo-ikn-bangun-plts-50-mw-senilai-rp900-miliar"
+   }
+  },
+  {
+   "id": "pj_0051",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 13.35,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "catatan": "kerja sama PLN dan PT Sumber Organik sampai 2032"
+    },
+    "cod_aktual": [
+     {
+      "nilai": 2021,
+      "catatan": "diresmikan 6 Mei 2021"
+     }
+    ]
+   },
+   "sumber": {
+    "harga_ppa": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/",
+    "cod_aktual": "https://www.esdm.go.id/id/media-center/arsip-berita/kementerian-esdm-akselerasi-proyek-pltsa-benowo-jadi-model-pengolahan-sampah-jadi-energi"
+   }
+  },
+  {
+   "id": "pj_0049",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 300000000000,
+      "satuan": "IDR",
+      "catatan": "Rp300 miliar; laporan lama menyebut perkiraan Rp417 miliar"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 13.55,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": 2023,
+     "catatan": "tarif menurut PPA dengan PLN, diberitakan 2023"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "harga_ppa": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi"
+   }
+  },
+  {
+   "id": "pjb_001",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 2800000000000,
+      "satuan": "IDR",
+      "catatan": "PSEL Bogor Raya 1"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 20,
+     "satuan": "sen USD/kWh",
+     "jenis": "tarif perpres",
+     "tahun": 2025,
+     "catatan": "Perpres 109/2025 Pasal 19: US$0,20 per kWh untuk semua kapasitas"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://investortrust.id/market/116584/turning-trash-to-watts-danantara-powers-rp-28-trillion-waste-to-energy-project-in-bogor",
+    "harga_ppa": "https://finance.detik.com/energi/d-8254619/pln-bakal-beli-listrik-hasil-olahan-dari-sampah-segini-harganya"
+   }
+  },
+  {
+   "id": "pj_0038",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 3000000000000,
+      "satuan": "IDR",
+      "catatan": "PSEL Denpasar Raya, sekitar Rp3 triliun"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 20,
+     "satuan": "sen USD/kWh",
+     "jenis": "tarif perpres",
+     "tahun": 2025,
+     "catatan": "Perpres 109/2025 Pasal 19: US$0,20 per kWh untuk semua kapasitas"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.gebrak.id/2026/07/proyek-psel-denpasar-raya-resmi.html",
+    "harga_ppa": "https://finance.detik.com/energi/d-8254619/pln-bakal-beli-listrik-hasil-olahan-dari-sampah-segini-harganya"
+   }
+  },
+  {
+   "id": "pj_0044",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 3000000000000,
+      "satuan": "IDR",
+      "catatan": "PSEL Kota Bekasi 27,4 MW, sekitar Rp3 triliun"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 20,
+     "satuan": "sen USD/kWh",
+     "jenis": "tarif perpres",
+     "tahun": 2025,
+     "catatan": "Perpres 109/2025 Pasal 19: US$0,20 per kWh untuk semua kapasitas"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://investortrust.id/business/114449/pln-dukung-psel-bekasi-dengan-investasi-rp-3-triliun-sampah-diolah-jadi-listrik-27-4-mw",
+    "harga_ppa": "https://finance.detik.com/energi/d-8254619/pln-bakal-beli-listrik-hasil-olahan-dari-sampah-segini-harganya"
+   }
+  },
+  {
+   "id": "pj_0040",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 2600000000000,
+      "satuan": "IDR",
+      "catatan": "PSEL Cipeucang 25 MW; sumber lain menyebut Rp2,65 triliun"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://finance.detik.com/energi/d-7865017/ri-dan-china-sulap-sampah-jadi-listrik-di-tangsel-kucurkan-rp-2-6-t"
+   }
+  },
+  {
+   "id": "pj_0341",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 101000000,
+      "satuan": "USD",
+      "catatan": "perkiraan total biaya proyek 100 MW menurut AIIB"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://ewsdata.rightsindevelopment.org/projects/AIIB-000994/"
+   }
+  },
+  {
+   "id": "pj_0345",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 103000000,
+      "satuan": "USD",
+      "catatan": "perkiraan total biaya proyek 100 MW menurut AIIB"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://ewsdata.rightsindevelopment.org/projects/AIIB-000935/"
+   }
+  },
+  {
+   "id": "pj_0340",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 96000000,
+      "satuan": "USD",
+      "catatan": "perkiraan total biaya proyek 100 MW menurut AIIB"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://ewsdata.rightsindevelopment.org/projects/AIIB-000995/"
+   }
+  },
+  {
+   "id": "pj_0362",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 2000000000,
+      "satuan": "USD",
+      "catatan": "nilai pengumuman MoU 2021, 2,2 GWp dan penyimpanan; belum dibangun"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.pv-magazine.com/2021/07/21/sunseap-announces-2-2-gw-floating-pv-project-at-indonesian-water-reservoir/"
+   }
+  },
+  {
+   "id": "pj_0368",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 481000000000,
+      "satuan": "IDR",
+      "catatan": "PLTS terapung Tembesi 46 MWp"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.goodnewsfromindonesia.id/kkn-inspiratif/ekonomi-desa/batam-akan-punya-plts-apung-di-waduk-tembesi-nilai-proyek-rp481-miliar"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024227",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 11200000,
+      "satuan": "USD",
+      "catatan": "PLTS Kupang (Oelpuah) 5 MWp"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://setneg.go.id/baca/index/presiden_meresmikan_pembangkit_listrik_tenaga_surya_terbesar_di_indonesia"
+   }
+  },
+  {
+   "id": "pj_0004",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 5.5,
+     "satuan": "sen USD/kWh",
+     "jenis": "tarif lelang",
+     "tahun": 2022,
+     "catatan": "penawaran pemenang lelang PLTB 70 MW dan baterai"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cnbcindonesia.com/news/20221117143201-4-388985/harga-listrik-tenaga-angin-terendah-sepanjang-masa-kok-bisa"
+   }
+  }
+ ]
+}

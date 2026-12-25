@@ -30,6 +30,8 @@ const DINAMIS = [
   { akar: "/meti-wilayah/", re: /^\/meti-wilayah\/[^/]+(\/kelola)?$/, bukti: "\\/meti-wilayah\\/" },
   { akar: "/wilayah/", re: /^\/wilayah\/(\d{2})?$/, bukti: "\\/wilayah\\/" },
   { akar: "/event/", re: /^\/event\/[a-z0-9-]+$/, bukti: "\\/event\\/" },
+  { akar: "/acara/", re: /^\/acara\/[a-z0-9-]{2,60}(\/hadir)?$/, bukti: "\\/acara\\/[a-z0-9-]{2,60}" },
+  { akar: "/pustaka/kebijakan/", re: /^\/pustaka\/kebijakan\/[^/]+$/, bukti: "\\/pustaka\\/kebijakan\\/" },
   { akar: "/video/", re: /^\/video\/[\w-]{11}$/, bukti: "\\/video\\/" },
   { akar: "/anggota/", re: /^\/anggota\/\d+$/, bukti: "\\/anggota\\/" },
   { akar: "/teknologi/", re: new RegExp(`^/teknologi/(${Object.keys(NAMA_TEKNOLOGI).join("|")})$`), bukti: "\\/teknologi\\/" },

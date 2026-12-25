@@ -18,6 +18,10 @@ TOTP_RAHASIA=
 # Admin dan super wajib memasang dua langkah. "1" mematikan paksaan itu (hanya untuk lokal atau darurat).
 TOTP_LONGGAR=
 
+# Kotak aman (berkas identitas terenkripsi). Acak >= 32 karakter, JANGAN diganti selama masih ada berkas: isinya tak terbaca lagi.
+# Kosong = fitur mati.
+KOTAK_RAHASIA=
+
 # Masuk dengan Google (OIDC). Kosong = tombol Google tidak tampil.
 GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=

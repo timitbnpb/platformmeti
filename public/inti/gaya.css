@@ -233,3 +233,15 @@ h1,h2,h3,.jm-kh h1{letter-spacing:-.015em}
 /* cadangan tempat saat memuat: bagian Analisis baru tampil sesudah isi utama ada; ubin akses energi dua baris */
 #isi:empty~#anHal,#isi:has(.jm-hantu)~#anHal{display:none}
 @media (min-width:1024px){.jm-kh-ubin-dua:empty,.jm-kh-ubin-dua:has(.jm-hantu){min-height:365px}}
+/* JENDELA: <details data-jendela> tidak melebar di tempat. Ringkasannya tombol kecil seragam; isinya dibuka inti/jendela.js sebagai dialog. */
+details[data-jendela]{flex:none;max-width:100%}
+details[data-jendela]>summary{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--accent);font:600 var(--t-kecil)/var(--lh-rapat) var(--font);cursor:pointer;list-style:none;white-space:nowrap}
+details[data-jendela]>summary::-webkit-details-marker{display:none}
+details[data-jendela]>summary::marker{content:""}
+details[data-jendela]>summary:hover{border-color:var(--accent);background:var(--soft-hijau)}
+details[data-jendela]>summary:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+details[data-jendela]>summary .jm-ik{flex:none}
+@media (pointer:coarse){details[data-jendela]>summary{min-height:var(--target)}}
+/* kulit bawaan semua dialog modal (sudut, bayangan, latar). Tanpa bobot selektor: dialog yang punya gaya sendiri tidak berubah. */
+:where(dialog:modal){border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);color:var(--ink);box-shadow:var(--shadow-lg);overscroll-behavior:contain}
+dialog::backdrop{background:color-mix(in srgb,var(--head) 55%,transparent);overflow:hidden;overscroll-behavior:contain}

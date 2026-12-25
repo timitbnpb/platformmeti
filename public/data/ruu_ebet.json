@@ -1,0 +1,176 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "judul": {
+  "id": "RUU Energi Baru dan Energi Terbarukan",
+  "en": "New and Renewable Energy Bill",
+  "zh": "新能源与可再生能源法案"
+ },
+ "status": {
+  "id": "Belum disahkan per 22 Desember 2026.",
+  "en": "Not passed as of 22 December 2026.",
+  "zh": "截至2026年12月22日尚未通过。"
+ },
+ "keterangan": {
+  "id": "Nomor pasal belum dicantumkan karena naskah resmi RUU tidak dapat dibuka saat diperiksa 25 Desember 2026. Usulan METI kosong karena belum ada dokumen METI yang terbit untuk dikutip.",
+  "en": "Article numbers are left out because the official bill text could not be opened when checked on 25 December 2026. METI proposals are empty because there is no published METI document to cite.",
+  "zh": "2026年12月25日核查时无法打开法案官方文本,故未标条款号。因没有可引用的METI公开文件,METI建议留空。"
+ },
+ "perubahan": [
+  {
+   "id": "transisi-peta-jalan",
+   "pasal": null,
+   "judul": {
+    "id": "Transisi energi dan peta jalan",
+    "en": "Energy transition and roadmap",
+    "zh": "能源转型与路线图"
+   },
+   "isi": {
+    "id": "Pemerintah setuju hal ini diatur dan meminta susunannya diubah, dimulai dari sasaran bauran energi yang merujuk Kebijakan Energi Nasional.",
+    "en": "The government agreed to regulate it and asked to reorder it, starting with energy mix targets that follow the National Energy Policy.",
+    "zh": "政府同意立法规定,并建议调整结构,以遵循国家能源政策的能源结构目标开篇。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Posisi pemerintah dalam DIM, November 2022. Hasil pembahasan akhir belum dapat diperiksa.",
+    "en": "Government position in its issue inventory, November 2022. The final negotiated text could not be checked.",
+    "zh": "政府2022年11月问题清单中的立场,最终审议结果无法核实。"
+   },
+   "sumber_url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-sampaikan-daftar-inventarisasi-masalah-ruu-ebet-ke-dpr-ri",
+   "sumber_tanggal": "2022-11-29"
+  },
+  {
+   "id": "definisi-energi-baru",
+   "pasal": null,
+   "judul": {
+    "id": "Definisi energi baru",
+    "en": "Definition of new energy",
+    "zh": "新能源定义"
+   },
+   "isi": {
+    "id": "Pemerintah mengusulkan definisi energi baru dan sumbernya mengikuti kriteria emisi rendah karbon internasional.",
+    "en": "The government proposed that the definitions of new energy and its sources follow international low-carbon criteria.",
+    "zh": "政府建议新能源及其来源的定义采用国际低碳排放标准。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Posisi pemerintah dalam DIM, November 2022. Hasil pembahasan akhir belum dapat diperiksa.",
+    "en": "Government position in its issue inventory, November 2022. The final negotiated text could not be checked.",
+    "zh": "政府2022年11月问题清单中的立场,最终审议结果无法核实。"
+   },
+   "sumber_url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-sampaikan-daftar-inventarisasi-masalah-ruu-ebet-ke-dpr-ri",
+   "sumber_tanggal": "2022-11-29"
+  },
+  {
+   "id": "majelis-tenaga-nuklir",
+   "pasal": null,
+   "judul": {
+    "id": "Majelis Tenaga Nuklir",
+    "en": "Nuclear Energy Council",
+    "zh": "核能理事会"
+   },
+   "isi": {
+    "id": "Pemerintah menyetujui pembentukannya dan mengusulkan tugas mengkaji kebijakan, memantau dan mengevaluasi, serta merekomendasikan kebijakan.",
+    "en": "The government accepted the council and proposed that it review policy, monitor and evaluate, and recommend.",
+    "zh": "政府同意设立,并建议其职责为政策评估、监测评价和提出建议。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Posisi pemerintah dalam DIM, November 2022. Hasil pembahasan akhir belum dapat diperiksa.",
+    "en": "Government position in its issue inventory, November 2022. The final negotiated text could not be checked.",
+    "zh": "政府2022年11月问题清单中的立场,最终审议结果无法核实。"
+   },
+   "sumber_url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-sampaikan-daftar-inventarisasi-masalah-ruu-ebet-ke-dpr-ri",
+   "sumber_tanggal": "2022-11-29"
+  },
+  {
+   "id": "perizinan-berusaha",
+   "pasal": null,
+   "judul": {
+    "id": "Perizinan berusaha",
+    "en": "Business licensing",
+    "zh": "经营许可"
+   },
+   "isi": {
+    "id": "Pemerintah mengusulkan perizinan berusaha berbasis risiko untuk usaha energi baru dan energi terbarukan, termasuk nuklir.",
+    "en": "The government proposed risk-based licensing for new and renewable energy businesses, including nuclear.",
+    "zh": "政府建议对新能源和可再生能源(含核能)实行基于风险的经营许可。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Posisi pemerintah dalam DIM, November 2022. Hasil pembahasan akhir belum dapat diperiksa.",
+    "en": "Government position in its issue inventory, November 2022. The final negotiated text could not be checked.",
+    "zh": "政府2022年11月问题清单中的立场,最终审议结果无法核实。"
+   },
+   "sumber_url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-sampaikan-daftar-inventarisasi-masalah-ruu-ebet-ke-dpr-ri",
+   "sumber_tanggal": "2022-11-29"
+  },
+  {
+   "id": "harga-listrik",
+   "pasal": null,
+   "judul": {
+    "id": "Harga beli listrik energi terbarukan",
+    "en": "Renewable power purchase price",
+    "zh": "可再生能源购电价格"
+   },
+   "isi": {
+    "id": "Pengaturan harga beli listrik dari energi terbarukan.",
+    "en": "Rules on the purchase price of renewable electricity.",
+    "zh": "关于可再生能源电力收购价格的规定。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Disebut DPR sebagai materi yang dibahas, Agustus 2026. Belum disahkan.",
+    "en": "Named by the House as under deliberation, August 2026. Not passed.",
+    "zh": "国会2026年8月称正在审议,尚未通过。"
+   },
+   "sumber_url": "https://emedia.dpr.go.id/news/2026/08/14/ruu-ebet-terus-diprioritaskan-beri-kepastian-hukum-transisi-energi",
+   "sumber_tanggal": "2026-08-14"
+  },
+  {
+   "id": "insentif",
+   "pasal": null,
+   "judul": {
+    "id": "Insentif investasi energi bersih",
+    "en": "Clean energy investment incentives",
+    "zh": "清洁能源投资激励"
+   },
+   "isi": {
+    "id": "Insentif bagi investasi energi bersih.",
+    "en": "Incentives for clean energy investment.",
+    "zh": "对清洁能源投资的激励措施。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Disebut DPR sebagai materi yang dibahas, Agustus 2026. Belum disahkan.",
+    "en": "Named by the House as under deliberation, August 2026. Not passed.",
+    "zh": "国会2026年8月称正在审议,尚未通过。"
+   },
+   "sumber_url": "https://emedia.dpr.go.id/news/2026/08/14/ruu-ebet-terus-diprioritaskan-beri-kepastian-hukum-transisi-energi",
+   "sumber_tanggal": "2026-08-14"
+  },
+  {
+   "id": "pemanfaatan-jaringan",
+   "pasal": null,
+   "judul": {
+    "id": "Pemanfaatan jaringan bersama (power wheeling)",
+    "en": "Grid sharing (power wheeling)",
+    "zh": "电网共享(过网输电)"
+   },
+   "isi": {
+    "id": "Kejelasan skema pemanfaatan jaringan listrik bersama.",
+    "en": "Clear rules on shared use of the power grid.",
+    "zh": "明确电网共享使用机制。"
+   },
+   "usul_meti": null,
+   "status": {
+    "id": "Disebut DPR sebagai materi yang dibahas, Agustus 2026. Belum disahkan.",
+    "en": "Named by the House as under deliberation, August 2026. Not passed.",
+    "zh": "国会2026年8月称正在审议,尚未通过。"
+   },
+   "sumber_url": "https://emedia.dpr.go.id/news/2026/08/14/ruu-ebet-terus-diprioritaskan-beri-kepastian-hukum-transisi-energi",
+   "sumber_tanggal": "2026-08-14"
+  }
+ ],
+ "jumlah": 7
+}

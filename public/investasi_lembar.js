@@ -1,8 +1,10 @@
 /* Lembar proyek /investasi: pop-up besar (skor, model keuangan, pendana, risiko, perizinan), lembar cetak A4, dan tabel banding 2-3 proyek.
    Semua angka datang dari public/data/investasi.json (scripts/pipa/investasi.mjs); tidak ada rumus baru di sini. Hipotesis, bukan rekomendasi investasi. */
 import { t, tanggal } from "/i18n.js";
-import { esc, ikon } from "/inti/umum.js";
+import { esc, ikon, hantuHtml } from "/inti/umum.js";
+import { proyekSerupa, MAKS_SERUPA } from "/inti/uang_rumus.js";
 import { sumberHtml } from "/inti/komponen.js";
+import { estPil } from "/inti/bukti.js";
 import { BOBOT, MIN_KOMPONEN } from "/inti/investasi_rumus.js";
 import { tm, ketCapex, KOMP, N, pct, rpkwh, usd, rpMiliar, tahun, hipPil, lambang, bendera, logoPemilik, pemilikHtml, lokasiHtml, pilTahap, pilTek, pilTingkat, skorHtml, nilaiPil, tautModel, masukan } from "/investasi_umum.js";
 
@@ -40,12 +42,33 @@ function bagModelHtml(b, D) {
     <a class="jm-tbl jm-tbl-utama" href="${esc(tautModel(b))}">${ikon("kalkulator", 16)}<span>${esc(t("iv.m.buka"))}</span></a>`);
 }
 
+/* ---------- uang proyek (UP-10, UP-11): proyek serupa dan bukti pendana, menyusul setelah lembar tercat ---------- */
+/* Data /data/uang_proyek.json dimuat malas; lembarHtml tetap sinkron dan hanya menaruh wadah kosong yang diisi di sini. */
+function isiUang(b) {
+  import("/uang_proyek.js").then(async (m) => {
+    const U = await m.muatUang(), el = document.getElementById("ivSerupa");
+    if (!el || el.dataset.id !== b.id) return; // lembar sudah berganti proyek
+    const hargaHtml = (x) => (x.ppa ? `<small>${esc(m.hargaTeks(x.ppa))}${x.ppa.tahun ? `, ${esc(String(x.ppa.tahun))}` : ""}</small><small>` + m.pilJenisHtml(x.ppa) + " " + m.pilAwalHtml(x.ppa) + m.refHtml(x.ppa.sumber) + "</small>" : `<small>${esc(t("up.s.tanpa_harga"))}</small>`);
+    const mwTeks = (x) => { const n = x.satuan_mw === "MWp" ? x.mw_lingkup ?? x.mw : x.mw; return `${N(n, n < 100 ? 1 : 0)} ${x.satuan_mw || "MW"}`; };
+    const biayaHtml = (x) => (x.usd_per_mw == null ? "" : "<small>" + estPil({ cara: t("up.cara") }) + " " + m.pilSifatHtml(x) + m.refHtml(x.sumber) + "</small>" + (x.keadaan === "perlu-periksa" ? `<small>${esc(m.alasan(x))}</small>` : ""));
+    const rows = proyekSerupa({ id: b.id, tek: b.tek, mw: b.mw, prov_kode: b.prov_kode, tahun: b.cod }, U.baris);
+    el.querySelector(".up-sr-isi").innerHTML = rows.length ? `<ul class="up-sr">${rows.map((x) => `<li><span><a href="/p/${esc(encodeURIComponent(x.id))}">${esc(x.nama)}</a><br><small>${esc([mwTeks(x), x.prov, x.tahun].filter(Boolean).join(", "))}</small></span><span class="up-sr-v"><b>${esc(x.usd_per_mw != null ? m.perMw(x) : t("up.s.tanpa_biaya"))}</b>${biayaHtml(x)}${hargaHtml(x)}</span></li>`).join("")}</ul><p class="iv-cat">${hipPil()} ${esc(t("up.s.catatan", { n: MAKS_SERUPA }))}</p>`
+      : `<p class="iv-kosong">${ikon("info", 18)}<span>${esc(t("up.s.kosong"))}</span></p>`;
+    for (const p of document.querySelectorAll("#ivPendana [data-pn]")) {
+      const dn = U.baris.filter((x) => x.tek === b.tek && x.pendana.some((d) => d.profil === p.dataset.pn));
+      if (dn.length) p.innerHTML = `<span>${esc(t("up.s.didanai"))}</span>` + dn.map((x) => `<a href="/p/${esc(encodeURIComponent(x.id))}">${esc(x.nama)}</a>`).join(", ");
+      p.hidden = !dn.length;
+    }
+  }).catch(() => { document.getElementById("ivSerupa")?.remove(); }); // tambahan; lembar tetap utuh tanpa data ini
+}
+const bagSerupa = (b) => bag("ivSerupa", "analisis", "up.s.j", `<div class="up-sr-isi">${hantuHtml(2)}</div>`).replace('id="ivSerupa"', `id="ivSerupa" data-id="${esc(b.id)}"`);
+
 function kartuPendana(p, d) {
   const alasan = p.a.map((a) => `<span class="jm-pil jm-pil-ok">${ikon("centang", 12)}<span>${esc(t("iv.p.alasan." + a))}</span></span>`).join("");
   const nama = d.org_id ? `<a href="/o/${esc(d.org_id)}">${esc(d.nama)}</a>` : d.url && /^https?:\/\//.test(d.url) ? `<a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.nama)}</a>` : esc(d.nama);
   const ik = d.negara ? bendera(d.negara, 22) : `<span class="iv-logo">${ikon(d.jenis === "skema" ? "kartu" : "gedung", 14)}</span>`;
   return `<li class="iv-pn"><span class="iv-pn-ik">${ik}</span><div class="iv-pn-isi"><p class="iv-pn-nama">${nama}<span class="jm-pil">${esc(t("iv.p.jenis." + d.jenis))}</span></p>
-    <p class="iv-pn-sub">${esc(d.sub)}${d.tiket ? ` <span class="iv-redup">${esc(t("iv.p.tiket", { n: N(d.tiket / 1e6, d.tiket < 1e8 ? 1 : 0) }))}</span>` : ""}</p><p class="iv-pn-alasan">${alasan}</p></div><b class="iv-pn-skor" title="${esc(t("iv.p.cocok", { n: N(p.s * 100) }))}">${esc(N(p.s * 100))}</b></li>`;
+    <p class="iv-pn-sub">${esc(d.sub)}${d.tiket ? ` <span class="iv-redup">${esc(t("iv.p.tiket", { n: N(d.tiket / 1e6, d.tiket < 1e8 ? 1 : 0) }))}</span>` : ""}</p><p class="iv-pn-alasan">${alasan}</p><p class="up-bukti" data-pn="${esc(d.id)}" hidden></p></div><b class="iv-pn-skor" title="${esc(t("iv.p.cocok", { n: N(p.s * 100) }))}">${esc(N(p.s * 100))}</b></li>`;
 }
 function bagPendana(b, ctx) {
   const isi = b.pendana.length ? `<ul class="iv-pn-daftar">${b.pendana.map((p) => kartuPendana(p, ctx.pn.get(p.i))).join("")}</ul><p class="iv-cat">${esc(t("iv.p.catatan"))}</p>`
@@ -83,13 +106,14 @@ function bagSumber(b, D) {
 
 /* ---------- pop-up lembar ---------- */
 export function lembarHtml(b, ctx) {
+  isiUang(b);
   const D = ctx.D, tautProfil = b.profil && /^pj_/.test(b.id) ? `<a class="jm-tbl" href="/p/${esc(b.id)}">${ikon("proyek", 16)}<span>${esc(t("iv.a.profil"))}</span></a>` : "";
   const sumberProyek = b.url && /^https?:\/\//.test(b.url) ? `<a class="jm-tbl" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}<span>${esc(t("iv.a.sumber"))}</span></a>` : "";
   return `<header class="iv-lh"><div class="iv-lh-bar"><button type="button" class="iv-x" data-tutup aria-label="${esc(t("jm.tutup"))}">${ikon("silang", 18)}</button></div>
     <div class="iv-lh-isi"><div class="iv-lh-teks"><p class="iv-lh-pil">${pilTek(b.tek)}${pilTahap(b)}${hipPil()}</p><h2 id="ivDlgJ">${esc(b.nama)}</h2>
       <p class="iv-lh-meta"><span>${lokasiHtml(b)}</span><span>${pemilikHtml(b)}</span></p></div>
       <div class="iv-lh-skor"><p class="iv-lh-skor-l">${esc(t("iv.c.skor"))}</p>${skorHtml(b)}${pilTingkat(b.skor)}</div></div></header>
-    <div class="iv-lb">${ubinRingkas(b)}<div class="iv-kol"><div class="iv-kol-a">${bagSkor(b, D)}${bagModelHtml(b, D)}</div><div class="iv-kol-b">${bagPendana(b, ctx)}${bagRisiko(b)}${bagIzin(b)}</div></div>${bagSumber(b, D)}</div>
+    <div class="iv-lb">${ubinRingkas(b)}<div class="iv-kol"><div class="iv-kol-a">${bagSkor(b, D)}${bagModelHtml(b, D)}` + bagSerupa(b) + `</div><div class="iv-kol-b">${bagPendana(b, ctx)}${bagRisiko(b)}${bagIzin(b)}</div></div>${bagSumber(b, D)}</div>
     <footer class="iv-lf"><button type="button" class="jm-tbl jm-tbl-utama" data-cetak="${esc(b.id)}">${ikon("pdf", 16)}<span>${esc(t("iv.a.cetak"))}</span></button>${b.model.galat ? "" : `<a class="jm-tbl" href="${esc(tautModel(b))}">${ikon("kalkulator", 16)}<span>${esc(t("iv.m.buka"))}</span></a>`}${tautProfil}${sumberProyek}
       <button type="button" class="jm-tbl" data-banding="${esc(b.id)}">${ikon("banding", 16)}<span>${esc(t("iv.c.banding"))}</span></button></footer>`;
 }

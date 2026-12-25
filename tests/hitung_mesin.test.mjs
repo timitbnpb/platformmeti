@@ -11,9 +11,9 @@ const sumberGaleri = baca("hitung.js");
 const literal = (nama) => Function("return " + sumberGaleri.match(new RegExp(`const ${nama} = (\\[[\\s\\S]*?\\]);`))[1])();
 const ALAT = literal("ALAT"), SIAPA = literal("SIAPA"), TUJUAN = literal("TUJUAN");
 
-test("21 alat bernama dan beringkasan dwibahasa; ikon ada; tiap modul alat terdaftar", () => {
+test("22 alat bernama dan beringkasan dwibahasa; ikon ada; tiap modul alat terdaftar", () => {
   const svg = baca("img/ikon.svg");
-  assert.equal(new Set(ALAT.map((a) => a.id)).size, 21);
+  assert.equal(new Set(ALAT.map((a) => a.id)).size, 22);
   for (const a of ALAT) {
     for (const b of ["id", "en"]) for (const k of ["nama", "ringkas"]) assert.ok(umum[b][`alat.${a.id}.${k}`], `${b} ${a.id}.${k}`);
     assert.ok(svg.includes(`id="i-${a.ikon}"`), a.ikon);
@@ -34,7 +34,7 @@ test("teks bersama: kunci id = en, tanpa em dash, semua kunci yang dipakai mesin
 
 test("pandu: tujuan lebih berat daripada pelaku, urutan asal bila seri", () => {
   const u = urutkan(ALAT, "desa", "tanpa-pln");
-  assert.equal(u.length, 21);
+  assert.equal(u.length, 22);
   assert.equal(u[0].skor, 3);
   assert.ok(u.every((a, i) => !i || u[i - 1].skor >= a.skor));
   assert.deepEqual(urutkan(ALAT, "", "").map((a) => a.id), ALAT.map((a) => a.id));

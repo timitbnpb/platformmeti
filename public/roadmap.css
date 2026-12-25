@@ -329,6 +329,7 @@ dialog.rm-panel a{text-decoration:none}
 .rm-biaya-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
 .rm-biaya-2 li{grid-template-columns:auto minmax(0,1fr) auto}
 .rm-tiga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px;border-top:1px solid var(--line)}
+.rm-tiga-2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .rm-tiga>div{display:grid;gap:6px;align-content:start;padding:24px 24px 0}
 .rm-tiga>div:first-child{padding-left:0}
 .rm-tiga>div+div{border-left:1px solid var(--line)}

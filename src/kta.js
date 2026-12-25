@@ -26,6 +26,8 @@ const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_ak
 
 // Basis anggota (R2 + log penyuntingan) -> baris. Hanya dibaca server; klien menerima kolom terpilih.
 async function semuaAnggota(env, akun) {
+  // Basis D1 bila terisi (tanpa surel dan telepon); baris ganda dan bukan orang tidak bisa diklaim.
+  if (await hak.basisAda(env)) return (await hak.basisRingkas(env, akun)).filter((r) => !r.tanda && r.status !== "wafat");
   const o = env.BERKAS ? await env.BERKAS.get("potret/pengurus/anggota_meti.json").catch(() => null) : null;
   if (!o) throw new Galat("tidak_ditemukan");
   const d = await o.json();

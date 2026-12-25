@@ -134,7 +134,7 @@ export default function pasang(INTI) {
   /* ---- Pendana: peringkat pemberi dana; angka hanya dari proyek bersumber di pendanaan.json, kolom tanpa data ditulis "belum tercatat" ---- */
   const IK_PENDANA = '<path d="M12 3 3 8l9 5 9-5zM3 13l9 5 9-5"/>';
   let pnArr = []; const PN = {q: "", hal: 1}, PNPER = 15;
-  const JENIS_PN = {"JETP": "var(--meti-oranye)", "multilateral dan DFI": "var(--data5)", "pemerintah donor": "var(--ok)", "swasta": "var(--ink2)", "ECA": "var(--line-ctl)", "bank BUMN": "var(--data2)"};
+  const JENIS_PN = {"JETP": "var(--meti-oranye)", "multilateral dan DFI": "var(--data5)", "multilateral": "var(--data5)", "pemerintah donor": "var(--ok)", "swasta": "var(--ink2)", "ECA": "var(--line-ctl)", "bank BUMN": "var(--data2)"};
   const mwTeks = x => x.total_mw == null ? "belum tercatat" : `${angka(x.total_mw)} MW`;
   const ikTek = r => { const [l, d, w] = SEKTOR[r] || [r, IK_SEMUA, "var(--ink2)"]; return `<span class="ak-pn-tek" title="${esc(l)}">${ikon(d, w)}</span>`; };
   async function gambarPendana(gulir) {

@@ -27,9 +27,10 @@ export {
 // lonceng = kabar akun + kabar tulisan (media)
 import { pemberitahuan as kabarAkun } from "./hak/akun.js";
 import { tulisanKabar } from "./hak/tulisan.js";
+import { pengingatKabar } from "./hak/pengingat.js";
 export async function pemberitahuan(env, akun, sejak, sekarang) {
   const r = await kabarAkun(env, akun, sejak, sekarang);
-  const lain = await tulisanKabar(env, akun, r.sejak);
+  const lain = [...(await tulisanKabar(env, akun, r.sejak)), ...(await pengingatKabar(env, akun, r.sejak))];
   return { ...r, butir: [...r.butir, ...lain], jumlah: r.jumlah + lain.reduce((a, x) => a + x.jumlah, 0) };
 }
 export {
@@ -52,8 +53,15 @@ export {
 } from "./hak/event.js";
 export {
   STATUS_MW, TAHAP_MW, metiWilayahDaftar, metiWilayahBaca, metiWilayahAjuanBaru, metiWilayahBerkasTambah,
-  metiWilayahAjuanBaca, metiWilayahAjuanSaya, metiWilayahAdmin, metiWilayahUbah, metiWilayahTahap
+  metiWilayahAjuanBaca, metiWilayahAjuanSaya, metiWilayahAdmin, metiWilayahUbah, metiWilayahTahap,
+  SYARAT_MW, metiWilayahSyarat, metiWilayahSyaratSimpan, metiWilayahSyaratKurang, metiWilayahProses
 } from "./hak/meti_wilayah.js";
+export {
+  WILAYAH_DOKUMEN, LAPORAN_BERKAS_MAKS, wilayahPeran, wilayahLengkap, wilayahLaporanTayang, wilayahJabatanBerakhir, wilayahJabatanSimpan,
+  wilayahLaporanBaru, wilayahLaporanPutus, wilayahLaporanBolehUnggah, wilayahLaporanBerkasTambah, wilayahLaporanBerkas,
+  wilayahAngkaSimpan, wilayahAngkaTarik, wilayahDokumenBoleh, wilayahDokumenBaru, wilayahDokumenTarik, wilayahDokumenBerkas,
+  ISU_TAHAP, wilayahIsuSimpan, wilayahIsuTarik, wilayahMuatKunci, wilayahMuatAda, wilayahMuat, wilayahMuatBatal, wilayahWajibHak
+} from "./hak/wilayah_lengkap.js";
 export {
   JENIS_KTA, ktaSaya, ktaBaca, ktaAnggotaLog, ktaAjukan, ktaSetBerkas, ktaPublik, ktaDaftar, ktaTerbit, ktaAksi,
   ktaMasa
@@ -82,6 +90,11 @@ export {
   JENIS_WILAYAH, wilayahKode, wilayahAkunDaftar, wilayahAkunTaut, wilayahAkunLepas, wilayahAjuanBaru, wilayahSaya,
   wilayahTerbit, wilayahBerkas
 } from "./hak/wilayah.js";
+export { lingkupWilayah } from "./hak/inti.js";
+export {
+  WILAYAH_TIM_MAKS, wilayahRingkas, wilayahAnggota, wilayahTim, wilayahTimTambah, wilayahTimLepas, wilayahAjuanTarik, wilayahHalamanTerbit,
+  wilayahPengumuman, wilayahPengumumanBuat, wilayahPengumumanCabut, wilayahJejak
+} from "./hak/wilayah_admin.js";
 export {
   lalinGaram, lalinRentang, lalinSimpanRentang, lalinRentangUsang, lalinTulis, lalinAdmin, lalinKini, lalinTakTerpakai
 } from "./hak/lalin.js";
@@ -181,6 +194,28 @@ export * from "./hak/acara_materi.js";
 export * from "./hak/direktori_anggota.js";
 export * from "./hak/iuran_ingat.js";
 export * from "./hak/event_usul.js";
+export * from "./hak/isian.js";
+export * from "./hak/sponsor.js";
+export * from "./hak/iklan.js";
+export * from "./hak/baca_artikel.js";
+export * from "./hak/persuratan.js";
+export * from "./hak/sekretariat.js";
+export * from "./hak/pengurus.js";
+export * from "./hak/unit.js";
+export * from "./hak/proker.js";
+export * from "./hak/tindak_lanjut.js";
+export * from "./hak/adart.js";
+export * from "./hak/kalender_gabungan.js";
+export * from "./hak/anggota_basis.js";
+export * from "./hak/anggota_layanan.js";
+export * from "./hak/arsip.js";
+export * from "./hak/kotak_aman.js";
+export * from "./hak/galeri_album.js";
+export * from "./hak/ruang_acara.js";
+export * from "./hak/acara_sponsor.js";
+export * from "./hak/pengingat.js";
+export * from "./hak/naskah_kebijakan.js";
+export * from "./hak/mitra.js";
 export {
   TULISAN_STAF, TULISAN_TERBIT, tulisanTerbit, tulisanBacaTerbit, tulisanSaya, tulisanAntrean, tulisanBuka, tulisanBuat, tulisanSimpan, tulisanKirim, tulisanPutus, tulisanKoreksi
 } from "./hak/tulisan.js";

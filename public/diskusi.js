@@ -6,6 +6,7 @@ import { esc, ikon, api, hantuHtml, kosongHtml, galatHtml } from "/inti/umum.js"
 import { exHtml } from "/inti/komponen.js";
 import { pasangDiskusi, tglHtml } from "/inti/diskusi.js";
 import { muat, urlAman } from "/publik.js";
+import { pasangTanyaPakar } from "/tanya_pakar.js";
 
 const BERKAS = { berita: "berita", siaran: "siaran_pers", isu: "isu", regulasi: "regulasi", proyek: "proyek" };
 const BIDANG = ["organisasi", "advokasi", "sdm", "pendanaan", "umkm", "esg", "komunikasi", "internasional", "data"];
@@ -55,9 +56,13 @@ async function mulai() {
   const q = new URLSearchParams(location.search), jenis = q.get("jenis"), id = q.get("id");
   try { await (BERKAS[jenis] && id ? satu(jenis, id) : beranda()); }
   catch (e) { $("isi").innerHTML = galatHtml(e.kode || "umum"); }
+  /* tanya pakar (butir 94): di bawah diskusi; pada halaman satu artikel pertanyaan ditautkan ke artikel itu */
+  $("tanyaPakar")?.remove();
+  const tp = document.createElement("div"); tp.id = "tanyaPakar"; $("isi").after(tp);
+  pasangTanyaPakar(tp, { sasaran: BERKAS[jenis] && id ? { jenis, id } : null, admin: ["admin", "super"].includes(SESI?.peran) });
 }
 
-await mulaiHalaman();
+const SESI = await mulaiHalaman();
 $("isi").addEventListener("click", (e) => { if (!e.target.closest(".ds") && e.target.closest("[data-aksi=ulang]")) mulai(); });
 document.addEventListener("jm:bahasa", mulai);
 await mulai();

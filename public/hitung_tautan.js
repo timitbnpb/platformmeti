@@ -12,12 +12,15 @@ const PETA = {
   "/baterai-ev": ["baterai", "kendaraan"],
   "/hidrogen": ["hidrogen"],
   "/investasi": ["pendanaan", "karbon"],
-  "/desa-energi": ["desa-mandiri"],
+  "/desa-energi": ["desa-mandiri", "tarif"],
+  "/energi-laut": [],
 };
+/* Panduan interaktif per energi (/hitung#panduan-<id>, data/panduan_energi.json) */
+const PANDUAN = { "/surya": "surya", "/angin": "angin", "/hidro": "air", "/panas-bumi": "panas-bumi", "/bioenergi": "bioenergi", "/energi-laut": "laut", "/desa-energi": "hibrida", "/baterai-ev": "penyimpanan" };
 
 const ALAT = { "/surya": "surya", "/angin": "angin", "/hidro": "air", "/panas-bumi": "panas-bumi", "/bioenergi": "bio", "/baterai-ev": "penyimpanan", "/hidrogen": "hidrogen" };
-const kelompok = ALAT[location.pathname.replace(/\.html$/, "")];
-const daftar = PETA[location.pathname.replace(/\.html$/, "")];
+const jalur = location.pathname.replace(/\.html$/, ""), daftar = PETA[jalur], panduan = PANDUAN[jalur];
+const kelompok = ALAT[jalur];
 const kepala = document.querySelector(".jm-kh");
 if (daftar && kepala) fetch("/data/hitung/_umum.json").then((r) => (r.ok ? r.json() : null)).then((umum) => {
   if (!umum) return;
@@ -27,7 +30,7 @@ if (daftar && kepala) fetch("/data/hitung/_umum.json").then((r) => (r.ok ? r.jso
   const gambar = () => {
     const t = umum[bahasaData()] ?? umum.id;
     nav.setAttribute("aria-label", t["tautan.judul"]);
-    nav.innerHTML = `<b>${esc(t["tautan.judul"])}</b> ` + daftar.map((id) => `<a class="jm-tbl" href="/hitung#${esc(id)}">${ikon("kalkulator", 16)} ${esc(t[["alat", id, "nama"].join(".")])}</a>`).join(" ") + (kelompok ? ` <a class="jm-tbl" href="/alat-3d?kelompok=${esc(kelompok)}">${ikon("denah", 16)} ${esc(t["tautan.alat"])}</a>` : "");
+    nav.innerHTML = `<b>${esc(t["tautan.judul"])}</b> ` + (panduan ? `<a class="jm-tbl" href="/hitung#panduan-${esc(panduan)}">${ikon("daftar2", 16)} ${esc(t["tautan.panduan"])}</a> ` : "") + daftar.map((id) => `<a class="jm-tbl" href="/hitung#${esc(id)}">${ikon("kalkulator", 16)} ${esc(t[["alat", id, "nama"].join(".")])}</a>`).join(" ") + (kelompok ? ` <a class="jm-tbl" href="/alat-3d?kelompok=${esc(kelompok)}">${ikon("denah", 16)} ${esc(t["tautan.alat"])}</a>` : "");
   };
   gambar();
   kepala.after(nav);

@@ -31,10 +31,10 @@ const penilaianHtml = () => `<p class="rsk-nilai"><span class="jm-pil jm-pil-war
 /* ---------- satu sektor ---------- */
 function matriksHtml(R) {
   const selHtml = (p, d) => R.map((r, i) => (r.peluang === p && r.dampak === d ? `<button type="button" class="rsk-titik" data-rsk-buka="${Number(i)}" title="${esc(L(r.nama))}" aria-label="${esc(t("rsk.titik", { n: i + 1, nama: L(r.nama) }))}">${Number(i + 1)}</button>` : "")).join("");
-  const barisHtml = () => [5, 4, 3, 2, 1].map((p) => `<tr><th scope="row">${Number(p)}</th>${[1, 2, 3, 4, 5].map((d) => `<td class="rsk-k-${esc(kelas(p * d))}">${selHtml(p, d)}</td>`).join("")}</tr>`).join("");
+  const barisHtml = () => [5, 4, 3, 2, 1].map((p) => `<tr><th scope="row">${Number(p)}</th>${[1, 2, 3, 4, 5].map((d) => `<td class="rsk-k-${esc(kelas(p * d))}"><span>${selHtml(p, d)}</span></td>`).join("")}</tr>`).join("");
   return `<div class="rsk-matriks-w"><span class="rsk-sumbu-y">${esc(t("rsk.peluang"))}</span><table class="rsk-matriks" data-urut="tidak"><caption class="rsk-sr">${esc(t("rsk.matriks"))}</caption><tbody>${barisHtml()}</tbody><tfoot><tr><td></td>${[1, 2, 3, 4, 5].map((d) => `<th scope="col">${Number(d)}</th>`).join("")}</tr></tfoot></table><span class="rsk-sumbu-x">${esc(t("rsk.dampak"))}</span></div>`;
 }
-const risikoHtml = (r, i) => `<li><details class="rsk-r" id="rsk-r-${Number(i)}"><summary><span class="rsk-no">${Number(i + 1)}</span><span class="rsk-nama">${esc(L(r.nama))}</span><span class="rsk-tanda"><span class="rsk-jenis">${esc(t("rsk.jenis." + r.jenis))}</span>${skorHtml(r)}</span></summary>
+const risikoHtml = (r, i) => `<li><details class="rsk-r" id="rsk-r-${Number(i)}"><summary><span class="rsk-no rsk-k-${esc(kelas(skor(r)))}">${Number(i + 1)}</span><span class="rsk-nama"><b>${esc(L(r.nama))}</b><span class="rsk-ket"><span>${esc(t("rsk.jenis." + r.jenis))}</span>${skorHtml(r)}</span></span>${ikon("panah-kanan", 18)}</summary>
   <dl class="rsk-butir">${butirHtml("rsk.b.alasan", r.alasan_nilai)}<div><dt>${esc(t("rsk.b.bukti"))}</dt><dd>${esc(L(r.bukti))} ${rujukHtml(r.sumber)}</dd></div>${butirHtml("rsk.b.contoh", r.contoh_indonesia)}${butirHtml("rsk.b.mitigasi", r.mitigasi)}${butirHtml("rsk.b.penanggung", r.penanggung)}<div><dt>${esc(t("rsk.b.tahap"))}</dt><dd>${esc(t("rsk.tahap." + r.tahap))}</dd></div></dl></details></li>`;
 
 function platformHtml(kode, lain) {
@@ -52,12 +52,11 @@ const contohHtml = (c, tersendat) => `<li><h5>${esc(L(c.nama))} ${rujukHtml(c.su
 const lipatBukaHtml = (kunci, n, buka) => `<details class="rsk-lipat"${buka ? " open" : ""}><summary><h3>${esc(t(kunci, { n: angka(n) }))}</h3>${ikon("panah-kanan", 18)}</summary>`; // penutup </details> ditulis pemanggil
 
 function sektorHtml(S, banding) {
-  const R = S.risiko.toSorted((a, b) => skor(b) - skor(a)), tinggi = R.filter((r) => kelas(skor(r)) === "tinggi").length, r = rasio(S.kode), kajian = S.keberhasilan.filter((k) => !dariPlatform(k));
-  const ubin = [[angka(R.length), t("rsk.u.risiko")], [angka(tinggi), t("rsk.u.tinggi")], [r?.persen != null ? pct(r.persen) + "%" : t("rsk.belum"), t("rsk.u.rasio")], [angka(kajian.length), t("rsk.u.kajian")]];
+  const R = S.risiko.toSorted((a, b) => skor(b) - skor(a)), tinggi = R.filter((r) => kelas(skor(r)) === "tinggi").length, kajian = S.keberhasilan.filter((k) => !dariPlatform(k));
+  /* tiga ubin sekaligus legenda warna matriks; rasio punya bagiannya sendiri di bawah, jadi tidak diulang di sini */
+  const legendaHtml = () => `<ul class="rsk-legenda">${["tinggi", "sedang", "rendah"].map((k) => `<li class="rsk-k-${esc(k)}"><b>${esc(angka(R.filter((x) => kelas(skor(x)) === k).length))}</b><span>${esc(t("rsk.kls." + k))}</span></li>`).join("")}</ul>`;
   const biaya = S.biaya_waktu || [];
-  const isi = `<dl class="rsk-ubin">${ubin.map(([v, l]) => `<div><dd>${esc(v)}</dd><dt>${esc(l)}</dt></div>`).join("")}</dl>
-    <h3>${esc(t("rsk.j.peta"))}</h3>${penilaianHtml()}
-    <div class="rsk-peta">${matriksHtml(R)}<ol class="rsk-daftar">${R.map((r, i) => risikoHtml(r, i)).join("")}</ol></div>
+  const isi = `<div class="rsk-peta"><div class="rsk-kiri">${matriksHtml(R)}${legendaHtml()}${penilaianHtml()}</div><ol class="rsk-daftar">${R.map((r, i) => risikoHtml(r, i)).join("")}</ol></div>
     <h3>${esc(t("rsk.j.rasio"))}</h3><p class="rsk-redup">${esc(t("rsk.rasio_ket"))}</p>
     <div class="rsk-dua">${platformHtml(S.kode, S.keberhasilan.filter(dariPlatform))}<article class="rsk-kotak"><h4>${esc(t("rsk.kajian"))}</h4>${kajian.length ? `<ul class="rsk-kajian">${kajian.map((k) => kajianHtml(k)).join("")}</ul>` : `<p class="rsk-kosong">${esc(t("rsk.belum"))}</p>`}</article></div>
     ${biaya.length ? `${lipatBukaHtml("rsk.j.biaya", biaya.length, false)}<dl class="rsk-biaya">${biaya.map((b) => `<div><dd><b>${esc(angka(b.nilai, { desimal: Number.isInteger(b.nilai) ? 0 : 1 }))}</b> ${esc(L(b.satuan))}</dd><dt>${esc(L(b.ukuran))} ${rujukHtml(b.sumber)}</dt><small>${esc([t("rsk.w." + (WIL[b.wilayah] || "lain")), b.tahun].filter(Boolean).join(", "))}</small></div>`).join("")}</dl></details>` : ""}

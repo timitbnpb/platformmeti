@@ -1,5 +1,5 @@
 // src/hak/setoran.js: satu-satunya pintu D1 untuk dokumen setoran pengguna (0061). Rute di src/setoran.js.
-import { ADM_HAK, gerbangAdm, gerbangMasuk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { ADM_HAK, gerbangLingkup, gerbangMasuk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 
 export const SETORAN_JENIS = ["laporan", "data", "peta", "regulasi", "kajian", "presentasi", "lainnya"];
 export const SETORAN_STATUS = ["menunggu", "disetujui", "ditolak", "ditarik"];
@@ -50,12 +50,13 @@ export async function setoranTerbit(env, akun, { q = "", jenis = "", topik = "",
 }
 
 // { kunci, tipe, judul } bila akun boleh mengunduh; false = tidak ada atau bukan haknya (rute membalas 404).
-export async function setoranBerkas(env, akun, id) {
+export async function setoranBerkas(env, akun, id, prov = null) {
   gerbangMasuk(akun);
+  if (prov !== null) gerbangLingkup(akun, prov);
   return tanpaTabel(async () => {
-    const r = await env.DB.prepare("SELECT akun_id, status, berbagi, kunci, tipe, judul FROM setoran WHERE id = ?").bind(id).first();
+    const r = await env.DB.prepare("SELECT akun_id, status, prov, berbagi, kunci, tipe, judul FROM setoran WHERE id = ?").bind(id).first();
     if (!r || r.status === "ditarik") return false;
-    const boleh = r.akun_id === akun.id || ADM_HAK.includes(akun.peran) || (r.status === "disetujui" && (r.berbagi === "semua" || LIHAT_METI.includes(akun.peran)));
+    const boleh = r.akun_id === akun.id || ADM_HAK.includes(akun.peran) || (prov !== null && r.prov === prov) || (r.status === "disetujui" && (r.berbagi === "semua" || LIHAT_METI.includes(akun.peran)));
     return boleh ? r : false;
   });
 }
@@ -74,13 +75,13 @@ export async function setoranTarik(env, akun, id) {
   });
 }
 
-export async function setoranAntrean(env, akun, status, hal) {
-  gerbangAdm(akun);
+export async function setoranAntrean(env, akun, status, hal, prov = null) {
+  gerbangLingkup(akun, prov);
   if (!SETORAN_STATUS.includes(status)) throw salah("status tidak sah");
   return tanpaTabel(async () => {
     const [n, b] = await env.DB.batch([
-      env.DB.prepare("SELECT COUNT(*) AS n FROM setoran WHERE status = ?").bind(status),
-      env.DB.prepare(`SELECT ${LIHAT}, s.status, s.alasan, s.dibuat, a.nama AS penyetor, s.akun_id = ? AS milik_sendiri FROM setoran s JOIN akun a ON a.id = s.akun_id WHERE s.status = ? ORDER BY s.id DESC LIMIT ${SETORAN_PER} OFFSET ?`).bind(akun.id, status, (hal - 1) * SETORAN_PER),
+      env.DB.prepare("SELECT COUNT(*) AS n FROM setoran WHERE status = ?1 AND (?2 IS NULL OR prov = ?2)").bind(status, prov),
+      env.DB.prepare(`SELECT ${LIHAT}, s.status, s.alasan, s.dibuat, a.nama AS penyetor, s.akun_id = ?1 AS milik_sendiri FROM setoran s JOIN akun a ON a.id = s.akun_id WHERE s.status = ?2 AND (?4 IS NULL OR s.prov = ?4) ORDER BY s.id DESC LIMIT ${SETORAN_PER} OFFSET ?3`).bind(akun.id, status, (hal - 1) * SETORAN_PER, prov),
     ]);
     return { total: n.results[0].n, per: SETORAN_PER, baris: b.results };
   });
@@ -88,10 +89,10 @@ export async function setoranAntrean(env, akun, status, hal) {
 
 // Putus sekali. { ok } | { ada: false } | { sudah: true }. Admin tidak memutus setorannya sendiri.
 // cabut = menarik persetujuan: hanya dari 'disetujui' menjadi 'ditolak' beralasan (CHECK 0061 tidak memuat 'dicabut'), boleh juga atas miliknya.
-export async function setoranPutus(env, akun, id, { status, alasan = null, judul = null, jenis = null, topik = null, cabut = false }) {
-  gerbangAdm(akun);
+export async function setoranPutus(env, akun, id, { status, alasan = null, judul = null, jenis = null, topik = null, cabut = false }, prov = null) {
+  gerbangLingkup(akun, prov);
   return tanpaTabel(async () => {
-    const r = await env.DB.prepare("SELECT akun_id FROM setoran WHERE id = ?").bind(id).first();
+    const r = await env.DB.prepare("SELECT akun_id FROM setoran WHERE id = ?1 AND (?2 IS NULL OR prov = ?2)").bind(id, prov).first();
     if (!r) return { ada: false };
     if (!cabut && r.akun_id === akun.id) throw tolak("admin tidak memutus setorannya sendiri");
     const [u] = await env.DB.batch([

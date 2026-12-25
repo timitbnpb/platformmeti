@@ -40,3 +40,20 @@
 .lb-seg>button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--ink2);font:600 var(--t-tombol)/var(--lh-rapat) var(--font);cursor:pointer}
 .lb-seg>button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
 .lb-seg>button:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+/* lembar angka resmi (K-8): status, sumber lain berdampingan, salin per angka */
+.lbr-ringkas{margin:0 0 16px;color:var(--ink2);max-width:78ch}
+.lbr-kisi{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.lbr-kartu{scroll-margin-top:96px}
+.lbr-st{gap:6px;white-space:normal;min-height:24px;padding-block:4px;line-height:var(--lh-rapat)}
+.lbr-beda,.lbr-lain{padding:12px;border-radius:var(--r-sm);background:var(--card);border:1px solid var(--line);min-width:0}
+.lbr-beda{border-color:var(--warn)}
+.lbr-beda h4{margin:0 0 8px;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--warn)}
+.lbr-beda ul,.lbr-lain ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.lbr-lain ul{margin-top:10px}
+.lbr-beda li,.lbr-lain li{display:grid;gap:2px;font-size:var(--t-kecil);line-height:var(--lh-isi);overflow-wrap:anywhere;color:var(--ink2)}
+.lbr-beda li b,.lbr-lain li b{color:var(--ink);font-variant-numeric:tabular-nums}
+.lbr-lain summary{display:flex;align-items:center;min-height:var(--target);margin:-12px;padding:0 12px;cursor:pointer;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink)}
+.lbr-lain[open] summary{margin-bottom:0}
+.lbr-salin .jm-tbl{min-height:var(--target)}
+.lbr-salin .jm-tbl[data-gagal]+.lb-tip{color:var(--bad)}
+@media print{.lbr-salin{display:none!important}.lbr-kisi{grid-template-columns:repeat(2,minmax(0,1fr))}.lbr-lain>ul{display:grid}.lbr-lain summary{min-height:0;margin:0;padding:0}}

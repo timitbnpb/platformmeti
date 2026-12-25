@@ -48,7 +48,9 @@ test("wkp.json: sumber per baris, bukti media punya url+tanggal, tautan valid", 
     if (b.tingkat_bukti === "media") for (const s of b.sumber_ids.filter((x) => x.startsWith("berita-"))) { assert.match(ber.get(s).tanggal, /^\d{4}-\d\d-\d\d$/); assert.match(ber.get(s).url, /^https:\/\//); }
     if (b.organisasi_id) assert.ok(orgIds.has(b.organisasi_id), b.id);
     for (const p of b.proyek_ids) assert.ok(proyekIds.has(p), b.id);
-    assert.ok(b.terpasang_mw == null || b.terpasang_sumber_id || b.sumber_isian?.terpasang_mw); // Koordinat opsional: hanya dari proyek terkait yang ada, tidak pernah presisi provinsi.
+    assert.ok(b.terpasang_mw == null || b.terpasang_sumber_id || b.sumber_isian?.terpasang_mw);
+    if (b.lat != null && b.sumber_isian?.lat) { assert.ok(b.presisi, b.id + ': presisi wajib'); assert.ok(b.lat >= -11 && b.lat <= 6 && b.lng >= 95 && b.lng <= 141, b.id + ' di luar Indonesia'); continue; }
+    // Koordinat opsional: hanya dari proyek terkait yang ada, tidak pernah presisi provinsi.
     if (b.lat == null) { assert.equal(b.lng, null, b.id); continue; }
     assert.ok(b.lat >= -11 && b.lat <= 6 && b.lng >= 95 && b.lng <= 141, b.id + " di luar Indonesia");
     assert.ok(terpaduIds.has(b.koordinat_dari) || proyekIds.has(b.koordinat_dari), b.id + " " + b.koordinat_dari); assert.ok(b.koordinat_presisi && b.koordinat_presisi !== "provinsi", b.id);

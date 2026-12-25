@@ -1,0 +1,16 @@
+/* Strategi wilayah (K-6): kartu di /wilayah/<kode> dan /target. Hanya token tema. */
+.sw-tema,.sw-catat,.sw-prov{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px;line-height:var(--lh-isi);overflow-wrap:anywhere}
+.sw-tema .jm-ik,.sw-catat .jm-ik,.sw-prov .jm-ik{flex:none;margin-top:3px}
+.sw-catat{margin-top:12px;color:var(--ink2);font-size:var(--t-kecil);max-width:78ch}
+.sw-prov{margin-top:16px}.sw-prov a{display:inline-block;padding-block:4px}
+.sw-sub{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0 12px;font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--ink)}
+.sw-sub small,.sw-ket{color:var(--ink2);font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.sw-ket{display:block;margin-top:2px;white-space:normal}
+.sw-arah{margin:0;padding:0;list-style:none;display:grid;gap:10px;max-width:78ch;line-height:var(--lh-isi)}
+.sw-arah li{padding-left:16px;position:relative}
+.sw-arah li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.sw-kosong{color:var(--ink2);font-size:var(--t-kecil)}
+.sw-pilih{max-width:360px;margin-bottom:16px}.sw-pilih .jm-pil-pilih{width:100%}
+.sw-kaki{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.sw-kaki .jm-tbl{min-height:var(--target);text-decoration:none}
+@media (max-width:479px){.sw-kaki .jm-tbl{flex:1 1 100%;justify-content:center}}

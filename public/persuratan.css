@@ -1,0 +1,108 @@
+/* /persuratan dan tab Persuratan di /admin. Hanya token tema; lembar surat memakai warna kertas sistem (Canvas) supaya tetap putih di tema gelap dan saat dicetak. */
+.psr-akar{display:grid;gap:16px;min-width:0}
+#srPanel,.jm-adm-panel:has(>.psr-akar){scroll-margin-top:calc(var(--top) + 12px)}
+.psr-isi{display:grid;gap:16px;min-width:0}
+.psr-bag>button{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);padding:8px 12px}
+.psr-n{min-width:22px;padding:2px 6px;border-radius:var(--r-pil);background:var(--warn-bg);color:var(--warn);font:700 var(--t-kecil)/1.3 var(--font);text-align:center}
+.psr-n[hidden]{display:none}
+
+/* saringan: tiap kontrol satu sel, turun baris di layar sempit */
+/* dua kelas dan !important: mengalahkan dua kolom paksa .jm-saring di layar sempit (inti/jm.css), yang memotong teks pil jadi "Semu..." */
+.jm-saring.psr-saring{display:grid;grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))!important;gap:10px;align-items:end;margin-bottom:12px}
+.psr-saring>*{min-width:0}
+.psr-tgl-saring input{box-sizing:border-box;width:100%;min-width:0}
+.psr-tgl-saring{display:grid;gap:4px;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.psr-tabel td{vertical-align:top}
+.psr-tabel .psr-utama a{font-weight:600;overflow-wrap:break-word}
+.psr-nihil{padding:24px 12px;text-align:center;color:var(--ink2)}
+.psr-no{font-variant-numeric:tabular-nums;white-space:nowrap}
+.psr-pra{white-space:pre-wrap;overflow-wrap:anywhere}
+.psr-subjudul{margin:20px 0 8px;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.psr-status:empty{display:none}
+
+/* alur status: langkah berurutan, langkah kini bertanda bentuk dan warna */
+.psr-alur{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.psr-alur li{display:flex;align-items:center;justify-content:center;gap:6px;min-height:var(--target);padding:6px 10px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);color:var(--ink2);font:600 var(--t-tombol)/1.2 var(--font);text-align:center}
+.psr-alur li.lewat{border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
+.psr-alur li.kini{border:2px solid var(--brand);background:var(--brand);color:var(--on-brand)}
+.psr-alur li.batal{border:2px solid var(--bad);background:var(--bad-bg);color:var(--bad)}
+.psr-catat{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px;padding:10px 12px;border-radius:var(--r-sm);background:var(--info-bg);color:var(--ink)}
+.psr-catat .jm-ik{flex:none;margin-top:2px;color:var(--info)}
+
+/* rincian dan formulir: isian di kiri, lembar di kanan; satu kolom di layar sempit */
+.psr-dua{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+@media (min-width:1100px){.psr-dua{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.psr-pratinjau{position:sticky;top:calc(var(--top) + 44px)}}
+.psr-kolom{display:grid;gap:16px;min-width:0;align-content:start}
+.psr-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.psr-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:0}
+.psr-info div{min-width:0}
+.psr-info dt{font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.psr-info dd{margin:2px 0 0;overflow-wrap:anywhere}
+.psr-blok{display:grid;gap:10px;min-width:0}
+.psr-blok h3{display:flex;align-items:center;gap:8px;margin:0;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.psr-blok h3 .jm-ik{color:var(--accent)}
+.psr-blok p{margin:0}
+/* blok rincian sudah berada di dalam kartu .jm-ex: cukup garis tepi, tanpa bayangan kedua */
+.jm-kartu.psr-blok{box-shadow:none}
+.psr-berkas,.psr-disp-daftar,.psr-ditolak{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.psr-berkas li{display:grid;gap:2px}
+.psr-berkas a{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);overflow-wrap:anywhere}
+.psr-disp{display:grid;gap:6px;padding:12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.psr-ditolak{padding-left:18px;list-style:disc;color:var(--bad)}
+.psr-unggah{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;align-items:start}
+.psr-unggah input[type=file]{padding:9px 12px;height:auto}
+.psr-unggah .psr-status{grid-column:1/-1}
+[data-psr-muat-hasil]:not(:empty){margin-top:16px}
+.psr-unggah>button{min-height:var(--target);justify-self:start}
+
+.psr-form{display:grid;gap:16px;min-width:0}
+.psr-akar .jm-form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.psr-akar .jm-form-grid>*{min-width:0}
+.psr-akar .jm-medan{align-content:start}
+.psr-akar .jm-form-grid .jm-penuh{grid-column:1/-1}
+.psr-form textarea.jm-isian{padding:10px 12px;min-height:88px;resize:vertical}
+.psr-form [aria-invalid="true"]{border-color:var(--bad);outline:2px solid var(--bad);outline-offset:1px}
+.psr-kelompok,.psr-banyak{min-width:0;margin:0;padding:12px;border:1px solid var(--line);border-radius:var(--r-sm)}
+.psr-kelompok legend,.psr-banyak legend{padding:0 6px;font:600 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink)}
+.psr-banyak{display:grid;gap:8px}
+.psr-baris{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)) ;gap:8px;align-items:center;margin-bottom:8px}
+.psr-baris label{min-width:0}
+.psr-baris [data-buang]{min-width:var(--target);min-height:var(--target);justify-content:center;justify-self:start}
+.psr-banyak [data-tambah]{justify-self:start;min-height:var(--target)}
+
+/* lembar A4: lebar mengikuti wadah, huruf ikut mengecil (cqw) supaya pratinjau tetap serupa hasil cetak */
+.psr-pratinjau{container-type:inline-size;min-width:0}
+.psr-lembar{position:relative;box-sizing:border-box;width:100%;max-width:210mm;min-height:141.4cqw;margin-inline:auto;padding:9.5cqw 9.5cqw 11cqw;border:1px solid var(--line);border-radius:2px;box-shadow:var(--shadow);
+  color-scheme:light;background:Canvas;color:CanvasText;font:400 clamp(5pt,1.95cqw,11.5pt)/1.5 var(--font);overflow-wrap:anywhere}
+@supports not (width:1cqw){.psr-lembar{min-height:297mm;padding:20mm;font-size:11.5pt}}
+.psr-lembar p{margin:0}
+.psr-cap{position:absolute;top:3cqw;right:3cqw;padding:.2em .8em;border:1px solid currentColor;border-radius:var(--r-pil);font:600 80%/1.4 var(--font);opacity:.7}
+.psr-lembar-batal .psr-badan{text-decoration:line-through}
+.psr-kop{display:flex;align-items:center;gap:1em;padding-bottom:.9em;margin-bottom:1.4em;border-bottom:2px solid currentColor}
+.psr-kop img{width:3.6em;height:3.6em;flex:none}
+.psr-kop p{display:grid;gap:.1em}
+.psr-kop b{font:700 125%/1.2 var(--font)}
+.psr-kop span{font:400 85%/1.3 var(--font)}
+.psr-kepala{display:grid;grid-template-columns:max-content 1fr;gap:.15em 1em;margin:0}
+.psr-kepala dt::after{content:":";margin-left:.6em}
+.psr-kepala dd{margin:0}
+.psr-lembar p.psr-tgl{margin:.8em 0 0;text-align:end}
+.psr-kepada,.psr-tembusan{margin-top:1.2em}
+.psr-kepada ol,.psr-tembusan ol{margin:0;padding-left:1.4em}
+.psr-kepada ol:has(li:only-child){padding-left:0;list-style:none}
+.psr-badan{margin-top:1.4em;white-space:pre-wrap;text-align:justify;hyphens:auto}
+.psr-ttd{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2em 3em;margin-top:2.4em;break-inside:avoid}
+.psr-ttd p{display:grid;gap:4.6em;min-width:12em;text-align:center}
+.psr-tembusan{font-size:90%}
+
+/* cetak: hanya salinan lembar di #srCetak yang keluar; tajuk cetak situs dimatikan. Ukuran dan tepi kertas ikut @page situs (A4) di inti/jm.css:
+   halaman bernama memaksa satu lembar kosong di depan. */
+#srCetak{display:none}
+@media print{
+  html.psr-mencetak body>:not(#srCetak){display:none!important}
+  html.psr-mencetak body::before{display:none!important}
+  html.psr-mencetak body{min-height:0;padding:0}
+  html.psr-mencetak #srCetak{display:block}
+  html.psr-mencetak .psr-lembar{max-width:none;min-height:0;padding:0;border:0;box-shadow:none;font-size:11.5pt}
+  html.psr-mencetak .psr-cap{top:0;right:0}
+}

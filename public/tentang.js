@@ -4,8 +4,10 @@ import "/inti/tautan_org.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
-import { api, esc, ikon } from "/inti/umum.js";
-import { sumberHtml } from "/inti/komponen.js";
+import { api, esc, ikon, nanti, debounce } from "/inti/umum.js";
+import { sumberHtml, cariHtml } from "/inti/komponen.js";
+import { pasangTampilan } from "/inti/tampilan.js";
+import { kelompokPengurus, saringPengurus, hitungTingkat, jumlahOrang, terisi } from "/tentang_pengurus.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import { namaGelar } from "/inti/nama_baku.js";
 
@@ -14,7 +16,7 @@ const MI = "https://metiires.or.id";
 const SURELP = "meti.ires@gmail.com";
 const KONTAK = [["jm.kaki.surel", SURELP, "berita"], ["jm.kaki.situs", "www.metiires.or.id", "tautan"], ["jm.kaki.kantor", "PSW Tower, Lt. 2, Jl. Pangeran Antasari No. 75, Jakarta Selatan 12150", "wilayah"]];
 const inisial = (n) => String(n).replace(/[^\p{L} ]/gu, "").split(/\s+/).filter((w) => w.length > 1).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "?";
-const avatar = (o, besar) => o.foto ? `<img class="tn-av${besar ? " besar" : ""}" src="${esc(o.foto)}" alt="" width="${besar ? 96 : 48}" height="${besar ? 96 : 48}" loading="lazy">` : `<span class="tn-av tn-ini tn-w${(inisial(o.nama).charCodeAt(0) || 0) % 5}${besar ? " besar" : ""}" aria-hidden="true">${esc(inisial(o.nama))}</span>`;
+const avatarHtml = (o, besar) => o.foto ? `<img class="tn-av${besar ? " besar" : ""}" src="${esc(o.foto)}" alt="" width="${besar ? 96 : 48}" height="${besar ? 96 : 48}" loading="lazy">` : `<span class="tn-av tn-ini tn-w${(inisial(o.nama).charCodeAt(0) || 0) % 5}${besar ? " besar" : ""}" aria-hidden="true">${esc(inisial(o.nama))}</span>`;
 const PERS = new Map();
 const slug = (n) => String(n).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 /* kepala bagian standar: eyebrow berikon, judul, lead */
@@ -62,7 +64,7 @@ function ringkas(judul, a, { ik = "orang", pimpinan = PIM, maksPim = 3, hanyaPim
   /* kotak selebar isinya: n kartu pimpinan (maks 3) berukuran tetap; avatar 56px maks 2 baris lalu "+n" */
   const n = Math.min(maksPim, Math.max(hanyaPim ? 1 : 2, pim.length)), maks = { 1: 10, 2: 10, 3: 16, 4: 22 }[n];
   const tampil = avat.length > maks ? avat.slice(0, maks - 1) : avat, lebih = avat.length - tampil.length;
-  const bawah = avat.length ? `<ul class="tn-av-kisi">${tampil.map((o) => { const k = o.orang_id || slug(o.nama); PERS.set(k, o); return `<li><button type="button" class="tn-av-b" data-p="${esc(k)}" title="${esc(o.nama)}, ${esc(o.jabatan)}" aria-label="${esc(t("tn.p.buka", { nama: o.nama }))}">${avatar(o)}</button></li>`; }).join("")}${lebih ? `<li><button type="button" class="tn-av-b tn-plus" data-grup="${id}" title="${esc(TX("tn.anggota_plus", "+{n} anggota", { n: lebih }))}">+${angka(lebih)}</button></li>` : ""}</ul>
+  const bawah = avat.length ? `<ul class="tn-av-kisi">${tampil.map((o) => { const k = o.orang_id || slug(o.nama); PERS.set(k, o); return `<li><button type="button" class="tn-av-b" data-p="${esc(k)}" title="${esc(o.nama)}, ${esc(o.jabatan)}" aria-label="${esc(t("tn.p.buka", { nama: o.nama }))}">${avatarHtml(o)}</button></li>`; }).join("")}${lebih ? `<li><button type="button" class="tn-av-b tn-plus" data-grup="${id}" title="${esc(TX("tn.anggota_plus", "+{n} anggota", { n: lebih }))}">+${angka(lebih)}</button></li>` : ""}</ul>
     ${lebih || semua ? `<button type="button" class="tn-semua" data-grup="${id}">${ikon("orang", 16)}<span>${esc(TX("tn.lihat_semua", "Lihat semua {n} anggota", { n: nyata.length }))}</span></button>` : ""}` : "";
   return `<section class="tn-grp tn-rg" data-n="${n}">${kepalaGrup(ik, judul, a)}${lr}${bawah}</section>`;
 }
@@ -78,7 +80,7 @@ function hero(f) {
 }
 
 function tentang(f) {
-  const st = [["kalender", "1999", t("tn.stat.berdiri")], ["orang", angka(f.individu), t("mw.u.individu")], ["direktori", angka(f.organisasi), t("mw.u.organisasi")], ["perisai", angka(f.pengurus), t("tn.stat.pengurus")], ...(f.wilayah == null ? [] : [["wilayah", angka(f.wilayah), t("tn.stat.wilayah")]]), ["tautan", angka(f.asosiasi), t("tn.stat.mitra")]];
+  const st = [["kalender", "1999", t("tn.stat.berdiri")], ...(f.individu == null ? [] : [["orang", angka(f.individu), t("mw.u.individu")], ["direktori", angka(f.organisasi), t("mw.u.organisasi")]]), ["perisai", angka(f.pengurus), t("tn.stat.pengurus")], ...(f.wilayah == null ? [] : [["wilayah", angka(f.wilayah), t("tn.stat.wilayah")]]), ["tautan", angka(f.asosiasi), t("tn.stat.mitra")]];
   const pilar = [["tautan", 1], ["regulasi", 2], ["analisis", 3], ["wilayah", 4]];
   return `<section class="tn-seksi" id="tentang" aria-labelledby="tn-meti">${kepala("tn-meti", "info", t("tn.ey.tentang"), t("tn.mengapa.h2"))}
   <article class="tn-kartu tn-lebar"><div class="tn-lebar-isi"><div class="tn-lebar-teks"><p class="tn-isi">${esc(t("tn.meti.isi"))}</p><p class="tn-isi">${esc(t("tn.meti.peran"))}</p>
@@ -123,13 +125,77 @@ function struktur(p) {
   const baris = (daftar) => daftar.filter(([k]) => U[k]).map(([k, j, s]) => kelompok(t(j), U[k], { ekstra: k === "sekjen" || k === "bendahara" ? "tn-baris5" : "" })).join("");
   const rows = [[["waketum", "tn.u.waketum", true], ["eksekutif", "tn.u.eksekutif", true]], [["sekjen", "tn.u.sekjen"], ["bendahara", "tn.u.bendahara"]]].map(baris).filter(Boolean);
   return `<section class="tn-seksi tn-bagan-bg" id="tim" aria-labelledby="tn-struktur">${kepala("tn-struktur", "orang", t("tn.ey.struktur"), t("tn.struktur.h2"), t("tn.struktur.pengantar", { periode: p.periode }))}
-  <div class="tn-pohon"><div class="tn-r tn-r0">${ringkas(t("tn.u.penasihat"), U.penasihat || [], { ik: "kompas", pimpinan: KW, hanyaPim: true })}${ringkas(t("tn.u.pengawas"), pengawas, { ik: "perisai", pimpinan: KW, hanyaPim: true })}${ringkas(t("tn.u.pakar"), pakar, { ik: "wisuda", pimpinan: KW, hanyaPim: true })}</div>
+  ${dirAlatHtml()}<div id="tnBagan"><div class="tn-pohon"><div class="tn-r tn-r0">${ringkas(t("tn.u.penasihat"), U.penasihat || [], { ik: "kompas", pimpinan: KW, hanyaPim: true })}${ringkas(t("tn.u.pengawas"), pengawas, { ik: "perisai", pimpinan: KW, hanyaPim: true })}${ringkas(t("tn.u.pakar"), pakar, { ik: "wisuda", pimpinan: KW, hanyaPim: true })}</div>
     <div class="tn-konek" aria-hidden="true"></div>
     ${ket ? `<div class="tn-r tn-r1"><section class="tn-grp tn-ketum">${kepalaGrup("orang", t("tn.u.ketum"))}${ul([ket], "besar")}</section></div><div class="tn-konek" aria-hidden="true"></div>` : ""}
     ${rows.map((r) => `<div class="tn-r tn-r2">${r}</div>`).join(`<div class="tn-konek" aria-hidden="true"></div>`)}</div>
     ${wadah("daftar", t("tn.u.bidang_ey"), "tn.u.bidang_h", bidang.length, bidang.reduce((u, b) => u + nOrang(b.anggota), 0), bidang.map(kb).join(""), "tn-kisi-b")}
     ${wadah("wilayah", t("tn.u.unit"), "tn.u.unit_h", unit.length, unit.reduce((u, [, a]) => u + nOrang(a), 0), unit.map(([j, a, o]) => ringkas(j, a, o)).join(""), "tn-kisi-u")}
-    ${U.staf ? `<div class="tn-staf-baris">${ringkas(t("tn.u.staf"), U.staf, SATU)}</div>` : ""}</section>`;
+    ${U.staf ? `<div class="tn-staf-baris">${ringkas(t("tn.u.staf"), U.staf, SATU)}</div>` : ""}</div>${dirIsiHtml()}</section>`;
+}
+
+/* ---------- daftar pengurus: cari di semua unit, saringan tingkat, kelompok buka tutup, tampilan Daftar atau Kartu (inti/tampilan.js) ----------
+   Tampilan Kartu tanpa kata cari = bagan berfoto di atas; selain itu kelompok per unit (<details>) berisi baris atau kartu. */
+const D = { q: "", tingkat: "", tampil: "kartu", K: [], buka: new Set() };
+const dirAlatHtml = () => `<div class="tn-dir"><div class="tn-dir-alat">${cariHtml({ id: "tnCari", label: t("tn.dir.cari") })}<div id="tnTampil"></div></div><div class="jm-pils" id="tnTingkat" role="group" hidden></div></div>`;
+const dirIsiHtml = () => `<div class="tn-dir-aksi" id="tnDirAksi" hidden><button type="button" class="tn-dir-tbl" data-lipat="buka"></button><button type="button" class="tn-dir-tbl" data-lipat="tutup"></button><span class="jm-hitung" id="tnDirHitung" role="status" aria-live="polite" hidden></span></div><div class="tn-dks" id="tnDirIsi"></div>`;
+const judulGrup = (g) => t(g.kunci, g.par) + (g.nama ? ": " + g.nama : "");
+const orangTeksHtml = (o) => `${avatarHtml(o)}<span class="tn-db-t"><b>${esc(o.nama)}</b><small>${esc(o.jabatan)}</small></span>`;
+const barisOrangHtml = (o) => {
+  if (!terisi(o)) return `<li class="tn-db tn-db-kosong"><span class="tn-db-b"><span class="tn-av tn-db-ik" aria-hidden="true">${ikon("orang", 20)}</span><span class="tn-db-t"><b>${esc(t("tn.dir.belum"))}</b><small>${esc(o.jabatan)}</small></span></span></li>`;
+  return o.tanpa_profil ? `<li class="tn-db"><span class="tn-db-b">${orangTeksHtml(o)}</span></li>` : `<li class="tn-db"><button type="button" class="tn-db-b" data-p="${esc(o.orang_id || slug(o.nama))}" aria-label="${esc(t("tn.p.buka", { nama: o.nama }))}">${orangTeksHtml(o)}</button></li>`;
+};
+const kartuOrangHtml = (o) => (o.tanpa_profil ? `<li class="tn-kp"><span class="tn-kp-b"><span class="tn-kp-f jm-batik tn-latar"><span class="tn-kp-ini" aria-hidden="true">${esc(inisial(o.nama))}</span></span><span class="tn-kp-n"><b title="${esc(o.nama)}">${esc(o.nama)}</b><small title="${esc(o.jabatan)}">${esc(o.jabatan)}</small></span></span></li>` : orang(o));
+function grupIsiHtml(g) {
+  const n = g.a.filter(terisi).length, daftar = D.tampil === "daftar";
+  return daftar && g.a.length ? `<ul class="tn-dl">${g.a.map((o) => barisOrangHtml(o)).join("")}</ul>` : !daftar && n ? `<ul class="tn-fkg tn-dg">${g.a.filter(terisi).map((o) => kartuOrangHtml(o)).join("")}</ul>` : `<p class="tn-dk-kosong">${esc(t("tn.dir.belum"))}</p>`;
+}
+function grupHtml(g, buka) {
+  const n = g.a.filter(terisi).length;
+  return `<details class="tn-dk" data-g="${esc(g.id)}"${buka ? " open" : ""}><summary><span class="tn-dk-ik">${ikon(g.ik, 18)}</span><span class="tn-dk-j">${esc(judulGrup(g))}</span>${n ? `<em class="tn-n">${esc(t("tn.dir.n_orang", { n: angka(n) }))}</em>` : `<em class="tn-dk-belum">${esc(t("tn.dir.belum"))}</em>`}<span class="tn-dk-p">${ikon("panah-kanan", 18)}</span></summary>${grupIsiHtml(g)}</details>`;
+}
+function gambarDir() {
+  const el = document.getElementById("tnDirIsi"); if (!el) return;
+  const cari = !!D.q.trim(), bagan = D.tampil === "kartu" && !cari && D.tingkat !== "wilayah";
+  const grup = saringPengurus(D.K, D).filter((g) => !bagan || g.tingkat === "wilayah");
+  document.getElementById("tnBagan").hidden = !bagan;
+  document.getElementById("tnDirAksi").hidden = !grup.length;
+  const h = document.getElementById("tnDirHitung");
+  h.hidden = !cari; h.textContent = cari ? t("tn.dir.hasil", { n: angka(jumlahOrang(grup)), g: angka(grup.length) }) : "";
+  el.innerHTML = grup.length ? grup.map((g) => grupHtml(g, cari || D.buka.has(g.id))).join("") : bagan ? "" : `<p class="tn-dk-kosong" role="status">${esc(t("tn.dir.kosong"))}</p>`;
+}
+/* teks kontrol; dipanggil lagi saat bahasa berganti */
+function dirTeks() {
+  const h = hitungTingkat(D.K), pil = document.getElementById("tnTingkat"); if (!pil) return;
+  pil.setAttribute("aria-label", t("tn.dir.tingkat"));
+  pil.hidden = !h.wilayah; // tanpa pengurus wilayah, saringan tingkat tidak ada gunanya
+  pil.innerHTML = [["", "orang", "semua", h.semua], ["pusat", "gedung", "pusat", h.pusat], ["wilayah", "wilayah", "wilayah", h.wilayah]].map(([v, ik, k, n]) => `<button type="button" class="jm-pilh" data-tingkat="${esc(v)}" aria-pressed="${esc(String(D.tingkat === v))}">${ikon(ik, 18)}<span>${esc(t("tn.dir." + k))}</span><b>${esc(angka(n))}</b></button>`).join("");
+  for (const b of document.querySelectorAll("#tnDirAksi [data-lipat]")) b.innerHTML = `<span class="tn-dir-p ${esc(b.dataset.lipat)}">${ikon("panah-kanan", 16)}</span><span>${esc(t("tn.dir." + b.dataset.lipat))}</span>`;
+  const c = document.getElementById("tnCari"); c.placeholder = t("tn.dir.cari"); c.previousElementSibling.textContent = t("tn.dir.cari");
+}
+function pasangDir(p, wilayah, provinsi) {
+  D.K = kelompokPengurus(p, { wilayah, provinsi });
+  /* semua orang terdaftar supaya tautan #pengurus-<k> jalan walau orangnya tidak tampil di bagan */
+  for (const o of D.K.flatMap((g) => g.a)) if (terisi(o) && !o.tanpa_profil) PERS.set(o.orang_id || slug(o.nama), o);
+  D.tampil = pasangTampilan(document.getElementById("tnTampil"), { kunci: "tentang", t, ikon, saatUbah: (v) => { D.tampil = v; nanti(gambarDir); } })();
+  dirTeks(); gambarDir();
+  const cariTunda = debounce(gambarDir, 120);
+  document.getElementById("tnCari").addEventListener("input", (e) => { D.q = e.target.value; cariTunda(); });
+  document.getElementById("tnTingkat").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tingkat]"); if (!b || b.dataset.tingkat === D.tingkat) return;
+    D.tingkat = b.dataset.tingkat;
+    for (const x of b.parentElement.children) x.setAttribute("aria-pressed", String(x === b));
+    nanti(gambarDir);
+  });
+  const wadah = document.getElementById("tnDirIsi");
+  document.getElementById("tnDirAksi").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-lipat]"); if (!b) return;
+    const buka = b.dataset.lipat === "buka";
+    nanti(() => { for (const d of wadah.querySelectorAll("details")) d.open = buka; });
+  });
+  /* toggle tidak menggelembung: tangkap di wadah. Saat mencari semua kelompok terbuka dan tidak diingat. */
+  wadah.addEventListener("toggle", (e) => { const g = e.target.dataset?.g; if (g && !D.q.trim()) D.buka[e.target.open ? "add" : "delete"](g); }, true);
+  document.addEventListener("jm:bahasa", () => { dirTeks(); gambarDir(); });
 }
 
 const TAUT_FAQ = { 3: ["/daftar", "tn.cta_gabung"], 4: ["/setor-dokumen", "tn.faq.setor"] };
@@ -154,11 +220,14 @@ await mulaiHalaman();
 ringkasPonsel({ buka: 2, per: 4, daftar: ".tn-kisi" });
 const isi = document.getElementById("isi");
 try {
-  const [p, m, k, r, rm, mw, mwKini] = await Promise.all([muat("pengurus-meti"), muat("mitra-meti"), muat("tentang-kredit"), muat("ringkas"), muat("roadmap").catch(() => null), muat("meti-wilayah").catch(() => ({ provinsi: [] })), api("/api/meti-wilayah").catch(() => null)]);
+  const [p, m, k, r, rm, mwKini] = await Promise.all([muat("pengurus-meti"), muat("mitra-meti"), muat("tentang-kredit"), muat("ringkas"), muat("roadmap").catch(() => null), api("/api/meti-wilayah").catch(() => null)]);
   /* angka anggota dan wilayah dari meti-wilayah.json (sama dengan kaki situs) */
-  const prov = mw.provinsi || [];   // jumlah wilayah berdiri: tabel yang sama dengan /meti-wilayah
+  // jumlah anggota hanya dari angka resmi yang ditayangkan admin (SURAT-ANGGOTA-UNIT.md P-10); belum ditayangkan atau tamu = tidak tampil
+  const resmi = await api("/api/anggota-angka").then((d) => d.angka, () => null);
   const nama = new Set([...Object.values(p.unit).flat(), ...p.bidang.flatMap((b) => b.anggota)].filter((o) => o.nama).map((o) => o.nama));
-  isi.innerHTML = hero({ pengurus: nama.size, mitra: m.asosiasi.length, proyek: r.hitung.proyek }) + `<div class="tn-wrap">` + tentang({ pengurus: nama.size, individu: prov.reduce((u, x) => u + (x.individu || 0), 0), organisasi: prov.reduce((u, x) => u + (x.organisasi || 0), 0), wilayah: mwKini?.hitung?.berdiri, asosiasi: m.asosiasi.length }) + visiMisi() + (rm ? roadmap(rm) : "") + struktur(p) + faq(k) + `</div>`;
+  isi.innerHTML = hero({ pengurus: nama.size, mitra: m.asosiasi.length, proyek: r.hitung.proyek }) + `<div class="tn-wrap">` + tentang({ pengurus: nama.size, individu: resmi?.rinci?.jenis?.individu, organisasi: resmi ? ["perusahaan", "organisasi", "koperasi"].reduce((n, k) => n + (resmi.rinci?.jenis?.[k] || 0), 0) : null, wilayah: mwKini?.hitung?.berdiri, asosiasi: m.asosiasi.length }) + visiMisi() + (rm ? roadmap(rm) : "") + struktur(p) + faq(k) + `</div>`;
+  const wil = (mwKini?.wilayah || []).filter((w) => w.status === "berdiri");
+  pasangDir(p, wil, wil.length ? await muat("meti-wilayah").then((d) => d.provinsi || [], () => []) : []);
 } catch (e) {
   console.error("tentang", e);
   isi.innerHTML = `<p class="tn-wrap tn-galat jm-galat" role="alert">${esc(t("tn.galat"))}</p>`;

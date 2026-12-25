@@ -9,7 +9,7 @@ const GRAFIK = /\b(?:kolom|batang|dumbbell|garis|treemap|sebar|gantt)\(|<table\b
 const SUMBER = /sumberHtml|ikonSumber|\.sumber\b|sumber_url|rujukHtml|_sumber|[Ss]umber\(/;
 const TANGGAL = /tanggal|tgl|diperbarui|dibangun_pada|tahun|periode/i;
 /* data milik akun atau organisasi sendiri: tidak ada sumber luar yang bisa dikutip */
-const DATA_SENDIRI = new Set(["buat-event.js", "diikuti.js", "iuran_layar.js", "meti-wilayah-kelola.js", "portal.js", "portal_tim.js", "setor-dokumen.js"]);
+const DATA_SENDIRI = new Set(["arsip.js", "buat-event.js", "diikuti.js", "iuran_layar.js", "portal.js", "portal_tim.js", "setor-dokumen.js", "meti-wilayah-kelola.js", "wilayah_admin_data.js", "wilayah_admin_panel.js", "pengurus_jabatan.js", "sekretariat_umum.js"]);
 const SISA_BERKAS = ["akademi.js", "banding_hukum.js", "baru.js", "buku_ebt.js", "indeks-keyakinan.js", "info_hijau.js", "info_kerangka.js", "jr_ontologi.js", "kredit-foto.js", "pelacak_tabel.js", "rapor_janji.js", "sensus_org.js", "sistem_umum.js", "strategi_ui.js", "survei_agregat.js", "topik_jalan.js"];
 const SISA_SEKSI = { "banding.js": 1, "investasi.js": 1, "kiriman.js": 1, "model_keuangan.js": 4, "rekonsiliasi.js": 1 };
 

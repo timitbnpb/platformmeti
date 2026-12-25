@@ -85,7 +85,7 @@ async function gambar() {
   const h = hasilHtml();
   akar.innerHTML = exHtml({ id: "paEx1", ikon: "kalkulator", topik: t("pel.tab.plts"), judulHtml: esc(t("plts.ex.j")), subHtml: `${esc(t("plts.lead"))} ${hip()}${adaR1 ? "" : `<p class="jm-bantu" role="note"><span class="jm-pil jm-pil-warn">${esc(t("plts.r1.pil"))}</span> ${esc(t("plts.r1.belum", { gol: tdk.join(", ") }))}</p>`}`, aksiHtml: sum })
     + exHtml({ id: "paEx2", ikon: "grafik", topik: t("plts.ex.hasil"), judulHtml: esc(t("plts.ex.hasil.j")), subHtml: est(), isiHtml: `<div id="paHasil" aria-live="polite">${h.hasil}</div>` })
-    + exHtml({ id: "paEx3", ikon: "metode", topik: t("plts.cara"), judulHtml: esc(t("plts.cara")), subHtml: `${est()} ${hip()}`, isiHtml: `<div id="paCara">${h.cara}</div>` })
+    + exHtml({ jendela: true, id: "paEx3", ikon: "metode", subHtml: `${est()} ${hip()}`, isiHtml: `<div id="paCara">${h.cara}</div>` })
     + exHtml({ id: "paEx4", ikon: "daftar", topik: t("plts.asumsi"), judulHtml: esc(t("plts.asumsi.j")), subHtml: hip(), isiHtml: asumsiHtml() })
     + exHtml({ id: "paEx5", ikon: "regulasi", topik: t("plts.aturan"), judulHtml: esc(t("plts.aturan")), subHtml: `<span class="jm-pil jm-pil-est">${esc(t("plts.ringkasan"))}</span>`, isiHtml: aturanHtml(), kakiHtml: celah ? `<b>${esc(t("td.celah"))}</b><ul class="jm-pa-celah">${celah}</ul>` : "" });
   const hd = akar.querySelector("#paEx1 .jm-ex-hd");

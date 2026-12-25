@@ -1,4 +1,4 @@
-/* /lelang: pelacak lelang dan pengadaan EBT. Kerangka: kepala + ubin angka, lima tab ujung ke ujung (#tab), tiap tab dimuat malas dari lelang_<nama>.js.
+/* /lelang: pelacak lelang dan pengadaan EBT. Kerangka: kepala + ubin angka, enam tab ujung ke ujung (#tab), tiap tab dimuat malas dari lelang_<nama>.js.
    INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
@@ -8,8 +8,8 @@ import { ubinHtml, tampilGalat } from "/analisis.js";
 import { D, muat, baris, num, tanpaKabar } from "/lelang_umum.js";
 
 const $ = (id) => document.getElementById(id);
-const MOD = { putaran: "/lelang_putaran.js", pemenang: "/lelang_pemenang.js", harga: "/lelang_harga.js", linimasa: "/lelang_linimasa.js", dunia: "/lelang_dunia.js" };
-const IKON = { putaran: "daftar2", pemenang: "piala", harga: "tag", linimasa: "linimasa", dunia: "globe" };
+const MOD = { papan: "/lelang_papan.js", putaran: "/lelang_putaran.js", pemenang: "/lelang_pemenang.js", harga: "/lelang_harga.js", linimasa: "/lelang_linimasa.js", dunia: "/lelang_dunia.js" };
+const IKON = { papan: "kalender-bintang", putaran: "daftar2", pemenang: "piala", harga: "tag", linimasa: "linimasa", dunia: "globe" };
 const siap = new Map(); // tab -> janji muat; panggilan kedua menunggu yang pertama
 let nav = null;
 

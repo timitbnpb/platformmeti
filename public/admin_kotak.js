@@ -14,6 +14,7 @@ const JENIS = [
   ["gantisurel", "surel", "d1", "/admin?tab=akun"], ["pendaftaran", "orang", "d1", "/admin?tab=persetujuan"], ["lowongan", "kartu", "d1", "/kerja"], ["tulisan", "daftar", "d1", "/otorisasi#redaksi"],
   ["setoran", "unggah", "d1", "/admin?tab=setoran"], ["halaman", "gedung", "d1", "/admin?tab=halaman"], ["surat", "surel", "d1", "/admin?tab=surat"],
   ["diskusi", "diskusi", "d1", "/admin?tab=diskusi"], ["suara", "survei", "d1", "/admin?tab=suara"], ["saran", "kutip", "d1", "/admin?tab=saran"], ["eventusul", "tiket", "d1", "/admin?tab=eventusul"],
+  ["isian", "tabel", "d1", "/admin?tab=isian"], ["minat_sponsor", "sambung", "d1", "/admin?tab=sponsor"], ["kerja_sama", "sambung", "d1", "/admin?tab=mitra"],
   ["bayar_acara", "kartu", "d1", "/admin?tab=event"], ["pokja", "sambung", "d1", "/admin?tab=pokja"], ["sertifikat", "medali", "d1", "/admin?tab=sertifikat"],
   ["logo", "gambar", "data"], ["belum", "peringatan", "data"], ["pemasok", "perisai", "data"], ["psn", "tabel", "data"],
   ["kawasan", "direktori", "data"], ["dedup", "salin", "data"], ["tautan", "tautan", "data"],

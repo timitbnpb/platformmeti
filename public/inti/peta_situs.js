@@ -36,23 +36,23 @@ export const SITUS = [
   { k: "data", ikon: "analisis", sub: [
     { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"], ["/cerita", "putar"], ["/kalkulator-dampak", "suka"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
-    { k: "rujukan", hal: [["/pustaka", "buku"], ["/topik", "wisuda"], ["/sejarah", "jejak"], ["/setor-dokumen", "unggah"]] },
+    { k: "rujukan", hal: [["/pustaka", "buku"], ["/topik", "wisuda"], ["/sejarah", "jejak"], ["/setor-dokumen", "unggah"], ["/pustaka_kebijakan", "kajian", X]] },
     { k: "belajar", hal: [["/kenapa", "energi-baru"], ["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/panduan-proyek", "jam"], ["/alat", "tablet"], ["/alat-3d", "laptop"], ["/jenis-pembangkit", "pabrik"], ["/hitung", "tambah"]] },
   ] },
   { k: "kabar", ikon: "berita", sub: [
     { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/diskusi", "diskusi"], ["/siaran-pers-rinci", "siaran", X], ["/media", "kutip"], ["/media_baca", "kutip", X], ["/media_tulis", "ubah", X]] },
-    { k: "agenda", hal: [["/kalender", "kalender"], ["/event_detail", "kalender-bintang", X]] },
+    { k: "agenda", hal: [["/kalender", "kalender"], ["/event_detail", "kalender-bintang", X], ["/acara", "tiket"]] },
     { k: "dokumentasi", hal: [["/galeri", "kamera"], ["/video_detail", "video", X], ["/kredit-foto", "gambar", X]] },
   ] },
   { k: "meti", ikon: "perisai", sub: [
     { k: "profil", hal: [["/tentang", "info", { publik: 1 }], ["/roadmap", "tahun"]] },
-    { k: "organisasi", hal: [["/bidang", "piala", X], ["/produk-meti", "lencana"], ["/meti-wilayah", "lokasi"]] },
+    { k: "organisasi", hal: [["/bidang", "piala", X], ["/produk-meti", "lencana"], ["/meti-wilayah", "lokasi"], ["/program-kerja", "daftar"], ["/ad-art", "survei"], ["/isi-data", "ubah"], ["/berkas", "unduh"], ["/arsip", "salin"], ["/mitra", "bagikan"], ["/sponsor", "bintang", { publik: 1 }]] },
   ] },
   { k: "akun", ikon: "kunci", sub: [
     { k: "sesi", hal: [["/masuk", "masuk", { menu: 0, publik: 1 }], ["/daftar", "daftar", { menu: 0, publik: 1 }], ["/aktivasi", "kunci", { menu: 0, publik: 1 }], ["/ganti-sandi", "kunci", { menu: 0, publik: 1 }], ["/langganan", "surel", { menu: 0, publik: 1 }]] },
-    { k: "anggota", hal: [["/saya", "orang", X], ["/profil-saya", "orang", X], ["/diikuti", "lonceng", X], ["/kotak-masuk", "surel", X], ["/pemungutan-suara", "survei", X], ["/ruang-kerja", "koper", X], ["/pokja", "sambung", X], ["/direktori-anggota", "direktori", X], ["/saran", "kutip", X], ["/buat-event", "tiket", X], ["/kta", "kartu", X]] },
-    { k: "verifikasi", hal: [["/kta_v", "qr", { menu: 0, publik: 1 }], ["/sertifikat_v", "qr", { menu: 0, publik: 1 }]] },
-    { k: "internal", hal: [["/admin", "kunci", X], ["/otorisasi", "centang", X], ["/portal", "presentasi", X], ["/meti-wilayah-kelola", "ubah", X], ["/kelola-halaman", "ubah", X]] },
+    { k: "anggota", hal: [["/saya", "orang", X], ["/profil-saya", "orang", X], ["/diikuti", "lonceng", X], ["/kotak-masuk", "surel", X], ["/pemungutan-suara", "survei", X], ["/ruang-kerja", "koper", X], ["/pokja", "sambung", X], ["/direktori-anggota", "direktori", X], ["/saran", "kutip", X], ["/buat-event", "tiket", X], ["/kta", "kartu", X], ["/manfaat", "tag", X], ["/calon-pengurus", "piala", X]] },
+    { k: "verifikasi", hal: [["/kta_v", "qr", { menu: 0, publik: 1 }], ["/sertifikat_v", "qr", { menu: 0, publik: 1 }], ["/surat_v", "qr", { menu: 0, publik: 1 }]] },
+    { k: "internal", hal: [["/admin", "kunci", X], ["/otorisasi", "centang", X], ["/portal", "presentasi", X], ["/meti-wilayah-kelola", "ubah", X], ["/kelola-halaman", "ubah", X], ["/persuratan", "surel", X], ["/sekretariat", "koper", X]] },
     { k: "sistemhal", hal: [["/404", "tanya", { menu: 0, publik: 1 }], ["/offline", "info", X], ["/gangguan", "peringatan", X]] },
   ] },
 ];
@@ -60,7 +60,7 @@ export const SITUS = [
 export const kodeHal = (jalur) => jalur.slice(1) || "beranda";
 export const SEMUA = SITUS.flatMap((g) => g.sub.flatMap((s) => s.hal.map(([jalur, ikon, o = {}]) => ({ jalur, ikon, grup: g.k, sub: s.k, menu: o.menu !== 0, publik: !!o.publik }))));
 /* rute turunan yang cangkangnya berkas lain */
-const TURUNAN = [[/^\/event\/./, "/kalender"], [/^\/video\/./, "/galeri"], [/^\/siaran-pers\/./, "/siaran-pers"], [/^\/media\/tulis$/, "/media_tulis"], [/^\/media\/./, "/media_baca"], [/^\/bidang\/./, "/bidang"], [/^\/index\.html$/, "/"]];
+const TURUNAN = [[/^\/event\/./, "/kalender"], [/^\/pustaka\/kebijakan\/./, "/pustaka_kebijakan"], [/^\/video\/./, "/galeri"], [/^\/siaran-pers\/./, "/siaran-pers"], [/^\/media\/tulis$/, "/media_tulis"], [/^\/media\/./, "/media_baca"], [/^\/bidang\/./, "/bidang"], [/^\/acara\/./, "/acara"], [/^\/index\.html$/, "/"]];
 /** Rumah sebuah jalur: entri SEMUA, atau null. "/wilayah/35" dan "/program/x" ikut induknya. */
 export function rumah(jalur) {
   const t = TURUNAN.find(([re]) => re.test(jalur)), j = t ? t[1] : jalur;

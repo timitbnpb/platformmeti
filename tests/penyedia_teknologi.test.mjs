@@ -27,7 +27,7 @@ test('id unik, nama tidak ganda, kandidat tanpa organisasi_id', () => {
 test('kontak hanya surel kantor, tanpa pola nama pribadi', () => {
   assert.deepEqual(kontakKantor({ surel: ['budi.santoso@x.co.id', 'info@x.co.id'] }), { surel: ['info@x.co.id'] });
   assert.equal(kontakKantor({ surel: ['budi@x.co.id'] }), null);
-  for (const b of d.baris) for (const e of b.kontak_kantor?.surel || []) assert.match(e.split('@')[0], /^(info|sales|contact|cs|hello|halo|admin|marketing|corporate|corcom|media|ir|support|office|sekretariat|humas|customer|enquiry|inquiry|hrd|recruitment|procurement|cso|csr)/i);
+  for (const b of d.baris) for (const e of b.kontak_kantor?.surel || []) assert.match(e.split('@')[0], /^(info|sales|contact|cs|hello|halo|admin|marketing|corporate|corcom|media|ir|support|office|sekretariat|humas|customer|enquiry|inquiry|hrd|recruitment|procurement|cso|csr|corsec|corpsec|press)/i);
 });
 test('kuat memilih bukti terkuat, media di antara kata-pihak dan sedang', () => {
   assert.equal(kuat('media', 'resmi'), 'resmi');

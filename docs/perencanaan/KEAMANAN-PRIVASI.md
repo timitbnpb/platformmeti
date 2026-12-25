@@ -90,6 +90,32 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Kelompok kerja: daftar terbuka bagi akun masuk dan boleh minta bergabung; isi ruang hanya anggota aktif pokja dan admin; notulen ditulis ketua atau sekretaris pokja dan disahkan ketua {pokja} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Ruang kerja (tugas, KPI, pendataan): pengelola (PG, AD, SA) mengatur; lainnya hanya tugas dan KPI miliknya serta mengisi pendataan terbuka; PG, KR, AD, SA memeriksa capaian dan isian; tidak boleh memutus milik sendiri {ruang_kerja} | - | T daftar | T | T daftar | T daftar | T | T |
 | Dokumen setoran: mengirim dan menarik milik sendiri; yang disetujui terbaca akun masuk (berbagi METI hanya PG, AD, SA); admin memutus, bukan setorannya sendiri {setoran} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Isian data berskema: mengirim dan menarik usulan milik sendiri selagi menunggu; yang terbit terbaca lewat data yang digabung; admin memutus dan boleh menerbitkan isiannya sendiri, dengan jejak {isian} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Acara, paket, dan logo sponsor: selain admin hanya yang terbit {sponsor} | B | B | B | B | B | T | T |
+| Minat sponsor (nama, surel, telepon): dikirim tamu tanpa hak baca; dibaca dan ditindaklanjuti admin {sponsor_minat} | - | - | - | - | - | T | T |
+| Iklan (gambar, tautan, letak, masa tayang): selain admin hanya iklan aktif, tanpa tautan tujuan; angka tayang dan klik agregat hanya admin {iklan} | - | B | B | B | B | T | T |
+| Jumlah dibaca artikel: akun masuk mencatat satu pembacaan per artikel per hari lewat sidik bergaram harian (tanpa akun, IP, atau perangkat tersimpan) dan membaca angka terkumpul {baca_artikel} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
+| Register surat keluar dan masuk, berkas, templat, arsip, muat surat lama: admin dan super; pengurus hanya membaca dokumen berakses pengurus yang bukan Rahasia {surat} | - | - | B | - | - | T | T |
+| Disposisi surat: pengurus hanya yang ditujukan kepadanya, beserta surat masuk dan berkasnya termasuk yang Rahasia {surat_disposisi} | - | - | T daftar | - | - | T | T |
+| Profil unit organisasi (selain admin hanya yang terbit) dan pimpinan unit yang ditunjuk admin {unit} | - | B | B | B | B | T | T |
+| Program kerja unit tanpa anggaran: menulis hanya admin atau pimpinan unit itu, pengesahan hanya admin; usulan, bukti, dan riwayat tidak untuk akun biasa {proker} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| AD/ART: akun biasa hanya versi berlaku; versi draf atau lama dan catatan pasal untuk pengurus dan admin {adart} | - | B | B | B | B | T | T |
+| Kewajiban organisasi (Munas, rapat, laporan) {kewajiban} | - | - | B | - | - | T | T |
+| Kalender gabungan: baca saja, tiap sumber disaring menurut aksesnya {kalender_gabungan} | - | B | B | B | B | B | B |
+| Basis anggota di D1 (kontak): dibaca dan disunting admin; akun lain hanya nama dan instansi saat mengklaim kartu dan baris miliknya {anggota_basis} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Calon anggota dan tautan lengkapi data: admin; pemegang tautan hanya membaca isian miliknya lewat fungsi khusus tanpa sesi {anggota_calon} | - | - | - | - | - | T | T |
+| Angka resmi anggota: semua yang masuk membaca; admin menayangkan hasil hitungan server {anggota_angka} | - | B | B | B | B | T | T |
+| Tagihan iuran, bukti, dan teguran: akun hanya miliknya; admin membuat dan memutus; penegakan hak suara hanya super {iuran_tagihan} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Manfaat dan mitra diskon: akun masuk membaca yang terbit; admin mengelola {manfaat_mitra} | - | B | B | B | B | T | T |
+| Peran dan keahlian anggota: akun mengatur miliknya; akun lain hanya melihat yang memilih tampil, tanpa surel dan telepon {anggota_peran} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Calon pengurus dan SK: akun mengajukan, menarik, dan berkomitmen atas miliknya; admin memutus {calon_pengurus} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Arsip dokumen: selain admin hanya yang aktif sesuai tingkat akses (semua, pengurus, terbatas); judul di luar hak tidak ikut daftar, cari, atau hitungan {arsip} | - | B | B | B | B | T | T |
+| Permintaan berkas resmi yang belum tersedia: akun mengirim; admin membaca dan memutus {arsip_minta} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Naskah kebijakan, kajian, dan kertas kerja: selain admin hanya yang aktif dan izin penulisnya tercatat diberikan; jalur berkas dan catatan izin hanya admin {naskah_kebijakan} | - | B | B | B | B | T | T |
+| Kliping media berupa tautan: selain admin hanya yang tayang {kliping} | - | B | B | B | B | T | T |
+| Mitra dan hubungannya: selain admin hanya mitra terbit dengan hubungan yang terbukti atau disahkan; penjajakan yang belum diumumkan hanya pengurus dan admin {mitra} | - | B | B | B | B | T | T |
+| Permintaan kerja sama masuk: akun mengirim; admin membaca, menunjuk penanggung jawab, dan mengatur batas jawab {mitra_masuk} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Album foto acara: selain admin hanya foto berizin tayang di album aktif {galeri} | - | B | B | B | B | T | T |
 | Halaman organisasi dan METI Wilayah: versi terbit terbaca akun masuk; draf hanya pengelola organisasi atau akun tertaut provinsi; admin menyetujui, menolak, mencabut, bukan kirimannya sendiri {halaman_lembaga} | - | T daftar | T daftar | T daftar | T daftar | T tinjau | T tinjau |
 | Diskusi: membaca, berkomentar, menyukai, melapor; menyunting miliknya 15 menit dan menghapus miliknya; moderasi oleh admin {diskusi} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Pengumuman: dibaca akun masuk sesuai sasaran perannya; dibuat dan dicabut admin {pengumuman} | - | B | B | B | B | T | T |
@@ -102,6 +128,9 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Pengajuan ganti surel; akun hanya miliknya, antrean dan putusan hanya admin dan super, admin tidak melihat milik super; gugur saat kredensial direset atau akun dinonaktifkan {ganti_surel} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Riwayat masuk per akun (90 hari, IP hanya 8 hex dari hash); akun super hanya super {riwayat_masuk} | - | - | - | - | - | B | B |
 | Pemberitahuan (lonceng): hasil fungsi, isinya menurut peran dan baris milik sendiri {pemberitahuan} | - | B | B | B | B | B | B |
+| Ruang acara (0084): dibuat admin; panitia menurut haknya (kelola, lihat); akun lain melihat menurut akses ruang atau undangannya, ruang rancangan tertutup; tautan rapat hanya untuk yang terdaftar; daftar tamu hanya panitia; risalah disahkan akun yang ditunjuk {acara_ruang} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Sponsor, booth, kewajiban, dan nilai uang ruang acara: hanya admin dan panitia ber-hak keuangan; minat dari /sponsor hanya admin {acara_sponsor} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Pengingat acara: pilihan saluran, nomor WhatsApp, dan tautan kalender pribadi milik sendiri (token hanya disimpan hash) {pengingat} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 
 Penjelasan dan aturan sel:
 
@@ -115,11 +144,16 @@ Penjelasan dan aturan sel:
 8. **Jejak.** Tidak ada peran yang menulis jejak lewat rute; hanya `hak.js` yang menulisnya otomatis pada tiap tulis D1 (JM-B07). Jejak tidak bisa diubah atau dihapus oleh siapa pun dari aplikasi.
 9. **Daftar tolak** memuat nama sensitif (§3.5), jadi hanya SA yang bisa membaca; perubahan lewat unggah R2 oleh pemilik dan diuji pipeline.
 10. **Putusan klaim/ajuan lembaga (`org_klaim`, `org_ajuan`, `wilayah_ajuan`, `orang_klaim`).** Pemutus tidak boleh pemilik (`akun_id`) baris itu untuk aksi `setuju`, termasuk SA; `tolak` oleh pemilik tetap boleh. Dua kunci: pengaju dan penyetuju selalu dua akun berbeda.
+    Pengecualian (E-57): `wilayah_ajuan` selain SK dan halaman provinsi diterbitkan langsung oleh admin wilayah untuk provinsinya sendiri; SK tetap dua kunci. Wewenang admin wilayah atas antrean pusat selalu lewat `lingkupWilayah` dan dibatasi provinsinya (`ADMIN-WILAYAH.md`).
 11. **Peran tanpa akun terdaftar** (peran tak dikenal, akun nonaktif, sesi kedaluwarsa) diperlakukan sebagai PB.
 
 12. **Kelola akun orang lain.** Sandi sementara, tautan aktivasi, ganti surel, mematikan dua langkah, dan status akun: admin hanya untuk akun di bawah admin; akun admin dan super hanya oleh super; tak seorang pun untuk akunnya sendiri. Admin juga tidak mengubah peran admin lain. Sandi sementara berlaku 72 jam, wajib diganti, tampil sekali, hanya hash disimpan. Alasan wajib dan tercatat di jejak. Ganti surel mencabut sesi, tautan aktivasi, dan tautan Google.
 13. **Ganti surel sendiri** hanya lewat pengajuan (sandi sekarang wajib, satu aktif per akun, maks 5 per 30 hari) yang diputus admin menurut aturan 12.
 14. **Riwayat masuk** per akun (90 hari, IP hanya 8 hex dari hash harian): admin dan super; akun super hanya super. Jejak akun dan pengajuan surel milik super juga tidak tampak bagi admin. **Pemberitahuan**: tiap akun masuk, isinya menurut peran dan baris miliknya.
+
+15. **Penilaian acara (E-69).** Penilai hanya melihat lembarnya sendiri. Admin acara dan panitia pengelola melihat kemajuan tiap penilai tanpa nilainya; skor gabungan baru keluar sesudah semua lembar selesai. Akun lain mendapat 404.
+16. **Temu proyek dan pemodal (E-69).** Baris hanya terlihat admin acara, panitia pengelola, dan kedua pihak baris itu. Pihak tidak menerima surel atau id akun pihak lain. Tidak ada daftar publik.
+17. **Kotak aman (E-70).** Pemilik mengatur berkasnya sendiri. Admin hanya bisa membuka dengan masuk dua langkah dan alasan tertulis; tiap buka tercatat dan terlihat pemilik. Catatan akses tidak bisa diubah atau dihapus.
 
 **Tiap baris = satu uji "peran salah DITOLAK" di RU.** Uji dibangkitkan dari satu objek `MATRIKS` di `src/hak.js` yang sama dengan tabel ini: untuk tiap (jenis data, peran, aksi) yang bernilai `-` atau di luar kualifikasi, uji membuktikan ditolak (HTTP 401 untuk PB di rute terkunci, 403 untuk peran lain); untuk yang bernilai B atau T, uji membuktikan diizinkan dan, untuk WL, bahwa baris provinsi lain ditolak. Perubahan `MATRIKS` tanpa perubahan tabel ini membuat `tests/hak.test.mjs` merah (gerbang `gerbang-matriks-sinkron` membandingkan keduanya).
 
@@ -149,8 +183,9 @@ Dokumen ini bukan nasihat hukum. Tinjauan penasihat hukum METI wajib sebelum ril
 | Kontak | surel dan telepon kantor atau peran | Pengurus (WL per provinsi) |
 | Data akun | surel akun, nama, peran, cakupan, status, hash sandi | Admin dan pemilik akun |
 | Data operasional | hash IP, jejak, riwayat dengan METI | Admin, Pengurus |
+| Berkas identitas di kotak aman (E-70) | KTP, NPWP, atau buku rekening yang diunggah pemiliknya sendiri untuk satu keperluan; disimpan terenkripsi, isinya tidak diurai atau disalin ke kolom | Pemilik; admin dengan dua langkah dan alasan |
 
-Dilarang diproses sama sekali: agama, status perkawinan, tanggal lahir dan usia, alamat rumah, NIK, data biometrik (termasuk foto wajah sebagai biometrik), data kesehatan atau keuangan pribadi, data anak (UU 27/2022 Pasal 4 dan 27). Foto orang tidak disimpan (avatar inisial, bawaan); logo hanya milik entitas (KP C-15).
+Dilarang diproses sama sekali: agama, status perkawinan, tanggal lahir dan usia, alamat rumah, NIK, data biometrik (termasuk foto wajah sebagai biometrik), data kesehatan atau keuangan pribadi, data anak (UU 27/2022 Pasal 4 dan 27). Pengecualian satu-satunya: berkas di kotak aman (E-70), yang tidak pernah dibaca mesin. Foto orang tidak disimpan (avatar inisial, bawaan); logo hanya milik entitas (KP C-15).
 
 ### 3.2 Dasar pemrosesan dan persetujuan tampil
 
@@ -187,6 +222,7 @@ Penghapusan bersifat keras: baris D1, kolom turunan, berkas R2 (logo atau dokume
 | Penghitung batas laju | jendela 15 menit, dibersihkan cron yang sama |
 | Tautan aktivasi | 72 jam atau sekali pakai |
 | Jejak admin | 2 tahun (bawaan), hash IP tidak lebih lama dari sesinya |
+| Berkas kotak aman | dipilih pemilik, paling lama 90 hari, lalu berkasnya dihapus oleh jadwal harian; catatan aksesnya tetap |
 | Riwayat dengan METI | selama relasi, ditambah 2 tahun |
 | Bukti agenda METI (notulensi, foto) | selama arsip kegiatan METI disimpan; foto dihapus atas permintaan orang yang tampak di dalamnya |
 
@@ -324,6 +360,7 @@ Aturan:
 | Repo publik | Tidak ada rahasia, data pribadi, daftar tolak, atau berkas data mentah di repo. `.gitignore` memuat `.dev.vars`, `.wrangler/`, `*.sqlite`, `data/pribadi/`, `daftar-tolak.json`, `*.env` |
 | Id Cloudflare | `wrangler.jsonc` di repo berisi id kosong (JM-A02); id nyata D1, R2, dan Worker diisi pemilik di salinan lokal atau di secret CI (JM-A03); tidak pernah di-commit |
 | Rahasia Worker | Diatur lewat `wrangler secret put`: `OPENALEX_KEY`, kunci penyedia surel bila C-08 dijawab, dan token layanan impor bila dipakai (§2.9). Tidak di frontend, tidak di git |
+| Kunci kotak aman | `KOTAK_RAHASIA`, paling sedikit 32 karakter acak, dipasang pemilik lewat `wrangler secret put`. Bila kosong fiturnya mati; bila diganti, berkas yang sudah tersimpan tidak bisa dibuka lagi |
 | Lokal | `.dev.vars` tidak dilacak git; `.dev.vars.example` hanya berisi nama kunci tanpa nilai |
 | CI | Rahasia Actions: `CLOUDFLARE_API_TOKEN` (cakupan minimal: D1, R2, Workers di satu akun), `CLOUDFLARE_ACCOUNT_ID`, `OPENALEX_KEY`; tidak dicetak ke log |
 | Kunci bocor | Kunci apa pun yang pernah ter-commit diputar ulang (bukan sekadar dihapus dari pohon) |

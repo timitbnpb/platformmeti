@@ -4,7 +4,7 @@ dialog.pz-dlg::backdrop{background:rgb(11 23 38/.55)}
 .pz-dh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
 .pz-dh h2{margin:0;font-size:var(--t-h3);color:var(--head)}
 .pz-dr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:16px}
-.pz-dr .jm-pil{display:inline-flex;align-items:center;gap:6px}
+
 .pz-komp{display:inline-flex;align-items:center;gap:8px;color:var(--ink)}
 .pz-tabel td{vertical-align:top}
 .pz-daftar{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:6px}
