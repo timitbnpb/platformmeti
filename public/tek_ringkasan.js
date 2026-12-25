@@ -264,7 +264,7 @@ export async function mulai(el) {
   el.innerHTML = hantuHtml(6);
   const ambil = (n) => muat(n).catch(() => null);
   [PEL, RUPTL, PROY, RANTAI, TKDN, REG, ORG, BER, FOTO, WKP, ATAP] = await Promise.all(
-    ["peluang", "ruptl", "proyek", C.rantai ? "rantai_plts" : null, C.tkdn ? "tkdn" : null, "regulasi", "organisasi", "berita", "berita_foto", C.wkp ? "wkp" : null, C.atap ? "plts_atap" : null].map((n) => (n ? ambil(n) : null)),
+    ["peluang", "ruptl", "proyek", C.rantai ? "rantai_plts" : null, C.tkdn ? "tkdn" : null, "regulasi", "organisasi_ringkas", "berita", "berita_foto", C.wkp ? "wkp" : null, C.atap ? "plts_atap" : null].map((n) => (n ? ambil(n) : null)),
   );
   const terpadu = await ambil("proyek_terpadu"); if (PROY && terpadu) PROY = { ...PROY, baris: barisRinci(terpadu, PROY) };   // daftar yang sama dengan /proyek dan hub
   if (!PEL && !PROY && !REG && !BER) { el.replaceChildren(); tampilGalat(el, () => location.reload()); return; }

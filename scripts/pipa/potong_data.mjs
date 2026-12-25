@@ -2,7 +2,7 @@
 // Potongan data untuk layar: berkas besar tidak lagi diunduh utuh. Murni dan deterministik (masukan sama = keluaran sama byte demi byte).
 //   public/data/istilah.json            -> istilah/indeks.json (nama, alias, kategori) + istilah/p-<n>.json (arti, sumber, terkait; PER butir per potongan)
 //   public/data/organisasi.json         -> organisasi_nama.json ([id, nama, ...nama lain dan singkatan]) untuk layar yang hanya butuh nama dan tautan
-//   public/data/organisasi.json         -> organisasi_ringkas.json (id, nama, nama lain, singkatan, logo, label kategori) untuk sel organisasi di halaman topik
+//   public/data/organisasi.json         -> organisasi_ringkas.json (id, nama, nama lain, singkatan, logo, kategori, kepakaran, peran rantai, negara) untuk sel organisasi di halaman topik dan tab ringkasan modul energi
 //   public/data/kembaran/objek-inti.json  -> kembaran/inti/dasar.json (op, sis, prov, pb, gi) + kembaran/inti/jl.json
 //   public/data/kembaran/objek-fakta.json -> kembaran/fakta/<ember>.json (lihat emberFakta)
 // Berkas utuh tetap sumber kebenaran pipa dan uji; potongan adalah turunannya. tests/potong-data.test.mjs menagih keduanya sama.
@@ -31,7 +31,8 @@ export function potongIstilah(d) {
 export const potongNama = (d) => ({ 'organisasi_nama.json': { baris: d.baris.map((o) => [o.id, o.nama, ...(o.nama_lain || []), ...(o.singkatan ? [o.singkatan] : [])]) } });
 
 // Hanya bidang yang dibaca layar: logo (logoHtml), label kategori dan nama lain (topik_wujud). Bidang kosong tidak ditulis.
-export const potongRingkas = (d) => ({ 'organisasi_ringkas.json': { baris: d.baris.map(({ id, nama, nama_lain, singkatan, logo, kategori }) => ({ id, nama, ...(nama_lain?.length ? { nama_lain } : {}), ...(singkatan ? { singkatan } : {}), ...(logo ? { logo } : {}), ...(kategori?.label ? { kategori: { label: kategori.label } } : {}) })) } });
+export const potongRingkas = (d) => ({ 'organisasi_ringkas.json': { ...(d.dibangun_pada ? { dibangun_pada: d.dibangun_pada } : {}), baris: d.baris.map(({ id, nama, nama_lain, singkatan, logo, kategori, kepakaran, peran_rantai, internasional }) => ({ id, nama, ...(nama_lain?.length ? { nama_lain } : {}), ...(singkatan ? { singkatan } : {}), ...(logo ? { logo } : {}), ...(kategori?.label ? { kategori: { ...(kategori.kode ? { kode: kategori.kode } : {}), label: kategori.label } } : {}),
+  ...(kepakaran?.length ? { kepakaran } : {}), ...(peran_rantai?.length ? { peran_rantai } : {}), ...(internasional?.negara ? { internasional: { negara: internasional.negara } } : {}) })) } });
 
 export function potongKembaran(inti, f) {
   const { jl, ...dasar } = inti, o = { 'kembaran/inti/dasar.json': dasar, 'kembaran/inti/jl.json': { jl } };
