@@ -323,7 +323,7 @@ async function isiMetiWilayah(p) {
 let RAPOR = null, raporTerpasang = false;
 export async function profilProvinsi(p, data, $) {
   ringkasPonsel({ per: 5, daftar: ".jm-wp-orgs" });
-  const K = kartu({ seksi, sumberDari, namaBersih, peringkat, UKUR, fmt, satuan, kos, juta, hlHtml, aksiHtml });
+  const K = kartu({ seksi, sumberDari, namaBersih, peringkat, UKUR, fmt, satuan, kos: kosHtml, juta, hlHtml, aksiHtml });
   document.title = t("wl.profil_title", { nama: p.nama }); TGL = data.dibangun_pada; DATA = data;
   try { const pl = await muatData("peluang.json"); PELTGL = pl.meta.diperbarui; PEL = new Map(pl.baris.map((b) => [b.kode, b])); } catch (e) { /* tanpa RUEN: tabel potensi memakai panas bumi saja */ }
   try { for (const r of (await muatData("regulasi.json")).baris) REG.set(r.id, r); } catch (e) { /* tautan sumber saja */ }
