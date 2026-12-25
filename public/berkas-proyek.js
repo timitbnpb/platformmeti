@@ -5,6 +5,7 @@ import { t, angka, bahasa, bahasaData, tanggal } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, ikon, nanti, galatHtml, hantuHtml, rupiah } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
+import { kabar } from "/inti/aksi_ex.js";
 import { batang } from "/grafik.js";
 import { buatD, nilaiAwal, jalankan, kepekaan, keAlamat } from "/hitung/nalar.js";
 
@@ -125,16 +126,18 @@ function dariHash() {
 /** Cetak: kelima tab digambar berurutan, sumber dibuka, lalu tampilan semula dikembalikan. */
 async function cetak(tombol) {
   tombol.disabled = true;
-  const w = document.getElementById("bpTab"), b = await ambil(`/data/berkas_proyek/${kini}.json`);
-  const bagian = []; for (const [k] of TAB) bagian.push(await GAMBAR[k](b));
-  const semuaHtml = bagian.map((x) => x).join("");
-  w.innerHTML = semuaHtml;
-  for (const d of w.querySelectorAll("details")) d.open = true;
-  requestAnimationFrame(() => requestAnimationFrame(() => { print(); tombol.disabled = false; tab(); }));
+  try {
+    const w = document.getElementById("bpTab"), b = await ambil(`/data/berkas_proyek/${kini}.json`);
+    const bagian = []; for (const [k] of TAB) bagian.push(await GAMBAR[k](b));
+    const semuaHtml = bagian.map((x) => x).join("");
+    w.innerHTML = semuaHtml;
+    for (const d of w.querySelectorAll("details")) d.open = true;
+    requestAnimationFrame(() => requestAnimationFrame(() => { print(); tombol.disabled = false; tab(); }));
+  } catch (e) { console.error(e); tombol.disabled = false; kabar(t("galat.umum")); }
 }
 
 isi.addEventListener("click", (e) => {
-  if (e.target.closest('[data-aksi="ulang"]')) { nanti(berkas); return; }
+  if (e.target.closest('[data-aksi="ulang"]')) { if (DAFTAR.length) nanti(berkas); else location.reload(); return; }
   const c = e.target.closest("[data-cetak]"); if (c) { nanti(() => cetak(c)); return; }
   const v = e.target.closest("[data-tab]"), b = e.target.closest("[data-k]");
   if (v && v.dataset.tab !== tabKini) { tabKini = v.dataset.tab; for (const x of isi.querySelectorAll("[data-tab]")) x.setAttribute("aria-pressed", String(x === v)); simpanHash(); nanti(tab); }

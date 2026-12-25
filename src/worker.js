@@ -384,7 +384,7 @@ async function api(req, env, ctx, url) {
   if (gangguan && (url.pathname === "/api/saya" || (!API_PUBLIK.has(url.pathname) && !API_KTA_PUBLIK.test(url.pathname)))) return gagal("gangguan", 503, { ...PRIVAT, "retry-after": "30" });
   if (!akun && !API_PUBLIK.has(url.pathname) && !API_KTA_PUBLIK.test(url.pathname)) return gagal("belum_masuk", 401, PRIVAT);
   if (akun?.wajib_ganti && !BOLEH_WAJIB_GANTI.has(url.pathname)) return gagal("dilarang");
-  const res = await ada.fn(req, env, ctx, { params, sesi, akun });
+  const res = await ada.fn(req, env, ctx, { params, sesi, akun, gangguan });
   const r = new Response(res.body, res);
   // Semua respons API kini berautentikasi. "public, max-age=N" milik handler (dipakai Cache API Worker) keluar sebagai "private, max-age=N".
   const cc = (r.headers.get("cache-control") || "").match(/^(?:public|private), (max-age=\d+(?:, immutable)?)$/);

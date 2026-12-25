@@ -71,6 +71,15 @@ test("D1 hidup: kuki jaga tidak memberi apa pun; akun nonaktif atau sesi dicabut
   assert.ok(UMUR_JAGA <= 7200);
 });
 
+test("D1 mati: Keluar tetap membuang kuki sesi, dan tanpa sesi halaman tidak bisa dibuka lagi", async () => {
+  const c = `sesi=${token}; ${jaga}`, e = mati();
+  const r = await worker.fetch(minta("/api/keluar", { metode: "POST", cookie: c, badan: {} }), e, ctx);
+  assert.equal(r.status, 200);
+  assert.match(r.headers.get("set-cookie"), /^sesi=;.*Max-Age=0/);
+  const lagi = await buka(e, "/proyek", jaga);
+  assert.equal(lagi.status, 302); assert.match(lagi.headers.get("location"), /masuk/);
+});
+
 test("halaman masuk dan status tetap menjawab saat D1 mati", async () => {
   const e = mati();
   assert.equal((await buka(e, "/masuk")).status, 200);

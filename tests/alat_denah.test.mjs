@@ -19,6 +19,10 @@ test("empat belas denah sesuai brief, teks antarmuka tiap jenis aliran ada di id
   for (const [j, w] of Object.entries(WARNA)) assert.ok(hex.includes(`${j}: "#${w.toString(16).padStart(6, "0")}"`), `legenda ${j} sama dengan warna adegan`);
 });
 
+test("klik di denah tidak naik ke penangan katalog (tanda langkah aktif tetap menyala)", () => {
+  assert.match(readFileSync(PUB + "alat-3d/denah.js", "utf8"), /e\.stopPropagation\(\)/);
+});
+
 test("denah dengan sorot tak dikenal ditolak", () => {
   const d = { id: "uji", simpul: [{ k: "a", bentuk: "meter", pos: [0, 0] }], alur: [], langkah: [{ sorot: "tidak-ada" }] };
   assert.throws(() => susun(THREE, buatBahan(THREE), d, {}), /sorot tak dikenal: tidak-ada/);

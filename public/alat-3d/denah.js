@@ -43,7 +43,7 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
 </div></section>
 <div class="alat-samping">
 <div class="jm-petak alat-info" id="kartu" aria-live="polite"><p>${esc(t("alat3d.d.pilih"))}</p></div>
-<section aria-labelledby="h-langkah"><h2 id="h-langkah">${esc(t("alat3d.d.langkah.judul"))}</h2><ol class="alat-cara">${denah.langkah.map((l, i) => `<li><button type="button" data-langkah="${i}" aria-pressed="false">${esc(tz(l.teks))}</button></li>`).join("")}</ol></section>
+<section aria-labelledby="h-langkah"><h2 id="h-langkah">${esc(t("alat3d.d.langkah.judul"))}</h2><ol class="alat-cara">${denah.langkah.map((l, i) => `<li><button type="button" data-langkah="${esc(i)}" aria-pressed="false">${esc(tz(l.teks))}</button></li>`).join("")}</ol></section>
 <section aria-labelledby="h-simpul"><h2 id="h-simpul">${esc(t("alat3d.d.daftar"))}</h2><ol class="alat-simpul">${denah.simpul.map((x) => `<li><button type="button" data-d="${esc(x.k)}" aria-pressed="false">${esc(namaSimpul(x))}</button></li>`).join("")}</ol></section>
 <section aria-labelledby="h-alur"><h2 id="h-alur">${esc(t("alat3d.d.alur"))}</h2><ul class="alat-alur">${denah.alur.map((a) => `<li>${titikHtml(a.jenis)}<span><b>${esc(tx(a.label))}</b> ${esc(t("alat3d.d.dari_ke", { dari: ujung(a.dari), ke: ujung(a.ke) }))}</span></li>`).join("")}</ul></section>
 </div></div>`;
@@ -104,6 +104,7 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
   akar.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
+    e.stopPropagation(); // alat-3d.js di #isi juga menangkap data-langkah dan menghapus aria-pressed
     const { main, d, pandang, terang, aliran, maju, otomatis: auto } = b.dataset, n = denah.langkah.length;
     if (main) putar(b);
     else if (b.dataset.langkah) { otomatis(false); keLangkah(+b.dataset.langkah); }

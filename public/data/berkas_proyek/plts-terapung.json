@@ -749,8 +749,8 @@
   "umur": 27
  },
  "sroi_ket": {
-  "id": "Contoh: waduk 1.000 ha di Jawa Barat, 5% tertutup panel. Emisi, biaya bangun, dan biaya operasi dari alat hitung PLTS terapung dengan isian yang sama. Penggantian inverter memakai contoh 8% biaya bangun pada tahun ke-12. Kerja 30 orang setahun penuh adalah contoh, ganti dengan daftar tenaga nyata. Rumah penerima, BBM, usaha, waktu, sakit, sampah, dan lahan diisi nol karena listrik masuk ke jaringan. Kerugian nelayan tidak terhitung di sini dan harus diukur sendiri.",
-  "en": "Example: a 1,000 ha reservoir in West Java with 5% covered by panels. Emissions, build cost and operating cost come from the floating solar calculator with the same inputs. Inverter replacement uses an example 8% of build cost in year 12. The 30 full-time-year jobs are an example; replace with the real workforce list. Households, fuel, businesses, time, illness, waste and land are zero because power goes to the grid. Fisher losses are not counted here and must be measured separately.",
-  "zh": "示例：西爪哇1000公顷水库，5%铺设组件。排放、建设和运营费用来自漂浮光伏计算器的同一组参数。逆变器更换按第12年建设费的8%举例。30个全年岗位为示例，应换成实际用工清单。因电力并入电网，受益户、燃油、企业、时间、疾病、垃圾和土地均填零。渔民损失未计入，须另行测量。"
+  "id": "Contoh: waduk 1.000 ha di Jawa Barat, 5% tertutup panel. Emisi, biaya bangun, dan biaya operasi dari alat hitung PLTS terapung dengan isian yang sama. Penggantian inverter memakai contoh 8% biaya bangun tiap 12 tahun (tahun ke-12 dan ke-24). Kerja 30 orang setahun penuh adalah contoh, ganti dengan daftar tenaga nyata. Rumah penerima, BBM, usaha, waktu, sakit, sampah, dan lahan diisi nol karena listrik masuk ke jaringan. Kerugian nelayan tidak terhitung di sini dan harus diukur sendiri.",
+  "en": "Example: a 1,000 ha reservoir in West Java with 5% covered by panels. Emissions, build cost and operating cost come from the floating solar calculator with the same inputs. Inverter replacement uses an example 8% of build cost every 12 years (years 12 and 24). The 30 full-time-year jobs are an example; replace with the real workforce list. Households, fuel, businesses, time, illness, waste and land are zero because power goes to the grid. Fisher losses are not counted here and must be measured separately.",
+  "zh": "示例：西爪哇1000公顷水库，5%铺设组件。排放、建设和运营费用来自漂浮光伏计算器的同一组参数。逆变器更换按每12年（第12年和第24年）建设费的8%举例。30个全年岗位为示例，应换成实际用工清单。因电力并入电网，受益户、燃油、企业、时间、疾病、垃圾和土地均填零。渔民损失未计入，须另行测量。"
  }
 }

@@ -504,7 +504,7 @@ main>:is(section,div,article)+:is(section,div,article){margin-top:max(24px,var(-
 .jj-kanvas{min-width:0;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
 .jj-svg{display:block;width:100%;height:auto;max-height:70vh}
 .jj-sisi{stroke:var(--line);stroke-width:1}.jj-sorot{stroke:var(--accent);stroke-width:2}
-.jj-n{cursor:pointer;outline:none}.jj-n circle{stroke:var(--paper);stroke-width:1.5}.jj-n text{font:600 var(--t-kecil) var(--font);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.jj-n{cursor:pointer;outline:none}.jj-n circle{stroke:var(--paper);stroke-width:1.5}.jj-nama{pointer-events:none}.jj-nama text{font:600 var(--t-kecil) var(--font);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
 .jj-n:focus-visible circle,.jj-on circle{stroke:var(--head);stroke-width:3}
 .jj-n-org circle{fill:var(--data1)}.jj-n-proyek circle{fill:var(--data2)}.jj-n-provinsi circle{fill:var(--data3)}.jj-n-pendana circle{fill:var(--data4)}.jj-n-regulasi circle{fill:var(--data5)}.jj-n-orang circle{fill:var(--warn)}
 .jj-jenis{display:flex;flex-wrap:wrap;gap:8px}

@@ -219,7 +219,7 @@ export function susun(THREE, b, d, model, teks = (o) => o.id, { labelAlur = true
     for (const [m, daftar] of per) g.add(b.gabung(daftar, m));
     const atas = new THREE.Box3().setFromObject(g).max.y;
     const nomor = label(THREE, String(i + 1), 0x0a5c47, 0.9);
-    if (nomor) { nomor.position.set(0, atas + 0.7, 0); g.add(nomor); }
+    if (nomor) { const [nx, ny] = x.nomor ?? [0, atas + 0.7]; nomor.position.set(nx, ny, 0); g.add(nomor); }
     g.position.set(x.pos[0], 0, x.pos[1]);
     bagian[x.k] = g; posisi[x.k] = [...x.pos, x.tinggi]; akar.add(g);
   });

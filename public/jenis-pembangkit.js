@@ -21,6 +21,7 @@ const sumberDari = (j) => [...j.angka.flatMap((a) => a.sumber), ...(j.nyata?.sum
 const kartuHtml = (j) => `<li><a class="jm-petak alat-butir" href="#${esc(j.id)}">${gambarHtml(j.id, "alat-butir-gbr", "", true)}<h3>${esc(tx(j.nama))}</h3><p>${esc(tx(j.ringkas))}</p>${pilHtml(j)}</a></li>`;
 const bandingHtml = (f) => `<details><summary>${esc(t("jp.banding"))}</summary><div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr>${["jp.k.jenis", "jp.k.pemakaian", "jp.k.cocok", "jp.k.unggul", "jp.k.kurang", "jp.k.angka"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${f.jenis.map((j) => `<tr><th scope="row"><a href="#${esc(j.id)}">${esc(tx(j.nama))}</a></th><td>${pilHtml(j)}</td><td>${esc(tx(j.cocok))}</td><td>${esc(tx(j.unggul[0]))}</td><td>${esc(tx(j.kurang[0]))}</td><td>${j.angka.length ? `${esc(tx(j.angka[0].label))}: ${esc(tx(j.angka[0].nilai))}${sbHtml(j.angka[0].sumber)}` : esc(t("jp.belum"))}</td></tr>`).join("")}</tbody></table></div></details>`;
 const keluargaHtml = (f) => `<section class="jp-keluarga" id="k-${esc(f.id)}" aria-labelledby="h-${esc(f.id)}"><h2 id="h-${esc(f.id)}" tabindex="-1">${esc(tx(f.nama))}</h2><p>${esc(tx(f.lead))}</p><ul class="alat-galeri">${f.jenis.map((j) => kartuHtml(j)).join("")}</ul>${bandingHtml(f)}</section>`;
+const DIAM = matchMedia("(prefers-reduced-motion: reduce)");
 function semua() {
   judul.textContent = t("jp.judul"); lead.textContent = t("jp.lead"); document.title = t("jp.title");
   const loncatHtml = `<div class="jp-loncat" role="group" aria-label="${esc(t("jp.keluarga"))}">${data.keluarga.map((f) => `<button type="button" class="jm-tbl" data-loncat="${esc(f.id)}">${ikon(f.ikon, 18)}<span>${esc(tx(f.nama))}</span></button>`).join("")}</div>`;
@@ -41,6 +42,7 @@ function satu() {
 <div class="alat-kontrol" id="kontrol" hidden>
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.sudut"))}">${["miring", "depan", "samping", "belakang"].map((s) => tombolHtml(s, "alat3d.sudut.", "sudut")).join("")}</div>
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.cahaya"))}">${["siang", "senja"].map((s) => tombolHtml(s, "alat3d.cahaya.", "cahaya")).join("")}</div>
+${f.id === "surya" || DIAM.matches ? "" : `<div class="alat-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="aliran" aria-pressed="true">${esc(t("alat3d.d.gerak"))}</button></div>`}
 ${f.id === "surya" ? `<label class="alat-urai"><span>${esc(t("alat3d.urai"))}</span><input type="range" id="urai" min="0" max="1" step="0.01" value="0"></label>` : ""}
 <p class="alat-petunjuk">${esc(t("alat3d.petunjuk"))}</p></div></section>`;
   const caraHtml = `<ol class="alat-cara">${j.langkah.map((l) => `<li><button type="button" data-sorot="${esc(l.sorot.join(" "))}" aria-pressed="false">${esc(tx(l.teks))}</button></li>`).join("")}</ol>`;
@@ -82,13 +84,13 @@ async function putar(tombol) {
     adegan.kanvas.setAttribute("aria-label", t("alat3d.kanvas", { nama: tx(j.nama) }));
     layar.classList.add("alat-hidup"); tombol.hidden = true; status.textContent = "";
     document.getElementById("kontrol").hidden = false;
-    adegan.sorot(terpilih);
+    adegan.sorot(terpilih); adegan.aliran(!DIAM.matches);
   } catch (e) { console.error(e); gagal(); }
 }
 /* gerak urai 300 ms, langsung bila pengguna meminta gerak dikurangi */
 function uraiKe(nilai) {
   cancelAnimationFrame(gerak);
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { uraiKini = nilai; adegan?.urai(nilai); return; }
+  if (DIAM.matches) { uraiKini = nilai; adegan?.urai(nilai); return; }
   const awal = uraiKini, mulai = performance.now();
   const langkah = (w) => { const p = Math.min(1, Math.max(0, (w - mulai) / 300)); uraiKini = awal + (nilai - awal) * p; adegan?.urai(uraiKini); if (p < 1) gerak = requestAnimationFrame(langkah); };
   gerak = requestAnimationFrame(langkah);
@@ -113,6 +115,7 @@ isi.addEventListener("click", (e) => {
   else if (b.dataset.loncat) keKeluarga(b.dataset.loncat);
   else if (b.dataset.sorot) tandai(b.dataset.sorot.split(" "), b);
   else if (b.dataset.sudut) adegan?.sudut(b.dataset.sudut);
+  else if (b.dataset.aksi === "aliran") { const nyala = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", String(nyala)); adegan?.aliran(nyala); }
   else if (b.dataset.cahaya) { adegan?.cahaya(b.dataset.cahaya); for (const x of isi.querySelectorAll("[data-cahaya]")) x.setAttribute("aria-pressed", String(x === b)); }
 });
 isi.addEventListener("input", (e) => { if (e.target.id === "urai") uraiKe(+e.target.value); });

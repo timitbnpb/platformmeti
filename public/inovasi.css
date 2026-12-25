@@ -13,7 +13,7 @@
 .inp-bidang{margin:0 0 36px;scroll-margin-top:calc(var(--top) + 16px)}
 .inp-bidang h2{margin:0 0 6px;color:var(--head)}
 .inp-bidang>p{max-width:75ch;margin:0 0 14px;color:var(--ink2)}
-.inp-petak{display:grid;gap:16px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.inp-petak{display:flex;flex-wrap:wrap;gap:16px}.inp-petak>*{flex:1 1 min(100%,300px);min-width:0}@media (max-width:1310px){.inp-petak:has(>:nth-child(4):last-child)>*{flex-basis:min(100%,max(300px,40%))}}
 .inp-pelaku{padding:20px;overflow-wrap:anywhere}
 .inp-pelaku :is(h3,h4,p){margin:0 0 6px}
 .inp-pelaku h3{font-size:var(--t-h3);color:var(--head)}

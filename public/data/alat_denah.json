@@ -192,7 +192,7 @@
    ],
    "gedung": [[6.5, -0.5, 10, 7]],
    "alur": [
-    {"dari": "jaringan", "ke": "trafo", "label_geser": [2.2, -2.4], "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}, "lewat": [[-9, -3], [-9, 0]]},
+    {"dari": "jaringan", "ke": "trafo", "label_geser": [-2.4, 0.4], "jenis": "listrik", "label": {"id": "Tegangan tinggi", "en": "High voltage"}, "lewat": [[-9, -3], [-9, 0]]},
     {"dari": "surya", "ke": "inverter", "jenis": "listrik", "label": {"id": "Listrik DC", "en": "DC power"}},
     {"dari": "inverter", "ke": "panel", "label_geser": [-1.6, 1.4], "jenis": "listrik", "label": {"id": "Listrik AC", "en": "AC power"}, "lewat": [[-3, 4], [-3, 0.8]]},
     {"dari": "trafo", "ke": "panel", "jenis": "listrik", "label": {"id": "Tegangan menengah", "en": "Medium voltage"}},
