@@ -40,13 +40,13 @@ function labelTabel(x) {
 /* ---------------------------------------- kamus jenis: [kunci ikon teknologi, EBT?, kelas warna] ---------------------------------------- */
 const E = (tek, k = tek) => [tek, true, "dd-c-" + k], F = (k) => ["", false, "dd-c-" + k];
 const KAM = {
-  batubara: F("f1"), pltu: F("f1"), pltu_mt: F("f1"), uap_batubara: F("f1"), minyak_bumi: F("f2"), pltd: F("f2"), diesel: F("f2"),
+  batubara: F("f1"), pltu: F("f1"), pltu_mt: F("f1"), uap_batubara: F("f1"), pltgb: F("f1"), minyak_bumi: F("f2"), pltd: F("f2"), diesel: F("f2"),
   gas_bumi: F("f3"), gas: F("f3"), pltg: F("f3"), pltg_gu: F("f3"), gas_uap: F("f4"), pltgu: F("f4"), pltmg: F("f5"), mesin_gas: F("f5"),
   hidro: E("hidro"), plta: E("hidro"), plta_ps: E("hidro", "hidro2"), plta_m: E("hidro"), pltm: E("hidro", "hidro2"), pltmh: E("hidro", "hidro3"), mini_hidro: E("hidro", "hidro2"), mikro_hidro: E("hidro", "hidro3"),
   panas_bumi: E("panas-bumi", "panas"), pltp: E("panas-bumi", "panas"), panas_bumi_langsung: E("panas-bumi", "panas2"),
   surya: E("surya"), plts: E("surya"), plts_bess: E("surya", "surya2"), pemanas_air_surya: E("surya", "surya2"), bayu: E("bayu"), pltb: E("bayu"),
   bioenergi: E("bioenergi"), biomassa_tradisional: E("bioenergi", "bio2"), biofuel: E("bioenergi", "bio3"), biogas: E("bioenergi", "bio3"), biomassa_industri: E("bioenergi"), biomassa: E("bioenergi"),
-  plt_bio: E("bioenergi"), pltbg: E("bioenergi", "bio3"), pltbm: E("bioenergi", "bio2"), pltgb: E("bioenergi", "bio3"),
+  plt_bio: E("bioenergi"), pltbg: E("bioenergi", "bio3"), pltbm: E("bioenergi", "bio2"),
   pltsa: E("biomassa-sampah", "sampah"), biomassa_sampah: E("biomassa-sampah", "sampah"), pltn: E("nuklir"), nuklir: E("nuklir"), bess: [E("penyimpanan")[0], null, "dd-c-penyimpanan"], penyimpanan: [E("penyimpanan")[0], null, "dd-c-penyimpanan"],
   pltal: E("laut"), ebt_lain: ["", true, "dd-c-x2"], plt_lain: ["", null, "dd-c-x"],
 };
