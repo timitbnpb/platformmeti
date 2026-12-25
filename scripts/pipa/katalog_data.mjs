@@ -16,7 +16,7 @@ const daftar = (s) => s.trim().split(/\s+/);
 export const TEMA = [
   { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir panas_bumi pltu transisi_pltu sampah_energi
     surya_modul plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten alat alat_denah arah teks_arah tren_dunia
-    teks_tren sota_teknologi energi_laut inovasi_terapan hibrida jenis_pembangkit`) },
+    teks_tren sota_teknologi inovasi_depan energi_laut inovasi_terapan hibrida jenis_pembangkit`) },
   { id: 'wilayah', ikon: 'peta', berkas: daftar(`wilayah asean asean_energi banding_provinsi emisi_provinsi kawasan kawasan_industri lokasi_hijau paket_pemda radar_kabupaten peta_lapisan potensi_atlas
     atlas dunia10 mitra_negara emisi_peringkat pasar_listrik sistem_pln statistik_pln kelistrikan keandalan jaringan_modul kinerja_pembangkit akses_energi
     air_energi desa_akses desa_energi desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan`) },
