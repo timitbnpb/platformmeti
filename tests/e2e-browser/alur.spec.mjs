@@ -40,6 +40,22 @@ test("2. masuk dengan akun uji lalu kembali ke tujuan", async ({ page }) => {
   expect(saya, "sesi sah setelah masuk").toBeTruthy();
 });
 
+// Skrip belum atau gagal dimuat (jaringan lambat): isian rahasia tidak boleh terkirim lewat alamat halaman.
+for (const [jalur, isian] of [["/masuk", "#sandi"], ["/aktivasi", "#baru"]])
+  test(`2b. ${jalur}: tanpa skrip, Enter, klik, dan kirim paksa tidak menaruh sandi di alamat`, async ({ page }) => {
+    await page.route(/\/masuk[^/]*\.js/, (r) => r.abort());
+    const alamat = [];
+    page.on("request", (r) => alamat.push(r.url()));
+    await page.goto(jalur);
+    await page.locator(isian).fill("rahasia-uji-12345");
+    await expect(page.locator("#kirim")).toBeDisabled();
+    await page.locator(isian).press("Enter");
+    await page.locator("#kirim").click({ force: true });
+    await page.evaluate(() => document.getElementById("form").submit()).catch(() => {});
+    await page.waitForLoadState();
+    expect([...alamat, page.url()].filter((u) => u.includes("rahasia-uji"))).toEqual([]);
+  });
+
 test("3. sandi salah menampilkan galat dan tidak masuk", async ({ page }) => {
   await page.goto("/masuk?ke=%2Fdirektori");
   await page.locator("#surel").fill(ANGGOTA);

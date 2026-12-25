@@ -27,7 +27,7 @@
       <div class="jm-form-judul"><h1 id="judul-selesai" data-i18n="aktivasi.sukses">Akun Anda aktif. Silakan masuk.</h1></div>
       <a class="jm-tbl jm-tbl-utama" href="/masuk" data-i18n="jm.masuk">Masuk</a>
     </div>
-    <form id="form" class="jm-form" novalidate>
+    <form id="form" class="jm-form" method="post" novalidate>
       <div class="jm-form-judul">
         <h1 id="judul" data-i18n="aktivasi.judul">Aktifkan akun</h1>
         <p data-i18n="aktivasi.sub">Buat sandi untuk akun Anda. Tautan ini hanya berlaku sekali.</p>
@@ -36,7 +36,7 @@
       <input type="text" name="username" autocomplete="username" tabindex="-1" aria-hidden="true" hidden>
       <div class="jm-medan jm-ambang jm-sandi"><input class="jm-isian" id="baru" name="baru" type="password" data-mata="1" autocomplete="new-password" placeholder=" " minlength="12" maxlength="128" required><label for="baru" data-i18n="sandi.baru">Sandi baru</label><span class="jm-bantu" data-i18n="sandi.aturan">12 sampai 128 karakter. Jangan sama dengan surel Anda.</span></div>
       <div class="jm-medan jm-ambang jm-sandi"><input class="jm-isian" id="ulang" name="ulang" type="password" data-mata="1" autocomplete="new-password" placeholder=" " required><label for="ulang" data-i18n="sandi.ulang">Ulangi sandi</label></div>
-      <button type="submit" class="jm-tbl jm-tbl-utama" id="kirim" data-i18n="aktivasi.kirim">Aktifkan akun</button>
+      <button type="submit" class="jm-tbl jm-tbl-utama" id="kirim" disabled data-i18n="aktivasi.kirim">Aktifkan akun</button>
     </form>
     </div>
     <footer class="jm-ig-kaki" id="kaki-akun"></footer>
