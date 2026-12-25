@@ -38,5 +38,25 @@
 "mt.c.firma": "No company from this country in our lists yet.",
 "mt.c.tidak": "None visible from the three measures above.",
 "mt.cara": "Projects are matched by main owner name (EST, incomplete list), excluding postponed and cancelled projects. Gaps are this site's own count (EST), not an official assessment. Checked {t}."
+},
+"zh": {
+"mt.topik": "能源伙伴国",
+"mt.judul": "{a}通报的能源融资承诺额最大：{v} 百万美元",
+"mt.sub": "向 IATI 报告的对印尼能源活动承诺额，百万美元，按报告年份加总。承诺不一定已拨付。",
+"mt.k.kerangka": "合作框架",
+"mt.k.dana": "融资",
+"mt.k.proyek": "在印尼的可再生能源项目",
+"mt.k.firma": "本站名单中的企业",
+"mt.k.celah": "缺口",
+"mt.iati": "{v} 百万美元，{n} 项活动，{a} 至 {b} 年（IATI）",
+"mt.cn": "能源贷款和投资 {v} 百万美元，{n} 条记录，{a} 至 {b} 年；其中 {e} 条标记为可再生能源",
+"mt.proyek": "{n} 个项目，{mw} MW",
+"mt.firma": "{n} 家企业",
+"mt.c.dana": "IATI 中尚无能源融资数据。",
+"mt.c.ebt": "记录的融资未涉及可再生能源。",
+"mt.c.proyek": "名单中没有主要业主可认定为该国的项目。",
+"mt.c.firma": "本站名单中尚无该国企业。",
+"mt.c.tidak": "从上述三项指标看未见缺口。",
+"mt.cara": "项目按主要业主名称匹配（EST，名单不完整），不含推迟和取消的项目。缺口是本站自行统计（EST），并非官方评估。核查日期 {t}。"
 }
 }

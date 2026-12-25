@@ -115,8 +115,8 @@ export async function pasangDanaDaftar(el, { namaOrg, namaProyek } = {}) {
   try { d = await api("/api/proyek-dana"); } catch (e) { el.replaceChildren(); return; }
   const baris = d.baris;
   // nama organisasi dan proyek hanya dimuat bila ada baris untuk ditampilkan (kedua berkas besar)
-  const peta = async (nama) => (baris.length ? fetch(`/data/${nama}.json`).then((r) => r.json()).then((o) => new Map(o.baris.map((x) => [x.id, x.nama]))).catch(() => new Map()) : new Map());
-  if (!namaOrg) { const m = await peta("organisasi"); namaOrg = (id) => m.get(id) || id; }
+  const peta = async (nama) => (baris.length ? fetch(`/data/${nama.replace(/(\?|$)/, ".json$1")}`).then((r) => r.json()).then((o) => new Map(o.baris.map((x) => [x.id, x.nama]))).catch(() => new Map()) : new Map());
+  if (!namaOrg) { const m = await peta("organisasi?ringkas"); namaOrg = (id) => m.get(id) || id; }
   if (!namaProyek) { const m = await peta("proyek"); namaProyek = (id) => m.get(id) || id; }
   const gambar = () => { el.innerHTML = exHtml({ id: "kr-dana-semua", ikon: "kartu", topik: t("kr.dana.ey"), judulHtml: esc(t("kr.dana.semua.j", { n: angka(baris.length) })), subHtml: esc(t("kr.dana.semua.sub")),
     isiHtml: `<p class="kr-catatan kr-penafian">${ikon("peringatan", 16)}<span>${esc(t("kr.dana.penafian"))}</span></p>` + (baris.length

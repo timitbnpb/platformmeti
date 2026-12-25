@@ -24,6 +24,7 @@ export default defineConfig({
     { name: "anggaran", testMatch: "anggaran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "pwa", testMatch: "pwa.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "peta-startup", testMatch: "peta_startup.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "ukuran", testMatch: "ukuran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "totp", testMatch: "totp.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
   ],
 });

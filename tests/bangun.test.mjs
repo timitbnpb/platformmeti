@@ -1,10 +1,12 @@
 // Langkah terbit (scripts/mesin/bangun.mjs): bentuk, keutuhan rujukan, dan BATAS UKURAN. Batas hanya boleh turun.
 import { test, before, after } from "node:test";
+import { runInNewContext } from "node:vm";
 import assert from "node:assert/strict";
 import { mkdtempSync, rmSync, readFileSync, existsSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { bangun, HAL_ANALISIS, kunciDipakai } from "../scripts/mesin/bangun.mjs";
+import { gzipSync } from "node:zlib";
+import { bangun, HAL_ANALISIS, KOLOM_BERAT, KOLOM_BERAT_REGULASI, kunciDipakai } from "../scripts/mesin/bangun.mjs";
 
 const BATAS = { jsKB: 600, kamusKB: 170, medianJsKB: 200, medianKamusKB: 50, cssKB: 420 };
 let dir, h;
@@ -71,4 +73,45 @@ test("halaman yang menanam kartu Ruang Analisis terdaftar di HAL_ANALISIS, supay
   const pub = new URL("../public/", import.meta.url), KE = { "o.js": "/o", "p.js": "/p", "data.js": "/data", "pengetahuan.js": "/pengetahuan", "ruang-analisis.js": "/ruang-analisis", "wilayah_profil.js": "/wilayah" };
   const pakai = readdirSync(pub).filter((f) => f.endsWith(".js") && /tanamAnalisis|\/inti\/analisis_kartu\.js|["']\/analisis\/(?!alat\.js|kartu\.css)/.test(readFileSync(new URL(f, pub), "utf8")));
   for (const f of pakai) assert.ok(HAL_ANALISIS.has(KE[f]), f);
+});
+
+test("organisasi.ringkas.json: baris sama, kolom berat hilang, di bawah 80 KB gzip", () => {
+  const baca = (f) => JSON.parse(readFileSync(join(dir, "data", f), "utf8")), utuh = baca("organisasi.json"), r = baca("organisasi.ringkas.json");
+  assert.deepEqual(r.baris.map((o) => o.id), utuh.baris.map((o) => o.id));
+  assert.deepEqual(r.baris.flatMap((o) => Object.keys(o).filter((k) => KOLOM_BERAT.includes(k))), []);
+  assert.ok(gzipSync(JSON.stringify(r)).length < 80 * 1024);
+});
+
+/* Modul yang meminta ?ringkas, dengan kolom yang dibaca dari baris organisasi. Modul baru wajib diperiksa dulu (beserta modul yang menerima barisnya) lalu dicatat di sini. Modul topik memakai organisasi_ringkas.json (potong_data.mjs). */
+const RINGKAS = {
+  "kiriman.js beranda.js diikuti.js portal.js berita.js siaran-pers-rinci.js video_detail.js": "id, nama, singkatan, proyek_ids",
+  "rapor.js bidang.js": "id, nama, logo, jumlah",
+  "sektor.js saya.js hitung/mesin.js": "kategori, kepakaran, peran_rantai, lokasi, situs, proyek_ids, logo",
+  "pelacak.js proyek.js": "nama, nama_lain, logo, kategori, kepakaran, peran_rantai, internasional",
+  "inti/tautan.js": "indeks nama: nama, singkatan, nama_lain, logo, kategori (graf hubungan tetap utuh karena membaca pengurus)",
+};
+test("hanya modul yang sudah diperiksa yang meminta ?ringkas, dan barisnya tidak dibaca kolom beratnya", () => {
+  const pub = new URL("../public/", import.meta.url), baca = (f) => readFileSync(new URL(f, pub), "utf8");
+  const peminta = readdirSync(pub, { recursive: true }).filter((f) => /\.js$/.test(f) && !/^(vendor|data)\//.test(f) && f !== "tema.js" && /\?ringkas/.test(baca(f)));
+  const daftar = Object.keys(RINGKAS).flatMap((k) => k.split(" "));
+  assert.deepEqual(peminta.sort(), daftar.sort());
+  const berat = new RegExp(`\\b(o|org|orgs)\\??\\.(${KOLOM_BERAT.join("|")})\\b`);
+  for (const f of daftar) if (f !== "inti/tautan.js") assert.doesNotMatch(baca(f), berat, f);
+});
+
+test("regulasi.ringkas.json: baris sama, kolom berat hilang, dan hanya halaman yang tidak membaca ringkasan yang memintanya", () => {
+  const baca = (f) => JSON.parse(readFileSync(join(dir, "data", f), "utf8")), utuh = baca("regulasi.json"), r = baca("regulasi.ringkas.json");
+  assert.deepEqual(r.baris.map((o) => o.id), utuh.baris.map((o) => o.id));
+  assert.deepEqual(r.baris.flatMap((o) => Object.keys(o).filter((k) => KOLOM_BERAT_REGULASI.includes(k))), []);
+  const tema = readFileSync(new URL("../public/tema.js", import.meta.url), "utf8");
+  const minta = (pathname, u) => {
+    let dapat;
+    const window = { fetch: (x) => { dapat = x; } };
+    runInNewContext(tema, { window, location: { pathname }, localStorage: { getItem: () => null }, document: { documentElement: { dataset: { v: "x" } }, head: { insertAdjacentHTML() {} } } });
+    window.fetch(u);
+    return dapat;
+  };
+  for (const p of ["/regulasi", "/transisi-pltu", "/direktori", "/admin", "/isi-data"]) assert.equal(minta(p, "/data/regulasi.json"), "/data/regulasi.json?v=x", p);
+  for (const p of ["/", "/proyek", "/p/pj_1", "/direktori-anggota"]) assert.equal(minta(p, "/data/regulasi.json"), "/data/regulasi.ringkas.json?v=x", p);
+  assert.equal(minta("/proyek", "/data/organisasi.json?ringkas"), "/data/organisasi.ringkas.json?v=x");
 });

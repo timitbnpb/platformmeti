@@ -46,5 +46,29 @@
   "atr.rancangan.perpres": "Draft Presidential Regulation",
   "atr.isu.tanpa_kabar": "No news yet",
   "atr.istilah.id_saja": "Official definition, available in Indonesian only"
+ },
+ "zh": {
+  "atr.besaran": "金额或幅度",
+  "atr.ambang": "门槛和条件",
+  "atr.durasi": "期限",
+  "atr.pasal": "条款",
+  "atr.rinci": "原文中的金额和条件",
+  "atr.dibaca": "取自 JDIH BPK 上的原文，{tgl}。",
+  "atr.batas": "申请截止日期 {tgl} 已过",
+  "atr.batas_sumber": "截止日期来源",
+  "ic.al.batas_lewat": "业务活动符合，但申请截止日期已过；请核实是否已延期。",
+  "atr.sil.judul": "同一法规沿革中有 {n} 项法规，{a} 至 {b}；其中 {k} 项仍有效",
+  "atr.sil.sub": "本数据库中通过修订或废止关系相连的所有法规，按日期排列",
+  "atr.sil.topik": "法规沿革",
+  "atr.sil.ini": "本法规",
+  "atr.sil.mengubah": "修订 {x}",
+  "atr.sil.mencabut": "废止 {x}",
+  "atr.posisi.judul": "METI 对相关计划的立场",
+  "atr.posisi.sub": "这是对该计划的立场，并非针对本法规或议题",
+  "atr.kunci.judul": "仍在决定结果的较早法规",
+  "atr.kunci.sub": "2025 年以前颁布且仍有效",
+  "atr.rancangan.perpres": "总统条例草案",
+  "atr.isu.tanpa_kabar": "暂无消息",
+  "atr.istilah.id_saja": "官方定义，仅有印尼语版本"
  }
 }

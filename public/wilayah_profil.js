@@ -28,7 +28,7 @@ import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const ST0 = "tidak" + "-diketahui"; // slug data status, bukan teks layar
 const TEK = ["hidro", "panas-bumi", "surya", "bayu", "bioenergi"];
-const FOSIL = ["pltu", "pltg", "pltd"];
+const FOSIL = ["pltu", "pltgb", "pltg", "pltd"]; // PLTGB = gas batu bara
 const EBT = ["plta", "pltb", "plt_bio", "pltp", "plts"];
 let TGL = "", PEL = null, PELTGL = "", DATA = null;
 const kosHtml = (alasan) => `<span class="jm-wp-kos" title="${esc(alasan || t("wp.kos"))}" aria-label="${esc(alasan || t("wp.kos"))}">-</span>`;
@@ -121,7 +121,7 @@ function ringkasan(p) {
 }
 
 /* ---------- 2. kelistrikan: SATU sumber utama (Statistik Ketenagalistrikan); HEESI jadi pembanding di ikon info ---------- */
-const JENIS_K = { plta: ["hidro", "hidro"], plt_bio: ["bioenergi", "bioenergi"], pltgb: ["bioenergi", "bioenergi"], pltp: ["panas-bumi", "panas-bumi"], plts: ["surya", "surya"], pltb: ["bayu", "bayu"], pltu: ["fosil", "industri"], pltg: ["fosil", "industri"], pltd: ["fosil", "industri"], plt_lain: ["lain", "jaringan"] };
+const JENIS_K = { plta: ["hidro", "hidro"], plt_bio: ["bioenergi", "bioenergi"], pltgb: ["fosil", "industri"], pltp: ["panas-bumi", "panas-bumi"], plts: ["surya", "surya"], pltb: ["bayu", "bayu"], pltu: ["fosil", "industri"], pltg: ["fosil", "industri"], pltd: ["fosil", "industri"], plt_lain: ["lain", "jaringan"] };
 function kelistrikan(p) {
   const L = p.listrik || {}, kj = L.kapasitas_jenis_mw, desa = L.desa_berlistrik, rs = p.rasio_elektrifikasi, pltp = L.pltp;
   if (!kj && !desa && !rs) return "";

@@ -79,8 +79,6 @@ function gambar(el, butir) {
   document.addEventListener("jm:bahasa", () => nanti(tulis));
 }
 
-/** Jalankan fn saat el mendekati layar (sekali). */
-
 /** Tautan #rsk: isi di atasnya masih tumbuh sesudah halaman terbuka, jadi sasaran dikejar sampai pembaca bergerak sendiri atau 12 detik berlalu. */
 function tahanSasaran(el) {
   const o = new ResizeObserver(() => el.scrollIntoView()), henti = new AbortController();
@@ -102,7 +100,7 @@ export function pasangAngkaBicara(jalurPenuh = location.pathname) {
     rs.id = "rsk"; rs.className = "rsk-wadah" + rapat;
     taruh(rs);
     const muat = () => Promise.all([import("/inti/risiko_sektor.js"), gayaAngka(), siapAngka()]).then(([m]) => m.pasangRisikoSektor(rs, SEKTOR_HAL[jalur] || "")).catch(() => rs.remove());
-    if (location.hash === "#rsk") { tahanSasaran(rs); muat(); } else saatDekat(rs, muat);
+    if (location.hash === "#rsk") { tahanSasaran(rs); muat(); } else saatDekat(rs, muat, jalur === "/jaringan" ? { jarak: -1 } : undefined); // /jaringan: peta selayar penuh, unduh hanya bila benar-benar digulir ke sana
   }
   /* yang diamati kaki halaman, bukan wadah kosong: wadah baru dibuat bila halaman ini memang punya butir.
      ponytail: halaman pendek yang kakinya sudah terlihat saat dimuat ikut memuat data setelah jeda ini; pecah angka_bicara.json per halaman bila itu terasa berat */

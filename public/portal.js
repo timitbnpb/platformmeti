@@ -17,7 +17,7 @@ const STATUS = ["rencana", "konstruksi", "beroperasi"];
 const JENIS = ["profil", "proyek_baru", "proyek_status"];
 let ORG = new Map(), PROYEK = new Map(), PROV = [], saya = { klaim: [], ajuan: [] }, mati = false;
 
-const muatData = (n) => fetch(`/data/${n}.json`).then((r) => r.json()).then((d) => new Map(d.baris.map((x) => [x.id, x]))).catch(() => new Map());
+const muatData = (n) => fetch(`/data/${n.replace(/(\?|$)/, ".json$1")}`).then((r) => r.json()).then((d) => new Map(d.baris.map((x) => [x.id, x]))).catch(() => new Map());
 const namaOrg = (id) => ORG.get(id)?.nama || id;
 const pil = (s) => `<span class="jm-pil ${s === "setuju" ? "jm-pil-ok" : s === "tolak" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(t("kor.s." + s))}</span>`;
 const tgl = (u) => (u ? `<span data-urut="${u}">${esc(tanggal(tanggalDariUnix(u)))}</span>` : "-");
@@ -123,7 +123,7 @@ akar.addEventListener("submit", async (e) => {
 
 try {
   try { saya = await api("/api/portal/saya"); } catch (e) { if (e.kode !== "fitur_belum_aktif") throw e; mati = true; }
-  [ORG, PROYEK, PROV] = await Promise.all([muatData("organisasi"), muatData("proyek"), namaProvinsi()]);
+  [ORG, PROYEK, PROV] = await Promise.all([muatData("organisasi?ringkas"), muatData("proyek"), namaProvinsi()]);
   gambar();
 } catch (e) {
   akar.innerHTML = pesanHtml("galat", galatTeks(e.kode || "umum"));

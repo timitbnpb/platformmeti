@@ -76,7 +76,7 @@ export async function pasangPeta(rows, { onCari, baris } = {}) {
   });
   pn.addEventListener("click", (e) => { const b = e.target.closest("[data-cari]"); if (b && onCari) onCari(b.dataset.cari); });
   if (wide) { geserPanel(pl, { kunci: "wilayah" }); geserPanel(pn, { kunci: "berita" }); }
-  try { await muatMapLibre(); } catch { el.innerHTML = `<p class="brt-lead">${esc(t("brt.peta.galat"))}</p>`; return pilihArea; }
+  try { await muatMapLibre(el); } catch { el.innerHTML = `<p class="brt-lead">${esc(t("brt.peta.galat"))}</p>`; return pilihArea; }
 
   const namaDariKode = new Map(A.prov.map((p) => [String(kode(p.nama)), p.nama]));
   const data = () => ({ type: "FeatureCollection", features: A.titik.map((o) => ({ type: "Feature", geometry: { type: "Point", coordinates: [o.lng, o.lat] }, properties: { k: o.kunci, nama: o.nama, n: o.n } })) });

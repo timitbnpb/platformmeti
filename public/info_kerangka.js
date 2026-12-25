@@ -10,19 +10,19 @@ import { temuanHtml, sumberLipat, pil } from "/analisis.js";
 import { estPil } from "/inti/bukti.js";
 import { jagaFokus } from "/sistem_umum.js";
 
-let kamus = { id: {}, en: {} };
+let kamus = { id: {}, en: {}, zh: {} };
 export async function muatTeks(nama) {
   const r = await fetch(`/data/teks_${nama}.json`, { credentials: "same-origin" });
   if (!r.ok) throw new Error("teks");
   const baru = await r.json(); // digabung: satu halaman boleh memakai dua kamus
-  kamus = { id: { ...kamus.id, ...baru.id }, en: { ...kamus.en, ...baru.en } };
+  kamus = { id: { ...kamus.id, ...baru.id }, en: { ...kamus.en, ...baru.en }, zh: { ...kamus.zh, ...baru.zh } };
 }
 export function tt(k, p) {
-  const s = kamus[bahasaData()]?.[k] ?? kamus.id[k];
+  const s = kamus[bahasa()]?.[k] ?? kamus[bahasaData()]?.[k] ?? kamus.id[k]; // zh -> en -> id
   if (s === undefined) return k;
   return p ? s.replace(/\{(\w+)\}/g, (m, n) => (p[n] !== undefined ? p[n] : m)) : s;
 }
-export const L = (o) => (o && typeof o === "object" ? o[bahasaData()] ?? o.id ?? "" : o ?? "");
+export const L = (o) => (o && typeof o === "object" ? o[bahasa()] ?? o[bahasaData()] ?? o.id ?? "" : o ?? "");
 export const num = (v, d = 0) => angka(v, { desimal: d });
 /* tanggal penuh, bulan ("2026-04"), atau tahun saja, menurut ketelitian sumbernya */
 export const tgl = (s) => (/^\d{4}-\d{2}$/.test(s) ? `${namaBulan(s + "-01")} ${s.slice(0, 4)}` : /^\d{4}$/.test(s) ? s : tanggal(s));

@@ -3,7 +3,7 @@
    ini tidak dirender. Turunan (jumlah) berpil EST. INP: satu-satunya kontrol adalah tombol "tampilkan semua" proyek. */
 import { t, ada, tanggal } from "/i18n.js";
 import { navLokal, pasangLokal, perLayar } from "/inti/paginasi.js";
-import { esc, ikon, hantuHtml, fotoBerita } from "/inti/umum.js";
+import { esc, ikon, hantuHtml, fotoBerita, saatDekat } from "/inti/umum.js";
 import { exHtml, terkaitHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { tautProvinsi, tautOrg } from "/inti/tautan.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -273,7 +273,7 @@ export async function mulai(el) {
   pasangBar(el);
   const wProduk = el.appendChild(document.createElement("div")); wProduk.hidden = true;
   pasangProdukTerkait(wProduk, { j: "tek", k: KODE });
-  terkaitHtml("teknologi", KODE).then((h) => { if (h && el.isConnected) el.insertAdjacentHTML("beforeend", h); });
+  saatDekat(wProduk.previousElementSibling, () => terkaitHtml("teknologi", KODE).then((h) => { if (h && el.isConnected) el.insertAdjacentHTML("beforeend", h); }));
   /* logo yang gagal dimuat dicabut (cadangan monogram) (tanpa atribut on*) */
   el.addEventListener("error", (e) => {
     const im = e.target;

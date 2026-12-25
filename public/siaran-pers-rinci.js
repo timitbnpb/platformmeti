@@ -78,5 +78,5 @@ ${terkait.length ? `<section class="jm-ex sp-panel"><header class="jm-ex-hd"><di
   pasangGalatFoto();
   const orgNama = new Map();
   gambar(r, D, orgNama);
-  if ((r.org_ids || []).length) muat("organisasi").then((o) => { for (const x of o.baris) if (r.org_ids.includes(x.id)) orgNama.set(x.id, x.singkatan || x.nama); gambar(r, D, orgNama); }).catch(() => {});
+  if ((r.org_ids || []).length) muat("organisasi?ringkas").then((o) => { for (const x of o.baris) if (r.org_ids.includes(x.id)) orgNama.set(x.id, x.singkatan || x.nama); gambar(r, D, orgNama); }).catch(() => {});
 })();

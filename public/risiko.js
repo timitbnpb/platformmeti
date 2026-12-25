@@ -211,7 +211,7 @@ function tampilTip(r, pt) {
 }
 function bukaPeta() {
   const lo = SEMUA.map((r) => r.lng), la = SEMUA.map((r) => r.lat), BD = [[Math.min(...lo) - 1, Math.min(...la) - 1], [Math.max(...lo) + 1, Math.max(...la) + 1]];
-  muatMapLibre().then(() => {
+  muatMapLibre($("rsPeta")).then(() => {
     peta = new maplibregl.Map({ container: "rsPeta", style: gaya(), bounds: BD, fitBoundsOptions: { padding: padPeta() }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     peta.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: t("rs3.attr") }), "bottom-left");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

@@ -38,7 +38,7 @@ export function interkoneksi(jm = j('jaringan_modul.json')) {
     return { id: x.id, antara: SISTEM_ANTAR[x.id], nama: x.nama, ket: x.ket, status: x.status, cod: x.cod ?? null, url: sb.url, tingkat_bukti: sb.tingkat_bukti };
   });
 }
-const KAP = { batubara: ['PLTU/MT'], gas: ['PLTG/GU/MG/MGU'], diesel: ['PLTD'], hidro: ['PLTA/M'], bayu: ['PLTB'], bioenergi: ['PLT Bio', 'PLTGB'], 'panas-bumi': ['PLTP'], surya: ['PLTS'], lain: ['PLT Lain'] };
+const KAP = { batubara: ['PLTU/MT', 'PLTGB'], gas: ['PLTG/GU/MG/MGU'], diesel: ['PLTD'], hidro: ['PLTA/M'], bayu: ['PLTB'], bioenergi: ['PLT Bio'], 'panas-bumi': ['PLTP'], surya: ['PLTS'], lain: ['PLT Lain'] };
 const PROD = { batubara: ['PLTU'], gas: ['PLTG', 'PLTGU', 'PLTMG'], diesel: ['PLTD'], hidro: ['PLTA', 'PLTM', 'PLTMH'], bayu: ['PLTB'], bioenergi: ['PLTBg', 'PLTBm', 'PLTSa'], 'panas-bumi': ['PLTP'], surya: ['PLTS'] };
 const EBT = ['hidro', 'bayu', 'bioenergi', 'panas-bumi', 'surya'];
 // Id sistem riset (jaringan/curtailment/permintaan_baru, kunci RUPTL) -> id sistem PLN di sini. Sumatera satu tabel untuk dua sistem: nilainya bersama, bukan dibagi.

@@ -267,14 +267,14 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Kebijakan | Isu dan politik | `/isu` | Isu | ya | tidak |
 | Kebijakan | Isu dan politik | `/dpr-energi` | DPR dan energi | ya | tidak |
 | Kebijakan | Isu dan politik | `/sikap` | Sikap METI | ya | tidak |
-| Pelaku | Direktori | `/direktori` | Direktori pelaku | ya | tidak |
-| Pelaku | Direktori | `/o` | Profil organisasi | tidak | tidak |
-| Pelaku | Direktori | `/anggota` | Profil anggota | tidak | tidak |
-| Pelaku | Peta pelaku | `/sektor` | Peta sektor | ya | tidak |
-| Pelaku | Peta pelaku | `/korporat` | Komitmen korporat | ya | tidak |
-| Pelaku | Peta pelaku | `/inovasi` | Inovasi perusahaan | ya | tidak |
-| Pelaku | Peta pelaku | `/jejaring` | Jejaring | ya | tidak |
-| Pelaku | Tenaga kerja | `/kerja` | Lowongan hijau | ya | tidak |
+| Stakeholder | Direktori | `/direktori` | Direktori pelaku | ya | tidak |
+| Stakeholder | Direktori | `/o` | Profil organisasi | tidak | tidak |
+| Stakeholder | Direktori | `/anggota` | Profil anggota | tidak | tidak |
+| Stakeholder | Peta pelaku | `/sektor` | Peta sektor | ya | tidak |
+| Stakeholder | Peta pelaku | `/korporat` | Komitmen korporat | ya | tidak |
+| Stakeholder | Peta pelaku | `/inovasi` | Inovasi perusahaan | ya | tidak |
+| Stakeholder | Peta pelaku | `/jejaring` | Jejaring | ya | tidak |
+| Stakeholder | Tenaga kerja | `/kerja` | Lowongan hijau | ya | tidak |
 | Data | Temuan dan indeks | `/pasar` | Pusat data pasar | ya | tidak |
 | Data | Temuan dan indeks | `/insight` | Sorotan | ya | tidak |
 | Data | Temuan dan indeks | `/ruang-analisis` | Ruang analisis | ya | tidak |
@@ -330,7 +330,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Akun | Ruang anggota | `/pokja` | Kelompok kerja | tidak | tidak |
 | Akun | Ruang anggota | `/direktori-anggota` | Direktori anggota | tidak | tidak |
 | Akun | Ruang anggota | `/saran` | Saran dan masukan | tidak | tidak |
-| Akun | Ruang anggota | `/buat-event` | Event saya | tidak | tidak |
+| Akun | Ruang anggota | `/buat-event` | Acara saya | tidak | tidak |
 | Akun | Ruang anggota | `/kta` | Kartu anggota | tidak | tidak |
 | Akun | Verifikasi | `/kta_v` | Cek kartu anggota | tidak | ya |
 | Akun | Verifikasi | `/sertifikat_v` | Cek sertifikat | tidak | ya |

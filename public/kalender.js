@@ -83,7 +83,7 @@ function judulBulan() { document.getElementById("judulBulan").innerHTML = `${esc
 function acaraDari(sem) {
   return sem.map((b) => ({ ...b, akhir: akhirDari(b) }));
 }
-const nmSumber = (l) => (ada("kal.sumber." + l) ? t("kal.sumber." + l) : "");
+const nmSumber = (l) => (!String(l).includes(".") && ada("kal.sumber." + l) ? t("kal.sumber." + l) : "");   // label berupa domain bukan kunci: jangan memicu unduhan kamus penuh
 const FMT = { nama: nmSumber, diambil: (d) => t("kal.diambil", { tanggal: tanggal(d) }) };
 const urlB = (b) => urlAman(sumberDaftar(b.sumber)[0]?.url || "");
 const mitraTeks = (b) => namaPenyelenggara(b).join(", ");

@@ -167,7 +167,7 @@ const gelap = () => (document.documentElement.dataset.theme || (matchMedia("(pre
 async function peta() {
   const el = $("peta"); if (!el) return;
   const N = negaraAgg().filter((x) => x.iso && PUSAT[x.iso]);
-  try { await muatMapLibre(); } catch { el.textContent = t("tr3.map.gagal"); return; }
+  try { await muatMapLibre(el); } catch { el.textContent = t("tr3.map.gagal"); return; }
   if (petaObj) { petaObj.remove(); petaObj = null; }
   const maks = Math.max(1, ...N.map((o) => o.usd));
   petaObj = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), center: [90, 20], zoom: 1.6, minZoom: 1, maxZoom: 6, dragRotate: false, pitchWithRotate: false, attributionControl: false });

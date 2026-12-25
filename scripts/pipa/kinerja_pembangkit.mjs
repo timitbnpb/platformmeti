@@ -16,7 +16,7 @@ export const SUMBER = [
 // id teknologi -> kolom produksi (statistik_pln.produksi_pln_gwh), kolom kapasitas ESDM, kapasitas RUPTL 2024 (MW), energi rencana RUPTL 2025 (GWh).
 // Kapasitas RUPTL = penjumlahan kolom Milik Sendiri + Sewa + Excess/IPP pada Tabel 4.19 (2024).
 export const TEK = [
-  { id: 'pltu', grup: 'fosil', prod: ['PLTU'], kap: 'PLTU/MT', ruptl_mw: [19441.9, 105, 18892.9, 1585], rencana_gwh: 241418, rencana_pakai: true, rencana_ket: 'RUPTL batubara 2025' },
+  { id: 'pltu', grup: 'fosil', prod: ['PLTU'], kap: ['PLTU/MT', 'PLTGB'], ruptl_mw: [19441.9, 105, 18892.9, 1585], rencana_gwh: 241418, rencana_pakai: true, rencana_ket: 'RUPTL batubara 2025' },
   { id: 'gas', grup: 'fosil', prod: ['PLTG', 'PLTGU', 'PLTMG'], kap: 'PLTG/GU/MG/MGU', ruptl_mw: [2798.7, 119, 809, 12797.7, 2700.6, 2045.1, 253.6, 156.6], rencana_gwh: 56912, rencana_pakai: true, rencana_ket: 'RUPTL gas dan LNG 2025' },
   { id: 'pltd', grup: 'fosil', prod: ['PLTD'], kap: 'PLTD', ruptl_mw: [3351.3, 816.3], rencana_gwh: 14035, rencana_pakai: false, alasan: 'bbm' },
   { id: 'air', grup: 'ebt', prod: ['PLTA', 'PLTM', 'PLTMH'], kap: 'PLTA/M', ruptl_mw: [3597, 2222.2], rencana_gwh: 24742, rencana_pakai: true, rencana_ket: 'RUPTL air 2025' },
@@ -32,7 +32,7 @@ export const CELAH = [
   'Pembanding rencana RUPTL = energi rencana 2025 (skenario RE Base) dibagi kapasitas 2024 dan 8760 jam. Hanya dihitung untuk jenis yang armadanya relatif tetap (PLTU, gas, air, panas bumi); untuk PLTS, PLTB, biomassa, dan PLTD dibiarkan kosong karena kapasitas tumbuh cepat atau cakupannya berbeda, sehingga hasilnya menyesatkan.',
   'Asumsi faktor kapasitas rencana dari IRENA atau RUPTL per proyek tidak dibaca: RUPTL tidak menyebut angka faktor kapasitas per jenis, dan rilis IRENA tidak diunduh dalam gelombang ini. Laporan emiten belum tersedia.',
   'Produksi yang melebihi kapasitas terpasang (PLTA Kalimantan Barat: 962 GWh dari 6 MW, diduga listrik impor yang tercatat pada jenis air) ditandai anomali dan tidak dihitung.',
-  'PLTGB (450 MW) dan PLT Lain (18 MW) pada kapasitas ESDM tidak dipetakan ke jenis mana pun.',
+  'PLTGB (450 MW, gas batu bara) pada kapasitas ESDM dihitung bersama PLTU; Statistik ESDM tidak memuat kolom produksi PLTGB. PLT Lain (18 MW) tidak dipetakan ke jenis mana pun.',
 ];
 const r1 = (v) => Math.round(v * 10) / 10;
 const jum = (o, ks) => ks.reduce((s, k) => s + (o[k] || 0), 0);
@@ -42,14 +42,14 @@ export function bangun() {
   const nas = [];
   for (const T of TEK) {
     const produksi = Math.round(S.baris.reduce((s, b) => s + jum(b.produksi_pln_gwh, T.prod), 0) * 100) / 100;
-    const kapEsdm = S.baris.reduce((s, b) => s + (b.kapasitas_terpasang_mw[T.kap] || 0), 0);
+    const kapEsdm = S.baris.reduce((s, b) => s + jum(b.kapasitas_terpasang_mw, [T.kap].flat()), 0);
     const kapRuptl = Math.round(T.ruptl_mw.reduce((a, b) => a + b, 0) * 10) / 10;
     nas.push({ id: T.id, grup: T.grup, produksi_gwh: produksi, kapasitas_ruptl_mw: kapRuptl, kapasitas_esdm_mw: kapEsdm, fk_aktual: fk(produksi, kapRuptl), fk_batas_bawah: fk(produksi, kapEsdm),
       rencana_gwh_2025: T.rencana_gwh, fk_rencana: T.rencana_pakai ? fk(T.rencana_gwh, kapRuptl) : null, alasan_rencana_kosong: T.rencana_pakai ? null : T.alasan,
       sumber_ids: ['s-esdm', 's-ruptl-kap', 's-ruptl-energi'], tingkat_bukti: 'resmi', tanggal: TGL });
   }
   const wilayah = S.baris.map((b) => ({ kode: b.kode, provinsi: b.provinsi, tek: Object.fromEntries(TEK.map((T) => {
-    const kap = b.kapasitas_terpasang_mw[T.kap] || 0, p = Math.round(jum(b.produksi_pln_gwh, T.prod) * 100) / 100;
+    const kap = jum(b.kapasitas_terpasang_mw, [T.kap].flat()), p = Math.round(jum(b.produksi_pln_gwh, T.prod) * 100) / 100;
     const f = fk(p, kap), ganjil = f != null && f > 100; // produksi melebihi kapasitas (mis. listrik impor Sarawak tercatat sebagai PLTA Kalbar): bukan faktor kapasitas
     return [T.id, { kap_mw: kap, prod_gwh: p, fk: ganjil ? null : f, ...(ganjil ? { anomali: true } : {}) }];
   })), sumber_ids: ['s-esdm'], tingkat_bukti: 'resmi', tanggal: TGL }));

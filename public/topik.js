@@ -1,6 +1,7 @@
 /* /topik (hub) dan /topik?id=<id> (laporan topik). Satu cetakan untuk semua topik; skema data: docs/perencanaan/TOPIK-SKEMA.md, kerangka bab: TOPIK-MENDALAM.md.
    Data: data/topik/indeks.json (hub), dasar-<id>.json (irisan otomatis), <id>.json (naskah terkurasi, opsional), luar_karbon.json (benchmark).
    INP: kontrol (tabel, daftar periksa, daftar isi) mengubah chrome seketika; isi berat disusun lewat nanti(). Bab tanpa data bersumber tidak dirender. */
+import { fotoAttrHtml } from "/inti/foto.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, bahasa } from "/i18n.js";
 import { nanti, hantuHtml } from "/inti/umum.js";
@@ -21,7 +22,7 @@ function hubHtml(ind) {
   const kartu = n.map((x) => {
     const nama = L(S.ui.topik[x.id].nama), ket = L(S.ui.topik[x.id].ket);
     const angka = (x.angka || []).slice(0, 3).map((a) => `<li><b>${esc(a.nilai == null ? "-" : typeof a.nilai === "number" ? num(a.nilai, a.d || 0) : tok(a.nilai))}${a.satuan && typeof a.nilai !== "string" ? `<small>${esc(L(a.satuan))}</small>` : ""}</b><span>${esc(a.label ? L(a.label) : u(a.k))}</span></li>`).join("");
-    const gambar = x.foto ? `<img src="${esc(x.foto)}" alt="" width="640" height="360" loading="lazy" decoding="async" data-galat="hapus">` : "";
+    const gambar = x.foto ? `<img ${fotoAttrHtml(x.foto, "(min-width:1000px) 380px, (min-width:660px) 50vw, 100vw")} alt="" width="640" height="360" loading="lazy" decoding="async" data-galat="hapus">` : "";
     return `<a class="jm-tp-kt" href="${esc(rumahTopik(x.id))}" data-st="${esc(x.status)}"><div class="jm-tp-kt-foto jm-batik">${gambar}<span class="jm-tp-kt-ik">${ikonTek(x.ikon)}</span>${pilu("st." + x.status, x.status === "lengkap" ? "ok" : x.status === "terisi" ? "info" : "warn").replace("jm-pil ", "jm-pil jm-tp-kt-st ")}</div>
       <div class="jm-tp-kt-isi"><h2>${esc(nama)}</h2><p>${esc(ket)}</p>${angka ? `<ul class="jm-tp-kt-angka">${angka}</ul>` : `<p class="jm-bantu">${esc(u("sedang"))}</p>`}${x.bab ? "" : `<small>${esc(u("kartu.sumber"))}</small>`}</div></a>`;
   }).join("");

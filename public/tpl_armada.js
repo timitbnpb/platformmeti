@@ -29,7 +29,7 @@ function tip(id, pt) {
   el.style.left = Math.max(8, Math.min(w.clientWidth - el.offsetWidth - 8, pt.x + 16)) + "px"; el.style.top = Math.max(8, Math.min(w.clientHeight - el.offsetHeight - 8, pt.y + 16)) + "px";
 }
 function bukaPeta() {
-  muatMapLibre().then(() => {
+  muatMapLibre(document.getElementById("tpl-kanvas")).then(() => {
     peta = new maplibregl.Map({ container: "tpl-kanvas", style: gaya(), bounds: BATAS_ID, fitBoundsOptions: { padding: 16 }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     peta.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");

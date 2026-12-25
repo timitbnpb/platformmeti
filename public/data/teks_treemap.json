@@ -26,5 +26,19 @@
 "tm.judul_tek": "{mw} MW of {tek} installed across {n} provinces",
 "tm.semua": "All",
 "tm.pilih": "Choose technology"
+},
+"zh": {
+"tabel.no": "序号",
+"tm.topik": "装机树状图",
+"tm.judul": "{n} 个省份已装机 {mw} MW 可再生能源",
+"tm.sub": "{tahun} 年各省可再生能源发电装机，MW",
+"tm.label": "各省可再生能源装机容量",
+"tm.catatan": "方块面积与装机容量成正比。总量和占比为平台计算值（EST）。绘制了 {m} 个省中的 {n} 个；无数字或为零者：{kosong}。点击方块打开省份档案。",
+"tm.kol.prov": "省份",
+"tm.kol.mw": "MW",
+"tm.kol.porsi": "占比（EST）",
+"tm.judul_tek": "{n} 个省份已装机 {mw} MW {tek}",
+"tm.semua": "全部",
+"tm.pilih": "选择技术"
 }
 }

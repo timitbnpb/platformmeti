@@ -8,6 +8,8 @@ import { pasangHalaman } from "/inti/halaman_lembaga.js";
 import { pasangTombolSurat } from "/inti/surat.js";
 import { terkaitHtml, judulIkon } from "/inti/komponen.js";
 import { muatSensus } from "/inti/org_sensus.js";
+import { pakaiUtuh } from "/inti/tautan.js";
+pakaiUtuh(); // halaman ini memuat organisasi utuh
 import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
 import { bagKeberlanjutan } from "/o_keberlanjutan.js";

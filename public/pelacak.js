@@ -2,7 +2,7 @@
    Turunan (jumlah, rerata) berpil EST. INP: segmen teknologi dan tabel menyalakan chrome seketika, isi berat menyusul lewat nanti(). */
 import { t, ada, tanggal, bahasa } from "/i18n.js";
 import { navLokal, pasangLokal } from "/inti/paginasi.js";
-import { esc, nanti, ikon, hantuHtml, fotoBerita } from "/inti/umum.js";
+import { esc, nanti, ikon, hantuHtml, fotoBerita, saatDekat } from "/inti/umum.js";
 import { exHtml, terkaitHtml, lihatSemuaHtml, unduhRegHtml, sumberHtml as infoHtml, pasangAngkaLain } from "/inti/komponen.js";
 import { tautProvinsi, tautOrg } from "/inti/tautan.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -254,7 +254,7 @@ function gambarIsi() {
   pasangSemua(isi); gambarSemua(isi); pasangAngkaLain(isi);
   indSiap = false; industri();
   const kodeT = cfg.ruptl || (cfg.id === "hidrogen" ? "hidrogen" : null);
-  if (kodeT) terkaitHtml("teknologi", kodeT).then((h) => { if (h && isi.isConnected && !isi.querySelector(".jm-terkait")) isi.insertAdjacentHTML("beforeend", h); }).catch(() => {});
+  if (kodeT) saatDekat($("plIndustri"), () => terkaitHtml("teknologi", kodeT).then((h) => { if (h && isi.isConnected && !isi.querySelector(".jm-terkait")) isi.insertAdjacentHTML("beforeend", h); }).catch(() => {}));
 }
 async function industri() {
   if (!cfg.ind) { $("plIndustri").innerHTML = industriHtml(cfg, X); pasangSemua(isi); gambarSemua($("plIndustri")); return; }
@@ -282,7 +282,7 @@ export async function pasang() {
   segmen();
   isi.innerHTML = hantuHtml(6);
   const ambil = (n) => muat(n).catch(() => null);
-  const [proyek, ruptl, reg, org, ber, foto, wkp, atap, target, tren] = await Promise.all(["proyek", "ruptl", "regulasi", "organisasi", "berita", "berita_foto", "wkp", "plts_atap", "target", "kapasitas_tren"].map(ambil));
+  const [proyek, ruptl, reg, org, ber, foto, wkp, atap, target, tren] = await Promise.all(["proyek", "ruptl", "regulasi", "organisasi?ringkas", "berita", "berita_foto", "wkp", "plts_atap", "target", "kapasitas_tren"].map(ambil));
   if (!proyek || !target) { isi.replaceChildren(); tampilGalat(isi, () => location.reload()); } else {
     D = { proyek: proyek.baris, proyek_tgl: proyek.dibangun_pada, ruptl, reg: reg?.baris || [], reg_tgl: reg?.dibangun_pada, org: org?.baris || [], org_tgl: org?.dibangun_pada, berita: ber?.baris || [], ber_tgl: ber?.dibangun_pada, foto, wkp, atap, target, tren: tren || { baris: [] } };
     D.rup = ruptl || { baris: [], sumber: [], meta: {} }; D.ruptl = D.rup.baris;

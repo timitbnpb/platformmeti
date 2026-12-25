@@ -26,7 +26,7 @@
 .tpl-kurang{--wc:var(--bad)}
 .tpl-sebagian{--wc:var(--warn)}
 .tpl-peta{position:relative;height:max(520px,70vh);border-radius:var(--r);background:var(--surface);overflow:clip}
-.tpl-kanvas{position:absolute;inset:0}
+.tpl-peta .tpl-kanvas{position:absolute;inset:0}
 .tpl-tip{position:absolute;z-index:4;max-width:min(300px,calc(100% - 16px));padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);box-shadow:var(--shadow-lg);pointer-events:none;display:grid;gap:8px;font-size:var(--t-kecil)}
 .tpl-tip strong{font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
 .tpl-tip small,.tpl-tip p{margin:0;color:var(--ink2);font:400 var(--t-kecil)/var(--lh-isi) var(--font)}

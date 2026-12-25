@@ -2121,5 +2121,90 @@
    "id": "Jumlah manajer dan auditor energi bersertifikat terbaru, serta pangsa perempuan sektor EBT Indonesia, tidak terbit; angka tertua 2021 dan global IRENA dipakai sebagai pembanding.",
    "en": "Latest certified energy managers and auditors, and the women share of Indonesia's RE sector, are not published; the 2021 figures and the global IRENA figure serve as benchmarks."
   }
+ ],
+ "aturan": [
+  {
+   "id": "permen-esdm-8-2025",
+   "regulasi_id": null,
+   "slug": "esdm-2558",
+   "tipe": "peraturan",
+   "jenis": "Peraturan Menteri",
+   "singkatan": "PERMEN",
+   "nomor": "8",
+   "tahun": 2025,
+   "judul": "Manajemen Energi",
+   "status": null,
+   "subjek": null,
+   "topik": [],
+   "tgl_tetap": null,
+   "tgl_undang": null,
+   "url": "https://jdih.esdm.go.id/dokumen/view?id=2558",
+   "pdf": [
+    "https://jdih.esdm.go.id/dokumen/download?id=2025pmesdm8.pdf"
+   ],
+   "sumber": "jdih.esdm.go.id",
+   "resmi": true,
+   "halaman": 29,
+   "halaman_ocr": 0,
+   "halaman_butuh_ocr": 0,
+   "mutu": 0.998,
+   "n_segmen": 55
+  },
+  {
+   "id": "pp-33-2023",
+   "regulasi_id": "pp-33-2023",
+   "slug": "pp-33-2023",
+   "tipe": "peraturan",
+   "jenis": "Peraturan Pemerintah",
+   "singkatan": "PP",
+   "nomor": "33",
+   "tahun": 2023,
+   "judul": "Konservasi Energi",
+   "status": "berlaku",
+   "subjek": "efisiensi",
+   "topik": [
+    "efisiensi"
+   ],
+   "tgl_tetap": "2023-06-16",
+   "tgl_undang": null,
+   "url": "https://peraturan.bpk.go.id/Details/252083",
+   "pdf": [
+    "https://peraturan.bpk.go.id/Download/308697/PP%20Nomor%2033%20Tahun%202023.pdf"
+   ],
+   "sumber": "peraturan.bpk.go.id",
+   "resmi": true,
+   "halaman": 40,
+   "halaman_ocr": 0,
+   "halaman_butuh_ocr": 0,
+   "mutu": 0.995,
+   "n_segmen": 73
+  },
+  {
+   "id": "permen-esdm-14-2012",
+   "regulasi_id": null,
+   "slug": "bpk-143823",
+   "tipe": "peraturan",
+   "jenis": "Peraturan Menteri",
+   "singkatan": "PERMEN",
+   "nomor": "14",
+   "tahun": 2012,
+   "judul": "Manajemen Energi",
+   "status": "dicabut",
+   "subjek": null,
+   "topik": [],
+   "tgl_tetap": "2012-05-30",
+   "tgl_undang": null,
+   "url": "https://peraturan.bpk.go.id/Details/143823/permen-esdm-no-14-tahun-2012",
+   "pdf": [
+    "https://peraturan.bpk.go.id/Download/135358/Permen%20ESDM%20Nomor%2014%20Tahun%202012.pdf"
+   ],
+   "sumber": "peraturan.bpk.go.id",
+   "resmi": true,
+   "halaman": 13,
+   "halaman_ocr": 0,
+   "halaman_butuh_ocr": 0,
+   "mutu": 0.999,
+   "n_segmen": 22
+  }
  ]
 }

@@ -30,5 +30,21 @@
   "f.kerja": "RUPTL projects are estimated to need {n} construction and operation workers in {tahun}.",
   "f.modul": "The world solar module price was {n} {satuan} in {tahun}.",
   "f.emisi": "Indonesia's power sector emitted {n} {satuan} in {tahun}."
+ },
+ "zh": {
+  "judul": "您知道吗",
+  "sumber": "来源：",
+  "diperiksa": "核查日期 {tgl}。",
+  "lihat": "查看数字",
+  "lagi": "下一条",
+  "f.kapasitas": "{tahun} 年印尼可再生能源装机容量为 {n} {satuan}。",
+  "f.bauran": "{tahun} 年可再生能源贡献了印尼 {n}{satuan} 的发电量。",
+  "f.investasi": "名录记录的可再生能源融资至少为 {n} {satuan}（{tahun}）。",
+  "satuan.USD miliar": "十亿美元",
+  "f.proyek": "{tahun} 年有 {n} 个追踪项目处于建设中。",
+  "f.regulasi": "过去 12 个月内颁布且仍有效的能源法规有 {n} 项。",
+  "f.kerja": "{tahun} 年 RUPTL 项目预计需要 {n} 名建设和运营人员。",
+  "f.modul": "{tahun} 年全球光伏组件价格为 {n} {satuan}。",
+  "f.emisi": "{tahun} 年印尼电力行业排放 {n} {satuan}。"
  }
 }

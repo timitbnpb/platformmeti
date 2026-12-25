@@ -1,5 +1,6 @@
 /* Kartu program nasional: SATU pola dipakai /proyek (bagian Program nasional) dan /program (indeks).
    Data = baris program_analisis.json (16 program; 7 di antaranya program nasional di program.json, kode sama jadi tak ganda). */
+import { fotoAttrHtml } from "/inti/foto.js";
 import { t, angka, bahasa, bahasaData } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { ikonTek, ikonStatus } from "/inti/ikon_tek.js";
@@ -36,7 +37,7 @@ export const kartuProgram = (g) => {
     np && `<div><dt>${esc(t("pk.u.proyek"))}</dt><dd>${num(np)}</dd></div>`,
     nb && `<div><dt>${esc(t("pg.u.isu"))}</dt><dd>${num(nb)}</dd></div>`,
   ].filter(Boolean);
-  const gb = foto ? `<img src="/img/beranda/${esc(foto)}.webp" alt="" width="800" height="450" loading="lazy" decoding="async">` : `<span class="jm-pk-ilu" aria-hidden="true">${ikonTek(g.ikon)}</span>`;
+  const gb = foto ? `<img ${fotoAttrHtml(`/img/beranda/${foto}.webp`, "(min-width:1000px) 33vw, (min-width:640px) 50vw, 100vw")} alt="" width="800" height="450" loading="lazy" decoding="async">` : `<span class="jm-pk-ilu" aria-hidden="true">${ikonTek(g.ikon)}</span>`;
   return `<a class="jm-pk jm-pk-t-${WARNA[g.ikon] || "jaringan"}" href="/program/${esc(g.kode)}" data-kat="${KAT[g.kode] || "jaringan"}"><div class="jm-pk-gb">${gb}<span class="jm-pk-ik">${ikonTek(g.ikon)}</span>${pilTahap(g.tahap)}<h3>${esc(L(g.nama))}</h3></div>
     <div class="jm-pk-isi"><p class="jm-pk-desk">${esc(L(g.ringkasan))}</p>
     ${ubin.length ? `<dl class="jm-pk-stat jm-pk-n${ubin.length}">${ubin.join("")}</dl>` : ""}
