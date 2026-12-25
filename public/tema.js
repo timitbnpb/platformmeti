@@ -6,3 +6,6 @@ try { const t = localStorage.getItem("jm-tema"); if (t === "light" || t === "dar
   if (v) window.fetch = (u, o) => asli.call(window, u === "/data/regulasi.json" && !utuh ? "/data/regulasi.ringkas.json?v=" + v : typeof u === "string" && /^\/(data|geo)\/[^?]+(\?ringkas)?$/.test(u) ? u.replace(/\.json\?ringkas$/, ".ringkas.json") + "?v=" + v : u, o); }
 /* Tombol kontras tinggi dan ukuran huruf dihapus (pemilik 25 Des 2026); setelan lama dibersihkan supaya tampilan tidak tertinggal tanpa tombol untuk mematikannya. */
 try { localStorage.removeItem("jm-kontras"); localStorage.removeItem("jm-huruf"); } catch (e) {}
+/* Tinggi cadangan wadah (data/tinggi_wadah.json) dilepas begitu orang mulai memakai halaman, atau 5 detik sesudah halaman dimuat. */
+{ const siap = () => document.documentElement.classList.add("jm-siap");
+  addEventListener("load", () => setTimeout(siap, 5000)); for (const a of ["pointerdown", "keydown", "wheel", "touchstart"]) addEventListener(a, siap, { once: true, capture: true, passive: true }); }

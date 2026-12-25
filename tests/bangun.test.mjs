@@ -119,7 +119,7 @@ test("regulasi.ringkas.json: baris sama, kolom berat hilang, dan hanya halaman y
   const minta = (pathname, u) => {
     let dapat;
     const window = { fetch: (x) => { dapat = x; } };
-    runInNewContext(tema, { window, location: { pathname }, localStorage: { getItem: () => null }, document: { documentElement: { dataset: { v: "x" } }, head: { insertAdjacentHTML() {} } } });
+    runInNewContext(tema, { window, addEventListener() {}, location: { pathname }, localStorage: { getItem: () => null }, document: { documentElement: { dataset: { v: "x" } }, head: { insertAdjacentHTML() {} } } });
     window.fetch(u);
     return dapat;
   };

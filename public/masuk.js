@@ -1,4 +1,5 @@
 /* /masuk, /aktivasi, /ganti-sandi (JM-B06). Satu skrip, cabang menurut <body data-halaman>. */
+import { fotoAttrHtml } from "/inti/foto.js";
 import { t, gantiBahasa, bahasa, mulaiBahasa } from "/i18n.js";
 import { SOSMED, sosmedHtml, svgSosmed } from "/inti/sosmed.js";
 import { tautanAdmin } from "/inti/hubungi_admin.js";
@@ -46,7 +47,7 @@ const PITA = [
 ];
 const pitaHtml = () => PITA.map(([f, ik, lab, lok, pencipta, lis], i) => {
   const lisensi = lis.startsWith("beranda") ? t(lis) : lis;
-  return `<div class="jm-pg-pita"><img src="/img/beranda/${esc(f)}.webp" alt="" width="800" height="600" loading="eager" decoding="async"><span class="jm-pg-pil">${IKON_TEK[ik]}<span>${esc(t(lab))}</span><small>${esc(t(lok))}</small></span><button type="button" class="jm-pg-info" aria-expanded="false" aria-controls="kr-${Number(i)}" aria-label="${esc(t("tn.kredit.judul"))}">i</button><p class="jm-pg-kredit" id="kr-${Number(i)}" hidden>${esc(t("tn.kredit.baris", { judul: t(lok), pencipta, lisensi }))}</p></div>`;
+  return `<div class="jm-pg-pita"><img ${fotoAttrHtml(`/img/beranda/${f}.webp`, "(min-width:900px) 800px, 240px")} alt="" width="800" height="600" loading="eager" decoding="async"><span class="jm-pg-pil">${IKON_TEK[ik]}<span>${esc(t(lab))}</span><small>${esc(t(lok))}</small></span><button type="button" class="jm-pg-info" aria-expanded="false" aria-controls="kr-${Number(i)}" aria-label="${esc(t("tn.kredit.judul"))}">i</button><p class="jm-pg-kredit" id="kr-${Number(i)}" hidden>${esc(t("tn.kredit.baris", { judul: t(lok), pencipta, lisensi }))}</p></div>`;
 }).join("");
 $("panggung").innerHTML = `<div class="jm-pg-pitas">${pitaHtml()}</div>
 `;

@@ -30,6 +30,12 @@ export function bagian({ id, ik, topik, j, n, hl, isi, tglData, lihat, sub }) {
 }
 
 /* bagian tambahan: modul dan datanya baru diambil saat wadahnya mendekati layar; tanpa isi, wadah dibuang */
+/* bagian yang datanya besar: halaman digambar dulu dengan wadahSusul(), isinya menyusul */
+export const wadahSusul = (id) => `<div id="${esc(id)}" class="jm-hantu"></div>`;
+export async function susulkan(el, janji) {
+  const h = await Promise.resolve(janji).catch(() => "");
+  if (el?.isConnected) { if (h) el.outerHTML = h; else el.remove(); }
+}
 export function pasangLain(el, nama, ...arg) {
   if (!el) return;
   saatDekat(el, async () => {

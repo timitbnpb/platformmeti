@@ -13,7 +13,7 @@ pakaiUtuh(); // halaman ini memuat organisasi utuh
 import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
 import { bagKeberlanjutan } from "/o_keberlanjutan.js";
-import { bagianOrg, pasangLain } from "/tertaut.js";
+import { bagianOrg, pasangLain, susulkan, wadahSusul } from "/tertaut.js";
 import { garisWaktu, pasangWaktu, tanamAnalisis } from "/inti/terpadu.js";
 import { tertautOrg, medanP19, persenLengkap } from "/o_rapor.js";
 import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagLinimasa, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
@@ -66,6 +66,8 @@ async function mulai() {
   let id = idJalur();
   if (id.startsWith("dn_")) return (await import("/dunia.js")).profilDunia(akar, id); // pemain dunia tanpa profil direktori
   let org, proyek, prog, reg, berT, orang, mitra, foto, kbl;
+  /* diminta sekarang bersama berkas utama; dipakai di bawah lewat promise yang sama (muat() menyimpannya) */
+  muatSensus().catch(() => {}); for (const n of ["riset_kampus", "paten", "tkdn_produk", "penyedia_teknologi", "proyek_terpadu"]) muat(n).catch(() => {});
   try {
     [org, proyek, prog, reg, berT, orang, mitra, foto, kbl] = await Promise.all(["organisasi", "proyek", "program", "regulasi", "berita", "orang", "mitra-meti"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("keberlanjutan").catch(() => ({}))));
   } catch { akar.innerHTML = galatHtml("pf.galat"); return; }
@@ -104,8 +106,6 @@ async function mulai() {
   const [rk, pat] = await Promise.all([muat("riset_kampus").catch(() => null), muat("paten").catch(() => null)]);
   const kamp = rk?.baris?.find((b) => (b.organisasi_id || []).includes(id));
   const ris = bagRiset({ k: kamp, paten: (pat?.baris || []).filter((p) => (p.organisasi_id || []).includes(id)), sumber: esc(t("rp.sumber", { nama: kamp?.nama || o.nama })) });
-  const dataBaru = await bagianOrg(id, { proyekAda: new Set(proyek.baris.map((p) => p.id)) }).catch(() => "");
-  const terkait = await terkaitHtml("org", id, { kecuali: ["proyek", "berita", "regulasi", "orang", "program"] });
   const [tkdn, penyedia, terpadu] = await Promise.all(["tkdn_produk", "penyedia_teknologi", "proyek_terpadu"].map((n) => muat(n).catch(() => null)));
   const x = tertautOrg(o, { tkdn, penyedia, terpadu });
   const butir = medanP19(o, x, { nProyek: rows.length, mw: kapMw, nPengurus: pengurus.length, nBerita: beritas.length, nMitra: rel.length + (o.relasi?.length || 0) + (S.rantai?.tautan || []).filter((y) => y.pemasok_id === id || y.pelanggan_id === id).length });
@@ -113,7 +113,7 @@ async function mulai() {
     + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpDidanai"></div><div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
-    + tercatatHtml(x, { tkdn, terpadu, adaProyek: idProyek }) + ris.html + kb.html + dataBaru + '<div id="tlLain" class="jm-hantu"></div>' + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + raporHtml(o, butir)
+    + tercatatHtml(x, { tkdn, terpadu, adaProyek: idProyek }) + ris.html + kb.html + wadahSusul("tlBaru") + '<div id="tlLain" class="jm-hantu"></div>' + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + wadahSusul("tlTerkait") + raporHtml(o, butir)
     + `</div>`;
   pasangRingkas(akar, o);
   import("/uang_proyek.js").then((m) => m.pasangDidanai(document.getElementById("tpDidanai"), o.nama, idProyek)).catch(() => {}); // proyek yang didanai (UP-11), tautan dua arah
@@ -142,6 +142,8 @@ async function mulai() {
       tahap: (per?.baris || []).filter((x) => idProyek.has(x.proyek_id)).map((x) => ({ tgl: x.tanggal, judul: x.judul, url: x.sumber_url })) }));
   });
   petaTitik(document.getElementById("pfPeta"), tampilProyek, {});
+  await Promise.all([susulkan(akar.querySelector("#tlBaru"), bagianOrg(id, { proyekAda: new Set(proyek.baris.map((p) => p.id)) })),
+    susulkan(akar.querySelector("#tlTerkait"), terkaitHtml("org", id, { kecuali: ["proyek", "berita", "regulasi", "orang", "program"] }))]);
   saringTerkait(akar, new Set(rel.map((r) => r.x?.id).filter(Boolean)));
   navLoncat(akar);
 }

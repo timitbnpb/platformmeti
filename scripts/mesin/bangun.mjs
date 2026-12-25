@@ -159,15 +159,19 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   const reg = JSON.parse(readFileSync(join(sumber, "data/regulasi.json"), "utf8"));
   writeFileSync(join(tujuan, "data/regulasi.ringkas.json"), JSON.stringify({ ...reg, baris: reg.baris.map((r) => Object.fromEntries(Object.entries(r).filter(([k]) => !KOLOM_BERAT_REGULASI.includes(k)))) }));
 
+  // tinggi akhir wadah yang isinya datang belakangan (dicatat tests/e2e-browser/geser.spec.mjs): tempatnya disiapkan supaya isi halaman tidak meloncat
+  const tinggi = JSON.parse(readFileSync(join(AKAR, "data/tinggi_wadah.json"), "utf8")), MEDIA = { hp: "(max-width:639px)", lebar: "(min-width:1024px)" };
+  const gayaTinggi = (n) => Object.entries(tinggi[n] || {}).map(([l, w]) => `@media ${MEDIA[l]}{${Object.entries(w).map(([s, t]) => `html:not(.jm-siap) ${s === "kepala" ? `body:not(:has(#remah)){padding-top:calc(var(--top) + ${t}px)}` : s === "kaki" ? "#kaki{visibility:hidden}" : `${s}{min-height:${t}px}`}`).join("")}}`).join("");
   const ringkas = [];
   for (const { p, isi } of html) {
+    const nama = jalur(p).slice(1, -5), gt = gayaTinggi(nama), tautTinggi = gt ? `<link rel="stylesheet" href="${tulis(`t_${nama}-${sidik(gt)}.css`, gt)}">` : "";
     const kh = kamusHal.get(p), modul = [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1]);
     const awal = new Set(modul.flatMap((j) => [...jangkau(pintuKe.get(j), false)].slice(1)));
     const muat = [...awal].map((o) => `<link rel="modulepreload" href="${o}">`).join("") + (modul.length ? [kamusInti.id, kh.id].map((u) => `<link rel="preload" as="fetch" href="${u}" crossorigin>`).join("") : "");
     const peta = JSON.stringify(Object.fromEntries(BAHASA.map((b) => [b, [kamusInti[b], kh[b]]]))).replaceAll('"', "&quot;");
     const malas = kamusMalas.has(p) ? ` data-kamus-malas="${JSON.stringify(kamusMalas.get(p)).replaceAll('"', "&quot;")}"` : "";
     const jadi = gantiSisip(gantiCss(isi)).replace(/<link rel="modulepreload"[^>]*>\n?/g, "").replace(/(<script src=")([^"]+)"/g, (m, a, j) => (klasik.has(j) ? a + klasik.get(j) + '"' : m)).replace(/(<script type="module" src=")([^"?]+)"/g, (m, a, j) => (jsHtml.has(j) ? a + jsHtml.get(j) + '"' : m))
-      .replace(/<html\b/, `<html data-v="${versi}" data-kamus="${peta}"${malas}`).replace("</head>", muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
+      .replace(/<html\b/, `<html data-v="${versi}" data-kamus="${peta}"${malas}`).replace("</head>", tautTinggi + muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
     writeFileSync(join(tujuan, jalur(p)), jadi);
     ringkas.push({ hal: jalur(p), berkas: awal.size + modul.length, js: [...awal, ...modul.map((j) => pintuKe.get(j))].reduce((n, o) => n + statSync(join(tujuan, o)).size, 0), kamus: statSync(join(tujuan, kh.id)).size + statSync(join(tujuan, kamusInti.id)).size });
   }

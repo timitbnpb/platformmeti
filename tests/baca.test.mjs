@@ -8,7 +8,7 @@ const baca = (f) => readFileSync(new URL("../public/" + f, import.meta.url), "ut
 const gudang = (awal = {}) => ({ m: new Map(Object.entries(awal)), getItem(k) { return this.m.get(k) ?? null; }, setItem(k, v) { this.m.set(k, v); }, removeItem(k) { this.m.delete(k); } });
 function tema(localStorage) {
   const d = { dataset: {} }, sisip = [];
-  vm.runInNewContext(baca("tema.js"), { localStorage, document: { documentElement: d, head: { insertAdjacentHTML: (_, h) => sisip.push(h) } } });
+  vm.runInNewContext(baca("tema.js"), { localStorage, addEventListener() {}, document: { documentElement: d, head: { insertAdjacentHTML: (_, h) => sisip.push(h) } } });
   return { d: { ...d.dataset }, sisip: sisip.join("") };
 }
 
