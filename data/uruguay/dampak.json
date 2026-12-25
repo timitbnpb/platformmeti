@@ -163,7 +163,9 @@
    "d13",
    "d14",
    "d15"
-  ]
+  ],
+  "pembangkitan_twh": 17.2,
+  "pembangkitan_tahun": 2024
  },
  "indonesia_kini": {
   "porsi_listrik_terbarukan": 0.163,

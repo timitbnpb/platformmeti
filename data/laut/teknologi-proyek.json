@@ -807,8 +807,8 @@
    "org_id": [],
    "status": "uji-coba",
    "hasil": {
-    "id": "Tongkang minimal 12 m dengan empat bandul; percobaan sejak 2002. Daya terukur tidak ditemukan; penemu mengklaim sedikitnya 20 kW per tongkang. Hitungan penemu: balik modal sekitar 12 tahun.",
-    "en": "A barge of at least 12 m with four pendulums, tried since 2002. No measured power found. Inventor estimates a 12 year payback. The inventor claims at least 20 kW per barge (not independently measured)."
+    "id": "Tongkang minimal 12 m dengan empat bandul; percobaan sejak 2002. Daya terukur tidak ditemukan; penemu mengklaim sedikitnya 20 kW per tongkang. Hitungan penemu: balik modal sekitar 12 tahun. Kondisi setelah percobaan itu tidak diketahui.",
+    "en": "A barge of at least 12 m with four pendulums, tried since 2002. No measured power found. Inventor estimates a 12 year payback. The inventor claims at least 20 kW per barge (not independently measured). Its condition after that trial is unknown."
    },
    "sumber_ids": [
     "tp-validnews"
@@ -1094,8 +1094,8 @@
    ],
    "status": "uji-coba",
    "hasil": {
-    "id": "5 kW di Nusa Penida awal 2009 dan 10 kVA akhir 2009 (klaim tim); rencana lebih dari 80 kW pada 2012 sampai 2014 tidak ditemukan terwujud.",
-    "en": "5 kW at Nusa Penida in early 2009 and 10 kVA by late 2009 (team claim); the planned 80 kW plus stage for 2012 to 2014 was not found realised."
+    "id": "5 kW di Nusa Penida awal 2009 dan 10 kVA akhir 2009 (klaim tim); rencana lebih dari 80 kW pada 2012 sampai 2014 tidak ditemukan terwujud. Kondisi setelah percobaan itu tidak diketahui.",
+    "en": "5 kW at Nusa Penida in early 2009 and 10 kVA by late 2009 (team claim); the planned 80 kW plus stage for 2012 to 2014 was not found realised. Its condition after that trial is unknown."
    },
    "sumber_ids": [
     "tp-itbtfiles",

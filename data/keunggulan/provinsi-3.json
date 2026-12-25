@@ -1450,8 +1450,8 @@
    "en": "Provincial solar, wind, hydro, bioenergy and ocean potential are still 2015 data; no official provincial update was found."
   },
   {
-   "id": "Potensi hidro Bali, NTB, dan NTT hanya tersedia sebagai total kelompok 624 MW; hidro dan laut beberapa provinsi tidak tercantum (null, bukan nol).",
-   "en": "Hydro potential for Bali, NTB and NTT is only given as a 624 MW group total; hydro and ocean are missing for some provinces (null, not zero)."
+   "id": "Potensi hidro Bali, NTB, dan NTT hanya tersedia sebagai total kelompok 624 MW; hidro dan laut beberapa provinsi tidak tercantum (kosong berarti belum ada data, bukan nol).",
+   "en": "Hydro potential for Bali, NTB and NTT is only given as a 624 MW group total; hydro and ocean are missing for some provinces (blank means no data, not zero)."
   },
   {
    "id": "Kapasitas PLTS atap terpasang dan antrean per provinsi tidak ditemukan.",

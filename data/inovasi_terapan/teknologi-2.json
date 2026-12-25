@@ -2839,7 +2839,7 @@
  ],
  "celah": [
   {
-   "id": "Skala trl dan kesiapan_indonesia (0 sampai 4) adalah penilaian peneliti dari bukti yang dibaca: 0 belum ada kegiatan, 1 kajian, 2 purwarupa atau percontohan, 3 terpasang komersial terbatas, 4 meluas. Kolom cocok_di sebagian juga pertimbangan peneliti.",
+   "id": "Skala TRL dan kesiapan Indonesia (0 sampai 4) adalah penilaian peneliti dari bukti yang dibaca: 0 belum ada kegiatan, 1 kajian, 2 purwarupa atau percontohan, 3 terpasang komersial terbatas, 4 meluas. Daftar wilayah yang cocok sebagian juga pertimbangan peneliti.",
    "en": "The trl and readiness (0 to 4) scores are researcher judgement from the evidence read: 0 none, 1 study, 2 prototype or pilot, 3 limited commercial, 4 widespread. Some site suitability notes are also judgement."
   },
   {
@@ -2883,8 +2883,8 @@
    "en": "Not found: recent Indonesian pico hydro operating data, tropical dry robot trials, Cirata water quality, industrial thermal storage in Indonesia, and TPS3R pyrolysis mass balances."
   },
   {
-   "id": "Beberapa sumber tidak mencantumkan tanggal terbit, jadi tanggal diisi null.",
-   "en": "Some sources show no publication date, so tanggal is null."
+   "id": "Beberapa sumber tidak mencantumkan tanggal terbit, jadi tanggalnya kosong.",
+   "en": "Some sources show no publication date, so the date is blank."
   },
   {
    "id": "Status operasi sekarang pembangkit biner percontohan di Lahendong (GFZ, dan unit 500 kW uji Pertamina Geothermal) tidak ditemukan.",

@@ -22,6 +22,10 @@
   {
    "id": "wilayah",
    "ikon": "wilayah"
+  },
+  {
+   "id": "potensi",
+   "ikon": "mahkota"
   }
  ],
  "lapisan": [
@@ -233,6 +237,14 @@
    "adapter": "generik_titik",
    "berkas": "/data/global/pabrik_dunia.json",
    "ikon": "pabrik"
+  },
+  {
+   "id": "potensi",
+   "kelompok": "potensi",
+   "jenis": "koroplet",
+   "adapter": "potensi",
+   "berkas": "/data/potensi/lapisan.json",
+   "ikon": "mahkota"
   }
  ]
 }

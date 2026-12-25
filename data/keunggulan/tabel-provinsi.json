@@ -75,8 +75,8 @@
    },
    "tahun": 2025,
    "arti": {
-    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Cadangan (terkira dan terbukti) adalah bagian yang dinilai layak ditambang. Logam terkandung ada di isian logam_ton.",
-    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Reserves (probable and proved) are the part judged mineable. Contained metal is in logam_ton."
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Cadangan (terkira dan terbukti) adalah bagian yang dinilai layak ditambang. Angka ini berat bijih, bukan berat logam.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Reserves (probable and proved) are the part judged mineable. This is ore weight, not metal weight."
    },
    "nilai": {
     "11": null,
@@ -177,8 +177,8 @@
    },
    "tahun": 2025,
    "arti": {
-    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Satuan tonase basah. Sumber daya ada di isian sumber_daya dan tidak dijumlah dengan cadangan.",
-    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Wet tonnage. Resources are in sumber_daya and are not added to reserves."
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Satuan tonase basah. Sumber daya dihitung terpisah dan tidak dijumlah dengan cadangan.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Wet tonnage. Resources are counted separately and are not added to reserves."
    },
    "nilai": {
     "11": null,
@@ -279,8 +279,8 @@
    },
    "tahun": 2025,
    "arti": {
-    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Tonase bijih, bukan logam. Sumber daya bijih ada di isian sumber_daya.",
-    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Ore tonnage, not metal. Ore resources are in sumber_daya."
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Tonase bijih, bukan logam.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Ore tonnage, not metal."
    },
    "nilai": {
     "11": 53300000,
@@ -381,8 +381,8 @@
    },
    "tahun": 2025,
    "arti": {
-    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Dipakai tonase logam karena bijih timah di neraca bersatuan meter kubik. Sumber daya logam ada di isian sumber_daya.",
-    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Metal tonnage is used because tin ore is reported in cubic metres. Metal resources are in sumber_daya."
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Dipakai tonase logam karena bijih timah di neraca bersatuan meter kubik.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Metal tonnage is used because tin ore is reported in cubic metres."
    },
    "nilai": {
     "11": null,
@@ -1545,10 +1545,6 @@
   {
    "id": "Ubi kayu 2025 berasal dari kutipan pihak ketiga; tabel resmi Kementerian Pertanian 2025 tidak didapat.",
    "en": "2025 cassava figures are a third party quotation; the official 2025 ministry table was not obtained."
-  },
-  {
-   "id": "Luas panen ubi kayu dan jagung per provinsi belum ada di peta.",
-   "en": "Cassava and maize harvested areas are not included as layers."
   },
   {
    "id": "Tonase sekam padi, molase, tandan kosong, dan limbah sawit tidak diturunkan karena butuh faktor konversi; hanya produksi utamanya.",

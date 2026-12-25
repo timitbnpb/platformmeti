@@ -1490,7 +1490,8 @@
    "tahun": 2024,
    "sumber": [
     "u23"
-   ]
+   ],
+   "id": "hemat_pendukung"
   },
   {
    "label": {
@@ -1565,7 +1566,8 @@
    "tahun": 2024,
    "sumber": [
     "u23"
-   ]
+   ],
+   "id": "hemat_pengkritik"
   }
  ],
  "kerja": [
@@ -1583,7 +1585,8 @@
    "sumber": [
     "u2",
     "u8"
-   ]
+   ],
+   "id": "kerja_pendukung"
   },
   {
    "label": {
@@ -1598,7 +1601,8 @@
    "tahun": 2020,
    "sumber": [
     "u26"
-   ]
+   ],
+   "id": "kerja_pengkritik"
   },
   {
    "label": {

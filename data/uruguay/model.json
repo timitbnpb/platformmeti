@@ -614,7 +614,8 @@
     "nilai": 150,
     "min": 109,
     "maks": 300,
-    "satuan": "usd/kwh"
+    "satuan": "usd/kwh",
+    "katalog": 470
    },
    "capex_2040": 90,
    "opex_persen": 0.025,
@@ -1077,8 +1078,8 @@
    "en": "Load profile is Java-Bali only, one dry-season weekday; no outer-island or wet-season profile. Captive industry has flatter load."
   },
   {
-   "id": "Umur dan opex transmisi, biaya kabel laut antarpulau, faktor kerja baterai, transmisi, dan PLTA pompa tidak ditemukan (null).",
-   "en": "Transmission lifetime and opex, subsea cable cost, job factors for batteries, transmission and pumped hydro were not found (null)."
+   "id": "Umur dan opex transmisi, biaya kabel laut antarpulau, faktor kerja baterai, transmisi, dan PLTA pompa tidak ditemukan.",
+   "en": "Transmission lifetime and opex, subsea cable cost, job factors for batteries, transmission and pumped hydro were not found."
   },
   {
    "id": "Capex baterai kajian platform (150 USD/kWh) jauh di bawah katalog ESDM (470 USD/kWh, 2023); perlu diputuskan sebelum hasil diterbitkan.",

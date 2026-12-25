@@ -2398,8 +2398,8 @@
  ],
  "celah": [
   {
-   "id": "Cadangan dan produksi nikel India, Vietnam, Malaysia, Thailand, Turki, Kenya, Chili tidak dirinci di lembar USGS; diisi null.",
-   "en": "USGS does not itemise nickel for India, Viet Nam, Malaysia, Thailand, Turkiye, Kenya and Chile; set to null."
+   "id": "Cadangan dan produksi nikel India, Vietnam, Malaysia, Thailand, Turki, Kenya, Chili tidak dirinci di lembar USGS.",
+   "en": "USGS does not itemise nickel for India, Viet Nam, Malaysia, Thailand, Turkiye, Kenya and Chile."
   },
   {
    "id": "LCOE surya Indonesia dan sebagian besar pembanding tidak tersedia di ringkasan IRENA 2025; biaya terpasang per negara tidak diambil.",

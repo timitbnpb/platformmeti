@@ -2112,8 +2112,8 @@
  ],
  "celah": [
   {
-   "id": "Lama penerapan (lama_bulan) dikosongkan untuk semua teknologi karena tidak ada sumber yang dibuka menyebutnya.",
-   "en": "Implementation duration is null for all entries because no opened source states it."
+   "id": "Lama penerapan dikosongkan untuk semua teknologi karena tidak ada sumber yang dibuka menyebutnya.",
+   "en": "Implementation duration is blank for all entries because no opened source states it."
   },
   {
    "id": "TRL dan skor kesiapan Indonesia adalah penilaian peneliti dari bukti yang dibaca. Skala kesiapan: 0 belum ada, 1 kajian atau usulan, 2 purwarupa atau percontohan awal, 3 terpasang terbatas atau komersial belum merata, 4 diterapkan luas.",

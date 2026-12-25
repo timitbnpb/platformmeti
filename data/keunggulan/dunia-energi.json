@@ -26,8 +26,8 @@
       "e3"
      ],
      "catatan": {
-      "id": "ESDM menyebut angka sumber daya; laman lain menulis 23.765,5 MW (e4).",
-      "en": "ESDM calls this resource; another report gives 23,765.5 MW (e4)."
+      "id": "ESDM menyebut angka sumber daya; laman lain menulis 23.765,5 MW.",
+      "en": "ESDM calls this resource; another report gives 23,765.5 MW."
      }
     },
     {
@@ -44,8 +44,8 @@
       "e2"
      ],
      "catatan": {
-      "id": "ESDM mencatat 2.744 MW (e3, e18). IRENA mencatat 2.743,76 MW dan menempatkan Indonesia pertama karena angka Amerika Serikat di IRENA 2.695,5 MW (pangsa 17,6%, e1).",
-      "en": "ESDM records 2,744 MW (e3, e18). IRENA records 2,743.76 MW and ranks Indonesia first because its US figure is 2,695.5 MW (17.6% share, e1)."
+      "id": "ESDM mencatat 2.744 MW. IRENA mencatat 2.743,76 MW dan menempatkan Indonesia pertama karena angka Amerika Serikat di IRENA 2.695,5 MW (pangsa 17,6%).",
+      "en": "ESDM records 2,744 MW. IRENA records 2,743.76 MW and ranks Indonesia first because its US figure is 2,695.5 MW (17.6% share)."
      }
     },
     {
@@ -496,8 +496,8 @@
       "e17"
      ],
      "catatan": {
-      "id": "Angka resmi potensi, bukan cadangan. IESR memperkirakan hingga 7,7 TW (e7).",
-      "en": "Official potential, not a reserve. IESR estimates up to 7.7 TW (e7)."
+      "id": "Angka resmi potensi, bukan cadangan. IESR memperkirakan hingga 7,7 TW.",
+      "en": "Official potential, not a reserve. IESR estimates up to 7.7 TW."
      }
     },
     {
@@ -987,8 +987,8 @@
       "e10"
      ],
      "catatan": {
-      "id": "Peringkat dan pangsa memakai IRENA hidro terbarukan (total 1.236 GW, tanpa pompa). IHA menghitung 1.469 GW termasuk pompa (e10).",
-      "en": "Rank and share use IRENA renewable hydro (1,236 GW total, excluding pumped). IHA counts 1,469 GW including pumped (e10)."
+      "id": "Peringkat dan pangsa memakai IRENA hidro terbarukan (total 1.236 GW, tanpa pompa). IHA menghitung 1.469 GW termasuk pompa.",
+      "en": "Rank and share use IRENA renewable hydro (1,236 GW total, excluding pumped). IHA counts 1,469 GW including pumped."
      }
     },
     {
@@ -2161,8 +2161,8 @@
       "e13"
      ],
      "catatan": {
-      "id": "Penilaian tingkat tinggi per cekungan migas, belum terbukti lewat pengeboran. Ditjen Migas menulis 573 miliar ton (e16).",
-      "en": "High-level basin assessment, not proven by drilling. The oil and gas directorate writes 573 billion (e16)."
+      "id": "Penilaian tingkat tinggi per cekungan migas, belum terbukti lewat pengeboran. Ditjen Migas menulis 573 miliar ton.",
+      "en": "High-level basin assessment, not proven by drilling. The oil and gas directorate writes 573 billion."
      }
     },
     {

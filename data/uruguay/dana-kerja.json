@@ -1505,8 +1505,8 @@
    "en": "Readiness and job-transfer scores are the researcher's judgement, not published figures."
   },
   {
-   "id": "per_gw adalah turunan: hari orang IRENA untuk PLTS 50 MW dikali 20, dibagi 260 hari kerja per tahun (asumsi). Untuk rancang, bangun, pabrik satuannya orang-tahun per GW; untuk operasi orang yang bekerja tiap tahun per GW. Skala linear dari 50 MW dan data 2017 cenderung melebihkan untuk proyek besar.",
-   "en": "per_gw is derived: IRENA person-days for a 50 MW solar plant times 20, divided by 260 working days (assumption). Design, construction and factory values are person-years per GW; operations are people employed each year per GW. Linear scaling of 2017 data likely overstates large projects."
+   "id": "Kebutuhan tenaga kerja per GW adalah turunan: hari orang IRENA untuk PLTS 50 MW dikali 20, dibagi 260 hari kerja per tahun (asumsi). Untuk rancang, bangun, pabrik satuannya orang-tahun per GW; untuk operasi orang yang bekerja tiap tahun per GW. Skala linear dari 50 MW dan data 2017 cenderung melebihkan untuk proyek besar.",
+   "en": "Jobs needed per GW are derived: IRENA person-days for a 50 MW solar plant times 20, divided by 260 working days (assumption). Design, construction and factory values are person-years per GW; operations are people employed each year per GW. Linear scaling of 2017 data likely overstates large projects."
   },
   {
    "id": "Faktor lain jauh berbeda: data kerja platform (Rutovitz 2015) memakai faktor dasar 13 tahun kerja per MW untuk konstruksi surya dan 6,8 untuk panas bumi, sebelum pengali kawasan; Project InnerSpace menyebut 10,7 tahun kerja per MW konstruksi panas bumi dan 0,4 posisi per MW operasi. Jangan campur metode.",

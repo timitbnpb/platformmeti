@@ -407,7 +407,10 @@
     "hidro_kw": null
    },
    "tahun": 2011,
-   "status": "terpasang, kinerja belum maksimal menurut laman 2017",
+   "status": {
+    "id": "terpasang, kinerja belum maksimal menurut laman 2017",
+    "en": "installed, underperforming according to a 2017 page"
+   },
    "hasil": {
     "id": "Menurut ESDM 2017: sekitar 90 kW, 56 kW dari 34 kincir, total kebutuhan 22,5 kW; optimalisasi angin baru 30%, surya hingga 80%. Angka surya dan baterai dihitung dari sumber. Studi 2014 mencatat tahap sebelumnya 17 kW surya dan 45 kW angin; angka biaya studi itu hasil simulasi.",
     "en": "Per the energy ministry in 2017: about 90 kW, 56 kW from 34 turbines, 22.5 kW total demand; wind optimisation only 30%, solar up to 80%. Solar and battery figures are derived. A 2014 study lists an earlier 17 kW solar and 45 kW wind; its cost figures are simulated."
@@ -439,7 +442,10 @@
     "hidro_kw": 0
    },
    "tahun": 2022,
-   "status": "terpasang",
+   "status": {
+    "id": "terpasang",
+    "en": "installed"
+   },
    "hasil": {
     "id": "3,5 MWac surya terpadu dengan diesel. Kapasitas baterai berbeda antar sumber: 3 MWh menurut pemasok (2022), 1,8 MWh menurut berita 2025. Produksi 6.779 MWh per tahun adalah perkiraan pemasok.",
     "en": "3.5 MWac solar integrated with diesel. Sources differ on storage: 3 MWh per the supplier (2022), 1.8 MWh per a 2025 report. 6,779 MWh a year is a supplier estimate."
@@ -472,7 +478,10 @@
     "hidro_kw": 0
    },
    "tahun": 2026,
-   "status": "dibangun",
+   "status": {
+    "id": "dibangun",
+    "en": "under construction"
+   },
    "hasil": {
     "id": "4,5 MW surya, baterai LFP 9 MWh, pengelola energi dan SCADA; beban puncak pulau 18 MW.",
     "en": "4.5 MW solar, 9 MWh LFP storage, EMS and SCADA; island peak load 18 MW."
@@ -503,7 +512,10 @@
     "hidro_kw": null
    },
    "tahun": 2006,
-   "status": "berhenti",
+   "status": {
+    "id": "berhenti",
+    "en": "stopped"
+   },
    "hasil": {
     "id": "Dua turbin hingga 80 kW tersambung jaringan bersama diesel sejak 2006, menghasilkan 164,7 MWh sampai September 2007. Tulisan perjalanan 2020 menyebutnya hanya beroperasi sekitar setahun lalu mangkrak.",
     "en": "Two turbines of up to 80 kW on the grid with diesel from 2006, producing 164.7 MWh by September 2007. A 2020 travel article says they ran about a year and then sat idle."
@@ -535,7 +547,10 @@
     "hidro_kw": null
    },
    "tahun": null,
-   "status": "terpasang, turbin bermasalah",
+   "status": {
+    "id": "terpasang, turbin bermasalah",
+    "en": "installed, turbine faulty"
+   },
    "hasil": {
     "id": "Studi 2024 mencatat turbin angin tidak berfungsi dengan baik. Angka biaya dalam studi itu hasil optimasi simulasi.",
     "en": "A 2024 study notes the wind generator was not functioning properly. Its cost figures come from simulated optimisation."
@@ -566,7 +581,10 @@
     "hidro_kw": null
    },
    "tahun": 2008,
-   "status": "terpasang pada 2008, kondisi kini tidak diketahui",
+   "status": {
+    "id": "terpasang pada 2008, kondisi kini tidak diketahui",
+    "en": "installed in 2008, current condition unknown"
+   },
    "hasil": {
     "id": "Sekitar 300 rumah, beroperasi sejak Maret 2008, diesel 135 kVA. Kenaikan layanan 12 ke 24 jam dan biaya US$0,55 per kWh (US$0,514 di isi makalah) adalah perkiraan simulasi.",
     "en": "About 300 households, operating since March 2008, with 135 kVA diesel. The 12 to 24 hour service and US$0.55 per kWh (US$0.514 in the paper body) are simulation expectations."
@@ -597,7 +615,10 @@
     "hidro_kw": null
    },
    "tahun": null,
-   "status": "beroperasi per 2015, kondisi kini tidak diketahui",
+   "status": {
+    "id": "beroperasi per 2015, kondisi kini tidak diketahui",
+    "en": "operating as of 2015, current condition unknown"
+   },
    "hasil": {
     "id": "20 turbin 500 W melayani sekitar 20 rumah; sumber hanya menyebut angin.",
     "en": "Twenty 500 W turbines serving about 20 houses; the source describes wind only."
@@ -628,7 +649,10 @@
     "hidro_kw": null
    },
    "tahun": 2026,
-   "status": "terpasang, masih dievaluasi",
+   "status": {
+    "id": "terpasang, masih dievaluasi",
+    "en": "installed, still under evaluation"
+   },
    "hasil": {
     "id": "Surya 78 kWp, baterai, turbin angin, dan sel bahan bakar hidrogen; layanan naik dari 12 ke 24 jam untuk sekitar 44 sampai 45 keluarga. Penurunan biaya pokok Rp16.700 ke Rp12.300 per kWh adalah klaim PLN.",
     "en": "78 kWp solar, battery, wind turbine and hydrogen fuel cell; service rose from 12 to 24 hours for about 44 to 45 households. The drop from Rp16,700 to Rp12,300 per kWh is a PLN claim."
@@ -660,7 +684,10 @@
     "hidro_kw": 30
    },
    "tahun": 2018,
-   "status": "diresmikan 2018, kondisi kini tidak diketahui",
+   "status": {
+    "id": "diresmikan 2018, kondisi kini tidak diketahui",
+    "en": "opened in 2018, current condition unknown"
+   },
    "hasil": {
     "id": "Surya 1,2 MWp, baterai, mikrohidro 30 kW, dan genset untuk 400 rumah dan 41 fasilitas umum.",
     "en": "1.2 MWp solar, battery, 30 kW micro-hydro and generator for 400 houses and 41 public facilities."
@@ -691,7 +718,10 @@
     "hidro_kw": 0
    },
    "tahun": 2021,
-   "status": "terpasang, gagal melayani 24 jam",
+   "status": {
+    "id": "terpasang, gagal melayani 24 jam",
+    "en": "installed, unable to supply 24 hours"
+   },
    "hasil": {
     "id": "Tanpa diesel; beban puncak malam naik lebih dari 600% dalam enam bulan pertama dan layanan 24 jam gagal. Perbaikan dengan baterai 2.800 kWh dan diesel 190 kW baru usulan simulasi.",
     "en": "No diesel; night peak load rose by more than 600% in the first six months and 24 hour supply failed. The fix with 2,800 kWh storage and 190 kW diesel is only a simulated proposal."
@@ -722,7 +752,10 @@
     "hidro_kw": null
    },
    "tahun": 2016,
-   "status": "diresmikan 2016, kondisi kini tidak diketahui",
+   "status": {
+    "id": "diresmikan 2016, kondisi kini tidak diketahui",
+    "en": "opened in 2016, current condition unknown"
+   },
    "hasil": {
     "id": "350 kW surya mendukung PLTD Daruba.",
     "en": "350 kW solar supporting the Daruba diesel plant."
@@ -753,7 +786,10 @@
     "hidro_kw": null
    },
    "tahun": null,
-   "status": "beroperasi",
+   "status": {
+    "id": "beroperasi",
+    "en": "operating"
+   },
    "hasil": {
     "id": "530 kWp dengan baterai untuk sekitar 2.180 warga; sumber tidak menyebut angin atau diesel.",
     "en": "530 kWp with storage for about 2,180 residents; the source mentions neither wind nor diesel."
@@ -786,7 +822,10 @@
     "hidro_kw": 0
    },
    "tahun": null,
-   "status": "beroperasi",
+   "status": {
+    "id": "beroperasi",
+    "en": "operating"
+   },
    "hasil": {
     "id": "Dirancang memasok lebih dari 65% kebutuhan tahunan dari energi terbarukan (target pengembang); pada November 2015 pernah hampir 33 jam 100% terbarukan. Ada roda gila dan resistor dinamis.",
     "en": "Designed to supply over 65% of annual demand from renewables (developer target); in November 2015 it ran nearly 33 hours at 100%. Uses a flywheel and dynamic resistor."
@@ -820,7 +859,10 @@
     "hidro_kw": 0
    },
    "tahun": null,
-   "status": "beroperasi",
+   "status": {
+    "id": "beroperasi",
+    "en": "operating"
+   },
    "hasil": {
     "id": "Porsi terbarukan hingga 60%, tanpa diesel sekitar separuh tahun; resistor 1,5 MW dan diesel-UPS roda gila 850 kVA.",
     "en": "Up to 60% renewable, diesel off about half the year; 1.5 MW resistor and 850 kVA flywheel diesel-UPS."
@@ -851,7 +893,10 @@
     "hidro_kw": null
    },
    "tahun": 2014,
-   "status": "beroperasi",
+   "status": {
+    "id": "beroperasi",
+    "en": "operating"
+   },
    "hasil": {
     "id": "Angin dan pompa air; 43,7% terbarukan pada 2024, 1.049 jam 100% pada 2025.",
     "en": "Wind and pumped hydro; 43.7% renewable in 2024, 1,049 hours at 100% in 2025."
@@ -883,7 +928,10 @@
     "hidro_kw": 0
    },
    "tahun": 2016,
-   "status": "dipasang 2016, data kinerja lanjutan tidak ditemukan",
+   "status": {
+    "id": "dipasang 2016, data kinerja lanjutan tidak ditemukan",
+    "en": "installed in 2016, no later performance data found"
+   },
    "hasil": {
     "id": "Surya 1,4 MW dan baterai 6 MWh; penghematan sekitar 110.000 galon per tahun adalah klaim pembuat.",
     "en": "1.4 MW solar and 6 MWh storage; about 110,000 gallons a year saved is a maker claim."
@@ -914,7 +962,10 @@
     "hidro_kw": 0
    },
    "tahun": null,
-   "status": "beroperasi per 2021",
+   "status": {
+    "id": "beroperasi per 2021",
+    "en": "operating as of 2021"
+   },
    "hasil": {
     "id": "Porsi terbarukan 15% menjadi 65% dan lebih dari 52 hari 100% pada tahun pertama (klaim pemasok).",
     "en": "Renewable share from 15% to 65% and over 52 days at 100% in year one (supplier claim)."
@@ -945,7 +996,10 @@
     "hidro_kw": 30000
    },
    "tahun": 2014,
-   "status": "beroperasi",
+   "status": {
+    "id": "beroperasi",
+    "en": "operating"
+   },
    "hasil": {
     "id": "Lebih dari 99% terbarukan sejak 2014: hidro sekitar 30 MW, angin 9 MW, baterai 3 MW, dan dua roda gila.",
     "en": "Over 99% renewable since 2014: about 30 MW hydro, 9 MW wind, 3 MW battery and two flywheels."
@@ -977,7 +1031,10 @@
     "hidro_kw": 0
    },
    "tahun": 2020,
-   "status": "beroperasi",
+   "status": {
+    "id": "beroperasi",
+    "en": "operating"
+   },
    "hasil": {
     "id": "Angin 18 MW, surya 4 MW, baterai 13 MW/4 MWh, mesin gas 18 MW dan diesel cadangan; porsi terbarukan 54,6% setahun (Juli 2020 sampai Juni 2021), bulanan 47 sampai 59%.",
     "en": "18 MW wind, 4 MW solar, 13 MW/4 MWh battery, 18 MW gas engines and backup diesel; 54.6% renewable over July 2020 to June 2021, 47 to 59% by month."
