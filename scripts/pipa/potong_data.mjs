@@ -22,7 +22,7 @@ export function potongIstilah(d) {
   const { istilah, ...kepala } = d, o = {};
   o['istilah/indeks.json'] = {
     ...kepala, per: PER, n_topik: new Set(istilah.flatMap((x) => x.sumber.filter((s) => s.jenis === 'topik').map((s) => s.ref))).size,
-    istilah: istilah.map(({ id, nama, panjang, alias, kat, resmi }) => ({ id, nama, ...(panjang ? { panjang } : {}), alias, kat, ...(resmi ? { resmi } : {}) })),
+    istilah: istilah.map(({ id, nama, panjang, alias, kat, resmi, tahap }) => ({ id, nama, ...(panjang ? { panjang } : {}), alias, kat, ...(resmi ? { resmi } : {}), ...(tahap ? { tahap } : {}) })),
   };
   for (let i = 0; i < istilah.length; i += PER) o[`istilah/p-${i / PER}.json`] = istilah.slice(i, i + PER).map(({ arti, sumber, terkait }) => ({ arti, sumber, terkait }));
   return o;
