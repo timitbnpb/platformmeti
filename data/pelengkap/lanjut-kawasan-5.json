@@ -1,0 +1,382 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kek_bumi-serpong-damai",
+   "isi": {
+    "tenant": [
+     "Monash University",
+     "BINUS University",
+     "Alpha IVF",
+     "StemCord",
+     "FS Regenera",
+     "Fuji Academy",
+     "ATOP Plastic Surgery",
+     "Seoul Jakarta Plastic Surgery Clinic",
+     "Kaiser Clinic",
+     "One Smart Services",
+     "Increased"
+    ],
+    "tenant_jumlah": 29,
+    "kabupaten_kota": "Kabupaten Tangerang"
+   },
+   "sumber": {
+    "tenant": "https://industri.kontan.co.id/news/mengintip-perkembangan-kek-etki-banten-di-bsd-city",
+    "tenant_jumlah": "https://www.fortuneidn.com/business/kek-etki-banten-catat-investasi-rp2-triliun-02-hs754-6q0nn4",
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/bumi-serpong-damai"
+   }
+  },
+  {
+   "id": "kek_lido",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi sejak 2022 menurut Kemenko Perekonomian; kawasan masih dikembangkan.",
+     "en": "Operating since 2022 per the Coordinating Ministry for Economic Affairs; the zone is still being developed."
+    },
+    "kabupaten_kota": "Kabupaten Bogor"
+   },
+   "sumber": {
+    "status_ops": "https://www.ekon.go.id/publikasi/detail/6970/penguatan-kelembagaan-kek-lido-dukung-akselerasi-investasi-dan-pertumbuhan-ekonomi-daerah",
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-lido"
+   }
+  },
+  {
+   "id": "kek_palu",
+   "isi": {
+    "kabupaten_kota": "Kota Palu"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://id.wikipedia.org/wiki/Kawasan_Ekonomi_Khusus_Palu"
+   }
+  },
+  {
+   "id": "kek_tanjung-kelayang",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Belitung",
+    "status_ops": {
+     "id": "Resmi beroperasi sejak 14 Maret 2019.",
+     "en": "Officially operating since 14 March 2019."
+    }
+   },
+   "sumber": {
+    "kabupaten_kota": "https://setkab.go.id/pemerintah-tetapkan-tanjung-kelayang-belitung-jadi-kawasan-ekonomi-khusus-pariwisata/",
+    "status_ops": "https://nasional.kontan.co.id/news/kek-tanjung-kelayang-beroperasi-jokowi-pendapatan-asli-daerah-bisa-naik-300"
+   }
+  },
+  {
+   "id": "ki_bantaeng_dir",
+   "isi": {
+    "tenant": [
+     "PT Huadi Nickel Alloy Indonesia (smelter nikel)"
+    ],
+    "listrik_kini": {
+     "id": "Jaringan PLN; PT Huadi Nickel Alloy Indonesia mendapat 280 MVA, dengan tambahan 110 MVA dijadwalkan bertahap pada 2023.",
+     "en": "PLN grid; PT Huadi Nickel Alloy Indonesia received 280 MVA, with another 110 MVA scheduled in stages during 2023."
+    },
+    "status_ops": {
+     "id": "Beroperasi; smelter PT Huadi Nickel Alloy Indonesia sudah dipasok PLN sejak 2018.",
+     "en": "Operating; the PT Huadi Nickel Alloy Indonesia smelter has drawn PLN power since 2018."
+    }
+   },
+   "sumber": {
+    "tenant": "https://industri.kontan.co.id/news/pln-siap-tambah-pasokan-listrik-110-mva-ke-huadi-nickel-alloy-indonesia",
+    "listrik_kini": "https://industri.kontan.co.id/news/pln-siap-tambah-pasokan-listrik-110-mva-ke-huadi-nickel-alloy-indonesia",
+    "status_ops": "https://www.idxchannel.com/economics/dukung-operasional-smelter-pln-naikkan-daya-listrik-jadi-80-mva-di-bantaeng/all"
+   }
+  },
+  {
+   "id": "ki_bukitindah_ptindota",
+   "isi": {
+    "tenant": [
+     "Asahimas Flat Glass",
+     "Astra Honda Motor",
+     "Indonesia Koito",
+     "Bio Farma",
+     "B. Braun Medical Indonesia",
+     "Sumi Rubber Indonesia",
+     "Prysmian Cables Indonesia",
+     "Mitsui Chemicals Polyurethanes Indonesia",
+     "Kalbe Morinaga Indonesia"
+    ],
+    "tenant_jumlah": 32,
+    "status_ops": {
+     "id": "Beroperasi sejak 1992; 390 ha dari 700 ha sudah dikembangkan (JETRO, April 2026).",
+     "en": "Operating since 1992; 390 of 700 ha developed (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://news.lifenesia.com/wp-content/uploads/2024/03/%E3%82%A4%E3%83%B3%E3%83%89%E5%A4%A7%E6%88%90%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0%E3%80%80%E5%85%A5%E5%B1%85%E4%BC%81%E6%A5%AD%E4%B8%80%E8%A6%A7%E6%94%B9%E5%AE%9A.pdf",
+    "tenant_jumlah": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_10-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_10-1.pdf"
+   }
+  },
+  {
+   "id": "ki_dragon_dir",
+   "isi": {
+    "tenant_jumlah": 3,
+    "status_ops": {
+     "id": "Beroperasi sejak 2002; 3 perusahaan penyewa (profil BP Batam 2022).",
+     "en": "Operating since 2002; 3 tenant companies (BP Batam 2022 profile)."
+    }
+   },
+   "sumber": {
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_greenlandinternationalin_ptpurade",
+   "isi": {
+    "tenant": [
+     "PT Suzuki Indomobil Motor",
+     "PT Mitsubishi Motors Krama Yudha Indonesia",
+     "PT Astra Honda Motor",
+     "PT Hyundai Motor Manufacturing Indonesia",
+     "PT STT GDC Indonesia (pusat data)"
+    ],
+    "listrik_kini": {
+     "id": "Pasokan beban dasar langsung dari PLN; surya atap bisa dipasang untuk pemakaian sendiri (JETRO, April 2026).",
+     "en": "Baseload supplied directly by PLN; rooftop solar can be installed for own use (JETRO, April 2026)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 2008; okupansi sekitar 95% dari sekitar 2.200 ha (JETRO, April 2026).",
+     "en": "Operating since 2008; about 95% occupancy of roughly 2,200 ha (JETRO, April 2026)."
+    },
+    "rencana_ebt": {
+     "id": "SUN Energy telah memasang PLTS di kawasan ini; total puluhan MW di lebih dari 20 lokasi mencakup juga KIIC dan Jababeka, tanpa rincian per kawasan.",
+     "en": "SUN Energy has installed solar in this estate; its tens of MW across more than 20 sites also cover KIIC and Jababeka, not split per estate."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-2.pdf",
+    "listrik_kini": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-1.pdf",
+    "rencana_ebt": "https://www.metrotvnews.com/read/kWDCz9X6-plts-jadi-fondasi-kawasan-industri-hijau-di-indonesia"
+   }
+  },
+  {
+   "id": "ki_indonesiawedabay_dir",
+   "isi": {
+    "kebutuhan_ket": {
+     "id": "Listrik kawasan masih didominasi PLTU: 6 unit 250 MW dan 8 unit 380 MW, total sekitar 4 GW (Kompas, Januari 2026).",
+     "en": "Estate power is still mainly coal: six 250 MW and eight 380 MW units, about 4 GW in total (Kompas, January 2026)."
+    },
+    "lat": 0.47832,
+    "lng": 127.98363,
+    "rencana_ebt": {
+     "id": "PLTS terpasang sekitar 4,5 MW di atap dan parkiran (Januari 2026); rencana PLTS sampai 2 GW dan PLTB sampai 500 MW.",
+     "en": "About 4.5 MW of solar on roofs and parking areas (January 2026); plans for up to 2 GW solar and 500 MW wind."
+    }
+   },
+   "sumber": {
+    "kebutuhan_ket": "https://lestari.kompas.com/read/2026/01/16/113758286/iwip-target-pangkas-4-juta-co2-per-tahun-lewat-plts-hingga-truk-listrik",
+    "lat": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park",
+    "lng": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park",
+    "rencana_ebt": "https://lestari.kompas.com/read/2026/01/16/113758286/iwip-target-pangkas-4-juta-co2-per-tahun-lewat-plts-hingga-truk-listrik"
+   }
+  },
+  {
+   "id": "ki_jatiluhurindustrialsmart_ptmultio",
+   "isi": {
+    "status_ops": {
+     "id": "Pengembangan dimulai 2019; lahan industri ditawarkan kepada investor.",
+     "en": "Development started in 2019; industrial land is being offered to investors."
+    },
+    "kegiatan": [
+     "Manufaktur",
+     "Logistik"
+    ],
+    "kabupaten_kota": "Kabupaten Purwakarta"
+   },
+   "sumber": {
+    "status_ops": "https://dpmptsp.jabarprov.go.id/investasi-jabar/src/assets/invest/file/JATILUHUR%20INDUSTRIAL%20SMART%20CITY%20(JISC).pdf",
+    "kegiatan": "https://dpmptsp.jabarprov.go.id/investasi-jabar/src/assets/invest/file/JATILUHUR%20INDUSTRIAL%20SMART%20CITY%20(JISC).pdf",
+    "kabupaten_kota": "https://dpmptsp.jabarprov.go.id/investasi-jabar/src/assets/invest/file/JATILUHUR%20INDUSTRIAL%20SMART%20CITY%20(JISC).pdf"
+   }
+  },
+  {
+   "id": "ki_karawangnewindustrycity_ptcfldkn",
+   "isi": {
+    "tenant": [
+     "PT Wook Global Technology",
+     "PT Ikimura Indotools Centre",
+     "PT Ruiyuan Karawang Industrial Innovation and Development",
+     "PT Wonderful Food International",
+     "PT Brightgene Biomedical Indonesia",
+     "PT Binamitra Kwartasedaya",
+     "PT Sandin Heavy Equipment"
+    ],
+    "listrik_kini": {
+     "id": "Kemitraan dengan PLN dan PGN, pasokan listrik sampai 150 MW menurut pengelola (2021).",
+     "en": "Partnership with PLN and PGN, with up to 150 MW of power according to the operator (2021)."
+    },
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "tenant": "https://en.prnasia.com/story/249711-0.shtml",
+    "listrik_kini": "https://www.kompas.com/properti/read/2021/09/03/213000921/siap-layani-pelaku-industri-knic-perluas-area-200-hektar-di-karawang",
+    "kabupaten_kota": "https://en.prnasia.com/story/249711-0.shtml"
+   }
+  },
+  {
+   "id": "ki_kotaindustriterpadutakal_dir",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Takalar"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://wartaekonomi.co.id/read155441/sulsel-butuh-tambahan-kawasan-industri"
+   }
+  },
+  {
+   "id": "ki_lion_ptsingap",
+   "isi": {
+    "tenant": [
+     "PT Lion Metal Works Tbk"
+    ],
+    "tenant_jumlah": 1,
+    "kegiatan": [
+     "Manufaktur logam dan baja"
+    ],
+    "kabupaten_kota": "Kabupaten Purwakarta"
+   },
+   "sumber": {
+    "tenant": "https://kawasanlion.com/our-tenant/",
+    "tenant_jumlah": "https://kawasanlion.com/our-tenant/",
+    "kegiatan": "https://kawasanlion.com/about-us/",
+    "kabupaten_kota": "https://kawasanlion.com/about-us/"
+   }
+  },
+  {
+   "id": "ki_mm2100_ptbekasi",
+   "isi": {
+    "tenant": [
+     "PT Astra Honda Motor",
+     "PT Denso Indonesia",
+     "PT LG Electronics Indonesia",
+     "PT Mayora Indah",
+     "PT Lotte Indonesia",
+     "PT Toyota Boshoku Indonesia",
+     "PT Coca-Cola Bottling Indonesia"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak September 1990; okupansi 97% dari 2.400 ha (JETRO, April 2026).",
+     "en": "Operating since September 1990; 97% occupancy of 2,400 ha (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://mm2100.co.id/tenant/",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf"
+   }
+  },
+  {
+   "id": "ki_pelabuhaninternationalma_perusdam",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Kutai Timur"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://koran-jakarta.com/2026-04-05/kelola-kek-maloy-lebih-serius-kaltim-bidik-investasi-skala-besar/amp"
+   }
+  },
+  {
+   "id": "ki_pulogadung_ptjakart",
+   "isi": {
+    "tenant": [
+     "PT Daikin Indonesia",
+     "PT Yamaha Music Manufacturing Indonesia",
+     "PT Amerta Indah Otsuka",
+     "PT Astra Honda Motor",
+     "PT DIC Graphics"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 26 Juni 1973; sekitar 500 perusahaan penyewa (JETRO, April 2026).",
+     "en": "Operating since 26 June 1973; about 500 tenant companies (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_07-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_07-1.pdf"
+   }
+  },
+  {
+   "id": "ki_sentul_ptbogori",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Bogor"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://directorsdirectory.com/?p=490"
+   }
+  },
+  {
+   "id": "ki_suge_bumdkabu",
+   "isi": {
+    "status_ops": {
+     "id": "Ditetapkan sejak 2001, tetapi belum berkembang seperti yang diharapkan (jurnal Undip, 2020).",
+     "en": "Designated in 2001 but has not developed as hoped (Undip journal, 2020)."
+    },
+    "listrik_kini": {
+     "id": "Didukung PLTU 2x15 MW (data 2017).",
+     "en": "Supported by a 2x15 MW coal plant (2017 data)."
+    },
+    "kabupaten_kota": "Kabupaten Belitung"
+   },
+   "sumber": {
+    "status_ops": "https://ejournal.undip.ac.id/index.php/pwk/article/download/21655/pdf",
+    "listrik_kini": "https://ejournal.undip.ac.id/index.php/pwk/article/download/21655/pdf",
+    "kabupaten_kota": "https://ejournal.undip.ac.id/index.php/pwk/article/download/21655/pdf"
+   }
+  },
+  {
+   "id": "ki_tanjungbuton_dir",
+   "isi": {
+    "tenant": [
+     "PT Mitra Nusantara Shipyard (galangan kapal)"
+    ],
+    "status_ops": {
+     "id": "Sebagian sudah terisi; investasi galangan kapal telah beroperasi (Juni 2026).",
+     "en": "Partly occupied; a shipyard investment is in operation (June 2026)."
+    },
+    "kegiatan": [
+     "Galangan kapal"
+    ],
+    "pengelola": "PT Kawasan Industri Tanjung Buton (BUMD Kabupaten Siak)",
+    "kabupaten_kota": "Kabupaten Siak",
+    "rencana_ebt": {
+     "id": "PT Sinergi Kharisma Yuda (gabungan Indonesia dan Jepang) meneken nota kesepahaman usaha biomassa cangkang sawit senilai Rp1,7 triliun; masih rencana.",
+     "en": "PT Sinergi Kharisma Yuda (Indonesian-Japanese) signed an MoU for a Rp1.7 trillion palm kernel shell biomass business; still a plan."
+    }
+   },
+   "sumber": {
+    "tenant": "https://wartaekonomi.co.id/read608596/pt-mns-bangun-galangan-kapal-rp300-miliar-di-kitb-dorong-geliat-ekonomi-maritim-di-siak-riau",
+    "status_ops": "https://wartaekonomi.co.id/read618599/bupati-siak-dorong-kawasan-industri-tanjung-buton-kembali-berstatus-psn-untuk-tarik-investasi",
+    "kegiatan": "https://wartaekonomi.co.id/read608596/pt-mns-bangun-galangan-kapal-rp300-miliar-di-kitb-dorong-geliat-ekonomi-maritim-di-siak-riau",
+    "pengelola": "https://wartaekonomi.co.id/read584744/perusahaan-jepang-akan-investasi-energi-terbarukan-di-siak-riau-nilainya-rp17-triliun",
+    "kabupaten_kota": "https://infopublik.id/kategori/nusantara/992790/investasi-rp16-triliun-masuk-kitb-siak-targetkan-serap-700-tenaga-kerja",
+    "rencana_ebt": "https://wartaekonomi.co.id/read584744/perusahaan-jepang-akan-investasi-energi-terbarukan-di-siak-riau-nilainya-rp17-triliun"
+   }
+  },
+  {
+   "id": "ki_wijayakusuma_dir",
+   "isi": {
+    "tenant": [
+     "PT AST Indonesia",
+     "PT Intac Brass",
+     "PT Java Agritech",
+     "PT Masuya",
+     "PT Nihon Novelica Food",
+     "PT Nippon Indosari Corpindo",
+     "PT Semeru Karya Buana",
+     "PT Suryamulya Bangun Indo"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 1998; okupansi 90% (JETRO, April 2026).",
+     "en": "Operating since 1998; 90% occupancy (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_06-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_06-1.pdf"
+   }
+  }
+ ]
+}

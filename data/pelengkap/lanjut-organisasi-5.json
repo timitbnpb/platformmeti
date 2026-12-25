@@ -1,0 +1,292 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_15d96a5828",
+   "isi": {
+    "tahun_berdiri": 1989
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.biogest.at/about-us/who-we-are"
+   }
+  },
+  {
+   "id": "en_34d6683e4e",
+   "isi": {
+    "lokasi": {
+     "kota": "Ningbo (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.solisinverters.com/ph/companyprofile.html"
+   }
+  },
+  {
+   "id": "en_5d780964c7",
+   "isi": {
+    "lokasi": {
+     "kota": "Xining (Tiongkok)"
+    },
+    "situs": "https://www.asia-silicon.com/"
+   },
+   "sumber": {
+    "lokasi": "https://www.asia-silicon.com/",
+    "situs": "https://www.asia-silicon.com/"
+   }
+  },
+  {
+   "id": "en_7ae7ce1fa9",
+   "isi": {
+    "deskripsi": "Produsen sel dan panel surya asal Vietnam yang memiliki pabrik di Bac Giang dan memasok pasar internasional, terutama Amerika Serikat.",
+    "tahun_berdiri": 2013,
+    "lokasi": {
+     "kota": "Bac Giang (Vietnam)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://theinvestor.vn/vietnam-based-boviet-solar-to-invest-294-mln-in-photovoltaics-plant-in-us-d9794.html",
+    "tahun_berdiri": "https://theinvestor.vn/vietnam-based-boviet-solar-to-invest-294-mln-in-photovoltaics-plant-in-us-d9794.html",
+    "lokasi": "https://www.energysage.com/supplier/21130/boviet/"
+   }
+  },
+  {
+   "id": "en_835bbfc83d",
+   "isi": {
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://id.wikipedia.org/wiki/Toba_Pulp_Lestari"
+   }
+  },
+  {
+   "id": "en_8a7adde233",
+   "isi": {
+    "tahun_berdiri": 2017,
+    "lokasi": {
+     "kota": "Kawasaki (Jepang)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%8A%9D%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA",
+    "lokasi": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%8A%9D%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA"
+   }
+  },
+  {
+   "id": "en_a12d603d3d",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.aprobi.or.id/contact-us/"
+   }
+  },
+  {
+   "id": "en_aa131f3299",
+   "isi": {
+    "situs": "https://vlinderclimate.com/"
+   },
+   "sumber": {
+    "situs": "https://vlinderclimate.com/"
+   }
+  },
+  {
+   "id": "en_b5391fe87e",
+   "isi": {
+    "situs": "https://befa.id/"
+   },
+   "sumber": {
+    "situs": "https://befa.id/"
+   }
+  },
+  {
+   "id": "en_c7ea880cc6",
+   "isi": {
+    "lokasi": {
+     "kota": "Shenzhen (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://en.growatt.com/about"
+   }
+  },
+  {
+   "id": "en_ec74b10326",
+   "isi": {
+    "lokasi": {
+     "kota": "Jinzhong (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://epaper.chinadaily.com.cn/a/202405/31/WS66592320a310df4030f51f22.html"
+   }
+  },
+  {
+   "id": "en_f852bce1ed",
+   "isi": {
+    "lokasi": {
+     "kota": "Espoo (Finlandia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.shi-fw.com/media/3axjrlao/sfw-company-brochure-2024.pdf"
+   }
+  },
+  {
+   "id": "in_08fa7a594e",
+   "isi": {
+    "situs": "https://www.temasek.com.sg/"
+   },
+   "sumber": {
+    "situs": "https://www.wikidata.org/wiki/Q762479"
+   }
+  },
+  {
+   "id": "in_26ea775ad0",
+   "isi": {
+    "lokasi": {
+     "kota": "Milton (Australia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.cbinsights.com/company/renu-energy"
+   }
+  },
+  {
+   "id": "in_54c23478f6",
+   "isi": {
+    "situs": "https://www.starenergy.co.id/"
+   },
+   "sumber": {
+    "situs": "https://www.starenergy.co.id/"
+   }
+  },
+  {
+   "id": "in_abdca05a83",
+   "isi": {
+    "situs": "https://www.tssgroup.com.cn/"
+   },
+   "sumber": {
+    "situs": "https://www.tssgroup.com.cn/"
+   }
+  },
+  {
+   "id": "kp_4f5b67b1e2",
+   "isi": {
+    "tahun_berdiri": 1979,
+    "situs": "https://kanjabung.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://kanjabung.com/sejarah-kan-jabung/",
+    "situs": "https://kanjabung.com/"
+   }
+  },
+  {
+   "id": "l_108214455a",
+   "isi": {
+    "tahun_berdiri": 2014
+   },
+   "sumber": {
+    "tahun_berdiri": "https://desdm.kaltaraprov.go.id/page/sejarah"
+   }
+  },
+  {
+   "id": "l_3d20494e0a",
+   "isi": {
+    "tahun_berdiri": 1964
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Kementerian_Kehutanan_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "p_1d8a12c158",
+   "isi": {
+    "tahun_berdiri": 2018
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Padang_Raya_Cakrawala_en_13182780.html"
+   }
+  },
+  {
+   "id": "p_2b9ed19302",
+   "isi": {
+    "tahun_berdiri": 2012,
+    "lokasi": {
+     "kota": "Petaling Jaya (Malaysia)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://solarvest.com/about-us/",
+    "lokasi": "https://solarvest.com/about-us/"
+   }
+  },
+  {
+   "id": "p_7279407162",
+   "isi": {
+    "deskripsi": "Kontraktor rekayasa, pengadaan, dan konstruksi anggota AESI di Balikpapan yang membantu dunia usaha memakai energi surya tanpa modal awal.",
+    "tahun_berdiri": 2017,
+    "lokasi": {
+     "kota": "Balikpapan",
+     "provinsi": "Kalimantan Timur"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-energy-lima-pilar/",
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-energy-lima-pilar/",
+    "lokasi": "https://aesi.or.id/anggota/pt-energy-lima-pilar/"
+   }
+  },
+  {
+   "id": "p_8320b43655",
+   "isi": {
+    "deskripsi": "Perusahaan anggota AESI yang berusaha di bidang pembangkit listrik tenaga surya, kelistrikan, robotik dan internet untuk segala, serta pencetakan 3D.",
+    "tahun_berdiri": 2021,
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara"
+    },
+    "situs": "https://www.artifindo.com"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/armada-kreatif-indopasifik/",
+    "tahun_berdiri": "https://aesi.or.id/anggota/armada-kreatif-indopasifik/",
+    "lokasi": "https://aesi.or.id/anggota/armada-kreatif-indopasifik/",
+    "situs": "https://aesi.or.id/anggota/armada-kreatif-indopasifik/"
+   }
+  },
+  {
+   "id": "p_c6c4e478c0",
+   "isi": {
+    "tahun_berdiri": 2007
+   },
+   "sumber": {
+    "tahun_berdiri": "https://ippjournal.com/company/supreme-energy"
+   }
+  },
+  {
+   "id": "su_b5ff083b",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.cbinsights.com/company/blitz-electric-mobility"
+   }
+  },
+  {
+   "id": "tk_0fe1c1fd",
+   "isi": {
+    "tahun_berdiri": 1997
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.cahayaagro.com/about"
+   }
+  }
+ ]
+}

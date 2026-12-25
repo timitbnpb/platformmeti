@@ -1,0 +1,566 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "sk_acgf",
+   "isi": {
+    "pelaksana": [
+     "Asian Development Bank"
+    ],
+    "tahun": 2019
+   },
+   "sumber": {
+    "pelaksana": "https://www.adb.org/what-we-do/funds/asean-catalytic-green-finance-facility/overview",
+    "tahun": "https://www.adb.org/what-we-do/funds/asean-catalytic-green-finance-facility/overview"
+   }
+  },
+  {
+   "id": "sk_jetp",
+   "isi": {
+    "pelaksana": [
+     "Sekretariat JETP"
+    ],
+    "tahun": 2022
+   },
+   "sumber": {
+    "pelaksana": "https://www.esdm.go.id/id/media-center/arsip-berita/sekretariat-jetp-terbentuk-siap-realisasikan-kerja-sama-pendanaan-transisi-energi",
+    "tahun": "https://www.esdm.go.id/id/media-center/arsip-berita/sekretariat-jetp-terbentuk-siap-realisasikan-kerja-sama-pendanaan-transisi-energi"
+   }
+  },
+  {
+   "id": "sk_bima",
+   "isi": {
+    "pelaksana": [
+     "Direktorat Penelitian dan Pengabdian kepada Masyarakat (DPPM)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://www.its.ac.id/drpm/wp-content/uploads/sites/71/2025/03/Surat-Kemdiktisaintek-CFP-PPM-2025.pdf"
+   }
+  },
+  {
+   "id": "pd_aiib_proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project",
+   "isi": {
+    "prov": [
+     "Jawa Timur"
+    ],
+    "pelaksana": [
+     "PT Hijaunesia GCL Banyuwangi"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.aiib.org/en/projects/details/2026/_download/Indonesia/PSI-P000994-Indonesia-Proyek-Hijaunesia-Banyuwangi-vFinal.pdf",
+    "pelaksana": "https://www.aiib.org/en/projects/details/2026/_download/Indonesia/PSI-P000994-Indonesia-Proyek-Hijaunesia-Banyuwangi-vFinal.pdf"
+   }
+  },
+  {
+   "id": "pd_gs_1619",
+   "isi": {
+    "prov": [
+     "Lampung",
+     "Banten",
+     "Jawa Timur",
+     "Jawa Tengah",
+     "Bali",
+     "Nusa Tenggara Barat",
+     "Nusa Tenggara Timur",
+     "Sulawesi Selatan"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.hivos.org/program/biogas/"
+   }
+  },
+  {
+   "id": "pd_gs_335",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.esdm.go.id/en/berita-unit/directorate-general-ebtke/pltp-karaha-segera-beroperasi-akhir-februari-2018"
+   }
+  },
+  {
+   "id": "pd_media_asirp16triliun",
+   "isi": {
+    "prov": [
+     "Jawa Tengah"
+    ],
+    "pelaksana": [
+     "PT PLN Indonesia Power"
+    ]
+   },
+   "sumber": {
+    "prov": "https://indonesiabusinesspost.com/7213/energy-and-resources/prabowo-breaks-ground-on-rp1-6t-gajah-mungkur-floating-solar-project",
+    "pelaksana": "https://indonesiabusinesspost.com/7213/energy-and-resources/prabowo-breaks-ground-on-rp1-6t-gajah-mungkur-floating-solar-project"
+   }
+  },
+  {
+   "id": "pd_ob_star_salak_darajat_t1_2020",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.cliffordchance.com/news/news/2020/10/clifford-chance-advises-star-energy-geothermal-group-on-its-dual.html"
+   }
+  },
+  {
+   "id": "pd_wb_P004021",
+   "isi": {
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://documents.worldbank.org/curated/en/241711468772760593/text/274260ID.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P113078",
+   "isi": {
+    "prov": [
+     "Lampung",
+     "Sulawesi Utara"
+    ]
+   },
+   "sumber": {
+    "prov": "http://documents.worldbank.org/curated/en/931591468285611147/text/563210PAD0P1130e0only0900BOX361502B.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P169259",
+   "isi": {
+    "tahun": 2021
+   },
+   "sumber": {
+    "tahun": "http://documents.worldbank.org/curated/en/099011225212522348/text/P1692591d78c930e519fc9147118496777b.txt"
+   }
+  },
+  {
+   "id": "pi_AU_5_INK924_ID",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=AU-5-INK924-ID"
+   }
+  },
+  {
+   "id": "pi_AU_5_INO617",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "OXFAM AUSTRALIA"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=AU-5-INO617",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=AU-5-INO617"
+   }
+  },
+  {
+   "id": "pi_CA_3_P013608001",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "IISD - International Institute for Sustainable Development"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=CA-3-P013608001",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=CA-3-P013608001"
+   }
+  },
+  {
+   "id": "pi_DE_1_201521194",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Directorate General for New and Renewable Energy (EBTKE)"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=DE-1-201521194",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=DE-1-201521194"
+   }
+  },
+  {
+   "id": "pi_DE_1_202121655",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Indonesisches Energie- und Bergbauministerium (MEMR / ESDM), Direktorat für neue und erneuerbare Energien"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=DE-1-202121655",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=DE-1-202121655"
+   }
+  },
+  {
+   "id": "pi_DE_1_202368660",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "PT Sarana Multi Infrastruktur (Persero)"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=DE-1-202368660",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=DE-1-202368660"
+   }
+  },
+  {
+   "id": "pi_FI_3_2016_2016160184",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=FI-3-2016-2016160184"
+   }
+  },
+  {
+   "id": "pi_FI_3_2020_2019000412",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=FI-3-2020-2019000412"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_300708_170",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "PT PricewaterhouseCoopers Indonesia Advisory"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=GB-GOV-1-300708-170",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=GB-GOV-1-300708-170"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_400400_403",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Yayasan Humanis dan Inovasi Sosial"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=GB-GOV-1-400400-403",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=GB-GOV-1-400400-403"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PF_INJ_911001",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=GB-GOV-3-PF-INJ-911001"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PPF_IDJ_000052",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=GB-GOV-3-PPF-IDJ-000052"
+   }
+  },
+  {
+   "id": "pi_NL_1_PPR_13996",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "RVO.NL"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NL-1-PPR-13996",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NL-1-PPR-13996"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF23ID1O",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Pondera Consult"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NL-KVK-27378529-CERF23ID1O",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NL-KVK-27378529-CERF23ID1O"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF24NL2O",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Sustainable Energy Conferences Ltd."
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NL-KVK-27378529-CERF24NL2O",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NL-KVK-27378529-CERF24NL2O"
+   }
+  },
+  {
+   "id": "pi_NZ_1_ACT_0104024",
+   "isi": {
+    "jenis": "hibah",
+    "prov": [
+     "Maluku"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NZ-1-ACT-0104024",
+    "prov": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=NZ-1-ACT-0104024"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_6_55040127_5504012701",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=SE-0-SE-6-55040127-5504012701"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_497_A_12_00001",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Winrock International"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=US-GOV-1-AID-497-A-12-00001",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=US-GOV-1-AID-497-A-12-00001"
+   }
+  },
+  {
+   "id": "pi_US_GOV_11_SAQMIP22CA0288",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "National Association of State Energy Officials"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=US-GOV-11-SAQMIP22CA0288",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=US-GOV-11-SAQMIP22CA0288"
+   }
+  },
+  {
+   "id": "pi_US_GOV_18_IDN_2750BXCOMD_GRN_PRSPTY_0378",
+   "isi": {
+    "pelaksana": [
+     "Millennium Challenge Account (MCA) - Indonesia"
+    ],
+    "prov": [
+     "Sumatera Selatan",
+     "Sumatera Barat",
+     "Jambi",
+     "Sulawesi Tenggara",
+     "Sulawesi Selatan",
+     "Nusa Tenggara Timur",
+     "Nusa Tenggara Barat",
+     "Kalimantan Timur",
+     "Kalimantan Barat",
+     "Kalimantan Utara"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=US-GOV-18-IDN-2750BXCOMD-GRN_PRSPTY-0378",
+    "prov": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=US-GOV-18-IDN-2750BXCOMD-GRN_PRSPTY-0378"
+   }
+  },
+  {
+   "id": "pi_XI_IATI_EC_INTPA_2019_PCC_408641",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Kreditanstalt fur Wiederaufbau"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XI-IATI-EC_INTPA-2019-PCC-408641",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XI-IATI-EC_INTPA-2019-PCC-408641"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_3_1_286104_34708",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "Energistyrelsen"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-3-1-286104-34708",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-3-1-286104-34708"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41114_OUTPUT_01004995",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "UNDP"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-41114-OUTPUT-01004995",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-41114-OUTPUT-01004995"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP194",
+   "isi": {
+    "jenis": "blended",
+    "pelaksana": [
+     "Agence Française de Developpement"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-41317-FP194",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-41317-FP194"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_40061_013_GRNT0198",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara"
+    ],
+    "prov": [
+     "Bali",
+     "Banten",
+     "Jawa Barat",
+     "Jawa Tengah",
+     "Jawa Timur",
+     "DKI Jakarta",
+     "DI Yogyakarta"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-40061-013-GRNT0198",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-40061-013-GRNT0198",
+    "prov": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-40061-013-GRNT0198"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_44906_014_LN2740",
+   "isi": {
+    "pelaksana": [
+     "Lembaga Pembiayaan Ekspor Indonesia (Indonesia Eximbank)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-44906-014-LN2740"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50016_001_LN3560",
+   "isi": {
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara"
+    ],
+    "prov": [
+     "Sulawesi Tengah",
+     "Nusa Tenggara Timur",
+     "Gorontalo",
+     "Sulawesi Utara",
+     "Sulawesi Selatan",
+     "Sulawesi Tenggara",
+     "Nusa Tenggara Barat",
+     "Sulawesi Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-50016-001-LN3560",
+    "prov": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-50016-001-LN3560"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51209_002_LN3654",
+   "isi": {
+    "pelaksana": [
+     "PT Infrastruktur Terbarukan Adhiguna"
+    ],
+    "status": "berjalan",
+    "prov": [
+     "Sulawesi Utara",
+     "Nusa Tenggara Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-51209-002-LN3654",
+    "status": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-51209-002-LN3654",
+    "prov": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-51209-002-LN3654"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_56140_001_GRNT1064",
+   "isi": {
+    "jenis": "hibah",
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-56140-001-GRNT1064",
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-56140-001-GRNT1064"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_57311_001_LN4474",
+   "isi": {
+    "pelaksana": [
+     "PT Supreme Energy Muara Laboh"
+    ],
+    "status": "berjalan",
+    "prov": [
+     "Sumatera Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-57311-001-LN4474",
+    "status": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-46004-57311-001-LN4474",
+    "prov": "https://ewsdata.rightsindevelopment.org/projects/ADB-57311-001/"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_47086_D15250DF_InfraCo_Asia",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://datastore.codeforiati.org/api/1/access/activity.json?iati-identifier=XM-DAC-47086-D15250DF-InfraCo%20Asia"
+   }
+  },
+  {
+   "id": "pw_P093047",
+   "isi": {
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "jenis": "https://search.worldbank.org/api/v2/projects?format=json&id=P093047&fl=*"
+   }
+  }
+ ]
+}

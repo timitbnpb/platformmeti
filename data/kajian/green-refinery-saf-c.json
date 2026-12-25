@@ -1,0 +1,2443 @@
+{
+ "mengapa": [
+  {
+   "alasan": {
+    "id": "Kewajiban campuran SAF mulai 2027 butuh pasokan dalam negeri",
+    "en": "A SAF blending obligation from 2027 needs domestic supply"
+   },
+   "bukti": {
+    "id": "Kepmen ESDM 113.K/EK.05/MEM.E/2026 menetapkan bioavtur 1 persen pada 2027 dan 5 persen pada 2029 sampai 2030, mulai dari Soekarno-Hatta dan Ngurah Rai; Menko Infrastruktur menegaskannya pada 23 Juli 2026.",
+    "en": "Energy ministry decree 113.K/EK.05/MEM.E/2026 sets 1 percent bioavtur in 2027 and 5 percent in 2029 to 2030, starting at Soekarno-Hatta and Ngurah Rai; the coordinating minister for infrastructure confirmed it on 23 July 2026."
+   },
+   "bila_tidak": {
+    "id": "Kewajiban harus dipenuhi dengan impor yang mahal, atau ditunda dan mengurangi kepercayaan investor.",
+    "en": "The obligation is met with costly imports, or is delayed and weakens investor confidence."
+   },
+   "sumber": [
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Aset kilang dan pengalaman produksi sudah ada",
+    "en": "Refinery assets and production experience already exist"
+   },
+   "bukti": {
+    "id": "Co-processing 1,5 persen jelantah di Cilacap bersertifikat ISCC CORSIA; sekitar 11 juta liter SAF campuran diproduksi pada Oktober 2026; Dumai dan Balongan disiapkan.",
+    "en": "Co-processing 1.5 percent used cooking oil at Cilacap holds ISCC CORSIA certification; about 11 million litres of blended SAF were produced in October 2026; Dumai and Balongan are being prepared."
+   },
+   "bila_tidak": {
+    "id": "Sertifikasi dan pengalaman awal tidak berkembang menjadi industri.",
+    "en": "Early certification and experience do not grow into an industry."
+   },
+   "sumber": [
+    "c5",
+    "c6",
+    "c1"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Bahan baku limbah diolah di dalam negeri, bukan diekspor mentah",
+    "en": "Waste feedstock is processed at home instead of exported raw"
+   },
+   "bukti": {
+    "id": "Potensi jelantah diperkirakan 3,9 juta ton per tahun (basis 2023, sumber industri); izin ekspor jelantah dan limbah sawit mentah dibekukan sejak 8 Januari 2025.",
+    "en": "Used cooking oil potential is estimated at 3.9 Mt a year (2023 basis, industry sources); export permits for unprocessed waste oil and palm residue oil have been suspended since 8 January 2025."
+   },
+   "bila_tidak": {
+    "id": "Bahan baku kembali mengalir ke kilang negara lain yang menjual SAF ke maskapai.",
+    "en": "Feedstock flows back to foreign refineries that sell SAF to airlines."
+   },
+   "sumber": [
+    "c4",
+    "c14"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Permintaan dunia naik dan pasokan masih sangat kecil",
+    "en": "Global demand is rising while supply is still tiny"
+   },
+   "bukti": {
+    "id": "IATA memperkirakan produksi SAF 3,2 juta ton pada 2027, baru 1,0 persen dari avtur; IEA memperkirakan sekitar 5 persen pada 2035. Deklarasi Belem 4x untuk bahan bakar berkelanjutan dibahas lagi di COP31 dengan 32 penandatangan.",
+    "en": "IATA expects 3.2 Mt of SAF in 2027, only 1.0 percent of jet fuel; the IEA sees about 5 percent by 2035. The Belem 4x sustainable fuels pledge was taken up again at COP31 with 32 signatories."
+   },
+   "bila_tidak": {
+    "id": "Pangsa pasar kawasan diambil Singapura, Malaysia, dan Thailand yang juga membangun pabrik.",
+    "en": "Singapore, Malaysia and Thailand, which are also building plants, take the regional market."
+   },
+   "sumber": [
+    "c11",
+    "c12",
+    "c19",
+    "c20",
+    "c5"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Penerbangan sulit diganti listrik sehingga bahan bakar cair rendah emisi tetap perlu",
+    "en": "Aviation is hard to electrify, so low emission liquid fuel is still needed"
+   },
+   "bukti": {
+    "id": "Nilai baku ICAO: HEFA dari jelantah 13,9 gCO2e per MJ, dibanding 89 untuk avtur fosil.",
+    "en": "ICAO default values: HEFA from used cooking oil is 13.9 gCO2e per MJ against 89 for fossil jet fuel."
+   },
+   "bila_tidak": {
+    "id": "Emisi penerbangan hanya bisa dikompensasi, dan maskapai menanggung kewajiban CORSIA lewat kredit karbon.",
+    "en": "Aviation emissions can only be offset, and airlines carry CORSIA obligations through carbon credits."
+   },
+   "sumber": [
+    "c16"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Sanggahan: SAF jauh lebih mahal dan kilang baru bisa merugi",
+    "en": "Objection: SAF is far more expensive and a new plant may lose money"
+   },
+   "bukti": {
+    "id": "Harga SAF Asia USD 2.070 per ton pada 19 November 2026, sekitar USD 969 di atas avtur; IEA menyebut biaya 3 sampai 10 kali; Malaysia menggeser sasaran 1 persen ke 2030. Hitungan unit di sini memberi NPV negatif pada harga itu.",
+    "en": "Asian SAF was USD 2,070 a tonne on 19 November 2026, about USD 969 above jet fuel; the IEA puts cost at 3 to 10 times; Malaysia moved its 1 percent target to 2030. The unit model here gives a negative NPV at that price."
+   },
+   "bila_tidak": {
+    "id": "Bila keberatan diabaikan tanpa aturan harga, beban jatuh ke Pertamina, maskapai, atau penumpang.",
+    "en": "If the objection is ignored without a price rule, the burden lands on Pertamina, airlines or passengers."
+   },
+   "sumber": [
+    "c12"
+   ],
+   "sanggahan": true
+  }
+ ],
+ "integrasi": [
+  {
+   "sistem": {
+    "id": "Kilang Pertamina (unit TDHT Cilacap, Balongan, Dumai)",
+    "en": "Pertamina refineries (TDHT units at Cilacap, Balongan, Dumai)"
+   },
+   "keadaan": {
+    "id": "Co-processing berjalan di Cilacap; Dumai sudah mencapai 5 persen; Balongan disiapkan",
+    "en": "Co-processing runs at Cilacap; Dumai has reached 5 percent; Balongan is being prepared"
+   },
+   "cara_sambung": {
+    "id": "Naikkan porsi umpan jelantah secara bertahap sebelum biorefinery baru selesai",
+    "en": "Raise the used cooking oil share in stages before the new biorefinery is finished"
+   },
+   "syarat": {
+    "id": "Katalis, pretreatment, dan batas porsi yang menjaga mutu avtur",
+    "en": "Catalyst, pretreatment and a blending limit that protects jet fuel quality"
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c1",
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Biorefinery SAF Cilacap tahap 2",
+    "en": "Cilacap SAF biorefinery phase 2"
+   },
+   "keadaan": {
+    "id": "Investasi US$1,1 miliar, keputusan investasi serta pemilihan mitra dan lisensor berproses pada 2026, EPC 2027, operasi September 2029",
+    "en": "US$1.1 billion investment, investment decision and partner and licensor selection in progress in 2026, EPC 2027, operation September 2029"
+   },
+   "cara_sambung": {
+    "id": "Masuk sebagai pemasok utama kewajiban campuran 2030",
+    "en": "Serves as the main supplier for the 2030 blending obligation"
+   },
+   "syarat": {
+    "id": "Keputusan investasi final, kontrak bahan baku sekitar 318 ribu ton, pembeli jangka panjang",
+    "en": "Final investment decision, about 318 kt of contracted feedstock and long term buyers"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c8",
+    "c9",
+    "c10"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Pengumpulan jelantah (SPBU, bank sampah, Koperasi Desa Merah Putih)",
+    "en": "Used cooking oil collection (fuel stations, waste banks, village cooperatives)"
+   },
+   "keadaan": {
+    "id": "Kotak kumpul di SPBU, bank sampah binaan di Cilacap, uji coba 4 koperasi di Jawa Tengah",
+    "en": "Drop boxes at fuel stations, assisted waste banks in Cilacap, a pilot with 4 cooperatives in Central Java"
+   },
+   "cara_sambung": {
+    "id": "Satu catatan asal jelantah dari koperasi ke kilang",
+    "en": "One chain of custody record from cooperative to refinery"
+   },
+   "syarat": {
+    "id": "Harga beli yang menarik, pencatatan, dan audit anti pencampuran sawit baru",
+    "en": "An attractive buying price, records and audits against mixing in virgin palm oil"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c5",
+    "c6",
+    "c7",
+    "c21"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Mandat bahan bakar nabati ESDM",
+    "en": "The ministry biofuel mandate"
+   },
+   "keadaan": {
+    "id": "Kepmen 113.K/2026 memuat bioavtur, diesel biohidrokarbon (HVO) 5 persen 2027, biodiesel 50 persen, dan bioetanol",
+    "en": "Decree 113.K/2026 covers bioavtur, hydrotreated diesel (HVO) at 5 percent in 2027, biodiesel at 50 percent and bioethanol"
+   },
+   "cara_sambung": {
+    "id": "Rencanakan hidrogen, bahan baku, dan kapasitas kilang untuk SAF dan HVO sekaligus",
+    "en": "Plan hydrogen, feedstock and refinery capacity for SAF and HVO together"
+   },
+   "syarat": {
+    "id": "Aturan harga dan pihak yang menanggung selisih",
+    "en": "A price rule and a named payer of the premium"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c3"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Sertifikasi CORSIA dan ISCC",
+    "en": "CORSIA and ISCC certification"
+   },
+   "keadaan": {
+    "id": "Produk co-processing Cilacap sudah bersertifikat",
+    "en": "Cilacap co-processed product is certified"
+   },
+   "cara_sambung": {
+    "id": "Perluas sertifikasi ke titik kumpul dan unit baru",
+    "en": "Extend certification to collection points and new units"
+   },
+   "syarat": {
+    "id": "Data rantai pasok yang bisa diaudit; nilai emisi baku atau terukur",
+    "en": "Auditable supply chain data; default or actual emission values"
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c5",
+    "c16"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Operasi bandara dan maskapai",
+    "en": "Airport and airline operations"
+   },
+   "keadaan": {
+    "id": "Uji komersial Pelita Air A320 Agustus sampai Desember 2025; kontrak jual SAF dengan maskapai internasional; mandat awal di Jakarta dan Bali",
+    "en": "Pelita Air A320 commercial tests August to December 2025; a SAF sales contract with an international airline; the first mandate covers Jakarta and Bali"
+   },
+   "cara_sambung": {
+    "id": "Pasok lewat depot avtur yang ada, tanpa mengganti mesin",
+    "en": "Supply through existing jet fuel depots without engine changes"
+   },
+   "syarat": {
+    "id": "Mekanisme klaim atribut lingkungan dan pembagian biaya ke tiket",
+    "en": "A mechanism for environmental attribute claims and passing cost to tickets"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c4",
+    "c29"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Riset katalis dalam negeri (ITB, BPDP, ESDM)",
+    "en": "Domestic catalyst research (ITB, BPDP, energy ministry)"
+   },
+   "keadaan": {
+    "id": "Katalis Merah Putih dipakai di Cilacap; uji J2.4 didanai BPDP",
+    "en": "The Merah Putih catalyst is used at Cilacap; J2.4 tests were funded by the palm plantation fund"
+   },
+   "cara_sambung": {
+    "id": "Riset lanjutan untuk umpan jelantah dan limbah sawit",
+    "en": "Follow on research for used cooking oil and palm residue feed"
+   },
+   "syarat": {
+    "id": "Dana riset berlanjut dan akses uji di kilang",
+    "en": "Continued research funding and refinery test access"
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c27",
+    "c28",
+    "c29"
+   ]
+  }
+ ],
+ "jejaring": {
+  "simpul": [
+   {
+    "id": "esdm",
+    "nama": "Kementerian Energi dan Sumber Daya Mineral",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Menetapkan mandat bahan bakar nabati",
+     "en": "Sets biofuel mandates"
+    },
+    "org_id": "l_7278e0528a"
+   },
+   {
+    "id": "kemenhub",
+    "nama": "Kementerian Perhubungan",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Kelaikan udara dan uji pada pesawat",
+     "en": "Airworthiness and aircraft testing"
+    },
+    "org_id": null
+   },
+   {
+    "id": "kemenkop",
+    "nama": "Kementerian Koperasi",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Menggerakkan koperasi sebagai pengumpul",
+     "en": "Mobilises cooperatives as collectors"
+    },
+    "org_id": null
+   },
+   {
+    "id": "bpdp",
+    "nama": "Badan Pengelola Dana Perkebunan",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Mendanai riset bioavtur",
+     "en": "Funds bioavtur research"
+    },
+    "org_id": "l_060c77568c"
+   },
+   {
+    "id": "danantara",
+    "nama": "Danantara Indonesia",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Mendorong proyek hilirisasi termasuk biorefinery",
+     "en": "Backs downstream projects including the biorefinery"
+    },
+    "org_id": null
+   },
+   {
+    "id": "pertamina",
+    "nama": "PT Pertamina (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pemilik proyek kilang hijau",
+     "en": "Owner of the green refinery project"
+    },
+    "org_id": "p_b1c52ad7b0"
+   },
+   {
+    "id": "ppn",
+    "nama": "PT Pertamina Patra Niaga",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Memasok dan menjual SAF",
+     "en": "Supplies and sells SAF"
+    },
+    "org_id": "p_476a6bf2fb"
+   },
+   {
+    "id": "ksi",
+    "nama": "PT Katalis Sinergi Indonesia",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Memproduksi katalis Merah Putih",
+     "en": "Produces the Merah Putih catalyst"
+    },
+    "org_id": null
+   },
+   {
+    "id": "itb",
+    "nama": "Institut Teknologi Bandung",
+    "jenis": "riset",
+    "peran": {
+     "id": "Mengembangkan katalis dan menguji bahan bakar",
+     "en": "Develops the catalyst and tests fuel"
+    },
+    "org_id": null
+   },
+   {
+    "id": "pelita",
+    "nama": "Pelita Air Service",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Maskapai pengguna pertama SAF jelantah",
+     "en": "First airline to use waste oil SAF"
+    },
+    "org_id": null
+   },
+   {
+    "id": "garuda",
+    "nama": "Garuda Indonesia",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Uji terbang bioavtur",
+     "en": "Bioavtur flight tests"
+    },
+    "org_id": null
+   },
+   {
+    "id": "gmf",
+    "nama": "Garuda Maintenance Facility",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Uji mesin",
+     "en": "Engine testing"
+    },
+    "org_id": null
+   },
+   {
+    "id": "boeing",
+    "nama": "Boeing Indonesia",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Mitra pendidikan, pemetaan bahan baku, dan kajian",
+     "en": "Partner for education, feedstock mapping and studies"
+    },
+    "org_id": null
+   },
+   {
+    "id": "iscc",
+    "nama": "International Sustainability and Carbon Certification",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Sertifikasi keberlanjutan",
+     "en": "Sustainability certification"
+    },
+    "org_id": null
+   },
+   {
+    "id": "icao",
+    "nama": "International Civil Aviation Organization",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Aturan CORSIA dan nilai emisi baku",
+     "en": "CORSIA rules and default emission values"
+    },
+    "org_id": null
+   },
+   {
+    "id": "kdmp",
+    "nama": "Koperasi Desa Merah Putih",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Titik kumpul jelantah",
+     "en": "Used cooking oil collection points"
+    },
+    "org_id": null
+   },
+   {
+    "id": "banksampah",
+    "nama": "Bank sampah binaan di Cilacap",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Mengumpulkan jelantah warga",
+     "en": "Collects household used cooking oil"
+    },
+    "org_id": null
+   },
+   {
+    "id": "rumahtangga",
+    "nama": "Rumah tangga dan usaha makanan",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Sumber jelantah",
+     "en": "Source of used cooking oil"
+    },
+    "org_id": null
+   }
+  ],
+  "tautan": [
+   {
+    "dari": "esdm",
+    "ke": "pertamina",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Mandat bioavtur dan HVO",
+     "en": "Bioavtur and HVO mandate"
+    },
+    "sumber": [
+     "c3"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "ppn",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Campuran wajib di bandara awal",
+     "en": "Mandatory blend at the first airports"
+    },
+    "sumber": [
+     "c3"
+    ]
+   },
+   {
+    "dari": "kemenhub",
+    "ke": "pelita",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Uji komersial bahan bakar pada armada",
+     "en": "Commercial fuel tests on the fleet"
+    },
+    "sumber": [
+     "c4"
+    ]
+   },
+   {
+    "dari": "kemenhub",
+    "ke": "gmf",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Uji mesin untuk kelaikan",
+     "en": "Engine tests for airworthiness"
+    },
+    "sumber": [
+     "c4"
+    ]
+   },
+   {
+    "dari": "kemenkop",
+    "ke": "kdmp",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Uji coba pengumpulan jelantah",
+     "en": "Collection pilot"
+    },
+    "sumber": [
+     "c7"
+    ]
+   },
+   {
+    "dari": "bpdp",
+    "ke": "itb",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Dana uji J2.4 dan riset bioavtur",
+     "en": "Funding for J2.4 tests and bioavtur research"
+    },
+    "sumber": [
+     "c27",
+     "c28"
+    ]
+   },
+   {
+    "dari": "danantara",
+    "ke": "pertamina",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Peletakan batu pertama biorefinery Cilacap dalam paket hilirisasi",
+     "en": "Cilacap biorefinery groundbreaking in the downstream package"
+    },
+    "sumber": [
+     "c10"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "ppn",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "Anak usaha penjualan",
+     "en": "Sales subsidiary"
+    },
+    "sumber": [
+     "c2"
+    ]
+   },
+   {
+    "dari": "ppn",
+    "ke": "pelita",
+    "jenis": "memasok",
+    "ket": {
+     "id": "SAF untuk rute Jakarta-Denpasar",
+     "en": "SAF for the Jakarta to Denpasar route"
+    },
+    "sumber": [
+     "c5",
+     "c27"
+    ]
+   },
+   {
+    "dari": "itb",
+    "ke": "pertamina",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Pengembangan katalis dan co-processing",
+     "en": "Catalyst and co-processing development"
+    },
+    "sumber": [
+     "c27",
+     "c29"
+    ]
+   },
+   {
+    "dari": "itb",
+    "ke": "ksi",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Katalis hasil riset diproduksi di pabrik nasional",
+     "en": "Research catalyst is made at the national plant"
+    },
+    "sumber": [
+     "c27"
+    ]
+   },
+   {
+    "dari": "ksi",
+    "ke": "pertamina",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Katalis Merah Putih",
+     "en": "Merah Putih catalyst"
+    },
+    "sumber": [
+     "c27"
+    ]
+   },
+   {
+    "dari": "itb",
+    "ke": "garuda",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Koordinator teknis uji terbang komersial J2.4",
+     "en": "Technical coordinator of J2.4 commercial flight tests"
+    },
+    "sumber": [
+     "c27",
+     "c29"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "itb",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Uji terbang bioavtur bersama Ditjen EBTKE",
+     "en": "Bioavtur flight testing with the renewable energy directorate"
+    },
+    "sumber": [
+     "c27"
+    ]
+   },
+   {
+    "dari": "gmf",
+    "ke": "pertamina",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Dukungan uji mesin bioavtur",
+     "en": "Engine test support for bioavtur"
+    },
+    "sumber": [
+     "c28",
+     "c4"
+    ]
+   },
+   {
+    "dari": "boeing",
+    "ke": "ppn",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Nota kesepahaman ekosistem SAF",
+     "en": "Memorandum on the SAF ecosystem"
+    },
+    "sumber": [
+     "c4"
+    ]
+   },
+   {
+    "dari": "iscc",
+    "ke": "pertamina",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Sertifikat ISCC CORSIA",
+     "en": "ISCC CORSIA certificate"
+    },
+    "sumber": [
+     "c5"
+    ]
+   },
+   {
+    "dari": "icao",
+    "ke": "iscc",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Skema CORSIA yang diakui",
+     "en": "Recognised CORSIA scheme"
+    },
+    "sumber": [
+     "c5",
+     "c16"
+    ]
+   },
+   {
+    "dari": "kdmp",
+    "ke": "ppn",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Jelantah hasil kumpulan koperasi",
+     "en": "Cooperative collected used cooking oil"
+    },
+    "sumber": [
+     "c7"
+    ]
+   },
+   {
+    "dari": "banksampah",
+    "ke": "pertamina",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Jelantah dari bank sampah binaan",
+     "en": "Used cooking oil from assisted waste banks"
+    },
+    "sumber": [
+     "c6"
+    ]
+   },
+   {
+    "dari": "rumahtangga",
+    "ke": "kdmp",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Penjualan jelantah",
+     "en": "Sale of used cooking oil"
+    },
+    "sumber": [
+     "c7",
+     "c21"
+    ]
+   },
+   {
+    "dari": "rumahtangga",
+    "ke": "banksampah",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Setoran jelantah ditukar uang atau saldo",
+     "en": "Used cooking oil exchanged for money or wallet credit"
+    },
+    "sumber": [
+     "c6"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "rumahtangga",
+    "jenis": "membeli",
+    "ket": {
+     "id": "Kotak kumpul di SPBU dan aplikasi",
+     "en": "Drop boxes at fuel stations and app"
+    },
+    "sumber": [
+     "c6",
+     "c21"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "kdmp",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Pengumpulan lewat koperasi desa",
+     "en": "Collection through village cooperatives"
+    },
+    "sumber": [
+     "c7"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "garuda",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Bioavtur untuk uji terbang komersial 2023",
+     "en": "Bio jet fuel for the 2023 commercial test flight"
+    },
+    "sumber": [
+     "c29"
+    ]
+   }
+  ]
+ },
+ "keuangan": {
+  "unit": {
+   "id": "Satu biorefinery HEFA 6.000 barel per hari di Cilacap (SAF dan HVO)",
+   "en": "One 6,000 barrel a day HEFA biorefinery at Cilacap (SAF and HVO)"
+  },
+  "satuan_produksi": {
+   "id": "ton produk",
+   "en": "tonne of product"
+  },
+  "param": {
+   "capex_usd": {
+    "nilai": 1100000000.0,
+    "min": 350000000.0,
+    "maks": 1300000000.0,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Biorefinery Cilacap tahap 2; batas bawah dari rujukan HEFA baru sekitar USD 1.500 per ton kapasitas",
+     "en": "Cilacap biorefinery phase 2; lower bound from about USD 1,500 per tonne of capacity for new HEFA plants"
+    },
+    "sumber": [
+     "c8",
+     "c9",
+     "c17"
+    ]
+   },
+   "opex_usd_tahun": {
+    "nilai": 55000000.0,
+    "min": 40000000.0,
+    "maks": 75000000.0,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Hidrogen, utilitas, katalis, tenaga kerja, perawatan, asuransi; sekitar 5 persen dari investasi, di luar bahan baku",
+     "en": "Hydrogen, utilities, catalyst, labour, maintenance, insurance; about 5 percent of capex, excluding feedstock"
+    },
+    "sumber": [
+     "c18"
+    ]
+   },
+   "bahan_baku_usd_tahun": {
+    "nilai": 288000000.0,
+    "min": 233000000.0,
+    "maks": 329000000.0,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD per year"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "274 ribu ton (318 ribu ton pada kapasitas penuh dikali 86 persen) x USD 1.050 per ton; rentang USD 850 (batas bawah FOB Indonesia) sampai 1.200",
+     "en": "274 kt (318 kt at full load times 86 percent) x USD 1,050 per tonne; range USD 850 (low end of FOB Indonesia) to 1,200"
+    },
+    "sumber": [
+     "c8",
+     "c15",
+     "c18"
+    ]
+   },
+   "produksi_tahun": {
+    "nilai": 200000,
+    "min": 170000,
+    "maks": 232000,
+    "satuan": {
+     "id": "ton produk per tahun",
+     "en": "tonnes of product per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "232 ribu ton kapasitas dikali ketersediaan sekitar 86 persen",
+     "en": "232 kt capacity times about 86 percent availability"
+    },
+    "sumber": [
+     "c8",
+     "c18"
+    ]
+   },
+   "harga_jual_usd": {
+    "nilai": 2070,
+    "min": 1800,
+    "maks": 3090,
+    "satuan": {
+     "id": "USD per ton",
+     "en": "USD per tonne"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "SAF FOB Straits 19 November 2026; pembanding 2.540 pada 9 September 2026 dan asumsi IATA 3.090 yang memuat pasar berkewajiban Eropa; HVO dan nafta dinilai sama sehingga optimistis. Batas bawah USD 1.800 adalah asumsi",
+     "en": "SAF FOB Straits on 19 November 2026; compare 2,540 on 9 September 2026 and IATA 3,090, which includes European mandate markets; HVO and naphtha priced the same, which is optimistic. The USD 1,800 floor is an assumption"
+    },
+    "sumber": [
+     "c12",
+     "c13",
+     "c11"
+    ]
+   },
+   "pendapatan_lain_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tidak ada kredit atau premium terpisah yang tercatat",
+     "en": "No separate credit or premium is on record"
+    },
+    "sumber": []
+   },
+   "penurunan_produksi": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.01,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Unit proses dijaga dengan penggantian katalis",
+     "en": "Process units are kept up by catalyst replacement"
+    },
+    "sumber": []
+   },
+   "kenaikan_harga": {
+    "nilai": 0,
+    "min": -0.02,
+    "maks": 0.02,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Harga riil tetap",
+     "en": "Flat real price"
+    },
+    "sumber": []
+   },
+   "kenaikan_opex": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.02,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Biaya riil tetap",
+     "en": "Flat real cost"
+    },
+    "sumber": []
+   },
+   "umur_tahun": {
+    "nilai": 20,
+    "min": 15,
+    "maks": 25,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Umur ekonomi unit hidrotreating",
+     "en": "Economic life of a hydrotreating plant"
+    },
+    "sumber": []
+   },
+   "bangun_tahun": {
+    "nilai": 3,
+    "min": 2,
+    "maks": 4,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "EPC 2027 sampai operasi September 2029",
+     "en": "EPC 2027 to operation in September 2029"
+    },
+    "sumber": [
+     "c8"
+    ]
+   },
+   "porsi_utang": {
+    "nilai": 0.6,
+    "min": 0.5,
+    "maks": 0.7,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Struktur lazim proyek kilang",
+     "en": "Usual refinery project structure"
+    },
+    "sumber": []
+   },
+   "bunga_utang": {
+    "nilai": 0.08,
+    "min": 0.065,
+    "maks": 0.095,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pinjaman dolar proyek di Indonesia",
+     "en": "US dollar project debt in Indonesia"
+    },
+    "sumber": [
+     "c25"
+    ]
+   },
+   "tenor_tahun": {
+    "nilai": 10,
+    "min": 8,
+    "maks": 12,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tenor pinjaman proyek",
+     "en": "Project loan tenor"
+    },
+    "sumber": []
+   },
+   "tenggang_tahun": {
+    "nilai": 3,
+    "min": 2,
+    "maks": 4,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Mengikuti masa bangun",
+     "en": "Matches construction"
+    },
+    "sumber": []
+   },
+   "pajak": {
+    "nilai": 0.22,
+    "min": 0.22,
+    "maks": 0.22,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Tarif PPh badan",
+     "en": "Corporate income tax rate"
+    },
+    "sumber": [
+     "c26"
+    ]
+   },
+   "penyusutan_tahun": {
+    "nilai": 16,
+    "min": 8,
+    "maks": 20,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Aset kilang kelompok 4 dengan garis lurus",
+     "en": "Group 4 refinery assets, straight line"
+    },
+    "sumber": []
+   },
+   "imbal_ekuitas": {
+    "nilai": 0.13,
+    "min": 0.11,
+    "maks": 0.16,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Di atas WACC energi surya Indonesia 9,4 persen (nominal, rupiah) karena risiko pasar dan bahan baku",
+     "en": "Above the 9.4 percent (nominal, local currency) Indonesian solar WACC because of market and feedstock risk"
+    },
+    "sumber": [
+     "c25"
+    ]
+   }
+  },
+  "pos_capex": [
+   {
+    "nama": {
+     "id": "Unit proses dan pretreatment",
+     "en": "Process and pretreatment units"
+    },
+    "porsi": 0.38
+   },
+   {
+    "nama": {
+     "id": "Utilitas, tangki, dan integrasi kilang",
+     "en": "Utilities, tanks and refinery integration"
+    },
+    "porsi": 0.2
+   },
+   {
+    "nama": {
+     "id": "Rekayasa, pengadaan, dan biaya tidak langsung",
+     "en": "Engineering, procurement and indirect costs"
+    },
+    "porsi": 0.17
+   },
+   {
+    "nama": {
+     "id": "Cadangan tak terduga",
+     "en": "Contingency"
+    },
+    "porsi": 0.13
+   },
+   {
+    "nama": {
+     "id": "Biaya pemilik, pembiayaan, dan modal kerja",
+     "en": "Owner, financing and working capital costs"
+    },
+    "porsi": 0.12
+   }
+  ],
+  "pos_opex": [
+   {
+    "nama": {
+     "id": "Hidrogen",
+     "en": "Hydrogen"
+    },
+    "porsi": 0.4
+   },
+   {
+    "nama": {
+     "id": "Utilitas",
+     "en": "Utilities"
+    },
+    "porsi": 0.18
+   },
+   {
+    "nama": {
+     "id": "Katalis dan bahan kimia",
+     "en": "Catalyst and chemicals"
+    },
+    "porsi": 0.1
+   },
+   {
+    "nama": {
+     "id": "Tenaga kerja",
+     "en": "Labour"
+    },
+    "porsi": 0.1
+   },
+   {
+    "nama": {
+     "id": "Perawatan",
+     "en": "Maintenance"
+    },
+    "porsi": 0.15
+   },
+   {
+    "nama": {
+     "id": "Asuransi dan lain-lain",
+     "en": "Insurance and other"
+    },
+    "porsi": 0.07
+   }
+  ],
+  "catatan": {
+   "id": "Hitungan cepat: pada harga USD 2.070 NPV proyek -478 juta USD (WACC 8,9 persen), IRR proyek 1,9 persen, IRR ekuitas sekitar nol; jadi proyek khas ini rugi. Pada USD 2.540 IRR proyek 10,0 persen dan pada USD 3.090 16,9 persen. Kelayakan bergantung pada premi harga yang dijamin, harga jelantah, dan ekspor ke pasar berkewajiban. Pembagian pos biaya adalah asumsi yang mengikuti pola studi Ghana.",
+   "en": "Quick model: at USD 2,070 project NPV is -478 million USD (WACC 8.9 percent), project IRR 1.9 percent, equity IRR about zero; so this typical project loses money. At USD 2,540 project IRR is 10.0 percent and at USD 3,090 16.9 percent. Viability depends on a guaranteed premium, the waste oil price and exports to mandate markets. The cost breakdown shares are assumptions that follow the pattern of the Ghana study."
+  }
+ },
+ "sroi": {
+  "unit": {
+   "id": "Satu biorefinery HEFA 6.000 barel per hari di Cilacap (SAF dan HVO)",
+   "en": "One 6,000 barrel a day HEFA biorefinery at Cilacap (SAF and HVO)"
+  },
+  "tahun_analisis": 23,
+  "diskonto_sosial": 0.09,
+  "investasi_usd": 3647100000.0,
+  "hasil": [
+   {
+    "jenis": "ekonomi",
+    "penerima": {
+     "id": "Perekonomian nasional",
+     "en": "National economy"
+    },
+    "cara_nilai": "biaya-terhindar",
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "id": "avtur",
+    "hasil": {
+     "id": "Avtur fosil yang tidak perlu diimpor atau diolah",
+     "en": "Fossil jet fuel not imported or refined"
+    },
+    "jumlah_tahun": 250000000,
+    "satuan": {
+     "id": "liter",
+     "en": "litres"
+    },
+    "nilai_satuan_usd": 1.02,
+    "min_usd": 0.7,
+    "maks_usd": 1.45,
+    "dasar": {
+     "id": "200.000 ton produk kali 1.250 liter per ton, dinilai dengan harga avtur fosil. Dihitung supaya caranya sama dengan B50 dan E10, karena seluruh biaya jelantah dan operasi sudah masuk sebagai masukan.",
+     "en": "200,000 tonnes of product times 1,250 litres per tonne, valued at the fossil jet fuel price. Counted so the method matches B50 and E10, since all feedstock and operating costs are already inputs."
+    },
+    "bukti": "asumsi",
+    "sumber": [
+     "a16"
+    ]
+   },
+   {
+    "id": "emisi",
+    "penerima": {
+     "id": "Masyarakat global",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi daur hidup terhindar dibanding avtur fosil",
+     "en": "Life cycle emissions avoided against fossil jet fuel"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 660000,
+    "satuan": {
+     "id": "tCO2e",
+     "en": "tCO2e"
+    },
+    "nilai_satuan_usd": 190,
+    "min_usd": 50,
+    "maks_usd": 240,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "(89 dikurangi 13,9 gCO2e/MJ) x 44 MJ/kg = 3,3 ton per ton produk, dikali 200 ribu ton. Deadweight tinggi karena jelantah yang diekspor juga akan menjadi bahan bakar di luar negeri. Nilai karbon EPA 190 (dolar 2020), sekitar 240 pada dolar 2026",
+     "en": "(89 minus 13.9 gCO2e/MJ) x 44 MJ/kg = 3.3 tonnes per tonne of product, times 200 kt. High deadweight because exported waste oil would also become fuel abroad. EPA carbon value 190 (2020 dollars), about 240 in 2026 dollars"
+    },
+    "tanpa_program": 0.6,
+    "kontribusi": 0.7,
+    "tergeser": 0.1,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "kajian",
+    "sumber": [
+     "c16",
+     "c23"
+    ]
+   },
+   {
+    "id": "pendapatan-jelantah",
+    "penerima": {
+     "id": "Rumah tangga dan pengumpul",
+     "en": "Households and collectors"
+    },
+    "hasil": {
+     "id": "Tambahan pendapatan dari penjualan jelantah",
+     "en": "Extra income from selling used cooking oil"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 45000000,
+    "satuan": {
+     "id": "liter",
+     "en": "litres"
+    },
+    "nilai_satuan_usd": 0.27,
+    "min_usd": 0.22,
+    "maks_usd": 0.33,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Sekitar 15 persen umpan (41 ribu ton, 45 juta liter) diasumsikan dari rumah tangga; harga Rp4.000 sampai 6.000 per liter pada kurs 18.429. Sebagian sudah dibeli pengepul",
+     "en": "About 15 percent of feed (41 kt, 45 million litres) assumed from households; price IDR 4,000 to 6,000 a litre at 18,429 per USD. Part is already bought by collectors"
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.7,
+    "tergeser": 0.2,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "c21",
+     "c8"
+    ]
+   },
+   {
+    "id": "kerja-operasi",
+    "penerima": {
+     "id": "Pekerja kilang",
+     "en": "Refinery workers"
+    },
+    "hasil": {
+     "id": "Tambahan pendapatan dari pekerjaan tetap",
+     "en": "Extra income from permanent jobs"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 150,
+    "satuan": {
+     "id": "pekerja",
+     "en": "workers"
+    },
+    "nilai_satuan_usd": 4000,
+    "min_usd": 2000,
+    "maks_usd": 8000,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Asumsi 150 pekerja (studi Ghana 97) dengan selisih pendapatan USD 4.000 di atas alternatif; UMK Cilacap 2027 Rp2.953.164 per bulan sekitar USD 1.900 setahun",
+     "en": "Assumed 150 workers (the Ghana study has 97) earning USD 4,000 above their alternative; Cilacap minimum wage for 2027 is IDR 2,953,164 a month, about USD 1,900 a year"
+    },
+    "tanpa_program": 0.2,
+    "kontribusi": 0.8,
+    "tergeser": 0.4,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "c18",
+     "c22"
+    ]
+   },
+   {
+    "id": "konstruksi-kerja",
+    "penerima": {
+     "id": "Pekerja konstruksi",
+     "en": "Construction workers"
+    },
+    "hasil": {
+     "id": "Tambahan pendapatan selama pembangunan",
+     "en": "Extra income during construction"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 2000,
+    "satuan": {
+     "id": "pekerja-tahun per tahun",
+     "en": "worker years per year"
+    },
+    "nilai_satuan_usd": 1500,
+    "min_usd": 800,
+    "maks_usd": 2500,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Asumsi 2.000 pekerja selama 3 tahun, tambahan bersih USD 1.500 per tahun",
+     "en": "Assumed 2,000 workers for 3 years with a net gain of USD 1,500 a year"
+    },
+    "tanpa_program": 0.2,
+    "kontribusi": 0.8,
+    "tergeser": 0.5,
+    "susut": 0,
+    "durasi_tahun": 3,
+    "bukti": "asumsi",
+    "sumber": [
+     "c22"
+    ]
+   },
+   {
+    "id": "keahlian",
+    "penerima": {
+     "id": "Teknisi dan peneliti",
+     "en": "Technicians and researchers"
+    },
+    "hasil": {
+     "id": "Keahlian hidroproses dan sertifikasi",
+     "en": "Hydroprocessing and certification skills"
+    },
+    "jenis": "sosial",
+    "jumlah_tahun": 100,
+    "satuan": {
+     "id": "orang terlatih",
+     "en": "people trained"
+    },
+    "nilai_satuan_usd": 1500,
+    "min_usd": 800,
+    "maks_usd": 3000,
+    "cara_nilai": "biaya-pengganti",
+    "dasar": {
+     "id": "Asumsi 100 orang per tahun dinilai pada biaya pelatihan setara",
+     "en": "Assumed 100 people a year valued at the cost of equivalent training"
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 0.6,
+    "tergeser": 0.1,
+    "susut": 0.2,
+    "durasi_tahun": 10,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "air-bersih",
+    "penerima": {
+     "id": "Warga dan pengelola saluran air",
+     "en": "Residents and drainage operators"
+    },
+    "hasil": {
+     "id": "Jelantah tidak dibuang ke saluran",
+     "en": "Used cooking oil kept out of drains"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 4500000,
+    "satuan": {
+     "id": "liter",
+     "en": "litres"
+    },
+    "nilai_satuan_usd": 0.2,
+    "min_usd": 0.05,
+    "maks_usd": 0.5,
+    "cara_nilai": "biaya-terhindar",
+    "dasar": {
+     "id": "Asumsi 10 persen jelantah rumah tangga yang terkumpul semula dibuang; biaya penanganan USD 0,2 per liter. Belum ada data Indonesia",
+     "en": "Assumed 10 percent of collected household oil was previously dumped; handling cost USD 0.2 a litre. No Indonesian data yet"
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 0.7,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "kebocoran-sawit",
+    "penerima": {
+     "id": "Masyarakat global dan hutan",
+     "en": "Global society and forests"
+    },
+    "hasil": {
+     "id": "Dampak negatif: sawit baru menyusup sebagai jelantah atau menggeser pemakaian",
+     "en": "Negative: virgin palm slips in as waste oil or is displaced into other use"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 75000,
+    "satuan": {
+     "id": "tCO2e tambahan",
+     "en": "extra tCO2e"
+    },
+    "nilai_satuan_usd": -190,
+    "min_usd": -240,
+    "maks_usd": -50,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "Asumsi 10 persen umpan sebenarnya sawit baru: (60 + 39,1 dikurangi 13,9 gCO2e/MJ) sekitar 3,75 ton per ton produk, pada 20 ribu ton",
+     "en": "Assumes 10 percent of feed is really virgin palm: (60 + 39.1 minus 13.9 gCO2e/MJ), about 3.75 tonnes per tonne of product, on 20 kt"
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "c16",
+     "c23"
+    ]
+   }
+  ],
+  "tidak_dinilai": [
+   {
+    "id": "Ketahanan pasokan avtur saat harga minyak melonjak: belum ada cara yang tidak menghitung ganda dengan pendapatan",
+    "en": "Jet fuel supply security during oil price spikes: no method yet that avoids double counting with revenue"
+   },
+   {
+    "id": "Kesehatan akibat jelantah yang tidak dipakai ulang untuk memasak: belum ada data takaran pemakaian",
+    "en": "Health gains from waste oil no longer reused in cooking: no data on reuse volumes"
+   },
+   {
+    "id": "Mutu udara sekitar bandara: pengurangan partikulat pada campuran rendah sangat kecil dan belum terukur di sini",
+    "en": "Air quality around airports: particulate gains at low blends are small and not measured here"
+   },
+   {
+    "id": "Posisi tawar dan reputasi industri serta penghematan devisa: sudah tercermin di pendapatan atau bersifat transfer",
+    "en": "Industry standing and foreign exchange savings: already reflected in revenue or a transfer"
+   },
+   {
+    "id": "Premi harga yang dibayar penumpang atau negara: transfer antar pihak, bukan manfaat baru",
+    "en": "Price premium paid by passengers or the state: a transfer, not a new benefit"
+   }
+  ],
+  "sumber": [
+   "c24"
+  ],
+  "catatan": {
+   "id": "Seluruh masukan termasuk jelantah dihitung sebagai biaya, dan nilai avtur fosil yang tergantikan dihitung sebagai manfaat, sama seperti B50 dan E10. Selisih harga SAF di atas avtur tidak dihitung sebagai manfaat.",
+   "en": "All inputs including used cooking oil count as cost, and the value of the fossil jet fuel replaced counts as a benefit, as for B50 and E10. The SAF price premium over jet fuel is not counted as a benefit."
+  }
+ },
+ "riset": [
+  {
+   "topik": {
+    "id": "Co-processing porsi lebih tinggi",
+    "en": "Higher co-processing ratios"
+   },
+   "pertanyaan": {
+    "id": "Sampai porsi berapa jelantah bisa masuk unit TDHT tanpa menurunkan mutu dan umur katalis?",
+    "en": "How high can the waste oil share go in TDHT units without hurting quality or catalyst life?"
+   },
+   "mengapa": {
+    "id": "Porsi kini sekitar 1,5 sampai 5 persen; menaikkannya lebih murah daripada kilang baru",
+    "en": "Shares are about 1.5 to 5 percent; raising them is cheaper than a new plant"
+   },
+   "tkt_kini": 7,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "Pertamina dan ITB",
+    "en": "Pertamina and ITB"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Batas operasi teruji per kilang",
+    "en": "Tested operating limits per refinery"
+   },
+   "sumber": [
+    "c1",
+    "c6",
+    "c29"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Katalis Merah Putih untuk umpan limbah",
+    "en": "Merah Putih catalyst for waste feed"
+   },
+   "pertanyaan": {
+    "id": "Katalis mana yang tahan pengotor jelantah dan minyak limbah sawit?",
+    "en": "Which catalyst tolerates the impurities of waste oil and palm residue oil?"
+   },
+   "mengapa": {
+    "id": "Mengurangi ketergantungan pada lisensi katalis asing",
+    "en": "Cuts dependence on foreign catalyst licences"
+   },
+   "tkt_kini": 6,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "ITB, PT Katalis Sinergi Indonesia, pendanaan BPDP",
+    "en": "ITB, PT Katalis Sinergi Indonesia, BPDP funding"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Formula katalis dan data umur pakai",
+    "en": "Catalyst formula and lifetime data"
+   },
+   "sumber": [
+    "c27",
+    "c28"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Pretreatment minyak limbah sawit",
+    "en": "Pretreatment of palm residue oil"
+   },
+   "pertanyaan": {
+    "id": "Berapa biaya membersihkan minyak limbah pabrik sawit sampai layak HEFA?",
+    "en": "What does it cost to clean palm mill effluent oil to HEFA grade?"
+   },
+   "mengapa": {
+    "id": "Jelantah saja tidak cukup dan mahal dikumpulkan",
+    "en": "Used cooking oil alone is short and costly to collect"
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Perguruan tinggi dan Pertamina",
+    "en": "Universities and Pertamina"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Proses dan biaya per ton",
+    "en": "Process and cost per tonne"
+   },
+   "sumber": [
+    "c9",
+    "c14"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Ketertelusuran jelantah",
+    "en": "Used cooking oil traceability"
+   },
+   "pertanyaan": {
+    "id": "Bagaimana mendeteksi sawit baru yang dicampur sebagai jelantah dengan biaya murah?",
+    "en": "How can virgin palm mixed into waste oil be detected cheaply?"
+   },
+   "mengapa": {
+    "id": "Satu kasus kecurangan dapat membatalkan sertifikat",
+    "en": "One fraud case can void certification"
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Laboratorium ESDM, kampus, Kementerian Koperasi",
+    "en": "Ministry laboratories, universities, cooperatives ministry"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Uji lapangan dan aturan catatan asal",
+    "en": "Field test and chain of custody rules"
+   },
+   "sumber": [
+    "c7",
+    "c16"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Nilai emisi daur hidup Indonesia",
+    "en": "Indonesian life cycle emission values"
+   },
+   "pertanyaan": {
+    "id": "Berapa emisi nyata rantai jelantah dan limbah sawit Indonesia dibanding nilai baku ICAO?",
+    "en": "What are the actual emissions of Indonesian waste oil and residue chains against ICAO defaults?"
+   },
+   "mengapa": {
+    "id": "Nilai terukur dapat menaikkan nilai jual klaim emisi",
+    "en": "Measured values can raise the value of emission claims"
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "BRIN, kampus, ESDM bersama ICAO",
+    "en": "BRIN, universities, the energy ministry with ICAO"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Inventarisasi yang bisa diajukan ke ICAO",
+    "en": "An inventory that can be filed with ICAO"
+   },
+   "sumber": [
+    "c16"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Hidrogen rendah emisi untuk hidroproses",
+    "en": "Low emission hydrogen for hydroprocessing"
+   },
+   "pertanyaan": {
+    "id": "Kapan hidrogen rendah emisi menurunkan intensitas SAF dengan biaya yang masuk akal?",
+    "en": "When does low emission hydrogen lower SAF intensity at a sensible cost?"
+   },
+   "mengapa": {
+    "id": "Hidrogen adalah pos opex besar kilang hijau",
+    "en": "Hydrogen is a large operating cost of green refineries"
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Pertamina dan kampus",
+    "en": "Pertamina and universities"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Ambang harga dan penurunan intensitas",
+    "en": "Price threshold and intensity gain"
+   },
+   "sumber": [
+    "c18"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Rancangan harga dan pembiayaan premi SAF",
+    "en": "Design of SAF pricing and premium funding"
+   },
+   "pertanyaan": {
+    "id": "Siapa membayar selisih harga dan lewat alat apa: pungutan tiket, dana sawit, atau kontrak selisih?",
+    "en": "Who pays the premium and through what: a ticket levy, the palm fund or a contract for difference?"
+   },
+   "mengapa": {
+    "id": "Tanpa ini biorefinery tidak layak",
+    "en": "Without it the biorefinery is not viable"
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "METI bersama kampus, ESDM, Kementerian Keuangan",
+    "en": "METI with universities, the energy and finance ministries"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Naskah kebijakan dan simulasi dampak tiket",
+    "en": "Policy paper and ticket price simulation"
+   },
+   "sumber": [
+    "c11",
+    "c12"
+   ]
+  }
+ ],
+ "kerja_sama": [
+  {
+   "bentuk": {
+    "id": "Forum industri SAF",
+    "en": "SAF industry forum"
+   },
+   "pihak": {
+    "id": "METI, Pertamina, maskapai, koperasi, kampus",
+    "en": "METI, Pertamina, airlines, cooperatives, universities"
+   },
+   "isi": {
+    "id": "Forum 2027 untuk bahan baku, harga, dan sertifikasi",
+    "en": "A 2027 forum on feedstock, price and certification"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Anggota mendapat akses informasi; pemerintah mendapat suara industri",
+    "en": "Members get information; government gets an industry voice"
+   },
+   "prasyarat": {
+    "id": "Mandat rapat dan aturan persaingan usaha",
+    "en": "A meeting mandate and antitrust rules"
+   },
+   "langkah_pertama": {
+    "id": "Susun daftar anggota METI yang relevan dan agenda pertama",
+    "en": "List relevant METI members and set a first agenda"
+   },
+   "contoh": {
+    "id": "Agenda METI 2027 pada peta jalan organisasi",
+    "en": "The METI 2027 item on the organisation roadmap"
+   },
+   "sumber": []
+  },
+  {
+   "bentuk": {
+    "id": "Kontrak beli jangka panjang",
+    "en": "Long term offtake"
+   },
+   "pihak": {
+    "id": "Pertamina Patra Niaga dan maskapai",
+    "en": "Pertamina Patra Niaga and airlines"
+   },
+   "isi": {
+    "id": "Volume dan premi SAF beberapa tahun",
+    "en": "Multi year SAF volume and premium"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Kilang dapat kepastian, maskapai dapat pasokan bersertifikat",
+    "en": "The refinery gets certainty, airlines get certified supply"
+   },
+   "prasyarat": {
+    "id": "Aturan klaim atribut lingkungan",
+    "en": "Rules on environmental attribute claims"
+   },
+   "langkah_pertama": {
+    "id": "Undang maskapai asing yang terbang dari Jakarta dan Bali",
+    "en": "Invite foreign airlines flying from Jakarta and Bali"
+   },
+   "contoh": {
+    "id": "Kontrak jual SAF dengan maskapai internasional",
+    "en": "An existing SAF sales contract with an international airline"
+   },
+   "sumber": [
+    "c4"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kemitraan pengumpulan jelantah",
+    "en": "Collection partnership"
+   },
+   "pihak": {
+    "id": "Pertamina, Kementerian Koperasi, koperasi desa, bank sampah",
+    "en": "Pertamina, the cooperatives ministry, village cooperatives, waste banks"
+   },
+   "isi": {
+    "id": "Titik kumpul, harga beli, pencatatan",
+    "en": "Collection points, buying price, records"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Koperasi mendapat usaha, kilang mendapat bahan baku",
+    "en": "Cooperatives gain business, the refinery gains feedstock"
+   },
+   "prasyarat": {
+    "id": "Timbangan, penyimpanan, audit",
+    "en": "Scales, storage, audits"
+   },
+   "langkah_pertama": {
+    "id": "Perluas uji coba 4 koperasi dengan data volume terbuka",
+    "en": "Extend the 4 cooperative pilot with open volume data"
+   },
+   "contoh": {
+    "id": "Uji coba di Jawa Tengah",
+    "en": "Central Java pilot"
+   },
+   "sumber": [
+    "c7"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama pabrikan pesawat",
+    "en": "Aircraft maker partnership"
+   },
+   "pihak": {
+    "id": "Pertamina Patra Niaga dan Boeing",
+    "en": "Pertamina Patra Niaga and Boeing"
+   },
+   "isi": {
+    "id": "Pendidikan, pemetaan bahan baku, kajian pasar, advokasi",
+    "en": "Education, feedstock mapping, market studies, advocacy"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Indonesia mendapat kajian, pabrikan mendapat pasar berkelanjutan",
+    "en": "Indonesia gets studies, the maker gets a sustainable market"
+   },
+   "prasyarat": {
+    "id": "Data bahan baku yang bisa dibagikan",
+    "en": "Shareable feedstock data"
+   },
+   "langkah_pertama": {
+    "id": "Terbitkan peta bahan baku per provinsi",
+    "en": "Publish a provincial feedstock map"
+   },
+   "contoh": {
+    "id": "Nota kesepahaman yang sudah diteken",
+    "en": "The signed memorandum"
+   },
+   "sumber": [
+    "c4"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Lisensi teknologi dan mitra ekuitas",
+    "en": "Technology licence and equity partner"
+   },
+   "pihak": {
+    "id": "Pertamina, lisensor proses, penanam modal",
+    "en": "Pertamina, process licensor, investors"
+   },
+   "isi": {
+    "id": "Proses, ekuitas, pemasaran ekspor",
+    "en": "Process, equity, export marketing"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Risiko dibagi, akses pasar berkewajiban",
+    "en": "Shared risk and access to mandate markets"
+   },
+   "prasyarat": {
+    "id": "Studi kelayakan dan kepastian bahan baku",
+    "en": "Feasibility study and feedstock certainty"
+   },
+   "langkah_pertama": {
+    "id": "Tutup pemilihan mitra dan lisensor",
+    "en": "Close partner and licensor selection"
+   },
+   "contoh": {
+    "id": "Proses seleksi biorefinery Cilacap",
+    "en": "The Cilacap selection process"
+   },
+   "sumber": [
+    "c8",
+    "c5"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama sertifikasi keberlanjutan",
+    "en": "Sustainability certification cooperation"
+   },
+   "pihak": {
+    "id": "METI, lembaga sertifikasi, koperasi",
+    "en": "METI, certification bodies, cooperatives"
+   },
+   "isi": {
+    "id": "Pelatihan audit rantai pasok bagi pengumpul",
+    "en": "Supply chain audit training for collectors"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Pengumpul kecil bisa masuk pasar bersertifikat",
+    "en": "Small collectors can enter certified markets"
+   },
+   "prasyarat": {
+    "id": "Panduan ISCC CORSIA berbahasa Indonesia",
+    "en": "ISCC CORSIA guidance in Indonesian"
+   },
+   "langkah_pertama": {
+    "id": "Satu pelatihan percontohan di Cilacap",
+    "en": "One pilot training in Cilacap"
+   },
+   "contoh": {
+    "id": "Sertifikat ISCC CORSIA milik Pertamina",
+    "en": "Pertamina ISCC CORSIA certificate"
+   },
+   "sumber": [
+    "c5"
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "peluang": {
+    "id": "Menaikkan co-processing di kilang yang ada",
+    "en": "Raising co-processing in existing refineries"
+   },
+   "ukuran": {
+    "id": "Dari 1,5 persen di Cilacap; Dumai sudah 5 persen",
+    "en": "From 1.5 percent at Cilacap; Dumai already at 5 percent"
+   },
+   "kapan": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "syarat": {
+    "id": "Pasokan jelantah dan uji katalis",
+    "en": "Waste oil supply and catalyst tests"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c1",
+    "c5"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Biorefinery SAF dan HVO Cilacap",
+    "en": "Cilacap SAF and HVO biorefinery"
+   },
+   "ukuran": {
+    "id": "Sampai 887 kl per hari, sekitar 232 ribu ton per tahun",
+    "en": "Up to 887 kl a day, about 232 kt a year"
+   },
+   "kapan": {
+    "id": "2029",
+    "en": "2029"
+   },
+   "syarat": {
+    "id": "Keputusan investasi dan premi harga",
+    "en": "Investment decision and price premium"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c8"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Ekspor SAF dan atribut emisi ke pasar berkewajiban",
+    "en": "Exports of SAF and emission attributes to mandate markets"
+   },
+   "ukuran": {
+    "id": "IATA: harga asumsi USD 3.090 per ton termasuk efek mandat Eropa",
+    "en": "IATA assumes USD 3,090 a tonne including European mandate effects"
+   },
+   "kapan": {
+    "id": "2029 ke atas",
+    "en": "2029 onward"
+   },
+   "syarat": {
+    "id": "Sertifikasi dan bahan baku yang diterima pembeli",
+    "en": "Certification and feedstock buyers accept"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c11"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Jaringan pengumpulan jelantah nasional",
+    "en": "A national waste oil collection network"
+   },
+   "ukuran": {
+    "id": "Potensi sekitar 3,9 juta ton per tahun, belum semua bisa dikumpulkan",
+    "en": "Potential about 3.9 Mt a year, not all collectable"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Koperasi berfungsi dan harga beli menarik",
+    "en": "Working cooperatives and attractive prices"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c4",
+    "c7"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Diesel biohidrokarbon (HVO) untuk mandat solar",
+    "en": "Hydrotreated diesel (HVO) for the diesel mandate"
+   },
+   "ukuran": {
+    "id": "5 persen pada 2027 dan 10 persen pada 2028 sampai 2030",
+    "en": "5 percent in 2027 and 10 percent in 2028 to 2030"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Kapasitas hidroproses dan insentif",
+    "en": "Hydroprocessing capacity and support"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c3"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Bahan bakar penerbangan generasi berikut (alkohol ke jet, sintetis)",
+    "en": "Next generation jet fuels (alcohol to jet, synthetic)"
+   },
+   "ukuran": {
+    "id": "Belum ada angka Indonesia; HEFA kini sekitar 99 persen kapasitas dunia",
+    "en": "No Indonesian figure yet; HEFA is about 99 percent of world capacity today"
+   },
+   "kapan": {
+    "id": "2035 ke atas",
+    "en": "2035 onward"
+   },
+   "syarat": {
+    "id": "Bioetanol murah atau hidrogen dan CO2 rendah emisi",
+    "en": "Cheap bioethanol or low emission hydrogen and CO2"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c11"
+   ]
+  }
+ ],
+ "keputusan": [
+  {
+   "keputusan": {
+    "id": "Aturan harga dan penanggung premi SAF",
+    "en": "Price rule and payer of the SAF premium"
+   },
+   "siapa": {
+    "id": "ESDM, Kementerian Keuangan, Kementerian Perhubungan",
+    "en": "Energy, finance and transport ministries"
+   },
+   "paling_lambat": {
+    "id": "Kuartal I 2027",
+    "en": "Q1 2027"
+   },
+   "bila_tertunda": {
+    "id": "Mandat 2027 dilanggar atau dibebankan ke Pertamina",
+    "en": "The 2027 mandate is missed or falls on Pertamina"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Keputusan investasi final biorefinery Cilacap",
+    "en": "Final investment decision for the Cilacap biorefinery"
+   },
+   "siapa": {
+    "id": "Pertamina dan Danantara",
+    "en": "Pertamina and Danantara"
+   },
+   "paling_lambat": {
+    "id": "Pertengahan 2027",
+    "en": "Mid 2027"
+   },
+   "bila_tertunda": {
+    "id": "Operasi 2029 mundur dan sasaran 2030 bergantung impor",
+    "en": "The 2029 start slips and the 2030 target relies on imports"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Aturan asal dan audit jelantah",
+    "en": "Chain of custody and audit rules for waste oil"
+   },
+   "siapa": {
+    "id": "ESDM, Kementerian Koperasi, Kementerian Perdagangan",
+    "en": "Energy, cooperatives and trade ministries"
+   },
+   "paling_lambat": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "bila_tertunda": {
+    "id": "Risiko sertifikat ditolak pembeli",
+    "en": "Buyers may reject certificates"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Mekanisme klaim atribut lingkungan untuk maskapai",
+    "en": "Attribute claim mechanism for airlines"
+   },
+   "siapa": {
+    "id": "Kementerian Perhubungan",
+    "en": "Transport ministry"
+   },
+   "paling_lambat": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "bila_tertunda": {
+    "id": "Maskapai enggan membayar premi",
+    "en": "Airlines refuse to pay the premium"
+   }
+  }
+ ],
+ "indikator": [
+  {
+   "nama": {
+    "id": "Porsi campuran SAF di bandara wajib",
+    "en": "SAF blend share at mandated airports"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "dasar": 0,
+   "sasaran": 1,
+   "tahun_sasaran": 2027,
+   "sumber_data": {
+    "id": "ESDM",
+    "en": "Energy ministry"
+   }
+  },
+  {
+   "nama": {
+    "id": "Porsi campuran SAF",
+    "en": "SAF blend share"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "dasar": 0,
+   "sasaran": 5,
+   "tahun_sasaran": 2030,
+   "sumber_data": {
+    "id": "ESDM",
+    "en": "Energy ministry"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kapasitas produksi biofuel biorefinery Cilacap",
+    "en": "Cilacap biorefinery biofuel capacity"
+   },
+   "satuan": {
+    "id": "kl per hari",
+    "en": "kl per day"
+   },
+   "dasar": 27,
+   "sasaran": 887,
+   "tahun_sasaran": 2029,
+   "sumber_data": {
+    "id": "Pertamina",
+    "en": "Pertamina"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kebutuhan bahan baku yang terkontrak",
+    "en": "Feedstock under contract"
+   },
+   "satuan": {
+    "id": "ribu ton per tahun",
+    "en": "kt per year"
+   },
+   "dasar": null,
+   "sasaran": 318,
+   "tahun_sasaran": 2029,
+   "sumber_data": {
+    "id": "Pertamina",
+    "en": "Pertamina"
+   }
+  },
+  {
+   "nama": {
+    "id": "Koperasi aktif mengumpulkan jelantah",
+    "en": "Cooperatives collecting waste oil"
+   },
+   "satuan": {
+    "id": "koperasi",
+    "en": "cooperatives"
+   },
+   "dasar": 4,
+   "sasaran": null,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "Kementerian Koperasi",
+    "en": "Cooperatives ministry"
+   }
+  },
+  {
+   "nama": {
+    "id": "Produksi SAF bersertifikat",
+    "en": "Certified SAF output"
+   },
+   "satuan": {
+    "id": "juta liter per tahun",
+    "en": "million litres a year"
+   },
+   "dasar": null,
+   "sasaran": null,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "Pertamina dan ISCC",
+    "en": "Pertamina and ISCC"
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Teks keputusan resmi COP31 soal Belem 4x tidak ditemukan; keikutsertaan Indonesia dalam deklarasi itu belum terbukti dan tidak dipakai.",
+   "en": "No official COP31 decision text on Belem 4x was found; Indonesian membership is unproven and not used."
+  },
+  {
+   "id": "Peta jalan campuran berbeda: Kepmen dan Pertamina 5 persen pada 2029 sampai 2030, sumber lain 2,5 persen pada 2030 dan 5 persen pada 2035. Teks Kepmen tidak dibuka langsung.",
+   "en": "Blend paths differ: the decree and Pertamina say 5 percent in 2029 to 2030, another source 2.5 percent in 2030 and 5 percent in 2035. The decree text was not opened directly."
+  },
+  {
+   "id": "Rincian biaya, hasil produk, hidrogen, dan tenaga kerja biorefinery Cilacap tidak dipublikasikan; opex, pembagian pos, dan struktur pembiayaan adalah asumsi.",
+   "en": "Cilacap cost detail, yields, hydrogen and staffing are not public; opex, cost shares and financing are assumptions."
+  },
+  {
+   "id": "Harga jelantah FOB berasal dari sumber sekunder awal 2026; harga domestik untuk kilang tidak ditemukan.",
+   "en": "The FOB waste oil price is a secondary source from early 2026; no domestic refinery gate price was found."
+  },
+  {
+   "id": "Jumlah jelantah yang benar-benar bisa dikumpulkan dan porsi rumah tangga tidak diketahui.",
+   "en": "The collectable volume and household share of waste oil are unknown."
+  },
+  {
+   "id": "Nilai pendapatan, tenaga kerja, pelatihan, saluran air, dan kebocoran pada SROI sebagian besar asumsi.",
+   "en": "Income, jobs, training, drainage and leakage values in the SROI are mostly assumptions."
+  },
+  {
+   "id": "Org id untuk Danantara, Kementerian Perhubungan, ITB, Garuda, Pelita, dan Boeing tidak ada di data platform.",
+   "en": "The platform data has no organisation id for Danantara, the transport ministry, ITB, Garuda, Pelita or Boeing."
+  },
+  {
+   "id": "Sumber berbeda soal biorefinery Cilacap: Katadata menyebut kapasitas 860 kl per hari, bahan baku 311 ribu ton, dan bahan baku mencakup CPO serta POME; Investortrust dipakai di sini (887 kl, 318 ribu ton jelantah). Bila CPO masuk umpan, emisi terhindar lebih kecil dari hitungan.",
+   "en": "Sources differ on the Cilacap biorefinery: Katadata gives 860 kl a day and 311 kt of feedstock that includes CPO and POME; Investortrust is used here (887 kl, 318 kt of used cooking oil). If CPO enters the feed, avoided emissions are smaller than modelled."
+  }
+ ],
+ "sumber": {
+  "c1": {
+   "judul": "Pertamina siapkan kilang Cilacap-Dumai untuk produksi avtur hijau",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-16",
+   "url": "https://www.cnbcindonesia.com/news/20261216180616-4-794874/pertamina-siapkan-kilang-cilacap-dumai-untuk-produksi-avtur-hijau"
+  },
+  "c2": {
+   "judul": "Pertamina Patra Niaga siapkan kilang SAF menyongsong mandatori 2027",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-12-15",
+   "url": "https://www.rri.co.id/ekonomi/bisnis/2983487/pertamina-patra-niaga-siapkan-kilang-saf-menyongsong-mandatori-2027"
+  },
+  "c3": {
+   "judul": "Bahlil tetapkan mandatori bioavtur 1% mulai 2027",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-04-10",
+   "url": "https://www.cnbcindonesia.com/news/20260410142255-4-725730/bahlil-tetapkan-mandatori-bioavtur-1-mulai-2027"
+  },
+  "c4": {
+   "judul": "Indonesia confirms 2027 start for mandatory sustainable aviation fuel",
+   "penerbit": "Sirkularium",
+   "tahun": 2026,
+   "tanggal": "2026-07-24",
+   "url": "https://sirkularium.com/en/insight/indonesia-saf-mandate-2027"
+  },
+  "c5": {
+   "judul": "Pertamina sulap minyak jelantah jadi avtur standar internasional",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-03",
+   "url": "https://www.cnbcindonesia.com/news/20261203132331-4-790843/pertamina-sulap-minyak-jelantah-jadi-avtur-standar-internasional"
+  },
+  "c6": {
+   "judul": "Minyak jelantah disulap jadi 11 juta liter SAF",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-10-26",
+   "url": "https://finance.detik.com/energi/d-8725402/minyak-jelantah-disulap-jadi-11-juta-liter-saf"
+  },
+  "c7": {
+   "judul": "Gandeng KDMP, Pertamina olah minyak jelantah jadi bahan bakar pesawat",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-09",
+   "url": "https://wartaekonomi.co.id/read646654/gandeng-kdmp-pertamina-olah-minyak-jelantah-jadi-bahan-bakar-pesawat"
+  },
+  "c8": {
+   "judul": "Investasi US$1,1 miliar biorefinery Cilacap ditargetkan produksi 887 kl biofuel per hari",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-09-10",
+   "url": "https://investortrust.id/business/115854/investasi-us-1-1-miliar-biorefinery-cilacap-ditargetkan-produksi-887-kl-biofuel-per-hari"
+  },
+  "c9": {
+   "judul": "Pertamina targetkan proyek biorefinery Cilacap Rp19 triliun beroperasi 2029",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-11",
+   "url": "https://katadata.co.id/amp/berita/energi/6aa338c250f04/pertamina-targetkan-proyek-biorefinery-cilacap-rp19-triliun-beroperasi-2029"
+  },
+  "c10": {
+   "judul": "From biofuel to salt: Danantara breaks ground on US$7 billion downstream projects",
+   "penerbit": "Jakarta Globe",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://jakartaglobe.id/business/from-biofuel-to-salt-danantara-breaks-ground-on-7-billion-downstream-projects"
+  },
+  "c11": {
+   "judul": "Global Outlook for Air Transport, December 2026",
+   "penerbit": "IATA",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://www.iata.org/en/iata-repository/publications/economic-reports/global-outlook-for-air-transport-december-2026/"
+  },
+  "c12": {
+   "judul": "Energy crisis drives Asian biofuel mandates, but SAF stuck near 5% by 2035: IEA",
+   "penerbit": "Hellenic Shipping News",
+   "tahun": 2026,
+   "tanggal": "2026-11-20",
+   "url": "https://www.hellenicshippingnews.com/energy-crisis-drives-asian-biofuel-mandates-but-saf-stuck-near-5-by-2035-iea/"
+  },
+  "c13": {
+   "judul": "Sustainable aviation fuel price",
+   "penerbit": "WeConnect Asia",
+   "tahun": 2026,
+   "tanggal": "2026-10-19",
+   "url": "https://weconnect.asia/sustainable-aviation-fuel-price/"
+  },
+  "c14": {
+   "judul": "Viewpoint: Indonesian waste oil supply to fall in 2026",
+   "penerbit": "Argus Media",
+   "tahun": 2025,
+   "tanggal": "2025-12-15",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2765676-viewpoint-indonesian-waste-oil-supply-to-fall-in-2026"
+  },
+  "c15": {
+   "judul": "Biofuel market notes (Asia UCO FOB Straits)",
+   "penerbit": "Coffee Market Info",
+   "tahun": 2026,
+   "tanggal": "2026-01-01",
+   "url": "https://coffeemarket.info/biofuel-en.html"
+  },
+  "c16": {
+   "judul": "CORSIA default life cycle emissions values, November 2026",
+   "penerbit": "ICAO",
+   "tahun": 2026,
+   "tanggal": "2026-11-01",
+   "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Fuels/ICAO-document-06-Default-Life-Cycle-Emissions-November-2026.pdf"
+  },
+  "c17": {
+   "judul": "Financing Sustainable Aviation Fuels",
+   "penerbit": "World Economic Forum",
+   "tahun": 2025,
+   "tanggal": "2025-01-01",
+   "url": "https://reports.weforum.org/docs/WEF_Financing_Sustainable_Aviation_Fuels_2025.pdf"
+  },
+  "c18": {
+   "judul": "Business implementation study on the use of SAF in Ghana",
+   "penerbit": "UK Department for Transport",
+   "tahun": 2026,
+   "tanggal": "2026-06-01",
+   "url": "https://assets.publishing.service.gov.uk/media/6a97e3df3b22fb169dc19049/ghana-saf-business-implementation-study.pdf"
+  },
+  "c19": {
+   "judul": "COP31 renews its focus on sustainable fuels",
+   "penerbit": "eunews",
+   "tahun": 2026,
+   "tanggal": "2026-11-23",
+   "url": "https://www.eunews.it/en/2026/11/23/cop31-renews-its-focus-on-sustainable-fuels-"
+  },
+  "c20": {
+   "judul": "Brazil pledges to quadruple production of sustainable fuels",
+   "penerbit": "COP30 Brasil",
+   "tahun": 2025,
+   "tanggal": "2025-10-14",
+   "url": "https://cop30.br/en/news-about-cop30/brazil-pledges-to-quadruple-production-of-sustainable-fuels"
+  },
+  "c21": {
+   "judul": "Minyak jelantah jadi rupiah: cara jual dan harganya per liter",
+   "penerbit": "Industry.co.id",
+   "tahun": 2026,
+   "tanggal": "2026-11-15",
+   "url": "https://www.industry.co.id/read/159208/minyak-jelantah-jadi-rupiah-cara-jual-dan-harganya-per-liter"
+  },
+  "c22": {
+   "judul": "Daftar UMK dan UMSP 2027 Jawa Tengah",
+   "penerbit": "Pemerintah Provinsi Jawa Tengah",
+   "tahun": 2026,
+   "tanggal": "2026-12-13",
+   "url": "https://jatengprov.go.id/publik/ahmad-luthfi-tetapkan-umk-dan-umsp-2027-tertinggi-kota-semarang/"
+  },
+  "c23": {
+   "judul": "Adopting the social cost of carbon for state benefit-cost analysis",
+   "penerbit": "Resources for the Future",
+   "tahun": 2024,
+   "tanggal": "2024-01-01",
+   "url": "https://www.rff.org/publications/reports/adopting-the-social-cost-of-carbon-for-state-benefit-cost-analysis-a-primer-for-practitioners/"
+  },
+  "c24": {
+   "judul": "Guidelines for the economic analysis of projects",
+   "penerbit": "Asian Development Bank",
+   "tahun": 2017,
+   "tanggal": "2017-03-01",
+   "url": "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf"
+  },
+  "c25": {
+   "judul": "High cost of capital and limited project pipeline hinder clean energy investment in Southeast Asia",
+   "penerbit": "IEA",
+   "tahun": 2025,
+   "tanggal": "2025-10-08",
+   "url": "https://www.iea.org/commentaries/high-cost-of-capital-and-limited-project-pipeline-hinder-clean-energy-investment-in-southeast-asia"
+  },
+  "c26": {
+   "judul": "Materi muatan UU Harmonisasi Peraturan Perpajakan",
+   "penerbit": "Hukumonline",
+   "tahun": 2021,
+   "tanggal": "2021-10-07",
+   "url": "https://www.hukumonline.com/berita/a/sah-begini-materi-muatan-uu-harmonisasi-peraturan-perpajakan-lt615efb622fb84/?page=2"
+  },
+  "c27": {
+   "judul": "Pertamina gandeng ITB luncurkan penerbangan perdana dengan SAF",
+   "penerbit": "Institut Teknologi Bandung",
+   "tahun": 2025,
+   "tanggal": "2025-08-20",
+   "url": "https://itb.ac.id/berita/detail/62741/kehidupan-kampus"
+  },
+  "c28": {
+   "judul": "Sukses uji terbang, pengembangan bioavtur J2.4 sebagian besar didanai BPDPKS",
+   "penerbit": "Sawit Indonesia",
+   "tahun": 2021,
+   "tanggal": "2021-10-07",
+   "url": "https://sawitindonesia.com/sukses-uji-terbang-pengembangan-bioavtur-j2-4-sebagian-besar-didanai-bpdpks"
+  },
+  "c29": {
+   "judul": "Pertama di Indonesia, minyak jelantah jadi bahan bakar pesawat",
+   "penerbit": "detikFinance",
+   "tahun": 2025,
+   "tanggal": "2025-08-22",
+   "url": "https://finance.detik.com/energi/d-8073578/pertama-di-indonesia-minyak-jelantah-jadi-bahan-bakar-pesawat"
+  }
+ }
+}

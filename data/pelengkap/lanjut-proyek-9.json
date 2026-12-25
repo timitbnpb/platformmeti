@@ -1,0 +1,104 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0003",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831"
+   }
+  },
+  {
+   "id": "pj_0341",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN Indonesia Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.rctiplus.com/news/detail/inews/5460742/pln-ip-kembangkan-4-proyek-plts-490-mw--dukung-target-energi-surya-100-gw"
+   }
+  },
+  {
+   "id": "pj_0068",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN Indonesia Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://jarpet.ft.unand.ac.id/index.php/jarpet/article/download/62/43"
+   }
+  },
+  {
+   "id": "pj_0048",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Solo Citra Metro Plasma Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "mw": 10
+   },
+   "sumber": {
+    "pemilik": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltsa-putri-cempo-targetkan-produksi-listrik-hingga-10-mw",
+    "mw": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltsa-putri-cempo-targetkan-produksi-listrik-hingga-10-mw"
+   }
+  },
+  {
+   "id": "gem-geothermal-L100001062660",
+   "isi": {
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "cod_rencana": "https://wartaekonomi.co.id/read626758/pge-percepat-ekspansi-panas-bumi-enam-proyek-disiapkan-hingga-2032"
+   }
+  },
+  {
+   "id": "gem-hydropower-L100000602145",
+   "isi": {
+    "cod_rencana": 2035
+   },
+   "sumber": {
+    "cod_rencana": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=249"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100000700215",
+   "isi": {
+    "cod_terbaru": 2012
+   },
+   "sumber": {
+    "cod_terbaru": "https://www.petromindo.com/news/article/pln-to-operate-another-unit-of-pltp-ulumbu"
+   }
+  },
+  {
+   "id": "pj_0380",
+   "isi": {
+    "prov": "Papua Barat",
+    "lat": -0.86,
+    "lng": 134.06
+   },
+   "sumber": {
+    "prov": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari"
+   }
+  }
+ ]
+}

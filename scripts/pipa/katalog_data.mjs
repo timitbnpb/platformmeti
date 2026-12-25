@@ -14,27 +14,34 @@ const DIRI = 'katalog_data.json';
 // tanpa "lainnya": berkas baru wajib didaftarkan di sini (atau lewat foldernya), kalau tidak periksa() gagal.
 const daftar = (s) => s.trim().split(/\s+/);
 export const TEMA = [
-  { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir panas_bumi pltu transisi_pltu sampah_energi surya_modul
-    plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten alat alat_denah arah teks_arah tren_dunia teks_tren sota_teknologi`) },
-  { id: 'wilayah', ikon: 'peta', berkas: daftar(`wilayah asean asean_energi banding_provinsi emisi_provinsi kawasan kawasan_industri lokasi_hijau paket_pemda radar_kabupaten
-    peta_lapisan potensi_atlas atlas dunia10 mitra_negara emisi_peringkat pasar_listrik sistem_pln statistik_pln kelistrikan keandalan jaringan_modul kinerja_pembangkit akses_energi air_energi desa_akses desa_energi
-    desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan`) },
-  { id: 'proyek', ikon: 'proyek', berkas: daftar(`proyek proyek_besar proyek_macet proyek_peristiwa proyek_rekon proyek_terpadu gem_pembangkit gppd pembangkit_osm psel psn lelang tender
-    investasi biaya_bangun pendanaan pendanaan_internasional pendana_profil keuangan keuangan_hijau obligasi_hijau transaksi peluang jalur_masuk karbon karbon_pasar karbon_proyek
-    karbon_registri integritas_karbon pasar_hijau hilirisasi rantai_pasok rantai_plts dagang_komponen jalur_dagang tkdn tkdn_produk captive_power wkp`) },
-  { id: 'kebijakan', ikon: 'palu', berkas: daftar(`regulasi kebijakan_info kebijakan_proses izin_kontrak perizinan_provinsi amdal insentif insentif_fiskal taksonomi_ojk tarif_harga
-    target target_realisasi rued rued_capaian ruptl ruptl_pengembang program program_analisis jetp_cipp komitmen_iklim isu dpr_energi kewenangan konsultasi
+  { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir panas_bumi pltu transisi_pltu sampah_energi
+    surya_modul plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten alat alat_denah arah teks_arah tren_dunia
+    teks_tren sota_teknologi energi_laut inovasi_terapan hibrida`) },
+  { id: 'wilayah', ikon: 'peta', berkas: daftar(`wilayah asean asean_energi banding_provinsi emisi_provinsi kawasan kawasan_industri lokasi_hijau paket_pemda radar_kabupaten peta_lapisan potensi_atlas
+    atlas dunia10 mitra_negara emisi_peringkat pasar_listrik sistem_pln statistik_pln kelistrikan keandalan jaringan_modul kinerja_pembangkit akses_energi
+    air_energi desa_akses desa_energi desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan`) },
+  { id: 'proyek', ikon: 'proyek', berkas: daftar(`proyek proyek_besar proyek_macet proyek_peristiwa proyek_rekon proyek_terpadu gem_pembangkit gppd pembangkit_osm psel psn lelang
+    tender investasi biaya_bangun pendanaan pendanaan_internasional pendana_profil keuangan keuangan_hijau obligasi_hijau transaksi peluang jalur_masuk
+    karbon karbon_pasar karbon_proyek karbon_registri integritas_karbon pasar_hijau hilirisasi rantai_pasok rantai_plts dagang_komponen jalur_dagang tkdn
+    tkdn_produk captive_power wkp risiko_sektor`) },
+  { id: 'kebijakan', ikon: 'palu', berkas: daftar(`regulasi kebijakan_info kebijakan_proses izin_kontrak perizinan_provinsi amdal insentif insentif_fiskal taksonomi_ojk tarif_harga target target_realisasi
+    rued rued_capaian ruptl ruptl_pengembang program program_analisis jetp_cipp komitmen_iklim isu dpr_energi kewenangan konsultasi
     keberlanjutan teks_izin teks_kebijakan teks_pemda sertifikasi teks_sertifikasi`) },
   { id: 'pelaku', ikon: 'direktori', berkas: daftar(`peta_pemain orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
     orang_alias foto_orang foto_pakar forum_dunia kuadran kerja kerja_karier kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
-  { id: 'data', ikon: 'analisis', berkas: daftar(`basis_angka cerita angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren kesegaran kesegaran_publik istilah_isi organisasi_nama
-    konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data terpadu aset_riset dataset_riset hibah_riset riset riset_ebt
-    topik_riset pustaka pustaka_ulasan buku_ebt poin300 panduan sejarah transisi analisis_kartu ruang_analisis analisis_dampak analisis_finansial analisis_macet analisis_proyeksi analisis_siap ruang_analisis_daerah ruang_analisis_buku_warga_usaha ruang_analisis_buku_investor_kebijakan ruang_analisis_buku_kerja_teknik ruang_analisis_buku_desa_pemasok ruang_analisis_ekosistem ruang_analisis_investor alat_asumsi perubahan_data riwayat_angka rilis_platform pasar kebutuhan beranda beranda_peta beranda_rinci hitung_asumsi teks_asean_banding teks_atlas teks_cerita teks_dunia teks_investasi teks_kematangan teks_rapor teks_rg3_negara teks_ringkasan teks_risiko_kebijakan teks_tahukah teks_treemap teks_akses_energi teks_desa teks_katalog teks_panduan teks_dunia10 teks_jalur teks_sejarah teks_tur pustaka_laporan indeks_grafik`) },
-  { id: 'kabar', ikon: 'berita', berkas: daftar(`berita berita_foto siaran_pers kalender kalender_rilis libur media_tier podcast video video_kanal galeri sosmed_pilihan kredit_foto kredit-foto
-    tentang-kredit event_mitra peristiwa_ebt`) },
+  { id: 'data', ikon: 'analisis', berkas: daftar(`basis_angka cerita angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren
+    kesegaran kesegaran_publik istilah_isi organisasi_nama konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data
+    terpadu aset_riset dataset_riset hibah_riset riset riset_ebt topik_riset pustaka pustaka_ulasan buku_ebt poin300 panduan
+    sejarah transisi analisis_kartu ruang_analisis analisis_dampak analisis_finansial analisis_macet analisis_proyeksi analisis_siap ruang_analisis_daerah ruang_analisis_buku_warga_usaha ruang_analisis_buku_investor_kebijakan
+    ruang_analisis_buku_kerja_teknik ruang_analisis_buku_desa_pemasok ruang_analisis_ekosistem ruang_analisis_investor alat_asumsi perubahan_data riwayat_angka rilis_platform pasar kebutuhan beranda beranda_peta
+    beranda_rinci hitung_asumsi teks_asean_banding teks_atlas teks_cerita teks_dunia teks_investasi teks_kematangan teks_rapor teks_rg3_negara teks_ringkasan teks_risiko_kebijakan
+    teks_tahukah teks_treemap teks_akses_energi teks_desa teks_katalog teks_panduan teks_dunia10 teks_jalur teks_sejarah teks_tur pustaka_laporan indeks_grafik
+    angka_bicara`) },
+  { id: 'kabar', ikon: 'berita', berkas: daftar(`berita berita_foto siaran_pers kalender kalender_rilis libur media_tier podcast video video_kanal galeri sosmed_pilihan
+    kredit_foto kredit-foto tentang-kredit event_mitra peristiwa_ebt`) },
   { id: 'meti', ikon: 'perisai', berkas: daftar(`akademi meti-wilayah mitra-meti pengurus-meti produk_meti roadmap`) },
 ];
-const FOLDER = { pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', alat: 'teknologi', hukum: 'kebijakan',
+const FOLDER = { penerapan: 'teknologi', kajian_program: 'proyek', potensi: 'wilayah', uruguay: 'kebijakan', pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', alat: 'teknologi', hukum: 'kebijakan',
   dokumen: 'kebijakan', hitung: 'data', laporan: 'data', cari: 'data', istilah: 'data', rapor: 'data', resmi: 'data', riwayat: 'data', pemerintah: 'data' };
 export function temaDari(rel) {
   const [kepala, ...ekor] = rel.split('/');

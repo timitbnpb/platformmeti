@@ -22,6 +22,10 @@ function lebur(a, b) {
 export const ALIAS_TANGAN = {
   ot_9e37031178: { ke: 'o_9e37031178', ringkasan: 'Tri Mumpuni adalah pelopor listrik mikrohidro untuk desa terpencil melalui IBEKA (Institut Bisnis dan Ekonomi Kerakyatan) dan Anggota Dewan Pengawas Masyarakat Energi Terbarukan Indonesia (METI).',
     jabatan: { organisasi_id: 'l_1192cb8a15', organisasi: 'IBEKA (Institut Bisnis dan Ekonomi Kerakyatan)', jabatan: 'Pelopor listrik mikrohidro desa', mulai: null, selesai: null, kini: true, sumber_url: 'https://id.wikipedia.org/wiki/Tri_Mumpuni' } },
+  o_1337a59b6a: { ke: 'o_09aeb8c2b0' },   // Eddy Soeparno, anggota Komisi XII
+  o_23cacd97b6: { ke: 'o_efc857baa5' },   // Milton Pakpahan, METI dan AESI
+  o_3995467299: { ke: 'o_3e7bac3640' },   // Kusetiadi Raharjo
+  pm_23c2115b: { ke: 'o_ed365de05f' },    // Daniel K. F. Tampubolon, PLN dan METI
 };
 
 /** {baris, alias: {id_lama: id}, antrean}. Yang dipertahankan: id berawalan o_, lalu urutan asal. */
@@ -33,11 +37,11 @@ export function gabungGanda(baris) {
   for (const [lama, t] of Object.entries(ALIAS_TANGAN)) {
     const a = perId.get(t.ke), b = perId.get(lama);
     if (!a || !b) continue;
-    const r = { ...lebur(a, b), ringkasan: t.ringkasan };
-    delete r.ringkasan_otomatis;
-    r.jabatan = [...(r.jabatan || []), t.jabatan];
+    const r = lebur(a, b);
+    if (t.ringkasan) { r.ringkasan = t.ringkasan; delete r.ringkasan_otomatis; }
+    if (t.jabatan) r.jabatan = [...(r.jabatan || []), t.jabatan];
     alias[lama] = a.id; buang.add(lama); hasil.set(a.id, r);
-    const grup = per.get(kunci(b.nama)); grup.splice(grup.indexOf(b), 1); grup.splice(grup.indexOf(a), 1, r);
+    const grup = per.get(kunci(b.nama)); grup.splice(grup.indexOf(b), 1); const g2 = per.get(kunci(a.nama)); g2.splice(g2.indexOf(a), 1, r);
   }
   for (const grup of per.values()) {
     if (grup.length < 2) continue;
@@ -78,6 +82,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const d = baca('orang.json'), g = gabungGanda(d.baris);
   let lama = {}; try { lama = baca('orang_alias.json').alias; } catch { /* pertama kali */ }
   const alias = { ...lama, ...g.alias };
+  for (const id in alias) while (Object.hasOwn(alias, alias[id])) alias[id] = alias[alias[id]];   // yang dulu menunjuk id yang kini ikut digabung
   tulis('orang.json', { ...d, jumlah: g.baris.length, baris: g.baris });
   tulis('orang_alias.json', { lapis: 'publik', dibangun_pada: d.dibangun_pada, alias, antrean: g.antrean });
   for (const f of ['organisasi.json', 'wilayah.json', 'foto_orang.json', 'pengurus-meti.json']) {

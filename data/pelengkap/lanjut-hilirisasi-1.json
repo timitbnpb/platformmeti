@@ -1,0 +1,189 @@
+{
+ "berkas": "hilirisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "vale-pomalaa",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Ford Motor Company (kerangka pasokan nikel MHP)",
+      "iso": "us"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://www.nsenergybusiness.com/news/pt-vale-indonesia-huayou-agreement-ford/"
+   }
+  },
+  {
+   "id": "harita-rkef",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pembeli di Tiongkok (hampir 90% pasokan Harita Nickel)",
+      "iso": "cn"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://investortrust.id/market/124660/harita-nickel-bets-on-long-range-evs-and-stainless-steel-from-obi-hub"
+   }
+  },
+  {
+   "id": "harita-hpal",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pembeli di Tiongkok (hampir 90% pasokan Harita Nickel)",
+      "iso": "cn"
+     }
+    ],
+    "ton_logam_tahun": 120000
+   },
+   "sumber": {
+    "pembeli": "https://investortrust.id/market/124660/harita-nickel-bets-on-long-range-evs-and-stainless-steel-from-obi-hub",
+    "ton_logam_tahun": "https://ima-api.org/produksi-smelter-hpal-harita-nckl-stabil-meski-harga-mhp-lesu/"
+   }
+  },
+  {
+   "id": "nic-rkef",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Shanghai Decent (grup Tsingshan)",
+      "iso": "cn"
+     },
+     {
+      "nama": "PT Qing Feng Ferrochrome",
+      "iso": "id"
+     },
+     {
+      "nama": "PT Indonesia Stainless Steel",
+      "iso": "id"
+     },
+     {
+      "nama": "PT Indonesia Guang Ching Nickel and Stainless Steel Industry",
+      "iso": "id"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://announcements.asx.com.au/asxpdf/20260223/pdf/06wm4x116x1lxg.pdf"
+   }
+  },
+  {
+   "id": "antam-pomalaa",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pembeli feronikel di Korea Selatan",
+      "iso": "kr"
+     },
+     {
+      "nama": "Pembeli feronikel di India",
+      "iso": "in"
+     },
+     {
+      "nama": "Pembeli feronikel di Tiongkok",
+      "iso": "cn"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://www.mysteel.net/news/5112475-flash-antam-reports-4329-year-on-year-decline-in-ferronickel-production-for-q4-2025"
+   }
+  },
+  {
+   "id": "gni-morut",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pembeli feronikel di Tiongkok (ekspor perdana 2022)",
+      "iso": "cn"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://industri.kontan.co.id/news/gunbuster-nickel-industry-lakukan-ekspor-perdana-13650-ton-hasil-olahan-nikel"
+   }
+  },
+  {
+   "id": "vdni-konawe",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pembeli NPI di Tiongkok (ekspor perdana 2017)",
+      "iso": "cn"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://www.industry.co.id/read/48708/menperin-resmikan-industri-smelter-nikel-senilai-usd-1-miliar-di-konawe"
+   }
+  },
+  {
+   "id": "catl-ibc",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pabrik Toyota di India",
+      "iso": "in"
+     }
+    ],
+    "ekspor_utama": [
+     "in"
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/indonesias-president-prabowo-opens-catls-first-southeast-asian-battery-cell-plant",
+    "ekspor_utama": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/indonesias-president-prabowo-opens-catls-first-southeast-asian-battery-cell-plant"
+   }
+  },
+  {
+   "id": "alamtri-kipi",
+   "isi": {
+    "ekspor_utama": [
+     "us",
+     "kr"
+    ]
+   },
+   "sumber": {
+    "ekspor_utama": "https://industri.kontan.co.id/news/smelter-alamtri-adro-mulai-ekspor-aluminium-pasok-perdana-ke-amerika-serikat"
+   }
+  },
+  {
+   "id": "nanshan-bintan",
+   "isi": {
+    "pembeli": [
+     {
+      "nama": "Pelanggan alumina di Hong Kong",
+      "iso": "hk"
+     },
+     {
+      "nama": "Pelanggan alumina di Malaysia",
+      "iso": "my"
+     },
+     {
+      "nama": "Pelanggan alumina di India",
+      "iso": "in"
+     }
+    ]
+   },
+   "sumber": {
+    "pembeli": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602896.pdf"
+   }
+  },
+  {
+   "id": "ptfi-manyar",
+   "isi": {
+    "ton_logam_tahun": 480000,
+    "sumber_listrik": "jaringan"
+   },
+   "sumber": {
+    "ton_logam_tahun": "https://www.kitco.com/news/off-the-wire/2026-11-18/freeport-indonesia-offers-manyar-copper-china-158ton-premium-2027",
+    "sumber_listrik": "https://investortrust.id/business/29888/pln-tambah-pasok-daya-sebesar-170-mva-ke-smelter-freeport-di-gresik"
+   }
+  }
+ ]
+}

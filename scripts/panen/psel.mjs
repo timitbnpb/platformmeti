@@ -17,7 +17,7 @@ export const wte = (r) => (r.program_ids || []).includes('wte') || r.teknologi =
 export function bangun(proyek = J('public/data/proyek.json'), ov = J('data/global/wte/psel_overlay.json'), pemasok = J('public/data/global/pemasok_wte.json')) {
   const idPem = Object.fromEntries(pemasok.baris.map((p) => [p.slug, p]));
   const kota35 = new Set(ov.regulasi.find((r) => r.id === 'perpres-35-2018').kota);
-  const baris = proyek.baris.filter(wte).map((r) => {
+  const baris = proyek.baris.filter((r) => wte(r) && !r.gabung_ke).map((r) => {
     const kk = r.lokasi?.kabupaten_kota?.[0]?.nilai || null, w = ov.kota[kk || r.lokasi?.provinsi] || null;
     const kap = r.kapasitas || [];
     const baru = ov.status?.[r.id]; // status yang lebih baru dari proyek.json, bersumber

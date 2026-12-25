@@ -5,6 +5,7 @@
 // biaya_bangun (lewat model_keuangan_data.js), gardu OSM, pembiayaan_luar, pendanaan, pelaku_global. Bukan rekomendasi investasi.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { pasang, bacaPelengkap, tautkan } from './pelengkap.mjs';
 import { komponen as komponenRadar } from '../../public/radar_rumus.js';
 import { jarakKm } from '../../public/inti/geo_titik.js';
 import { BOBOT, MIN_KOMPONEN, AMBANG, BATAS_GARDU_KM, RASIO_HARGA, BAND_TIKET, BOBOT_COCOK, BUKTI_DANA, KELAS_UKURAN, komponenSkor, skorKesiapan, tingkatKesiapan, kelasUkuran, modelProyek, cocokPendana } from '../../public/inti/investasi_rumus.js';
@@ -121,16 +122,23 @@ export function bangun(D) {
       { id: 'pendanaan', judul: 'Skema dan pemberi dana (data pendanaan, pembiayaan luar negeri, pelaku global)', berkas: 'pendanaan.json', tanggal: D.pendanaan.dibangun_pada },
     ],
     ringkas: { mw: Math.round(baris.reduce((a, b) => a + b.mw, 0)), dana_usd_miliar: bulat(baris.reduce((a, b) => a + (b.model.capex_usd_juta || 0), 0) / 1000, 1), skor_median: bulat(median(baris.map((b) => b.skor)), 1), bermodel: baris.filter((b) => !b.model.galat).length },
-    pendana: pendana.filter((p) => dipakai.has(p.id)).map((p) => ({ id: p.id, nama: p.nama, jenis: p.jenis, sub: p.sub, negara: p.negara, tek: p.tek, tiket: p.tiket, url: p.url, org_id: p.org_id || null })),
+    pendana: lengkapiPendana(pendana.filter((p) => dipakai.has(p.id)).map((p) => ({ id: p.id, nama: p.nama, jenis: p.jenis, sub: p.sub, negara: p.negara, tek: p.tek, tiket: p.tiket, url: p.url, org_id: p.org_id || null })), D.organisasi),
     baris,
   };
+}
+
+/** Isian bersumber (data/pelengkap) dan tautan ke profil lembaga; jejak sumber tidak ikut ke berkas ringkas ini. */
+function lengkapiPendana(pendana, organisasi) {
+  for (const p of bacaPelengkap('investasi.json')) pasang({ pendana }, { ...p, tanpa_jejak: true });
+  tautkan(pendana, organisasi.baris, 'nama', 'org_id');
+  return pendana;
 }
 
 export function muat() {
   return {
     terpadu: J('data/proyek_terpadu.json'), risiko: J('data/risiko_proyek.json'), perizinan: J('data/perizinan_provinsi.json'), radar: J('data/radar_kabupaten.json'), peluang: J('data/peluang.json'),
     atap: J('data/plts_atap_hitung.json'), bangun: J('data/biaya_bangun.json'), karbon: J('data/karbon_pasar.json'), gardu: J('geo/gardu.json'), pembiayaan: J('data/global/pembiayaan_luar.json'),
-    pendanaan: J('data/pendanaan.json'), pelaku: J('data/global/pelaku_global.json'), psn: J('data/psn.json'), izin: J('data/izin_kontrak.json'), lelang: J('data/lelang.json'),
+    pendanaan: J('data/pendanaan.json'), pelaku: J('data/global/pelaku_global.json'), psn: J('data/psn.json'), izin: J('data/izin_kontrak.json'), lelang: J('data/lelang.json'), organisasi: J('data/organisasi.json'),
   };
 }
 

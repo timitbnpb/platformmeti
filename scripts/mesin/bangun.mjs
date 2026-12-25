@@ -10,9 +10,12 @@ import { createHash } from "node:crypto";
 import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync, readdirSync, existsSync, statSync, constants } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { SEKTOR_HAL } from "../../public/inti/sektor_hal.js";
 
 const AKAR = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const BAHASA = ["id", "en", "zh"];
+/** Modul yang dirujuk kerangka bersama tetapi hanya dimuat di halaman tertentu: teksnya tidak dibawa halaman lain. */
+const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.keys(SEKTOR_HAL)])]]);
 const LUAR = new Set(["/sw.js", "/offline.js"]);      // halaman luring memakai berkas asli yang disimpan service worker
 const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 10);
 const jelajah = (d, f, h = []) => { for (const x of readdirSync(d, { withFileTypes: true })) { const p = join(d, x.name); x.isDirectory() ? jelajah(p, f, h) : f.test(x.name) && h.push(p); } return h; };
@@ -118,7 +121,7 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
     while (antre.length) {   // modul halaman, impor dinamisnya, dan modul yang alamatnya disebut di dalamnya
       const j = antre.pop(); if (lihat.has(j)) continue; lihat.add(j);
       if (sisip.has(j)) { for (const x of kunciSumber.get(j) || []) k.add(x); antre.push(...lanjutan(j)); }   // skrip klasik tidak ada di keluaran esbuild
-      for (const o of jangkau(pintuKe.get(j), true)) for (const masukan of Object.keys(luaran.get(o).inputs)) { const s = "/" + resolve(AKAR, masukan).slice(sumber.length + 1); for (const x of kunciSumber.get(s) || []) k.add(x); antre.push(...lanjutan(s)); }
+      for (const o of jangkau(pintuKe.get(j), true)) for (const masukan of Object.keys(luaran.get(o).inputs)) { const s = "/" + resolve(AKAR, masukan).slice(sumber.length + 1); if (HANYA.get(s)?.has(jalur(p).replace(/\.html$/, "")) === false) continue; for (const x of kunciSumber.get(s) || []) k.add(x); antre.push(...lanjutan(s)); }
     }
     return [p, k];
   });

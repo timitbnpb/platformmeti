@@ -1,0 +1,118 @@
+{
+ "berkas": "inovasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "in_tkdn_047",
+   "isi": {
+    "nama": "PLP (penyangga modul surya)",
+    "ringkasan": "Penyangga modul surya produksi dalam negeri dari PT Preformed LINE Products Indonesia (Jawa Barat), memiliki 2 sertifikat TKDN dengan nilai 61.83 sampai 78.7 persen (tipe: SOLAR 2 LEG 2PX9PV PANEL)."
+   },
+   "sumber": {
+    "nama": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya",
+    "ringkasan": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "in_tkdn_064",
+   "isi": {
+    "nama": "Sungrow (pelampung panel surya)",
+    "ringkasan": "Pelampung panel surya produksi dalam negeri dari PT Utomo Solar Panel Terapung Erpo (Kepulauan Riau), memiliki 7 sertifikat TKDN dengan nilai 42.86 sampai 47.46 persen (tipe: Ear Connector)."
+   },
+   "sumber": {
+    "nama": "https://utomodeck.co.id/utomodeck-group-resmikan-pabrik-solarpanel-terapung-2025",
+    "ringkasan": "https://utomodeck.co.id/utomodeck-group-resmikan-pabrik-solarpanel-terapung-2025"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "in_tkdn_077",
+   "isi": {
+    "nama": "UTOMO ERPO Floater (pelampung panel surya)",
+    "ringkasan": "Pelampung panel surya produksi dalam negeri dari PT Utomo Solar Panel Terapung Erpo (Jawa Timur), memiliki 5 sertifikat TKDN dengan nilai 48.44 sampai 50.73 persen (tipe: Horizontal Short Walkway)."
+   },
+   "sumber": {
+    "nama": "https://utomodeck.co.id/utomodeck-group-resmikan-pabrik-solarpanel-terapung-2025",
+    "ringkasan": "https://utomodeck.co.id/utomodeck-group-resmikan-pabrik-solarpanel-terapung-2025"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "in_tkdn_060",
+   "isi": {
+    "nama": "G Force Bell dan eSUN (lampu tenaga surya)",
+    "ringkasan": "Lampu tenaga surya produksi dalam negeri dari PT Santinilestari Energi Indonesia (Jawa Timur), memiliki 1 sertifikat TKDN dengan nilai 53.18 persen (tipe: GB2574 dan ES2574)."
+   },
+   "sumber": {
+    "nama": "https://tkdn.kemenperin.go.id/sertifikat?q=panel%20surya&page=6",
+    "ringkasan": "https://tkdn.kemenperin.go.id/sertifikat?q=panel%20surya&page=6"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "in_tkdn_049",
+   "isi": {
+    "nama": "pylar (rangka panel surya)",
+    "ringkasan": "Rangka pemasangan panel surya produksi dalam negeri dari PT Pylar Surya Indonesia (Banten), memiliki 2 sertifikat TKDN dengan nilai 47.92 sampai 51.74 persen (tipe: TIN ROOF)."
+   },
+   "sumber": {
+    "nama": "https://pylarsurya.com/about.html",
+    "ringkasan": "https://pylarsurya.com/about.html"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "in_tkdn_082",
+   "buang": "Pompa pemadam kebakaran, bukan turbin pembangkit.",
+   "sumber": {
+    "buang": "https://www.baskara.co.id/"
+   }
+  },
+  {
+   "id": "in_tkdn_030",
+   "isi": {
+    "nama": "Soleilight (lampu tenaga surya)",
+    "ringkasan": "Lampu tenaga surya hemat energi produksi dalam negeri dari CV Dua Cipta Karya (Jawa Tengah), memiliki 1 sertifikat TKDN dengan nilai 41.53 persen (tipe: LTSHE)."
+   },
+   "sumber": {
+    "nama": "https://tkdn.kemenperin.go.id/",
+    "ringkasan": "https://tkdn.kemenperin.go.id/"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "in_tkdn_056",
+   "isi": {
+    "nama": "Sankelux (penyangga panel surya atap)",
+    "ringkasan": "Penyangga panel surya untuk atap produksi dalam negeri dari PT Sankeindo (Jawa Barat), memiliki 4 sertifikat TKDN dengan nilai 39.25 sampai 85 persen (tipe: Rooftop Mounted)."
+   },
+   "sumber": {
+    "nama": "https://tkdn.kemenperin.go.id/",
+    "ringkasan": "https://tkdn.kemenperin.go.id/"
+   },
+   "ganti": [
+    "nama",
+    "ringkasan"
+   ]
+  }
+ ]
+}

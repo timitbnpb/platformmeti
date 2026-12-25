@@ -1,0 +1,397 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kek_batam-tourism-and-international-healthcare",
+   "isi": {
+    "tenant": [
+     "Mayapada Apollo Batam International Hospital (rumah sakit, dalam pembangunan)"
+    ],
+    "status_ops": {
+     "id": "Tahap pembangunan. Rumah sakit internasional ditargetkan selesai akhir 2027 (Agustus 2025).",
+     "en": "Under construction. The international hospital is targeted for completion at the end of 2027 (August 2025)."
+    },
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "tenant": "https://www.cnnindonesia.com/ekonomi/20250828045120-92-1267223/mayapada-resmi-bangun-rs-internasional-di-batam",
+    "status_ops": "https://www.cnnindonesia.com/ekonomi/20250828045120-92-1267223/mayapada-resmi-bangun-rs-internasional-di-batam",
+    "kabupaten_kota": "https://www.cnnindonesia.com/ekonomi/20250828045120-92-1267223/mayapada-resmi-bangun-rs-internasional-di-batam"
+   }
+  },
+  {
+   "id": "kek_kendal",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi sejak November 2016; fase 1 terisi 90% dengan 139 perusahaan (JETRO, April 2026).",
+     "en": "Operating since November 2016; phase 1 is 90% occupied with 139 companies (JETRO, April 2026)."
+    },
+    "kabupaten_kota": "Kabupaten Kendal"
+   },
+   "sumber": {
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_03-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_03-1.pdf"
+   }
+  },
+  {
+   "id": "kek_morotai",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Pulau Morotai"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/568bd-share-2020.02.05-kebutuhan-listrik-kek.pdf"
+   }
+  },
+  {
+   "id": "kek_singhasari",
+   "isi": {
+    "tenant_jumlah": 27,
+    "status_ops": {
+     "id": "Beroperasi; 27 pelaku usaha dan investasi Rp2,3 triliun sampai semester I 2025.",
+     "en": "Operating; 27 businesses and Rp2.3 trillion investment as of the first half of 2025."
+    },
+    "kabupaten_kota": "Kabupaten Malang"
+   },
+   "sumber": {
+    "tenant_jumlah": "https://bcasekuritas.co.id/latest-news/news/kek-singhasari-kantongi-investasi-rp23-triliun-pada-semester-i-2025",
+    "status_ops": "https://bcasekuritas.co.id/latest-news/news/kek-singhasari-kantongi-investasi-rp23-triliun-pada-semester-i-2025",
+    "kabupaten_kota": "https://bcasekuritas.co.id/latest-news/news/kek-singhasari-kantongi-investasi-rp23-triliun-pada-semester-i-2025"
+   }
+  },
+  {
+   "id": "ki_arthaindustrialhill_dir",
+   "isi": {
+    "listrik_kini": {
+     "id": "Listrik tenant dipasok PLN dengan layanan premium.",
+     "en": "Tenant power is supplied by PLN with premium service."
+    },
+    "status_ops": {
+     "id": "Beroperasi dan masih menerima pembangunan tenant; pabrik baterai CATIB mulai dibangun pada 2025.",
+     "en": "Operating and still receiving tenant construction; the CATIB battery plant broke ground in 2025."
+    },
+    "pengelola": "PT Panca Terang Abadi (Karawang Artha Industrial Hill)"
+   },
+   "sumber": {
+    "listrik_kini": "https://aih.co.id/facilities/",
+    "status_ops": "https://aih.co.id/news-opportunities/first-steel-ceremony-pt-contemporary-amperex-technology-indonesia-battery-catib",
+    "pengelola": "https://aih.co.id/about-us/artha-industrial-hill"
+   }
+  },
+  {
+   "id": "ki_berikatnusantara_ptperser",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi; mengelola tiga kawasan berikat di Cakung, Marunda, dan Tanjung Priok.",
+     "en": "Operating; manages three bonded zones in Cakung, Marunda and Tanjung Priok."
+    },
+    "kegiatan": [
+     "Bonded Zone",
+     "Logistics",
+     "Warehousing"
+    ],
+    "kabupaten_kota": "Kota Jakarta Utara"
+   },
+   "sumber": {
+    "status_ops": "https://id.wikipedia.org/wiki/Kawasan_Berikat_Nusantara",
+    "kegiatan": "https://id.wikipedia.org/wiki/Kawasan_Berikat_Nusantara",
+    "kabupaten_kota": "https://hki-industrialestate.com/hki-member/"
+   }
+  },
+  {
+   "id": "ki_gobel_ptgobeld",
+   "isi": {
+    "tenant": [
+     "PT Panasonic Gobel Energy Indonesia (baterai dan komponen)"
+    ],
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "tenant": "https://gobel.co.id/about-us/gobel-group/",
+    "kabupaten_kota": "https://gobel.co.id/about-us/gobel-group/"
+   }
+  },
+  {
+   "id": "ki_indonesiakonawe_dir",
+   "isi": {
+    "status_ops": {
+     "id": "Tahap rencana pembangunan di Kecamatan Routa (Mei 2024).",
+     "en": "Planned, in Routa district (May 2024)."
+    },
+    "pengelola": "PT IKIP",
+    "kabupaten_kota": "Kabupaten Konawe"
+   },
+   "sumber": {
+    "status_ops": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf",
+    "pengelola": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf",
+    "kabupaten_kota": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf"
+   }
+  },
+  {
+   "id": "ki_kaltim_dir",
+   "isi": {
+    "listrik_kini": {
+     "id": "Listrik dan utilitas dipasok PT Kaltim Daya Mandiri, yang mengoperasikan turbin gas 34 MW.",
+     "en": "Power and utilities are supplied by PT Kaltim Daya Mandiri, which runs a 34 MW gas turbine generator."
+    },
+    "status_ops": {
+     "id": "Beroperasi; dikelola PT Kaltim Industrial Estate (berdiri 1990), anak perusahaan Pupuk Kaltim.",
+     "en": "Operating; managed by PT Kaltim Industrial Estate (founded 1990), a Pupuk Kaltim subsidiary."
+    }
+   },
+   "sumber": {
+    "listrik_kini": "https://listrikindonesia.com/detail/17739/kdm-penopang-listrik-dan-utilitas-kawasan-industri-bontang",
+    "status_ops": "https://kie.co.id/profil-kaltim-industrial-estate/"
+   }
+  },
+  {
+   "id": "ki_ketapang_dir",
+   "isi": {
+    "pengelola": "PT Ketapang Bangun Sarana",
+    "luas_ha": 1000,
+    "kabupaten_kota": "Kabupaten Ketapang",
+    "status_ops": {
+     "id": "Tahap persiapan: lahan 1.000 ha dibebaskan, lokasi proyek dan tata ruang masih disiapkan (KPPIP, tanpa tanggal).",
+     "en": "Preparation stage: 1,000 ha of land acquired, project location and spatial plan still being prepared (KPPIP, undated)."
+    }
+   },
+   "sumber": {
+    "pengelola": "https://petromindo.com/news/article/kbs-plans-integrated-bauxite-industrial-estate",
+    "luas_ha": "https://kppip.go.id/en/national-strategic-projects/s-priority-industry-zone-development-special-economic-zone/ketapang-industrial-zone-west-kalimantan/",
+    "kabupaten_kota": "https://kppip.go.id/en/national-strategic-projects/s-priority-industry-zone-development-special-economic-zone/ketapang-industrial-zone-west-kalimantan/",
+    "status_ops": "https://kppip.go.id/en/national-strategic-projects/s-priority-industry-zone-development-special-economic-zone/ketapang-industrial-zone-west-kalimantan/"
+   }
+  },
+  {
+   "id": "ki_maritimtanggamus_dir",
+   "isi": {
+    "kegiatan": [
+     "Shipbuilding Industry",
+     "Ship Recycling",
+     "Logistics"
+    ]
+   },
+   "sumber": {
+    "kegiatan": "https://finance.detik.com/industri/d-3687229/jepang-ingin-bangun-pusat-logistik-dan-galangan-kapal-di-lampung"
+   }
+  },
+  {
+   "id": "ki_millenium_ptbumici",
+   "isi": {
+    "tenant": [
+     "PT Arai Rubber Seal Indonesia",
+     "PT Zeno Alumi Indonesia"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 2003; sekitar 400 perusahaan (JETRO, April 2026).",
+     "en": "Operating since 2003; about 400 companies (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_08-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_08-1.pdf"
+   }
+  },
+  {
+   "id": "ki_morowali_dir",
+   "isi": {
+    "tenant": [
+     "PT Sumber Energi Surya Morowali (PLTS)",
+     "PT DSI",
+     "PT QMB New Energy Materials",
+     "PT HYNC"
+    ],
+    "tenant_jumlah": 52,
+    "status_ops": {
+     "id": "Beroperasi sejak April 2015.",
+     "en": "Operating since April 2015."
+    },
+    "kegiatan": [
+     "Stainless Steel Industry",
+     "Carbon Steel Industry",
+     "Battery Materials Industry"
+    ],
+    "rencana_ebt": {
+     "id": "PT Sumber Energi Surya Morowali akan membangun PLTS 200 MWp dengan baterai 80 MW di lahan 224 ha (Mei 2026). Sudah ada PLTS atap PT DSI 65,89 MWp dan PLTS kanal Fatufia 1,27 MWp.",
+     "en": "PT Sumber Energi Surya Morowali will build 200 MWp of solar with 80 MW of battery storage on 224 ha (May 2026). Existing: PT DSI 65.89 MWp rooftop solar and 1.27 MWp Fatufia canal solar."
+    }
+   },
+   "sumber": {
+    "tenant": "https://imip.co.id/wp-content/uploads/2026/05/11052026-SIARAN-PERS-Kembangkan-Energi-Terbarukan-PLTS-Kawasan-IMIP-Bakal-Bangun-Kapasitas-200-MWp.pdf",
+    "tenant_jumlah": "https://imip.co.id/wp-content/uploads/2026/04/KLASTER-EDISI-23_2026_.pdf",
+    "status_ops": "https://id.wikipedia.org/wiki/Indonesia_Morowali_Industrial_Park",
+    "kegiatan": "https://imip.co.id/wp-content/uploads/2026/04/KLASTER-EDISI-23_2026_.pdf",
+    "rencana_ebt": "https://imip.co.id/wp-content/uploads/2026/05/11052026-SIARAN-PERS-Kembangkan-Energi-Terbarukan-PLTS-Kawasan-IMIP-Bakal-Bangun-Kapasitas-200-MWp.pdf"
+   }
+  },
+  {
+   "id": "ki_panbil_dir",
+   "isi": {
+    "tenant": [
+     "PT Shimano Batam (komponen sepeda)",
+     "PT Philips Industries Batam (peralatan rumah tangga)",
+     "PT EPCOS Indonesia (komponen elektronik)",
+     "PT Sunningdale Tech (cetak injeksi plastik)",
+     "PT PCI Elektronik Internasional (manufaktur elektronik)"
+    ],
+    "tenant_jumlah": 25,
+    "listrik_kini": {
+     "id": "Pembangkit milik kawasan 45 MW (data BP Batam 2022); jenis bahan bakar tidak disebut.",
+     "en": "Estate-owned power plant of 45 MW (BP Batam 2022 data); fuel type not stated."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 2001; 90% lahan terbangun (BP Batam, 2022).",
+     "en": "Operating since 2001; 90% built up (BP Batam, 2022)."
+    },
+    "kegiatan": [
+     "Electronic Industry",
+     "Plastic Industry",
+     "Metal Industry"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "kegiatan": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_samara_dir",
+   "isi": {
+    "status_ops": {
+     "id": "Perusahaan pengembang kawasan berdiri sejak 2020 dan menawarkan bangunan pabrik serta gudang.",
+     "en": "The estate developer was established in 2020 and offers factory and warehouse buildings."
+    },
+    "kegiatan": [
+     "Manufacturing",
+     "Warehousing",
+     "Development and Management"
+    ]
+   },
+   "sumber": {
+    "status_ops": "https://samaraindustrialpark.com/over-view/",
+    "kegiatan": "https://samaraindustrialpark.com/over-view/"
+   }
+  },
+  {
+   "id": "ki_stardustestateinvestment_dir",
+   "isi": {
+    "tenant": [
+     "PT Gunbuster Nickel Industry (smelter nikel)"
+    ],
+    "status_ops": {
+     "id": "Beroperasi; pengelolaan PT Stardust Estate Investment beralih ke CNGR (Desember 2026).",
+     "en": "Operating; management of PT Stardust Estate Investment has moved to CNGR (December 2026)."
+    },
+    "kegiatan": [
+     "Nickel Processing Industry"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://dinsights.katadata.co.id/read/2023/03/07/nica-nickel-to-build-smelter-in-central-sulawesi",
+    "status_ops": "https://industri.kontan.co.id/news/cngr-indonesia-bidik-umkm-lokal-masuk-rantai-pasok-kawasan-industri-morowali",
+    "kegiatan": "https://dinsights.katadata.co.id/read/2023/03/07/nica-nickel-to-build-smelter-in-central-sulawesi"
+   }
+  },
+  {
+   "id": "ki_tamanindustribsb_ptkaryad",
+   "isi": {
+    "tenant": [
+     "PT Kubota Indonesia",
+     "PT Setia Anugrah Medika"
+    ],
+    "listrik_kini": {
+     "id": "Listrik PLN; direktori menyebut kapasitas 150 kV (angka tegangan).",
+     "en": "PLN power; the directory states a 150 kV capacity (a voltage figure)."
+    },
+    "kegiatan": [
+     "Clean Industry",
+     "High Technology Industry"
+    ],
+    "kabupaten_kota": "Kota Semarang"
+   },
+   "sumber": {
+    "tenant": "https://directorsdirectory.com/?p=757",
+    "listrik_kini": "https://directorsdirectory.com/?p=757",
+    "kegiatan": "https://directorsdirectory.com/?p=757",
+    "kabupaten_kota": "https://directorsdirectory.com/?p=757"
+   }
+  },
+  {
+   "id": "ki_terboyo_ptmerdek",
+   "isi": {
+    "tenant": [
+     "PT Cahaya Segar Perkasa (makanan)",
+     "PT Ebako Nusantara",
+     "PT Eude Indonesia (alat transportasi)",
+     "PT Golden Hui Indonesia (kayu)",
+     "PT Indobul Mitra Sejahtera (karet dan plastik)"
+    ],
+    "listrik_kini": {
+     "id": "Tersedia jaringan listrik 3 fase; pemasok dan kapasitas tidak disebut.",
+     "en": "A three-phase power network is available; supplier and capacity not stated."
+    },
+    "status_ops": {
+     "id": "Beroperasi; kawasan sering terkena banjir rob, terutama bagian utara.",
+     "en": "Operating; the estate is often hit by tidal flooding, especially the northern part."
+    },
+    "kegiatan": [
+     "Food Industry",
+     "Wood Processing Industry",
+     "Rubber and Plastic Industry"
+    ],
+    "kabupaten_kota": "Kota Semarang"
+   },
+   "sumber": {
+    "tenant": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "listrik_kini": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "status_ops": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "kegiatan": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "kabupaten_kota": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf"
+   }
+  },
+  {
+   "id": "ki_union_dir",
+   "isi": {
+    "tenant": [
+     "PT Caterpillar Fastener Manufacturer (sekrup)",
+     "PT Batam Xingrui Teknologi (casing)",
+     "PT Chenyang Electronic Indonesia (adaptor)",
+     "PT Perfect Seal (seal)"
+    ],
+    "tenant_jumlah": 87,
+    "listrik_kini": {
+     "id": "Listrik PLN 2,3 MW (data BP Batam 2022).",
+     "en": "PLN power, 2.3 MW (BP Batam 2022 data)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 1984; 78% lahan terisi (BP Batam, 2022).",
+     "en": "Operating since 1984; 78% occupied (BP Batam, 2022)."
+    },
+    "kegiatan": [
+     "Manufacturing",
+     "Marine Equipment",
+     "Trade and Logistics"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "kegiatan": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_wonogiri_dir",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Wonogiri"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://jatengprov.go.id/beritadaerah/wonogiri-selatan-mulai-dilirik-investor/"
+   }
+  }
+ ]
+}

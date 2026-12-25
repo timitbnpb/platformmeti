@@ -23,7 +23,8 @@ export function tekVerra(nama, metode) {
   if (/biogas|biomass|landfill|biofuel|wastewater/.test(n) || /ACM0001|ACM0006|AMS-I\.[DF]/.test(metode)) return 'bioenergi'; return null;
 }
 const jumlah = (rows, kunci, f) => { const m = new Map(); for (const r of rows) m.set(String(r[kunci]), (m.get(String(r[kunci])) || 0) + (Number(f(r)) || 0)); return m; };
-const tgl10 = (s) => (s ? String(s).slice(0, 10) : null);
+// registri kadang mengirim nomor seri Excel (45099) sebagai tanggal
+const tgl10 = (s) => (/^\d{5}(\.\d+)?$/.test(String(s ?? '')) ? new Date(Date.UTC(1899, 11, 30) + Math.floor(+s) * 864e5).toISOString().slice(0, 10) : s ? String(s).slice(0, 10) : null);
 export function bangunData(vrod, gs, tgl, proyek, org) {
   const ip = indeksProyek(proyek), io = indeksOrg(org); const celah = []; const baris = []; let vcsLuar = 0;
   const terbit = jumlah(vrod['Verra VCS Issuances'], 'Project ID', (r) => r.Units); const pensiun = jumlah(vrod['Verra VCS Retirements'], 'Project ID', (r) => r['Retirement QTY']);

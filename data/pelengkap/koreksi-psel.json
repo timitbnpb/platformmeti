@@ -1,0 +1,34 @@
+{
+ "berkas": "psel.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "psel_pj_0044",
+   "isi": {
+    "cod_target": [
+     2028
+    ]
+   },
+   "sumber": {
+    "cod_target": "https://katadata.co.id/finansial/korporasi/6a8e98cb4cf3d/danantara-resmikan-proyek-wte-bekasi-bakal-olah-500-ribu-sampah-per-tahun"
+   },
+   "ganti": [
+    "cod_target"
+   ]
+  },
+  {
+   "id": "psel_pjb_001",
+   "isi": {
+    "cod_target": [
+     2028
+    ]
+   },
+   "sumber": {
+    "cod_target": "https://investortrust.id/esg/116597/atasi-darurat-sampah-psel-bogor-raya-1-mulai-dibangun-dan-targetkan-beroperasi-2028"
+   },
+   "ganti": [
+    "cod_target"
+   ]
+  }
+ ]
+}

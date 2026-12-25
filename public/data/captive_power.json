@@ -213,7 +213,7 @@
   {
    "id": "konawe",
    "nama": "Konawe Morosi (VDNI, OSS)",
-   "kawasan_id": "ki_indonesiakonawe_dir",
+   "kawasan_id": null,
    "prov": "Sulawesi Tenggara",
    "kode": "74",
    "lat": -3.86,
@@ -823,7 +823,7 @@
   {
    "id": "L100000104617",
    "nama": "Delong Nickel Phase I power station",
-   "kota": null,
+   "kota": "Konawe Regency",
    "wilayah": "Sulawesi",
    "industri": [
     "nikel"
@@ -860,7 +860,10 @@
    "emisi_tahun": null,
    "faktor_emisi": null,
    "url_wiki": "https://www.gem.wiki/Delong_Nickel_Phase_I_power_station",
-   "tingkat_bukti": "via-pihak-ketiga"
+   "tingkat_bukti": "via-pihak-ketiga",
+   "sumber_isian": {
+    "kota": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.52.-10-PSN-di-Sulawesi-Tenggara-Bergerak-di-Sektor-Pertambangan-Nilai-Investasi-Rp4549-Triliun.pdf"
+   }
   },
   {
    "id": "L100001000402",
@@ -1254,7 +1257,7 @@
   {
    "id": "L100000104834",
    "nama": "Indah Kiat Serang power station",
-   "kota": null,
+   "kota": "Serang Regency",
    "wilayah": "Jawa",
    "industri": [
     "pulp-kertas"
@@ -1291,7 +1294,10 @@
    "emisi_tahun": 2024,
    "faktor_emisi": 1.088,
    "url_wiki": "https://www.gem.wiki/Indah_Kiat_Serang_power_station",
-   "tingkat_bukti": "via-pihak-ketiga"
+   "tingkat_bukti": "via-pihak-ketiga",
+   "sumber_isian": {
+    "kota": "https://ens.dk/media/7275/download"
+   }
   },
   {
    "id": "L100000104614",
@@ -1812,7 +1818,7 @@
   {
    "id": "L100000104400",
    "nama": "Medan Steel Mill power station",
-   "kota": null,
+   "kota": "Medan",
    "wilayah": "Sumatera",
    "industri": [
     "baja"
@@ -1851,7 +1857,10 @@
    "emisi_tahun": 2024,
    "faktor_emisi": 1.119,
    "url_wiki": "https://www.gem.wiki/Medan_Steel_Mill_power_station",
-   "tingkat_bukti": "via-pihak-ketiga"
+   "tingkat_bukti": "via-pihak-ketiga",
+   "sumber_isian": {
+    "kota": "https://www.thejakartapost.com/news/2014/02/27/gunung-gahapi-nanjing-build-steel-mill.html"
+   }
   },
   {
    "id": "L100000104398",

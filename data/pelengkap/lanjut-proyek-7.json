@@ -1,0 +1,127 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "gem_solar_L100001080948",
+   "isi": {
+    "cod_rencana": 2026
+   },
+   "sumber": {
+    "cod_rencana": "https://wartakepri.co.id/2026/12/02/pln-batam-buka-penyampaian-minat-kemitraan-plts-hingga-15-januari-2027/"
+   }
+  },
+  {
+   "id": "gem_solar_L100000801387",
+   "isi": {
+    "cod_rencana": 2027
+   },
+   "sumber": {
+    "cod_rencana": "https://lestari.kompas.com/read/2025/01/21/070000786/ditarget-beroperasi-2027-plts-terapung-danau-singkarak-terbesar-di-sumatera"
+   }
+  },
+  {
+   "id": "gem-geothermal-L100001025607",
+   "isi": {
+    "cod_rencana": 2031
+   },
+   "sumber": {
+    "cod_rencana": "https://listrikindonesia.com/detail/14181/dssa-raih-dua-blok-panas-bumi-strategis"
+   }
+  },
+  {
+   "id": "pj_0229",
+   "isi": {
+    "cod_terbaru": 2000
+   },
+   "sumber": {
+    "cod_terbaru": "https://en.wikipedia.org/wiki/Darajat_Power_Station"
+   }
+  },
+  {
+   "id": "pj_0273",
+   "isi": {
+    "cod_terbaru": 2008
+   },
+   "sumber": {
+    "cod_terbaru": "https://db.thinkgeoenergy.com/plants/3188"
+   }
+  },
+  {
+   "id": "wkp25_cisurupan_kertasari",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Daya Mas Papandayan Geothermal",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.kabariku.com/2026/03/warga-khawatir-dampak-eksplorasi-panas-bumi-papandayan-garut-ganggu-ekosistem-dan-pertanian/"
+   }
+  },
+  {
+   "id": "pj_0133",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Brantas Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/10361/anak-usaha-abipraya-dukung-target-bauran-ebt-nasional"
+   }
+  },
+  {
+   "id": "pj_0153",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Barat"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1144",
+    "prov": "https://jurnal.usbypkp.ac.id/index.php/simteks/article/download/1539/pdf"
+   }
+  },
+  {
+   "id": "pj_0135",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1177"
+   }
+  },
+  {
+   "id": "pj_0385",
+   "isi": {
+    "prov": "Papua Barat Daya"
+   },
+   "sumber": {
+    "prov": "https://id.wikipedia.org/wiki/Teminabuan,_Sorong_Selatan"
+   }
+  },
+  {
+   "id": "pjb_014",
+   "isi": {
+    "mw": 0.2
+   },
+   "sumber": {
+    "mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831"
+   }
+  }
+ ]
+}

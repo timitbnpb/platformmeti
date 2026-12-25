@@ -995,6 +995,14 @@
    "tahun": 2026,
    "bukti": "resmi"
   },
+  "d_inov": {
+   "judul": "Basis inovasi METI (tiap inovasi membawa sumbernya)",
+   "penerbit": "METI, kampus, BRIN dan startup",
+   "url": "https://direktori.metiires.or.id/direktori",
+   "tanggal": "2026-11-08",
+   "tahun": 2026,
+   "bukti": "via-pihak-ketiga"
+  },
   "d_ins": {
    "judul": "Basis insentif METI (PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
    "penerbit": "BPK JDIH, METI",
@@ -2142,14 +2150,14 @@
      "operasi_mw": 85,
      "terpasang_mw": 89,
      "potensi_mw": 1648,
-     "nama": "Cubudak-Panti",
+     "nama": "Cubadak Panti",
      "jenis": "PSPE",
-     "pemegang": "-",
-     "status": "dilelang 2025 (PSPE)",
+     "pemegang": "PT Pertamina Geothermal Energy Tbk",
+     "status": "PSPE ditugaskan kepada PT Pertamina Geothermal Energy Tbk (SK Menteri ESDM 176.K/EK.04/MEM.E/2026)",
      "rencana_mw": 40,
      "bukti": "media",
      "url_sumber": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
-     "wkp": "Cubudak-Panti"
+     "wkp": "Cubadak Panti"
     },
     {
      "provinsi": "Riau",
@@ -2206,16 +2214,16 @@
      "provinsi": "Lampung",
      "kode": "18",
      "u": "/wilayah?prov=18",
-     "proyek": 5,
-     "mw": 433,
-     "operasi_mw": 118,
+     "proyek": 4,
+     "mw": 425,
+     "operasi_mw": 110,
      "terpasang_mw": 229,
      "potensi_mw": 1732,
      "nama": "Ulubelu",
      "jenis": "WKP",
      "pemegang": "Pertamina Geothermal Energy",
      "status": "pengembangan PLTP Ulubelu oleh PGE (berita 2026)",
-     "rencana_mw": null,
+     "rencana_mw": 30,
      "bukti": "media",
      "url_sumber": "https://katadata.co.id/amp/finansial/bursa/6a8a7d81a7884/pge-pgeo-kebut-bisnis-panas-bumi-garap-3-proyek-di-sumatra-sulawesi",
      "wkp": "Danau Ranau, Ulubelu"
@@ -2259,14 +2267,14 @@
      "u": "/wilayah?prov=32",
      "proyek": 17,
      "mw": 1570,
-     "operasi_mw": 1117,
+     "operasi_mw": 1132,
      "terpasang_mw": 1231,
      "potensi_mw": 4420,
      "nama": "Kamojang",
      "jenis": "WKP",
-     "pemegang": "-",
+     "pemegang": "Pertamina Geothermal Energy",
      "status": "PLTP beroperasi (berita liputan6)",
-     "rencana_mw": null,
+     "rencana_mw": 5,
      "bukti": "media",
      "url_sumber": "https://berita.liputan6.com/peristiwa/read/8318429/menelusuri-pltp-kamojang-saat-panas-bumi-diubah-jadi-listrik",
      "wkp": "Gunung Tampomas, Cisurupan Kertasari, Patuha, Kamojang"
@@ -2355,9 +2363,9 @@
      "provinsi": "Nusa Tenggara Timur",
      "kode": "53",
      "u": "/wilayah?prov=53",
-     "proyek": 8,
-     "mw": 113,
-     "operasi_mw": 6,
+     "proyek": 9,
+     "mw": 121,
+     "operasi_mw": 14,
      "terpasang_mw": 24,
      "potensi_mw": 1195,
      "nama": "Ulumbu",
@@ -2437,7 +2445,7 @@
      "jenis": "WKP",
      "pemegang": "Pertamina Geothermal Energy",
      "status": "pengembangan PLTP Lahendong oleh PGE (berita 2026)",
-     "rencana_mw": null,
+     "rencana_mw": 15,
      "bukti": "media",
      "url_sumber": "https://katadata.co.id/amp/finansial/bursa/6a8a7d81a7884/pge-pgeo-kebut-bisnis-panas-bumi-garap-3-proyek-di-sumatra-sulawesi",
      "wkp": "Lahendong"
@@ -2453,7 +2461,7 @@
      "potensi_mw": 688,
      "nama": "Bora Pulu (Sigi)",
      "jenis": "WKP",
-     "pemegang": "-",
+     "pemegang": "PT EDC Indonesia",
      "status": "rencana pengembangan PLTP, target operasi 2033 (berita 2026)",
      "rencana_mw": 40,
      "bukti": "media",
@@ -2538,14 +2546,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 706,
-     "nama": "Telaga Ranau",
+     "nama": "Telaga Ranu",
      "jenis": "WKP",
      "pemegang": "PT Ormat Geothermal Indonesia",
      "status": "pemenang ditetapkan 8 Januari 2026 (Kepmen 8.K/EK.04/MEM.E/2026)",
      "rencana_mw": 40,
      "bukti": "media",
      "url_sumber": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
-     "wkp": "Telaga Ranau"
+     "wkp": "Telaga Ranu"
     },
     {
      "provinsi": "Papua",
@@ -2727,8 +2735,8 @@
      "peran": "pengembang, IPP",
      "relevansi": "teknologi",
      "negara": "ID",
-     "proyek": 5,
-     "mw": 206
+     "proyek": 6,
+     "mw": 798
     },
     {
      "nama": "PT Geo Dipa Energi (Persero)",
@@ -2935,7 +2943,7 @@
      "mw": 0
     },
     {
-     "nama": "PT Dizamatara Powerindo",
+     "nama": "PT Dizamatra Powerindo",
      "id": "pm_06e29x94a26",
      "u": "/o/pm_06e29x94a26",
      "singkatan": "-",
@@ -3544,9 +3552,9 @@
      "mw": 227,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "PT. Pertamina and Magma Nusantara Ltd. (IPP)",
-     "id_organisasi": null,
-     "uo": null,
+     "pemilik": "Star Energy Geothermal (Wayang Windu) Ltd.",
+     "id_organisasi": "p_7a803f3b71",
+     "uo": "/o/p_7a803f3b71",
      "bukti": "media"
     },
     {
@@ -3586,9 +3594,9 @@
      "mw": 200,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "PT. Pertamina, Chevron Geothermal Indonesia, Ltd (IPP)",
-     "id_organisasi": null,
-     "uo": null,
+     "pemilik": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "id_organisasi": "p_7a803f3b71",
+     "uo": "/o/p_7a803f3b71",
      "bukti": "media"
     },
     {
@@ -3642,9 +3650,9 @@
      "mw": 165,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "Chevron Geothermal Salak Ltd and Dayabumi Salak Pratama Ltd (IPP)",
-     "id_organisasi": null,
-     "uo": null,
+     "pemilik": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "id_organisasi": "p_7a803f3b71",
+     "uo": "/o/p_7a803f3b71",
      "bukti": "media"
     },
     {
@@ -4376,13 +4384,13 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Small Scale Binary",
+     "nama": "PLTP Salak Binary",
      "id": "pj_0237",
      "u": "/p/pj_0237",
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 15,
-     "status": "konstruksi",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -4398,7 +4406,7 @@
      "mw": 11.3,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "PT. Dizamatara Powerindo (IPP)",
+     "pemilik": "PT Dizamatra Powerindo",
      "id_organisasi": "pm_06e29x94a26",
      "uo": "/o/pm_06e29x94a26",
      "bukti": "media"
@@ -4474,11 +4482,11 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Ulumbo",
+     "nama": "PLTP Ulumbu",
      "id": "gem_geothermal_L100000700215",
      "u": "/p/gem_geothermal_L100000700215",
-     "prov": "Lampung",
-     "kode": "18",
+     "prov": "Nusa Tenggara Timur",
+     "kode": "53",
      "mw": 8,
      "status": "beroperasi",
      "cod": null,
@@ -4502,7 +4510,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Jaboi (FTP2) Sinabang",
+     "nama": "PLTP Jaboi (FTP2)",
      "id": "pj_0221",
      "u": "/p/pj_0221",
      "prov": "Aceh",
@@ -5403,6 +5411,116 @@
     }
    ]
   },
+  "18": {
+   "tipe": "tabel",
+   "per": 8,
+   "sumber": [
+    "d_inov"
+   ],
+   "kolom": [
+    {
+     "k": "nama",
+     "l": {
+      "id": "Inovasi",
+      "en": "Innovation"
+     },
+     "url": "url"
+    },
+    {
+     "k": "jenis",
+     "l": {
+      "id": "Jenis",
+      "en": "Type"
+     }
+    },
+    {
+     "k": "status",
+     "l": {
+      "id": "Status",
+      "en": "Status"
+     }
+    },
+    {
+     "k": "tahun",
+     "l": {
+      "id": "Tahun",
+      "en": "Year"
+     }
+    },
+    {
+     "k": "pembuat",
+     "l": {
+      "id": "Pembuat",
+      "en": "Maker"
+     }
+    },
+    {
+     "k": "trl",
+     "l": {
+      "id": "TRL",
+      "en": "TRL"
+     },
+     "num": true,
+     "d": 0
+    }
+   ],
+   "baris": [
+    {
+     "nama": "Booster tanaman cair dari endapan silika panas bumi Dieng",
+     "id": "in_booster_silika_dieng",
+     "jenis": "material",
+     "status": "uji lapangan",
+     "tahun": "2024",
+     "pembuat": "Pusat Penelitian Panas Bumi UGM, PT Geo Dipa Energi (Persero)",
+     "trl": null,
+     "url": "https://ugm.ac.id/id/berita/tim-peneliti-ugm-kembangkan-booster-cair-dari-endapan-silika-panas-bumi/"
+    },
+    {
+     "nama": "Flow2Max, pengukur aliran dua fasa sumur panas bumi",
+     "id": "in_flow2max_pge",
+     "jenis": "alat",
+     "status": "terpasang",
+     "tahun": "-",
+     "pembuat": "Mohamad Husni Mubarok, PT Pertamina Geothermal Energy",
+     "trl": null,
+     "url": "https://www.thinkgeoenergy.com/pertamina-harnessing-innovative-technologies-to-optimize-geothermal-operations/"
+    },
+    {
+     "nama": "Pengeringan kopi dengan uap panas bumi Kamojang",
+     "id": "in_pengering_kopi_panas_bumi",
+     "jenis": "sistem",
+     "status": "terpasang",
+     "tahun": "-",
+     "pembuat": "PT Pertamina Geothermal Energy Tbk",
+     "trl": null,
+     "url": "https://lestari.kompas.com/read/2025/07/26/095443286/pgeo-manfaatkan-panas-bumi-untuk-kembangkan-ekonomi-sirkuler-di-kamojang?page=all"
+    },
+    {
+     "nama": "PLTP siklus biner 500 kW Lahendong",
+     "id": "in_pltp_biner_lahendong",
+     "jenis": "sistem",
+     "status": "uji lapangan",
+     "tahun": "2022",
+     "pembuat": "PT Pertamina Geothermal Energy Tbk",
+     "trl": null,
+     "url": "https://www.thinkgeoenergy.com/pertamina-completes-testing-of-lahendong-orc-geothermal-pilot-plant/?amp=1"
+    },
+    {
+     "nama": "GeO-Fert, pupuk organik berbantuan uap panas bumi",
+     "id": "in_pupuk_organik_panas_bumi",
+     "jenis": "sistem",
+     "status": "terpasang",
+     "tahun": "-",
+     "pembuat": "PT Pertamina Geothermal Energy Tbk",
+     "trl": null,
+     "url": "https://lestari.kompas.com/read/2025/07/26/095443286/pgeo-manfaatkan-panas-bumi-untuk-kembangkan-ekonomi-sirkuler-di-kamojang?page=all"
+    }
+   ],
+   "catatan": {
+    "id": "Inovasi di basis METI yang bertag teknologi ini; id inovasi tersimpan di tiap baris, tautan membuka sumbernya. TRL kosong berarti belum dinilai.",
+    "en": "Innovations in the METI base tagged with this technology; the innovation id is kept on every row and the link opens its source. An empty TRL means not yet assessed."
+   }
+  },
   "19": {
    "tipe": "grafik",
    "jenis": "garis",
@@ -6067,8 +6185,8 @@
      "nama": "SARULLA GEOTHERMAL POWER GENERATION PROJECT",
      "id": "pi_XM_DAC_46004_42916_014_LN3089",
      "pemberi": "Asian Development Bank",
-     "jenis": "proyek",
-     "status": "-",
+     "jenis": "pinjaman",
+     "status": "berjalan",
      "nilai_usd": 250000000,
      "iso2": "ID",
      "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-46004-42916-014-LN3089"
@@ -6077,7 +6195,7 @@
      "nama": "Geothermal Energy Program",
      "id": "pi_DE_1_200966358",
      "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 234134130,
      "iso2": "ID",
@@ -6097,7 +6215,7 @@
      "nama": "フルライス地熱発電事業",
      "id": "pi_XM_DAC_701_8_201942390",
      "pemberi": "Japan International Cooperation Agency (JICA)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 183750960,
      "iso2": "ID",
@@ -6117,8 +6235,8 @@
      "nama": "Rantau Dedap Geothermal Power Project (Phase 2)",
      "id": "pi_XM_DAC_46004_50330_001_LN3647",
      "pemberi": "Asian Development Bank",
-     "jenis": "proyek",
-     "status": "-",
+     "jenis": "pinjaman lunak",
+     "status": "berjalan",
      "nilai_usd": 175321420,
      "iso2": "ID",
      "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-46004-50330-001-LN3647"
@@ -6137,21 +6255,21 @@
      "nama": "Energy Transition Program",
      "id": "pi_CA_3_P006167001",
      "pemberi": "Foreign Affairs, Trade and Development Canada (DFATD)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 163590942,
      "iso2": "ID",
      "url": "https://d-portal.org/ctrack.html#view=act&aid=CA-3-P006167001"
     },
     {
-     "nama": "SARULLA GEOTHERMAL POWER GENERATION PROJECT",
-     "id": "pi_XM_DAC_46004_42916_014_LN8277",
-     "pemberi": "Asian Development Bank",
-     "jenis": "proyek",
-     "status": "-",
-     "nilai_usd": 80000000,
+     "nama": "Pembangkit Listrik Tenaga Panas Bumi (PLTP) Muara Laboh",
+     "id": "pd_jetp_33",
+     "pemberi": "JETP Indonesia (IPG dan GFANZ)",
+     "jenis": "JETP",
+     "status": "disetujui",
+     "nilai_usd": 138000000,
      "iso2": "ID",
-     "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-46004-42916-014-LN8277"
+     "url": "https://jetp-id.org/portfolio-sub/index"
     }
    ],
    "catatan": {
@@ -6315,8 +6433,8 @@
     {
      "p": "SARULLA GEOTHERMAL POWER GENERATION PROJECT",
      "o": {
-      "id": "Asian Development Bank",
-      "en": "Asian Development Bank"
+      "id": "Asian Development Bank, status berjalan",
+      "en": "Asian Development Bank, status berjalan"
      },
      "n": {
       "id": "USD 250 juta (USD komitmen aktivitas (konversi oleh d-portal))",
@@ -6385,8 +6503,8 @@
     {
      "p": "Rantau Dedap Geothermal Power Project (Phase 2)",
      "o": {
-      "id": "Asian Development Bank",
-      "en": "Asian Development Bank"
+      "id": "Asian Development Bank, status berjalan",
+      "en": "Asian Development Bank, status berjalan"
      },
      "n": {
       "id": "USD 175 juta (USD komitmen aktivitas (konversi oleh d-portal))",

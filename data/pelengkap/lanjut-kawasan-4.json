@@ -1,0 +1,398 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kek_bitung",
+   "isi": {
+    "kabupaten_kota": "Kota Bitung",
+    "status_ops": {
+     "id": "Resmi beroperasi sejak 1 April 2019.",
+     "en": "Officially operating since 1 April 2019."
+    },
+    "tenant": [
+     "PT Futai Sulawesi Utara",
+     "PT Indojaya Fortuna (cold storage)",
+     "PT Mapalus Makawanua (karbon aktif, rencana per 2019)",
+     "PT Puri Bitung Gemilang (sabut kelapa, rencana per 2019)"
+    ]
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-bitung",
+    "status_ops": "https://wartaekonomi.co.id/read245186/kek-bitung-diguyur-investasi-empat-investor",
+    "tenant": "https://wartaekonomi.co.id/read245186/kek-bitung-diguyur-investasi-empat-investor"
+   }
+  },
+  {
+   "id": "kek_kura-kura",
+   "isi": {
+    "kabupaten_kota": "Kota Denpasar"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-kura-kura"
+   }
+  },
+  {
+   "id": "kek_nongsa",
+   "isi": {
+    "kabupaten_kota": "Kota Batam",
+    "listrik_kini": {
+     "id": "Kapasitas listrik saat ini sekitar 2x30 MVA (Juli 2025).",
+     "en": "Current power capacity is about 2x30 MVA (July 2025)."
+    },
+    "kebutuhan_ket": {
+     "id": "Perjanjian pasokan listrik sampai 369 MVA hingga 2031; permintaan diproyeksikan melebihi 1.000 MVA (w.media, Juli 2025).",
+     "en": "Supply agreements for up to 369 MVA by 2031; demand projected above 1,000 MVA (w.media, July 2025)."
+    },
+    "status_ops": {
+     "id": "Beroperasi; operator pusat data internasional serta Infineon dan Accenture sudah hadir di kawasan.",
+     "en": "Operating; international data centre operators, Infineon and Accenture are present in the zone."
+    }
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-nongsa",
+    "listrik_kini": "https://w.media/batam-zone-full-govt-plans-expansion/",
+    "kebutuhan_ket": "https://w.media/batam-zone-full-govt-plans-expansion/",
+    "status_ops": "https://investortrust.id/business/124342/kek-nongsa-perkuat-ekosistem-digital-dan-ekonomi-kreatif"
+   }
+  },
+  {
+   "id": "kek_sorong",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Sorong",
+    "status_ops": {
+     "id": "Beroperasi sejak Oktober 2019 menurut Dewan Nasional KEK.",
+     "en": "Operating since October 2019 per the SEZ National Council."
+    },
+    "tenant_jumlah": 10
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-sorong",
+    "status_ops": "https://katadata.co.id/info/6a4e026bbf5ba/jelang-9-tahun-kek-di-indonesia-timur-mampukah-pangkas-kantong-kemiskinan",
+    "tenant_jumlah": "https://katadata.co.id/info/6a4e026bbf5ba/jelang-9-tahun-kek-di-indonesia-timur-mampukah-pangkas-kantong-kemiskinan"
+   }
+  },
+  {
+   "id": "ki_aviarna_ptbumira",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi sejak 2012; okupansi tahap pertama 3 persen, 3 perusahaan (JETRO, April 2026).",
+     "en": "Operating since 2012; first-phase occupancy 3 percent, 3 companies (JETRO, April 2026)."
+    },
+    "kegiatan": [
+     "Industri manufaktur",
+     "Perawatan dan perbaikan pesawat (MRO)",
+     "Transportasi dan logistik",
+     "Komersial dan pariwisata"
+    ],
+    "kabupaten_kota": "Kota Semarang"
+   },
+   "sumber": {
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_01-1.pdf",
+    "kegiatan": "https://www.aviarna.com/",
+    "kabupaten_kota": "https://www.aviarna.com/"
+   }
+  },
+  {
+   "id": "ki_bintangpuspitadwikarya_ptbintan",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://hki-industrialestate.com/hki-member/"
+   }
+  },
+  {
+   "id": "ki_grandbatangcity_dir",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi sejak 2021; okupansi 30 persen (JETRO, April 2026).",
+     "en": "Operating since 2021; 30 percent occupancy (JETRO, April 2026)."
+    },
+    "tenant_jumlah": 58,
+    "rencana_ebt": {
+     "id": "Nota kesepahaman dengan PT Jateng Petro Energi (Februari 2026) untuk rencana energi terbarukan sampai 180 MW dari surya, angin, dan gelombang laut. Belum konstruksi menurut sumber.",
+     "en": "MoU with PT Jateng Petro Energi (February 2026) for up to 180 MW of planned solar, wind and wave power. The source reports no construction."
+    }
+   },
+   "sumber": {
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_02-1.pdf",
+    "tenant_jumlah": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_02-1.pdf",
+    "rencana_ebt": "https://www.metrotvnews.com/read/NxGCP57e-kek-industropolis-batang-gandeng-jpen-kembangkan-ebt-180-mw"
+   }
+  },
+  {
+   "id": "ki_indonesiapomalaaindustry_dir",
+   "isi": {
+    "pengelola": "PT Indonesia Pomalaa Industrial Park",
+    "kabupaten_kota": "Kabupaten Kolaka",
+    "tenant": [
+     "PT Kolaka Nickel Indonesia (pabrik HPAL, patungan Vale Indonesia, Huayou, dan Ford)"
+    ],
+    "kebutuhan_ket": {
+     "id": "Fasilitas HPAL dirancang memakai pembangkit LNG dan pemulihan panas dari pabrik asam, tanpa PLTU batu bara; kapasitas tidak disebut.",
+     "en": "The HPAL facility is designed to run on an LNG power plant and acid-plant heat recovery, with no coal plant; capacity not stated."
+    }
+   },
+   "sumber": {
+    "pengelola": "https://www.petromindo.com/news/article/ipip-commissions-four-new-portal-cranes-at-kolaka-port-2",
+    "kabupaten_kota": "https://www.petromindo.com/news/article/ipip-commissions-four-new-portal-cranes-at-kolaka-port-2",
+    "tenant": "https://economy.okezone.com/read/2026/10/31/320/3251263/dari-bumi-pomalaa-menuju-jantung-baterai-dunia",
+    "kebutuhan_ket": "https://economy.okezone.com/read/2026/10/31/320/3251263/dari-bumi-pomalaa-menuju-jantung-baterai-dunia"
+   }
+  },
+  {
+   "id": "ki_jatenglandsayung_dir",
+   "isi": {
+    "tenant": [
+     "PT Kaibo Electric Indonesia",
+     "PT Lesso Technology Indonesia",
+     "PT Pinnacle Apparels",
+     "PT Cospa Handbag Group",
+     "PT World Innovative Telecommunication",
+     "PT Tins Jaya Abadi",
+     "PT Buwei Tannery Indonesia"
+    ],
+    "tenant_jumlah": 16,
+    "listrik_kini": {
+     "id": "Jaringan PLN.",
+     "en": "PLN grid."
+    },
+    "kebutuhan_ket": {
+     "id": "Nota kesepahaman PLN dan pengelola: pasokan total daya 27 MVA untuk kawasan.",
+     "en": "PLN and operator MoU: 27 MVA total supply for the estate."
+    },
+    "kegiatan": [
+     "Elektronik",
+     "Produk plastik dan PVC",
+     "Garmen",
+     "Tas",
+     "Industri kulit",
+     "Pergudangan dan logistik"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://cjip.jatengprov.go.id/detail-kawasan-industri/jatengland-industrial-park-sayung",
+    "tenant_jumlah": "https://infopublik.id/kategori/nusantara/998436/demak-masuk-peta-pengembangan-12-kawasan-industri-baru-di-jawa-tengah-ribuan-lapangan-kerja-dibidik",
+    "listrik_kini": "https://cjip.jatengprov.go.id/detail-kawasan-industri/jatengland-industrial-park-sayung",
+    "kebutuhan_ket": "https://listrikindonesia.com/detail/10248/pln-salurkan-listrik-502-mva-untuk-kawasan-industri-sayung-dan-pabrik-gas-terbesar",
+    "kegiatan": "https://cjip.jatengprov.go.id/detail-kawasan-industri/jatengland-industrial-park-sayung"
+   }
+  },
+  {
+   "id": "ki_karawanginternationalind_ptmaligi",
+   "isi": {
+    "tenant": [
+     "Toyota",
+     "Yamaha Motor",
+     "Daihatsu",
+     "Sharp",
+     "Ajinomoto",
+     "Meiji",
+     "Ezaki Glico",
+     "Unicharm",
+     "Kao",
+     "Fuji Oil"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 1993.",
+     "en": "Operating since 1993."
+    },
+    "rencana_ebt": {
+     "id": "PLTS 115 kWp di fasilitas pengolahan air kawasan, kerja sama dengan SUN Energy (Maret 2022).",
+     "en": "115 kWp solar at the estate's water treatment facility with SUN Energy (March 2022)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_03-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_03-1.pdf",
+    "rencana_ebt": "https://wartaekonomi.co.id/read402481/kiic-sun-energy-bangun-instalasi-plts-pada-instalasi-pengolahan-air-bersih-dan-air-limbah-kawasan"
+   }
+  },
+  {
+   "id": "ki_kotabukitindah_ptbeslan",
+   "isi": {
+    "tenant": [
+     "PT Hino Motors Manufacturing Indonesia",
+     "PT Indofood CBP Sukses Makmur",
+     "PT Furukawa Indomobil Battery Manufacturing",
+     "PT Adient Automotive Indonesia",
+     "PT Sumi Indo Wiring Systems"
+    ],
+    "tenant_jumlah": 96,
+    "status_ops": {
+     "id": "Beroperasi; situs pengelola mencatat 96 tenant di Kota Bukit Indah, termasuk kawasan Indotaisei.",
+     "en": "Operating; the operator's site lists 96 tenants in Kota Bukit Indah, including the Indotaisei area."
+    },
+    "kegiatan": [
+     "Otomotif dan komponen",
+     "Makanan dan minuman",
+     "Logistik",
+     "Komponen logam dan plastik"
+    ],
+    "kabupaten_kota": "Kabupaten Purwakarta"
+   },
+   "sumber": {
+    "tenant": "https://www.kotabukitindah.com/profile/existing-tenants",
+    "tenant_jumlah": "https://www.kotabukitindah.com/home",
+    "status_ops": "https://www.kotabukitindah.com/home",
+    "kegiatan": "https://www.kotabukitindah.com/profile/existing-tenants",
+    "kabupaten_kota": "https://www.kotabukitindah.com/profile/existing-tenants"
+   }
+  },
+  {
+   "id": "ki_marundacenter_pttegarp",
+   "isi": {
+    "listrik_kini": {
+     "id": "Utilitas listrik tersedia di kawasan; pemasok dan kapasitas tidak disebut.",
+     "en": "Power utility is available in the estate; supplier and capacity not stated."
+    },
+    "kegiatan": [
+     "Industri",
+     "Pelabuhan",
+     "Pusat logistik",
+     "Pergudangan",
+     "Komersial"
+    ],
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "listrik_kini": "https://www.industry.co.id/read/146850/gerbang-tol-dibuka-marunda-city-resmi-jadi-magnet-baru-kawasan-industri-jabodetabek",
+    "kegiatan": "https://www.industry.co.id/read/146850/gerbang-tol-dibuka-marunda-city-resmi-jadi-magnet-baru-kawasan-industri-jabodetabek",
+    "kabupaten_kota": "https://www.industry.co.id/read/146850/gerbang-tol-dibuka-marunda-city-resmi-jadi-magnet-baru-kawasan-industri-jabodetabek"
+   }
+  },
+  {
+   "id": "ki_mitrakarawang_ptmitrak",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi komersial sejak 1992.",
+     "en": "In commercial operation since 1992."
+    },
+    "listrik_kini": {
+     "id": "Gardu utama listrik dan jaringan listrik tegangan menengah di kawasan; kapasitas tidak disebut.",
+     "en": "Main substation and medium-voltage network in the estate; capacity not stated."
+    },
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "status_ops": "https://mitrakarawang.com/indonesia/aboutus.html",
+    "listrik_kini": "https://mitrakarawang.com/indonesia/facilities.html",
+    "kabupaten_kota": "https://mitrakarawang.com/indonesia/aboutus.html"
+   }
+  },
+  {
+   "id": "ki_patimban_ptwahana",
+   "isi": {
+    "rencana_ebt": {
+     "id": "Konsep industri hijau: penyediaan sertifikat energi terbarukan (REC) dan energi berbasis surya; kapasitas tidak disebut.",
+     "en": "Green industry concept: renewable energy certificates (REC) and solar-based energy; no capacity stated."
+    },
+    "status_ops": {
+     "id": "Dalam pengembangan (Oktober 2025).",
+     "en": "Under development (October 2025)."
+    },
+    "kegiatan": [
+     "Kavling industri",
+     "Pergudangan",
+     "Pusat logistik",
+     "Ruko"
+    ]
+   },
+   "sumber": {
+    "rencana_ebt": "https://finance.detik.com/industri/d-8155183/kawasan-industri-1-200-ha-terhubung-tol-mau-dibangun-di-patimban",
+    "status_ops": "https://finance.detik.com/industri/d-8155183/kawasan-industri-1-200-ha-terhubung-tol-mau-dibangun-di-patimban",
+    "kegiatan": "https://finance.detik.com/industri/d-8155183/kawasan-industri-1-200-ha-terhubung-tol-mau-dibangun-di-patimban"
+   }
+  },
+  {
+   "id": "ki_pulauobi_dir",
+   "isi": {
+    "pengelola": "PT Trimegah Bangun Persada Tbk (Harita Nickel)",
+    "kabupaten_kota": "Kabupaten Halmahera Selatan",
+    "tenant": [
+     "PT Trimegah Bangun Persada Tbk (Harita Nickel): 3 smelter RKEF dan 2 refinery HPAL"
+    ],
+    "status_ops": {
+     "id": "Beroperasi; 3 smelter RKEF dan 2 refinery HPAL (November 2025).",
+     "en": "Operating; 3 RKEF smelters and 2 HPAL refineries (November 2025)."
+    },
+    "kegiatan": [
+     "Peleburan nikel RKEF",
+     "Pemurnian nikel HPAL",
+     "Pembangkit listrik",
+     "Terminal ekspor impor"
+    ]
+   },
+   "sumber": {
+    "pengelola": "https://katadata.co.id/finansial/korporasi/64353b5d8f9fe/harita-bangun-kawasan-industri-baterai-listrik-bagaimana-prospeknya",
+    "kabupaten_kota": "https://katadata.co.id/finansial/korporasi/64353b5d8f9fe/harita-bangun-kawasan-industri-baterai-listrik-bagaimana-prospeknya",
+    "tenant": "https://lestari.kompas.com/read/2025/11/11/180100286/pulau-obi-jadi-episentrum-baru-ekonomi-maluku-utara-",
+    "status_ops": "https://lestari.kompas.com/read/2025/11/11/180100286/pulau-obi-jadi-episentrum-baru-ekonomi-maluku-utara-",
+    "kegiatan": "https://lestari.kompas.com/read/2025/11/11/180100286/pulau-obi-jadi-episentrum-baru-ekonomi-maluku-utara-"
+   }
+  },
+  {
+   "id": "ki_subangsmartpolitan_ptsuryac",
+   "isi": {
+    "listrik_kini": {
+     "id": "Pasokan PLN lewat kontrak langsung (JETRO, April 2026).",
+     "en": "PLN supply by direct contract (JETRO, April 2026)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 2020; okupansi 35 persen (JETRO, April 2026).",
+     "en": "Operating since 2020; 35 percent occupancy (JETRO, April 2026)."
+    },
+    "kegiatan": [
+     "Otomotif dan suku cadang",
+     "Tekstil dan garmen",
+     "Elektronik",
+     "Minyak dan gas"
+    ],
+    "kabupaten_kota": "Kabupaten Subang",
+    "rencana_ebt": {
+     "id": "Kesepahaman dengan PLN (April 2023): sertifikat energi terbarukan (REC) dan anak usaha pembangkit energi terbarukan.",
+     "en": "Understanding with PLN (April 2023): renewable energy certificates (REC) and a renewable generation subsidiary."
+    }
+   },
+   "sumber": {
+    "listrik_kini": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_06-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_06-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_06-2.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_06-1.pdf",
+    "rencana_ebt": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/643521fd8742f/pln-siap-salurkan-listrik-hijau-di-subang-smartpolitan"
+   }
+  },
+  {
+   "id": "ki_tamanteknobsd_ptbumise",
+   "isi": {
+    "kabupaten_kota": "Kota Tangerang Selatan"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://id.wikipedia.org/wiki/BSD_City"
+   }
+  },
+  {
+   "id": "ki_westpointmaritime_dir",
+   "isi": {
+    "pengelola": "PT Batam Sentralindo",
+    "luas_ha": 320,
+    "kabupaten_kota": "Kota Batam",
+    "tenant": [
+     "Sinopec Group (terminal penyimpanan minyak)"
+    ],
+    "kegiatan": [
+     "Industri terkait minyak dan gas",
+     "Terminal penyimpanan minyak"
+    ]
+   },
+   "sumber": {
+    "pengelola": "https://www.trenasia.id/tren-ekbis/westpoint-maritime-industrial-park-wmip-supports-oil-and-gas-investment-in-ftz-batam",
+    "luas_ha": "https://www.trenasia.id/tren-ekbis/westpoint-maritime-industrial-park-wmip-supports-oil-and-gas-investment-in-ftz-batam",
+    "kabupaten_kota": "https://www.trenasia.id/tren-ekbis/westpoint-maritime-industrial-park-wmip-supports-oil-and-gas-investment-in-ftz-batam",
+    "tenant": "https://www.trenasia.id/tren-ekbis/westpoint-maritime-industrial-park-wmip-supports-oil-and-gas-investment-in-ftz-batam",
+    "kegiatan": "https://www.trenasia.id/tren-ekbis/westpoint-maritime-industrial-park-wmip-supports-oil-and-gas-investment-in-ftz-batam"
+   }
+  }
+ ]
+}

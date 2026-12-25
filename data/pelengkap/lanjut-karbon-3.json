@@ -1,0 +1,199 @@
+{
+ "berkas": "karbon_registri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kr_vcs5956",
+   "isi": {
+    "luas_ha": 3000
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5956"
+   }
+  },
+  {
+   "id": "kr_vcs3493",
+   "isi": {
+    "luas_ha": 18933
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/3493"
+   }
+  },
+  {
+   "id": "kr_vcs5448",
+   "isi": {
+    "luas_ha": 3323
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5448"
+   }
+  },
+  {
+   "id": "kr_vcs6085",
+   "isi": {
+    "luas_ha": 87543.48
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/6085"
+   }
+  },
+  {
+   "id": "kr_vcs5834",
+   "isi": {
+    "luas_ha": 122119.88,
+    "validator": "AENOR CONFIA, S.A. (UNIPERSONAL)"
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5834",
+    "validator": "https://registry.verra.org/verra/public/program/VCS/projects/5834"
+   }
+  },
+  {
+   "id": "kr_vcs5891",
+   "isi": {
+    "luas_ha": 6000
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5891"
+   }
+  },
+  {
+   "id": "kr_vcs5722",
+   "isi": {
+    "luas_ha": 169657
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5722"
+   }
+  },
+  {
+   "id": "kr_vcs5736",
+   "isi": {
+    "luas_ha": 13580
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5736"
+   }
+  },
+  {
+   "id": "kr_vcs5371",
+   "isi": {
+    "luas_ha": 20155
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5371"
+   }
+  },
+  {
+   "id": "kr_vcs2395",
+   "isi": {
+    "luas_ha": 23500
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/2395"
+   }
+  },
+  {
+   "id": "kr_vcs1498",
+   "isi": {
+    "luas_ha": 14723
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/1498"
+   }
+  },
+  {
+   "id": "kr_vcs2403",
+   "isi": {
+    "luas_ha": 130090
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/2403"
+   }
+  },
+  {
+   "id": "kr_vcs5458",
+   "isi": {
+    "luas_ha": 16285
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5458"
+   }
+  },
+  {
+   "id": "kr_vcs4782",
+   "isi": {
+    "luas_ha": 39835
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/4782"
+   }
+  },
+  {
+   "id": "kr_vcs3591",
+   "isi": {
+    "luas_ha": 33747,
+    "tanggal_registrasi": "2026-10-27"
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/3591",
+    "tanggal_registrasi": "https://registry.verra.org/verra/public/program/VCS/projects/3591"
+   }
+  },
+  {
+   "id": "kr_vcs5545",
+   "isi": {
+    "luas_ha": 1100
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5545"
+   }
+  },
+  {
+   "id": "kr_vcs4611",
+   "isi": {
+    "kapasitas_mw": 1
+   },
+   "sumber": {
+    "kapasitas_mw": "https://registry.verra.org/verra/public/program/VCS/projects/4611"
+   }
+  },
+  {
+   "id": "kr_gs23180",
+   "isi": {
+    "luas_ha": 142.82
+   },
+   "sumber": {
+    "luas_ha": "https://public-api.goldstandard.org/projects/4853"
+   }
+  },
+  {
+   "id": "kr_gs7164",
+   "isi": {
+    "tanggal_registrasi": "2020-09-23"
+   },
+   "sumber": {
+    "tanggal_registrasi": "https://globalgoals.goldstandard.org/standards/DEV_602-Deviation-Request.pdf"
+   }
+  },
+  {
+   "id": "kr_gs4290",
+   "isi": {
+    "tanggal_registrasi": "2016-02-15"
+   },
+   "sumber": {
+    "tanggal_registrasi": "https://www.nazava.com/wp-content/uploads/2019/03/Verification-Report-Final-Approved-06032019.pdf"
+   }
+  },
+  {
+   "id": "kr_gs1174",
+   "isi": {
+    "validator": "TÜV Rheinland"
+   },
+   "sumber": {
+    "validator": "https://globalgoals.goldstandard.org/standards/DEV_192-Deviation-Request.pdf"
+   }
+  }
+ ]
+}

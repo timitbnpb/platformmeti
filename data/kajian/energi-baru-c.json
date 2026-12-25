@@ -1,0 +1,2436 @@
+{
+ "mengapa": [
+  {
+   "alasan": {
+    "id": "Rencana resmi sudah memuat PLTN dan jadwalnya ketat",
+    "en": "The official plan already includes nuclear and the schedule is tight"
+   },
+   "bukti": {
+    "id": "RUPTL 2025-2034 memuat 250 MW pada 2032 dan total 500 MW; PLN menyiapkan dokumen tender untuk 2027 bila ditugaskan.",
+    "en": "The 2025-2034 power plan has 250 MW in 2032 and 500 MW in total; PLN is preparing 2027 tender documents if mandated."
+   },
+   "bila_tidak": {
+    "id": "Target 2032 terlewat dan rencana jangka panjang 2040 ke atas ikut mundur.",
+    "en": "The 2032 target is missed and the longer plan to 2040 slips with it."
+   },
+   "sumber": [
+    "c2",
+    "c3",
+    "c10"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Listrik rendah karbon yang tidak bergantung cuaca",
+    "en": "Low carbon power that does not depend on weather"
+   },
+   "bukti": {
+    "id": "Kebijakan Energi Nasional menargetkan porsi nuklir 0,4 sampai 0,5 persen pada 2032 dan 11,7 sampai 12,1 persen pada 2060.",
+    "en": "National energy policy targets a nuclear share of 0.4 to 0.5 percent in 2032 and 11.7 to 12.1 percent in 2060."
+   },
+   "bila_tidak": {
+    "id": "Beban dasar tetap bertumpu pada batu bara atau butuh penyimpanan yang jauh lebih besar.",
+    "en": "Base load stays on coal or needs far more storage."
+   },
+   "sumber": [
+    "c10"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Hidrogen sudah dipakai besar-besaran dan hampir semuanya dari fosil",
+    "en": "Hydrogen is already used at scale, almost all from fossil fuel"
+   },
+   "bukti": {
+    "id": "Konsumsi sekitar 1,75 juta ton per tahun, 88 persen untuk urea; hidrogen hijau yang ditargetkan baru sekitar 200 ton per tahun pada 2026.",
+    "en": "Use is about 1.75 Mt a year, 88 percent for urea; the green hydrogen target is only about 200 tonnes a year in 2026."
+   },
+   "bila_tidak": {
+    "id": "Industri pupuk dan kimia tertinggal saat pembeli meminta produk rendah emisi.",
+    "en": "Fertiliser and chemicals fall behind as buyers ask for low emission products."
+   },
+   "sumber": [
+    "c15",
+    "c16",
+    "c26"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Kemampuan teknologi dalam negeri bisa dibangun dari sekarang",
+    "en": "Domestic technology capability can be built now"
+   },
+   "bukti": {
+    "id": "Pabrikan lokal menawarkan elektroliser sampai 1.071 kg per hari; percontohan elektroliser AEM bertenaga panas bumi di Ulubelu; HIMNI menawarkan kajian independen.",
+    "en": "A local maker offers electrolysers up to 1,071 kg a day; a geothermal powered AEM pilot at Ulubelu; HIMNI offers independent study."
+   },
+   "bila_tidak": {
+    "id": "Indonesia hanya menjadi pasar teknologi impor.",
+    "en": "Indonesia stays only a market for imported technology."
+   },
+   "sumber": [
+    "c27",
+    "c19",
+    "c9",
+    "c7"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Tawaran pemasok datang sekarang dan menentukan posisi strategis",
+    "en": "Vendor offers are arriving now and shape strategic position"
+   },
+   "bukti": {
+    "id": "Ada kesepakatan Rosatom dengan swasta di Halmahera (dua unit 100 MW, sekitar US$4 miliar) dan kerja sama PLN-NuScale serta AS dan Jepang untuk Kalimantan Barat.",
+    "en": "There is a Rosatom deal with a private firm in Halmahera (two 100 MW units, about US$4 billion) and PLN-NuScale cooperation with the US and Japan for West Kalimantan."
+   },
+   "bila_tidak": {
+    "id": "Keputusan diambil proyek per proyek tanpa lembaga pelaksana nasional.",
+    "en": "Decisions get made project by project without a national implementing body."
+   },
+   "sumber": [
+    "c3",
+    "c4",
+    "c8",
+    "c1"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Sanggahan: mahal, lambat, ditolak warga, dan hidrogen hijau belum laku",
+    "en": "Objection: costly, slow, locally opposed, and green hydrogen has no market yet"
+   },
+   "bukti": {
+    "id": "IEA dikutip memperkirakan SMR awal sekitar US$10.000 per kW; DPRD dan warga Bangka Belitung menolak rencana PLTN di Batu Beriga, Bangka Tengah; hidrogen hijau dari surya US$4,3 sampai 8,3 per kg dibanding abu-abu 0,5 sampai 1,7. Hitungan unit elektroliser di sini rugi.",
+    "en": "The IEA is cited at about US$10,000 per kW for early SMRs; the Bangka Belitung council and villagers oppose a nuclear plant at Batu Beriga, Central Bangka; solar based green hydrogen is US$4.3 to 8.3 per kg against 0.5 to 1.7 for grey. The electrolyser model here loses money."
+   },
+   "bila_tidak": {
+    "id": "Bila keberatan diabaikan, proyek tertunda oleh konflik dan biaya jatuh ke PLN dan negara.",
+    "en": "Ignoring the objection risks conflict delays and costs falling on PLN and the state."
+   },
+   "sumber": [
+    "c7",
+    "c12",
+    "c22",
+    "c21",
+    "c34"
+   ],
+   "sanggahan": true
+  }
+ ],
+ "integrasi": [
+  {
+   "sistem": {
+    "id": "Organisasi pelaksana program nuklir (NEPIO)",
+    "en": "Nuclear programme implementing body (NEPIO)"
+   },
+   "keadaan": {
+    "id": "Dokumen pembentukan sudah di Sekretariat Negara (21 Desember 2026), belum terbit",
+    "en": "The founding document is with the State Secretariat (21 December 2026), not yet issued"
+   },
+   "cara_sambung": {
+    "id": "Menjadi pintu tunggal keputusan tapak, pemilik, dan teknologi",
+    "en": "Single door for site, owner and technology decisions"
+   },
+   "syarat": {
+    "id": "Keputusan Presiden, ketua, anggaran",
+    "en": "Presidential decision, a chair, a budget"
+   },
+   "kesiapan": 1,
+   "sumber": [
+    "c1",
+    "c14"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Jaringan dan pengadaan PLN",
+    "en": "PLN grid and procurement"
+   },
+   "keadaan": {
+    "id": "RUPTL memasukkan 250 MW pada 2032 dengan skema pembangkit swasta; draf perjanjian jual beli dan dokumen tender disiapkan",
+    "en": "The power plan puts 250 MW in 2032 as an independent producer; draft purchase agreement and tender documents are being prepared"
+   },
+   "cara_sambung": {
+    "id": "Tender setelah penugasan dan tapak ditetapkan",
+    "en": "Tender after mandate and site decision"
+   },
+   "syarat": {
+    "id": "Penugasan pemerintah, kepastian pembeli dan tarif",
+    "en": "Government mandate, offtake and tariff certainty"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c2"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Perizinan Bapeten",
+    "en": "Bapeten licensing"
+   },
+   "keadaan": {
+    "id": "Persetujuan evaluasi tapak untuk PLN NP di Mentok; kajian keselamatan awal untuk PLTN terapung",
+    "en": "Site evaluation approval for PLN NP at Mentok; a preliminary safety review for the floating plant"
+   },
+   "cara_sambung": {
+    "id": "Lanjut ke izin tapak, desain, konstruksi",
+    "en": "Move on to site, design and construction permits"
+   },
+   "syarat": {
+    "id": "Tenaga pemeriksa cukup dan kajian enam aspek keselamatan tapak",
+    "en": "Enough reviewers and the six site safety studies"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c6",
+    "c5"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Undang-undang energi baru (RUU EBET)",
+    "en": "New and renewable energy bill"
+   },
+   "keadaan": {
+    "id": "Masih dibahas DPR dan pemerintah; cakupan energi baru diperdebatkan",
+    "en": "Still debated; the scope of new energy is contested"
+   },
+   "cara_sambung": {
+    "id": "Masukkan pasal nuklir dan hidrogen rendah emisi lewat usulan METI",
+    "en": "Put nuclear and low emission hydrogen clauses in through a METI proposal"
+   },
+   "syarat": {
+    "id": "Definisi tegas yang tidak memberi ruang batu bara atas nama energi baru",
+    "en": "A clear definition that does not let coal in as new energy"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c14"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Industri pupuk dan kilang sebagai pemakai hidrogen",
+    "en": "Fertiliser and refining as hydrogen users"
+   },
+   "keadaan": {
+    "id": "Hidrogen dibuat dari gas di pabrik sendiri",
+    "en": "Hydrogen is made from gas on site"
+   },
+   "cara_sambung": {
+    "id": "Campur hidrogen elektrolisis ke pabrik amonia yang ada",
+    "en": "Blend electrolytic hydrogen into existing ammonia plants"
+   },
+   "syarat": {
+    "id": "Kontrak beli dan cara menutup selisih harga",
+    "en": "An offtake contract and a way to cover the premium"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c15",
+    "c21",
+    "c26"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Listrik terbarukan dan kelebihan daya PLN",
+    "en": "Renewable power and PLN surplus capacity"
+   },
+   "keadaan": {
+    "id": "Lebih dari 23 lokasi dengan kapasitas belum terpakai sudah diidentifikasi",
+    "en": "More than 23 sites with unused capacity have been identified"
+   },
+   "cara_sambung": {
+    "id": "Elektroliser menyerap daya sisa surya, air, panas bumi",
+    "en": "Electrolysers soak up spare solar, hydro and geothermal power"
+   },
+   "syarat": {
+    "id": "Tarif khusus elektroliser dan bukti daya tambahan",
+    "en": "An electrolyser tariff and proof of additional power"
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c17",
+    "c24"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Jaringan hidrogen PLN yang sudah berjalan",
+    "en": "PLN hydrogen units already running"
+   },
+   "keadaan": {
+    "id": "22 unit menghasilkan sekitar 203 ton per tahun, sebagian untuk pengisian kendaraan di Senayan",
+    "en": "22 units make about 203 tonnes a year, part for vehicle refuelling at Senayan"
+   },
+   "cara_sambung": {
+    "id": "Jadikan data operasi dasar standar dan sertifikasi",
+    "en": "Use operating data as the basis for standards and certification"
+   },
+   "syarat": {
+    "id": "Standar emisi hidrogen",
+    "en": "A hydrogen emission standard"
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c28",
+    "c16"
+   ]
+  }
+ ],
+ "jejaring": {
+  "simpul": [
+   {
+    "id": "presiden",
+    "nama": "Presiden Republik Indonesia",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Memutuskan NEPIO dan mitra",
+     "en": "Decides on NEPIO and partners"
+    },
+    "org_id": null
+   },
+   {
+    "id": "den",
+    "nama": "Dewan Energi Nasional",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Kebijakan dan kajian geopolitik pemasok",
+     "en": "Policy and vendor geopolitics"
+    },
+    "org_id": null
+   },
+   {
+    "id": "esdm",
+    "nama": "Kementerian Energi dan Sumber Daya Mineral",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Kebijakan, peta jalan hidrogen",
+     "en": "Policy and hydrogen roadmap"
+    },
+    "org_id": "l_7278e0528a"
+   },
+   {
+    "id": "bapeten",
+    "nama": "Badan Pengawas Tenaga Nuklir",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Perizinan dan pengawasan",
+     "en": "Licensing and oversight"
+    },
+    "org_id": null
+   },
+   {
+    "id": "pln",
+    "nama": "PT PLN (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pembeli listrik dan penyelenggara tender",
+     "en": "Power buyer and tender organiser"
+    },
+    "org_id": "su_ed074ff5"
+   },
+   {
+    "id": "plnnp",
+    "nama": "PT PLN Nusantara Power",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pengaju tapak SMR di Bangka",
+     "en": "SMR site applicant in Bangka"
+    },
+    "org_id": "p_ff7a390a42"
+   },
+   {
+    "id": "pge",
+    "nama": "PT Pertamina Geothermal Energy Tbk",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Percontohan hidrogen Ulubelu",
+     "en": "Ulubelu hydrogen pilot"
+    },
+    "org_id": "p_dda1e51dae"
+   },
+   {
+    "id": "pertamina",
+    "nama": "PT Pertamina (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Induk dan calon pemakai hidrogen di kilang",
+     "en": "Parent and refinery user of hydrogen"
+    },
+    "org_id": "p_b1c52ad7b0"
+   },
+   {
+    "id": "pupuk",
+    "nama": "PT Pupuk Indonesia (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pemakai hidrogen dan amonia terbesar",
+     "en": "Largest hydrogen and ammonia user"
+    },
+    "org_id": "en_5455f1bbf9"
+   },
+   {
+    "id": "acwa",
+    "nama": "ACWA Power",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Pengembang amonia hijau",
+     "en": "Green ammonia developer"
+    },
+    "org_id": "p_0e6d34a26d"
+   },
+   {
+    "id": "gpi",
+    "nama": "PT Generator Pasifik Indonesia",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Pabrikan elektroliser dalam negeri",
+     "en": "Domestic electrolyser maker"
+    },
+    "org_id": null
+   },
+   {
+    "id": "ptpln",
+    "nama": "PT Pembangkit Listrik Nuklir",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Pengembang PLTN terapung Halmahera",
+     "en": "Halmahera floating plant developer"
+    },
+    "org_id": null
+   },
+   {
+    "id": "rosatom",
+    "nama": "State Atomic Energy Corporation Rosatom",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Pemasok dan pendana yang ditawarkan",
+     "en": "Offered supplier and financier"
+    },
+    "org_id": null
+   },
+   {
+    "id": "nuscale",
+    "nama": "NuScale Power",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Teknologi SMR, studi Kalimantan Barat",
+     "en": "SMR technology, West Kalimantan study"
+    },
+    "org_id": null
+   },
+   {
+    "id": "as",
+    "nama": "Pemerintah Amerika Serikat",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Kerja sama nuklir sipil",
+     "en": "Civil nuclear cooperation"
+    },
+    "org_id": null
+   },
+   {
+    "id": "jica",
+    "nama": "Japan International Cooperation Agency",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Kerja sama peta jalan hidrogen",
+     "en": "Hydrogen roadmap cooperation"
+    },
+    "org_id": "in_eb327fef3a"
+   },
+   {
+    "id": "himni",
+    "nama": "Himpunan Masyarakat Nuklir Indonesia",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Organisasi profesi nuklir",
+     "en": "Nuclear professional society"
+    },
+    "org_id": null
+   },
+   {
+    "id": "dprdbabel",
+    "nama": "DPRD Provinsi Kepulauan Bangka Belitung",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Sikap daerah atas tapak",
+     "en": "Regional position on sites"
+    },
+    "org_id": null
+   },
+   {
+    "id": "walhi",
+    "nama": "WALHI Kepulauan Bangka Belitung",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Menyuarakan penolakan",
+     "en": "Voices opposition"
+    },
+    "org_id": null
+   },
+   {
+    "id": "warga",
+    "nama": "Warga dan nelayan Batu Beriga",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Terdampak rencana tapak",
+     "en": "Affected by the site plan"
+    },
+    "org_id": null
+   }
+  ],
+  "tautan": [
+   {
+    "dari": "den",
+    "ke": "presiden",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Hasil analisis geopolitik diteruskan ke Presiden",
+     "en": "Geopolitical analysis passed to the President"
+    },
+    "sumber": [
+     "c1"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "pln",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "RUPTL dan penugasan tender",
+     "en": "Power plan and tender mandate"
+    },
+    "sumber": [
+     "c2"
+    ]
+   },
+   {
+    "dari": "bapeten",
+    "ke": "plnnp",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Persetujuan evaluasi tapak Mentok",
+     "en": "Mentok site evaluation approval"
+    },
+    "sumber": [
+     "c6"
+    ]
+   },
+   {
+    "dari": "bapeten",
+    "ke": "ptpln",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Kajian keselamatan awal PLTN terapung",
+     "en": "Preliminary safety review of the floating plant"
+    },
+    "sumber": [
+     "c5"
+    ]
+   },
+   {
+    "dari": "pln",
+    "ke": "plnnp",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "Anak usaha pembangkitan",
+     "en": "Generation subsidiary"
+    },
+    "sumber": [
+     "c6"
+    ]
+   },
+   {
+    "dari": "pln",
+    "ke": "nuscale",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Nota kesepahaman dan studi kelayakan",
+     "en": "Memorandum and feasibility study"
+    },
+    "sumber": [
+     "c8"
+    ]
+   },
+   {
+    "dari": "as",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kerja sama FEED SMR Kalimantan Barat bersama NuScale",
+     "en": "West Kalimantan SMR FEED cooperation with NuScale"
+    },
+    "sumber": [
+     "c8"
+    ]
+   },
+   {
+    "dari": "rosatom",
+    "ke": "ptpln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kesepakatan 16 Oktober 2026",
+     "en": "Agreement of 16 October 2026"
+    },
+    "sumber": [
+     "c3",
+     "c5"
+    ]
+   },
+   {
+    "dari": "rosatom",
+    "ke": "ptpln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Investasi sekitar US$4 miliar disebut ditanggung Rosatom",
+     "en": "About US$4 billion said to be financed by Rosatom"
+    },
+    "sumber": [
+     "c4"
+    ]
+   },
+   {
+    "dari": "himni",
+    "ke": "den",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Audiensi dan tawaran kajian",
+     "en": "Audience and offer of study"
+    },
+    "sumber": [
+     "c9"
+    ]
+   },
+   {
+    "dari": "walhi",
+    "ke": "warga",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Menyampaikan aspirasi bersama",
+     "en": "Joint petition"
+    },
+    "sumber": [
+     "c12"
+    ]
+   },
+   {
+    "dari": "warga",
+    "ke": "dprdbabel",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Menyampaikan penolakan",
+     "en": "Lodged opposition"
+    },
+    "sumber": [
+     "c12"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "pge",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "Anak usaha panas bumi",
+     "en": "Geothermal subsidiary"
+    },
+    "sumber": [
+     "c19"
+    ]
+   },
+   {
+    "dari": "pge",
+    "ke": "pertamina",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Hidrogen percontohan direncanakan untuk listrik atau kilang",
+     "en": "Pilot hydrogen planned for power or refinery use"
+    },
+    "sumber": [
+     "c18"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Pemetaan 23 lokasi hidrogen hijau",
+     "en": "Mapping of 23 green hydrogen sites"
+    },
+    "sumber": [
+     "c17"
+    ]
+   },
+   {
+    "dari": "jica",
+    "ke": "esdm",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Peta jalan hidrogen dan amonia",
+     "en": "Hydrogen and ammonia roadmap"
+    },
+    "sumber": [
+     "c16",
+     "c21"
+    ]
+   },
+   {
+    "dari": "acwa",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Proyek amonia hijau Garuda",
+     "en": "Garuda green ammonia project"
+    },
+    "sumber": [
+     "c25"
+    ]
+   },
+   {
+    "dari": "acwa",
+    "ke": "pupuk",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Proyek amonia hijau Garuda",
+     "en": "Garuda green ammonia project"
+    },
+    "sumber": [
+     "c25"
+    ]
+   },
+   {
+    "dari": "gpi",
+    "ke": "pln",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Elektroliser di pembangkit",
+     "en": "Electrolysers at power plants"
+    },
+    "sumber": [
+     "c27"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "pupuk",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Sasaran pemakaian hidrogen rendah emisi",
+     "en": "Low emission hydrogen use targets"
+    },
+    "sumber": [
+     "c15",
+     "c21"
+    ]
+   },
+   {
+    "dari": "bapeten",
+    "ke": "rosatom",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Kesimpulan kajian keselamatan awal PLTN terapung",
+     "en": "Preliminary safety review conclusion for the floating plant"
+    },
+    "sumber": [
+     "c5"
+    ]
+   },
+   {
+    "dari": "jica",
+    "ke": "pertamina",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Surat minat untuk mendorong kerja sama",
+     "en": "Letter of intent on cooperation"
+    },
+    "sumber": [
+     "c21"
+    ]
+   },
+   {
+    "dari": "jica",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Nota kerja sama",
+     "en": "Memorandum of cooperation"
+    },
+    "sumber": [
+     "c21"
+    ]
+   },
+   {
+    "dari": "jica",
+    "ke": "pupuk",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Nota kerja sama rantai nilai amonia bersih",
+     "en": "Memorandum on clean ammonia value chains"
+    },
+    "sumber": [
+     "c21"
+    ]
+   },
+   {
+    "dari": "den",
+    "ke": "esdm",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Membahas penyusunan kembali NEPIO",
+     "en": "Discussing the re-formation of NEPIO"
+    },
+    "sumber": [
+     "c9"
+    ]
+   }
+  ]
+ },
+ "keuangan": {
+  "unit": {
+   "id": "Satu elektroliser hidrogen hijau 10 MW dengan pembeli industri",
+   "en": "One 10 MW green hydrogen electrolyser with an industrial buyer"
+  },
+  "satuan_produksi": {
+   "id": "kg hidrogen",
+   "en": "kg of hydrogen"
+  },
+  "param": {
+   "capex_usd": {
+    "nilai": 20000000.0,
+    "min": 7000000.0,
+    "maks": 25000000.0,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "10 MW x USD 2.000 per kW terpasang; IEA 1.920 sampai 2.500 global, 550 sampai 1.100 Tiongkok",
+     "en": "10 MW x USD 2,000 per kW installed; IEA 1,920 to 2,500 global, 550 to 1,100 China"
+    },
+    "sumber": [
+     "c20"
+    ]
+   },
+   "opex_usd_tahun": {
+    "nilai": 800000,
+    "min": 600000,
+    "maks": 1200000,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD per year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "3 persen investasi (IEA) ditambah cadangan penggantian stack dan air",
+     "en": "3 percent of capex (IEA) plus a stack replacement and water reserve"
+    },
+    "sumber": [
+     "c20"
+    ]
+   },
+   "bahan_baku_usd_tahun": {
+    "nilai": 3070000,
+    "min": 1750000,
+    "maks": 5260000,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "43,8 GWh listrik (10 MW, faktor beban 0,5) x USD 0,07; rentang 0,04 sampai 0,12. Tarif industri PLN triwulan III 2026 sekitar Rp997 sampai 1.115 per kWh (0,054 sampai 0,060 dolar)",
+     "en": "43.8 GWh of power (10 MW at 0.5 load) x USD 0.07; range 0.04 to 0.12. PLN industrial tariffs in Q3 2026 were about IDR 997 to 1,115 per kWh (USD 0.054 to 0.060)"
+    },
+    "sumber": [
+     "c24"
+    ]
+   },
+   "produksi_tahun": {
+    "nilai": 826000,
+    "min": 400000,
+    "maks": 1500000,
+    "satuan": {
+     "id": "kg hidrogen per tahun",
+     "en": "kg of hydrogen per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "43,8 GWh dibagi 53 kWh per kg (efisiensi sekitar 63 persen)",
+     "en": "43.8 GWh divided by 53 kWh per kg (about 63 percent efficiency)"
+    },
+    "sumber": [
+     "c20"
+    ]
+   },
+   "harga_jual_usd": {
+    "nilai": 5,
+    "min": 1.2,
+    "maks": 8,
+    "satuan": {
+     "id": "USD per kg",
+     "en": "USD per kg"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Harga premium hidrogen hijau; abu-abu 0,5 sampai 1,7, rendah emisi 3 sampai 8, Krakatau Steel menyebut hijau 5 sampai 7",
+     "en": "A green premium price; grey is 0.5 to 1.7, clean 3 to 8, Krakatau Steel cites 5 to 7 for green"
+    },
+    "sumber": [
+     "c21",
+     "c23"
+    ]
+   },
+   "pendapatan_lain_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 200000,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Penjualan oksigen atau jasa jaringan belum ada pasarnya",
+     "en": "No market yet for oxygen or grid services"
+    },
+    "sumber": []
+   },
+   "penurunan_produksi": {
+    "nilai": 0.01,
+    "min": 0.005,
+    "maks": 0.02,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Penurunan efisiensi stack",
+     "en": "Stack efficiency decline"
+    },
+    "sumber": []
+   },
+   "kenaikan_harga": {
+    "nilai": 0,
+    "min": -0.03,
+    "maks": 0.02,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Harga riil tetap",
+     "en": "Flat real price"
+    },
+    "sumber": []
+   },
+   "kenaikan_opex": {
+    "nilai": 0,
+    "min": -0.01,
+    "maks": 0.02,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Biaya riil tetap",
+     "en": "Flat real cost"
+    },
+    "sumber": []
+   },
+   "umur_tahun": {
+    "nilai": 20,
+    "min": 15,
+    "maks": 25,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "IEA memakai 25 tahun; dipakai lebih pendek",
+     "en": "IEA assumes 25 years; a shorter life is used"
+    },
+    "sumber": [
+     "c20"
+    ]
+   },
+   "bangun_tahun": {
+    "nilai": 2,
+    "min": 1,
+    "maks": 3,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Rekayasa, pengadaan, pemasangan",
+     "en": "Engineering, procurement, installation"
+    },
+    "sumber": []
+   },
+   "porsi_utang": {
+    "nilai": 0.6,
+    "min": 0.4,
+    "maks": 0.7,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pembiayaan proyek lazim",
+     "en": "Usual project finance"
+    },
+    "sumber": []
+   },
+   "bunga_utang": {
+    "nilai": 0.08,
+    "min": 0.065,
+    "maks": 0.095,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pinjaman dolar proyek",
+     "en": "US dollar project debt"
+    },
+    "sumber": [
+     "c31"
+    ]
+   },
+   "tenor_tahun": {
+    "nilai": 10,
+    "min": 8,
+    "maks": 12,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tenor pinjaman",
+     "en": "Loan tenor"
+    },
+    "sumber": []
+   },
+   "tenggang_tahun": {
+    "nilai": 2,
+    "min": 1,
+    "maks": 3,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Mengikuti masa bangun",
+     "en": "Matches construction"
+    },
+    "sumber": []
+   },
+   "pajak": {
+    "nilai": 0.22,
+    "min": 0.22,
+    "maks": 0.22,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Tarif PPh badan",
+     "en": "Corporate income tax rate"
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   "penyusutan_tahun": {
+    "nilai": 16,
+    "min": 8,
+    "maks": 20,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Garis lurus",
+     "en": "Straight line"
+    },
+    "sumber": []
+   },
+   "imbal_ekuitas": {
+    "nilai": 0.13,
+    "min": 0.11,
+    "maks": 0.16,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Di atas WACC surya 9,4 persen (nominal, rupiah) karena risiko pembeli",
+     "en": "Above the 9.4 percent (nominal, local currency) solar WACC because of offtake risk"
+    },
+    "sumber": [
+     "c31"
+    ]
+   }
+  },
+  "pos_capex": [
+   {
+    "nama": {
+     "id": "Sistem elektroliser",
+     "en": "Electrolyser system"
+    },
+    "porsi": 0.45
+   },
+   {
+    "nama": {
+     "id": "Peralatan listrik",
+     "en": "Electrical equipment"
+    },
+    "porsi": 0.18
+   },
+   {
+    "nama": {
+     "id": "Pengolahan gas, air, dan penunjang",
+     "en": "Gas treatment, water and balance of plant"
+    },
+    "porsi": 0.17
+   },
+   {
+    "nama": {
+     "id": "Rekayasa, pemasangan, dan sipil",
+     "en": "Engineering, installation and civil works"
+    },
+    "porsi": 0.2
+   }
+  ],
+  "pos_opex": [
+   {
+    "nama": {
+     "id": "Perawatan",
+     "en": "Maintenance"
+    },
+    "porsi": 0.35
+   },
+   {
+    "nama": {
+     "id": "Cadangan penggantian stack",
+     "en": "Stack replacement reserve"
+    },
+    "porsi": 0.3
+   },
+   {
+    "nama": {
+     "id": "Tenaga kerja",
+     "en": "Labour"
+    },
+    "porsi": 0.2
+   },
+   {
+    "nama": {
+     "id": "Air, asuransi, dan lain-lain",
+     "en": "Water, insurance and other"
+    },
+    "porsi": 0.15
+   }
+  ],
+  "catatan": {
+   "id": "Hitungan cepat: biaya produksi rata-rata sekitar USD 7,3 per kg (tanpa masa bangun dan penurunan stack; sekitar 8 bila dihitung); pada harga USD 5 NPV proyek -19,2 juta USD, jadi proyek khas ini rugi. Dengan capex USD 800 per kW dan listrik USD 0,04 per kWh NPV menjadi 1,8 juta USD. Pos biaya adalah asumsi. PLTN tidak dimodelkan sebagai unit keuangan: angka yang tercatat berbeda jauh (sekitar US$4 miliar untuk 200 MW terapung; US$3 miliar untuk 500 MW ACP100 menurut BRIN; US$3 sampai 5 miliar menurut ekonom CORE; IEA sekitar US$10.000 per kW untuk SMR awal di Uni Eropa), dan belum ada tarif, kontrak, atau jadwal pembayaran.",
+   "en": "Quick model: levelised cost is about USD 7.3 per kg (ignoring build time and stack decay; about 8 with them); at USD 5 project NPV is -19.2 million USD, so this typical project loses money. With capex of USD 800 per kW and power at USD 0.04 per kWh NPV becomes 1.8 million USD. Cost shares are assumptions. Nuclear is not modelled as a financial unit: recorded figures differ widely (about US$4 billion for 200 MW floating; US$3 billion for 500 MW of ACP100 per BRIN; US$3 to 5 billion per a CORE economist; IEA about US$10,000 per kW for early SMRs in the EU), and there is no tariff, contract or payment schedule."
+  }
+ },
+ "sroi": {
+  "unit": {
+   "id": "Satu elektroliser hidrogen hijau 10 MW dengan pembeli industri",
+   "en": "One 10 MW green hydrogen electrolyser with an industrial buyer"
+  },
+  "tahun_analisis": 22,
+  "diskonto_sosial": 0.09,
+  "investasi_usd": 51580000.0,
+  "hasil": [
+   {
+    "jenis": "ekonomi",
+    "penerima": {
+     "id": "Perekonomian nasional",
+     "en": "National economy"
+    },
+    "cara_nilai": "biaya-terhindar",
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "id": "hidrogen-gas",
+    "hasil": {
+     "id": "Hidrogen dari gas yang tidak perlu diproduksi",
+     "en": "Gas-based hydrogen not produced"
+    },
+    "jumlah_tahun": 826000,
+    "satuan": {
+     "id": "kg hidrogen",
+     "en": "kg of hydrogen"
+    },
+    "nilai_satuan_usd": 1.2,
+    "min_usd": 0.5,
+    "maks_usd": 1.7,
+    "dasar": {
+     "id": "826.000 kg per tahun dinilai dengan biaya hidrogen dari gas. Harga jual hidrogen hijau yang lebih tinggi tidak dihitung sebagai manfaat.",
+     "en": "826,000 kg a year valued at the cost of gas-based hydrogen. The higher green hydrogen selling price is not counted as a benefit."
+    },
+    "bukti": "asumsi",
+    "sumber": [
+     "c21",
+     "c23"
+    ]
+   },
+   {
+    "id": "emisi-hidrogen-abu",
+    "penerima": {
+     "id": "Masyarakat global",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi hidrogen dari gas yang tergantikan",
+     "en": "Emissions of gas based hydrogen that is replaced"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 8260,
+    "satuan": {
+     "id": "tCO2",
+     "en": "tCO2"
+    },
+    "nilai_satuan_usd": 190,
+    "min_usd": 50,
+    "maks_usd": 240,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "826 ton hidrogen x 10 kg CO2 per kg (asumsi: sekitar 9 kg langsung dari reforming menurut efisiensi IEA 76 persen, ditambah emisi hulu gas); nilai karbon EPA 190 (dolar 2020)",
+     "en": "826 t of hydrogen x 10 kg CO2 per kg (assumption: about 9 kg direct from reforming at the IEA 76 percent efficiency, plus upstream gas emissions); EPA carbon value 190 (2020 dollars)"
+    },
+    "tanpa_program": 0.1,
+    "kontribusi": 0.8,
+    "tergeser": 0.1,
+    "susut": 0.01,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "c20",
+     "c29"
+    ]
+   },
+   {
+    "id": "emisi-listrik",
+    "penerima": {
+     "id": "Masyarakat global",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Dampak negatif: sebagian listrik berasal dari jaringan berbasis batu bara",
+     "en": "Negative: part of the power comes from a coal based grid"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 3500,
+    "satuan": {
+     "id": "tCO2",
+     "en": "tCO2"
+    },
+    "nilai_satuan_usd": -190,
+    "min_usd": -240,
+    "maks_usd": -50,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "Asumsi 10 persen dari 43,8 GWh dari jaringan pada 0,8 ton CO2 per MWh; pada 20 persen manfaat iklim hampir habis, dan bila seluruhnya dari jaringan menjadi negatif",
+     "en": "Assumes 10 percent of 43.8 GWh is grid power at 0.8 t CO2 per MWh; at 20 percent the climate gain is nearly gone, and on all grid power it turns negative"
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "c29"
+    ]
+   },
+   {
+    "id": "kerja-operasi",
+    "penerima": {
+     "id": "Pekerja setempat",
+     "en": "Local workers"
+    },
+    "hasil": {
+     "id": "Tambahan pendapatan pekerjaan tetap",
+     "en": "Extra income from permanent jobs"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 15,
+    "satuan": {
+     "id": "pekerja",
+     "en": "workers"
+    },
+    "nilai_satuan_usd": 4000,
+    "min_usd": 2000,
+    "maks_usd": 6000,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Asumsi 15 pekerja dengan selisih USD 4.000 di atas alternatif",
+     "en": "Assumed 15 workers earning USD 4,000 above their alternative"
+    },
+    "tanpa_program": 0.2,
+    "kontribusi": 0.8,
+    "tergeser": 0.4,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "konstruksi-kerja",
+    "penerima": {
+     "id": "Pekerja konstruksi",
+     "en": "Construction workers"
+    },
+    "hasil": {
+     "id": "Tambahan pendapatan selama pembangunan",
+     "en": "Extra income during construction"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 100,
+    "satuan": {
+     "id": "pekerja-tahun per tahun",
+     "en": "worker years per year"
+    },
+    "nilai_satuan_usd": 1500,
+    "min_usd": 800,
+    "maks_usd": 2500,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Asumsi 100 pekerja selama 2 tahun",
+     "en": "Assumed 100 workers for 2 years"
+    },
+    "tanpa_program": 0.2,
+    "kontribusi": 0.8,
+    "tergeser": 0.5,
+    "susut": 0,
+    "durasi_tahun": 2,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "keahlian",
+    "penerima": {
+     "id": "Teknisi, mahasiswa, pemasok",
+     "en": "Technicians, students, suppliers"
+    },
+    "hasil": {
+     "id": "Keahlian operasi elektroliser dan keselamatan hidrogen",
+     "en": "Electrolyser operation and hydrogen safety skills"
+    },
+    "jenis": "sosial",
+    "jumlah_tahun": 40,
+    "satuan": {
+     "id": "orang terlatih",
+     "en": "people trained"
+    },
+    "nilai_satuan_usd": 1500,
+    "min_usd": 800,
+    "maks_usd": 3000,
+    "cara_nilai": "biaya-pengganti",
+    "dasar": {
+     "id": "Asumsi 40 orang per tahun dinilai pada biaya pelatihan setara",
+     "en": "Assumed 40 people a year valued at equivalent training cost"
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 0.7,
+    "tergeser": 0.1,
+    "susut": 0.2,
+    "durasi_tahun": 10,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "pembelajaran",
+    "penerima": {
+     "id": "Proyek hidrogen berikutnya",
+     "en": "Later hydrogen projects"
+    },
+    "hasil": {
+     "id": "Data dan pengalaman yang menurunkan biaya proyek lain",
+     "en": "Data and experience that cut costs for later projects"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 1,
+    "satuan": {
+     "id": "paket per tahun",
+     "en": "package per year"
+    },
+    "nilai_satuan_usd": 200000,
+    "min_usd": 0,
+    "maks_usd": 500000,
+    "cara_nilai": "biaya-terhindar",
+    "dasar": {
+     "id": "Asumsi setara 1 persen investasi per tahun; hanya berlaku bila data operasi dibuka",
+     "en": "Assumed at 1 percent of capex a year; only holds if operating data are opened"
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.6,
+    "tergeser": 0.1,
+    "susut": 0.1,
+    "durasi_tahun": 10,
+    "bukti": "asumsi",
+    "sumber": []
+   }
+  ],
+  "tidak_dinilai": [
+   {
+    "id": "Ketahanan pasokan gas dan devisa: sudah tercermin di harga jual atau bersifat transfer",
+    "en": "Gas supply security and foreign exchange: already in the sale price or a transfer"
+   },
+   {
+    "id": "Pengurangan polusi udara lokal dari reforming gas: belum ada data tapak",
+    "en": "Local air pollution from gas reforming: no site data"
+   },
+   {
+    "id": "Risiko keselamatan dan pemakaian air: belum ada data kejadian dan kelangkaan per tapak",
+    "en": "Safety risk and water use: no incident or scarcity data by site"
+   },
+   {
+    "id": "Manfaat dan risiko PLTN (beban dasar, limbah radioaktif, kecelakaan, penerimaan warga): di luar unit ini dan butuh kajian tersendiri",
+    "en": "Nuclear benefits and risks (base load, radioactive waste, accidents, local acceptance): outside this unit and need their own study"
+   }
+  ],
+  "sumber": [
+   "c30"
+  ],
+  "catatan": {
+   "id": "Seluruh masukan termasuk listrik dihitung sebagai biaya, dan biaya hidrogen dari gas yang tergantikan dihitung sebagai manfaat.",
+   "en": "All inputs including power count as cost, and the avoided cost of gas-based hydrogen counts as a benefit."
+  }
+ },
+ "riset": [
+  {
+   "topik": {
+    "id": "Elektroliser AEM bertenaga panas bumi",
+    "en": "Geothermal powered AEM electrolysis"
+   },
+   "pertanyaan": {
+    "id": "Berapa efisiensi, umur stack, dan biaya nyata di Ulubelu?",
+    "en": "What are the real efficiency, stack life and cost at Ulubelu?"
+   },
+   "mengapa": {
+    "id": "Panas bumi memberi faktor beban tinggi",
+    "en": "Geothermal gives a high load factor"
+   },
+   "tkt_kini": 6,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "PGE dan kampus",
+    "en": "PGE and universities"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Data operasi terbuka dan rancangan skala lebih besar",
+    "en": "Open operating data and a larger design"
+   },
+   "sumber": [
+    "c18",
+    "c19"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Elektroliser buatan dalam negeri",
+    "en": "Domestic electrolysers"
+   },
+   "pertanyaan": {
+    "id": "Apakah alat lokal skala MW lulus uji kinerja dan keselamatan?",
+    "en": "Do local MW scale units pass performance and safety tests?"
+   },
+   "mengapa": {
+    "id": "Menentukan kandungan lokal",
+    "en": "Sets local content"
+   },
+   "tkt_kini": 6,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "PT Generator Pasifik Indonesia, BRIN, kampus",
+    "en": "PT Generator Pasifik Indonesia, BRIN, universities"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Sertifikat uji dan standar",
+    "en": "Test certificate and standards"
+   },
+   "sumber": [
+    "c27"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Hidrogen untuk amonia dan baja",
+    "en": "Hydrogen for ammonia and steel"
+   },
+   "pertanyaan": {
+    "id": "Pada porsi campuran dan harga berapa pabrik yang ada bisa memakainya?",
+    "en": "At what blend and price can existing plants use it?"
+   },
+   "mengapa": {
+    "id": "Pupuk pemakai terbesar",
+    "en": "Fertiliser is the biggest user"
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Pupuk Indonesia, Krakatau Steel, ITB",
+    "en": "Pupuk Indonesia, Krakatau Steel, ITB"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Kurva biaya dan kontrak percontohan",
+    "en": "Cost curve and pilot contract"
+   },
+   "sumber": [
+    "c15",
+    "c23"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Daya sisa dan standar emisi hidrogen",
+    "en": "Surplus power and hydrogen emission standard"
+   },
+   "pertanyaan": {
+    "id": "Di 23 lokasi, berapa daya yang benar-benar tambahan dan berapa emisinya?",
+    "en": "At the 23 sites, how much power is truly additional and what are its emissions?"
+   },
+   "mengapa": {
+    "id": "Tanpa ini klaim hijau tidak bisa diaudit",
+    "en": "Without it green claims cannot be audited"
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "ESDM, PLN, BRIN",
+    "en": "Energy ministry, PLN, BRIN"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Peta daya dan draf standar",
+    "en": "Power map and draft standard"
+   },
+   "sumber": [
+    "c17"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Kajian reaktor modular dan thorium",
+    "en": "Small reactor and thorium study"
+   },
+   "pertanyaan": {
+    "id": "Rancangan mana yang sudah punya reaktor acuan beroperasi dan cocok untuk jaringan luar Jawa?",
+    "en": "Which designs have an operating reference and suit grids outside Java?"
+   },
+   "mengapa": {
+    "id": "Agenda METI 2028 bersama kampus",
+    "en": "The METI 2028 item with universities"
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 4,
+   "pelaksana": {
+    "id": "METI, HIMNI, kampus, BRIN",
+    "en": "METI, HIMNI, universities, BRIN"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Matriks pemilihan teknologi",
+    "en": "Technology selection matrix"
+   },
+   "sumber": [
+    "c9",
+    "c10"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Reaktor mikro untuk mengganti diesel terpencil",
+    "en": "Micro reactors to replace remote diesel"
+   },
+   "pertanyaan": {
+    "id": "Apakah reaktor 2 sampai 10 MW lebih murah daripada surya dan baterai?",
+    "en": "Are 2 to 10 MW reactors cheaper than solar and batteries?"
+   },
+   "mengapa": {
+    "id": "Gagasan dari utusan khusus presiden yang belum diuji",
+    "en": "An untested idea raised by the presidential envoy"
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 4,
+   "pelaksana": {
+    "id": "Kampus dan HIMNI",
+    "en": "Universities and HIMNI"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Perbandingan biaya per kWh",
+    "en": "Cost per kWh comparison"
+   },
+   "sumber": [
+    "c9"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Penerimaan warga dan tata ruang tapak",
+    "en": "Local acceptance and site zoning"
+   },
+   "pertanyaan": {
+    "id": "Syarat apa yang membuat warga setempat menerima atau menolak?",
+    "en": "What conditions make residents accept or refuse?"
+   },
+   "mengapa": {
+    "id": "Survei yang ada dipersoalkan",
+    "en": "Existing surveys are disputed"
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "Kampus independen",
+    "en": "Independent universities"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Survei terbuka dan protokol konsultasi",
+    "en": "Open survey and consultation protocol"
+   },
+   "sumber": [
+    "c12",
+    "c13"
+   ]
+  }
+ ],
+ "kerja_sama": [
+  {
+   "bentuk": {
+    "id": "Kemitraan kajian METI dan HIMNI",
+    "en": "METI and HIMNI study partnership"
+   },
+   "pihak": {
+    "id": "METI, HIMNI",
+    "en": "METI, HIMNI"
+   },
+   "isi": {
+    "id": "Kertas posisi bersama untuk pasal energi baru",
+    "en": "Joint position paper on new energy clauses"
+   },
+   "manfaat_timbal_balik": {
+    "id": "METI mendapat keahlian nuklir, HIMNI mendapat jaringan energi terbarukan",
+    "en": "METI gains nuclear expertise, HIMNI gains a renewables network"
+   },
+   "prasyarat": {
+    "id": "Sikap METI atas nuklir disepakati anggota",
+    "en": "Members agree a METI position on nuclear"
+   },
+   "langkah_pertama": {
+    "id": "Diskusi anggota sebelum usulan",
+    "en": "A member discussion before the proposal"
+   },
+   "contoh": {
+    "id": "Agenda METI 2027",
+    "en": "The METI 2027 item"
+   },
+   "sumber": [
+    "c9",
+    "c14"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama antarpemerintah nuklir sipil",
+    "en": "Government to government civil nuclear cooperation"
+   },
+   "pihak": {
+    "id": "Indonesia, Amerika Serikat, Jepang",
+    "en": "Indonesia, United States, Japan"
+   },
+   "isi": {
+    "id": "FEED SMR, simulator ruang kendali, pelatihan",
+    "en": "SMR FEED, control room simulator, training"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Indonesia mendapat keahlian, pemasok mendapat pasar",
+    "en": "Indonesia gains skills, vendors gain a market"
+   },
+   "prasyarat": {
+    "id": "NEPIO dan aturan tanggung jawab nuklir",
+    "en": "NEPIO and nuclear liability rules"
+   },
+   "langkah_pertama": {
+    "id": "Terbitkan hasil studi kelayakan",
+    "en": "Publish the feasibility study"
+   },
+   "contoh": {
+    "id": "Kesepakatan November 2026",
+    "en": "The November 2026 agreement"
+   },
+   "sumber": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Jual listrik tanpa APBN",
+    "en": "Power sales without state budget"
+   },
+   "pihak": {
+    "id": "Pengembang swasta dan pemasok",
+    "en": "Private developer and vendor"
+   },
+   "isi": {
+    "id": "Pemasok memiliki dan mengoperasikan, pembeli membayar listrik",
+    "en": "Vendor owns and operates, buyer pays for power"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Risiko modal di pemasok, kepastian pasokan bagi kawasan industri",
+    "en": "Vendor carries capital risk, industry gets supply"
+   },
+   "prasyarat": {
+    "id": "Izin, perjanjian antarpemerintah, rencana limbah",
+    "en": "Licences, an intergovernmental agreement, a waste plan"
+   },
+   "langkah_pertama": {
+    "id": "Buka syarat tarif dan pengelolaan limbah",
+    "en": "Disclose tariff and waste terms"
+   },
+   "contoh": {
+    "id": "Kesepakatan Rosatom dan PT Pembangkit Listrik Nuklir",
+    "en": "The Rosatom and PT Pembangkit Listrik Nuklir deal"
+   },
+   "sumber": [
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama peta jalan hidrogen",
+    "en": "Hydrogen roadmap cooperation"
+   },
+   "pihak": {
+    "id": "ESDM, JICA, BRIN",
+    "en": "Energy ministry, JICA, BRIN"
+   },
+   "isi": {
+    "id": "Kebijakan, pendanaan, penyiapan proyek",
+    "en": "Policy, finance, project preparation"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Jepang mendapat pasokan, Indonesia mendapat pendanaan dan teknologi",
+    "en": "Japan gets supply, Indonesia gets finance and technology"
+   },
+   "prasyarat": {
+    "id": "Standar dan sertifikat",
+    "en": "Standards and certificates"
+   },
+   "langkah_pertama": {
+    "id": "Pilih satu proyek percontohan industri",
+    "en": "Pick one industrial pilot"
+   },
+   "contoh": {
+    "id": "Peta jalan kemitraan Februari 2026",
+    "en": "The February 2026 partnership roadmap"
+   },
+   "sumber": [
+    "c16",
+    "c21"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Konsorsium amonia hijau",
+    "en": "Green ammonia consortium"
+   },
+   "pihak": {
+    "id": "PLN, Pupuk Indonesia, ACWA Power",
+    "en": "PLN, Pupuk Indonesia, ACWA Power"
+   },
+   "isi": {
+    "id": "Listrik terbarukan, elektrolisis, pembelian amonia",
+    "en": "Renewable power, electrolysis, ammonia offtake"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Permintaan besar di satu tempat",
+    "en": "Large demand in one place"
+   },
+   "prasyarat": {
+    "id": "Kontrak listrik dan pembeli",
+    "en": "Power and offtake contracts"
+   },
+   "langkah_pertama": {
+    "id": "Terbitkan status proyek",
+    "en": "Publish project status"
+   },
+   "contoh": {
+    "id": "Proyek amonia hijau Garuda",
+    "en": "The Garuda green ammonia project"
+   },
+   "sumber": [
+    "c25"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Laboratorium hidrogen kampus dan industri",
+    "en": "Campus and industry hydrogen lab"
+   },
+   "pihak": {
+    "id": "PGE, pabrikan lokal, perguruan tinggi",
+    "en": "PGE, local makers, universities"
+   },
+   "isi": {
+    "id": "Magang, uji alat, data terbuka",
+    "en": "Internships, equipment testing, open data"
+   },
+   "manfaat_timbal_balik": {
+    "id": "Industri mendapat tenaga terlatih",
+    "en": "Industry gets trained staff"
+   },
+   "prasyarat": {
+    "id": "Perjanjian data",
+    "en": "A data agreement"
+   },
+   "langkah_pertama": {
+    "id": "Usulkan akses penelitian di Ulubelu",
+    "en": "Propose research access at Ulubelu"
+   },
+   "contoh": {
+    "id": "Percontohan Ulubelu sebagai pusat belajar",
+    "en": "Ulubelu as a learning centre"
+   },
+   "sumber": [
+    "c19",
+    "c27"
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "peluang": {
+    "id": "Hidrogen dari daya sisa untuk pendingin pembangkit dan transportasi",
+    "en": "Surplus hydrogen for plant cooling and transport"
+   },
+   "ukuran": {
+    "id": "Sekitar 203 ton per tahun, sebagian lebih dari kebutuhan PLN",
+    "en": "About 203 t a year, part in excess of PLN needs"
+   },
+   "kapan": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "syarat": {
+    "id": "Pembeli dekat titik produksi",
+    "en": "Buyers close to production"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c28"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Elektrolisis skala 10 MW di pabrik pupuk atau kilang",
+    "en": "10 MW class electrolysis at fertiliser or refinery sites"
+   },
+   "ukuran": {
+    "id": "Sekitar 800 ton per tahun per unit (hitungan)",
+    "en": "About 800 t a year per unit (computed)"
+   },
+   "kapan": {
+    "id": "2028 sampai 2030",
+    "en": "2028 to 2030"
+   },
+   "syarat": {
+    "id": "Dukungan selisih harga",
+    "en": "Premium support"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c20",
+    "c15"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Tahap awal peta jalan sampai sekitar 734 MW elektroliser",
+    "en": "First roadmap phase up to about 734 MW of electrolysers"
+   },
+   "ukuran": {
+    "id": "Sekitar 734 MW",
+    "en": "About 734 MW"
+   },
+   "kapan": {
+    "id": "2030 ke atas",
+    "en": "2030 onward"
+   },
+   "syarat": {
+    "id": "Daya terbarukan tambahan dan standar",
+    "en": "Additional renewable power and standards"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c21"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Unit PLTN pertama 250 MW",
+    "en": "First 250 MW nuclear unit"
+   },
+   "ukuran": {
+    "id": "250 MW, total 500 MW",
+    "en": "250 MW, 500 MW in total"
+   },
+   "kapan": {
+    "id": "2032 ke atas",
+    "en": "2032 onward"
+   },
+   "syarat": {
+    "id": "NEPIO, izin, pembiayaan, penerimaan warga",
+    "en": "NEPIO, permits, finance, local acceptance"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c2",
+    "c10"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Armada reaktor jangka panjang dan industri pemasok",
+    "en": "A long term reactor fleet and supplier industry"
+   },
+   "ukuran": {
+    "id": "Target DEN 45 sampai 54 GW pada 2060",
+    "en": "DEN target of 45 to 54 GW by 2060"
+   },
+   "kapan": {
+    "id": "2040 ke atas",
+    "en": "2040 onward"
+   },
+   "syarat": {
+    "id": "Unit pertama berhasil",
+    "en": "A successful first unit"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c10"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Ekspor amonia rendah emisi",
+    "en": "Low emission ammonia exports"
+   },
+   "ukuran": {
+    "id": "Pupuk Indonesia kini sekitar 7 juta ton amonia abu-abu",
+    "en": "Pupuk Indonesia makes about 7 Mt of grey ammonia today"
+   },
+   "kapan": {
+    "id": "2035 ke atas",
+    "en": "2035 onward"
+   },
+   "syarat": {
+    "id": "Biaya turun dan sertifikat diakui",
+    "en": "Lower cost and accepted certificates"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c26",
+    "c21"
+   ]
+  }
+ ],
+ "keputusan": [
+  {
+   "keputusan": {
+    "id": "Terbitkan pembentukan NEPIO dengan ketua dan anggaran",
+    "en": "Issue NEPIO with a chair and budget"
+   },
+   "siapa": {
+    "id": "Presiden",
+    "en": "President"
+   },
+   "paling_lambat": {
+    "id": "Kuartal I 2027",
+    "en": "Q1 2027"
+   },
+   "bila_tertunda": {
+    "id": "Tapak, tender, dan mitra tidak bisa diputuskan",
+    "en": "Sites, tender and partners cannot be decided"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Penugasan tender PLTN atau pernyataan jadwal baru",
+    "en": "Nuclear tender mandate or a revised date"
+   },
+   "siapa": {
+    "id": "ESDM dan PLN",
+    "en": "Energy ministry and PLN"
+   },
+   "paling_lambat": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "bila_tertunda": {
+    "id": "Target 2032 tidak tercapai tanpa rencana cadangan",
+    "en": "The 2032 date is missed with no fallback"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Pasal energi baru dalam RUU EBET",
+    "en": "New energy clauses in the bill"
+   },
+   "siapa": {
+    "id": "DPR dan pemerintah",
+    "en": "Parliament and government"
+   },
+   "paling_lambat": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "bila_tertunda": {
+    "id": "Investor menunggu kepastian hukum",
+    "en": "Investors wait for legal certainty"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Standar, sertifikat, dan tarif listrik untuk hidrogen rendah emisi",
+    "en": "Standard, certificate and power tariff for low emission hydrogen"
+   },
+   "siapa": {
+    "id": "ESDM dan PLN",
+    "en": "Energy ministry and PLN"
+   },
+   "paling_lambat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "bila_tertunda": {
+    "id": "Hidrogen hijau tetap percontohan",
+    "en": "Green hydrogen stays at pilot scale"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Sikap dan peran METI atas nuklir",
+    "en": "METI position and role on nuclear"
+   },
+   "siapa": {
+    "id": "Pengurus METI",
+    "en": "METI board"
+   },
+   "paling_lambat": {
+    "id": "Sebelum usulan pasal 2027",
+    "en": "Before the 2027 clause proposal"
+   },
+   "bila_tertunda": {
+    "id": "Usulan tidak punya dukungan anggota",
+    "en": "The proposal lacks member backing"
+   }
+  }
+ ],
+ "indikator": [
+  {
+   "nama": {
+    "id": "NEPIO terbit",
+    "en": "NEPIO issued"
+   },
+   "satuan": {
+    "id": "0 atau 1",
+    "en": "0 or 1"
+   },
+   "dasar": 0,
+   "sasaran": 1,
+   "tahun_sasaran": 2027,
+   "sumber_data": {
+    "id": "Sekretariat Negara",
+    "en": "State Secretariat"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kapasitas PLTN terpasang",
+    "en": "Installed nuclear capacity"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "dasar": 0,
+   "sasaran": 250,
+   "tahun_sasaran": 2032,
+   "sumber_data": {
+    "id": "PLN dan ESDM",
+    "en": "PLN and energy ministry"
+   }
+  },
+  {
+   "nama": {
+    "id": "Pasokan hidrogen hijau",
+    "en": "Green hydrogen supply"
+   },
+   "satuan": {
+    "id": "ton per tahun",
+    "en": "tonnes a year"
+   },
+   "dasar": null,
+   "sasaran": 200,
+   "tahun_sasaran": 2026,
+   "sumber_data": {
+    "id": "ESDM",
+    "en": "Energy ministry"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kapasitas elektroliser",
+    "en": "Electrolyser capacity"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "dasar": null,
+   "sasaran": 734,
+   "tahun_sasaran": 2035,
+   "sumber_data": {
+    "id": "Peta jalan hidrogen",
+    "en": "Hydrogen roadmap"
+   }
+  },
+  {
+   "nama": {
+    "id": "Biaya produksi hidrogen hijau",
+    "en": "Green hydrogen production cost"
+   },
+   "satuan": {
+    "id": "USD per kg",
+    "en": "USD per kg"
+   },
+   "dasar": 7.3,
+   "sasaran": null,
+   "tahun_sasaran": 2030,
+   "sumber_data": {
+    "id": "Hitungan unit kajian ini; selanjutnya data proyek percontohan",
+    "en": "Unit model of this study; later pilot project data"
+   }
+  },
+  {
+   "nama": {
+    "id": "Anggota METI terlibat kajian energi baru",
+    "en": "METI members in new energy studies"
+   },
+   "satuan": {
+    "id": "orang",
+    "en": "people"
+   },
+   "dasar": null,
+   "sasaran": null,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "Sekretariat METI",
+    "en": "METI secretariat"
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "NEPIO belum terbit per 21 Desember 2026; isi dan jadwalnya tidak diketahui.",
+   "en": "NEPIO was not issued as of 21 December 2026; content and timetable unknown."
+  },
+  {
+   "id": "Teks resmi COP31 soal nuklir dan hidrogen tidak ditemukan; keikutsertaan Indonesia dalam deklarasi nuklir tidak dipakai.",
+   "en": "No official COP31 text on nuclear or hydrogen was found; Indonesian membership of the nuclear pledge is not used."
+  },
+  {
+   "id": "Jadwal PLTN berbeda antar sumber (2032 dalam RUPTL, sekitar lima tahun untuk PLTN terapung, World Nuclear Association menilai kemajuan kecil).",
+   "en": "Nuclear dates differ across sources."
+  },
+  {
+   "id": "Tarif, nilai investasi final, dan penanganan limbah PLTN belum dipublikasikan.",
+   "en": "Nuclear tariffs, final investment and waste handling are not published."
+  },
+  {
+   "id": "Ulubelu: operasi November 2026 hanya target; realisasi belum terverifikasi. Status operasi proyek amonia hijau Garuda juga belum terverifikasi.",
+   "en": "Ulubelu operation from November 2026 is only a target; the Garuda green ammonia project status is also unverified."
+  },
+  {
+   "id": "RUPTL tidak dibaca langsung pada kajian ini; angka RUPTL memakai laporan media.",
+   "en": "The power plan was not read directly; its figures come from media reports."
+  },
+  {
+   "id": "Harga jual hidrogen domestik, biaya elektroliser terpasang di Indonesia, porsi listrik jaringan, serta tenaga kerja adalah asumsi.",
+   "en": "Domestic hydrogen price, installed electrolyser cost in Indonesia, grid power share and staffing are assumptions."
+  },
+  {
+   "id": "Org id Dewan Energi Nasional, Bapeten, Rosatom, NuScale, dan HIMNI tidak ada di data platform.",
+   "en": "No platform organisation id for DEN, Bapeten, Rosatom, NuScale or HIMNI."
+  },
+  {
+   "id": "Target kapasitas nuklir 2060 berbeda: 45 sampai 54 GW (World Nuclear Association mengutip DEN) dan 44 GW (Periskop mengutip Sekretaris Jenderal DEN).",
+   "en": "The 2060 nuclear target differs: 45 to 54 GW (World Nuclear Association citing DEN) against 44 GW (Periskop citing the DEN secretary general)."
+  }
+ ],
+ "sumber": {
+  "c1": {
+   "judul": "Pembentukan NEPIO sudah di Setneg, kerja sama PLTN tunggu presiden",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://investortrust.id/business/126361/pembentukan-nepio-sudah-di-setneg-kerja-sama-pltn-tunggu-presiden"
+  },
+  "c2": {
+   "judul": "PLN siapkan dokumen tender PLTN 2027",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://listrikindonesia.com/detail/22035/pln-siapkan-dokumen-tender-pltn-2027-apa-saja-isinya"
+  },
+  "c3": {
+   "judul": "Rusia siap bangun PLTN di Indonesia, pemerintah masih sibuk berpacu dengan target 2032",
+   "penerbit": "Periskop",
+   "tahun": 2026,
+   "tanggal": "2026-12-14",
+   "url": "https://periskop.id/teknologi/20261214/rusia-siap-bangun-pltn-di-indonesia-pemerintah-masih-sibuk-berpacu-dengan-target-2032"
+  },
+  "c4": {
+   "judul": "US$4 billion North Halmahera floating nuclear project opens opportunities for local industry",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://ecobiz.asia/us4-billion-north-halmahera-floating-nuclear-project-opens-opportunities-for-local-industry/"
+  },
+  "c5": {
+   "judul": "Rosatom receives preliminary safety review conclusion for floating nuclear project",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://ecobiz.asia/rosatom-receives-preliminary-safety-review-conclusion-for-floating-nuclear-power-project-in-north-maluku/"
+  },
+  "c6": {
+   "judul": "Bapeten setujui evaluasi tapak PLTN di Bangka, PLN NP usung reaktor SMR 250 MWe",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-11-27",
+   "url": "https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe"
+  },
+  "c7": {
+   "judul": "Kerja sama nuklir mini RI-AS, ekonom soroti keekonomian dan biaya listrik tinggi",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-11-25",
+   "url": "https://industri.kontan.co.id/news/kerja-sama-nuklir-mini-ri-as-ekonom-soroti-keekonomian-dan-biaya-listrik-tinggi"
+  },
+  "c8": {
+   "judul": "Indonesia partners with U.S., Japan on FEED for West Kalimantan SMR project",
+   "penerbit": "Petromindo",
+   "tahun": 2026,
+   "tanggal": "2026-02-20",
+   "url": "https://www.petromindo.com/news/article/indonesia-partners-with-u-s-japan-on-feed-for-west-kalimantan-smr-project"
+  },
+  "c9": {
+   "judul": "HIMNI bahas nuklir bersama utusan khusus presiden dan anggota DEN",
+   "penerbit": "HIMNI",
+   "tahun": 2026,
+   "tanggal": "2026-09-07",
+   "url": "https://himni.org/2026/09/07/himni-bahas-nuklir-bersama-utusan-khusus-presiden-dan-anggota-den/"
+  },
+  "c10": {
+   "judul": "Indonesia, World Nuclear Outlook Report",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": "2026-01-01",
+   "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/indonesia---world-nuclear-outlook-report"
+  },
+  "c12": {
+   "judul": "DPRD Babel janji ubah zonasi Batu Beriga, PLTN ditolak",
+   "penerbit": "Radak Babel",
+   "tahun": 2026,
+   "tanggal": "2026-09-22",
+   "url": "https://radakbabel.com/dprd-babel-janji-ubah-zonasi-batu-beriga-jadi-wilayah-tangkap-nelayan-pltn-ditolak/"
+  },
+  "c13": {
+   "judul": "PT Thorcon Power Indonesia dibubarkan",
+   "penerbit": "AyoJakarta",
+   "tahun": 2026,
+   "tanggal": "2026-10-28",
+   "url": "https://www.ayojakarta.com/nasional/03178559/pt-thorcon-power-indonesia-dibubarkan-walhi-sebut-kemenangan-perjuangan-rakyat"
+  },
+  "c14": {
+   "judul": "RUU EBET target selesai 2026",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-11-09",
+   "url": "https://green.katadata.co.id/berita/6af156c3e05b4/ruu-ebet-target-selesai-2026"
+  },
+  "c15": {
+   "judul": "Konsumsi hidrogen di RI capai 1,75 juta ton per tahun",
+   "penerbit": "IDXChannel",
+   "tahun": 2026,
+   "tanggal": "2026-02-11",
+   "url": "https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi"
+  },
+  "c16": {
+   "judul": "Kementerian ESDM kebut pengembangan ekosistem hidrogen",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-02-03",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/sejalan-dengan-program-asta-cita-kementerian-esdm-kebut-pengembangan-ekosistem-hidrogen"
+  },
+  "c17": {
+   "judul": "KESDM petakan 23 lokasi potensial produksi hidrogen hijau",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-10-12",
+   "url": "https://listrikindonesia.com/detail/21453/kesdm-petakan-lokasi-potensial-produksi-hidrogen-hijau"
+  },
+  "c18": {
+   "judul": "Pertamina to start producing 100 kg a day of green hydrogen at Ulubelu pilot",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2026,
+   "tanggal": "2026-10-02",
+   "url": "https://ecobiz.asia/pertamina-to-start-producing-100-kg-day-of-green-hydrogen-at-ulubelu-pilot-in-november/"
+  },
+  "c19": {
+   "judul": "Proyek pilot plant green hydrogen di Ulubelu dimulai",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-09-10",
+   "url": "https://listrikindonesia.com/detail/17800/proyek-pilot-plant-green-hydrogen-di-ulubelu-dimulai"
+  },
+  "c20": {
+   "judul": "Global Hydrogen Review 2026, Assumptions Annex",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": "2026-09-01",
+   "url": "https://www.iea.org/files/c32f2c59-38ce-40d4-a424-9b20c9d7a149/GlobalHydrogenReview2026_AssumptionsAnnex1.pdf"
+  },
+  "c21": {
+   "judul": "Indonesia hydrogen and ammonia roadmap press material",
+   "penerbit": "JICA",
+   "tahun": 2026,
+   "tanggal": "2026-02-03",
+   "url": "https://www.jica.go.jp/english/overseas/indonesia/information/press/2025/__icsFiles/afieldfile/2026/02/04/20260203_1.pdf"
+  },
+  "c22": {
+   "judul": "Membangun ekosistem hidrogen hijau di Indonesia (Info Singkat)",
+   "penerbit": "DPR RI",
+   "tahun": 2025,
+   "tanggal": "2025-10-01",
+   "url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-19-I-P3DI-Oktober-2025-245.pdf"
+  },
+  "c23": {
+   "judul": "COO Krakatau Steel: energi bersih terjangkau kunci transisi baja hijau",
+   "penerbit": "BCA Sekuritas (IQPlus)",
+   "tahun": 2026,
+   "tanggal": "2026-05-07",
+   "url": "https://bcasekuritas.co.id/latest-news/news/coo-krakatau-steel-energi-bersih-terjangkau-kunci-transisi-baja-hijau"
+  },
+  "c24": {
+   "judul": "Daftar harga listrik per kWh PLN 24-30 Agustus 2026",
+   "penerbit": "Metro TV",
+   "tahun": 2026,
+   "tanggal": "2026-08-24",
+   "url": "https://www.metrotvnews.com/read/KZmCQZDr-daftar-harga-listrik-per-kwh-pln-24-30-agustus-2026"
+  },
+  "c25": {
+   "judul": "ACWA Power green ammonia project in Indonesia",
+   "penerbit": "BioEnergy Times",
+   "tahun": 2026,
+   "tanggal": "2026-01-07",
+   "url": "https://bioenergytimes.com/acwa-powers-green-ammonia-project-in-indonesia-set-to-start-operations-this-year/"
+  },
+  "c26": {
+   "judul": "Pupuk Indonesia siap jadi pemain utama clean ammonia",
+   "penerbit": "Pupuk Indonesia",
+   "tahun": 2023,
+   "tanggal": "2023-12-15",
+   "url": "https://www.pupuk-indonesia.com/media-info/384/detail"
+  },
+  "c27": {
+   "judul": "Elektroliser GPI tawarkan solusi energi bersih",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-04-16",
+   "url": "https://listrikindonesia.com/detail/16296/elektroliser-gpi-tawarkan-solusi-energi-bersih-untuk-industri-lokal"
+  },
+  "c28": {
+   "judul": "PLN launches green hydrogen refueling station",
+   "penerbit": "Indonesia Business Post",
+   "tahun": 2024,
+   "tanggal": "2024-02-26",
+   "url": "https://indonesiabusinesspost.com/2178/business-and-investment/indonesias-first-pln-launches-green-hydrogen-refueling-station"
+  },
+  "c29": {
+   "judul": "Adopting the social cost of carbon for state benefit-cost analysis",
+   "penerbit": "Resources for the Future",
+   "tahun": 2024,
+   "tanggal": "2024-01-01",
+   "url": "https://www.rff.org/publications/reports/adopting-the-social-cost-of-carbon-for-state-benefit-cost-analysis-a-primer-for-practitioners/"
+  },
+  "c30": {
+   "judul": "Guidelines for the economic analysis of projects",
+   "penerbit": "Asian Development Bank",
+   "tahun": 2017,
+   "tanggal": "2017-03-01",
+   "url": "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf"
+  },
+  "c31": {
+   "judul": "High cost of capital and limited project pipeline hinder clean energy investment in Southeast Asia",
+   "penerbit": "IEA",
+   "tahun": 2025,
+   "tanggal": "2025-10-08",
+   "url": "https://www.iea.org/commentaries/high-cost-of-capital-and-limited-project-pipeline-hinder-clean-energy-investment-in-southeast-asia"
+  },
+  "c32": {
+   "judul": "Materi muatan UU Harmonisasi Peraturan Perpajakan",
+   "penerbit": "Hukumonline",
+   "tahun": 2021,
+   "tanggal": "2021-10-07",
+   "url": "https://www.hukumonline.com/berita/a/sah-begini-materi-muatan-uu-harmonisasi-peraturan-perpajakan-lt615efb622fb84/?page=2"
+  },
+  "c34": {
+   "judul": "Indonesia perlu dana US$5 miliar untuk pembangkit nuklir perdana",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-06-25",
+   "url": "https://industri.kontan.co.id/news/indonesia-perlu-dana-us-5-miliar-untuk-kembangkan-pembangkit-nuklir-perdana"
+  }
+ }
+}

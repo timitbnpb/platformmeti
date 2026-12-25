@@ -1,0 +1,273 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kek_galang-batang",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Bintan"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/id/investment/distribution/kek-galang-batang"
+   }
+  },
+  {
+   "id": "kek_likupang",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Minahasa Utara"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/id/investment/distribution/kek-likupang"
+   }
+  },
+  {
+   "id": "kek_sanur",
+   "isi": {
+    "kabupaten_kota": "Kota Denpasar",
+    "tenant": [
+     "Bali International Hospital",
+     "Alster Lake Clinic",
+     "The Solitaire Clinic"
+    ],
+    "tenant_jumlah": 15,
+    "listrik_kini": {
+     "id": "Gardu PLN tersedia di dalam kawasan; kapasitas tidak disebut.",
+     "en": "A PLN substation is listed inside the zone; capacity not stated."
+    }
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/id/investment/distribution/kek-sanur",
+    "tenant": "https://katadata.co.id/finansial/korporasi/6af5992f88ad7/kek-sanur-catatkan-36798-kunjungan-pasien-beri-dampak-ekonomi-rp1-13-t",
+    "tenant_jumlah": "https://katadata.co.id/finansial/korporasi/6af5992f88ad7/kek-sanur-catatkan-36798-kunjungan-pasien-beri-dampak-ekonomi-rp1-13-t",
+    "listrik_kini": "https://kek.go.id/id/investment/distribution/kek-sanur"
+   }
+  },
+  {
+   "id": "kek_tanjung-lesung",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Pandeglang",
+    "tenant_jumlah": 30,
+    "status_ops": {
+     "id": "Beroperasi sejak Februari 2015. Sampai akhir 2025 baru 396 hektare dimanfaatkan secara produktif.",
+     "en": "Operating since February 2015. By end 2025 only 396 hectares were in productive use."
+    }
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/id/investment/distribution/kek-tanjung-lesung",
+    "tenant_jumlah": "https://www.industry.co.id/read/156946/damri-resmi-buka-rute-tanjung-lesung-soetta-pacu-okupansi-hotel-dan-wisata-banten-selatan",
+    "status_ops": "https://www.industry.co.id/read/156946/damri-resmi-buka-rute-tanjung-lesung-soetta-pacu-okupansi-hotel-dan-wisata-banten-selatan"
+   }
+  },
+  {
+   "id": "ki_batamindo_dir",
+   "isi": {
+    "tenant": [
+     "Schneider Electric Manufacturing Batam",
+     "Infineon Technologies Batam",
+     "Epson Batam",
+     "Shimano Batam",
+     "Flextronics Technology Indonesia",
+     "Pegatron Technology Indonesia",
+     "Unisem",
+     "Yokogawa Manufacturing Batam"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 1990.",
+     "en": "Operating since 1990."
+    },
+    "rencana_ebt": {
+     "id": "Gallant Venture (Juni 2025) merencanakan PLTS 400 MW di Batam lewat PT Batamindo Investment Cakrawala, pada tahap 2 bersama PLTU batubara. Masih rencana.",
+     "en": "Gallant Venture (June 2025) plans a 400 MW solar plant in Batam via PT Batamindo Investment Cakrawala, in phase 2 alongside coal plants. Still a plan."
+    }
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/03_02-1.pdf",
+    "rencana_ebt": "https://tanahair.net/gallant-venture-to-develop-2-gw-coal-fired-plant-400-mw-solar-farm-in-batam/"
+   }
+  },
+  {
+   "id": "ki_buli_dir",
+   "isi": {
+    "status_ops": {
+     "id": "Proyek Strategis Nasional dalam pengembangan; konsultasi publik rencana kawasan dan fasilitas pendukung PT Feni Haltim digelar 29 Juli 2026.",
+     "en": "National Strategic Project under development; public consultation on the estate plan and PT Feni Haltim supporting facilities held 29 July 2026."
+    }
+   },
+   "sumber": {
+    "status_ops": "https://rri.co.id/ternate/regional/2614052/sekda-haltim-psn-kawasan-industri-buli-wajib-jaga-lingkungan"
+   }
+  },
+  {
+   "id": "ki_javaintegratedindustrial_ptberkah",
+   "isi": {
+    "tenant": [
+     "PT Freeport Indonesia (smelter)",
+     "PT Xinyi Glass Indonesia",
+     "PT Xinyi Solar Indonesia",
+     "PT Hailiang Nova Material Indonesia",
+     "PT Hebang Biotechnology Indonesia",
+     "PT ANTAM Tbk",
+     "PT Clariant Adsorbent Indonesia",
+     "PT Nippon Indosari Corpindo"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 2014.",
+     "en": "Operating since 2014."
+    },
+    "kebutuhan_ket": {
+     "id": "239,5 MVA terpenuhi per September 2025 (170 MVA Freeport); diproyeksikan 500 MVA pada 2028. PLN menyatakan siap memasok sampai 500 MVA sesuai RUPTL.",
+     "en": "239.5 MVA supplied as of September 2025 (170 MVA Freeport); projected 500 MVA by 2028. PLN says it will support up to 500 MVA under RUPTL."
+    },
+    "rencana_ebt": {
+     "id": "PLTS atap 764 panel terpasang di gedung utility center, menghemat 483.917 kWh per tahun.",
+     "en": "764-panel rooftop solar installed on the utility center buildings, saving 483,917 kWh per year."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_07-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_07-1.pdf",
+    "kebutuhan_ket": "https://jiipe.com/en/home/blogDetail/id/438",
+    "rencana_ebt": "https://jiipe.com/en/home/blogDetail/id/364"
+   }
+  },
+  {
+   "id": "ki_krakatau_ptkrakatausaranain",
+   "isi": {
+    "kabupaten_kota": "Kota Cilegon",
+    "kegiatan": [
+     "Industri terkait baja",
+     "Petrokimia"
+    ]
+   },
+   "sumber": {
+    "kabupaten_kota": "https://katadata.co.id/finansial/bursa/6923fc23c1b93/strategi-cdia-usai-resmi-operasikan-plts-4-5-mwp-di-cilegon",
+    "kegiatan": "https://www.cnbcindonesia.com/entrepreneur/20230613185819-25-445640/kawasan-industri-ini-diburu-investor"
+   }
+  },
+  {
+   "id": "ki_lippocikarang_ptlippoc",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Bekasi",
+    "status_ops": {
+     "id": "Beroperasi; pengelola memantau tenant industri yang beroperasi di kawasan.",
+     "en": "Operating; the developer monitors industrial tenants operating in the estate."
+    }
+   },
+   "sumber": {
+    "kabupaten_kota": "https://id.wikipedia.org/wiki/Lippo_Cikarang",
+    "status_ops": "https://www.liputan6.com/bisnis/read/6265136/lippo-cikarang-perkuat-efisiensi-energi-dan-pengendalian-emisi-kawasan-industri"
+   }
+  },
+  {
+   "id": "ki_medan_ptperser",
+   "isi": {
+    "tenant": [
+     "PT Cahaya Alam Sejati (kemasan)"
+    ],
+    "tenant_jumlah": 335,
+    "status_ops": {
+     "id": "Beroperasi; dikelola PT KIM sejak perusahaan berdiri 7 Oktober 1988.",
+     "en": "Operating; run by PT KIM since its establishment on 7 October 1988."
+    },
+    "kegiatan": [
+     "Industri berbasis CPO",
+     "Plastik",
+     "Baja",
+     "Bahan bangunan",
+     "Furnitur",
+     "Pakan ternak",
+     "Makanan"
+    ],
+    "kabupaten_kota": "Kota Medan dan Kabupaten Deli Serdang",
+    "rencana_ebt": {
+     "id": "Tenant PT Cahaya Alam Sejati mengoperasikan PLTS atap 372 kWp (Maret 2026).",
+     "en": "Tenant PT Cahaya Alam Sejati runs a 372 kWp rooftop solar system (March 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.industry.co.id/read/148714/dorong-industri-hijau-greenvolt-dan-cahaya-alam-sejati-resmikan-plts-atap-di-kawasan-industri-medan",
+    "tenant_jumlah": "https://kim.co.id/laman/mitra-industri/",
+    "status_ops": "https://kim.co.id/laman/mitra-industri/",
+    "kegiatan": "https://kim.co.id/laman/mitra-industri/",
+    "kabupaten_kota": "https://id.wikipedia.org/wiki/Kawasan_Industri_Medan",
+    "rencana_ebt": "https://www.industry.co.id/read/148714/dorong-industri-hijau-greenvolt-dan-cahaya-alam-sejati-resmikan-plts-atap-di-kawasan-industri-medan"
+   }
+  },
+  {
+   "id": "ki_mm2100_ptmegalo",
+   "isi": {
+    "tenant": [
+     "PT Denso Indonesia",
+     "PT JFE Shoji Steel Indonesia",
+     "PT Lotte Indonesia",
+     "PT Asahi Best Base Indonesia",
+     "PT Tsuchiya Manufacturing Indonesia",
+     "PT Tirta Alam Segar"
+    ],
+    "tenant_jumlah": 400,
+    "listrik_kini": {
+     "id": "Dipasok Cikarang Listrindo dan sebagian PLN (April 2026).",
+     "en": "Supplied by Cikarang Listrindo and partly PLN (April 2026)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak September 1990; tingkat hunian 97 persen (April 2026).",
+     "en": "Operating since September 1990; 97 percent occupancy (April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://mm2100.co.id/tenant/",
+    "tenant_jumlah": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf",
+    "listrik_kini": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf"
+   }
+  },
+  {
+   "id": "ki_industripergudangansafen_dir",
+   "isi": {
+    "listrik_kini": {
+     "id": "Pasokan listrik PLN.",
+     "en": "PLN power supply."
+    },
+    "status_ops": {
+     "id": "Beroperasi; menurut pengelola berdiri 2009, berkembang dari satu zona konvensional menjadi masterplan terintegrasi.",
+     "en": "Operating; per the operator founded in 2009 and grown from one conventional zone into an integrated masterplan."
+    }
+   },
+   "sumber": {
+    "listrik_kini": "https://www.safenlock.com/",
+    "status_ops": "https://www.safenlock.com/tentang-kami/"
+   }
+  },
+  {
+   "id": "ki_puri2000_dir",
+   "isi": {
+    "tenant": [
+     "Takwindo Batam PT",
+     "I-tech Engineering PT",
+     "Enseral Putera Megatranding PT",
+     "Bravo Engineering Batam PT",
+     "Hong Shong Plastic Industry PT"
+    ],
+    "tenant_jumlah": 35,
+    "listrik_kini": {
+     "id": "Listrik dari PLN.",
+     "en": "Power from PLN."
+    },
+    "kegiatan": [
+     "Perdagangan",
+     "Rekayasa dan pengadaan",
+     "Bengkel",
+     "Plastik",
+     "Farmasi"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "kegiatan": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  }
+ ]
+}

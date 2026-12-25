@@ -1,0 +1,42 @@
+{
+ "berkas": "wkp.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pspe_cubudak_panti",
+   "isi": {
+    "nama": "Cubadak Panti",
+    "status": "kajian",
+    "status_asli": "PSPE ditugaskan kepada PT Pertamina Geothermal Energy Tbk (SK Menteri ESDM 176.K/EK.04/MEM.E/2026)",
+    "pemegang": "PT Pertamina Geothermal Energy Tbk",
+    "organisasi_id": "p_dda1e51dae"
+   },
+   "sumber": {
+    "nama": "https://www.fortuneidn.com/market/ekspansi-ebt-pgeo-bidik-potensi-panas-bumi-77-mwe-di-cubadak-panti-00-my5jv-71s6fg",
+    "status": "https://www.fortuneidn.com/market/ekspansi-ebt-pgeo-bidik-potensi-panas-bumi-77-mwe-di-cubadak-panti-00-my5jv-71s6fg",
+    "status_asli": "https://www.fortuneidn.com/market/ekspansi-ebt-pgeo-bidik-potensi-panas-bumi-77-mwe-di-cubadak-panti-00-my5jv-71s6fg",
+    "pemegang": "https://www.fortuneidn.com/market/ekspansi-ebt-pgeo-bidik-potensi-panas-bumi-77-mwe-di-cubadak-panti-00-my5jv-71s6fg",
+    "organisasi_id": "https://www.fortuneidn.com/market/ekspansi-ebt-pgeo-bidik-potensi-panas-bumi-77-mwe-di-cubadak-panti-00-my5jv-71s6fg"
+   },
+   "ganti": [
+    "nama",
+    "status",
+    "status_asli",
+    "pemegang",
+    "organisasi_id"
+   ]
+  },
+  {
+   "id": "wkp_telaga_ranau",
+   "isi": {
+    "nama": "Telaga Ranu"
+   },
+   "sumber": {
+    "nama": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera"
+   },
+   "ganti": [
+    "nama"
+   ]
+  }
+ ]
+}

@@ -9,12 +9,12 @@ export const SITUS = [
     { k: "cari", hal: [["/cari", "cari", X], ["/tanya", "tanya", X], ["/baru", "bintang", X]] },
   ] },
   { k: "teknologi", ikon: "petir", sub: [
-    { k: "hub", hal: [["/teknologi", "jenis"]] },
-    { k: "terbarukan", hal: [["/surya", "panel-surya"], ["/angin", "angin"], ["/hidro", "hidro"], ["/panas-bumi", "panas-bumi"], ["/bioenergi", "bioenergi"], ["/sampah-energi", "sampah-energi"]] },
+    { k: "hub", hal: [["/teknologi", "jenis"], ["/penerapan", "pabrik"]] },
+    { k: "terbarukan", hal: [["/surya", "panel-surya"], ["/angin", "angin"], ["/hidro", "hidro"], ["/panas-bumi", "panas-bumi"], ["/bioenergi", "bioenergi"], ["/sampah-energi", "sampah-energi"], ["/energi-laut", "kapal"]] },
     { k: "baru", hal: [["/hidrogen", "hidrogen"], ["/nuklir", "nuklir"], ["/baterai-ev", "baterai"], ["/gas", "gas"], ["/transisi-pltu", "pltu"]] },
   ] },
   { k: "wilayah", ikon: "peta", sub: [
-    { k: "peta", hal: [["/peta", "globe"], ["/wilayah", "wilayah"], ["/atlas", "status"], ["/cek-lokasi", "sasaran"], ["/radar", "kompas"], ["/kawasan", "kawasan"], ["/pemda", "parlemen"]] },
+    { k: "peta", hal: [["/peta", "globe"], ["/wilayah", "wilayah"], ["/atlas", "status"], ["/cek-lokasi", "sasaran"], ["/radar", "kompas"], ["/kawasan", "kawasan"], ["/pemda", "parlemen"], ["/potensi", "mahkota"]] },
     { k: "sistem", hal: [["/sistem", "sistem-listrik"], ["/jaringan", "menara"], ["/keandalan", "denah"], ["/kinerja", "grafik"]] },
     { k: "akses", hal: [["/akses-energi", "colokan"], ["/desa-energi", "desa"], ["/air-energi", "air-energi"], ["/risiko", "peringatan"]] },
   ] },
@@ -25,7 +25,7 @@ export const SITUS = [
   ] },
   { k: "kebijakan", ikon: "palu", sub: [
     { k: "aturan", hal: [["/regulasi", "regulasi"], ["/kebijakan", "linimasa"], ["/perizinan", "centang"], ["/sertifikasi", "berlian"]] },
-    { k: "target", hal: [["/target", "bendera"], ["/program", "daftar2"]] },
+    { k: "target", hal: [["/target", "bendera"], ["/program", "daftar2"], ["/kajian-program", "labu"], ["/jalan-uruguay", "daur"]] },
     { k: "debat", hal: [["/isu", "silang"], ["/dpr-energi", "mikrofon"], ["/sikap", "teks"]] },
   ] },
   { k: "pelaku", ikon: "direktori", sub: [
@@ -34,7 +34,7 @@ export const SITUS = [
     { k: "tenaga", hal: [["/kerja", "akademi"]] },
   ] },
   { k: "data", ikon: "analisis", sub: [
-    { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"], ["/cerita", "putar"]] },
+    { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"], ["/cerita", "putar"], ["/kalkulator-dampak", "berlian"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
     { k: "rujukan", hal: [["/pustaka", "buku"], ["/topik", "wisuda"], ["/sejarah", "jejak"], ["/setor-dokumen", "unggah"]] },
     { k: "belajar", hal: [["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/alat-3d", "laptop"], ["/hitung", "tambah"]] },

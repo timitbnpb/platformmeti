@@ -1,0 +1,2118 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Afrika Selatan",
+    "en": "South Africa"
+   },
+   "iso2": "ZA",
+   "program": {
+    "id": "JETP dan rencana pelaksanaan JET",
+    "en": "JETP and the JET Implementation Plan"
+   },
+   "mulai": {
+    "id": "2021",
+    "en": "2021"
+   },
+   "hasil": {
+    "id": "Desember 2026: US$7,36 miliar atau 51% dari pembiayaan pembangunan yang dijanjikan sudah dialokasikan. Dialokasikan bukan berarti sudah cair.",
+    "en": "December 2026: US$7.36 billion, 51% of pledged development finance, has been allocated. Allocated is not the same as disbursed."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Janji mitra internasional",
+      "en": "International pledges"
+     },
+     "nilai": 13.92,
+     "satuan": {
+      "id": "miliar US$",
+      "en": "US$ billion"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Teralokasi Desember 2026",
+      "en": "Allocated, December 2026"
+     },
+     "nilai": 7.36,
+     "satuan": {
+      "id": "miliar US$",
+      "en": "US$ billion"
+     },
+     "tahun": 2026,
+     "sumber": "b1"
+    },
+    {
+     "label": {
+      "id": "Alokasi utang dan ekuitas komersial dari yang dijanjikan",
+      "en": "Commercial debt and equity allocated against pledge"
+     },
+     "nilai": 4,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Alokasi pinjaman kebijakan",
+      "en": "Policy loans allocated"
+     },
+     "nilai": 100,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     3.43
+    ],
+    [
+     2016,
+     4.38
+    ],
+    [
+     2017,
+     5.31
+    ],
+    [
+     2018,
+     5.61
+    ],
+    [
+     2019,
+     5.91
+    ],
+    [
+     2020,
+     7.24
+    ],
+    [
+     2021,
+     7.71
+    ],
+    [
+     2022,
+     9.88
+    ],
+    [
+     2023,
+     12.46
+    ],
+    [
+     2024,
+     13.51
+    ],
+    [
+     2025,
+     16.6
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Satu unit pelaksana yang menerbitkan laporan triwulan per instrumen",
+     "en": "A single management unit publishing quarterly reports by instrument"
+    },
+    {
+     "id": "Pinjaman kebijakan yang dicairkan terhadap reformasi sektor",
+     "en": "Policy loans tied to sector reforms"
+    },
+    {
+     "id": "Kendaraan penjaminan kredit untuk menarik swasta ke proyek transmisi baru",
+     "en": "A credit guarantee vehicle to draw private money into new transmission"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Laporan terbuka per instrumen; hibah 93% teralokasi; janji naik meski Amerika Serikat keluar pada 2025.",
+    "en": "Open reporting by instrument; grants 93% allocated; pledges grew despite the United States withdrawing in 2025."
+   },
+   "yang_gagal": {
+    "id": "Uang proyek lambat: pinjaman konsesional baru 26%, komersial 4%, pinjaman sangat lunak 0% per akhir 2025. Jaringan jadi penghambat: pada putaran lelang 6 (2022) tidak satu pun dari 23 penawaran angin dipilih karena kapasitas sambungan habis.",
+    "en": "Project money is slow: concessional loans 26%, commercial 4%, highly concessional 0% at end-2025. The grid is a constraint: in bid window 6 (2022) none of 23 wind bids was selected because connection capacity had run out."
+   },
+   "pelajaran": {
+    "id": "Pisahkan angka janji, alokasi, dan cair dalam satu dasbor terbuka, dan danai jaringan lebih dulu. Janji besar tidak berarti proyek siap.",
+    "en": "Report pledged, allocated and disbursed separately in one open dashboard, and fund the grid first. A large pledge does not mean ready projects."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b1",
+    "b2",
+    "b3",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Vietnam",
+    "en": "Viet Nam"
+   },
+   "iso2": "VN",
+   "program": {
+    "id": "JETP dan tarif feed-in surya dan angin",
+    "en": "JETP and solar and wind feed-in tariffs"
+   },
+   "mulai": {
+    "id": "JETP Desember 2022; tarif feed-in sebelumnya",
+    "en": "JETP December 2022; feed-in tariffs earlier"
+   },
+   "hasil": {
+    "id": "Kapasitas terbarukan melonjak 2019 sampai 2021. JETP berjalan lambat: per September 2026 hanya tiga proyek punya pembiayaan yang diumumkan, sekitar US$722 juta.",
+    "en": "Renewable capacity surged in 2019 to 2021. JETP is slow: as of September 2026 only three projects had announced financing, about US$722 million."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Paket awal JETP",
+      "en": "Initial JETP package"
+     },
+     "nilai": 15.5,
+     "satuan": {
+      "id": "miliar US$",
+      "en": "US$ billion"
+     },
+     "tahun": 2022,
+     "sumber": "b5"
+    },
+    {
+     "label": {
+      "id": "Proyek sejalan JETP yang sudah teridentifikasi",
+      "en": "JETP-aligned projects identified"
+     },
+     "nilai": 48,
+     "satuan": {
+      "id": "proyek",
+      "en": "projects"
+     },
+     "tahun": 2026,
+     "sumber": "b4"
+    },
+    {
+     "label": {
+      "id": "Pembiayaan terkait JETP yang diumumkan",
+      "en": "Announced JETP-related financing"
+     },
+     "nilai": 722,
+     "satuan": {
+      "id": "juta US$",
+      "en": "US$ million"
+     },
+     "tahun": 2026,
+     "sumber": "b4"
+    },
+    {
+     "label": {
+      "id": "Porsi hibah dalam paket",
+      "en": "Grant share of the package"
+     },
+     "nilai": 2,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b5"
+    },
+    {
+     "label": {
+      "id": "Proyek surya dan angin dalam sengketa tarif",
+      "en": "Solar and wind projects in tariff dispute"
+     },
+     "nilai": 173,
+     "satuan": {
+      "id": "proyek",
+      "en": "projects"
+     },
+     "tahun": 2026,
+     "sumber": "b6"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     17.0
+    ],
+    [
+     2016,
+     18.28
+    ],
+    [
+     2017,
+     18.29
+    ],
+    [
+     2018,
+     18.71
+    ],
+    [
+     2019,
+     26.07
+    ],
+    [
+     2020,
+     38.39
+    ],
+    [
+     2021,
+     43.0
+    ],
+    [
+     2022,
+     44.68
+    ],
+    [
+     2023,
+     47.78
+    ],
+    [
+     2024,
+     48.98
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Tarif feed-in bergaransi 20 tahun yang memicu lonjakan",
+     "en": "20-year guaranteed feed-in tariffs that triggered the boom"
+    },
+    {
+     "id": "Rencana pelaksanaan JETP yang diperbarui lewat Keputusan 458/QD-TTg, Maret 2026",
+     "en": "Updated JETP implementation plan, Decision 458/QD-TTg, March 2026"
+    },
+    {
+     "id": "Rencana Pembangunan Listrik VIII revisi April 2025",
+     "en": "Revised Power Development Plan VIII, April 2025"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Membangun surya dan angin sangat cepat saat tarif jelas; proyek JETP awal menyasar transmisi dan penyimpanan air pompa Bac Ai 1.200 MW.",
+    "en": "Built solar and wind very fast while tariffs were clear; early JETP projects target transmission and the 1,200 MW Bac Ai pumped storage."
+   },
+   "yang_gagal": {
+    "id": "Pemeriksaan 2023 menemukan banyak proyek beroperasi tanpa sertifikat penerimaan konstruksi; utilitas negara mengusulkan pemotongan bayaran surut sampai 43%. Ini merusak kepercayaan pemberi pinjaman. Ruang masyarakat sipil juga dibatasi.",
+    "en": "A 2023 review found many projects operating without construction acceptance certificates; the state utility proposed retroactive payment cuts of up to 43%. This damaged lender trust. Civic space has also been restricted."
+   },
+   "pelajaran": {
+    "id": "Jangan mengubah tarif secara surut; rapikan syarat izin sebelum proyek dibayar, dan sediakan hibah untuk penyiapan proyek.",
+    "en": "Do not change tariffs retroactively; settle permit conditions before payments start, and provide grants for project preparation."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b4",
+    "b5",
+    "b6",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "India",
+    "en": "India"
+   },
+   "iso2": "IN",
+   "program": {
+    "id": "IREDA, lelang lewat SECI, dan NaBFID",
+    "en": "IREDA, SECI auctions and NaBFID"
+   },
+   "mulai": {
+    "id": "IREDA sejak 1987; lelang SECI 2010-an; NaBFID 2021",
+    "en": "IREDA since 1987; SECI auctions in the 2010s; NaBFID 2021"
+   },
+   "hasil": {
+    "id": "Lembaga pembiayaan khusus tumbuh cepat dan kapasitas terbarukan mencapai 250 GW pada 2025, tetapi antrean proyek tanpa pembeli membesar.",
+    "en": "Dedicated lenders grew quickly and renewable capacity reached 250 GW in 2025, but a backlog of projects without buyers built up."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Persetujuan pinjaman IREDA tahun buku 2025-26",
+      "en": "IREDA loan sanctions, FY2025-26"
+     },
+     "nilai": 51883,
+     "satuan": {
+      "id": "crore rupee",
+      "en": "INR crore"
+     },
+     "tahun": 2026,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Pencairan IREDA tahun buku 2025-26",
+      "en": "IREDA disbursements, FY2025-26"
+     },
+     "nilai": 34946,
+     "satuan": {
+      "id": "crore rupee",
+      "en": "INR crore"
+     },
+     "tahun": 2026,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Kredit macet bersih IREDA",
+      "en": "IREDA net non-performing assets"
+     },
+     "nilai": 1.29,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Kapasitas dimenangkan lelang tanpa perjanjian jual listrik",
+      "en": "Auction-awarded capacity without power sale agreements"
+     },
+     "nilai": 33146,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b8"
+    },
+    {
+     "label": {
+      "id": "Porsi pembangkit terbarukan dalam persetujuan NaBFID (kumulatif)",
+      "en": "Renewable generation share of NaBFID sanctions (cumulative)"
+     },
+     "nilai": 24,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     78.45
+    ],
+    [
+     2016,
+     90.28
+    ],
+    [
+     2017,
+     105.12
+    ],
+    [
+     2018,
+     118.07
+    ],
+    [
+     2019,
+     128.31
+    ],
+    [
+     2020,
+     134.6
+    ],
+    [
+     2021,
+     147.2
+    ],
+    [
+     2022,
+     163.04
+    ],
+    [
+     2023,
+     175.58
+    ],
+    [
+     2024,
+     205.08
+    ],
+    [
+     2025,
+     250.09
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Bank khusus energi terbarukan yang melantai di bursa",
+     "en": "A listed, dedicated renewable energy lender"
+    },
+    {
+     "id": "Lembaga perantara pembeli yang menyatukan permintaan dan melelang",
+     "en": "Intermediary procurers that pool demand and run auctions"
+    },
+    {
+     "id": "Bank pembiayaan infrastruktur milik negara dengan hibah penurun biaya dana",
+     "en": "A state infrastructure lender with a grant that lowers its cost of funds"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Skala lelang dan pinjaman domestik dalam mata uang sendiri; IREDA mencetak rekor persetujuan dan laba pada 2025-26.",
+    "en": "Auction scale and local-currency domestic lending; IREDA posted record sanctions and profit in FY2025-26."
+   },
+   "yang_gagal": {
+    "id": "33 GW hasil lelang sejak April 2023 belum punya perjanjian jual ke pembeli akhir per 30 November 2026. Rasio kredit macet kotor IREDA naik dari 2,45% ke 3,49%.",
+    "en": "33 GW awarded since April 2023 still lacked sale agreements with end buyers on 30 November 2026. IREDA gross NPA rose from 2.45% to 3.49%."
+   },
+   "pelajaran": {
+    "id": "Lelang perantara hanya bekerja bila pembeli akhir sudah terikat sebelum pemenang ditetapkan. Untuk Indonesia, PPA dengan PLN harus satu paket dengan hasil lelang.",
+    "en": "Intermediary auctions only work when the end buyer is committed before winners are named. In Indonesia, the PLN PPA should come with the auction result."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b7",
+    "b8",
+    "b9",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Brasil",
+    "en": "Brazil"
+   },
+   "iso2": "BR",
+   "program": {
+    "id": "BNDES, lelang listrik, dan lelang baterai",
+    "en": "BNDES, power auctions and battery auctions"
+   },
+   "mulai": {
+    "id": "Lelang sejak 2004; lelang baterai pertama Desember 2026",
+    "en": "Auctions since 2004; first battery auction December 2026"
+   },
+   "hasil": {
+    "id": "BNDES bergeser dari pemberi utang murah utama menjadi pemicu modal pasar. Desember 2026 lelang baterai pertama mengontrak 2,17 GW pada putaran konten lokal.",
+    "en": "BNDES moved from main low-cost lender to a catalyst for capital markets. In December 2026 the first battery auction contracted 2.17 GW in the local-content round."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Baterai terkontrak putaran konten nasional",
+      "en": "Battery capacity contracted, local-content round"
+     },
+     "nilai": 2.17,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2026,
+     "sumber": "b11"
+    },
+    {
+     "label": {
+      "id": "Potongan harga dari pagu lelang",
+      "en": "Discount below auction ceiling"
+     },
+     "nilai": 53.58,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b11"
+    },
+    {
+     "label": {
+      "id": "Energi surya dan angin yang dipangkas",
+      "en": "Solar and wind curtailed"
+     },
+     "nilai": 20.6,
+     "satuan": {
+      "id": "% produksi",
+      "en": "% of generation"
+     },
+     "tahun": 2025,
+     "sumber": "b12"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     116.65
+    ],
+    [
+     2016,
+     131.69
+    ],
+    [
+     2017,
+     136.25
+    ],
+    [
+     2018,
+     139.86
+    ],
+    [
+     2019,
+     144.57
+    ],
+    [
+     2020,
+     150.6
+    ],
+    [
+     2021,
+     161.09
+    ],
+    [
+     2022,
+     176.25
+    ],
+    [
+     2023,
+     194.06
+    ],
+    [
+     2024,
+     213.8
+    ],
+    [
+     2025,
+     228.19
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Lelang teratur dengan kontrak jangka panjang sejak 2004",
+     "en": "Regular auctions with long-term contracts since 2004"
+    },
+    {
+     "id": "Obligasi infrastruktur bebas pajak dan lini kredit iklim BNDES",
+     "en": "Tax-exempt infrastructure debentures and BNDES climate credit lines"
+    },
+    {
+     "id": "Kontrak baterai 15 tahun dengan bayaran ketersediaan, mulai pasok 2028",
+     "en": "15-year battery availability contracts, supply from 2028"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Lelang membentuk pasar yang bankable sehingga bank komersial dan pasar obligasi masuk.",
+    "en": "Auctions made a bankable market that brought in commercial banks and bond markets."
+   },
+   "yang_gagal": {
+    "id": "Pembangunan melampaui jaringan: pemangkasan lebih dari dua kali lipat dari 9,3% (2024) ke 20,6% (2025), terberat di timur laut.",
+    "en": "Build-out outran the grid: curtailment more than doubled from 9.3% (2024) to 20.6% (2025), worst in the northeast."
+   },
+   "pelajaran": {
+    "id": "Bank pembangunan sebaiknya mundur bertahap saat pasar matang. Jadwalkan lelang penyimpanan dan transmisi bersamaan dengan lelang pembangkit.",
+    "en": "A development bank should step back as the market matures. Schedule storage and transmission auctions alongside generation auctions."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b10",
+    "b11",
+    "b12",
+    "b13",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Mesir",
+    "en": "Egypt"
+   },
+   "iso2": "EG",
+   "program": {
+    "id": "Platform negara NWFE, pilar energi",
+    "en": "NWFE country platform, energy pillar"
+   },
+   "mulai": {
+    "id": "2022",
+    "en": "2022"
+   },
+   "hasil": {
+    "id": "Sampai Maret 2026: investasi swasta US$5 miliar (separuh target 2028), perjanjian jual listrik lebih dari 10 GW, hampir 6 GW mencapai penutupan pembiayaan, lebih dari 1 GW pembangkit fosil ditutup.",
+    "en": "To March 2026: US$5 billion of private investment (half the 2028 target), over 10 GW of PPAs, almost 6 GW at financial close, over 1 GW of fossil plants closed."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Investasi swasta termobilisasi",
+      "en": "Private investment mobilised"
+     },
+     "nilai": 5,
+     "satuan": {
+      "id": "miliar US$",
+      "en": "US$ billion"
+     },
+     "tahun": 2026,
+     "sumber": "b14"
+    },
+    {
+     "label": {
+      "id": "Perjanjian jual listrik ditandatangani",
+      "en": "PPAs signed"
+     },
+     "nilai": 10,
+     "satuan": {
+      "id": "GW, lebih dari",
+      "en": "GW, more than"
+     },
+     "tahun": 2026,
+     "sumber": "b14"
+    },
+    {
+     "label": {
+      "id": "Kapasitas yang mencapai penutupan pembiayaan",
+      "en": "Capacity at financial close"
+     },
+     "nilai": 6,
+     "satuan": {
+      "id": "GW, hampir",
+      "en": "GW, almost"
+     },
+     "tahun": 2026,
+     "sumber": "b14"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     3.66
+    ],
+    [
+     2016,
+     3.68
+    ],
+    [
+     2017,
+     3.8
+    ],
+    [
+     2018,
+     4.79
+    ],
+    [
+     2019,
+     5.69
+    ],
+    [
+     2020,
+     5.93
+    ],
+    [
+     2021,
+     6.25
+    ],
+    [
+     2022,
+     6.28
+    ],
+    [
+     2023,
+     6.67
+    ],
+    [
+     2024,
+     7.71
+    ],
+    [
+     2025,
+     9.26
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Satu platform yang mengaitkan pensiun pembangkit tua dengan proyek terbarukan dan jaringan",
+     "en": "One platform linking retirement of old plants to renewables and grids"
+    },
+    {
+     "id": "Tender terbuka yang disiapkan bersama bank pembangunan",
+     "en": "Open tenders structured with development banks"
+    },
+    {
+     "id": "Pengukuran sumber angin yang bankable sebelum lahan dialokasikan",
+     "en": "Bankable wind measurement before land is allocated"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Daftar proyek konkret dengan satu koordinator membuat dana lunak menarik modal swasta; sekitar EUR 350 juta disusun untuk penguatan transmisi.",
+    "en": "A concrete project list with one coordinator let concessional money crowd in private capital; about EUR 350 million was structured for transmission."
+   },
+   "yang_gagal": {
+    "id": "Kesenjangan antara kontrak dan penutupan pembiayaan masih ada (10 GW lawan 6 GW), dan pensiun pembangkit tua baru sekitar seperlima dari 5 GW yang direncanakan.",
+    "en": "A gap remains between contracts and financial close (10 GW versus 6 GW), and only about a fifth of the planned 5 GW retirement is done."
+   },
+   "pelajaran": {
+    "id": "Paling relevan untuk JETP: kelola sebagai daftar proyek dengan penutupan pembiayaan sebagai ukuran, dan pasangkan setiap pensiun atau dedieselisasi dengan pengganti dan jaringannya.",
+    "en": "Most relevant for JETP: run it as a project list measured by financial close, and pair each retirement or diesel replacement with its substitute and grid."
+   },
+   "bisa_ditiru": 4,
+   "sumber": [
+    "b14",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Malaysia",
+    "en": "Malaysia"
+   },
+   "iso2": "MY",
+   "program": {
+    "id": "Lelang LSS dan akses jaringan untuk pembeli korporasi (CRESS)",
+    "en": "LSS auctions and corporate grid access (CRESS)"
+   },
+   "mulai": {
+    "id": "CRESS 2024 sampai 2025; LSS6 Juli 2026",
+    "en": "CRESS 2024 to 2025; LSS6 July 2026"
+   },
+   "hasil": {
+    "id": "LSS6 mewajibkan baterai untuk pertama kali. Sekitar 3 GW surya terdaftar di CRESS per Mei 2026.",
+    "en": "LSS6 requires batteries for the first time. About 3 GW of solar was registered under CRESS by May 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Surya dalam LSS6",
+      "en": "Solar offered in LSS6"
+     },
+     "nilai": 2650,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Baterai dalam LSS6",
+      "en": "Storage offered in LSS6"
+     },
+     "nilai": 1250,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b15"
+    },
+    {
+     "label": {
+      "id": "Perkiraan investasi swasta LSS6 (batas bawah)",
+      "en": "Expected private investment from LSS6 (low end)"
+     },
+     "nilai": 13,
+     "satuan": {
+      "id": "miliar ringgit",
+      "en": "RM billion"
+     },
+     "tahun": 2026,
+     "sumber": "b15"
+    },
+    {
+     "label": {
+      "id": "Harga rata-rata lelang LSS5+",
+      "en": "Average LSS5+ tender price"
+     },
+     "nilai": 15,
+     "satuan": {
+      "id": "sen ringgit per kWh",
+      "en": "sen per kWh"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     7.81
+    ],
+    [
+     2016,
+     7.93
+    ],
+    [
+     2017,
+     7.02
+    ],
+    [
+     2018,
+     7.45
+    ],
+    [
+     2019,
+     7.9
+    ],
+    [
+     2020,
+     8.55
+    ],
+    [
+     2021,
+     8.7
+    ],
+    [
+     2022,
+     9.27
+    ],
+    [
+     2023,
+     9.62
+    ],
+    [
+     2024,
+     10.27
+    ],
+    [
+     2025,
+     10.27
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Lelang berkala dengan kuota untuk perusahaan lokal",
+     "en": "Periodic tenders with a share for local firms"
+    },
+    {
+     "id": "Akses jaringan berbayar bagi pemasok dan pembeli korporasi",
+     "en": "Paid grid access for suppliers and corporate buyers"
+    },
+    {
+     "id": "Syarat kepemilikan lokal 51% untuk surya skala besar",
+     "en": "51% local ownership for large-scale solar"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Membuka pembelian listrik hijau oleh korporasi tanpa membongkar utilitas; harga lelang surya rendah.",
+    "en": "Opened corporate green power purchase without breaking up the utility; low solar tender prices."
+   },
+   "yang_gagal": {
+    "id": "Harga pasokan stabil lewat CRESS diperkirakan 48 sampai 50 sen per kWh, jauh di atas harga lelang sekitar 15 sen. Pemenang LSS6 baru diperkirakan paruh kedua 2027, jadi hasilnya belum terbukti.",
+    "en": "Firm supply under CRESS is estimated at 48 to 50 sen per kWh, far above the 15 sen tender price. LSS6 awards are expected in the second half of 2027, so results are unproven."
+   },
+   "pelajaran": {
+    "id": "Pemanfaatan jaringan bersama dengan tarif akses terbuka bisa dicontoh untuk RUU EBET dan kawasan industri.",
+    "en": "Shared grid use with a published access charge is a model for the new and renewable energy bill and industrial estates."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b15",
+    "b16",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Inggris",
+    "en": "United Kingdom"
+   },
+   "iso2": "GB",
+   "program": {
+    "id": "Green Investment Bank dan Contracts for Difference",
+    "en": "Green Investment Bank and Contracts for Difference"
+   },
+   "mulai": {
+    "id": "GIB 2012; CfD 2014",
+    "en": "GIB 2012; CfD 2014"
+   },
+   "hasil": {
+    "id": "GIB membuka pasar angin lepas pantai lalu dijual pada 2017. CfD masih berjalan; putaran 7 pada Januari 2026 mengontrak 8,4 GW angin lepas pantai.",
+    "en": "GIB opened the offshore wind market and was sold in 2017. CfD continues; round 7 in January 2026 contracted 8.4 GW of offshore wind."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Modal GIB sendiri sampai Maret 2017",
+      "en": "GIB own capital committed to March 2017"
+     },
+     "nilai": 3.4,
+     "satuan": {
+      "id": "miliar pound",
+      "en": "GBP billion"
+     },
+     "tahun": 2017,
+     "sumber": "b18"
+    },
+    {
+     "label": {
+      "id": "Modal swasta yang ikut",
+      "en": "Private capital attracted"
+     },
+     "nilai": 8.6,
+     "satuan": {
+      "id": "miliar pound",
+      "en": "GBP billion"
+     },
+     "tahun": 2017,
+     "sumber": "b18"
+    },
+    {
+     "label": {
+      "id": "Harga kontrak angin lepas pantai tetap dasar, Inggris dan Wales (harga 2024)",
+      "en": "Fixed-bottom offshore wind strike price, England and Wales (2024 prices)"
+     },
+     "nilai": 91.2,
+     "satuan": {
+      "id": "pound per MWh",
+      "en": "GBP per MWh"
+     },
+     "tahun": 2026,
+     "sumber": "b17"
+    },
+    {
+     "label": {
+      "id": "Angin lepas pantai yang didapat di putaran 5",
+      "en": "Offshore wind secured in round 5"
+     },
+     "nilai": 0,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2023,
+     "sumber": "b19"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     30.79
+    ],
+    [
+     2016,
+     35.44
+    ],
+    [
+     2017,
+     40.04
+    ],
+    [
+     2018,
+     43.92
+    ],
+    [
+     2019,
+     46.66
+    ],
+    [
+     2020,
+     47.01
+    ],
+    [
+     2021,
+     48.86
+    ],
+    [
+     2022,
+     52.47
+    ],
+    [
+     2023,
+     55.49
+    ],
+    [
+     2024,
+     60.35
+    ],
+    [
+     2025,
+     64.26
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Bank investasi hijau dengan mandat menarik modal swasta",
+     "en": "A green investment bank mandated to crowd in private capital"
+    },
+    {
+     "id": "Kontrak selisih harga yang menjamin pendapatan per MWh",
+     "en": "Contracts for difference that guarantee revenue per MWh"
+    },
+    {
+     "id": "Lelang berkala dengan anggaran dan harga pagu per teknologi",
+     "en": "Regular auctions with budgets and ceiling prices by technology"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Setiap 1 pound GIB menarik sekitar 2,5 pound swasta pada 100 proyek; CfD menurunkan risiko pendapatan.",
+    "en": "Each GIB pound drew about 2.5 private pounds across 100 projects; CfD cut revenue risk."
+   },
+   "yang_gagal": {
+    "id": "Putaran 5 (2023) tidak mendapat angin lepas pantai sama sekali karena pagu harga tidak mengikuti kenaikan biaya. Auditor negara menilai dampak hijau GIB tidak diberi ukuran yang jelas sebelum dijual.",
+    "en": "Round 5 (2023) secured no offshore wind because the ceiling did not follow rising costs. The national auditor found GIB green impact lacked clear measures before the sale."
+   },
+   "pelajaran": {
+    "id": "Pagu harga lelang harus ditinjau mengikuti bunga dan biaya alat; lembaga hijau butuh ukuran dampak sejak awal.",
+    "en": "Review auction ceilings as interest rates and equipment costs move; a green institution needs impact measures from day one."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b17",
+    "b18",
+    "b19",
+    "b25"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Jerman",
+    "en": "Germany"
+   },
+   "iso2": "DE",
+   "program": {
+    "id": "Bank pembangunan KfW dan undang-undang energi terbarukan (EEG)",
+    "en": "KfW development bank and the Renewable Energy Sources Act (EEG)"
+   },
+   "mulai": {
+    "id": "KfW 1948; EEG 2000",
+    "en": "KfW 1948; EEG 2000"
+   },
+   "hasil": {
+    "id": "Porsi terbarukan dalam konsumsi listrik bruto naik dari 6,3% (2000) ke 55,1% (2025).",
+    "en": "The renewable share of gross electricity consumption rose from 6.3% (2000) to 55.1% (2025)."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Porsi terbarukan dalam konsumsi listrik",
+      "en": "Renewable share of electricity consumption"
+     },
+     "nilai": 55.1,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2025,
+     "sumber": "b23"
+    },
+    {
+     "label": {
+      "id": "Komitmen program Energi Terbarukan Standar KfW",
+      "en": "KfW Renewable Energy Standard commitments"
+     },
+     "nilai": 9.2,
+     "satuan": {
+      "id": "miliar euro",
+      "en": "EUR billion"
+     },
+     "tahun": 2025,
+     "sumber": "b21"
+    },
+    {
+     "label": {
+      "id": "Listrik terbarukan yang dipangkas karena jaringan, triwulan I",
+      "en": "Renewable curtailment for grid reasons, Q1"
+     },
+     "nilai": 2115,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "tahun": 2025,
+     "sumber": "b24"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     97.81
+    ],
+    [
+     2016,
+     104.41
+    ],
+    [
+     2017,
+     112.48
+    ],
+    [
+     2018,
+     118.88
+    ],
+    [
+     2019,
+     125.03
+    ],
+    [
+     2020,
+     131.64
+    ],
+    [
+     2021,
+     139.03
+    ],
+    [
+     2022,
+     142.79
+    ],
+    [
+     2023,
+     160.43
+    ],
+    [
+     2024,
+     179.38
+    ],
+    [
+     2025,
+     199.84
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW kapasitas energi terbarukan terpasang, termasuk hidro (Ember)",
+    "en": "GW installed renewable capacity, hydro included (Ember)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Jaminan pembelian dan tarif lewat EEG, kini target 80% pada 2030",
+     "en": "Purchase and price support under the EEG, now targeting 80% by 2030"
+    },
+    {
+     "id": "Pinjaman KfW yang disalurkan lewat program standar",
+     "en": "KfW loans through standard programmes"
+    },
+    {
+     "id": "Pengelolaan kemacetan jaringan yang angkanya diterbitkan tiap triwulan",
+     "en": "Grid congestion management published quarterly"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Menurut KfW, proyek yang didukungnya mencakup sekitar separuh pembangkit terbarukan yang mulai beroperasi di Jerman pada 2025.",
+    "en": "According to KfW, its supported projects cover about half of renewable plants commissioned in Germany in 2025."
+   },
+   "yang_gagal": {
+    "id": "Jaringan tertinggal: biaya pengelolaan kemacetan naik sekitar 37% pada triwulan I 2025 dibanding setahun sebelumnya.",
+    "en": "The grid lags: congestion management costs rose about 37% year on year in Q1 2025."
+   },
+   "pelajaran": {
+    "id": "Pinjaman standar yang sederhana lewat bank penyalur bisa dipakai untuk PLTS atap, koperasi, dan industri kecil.",
+    "en": "Simple standard loans through on-lending banks could serve rooftop solar, cooperatives and small industry."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b20",
+    "b21",
+    "b22",
+    "b23",
+    "b24",
+    "b25"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Platform negara berbasis daftar proyek",
+    "en": "Project-list country platform"
+   },
+   "isi": {
+    "id": "Satu koordinator memegang daftar proyek, pembiaya, dan hambatan tiap proyek.",
+    "en": "One coordinator holds the list of projects, financiers and blockers."
+   },
+   "bukti_hasil": {
+    "id": "Mesir: US$5 miliar swasta dan lebih dari 10 GW PPA sampai Maret 2026.",
+    "en": "Egypt: US$5 billion private and over 10 GW of PPAs to March 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "JETP Delivery Unit diberi daftar proyek dengan status sampai penutupan pembiayaan dan masuk RUPTL.",
+    "en": "Give the JETP Delivery Unit a project list tracked to financial close and listed in the RUPTL."
+   },
+   "negara": [
+    "eg"
+   ],
+   "sumber": [
+    "b14",
+    "b28"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pelaporan janji, alokasi, dan pencairan per instrumen",
+    "en": "Reporting pledges, allocations and disbursements by instrument"
+   },
+   "isi": {
+    "id": "Laporan triwulan terbuka yang memisahkan hibah, pinjaman lunak, komersial, dan jaminan.",
+    "en": "Open quarterly reports separating grants, concessional loans, commercial money and guarantees."
+   },
+   "bukti_hasil": {
+    "id": "Afrika Selatan: terlihat bahwa komersial baru 4% teralokasi sehingga hambatan bisa ditangani.",
+    "en": "South Africa: the data show commercial money only 4% allocated, so the blocker is visible."
+   },
+   "syarat_di_indonesia": {
+    "id": "JETP Delivery Unit menerbitkan tabel yang sama tiap triwulan. Buletin pertamanya (data 30 Juni 2026) memuat persetujuan US$3,92 miliar, belum pencairan.",
+    "en": "The JETP Delivery Unit publishes the same table quarterly. Its first newsletter (data to 30 June 2026) reports US$3.92 billion approved, not disbursement."
+   },
+   "negara": [
+    "za"
+   ],
+   "sumber": [
+    "b2",
+    "b43"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jaminan kredit untuk transmisi swasta",
+    "en": "Credit guarantee for private transmission"
+   },
+   "isi": {
+    "id": "Kendaraan penjaminan menutup risiko pembayaran sehingga swasta membangun jalur transmisi.",
+    "en": "A guarantee vehicle covers payment risk so private firms build lines."
+   },
+   "bukti_hasil": {
+    "id": "Afrika Selatan sedang membentuk Credit Guarantee Vehicle; hasil proyek belum ada.",
+    "en": "South Africa is setting up a Credit Guarantee Vehicle; no project results yet."
+   },
+   "syarat_di_indonesia": {
+    "id": "Perlu aturan pemanfaatan jaringan bersama dan skema bayar ketersediaan yang dijamin.",
+    "en": "Needs shared grid rules and a guaranteed availability payment."
+   },
+   "negara": [
+    "za"
+   ],
+   "sumber": [
+    "b1",
+    "b2"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lelang berjadwal dengan pembeli terikat",
+    "en": "Scheduled auctions with a committed buyer"
+   },
+   "isi": {
+    "id": "Jadwal lelang diumumkan beberapa tahun ke depan; perjanjian jual listrik disiapkan sebelum pemenang ditetapkan.",
+    "en": "Auction calendar published years ahead; sale agreements prepared before winners are named."
+   },
+   "bukti_hasil": {
+    "id": "Brasil dan Inggris membuktikan lelang menarik modal; India menunjukkan akibat bila pembeli belum terikat (33 GW tanpa PSA).",
+    "en": "Brazil and the UK show auctions draw capital; India shows the cost of an uncommitted buyer (33 GW without PSAs)."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kalender lelang PLN yang mengikuti RUPTL dengan draf PPA baku.",
+    "en": "A PLN auction calendar following the RUPTL, with a standard PPA."
+   },
+   "negara": [
+    "br",
+    "gb",
+    "in"
+   ],
+   "sumber": [
+    "b10",
+    "b17",
+    "b8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lembaga pembiayaan hijau dengan mandat menarik swasta",
+    "en": "Green lender with a crowd-in mandate"
+   },
+   "isi": {
+    "id": "Modal negara dipakai sebagai porsi kecil yang memancing modal lain, dengan rasio pengungkit dan dampak yang dilaporkan.",
+    "en": "Public capital takes a small share to draw in others, with leverage and impact reported."
+   },
+   "bukti_hasil": {
+    "id": "GIB: sekitar 2,5 pound swasta per pound; IREDA: kredit macet bersih 1,29%.",
+    "en": "GIB: about 2.5 private pounds per pound; IREDA: 1.29% net NPA."
+   },
+   "syarat_di_indonesia": {
+    "id": "Danantara atau PT SMI menetapkan target pengungkit, ukuran emisi, dan batas imbal hasil sejak awal.",
+    "en": "Danantara or PT SMI sets leverage targets, emission measures and return limits up front."
+   },
+   "negara": [
+    "gb",
+    "in"
+   ],
+   "sumber": [
+    "b18",
+    "b7",
+    "b29"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lelang penyimpanan dengan bayaran ketersediaan",
+    "en": "Storage auctions with availability payments"
+   },
+   "isi": {
+    "id": "Baterai dibayar tetap per tahun atas daya yang siap, terpisah dari energi.",
+    "en": "Batteries receive a fixed annual payment for available capacity, separate from energy."
+   },
+   "bukti_hasil": {
+    "id": "Brasil Desember 2026: 2,17 GW dengan potongan 53,58% dari pagu. Cile: 2.655 MW baterai beroperasi per Juli 2026.",
+    "en": "Brazil December 2026: 2.17 GW at 53.58% below ceiling. Chile: 2,655 MW of batteries operating in July 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Tarif jasa penyimpanan dan jasa sistem di aturan kelistrikan.",
+    "en": "A tariff for storage and system services in power regulation."
+   },
+   "negara": [
+    "br",
+    "cl"
+   ],
+   "sumber": [
+    "b11",
+    "b31"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Mewajibkan baterai dalam lelang surya",
+    "en": "Requiring storage in solar tenders"
+   },
+   "isi": {
+    "id": "Tender surya sekaligus baterai agar daya bisa digeser ke malam.",
+    "en": "Solar tenders bundled with batteries so power can shift to the evening."
+   },
+   "bukti_hasil": {
+    "id": "Malaysia LSS6: 2.500 MW surya hibrida dengan 1.250 MW baterai; pemenang belum diumumkan. Cile memangkas 6.084 GWh pada 2025 sebelum baterai cukup.",
+    "en": "Malaysia LSS6: 2,500 MW of hybrid solar with 1,250 MW of storage; no winners yet. Chile curtailed 6,084 GWh in 2025 before storage caught up."
+   },
+   "syarat_di_indonesia": {
+    "id": "Terapkan pada PLTS 100 GWp dan dedieselisasi.",
+    "en": "Apply to the 100 GWp solar programme and diesel replacement."
+   },
+   "negara": [
+    "my",
+    "cl"
+   ],
+   "sumber": [
+    "b15",
+    "b31"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Menekan biaya modal lewat penurunan risiko",
+    "en": "Lowering the cost of capital by cutting risk"
+   },
+   "isi": {
+    "id": "Risiko pembeli, izin, lahan, dan kurs dikurangi lebih dulu sebelum meminta bunga murah.",
+    "en": "Reduce offtaker, permit, land and currency risk before asking for cheap money."
+   },
+   "bukti_hasil": {
+    "id": "IEA: biaya modal surya di negara berkembang lebih dari dua kali negara maju. Median Indonesia 9,4% (nominal, setelah pajak, rupiah, 2024) lawan 5,0 sampai 6,5% di negara maju.",
+    "en": "IEA: solar cost of capital in emerging economies is more than twice that of advanced ones. Indonesia median 9.4% (nominal, post-tax, local currency, 2024) against 5.0 to 6.5%."
+   },
+   "syarat_di_indonesia": {
+    "id": "Draf PPA yang bankable, kepastian penugasan lahan, dan lindung nilai kurs.",
+    "en": "A bankable PPA, secured land and currency hedging."
+   },
+   "negara": [
+    "id"
+   ],
+   "sumber": [
+    "b26",
+    "b27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pinjaman standar lewat bank penyalur",
+    "en": "Standard loans through on-lending banks"
+   },
+   "isi": {
+    "id": "Produk pinjaman seragam untuk proyek kecil yang disalurkan bank komersial.",
+    "en": "A uniform loan product for small projects delivered by commercial banks."
+   },
+   "bukti_hasil": {
+    "id": "KfW: EUR 9,2 miliar komitmen program standar energi terbarukan pada 2025.",
+    "en": "KfW: EUR 9.2 billion committed under its standard renewable programme in 2025."
+   },
+   "syarat_di_indonesia": {
+    "id": "Lembaga penyalur, standar teknis PLTS atap dan koperasi, serta subsidi bunga terbatas.",
+    "en": "An on-lender, technical standards for rooftop and cooperative solar, and limited interest support."
+   },
+   "negara": [
+    "de"
+   ],
+   "sumber": [
+    "b21"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Sel surya n-type dan tandem perovskit-silikon",
+    "en": "n-type and perovskite-silicon tandem solar"
+   },
+   "isi": {
+    "id": "Modul silikon n-type mendominasi; tandem menumpuk perovskit di atas silikon.",
+    "en": "n-type silicon dominates; tandems stack perovskite on silicon."
+   },
+   "terbaik": {
+    "id": "Modul silikon komersial rata-rata tertimbang 23,3%, tertinggi 25,5%; sel tandem rekor laboratorium 35,2%.",
+    "en": "Commercial silicon modules weighted average 23.3%, best 25.5%; tandem lab cell record 35.2%."
+   },
+   "lazim_indonesia": {
+    "id": "Pabrik dan proyek memakai modul silikon; angka efisiensi rata-rata Indonesia tidak ditemukan.",
+    "en": "Projects use silicon modules; no national average efficiency found."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "IRENA: LCOE surya skala utilitas rata-rata global US$44/MWh (2025).",
+    "en": "IRENA: global average utility solar LCOE US$44/MWh (2025)."
+   },
+   "kapan_masuk": {
+    "id": "Silikon n-type sekarang; tandem belum ada bukti komersial yang dibaca.",
+    "en": "n-type silicon now; no commercial evidence for tandems was read."
+   },
+   "sumber": [
+    "b34",
+    "b32"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Surya plus baterai dengan pasokan stabil",
+    "en": "Firm solar-plus-storage"
+   },
+   "isi": {
+    "id": "PLTS dan baterai empat jam dirancang untuk memenuhi profil beban.",
+    "en": "Solar and four-hour batteries designed to meet a load profile."
+   },
+   "terbaik": {
+    "id": "LCOE pasokan stabil di bawah US$85/MWh pada keandalan 95% di lokasi bagus; biaya pasang baterai empat jam sekitar US$140/kWh (2025).",
+    "en": "Firm LCOE below US$85/MWh at 95% reliability at good sites; installed four-hour battery cost about US$140/kWh (2025)."
+   },
+   "lazim_indonesia": {
+    "id": "Dedieselisasi di Sulawesi Tengah: 60 MWp PLTS dan 200 MWh baterai di 10 lokasi, sekitar Rp3,3 triliun.",
+    "en": "Central Sulawesi diesel replacement: 60 MWp solar and 200 MWh storage at 10 sites, about Rp3.3 trillion."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Baterai terpasang sekitar US$140/kWh (global, 2025)",
+    "en": "Installed battery about US$140/kWh (global, 2025)"
+   },
+   "kapan_masuk": {
+    "id": "Sekarang untuk daerah berdiesel; 2027 sampai 2030 untuk sistem besar.",
+    "en": "Now for diesel areas; 2027 to 2030 for large grids."
+   },
+   "sumber": [
+    "b32",
+    "b39"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kimia baterai LFP dan natrium-ion",
+    "en": "LFP and sodium-ion chemistries"
+   },
+   "isi": {
+    "id": "LFP jadi pilihan penyimpanan jaringan; natrium-ion mulai komersial.",
+    "en": "LFP is the grid storage choice; sodium-ion is turning commercial."
+   },
+   "terbaik": {
+    "id": "Rak baterai stasioner US$89/kWh (naik 23% pada 2026); sel natrium-ion di Tiongkok US$80/kWh.",
+    "en": "Stationary racks US$89/kWh (up 23% in 2026); sodium-ion cells in China US$80/kWh."
+   },
+   "lazim_indonesia": {
+    "id": "Harga rak di Indonesia tidak ditemukan.",
+    "en": "No Indonesian rack price found."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "Paket LFP US$88/kWh, sel US$58/kWh (2026)",
+    "en": "LFP pack US$88/kWh, cell US$58/kWh (2026)"
+   },
+   "kapan_masuk": {
+    "id": "LFP sekarang; natrium-ion dipantau 2027 sampai 2028.",
+    "en": "LFP now; watch sodium-ion in 2027 to 2028."
+   },
+   "sumber": [
+    "b33"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Inverter pembentuk jaringan",
+    "en": "Grid-forming inverters"
+   },
+   "isi": {
+    "id": "Inverter baterai menjaga tegangan dan frekuensi tanpa bergantung pada generator putar.",
+    "en": "Battery inverters hold voltage and frequency without relying on spinning generators."
+   },
+   "terbaik": {
+    "id": "Australia Barat pada 2026 mengusulkan syarat grid-forming bagi penyimpanan baru di wilayah jaringan lemah.",
+    "en": "Western Australia proposed in 2026 to require grid-forming for new storage in weak grid areas."
+   },
+   "lazim_indonesia": {
+    "id": "Tidak ditemukan syarat serupa di aturan jaringan Indonesia.",
+    "en": "No similar requirement found in Indonesian grid rules."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Masukkan ke syarat lelang baterai dan sistem pulau sejak 2027.",
+    "en": "Put it into battery tender and island system requirements from 2027."
+   },
+   "sumber": [
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "PLTS terapung",
+    "en": "Floating solar"
+   },
+   "isi": {
+    "id": "Panel di waduk PLTA memakai jaringan yang sudah ada dan tidak butuh lahan darat.",
+    "en": "Panels on hydro reservoirs use the existing grid and no land."
+   },
+   "terbaik": {
+    "id": "Cirata 192 MWp, sekitar 245 GWh per tahun.",
+    "en": "Cirata 192 MWp, about 245 GWh a year."
+   },
+   "lazim_indonesia": {
+    "id": "Sudah beroperasi sejak November 2023.",
+    "en": "Operating since November 2023."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang.",
+    "en": "Now."
+   },
+   "sumber": [
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penyimpanan air dipompa",
+    "en": "Pumped storage hydro"
+   },
+   "isi": {
+    "id": "Penyimpanan jam-jaman skala gigawatt sekaligus memberi inersia.",
+    "en": "Gigawatt-scale multi-hour storage that also gives inertia."
+   },
+   "terbaik": {
+    "id": "Vietnam membiayai Bac Ai 1.200 MW lewat JETP.",
+    "en": "Viet Nam is financing the 1,200 MW Bac Ai plant through JETP."
+   },
+   "lazim_indonesia": {
+    "id": "Upper Cisokan 1.040 MW ditargetkan beroperasi 2030; RUPTL 2025 sampai 2034 mencantumkan proyek sekitar 4,2 GW.",
+    "en": "Upper Cisokan 1,040 MW targets 2030; the 2025 to 2034 RUPTL holds about 4.2 GW."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "2030",
+    "en": "2030"
+   },
+   "sumber": [
+    "b37",
+    "b5",
+    "b40"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Panas bumi rekayasa (EGS)",
+    "en": "Enhanced geothermal systems"
+   },
+   "isi": {
+    "id": "Pengeboran horizontal dan stimulasi membuka panas batuan yang tidak punya reservoir alami.",
+    "en": "Horizontal drilling and stimulation tap hot rock without natural reservoirs."
+   },
+   "terbaik": {
+    "id": "Cape Station, Utah: blok 33 MW komersial September 2026; biaya pasang sekitar US$7.000/kW, target delapan unit berikut US$5.500/kW.",
+    "en": "Cape Station, Utah: first 33 MW block commercial in September 2026; installed cost about US$7,000/kW, next eight units targeted at US$5,500/kW."
+   },
+   "lazim_indonesia": {
+    "id": "Panas bumi konvensional; RUPTL menambah 5,2 GW.",
+    "en": "Conventional geothermal; the RUPTL adds 5.2 GW."
+   },
+   "kesiapan_trl": 7,
+   "biaya": {
+    "id": "US$7.000/kW blok awal",
+    "en": "US$7,000/kW for first blocks"
+   },
+   "kapan_masuk": {
+    "id": "Uji di Indonesia paling cepat setelah 2030 (perkiraan penulis, bukan target resmi).",
+    "en": "Pilots in Indonesia after 2030 at the earliest (author estimate, not an official target)."
+   },
+   "sumber": [
+    "b35",
+    "b40"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Angin darat dan lepas pantai berbiaya rendah",
+    "en": "Low-cost onshore and offshore wind"
+   },
+   "isi": {
+    "id": "Turbin lebih besar menurunkan biaya per MWh.",
+    "en": "Larger turbines lower cost per MWh."
+   },
+   "terbaik": {
+    "id": "LCOE global 2025: darat US$33/MWh, lepas pantai US$78/MWh.",
+    "en": "2025 global LCOE: onshore US$33/MWh, offshore US$78/MWh."
+   },
+   "lazim_indonesia": {
+    "id": "RUPTL menambah 7,2 GW angin sampai 2034.",
+    "en": "The RUPTL adds 7.2 GW of wind to 2034."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "LCOE US$33/MWh darat (global)",
+    "en": "US$33/MWh onshore LCOE (global)"
+   },
+   "kapan_masuk": {
+    "id": "2028 sampai 2034",
+    "en": "2028 to 2034"
+   },
+   "sumber": [
+    "b32",
+    "b40"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perluasan dan digitalisasi transmisi",
+    "en": "Transmission expansion and digital grids"
+   },
+   "isi": {
+    "id": "Jalur baru, antarpulau, dan kendali digital agar pembangkit variabel terserap.",
+    "en": "New lines, interconnectors and digital control to absorb variable output."
+   },
+   "terbaik": {
+    "id": "IEA: sedikitnya 3.000 GW proyek terbarukan antre sambungan (2023).",
+    "en": "IEA: at least 3,000 GW of renewable projects waiting for grid connection (2023)."
+   },
+   "lazim_indonesia": {
+    "id": "RUPTL: hampir 48.000 kms transmisi dan 108.000 MVA gardu induk.",
+    "en": "RUPTL: almost 48,000 circuit-km of transmission and 108,000 MVA of substations."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang sampai 2034",
+    "en": "Now to 2034"
+   },
+   "sumber": [
+    "b42",
+    "b40"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Amonia dan hidrogen hijau lewat lelang pembelian",
+    "en": "Green ammonia and hydrogen through offtake auctions"
+   },
+   "isi": {
+    "id": "Pembeli pupuk dikumpulkan dan dilelang dengan kontrak 10 tahun.",
+    "en": "Fertiliser buyers are pooled and auctioned on 10-year contracts."
+   },
+   "terbaik": {
+    "id": "Lelang pertama India: 55,75 rupee per kg, sekitar US$641 per ton (2025).",
+    "en": "India's first auction: INR 55.75 per kg, about US$641 per tonne (2025)."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada lelang serupa yang ditemukan.",
+    "en": "No similar auction found."
+   },
+   "kesiapan_trl": 7,
+   "biaya": {
+    "id": "US$641 per ton amonia (India, 2025)",
+    "en": "US$641 per tonne ammonia (India, 2025)"
+   },
+   "kapan_masuk": {
+    "id": "Kajian 2027 sampai 2028; komersial setelah 2030 (perkiraan penulis).",
+    "en": "Study in 2027 to 2028; commercial after 2030 (author estimate)."
+   },
+   "sumber": [
+    "b41"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Target dan hasil COP31 di peta jalan: COP31 Antalya (9 sampai 22 November 2026) berakhir tanpa keputusan payung. Keputusan resmi soal dorongan pinjaman murah atau biaya modal tidak ditemukan; halaman UNFCCC tidak terbaca (laman berisi penolakan otomatis), jadi hanya dipakai liputan medianya. Frasa itu jangan disebut sebagai hasil COP31. Biaya modal tinggi sendiri didukung IEA.",
+   "en": "Roadmap COP31 claim: COP31 ended without a cover decision. No official decision on cheap lending or cost of capital was found; the UNFCCC page could not be read, so only press coverage is used. Do not present it as a COP31 outcome. High cost of capital itself is supported by the IEA."
+  },
+  {
+   "id": "Jumlah cair JETP Indonesia tidak ditemukan. Yang resmi terbaru: persetujuan US$3,92 miliar per 30 Juni 2026. Menko Perekonomian menyebut realisasi sekitar US$3,4 miliar dan komitmen US$21,8 miliar per Januari 2026, berbeda dari US$21,4 miliar di laman JETP.",
+   "en": "No JETP Indonesia disbursement figure was found. The latest official one is US$3.92 billion approved as of 30 June 2026. The Coordinating Minister cited about US$3.4 billion realised and a US$21.8 billion pledge as of January 2026, against US$21.4 billion on the JETP site."
+  },
+  {
+   "id": "Nilai investasi energi terbarukan Danantara yang sudah direalisasikan tidak ditemukan; yang ada target tender 15 sampai 16 proyek PSEL dan tiga proyek dalam konstruksi per 26 Oktober 2026. Laporan resmi Danantara tidak dibuka.",
+   "en": "No realised Danantara renewable investment figure was found; only the target of 15 to 16 waste-to-energy tenders and three projects under construction as of 26 October 2026. No official Danantara report was opened."
+  },
+  {
+   "id": "Jumlah cair (bukan alokasi) JETP Afrika Selatan yang resmi dan terbaru tidak ditemukan.",
+   "en": "No official, current disbursed (not allocated) figure for South Africa's JETP was found."
+  },
+  {
+   "id": "Angka alokasi Afrika Selatan memakai dasar berbeda: US$5,8 miliar dari US$13,92 miliar (31 Des 2025) dan US$7,36 miliar disebut 51% dari US$14,3 miliar (7 Des 2026; janji US$14,3 miliar hanya disebut di laman yang sama).",
+   "en": "South African allocation bases differ: US$5.8 billion of US$13.92 billion (31 Dec 2025) and US$7.36 billion, 51% of US$14.3 billion (7 Dec 2026)."
+  },
+  {
+   "id": "Vietnam: sumber resmi JETP 2026 tidak dibuka; angka proyek berbeda (48 proyek US$722 juta menurut UNDP; 50 proyek hampir US$800 juta menurut sumber lain). Penyelesaian sengketa tarif 173 proyek setelah April 2026 tidak diketahui.",
+   "en": "Viet Nam: no official 2026 JETP source was opened; project counts differ between sources. Resolution of the 173-project tariff dispute after April 2026 is unknown."
+  },
+  {
+   "id": "NaBFID: persetujuan dan pencairan khusus energi terbarukan per tahun tidak terbaca dari presentasi; hanya porsi 24%.",
+   "en": "NaBFID: annual renewable sanctions and disbursements could not be read; only the 24% share."
+  },
+  {
+   "id": "Total pembiayaan energi terbarukan BNDES terbaru tidak diambil dari sumber yang dibuka. Hasil gabungan dua putaran lelang baterai Brasil (sekitar 3 GW) tidak dibuka karena situs menolak.",
+   "en": "No current BNDES renewable lending total from an opened source. The combined two-round Brazilian battery result (about 3 GW) was not opened because the site refused."
+  },
+  {
+   "id": "Cile tidak dimasukkan sebagai pembanding tersendiri karena batas 8 negara; dipakai di praktik penyimpanan. Morocco dan negara lain di luar daftar awal tidak diperiksa.",
+   "en": "Chile is not a separate comparator because of the 8-country cap; it appears under storage practice. Countries outside the initial list were not checked."
+  },
+  {
+   "id": "Deret yang dipakai adalah kapasitas terbarukan dari Ember, bukan kadar pembiayaan. Vietnam dan Malaysia: 2025 kosong atau sama dengan 2024, periksa ulang sebelum ditampilkan.",
+   "en": "Series are Ember renewable capacity, not finance. Viet Nam and Malaysia: 2025 is missing or flat, recheck before display."
+  },
+  {
+   "id": "Biaya per kW PLTS terapung, air dipompa, inverter pembentuk jaringan, dan transmisi di Indonesia tidak ditemukan.",
+   "en": "No Indonesian per-kW cost for floating solar, pumped storage, grid-forming inverters or transmission was found."
+  },
+  {
+   "id": "Agenda METI 2027 (daftar proyek layak investasi) dan 2028 (forum pendanaan energi terbarukan bersama Dewan Pengawas) berasal dari dokumen peta jalan; peran asosiasi dan peta jalan rinci tidak termasuk bentuk berkas ini. Usulan: daftar proyek 2027 memakai ukuran penutupan pembiayaan seperti Mesir.",
+   "en": "The METI 2027 and 2028 agenda comes from the roadmap; association role and detailed roadmap are outside this file's shape. Suggestion: measure the 2027 project list by financial close, as Egypt does."
+  }
+ ],
+ "sumber": {
+  "b1": {
+   "judul": "South Africa's energy transition gains momentum with US$7.36 billion allocation",
+   "penerbit": "GOV.UK, British High Commission Pretoria",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation"
+  },
+  "b2": {
+   "judul": "JET Implementation Plan, Quarterly Progress Report 31 December 2025",
+   "penerbit": "JET Project Management Unit",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www-idc-co-za.b-cdn.net/wp-content/uploads/2026/05/JET-IP-PMU-Report.pdf"
+  },
+  "b3": {
+   "judul": "No new wind projects despite need for more power (REIPPPP Bid Window 6)",
+   "penerbit": "Electricity+Control (Crown Publications)",
+   "tahun": 2023,
+   "tanggal": "2023-01-12",
+   "url": "https://www.crown.co.za/latest-news/electricity-control-latest-news/23390-no-new-wind-projects-despite-need-for-more-power"
+  },
+  "b4": {
+   "judul": "Bankability remains hurdle for Vietnam's JETP projects",
+   "penerbit": "Vietnam Investment Review",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://vir.com.vn/bankability-remains-hurdle-for-vietnams-jetp-projects-161808.html"
+  },
+  "b5": {
+   "judul": "Viet Nam's Energy Transition at a Crossroads",
+   "penerbit": "The Vietnamese Magazine",
+   "tahun": 2026,
+   "tanggal": "2026-11-29",
+   "url": "https://thevietnamese.org/2026/11/viet-nams-energy-transition-at-a-crossroads-15-5-billion-pledged-but-justice-remains-underfunded/"
+  },
+  "b6": {
+   "judul": "Vietnam's EVN proposes retroactive tariff cuts for renewable projects",
+   "penerbit": "SolarQuarter",
+   "tahun": 2026,
+   "tanggal": "2026-04-17",
+   "url": "https://solarquarter.com/2026/04/17/vietnams-evn-proposes-retroactive-tariff-cuts-for-renewable-projects-amid-13-billion-dispute/"
+  },
+  "b7": {
+   "judul": "IREDA Annual Report 2025-26",
+   "penerbit": "Indian Renewable Energy Development Agency",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.ireda.in/IredaWebPortal/documents/investors/annual-reports/ar-2025-26.pdf"
+  },
+  "b8": {
+   "judul": "33,146 MW of awarded renewable capacity still without power sale agreements",
+   "penerbit": "BioEnergy Times (jawaban tertulis pemerintah India di Rajya Sabha)",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://bioenergytimes.com/33146-mw-of-awarded-renewable-capacity-still-without-power-sale-agreements-centre/"
+  },
+  "b9": {
+   "judul": "Investor Presentation, 31 March 2026",
+   "penerbit": "National Bank for Financing Infrastructure and Development (NaBFID)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://nabfid.org/uploads/files/InvestorPresentation_06052026.pdf"
+  },
+  "b10": {
+   "judul": "Brazil 2025 Energy Policy Review",
+   "penerbit": "International Energy Agency",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.iea.org/files/278a4cdf-c8e0-40a3-a738-66604f878498/Brazil2025-EnergyPolicyReview.pdf"
+  },
+  "b11": {
+   "judul": "First auction of winning batteries in Brazil",
+   "penerbit": "Canal Solar",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://canalsolar.com.br/en/first-auction-of-winning-batteries-in-Brazil/"
+  },
+  "b12": {
+   "judul": "Brazil solar curtailment 2026",
+   "penerbit": "Reslink Energy",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.reslink.org/blogs/brazil-solar-curtailment-2026-what-epcs-must-know/"
+  },
+  "b13": {
+   "judul": "Brazil's battery push won't solve its excess renewables problem",
+   "penerbit": "Energy Connects (Bloomberg)",
+   "tahun": 2026,
+   "tanggal": "2026-12-02",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/brazil-s-battery-push-won-t-solve-its-excess-renewables-problem/"
+  },
+  "b14": {
+   "judul": "Accelerating decarbonisation in Egypt (NWFE energy pillar)",
+   "penerbit": "European Bank for Reconstruction and Development",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.ebrd.com/home/what-we-do/impact-management/impact-case-studies/accelerating-decarbonisation-in-egypt.html"
+  },
+  "b15": {
+   "judul": "Malaysia launches LSS6 with 2.5 GW solar and 1.25 GW BESS",
+   "penerbit": "SolarQuarter",
+   "tahun": 2026,
+   "tanggal": "2026-07-17",
+   "url": "https://solarquarter.com/2026/07/17/malaysia-launches-lss6-with-2-5-gw-solar-and-1-25-gw-bess-capacity/"
+  },
+  "b16": {
+   "judul": "Malaysia solar and renewable power: key facts",
+   "penerbit": "KIRA Research",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://kiraresearch.com/en/markets/malaysia/renewable-energy-utilities--solar-and-renewable-power"
+  },
+  "b17": {
+   "judul": "Contracts for Difference Allocation Round 7 results",
+   "penerbit": "Department for Energy Security and Net Zero",
+   "tahun": 2026,
+   "tanggal": "2026-01-14",
+   "url": "https://assets.publishing.service.gov.uk/media/6966861de8c04eb2919f773a/contracts-for-difference-allocation-round-7-results-.pdf"
+  },
+  "b18": {
+   "judul": "The Green Investment Bank",
+   "penerbit": "National Audit Office",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://www.nao.org.uk/reports/the-green-investment-bank/"
+  },
+  "b19": {
+   "judul": "Allocation Round 6 and the UK's energy security goals",
+   "penerbit": "Energy UK",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.energy-uk.org.uk/publications/energy-uk-explains-allocation-round-6-and-the-uks-energy-security-goals/"
+  },
+  "b20": {
+   "judul": "KfW in 2025: strong promotional year and stable profitability",
+   "penerbit": "KfW",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_886400.html"
+  },
+  "b21": {
+   "judul": "Domestic promotion in financial year 2025",
+   "penerbit": "KfW",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.kfw.de/About-KfW/Reporting-Portal/Berichterstattung-2025_EN/Inl%C3%A4ndische-F%C3%B6rderung/"
+  },
+  "b22": {
+   "judul": "KfW Impact Insights Financial Year 2025",
+   "penerbit": "KfW",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.kfw.de/nachhaltigkeit/Dokumente/KEa4/KfW_Impact-Insights-FY-2025.pdf"
+  },
+  "b23": {
+   "judul": "Indicator: share of renewables in gross electricity consumption",
+   "penerbit": "Umweltbundesamt",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.umweltbundesamt.de/en/indicator-share-of-renewables-in-gross-electricity"
+  },
+  "b24": {
+   "judul": "Redispatch Q1 2025",
+   "penerbit": "SMARD, Bundesnetzagentur",
+   "tahun": 2025,
+   "tanggal": "2025-07-28",
+   "url": "https://www.smard.de/page/home/topic-article/444/217642/uneinheitliche-entwicklungen"
+  },
+  "b25": {
+   "judul": "Yearly Electricity Data (unduhan CSV global)",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv"
+  },
+  "b26": {
+   "judul": "High cost of capital and limited project pipeline hinder clean energy investment in Southeast Asia",
+   "penerbit": "International Energy Agency",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.iea.org/commentaries/high-cost-of-capital-and-limited-project-pipeline-hinder-clean-energy-investment-in-southeast-asia"
+  },
+  "b27": {
+   "judul": "Reducing the Cost of Capital, executive summary",
+   "penerbit": "International Energy Agency",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.iea.org/reports/reducing-the-cost-of-capital/executive-summary"
+  },
+  "b28": {
+   "judul": "Menko Airlangga sebut realisasi pendanaan JETP capai US$3,4 miliar",
+   "penerbit": "Merdeka.com",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://www.merdeka.com/uang/read/8078535/menko-airlangga-sebut-realisasi-pendanaan-jetp-capai-usd34-miliar"
+  },
+  "b29": {
+   "judul": "Danantara rampungkan tender 16 proyek PSEL hingga akhir 2026",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-10-26",
+   "url": "https://investortrust.id/esg/120507/kejar-target-danantara-rampungkan-tender-16-proyek-psel-hingga-akhir-2026"
+  },
+  "b30": {
+   "judul": "Cop31 ends in deadlock, but side deals on energy and finance move ahead",
+   "penerbit": "Green Central Banking",
+   "tahun": 2026,
+   "tanggal": "2026-11-25",
+   "url": "https://greencentralbanking.com/2026/11/25/cop-31-deadlock-side-deals-energy-finance-announced/"
+  },
+  "b31": {
+   "judul": "Chile: vertimiento de energia renovable marca nuevo record enero-julio",
+   "penerbit": "El Desarrollo (data ACERA dan Coordinador Electrico Nacional)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://eldesarrollo.cl/actualidad/vertimiento-de-energia-renovable-marca-nuevo-record-para-el-periodo-ener-ee6bc6d3"
+  },
+  "b32": {
+   "judul": "Renewable power generation costs in 2025: executive summary",
+   "penerbit": "IRENA",
+   "tahun": 2026,
+   "tanggal": "2026-07",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf"
+  },
+  "b33": {
+   "judul": "BNEF survey reveals global battery pack price rises in 2026",
+   "penerbit": "Mining.com.au",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://mining.com.au/bnef-survey-reveals-global-battery-pack-price-rises-in-2026/"
+  },
+  "b34": {
+   "judul": "Photovoltaics Report",
+   "penerbit": "Fraunhofer ISE",
+   "tahun": 2026,
+   "tanggal": "2026-07-14",
+   "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
+  },
+  "b35": {
+   "judul": "Fervo's Cape Station starts commercial operations",
+   "penerbit": "POWER Magazine",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/"
+  },
+  "b36": {
+   "judul": "PSSR standards review consultation paper, 20 August 2026",
+   "penerbit": "Pemerintah Australia Barat",
+   "tahun": 2026,
+   "tanggal": "2026-08-20",
+   "url": "https://www.wa.gov.au/system/files/2026-08/pssr-standards-review-consultation-paper-20-august-2026.pdf"
+  },
+  "b37": {
+   "judul": "PLN studies 1 GW seawater pumped storage project despite rising BESS competition",
+   "penerbit": "Petromindo",
+   "tahun": 2026,
+   "tanggal": "2026-08",
+   "url": "https://www.petromindo.com/news/article/pln-studies-1-gw-seawater-pumped-storage-project-despite-rising-bess-competition"
+  },
+  "b38": {
+   "judul": "Presiden RI resmikan PLTS terapung terbesar di Asia Tenggara",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2023,
+   "tanggal": "2023-11-09",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/presiden-ri-resmikan-plts-terapung-terbesar-di-asia-tenggara"
+  },
+  "b39": {
+   "judul": "Investasi Rp3,3 triliun, PLTS berbasis baterai dikembangkan di 10 lokasi terisolasi",
+   "penerbit": "Okezone",
+   "tahun": 2026,
+   "tanggal": "2026-09-22",
+   "url": "https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi"
+  },
+  "b40": {
+   "judul": "Menteri ESDM umumkan RUPTL PLN 2025-2034",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru"
+  },
+  "b41": {
+   "judul": "ACME: $641 per ton for renewable ammonia in India",
+   "penerbit": "Ammonia Energy Association",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://ammoniaenergy.org/articles/acme-641-per-ton-for-renewable-ammonia-in-india"
+  },
+  "b42": {
+   "judul": "Electricity Grids and Secure Energy Transitions, executive summary",
+   "penerbit": "International Energy Agency",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions/executive-summary"
+  },
+  "b43": {
+   "judul": "JDU Newsletter First Edition (data per 30 June 2026)",
+   "penerbit": "JETP Delivery Unit",
+   "tahun": 2026,
+   "tanggal": "2026-09-08",
+   "url": "https://jetpindonesia.id/storage/jdu_2026/jdu-newsletter-first-ed.pdf"
+  }
+ }
+}

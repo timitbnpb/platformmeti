@@ -1,0 +1,24 @@
+{
+ "berkas": "karbon_proyek.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "vcs_3297",
+   "isi": {
+    "tanggal_registrasi": "2023-06-22",
+    "periode_kredit": {
+     "mulai": "2021-01-01",
+     "akhir": "2027-12-31"
+    }
+   },
+   "sumber": {
+    "tanggal_registrasi": "https://registry.verra.org/app/projectDetail/VCS/3297",
+    "periode_kredit": "https://registry.verra.org/app/projectDetail/VCS/3297"
+   },
+   "ganti": [
+    "tanggal_registrasi",
+    "periode_kredit"
+   ]
+  }
+ ]
+}

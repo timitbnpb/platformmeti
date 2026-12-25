@@ -1,0 +1,498 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "sk_sdg_one",
+   "isi": {
+    "tahun": 2018,
+    "pelaksana": [
+     "PT Sarana Multi Infrastruktur (Persero)"
+    ]
+   },
+   "sumber": {
+    "tahun": "https://www.ptsmi.co.id/sdg-indonesia-one",
+    "pelaksana": "https://www.ptsmi.co.id/sdg-indonesia-one"
+   }
+  },
+  {
+   "id": "sk_ins_bea_masuk_pembangkit",
+   "isi": {
+    "tahun": 2015
+   },
+   "sumber": {
+    "tahun": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015"
+   }
+  },
+  {
+   "id": "pd_aiib_affordable-and-sustainable-energy-transition-program-subprogram-2",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Koordinator Bidang Perekonomian"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://www.aiib.org/en/projects/details/2026/proposed/indonesia-affordable-and-sustainable-energy-transition-program-subprogram-2.html"
+   }
+  },
+  {
+   "id": "pd_gs_229",
+   "isi": {
+    "prov": [
+     "Bali"
+    ]
+   },
+   "sumber": {
+    "prov": "https://public-api.goldstandard.org/projects?query=GS1374"
+   }
+  },
+  {
+   "id": "pd_jetp_33",
+   "isi": {
+    "pelaksana": [
+     "PT Supreme Energy Muara Laboh"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://www.adb.org/id/news/adb-supports-indonesia-green-energy-transition-geothermal-expansion-project"
+   }
+  },
+  {
+   "id": "pd_wb_P003825",
+   "isi": {
+    "prov": [
+     "Jawa Barat",
+     "Sumatera Utara",
+     "Sulawesi Selatan"
+    ],
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "prov": "https://search.worldbank.org/api/v2/projects?format=json&fl=*&id=P003825",
+    "pelaksana": "http://documents.worldbank.org/curated/en/661941468285347041/text/multi-page.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P003975",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://documents.worldbank.org/curated/en/936981623681524713/text/Announcement-of-Indonesia-Power-Transmission-Project-on-June-20-1991.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P042882",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://documents.worldbank.org/curated/en/386771468771708229/text/multi0page.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P155047",
+   "isi": {
+    "tahun": 2017
+   },
+   "sumber": {
+    "tahun": "https://search.worldbank.org/api/v3/wds?format=json&proid=P155047&rows=200&fl=display_title,docty,docdt,txturl"
+   }
+  },
+  {
+   "id": "pi_CA_3_D001628003",
+   "isi": {
+    "pelaksana": [
+     "IBRD Trust Funds - World Bank"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://w05.international.gc.ca/projectbrowser-banqueprojets/iita-iati/dfatd-maecd_activit_status_2.xml",
+    "jenis": "https://w05.international.gc.ca/projectbrowser-banqueprojets/iita-iati/dfatd-maecd_activit_status_2.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_201468040",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_201570290",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_202268464",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_202521250",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Koordinator Bidang Perekonomian"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_GB_1_204867_403",
+   "isi": {
+    "pelaksana": [
+     "International Bank for Reconstruction and Development (IBRD)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-15.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_400399_407",
+   "isi": {
+    "pelaksana": [
+     "UNOPS"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-20.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_26_ISPF_IUK_2BC54TT_QEVK3CS_WRJTFGQ",
+   "isi": {
+    "pelaksana": [
+     "Terra Power Ltd"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+Innovate+UK+International+Science+Partnerships+Fund+Activity+File.xml",
+    "jenis": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+Innovate+UK+International+Science+Partnerships+Fund+Activity+File.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PF_INJ_REP_922",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "http://iati.fcdo.gov.uk/iati_files/converted_files/prosperity-fund-oda-data.xml"
+   }
+  },
+  {
+   "id": "pi_KR_GOV_120_1450000_2023_019",
+   "isi": {
+    "jenis": "hibah",
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-120.xml",
+    "prov": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-120.xml"
+   }
+  },
+  {
+   "id": "pi_NL_1_PPR_25280",
+   "isi": {
+    "pelaksana": [
+     "Universiteit Twente"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20122013.xml",
+    "jenis": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20122013.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF24ID2O",
+   "isi": {
+    "pelaksana": [
+     "Hura Capital"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF25ID3O",
+   "isi": {
+    "pelaksana": [
+     "ECADIN (Energy Academy Indonesia)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_ENDEV42010",
+   "isi": {
+    "pelaksana": [
+     "Edburgh Consultants B.V."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NO_BRC_971277882_INS_25_0011",
+   "isi": {
+    "pelaksana": [
+     "Tinfos AS"
+    ],
+    "jenis": "hibah",
+    "prov": [
+     "Banten"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://www.norad.no/contentassets/a306dd584ade42779f4bc0122acb1cd0/norway_activity_file_june_2026.xml",
+    "jenis": "https://www.norad.no/contentassets/a306dd584ade42779f4bc0122acb1cd0/norway_activity_file_june_2026.xml",
+    "prov": "https://www.tinfos.no/en/projects/pltm-nagajaya-pt-citra-hydro-energi/"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_29_2014_3522_1",
+   "isi": {
+    "pelaksana": [
+     "Chalmers tekniska högskola"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://iati.openaid.se/xml/IATI_SE_OA_File_202.xml",
+    "jenis": "https://iati.openaid.se/xml/IATI_SE_OA_File_202.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_72049721F00001",
+   "isi": {
+    "pelaksana": [
+     "Tetra Tech, Inc."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://s3.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Indonesia.xml",
+    "jenis": "https://s3.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_OAA_A_16_00042",
+   "isi": {
+    "pelaksana": [
+     "National Association of Regulatory Utility Commissioners"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://s3.us-east-1.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Multiple+Countries-33.xml",
+    "jenis": "https://s3.us-east-1.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Multiple+Countries-33.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_12_128014",
+   "isi": {
+    "pelaksana": [
+     "Pemerintah Indonesia"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml",
+    "jenis": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_XI_BRIDGE_6385676864_10641",
+   "isi": {
+    "pelaksana": [
+     "Ministry of Energy and Mineral Resources (MEMR)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d2mxkr7359ifh6.cloudfront.net/GEF/ID.xml",
+    "jenis": "https://d2mxkr7359ifh6.cloudfront.net/GEF/ID.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41114_OUTPUT_00127474",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Energi dan Sumber Daya Mineral"
+    ],
+    "jenis": "hibah",
+    "prov": [
+     "Jawa Barat",
+     "DKI Jakarta",
+     "Bali"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml",
+    "jenis": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml",
+    "prov": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP152",
+   "isi": {
+    "pelaksana": [
+     "Pegasus Capital Advisors"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://static.greenclimate.fund/public/iati-data.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP254",
+   "isi": {
+    "pelaksana": [
+     "International Finance Corporation"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://static.greenclimate.fund/public/iati-data.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_42362_013_LN3083",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "prov": [
+     "Bali",
+     "Jawa Timur"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49043_002_LN3561",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Koordinator Bidang Perekonomian",
+     "Kementerian Energi dan Sumber Daya Mineral"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51114_001_LN4009",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_52282_001_LN8380",
+   "isi": {
+    "pelaksana": [
+     "PT Geo Dipa Energi (Persero)"
+    ],
+    "prov": [
+     "Jawa Tengah",
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_56368_001_LN4487",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Energi dan Sumber Daya Mineral"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_47086_155C5A46_InfraCo_Asia",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://files.aida.tools/activities/XM-DAC-47086/936eafea-f2bd-42a6-8957-9d890a3af6ac/ProjectinformationPIDG.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_7_PPR_4000000065",
+   "isi": {
+    "pelaksana": [
+     "Hivos"
+    ],
+    "jenis": "hibah",
+    "prov": [
+     "Nusa Tenggara Timur"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20162017.xml",
+    "jenis": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20162017.xml",
+    "prov": "https://en.wikipedia.org/wiki/Sumba"
+   }
+  }
+ ]
+}

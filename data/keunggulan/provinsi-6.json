@@ -1,0 +1,1562 @@
+{
+ "provinsi": [
+  {
+   "kode": "91",
+   "nama": "Papua",
+   "ringkas": {
+    "id": "Bekas provinsi induk Papua tercatat punya potensi hidro 22.371 MW dan surya 2.035 MW (RUEN, data 2015), sementara energi terbarukan terpasang di Provinsi Papua baru 37,89 MW pada 2025. Hambatan utamanya sistem listrik yang terpisah-pisah dan belum ada pembeli besar untuk sumber air skala gigawatt di Mamberamo.",
+    "en": "The pre-split Papua province was credited with 22,371 MW of hydro and 2,035 MW of solar potential (RUEN, 2015 data), while installed renewables in today's Papua province were only 37.89 MW in 2025. The main constraints are fragmented grids and the lack of a large buyer for gigawatt-scale hydro on the Mamberamo."
+   },
+   "unggulan": [
+    "hidro",
+    "surya",
+    "mikrohidro"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Sungai Mamberamo (DAS sekitar 79.440 km2) disebut berpotensi 23 sampai 24 GW. PLN dan SDIC Power menandatangani nota kesepahaman pada November 2024, dan pada September 2026 proyek masih ditawarkan lagi ke investor. Yang sudah beroperasi di sekitar Jayapura adalah PLTA Orya Genyem 20 MW (diresmikan 2016).",
+      "en": "The Mamberamo river (basin about 79,440 km2) is put at 23 to 24 GW. PLN and SDIC Power signed an MoU in November 2024, and in September 2026 the project was still being offered to investors. What operates near Jayapura is the 20 MW Orya Genyem hydro plant (inaugurated 2016)."
+     },
+     "kabkota": [
+      "9428",
+      "9403"
+     ],
+     "sumber": [
+      "p6mamb",
+      "p6orya",
+      "p6ruptl"
+     ],
+     "catatan": "Potensi 23 sampai 24 GW (ESDM, dikutip Katadata 2026) jauh di atas RUPTL 2025-2034 yang mencatat PLTA Mamberamo 6.370 MW, dan melebihi 22.371 MW potensi PLTA seluruh Papua induk dalam RUEN 2015. Metodenya berbeda dan angkanya tidak dijumlahkan."
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Global Solar Atlas memberi hasil 1.433 kWh per kWp per tahun di titik Jayapura. Surya terpasang 10,75 MW (2025); RUEN 2015 mencatat 2.035 MW untuk Papua sebelum pemekaran. RUPTL memuat PLTS berbaterai Jayapura 50 MW (2030) dan Biak 10 MW (2028), serta baterai 5 MW di Sarmi dan 5 MW di Serui.",
+      "en": "Global Solar Atlas gives 1,433 kWh per kWp a year at the Jayapura point. Installed solar is 10.75 MW (2025); the 2015 RUEN listed 2,035 MW for pre-split Papua. The RUPTL includes solar with batteries of 50 MW in Jayapura (2030) and 10 MW in Biak (2028), plus 5 MW batteries in Sarmi and in Serui."
+     },
+     "kabkota": [
+      "9471",
+      "9403",
+      "9409",
+      "9419",
+      "9408"
+     ],
+     "sumber": [
+      "p6atlas",
+      "p6heesi",
+      "p6ruen",
+      "p6ruptl"
+     ]
+    },
+    {
+     "sumber_daya": "mikrohidro",
+     "isi": {
+      "id": "PLTM Wabudori (2 x 600 kW) di Supiori sempat terhenti sejak 2010; konstruksi dijadwalkan 2026 dengan target operasi paling lambat awal 2028, cukup untuk lebih dari 1.600 rumah. RUPTL juga memuat PLTM Mamberamo Raya 4 MW dan PLTM Amai 1,08 MW.",
+      "en": "The Wabudori mini hydro (2 x 600 kW) in Supiori stalled in 2010; construction was scheduled for 2026 with operation by early 2028 at the latest, enough for more than 1,600 homes. RUPTL also lists a 4 MW plant in Mamberamo Raya and the 1.08 MW Amai plant."
+     },
+     "kabkota": [
+      "9427",
+      "9428",
+      "9403"
+     ],
+     "sumber": [
+      "p6wabu",
+      "p6ruptl"
+     ],
+     "catatan": "RUPTL 2025-2034 mencatat PLTM Wabudori 3 MW dengan operasi 2029; pemberitaan 2025 menyebut 1,2 MW dan target paling lambat awal 2028. PLTM Amai dijadwalkan 2032."
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Listrik Tanah Papua terbagi dalam 9 sistem besar dan 374 sistem kecil yang sebagian besar tidak saling terhubung, sehingga pembangkit besar di satu lembah tidak bisa menyalurkan ke tempat lain.",
+      "en": "Power in Tanah Papua is split into 9 larger and 374 small systems, mostly unconnected, so a large plant in one valley cannot serve others."
+     },
+     "sumber": [
+      "p6papua"
+     ]
+    },
+    {
+     "isi": {
+      "id": "DAS Mamberamo beririsan dengan Taman Nasional Mamberamo Foja yang dideklarasikan pada Oktober 2024. Bendungan besar menuntut kajian ruang, ekologi, dan persetujuan masyarakat adat.",
+      "en": "The Mamberamo basin overlaps the Mamberamo Foja National Park declared in October 2024. A large dam needs spatial and ecological study and indigenous consent."
+     },
+     "sumber": [
+      "p6mamb"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai pengurang diesel di Jayapura, Biak, Yapen, dan Sarmi",
+      "en": "Solar and batteries to cut diesel in Jayapura, Biak, Yapen and Sarmi"
+     },
+     "skala": {
+      "id": "RUPTL: PLTS berbaterai Jayapura 50 MW (2030) dan Biak 10 MW (2028); baterai Sarmi dan Serui masing-masing 5 MW",
+      "en": "RUPTL: solar with batteries of 50 MW in Jayapura (2030) and 10 MW in Biak (2028); 5 MW batteries each in Sarmi and Serui"
+     },
+     "kabkota": [
+      "9471",
+      "9409",
+      "9408",
+      "9419"
+     ],
+     "pemakai": {
+      "id": "PLN dan rumah tangga desa",
+      "en": "PLN and village households"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6yapen",
+      "p6bimp",
+      "p6ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penyelesaian PLTM Wabudori",
+      "en": "Completion of the Wabudori mini hydro"
+     },
+     "skala": {
+      "id": "1,2 MW",
+      "en": "1.2 MW"
+     },
+     "kabkota": [
+      "9427"
+     ],
+     "pemakai": {
+      "id": "Sistem listrik Supiori",
+      "en": "Supiori power system"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p6wabu"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA Mamberamo bertahap, mulai dari unit kecil yang cocok dengan beban",
+      "en": "Phased Mamberamo hydro, starting with units matched to demand"
+     },
+     "skala": {
+      "id": "Potensi 23 sampai 24 GW; tahap awal belum ditetapkan",
+      "en": "Potential 23 to 24 GW; first stage not set"
+     },
+     "kabkota": [
+      "9428"
+     ],
+     "pemakai": {
+      "id": "Belum ada: perlu industri atau pusat data sebagai pembeli jangka panjang",
+      "en": "None yet: needs industry or data centres as long-term buyers"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "p6mamb"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Menawarkan kontrak sewa dan operasi PLTS berbaterai untuk menggantikan PLTD pulau, lengkap dengan teknisi lokal terlatih.",
+     "en": "Offer lease-and-operate contracts for solar plus battery to replace island diesel sets, with trained local technicians."
+    },
+    {
+     "id": "Investor hidro membiayai studi kelayakan, debit, dan sosial Mamberamo sebelum meminta perjanjian jual listrik, dengan calon industri pembeli dalam satu paket.",
+     "en": "Hydro investors should fund Mamberamo feasibility, flow and social studies before asking for a power purchase agreement, bundling a prospective industrial offtaker."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menerbitkan status resmi Mamberamo: lokasi tapak yang boleh dikaji, hubungan dengan taman nasional, dan jadwal keputusan.",
+     "en": "Publish Mamberamo's formal status: which sites may be studied, how they relate to the national park, and a decision timetable."
+    },
+    {
+     "id": "Melelang dan menjadwalkan kuota PLTS berbaterai Jayapura 50 MW dan Biak 10 MW dalam RUPTL, dengan daftar PLTD yang digantikan.",
+     "en": "Tender and schedule the RUPTL solar with battery quotas of 50 MW in Jayapura and 10 MW in Biak, with a list of the diesel plants they replace."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menetapkan rencana energi daerah yang disusun bersama GGGI sebagai Perda RUED dan menyiapkan lahan PLTS bersama pemilik hak ulayat.",
+     "en": "Enact the regional energy plan prepared with GGGI as a RUED bylaw and prepare solar land with customary rights holders."
+    },
+    {
+     "id": "Mendata desa tanpa listrik PLN (228 desa berlistrik non-PLN pada 2024) berikut bebannya untuk sekolah, puskesmas, dan usaha.",
+     "en": "Map villages without PLN supply (228 villages on non-PLN power in 2024) with school, clinic and business loads."
+    }
+   ]
+  },
+  {
+   "kode": "92",
+   "nama": "Papua Barat",
+   "ringkas": {
+    "id": "Teluk Bintuni punya proyek Tangguh UCC sekitar US$7 miliar (gas Ubadari, penangkapan karbon, kompresi) dengan potensi simpan sekitar 15 juta ton CO2 pada tahap awal, dan Fakfak disiapkan untuk amonia 825 ribu ton per tahun. Sebaliknya energi terbarukan terpasang baru 17,15 MW pada 2025.",
+    "en": "Teluk Bintuni hosts the roughly US$7 billion Tangguh UCC project (Ubadari gas, carbon capture, compression) with about 15 million tonnes of CO2 storage potential in the initial phase, and Fakfak is being prepared for 825,000 tonnes of ammonia a year. Installed renewables, by contrast, were only 17.15 MW in 2025."
+   },
+   "unggulan": [
+    "penyimpanan-karbon",
+    "industri",
+    "surya",
+    "mikrohidro"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "penyimpanan-karbon",
+     "isi": {
+      "id": "Proyek Tangguh UCC (Ubadari, CCUS, kompresi) sudah mendapat keputusan investasi akhir pada November 2024, sekitar US$7 miliar. Tahap awal berpotensi menyimpan sekitar 15 juta ton CO2 dari operasi Tangguh, dengan produksi gas Ubadari mulai 2028.",
+      "en": "The Tangguh UCC project (Ubadari, CCUS, compression) reached final investment decision in November 2024 at about US$7 billion. The first phase could store about 15 million tonnes of CO2 from Tangguh operations, with Ubadari gas starting in 2028."
+     },
+     "kabkota": [
+      "9104"
+     ],
+     "sumber": [
+      "p6ucc",
+      "p6enerdata"
+     ],
+     "catatan": {
+      "id": "Enerdata menyebut kapasitas simpan sampai 1,8 miliar ton dan injeksi 2026; yang dipakai di sini angka tahap awal dari Offshore Magazine. Keduanya bukan CO2 yang sudah disimpan.",
+      "en": "Enerdata cites up to 1.8 billion tonnes of capacity and 2026 injection; the first-phase figure from Offshore Magazine is used here. Neither is CO2 already stored."
+     }
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "Kompleks amonia dan urea Fakfak dirancang 825 ribu ton amonia dan 1,15 juta ton urea per tahun. Pada November 2026 rancangan teknik dasar diteken dengan Topsoe dan Toyo; keputusan investasi akhir belum ada. Pabrik disiapkan agar kelak bisa dipasangi penangkapan karbon.",
+      "en": "The Fakfak ammonia and urea complex is designed for 825,000 tonnes of ammonia and 1.15 million tonnes of urea a year. Basic engineering was signed with Topsoe and Toyo in November 2026; there is no final investment decision yet. The plant is designed to be ready for later carbon capture."
+     },
+     "kabkota": [
+      "9101"
+     ],
+     "sumber": [
+      "p6fakfak"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Surya terpasang 12,44 MW (2025); titik Manokwari memberi 1.428 kWh per kWp per tahun. RUEN 2015 mencatat 6.307 MW untuk Papua Barat sebelum pemekaran. RUPTL memuat PLTS berbaterai Manokwari 15 MW (2028) dan 10 MW (2031), serta Fakfak dan Bintuni masing-masing 5 MW (2028).",
+      "en": "Installed solar is 12.44 MW (2025); the Manokwari point gives 1,428 kWh per kWp a year. The 2015 RUEN listed 6,307 MW for pre-split West Papua. The RUPTL includes Manokwari solar with batteries of 15 MW (2028) and 10 MW (2031), and 5 MW each in Fakfak and Bintuni (2028)."
+     },
+     "kabkota": [
+      "9105",
+      "9101",
+      "9104"
+     ],
+     "sumber": [
+      "p6heesi",
+      "p6atlas",
+      "p6ruen",
+      "p6ruptl"
+     ]
+    },
+    {
+     "sumber_daya": "mikrohidro",
+     "isi": {
+      "id": "PLTMH Anggi I 150 kW di Pegunungan Arfak beroperasi sejak Maret 2023, melayani sekitar 1.500 rumah dan disebut menghemat solar Rp6,7 miliar per tahun. Tahap II 250 kW mulai dibangun Oktober 2025.",
+      "en": "The 150 kW Anggi I micro hydro in the Arfak Mountains has run since March 2023, serving about 1,500 homes and reportedly saving Rp6.7 billion of diesel a year. A 250 kW second stage broke ground in October 2025."
+     },
+     "kabkota": [
+      "9112"
+     ],
+     "sumber": [
+      "p6anggi"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Daya terpasang semua jenis 180 MW pada 2024, dengan PLTU 68 MW, PLTD 71 MW, dan PLTG 24 MW; surya dan hidro masih porsi kecil.",
+      "en": "Installed capacity of all types was 180 MW in 2024, including 68 MW coal, 71 MW diesel and 24 MW gas; solar and hydro remain small."
+     },
+     "sumber": [
+      "p6gatrik"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Proyek besar gas, karbon, dan pupuk terpusat di Bintuni dan Fakfak, sedangkan 246 desa di provinsi ini masih berlistrik dari sumber bukan PLN (2024).",
+      "en": "The large gas, carbon and fertiliser projects are concentrated in Bintuni and Fakfak, while 246 villages in the province still got electricity from non-PLN sources (2024)."
+     },
+     "sumber": [
+      "p6gatrik"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Penangkapan dan penyimpanan CO2 Tangguh tahap awal",
+      "en": "Tangguh CO2 capture and storage, first phase"
+     },
+     "skala": {
+      "id": "Sekitar 15 juta ton CO2",
+      "en": "About 15 million tonnes of CO2"
+     },
+     "kabkota": [
+      "9104"
+     ],
+     "pemakai": {
+      "id": "Operasi LNG Tangguh sendiri",
+      "en": "Tangguh LNG operations themselves"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6ucc"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Amonia siap rendah karbon di Fakfak",
+      "en": "Low-carbon-ready ammonia at Fakfak"
+     },
+     "skala": {
+      "id": "825 ribu ton amonia per tahun",
+      "en": "825,000 tonnes of ammonia a year"
+     },
+     "kabkota": [
+      "9101"
+     ],
+     "pemakai": {
+      "id": "Pabrik urea dan pasar petrokimia Pupuk Indonesia",
+      "en": "Urea plant and Pupuk Indonesia petrochemical markets"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "p6fakfak"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS berbaterai Manokwari",
+      "en": "Manokwari solar plus battery"
+     },
+     "skala": {
+      "id": "15 MW",
+      "en": "15 MW"
+     },
+     "kabkota": [
+      "9105"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Mikrohidro Arfak tahap II",
+      "en": "Arfak micro hydro stage two"
+     },
+     "skala": {
+      "id": "250 kW, sampai 2.700 pelanggan",
+      "en": "250 kW, up to 2,700 customers"
+     },
+     "kabkota": [
+      "9112"
+     ],
+     "pemakai": {
+      "id": "Rumah tangga Pegunungan Arfak",
+      "en": "Arfak households"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p6anggi"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Menyiapkan unit penangkapan CO2 pada pabrik amonia Fakfak sejak rancangan dasar, sehingga sambungan ke penyimpanan di Bintuni bisa dihitung.",
+     "en": "Design CO2 capture into the Fakfak ammonia plant at basic engineering stage so a link to Bintuni storage can be costed."
+    },
+    {
+     "id": "Pelaku proyek besar membeli atau membangun PLTS untuk beban pangkalan dan permukiman sekitar, bukan hanya pembangkit gas sendiri.",
+     "en": "Large project owners should buy or build solar for bases and nearby settlements, not only their own gas generation."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Memastikan aturan penyimpanan karbon menetapkan pemantauan, tanggung jawab jangka panjang, dan bagian manfaat untuk daerah.",
+     "en": "Make sure carbon storage rules set monitoring, long-term liability and a regional benefit share."
+    },
+    {
+     "id": "Menghubungkan keputusan investasi Fakfak dengan rencana pasokan gas dan listrik kawasan.",
+     "en": "Tie the Fakfak investment decision to the estate's gas and power supply plan."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menurunkan Perda 2/2024 tentang RUED menjadi daftar proyek berlokasi untuk surya dan mikrohidro.",
+     "en": "Turn Regional Regulation 2/2024 on the energy plan into sited solar and micro hydro projects."
+    },
+    {
+     "id": "Menyiapkan tenaga kerja dan pemasok lokal untuk proyek Bintuni dan Fakfak bersama masyarakat adat.",
+     "en": "Prepare local workers and suppliers for the Bintuni and Fakfak projects together with indigenous communities."
+    }
+   ]
+  },
+  {
+   "kode": "93",
+   "nama": "Papua Selatan",
+   "ringkas": {
+    "id": "Merauke disiapkan untuk tebu dan bioetanol sampai 2 juta hektare, dan provinsi ini punya kebun sawit terluas di Tanah Papua (97,77 ribu hektare, 2024). Hambatan utamanya pembukaan hutan dan tumpang tindih dengan wilayah adat; energi terbarukan terpasang baru 8,16 MW (2025).",
+    "en": "Merauke is being prepared for up to 2 million hectares of cane and bioethanol, and the province has the largest oil palm area in Tanah Papua (97,770 ha, 2024). The main constraints are forest clearing and overlap with customary land; installed renewables were only 8.16 MW in 2025."
+   },
+   "unggulan": [
+    "tebu",
+    "sawit",
+    "bioenergi",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "tebu",
+     "isi": {
+      "id": "Pemerintah menargetkan pabrik bioetanol Merauke berproduksi pada 2027. Kawasan PSN disebut membutuhkan sampai 2 juta hektare. Hingga sumber yang dibaca, belum ada angka resmi luas tanam atau produksi etanol.",
+      "en": "The government targets Merauke bioethanol output in 2027. The national strategic project area is said to need up to 2 million hectares. No official planted area or ethanol output was found in the sources read."
+     },
+     "kabkota": [
+      "9401"
+     ],
+     "sumber": [
+      "p6etanol",
+      "p6detik",
+      "p6kata"
+     ],
+     "catatan": {
+      "id": "Kapasitas pabrik berbeda antar sumber (BIMP-EAGA menulis 900 ribu kiloliter per tahun; target nasional Perpres 40/2023 adalah 1,2 juta kiloliter pada 2030). Tidak dipakai sebagai kapasitas terpasang.",
+      "en": "Plant capacity differs between sources (BIMP-EAGA says 900,000 kl a year; the national target in Presidential Regulation 40/2023 is 1.2 million kl by 2030). Neither is used as installed capacity."
+     }
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Luas kebun sawit 97,77 ribu hektare pada 2024 (angka sementara BPS), 41,4% dari 236,06 ribu hektare se-Pulau Papua. Cangkang sawit dari Merauke sudah dikapalkan 3.000 ton ke PLTU Bolok di Kupang pada Desember 2026.",
+      "en": "Oil palm covered 97,770 ha in 2024 (provisional BPS data), 41.4% of the 236,060 ha on Papua island. A first 3,000 tonne barge of palm kernel shells left Merauke for the Bolok coal plant in Kupang in December 2026."
+     },
+     "kabkota": [
+      "9401",
+      "9413"
+     ],
+     "sumber": [
+      "p6sawit",
+      "p6cangkang"
+     ]
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "PLTBm 3,5 MW di Wapeko, Merauke, memakai biomassa kayu; rencana menaikkannya ke 10 MW sudah disebut sejak 2021 dan masih tercatat sebagai rencana di RUPTL (PLTBm Merauke 3, 10 MW). Bioenergi terpasang 3,5 MW (2025).",
+      "en": "A 3.5 MW wood biomass plant runs at Wapeko, Merauke; an increase to 10 MW was mentioned in 2021 and is still listed as planned in RUPTL (Merauke 3, 10 MW). Installed bioenergy is 3.5 MW (2025)."
+     },
+     "kabkota": [
+      "9401"
+     ],
+     "sumber": [
+      "p6esdmmrk",
+      "p6ruptl",
+      "p6heesi"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Surya terpasang 4,66 MW (2025), hasil 1.397 kWh per kWp per tahun di titik Merauke. RUPTL memuat PLTS berbaterai Merauke 10 MW (2028) dan 10 MW (2030) serta 4,32 MW untuk sistem terpencil (2028). Rumah tangga yang memakai listrik PLN baru 75,22% (Maret 2026).",
+      "en": "Installed solar is 4.66 MW (2025), with 1,397 kWh per kWp a year at the Merauke point. The RUPTL includes Merauke solar with batteries of 10 MW (2028) and 10 MW (2030), plus 4.32 MW for isolated systems (2028). Only 75.22% of households used PLN electricity (March 2026)."
+     },
+     "kabkota": [
+      "9401",
+      "9415",
+      "9414"
+     ],
+     "sumber": [
+      "p6heesi",
+      "p6atlas",
+      "p6ruptl",
+      "p6bps"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kajian University of Maryland (2026) menemukan 465.295 hektare atau 40,6% dari 1,14 juta hektare usulan konsesi Merauke tumpang tindih dengan wilayah adat terdaftar; hampir separuh area usulan konsesi masih berhutan.",
+      "en": "A 2026 University of Maryland study found 465,295 hectares, or 40.6% of the 1.14 million hectares of proposed Merauke concessions, overlapping registered customary territories; nearly half of the proposed concession area is still forested."
+     },
+     "sumber": [
+      "p6kata"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Perpres 40/2023 mengandaikan 93 ton tebu per hektare, sedangkan rata-rata nasional 2020 sampai 2023 sekitar 67 ton; bila hasil tidak tercapai, target dikejar dengan menambah lahan.",
+      "en": "Presidential Regulation 40/2023 assumes 93 tonnes of cane per hectare against a 2020 to 2023 national average near 67; if yields lag, targets are chased with more land."
+     },
+     "sumber": [
+      "p6kata"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Greenpeace (Desember 2025) melaporkan pembukaan hutan dan keresahan masyarakat Marind, Yei, dan Muyu, serta keterlibatan militer yang besar dalam proyek.",
+      "en": "Greenpeace (December 2025) reported forest clearing, unease among Marind, Yei and Muyu communities and heavy military involvement in the project."
+     },
+     "sumber": [
+      "p6gp"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Bioetanol tebu Merauke, mulai dari lahan yang sudah terbuka dan disetujui pemilik adat",
+      "en": "Merauke cane ethanol, starting on already cleared land with customary consent"
+     },
+     "skala": {
+      "id": "Target operasi 2027; kapasitas belum pasti",
+      "en": "Operation targeted 2027; capacity unsettled"
+     },
+     "kabkota": [
+      "9401"
+     ],
+     "pemakai": {
+      "id": "Program campuran etanol nasional",
+      "en": "National ethanol blending programme"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6etanol",
+      "p6kata"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTBm Merauke naik ke 10 MW",
+      "en": "Merauke biomass plant to 10 MW"
+     },
+     "skala": {
+      "id": "10 MW",
+      "en": "10 MW"
+     },
+     "kabkota": [
+      "9401"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6esdmmrk",
+      "p6ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik dan bahan bakar dari residu sawit (cangkang, limbah cair)",
+      "en": "Power and fuel from palm residues (shells, mill effluent)"
+     },
+     "skala": {
+      "id": "Pengapalan cangkang perdana 3.000 ton (Desember 2026); potensi limbah cair belum dihitung",
+      "en": "First shell shipment of 3,000 tonnes (December 2026); liquid waste potential not yet estimated"
+     },
+     "kabkota": [
+      "9401",
+      "9413"
+     ],
+     "pemakai": {
+      "id": "Pabrik sawit, PLN, dan PLTU pencampur biomassa",
+      "en": "Palm mills, PLN and co-firing coal plants"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p6cangkang",
+      "p6sawit"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS berbaterai untuk distrik di Asmat dan Mappi",
+      "en": "Solar plus battery for Asmat and Mappi districts"
+     },
+     "skala": {
+      "id": "Sistem desa; di Asmat 21.913 keluarga belum berlistrik (2026)",
+      "en": "Village systems; 21,913 families in Asmat had no electricity (2026)"
+     },
+     "kabkota": [
+      "9415",
+      "9414"
+     ],
+     "pemakai": {
+      "id": "Rumah tangga, sekolah, puskesmas",
+      "en": "Households, schools, clinics"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p6bps",
+      "p6lisdes",
+      "p6blm",
+      "p6ruptl"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan tebu dan sawit hanya menanam di lahan dengan persetujuan adat tertulis dan membuka peta konsesi serta laporan pembukaan hutan.",
+     "en": "Cane and palm firms should plant only with written customary consent and publish concession maps and clearing reports."
+    },
+    {
+     "id": "Memakai ampas tebu dan residu sawit untuk listrik pabrik dan desa sekitar sebelum menambah PLTD.",
+     "en": "Use bagasse and palm residues to power mills and nearby villages before adding diesel."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Mendahulukan penetapan hutan adat sebelum pelepasan kawasan dan membuka hitungan biaya dan manfaat Merauke.",
+     "en": "Recognise customary forests before releasing forest land and publish the Merauke cost-benefit."
+    },
+    {
+     "id": "Menetapkan syarat keberlanjutan bioetanol (emisi pembukaan lahan ikut dihitung) sebelum mewajibkan pembeliannya.",
+     "en": "Set ethanol sustainability rules that count land clearing emissions before mandating purchases."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Mendata dan memverifikasi wilayah adat di Merauke, Boven Digoel, dan Mappi serta menyediakan saluran pengaduan.",
+     "en": "Register and verify customary territories in Merauke, Boven Digoel and Mappi and provide a grievance channel."
+    },
+    {
+     "id": "Menyusun peraturan RUED provinsi dengan target listrik distrik terpencil.",
+     "en": "Adopt a provincial energy plan with targets for remote district electrification."
+    }
+   ]
+  },
+  {
+   "kode": "94",
+   "nama": "Papua Tengah",
+   "ringkas": {
+    "id": "Listrik terpasang 718 MW (2024) didominasi batu bara 414 MW untuk tambang, sedangkan energi terbarukan baru 2,16 MW (2025). Peluang terbesarnya surya 63 MWp yang sudah dialokasikan untuk Nabire dan empat kabupaten pegunungan, di provinsi yang hanya 45,22% rumah tangganya memakai listrik PLN.",
+    "en": "Installed power of 718 MW (2024) is dominated by 414 MW of coal serving the mine, while renewables were only 2.16 MW (2025). The biggest near opportunity is 63 MWp of solar allocated to Nabire and four highland regencies, in a province where only 45.22% of households use PLN power."
+   },
+   "unggulan": [
+    "surya",
+    "tembaga",
+    "hidro",
+    "pasar-listrik"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Program PLTS dan BESS 100 GWp mengalokasikan sekitar 18 MWp untuk sistem Nabire dan sekitar 45 MWp untuk Dogiyai, Deiyai, Paniai, dan Intan Jaya. Nabire punya kapasitas pembangkit sekitar 42,4 MW dengan beban puncak 29,3 MW; hasil surya 1.488 kWh per kWp per tahun.",
+      "en": "The 100 GWp solar and battery programme allocates about 18 MWp to the Nabire system and about 45 MWp to Dogiyai, Deiyai, Paniai and Intan Jaya. Nabire has about 42.4 MW of capacity and a 29.3 MW peak; solar yield is 1,488 kWh per kWp a year."
+     },
+     "kabkota": [
+      "9404",
+      "9410",
+      "9434",
+      "9435",
+      "9436"
+     ],
+     "sumber": [
+      "p6nabire",
+      "p6atlas"
+     ]
+    },
+    {
+     "sumber_daya": "tembaga",
+     "isi": {
+      "id": "Tambang Grasberg di Mimika adalah beban listrik terbesar. Freeport merencanakan PLTGU 265 MW senilai sekitar US$1 miliar menggantikan PLTU batu bara, target selesai 2027 atau awal 2028. Pembangkit ini gas, bukan energi terbarukan.",
+      "en": "The Grasberg mine in Mimika is the largest load. Freeport plans a 265 MW combined-cycle gas plant of about US$1 billion to replace coal units, targeting 2027 or early 2028. It is gas, not renewable."
+     },
+     "kabkota": [
+      "9412"
+     ],
+     "sumber": [
+      "p6freeport",
+      "p6gatrik"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "PLTA Urumuka di Paniai pernah diperkirakan 300 MW (rencana 2010, dengan Freeport sebagai calon pembeli) dan belum terbangun. RUEN tidak memecah potensi per provinsi pemekaran.",
+      "en": "The Urumuka hydro site in Paniai was estimated at 300 MW (a 2010 plan with Freeport as buyer) and has not been built. RUEN gives no potential for the new province."
+     },
+     "kabkota": [
+      "9410",
+      "9412"
+     ],
+     "sumber": [
+      "p6urumuka",
+      "p6ruen"
+     ],
+     "catatan": {
+      "id": "Angka 300 MW dari rencana tahun 2010, bukan studi kelayakan terbaru.",
+      "en": "The 300 MW figure is from a 2010 plan, not a current feasibility study."
+     }
+    },
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "Sistem Timika mendapat tambahan 5 MW pada Juli 2026, dan Intan Jaya baru mendapat listrik 24 jam pada Desember 2026 lewat PLTD. Sebanyak 903 desa masih berlistrik dari sumber bukan PLN (2024).",
+      "en": "The Timika system added 5 MW in July 2026, and Intan Jaya only got 24-hour power in December 2026, from diesel. 903 villages still relied on non-PLN power in 2024."
+     },
+     "kabkota": [
+      "9412",
+      "9435"
+     ],
+     "sumber": [
+      "p6timika",
+      "p6intan",
+      "p6gatrik"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Hanya 45,22% rumah tangga memakai listrik PLN sebagai penerangan utama pada Maret 2026, kedua terendah di Indonesia.",
+      "en": "Only 45.22% of households used PLN power as main lighting in March 2026, second lowest in Indonesia."
+     },
+     "sumber": [
+      "p6bps"
+     ]
+    },
+    {
+     "isi": {
+      "id": "PLN menyebut penyediaan lahan sebagai tantangan utama PLTS; 18 MWp Nabire memerlukan sedikitnya 18 hektare.",
+      "en": "PLN names land as the main challenge; the 18 MWp at Nabire needs at least 18 hectares."
+     },
+     "sumber": [
+      "p6nabire"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan BESS Nabire",
+      "en": "Nabire solar and battery"
+     },
+     "skala": {
+      "id": "Sekitar 18 MWp",
+      "en": "About 18 MWp"
+     },
+     "kabkota": [
+      "9404"
+     ],
+     "pemakai": {
+      "id": "PLN dan kawasan pusat pemerintahan provinsi (perkiraan butuh 6 MW)",
+      "en": "PLN and the new provincial government centre (about 6 MW demand)"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6nabire"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS tersebar di kampung Dogiyai, Deiyai, Paniai, Intan Jaya",
+      "en": "Distributed solar in Dogiyai, Deiyai, Paniai and Intan Jaya villages"
+     },
+     "skala": {
+      "id": "Sekitar 45 MWp",
+      "en": "About 45 MWp"
+     },
+     "kabkota": [
+      "9434",
+      "9436",
+      "9410",
+      "9435"
+     ],
+     "pemakai": {
+      "id": "Rumah tangga dan layanan publik; 20.990 keluarga di Intan Jaya dan 19.279 di Paniai belum berlistrik (2026)",
+      "en": "Households and public services; 20,990 families in Intan Jaya and 19,279 in Paniai had no electricity (2026)"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6nabire",
+      "p6blm"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Surya dan baterai untuk mengurangi solar PLTD Timika",
+      "en": "Solar and battery to cut Timika diesel use"
+     },
+     "skala": {
+      "id": "RUPTL: PLTS berbaterai 20 MW (2028) dan baterai 10 MW (2027)",
+      "en": "RUPTL: 20 MW solar with batteries (2028) and a 10 MW battery (2027)"
+     },
+     "kabkota": [
+      "9412"
+     ],
+     "pemakai": {
+      "id": "PLN Timika dan usaha kota",
+      "en": "PLN Timika and city businesses"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6ruptl"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kaji ulang PLTA Urumuka untuk tambang dan Mimika",
+      "en": "Restudy Urumuka hydro for the mine and Mimika"
+     },
+     "skala": {
+      "id": "Sekitar 300 MW (perkiraan 2010)",
+      "en": "About 300 MW (2010 estimate)"
+     },
+     "kabkota": [
+      "9410",
+      "9412"
+     ],
+     "pemakai": {
+      "id": "Freeport dan PLN",
+      "en": "Freeport and PLN"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "p6urumuka"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Freeport membuka studi PLTS, baterai, dan hidro sebagai pelengkap PLTGU, dengan target porsi energi terbarukan yang diumumkan.",
+     "en": "Freeport should study solar, battery and hydro alongside its gas plant and announce a renewable share target."
+    },
+    {
+     "id": "Pemasok PLTS menawarkan paket kampung dengan perawatan bertahun-tahun dan teknisi lokal, bukan hanya pemasangan.",
+     "en": "Solar suppliers should offer village packages with multi-year maintenance and local technicians, not installation only."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menetapkan jadwal dan pendanaan 63 MWp alokasi program 100 GWp, menyelaraskannya dengan kuota PLTS berbaterai RUPTL (Nabire 10 MW, Timika 20 MW), dan menetapkan skema operasi di daerah pegunungan.",
+     "en": "Set the schedule and funding for the 63 MWp allocation under the 100 GWp programme, reconcile it with the RUPTL solar with battery quotas (Nabire 10 MW, Timika 20 MW) and define how mountain systems will be run."
+    },
+    {
+     "id": "Mensyaratkan rencana penurunan emisi yang memuat energi terbarukan untuk pembangkit tambang.",
+     "en": "Require the mine's generation to file an emissions plan that includes renewables."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menyiapkan lahan PLTS Nabire dan empat kabupaten lewat persetujuan pemilik ulayat.",
+     "en": "Secure solar land in Nabire and the four regencies with customary owners' consent."
+    },
+    {
+     "id": "Menyusun Perda RUED provinsi (belum tercatat di data peraturan yang dibaca) dan memasukkan data desa tanpa listrik.",
+     "en": "Prepare a provincial RUED bylaw (none is recorded in the regulation data read) and include data on villages without electricity."
+    }
+   ]
+  },
+  {
+   "kode": "95",
+   "nama": "Papua Pegunungan",
+   "ringkas": {
+    "id": "Hasil surya tertinggi di enam provinsi Papua (1.623 kWh per kWp per tahun di titik ibu kota) tetapi hanya 22,42% rumah tangga memakai listrik PLN. Hambatan utamanya medan dan bahan bakar serta suku cadang yang harus didatangkan dari luar.",
+    "en": "It has the best solar yield of the six Papua provinces (1,623 kWh per kWp a year at the capital point), yet only 22.42% of households use PLN power. The main constraint is terrain, with fuel and spares brought in from outside."
+   },
+   "unggulan": [
+    "surya",
+    "mikrohidro",
+    "hidro"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Global Solar Atlas memberi 1.623 kWh per kWp per tahun dengan suhu rata-rata 17,7 derajat di Wamena. Surya terpasang hanya 0,66 MW (2025), sementara 2.084 desa berlistrik dari sumber bukan PLN (2024).",
+      "en": "Global Solar Atlas gives 1,623 kWh per kWp a year with a 17.7 C mean temperature at Wamena. Installed solar is only 0.66 MW (2025), while 2,084 villages relied on non-PLN power (2024)."
+     },
+     "kabkota": [
+      "9402",
+      "9416",
+      "9417",
+      "9429"
+     ],
+     "sumber": [
+      "p6atlas",
+      "p6heesi",
+      "p6gatrik"
+     ]
+    },
+    {
+     "sumber_daya": "mikrohidro",
+     "isi": {
+      "id": "Pada Desember 2026 pasokan Wamena disebut bertumpu pada PLTD Sinakma (sekitar 2 sampai 2,5 MW) dan PLTMH Walesi; keluaran hidro bergantung pada debit. Hidro terpasang provinsi 4,66 MW (2025). RUPTL memuat PLTM Cascade Walesi 6 MW dan PLTM Walesi Blok II 3,8 MW, keduanya untuk 2029.",
+      "en": "In December 2026 Wamena supply was said to rest on the Sinakma diesel plant (about 2 to 2.5 MW) and the Walesi micro-hydro plant, whose output depends on river flow. Installed hydro in the province was 4.66 MW (2025). The RUPTL includes the 6 MW Walesi Cascade and 3.8 MW Walesi Block II small hydro plants, both for 2029."
+     },
+     "kabkota": [
+      "9402"
+     ],
+     "sumber": [
+      "p6okez",
+      "p6heesi",
+      "p6ruptl"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "RUPTL 2025-2034 menjadwalkan PLTA Baliem 10 MW pada 2030, dibangun bertahap dengan transmisi 150 kV ke pusat beban sekitar Wamena. Potensi RUEN 22.371 MW untuk Papua induk tidak dipecah ke provinsi ini.",
+      "en": "The 2025-2034 RUPTL schedules the 10 MW Baliem hydro plant for 2030, built in stages with 150 kV transmission to load centres around Wamena. The RUEN figure of 22,371 MW for pre-split Papua is not broken down for this province."
+     },
+     "kabkota": [
+      "9402"
+     ],
+     "sumber": [
+      "p6ruptl",
+      "p6ruen"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kerusuhan awal Desember 2026 merusak jaringan listrik Wamena dan pemulihan baru tuntas sekitar 22 Desember; PLN menyebut daya mampu 12 MW dengan beban puncak sekitar 6 MW (pada 15 Desember disebut beban puncak 7 MW).",
+      "en": "Unrest in early December 2026 damaged the Wamena grid and restoration was only complete around 22 December; PLN reported 12 MW of available capacity against a peak load of about 6 MW (a 7 MW peak was cited on 15 December)."
+     },
+     "sumber": [
+      "p6wamena",
+      "p6okez"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Kendala yang berulang menurut PLN Wamena adalah kekurangan BBM, alat rusak yang harus didatangkan dari luar, dan ketiadaan teknisi.",
+      "en": "PLN Wamena names recurring problems: fuel shortages, broken equipment that must be brought in from outside, and no technicians."
+     },
+     "sumber": [
+      "p6wamena8"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Akses rumah tangga ke listrik PLN hanya 22,42% (Susenas Maret 2026), terendah di Indonesia.",
+      "en": "Only 22.42% of households used PLN power (March 2026 Susenas), the lowest in Indonesia."
+     },
+     "sumber": [
+      "p6bps"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai kampung di Yahukimo dan Nduga",
+      "en": "Village solar and batteries in Yahukimo and Nduga"
+     },
+     "skala": {
+      "id": "Yahukimo 67.767 keluarga dan Nduga 22.780 keluarga belum berlistrik (2026)",
+      "en": "67,767 families in Yahukimo and 22,780 in Nduga had no electricity (2026)"
+     },
+     "kabkota": [
+      "9416",
+      "9429"
+     ],
+     "pemakai": {
+      "id": "Rumah tangga, sekolah, puskesmas, pengolahan kopi",
+      "en": "Households, schools, clinics, coffee processing"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p6lisdes",
+      "p6papenergy",
+      "p6blm"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTM Cascade Walesi",
+      "en": "Walesi mini hydro cascade"
+     },
+     "skala": {
+      "id": "6 MW (RUPTL, 2029)",
+      "en": "6 MW (RUPTL, 2029)"
+     },
+     "kabkota": [
+      "9402"
+     ],
+     "pemakai": {
+      "id": "Sistem Wamena dan lima kabupaten layanan",
+      "en": "Wamena system serving five regencies"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6ruptl",
+      "p6wamena8"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA Baliem",
+      "en": "Baliem hydro"
+     },
+     "skala": {
+      "id": "10 MW (RUPTL, 2030)",
+      "en": "10 MW (RUPTL, 2030)"
+     },
+     "kabkota": [
+      "9402"
+     ],
+     "pemakai": {
+      "id": "PLN Wamena",
+      "en": "PLN Wamena"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6ruptl"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Menawarkan layanan listrik kampung dengan pembayaran sesuai kemampuan dan stok suku cadang di Wamena.",
+     "en": "Offer village power as a service with affordable payments and spare parts stocked in Wamena."
+    },
+    {
+     "id": "Koperasi dan BUMDes dilatih merawat PLTMH dan PLTS agar tidak bergantung teknisi dari luar.",
+     "en": "Train cooperatives and village firms to maintain micro hydro and solar so they need not wait for outside technicians."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Membiayai biaya siklus hidup (baterai pengganti, perawatan, angkutan), tidak hanya pemasangan.",
+     "en": "Fund life-cycle costs (battery replacement, maintenance, haulage), not only installation."
+    },
+    {
+     "id": "Menghitung penghematan solar beserta ongkos angkutnya sebagai dasar subsidi PLTS dan hidro.",
+     "en": "Count avoided diesel and its haulage cost as the basis for supporting solar and hydro."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menjaga daerah tangkapan air PLTMH dan menyelesaikan sengketa lahan jaringan.",
+     "en": "Protect micro hydro catchments and settle land disputes along lines."
+    },
+    {
+     "id": "Menyusun Perda RUED provinsi (belum tercatat di data peraturan yang dibaca) dengan daftar kampung prioritas, dimulai dari Yahukimo dan Nduga.",
+     "en": "Prepare a provincial RUED bylaw (none is recorded in the regulation data read) with a list of priority villages, starting with Yahukimo and Nduga."
+    }
+   ]
+  },
+  {
+   "kode": "96",
+   "nama": "Papua Barat Daya",
+   "ringkas": {
+    "id": "Sorong sudah punya sistem listrik berbasis gas (PLTMG 50 MW) dan KEK Sorong, sedangkan energi terbarukan terpasang baru 8,51 MW (2025). Hambatan utamanya tata ruang: perlindungan Raja Ampat dan persoalan sosial serta tata kelola ekspansi sawit.",
+    "en": "Sorong already has a gas-based system (a 50 MW gas-engine plant) and the Sorong special economic zone, while installed renewables were only 8.51 MW (2025). The main constraint is land and sea use: Raja Ampat protection and social and governance problems around palm expansion."
+   },
+   "unggulan": [
+    "surya",
+    "sawit",
+    "industri",
+    "pasar-listrik"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Surya terpasang 2,37 MW (2025) dengan hasil 1.451 kWh per kWp per tahun di titik Sorong. RUEN 2015 tidak memisahkan provinsi ini dari Papua Barat. RUPTL memuat PLTS berbaterai Sorong 20 MW (2028) dan 20 MW (2030), Raja Ampat 3 MW (2027), dan Teminabuan 3 MW (2028).",
+      "en": "Installed solar is 2.37 MW (2025), with 1,451 kWh per kWp a year at the Sorong point. The 2015 RUEN does not separate this province from West Papua. The RUPTL includes solar with batteries in Sorong of 20 MW (2028) and 20 MW (2030), Raja Ampat 3 MW (2027) and Teminabuan 3 MW (2028)."
+     },
+     "kabkota": [
+      "9171",
+      "9108",
+      "9106"
+     ],
+     "sumber": [
+      "p6heesi",
+      "p6atlas",
+      "p6ruen",
+      "p6ruptl"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Kebun sawit 38,42 ribu hektare pada 2024 (angka sementara BPS), termasuk kebun di Kabupaten Sorong. Bioenergi terpasang 2,5 MW (2025). Potensi listrik dari limbah pabrik sawit belum dihitung untuk provinsi ini.",
+      "en": "Oil palm covered 38,420 ha in 2024 (provisional BPS data), including estates in Sorong regency. Installed bioenergy is 2.5 MW (2025). Power potential from mill residues has not been measured for this province."
+     },
+     "kabkota": [
+      "9107",
+      "9106"
+     ],
+     "sumber": [
+      "p6sawit",
+      "p6kompas",
+      "p6heesi"
+     ]
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "KEK Sorong (523,7 ha) mencantumkan pengolahan sawit, sagu, dan smelter nikel. Kebutuhan listrik kawasan pernah diperkirakan 50 MW pada 2022, dilayani gardu Sorong; jumlah tenant tidak tersedia.",
+      "en": "The Sorong special economic zone (523.7 ha) lists palm processing, sago and a nickel smelter. Its demand was once projected at 50 MW by 2022, served from the Sorong substation; tenant numbers are not available."
+     },
+     "kabkota": [
+      "9107"
+     ],
+     "sumber": [
+      "p6kek"
+     ]
+    },
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "Daya terpasang semua jenis 156 MW (2024): gas 86 MW, diesel 63 MW, hidro 4 MW, bioenergi 3 MW, surya 1 MW. PLTMG Sorong 50 MW memakai gas pipa lokal.",
+      "en": "Installed capacity of all types was 156 MW (2024): 86 MW gas, 63 MW diesel, 4 MW hydro, 3 MW bioenergy, 1 MW solar. The 50 MW Sorong gas-engine plant runs on local pipeline gas."
+     },
+     "kabkota": [
+      "9171",
+      "9107"
+     ],
+     "sumber": [
+      "p6gatrik",
+      "p6sorong"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Pada Juni 2025 empat izin nikel di Raja Ampat dicabut; hanya PT Gag Nikel yang beroperasi. Raja Ampat berstatus Geopark Global UNESCO dan cagar biosfer, sehingga hilirisasi nikel berbasis pulau kecil tidak layak dijadikan andalan.",
+      "en": "In June 2025 four Raja Ampat nickel permits were revoked; only PT Gag Nikel operates. Raja Ampat is a UNESCO Global Geopark and biosphere reserve, so small-island nickel should not be a growth plan."
+     },
+     "sumber": [
+      "p6gag"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Yayasan Pusaka Bentala Rakyat menilai produksi sawit untuk biodiesel di Kabupaten Sorong belum memenuhi syarat tata kelola dan sosial, dan menyebut banjir Oktober 2025 terjadi di sekitar kebun.",
+      "en": "The Pusaka Bentala Rakyat Foundation says palm oil production for biodiesel in Sorong Regency does not yet meet governance and social requirements, and notes that the October 2025 flood occurred around plantations."
+     },
+     "sumber": [
+      "p6kompas"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai pulau Raja Ampat untuk wisata dan kampung",
+      "en": "Raja Ampat island solar and battery for tourism and villages"
+     },
+     "skala": {
+      "id": "3 MW tersebar (RUPTL, 2027)",
+      "en": "3 MW distributed (RUPTL, 2027)"
+     },
+     "kabkota": [
+      "9108"
+     ],
+     "pemakai": {
+      "id": "Penginapan, kampung, layanan publik",
+      "en": "Lodges, villages, public services"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "p6ruptl",
+      "p6gag"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penangkapan metana limbah cair pabrik sawit",
+      "en": "Capturing methane from palm mill effluent"
+     },
+     "skala": {
+      "id": "Belum diukur",
+      "en": "Not measured"
+     },
+     "kabkota": [
+      "9107"
+     ],
+     "pemakai": {
+      "id": "Pabrik sawit dan PLN Sorong",
+      "en": "Palm mills and PLN Sorong"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6sawit",
+      "p6kompas"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS skala sistem Sorong untuk menghemat diesel dan gas",
+      "en": "Utility solar for the Sorong system to save diesel and gas"
+     },
+     "skala": {
+      "id": "20 MW (2028) dan 20 MW (2030) menurut RUPTL",
+      "en": "20 MW (2028) and 20 MW (2030) under the RUPTL"
+     },
+     "kabkota": [
+      "9171",
+      "9107"
+     ],
+     "pemakai": {
+      "id": "PLN dan KEK Sorong",
+      "en": "PLN and the Sorong zone"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "p6gatrik",
+      "p6kek",
+      "p6ruptl"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengelola KEK menawarkan atap dan lahan kawasan untuk PLTS kepada tenant sebagai syarat masuk rendah emisi.",
+     "en": "The zone operator should offer roofs and land for solar so tenants can enter with lower emissions."
+    },
+    {
+     "id": "Perusahaan sawit memakai limbah pabrik untuk energi di kebun yang sudah ada, tanpa membuka hutan baru.",
+     "en": "Palm firms should turn residues into energy on existing estates without clearing new forest."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menjaga larangan tambang baru di Raja Ampat dan membuka dokumen pencabutan izin.",
+     "en": "Keep the ban on new Raja Ampat mining and publish the revocation documents."
+    },
+    {
+     "id": "Menuntaskan lelang PLTS berbaterai yang sudah ada di RUPTL: Raja Ampat 3 MW (2027) lebih dulu, lalu Sorong 20 MW (2028).",
+     "en": "Complete procurement of the solar with battery projects already in the RUPTL: Raja Ampat 3 MW (2027) first, then Sorong 20 MW (2028)."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menyusun Perda RUED provinsi (belum tercatat di data peraturan yang dibaca) yang memuat lokasi PLTS Sorong, Raja Ampat, dan Teminabuan.",
+     "en": "Prepare a provincial RUED bylaw (none is recorded in the regulation data read) that sets out solar sites in Sorong, Raja Ampat and Teminabuan."
+    },
+    {
+     "id": "Mensyaratkan persetujuan masyarakat adat pemilik hak ulayat sebelum izin lahan energi.",
+     "en": "Require consent from the Indigenous customary rights holders before energy land permits."
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Potensi energi terbarukan per provinsi untuk Papua Selatan, Papua Tengah, Papua Pegunungan, dan Papua Barat Daya tidak tersedia: RUEN (data 2015) hanya mencatat Papua dan Papua Barat induk.",
+   "en": "No per-province renewable potential exists for South, Central and Highland Papua or Southwest Papua: RUEN (2015 data) only covers the two parent provinces."
+  },
+  {
+   "id": "Kuota PLTS berbaterai di RUPTL belum menyebut lokasi tapak. Status pengadaan tiap proyek tidak ditemukan.",
+   "en": "The RUPTL solar with battery quotas do not name sites. Procurement status per project was not found."
+  },
+  {
+   "id": "Tidak ada data angin, laut, atau panas bumi tingkat tapak untuk keenam provinsi. RUPTL hanya menyebut potensi PLTB Papua 50 MW dan PLTB berbaterai Papua Barat 58 MW tanpa lokasi; panas bumi Papua Barat dan Papua Barat Daya tercatat 50 MW tanpa lokasi yang dibaca.",
+   "en": "There is no site-level wind, marine or geothermal data for the six provinces. The RUPTL only mentions 50 MW of wind potential for Papua and 58 MW of wind with batteries for West Papua without sites; 50 MW of geothermal is recorded for West Papua and Southwest Papua with no location read."
+  },
+  {
+   "id": "Luas tanam tebu dan produksi etanol Merauke 2026 serta kapasitas pabrik yang pasti tidak ditemukan.",
+   "en": "Merauke 2026 planted cane area, ethanol output and firm plant capacity were not found."
+  },
+  {
+   "id": "Luas sagu per provinsi tidak ditemukan; angka 3,9 juta hektare yang beredar adalah angka se-Papua.",
+   "en": "Sago area by province was not found; the quoted 3.9 million ha is for all Papua."
+  },
+  {
+   "id": "Luas sawit 2024 per provinsi (angka sementara BPS): Papua Barat 48,33, Papua 42,17, dan Papua Tengah 9,37 ribu hektare; data Papua Pegunungan nol atau tidak tersedia. Produksi CPO dan jumlah pabrik tidak ditemukan.",
+   "en": "Provisional 2024 BPS oil palm areas: West Papua 48.33, Papua 42.17 and Central Papua 9.37 thousand hectares; Highland Papua is zero or unavailable. CPO output and mill counts were not found."
+  },
+  {
+   "id": "Beban puncak Jayapura, Sorong, dan Timika terbaru tidak ditemukan dari sumber yang boleh dipakai.",
+   "en": "Current peak loads for Jayapura, Sorong and Timika were not found from permitted sources."
+  },
+  {
+   "id": "Kemajuan fisik PLTA Baliem, PLTA Warsamson (Sorong, 20 MW, menurut RUPTL sedang dikaji ulang), dan PLTA Urumuka tidak ditemukan.",
+   "en": "Physical progress of the Baliem, Warsamson (Sorong, 20 MW, under re-study according to the RUPTL) and Urumuka hydro plants was not found."
+  },
+  {
+   "id": "Persentase rumah tangga berlistrik PLN 2026 untuk Papua, Papua Barat, dan Papua Barat Daya tidak dibaca.",
+   "en": "March 2026 household PLN access for Papua, West Papua and Southwest Papua was not read."
+  }
+ ],
+ "sumber": {
+  "p6gatrik": {
+   "judul": "Statistik Ketenagalistrikan 2024 (Tabel 9 dan 22), dibaca lewat data platform",
+   "penerbit": "Ditjen Ketenagalistrikan ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  "p6heesi": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025, Tabel 6.4.9",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  },
+  "p6ruen": {
+   "judul": "Rencana Umum Energi Nasional, Lampiran I (data 2015)",
+   "penerbit": "Pemerintah RI",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/68772"
+  },
+  "p6atlas": {
+   "judul": "Global Solar Atlas, titik ibu kota provinsi (data platform)",
+   "penerbit": "World Bank Group, Solargis",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://globalsolaratlas.info/"
+  },
+  "p6ruptl": {
+   "judul": "RUPTL PLN 2025-2034, lampiran wilayah Maluku, Papua, dan Nusa Tenggara",
+   "penerbit": "PLN, ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "p6mamb": {
+   "judul": "Bahlil Tawarkan PLTA Mamberamo 23 GW",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-22",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ab27c2bca8a3/bahlil-tawarkan-plta-mamberamo-23-gw-ini-profil-sungai-raksasa-papua"
+  },
+  "p6orya": {
+   "judul": "Papua dan Papua Barat dapat tambahan enam infrastruktur kelistrikan",
+   "penerbit": "Dunia Energi",
+   "tahun": 2016,
+   "tanggal": "2016-10-17",
+   "url": "https://www.dunia-energi.com/papua-dan-papua-barat-dapat-tambahan-enam-infrastruktur-kelistrikan/"
+  },
+  "p6wabu": {
+   "judul": "Sempat mangkrak, Bahlil minta PLTM Wabudori segera dioperasikan 2027",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2025,
+   "tanggal": "2025-07-26",
+   "url": "https://wartaekonomi.co.id/read576398/sempat-mangkrak-bahlil-minta-pltm-wabudori-segera-dioperasikan-2027"
+  },
+  "p6papua": {
+   "judul": "Nataru 2025/2026, sistem kelistrikan di Papua surplus",
+   "penerbit": "JawaPos",
+   "tahun": 2025,
+   "tanggal": "2025-12-27",
+   "url": "https://jawapos.com/energi/2512270322/nataru-20252026-sistem-kelistrikan-di-papua-dipastikan-dalam-kondisi-surplus"
+  },
+  "p6yapen": {
+   "judul": "Dari Tindaret hingga Pulau Owi: listrik desa Papua",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/dari-tindaret-hingga-pulau-owi-menteri-bahlil-pastikan-kemerataan-akses-listrik-desa-papua"
+  },
+  "p6bimp": {
+   "judul": "Papua Region Raises Renewable Energy Aspiration Under New Plan",
+   "penerbit": "BIMP-EAGA",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://bimp-eaga.asia/articles/papua-region-raises-renewable-energy-aspiration-under-new-plan"
+  },
+  "p6ucc": {
+   "judul": "Tangguh partners in Indonesia sanction carbon capture, compression project",
+   "penerbit": "Offshore Magazine",
+   "tahun": 2024,
+   "tanggal": "2024-11-25",
+   "url": "https://www.offshore-mag.com/energy-transition/news/55245862/bp-tangguh-partners-in-indonesia-sanction-carbon-capture-compression-project"
+  },
+  "p6enerdata": {
+   "judul": "Indonesia launches construction of a 1.8 GtCO2 CCUS project in West Papua",
+   "penerbit": "Enerdata",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/indonesia-launches-construction-18-gtco2-ccus-project-west-papua.html"
+  },
+  "p6fakfak": {
+   "judul": "Pupuk Indonesia gandeng Topsoe dan Toyo, kembangkan pabrik amurea Fakfak",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-11-22",
+   "url": "https://investortrust.id/business/123294/pupuk-indonesia-gandeng-topsoe-dan-toyo-engineering-kembangkan-pabrik-amurea-fakfak"
+  },
+  "p6anggi": {
+   "judul": "PLTMH Anggi I menghemat BBM Rp 6,7 miliar per tahun di Arfak",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-10-29",
+   "url": "https://industri.kontan.co.id/news/pembangkit-listrik-mikro-hidro-anggi-i-menghemat-bbm-rp-67-miliar-per-tahun-di-arfak"
+  },
+  "p6etanol": {
+   "judul": "Papua jadi pusat produksi etanol, pabrik ditarget beroperasi 2027",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://www.cnnindonesia.com/otomotif/20261221102225-579-1441256/papua-jadi-pusat-produksi-etanol-pabrik-ditarget-beroperasi-2027"
+  },
+  "p6detik": {
+   "judul": "ESDM targetkan pabrik bioetanol di Merauke mulai produksi 2027",
+   "penerbit": "detikFinance",
+   "tahun": 2025,
+   "tanggal": "2025-08-08",
+   "url": "https://finance.detik.com/energi/d-8051325/esdm-targetkan-pabrik-bioetanol-di-merauke-mulai-produksi-2027"
+  },
+  "p6kata": {
+   "judul": "Hitung ulang Merauke: siapa menanggung biaya, siapa menikmati hasil (opini)",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-04",
+   "url": "https://katadata.co.id/amp/indepth/opini/6b10ee4e150bf/hitung-ulang-merauke-siapa-menanggung-biaya-siapa-menikmati-hasil"
+  },
+  "p6gp": {
+   "judul": "Sweet Promises, Bitter Reality: Inside the Merauke Sugarcane Project",
+   "penerbit": "Greenpeace Southeast Asia",
+   "tahun": 2025,
+   "tanggal": "2025-12-19",
+   "url": "https://www.greenpeace.org/southeastasia/?p=68196"
+  },
+  "p6sawit": {
+   "judul": "Area of Oil Palm Plantations in Papua Provinces in 2024",
+   "penerbit": "Databoks Katadata (data BPS, angka sementara)",
+   "tahun": 2025,
+   "tanggal": "2025-12-18",
+   "url": "https://databoks.katadata.co.id/en/agroindustry/statistics/694370af35277/area-of-oil-palm-plantations-in-papua-provinces-in-2024"
+  },
+  "p6cangkang": {
+   "judul": "PLN EPI kirim 3.000 ton cangkang sawit dari Merauke ke PLTU Bolok",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://www.metrotvnews.com/read/K5nC14WO-pln-epi-kirim-3-000-ton-cangkang-sawit-dari-merauke-ke-pltu-bolok"
+  },
+  "p6esdmmrk": {
+   "judul": "50% pasokan listrik Kabupaten Merauke bersumber dari EBT dapat diwujudkan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/50-pasokan-listrik-kabupaten-merauke-bersumber-dari-ebt-dapat-diwujudkan"
+  },
+  "p6bps": {
+   "judul": "Jomplang akses listrik rumah: Papua Pegunungan 22% (BPS, Susenas Maret 2026)",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-08-13",
+   "url": "https://katadata.co.id/berita/daerah/6a7dce5cc0978/jomplang-akses-listrik-rumah-papua-pegunungan-22-jawa-bali-hampir-merata"
+  },
+  "p6lisdes": {
+   "judul": "PLN targetkan listriki 199 desa di Papua hingga 2027",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-05",
+   "url": "https://listrikindonesia.com/detail/21692/percepat-pemerataan-listrik-di-papua-pln-targetkan-listriki-199-desa-pada-2027"
+  },
+  "p6nabire": {
+   "judul": "Nabire dapat alokasi PLTS 18 MWp",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-09-05",
+   "url": "https://koran-jakarta.com/2026-09-05/gebrakan-energi-hijau-prabowo-nabire-dapat-alokasi-plts-18-mwp"
+  },
+  "p6freeport": {
+   "judul": "Freeport bidik proyek pembangkit gas Rp16 T rampung awal 2028",
+   "penerbit": "Indonesian Mining Association",
+   "tahun": 2025,
+   "tanggal": "2025-10-13",
+   "url": "https://ima-api.org/freeport-bidik-proyek-pembangkit-gas-rp16-t-rampung-awal-2028/"
+  },
+  "p6urumuka": {
+   "judul": "PLTA Urumuka, berpotensi hasilkan listrik 300 megawatt",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2010,
+   "tanggal": null,
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/plta-urumuka-berpotensi-hasilkan-listrik-300-megawatt"
+  },
+  "p6timika": {
+   "judul": "PLN IP Services hadirkan tambahan kapasitas 5 MW untuk Timika",
+   "penerbit": "JawaPos",
+   "tahun": 2026,
+   "tanggal": "2026-07-26",
+   "url": "https://jawapos.com/nasional/2607260367/pln-ip-services-berhasil-hadirkan-tambahan-kapasitas-5-mw-untuk-mendukung-pertumbuhan-timika"
+  },
+  "p6intan": {
+   "judul": "Kado Natal untuk warga Intan Jaya: listrik 24 jam",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://www.metrotvnews.com/read/k8oCOLP3-kado-natal-untuk-warga-intan-jaya-nikmati-listrik-24-jam-dan-gedung-baru-dprk"
+  },
+  "p6wamena": {
+   "judul": "Jelang Natal, listrik Wamena pulih",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://koran-jakarta.com/2026-12-22/jelang-natal-listrik-wamena-pulih-dan-30140-pelanggan-kembali-terlayani"
+  },
+  "p6okez": {
+   "judul": "Sambut Natal, PLN pastikan pemulihan listrik Wamena dikebut",
+   "penerbit": "Okezone",
+   "tahun": 2026,
+   "tanggal": "2026-12-15",
+   "url": "https://economy.okezone.com/read/2026/12/15/320/3260096/sambut-natal-pln-pastikan-pemulihan-listrik-wamena-dikebut"
+  },
+  "p6wamena8": {
+   "judul": "PLN Wamena: daya listrik 8 MW cukup untuk 5 kabupaten",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-04-12",
+   "url": "https://koran-jakarta.com/2026-04-12/pln-wamena-ungkap-daya-listrik-8-mw-cukup-untuk-5-kabupaten-ini-rinciannya/amp"
+  },
+  "p6papenergy": {
+   "judul": "Program PLTS 100 GWp untuk jangkau ribuan lokasi belum berlistrik",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-24",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ab49a84db74a/program-plts-100-gwp-untuk-jangkau-ribuan-lokasi-yang-belum-berlistrik"
+  },
+  "p6sorong": {
+   "judul": "PLN Indonesia Power pastikan keandalan PLTMG Sorong",
+   "penerbit": "Dunia Energi",
+   "tahun": 2026,
+   "tanggal": "2026-01-27",
+   "url": "https://www.dunia-energi.com/pln-indonesia-power-pastikan-keandalan-pltmg-sorong-jelang-rafi-2026/"
+  },
+  "p6kek": {
+   "judul": "Profil KEK Sorong dan kebutuhan listrik KEK (dibaca lewat data platform)",
+   "penerbit": "Dewan Nasional KEK",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://kek.go.id/investment/distribution/kek-sorong"
+  },
+  "p6gag": {
+   "judul": "Bahlil bantah ada izin tambang baru di Raja Ampat",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-08-04",
+   "url": "https://katadata.co.id/berita/energi/6a71418d0a20c/bahlil-bantah-ada-izin-tambang-baru-di-raja-ampat-hanya-tersisa-gag-nickel"
+  },
+  "p6kompas": {
+   "judul": "Ekspansi sawit di Papua, biodiesel untuk transisi energi belum ramah lingkungan",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-01-29",
+   "url": "https://lestari.kompas.com/read/2026/01/29/140415986/ekspansi-sawit-di-papua-biodiesel-untuk-transisi-energi-belum-ramah"
+  },
+  "p6blm": {
+   "judul": "Rasio elektrifikasi RI 98,56%, Papua Pegunungan jadi prioritas (data 2026)",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.bloombergtechnoz.com/detail-news/114095/rasio-elektrifikasi-ri-98-56-papua-pegunungan-jadi-prioritas/2"
+  }
+ }
+}

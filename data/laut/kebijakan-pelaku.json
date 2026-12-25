@@ -1,0 +1,2277 @@
+{
+  "kebijakan": [
+    {
+      "nama": {
+        "id": "RUPTL PLN 2025-2034",
+        "en": "PLN business plan (RUPTL) 2025-2034"
+      },
+      "nomor": "Kepmen ESDM 188.K/TL.03/MEM.L/2025",
+      "tahun": 2025,
+      "isi": {
+        "id": "Energi laut disebut masih tahap penelitian di beberapa tempat. Tabel rencana memuat PLTAL (arus laut) 40 MW pada 2028 sebagai kuota untuk pengembang swasta: 20 MW di Nusa Tenggara Barat (Lombok 10 MW dan Sumbawa-Bima 10 MW) dan 20 MW di Flores (dua kuota 10 MW). Studi disebut di Selat Larantuka, Selat Sape, dan Maluku.",
+        "en": "Marine energy is described as still at research stage in several places. The plan tables list 40 MW of tidal current (PLTAL) in 2028 as quotas for private developers: 20 MW in West Nusa Tenggara (10 MW Lombok, 10 MW Sumbawa-Bima) and 20 MW in Flores (two 10 MW quotas). Studies are named for the Larantuka Strait, the Sape Strait and Maluku."
+      },
+      "dampak": {
+        "id": "Untuk ombak tidak ada target MW di tabel; hanya ada catatan potensi sekitar 20 MW di Lombok atau Sumbawa dan di NTT (bersama arus) yang perlu kajian, serta daftar potensi PLTGL Natuna 2,2 MW. Proyek energi laut baru masuk sistem bila pasokan dan permintaan, kajian penyambungan, pendanaan, dan harga terpenuhi.",
+        "en": "Waves have no MW target in the tables; there are only notes of about 20 MW potential in Lombok or Sumbawa and in NTT (together with currents) needing study, plus a listed 2.2 MW Natuna wave potential. A marine project enters a system only if supply and demand, grid study, funding and price conditions are met."
+      },
+      "regulasi_id": "kepmen-esdm-188-k-2025",
+      "sumber_ids": [
+        "kp-ruptl"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Perpres percepatan energi terbarukan",
+        "en": "Presidential regulation on accelerating renewables"
+      },
+      "nomor": "Perpres 112/2022",
+      "tahun": 2022,
+      "isi": {
+        "id": "PLT Energi Laut mencakup arus, gelombang, pasang surut, dan beda suhu lapisan laut. Harga beli ditetapkan lewat kesepakatan dengan persetujuan Menteri ESDM, bukan harga patokan tertinggi. Pengadaan lewat pemilihan langsung dengan penawaran kuota kapasitas.",
+        "en": "Marine power plants cover currents, waves, tides and ocean thermal layers. The price is set by agreement with Energy Minister approval, not a ceiling tariff. Procurement is by direct selection with offered capacity quotas."
+      },
+      "dampak": {
+        "id": "Ada jalur beli oleh PLN, tetapi pengembang tidak punya angka tarif acuan untuk menghitung kelayakan sejak awal.",
+        "en": "PLN has a route to buy, but developers have no reference tariff to test viability early."
+      },
+      "regulasi_id": "perpres-112-2022",
+      "sumber_ids": [
+        "kp-p112"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Kebijakan Energi Nasional",
+        "en": "National Energy Policy"
+      },
+      "nomor": "PP 40/2025",
+      "tahun": 2025,
+      "isi": {
+        "id": "Gerakan dan beda suhu lapisan laut diarahkan untuk listrik. Langkah awalnya membangun pembangkit di daerah terpencil yang berpotensi untuk menggantikan energi tak terbarukan.",
+        "en": "Ocean motion and thermal layers are directed to electricity. The first step is building plants in remote areas with potential to replace non-renewable energy."
+      },
+      "dampak": {
+        "id": "Memberi dasar kebijakan untuk proyek pulau kecil yang masih memakai diesel; pasal yang dibaca tidak memberi target MW energi laut.",
+        "en": "Gives a policy basis for small diesel islands; the article read sets no marine MW target."
+      },
+      "regulasi_id": "pp-40-2025",
+      "sumber_ids": [
+        "kp-pp40"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Undang-Undang Kelautan",
+        "en": "Maritime Law"
+      },
+      "nomor": "UU 32/2014 Pasal 20",
+      "tahun": 2014,
+      "isi": {
+        "id": "Pemerintah mengembangkan energi terbarukan dari laut, menetapkannya dalam kebijakan energi nasional, dan memfasilitasi pemanfaatannya di daerah menurut potensi setempat.",
+        "en": "The government develops marine renewable energy, sets it in national energy policy, and facilitates regional use according to local potential."
+      },
+      "dampak": {
+        "id": "Menjadi dasar bagi pemerintah daerah dan KKP untuk ikut mengusulkan proyek.",
+        "en": "A basis for regional governments and the marine ministry to help propose projects."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-uuk"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Rencana Umum Energi Nasional",
+        "en": "National Energy General Plan (RUEN)"
+      },
+      "nomor": "Perpres 22/2017",
+      "tahun": 2017,
+      "isi": {
+        "id": "Menurut kutipan RUPTL dari RUEN, potensi gelombang laut 17.989 MW dengan 0,3 MW terpasang (status 2015). Angka ini potensi, bukan target.",
+        "en": "As quoted by the RUPTL from RUEN, wave potential is 17,989 MW with 0.3 MW installed (2015 status). This is potential, not a target."
+      },
+      "dampak": {
+        "id": "Angkanya jauh lebih besar daripada potensi praktis gelombang 1,99 GW dari studi 2022, jadi keduanya tidak boleh dicampur.",
+        "en": "It is far larger than the 1.99 GW practical wave figure of the 2022 study, so the two must not be mixed."
+      },
+      "regulasi_id": "perpres-22-2017",
+      "sumber_ids": [
+        "kp-ruptl"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Persetujuan kesesuaian ruang laut (KKPRL)",
+        "en": "Marine spatial use approval (KKPRL)"
+      },
+      "nomor": "Kepdirjen PKRL 50/2023",
+      "tahun": 2023,
+      "isi": {
+        "id": "Kegiatan menetap di laut paling singkat 30 hari wajib punya KKPRL. Pemohon menyertakan data arus, gelombang, pasang surut, batimetri, ekosistem, dan mata pencaharian warga. Penilaian teknis paling lama 14 hari kerja setelah berkas lengkap, dengan alasan bila lebih lama.",
+        "en": "Any fixed activity at sea of 30 days or more needs KKPRL. Applicants supply current, wave, tide, bathymetry, ecosystem and livelihood data. Technical assessment takes up to 14 working days after a complete filing, with reasons if longer."
+      },
+      "dampak": {
+        "id": "Data laut dan data sosial harus disiapkan sebelum mengajukan; penilai wajib memperhatikan nelayan tradisional.",
+        "en": "Ocean and social data must be ready before filing; assessors must consider traditional fishers."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-kkprl"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Pemanfaatan kawasan konservasi laut",
+        "en": "Use of marine conservation areas"
+      },
+      "nomor": "Permen KP 7/2025",
+      "tahun": 2025,
+      "isi": {
+        "id": "Pembangkit gelombang, pasang surut, dan arus tercantum sebagai jenis instalasi ketenagalistrikan dalam aturan pemanfaatan kawasan konservasi.",
+        "en": "Wave, tidal range and current plants are listed as electricity installations in the conservation area use rule."
+      },
+      "dampak": {
+        "id": "Lokasi di kawasan konservasi harus diperiksa zonanya lebih dulu; syarat rinci per zona belum ditelaah.",
+        "en": "Sites inside conservation areas need a zone check first; per-zone conditions were not reviewed."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-kp7"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Alur pipa dan kabel bawah laut",
+        "en": "Submarine pipeline and cable corridors"
+      },
+      "nomor": "Kepmen KP 14/2021",
+      "tahun": 2021,
+      "isi": {
+        "id": "Menetapkan alur pipa dan kabel bawah laut beserta titik pendaratannya sebagai acuan penggelaran.",
+        "en": "Sets submarine pipeline and cable corridors and landing points as the reference for laying."
+      },
+      "dampak": {
+        "id": "Kabel listrik dari pembangkit lepas pantai perlu dicocokkan dengan alur ini.",
+        "en": "Export cables from offshore plants must be checked against these corridors."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-kabel"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Rencana strategis KKP 2025-2029",
+        "en": "Marine ministry strategic plan 2025-2029"
+      },
+      "nomor": "Permen KP 18/2025",
+      "tahun": 2025,
+      "isi": {
+        "id": "Menyebut potensi energi terbarukan laut sekitar 60 GW di 17 titik (arus, gelombang, OTEC). Draf renstra Ditjen menargetkan rancang bangun dan instalasi pengembangan energi laut di 3 lokasi sampai 2029.",
+        "en": "Cites about 60 GW of marine renewable potential at 17 points (currents, waves, OTEC). The directorate draft plan targets design and development installations at 3 locations by 2029."
+      },
+      "dampak": {
+        "id": "KKP punya alasan resmi untuk ikut program demonstrasi; target 3 lokasi berasal dari draf, belum tentu naskah akhir.",
+        "en": "The ministry has grounds to join demonstrations; the 3-site target comes from a draft and may differ in the final text."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-kp18",
+        "kp-renstra"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Gagasan Perpres sumber daya kelautan",
+        "en": "Proposed presidential regulation on marine resources"
+      },
+      "nomor": "usulan",
+      "tahun": 2026,
+      "isi": {
+        "id": "Dalam audiensi KKP dengan Dewan Energi Nasional disepakati perlunya Perpres sebagai dasar peta jalan energi laut.",
+        "en": "A marine ministry meeting with the National Energy Council agreed a presidential regulation is needed to ground an ocean energy roadmap."
+      },
+      "dampak": {
+        "id": "Peta jalan energi laut belum ada; ini masih usulan.",
+        "en": "There is no ocean energy roadmap yet; this is still a proposal."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-kkpaud"
+      ]
+    },
+    {
+      "nama": {
+        "id": "RUU Energi Baru dan Energi Terbarukan",
+        "en": "New and Renewable Energy Bill"
+      },
+      "nomor": "RUU",
+      "tahun": 2026,
+      "isi": {
+        "id": "Per 23 Desember 2026 seorang anggota Komisi XII DPR menyebut RUU sekitar 95 persen rampung, dengan sewa jaringan belum disepakati dan target selesai sebelum kuartal I 2027.",
+        "en": "On 23 December 2026 a parliamentary commission member said the bill is about 95 percent complete, with power wheeling unresolved and completion targeted before Q1 2027."
+      },
+      "dampak": {
+        "id": "Belum berlaku; ketentuan khusus energi laut tidak ditemukan dalam pemberitaan yang dibaca.",
+        "en": "Not yet law; no ocean-specific provision was found in the coverage read."
+      },
+      "regulasi_id": null,
+      "sumber_ids": [
+        "kp-ebet"
+      ]
+    }
+  ],
+  "izin": [
+    {
+      "urut": 1,
+      "nama": {
+        "id": "Cek rencana PLN dan kuota",
+        "en": "Check PLN plan and quota"
+      },
+      "instansi": {
+        "id": "PLN dan Kementerian ESDM",
+        "en": "PLN and Energy Ministry"
+      },
+      "ket": {
+        "id": "Pembelian oleh PLN mengacu pada RUPTL. Kuota arus laut 40 MW ada di Nusa Tenggara Barat (Lombok dan Sumbawa-Bima) dan Flores; ombak belum punya kuota di tabel.",
+        "en": "PLN purchases follow the RUPTL. The 40 MW tidal current quota sits in West Nusa Tenggara (Lombok and Sumbawa-Bima) and Flores; waves have no quota in the tables."
+      },
+      "sumber_ids": [
+        "kp-ruptl",
+        "kp-p112"
+      ]
+    },
+    {
+      "urut": 2,
+      "nama": {
+        "id": "Persetujuan KKPRL",
+        "en": "KKPRL approval"
+      },
+      "instansi": {
+        "id": "Kementerian Kelautan dan Perikanan",
+        "en": "Ministry of Marine Affairs and Fisheries"
+      },
+      "ket": {
+        "id": "Wajib untuk instalasi menetap 30 hari atau lebih; sertakan data hidro-oseanografi dan sosial.",
+        "en": "Required for installations fixed for 30 days or more; include ocean and social data."
+      },
+      "sumber_ids": [
+        "kp-kkprl"
+      ]
+    },
+    {
+      "urut": 3,
+      "nama": {
+        "id": "Dokumen lingkungan",
+        "en": "Environmental document"
+      },
+      "instansi": {
+        "id": "Kementerian Lingkungan Hidup atau dinas lingkungan hidup",
+        "en": "Environment ministry or agency"
+      },
+      "ket": {
+        "id": "Daftar Permen LHK 4/2021 yang dibaca memberi ambang untuk angin dan surya, tetapi kategori khusus energi laut tidak ditemukan; jenis dokumen perlu ditanyakan lewat penapisan. Pengembang pilot ombak 125 kW di Sumbawa Barat menyatakan memakai UKL-UPL.",
+        "en": "The 2021 screening list read gives thresholds for wind and solar but no marine category was found; ask for a screening decision. The 125 kW wave pilot developer in West Sumbawa says it used UKL-UPL."
+      },
+      "sumber_ids": [
+        "kp-lhk4",
+        "kp-ingpdf"
+      ]
+    },
+    {
+      "urut": 4,
+      "nama": {
+        "id": "Kabel dan bangunan di laut",
+        "en": "Cables and structures at sea"
+      },
+      "instansi": {
+        "id": "Kementerian Kelautan dan Perikanan",
+        "en": "Marine ministry"
+      },
+      "ket": {
+        "id": "Kabel bawah laut mengikuti alur yang ditetapkan. Pilot di tepi pantai bisa memakai saluran udara pendek.",
+        "en": "Submarine cables follow set corridors. A nearshore pilot can use a short overhead line."
+      },
+      "sumber_ids": [
+        "kp-kabel",
+        "kp-ingpdf"
+      ]
+    },
+    {
+      "urut": 5,
+      "nama": {
+        "id": "Pemilihan pengembang dan harga",
+        "en": "Developer selection and price"
+      },
+      "instansi": {
+        "id": "PLN, disetujui Menteri ESDM",
+        "en": "PLN, approved by the Energy Minister"
+      },
+      "ket": {
+        "id": "Pemilihan langsung berdasarkan kuota kapasitas; harga kesepakatan perlu persetujuan Menteri.",
+        "en": "Direct selection against capacity quota; the negotiated price needs ministerial approval."
+      },
+      "sumber_ids": [
+        "kp-p112"
+      ]
+    }
+  ],
+  "lingkungan": [
+    {
+      "risiko": {
+        "id": "Kebisingan bawah air",
+        "en": "Underwater noise"
+      },
+      "bukti": {
+        "id": "Kajian internasional 2024: untuk 1 sampai 6 perangkat, risiko dianggap cukup rendah. Belum berlaku untuk deretan besar dan belum diuji khusus di perairan Indonesia.",
+        "en": "The 2024 international review treats risk as retired for 1 to 6 devices. This does not cover large arrays and was not tested in Indonesian waters."
+      },
+      "mitigasi": {
+        "id": "Ukur kebisingan latar sebelum pasang dan saat operasi.",
+        "en": "Measure background noise before installation and during operation."
+      },
+      "sumber_ids": [
+        "kp-sos"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Tabrakan biota dengan turbin arus",
+        "en": "Animals colliding with current turbines"
+      },
+      "bukti": {
+        "id": "Penelitian menunjukkan tabrakan kecil kemungkinannya, tetapi bukti belum cukup untuk menutup risiko ini.",
+        "en": "Research suggests collision is unlikely, but evidence is not enough to retire the risk."
+      },
+      "mitigasi": {
+        "id": "Survei mamalia laut, penyu, dan ikan; pantau dengan kamera bawah air; siapkan prosedur henti.",
+        "en": "Survey mammals, turtles and fish; monitor with underwater cameras; prepare shutdown procedures."
+      },
+      "sumber_ids": [
+        "kp-sos"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Medan elektromagnetik dan habitat di jalur kabel",
+        "en": "Cable electromagnetic fields and habitat"
+      },
+      "bukti": {
+        "id": "Untuk skala kecil, risiko medan elektromagnetik dan perubahan habitat dianggap rendah. Data di ekosistem tropis masih perlu ditambah.",
+        "en": "For small scale, electromagnetic and habitat risks are treated as retired. Tropical ecosystem data still need work."
+      },
+      "mitigasi": {
+        "id": "Petakan terumbu dan lamun, hindari jalur kabel di atasnya, tanam atau lindungi kabel.",
+        "en": "Map reefs and seagrass, route cables around them, bury or protect cables."
+      },
+      "sumber_ids": [
+        "kp-sos",
+        "kp-kkprl"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Perubahan arus, sedimen, dan abrasi pantai",
+        "en": "Changes to flow, sediment and coastal erosion"
+      },
+      "bukti": {
+        "id": "Model Selat Larantuka dengan deretan sampai 35 MW menunjukkan arus turun sekitar 0,6 m/s di sebagian selat dan naik sekitar 80 persen di dekat pantai. Untuk sedikit perangkat, kajian internasional menganggap perubahan oseanografi rendah.",
+        "en": "A Larantuka Strait model with arrays up to 35 MW shows currents falling by about 0.6 m/s in places and rising about 80 percent near shore. For few devices the international review treats oceanographic change as low."
+      },
+      "mitigasi": {
+        "id": "Model hidrodinamik dengan turbin sebelum menentukan jumlah dan tata letak; pantau garis pantai.",
+        "en": "Run hydrodynamic models with turbines before fixing number and layout; monitor the shoreline."
+      },
+      "sumber_ids": [
+        "kp-orhan",
+        "kp-sos"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Ruang tangkap dan jalur nelayan",
+        "en": "Fishing grounds and routes"
+      },
+      "bukti": {
+        "id": "Titik potensial Selat Alas berada di area produktif warga; pemerintah provinsi meminta teknologi berjalan bersama nelayan dan tambak.",
+        "en": "Selat Alas candidate points lie in productive community waters; the province asks that the technology coexist with fishers and ponds."
+      },
+      "mitigasi": {
+        "id": "Petakan alat tangkap dan jalur perahu bersama nelayan sebelum memilih titik; sepakati zona larang, kompensasi, dan saluran keluhan.",
+        "en": "Map gear and boat routes with fishers before siting; agree exclusion zones, compensation and a grievance channel."
+      },
+      "sumber_ids": [
+        "kp-gfm",
+        "kp-sos"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Badai, gelombang ekstrem, dan daya tahan",
+        "en": "Storms, extreme waves and survivability"
+      },
+      "bukti": {
+        "id": "Peneliti BRIN menyebut prototipe masih disempurnakan agar bekerja pada gelombang di atas 3 meter. Kajian 2023 memakai data laut selatan Jawa dengan tinggi signifikan sekitar 2 m dan maksimum 5 m.",
+        "en": "BRIN says its prototype is still being refined for waves above 3 m. A 2023 study of the south Java seas reports significant height around 2 m and a maximum of 5 m."
+      },
+      "mitigasi": {
+        "id": "Rancang untuk kondisi ekstrem lokal, uji bertahap, siapkan mode bertahan dan asuransi.",
+        "en": "Design for local extremes, test in stages, provide a survival mode and insurance."
+      },
+      "sumber_ids": [
+        "kp-brin",
+        "kp-waskito"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Korosi dan penempelan biota",
+        "en": "Corrosion and biofouling"
+      },
+      "bukti": {
+        "id": "Tinjauan 2026 menyebut laju penempelan biota dan dinamika gelombang muson sebagai pertimbangan teknis utama di laut tropis. Angka laju untuk lokasi Indonesia tidak diberikan dalam abstraknya.",
+        "en": "A 2026 review names biofouling kinetics and monsoon waves as key tropical design issues. Its abstract gives no site rates."
+      },
+      "mitigasi": {
+        "id": "Uji kupon bahan dan cat di lokasi setahun penuh; jadwalkan pembersihan; dahulukan perangkat dengan mesin di darat atau di atas air.",
+        "en": "Run a year of material and coating coupon tests on site; schedule cleaning; favour devices with machinery ashore or above water."
+      },
+      "sumber_ids": [
+        "kp-pranata"
+      ]
+    },
+    {
+      "risiko": {
+        "id": "Buangan air dingin OTEC",
+        "en": "OTEC cold water discharge"
+      },
+      "bukti": {
+        "id": "Kajian internasional menandai pelepasan air dingin dalam jumlah besar di laut tropis sebagai risiko yang harus dipertimbangkan.",
+        "en": "The international review flags large cold water discharge in tropical waters as a risk to consider."
+      },
+      "mitigasi": {
+        "id": "Modelkan sebaran buangan dan buang di kedalaman yang sesuai; pantau plankton.",
+        "en": "Model the plume, discharge at a suitable depth, monitor plankton."
+      },
+      "sumber_ids": [
+        "kp-sos"
+      ]
+    }
+  ],
+  "pelaku": [
+    {
+      "id": "kp-p-esdm",
+      "nama": "Kementerian ESDM (Ditjen EBTKE)",
+      "jenis": "pemerintah",
+      "peran": {
+        "id": "Kebijakan, pengesahan RUPTL, persetujuan harga.",
+        "en": "Policy, RUPTL approval, price approval."
+      },
+      "org_id": "l_38ba1d6f56",
+      "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+      "sumber_ids": [
+        "kp-p112",
+        "kp-ruptl"
+      ]
+    },
+    {
+      "id": "kp-p-kkp",
+      "nama": "Kementerian Kelautan dan Perikanan",
+      "jenis": "pemerintah",
+      "peran": {
+        "id": "Izin ruang laut, kawasan konservasi, alur kabel, usulan peta jalan.",
+        "en": "Sea space permits, conservation areas, cable corridors, roadmap proposal."
+      },
+      "org_id": null,
+      "url": "https://kkp.go.id/unit-kerja/djpk/publikasi/foto-kegiatan-detail/pYmQ.html",
+      "sumber_ids": [
+        "kp-kkpaud",
+        "kp-kkprl"
+      ]
+    },
+    {
+      "id": "kp-p-den",
+      "nama": "Dewan Energi Nasional",
+      "jenis": "pemerintah",
+      "peran": {
+        "id": "Pembahasan peta jalan energi laut bersama KKP.",
+        "en": "Ocean roadmap discussions with the marine ministry."
+      },
+      "org_id": null,
+      "url": "https://kkp.go.id/unit-kerja/djpk/publikasi/foto-kegiatan-detail/pYmQ.html",
+      "sumber_ids": [
+        "kp-kkpaud"
+      ]
+    },
+    {
+      "id": "kp-p-pln",
+      "nama": "PT PLN (Persero) dan Puslitbang PLN",
+      "jenis": "bumn",
+      "peran": {
+        "id": "Pembeli listrik; riset turbin arus terapung dan generator 200 kW; rencana uji di sekitar Selat Lombok.",
+        "en": "Power buyer; floating current turbine and 200 kW generator research; planned test near Lombok Strait."
+      },
+      "org_id": "su_ed074ff5",
+      "url": "https://konstruksimedia.com/pln-puslitbang-siapkan-terobosan-energi-laut-mahasiswa-diajak-terlibat/",
+      "sumber_ids": [
+        "kp-plnpus",
+        "kp-ruptl"
+      ]
+    },
+    {
+      "id": "kp-p-plnip",
+      "nama": "PT PLN Indonesia Power",
+      "jenis": "bumn",
+      "peran": {
+        "id": "Mitra pilot ombak INGINE; MoU dengan Waves4Power; MoU arus dengan SBS.",
+        "en": "Partner in the INGINE wave pilot; MoU with Waves4Power; tidal current MoU with SBS."
+      },
+      "org_id": "p_5a2e7d0c63",
+      "url": "https://events.development.asia/system/files/materials/2026/06/session-6-yongjun-sung-wave-energy.pdf",
+      "sumber_ids": [
+        "kp-ingpdf",
+        "kp-w4p",
+        "kp-sbs"
+      ]
+    },
+    {
+      "id": "kp-p-pal",
+      "nama": "PT PAL Indonesia",
+      "jenis": "bumn",
+      "peran": {
+        "id": "Membangun struktur terapung untuk pembangkit arus PLN.",
+        "en": "Builds the floating structure for PLN's current plant."
+      },
+      "org_id": null,
+      "url": "https://konstruksimedia.com/pln-puslitbang-siapkan-terobosan-energi-laut-mahasiswa-diajak-terlibat/",
+      "sumber_ids": [
+        "kp-plnpus"
+      ]
+    },
+    {
+      "id": "kp-p-brin",
+      "nama": "Badan Riset dan Inovasi Nasional",
+      "jenis": "riset",
+      "peran": {
+        "id": "Prototipe konverter ombak diuji di Bali dan Pangandaran; desain turbin arus; survei Selat Alas.",
+        "en": "Wave converter prototype trialled in Bali and Pangandaran; current turbine design; Alas Strait survey."
+      },
+      "org_id": "l_973f60de15",
+      "url": "https://brin.go.id/en/news/128672/brin-develops-wave-energy-conversion-technology",
+      "sumber_ids": [
+        "kp-brin",
+        "kp-gfm",
+        "kp-plnpus"
+      ]
+    },
+    {
+      "id": "kp-p-its",
+      "nama": "Institut Teknologi Sepuluh Nopember",
+      "jenis": "kampus",
+      "peran": {
+        "id": "Desain struktur terapung; studi kelayakan arus, ombak, dan panas laut bersama PLN; riset konverter.",
+        "en": "Floating structure design; current, wave and thermal feasibility work with PLN; converter research."
+      },
+      "org_id": "l_e85c3f1dde",
+      "url": "https://www.its.ac.id/news/bersama-pln-its-perkuat-studi-kelayakan-untuk-pembangkit-listrik/",
+      "sumber_ids": [
+        "kp-its",
+        "kp-plnpus"
+      ]
+    },
+    {
+      "id": "kp-p-itb",
+      "nama": "Institut Teknologi Bandung",
+      "jenis": "kampus",
+      "peran": {
+        "id": "Kajian potensi dan biaya energi laut; prastudi kelayakan tahap 2 arus Selat Lombok bersama ViriyaENB.",
+        "en": "Marine energy resource and cost studies; phase 2 pre-feasibility of Lombok Strait tidal current with ViriyaENB."
+      },
+      "org_id": "l_07dd603a7c",
+      "url": "https://itb.ac.id/berita/detail/57943/pembangunan-teknologi-energi-laut-sebagai-langkah-menuju-kemerdekaan-energi",
+      "sumber_ids": [
+        "kp-itb",
+        "kp-itbv"
+      ]
+    },
+    {
+      "id": "kp-p-itk",
+      "nama": "Institut Teknologi Kalimantan",
+      "jenis": "kampus",
+      "peran": {
+        "id": "Turbin Wells untuk sistem kolom air berosilasi bersama BRIN.",
+        "en": "Wells turbine for oscillating water column with BRIN."
+      },
+      "org_id": null,
+      "url": "https://itk.ac.id/en/berita/peneliti-itk-dan-brin-kembangkan-teknologi-wells-turbine-untuk-energi-gelombang-laut-indonesia",
+      "sumber_ids": [
+        "kp-itk"
+      ]
+    },
+    {
+      "id": "kp-p-ui",
+      "nama": "Universitas Indonesia (Teknik)",
+      "jenis": "kampus",
+      "peran": {
+        "id": "Penilaian gelombang selatan Jawa dan simulasi biaya konverter.",
+        "en": "South Java wave assessment and converter cost simulation."
+      },
+      "org_id": null,
+      "url": "https://doi.org/10.14710/kapal.v20i3.60005",
+      "sumber_ids": [
+        "kp-waskito"
+      ]
+    },
+    {
+      "id": "kp-p-aseli",
+      "nama": "Asosiasi Energi Laut Indonesia (ASELI)",
+      "jenis": "masyarakat",
+      "peran": {
+        "id": "Wadah ahli yang menyusun angka potensi dan mendorong kebijakan.",
+        "en": "Expert association that compiled potential figures and advocates policy."
+      },
+      "org_id": null,
+      "url": "https://itb.ac.id/berita/detail/57943/pembangunan-teknologi-energi-laut-sebagai-langkah-menuju-kemerdekaan-energi",
+      "sumber_ids": [
+        "kp-itb",
+        "kp-madi"
+      ]
+    },
+    {
+      "id": "kp-p-ingine",
+      "nama": "INGINE (Korea Selatan)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Pengembang pilot ombak di Tatar, Sumbawa Barat.",
+        "en": "Developer of the wave pilot at Tatar, West Sumbawa."
+      },
+      "org_id": null,
+      "url": "https://events.development.asia/system/files/materials/2026/06/session-6-yongjun-sung-wave-energy.pdf",
+      "sumber_ids": [
+        "kp-ingpdf",
+        "kp-ingnews"
+      ]
+    },
+    {
+      "id": "kp-p-w4p",
+      "nama": "Waves4Power (Swedia)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Konverter pelampung WaveEL; MoU taman gelombang, perwakilan lokal PT Bina Muda Teknikatama.",
+        "en": "WaveEL buoy converter; wave park MoU, local representative PT Bina Muda Teknikatama."
+      },
+      "org_id": null,
+      "url": "https://news.cision.com/waves4power/r/pln-indonesia-power--waves4power-sign-memorandum-of-understanding-to-develop-waveel--wave-power-park,c3688100",
+      "sumber_ids": [
+        "kp-w4p"
+      ]
+    },
+    {
+      "id": "kp-p-hydrowing",
+      "nama": "HydroWing (Inggris)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Rencana proyek arus 10 MW di NTT bersama satu subholding PLN yang tidak disebut namanya.",
+        "en": "Planned 10 MW tidal current project in East Nusa Tenggara with an unnamed PLN subholding."
+      },
+      "org_id": null,
+      "url": "https://www.waterpowermagazine.com/news/hydrowing-to-develop-indonesias-first-tidal-energy-plant/",
+      "sumber_ids": [
+        "kp-hw"
+      ]
+    },
+    {
+      "id": "kp-p-sbs",
+      "nama": "SBS Indonesia / SBS INTL",
+      "jenis": "swasta",
+      "peran": {
+        "id": "Arus Selat Larantuka bersama Indonesia Power: MoU November 2021, studi kelayakan diserahkan April 2022 menurut pengembang; perjanjian jual beli listrik saat itu masih draf.",
+        "en": "Larantuka Strait tidal current with Indonesia Power: MoU November 2021, feasibility study submitted April 2022 per the developer; the power purchase agreement was still a draft then."
+      },
+      "org_id": null,
+      "url": "https://sbstidalenergy.com/sbs-completes-feasibility-study-for-tidal-energy-project-in-indonesia/",
+      "sumber_ids": [
+        "kp-sbs",
+        "kp-sbs22"
+      ]
+    },
+    {
+      "id": "kp-p-minesto",
+      "nama": "Minesto (Swedia)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Penjajakan arus laut; kajian di Nusa Penida dan NTB.",
+        "en": "Current energy development; studies for Nusa Penida and NTB."
+      },
+      "org_id": null,
+      "url": "https://www.waterpowermagazine.com/news/minesto-joins-sweden-indonesia-partnership-to-advance-tidal-energy-projects/",
+      "sumber_ids": [
+        "kp-minesto",
+        "kp-mn22"
+      ]
+    },
+    {
+      "id": "kp-p-bsweden",
+      "nama": "Business Sweden (Sweden-Indonesia Sustainability Partnership)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Mencarikan mitra dan akses pembiayaan bagi perusahaan Swedia.",
+        "en": "Helps Swedish firms find partners and finance."
+      },
+      "org_id": null,
+      "url": "https://www.waterpowermagazine.com/news/minesto-joins-sweden-indonesia-partnership-to-advance-tidal-energy-projects/",
+      "sumber_ids": [
+        "kp-minesto"
+      ]
+    },
+    {
+      "id": "kp-p-brida",
+      "nama": "BRIDA Nusa Tenggara Barat",
+      "jenis": "daerah",
+      "peran": {
+        "id": "Mengawal riset Selat Alas, data lokal, perizinan, dan kampus di NTB.",
+        "en": "Steers Alas Strait research, local data, permitting and NTB universities."
+      },
+      "org_id": null,
+      "url": "https://globalfmlombok.com/29/04/2026/gelar-riset-energi-arus-laut-selat-alas-brida-ntb-libatkan-pln-dan-brin/",
+      "sumber_ids": [
+        "kp-gfm"
+      ]
+    },
+    {
+      "id": "kp-p-uhi",
+      "nama": "University of the Highlands and Islands (Skotlandia)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Anggota konsorsium pilot ombak.",
+        "en": "Member of the wave pilot consortium."
+      },
+      "org_id": null,
+      "url": "https://ingine.co.kr/eng/media/news.php?category=&idx=291&ptype=view",
+      "sumber_ids": [
+        "kp-ingnews"
+      ]
+    },
+    {
+      "id": "kp-p-innovate",
+      "nama": "Innovate UK (Energy Catalyst)",
+      "jenis": "asing",
+      "peran": {
+        "id": "Hibah pilot ombak 720.000 poundsterling dari anggaran 1 juta.",
+        "en": "Grant of GBP 720,000 from a GBP 1 million wave pilot budget."
+      },
+      "org_id": null,
+      "url": "https://ingine.co.kr/eng/media/news.php?category=&idx=291&ptype=view",
+      "sumber_ids": [
+        "kp-ingnews"
+      ]
+    },
+    {
+      "id": "kp-p-tatar",
+      "nama": "Warga Desa Tatar, Sumbawa Barat",
+      "jenis": "masyarakat",
+      "peran": {
+        "id": "Calon pemakai listrik pilot; desa pesisir sekitar 1.800 jiwa.",
+        "en": "Intended users of pilot power; coastal village of about 1,800 people."
+      },
+      "org_id": null,
+      "url": "https://ingine.co.kr/eng/media/news.php?category=&idx=291&ptype=view",
+      "sumber_ids": [
+        "kp-ingnews",
+        "kp-ingpdf"
+      ]
+    },
+    {
+      "id": "kp-p-viriya",
+      "nama": "ViriyaENB",
+      "jenis": "masyarakat",
+      "peran": {
+        "id": "Mitra ITB dalam prastudi kelayakan arus laut Selat Lombok.",
+        "en": "ITB's partner in the Lombok Strait tidal current pre-feasibility study."
+      },
+      "org_id": null,
+      "url": "https://itb.ac.id/berita/itb-dan-viriyaenb-mulai-prastudi-kelayakan-tahap-2-siapkan-pltal-percontohan-pertama-di-selat-lombok/64079",
+      "sumber_ids": [
+        "kp-itbv"
+      ]
+    }
+  ],
+  "tautan": [
+    {
+      "dari": "kp-p-innovate",
+      "ke": "kp-p-ingine",
+      "jenis": "dana",
+      "ket": {
+        "id": "Hibah Energy Catalyst untuk pilot ombak.",
+        "en": "Energy Catalyst grant for the wave pilot."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-ingnews"
+      ]
+    },
+    {
+      "dari": "kp-p-plnip",
+      "ke": "kp-p-ingine",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Proyek demonstrasi komersial bersama.",
+        "en": "Joint commercial demonstration."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-ingpdf"
+      ]
+    },
+    {
+      "dari": "kp-p-uhi",
+      "ke": "kp-p-ingine",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Sama-sama anggota konsorsium pilot ombak.",
+        "en": "Fellow members of the wave pilot consortium."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-ingnews"
+      ]
+    },
+    {
+      "dari": "kp-p-ingine",
+      "ke": "kp-p-tatar",
+      "jenis": "pasok",
+      "ket": {
+        "id": "Listrik pilot akan masuk jaringan lokal.",
+        "en": "Pilot power to feed the local grid."
+      },
+      "status": "usulan",
+      "sumber_ids": [
+        "kp-ingpdf"
+      ]
+    },
+    {
+      "dari": "kp-p-plnip",
+      "ke": "kp-p-w4p",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "MoU taman gelombang; kelanjutan kontrak tidak ditemukan.",
+        "en": "Wave park MoU; no follow-on contract found."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-w4p"
+      ]
+    },
+    {
+      "dari": "kp-p-pln",
+      "ke": "kp-p-hydrowing",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Perjanjian menyusun rencana proyek arus 10 MW, ditandatangani satu subholding PLN yang tidak disebut namanya (2024).",
+        "en": "Agreement to develop plans for a 10 MW tidal current project, signed by an unnamed PLN subholding (2024)."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-hw"
+      ]
+    },
+    {
+      "dari": "kp-p-plnip",
+      "ke": "kp-p-sbs",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "MoU 2021 dan studi Larantuka selesai 2022 menurut pengembang; rencana patungan Indonesia Power 51 dan SBS 49 persen.",
+        "en": "2021 MoU and a Larantuka study completed in 2022 per the developer; planned joint company 51 percent Indonesia Power, 49 percent SBS."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-sbs",
+        "kp-sbs22"
+      ]
+    },
+    {
+      "dari": "kp-p-bsweden",
+      "ke": "kp-p-minesto",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Pendampingan pengembangan pasar.",
+        "en": "Market development support."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-minesto"
+      ]
+    },
+    {
+      "dari": "kp-p-brin",
+      "ke": "kp-p-itk",
+      "jenis": "riset",
+      "ket": {
+        "id": "Riset turbin Wells dan kolom air berosilasi.",
+        "en": "Wells turbine and water column research."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-itk"
+      ]
+    },
+    {
+      "dari": "kp-p-its",
+      "ke": "kp-p-pln",
+      "jenis": "riset",
+      "ket": {
+        "id": "Desain struktur terapung dan studi kelayakan.",
+        "en": "Floating structure design and feasibility work."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-plnpus",
+        "kp-its"
+      ]
+    },
+    {
+      "dari": "kp-p-pal",
+      "ke": "kp-p-pln",
+      "jenis": "pasok",
+      "ket": {
+        "id": "Pembangunan struktur terapung.",
+        "en": "Builds the floating structure."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-plnpus"
+      ]
+    },
+    {
+      "dari": "kp-p-brin",
+      "ke": "kp-p-pln",
+      "jenis": "riset",
+      "ket": {
+        "id": "Desain turbin arus.",
+        "en": "Current turbine design."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-plnpus"
+      ]
+    },
+    {
+      "dari": "kp-p-brida",
+      "ke": "kp-p-brin",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Riset percontohan Selat Alas.",
+        "en": "Alas Strait pilot research."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-gfm"
+      ]
+    },
+    {
+      "dari": "kp-p-brida",
+      "ke": "kp-p-pln",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Data lokal dan perizinan Selat Alas.",
+        "en": "Alas Strait local data and permitting."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-gfm"
+      ]
+    },
+    {
+      "dari": "kp-p-kkp",
+      "ke": "kp-p-den",
+      "jenis": "kerja-sama",
+      "ket": {
+        "id": "Pembahasan peta jalan energi laut.",
+        "en": "Ocean roadmap discussion."
+      },
+      "status": "usulan",
+      "sumber_ids": [
+        "kp-kkpaud"
+      ]
+    },
+    {
+      "dari": "kp-p-kkp",
+      "ke": "kp-p-ingine",
+      "jenis": "izin",
+      "ket": {
+        "id": "KKPRL pilot disebut sudah selesai oleh pengembang.",
+        "en": "Developer says the pilot's KKPRL is complete."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-ingpdf"
+      ]
+    },
+    {
+      "dari": "kp-p-pln",
+      "ke": "kp-p-hydrowing",
+      "jenis": "beli",
+      "ket": {
+        "id": "Pembelian listrik baru bisa setelah studi, pemilihan, dan harga disetujui.",
+        "en": "Purchase needs study, selection and an approved price first."
+      },
+      "status": "usulan",
+      "sumber_ids": [
+        "kp-p112",
+        "kp-hw"
+      ]
+    },
+    {
+      "dari": "kp-p-viriya",
+      "ke": "kp-p-itb",
+      "jenis": "riset",
+      "ket": {
+        "id": "Prastudi kelayakan tahap 2 arus laut Selat Lombok, pengukuran 12 bulan sejak Desember 2026.",
+        "en": "Phase 2 pre-feasibility of Lombok Strait tidal current, 12 months of measurement from December 2026."
+      },
+      "status": "ada",
+      "sumber_ids": [
+        "kp-itbv"
+      ]
+    }
+  ],
+  "riset": [
+    {
+      "judul": {
+        "id": "Potensi gelombang dan kelayakan ekonomi konverter di selatan Jawa",
+        "en": "Evaluating Wave Potential and Assessing the Economic Viability of Wave Energy Converters in the South Java Seas"
+      },
+      "pelaku": [
+        "Kurniawan T. Waskito",
+        "Yanuar Yanuar"
+      ],
+      "tahun": 2023,
+      "temuan": {
+        "id": "Data 2008 sampai 2018: tinggi signifikan sekitar 2 m, periode 10 sampai 14 detik. Simulasi konverter banyak pelampung 130 kW dengan biaya sekitar USD 2,09 juta memberi LCOE USD 91 per MWh. Ini simulasi, bukan hasil operasi. Angka LCOE ini tampak tidak sejalan dengan biaya modalnya: hitungan kasar pemeriksa (asumsi bunga 8 persen, umur 20 tahun, beroperasi penuh sepanjang tahun) sudah di atas USD 180 per MWh, jadi jangan dipakai sebagai acuan.",
+        "en": "2008 to 2018 data: significant height about 2 m, period 10 to 14 s. A simulated 130 kW multi-point absorber costing about USD 2.09 million gives LCOE of USD 91/MWh. This is simulation, not operating data. This LCOE looks inconsistent with the stated capital cost: a rough reviewer check (assumed 8 percent rate, 20 years, full output all year) already gives above USD 180 per MWh, so do not use it as a benchmark."
+      },
+      "doi": "10.14710/kapal.v20i3.60005",
+      "sumber_ids": [
+        "kp-waskito"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Uji konverter gelombang periode pendek dengan roda gigi bertingkat",
+        "en": "Experimental Study of a Wave Energy Converter Using a Unidirectional Cascaded Gear System in a Short-Wave Period"
+      },
+      "pelaku": [
+        "Rizki M. Ariefianto",
+        "Yoyok S. Hadiwidodo",
+        "Shade Rahmawati"
+      ],
+      "tahun": 2022,
+      "temuan": {
+        "id": "Rancangan baru menghasilkan daya pada periode di bawah 2,84 detik, dengan daya maksimum 200 W, saat rancangan lama tidak menghasilkan.",
+        "en": "The new design produces power at periods below 2.84 s, up to 200 W, where the earlier design produced none."
+      },
+      "doi": "10.14716/ijtech.v13i2.5071",
+      "sumber_ids": [
+        "kp-ariefianto"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Kestabilan deret ponton trimaran pada konverter bandul",
+        "en": "Stability Analysis for Trimaran Pontoon Array in Wave Energy Converter Pendulum System"
+      },
+      "pelaku": [
+        "Ridho Hantoro",
+        "Erna Septyaningrum",
+        "I Ketut Aria Pria Utama"
+      ],
+      "tahun": 2022,
+      "temuan": {
+        "id": "Simulasi dan eksperimen mencari susunan ponton yang memberi ayunan bandul terbesar; susunan pertama memberi sudut anggukan terbesar pada periode 9 detik.",
+        "en": "Simulation and experiment sought the pontoon array with the largest pendulum motion; array 1 gave the largest pitch at a 9 s period."
+      },
+      "doi": "10.21278/brod73304",
+      "sumber_ids": [
+        "kp-hantoro"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Kinerja turbin kipas pada kolom air berosilasi",
+        "en": "Experimental Study of the Fan Turbine Performance in Oscillating Water Column"
+      },
+      "pelaku": [
+        "Madi",
+        "Bintari Citra Kurniawan"
+      ],
+      "tahun": 2023,
+      "temuan": {
+        "id": "Model laboratorium menghasilkan rata-rata 0,809 volt pada sekitar 42 putaran per menit; masih skala sangat kecil.",
+        "en": "A lab model averaged 0.809 V at about 42 rpm; still very small scale."
+      },
+      "doi": "10.55981/wave.2023.819",
+      "sumber_ids": [
+        "kp-madi"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Prediksi daya pembangkit gelombang di Pulau Bawean dengan LSTM",
+        "en": "Prediction of the Electric Power by Oscillating Water Column Wave Power Plants on Bawean Island Using LSTM"
+      },
+      "pelaku": [
+        "Risma M. Putri",
+        "Lutfi Hakim",
+        "Dian C. Rini Novitasari"
+      ],
+      "tahun": 2025,
+      "temuan": {
+        "id": "Model deret waktu dari data 2021 sampai 2024 memprediksi daya dengan galat persentase sekitar 0,35 persen terhadap daya hitungan, bukan daya terukur dari alat.",
+        "en": "A time series model on 2021 to 2024 data predicts power with about 0.35 percent error against computed power, not measured device output."
+      },
+      "doi": "10.30598/barekengvol19iss4pp2287-2300",
+      "sumber_ids": [
+        "kp-putri"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Simulasi kolom air berosilasi di Pulau Binongko, Wakatobi",
+        "en": "Sea Wave Energy Simulation of Oscillating Water Column Technology, Binongko Island"
+      },
+      "pelaku": [
+        "Al Mu'min",
+        "Indar Chaerah Gunadin",
+        "Zaenab Muslimin"
+      ],
+      "tahun": 2024,
+      "temuan": {
+        "id": "Tinggi gelombang di lokasi sekitar 0,3 sampai 1,0 m dan hasil simulasi hanya puluhan watt. Tidak semua pantai layak untuk energi ombak.",
+        "en": "Site wave heights are about 0.3 to 1.0 m and simulated output is only tens of watts. Not every coast suits wave power."
+      },
+      "doi": "10.1051/e3sconf/202447301010",
+      "sumber_ids": [
+        "kp-mumin"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Dampak hidrodinamik deret turbin arus di Selat Larantuka",
+        "en": "Potential Hydrodynamic Impacts and Performances of Commercial-Scale Turbine Arrays in the Strait of Larantuka"
+      },
+      "pelaku": [
+        "Kadir Orhan",
+        "Roberto Mayerle"
+      ],
+      "tahun": 2020,
+      "temuan": {
+        "id": "Arus 3 sampai 4 m/s; tata letak deret sangat memengaruhi hasil; daya hampir nol saat pasang perbani.",
+        "en": "Currents reach 3 to 4 m/s; array layout strongly affects output; power is negligible at neap tide."
+      },
+      "doi": "10.3390/jmse8030223",
+      "sumber_ids": [
+        "kp-orhan"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Kelayakan listrik arus laut di Selat Capalulu, Maluku Utara",
+        "en": "Tidal current power in Capalulu strait, North Maluku: A feasibility study"
+      },
+      "pelaku": [
+        "Alamsyah Kurniawan",
+        "Munawir Bintang Pratama"
+      ],
+      "tahun": 2024,
+      "temuan": {
+        "id": "Skenario 90 turbin kecil sampai 22 GWh per tahun; LCOE Rp5.930 per kWh, jauh di atas tarif nasional yang dipakai penulis dan dekat biaya diesel Rp5.804.",
+        "en": "A 90 small turbine scenario yields up to 22 GWh a year; LCOE IDR 5,930/kWh, far above the national tariff used and close to diesel at IDR 5,804."
+      },
+      "doi": "10.61435/ijred.2024.60132",
+      "sumber_ids": [
+        "kp-kurniawan"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Sumber daya arus di Selat Patinti",
+        "en": "Tidal Current Energy Resources Assessment in the Patinti Strait, Indonesia"
+      },
+      "pelaku": [
+        "Franto Novico",
+        "Evi H. Sudjono"
+      ],
+      "tahun": 2021,
+      "temuan": {
+        "id": "Arus sampai 2,5 m/s di titik terbaik; jam operasi di dua titik amatan 69 dan 74,5 persen menurut model.",
+        "en": "Currents reach up to 2.5 m/s at the best point; operating hours at the two observation points are 69 and 74.5 percent according to the model."
+      },
+      "doi": "10.14710/ijred.2021.35003",
+      "sumber_ids": [
+        "kp-novico"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Potensi arus di Selat Lepar, Bangka Belitung",
+        "en": "Hydrodynamic Model and Tidal Current Energy Potential in Lepar Strait, Indonesia"
+      },
+      "pelaku": [
+        "Harman Ajiwibowo",
+        "Munawir Bintang Pratama"
+      ],
+      "tahun": 2022,
+      "temuan": {
+        "id": "Arus sampai 1,5 m/s di celah utara; jauh di bawah lokasi Larantuka dan Lombok.",
+        "en": "Currents reach 1.5 m/s in northern gaps, far below Larantuka and Lombok sites."
+      },
+      "doi": "10.14710/ijred.2022.37028",
+      "sumber_ids": [
+        "kp-ajiwibowo"
+      ]
+    },
+    {
+      "judul": {
+        "id": "OTEC pada anjungan migas pascaoperasi untuk wisata edukasi",
+        "en": "Potential of Edu-Ecotourism Based on OTEC Utilizing Indonesian Post-Operation Offshore Oil and Gas Facilities"
+      },
+      "pelaku": [
+        "Fadrian Athaya Muzhaffar",
+        "Mukhtasor",
+        "Shade Rahmawati"
+      ],
+      "tahun": 2026,
+      "temuan": {
+        "id": "Kajian pustaka tentang konsep unit sekitar 20 kW bersih yang digabung wisata edukasi; belum dibangun.",
+        "en": "A literature study of a roughly 20 kW net unit combined with educational tourism; not built."
+      },
+      "doi": "10.1051/bioconf/202621609004",
+      "sumber_ids": [
+        "kp-athaya"
+      ]
+    },
+    {
+      "judul": {
+        "id": "Menggabungkan energi laut dan pelindung pantai hibrida",
+        "en": "Integrating marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia"
+      },
+      "pelaku": [
+        "Nicholas Pranata",
+        "Chih Ping Tso",
+        "Gooi Mee Chen"
+      ],
+      "tahun": 2026,
+      "temuan": {
+        "id": "Tinjauan mengusulkan konverter ombak yang menyatu dengan struktur pelindung pantai, dengan analisis multikriteria untuk tata ruang pesisir dan pembiayaan campuran.",
+        "en": "The review proposes wave converters built into coastal protection, with multi-criteria screening for coastal zoning and blended finance."
+      },
+      "doi": "10.1007/s44289-026-00197-3",
+      "sumber_ids": [
+        "kp-pranata"
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "pertanyaan": {
+        "id": "Berapa daya gelombang nyata di titik calon di selatan Jawa, barat Sumatra, NTB, dan NTT?",
+        "en": "What is the real wave power at candidate points in south Java, west Sumatra, NTB and NTT?"
+      },
+      "cara": {
+        "id": "Pasang pelampung gelombang di tiga sampai empat titik selama minimal satu tahun dan cocokkan dengan data reanalisis.",
+        "en": "Deploy wave buoys at three to four points for at least a year and calibrate reanalysis."
+      },
+      "keluaran": {
+        "id": "Tabel daya per bulan dan kejadian ekstrem, data terbuka.",
+        "en": "Monthly power and extreme event tables, open data."
+      },
+      "lama_bulan": 18,
+      "siapa": {
+        "id": "BRIN, ITS, ITB, BMKG",
+        "en": "BRIN, ITS, ITB, weather agency"
+      }
+    },
+    {
+      "pertanyaan": {
+        "id": "Apakah pilot ombak di Tatar menghasilkan listrik sesuai rancangan?",
+        "en": "Does the Tatar wave pilot deliver its designed power?"
+      },
+      "cara": {
+        "id": "Pengukuran independen produksi, waktu mati, kerusakan, dan biaya selama setahun setelah komisioning.",
+        "en": "Independent metering of output, downtime, failures and cost for a year after commissioning."
+      },
+      "keluaran": {
+        "id": "Faktor kapasitas dan biaya per kWh terukur.",
+        "en": "Measured capacity factor and cost per kWh."
+      },
+      "lama_bulan": 15,
+      "siapa": {
+        "id": "Kampus NTB dan ITS bersama PLN Indonesia Power",
+        "en": "NTB universities and ITS with PLN Indonesia Power"
+      }
+    },
+    {
+      "pertanyaan": {
+        "id": "Pulau diesel mana yang paling layak dilayani ombak atau arus dibanding surya dan baterai?",
+        "en": "Which diesel islands are best served by waves or currents compared with solar and batteries?"
+      },
+      "cara": {
+        "id": "Gabungkan data beban PLTD, gelombang, arus, dan jarak pantai; hitung biaya berpasangan.",
+        "en": "Combine diesel load, wave, current and shore distance data; compare costs side by side."
+      },
+      "keluaran": {
+        "id": "Daftar pulau berperingkat.",
+        "en": "Ranked island list."
+      },
+      "lama_bulan": 9,
+      "siapa": {
+        "id": "PLN, Ditjen EBTKE, kampus",
+        "en": "PLN, energy directorate, universities"
+      }
+    },
+    {
+      "pertanyaan": {
+        "id": "Berapa laju korosi dan penempelan biota di laut tropis untuk bahan lokal?",
+        "en": "What corrosion and fouling rates do local materials see in tropical seas?"
+      },
+      "cara": {
+        "id": "Uji kupon bahan dan cat di dua lokasi selama 12 bulan.",
+        "en": "Coupon tests of materials and coatings at two sites for 12 months."
+      },
+      "keluaran": {
+        "id": "Panduan pilihan bahan dan jadwal perawatan.",
+        "en": "Material and maintenance guide."
+      },
+      "lama_bulan": 14,
+      "siapa": {
+        "id": "BRIN dan ITS dengan PT PAL",
+        "en": "BRIN and ITS with PT PAL"
+      }
+    },
+    {
+      "pertanyaan": {
+        "id": "Bagaimana perangkat memengaruhi nelayan, dan syarat apa yang membuat warga menerima?",
+        "en": "How do devices affect fishers, and what terms earn community acceptance?"
+      },
+      "cara": {
+        "id": "Pemetaan partisipatif alat tangkap dan jalur perahu, lalu survei sebelum dan sesudah.",
+        "en": "Participatory mapping of gear and boat routes, then before and after surveys."
+      },
+      "keluaran": {
+        "id": "Protokol persetujuan warga dan kompensasi.",
+        "en": "Consent and compensation protocol."
+      },
+      "lama_bulan": 12,
+      "siapa": {
+        "id": "Kampus setempat, dinas kelautan, kelompok nelayan",
+        "en": "Local universities, marine agency, fisher groups"
+      }
+    },
+    {
+      "pertanyaan": {
+        "id": "Apakah konverter ombak pada pemecah gelombang memberi listrik sekaligus melindungi pantai?",
+        "en": "Can converters on breakwaters give power and protect the coast?"
+      },
+      "cara": {
+        "id": "Uji kolam gelombang lalu satu modul pada bangunan pantai yang sudah direncanakan.",
+        "en": "Wave tank tests then one module on an already planned coastal structure."
+      },
+      "keluaran": {
+        "id": "Rancangan baku dan tambahan biaya terhadap pemecah gelombang biasa.",
+        "en": "Reference design and extra cost over a plain breakwater."
+      },
+      "lama_bulan": 24,
+      "siapa": {
+        "id": "ITS, BRIN, Kementerian PU, pemda",
+        "en": "ITS, BRIN, public works ministry, local government"
+      }
+    },
+    {
+      "pertanyaan": {
+        "id": "Skema harga apa yang membuat proyek percontohan energi laut bisa dibiayai?",
+        "en": "What price scheme makes marine pilots financeable?"
+      },
+      "cara": {
+        "id": "Bandingkan harga kesepakatan, hibah modal, dan lelang kuota dengan data biaya pilot.",
+        "en": "Compare negotiated price, capital grants and quota auctions using pilot cost data."
+      },
+      "keluaran": {
+        "id": "Usulan aturan harga untuk ESDM.",
+        "en": "Price rule proposal for the Energy Ministry."
+      },
+      "lama_bulan": 8,
+      "siapa": {
+        "id": "Kampus, PLN, ESDM, Kementerian Keuangan",
+        "en": "Universities, PLN, energy and finance ministries"
+      }
+    }
+  ],
+  "kerja_sama": [
+    {
+      "nama": {
+        "id": "Pilot ombak Tatar, Sumbawa Barat",
+        "en": "Tatar wave pilot, West Sumbawa"
+      },
+      "pihak": {
+        "id": "INGINE, PLN Indonesia Power, University of the Highlands and Islands, Innovate UK",
+        "en": "INGINE, PLN Indonesia Power, University of the Highlands and Islands, Innovate UK"
+      },
+      "bentuk": {
+        "id": "Konsorsium berhibah",
+        "en": "Grant-funded consortium"
+      },
+      "langkah_awal": {
+        "id": "Konfirmasi status komisioning dan sepakati pengukuran independen.",
+        "en": "Confirm commissioning status and agree independent metering."
+      },
+      "kesiapan": 3,
+      "sumber_ids": [
+        "kp-ingpdf",
+        "kp-ingnews"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Taman gelombang WaveEL",
+        "en": "WaveEL wave parks"
+      },
+      "pihak": {
+        "id": "PLN Indonesia Power dan Waves4Power",
+        "en": "PLN Indonesia Power and Waves4Power"
+      },
+      "bentuk": {
+        "id": "MoU",
+        "en": "MoU"
+      },
+      "langkah_awal": {
+        "id": "Tanyakan apakah MoU 2022 masih berlaku dan tetapkan satu lokasi uji.",
+        "en": "Ask whether the 2022 MoU still stands and name one test site."
+      },
+      "kesiapan": 1,
+      "sumber_ids": [
+        "kp-w4p"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Percontohan arus Selat Alas",
+        "en": "Alas Strait current pilot"
+      },
+      "pihak": {
+        "id": "BRIDA NTB, PLN, BRIN",
+        "en": "NTB research agency, PLN, BRIN"
+      },
+      "bentuk": {
+        "id": "Riset bersama",
+        "en": "Joint research"
+      },
+      "langkah_awal": {
+        "id": "Kajian lingkungan dan sosial di Pringgabaya.",
+        "en": "Environmental and social study at Pringgabaya."
+      },
+      "kesiapan": 2,
+      "sumber_ids": [
+        "kp-gfm"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Prastudi kelayakan arus Selat Lombok tahap 2",
+        "en": "Lombok Strait tidal current pre-feasibility, phase 2"
+      },
+      "pihak": {
+        "id": "ITB dan ViriyaENB",
+        "en": "ITB and ViriyaENB"
+      },
+      "bentuk": {
+        "id": "Pengukuran batimetri, arus, habitat, dan dasar laut selama 12 bulan di sekitar Nusa Penida",
+        "en": "12 months of bathymetry, current, habitat and seabed surveys around Nusa Penida"
+      },
+      "langkah_awal": {
+        "id": "Sepakati berbagi data dasar lingkungan dengan pemda dan PLN.",
+        "en": "Agree on sharing environmental baseline data with local governments and PLN."
+      },
+      "kesiapan": 2,
+      "sumber_ids": [
+        "kp-itbv"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Proyek arus NTT bersama HydroWing",
+        "en": "NTT current project with HydroWing"
+      },
+      "pihak": {
+        "id": "Subholding PLN dan HydroWing",
+        "en": "PLN subholding and HydroWing"
+      },
+      "bentuk": {
+        "id": "Perjanjian studi",
+        "en": "Study agreement"
+      },
+      "langkah_awal": {
+        "id": "Terbitkan hasil survei batimetri dan arus serta jadwal.",
+        "en": "Publish bathymetry and current results and a schedule."
+      },
+      "kesiapan": 2,
+      "sumber_ids": [
+        "kp-hw"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Arus Nusa Penida dan NTB bersama Minesto",
+        "en": "Nusa Penida and NTB currents with Minesto"
+      },
+      "pihak": {
+        "id": "Minesto, mitra lokal, Business Sweden",
+        "en": "Minesto, local partners, Business Sweden"
+      },
+      "bentuk": {
+        "id": "Kajian kelayakan dan penjajakan",
+        "en": "Feasibility and market development"
+      },
+      "langkah_awal": {
+        "id": "Sebutkan mitra lokal dan titik ukur.",
+        "en": "Name local partners and measurement points."
+      },
+      "kesiapan": 1,
+      "sumber_ids": [
+        "kp-minesto",
+        "kp-mn22"
+      ]
+    },
+    {
+      "nama": {
+        "id": "Konversi ombak bersama kampus",
+        "en": "Wave conversion research network"
+      },
+      "pihak": {
+        "id": "BRIN, ITK, ITS, UI",
+        "en": "BRIN, ITK, ITS, UI"
+      },
+      "bentuk": {
+        "id": "Jejaring riset dan fasilitas uji",
+        "en": "Research network and test facility"
+      },
+      "langkah_awal": {
+        "id": "Sepakati satu lokasi uji laut bersama dan format data.",
+        "en": "Agree a shared sea test site and data format."
+      },
+      "kesiapan": 1,
+      "sumber_ids": [
+        "kp-brin",
+        "kp-itk",
+        "kp-waskito"
+      ]
+    },
+    {
+      "nama": {
+        "id": "OTEC bersama Jepang",
+        "en": "OTEC with Japan"
+      },
+      "pihak": {
+        "id": "Balitbang ESDM, Saga University, perusahaan Jepang",
+        "en": "Energy research agency, Saga University, Japanese firms"
+      },
+      "bentuk": {
+        "id": "Penjajakan lama, peta jalan riset 2013 sampai 2022",
+        "en": "Old exploration, research roadmap 2013 to 2022"
+      },
+      "langkah_awal": {
+        "id": "Telusuri apa yang terlaksana sebelum membuka kerja sama baru.",
+        "en": "Trace what was delivered before opening a new one."
+      },
+      "kesiapan": 0,
+      "sumber_ids": [
+        "kp-otecjp"
+      ]
+    }
+  ],
+  "tindakan": {
+    "pemerintah": [
+      {
+        "isi": {
+          "id": "Terbitkan peta jalan energi laut yang memisahkan ombak, arus, pasang surut, panas laut, dan salinitas, dengan angka potensi teoritis, teknis, dan praktis.",
+          "en": "Publish an ocean roadmap separating waves, currents, tides, thermal and salinity, with theoretical, technical and practical potential."
+        },
+        "waktu": "2027"
+      },
+      {
+        "isi": {
+          "id": "Tetapkan jalur penapisan lingkungan dan contoh berkas KKPRL untuk perangkat energi laut skala pilot.",
+          "en": "Set an environmental screening route and a sample KKPRL file for pilot marine devices."
+        },
+        "waktu": "2027"
+      },
+      {
+        "isi": {
+          "id": "Sediakan harga khusus atau hibah modal untuk percontohan di pulau berdiesel.",
+          "en": "Offer a pilot price or capital grant on diesel islands."
+        },
+        "waktu": "2027 sampai 2028"
+      }
+    ],
+    "swasta": [
+      {
+        "isi": {
+          "id": "Ukur sumber daya minimal setahun sebelum menjanjikan kapasitas.",
+          "en": "Measure the resource for at least a year before promising capacity."
+        },
+        "waktu": "2027"
+      },
+      {
+        "isi": {
+          "id": "Terbitkan data produksi, gangguan, dan biaya pilot.",
+          "en": "Publish pilot output, fault and cost data."
+        },
+        "waktu": "setelah komisioning"
+      },
+      {
+        "isi": {
+          "id": "Libatkan bengkel dan galangan lokal untuk struktur dan perawatan.",
+          "en": "Use local workshops and shipyards for structures and upkeep."
+        },
+        "waktu": "2027 sampai 2029"
+      }
+    ],
+    "kampus": [
+      {
+        "isi": {
+          "id": "Bangun jaringan pelampung ukur dan basis data gelombang bersama.",
+          "en": "Build a shared wave buoy network and database."
+        },
+        "waktu": "2027 sampai 2028"
+      },
+      {
+        "isi": {
+          "id": "Lakukan pengukuran independen pada pilot ombak dan arus.",
+          "en": "Meter wave and current pilots independently."
+        },
+        "waktu": "2027 sampai 2029"
+      },
+      {
+        "isi": {
+          "id": "Uji bahan tahan korosi dan penempelan biota.",
+          "en": "Test corrosion and fouling resistant materials."
+        },
+        "waktu": "2027"
+      }
+    ],
+    "daerah": [
+      {
+        "isi": {
+          "id": "Petakan bersama nelayan ruang tangkap dan jalur perahu di titik calon.",
+          "en": "Map fishing grounds and boat routes with fishers at candidate points."
+        },
+        "waktu": "2027"
+      },
+      {
+        "isi": {
+          "id": "Masukkan titik energi laut ke rencana tata ruang provinsi.",
+          "en": "Put marine energy points into provincial spatial plans."
+        },
+        "waktu": "saat revisi tata ruang"
+      },
+      {
+        "isi": {
+          "id": "Bentuk tim data dan perizinan seperti pokja BRIDA NTB.",
+          "en": "Form a data and permitting team like the NTB working groups."
+        },
+        "waktu": "2027"
+      }
+    ]
+  },
+  "isu": [
+    {
+      "id": "kp-i1",
+      "kat": "biaya",
+      "pihak": {
+        "id": "Penulis studi Capalulu",
+        "en": "Capalulu study authors"
+      },
+      "ket": {
+        "id": "Biaya listrik arus skala kecil masih jauh di atas tarif nasional, hanya dekat dengan biaya diesel.",
+        "en": "Small current power costs remain far above the national tariff, only near diesel cost."
+      },
+      "sumber_ids": [
+        "kp-kurniawan"
+      ]
+    },
+    {
+      "id": "kp-i2",
+      "kat": "biaya",
+      "pihak": {
+        "id": "INGINE",
+        "en": "INGINE"
+      },
+      "ket": {
+        "id": "Proyeksi pengembang untuk 20 MW ombak: modal sekitar USD 80 juta dan LCOE di bawah USD 200 per MWh. Belum dibuktikan operasi dan berbeda jauh dari simulasi akademik USD 91 per MWh. Angka akademik itu sendiri diragukan karena tidak sejalan dengan biaya modalnya.",
+        "en": "Developer projection for 20 MW of waves: about USD 80 million capex and LCOE under USD 200/MWh. Unproven and far from an academic simulation of USD 91/MWh. The academic figure is itself doubtful because it does not fit its own capital cost."
+      },
+      "sumber_ids": [
+        "kp-ingpdf",
+        "kp-waskito"
+      ]
+    },
+    {
+      "id": "kp-i3",
+      "kat": "teknis",
+      "pihak": {
+        "id": "BRIN",
+        "en": "BRIN"
+      },
+      "ket": {
+        "id": "Prototipe ombak sudah diuji lapangan tetapi hasilnya masih perlu disempurnakan; angka daya tidak diumumkan.",
+        "en": "The wave prototype was field tested but needs refinement; no power figures were released."
+      },
+      "sumber_ids": [
+        "kp-brin"
+      ]
+    },
+    {
+      "id": "kp-i4",
+      "kat": "teknis",
+      "pihak": {
+        "id": "Peneliti Larantuka",
+        "en": "Larantuka researchers"
+      },
+      "ket": {
+        "id": "Keluaran arus turun hampir nol saat pasang perbani, sehingga tetap perlu cadangan atau baterai.",
+        "en": "Current output is negligible at neap tide, so backup or storage is still needed."
+      },
+      "sumber_ids": [
+        "kp-orhan"
+      ]
+    },
+    {
+      "id": "kp-i5",
+      "kat": "lingkungan",
+      "pihak": {
+        "id": "OES-Environmental",
+        "en": "OES-Environmental"
+      },
+      "ket": {
+        "id": "Bukti risiko untuk deretan besar dan ekosistem tropis belum cukup.",
+        "en": "Evidence for large arrays and tropical ecosystems is still thin."
+      },
+      "sumber_ids": [
+        "kp-sos"
+      ]
+    },
+    {
+      "id": "kp-i6",
+      "kat": "sosial",
+      "pihak": {
+        "id": "BRIDA NTB",
+        "en": "NTB research agency"
+      },
+      "ket": {
+        "id": "Titik potensial berada di area produktif warga; nelayan dan petambak harus ikut sejak awal.",
+        "en": "Candidate points are in productive community areas; fishers and pond farmers must be involved early."
+      },
+      "sumber_ids": [
+        "kp-gfm"
+      ]
+    },
+    {
+      "id": "kp-i7",
+      "kat": "kebijakan",
+      "pihak": {
+        "id": "Pengembang energi laut",
+        "en": "Marine energy developers"
+      },
+      "ket": {
+        "id": "Tidak ada tarif acuan; harga dinegosiasikan per proyek dan menunggu persetujuan Menteri.",
+        "en": "There is no reference tariff; prices are negotiated per project and await ministerial approval."
+      },
+      "sumber_ids": [
+        "kp-p112"
+      ]
+    },
+    {
+      "id": "kp-i8",
+      "kat": "kebijakan",
+      "pihak": {
+        "id": "PLN",
+        "en": "PLN"
+      },
+      "ket": {
+        "id": "Energi laut masih dianggap tahap penelitian dan baru masuk bila kelayakan sistem setempat terpenuhi.",
+        "en": "Marine energy is still treated as research and enters only if local system conditions are met."
+      },
+      "sumber_ids": [
+        "kp-ruptl"
+      ]
+    },
+    {
+      "id": "kp-i9",
+      "kat": "kebijakan",
+      "pihak": {
+        "id": "Publik dan investor",
+        "en": "Public and investors"
+      },
+      "ket": {
+        "id": "Angka 40 MW pernah disiarkan sebagai gelombang laut, padahal tabel RUPTL mencatatnya sebagai arus laut.",
+        "en": "The 40 MW was reported as wave power, while RUPTL tables record it as tidal current."
+      },
+      "sumber_ids": [
+        "kp-detik25",
+        "kp-ruptl"
+      ]
+    }
+  ],
+  "beda_dengan_platform": [
+    {
+      "id": "Isi lama menyebut tidak ada target MW energi laut di tabel RUPTL 2025-2034 (bab pasar dan linimasa 26 Mei 2026). Tabel RUPTL yang diperiksa memuat PLTAL 40 MW pada 2028: Nusa Tenggara Barat 20 MW (Lombok dan Sumbawa-Bima) dan Flores 20 MW.",
+      "en": "The existing content says the RUPTL 2025-2034 tables have no marine MW target. The tables checked list 40 MW of tidal current in 2028: 20 MW in West Nusa Tenggara (Lombok and Sumbawa-Bima) and 20 MW in Flores."
+    },
+    {
+      "id": "Potensi gelombang: isi lama memakai 1,99 GW praktis (studi 2022). RUEN, seperti dikutip RUPTL, mencatat 17.989 MW potensi dengan 0,3 MW terpasang pada 2015. ASELI dikutip dengan 141,47 GW teoritis dalam satu makalah 2023. Ketiganya berbeda definisi dan tidak dijumlahkan.",
+      "en": "Wave potential: existing content uses 1.99 GW practical (2022 study). RUEN, as quoted by RUPTL, records 17,989 MW with 0.3 MW installed in 2015. A 2023 paper quotes ASELI at 141.47 GW theoretical. Different definitions, not to be added."
+    },
+    {
+      "id": "Isi lama menyebut kapasitas energi laut nol. RUEN mencatat 0,3 MW gelombang terpasang pada 2015; keberadaan dan status operasi unit itu sekarang tidak terverifikasi.",
+      "en": "Existing content says installed marine capacity is zero. RUEN records 0.3 MW of wave capacity in 2015; whether it still exists or operates is unverified."
+    },
+    {
+      "id": "Total potensi resmi tidak seragam: 63 GW (isi lama), sekitar 60 GW (Permen KP 18/2025), dan 288 GW termasuk angin lepas pantai (draf renstra Ditjen KKP).",
+      "en": "Official totals differ: 63 GW (existing), about 60 GW (Permen KP 18/2025), and 288 GW including offshore wind (marine directorate draft plan)."
+    },
+    {
+      "id": "Isi lama hanya menyebut KKPRL lazim dibutuhkan dan perlu diperiksa. Pedoman 2023 mewajibkannya untuk kegiatan menetap 30 hari atau lebih, dengan penilaian teknis paling lama 14 hari kerja yang bisa lewat bila diberi alasan.",
+      "en": "Existing content says KKPRL is usually needed and should be checked. The 2023 guide makes it mandatory for activities fixed 30 days or more, with a 14 working day technical assessment that may overrun with reasons."
+    },
+    {
+      "id": "Isi lama tidak memuat pilot ombak INGINE di Sumbawa Barat, uji prototipe BRIN, maupun MoU Waves4Power.",
+      "en": "Existing content omits the INGINE wave pilot, BRIN's prototype trials and the Waves4Power MoU."
+    }
+  ],
+  "celah": [
+    {
+      "id": "Status terkini pilot ombak 125 kW di Tatar tidak terkonfirmasi: target akhir 2025 dan Maret 2026 tidak diikuti berita komisioning; paparan Juni 2026 menyebut izin selesai tetapi tidak menyebut sudah beroperasi. Nama pantai berbeda (Punak atau Tatar).",
+      "en": "The 125 kW Tatar wave pilot status is unconfirmed: end-2025 and March 2026 targets have no commissioning report; a June 2026 deck says permits are complete but not that it operates. Beach names differ (Punak or Tatar)."
+    },
+    {
+      "id": "Ambang Amdal atau UKL-UPL khusus pembangkit energi laut tidak ditemukan.",
+      "en": "No marine-specific environmental assessment threshold was found."
+    },
+    {
+      "id": "Harga beli listrik energi laut yang pernah disepakati di Indonesia tidak ditemukan.",
+      "en": "No agreed Indonesian marine power price was found."
+    },
+    {
+      "id": "Isi peraturan KKPRL terbaru sesudah PP 28/2025 tidak diperiksa lengkap; rujukan teknis yang dibaca dari 2023.",
+      "en": "Post PP 28/2025 KKPRL procedure was not fully checked; the technical guide read is from 2023."
+    },
+    {
+      "id": "Lampiran RUEN tidak dibaca langsung; angka gelombang 17.989 MW dikutip dari RUPTL.",
+      "en": "The RUEN annex was not read directly; the 17,989 MW wave figure is quoted from RUPTL."
+    },
+    {
+      "id": "Keanggotaan Indonesia di IEA Ocean Energy Systems tidak terkonfirmasi. Daftar 16 negara OES-Environmental fase 2024-2028 tidak memuat Indonesia, tetapi laporan tahunan OES 2025 mencantumkan Indonesia sebagai peserta tugas pemodelan numerik energi pasang surut.",
+      "en": "Indonesia's IEA Ocean Energy Systems membership is unconfirmed. The 16-country OES-Environmental list for 2024-2028 omits Indonesia, but the OES 2025 annual report lists Indonesia as a participant in the tidal energy numerical modelling task."
+    },
+    {
+      "id": "Kerja sama Korea untuk OTEC atau arus dan status kerja sama OTEC Jepang tidak ditemukan.",
+      "en": "No Korean OTEC or current cooperation and no current status of the Japanese OTEC work were found."
+    },
+    {
+      "id": "Riset pasang surut bendungan dan beda kadar garam di Indonesia tidak ditemukan dalam pencarian ini.",
+      "en": "No Indonesian tidal barrage or salinity gradient research was found in this search."
+    },
+    {
+      "id": "Makalah dibaca sebatas abstrak; afiliasi penulis tidak selalu tercantum. Potensi daya rata-rata dalam satu abstrak (ratusan MW per meter) tampak salah satuan dan tidak dipakai.",
+      "en": "Papers were read at abstract level; affiliations are not always given. One abstract's wave power figure (hundreds of MW per metre) looks like a unit error and was not used."
+    },
+    {
+      "id": "Angka kesiapan kerja sama: 0 gagasan lama, 1 MoU atau penjajakan, 2 studi berjalan, 3 proyek berizin atau berdana, 4 beroperasi. Penilaian ini asumsi peneliti.",
+      "en": "Readiness scale: 0 old idea, 1 MoU or exploration, 2 study under way, 3 permitted or funded project, 4 operating. This rating is the researcher's assumption."
+    },
+    {
+      "id": "Status Tidal Bridge dan Nova Innovation pada 2026 tidak diperiksa ulang; beberapa situs berita menolak akses.",
+      "en": "The 2026 status of Tidal Bridge and Nova Innovation was not rechecked; some news sites refused access."
+    }
+  ],
+  "sumber": [
+    {
+      "id": "kp-ruptl",
+      "judul": "RUPTL PT PLN (Persero) 2025-2034",
+      "penerbit": "PT PLN (Persero); disahkan Kementerian ESDM",
+      "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+      "tahun": 2025,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-p112",
+      "judul": "Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan",
+      "penerbit": "Pemerintah RI (JDIH BPK)",
+      "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+      "tahun": 2022,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-pp40",
+      "judul": "PP 40/2025 tentang Kebijakan Energi Nasional",
+      "penerbit": "Pemerintah RI (JDIH BPK)",
+      "url": "https://peraturan.bpk.go.id/Download/393113/PP%20Nomor%2040%20Tahun%202025.pdf",
+      "tahun": 2025,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-uuk",
+      "judul": "UU 32/2014 tentang Kelautan (naskah konsolidasi)",
+      "penerbit": "Kementerian Kelautan dan Perikanan",
+      "url": "https://jdih.kkp.go.id/uploads/konsolidasi/uu_kelautan_sign.pdf",
+      "tahun": 2026,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-kkprl",
+      "judul": "Kepdirjen PKRL 50/2023: pedoman teknis penyelenggaraan KKPRL",
+      "penerbit": "Ditjen Pengelolaan Kelautan dan Ruang Laut, KKP",
+      "url": "https://ppid.kkp.go.id/media/uploads/document_regulation/Kepdirjen_PKRL_50_Tahun_2023_Pedoman_Teknis_Penyelenggaraan_KKPRL_1.pdf",
+      "tahun": 2023,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-kp7",
+      "judul": "Permen KP 7/2025 tentang Pemanfaatan Kawasan Konservasi",
+      "penerbit": "Kementerian Kelautan dan Perikanan",
+      "url": "https://seapark.kkp.go.id/Published/PermenKP_7_Tahun_2025.pdf",
+      "tahun": 2025,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-kp18",
+      "judul": "Permen KP 18/2025 tentang Rencana Strategis KKP 2025-2029",
+      "penerbit": "Kementerian Kelautan dan Perikanan (JDIH BPK)",
+      "url": "https://peraturan.bpk.go.id/Download/408138/2025permenkp018.pdf",
+      "tahun": 2025,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-renstra",
+      "judul": "Draf Renstra Ditjen Pengelolaan Kelautan dan Ruang Laut 2025-2029",
+      "penerbit": "KKP",
+      "url": "https://ppid.kkp.go.id/media/uploads/document_information_public/Draft_Renstra_DJPKRL_2025-2029.pdf",
+      "tahun": 2025,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-kkpaud",
+      "judul": "Audiensi Pengembangan Energi Baru Terbarukan dari Sumber Daya Kelautan",
+      "penerbit": "Ditjen Pengelolaan Kelautan, KKP",
+      "url": "https://kkp.go.id/unit-kerja/djpk/publikasi/foto-kegiatan-detail/pYmQ.html",
+      "tahun": 2026,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-kabel",
+      "judul": "Menteri KKP terbitkan aturan penataan pipa dan kabel bawah laut (Kepmen KP 14/2021)",
+      "penerbit": "Sekretariat Kabinet RI",
+      "url": "https://setkab.go.id/jaga-kedaulatan-dan-keberlanjutan-ekosistem-menteri-kkp-terbitkan-aturan-penataan-pipa-kabel-bawah-laut/",
+      "tahun": 2021,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-lhk4",
+      "judul": "Permen LHK 4/2021: daftar usaha wajib Amdal, UKL-UPL, atau SPPL",
+      "penerbit": "Kementerian LHK (JDIH BPK)",
+      "url": "https://peraturan.bpk.go.id/Download/205143/permen%20LHK%20No.%204%20tahun%202021.pdf",
+      "tahun": 2021,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-ebet",
+      "judul": "RUU EBET ditargetkan rampung sebelum kuartal I-2027",
+      "penerbit": "Kontan",
+      "url": "https://nasional.kontan.co.id/news/ruu-ebet-ditargetkan-rampung-sebelum-kuartal-i-2027-sewa-jaringan-masih-jadi-bahasan",
+      "tahun": 2026,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-sos",
+      "judul": "OES-Environmental 2024 State of the Science, Bab 11",
+      "penerbit": "IEA Ocean Energy Systems (Tethys, PNNL)",
+      "url": "https://tethys.pnnl.gov/sites/default/files/publications/SOS_9.16.2024_Chapter11.pdf",
+      "tahun": 2024,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-brin",
+      "judul": "BRIN Develops Wave Energy Conversion Technology",
+      "penerbit": "BRIN",
+      "url": "https://brin.go.id/en/news/128672/brin-develops-wave-energy-conversion-technology",
+      "tahun": 2026,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-itk",
+      "judul": "ITK dan BRIN kembangkan turbin Wells untuk energi gelombang",
+      "penerbit": "Institut Teknologi Kalimantan",
+      "url": "https://itk.ac.id/en/berita/peneliti-itk-dan-brin-kembangkan-teknologi-wells-turbine-untuk-energi-gelombang-laut-indonesia",
+      "tahun": 2026,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-ingpdf",
+      "judul": "Wave Energy for Coastal and Island Communities: the Indonesia Pilot (paparan INGINE)",
+      "penerbit": "INGINE, di forum ADB",
+      "url": "https://events.development.asia/system/files/materials/2026/06/session-6-yongjun-sung-wave-energy.pdf",
+      "tahun": 2026,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-ingnews",
+      "judul": "ECR10 Project Begins in Indonesia",
+      "penerbit": "INGINE",
+      "url": "https://ingine.co.kr/eng/media/news.php?category=&idx=291&ptype=view",
+      "tahun": 2024,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-w4p",
+      "judul": "PLN Indonesia Power and Waves4Power sign MoU (WaveEL)",
+      "penerbit": "Waves4Power (Cision)",
+      "url": "https://news.cision.com/waves4power/r/pln-indonesia-power--waves4power-sign-memorandum-of-understanding-to-develop-waveel--wave-power-park,c3688100",
+      "tahun": 2022,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-hw",
+      "judul": "HydroWing: proyek arus laut 10 MW bersama subholding PLN",
+      "penerbit": "International Water Power",
+      "url": "https://www.waterpowermagazine.com/news/hydrowing-to-develop-indonesias-first-tidal-energy-plant/",
+      "tahun": 2024,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-sbs",
+      "judul": "Feasibility study for Larantuka Strait tidal energy project gets go-ahead",
+      "penerbit": "SBS INTL",
+      "url": "https://sbstidalenergy.com/feasibility-study-for-larantuka-strait-tidal-energy-project-gets-go-ahead/",
+      "tahun": 2022,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-minesto",
+      "judul": "Minesto joins Sweden-Indonesia partnership to advance tidal energy",
+      "penerbit": "International Water Power",
+      "url": "https://www.waterpowermagazine.com/news/minesto-joins-sweden-indonesia-partnership-to-advance-tidal-energy-projects/",
+      "tahun": 2026,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-mn22",
+      "judul": "Minesto signs collaboration agreements for project development in Indonesia",
+      "penerbit": "Energy Global",
+      "url": "https://www.energyglobal.com/other-renewables/07122022/minesto-signs-collaboration-agreements-for-project-development-in-indonesia",
+      "tahun": 2022,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-gfm",
+      "judul": "Gelar riset energi arus laut Selat Alas, BRIDA NTB libatkan PLN dan BRIN",
+      "penerbit": "Global FM Lombok",
+      "url": "https://globalfmlombok.com/29/04/2026/gelar-riset-energi-arus-laut-selat-alas-brida-ntb-libatkan-pln-dan-brin/",
+      "tahun": 2026,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-plnpus",
+      "judul": "PLN Puslitbang siapkan terobosan energi laut",
+      "penerbit": "Konstruksi Media",
+      "url": "https://konstruksimedia.com/pln-puslitbang-siapkan-terobosan-energi-laut-mahasiswa-diajak-terlibat/",
+      "tahun": 2026,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-its",
+      "judul": "Bersama PLN, ITS perkuat studi kelayakan untuk pembangkit listrik",
+      "penerbit": "ITS News",
+      "url": "https://www.its.ac.id/news/bersama-pln-its-perkuat-studi-kelayakan-untuk-pembangkit-listrik/",
+      "tahun": 2024,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-itb",
+      "judul": "Pembangunan teknologi energi laut sebagai langkah menuju kemerdekaan energi",
+      "penerbit": "ITB",
+      "url": "https://itb.ac.id/berita/detail/57943/pembangunan-teknologi-energi-laut-sebagai-langkah-menuju-kemerdekaan-energi",
+      "tahun": 2021,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-otecjp",
+      "judul": "Gandeng Jepang, pemerintah siapkan pilot plant pembangkit OTEC",
+      "penerbit": "Kementerian ESDM",
+      "url": "https://www.esdm.go.id/id/media-center/arsip-berita/gandeng-jepang-pemerintah-indonesia-siapkan-pilot-plant-pembangkit-otec",
+      "tahun": null,
+      "tingkat_bukti": "resmi",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-detik25",
+      "judul": "RI bakal dapat pasokan listrik 40 MW dari gelombang laut",
+      "penerbit": "detikFinance",
+      "url": "https://finance.detik.com/energi/d-7948778/ri-bakal-dapat-pasokan-listrik-40-mw-dari-gelombang-laut",
+      "tahun": 2025,
+      "tingkat_bukti": "media",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-orhan",
+      "judul": "Potential Hydrodynamic Impacts and Performances of Commercial-Scale Turbine Arrays in the Strait of Larantuka (abstrak)",
+      "penerbit": "Journal of Marine Science and Engineering",
+      "url": "https://doi.org/10.3390/jmse8030223",
+      "tahun": 2020,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-novico",
+      "judul": "Tidal Current Energy Resources Assessment in the Patinti Strait, Indonesia (abstrak)",
+      "penerbit": "IJRED",
+      "url": "https://doi.org/10.14710/ijred.2021.35003",
+      "tahun": 2021,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-kurniawan",
+      "judul": "Tidal current power in Capalulu strait, North Maluku: A feasibility study (abstrak)",
+      "penerbit": "IJRED",
+      "url": "https://doi.org/10.61435/ijred.2024.60132",
+      "tahun": 2024,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-ajiwibowo",
+      "judul": "Hydrodynamic Model and Tidal Current Energy Potential in Lepar Strait, Indonesia (abstrak)",
+      "penerbit": "IJRED",
+      "url": "https://doi.org/10.14710/ijred.2022.37028",
+      "tahun": 2022,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-waskito",
+      "judul": "Evaluating Wave Potential and Assessing the Economic Viability of Wave Energy Converters in the South Java Seas (abstrak)",
+      "penerbit": "Kapal",
+      "url": "https://doi.org/10.14710/kapal.v20i3.60005",
+      "tahun": 2023,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-ariefianto",
+      "judul": "Experimental Study of a Wave Energy Converter Using a Unidirectional Cascaded Gear System in a Short-Wave Period (abstrak)",
+      "penerbit": "International Journal of Technology",
+      "url": "https://doi.org/10.14716/ijtech.v13i2.5071",
+      "tahun": 2022,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-hantoro",
+      "judul": "Stability Analysis for Trimaran Pontoon Array in Wave Energy Converter Pendulum System (abstrak)",
+      "penerbit": "Brodogradnja",
+      "url": "https://doi.org/10.21278/brod73304",
+      "tahun": 2022,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-madi",
+      "judul": "Experimental Study of the Fan Turbine Performance in Oscillating Water Column (abstrak)",
+      "penerbit": "Wave (BRIN)",
+      "url": "https://doi.org/10.55981/wave.2023.819",
+      "tahun": 2023,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-putri",
+      "judul": "Prediction of the Electric Power by Oscillating Water Column Wave Power Plants on Bawean Island Using LSTM (abstrak)",
+      "penerbit": "Barekeng",
+      "url": "https://doi.org/10.30598/barekengvol19iss4pp2287-2300",
+      "tahun": 2025,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-mumin",
+      "judul": "Sea Wave Energy Simulation of Oscillating Water Column Technology, Binongko Island (abstrak)",
+      "penerbit": "E3S Web of Conferences",
+      "url": "https://doi.org/10.1051/e3sconf/202447301010",
+      "tahun": 2024,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-athaya",
+      "judul": "Potential of Edu-Ecotourism Based on OTEC Utilizing Indonesian Post-Operation Offshore Oil and Gas Facilities (abstrak)",
+      "penerbit": "BIO Web of Conferences",
+      "url": "https://doi.org/10.1051/bioconf/202621609004",
+      "tahun": 2026,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-pranata",
+      "judul": "Integrating marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia (abstrak)",
+      "penerbit": "Discover Oceans",
+      "url": "https://doi.org/10.1007/s44289-026-00197-3",
+      "tahun": 2026,
+      "tingkat_bukti": "kajian",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-sbs22",
+      "judul": "SBS completes feasibility study for tidal energy project in Indonesia",
+      "penerbit": "SBS INTL",
+      "url": "https://sbstidalenergy.com/sbs-completes-feasibility-study-for-tidal-energy-project-in-indonesia/",
+      "tahun": 2022,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    },
+    {
+      "id": "kp-itbv",
+      "judul": "ITB dan ViriyaENB mulai prastudi kelayakan tahap 2 PLTAL percontohan di Selat Lombok",
+      "penerbit": "Institut Teknologi Bandung",
+      "url": "https://itb.ac.id/berita/itb-dan-viriyaenb-mulai-prastudi-kelayakan-tahap-2-siapkan-pltal-percontohan-pertama-di-selat-lombok/64079",
+      "tahun": 2026,
+      "tingkat_bukti": "kata-pihak",
+      "tanggal_periksa": "2026-12-25"
+    }
+  ]
+}

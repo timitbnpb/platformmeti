@@ -1,0 +1,1478 @@
+{
+ "sektor": [
+  {
+   "kode": "bioenergi",
+   "nama": {
+    "id": "Bioenergi dan bahan bakar nabati",
+    "en": "Bioenergy and biofuels"
+   },
+   "risiko": [
+    {
+     "id": "bio-pasokan",
+     "nama": {
+      "id": "Pasokan bahan baku kurang atau terputus",
+      "en": "Feedstock supply falls short or stops"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Berulang di banyak subsektor dan bisa menghentikan pembangkit sepenuhnya.",
+      "en": "Recurs across subsectors and can stop a plant entirely."
+     },
+     "bukti": {
+      "id": "Ombudsman menilai ketersediaan, kesinambungan, dan mutu biomassa belum terjamin.",
+      "en": "The Ombudsman found biomass availability, continuity and quality not yet secured."
+     },
+     "contoh_indonesia": {
+      "id": "PLTBm bambu di Siberut hanya beroperasi enam bulan, antara lain karena pasokan kurang.",
+      "en": "Siberut bamboo power plants ran only six months, partly for lack of supply."
+     },
+     "mitigasi": {
+      "id": "Kontrak pasok jangka panjang, uji pasokan sebelum membangun, lebih dari satu jenis bahan baku.",
+      "en": "Long-term supply contracts, supply trials before construction, more than one feedstock."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bio-sampah-21",
+      "bio-sampah-22"
+     ]
+    },
+    {
+     "id": "bio-harga-bahan",
+     "nama": {
+      "id": "Harga bahan baku lebih mahal daripada bahan bakar yang diganti",
+      "en": "Feedstock costs more than the fuel it replaces"
+     },
+     "jenis": "biaya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Selisih harga nyata dan harga batu bara untuk listrik dibatasi.",
+      "en": "The price gap is real and coal for power is price capped."
+     },
+     "bukti": {
+      "id": "PLN menyebut cangkang sawit sekitar Rp1,7 juta per ton, lebih mahal daripada batu bara berharga patokan.",
+      "en": "PLN put palm kernel shells at about Rp1.7 million a tonne, above capped coal."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Formula harga yang mengikuti biaya pasok, pakai limbah murah di dekat lokasi.",
+      "en": "A price formula that tracks supply cost and use of cheap nearby residues."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-20"
+     ]
+    },
+    {
+     "id": "bio-insentif",
+     "nama": {
+      "id": "Program bergantung pada insentif dan mandat",
+      "en": "Programme depends on subsidy and mandates"
+     },
+     "jenis": "pendanaan",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Biodiesel sektor bersubsidi masih memakai skema insentif; bila dana berkurang, serapan terancam.",
+      "en": "Subsidised-sector biodiesel still relies on incentives; a funding cut threatens offtake."
+     },
+     "bukti": {
+      "id": "Alokasi biodiesel 2026 15,65 juta kl, dengan insentif tetap untuk sektor bersubsidi.",
+      "en": "The 2026 biodiesel allocation is 15.65 million kl, with incentives kept for the subsidised segment."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Dana insentif dengan cadangan dan aturan penyesuaian yang terbuka.",
+      "en": "An incentive fund with reserves and open adjustment rules."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-18"
+     ]
+    },
+    {
+     "id": "bio-harga-jual",
+     "nama": {
+      "id": "Harga acuan tidak menutup biaya produksi",
+      "en": "Reference price does not cover production cost"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Produsen tetes tebu menilai harga acuan bioetanol tidak memberi alasan untuk memasok.",
+      "en": "Molasses producers say the bioethanol reference price gives no reason to supply."
+     },
+     "bukti": {
+      "id": "Harga indeks pasar bioetanol dinilai tidak mencerminkan biaya dan gejolak harga tetes.",
+      "en": "The bioethanol market index price is said not to reflect costs or molasses swings."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Tinjau formula harga berkala dan beri kontrak beli.",
+      "en": "Review the price formula regularly and offer offtake contracts."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-19",
+      "bio-sampah-25"
+     ]
+    },
+    {
+     "id": "bio-kapasitas",
+     "nama": {
+      "id": "Kapasitas produksi dalam negeri belum cukup untuk mandat",
+      "en": "Domestic capacity cannot meet the mandate"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Jarak antara kapasitas dan kebutuhan E5 sangat lebar.",
+      "en": "The gap between capacity and E5 demand is very wide."
+     },
+     "bukti": {
+      "id": "E5 perlu sekitar 400 ribu kl, etanol mutu bahan bakar baru sekitar 70.500 kl per tahun.",
+      "en": "E5 needs about 400,000 kl while fuel-grade output is about 70,500 kl a year."
+     },
+     "contoh_indonesia": {
+      "id": "Mandatori E5 baru dijadwalkan mulai semester kedua 2026.",
+      "en": "The E5 mandate was only scheduled to start in the second half of 2026."
+     },
+     "mitigasi": {
+      "id": "Bertahap per wilayah, bangun pabrik bersamaan dengan kebun.",
+      "en": "Phase by region and build plants together with plantations."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan BUMN",
+      "en": "Government and state firms"
+     },
+     "sumber": [
+      "bio-sampah-19"
+     ]
+    },
+    {
+     "id": "bio-teknologi",
+     "nama": {
+      "id": "Teknologi baru gagal di skala komersial",
+      "en": "New technology fails at commercial scale"
+     },
+     "jenis": "teknologi",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Tinggi untuk bahan bakar generasi kedua, rendah untuk teknologi mapan.",
+      "en": "High for second-generation fuels, low for mature technology."
+     },
+     "bukti": {
+      "id": "Kemajuan etanol selulosa melambat setelah 2015 ketika pabrik besar di AS dan Eropa berhenti.",
+      "en": "Cellulosic ethanol slowed after 2015 as major US and European plants were idled or closed."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Mulai dari teknologi teruji, demonstrasi sebelum skala penuh, cadangan biaya.",
+      "en": "Start with proven technology, demonstrate before full scale, hold contingency."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bio-sampah-24",
+      "bio-sampah-11"
+     ]
+    },
+    {
+     "id": "bio-operasi",
+     "nama": {
+      "id": "Perawatan lemah membuat unit kecil terbengkalai",
+      "en": "Weak maintenance leaves small units abandoned"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Survei lapangan menunjukkan banyak digester tidak berfungsi.",
+      "en": "Field surveys show many digesters no longer work."
+     },
+     "bukti": {
+      "id": "Di 10 distrik Nepal, 54 persen digester yang disurvei tidak berfungsi.",
+      "en": "Across 10 Nepal districts, 54 percent of surveyed digesters were not working."
+     },
+     "contoh_indonesia": {
+      "id": "Analisis basis data pengguna biogas rumah di Indonesia, dalam paparan di situs Duke, mencatat 36,4 persen tidak berfungsi; ukuran sampel dan wilayahnya tidak disebut.",
+      "en": "A database analysis of Indonesian household biogas users, in a presentation on a Duke website, recorded 36.4 percent as not functioning; sample size and region are not stated."
+     },
+     "mitigasi": {
+      "id": "Layanan purnajual, pelatihan pengguna, pemantauan sesudah serah terima.",
+      "en": "After-sales service, user training, monitoring after handover."
+     },
+     "penanggung": {
+      "id": "Pelaksana program dan pengguna",
+      "en": "Programme implementer and users"
+     },
+     "sumber": [
+      "bio-sampah-13",
+      "bio-sampah-15"
+     ]
+    },
+    {
+     "id": "bio-lingkungan",
+     "nama": {
+      "id": "Potensi konflik dan dampak lahan dari kebun energi",
+      "en": "Possible land conflict and impact from energy crops"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Perluasan lahan besar direncanakan untuk bioetanol; potensi konflik dinilai dari besarnya rencana itu.",
+      "en": "Large land expansion is planned for bioethanol; conflict potential is judged from that scale."
+     },
+     "bukti": {
+      "id": "Kementerian Pertanian menyebut 1 juta hektare jagung dan 500 ribu hektare ubi kayu untuk E20.",
+      "en": "The agriculture ministry cited 1 million ha of maize and 500,000 ha of cassava for E20."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Persetujuan warga sejak awal, utamakan lahan yang sudah digarap dan limbah.",
+      "en": "Early community consent; prefer farmed land and residues."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan pengembang",
+      "en": "Government and developer"
+     },
+     "sumber": [
+      "bio-sampah-19"
+     ]
+    },
+    {
+     "id": "bio-aturan",
+     "nama": {
+      "id": "Aturan pasokan dan insentif pendukung target belum lengkap",
+      "en": "Supply and incentive rules behind the target are incomplete"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Target co-firing terlewat dan aturan pasok belum lengkap.",
+      "en": "Co-firing targets were missed and supply rules are incomplete."
+     },
+     "bukti": {
+      "id": "Ombudsman menyoroti belum ada kewajiban pasok dalam negeri serta skema insentif dan sanksi belum efektif.",
+      "en": "The Ombudsman cited no domestic supply obligation and ineffective incentive and penalty schemes."
+     },
+     "contoh_indonesia": {
+      "id": "Realisasi biomassa di PLTU masih di bawah target Permen ESDM 12 Tahun 2023.",
+      "en": "Coal-plant biomass use remains below the target in ESDM Regulation 12 of 2023."
+     },
+     "mitigasi": {
+      "id": "Kewajiban pasok dalam negeri, pengendalian ekspor, target menurut kesiapan tiap lokasi.",
+      "en": "Domestic supply obligation, export control, site-specific targets."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-21",
+      "bio-sampah-20"
+     ]
+    },
+    {
+     "id": "bio-biaya",
+     "nama": {
+      "id": "Biaya pabrik pengolahan membengkak",
+      "en": "Processing plant cost overruns"
+     },
+     "jenis": "biaya",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Lazim pada proyek proses besar, lebih parah bila lingkup belum matang.",
+      "en": "Common in large process projects and worse when scope is immature."
+     },
+     "bukti": {
+      "id": "Data lebih dari 1.000 proyek industri proses di dunia: rata-rata atau median pembengkakan proyek skala besar 21 persen.",
+      "en": "Data on more than 1,000 process industry projects worldwide: average or median overrun of large projects was 21 percent."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Matangkan desain sebelum tender, sediakan cadangan biaya.",
+      "en": "Mature the design before tendering and budget contingency."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bio-sampah-11"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "bio-b-biodiesel",
+     "ukuran": {
+      "id": "Biodiesel terpakai dibanding target kinerja ESDM 2025 (14,2 dari 13,5 juta kl)",
+      "en": "Biodiesel used against the ESDM 2025 performance target (14.2 of 13.5 million kl)"
+     },
+     "wilayah": "Indonesia",
+     "n": 14.2,
+     "dari": 13.5,
+     "persen": 105.2,
+     "tahun": "2025",
+     "batas": {
+      "id": "Ukuran serapan program, bukan keberhasilan proyek. Angka alokasi 2025 di media berbeda.",
+      "en": "Measures programme uptake, not project success. Media report a different 2025 allocation."
+     },
+     "bukti": "resmi",
+     "sumber": [
+      "bio-sampah-17"
+     ]
+    },
+    {
+     "id": "bio-b-cofiring",
+     "ukuran": {
+      "id": "Biomassa co-firing terpakai dibanding target 2024 (juta ton)",
+      "en": "Co-firing biomass used against the 2024 target (million tonnes)"
+     },
+     "wilayah": "Indonesia",
+     "n": 1.62,
+     "dari": 2.83,
+     "persen": 57.2,
+     "tahun": "2024",
+     "batas": {
+      "id": "Ukuran tonase, bukan jumlah proyek.",
+      "en": "Tonnage, not a project count."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bio-sampah-20"
+     ]
+    },
+    {
+     "id": "bio-b-agstar",
+     "ukuran": {
+      "id": "Digester ternak yang pernah jalan dan masih beroperasi",
+      "en": "Livestock digesters that reached operation and still run"
+     },
+     "wilayah": "negara lain",
+     "n": 400,
+     "dari": 498,
+     "persen": 80.3,
+     "tahun": "2026",
+     "batas": {
+      "id": "Amerika Serikat. 400 beroperasi dan 98 ditutup; yang masih dibangun tidak dihitung. Daftar tidak dijamin lengkap.",
+      "en": "United States. 400 operating and 98 shut down; units under construction excluded. The list may be incomplete."
+     },
+     "bukti": "resmi",
+     "sumber": [
+      "bio-sampah-12"
+     ]
+    },
+    {
+     "id": "bio-b-nepal",
+     "ukuran": {
+      "id": "Digester rumah tangga yang masih berfungsi",
+      "en": "Household digesters still functioning"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 46,
+     "tahun": "2025",
+     "batas": {
+      "id": "Nepal, 10 distrik, 2.559 rumah tangga diwawancarai; dikutip dari media.",
+      "en": "Nepal, 10 districts, 2,559 households interviewed; cited via media."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bio-sampah-13"
+     ]
+    },
+    {
+     "id": "bio-b-kenya",
+     "ukuran": {
+      "id": "Digester rumah tangga yang berfungsi",
+      "en": "Household digesters functioning"
+     },
+     "wilayah": "negara lain",
+     "n": 228,
+     "dari": 278,
+     "persen": 82,
+     "tahun": "2022",
+     "batas": {
+      "id": "Kenya, sampel lima county; berfungsi berarti masih dipakai.",
+      "en": "Kenya, five-county sample; functional means still in use."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bio-sampah-14"
+     ]
+    },
+    {
+     "id": "bio-b-cbg",
+     "ukuran": {
+      "id": "Surat minat pembelian CBG yang menjadi pabrik beroperasi",
+      "en": "CBG letters of intent that became operating plants"
+     },
+     "wilayah": "negara lain",
+     "n": 35,
+     "dari": 3263,
+     "persen": 1.1,
+     "tahun": "2022",
+     "batas": {
+      "id": "India, per 1 Juni 2022. Satu pengusaha bisa memegang banyak surat, jadi bukan rasio per proyek nyata.",
+      "en": "India, as of 1 June 2022. One entrepreneur may hold several letters, so not a true per-project ratio."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bio-sampah-16"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Pembengkakan biaya rata-rata atau median proyek proses besar, termasuk minyak, gas, kimia; bukan khusus bioenergi",
+      "en": "Average or median cost overrun of large process projects including oil, gas and chemicals; not bioenergy specific"
+     },
+     "nilai": 21,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "2016",
+     "sumber": [
+      "bio-sampah-11"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Porsi proyek proses yang melampaui anggaran sekitar 70 persen",
+      "en": "Share of process projects exceeding budget by about 70 percent"
+     },
+     "nilai": 10,
+     "satuan": {
+      "id": "persen proyek",
+      "en": "percent of projects"
+     },
+     "wilayah": "dunia",
+     "tahun": "2016",
+     "sumber": [
+      "bio-sampah-11"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "PLTBm bambu Siberut",
+      "en": "Siberut bamboo power plants"
+     },
+     "tempat": {
+      "id": "Kepulauan Mentawai, Sumatera Barat",
+      "en": "Mentawai Islands, West Sumatra"
+     },
+     "tahun": "2019",
+     "sebab": {
+      "id": "Tiga unit berkapasitas total 700 kW hanya beroperasi enam bulan; pasokan kurang dan mesin rusak.",
+      "en": "Three units with 700 kW combined ran for only six months; fuel supply fell short and engines broke."
+     },
+     "pelajaran": {
+      "id": "Pastikan pasokan dan perawatan sebelum membangun.",
+      "en": "Secure supply and maintenance before building."
+     },
+     "sumber": [
+      "bio-sampah-22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Target mandatori bioetanol E5 yang tertunda",
+      "en": "Delayed E5 bioethanol mandate"
+     },
+     "tempat": {
+      "id": "Indonesia",
+      "en": "Indonesia"
+     },
+     "tahun": "2024",
+     "sebab": {
+      "id": "ESDM pada 2024 mengakui E5 jauh tertinggal; bahan baku tetes tebu dan harga acuan membatasi produksi.",
+      "en": "The ministry admitted in 2024 that E5 was far behind; molasses supply and the reference price limit output."
+     },
+     "pelajaran": {
+      "id": "Mandat perlu didahului kebun, pabrik, dan harga yang menutup biaya.",
+      "en": "A mandate needs crops, plants and a cost-covering price first."
+     },
+     "sumber": [
+      "bio-sampah-25",
+      "bio-sampah-19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Target biomassa co-firing 2024 tidak tercapai",
+      "en": "2024 co-firing target missed"
+     },
+     "tempat": {
+      "id": "PLTU di Indonesia",
+      "en": "Indonesian coal plants"
+     },
+     "tahun": "2024",
+     "sebab": {
+      "id": "Pasokan belum terjamin dan sebagian biomassa lebih mahal daripada batu bara.",
+      "en": "Unsecured supply and some biomass costlier than coal."
+     },
+     "pelajaran": {
+      "id": "Target harus mengikuti kesiapan rantai pasok tiap PLTU.",
+      "en": "Targets should follow each plant's supply readiness."
+     },
+     "sumber": [
+      "bio-sampah-20",
+      "bio-sampah-21"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "Program biodiesel B40",
+      "en": "B40 biodiesel programme"
+     },
+     "tempat": {
+      "id": "Indonesia",
+      "en": "Indonesia"
+     },
+     "tahun": "2025",
+     "kunci": {
+      "id": "Mandat bertahap, insentif, dan industri sawit yang sudah ada.",
+      "en": "Stepwise mandate, incentives and an existing palm industry."
+     },
+     "sumber": [
+      "bio-sampah-17",
+      "bio-sampah-18"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pabrik BioCNG komersial pertama di pabrik kelapa sawit",
+      "en": "First commercial BioCNG plant at a palm oil mill"
+     },
+     "tempat": {
+      "id": "Langkat, Sumatera Utara",
+      "en": "Langkat, North Sumatra"
+     },
+     "tahun": "2024",
+     "kunci": {
+      "id": "Berlokasi di pabrik sawit, dibangun perusahaan teknologi biogas, dan selesai dalam sekitar satu tahun tiga bulan. Sumber hanya mencatat peresmian, bukan kinerja sesudahnya.",
+      "en": "Sited at a palm oil mill, built by a biogas technology company and completed in about fifteen months. The source records the opening only, not later performance."
+     },
+     "sumber": [
+      "bio-sampah-23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kenaikan keberfungsian biodigester",
+      "en": "Biodigester functionality gains"
+     },
+     "tempat": {
+      "id": "Kenya",
+      "en": "Kenya"
+     },
+     "tahun": "2022",
+     "kunci": {
+      "id": "Program pendukung biodigester memberi perhatian pada keberfungsian; evaluasi mencatat angkanya naik dari 61 persen (2009) menjadi 81 persen (2020).",
+      "en": "The biodigester support programme focused on functionality; an evaluation records a rise from 61 percent (2009) to 81 percent (2020)."
+     },
+     "sumber": [
+      "bio-sampah-14"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Sekitar 1 dari 5 digester ternak di Amerika Serikat yang pernah beroperasi sudah ditutup (data AgSTAR, Juli 2026).",
+      "en": "About 1 in 5 livestock digesters in the United States that once operated have shut down (AgSTAR data, July 2026)."
+     },
+     "n": 98,
+     "dari": 498,
+     "sumber": [
+      "bio-sampah-12"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Lebih dari 1 dari 2 digester rumah tangga yang disurvei di 10 distrik Nepal tidak berfungsi (dilaporkan 2025).",
+      "en": "More than 1 in 2 household digesters surveyed in 10 districts of Nepal were not working (reported 2025)."
+     },
+     "n": 54,
+     "dari": 100,
+     "sumber": [
+      "bio-sampah-13"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 4 dari 5 digester rumah tangga yang disurvei di lima county Kenya masih berfungsi (2022).",
+      "en": "About 4 in 5 household digesters surveyed in five Kenyan counties were still working (2022)."
+     },
+     "n": 228,
+     "dari": 278,
+     "sumber": [
+      "bio-sampah-14"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di India, baru sekitar 1 dari 93 surat minat CBG yang menjadi pabrik pada pertengahan 2022.",
+      "en": "In India only about 1 in 93 CBG letters of intent had become a plant by mid 2022."
+     },
+     "n": 35,
+     "dari": 3263,
+     "sumber": [
+      "bio-sampah-16"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, 1 dari 10 proyek industri proses skala besar melampaui anggaran sekitar 70 persen (data dikutip 2016, bukan khusus bioenergi).",
+      "en": "Worldwide, 1 in 10 large process industry projects overran its budget by about 70 percent (data cited in 2016, not bioenergy specific)."
+     },
+     "n": 1,
+     "dari": 10,
+     "sumber": [
+      "bio-sampah-11"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Indonesia memakai 14,2 juta kl biodiesel pada 2025, di atas target 13,5 juta kl.",
+      "en": "Indonesia used 14.2 million kl of biodiesel in 2025, above the 13.5 million target."
+     },
+     "n": null,
+     "dari": null,
+     "sumber": [
+      "bio-sampah-17"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "sampah-energi",
+   "nama": {
+    "id": "Pembangkit listrik tenaga sampah (PSEL)",
+    "en": "Waste-to-energy (PSEL)"
+   },
+   "risiko": [
+    {
+     "id": "sampah-tarif",
+     "nama": {
+      "id": "Tarif listrik tidak menutup biaya",
+      "en": "Power tariff does not cover cost"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Berulang pada skema lama; skema 2025 menaikkan tarif sehingga peluang turun tetapi belum teruji.",
+      "en": "Recurred under the old scheme; the 2025 scheme raised the tariff but is untested."
+     },
+     "bukti": {
+      "id": "Ombudsman menilai tarif US$13,35 sen per kWh terlalu rendah.",
+      "en": "The Ombudsman judged the US 13.35 cent per kWh tariff too low."
+     },
+     "contoh_indonesia": {
+      "id": "Tarif Putri Cempo turun dari 18,5 menjadi sekitar 13,5 sen dolar per kWh.",
+      "en": "Putri Cempo's tariff fell from 18.5 to about 13.5 US cents per kWh."
+     },
+     "mitigasi": {
+      "id": "Tarif dikunci dalam perjanjian jual beli sebelum konstruksi.",
+      "en": "Lock the tariff in the power purchase agreement before construction."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-3",
+      "bio-sampah-2",
+      "bio-sampah-4"
+     ]
+    },
+    {
+     "id": "sampah-apbd",
+     "nama": {
+      "id": "Pemda tidak sanggup menanggung biaya pengolahan atau pengangkutan",
+      "en": "Local government cannot fund processing or haulage"
+     },
+     "jenis": "pendanaan",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Tipping fee lama membebani daerah; biaya angkut tetap ada di daerah.",
+      "en": "Old tipping fees burdened cities; haulage remains a local cost."
+     },
+     "bukti": {
+      "id": "Proyek ITF Sunter memerlukan tipping fee sekitar Rp476 miliar per tahun dan dinilai tidak ekonomis.",
+      "en": "ITF Sunter needed about Rp476 billion a year in tipping fees and was judged uneconomic."
+     },
+     "contoh_indonesia": {
+      "id": "ITF Sunter di Jakarta tidak dilanjutkan.",
+      "en": "Jakarta's ITF Sunter did not proceed."
+     },
+     "mitigasi": {
+      "id": "Anggaran angkut multitahun dan pembagian biaya yang jelas dengan pusat.",
+      "en": "Multi-year haulage budget and clear cost sharing with the centre."
+     },
+     "penanggung": {
+      "id": "Pemerintah daerah",
+      "en": "Local government"
+     },
+     "sumber": [
+      "bio-sampah-3"
+     ]
+    },
+    {
+     "id": "sampah-pasokan",
+     "nama": {
+      "id": "Sampah yang masuk kurang dari rancangan",
+      "en": "Delivered waste falls below design"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Syarat minimal 1.000 ton per hari tinggi bagi banyak kota.",
+      "en": "The 1,000 tonnes a day minimum is high for many cities."
+     },
+     "bukti": {
+      "id": "Perpres 109/2025 mewajibkan daerah menjamin sedikitnya 1.000 ton sampah per hari.",
+      "en": "Perpres 109/2025 requires regions to guarantee at least 1,000 tonnes a day."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Gabungkan wilayah pemasok, ukur timbulan nyata, atur sanksi dan kompensasi pasokan.",
+      "en": "Pool supplying regions, measure real tonnage, set supply penalties and compensation."
+     },
+     "penanggung": {
+      "id": "Pemerintah daerah",
+      "en": "Local government"
+     },
+     "sumber": [
+      "bio-sampah-4"
+     ]
+    },
+    {
+     "id": "sampah-mutu",
+     "nama": {
+      "id": "Sampah basah dan tercampur, nilai kalor rendah",
+      "en": "Wet mixed waste with low calorific value"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Disebut ahli sebagai penyebab banyak pabrik di India tidak berfungsi; dinilai berisiko juga bagi Indonesia, tetapi komposisi sampahnya tidak dibandingkan di sini.",
+      "en": "An expert cites it as why many Indian plants fail; judged a risk for Indonesia too, though waste composition is not compared here."
+     },
+     "bukti": {
+      "id": "Di India, bahan bakar tambahan diperlukan sehingga pabrik tidak layak.",
+      "en": "In India, added fuel was needed and plants became unviable."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Uji komposisi setahun penuh, pemilahan dan pengeringan di depan.",
+      "en": "A full year of waste testing, front-end sorting and drying."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bio-sampah-7"
+     ]
+    },
+    {
+     "id": "sampah-teknologi",
+     "nama": {
+      "id": "Teknologi termal baru tidak mencapai kapasitas",
+      "en": "Novel thermal technology misses capacity"
+     },
+     "jenis": "teknologi",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Gasifikasi dan plasma punya riwayat gagal; insinerator kisi lebih mapan.",
+      "en": "Gasification and plasma have a failure record; grate incineration is more mature."
+     },
+     "bukti": {
+      "id": "Air Products meninggalkan dua pabrik gasifikasi plasma di Inggris setelah masalah teknis.",
+      "en": "Air Products abandoned two UK plasma gasification plants after technical problems."
+     },
+     "contoh_indonesia": {
+      "id": "Putri Cempo memakai pirolisis basah dan gasifikasi dan belum mencapai kapasitas setelah lebih dari setahun.",
+      "en": "Putri Cempo uses wet pyrolysis and gasification and had not reached capacity after more than a year."
+     },
+     "mitigasi": {
+      "id": "Syaratkan rujukan pabrik setara yang sudah jalan dan jaminan kinerja.",
+      "en": "Require a comparable operating reference plant and performance guarantees."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bio-sampah-9",
+      "bio-sampah-2",
+      "bio-sampah-10"
+     ]
+    },
+    {
+     "id": "sampah-konstruksi",
+     "nama": {
+      "id": "Konstruksi dan uji coba terlambat",
+      "en": "Construction and commissioning delays"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Banyak dilaporkan di Inggris, terutama saat kontraktor belum berpengalaman.",
+      "en": "Widely reported in the United Kingdom, especially with inexperienced contractors."
+     },
+     "bukti": {
+      "id": "Rangkaian keterlambatan, pembengkakan biaya, dan sengketa tercatat di Inggris.",
+      "en": "A string of delays, overruns and disputes is recorded in the UK."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Kontraktor berpengalaman, desain matang, denda keterlambatan.",
+      "en": "Experienced contractor, mature design, delay damages."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bio-sampah-10"
+     ]
+    },
+    {
+     "id": "sampah-hukum",
+     "nama": {
+      "id": "Aturan dibatalkan atau berganti",
+      "en": "Rules annulled or replaced"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Tiga peraturan presiden dalam sembilan tahun.",
+      "en": "Three presidential regulations in nine years."
+     },
+     "bukti": {
+      "id": "Perpres 18/2016 dibatalkan Mahkamah Agung, diganti Perpres 35/2018 lalu Perpres 109/2025.",
+      "en": "Perpres 18/2016 was annulled by the Supreme Court, replaced by 35/2018 then 109/2025."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Klausul perubahan hukum dalam kontrak dan uji publik sebelum aturan terbit.",
+      "en": "Change-in-law clauses and public consultation before issuing rules."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-4"
+     ]
+    },
+    {
+     "id": "sampah-lahan",
+     "nama": {
+      "id": "Lahan lokasi belum tersedia",
+      "en": "Site land is not yet available"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Ketersediaan lahan menjadi syarat wajib daerah; proyek tertahan bila belum dipenuhi.",
+      "en": "Land availability is a mandatory regional condition; projects stall until it is met."
+     },
+     "bukti": {
+      "id": "Perpres 109/2025 mensyaratkan daerah menyediakan lahan.",
+      "en": "Presidential Regulation 109/2025 requires regions to make land available."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Pastikan status lahan sebelum lelang.",
+      "en": "Settle land status before tendering."
+     },
+     "penanggung": {
+      "id": "Pemerintah daerah",
+      "en": "Local government"
+     },
+     "sumber": [
+      "bio-sampah-4"
+     ]
+    },
+    {
+     "id": "sampah-emisi",
+     "nama": {
+      "id": "Penolakan warga karena emisi dan abu",
+      "en": "Public opposition over emissions and ash"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sudah pernah berujung pembatalan aturan dan kritik pada pabrik yang jalan.",
+      "en": "It has already led to an annulled rule and criticism of an operating plant."
+     },
+     "bukti": {
+      "id": "Dioksin dan logam berat dari pembakaran menjadi keberatan utama.",
+      "en": "Dioxins and heavy metals from burning are the main concern."
+     },
+     "contoh_indonesia": {
+      "id": "Walhi Jawa Timur menyoroti polusi udara sekitar PLTSa Benowo; pengelola menyatakan emisi di bawah ambang.",
+      "en": "Walhi East Java flagged air pollution near Benowo; the operator says emissions are within limits."
+     },
+     "mitigasi": {
+      "id": "Pemantauan emisi terus-menerus yang terbuka dan pelibatan warga.",
+      "en": "Public continuous emission monitoring and community engagement."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pengawas lingkungan",
+      "en": "Developer and environmental regulator"
+     },
+     "sumber": [
+      "bio-sampah-2",
+      "bio-sampah-4"
+     ]
+    },
+    {
+     "id": "sampah-fiskal",
+     "nama": {
+      "id": "Beban pembayaran jangka panjang bagi negara",
+      "en": "Long-term payment burden on the state"
+     },
+     "jenis": "pendanaan",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Tarif lebih tinggi dan penghapusan tipping fee memindahkan beban ke PLN, yang ditopang APBN.",
+      "en": "A higher tariff and no tipping fee shift the burden to PLN, backed by the state budget."
+     },
+     "bukti": {
+      "id": "Di skema 2025 PLN membayar 20 sen dolar per kWh dan pemerintah akan mengalokasikan subsidi atau kompensasi.",
+      "en": "Under the 2025 scheme PLN pays 20 US cents per kWh and the government will allocate subsidy or compensation."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Hitung biaya seumur kontrak per kota dan terbitkan.",
+      "en": "Publish lifetime contract cost per city."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat",
+      "en": "National government"
+     },
+     "sumber": [
+      "bio-sampah-4"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "sampah-b-12kota",
+     "ukuran": {
+      "id": "Kota sasaran PSEL lama yang pembangkitnya beroperasi",
+      "en": "Old PSEL target cities with an operating plant"
+     },
+     "wilayah": "Indonesia",
+     "n": 2,
+     "dari": 12,
+     "persen": 16.7,
+     "tahun": "2025",
+     "batas": {
+      "id": "Dua yang beroperasi pun tidak semuanya mencapai kapasitas rancangan.",
+      "en": "Not both operating plants reach design capacity."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bio-sampah-1",
+      "bio-sampah-2"
+     ]
+    },
+    {
+     "id": "sampah-b-cempo",
+     "ukuran": {
+      "id": "Sampah diolah PLTSa Putri Cempo dibanding potensi harian (ton, batas bawah 380)",
+      "en": "Waste processed by Putri Cempo against daily potential (tonnes, lower bound 380)"
+     },
+     "wilayah": "Indonesia",
+     "n": 80,
+     "dari": 380,
+     "persen": 21,
+     "tahun": "2025",
+     "batas": {
+      "id": "Satu pabrik, angka dari sorotan DPRD yang dikutip media.",
+      "en": "Single plant, figure from city council scrutiny as reported."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bio-sampah-2"
+     ]
+    },
+    {
+     "id": "sampah-b-india",
+     "ukuran": {
+      "id": "Pembangkit sampah terpasang yang tidak ditutup",
+      "en": "Installed waste-to-energy plants not closed"
+     },
+     "wilayah": "negara lain",
+     "n": 7,
+     "dari": 14,
+     "persen": 50,
+     "tahun": "2022",
+     "batas": {
+      "id": "India, keterangan seorang ahli; hitungan resmi terbaru menyebut 17 beroperasi tanpa jumlah yang ditutup.",
+      "en": "India, an expert's statement; a newer official count gives 17 operating without a closed count."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bio-sampah-7",
+      "bio-sampah-8"
+     ]
+    }
+   ],
+   "biaya_waktu": [],
+   "gagal": [
+    {
+     "nama": {
+      "id": "ITF Sunter",
+      "en": "ITF Sunter"
+     },
+     "tempat": {
+      "id": "Jakarta",
+      "en": "Jakarta"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "Investasi sekitar Rp5,2 triliun dan tipping fee besar membuat proyek tidak ekonomis.",
+      "en": "About Rp5.2 trillion of investment and large tipping fees made it uneconomic."
+     },
+     "pelajaran": {
+      "id": "Uji kemampuan bayar daerah sebelum menetapkan proyek.",
+      "en": "Test local ability to pay before committing."
+     },
+     "sumber": [
+      "bio-sampah-3"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perpres 18/2016 tentang PLTSa di tujuh kota",
+      "en": "Perpres 18/2016 waste power programme"
+     },
+     "tempat": {
+      "id": "Indonesia",
+      "en": "Indonesia"
+     },
+     "tahun": "2016",
+     "sebab": {
+      "id": "Digugat aktivis lingkungan dan dibatalkan Mahkamah Agung karena dinilai bertentangan dengan undang-undang lingkungan, kesehatan, dan pembentukan peraturan.",
+      "en": "Challenged by environmental activists and annulled by the Supreme Court as conflicting with laws on environment, health and lawmaking."
+     },
+     "pelajaran": {
+      "id": "Selesaikan keberatan lingkungan sebelum mengunci aturan.",
+      "en": "Resolve environmental objections before locking in rules."
+     },
+     "sumber": [
+      "bio-sampah-4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTSa Putri Cempo di bawah kapasitas",
+      "en": "Putri Cempo underperforming"
+     },
+     "tempat": {
+      "id": "Surakarta",
+      "en": "Surakarta"
+     },
+     "tahun": "2025",
+     "sebab": {
+      "id": "Tarif turun dan tanpa tipping fee; persoalan disebut ada pada keekonomian dan kesiapan teknis.",
+      "en": "Tariff fell and there was no tipping fee; the problems were reported to lie in economics and technical readiness."
+     },
+     "pelajaran": {
+      "id": "Jangan bebankan seluruh risiko pada pengelola dengan teknologi yang belum teruji.",
+      "en": "Do not load all risk on an operator using unproven technology."
+     },
+     "sumber": [
+      "bio-sampah-2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Dua pabrik gasifikasi plasma Tees Valley",
+      "en": "Tees Valley plasma gasification plants"
+     },
+     "tempat": {
+      "id": "Billingham, Inggris",
+      "en": "Billingham, UK"
+     },
+     "tahun": "2016",
+     "sebab": {
+      "id": "Masalah desain dan operasi yang terlalu mahal untuk diperbaiki.",
+      "en": "Design and operating problems too costly to fix."
+     },
+     "pelajaran": {
+      "id": "Jangan membangun unit kedua sebelum yang pertama terbukti.",
+      "en": "Do not build a second unit before the first is proven."
+     },
+     "sumber": [
+      "bio-sampah-9"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTSa Benowo",
+      "en": "Benowo waste power plant"
+     },
+     "tempat": {
+      "id": "Surabaya",
+      "en": "Surabaya"
+     },
+     "tahun": "2015",
+     "kunci": {
+      "id": "Bertahap dari gas landfill lalu gasifikasi, dengan kontrak beli PLN sampai 2032.",
+      "en": "Built in stages from landfill gas to gasification, with a PLN contract to 2032."
+     },
+     "sumber": [
+      "bio-sampah-2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PSEL Denpasar Raya: konstruksi sesuai jadwal (belum beroperasi)",
+      "en": "Denpasar Raya waste-to-energy: construction on schedule (not yet operating)"
+     },
+     "tempat": {
+      "id": "Bali",
+      "en": "Bali"
+     },
+     "tahun": "2026",
+     "kunci": {
+      "id": "Konstruksi 27 persen pada Desember 2026, sedikit di depan rencana; operasi ditargetkan akhir 2027 atau awal 2028.",
+      "en": "Construction at 27 percent in December 2026, slightly ahead of plan; operation targeted for late 2027 or early 2028."
+     },
+     "sumber": [
+      "bio-sampah-5"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Dari rencana lama, hanya 1 dari 6 kota sasaran di Indonesia yang pembangkit sampahnya beroperasi (2 dari 12, per 2025).",
+      "en": "Under the old plan, only 1 in 6 target cities in Indonesia has a waste power plant running (2 of 12, as of 2025)."
+     },
+     "n": 2,
+     "dari": 12,
+     "sumber": [
+      "bio-sampah-1"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "PLTSa Putri Cempo di Surakarta dilaporkan baru mengolah kira-kira 1 dari 5 ton potensi sampah hariannya (80 dari 380 sampai 400 ton, 2025).",
+      "en": "The Putri Cempo plant in Surakarta was reported to process only about 1 in 5 tonnes of its daily waste potential (80 of 380 to 400 tonnes, 2025)."
+     },
+     "n": 80,
+     "dari": 380,
+     "sumber": [
+      "bio-sampah-2"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di India, 1 dari 2 pembangkit sampah yang pernah dipasang sudah ditutup, menurut seorang ahli pada 2022 (7 dari 14).",
+      "en": "In India, 1 in 2 waste power plants ever installed had closed, according to an expert in 2022 (7 of 14)."
+     },
+     "n": 7,
+     "dari": 14,
+     "sumber": [
+      "bio-sampah-7"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Skema PSEL Indonesia 2025 menuntut sedikitnya 1.000 ton sampah per hari dari daerah.",
+      "en": "Indonesia's 2025 waste-to-energy scheme requires regions to supply at least 1,000 tonnes of waste per day."
+     },
+     "n": null,
+     "dari": null,
+     "sumber": [
+      "bio-sampah-4"
+     ]
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Tidak ditemukan rasio keberhasilan resmi per proyek bioenergi atau PSEL di Indonesia, dari usulan sampai beroperasi.",
+   "en": "No official Indonesian project-level success ratio from proposal to operation was found."
+  },
+  {
+   "id": "Status terkini PLTBm, PLTBg sawit, dan biogas rumah di Indonesia tidak tersedia sebagai hitungan; angka Duke tidak menyebut ukuran sampel dan wilayah.",
+   "en": "No current functioning counts for Indonesian biomass and biogas units; the Duke figure gives no sample size or region."
+  },
+  {
+   "id": "Belum ada angka rata-rata pembengkakan biaya atau keterlambatan khusus bioenergi dan pembangkit sampah; angka 21 persen berasal dari industri proses umum dan dikutip tidak langsung.",
+   "en": "No average overrun or delay specific to bioenergy or waste-to-energy; the 21 percent is for process industry and cited second hand."
+  },
+  {
+   "id": "Perpres 109/2025 tidak dibaca langsung; isinya diambil dari liputan media.",
+   "en": "Perpres 109/2025 was not read directly; its content comes from media coverage."
+  },
+  {
+   "id": "Kinerja enam proyek PSEL gelombang baru belum bisa dinilai karena belum beroperasi.",
+   "en": "New-wave PSEL projects cannot be assessed yet as none operate."
+  },
+  {
+   "id": "Jumlah pembangkit sampah India yang ditutup tidak punya hitungan resmi terbaru yang berhasil dibuka.",
+   "en": "No recent official count of closed Indian waste plants could be opened."
+  },
+  {
+   "id": "Risiko cuaca dan bencana untuk pasokan bahan baku tidak dimasukkan karena tidak ada sumber yang dibaca.",
+   "en": "Weather and disaster risk to feedstock is omitted for lack of a source read."
+  },
+  {
+   "id": "Situs Mongabay, sebagian Bisnis, dan beberapa berkas parlemen India menolak akses dan tidak dipakai.",
+   "en": "Mongabay, some Bisnis pages and some Indian parliament files refused access and were not used."
+  },
+  {
+   "id": "Tidak ada angka rata-rata pembengkakan biaya atau keterlambatan pembangkit sampah; kerugian satu perusahaan dan umur rencana lama tidak dipakai sebagai rata-rata.",
+   "en": "No average cost overrun or delay figure for waste power plants; one company's write-off and the age of the old plan are not used as averages."
+  },
+  {
+   "id": "Belum ditemukan proyek PSEL gelombang baru yang sudah beroperasi; Denpasar Raya hanya menunjukkan kemajuan konstruksi.",
+   "en": "No new-wave waste-to-energy project is operating yet; Denpasar Raya shows construction progress only."
+  }
+ ],
+ "sumber": {
+  "bio-sampah-1": {
+   "judul": "Pemerintah Akan Evaluasi PLTSa, dari 12 Kota Hanya 2 yang Beroperasi",
+   "penerbit": "Kompas.com",
+   "tahun": "2025",
+   "tanggal": "2025-03-13",
+   "url": "https://lestari.kompas.com/read/2025/03/13/130000786/pemerintah-akan-evaluasi-pltsa-dari-12-kota-hanya-2-yang-beroperasi?page=all"
+  },
+  "bio-sampah-2": {
+   "judul": "Rekam Jejak PLTSa Benowo dan Putri Cempo, Generasi Awal Waste to Energy Nasional",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-01-27",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/"
+  },
+  "bio-sampah-3": {
+   "judul": "Ombudsman Ungkap Penyebab Banyak Pembangkit Listrik Sampah Mangkrak",
+   "penerbit": "Katadata",
+   "tahun": "2023",
+   "tanggal": "2023-12-29",
+   "url": "https://katadata.co.id/agustiyanti/berita/658ea2fdb4626/ombudsman-ungkap-penyebab-banyak-pembangkit-listrik-sampah-mangkrak"
+  },
+  "bio-sampah-4": {
+   "judul": "Nasib Proyek Sampah Jadi Energi: Dibatalkan MA, Dihidupkan Danantara",
+   "penerbit": "Katadata",
+   "tahun": "2025",
+   "tanggal": "2025-12-29",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6951fa221c8ed/nasib-proyek-sampah-jadi-energi-dibatalkan-ma-dihidupkan-danantara/"
+  },
+  "bio-sampah-5": {
+   "judul": "Danantara Targetkan Proyek Pembangkit Sampah Bali Rampung Akhir 2027",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-12-02",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/investasi-hijau/6b10032005dcc/danantara-targetkan-proyek-pembangkit-sampah-bali-rampung-akhir-2027"
+  },
+  "bio-sampah-7": {
+   "judul": "Waste-to-energy plants have mostly failed in India",
+   "penerbit": "Scroll.in (Mongabay-India)",
+   "tahun": "2022",
+   "tanggal": "2022-07-06",
+   "url": "https://scroll.in/article/1027554/waste-to-energy-plants-have-mostly-failed-in-india-and-yet-governments-are-building-more-of-them"
+  },
+  "bio-sampah-8": {
+   "judul": "India currently has 17 operational Waste-to-Electricity plants",
+   "penerbit": "Press Information Bureau India",
+   "tahun": "2026",
+   "tanggal": "2026-12-16",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350419"
+  },
+  "bio-sampah-9": {
+   "judul": "Developer bins half-built Teesside energy plants taking $1bn hit",
+   "penerbit": "Construction Enquirer",
+   "tahun": "2016",
+   "tanggal": null,
+   "url": "https://www.constructionenquirer.com/?p=125037"
+  },
+  "bio-sampah-10": {
+   "judul": "Why are energy-from-waste schemes so troublesome?",
+   "penerbit": "Construction Management",
+   "tahun": "2019",
+   "tanggal": "2019-03-14",
+   "url": "https://constructionmanagement.co.uk/why-are-energy-waste-schemes-so-troublesome/"
+  },
+  "bio-sampah-11": {
+   "judul": "Early-Stage Capital Cost Estimation of Biorefinery Processes (Tsagkari dkk.), mengutip Hollmann",
+   "penerbit": "ChemSusChem, teks terbuka PMC5129486",
+   "tahun": "2016",
+   "tanggal": null,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5129486/fullTextXML"
+  },
+  "bio-sampah-12": {
+   "judul": "Livestock Anaerobic Digester Database (berkas Excel)",
+   "penerbit": "US EPA AgSTAR",
+   "tahun": "2026",
+   "tanggal": "2026-07-10",
+   "url": "https://www.epa.gov/agstar/livestock-anaerobic-digester-database"
+  },
+  "bio-sampah-13": {
+   "judul": "Nepal's household biogas dream is quietly collapsing",
+   "penerbit": "The Kathmandu Post",
+   "tahun": "2025",
+   "tanggal": "2025-12-21",
+   "url": "https://kathmandupost.com/money/2025/12/21/nepal-s-household-biogas-dream-is-quietly-collapsing"
+  },
+  "bio-sampah-14": {
+   "judul": "Functionality assessment of domestic biodigesters, Africa Biogas Component Kenya",
+   "penerbit": "ABC Kenya (GIZ dan SNV)",
+   "tahun": "2022",
+   "tanggal": null,
+   "url": "https://ik.imagekit.io/x3ayae9ejg/files/ABC_Kenya_-_Functionality_assessment_-_Publication_-_Printing_2_Gt0TEMEKh.pdf"
+  },
+  "bio-sampah-15": {
+   "judul": "Paparan biogas rumah tangga di Indonesia (Sean Fitzpatrick), survei pengguna",
+   "penerbit": "Duke University Energy Access Project",
+   "tahun": "2020",
+   "tanggal": null,
+   "url": "https://energyaccess.duke.edu/wp-content/uploads/2020/10/04-Sean-Fitzpatrick.pdf"
+  },
+  "bio-sampah-16": {
+   "judul": "Review of implementation of CBG (SATAT), ringkasan laporan komite parlemen",
+   "penerbit": "PRS Legislative Research",
+   "tahun": "2022",
+   "tanggal": null,
+   "url": "https://prsindia.org/policy/report-summaries/review-of-implementation-of-cbg-satat"
+  },
+  "bio-sampah-17": {
+   "judul": "Realisasi Mandatori B40 Berhasil Tekan Impor Solar",
+   "penerbit": "Kementerian ESDM",
+   "tahun": "2026",
+   "tanggal": "2026-01-08",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/realisasi-mandatori-b40-berhasil-tekan-impor-solar-indonesia-targetkan-bebas-impor-di-tahun-2026"
+  },
+  "bio-sampah-18": {
+   "judul": "Pemerintah Tetapkan Alokasi Biodiesel Tahun 2026 sebesar 15,65 juta kL",
+   "penerbit": "Kementerian ESDM",
+   "tahun": "2025",
+   "tanggal": "2025-12-23",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-tetapkan-alokasi-biodiesel-tahun-2026-sebesar-1565-juta-kl"
+  },
+  "bio-sampah-19": {
+   "judul": "Mengejar Ambisi Mandatori Bioetanol di Bawah Bayang-bayang Krisis Energi",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-07-02",
+   "url": "https://katadata.co.id/indepth/telaah/6a46654e1495e/mengejar-ambisi-mandatori-bioetanol-di-bawah-bayang-bayang-krisis-energi"
+  },
+  "bio-sampah-20": {
+   "judul": "PLN Akui Realisasi Pemanfaatan Biomassa Masih di Bawah Target",
+   "penerbit": "Republika",
+   "tahun": "2026",
+   "tanggal": "2026-01-15",
+   "url": "https://ekonomi.republika.co.id/berita/t8wbqq416/pln-akui-realisasi-pemanfaatan-biomassa-masih-di-bawah-target"
+  },
+  "bio-sampah-21": {
+   "judul": "Ombudsman RI: Tata Kelola Biomassa Belum Optimal",
+   "penerbit": "Ombudsman RI",
+   "tahun": "2026",
+   "tanggal": null,
+   "url": "https://ombudsman.go.id/news/r/ombudsman-ri-tata-kelola-biomassa-belum-optimal-target-nze-2060-berisiko-terganggu"
+  },
+  "bio-sampah-22": {
+   "judul": "Pembangkit Listrik Biomassa di Sumbar Mangkrak",
+   "penerbit": "detikFinance",
+   "tahun": "2024",
+   "tanggal": "2024-02-10",
+   "url": "https://finance.detik.com/foto-bisnis/d-7185783/aduh-sayang-banget-pembangkit-listrik-biomassa-di-sumbar-mangkrak"
+  },
+  "bio-sampah-23": {
+   "judul": "Pabrik BioCNG Komersial Pertama di Indonesia Diresmikan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": "2024",
+   "tanggal": "2024-01-22",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pabrik-biocng-komersial-pertama-di-indonesia-diresmikan"
+  },
+  "bio-sampah-24": {
+   "judul": "Tracking cellulosic ethanol: commercialization and regional insights",
+   "penerbit": "IEA Bioenergy",
+   "tahun": "2025",
+   "tanggal": null,
+   "url": "https://www.ieabioenergy.com/blog/publications/tracking-cellulosic-ethanol-commercialization-and-regional-insights/"
+  },
+  "bio-sampah-25": {
+   "judul": "RI misses its E5 bioethanol blending target by wide margin",
+   "penerbit": "The Jakarta Post",
+   "tahun": "2024",
+   "tanggal": "2024-07-25",
+   "url": "https://www.thejakartapost.com/business/2024/07/25/ri-misses-its-e5-bioethanol-blending-target-by-wide-margin"
+  }
+ }
+}
