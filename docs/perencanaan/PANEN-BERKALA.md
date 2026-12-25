@@ -6,7 +6,7 @@ Keadaan 25 Desember 2026. Peta per berkas: `data/cakupan_panen.json` (dijaga `te
 
 1. Workflow `.github/workflows/panen-{harian,mingguan,bulanan,kuartalan}.yml` memanggil `scripts/pipa/rangkai.mjs --jadwal ...`.
 2. Panen dulu (`scripts/panen/_bot.mjs` atas `data/sumber_jadwal.json`): UA jujur, robots dipatuhi, jeda, berhenti di 403/429.
-3. Lalu pembangun turunan menurut `data/rangkai.json`, hulu dulu. `pelengkap.mjs` dan pembangun yang hasilnya ia lengkapi (hilirisasi, psel, proyek_terpadu, transaksi) dijalankan tangan: isiannya belum selaras dengan koreksi terbaru. `bot_pr.mjs` mengembalikan berkas yang kehilangan `sumber_isian`.
+3. Lalu pembangun turunan menurut `data/rangkai.json`, hulu dulu. `pelengkap.mjs` jalan sesudah semua pembangun yang hasilnya ia lengkapi (hilirisasi, psel, proyek_terpadu, transaksi, kelistrikan), jadi isian bersumber terpasang lagi. `bot_pr.mjs` mengembalikan berkas yang kehilangan `sumber_isian`.
 4. `pantau_sumber.mjs` (mingguan) memeriksa sumber data kurasi dan menandai yang perlu ditinjau; angka tidak diubah.
 5. Uji dijalankan, lalu `bot_pr.mjs` membuat PR cabang `data-bot` untuk ditinjau. Hanya berita yang digabung otomatis (D25). Panen antrean ada di `data/bot/panen/`.
 
@@ -14,7 +14,7 @@ Jam (UTC): harian 17.30; mingguan Senin 18.00; bulanan tanggal 3 02.00; kuartala
 
 ## Cakupan (jumlah berkas di public/data)
 
-- belum: 683, kurasi: 962, turunan: 210, tetap: 39, panen: 6 
+- belum: 678, kurasi: 962, turunan: 215, tetap: 39, panen: 6 
 
 Sebelum pekerjaan ini 870 berkas berstatus belum.
 
