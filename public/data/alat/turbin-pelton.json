@@ -1,0 +1,436 @@
+{
+ "id": "turbin-pelton",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Turbin Pelton",
+  "en": "Pelton turbine"
+ },
+ "apa": {
+  "id": "Roda dengan deretan mangkuk ganda yang diputar oleh pancaran air dari nosel.",
+  "en": "A wheel ringed with twin cups, turned by water jets from nozzles."
+ },
+ "guna": {
+  "id": "Dipakai di PLTA dan mikrohidro yang beda tingginya besar dan debitnya relatif kecil.",
+  "en": "Used in hydro and micro hydro plants with a large head and a relatively small flow."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Air bertekanan dari pipa pesat dibagi ke nosel lewat pipa cabang.",
+    "en": "Pressurised water from the penstock is split to the nozzles by the manifold."
+   },
+   "sorot": [
+    "manifold"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Nosel mengubah tekanan menjadi pancaran cepat; jarum di dalamnya mengatur debit.",
+    "en": "The nozzle turns pressure into a fast jet; the needle inside sets the flow."
+   },
+   "sorot": [
+    "nosel",
+    "jarum",
+    "pancaran"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pancaran dibelah dua oleh sekat mangkuk dan dibalikkan, sehingga roda terdorong.",
+    "en": "Each cup splits the jet in two and turns it back, pushing the wheel."
+   },
+   "sorot": [
+    "sudu",
+    "roda"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Saat beban hilang mendadak, deflektor membelokkan pancaran dari roda.",
+    "en": "When the load drops suddenly, the deflector swings the jet off the wheel."
+   },
+   "sorot": [
+    "deflektor"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Poros memutar generator.",
+    "en": "The shaft drives the generator."
+   },
+   "sorot": [
+    "poros",
+    "generator"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rangka",
+   "nama": {
+    "id": "Fondasi dan saluran buang",
+    "en": "Foundation and tailrace"
+   },
+   "ket": {
+    "id": "Menahan mesin dan menampung air keluar.",
+    "en": "Carries the machine and collects the outflow."
+   }
+  },
+  {
+   "kunci": "rumah",
+   "nama": {
+    "id": "Rumah turbin",
+    "en": "Casing"
+   },
+   "ket": {
+    "id": "Menahan cipratan; di model dibuka di depan.",
+    "en": "Contains the spray; opened at the front here."
+   }
+  },
+  {
+   "kunci": "roda",
+   "nama": {
+    "id": "Piringan roda",
+    "en": "Wheel disc"
+   },
+   "ket": {
+    "id": "Tempat mangkuk dipasang.",
+    "en": "Holds the cups."
+   }
+  },
+  {
+   "kunci": "sudu",
+   "nama": {
+    "id": "Mangkuk (sudu)",
+    "en": "Buckets"
+   },
+   "ket": {
+    "id": "Dua cekungan dengan sekat tajam di tengah.",
+    "en": "Two hollows with a sharp ridge between them."
+   }
+  },
+  {
+   "kunci": "nosel",
+   "nama": {
+    "id": "Nosel",
+    "en": "Nozzles"
+   },
+   "ket": {
+    "id": "Membentuk pancaran; model ini memakai dua.",
+    "en": "Shape the jets; this model has two."
+   }
+  },
+  {
+   "kunci": "jarum",
+   "nama": {
+    "id": "Jarum pengatur",
+    "en": "Needle valves"
+   },
+   "ket": {
+    "id": "Maju mundur untuk mengatur debit.",
+    "en": "Move in and out to set the flow."
+   }
+  },
+  {
+   "kunci": "pancaran",
+   "nama": {
+    "id": "Pancaran air",
+    "en": "Water jets"
+   },
+   "ket": {
+    "id": "Aliran cepat yang memukul mangkuk.",
+    "en": "The fast stream that strikes the cups."
+   }
+  },
+  {
+   "kunci": "deflektor",
+   "nama": {
+    "id": "Deflektor",
+    "en": "Deflectors"
+   },
+   "ket": {
+    "id": "Pembelok pancaran untuk keadaan darurat.",
+    "en": "Swing the jet away in an emergency."
+   }
+  },
+  {
+   "kunci": "manifold",
+   "nama": {
+    "id": "Pipa cabang",
+    "en": "Manifold"
+   },
+   "ket": {
+    "id": "Membagi air ke tiap nosel.",
+    "en": "Feeds each nozzle."
+   }
+  },
+  {
+   "kunci": "poros",
+   "nama": {
+    "id": "Poros",
+    "en": "Shaft"
+   },
+   "ket": {
+    "id": "Meneruskan putaran ke generator.",
+    "en": "Passes the rotation to the generator."
+   }
+  },
+  {
+   "kunci": "bantalan",
+   "nama": {
+    "id": "Bantalan",
+    "en": "Bearings"
+   },
+   "ket": {
+    "id": "Menahan poros yang berputar.",
+    "en": "Carry the rotating shaft."
+   }
+  },
+  {
+   "kunci": "generator",
+   "nama": {
+    "id": "Generator",
+    "en": "Generator"
+   },
+   "ket": {
+    "id": "Mengubah putaran poros menjadi listrik.",
+    "en": "Turns shaft rotation into electricity."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Poros mendatar",
+    "en": "Horizontal shaft"
+   },
+   "kelebihan": {
+    "id": "Mudah dibuka untuk perawatan.",
+    "en": "Easy to open for service."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "wp_pelton"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Poros tegak banyak nosel",
+    "en": "Vertical multi jet"
+   },
+   "kelebihan": {
+    "id": "Cocok untuk unit sangat besar.",
+    "en": "Suits very large units."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "Satuan di atas 400 MW",
+    "en": "Units above 400 MW"
+   },
+   "sumber": [
+    "andritz"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Beda tinggi besar, debit kecil",
+    "en": "Large head, small flow"
+   },
+   "jenis": {
+    "id": "Pelton",
+    "en": "Pelton"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beda tinggi menengah",
+    "en": "Medium head"
+   },
+   "jenis": {
+    "id": "Francis",
+    "en": "Francis"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beda tinggi rendah, debit besar",
+    "en": "Low head, large flow"
+   },
+   "jenis": {
+    "id": "Kaplan atau arus silang",
+    "en": "Kaplan or cross-flow"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Bendung dan pipa pesat",
+    "en": "Intake and penstock"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Panel tegangan menengah",
+    "en": "Medium voltage switchgear"
+   },
+   "id": "panel-tegangan-menengah"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "ANDRITZ",
+   "negara": "AT",
+   "org_id": "en_eb48793c13",
+   "sumber": [
+    "andritz",
+    "andritz_head"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Beda tinggi kerja terbaik",
+    "en": "Best operating head"
+   },
+   "nilai": {
+    "id": "15 sampai 1.800 m",
+    "en": "15 to 1,800 m"
+   },
+   "sumber": [
+    "wp_pelton"
+   ]
+  },
+  {
+   "label": {
+    "id": "Daya per unit terbesar",
+    "en": "Largest unit output"
+   },
+   "nilai": {
+    "id": "Di atas 400 MW",
+    "en": "Above 400 MW"
+   },
+   "sumber": [
+    "andritz",
+    "wp_pelton"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Turbin impor untuk mikrohidro (2001)",
+    "en": "Imported turbine for micro hydro (2001)"
+   },
+   "nilai": {
+    "id": "US$570 per kW (buatan Austria)",
+    "en": "US$570 per kW (made in Austria)"
+   },
+   "sumber": [
+    "ep_buat"
+   ]
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 60193:2019",
+   "ket": {
+    "id": "Uji terima model turbin air di atas 5 MW atau diameter di atas 3 m.",
+    "en": "Model acceptance tests for hydraulic turbines above 5 MW or 3 m diameter."
+   },
+   "sumber": [
+    "iec60193"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": {
+    "id": "Bagian basah dilapisi bahan tahan kikisan untuk memperpanjang umur roda.",
+    "en": "Wet parts get erosion resistant coatings to extend runner life."
+   },
+   "sumber": [
+    "andritz_head"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "wp_pelton": {
+   "judul": "Wikipedia, Pelton wheel",
+   "url": "https://en.wikipedia.org/wiki/Pelton_wheel",
+   "diakses": "2026-12-25"
+  },
+  "andritz": {
+   "judul": "ANDRITZ, turbines for hydropower plants",
+   "url": "https://www.andritz.com/products-en/group/products/turbines-hydropower",
+   "diakses": "2026-12-25"
+  },
+  "ep_buat": {
+   "judul": "Energypedia, Mini and Micro Hydropower Turbine Manufacturing in Indonesia",
+   "url": "https://energypedia.info/wiki/Mini_/_Micro_Hydropower_Turbine_Manufacturing_in_Indonesia",
+   "diakses": "2026-12-25"
+  },
+  "andritz_head": {
+   "judul": "ANDRITZ Hydro News, High Head Turbines",
+   "url": "https://www.andritz.com/hydro-en/hydronews/hn-europe/high-head-turbines",
+   "diakses": "2026-12-25"
+  },
+  "iec60193": {
+   "judul": "IEC Webstore, IEC 60193:2019",
+   "url": "https://webstore.iec.ch/en/publication/60951",
+   "tanggal": "2019-04-25",
+   "diakses": "2026-12-25"
+  }
+ }
+}

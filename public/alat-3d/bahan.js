@@ -12,6 +12,7 @@ export function buatBahan(THREE) {
     perakBelah: std(0xe6e9ec, 0.28, 0.8, { side: THREE.DoubleSide }),
     lumpur: tembus(0x6b4f22, 0.55, 0.4), gas: tembus(0xe8c84a, 0.26, 0.3), api: std(0x3f8cff, 0.4, 0, { emissive: 0x1e5ae0, emissiveIntensity: 0.9 }),
     kaca: tembus(0xbfe0ee, 0.2, 0.05), perekat: tembus(0xf2efe2, 0.16, 0.5), minyak: tembus(0xc98a12, 0.28, 0.15),
+    airJernih: tembus(0x3f9be8, 0.5, 0.15), laut: tembus(0x1d6f9e, 0.42, 0.2), bara: std(0xff8a2a, 0.6, 0, { emissive: 0xd9480f, emissiveIntensity: 0.9 }),
   };
 
   /** Gabungkan banyak geometri jadi satu mesh (satu panggilan gambar). */
@@ -58,8 +59,7 @@ export function buatBahan(THREE) {
     return bentuk(pos, nor, T).translate(x, y, z);
   };
   /** Perakit model: tambah(kunci, geometri, bahan) menaruh satu mesh ke bagian; pusatkan() menaruh titik asal di tengah alas. */
-  bahan.rakit = () => {
-    const akar = new THREE.Group(), bagian = {};
+  bahan.rakit = (akar = new THREE.Group(), bagian = {}) => { // beri akar dan bagian model lain untuk menambahinya
     const tambah = (kunci, geo, m) => {
       const g = bagian[kunci] ?? (bagian[kunci] = new THREE.Group());
       g.add(bahan.gabung([].concat(geo), m)); akar.add(g);

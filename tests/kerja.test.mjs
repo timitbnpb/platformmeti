@@ -81,3 +81,9 @@ test("lowongan kedaluwarsa tak tampil; batas 10 menunggu per akun", async () => 
   for (let i = 0; i < sisa; i++) await E.DB.prepare("INSERT INTO lowongan (akun_id, organisasi_id, organisasi_nama, judul, teknologi, jenjang, tautan) VALUES (?, 'ix_arko', 'X', 'Isi', 'surya', 'pemula', 'https://x.example/a')").bind(id).run();
   assert.equal((await minta("/api/kerja", { metode: "POST", json: LOW, nama: "ani" })).status, 409);
 });
+
+test("kerja: halaman karier bukan berita atau artikel", async () => {
+  const { ARTIKEL } = await import("../scripts/pipa/kerja_panen.mjs");
+  const d = JSON.parse((await import("node:fs")).readFileSync(new URL("../public/data/kerja.json", import.meta.url), "utf8"));
+  assert.deepEqual(d.halaman_karir.filter((x) => ARTIKEL.test(new URL(x.url).pathname)), []);
+});

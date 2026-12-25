@@ -132,7 +132,7 @@ test("tabel belum ada: 503, situs tidak mati", async () => {
   try {
     const { terapkanMigrasi, pecahSql } = await import("./_bantu.mjs");
     const { readdirSync, readFileSync } = await import("node:fs");
-    for (const f of readdirSync("migrations").filter((x) => x.endsWith(".sql") && !/^007[01]_/.test(x)).sort()) for (const s of pecahSql(readFileSync("migrations/" + f, "utf8"))) await k.env.DB.prepare(s).run();
+    for (const f of readdirSync("migrations").filter((x) => x.endsWith(".sql") && !/^00(7[01]|77)_/.test(x)/* 0077 memasang trigger pada kas */).sort()) for (const s of pecahSql(readFileSync("migrations/" + f, "utf8"))) await k.env.DB.prepare(s).run();
     const a = await buatAkun(k.env, "admin"), c = await buatSesi(k.env, a);
     for (const u of ["/api/pokja", "/api/pokja/1", "/api/admin/pokja", "/api/admin/kas"]) assert.equal((await panggil(k.env, c, u)).status, 503, u);
   } finally { await k.tutup(); }

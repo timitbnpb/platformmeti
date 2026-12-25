@@ -18,6 +18,9 @@ const TAUT_KARIR = /karir|karier|career|lowongan|loker|\bjobs?\b|rekrut|recruit|
 export const unent = (s) => String(s).replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const bersih = (s) => unent(String(s ?? '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
+// berita/artikel yang judulnya memuat "jobs" bukan halaman karier
+export const ARTIKEL = /\/(news|story|stories|feature|features)\//i;
+
 // Tautan karir dalam host yang sama (maks 2), dari teks atau href.
 export function tautanKarir(html, dasar) {
   const hasil = new Map();
@@ -26,7 +29,7 @@ export function tautanKarir(html, dasar) {
     let u; try { u = new URL(unent(m[1]), dasar); } catch { continue; }
     if (!/^https?:$/.test(u.protocol) || DILARANG.test(u.hostname)) continue;
     const sama = u.host === host || u.host.endsWith('.' + host.replace(/^www\./, ''));
-    if (!sama || !(TAUT_KARIR.test(u.pathname) || TAUT_KARIR.test(bersih(m[2])))) continue;
+    if (!sama || ARTIKEL.test(u.pathname) || !(TAUT_KARIR.test(u.pathname) || TAUT_KARIR.test(bersih(m[2])))) continue;
     if (/\.(pdf|docx?|jpe?g|png|zip)$/i.test(u.pathname)) continue;
     hasil.set(u.origin + u.pathname + u.search, 1);
   }
@@ -108,7 +111,7 @@ async function panen() {
   const hanya = arg('--hanya') ? new Set(arg('--hanya').split(',')) : null;
   const maks = Number(arg('--maks')) || Infinity;
   const daftar = org.filter((o) => o.situs && o.kepakaran?.length && (!hanya || hanya.has(o.id))).slice(0, maks);
-  const lowongan = [], stat = { situs: daftar.length, diperiksa: 0, halaman_karir: 0, dengan_lowongan: 0, gagal: 0 };
+  const lowongan = [], karir = [], stat = { situs: daftar.length, diperiksa: 0, halaman_karir: 0, dengan_lowongan: 0, gagal: 0 };
   for (const o of daftar) {
     try {
       const u = new URL(o.situs);
@@ -116,7 +119,7 @@ async function panen() {
       stat.diperiksa++;
       const beranda = await ambil(u.href);
       const halaman = tautanKarir(beranda, u.href);
-      if (halaman.length) stat.halaman_karir++;
+      if (halaman.length) { stat.halaman_karir++; karir.push({ organisasi_id: o.id, organisasi: o.nama, url: halaman[0], bidang: o.kepakaran[0] }); }
       let ada = 0;
       for (const h of [u.href, ...halaman]) {
         const html = h === u.href ? beranda : await ambil(h);
@@ -130,6 +133,8 @@ async function panen() {
   }
   let d = {}; try { d = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch { /* baru */ }
   d.lowongan = lowongan.sort((a, b) => (b.tanggal || '').localeCompare(a.tanggal || ''));
+  d.halaman_karir = karir.sort((a, b) => a.organisasi.localeCompare(b.organisasi));
+  d.halaman_karir_periksa = { tanggal: hariIni(), situs: stat.situs, gagal: stat.gagal };
   d.periksa = { ...stat, tanggal: hariIni(), ua: 'METI-Network-research/0.1', keterangan: 'Hanya halaman karir resmi organisasi (JSON-LD JobPosting / HTML publik). Tanpa LinkedIn, Jobstreet, dan media sosial.' };
   fs.writeFileSync(OUT, JSON.stringify(d, null, 1) + '\n');
   console.log(JSON.stringify(stat), 'lowongan:', lowongan.length);
@@ -138,6 +143,7 @@ async function panen() {
 function selftest() {
   const html = '<a href="/id/karir">Karier</a><a href="https://www.linkedin.com/company/x/jobs">Jobs</a><a href="/tentang">Tentang</a><script type="application/ld+json">{"@graph":[{"@type":"JobPosting","title":"Senior Solar Engineer","datePosted":"2026-10-01","jobLocation":{"address":{"addressRegion":"Jawa Barat"}},"url":"https://x.co.id/j/1"}]}</script>';
   assert.deepEqual(tautanKarir(html, 'https://x.co.id/'), ['https://x.co.id/id/karir']);
+  assert.deepEqual(tautanKarir('<a href="/news/green-jobs">Jobs</a><a href="/en/news/feature/x">jobs</a><a href="/story/jobs">Jobs</a><a href="/careers">Careers</a>', 'https://x.org/'), ['https://x.org/careers']);
   const [jp] = jobPostings(html);
   const b = barisDari(jp, { id: 'o1', nama: 'X', kepakaran: ['bayu'] }, 'https://x.co.id/id/karir');
   assert.equal(b.provinsi, '32'); assert.equal(b.teknologi, 'surya'); assert.equal(b.jenjang, 'senior'); assert.equal(b.tautan, 'https://x.co.id/j/1');

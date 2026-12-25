@@ -41,6 +41,8 @@ Permintaan pemilik 25 Des 2026: model 3D tiap alat yang dipakai di energi terbar
 
 Gelombang pertama 12 alat: modul surya, inverter string, turbin angin, turbin Francis, kepala sumur panas bumi, digester biogas, wadah BESS, elektroliser PEM, trafo distribusi, trafo daya, panel tegangan menengah, genset.
 
+Gelombang kedua 10 alat: turbin Pelton, turbin Kaplan, turbin arus silang, inverter terpusat, rak baterai LFP dengan PCS, turbin angin lepas pantai, pemisah uap, unit biner (ORC), gasifier biomassa, SPKLU cepat. Total 22 alat. Foto rujukan belum dipakai untuk pembandingan; yang diperiksa tangkapan render dari beberapa sudut.
+
 ## Denah hidup
 
 | Denah | Alur |

@@ -1,0 +1,426 @@
+{
+ "id": "spklu-cepat",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "SPKLU pengisian cepat",
+  "en": "DC fast charging station"
+ },
+ "apa": {
+  "id": "Pengisi DC: lemari daya mengubah listrik jaringan menjadi arus searah, tiang pengisi menyalurkannya ke mobil.",
+  "en": "A DC charger: a power cabinet converts grid power to direct current and a charge post delivers it to the car."
+ },
+ "guna": {
+  "id": "Titik pakai listrik terbarukan untuk transportasi, di jalan tol dan pusat kota.",
+  "en": "The point where renewable power reaches transport, on toll roads and in city centres."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Listrik dari panel masuk ke lemari daya.",
+    "en": "Power from the switchboard enters the power cabinet."
+   },
+   "sorot": [
+    "panel_listrik",
+    "lemari_daya"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Modul daya mengubah AC menjadi DC; kipas membuang panasnya.",
+    "en": "Power modules turn AC into DC; fans remove the heat."
+   },
+   "sorot": [
+    "modul_daya",
+    "pendingin"
+   ]
+  },
+  {
+   "teks": {
+    "id": "DC mengalir ke tiang pengisi.",
+    "en": "DC flows to the charge post."
+   },
+   "sorot": [
+    "kabel_dc",
+    "tiang_pengisi"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pengguna memasang konektor, membayar, dan memantau di layar.",
+    "en": "The driver plugs in, pays and watches the screen."
+   },
+   "sorot": [
+    "konektor",
+    "kabel_isi",
+    "layar",
+    "pembayaran"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Mobil dan pengisi saling bicara untuk mengatur arus.",
+    "en": "Car and charger talk to set the current."
+   },
+   "sorot": [
+    "mobil",
+    "konektor"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "pelataran",
+   "nama": {
+    "id": "Tempat parkir",
+    "en": "Parking bay"
+   },
+   "ket": {
+    "id": "Pelat dan marka.",
+    "en": "Slab and markings."
+   }
+  },
+  {
+   "kunci": "panel_listrik",
+   "nama": {
+    "id": "Panel listrik",
+    "en": "Switchboard"
+   },
+   "ket": {
+    "id": "Sambungan dan pengaman dari jaringan.",
+    "en": "Grid connection and protection."
+   }
+  },
+  {
+   "kunci": "lemari_daya",
+   "nama": {
+    "id": "Lemari daya",
+    "en": "Power cabinet"
+   },
+   "ket": {
+    "id": "Rumah modul daya.",
+    "en": "Houses the power modules."
+   }
+  },
+  {
+   "kunci": "modul_daya",
+   "nama": {
+    "id": "Modul daya",
+    "en": "Power modules"
+   },
+   "ket": {
+    "id": "Tiga modul cadangan 50 kW.",
+    "en": "Redundant 50 kW modules."
+   }
+  },
+  {
+   "kunci": "pendingin",
+   "nama": {
+    "id": "Pendingin",
+    "en": "Cooling"
+   },
+   "ket": {
+    "id": "Kipas dan penukar panas.",
+    "en": "Fans and heat exchanger."
+   }
+  },
+  {
+   "kunci": "kabel_dc",
+   "nama": {
+    "id": "Kabel DC",
+    "en": "DC cables"
+   },
+   "ket": {
+    "id": "Dari lemari ke tiang.",
+    "en": "Cabinet to post."
+   }
+  },
+  {
+   "kunci": "tiang_pengisi",
+   "nama": {
+    "id": "Tiang pengisi",
+    "en": "Charge post"
+   },
+   "ket": {
+    "id": "Titik layanan.",
+    "en": "The dispenser."
+   }
+  },
+  {
+   "kunci": "layar",
+   "nama": {
+    "id": "Layar",
+    "en": "Screen"
+   },
+   "ket": {
+    "id": "Status pengisian.",
+    "en": "Charging status."
+   }
+  },
+  {
+   "kunci": "pembayaran",
+   "nama": {
+    "id": "Pembayaran",
+    "en": "Payment terminal"
+   },
+   "ket": {
+    "id": "Kartu atau aplikasi.",
+    "en": "Card or app."
+   }
+  },
+  {
+   "kunci": "kabel_isi",
+   "nama": {
+    "id": "Kabel pengisian",
+    "en": "Charging cables"
+   },
+   "ket": {
+    "id": "Untuk arus besar didinginkan cairan.",
+    "en": "Liquid cooled for high current."
+   }
+  },
+  {
+   "kunci": "konektor",
+   "nama": {
+    "id": "Konektor",
+    "en": "Connectors"
+   },
+   "ket": {
+    "id": "CCS atau CHAdeMO.",
+    "en": "CCS or CHAdeMO."
+   }
+  },
+  {
+   "kunci": "mobil",
+   "nama": {
+    "id": "Mobil listrik",
+    "en": "Electric car"
+   },
+   "ket": {
+    "id": "Yang diisi.",
+    "en": "Being charged."
+   }
+  },
+  {
+   "kunci": "pelindung",
+   "nama": {
+    "id": "Tiang pelindung",
+    "en": "Bollards"
+   },
+   "ket": {
+    "id": "Menahan benturan.",
+    "en": "Stop collisions."
+   }
+  },
+  {
+   "kunci": "atap",
+   "nama": {
+    "id": "Atap",
+    "en": "Canopy"
+   },
+   "ket": {
+    "id": "Peneduh; bisa dipasangi modul surya.",
+    "en": "Shelter; can carry solar modules."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Ultra cepat 350 kW",
+    "en": "Ultra fast 350 kW"
+   },
+   "kelebihan": {
+    "id": "Waktu isi singkat untuk mobil yang mendukung.",
+    "en": "Short stops for cars that accept it."
+   },
+   "kekurangan": {
+    "id": "Butuh sambungan jaringan jauh lebih besar.",
+    "en": "Needs a much larger grid connection."
+   },
+   "angka": {
+    "id": "CCS 500 A, 920 V DC, efisiensi 94% pada beban penuh",
+    "en": "CCS 500 A, 920 V DC, 94% efficiency at full load"
+   },
+   "sumber": [
+    "abb"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Persinggahan jalan tol",
+    "en": "Highway stop"
+   },
+   "jenis": {
+    "id": "Ultra cepat",
+    "en": "Ultra fast"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Parkir lama di kantor atau rumah",
+    "en": "Long parking at work or home"
+   },
+   "jenis": {
+    "id": "Pengisi AC",
+    "en": "AC charger"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   },
+   "id": "trafo-distribusi"
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Panel tegangan menengah",
+    "en": "Medium voltage switchgear"
+   },
+   "id": "panel-tegangan-menengah"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Kendaraan listrik",
+    "en": "Electric vehicle"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "ABB",
+   "negara": "CH",
+   "org_id": "en_c64d3fcde2",
+   "sumber": [
+    "abb"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Contoh daya (ABB Terra HP)",
+    "en": "Example rating (ABB Terra HP)"
+   },
+   "nilai": {
+    "id": "Sampai 350 kW; 150 sampai 920 V DC",
+    "en": "Up to 350 kW; 150 to 920 V DC"
+   },
+   "sumber": [
+    "abb"
+   ]
+  },
+  {
+   "label": {
+    "id": "Tiang pengisi",
+    "en": "Charge post"
+   },
+   "nilai": {
+    "id": "2.458 x 590 x 425 mm, 250 kg",
+    "en": "2,458 x 590 x 425 mm, 250 kg"
+   },
+   "sumber": [
+    "abb"
+   ]
+  },
+  {
+   "label": {
+    "id": "Lemari daya",
+    "en": "Power cabinet"
+   },
+   "nilai": {
+    "id": "2.030 x 1.170 x 770 mm, 1.340 kg",
+    "en": "2,030 x 1,170 x 770 mm, 1,340 kg"
+   },
+   "sumber": [
+    "abb"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga",
+    "en": "Price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 61851-23:2023",
+   "ket": {
+    "id": "Persyaratan alat pengisi DC kendaraan listrik.",
+    "en": "Requirements for DC electric vehicle supply equipment."
+   },
+   "sumber": [
+    "iec61851"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": {
+    "id": "Simpan kabel dengan aman, periksa bagian berkala, jaga bersih; anggarkan sampai US$400 per pengisi per tahun (data AS).",
+    "en": "Store cables safely, check parts regularly, keep clean; budget up to US$400 per charger per year (US data)."
+   },
+   "sumber": [
+    "afdc"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "abb": {
+   "judul": "ABB, Terra High Power Gen III charger infographic",
+   "url": "https://library.e.abb.com/public/8c15c3389eff4d7da307d2d18a1b0261/9AKK107991A8620-RevB%20RevBABB_Infographic_Terra_HP_Gen%203.pdf",
+   "diakses": "2026-12-25"
+  },
+  "afdc": {
+   "judul": "US DOE AFDC, electric vehicle infrastructure maintenance",
+   "url": "https://afdc.energy.gov/fuels/electricity-infrastructure-maintenance-and-operation",
+   "diakses": "2026-12-25"
+  },
+  "iec61851": {
+   "judul": "IEC Webstore, IEC 61851-23:2023",
+   "url": "https://webstore.iec.ch/en/publication/32973",
+   "tanggal": "2023-12-13",
+   "diakses": "2026-12-25"
+  }
+ }
+}

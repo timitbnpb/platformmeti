@@ -57,17 +57,19 @@ writeFileSync(envBerkas, `IP_SALT=${randomBytes(24).toString("hex")}\nTOTP_RAHAS
 const port = await bebas();
 const pekerja = spawn("npx", ["wrangler", "dev", "--local", "--port", String(port), "--persist-to", NEGARA, "--env-file", envBerkas, "--log-level", "warn"], {
   cwd: AKAR, stdio: ["ignore", "inherit", "inherit"], detached: true,
+  // tanpa pengawas berkas: di macOS wrangler membuka satu berkas per aset (sampai 9.600), tiga server bersamaan menghabiskan jatah sistem
+  env: { ...process.env, CHOKIDAR_USEPOLLING: "1", CHOKIDAR_INTERVAL: "86400000" },
 });
 const tutup = () => { try { process.kill(-pekerja.pid, "SIGTERM"); } catch {} rmSync(kerja, { recursive: true, force: true }); };
 process.on("SIGINT", () => { tutup(); process.exit(130); });
 
 const dasar = `http://127.0.0.1:${port}`;
 let siap = false;
-for (let i = 0; i < 120 && !siap; i++) {
+for (let i = 0; i < 480 && !siap; i++) {
   try { siap = (await fetch(dasar + "/masuk")).ok; } catch {}
   if (!siap) await new Promise((r) => setTimeout(r, 500));
 }
-if (!siap) { console.error("SETUP GAGAL (wrangler dev tidak siap dalam 60 dtk), bukan asersi uji"); tutup(); process.exit(2); }
+if (!siap) { console.error("SETUP GAGAL (wrangler dev tidak siap dalam 240 dtk), bukan asersi uji"); tutup(); process.exit(2); }
 
 const uji = spawnSync("npx", ["playwright", "test", "-c", "tests/e2e-browser/playwright.config.mjs", ...process.argv.slice(2)], {
   cwd: AKAR, stdio: "inherit", env: { ...process.env, E2E_DASAR: dasar, E2E_SANDI: SANDI },

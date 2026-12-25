@@ -192,6 +192,158 @@
     "id": "Mesin bakar yang memutar generator untuk cadangan atau daerah tanpa jaringan.",
     "en": "An engine driven generator for backup or places without a grid."
    }
+  },
+  {
+   "id": "turbin-pelton",
+   "kelompok": "air",
+   "pembangkit": [
+    "plta"
+   ],
+   "nama": {
+    "id": "Turbin Pelton",
+    "en": "Pelton turbine"
+   },
+   "ringkas": {
+    "id": "Roda bermangkuk yang dipukul pancaran air berkecepatan tinggi.",
+    "en": "A wheel of cups struck by high speed water jets."
+   }
+  },
+  {
+   "id": "turbin-kaplan",
+   "kelompok": "air",
+   "pembangkit": [
+    "plta"
+   ],
+   "nama": {
+    "id": "Turbin Kaplan",
+    "en": "Kaplan turbine"
+   },
+   "ringkas": {
+    "id": "Baling-baling air dengan bilah yang bisa diputar, untuk sungai berdebit besar.",
+    "en": "A water propeller with adjustable blades for high flow rivers."
+   }
+  },
+  {
+   "id": "turbin-arus-silang",
+   "kelompok": "air",
+   "pembangkit": [
+    "plta"
+   ],
+   "nama": {
+    "id": "Turbin arus silang",
+    "en": "Cross-flow turbine"
+   },
+   "ringkas": {
+    "id": "Roda silinder yang dilewati air dua kali; turbin andalan mikrohidro.",
+    "en": "A drum wheel the water passes through twice; a micro hydro workhorse."
+   }
+  },
+  {
+   "id": "inverter-sentral",
+   "kelompok": "surya",
+   "pembangkit": [
+    "plts"
+   ],
+   "nama": {
+    "id": "Inverter terpusat",
+    "en": "Central inverter"
+   },
+   "ringkas": {
+    "id": "Inverter kelas megawatt yang melayani banyak deretan modul sekaligus.",
+    "en": "A megawatt class inverter serving many strings at once."
+   }
+  },
+  {
+   "id": "rak-baterai-lfp",
+   "kelompok": "penyimpanan",
+   "pembangkit": [
+    "plts",
+    "pltb",
+    "jaringan"
+   ],
+   "nama": {
+    "id": "Rak baterai LFP dan PCS",
+    "en": "LFP battery rack with PCS"
+   },
+   "ringkas": {
+    "id": "Susunan modul baterai besi fosfat dengan pengubah daya dua arah.",
+    "en": "Stacked iron phosphate battery modules with a two way power converter."
+   }
+  },
+  {
+   "id": "turbin-angin-lepas-pantai",
+   "kelompok": "angin",
+   "pembangkit": [
+    "pltb"
+   ],
+   "nama": {
+    "id": "Turbin angin lepas pantai",
+    "en": "Offshore wind turbine"
+   },
+   "ringkas": {
+    "id": "Turbin angin di laut yang berdiri di atas satu tiang pancang besar.",
+    "en": "A wind turbine at sea standing on a single large pile."
+   }
+  },
+  {
+   "id": "pemisah-uap",
+   "kelompok": "panas-bumi",
+   "pembangkit": [
+    "pltp"
+   ],
+   "nama": {
+    "id": "Pemisah uap panas bumi",
+    "en": "Geothermal steam separator"
+   },
+   "ringkas": {
+    "id": "Bejana tegak yang memisahkan uap dari air panas dengan pusaran.",
+    "en": "A vertical vessel that spins steam apart from hot brine."
+   }
+  },
+  {
+   "id": "unit-biner-orc",
+   "kelompok": "panas-bumi",
+   "pembangkit": [
+    "pltp"
+   ],
+   "nama": {
+    "id": "Unit biner (ORC)",
+    "en": "Binary ORC unit"
+   },
+   "ringkas": {
+    "id": "Pembangkit yang memanfaatkan air panas bumi bersuhu sedang lewat fluida kedua.",
+    "en": "A generator that uses moderate temperature brine through a second fluid."
+   }
+  },
+  {
+   "id": "gasifier-biomassa",
+   "kelompok": "bio",
+   "pembangkit": [
+    "biomassa"
+   ],
+   "nama": {
+    "id": "Gasifier biomassa",
+    "en": "Biomass gasifier"
+   },
+   "ringkas": {
+    "id": "Reaktor yang mengubah kayu atau sisa tanaman menjadi gas bakar untuk mesin.",
+    "en": "A reactor that turns wood or crop residue into engine fuel gas."
+   }
+  },
+  {
+   "id": "spklu-cepat",
+   "kelompok": "pengguna",
+   "pembangkit": [
+    "jaringan"
+   ],
+   "nama": {
+    "id": "SPKLU pengisian cepat",
+    "en": "DC fast charging station"
+   },
+   "ringkas": {
+    "id": "Stasiun yang mengisi mobil listrik dengan arus searah berdaya besar.",
+    "en": "A station that charges electric cars with high power direct current."
+   }
   }
  ]
 }

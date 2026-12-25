@@ -10,7 +10,7 @@ const id = location.pathname.match(/^\/alat-3d\/([a-z0-9-]+)$/)?.[1] ?? null;
 const idDenah = location.pathname.match(/^\/alat-3d\/denah\/([a-z0-9-]+)$/)?.[1] ?? null;
 const tx = (o) => (typeof o === "string" ? o : o?.[bahasaData()] ?? o?.id ?? "");
 const kosong = () => `<span class="alat-kosong">${esc(t("alat3d.belum"))}</span>`;
-const gambarHtml = (x, kelas, alt) => `<img class="${esc(kelas)}" src="/alat-3d/gambar/${esc(x)}.webp" width="640" height="480" alt="${esc(alt)}" decoding="async">`;
+const gambarHtml = (x, kelas, alt, malas) => `<img class="${esc(kelas)}" src="/alat-3d/gambar/${esc(x)}.webp" width="640" height="480" alt="${esc(alt)}"${malas ? ' loading="lazy"' : ""} decoding="async">`;
 const json = async (u) => { const r = await fetch(u, { credentials: "same-origin" }); if (!r.ok) throw Object.assign(new Error(u), { status: r.status }); return r.json(); };
 
 let data = null, denah = null, adegan = null, terpilih = [];
@@ -18,13 +18,13 @@ let data = null, denah = null, adegan = null, terpilih = [];
 /* ---------- katalog ---------- */
 const saring = { q: "", kelompok: "", pembangkit: "" };
 
-const kartuHtml = (a) => `<li><a class="jm-petak alat-butir" href="/alat-3d/${esc(a.id)}">${gambarHtml(a.id, "alat-butir-gbr", "")}<h2>${esc(tx(a.nama))}</h2><p>${esc(tx(a.ringkas))}</p><span class="jm-pil">${esc(t("alat3d.kel." + a.kelompok))}</span></a></li>`;
+const kartuHtml = (a, i) => `<li><a class="jm-petak alat-butir" href="/alat-3d/${esc(a.id)}">${gambarHtml(a.id, "alat-butir-gbr", "", i < 4 ? "" : "lazy")}<h2>${esc(tx(a.nama))}</h2><p>${esc(tx(a.ringkas))}</p><span class="jm-pil">${esc(t("alat3d.kel." + a.kelompok))}</span></a></li>`;
 
 function gambarGaleri() {
   const q = saring.q.trim().toLowerCase();
   const cocok = data.baris.filter((a) => (!saring.kelompok || a.kelompok === saring.kelompok) && (!saring.pembangkit || a.pembangkit.includes(saring.pembangkit))
     && (!q || [a.nama.id, a.nama.en, a.ringkas.id, a.ringkas.en].join(" ").toLowerCase().includes(q)));
-  const galeriHtml = cocok.length ? `<ul class="alat-galeri">${cocok.map((a) => kartuHtml(a)).join("")}</ul>` : kosongHtml("alat3d.tak_ada");
+  const galeriHtml = cocok.length ? `<ul class="alat-galeri">${cocok.map((a, i) => kartuHtml(a, i)).join("")}</ul>` : kosongHtml("alat3d.tak_ada");
   document.getElementById("galeri").innerHTML = galeriHtml;
 }
 
@@ -72,7 +72,7 @@ function halamanAlat() {
   const jenisHtml = tabelHtml(["alat3d.jenis", "alat3d.lebih", "alat3d.kurang", "alat3d.angka"], a.jenis.map((j) => `<tr><th scope="row">${esc(tx(j.nama))}</th><td>${esc(tx(j.kelebihan))}</td><td>${esc(tx(j.kekurangan))}</td><td>${esc(tx(j.angka))}${sbHtml(j.sumber)}</td></tr>`));
   const pilihHtml = tabelHtml(["alat3d.kondisi", "alat3d.pakai"], a.pilih.map((p) => `<tr><th scope="row">${esc(tx(p.kondisi))}</th><td>${esc(tx(p.jenis))}</td></tr>`));
   const pasanganHtml = `<div class="alat-pasangan">${["sebelum", "sesudah"].map((arah) => `<div><h3>${esc(t("alat3d." + arah))}</h3><ul>${a.pasangan.filter((p) => p.arah === arah).map((p) => `<li>${p.id ? `<a href="/alat-3d/${esc(p.id)}">${esc(tx(p.nama))}</a>` : esc(tx(p.nama))}</li>`).join("")}</ul></div>`).join("")}</div>`;
-  const pembuatHtml = `<ul class="alat-pembuat">${a.pembuat.map((p) => `<li>${p.org_id ? `<a href="/o/${esc(p.org_id)}">${esc(p.nama)}</a>` : `<span>${esc(p.nama)}</span>`}<small>${esc(t("alat3d.negara." + p.negara.toLowerCase()))}</small>${sbHtml(p.sumber)}</li>`).join("")}</ul>`;
+  const pembuatHtml = !a.pembuat.length ? `<p>${kosong()}</p>` : `<ul class="alat-pembuat">${a.pembuat.map((p) => `<li>${p.org_id ? `<a href="/o/${esc(p.org_id)}">${esc(p.nama)}</a>` : `<span>${esc(p.nama)}</span>`}<small>${esc(t("alat3d.negara." + p.negara.toLowerCase()))}</small>${sbHtml(p.sumber)}</li>`).join("")}</ul>`;
   const standarHtml = a.standar.length ? `<dl class="alat-fakta">${a.standar.map((s) => `<div><dt>${esc(s.kode)}</dt><dd>${esc(tx(s.ket))}${sbHtml(s.sumber)}</dd></div>`).join("")}</dl>` : `<p>${kosong()}</p>`;
   const sumberHtml = `<ul class="alat-sumber">${Object.values(a.sumber).map((x) => `<li>${sumberTeksHtml(x)}</li>`).join("")}</ul>`;
   const popoverHtml = () => Object.entries(a.sumber).map(([s, x]) => `<div class="alat-pop" popover id="sb-${esc(s)}">${sumberTeksHtml(x)}</div>`).join("");

@@ -1,0 +1,489 @@
+{
+ "id": "gasifier-biomassa",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Gasifier biomassa",
+  "en": "Biomass gasifier"
+ },
+ "apa": {
+  "id": "Reaktor yang memanaskan biomassa dengan udara terbatas sehingga keluar gas produser, bukan habis terbakar.",
+  "en": "A reactor that heats biomass with limited air so it yields producer gas instead of burning away."
+ },
+ "guna": {
+  "id": "Dipakai di pembangkit biomassa kecil: gasnya dibersihkan lalu dibakar di mesin gas atau mesin diesel.",
+  "en": "Used in small biomass plants: the gas is cleaned and burnt in a gas or diesel engine."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Biomassa diisi dari atas dan mengering saat turun.",
+    "en": "Biomass is fed from the top and dries as it sinks."
+   },
+   "sorot": [
+    "corong_umpan",
+    "biomassa"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Di leher, udara membakar sebagian bahan dan memecah tar.",
+    "en": "At the throat, air burns part of the fuel and cracks the tar."
+   },
+   "sorot": [
+    "nosel_udara",
+    "leher",
+    "zona_bakar"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Arang panas di atas kisi mengubah gas menjadi CO dan hidrogen.",
+    "en": "Hot char on the grate turns the gases into CO and hydrogen."
+   },
+   "sorot": [
+    "arang",
+    "kisi"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Siklon, pendingin, dan saringan membuang debu, panas, dan sisa tar.",
+    "en": "Cyclone, cooler and filter remove dust, heat and leftover tar."
+   },
+   "sorot": [
+    "siklon",
+    "pendingin_gas",
+    "saringan"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Peniup mendorong gas; saat awal nyala gas dibakar di suar.",
+    "en": "The blower moves the gas; at start up it is burnt in the flare."
+   },
+   "sorot": [
+    "peniup",
+    "suar"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "alas",
+   "nama": {
+    "id": "Alas",
+    "en": "Base"
+   },
+   "ket": {
+    "id": "Pelat beton.",
+    "en": "Concrete slab."
+   }
+  },
+  {
+   "kunci": "reaktor",
+   "nama": {
+    "id": "Badan reaktor",
+    "en": "Reactor shell"
+   },
+   "ket": {
+    "id": "Tabung baja berlapis, dibelah di model.",
+    "en": "Lined steel shell, cut open here."
+   }
+  },
+  {
+   "kunci": "corong_umpan",
+   "nama": {
+    "id": "Corong umpan",
+    "en": "Fuel hopper"
+   },
+   "ket": {
+    "id": "Tempat memasukkan bahan.",
+    "en": "Where fuel goes in."
+   }
+  },
+  {
+   "kunci": "biomassa",
+   "nama": {
+    "id": "Biomassa",
+    "en": "Biomass"
+   },
+   "ket": {
+    "id": "Serpih kayu atau bambu.",
+    "en": "Wood or bamboo chips."
+   }
+  },
+  {
+   "kunci": "leher",
+   "nama": {
+    "id": "Leher",
+    "en": "Throat"
+   },
+   "ket": {
+    "id": "Penyempitan berlapis tahan api.",
+    "en": "Refractory constriction."
+   }
+  },
+  {
+   "kunci": "zona_bakar",
+   "nama": {
+    "id": "Zona bakar",
+    "en": "Oxidation zone"
+   },
+   "ket": {
+    "id": "Bagian terpanas.",
+    "en": "The hottest part."
+   }
+  },
+  {
+   "kunci": "arang",
+   "nama": {
+    "id": "Unggun arang",
+    "en": "Char bed"
+   },
+   "ket": {
+    "id": "Zona reduksi.",
+    "en": "Reduction zone."
+   }
+  },
+  {
+   "kunci": "nosel_udara",
+   "nama": {
+    "id": "Cincin dan nosel udara",
+    "en": "Air ring and nozzles"
+   },
+   "ket": {
+    "id": "Memasukkan udara.",
+    "en": "Admit the air."
+   }
+  },
+  {
+   "kunci": "kisi",
+   "nama": {
+    "id": "Kisi",
+    "en": "Grate"
+   },
+   "ket": {
+    "id": "Menahan arang, meloloskan abu.",
+    "en": "Holds char, passes ash."
+   }
+  },
+  {
+   "kunci": "laci_abu",
+   "nama": {
+    "id": "Laci abu",
+    "en": "Ash box"
+   },
+   "ket": {
+    "id": "Penampung abu.",
+    "en": "Collects ash."
+   }
+  },
+  {
+   "kunci": "pipa_gas",
+   "nama": {
+    "id": "Pipa gas",
+    "en": "Gas pipes"
+   },
+   "ket": {
+    "id": "Mengalirkan gas antar alat.",
+    "en": "Carry the gas between units."
+   }
+  },
+  {
+   "kunci": "siklon",
+   "nama": {
+    "id": "Siklon",
+    "en": "Cyclone"
+   },
+   "ket": {
+    "id": "Menangkap debu kasar.",
+    "en": "Catches coarse dust."
+   }
+  },
+  {
+   "kunci": "pendingin_gas",
+   "nama": {
+    "id": "Pendingin gas",
+    "en": "Gas cooler"
+   },
+   "ket": {
+    "id": "Mengembunkan tar dan uap.",
+    "en": "Condenses tar and vapour."
+   }
+  },
+  {
+   "kunci": "saringan",
+   "nama": {
+    "id": "Saringan kain",
+    "en": "Fabric filter"
+   },
+   "ket": {
+    "id": "Menangkap partikel halus.",
+    "en": "Catches fine particles."
+   }
+  },
+  {
+   "kunci": "peniup",
+   "nama": {
+    "id": "Peniup",
+    "en": "Blower"
+   },
+   "ket": {
+    "id": "Menarik gas.",
+    "en": "Draws the gas."
+   }
+  },
+  {
+   "kunci": "suar",
+   "nama": {
+    "id": "Suar",
+    "en": "Flare"
+   },
+   "ket": {
+    "id": "Membakar gas yang belum layak.",
+    "en": "Burns off unfit gas."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Aliran searah (downdraft)",
+    "en": "Downdraught"
+   },
+   "kelebihan": {
+    "id": "Tar rendah bila berjalan baik.",
+    "en": "Low tar when running well."
+   },
+   "kekurangan": {
+    "id": "Sulit bebas tar di seluruh rentang beban.",
+    "en": "Hard to stay tar free across the load range."
+   },
+   "angka": {
+    "id": "Praktis sampai sekitar 350 kW daya poros",
+    "en": "Practical up to about 350 kW shaft power"
+   },
+   "sumber": [
+    "fao"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Aliran berlawanan (updraft)",
+    "en": "Updraught"
+   },
+   "kelebihan": {
+    "id": "Efisiensi tinggi, gas keluar lebih dingin.",
+    "en": "High efficiency, cooler exit gas."
+   },
+   "kekurangan": {
+    "id": "Tar tinggi.",
+    "en": "High tar."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "fao"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Unggun terfluidakan",
+    "en": "Fluidised bed"
+   },
+   "kelebihan": {
+    "id": "Lentur terhadap jenis bahan.",
+    "en": "Flexible on feedstock."
+   },
+   "kekurangan": {
+    "id": "Umpan dan abu lebih sulit ditangani.",
+    "en": "Feeding and ash are harder."
+   },
+   "angka": {
+    "id": "Di atas sekitar 500 kW; tar sampai 500 mg per m3",
+    "en": "Above about 500 kW; tar up to 500 mg per m3"
+   },
+   "sumber": [
+    "fao"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Mesin kecil, bahan kayu seragam",
+    "en": "Small engine, uniform wood"
+   },
+   "jenis": {
+    "id": "Aliran searah",
+    "en": "Downdraught"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Gas langsung dibakar untuk panas",
+    "en": "Gas burnt directly for heat"
+   },
+   "jenis": {
+    "id": "Aliran berlawanan",
+    "en": "Updraught"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Skala besar, bahan halus beragam",
+    "en": "Large scale, varied fine fuel"
+   },
+   "jenis": {
+    "id": "Unggun terfluidakan",
+    "en": "Fluidised bed"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Pencacah dan pengering bahan",
+    "en": "Chipper and dryer"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Genset",
+    "en": "Generator set"
+   },
+   "id": "genset"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Ankur Scientific",
+   "negara": "IN",
+   "sumber": [
+    "ankur"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Suhu proses",
+    "en": "Process temperature"
+   },
+   "nilai": {
+    "id": "Umumnya di atas 700 °C",
+    "en": "Generally above 700 °C"
+   },
+   "sumber": [
+    "wp_gas"
+   ]
+  },
+  {
+   "label": {
+    "id": "Nilai kalor gas",
+    "en": "Gas heating value"
+   },
+   "nilai": {
+    "id": "Sekitar 4 sampai 10 MJ per m3",
+    "en": "About 4 to 10 MJ per m3"
+   },
+   "sumber": [
+    "wp_gas"
+   ]
+  },
+  {
+   "label": {
+    "id": "Pengalaman di Indonesia",
+    "en": "Experience in Indonesia"
+   },
+   "nilai": {
+    "id": "PLTBm bambu 250, 300, dan 150 kW di tiga desa Mentawai sempat kekurangan bambu, dicampur kayu atau beralih ke solar, lalu berhenti total pada 2022",
+    "en": "Bamboo plants of 250, 300 and 150 kW in three Mentawai villages ran short of bamboo, mixed in wood or switched to diesel, and had all stopped by 2022"
+   },
+   "sumber": [
+    "mongabay"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga",
+    "en": "Price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Gas mengandung CO beracun; rongga di unggun bisa meloloskan oksigen dan memicu ledakan.",
+    "en": "The gas contains toxic CO; channelling in the bed can let oxygen through and cause explosive conditions."
+   },
+   "sumber": [
+    "wp_gas",
+    "fao"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "wp_gas": {
+   "judul": "Wikipedia, Gasification",
+   "url": "https://en.wikipedia.org/wiki/Gasification",
+   "diakses": "2026-12-25"
+  },
+  "mongabay": {
+   "judul": {
+    "id": "Mongabay Indonesia, nasib pembangkit biomassa bambu di Mentawai",
+    "en": "Mongabay Indonesia, the fate of the Mentawai bamboo biomass plants (in Indonesian)"
+   },
+   "url": "https://mongabay.co.id/2023/01/12/nasib-pembangkit-biomassa-bambu-di-mentawai/",
+   "tanggal": "2023-01-12",
+   "diakses": "2026-12-25"
+  },
+  "fao": {
+   "judul": "FAO, Wood gas as engine fuel, chapter on gasifier types",
+   "url": "https://www.fao.org/4/T0512E/T0512e0a.htm",
+   "diakses": "2026-12-25"
+  },
+  "ankur": {
+   "judul": "Ankur Scientific",
+   "url": "https://www.ankurscientific.com/",
+   "diakses": "2026-12-25"
+  }
+ }
+}

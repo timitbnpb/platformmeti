@@ -80,6 +80,16 @@
    "judul": "I-TRACK Foundation, I-REC(E) Fee Structure 2026 v2.4",
    "url": "https://www.trackingstandard.org/wp-content/uploads/Fee-structure-2026_v2.4.pdf",
    "tanggal_periksa": "2026-12-25"
+  },
+  "lsp_nusantara": {
+   "judul": "BNSP: skema LSP Energi Nusantara",
+   "url": "https://bnsp.go.id/lsp/energi-nusantara",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "lsp_serang": {
+   "judul": "BNSP: skema LSP BBPVP Serang",
+   "url": "https://bnsp.go.id/lsp/bbpvp-serang",
+   "tanggal_periksa": "2026-12-25"
   }
  },
  "skema": [
@@ -138,6 +148,42 @@
     "id": "Lembaga Sertifikasi Profesi (LSP) berlisensi BNSP.",
     "en": "Professional certification bodies (LSP) licensed by BNSP.",
     "s": "men"
+   }
+  },
+  {
+   "id": "auditor-energi",
+   "jenis": "orang",
+   "nama": {
+    "id": "Auditor energi (skema BNSP)",
+    "en": "Energy auditor (BNSP scheme)"
+   },
+   "prinsip": {
+    "id": "Skema kompetensi auditor energi untuk bangunan gedung, sistem termal dan mekanikal, serta sistem kelistrikan.",
+    "en": "Competency schemes for energy auditors covering buildings, thermal and mechanical systems, and electrical systems.",
+    "s": "lsp_nusantara"
+   },
+   "lembaga": {
+    "id": "Lembaga Sertifikasi Profesi berlisensi BNSP, contohnya LSP Energi Nusantara.",
+    "en": "BNSP-licensed certification bodies, for example LSP Energi Nusantara.",
+    "s": "lsp_nusantara"
+   }
+  },
+  {
+   "id": "teknisi-plts",
+   "jenis": "orang",
+   "nama": {
+    "id": "Pemasang dan teknisi PLTS (skema BNSP)",
+    "en": "Solar PV installer and technician (BNSP scheme)"
+   },
+   "prinsip": {
+    "id": "Skema kompetensi pemasangan PLTS, antara lain off grid, on grid, dan atap.",
+    "en": "Competency schemes for solar PV installation, including off-grid, on-grid and rooftop.",
+    "s": "lsp_serang"
+   },
+   "lembaga": {
+    "id": "Lembaga Sertifikasi Profesi berlisensi BNSP, contohnya LSP BBPVP Serang (off grid dan on grid) dan LSP Energi Nusantara (atap).",
+    "en": "BNSP-licensed certification bodies, for example LSP BBPVP Serang (off-grid and on-grid) and LSP Energi Nusantara (rooftop).",
+    "s": "lsp_serang"
    }
   },
   {
@@ -216,6 +262,11 @@
     "en": "5 years",
     "s": "sni",
     "th": 5
+   },
+   "dokumen": {
+    "id": "Data pemohon (legalitas, izin, bukti merek), data produk (merek dan tipe, SNI yang diajukan, lembar data teknis, petunjuk pemakaian, label), dan data proses produksi (alamat pabrik, pemasok bahan, pengendalian mutu).",
+    "en": "Applicant data (legal status, licences, trademark proof), product data (brand and type, SNI applied for, technical data sheet, manual, label) and production data (factory address, material suppliers, quality control).",
+    "s": "sni"
    }
   },
   {
@@ -373,6 +424,11 @@
     "en": "Generation 5 years; transmission, distribution, and high or medium voltage consumers 10 years",
     "s": "slo",
     "th": 5
+   },
+   "dokumen": {
+    "id": "Izin usaha penyediaan tenaga listrik (IUPTLU atau IUPTLS) atau identitas pemilik instalasi, lokasi dengan titik koordinat, jenis dan kapasitas instalasi, gambar instalasi dan tata letak, diagram satu garis, spesifikasi peralatan utama, dan standar yang dipakai (Pasal 32).",
+    "en": "Electricity business licence (IUPTLU or IUPTLS) or installation owner identity, location with coordinates, installation type and capacity, installation and layout drawings, single line diagram, main equipment specifications and the standards used (Article 32).",
+    "s": "slo"
    }
   },
   {
@@ -429,6 +485,11 @@
    "lama": {
     "id": "Pemberitahuan penerimaan pencatatan paling lama 60 hari sejak DRAM diterima. Lama validasi dan verifikasi tidak ditetapkan.",
     "en": "Acceptance notice within 60 days of receiving the design document. No set time for validation and verification.",
+    "s": "sruk"
+   },
+   "dokumen": {
+    "id": "Dokumen rancangan aksi mitigasi (DRAM atau DPP), laporan validasi, dan laporan verifikasi.",
+    "en": "Mitigation action design document (DRAM or DPP), validation report and verification report.",
     "s": "sruk"
    }
   },

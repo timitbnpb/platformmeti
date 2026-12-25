@@ -8,7 +8,7 @@ import { muatTeks, tt, L, num, tgl, tautan as tautanHtml, seksi, catatan as cata
 
 const $ = (id) => document.getElementById(id);
 const JENIS = ["semua", "orang", "produk", "bangunan", "pembangkit", "organisasi", "karbon"];
-const ISIAN = ["prinsip", "kriteria", "cara", "lembaga", "lama", "biaya", "masa"];
+const ISIAN = ["prinsip", "kriteria", "dokumen", "cara", "lembaga", "lama", "biaya", "masa"];
 let d = null, jenis = "semua";
 
 const butir = (k) => ({ sumber: d.sumber[k].judul, url: d.sumber[k].url, tanggal: d.sumber[k].tanggal_periksa });

@@ -308,6 +308,7 @@ nav.jm-isi{display:none!important}
 .jm-org-tautan{color:inherit;text-decoration:none}.jm-org-tautan:hover{text-decoration:underline}
 .jm-taut{display:inline-flex;align-items:center;gap:5px;max-width:100%;color:var(--accent);font-weight:600;text-decoration:none;vertical-align:baseline}
 .jm-taut:hover>span{text-decoration:underline}
+.jm-taut-auto{font-weight:600}.jm-taut-auto:hover{text-decoration:underline}
 .jm-taut>span{min-width:0;overflow-wrap:anywhere}
 .jm-taut-lb{width:16px;height:16px;flex:none;object-fit:contain;border-radius:3px}
 .jm-taut-ik{display:inline-grid;width:16px;height:16px;flex:none}.jm-taut-ik svg{width:16px;height:16px}

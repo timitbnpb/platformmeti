@@ -1,0 +1,446 @@
+{
+ "id": "rak-baterai-lfp",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Rak baterai LFP dan PCS",
+  "en": "LFP battery rack with PCS"
+ },
+ "apa": {
+  "id": "Rak berisi sel litium besi fosfat, sistem pengawasnya, dan PCS yang menghubungkannya ke listrik bolak-balik.",
+  "en": "Racks of lithium iron phosphate cells, their management system, and the PCS that links them to the AC grid."
+ },
+ "guna": {
+  "id": "Menyimpan listrik PLTS atau PLTB untuk dipakai saat matahari atau angin turun.",
+  "en": "Stores solar or wind power for use when sun or wind drop."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Saat mengisi, PCS mengubah listrik AC menjadi DC.",
+    "en": "When charging, the PCS turns AC into DC."
+   },
+   "sorot": [
+    "pcs",
+    "sambungan_ac"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Arus DC masuk ke rak lewat kotak sakelar di puncaknya.",
+    "en": "DC current reaches the racks through the switch box on top."
+   },
+   "sorot": [
+    "kabel_dc",
+    "kotak_dc"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sel di tiap modul menyimpan energi.",
+    "en": "The cells in each module hold the energy."
+   },
+   "sorot": [
+    "modul",
+    "sel"
+   ]
+  },
+  {
+   "teks": {
+    "id": "BMS mengawasi tegangan dan suhu sel dan memutus bila melewati batas.",
+    "en": "The BMS watches cell voltage and temperature and trips at the limits."
+   },
+   "sorot": [
+    "bms",
+    "kotak_dc"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Cairan pendingin menjaga suhu; detektor memberi tanda bahaya.",
+    "en": "Coolant holds the temperature; detectors raise the alarm."
+   },
+   "sorot": [
+    "pendingin",
+    "detektor"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "alas",
+   "nama": {
+    "id": "Alas",
+    "en": "Base"
+   },
+   "ket": {
+    "id": "Pelat beton.",
+    "en": "Concrete slab."
+   }
+  },
+  {
+   "kunci": "rak",
+   "nama": {
+    "id": "Rangka rak",
+    "en": "Rack frame"
+   },
+   "ket": {
+    "id": "Menahan modul.",
+    "en": "Holds the modules."
+   }
+  },
+  {
+   "kunci": "modul",
+   "nama": {
+    "id": "Modul baterai",
+    "en": "Battery modules"
+   },
+   "ket": {
+    "id": "Sel terangkai dalam satu kotak; satu ditarik keluar.",
+    "en": "Cells wired in one box; one is pulled out."
+   }
+  },
+  {
+   "kunci": "sel",
+   "nama": {
+    "id": "Sel LFP",
+    "en": "LFP cells"
+   },
+   "ket": {
+    "id": "Sel prismatik bertegangan nominal 3,2 V.",
+    "en": "Prismatic cells of 3.2 V nominal."
+   }
+  },
+  {
+   "kunci": "bms",
+   "nama": {
+    "id": "Sistem pengelola baterai",
+    "en": "Battery management system"
+   },
+   "ket": {
+    "id": "Otak pengaman rak.",
+    "en": "The safety brain of the rack."
+   }
+  },
+  {
+   "kunci": "kotak_dc",
+   "nama": {
+    "id": "Kotak sakelar DC",
+    "en": "DC switch box"
+   },
+   "ket": {
+    "id": "Kontaktor, sekering, dan sakelar rak.",
+    "en": "Rack contactors, fuses and switch."
+   }
+  },
+  {
+   "kunci": "kabel_dc",
+   "nama": {
+    "id": "Kabel DC",
+    "en": "DC cables"
+   },
+   "ket": {
+    "id": "Menghubungkan rak ke PCS.",
+    "en": "Connect the racks to the PCS."
+   }
+  },
+  {
+   "kunci": "pendingin",
+   "nama": {
+    "id": "Pendingin cairan",
+    "en": "Liquid cooling"
+   },
+   "ket": {
+    "id": "Pipa dan unit pendingin.",
+    "en": "Pipes and chiller."
+   }
+  },
+  {
+   "kunci": "detektor",
+   "nama": {
+    "id": "Detektor",
+    "en": "Detectors"
+   },
+   "ket": {
+    "id": "Sensor asap dan gas.",
+    "en": "Smoke and gas sensors."
+   }
+  },
+  {
+   "kunci": "pcs",
+   "nama": {
+    "id": "PCS",
+    "en": "PCS"
+   },
+   "ket": {
+    "id": "Pengubah daya dua arah.",
+    "en": "Two way power converter."
+   }
+  },
+  {
+   "kunci": "sambungan_ac",
+   "nama": {
+    "id": "Sambungan AC",
+    "en": "AC connection"
+   },
+   "ket": {
+    "id": "Ke trafo dan jaringan.",
+    "en": "To the transformer and grid."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "LFP",
+    "en": "LFP"
+   },
+   "kelebihan": {
+    "id": "Stabil terhadap panas dan tahan banyak siklus.",
+    "en": "Thermally stable with long cycle life."
+   },
+   "kekurangan": {
+    "id": "Lebih berat per energi dibanding NMC.",
+    "en": "Heavier per unit of energy than NMC."
+   },
+   "angka": {
+    "id": "2.500 sampai lebih dari 9.000 siklus; 95 sampai 172 Wh/kg",
+    "en": "2,500 to over 9,000 cycles; 95 to 172 Wh/kg"
+   },
+   "sumber": [
+    "wp_lfp"
+   ]
+  },
+  {
+   "nama": {
+    "id": "NMC",
+    "en": "NMC"
+   },
+   "kelebihan": {
+    "id": "Energi per berat lebih tinggi.",
+    "en": "More energy per kilogram."
+   },
+   "kekurangan": {
+    "id": "Melepas oksigen saat terlalu panas.",
+    "en": "Releases oxygen when overheated."
+   },
+   "angka": {
+    "id": "Sekitar 1.000 sampai 2.300 siklus",
+    "en": "About 1,000 to 2,300 cycles"
+   },
+   "sumber": [
+    "wp_lfp"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Penyimpanan diam di PLTS atau jaringan",
+    "en": "Stationary storage for solar or grid"
+   },
+   "jenis": {
+    "id": "LFP",
+    "en": "LFP"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Ruang dan berat sangat terbatas",
+    "en": "Space and weight are tight"
+   },
+   "jenis": {
+    "id": "NMC",
+    "en": "NMC"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Modul surya atau turbin angin",
+    "en": "Solar modules or wind turbines"
+   },
+   "id": "modul-surya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Wadah BESS",
+    "en": "BESS container"
+   },
+   "id": "wadah-bess"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Sungrow (PCS)",
+   "negara": "CN",
+   "org_id": "en_e7d96993c7",
+   "sumber": [
+    "sc1725"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "PCS contoh (SC1725UD)",
+    "en": "Example PCS (SC1725UD)"
+   },
+   "nilai": {
+    "id": "1.000 sampai 1.500 V DC, 1.725 kVA, efisiensi puncak 99%",
+    "en": "1,000 to 1,500 V DC, 1,725 kVA, 99% peak efficiency"
+   },
+   "sumber": [
+    "sc1725"
+   ]
+  },
+  {
+   "label": {
+    "id": "Ukuran dan berat PCS",
+    "en": "PCS size and weight"
+   },
+   "nilai": {
+    "id": "1.080 x 2.400 x 1.400 mm, 1.500 kg, IP65",
+    "en": "1,080 x 2,400 x 1,400 mm, 1,500 kg, IP65"
+   },
+   "sumber": [
+    "sc1725"
+   ]
+  },
+  {
+   "label": {
+    "id": "Efisiensi bolak-balik sistem (AC ke AC)",
+    "en": "System round trip efficiency (AC to AC)"
+   },
+   "nilai": {
+    "id": "90% (asumsi 2025); sistem lama 80 sampai 85%",
+    "en": "90% (2025 assumption); older systems 80 to 85%"
+   },
+   "sumber": [
+    "ember"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Proyek lengkap, di luar AS dan Tiongkok (Oktober 2025)",
+    "en": "All-in project, outside the US and China (October 2025)"
+   },
+   "nilai": {
+    "id": "Sekitar US$125 per kWh: peralatan US$75, pasang dan sambung US$50",
+    "en": "About US$125 per kWh: equipment US$75, installation and connection US$50"
+   },
+   "sumber": [
+    "ember"
+   ]
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 62619:2022",
+   "ket": {
+    "id": "Keselamatan sel dan baterai litium untuk pemakaian industri.",
+    "en": "Safety of lithium cells and batteries for industrial use."
+   },
+   "sumber": [
+    "iec62619"
+   ]
+  },
+  {
+   "kode": "IEC 62477-1:2022",
+   "ket": {
+    "id": "Keselamatan sistem pengubah daya.",
+    "en": "Safety of power electronic converter systems."
+   },
+   "sumber": [
+    "iec62477"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": {
+    "id": "Umur rancang 20 tahun; jaminan kinerja lazim 10.000 sampai 12.000 siklus atau lebih.",
+    "en": "20 year design life; performance guarantees typically 10,000 to 12,000 cycles or more."
+   },
+   "sumber": [
+    "ember"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Masih bisa terbakar bila diisi berlebihan, sangat panas, atau rusak berat.",
+    "en": "Can still catch fire if overcharged, very hot or badly damaged."
+   },
+   "sumber": [
+    "wp_lfp"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "sc1725": {
+   "judul": "Sungrow, SC1725UD datasheet V15",
+   "url": "https://info-support.sungrowpower.com/application/pdf/2022/04/25/DS_20220424_SC1725UD_Datasheet_V15_EN.pdf",
+   "tanggal": "2022-04-24",
+   "diakses": "2026-12-25"
+  },
+  "ember": {
+   "judul": "Ember, How cheap is battery storage?",
+   "url": "https://ember-energy.org/latest-insights/how-cheap-is-battery-storage/",
+   "tanggal": "2025-12-11",
+   "diakses": "2026-12-25"
+  },
+  "wp_lfp": {
+   "judul": "Wikipedia, Lithium iron phosphate battery",
+   "url": "https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery",
+   "diakses": "2026-12-25"
+  },
+  "iec62619": {
+   "judul": "IEC Webstore, IEC 62619:2022",
+   "url": "https://webstore.iec.ch/en/publication/64073",
+   "tanggal": "2022-05-24",
+   "diakses": "2026-12-25"
+  },
+  "iec62477": {
+   "judul": "IEC Webstore, IEC 62477-1:2022",
+   "url": "https://webstore.iec.ch/en/publication/28936",
+   "tanggal": "2022-05-20",
+   "diakses": "2026-12-25"
+  }
+ }
+}
