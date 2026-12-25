@@ -36,6 +36,8 @@ Aturan berhenti (`KEPUTUSAN-METI.md`, `AGENTS.md`): fitur, layar, tabel, atau ru
 | BP-09 | Peran, hak, privasi, dan kerja admin |
 | BP-10 | Operasi dan infrastruktur |
 
+Hasil tinjauan platform terhadap buku ini: `TINJAUAN-2026-12-25.md`.
+
 Berkas lama `buku-pegangan-utama.html`, `sistem-desain.html`, dan `sistem-rencana.html` di folder yang sama adalah versi 11 Nov 2026. Angka dan beberapa aturannya sudah basi; dibaca sebagai riwayat.
 
 ### Dokumen perencanaan (`docs/perencanaan/`)
