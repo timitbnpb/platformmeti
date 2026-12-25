@@ -1,0 +1,86 @@
+/* /sektor?tab=startup: matriks rantai pasok, peta, dan dialognya. */
+.ps-ring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.ps-ring>div{border:1px solid var(--line);border-radius:var(--r-lg);padding:10px 14px;min-width:0}
+.ps-ring dt{font-size:var(--t-kecil);color:var(--ink2)}
+.ps-ring dd{margin:0;display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline}
+.ps-ring b{font-size:var(--t-h2);color:var(--head);overflow-wrap:anywhere}
+.ps-ring span{font-size:var(--t-kecil);color:var(--ink2)}
+.ps-alat{display:grid;gap:8px;margin-bottom:12px}
+.ps-segs{display:grid;gap:8px}
+.ps .ps-segs>.jm-seg[hidden]{display:none!important}
+@media (min-width:1024px){.ps-segs{grid-template-columns:repeat(2,minmax(0,1fr))}.ps-segs:has(>:not([hidden]):nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ps-saring{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px}
+.ps-saring>*{min-width:0}
+
+.ps-gulir{max-height:75vh;overflow:auto;border:1px solid var(--line);border-radius:var(--r-lg);overscroll-behavior-inline:contain}
+.ps-mat{width:100%;min-width:1040px;table-layout:fixed;border-collapse:separate;border-spacing:0}
+.ps-mat :is(th,td){border-right:1px solid var(--line-cell);border-bottom:1px solid var(--line-cell);padding:8px;vertical-align:top;background:var(--card)}
+.ps-mat thead :is(th,td){position:sticky;top:0;z-index:2;background:var(--surface);font-size:var(--t-kecil);text-align:center;vertical-align:middle}
+.ps-mat tbody th{position:sticky;left:0;z-index:1;background:var(--surface);text-align:left;font-size:var(--t-kecil)}
+.ps-mat thead td{left:0;z-index:3;width:132px}
+.ps-mat1{min-width:0}
+.ps-n{display:block;font:700 var(--t-kecil)/1.2 var(--font);font-variant-numeric:tabular-nums;color:var(--head);margin-bottom:6px}
+.ps-kosong{font-size:var(--t-kecil);color:var(--ink2)}
+.ps-logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px;justify-items:center}
+.ps-satu,.ps-lagi{width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:10px;background:none;color:var(--accent);cursor:pointer;font:700 var(--t-kecil) var(--font)}
+.ps-satu:hover,.ps-lagi:hover{border-color:var(--accent)}
+.ps-lagi{border-color:var(--line)}
+/* kotak logo selalu terang: banyak logo gelap di atas bening */
+.ps-logo{display:grid;place-items:center;width:40px;height:40px;margin:auto;flex:none;border-radius:8px;border:1px solid var(--line);background:var(--on-brand);color:var(--brand);font:700 var(--t-tombol) var(--font);overflow:hidden}
+.ps-logo img{width:36px;height:36px;object-fit:contain}
+
+.ps-logo.ps-gelap{background:var(--brand)}
+/* ekspor PNG (.jm-snap, aksi_ex.js): tabel utuh, tanpa bingkai gulir */
+.jm-snap .ps-gulir{max-height:none;overflow:visible}
+.jm-snap .ps-mat{min-width:0}
+
+.ps-peta{overflow-x:auto;overscroll-behavior-inline:contain}
+.ps .inf-peta svg{width:100%;min-width:640px;height:auto}
+.ps .inf-pv{stroke:var(--line-ctl);stroke-width:.6;cursor:pointer}
+.ps .inf-pv:hover,.ps .inf-pv:focus-visible{stroke:var(--ink);stroke-width:1.6;outline:none}
+.ps .inf-kx{fill:var(--surface)}
+.ps .inf-k0{fill:color-mix(in srgb,var(--accent-isi) 18%,var(--card))}
+.ps .inf-k1{fill:color-mix(in srgb,var(--accent-isi) 34%,var(--card))}
+.ps .inf-k2{fill:color-mix(in srgb,var(--accent-isi) 52%,var(--card))}
+.ps .inf-k3{fill:color-mix(in srgb,var(--accent-isi) 72%,var(--card))}
+.ps .inf-k4{fill:var(--accent-isi)}
+.ps :is(.inf-lb,.inf-legenda){display:none}
+.ps-titik{fill:var(--warn);stroke:var(--card);stroke-width:1.5;cursor:pointer}
+.ps-titik:hover,.ps-titik:focus-visible{stroke:var(--ink);stroke-width:2.5;outline:none}
+.ps-lepas{display:flex;flex-wrap:wrap;gap:8px}
+.ps-prov{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:6px}
+.ps-prov button{display:flex;justify-content:space-between;gap:8px;width:100%;min-height:44px;align-items:center;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer;text-align:left}
+.ps-kota summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+.ps-ket{width:100%}
+.ps-ket p{margin:0 0 4px}
+
+dialog.ps-dlg{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;margin:auto}
+.ps-dlg-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ps-dlg-h h3{margin:0;flex:1;min-width:0;overflow-wrap:anywhere;text-align:left}
+.ps-dlg .ps-logo{margin:0}
+.ps-tutup{min-width:44px;min-height:44px}
+.ps-pil,.ps-taut{display:flex;flex-wrap:wrap;gap:8px}
+.ps-daftar{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ps-daftar button{display:flex;gap:10px;align-items:center;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}
+.ps-daftar span:last-child{display:grid;min-width:0}
+.ps-daftar small{color:var(--ink2)}
+.ps-rinci{display:grid;gap:8px;margin:12px 0}
+.ps-rinci>div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px}
+.ps-rinci dt{color:var(--ink2);font-size:var(--t-kecil)}
+.ps-rinci dd{margin:0;overflow-wrap:anywhere}
+.ps-rinci ul{margin:0;padding-left:16px}
+
+@media (max-width:767px){
+  .ps-ring{grid-template-columns:1fr}
+  .ps-gulir{max-height:none;overflow:visible;border:0}
+  .ps-mat,.ps-mat tbody{display:block;min-width:0;width:100%}
+  .ps-mat thead{display:none}
+  /* satu sektor = satu baris yang digulir mendatar per tahap; halaman tidak ikut melebar */
+  .ps-mat tbody tr{display:grid;grid-auto-flow:column;grid-auto-columns:148px;overflow-x:auto;margin-bottom:12px;border:1px solid var(--line);border-radius:var(--r-lg)}
+  .ps-mat tbody th{grid-row:1;grid-column:1/span 8;display:block;border-right:0}
+  .ps-mat1 tbody th{grid-column:1/span 1}
+  .ps-mat tbody td{grid-row:2;display:block;border-bottom:0}
+  .ps-mat td::before{content:attr(data-th);display:block;font-size:var(--t-kecil);color:var(--ink2);min-height:2.6em}
+  .ps-mat1 tbody tr{grid-auto-columns:100%}
+  .ps-rinci>div{grid-template-columns:1fr;gap:2px}
+}

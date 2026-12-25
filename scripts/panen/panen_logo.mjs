@@ -34,7 +34,7 @@ async function ambil(url, { biner = false, batas = 2_000_000, terima = '*/*' } =
   const u = new URL(url); if (!/^https?:$/.test(u.protocol) || blok.has(u.host)) return null;
   await gerbang(u.host);
   try {
-    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: terima }, redirect: 'follow', signal: AbortSignal.timeout(8000) });
+    const r = await fetch(url, { headers: { 'User-Agent': process.env.PANEN_UA || UA, Accept: terima }, redirect: 'follow', signal: AbortSignal.timeout(8000) });
     if (r.status === 403 || r.status === 429) { blok.add(u.host); return null; }
     if (!r.ok) return { status: r.status, url: r.url };
     const buf = Buffer.from(await r.arrayBuffer());
@@ -65,7 +65,7 @@ function icoTerbesar(buf) { // ambil PNG tertanam terbesar dari ICO; BMP tidak d
   }
   return best ? best.b : null;
 }
-async function jadikanPng(buf, { rasio = false, mentahMaks = 0 } = {}) {
+async function jadikanPng(buf, { rasio = false, mentahMaks = 0, lebarMaks = 5 } = {}) {
   if (mentahMaks && buf.length > mentahMaks) return null;
   const kepala = buf.slice(0, 600).toString('latin1');
   if (/<svg/i.test(kepala) || /<svg/i.test(buf.slice(0, 5000).toString('utf8'))) buf = Buffer.from(buf.toString('utf8').replace(/<script[\s\S]*?<\/script>/gi, '').replace(/\son\w+\s*=\s*("[^"]*"|'[^']*')/gi, ''));
@@ -76,7 +76,7 @@ async function jadikanPng(buf, { rasio = false, mentahMaks = 0 } = {}) {
     let img = await sharp(buf, { density: 300, limitInputPixels: 40e6 }).rotate().ensureAlpha().trim({ threshold: 12 }).toBuffer({ resolveWithObject: true }).catch(async () => ({ data: await sharp(buf, { density: 300 }).ensureAlpha().png().toBuffer() }));
     const base = img.data;
     const m = await sharp(base).metadata();
-    if (Math.max(m.width, m.height) < 64 || Math.max(m.width, m.height) / Math.min(m.width, m.height) > 5) return null;
+    if (Math.max(m.width, m.height) < 64 || Math.max(m.width, m.height) / Math.min(m.width, m.height) > lebarMaks) return null;
     const st = await sharp(base).stats();
     if (st.channels.slice(0, 3).every((c) => c.stdev < 5) && st.channels[3].min > 250) return null; // kotak polos
     for (const sisi of [256, 192, 144, 112, 80]) {
@@ -119,6 +119,15 @@ async function dariSitus(situs) {
     const png = await jadikanPng(g.buf, opsi); if (png) return { png, metode, url_sumber: url };
   }
   return null;
+}
+
+/* URL logo yang ditunjuk masukan (situs resmi): tipe isi harus gambar, SVG berskrip ditolak. */
+async function dariUrl(url) {
+  const g = await ambilBoleh(url, { biner: true });
+  if (!g || g.status !== 200 || !/^image\/|octet-stream/i.test(g.tipe)) return null;
+  const t = g.buf.toString('utf8');
+  if (/<svg/i.test(t) && /<script|<foreignObject|\son\w+\s*=|javascript:/i.test(t)) return null;
+  const png = await jadikanPng(g.buf, { lebarMaks: 10 }); return png && { png, metode: 'logo-header', url_sumber: url }; // wordmark lebar boleh: URL-nya ditunjuk manusia
 }
 
 // ---------- Wikidata P154 ----------
@@ -166,11 +175,11 @@ if (TETAP) { // satu organisasi, URL logo ditunjuk manusia dari situs resminya s
   if (!png) { console.error('gagal', id); process.exit(1); }
   catat({ id }, { png, metode: 'logo-header', url_sumber: url }); simpan(); console.log('logo diganti', id);
 }
-const DAFTAR = arg('--daftar'); // berkas JSON [{id, nama, situs}] (mis. pemasok rantai yang belum punya organisasi di potret); situs dulu, Wikidata P154 bila tanpa situs/gagal
+const DAFTAR = arg('--daftar'); // berkas JSON [{id, nama, situs, logo_url?}]; logo_url = hanya URL itu yang dicoba (mis. pemasok rantai yang belum punya organisasi di potret); situs dulu, Wikidata P154 bila tanpa situs/gagal
 if (DAFTAR) {
   const l = JSON.parse(fs.readFileSync(DAFTAR, 'utf8')).filter((o) => /^[A-Za-z0-9_-]+$/.test(o.id) && (ULANG || !fs.existsSync(KELUAR + o.id + '.png')));
   console.log('daftar', l.length);
-  await kolam(l, async (o) => { let h = o.situs ? await dariSitus(o.situs) : null; if (!h && !TANPA_WD) h = await dariWikidata(o); st[o.id] = { ...st[o.id], situs: h ? 'ok' : 'gagal' }; if (h) { catat(o, h); console.log('logo', o.id, o.nama, h.metode); } else console.log('tanpa logo', o.id, o.nama); }, 6);
+  await kolam(l, async (o) => { let h = o.logo_url ? await dariUrl(o.logo_url) : o.situs ? await dariSitus(o.situs) : null; if (!h && !TANPA_WD && !o.logo_url) h = await dariWikidata(o); st[o.id] = { ...st[o.id], situs: h ? 'ok' : 'gagal' }; if (h) { catat(o, h); console.log('logo', o.id, o.nama, h.metode); } else console.log('tanpa logo', o.id, o.nama); }, 6);
   simpan(); process.exit(0);
 }
 let orgs = TETAP ? [] : muatOrg(); if (HANYA) orgs = orgs.filter((o) => HANYA.has(o.id)); orgs = orgs.slice(0, MAKS);

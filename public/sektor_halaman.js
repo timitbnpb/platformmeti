@@ -6,4 +6,5 @@ await mulaiHalaman();
 tabHalaman("tabHal", { label: "gab.aria", tab: [
   { k: "sektor", ikon: "topik", teks: "gab.sektor", panel: "pnUtama", muat: pasangSekali("/sektor.js", "pnUtama") },
   { k: "kuadran", ikon: "presentasi", teks: "gab.kuadran", panel: "pnKuadran", muat: pasangSekali("/kuadran.js", "pnKuadran") },
+  { k: "startup", ikon: "peta", teks: "ps.st.tab", panel: "pnStartup", muat: pasangSekali("/peta_startup.js", "pnStartup") },
 ] });

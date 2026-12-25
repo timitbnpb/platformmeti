@@ -44,6 +44,7 @@ export function ringkasPonsel({ buka = 1, per = 6, daftar = "" } = {}) {
   }
 
   function halamankan(wadah) {
+    if (wadah.closest("[data-tanpa-pag]")) return; // tabel silang: barisnya bukan daftar
     const baris = [...wadah.children].filter((x) => !x.hidden);
     const tempat = wadah.closest("table") ? wadah.closest(".jm-gulir") || wadah.closest("table") : wadah;
     let nav = halaman.get(wadah);
