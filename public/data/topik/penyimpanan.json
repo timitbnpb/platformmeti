@@ -16,7 +16,7 @@
     "id": "Penyimpanan bernama dalam RUPTL 2025-2034",
     "en": "Named storage in RUPTL 2025-2034"
    },
-   "nilai": 6080,
+   "nilai": 5733,
    "d": 0,
    "satuan": {
     "id": "MW (BESS dan PLTA pompa)",
@@ -446,8 +446,8 @@
       "en": "How much storage does PLN plan?"
      },
      "j": {
-      "id": "RUPTL 2025-2034 skenario ARED merencanakan 10,3 GW penyimpanan (baterai 6,0 GW, PLTA pompa 4,3 GW). Di antaranya 50 proyek bernama di lampiran berjumlah 6080 MW: sekitar 3097 MW BESS dan 2983 MW PLTA pompa (hitung sendiri dari tabel RUPTL).",
-      "en": "The 2025-2034 RUPTL plans, in its ARED scenario, 10.3 GW of storage (6.0 GW batteries, 4.3 GW pumped hydro). Of that, 50 named projects in its annexes total 6080 MW: about 3097 MW of BESS and 2983 MW of pumped hydro (own calculation from the RUPTL tables)."
+      "id": "RUPTL 2025-2034 skenario ARED merencanakan 10,3 GW penyimpanan (baterai 6,0 GW, PLTA pompa 4,3 GW). Di antaranya 27 proyek bernama di lampiran berjumlah 5733 MW: sekitar 2750 MW BESS dan 2983 MW PLTA pompa (hitung sendiri dari tabel RUPTL).",
+      "en": "The 2025-2034 RUPTL plans, in its ARED scenario, 10.3 GW of storage (6.0 GW batteries, 4.3 GW pumped hydro). Of that, 27 named projects in its annexes total 5733 MW: about 2750 MW of BESS and 2983 MW of pumped hydro (own calculation from the RUPTL tables)."
      },
      "bab": 10
     },
@@ -1192,36 +1192,28 @@
      "sorot": true,
      "titik": [
       [
-       "2025",
-       15
-      ],
-      [
        "2026",
-       76
+       50
       ],
       [
        "2027",
-       234
+       200
       ],
       [
        "2028",
-       1395
+       1390
       ],
       [
        "2029",
-       593
+       500
       ],
       [
        "2030",
        450
       ],
       [
-       "2031",
-       5
-      ],
-      [
        "2032",
-       1069
+       1068
       ],
       [
        "2033",
@@ -1246,30 +1238,6 @@
       [
        "2029,2034",
        250
-      ],
-      [
-       "2027,2028,2029,2030,2031",
-       10
-      ],
-      [
-       "2028,2029,2031,2032",
-       95
-      ],
-      [
-       "2026,2030",
-       8
-      ],
-      [
-       "2030,2033",
-       13
-      ],
-      [
-       "2026,2028",
-       3
-      ],
-      [
-       "2026,2031,2033",
-       40
       ]
      ]
     }
@@ -1327,7 +1295,7 @@
    "baris": [
     {
      "prov": "Jawa Barat",
-     "n": 5,
+     "n": 4,
      "mw": 1540,
      "kode": "32",
      "u": "/wilayah?prov=32"
@@ -1368,13 +1336,6 @@
      "u": "/wilayah?prov=12"
     },
     {
-     "prov": "Kalimantan Utara",
-     "n": 1,
-     "mw": 240,
-     "kode": "65",
-     "u": "/wilayah?prov=65"
-    },
-    {
      "prov": "Kalimantan Barat",
      "n": 2,
      "mw": 225,
@@ -1403,53 +1364,18 @@
      "u": "/wilayah?prov=36"
     },
     {
+     "prov": "Kalimantan Utara",
+     "n": 1,
+     "mw": 150,
+     "kode": "65",
+     "u": "/wilayah?prov=65"
+    },
+    {
      "prov": "Kalimantan Tengah",
      "n": 2,
      "mw": 125,
      "kode": "62",
      "u": "/wilayah?prov=62"
-    },
-    {
-     "prov": "Sulawesi Tenggara",
-     "n": 1,
-     "mw": 95,
-     "kode": "74",
-     "u": "/wilayah?prov=74"
-    },
-    {
-     "prov": "Nusa Tenggara Timur",
-     "n": 6,
-     "mw": 62,
-     "kode": "53",
-     "u": "/wilayah?prov=53"
-    },
-    {
-     "prov": "Maluku Utara",
-     "n": 4,
-     "mw": 34,
-     "kode": "82",
-     "u": "/wilayah?prov=82"
-    },
-    {
-     "prov": "Maluku",
-     "n": 3,
-     "mw": 18,
-     "kode": "81",
-     "u": "/wilayah?prov=81"
-    },
-    {
-     "prov": "Nusa Tenggara Barat",
-     "n": 1,
-     "mw": 13,
-     "kode": "52",
-     "u": "/wilayah?prov=52"
-    },
-    {
-     "prov": "Sulawesi Selatan",
-     "n": 2,
-     "mw": 10,
-     "kode": "73",
-     "u": "/wilayah?prov=73"
     }
    ]
   },
@@ -1517,7 +1443,7 @@
      },
      "proyek": 93,
      "u": "/o/su_ed074ff5",
-     "mw": 7646
+     "mw": 7648
     },
     {
      "nama": "PT PLN Indonesia Power",
@@ -1876,8 +1802,8 @@
    ],
    "paragraf": [
     {
-     "id": "Pasar domestik BESS pada dasarnya adalah pesanan PLN: 50 proyek dalam RUPTL (3097 MW BESS), dan di basis METI 0 proyek penyimpanan berstatus beroperasi (2 di antaranya konstruksi, yaitu tahap Cisokan).",
-     "en": "The domestic BESS market is essentially PLN orders: 50 projects in the RUPTL (3097 MW BESS), and in the METI base 0 storage projects are operating (2 are under construction, the Cisokan phases)."
+     "id": "Pasar domestik BESS pada dasarnya adalah pesanan PLN: 27 proyek dalam RUPTL (2750 MW BESS), dan di basis METI 0 proyek penyimpanan berstatus beroperasi (2 di antaranya konstruksi, yaitu tahap Cisokan).",
+     "en": "The domestic BESS market is essentially PLN orders: 27 projects in the RUPTL (2750 MW BESS), and in the METI base 0 storage projects are operating (2 are under construction, the Cisokan phases)."
     },
     {
      "id": "Contoh BESS beroperasi di luar basis proyek: 14,2 MWh di PLTS IKN 50 MW (diresmikan 20 Januari 2025) dan pilot 5 MW antara PLN dan IBC.",
@@ -2549,8 +2475,8 @@
     {
      "n": "Indonesia",
      "f": {
-      "id": "50 proyek bernama 6080 MW di lampiran RUPTL, belum ada yang beroperasi di basis",
-      "en": "50 named projects 6080 MW in the RUPTL annexes, none operating in the base"
+      "id": "27 proyek bernama 5733 MW di lampiran RUPTL, belum ada yang beroperasi di basis",
+      "en": "27 named projects 5733 MW in the RUPTL annexes, none operating in the base"
      },
      "h": {
       "id": "Pipeline belum menjadi realisasi",
@@ -2904,7 +2830,7 @@
       "id": "RUPTL 2025-2034: penyimpanan bernama",
       "en": "RUPTL 2025-2034: named storage"
      },
-     "v": 6080,
+     "v": 5733,
      "sat": "MW"
     },
     {
@@ -5034,7 +4960,7 @@
      },
      "contoh": [
       {
-       "nama": "BESS PLTS BESS Sumatera 2 Sumatera",
+       "nama": "BESS PLTS BESS Sumatera 2",
        "id": "pj_0274",
        "u": "/p/pj_0274"
       }
@@ -5356,7 +5282,7 @@
      },
      "contoh": [
       {
-       "nama": "BESS Sumba",
+       "nama": "PLTS+BESS Sumba",
        "id": "pj_0321",
        "u": "/p/pj_0321"
       }
