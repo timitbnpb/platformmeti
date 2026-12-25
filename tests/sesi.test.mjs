@@ -88,9 +88,12 @@ test("R3b laju per surel: 51 percobaan dari IP berbeda = 429; sandi benar pun di
 test("R3c gagal masuk dijejak paling banyak sekali per menit per IP, tanpa id akun", async () => {
   const ip = ipBaru();
   const sebelum = (await env.DB.prepare("SELECT count(*) n FROM jejak WHERE aksi='masuk-gagal'").first()).n;
+  const menit = () => Math.floor(Date.now() / 6e4), mulai = menit();
   for (let i = 0; i < 5; i++) await kirim(minta("/api/masuk", { metode: "POST", badan: { surel: "x@contoh.id", sandi: "y" }, ip }));
   const sesudah = await env.DB.prepare("SELECT count(*) n, count(siapa) s FROM jejak WHERE aksi='masuk-gagal'").first();
-  assert.equal(sesudah.n - sebelum, 1);
+  const jendela = menit() - mulai + 1; // mesin lambat bisa melewati pergantian menit: satu jejak per menit yang terlewati
+  assert.ok(sesudah.n - sebelum >= 1 && sesudah.n - sebelum <= jendela, `${sesudah.n - sebelum} jejak dalam ${jendela} menit`);
+  assert.ok(jendela < 5, "terlalu lambat untuk membuktikan pembatasan");
   assert.equal(sesudah.s, 0);
 });
 

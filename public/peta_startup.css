@@ -59,7 +59,7 @@ dialog.ps-dlg{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px)
 .ps-dlg-h h3{margin:0;flex:1;min-width:0;overflow-wrap:anywhere;text-align:left}
 .ps-dlg .ps-logo{margin:0}
 .ps-tutup{min-width:44px;min-height:44px}
-.ps-pil,.ps-taut{display:flex;flex-wrap:wrap;gap:8px}
+.ps-cap,.ps-taut{display:flex;flex-wrap:wrap;gap:8px}
 .ps-daftar{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .ps-daftar button{display:flex;gap:10px;align-items:center;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}
 .ps-daftar span:last-child{display:grid;min-width:0}

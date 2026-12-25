@@ -87,7 +87,7 @@ function rincianHtml(r) {
 function isiDialog(fokusId) {
   const r = buka;
   const judul = r ? r.n : isi.judul;
-  const badanHtml = () => (r ? `<div class="ps-pil">${lencanaHtml(r)}</div>${rincianHtml(r)}`
+  const badanHtml = () => (r ? `<div class="ps-cap">${lencanaHtml(r)}</div>${rincianHtml(r)}`
     : `<ul class="ps-daftar">${isi.baris.slice((hal - 1) * PER, hal * PER).map((x) => `<li><button type="button" data-id="${esc(x.id)}">${logoHtml(x)}<span><b>${esc(x.n)}</b><small>${esc([x.ko || t("ps.st.kota_kosong"), tahun(x)].join(", "))}</small></span></button></li>`).join("")}</ul>${isi.baris.length ? paginasiHtml({ hal, total: isi.baris.length, per: PER }) : `<p class="ps-kosong">${esc(t("ps.st.belum"))}</p>`}`);
   dlg.innerHTML = `<header class="ps-dlg-h">${r && isi ? `<button type="button" class="jm-tbl" data-kembali>${ikon("panah-kiri", 16)}<span>${esc(t("ps.st.kembali"))}</span></button>` : ""}${r ? logoHtml(r) : ""}<h3 id="psDlgJ" tabindex="-1">${esc(judul)}</h3><button type="button" class="jm-tbl ps-tutup" data-tutup aria-label="${esc(t("ps.st.tutup"))}">${ikon("tutup", 18)}</button></header>${badanHtml()}`;
   // innerHTML baru membuang fokus ke BODY: kembalikan ke butir yang tadi dipilih, kalau tidak ke judul

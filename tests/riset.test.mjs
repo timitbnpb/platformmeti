@@ -13,7 +13,7 @@ test('riset.json: skema, id unik, sumber wajib, dua sumber hadir', () => {
   assert.ok(riset.length >= 2000);
   assert.equal(new Set(riset.map((k) => k.id)).size, riset.length);
   assert.deepEqual(riset.flatMap(periksaKarya), []);
-  assert.ok(riset.some((k) => k.sumber === 'openalex') && riset.filter((k) => k.sumber === 'garuda').length >= 361); // 45 karya kembar openalex/garuda dilebur; lantai = jumlah unik
+  assert.ok(riset.some((k) => k.sumber === 'openalex') && riset.filter((k) => k.sumber === 'garuda').length >= 358); // 48 karya kembar dilebur (terakhir 3 pasang ber-DOI dan judul sama: 533162, 565652, 1835524); lantai = jumlah unik
   for (const s of Object.keys(RUMPUN)) assert.ok(riset.some((k) => k.sektor.includes(s)), 'rumpun kosong: ' + s);
   for (const k of riset) for (const w of k.wilayah) assert.ok(kodeSah.has(w.prov), k.id);
 });
