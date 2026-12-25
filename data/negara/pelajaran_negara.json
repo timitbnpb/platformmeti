@@ -1,0 +1,4343 @@
+{
+ "diperiksa": "2026-12-25",
+ "catatan": {
+  "id": "Porsi listrik dibedakan dari porsi energi final. Pelajaran bertanda analisis.",
+  "en": "Electricity share is kept separate from final energy share. Lessons are analysis."
+ },
+ "tidak_dimuat": [
+  {
+   "negara": "Paraguay",
+   "alasan": {
+    "id": "Listrik 100 persen dari bendungan besar bersama (mis. Itaipu); tidak ada jalur kebijakan yang bisa dipelajari dari sumber yang dibuka.",
+    "en": "Its 100 percent comes from large shared dams; no transferable policy path found."
+   }
+  },
+  {
+   "negara": "Bhutan, Laos",
+   "alasan": {
+    "id": "Pembangunan PLTA untuk ekspor; porsi Laos turun ke 76,7 persen (2024) setelah PLTU masuk. Utang proyek tidak saya periksa.",
+    "en": "Export hydro model; Laos fell to 76.7 percent (2024) after coal entered. Project debt not checked."
+   }
+  },
+  {
+   "negara": "Filipina",
+   "alasan": {
+    "id": "Kepulauan dan panas bumi, tetapi porsi terbarukan turun dari 45 persen (1990) ke 23 persen (2025).",
+    "en": "Archipelago with geothermal, but the share fell from 45 percent (1990) to 23 percent (2025)."
+   }
+  }
+ ],
+ "pembanding_indonesia": {
+  "porsi_listrik": [
+   {
+    "tahun": 1990,
+    "persen": 23.0,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1991,
+    "persen": 22.2,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1992,
+    "persen": 26.6,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1993,
+    "persen": 25.1,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1994,
+    "persen": 20.9,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1995,
+    "persen": 19.4,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1996,
+    "persen": 19.0,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1997,
+    "persen": 12.2,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1998,
+    "persen": 17.8,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 1999,
+    "persen": 17.1,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2000,
+    "persen": 20.0,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2001,
+    "persen": 20.9,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2002,
+    "persen": 18.6,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2003,
+    "persen": 16.9,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2004,
+    "persen": 16.8,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2005,
+    "persen": 17.1,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2006,
+    "persen": 15.3,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2007,
+    "persen": 16.4,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2008,
+    "persen": 16.9,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2009,
+    "persen": 16.4,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2010,
+    "persen": 19.5,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2011,
+    "persen": 15.9,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2012,
+    "persen": 14.9,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2013,
+    "persen": 15.8,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2014,
+    "persen": 14.5,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2015,
+    "persen": 13.8,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2016,
+    "persen": 15.4,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2017,
+    "persen": 16.2,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2018,
+    "persen": 17.0,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2019,
+    "persen": 16.3,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2020,
+    "persen": 18.1,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2021,
+    "persen": 18.2,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2022,
+    "persen": 19.6,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2023,
+    "persen": 18.6,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   },
+   {
+    "tahun": 2024,
+    "persen": 18.1,
+    "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+   }
+  ],
+  "porsi_energi_total": {
+   "tahun": 2021,
+   "persen": 20.2,
+   "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "ukuran": {
+    "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+    "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+   }
+  },
+  "porsi_listrik_esdm": {
+   "tahun": 2025,
+   "persen": 16.3,
+   "sumber": "https://www.esdm.go.id/id/media-center/arsip-berita/bauran-ebt-di-sektor-listrik-lampaui-target-rukn",
+   "catatan": {
+    "id": "Angka ESDM adalah porsi listrik terbarukan, dengan cakupan berbeda dari Ember/OWID.",
+    "en": "The ministry figure is the renewable share of electricity, with a different scope from Ember/OWID."
+   }
+  }
+ },
+ "negara": [
+  {
+   "id": "uruguay",
+   "iso3": "URY",
+   "nama": {
+    "id": "Uruguay",
+    "en": "Uruguay"
+   },
+   "ringkas": {
+    "id": "Angin naik dari hampir nol menjadi sumber listrik terbesar dalam waktu sekitar satu dekade, ditopang bendungan yang sudah ada dan kontrak beli jangka panjang.",
+    "en": "Wind went from almost nothing to the largest power source in about a decade, backed by existing dams and long-term purchase contracts."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 95.0,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1991,
+     "persen": 87.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1992,
+     "persen": 89.8,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1993,
+     "persen": 92.2,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1994,
+     "persen": 98.8,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1995,
+     "persen": 93.6,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1996,
+     "persen": 87.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1997,
+     "persen": 91.2,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1998,
+     "persen": 96.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1999,
+     "persen": 77.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 2000,
+     "persen": 93.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 99.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 81.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 87.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 64.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 87.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 61.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 68.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 89.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 74.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 64.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 84.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 94.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 93.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 96.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 98.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 97.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 98.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 94.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 84.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 90.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 92.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 98.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 97.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 57.8,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "air": 27.2,
+    "surya": 5.1,
+    "angin": 40.6,
+    "minyak": 2.2,
+    "bioenergi": 24.9
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Bendungan besar sudah ada sebelum 2008 dan jaringan tersambung ke Argentina serta Brasil. Tidak punya cadangan minyak, gas, atau batu bara yang berarti, sehingga impor mahal saat kering.",
+    "en": "Large dams existed before 2008 and the grid was linked to Argentina and Brazil. No significant oil, gas or coal reserves, so dry years meant costly imports."
+   },
+   "langkah": [
+    {
+     "tahun": 2007,
+     "apa": {
+      "id": "Direktorat Energi Nasional dibentuk.",
+      "en": "A National Directorate of Energy is set up."
+     },
+     "sumber": "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+    },
+    {
+     "tahun": 2008,
+     "apa": {
+      "id": "Kekeringan memaksa impor mahal dan pemadaman. Kebijakan Energi 2005-2030 diluncurkan.",
+      "en": "Drought forces costly imports and blackouts. The 2005-2030 Energy Policy is launched."
+     },
+     "sumber": "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+    },
+    {
+     "tahun": 2010,
+     "apa": {
+      "id": "Semua partai di parlemen merundingkan dan menyepakati kebijakan energi jangka panjang.",
+      "en": "All parties in parliament negotiate and agree the long-term energy policy."
+     },
+     "sumber": "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+    },
+    {
+     "tahun": 2011,
+     "apa": {
+      "id": "Lelang angin pertama memberi tiga kontrak pada harga 85-87 dolar AS per MWh.",
+      "en": "The first wind tender awarded three contracts at 85-87 US dollars per MWh."
+     },
+     "sumber": "https://www.industrialinfo.com/news/article/uruguays-ute-issues-third-wind-tender-to-add-450-megawatts-of-capacity--190999"
+    },
+    {
+     "tahun": 2011,
+     "apa": {
+      "id": "Lelang berikutnya diminati 1.097 MW dari 17 perusahaan untuk target 150 MW; penawaran terendah 62,35 dolar AS per MWh, dan 192 MW akhirnya diberikan.",
+      "en": "The next tender drew 1,097 MW from 17 firms for a 150 MW target; the lowest bid was 62.35 US dollars per MWh and 192 MW was finally awarded."
+     },
+     "sumber": "https://www.energias-renovables.com/eolica/ofertan-casi-1-1-gw-en-la"
+    },
+    {
+     "tahun": 2015,
+     "apa": {
+      "id": "Ramón Méndez selesai menjabat Direktur Energi (2008-2015); ia bekerja di bawah dua pemerintahan.",
+      "en": "Ramón Méndez ended his term as Energy Director (2008-2015), having served under two administrations."
+     },
+     "sumber": "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+    },
+    {
+     "tahun": 2024,
+     "apa": {
+      "id": "Porsi listrik terbarukan 98,9 persen menurut Ember/OWID.",
+      "en": "Renewable electricity share is 98.9 percent (Ember/OWID)."
+     },
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Kebijakan negara lintas partai. UTE, utilitas milik negara, memegang jaringan, menjalankan lelang, dan menjadi pembeli tunggal dalam kontrak 20 tahun atau lebih; UTE juga membangun sebagian ladang angin sendiri. Pemodelan dikerjakan bersama Universidad de la República.",
+    "en": "A cross-party state policy. State utility UTE holds the grid, runs tenders and signs PPAs of 20 years or more, and built some wind farms itself. Modelling was done with Universidad de la República."
+   },
+   "pembiayaan": {
+    "id": "Modal swasta. Kontrak dolar AS dengan UTE yang berperingkat baik menurunkan bunga pinjaman. Investasi total diperkirakan lebih dari 8 miliar dolar AS (angka kutipan studi SOAS).",
+    "en": "Private capital. US dollar PPAs with a highly rated UTE lowered borrowing costs. Total investment estimated above USD 8 billion (figure cited by the SOAS study)."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Angin dan surya dipakai dulu, air mengisi saat keduanya turun, biomassa sebagai pelengkap, ekspor-impor dengan tetangga, pembangkit minyak sebagai cadangan. Tanpa baterai.",
+    "en": "Wind and solar run first, hydro fills gaps, biomass complements, trade with neighbours, oil plants as backup. No batteries."
+   },
+   "biaya_warga": {
+    "id": "Harga stabil dan menurut studi SOAS lebih rendah daripada satu dekade sebelumnya. Penghematan tidak seluruhnya diteruskan ke tarif sehingga memicu keluhan.",
+    "en": "Prices are stable and, per the SOAS study, lower than a decade earlier. Savings were not fully passed to tariffs, which drew complaints."
+   },
+   "ditiru": [
+    {
+     "id": "Kesepakatan lintas partai agar arah tidak berubah tiap pemilu.",
+     "en": "A cross-party pact so direction survives elections."
+    },
+    {
+     "id": "Lelang berulang dengan kontrak panjang dari pembeli yang dipercaya.",
+     "en": "Repeated auctions with long contracts from a trusted buyer."
+    },
+    {
+     "id": "Serikat pekerja dirundingkan sejak awal, dengan pensiun dini dan pelatihan ulang.",
+     "en": "Unions negotiated early, with early retirement and retraining."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Sistem kecil dalam satu jaringan daratan.",
+     "en": "A small system on one mainland grid."
+    },
+    {
+     "id": "Bendungan warisan dan sambungan ke dua negara besar.",
+     "en": "Inherited dams and links to two large neighbours."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Porsi turun pada tahun kering: 84,6 persen pada 2021.",
+     "en": "The share drops in dry years: 84.6 percent in 2021."
+    },
+    {
+     "id": "UTE terikat kontrak lama yang harganya di atas harga teknologi sekarang.",
+     "en": "UTE is locked into older contracts priced above today's technology cost."
+    },
+    {
+     "id": "Porsi terbarukan energi total jauh di bawah porsi listrik.",
+     "en": "The total energy share is far below the electricity share."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS",
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.energias-renovables.com/eolica/ofertan-casi-1-1-gw-en-la",
+    "https://www.industrialinfo.com/news/article/uruguays-ute-issues-third-wind-tender-to-add-450-megawatts-of-capacity--190999",
+    "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+   ]
+  },
+  {
+   "id": "islandia",
+   "iso3": "ISL",
+   "nama": {
+    "id": "Islandia",
+    "en": "Iceland"
+   },
+   "ringkas": {
+    "id": "Listrik dari air dan panas bumi, dan panas bumi juga memanaskan rumah. Negara menanggung sebagian risiko pengeboran lewat dana yang pinjamannya menjadi hibah bila sumur gagal.",
+    "en": "Power comes from hydro and geothermal, and geothermal also heats homes. The state shares drilling risk through a fund whose loans became grants when wells failed."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 82.4,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "air": 70.7,
+    "surya": 0.1,
+    "angin": 0.1,
+    "panas-bumi-dan-terbarukan-lain": 29.2
+   },
+   "bauran_terbaru_tahun": 2024,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Sungai gletser dan medan panas bumi vulkanik. Listrik sudah hampir seluruhnya terbarukan pada 1990.",
+    "en": "Glacial rivers and volcanic geothermal fields. Power was already almost fully renewable in 1990."
+   },
+   "langkah": [
+    {
+     "tahun": 1930,
+     "apa": {
+      "id": "Pipa air panas 3 km di Reykjavik melayani sekolah, rumah sakit, dan 60 rumah.",
+      "en": "A 3 km hot water pipe in Reykjavik serves schools, a hospital and 60 homes."
+     },
+     "sumber": "https://www.stjornarradid.is/media/atvinnuvegaraduneyti-media/media/Acrobat/Jardhitabaklingur.final.pdf"
+    },
+    {
+     "tahun": 1965,
+     "apa": {
+      "id": "Perusahaan listrik nasional Landsvirkjun berdiri dan mulai membangun PLTA Búrfell.",
+      "en": "National power company Landsvirkjun is founded and starts building the Búrfell hydro plant."
+     },
+     "sumber": "https://landsvirkjun.com/powerstations/burfell"
+    },
+    {
+     "tahun": 1967,
+     "apa": {
+      "id": "Undang-Undang Energi berlaku: Orkustofnun dibentuk; dana listrik dan dana panas bumi digabung menjadi Dana Energi.",
+      "en": "The Energy Act takes effect: Orkustofnun is created; the electricity and geothermal funds merge into the Energy Fund."
+     },
+     "sumber": "https://www.stjornarradid.is/media/atvinnuvegaraduneyti-media/media/Acrobat/Jardhitabaklingur.final.pdf"
+    },
+    {
+     "tahun": 1969,
+     "apa": {
+      "id": "PLTA Búrfell beroperasi.",
+      "en": "Búrfell hydro station is commissioned."
+     },
+     "sumber": "https://landsvirkjun.com/powerstations/burfell"
+    },
+    {
+     "tahun": 1973,
+     "apa": {
+      "id": "Krisis minyak (1973 dan 1979) mendorong pencarian panas bumi baru dan pipa 10-20 km ke kota; porsi minyak untuk pemanas ruang turun dari 45 ke 18 persen pada 1973-1979.",
+      "en": "The 1973 and 1979 oil crises drive new exploration and 10-20 km pipelines to towns; oil's share of space heating falls from 45 to 18 percent over 1973-1979."
+     },
+     "sumber": "https://www.stjornarradid.is/media/atvinnuvegaraduneyti-media/media/Acrobat/Jardhitabaklingur.final.pdf"
+    },
+    {
+     "tahun": 2003,
+     "apa": {
+      "id": "Iceland GeoSurvey dipisah dari badan energi menjadi lembaga survei sendiri.",
+      "en": "Iceland GeoSurvey is split from the energy authority."
+     },
+     "sumber": "https://orkustofnun.is/en/History-of-NEA"
+    },
+    {
+     "tahun": 2007,
+     "apa": {
+      "id": "PLTA Kárahnjúkar beroperasi.",
+      "en": "Kárahnjúkar hydro plant opens."
+     },
+     "sumber": "https://landsvirkjun.com/powerstations/burfell"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Orkustofnun (badan energi) mengumpulkan data sumber daya dan mengelola Dana Energi; perusahaan listrik publik lalu mengambil alih eksplorasi setelah industrinya matang. Pasar listrik dibuka bertahap.",
+    "en": "Orkustofnun gathered resource data and runs the Energy Fund; public power companies took over exploration once the industry matured. The power market was opened in stages."
+   },
+   "pembiayaan": {
+    "id": "Dana Energi meminjamkan biaya eksplorasi dan pengeboran; bila hasil bor gagal, pinjaman menjadi hibah. Subsidi penyamaan harga untuk rumah tanpa panas bumi, sekitar 15 juta dolar AS per tahun saat brosur ditulis.",
+    "en": "The Energy Fund lent for exploration and drilling; failed drilling turned loans into grants. Price-equalisation subsidies for homes without geothermal, about USD 15 million a year when the brochure was written."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Waduk PLTA dan panas bumi yang keluarannya stabil. Tidak tersambung ke jaringan negara lain.",
+    "en": "Hydro reservoirs and steady geothermal output. No link to any other country's grid."
+   },
+   "biaya_warga": {
+    "id": "Pemanas panas bumi lebih murah daripada minyak. Brosur pemerintah menaksir nilai kini penghematan 1970-2000 sebesar 8,2 miliar dolar AS (dihitung pada 2000).",
+    "en": "Geothermal heating is cheaper than oil. A government brochure puts the present value of 1970-2000 savings at 8.2 billion US dollars (calculated in 2000)."
+   },
+   "ditiru": [
+    {
+     "id": "Negara menanggung risiko eksplorasi dengan aturan yang jelas: gagal berarti utang hapus.",
+     "en": "The state carries exploration risk under a clear rule: failure cancels the debt."
+    },
+    {
+     "id": "Data sumber daya dikumpulkan lembaga publik sebelum proyek ditawarkan.",
+     "en": "A public body gathers resource data before projects are offered."
+    },
+    {
+     "id": "Panas bumi dipakai langsung sebagai panas, bukan hanya listrik.",
+     "en": "Geothermal is used directly as heat."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Penduduk sangat sedikit dan sumber daya per orang amat besar.",
+     "en": "A tiny population with huge resources per person."
+    },
+    {
+     "id": "Pemanas ruang adalah kebutuhan utama di sana; di Indonesia yang dibutuhkan pendinginan dan panas proses.",
+     "en": "Space heating is their main need; Indonesia needs cooling and process heat."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Peleburan aluminium menyerap hingga sekitar 70 persen listrik yang diproduksi (2013).",
+     "en": "Aluminium smelting used up to about 70 percent of electricity produced (2013)."
+    },
+    {
+     "id": "Porsi energi total terbarukan 82 persen (2021): kapal, kendaraan, dan penerbangan masih memakai minyak.",
+     "en": "The total energy share is 82 percent (2021): ships, vehicles and aviation still use oil."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://en.wikipedia.org/wiki/Electricity_sector_in_Iceland",
+    "https://landsvirkjun.com/powerstations/burfell",
+    "https://orkustofnun.is/en/History-of-NEA",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.stjornarradid.is/media/atvinnuvegaraduneyti-media/media/Acrobat/Jardhitabaklingur.final.pdf"
+   ]
+  },
+  {
+   "id": "kosta-rika",
+   "iso3": "CRI",
+   "nama": {
+    "id": "Kosta Rika",
+    "en": "Costa Rica"
+   },
+   "ringkas": {
+    "id": "Listrik hampir seluruhnya terbarukan berkat lembaga listrik publik (ICE) yang membangun air dan panas bumi selama puluhan tahun.",
+    "en": "Almost all power is renewable thanks to a public utility (ICE) that built hydro and geothermal over decades."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 97.5,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1991,
+     "persen": 94.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1992,
+     "persen": 82.8,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1993,
+     "persen": 89.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1994,
+     "persen": 90.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1995,
+     "persen": 82.7,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1996,
+     "persen": 90.7,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1997,
+     "persen": 97.0,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1998,
+     "persen": 91.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1999,
+     "persen": 97.8,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 2000,
+     "persen": 99.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 98.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 98.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 97.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 99.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 96.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 93.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 92.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 92.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 95.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 93.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 91.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 91.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 88.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 89.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 99.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 98.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 99.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 98.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 99.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 99.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 34.2,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "air": 74.8,
+    "surya": 0.7,
+    "angin": 12.1,
+    "panas-bumi-dan-terbarukan-lain": 11.9,
+    "bioenergi": 0.5
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Curah hujan tinggi, pegunungan, dan gunung api. Pembangkit air sudah ada sejak 1884; ICE memegang perencanaan sejak 1949.",
+    "en": "High rainfall, mountains and volcanoes. Hydro since 1884; ICE has planned the system since 1949."
+   },
+   "langkah": [
+    {
+     "tahun": 1949,
+     "apa": {
+      "id": "ICE dibentuk lewat Dekret-Undang 449.",
+      "en": "ICE is created by Decree-Law 449."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 1965,
+     "apa": {
+      "id": "Koperasi listrik desa pertama muncul.",
+      "en": "The first rural electricity cooperatives appear."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 1990,
+     "apa": {
+      "id": "UU 7200 membuka pembangkitan bagi swasta terbarukan sampai 20 MW.",
+      "en": "Law 7200 opens generation to private renewables up to 20 MW."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 1994,
+     "apa": {
+      "id": "PLTP Miravalles I (55 MW) diresmikan.",
+      "en": "Miravalles I geothermal plant (55 MW) opens."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 1995,
+     "apa": {
+      "id": "UU 7508 memperpanjang kontrak beli menjadi 20 tahun.",
+      "en": "Law 7508 extends purchase contracts to 20 years."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 1996,
+     "apa": {
+      "id": "UU 7593 membentuk regulator Aresep.",
+      "en": "Law 7593 creates the Aresep regulator."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 2016,
+     "apa": {
+      "id": "PLTA Reventazón (305,5 MW) beroperasi.",
+      "en": "Reventazón hydro (305.5 MW) starts operating."
+     },
+     "sumber": "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/"
+    },
+    {
+     "tahun": 2024,
+     "apa": {
+      "id": "Kekeringan: listrik tidak berpolusi tinggal 87 persen; termal sekitar 13 persen konsumsi termasuk impor.",
+      "en": "Drought: clean output falls to 87 percent; thermal supplies about 13 percent of consumption including imports."
+     },
+     "sumber": "https://www.nacion.com/el-pais/pais-rompe-record-de-generacion-termica-por/JVOWCLKX2BHJHFRPOBG6NNYLB4/story/"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "ICE sebagai perencana, pembangun, dan pembeli tunggal; koperasi dan utilitas daerah menyalurkan; Aresep menetapkan tarif.",
+    "en": "ICE plans, builds and is the single buyer; cooperatives and local utilities distribute; Aresep sets tariffs."
+   },
+   "pembiayaan": {
+    "id": "Investasi publik lewat ICE, ditambah pembangkit swasta berkontrak. Sumber yang dibuka tidak merinci pinjaman.",
+    "en": "Public investment through ICE plus contracted private plants. The sources opened give no loan detail."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Waduk, panas bumi, angin pada musim kering, pembangkit minyak, dan impor lewat pasar listrik Amerika Tengah (236 GWh listrik termal pada 2024).",
+    "en": "Reservoirs, geothermal, dry-season wind, oil plants and imports through the Central American market (236 GWh of thermal power in 2024)."
+   },
+   "biaya_warga": {
+    "id": "Tahun kering menaikkan pemakaian bahan bakar dan impor. Dampaknya ke tarif tidak diperiksa.",
+    "en": "Dry years raise fuel use and imports. The tariff effect was not checked."
+   },
+   "ditiru": [
+    {
+     "id": "Satu lembaga bermandat jelas yang merencanakan jangka panjang.",
+     "en": "One body with a clear mandate planning long term."
+    },
+    {
+     "id": "Panas bumi dan angin sebagai penutup musim kering PLTA.",
+     "en": "Geothermal and wind to cover the hydro dry season."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Negara kecil dengan hujan dan relief yang cocok untuk air.",
+     "en": "A small country with rain and terrain suited to hydro."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Bergantung hujan: termal naik dari 1,27 persen (2022) ke 8,71 persen (2023) dan sekitar 13 persen (2024).",
+     "en": "Rain dependence: thermal rose from 1.27 percent (2022) to 8.71 percent (2023) and about 13 percent (2024)."
+    },
+    {
+     "id": "Energi total hanya 34 persen terbarukan (2021), terutama karena transportasi masih minyak.",
+     "en": "Only 34 percent of total energy is renewable (2021), mainly because transport runs on oil."
+    }
+   ],
+   "catatan": {
+    "id": "Ember/OWID menulis 99,9 persen terbarukan untuk 2023 dan 2024. Data ICE yang dikutip La Nacion menunjukkan termal 8,71 persen (2023) dan sekitar 13 persen (2024) dari permintaan, termasuk impor.",
+    "en": "Ember/OWID reports 99.9 percent renewable for 2023 and 2024. ICE data quoted by La Nacion show thermal at 8.71 percent (2023) and about 13 percent (2024) of demand, imports included."
+   },
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS",
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.elfinancierocr.com/economia-y-politica/la-historia-del-sistema-electrico-en-costa-rica/QQQQBVGW3BDE5EAPTFCL3RT4R4/story/",
+    "https://www.nacion.com/el-pais/pais-rompe-record-de-generacion-termica-por/JVOWCLKX2BHJHFRPOBG6NNYLB4/story/"
+   ]
+  },
+  {
+   "id": "albania",
+   "iso3": "ALB",
+   "nama": {
+    "id": "Albania",
+    "en": "Albania"
+   },
+   "ringkas": {
+    "id": "Listrik dalam negeri hampir seluruhnya dari PLTA. Pelajarannya ada pada perbaikan distribusi yang merugi dan lelang surya pertama.",
+    "en": "Domestic power is almost all hydro. The lessons are fixing a loss-making distributor and the first solar auctions."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 86.4,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1991,
+     "persen": 92.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1992,
+     "persen": 95.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1993,
+     "persen": 93.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1994,
+     "persen": 95.7,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1995,
+     "persen": 94.0,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1996,
+     "persen": 95.7,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1997,
+     "persen": 96.2,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1998,
+     "persen": 96.3,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1999,
+     "persen": 97.3,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 2000,
+     "persen": 96.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 95.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 93.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 97.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 97.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 98.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 98.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 97.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 98.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 100.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 41.9,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "air": 95.9,
+    "surya": 4.1
+   },
+   "bauran_terbaru_tahun": 2024,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Bendungan warisan sebelum 1990. Porsi terbarukan sudah 96 persen pada 2000.",
+    "en": "Dams inherited from before 1990. The renewable share was already 96 percent in 2000."
+   },
+   "langkah": [
+    {
+     "tahun": 2000,
+     "apa": {
+      "id": "Awal 2000-an: utilitas terpadu KESH dipecah (pembangkit, transmisi, distribusi).",
+      "en": "Early 2000s: integrated utility KESH is unbundled."
+     },
+     "sumber": "https://www.afd.fr/sites/default/files/2025-08/2025_cal1004-cal1019_evaluationprojet_resume_en.pdf"
+    },
+    {
+     "tahun": 2009,
+     "apa": {
+      "id": "76 persen perusahaan distribusi dijual kepada ČEZ sekitar 102 juta euro.",
+      "en": "76 percent of the distributor is sold to ČEZ for about EUR 102 million."
+     },
+     "sumber": "https://growthlab.hks.harvard.edu/wp-content/uploads/2016/02/ali_ozair_electricity_sector_albania_2015_final.pdf"
+    },
+    {
+     "tahun": 2013,
+     "apa": {
+      "id": "Privatisasi gagal: susut 2013 lebih tinggi daripada 2009 dan izin distribusi dicabut.",
+      "en": "Privatisation fails: 2013 losses exceed 2009 and the distribution licence is revoked."
+     },
+     "sumber": "https://growthlab.hks.harvard.edu/wp-content/uploads/2016/02/ali_ozair_electricity_sector_albania_2015_final.pdf"
+    },
+    {
+     "tahun": 2014,
+     "apa": {
+      "id": "Pemerintah setuju membayar 95 juta euro kepada ČEZ; Bank Dunia mendanai proyek pemulihan listrik.",
+      "en": "The government agrees to pay ČEZ EUR 95 million; the World Bank finances a power recovery project."
+     },
+     "sumber": "https://growthlab.hks.harvard.edu/wp-content/uploads/2016/02/ali_ozair_electricity_sector_albania_2015_final.pdf"
+    },
+    {
+     "tahun": 2015,
+     "apa": {
+      "id": "Parlemen mengesahkan UU reformasi sektor listrik; pelaksanaannya tertunda.",
+      "en": "Parliament passes a sector reform law; implementation is delayed."
+     },
+     "sumber": "https://www.afd.fr/sites/default/files/2025-08/2025_cal1004-cal1019_evaluationprojet_resume_en.pdf"
+    },
+    {
+     "tahun": 2018,
+     "apa": {
+      "id": "Peta jalan reformasi disepakati dengan KfW dan AFD, disertai pinjaman berbasis kebijakan.",
+      "en": "A reform roadmap is agreed with KfW and AFD, with policy-based loans."
+     },
+     "sumber": "https://www.afd.fr/sites/default/files/2025-08/2025_cal1004-cal1019_evaluationprojet_resume_en.pdf"
+    },
+    {
+     "tahun": 2020,
+     "apa": {
+      "id": "Lelang surya Karavasta 140 MW: Voltalia menang 24,89 euro per MWh (batas 55). Separuh listrik dijual dengan harga tetap 15 tahun dalam kontrak 30 tahun, separuh di pasar.",
+      "en": "Karavasta 140 MW solar auction: Voltalia wins at EUR 24.89 per MWh (ceiling 55). Half is sold at the fixed price for 15 years within a 30-year contract, half on the market."
+     },
+     "sumber": "https://balkangreenenergynews.com/albania-secures-lowest-solar-power-price-in-balkans-in-karavasta-auction"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Tiga BUMN hasil pemecahan (KESH, OST, OSHEE), regulator ERE, bursa listrik ALPEX yang masih sepi.",
+    "en": "Three state firms after unbundling (KESH, OST, OSHEE), regulator ERE, and the still illiquid ALPEX exchange."
+   },
+   "pembiayaan": {
+    "id": "Pinjaman berbasis kebijakan (AFD 2 x 50 juta euro, KfW), proyek Bank Dunia, dan lelang dengan dukungan teknis EBRD.",
+    "en": "Policy-based loans (AFD 2 x EUR 50 million, KfW), a World Bank project, and auctions with EBRD technical help."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Waduk PLTA dan impor-ekspor regional; surya ditambah untuk mengurangi ketergantungan pada hujan.",
+    "en": "Hydro reservoirs and regional trade; solar added to reduce rain dependence."
+   },
+   "biaya_warga": {
+    "id": "Susut dan pencurian membuat distributor merugi: ekuitas bersih ČEZ Albania minus 686 juta dolar AS pada April 2014, hampir 5 persen PDB.",
+    "en": "Losses and theft sank the distributor: ČEZ Albania had negative equity of USD 686 million in April 2014, nearly 5 percent of GDP."
+   },
+   "ditiru": [
+    {
+     "id": "Lelang surya terbuka: harga 59,9 euro per MWh pada lelang pertama dan 24,89 pada lelang kedua (lokasi dan ukuran berbeda, dan hanya untuk separuh listrik; proyek lelang pertama terhenti).",
+     "en": "Open solar auctions: 59.9 euros per MWh in the first and 24.89 in the second (different site and size, price covers half the output; the first project stalled)."
+    },
+    {
+     "id": "Susut dan penagihan dibereskan sebelum berharap investasi masuk.",
+     "en": "Fix losses and collection before expecting investment."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Porsi 100 persen lahir dari bendungan warisan pada sistem kecil, bukan dari kebijakan transisi.",
+     "en": "The 100 percent share comes from inherited dams on a small system, not transition policy."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Hampir seluruh produksi bergantung hujan; tahun kering berarti impor.",
+     "en": "Almost all output depends on rain; dry years mean imports."
+    },
+    {
+     "id": "Proyek lelang pertama (Akërni) terhenti.",
+     "en": "The first auction project (Akërni) stalled."
+    },
+    {
+     "id": "Utang antar-BUMN masih naik.",
+     "en": "Debt between the state firms is still growing."
+    },
+    {
+     "id": "Porsi energi total terbarukan 42 persen (2021).",
+     "en": "The total energy share is 42 percent (2021)."
+    }
+   ],
+   "catatan": {
+    "id": "Porsi 100 persen adalah produksi dalam negeri, tidak menghitung listrik impor.",
+    "en": "The 100 percent share is domestic generation and excludes imports."
+   },
+   "sumber": [
+    "https://balkangreenenergynews.com/albania-secures-lowest-solar-power-price-in-balkans-in-karavasta-auction",
+    "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS",
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://growthlab.hks.harvard.edu/wp-content/uploads/2016/02/ali_ozair_electricity_sector_albania_2015_final.pdf",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.afd.fr/sites/default/files/2025-08/2025_cal1004-cal1019_evaluationprojet_resume_en.pdf"
+   ]
+  },
+  {
+   "id": "kenya",
+   "iso3": "KEN",
+   "nama": {
+    "id": "Kenya",
+    "en": "Kenya"
+   },
+   "ringkas": {
+    "id": "Panas bumi menjadi sumber listrik terbesar setelah dana publik membiayai eksplorasi dan utilitas KenGen yang mayoritas milik negara membangun pembangkitnya.",
+    "en": "Geothermal became the largest power source after public money paid for exploration and majority state-owned KenGen built the plants."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 92.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1991,
+     "persen": 95.3,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1992,
+     "persen": 95.7,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1993,
+     "persen": 96.4,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1994,
+     "persen": 94.3,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1995,
+     "persen": 89.3,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1996,
+     "persen": 89.9,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1997,
+     "persen": 83.0,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1998,
+     "persen": 81.5,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 1999,
+     "persen": 66.1,
+     "sumber": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+    },
+    {
+     "tahun": 2000,
+     "persen": 40.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 59.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 76.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 81.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 70.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 66.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 62.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 74.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 72.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 60.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 74.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 69.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 77.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 78.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 76.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 89.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 89.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 80.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 86.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 88.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 93.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 89.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 87.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 89.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 91.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 90.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 67.7,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "air": 20.9,
+    "surya": 4.6,
+    "angin": 16.4,
+    "minyak": 10.0,
+    "panas-bumi-dan-terbarukan-lain": 45.9,
+    "bioenergi": 2.1
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Lembah Rift dengan panas bumi dan PLTA Sungai Tana. Porsi terbarukan 40 persen pada 2000 (tahun kering).",
+    "en": "Rift Valley geothermal and Tana River hydro. The renewable share was 40 percent in 2000 (a dry year)."
+   },
+   "langkah": [
+    {
+     "tahun": 1997,
+     "apa": {
+      "id": "UU Ketenagalistrikan memisahkan pembangkitan dari transmisi-distribusi, membentuk regulator, dan mendekatkan tarif ke biaya.",
+      "en": "The Electric Power Act splits generation from transmission and distribution, creates a regulator and moves tariffs toward cost."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    },
+    {
+     "tahun": 2004,
+     "apa": {
+      "id": "Sessional Paper No. 4 menetapkan arah kebijakan energi.",
+      "en": "Sessional Paper No. 4 sets energy policy direction."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    },
+    {
+     "tahun": 2006,
+     "apa": {
+      "id": "UU Energi; 30 persen saham pembangkit negara KenGen dijual di bursa.",
+      "en": "Energy Act; 30 percent of state generator KenGen is listed."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    },
+    {
+     "tahun": 2008,
+     "apa": {
+      "id": "Geothermal Development Company (GDC, milik negara penuh) dan perusahaan transmisi KETRACO dibentuk.",
+      "en": "The fully state-owned Geothermal Development Company and transmission firm KETRACO are created."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    },
+    {
+     "tahun": 2008,
+     "apa": {
+      "id": "Kebijakan feed-in tariff diterbitkan.",
+      "en": "A feed-in tariff policy is introduced."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    },
+    {
+     "tahun": 2015,
+     "apa": {
+      "id": "280 MW panas bumi Olkaria beroperasi; biaya bahan bakar di tagihan turun 4 shilling per kWh.",
+      "en": "280 MW of Olkaria geothermal starts; the fuel charge on bills falls by KSh 4 per kWh."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    },
+    {
+     "tahun": 2018,
+     "apa": {
+      "id": "Cadangan daya mencapai 30 persen; Strategi Panas Bumi Nasional menyimpulkan konsesi lahan baru tidak efektif karena risiko lapangan uap.",
+      "en": "Reserve margin reaches 30 percent; the National Geothermal Strategy concludes greenfield concessions do not work because of steam field risk."
+     },
+     "sumber": "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "GDC mengeksplorasi, KenGen membangkitkan, KPLC membeli, KETRACO menyalurkan, regulator independen menetapkan tarif.",
+    "en": "GDC explores, KenGen generates, KPLC buys, KETRACO transmits, an independent regulator sets tariffs."
+   },
+   "pembiayaan": {
+    "id": "Eksplorasi dibiayai publik pada 2007-2015 dengan dukungan donor; KenGen memakai dana donor dan dana sendiri. Hanya satu IPP panas bumi (139 MW) sejak 1998.",
+    "en": "Publicly funded exploration in 2007-2015 with donor support; KenGen used donor and own funds. Only one geothermal IPP (139 MW) since 1998."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Panas bumi untuk beban dasar, PLTA untuk mengikuti beban, angin, dan pembangkit minyak sebagai cadangan.",
+    "en": "Geothermal for baseload, hydro to follow load, wind, and oil plants as reserve."
+   },
+   "biaya_warga": {
+    "id": "Panas bumi menurunkan komponen bahan bakar di tagihan, tetapi kelebihan kapasitas dan kontrak bayar-meski-tak-dipakai mendorong biaya ke arah sebaliknya.",
+    "en": "Geothermal cut the fuel charge on bills, but surplus capacity and take-or-pay contracts push costs the other way."
+   },
+   "ditiru": [
+    {
+     "id": "Dana publik membiayai eksplorasi sebelum pembangkit dibangun.",
+     "en": "Public money pays for exploration before plants are built."
+    },
+    {
+     "id": "Perencanaan biaya termurah dan jalur pengadaan tertulis.",
+     "en": "Least-cost planning with a written procurement route."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Lapangan Olkaria terkonsentrasi dekat pusat beban dalam satu jaringan.",
+     "en": "Olkaria is a concentrated field near demand on one grid."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "GDC belum menjadi penggerak utama; keberhasilan lebih banyak di KenGen.",
+     "en": "GDC has not been the main driver; KenGen delivered most."
+    },
+    {
+     "id": "Proyek di luar rencana masuk karena tekanan politik; proyek angin besar terkena biaya deemed generation akibat transmisi terlambat.",
+     "en": "Off-plan projects entered under political pressure; a large wind project incurred deemed-generation penalties due to late transmission."
+    },
+    {
+     "id": "Tidak satu pun proyek feed-in tariff beroperasi sampai 2015.",
+     "en": "No feed-in tariff project had been commissioned by 2015."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS",
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.gsb.uct.ac.za/files/Learning-from-Power-Sector-Reform-The-Case-of-Kenya.pdf"
+   ]
+  },
+  {
+   "id": "denmark",
+   "iso3": "DNK",
+   "nama": {
+    "id": "Denmark",
+    "en": "Denmark"
+   },
+   "ringkas": {
+    "id": "Dari 3 persen listrik terbarukan pada 1990 menjadi 91 persen pada 2025, terutama angin, dengan kesepakatan politik luas, kepemilikan warga, dan sambungan antarnegara.",
+    "en": "From 3 percent renewable power in 1990 to 91 percent in 2025, mostly wind, with broad political agreements, local ownership and interconnectors."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 3.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 2.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 4.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 4.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 4.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 5.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 3.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 6.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 9.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 11.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 15.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 15.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 17.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 17.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 23.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 27.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 20.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 26.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 27.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 27.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 32.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 40.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 48.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 46.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 56.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 65.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 60.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 70.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 68.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 78.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 82.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 79.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 80.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 86.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 89.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 91.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 39.5,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "batu-bara": 2.7,
+    "gas": 2.4,
+    "air": 0.1,
+    "surya": 13.4,
+    "angin": 57.7,
+    "minyak": 3.7,
+    "bioenergi": 20.1
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Angin kencang dan laut dangkal; hampir tanpa sungai. Titik awalnya batu bara.",
+    "en": "Strong wind and shallow seas; almost no rivers. The starting point was coal."
+   },
+   "langkah": [
+    {
+     "tahun": 1979,
+     "apa": {
+      "id": "Krisis energi membuat Denmark beralih ke batu bara dan menaikkan emisi per orang; riset angin diperbesar pada 1970-an.",
+      "en": "The energy crisis pushes Denmark to coal; wind research scales up in the 1970s."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Denmark"
+    },
+    {
+     "tahun": 1985,
+     "apa": {
+      "id": "Pembangkit nuklir baru dilarang; subsidi modal turbin dikurangi menjadi 20 persen.",
+      "en": "New nuclear plants are banned; the turbine capital subsidy is cut to 20 percent."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Denmark"
+    },
+    {
+     "tahun": 2001,
+     "apa": {
+      "id": "Lebih dari 100.000 keluarga ikut koperasi yang memasang 86 persen turbin.",
+      "en": "Over 100,000 families belong to cooperatives that installed 86 percent of turbines."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Denmark"
+    },
+    {
+     "tahun": 2008,
+     "apa": {
+      "id": "Kesepakatan energi dengan dukungan luas di parlemen; UU Energi Terbarukan mewajibkan minimal 20 persen saham proyek angin baru ditawarkan ke warga setempat.",
+      "en": "A broadly backed energy agreement; the Renewable Energy Act requires at least 20 percent of new wind projects be offered to local residents."
+     },
+     "sumber": "https://www.wri.org/update/sustained-portfolio-policies-have-transformed-denmarks-power-sector"
+    },
+    {
+     "tahun": 2012,
+     "apa": {
+      "id": "Partai dengan 95 persen kursi parlemen sepakat menambah 1.500 MW angin lepas pantai.",
+      "en": "Parties holding 95 percent of seats agree to add 1,500 MW offshore wind."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Denmark"
+    },
+    {
+     "tahun": 2020,
+     "apa": {
+      "id": "Parlemen menghapus kewajiban menawarkan saham kepada warga dan menggantinya dengan skema bonus bagi tetangga proyek (VE-bonus).",
+      "en": "Parliament repealed the duty to offer shares to residents and replaced it with a neighbour bonus scheme (VE-bonus)."
+     },
+     "sumber": "https://denmark.dlapiper.com/da/nyhed/nyhedsbrev-fra-energi-og-forsyning"
+    },
+    {
+     "tahun": 2020,
+     "apa": {
+      "id": "Angin memasok 56 persen listrik.",
+      "en": "Wind supplies 56 percent of electricity."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Denmark"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Kesepakatan energi multi-partai yang diperbarui berkala; operator transmisi negara Energinet; pemerintah daerah menetapkan zona angin darat.",
+    "en": "Periodically renewed multi-party agreements; state TSO Energinet; municipalities zone onshore wind."
+   },
+   "pembiayaan": {
+    "id": "Feed-in tariff sejak 1980-an, subsidi modal pada awal, tender lepas pantai, modal koperasi warga.",
+    "en": "Feed-in tariffs from the 1980s, early capital grants, offshore tenders, cooperative capital."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Sambungan ke Norwegia, Swedia, Jerman, dan negara tetangga lain (tingkat interkoneksi 44 persen pada 2015), pembangkit panas dan listrik gabungan, pemanas distrik.",
+    "en": "Links to Norway, Sweden, Germany and other neighbours (44 percent interconnection level in 2015), combined heat and power, district heating."
+   },
+   "biaya_warga": {
+    "id": "Sumber yang dibuka tidak memberi angka tarif yang bisa dibandingkan; saya tidak menilai.",
+    "en": "The sources opened give no comparable tariff figure."
+   },
+   "ditiru": [
+    {
+     "id": "Warga sekitar mendapat bagian: kewajiban menawarkan minimal 20 persen saham (UU 2008, dihapus 2020), lalu skema bonus tetangga.",
+     "en": "Neighbours get a share: a duty to offer at least 20 percent of shares (2008 act, repealed 2020), then a neighbour bonus scheme."
+    },
+    {
+     "id": "Zona dan jadwal tender disiapkan negara.",
+     "en": "The state prepares zones and tender schedules."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Menumpang jaringan Eropa yang besar, terutama PLTA Norwegia sebagai penyimpan.",
+     "en": "It leans on the large European grid, notably Norwegian hydro."
+    },
+    {
+     "id": "Angin di sebagian besar Indonesia jauh lebih lemah.",
+     "en": "Wind is much weaker across most of Indonesia."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Bioenergi masih sekitar seperlima listrik.",
+     "en": "Bioenergy is still about a fifth of power."
+    },
+    {
+     "id": "Energi final terbarukan 40 persen (2021).",
+     "en": "Final energy is 40 percent renewable (2021)."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://denmark.dlapiper.com/da/nyhed/nyhedsbrev-fra-energi-og-forsyning",
+    "https://en.wikipedia.org/wiki/Wind_power_in_Denmark",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.wri.org/update/sustained-portfolio-policies-have-transformed-denmarks-power-sector"
+   ]
+  },
+  {
+   "id": "portugal",
+   "iso3": "PRT",
+   "nama": {
+    "id": "Portugal",
+    "en": "Portugal"
+   },
+   "ringkas": {
+    "id": "Menambah angin lewat tender yang terkait pabrik dalam negeri dan surya lewat lelang; dua PLTU terakhir tutup pada 2021.",
+    "en": "Added wind through a tender tied to local factories and solar through auctions; the last two coal plants closed in 2021."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 34.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 33.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 18.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 30.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 37.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 28.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 46.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 42.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 36.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 20.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 29.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 34.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 21.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 38.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 27.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 17.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 32.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 34.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 32.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 37.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 53.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 46.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 42.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 58.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 60.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 47.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 54.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 39.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 50.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 53.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 58.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 64.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 59.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 74.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 85.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 81.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 32.3,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "gas": 16.4,
+    "air": 29.7,
+    "surya": 17.3,
+    "angin": 26.7,
+    "minyak": 2.6,
+    "panas-bumi-dan-terbarukan-lain": 0.4,
+    "bioenergi": 6.8
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "PLTA yang sudah ada (porsi terbarukan 35 persen pada 1990), angin pesisir, surya tinggi, sambungan ke Spanyol.",
+    "en": "Existing hydro (35 percent renewable in 1990), wind, strong sun, and a link to Spain."
+   },
+   "langkah": [
+    {
+     "tahun": 1995,
+     "apa": {
+      "id": "Aturan diubah agar angin bisa tersambung ke jaringan.",
+      "en": "The law is changed to let wind connect to the grid."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Portugal"
+    },
+    {
+     "tahun": 1999,
+     "apa": {
+      "id": "Feed-in tariff diubah dan mendorong pengembangan angin.",
+      "en": "The feed-in tariff is revised and spurs wind."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wind_power_in_Portugal"
+    },
+    {
+     "tahun": 2006,
+     "apa": {
+      "id": "Kontrak tender angin ditandatangani dengan konsorsium bersama pembuat turbin Enercon; total sekitar 1.200 MW.",
+      "en": "A wind tender contract is signed with a consortium including turbine maker Enercon; about 1,200 MW in total."
+     },
+     "sumber": "https://edp.com/en/investors/investor-information/market-notifications/consortium-eolicas-de-portugal-signs-contract"
+    },
+    {
+     "tahun": 2017,
+     "apa": {
+      "id": "Pemerintah berjanji mengakhiri batu bara untuk listrik paling lambat 2030.",
+      "en": "The government pledges to end coal power by 2030 at the latest."
+     },
+     "sumber": "https://www.iea.org/policies/12435-cop23-portugals-coal-phase-out"
+    },
+    {
+     "tahun": 2019,
+     "apa": {
+      "id": "Lelang surya: 1,15 GW dikontrak dari 1,4 GW; penawaran terendah 14,76 euro per MWh. Sebanyak 862 MW mendapat kontrak harga tetap 15 tahun.",
+      "en": "Solar auction: 1.15 GW awarded of 1.4 GW; lowest bid 14.76 euros per MWh. 862 MW got 15-year fixed-price contracts."
+     },
+     "sumber": "https://www.enerdata.net/publications/daily-energy-news/portugal-auction-awards-1150-mw-solar-projects-record-low-prices.html"
+    },
+    {
+     "tahun": 2021,
+     "apa": {
+      "id": "PLTU Sines dan Pego ditutup pada 2021, jauh sebelum tenggat 2030.",
+      "en": "The Sines and Pego coal plants close in 2021, well ahead of the 2030 deadline."
+     },
+     "sumber": "https://www.iea.org/policies/12435-cop23-portugals-coal-phase-out"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Target dari pemerintah, tender bersyarat industri dalam negeri, lelang surya sejak 2019.",
+    "en": "Government targets, tenders with local industry conditions, solar auctions since 2019."
+   },
+   "pembiayaan": {
+    "id": "Feed-in tariff, lalu lelang surya sejak 2019.",
+    "en": "Feed-in tariffs, then solar auctions from 2019."
+   },
+   "cara_menyeimbangkan": {
+    "id": "PLTA, gas (16 persen pada 2025), dan jaringan Iberia.",
+    "en": "Hydro, gas (16 percent in 2025) and the Iberian grid."
+   },
+   "biaya_warga": {
+    "id": "Harga lelang surya rendah. Beban dukungan lama pada tarif tidak diperiksa.",
+    "en": "Solar auction prices were low. The tariff burden of earlier support was not checked."
+   },
+   "ditiru": [
+    {
+     "id": "Tender bervolume besar yang pemenangnya berkomitmen membangun pabrik komponen di dalam negeri.",
+     "en": "A large-volume tender whose winner committed to building component factories at home."
+    },
+    {
+     "id": "Tenggat keluar batu bara diumumkan lebih dulu; dua PLTU tutup pada 2021, mendahului tenggat 2030.",
+     "en": "A coal exit deadline announced first; both plants closed in 2021, ahead of 2030."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Berada dalam perdagangan emisi Uni Eropa, yang memberi harga pada emisi PLTU.",
+     "en": "Inside the EU emissions trading system, which prices coal plant emissions."
+    },
+    {
+     "id": "PLTU hanya dua; armada Indonesia jauh lebih besar dan lebih muda.",
+     "en": "Only two coal plants; Indonesia's fleet is far larger and younger."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Gas masih 16 persen listrik pada 2025.",
+     "en": "Gas is still 16 percent of power in 2025."
+    },
+    {
+     "id": "Energi final terbarukan 32 persen (2021).",
+     "en": "Final energy is 32 percent renewable (2021)."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://edp.com/en/investors/investor-information/market-notifications/consortium-eolicas-de-portugal-signs-contract",
+    "https://en.wikipedia.org/wiki/Wind_power_in_Portugal",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.enerdata.net/publications/daily-energy-news/portugal-auction-awards-1150-mw-solar-projects-record-low-prices.html",
+    "https://www.enerzine.com/3/6566+inauguration-du-cluster-industriel-eolien-portugais+.html",
+    "https://www.iea.org/policies/12435-cop23-portugals-coal-phase-out"
+   ]
+  },
+  {
+   "id": "norwegia",
+   "iso3": "NOR",
+   "nama": {
+    "id": "Norwegia",
+    "en": "Norway"
+   },
+   "ringkas": {
+    "id": "PLTA milik mayoritas publik dengan waduk besar. Pelajarannya: konsesi sumber daya berbatas waktu dan kembali ke negara.",
+    "en": "Majority publicly owned hydro with large reservoirs. The lesson: time-limited resource concessions that revert to the state."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 99.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 99.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 99.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 99.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 99.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 99.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 99.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 99.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 99.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 99.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 99.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 99.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 99.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 99.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 99.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 99.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 96.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 95.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 96.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 98.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 98.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 97.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 98.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 98.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 98.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 98.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 97.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 98.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 99.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 98.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 98.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 98.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 99.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 61.4,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "gas": 0.6,
+    "air": 90.0,
+    "surya": 0.3,
+    "angin": 8.4,
+    "minyak": 0.4,
+    "panas-bumi-dan-terbarukan-lain": 0.1,
+    "bioenergi": 0.1
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Pegunungan, hujan, dan waduk; porsi terbarukan 99,8 persen pada 1990.",
+    "en": "Mountains, rain and reservoirs; 99.8 percent renewable in 1990."
+   },
+   "langkah": [
+    {
+     "tahun": 1906,
+     "apa": {
+      "id": "Undang-undang darurat mewajibkan izin bagi orang asing dan korporasi untuk membeli hak air terjun.",
+      "en": "A provisional law requires consent for foreigners and companies to buy waterfall rights."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Concession_laws"
+    },
+    {
+     "tahun": 1909,
+     "apa": {
+      "id": "UU konsesi memuat klausul aset kembali ke negara.",
+      "en": "The concession law includes reversion to the state."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Concession_laws"
+    },
+    {
+     "tahun": 1917,
+     "apa": {
+      "id": "UU konsesi dan sumber air: masa konsesi maksimum 60 tahun, lalu kembali ke negara; pungutan untuk daerah dan negara.",
+      "en": "Concession and watercourse laws cap concessions at 60 years with reversion, and levy fees for municipalities and the state."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Concession_laws"
+    },
+    {
+     "tahun": 1960,
+     "apa": {
+      "id": "Sambungan lintas batas pertama, ke Swedia.",
+      "en": "First cross-border link, to Sweden."
+     },
+     "sumber": "https://energifaktanorge.no/en/utskrift/"
+    },
+    {
+     "tahun": 1971,
+     "apa": {
+      "id": "Produsen mendirikan bursa spot antarpembangkit.",
+      "en": "Producers set up a spot exchange."
+     },
+     "sumber": "https://energifaktanorge.no/en/utskrift/"
+    },
+    {
+     "tahun": 1991,
+     "apa": {
+      "id": "Perdagangan listrik berbasis pasar dibuka untuk semua pelanggan.",
+      "en": "Market-based power trading opens to all customers."
+     },
+     "sumber": "https://energifaktanorge.no/en/utskrift/"
+    },
+    {
+     "tahun": 1996,
+     "apa": {
+      "id": "Nord Pool menjadi bursa listrik internasional pertama.",
+      "en": "Nord Pool becomes the first international power exchange."
+     },
+     "sumber": "https://energifaktanorge.no/en/utskrift/"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Hak PLTA hanya untuk badan publik atau perusahaan yang minimal dua pertiga modal dan suaranya milik publik.",
+    "en": "Hydro rights only to public bodies or companies at least two-thirds publicly owned."
+   },
+   "pembiayaan": {
+    "id": "Modal publik (negara, daerah). Sumber yang dibuka tidak merinci.",
+    "en": "Public capital (state and municipalities). No detail in the sources opened."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Lebih dari 75 persen kapasitas fleksibel; kapasitas tukar sekitar 9.000 MW.",
+    "en": "Over 75 percent of capacity is flexible; about 9,000 MW of exchange capacity."
+   },
+   "biaya_warga": {
+    "id": "Harga mengikuti pasar. Sejak Oktober 2025 rumah tangga bisa memilih harga tetap bersubsidi pemerintah (Norgespris).",
+    "en": "Prices follow the market. Since October 2025 households can choose a government-funded fixed price (Norgespris)."
+   },
+   "ditiru": [
+    {
+     "id": "Konsesi air dan panas bumi berbatas waktu dengan pengembalian aset dan bagian untuk daerah.",
+     "en": "Time-limited hydro and geothermal concessions with reversion and a local share."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Waduk raksasa untuk sekitar beberapa juta penduduk.",
+     "en": "Huge reservoirs for a few million people."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Porsi energi total 61 persen (2021): minyak masih dipakai di transportasi dan lepas pantai.",
+     "en": "The total energy share is 61 percent (2021): oil is still used in transport and offshore."
+    },
+    {
+     "id": "Sambungan ke pasar Eropa membawa harga luar ke konsumen, sehingga muncul skema harga tetap.",
+     "en": "Market links import outside prices, prompting a fixed-price scheme."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://en.wikipedia.org/wiki/Concession_laws",
+    "https://energifaktanorge.no/en/utskrift/",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables"
+   ]
+  },
+  {
+   "id": "selandia-baru",
+   "iso3": "NZL",
+   "nama": {
+    "id": "Selandia Baru",
+    "en": "New Zealand"
+   },
+   "ringkas": {
+    "id": "Air dan panas bumi, dengan panas bumi sebagian dimiliki komunitas adat Maori. Krisis 2024 menunjukkan risiko tahun kering ditambah pasokan gas menipis.",
+    "en": "Hydro and geothermal, partly Maori-owned. The 2024 crisis showed dry-year risk combined with declining gas."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 80.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 77.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 72.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 77.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 82.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 83.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 79.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 70.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 75.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 69.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 71.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 63.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 69.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 66.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 72.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 64.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 64.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 65.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 64.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 71.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 73.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 76.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 71.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 74.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 79.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 80.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 84.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 81.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 83.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 82.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 80.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 81.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 86.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 89.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 86.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 88.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 28.9,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "batu-bara": 1.1,
+    "gas": 8.9,
+    "air": 54.8,
+    "surya": 0.9,
+    "angin": 9.7,
+    "minyak": 1.5,
+    "panas-bumi-dan-terbarukan-lain": 21.8,
+    "bioenergi": 1.3
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "PLTA besar dan zona vulkanik Taupo; porsi terbarukan 80 persen pada 1990.",
+    "en": "Large hydro and the Taupo volcanic zone; 80 percent renewable in 1990."
+   },
+   "langkah": [
+    {
+     "tahun": 1952,
+     "apa": {
+      "id": "279 pemilik tanah Maori menggabungkan lahan menjadi Tuaropaki Trust.",
+      "en": "279 Maori landowners pool land into the Tuaropaki Trust."
+     },
+     "sumber": "https://tuaropaki.com/our-story/our-history/"
+    },
+    {
+     "tahun": 1958,
+     "apa": {
+      "id": "PLTP Wairakei beroperasi (November).",
+      "en": "Wairakei geothermal station is commissioned (November)."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Wairakei_Power_Station"
+    },
+    {
+     "tahun": 1990,
+     "apa": {
+      "id": "Pemilik lahan memutuskan Trust menjadi pengembang lapangan panas bumi Mokai.",
+      "en": "Owners resolve that the Trust will develop the Mokai geothermal field."
+     },
+     "sumber": "https://tuaropaki.com/our-story/our-history/"
+    },
+    {
+     "tahun": 1994,
+     "apa": {
+      "id": "Trust membentuk perusahaan listrik dan mendapat izin sumber daya.",
+      "en": "The Trust forms a power company and obtains resource consents."
+     },
+     "sumber": "https://tuaropaki.com/our-story/our-history/"
+    },
+    {
+     "tahun": 2000,
+     "apa": {
+      "id": "Mokai I (55 MW) beroperasi.",
+      "en": "Mokai I (55 MW) is commissioned."
+     },
+     "sumber": "https://tuaropaki.com/our-story/our-history/"
+    },
+    {
+     "tahun": 2003,
+     "apa": {
+      "id": "Perusahaan listrik negara Mighty River Power membeli 25 persen saham.",
+      "en": "State-owned Mighty River Power buys a 25 percent share."
+     },
+     "sumber": "https://tuaropaki.com/our-story/our-history/"
+    },
+    {
+     "tahun": 2010,
+     "apa": {
+      "id": "Pabrik susu bubuk berpemanas panas bumi dibangun di Mokai.",
+      "en": "A geothermally heated milk powder factory is built at Mokai."
+     },
+     "sumber": "https://tuaropaki.com/our-story/our-history/"
+    },
+    {
+     "tahun": 2024,
+     "apa": {
+      "id": "Kemarau, gas kurang, angin lemah: harga grosir sampai 820 dolar NZ per MWh; respons beban peleburan Tiwai menghemat sekitar 330 GWh.",
+      "en": "Dry year, gas shortage and low wind: wholesale prices reach NZD 820 per MWh; Tiwai smelter demand response saves about 330 GWh."
+     },
+     "sumber": "https://www.ea.govt.nz/documents/7069/Review_of_winter_2024.pdf"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Pasar listrik grosir dengan regulator (Electricity Authority); pemilik lahan adat bisa menjadi pengembang.",
+    "en": "Wholesale market with a regulator (Electricity Authority); indigenous landowners can be developers."
+   },
+   "pembiayaan": {
+    "id": "Awalnya dibangun negara (Wairakei); kemudian perusahaan milik komunitas dan BUMN bermitra.",
+    "en": "State-built at first (Wairakei); later community and state-owned firms in partnership."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Waduk PLTA, gas dan batu bara cadangan, kesepakatan pengurangan beban dengan industri besar.",
+    "en": "Hydro reservoirs, gas and coal backup, demand response deals with large industry."
+   },
+   "biaya_warga": {
+    "id": "Rumah tangga terlindung dari lonjakan grosir 2024 karena lindung nilai pengecer.",
+    "en": "Households were shielded from the 2024 wholesale spike by retailer hedging."
+   },
+   "ditiru": [
+    {
+     "id": "Pemilik tanah adat sebagai pemegang saham pengembang panas bumi.",
+     "en": "Customary landowners as equity holders in geothermal."
+    },
+    {
+     "id": "Panas langsung untuk industri pangan.",
+     "en": "Direct heat for food industry."
+    },
+    {
+     "id": "Kontrak pengurangan beban dengan industri besar.",
+     "en": "Demand response contracts with large users."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Penduduk sedikit dengan PLTA besar.",
+     "en": "Small population with large hydro."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Energi final terbarukan 29 persen (2021).",
+     "en": "Final energy is 29 percent renewable (2021)."
+    },
+    {
+     "id": "Lapangan Wairakei mengalami penurunan uap dan amblesan.",
+     "en": "Wairakei saw declining steam and land subsidence."
+    },
+    {
+     "id": "Pasokan gas cadangan menurun sejak 2018.",
+     "en": "Backup gas supply has declined since 2018."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://en.wikipedia.org/wiki/Wairakei_Power_Station",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://tuaropaki.com/our-story/our-history/",
+    "https://www.ea.govt.nz/documents/7069/Review_of_winter_2024.pdf"
+   ]
+  },
+  {
+   "id": "brasil",
+   "iso3": "BRA",
+   "nama": {
+    "id": "Brasil",
+    "en": "Brazil"
+   },
+   "ringkas": {
+    "id": "Sistem besar yang bertumpu pada air, lalu menambah angin dan surya lewat lelang kontrak panjang setelah krisis pasokan 2001. Kini jaringan dan permintaan tidak mampu menyerap seluruh listrik surya dan angin.",
+    "en": "A large hydro system that added wind and solar through long-contract auctions after the 2001 supply crisis. Grid and demand can no longer absorb all its solar and wind."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 94.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 94.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 94.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 95.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 95.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 94.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 93.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 93.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 92.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 90.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 89.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 84.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 85.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 87.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 86.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 87.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 86.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 88.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 84.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 89.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 84.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 87.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 82.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 76.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 73.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 74.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 80.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 79.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 82.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 81.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 83.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 77.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 87.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 89.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 87.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 86.6,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 46.5,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "batu-bara": 2.3,
+    "gas": 7.3,
+    "air": 51.8,
+    "surya": 11.8,
+    "angin": 15.7,
+    "minyak": 1.7,
+    "nuklir": 2.1,
+    "bioenergi": 7.3
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "PLTA sangat besar; porsi terbarukan 94,5 persen pada 1990.",
+    "en": "Very large hydro; 94.5 percent renewable in 1990."
+   },
+   "langkah": [
+    {
+     "tahun": 2001,
+     "apa": {
+      "id": "Kemarau memaksa penjatahan: konsumen memangkas sedikitnya 20 persen selama delapan bulan dengan bonus dan sanksi.",
+      "en": "Drought forces rationing: consumers cut at least 20 percent for eight months under bonuses and penalties."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Electricity_sector_in_Brazil"
+    },
+    {
+     "tahun": 2002,
+     "apa": {
+      "id": "UU 10.438 membentuk program PROINFA; tahap pertama 3.300 MW angin, hidro kecil, dan biomassa dengan kontrak 20 tahun.",
+      "en": "Law 10,438 creates PROINFA; first stage 3,300 MW of wind, small hydro and biomass with 20-year contracts."
+     },
+     "sumber": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/D5025.htm"
+    },
+    {
+     "tahun": 2004,
+     "apa": {
+      "id": "EPE dibentuk untuk perencanaan jangka panjang.",
+      "en": "EPE is created for long-term planning."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Electricity_sector_in_Brazil"
+    },
+    {
+     "tahun": 2004,
+     "apa": {
+      "id": "UU 10.848 menjadikan lelang cara utama distributor membeli listrik; lelang pertama Desember.",
+      "en": "Law 10,848 makes auctions the main way distributors buy power; first auction in December."
+     },
+     "sumber": "https://en.wikipedia.org/wiki/Electricity_sector_in_Brazil"
+    },
+    {
+     "tahun": 2024,
+     "apa": {
+      "id": "Sistem mendekati batas teknis bawah satu kali akibat surplus.",
+      "en": "The system approaches its lower technical limit once because of surplus."
+     },
+     "sumber": "https://www.pv-magazine.com/2026/02/02/brazil-curtails-20-of-solar-and-wind-output-in-2025-with-losses-at-1-2-billion/"
+    },
+    {
+     "tahun": 2025,
+     "apa": {
+      "id": "Sekitar 20 persen produksi surya dan angin dibuang; kerugian taksiran 6,5 miliar real.",
+      "en": "About 20 percent of solar and wind output is curtailed; estimated loss BRL 6.5 billion."
+     },
+     "sumber": "https://www.pv-magazine.com/2026/02/02/brazil-curtails-20-of-solar-and-wind-output-in-2025-with-losses-at-1-2-billion/"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Kementerian, EPE (perencanaan), ONS (operator sistem), lelang terpusat beberapa tahun sebelum pasokan.",
+    "en": "Ministry, EPE (planning), ONS (system operator), central auctions years ahead of delivery."
+   },
+   "pembiayaan": {
+    "id": "Kontrak jangka panjang hasil lelang menjadi dasar kredit.",
+    "en": "Auctioned long-term contracts underpin lending."
+   },
+   "cara_menyeimbangkan": {
+    "id": "Waduk PLTA dan jaringan nasional; surplus siang hari kini dibuang.",
+    "en": "Hydro reservoirs and a national grid; midday surplus is now curtailed."
+   },
+   "biaya_warga": {
+    "id": "Harga nominal naik 140 persen pada 1995-2002.",
+    "en": "Nominal prices rose 140 percent over 1995-2002."
+   },
+   "ditiru": [
+    {
+     "id": "Badan perencana terpisah dan lelang terjadwal jauh sebelum listrik dibutuhkan.",
+     "en": "A separate planning body and auctions scheduled well ahead."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Waduk dan lahan berskala benua.",
+     "en": "Continental-scale reservoirs and land."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Pembuangan listrik angin dan surya serta pertumbuhan surya atap tanpa kendali jaringan.",
+     "en": "Curtailment and unmanaged rooftop solar growth."
+    },
+    {
+     "id": "Rentan kemarau.",
+     "en": "Exposed to drought."
+    }
+   ],
+   "sumber": [
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://en.wikipedia.org/wiki/Electricity_sector_in_Brazil",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables",
+    "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/D5025.htm",
+    "https://www.pv-magazine.com/2026/02/02/brazil-curtails-20-of-solar-and-wind-output-in-2025-with-losses-at-1-2-billion/"
+   ]
+  },
+  {
+   "id": "chile",
+   "iso3": "CHL",
+   "nama": {
+    "id": "Chile",
+    "en": "Chile"
+   },
+   "ringkas": {
+    "id": "Porsi batu bara turun dari 37 persen (2018) menjadi 18 persen (2025) lewat kuota, lelang, dan kesepakatan penutupan dengan pemilik PLTU.",
+    "en": "Coal fell from 37 percent (2018) to 18 percent (2025) through quotas, tenders and a closure agreement with plant owners."
+   },
+   "porsi_listrik": [
+    {
+     "tahun": 1990,
+     "persen": 53.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1991,
+     "persen": 71.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1992,
+     "persen": 82.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1993,
+     "persen": 79.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1994,
+     "persen": 74.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1995,
+     "persen": 72.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1996,
+     "persen": 60.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1997,
+     "persen": 62.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1998,
+     "persen": 48.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 1999,
+     "persen": 39.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2000,
+     "persen": 49.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2001,
+     "persen": 54.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2002,
+     "persen": 55.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2003,
+     "persen": 49.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2004,
+     "persen": 46.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2005,
+     "persen": 53.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2006,
+     "persen": 55.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2007,
+     "persen": 43.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2008,
+     "persen": 45.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2009,
+     "persen": 48.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2010,
+     "persen": 40.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2011,
+     "persen": 39.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2012,
+     "persen": 36.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2013,
+     "persen": 35.7,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2014,
+     "persen": 42.8,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2015,
+     "persen": 43.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2016,
+     "persen": 42.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2017,
+     "persen": 43.5,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2018,
+     "persen": 45.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2019,
+     "persen": 46.2,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2020,
+     "persen": 48.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2021,
+     "persen": 48.9,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2022,
+     "persen": 55.3,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2023,
+     "persen": 63.1,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2024,
+     "persen": 70.0,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    },
+    {
+     "tahun": 2025,
+     "persen": 66.4,
+     "sumber": "https://ourworldindata.org/grapher/share-electricity-renewables"
+    }
+   ],
+   "porsi_energi_total": {
+    "tahun": 2021,
+    "persen": 24.2,
+    "sumber": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "ukuran": {
+     "id": "Porsi energi terbarukan dalam konsumsi energi final (termasuk biomassa tradisional).",
+     "en": "Renewable share of total final energy consumption (includes traditional biomass)."
+    }
+   },
+   "bauran_terbaru": {
+    "batu-bara": 17.8,
+    "gas": 15.3,
+    "air": 22.2,
+    "surya": 25.1,
+    "angin": 13.1,
+    "minyak": 0.6,
+    "panas-bumi-dan-terbarukan-lain": 0.3,
+    "bioenergi": 5.7
+   },
+   "bauran_terbaru_tahun": 2025,
+   "bauran_terbaru_sumber": "https://ourworldindata.org/grapher/share-elec-by-source",
+   "modal_awal": {
+    "id": "Surya terbaik dunia di Atacama, angin kuat, PLTA. Porsi terbarukan 54 persen pada 1990.",
+    "en": "World-class Atacama sun, strong wind and hydro. 54 percent renewable in 1990."
+   },
+   "langkah": [
+    {
+     "tahun": 2008,
+     "apa": {
+      "id": "UU 20.257 mewajibkan porsi energi terbarukan non-konvensional bagi perusahaan listrik.",
+      "en": "Law 20,257 imposes a non-conventional renewable quota on power companies."
+     },
+     "sumber": "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf"
+    },
+    {
+     "tahun": 2013,
+     "apa": {
+      "id": "UU 20.698 menaikkan target menjadi 20 persen pada 2025 dan mewajibkan tender publik.",
+      "en": "Law 20,698 raises the target to 20 percent by 2025 and requires public tenders."
+     },
+     "sumber": "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf"
+    },
+    {
+     "tahun": 2018,
+     "apa": {
+      "id": "UU pembangkitan tersebar mempermudah surya atap.",
+      "en": "The distributed generation law eases rooftop solar."
+     },
+     "sumber": "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf"
+    },
+    {
+     "tahun": 2019,
+     "apa": {
+      "id": "Pemerintah dan pemilik PLTU sepakat (sukarela) menutup atau mengalihfungsikan semua PLTU paling lambat 2040.",
+      "en": "Government and owners agree (voluntarily) to retire or retrofit all coal plants by 2040."
+     },
+     "sumber": "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf"
+    },
+    {
+     "tahun": 2022,
+     "apa": {
+      "id": "Undang-Undang Kerangka Perubahan Iklim menetapkan netral karbon 2050 yang mengikat.",
+      "en": "The Framework Climate Change Law makes 2050 carbon neutrality binding."
+     },
+     "sumber": "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf"
+    },
+    {
+     "tahun": 2025,
+     "apa": {
+      "id": "Sekitar 2,4 GW batu bara sudah dipensiunkan sejak 2019.",
+      "en": "About 2.4 GW of coal has been retired since 2019."
+     },
+     "sumber": "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf"
+    }
+   ],
+   "aturan_lembaga": {
+    "id": "Kuota, tender publik, target iklim mengikat, rencana dekarbonisasi kementerian.",
+    "en": "Quota, public tenders, binding climate target, ministry decarbonisation plan."
+   },
+   "pembiayaan": {
+    "id": "Investasi swasta dengan kepastian harga jangka panjang dari tender.",
+    "en": "Private investment with long-term price certainty from tenders."
+   },
+   "cara_menyeimbangkan": {
+    "id": "PLTA, gas, dan baterai; transmisi masih menjadi hambatan.",
+    "en": "Hydro, gas and batteries; transmission remains the bottleneck."
+   },
+   "biaya_warga": {
+    "id": "Perbedaan harga antarwilayah tinggi karena kemacetan jaringan. Tarif rumah tangga tidak saya periksa.",
+    "en": "Large price gaps between zones from congestion. Household tariffs not checked."
+   },
+   "ditiru": [
+    {
+     "id": "Kesepakatan penutupan bertahap dengan pemilik PLTU, ditinjau dan dimajukan bila pengganti siap.",
+     "en": "A phased closure deal with coal owners, accelerated as replacements arrive."
+    },
+    {
+     "id": "Kuota lalu tender sebagai dasar permintaan.",
+     "en": "Quota then tenders to create demand."
+    }
+   ],
+   "tidak_bisa_ditiru": [
+    {
+     "id": "Mutu surya Atacama.",
+     "en": "Atacama solar quality."
+    }
+   ],
+   "masih_lemah": [
+    {
+     "id": "Pembuangan listrik karena transmisi dan penyimpanan tertinggal.",
+     "en": "Curtailment because grid and storage lagged."
+    },
+    {
+     "id": "Kesepakatan PLTU tidak mengikat secara hukum.",
+     "en": "The coal deal is not legally binding."
+    },
+    {
+     "id": "Energi final terbarukan 24 persen (2021).",
+     "en": "Final energy is 24 percent renewable (2021)."
+    }
+   ],
+   "sumber": [
+    "https://climateactiontracker.org/documents/1431/CAT_2026-08-27_Briefing_Chile_PowerSectorTransformation.pdf",
+    "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+    "https://ourworldindata.org/grapher/share-elec-by-source",
+    "https://ourworldindata.org/grapher/share-electricity-renewables"
+   ]
+  }
+ ],
+ "pelajaran_indonesia": [
+  {
+   "pelajaran": {
+    "id": "Jadikan arah transisi kesepakatan yang bertahan melewati pergantian pemerintah.",
+    "en": "Make the transition direction survive changes of government."
+   },
+   "dari": [
+    "URY",
+    "DNK",
+    "CHL"
+   ],
+   "kenapa_berhasil": {
+    "id": "Investor dan utilitas berani menanam modal jangka panjang karena arah tidak berubah tiap pemilu.",
+    "en": "Investors and utilities commit long term because direction does not flip each election."
+   },
+   "keadaan_indonesia": {
+    "id": "Arah tersebar di KEN, RUKN, RUPTL, dan peta jalan; RUU EBET masih rancangan.",
+    "en": "Direction is spread over KEN, RUKN, RUPTL and the roadmap; the renewable energy bill is still a draft.",
+    "sumber": [
+     "public/data/regulasi.json"
+    ]
+   },
+   "langkah": {
+    "id": "Muat target porsi terbarukan dan jalur PLTU dalam undang-undang atau kesepakatan fraksi, dengan tinjauan berkala terbuka.",
+    "en": "Write the renewable target and coal path into law or a cross-faction pact with public periodic review."
+   },
+   "pelaku": [
+    "DPR",
+    "Pemerintah",
+    "DEN"
+   ],
+   "syarat": {
+    "id": "Ada narasi yang diterima lintas kubu, mis. harga dan ketahanan energi.",
+    "en": "A cross-camp narrative such as price and energy security."
+   },
+   "aturan_terkait": [
+    "pp-40-2025",
+    "lokal-431",
+    "permen-esdm-10-2025"
+   ],
+   "sudah_sampai": {
+    "id": "PP 40/2025 dan Permen ESDM 10/2025 sudah berlaku; target porsi terbarukan belum diikat undang-undang.",
+    "en": "PP 40/2025 and MEMR 10/2025 are in force; the renewable share target is not yet set in statute."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Lelang terjadwal dengan volume diumumkan jauh hari dan kontrak panjang.",
+    "en": "Scheduled auctions with volumes announced well ahead and long contracts."
+   },
+   "dari": [
+    "URY",
+    "BRA",
+    "ALB",
+    "PRT",
+    "CHL"
+   ],
+   "kenapa_berhasil": {
+    "id": "Persaingan menurunkan harga dan kontrak panjang menurunkan bunga.",
+    "en": "Competition cuts price and long contracts cut interest rates."
+   },
+   "keadaan_indonesia": {
+    "id": "RUPTL 2025-2034 menargetkan 55,96 GW kapasitas terbarukan pada 2034 dari 15,16 GW. Harga PLTS skala besar memakai tarif batas atas Perpres 112/2022, bukan lelang terbalik; kalender lelang lima tahunan tidak ditemukan.",
+    "en": "RUPTL targets 55.96 GW of renewables by 2034 from 15.16 GW. Utility solar uses ceiling tariffs under Perpres 112/2022, not reverse auctions; no five-year auction calendar was found.",
+    "sumber": [
+     "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "public/data/arah.json"
+    ]
+   },
+   "langkah": {
+    "id": "PLN dan ESDM menerbitkan kalender lelang per sistem dan teknologi beserta dokumen kontrak baku.",
+    "en": "PLN and MEMR publish an auction calendar by system and technology with standard contracts."
+   },
+   "pelaku": [
+    "ESDM",
+    "PLN"
+   ],
+   "syarat": {
+    "id": "Kontrak bankable, lahan dan titik sambung jelas, evaluasi terbuka.",
+    "en": "Bankable contracts, clear land and connection points, open evaluation."
+   },
+   "aturan_terkait": [
+    "perpres-112-2022",
+    "permen-esdm-5-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Kerangka harga dan PJBL sudah ada; kalender volume belum.",
+    "en": "Price and PPA framework exist; the volume calendar does not."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Negara menanggung risiko eksplorasi panas bumi sampai uap terbukti.",
+    "en": "The state carries geothermal exploration risk until steam is proven."
+   },
+   "dari": [
+    "ISL",
+    "KEN"
+   ],
+   "kenapa_berhasil": {
+    "id": "Tahap paling berisiko tidak dibebankan pada bunga pengembang. Di Islandia pinjaman untuk bor yang gagal menjadi hibah; di Kenya dana publik membiayai eksplorasi, walau badan khususnya (GDC) kurang berhasil menarik swasta.",
+    "en": "The riskiest stage is kept out of developers' cost of capital. In Iceland loans for failed drilling became grants; in Kenya public money paid for exploration, though the dedicated agency (GDC) had limited success drawing private developers."
+   },
+   "keadaan_indonesia": {
+    "id": "Terpasang 2,74 GW dari potensi 24 GW; tingkat sukses sumur eksplorasi 59 persen (ESMAP 2012). Fasilitas GEUDP ada.",
+    "en": "2.74 GW installed of 24 GW; exploration well success 59 percent (ESMAP 2012). A GEUDP facility exists.",
+    "sumber": [
+     "public/data/arah.json",
+     "https://esmap.org/sites/esmap.org/files/Harding_Drilling%20data_%28Day%203%29.pdf",
+     "https://documents1.worldbank.org/curated/en/099121723013015842/pdf/P15504705a19c8030b01100be29c07aa89.pdf"
+    ]
+   },
+   "langkah": {
+    "id": "Perbesar pengeboran pemerintah, buka data sumur, lalu lelang wilayah yang sudah terbukti.",
+    "en": "Expand government drilling, open well data, then auction proven areas."
+   },
+   "pelaku": [
+    "ESDM",
+    "Kementerian Keuangan",
+    "PT SMI",
+    "PT Geo Dipa"
+   ],
+   "syarat": {
+    "id": "Dana bergulir yang boleh mencatat kerugian bor tanpa dianggap kerugian negara; persetujuan warga setempat.",
+    "en": "A revolving fund allowed to write off dry wells without it counting as state loss; local consent."
+   },
+   "aturan_terkait": [
+    "uu-21-2014",
+    "pp-28-2016",
+    "permen-kemenkeu-5-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Skema berbagi risiko dan penjaminan sudah ada; skala dan realisasinya belum saya periksa.",
+    "en": "Risk-sharing and guarantee schemes exist; their scale and delivery were not checked."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Tutup PLTU bertahap lewat kesepakatan dengan pemilik, setelah pengganti dan transmisinya disiapkan.",
+    "en": "Retire coal in phases by agreement with owners, after replacements and grid are prepared."
+   },
+   "dari": [
+    "CHL",
+    "PRT"
+   ],
+   "kenapa_berhasil": {
+    "id": "Jadwal yang jelas memberi waktu membangun pengganti dan melatih ulang pekerja.",
+    "en": "A clear schedule gives time to build replacements and retrain workers."
+   },
+   "keadaan_indonesia": {
+    "id": "Batu bara 61,5 persen listrik (2024). Pensiun dini PLTU Cirebon-1 dibatalkan pada 5 Desember 2025 dan pemerintah mencari unit lebih tua.",
+    "en": "Coal is 61.5 percent of power (2024). The Cirebon-1 early retirement was cancelled on 5 December 2025 and an older unit is being sought.",
+    "sumber": [
+     "https://ourworldindata.org/grapher/share-elec-by-source",
+     "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6943efd5d5d17/pltu-cirebon-1-batal-pensiun-dini-pemerintah-cari-penggantinya/"
+    ]
+   },
+   "langkah": {
+    "id": "Terbitkan daftar unit, tahun berhenti, penggantinya, dan biaya renegosiasi PJBL.",
+    "en": "Publish units, retirement years, replacements and PPA renegotiation costs."
+   },
+   "pelaku": [
+    "ESDM",
+    "PLN",
+    "IPP",
+    "Kementerian Keuangan"
+   ],
+   "syarat": {
+    "id": "Pembiayaan transisi dan jalan keluar dari klausul take or pay.",
+    "en": "Transition finance and a way out of take-or-pay clauses."
+   },
+   "aturan_terkait": [
+    "perpres-112-2022",
+    "permen-esdm-10-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Peta jalan berlaku; transaksi pensiun dini pertama batal.",
+    "en": "A roadmap is in force; the first retirement deal was cancelled."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Bangun transmisi dan penyimpanan seiring dengan pembangkit, bukan sesudahnya.",
+    "en": "Build transmission and storage alongside generation, not after."
+   },
+   "dari": [
+    "CHL",
+    "BRA",
+    "KEN"
+   ],
+   "kenapa_berhasil": {
+    "id": "Ini pelajaran dari kegagalan: listrik murah terbuang atau tetap dibayar karena jaringan terlambat.",
+    "en": "Learned from failure: cheap power is wasted or paid for anyway when the grid is late."
+   },
+   "keadaan_indonesia": {
+    "id": "RUPTL merencanakan sekitar 48.000 kms transmisi baru, dan 3 GW penyimpanan pada lima tahun pertama.",
+    "en": "RUPTL plans about 48,000 circuit-km of new transmission and 3 GW of storage in its first five years.",
+    "sumber": [
+     "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "public/data/arah.json"
+    ]
+   },
+   "langkah": {
+    "id": "Ikat tiap kuota lelang pada gardu dan tanggal transmisi; terbitkan peta kapasitas sambung.",
+    "en": "Tie each auction lot to a substation and grid date; publish a hosting capacity map."
+   },
+   "pelaku": [
+    "PLN",
+    "ESDM",
+    "Bappenas"
+   ],
+   "syarat": {
+    "id": "Pendanaan transmisi terpisah dari proyek pembangkit.",
+    "en": "Transmission finance separate from generation projects."
+   },
+   "aturan_terkait": [
+    "uu-30-2009",
+    "permen-esdm-10-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Rencana ada; kemajuan fisik tidak saya periksa.",
+    "en": "A plan exists; physical progress not checked."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Sambungan antarpulau dan antarnegara adalah penyimpan murah bagi sistem berisi banyak surya dan angin.",
+    "en": "Interconnection is cheap balancing for systems with much solar and wind."
+   },
+   "dari": [
+    "DNK",
+    "URY",
+    "NOR"
+   ],
+   "kenapa_berhasil": {
+    "id": "Kelebihan dan kekurangan dibagi ke wilayah yang lebih luas, ditopang waduk.",
+    "en": "Surplus and shortfall are shared across a wider area backed by reservoirs."
+   },
+   "keadaan_indonesia": {
+    "id": "Indonesia terdiri dari banyak sistem terpisah; surya baru 1,5 GW dan angin 0,15 GW (2025).",
+    "en": "Indonesia has many separate systems; only 1.5 GW solar and 0.15 GW wind (2025).",
+    "sumber": [
+     "public/data/arah.json"
+    ]
+   },
+   "langkah": {
+    "id": "Prioritaskan ruas antarpulau yang menghubungkan PLTA dan panas bumi ke pusat beban; atur biaya pemakaian jaringan.",
+    "en": "Prioritise links joining hydro and geothermal to demand centres; set wheeling charges."
+   },
+   "pelaku": [
+    "PLN",
+    "ESDM",
+    "mitra ASEAN"
+   ],
+   "syarat": {
+    "id": "Studi kabel laut dan aturan perdagangan listrik.",
+    "en": "Submarine cable studies and trade rules."
+   },
+   "aturan_terkait": [
+    "uu-30-2009",
+    "permen-esdm-10-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Belum ada biaya akses jaringan yang diumumkan untuk penjualan ke pelanggan.",
+    "en": "No grid access charge has been published for sales to customers."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Rencanakan tahun kering bagi sistem bertumpu PLTA.",
+    "en": "Plan for the dry year in hydro-reliant systems."
+   },
+   "dari": [
+    "CRI",
+    "NZL",
+    "BRA",
+    "ALB",
+    "URY"
+   ],
+   "kenapa_berhasil": {
+    "id": "Cadangan non-air dan kontrak pengurangan beban memberi pilihan saat debit turun; Selandia Baru menghemat sekitar 330 GWh pada 2024 lewat peleburan Tiwai.",
+    "en": "Non-hydro reserves and demand response give options when inflows fall; New Zealand saved about 330 GWh in 2024 through the Tiwai smelter."
+   },
+   "keadaan_indonesia": {
+    "id": "PLTA direncanakan naik dari 7,6 GW (2025) menjadi 18,8 GW (2034).",
+    "en": "Hydro is planned to rise from 7.6 GW (2025) to 18.8 GW (2034).",
+    "sumber": [
+     "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "public/data/arah.json"
+    ]
+   },
+   "langkah": {
+    "id": "Uji RUPTL dengan skenario El Nino; siapkan surya, angin, panas bumi, dan kontrak pengurangan beban industri.",
+    "en": "Stress test RUPTL against El Nino; prepare solar, wind, geothermal and industrial demand response."
+   },
+   "pelaku": [
+    "PLN",
+    "ESDM",
+    "BMKG",
+    "industri besar"
+   ],
+   "syarat": {
+    "id": "Data debit panjang yang terbuka dan insentif bagi industri.",
+    "en": "Open long hydrology records and industrial incentives."
+   },
+   "aturan_terkait": [
+    "permen-esdm-10-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Belum saya temukan uji kemarau yang diterbitkan; belum dicari secara tuntas.",
+    "en": "No published drought stress test found; search not exhaustive."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Beri warga sekitar saham atau bagian hasil yang nyata.",
+    "en": "Give nearby residents real equity or revenue share."
+   },
+   "dari": [
+    "DNK",
+    "NZL",
+    "NOR"
+   ],
+   "kenapa_berhasil": {
+    "id": "Orang yang menanggung dampak ikut menerima hasil, sehingga dukungan cenderung naik. Bentuknya beragam: saham warga di Denmark (kewajibannya dihapus 2020, diganti bonus), saham pemilik tanah adat di Selandia Baru, bagian untuk daerah di Norwegia.",
+    "en": "Those who bear impacts share the income, which tends to build support. Forms differ: resident shares in Denmark (duty repealed 2020, replaced by a bonus), customary landowner equity in New Zealand, a regional share in Norway."
+   },
+   "keadaan_indonesia": {
+    "id": "Panas bumi sudah punya bonus produksi bagi daerah; pemilikan saham oleh warga belum lazim.",
+    "en": "Geothermal already pays a production bonus to regions; community equity is uncommon.",
+    "sumber": [
+     "public/data/regulasi.json"
+    ]
+   },
+   "langkah": {
+    "id": "Uji skema koperasi atau saham desa pada proyek surya, mikrohidro, dan panas bumi.",
+    "en": "Pilot cooperative or village equity in solar, micro-hydro and geothermal."
+   },
+   "pelaku": [
+    "ESDM",
+    "Kementerian Koperasi",
+    "pemda",
+    "pengembang"
+   ],
+   "syarat": {
+    "id": "Pengakuan hak ulayat dan tata kelola koperasi yang diaudit.",
+    "en": "Recognition of customary rights and audited cooperative governance."
+   },
+   "aturan_terkait": [
+    "pp-28-2016",
+    "uu-21-2014"
+   ],
+   "sudah_sampai": {
+    "id": "Bonus produksi diatur PP 28/2016; kewajiban penawaran saham belum ada dalam aturan yang saya lihat.",
+    "en": "Production bonus is in PP 28/2016; no equity offer duty seen."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Pakai panas bumi juga untuk panas proses dan pertanian.",
+    "en": "Use geothermal for process and agricultural heat too."
+   },
+   "dari": [
+    "ISL",
+    "NZL"
+   ],
+   "kenapa_berhasil": {
+    "id": "Panas dipakai tanpa diubah dulu menjadi listrik, sehingga pendapatan lapangan bertambah.",
+    "en": "Heat is used directly, adding field revenue."
+   },
+   "keadaan_indonesia": {
+    "id": "Belum ada data pemakaian langsung nasional pada sumber yang dibuka.",
+    "en": "No national direct-use data in sources opened.",
+    "sumber": [
+     "potensi_belum.json"
+    ]
+   },
+   "langkah": {
+    "id": "Tawarkan uap dan air panas sisa kepada pengering hasil tani dan pabrik di sekitar wilayah kerja.",
+    "en": "Offer residual steam and hot water to crop dryers and plants near working areas."
+   },
+   "pelaku": [
+    "pengembang panas bumi",
+    "ESDM",
+    "Kementerian Perindustrian",
+    "pemda"
+   ],
+   "syarat": {
+    "id": "Izin dan tarif panas langsung yang jelas; pembeli dekat sumur.",
+    "en": "Clear direct-heat permits and pricing; buyers near wells."
+   },
+   "aturan_terkait": [
+    "uu-21-2014"
+   ],
+   "sudah_sampai": {
+    "id": "Data nasional pemakaian langsung belum ditemukan; contoh industri dan pertanian dibahas di daftar potensi belum digarap.",
+    "en": "No national direct-use data found; industry and farm cases are covered in the untapped potential list."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Bereskan keuangan dan susut utilitas; jangan menganggap penjualan distribusi sebagai obat.",
+    "en": "Fix utility finances and losses; selling the distributor is not a cure by itself."
+   },
+   "dari": [
+    "ALB",
+    "KEN",
+    "URY"
+   ],
+   "kenapa_berhasil": {
+    "id": "Utilitas yang sehat dan dipercaya menjadi pembeli yang membuat kontrak bisa didanai. Privatisasi Albania gagal dan negara membayar penyelesaian.",
+    "en": "A sound, trusted buyer makes contracts financeable. Albania's privatisation failed and the state paid to settle."
+   },
+   "keadaan_indonesia": {
+    "id": "PLN pembeli tunggal dengan klausul take or pay pada PLTU.",
+    "en": "PLN is the single buyer with take-or-pay clauses on coal.",
+    "sumber": [
+     "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6943efd5d5d17/pltu-cirebon-1-batal-pensiun-dini-pemerintah-cari-penggantinya/",
+     "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/69316dd2108f0/komitmen-pensiun-dini-pltu-meredup-iesr-sebut-kemunduran-transisi-energi/"
+    ]
+   },
+   "langkah": {
+    "id": "Terbitkan proyeksi pasokan-permintaan dan kewajiban kontrak per sistem sebelum menambah PJBL.",
+    "en": "Publish supply-demand projections and contract obligations per system before signing more PPAs."
+   },
+   "pelaku": [
+    "PLN",
+    "Kementerian Keuangan",
+    "ESDM",
+    "BPI Danantara"
+   ],
+   "syarat": {
+    "id": "Perencanaan permintaan yang bebas dari target politik.",
+    "en": "Demand forecasting free of political targets."
+   },
+   "aturan_terkait": [
+    "uu-30-2009",
+    "perpres-112-2022"
+   ],
+   "sudah_sampai": {
+    "id": "Besaran kelebihan pasokan saat ini tidak saya periksa.",
+    "en": "Current surplus not checked."
+   },
+   "tanda": "analisis"
+  },
+  {
+   "pelajaran": {
+    "id": "Di pulau kecil berdiesel, ukur sumber daya dulu, lalu lelang per gugus dengan cadangan yang jelas.",
+    "en": "On diesel islands, measure resources first, then auction by cluster with firm backup."
+   },
+   "dari": [
+    "URY",
+    "CRI"
+   ],
+   "kenapa_berhasil": {
+    "id": "Perencanaan sistem berbasis data jangka panjang membuat bauran angin, surya, air bisa diandalkan.",
+    "en": "Long-data system planning made variable mixes reliable."
+   },
+   "keadaan_indonesia": {
+    "id": "PLN hendak mengganti 1.076 MW PLTD (2.396 unit, 741 lokasi).",
+    "en": "PLN aims to replace 1,076 MW of diesel (2,396 units, 741 sites).",
+    "sumber": [
+     "https://industri.kontan.co.id/news/harga-bbm-melonjak-pln-akan-kebut-dedieselisasi-ubah-1076-mw-pltd-di-741-lokasi"
+    ]
+   },
+   "langkah": {
+    "id": "Kelompokkan lokasi per gugus, ukur sumber daya, lelang surya-baterai atau hidro kecil berikut layanan operasi.",
+    "en": "Cluster sites, measure resources, auction solar-battery or small hydro with operation services."
+   },
+   "pelaku": [
+    "PLN",
+    "ESDM",
+    "pemda",
+    "pengembang"
+   ],
+   "syarat": {
+    "id": "Data beban per pulau dan kontrak yang mencakup pemeliharaan.",
+    "en": "Island load data and contracts covering maintenance."
+   },
+   "aturan_terkait": [
+    "perpres-112-2022",
+    "permen-esdm-5-2025"
+   ],
+   "sudah_sampai": {
+    "id": "Realisasi penggantian tidak ada pada sumber yang dibuka. Kedua negara pembanding bukan kepulauan.",
+    "en": "No replacement figure in the source opened. Neither comparator is an archipelago."
+   },
+   "tanda": "analisis"
+  }
+ ],
+ "catatan_sumber": {
+  "id": "Angka RUPTL, ESDM 2025, panas bumi ESMAP, dan PLTD pulau diambil dari data repo (arah.json, potensi_belum.json) dengan tautan aslinya; tidak dibuka ulang dalam riset ini.",
+  "en": "RUPTL, MEMR 2025, ESMAP geothermal and island diesel figures come from repo data (arah.json, potensi_belum.json) with their original links; not reopened in this research."
+ }
+}

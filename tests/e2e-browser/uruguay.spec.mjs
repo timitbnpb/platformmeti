@@ -21,12 +21,23 @@ test("jalan-uruguay: layar pertama memisahkan listrik dari seluruh energi, lalu 
   await expect(page.locator(".jm-kh-lead")).toContainText("bukan seluruh energinya");
   await expect(page.locator("#jruUkur .jru-ukur div")).toHaveCount(4);
   await expect(page.locator("#jruTab [role=tab]")).toHaveCount(6);
+  await expect(page.locator("#ngGf svg.jm-gf")).toBeVisible();
+  await expect(page.locator("#jru-negara details.kjp-lipat")).toHaveCount(11);
+  await page.click('[data-negara="kosta-rika"] > summary');
+  await expect(page.locator('[data-negara="kosta-rika"]')).toContainText("termal");
+  await expect(page.locator('[data-negara="kosta-rika"] .kjp-tonggak li').first()).toBeVisible();
+  await expect(page.locator("#jru-lintas .pnr-terap")).toHaveCount(11);
+  if (process.env.E2E_FOTO) await page.screenshot({ path: process.env.E2E_FOTO + "/jru-negara.png", fullPage: true });
+  await page.click("#tab-cerita");
   await expect(page.locator("#jruGfBauran svg").first()).toBeVisible();
   await expect(page.locator("#jru-biaya .jru-klaim-sisi")).toHaveCount(2);
   const bauran = JSON.parse(readFileSync(join(DATA, "uruguay.json"), "utf8")).bauran;
   await page.click("#jruGfBauran summary");
   await expect(page.locator("#jruGfBauran tbody tr")).toHaveCount(bauran.length);
-  for (const [k, sel] of [["tiru", "#jru-pelajaran .pnr-terap"], ["dana", "#jru-dana .jru-peta tbody tr"], ["pihak", '.jru-bidang a[href^="#pihak-"]']]) {
+  await page.click("#tab-tiru");
+  await page.click("#ngUru > summary");
+  await expect(page.locator("#jru-pelajaran .pnr-terap").first()).toBeVisible();
+  for (const [k, sel] of [["dana", "#jru-dana .jru-peta tbody tr"], ["pihak", '.jru-bidang a[href^="#pihak-"]']]) {
     await page.click("#tab-" + k);
     await expect(page.locator(sel).first()).toBeVisible();
   }

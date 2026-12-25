@@ -65,7 +65,7 @@ function batang(h, o) {
 
 function kolom(h, o, tumpuk) {
   const rows = h.baris, seri = tumpuk ? h.seri : [{ k: "v", nama: o.satuan }], W = o.lebar, atas = h.kurung ? 36 : 20, tinggi = o.ringkas ? 180 : 280;
-  const total = (r) => seri.reduce((a, x) => a + (r[x.k] || 0), 0), maks = atap(Math.max(...rows.map(total))), kiri = kiriSumbu(maks), wrn = warnaSeri(seri);
+  const total = (r) => seri.reduce((a, x) => a + (r[x.k] || 0), 0), maks = atap(Math.max(...rows.map((r) => Math.max(total(r), r.tanda ?? 0)))), kiri = kiriSumbu(maks), wrn = warnaSeri(seri);
   const slot = (W - kiri) / rows.length, bw = Math.min(46, slot * 0.68), lbl = rows.map((r) => lipat(L(r.label), slot - 6, 3)), muat = rows.every((r, i) => lbl[i].join(" ") === L(r.label) && lbl[i].every((b) => b.length * W1 + 8 <= slot)), nama = rows.map((r) => L(r.label)), miring = !muat && nama.some((x) => !/\d{4}/.test(x)); /* kategori tidak boleh hilang: labelnya dimiringkan; deret tahun boleh berselang */
   /* angka di atas batang bila muat; tumpukan yang selalu 100 tidak perlu */
   const jml = rows.map((r) => nf(total(r), o.d)), tulis = !h.kurung && jml.every((x) => x.length * W1 + 6 <= slot) && !(tumpuk && rows.every((r) => Math.abs(total(r) - 100) < 1.6));
@@ -78,6 +78,7 @@ function kolom(h, o, tumpuk) {
       s += kotakHtml(cx - bw / 2, y, bw, hh, tumpuk ? `an-s${wrn[k] % 7}` : h.kurung && i === rows.length - 1 ? "an-b an-b1" : "an-b", `${L(r.label)}: ${tumpuk ? L(x.nama) + " " : ""}${nf(v, o.d)} ${o.satuan}`);
     });
     if (tulis) s += teksHtml(cx, y - 5, jml[i], "jm-gf-tb", "middle");
+    if (r.tanda != null) { const yt = pxHtml(atas + tinggi - (r.tanda / maks) * tinggi); s += `<line x1="${pxHtml(cx - bw / 2 - 4)}" y1="${Number(yt)}" x2="${pxHtml(cx + bw / 2 + 4)}" y2="${Number(yt)}" class="jm-gf-ref"><title>${esc(`${L(r.label)}: ${L(r.tandaNama)} ${nf(r.tanda, o.d)}`)}</title></line>`; } /* penanda per kategori, mis. target */
     if (muat) lbl[i].forEach((b, j) => { s += teksHtml(cx, atas + tinggi + 18 + j * 14, b, "jm-gf-t2", "middle"); }); else if (miring) s += `<g transform="translate(${pxHtml(cx + 4)} ${pxHtml(atas + tinggi + 16)}) rotate(-38)">${teksHtml(0, 0, huruf(nama[i], 130), "jm-gf-t2", "end")}</g>`;
   });
   if (!muat && !miring) s += sumbuXHtml(rows.map((r, i) => [kiri + slot * i + slot / 2, nama[i]]), atas + tinggi + 18, W);

@@ -1,5 +1,5 @@
-/* /potensi: Potensi Indonesia (KEPUTUSAN-METI E-49). Lima tab: posisi di dunia, banding negara, peta potensi, masalah dan peluang, siapa harus apa.
-   Data: /data/potensi/{dunia,banding,lapisan,provinsi}.json (scripts/pipa/keunggulan.mjs). Tiap berkas boleh belum terbit: tabnya menulis "belum tersedia".
+/* /potensi: Potensi Indonesia (KEPUTUSAN-METI E-49). Enam tab: neraca, posisi di dunia, banding negara, peta potensi, masalah dan peluang, siapa harus apa.
+   Data: /data/potensi/{dunia,banding,lapisan,provinsi}.json (scripts/pipa/keunggulan.mjs), neraca*.json (scripts/pipa/neraca.mjs). Tiap berkas boleh belum terbit: tabnya menulis "belum tersedia".
    Isi tab ada di potensi_dunia.js, potensi_banding.js, potensi_peta.js; dimuat saat tab dibuka. INP: chrome tab seketika, isi lewat nanti(). */
 import { t, angka } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
@@ -10,12 +10,13 @@ import { tabHalaman } from "/inti/tab_halaman.js";
 const $ = (id) => document.getElementById(id);
 const ambil = async (f) => { try { const r = await fetch(`/data/potensi/${f}.json`, { credentials: "same-origin" }); return r.ok ? await r.json() : null; } catch { return null; } };
 const tunda = (f) => { let j; return () => (j ??= ambil(f)); };
-const D = { dunia: tunda("dunia"), banding: tunda("banding"), lapisan: tunda("lapisan"), provinsi: tunda("provinsi") };
+const D = { dunia: tunda("dunia"), banding: tunda("banding"), lapisan: tunda("lapisan"), provinsi: tunda("provinsi"), neraca: tunda("neraca") };
 
 /* tab -> [modul, fungsi, berkas yang wajib ada] */
 const TAB = [
+  ["neraca", "banding", "/potensi_neraca.js", "neraca", ["neraca"]],
   ["dunia", "globe", "/potensi_dunia.js", "dunia", ["dunia"]],
-  ["banding", "banding", "/potensi_banding.js", "banding", ["banding"]],
+  ["banding", "bendera", "/potensi_banding.js", "banding", ["banding"]],
   ["peta", "peta", "/potensi_peta.js", "peta", ["lapisan", "provinsi"]],
   ["masalah", "peringatan", "/potensi_banding.js", "masalah", ["banding"]],
   ["pihak", "orang", "/potensi_banding.js", "pihak", ["banding"]],
@@ -40,8 +41,9 @@ async function kepala() {
 }
 
 await mulaiHalaman();
-/* tautan lama ?prov=<kode> tanpa jangkar langsung membuka tab peta */
+/* tautan lama ?prov=<kode> dan ?sd=<id> tanpa jangkar tetap membuka tab peta dan papan dunia */
 if (new URLSearchParams(location.search).get("prov") && !location.hash) history.replaceState(null, "", location.pathname + location.search + "#peta");
+if (new URLSearchParams(location.search).get("sd") && !location.hash) history.replaceState(null, "", location.pathname + location.search + "#dunia");
 const tab = tabHalaman("ptnTab", { label: "ptn.tab", judul: "ptn.title", tab: TAB.map(([k, ik, mod, fn, perlu], i) => ({ k, ikon: ik, teks: "ptn.tab." + k, panel: "ptnP" + (i + 1), muat: () => isi(k, i, mod, fn, perlu) })) });
 kepala();
 document.addEventListener("jm:bahasa", () => nanti(() => { siap.clear(); kepala(); tab.buka($("ptnTab").querySelector('[aria-selected="true"]').dataset.tab); }));

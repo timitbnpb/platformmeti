@@ -39,3 +39,6 @@
 #ptnPeta .inf-pv.on{stroke:var(--ink);stroke-width:2}
 @media (min-width:768px){.ptn-dua{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1000px){.ptn-tiga{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ptn-nr-pilih{display:flex;flex-wrap:wrap;gap:8px}
+#ptn-nr .jm-gulir{margin-top:16px}
+#ptn-nr-biaya .pnr-butir small{display:block;color:var(--ink2);font-size:var(--t-kecil)}
