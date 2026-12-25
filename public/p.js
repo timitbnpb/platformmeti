@@ -14,7 +14,7 @@ import { pemangkuSeksi } from "/pemangku.js";
 import { peristiwaProyek, peristiwaProyekHtml } from "/peristiwa_komitmen.js";
 import { barisRinci } from "/inti/agregat_proyek.js";
 import { diperbaruiHtml, pasangRiwayat } from "/inti/riwayat.js";
-import { bagianProyek, kelasMw } from "/tertaut.js";
+import { bagianProyek, kelasMw, pasangLain } from "/tertaut.js";
 import { serupa, garisWaktu, pasangSerupa, pasangTapak, pasangWaktu, pasangRapor, tanamAnalisis } from "/inti/terpadu.js";
 import { kolom } from "/grafik.js";
 
@@ -90,7 +90,7 @@ async function mulai() {
   akar.innerHTML = kepalaHtml({ avatar: `<span class="pf-av pf-av-tek">${ikonTek(r.tek)}</span>`, nama: r.nama, pil, meta, sisi })
     + `<div class="pf-bagian">${lokasi}${wadah("Tapak")}${wadah("Analisis")}` + sebaranHtml
     + seksi({ id: "pihak", ik: "orang", topik: t("pf.ey.pihak"), judulHtml: esc(t("pf.j.pihak")), isiHtml: pihakHtml, csv: true, sumber })
-    + pk.html + dataBaru
+    + pk.html + dataBaru + '<div id="tlLain" class="jm-hantu"></div>'
     + seksi({ id: "program", ik: "regulasi", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(programs.length)), isiHtml: kartuProgram(programs.map((g) => ({ g }))), csv: false, sumber })
     + seksi({ id: "linimasa", ik: "linimasa", topik: t("pf.ey.linimasa"), judulHtml: esc(t("pf.j.linimasa")), isiHtml: linimasa(r), csv: false, sumber })
     + wadah("Waktu")
@@ -105,6 +105,7 @@ async function mulai() {
   /* pil "diduga macet" (G45-508): menyusul, tidak menahan render profil */
   import("/macet.js").then((m) => m.pilMacetProfil(id)).then((h) => { if (h) akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", h); }).catch(() => {});
   pasangRiwayat(akar);
+  pasangLain(akar.querySelector("#tlLain"), "bagianProyekLain", id);
   catatanDikoreksi("proyek", id, akar.querySelector(".pf-kepala-teks"));
   /* sambungan antarprofil (B45-B49, B54) */
   const el = (x) => document.getElementById("tp" + x), baris = terpadu?.baris || [];

@@ -22,6 +22,8 @@ const ik = (n, u = 14) => `<svg class="jm-ik" width="${u}" height="${u}" aria-hi
 const tahunDari = (b) => (b.tgl_pelantikan || "").slice(0, 4);
 const cacah = (n) => (typeof n === "number" ? angka(n) : n ? t("mw.kurang10") : "");
 /* kartu info provinsi: dipakai tooltip peta dan kartu ponsel */
+/* lapisan ekosistem (dihitung scripts/pipa/meti_ekosistem.mjs): isi direktori dan lembaga sertifikasi per provinsi. Bukan keanggotaan METI, selalu berlabel begitu. */
+export const ekoHtml = (e) => (e ? `<p class="jm-bantu">${esc(t("mw.eko"))}: ${esc([e.org && t("mw.eko.org", { n: angka(e.org) }), e.lsp && t("mw.eko.lsp", { n: angka(e.lsp) })].filter(Boolean).join(", "))}</p>` : "");
 export function isiKartu(b, tautan) {
   const baris = [["orang", b.ketua && `${esc(t("mw.ketua"))}: <b>${esc(b.ketua)}</b>`], ["lokasi", b.sekretariat && esc(b.sekretariat)], ["tahun", tahunDari(b) && esc(t("mw.tahun", { tahun: tahunDari(b) }))]].filter((x) => x[1]);
   const ang = [["orang", cacah(b.individu), t("mw.u.individu")], ["direktori", cacah(b.organisasi), t("mw.u.organisasi")]].filter((x) => x[1]);
@@ -29,6 +31,7 @@ export function isiKartu(b, tautan) {
   return `<header>${lambang(b.kode, 48)}<strong>${esc(b.nama)}</strong>${pilStatus(b.status)}</header>
     ${baris.length ? `<ul class="mw-info">${baris.map(([i, v]) => `<li>${ik(i)}<span>${v}</span></li>`).join("")}</ul>` : `<p class="mw-kos">${esc(t("mw.belum_semua"))}</p>`}
     ${ang.length ? `<div class="mw-cacah">${ang.map(([i, v, l]) => `<span>${ik(i, 18)}<b>${esc(v)}</b><small>${esc(l)}</small></span>`).join("")}</div>` : ""}
+    ${ekoHtml(b.eko)}
     ${tautan ? `<a class="mw-ajak" href="/meti-wilayah/${esc(b.kode)}">${aj}</a>` : `<p class="mw-ajak">${aj}</p>`}`;
 }
 export const namaWilayah = (nama) => t("mw.nama", { prov: nama });
@@ -40,7 +43,7 @@ export async function muatDasar() {
     api("/api/meti-wilayah"),
   ]);
   const per = new Map(ap.wilayah.map((w) => [w.kode_prov, w]));
-  const baris = kat.provinsi.map((p) => ({ kode: p.kode, nama: p.nama, individu: p.individu, organisasi: p.organisasi, ...(per.get(p.kode) || { status: "belum", bidang: [] }) }));
+  const baris = kat.provinsi.map((p) => ({ kode: p.kode, nama: p.nama, individu: p.individu, organisasi: p.organisasi, eko: p.eko, ...(per.get(p.kode) || { status: "belum", bidang: [] }) }));
   return { kat, ap, baris };
 }
 
@@ -130,7 +133,7 @@ function kartu() {
     const th = tahunDari(b);
     const kaki = b.status === "belum" ? `${ik("tambah")}${esc(t("mw.daftar_tombol"))}` : `${esc(t("mw.lihat"))}${ik("panah-kanan")}`;
     return `<article class="mw-kartu mw-k-${b.status}"><header>${lambang(b.kode, 40)}<h3 title="${esc(b.nama)}">${esc(b.nama)}</h3>${pilStatus(b.status)}</header>
-      <ul class="mw-info">${b.ketua ? `<li>${ik("orang")}<span>${esc(b.ketua)}</span></li>` : ""}${b.sekretariat ? `<li>${ik("lokasi")}<span>${esc(b.sekretariat)}</span></li>` : ""}${th ? `<li>${ik("tahun")}<span>${esc(t("mw.tahun", { tahun: th }))}</span></li>` : ""}</ul>
+      <ul class="mw-info">${b.ketua ? `<li>${ik("orang")}<span>${esc(b.ketua)}</span></li>` : ""}${b.sekretariat ? `<li>${ik("lokasi")}<span>${esc(b.sekretariat)}</span></li>` : ""}${th ? `<li>${ik("tahun")}<span>${esc(t("mw.tahun", { tahun: th }))}</span></li>` : ""}</ul>${ekoHtml(b.eko)}
       <a class="mw-kaki${b.status === "belum" ? " jm-tbl jm-tbl-utama" : ""}" href="/meti-wilayah/${esc(b.kode)}${b.status === "belum" ? "#ajukan" : ""}">${kaki}</a></article>`;
   }).join("") || `<p class="jm-bantu">${esc(t("mw.kosong"))}</p>`;
 }

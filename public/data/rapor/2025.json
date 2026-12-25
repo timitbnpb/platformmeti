@@ -23,8 +23,8 @@
    14
   ],
   "tender": [
-   9,
-   0
+   12,
+   2
   ],
   "mw_baru": [
    310,
@@ -101,65 +101,86 @@
  "berita": [],
  "tender": [
   {
-   "id": "tdw_pspe_bandar_baru_sepa",
+   "id": "lel_hijaunesia_2023",
+   "judul": "Hijaunesia 2023 (mitra investasi PLTS dan PLTB, program 1.055 MW)",
+   "tahap": "pemenang",
+   "tanggal": "2025-04",
+   "mw": 1055
+  },
+  {
+   "id": "lel_hijaunesia_adb300",
+   "judul": "Hijaunesia: tiga PLTS 300 MW berpendanaan ADB",
+   "tahap": "pemenang",
+   "tanggal": "2025-11-04",
+   "mw": 300
+  },
+  {
+   "id": "lel_jatigede_2025",
+   "judul": "PLTS Terapung Jatigede (nota kesepahaman PLN-Masdar)",
+   "tahap": "pengumuman",
+   "tanggal": "2025-04-14",
+   "mw": null
+  },
+  {
+   "id": "lel_cirata_ii",
+   "judul": "PLTS Terapung Cirata fase II (perluasan hingga 500 MW)",
+   "tahap": "pengumuman",
+   "tanggal": "2025-04-14",
+   "mw": 500
+  },
+  {
+   "id": "lel_tobelo_2025",
+   "judul": "PLTS Tobelo 10 MW dengan baterai 8,4 MWh",
+   "tahap": "pemenang",
+   "tanggal": "2025-12-05",
+   "mw": 10
+  },
+  {
+   "id": "lel_tdw_pspe_bandar_baru_sepa",
    "judul": "Lelang PSPE panas bumi Bandar Baru Sepa",
-   "tahap": "lelang",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 40
   },
   {
-   "id": "tdw_pspe_cisurupan_kertasari",
+   "id": "lel_tdw_pspe_cisurupan_kertasari",
    "judul": "Lelang PSPE panas bumi Cisurupan Kertasari",
-   "tahap": "lelang",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 20
   },
   {
-   "id": "tdw_pspe_cubudak_panti",
-   "judul": "Lelang PSPE panas bumi Cubadak Panti",
-   "tahap": "selesai",
-   "tanggal": "2025-09-17",
-   "mw": 40
-  },
-  {
-   "id": "tdw_pspe_gunung_tampomas",
+   "id": "lel_tdw_pspe_gunung_tampomas",
    "judul": "Lelang PSPE panas bumi Gunung Tampomas",
-   "tahap": "lelang",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 30
   },
   {
-   "id": "tdw_pspe_jenawi",
+   "id": "lel_tdw_pspe_jenawi",
    "judul": "Lelang PSPE panas bumi Jenawi",
-   "tahap": "lelang",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 86
   },
   {
-   "id": "tdw_pspe_kadidia",
+   "id": "lel_tdw_pspe_kadidia",
    "judul": "Lelang PSPE panas bumi Kadidia",
-   "tahap": "lelang",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 40
   },
   {
-   "id": "tdw_pspe_tuang",
+   "id": "lel_tdw_pspe_tuang",
    "judul": "Lelang PSPE panas bumi Tuang",
-   "tahap": "lelang",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 20
   },
   {
-   "id": "tdw_wkp_songgoriti",
+   "id": "lel_tdw_wkp_songgoriti",
    "judul": "Lelang WKP panas bumi Songgoriti",
-   "tahap": "lelang",
-   "tanggal": "2025-09-17",
-   "mw": 40
-  },
-  {
-   "id": "tdw_wkp_telaga_ranau",
-   "judul": "Lelang WKP panas bumi Telaga Ranu",
-   "tahap": "selesai",
+   "tahap": "pengumuman",
    "tanggal": "2025-09-17",
    "mw": 40
   }

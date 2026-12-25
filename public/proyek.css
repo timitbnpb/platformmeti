@@ -645,3 +645,4 @@ dialog.jm-pj-sheet{height:fit-content;min-height:0}@media (max-width:599px){dial
 .jm-kp-dev{display:flex;align-items:flex-start;gap:8px;min-width:0}
 .jm-kp-dev-logo{flex:none;width:22px;height:22px;object-fit:contain;border-radius:4px;background:var(--card)}
 .jm-kp-dev-nama{min-width:0;overflow-wrap:anywhere;line-height:1.3}
+#pnProyek{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);min-width:0;align-content:start}

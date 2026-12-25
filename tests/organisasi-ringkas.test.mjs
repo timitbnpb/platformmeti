@@ -19,10 +19,12 @@ test('tiap organisasi ada dengan nama, logo, kategori, kepakaran, peran rantai, 
 });
 
 test('halaman topik memuat potongan, bukan berkas utuh', () => {
-  for (const f of [...'ang bio gsj h2 hdr nkl pbm swe sy tpl rg3 jr'.split(' ').map((p) => p + '_umum'), 'topik_halaman', 'pasar_hijau']) {
+  for (const f of [...'ang bio gsj h2 hdr nkl pbm swe sy tpl rg3 jr'.split(' ').map((p) => p + '_umum'), 'topik_halaman']) {
     const s = fs.readFileSync(new URL(`../public/${f}.js`, import.meta.url), 'utf-8');
     assert.ok(s.includes('organisasi_ringkas.json"') && !/["/]organisasi\.json"/.test(s), f);
   }
+  // /pasar-listrik-hijau tidak lagi memuat daftar lembaga sama sekali (tabel komitmen pindah ke /korporat)
+  assert.doesNotMatch(fs.readFileSync(new URL('../public/pasar_hijau.js', import.meta.url), 'utf-8'), /organisasi(_ringkas)?\.json/);
 });
 
 test('tab ringkasan sepuluh modul energi memuat potongan (dulu 238 KB terkompresi per kunjungan)', () => {

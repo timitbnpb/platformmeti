@@ -1,31 +1,40 @@
 /* Bagian data tertaut (aturan pemilik: tiap data baru tertaut dua arah). Dipakai /o/<id>, /p/<id>, /wilayah/<kode>.
    Satu bagian ringkas per sumber, hilang bila kosong. Teks lewat t() (kunci td.*); nilai data lewat esc(); tanpa gaya inline. */
 import { t, angka, ada, tanggal } from "/i18n.js";
-import { esc } from "/inti/umum.js";
+import { esc, saatDekat } from "/inti/umum.js";
 import { exHtml, sumberHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { hlHtml } from "/inti/aksi_ex.js";
 import { muat } from "/publik.js";
 
-const ambil = (n) => muat(n).catch(() => null);
+export const ambil = (n) => muat(n).catch(() => null);
 const urut = (a, f) => a.toSorted((x, y) => f(y) - f(x));
-const slug = (k) => (ada("td.s." + k) ? t("td.s." + k) : String(k || "").replace(/[-_]+/g, " ").replace(/^./, (c) => c.toUpperCase()));
+export const slug = (k) => (ada("td.s." + k) ? t("td.s." + k) : String(k || "").replace(/[-_]+/g, " ").replace(/^./, (c) => c.toUpperCase()));
 const daftarSlug = (a, n = 5) => (a || []).slice(0, n).map((k) => `<span class="jm-pil">${esc(slug(k))}</span>`).join(" ");
-const tgl = (s) => (s ? tanggal(String(s).slice(0, 10)) : "-");
+export const tgl = (s) => (s ? tanggal(String(s).slice(0, 10)) : "-");
 const nama = (iso) => { try { return new Intl.DisplayNames([document.documentElement.lang || "id"], { type: "region" }).of(String(iso).toUpperCase()); } catch { return String(iso || ""); } };
 const bendera = (iso) => (/^[a-z]{2}$/i.test(iso || "") ? `<span class="td-neg"><img class="td-bd" src="/img/bendera/${esc(String(iso).toLowerCase())}.svg" width="20" height="15" alt="" loading="lazy" decoding="async"><span>${esc(nama(iso))}</span></span>` : "-");
-const usd = (v) => (v == null ? "-" : t("td.usd", { n: angka(v, { desimal: v < 10 ? 1 : 0 }) }));
+export const usd = (v) => (v == null ? "-" : t("td.usd", { n: angka(v, { desimal: v < 10 ? 1 : 0 }) }));
 const th = (k, kls = "") => `<th scope="col"${kls ? ` class="${kls}"` : ""}>${esc(t(k))}</th>`;
-const td = (k, isi, kls = "") => `<td data-label="${esc(t(k))}"${kls ? ` class="${kls}"` : ""}>${isi}</td>`;
-const tbl = (kolom, baris) => `<div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap"><thead><tr>${kolom.map(([k, c]) => th(k, c)).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
-const taut = (href, teks) => `<a href="${esc(href)}">${esc(teks)}</a>`;
+export const td = (k, isi, kls = "") => `<td data-label="${esc(t(k))}"${kls ? ` class="${kls}"` : ""}>${isi}</td>`;
+export const tbl = (kolom, baris) => `<div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap"><thead><tr>${kolom.map(([k, c]) => th(k, c)).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
+export const taut = (href, teks) => `<a href="${esc(href)}">${esc(teks)}</a>`;
 
 /* satu bagian exhibit; n = jumlah baris (0 = bagian disembunyikan) */
-function bagian({ id, ik, topik, j, n, hl, isi, tglData, lihat, sub }) {
+export function bagian({ id, ik, topik, j, n, hl, isi, tglData, lihat, sub }) {
   if (!n) return "";
   return exHtml({
     id, ikon: ik, topik: t(topik), judulHtml: hlHtml(j, hl ?? angka(n)), subHtml: sub ? esc(t(sub)) : "",
     aksiHtml: tglData ? sumberHtml(esc(t("pf.sumber_data", { tanggal: tgl(tglData) }))) : "",
     isiHtml: isi, kakiHtml: lihat ? lihatSemuaHtml(lihat[0], t(lihat[1])) : "",
+  });
+}
+
+/* bagian tambahan: modul dan datanya baru diambil saat wadahnya mendekati layar; tanpa isi, wadah dibuang */
+export function pasangLain(el, nama, ...arg) {
+  if (!el) return;
+  saatDekat(el, async () => {
+    const h = await import("/tertaut_lain.js").then((m) => m[nama](...arg)).catch(() => "");
+    if (h) el.outerHTML = h; else el.remove();
   });
 }
 
@@ -335,11 +344,11 @@ export async function bagianWilayah(kode, namaProv) {
 
   const kw = (kaw?.baris || []).filter((b) => String(b.provinsi || "").toLowerCase() === nm);
   out.push(bagian({ id: "kawasan", ik: "kawasan", topik: "td.ey.kawasan", j: "td.j.kawasan", n: kw.length, tglData: kaw?.meta?.diperbarui, lihat: ["/kawasan", "td.lihat.kawasan"],
-    isi: tbl([["td.c.kawasan"], ["td.c.jenis"], ["td.c.sektor"], ["td.c.status"]], kw.slice(0, 20).map((b) => `<tr>${td("td.c.kawasan", esc(b.nama))}${td("td.c.jenis", esc(t(b.jenis === "kek" ? "kw2.jenis.kek" : "kw2.jenis.ki")))}${td("td.c.sektor", esc(b.sektor || "-"))}${td("td.c.status", esc(slug(b.status)))}</tr>`)) }));
+    isi: tbl([["td.c.kawasan"], ["td.c.jenis"], ["td.c.sektor"], ["td.c.status"]], kw.slice(0, 20).map((b) => `<tr>${td("td.c.kawasan", `<a href="/kawasan/${encodeURIComponent(b.id)}">${esc(b.nama)}</a>`)}${td("td.c.jenis", esc(t(b.jenis === "kek" ? "kw2.jenis.kek" : "kw2.jenis.ki")))}${td("td.c.sektor", esc(b.sektor || "-"))}${td("td.c.status", esc(slug(b.status)))}</tr>`)) }));
 
   const si = (sis?.baris || []).filter((b) => (b.provinsi || []).some((x) => String(x.kode) === k));
   out.push(bagian({ id: "sistem", ik: "sistem-listrik", topik: "td.ey.sistem", j: "td.j.sistem", n: si.length, tglData: sis?.dibangun_pada, lihat: ["/sistem", "td.lihat.sistem"],
-    isi: tbl([["td.c.sistem"], ["td.c.kap", "jm-num"], ["td.c.beban", "jm-num"], ["td.c.ebt", "jm-num"]], si.map((b) => `<tr>${td("td.c.sistem", taut("/sistem", b.nama?.[document.documentElement.lang === "id" ? "id" : "en"] || b.nama?.id || b.singkat))}${td("td.c.kap", b.kapasitas_mw?.total != null ? esc(angka(b.kapasitas_mw.total) + " MW") : "-", "jm-num")}${td("td.c.beban", b.beban_puncak_mw?.[0] != null ? esc(angka(b.beban_puncak_mw[0]) + " MW") : "-", "jm-num")}${td("td.c.ebt", b.bauran_ebt_persen != null ? esc(angka(b.bauran_ebt_persen) + "%") : "-", "jm-num")}</tr>`)) }));
+    isi: tbl([["td.c.sistem"], ["td.c.kap", "jm-num"], ["td.c.beban", "jm-num"], ["td.c.ebt", "jm-num"]], si.map((b) => `<tr>${td("td.c.sistem", `<a href="/sistem/${encodeURIComponent(b.id)}">${esc(b.nama?.[document.documentElement.lang === "id" ? "id" : "en"] || b.nama?.id || b.singkat)}</a>`)}${td("td.c.kap", b.kapasitas_mw?.total != null ? esc(angka(b.kapasitas_mw.total) + " MW") : "-", "jm-num")}${td("td.c.beban", b.beban_puncak_mw?.[0] != null ? esc(angka(b.beban_puncak_mw[0]) + " MW") : "-", "jm-num")}${td("td.c.ebt", b.bauran_ebt_persen != null ? esc(angka(b.bauran_ebt_persen) + "%") : "-", "jm-num")}</tr>`)) }));
 
   const pl = urut((plt?.baris || []).filter((b) => String(b.prov_kode ?? b.prov) === k), (b) => b.mw_operasi || 0);
   out.push(bagian({ id: "pltu", ik: "industri", topik: "td.ey.pltu", j: "td.j.w_pltu", n: pl.length, tglData: plt?.dibangun_pada, lihat: ["/transisi-pltu?tab=armada", "td.lihat.pltu_modul"],

@@ -4,7 +4,7 @@
    Malas: data dan gaya baru diminta saat kaki halaman mendekati layar, jadi isi di atasnya tidak bergeser.
    INP: nomor halaman disorot seketika, kartu digambar lewat nanti(). */
 import { t, angka, bahasaData } from "/i18n.js";
-import { esc, ikon, nanti } from "/inti/umum.js";
+import { esc, ikon, nanti, saatDekat } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { SEKTOR_HAL } from "/inti/sektor_hal.js";
 
@@ -80,7 +80,6 @@ function gambar(el, butir) {
 }
 
 /** Jalankan fn saat el mendekati layar (sekali). */
-const saatDekat = (el, fn) => { const o = new IntersectionObserver((a) => { if (a.some((x) => x.isIntersecting)) { o.disconnect(); fn(); } }, { rootMargin: "600px 0px" }); o.observe(el); };
 
 /** Tautan #rsk: isi di atasnya masih tumbuh sesudah halaman terbuka, jadi sasaran dikejar sampai pembaca bergerak sendiri atau 12 detik berlalu. */
 function tahanSasaran(el) {

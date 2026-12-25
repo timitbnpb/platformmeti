@@ -19,6 +19,8 @@
 .ra-dua .ra-sel{flex:1}
 @media (max-width:900px){.ra-dua{grid-template-columns:minmax(0,1fr)}}
 .ra-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.ra-lima{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:var(--gap)}
+.ra-lima a{display:flex;align-items:center;gap:10px;min-height:44px;padding:12px}
 .ra-ik{display:inline-grid;place-items:center;flex:none;width:var(--target);height:var(--target);border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);color:var(--ink2);cursor:pointer}
 .ra-ik:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
 .ra-ik:disabled{color:var(--line-ctl);cursor:default}

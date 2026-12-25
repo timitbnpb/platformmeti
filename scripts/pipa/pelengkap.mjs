@@ -92,6 +92,9 @@ export const RAPIKAN = {
   },
 };
 
+/** "berkas" di pelengkap relatif terhadap public/data; yang berawalan data/ adalah masukan pipa. */
+export const jalurBerkas = (berkas) => path.join(AKAR, berkas.startsWith("data/") ? "" : "public/data", berkas);
+
 /** Tulis balik dengan lekukan yang sama seperti aslinya supaya selisih git kecil. */
 function tulis(jalur, asli, data) {
   const spasi = /^[\[{]\n(\s+)/.exec(asli)?.[1]?.length || 0;
@@ -105,7 +108,7 @@ function utama(cek) {
     per.set(p.berkas, [...(per.get(p.berkas) || []), [f, p]]);
   }
   for (const [berkas, daftar] of per) {
-    const jalur = path.join(AKAR, "public/data", berkas), asli = fs.readFileSync(jalur, "utf8"), data = JSON.parse(asli);
+    const jalur = jalurBerkas(berkas), asli = fs.readFileSync(jalur, "utf8"), data = JSON.parse(asli);
     let n = 0;
     for (const [f, p] of daftar) { const h = pasang(data, p); n += h.terpasang + buangBaris(data, p); if (h.hilang.length) console.warn(`${f}: ${h.hilang.length} id tidak ada di ${berkas}`); }
     if (RAPIKAN[berkas]) n += RAPIKAN[berkas](data);

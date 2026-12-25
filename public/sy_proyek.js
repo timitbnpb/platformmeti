@@ -2,10 +2,11 @@
    Kuota dan realisasi atap = surya_modul.json (baru); PPA, proyek, waduk, aturan = berkas yang sudah ada dibaca runtime. INP: tabel dan grafik menyusul lewat nanti(). */
 import { X, L, t, ex, num, esc, ikon, bukti, buktiSy, kakiSy, luar, chip, tabel, kolomSvg, garisSvg, legendaHtml, tipHtml, kosongTab, daftarCelah, catatan, muat, mwTeks, bulanTeks, namaOrg } from "/sy_umum.js";
 import { nanti } from "/inti/umum.js";
+import { aktif, barisRinci } from "/inti/agregat_proyek.js";
 import { bagianProgram, gambarProgram } from "/sy_program.js";
 
 const A = () => X.sy.atap;
-const stProy = { beroperasi: "ok", konstruksi: "info", rencana: "warn", ditunda: "bad" };
+const stProy = { beroperasi: "ok", konstruksi: "info", izin: "info", rencana: "warn", ditunda: "bad", dibatalkan: "bad" };
 const xBulan = (ym) => { const [y, m] = ym.split("-").map(Number); return y + (m - 0.5) / 12; };
 function gambarAtap(el) {
   const g = el.querySelector("#sur-p-ag"); if (!g) return;
@@ -68,20 +69,20 @@ function tabelCni() {
 }
 /* ---------- utilitas dan terapung ---------- */
 const kapMw = (p) => { const k = p.kapasitas?.[0]; if (k?.nilai == null) return null; const s = (k.satuan || "MW").toLowerCase(); return s.startsWith("kw") ? k.nilai / 1000 : s.startsWith("gw") ? k.nilai * 1000 : k.nilai; };
-const surya = () => (X.proyek?.baris || []).filter((p) => p.teknologi === "surya");
+const surya = () => barisRinci(X.terpadu, X.proyek).filter((p) => p.teknologi === "surya");
 const terapungP = (p) => /terapung|floating/i.test(p.nama);
 function bagianUtilitas() {
   const S = surya(); if (!S.length) return "";
   const per = {}; for (const p of S) { const s = p.status?.[0]?.nilai || "tidak-diketahui"; per[s] = (per[s] || 0) + (kapMw(p) || 0); }
-  const mw = Object.values(per).reduce((a, v) => a + v, 0);
-  return ex({ id: "sur-p-util", ikon: "proyek", topik: t("sur.p.ey.util"), judulHtml: esc(t("sur.p.j.util", { n: num(S.length), g: num(mw / 1000, 1) })), subHtml: esc(t("sur.p.s.util")),
+  const A = S.filter((p) => aktif({ status: p.status?.[0]?.nilai })), mw = A.reduce((a, p) => a + (kapMw(p) || 0), 0); // E-37: ditunda dan dibatalkan tidak dijumlah
+  return ex({ id: "sur-p-util", ikon: "proyek", topik: t("sur.p.ey.util"), judulHtml: esc(t("sur.p.j.util", { n: num(A.length), g: num(mw / 1000, 1) })), subHtml: esc(t("sur.p.s.util")),
     isiHtml: `<div class="rg3-kisi">${Object.entries(per).sort((a, b) => b[1] - a[1]).map(([s, v]) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(t("sur.st." + s))}</span><p class="sur-angka"><b>${esc(num(v, 0))}</b><span>MW</span></p><span class="rg3-ab">${chip("jm-md-st-" + (stProy[s] || "x"), "", num(S.filter((p) => (p.status?.[0]?.nilai || "tidak-diketahui") === s).length) + " " + t("sur.u.proyek"))}</span></div>`).join("")}</div><div id="sur-p-ut"></div><p class="jm-bantu"><a class="rg3-tautan" href="/proyek?tek=surya">${esc(t("sur.p.ke_proyek"))}</a></p>` });
 }
 function tabelUtilitas() {
   const el = document.getElementById("sur-p-ut"); if (!el) return;
   const baris = surya().filter((p) => (kapMw(p) || 0) >= 10 && !terapungP(p));
   tabel(el, { satuan: "sur.u.proyek", per: 8, urutAwal: 3, menurun: true, kolom: [
-    { label: t("sur.c.proyek"), v: (p) => p.nama, f: (p) => `<a class="rg3-tautan" href="/p/${encodeURIComponent(p.id)}"><b>${esc(p.nama)}</b></a>` },
+    { label: t("sur.c.proyek"), v: (p) => p.nama, f: (p) => (p.profil ? `<a class="rg3-tautan" href="/p/${encodeURIComponent(p.id)}"><b>${esc(p.nama)}</b></a>` : `<b>${esc(p.nama)}</b>`) },
     { label: t("sur.c.provinsi"), v: (p) => p.lokasi?.provinsi || "", f: (p) => esc(p.lokasi?.provinsi || "-") },
     { label: t("sur.c.status"), v: (p) => p.status?.[0]?.nilai || "", f: (p) => { const s = p.status?.[0]?.nilai || "tidak-diketahui"; return chip("jm-md-st-" + (stProy[s] || "x"), "", t("sur.st." + s)); } },
     { label: "MW", num: true, v: (p) => kapMw(p) ?? -1, f: (p) => `<b>${esc(num(kapMw(p), 0))}</b>` },
@@ -107,7 +108,7 @@ function tabelTerapung() {
   ], baris: X.terapung.baris });
 }
 export async function mulai(el) {
-  await muat(["atap", "atapHitung", "korporat", "proyek", "terapung", "atlas", "program", "neraca", "org", "regulasi"]);
+  await muat(["atap", "atapHitung", "korporat", "proyek", "terpadu", "terapung", "atlas", "program", "neraca", "org", "regulasi"]);
   el.innerHTML = [bagianAtap(), bagianCni(), bagianUtilitas(), bagianTerapung(), bagianProgram()].join("");
   nanti(() => { gambarAtap(el); tabelCni(); tabelUtilitas(); tabelTerapung(); gambarProgram(el); });
 }

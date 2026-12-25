@@ -72,3 +72,28 @@ test("program: rincian menautkan kajiannya", async ({ page }) => {
   await page.goto("/program/" + p.program[0]);
   await expect(page.locator(`#pg-lain a[href="/kajian-program?p=${p.kajian[0].kode}"]`)).toBeVisible();
 });
+
+test("tautan tetap: tombol alat berlabel, smelter kawasan dimuat saat didekati, lapisan ekosistem berlabel", async ({ page }) => {
+  await page.goto("/surya");
+  await expect(page.locator('a[href^="/alat-3d?kelompok="]')).not.toContainText("tl.");
+  await page.goto("/kawasan/" + baca("hilirisasi.json").baris.find((b) => b.kawasan_id).kawasan_id);
+  await expect(async () => { await page.locator("#k-tenant").scrollIntoViewIfNeeded(); await expect(page.locator("#smelter")).toBeVisible({ timeout: 1500 }); }).toPass({ timeout: 20000 });
+  await page.goto("/meti-wilayah");
+  await expect(page.locator("#kisi .mw-kartu .jm-bantu").first()).toContainText("bukan anggota METI");
+  await page.goto("/ruang-analisis");
+  await expect(page.locator(".ra-lima a")).toHaveCount(5);
+});
+
+test("tautan putaran lelang di ponsel: rincian terlihat, alamat bertahan, nama tampil di /diikuti", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  const p = baca("lelang.json").putaran.find((x) => x.id === "lel_cirata_2019");
+  await page.goto("/lelang?putaran=" + p.id + "#putaran");
+  await expect(page.locator("#pt-rinci h3")).toBeVisible();
+  await expect(page).toHaveURL(new RegExp("putaran=" + p.id));
+  await page.reload();
+  await expect(page.locator("#pt-rinci h3")).toHaveText(p.nama);
+  await page.locator("#pt-rinci [data-ikuti]").click();
+  await expect(page.locator('#pt-rinci [data-ikuti][aria-pressed="true"]')).toBeVisible();
+  await page.goto("/diikuti");
+  await expect(page.getByRole("link", { name: p.nama }).first()).toBeVisible();
+});

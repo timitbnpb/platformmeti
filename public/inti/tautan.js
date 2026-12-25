@@ -204,7 +204,8 @@ const SISI_JEJARING = new Set(["org:proyek", "proyek:provinsi", "proyek:regulasi
 const namaTeknologi = (k) => (ada("pj.tek." + k) ? t("pj.tek." + k) : k);
 export async function grafJejaring() {
   graf ??= bangunGraf().catch(() => { graf = null; return null; });
-  const [g, R] = await Promise.all([graf, fetch("/data/jejaring_riset.json").then((r) => r.json()).catch(() => ({ pakar: [], riset: [] }))]); // tanpa berkas riset, graf lama tetap jalan
+  const ambil = (n) => fetch(`/data/${n}.json`).then((r) => r.json()).catch(() => ({})); // berkas tambahan yang gagal: graf lama tetap jalan
+  const [g, R, tr, pt, kr, ll, tk] = await Promise.all([graf, ambil("jejaring_riset"), ambil("transaksi"), ambil("proyek_terpadu"), ambil("karbon_registri"), ambil("lelang"), ambil("tkdn_produk")]);
   if (!g) return { simpul: [], sisi: [] };
   const { D } = g;
   const pendana = (o) => ["keuangan", "donor"].includes(o.kategori?.kode) || (o.peran_rantai || []).includes("pembiaya");
@@ -216,8 +217,8 @@ export async function grafJejaring() {
   for (const o of D.orang) if (o.organisasi_id) tambah("orang", "orang", o.id, [o.gelar, o.nama].filter(Boolean).join(" "), { info: o.jabatan_terkini });
   for (const k of KODE_PROV) tambah("provinsi", "provinsi", k, namaProvinsiKode(k));
   for (const k of TEKNOLOGI) tambah("teknologi", "teknologi", k, namaTeknologi(k));
-  for (const p of R.pakar) tambah("pakar", "pakar", p.id, p.nama, { info: p.kampus, url: p.url });
-  for (const r of R.riset) tambah("riset", "riset", r.id, r.judul, { info: String(r.tahun), url: r.url });
+  for (const p of R.pakar || []) tambah("pakar", "pakar", p.id, p.nama, { info: p.kampus, url: p.url });
+  for (const r of R.riset || []) tambah("riset", "riset", r.id, r.judul, { info: String(r.tahun), url: r.url });
   const lihat = new Set(), sisi = [];
   for (const [a, m] of g.e) {
     for (const [b, v] of m) {
@@ -231,7 +232,20 @@ export async function grafJejaring() {
     }
   }
   const sambung = (a, b, r) => { if (simpul.has(a) && b && simpul.has(b)) sisi.push({ a, b, r }); };
-  for (const p of R.pakar) { for (const k of p.tek) sambung("pakar:" + p.id, "teknologi:" + k); sambung("pakar:" + p.id, "provinsi:" + p.prov); if (p.org) sambung("pakar:" + p.id, kunci.get("org:" + p.org)); }
-  for (const r of R.riset) { for (const k of r.tek) sambung("riset:" + r.id, "teknologi:" + k); for (const p of r.pakar) sambung("riset:" + r.id, "pakar:" + p); }
+  for (const p of R.pakar || []) { for (const k of p.tek) sambung("pakar:" + p.id, "teknologi:" + k); sambung("pakar:" + p.id, "provinsi:" + p.prov); if (p.org) sambung("pakar:" + p.id, kunci.get("org:" + p.org)); }
+  for (const r of R.riset || []) { for (const k of r.tek) sambung("riset:" + r.id, "teknologi:" + k); for (const p of r.pakar) sambung("riset:" + r.id, "pakar:" + p); }
+  /* sisi tambahan khusus /jejaring: transaksi, pemilik proyek, karbon, lelang, TKDN (tidak masuk panel Terkait) */
+  const ada = new Set(sisi.map((s) => [s.a, s.b].sort().join("|")));
+  const sekali = (a, b, r) => { const u = [a, b].sort().join("|"); if (a !== b && !ada.has(u) && simpul.has(a) && simpul.has(b)) { ada.add(u); sisi.push({ a, b, r }); } };
+  const o = (id) => kunci.get("org:" + id), pr = (id) => "proyek:" + id;
+  for (const x of tr.baris || []) {
+    const pihak = [...new Set((x.pihak || []).map((p) => o(p.org_id)).filter(Boolean))];
+    pihak.forEach((a, i) => { for (const b of pihak.slice(i + 1)) sekali(a, b, "transaksi"); for (const id of x.proyek_id || []) sekali(a, pr(id), "transaksi"); });
+  }
+  for (const x of pt.baris || []) sekali(o(x.pemilik?.org_id), pr(x.id), "pemilik");
+  for (const x of kr.baris || []) sekali(o(x.organisasi_id), "provinsi:" + kodeProvinsi(x.lokasi?.provinsi), "karbon");
+  for (const x of ll.putaran || []) for (const w of [...(x.pemenang || []), ...(x.peserta || [])]) for (const id of x.proyek_id || []) sekali(o(w.org_id), pr(id), "lelang");
+  const TKDN = { modul: "surya", inverter: "surya", baterai: "penyimpanan" };
+  for (const x of tk.baris || []) sekali(o(x.pabrikan_org_id), "teknologi:" + TKDN[x.kategori], "tkdn");
   return { simpul: [...simpul.values()], sisi };
 }

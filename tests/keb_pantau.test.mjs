@@ -19,17 +19,17 @@ test("tiap set dari data nyata: baris pemerintah saja, terbaru dulu, bertanggal 
     assert.match(h.periksa, /^\d{4}-\d{2}-\d{2}/, k);
   }
   assert.ok(SET.regulasi.olah(J("regulasi.json")).baris.length > 400);
-  const t = SET.tender.olah(J("tender.json"));
-  assert.equal(t.baris.length + t.keluar, J("tender.json").baris.length);
+  const t = SET.lelang.olah(J("lelang.json"));
+  assert.equal(t.baris.length + t.keluar, J("lelang.json").putaran.reduce((n, p) => n + p.riwayat.length, 0));
 });
 
 test("tab: kelompok tanpa baris pemerintah tidak dirender, muncul lagi bila datanya ada, gagal muat tetap tampil", () => {
   const data = Object.fromEntries(Object.entries(SET).map(([k, s]) => [k, J(s.berkas)]));
-  assert.deepEqual(kelompok(data).kosong, ["tender", "lelang"]);
+  assert.deepEqual(kelompok(data).kosong, ["lelang"]);
   assert.deepEqual(kelompok(data).isi, ["regulasi", "amdal", "dpr", "esdm"]);
-  const tender = { ...data.tender, baris: [...data.tender.baris, { id: "x", judul: "x", sumber_url: "https://lpse.esdm.go.id/x" }] };
-  assert.ok(kelompok({ ...data, tender }).isi.includes("tender"));
-  assert.ok(kelompok({ ...data, tender: null }).isi.includes("tender"));
+  const lelang = { ...data.lelang, sumber: [...data.lelang.sumber, { id: "s-x", url: "https://lpse.esdm.go.id/x" }], putaran: [...data.lelang.putaran, { id: "x", nama: "x", penyelenggara: {}, riwayat: [{ tanggal: "2026-01-01", sumber_id: "s-x" }] }] };
+  assert.ok(kelompok({ ...data, lelang }).isi.includes("lelang"));
+  assert.ok(kelompok({ ...data, lelang: null }).isi.includes("lelang"));
   for (const l of ["id", "en"]) assert.match(J("teks_kebijakan.json")[l]["pn.tanpa"], /\{daftar\}/);
 });
 

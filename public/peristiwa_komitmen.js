@@ -1,5 +1,5 @@
 /* Peristiwa EBT (/data/peristiwa_ebt.json, siaran pers ESDM) dan komitmen iklim perusahaan (/data/komitmen_iklim.json, SBTi + RE100).
-   Dipakai: p.js (peristiwa per proyek), proyek.js (kartu popup), transisi.js (linimasa), o_ringkas.js (lencana), pasar_hijau.js (tabel komitmen).
+   Dipakai: p.js (peristiwa per proyek), proyek.js (kartu popup), transisi.js (linimasa), o_ringkas.js (lencana), pasar_hijau.js (jumlah komitmen).
    Semua baris peristiwa berstatus perlu tinjau (ekstraksi heuristik); kapasitas sengaja tidak ditampilkan (bisa berupa angka nasional, bukan kapasitas proyek). */
 import { t, tanggal, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
@@ -71,16 +71,6 @@ export async function pasangLinimasa(host) {
 const STATUS = { "Commitment to Set Targets": "berkomitmen", "Validated Targets": "tervalidasi", "Commitment Removed": "dicabut" };
 export const statusKm = (b) => (b.registri === "RE100" ? "anggota" : STATUS[b.status_jangka_pendek] || "lain");
 export const tahunKm = (b) => (b.registri === "RE100" ? b.tahun_target_100persen : b.tahun_sasaran_jangka_pendek ?? b.tahun_net_zero) ?? null;
-export const slugSek = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 40);
-export const sektorKm = (s) => { const k = "km.sek." + slugSek(s); const v = t(k); return v === k ? s : v; };
-export const pilStatusKm = (b) => { const s = statusKm(b), kls = s === "tervalidasi" || s === "anggota" ? "jm-pil-ok" : s === "dicabut" ? "jm-pil-bad" : ""; return `<span class="jm-pil ${kls}">${esc(t("km.st." + s))}</span>`; };
-
-/* cocokkan nama komitmen ke organisasi (nama baku) -> id /o */
-export function cocokOrg(nama, orgBaris) {
-  const n = NORM(nama); if (!n) return null;
-  return orgBaris.find((o) => NORM(o.nama) === n) || null;
-}
-
 /* lencana di profil organisasi /o: tampil bila nama baku cocok */
 export async function lencanaOrg(nama) {
   const d = await muatKomitmen(); if (!d) return "";
@@ -90,7 +80,7 @@ export async function lencanaOrg(nama) {
   for (const [reg, ik, kunci] of [["SBTi", "perisai", "km.lencana.sbti"], ["RE100", "tek-listrik", "km.lencana.re100"]]) {
     const b = cocok.find((x) => x.registri === reg); if (!b) continue;
     const info = reg === "SBTi" ? t("km.st." + statusKm(b)) + (tahunKm(b) ? `, ${tahunKm(b)}` : "") : t("km.re100_tip", { th: tahunKm(b) ?? "-" });
-    out.push(`<a class="km-lencana km-${reg.toLowerCase()}" href="/pasar-listrik-hijau#komitmen" title="${esc(info)}">${ikon(ik, 14)}<span>${esc(t(kunci))}</span></a>`);
+    out.push(`<a class="km-lencana km-${reg.toLowerCase()}" href="/korporat#tabel" title="${esc(info)}">${ikon(ik, 14)}<span>${esc(t(kunci))}</span></a>`);
   }
   return out.join("");
 }

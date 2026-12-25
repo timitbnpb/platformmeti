@@ -3,7 +3,7 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, bahasa, tanggal } from "/i18n.js";
 import { dumbbell } from "/grafik.js";
-import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
+import { esc, ikon, hantuHtml, nanti, saatDekat } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import "/inti/tautan_org.js";
@@ -107,6 +107,9 @@ function profil(r) {
   $("k-listrik").innerHTML = seksi({ id: "listrik", ik: "petir", topik: t("kw2.listrik.topik"), judul: t("kw2.listrik.judul"), sub: t("kw2.listrik.sub"), turunan: false,
     isi: `<div class="sp-grid2">${blok(t("kw2.listrik.kini"), r.listrik_kini && L(r.listrik_kini, bahasa()))}${blok(t("kw2.listrik.rencana"), r.rencana_ebt && L(r.rencana_ebt, bahasa()))}${blok(t("kw2.listrik.kebutuhan"), r.kebutuhan_ket && L(r.kebutuhan_ket, bahasa()))}</div>${r.diriset ? "" : catatan(t("kw2.catatan_belum"))}` });
   $("k-tenant").innerHTML = seksi({ id: "tenant", ik: "orang", topik: t("kw2.tenant.topik"), judul: t("kw2.tenant.judul", { n: num(r.tenant.length) }), sub: t("kw2.tenant.sub"), turunan: false, isi: r.tenant.length ? `<ul class="kw-daftar">${r.tenant.map((x) => `<li>${ikon("gedung", 16)}<span>${esc(x)}</span></li>`).join("")}</ul>` : `<p class="jm-bantu">${esc(t("kw2.belum_ada"))}</p>` });
+  $("k-tenant").insertAdjacentHTML("beforeend", '<div class="jm-hantu"></div>');
+  const wadah = $("k-tenant").lastElementChild; /* smelter penyewa: modul dan data baru diambil saat mendekati layar */
+  saatDekat(wadah, () => import("/tertaut_lain.js").then((m) => m.bagianKawasanLain(r.id)).catch(() => "").then((h) => { if (h) wadah.outerHTML = h; else wadah.remove(); }));
   $("k-captive").innerHTML = cap ? seksi({ id: "captive", ik: "petir", topik: t("kw2.cap.topik"), judul: t("kw2.capp.judul", { ops: num(cap.mw_operasi), kons: num(cap.mw_konstruksi) }), sub: t("kw2.capp.sub"), turunan: false, isi: `${tabCap}${catatan(t("kw2.capp.catatan", { p: cap.pct_batubara == null ? "-" : num(cap.pct_batubara, 0) }))}` }) : "";
   $("k-permintaan").innerHTML = r.permintaan_baru.length ? seksi({ id: "permintaan", ik: "petir", topik: t("kw2.pb.topik"), judul: t("kw2.pb.judul", { n: num(r.permintaan_baru.length) }), sub: t("kw2.pb.sub"), turunan: false,
     isi: `<ul class="kw-daftar">${r.permintaan_baru.map((x) => `<li>${ikon("petir", 16)}<span>${esc(x.nama)} <small>${x.ragu ? esc(t("kw2.pb.ragu")) : esc(t("kw2.pb.mva", { v: num(x.mva_akhir) }))}, ${esc(x.halaman)}</small></span></li>`).join("")}</ul>${catatan(t("kw2.pb.catatan"))}` }) : "";

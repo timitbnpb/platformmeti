@@ -16,7 +16,7 @@ const json = async (u) => { const r = await fetch(u, { credentials: "same-origin
 let data = null, denah = null, adegan = null, terpilih = [];
 
 /* ---------- katalog ---------- */
-const saring = { q: "", kelompok: "", pembangkit: "" };
+const saring = { q: "", kelompok: new URLSearchParams(location.search).get("kelompok") || "", pembangkit: "" };
 
 const kartuHtml = (a, i) => `<li><a class="jm-petak alat-butir" href="/alat-3d/${esc(a.id)}">${gambarHtml(a.id, "alat-butir-gbr", "", i < 4 ? "" : "lazy")}<h2>${esc(tx(a.nama))}</h2><p>${esc(tx(a.ringkas))}</p><span class="jm-pil">${esc(t("alat3d.kel." + a.kelompok))}</span></a></li>`;
 

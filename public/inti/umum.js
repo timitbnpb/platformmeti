@@ -15,6 +15,9 @@ export function nanti(fn) {
   setTimeout(jalan, 120);
 }
 
+/** fn() sekali saat el mendekati layar (600 px). */
+export const saatDekat = (el, fn) => { const o = new IntersectionObserver((a) => { if (a.some((x) => x.isIntersecting)) { o.disconnect(); fn(); } }, { rootMargin: "600px 0px" }); o.observe(el); };
+
 /** Debounce ketik 120 ms (DS §6.0). */
 export function debounce(fn, ms = 120) {
   let h;

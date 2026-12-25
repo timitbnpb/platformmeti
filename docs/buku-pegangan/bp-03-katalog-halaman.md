@@ -279,8 +279,8 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: pilih provinsi (`?prov=XX` atau `/wilayah/<kode>`), saring, ikuti, ajukan koreksi, cetak poster/paket
 - Terkait: `/atlas`, `/pemda`, `/meti-wilayah`, `/kinerja`
-- Berkas: `public/wilayah.html`, `public/wilayah.js`, `public/wilayah_profil.js`, `public/wilayah_kab.js`, `public/wilayah_rapor.js`
-- Uji: `tests/wilayah-alamat.test.mjs`, `tests/wilayah-profil_grafik.test.mjs`, `tests/kurs-satu-sumber.test.mjs`
+- Berkas: `public/wilayah.html`, `public/wilayah.js`, `public/wilayah_profil.js`, `public/wilayah_kab.js`, `public/wilayah_rapor.js`, `public/tertaut.js`, `public/tertaut_lain.js` (blok tautan di `/wilayah/<kode>`, `/o/<id>`, `/p/<id>`, dan `/kawasan/<id>`; datanya dimuat saat blok mendekati layar)
+- Uji: `tests/wilayah-alamat.test.mjs`, `tests/wilayah-profil_grafik.test.mjs`, `tests/kurs-satu-sumber.test.mjs`, `tests/tertaut-lain.test.mjs`
 
 ### `/atlas` Atlas wilayah
 
@@ -1028,7 +1028,7 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 
 - Pertanyaan: Seperti apa bentuk dan cara kerja alat pembangkit?
 - Isi dan tab: Katalog; `/alat-3d/<id>` model 3D, bagian, ukuran, harga, standar; `/alat-3d/denah/<id>` denah
-- Data: `alat.json`, `alat/<id>.json`, `alat_denah.json`
+- Data: `alat.json`, `alat/<id>.json`, `alat_denah.json`; `pembuat_org` di `alat.json` ditulis `scripts/pipa/alat_pembuat.mjs`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; id tak dikenal 404
 - Aksi: putar 3D (three.js diambil saat tombol ditekan), buka denah
 - Terkait: `/alat`, `/surya`
@@ -1255,7 +1255,7 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: ajukan pembentukan, unggah berkas, ikuti
 - Terkait: `/meti-wilayah/<kode>/kelola`, `/wilayah`
-- Berkas: `public/meti-wilayah.html`, `public/meti-wilayah.js`, `public/meti-wilayah_profil.js`, `public/meti-wilayah_papan.js`
+- Berkas: `public/meti-wilayah.html`, `public/meti-wilayah.js`, `public/meti-wilayah_profil.js`, `public/meti-wilayah_papan.js`; lapisan ekosistem per provinsi (`provinsi[].eko` di `meti-wilayah.json`) ditulis `scripts/pipa/meti_ekosistem.mjs`, dijalankan ulang tiap `organisasi.json` atau `kerja_vokasi.json` berubah
 - Uji: `tests/meti-wilayah.test.mjs`, `tests/meti-wilayah-orang.test.mjs`, `tests/mw_proyek.test.mjs`, `tests/hak-objek.test.mjs`
 
 ## Akun

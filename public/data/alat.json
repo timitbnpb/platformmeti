@@ -14,7 +14,14 @@
    "ringkas": {
     "id": "Lempengan kaca berisi sel silikon yang mengubah cahaya matahari menjadi listrik arus searah.",
     "en": "A glass panel of silicon cells that turns sunlight into direct current electricity."
-   }
+   },
+   "pembuat_org": [
+    "en_5812c37694",
+    "en_15a69db346",
+    "en_2684d348da",
+    "en_b4a91c2432",
+    "en_2adae77ad6"
+   ]
   },
   {
    "id": "inverter-string",
@@ -29,7 +36,14 @@
    "ringkas": {
     "id": "Kotak elektronik yang mengubah listrik arus searah dari deretan modul surya menjadi listrik arus bolak-balik.",
     "en": "An electronic unit that turns the direct current from strings of solar modules into alternating current."
-   }
+   },
+   "pembuat_org": [
+    "en_e7d96993c7",
+    "en_25e3aa9b9d",
+    "en_ee9533b44d",
+    "en_2f459b31a8",
+    "en_c7ea880cc6"
+   ]
   },
   {
    "id": "turbin-angin",
@@ -44,7 +58,12 @@
    "ringkas": {
     "id": "Menara dengan tiga bilah yang diputar angin untuk menggerakkan generator.",
     "en": "A tower with three blades that the wind turns to drive a generator."
-   }
+   },
+   "pembuat_org": [
+    "en_9013c0f215",
+    "en_26327x1969",
+    "en_489bd14e4e"
+   ]
   },
   {
    "id": "turbin-francis",
@@ -59,7 +78,12 @@
    "ringkas": {
     "id": "Roda bersudu di dalam rumah berbentuk siput yang diputar air bertekanan untuk menggerakkan generator.",
     "en": "A bladed wheel inside a snail-shaped casing, turned by pressurised water to drive a generator."
-   }
+   },
+   "pembuat_org": [
+    "en_a3c5388685",
+    "en_eb48793c13",
+    "en_8a7adde233"
+   ]
   },
   {
    "id": "kepala-sumur-panas-bumi",
@@ -74,7 +98,10 @@
    "ringkas": {
     "id": "Susunan katup dan sambungan di mulut sumur untuk membuka, mengatur, dan menutup aliran uap dari dalam bumi.",
     "en": "A stack of valves and fittings at the top of a well that opens, throttles and shuts the steam coming from underground."
-   }
+   },
+   "pembuat_org": [
+    "en_ab0a9744bd"
+   ]
   },
   {
    "id": "digester-biogas",
@@ -89,7 +116,11 @@
    "ringkas": {
     "id": "Tangki tertutup tempat bakteri mengurai kotoran ternak atau sisa makanan menjadi gas yang bisa dibakar.",
     "en": "A sealed tank where bacteria break down manure or food waste into a gas that burns."
-   }
+   },
+   "pembuat_org": [
+    "en_2515eb345c",
+    "en_40ff04513d"
+   ]
   },
   {
    "id": "trafo-distribusi",
@@ -106,7 +137,10 @@
    "ringkas": {
     "id": "Alat di tiang atau di gardu kecil yang menurunkan listrik 20.000 volt menjadi 400 volt untuk rumah dan usaha.",
     "en": "A unit on a pole or in a small substation that steps 20,000 volts down to 400 volts for homes and businesses."
-   }
+   },
+   "pembuat_org": [
+    "en_e52b2c7f68"
+   ]
   },
   {
    "id": "wadah-bess",
@@ -123,7 +157,11 @@
    "ringkas": {
     "id": "Peti kemas berisi baterai yang menyimpan listrik untuk dipakai lagi nanti.",
     "en": "A container of batteries that stores electricity for later."
-   }
+   },
+   "pembuat_org": [
+    "en_e7d96993c7",
+    "en_0bd63971c5"
+   ]
   },
   {
    "id": "elektroliser-pem",
@@ -140,7 +178,11 @@
    "ringkas": {
     "id": "Mesin yang memakai listrik untuk memecah air menjadi hidrogen dan oksigen.",
     "en": "A machine that uses electricity to split water into hydrogen and oxygen."
-   }
+   },
+   "pembuat_org": [
+    "en_658261fe08",
+    "en_a87d146e17"
+   ]
   },
   {
    "id": "trafo-daya",
@@ -158,7 +200,10 @@
    "ringkas": {
     "id": "Trafo besar di pembangkit dan gardu induk untuk menaikkan atau menurunkan tegangan tinggi.",
     "en": "A large transformer in plants and substations that steps high voltage up or down."
-   }
+   },
+   "pembuat_org": [
+    "en_e52b2c7f68"
+   ]
   },
   {
    "id": "panel-tegangan-menengah",
@@ -175,7 +220,10 @@
    "ringkas": {
     "id": "Deretan lemari berisi sakelar dan pengaman untuk listrik 20.000 volt.",
     "en": "A row of cubicles with switches and protection for 20,000 volts."
-   }
+   },
+   "pembuat_org": [
+    "en_eab75dcb58"
+   ]
   },
   {
    "id": "genset",
@@ -191,7 +239,10 @@
    "ringkas": {
     "id": "Mesin bakar yang memutar generator untuk cadangan atau daerah tanpa jaringan.",
     "en": "An engine driven generator for backup or places without a grid."
-   }
+   },
+   "pembuat_org": [
+    "en_46452x4745"
+   ]
   },
   {
    "id": "turbin-pelton",
@@ -206,7 +257,10 @@
    "ringkas": {
     "id": "Roda bermangkuk yang dipukul pancaran air berkecepatan tinggi.",
     "en": "A wheel of cups struck by high speed water jets."
-   }
+   },
+   "pembuat_org": [
+    "en_eb48793c13"
+   ]
   },
   {
    "id": "turbin-kaplan",
@@ -221,7 +275,11 @@
    "ringkas": {
     "id": "Baling-baling air dengan bilah yang bisa diputar, untuk sungai berdebit besar.",
     "en": "A water propeller with adjustable blades for high flow rivers."
-   }
+   },
+   "pembuat_org": [
+    "en_eb48793c13",
+    "en_a3c5388685"
+   ]
   },
   {
    "id": "turbin-arus-silang",
@@ -251,7 +309,10 @@
    "ringkas": {
     "id": "Inverter kelas megawatt yang melayani banyak deretan modul sekaligus.",
     "en": "A megawatt class inverter serving many strings at once."
-   }
+   },
+   "pembuat_org": [
+    "en_e7d96993c7"
+   ]
   },
   {
    "id": "rak-baterai-lfp",
@@ -268,7 +329,10 @@
    "ringkas": {
     "id": "Susunan modul baterai besi fosfat dengan pengubah daya dua arah.",
     "en": "Stacked iron phosphate battery modules with a two way power converter."
-   }
+   },
+   "pembuat_org": [
+    "en_e7d96993c7"
+   ]
   },
   {
    "id": "turbin-angin-lepas-pantai",
@@ -283,7 +347,12 @@
    "ringkas": {
     "id": "Turbin angin di laut yang berdiri di atas satu tiang pancang besar.",
     "en": "A wind turbine at sea standing on a single large pile."
-   }
+   },
+   "pembuat_org": [
+    "en_9013c0f215",
+    "en_99265x2651",
+    "en_e955bf0d90"
+   ]
   },
   {
    "id": "pemisah-uap",
@@ -313,7 +382,10 @@
    "ringkas": {
     "id": "Pembangkit yang memanfaatkan air panas bumi bersuhu sedang lewat fluida kedua.",
     "en": "A generator that uses moderate temperature brine through a second fluid."
-   }
+   },
+   "pembuat_org": [
+    "en_35453c105a"
+   ]
   },
   {
    "id": "gasifier-biomassa",
@@ -343,7 +415,10 @@
    "ringkas": {
     "id": "Stasiun yang mengisi mobil listrik dengan arus searah berdaya besar.",
     "en": "A station that charges electric cars with high power direct current."
-   }
+   },
+   "pembuat_org": [
+    "en_c64d3fcde2"
+   ]
   }
  ]
 }

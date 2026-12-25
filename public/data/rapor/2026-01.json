@@ -10,7 +10,7 @@
   "proyek_cod": null,
   "regulasi": 3,
   "berita": 0,
-  "tender": 0
+  "tender": 2
  },
  "alasan": {
   "mw_baru": "COD proyek di data hanya per tahun, tidak per bulan; lihat rapor tahunan."
@@ -26,8 +26,8 @@
    7
   ],
   "tender": [
-   0,
-   0
+   2,
+   1
   ],
   "mw_baru": null
  },
@@ -53,7 +53,22 @@
   }
  ],
  "berita": [],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_tdw_wkp_telaga_ranau",
+   "judul": "Lelang WKP panas bumi Telaga Ranu",
+   "tahap": "pemenang",
+   "tanggal": "2026-01-08",
+   "mw": 40
+  },
+  {
+   "id": "lel_tdw_pspe_cubudak_panti",
+   "judul": "Lelang PSPE panas bumi Cubadak Panti",
+   "tahap": "pemenang",
+   "tanggal": "2026-01",
+   "mw": 40
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,

@@ -79,11 +79,10 @@ function semuaPeristiwa(D) {
   const proyek = (D.proyek?.baris || []).filter((b) => amanUrl(b.sumber_url)).filter((b) => { const k = `${b.proyek_id}|${b.peristiwa}|${b.tanggal}`; return !sekali.has(k) && sekali.add(k); }).map((b) => butir(b.tanggal, b.judul, b.sumber_url, b.media));
   const sumberLelang = new Map((D.lelang?.sumber || []).map((s) => [s.id, s]));
   const lelang = (D.lelang?.putaran || []).flatMap((p) => (p.riwayat || []).map((r) => { const s = sumberLelang.get(r.sumber_id) || {}; return butir(r.tanggal, `${p.nama}: ${r.catatan || r.tahap}`, s.url, s.penerbit || s.judul); }));
-  const tender = (D.tender?.baris || []).map((t) => butir(t.tanggal, t.judul, t.sumber_url, t.instansi));
   return {
     bauran: siaran("bauran"),
     kapasitas: [...siaran("kapasitas"), ...proyek],
-    pengadaan: [...lelang, ...tender],
+    pengadaan: lelang,
     regulasi: (D.regulasi?.baris || []).map((r) => butir(r.tanggal_ditetapkan, r.judul, r.url_sumber, r.instansi_penerbit)),
     pendanaan: (D.dana?.baris || []).map((x) => butir(x.tanggal_mulai, `${x.pemberi}: ${x.nama}`, x.sumber_url, "IATI")),
     emisi: siaran("emisi"),
@@ -94,7 +93,7 @@ const dalam = (daftar, r, beku) => daftar.filter((x) => tglSah(x.tanggal) && x.t
 
 /* ---------- enam bidang ---------- */
 const UKURAN = { bauran: ["persen", 1], kapasitas: ["mw", 0], emisi: ["mt_co2e", 1] };
-const HITUNGAN = { pengadaan: ["tahap", ["lelang", "tender"]], regulasi: ["aturan", ["regulasi"]] };
+const HITUNGAN = { pengadaan: ["tahap", ["lelang"]], regulasi: ["aturan", ["regulasi"]] };
 
 export function triwulan(periode, D, dibekukan) {
   const r = rentang(periode), lalu = triwulanSebelum(periode), rl = rentang(lalu), acara = semuaPeristiwa(D);
@@ -115,7 +114,7 @@ export function triwulan(periode, D, dibekukan) {
       const n = kini.length, nl = dalam(semua, rl, dibekukan).length;
       /* triwulan yang belum selesai: hitungannya belum final, jadi tidak ada angka (layar "-"), bukan nol */
       if (r.akhir > dibangun) { b.alasan = "triwulan_berjalan"; return b; }
-      b.angka = { nilai: n, satuan, label: periode, sumber: { judul: null, url: kode === "regulasi" ? "/regulasi" : "/proyek#tender", tanggal: dibangun } };
+      b.angka = { nilai: n, satuan, label: periode, sumber: { judul: null, url: kode === "regulasi" ? "/regulasi" : "/lelang#putaran", tanggal: dibangun } };
       if (!awal || awal > rl.mulai) b.alasan = "tak_sebanding";
       else { b.arah = arahHitungan(n, nl); b.banding = { sebelum: nl, label_sebelum: lalu, sekarang: n, label_sekarang: periode }; }
     } else {

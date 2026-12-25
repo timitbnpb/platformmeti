@@ -25,6 +25,7 @@ const ASSETS = { fetch: async (req) => {
     { id: "pj_macet1", nama: "Proyek Macet Satu", kelas: "tinggi", naik: true }, { id: "pj_macet2", nama: "Proyek Macet Dua", kelas: "waspada", naik: true },
     { id: "pj_macet3", nama: "Proyek Naik Tidak", kelas: "waspada", naik: false }, { id: "pj_macet4", nama: "Proyek Macet Empat", kelas: "kritis", naik: true }] }));
   if (n === "/data/topik/surya.json") return new Response(JSON.stringify({ id: "surya", diperbarui: iso(2).slice(0, 10), judul: { id: "Surya" } }));
+  if (n === "/data/lelang.json") return new Response(JSON.stringify({ putaran: [{ id: "lel_tdw_uji", nama: "Lelang Uji", tahap: "pemenang", tanggal: iso(1).slice(0, 10) }, { id: "lel_tdw_lama", nama: "Lelang Lama", tahap: "pengumuman", tanggal: "2020-01-01" }] }));
   return baris ? new Response(JSON.stringify({ baris })) : new Response("x", { status: 404 });
 } };
 async function masuk(nama, peran = "anggota") {
@@ -152,4 +153,11 @@ test("macet: lewat rute GET /api/ikuti/ringkasan butir muncul bagi pengikut dan 
   const a = await minta("/api/ikuti/ringkasan", { nama: "mc_cici" }), b = await minta("/api/ikuti/ringkasan", { nama: "ani" });
   assert.ok(a.j.item.some((x) => x.tipe === "macet" && x.ref === "pj_macet1"));
   assert.ok(!b.j.item.some((x) => x.tipe === "macet"));
+});
+
+test("tender yang diikuti dibaca dari lelang.json: ref lama tdw_ tetap cocok, peristiwa lama tidak ikut", async () => {
+  await masuk("uji_tender");
+  for (const ref of ["tdw_uji", "tdw_lama"]) assert.equal((await minta("/api/ikuti", { metode: "POST", nama: "uji_tender", json: { jenis: "tender", ref } })).status, 201);
+  const r = await minta("/api/ikuti/ringkasan", { nama: "uji_tender" });
+  assert.deepEqual(r.j.item.filter((x) => x.tipe === "tender").map((x) => [x.ref, x.judul]), [["tdw_uji", "Lelang Uji"]]);
 });
