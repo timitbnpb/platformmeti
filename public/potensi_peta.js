@@ -18,8 +18,9 @@ const nilaiTeks = (l, k) => (l.nilai[k] == null ? t("ptn.tanpa") : `${nf(l.nilai
 
 /** Batas lima kelas dari nilai yang ada; mengembalikan fungsi kelas(v) dan rentang tiap kelas untuk legenda. */
 export function kuintil(nilai) {
-  const a = nilai.filter((v) => v != null).sort((x, y) => x - y), n = Math.min(5, new Set(a).size);
-  const batas = Array.from({ length: n }, (_, i) => a[Math.min(a.length - 1, Math.floor(((i + 1) * a.length) / n) - 1)]);
+  const a = nilai.filter((v) => v != null).sort((x, y) => x - y), m = Math.min(5, new Set(a).size);
+  /* banyak nilai sama (mis. 0) membuat batas kembar: digabung, supaya legenda tidak memuat kelas ganda */
+  const batas = [...new Set(Array.from({ length: m }, (_, i) => a[Math.min(a.length - 1, Math.floor(((i + 1) * a.length) / m) - 1)]))], n = batas.length;
   const kelas = (v) => (v == null || !n ? null : Math.round((batas.findIndex((b) => v <= b) * 4) / Math.max(1, n - 1)));
   return { kelas, rentang: batas.map((b, i) => [i ? batas[i - 1] : a[0], b, Math.round((i * 4) / Math.max(1, n - 1))]) };
 }

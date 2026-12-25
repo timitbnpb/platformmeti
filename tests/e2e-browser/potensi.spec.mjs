@@ -14,11 +14,27 @@ const baca = (f) => JSON.parse(readFileSync(join(DATA, f), "utf8"));
 const kue = SANDI ? JSON.parse(readFileSync(BERKAS_KUE, "utf8")) : {};
 test.beforeEach(async ({ page }) => { await page.context().addCookies(kue.anggota); });
 
+test("potensi: neraca menjawab dengan rentang, peta provinsi, dan 12 garap dulu", async ({ page }) => {
+  test.skip(!ada("neraca.json"), "neraca belum dibangun");
+  const n = baca("neraca.json"), galat = [];
+  page.on("pageerror", (e) => galat.push(e.message));
+  await page.goto("/potensi");
+  await expect(page.locator("#ptn-nr .ptn-ringkas").first()).toContainText("antara 15.995 dan 33.175 MW");
+  await expect(page.locator("#ptnNrGf svg.jm-gf")).toBeVisible();
+  await expect(page.locator("#ptnNrSisa svg.jm-gf")).toBeVisible();
+  await expect(page.locator("#ptnNrPeta .inf-pv")).toHaveCount(38);
+  await expect(page.locator("#ptn-nr-prio .kjp-mengapa li")).toHaveCount(n.prioritas.garap_dulu.length);
+  await expect(page.locator("#ptn-nr-biaya details.kjp-lipat")).toHaveCount(n.nasional.length);
+  if (process.env.E2E_FOTO) await page.screenshot({ path: process.env.E2E_FOTO + "/ptn-neraca.png", fullPage: true });
+  expect(galat).toEqual([]);
+});
+
 test("potensi: papan dunia, rincian sumber daya berganti, anggapan bisa disaring", async ({ page }) => {
   test.skip(!ada("dunia.json"), "data potensi belum dibangun");
   const d = baca("dunia.json"), klaim = d.sumber_daya.flatMap((s) => s.klaim);
   await page.goto("/potensi");
-  await expect(page.locator("#ptnTab [role=tab]")).toHaveCount(5);
+  await expect(page.locator("#ptnTab [role=tab]")).toHaveCount(6);
+  await page.click("#tab-dunia");
   await expect(page.locator("#ptn-papan tbody tr")).toHaveCount(d.sumber_daya.length);
   await expect(page.locator("#ptnGfNegara svg.jm-gf")).toBeVisible();
   await page.click(`[data-sd="${d.sumber_daya[1].id}"]`);

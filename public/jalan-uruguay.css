@@ -121,3 +121,6 @@
 
 @media (min-width:1000px){.jru-pembuka{grid-template-columns:minmax(0,3fr) minmax(340px,2fr)}.jru-lanskap{border-right:1px solid var(--line)}.jru-neraca{grid-template-columns:minmax(0,3fr) minmax(240px,1fr)}.jru-investasi{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:639px){.jru-dua{padding:16px}.jru-dua-kol{gap:12px}.jru-kunci li{grid-template-columns:minmax(0,1fr)}.jru-kunci li>:not(.pnr-no){grid-column:1}.jru-kunci .pnr-no{grid-row:auto}}
+.jru-jawab{margin:0 0 12px;max-width:80ch}
+#jru-negara .jm-gulir,#jru-negara .kjp-lipat-deret{margin-top:12px}
+#ngUru[open]{display:block}

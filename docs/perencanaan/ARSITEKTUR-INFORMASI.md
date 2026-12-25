@@ -263,7 +263,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Kebijakan | Target dan program | `/target` | Target dan realisasi | ya | tidak |
 | Kebijakan | Target dan program | `/program` | Program nasional | ya | tidak |
 | Kebijakan | Target dan program | `/kajian-program` | Kajian program | ya | tidak |
-| Kebijakan | Target dan program | `/jalan-uruguay` | Belajar dari Uruguay | ya | tidak |
+| Kebijakan | Target dan program | `/jalan-uruguay` | Pelajaran negara | ya | tidak |
 | Kebijakan | Isu dan politik | `/isu` | Isu | ya | tidak |
 | Kebijakan | Isu dan politik | `/dpr-energi` | DPR dan energi | ya | tidak |
 | Kebijakan | Isu dan politik | `/sikap` | Sikap METI | ya | tidak |

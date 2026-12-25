@@ -340,13 +340,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/potensi` Potensi Indonesia
 
 - Pertanyaan: Di mana posisi Indonesia di dunia dan apa yang menghambat potensinya dipakai?
-- Isi dan tab: Posisi di dunia, Banding negara, Peta potensi, Masalah dan peluang, Siapa harus apa
-- Data: `potensi/dunia.json`, `potensi/banding.json`, `potensi/lapisan.json`, `potensi/provinsi.json`
+- Isi dan tab: Neraca potensi (terpasang, konstruksi, izin, rencana, sisa sebagai rentang, peta provinsi, 12 garap dulu), Posisi di dunia, Banding negara, Peta potensi, Masalah dan peluang, Siapa harus apa
+- Data: `potensi/dunia.json`, `potensi/banding.json`, `potensi/lapisan.json`, `potensi/provinsi.json`, `potensi/neraca.json`, `potensi/neraca_provinsi.json` (`scripts/pipa/neraca.mjs` dari `data/potensi_neraca/`)
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: ganti tab, pilih lapisan peta dan negara pembanding
 - Terkait: `/peta`, `/radar`, `/banding`
-- Berkas: `public/potensi.html`, `public/potensi.js`, `public/potensi_dunia.js`, `public/potensi_banding.js`, `public/potensi_peta.js`
-- Uji: `tests/potensi_layar.test.mjs`
+- Berkas: `public/potensi.html`, `public/potensi.js`, `public/potensi_dunia.js`, `public/potensi_banding.js`, `public/potensi_peta.js`, `public/potensi_neraca.js`
+- Uji: `tests/potensi_layar.test.mjs`, `tests/neraca_negara.test.mjs`
 
 **Subkelompok: Sistem kelistrikan**
 
@@ -641,16 +641,16 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Berkas: `public/kajian-program.html`, `public/kajian-program.js`, `public/inti/kajian_rumus.js`
 - Uji: `tests/kajian_data.test.mjs`, `tests/kajian_rumus.test.mjs`, `tests/e2e-browser/kajian.spec.mjs`
 
-### `/jalan-uruguay` Belajar dari Uruguay
+### `/jalan-uruguay` Pelajaran negara
 
-- Pertanyaan: Apa yang bisa ditiru Indonesia dari transisi listrik Uruguay?
-- Isi dan tab: Cerita Uruguay, Bisa ditiru?, Hitung jalannya, Dampak dan penghematan, Dana dan tenaga kerja, Siapa berbuat apa; porsi listrik dan porsi seluruh energi dipisah
-- Data: `uruguay/uruguay.json`, `uruguay/terjemahan.json`, `uruguay/model.json`, `uruguay/dana-kerja.json`, `uruguay/dampak.json`
+- Pertanyaan: Apa yang bisa dan tidak bisa ditiru Indonesia dari negara berlistrik terbarukan tinggi?
+- Isi dan tab: Pelajaran negara (11 negara, dengan rincian Uruguay lawan Indonesia dilipat), Cerita Uruguay, Hitung jalannya, Dampak dan penghematan, Dana dan tenaga kerja, Siapa berbuat apa; porsi listrik dan porsi seluruh energi dipisah
+- Data: `uruguay/uruguay.json`, `uruguay/terjemahan.json`, `uruguay/model.json`, `uruguay/dana-kerja.json`, `uruguay/dampak.json`, `uruguay/negara.json`, `uruguay/negara_rinci.json` (`scripts/pipa/pelajaran_negara.mjs` dari `data/negara/`; `scripts/pipa/teks_pembaca.mjs`)
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: ubah kendali model, ganti tab, buka sumber
 - Terkait: `/target`, `/kajian-program`, `/investasi`
-- Berkas: `public/jalan-uruguay.html`, `public/jalan-uruguay.js`, `public/inti/jalan_terbarukan.js`
-- Uji: `tests/jalan_terbarukan.test.mjs`
+- Berkas: `public/jalan-uruguay.html`, `public/jalan-uruguay.js`, `public/inti/jalan_terbarukan.js`, `public/jalan_uruguay_negara.js`
+- Uji: `tests/jalan_terbarukan.test.mjs`, `tests/neraca_negara.test.mjs`
 
 **Subkelompok: Isu dan politik**
 
