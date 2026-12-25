@@ -16,7 +16,8 @@ import { SISIP } from "../../public/inti/analisis_halaman.js";
 const AKAR = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const BAHASA = ["id", "en", "zh"];
 /** Modul yang dirujuk kerangka bersama tetapi hanya dimuat di halaman tertentu: teksnya tidak dibawa halaman lain. */
-const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.keys(SEKTOR_HAL)])]]);
+const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.keys(SEKTOR_HAL)])],
+  ["/inti/tab_admin.js", new Set(["/admin", "/otorisasi"])], ["/admin_umum.js", new Set(["/admin", "/otorisasi"])], ["/inti/surel_minta.js", new Set(["/admin", "/saya", "/profil-saya"])]]);   // pemanggil lain memuat kamus utuh dulu: kamusPenuh() di i18n.js
 /** Paket Ruang Analisis (/analisis/*.js) hanya dimuat halaman yang menanam kartunya; penjaga daftar ini di tests/bangun.test.mjs. */
 export const HAL_ANALISIS = new Set([...Object.keys(SISIP), "/ruang-analisis", "/data", "/pengetahuan", "/o", "/p"]);
 const hanya = (s) => HANYA.get(s) ?? (s.startsWith("/analisis/") && s !== "/analisis/alat.js" ? HAL_ANALISIS : null);

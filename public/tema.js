@@ -8,4 +8,4 @@ try {
   if (localStorage.getItem("jm-kontras") === "tinggi") d.dataset.kontras = "tinggi";
   if (h === "besar" || h === "sangat") d.dataset.huruf = h;
 } catch (e) {}
-document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/inti/baca.css" blocking="render">');
+if (document.documentElement.dataset.kontras || document.documentElement.dataset.huruf) document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/inti/baca.css" blocking="render">'); // semua aturannya bergantung atribut ini; saat tombolnya ditekan dimuat inti/baca.js
