@@ -10,10 +10,12 @@ import { ikonTek } from "/inti/ikon_tek.js";
 import { S, L, u, num, tok, esc, ikon, tanggal, muat, eksibit, sumberHtml, pilu, pasangTabel, kosong } from "/topik_umum.js";
 import { halaman } from "/topik_halaman.js";
 import { rumahTopik } from "/inti/rumah_tek.js";
+import { ENERGI } from "/inti/lembar.js";
 
 const $ = (id) => document.getElementById(id);
 
 /* ---------- hub ---------- */
+const isiHtml = (x) => x; // isinya sudah di-escape di tempat dibuat
 function hubHtml(ind) {
   const n = ind.topik;
   const kartu = n.map((x) => {
@@ -23,7 +25,8 @@ function hubHtml(ind) {
     return `<a class="jm-tp-kt" href="${esc(rumahTopik(x.id))}" data-st="${esc(x.status)}"><div class="jm-tp-kt-foto jm-batik">${gambar}<span class="jm-tp-kt-ik">${ikonTek(x.ikon)}</span>${pilu("st." + x.status, x.status === "lengkap" ? "ok" : x.status === "terisi" ? "info" : "warn").replace("jm-pil ", "jm-pil jm-tp-kt-st ")}</div>
       <div class="jm-tp-kt-isi"><h2>${esc(nama)}</h2><p>${esc(ket)}</p>${angka ? `<ul class="jm-tp-kt-angka">${angka}</ul>` : `<p class="jm-bantu">${esc(u("sedang"))}</p>`}${x.bab ? "" : `<small>${esc(u("kartu.sumber"))}</small>`}</div></a>`;
   }).join("");
-  return `<div class="jm-tp-kisi-hub">${kartu}</div>`;
+  const lembarHtml = ENERGI.map((id) => `<li><a href="${esc(rumahTopik(id) + (rumahTopik(id).includes("?") ? "&" : "?") + "lembar=1")}">${esc(L(S.ui.topik[id].nama))}</a></li>`).join("");
+  return `<div class="jm-tp-kisi-hub">${isiHtml(kartu)}</div><section class="jm-le-hub" aria-labelledby="leHub"><h2 id="leHub">${esc(t("le.hub.judul"))}</h2><p>${esc(t("le.hub.ket"))}</p><ul class="jm-tp-etiket jm-tp-etiket-tautan">${isiHtml(lembarHtml)}</ul></section><section id="potensi" class="jm-pb-seksi"></section>`;
 }
 async function hub() {
   const ind = await muat("/data/topik/indeks.json");
@@ -34,6 +37,10 @@ async function hub() {
   khSisi("#kh", { ubin: [{ ikon: "topik", nilai: num(ind.topik.length), label: u("hub.u.topik") }, ...(lengkap < ind.topik.length ? [{ ikon: "centang", nilai: num(lengkap), label: u("hub.u.lengkap") }, { ikon: "peringatan", nilai: num(disusun), label: u("hub.u.disusun") }] : [])] });
   document.title = u("hub.eyebrow") + " | " + t("jm.merek");
   $("isi").innerHTML = hubHtml(ind);
+  // potensi belum digarap: modul dan datanya baru diambil saat seksinya didekati atau ditunjuk alamat
+  const el = $("potensi"), pasang = () => import("/topik_potensi.js").then((m) => m.seksiPotensi(el)).catch((e) => console.error(e));
+  if (location.hash.startsWith("#potensi")) pasang();
+  else new IntersectionObserver((a, io) => { if (a.some((x) => x.isIntersecting)) { io.disconnect(); pasang(); } }, { rootMargin: "400px" }).observe(el);
 }
 
 /* ---------- laporan topik ---------- */

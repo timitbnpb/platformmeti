@@ -13,6 +13,7 @@ import { pasangJalan } from "/topik_jalan.js";
 import { isiK } from "/topik_wujud.js";
 import { pasangBar } from "/analisis.js";
 import { refTopik, tombolPosterHtml } from "/inti/poster_hitung.js";
+import { ENERGI } from "/inti/lembar.js";
 
 const IKUTI_TOPIK = true;
 const $ = (id) => document.getElementById(id);
@@ -108,7 +109,8 @@ export async function halaman(id, tanam = null) {
   isiK(ctx, org);
   Object.assign(KONTEKS, ctx);
   if (id === "karbon") { if (!naskah || !luar) throw new Error("data"); KB.siap(ctx); ctx.selesaikan = KB.selesaikan(ctx); }
-  const { out, diperbarui, ubin } = susun(ctx);
+  const penuh = ENERGI.includes(id), lembarSaja = penuh && new URLSearchParams(location.search).has("lembar");
+  const { out, diperbarui, ubin } = lembarSaja ? { out: [], diperbarui: naskah?.diperbarui || dasar.dibangun_pada, ubin: kunciNaskah(ctx).slice(0, 3) } : susun(ctx);
   const nama = L(S.ui.topik[id].nama);
   if (!tanam) {
     $("judul").textContent = nama;
@@ -116,13 +118,23 @@ export async function halaman(id, tanam = null) {
     khSisi("#kh", { ubin: ubin?.length ? ubin.map((x) => ({ ikon: x.ikon, nilai: x.nilai, satuan: x.satuan.length > 6 ? "" : x.satuan, label: x.satuan.length > 6 ? `${x.label} (${x.satuan})` : x.label })) : [{ ikon: "info", nilai: num(out.length), label: u("kartu.bab") }], aksi: `<span class="jm-tp-tgl">${esc(u("diperbarui", { tanggal: tanggal(diperbarui) }))}</span>` });
     document.title = `${nama} | ${u("ey")} | ${t("jm.merek")}`;
   }
-  ISI.innerHTML = `<div class="jm-tp">${tocHtml(out, id)}<div class="jm-tp-isi">${refTopik(id) ? `<div>${tombolPosterHtml(refTopik(id))}</div>` : ""}${out.map((x) => x.html).join("")}</div></div>`;
+  if (lembarSaja) {
+    ISI.innerHTML = `${pilihTampilan(true)}<div class="jm-tp-isi"></div>`;
+    await (await import("/topik_lembar.js")).lembar(ctx, ISI.querySelector(".jm-tp-isi"));
+    return;
+  }
+  ISI.innerHTML = `${penuh ? pilihTampilan(false) : ""}<div class="jm-tp">${tocHtml(out, id)}<div class="jm-tp-isi">${refTopik(id) ? `<div>${tombolPosterHtml(refTopik(id))}</div>` : ""}${out.map((x) => x.html).join("")}</div></div>`;
   pasangScroll(out);
   B.pasangPeriksa();
   D.pasangGrafik(); pasangJalan(); W.pasangTampil(); W.awalTampil(ISI); pasangBar(ISI);
   nanti(() => D.pasangPeta(ISI));
   if (IKUTI_TOPIK) pasangIkuti(ISI);
   if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
+}
+/* dua tampilan atas topik yang sama; tautan biasa (muat ulang), jadi bisa dibagikan dan tidak membebani klik */
+function pilihTampilan(lembar) {
+  const a = (on) => { const q = new URLSearchParams(location.search); if (on) q.set("lembar", "1"); else q.delete("lembar"); return esc(location.pathname + (q.size ? "?" + q : "")); };
+  return `<nav class="jm-tp-pilih-topik" aria-label="${esc(t("le.pilih.label"))}"><a class="jm-tbl" href="${a(false)}"${lembar ? "" : ' aria-current="page"'}>${esc(t("le.pilih.bab"))}</a> <a class="jm-tbl" href="${a(true)}"${lembar ? ' aria-current="page"' : ""}>${esc(t("le.pilih.lembar"))}</a></nav>`;
 }
 function pasangScroll(out) {
   if (!("IntersectionObserver" in window)) return;
