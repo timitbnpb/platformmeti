@@ -12,20 +12,6 @@
    "tanggal_ambil": "2026-12-25"
   },
   {
-   "id": "merdeka",
-   "nama": "Merdeka.com, mengutip ANTARA, filter kendaraan tua",
-   "url": "https://www.merdeka.com/uang/aturan-b50-mulai-diterapkan-peneliti-ungkap-efeknya-pada-kendaraan-diesel-587396-mvk.html",
-   "lisensi": "kutip fakta",
-   "tanggal_ambil": "2026-12-25"
-  },
-  {
-   "id": "ant",
-   "nama": "ANTARA Otomotif, aturan B50 mulai diterapkan (peneliti ITB)",
-   "url": "https://otomotif.antaranews.com/berita/5631049/aturan-penggunaan-b50-mulai-diterapkan-apa-efeknya-pada-kendaraan",
-   "lisensi": "hak cipta ANTARA; kutip fakta",
-   "tanggal_ambil": "2026-12-25"
-  },
-  {
    "id": "kompas_b50",
    "nama": "Kompas Otomotif, 30 Juni 2026, syarat mobil diesel pakai B50 (pemilik bengkel)",
    "url": "https://otomotif.kompas.com/read/2026/06/30/152200115/mobil-diesel-mau-pakai-b50-ini-syarat-yang-harus-dipenuhi",
@@ -40,10 +26,17 @@
    "tanggal_ambil": "2026-12-25"
   },
   {
-   "id": "den",
-   "nama": "ANTARA, DEN soal kecocokan E10 (Desember 2026)",
-   "url": "https://www.antaranews.com/berita/5931647/den-sebut-kendaraan-di-indonesia-cocok-untuk-konsumsi-bioetanol-e10",
-   "lisensi": "hak cipta ANTARA; kutip fakta",
+   "id": "investor",
+   "nama": "Investor.id, 22 Des 2026, DEN soal kecocokan E10",
+   "url": "https://investor.id/business/466756/den-sebut-kendaraan-di-indonesia-baru-cocok-untuk-bioetanol-e10",
+   "lisensi": "hak cipta penerbit; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "bbt_e50",
+   "nama": "Bloomberg Technoz, 2 Des 2026, jadwal bioetanol menurut Menteri ESDM",
+   "url": "https://www.bloombergtechnoz.com/detail-news/129589/bahlil-targetkan-ri-produksi-bioetanol-e50-pada-2030",
+   "lisensi": "hak cipta penerbit; kutip fakta",
    "tanggal_ambil": "2026-12-25"
   }
  ],

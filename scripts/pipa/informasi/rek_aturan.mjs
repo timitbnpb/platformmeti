@@ -18,8 +18,8 @@ const BERKAS = {
   }))],
   17: ["amanat", "Teks UU 30/2009, UU 21/2014, Perpres 112/2022, PP 40/2025, Perpres 110/2025", "Peraturan bukan objek hak cipta", "2009-2025", "Diambil otomatis dari frasa 'diatur dengan/dalam Peraturan'; belum dicocokkan dengan peraturan pelaksana.", (b) => b.map(({ dasar, pasal, bentuk, topik }) => ({ dasar, pasal, bentuk, topik }))],
   18: ["corong", "Data lelang platform dari berita, IESR, dan laman lembaga", "Hanya fakta", "2017-2026", "Jadwal yang masih target atau tentatif tidak dihitung.", (b) => b.map(({ sumber_id, ...r }) => r)],
-  19: ["ekspor", "Ember 2026, Detik, Kompas, Bloomberg Technoz, ANTARA", "Hak cipta penerbit; hanya fakta", "2025-2026", "Lisensi bersyarat bukan izin ekspor dan bukan operasi.", (b) => b],
-  20: ["audit", "ESDM, serta Katadata dan ANTARA yang mengutip BPK dan KPK", "Hak cipta penerbit; hanya fakta", "2016-2026", "Jenis nilai berbeda dan tidak boleh dijumlahkan. Laporan asli BPK dan KPK belum dibuka.", (b) => b],
+  19: ["ekspor", "Ember 2026, Detik, Kompas, Bloomberg Technoz, Supreme Energy", "Hak cipta penerbit; hanya fakta", "2025-2026", "Lisensi bersyarat bukan izin ekspor dan bukan operasi.", (b) => b],
+  20: ["audit", "ESDM, serta Katadata dan detikFinance yang mengutip BPK dan KPK", "Hak cipta penerbit; hanya fakta", "2016-2026", "Jenis nilai berbeda dan tidak boleh dijumlahkan. Laporan asli BPK dan KPK belum dibuka.", (b) => b],
   21: ["lama", "Ember 2026; ETP, Solar PV Mapping and Development Plan JAMALI (2025)", "Hak cipta penerbit; hanya fakta", "2025-2026", "Rentang dari laporan lembaga, bukan median survei, tanpa jumlah proyek.", (b) => b],
 };
 

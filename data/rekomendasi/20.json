@@ -26,11 +26,11 @@
    "tanggal_ambil": "2026-12-25"
   },
   {
-   "id": "antbpk",
-   "nama": "ANTARA, empat catatan BPK atas kinerja ESDM",
-   "url": "https://www.antaranews.com/berita/2077942/bpk-memberikan-empat-catatan-dalam-audit-kinerja-kementerian-esdm",
+   "id": "detikbpk",
+   "nama": "detikFinance, 2 Apr 2021, mengutip temuan BPK",
+   "url": "https://finance.detik.com/energi/d-5517791/menteri-esdm-dapat-pr-dari-bpk-ini-daftarnya",
    "tingkat_bukti": "media",
-   "lisensi": "hak cipta penerbit, hanya fakta",
+   "lisensi": "hak cipta penerbit; kutip fakta",
    "tanggal_ambil": "2026-12-25"
   }
  ],
@@ -136,7 +136,7 @@
     "en": "Fines not received. BPK: 2018 biofuel distribution, administrative fines not received",
     "zh": "罚款未到账。BPK：2018年生物燃料分销，行政罚款未收到"
    },
-   "sumber_id": "antbpk"
+   "sumber_id": "detikbpk"
   }
  ]
 }

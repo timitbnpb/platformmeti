@@ -47,13 +47,6 @@
    "tanggal_ambil": "2026-12-25"
   },
   {
-   "id": "antara23",
-   "nama": "ANTARA: ledakan tungku smelter ITSS, kawasan IMIP",
-   "url": "https://www.antaranews.com/berita/3887430/pengamat-tekankan-penerapan-standar-k3-soal-ledakan-smelter-morowali",
-   "lisensi": "Hak cipta ANTARA; kutip fakta",
-   "tanggal_ambil": "2026-12-25"
-  },
-  {
    "id": "bt24",
    "nama": "Bloomberg Technoz: korban meninggal smelter ITSS menjadi 21 orang, keterangan IMIP (2 Jan 2024)",
    "url": "https://www.bloombergtechnoz.com/detail-news/25434/bertambah-2-korban-meninggal-smelter-itss-jadi-21-orang",
@@ -68,17 +61,17 @@
    "tanggal_ambil": "2026-12-25"
   },
   {
-   "id": "ant24",
-   "nama": "ANTARA Lampung: petugas jaringan tersengat listrik (10 Sep 2024)",
-   "url": "https://lampung.antaranews.com/berita/741491/petugas-pln-tewas-akibat-tersengat-listrik-di-pesisir-barat",
-   "lisensi": "Hak cipta ANTARA; kutip fakta",
+   "id": "lpro24",
+   "nama": "Lampungpro: petugas PLN tersengat listrik di Way Krui (11 Sep 2024)",
+   "url": "https://lampungpro.co/news/petugas-pln-meninggal-tersengat-listrik-saat-perbaiki-jaringan-di-way-krui-pesisir-barat",
+   "lisensi": "hak cipta penerbit; kutip fakta",
    "tanggal_ambil": "2026-12-25"
   },
   {
-   "id": "ant26",
-   "nama": "ANTARA Kalbar: kecelakaan kerja PLTU Ketapang (2026)",
-   "url": "https://kalbar.antaranews.com/berita/685962/dua-pekerja-meninggal-dunia-pltu-ketapang-diingatkan-soal-keselamatan-pekerja",
-   "lisensi": "Hak cipta ANTARA; kutip fakta",
+   "id": "skb26",
+   "nama": "Suara Ketapang: kecelakaan maut PLTU Sukabangun (21 Jan 2026)",
+   "url": "https://ketapang.suarakalbar.co.id/2026/01/kecelakaan-maut-di-pltu-sukabangun.html",
+   "lisensi": "hak cipta penerbit; kutip fakta",
    "tanggal_ambil": "2026-12-25"
   }
  ],
@@ -156,7 +149,7 @@
    "terdampak_lain": 75
   },
   {
-   "sumber_id": "ant24",
+   "sumber_id": "lpro24",
    "tanggal": "2024-09-09",
    "fasilitas": "Jaringan distribusi, Pesisir Barat",
    "jenis_fasilitas": "jaringan",
@@ -165,7 +158,7 @@
    "terdampak_lain": null
   },
   {
-   "sumber_id": "ant26",
+   "sumber_id": "skb26",
    "tanggal": "2026-01-21",
    "fasilitas": "PLTU Ketapang (Sukabangun)",
    "jenis_fasilitas": "PLTU",
