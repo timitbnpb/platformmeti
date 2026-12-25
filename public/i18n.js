@@ -131,6 +131,14 @@ async function ambil(b) {
   kamus[b] = Object.assign({}, ...bagian);
 }
 
+/** Kamus utuh lebih dulu: dipakai sebelum modul yang teksnya tidak dibawa kamus halaman (HANYA di scripts/mesin/bangun.mjs). */
+export async function kamusPenuh() {
+  if (!potongan) return;
+  const lama = potongan;
+  potongan = null;
+  try { await Promise.all(RANTAI[aktif].map(ambil)); } catch (e) { potongan = lama; }
+}
+
 /** Terapkan teks kamus ke DOM: data-i18n="kunci" (isi), data-i18n-attr="atribut:kunci;atribut:kunci". */
 export function terapkanDom(akar = document) {
   for (const el of akar.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n);

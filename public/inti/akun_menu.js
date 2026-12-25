@@ -1,6 +1,6 @@
 /* Menu akun di kepala (kanan, sebelum bahasa/tema): avatar bulat (foto profil atau inisial) membuka menu turun.
    Foto lewat /api/profil/saya/foto; bila akun belum punya foto, 404 pertama dicatat di sessionStorage supaya halaman berikutnya tak mengulang. */
-import { t, bahasa, gantiBahasa } from "/i18n.js";
+import { t, bahasa, gantiBahasa, kamusPenuh } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
 import { bacaLihat, hapusLihat, catatLihat } from "/inti/terakhir.js";
 
@@ -118,7 +118,7 @@ export function pasangAkunMenu(kepala, saya) {
     else if (b.dataset.am === "pesan") { buka(false); document.getElementById("psFab")?.click(); }
     else if (b.dataset.am === "lupa") { hapusLihat(); gambarLihat(); menu.querySelector('[role="menuitem"]')?.focus(); }
     else if (b.dataset.am === "tur") { buka(false); import("/inti/tur.js").then((m) => m.bukaTur({ ulang: true })).catch(() => {}); }
-    else if (b.dataset.am === "surel") { buka(false); import("/inti/surel_minta.js").then((m) => m.bukaMintaSurel()); }
+    else if (b.dataset.am === "surel") { buka(false); Promise.all([import("/inti/surel_minta.js"), kamusPenuh()]).then(([m]) => m.bukaMintaSurel()); }
     else if (b.dataset.am === "bahasa") { const baru = { id: "zh", zh: "en", en: "id" }[bahasa()]; /* urutan tombol: Indonesia, Mandarin, Inggris */ buka(false); nanti(() => gantiBahasa(baru, { masuk: true })); }
   });
   tombol.addEventListener("keydown", (e) => { if (e.key === "ArrowDown") { buka(true); menu.querySelector('[role="menuitem"]')?.focus(); e.preventDefault(); } });

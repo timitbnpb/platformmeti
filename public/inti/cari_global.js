@@ -1,5 +1,5 @@
 /* Pencarian global: tombol kaca pembesar di kepala + Ctrl/Cmd+K + "/" membuka dialog. Indeks dimuat malas saat dibuka pertama. */
-import { t, angka } from "/i18n.js";
+import { t, angka, kamusPenuh } from "/i18n.js";
 import { esc, ikon, nanti } from "/inti/umum.js";
 import { norm, jerami, cari, saranKetik } from "/inti/cari_rumus.js";
 import { catatCari } from "/inti/statistik.js";
@@ -167,7 +167,7 @@ function muatTab(saya, tiap) {
   tabDimuat ||= (async () => {
     indeks = indeks.concat(AKUN.map(([h, k]) => butir(h, k, t("am.akun"))));
     if (["kurator", "admin", "super"].includes(saya.peran)) {
-      const [{ tabAdmin }, { PERAN_TAB_G4 }] = await Promise.all([import("/inti/tab_admin.js"), import("/admin_umum.js")]);
+      const [{ tabAdmin }, { PERAN_TAB_G4 }] = await Promise.all([import("/inti/tab_admin.js"), import("/admin_umum.js"), kamusPenuh()]);
       indeks = indeks.concat(tabAdmin(saya.peran, PERAN_TAB_G4).map(([k, kunci]) => butir("/admin?tab=" + k, kunci, t("nav.admin"))));
     }
     tiap();

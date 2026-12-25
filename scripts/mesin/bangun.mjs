@@ -15,7 +15,8 @@ import { SEKTOR_HAL } from "../../public/inti/sektor_hal.js";
 const AKAR = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const BAHASA = ["id", "en", "zh"];
 /** Modul yang dirujuk kerangka bersama tetapi hanya dimuat di halaman tertentu: teksnya tidak dibawa halaman lain. */
-const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.keys(SEKTOR_HAL)])]]);
+const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.keys(SEKTOR_HAL)])],
+  ["/inti/tab_admin.js", new Set(["/admin", "/otorisasi"])], ["/admin_umum.js", new Set(["/admin", "/otorisasi"])], ["/inti/surel_minta.js", new Set(["/admin", "/saya", "/profil-saya"])]]);   // pemanggil lain memuat kamus utuh dulu: kamusPenuh() di i18n.js
 const LUAR = new Set(["/sw.js", "/offline.js"]);      // halaman luring memakai berkas asli yang disimpan service worker
 const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 10);
 const jelajah = (d, f, h = []) => { for (const x of readdirSync(d, { withFileTypes: true })) { const p = join(d, x.name); x.isDirectory() ? jelajah(p, f, h) : f.test(x.name) && h.push(p); } return h; };
