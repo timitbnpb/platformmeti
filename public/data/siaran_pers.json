@@ -1,9 +1,833 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-11-07",
+ "dibangun_pada": "2026-12-25",
  "sumber": "metiires.or.id; liputan media (tautan, ringkasan singkat)",
- "jumlah": 30,
+ "jumlah": 38,
  "baris": [
+  {
+   "id": "meti-dorong-penguatan-kompetensi-sdm-energi-terbarukan-berba",
+   "jenis": "liputan_kegiatan",
+   "judul": "METI Dorong Penguatan Kompetensi SDM Energi Terbarukan Berbasis Kebutuhan Industri",
+   "tanggal": "2026-12-14",
+   "kota": "Jakarta",
+   "foto": "/img/kegiatan/meti-dorong-penguatan-kompetensi-sdm-energi-terbarukan-berba.webp",
+   "galeri": [],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/meti-dorong-penguatan-kompetensi-sdm-energi-terbarukan-berbasis-kebutuhan-industri",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Advokasi",
+   "ringkasan": "METI melalui Dian Elvira Rosa, Bidang 3 - Pengembangan SDM dan Sertifikasi, hadir sebagai narasumber dalam Rapat Kerja Sinkronisasi dan Validasi Kebutuhan Pelatihan dan Sertifikasi SDM Sektor ESDM Tahun 2027. METI menekankan pentingnya penyelarasan kurikulum, penguatan praktik lapangan, serta pengem",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Percepatan transisi energi Indonesia perlu diimbangi dengan kesiapan sumber daya manusia (SDM) yang mampu mengikuti perkembangan teknologi dan menjawab kebutuhan industri. Masyarakat Energi Terbarukan Indonesia (METI) mendorong penyelarasan program pelatihan dan sertifikasi kompetensi dengan kebutuhan nyata dunia kerja guna mendukung pembangunan energi terbarukan nasional."
+    },
+    {
+     "p": "Hal tersebut disampaikan dalam Rapat Kerja Sinkronisasi dan Validasi Kebutuhan Pelatihan dan Sertifikasi SDM Sektor ESDM Tahun 2027 yang diselenggarakan oleh Pusat Pengembangan Sumber Daya Manusia Ketenagalistrikan, Energi Baru, Terbarukan, dan Konservasi Energi (PPSDM KEBTKE), Kementerian ESDM, di Jakarta Timur."
+    },
+    {
+     "p": "METI diwakili oleh Dian Elvira Rosa dari Bidang 3 - Pengembangan SDM dan Sertifikasi, sekaligus Team Leader Renewable Energy Skills Development (RESD), yang hadir sebagai narasumber mewakili Plt. Ketua Umum METI, Norman Ginting."
+    },
+    {
+     "p": "Dalam paparannya, METI memetakan kebutuhan kompetensi tenaga kerja pada berbagai subsektor energi terbarukan, meliputi energi surya, panas bumi, bioenergi, energi air, energi bayu, serta sistem penyimpanan energi atau Battery Energy Storage System (BESS). Seiring dengan agenda pengembangan PLTS 100 GW dan percepatan pembangunan energi terbarukan nasional, METI menyoroti pentingnya menjembatani kesenjangan antara penguasaan teori dan keterampilan praktik di lapangan."
+    },
+    {
+     "h": "Menyiapkan SDM yang Adaptif terhadap Perkembangan Teknologi"
+    },
+    {
+     "p": "METI menekankan bahwa sertifikasi kompetensi perlu diimbangi dengan kemampuan teknis dan kesiapan kerja yang sesuai dengan standar industri. Perkembangan teknologi energi terbarukan juga menuntut penguasaan perangkat lunak industri, sistem SCADA, analisis data, digitalisasi, serta pemanfaatan kecerdasan buatan (AI)."
+    },
+    {
+     "p": "Untuk menjawab tantangan tersebut, METI merekomendasikan pemutakhiran kurikulum dengan melibatkan asosiasi dan pelaku industri, penguatan fasilitas praktik dan peralatan uji kompetensi, serta penggunaan simulator yang merepresentasikan kondisi operasional di lapangan. Pengembangan program Training of Trainers (ToT) juga menjadi perhatian guna meningkatkan kapasitas instruktur dan tenaga pengajar."
+    },
+    {
+     "p": "Selain kompetensi teknis, METI menekankan pentingnya penguatan aspek keselamatan dan kesehatan kerja (K3), kemampuan berpikir kritis, serta pemecahan masalah. Pemahaman terhadap kondisi sosial dan ekonomi masyarakat di sekitar proyek energi terbarukan turut menjadi bagian penting dalam mendukung keberlanjutan pengembangan proyek."
+    },
+    {
+     "p": "Diskusi bersama PPSDM KEBTKE dan Masyarakat Ketenagalistrikan Indonesia (MKI) juga menyoroti kebutuhan tenaga kerja multidisiplin, keseimbangan antara pembelajaran daring dan praktik langsung, serta pemanfaatan AI dalam pemetaan kebutuhan kompetensi dengan tetap mengedepankan validasi pakar industri."
+    },
+    {
+     "h": "Memperkuat Kolaborasi Pengembangan SDM Energi Terbarukan"
+    },
+    {
+     "p": "Melalui Bidang 3 dan METI Institute, METI menyatakan kesiapan untuk bersinergi dengan PPSDM KEBTKE dalam peninjauan kurikulum, penyelarasan skema sertifikasi, pemetaan fasilitas uji kompetensi, serta pelibatan praktisi industri dalam program pengembangan SDM."
+    },
+    {
+     "p": "PPSDM KEBTKE menyambut positif masukan tersebut dan membuka peluang kolaborasi dengan METI serta pelaku industri dalam penyusunan program pelatihan dan sertifikasi tahun 2027."
+    },
+    {
+     "p": "Sebagai tindak lanjut, METI akan menghimpun kebutuhan kompetensi dan sertifikasi dari perusahaan anggota, menjajaki penyelenggaraan pelatihan berbasis industri, serta memfasilitasi pendalaman kebutuhan kompetensi subsektor bioetanol bersama Masyarakat Bioetanol Indonesia (MEBI)."
+    },
+    {
+     "p": "Keterlibatan METI dalam forum ini merupakan bagian dari komitmen untuk memperkuat sinergi antara pemerintah, asosiasi, dan pelaku industri dalam membangun SDM energi terbarukan yang kompeten, adaptif, dan berdaya saing. Keberhasilan transisi energi Indonesia tidak hanya ditentukan oleh investasi teknologi dan infrastruktur, tetapi juga oleh kualitas sumber daya manusia yang menggerakkannya."
+    }
+   ],
+   "topik": [
+    "surya",
+    "bayu",
+    "panas-bumi",
+    "bioenergi",
+    "penyimpanan"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "yosi-sukmono-pimpin-meti-sumatera-utara-2026-2028-perkuat-ko",
+   "jenis": "liputan_kegiatan",
+   "judul": "Yosi Sukmono Pimpin METI Sumatera Utara 2026-2028, Perkuat Kolaborasi Energi Terbarukan Daerah",
+   "tanggal": "2026-12-11",
+   "kota": "Medan",
+   "foto": "/img/kegiatan/yosi-sukmono-pimpin-meti-sumatera-utara-2026-2028-perkuat-ko.webp",
+   "galeri": [
+    "/img/kegiatan/yosi-sukmono-pimpin-meti-sumatera-utara-2026-2028-perkuat-ko-1.webp",
+    "/img/kegiatan/yosi-sukmono-pimpin-meti-sumatera-utara-2026-2028-perkuat-ko-2.webp",
+    "/img/kegiatan/yosi-sukmono-pimpin-meti-sumatera-utara-2026-2028-perkuat-ko-3.webp"
+   ],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/yosi-sukmono-pimpin-meti-sumatera-utara-2026-2028-perkuat-kolaborasi-energi-terbarukan-daerah",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Berita",
+   "ringkasan": "Ketua Umum METI, Norman Ginting, resmi melantik Pengurus METI Wilayah Sumatera Utara yang diketuai Yosi Sukmono pada Jumat, 11 Desember 2026, di Medan. Mengusung visi “Sumut Energi Istimewa”, kepengurusan ini diharapkan memperkuat kolaborasi lintas sektor dalam mendorong pengembangan energi terbaruk",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Masyarakat Energi Terbarukan Indonesia (METI) memperkuat jangkauan organisasinya di daerah dengan melantik Pengurus METI Wilayah Sumatera Utara masa bakti 2026-2028. Pelantikan dilakukan oleh Ketua Umum METI, Norman Ginting, di Gelanggang Mahasiswa Universitas Sumatera Utara (USU), Medan, Jumat (11/12/2026)."
+    },
+    {
+     "p": "Dalam kepengurusan baru tersebut, Yosi Sukmono dipercaya sebagai Ketua Wilayah METI Sumatera Utara. Ia akan didampingi Sjahrian Harahap, Wiko Lovino Siregar, Pardamean Sinurat, dan Martua Sinurat sebagai wakil ketua. Sementara itu, Aam Sultan Iskandar menjabat sekretaris dan Harun Al-Rasyid sebagai bendahara."
+    },
+    {
+     "p": "Pengesahan susunan pengurus tersebut tertuang dalam Surat Keputusan Pengurus Pusat METI Nomor 009/SK-METI/XII/2026. Kepengurusan ini mengusung visi “Sumut Energi Istimewa”, dengan mandat memperkuat pengembangan dan pemanfaatan energi baru dan terbarukan (EBT) sebagai bagian dari ketahanan energi sekaligus penggerak ekonomi hijau di Sumatera Utara."
+    },
+    {
+     "p": "Sumatera Utara memiliki beragam sumber energi terbarukan, mulai dari tenaga air, panas bumi, energi surya, hingga bioenergi dari sektor perkebunan. Potensi tersebut membutuhkan dukungan berbagai pihak agar dapat berkembang menjadi proyek yang memberikan manfaat nyata bagi masyarakat dan perekonomian daerah."
+    },
+    {
+     "p": "Karena itu, pengurus baru METI Sumatera Utara diharapkan tidak hanya menjalankan program organisasi, tetapi juga membangun kemitraan strategis dengan pemerintah daerah, perguruan tinggi, pelaku industri, dan berbagai pemangku kepentingan. Kolaborasi tersebut menjadi salah satu mandat utama dalam SK kepengurusan periode 2026-2028."
+    },
+    {
+     "p": "Pelantikan ini berlangsung dalam rangkaian kegiatan Fakultas Teknik USU yang juga menghadirkan Norman Ginting sebagai narasumber dalam Engineering Talkshow bertajuk “Tantangan dan Peluang Proyek Energi Hijau di Sumatera Utara dan Indonesia”."
+    },
+    {
+     "p": "Melalui kepengurusan wilayah ini, METI berharap pengembangan energi terbarukan di Sumatera Utara semakin terarah, didukung jejaring yang lebih luas, serta mampu membuka peluang investasi dan penguatan industri energi hijau di daerah."
+    },
+    {
+     "p": "Dengan semangat “Sumut Energi Istimewa”, METI Sumatera Utara diharapkan menjadi salah satu penggerak kolaborasi dalam mengubah potensi energi terbarukan menjadi proyek nyata dan bernilai ekonomi bagi masyarakat."
+    }
+   ],
+   "topik": [
+    "surya",
+    "hidro",
+    "panas-bumi"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "dari-limbah-perkebunan-menjadi-energi-meti-dorong-penguatan",
+   "jenis": "liputan_kegiatan",
+   "judul": "Dari Limbah Perkebunan Menjadi Energi, METI Dorong Penguatan Bioenergi Nasional",
+   "tanggal": "2026-12-10",
+   "kota": "Semarang",
+   "foto": "/img/kegiatan/dari-limbah-perkebunan-menjadi-energi-meti-dorong-penguatan.webp",
+   "galeri": [],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/dari-limbah-perkebunan-menjadi-energi-meti-dorong-penguatan-bioenergi-nasional",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Seminar",
+   "ringkasan": "METI menyoroti peluang pemanfaatan limbah biomassa untuk menghasilkan listrik, meningkatkan pendapatan masyarakat, dan memperkuat rantai pasok energi terbarukan.",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Limbah pertanian dan perkebunan tidak harus berakhir sebagai tumpukan sisa produksi. Dengan teknologi yang tepat, bahan-bahan tersebut dapat diolah menjadi listrik, bahan bakar, bahkan produk yang bermanfaat bagi pertanian. Peluang inilah yang menjadi salah satu perhatian Masyarakat Energi Terbarukan Indonesia (METI) dalam pengembangan bioenergi nasional."
+    },
+    {
+     "p": "Melalui Widi Pancono, Anggota Dewan Pakar METI, organisasi ini berpartisipasi sebagai narasumber dalam Vendor Gathering Biomassa 2026 yang diselenggarakan oleh Direktorat Biomassa PT PLN Energi Primer Indonesia (PLN EPI), di Gumaya Tower Hotel, Semarang, Kamis, 10 Desember 2026."
+    },
+    {
+     "p": "Kegiatan tersebut mengangkat tema “Bersinergi Membangun Rantai Pasok Biomassa-Bioenergi yang Andal dan Berkelanjutan”, dengan perhatian khusus pada kesiapan pasokan biomassa untuk kebutuhan transisi energi nasional pada 2027-2028."
+    },
+    {
+     "p": "Dalam paparan bertajuk “Profil METI dan Peran dalam Pengembangan Bioenergi”, Widi mengulas peluang pengolahan limbah pertanian dan perkebunan melalui teknologi gasifikasi. Teknologi ini mengubah bahan organik padat menjadi gas sintetis atau syngas yang dapat dimanfaatkan sebagai bahan bakar pembangkit listrik."
+    },
+    {
+     "p": "Proses tersebut juga dapat menghasilkan biochar, yakni material kaya karbon yang berpotensi dimanfaatkan untuk memperbaiki kualitas tanah. Dengan demikian, pengolahan biomassa tidak hanya menghasilkan energi, tetapi juga membuka peluang pemanfaatan produk samping yang memiliki nilai ekonomi."
+    },
+    {
+     "p": "Widi turut memperkenalkan konsep pengembangan bioenergi berbasis masyarakat. Dalam model yang dipaparkan, lahan dapat dimanfaatkan secara terpadu untuk tanaman pangan, tanaman energi, dan konservasi. Masyarakat berperan sebagai pengelola lahan, sementara pengembang membantu penyediaan bibit serta penyerapan hasil produksi."
+    },
+    {
+     "p": "Pendekatan ini menawarkan peluang tambahan penghasilan bagi masyarakat sekaligus menjaga keseimbangan antara kebutuhan energi, produksi pangan, dan kelestarian lingkungan."
+    },
+    {
+     "p": "Namun, pengembangan bioenergi masih menghadapi pekerjaan rumah. Ketersediaan bahan baku harus diimbangi dengan kepastian pasokan, kelayakan teknologi, pembiayaan, serta standar keselamatan yang memadai."
+    },
+    {
+     "p": "Melalui materi tersebut, METI juga mendorong penguatan regulasi, penyusunan standar teknologi gasifikasi biomassa, dan pengembangan proyek percontohan untuk memperluas penerapannya di Indonesia."
+    },
+    {
+     "p": "Kehadiran METI dalam forum PLN EPI menjadi bagian dari upaya memperkuat kolaborasi antara asosiasi, industri ketenagalistrikan, dan pemasok biomassa. Kerja sama ini diperlukan agar pengembangan bioenergi tidak hanya berorientasi pada kebutuhan bahan bakar pembangkit, tetapi juga memberikan manfaat ekonomi bagi masyarakat dan daerah penghasil biomassa."
+    },
+    {
+     "p": "Dengan pengelolaan yang tepat, limbah pertanian dan perkebunan dapat menjadi sumber energi sekaligus membuka peluang usaha baru di daerah."
+    }
+   ],
+   "topik": [
+    "biomassa-sampah",
+    "karbon",
+    "pembiayaan",
+    "kebijakan",
+    "industri"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [
+    "en_9d908c0d85"
+   ],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "meti-angkat-peluang-strategis-plts-dan-bess-dalam-nbri-batte",
+   "jenis": "liputan_kegiatan",
+   "judul": "METI Angkat Peluang Strategis PLTS dan BESS dalam NBRI Battery School 2026",
+   "tanggal": "2026-11-30",
+   "kota": "Tangerang Selatan",
+   "foto": "/img/kegiatan/meti-angkat-peluang-strategis-plts-dan-bess-dalam-nbri-batte.webp",
+   "galeri": [
+    "/img/kegiatan/meti-angkat-peluang-strategis-plts-dan-bess-dalam-nbri-batte-1.webp",
+    "/img/kegiatan/meti-angkat-peluang-strategis-plts-dan-bess-dalam-nbri-batte-2.webp"
+   ],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/meti-angkat-peluang-strategis-plts-dan-bess-dalam-nbri-battery-school-2026",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Seminar",
+   "ringkasan": "Mada Ayu Habsari, Komite Energi Surya METI sekaligus Ketua Umum AESI, menjadi narasumber dalam NBRI Battery School 2026 dengan membahas peluang investasi, model bisnis, serta tantangan pengembangan PLTS dan BESS guna mendukung transisi energi nasional.",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Masyarakat Energi Terbarukan Indonesia (METI) berpartisipasi sebagai narasumber dalam kegiatan NBRI Battery School: Unlocking Solar PV and BESS Opportunities in Indonesia yang diselenggarakan oleh National Battery Research Institute (NBRI) di kawasan BRIN Puspiptek, Tangerang Selatan, pada Senin (30/11/2026)."
+    },
+    {
+     "p": "Dalam kegiatan tersebut, Mada Ayu Habsari, Komite Energi Surya METI sekaligus Ketua Umum Asosiasi Energi Surya Indonesia (AESI), menyampaikan paparan mengenai peluang pengembangan Pembangkit Listrik Tenaga Surya (PLTS) dan Battery Energy Storage System (BESS), termasuk aplikasi teknologi, potensi pasar, model bisnis, serta tantangan investasi di Indonesia."
+    },
+    {
+     "h": "Integrasi PLTS dan BESS untuk Memperkuat Sistem Kelistrikan"
+    },
+    {
+     "p": "Dalam paparannya, Mada Ayu Habsari menjelaskan bahwa integrasi PLTS dan BESS memiliki peran strategis dalam meningkatkan pemanfaatan energi terbarukan sekaligus memperkuat fleksibilitas dan keandalan sistem kelistrikan."
+    },
+    {
+     "p": "Teknologi BESS memungkinkan penyimpanan kelebihan produksi energi surya untuk digunakan kembali saat dibutuhkan. Selain itu, BESS dapat dimanfaatkan untuk mengurangi beban puncak (peak shaving), menggeser waktu penggunaan energi (energy shifting), menyediakan daya cadangan, serta mendukung stabilitas jaringan listrik."
+    },
+    {
+     "p": "Penerapan teknologi tersebut memiliki peluang pada berbagai segmen, mulai dari rumah tangga, bangunan komersial, kawasan industri, hingga sistem kelistrikan terisolasi yang masih bergantung pada pembangkit diesel."
+    },
+    {
+     "p": "Berdasarkan materi yang disampaikan, kapasitas PLTS terpasang Indonesia hingga akhir 2025 mencapai sekitar 1,49 GW. Sementara itu, Rencana Usaha Penyediaan Tenaga Listrik (RUPTL) 2025-2034 menargetkan penambahan kapasitas PLTS sebesar 17,1 GW serta kapasitas penyimpanan energi sebesar 10,3 GW melalui pumped storage dan baterai."
+    },
+    {
+     "p": "Pengembangan PLTS berskala besar tersebut semakin mempertegas kebutuhan sistem penyimpanan energi untuk menjaga keseimbangan antara produksi listrik dan permintaan energi."
+    },
+    {
+     "h": "Peluang Investasi BESS Diperkirakan Mencapai US$5 Miliar"
+    },
+    {
+     "p": "Salah satu pembahasan utama dalam sesi ini adalah besarnya peluang investasi pada sektor penyimpanan energi."
+    },
+    {
+     "p": "Mengacu pada kajian Roadmap BESS AESI November 2026 yang dipaparkan dalam kegiatan tersebut, kebutuhan investasi pengembangan BESS dalam periode RUPTL 2025-2034 diperkirakan mencapai US$5 miliar."
+    },
+    {
+     "p": "Sekitar 60% dari kebutuhan investasi tersebut diperkirakan berasal dari PLN dan subholding-nya, sedangkan sisanya berpotensi melibatkan sektor swasta."
+    },
+    {
+     "p": "Peluang pengembangan BESS mencakup empat pendekatan utama, yaitu sistem di sisi pelanggan (behind-the-meter), sistem hibrida PLTS-diesel pada jaringan terisolasi, BESS yang terintegrasi langsung dengan pembangkit PLTS (co-located), serta pengembangan agregasi sumber daya energi terdistribusi (distributed energy resources)."
+    },
+    {
+     "p": "Pada sektor komersial dan industri, BESS juga menawarkan peluang penghematan biaya listrik melalui pengelolaan beban puncak dan optimalisasi penggunaan energi."
+    },
+    {
+     "p": "Namun, kelayakan ekonomi proyek sangat bergantung pada struktur tarif listrik, profil beban, biaya investasi, pola operasi baterai, dan mekanisme pendapatan yang tersedia."
+    },
+    {
+     "h": "Kepastian Regulasi dan Model Bisnis Menjadi Tantangan Utama"
+    },
+    {
+     "p": "Meskipun peluang pengembangan BESS cukup besar, Mada Ayu Habsari turut menyoroti sejumlah tantangan yang masih perlu diatasi untuk mempercepat implementasinya."
+    },
+    {
+     "p": "Tantangan tersebut mencakup kepastian kerangka regulasi, mekanisme remunerasi untuk BESS standalone, pembiayaan proyek, standar teknis dan keselamatan, kesiapan infrastruktur jaringan, serta penguatan rantai pasok domestik."
+    },
+    {
+     "p": "Dalam materi yang dipaparkan, sejumlah model bisnis dinilai memiliki peluang pengembangan di Indonesia, antara lain Energy Storage as a Service (ESaaS), Hybrid PV+BESS Power Purchase Agreement (PPA), dan Full Tolling Agreement."
+    },
+    {
+     "p": "Pemilihan model bisnis yang tepat menjadi penting untuk memberikan kepastian pendapatan, pembagian risiko yang proporsional, serta meningkatkan kelayakan pembiayaan proyek atau bankability."
+    },
+    {
+     "p": "Paparan tersebut juga menekankan bahwa penentuan kapasitas BESS tidak boleh hanya berorientasi pada ukuran baterai, melainkan perlu memperhatikan kebutuhan layanan, profil beban, pola operasi, dan mekanisme pendapatan proyek."
+    },
+    {
+     "h": "Mendorong Penguatan Ekosistem Penyimpanan Energi Nasional"
+    },
+    {
+     "p": "Sebagai langkah percepatan pengembangan industri BESS, materi yang disampaikan turut memuat sejumlah rekomendasi dari kajian Roadmap BESS AESI."
+    },
+    {
+     "p": "Rekomendasi tersebut meliputi penguatan kepastian regulasi, pengembangan mekanisme pembayaran berbasis kapasitas atau ketersediaan layanan, standardisasi kontrak, peningkatan standar keselamatan dan kompetensi tenaga kerja, serta pengembangan skema pembiayaan dan proyek percontohan BESS."
+    },
+    {
+     "p": "Kolaborasi antara pemerintah, PLN, asosiasi, pelaku industri, lembaga keuangan, dan institusi penelitian dinilai penting dalam membangun ekosistem penyimpanan energi yang berkelanjutan dan kompetitif."
+    },
+    {
+     "p": "Partisipasi METI dalam NBRI Battery School 2026 sekaligus menjadi bagian dari upaya penguatan pertukaran pengetahuan dan kolaborasi lintas pemangku kepentingan untuk mempercepat pengembangan energi terbarukan nasional."
+    },
+    {
+     "p": "Melalui penguatan integrasi PLTS dan BESS, METI terus mendorong transformasi menuju sistem kelistrikan Indonesia yang lebih fleksibel, andal, dan berkelanjutan."
+    }
+   ],
+   "topik": [
+    "surya",
+    "penyimpanan",
+    "jaringan",
+    "pembiayaan",
+    "kebijakan"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [
+    "l_dd90c88f59"
+   ],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui",
+   "jenis": "liputan_kegiatan",
+   "judul": "METI Dorong Penguatan Ekosistem Fotovoltaik Nasional melalui Kolaborasi Kebijakan, Riset, dan Industri",
+   "tanggal": "2026-11-30",
+   "kota": "Bandung",
+   "foto": "/img/kegiatan/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui.webp",
+   "galeri": [
+    "/img/kegiatan/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui-1.webp",
+    "/img/kegiatan/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui-2.webp",
+    "/img/kegiatan/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui-3.webp",
+    "/img/kegiatan/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui-4.webp",
+    "/img/kegiatan/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui-5.webp"
+   ],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/meti-dorong-penguatan-ekosistem-fotovoltaik-nasional-melalui-kolaborasi-kebijakan-riset-dan-industri",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Seminar",
+   "ringkasan": "Arya Rezavidi, M.EE., Ph.D., Anggota Dewan Pakar METI, menjadi narasumber dalam Workshop Nasional Teknologi dan Inovasi Fotovoltaik 2026 yang diselenggarakan oleh Institut Teknologi Bandung (ITB). Dalam paparannya, METI menekankan pentingnya kolaborasi lintas sektor untuk memperkuat ekosistem fotovo",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Masyarakat Energi Terbarukan Indonesia (METI) turut berkontribusi dalam Workshop Nasional Teknologi dan Inovasi Fotovoltaik 2026 yang diselenggarakan oleh Pusat Penelitian Nanosains dan Nanoteknologi, Institut Teknologi Bandung (ITB), pada 30 November-1 Desember 2026 di Sheraton Bandung Hotel & Towers, Bandung."
+    },
+    {
+     "p": "Dalam kegiatan tersebut, Arya Rezavidi, M.EE., Ph.D., Anggota Dewan Pakar METI, hadir sebagai narasumber dengan membawakan materi bertajuk “Peran Ekosistem Komunitas dalam Perkembangan PV di Dalam Negeri.”"
+    },
+    {
+     "p": "Workshop ini mengangkat tema besar “Sinergi Kebijakan, Riset, dan Industri: Membangun Ekosistem Fotovoltaik Indonesia Menuju Kemandirian Energi.” Kegiatan tersebut menjadi forum pertukaran pengetahuan dan penguatan kolaborasi antara pemerintah, akademisi, lembaga penelitian, industri, dan asosiasi dalam mempercepat pengembangan teknologi fotovoltaik di Indonesia."
+    },
+    {
+     "h": "Potensi Energi Surya Indonesia Masih Memerlukan Percepatan Pemanfaatan"
+    },
+    {
+     "p": "Dalam paparannya, Arya menyoroti besarnya potensi energi terbarukan Indonesia yang belum dimanfaatkan secara optimal, terutama energi surya."
+    },
+    {
+     "p": "Berdasarkan data yang disampaikan, kapasitas pembangkit energi terbarukan nasional pada triwulan II 2026 telah mencapai sekitar 16,32 GW, sedangkan bauran energi terbarukan dalam energi primer nasional tercatat sebesar 17,3%."
+    },
+    {
+     "p": "Di sisi lain, materi METI menunjukkan kapasitas PLTS terpasang Indonesia masih berada di kisaran 1,5 GW pada pertengahan 2026, jauh dibandingkan dengan potensi sumber daya energi surya yang tersedia."
+    },
+    {
+     "p": "Kondisi tersebut memperlihatkan bahwa tantangan pengembangan PLTS bukan hanya berkaitan dengan teknologi, tetapi juga menyangkut kepastian regulasi, kesiapan jaringan listrik, akses pembiayaan, dan percepatan realisasi proyek."
+    },
+    {
+     "p": "Dalam perbandingan internasional yang dipaparkan, perkembangan kapasitas PLTS di Vietnam menjadi salah satu contoh pentingnya konsistensi kebijakan dan kepastian pasar untuk mendorong investasi energi surya."
+    },
+    {
+     "h": "Peran Strategis Asosiasi dalam Penguatan Ekosistem Fotovoltaik"
+    },
+    {
+     "p": "Salah satu pokok pembahasan utama adalah pentingnya peran komunitas dan asosiasi sebagai penghubung berbagai pemangku kepentingan dalam pengembangan industri fotovoltaik nasional."
+    },
+    {
+     "p": "Arya menguraikan tujuh peran strategis asosiasi, yakni pembinaan anggota, penguatan jejaring, intermediasi lintas sektor, advokasi kebijakan, pengembangan kompetensi, penguatan industri domestik, serta dukungan terhadap riset dan inovasi."
+    },
+    {
+     "p": "Melalui peran tersebut, asosiasi seperti METI dapat menjadi jembatan antara pemerintah, pelaku industri, lembaga penelitian, institusi pendidikan, dan lembaga pembiayaan."
+    },
+    {
+     "p": "Kolaborasi lintas sektor menjadi penting karena keberhasilan pengembangan PLTS tidak dapat bergantung pada satu pihak. Pemerintah berperan menciptakan kepastian kebijakan, lembaga penelitian mendorong inovasi teknologi, industri membangun kapasitas produksi, sementara asosiasi memperkuat koordinasi dan menyampaikan kebutuhan para pelaku usaha."
+    },
+    {
+     "p": "Dalam konteks tersebut, METI berkomitmen terus memperkuat perannya sebagai platform kolaborasi multipihak untuk mempercepat pengembangan energi terbarukan di Indonesia."
+    },
+    {
+     "h": "Mendukung Program PLTS 100 GWp melalui Kolaborasi Lintas Asosiasi"
+    },
+    {
+     "p": "Paparan METI juga menyoroti peluang dan tantangan pengembangan program PLTS nasional berkapasitas 100 GWp."
+    },
+    {
+     "p": "Program berskala besar tersebut membutuhkan perencanaan terintegrasi antara pengembangan pembangkit, kesiapan jaringan listrik, sistem penyimpanan energi, kepastian pengadaan, serta peningkatan kapasitas industri dan tenaga kerja nasional."
+    },
+    {
+     "p": "Arya turut memaparkan langkah kolaborasi lintas asosiasi yang ditandai dengan penandatanganan nota kesepahaman pada 2 September 2026."
+    },
+    {
+     "p": "Kerja sama tersebut mencakup lima bidang utama, yaitu advokasi kebijakan dan regulasi, pengembangan bisnis dan pembiayaan, penguatan standar dan kompetensi SDM, penyampaian masukan terkait keberlanjutan implementasi, serta pengembangan program dan proyek percontohan."
+    },
+    {
+     "p": "Sinergi ini diharapkan mampu memperkuat koordinasi antara pelaku energi terbarukan, ketenagalistrikan, efisiensi energi, energi surya, dan jaringan cerdas guna mendukung percepatan realisasi program PLTS nasional."
+    },
+    {
+     "h": "Penguatan Industri dan SDM Menjadi Kunci Kemandirian Energi"
+    },
+    {
+     "p": "Selain aspek kebijakan, materi yang disampaikan juga menyoroti tantangan pengembangan industri manufaktur fotovoltaik dalam negeri."
+    },
+    {
+     "p": "Industri PLTS nasional telah berkembang melalui produksi dan perakitan modul surya. Namun, penguatan rantai pasok, peningkatan kemampuan riset dan pengembangan, serta penguasaan teknologi komponen utama masih menjadi pekerjaan penting."
+    },
+    {
+     "p": "Menurut paparan METI, pengembangan industri domestik perlu diarahkan tidak hanya pada peningkatan kapasitas produksi, tetapi juga pada penguasaan teknologi dan kemampuan menghasilkan inovasi yang memiliki daya saing."
+    },
+    {
+     "p": "Sejalan dengan pengembangan industri, kesiapan tenaga kerja turut menjadi perhatian."
+    },
+    {
+     "p": "Kebutuhan SDM energi surya mencakup seluruh rantai nilai, mulai dari manufaktur dan pengujian kualitas, perancangan sistem, konstruksi dan instalasi, pengoperasian dan pemeliharaan, hingga pengembangan teknologi PLTS, battery energy storage system (BESS), dan smart grid."
+    },
+    {
+     "p": "Untuk menjawab kebutuhan tersebut, materi METI mengusulkan peta jalan penguatan SDM periode 2027-2029 melalui harmonisasi standar kompetensi, pengembangan fasilitas pelatihan, peningkatan kapasitas tenaga teknik, serta penguatan sertifikasi profesi yang mendukung daya saing regional."
+    },
+    {
+     "h": "Memperkuat Sinergi Menuju Kemandirian Energi Nasional"
+    },
+    {
+     "p": "Partisipasi METI dalam Workshop Nasional Teknologi dan Inovasi Fotovoltaik 2026 merupakan bagian dari kontribusi asosiasi dalam mendukung pengembangan ekosistem energi terbarukan yang semakin terintegrasi."
+    },
+    {
+     "p": "Kolaborasi pemerintah, akademisi, industri, lembaga riset, dan komunitas menjadi fondasi penting untuk mendorong pemanfaatan potensi energi surya Indonesia secara optimal."
+    },
+    {
+     "p": "Melalui penguatan kebijakan, pengembangan kapasitas industri, peningkatan kompetensi SDM, dan perluasan jejaring kemitraan, METI berharap pengembangan teknologi fotovoltaik nasional dapat berjalan lebih cepat, berkelanjutan, dan memberikan manfaat ekonomi yang lebih luas."
+    },
+    {
+     "p": "METI terus berkomitmen mendorong percepatan transisi energi serta mendukung terwujudnya kemandirian energi Indonesia melalui pemanfaatan energi terbarukan."
+    }
+   ],
+   "topik": [
+    "surya",
+    "penyimpanan",
+    "jaringan",
+    "efisiensi",
+    "pembiayaan"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "meti-ajak-generasi-muda-berperan-dalam-ketahanan-energi-nasi",
+   "jenis": "liputan_kegiatan",
+   "judul": "METI Ajak Generasi Muda Berperan dalam Ketahanan Energi Nasional melalui Seminar Humaniora UNTAR",
+   "tanggal": "2026-11-25",
+   "kota": "Jakarta",
+   "foto": "/img/kegiatan/meti-ajak-generasi-muda-berperan-dalam-ketahanan-energi-nasi.webp",
+   "galeri": [
+    "/img/kegiatan/meti-ajak-generasi-muda-berperan-dalam-ketahanan-energi-nasi-1.webp"
+   ],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/meti-ajak-generasi-muda-berperan-dalam-ketahanan-energi-nasional-melalui-seminar-humaniora-untar",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Seminar",
+   "ringkasan": "Melalui Seminar Humaniora UNTAR, Cindy Nathania Salim, Wakil Sekretaris Jenderal III METI, mengajak sekitar 1.400 mahasiswa memahami pentingnya ketahanan energi, transisi energi berkeadilan, serta peran lintas disiplin dalam mendukung kemandirian energi dan pembangunan berkelanjutan.",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Masyarakat Energi Terbarukan Indonesia (METI) turut berpartisipasi sebagai narasumber dalam Seminar Humaniora Semester Ganjil Tahun Akademik 2026/2027 yang diselenggarakan oleh Universitas Tarumanagara (UNTAR), pada Rabu (25/11), di Kampus I UNTAR, Jakarta Barat."
+    },
+    {
+     "p": "Mengusung tema “Ketahanan Energi sebagai Pilar Asta Cita: Membangun Kemandirian Bangsa melalui Transisi Energi dalam Perspektif Humaniora”, kegiatan ini diikuti oleh sekitar 1.400 mahasiswa dari delapan fakultas di lingkungan UNTAR."
+    },
+    {
+     "p": "Dalam kesempatan tersebut, METI diwakili oleh Cindy Nathania Salim, Wakil Sekretaris Jenderal III METI, yang hadir sebagai narasumber mewakili Ketua Umum METI, Norman Ginting."
+    },
+    {
+     "p": "Seminar dibuka oleh Rektor Universitas Tarumanagara, Prof. Dr. Amad Sudiro, S.H., M.H., M.Kn., M.M., dan menghadirkan narasumber lainnya, yaitu Prof. Dr. Ir. Johni Jonatan Numberi, M.Eng., IPM., ASEAN Eng., serta Dr. Ir. Mohamad Fadhil Hasan, M.Sc."
+    },
+    {
+     "h": "Ketahanan Energi sebagai Fondasi Kemandirian Bangsa"
+    },
+    {
+     "p": "Dalam paparannya, Cindy menekankan bahwa ketahanan energi merupakan salah satu fondasi penting bagi pembangunan, pertumbuhan ekonomi, dan kesejahteraan masyarakat."
+    },
+    {
+     "p": "Ketahanan energi tidak hanya berkaitan dengan ketersediaan sumber energi, tetapi juga mencakup keterjangkauan, keandalan pasokan, kemampuan menghadapi gangguan, serta akses energi yang merata bagi seluruh masyarakat Indonesia."
+    },
+    {
+     "p": "Hal tersebut sejalan dengan Misi Kedua Asta Cita yang menempatkan swasembada energi sebagai bagian dari upaya memperkuat kemandirian bangsa."
+    },
+    {
+     "p": "METI juga menyoroti bahwa Indonesia masih menghadapi sejumlah tantangan dalam mewujudkan kemandirian energi, termasuk ketergantungan terhadap impor energi dan dominasi bahan bakar fosil dalam sistem kelistrikan nasional."
+    },
+    {
+     "p": "Berdasarkan data yang disampaikan dalam paparan, sekitar 83,97% kebutuhan LPG nasional masih dipenuhi melalui impor pada awal 2026, sementara batu bara menyumbang sekitar 68,2% produksi listrik nasional pada 2024."
+    },
+    {
+     "p": "Kondisi tersebut menunjukkan pentingnya diversifikasi sumber energi dan percepatan pemanfaatan potensi energi terbarukan dalam negeri."
+    },
+    {
+     "h": "Potensi Energi Terbarukan Indonesia Masih Sangat Besar"
+    },
+    {
+     "p": "Dalam sesi tersebut, METI turut mengangkat besarnya potensi energi terbarukan Indonesia yang belum dimanfaatkan secara optimal."
+    },
+    {
+     "p": "Dari total potensi energi terbarukan sekitar 3.687 GW, kapasitas terpasang hingga pertengahan 2026 baru mencapai sekitar 16,32 GW, atau kurang dari 1% dari keseluruhan potensi tersebut."
+    },
+    {
+     "p": "Energi surya, air, angin, panas bumi, dan bioenergi memiliki peran strategis untuk memperkuat kemandirian energi nasional, termasuk dalam menyediakan akses energi bagi masyarakat di wilayah kepulauan dan daerah tertinggal, terdepan, serta terluar (3T)."
+    },
+    {
+     "p": "Namun, pengembangan energi terbarukan tidak hanya membutuhkan kesiapan teknologi, melainkan juga dukungan kebijakan, investasi, pembangunan infrastruktur, dan penerimaan masyarakat."
+    },
+    {
+     "p": "Dalam konteks tersebut, METI menekankan bahwa percepatan transisi energi harus dilakukan secara terencana dan berkeadilan agar manfaatnya dapat dirasakan secara luas."
+    },
+    {
+     "h": "Perspektif Humaniora: Menempatkan Manusia sebagai Pusat Transisi Energi"
+    },
+    {
+     "p": "Salah satu pesan utama yang disampaikan METI adalah bahwa keberhasilan transisi energi tidak semata-mata ditentukan oleh pembangunan pembangkit atau penguasaan teknologi, tetapi juga oleh perilaku, kepedulian, dan tanggung jawab manusia dalam memanfaatkan energi."
+    },
+    {
+     "p": "Melalui pendekatan interaktif, Cindy mengajak mahasiswa memahami persoalan energi menggunakan analogi yang dekat dengan kehidupan sehari-hari, seperti baterai telepon genggam, penggunaan pendingin ruangan, serta pengelolaan listrik di rumah kos."
+    },
+    {
+     "p": "Pendekatan tersebut digunakan untuk mengajak mahasiswa memahami tiga pertanyaan mendasar dalam perspektif humaniora: siapa yang memiliki sumber daya, siapa yang menanggung dampak pemanfaatannya, dan apa tanggung jawab setiap individu."
+    },
+    {
+     "p": "METI juga memperkenalkan pesan sederhana “Atur, Matikan, Cabut” sebagai langkah praktis dalam membangun kebiasaan hemat energi."
+    },
+    {
+     "p": "Melalui kebiasaan mengatur penggunaan pendingin ruangan, mematikan peralatan listrik yang tidak diperlukan, dan mencabut pengisi daya yang tidak digunakan, mahasiswa diajak menyadari bahwa perubahan perilaku individu dapat menjadi bagian dari upaya efisiensi energi yang lebih luas."
+    },
+    {
+     "p": "Pendekatan humaniora juga menekankan pentingnya memastikan bahwa transisi energi memberikan manfaat yang adil, memperhatikan masyarakat terdampak, melindungi kelompok rentan, serta mempertimbangkan kepentingan generasi mendatang."
+    },
+    {
+     "h": "Mahasiswa Lintas Disiplin Memiliki Peran Strategis dalam Transisi Energi"
+    },
+    {
+     "p": "METI menegaskan bahwa pengembangan energi terbarukan tidak hanya menjadi tanggung jawab lulusan bidang teknik, tetapi juga membutuhkan kontribusi berbagai disiplin ilmu."
+    },
+    {
+     "p": "Mahasiswa ekonomi dan bisnis dapat berperan dalam pembiayaan dan pengembangan model usaha energi bersih. Bidang hukum diperlukan dalam penyusunan regulasi, kontrak, dan tata kelola proyek, sementara bidang teknologi informasi berkontribusi melalui pengelolaan data dan pengembangan jaringan listrik cerdas."
+    },
+    {
+     "p": "Di sisi lain, bidang kedokteran dan psikologi dapat mendukung kajian dampak kesehatan serta perubahan perilaku masyarakat, sedangkan ilmu komunikasi dan desain memiliki peran penting dalam meningkatkan literasi dan penerimaan publik terhadap transisi energi."
+    },
+    {
+     "p": "Melalui pendekatan lintas disiplin ini, mahasiswa didorong untuk mengembangkan riset, inovasi, dan kegiatan akademik yang berangkat dari persoalan nyata di masyarakat."
+    },
+    {
+     "p": "Cindy juga mengajak mahasiswa melihat berbagai program strategis nasional, seperti pengembangan PLTS, elektrifikasi transportasi, efisiensi energi, dan bioenergi, sebagai peluang untuk mengembangkan kompetensi, karier, riset, serta kewirausahaan di sektor ekonomi hijau."
+    },
+    {
+     "h": "Memperkuat Kolaborasi Kampus dan Ekosistem Energi Terbarukan"
+    },
+    {
+     "p": "Partisipasi METI dalam Seminar Humaniora UNTAR turut membuka peluang penguatan kolaborasi antara perguruan tinggi dan ekosistem energi terbarukan nasional."
+    },
+    {
+     "p": "Sejumlah peluang kerja sama yang diidentifikasi mencakup pengembangan riset terapan lintas fakultas, kegiatan magang dan praktik kerja lapangan, kuliah umum, pengabdian masyarakat, serta keterlibatan mahasiswa dalam program energi bersih di daerah."
+    },
+    {
+     "p": "METI juga mendorong keterlibatan generasi muda melalui METI Energi Muda, sebagai wadah pengembangan kapasitas, jejaring, dan partisipasi mahasiswa dalam mendukung percepatan transisi energi."
+    },
+    {
+     "p": "Salah satu pesan yang ditekankan dalam materi METI adalah:"
+    },
+    {
+     "p": "“Kemandirian bangsa dimulai dari manusianya.”"
+    },
+    {
+     "p": "Pesan tersebut menegaskan bahwa penguatan ketahanan energi nasional membutuhkan peran aktif seluruh elemen masyarakat, termasuk generasi muda, melalui perubahan perilaku, pengembangan kompetensi, dan kontribusi nyata dalam bidang keahlian masing-masing."
+    },
+    {
+     "p": "Melalui keikutsertaan dalam Seminar Humaniora UNTAR, METI terus memperkuat komitmennya dalam meningkatkan literasi energi, mendorong kolaborasi akademisi dan industri, serta mempersiapkan generasi muda sebagai penggerak transisi energi yang inklusif, berkeadilan, dan berkelanjutan."
+    },
+    {
+     "p": "Transisi energi bukan hanya tentang bagaimana energi dihasilkan, tetapi juga bagaimana energi dimanfaatkan secara bertanggung jawab untuk kesejahteraan masyarakat dan masa depan Indonesia."
+    }
+   ],
+   "topik": [
+    "surya",
+    "bayu",
+    "panas-bumi",
+    "penyimpanan",
+    "jaringan"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "meti-dorong-transformasi-potensi-energi-terbarukan-menjadi-p",
+   "jenis": "liputan_kegiatan",
+   "judul": "METI Dorong Transformasi Potensi Energi Terbarukan Menjadi Proyek Investasi yang Bankable dalam Peluncuran Climate Technopreneurship Programme",
+   "tanggal": "2026-11-23",
+   "kota": "Jakarta",
+   "foto": "/img/kegiatan/meti-dorong-transformasi-potensi-energi-terbarukan-menjadi-p.webp",
+   "galeri": [
+    "/img/kegiatan/meti-dorong-transformasi-potensi-energi-terbarukan-menjadi-p-1.webp"
+   ],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/meti-dorong-transformasi-potensi-energi-terbarukan-menjadi-proyek-investasi-yang-bankable-dalam-peluncuran-climate-technopreneurship-programme",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Seminar",
+   "ringkasan": "Lucila Ismoyo Rukmi, Wakil Sekretaris Jenderal II METI, menjadi narasumber dalam peluncuran Climate Technopreneurship Programme yang diselenggarakan Kementerian Ekonomi Kreatif bersama GGGI. METI menyoroti pentingnya kesiapan teknologi, kepastian regulasi, model bisnis, dan kolaborasi investasi untu",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Masyarakat Energi Terbarukan Indonesia (METI) turut berkontribusi dalam kegiatan Launching Climate Technopreneurship Programme yang diselenggarakan oleh Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif bersama Global Green Growth Institute (GGGI), pada Senin (23/11), di Thamrin Nine Ballroom, Jakarta Pusat."
+    },
+    {
+     "p": "Dalam kegiatan tersebut, METI diwakili oleh Lucila Ismoyo Rukmi, Wakil Sekretaris Jenderal II METI, sebagai salah satu narasumber dalam Panel 1 bertajuk “Mapping Climate Challenges & Opportunities in Indonesia: Prioritas dan Peluang Inovasi di Indonesia”. Sesi ini membahas berbagai tantangan dan peluang pengembangan inovasi iklim di Indonesia, khususnya dalam mendorong potensi energi terbarukan menjadi peluang usaha dan investasi yang konkret."
+    },
+    {
+     "p": "Dalam paparannya yang bertajuk “From Potentials to Bankable Projects: Climate Innovations that Actually Reach Financial Close and COD”, METI menyoroti pentingnya menjembatani kesenjangan antara besarnya potensi energi terbarukan Indonesia dengan realisasi proyek di lapangan."
+    },
+    {
+     "h": "Dari Potensi Energi Terbarukan Menuju Proyek yang Bankable"
+    },
+    {
+     "p": "Indonesia memiliki peluang besar dalam pengembangan energi terbarukan, mulai dari tenaga surya, angin, hidro, panas bumi, bioenergi, hingga sistem penyimpanan energi (Battery Energy Storage System/BESS). Berbagai target pengembangan kapasitas pembangkit dan penyimpanan energi dalam RUPTL 2025-2034 juga menunjukkan besarnya ruang pertumbuhan sektor ini."
+    },
+    {
+     "p": "Namun, besarnya potensi dan target kapasitas belum secara otomatis menjamin keberhasilan implementasi proyek. Tantangan utama justru terletak pada bagaimana memastikan suatu proyek memiliki kesiapan teknis, kelayakan ekonomi, kepastian regulasi, serta skema pembiayaan yang dapat diterima oleh investor dan lembaga keuangan."
+    },
+    {
+     "p": "METI menekankan bahwa proyek energi terbarukan yang bankable setidaknya perlu didukung oleh empat aspek fundamental, yaitu penilaian potensi sumber daya yang kredibel (credible resource assessment), struktur tarif yang realistis (realistic tariff), perjanjian jual beli listrik yang dapat dibiayai (bankable Power Purchase Agreement/PPA), serta jadwal pelaksanaan proyek yang realistis dan dapat dipenuhi (deliverable schedule)."
+    },
+    {
+     "p": "Dengan demikian, keberhasilan transisi energi tidak hanya diukur dari besarnya potensi atau jumlah proyek yang diumumkan, tetapi juga dari kemampuan mewujudkan proyek hingga mencapai financial close dan Commercial Operation Date (COD)."
+    },
+    {
+     "h": "Inovasi dan Kesiapan Teknologi sebagai Kunci Pengembangan Proyek"
+    },
+    {
+     "p": "Dalam sesi tersebut, METI juga mengidentifikasi sejumlah ruang inovasi yang dapat memperkuat kesiapan proyek energi terbarukan di Indonesia."
+    },
+    {
+     "p": "Beberapa di antaranya meliputi peningkatan kualitas pengukuran dan pemodelan sumber daya angin melalui teknologi seperti LiDAR dan SoDAR, pengembangan sistem PLTS yang terintegrasi dengan BESS, perencanaan konektivitas jaringan dan kesiapan infrastruktur transmisi, serta penguatan kemampuan industri lokal melalui pengembangan teknologi dan peningkatan Tingkat Komponen Dalam Negeri (TKDN)."
+    },
+    {
+     "p": "Selain aspek teknologi, perencanaan proyek juga perlu mempertimbangkan kinerja sepanjang siklus hidup aset, termasuk degradasi modul, kebutuhan penggantian komponen, pemeliharaan, dan peningkatan teknologi. Pendekatan tersebut diperlukan agar proyek tidak hanya layak pada tahap awal pembangunan, tetapi juga mampu beroperasi secara andal dan kompetitif dalam jangka panjang."
+    },
+    {
+     "h": "Membuka Peluang Bisnis dan Kolaborasi bagi Climate Technopreneurs"
+    },
+    {
+     "p": "METI turut menyoroti bahwa pengembangan inovasi iklim membuka berbagai peluang bisnis baru bagi startup, technopreneur, pengembang proyek, dan pelaku industri."
+    },
+    {
+     "p": "Empat area peluang yang diangkat meliputi:"
+    },
+    {
+     "p": "1. Data dan Forecasting: Pengembangan teknologi pengukuran, pemodelan, dan prakiraan sumber daya energi terbarukan untuk meningkatkan akurasi perencanaan proyek."
+    },
+    {
+     "p": "2. Storage dan Smart Grid: Pengembangan solusi penyimpanan energi dan integrasi jaringan listrik yang disesuaikan dengan kebutuhan sistem."
+    },
+    {
+     "p": "3. Smart Buildings: Pemanfaatan data bangunan untuk mengidentifikasi pemborosan energi dan meningkatkan efisiensi operasional."
+    },
+    {
+     "p": "4. Startup-Developer Partnerships: Kolaborasi antara startup dan pengembang proyek untuk menguji teknologi dalam proyek nyata serta membuka akses menuju komersialisasi dan pembiayaan."
+    },
+    {
+     "p": "Dalam konteks ini, inovasi akan memberikan nilai ekonomi apabila mampu menjawab permasalahan nyata, memiliki model bisnis yang layak, dan dapat diperluas penerapannya secara komersial."
+    },
+    {
+     "h": "Kepastian Regulasi dan Iklim Investasi yang Kondusif"
+    },
+    {
+     "p": "Aspek lain yang menjadi perhatian METI adalah pentingnya kepastian regulasi sebagai salah satu faktor utama dalam menarik investasi energi terbarukan."
+    },
+    {
+     "p": "Investor membutuhkan lingkungan usaha yang memiliki aturan konsisten, proses perizinan yang efisien, kepastian pengambilan keputusan, koordinasi antarlembaga yang baik, serta stabilitas kebijakan dalam jangka panjang."
+    },
+    {
+     "p": "Selain itu, inovasi teknologi perlu didukung oleh model bisnis yang jelas, pemahaman terhadap persyaratan regulasi dan perizinan, serta strategi untuk menjangkau pelanggan dan memperluas skala usaha."
+    },
+    {
+     "p": "Kepastian dan kemudahan berusaha bukan sekadar faktor administratif, melainkan bagian penting dari upaya menciptakan iklim investasi yang lebih menarik, cepat, dan dapat diprediksi bagi pengembangan proyek energi terbarukan."
+    },
+    {
+     "h": "Mendorong Ekosistem Inovasi Iklim yang Lebih Kuat"
+    },
+    {
+     "p": "Partisipasi METI dalam kegiatan ini mencerminkan pentingnya kolaborasi antara pemerintah, asosiasi, industri, lembaga keuangan, pengembang proyek, akademisi, dan pelaku startup dalam mempercepat pengembangan ekosistem inovasi iklim di Indonesia."
+    },
+    {
+     "p": "Melalui Climate Technopreneurship Programme, diharapkan semakin banyak inovasi dan solusi teknologi iklim yang tidak berhenti pada tahap pengembangan ide atau prototipe, tetapi mampu berkembang menjadi model bisnis yang berkelanjutan dan proyek yang siap diimplementasikan."
+    },
+    {
+     "p": "METI terus mendorong terciptanya ekosistem energi terbarukan yang tidak hanya berorientasi pada peningkatan kapasitas energi bersih, tetapi juga pada penguatan industri nasional, penciptaan peluang usaha, peningkatan investasi, dan pertumbuhan ekonomi hijau Indonesia."
+    },
+    {
+     "k": "“Indonesia tidak kekurangan potensi energi terbarukan maupun ide inovasi. Tantangan kita adalah bagaimana mengubah potensi dan inovasi tersebut menjadi proyek yang benar-benar siap dibiayai, layak secara komersial, dan dapat direalisasikan. Untuk itu, diperlukan sinergi antara kesiapan teknologi, kepastian regulasi, model bisnis yang kuat, dan kolaborasi antara startup dengan pengembang proyek.”"
+    }
+   ],
+   "topik": [
+    "surya",
+    "bayu",
+    "hidro",
+    "panas-bumi",
+    "penyimpanan"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "meti-dukung-roadmap-transisi-energi-pada-prasarana-penerbang",
+   "jenis": "liputan_kegiatan",
+   "judul": "METI Dukung Roadmap Transisi Energi pada Prasarana Penerbangan Polri",
+   "tanggal": "2026-11-12",
+   "kota": "Tangerang Selatan",
+   "foto": "/img/kegiatan/meti-dukung-roadmap-transisi-energi-pada-prasarana-penerbang.webp",
+   "galeri": [
+    "/img/kegiatan/meti-dukung-roadmap-transisi-energi-pada-prasarana-penerbang-1.webp",
+    "/img/kegiatan/meti-dukung-roadmap-transisi-energi-pada-prasarana-penerbang-2.webp",
+    "/img/kegiatan/meti-dukung-roadmap-transisi-energi-pada-prasarana-penerbang-3.webp"
+   ],
+   "media": "METI",
+   "url_sumber": "https://metiires.or.id/news/meti-dukung-roadmap-transisi-energi-pada-prasarana-penerbangan-polri",
+   "penulis": "Zakariya Arif Fikriyadi",
+   "kategori": "Seminar",
+   "ringkasan": "Melalui Workshop Roadmap EBT, METI mendorong integrasi PLTS, BESS, serta sistem kelistrikan on-grid dan off-grid guna memperkuat keandalan pasokan listrik pada fasilitas penerbangan Polri",
+   "kutipan": "",
+   "isi": [
+    {
+     "p": "Masyarakat Energi Terbarukan Indonesia (METI) turut berpartisipasi dalam Workshop Roadmap Pemanfaatan Energi Baru Terbarukan (EBT) pada Prasarana Penerbangan Polri yang diselenggarakan oleh Direktorat Kepolisian Udara (Ditpoludara) Korpolairud Baharkam Polri, Rabu (11/11), di Pondok Cabe, Tangerang Selatan."
+    },
+    {
+     "p": "METI diwakili oleh Wakil Ketua Umum I, Hokkop Situngkir, yang juga menjabat sebagai Direktur Biomassa PT PLN Energi Primer Indonesia (PLN EPI). Dalam kesempatan tersebut, Hokkop menyampaikan pentingnya pengembangan sistem kelistrikan berbasis energi terbarukan yang disesuaikan dengan karakteristik, lokasi, dan kebutuhan operasional masing-masing fasilitas penerbangan Polri."
+    },
+    {
+     "p": "Menurut Hokkop, pengembangan Pembangkit Listrik Tenaga Surya (PLTS) dapat dilakukan melalui berbagai pendekatan, baik melalui sistem yang terhubung dengan jaringan PLN (on-grid), kerja sama dengan pengembang swasta, maupun sistem kelistrikan mandiri (off-grid) untuk fasilitas penerbangan di wilayah perbatasan dan pulau-pulau terluar."
+    },
+    {
+     "p": "Integrasi PLTS dengan sistem penyimpanan energi berbasis baterai (Battery Energy Storage System/BESS) juga menjadi salah satu alternatif untuk memperkuat keandalan dan kontinuitas pasokan listrik, khususnya pada fasilitas yang memiliki keterbatasan akses jaringan kelistrikan."
+    },
+    {
+     "p": "Hokkop menekankan bahwa setiap fasilitas memiliki karakteristik kebutuhan listrik yang berbeda. Oleh karena itu, pemilihan konfigurasi sistem perlu mempertimbangkan kondisi jaringan, kebutuhan beban, dan tingkat keandalan pasokan yang diperlukan untuk mendukung operasional penerbangan."
+    },
+    {
+     "p": "Pendekatan tersebut sejalan dengan peran METI dalam mendorong pemanfaatan energi terbarukan melalui pengembangan teknologi, penguatan kerja sama lintas sektor, serta implementasi sistem kelistrikan yang andal dan berkelanjutan."
+    },
+    {
+     "h": "Ditpoludara Dorong Transformasi Sistem Kelistrikan Berkelanjutan"
+    },
+    {
+     "p": "Workshop dibuka oleh Kepala Subdirektorat Fasilitas Pemeliharaan dan Perbaikan (Kasubdit Fasharkan) Ditpoludara, Kombes Pol. Heri Setianto, S.E., M.M., yang mewakili Direktur Kepolisian Udara Korpolairud Baharkam Polri, Brigjen Pol. Dadan, S.H., M.H."
+    },
+    {
+     "p": "Dalam sambutannya, Heri menekankan bahwa pemanfaatan energi terbarukan di lingkungan penerbangan Polri harus memperhatikan keselamatan penerbangan, keandalan pasokan listrik, serta keberlanjutan operasional."
+    },
+    {
+     "p": "Pengembangan infrastruktur kelistrikan berbasis energi terbarukan membutuhkan perencanaan teknis yang matang dan sinergi antara kementerian, lembaga riset, BUMN, asosiasi, serta pelaku industri."
+    },
+    {
+     "p": "Sementara itu, Project Leader PRANA, Kombes Pol. Dr. I Dewa Nyoman Agung Dharma Wijaya, S.H., M.H., menjelaskan bahwa program PRANA (Planning, Resilience, Assessment, New Energy, Accountability) dikembangkan untuk mendorong transformasi tata kelola energi di lingkungan Ditpoludara."
+    },
+    {
+     "p": "Program ini dilatarbelakangi oleh kebutuhan penguatan keandalan sistem kelistrikan, pengembangan infrastruktur energi terbarukan, serta peningkatan kompetensi teknis personel dalam mendukung operasional penerbangan Polri."
+    },
+    {
+     "p": "Melalui PRANA, Ditpoludara berupaya membangun sistem pasokan listrik yang lebih tangguh, terencana, dan berkelanjutan untuk mendukung berbagai tugas kepolisian, termasuk patroli udara, pengamanan wilayah, penanggulangan bencana, dan misi kemanusiaan."
+    },
+    {
+     "h": "Sinergi Pemangku Kepentingan untuk Roadmap EBT 2026-2028"
+    },
+    {
+     "p": "Selain METI, workshop turut menghadirkan narasumber dari Kementerian Perhubungan, Kementerian Energi dan Sumber Daya Mineral (ESDM), serta Badan Riset dan Inovasi Nasional (BRIN)."
+    },
+    {
+     "p": "Pembahasan mencakup pengembangan PLTS atap pada fasilitas penerbangan, integrasi BESS, penerapan Smart Microgrid, serta penguatan sistem kelistrikan untuk menjamin kontinuitas pasokan listrik pada fasilitas operasional yang bersifat kritis."
+    },
+    {
+     "p": "Dari aspek keselamatan penerbangan, pengembangan PLTS juga perlu memperhatikan potensi pantulan cahaya, penempatan peralatan kelistrikan, serta kompatibilitas dengan sistem komunikasi dan navigasi penerbangan."
+    },
+    {
+     "p": "Kegiatan ini turut ditandai dengan penandatanganan Surat Komitmen Bersama antara Ditpoludara Korpolairud Baharkam Polri, Kementerian ESDM, dan BRIN sebagai langkah awal pengembangan tata kelola energi berkelanjutan."
+    },
+    {
+     "p": "Hasil workshop menjadi landasan penyusunan Roadmap Pemanfaatan EBT 2026-2028, dengan rencana awal pengembangan proyek percontohan PLTS atap di hanggar dan gedung Mako Ditpoludara Pondok Cabe, termasuk kajian integrasi teknologi Smart Microgrid dan BESS."
+    },
+    {
+     "p": "Melalui partisipasi dalam forum ini, METI mendukung penguatan kolaborasi antara pemerintah, lembaga riset, penyedia energi, dan pelaku industri dalam mengembangkan infrastruktur kelistrikan berbasis energi terbarukan yang sesuai dengan kebutuhan operasional penerbangan."
+    },
+    {
+     "p": "Ke depan, pengembangan sistem kelistrikan berbasis energi terbarukan di lingkungan penerbangan Polri diharapkan dapat memperkuat ketahanan pasokan listrik, mengurangi ketergantungan pada sumber energi konvensional, serta menjadi model penerapan infrastruktur energi berkelanjutan pada fasilitas strategis lainnya."
+    }
+   ],
+   "topik": [
+    "surya",
+    "biomassa-sampah",
+    "penyimpanan",
+    "jaringan",
+    "transisi-adil"
+   ],
+   "tag": [
+    "METI"
+   ],
+   "org_ids": [
+    "en_9d908c0d85",
+    "l_7278e0528a",
+    "l_973f60de15"
+   ],
+   "proyek_ids": [],
+   "regulasi_ids": [],
+   "tanggal_ambil": "2026-12-25"
+  },
   {
    "id": "meti-dorong-peluang-ekonomi-energi-terbarukan-yang-melibatka",
    "jenis": "liputan_kegiatan",
@@ -54,7 +878,7 @@
    "org_ids": [],
    "proyek_ids": [],
    "regulasi_ids": [],
-   "tanggal_ambil": "2026-11-07"
+   "tanggal_ambil": "2026-12-25"
   },
   {
    "id": "courtesy-meeting-pengurus-harian-meti-dengan-utusan-khusus-p",
@@ -103,7 +927,7 @@
    "org_ids": [],
    "proyek_ids": [],
    "regulasi_ids": [],
-   "tanggal_ambil": "2026-11-07"
+   "tanggal_ambil": "2026-12-25"
   },
   {
    "id": "meti-sampaikan-selamat-kepada-dirut-pln-yang-baru-siap-dukun",
@@ -150,7 +974,7 @@
    "org_ids": [],
    "proyek_ids": [],
    "regulasi_ids": [],
-   "tanggal_ambil": "2026-11-07"
+   "tanggal_ambil": "2026-12-25"
   },
   {
    "id": "siaran-pers-dua-tahun-pemerintahan-prabowo-meti-apresiasi-tr",
@@ -262,7 +1086,7 @@
    "org_ids": [],
    "proyek_ids": [],
    "regulasi_ids": [],
-   "tanggal_ambil": "2026-11-07"
+   "tanggal_ambil": "2026-12-25"
   },
   {
    "id": "32115d8676",
@@ -284,7 +1108,9 @@
     "karbon"
    ],
    "tag": [],
-   "org_ids": [],
+   "org_ids": [
+    "in_55021b70c7"
+   ],
    "proyek_ids": [],
    "regulasi_ids": [],
    "tanggal_ambil": "2026-11-07"
@@ -433,8 +1259,10 @@
     "METIxIAITB"
    ],
    "org_ids": [
+    "en_9d908c0d85",
     "ix_arko",
-    "p_10e0dde689"
+    "p_10e0dde689",
+    "pm_00b67x9e389"
    ],
    "proyek_ids": [],
    "regulasi_ids": [],

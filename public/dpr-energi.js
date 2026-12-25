@@ -11,7 +11,7 @@ import { kursiProv, saringAnggota } from "/cerita_hitung.js";
 import { num, L, tautan, pilBukti } from "/sistem_umum.js";
 
 const $ = (id) => document.getElementById(id);
-const TOPIK = ["ruu-ebet", "power-wheeling", "nuklir", "pltu", "tkdn"];
+const TOPIK = ["ruu-ebet", "power-wheeling", "nuklir", "pltu", "tkdn", "surya", "bauran", "akses"];
 let d = null, fFraksi = "semua", fTopik = "semua", fProv = "", petaIo = null;
 const namaProv = (k) => PROV[k]?.[0] || k;
 const fr = (id) => d.fraksi.find((f) => f.id === id);

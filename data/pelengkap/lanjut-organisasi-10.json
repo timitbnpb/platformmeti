@@ -1,0 +1,240 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "su_ed074ff5",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62217251234"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.pln.co.id"
+   }
+  },
+  {
+   "id": "p_0ed65b38b8",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corporate.communication@denera.co.id"
+     ],
+     "telepon": [
+      "+622150822026"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://denera.co.id/kontak"
+   }
+  },
+  {
+   "id": "p_7b70728bb7",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@geodipa.co.id"
+     ],
+     "telepon": [
+      "+62217982925"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.geodipa.co.id/hubungi-kami/"
+   }
+  },
+  {
+   "id": "pm_96562xbec1f",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "kalla.care@kalla.co.id"
+     ],
+     "telepon": [
+      "+624113000103"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://kalla.co.id/contact"
+   }
+  },
+  {
+   "id": "p_10e0dde689",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "pertaminanre@pertamina.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://pertaminanre.com/id/hubungi-kami"
+   }
+  },
+  {
+   "id": "in_f702e0408e",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@ibvogt.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.ibvogt.com/"
+   }
+  },
+  {
+   "id": "pm_f8479x13a71",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@soma-inc.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.soma-inc.com/"
+   }
+  },
+  {
+   "id": "in_0b9f1d6242",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "info@upcrenewables.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://upcrenewables.com/"
+   }
+  },
+  {
+   "id": "in_4f5283b206",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+827075111114"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.komipo.co.kr/eng/main/main.do"
+   }
+  },
+  {
+   "id": "in_034df13777",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "ap_investor@aboitizpower.com"
+     ],
+     "telepon": [
+      "+63322314031"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://aboitizpower.com/contact-us"
+   }
+  },
+  {
+   "id": "in_9d25098c0a",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+6629985000"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.egco.com/en/investor-relations/information-inquiry/contact"
+   }
+  },
+  {
+   "id": "in_7906ed1464",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+4748085500"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.scatec.com/en/contact/"
+   }
+  },
+  {
+   "id": "pm_2bf70x9366e",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+62264201972"
+     ]
+    },
+    "lokasi": {
+     "kota": "Purwakarta",
+     "provinsi": "Jawa Barat"
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.jasatirta2.co.id/kontak",
+    "lokasi": "https://www.jasatirta2.co.id/kontak"
+   },
+   "ganti": [
+    "lokasi"
+   ]
+  },
+  {
+   "id": "en_5523a34681",
+   "isi": {
+    "kontak": {
+     "telepon": [
+      "+622157994600"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.amman.co.id/contact-us"
+   }
+  },
+  {
+   "id": "ix_keen",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corporate.secretary@kencanaenergy.com"
+     ],
+     "telepon": [
+      "+622158900791"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.kencanaenergy.com/contact"
+   }
+  },
+  {
+   "id": "ix_arko",
+   "isi": {
+    "kontak": {
+     "surel": [
+      "corporate.secretary@arkora.com"
+     ],
+     "telepon": [
+      "+622150333144"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak": "https://www.arkora-hydro.com/en/contact"
+   }
+  }
+ ]
+}

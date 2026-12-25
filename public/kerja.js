@@ -175,21 +175,23 @@ function gambarPeta() {
 /* ---------- pasokan SDM vokasi vs kebutuhan (Hipotesis) ---------- */
 function titikPasokan() {
   const m = {};
-  for (const p of V.prodi) m[p.provinsi] = (m[p.provinsi] || 0) + 1;
+  for (const p of [...V.prodi, ...V.smk]) m[p.provinsi] = (m[p.provinsi] || 0) + 1;
   for (const l of V.lsp) if (l.provinsi) m[l.provinsi] = (m[l.provinsi] || 0) + 1;
   return m;
 }
 const topKebutuhan = () => Object.entries(perProvinsi()).filter(([k]) => k !== "tanpa").sort((a, b) => b[1] - a[1]).slice(0, 12);
 function bagianVokasi() {
   const ada = titikPasokan(), top = topKebutuhan().slice(0, 10), celah = top.filter(([k]) => !ada[k]).length;
-  const prodi = V.prodi.map((p) => `<li class="kj-prodi"><img src="/img/provinsi/${esc(p.provinsi)}.png" width="28" height="28" alt="" loading="lazy"><div><b>${esc(p.kampus)}</b><span>${esc(p.nama)}, ${esc(namaProv(p.provinsi))}</span></div><a class="jm-tbl" href="${esc(httpsAman(p.sumber_url))}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}<span>${esc(t("kj.vk.sumber"))}</span></a></li>`).join("");
+  const prodiHtml = (p, kampus) => `<li class="kj-prodi"><img src="/img/provinsi/${esc(p.provinsi)}.png" width="28" height="28" alt="" loading="lazy"><div><b>${esc(kampus)}</b><span>${esc(p.nama)}, ${esc(namaProv(p.provinsi))}</span></div><a class="jm-tbl" href="${esc(httpsAman(p.sumber_url))}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}<span>${esc(t("kj.vk.sumber"))}</span></a></li>`;
+  const prodi = V.prodi.map((p) => prodiHtml(p, p.kampus)).join("");
   return exHtml({
     id: "vokasi", ikon: "wisuda", topik: t("kj.ey.vokasi"), judulHtml: hlHtml("kj.t.vokasi", `${celah} ${t("kj.vk.dari")} ${top.length}`) + ` <span class="jm-pil jm-pil-warn">${esc(t("an.hipotesis"))}</span>`,
     subHtml: esc(t("kj.s.vokasi", { prodi: angka(V.prodi.length), lsp: angka(V.lsp.length) })), aksiHtml: aksiHtml({ csv: false }),
     isiHtml: `<div class="kj-petabagi"><div id="kjPetaV" class="kj-petaw"></div><div id="kjCelah" class="ih-bagan"></div></div>
       <p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.vk.baca"))}</span></p>
       <h3 class="kj-sub">${esc(t("kj.vk.prodi"))}</h3><ul class="kj-prodi-l">${prodi}</ul>
-      <p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.vk.celah", { smk: angka(V.smk.length), lsp0: angka(V.lsp.filter((l) => !l.provinsi).length) }))}</span></p>
+      <h3 class="kj-sub">${esc(t("kj.vk.smk"))}</h3><ul class="kj-prodi-l">${V.smk.map((p) => prodiHtml(p, p.sekolah)).join("")}</ul>
+      <p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.vk.celah"))}</span></p>
       ${sumberLipat(V.sumber.map((x) => ({ sumber: x.penerbit, halaman: x.judul, url: x.url, tanggal: V.diperbarui })))}`,
   });
 }
@@ -199,8 +201,8 @@ function gambarVokasi() {
   if (geo) {
     const W = 1000, H = 440, jalur = jalurPerProvinsi(geo, W, H).filter((j) => j.d), maks = Math.max(1, ...Object.values(ada));
     el.innerHTML = `<svg class="ih-svg kj-peta" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="${esc(t("kj.vk.peta"))}">${jalur.map((j) => {
-      const n = ada[j.kode] || 0, pr = V.prodi.filter((p) => p.provinsi === j.kode).length, ls = V.lsp.filter((l) => l.provinsi === j.kode).length;
-      return `<path class="kj-q kj-q${kuintil(n, maks)}" d="${j.d}" tabindex="0" data-tip="${esc(namaProv(j.kode))}" data-th="${esc(tipHtml(namaProv(j.kode), [[t("kj.tip.prodi"), angka(pr)], [t("kj.tip.lsp"), angka(ls)]], { img: `/img/provinsi/${j.kode}.png` }))}"/>`;
+      const n = ada[j.kode] || 0, pr = V.prodi.filter((p) => p.provinsi === j.kode).length, sk = V.smk.filter((p) => p.provinsi === j.kode).length, ls = V.lsp.filter((l) => l.provinsi === j.kode).length;
+      return `<path class="kj-q kj-q${kuintil(n, maks)}" d="${j.d}" tabindex="0" data-tip="${esc(namaProv(j.kode))}" data-th="${esc(tipHtml(namaProv(j.kode), [[t("kj.tip.prodi"), angka(pr)], [t("kj.tip.smk"), angka(sk)], [t("kj.tip.lsp"), angka(ls)]], { img: `/img/provinsi/${j.kode}.png` }))}"/>`;
     }).join("")}</svg><div class="kj-lg" aria-label="${esc(t("kj.lg"))}">${[1, 2, 3, 4, 5].map((q) => `<span><i class="kj-q kj-q${q}"></i></span>`).join("")}<small>${esc(t("kj.lg.rendah"))}</small><small>${esc(t("kj.lg.tinggi"))}</small></div>`;
   } else el.innerHTML = `<p class="jm-bantu">${esc(t("kj.peta_gagal"))}</p>`;
   $("kjCelah").innerHTML = batangSvg({

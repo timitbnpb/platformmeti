@@ -11,14 +11,21 @@ const kodeNama = new Map(wilayah.map((w) => [norma(w.nama), w.kode]));
 const ALIAS = { diyogyakarta: '34', daerahistimewayogyakarta: '34', daerahkhususibukotajakarta: '31', banggkabelitung: '19', bangkabelitung: '19' };
 const kode = (s) => kodeNama.get(norma(s)) || ALIAS[norma(s)] || null;
 
-export const BOBOT = { rued: 30, perda: 25, wkp: 20, berita: 15, oss: 10 };
+// OSS tidak diberi bobot: tidak ada data publik per provinsi, jadi komponennya selalu kosong.
+export const BOBOT = { rued: 30, perda: 25, wkp: 20, berita: 15 };
 const ruedJson = baca('rued.json'), rued = ruedJson.baris, regulasi = baca('regulasi.json').baris, wkp = baca('wkp.json').baris, berita = baca('berita.json').baris;
 const idRued = new Set([...rued, ...(ruedJson.riwayat || [])].map((r) => r.perda_id));
 const EBT = new Set(['perencanaan', 'perizinan', 'karbon', 'penyimpanan', 'surya', 'bioenergi', 'insentif', 'hidro', 'panas_bumi', 'efisiensi', 'energi_baru_umum', 'harga']);
+// Bukan dokumen pendukung perizinan: pencabutan, peraturan yang sudah dicabut, formasi jabatan, pembentukan perusahaan daerah.
+const BUKAN = /^pencabutan\b|formasi jabatan|pembentukan perusahaan daerah/i;
+const kunciCabut = (r, nomor, tahun) => `${r.instansi_penerbit}|${Number(nomor)}|${tahun}`;
+const dicabut = new Set(regulasi.map((r) => { const m = /^pencabutan .*?nomor (\d+) tahun (\d{4})/i.exec(r.judul); return m && kunciCabut(r, m[1], m[2]); }).filter(Boolean));
 const perdaProv = new Map();
 for (const r of regulasi) {
   if (r.jenis !== 'perda' || idRued.has(r.id) || !/^Pemerintah Provinsi /.test(r.instansi_penerbit || '')) continue;
-  if (!(r.topik || []).some((t) => EBT.has(t))) continue;
+  // perda ketenagalistrikan bertopik "jaringan": mengatur izin usaha listrik, jadi ikut dihitung
+  if (!(r.topik || []).some((t) => EBT.has(t) || (t === 'jaringan' && /listrik/i.test(r.judul)))) continue;
+  if (BUKAN.test(r.judul) || dicabut.has(kunciCabut(r, r.nomor, r.tahun))) continue;
   const k = kode(r.instansi_penerbit.replace('Pemerintah Provinsi ', ''));
   if (k) (perdaProv.get(k) || perdaProv.set(k, []).get(k)).push({ id: r.id, judul: r.judul, tahun: r.tahun, url: r.url_sumber, pdf: r.url_pdf });
 }

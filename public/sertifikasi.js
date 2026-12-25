@@ -9,14 +9,20 @@ import { muatTeks, tt, L, num, tgl, tautan as tautanHtml, seksi, catatan as cata
 const $ = (id) => document.getElementById(id);
 const JENIS = ["semua", "orang", "produk", "bangunan", "pembangkit", "organisasi", "karbon"];
 const ISIAN = ["prinsip", "kriteria", "dokumen", "cara", "lembaga", "lama", "biaya", "masa"];
-let d = null, jenis = "semua";
+let d = null, lsp = [], jenis = "semua";
+// Skema orang yang dicocokkan ke skema LSP di peta vokasi (kerja_vokasi.json).
+const POLA_LSP = { "manajer-energi": /manajer energi/i, "auditor-energi": /auditor energi/i, "teknisi-plts": /^(?!supervisor)(?!.*\bpju\b).*(teknisi|pemasang|pelaksana).*(surya|plts)/i };
+const lspHtml = (s) => {
+  const cocok = POLA_LSP[s.id] ? lsp.filter((l) => l.skema_ebt?.some((x) => POLA_LSP[s.id].test(x))) : [];
+  return cocok.length ? `<dt>${esc(tt("f.lsp"))}</dt><dd>${cocok.map((l) => tautanHtml(l.sumber_url, l.nama)).join(", ")}</dd>` : "";
+};
 
 const butir = (k) => ({ sumber: d.sumber[k].judul, url: d.sumber[k].url, tanggal: d.sumber[k].tanggal_periksa });
 const isianHtml = (s, k) => `<dt>${esc(tt("f." + k))}</dt><dd>${s[k] ? `${esc(L(s[k]))} <small>${tautanHtml(d.sumber[s[k].s].url, tt("sumber"))}</small>` : `<span class="jm-bantu">${esc(tt("kosong"))}</span>`}</dd>`;
 
 function daftar() {
   const tampil = d.skema.filter((s) => jenis === "semua" || s.jenis === jenis);
-  $("isi-skema").innerHTML = `<div class="inf-qa">${tampil.map((s) => `<details id="s-${esc(s.id)}"><summary><span>${esc(L(s.nama))}</span> <span class="jm-pil">${esc(tt("j." + s.jenis))}</span></summary><div class="inf-jawab"><dl>${ISIAN.map((k) => isianHtml(s, k)).join("")}</dl></div></details>`).join("")}</div>`;
+  $("isi-skema").innerHTML = `<div class="inf-qa">${tampil.map((s) => `<details id="s-${esc(s.id)}"><summary><span>${esc(L(s.nama))}</span> <span class="jm-pil">${esc(tt("j." + s.jenis))}</span></summary><div class="inf-jawab"><dl>${ISIAN.map((k) => isianHtml(s, k)).join("")}${lspHtml(s)}</dl></div></details>`).join("")}</div>`;
 }
 
 function gambar() {
@@ -45,7 +51,7 @@ function gambar() {
 async function muat() {
   const isi = $("isi");
   isi.innerHTML = hantuHtml(6);
-  try { [d] = await Promise.all([muatData("sertifikasi.json"), muatTeks("sertifikasi")]); } catch { return tampilGalat(isi, muat); }
+  try { [d, , { lsp }] = await Promise.all([muatData("sertifikasi.json"), muatTeks("sertifikasi"), muatData("kerja_vokasi.json").catch(() => ({ lsp: [] }))]); } catch { return tampilGalat(isi, muat); }
   isi.innerHTML = `<div id="s-masa"></div><div id="s-skema"></div>`;
   $("s-masa").addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("f.skema"), tt("f.masa"), tt("sumber")], ...d.skema.filter((s) => s.masa?.th).map((s) => [L(s.nama), L(s.masa), d.sumber[s.masa.s].url])]; });
   $("s-skema").addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("f.skema"), ...ISIAN.map((k) => tt("f." + k))], ...d.skema.map((s) => [L(s.nama), ...ISIAN.map((k) => (s[k] ? L(s[k]) : tt("kosong")))])]; });

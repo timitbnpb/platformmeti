@@ -90,6 +90,16 @@
    "judul": "BNSP: skema LSP BBPVP Serang",
    "url": "https://bnsp.go.id/lsp/bbpvp-serang",
    "tanggal_periksa": "2026-12-25"
+  },
+  "pnbp": {
+   "judul": "PP 19/2025 (jenis dan tarif PNBP Kementerian ESDM)",
+   "url": "https://peraturan.bpk.go.id/Download/381682/PP%20Nomor%2019%20Tahun%202025.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "edge_tarif": {
+   "judul": "IFC, tarif sertifikasi EDGE per penyedia",
+   "url": "https://edgebuildings.com/certify/certifiers-pricing/edge-certification-pricing/",
+   "tanggal_periksa": "2026-12-25"
   }
  },
  "skema": [
@@ -125,6 +135,11 @@
     "en": "3 years",
     "s": "skttk",
     "th": 3
+   },
+   "biaya": {
+    "id": "PNBP nomor registrasi: Rp50.000 (operator atau pelaksana), Rp75.000 (teknisi atau analis), Rp100.000 (ahli). Sertifikat yang diterbitkan Menteri: Rp250.000, Rp450.000, atau Rp650.000 menurut jenjang. Biaya uji di lembaga sertifikasi terpisah.",
+    "en": "State fee for the registration number: Rp50,000 (operator), Rp75,000 (technician or analyst), Rp100,000 (expert). Certificates issued by the Minister: Rp250,000, Rp450,000 or Rp650,000 by level. The certification body's test fee is separate.",
+    "s": "pnbp"
    }
   },
   {
@@ -390,6 +405,11 @@
     "id": "Tingkat dasar tidak perlu diperpanjang",
     "en": "The base level needs no renewal",
     "s": "edge"
+   },
+   "biaya": {
+    "id": "Lewat GBC Indonesia: pendaftaran Rp2,7 juta, sertifikasi Rp35 juta (di bawah 5.000 m²), Rp55 juta (5.000 sampai 10.000 m²), atau Rp75 juta (di atas 10.000 m²). Belum termasuk pajak dan jasa auditor.",
+    "en": "Through GBC Indonesia: registration Rp2.7 million, certification Rp35 million (under 5,000 m²), Rp55 million (5,000 to 10,000 m²) or Rp75 million (over 10,000 m²). Excludes taxes and auditor fees.",
+    "s": "edge_tarif"
    }
   },
   {
@@ -429,6 +449,11 @@
     "id": "Izin usaha penyediaan tenaga listrik (IUPTLU atau IUPTLS) atau identitas pemilik instalasi, lokasi dengan titik koordinat, jenis dan kapasitas instalasi, gambar instalasi dan tata letak, diagram satu garis, spesifikasi peralatan utama, dan standar yang dipakai (Pasal 32).",
     "en": "Electricity business licence (IUPTLU or IUPTLS) or installation owner identity, location with coordinates, installation type and capacity, installation and layout drawings, single line diagram, main equipment specifications and the standards used (Article 32).",
     "s": "slo"
+   },
+   "biaya": {
+    "id": "PNBP nomor registrasi untuk pembangkit: Rp150.000 (kepentingan umum) atau Rp75.000 (kepentingan sendiri). Biaya pemeriksaan dan pengujian oleh lembaga inspeksi terpisah.",
+    "en": "State fee for the registration number for power plants: Rp150,000 (public supply) or Rp75,000 (own use). Inspection and testing by the inspection body is charged separately.",
+    "s": "pnbp"
    }
   },
   {

@@ -20,7 +20,7 @@ test("tiap butir: jenis sah, judul dua bahasa, tanggal, tautan sumber, tanpa em 
     assert.ok(JENIS.includes(p.jenis), p.id);
     assert.ok(p.judul.id && p.judul.en && p.ringkas.id && p.ringkas.en, p.id);
     assert.match(p.tanggal, /^\d{4}-\d{2}(-\d{2})?$/, p.id);
-    assert.ok(p.tanggal <= "2026-11-09", `tanggal di masa depan: ${p.id}`);
+    assert.ok(p.tanggal <= D.dibangun_pada, `tanggal di masa depan: ${p.id}`);
     assert.ok(/^https:\/\//.test(p.sumber.url) || /^\/[a-z]/.test(p.sumber.url), `sumber: ${p.id}`);
     assert.ok(p.sumber.label, p.id);
     for (const h of p.halaman) assert.ok(HALAMAN.has(h), `${p.id}: halaman ${h}`);

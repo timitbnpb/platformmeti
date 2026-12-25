@@ -115,7 +115,7 @@ export function bangun() {
 
   baris.sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.id.localeCompare(b.id));
   return {
-    lapis: 'publik', dibangun_pada: '2026-11-09', jumlah: baris.length, baris,
+    lapis: 'publik', dibangun_pada: '2026-12-25', jumlah: baris.length, baris,
     catatan: 'Hanya dokumen dan pernyataan METI yang sudah publik, tiap butir dengan tanggal dan tautan sumber. Dokumen internal METI tidak dimuat; posisi METI hanya butir 1-22 (RDPU Komisi XII, 8 Sep 2026) dan hanya jumlahnya.',
     celah: ['Hanya dokumen yang sudah punya tautan publik yang dimuat; dokumen tanpa tautan publik tidak ditayangkan.', 'Tahap RUU EBET menurut arsip METI dan berita, belum dicek ke situs DPR .'],
   };
