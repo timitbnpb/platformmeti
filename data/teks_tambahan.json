@@ -9,8 +9,8 @@
    "Government rules and processes from {n} data groups in one feed"
   ],
   "pn.sub": [
-   "Terbaru dulu. Hanya baris bersumber situs pemerintah (domain go.id); siaran METI dan berita media tidak masuk.",
-   "Newest first. Only rows sourced from government sites (go.id domain); METI releases and media news are excluded."
+   "Terbaru dulu. Hanya entri dari situs pemerintah (domain go.id). Siaran METI dan berita media tidak masuk.",
+   "Newest first. Only entries from government sites (go.id domain). METI releases and media news are excluded."
   ],
   "pn.tab": [
    "Sumber umpan",
@@ -98,19 +98,19 @@
   ],
   "mx.topik": [
    "Matriks program x teknologi",
-   "Programme x technology matrix"
+   "Program x technology matrix"
   ],
   "mx.judul": [
    "{n} dari {p} program tertaut ke teknologi lewat {k} aturan",
-   "{n} of {p} programmes link to a technology through {k} rules"
+   "{n} of {p} programs link to a technology through {k} rules"
   ],
   "mx.sub": [
    "Sel berisi aturan dasar program yang ditandai bertopik teknologi itu; pilih nama aturan untuk membukanya.",
-   "A cell lists the programme's legal basis tagged with that technology; select a rule name to open it."
+   "A cell lists the program's legal basis tagged with that technology; select a rule name to open it."
   ],
   "mx.cara": [
-   "Cara menghitung (EST): aturan dasar tiap program dicocokkan dengan basis regulasi lewat alamat sumbernya, lalu topik teknologi aturan itu menentukan kolom. Aturan yang belum ada di basis regulasi atau tidak bertopik teknologi tidak muncul; tanda - berarti belum ada penandaan, bukan berarti tidak diatur.",
-   "How it is computed (EST): each programme's legal basis is matched to the regulation base by source address, and the technology topic of that rule sets the column. Rules not in the base or without a technology topic do not appear; - means not tagged, not unregulated."
+   "Cara menghitung (EST): aturan dasar tiap program dicocokkan dengan basis data regulasi lewat alamat sumbernya. Topik teknologi aturan itu menentukan kolomnya. Aturan yang belum ada di basis data atau tidak bertopik teknologi tidak muncul. Tanda - berarti belum ada penandaan, bukan berarti tidak diatur.",
+   "How it is computed (EST): each program's legal basis is matched to the regulation database by source address. The technology topic of that rule sets the column. Rules that are not in the database or have no technology topic do not appear. A - means not tagged, not unregulated."
   ],
   "tek.surya": [
    "Surya",
@@ -145,15 +145,15 @@
    "Nuclear"
   ],
   "pn.bln.judul": [
-   "{n} butir dalam {m} bulan terakhir data, terbanyak {bulan} dengan {v}",
+   "{n} entri dalam {m} bulan terakhir data, terbanyak {bulan} dengan {v}",
    "{n} items in the last {m} months of data, most in {bulan} with {v}"
   ],
   "pn.bln.tip": [
-   "{bulan}: {n} butir",
+   "{bulan}: {n} entri",
    "{bulan}: {n} items"
   ],
   "pn.bln.catatan": [
-   "Grafik memuat {n} dari {m} butir pada tab {set} sesuai saringan, per bulan tanggal terbit. Tanpa tanggal bulanan: {t}. Sumber: tautan resmi tiap butir.",
+   "Grafik memuat {n} dari {m} entri pada tab {set} sesuai saringan, per bulan tanggal terbit. Tanpa tanggal bulanan: {t}. Sumber: tautan resmi tiap entri.",
    "The chart covers {n} of {m} filtered items on the {set} tab, by publication month. Without a monthly date: {t}. Source: the official link on each item."
   ],
   "pn.tw.label": [
@@ -219,28 +219,28 @@
    "non-PLN {x}%, lagging {y}%"
   ],
   "sebar.catatan": [
-   "Tiap titik satu provinsi: {n} dari {m}. Tanpa data: {kosong}. Garis putus-putus adalah median; enam titik terjauh dari median diberi nama. Sumbu datar: ESDM 2024; sumbu tegak: IDM 2024.",
-   "One dot per province: {n} of {m}. No data: {kosong}. Dashed lines are medians; the six dots furthest from the median are named. Horizontal axis: ESDM 2024; vertical axis: IDM 2024."
+   "Tiap titik satu provinsi: {n} dari {m}. Tanpa data: {kosong}. Garis putus-putus adalah median. Enam titik terjauh dari median diberi nama. Sumbu datar: ESDM 2024. Sumbu tegak: IDM 2024.",
+   "One dot per province: {n} of {m}. No data: {kosong}. Dashed lines are medians. The six dots furthest from the median are named. Horizontal axis: ESDM 2024. Vertical axis: IDM 2024."
   ],
   "db.judul": [
-   "Porsi desa maju dan mandiri naik di {n} dari {m} provinsi yang basis desanya sebanding; kenaikan terbesar di {top}, {a}% menjadi {b}%",
-   "The share of advanced and self-reliant villages rose in {n} of {m} provinces with a comparable village base; largest rise in {top}, {a}% to {b}%"
+   "Porsi desa maju dan mandiri naik di {n} dari {m} provinsi yang jumlah desanya sebanding; kenaikan terbesar di {top}, {a}% menjadi {b}%",
+   "The share of advanced and self-reliant villages rose in {n} of {m} provinces with comparable village counts; largest rise in {top}, {a}% to {b}%"
   ],
   "db.tip": [
    "{th} {v}% (perubahan {d} poin)",
    "{th} {v}% (change {d} points)"
   ],
   "db.basis": [
-   "Basis berbeda: {a} desa pada 2023, {b} pada 2024",
-   "Different base: {a} villages in 2023, {b} in 2024"
+   "Jumlah desa berbeda: {a} pada 2023, {b} pada 2024",
+   "Different village counts: {a} in 2023, {b} in 2024"
   ],
   "db.ke": [
    "ke",
    "to"
   ],
   "db.catatan": [
-   "EST: hitungan platform, desa maju ditambah mandiri dibagi jumlah desa berstatus IDM pada tahun yang sama. Urut menurut selisih. {k} provinsi bertanda * diletakkan di bawah dan tidak dihitung di judul karena jumlah desa berstatusnya berubah lebih dari 5% (antara lain pemekaran atau cakupan berbeda), sehingga selisihnya tidak boleh dibaca sebagai perubahan nyata: {beda}. Digambar {n} dari {m} provinsi; tanpa data 2023: {kosong}. Diperiksa {tanggal}.",
-   "EST: platform calculation, advanced plus self-reliant villages divided by villages with an IDM status in the same year. Sorted by change. {k} provinces marked * are placed at the bottom and left out of the title because their count of villages with a status changed by more than 5% (including new provinces or different coverage), so the difference should not be read as real change: {beda}. {n} of {m} provinces drawn; no 2023 data: {kosong}. Checked {tanggal}."
+   "EST: hitungan platform, yaitu desa maju ditambah mandiri dibagi jumlah desa berstatus IDM pada tahun yang sama. Urut menurut selisih. Provinsi bertanda * ({k}) diletakkan di bawah dan tidak dihitung di judul. Jumlah desa berstatusnya berubah lebih dari 5%, antara lain karena pemekaran atau cakupan berbeda. Selisihnya tidak boleh dibaca sebagai perubahan nyata: {beda}. Digambar {n} dari {m} provinsi. Tanpa data 2023: {kosong}. Diperiksa {tanggal}.",
+   "EST: platform calculation, advanced plus self-reliant villages divided by villages with an IDM status in the same year. Sorted by change. Provinces marked * ({k}) are placed at the bottom and left out of the title. Their count of villages with a status changed by more than 5%, for reasons such as new provinces or different coverage. Their differences should not be read as real change: {beda}. {n} of {m} provinces are drawn. No 2023 data: {kosong}. Checked {tanggal}."
   ]
  }
 }

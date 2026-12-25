@@ -3,7 +3,7 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { buktiHtml, buktiAtau } from "/inti/bukti.js";
 import { esc, ikon, debounce } from "/inti/umum.js";
-import { t, tanggal, bahasa } from "/i18n.js";
+import { t, ada, tanggal, bahasa } from "/i18n.js";
 import { exHtml, sumberHtml, cariHtml, pilihHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
@@ -85,8 +85,8 @@ const inisial = (n) => String(n || "?").replace(/\(.*?\)/g, "").split(/\s+/).fil
 const warna = (n) => [...String(n)].reduce((a, c) => (a + c.charCodeAt(0)) % 5, 0);
 const lg = (n) => { const f = LOGO.find(([re, u]) => u && re.test(n)); const u = f ? f[1] : logoOrg("", n)[0]; return `<span class="met-lg${u ? "" : " met-m" + warna(n)}">${u ? `<img src="${esc(u)}" alt="" loading="lazy" decoding="async" data-galat="hapus">` : esc(inisial(n))}</span>`; };
 const BUKTI_TB = { resmi: ["jm-pil-ok", "perisai"], "via-pihak-ketiga": ["met-p-kajian", "tautan"], "kata-pihak": ["met-p-kata", "orang"], media: ["jm-pil-warn", "berita"], kajian: ["met-p-kajian", "kajian"] };
-const labDs = (k) => { const x = "met.ds." + k; const v = t(x); return v === x ? k.replace(/_/g, " ") : v; };
-const labBk = (k) => { const x = "met.bk." + k; const v = t(x); return v === x ? k : v; };
+const labDs = (k) => { const x = "met.ds." + k; return ada(x) ? t(x) : k.replace(/_/g, " "); };   // ada() dulu: t() atas kunci yang tidak ada mengunduh kamus penuh
+const labBk = (k) => { const x = "met.bk." + k; return ada(x) ? t(x) : k; };
 const pilBukti = (k) => { if (!k) return "-"; const [kls, ik] = BUKTI_TB[k] || ["", "info"]; return buktiAtau(k, `<span class="jm-pil met-pbk ${kls}">${ikon(ik, 14)}<span>${esc(labBk(k))}</span></span>`); };
 const URUT = { sumber: (r) => r.judul, dataset: (r) => labDs(r.dataset), lisensi: (r) => r.lisensi || "~", tahun: (r) => r.tahun ?? 0, diperbarui: (r) => r.diperbarui || "", bukti: (r) => r.tingkat_bukti || "~" };
 function sumberRows() {

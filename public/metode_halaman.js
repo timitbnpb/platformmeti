@@ -43,7 +43,7 @@ export const HALAMAN = [
   { g: "indeks", id: "strategi", ik: "tingkat", href: "/target#strategi", st: ["kesenjangan", "peta", "radar", "konsentrasi", "uang", "sinyal"] },
   { g: "indeks", id: "insight", ik: "insight", href: "/insight", l: n("ins.cara", 1, 4), lihat: "metode-kartu" },
   { g: "indeks", id: "rapor", ik: "presentasi", href: "/target#rapor", k: RP.map((x) => ["met.rp." + x + ".j", "met.rp." + x, "met.rp." + x + ".rumus"]) },
-  { g: "indeks", id: "berita-analisis", ik: "berita", href: "/berita", k: ["ramai", "isu", "tren", "tier", "desak", "keb", "dunia"].map((x) => ["brt.an." + x + ".ey", "brt.an." + x + ".cara"]) },
+  { g: "indeks", id: "berita-analisis", ik: "berita", href: "/berita", k: ["ramai", "isu", "tren", "tier", "keb", "dunia"].map((x) => ["brt.an." + x + ".ey", "brt.an." + x + ".cara"]) },
   { g: "biaya", id: "biaya-listrik", ik: "kalkulator", href: "/investasi#biaya", k: [...["lcoe", "banding", "ebtfosil", "modul", "bpp"].map((x) => ["bl.ey." + x, "bl.n." + x]), ...["hba", "dmo", "tarif", "subsidi", "bbm"].map((x) => ["psl.ey." + x, "psl.n." + x])] },
   { g: "biaya", id: "model-keuangan", ik: "kalkulator", href: "/investasi#model", l: ["mk.m.l1", "mk.m.l2", "mk.m.l3", "mk.m.l4", "mk.m.l5"], r: ["mk.m.f1", "mk.m.f2"], b: ["mk.m.b1", "mk.m.b2"] },
   { g: "biaya", id: "emisi-dihindari", ik: "kalkulator", href: "/karbon#saing", l: n("kb2.hd.m.l", 1, 3), r: ["kb2.hd.m.r1"], s: ["kb2.hd.m.s1"], b: ["kb2.hd.batas"] },

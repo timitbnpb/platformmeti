@@ -73,6 +73,8 @@ export function bangun() {
       { id: 'Jumlah manajer dan auditor energi bersertifikat terbaru, serta pangsa perempuan sektor EBT Indonesia, tidak terbit; angka tertua 2021 dan global IRENA dipakai sebagai pembanding.', en: 'Latest certified energy managers and auditors, and the women share of Indonesia\'s RE sector, are not published; the 2021 figures and the global IRENA figure serve as benchmarks.' },
     ],
   };
+  // tiga aturan di tab Efisiensi disalin dari katalog hukum supaya halaman tidak mengunduh seluruh katalog (363 KB)
+  hasil.aturan = baca('public/data/hukum/katalog.json').dok.filter((r) => ['pp-33-2023', 'permen-esdm-8-2025', 'permen-esdm-14-2012'].includes(r.id));
   for (const x of bacaPelengkap('akses_energi.json')) pasang(hasil, x);
   return hasil;
 }
@@ -92,6 +94,7 @@ export function periksa(o) {
   const sp = o.spklu.pulau.baris.reduce((s, w) => s + w.unit, 0);
   if (sp !== o.spklu.deret[0].jumlah) g.push('spklu pulau != nasional');
   if (o.spklu.provinsi.baris.reduce((s, r) => s + r.unit, 0) > o.spklu.provinsi.total_nasional) g.push('spklu provinsi > nasional');
+  if (o.aturan.length !== 3) g.push('aturan efisiensi tidak lengkap di katalog hukum');
   if (JSON.stringify(o).includes('—')) g.push('em dash');
   return g;
 }

@@ -1,4 +1,5 @@
 {
  "id": { "peta.tanpa": "tanpa data", "peta.label": "Peta provinsi Indonesia", "peta.rendah": "rendah", "peta.tinggi": "tinggi", "tabel.no": "No" },
- "en": { "peta.tanpa": "no data", "peta.label": "Map of Indonesian provinces", "peta.rendah": "low", "peta.tinggi": "high", "tabel.no": "No" }
+ "en": { "peta.tanpa": "no data", "peta.label": "Map of Indonesian provinces", "peta.rendah": "low", "peta.tinggi": "high", "tabel.no": "No" },
+ "zh": { "peta.tanpa": "暂无数据", "peta.label": "印尼各省地图", "peta.rendah": "低", "peta.tinggi": "高", "tabel.no": "序号" }
 }

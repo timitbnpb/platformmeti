@@ -262,7 +262,7 @@ function kepala(r, jenis, periode) {
 
 async function referensi() {
   if (S.ref) return;
-  const [orgs, reg, proyek] = await Promise.all([muatData("organisasi.json").then((o) => o.baris).catch(() => []), muatData("regulasi.json").then((o) => new Map(o.baris.map((x) => [x.id, x]))).catch(() => new Map()), muatData("proyek.json").then((o) => o.baris).catch(() => [])]);
+  const [orgs, reg, proyek] = await Promise.all([muatData("organisasi.json?ringkas").then((o) => o.baris).catch(() => []), muatData("regulasi.json").then((o) => new Map(o.baris.map((x) => [x.id, x]))).catch(() => new Map()), muatData("proyek.json").then((o) => o.baris).catch(() => [])]);
   const pemb = proyek.filter((x) => !/^wb_/.test(x.id));
   S.ref = { orgs, reg, regSampai: [...reg.values()].reduce((m, x) => (x.tanggal_ditetapkan > m ? x.tanggal_ditetapkan : m), ""), pembTotal: pemb.length, pembDenganNilai: pemb.filter((x) => (x.nilai_investasi || []).length).length };
 }

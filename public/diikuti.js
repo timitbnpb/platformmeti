@@ -12,9 +12,9 @@ import { namaProvinsi } from "/profil_tampil.js";
 await mulaiHalaman();
 const akar = document.getElementById("isi");
 const IK = { proyek: "proyek", organisasi: "direktori", provinsi: "wilayah", regulasi: "regulasi", tender: "peluang" };
-const BERKAS = { proyek: "proyek", organisasi: "organisasi", regulasi: "regulasi" };
+const BERKAS = { proyek: "proyek", organisasi: "organisasi?ringkas", regulasi: "regulasi" };
 const tautan = (jenis, ref) => jenis === "topik" ? rumahTopik(ref) : (jenis === "proyek" ? "/p/" : jenis === "organisasi" ? "/o/" : jenis === "provinsi" ? "/wilayah/" : jenis === "regulasi" ? "/regulasi?id=" : jenis === "topik" ? "/topik?id=" : "") + (jenis === "tender" ? "/proyek#tender" : encodeURIComponent(ref));
-const muatData = (n) => fetch(`/data/${n}.json`).then((r) => r.json()).then((d) => new Map(d.baris.map((x) => [x.id, x]))).catch(() => new Map());
+const muatData = (n) => fetch(`/data/${n.replace(/(\?|$)/, ".json$1")}`).then((r) => r.json()).then((d) => new Map(d.baris.map((x) => [x.id, x]))).catch(() => new Map());
 
 let NAMA = {};
 async function siapkanNama(jenisAda) {

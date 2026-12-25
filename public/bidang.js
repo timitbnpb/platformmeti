@@ -36,7 +36,7 @@ const FOTO_BIDANG = { organisasi: KEG, advokasi: BR("transisi-berkeadilan"), pen
 let dipakai = new Set();
 const ambilFoto = (f) => { if (!f || dipakai.has(f)) return ""; dipakai.add(f); return f; };
 /* lencana angka dari data yang sudah ada: href -> [berkas, kunci i18n]; diisi sesudah render, galat = tanpa lencana */
-const ANGKA = { "/direktori?tampil=lembaga": ["organisasi", "bid.b.institusi"], "/regulasi": ["regulasi", "bid.b.regulasi"], "/program": ["program", "bid.b.program"] };
+const ANGKA = { "/direktori?tampil=lembaga": ["organisasi?ringkas", "bid.b.institusi"], "/regulasi": ["regulasi", "bid.b.regulasi"], "/program": ["program", "bid.b.program"] };
 const simpan = new Map();
 const jumlah = (n) => { if (!simpan.has(n)) simpan.set(n, fetch(`/data/${n}.json`).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => d.jumlah ?? d.baris?.length ?? null).catch(() => { simpan.delete(n); return null; })); return simpan.get(n); };
 const KUNCI = '<svg class="jm-ik" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';

@@ -46,5 +46,29 @@
   "so.t.bioenergi": "Bioenergy",
   "so.t.penyimpanan": "Storage",
   "so.t.hidrogen": "Hydrogen"
+ },
+ "zh": {
+  "so.topik": "世界最优与印尼",
+  "so.judul": "地热：印尼装机造价是最优基准的 {k} 倍",
+  "so.sub": "各技术的世界基准、印尼数值及差距。差距在此计算（EST）。",
+  "so.gambar": "以基准 = 100 计的印尼成本（EST）",
+  "so.tek": "技术",
+  "so.ukuran": "指标",
+  "so.dunia": "世界基准",
+  "so.id": "印度尼西亚",
+  "so.jarak": "差距（EST）",
+  "so.mahal": "贵 {p}%",
+  "so.murah": "便宜 {p}%",
+  "so.poin": "低 {p} 个百分点",
+  "so.beda_tahun": "年份不同",
+  "so.kosong": "暂无数据",
+  "so.cara": "基准并不总是表现最好的国家：如只有全球平均值，则采用该值。印尼 2019 和 2020 年数字较旧。本页面尚无技术成熟度等级（TRL）数据。",
+  "so.t.surya": "太阳能",
+  "so.t.angin": "风能",
+  "so.t.air": "水电",
+  "so.t.panas-bumi": "地热",
+  "so.t.bioenergi": "生物能源",
+  "so.t.penyimpanan": "储能",
+  "so.t.hidrogen": "氢能"
  }
 }

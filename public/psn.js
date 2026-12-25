@@ -156,7 +156,7 @@ function tampilTip(id, pt) {
   tip.style.top = Math.max(8, Math.min($("psnKanvas").clientHeight - tip.offsetHeight - 8, pt.y + 14)) + "px";
 }
 function bukaPeta() {
-  muatMapLibre().then(() => {
+  muatMapLibre($("psnKanvas")).then(() => {
     peta = new maplibregl.Map({ container: "psnKanvas", style: gaya(), bounds: BATAS_ID, minZoom: 2, maxZoom: 12, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     peta.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-left");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

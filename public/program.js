@@ -319,7 +319,7 @@ function bukaPeta(g) {
   $("pgPanel").innerHTML = pts.toSorted((a, z) => (z.kap ?? -1) - (a.kap ?? -1)).slice(0, 60).map((r) => `<button type="button" class="jm-pg-pt" data-id="${esc(r.id)}"><span>${esc(r.nama)}</span><small>${esc(r.prov || "-")}, ${kapTeks(r)}</small></button>`).join("");
   $("pgPanel").addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (b) sorot(pts.find((p) => p.id === b.dataset.id)); });
   if (innerWidth >= 1000) { geserPanel($("pgLapis"), { kunci: "lapis" }); geserPanel($("pgDrawer"), { kunci: "drawer" }); }
-  muatMapLibre().then(() => {
+  muatMapLibre(el).then(() => {
     if (!el.isConnected) return;
     const b = new maplibregl.LngLatBounds();
     for (const p of pts) b.extend([p.lng, p.lat]);

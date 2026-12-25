@@ -32,7 +32,7 @@ export async function pasangTahukah(wadah, fmt) {
   if (!jumlah) return;
   let i = Math.floor(Math.random() * jumlah);
   const gambar = () => {
-    const k = kamus[fmt.bahasaData()] || kamus.id, f = susunFakta(data, kamus.id)[i];
+    const k = { ...kamus.id, ...kamus[fmt.bahasaData()], ...kamus[fmt.bahasa?.()] }, f = susunFakta(data, kamus.id)[i];
     const tt = (kunci, p = {}) => String(k[kunci] ?? kamus.id[kunci] ?? "").replace(/\{(\w+)\}/g, (m, n) => p[n] ?? m);
     const n = fmt.angka(f.nilai, { desimal: f.desimal }), u = f.sumber.url;
     const sumberHtml = () => (u ? `<a href="${esc(u)}"${u.startsWith("/") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(f.sumber.judul)}</a>` : esc(f.sumber.judul));

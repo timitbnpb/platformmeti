@@ -138,7 +138,7 @@ function lapisPeta() {
   siapC = true; filterC();
 }
 function bukaPetaC() {
-  muatMapLibre().then(() => {
+  muatMapLibre($("inCKanvas")).then(() => {
     petaC = new maplibregl.Map({ container: "inCKanvas", style: gaya(), bounds: BATAS_C, fitBoundsOptions: { padding: padPeta() }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     petaC.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-left");
     petaC.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
@@ -368,7 +368,7 @@ function segarkanH() { // chrome sudah berubah; data berat menyusul
   intensitas(); tabelH();
 }
 function bukaPetaH() {
-  muatMapLibre().then(() => {
+  muatMapLibre($("inHKanvas")).then(() => {
     petaH = new maplibregl.Map({ container: "inHKanvas", style: gaya(), bounds: BATAS_C, fitBoundsOptions: { padding: padPeta() }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     petaH.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-left");
     petaH.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

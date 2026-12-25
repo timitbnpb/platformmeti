@@ -11,13 +11,14 @@ const BERKAS = {
   m: "/data/jaringan_modul.json", riset: "/data/riset/jaringan.json", curt: "/data/riset/curtailment.json", ps: "/data/riset/pumped_storage_offshore.json",
   ke: "/data/keandalan.json", pi: "/data/pendanaan_internasional.json", org: "/data/organisasi_ringkas.json", lain: "/data/global/pemasok_lain.json",
 };
-export async function muatSemua() {
-  await Promise.all(Object.entries(BERKAS).map(async ([k, f]) => {
-    try { const r = await fetch(f, { credentials: "same-origin" }); D[k] = r.ok ? await r.json() : null; } catch { D[k] = null; }
-  }));
-  R.D.orgAda = new Set((D.org?.baris || []).map((b) => b.id)); // namaOrg/orgHref (rg3_umum) membaca himpunan ini
-  return D;
-}
+const janji = {};
+/** Unduh berkas yang diminta tab, sekali per halaman. 404 = null (tab menampilkan keadaan kosong); unduhan gagal = melempar dan bisa diminta lagi. */
+export const muatData = (kunci = []) => Promise.all(kunci.map((k) => (janji[k] ??= (async () => {
+  const r = await fetch(BERKAS[k], { credentials: "same-origin" });
+  if (!r.ok && r.status !== 404) throw new Error(k);
+  D[k] = r.ok ? await r.json() : null;
+  if (k === "org") R.D.orgAda = new Set((D.org?.baris || []).map((b) => b.id)); // namaOrg/orgHref (rg3_umum) membaca himpunan ini
+})().catch((e) => { delete janji[k]; throw e; }))));
 export const berisi = (k, f = "baris") => Array.isArray(D[k]?.[f]) && D[k][f].length > 0;
 /** Teks dua bahasa {id,en} milik data -> bahasa halaman. */
 export const L = (o) => (o == null ? "" : typeof o === "string" ? o : o[document.documentElement.lang !== "id" ? "en" : "id"] || o.id || "");

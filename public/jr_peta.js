@@ -153,6 +153,7 @@ function pasangKJ(kj) {
   peta.on("mousemove", (e) => {
     const f = cari(e), id = f?.properties?.id, h = f && !/^jr-(rc|ln)$/.test(f.layer.id) ? IDX.get(id) : null;
     peta.getCanvas().style.cursor = f ? "pointer" : "";
+    if (f?.layer.id === "jr-kr-hit") siapRs(); // popup ruas terisi pada gerak berikutnya
     if (!f) { pop.remove(); sorot(null); return; }
     if (h) pop.setLngLat(e.lngLat).setHTML(`<div class="rg3-tipm"><b>${esc(nm(h.j, h.o))}</b><span><em>${esc(t("kj.peta.jenis." + h.j))}</em><strong>${h.o.kv ? esc(num(h.o.kv)) + " kV" : h.o.mw ? esc(num(h.o.mw)) + " MW" : "-"}</strong></span></div>`).addTo(peta);
   });
@@ -356,7 +357,8 @@ function kartu(j, o) {
   for (const el of pn.querySelectorAll("[data-h]")) el.style.height = el.dataset.h + "%";
   for (const el of pn.querySelectorAll("[data-c]")) el.style.background = `var(${el.dataset.c})`;
 }
-function pilih(id, terbangKe = true) {
+async function pilih(id, terbangKe = true) {
+  if (S.kj) await siapRs();
   const h = IDX.get(id); if (!h) return;
   if (h.j === "rpb" || h.j === "kaw") { S.sel = id; kartuLapis(h.j, h.o); tampilKartu(true); setSel(h.j, h.o); if (terbangKe) terbang(h.j, h.o); const u = new URL(location.href); u.searchParams.set("fokus", id); history.replaceState(null, "", u); return; }
   S.sel = id; kartu(h.j, h.o);
@@ -381,16 +383,23 @@ async function muatKembaran() {
   if (ringkas?.meta?.celah?.length && ge("kj-celah")) ge("kj-celah").innerHTML = daftarCelah(ringkas.meta.celah);
   if (ringkas?.meta?.tanggal && ge("kj-sub-tgl")) ge("kj-sub-tgl").textContent = t("kj.per", { tgl: tglTeks(ringkas.meta.tanggal) });
   pasangKJ(S.kj);
-  nanti(async () => {
-    const [rsb, jl] = await Promise.all([muatKJ("rs"), muatKJ("jl")]);
-    if (!peta || !rsb?.rs) return;
-    indeksRs(S.kj, rsb, jl?.jl || []);
-    peta.getSource("kj-rs")?.setData(fiturRuas(S.kj));
-    tandai();
-    bukaFokus();
-    nanti(muatLP);
-  });
+  const fokus = new URLSearchParams(location.search).get("fokus");
+  if (!fokus) return;
+  await siapRs();
+  if (!IDX.has(fokus)) await siapLP();
+  bukaFokus();
 }
+/** Ruas dan jalur (berkas terbesar) baru diunduh saat dipakai: kursor di atas ruas, kartu objek, mode sistem atau tunggal, ?fokus=. */
+let rsP = null, lpP = null;
+const siapRs = () => (rsP ??= (async () => {
+  const [rsb, jl] = await Promise.all([muatKJ("rs"), muatKJ("jl")]);
+  if (!peta || !rsb?.rs) return;
+  indeksRs(S.kj, rsb, jl?.jl || []);
+  peta.getSource("kj-rs")?.setData(fiturRuas(S.kj));
+  tandai();
+})());
+/** Lapis rencana pembangkit dan kawasan beban mati sejak awal: diunduh saat dinyalakan atau dirujuk ?fokus=. */
+const siapLP = () => (lpP ??= muatLP());
 
 async function pasangOsm() {
   const [tr, gi] = await Promise.all(["/geo/transmisi.json", "/geo/gardu.json"].map((u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null)));
@@ -446,13 +455,13 @@ function pasangLP() {
   for (const d of defs) if (!peta.getLayer(d.id)) peta.addLayer(d);
   vis();
 }
-/** lapis.json dimuat sesudah kembaran inti; objek dimasukkan ke IDX agar ?fokus= dan klik bekerja. */
+/** Objek lapis dimasukkan ke IDX agar ?fokus= dan klik bekerja. */
 async function muatLP() {
   const L = await muatKJ("lapis"); if (!L?.rencana_pb || !peta) return;
   S.lp = L;
   for (const o of L.rencana_pb) IDX.set(o.id, { j: "rpb", o });
   for (const o of L.kawasan) IDX.set(o.id, { j: "kaw", o });
-  pasangLP(); segarLegenda(); bukaFokus();
+  pasangLP(); segarLegenda();
 }
 const gl = (g, lb) => (g ? `<li><span>${esc(lb)}</span>${IDX.has(g.id) ? `<button type="button" class="kj-lnk2" data-pilih="${esc(g.id)}">${esc(g.nama)}</button>` : `<span>${esc(g.nama)}</span>`}<b>${esc(num(g.km, 1))} km${g.kv ? ` <small>${esc(g.kv)} kV</small>` : ""}</b></li>` : "");
 const ang = (v, sat, lb) => `<div class="kj-ang"><b>${v == null ? "-" : esc(num(v, Number.isInteger(v) ? 0 : 1))}${v != null && sat ? ` <small>${esc(sat)}</small>` : ""}</b><span>${esc(lb)}</span></div>`;
@@ -515,14 +524,14 @@ export function mulai(el) {
       <div id="jr-pn-isi" aria-live="polite"></div></div>`;
   bawahSlot("peta").innerHTML = `<div class="kj-mode" id="kj-mode" role="group" aria-label="${esc(t("kj.peta.mode.j"))}">${mode}</div><ul class="kj-legbar" id="kj-leg" aria-label="${esc(t("kj.peta.legenda"))}"></ul>`;
   el.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-lp]"); if (b) { const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", String(on)); nyala(b.dataset.lp, on); nanti(segarLegenda); return; }
+    const b = e.target.closest("[data-lp]"); if (b) { const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", String(on)); nyala(b.dataset.lp, on); nanti(segarLegenda); if (on && S.kj && (b.dataset.lp === "rencana" || b.dataset.lp === "kawasan")) siapLP(); return; }
     const p = e.target.closest("[data-pilih]"); if (p) { pilih(p.dataset.pilih); return; }
     if (e.target.closest("#kj-reset") || e.target.closest("[data-reset]")) aturUlang();
     else if (e.target.closest("[data-kembali]")) tutupKartu();
   });
   bawahSlot("peta").addEventListener("click", (e) => {
     const m = e.target.closest("[data-mode]");
-    if (m && S.kj) { S.mode = m.dataset.mode; for (const x of ge("kj-mode").children) x.setAttribute("aria-pressed", String(x === m)); nanti(terapkanMode); }
+    if (m && S.kj) { S.mode = m.dataset.mode; for (const x of ge("kj-mode").children) x.setAttribute("aria-pressed", String(x === m)); nanti(() => { terapkanMode(); if (S.mode !== "tegangan") siapRs(); }); }
   });
   const q = new URLSearchParams(location.search).get("ruas");
   nanti(async () => { await bangunPeta(); if (q) detail(q); });

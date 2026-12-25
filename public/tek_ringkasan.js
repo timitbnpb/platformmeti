@@ -3,7 +3,7 @@
    ini tidak dirender. Turunan (jumlah) berpil EST. INP: satu-satunya kontrol adalah tombol "tampilkan semua" proyek. */
 import { t, ada, tanggal } from "/i18n.js";
 import { navLokal, pasangLokal, perLayar } from "/inti/paginasi.js";
-import { esc, ikon, hantuHtml, fotoBerita } from "/inti/umum.js";
+import { esc, ikon, hantuHtml, fotoBerita, saatDekat } from "/inti/umum.js";
 import { exHtml, terkaitHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { tautProvinsi, tautOrg } from "/inti/tautan.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -264,7 +264,7 @@ export async function mulai(el) {
   el.innerHTML = hantuHtml(6);
   const ambil = (n) => muat(n).catch(() => null);
   [PEL, RUPTL, PROY, RANTAI, TKDN, REG, ORG, BER, FOTO, WKP, ATAP] = await Promise.all(
-    ["peluang", "ruptl", "proyek", C.rantai ? "rantai_plts" : null, C.tkdn ? "tkdn" : null, "regulasi", "organisasi", "berita", "berita_foto", C.wkp ? "wkp" : null, C.atap ? "plts_atap" : null].map((n) => (n ? ambil(n) : null)),
+    ["peluang", "ruptl", "proyek", C.rantai ? "rantai_plts" : null, C.tkdn ? "tkdn" : null, "regulasi", "organisasi?ringkas", "berita", "berita_foto", C.wkp ? "wkp" : null, C.atap ? "plts_atap" : null].map((n) => (n ? ambil(n) : null)),
   );
   const terpadu = await ambil("proyek_terpadu"); if (PROY && terpadu) PROY = { ...PROY, baris: barisRinci(terpadu, PROY) };   // daftar yang sama dengan /proyek dan hub
   if (!PEL && !PROY && !REG && !BER) { el.replaceChildren(); tampilGalat(el, () => location.reload()); return; }
@@ -273,7 +273,7 @@ export async function mulai(el) {
   pasangBar(el);
   const wProduk = el.appendChild(document.createElement("div")); wProduk.hidden = true;
   pasangProdukTerkait(wProduk, { j: "tek", k: KODE });
-  terkaitHtml("teknologi", KODE).then((h) => { if (h && el.isConnected) el.insertAdjacentHTML("beforeend", h); });
+  saatDekat(wProduk.previousElementSibling, () => terkaitHtml("teknologi", KODE).then((h) => { if (h && el.isConnected) el.insertAdjacentHTML("beforeend", h); }));
   /* logo yang gagal dimuat dicabut (cadangan monogram) (tanpa atribut on*) */
   el.addEventListener("error", (e) => {
     const im = e.target;

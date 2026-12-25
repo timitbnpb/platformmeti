@@ -263,12 +263,12 @@ export function pasarListrik() {
   const fm = (x, d = 0) => x.toLocaleString('id-ID', { maximumFractionDigits: d });
   const fe = (x, d = 0) => x.toLocaleString('en-US', { maximumFractionDigits: d });
   const jenis = (k) => sp.reduce((a, x) => a + (x.kapasitas_terpasang_mw[k] || 0), 0);
-  const kap = jenis('total'), pltu = jenis('PLTU/MT'), terb = jenis('PLTS') + jenis('PLTB') + jenis('PLTA/M') + jenis('PLTP') + jenis('PLT Bio');
+  const kap = jenis('total'), pltu = jenis('PLTU/MT') + jenis('PLTGB'), terb = jenis('PLTS') + jenis('PLTB') + jenis('PLTA/M') + jenis('PLTP') + jenis('PLT Bio');
   const rt = kl.reduce((a, x) => a + (x.rumah_tangga_berlistrik_jumlah || 0), 0);
   const re = kl.filter((x) => Number.isFinite(x.rasio_elektrifikasi_persen)).sort((a, b) => a.rasio_elektrifikasi_persen - b.rasio_elektrifikasi_persen);
   return [
     T(`Kapasitas terpasang seluruh pengusaha (PLN dan nonPLN) 2025: ${fm(kap)} MW, jumlah 38 provinsi (EST; Statistik Ketenagalistrikan 2025).`, `Installed capacity of all operators (PLN and non-PLN) in 2025: ${fe(kap)} MW, the sum of 38 provinces (EST; Electricity Statistics 2025).`),
-    T(`Komposisi: kategori PLTU/MT ${fm(pltu)} MW (${fm((pltu / kap) * 100, 1)} persen); hidro, panas bumi, surya, bayu, dan bio ${fm(terb)} MW (${fm((terb / kap) * 100, 1)} persen) (EST).`, `Mix: the PLTU/MT category ${fe(pltu)} MW (${fe((pltu / kap) * 100, 1)} percent); hydro, geothermal, solar, wind and bio ${fe(terb)} MW (${fe((terb / kap) * 100, 1)} percent) (EST).`),
+    T(`Komposisi: batu bara (kategori PLTU/MT dan PLTGB) ${fm(pltu)} MW (${fm((pltu / kap) * 100, 1)} persen); hidro, panas bumi, surya, bayu, dan bio ${fm(terb)} MW (${fm((terb / kap) * 100, 1)} persen) (EST).`, `Mix: coal (the PLTU/MT and PLTGB categories) ${fe(pltu)} MW (${fe((pltu / kap) * 100, 1)} percent); hydro, geothermal, solar, wind and bio ${fe(terb)} MW (${fe((terb / kap) * 100, 1)} percent) (EST).`),
     T(`Rumah tangga berlistrik (PLN dan nonPLN) 2024: ${fm(rt)} rumah tangga, jumlah 38 provinsi (EST).`, `Electrified households (PLN and non-PLN) in 2024: ${fe(rt)} households, the sum of 38 provinces (EST).`),
     T(`Rasio elektrifikasi 2024 terendah ${re[0].provinsi} (${fm(re[0].rasio_elektrifikasi_persen, 2)} persen) dan tertinggi ${re.at(-1).provinsi} (${fm(re.at(-1).rasio_elektrifikasi_persen, 2)} persen).`, `The 2024 electrification ratio was lowest in ${re[0].provinsi} (${fe(re[0].rasio_elektrifikasi_persen, 2)} percent) and highest in ${re.at(-1).provinsi} (${fe(re.at(-1).rasio_elektrifikasi_persen, 2)} percent).`),
   ];

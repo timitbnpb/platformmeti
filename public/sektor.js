@@ -160,7 +160,7 @@ function gambar() { const q = new URLSearchParams(location.search), id = q.get("
 
 export async function pasang() {
   $("skIsi").innerHTML = hantuHtml(5);
-  try { [ORG, PROY] = await Promise.all([muat("organisasi"), muat("proyek_terpadu")]); } catch { ORG = null; }
+  try { [ORG, PROY] = await Promise.all([muat("organisasi?ringkas"), muat("proyek_terpadu")]); } catch { ORG = null; }
   ASOS = await muat("anggota_asosiasi").catch(() => null);
   if (!ORG || !PROY) tampilGalat($("skIsi"), () => location.reload()); else {
     hitung(); gambar(); saatBahasa(gambar);
