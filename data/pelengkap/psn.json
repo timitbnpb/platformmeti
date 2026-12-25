@@ -1,0 +1,264 @@
+{
+ "berkas": "psn.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "psn-091",
+   "isi": {
+    "energi": "turunan",
+    "pemrakarsa": [
+     {
+      "nama": "Bintang Delapan Group",
+      "org_id": null
+     },
+     {
+      "nama": "Tsingshan",
+      "org_id": null
+     }
+    ],
+    "cod": 2015
+   },
+   "sumber": {
+    "energi": "https://imip.co.id/tentang-kami/",
+    "pemrakarsa": "https://imip.co.id/tentang-kami/",
+    "cod": "https://en.wikipedia.org/wiki/Indonesia_Morowali_Industrial_Park"
+   }
+  },
+  {
+   "id": "psn-097",
+   "isi": {
+    "energi": "turunan",
+    "pemrakarsa": [
+     {
+      "nama": "Tsingshan",
+      "org_id": null
+     }
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Indonesia Weda Bay Industrial Park",
+      "org_id": "en_aac574f476"
+     }
+    ],
+    "cod": 2020,
+    "investasi": {
+     "usd_miliar": 15,
+     "ket": "investasi yang telah masuk ke kawasan, termasuk penyewa (Januari 2026)"
+    }
+   },
+   "sumber": {
+    "energi": "https://lestari.kompas.com/read/2026/01/16/212000486/siap-siap-produksi-baterai-ev-iwip-bangun-pabrik-di-weda-bay",
+    "pemrakarsa": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park",
+    "pelaksana": "https://lestari.kompas.com/read/2026/01/16/212000486/siap-siap-produksi-baterai-ev-iwip-bangun-pabrik-di-weda-bay",
+    "cod": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park",
+    "investasi": "https://lestari.kompas.com/read/2026/01/16/212000486/siap-siap-produksi-baterai-ev-iwip-bangun-pabrik-di-weda-bay"
+   }
+  },
+  {
+   "id": "psn-113",
+   "isi": {
+    "energi": "turunan",
+    "dana": [
+     "swasta"
+    ],
+    "pemrakarsa": [
+     {
+      "nama": "PT Galang Bumi Industri",
+      "org_id": null
+     }
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Galang Bumi Industri",
+      "org_id": null
+     }
+    ],
+    "kapasitas": {
+     "nilai": 851,
+     "satuan": "hektare (luas kawasan)",
+     "ket": "tahap pertama 150 hektare"
+    },
+    "investasi": {
+     "rp_triliun": 175,
+     "ket": "nilai keseluruhan pengembangan (Oktober 2026)"
+    }
+   },
+   "sumber": {
+    "energi": "https://ptsp.bpbatam.go.id/en/bp-batam-teken-nota-kesepakatan-pengembangan-psn-wiraraja-green-renewable-energy-smart-eco-industrial-park/",
+    "dana": "https://ptsp.bpbatam.go.id/en/bp-batam-teken-nota-kesepakatan-pengembangan-psn-wiraraja-green-renewable-energy-smart-eco-industrial-park/",
+    "pemrakarsa": "https://ptsp.bpbatam.go.id/en/bp-batam-teken-nota-kesepakatan-pengembangan-psn-wiraraja-green-renewable-energy-smart-eco-industrial-park/",
+    "pelaksana": "https://ptsp.bpbatam.go.id/en/bp-batam-teken-nota-kesepakatan-pengembangan-psn-wiraraja-green-renewable-energy-smart-eco-industrial-park/",
+    "kapasitas": "https://batampos.jawapos.com/batam/2610280014/investasi-rp175-triliun-psn-wiraraja-di-galang-bidik-30-ribu-pekerja",
+    "investasi": "https://batampos.jawapos.com/batam/2610280014/investasi-rp175-triliun-psn-wiraraja-di-galang-bidik-30-ribu-pekerja"
+   }
+  },
+  {
+   "id": "psn-126",
+   "isi": {
+    "dana": [
+     "swasta"
+    ],
+    "pemrakarsa": [
+     {
+      "nama": "PT Lentera Multi Energi",
+      "org_id": null
+     }
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Lentera Multi Energi",
+      "org_id": null
+     }
+    ],
+    "kapasitas": {
+     "nilai": 72,
+     "satuan": "hektare (luas kawasan)",
+     "ket": "menurut paparan publik PT Kapuas Prima Coal 2024"
+    },
+    "investasi": {
+     "rp_triliun": 4.4,
+     "ket": "menurut paparan publik PT Kapuas Prima Coal 2024"
+    }
+   },
+   "sumber": {
+    "dana": "https://kapuasprima.co.id/storage/app/uploads/public/675/94f/627/67594f62759ce751486599.pdf",
+    "pemrakarsa": "https://kapuasprima.co.id/storage/app/uploads/public/675/94f/627/67594f62759ce751486599.pdf",
+    "pelaksana": "https://kapuasprima.co.id/storage/app/uploads/public/675/94f/627/67594f62759ce751486599.pdf",
+    "kapasitas": "https://kapuasprima.co.id/storage/app/uploads/public/675/94f/627/67594f62759ce751486599.pdf",
+    "investasi": "https://kapuasprima.co.id/storage/app/uploads/public/675/94f/627/67594f62759ce751486599.pdf"
+   }
+  },
+  {
+   "id": "psn-201",
+   "isi": {
+    "investasi": {
+     "usd_miliar": 15,
+     "ket": "proyek gabungan South Hub (Gendalo dan Gandang) dan North Hub (Geng North dan Gehem), lebih dari US$15 miliar; dicatat hanya di proyek ini agar tidak terhitung dua kali"
+    }
+   },
+   "sumber": {
+    "investasi": "https://propublika.id/berita/investasi-jumbo-us-15-miliar-eni-percepat-pengembangan-gas-gendalo-geng-north-di-kaltim/"
+   }
+  },
+  {
+   "id": "psn-202",
+   "isi": {
+    "investasi": {
+     "usd_miliar": 4.83,
+     "ket": "nilai saat diresmikan November 2023"
+    }
+   },
+   "sumber": {
+    "investasi": "https://www.cnbcindonesia.com/news/20231124102144-4-491675/baru-diresmikan-jokowi-papua-barat-punya-pabrik-gas-raksasa"
+   }
+  },
+  {
+   "id": "psn-203",
+   "isi": {
+    "investasi": {
+     "usd_miliar": 1.547,
+     "ket": "pengembangan lapangan; pipa gas US$515 juta di luar angka ini"
+    }
+   },
+   "sumber": {
+    "investasi": "https://www.esdm.go.id/id/media-center/arsip-berita/lapangan-gas-jambaran-tiung-biru-bukti-efisiensi-bisnis-hulu-migas"
+   }
+  },
+  {
+   "id": "psn-210",
+   "isi": {
+    "dana": [
+     "bumn"
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Pertamina (Persero)",
+      "org_id": null
+     }
+    ],
+    "kapasitas": {
+     "nilai": 6000,
+     "satuan": "ton LPG (empat terminal)",
+     "ket": "rencana awal untuk Kupang, Bima, Ambon, dan Jayapura"
+    },
+    "investasi": {
+     "rp_triliun": 1.2,
+     "ket": "anggaran awal Pertamina, lebih dari Rp1,2 triliun"
+    }
+   },
+   "sumber": {
+    "dana": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-minyak-dan-gas-bumi/dukung-konversi-mitan-ke-lpg-4-terminal-lpg-dibangun-di-indonesia-timur",
+    "pelaksana": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-minyak-dan-gas-bumi/dukung-konversi-mitan-ke-lpg-4-terminal-lpg-dibangun-di-indonesia-timur",
+    "kapasitas": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-minyak-dan-gas-bumi/dukung-konversi-mitan-ke-lpg-4-terminal-lpg-dibangun-di-indonesia-timur",
+    "investasi": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-minyak-dan-gas-bumi/dukung-konversi-mitan-ke-lpg-4-terminal-lpg-dibangun-di-indonesia-timur"
+   }
+  },
+  {
+   "id": "psn-214",
+   "isi": {
+    "dana": [
+     "swasta"
+    ],
+    "pemrakarsa": [
+     {
+      "nama": "PT Butonas Petrochemical Indonesia",
+      "org_id": null
+     }
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Butonas Petrochemical Indonesia",
+      "org_id": null
+     }
+    ],
+    "investasi": {
+     "rp_triliun": 22.8,
+     "ket": "perkiraan proyek etanol dan metanol"
+    }
+   },
+   "sumber": {
+    "dana": "https://suarabanyuurip.com/2025/12/02/proyek-pabrik-bioetanol-bojonegoro-rp-228-trilun-dimulai-2027/",
+    "pemrakarsa": "https://suarabanyuurip.com/2025/12/02/proyek-pabrik-bioetanol-bojonegoro-rp-228-trilun-dimulai-2027/",
+    "pelaksana": "https://suarabanyuurip.com/2025/12/02/proyek-pabrik-bioetanol-bojonegoro-rp-228-trilun-dimulai-2027/",
+    "investasi": "https://beritajatim.com/investasi-proyek-bioetanol-di-hutan-bojonegoro-capai-rp228-triliun"
+   }
+  },
+  {
+   "id": "psn-221",
+   "isi": {
+    "energi": "inti",
+    "dana": [
+     "apbn"
+    ],
+    "pelaksana": [
+     {
+      "nama": "Badan Riset dan Inovasi Nasional",
+      "org_id": null
+     }
+    ],
+    "investasi": {
+     "rp_triliun": 1.218,
+     "ket": "total investasi menurut KPPIP"
+    }
+   },
+   "sumber": {
+    "energi": "https://kppip.go.id/proyek-strategis-nasional/teknologi/pengembangan-teknologi-produksi-ivo-dan-bensin-sawit-dengan-katalis-merah-putih-yang-terintegrasi-dengan-kebun-rakyat/",
+    "dana": "https://kppip.go.id/proyek-strategis-nasional/teknologi/pengembangan-teknologi-produksi-ivo-dan-bensin-sawit-dengan-katalis-merah-putih-yang-terintegrasi-dengan-kebun-rakyat/",
+    "pelaksana": "https://kppip.go.id/proyek-strategis-nasional/teknologi/pengembangan-teknologi-produksi-ivo-dan-bensin-sawit-dengan-katalis-merah-putih-yang-terintegrasi-dengan-kebun-rakyat/",
+    "investasi": "https://kppip.go.id/proyek-strategis-nasional/teknologi/pengembangan-teknologi-produksi-ivo-dan-bensin-sawit-dengan-katalis-merah-putih-yang-terintegrasi-dengan-kebun-rakyat/"
+   }
+  },
+  {
+   "id": "psn-p22",
+   "isi": {
+    "investasi": {
+     "rp_triliun": 91,
+     "ket": "perkiraan untuk PSEL di 33 daerah (Oktober 2025)"
+    }
+   },
+   "sumber": {
+    "investasi": "https://esgnow.republika.co.id/berita/t3wn8d370/danantara-siapkan-investasi-rp-91-triliun-untuk-33-proyek-psel-di-indonesia"
+   }
+  }
+ ]
+}

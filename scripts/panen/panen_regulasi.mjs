@@ -6,13 +6,14 @@
 //   node panen_regulasi.mjs --selftest  uji parser tanpa jaringan
 // Etika: robots.txt dicek (Disallow: /Admin/ /Identity/ /Account/ /Manage/ /health /Error), UA jujur,
 // 1 permintaan serentak, jeda >= 2 dtk, 429/403 berulang = berhenti. Tidak menyentuh CAPTCHA.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
 const BASE = 'https://peraturan.bpk.go.id';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.resolve(HERE, '../../data-panen/regulasi');
@@ -39,10 +40,11 @@ const RELEVAN = /energi (baru|terbarukan)|panas ?bumi|surya|bayu|tenaga angin|te
 export const STRIKTIF = /energi|listrik|panas ?bumi|surya|\bbayu\b(?! asih)|tenaga angin|hidro(?!logi|meteo|geo|grafi)|bio ?(diesel|etanol|massa|gas|fuel)|nabati|hidrogen|nuklir|karbon|iklim|emisi|pembangkit|ketenaga|gas rumah kaca|baterai|komponen dalam negeri|taksonomi|keuangan berkelanjutan|pengadaan.*(pembangkit|energi)/i;
 export const NEGATIF = /rumah sakit|uang rupiah|krimer|perlindungan dan pengelolaan lingkungan hidup|batas wilayah|pajak (barang|air)|hidrologi|dokter|pendelegasian|pengawasan intern|ozon|perizinan berusaha berbasis risiko subsektor kebudayaan|bantuan pendidikan|beasiswa|listrik dan air bagi rumah ibadah|perusahaan efek|pelaporan insidental|areal bernilai konservasi|pemilihan mitra kerja|barang hasil pekerjaan/i;
 const TOPIK = [
-  ['surya', /surya|\bplts\b/i], ['panas_bumi', /panas ?bumi|\bpltp\b/i],
-  ['bioenergi', /bio ?(energi|diesel|etanol|massa|gas|fuel)|nabati|\bpltbm\b|sampah/i], ['hidro', /tenaga air|hidro|\bplta\b/i],
+  ['surya', /(tenaga|energi|modul|panel|sel) surya|surya atap|\bplts\b/i], ['panas_bumi', /panas ?bumi|\bpltp\b/i],
+  ['bioenergi', /bio ?(energi|diesel|etanol|massa|gas|fuel)|nabati|\bpltbm\b|sampah/i], ['hidro', /tenaga air|hidro(?!gen|logi|meteo|geo|grafi)|\bplta\b/i],
   ['angin', /bayu|tenaga angin|\bpltb\b/i], ['laut', /energi laut|arus laut/i], ['hidrogen', /hidrogen/i],
-  ['penyimpanan', /baterai|penyimpanan energi|kendaraan bermotor (berbasis baterai|listrik)/i],
+  ['penyimpanan', /penyimpanan energi|sistem baterai|battery energy storage/i],
+  ['kendaraan_listrik', /kendaraan bermotor (listrik|berbasis baterai)|(sepeda motor|kendaraan) listrik/i],
   ['jaringan', /ketenagalistrikan|tenaga listrik|jaringan|kelistrikan/i], ['efisiensi', /efisiensi|konservasi energi/i],
   ['karbon', /karbon|gas rumah kaca|emisi|perubahan iklim/i], ['harga', /harga|tarif|jual beli|pembelian tenaga/i],
   ['tkdn', /komponen dalam negeri|tkdn/i], ['perizinan', /izin|perizinan|wilayah kerja|berbasis risiko|cipta kerja/i],
@@ -170,7 +172,7 @@ const slugId = (jenis, instansi, nomor, tahun, bpk) => {
   const inst = (jenis === 'permen' || jenis === 'kepmen') ? (/energi|esdm/i.test(instansi) ? '-esdm' : /lingkungan|kehutanan/i.test(instansi) ? '-klhk' : /perindustrian/i.test(instansi) ? '-kemenperin' : /keuangan/i.test(instansi) ? '-kemenkeu' : /kelautan/i.test(instansi) ? '-kkp' : (bpk ? '-b' + bpk : '')) : unik;
   return `${jenis}${inst}-${String(nomor).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-${tahun}`;
 };
-const topikDari = (j) => { const t = TOPIK.filter(([, re]) => re.test(j)).map(([k]) => k); return t.length ? t : ['energi_umum']; };
+export const topikDari = (j) => { const t = TOPIK.filter(([, re]) => re.test(j)).map(([k]) => k); return t.length ? t : ['energi_umum']; };
 const RINGKAS_MANUAL = {
  "uu-30-2007": "Payung hukum energi nasional: penguasaan negara, kebijakan dan Dewan Energi Nasional, prioritas energi baru dan terbarukan dalam pengelolaan energi.",
  "uu-30-2009": "Mengatur usaha ketenagalistrikan: kewenangan, izin usaha, penyediaan oleh PLN dan swasta, harga jual serta pemanfaatan sumber energi primer, termasuk terbarukan.",
@@ -202,14 +204,29 @@ const RINGKAS_MANUAL = {
  "pp-25-2021": "Mengatur penyelenggaraan bidang energi dan sumber daya mineral, termasuk kewenangan, perizinan, dan pengawasan.",
  "uu-32-2009": "Mengatur perlindungan dan pengelolaan lingkungan hidup, termasuk AMDAL dan izin lingkungan bagi proyek energi.",
  "uu-15-1985": "UU ketenagalistrikan lama; dicabut dan digantikan UU 30/2009.",
- "perpres-35-2018": "Mengatur percepatan pembangunan pengolah sampah menjadi energi listrik berbasis teknologi ramah lingkungan."
+ "perpres-35-2018": "Mengatur percepatan pembangunan pengolah sampah menjadi energi listrik berbasis teknologi ramah lingkungan.",
+ "kepmen-esdm-85-k-2025": "Menetapkan Rencana Umum Ketenagalistrikan Nasional, pedoman penyediaan tenaga listrik nasional.",
+ "kepmen-esdm-188-k-2025": "Mengesahkan rencana usaha penyediaan tenaga listrik (RUPTL) PLN 2025 sampai 2034.",
+ "kepmen-esdm-257-k-2026": "Mewajibkan campuran biodiesel 50 persen pada minyak solar dalam kerangka pembiayaan Badan Pengelola Dana Perkebunan."
 }; // parafrase penulis; sisanya templat dari judul
 // status halaman BPK yang terbukti keliru: putusan MK (tercantum di halaman yang sama) dan pasal pencabutan di PP 79/2014
 const KOREKSI_STATUS = { 'uu-20-2002': 'dicabut', 'perpres-5-2006': 'dicabut' };
+
+// Keputusan Menteri utama: tidak ada di JDIH BPK hasil panen. Laman resmi di url dibaca 25 Des 2026.
+export const KEPMEN = [
+  ['85', '85.K/TL.01/MEM.L', 2025, '2025-03-05', 'Rencana Umum Ketenagalistrikan Nasional', 'https://jdih.esdm.go.id/dokumen/view?id=2561'],
+  ['188', '188.K/TL.03/MEM.L', 2025, '2025-05-26', 'Pengesahan Rencana Usaha Penyediaan Tenaga Listrik PT Perusahaan Listrik Negara (Persero) Tahun 2025 sampai dengan Tahun 2034', 'https://jdih.esdm.go.id/dokumen/view?id=2584'],
+  ['257', '257.K/EK.01/MEM.E', 2026, '2026-06-17', 'Kewajiban Pencampuran Bahan Bakar Nabati Jenis Biodiesel dengan Bahan Bakar Minyak berupa Minyak Solar sebesar 50% dalam Kerangka Pembiayaan oleh Badan Pengelola Dana Perkebunan', 'https://ebtke.esdm.go.id/artikel/pengumuman/keputusan-menteri-esdm-tentang-kewajiban-pencampuran-bahan-bakar-nabati-jenis-biodiesel-dengan-bahan-bakar-minyak-berupa-minyak-solar-sebesar-50-dalam-kerangka-pembiayaan-oleh-badan-pengelola-dana-perkebunan'],
+].map(([n, nomor, tahun, tgl, judul, url]) => ({
+  id: `kepmen-esdm-${n}-k-${tahun}`, jenis: 'kepmen', nomor, tahun, judul, tanggal_ditetapkan: tgl, tanggal_diundangkan: null,
+  instansi_penerbit: 'Kementerian Energi dan Sumber Daya Mineral', status: 'berlaku', diubah_oleh: [], mencabut: [], mengubah: [], dicabut_oleh: null,
+  topik: topikDari(judul), ringkasan: RINGKAS_MANUAL[`kepmen-esdm-${n}-k-${tahun}`], pasal_kunci: null, url_sumber: url, url_pdf: null, tanggal_ambil: '2026-12-25', posisi_meti: null, sumber_posisi: null,
+}));
 const ringkas = (jenis, nomor, tahun, judul, id) => {
   if (RINGKAS_MANUAL[id]) return RINGKAS_MANUAL[id];
   const kata = `${judul.toLowerCase()}`.split(/\s+/).slice(0, 18).join(' ');
-  return `${jenis.toUpperCase()} ${nomor}/${tahun} mengatur ${kata}.`;
+  const nama = { uu: 'Undang-Undang', perppu: 'Perppu', pp: 'Peraturan Pemerintah', perpres: 'Peraturan Presiden', inpres: 'Instruksi Presiden', permen: 'Peraturan Menteri', perda: 'Peraturan Daerah', kepmen: 'Keputusan Menteri' }[jenis] || 'Peraturan lembaga';
+  return `${tahun ? `${nama} Nomor ${nomor} Tahun ${tahun}` : nomor} mengatur ${kata.replace(/\bpt\b/g, 'PT')}.`;
 };
 function bangun() {
   const today = new Date().toISOString().slice(0, 10);
@@ -246,6 +263,7 @@ function bangun() {
     const tambah = (arr, jn, balik) => arr.forEach((t) => ikat.push(balik ? { dari: t, ke: rid, jenis: jn } : { dari: rid, ke: t, jenis: jn }));
     tambah(mengubah, 'mengubah'); tambah(mencabut, 'mencabut'); tambah(diubah, 'mengubah', true); tambah(dicabut, 'mencabut', true);
   }
+  rows.push(...KEPMEN);
   // gabung masukan lokal (nomor "Perpres 112/2022"); baris tanpa padanan BPK ditambah apa adanya
   const idx = new Map(rows.map((r) => [`${r.jenis}|${r.nomor}|${r.tahun}`, r]));
   let nLokal = 0;   // id lokal stabil (dirujuk berita_wilayah, proyek, program): mulai 430 sesuai potret terbit, bukan rows.length yang bergeser tiap panen
@@ -263,7 +281,7 @@ function bangun() {
   }
   // Baris BARU (belum ada di regulasi.jsonl terbit) wajib lolos saring ketat: kata kunci "bayu"/"energi" menarik RSUD Bayu Asih, uang rupiah, RPPLH dst.
   const terbit = new Set(bacaJsonl(path.join(OUT, 'regulasi.jsonl')).map((r) => r.id));
-  const ketat = (r) => terbit.has(r.id) || r.dari_lokal || (STRIKTIF.test(r.judul) && !NEGATIF.test(r.judul));
+  const ketat = (r) => terbit.has(r.id) || r.dari_lokal || r.jenis === 'kepmen' || (STRIKTIF.test(r.judul) && !NEGATIF.test(r.judul));
   const unik = [...new Map(rows.filter(ketat).map((r) => [r.id, r])).values()].sort((a, b) => a.tahun - b.tahun || String(a.id).localeCompare(b.id));
   for (const r of unik) if (KOREKSI_STATUS[r.id]) r.status = KOREKSI_STATUS[r.id];
   jsonl(path.join(OUT, 'regulasi.jsonl'), unik);

@@ -45,6 +45,14 @@ em.hl{font-style:normal;color:var(--accent)}
 /* tata letak */
 .jm-halaman{width:100%;max-width:var(--maks);margin:0 auto;padding:20px var(--gut) 64px;display:grid;gap:var(--gap);align-content:start;flex:1}
 .jm-halaman>*,#isi{min-width:0}
+/* sebelum menu bagian dan remah disisipkan: tempatnya dicadangkan. Kaki halaman ditahan di bawah layar sampai isi terpasang, lalu dilepas supaya halaman pendek tidak menyisakan ruang kosong */
+#kepala+main:is(.jm-halaman,.jm-wadah),#kepala+#pita+main:is(.jm-halaman,.jm-wadah){margin-top:91px}
+#kepala+main.jm-halaman,#kepala+#pita+main.jm-halaman{padding-top:12px}
+main:not(.jm-ig):has(~.jm-kaki){animation:jm-tahan 1.8s step-end}
+main:has(.jm-hantu){min-height:100vh}
+@media (min-width:768px){.jm-kh-ubin:empty{min-height:112px}.jm-wl-bingkai{min-height:480px}#daftar-reg:empty{min-height:70vh}}
+@keyframes jm-tahan{from{min-height:100vh}}
+@media (max-width:767px){#kepala+main:is(.jm-halaman,.jm-wadah),#kepala+#pita+main:is(.jm-halaman,.jm-wadah){margin-top:87px}}
 .jm-kartu{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px}
 @media (min-width:600px){.jm-kartu{padding:20px}}
 .jm-kartu>h2{margin-bottom:12px}
@@ -222,3 +230,6 @@ h1,h2,h3,.jm-kh h1{letter-spacing:-.015em}
 .jm-kaki-atas:hover{transform:translateY(-3px)}
 @media (max-width:600px){.jm-kaki-merek strong{font-size:var(--t-h2)}.jm-kaki-kol>ul>li>a:not(.jm-kaki-ln){white-space:normal}.jm-kaki-bawah{gap:10px 16px}}
 @media (prefers-reduced-motion:reduce){.jm-kaki *{transition:none!important}.jm-kaki-sos a:hover,.jm-kaki-atas:hover,.jm-kaki-lg:hover,.jm-kaki-merek:hover .jm-kaki-logo,.jm-kaki-kol>ul>li>a:hover{transform:none!important}}
+/* cadangan tempat saat memuat: bagian Analisis baru tampil sesudah isi utama ada; ubin akses energi dua baris */
+#isi:empty~#anHal,#isi:has(.jm-hantu)~#anHal{display:none}
+@media (min-width:1024px){.jm-kh-ubin-dua:empty,.jm-kh-ubin-dua:has(.jm-hantu){min-height:365px}}

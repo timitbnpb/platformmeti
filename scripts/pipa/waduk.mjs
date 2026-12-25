@@ -1,6 +1,7 @@
 // Waduk/bendungan Indonesia dari OSM (ODbL) + potensi PLTS terapung EST -> public/data/waduk.json.
 // Pakai: node scripts/pipa/waduk.mjs --ambil  (Overpass per wilayah + batas provinsi geoBoundaries ke data-panen/, jeda >= 8 dtk)
 //        node scripts/pipa/waduk.mjs          (bangun dari cache lokal)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +10,7 @@ import { jarakKm } from './cocok_proyek.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CACHE = path.join(ROOT, 'data-panen/osm-waduk.json');
 const ADM1 = path.join(ROOT, 'data-panen/adm1.geojson');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
 const URL_ADM1 = 'https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM1/geoBoundaries-IDN-ADM1_simplified.geojson';
 // Asumsi potensi EST (dicatat di meta): 5 persen luas genangan tertutup panel, 1 MWp per hektare tertutup.

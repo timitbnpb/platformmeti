@@ -4,7 +4,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
-import { exHtml, sumberHtml } from "/inti/komponen.js";
+import { exHtml, sumberHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { JENIS, IKON_JENIS, L, tgl, muatProduk, topikTaut } from "/inti/produk_meti.js";
 
 const TAMPIL = 6;
@@ -31,7 +31,7 @@ function gambar() {
   khUbin("khUbin", [{ ikon: "lencana", nilai: angka(D.baris.length), label: t("prm.k.produk") }, { ikon: "kalender", nilai: tanggal(terbaru), label: t("prm.k.terbaru") }, { ikon: "palu", nilai: angka(D.baris.find((p) => p.jenis === "masukan")?.butir || 0), label: t("prm.k.butir") }]);
   const bagian = JENIS.map((j) => {
     const a = D.baris.filter((p) => p.jenis === j);
-    return a.length ? exHtml({ id: "pm-" + j, ikon: IKON_JENIS[j], topik: t("prm.jenis." + j), judulHtml: esc(t("prm.jenis." + j + ".j")), subHtml: esc(t("prm.jenis." + j + ".s")), tingkat: "h2", isiHtml: `<ul class="pm-penuh">${a.map(kartu).join("")}</ul>` }) : "";
+    return a.length ? exHtml({ id: "pm-" + j, ikon: IKON_JENIS[j], topik: t("prm.jenis." + j), judulHtml: esc(t("prm.jenis." + j + ".j")), subHtml: esc(t("prm.jenis." + j + ".s")), tingkat: "h2", isiHtml: `<ul class="pm-penuh">${a.map(kartu).join("")}</ul>`, kakiHtml: j === "siaran" ? lihatSemuaHtml("/siaran-pers", t("prm.semua_siaran")) : "" }) : "";
   }).join("");
   document.getElementById("pmIsi").innerHTML = `<p class="pm-catatan">${esc(t("prm.catatan"))}</p>${bagian}`
     + exHtml({ id: "pm-sumber", ikon: "info", topik: t("prm.celah.ey"), judulHtml: esc(t("prm.celah.j")), tingkat: "h2", isiHtml: `<p class="pm-catatan">${esc(t("prm.celah"))}</p>`, aksiHtml: sumberHtml(esc(t("prm.sumber_data", { tgl: tgl(D.dibangun_pada) }))) });

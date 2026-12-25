@@ -68,7 +68,7 @@ test('kamus: semua kunci in3 ada di id dan en dengan parameter sama', () => {
 });
 test('hilirisasi: baris berselisih sumber menampilkan rentang/alternatif bersumber, tanpa angka tunggal tak bersumber', () => {
   const ba = (id) => HI.baris.find((b) => b.id === id).kapasitas;
-  assert.equal(ba('vale-bahodopi').alternatif.length, 2); assert.equal(ba('harita-hpal').alternatif.length, 2); assert.deepEqual(ba('catl-ibc').rentang, [6.9, 15]);
+  assert.equal(ba('vale-bahodopi').alternatif.length, 2); assert.equal(ba('harita-hpal').alternatif.length, 2); assert.equal(ba('catl-ibc').nilai, 6.9); // diresmikan 9 Des 2026
   for (const id of ['vale-bahodopi', 'harita-hpal']) for (const a of ba(id).alternatif) assert.match(a.url, /^https:\/\//);
   for (const b of HI.baris) assert.notEqual(b.tingkat_bukti, 'perlu-verifikasi', b.id);
 });

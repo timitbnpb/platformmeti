@@ -115,7 +115,7 @@ export function ringkasAnggota({ kta, iuran, akademi, event, kalender = [], hari
     const n = sisa(kta.berlaku_sampai);
     out.kta = { st: kta.status === "tertunda" || kta.status === "dicabut" ? kta.status : n != null && n < 0 ? "habis" : n != null && n <= AMBANG_KTA_HARI ? "segera" : "aktif", sampai: kta.berlaku_sampai || null, sisa: n, nomor: kta.nomor_kta || null };
   }
-  if (iuran) {
+  if (iuran && (iuran.kta || iuran.riwayat?.some((r) => r.status === "menunggu" || r.status === "lunas"))) {   // tanpa KTA: status iuran belum diketahui
     const rw = Array.isArray(iuran.riwayat) ? iuran.riwayat : [], lunas = rw.find((r) => r.status === "lunas"), n = sisa(iuran.kta?.berlaku_sampai);
     out.iuran = { st: rw.some((r) => r.status === "menunggu") ? "menunggu" : !iuran.boleh ? (lunas ? "lunas" : "tanpa") : n != null && n <= AMBANG_KTA_HARI ? "perlu" : lunas ? "lunas" : "belum", tarif: iuran.tarif ?? null, lunasPada: lunas?.dibuat ?? null };
   }

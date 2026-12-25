@@ -6,7 +6,7 @@ import { t, angka } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
-import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml } from "/inti/komponen.js";
+import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml, jenisPemilikHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { pilTek } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
@@ -35,7 +35,7 @@ const pilKelasNama = (k) => `<span class="rs3-pil rs3-k-${k}">${svg(IK[k])}<span
 const warna = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || "gray";
 const gelap = () => document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme:dark)").matches);
 const gaya = () => "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron");
-const S = { q: "", tek: "", kelas: "", pilih: -1, semua: false, lapis: { hutan: false, gambut: false, adat: false, bahaya: false } };
+const S = { q: "", tek: "", st: "", kelas: "", pilih: -1, lapis: { hutan: false, gambut: false, adat: false, bahaya: false } };
 const TABEL = { k: "skor", arah: -1, hal: 1, turun: ["skor", "mw"] };
 const WARNA_HUTAN = { konservasi: "--ok", lindung: "--data4", produksi: "--warn", konversi: "--tp-biaya" };
 
@@ -54,9 +54,8 @@ try {
 SEMUA = D.baris.filter((r) => r.skor != null);
 SEMUA.forEach((r, i) => { r.i = i; r.pem = r.pemilik ? r.pemilik.nama : null; r.pemId = r.pemilik ? r.pemilik.org_id : null; });
 
-/* bawaan: proyek ditunda, dibatalkan, atau tak diketahui tidak ikut peringkat */
-const JALAN = new Set(["rencana", "izin", "konstruksi", "beroperasi"]);
-const cocok = (r, abaikanKelas) => (S.semua || JALAN.has(r.status)) && (!S.tek || r.tek === S.tek) && (abaikanKelas || !S.kelas || r.kelas === S.kelas) && (!S.q || `${r.nama} ${r.pem || ""} ${r.prov || ""}`.toLowerCase().includes(S.q));
+// bawaan: proyek dibatalkan tidak ikut
+const cocok = (r, abaikanKelas) => (S.st ? r.status === S.st : r.status !== "dibatalkan") && (!S.tek || r.tek === S.tek) && (abaikanKelas || !S.kelas || r.kelas === S.kelas) && (!S.q || `${r.nama} ${r.pem || ""} ${r.prov || ""}`.toLowerCase().includes(S.q));
 const terpilih = (abaikanKelas) => SEMUA.filter((r) => cocok(r, abaikanKelas));
 const jumlahMw = (a) => a.reduce((s, r) => s + (r.mw || 0), 0);
 const labKomp = (k, c) => {
@@ -70,15 +69,16 @@ const ringkasKomp = (r) => {
   return a.length ? `<span class="rs3-komp">${a.map(([k, c]) => `<span class="rs3-ch rs3-c-${k}">${svg(IKK[k])}${esc(labKomp(k, c))}</span>`).join("")}</span>` : `<span class="jm-bantu">-</span>`;
 };
 const selPem = (r) => {
-  if (!r.pem) return `<span class="jm-bantu">-</span>`;
+  if (!r.pem) return jenisPemilikHtml(r);
   const logo = logoOrgSatu(r.pemId, r.pem, r.pemilik && r.pemilik.logo);
   return `<span class="pb-pem">${logo ? `<img class="pb-logo" src="${esc(logo)}" alt="" width="22" height="22" loading="lazy" data-galat="hapus">` : ""}<span class="pb-pem-t"><span>${r.pemId ? tautOrg(r.pemId, r.pem) : esc(r.pem)}</span></span></span>`;
 };
 const selProv = (r) => (r.prov ? `<span class="pt2-prov">${r.prov_kode ? tautProvinsi(r.prov) : esc(r.prov)}</span>` : `<span class="jm-bantu">-</span>`);
-const selNama = (r) => `<b>${r.profil ? `<a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a>` : esc(r.nama)}</b><div class="pb-prov">${selProv(r)}</div>`;
+const selNama = (r) => `<b>${r.profil ? `<a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a>` : esc(r.nama)}</b><div class="pb-prov">${selProv(r)}${r.presisi === "kabupaten" ? ` <span class="jm-pil jm-pil-warn">${esc(t("rs3.perkiraan"))}</span>` : ""}</div>`;
 const KOLOM = [
   ["nama", "rs3.c.proyek", selNama],
   ["tek", "rs3.c.tek", (r) => pilTek(r.tek), "jm-tengah"],
+  ["status", "pj.f.status", (r) => esc(t("pj.st." + r.status)), "jm-tengah"],
   ["pem", "rs3.c.pemilik", selPem],
   ["skor", "rs3.c.skor", pilKelas, "jm-tengah"],
   [null, "rs3.c.komp", ringkasKomp, "pb-c-komp"],
@@ -92,8 +92,8 @@ function kerangka() {
   const saring = `<div class="jm-saring pt2-saring" role="group" aria-label="${esc(t("rs3.saring"))}">
     ${cariHtml({ id: "rsQ", label: t("rs3.cari"), placeholder: t("rs3.cari.ph") })}
     ${pilihHtml({ id: "rsTek", ikon: "jenis", label: t("rs3.f.tek"), opsi: [["", t("rs3.f.tek")], ...tekAda.map((k) => [k, labTek(k), "tek:" + k, cTek[k]])], nilai: S.tek })}
+    ${pilihHtml({ id: "rsSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("rs3.f.status_bawaan")], ...[...new Set(SEMUA.map((r) => r.status))].map((k) => [k, t("pj.st." + k)])], nilai: S.st })}
     ${pilihHtml({ id: "rsKl", ikon: "status", label: t("rs3.f.kelas"), opsi: [["", t("rs3.f.kelas")], ...KELAS.filter((k) => cKl[k]).map((k) => [k, t("rs3.kelas." + k), "peringatan", cKl[k]])], nilai: S.kelas })}
-    <label class="jm-bantu"><input type="checkbox" id="rsSemua"${S.semua ? " checked" : ""}> ${esc(t("rs3.f.semua_status"))}</label>
     ${hapusHtml({ id: "rsHapus", label: t("rs3.f.hapus") })}</div>`;
   const peta_ = `<div class="pt2-peta">
     <div id="rsPeta" class="pt2-kanvas" role="application" aria-label="${esc(t("rs3.peta.label"))}"></div>
@@ -116,17 +116,19 @@ function kerangka() {
 }
 function judulEx(id, j, s) { const ex = $(id); if (!ex) return; ex.querySelector(".jm-ex-j").innerHTML = j; ex.querySelector(".jm-ex-sub").innerHTML = s; }
 function gambarKepala() {
-  const a = SEMUA, kena = (k, f) => a.filter((r) => r.komponen[k] && f(r.komponen[k])).length;
+  const a = SEMUA.filter((r) => r.status !== "dibatalkan"), kena = (k, f, presisi) => a.filter((r) => r.presisi === presisi && r.komponen[k] && f(r.komponen[k])).length;
+  // kartu hutan dan gambut: titik persis terpisah dari titik pusat kabupaten
+  const lapis = (ikon, k, f, label) => ({ ikon, nilai: N(kena(k, f, "titik_persis")), satuan: t("rs3.kh.plus", { n: N(kena(k, f, "kabupaten")) }), label: t(label) });
   khUbin("rsAngka", [
     { ikon: "proyek", nilai: N(a.length), label: t("rs3.kh.dinilai") },
     { ikon: "peringatan", nilai: N(a.filter((r) => r.kelas === "tinggi" || r.kelas === "sangat-tinggi").length), label: t("rs3.kh.tinggi") },
-    { ikon: "tek-bio", nilai: N(kena("hutan", (c) => c.v >= 100)), label: t("rs3.kh.hutan") },
-    { ikon: "tek-listrik", nilai: N(kena("gambut", (c) => c.v >= 50)), label: t("rs3.kh.gambut") },
+    lapis("tek-bio", "hutan", (c) => c.v >= 100, "rs3.kh.hutan"),
+    lapis("tek-listrik", "gambut", (c) => c.v >= 50, "rs3.kh.gambut"),
   ]);
 }
 function gambarSemua() {
   const rows = terpilih();
-  $("rsHapus").hidden = !(S.q || S.tek || S.kelas);
+  $("rsHapus").hidden = !(S.q || S.tek || S.st || S.kelas);
   judulEx("rs-saring", hlHtml("rs3.ex.saring.j", N(rows.length)), esc(t("rs3.ex.saring.s", { mw: N(jumlahMw(rows)) })));
   judulEx("rs-peta", hlHtml("rs3.ex.peta.j", N(rows.length)), esc(t("rs3.ex.peta.s", { n: N(D.meta.tak_dinilai || 0), b: N(D.meta.belum_cukup || 0) })));
   gambarLapis();
@@ -276,9 +278,9 @@ function pasangEvent() {
   const seg = (fn) => { fn(); nanti(gambarSemua); };
   $("rsQ").addEventListener("input", (e) => seg(() => { S.q = e.target.value.trim().toLowerCase(); }));
   $("rsTek").addEventListener("change", (e) => seg(() => { S.tek = e.target.value; }));
+  $("rsSt").addEventListener("change", (e) => seg(() => { S.st = e.target.value; }));
   $("rsKl").addEventListener("change", (e) => seg(() => { S.kelas = e.target.value; }));
-  $("rsSemua").addEventListener("change", (e) => seg(() => { S.semua = e.target.checked; }));
-  $("rsHapus").addEventListener("click", () => { S.q = S.tek = S.kelas = ""; $("rsQ").value = ""; for (const id of ["rsTek", "rsKl"]) $(id).value = ""; nanti(gambarSemua); });
+  $("rsHapus").addEventListener("click", () => { S.q = S.tek = S.st = S.kelas = ""; $("rsQ").value = ""; for (const id of ["rsTek", "rsSt", "rsKl"]) $(id).value = ""; nanti(gambarSemua); });
   $("rsLapis").addEventListener("click", (e) => {
     const k = e.target.closest("[data-kl]"), l = e.target.closest("[data-lp]");
     if (k) { S.kelas = S.kelas === k.dataset.kl ? "" : k.dataset.kl; $("rsKl").value = S.kelas; nanti(gambarSemua); }

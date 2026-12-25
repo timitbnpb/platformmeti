@@ -26,7 +26,7 @@ function tabSurvei() {
 }
 function isuKartu() {
   const isu = B.nk.rujukan.isu_ids.map((id) => (B.isu?.baris || []).find((x) => x.id === id)).filter(Boolean);
-  return `<ul class="jm-md-isu-daftar">${isu.map((x) => `<li class="jm-md-isu"><div class="jm-md-isu-k"><b>${esc(x.judul)}</b><span>${pil("nkl.ist.", x.status || "aktif")}</span></div><p>${esc(x.ringkas)}</p><div class="jm-md-isu-b"><span>${ikon("kalender", 14)} ${esc(t("nkl.o.terbaru"))}: ${esc(x.terbaru ? tglTeks(x.terbaru) : "-")}</span>${bukti(x.bukti || "media", { sumber: "isu.json", tanggal: B.isu?.tanggal_ambil || "" })}<a class="rg3-tautan" href="/isu#${esc(x.id)}">${esc(t("nkl.o.rinci"))}</a></div></li>`).join("")}</ul>`;
+  return `<ul class="jm-md-isu-daftar">${isu.map((x) => `<li class="jm-md-isu"><div class="jm-md-isu-k"><b>${esc(x.judul)}</b><span>${pil("nkl.ist.", x.status || "aktif")}</span></div><p>${esc(x.ringkas)}</p><div class="jm-md-isu-b"><span>${ikon("kalender", 14)} ${esc(t("nkl.o.terbaru"))}: ${esc(x.terbaru ? tglTeks(x.terbaru) : "-")}</span>${bukti(x.bukti || "media", { sumber: "METI", tanggal: B.isu?.tanggal_ambil || "" })}<a class="rg3-tautan" href="/isu#${esc(x.id)}">${esc(t("nkl.o.rinci"))}</a></div></li>`).join("")}</ul>`;
 }
 export function mulai(el) {
   if (!B.nk) { el.innerHTML = kosongTab("nkl.kosong"); return; }

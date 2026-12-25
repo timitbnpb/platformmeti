@@ -3,13 +3,14 @@
 //   --selftest | --seed | --verifikasi [--hanya=teks] | --pengurus | --anggota | --statistik
 // Etika: UA jujur, 1 permintaan, jeda >= 2 dtk, robots dicek, tanpa login. 403/429 = berhenti.
 // Kontak: hanya surel generik lembaga (info@, humas@, ...) dan telepon kantor; tidak ada pribadi.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'data-panen/lembaga');

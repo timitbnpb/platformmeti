@@ -12,8 +12,8 @@ const ALIAS = { diyogyakarta: '34', daerahistimewayogyakarta: '34', daerahkhusus
 const kode = (s) => kodeNama.get(norma(s)) || ALIAS[norma(s)] || null;
 
 export const BOBOT = { rued: 30, perda: 25, wkp: 20, berita: 15, oss: 10 };
-const rued = baca('rued.json').baris, regulasi = baca('regulasi.json').baris, wkp = baca('wkp.json').baris, berita = baca('berita.json').baris;
-const idRued = new Set(rued.map((r) => r.perda_id));
+const ruedJson = baca('rued.json'), rued = ruedJson.baris, regulasi = baca('regulasi.json').baris, wkp = baca('wkp.json').baris, berita = baca('berita.json').baris;
+const idRued = new Set([...rued, ...(ruedJson.riwayat || [])].map((r) => r.perda_id));
 const EBT = new Set(['perencanaan', 'perizinan', 'karbon', 'penyimpanan', 'surya', 'bioenergi', 'insentif', 'hidro', 'panas_bumi', 'efisiensi', 'energi_baru_umum', 'harga']);
 const perdaProv = new Map();
 for (const r of regulasi) {
@@ -41,11 +41,11 @@ const baris = wilayah.map((w) => {
   const rr = rued.find((r) => kode(r.provinsi) === w.kode);
   const pd = perdaProv.get(w.kode) || [], ber = beritaProv.get(w.kode) || [], wk = wkpProv.get(w.kode) || [];
   const komp = {
-    rued: { skor: rr ? (rr.target != null ? 100 : 60) : null, nilai: rr ? { perda: rr.perda, tahun: Number(String(rr.perda).split('/')[1]) || null, target_angka: rr.target != null, url: rr.sumber_url, pdf: rr.url_pdf } : null, catatan: rr ? null : 'belum ada data: tidak tercatat di repo' },
+    rued: { skor: rr ? (rr.target != null ? 100 : 60) : null, nilai: rr ? { perda: rr.perda, tahun: Number(String(rr.perda).split('/')[1]) || null, target_angka: rr.target != null, url: rr.sumber_url, pdf: rr.url_pdf } : null, catatan: rr ? null : 'belum tercatat di direktori' },
     perda: { skor: pd.length ? Math.round((Math.min(pd.length, maksPerda) / maksPerda) * 100) : null, nilai: { n: pd.length, daftar: pd }, catatan: pd.length ? null : 'belum ada data' },
     wkp: wk.length ? { skor: wk.some((x) => x.status === 'lelang') ? 100 : wk.some((x) => ['produksi', 'pengembangan'].includes(x.status)) ? 80 : 50, nilai: { n: wk.length, daftar: wk } } : { skor: null, nilai: null, catatan: 'tidak ada WKP tercatat' },
     berita: ber.length ? { skor: Math.max(0, 100 - 40 * ber.length), nilai: { n: ber.length, daftar: ber.slice(0, 3) } } : { skor: null, nilai: null, catatan: 'tidak ada berita kendala izin' },
-    oss: { skor: null, nilai: null, catatan: 'tidak ada data publik terpanen' },
+    oss: { skor: null, nilai: null, catatan: 'belum ada data publik' },
   };
   let b = 0, s = 0;
   for (const [k, v] of Object.entries(komp)) if (v.skor != null) { b += BOBOT[k]; s += v.skor * BOBOT[k]; }
@@ -59,8 +59,8 @@ const out = {
   metode: 'Skor 0-100 = rata-rata tertimbang komponen yang punya data; komponen tanpa data dikeluarkan dan bobot dibagi ulang; provinsi dengan kurang dari dua komponen berdata tidak diberi skor. Hipotesis: bukan ukuran resmi kemudahan berusaha.',
   celah: [
     'Rata-rata lama izin realisasi tidak tersedia sebagai data publik (OSS tidak menerbitkan); hanya 3 pasangan AMDAL-COD di halaman izin dan kontrak, terlalu sedikit: tidak dipakai.',
-    'Layanan OSS dan PTSP daerah: belum dipanen, komponen dikeluarkan dari semua provinsi.',
-    'RUED dan perda pendukung dihitung dari berkas yang tercatat di repo; provinsi tanpa catatan bukan berarti tidak punya perda.',
+    'Data layanan OSS dan PTSP daerah belum tersedia, sehingga tidak dihitung untuk semua provinsi.',
+    'RUED dan perda pendukung dihitung dari yang tercatat di direktori METI; provinsi tanpa catatan bukan berarti tidak punya perda.',
     'Berita kendala izin: pencocokan judul dengan kata izin dan nama provinsi, jumlah sedikit.',
   ],
   sumber: [

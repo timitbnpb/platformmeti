@@ -5,7 +5,7 @@
 // menyetel sandinya sendiri di /aktivasi. Tautan dicetak sekali ke terminal
 // yang menjalankan skrip ini dan tidak disimpan di mana pun.
 //
-//   node scripts/mesin/buat_super.mjs --surel=nama@contoh.id --nama="Nama" [--db=jaringan-meti] [--asal=https://platformmeti.timitbnpb.workers.dev] [--lokal]
+//   node scripts/mesin/buat_super.mjs --surel=nama@contoh.id --nama="Nama" [--db=jaringan-meti] [--asal=https://direktori.metiires.or.id] [--lokal]
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';

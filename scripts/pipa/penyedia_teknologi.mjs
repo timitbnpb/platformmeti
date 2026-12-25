@@ -139,12 +139,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     per_kategori: hitung((b) => b.kategori_layanan), per_teknologi: hitung((b) => b.teknologi), per_keanggotaan: hitung((b) => b.keanggotaan), per_kategori_x_teknologi: hitung((b) => b.kategori_layanan.flatMap((k) => b.teknologi.map((t) => `${t} / ${k}`))),
     sumber: ['public/data/organisasi.json', 'public/data/tkdn.json (Kemenperin P3DN)', 'public/data/rantai_plts.json (DJEBTKE ESDM, daftar pabrikan modul)', 'public/data/proyek.json (proyek_rujukan via proyek_ids organisasi)', 'data/penyedia_aesi.json (AESI, halaman Anggota, diambil 2026-11-08)'],
     celah: [
-      'Kategori tanpa sumber panen: angin, mikrohidro/hidro, panas bumi (pemboran, EPC, peralatan), biogas/biomassa (digester, gasifier, boiler), WtE, SPKLU/kendaraan listrik, lab uji, konsultan AMDAL/hukum/keuangan. INAGA, APAMSI, AHI, APROBI, Asosiasi Biogas tidak punya daftar anggota yang terbaca (formulir, gambar, atau situs tak terjangkau). Hanya AESI yang terbaca (satu halaman).',
-      'e-Katalog LKPP/INAPROC tidak dipanen: halaman pencarian dirender sisi-klien, data lewat /api/ yang dilarang robots.txt.',
-      'AESI: nama berasal dari judul logo (kapital dinormalkan), tanpa badan hukum pasti; sebagian merek tanpa PT dicocokkan hanya bila namanya persis sama dengan organisasi.json. Halaman profil anggota (Crawl-Delay 20 detik) belum dibaca, jadi situs, kontak, lokasi kandidat AESI kosong.',
-      'kebutuhan_dilayani, layanan_terdeteksi, jangkauan_layanan, iso_sni_disebut hanya dari teks nama/deskripsi/produk yang ada; deskripsi hanya ada di sekitar sepertiga organisasi, jadi kebanyakan kosong (bukan berarti tidak melayani).',
-      'Kontak hanya surel/telepon kantor berpola umum; surel berpola nama orang dibuang. proyek_rujukan hanya dari proyek_ids organisasi.json (16 organisasi).',
-      'Baris kandidat_baru belum masuk organisasi.json; tanpa situs/kontak sampai ada langkah sambung.',
+      'Kategori yang belum punya sumber: angin, mikrohidro/hidro, panas bumi (pemboran, EPC, peralatan), biogas/biomassa (digester, gasifier, boiler), WtE, SPKLU/kendaraan listrik, lab uji, konsultan AMDAL/hukum/keuangan. INAGA, APAMSI, AHI, APROBI, Asosiasi Biogas tidak punya daftar anggota yang terbaca (formulir, gambar, atau situs tak terjangkau). Hanya AESI yang terbaca (satu halaman).',
+      'e-Katalog LKPP/INAPROC belum diambil karena tidak menyediakan data terbuka.',
+      'AESI: nama berasal dari judul logo (kapital dinormalkan), tanpa badan hukum pasti; sebagian merek tanpa PT dicocokkan hanya bila namanya persis sama dengan direktori organisasi. Halaman profil anggota belum dibaca, jadi situs, kontak, lokasi kandidat AESI kosong.',
+      'Kebutuhan yang dilayani, layanan, jangkauan, serta penyebutan ISO atau SNI hanya dari teks nama/deskripsi/produk yang ada; deskripsi hanya ada di sekitar sepertiga organisasi, jadi kebanyakan kosong (bukan berarti tidak melayani).',
+      'Kontak hanya surel/telepon kantor berpola umum; surel berpola nama orang dibuang. Proyek rujukan hanya dari direktori organisasi (16 organisasi).',
+      'Kandidat baru belum masuk direktori organisasi; tanpa situs/kontak sampai ada langkah sambung.',
     ],
     baris,
   };

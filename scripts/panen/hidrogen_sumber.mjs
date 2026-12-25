@@ -13,7 +13,7 @@ const BUKTI = { resmi: 'resmi', media: 'media', 'via-pihak-ketiga': 'via-pihak-k
 const dariTopik = (id, nama = id) => { const s = topik[id]; if (!s || !s.url) throw new Error('sumber topik tak ada: ' + id); return S(nama, s.judul, s.penerbit, s.url, s.tahun, BUKTI[s.bukti] || 'media'); };
 
 export const SUMBER = [
-  ...['dpr', 'mc', 'ghp21', 'hrs', 'ulu', 'ghes', 'ibp', 'neom', 'neomceo', 'neom80', 'kuqa', 'kuqa2', 'fh2r', 'bp', 'fort', 'tville', 'repay', 'ghr25', 'ghr25sea'].map((i) => dariTopik(i)),
+  ...['dpr', 'mc', 'ghp21', 'hrs', 'ulu', 'ghes', 'ibp', 'esdm175', 'rhanp', 'neom', 'neomceo', 'neom80', 'kuqa', 'kuqa2', 'fh2r', 'bp', 'fort', 'tville', 'repay', 'ghr25', 'ghr25sea'].map((i) => dariTopik(i)),
   S('iea-ghr25-ringkas', 'IEA, Global Hydrogen Review 2025, ringkasan eksekutif (elektroliser terpasang 2 GW pada 2024; Tiongkok 65 persen terpasang dan hampir 60 persen kapasitas pabrik, 20 GW per tahun; biaya terpasang USD 600 sampai 2.600 per kW)', 'IEA', 'https://www.iea.org/reports/global-hydrogen-review-2025/executive-summary', 2025, 'resmi'),
   S('pmc-elektroliser', 'Tinjauan teknoekonomi elektroliser: rentang kWh per kg, umur stack, dan biaya stack AEL, PEM, AEM, SOEC (tabel 4)', 'PubMed Central (tinjauan ilmiah)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9332215/table/tab4', 2022, 'via-pihak-ketiga'),
   S('jc-bnef', 'Alkaline or PEM electrolyzers: which should you choose? (merujuk BNEF: rata-rata sistem alkalin 54,6 dan PEM 55,1 kWh per kg pada 2025)', 'John Cockerill (pemasok)', 'https://johncockerill.com/en/press-and-news/news/updated-alkaline-or-pem-electrolyzers-which-should-you-choose/', 2026, 'kata-pihak'),

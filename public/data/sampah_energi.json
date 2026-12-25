@@ -2,7 +2,7 @@
  "lapis": "publik",
  "dibangun_pada": "2026-11-08",
  "tanggal": "2026-11-08",
- "keterangan": "Sampah jadi energi ujung ke ujung. Rujukan lewat id ke psel.json, global/pemasok_wte.json, proyek_terpadu.json, regulasi.json, isu.json, organisasi.json; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.",
+ "keterangan": "Sampah jadi energi ujung ke ujung. Merujuk data PSEL, pemasok, proyek, regulasi, isu, dan organisasi; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.",
  "sumber": [
   {
    "id": "ashurst",
@@ -195,9 +195,9 @@
   },
   {
    "id": "jm_psel",
-   "judul": "Basis PSEL dan pemasok teknologi WTE METI (public/data/psel.json, public/data/global/pemasok_wte.json)",
+   "judul": "Basis PSEL dan pemasok teknologi WTE METI",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tahun": 2026,
    "tingkat_bukti": "editorial",
    "tanggal_periksa": "2026-11-08"
@@ -231,7 +231,7 @@
   },
   {
    "id": "bisnis-asing",
-   "judul": "Asing dominasi tender proyek energi sampah, Danantara buka suara (3 November 2025; hanya judul dibaca)",
+   "judul": "Asing dominasi tender proyek energi sampah, Danantara buka suara (3 November 2025; belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://market.bisnis.com/read/20251103/192/1925761/asing-dominasi-tender-proyek-energi-sampah-danantara-buka-suara",
    "tahun": 2025,
@@ -249,7 +249,7 @@
   },
   {
    "id": "kabar-18t",
-   "judul": "Danantara kucurkan Rp18 triliun PSEL tahap II garap 8 lokasi (hanya judul dibaca)",
+   "judul": "Danantara kucurkan Rp18 triliun PSEL tahap II garap 8 lokasi (belum diverifikasi)",
    "penerbit": "KabarBursa",
    "url": "https://www.kabarbursa.com/makro/danantara-kucurkan-rp18-triliun-psel-tahap-ii-garap-8-lokasi",
    "tahun": 2026,
@@ -258,7 +258,7 @@
   },
   {
    "id": "kabar-6mitra",
-   "judul": "Danantara bidik enam mitra PSEL lagi, investasi tahap II capai USD1 miliar (hanya judul dibaca)",
+   "judul": "Danantara bidik enam mitra PSEL lagi, investasi tahap II capai USD1 miliar (belum diverifikasi)",
    "penerbit": "KabarBursa",
    "url": "https://www.kabarbursa.com/makro/danantara-bidik-enam-mitra-psel-lagi-investasi-tahap-ii-capai-usd1-miliar",
    "tahun": 2026,
@@ -410,10 +410,10 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
-   "id": "antara-bali-tolak",
-   "judul": "Wagub Giri Prasta respons warga Bali yang tolak PSEL: ini aman (warga Pesanggaran, 18 Mei 2026)",
-   "penerbit": "ANTARA Bali (teks dibaca; tanpa foto)",
-   "url": "https://bali.antaranews.com/berita/405915/wagub-giri-prasta-respons-warga-bali-yang-tolak-psel-ini-aman",
+   "id": "jpnn-bali-tolak",
+   "judul": "Wagub Giri Prasta Jamin PSEL Ramah Lingkungan, Tolak Opsi Pembatalan Proyek (warga Pesanggaran, 18 Mei 2026)",
+   "penerbit": "JPNN.com Bali (teks dibaca; tanpa foto)",
+   "url": "https://bali.jpnn.com/bali-terkini/42060/wagub-giri-prasta-jamin-psel-ramah-lingkungan-tolak-opsi-pembatalan-proyek",
    "tahun": 2026,
    "tingkat_bukti": "media",
    "tanggal_periksa": "2026-11-08"
@@ -497,7 +497,6 @@
    "psel-tipping-fee",
    "psel-denpasar",
    "psel-12",
-   "psel-16",
    "psel-18",
    "psel-31",
    "psel-32",
@@ -666,7 +665,7 @@
      "en": "Design 2,500 tonnes a day; trial capacity was cut after residents complained of odour. Effective capacity by date is not merged."
     },
     "produk": {
-     "id": "RDF untuk pembeli industri (pembeli belum bersumber)",
+     "id": "RDF untuk pembeli industri (pembeli belum ada sumbernya)",
      "en": "RDF for industrial buyers (buyer not sourced)"
     },
     "nilai": null,
@@ -1010,10 +1009,10 @@
      "en": "Pesanggaran residents"
     },
     "klaim": {
-     "id": "Menolak PSEL di kawasan Pelindo dan meminta pengolahan dilakukan di TPA Suwung. Wakil Gubernur Bali menyatakan teknologi aman dan pembatalan tidak lagi mungkin karena perjanjian kerja sama lahan sudah diputuskan (klaim pemerintah).",
-     "en": "Reject a PSEL in the Pelindo area and ask for processing at Suwung landfill. Bali's Deputy Governor says the technology is safe and cancellation is no longer possible because the land agreement is settled (government claim)."
+     "id": "Menolak PSEL di kawasan Pelindo dan meminta pengolahan dilakukan di TPA Suwung. Wakil Gubernur Bali menyatakan teknologi aman dan menolak opsi pembatalan proyek (klaim pemerintah).",
+     "en": "Reject a PSEL in the Pelindo area and ask for processing at Suwung landfill. Bali's Deputy Governor says the technology is safe and rejects cancelling the project (government claim)."
     },
-    "sumber_id": "antara-bali-tolak",
+    "sumber_id": "jpnn-bali-tolak",
     "tingkat_bukti": "media"
    },
    {
@@ -1053,12 +1052,12 @@
   ]
  },
  "celah": [
-  "Daftar lengkap 33 kota program Danantara tidak ditemukan dalam sumber yang boleh dibaca; basis memuat 23 proyek PSEL (psel.json), sisanya dibiarkan kosong.",
-  "Status Yogyakarta berbeda antar sumber (pemenang tahap I menurut sebagian ringkasan, konsorsium tahap II menurut pemberitaan 21 Juli 2026); halaman mengikuti psel.json.",
+  "Daftar lengkap 33 kota program Danantara tidak ditemukan dalam sumber terbuka; basis memuat 23 proyek PSEL, sisanya dibiarkan kosong.",
+  "Status Yogyakarta berbeda antar sumber (pemenang tahap I menurut sebagian ringkasan, konsorsium tahap II menurut pemberitaan 21 Juli 2026); halaman mengikuti daftar proyek METI.",
   "Tipping fee per ton dan harga PPA per proyek belum ada di sumber terbuka; yang tampil hanya tarif regulasi Perpres.",
   "Komposisi sampah, nilai kalor, dan kadar air per kota belum tersedia; angka ini menentukan kecocokan teknologi.",
-  "Biaya bangun PSEL per kapasitas tidak ada di biaya_bangun.json; hitungan Rp per ton per hari memakai nilai investasi pemberitaan dan berlabel EST.",
-  "Alur impor komponen (grate, boiler, FGT, turbin) dan peran pemasok per konsorsium tahap II belum terverifikasi; negara pemasok mengikuti pemasok_wte.json.",
+  "Biaya bangun PSEL per kapasitas belum tersedia; hitungan Rp per ton per hari memakai nilai investasi pemberitaan dan berlabel EST.",
+  "Alur impor komponen (grate, boiler, FGT, turbin) dan peran pemasok per konsorsium tahap II belum terverifikasi; negara pemasok mengikuti daftar pemasok teknologi METI.",
   "Angka timbulan 2024 berbeda antar pemberitaan (32,6 sampai 34,2 juta ton); angka resmi yang dipakai adalah 2023.",
   "Kapasitas efektif RDF Rorotan berubah-ubah menurut tanggal laporan; hanya rancangan dan fakta pembatasan yang dicatat.",
   "Data pemulung terdampak, uji emisi cerobong, dan pemantauan dioksin proyek berjalan belum ditemukan."

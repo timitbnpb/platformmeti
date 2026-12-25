@@ -103,8 +103,8 @@ export function bangunBahan() {
     },
     meta: {
       diperbarui: TANGGAL, celah: [
-        'Baja tidak ada di Pink Sheet tahunan dan belum diambil. Polisilikon hanya titik waktu (SMM, Bernreuter), bukan deret tahunan 2020-2026; deret mingguan InfoLink ada di benchmark_harga.json. Laporan IEA (supply chain) belum dibaca. Karbonat litium USGS: 2020 dan 2026 tidak tersedia pada MCS 2026.',
-      'Tahun 2026 belum memiliki rata-rata tahunan resmi; deret tahunan berhenti di 2025 dan rata-rata Jan-Okt 2026 dicatat terpisah (ytd_2026).',
+        'Baja tidak ada di Pink Sheet tahunan dan belum diambil. Polisilikon hanya titik waktu (SMM, Bernreuter), bukan deret tahunan 2020-2026; deret mingguan InfoLink ada pada tabel harga tolok. Laporan IEA (supply chain) belum dibaca. Karbonat litium USGS: 2020 dan 2026 tidak tersedia pada MCS 2026.',
+      'Tahun 2026 belum memiliki rata-rata tahunan resmi; deret tahunan berhenti di 2025 dan rata-rata Jan-Okt 2026 dicatat terpisah.',
         'Sensitivitas hanya untuk perak ke modul (konsumsi per W bersumber ITRPV). Kandungan tembaga, aluminium, nikel, litium per W atau per kWh belum bersumber, jadi sensitivitasnya tidak dihitung agar tidak mengarang.',
         'Berkas Pink Sheet diunduh ulang dari thedocs.worldbank.org dan identik byte demi byte (SHA-1 sama) dengan unduhan pertama. Lembar "Cover" yang berisi teks perbandingan janggal adalah lembar TERSEMBUNYI di berkas resmi itu sendiri; angka diambil dari lembar "Annual Prices (Nominal)" dan "Monthly Prices" saja.',
       ],

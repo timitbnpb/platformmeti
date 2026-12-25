@@ -125,3 +125,8 @@ test("sumber data dasbor: profil + ikuti + ringkasan + kerja + konsultasi terbac
   assert.equal((await minta("/api/ikuti", { nama: "sari" })).j.baru, 0);
   for (const j of ["/api/ikuti", "/api/ikuti/ringkasan", "/api/kerja", "/api/konsultasi"]) assert.equal((await minta(j)).status, 401, "tamu " + j);
 });
+
+test("tanpa KTA dan tanpa riwayat, status iuran tidak disimpulkan", async () => {
+  const { ringkasAnggota } = await import("../public/saya_cocok.js");
+  assert.equal(ringkasAnggota({ iuran: { kta: null, boleh: false, riwayat: [] }, hariIni: "2026-12-25" }).iuran, undefined);
+});

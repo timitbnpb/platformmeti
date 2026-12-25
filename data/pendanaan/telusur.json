@@ -100,7 +100,7 @@
  "sk_greenbook": {
   "terjangkau": false,
   "http": 403,
-  "catatan": "ditolak server; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sk_jica": {
@@ -162,7 +162,7 @@
  "sk_sukuk_hijau": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sk_efek_hijau": {
@@ -210,7 +210,7 @@
  "sk_lpdp_riset": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sk_brin_riset": {
@@ -230,7 +230,7 @@
  "sk_bima": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sk_kedaireka": {

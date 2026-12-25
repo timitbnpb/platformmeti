@@ -52,7 +52,7 @@ export function ringkasHtml(o, S, { tombolIkuti, tombolKoreksi }) {
 
   /* ubin angka di kepala: nilai minimum bertanda info (tooltip), bukan lencana */
   const kpi = (ik, label, nilai, ket, min, sat = "") => `<li class="oj-kpi"><span class="oj-ub-ik">${ikon(ik, 20)}</span><b>${esc(nilai)}${sat ? ` <span class="oj-sat">${esc(sat)}</span>` : ""}</b><span class="oj-kpi-l">${esc(label)}${min ? `<span class="oj-i" title="${esc(t("oj2.min"))}" tabindex="0" aria-label="${esc(t("oj2.min"))}">${ikon("info", 14)}</span>` : ""}</span><small>${esc(ket)}</small></li>`;
-  const kpis = [
+  const kpis = !r.nProy ? "" : [
     kpi("proyek", t("oj2.kpi.proyek"), r.nProy ? angka(r.nProy) : "-", t("oj.s.proyek", { tgl: tglP }), !!r.nProy),
     kpi("petir", t("oj2.kpi.mw"), r.mw ? angka(Math.round(r.mw)) : "-", t("oj.k.mw"), !!r.mw, r.mw ? "MW" : ""),
     kpi("peta", t("oj2.kpi.prov"), r.nProv ? angka(r.nProv) : "-", t("oj.s.proyek", { tgl: tglP }), !!r.nProv),
@@ -62,7 +62,7 @@ export function ringkasHtml(o, S, { tombolIkuti, tombolKoreksi }) {
   const uangPil = (k) => (k ? pilBukti(k.tingkat_bukti) : "");
   const fk = [
     ubin("tag", t("oj.f.kategori"), { nilai: esc(o.kategori?.label || "") }),
-    ubin("petir", t("oj.f.sektor"), { nilai: esc(namaSek(sek)), pil: `<span class="oj-pil" title="${esc(t("oj.tip.turunan"))}" tabindex="0">${esc(t("so.pil.est"))}</span>`, tip: t(r.ps.length ? "oj.k.sektor_proyek" : "oj.k.sektor") }),
+    ubin("petir", t("oj.f.sektor"), { nilai: sek?.startsWith("lain") ? "" : esc(namaSek(sek)), pil: `<span class="oj-pil" title="${esc(t("oj.tip.turunan"))}" tabindex="0">${esc(t("so.pil.est"))}</span>`, tip: t(r.ps.length ? "oj.k.sektor_proyek" : "oj.k.sektor") }),
     ubin("tahun", t("oj.f.tahun"), { nilai: o.tahun_berdiri ? esc(o.tahun_berdiri) : "", dom }),
     ubin("grafik", t("oj.f.saham"), { nilai: o.kode_saham ? esc(o.kode_saham) : "", dom }),
     ...["pendapatan", "laba bersih"].map((m) => { const k = keuTerbaru(o, m); return ubin(m === "pendapatan" ? "kartu" : "grafik", t("oj.f.keu_" + (m === "pendapatan" ? "pendapatan" : "laba"), { tahun: k?.tahun ?? "" }).trim(), { nilai: k ? esc(angka(k.nilai)) : "", satuan: k?.satuan, pil: uangPil(k), dom: k ? domain(k.sumber_url) : "", tip: k ? t("oj.k.keu") : "" }); }),
@@ -72,9 +72,9 @@ export function ringkasHtml(o, S, { tombolIkuti, tombolKoreksi }) {
   ].filter(Boolean).join("");
   const glosarium = `<dl class="oj-arti">${["proyek", "mw", "min", "est", "skor"].map((k) => `<div><dt>${esc(t("oj.arti." + k))}</dt><dd>${esc(t("oj.arti." + k + ".d"))}</dd></div>`).join("")}</dl>`;
   const per = new Map();
-  for (const s of (o.sumber || []).filter((x) => x.url && urlAman(x.url))) { const d = domain(s.url) || s.url, a = per.get(d) || { s, n: 0 }; a.n++; per.set(d, a); }
+  for (const s of [...(o.sumber || []), ...Object.values(o.sumber_isian || {}).map((url) => ({ url }))].filter((x) => x.url && urlAman(x.url))) { const d = domain(s.url) || s.url, a = per.get(d) || { s, n: 0 }; a.n++; per.set(d, a); }
   const sumber = per.size ? `<div class="oj-sumber"><span class="oj-kl">${ikon("buku", 16)}${esc(t("oj.sumber"))}</span><p class="oj-chips">${[...per].slice(0, 12).map(([d, a]) => `<a class="oj-chip oj-chip-s" href="${esc(urlAman(a.s.url))}" target="_blank" rel="noopener noreferrer" title="${esc(a.s.tanggal ? tanggal(a.s.tanggal) : "")}">${esc(d)}${a.n > 1 ? `<b>${esc(angka(a.n))}</b>` : ""}</a>`).join("")}</p>${per.size > 12 ? `<span class="oj-bantu">${esc(t("oj.lagi", { n: angka(per.size - 12) }))}</span>` : ""}</div>` : "";
-  const fakta = fk ? `<section class="oj-kartu" aria-labelledby="ojFakta"><div class="oj-kh"><h2 id="ojFakta">${ikon("tabel", 20)}${esc(t("oj.fakta"))}</h2>${sumberHtml(glosarium, t("oj.arti"))}</div><dl class="oj-fakta">${fk}</dl>${sumber}<p class="oj-bantu">${esc(t("oj2.diperiksa", { tgl }))}</p></section>` : "";
+  const faktaHtml = () => fk ? `<section class="oj-kartu" aria-labelledby="ojFakta"><div class="oj-kh"><h2 id="ojFakta">${ikon("tabel", 20)}${esc(t("oj.fakta"))}</h2>${sumberHtml(glosarium, t("oj.arti"))}</div><dl class="oj-fakta">${fk}</dl>${sumber}<p class="oj-bantu">${esc(t("oj2.diperiksa", { tgl }))}</p></section>` : "";
 
 
   const presisi = L.presisi ? t("oj.presisi." + L.presisi) : "";
@@ -92,20 +92,19 @@ export function ringkasHtml(o, S, { tombolIkuti, tombolKoreksi }) {
   if (sb.length < 5) { const ada = new Set([r, ...sb]); sb = [...sb, ...S.baris.filter((x) => !ada.has(x) && x.nProy > 0).sort((a, b) => Math.abs(a.rank - r.rank) - Math.abs(b.rank - r.rank)).slice(0, 5 - sb.length)]; }
   const banding = sb.length >= 3 ? `<section class="oj-kartu" aria-labelledby="ojBand"><div class="oj-kh"><h2 id="ojBand">${ikon("analisis", 20)}${esc(t("oj.banding"))}</h2>${sumberHtml(esc(t("oj2.band.sub")))}</div><ul class="oj-band">${sb.map((x) => `<li><a href="/o/${esc(x.id)}">${logoOrgHtml(x.id, x.nm, x.o.logo, "oj-lg oj-lg-s")}<span class="oj-bn">${esc(x.nm)}</span>${pilSek(x.sek)}<span class="oj-band-n">${esc(x.mw ? `${angka(Math.round(x.mw))} MW` : "-")}<small>${esc(t("pf.prog.proyek", { n: angka(x.nProy) }))}</small></span><span class="oj-pil oj-pil-rank">${esc(t("oj.rank", { k: angka(x.rank) }))}</span></a></li>`).join("")}</ul></section>` : "";
 
-  const aksi = `<div class="oj-aksi">${url ? `<a class="oj-tb oj-tb-utama" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 18)}${esc(t("oj.a.situs"))}</a>` : ""}${Number.isFinite(L.lat) ? `<a class="oj-tb" href="/direktori?tampil=lembaga&id=${encodeURIComponent(o.id)}">${ikon("peta", 18)}${esc(t("oj.a.peta"))}</a>` : ""}${tombolIkuti({ jenis: "organisasi", id: o.id, nama: o.nama })}${tombolPerkenalanHtml({ jenis: "organisasi", id: o.id, nama: o.nama, kelas: "oj-tb" })}<a class="oj-tb" href="/rantai-global?tab=tkdn&cari=${encodeURIComponent(o.nama)}">${ikon("rantai", 18)}${esc(t("oj.a.rantai"))}</a><a class="oj-tb" href="/banding?m=org&o=${esc([o.id, ...sb.slice(0, 2).map((x) => x.id)].map(encodeURIComponent).join(","))}">${ikon("analisis", 18)}${esc(t("tp.banding"))}</a>${tombolKoreksi({ entitas: "organisasi", id: o.id, nama: o.nama })}</div>`;
+  const aksi = `<div class="oj-aksi jm-ikon-saja">${url ? `<a class="oj-tb oj-tb-utama" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${ikon("globe", 18)}${esc(t("oj.a.situs"))}</a>` : ""}${Number.isFinite(L.lat) ? `<a class="oj-tb" href="/direktori?tampil=lembaga&id=${encodeURIComponent(o.id)}">${ikon("peta", 18)}${esc(t("oj.a.peta"))}</a>` : ""}${tombolIkuti({ jenis: "organisasi", id: o.id, nama: o.nama })}${tombolPerkenalanHtml({ jenis: "organisasi", id: o.id, nama: o.nama, kelas: "oj-tb" })}<a class="oj-tb" href="/rantai-global?tab=tkdn&cari=${encodeURIComponent(o.nama)}">${ikon("rantai", 18)}${esc(t("oj.a.rantai"))}</a><a class="oj-tb" href="/banding?m=org&o=${esc([o.id, ...sb.slice(0, 2).map((x) => x.id)].map(encodeURIComponent).join(","))}">${ikon("analisis", 18)}${esc(t("tp.banding"))}</a>${tombolKoreksi({ entitas: "organisasi", id: o.id, nama: o.nama })}</div>`;
 
   return `<header class="oj-kepala">
-    <nav class="oj-remah" aria-label="${esc(t("oj.remah"))}"><a class="oj-r-rumah" href="/" aria-label="${esc(t("oj.r.beranda"))}" title="${esc(t("oj.r.beranda"))}">${ikon("beranda", 18)}</a>${ikon("panah-kanan", 14)}<a href="/direktori?tampil=lembaga">${esc(t("oj.r.direktori"))}</a>${ikon("panah-kanan", 14)}<span class="oj-r-ini" aria-current="page">${logoOrgHtml(o.id, o.nama, o.logo, "oj-lg oj-lg-k")}<span>${esc(o.nama)}</span></span></nav>
     <div class="oj-kepala-isi"><div class="oj-kepala-kiri">
-      <div class="oj-id">${logoOrgHtml(o.id, o.nama, o.logo, "oj-lg oj-lg-b")}<div><h1>${esc(o.nama)}</h1>${bh ? `<p class="oj-bantu">${esc(t("oj.bh." + bh))}</p>` : ""}<p class="oj-pils">${pilSek(sek)}${r.aplsi ? `<span class="oj-pil">${esc(t("so.len.aplsi"))}</span>` : ""}</p></div></div>
-      <p class="oj-jawab">${esc(jawab)}</p>
+      <div class="oj-id">${logoOrgHtml(o.id, o.nama, o.logo, "oj-lg oj-lg-b")}<div><h1>${esc(o.nama)}</h1>${bh ? `<p class="oj-bantu">${esc(t("oj.bh." + bh))}</p>` : ""}<p class="oj-pils">${!sek || sek.startsWith("lain") ? `<span class="oj-pil">${esc(o.kategori?.label || "")}</span>` : pilSek(sek)}${r.aplsi ? `<span class="oj-pil">${esc(t("so.len.aplsi"))}</span>` : ""}</p></div></div>
+      <p class="oj-jawab">${esc(o.deskripsi && !/^Tercatat di direktori/.test(o.deskripsi) ? o.deskripsi : jawab)}</p>
       ${diperbaruiHtml({ jenis: "organisasi", id: o.id, nama: o.nama, tgl: o.diperiksa || S.tgl })}
       <div class="oj-kutip"><span class="oj-kl">${esc(t("oj.kutip"))}</span><code id="ojKutip">${esc(kutip)}</code><button type="button" class="oj-tb" id="ojSalin" data-salin="${esc(kutip)}">${ikon("salin", 18)}<span>${esc(t("oj.salin"))}</span></button></div>
       ${aksi}</div>
-      <ul class="oj-kpis">${kpis}</ul></div>
+      ${kpis ? `<ul class="oj-kpis">${kpis}</ul>` : faktaHtml()}</div>
   </header>
-  <div class="oj-baris oj-baris-dua">${fakta}</div>
-  ${rantaiDiagram(o, S)}
+${r.nProy ? `  <div class="oj-baris oj-baris-dua">${faktaHtml()}</div>
+` : ""}  ${rantaiDiagram(o, S)}
   ${info.length ? `<div class="oj-baris">${info.join("")}</div>` : ""}
   ${banding}`;
 }

@@ -9,9 +9,9 @@
  "baris": [],
  "meta": {
   "celah": [
-   "PATENTSCOPE WIPO: tidak ada API terbuka tanpa akun (pencarian JSF bersesi, hasil via AJAX); tidak dipanen otomatis.",
-   "PDKI DJKI (pdki-indonesia.dgip.go.id): gerbang pengalihan 302 tanpa data publik yang dapat dibaca skrip.",
-   "Lens.org: penelusuran web dilarang robots; Patent API butuh token (LENS_API_TOKEN). Token tidak ada: tidak ada paten terambil."
+   "PATENTSCOPE WIPO: tidak ada API terbuka tanpa akun (pencarian JSF bersesi, hasil via AJAX); belum diambil.",
+   "PDKI DJKI (pdki-indonesia.dgip.go.id): gerbang pengalihan 302 tanpa data publik yang dapat dibaca otomatis.",
+   "Lens.org: penelusuran otomatis tidak diizinkan dan API paten memerlukan akses khusus, sehingga belum ada paten dari sumber ini."
   ]
  }
 }

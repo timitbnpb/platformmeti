@@ -1,30 +1,30 @@
 // Pembangun public/data/biaya_bangun.json (offline): kisaran biaya membangun pembangkit EBT per skala.
-// Angka ditranskripsi dari terbitan publik (IRENA RPGC 2024 PDF lokal, Lazard LCOE+ 2026, siaran/berita Antara/CNN, IESR) atau dari berkas data repo
+// Angka ditranskripsi dari terbitan publik (IRENA RPGC 2024 PDF lokal, Lazard LCOE+ 2026, siaran/berita media, IESR) atau dari berkas data repo
 // (plts_atap_hitung.json, proyek.json, harga_komponen.json). Tidak ada angka karangan: sel tanpa sumber = null + CELAH.
-// Konversi Rp<->USD memakai KURS (Hipotesis) dan diberi label EST.
+// Konversi Rp<->USD memakai KURS (kurs acuan) dan diberi label EST.
+import { KURS_USD_IDR, KURS_TANGGAL, KURS_SUMBER } from '../../public/inti/kurs.js';
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 export const TANGGAL = '2026-11-08';
-export const KURS = 16000; // Rp/USD. Hipotesis: tersirat dari Bahlil (Rp1.140 T = USD 71,3 M => 15.988). Antara EN memuat USD 62 M (=> 18.387): kedua angka dicatat.
+export const KURS = KURS_USD_IDR; // Rp/USD, kurs terakhir di public/data/pasar.json
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 
 export const SUMBER = [
-  { id: 's-irena-2024', judul: 'IRENA, Renewable Power Generation Costs in 2024 (Juli 2025): Tabel 2.1, 3.1, 6.2, 6.3, Gambar 1.17, 3.4, 3.5, teks bab 1, 3, 6, 7, 8', penerbit: 'IRENA', url: 'https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf', tanggal_terbit: '2025-07', lisensi: 'Terbitan publik, dikutip dengan atribusi', tingkat_bukti: 'resmi', catatan: 'dibaca dari salinan PDF lokal; irena.org/robots.txt membalas 403 sehingga tidak ada permintaan baru ke host itu' },
+  { id: 's-irena-2024', judul: 'IRENA, Renewable Power Generation Costs in 2024 (Juli 2025): Tabel 2.1, 3.1, 6.2, 6.3, Gambar 1.17, 3.4, 3.5, teks bab 1, 3, 6, 7, 8', penerbit: 'IRENA', url: 'https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf', tanggal_terbit: '2025-07', lisensi: 'Terbitan publik, dikutip dengan atribusi', tingkat_bukti: 'resmi' },
   { id: 's-lazard-2026', judul: 'Lazard, Levelized Cost of Energy+ (LCOE+) v19.0, Juli 2026: tabel asumsi (biaya modal, O&M, faktor kapasitas, waktu konstruksi). Basis Amerika Serikat, USD', penerbit: 'Lazard', url: 'https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf', tanggal_terbit: '2026-07', lisensi: 'Terbitan publik, dikutip dengan atribusi', tingkat_bukti: 'resmi' },
-  { id: 's-bahlil-100gw', judul: 'ANTARA: Bahlil catat potensi investasi PLTS 100 GWp capai Rp1.140 triliun (25 Agu 2026; USD 71,3 miliar)', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/5710388/bahlil-catat-potensi-investasi-plts-100-gwp-capai-rp1140-triliun', tanggal_terbit: '2026-08-25', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-antara-en-100gw', judul: 'ANTARA EN: Indonesia\'s 100 GW solar power project attracts US$62 billion (Rp1.140 T)', penerbit: 'ANTARA', url: 'https://en.antaranews.com/news/428457/indonesias-100-gw-solar-power-project-attracts-us62-billion', tanggal_terbit: '2026-08-25', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-danantara-100gw', judul: 'ANTARA: Danantara: pengembangan PLTS 100 GW butuh investasi Rp1.130 triliun', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/5711995/danantara-pengembangan-plts-100-gw-butuh-investasi-rp1130-triliun', tanggal_terbit: '2026-08-26', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-bahlil-100gw', judul: 'Jawa Pos: Bahlil beberkan nilai investasi dan tarif listrik proyek PLTS 100 GW (sekitar USD 73 miliar, Rp1.140 triliun; 25 Agu 2026)', penerbit: 'Jawa Pos', url: 'https://jawapos.com/energi/2608250365/bahlil-beberkan-nilai-investasi-dan-tarif-listrik-proyek-plts-100-gw', tanggal_terbit: '2026-08-25', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
   { id: 's-meti-100gw', judul: 'CNN Indonesia: METI proyeksi investasi program PLTS 100 GW capai Rp1.440 triliun (Ketum METI, kisaran Rp960-1.440 T, tanpa penyimpanan dan jaringan; 2 Sep 2026)', penerbit: 'CNN Indonesia', url: 'https://www.cnnindonesia.com/ekonomi/20260902104736-85-1399054/meti-proyeksi-investasi-program-plts-100-gw-capai-rp1440-triliun', tanggal_terbit: '2026-09-02', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-pln-14plts', judul: 'ANTARA: Dirut PLN: 14 proyek PLTS bernilai sekitar USD 7,7 miliar (Rp135 triliun); daftar kapasitas proyek (25 Agu 2026)', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/5710704/dirut-pt-pln-sebut-indonesia-jalankan-proyek-plts-terbesar-di-dunia', tanggal_terbit: '2026-08-25', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-cirata', judul: 'ANTARA: Kilauan di permukaan Cirata (investasi USD 129 juta, Rp1,9 T; 192 MWp / 145 MWac; beroperasi Nov 2023)', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/5195545/kilauan-di-permukaan-cirata-simbol-harapan-kemandirian-energi-bangsa', tanggal_terbit: '2025-10-24', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-karangkates', judul: 'ANTARA: Menyemai harapan kemandirian energi dari permukaan Waduk Karangkates (investasi sekitar USD 90 juta; 100 MWac = 133 MWp; target operasi Jan 2027)', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/5831483/menyemai-harapan-kemandirian-energi-dari-permukaan-waduk-karangkates', tanggal_terbit: '2026-11-04', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-sidrap', judul: 'ANTARA: Perizinan lengkap, PLTB Sidrap Tahap II segera dibangun (tahap I USD 150 juta; tahap II USD 125 juta); ANTARA: Gunakan 22 turbin, PLTB Sidrap II 60-70 MW', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/1660138/perizinan-lengkap-pltb-sidrap-tahap-ii-segera-dibangun', tanggal_terbit: '2020-08-10', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-selayar', judul: 'ANTARA: PLN bangun PLTS Hybrid kapasitas 1,3 MWp di Selayar (investasi Rp39 miliar; 5 Mei 2021)', penerbit: 'ANTARA', url: 'https://www.antaranews.com/berita/2139794/pln-bangun-plts-hybrid-kapasitas-13-mwp-di-selayar', tanggal_terbit: '2021-05-05', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-sulteng', judul: 'Okezone: Investasi Rp3,3 triliun PLTS berbasis baterai dikembangkan di 10 lokasi terisolasi (60 MWp; 22 Sep 2026); dimuat di proyek.json pjb_011', penerbit: 'Okezone', url: 'https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi', tanggal_terbit: '2026-09-22', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-psel', judul: 'Liputan6 (PSEL Legok Nangka, USD 400 juta) dan CNN Indonesia (PSEL Palembang, USD 160 juta, skema BOO, 5 Nov 2026); dimuat di proyek.json pj_0043 dan pj_0054', penerbit: 'Liputan6, CNN Indonesia', url: 'https://www.cnnindonesia.com/ekonomi/20261105184809-97-1423822/psel-palembang-hampir-rampung-1000-ton-sampah-diolah-per-hari', tanggal_terbit: '2026-11-05', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-atap-hitung', judul: 'Asumsi kalkulator PLTS atap METI (public/data/plts_atap_hitung.json): Rp13-18 juta/kWp rumah 3-10 kWp; Rp9-13 juta/kWp di atas 100 kWp', penerbit: 'METI (repo ini)', url: 'https://platformmeti.timitbnpb.workers.dev/', tanggal_terbit: '2026-11-07', lisensi: 'Data repo', tingkat_bukti: 'hipotesis', catatan: 'Hipotesis kisaran pasar, bukan hasil survei; ubah sesuai penawaran' },
-  { id: 's-iesr-iseo', judul: 'IESR, Indonesia Solar Energy Outlook 2025 (data/strategis/iseo2025.json: iseo-039, -041, -042)', penerbit: 'IESR', url: 'https://iesr.or.id/', tanggal_terbit: '2025', lisensi: 'Hanya angka dan parafrase', tingkat_bukti: 'kajian' },
+  { id: 's-pln-14plts', judul: 'Metro TV: 14 proyek awal PLTS 100 GW butuh investasi Rp135 triliun (sekitar USD 7,7 miliar; 3 Sep 2026)', penerbit: 'Metro TV News', url: 'https://www.metrotvnews.com/read/NP6CL4ZG-14-proyek-awal-plts-100-gw-butuh-investasi-rp135-triliun', tanggal_terbit: '2026-09-03', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-cirata', judul: 'CNBC Indonesia: dana PLTS terapung Cirata Rp2 triliun aman (USD 145 juta, pendanaan tuntas 2 Agu 2021; 145 MWac)', penerbit: 'CNBC Indonesia', url: 'https://www.cnbcindonesia.com/news/20210803194915-4-265875/dana-plts-terapung-cirata-rp2-t-aman-ini-pesan-pemerintah', tanggal_terbit: '2021-08-03', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-karangkates', judul: 'Dunia Energi: PLTS Karangkates dan Tembesi dikebut, target operasi akhir 2026 (133 MWp, sekitar USD 100 juta)', penerbit: 'Dunia Energi', url: 'https://www.dunia-energi.com/?p=85133', tanggal_terbit: '2026-09-24', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-sidrap', judul: 'Mongabay: ekspansi PLTB Sidrap tahap II (tahap I USD 150 juta; tahap II USD 125 juta, 60-70 MW)', penerbit: 'Mongabay Indonesia', url: 'https://mongabay.co.id/2020/10/20/kejar-target-bauran-ebt-apa-yang-ditunggu-dari-ekspansi-pltb-sidrap-tahap-ii-bagian-2/', tanggal_terbit: '2020-10-20', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-selayar', judul: 'Industry.co.id: PLN gelontorkan Rp39 miliar bangun PLTS Hybrid 1,3 MWp di Selayar', penerbit: 'Industry.co.id', url: 'https://www.industry.co.id/read/85668/pln-gelontorkan-rp39-miliar-bangun-plts-hybrid-berkapasitas-13-mwp-di-selayar-sulsel', tanggal_terbit: '2021-05-11', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-sulteng', judul: 'Okezone: Investasi Rp3,3 triliun PLTS berbasis baterai dikembangkan di 10 lokasi terisolasi (60 MWp; 22 Sep 2026)', penerbit: 'Okezone', url: 'https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi', tanggal_terbit: '2026-09-22', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-psel', judul: 'Liputan6 (PSEL Legok Nangka, USD 400 juta) dan CNN Indonesia (PSEL Palembang, USD 160 juta, skema BOO, 5 Nov 2026)', penerbit: 'Liputan6, CNN Indonesia', url: 'https://www.cnnindonesia.com/ekonomi/20261105184809-97-1423822/psel-palembang-hampir-rampung-1000-ton-sampah-diolah-per-hari', tanggal_terbit: '2026-11-05', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
+  { id: 's-atap-hitung', judul: 'Asumsi kalkulator PLTS atap METI: Rp13-18 juta/kWp rumah 3-10 kWp; Rp9-13 juta/kWp di atas 100 kWp', penerbit: 'METI', url: `${ASAL}/`, tanggal_terbit: '2026-11-07', lisensi: 'Data platform', tingkat_bukti: 'hipotesis', catatan: 'Hipotesis kisaran pasar, bukan hasil survei; ubah sesuai penawaran' },
+  { id: 's-iesr-iseo', judul: 'IESR, Indonesia Solar Energy Outlook 2025 (angka biaya PLTS)', penerbit: 'IESR', url: 'https://iesr.or.id/', tanggal_terbit: '2025', lisensi: 'Hanya angka dan parafrase', tingkat_bukti: 'kajian' },
 ];
 
 const P = (nilai, sumber_id, tingkat_bukti, catatan) => ({ nilai, sumber_id, tingkat_bukti, tanggal: TANGGAL, ...(catatan ? { catatan } : {}) });
@@ -60,17 +60,17 @@ const SKALA = [
     lcoe_usd_mwh: { rendah: 40, tinggi: 98, sumber_id: 's-lazard-2026', tingkat_bukti: 'resmi', tanggal: TANGGAL },
     waktu_bangun: { bulan: 12, sumber_id: 's-lazard-2026', tingkat_bukti: 'resmi', tanggal: TANGGAL, catatan: '12 bulan (sisi 200 MW) sampai 18 bulan' } },
   { id: 'plts-program-100gwp', teknologi: 'surya', nama: 'Program PLTS 100 GWp nasional (skala sangat besar, perkiraan pemerintah/METI)', mw_contoh: 100, kelas: 'indonesia',
-    capex_rp_juta_kw: R(9.6, 11.4, 14.4, 's-meti-100gw', 'kata-pihak', null, 'rendah dan tinggi = Rp960-1.440 T / 100 GWp (METI, tanpa penyimpanan dan jaringan); tengah = Rp1.140 T / 100 GWp (Bahlil). Danantara: Rp1.130 T (11,3 juta/kW). Dibagi 100 GWp oleh kami (EST)'),
-    catatan_kurs: 'Bahlil: Rp1.140 T = USD 71,3 M (15.988/USD, USD 713/kWp); ANTARA EN: USD 62 M (18.387/USD). Selisih kurs tidak dijelaskan sumber.',
+    capex_rp_juta_kw: R(9.6, 11.4, 14.4, 's-meti-100gw', 'kata-pihak', null, 'rendah dan tinggi = Rp960-1.440 T / 100 GWp (METI, tanpa penyimpanan dan jaringan); tengah = Rp1.140 T / 100 GWp (Bahlil). Dibagi 100 GWp oleh kami (EST)'),
+    catatan_kurs: 'Bahlil: Rp1.140 T = USD 73 miliar (sekitar Rp15.600 per USD, USD 730/kWp). Kurs tidak dijelaskan sumber.',
     opex: null, waktu_bangun: { bulan: 36, sumber_id: 's-bahlil-100gw', tingkat_bukti: 'media', tanggal: TANGGAL, catatan: 'target selesai tiga tahun (berita 25 Agu 2026)' }, rujukan_proyek: ['pj_0333'] },
   { id: 'plts-terapung-cirata', teknologi: 'surya', nama: 'PLTS terapung Cirata, 192 MWp / 145 MWac (beroperasi Nov 2023)', mw_contoh: 192, kelas: 'proyek',
-    total_usd_juta: P(129, 's-cirata', 'media', 'sekitar Rp1,9 T; pembiayaan SMBC, Societe Generale, Standard Chartered'),
+    total_usd_juta: P(145, 's-cirata', 'media', 'sekitar Rp2,1 T saat pendanaan tuntas; pembiayaan SMBC, Societe Generale, Standard Chartered'),
     kapasitas_mwp: 192, rujukan_proyek: ['pj_0334', 'pj_0335'], waktu_bangun: null },
   { id: 'plts-terapung-karangkates', teknologi: 'surya', nama: 'PLTS terapung Karangkates, 100 MWac / 133 MWp (konstruksi, target Jan 2027)', mw_contoh: 133, kelas: 'proyek',
-    total_usd_juta: P(90, 's-karangkates', 'media', 'sekitar USD 90 juta menurut berita; 56,54% konstruksi per 25 Agu 2026'),
+    total_usd_juta: P(100, 's-karangkates', 'media', 'sekitar USD 100 juta menurut berita 24 Sep 2026'),
     kapasitas_mwp: 133, rujukan_proyek: ['pj_0342', 'pj_0343'], waktu_bangun: null },
   { id: 'plts-14-proyek-pln', teknologi: 'surya', nama: '14 proyek PLTS tahap awal (terapung, Madura+BESS, Bali, dll; 5,3 GW per Bahlil)', mw_contoh: 5300, kelas: 'proyek',
-    total_usd_juta: P(7700, 's-pln-14plts', 'media', 'USD 7,7 M = Rp135 T (tersirat Rp17.532/USD). Kapasitas 5,3 GW dari ANTARA 5710505 (14 proyek); sebagian proyek menyertakan BESS sehingga USD/kW tidak murni PLTS (EST)'),
+    total_usd_juta: P(7700, 's-pln-14plts', 'media', 'USD 7,7 M = Rp135 T (tersirat Rp17.532/USD). Kapasitas 5,3 GW untuk 14 proyek menurut berita; sebagian proyek menyertakan BESS sehingga USD/kW tidak murni PLTS (EST)'),
     kapasitas_mwp: 5300, waktu_bangun: null },
   { id: 'plts-bess-hibrid-selayar', teknologi: 'surya+baterai', nama: 'PLTS hibrid 1,3 MWp Selayar (2021)', mw_contoh: 1.3, kelas: 'proyek',
     total_rp_miliar: P(39, 's-selayar', 'media', 'berita tidak memerinci kapasitas baterai; angka Rp, tahun 2021'), kapasitas_mwp: 1.3, waktu_bangun: null },
@@ -89,7 +89,7 @@ const SKALA = [
     lcoe_usd_mwh: { rendah: 37, tinggi: 99, sumber_id: 's-lazard-2026', tingkat_bukti: 'resmi', tanggal: TANGGAL },
     waktu_bangun: { bulan: 18, sumber_id: 's-lazard-2026', tingkat_bukti: 'resmi', tanggal: TANGGAL } },
   { id: 'pltb-sidrap-1', teknologi: 'bayu', nama: 'PLTB Sidrap tahap I, 75 MW', mw_contoh: 75, kelas: 'proyek',
-    total_usd_juta: P(150, 's-sidrap', 'media', 'USD 150 juta menurut pengembang UPC Renewables (via ANTARA 2020)'), kapasitas_mwp: 75, rujukan_proyek: ['pj_0006'], waktu_bangun: null },
+    total_usd_juta: P(150, 's-sidrap', 'media', 'USD 150 juta menurut pengembang UPC Renewables (berita 2020)'), kapasitas_mwp: 75, rujukan_proyek: ['pj_0006'], waktu_bangun: null },
   { id: 'pltb-sidrap-2', teknologi: 'bayu', nama: 'PLTB Sidrap tahap II, 60-70 MW (rencana 2020)', mw_contoh: 65, kelas: 'proyek',
     total_usd_juta: P(125, 's-sidrap', 'media', 'kapasitas 60-70 MW; USD/kW dihitung dengan titik tengah 65 MW (EST)'), kapasitas_mwp: 65, waktu_bangun: null },
   { id: 'pltp-indonesia', teknologi: 'panas-bumi', nama: 'PLTP, Indonesia 2024 (IRENA) dan pembanding AS', mw_contoh: 50, kelas: 'indonesia',
@@ -115,7 +115,7 @@ const SKALA = [
   { id: 'pltsa-psel-bandung', teknologi: 'biomassa-sampah', nama: 'PSEL Legok Nangka Bandung, 40,79 MW, 2.000 ton/hari', mw_contoh: 40.79, kelas: 'proyek',
     total_usd_juta: P(400, 's-psel', 'media', 'sekitar Rp7,2 T'), kapasitas_mwp: 40.79, rujukan_proyek: ['pj_0043'], waktu_bangun: null },
   { id: 'pltsa-psel-palembang', teknologi: 'biomassa-sampah', nama: 'PSEL Palembang, 17,7 MW (skema BOO)', mw_contoh: 17.7, kelas: 'proyek',
-    total_usd_juta: P(160, 's-psel', 'media', 'hampir Rp3 T; proyek.json memuat dua kapasitas (17,7 dan 18,6 MW), dipakai 17,7'), kapasitas_mwp: 17.7, rujukan_proyek: ['pj_0054'], waktu_bangun: null },
+    total_usd_juta: P(160, 's-psel', 'media', 'hampir Rp3 T; sumber memuat dua kapasitas (17,7 dan 18,6 MW), dipakai 17,7'), kapasitas_mwp: 17.7, rujukan_proyek: ['pj_0054'], waktu_bangun: null },
   { id: 'bess-global', teknologi: 'baterai', nama: 'BESS utilitas (USD/kWh): rata-rata dunia 2024 dan pembanding AS', mw_contoh: 50, kelas: 'pembanding', satuan_utama: 'USD/kWh',
     capex_usd_kwh: R(165, 192, 365, 's-irena-2024', 'resmi', null, '165 = turnkey rata-rata dunia 2024; 192 = proyek terpasang dunia 2024 (turun 93% dari 2.571 pada 2010); 365 = tinggi Lazard 4 jam. Lazard 2 jam 270-580, 4 jam 270-365 (USD/kWh). Per kW 4 jam Lazard = 1.080-1.460 (EST)'),
     opex: { usd_kwh_tahun: { rendah: 3.75, tinggi: 8.75, sumber_id: 's-lazard-2026', tingkat_bukti: 'resmi', tanggal: TANGGAL } }, waktu_bangun: null },
@@ -130,7 +130,7 @@ export function turunkan(s) {
     const usdJuta = o.total_usd_juta ? o.total_usd_juta.nilai : (o.total_rp_miliar.nilai * 1e9) / KURS / 1e6;
     const rpMiliar = o.total_rp_miliar ? o.total_rp_miliar.nilai : (o.total_usd_juta.nilai * 1e6 * KURS) / 1e9;
     const rpJutaKw = (rpMiliar * 1e9) / (o.kapasitas_mwp * 1000) / 1e6;
-    o.hitung = { usd_per_kw: Math.round((usdJuta * 1e6) / (o.kapasitas_mwp * 1000)), rp_juta_per_kw: Math.round(rpJutaKw * 10) / 10, rp_miliar: Math.round(rpMiliar), tingkat_bukti: 'EST', catatan: 'total proyek / kapasitas (MW atau MWp sesuai kapasitas_mwp) dengan KURS' };
+    o.hitung = { usd_per_kw: Math.round((usdJuta * 1e6) / (o.kapasitas_mwp * 1000)), rp_juta_per_kw: Math.round(rpJutaKw * 10) / 10, rp_miliar: Math.round(rpMiliar), tingkat_bukti: 'EST', catatan: 'total proyek / kapasitas (MW atau MWp sesuai jenisnya) dengan kurs' };
   }
   if (o.capex_rp_juta_kw && o.mw_contoh) {
     const f = (v) => v == null ? null : Math.round((v * o.mw_contoh * 1000) / 1000 * 10) / 10; // juta Rp/kW x MW x 1000 kW = juta Rp; /1000 = miliar
@@ -157,8 +157,8 @@ const TITIK = (x, y, sumber_id, tingkat_bukti, catatan) => ({ x, y, sumber_id, t
 const KURVA = [
   { id: 'surya-indonesia', basis: 'Indonesia: hipotesis kalkulator + total proyek dibagi kapasitas (EST) + program nasional; USD pada KURS', titik: [
     TITIK(0.005, usd(15), 's-atap-hitung', 'hipotesis', 'atap rumah, Rp15 juta/kWp'), TITIK(1, usd(11), 's-atap-hitung', 'hipotesis', 'atap industri, Rp11 juta/kWp'),
-    TITIK(133, Math.round(90e6 / 133e3), 's-karangkates', 'EST', 'terapung Karangkates, USD 90 juta / 133 MWp'), TITIK(192, Math.round(129e6 / 192e3), 's-cirata', 'EST', 'terapung Cirata, USD 129 juta / 192 MWp'),
-    TITIK(100000, Math.round(71.3e9 / 100e6), 's-bahlil-100gw', 'EST', 'program 100 GWp, USD 71,3 M / 100 GWp (belum termasuk selisih USD 62 M versi ANTARA EN)')] },
+    TITIK(133, Math.round(100e6 / 133e3), 's-karangkates', 'EST', 'terapung Karangkates, USD 100 juta / 133 MWp'), TITIK(192, Math.round(145e6 / 192e3), 's-cirata', 'EST', 'terapung Cirata, USD 145 juta / 192 MWp'),
+    TITIK(100000, Math.round(73e9 / 100e6), 's-bahlil-100gw', 'EST', 'program 100 GWp, USD 73 miliar / 100 GWp')] },
   { id: 'surya-lazard-as', basis: 'AS, tengah rentang (EST)', titik: [TITIK(3, 2350, 's-lazard-2026', 'EST', 'C&I 1-5,5 MW'), TITIK(150, 1550, 's-lazard-2026', 'EST', 'utilitas 100-200 MW')] },
   { id: 'hidro-irena', basis: 'dunia 2010-2024, rata-rata berbobot per kelas kapasitas (titik tengah kelas), IRENA Tabel 6.2', titik: [[25, 2067], [75, 2261], [125, 2117], [175, 2089], [225, 2376], [275, 2478], [325, 2318], [375, 1804], [425, 2288], [475, 1773], [575, 2084], [725, 1792], [925, 1295]].map(([x, y]) => TITIK(x, y, 's-irena-2024', 'resmi')),
     catatan: 'IRENA: tidak ada skala ekonomi kuat di bawah 450 MW; ada indikasi di atas 700 MW. Kelas 801-850 (3.801), 501-550 (3.036) dan 951-1000 (satu proyek) tidak dimuat karena pencilan sampel kecil' },
@@ -181,19 +181,19 @@ const TREN = {
 };
 
 export const CELAH = [
-  'Hidrogen hijau (elektroliser, USD/kW): tidak ada sumber terbuka yang berhasil dibaca. irena.org membalas 403, nrel.gov tak terjangkau, laporan IEA Global Hydrogen Review tidak ditemukan pada URL yang dicoba. Sel sengaja kosong; bukan angka karangan.',
-  'Biogas POME dan PLTBm (biomassa) Indonesia: tidak ada total investasi bersumber yang ditemukan. Hanya pembanding dunia (bioenergi-dunia) dan PSEL (sampah kota).',
-  'Katalog teknologi ESDM/DEA "Technology Data for the Indonesian Power Sector" tidak diunduh: halaman ens.dk yang dicoba 404. NREL ATB, BNEF, RUPTL dan laporan tahunan emiten belum diambil. Rujukan Indonesia terkuat saat ini = berita investasi proyek, IRENA (PLTP Indonesia) dan IESR.',
-  'Rincian biaya PLTS Indonesia (modul, BoS, instalasi, biaya lunak) hanya berupa grafik (IRENA Gambar 3.5) tanpa angka; tidak dimuat. Yang dimuat: persentase IESR dan rata-rata negara IRENA.',
-  'Rincian komponen PLTB, PLTP (selain eksplorasi), bioenergi, dan BESS tidak tersedia dari sumber yang dibaca; kontinjensi dan biaya pengembangan (lahan, interkoneksi) tidak dipisah oleh sumber manapun yang dibaca.',
-  'Sidrap I (USD 150 juta) memakai kapasitas 75 MW dari proyek.json (pj_0006), bukan dari artikel yang dibaca. Tahun nilai investasi berbeda (2020 sampai 2026); tidak ada penyesuaian inflasi.',
-  'Kurs: Rp16.000/USD adalah Hipotesis. Sumber sendiri tidak konsisten (Rp15.988 versus Rp18.387 untuk angka 100 GWp; Rp17.532 untuk 14 proyek PLTS). Semua kolom Rp turunan berlabel EST.',
-  'Biaya lahan, interkoneksi, pengembangan, dan kontinjensi per persen: tidak ada data bersumber; jangan menampilkannya sebagai fakta.',
+  'Hidrogen hijau (elektroliser, USD/kW): data belum tersedia. Sumber: IRENA, IEA.',
+  'Biogas limbah sawit dan PLTBm (biomassa) Indonesia: belum ada total investasi bersumber. Hanya tersedia pembanding dunia (bioenergi) dan PSEL (sampah kota).',
+  'Katalog teknologi ESDM untuk sektor listrik Indonesia belum masuk. Rujukan Indonesia terkuat saat ini adalah berita investasi proyek, IRENA (PLTP Indonesia), dan IESR.',
+  'Rincian biaya PLTS Indonesia (modul, pemasangan, biaya lunak) hanya berupa grafik tanpa angka di laporan IRENA. Yang dimuat: persentase IESR dan rata-rata negara IRENA.',
+  'Rincian komponen PLTB, PLTP (selain eksplorasi), bioenergi, dan baterai belum tersedia. Kontinjensi dan biaya pengembangan (lahan, sambungan jaringan) tidak dipisah oleh sumber mana pun.',
+  'Kapasitas 75 MW PLTB Sidrap tahap I diambil dari daftar proyek, bukan dari berita investasinya. Tahun nilai investasi berbeda (2020 sampai 2026) dan tidak disesuaikan dengan inflasi.',
+  `Kolom rupiah turunan memakai kurs acuan Rp${KURS.toLocaleString('id-ID')} per USD (${KURS_TANGGAL}). Kurs yang dipakai sumber tidak seragam (sekitar Rp15.600 untuk angka 100 GWp dan Rp17.500 untuk 14 proyek PLTS), jadi semua kolom itu berlabel perkiraan.`,
+  'Biaya lahan, sambungan jaringan, pengembangan, dan kontinjensi: belum ada data bersumber.',
 ];
 
 export function bangun() {
   return {
-    lapis: 'publik', dibangun_pada: TANGGAL, kurs_rp_usd: { nilai: KURS, tingkat_bukti: 'hipotesis', catatan: 'lihat CELAH' },
+    lapis: 'publik', dibangun_pada: TANGGAL, kurs_rp_usd: { nilai: KURS, tanggal: KURS_TANGGAL, sumber: KURS_SUMBER, tingkat_bukti: 'resmi', catatan: 'Kurs acuan, bukan kurs transaksi.' },
     sumber: SUMBER, skala: SKALA.map(turunkan), komponen: KOMPONEN, kurva_skala: KURVA, tren: TREN,
     pembaca_disarankan: ['public/plts_atap_hitung / kalkulator (rujuk plts-atap-rumah, plts-atap-industri)', 'halaman biaya listrik / harga komponen (kurva dan tren)', 'public/peluang.js (contoh_total_rp_miliar)', 'topik surya, bayu, panas bumi, hidro, hidrogen, penyimpanan (rujuk id skala)'],
     celah: CELAH,

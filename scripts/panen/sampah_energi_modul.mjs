@@ -6,6 +6,7 @@
 // TIDAK mengarang. Panen mentah (bila perlu) memakai scripts/pipa/_panen_sopan.mjs (UA sopan, robots, jeda >= 2 dtk, stop 403/429). Tanpa foto Antara, tanpa data pribadi.
 // Pakai: --bangun | --selftest | --cek-url | --kamus (menambah kunci swe.* ke id.json dan en.json tanpa menyentuh kunci lain)
 import fs from 'node:fs';
+import { bersih } from '../pipa/topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -43,7 +44,7 @@ export const SUMBER_BARU = [
   S('p26-2020', 'Permen LHK P.26/MENLHK/SETJEN/KUM.1/12/2020 tentang penanganan abu dasar dan abu terbang (insinerasi)', 'BPK JDIH', 'https://peraturan.bpk.go.id/Download/156198/Permen%20LHK%20Nomor%2026%20Tahun%202020.pdf', 2020, 'resmi'),
   S('mongabay-makassar', 'Mengapa warga Makassar tolak pembangkit listrik sampah (22 Januari 2026)', 'Mongabay Indonesia', 'https://mongabay.co.id/2026/01/22/mengapa-warga-makassar-tolak-pembangkit-listrik-sampah/', 2026),
   S('nu-makassar', 'Warga Makassar desak pemerintah batalkan PSEL (judul dibaca)', 'NU Online', 'https://nu.or.id/daerah/warga-makassar-desak-pemerintah-batalkan-psel-jangan-tukar-kesehatan-kami-dengan-proyek-berisiko-tinggi-hEKDo', 2026, 'via-pihak-ketiga'),
-  S('antara-bali-tolak', 'Wagub Giri Prasta respons warga Bali yang tolak PSEL: ini aman (warga Pesanggaran, 18 Mei 2026)', 'ANTARA Bali (teks dibaca; tanpa foto)', 'https://bali.antaranews.com/berita/405915/wagub-giri-prasta-respons-warga-bali-yang-tolak-psel-ini-aman', 2026),
+  S('jpnn-bali-tolak', 'Wagub Giri Prasta Jamin PSEL Ramah Lingkungan, Tolak Opsi Pembatalan Proyek (warga Pesanggaran, 18 Mei 2026)', 'JPNN.com Bali (teks dibaca; tanpa foto)', 'https://bali.jpnn.com/bali-terkini/42060/wagub-giri-prasta-jamin-psel-ramah-lingkungan-tolak-opsi-pembatalan-proyek', 2026),
   S('mongabay-risiko', 'Para pihak ingatkan risiko proyek energi sampah pemerintah (29 April 2026; Walhi, Greenpeace, AZWI, Nexus3)', 'Mongabay Indonesia', 'https://mongabay.co.id/2026/04/29/para-pihak-ingatkan-risiko-proyek-energi-sampah-pemerintah/', 2026),
   S('ibp-walhi', 'WALHI rejects government push for waste-to-energy projects, calls it a policy failure (judul dibaca)', 'Indonesia Business Post', 'https://indonesiabusinesspost.com/5928/society-environment-and-culture/walhi-rejects-government-push-for-waste-to-energy-projects-calls-it-a-policy-failure', 2026, 'via-pihak-ketiga'),
 ];
@@ -58,13 +59,14 @@ function sumberGabung() {
   return out.concat(SUMBER_BARU);
 }
 
-export function bangun() {
+export function bangun() { return bersih(bangunMentah()); }
+function bangunMentah() {
   const psel = j('public/data/psel.json');
   const isu = j('public/data/isu.json').baris.filter((b) => b.id.startsWith('psel-')).map((b) => b.id);
   const sumber = sumberGabung();
   return {
     lapis: 'publik', dibangun_pada: T, tanggal: T,
-    keterangan: 'Sampah jadi energi ujung ke ujung. Rujukan lewat id ke psel.json, global/pemasok_wte.json, proyek_terpadu.json, regulasi.json, isu.json, organisasi.json; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.',
+    keterangan: 'Sampah jadi energi ujung ke ujung. Merujuk data PSEL, pemasok, proyek, regulasi, isu, dan organisasi; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.',
     sumber,
     rujukan: {
       psel_ids: psel.baris.map((b) => b.id),
@@ -149,8 +151,8 @@ export function bangun() {
           sumber_id: 'mongabay-makassar', tingkat_bukti: 'media', sumber_id2: 'nu-makassar' },
         { k: 'bali', lokasi: 'Pesanggaran, Denpasar, Bali', tanggal: '2026-05-18', status: 'aktif',
           pihak: L('Warga Pesanggaran', 'Pesanggaran residents'),
-          klaim: L('Menolak PSEL di kawasan Pelindo dan meminta pengolahan dilakukan di TPA Suwung. Wakil Gubernur Bali menyatakan teknologi aman dan pembatalan tidak lagi mungkin karena perjanjian kerja sama lahan sudah diputuskan (klaim pemerintah).', 'Reject a PSEL in the Pelindo area and ask for processing at Suwung landfill. Bali\'s Deputy Governor says the technology is safe and cancellation is no longer possible because the land agreement is settled (government claim).'),
-          sumber_id: 'antara-bali-tolak', tingkat_bukti: 'media' },
+          klaim: L('Menolak PSEL di kawasan Pelindo dan meminta pengolahan dilakukan di TPA Suwung. Wakil Gubernur Bali menyatakan teknologi aman dan menolak opsi pembatalan proyek (klaim pemerintah).', 'Reject a PSEL in the Pelindo area and ask for processing at Suwung landfill. Bali\'s Deputy Governor says the technology is safe and rejects cancelling the project (government claim).'),
+          sumber_id: 'jpnn-bali-tolak', tingkat_bukti: 'media' },
         { k: 'rorotan', lokasi: 'Rorotan, Jakarta Utara', tanggal: '2025-04-06', status: 'aktif',
           pihak: L('Warga sekitar RDF Plant Rorotan', 'Residents near the Rorotan RDF plant'),
           klaim: L('Mengeluhkan bau busuk dan polusi sejak masa uji coba; kapasitas uji coba dikurangi. Ini fasilitas RDF, bukan PSEL pembakar.', 'Complain of foul odour and pollution since the trial run; trial capacity was cut. This is an RDF facility, not an incinerating PSEL.'),

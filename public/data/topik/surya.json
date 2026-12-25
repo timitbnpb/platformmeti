@@ -212,8 +212,8 @@
  ],
  "penting": [
   {
-   "id": "Kapasitas surya 1493.97 MW (2025) baru 0.36 persen listrik (2024).",
-   "en": "Solar capacity of 1493.97 MW (2025) is only 0.36 percent of electricity (2024)."
+   "id": "Porsi surya dalam produksi listrik Indonesia 2024 (IRENA): 0,36 persen.",
+   "en": "Solar share of Indonesia's electricity production in 2024 (IRENA): 0.36 percent."
   },
   {
    "id": "PLTS atap kini berkuota dan ekspor ke jaringan tidak dibayar (Permen ESDM 2/2024).",
@@ -225,7 +225,7 @@
   }
  ],
  "posisi": {
-  "id": "Porsi surya listrik Indonesia 0.36 persen berada di dasar ASEAN, jauh di bawah Vietnam (7.43 persen).",
+  "id": "Porsi surya listrik Indonesia 0,36 persen berada di dasar ASEAN, jauh di bawah Vietnam (7,43 persen).",
   "en": "Indonesia's solar share of 0.36 percent is near the bottom of ASEAN, far below Vietnam (7.43 percent)."
  },
  "sumber": {
@@ -237,7 +237,7 @@
    "bukti": "editorial"
   },
   "kap": {
-   "judul": "IRENA, kapasitas terpasang surya Indonesia (diolah repo: public/data/kapasitas_tren.json)",
+   "judul": "IRENA, kapasitas terpasang surya Indonesia",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Data",
    "tanggal": "2026-11-08",
@@ -246,7 +246,7 @@
    "lisensi": "IRENA data terbuka"
   },
   "gsa": {
-   "judul": "Global Solar Atlas 2.0, titik ibu kota provinsi (public/data/potensi_atlas.json)",
+   "judul": "Global Solar Atlas 2.0, titik ibu kota provinsi",
    "penerbit": "World Bank Group / ESMAP, Solargis",
    "url": "https://globalsolaratlas.info/",
    "tanggal": "2026-11-08",
@@ -255,7 +255,7 @@
    "lisensi": "CC BY 4.0"
   },
   "lcoe": {
-   "judul": "IRENA LCOE dan harga modul via Our World in Data (public/data/biaya_listrik.json)",
+   "judul": "IRENA LCOE dan harga modul via Our World in Data",
    "penerbit": "IRENA via Our World in Data",
    "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
    "tanggal": "2026-11-08",
@@ -272,7 +272,7 @@
    "bukti": "resmi"
   },
   "rantai": {
-   "judul": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia (public/data/rantai_plts.json)",
+   "judul": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia",
    "penerbit": "DJEBTKE ESDM",
    "url": "https://ebtke.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -280,7 +280,7 @@
    "bukti": "resmi"
   },
   "owid": {
-   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -289,7 +289,7 @@
    "lisensi": "CC BY 4.0"
   },
   "irenaasean": {
-   "judul": "IRENASTAT kapasitas energi terbarukan ASEAN (public/data/asean.json)",
+   "judul": "IRENASTAT kapasitas energi terbarukan ASEAN",
    "penerbit": "IRENA",
    "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
    "tanggal": "2026-11-08",
@@ -298,7 +298,7 @@
    "lisensi": "IRENA data terbuka"
   },
   "kebijakan": {
-   "judul": "Target KEN, RUKN, RUPTL 2025-2034 (public/data/kebijakan_info.json; teks PP 40/2025, Kepmen 85.K/2025, RUPTL)",
+   "judul": "Target KEN, RUKN, RUPTL 2025-2034 (teks PP 40/2025, Kepmen 85.K/2025, RUPTL)",
    "penerbit": "Pemerintah RI, ESDM, PLN",
    "url": "https://peraturan.bpk.go.id/Details/328789",
    "tanggal": "2026-11-08",
@@ -314,12 +314,20 @@
    "bukti": "resmi"
   },
   "hitung": {
-   "judul": "Kalkulator PLTS atap METI: tarif PLN Q3 2026 dan asumsi berlabel Hipotesis (public/data/plts_atap_hitung.json)",
-   "penerbit": "METI, tarif PLN via Antara",
-   "url": "https://www.antaranews.com/berita/5719805",
+   "judul": "Kalkulator PLTS atap METI: tarif PLN Q4 2026 dan asumsi berlabel Hipotesis",
+   "penerbit": "METI, tarif PLN dari ESDM",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah",
    "tanggal": "2026-09-30",
    "tahun": 2026,
    "bukti": "media"
+  },
+  "tarifq4": {
+   "judul": "Tarif listrik triwulan IV 2026 tetap (siaran pers PLN)",
+   "penerbit": "PT PLN (Persero)",
+   "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
+   "tanggal": "2026-12-25",
+   "tahun": 2026,
+   "bukti": "resmi"
   },
   "permen2": {
    "judul": "Permen ESDM 2/2024 tentang PLTS Atap (naskah BPK)",
@@ -354,7 +362,7 @@
    "bukti": "resmi"
   },
   "perpres112tarif": {
-   "judul": "Perpres 112/2022: batas harga PLTS (ringkasan Databoks Katadata, USD 5,63 sen per kWh; tabel berjenjang perlu dicek di naskah)",
+   "judul": "Perpres 112/2022 Lampiran I: batas harga pembelian listrik PLTS berjenjang",
    "penerbit": "Katadata Databoks",
    "url": "https://databoks.katadata.co.id/en/energy/statistics/35f260c297516a1/indonesias-renewable-energy-electricity-prices-cheap-or-expensive",
    "tanggal": "2026-11-08",
@@ -378,7 +386,7 @@
    "bukti": "resmi"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK)",
+   "judul": "Basis regulasi METI (naskah BPK)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -386,15 +394,15 @@
    "bukti": "resmi"
   },
   "tarifas": {
-   "judul": "Bea masuk imbalan AS atas panel surya Indonesia 86 sampai 143 persen (public/data/rantai_plts.json)",
-   "penerbit": "ANTARA",
-   "url": "https://www.antaranews.com/berita/5438654/panel-surya-ri-hingga-india-dikenakan-tarif-ratusan-persen-oleh-as",
-   "tanggal": "2026-02-26",
+   "judul": "Putusan akhir bea masuk antidumping dan imbalan AS atas sel fotovoltaik silikon dari Indonesia (16 Sep 2026)",
+   "penerbit": "US Federal Register",
+   "url": "https://www.federalregister.gov/d/2026-18940",
+   "tanggal": "2026-09-16",
    "tahun": 2026,
-   "bukti": "media"
+   "bukti": "resmi"
   },
   "plts100": {
-   "judul": "Program PLTS 100 GWp (public/data/program.json; laporan Menteri ESDM kepada Presiden)",
+   "judul": "Program PLTS 100 GWp (laporan Menteri ESDM kepada Presiden)",
    "penerbit": "ESDM, METI",
    "url": "https://ebtke.esdm.go.id/",
    "tanggal": "2026-08-25",
@@ -431,14 +439,6 @@
    "url": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-floating-solar-plant",
    "tanggal": "2023-11-09",
    "tahun": 2023,
-   "bukti": "media"
-  },
-  "cirata": {
-   "judul": "Media Indonesia: kepemilikan PLN NR 51% dan Masdar 49%, PPA Januari 2020, ekspansi 500 MWac (Antara, Republika, Kompas)",
-   "penerbit": "Antara dan media",
-   "url": "https://www.antaranews.com/berita/5350241/masdar-uae-harap-ekspansi-plts-cirata-capai-kemajuan-konkret-tahun-ini",
-   "tanggal": "2026-11-08",
-   "tahun": 2026,
    "bukti": "media"
   },
   "ikn": {
@@ -562,14 +562,6 @@
    "tahun": 2026,
    "bukti": "media"
   },
-  "towea": {
-   "judul": "Warga di Towea Muna keluhkan sudah 5 tahun PLTS tidak berfungsi normal",
-   "penerbit": "Antara Sultra",
-   "url": "https://sultra.antaranews.com/berita/492426/warga-di-towea-muna-keluhkan-sudah-5-tahun-plts-tidak-berfungsi-normal",
-   "tanggal": "2026-11-08",
-   "tahun": 2026,
-   "bukti": "media"
-  },
   "karimun": {
    "judul": "Hampir semua PLTS di Parang Karimunjawa rusak sejak 2019",
    "penerbit": "detikJateng",
@@ -677,15 +669,15 @@
    "bukti": "media"
   },
   "direktori": {
-   "judul": "Direktori METI: organisasi, proyek, inovasi (irisan otomatis public/data/topik/dasar-surya.json)",
+   "judul": "Direktori METI: organisasi, proyek, inovasi (irisan otomatis)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json, 338 skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (338 skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -693,23 +685,23 @@
    "bukti": "via-pihak-ketiga"
   },
   "d_proyek": {
-   "judul": "Basis proyek METI (public/data/proyek.json: RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
+   "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_org": {
-   "judul": "Basis organisasi METI (public/data/organisasi.json; tiap organisasi membawa sumbernya sendiri)",
+   "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_reg": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -717,7 +709,7 @@
    "bukti": "resmi"
   },
   "d_stat": {
-   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi (public/data/statistik_pln.json)",
+   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi",
    "penerbit": "Ditjen Ketenagalistrikan ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -725,7 +717,7 @@
    "bukti": "resmi"
   },
   "d_pot": {
-   "judul": "Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025 (public/data/peluang.json)",
+   "judul": "Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025",
    "penerbit": "DEN, Kementerian ESDM",
    "url": "https://peraturan.bpk.go.id/Details/68772",
    "tanggal": "2026-11-07",
@@ -733,15 +725,15 @@
    "bukti": "resmi"
   },
   "d_pend": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_owid": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), diiris ke data/topik_dunia/owid_negara.json",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data)",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -750,7 +742,7 @@
    "lisensi": "CC BY 4.0"
   },
   "d_kap": {
-   "judul": "IRENA, kapasitas dan pembangkitan terpasang Indonesia (public/data/kapasitas_tren.json)",
+   "judul": "IRENA, kapasitas dan pembangkitan terpasang Indonesia",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Data",
    "tanggal": "2026-11-08",
@@ -759,7 +751,7 @@
    "lisensi": "IRENA data terbuka"
   },
   "d_lcoe": {
-   "judul": "IRENA LCOE dan harga modul via Our World in Data (public/data/biaya_listrik.json)",
+   "judul": "IRENA LCOE dan harga modul via Our World in Data",
    "penerbit": "IRENA via Our World in Data",
    "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
    "tanggal": "2026-11-08",
@@ -768,7 +760,7 @@
    "lisensi": "CC BY 4.0"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (public/data/prodi_pelatihan.json, situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -776,15 +768,15 @@
    "bukti": "resmi"
   },
   "d_inov": {
-   "judul": "Basis inovasi METI (public/data/inovasi.json; tiap inovasi membawa sumbernya)",
+   "judul": "Basis inovasi METI (tiap inovasi membawa sumbernya)",
    "penerbit": "METI, kampus, BRIN dan startup",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_ins": {
-   "judul": "Basis insentif METI (public/data/insentif.json: PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
+   "judul": "Basis insentif METI (PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
    "tanggal": "2026-11-07",
@@ -792,7 +784,7 @@
    "bukti": "resmi"
   },
   "d_rpasok": {
-   "judul": "Kebutuhan MW per tahun dari RUPTL 2025-2034 (public/data/rantai_pasok.json)",
+   "judul": "Kebutuhan MW per tahun dari RUPTL 2025-2034",
    "penerbit": "PLN, ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -800,7 +792,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (public/data/izin_kontrak.json, tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -816,7 +808,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -826,13 +818,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -840,9 +832,9 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -861,8 +853,7 @@
     "tkdn",
     "plts100",
     "kpk",
-    "masdar",
-    "cirata"
+    "masdar"
    ],
    "butir": [
     {
@@ -871,7 +862,7 @@
       "en": "How much solar capacity does Indonesia have?"
      },
      "j": {
-      "id": "1493.97 MW pada 2025 menurut IRENA, naik dari 26.42 MW pada 2012.",
+      "id": "1493,97 MW pada 2025 menurut IRENA, naik dari 26,42 MW pada 2012.",
       "en": "1493.97 MW in 2025 per IRENA, up from 26.42 MW in 2012."
      },
      "bab": 10
@@ -915,7 +906,7 @@
       "en": "How much do solar modules cost now?"
      },
      "j": {
-      "id": "Sekitar 0.12 USD per W pada 2025, dari 2.512 pada 2010 (USD 2025).",
+      "id": "Sekitar 0,12 USD per W pada 2025, dari 2.512 pada 2010 (USD 2025).",
       "en": "About 0.12 USD per W in 2025, from 2.512 in 2010 (USD 2025)."
      },
      "bab": 11
@@ -948,8 +939,8 @@
       "en": "Why do many village solar plants die?"
      },
      "j": {
-      "id": "Sumber menyebut pengelola belum siap, alih aset ke daerah tersendat, dan tak ada anggaran pemeliharaan. Lihat bab 40.",
-      "en": "Sources cite unprepared operators, stalled asset transfers and no maintenance budget. See chapter 40."
+      "id": "Sumber menyebut pengelola belum siap, alih aset ke daerah tersendat, dan tak ada anggaran pemeliharaan. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "Sources cite unprepared operators, stalled asset transfers and no maintenance budget. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 40
     },
@@ -1430,7 +1421,7 @@
      "en": "Solar PV turns sunlight directly into electricity with photovoltaic panels. Growth is fast because modules are cheap, installation is modular and build times are short compared to other generation."
     },
     {
-     "id": "Menurut IRENA, rata-rata global LCOE surya baru USD 0,043 per kWh pada 2024 (ringkasan pers). Di Indonesia kapasitasnya 1493.97 MW pada 2025, masih kecil dibanding potensi.",
+     "id": "Menurut IRENA, rata-rata global LCOE surya baru USD 0,043 per kWh pada 2024 (ringkasan pers). Di Indonesia kapasitasnya 1493,97 MW pada 2025, masih kecil dibanding potensi.",
      "en": "Per IRENA, the global average LCOE of new solar was USD 0.043 per kWh in 2024 (press summary). Indonesia has 1493.97 MW in 2025, still small relative to potential."
     },
     {
@@ -1487,11 +1478,11 @@
    ],
    "contoh": [
     {
-     "id": "Contoh rumah 3 kWp di Jawa Barat (PVOUT 1422): produksi 4266 kWh per tahun, faktor kapasitas 16.23 persen. EST.",
+     "id": "Contoh rumah 3 kWp di Jawa Barat (PVOUT 1422): produksi 4266 kWh per tahun, faktor kapasitas 16,23 persen. EST.",
      "en": "Example 3 kWp home in West Java (PVOUT 1422): 4266 kWh per year, capacity factor 16.23 percent. EST."
     },
     {
-     "id": "Dengan asumsi Hipotesis kalkulator METI (Rp 15.000.000 per kWp, pakai sendiri 70 persen, O&M 1 persen per tahun) dan tarif R-2/TR 3.500-5.500 VA Rp 1699.53: hemat 5.075.136 dikurangi O&M 450.000 = Rp 4.625.136 per tahun; modal Rp 45.000.000 kembali sekitar 9.73 tahun tanpa diskonto dan degradasi. EST.",
+     "id": "Dengan asumsi Hipotesis kalkulator METI (Rp 15.000.000 per kWp, pakai sendiri 70 persen, O&M 1 persen per tahun) dan tarif R-2/TR 3.500-5.500 VA Rp 1699,53: hemat 5.075.136 dikurangi O&M 450.000 = Rp 4.625.136 per tahun; modal Rp 45.000.000 kembali sekitar 9,73 tahun tanpa diskonto dan degradasi. EST.",
      "en": "With the METI calculator Hypothesis assumptions (IDR 15,000,000 per kWp, 70 percent self-consumption, 1 percent O&M per year) and tariff R-2/TR 3.500-5.500 VA IDR 1699.53: saving 5,075,136 minus O&M 450,000 = IDR 4,625,136 per year; capex IDR 45,000,000 repaid in about 9.73 years without discounting or degradation. EST."
     },
     {
@@ -1499,12 +1490,12 @@
      "en": "World LCOE example: IRENA reports USD 0.043 per kWh (2024) and USD 691 per kW installed cost (press summary; check the IRENA PDF)."
     },
     {
-     "id": "Contoh pinalti (EST): inverter 5 kW x 240 jam x Rp 1.699,53 per kWh (tarif R-2 3.500-5.500 VA, bab 11; ilustrasi Hipotesis) = Rp 2.039.436.",
-     "en": "Penalty example (EST): 5 kW inverter x 240 hours x Rp 1,699.53 per kWh (R-2 3,500-5,500 VA tariff, chapter 11; Hypothesis illustration) = Rp 2,039,436."
+     "id": "Contoh pinalti (EST): inverter 5 kW x 240 jam x Rp 1.699,53 per kWh (tarif R-2 3.500-5.500 VA, bab “Pasar dalam negeri”; ilustrasi Hipotesis) = Rp 2.039.436.",
+     "en": "Penalty example (EST): 5 kW inverter x 240 hours x Rp 1,699.53 per kWh (R-2 3,500-5,500 VA tariff, the chapter “Domestic market”; Hypothesis illustration) = Rp 2,039,436."
     },
     {
-     "id": "Contoh rasio DC/AC: Cirata 192 MWp dengan 145 MWac (FAQ bab 2) = 1,32 (EST).",
-     "en": "DC/AC example: Cirata 192 MWp with 145 MWac (FAQ chapter 2) = 1.32 (EST)."
+     "id": "Contoh rasio DC/AC: Cirata 192 MWp dengan 145 MWac (FAQ bab “Jawaban cepat”) = 1,32 (EST).",
+     "en": "DC/AC example: Cirata 192 MWp with 145 MWac (FAQ the chapter “Quick answers”) = 1.32 (EST)."
     },
     {
      "id": "Contoh degradasi (asumsi Hipotesis 0,5 persen per tahun): produksi tahun ke-26 sebesar 0,995 pangkat 25 = 88,2 persen dari tahun pertama (EST); laju sebenarnya ada pada lembar data pabrikan.",
@@ -1619,8 +1610,8 @@
       "en": "Operation and maintenance"
      },
      "isi": {
-      "id": "Pembersihan modul, pemantauan inverter, dan pergantian komponen. Kasus PLTS desa yang mati (bab 40) hampir selalu gagal di tahap ini karena pengelola dan anggaran O&M tidak jelas.",
-      "en": "Module cleaning, inverter monitoring and component replacement. Dead village solar cases (chapter 40) almost always fail at this stage because the operator and O&M budget are unclear."
+      "id": "Pembersihan modul, pemantauan inverter, dan pergantian komponen. Kasus PLTS desa yang mati (bab “Proyek gagal, mangkrak, atau mundur”) hampir selalu gagal di tahap ini karena pengelola dan anggaran O&M tidak jelas.",
+      "en": "Module cleaning, inverter monitoring and component replacement. Dead village solar cases (the chapter “Failed, stalled, or delayed projects”) almost always fail at this stage because the operator and O&M budget are unclear."
      },
      "pelaku": {
       "id": "Operator: PLN Indonesia Power, PLN Nusantara Renewables, pengelola desa",
@@ -1634,8 +1625,8 @@
       "en": "End of life and recycling"
      },
      "isi": {
-      "id": "Modul dan baterai yang pensiun perlu dibongkar dan didaur ulang; METI belum menemukan aturan nasional khusus limbah modul surya.",
-      "en": "Retired modules and batteries must be dismantled and recycled; METI has not found a national rule specific to solar module waste."
+      "id": "Modul dan baterai yang pensiun perlu dibongkar dan didaur ulang; belum ada aturan nasional khusus limbah modul surya yang diketahui.",
+      "en": "Retired modules and batteries must be dismantled and recycled; no national rule specific to solar module waste is known."
      },
      "pelaku": {
       "id": "Pemilik aset, pengelola limbah",
@@ -1814,7 +1805,7 @@
     }
    ],
    "catatan": {
-    "id": "Turunan hitung METI (EST) dari IRENA: tiap deret dibagi nilai 2015 dan dikali 100. Deret asli kapasitas (MW) tersimpan di grafik sebelumnya: 1493.97 MW pada 2025. Pembangkitan 2025 belum terbit.",
+    "id": "Turunan hitung METI (EST) dari IRENA: tiap deret dibagi nilai 2015 dan dikali 100. Deret asli kapasitas (MW) tersimpan di grafik sebelumnya: 1493,97 MW pada 2025. Pembangkitan 2025 belum terbit.",
     "en": "METI derived figures (EST) from IRENA: each series divided by its 2015 value times 100. The original capacity series (MW) is in the key figures. Generation for 2025 is not yet published."
    }
   },
@@ -1938,7 +1929,7 @@
      "kode": "12",
      "u": "/wilayah?prov=12",
      "proyek": 3,
-     "mw": 25,
+     "mw": 28,
      "operasi_mw": 2,
      "terpasang_mw": 6,
      "potensi_mw": 11851,
@@ -1990,7 +1981,7 @@
      "kode": "16",
      "u": "/wilayah?prov=16",
      "proyek": 3,
-     "mw": 229,
+     "mw": 304,
      "operasi_mw": 4,
      "terpasang_mw": 6,
      "potensi_mw": 17233,
@@ -2042,7 +2033,7 @@
      "kode": "21",
      "u": "/wilayah?prov=21",
      "proyek": 6,
-     "mw": 2926,
+     "mw": 2930,
      "operasi_mw": 0,
      "terpasang_mw": 16,
      "potensi_mw": 7763,
@@ -2134,7 +2125,7 @@
      "u": "/wilayah?prov=51",
      "proyek": 7,
      "mw": 81,
-     "operasi_mw": 31,
+     "operasi_mw": 56,
      "terpasang_mw": 14,
      "potensi_mw": 1254,
      "pvout": 1627,
@@ -2212,7 +2203,7 @@
      "u": "/wilayah?prov=64",
      "proyek": 9,
      "mw": 469,
-     "operasi_mw": 59,
+     "operasi_mw": 109,
      "terpasang_mw": 84,
      "potensi_mw": 13479,
      "pvout": 1252,
@@ -3024,6 +3015,18 @@
      "mw": 0
     },
     {
+     "nama": "JA Solar Technology",
+     "id": "en_8ce6cc9a41",
+     "u": "/o/en_8ce6cc9a41",
+     "singkatan": "-",
+     "kategori": "Pemasok Global (rantai pasok dunia)",
+     "peran": "penyedia-teknologi-global, sel, modul",
+     "relevansi": "teknologi",
+     "negara": "ID",
+     "proyek": 0,
+     "mw": 0
+    },
+    {
      "nama": "DNV",
      "id": "en_8f25170bad",
      "u": "/o/en_8f25170bad",
@@ -3078,18 +3081,6 @@
      "singkatan": "-",
      "kategori": "Perusahaan Internasional di Indonesia",
      "peran": "-",
-     "relevansi": "teknologi",
-     "negara": "ID",
-     "proyek": 0,
-     "mw": 0
-    },
-    {
-     "nama": "PT Pertamina Power Indonesia",
-     "id": "en_b4b69f8dcc",
-     "u": "/o/en_b4b69f8dcc",
-     "singkatan": "-",
-     "kategori": "Swasta",
-     "peran": "pengembang",
      "relevansi": "teknologi",
      "negara": "ID",
      "proyek": 0,
@@ -3275,9 +3266,7 @@
      "l": {
       "id": "Target COD",
       "en": "COD target"
-     },
-     "num": true,
-     "d": 0
+     }
     },
     {
      "k": "pemilik",
@@ -3297,7 +3286,7 @@
    ],
    "baris": [
     {
-     "nama": "Batam floating solar",
+     "nama": "PLTS Terapung Batam",
      "id": "pj_0362",
      "u": "/p/pj_0362",
      "prov": "Kepulauan Riau",
@@ -3311,7 +3300,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Pulau Bulan solar farm 1",
+     "nama": "PLTS Pulau Bulan 1",
      "id": "gem_solar_L100000808624",
      "u": "/p/gem_solar_L100000808624",
      "prov": "Kepulauan Riau",
@@ -3323,6 +3312,20 @@
      "id_organisasi": "p_27ae5a4203",
      "uo": "/o/p_27ae5a4203",
      "bukti": "kajian"
+    },
+    {
+     "nama": "PLTS Sumatera Hybrid",
+     "id": "pj_0389",
+     "u": "/p/pj_0389",
+     "prov": "Sumatera Selatan",
+     "kode": "16",
+     "mw": 300,
+     "status": "rencana",
+     "cod": 2032,
+     "pemilik": "IPP",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
     },
     {
      "nama": "PLTS Kalseltengtimra-2 (PLTS+BESS)",
@@ -3353,21 +3356,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTS Sumatera Hybrid",
-     "id": "pj_0389",
-     "u": "/p/pj_0389",
-     "prov": "Sumatera Selatan",
-     "kode": "16",
-     "mw": 225,
-     "status": "rencana",
-     "cod": 2032,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Cirata floating solar",
+     "nama": "PLTS Terapung Cirata",
      "id": "pj_0334",
      "u": "/p/pj_0334",
      "prov": "Jawa Barat",
@@ -3381,7 +3370,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Mabar solar farm",
+     "nama": "PLTS Mabar",
      "id": "gem_solar_L100000830283",
      "u": "/p/gem_solar_L100000830283",
      "prov": "Nusa Tenggara Timur",
@@ -3437,7 +3426,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Karawang solar farm",
+     "nama": "PLTS Karawang",
      "id": "gem_solar_L100001020725",
      "u": "/p/gem_solar_L100001020725",
      "prov": "Jawa Barat",
@@ -3493,7 +3482,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Saguling solar farm",
+     "nama": "PLTS Saguling",
      "id": "gem_solar_L100000801313",
      "u": "/p/gem_solar_L100000801313",
      "prov": "Jawa Barat",
@@ -3527,7 +3516,7 @@
      "prov": "Kalimantan Timur",
      "kode": "64",
      "mw": 50,
-     "status": "konstruksi",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -3535,7 +3524,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Singkarak solar farm",
+     "nama": "PLTS Singkarak",
      "id": "gem_solar_L100000801387",
      "u": "/p/gem_solar_L100000801387",
      "prov": "Sumatera Barat",
@@ -3549,7 +3538,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Nusantara Sembcorp Solar Energi (NSSE) Power Plant",
+     "nama": "PLTS Nusantara Sembcorp Solar Energi (NSSE)",
      "id": "gem_solar_L100000830284",
      "u": "/p/gem_solar_L100000830284",
      "prov": "Kalimantan Timur",
@@ -3591,7 +3580,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Tembesi Batam floating solar farm",
+     "nama": "PLTS Terapung Tembesi Batam",
      "id": "gem_solar_L100001080948",
      "u": "/p/gem_solar_L100001080948",
      "prov": "Kepulauan Riau",
@@ -3625,7 +3614,7 @@
      "prov": "Bali",
      "kode": "51",
      "mw": 25,
-     "status": "konstruksi",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -3633,7 +3622,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "East Bali solar farm",
+     "nama": "PLTS Bali Timur",
      "id": "gem_solar_L100000800820",
      "u": "/p/gem_solar_L100000800820",
      "prov": "Bali",
@@ -3661,7 +3650,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Silungkang solar plant",
+     "nama": "PLTS Silungkang",
      "id": "pj_0387",
      "u": "/p/pj_0387",
      "prov": "Sulawesi Utara",
@@ -3675,7 +3664,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Minut solar farm",
+     "nama": "PLTS Minut",
      "id": "gem_solar_L100000808623",
      "u": "/p/gem_solar_L100000808623",
      "prov": "Sulawesi Utara",
@@ -3703,7 +3692,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Purwakarta solar project II",
+     "nama": "PLTS Purwakarta II",
      "id": "gem_solar_L100001066584",
      "u": "/p/gem_solar_L100001066584",
      "prov": "Jawa Barat",
@@ -3717,7 +3706,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sumbawa Barat solar project",
+     "nama": "PLTS Sumbawa Barat",
      "id": "gem_solar_L100001024237",
      "u": "/p/gem_solar_L100001024237",
      "prov": "Nusa Tenggara Barat",
@@ -3731,7 +3720,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Gorontalo solar project",
+     "nama": "PLTS Gorontalo",
      "id": "gem_solar_L100001024234",
      "u": "/p/gem_solar_L100001024234",
      "prov": "Gorontalo",
@@ -3787,7 +3776,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bengkalis solar project",
+     "nama": "PLTS Bengkalis",
      "id": "gem_solar_L100001024232",
      "u": "/p/gem_solar_L100001024232",
      "prov": "Riau",
@@ -3801,7 +3790,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Purwakarta solar project III",
+     "nama": "PLTS Purwakarta III",
      "id": "gem_solar_L100001066590",
      "u": "/p/gem_solar_L100001066590",
      "prov": "Jawa Barat",
@@ -3815,7 +3804,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTS+BESS Manokwari uota)",
+     "nama": "PLTS+BESS Manokwari (kuota)",
      "id": "pj_0381",
      "u": "/p/pj_0381",
      "prov": "-",
@@ -3829,7 +3818,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Kotabaru solar project",
+     "nama": "PLTS Kotabaru",
      "id": "gem_solar_L100001066598",
      "u": "/p/gem_solar_L100001066598",
      "prov": "Kalimantan Selatan",
@@ -3843,7 +3832,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Gresik solar project I",
+     "nama": "PLTS Gresik I",
      "id": "gem_solar_L100001066600",
      "u": "/p/gem_solar_L100001066600",
      "prov": "Jawa Timur",
@@ -3857,7 +3846,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Gresik solar project II",
+     "nama": "PLTS Gresik II",
      "id": "gem_solar_L100001066601",
      "u": "/p/gem_solar_L100001066601",
      "prov": "Jawa Timur",
@@ -3871,7 +3860,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "East Lombok A solar project",
+     "nama": "PLTS Lombok Timur A",
      "id": "gem_solar_L100000830278",
      "u": "/p/gem_solar_L100000830278",
      "prov": "Nusa Tenggara Barat",
@@ -3885,7 +3874,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Pelalawan solar project",
+     "nama": "PLTS Pelalawan",
      "id": "gem_solar_L100001066565",
      "u": "/p/gem_solar_L100001066565",
      "prov": "Riau",
@@ -3899,7 +3888,21 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Nusa Tenggara solar project I",
+     "nama": "PLTS + BESS Kepri",
+     "id": "pj_0363",
+     "u": "/p/pj_0363",
+     "prov": "Kepulauan Riau",
+     "kode": "21",
+     "mw": 8,
+     "status": "rencana",
+     "cod": 2032,
+     "pemilik": "IPP",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
+    },
+    {
+     "nama": "PLTS Nusa Tenggara Barat I",
      "id": "gem_solar_L100001024228",
      "u": "/p/gem_solar_L100001024228",
      "prov": "Nusa Tenggara Barat",
@@ -3913,7 +3916,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sidoarjo solar project",
+     "nama": "PLTS Sidoarjo",
      "id": "gem_solar_L100001066563",
      "u": "/p/gem_solar_L100001066563",
      "prov": "Jawa Timur",
@@ -3927,7 +3930,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XII",
+     "nama": "PLTS Jawa Barat XII",
      "id": "gem_solar_L100001066587",
      "u": "/p/gem_solar_L100001066587",
      "prov": "Jawa Barat",
@@ -3941,7 +3944,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Nusa Tenggara solar project II",
+     "nama": "PLTS Nusa Tenggara Barat II",
      "id": "gem_solar_L100001024229",
      "u": "/p/gem_solar_L100001024229",
      "prov": "Nusa Tenggara Barat",
@@ -3955,7 +3958,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bogor solar project II",
+     "nama": "PLTS Bogor II",
      "id": "gem_solar_L100001066603",
      "u": "/p/gem_solar_L100001066603",
      "prov": "Jawa Barat",
@@ -3969,7 +3972,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project IV",
+     "nama": "PLTS Jawa Barat IV",
      "id": "gem_solar_L100001066569",
      "u": "/p/gem_solar_L100001066569",
      "prov": "Jawa Barat",
@@ -3983,7 +3986,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Lombok Tengah solar project",
+     "nama": "PLTS Lombok Tengah",
      "id": "gem_solar_L100001024230",
      "u": "/p/gem_solar_L100001024230",
      "prov": "Nusa Tenggara Barat",
@@ -3997,7 +4000,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project VII",
+     "nama": "PLTS Jawa Barat VII",
      "id": "gem_solar_L100001066574",
      "u": "/p/gem_solar_L100001066574",
      "prov": "Jawa Barat",
@@ -4011,7 +4014,21 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project I",
+     "nama": "PLTS PLT Surya Nias",
+     "id": "pj_0390",
+     "u": "/p/pj_0390",
+     "prov": "Sumatera Utara",
+     "kode": "12",
+     "mw": 6,
+     "status": "rencana",
+     "cod": 2026,
+     "pemilik": "SH-PLN",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
+    },
+    {
+     "nama": "PLTS Jawa Barat I",
      "id": "gem_solar_L100001066552",
      "u": "/p/gem_solar_L100001066552",
      "prov": "Jawa Barat",
@@ -4025,7 +4042,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project II",
+     "nama": "PLTS Jawa Barat II",
      "id": "gem_solar_L100001066561",
      "u": "/p/gem_solar_L100001066561",
      "prov": "Jawa Barat",
@@ -4053,7 +4070,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "West Java solar project V",
+     "nama": "PLTS Jawa Barat V",
      "id": "gem_solar_L100001066571",
      "u": "/p/gem_solar_L100001066571",
      "prov": "Jawa Barat",
@@ -4067,7 +4084,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XIII",
+     "nama": "PLTS Jawa Barat XIII",
      "id": "gem_solar_L100001066592",
      "u": "/p/gem_solar_L100001066592",
      "prov": "Jawa Barat",
@@ -4095,7 +4112,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bontang solar project",
+     "nama": "PLTS Bontang",
      "id": "gem_solar_L100001024231",
      "u": "/p/gem_solar_L100001024231",
      "prov": "Kalimantan Timur",
@@ -4109,21 +4126,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTS + BESS Kepri",
-     "id": "pj_0363",
-     "u": "/p/pj_0363",
-     "prov": "Kepulauan Riau",
-     "kode": "21",
-     "mw": 4,
-     "status": "rencana",
-     "cod": 2032,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Kupang solar project",
+     "nama": "PLTS Kupang",
      "id": "gem_solar_L100001024227",
      "u": "/p/gem_solar_L100001024227",
      "prov": "Nusa Tenggara Timur",
@@ -4137,7 +4140,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Pekanbaru solar project",
+     "nama": "PLTS Pekanbaru",
      "id": "gem_solar_L100001066578",
      "u": "/p/gem_solar_L100001066578",
      "prov": "Riau",
@@ -4151,7 +4154,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sula Islands solar project",
+     "nama": "PLTS Kepulauan Sula",
      "id": "gem_solar_L100001066568",
      "u": "/p/gem_solar_L100001066568",
      "prov": "Maluku Utara",
@@ -4165,7 +4168,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Purwakarta solar project I",
+     "nama": "PLTS Purwakarta I",
      "id": "gem_solar_L100001066570",
      "u": "/p/gem_solar_L100001066570",
      "prov": "Jawa Barat",
@@ -4179,7 +4182,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kab Serang solar project",
+     "nama": "PLTS Serang",
      "id": "gem_solar_L100001066564",
      "u": "/p/gem_solar_L100001066564",
      "prov": "-",
@@ -4193,7 +4196,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project VIII",
+     "nama": "PLTS Jawa Barat VIII",
      "id": "gem_solar_L100001066577",
      "u": "/p/gem_solar_L100001066577",
      "prov": "Jawa Barat",
@@ -4207,7 +4210,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Klungkung Regency solar project",
+     "nama": "PLTS Klungkung",
      "id": "gem_solar_L100001066585",
      "u": "/p/gem_solar_L100001066585",
      "prov": "Bali",
@@ -4221,7 +4224,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project III",
+     "nama": "PLTS Jawa Barat III",
      "id": "gem_solar_L100001066567",
      "u": "/p/gem_solar_L100001066567",
      "prov": "Jawa Barat",
@@ -4235,7 +4238,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Mojokerto solar project",
+     "nama": "PLTS Mojokerto",
      "id": "gem_solar_L100001066555",
      "u": "/p/gem_solar_L100001066555",
      "prov": "Jawa Timur",
@@ -4249,7 +4252,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTS+BESS Raja Ampat uota)",
+     "nama": "PLTS+BESS Raja Ampat (kuota)",
      "id": "pj_0382",
      "u": "/p/pj_0382",
      "prov": "-",
@@ -4263,7 +4266,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTS+BESS Teminabuan uota)",
+     "nama": "PLTS+BESS Teminabuan (kuota)",
      "id": "pj_0385",
      "u": "/p/pj_0385",
      "prov": "-",
@@ -4277,21 +4280,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTS PLT Surya Nias",
-     "id": "pj_0390",
-     "u": "/p/pj_0390",
-     "prov": "Sumatera Utara",
-     "kode": "12",
-     "mw": 3,
-     "status": "rencana",
-     "cod": 2026,
-     "pemilik": "SH-PLN",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Lamongan solar project",
+     "nama": "PLTS Lamongan",
      "id": "gem_solar_L100001066559",
      "u": "/p/gem_solar_L100001066559",
      "prov": "Jawa Timur",
@@ -4305,7 +4294,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kabupaten Semarang solar project",
+     "nama": "PLTS Semarang",
      "id": "gem_solar_L100001066560",
      "u": "/p/gem_solar_L100001066560",
      "prov": "Jawa Tengah",
@@ -4319,7 +4308,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project VI",
+     "nama": "PLTS Jawa Barat VI",
      "id": "gem_solar_L100001066572",
      "u": "/p/gem_solar_L100001066572",
      "prov": "Jawa Barat",
@@ -4333,7 +4322,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Subang solar project",
+     "nama": "PLTS Subang",
      "id": "gem_solar_L100001066557",
      "u": "/p/gem_solar_L100001066557",
      "prov": "Jawa Barat",
@@ -4347,7 +4336,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bengkalis solar project I",
+     "nama": "PLTS Bengkalis I",
      "id": "gem_solar_L100001066593",
      "u": "/p/gem_solar_L100001066593",
      "prov": "Riau",
@@ -4361,7 +4350,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XVI",
+     "nama": "PLTS Jawa Barat XVI",
      "id": "gem_solar_L100001066602",
      "u": "/p/gem_solar_L100001066602",
      "prov": "Jawa Barat",
@@ -4375,7 +4364,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "East Kalimantan solar project",
+     "nama": "PLTS Kalimantan Timur",
      "id": "gem_solar_L100001066566",
      "u": "/p/gem_solar_L100001066566",
      "prov": "Kalimantan Timur",
@@ -4389,7 +4378,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XI",
+     "nama": "PLTS Jawa Barat XI",
      "id": "gem_solar_L100001066583",
      "u": "/p/gem_solar_L100001066583",
      "prov": "Jawa Barat",
@@ -4403,7 +4392,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bogor solar project I",
+     "nama": "PLTS Bogor I",
      "id": "gem_solar_L100001066589",
      "u": "/p/gem_solar_L100001066589",
      "prov": "Jawa Barat",
@@ -4428,6 +4417,7 @@
     "rantai",
     "tarifas",
     "hitung",
+    "tarifq4",
     "d_rpasok",
     "d_pend",
     "modul703"
@@ -4438,20 +4428,20 @@
      "en": "Module industry: 40 factories, 24863 MWp per year, 6538 MWp domestic, 18325 MWp export (13950 MWp export-only)."
     },
     {
-     "id": "Pasar ekspor terpukul: AS menetapkan bea masuk imbalan sementara 86 sampai 143 persen atas panel surya Indonesia (ANTARA, 26 Feb 2026).",
-     "en": "Export market hit: the US set provisional countervailing duties of 86 to 143 percent on Indonesian solar panels (ANTARA, 26 Feb 2026)."
+     "id": "Pasar ekspor terpukul: AS mengenakan bea masuk antidumping 94,36 persen dan bea imbalan 73,2 sampai 173,7 persen (putusan akhir Departemen Perdagangan AS, 16 September 2026) atas sel dan modul surya Indonesia.",
+     "en": "Export market hit: the US imposed antidumping duties of 94.36 percent and countervailing duties of 73.2 to 173.7 percent (US Commerce Department final determination, 16 September 2026) on Indonesian solar cells and modules."
     },
     {
-     "id": "Tarif PLN nonsubsidi Q3 2026: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; tarif nonsubsidi tetap sampai Q3 2026); patokan penghematan PLTS atap.",
-     "en": "PLN non-subsidised tariffs Q3 2026: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; non-subsidised tariff unchanged through Q3 2026); the benchmark for rooftop savings."
+     "id": "Tarif PLN nonsubsidi Q4 2026 sama dengan triwulan III: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; PLN menyatakan tarif Q4 2026 tetap); patokan penghematan PLTS atap.",
+     "en": "PLN non-subsidised tariffs Q4 2026, unchanged from Q3: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; PLN states Q4 2026 tariffs are unchanged); the benchmark for rooftop savings."
     },
     {
-     "id": "Kebutuhan pasar utilitas menurut RUPTL 2025-2034: 2.573 MW surya dalam 47 proyek, puncak 2033 sebesar 630 MW (basis proyek RUPTL, EST).",
-     "en": "Utility market demand per RUPTL 2025-2034: 2,573 MW of solar in 47 projects, peaking in 2033 at 630 MW (RUPTL project base, EST)."
+     "id": "Kebutuhan pasar utilitas menurut RUPTL 2025-2034: 2.648 MW surya dalam 45 proyek, puncak 2033 sebesar 633 MW (basis proyek RUPTL, EST).",
+     "en": "Utility market demand per RUPTL 2025-2034: 2,648 MW of solar in 45 projects, peaking in 2033 at 633 MW (RUPTL project base, EST)."
     },
     {
-     "id": "Kuota PLTS atap PLN 2025-2034 menurut RUPTL Tabel 2.6: 3.037 MW dalam sepuluh tahun, dan 901 MW sampai 2024. Realisasi pelanggan belum ditemukan pada sumber resmi yang boleh dipanen.",
-     "en": "PLN rooftop solar quota 2025-2034 per RUPTL Table 2.6: 3,037 MW over ten years and 901 MW up to 2024. Realised customer figures were not found in officially harvestable sources."
+     "id": "Kuota PLTS atap PLN 2025-2034 menurut RUPTL Tabel 2,6: 3.037 MW dalam sepuluh tahun, dan 901 MW sampai 2024. Sekitar 938 MWp terpasang per Juni 2026 menurut asosiasi surya (AESI, diberitakan Kontan).",
+     "en": "PLN rooftop solar quota 2025-2034 per RUPTL Table 2.6: 3,037 MW over ten years and 901 MW up to 2024. About 938 MWp was installed as of June 2026 according to the solar association (AESI, reported by Kontan)."
     },
     {
      "id": "Pasar listrik yang dilayani PLN: 306.219 GWh terjual kepada 92.877.292 pelanggan pada 2024 (Statistik Ketenagalistrikan); surya menghasilkan 1.351 GWh.",
@@ -4462,8 +4452,8 @@
      "en": "Indonesian module factory capacity of 24,863 MWp equals 3.5 percent of 2024 global shipments of 703 GW (EST; factory capacity is not shipments)."
     },
     {
-     "id": "Pendanaan: 8 skema dan proyek pendanaan bertag surya atau terhubung ke proyek surya di basis METI, dengan nilai tercatat USD 20.645 juta (nilai sebagian butir tidak diumumkan).",
-     "en": "Financing: 8 funding schemes and projects tagged solar or linked to solar projects in the METI base, with recorded value of USD 20,645 million (some items have undisclosed values)."
+     "id": "Pendanaan: 12 skema dan proyek pendanaan bertag surya atau terhubung ke proyek surya di basis METI, dengan nilai tercatat USD 21.088 juta (nilai sebagian butir tidak diumumkan).",
+     "en": "Financing: 12 funding schemes and projects tagged solar or linked to solar projects in the METI base, with recorded value of USD 21,088 million (some items have undisclosed values)."
     }
    ]
   },
@@ -4560,23 +4550,6 @@
     },
     {
      "dok": {
-      "id": "Permenperin 34/2024",
-      "en": "Industry Ministry Reg. 34/2024"
-     },
-     "tgl": "2024-07-25",
-     "judul": "-",
-     "isi": {
-      "id": "Tata cara menghitung TKDN modul surya.",
-      "en": "Method for calculating local content of solar modules."
-     },
-     "status": "-",
-     "naskah": "BPK",
-     "url": "https://peraturan.bpk.go.id/Details/296131",
-     "id": null,
-     "u": null
-    },
-    {
-     "dok": {
       "id": "Permenperin 6/2022",
       "en": "Industry Ministry Reg. 6/2022"
      },
@@ -4617,8 +4590,8 @@
      "tgl": "2024-07-25",
      "judul": "Tata Cara Penghitungan Nilai Tingkat Komponen Dalam Negeri Produk Modul Surya",
      "isi": {
-      "id": "PERMEN 34/2024 mengatur tata cara penghitungan nilai tingkat komponen dalam negeri produk modul surya.",
-      "en": "PERMEN 34/2024 mengatur tata cara penghitungan nilai tingkat komponen dalam negeri produk modul surya. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengatur penghitungan tingkat komponen dalam negeri modul surya. Bobotnya 91 persen bahan langsung, 5 persen tenaga kerja langsung, dan 4 persen biaya tidak langsung pabrik. Aturan ini menggantikan ketentuan tahun 2017.",
+      "en": "Mengatur penghitungan tingkat komponen dalam negeri modul surya. Bobotnya 91 persen bahan langsung, 5 persen tenaga kerja langsung, dan 4 persen biaya tidak langsung pabrik. Aturan ini menggantikan ketentuan tahun 2017. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/296131"
@@ -4631,8 +4604,8 @@
      "tgl": "2019-09-27",
      "judul": "Perubahan Kedua Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 49 Tahun 2018 Tentang Penggunaan Sistem Pembangkit Listrik Te...",
      "isi": {
-      "id": "PERMEN 16/2019 mengatur perubahan kedua atas peraturan menteri energi dan sumber daya mineral nomor 49 tahun 2018 tentang penggunaan sistem pembangkit.",
-      "en": "PERMEN 16/2019 mengatur perubahan kedua atas peraturan menteri energi dan sumber daya mineral nomor 49 tahun 2018 tentang penggunaan sistem pembangkit. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengubah aturan PLTS atap untuk pelanggan industri PLN. Sistem yang tersambung ke jaringan PLN dikenai biaya kapasitas bulanan, yaitu kapasitas inverter dikalikan 5 jam dan tarif listrik, tanpa biaya pem...",
+      "en": "Peraturan ini mengubah aturan PLTS atap untuk pelanggan industri PLN. Sistem yang tersambung ke jaringan PLN dikenai biaya kapasitas bulanan, yaitu kapasitas inverter dikalikan 5 jam dan tarif listrik, tanpa biaya pem... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/142322"
@@ -4645,8 +4618,8 @@
      "tgl": "2019-09-02",
      "judul": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 49 Tahun 2018 Tentang Penggunaan Sistem Pembangkit Listrik Tenaga S...",
      "isi": {
-      "id": "PERMEN 13/2019 mengatur perubahan atas peraturan menteri energi dan sumber daya mineral nomor 49 tahun 2018 tentang penggunaan sistem pembangkit listrik.",
-      "en": "PERMEN 13/2019 mengatur perubahan atas peraturan menteri energi dan sumber daya mineral nomor 49 tahun 2018 tentang penggunaan sistem pembangkit listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengubah aturan PLTS atap bagi pelanggan PLN. Pelanggan yang memasang wajib memiliki izin operasi dan instalasinya wajib bersertifikat laik operasi dari lembaga inspeksi terakreditasi, dengan ketentuan p...",
+      "en": "Peraturan ini mengubah aturan PLTS atap bagi pelanggan PLN. Pelanggan yang memasang wajib memiliki izin operasi dan instalasinya wajib bersertifikat laik operasi dari lembaga inspeksi terakreditasi, dengan ketentuan p... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/142299"
@@ -4659,8 +4632,8 @@
      "tgl": "2018-11-15",
      "judul": "Penggunaan Sistem Pembangkit Listrik Tenaga Surya Atap Oleh Konsumen PT Perusahaan Listrik Negara (Persero)",
      "isi": {
-      "id": "PERMEN 49/2018 mengatur penggunaan sistem pembangkit listrik tenaga surya atap oleh konsumen pt perusahaan listrik negara (persero).",
-      "en": "PERMEN 49/2018 mengatur penggunaan sistem pembangkit listrik tenaga surya atap oleh konsumen pt perusahaan listrik negara (persero). (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengatur pemasangan panel surya atap oleh pelanggan PLN. Kapasitasnya paling tinggi 100 persen daya tersambung, dan listrik yang dikirim ke jaringan dihitung 65 persen untuk mengurangi tagihan. Aturan in...",
+      "en": "Peraturan ini mengatur pemasangan panel surya atap oleh pelanggan PLN. Kapasitasnya paling tinggi 100 persen daya tersambung, dan listrik yang dikirim ke jaringan dihitung 65 persen untuk mengurangi tagihan. Aturan in... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/142300"
@@ -4673,8 +4646,8 @@
      "tgl": "2018-01-25",
      "judul": "Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 33 Tahun 2017 Tentang Tata Cara Penyediaan Lampu Tenaga Surya Hemat...",
      "isi": {
-      "id": "PERMEN 5/2018 mengatur perubahan atas peraturan menteri energi dan sumber daya mineral nomor 33 tahun 2017 tentang tata cara penyediaan lampu.",
-      "en": "PERMEN 5/2018 mengatur perubahan atas peraturan menteri energi dan sumber daya mineral nomor 33 tahun 2017 tentang tata cara penyediaan lampu. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengubah tata cara penyediaan lampu tenaga surya hemat energi bagi warga yang belum mendapat listrik. Pemerintah daerah mengusulkan wilayah dan calon penerima, dengan prioritas daerah perbatasan, tertinggal, terisolas...",
+      "en": "Mengubah tata cara penyediaan lampu tenaga surya hemat energi bagi warga yang belum mendapat listrik. Pemerintah daerah mengusulkan wilayah dan calon penerima, dengan prioritas daerah perbatasan, tertinggal, terisolas... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/142500"
@@ -4687,22 +4660,22 @@
      "tgl": "2017-05-03",
      "judul": "Tata Cara Penyediaan Lampu Tenaga Surya Hemat Energi Bagi Masyarakat Yang Belum Mendapatkan Akses Listrik",
      "isi": {
-      "id": "PERMEN 33/2017 mengatur tata cara penyediaan lampu tenaga surya hemat energi bagi masyarakat yang belum mendapatkan akses listrik.",
-      "en": "PERMEN 33/2017 mengatur tata cara penyediaan lampu tenaga surya hemat energi bagi masyarakat yang belum mendapatkan akses listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengatur penyediaan lampu tenaga surya hemat energi bagi warga yang belum mendapat listrik, terutama di perbatasan, daerah tertinggal, terisolasi, dan pulau terluar. Diatur perencanaan wilayah berdasarkan usulan provi...",
+      "en": "Mengatur penyediaan lampu tenaga surya hemat energi bagi warga yang belum mendapat listrik, terutama di perbatasan, daerah tertinggal, terisolasi, dan pulau terluar. Diatur perencanaan wilayah berdasarkan usulan provi... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "diubah",
      "url": "https://peraturan.bpk.go.id/Details/142501"
     },
     {
-     "dok": "Permen 09/PRT/M/2017/2017",
+     "dok": "Permen 09/PRT/M/2017",
      "id": "permen-b159770-09-prt-m-2017-2017",
      "u": "/regulasi?id=permen-b159770-09-prt-m-2017-2017",
      "naskah": "BPK",
      "tgl": "2017-04-28",
      "judul": "Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infrastruktur untuk Pembangkit List...",
      "isi": {
-      "id": "PERMEN 09/PRT/M/2017/2017 mengatur tata cara pemilihan badan usaha sebagai mitra pemanfaatan barang milik negara dalam rangka penyediaan infrastruktur untuk pembangkit listrik.",
-      "en": "PERMEN 09/PRT/M/2017/2017 mengatur tata cara pemilihan badan usaha sebagai mitra pemanfaatan barang milik negara dalam rangka penyediaan infrastruktur untuk pembangkit listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mi...",
+      "en": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mi... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/159770"
@@ -4715,8 +4688,8 @@
      "tgl": "2017-04-12",
      "judul": "Penyediaan Lampu Tenaga Surya Hemat Energi bagi Masyarakat yang Belum Mendapatkan Akses Listrik",
      "isi": {
-      "id": "PERPRES 47/2017 mengatur penyediaan lampu tenaga surya hemat energi bagi masyarakat yang belum mendapatkan akses listrik.",
-      "en": "PERPRES 47/2017 mengatur penyediaan lampu tenaga surya hemat energi bagi masyarakat yang belum mendapatkan akses listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengatur pembagian gratis lampu tenaga surya hemat energi bagi warga yang belum tersambung listrik di perbatasan, daerah tertinggal, terisolasi, dan pulau terluar. Tiap penerima hanya mendapat satu kali.",
+      "en": "Mengatur pembagian gratis lampu tenaga surya hemat energi bagi warga yang belum tersambung listrik di perbatasan, daerah tertinggal, terisolasi, dan pulau terluar. Tiap penerima hanya mendapat satu kali. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/72904"
@@ -4729,8 +4702,8 @@
      "tgl": "2016-06-28",
      "judul": "Pembelian Tenaga Listrik Dari Pembangkit Listrik Tenaga Surya Fotovoltaik Oleh PT Perusahaan Listrik Negara (Persero)",
      "isi": {
-      "id": "PERMEN 19/2016 mengatur pembelian tenaga listrik dari pembangkit listrik tenaga surya fotovoltaik oleh pt perusahaan listrik negara (persero).",
-      "en": "PERMEN 19/2016 mengatur pembelian tenaga listrik dari pembangkit listrik tenaga surya fotovoltaik oleh pt perusahaan listrik negara (persero). (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri ESDM ini mengatur pembelian listrik tenaga surya oleh PLN lewat penawaran kuota kapasitas bertahap, total paling sedikit 5.000 MW, dengan harga yang ditetapkan menteri. Pengembang terpilih menandatan...",
+      "en": "Peraturan Menteri ESDM ini mengatur pembelian listrik tenaga surya oleh PLN lewat penawaran kuota kapasitas bertahap, total paling sedikit 5.000 MW, dengan harga yang ditetapkan menteri. Pengembang terpilih menandatan... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/142566"
@@ -4743,8 +4716,8 @@
      "tgl": "2013-06-12",
      "judul": "Pembelian Tenaga Listrik Oleh PT Perusahaan Listrik Negara (Persero) Dari Pembangkit Listrik Tenaga Surya Fotovoltaik",
      "isi": {
-      "id": "PERMEN 17/2013 mengatur pembelian tenaga listrik oleh pt perusahaan listrik negara (persero) dari pembangkit listrik tenaga surya fotovoltaik.",
-      "en": "PERMEN 17/2013 mengatur pembelian tenaga listrik oleh pt perusahaan listrik negara (persero) dari pembangkit listrik tenaga surya fotovoltaik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Menugaskan PLN membeli listrik tenaga surya lewat lelang kuota kapasitas, dengan harga patokan tertinggi 25 sen dolar AS per kWh, atau 30 sen bila kandungan lokal modul minimal 40 persen. Sudah dicabut.",
+      "en": "Menugaskan PLN membeli listrik tenaga surya lewat lelang kuota kapasitas, dengan harga patokan tertinggi 25 sen dolar AS per kWh, atau 30 sen bila kandungan lokal modul minimal 40 persen. Sudah dicabut. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/142567"
@@ -4757,8 +4730,8 @@
      "tgl": "2006-05-08",
      "judul": "Penetapan dan Pemberlakuan Standar Kompetensi Tenaga Teknik Ketenagalistrikan Bidang Pembangkitan Energi Baru dan Terbarukan, Pembangkit ...",
      "isi": {
-      "id": "PERMEN 30/2006 mengatur penetapan dan pemberlakuan standar kompetensi tenaga teknik ketenagalistrikan bidang pembangkitan energi baru dan terbarukan, pembangkit listrik tenaga mikro.",
-      "en": "PERMEN 30/2006 mengatur penetapan dan pemberlakuan standar kompetensi tenaga teknik ketenagalistrikan bidang pembangkitan energi baru dan terbarukan, pembangkit listrik tenaga mikro. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Memberlakukan standar kompetensi bagi tenaga teknik ketenagalistrikan yang bekerja di pembangkit listrik tenaga mikrohidro, biomassa, bayu atau angin, dan surya.",
+      "en": "Memberlakukan standar kompetensi bagi tenaga teknik ketenagalistrikan yang bekerja di pembangkit listrik tenaga mikrohidro, biomassa, bayu atau angin, dan surya. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/143855"
@@ -4771,8 +4744,8 @@
      "tgl": "2026-06-08",
      "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
      "isi": {
-      "id": "PERMEN 7/2026 mengatur standar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral.",
-      "en": "PERMEN 7/2026 mengatur standar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Menetapkan standar kegiatan usaha untuk perizinan berbasis risiko di sektor energi dan sumber daya mineral. Pelaku usaha wajib memiliki perizinan berusaha, yang diproses secara elektronik lewat sistem OSS setelah pers...",
+      "en": "Menetapkan standar kegiatan usaha untuk perizinan berbasis risiko di sektor energi dan sumber daya mineral. Pelaku usaha wajib memiliki perizinan berusaha, yang diproses secara elektronik lewat sistem OSS setelah pers... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/350238"
@@ -4785,8 +4758,8 @@
      "tgl": "2025-12-23",
      "judul": "Besaran Nilai A, Nilai B1, Nilai B2, dan Nilai B3 pada Penerimaan Negara Bukan Pajak Pungutan atas Kegiatan Perizinan Berusaha Pemanfaata...",
      "isi": {
-      "id": "PERMEN 28/2025 mengatur besaran nilai a, nilai b1, nilai b2, dan nilai b3 pada penerimaan negara bukan pajak pungutan atas kegiatan.",
-      "en": "PERMEN 28/2025 mengatur besaran nilai a, nilai b1, nilai b2, dan nilai b3 pada penerimaan negara bukan pajak pungutan atas kegiatan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nila...",
+      "en": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nila... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/341119"
@@ -4799,8 +4772,8 @@
      "tgl": "2025-11-12",
      "judul": "Pencabutan Peraturan Menteri Perindustrian Nomor 15/M-IND/PER/3/2016 tentang Standar Spesifikasi dan Standar Harga Tower Transmisi dan Ko...",
      "isi": {
-      "id": "PERMEN 39/2025 mengatur pencabutan peraturan menteri perindustrian nomor 15/m-ind/per/3/2016 tentang standar spesifikasi dan standar harga tower transmisi dan konduktor produk dalam.",
-      "en": "PERMEN 39/2025 mengatur pencabutan peraturan menteri perindustrian nomor 15/m-ind/per/3/2016 tentang standar spesifikasi dan standar harga tower transmisi dan konduktor produk dalam. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mencabut aturan lama tentang standar spesifikasi dan standar harga menara transmisi serta konduktor produksi dalam negeri, karena sudah tidak sesuai dengan kebijakan percepatan infrastruktur listrik yang baru.",
+      "en": "Mencabut aturan lama tentang standar spesifikasi dan standar harga menara transmisi serta konduktor produksi dalam negeri, karena sudah tidak sesuai dengan kebijakan percepatan infrastruktur listrik yang baru. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/343106"
@@ -4813,11 +4786,25 @@
      "tgl": "2025-11-06",
      "judul": "Tata Cara Penyediaan, Penghitungan, Pembayaran dan Pertanggungjawaban Dana Kompensasi Atas Kekuarangan Penerimaan Badan Usaha Akibat Kebi...",
      "isi": {
-      "id": "PERMEN 73/2025 mengatur tata cara penyediaan, penghitungan, pembayaran dan pertanggungjawaban dana kompensasi atas kekuarangan penerimaan badan usaha akibat kebijakan penetapan harga.",
-      "en": "PERMEN 73/2025 mengatur tata cara penyediaan, penghitungan, pembayaran dan pertanggungjawaban dana kompensasi atas kekuarangan penerimaan badan usaha akibat kebijakan penetapan harga. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, pe...",
+      "en": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, pe... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/333927"
+    },
+    {
+     "dok": "Perpres 109/2025",
+     "id": "perpres-109-2025",
+     "u": "/regulasi?id=perpres-109-2025",
+     "naskah": "BPK",
+     "tgl": "2025-10-10",
+     "judul": "Penanganan Sampah Perkotaan Melalui Pengolahan Sampah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan",
+     "isi": {
+      "id": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN mem...",
+      "en": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN mem... (ringkasan resmi basis regulasi, bahasa Indonesia)"
+     },
+     "status": "berlaku",
+     "url": "https://peraturan.bpk.go.id/Details/334718"
     }
    ],
    "catatan": {
@@ -4871,8 +4858,8 @@
     {
      "tanggal": "2017-04-28",
      "judul": {
-      "id": "Permen 09/PRT/M/2017/2017 ditetapkan: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra...",
-      "en": "Permen 09/PRT/M/2017/2017 enacted: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra... (official title in Indonesian)"
+      "id": "Permen 09/PRT/M/2017 ditetapkan: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra...",
+      "en": "Permen 09/PRT/M/2017 enacted: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra... (official title in Indonesian)"
      },
      "reg": "permen-b159770-09-prt-m-2017-2017",
      "url": "https://peraturan.bpk.go.id/Details/159770"
@@ -4887,30 +4874,12 @@
      "url": "https://peraturan.bpk.go.id/Details/142501"
     },
     {
-     "tanggal": "2018-01-25",
-     "judul": {
-      "id": "Permen 5/2018 ditetapkan: Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 33 Tahun 2017 Tentang Tata Cara Penye...",
-      "en": "Permen 5/2018 enacted: Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 33 Tahun 2017 Tentang Tata Cara Penye... (official title in Indonesian)"
-     },
-     "reg": "permen-esdm-5-2018",
-     "url": "https://peraturan.bpk.go.id/Details/142500"
-    },
-    {
      "tanggal": "2018-11-15",
      "reg": "permen-esdm-49-2018",
      "judul": {
       "id": "Permen ESDM 49/2018 PLTS atap konsumen PLN (dicabut)",
       "en": "Permen ESDM 49/2018 PLTS atap konsumen PLN (dicabut)"
      }
-    },
-    {
-     "tanggal": "2019-09-02",
-     "judul": {
-      "id": "Permen 13/2019 ditetapkan: Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 49 Tahun 2018 Tentang Penggunaan Sist...",
-      "en": "Permen 13/2019 enacted: Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 49 Tahun 2018 Tentang Penggunaan Sist... (official title in Indonesian)"
-     },
-     "reg": "permen-esdm-13-2019",
-     "url": "https://peraturan.bpk.go.id/Details/142299"
     },
     {
      "tanggal": "2021-08-13",
@@ -4959,6 +4928,22 @@
       "en": "Launch and groundbreaking of the PLTS 100 GWp programme (first stage 5.3 GWp, 14 projects)"
      },
      "url": "https://ebtke.esdm.go.id/"
+    },
+    {
+     "tanggal": "2026-12-10",
+     "judul": {
+      "id": "Menteri ESDM meneken rancangan Perpres PLTS 100 GWp (belum diteken Presiden)",
+      "en": "Energy Minister signs the draft 100 GWp solar regulation (not yet signed by the President)"
+     },
+     "url": "https://industri.kontan.co.id/news/bahlil-teken-rancangan-perpres-plts-100-gwp-ini-tahap-selanjutnya"
+    },
+    {
+     "tanggal": "2026-12-22",
+     "judul": {
+      "id": "Perpres PLTS 100 GW masih disusun; revisi Perpres 112/2022 dalam harmonisasi",
+      "en": "The 100 GW solar regulation still in drafting; Perpres 112/2022 revision in harmonisation"
+     },
+     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
     }
    ]
   },
@@ -4975,8 +4960,8 @@
    ],
    "paragraf": [
     {
-     "id": "Insentif: batas harga PLTS Perpres 112/2022 sekitar USD 5,63 sen per kWh menurut ringkasan Databoks; tabel berjenjang dan faktor lokasi F harus dibaca dari naskah.",
-     "en": "Incentive: the Perpres 112/2022 PLTS ceiling is about USD 5.63 cents per kWh per Databoks; tiered tables and location factor F must be read from the text."
+     "id": "Batas harga PLTS menurut Lampiran I Perpres 112/2022 berjenjang menurut kapasitas, sebelum faktor lokasi F: sampai 1 MW 11,47 sen dolar AS per kWh pada tahun 1 sampai 10, di atas 20 MW 6,95 sen lalu 4,17 sen sesudahnya. Angka 5,63 sen hanya untuk PLTS yang dibangun seluruhnya oleh pemerintah.",
+     "en": "PLTS price ceilings in Annex I of Perpres 112/2022 are tiered by capacity, before location factor F: up to 1 MW 11.47 US cents per kWh in years 1 to 10, above 20 MW 6.95 cents then 4.17 cents. The 5.63 cent figure applies only to plants built entirely by government."
     },
     {
      "id": "Pembatas: PLTS atap kini berkuota dan ekspor tidak dibayar; IESR menilai revisi condong berpihak ke PLN.",
@@ -4987,32 +4972,8 @@
      "en": "Module local content is calculated under Industry Ministry Regs. 34/2024 and 6/2022."
     },
     {
-     "id": "Badan usaha yang menjual listrik untuk kepentingan umum wajib memegang IUPTLU; izin ini berlaku paling lama 30 tahun dan dapat diperpanjang (Permen ESDM 11/2021 Pasal 11 dan 12).",
-     "en": "A business selling electricity for the public interest must hold an IUPTLU licence, valid for up to 30 years and renewable (Energy Ministry Reg. 11/2021, Articles 11 and 12)."
-    },
-    {
-     "id": "Pembangkit untuk kepentingan sendiri dengan total kapasitas lebih dari 500 kW dalam satu sistem instalasi wajib IUPTLS (paling lama 10 tahun, perpanjangan diajukan paling lambat 60 hari kerja sebelum berakhir); sampai 500 kW cukup menyampaikan laporan satu kali (Pasal 39 dan 40).",
-     "en": "A captive plant above 500 kW in one installation needs an IUPTLS licence (up to 10 years, renewal filed at least 60 working days before expiry); up to 500 kW only a one-time report is needed (Articles 39 and 40)."
-    },
-    {
-     "id": "Pembelian listrik PLN dari badan usaha memakai penunjukan langsung (paling lama 90 hari kalender) atau pemilihan langsung termasuk negosiasi harga (paling lama 180 hari kalender), dengan harga patokan tertinggi atau harga kesepakatan yang wajib disetujui Menteri (Perpres 112/2022 Pasal 5, 6, 15, 16).",
-     "en": "PLN buys power from businesses by direct appointment (up to 90 calendar days) or direct selection including price negotiation (up to 180 calendar days), at the ceiling price or an agreed price that the Minister must approve (Presidential Reg. 112/2022, Articles 5, 6, 15 and 16)."
-    },
-    {
-     "id": "Insentif yang dijanjikan Perpres 112/2022 Pasal 22 dan 23: insentif fiskal (PPh, bea masuk dan pajak impor, PBB), fasilitas pembiayaan atau penjaminan lewat BUMN, dan insentif nonfiskal; pemerintah daerah wajib mendukung sesuai kewenangannya.",
-     "en": "Presidential Reg. 112/2022 Articles 22 and 23 promise fiscal incentives (income tax, import duty and tax, property tax), financing or guarantee facilities through state enterprises, and non-fiscal incentives; local governments must support within their authority."
-    },
-    {
-     "id": "Bea masuk barang modal pembangkit dapat dibebaskan (PMK 66/PMK.010/2015) bila barang belum diproduksi dalam negeri, belum memenuhi spesifikasi, atau belum mencukupi; permohonan lewat BKPM dengan rencana impor yang disahkan Dirjen Ketenagalistrikan dan realisasi impor paling lama 24 bulan.",
-     "en": "Import duty on generation capital goods can be waived (MoF Reg. 66/PMK.010/2015) when goods are not made domestically, do not meet specifications, or are insufficient; applications go through BKPM with an import plan approved by the Director General of Electricity and imports must be realised within 24 months."
-    },
-    {
-     "id": "Tax holiday (PMK 130/PMK.010/2020) mengurangi PPh badan bagi usaha pionir menurut nilai investasi; apakah usaha pembangkit termasuk sektor pionir harus dicek di naskah, dan rincian persentasenya belum terbaca METI karena PDF pindai.",
-     "en": "Tax holiday (MoF Reg. 130/PMK.010/2020) reduces corporate income tax for pioneer businesses by investment value; whether power generation counts as a pioneer sector must be checked in the text, and the percentages are not yet read by METI because the PDF is a scan."
-    },
-    {
-     "id": "Kewajiban penggunaan produk dalam negeri untuk infrastruktur ketenagalistrikan diatur Permen ESDM 11/2024; ambang TKDN per komponen belum dibaca METI sehingga proyek perlu memeriksa naskahnya sebelum menyusun penawaran.",
-     "en": "Energy Ministry Reg. 11/2024 requires domestic products in electricity infrastructure; per-component TKDN thresholds are not yet read by METI, so projects must check the text before bidding."
+     "id": "Aturan izin usaha, kontrak jual beli listrik, insentif, dan TKDN berlaku sama untuk semua teknologi. Rinciannya beserta pasal ada di halaman Perizinan dan halaman Keuangan hijau.",
+     "en": "Business licences, power purchase contracts, incentives and local content rules apply to every technology. Details with articles are on the Permits page and the Green finance page."
     }
    ]
   },
@@ -5025,8 +4986,8 @@
     "d_izin"
    ],
    "catatan": {
-    "id": "Lama proses: PPA paling lama 90 hari kalender (penunjukan langsung) atau 180 hari (pemilihan langsung), Perpres 112/2022 Pasal 15 dan 16. Biaya: pinalti Rp (inverter kW x 240 jam x tarif) bila memasang tanpa persetujuan; METI belum menemukan angka resmi terbuka untuk biaya permohonan, SLO, dan IUPTLS, jadi tidak diisi. PLTS atap sampai 500 kW cukup lapor; di atasnya IUPTLS (maksimal 10 tahun).",
-    "en": "Time: the PPA takes up to 90 calendar days (direct appointment) or 180 days (direct selection), Presidential Reg. 112/2022 Articles 15 and 16. Cost: a penalty of inverter kW x 240 hours x tariff for installing without approval; METI has not found open official figures for application, SLO and IUPTLS fees, so none are shown. Rooftop solar up to 500 kW needs only a report; above that an IUPTLS (up to 10 years)."
+    "id": "Lama proses: PPA paling lama 90 hari kalender (penunjukan langsung) atau 180 hari (pemilihan langsung), Perpres 112/2022 Pasal 15 dan 16. Biaya: pinalti Rp (inverter kW x 240 jam x tarif) bila memasang tanpa persetujuan; angka resmi biaya permohonan, SLO, dan IUPTLS belum tersedia, jadi tidak diisi. PLTS atap sampai 500 kW cukup lapor; di atasnya IUPTLS (maksimal 10 tahun).",
+    "en": "Time: the PPA takes up to 90 calendar days (direct appointment) or 180 days (direct selection), Presidential Reg. 112/2022 Articles 15 and 16. Cost: a penalty of inverter kW x 240 hours x tariff for installing without approval; official application, SLO and IUPTLS fees are not available, so none are shown. Rooftop solar up to 500 kW needs only a report; above that an IUPTLS (up to 10 years)."
    },
    "butir": [
     {
@@ -5149,7 +5110,7 @@
      "en": "TOPCon (n-type) cells overtook PERC in 2024 per ITRPV; one source puts it near 60 percent of 2024 shipments (another says 70 percent, different definitions). Global module shipments were 703 GW in 2024."
     },
     {
-     "id": "Tandem perovskit-silikon: bagan NREL revisi April 2024 mencatat 33,9 persen; rekor lebih baru dilaporkan tetapi belum saya konfirmasi di bagan langsung.",
+     "id": "Tandem perovskit-silikon: bagan NREL revisi April 2024 mencatat 33,9 persen; rekor lebih baru dilaporkan tetapi belum terkonfirmasi pada bagan resmi.",
      "en": "Perovskite-silicon tandem: the April 2024 NREL chart lists 33.9 percent; newer records are reported but not confirmed on the live chart."
     },
     {
@@ -5178,7 +5139,7 @@
     }
    ],
    "catatan": {
-    "id": "Bifacial dan agrivoltaik belum bersumber di naskah ini; lihat blok Inovasi.",
+    "id": "Bifacial dan agrivoltaik belum ada sumbernya di naskah ini; lihat blok Inovasi.",
     "en": "Bifacial and agrivoltaics are not sourced in this text; see the Innovation block."
    }
   },
@@ -5971,8 +5932,8 @@
     }
    ],
    "catatan": {
-    "id": "Turunan hitung METI (EST) dari IRENA via Our World in Data (USD tetap); nilai absolut LCOE ada di FAQ dan teks bab 4. Indeks di bawah 100 berarti lebih murah daripada 2010.",
-    "en": "METI derived figures (EST) from IRENA via Our World in Data (constant USD); absolute LCOE values are in the FAQ and chapter 4 text. An index below 100 means cheaper than in 2010."
+    "id": "Turunan hitung METI (EST) dari IRENA via Our World in Data (USD tetap); nilai absolut LCOE ada di FAQ dan teks bab “Apa dan kenapa penting”. Indeks di bawah 100 berarti lebih murah daripada 2010.",
+    "en": "METI derived figures (EST) from IRENA via Our World in Data (constant USD); absolute LCOE values are in the FAQ and the chapter “What it is and why it matters” text. An index below 100 means cheaper than in 2010."
    }
   },
   "20": {
@@ -6019,7 +5980,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "Porsi EBT total (persen)",
+      "id": "Porsi terbarukan total (persen)",
       "en": "Total renewable share (percent)"
      },
      "num": true,
@@ -6282,12 +6243,12 @@
    ],
    "paragraf": [
     {
-     "id": "Analisis METI (Hipotesis): tiga negara berhasil (Mesir, UEA, India) memakai jalur berbeda untuk risiko yang sama: Mesir lewat FiT lalu lelang dengan penjaminan lembaga pembangunan, UEA lewat lelang IPP dengan pembeli negara, India lewat taman surya dengan lahan dan evakuasi disiapkan negara. Rinci di bab 39.",
-     "en": "METI analysis (Hypothesis): three successful countries (Egypt, UAE, India) used different routes for the same risk: Egypt via FiT then auctions with development-bank guarantees, UAE via IPP auctions with a state buyer, India via solar parks with land and evacuation prepared by the state. Details in chapter 39."
+     "id": "Analisis METI (Hipotesis): tiga negara berhasil (Mesir, UEA, India) memakai jalur berbeda untuk risiko yang sama: Mesir lewat FiT lalu lelang dengan penjaminan lembaga pembangunan, UEA lewat lelang IPP dengan pembeli negara, India lewat taman surya dengan lahan dan evakuasi disiapkan negara. Rinci di bab “Proyek mercusuar”.",
+     "en": "METI analysis (Hypothesis): three successful countries (Egypt, UAE, India) used different routes for the same risk: Egypt via FiT then auctions with development-bank guarantees, UAE via IPP auctions with a state buyer, India via solar parks with land and evacuation prepared by the state. Details in the chapter “Lighthouse projects”."
     },
     {
-     "id": "Analisis METI (Hipotesis): kegagalan Vietnam dan Spanyol sama-sama berpangkal pada tarif tetap tinggi tanpa kuota dan degresi yang kemudian diubah, Vietnam dengan jaringan tertinggal. Rinci di bab 40.",
-     "en": "METI analysis (Hypothesis): the Vietnam and Spain failures both stem from high fixed tariffs without caps and degression that were later changed, with Vietnam also facing lagging grids. Details in chapter 40."
+     "id": "Analisis METI (Hipotesis): kegagalan Vietnam dan Spanyol sama-sama berpangkal pada tarif tetap tinggi tanpa kuota dan degresi yang kemudian diubah, Vietnam dengan jaringan tertinggal. Rinci di bab “Proyek gagal, mangkrak, atau mundur”.",
+     "en": "METI analysis (Hypothesis): the Vietnam and Spain failures both stem from high fixed tariffs without caps and degression that were later changed, with Vietnam also facing lagging grids. Details in the chapter “Failed, stalled, or delayed projects”."
     }
    ]
   },
@@ -6298,7 +6259,7 @@
    ],
    "paragraf": [
     {
-     "id": "Porsi surya listrik Indonesia 0.36 persen (2024) berada di dasar ASEAN: Vietnam 7.43, Kamboja 10.64, Thailand 5.3 (2025). Vietnam sekitar 21 kali lipat (EST, beda tahun data).",
+     "id": "Porsi surya listrik Indonesia 0,36 persen (2024) berada di dasar ASEAN: Vietnam 7,43, Kamboja 10,64, Thailand 5,3 (2025). Vietnam sekitar 21 kali lipat (EST, beda tahun data).",
      "en": "Indonesia's solar share of 0.36 percent (2024) sits near the bottom of ASEAN: Vietnam 7.43, Cambodia 10.64, Thailand 5.3 (2025). Vietnam is about 21 times higher (EST, different data years)."
     }
    ]
@@ -6480,6 +6441,36 @@
      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174350"
     },
     {
+     "nama": "PLTS berbasis baterai di 10 lokasi terisolasi (investasi)",
+     "id": "pd_media_kasiterisolasi",
+     "pemberi": "-",
+     "jenis": "proyek",
+     "status": "persiapan",
+     "nilai_usd": 179065603,
+     "iso2": "ID",
+     "url": "https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi"
+    },
+    {
+     "nama": "Energy Transition Program",
+     "id": "pi_CA_3_P006167001",
+     "pemberi": "Foreign Affairs, Trade and Development Canada (DFATD)",
+     "jenis": "proyek",
+     "status": "berjalan",
+     "nilai_usd": 163590942,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=CA-3-P006167001"
+    },
+    {
+     "nama": "PLTS Terapung Gajah Mungkur (investasi)",
+     "id": "pd_media_asirp16triliun",
+     "pemberi": "-",
+     "jenis": "proyek",
+     "status": "konstruksi",
+     "nilai_usd": 86819686,
+     "iso2": "ID",
+     "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun"
+    },
+    {
      "nama": "PLTS Terapung Saguling",
      "id": "pd_jetp_35",
      "pemberi": "JETP Indonesia (IPG dan GFANZ)",
@@ -6530,44 +6521,14 @@
      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P035544"
     },
     {
-     "nama": "Indonesia Sustainable Least-cost Electrification Technical Assistance (ISLE TA)",
-     "id": "pd_wb_P169259",
-     "pemberi": "World Bank (IBRD/IDA)",
-     "jenis": "pinjaman lunak",
-     "status": "konstruksi",
-     "nilai_usd": 2150000,
-     "iso2": "ID",
-     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169259"
-    },
-    {
-     "nama": "42 MWp Bundled Solar Photovoltaic Power project in Indonesia",
-     "id": "pd_gs_2055",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "tersertifikasi",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://assurance-platform.goldstandard.org/project-documents/GS7553"
-    },
-    {
-     "nama": "Pendanaan Badan Pengelola Dana Lingkungan Hidup",
-     "id": "sk_bpdlh",
-     "pemberi": "Badan Pengelola Dana Lingkungan Hidup",
+     "nama": "Installation of solar charged e-vehicle system in Indonesia",
+     "id": "pi_KR_GOV_100_1450000_2022_007",
+     "pemberi": "Office for Government Policy Coordination",
      "jenis": "hibah",
      "status": "berjalan",
-     "nilai_usd": null,
+     "nilai_usd": 13073915,
      "iso2": "ID",
-     "url": "https://bpdlh.id/"
-    },
-    {
-     "nama": "Global Environment Facility",
-     "id": "sk_gef",
-     "pemberi": "Global Environment Facility",
-     "jenis": "hibah",
-     "status": "berjalan",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://www.thegef.org/"
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-100-1450000_2022_007"
     }
    ],
    "catatan": {
@@ -6594,8 +6555,8 @@
    ],
    "contoh": [
     {
-     "id": "Contoh ilustrasi (EST): PLTS 100 MWp dengan PVOUT 1500 (faktor kapasitas 17.12 persen) menghasilkan 150 GWh per tahun; pada tarif USD 5,63 sen per kWh (batas harga ringkasan Databoks; tabel berjenjang belum diverifikasi) pendapatan sekitar USD 8.45 juta per tahun, belum dikurangi O&M dan degradasi.",
-     "en": "Illustrative example (EST): a 100 MWp plant at PVOUT 1500 (capacity factor 17.12 percent) yields 150 GWh per year; at USD 5.63 cents per kWh (Databoks ceiling summary; tier tables unverified) revenue is about USD 8.45 million per year, before O&M and degradation."
+     "id": "Contoh ilustrasi (EST): PLTS 100 MWp dengan PVOUT 1500 (faktor kapasitas 17,12 persen) menghasilkan 150 GWh per tahun; pada tarif USD 6,95 sen per kWh (batas harga di atas 20 MW, tahun 1 sampai 10, sebelum faktor lokasi F; Perpres 112/2022) pendapatan sekitar USD 10,43 juta per tahun, belum dikurangi O&M dan degradasi.",
+     "en": "Illustrative example (EST): a 100 MWp plant at PVOUT 1500 (capacity factor 17.12 percent) yields 150 GWh per year; at USD 6.95 cents per kWh (ceiling above 20 MW, years 1 to 10, before location factor F; Perpres 112/2022) revenue is about USD 10.43 million per year, before O&M and degradation."
     }
    ],
    "catatan": {
@@ -6607,7 +6568,6 @@
    "tipe": "tabel",
    "per": 8,
    "sumber": [
-    "cirata",
     "masdar",
     "ikn",
     "dhafra",
@@ -6700,6 +6660,48 @@
      "iso2": "ID"
     },
     {
+     "p": "PLTS berbasis baterai di 10 lokasi terisolasi (investasi)",
+     "o": {
+      "id": "status persiapan",
+      "en": "status persiapan"
+     },
+     "n": {
+      "id": "USD 179 juta (Rp 18429 per US$ (2026-12-24))",
+      "en": "USD 179 million (Rp 18429 per US$ (2026-12-24))"
+     },
+     "id": "pd_media_kasiterisolasi",
+     "url": "https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi",
+     "iso2": "ID"
+    },
+    {
+     "p": "Energy Transition Program",
+     "o": {
+      "id": "Foreign Affairs, Trade and Development Canada (DFATD), status berjalan",
+      "en": "Foreign Affairs, Trade and Development Canada (DFATD), status berjalan"
+     },
+     "n": {
+      "id": "USD 164 juta (USD komitmen aktivitas (konversi oleh d-portal); dikali porsi energi 83 persen)",
+      "en": "USD 164 million (USD komitmen aktivitas (konversi oleh d-portal); dikali porsi energi 83 persen)"
+     },
+     "id": "pi_CA_3_P006167001",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=CA-3-P006167001",
+     "iso2": "ID"
+    },
+    {
+     "p": "PLTS Terapung Gajah Mungkur (investasi)",
+     "o": {
+      "id": "status konstruksi",
+      "en": "status konstruksi"
+     },
+     "n": {
+      "id": "USD 87 juta (Rp 18429 per US$ (2026-12-24))",
+      "en": "USD 87 million (Rp 18429 per US$ (2026-12-24))"
+     },
+     "id": "pd_media_asirp16triliun",
+     "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun",
+     "iso2": "ID"
+    },
+    {
      "p": "PLTS Terapung Saguling",
      "o": {
       "id": "JETP Indonesia (IPG dan GFANZ), status disetujui",
@@ -6754,34 +6756,6 @@
      "id": "pd_aiib_proyek-hijaunesia-staple-financing-pasuruan-100-mw-solar-pv-project",
      "url": "https://www.aiib.org/en/projects/details/2025/approved/indonesia-proyek-hijaunesia-staple-financing-pasuruan-100-mw-solar-pv-project.html",
      "iso2": "ID"
-    },
-    {
-     "p": "Solar Home Systems  Project",
-     "o": {
-      "id": "World Bank (IBRD/IDA), status beroperasi",
-      "en": "World Bank (IBRD/IDA), status beroperasi"
-     },
-     "n": {
-      "id": "USD 20 juta (USD komitmen menurut sumber)",
-      "en": "USD 20 million (USD komitmen menurut sumber)"
-     },
-     "id": "pd_wb_P035544",
-     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P035544",
-     "iso2": "ID"
-    },
-    {
-     "p": "Indonesia Sustainable Least-cost Electrification Technical Assistance (ISLE TA)",
-     "o": {
-      "id": "World Bank (IBRD/IDA), status konstruksi",
-      "en": "World Bank (IBRD/IDA), status konstruksi"
-     },
-     "n": {
-      "id": "USD 2 juta (USD komitmen menurut sumber)",
-      "en": "USD 2 million (USD komitmen menurut sumber)"
-     },
-     "id": "pd_wb_P169259",
-     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P169259",
-     "iso2": "ID"
     }
    ]
   },
@@ -6796,7 +6770,7 @@
    ],
    "paragraf": [
     {
-     "id": "Terapung: panel menekan penguapan waduk dan menghemat lahan menurut pemilik Cirata; dampak ekologis jangka panjang pada waduk belum bersumber di sini.",
+     "id": "Terapung: panel menekan penguapan waduk dan menghemat lahan menurut pemilik Cirata; dampak ekologis jangka panjang pada waduk belum ada sumbernya di sini.",
      "en": "Floating: panels reduce reservoir evaporation and save land per the Cirata owner; long-term ecological effects on the reservoir are not sourced here."
     },
     {
@@ -6825,8 +6799,8 @@
    ],
    "paragraf": [
     {
-     "id": "Pada 2016 ESDM mengakui SDM pengelola belum siap sehingga PLTS rusak; program Patriot Energi menempatkan mahasiswa teknik di lokasi terpencil untuk pemeliharaan berkala dan ESDM melatih operator bersamaan pembangunan. Data sertifikasi dan pelatihan lain belum bersumber.",
-     "en": "In 2016 the Energy Ministry admitted unprepared operators left plants broken; the Patriot Energi programme places engineering students in remote sites for periodic maintenance and the ministry trains operators alongside construction. Other certification and training data is not yet sourced."
+     "id": "Pada 2016 ESDM mengakui SDM pengelola belum siap sehingga PLTS rusak; program Patriot Energi menempatkan mahasiswa teknik di lokasi terpencil untuk pemeliharaan berkala dan ESDM melatih operator bersamaan pembangunan. Data sertifikasi dan pelatihan lain belum ada sumbernya.",
+     "en": "In 2016 the Energy Ministry admitted unprepared operators left plants broken; the Patriot Energi programme places engineering students in remote sites for periodic maintenance and the ministry trains operators alongside construction. Other certification and training data lacks a published source."
     },
     {
      "id": "Sertifikasi kompetensi BNSP: 16 lembaga sertifikasi profesi (LSP) memuat 43 skema terkait teknologi ini, antara lain Balai Pelatihan Vokasi dan Produktivitas (BPVP) Banda Aceh, Balai Pelatihan Vokasi dan Produktivitas (BPVP) Lombok Timur, BBPPMPV Bidang Mesin dan Teknik Industri, BBPVP Serang, BLK Surabaya, BPVP AMBON. Skema berjenjang dari teknisi, pelaksana, sampai engineer perencana (data prodi_pelatihan, diperiksa 2026).",
@@ -6850,8 +6824,8 @@
      "en": "Rooftop export-import: the ministry removed it and introduced quotas; IESR says the revision leans toward PLN and may dampen public participation."
     },
     {
-     "id": "Panel Indonesia kena bea masuk AS 86 sampai 143 persen; Wamen ESDM menyatakan yang terkena ialah panel yang tidak diproduksi di Indonesia dan hanya dilabeli atau ditranshipment (ANTARA).",
-     "en": "Indonesian panels face 86 to 143 percent US duties; the Deputy Energy Minister said the affected panels are not made in Indonesia and are only labelled or transshipped (ANTARA)."
+     "id": "Sel dan modul surya Indonesia kena bea masuk antidumping 94,36 persen dan bea imbalan 73,2 sampai 173,7 persen (putusan akhir Departemen Perdagangan AS, 16 September 2026).",
+     "en": "Indonesian solar cells and modules face antidumping duties of 94.36 percent and countervailing duties of 73.2 to 173.7 percent (US Commerce Department final determination, 16 September 2026)."
     },
     {
      "id": "KPK menemukan mark-up dan kolusi TKDN pada 629 PLTS ESDM 2023 dan mengingatkan risiko serupa pada PLTS 100 GWp.",
@@ -6995,21 +6969,21 @@
     "kebijakan",
     "ed",
     "tarifas",
-    "cirata",
+    "masdar",
     "ikn"
    ],
    "paragraf": [
     {
-     "id": "Tantangan: tambahan EBT RUPTL 42.569 MW perlu 4.256,9 MW per tahun, 7.2 kali laju 2015 sampai 2024 (592.6 MW per tahun). EST.",
-     "en": "Challenge: the RUPTL renewable addition of 42,569 MW needs 4,256.9 MW per year, 7.2 times the 2015 to 2024 pace (592.6 MW per year). EST."
+     "id": "Tantangan: tambahan EBT RUPTL 41.263 MW perlu 4.584,8 MW per tahun, 7,7 kali laju 2015 sampai 2024 (592,6 MW per tahun). EST.",
+     "en": "Challenge: the RUPTL renewable addition of 41,263 MW needs 4,584.8 MW per year, 7.7 times the 2015 to 2024 pace (592.6 MW per year). EST."
     },
     {
      "id": "Analisis METI (Hipotesis): pengembang butuh kepastian PPA dan jaringan; pemasok modul butuh pasar domestik karena ekspor ke AS terhambat; pemda perlu kapasitas mengelola aset; investor menilai risiko perubahan aturan (Spanyol, Vietnam).",
      "en": "METI analysis (Hypothesis): developers need PPA and grid certainty; module suppliers need a domestic market as US exports are blocked; local governments need asset management capacity; investors weigh regulatory-change risk (Spain, Vietnam)."
     },
     {
-     "id": "Analisis METI (Hipotesis): Pengembang: peluang di PLTS atap komersial-industri (kuota RUPTL 3.037 MW sampai 2034) dan lelang PLN; tantangan PPA, jaringan, dan TKDN. Pemasok modul: pasar ekspor ke AS terpukul bea masuk 86 sampai 143 persen sehingga pasar domestik jadi penentu.",
-     "en": "METI analysis (Hypothesis): Developers: opportunity in commercial-industrial rooftop solar (RUPTL quota of 3,037 MW to 2034) and PLN tenders; challenges are PPA, grid and TKDN. Module suppliers: the US export market is hit by 86 to 143 percent duties so the domestic market becomes decisive."
+     "id": "Analisis METI (Hipotesis): Pengembang: peluang di PLTS atap komersial-industri (kuota RUPTL 3.037 MW sampai 2034) dan lelang PLN; tantangan PPA, jaringan, dan TKDN. Pemasok modul: pasar ekspor ke AS terpukul bea antidumping 94,36 persen dan bea imbalan 73,2 sampai 173,7 persen sehingga pasar domestik jadi penentu.",
+     "en": "METI analysis (Hypothesis): Developers: opportunity in commercial-industrial rooftop solar (RUPTL quota of 3,037 MW to 2034) and PLN tenders; challenges are PPA, grid and TKDN. Module suppliers: the US export market is hit by 94.36 percent antidumping and 73.2 to 173.7 percent countervailing duties so the domestic market becomes decisive."
     },
     {
      "id": "Analisis METI (Hipotesis): Investor dan pendana: struktur kepemilikan bersama PLN Nusantara Renewables dengan mitra asing (Cirata, IKN) menjadi pola yang diterima pendana. Pemda: PLTS desa butuh lembaga pengelola dan anggaran O&M sebelum menerima hibah. Akademisi: model ramalan produksi, daur ulang modul, dan agrivoltaik.",
@@ -7035,8 +7009,8 @@
      "en": "Revision of Perpres 112/2022 (renewable prices)."
     },
     {
-     "id": "Perpres PLTS 100 GWp: KPK mencatat belum disahkan; pantau tata kelola (ETGF).",
-     "en": "PLTS 100 GWp presidential regulation: KPK notes it is not yet enacted; watch governance (ETGF)."
+     "id": "Perpres PLTS 100 GWp: rancangannya diteken Menteri ESDM (10 Des 2026) dan belum diteken Presiden; pantau tata kelola.",
+     "en": "PLTS 100 GWp presidential regulation: the draft was signed by the Energy Minister (10 Dec 2026) and not yet by the President; watch governance."
     },
     {
      "id": "Evaluasi tahunan kuota PLTS atap dan keputusan bea masuk AS atas panel Indonesia.",
@@ -7047,12 +7021,12 @@
      "en": "Deliberation of the EBET bill in the House."
     },
     {
-     "id": "Pantau juga: kuota PLTS atap tahunan tiap sistem PLN (evaluasi tahunan menurut Permen ESDM 2/2024); hasil lelang PLTS PLN; realisasi tahap awal 5,3 GWp program 100 GWp; tarif Q4 2026 PLN; dan putusan akhir bea masuk imbalan AS atas panel Indonesia.",
-     "en": "Also watch: yearly rooftop solar quotas of each PLN system (annual evaluation per Energy Ministry Reg. 2/2024); PLN solar tender results; delivery of the 5.3 GWp first phase of the 100 GWp programme; PLN Q4 2026 tariffs; and the final US countervailing duty ruling on Indonesian panels."
+     "id": "Pantau juga: kuota PLTS atap tahunan tiap sistem PLN (evaluasi tahunan menurut Permen ESDM 2/2024); hasil lelang PLTS PLN; realisasi tahap awal 5,3 GWp program 100 GWp; tarif Q4 2026 PLN; dan perintah bea masuk AS atas panel Indonesia (putusan akhir sudah terbit September 2026).",
+     "en": "Also watch: yearly rooftop solar quotas of each PLN system (annual evaluation per Energy Ministry Reg. 2/2024); PLN solar tender results; delivery of the 5.3 GWp first phase of the 100 GWp programme; PLN Q4 2026 tariffs; and the US duty order on Indonesian panels (final determinations issued September 2026)."
     },
     {
-     "id": "Jadwal RUPTL: 5 proyek surya (126 MW) ditargetkan COD 2026 dan 10 proyek (377 MW) pada 2027; selisih jadwal ke realisasi ialah indikator paling jujur kesehatan pasar.",
-     "en": "RUPTL schedule: 5 solar projects (126 MW) target COD in 2026 and 10 projects (377 MW) in 2027; the gap between schedule and delivery is the most honest indicator of market health."
+     "id": "Jadwal RUPTL: 6 proyek surya (137 MW) ditargetkan COD 2026 dan 9 proyek (378 MW) pada 2027; selisih jadwal ke realisasi ialah indikator paling jujur kesehatan pasar.",
+     "en": "RUPTL schedule: 6 solar projects (137 MW) target COD in 2026 and 9 projects (378 MW) in 2027; the gap between schedule and delivery is the most honest indicator of market health."
     },
     {
      "id": "Revisi Perpres 112/2022 (batas atas dan bawah tarif EBT) dan RUU EBET di Komisi XII DPR RI: keduanya menentukan apakah tarif surya tetap berbasis harga patokan tertinggi.",
@@ -7221,8 +7195,7 @@
       "kepastian_kebijakan": true
      },
      "sumber": [
-      "masdar",
-      "cirata"
+      "masdar"
      ],
      "koordinat": [
       -6.6954,
@@ -7781,7 +7754,6 @@
       "detik2016",
       "detikbpk",
       "gajah",
-      "towea",
       "karimun",
       "kpk",
       "iesrkop"
@@ -8101,8 +8073,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -8395,12 +8367,12 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek surya dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Atap rumah, Komersial dan industri, Utilitas. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek surya dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Atap rumah, Komersial dan industri, Utilitas. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a surya project from idea to commercial operation (COD), stage by stage, for these scales: Atap rumah, Komersial dan industri, Utilitas. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -8520,8 +8492,8 @@
       "en": "Irradiation data and roof feasibility"
      },
      "isi": {
-      "id": "Atap: cek struktur dan bayangan. Utilitas: data iradiasi (satelit, lalu stasiun pengukur) dan studi hasil energi. Global Solar Atlas menunjukkan selisih antarprovinsi relatif kecil (bab 4) sehingga lokasi lebih ditentukan jaringan dan lahan.",
-      "en": "Rooftop: check structure and shading. Utility: irradiation data (satellite, then ground station) and an energy-yield study. The Global Solar Atlas shows relatively small differences between provinces (chapter 4), so the site is decided more by grid and land."
+      "id": "Atap: cek struktur dan bayangan. Utilitas: data iradiasi (satelit, lalu stasiun pengukur) dan studi hasil energi. Global Solar Atlas menunjukkan selisih antarprovinsi relatif kecil (bab “Apa dan kenapa penting”) sehingga lokasi lebih ditentukan jaringan dan lahan.",
+      "en": "Rooftop: check structure and shading. Utility: irradiation data (satellite, then ground station) and an energy-yield study. The Global Solar Atlas shows relatively small differences between provinces (the chapter “What it is and why it matters”), so the site is decided more by grid and land."
      },
      "pihak": [
       {
@@ -9060,8 +9032,8 @@
        "bukti": "Hipotesis"
       },
       "utilitas": {
-       "min": 7.8,
-       "maks": 25.8,
+       "min": 9,
+       "maks": 29.7,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -9354,9 +9326,9 @@
      "bulan_bangun": null
     },
     "utilitas": {
-     "rendah": 7.8,
-     "tengah": 11.1,
-     "tinggi": 25.8,
+     "rendah": 9,
+     "tengah": 12.7,
+     "tinggi": 29.7,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "plts-utilitas-dunia",
@@ -9369,8 +9341,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -9451,8 +9423,8 @@
      "contoh": [
       {
        "nama": "PLTS Terapung Cirata",
-       "id": "pj_0335",
-       "u": "/p/pj_0335"
+       "id": "pj_0334",
+       "u": "/p/pj_0334"
       }
      ],
      "dunia": {
@@ -10066,107 +10038,107 @@
       "titik": [
        [
         "0",
-        -11100
+        -12700
        ],
        [
         "1",
-        -9633
+        -11247
        ],
        [
         "2",
-        -8174
+        -9803
        ],
        [
         "3",
-        -6723
+        -8366
        ],
        [
         "4",
-        -5279
+        -6937
        ],
        [
         "5",
-        -3844
+        -5515
        ],
        [
         "6",
-        -2416
+        -4102
        ],
        [
         "7",
-        -995
+        -2696
        ],
        [
         "8",
-        418
+        -1297
        ],
        [
         "9",
-        1823
+        94
        ],
        [
         "10",
-        3221
+        1477
        ],
        [
         "11",
-        4611
+        2853
        ],
        [
         "12",
-        5994
+        4222
        ],
        [
         "13",
-        7369
+        5583
        ],
        [
         "14",
-        8737
+        6936
        ],
        [
         "15",
-        10098
+        8283
        ],
        [
         "16",
-        11452
+        9622
        ],
        [
         "17",
-        12798
+        10954
        ],
        [
         "18",
-        14137
+        12278
        ],
        [
         "19",
-        15468
+        13596
        ],
        [
         "20",
-        16793
+        14906
        ],
        [
         "21",
-        18110
+        16209
        ],
        [
         "22",
-        19421
+        17505
        ],
        [
         "23",
-        20724
+        18794
        ],
        [
         "24",
-        22020
+        20076
        ],
        [
         "25",
-        23310
+        21351
        ]
       ]
      }
@@ -10174,8 +10146,8 @@
     "ringkas": [
      {
       "id": "ipp",
-      "irr": 12,
-      "payback": 7.7
+      "irr": 10,
+      "payback": 8.9
      }
     ],
     "label": {
@@ -10183,12 +10155,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala utilitas); umur proyek 25 tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale the utilitas scale; project life 25 years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI (skala utilitas); umur proyek 25 tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale the utilitas scale; project life 25 years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

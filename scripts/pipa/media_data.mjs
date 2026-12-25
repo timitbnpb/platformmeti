@@ -21,11 +21,14 @@ export function periksaVideo(v) {
   const baris = (v.baris || []).map((x) => ({ ...x, judul: rapikan(x.judul), ...(x.ringkas ? { ringkas: rapikan(x.ringkas) } : {}) })).filter((x) => /^[\w-]{11}$/.test(x.id) && x.kanal in v.kanal);
   return { ...v, jumlah: baris.length, baris: baris.sort((a, b) => b.terbit.localeCompare(a.terbit)) };
 }
+// Harga paket yang belum disetujui pemilik tetap di data/ (kurasi), tidak ikut ke berkas publik.
+export const periksaMitra = (m) => ({ ...m, acara: (m.acara || []).map(({ belum_disetujui, sumber_paket, ...a }) => (belum_disetujui ? { ...a, paket: [], tersedia: false } : a)) });
 const sebar = (o) => JSON.stringify(o);
 export function selftest() {
   const g = periksaGaleri({ baris: [{ id: 'a', file: '/x.webp', hak: 'Foto METI', tanggal: '2026-01-01' }, { id: 'b', file: '/y.webp', hak: 'Foto ANTARA; hak METI', tanggal: '2026-01-02' }, { id: 'c', file: '/z.webp', tanggal: '2026-01-03' }] });
   assert.deepEqual(g.baris.map((x) => x.id), ['a']);
   assert.equal(periksaVideo({ kanal: { meti: {} }, baris: [{ id: 'SF5mGWT_Lx0', kanal: 'meti', terbit: '2023-11-29' }, { id: 'pendek', kanal: 'meti', terbit: '2023-01-01' }] }).jumlah, 1);
+  assert.deepEqual(periksaMitra({ acara: [{ id: 'x', belum_disetujui: true, sumber_paket: 's', paket: [{ harga: 'Rp 1' }] }] }).acara, [{ id: 'x', paket: [], tersedia: false }]);
   assert.equal(rapikan('A \u2014 B \u00b7 C'), 'A, B, C');
   assert.ok(!/@gmail|\b08\d{8,}/.test(sebar({ ok: 1 })));
 }
@@ -36,6 +39,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       let d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', n + '.json'), 'utf8'));
       if (n === 'galeri') d = periksaGaleri(d, (f) => fs.existsSync(path.join(ROOT, 'public', f)));
       if (n === 'video_kanal') d = periksaVideo(d);
+      if (n === 'event_mitra') d = periksaMitra(d);
       fs.writeFileSync(path.join(ROOT, 'public/data', n + '.json'), JSON.stringify(d));
       console.log(n, d.jumlah ?? '');
     }

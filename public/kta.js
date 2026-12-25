@@ -58,7 +58,7 @@ function klaim() {
       <p class="kta-klaim-pdp">${ikon("kunci", 18)}<span>${esc(t("kta.klaim.privasi"))}</span></p></div>
     <div class="kta-klaim-kanan"><div id="kPesan" aria-live="polite"></div>
     <ol class="kta-langkah">
-    ${lg(1, "cari", "kta.l1", `<div class="jm-medan"><label class="sr" for="kCari">${esc(t("kta.klaim.cari"))}</label><div class="kta-cari">${ikon("cari", 18)}<input class="jm-isian" id="kCari" type="search" autocomplete="off" maxlength="60" placeholder="${esc(t("kta.klaim.cari_ph"))}" aria-describedby="kBantu"></div><span class="jm-bantu" id="kBantu">${esc(t("kta.klaim.min"))}</span></div><ul class="kta-hasil" id="kHasil"></ul>`)}
+    ${lg(1, "cari", "kta.l1", `<div class="jm-medan"><label class="sr" for="kCari">${esc(t("kta.klaim.cari"))}</label><div class="kta-cari">${ikon("cari", 18)}<input class="jm-isian" id="kCari" type="search" autocomplete="off" maxlength="60" placeholder="${esc(t("kta.klaim.cari_ph"))}" aria-describedby="kBantu"></div><span class="jm-bantu" id="kBantu">${esc(t("kta.klaim.min"))}</span></div><ul class="kta-hasil" id="kHasil"></ul><p class="jm-bantu">${esc(t("kta.klaim.belum_anggota"))} <a href="/daftar">${esc(t("kta.klaim.daftar"))}</a></p>`)}
     ${lg(2, "unduh", "kta.l2", unggahHtml({ id: "kBukti", terima: "image/*,application/pdf", maks: MAKS_BUKTI, bantu: t("kta.klaim.bukti_bantu"), ikon: "unduh" }))}
     ${lg(3, "centang", "kta.l3", `<p class="kta-tinjau" id="kTinjau"></p><button type="submit" class="jm-tbl kta-kirim" id="kKirim" disabled aria-describedby="kAlasan">${ikon("centang", 18)}<span>${esc(t("kta.klaim.kirim"))}</span></button><p class="kta-alasan" id="kAlasan">${ikon("info", 16)}<span>${esc(t("kta.klaim.alasan"))}</span></p>`)}
     </ol></div>
@@ -76,7 +76,7 @@ function klaim() {
   const cari = debounce(async () => {
     const q = $("kCari").value.trim();
     if (ctl) ctl.abort();
-    if (q.length < 3) { $("kHasil").replaceChildren(); $("kBantu").textContent = t("kta.klaim.min"); return; }
+    if (q.length < 4) { $("kHasil").replaceChildren(); $("kBantu").textContent = t("kta.klaim.min"); return; }
     ctl = new AbortController();
     try {
       const d = await api("/api/kta/anggota?cari=" + encodeURIComponent(q), { signal: ctl.signal });
@@ -121,7 +121,7 @@ async function kepala() {
     await pastikanFont();
     const c = $("cContoh");
     if (!c) return;
-    const [logo, qr] = await Promise.all([muatGambar("/img/logo-meti-tanda.png"), bikinQr("https://meti.or.id/kta/v/contoh").catch(() => null)]);
+    const [logo, qr] = await Promise.all([muatGambar("/img/logo-meti-tanda.png"), bikinQr(location.origin + "/kta/v/contoh").catch(() => null)]);
     if (!$("cContoh")) return;
     gambarDepan(c.getContext("2d"), { nama: t("kta.contoh.nama"), nomor: "MET-2026-\u2022\u2022\u2022\u2022", jenis: "individu", instansi: "", berlaku: new Date().getFullYear() + 1 + "-12-31", status: "aktif", qr, foto: null, logo });
   });

@@ -56,10 +56,10 @@ if (process.argv[1] === new URL(import.meta.url).pathname) (async () => {
     sumber: { bauran: { sumber: 'Our World in Data energy-data (Ember Yearly Electricity Data)', url: URL_OWID, lisensi: 'CC BY 4.0' }, regional: REGIONAL },
     jumlah: baris.length, baris,
     meta: {
-      catatan: 'Pelengkap asean.json (kunci iso3 sama). bauran_listrik_persen = persen pembangkitan listrik per sumber, nilai terbaru yang tersedia (tahun ikut tiap nilai); ebt_lain_termasuk_panas_bumi tak dapat dipisah dari OWID.',
+      catatan: 'Pelengkap tabel ASEAN. Bauran listrik = persen pembangkitan listrik per sumber, nilai terbaru yang tersedia (tahun ikut tiap nilai); data OWID tidak memisahkan panas bumi dari energi terbarukan lainnya.',
       celah: [
-        'kebijakan_kunci, tarif_feed_in_atau_lelang, target_ebt_nasional per negara = null: AEO9 tidak memuat tabel target/tarif per negara; sumber tiap negara (kementerian energi, regulator) belum dipanen. Jangan diisi tanpa dokumen.',
-        'Ember files host melarang robots (Disallow /); data Ember diambil lewat OWID energy-data (CC BY 4.0). IRENA kapasitas sudah ada di asean.json (kapasitas_ebt_mw).',
+        'Kebijakan kunci, tarif feed-in atau lelang, dan target energi terbarukan per negara belum tersedia: AEO9 tidak memuat tabel target/tarif per negara; sumber resminya adalah kementerian energi dan regulator tiap negara.',
+        'Data Ember diambil lewat OWID energy-data (CC BY 4.0). Kapasitas energi terbarukan memakai data IRENA.',
         'Target regional APAEC dari teks AEO9 (halaman publik ACE), bukan dokumen APAEC asli.',
       ],
     },

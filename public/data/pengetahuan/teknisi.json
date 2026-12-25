@@ -175,9 +175,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyiratkan ekspor dilarang. Aturannya: kelebihan ekspor tidak diperhitungkan (Pasal 13).",
-        "en": "The material implies export is banned. The rule says surplus is not counted (Article 13).",
-        "zh": "原文暗示禁止出口；法规实际是余电不予结算（第13条）。"
+        "id": "Informasi yang beredar menyiratkan ekspor dilarang. Aturannya: kelebihan ekspor tidak diperhitungkan (Pasal 13).",
+        "en": "Circulating information implies export is banned. The rule says surplus is not counted (Article 13).",
+        "zh": "流传说法暗示禁止出口；法规实际是余电不予结算（第13条）。"
       },
       "sumber": [
         {
@@ -261,9 +261,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Daftar bahan bukan daftar minimum resmi; daftar resmi adalah fungsi proteksi inverter dan rujukan PUIL.",
-        "en": "The material's list is not the official minimum; the official one covers inverter functions plus PUIL.",
-        "zh": "原文清单并非官方最低要求；官方要求是逆变器保护功能并引用 PUIL。"
+        "id": "Daftar yang beredar bukan daftar minimum resmi; daftar resmi adalah fungsi proteksi inverter dan rujukan PUIL.",
+        "en": "The circulating list is not the official minimum; the official one covers inverter functions plus PUIL.",
+        "zh": "流传说法清单并非官方最低要求；官方要求是逆变器保护功能并引用 PUIL。"
       },
       "sumber": [
         {
@@ -490,9 +490,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut pembaruan 2026; dasarnya sudah ada di Pasal 19 dan 27 aturan 2024.",
-        "en": "The material cites a 2026 update; the basis is already in Articles 19 and 27 of the 2024 rule.",
-        "zh": "原文称 2026 年更新；依据实为 2024 年法规第19、27条。"
+        "id": "Informasi yang beredar menyebut pembaruan 2026; dasarnya sudah ada di Pasal 19 dan 27 aturan 2024.",
+        "en": "Circulating information cites a 2026 update; the basis is already in Articles 19 and 27 of the 2024 rule.",
+        "zh": "流传说法称 2026 年更新；依据实为 2024 年法规第19、27条。"
       },
       "sumber": [
         {
@@ -1030,9 +1030,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menetapkan sekitar dua bulan sekali dan tanpa deterjen; frekuensi tetap tidak didukung sumber dan deterjen lembut diperbolehkan. Anjuran tidak menyiram kaca panas adalah saran umum, belum terbaca di kedua pedoman.",
-        "en": "The material fixes about every two months and no detergent; no source supports a fixed interval, and mild detergent is allowed. The advice against cold water on hot glass is general; it was not found in either guide.",
-        "zh": "原文称约两月一次且不用清洁剂；固定周期无来源支持，温和清洁剂是允许的。避免冷水浇热玻璃为一般建议，两份指南中未读到。"
+        "id": "Informasi yang beredar menetapkan sekitar dua bulan sekali dan tanpa deterjen; frekuensi tetap tidak didukung sumber dan deterjen lembut diperbolehkan. Anjuran tidak menyiram kaca panas adalah saran umum, belum terbaca di kedua pedoman.",
+        "en": "Circulating information fixes about every two months and no detergent; no source supports a fixed interval, and mild detergent is allowed. The advice against cold water on hot glass is general; it was not found in either guide.",
+        "zh": "流传说法称约两月一次且不用清洁剂；固定周期无来源支持，温和清洁剂是允许的。避免冷水浇热玻璃为一般建议，两份指南中未读到。"
       },
       "sumber": [
         {

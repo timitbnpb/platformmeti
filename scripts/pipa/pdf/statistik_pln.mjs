@@ -16,7 +16,7 @@ export default {
   id: 'statistik-ketenagalistrikan-2024', judul: 'Statistik Ketenagalistrikan Tahun 2024', penerbit: 'Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM', tanggal_dokumen: '2025-09-15', versi: 'edisi 2024 (data 2024)',
   sumber_url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf',
   unduh_url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf',
-  berkas: 'statistik-ketenagalistrikan-2024.pdf', catatan: 'Tanggal dokumen dari metadata PDF. Statistik PLN (web.pln.co.id) tidak terjangkau dari lingkungan panen (DNS); buku ESDM ini memuat angka kelistrikan nasional termasuk PLN.',
+  berkas: 'statistik-ketenagalistrikan-2024.pdf', catatan: 'Tanggal dokumen dari metadata PDF. Statistik PLN (web.pln.co.id) tidak dapat diakses saat data diambil; buku ESDM ini memuat angka kelistrikan nasional termasuk PLN.',
   ekstrak(halaman) {
     const a = halamanTabel(halaman, 22), b = halamanTabel(halaman, 35);
     const tabel = [];

@@ -41,6 +41,11 @@
     "gwh": 397606,
     "penduduk": 281603900,
     "kwh_per_kapita": 1411
+   },
+   {
+    "tahun": 2025,
+    "kwh_per_kapita": 1584,
+    "sumber_id": "esdm-kapita-2025"
    }
   ],
   "rd_pln": {
@@ -127,12 +132,28 @@
    "tingkat_bukti": "media",
    "tanggal_ambil": "2026-11-08"
   },
-  "desa-5758": {
-   "judul": "5.758 desa di RI belum teraliri listrik, ESDM target tersambung 2029",
-   "penerbit": "Bisnis.com",
-   "terbit": "2025-09-02",
-   "url": "https://ekonomi.bisnis.com/read/20250902/44/1908047/5758-desa-di-ri-belum-teraliri-listrik-esdm-target-tersambung-2029",
+  "esdm-kapita-2025": {
+   "judul": "Kapasitas pembangkit naik 7 GW, akses listrik masyarakat meningkat",
+   "penerbit": "Kementerian ESDM",
+   "terbit": "2026-01-09",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/kapasitas-pembangkit-naik-7-gw-akses-listrik-masyarakat-meningkat",
+   "tingkat_bukti": "resmi",
+   "tanggal_ambil": "2026-11-08"
+  },
+  "spklu-kontan-2026": {
+   "judul": "Kendaraan listrik melonjak, pembangunan SPKLU baru capai 61,1% dari target",
+   "penerbit": "Kontan",
+   "terbit": "2026-12-16",
+   "url": "https://industri.kontan.co.id/news/kendaraan-listrik-melonjak-pembangunan-spklu-baru-capai-611-dari-target",
    "tingkat_bukti": "media",
+   "tanggal_ambil": "2026-11-08"
+  },
+  "desa-5758": {
+   "judul": "Peningkatan akses listrik desa jadi prioritas pemerintah, menjangkau 1,2 juta rumah tangga",
+   "penerbit": "Kementerian ESDM",
+   "terbit": "2025-09-02",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+   "tingkat_bukti": "resmi",
    "tanggal_ambil": "2026-11-08"
   },
   "spklu-databoks-2025": {
@@ -1689,6 +1710,15 @@
      "en": "Directorate General of EBTKE"
     },
     "sumber_id": "spklu-2026"
+   },
+   {
+    "periode": "2026-11",
+    "jumlah": 5887,
+    "ket": {
+     "id": "Ditjen Gatrik; ada juga laporan 5.677 unit",
+     "en": "Directorate General of Electricity; 5,677 units were also reported"
+    },
+    "sumber_id": "spklu-kontan-2026"
    }
   ],
   "pulau": {

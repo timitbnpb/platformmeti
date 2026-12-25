@@ -72,7 +72,7 @@ async function muatAntrean() {
 
 /* ---------- rangka ---------- */
 function rangka() {
-  akar.innerHTML = `<div class="jm-tab" role="tablist" aria-label="${esc(t("ot.tab.label"))}">${TAB.map(([k, kt, ik]) => `<button type="button" role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${k === S.tab}" tabindex="${k === S.tab ? 0 : -1}">${ikon(ik, 18)}<span>${esc(t(kt))}</span>${k === "tunggu" ? `<span class="ot-lencana" id="otAntrean"${S.antrean ? "" : " hidden"}>${angka(S.antrean)}</span>` : ""}</button>`).join("")}</div>
+  akar.innerHTML = `<div class="jm-tab jm-tab-tegak" role="tablist" aria-label="${esc(t("ot.tab.label"))}">${TAB.map(([k, kt, ik]) => `<button type="button" role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${k === S.tab}" tabindex="${k === S.tab ? 0 : -1}">${ikon(ik, 18)}<span>${esc(t(kt))}</span>${k === "tunggu" ? `<span class="ot-lencana" id="otAntrean"${S.antrean ? "" : " hidden"}>${angka(S.antrean)}</span>` : ""}</button>`).join("")}</div>
     <section class="ot-kolom" id="otPanel" role="tabpanel" aria-labelledby="tab-${S.tab}"></section><div id="otStatus" aria-live="polite"></div>`;
 }
 const kabar = (jenis, teks) => { const e = akar.querySelector("#otStatus"); if (e) e.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
@@ -261,7 +261,8 @@ akar.addEventListener("keydown", (e) => {
   if (e.key === "Enter" && e.target.matches?.("tr[data-k]")) e.target.click();
   const tabs = [...akar.querySelectorAll("[role=tab]")];
   const i = tabs.indexOf(document.activeElement);
-  if (i >= 0 && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { const n = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length]; n.focus(); n.click(); }
+  const maju = e.key === "ArrowRight" || e.key === "ArrowDown";
+  if (i >= 0 && (maju || e.key === "ArrowLeft" || e.key === "ArrowUp")) { e.preventDefault(); const n = tabs[(i + (maju ? 1 : tabs.length - 1)) % tabs.length]; n.focus(); n.click(); }
 });
 
 buka(TAB.some((x) => x[0] === location.hash.slice(1)) ? location.hash.slice(1) : TAB.find((x) => x[0] === "tunggu") ? "tunggu" : TAB[0][0]);

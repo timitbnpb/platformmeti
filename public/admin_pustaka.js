@@ -21,7 +21,7 @@ export function panelPustaka(panel) {
 
   async function judulDok() {
     if (S.judul.size) return;
-    for (const nama of ["pustaka", "pustaka_ulasan"]) {
+    for (const nama of ["pustaka", "pustaka_ulasan", "pustaka_laporan"]) {
       try { const d = await data(nama); for (const x of d.baris || d.dokumen || []) S.judul.set(x.id, x.judul); } catch (e) { /* tanpa judul: tampil id */ }
     }
   }

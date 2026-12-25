@@ -1,0 +1,878 @@
+{
+ "air_energi.json": {
+  "id": "Proyek pembangkit tenaga air",
+  "en": "Hydropower projects"
+ },
+ "akademi.json": {
+  "id": "Materi akademi METI",
+  "en": "METI academy material"
+ },
+ "akses_energi.json": {
+  "id": "Akses listrik dan energi bersih",
+  "en": "Access to electricity and clean energy"
+ },
+ "alat_asumsi.json": {
+  "id": "Asumsi alat hitung",
+  "en": "Calculator assumptions"
+ },
+ "amdal.json": {
+  "id": "Dokumen lingkungan proyek",
+  "en": "Project environmental documents"
+ },
+ "analisis_dampak.json": {
+  "id": "Perkiraan dampak proyek",
+  "en": "Estimated project impact"
+ },
+ "analisis_finansial.json": {
+  "id": "Kelayakan keuangan proyek",
+  "en": "Project financial viability"
+ },
+ "analisis_macet.json": {
+  "id": "Proyek yang tertunda",
+  "en": "Delayed projects"
+ },
+ "analisis_proyeksi.json": {
+  "id": "Proyeksi kapasitas",
+  "en": "Capacity projections"
+ },
+ "analisis_siap.json": {
+  "id": "Kesiapan provinsi",
+  "en": "Provincial readiness"
+ },
+ "angin.json": {
+  "id": "Tenaga angin",
+  "en": "Wind power"
+ },
+ "angka.json": {
+  "id": "Angka pokok energi",
+  "en": "Core energy figures"
+ },
+ "angka_kunci.json": {
+  "id": "Angka utama nasional",
+  "en": "National headline figures"
+ },
+ "asean.json": {
+  "id": "Kapasitas terbarukan negara ASEAN",
+  "en": "Renewable capacity in ASEAN countries"
+ },
+ "asean_energi.json": {
+  "id": "Indikator energi ASEAN",
+  "en": "ASEAN energy indicators"
+ },
+ "aset_riset.json": {
+  "id": "Laboratorium dan aset riset",
+  "en": "Laboratories and research assets"
+ },
+ "banding_provinsi.json": {
+  "id": "Pembanding provinsi",
+  "en": "Province comparison"
+ },
+ "baterai_ev.json": {
+  "id": "Baterai dan kendaraan listrik",
+  "en": "Batteries and electric vehicles"
+ },
+ "berita.json": {
+  "id": "Berita energi terbarukan",
+  "en": "Renewable energy news"
+ },
+ "biaya_bangun.json": {
+  "id": "Biaya bangun pembangkit",
+  "en": "Power plant construction cost"
+ },
+ "biaya_listrik.json": {
+  "id": "Biaya produksi listrik",
+  "en": "Cost of generating electricity"
+ },
+ "captive_power.json": {
+  "id": "Pembangkit untuk kawasan industri",
+  "en": "Captive power plants"
+ },
+ "dagang_komponen.json": {
+  "id": "Perdagangan komponen energi",
+  "en": "Trade in energy components"
+ },
+ "dataset_riset.json": {
+  "id": "Himpunan data riset",
+  "en": "Research datasets"
+ },
+ "dedieselisasi.json": {
+  "id": "Penggantian PLTD dengan energi terbarukan",
+  "en": "Replacing diesel plants with renewables"
+ },
+ "desa_akses.json": {
+  "id": "Akses listrik desa",
+  "en": "Village electricity access"
+ },
+ "desa_energi.json": {
+  "id": "Energi di desa per provinsi",
+  "en": "Village energy by province"
+ },
+ "desa_energi_mandiri.json": {
+  "id": "Desa Energi Berdikari dan sejenisnya",
+  "en": "Energy self-reliant villages"
+ },
+ "desa_listrik.json": {
+  "id": "Desa berlistrik per provinsi",
+  "en": "Electrified villages by province"
+ },
+ "dokumen_data.json": {
+  "id": "Dokumen sumber data",
+  "en": "Source data documents"
+ },
+ "dpr_energi.json": {
+  "id": "Rapat DPR bidang energi",
+  "en": "Parliament sessions on energy"
+ },
+ "ember_bulanan.json": {
+  "id": "Produksi listrik bulanan",
+  "en": "Monthly electricity generation"
+ },
+ "emisi_provinsi.json": {
+  "id": "Emisi pembangkit per provinsi",
+  "en": "Power plant emissions by province"
+ },
+ "energi_baru.json": {
+  "id": "Energi baru",
+  "en": "New energy"
+ },
+ "gas.json": {
+  "id": "Gas bumi",
+  "en": "Natural gas"
+ },
+ "gem_pembangkit.json": {
+  "id": "Pembangkit menurut Global Energy Monitor",
+  "en": "Power plants from Global Energy Monitor"
+ },
+ "gppd.json": {
+  "id": "Pembangkit menurut World Resources Institute",
+  "en": "Power plants from the World Resources Institute"
+ },
+ "harga_komponen.json": {
+  "id": "Harga komponen energi",
+  "en": "Energy component prices"
+ },
+ "hibah_riset.json": {
+  "id": "Hibah riset",
+  "en": "Research grants"
+ },
+ "hidro.json": {
+  "id": "Tenaga air",
+  "en": "Hydropower"
+ },
+ "hilirisasi.json": {
+  "id": "Hilirisasi mineral energi",
+  "en": "Energy minerals processing"
+ },
+ "indeks.json": {
+  "id": "Indeks provinsi dan proyek",
+  "en": "Province and project index"
+ },
+ "inovasi.json": {
+  "id": "Inovasi energi",
+  "en": "Energy innovations"
+ },
+ "insentif.json": {
+  "id": "Insentif energi terbarukan",
+  "en": "Renewable energy incentives"
+ },
+ "insentif_fiskal.json": {
+  "id": "Insentif pajak dan bea",
+  "en": "Tax and duty incentives"
+ },
+ "integritas_karbon.json": {
+  "id": "Integritas kredit karbon",
+  "en": "Carbon credit integrity"
+ },
+ "investasi.json": {
+  "id": "Investasi energi",
+  "en": "Energy investment"
+ },
+ "istilah.json": {
+  "id": "Istilah energi",
+  "en": "Energy glossary"
+ },
+ "isu.json": {
+  "id": "Isu energi nasional dan daerah",
+  "en": "National and regional energy issues"
+ },
+ "izin_kontrak.json": {
+  "id": "Izin dan kontrak proyek",
+  "en": "Project permits and contracts"
+ },
+ "jaringan_modul.json": {
+  "id": "Jaringan listrik",
+  "en": "Power grid"
+ },
+ "jetp_cipp.json": {
+  "id": "Proyek dalam rencana investasi JETP",
+  "en": "Projects in the JETP investment plan"
+ },
+ "kalender.json": {
+  "id": "Kalender acara energi",
+  "en": "Energy events calendar"
+ },
+ "kalender_rilis.json": {
+  "id": "Jadwal terbit data resmi",
+  "en": "Official data release schedule"
+ },
+ "kapasitas_tren.json": {
+  "id": "Kapasitas terpasang per tahun",
+  "en": "Installed capacity by year"
+ },
+ "karbon.json": {
+  "id": "Pasar karbon Indonesia",
+  "en": "Indonesia's carbon market"
+ },
+ "karbon_pasar.json": {
+  "id": "Perdagangan IDXCarbon",
+  "en": "IDXCarbon trading"
+ },
+ "karbon_proyek.json": {
+  "id": "Proyek penghasil kredit karbon",
+  "en": "Carbon credit projects"
+ },
+ "karbon_registri.json": {
+  "id": "Kredit karbon di registri",
+  "en": "Carbon credits in registries"
+ },
+ "kawasan.json": {
+  "id": "Kawasan ekonomi dan industri",
+  "en": "Economic and industrial zones"
+ },
+ "kawasan_industri.json": {
+  "id": "Listrik di kawasan industri",
+  "en": "Power in industrial zones"
+ },
+ "keandalan.json": {
+  "id": "Keandalan pasokan listrik",
+  "en": "Power supply reliability"
+ },
+ "keberlanjutan.json": {
+  "id": "Laporan keberlanjutan perusahaan",
+  "en": "Corporate sustainability reports"
+ },
+ "kebijakan_info.json": {
+  "id": "Kebijakan energi",
+  "en": "Energy policy"
+ },
+ "kebijakan_proses.json": {
+  "id": "Proses rancangan kebijakan",
+  "en": "Draft policy pipeline"
+ },
+ "kebutuhan.json": {
+  "id": "Informasi menurut kebutuhan",
+  "en": "Information by need"
+ },
+ "kelistrikan.json": {
+  "id": "Kelistrikan nasional",
+  "en": "National electricity"
+ },
+ "keuangan.json": {
+  "id": "Tarif patokan listrik terbarukan",
+  "en": "Renewable power benchmark tariffs"
+ },
+ "keuangan_hijau.json": {
+  "id": "Keuangan hijau",
+  "en": "Green finance"
+ },
+ "kewenangan.json": {
+  "id": "Kewenangan pusat dan daerah",
+  "en": "Central and regional authority"
+ },
+ "kinerja_pembangkit.json": {
+  "id": "Kinerja pembangkit",
+  "en": "Power plant performance"
+ },
+ "klaim_lahan.json": {
+  "id": "Konflik lahan proyek energi",
+  "en": "Land disputes at energy projects"
+ },
+ "komitmen_iklim.json": {
+  "id": "Komitmen iklim",
+  "en": "Climate commitments"
+ },
+ "konsultasi.json": {
+  "id": "Konsultasi publik aturan energi",
+  "en": "Public consultations on energy rules"
+ },
+ "lelang.json": {
+  "id": "Lelang dan pengadaan",
+  "en": "Auctions and procurement"
+ },
+ "lembar_fakta.json": {
+  "id": "Lembar fakta",
+  "en": "Fact sheets"
+ },
+ "lokasi_hijau.json": {
+  "id": "Lokasi cocok untuk energi terbarukan",
+  "en": "Suitable sites for renewables"
+ },
+ "nuklir.json": {
+  "id": "Tenaga nuklir",
+  "en": "Nuclear power"
+ },
+ "obligasi_hijau.json": {
+  "id": "Obligasi dan sukuk hijau",
+  "en": "Green bonds and sukuk"
+ },
+ "panas_bumi.json": {
+  "id": "Panas bumi",
+  "en": "Geothermal"
+ },
+ "panduan.json": {
+  "id": "Panduan praktis",
+  "en": "Practical guides"
+ },
+ "pasar.json": {
+  "id": "Pasar energi terbarukan",
+  "en": "Renewable energy market"
+ },
+ "pasar_hijau.json": {
+  "id": "Sertifikat dan pasar listrik hijau",
+  "en": "Green power certificates and market"
+ },
+ "pasar_listrik.json": {
+  "id": "Pasar tenaga listrik",
+  "en": "Electricity market"
+ },
+ "paten.json": {
+  "id": "Paten energi terbarukan",
+  "en": "Renewable energy patents"
+ },
+ "peluang.json": {
+  "id": "Peluang proyek",
+  "en": "Project opportunities"
+ },
+ "pembangkit_osm.json": {
+  "id": "Pembangkit di OpenStreetMap",
+  "en": "Power plants in OpenStreetMap"
+ },
+ "pendana_profil.json": {
+  "id": "Profil lembaga pendana",
+  "en": "Funder profiles"
+ },
+ "pendanaan.json": {
+  "id": "Pendanaan energi terbarukan",
+  "en": "Renewable energy funding"
+ },
+ "pendanaan_internasional.json": {
+  "id": "Pendanaan internasional",
+  "en": "International funding"
+ },
+ "perizinan_provinsi.json": {
+  "id": "Perizinan per provinsi",
+  "en": "Permitting by province"
+ },
+ "plts_atap.json": {
+  "id": "PLTS atap",
+  "en": "Rooftop solar"
+ },
+ "pltu.json": {
+  "id": "Pembangkit batu bara",
+  "en": "Coal power plants"
+ },
+ "podcast.json": {
+  "id": "Podcast energi",
+  "en": "Energy podcasts"
+ },
+ "potensi_atlas.json": {
+  "id": "Potensi energi per lokasi",
+  "en": "Energy potential by location"
+ },
+ "produk_meti.json": {
+  "id": "Terbitan dan layanan METI",
+  "en": "METI publications and services"
+ },
+ "program.json": {
+  "id": "Program pemerintah",
+  "en": "Government programmes"
+ },
+ "program_analisis.json": {
+  "id": "Capaian program pemerintah",
+  "en": "Progress of government programmes"
+ },
+ "proyek.json": {
+  "id": "Proyek energi terbarukan",
+  "en": "Renewable energy projects"
+ },
+ "proyek_besar.json": {
+  "id": "Proyek terbesar",
+  "en": "Largest projects"
+ },
+ "proyek_macet.json": {
+  "id": "Proyek macet dan sebabnya",
+  "en": "Stalled projects and their causes"
+ },
+ "proyek_peristiwa.json": {
+  "id": "Peristiwa penting proyek",
+  "en": "Project milestones"
+ },
+ "proyek_terpadu.json": {
+  "id": "Daftar proyek gabungan",
+  "en": "Combined project list"
+ },
+ "psel.json": {
+  "id": "Pengolahan sampah menjadi listrik per kota",
+  "en": "Waste-to-electricity by city"
+ },
+ "psn.json": {
+  "id": "Proyek Strategis Nasional bidang energi",
+  "en": "National Strategic Projects in energy"
+ },
+ "pustaka.json": {
+  "id": "Pustaka dokumen",
+  "en": "Document library"
+ },
+ "pustaka_laporan.json": {
+  "id": "Laporan lembaga",
+  "en": "Institutional reports"
+ },
+ "pustaka_ulasan.json": {
+  "id": "Ulasan dokumen",
+  "en": "Document reviews"
+ },
+ "radar_kabupaten.json": {
+  "id": "Potensi per kabupaten dan kota",
+  "en": "Potential by regency and city"
+ },
+ "rantai_pasok.json": {
+  "id": "Rantai pasok",
+  "en": "Supply chain"
+ },
+ "rantai_plts.json": {
+  "id": "Pabrik modul dan komponen surya",
+  "en": "Solar module and component makers"
+ },
+ "regulasi.json": {
+  "id": "Peraturan energi",
+  "en": "Energy regulations"
+ },
+ "rekonsiliasi.json": {
+  "id": "Angka dari berbagai sumber",
+  "en": "Figures compared across sources"
+ },
+ "ringkasan_eksekutif.json": {
+  "id": "Ringkasan eksekutif",
+  "en": "Executive summary"
+ },
+ "riset.json": {
+  "id": "Publikasi riset",
+  "en": "Research publications"
+ },
+ "riset_ebt.json": {
+  "id": "Publikasi riset energi terbarukan",
+  "en": "Renewable energy research papers"
+ },
+ "risiko_proyek.json": {
+  "id": "Risiko proyek",
+  "en": "Project risk"
+ },
+ "riwayat_angka.json": {
+  "id": "Riwayat angka",
+  "en": "History of figures"
+ },
+ "roadmap.json": {
+  "id": "Peta jalan energi terbarukan",
+  "en": "Renewable energy roadmap"
+ },
+ "rued.json": {
+  "id": "Rencana Umum Energi Daerah",
+  "en": "Regional energy plans"
+ },
+ "rued_capaian.json": {
+  "id": "Capaian rencana energi daerah",
+  "en": "Progress of regional energy plans"
+ },
+ "ruptl.json": {
+  "id": "Proyek dalam RUPTL PLN 2025 sampai 2034",
+  "en": "Projects in PLN's 2025 to 2034 supply plan"
+ },
+ "ruptl_pengembang.json": {
+  "id": "Pengembang proyek RUPTL",
+  "en": "Developers of supply plan projects"
+ },
+ "sampah_energi.json": {
+  "id": "Sampah menjadi energi",
+  "en": "Waste to energy"
+ },
+ "sejarah.json": {
+  "id": "Sejarah energi terbarukan",
+  "en": "History of renewable energy"
+ },
+ "sistem_pln.json": {
+  "id": "Sistem kelistrikan PLN",
+  "en": "PLN power systems"
+ },
+ "statistik_pln.json": {
+  "id": "Statistik PLN",
+  "en": "PLN statistics"
+ },
+ "surya_modul.json": {
+  "id": "Tenaga surya",
+  "en": "Solar power"
+ },
+ "taksonomi_ojk.json": {
+  "id": "Taksonomi keuangan berkelanjutan OJK",
+  "en": "OJK sustainable finance taxonomy"
+ },
+ "target.json": {
+  "id": "Target energi terbarukan",
+  "en": "Renewable energy targets"
+ },
+ "target_realisasi.json": {
+  "id": "Target dan realisasi",
+  "en": "Targets and progress"
+ },
+ "tarif_harga.json": {
+  "id": "Tarif dan harga listrik",
+  "en": "Electricity tariffs and prices"
+ },
+ "tender.json": {
+  "id": "Tender energi",
+  "en": "Energy tenders"
+ },
+ "tkdn.json": {
+  "id": "Tingkat komponen dalam negeri",
+  "en": "Domestic content levels"
+ },
+ "topik_riset.json": {
+  "id": "Topik riset",
+  "en": "Research topics"
+ },
+ "transaksi.json": {
+  "id": "Transaksi dan pembiayaan",
+  "en": "Deals and financing"
+ },
+ "transisi.json": {
+  "id": "Transisi energi",
+  "en": "Energy transition"
+ },
+ "transisi_pltu.json": {
+  "id": "Pensiun dini PLTU",
+  "en": "Early coal retirement"
+ },
+ "wilayah.json": {
+  "id": "Profil energi provinsi",
+  "en": "Provincial energy profiles"
+ },
+ "video.json": {
+  "id": "Video energi",
+  "en": "Energy videos"
+ },
+ "hidrogen.json": {
+  "id": "Hidrogen",
+  "en": "Hydrogen"
+ },
+ "bioenergi.json": {
+  "id": "Bioenergi",
+  "en": "Bioenergy"
+ },
+ "apa_baru_data.json": {
+  "id": "Data yang baru berubah",
+  "en": "Recently changed data"
+ },
+ "figur_laporan_asean.json": {
+  "id": "Angka laporan ASEAN",
+  "en": "Figures from ASEAN reports"
+ },
+ "figur_laporan_bcg.json": {
+  "id": "Angka laporan BCG",
+  "en": "Figures from BCG reports"
+ },
+ "figur_laporan_dunia.json": {
+  "id": "Angka laporan dunia",
+  "en": "Figures from global reports"
+ },
+ "figur_laporan_mckinsey.json": {
+  "id": "Angka laporan McKinsey",
+  "en": "Figures from McKinsey reports"
+ },
+ "figur_laporan_pwc_buku.json": {
+  "id": "Angka panduan PwC",
+  "en": "Figures from PwC guides"
+ },
+ "figur_laporan_pwc_survei.json": {
+  "id": "Angka survei PwC",
+  "en": "Figures from PwC surveys"
+ },
+ "figur_laporan_lembaga_asean.json": {
+  "id": "Angka laporan lembaga ASEAN",
+  "en": "Figures from ASEAN institutions"
+ },
+ "figur_laporan_lembaga_bankdunia.json": {
+  "id": "Angka laporan Bank Dunia",
+  "en": "Figures from World Bank reports"
+ },
+ "figur_laporan_lembaga_id.json": {
+  "id": "Angka laporan lembaga Indonesia",
+  "en": "Figures from Indonesian institutions"
+ },
+ "figur_laporan_lembaga_iea.json": {
+  "id": "Angka laporan IEA",
+  "en": "Figures from IEA reports"
+ },
+ "figur_laporan_lembaga_iesr.json": {
+  "id": "Angka laporan IESR",
+  "en": "Figures from IESR reports"
+ },
+ "figur_laporan_lembaga_irena.json": {
+  "id": "Angka laporan IRENA",
+  "en": "Figures from IRENA reports"
+ },
+ "figur_laporan_lembaga_pemerintah.json": {
+  "id": "Angka laporan pemerintah",
+  "en": "Figures from government reports"
+ },
+ "figur_laporan_lembaga_riset.json": {
+  "id": "Angka laporan lembaga riset",
+  "en": "Figures from research institutions"
+ },
+ "global/bahan_baku.json": {
+  "id": "Bahan baku energi dunia",
+  "en": "World energy raw materials"
+ },
+ "global/benchmark_harga.json": {
+  "id": "Harga komponen dunia",
+  "en": "World component prices"
+ },
+ "global/esg_rantai.json": {
+  "id": "Risiko lingkungan dan sosial rantai pasok",
+  "en": "Environmental and social risks in supply chains"
+ },
+ "global/kebijakan_dagang.json": {
+  "id": "Kebijakan dagang komponen",
+  "en": "Component trade policy"
+ },
+ "global/lelang_dunia.json": {
+  "id": "Hasil lelang energi dunia",
+  "en": "World energy auction results"
+ },
+ "global/logistik.json": {
+  "id": "Logistik komponen",
+  "en": "Component logistics"
+ },
+ "global/negara_pembanding.json": {
+  "id": "Negara pembanding",
+  "en": "Peer countries"
+ },
+ "global/neraca_pasokan.json": {
+  "id": "Pasokan dan permintaan dunia",
+  "en": "World supply and demand"
+ },
+ "global/pabrik_dunia.json": {
+  "id": "Pabrik komponen dunia",
+  "en": "World component factories"
+ },
+ "global/pelaku_global.json": {
+  "id": "Perusahaan energi dunia",
+  "en": "Global energy companies"
+ },
+ "global/pemasok_lain.json": {
+  "id": "Pemasok angin, air, dan panas bumi",
+  "en": "Wind, hydro and geothermal suppliers"
+ },
+ "global/pemasok_surya.json": {
+  "id": "Pemasok tenaga surya",
+  "en": "Solar suppliers"
+ },
+ "global/pemasok_wte.json": {
+  "id": "Pemasok teknologi sampah",
+  "en": "Waste-to-energy suppliers"
+ },
+ "global/pembiayaan_luar.json": {
+  "id": "Pembiayaan ekspor dari luar negeri",
+  "en": "Foreign export finance"
+ },
+ "global/perjanjian_dagang.json": {
+  "id": "Perjanjian dagang Indonesia",
+  "en": "Indonesia's trade agreements"
+ },
+ "global/potensi_atlas.json": {
+  "id": "Potensi surya dan angin dunia",
+  "en": "World solar and wind potential"
+ },
+ "global/produk.json": {
+  "id": "Produk energi terbarukan",
+  "en": "Renewable energy products"
+ },
+ "global/purnajual.json": {
+  "id": "Layanan purnajual",
+  "en": "After-sales service"
+ },
+ "global/radar_rantai.json": {
+  "id": "Perubahan rantai pasok",
+  "en": "Supply chain changes"
+ },
+ "global/simulasi_tkdn.json": {
+  "id": "Contoh hitungan komponen dalam negeri",
+  "en": "Domestic content examples"
+ },
+ "global/teknologi_tren.json": {
+  "id": "Tren teknologi",
+  "en": "Technology trends"
+ },
+ "pemerintah/bkpm_listrik.json": {
+  "id": "Realisasi investasi listrik (BKPM)",
+  "en": "Realised power investment (BKPM)"
+ },
+ "pemerintah/comtrade_bulanan.json": {
+  "id": "Perdagangan bulanan komponen (UN Comtrade)",
+  "en": "Monthly component trade (UN Comtrade)"
+ },
+ "pemerintah/iea_indonesia.json": {
+  "id": "Data Indonesia di IEA",
+  "en": "IEA data on Indonesia"
+ },
+ "pemerintah/pengadaan_industri.json": {
+  "id": "Pengadaan pemerintah dari industri energi",
+  "en": "Government procurement from the energy industry"
+ },
+ "kembaran/deret.json": {
+  "id": "Deret waktu kelistrikan",
+  "en": "Electricity time series"
+ },
+ "kembaran/energi.json": {
+  "id": "Neraca energi per provinsi",
+  "en": "Energy balance by province"
+ },
+ "kembaran/sumber.json": {
+  "id": "Sumber data peta energi",
+  "en": "Energy map data sources"
+ },
+ "riset/biomassa.json": {
+  "id": "Riset biomassa",
+  "en": "Biomass research"
+ },
+ "riset/curtailment.json": {
+  "id": "Pembatasan produksi listrik terbarukan",
+  "en": "Renewable curtailment"
+ },
+ "riset/daur_ulang.json": {
+  "id": "Daur ulang panel dan baterai",
+  "en": "Panel and battery recycling"
+ },
+ "riset/jaringan.json": {
+  "id": "Riset jaringan listrik",
+  "en": "Grid research"
+ },
+ "riset/permintaan_baru.json": {
+  "id": "Permintaan listrik baru",
+  "en": "New electricity demand"
+ },
+ "riset/plts_terapung.json": {
+  "id": "PLTS terapung",
+  "en": "Floating solar"
+ },
+ "riset/pumped_storage_offshore.json": {
+  "id": "Penyimpanan pompa dan angin lepas pantai",
+  "en": "Pumped storage and offshore wind"
+ },
+ "riset/tenaga_kerja.json": {
+  "id": "Tenaga kerja energi",
+  "en": "Energy workforce"
+ },
+ "topik/luar_karbon.json": {
+  "id": "Pasar karbon negara lain",
+  "en": "Carbon markets abroad"
+ },
+ "dokumen/rued-target-kapasitas.json": {
+  "id": "Target kapasitas dalam perda energi daerah",
+  "en": "Capacity targets in regional energy bylaws"
+ },
+ "pengetahuan/desa.json": {
+  "id": "Pengetahuan untuk desa dan koperasi",
+  "en": "Knowledge for villages and cooperatives"
+ },
+ "pengetahuan/investor.json": {
+  "id": "Pengetahuan untuk investor",
+  "en": "Knowledge for investors"
+ },
+ "pengetahuan/kebijakan.json": {
+  "id": "Pengetahuan untuk pembuat kebijakan",
+  "en": "Knowledge for policymakers"
+ },
+ "pengetahuan/pemasok.json": {
+  "id": "Pengetahuan untuk pemasok",
+  "en": "Knowledge for suppliers"
+ },
+ "pengetahuan/rumah-tangga.json": {
+  "id": "Pengetahuan untuk rumah tangga",
+  "en": "Knowledge for households"
+ },
+ "pengetahuan/talenta.json": {
+  "id": "Pengetahuan untuk pencari kerja dan pelajar",
+  "en": "Knowledge for job seekers and students"
+ },
+ "pengetahuan/teknisi.json": {
+  "id": "Pengetahuan untuk teknisi",
+  "en": "Knowledge for technicians"
+ },
+ "pengetahuan/usaha.json": {
+  "id": "Pengetahuan untuk usaha",
+  "en": "Knowledge for businesses"
+ },
+ "topik/dasar-bayu.json": {
+  "id": "Dasar tenaga angin",
+  "en": "Basics of wind power"
+ },
+ "topik/dasar-bioenergi.json": {
+  "id": "Dasar bioenergi",
+  "en": "Basics of bioenergy"
+ },
+ "topik/dasar-efisiensi.json": {
+  "id": "Dasar efisiensi energi",
+  "en": "Basics of energy efficiency"
+ },
+ "topik/dasar-energi-laut.json": {
+  "id": "Dasar energi laut",
+  "en": "Basics of ocean energy"
+ },
+ "topik/dasar-hidro.json": {
+  "id": "Dasar tenaga air",
+  "en": "Basics of hydropower"
+ },
+ "topik/dasar-hidrogen.json": {
+  "id": "Dasar hidrogen",
+  "en": "Basics of hydrogen"
+ },
+ "topik/dasar-jaringan.json": {
+  "id": "Dasar jaringan listrik",
+  "en": "Basics of power grids"
+ },
+ "topik/dasar-karbon.json": {
+  "id": "Dasar pasar karbon",
+  "en": "Basics of carbon markets"
+ },
+ "topik/dasar-kendaraan-listrik.json": {
+  "id": "Dasar kendaraan listrik",
+  "en": "Basics of electric vehicles"
+ },
+ "topik/dasar-nuklir.json": {
+  "id": "Dasar tenaga nuklir",
+  "en": "Basics of nuclear power"
+ },
+ "topik/dasar-panas-bumi.json": {
+  "id": "Dasar panas bumi",
+  "en": "Basics of geothermal"
+ },
+ "topik/dasar-pembiayaan-hijau.json": {
+  "id": "Dasar pembiayaan hijau",
+  "en": "Basics of green finance"
+ },
+ "topik/dasar-penyimpanan.json": {
+  "id": "Dasar penyimpanan energi",
+  "en": "Basics of energy storage"
+ },
+ "topik/dasar-sampah-energi.json": {
+  "id": "Dasar sampah menjadi energi",
+  "en": "Basics of waste to energy"
+ },
+ "topik/dasar-surya.json": {
+  "id": "Dasar tenaga surya",
+  "en": "Basics of solar power"
+ },
+ "topik/dasar-transisi-berkeadilan.json": {
+  "id": "Dasar transisi berkeadilan",
+  "en": "Basics of just transition"
+ }
+}

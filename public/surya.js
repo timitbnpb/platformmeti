@@ -1,12 +1,15 @@
-/* /surya: surya ujung ke ujung untuk program PLTS 100 GW. Kerangka: kepala + ubin angka, delapan tab hulu ke hilir (?tab=...), tiap tab dimuat malas (sy_tab.js).
+/* /surya: surya untuk program PLTS 100 GW. Kerangka: kepala + ubin angka, delapan tab hulu ke hilir (?tab=...), tiap tab dimuat malas (sy_tab.js).
    Data baru: surya_modul.json; berkas lain dirujuk saat runtime (sy_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { X, muat, t, num, bukti, buktiSy, bulanTeks } from "/sy_umum.js";
 
 const TAB = [
-  { k: "bahan", ikon: "beliung" }, { k: "rantai", ikon: "pabrik" }, { k: "proyek", ikon: "proyek" }, { k: "potensi", ikon: "peta" },
-  { k: "biaya", ikon: "kartu" }, { k: "kebijakan", ikon: "palu" }, { k: "daur", ikon: "daur" }, { k: "isu", ikon: "peringatan" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "potensi", ikon: "peta", g: "sumber" },
+  { k: "bahan", ikon: "beliung", g: "rantai" }, { k: "rantai", ikon: "pabrik", g: "rantai" }, { k: "daur", ikon: "daur", g: "rantai" },
+  { k: "proyek", ikon: "proyek", g: "proyek" },
+  { k: "biaya", ikon: "kartu", g: "aturan" }, { k: "kebijakan", ikon: "palu", g: "aturan" },
+  { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: "/sy_tab.js" }));
 function kepala() {
   const A = X.sy?.atap, rl = A?.realisasi?.at(-1), kuota = A?.jumlah?.[A.tahun.indexOf(2026)], rp = X.rantaiPlts?.ringkas, P = X.sy?.program, klaim = A?.klaim_belum_rekonsiliasi?.[0];

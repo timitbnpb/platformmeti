@@ -1,12 +1,13 @@
 // Ekspor Indonesia HS 7202/7501/7502/2604/8507/7601/2606 dari UN Comtrade (API preview publik tanpa kunci) -> data/industri/ekspor_comtrade.json
 //   node scripts/panen/smelter_comtrade.mjs [tahun...]   (satu panggilan per tahun, jeda 3 dtk, berhenti pada 403/429; UA proyek)
 // Preview membatasi satu periode per panggilan dan 500 baris. Nilai = USD FOB dilaporkan Indonesia (reporter 360), arus ekspor.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const HS = { 7202: 'Ferro-alloy (termasuk feronikel/NPI)', 7501: 'Matte nikel', 7502: 'Nikel tempa (katoda)', 2604: 'Bijih nikel', 8507: 'Akumulator listrik (baterai)', 7601: 'Aluminium tempa', 2606: 'Bijih bauksit' };
 // Kode mitra M49 yang muncul sebagai mitra utama -> ISO2 (sisanya tidak dinamai)
 export const ISO = { 156: 'cn', 410: 'kr', 392: 'jp', 842: 'us', 699: 'in', 36: 'au', 702: 'sg', 458: 'my', 704: 'vn', 764: 'th', 276: 'de', 344: 'hk', 490: 'tw', 528: 'nl', 380: 'it', 792: 'tr', 818: 'eg', 784: 'ae', 608: 'ph', 724: 'es', 250: 'fr', 826: 'gb', 710: 'za', 76: 'br', 124: 'ca', 643: 'ru', 586: 'pk', 50: 'bd', 56: 'be', 100: 'bg', 360: 'id', 251: 'fr', 12: 'dz', 579: 'no', 484: 'mx' };

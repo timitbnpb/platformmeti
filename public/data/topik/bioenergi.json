@@ -16,7 +16,7 @@
     "id": "Kapasitas bioenergi terpasang Indonesia (2025)",
     "en": "Indonesia installed bioenergy capacity (2025)"
    },
-   "nilai": 157.25,
+   "nilai": 3185,
    "d": 0,
    "satuan": {
     "id": "MW",
@@ -163,8 +163,8 @@
   }
  ],
  "posisi": {
-  "id": "Porsi bioenergi 5.74 persen listrik Indonesia berada di atas Thailand dan jauh di atas Vietnam, dan mandatori biodiesel B40 termasuk yang tertinggi di dunia.",
-  "en": "Bioenergy's 5.74 percent of Indonesian electricity is above Thailand and far above Vietnam, and the B40 biodiesel mandate is among the highest in the world."
+  "id": "Porsi bioenergi 5,74 persen listrik Indonesia berada di atas Thailand dan jauh di atas Vietnam, dan mandatori biodiesel B50 termasuk yang tertinggi di dunia.",
+  "en": "Bioenergy's 5.74 percent of Indonesian electricity is above Thailand and far above Vietnam, and the B50 biodiesel mandate is among the highest in the world."
  },
  "sumber": {
   "ed": {
@@ -184,7 +184,7 @@
    "lisensi": "IRENA data terbuka"
   },
   "owid": {
-   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -193,7 +193,7 @@
    "lisensi": "CC BY 4.0"
   },
   "lcoe": {
-   "judul": "IRENA LCOE global via Our World in Data (public/data/biaya_listrik.json)",
+   "judul": "IRENA LCOE global via Our World in Data",
    "penerbit": "IRENA via Our World in Data",
    "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
    "tanggal": "2026-11-08",
@@ -202,9 +202,9 @@
    "lisensi": "CC BY 4.0"
   },
   "proyek": {
-   "judul": "Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)",
+   "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -218,7 +218,7 @@
    "bukti": "resmi"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -226,7 +226,7 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -242,7 +242,7 @@
    "bukti": "resmi"
   },
   "ruuebet": {
-   "judul": "Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)",
+   "judul": "Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)",
    "penerbit": "METI, Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan",
    "tanggal": "2026-09-08",
@@ -286,14 +286,6 @@
    "penerbit": "RCTI Plus / Okezone",
    "url": "https://www.rctiplus.com/news/detail/okezone/5466770/pln-epi-targetkan-pasok-3-65-juta-ton-biomassa-ke-52-pltu-di-2026",
    "tanggal": "2026-08-26",
-   "tahun": 2026,
-   "bukti": "media"
-  },
-  "cof10": {
-   "judul": "PLN EPI bidik pemanfaatan biomassa 10 juta ton per tahun",
-   "penerbit": "Antara",
-   "url": "https://www.antaranews.com/berita/5838399/pln-epi-bidik-pemanfaatan-biomassa-10-juta-ton-per-tahun",
-   "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "media"
   },
@@ -377,6 +369,22 @@
    "tahun": 2026,
    "bukti": "media"
   },
+  "b50j": {
+   "judul": "B50 berlaku mulai 1 Juli, ada masa transisi 3 bulan",
+   "penerbit": "detikFinance",
+   "url": "https://finance.detik.com/energi/d-8547160/b50-berlaku-mulai-1-juli-ada-masa-transisi-3-bulan",
+   "tanggal": "2026-07-01",
+   "tahun": 2026,
+   "bukti": "media"
+  },
+  "b50o": {
+   "judul": "B50 berlaku penuh mulai 1 Oktober",
+   "penerbit": "CNN Indonesia",
+   "url": "https://www.cnnindonesia.com/ekonomi/20260930165107-85-1410096/b50-berlaku-penuh-mulai-1-oktober",
+   "tanggal": "2026-09-30",
+   "tahun": 2026,
+   "bukti": "media"
+  },
   "b50s": {
    "judul": "Indonesia keeps 2026 biodiesel quota flat, raising doubts over B50 target",
    "penerbit": "S&P Global",
@@ -407,14 +415,6 @@
    "url": "https://kabar24.bisnis.com/read/20260728/15/1991787/bahlil-pemerintah-fokus-terapkan-e10-hingga-2027-e20-menunggu-kesiapan-industri-etanol",
    "tanggal": "2026-07-28",
    "tahun": 2026,
-   "bukti": "media"
-  },
-  "pg95": {
-   "judul": "Pertamina prepares for mandatory ethanol blended gasoline policy (Pertamax Green 95 E5 diluncurkan Juli 2023)",
-   "penerbit": "Antara",
-   "url": "https://en.antaranews.com/news/430941/pertamina-prepares-for-mandatory-ethanol-blended-gasoline-policy",
-   "tanggal": "2025-10-01",
-   "tahun": 2025,
    "bukti": "media"
   },
   "pltbg1": {
@@ -492,7 +492,7 @@
    "bukti": "resmi"
   },
   "ipcc6": {
-   "judul": "IPCC AR6 WG1 bab 7: potensi pemanasan global (GWP) metana dan gas lain",
+   "judul": "IPCC AR6 WG1 bab “Angka dan tren”: potensi pemanasan global (GWP) metana dan gas lain",
    "penerbit": "IPCC",
    "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
    "tanggal": "2026-11-08",
@@ -500,7 +500,7 @@
    "bukti": "resmi"
   },
   "ipcc_ef": {
-   "judul": "IPCC Guidelines 2006 vol. 2 bab 2: faktor emisi bawaan bahan bakar (batubara bituminus lain 94,6 kg CO2 per GJ)",
+   "judul": "IPCC Guidelines 2006 vol. 2 bab “Jawaban cepat”: faktor emisi bawaan bahan bakar (batubara bituminus lain 94,6 kg CO2 per GJ)",
    "penerbit": "IPCC",
    "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol2.html",
    "tanggal": "2026-11-08",
@@ -524,7 +524,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -534,13 +534,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -548,9 +548,9 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -589,8 +589,8 @@
       "en": "How much bioenergy capacity does Indonesia have?"
      },
      "j": {
-      "id": "157.25 MW pada 2025 menurut IRENA, naik dari 748 MW pada 2000; pembangkitan 20181.01 GWh pada 2024.",
-      "en": "157.25 MW in 2025 per IRENA, up from 748 MW in 2000; generation 20181.01 GWh in 2024."
+      "id": "3.185 MW pada 2025 menurut IRENA, naik dari 748 MW pada 2000; pembangkitan 21.295 GWh pada 2024.",
+      "en": "3,185 MW in 2025 per IRENA, up from 748 MW in 2000; generation 21,295 GWh in 2024."
      },
      "bab": 4
     },
@@ -611,8 +611,8 @@
       "en": "What is the difference between B35, B40 and B50?"
      },
      "j": {
-      "id": "Angka menunjukkan persen biodiesel sawit (FAME) dalam solar. Alokasi 2026 adalah 15,65 juta kiloliter pada B40; B50 ditunda dan statusnya berubah antar laporan.",
-      "en": "The number is the percent palm biodiesel (FAME) in diesel. The 2026 allocation is 15.65 million kilolitres at B40; B50 was delayed and its status changed between reports."
+      "id": "Angka menunjukkan persen biodiesel sawit (FAME) dalam solar. B40 menjadi dasar alokasi 2026 sebesar 15,65 juta kiloliter. B50 berlaku sejak 1 Juli 2026 dengan masa peralihan tiga bulan dan berlaku penuh mulai 1 Oktober 2026.",
+      "en": "The number is the percent palm biodiesel (FAME) in diesel. The 2026 allocation of 15.65 million kilolitres was set at B40. B50 took effect on 1 July 2026 with a three-month transition and applies in full from 1 October 2026."
      },
      "bab": 4
     },
@@ -633,8 +633,8 @@
       "en": "Can palm biogas become electricity?"
      },
      "j": {
-      "id": "Bisa; contoh PLTBg PKS Tandun 1,5 MW dan Sei Mangkei 2,4 MW. Potensi nasional besar tetapi data kapasitas terpasang nasional belum ditemukan di sumber terbuka.",
-      "en": "Yes; examples are the PKS Tandun 1.5 MW and Sei Mangkei 2.4 MW biogas plants. National potential is large but national installed capacity was not found in open sources."
+      "id": "Bisa; contoh PLTBg PKS Tandun 1,5 MW dan Sei Mangkei 2,4 MW. Potensi nasional besar, tetapi daftar lengkap pembangkitnya belum tersedia di sumber terbuka.",
+      "en": "Yes; examples are the PKS Tandun 1.5 MW and Sei Mangkei 2.4 MW biogas plants. National potential is large, but a complete list of plants is not available in open sources."
      },
      "bab": 4
     },
@@ -644,8 +644,8 @@
       "en": "Is biomass carbon neutral?"
      },
      "j": {
-      "id": "Diperdebatkan. Pemerintah dan PLN menyebutnya murah dan cepat; Trend Asia dan lembaga lain menilai klaim netral karbon tidak terbukti bila bahan baku berasal dari tanaman energi yang menggantikan hutan. Lihat bab 29.",
-      "en": "Disputed. Government and PLN call it cheap and fast; Trend Asia and others say the carbon-neutral claim is unproven when feedstock comes from energy crops replacing forest. See chapter 29."
+      "id": "Diperdebatkan. Pemerintah dan PLN menyebutnya murah dan cepat; Trend Asia dan lembaga lain menilai klaim netral karbon tidak terbukti bila bahan baku berasal dari tanaman energi yang menggantikan hutan. Lihat bab “Isu dan kontroversi”.",
+      "en": "Disputed. Government and PLN call it cheap and fast; Trend Asia and others say the carbon-neutral claim is unproven when feedstock comes from energy crops replacing forest. See the chapter “Issues and controversies”."
      },
      "bab": 27
     },
@@ -655,8 +655,8 @@
       "en": "How many bioenergy projects are in the METI base?"
      },
      "j": {
-      "id": "14 proyek bioenergi bernama dalam RUPTL 2025-2034 (115.8 MW); lihat bab 8 untuk sebaran.",
-      "en": "14 named bioenergy projects in the 2025-2034 RUPTL (115.8 MW); see chapter 8 for distribution."
+      "id": "13 proyek bioenergi bernama dalam RUPTL 2025-2034 (109,2 MW); lihat bab “Peta sebaran” untuk sebaran.",
+      "en": "13 named bioenergy projects in the 2025-2034 RUPTL (109.2 MW); see the chapter “Distribution map” for distribution."
      },
      "bab": 10
     },
@@ -699,8 +699,8 @@
       "en": "How much power can one palm mill make from POME?"
      },
      "j": {
-      "id": "Kajian Undip menaksir sekitar 1 MW per pabrik berkapasitas 30 ton TBS per jam. Contoh hitung bab 5 untuk pabrik 60 ton per jam menghasilkan sekitar 2.3 MW rata-rata (EST, asumsi hipotesis).",
-      "en": "A Diponegoro University study estimates about 1 MW per mill of 30 tonnes FFB per hour. The chapter 5 example for a 60 tonne per hour mill gives about 2.3 MW average (EST, hypothetical assumptions)."
+      "id": "Kajian Undip menaksir sekitar 1 MW per pabrik berkapasitas 30 ton TBS per jam. Contoh hitung bab “Sains dan cara hitung” untuk pabrik 60 ton per jam menghasilkan sekitar 2,3 MW rata-rata (EST, asumsi hipotesis).",
+      "en": "A Diponegoro University study estimates about 1 MW per mill of 30 tonnes FFB per hour. The the chapter “Science and how to calculate” example for a 60 tonne per hour mill gives about 2.3 MW average (EST, hypothetical assumptions)."
      },
      "bab": 10
     },
@@ -710,8 +710,8 @@
       "en": "Does co-firing really cut emissions?"
      },
      "j": {
-      "id": "Tergantung asal bahan baku. Bila biomassa dari limbah, pengurangan nyata; bila dari tanaman energi yang menggantikan hutan, emisi bersih bisa naik. Perhitungan batas atas ada di bab 5 dan perdebatannya di bab 29.",
-      "en": "It depends on feedstock origin. From residues the cut is real; from energy crops replacing forest net emissions can rise. The upper-bound calculation is in chapter 5 and the debate in chapter 29."
+      "id": "Tergantung asal bahan baku. Bila biomassa dari limbah, pengurangan nyata; bila dari tanaman energi yang menggantikan hutan, emisi bersih bisa naik. Perhitungan batas atas ada di bab “Sains dan cara hitung” dan perdebatannya di bab “Isu dan kontroversi”.",
+      "en": "It depends on feedstock origin. From residues the cut is real; from energy crops replacing forest net emissions can rise. The upper-bound calculation is in the chapter “Science and how to calculate” and the debate in the chapter “Issues and controversies”."
      },
      "bab": 27
     },
@@ -732,8 +732,8 @@
       "en": "Can bioenergy projects sell carbon credits?"
      },
      "j": {
-      "id": "Bisa, terutama penangkapan metana POME dan biogas rumah tangga. Di basis pendanaan METI tercatat proyek Verra dan Gold Standard seperti Indonesia Domestic Biogas Programme dan penangkapan metana PT Musim Mas di Pangkalan Lesung; lihat bab 24.",
-      "en": "Yes, mainly POME methane capture and household biogas. The METI funding base lists Verra and Gold Standard projects such as the Indonesia Domestic Biogas Programme and PT Musim Mas methane recovery at Pangkalan Lesung; see chapter 24."
+      "id": "Bisa, terutama penangkapan metana POME dan biogas rumah tangga. Di basis pendanaan METI tercatat proyek Verra dan Gold Standard seperti Indonesia Domestic Biogas Programme dan penangkapan metana PT Musim Mas di Pangkalan Lesung; lihat bab “Pembiayaan”.",
+      "en": "Yes, mainly POME methane capture and household biogas. The METI funding base lists Verra and Gold Standard projects such as the Indonesia Domestic Biogas Programme and PT Musim Mas methane recovery at Pangkalan Lesung; see the chapter “Financing”."
      },
      "bab": 10
     }
@@ -1143,8 +1143,8 @@
    ],
    "paragraf": [
     {
-     "id": "Bioenergi menyumbang 5.74 persen listrik Indonesia 2024 dan kapasitasnya 157.25 MW menurut IRENA, terbesar kedua setelah hidro di antara sumber terbarukan nonpanas bumi.",
-     "en": "Bioenergy supplied 5.74 percent of Indonesian electricity in 2024 and has 157.25 MW per IRENA, the second largest renewable after hydro outside geothermal."
+     "id": "Bioenergi menyumbang 5,74 persen listrik Indonesia 2024 dan kapasitasnya 3.185 MW menurut IRENA, terbesar kedua setelah hidro di antara sumber terbarukan nonpanas bumi.",
+     "en": "Bioenergy supplied 5.74 percent of Indonesian electricity in 2024 and has 3,185 MW per IRENA, the second largest renewable after hydro outside geothermal."
     },
     {
      "id": "Perannya lebih besar di luar listrik: biodiesel sawit menggantikan sebagian solar (alokasi 15,65 juta kiloliter pada 2026) dan pemerintah mengklaim penghematan devisa Rp139 triliun.",
@@ -1207,7 +1207,7 @@
      "en": "Example 600 MW plant, 80 percent capacity factor, 36 percent efficiency gives 4205 GWh and 42048 TJ heat input. Co-firing 5 percent of heat with 17 GJ per tonne shells needs about 124 thousand tonnes a year (EST, 17 GJ per tonne calorific value is a hypothesis)."
     },
     {
-     "id": "Alokasi B40 15,65 juta kiloliter berarti basis solar sekitar 39.1 juta kiloliter; pada B50 kebutuhan biodiesel menjadi sekitar 19.6 juta kiloliter, dekat angka 20,1 juta yang dikutip pemberitaan (EST, hitung sendiri).",
+     "id": "Alokasi B40 15,65 juta kiloliter berarti basis solar sekitar 39,1 juta kiloliter; pada B50 kebutuhan biodiesel menjadi sekitar 19,6 juta kiloliter, dekat angka 20,1 juta yang dikutip pemberitaan (EST, hitung sendiri).",
      "en": "A B40 allocation of 15.65 million kilolitres implies a diesel base of about 39.1 million kilolitres; at B50 biodiesel need becomes about 19.6 million kilolitres, near the 20.1 million cited by news (EST, own calculation)."
     },
     {
@@ -1215,7 +1215,7 @@
      "en": "Co-firing 5 percent at the 600 MW example plant: 2102 TJ of biomass replaces coal; at 94.6 t CO2 per TJ the upper bound of avoided emissions is about 199 thousand tCO2 per year if biomass is fully neutral. If energy crops replace forest the figure can be zero or negative (EST, hypothesis)."
     },
     {
-     "id": "Pabrik sawit 60 ton TBS per jam, 20 jam per hari, 0.6 m3 POME per ton TBS: 720 m3 POME per hari. Dengan 20 m3 metana per m3 POME dihasilkan 14400 m3 metana, setara sekitar 54 MWh listrik per hari pada efisiensi 38 persen, rata-rata 2.3 MW (EST, semua asumsi hipotesis).",
+     "id": "Pabrik sawit 60 ton TBS per jam, 20 jam per hari, 0,6 m3 POME per ton TBS: 720 m3 POME per hari. Dengan 20 m3 metana per m3 POME dihasilkan 14400 m3 metana, setara sekitar 54 MWh listrik per hari pada efisiensi 38 persen, rata-rata 2,3 MW (EST, semua asumsi hipotesis).",
      "en": "A palm mill of 60 t FFB per hour, 20 hours a day, 0.6 m3 POME per t FFB: 720 m3 POME a day. At 20 m3 methane per m3 POME that is 14400 m3 methane, equal to about 54 MWh of power a day at 38 percent efficiency, an average 2.3 MW (EST, all assumptions hypothetical)."
     },
     {
@@ -1223,7 +1223,7 @@
      "en": "If the same methane escaped from an open pond, 330 operating days a year equal about 86 thousand tCO2e (EST, GWP 27); this is the basis of methane-capture carbon credits."
     },
     {
-     "id": "Alokasi biodiesel 2026 (15,65 juta kL) kira-kira 13.8 juta ton FAME pada massa jenis 0,88; dengan rasio konversi 1:1 butuh sekitar 14 juta ton CPO. Pangsa PSO 47.6 persen dan non-PSO 52.4 persen (EST, rasio konversi hipotesis).",
+     "id": "Alokasi biodiesel 2026 (15,65 juta kL) kira-kira 13,8 juta ton FAME pada massa jenis 0,88; dengan rasio konversi 1:1 butuh sekitar 14 juta ton CPO. Pangsa PSO 47,6 persen dan non-PSO 52,4 persen (EST, rasio konversi hipotesis).",
      "en": "The 2026 biodiesel allocation (15.65 million kL) is roughly 13.8 million tonnes of FAME at density 0.88; at a 1:1 conversion ratio it needs about 14 million tonnes of CPO. The PSO share is 47.6 percent and non-PSO 52.4 percent (EST, conversion ratio hypothetical)."
     },
     {
@@ -1760,7 +1760,7 @@
      },
      "proyek": 93,
      "u": "/o/su_ed074ff5",
-     "mw": 8039
+     "mw": 7639
     },
     {
      "nama": "PT PLN Indonesia Power",
@@ -1784,7 +1784,7 @@
      },
      "proyek": 13,
      "u": "/o/p_ff7a390a42",
-     "mw": 2345
+     "mw": 2347
     },
     {
      "nama": "PT Daya Energi Bersih Nusantara (Denera)",
@@ -2130,7 +2130,7 @@
      "en": "The second market is biomass for PLN: 52 coal plants with a 3.65 million tonne target in 2026 and about 1.4 million tonnes by 26 August 2026. The ethanol market is so far Pertamax Green 95 and will grow if E10 starts in 2027."
     },
     {
-     "id": "Struktur biodiesel: PSO bersubsidi 47.6 persen dan non-PSO 52.4 persen dari alokasi 2026 (EST, hitung dari bd26). Konsumsi domestik 2025 sekitar 14,2 juta kL berarti alokasi 2026 sekitar 10.2 persen di atasnya.",
+     "id": "Struktur biodiesel: PSO bersubsidi 47,6 persen dan non-PSO 52,4 persen dari alokasi 2026 (EST, hitung dari bd26). Konsumsi domestik 2025 sekitar 14,2 juta kL berarti alokasi 2026 sekitar 10,2 persen di atasnya.",
      "en": "Biodiesel structure: subsidised PSO is 47.6 percent and non-PSO 52.4 percent of the 2026 allocation (EST, from bd26). 2025 domestic consumption of about 14.2 million kL puts the 2026 allocation about 10.2 percent above it."
     },
     {
@@ -2150,8 +2150,8 @@
      "en": "Ethanol: E10 needs 1.4 million kL a year (e10) and domestic supply is limited (e10gap); Presidential Reg. 40/2023 pushes sugarcane and bioethanol in Merauke as a new source."
     },
     {
-     "id": "Listrik: bioenergi 5,74 persen listrik 2024 menurut Ember; kapasitas total 3185 MW pada 2025 terdiri dari biomassa padat 3027 MW dan biogas 157 MW (kap).",
-     "en": "Power: bioenergy was 5.74 percent of 2024 electricity per Ember; total capacity of 3185 MW in 2025 consists of 3027 MW solid biomass and 157 MW biogas (kap)."
+     "id": "Listrik: bioenergi 5,74 persen listrik 2024 menurut Ember; kapasitas total 3.185 MW pada 2025 terdiri dari biomassa padat 3.027 MW dan biogas 157 MW (kap).",
+     "en": "Power: bioenergy was 5.74 percent of 2024 electricity per Ember; total capacity of 3,185 MW in 2025 consists of 3,027 MW solid biomass and 157 MW biogas (kap)."
     }
    ]
   },
@@ -2322,22 +2322,15 @@
   "13": {
    "tipe": "linimasa",
    "sumber": [
-    "pg95",
     "ofgem",
     "bd26",
     "e10",
     "b50",
+    "b50j",
+    "b50o",
     "regul"
    ],
    "butir": [
-    {
-     "tanggal": "2023-07-01",
-     "judul": {
-      "id": "Pertamax Green 95 (E5) diluncurkan (bulan saja)",
-      "en": "Pertamax Green 95 (E5) launched (month only)"
-     },
-     "url": "https://en.antaranews.com/news/430941/pertamina-prepares-for-mandatory-ethanol-blended-gasoline-policy"
-    },
     {
      "tanggal": "2024-08-29",
      "judul": {
@@ -2361,6 +2354,22 @@
       "en": "B50 reported delayed, B40 maintained (month only)"
      },
      "url": "https://www.petromindo.com/news/article/indonesia-delays-b50-biodiesel-mandate-maintains-b40-and-raises-palm-oil-export-levy"
+    },
+    {
+     "tanggal": "2026-07-01",
+     "judul": {
+      "id": "B50 berlaku dengan masa peralihan tiga bulan",
+      "en": "B50 takes effect with a three-month transition"
+     },
+     "url": "https://finance.detik.com/energi/d-8547160/b50-berlaku-mulai-1-juli-ada-masa-transisi-3-bulan"
+    },
+    {
+     "tanggal": "2026-10-01",
+     "judul": {
+      "id": "B50 ditargetkan berlaku penuh",
+      "en": "B50 targeted to apply in full"
+     },
+     "url": "https://www.cnnindonesia.com/ekonomi/20260930165107-85-1410096/b50-berlaku-penuh-mulai-1-oktober"
     },
     {
      "tanggal": "2026-03-01",
@@ -2508,8 +2517,8 @@
      "en": "Obligations: fuel trading businesses must blend biodiesel per ministerial allocation; designated coal plants must take biomass under Reg. 12/2023; palm bioenergy businesses must hold ISPO per Reg. 3/2026. Penalties and transition: read the articles in the regulation base."
     },
     {
-     "id": "Insentif: selisih harga biodiesel dibayar dana BPDP; listrik biomassa dan biogas dibeli PLN dengan patokan Perpres 112/2022; proyek penangkapan metana dapat menjual kredit karbon (bab 24); DAK Infrastruktur Energi Terbarukan membuka dana daerah. Besaran insentif fiskal rinci belum dikumpulkan dalam basis ini.",
-     "en": "Incentives: the biodiesel price gap is paid by the BPDP fund; biomass and biogas power is bought by PLN at Presidential Reg. 112/2022 benchmarks; methane capture projects can sell carbon credits (chapter 24); the Renewable Energy Infrastructure special allocation (DAK) opens regional funds. Detailed fiscal incentive amounts are not yet collected in this base."
+     "id": "Insentif: selisih harga biodiesel dibayar dana BPDP; listrik biomassa dan biogas dibeli PLN dengan patokan Perpres 112/2022; proyek penangkapan metana dapat menjual kredit karbon (bab “Pembiayaan”); DAK Infrastruktur Energi Terbarukan membuka dana daerah. Besaran insentif fiskal rinci belum dikumpulkan dalam basis ini.",
+     "en": "Incentives: the biodiesel price gap is paid by the BPDP fund; biomass and biogas power is bought by PLN at Presidential Reg. 112/2022 benchmarks; methane capture projects can sell carbon credits (the chapter “Financing”); the Renewable Energy Infrastructure special allocation (DAK) opens regional funds. Detailed fiscal incentive amounts are not yet collected in the METI database."
     }
    ]
   },
@@ -2520,8 +2529,8 @@
     "regul"
    ],
    "catatan": {
-    "id": "Ringkasan alur umum. Lama dan biaya per langkah belum bersumber di basis ini sehingga sengaja tidak dicantumkan; jangan mengandalkan alur ini sebagai nasihat hukum.",
-    "en": "General flow summary. Duration and cost per step are not yet sourced in this base so are deliberately omitted; do not rely on this as legal advice."
+    "id": "Ringkasan alur umum. Lama dan biaya per langkah belum ada sumbernya di basis data METI sehingga sengaja tidak dicantumkan; jangan mengandalkan alur ini sebagai nasihat hukum.",
+    "en": "General flow summary. Duration and cost per step lack a published source in the METI database so are deliberately omitted; do not rely on this as legal advice."
    },
    "butir": [
     {
@@ -2703,8 +2712,8 @@
      "en": "For liquid fuels, Brazil shows the flex-fuel engine path (94 percent of new cars in 2013); Indonesia chose stages E5 to E10 with E20 only once the ethanol industry is ready (Bisnis, 28 July 2026)."
     },
     {
-     "id": "1. Diesel hijau (HVO) dan SAF: pengolahan minyak nabati dan minyak jelantah dengan hidrogen menghasilkan bahan bakar siap pakai (drop-in). Mandat penerbangan Uni Eropa mulai 2025 mendorong permintaan; di repo tercatat inovasi bioavtur dari jelantah (Undip). Kematangan komersial, biaya masih jauh di atas bahan bakar fosil.",
-     "en": "1. Green diesel (HVO) and SAF: processing vegetable and used cooking oil with hydrogen gives drop-in fuel. EU aviation mandates from 2025 drive demand; the repo lists a bio-jet fuel from used cooking oil innovation (Undip). Commercially mature; cost remains well above fossil fuels."
+     "id": "1. Diesel hijau (HVO) dan SAF: pengolahan minyak nabati dan minyak jelantah dengan hidrogen menghasilkan bahan bakar siap pakai (drop-in). Mandat penerbangan Uni Eropa mulai 2025 mendorong permintaan; tercatat inovasi bioavtur dari jelantah (Undip). Kematangan komersial, biaya masih jauh di atas bahan bakar fosil.",
+     "en": "1. Green diesel (HVO) and SAF: processing vegetable and used cooking oil with hydrogen gives drop-in fuel. EU aviation mandates from 2025 drive demand; this site lists a bio-jet fuel from used cooking oil innovation (Undip). Commercially mature; cost remains well above fossil fuels."
     },
     {
      "id": "2. Biometana: pemurnian biogas dengan membran (kasus ITS) menghasilkan gas setara alam yang dapat disuntik ke jaringan atau dikompresi; TRL menengah di Indonesia.",
@@ -2727,8 +2736,8 @@
      "en": "6. Biochar and BECCS: pyrolysis gives carbon-storing char and bioenergy with carbon capture can give negative emissions; carbon credit methodologies are still developing."
     },
     {
-     "id": "7. Pengolah anaerob termodifikasi: pencerna tertutup dan pemanfaatan digestat untuk pupuk menaikkan nilai ekonomi POME dan kotoran ternak (kasus biodigester kulit kopi di repo).",
-     "en": "7. Improved anaerobic digesters: closed digesters and digestate used as fertiliser raise the value of POME and manure (the coffee husk biodigester case in the repo)."
+     "id": "7. Pengolah anaerob termodifikasi: pencerna tertutup dan pemanfaatan digestat untuk pupuk menaikkan nilai ekonomi POME dan kotoran ternak (kasus biodigester kulit kopi yang tercatat di situs ini).",
+     "en": "7. Improved anaerobic digesters: closed digesters and digestate used as fertiliser raise the value of POME and manure (the coffee husk biodigester case listed on this site)."
     },
     {
      "id": "8. Pelacakan bahan baku digital: sertifikat asal dan data satelit untuk membuktikan bahan baku bebas deforestasi, jawaban atas kritik RED III dan kasus Drax.",
@@ -2858,7 +2867,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "Total EBT (persen)",
+      "id": "Total energi terbarukan (persen)",
       "en": "Total renewables (percent)"
      },
      "num": true,
@@ -2969,7 +2978,7 @@
    ],
    "paragraf": [
     {
-     "id": "Porsi bioenergi Indonesia 5.74 persen berada di peringkat 1 dari 10 negara ASEAN dalam tabel, di atas Thailand (5,41) dan Singapura (2,76), dan jauh di atas Vietnam (0,33).",
+     "id": "Porsi bioenergi Indonesia 5,74 persen berada di peringkat 1 dari 10 negara ASEAN dalam tabel, di atas Thailand (5,41) dan Singapura (2,76), dan jauh di atas Vietnam (0,33).",
      "en": "Indonesia's bioenergy share of 5.74 percent ranks 1 of 10 ASEAN countries in the table, above Thailand (5.41) and Singapore (2.76), and far above Vietnam (0.33)."
     },
     {
@@ -2991,7 +3000,7 @@
      "en": "International cooperation in bioenergy is more trade and regulation than funding: biodiesel policy affects palm exports and the export levy rises from 10 to 12.5 percent from March 2026."
     },
     {
-     "id": "Kajian sertifikasi dan kriteria keberlanjutan negara pembeli (misalnya Uni Eropa) belum bersumber di bab ini dan perlu ditambah.",
+     "id": "Kajian sertifikasi dan kriteria keberlanjutan negara pembeli (misalnya Uni Eropa) belum ada sumbernya di bab ini dan perlu ditambah.",
      "en": "Certification and buyer-country sustainability criteria (for example the EU) are not sourced in this chapter and need to be added."
     }
    ]
@@ -3194,7 +3203,6 @@
    "per": 8,
    "sumber": [
     "cofjob",
-    "cof10",
     "bdhemat",
     "drax",
     "e10gap"
@@ -3356,8 +3364,8 @@
      "en": "Palm trade dispute: the EU phases out high-ILUC-risk palm biofuels by 2030 under RED; Indonesia considers this discriminatory and sued at the WTO (DS593). The EU says criteria apply to all feedstocks. The two sides are unresolved at every level."
     },
     {
-     "id": "Pangan lawan bahan bakar: pendukung B40 menyebut devisa dan nilai tambah; pengkritik memperingatkan ekspansi kebun dan harga minyak goreng. Kuota 2026 hampir sama dengan 2025 sehingga tekanan lahan untuk B50 belum jadi nyata.",
-     "en": "Food versus fuel: B40 supporters cite forex and added value; critics warn of plantation expansion and cooking oil prices. The 2026 quota is almost flat on 2025 so the land pressure for B50 has not materialised."
+     "id": "Pangan lawan bahan bakar: pendukung B40 menyebut devisa dan nilai tambah; pengkritik memperingatkan ekspansi kebun dan harga minyak goreng. B50 berlaku sejak Juli 2026, sehingga kebutuhan lahan dan minyak sawitnya perlu dipantau.",
+     "en": "Food versus fuel: B40 supporters cite forex and added value; critics warn of plantation expansion and cooking oil prices. B50 has applied since July 2026, so its land and palm oil needs should be watched."
     }
    ]
   },
@@ -3371,8 +3379,8 @@
     "b50s"
    ],
    "catatan": {
-    "id": "Target adalah rencana dan sering bergeser; lihat bab 40 untuk realisasi.",
-    "en": "Targets are plans and often slip; see chapter 40 for actual results."
+    "id": "Target adalah rencana dan sering bergeser; lihat bab “Proyek gagal, mangkrak, atau mundur” untuk realisasi.",
+    "en": "Targets are plans and often slip; see the chapter “Failed, stalled, or delayed projects” for actual results."
    },
    "kolom": [
     {
@@ -3405,7 +3413,7 @@
       "id": "RUPTL 2025-2034, bioenergi bernama",
       "en": "RUPTL 2025-2034, named bioenergy"
      },
-     "v": 115.8,
+     "v": 109.2,
      "sat": "MW"
     },
     {
@@ -3475,12 +3483,12 @@
    ],
    "paragraf": [
     {
-     "id": "Yang perlu dipantau: (1) keputusan B50 dan alokasi biodiesel semester II 2026; (2) kesiapan pasokan etanol untuk E10 2027; (3) realisasi biomassa PLN EPI terhadap target 3,65 juta ton; (4) pembahasan RUU EBET; (5) harga cangkang sawit dibanding batubara.",
-     "en": "To watch: (1) the B50 decision and second-half 2026 biodiesel allocation; (2) ethanol supply readiness for E10 2027; (3) PLN EPI biomass against the 3.65 million tonne target; (4) RUU EBET deliberation; (5) palm shell versus coal price."
+     "id": "Yang perlu dipantau: (1) evaluasi penerapan penuh B50 dan alokasi biodiesel 2027; (2) kesiapan pasokan etanol untuk E10 2027; (3) realisasi biomassa PLN EPI terhadap target 3,65 juta ton; (4) pembahasan RUU EBET; (5) harga cangkang sawit dibanding batubara.",
+     "en": "To watch: (1) the evaluation of full B50 and the 2027 biodiesel allocation; (2) ethanol supply readiness for E10 2027; (3) PLN EPI biomass against the 3.65 million tonne target; (4) RUU EBET deliberation; (5) palm shell versus coal price."
     },
     {
-     "id": "Daftar pantau 2026 sampai 2027: (1) keputusan B50 dan jadwal; (2) realisasi co-firing dibanding 3,65 juta ton; (3) tarif pungutan ekspor CPO; (4) mandatori E10 2027 dan pasokan etanol 1,4 juta kL; (5) kemajuan Perpres 40/2023 dan Merauke; (6) pelaksanaan ISPO untuk bioenergi (Permen ESDM 3/2026); (7) RUU EBET; (8) harga cangkang; (9) hasil sengketa WTO DS593 dan RED; (10) pasar kredit karbon untuk metana POME.",
-     "en": "Watch list 2026 to 2027: (1) B50 decision and schedule; (2) co-firing actuals against 3.65 million tonnes; (3) CPO export levy rate; (4) the 2027 E10 mandate and 1.4 million kL ethanol supply; (5) progress of Presidential Reg. 40/2023 and Merauke; (6) ISPO implementation for bioenergy (Reg. 3/2026); (7) the RUU EBET; (8) shell prices; (9) outcome of WTO DS593 and RED; (10) the carbon credit market for POME methane."
+     "id": "Daftar pantau 2026 sampai 2027: (1) evaluasi penerapan penuh B50; (2) realisasi co-firing dibanding 3,65 juta ton; (3) tarif pungutan ekspor CPO; (4) mandatori E10 2027 dan pasokan etanol 1,4 juta kL; (5) kemajuan Perpres 40/2023 dan Merauke; (6) pelaksanaan ISPO untuk bioenergi (Permen ESDM 3/2026); (7) RUU EBET; (8) harga cangkang; (9) hasil sengketa WTO DS593 dan RED; (10) pasar kredit karbon untuk metana POME.",
+     "en": "Watch list 2026 to 2027: (1) the evaluation of full B50; (2) co-firing actuals against 3.65 million tonnes; (3) CPO export levy rate; (4) the 2027 E10 mandate and 1.4 million kL ethanol supply; (5) progress of Presidential Reg. 40/2023 and Merauke; (6) ISPO implementation for bioenergy (Reg. 3/2026); (7) the RUU EBET; (8) shell prices; (9) outcome of WTO DS593 and RED; (10) the carbon credit market for POME methane."
     }
    ]
   },
@@ -3505,8 +3513,8 @@
     "drax"
    ],
    "catatan": {
-    "id": "Biaya dan faktor kapasitas yang tidak ditemukan di sumber sengaja dikosongkan. Keberhasilan di sini bersifat relatif dan disertai catatan kritik pada bab 29 dan 40.",
-    "en": "Costs and capacity factors not found in sources are deliberately blank. Success here is relative and accompanied by critique in chapters 29 and 40."
+    "id": "Biaya dan faktor kapasitas yang tidak ditemukan di sumber sengaja dikosongkan. Keberhasilan di sini bersifat relatif dan disertai catatan kritik pada bab “Isu dan kontroversi” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Costs and capacity factors not found in sources are deliberately blank. Success here is relative and accompanied by critique in the chapters “Issues and controversies” and “Failed, stalled, or delayed projects”."
    },
    "butir": [
     {
@@ -3594,8 +3602,8 @@
       }
      ],
      "terdampak": {
-      "id": "Pekebun sawit, konsumen solar, dan pengelola dana BPDPKS; kritik lahan pada bab 29.",
-      "en": "Palm growers, diesel consumers and BPDPKS fund managers; land critique in chapter 29."
+      "id": "Pekebun sawit, konsumen solar, dan pengelola dana BPDPKS; kritik lahan pada bab “Isu dan kontroversi”.",
+      "en": "Palm growers, diesel consumers and BPDPKS fund managers; land critique in the chapter “Issues and controversies”."
      },
      "faktor": {
       "ppa_tarif": true,
@@ -3869,8 +3877,8 @@
      ],
      "pelajaran": [
       {
-       "id": "Konversi cepat dan murah secara modal, tetapi bergantung pada subsidi dan kepercayaan atas bahan baku; lihat bab 40 untuk sisi sengketa.",
-       "en": "Conversion is fast and capital-light but depends on subsidy and trust in feedstock; see chapter 40 for the dispute side."
+       "id": "Konversi cepat dan murah secara modal, tetapi bergantung pada subsidi dan kepercayaan atas bahan baku; lihat bab “Proyek gagal, mangkrak, atau mundur” untuk sisi sengketa.",
+       "en": "Conversion is fast and capital-light but depends on subsidy and trust in feedstock; see the chapter “Failed, stalled, or delayed projects” for the dispute side."
       }
      ],
      "faktor": {
@@ -4026,7 +4034,7 @@
     {
      "negara": "ID",
      "id": "b50",
-     "nama": "B50: ditunda, dipertahankan di B40",
+     "nama": "B50: sempat ditunda, berlaku Juli 2026",
      "jenis": "mundur",
      "lokasi": {
       "id": "Nasional",
@@ -4065,6 +4073,13 @@
         "id": "Pungutan ekspor CPO 12,5 persen berlaku (bulan saja).",
         "en": "The 12.5 percent CPO export levy takes effect (month only)."
        }
+      },
+      {
+       "tanggal": "2026-07-01",
+       "teks": {
+        "id": "B50 berlaku dengan masa peralihan tiga bulan; penuh mulai 1 Oktober 2026.",
+        "en": "B50 takes effect with a three-month transition; full from 1 October 2026."
+       }
       }
      ],
      "sebab": [
@@ -4078,8 +4093,8 @@
       }
      ],
      "terdampak": {
-      "id": "Pelaku biodiesel yang menyiapkan kapasitas; pekebun; konsumen solar. Status akhir B50 berubah-ubah antar laporan dan perlu dicek ke keputusan menteri.",
-      "en": "Biodiesel businesses preparing capacity; growers; diesel consumers. The final B50 status varies between reports and must be checked against ministerial decisions."
+      "id": "Pelaku biodiesel yang menyiapkan kapasitas; pekebun; konsumen solar. B50 akhirnya berlaku 1 Juli 2026 dan penuh mulai 1 Oktober 2026.",
+      "en": "Biodiesel businesses preparing capacity; growers; diesel consumers. B50 eventually took effect on 1 July 2026, in full from 1 October 2026."
      },
      "seharusnya": {
       "id": "Mengumumkan jadwal bersyarat dengan syarat pasokan dan dana yang jelas agar investasi kapasitas tidak menganggur.",
@@ -4474,8 +4489,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -4759,12 +4774,12 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek bioenergi dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Biogas pabrik dan desa, Biomassa PLTBm. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek bioenergi dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Biogas pabrik dan desa, Biomassa PLTBm. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a bioenergi project from idea to commercial operation (COD), stage by stage, for these scales: Biogas pabrik dan desa, Biomassa PLTBm. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -5337,8 +5352,8 @@
      "biaya": {
       "biogas": null,
       "biomassa": {
-       "min": 9.6,
-       "maks": 93.8,
+       "min": 11.1,
+       "maks": 108.1,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -5575,9 +5590,9 @@
    "modal": {
     "biogas": null,
     "biomassa": {
-     "rendah": 9.6,
+     "rendah": 11.1,
      "tengah": null,
-     "tinggi": 93.8,
+     "tinggi": 108.1,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "bioenergi-dunia",
@@ -5590,8 +5605,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -6053,12 +6068,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek - tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life - years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek adalah Hipotesis METI. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project lifetime is a METI Hypothesis. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

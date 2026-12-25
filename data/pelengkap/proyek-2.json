@@ -1,0 +1,548 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0362",
+   "isi": {
+    "cod_rencana": 2024
+   },
+   "sumber": {
+    "cod_rencana": "https://www.pv-magazine.com/2021/07/21/sunseap-announces-2-2-gw-floating-pv-project-at-indonesian-water-reservoir/"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0335",
+   "isi": {
+    "lat": -6.56073,
+    "lng": 107.44398,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/16999796",
+    "lng": "https://www.openstreetmap.org/relation/16999796",
+    "presisi": "https://www.openstreetmap.org/relation/16999796"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0344",
+   "isi": {
+    "lat": -6.99918,
+    "lng": 113.83767,
+    "presisi": "kabupaten",
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/9674059",
+    "lng": "https://www.openstreetmap.org/relation/9674059",
+    "presisi": "https://www.openstreetmap.org/relation/9674059",
+    "cod_rencana": "https://industri.kontan.co.id/news/pln-kembangkan-plts-910-mwp-di-bali-madura-investasi-capai-rp-267-triliun"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0368",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Nusantara Tembesi Baru Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": 1.10308,
+    "lng": 104.03837,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/progres-plts-terapung-tembesi-di-batam-sudah-mencapai-74",
+    "lat": "https://www.openstreetmap.org/relation/10660353",
+    "lng": "https://www.openstreetmap.org/relation/10660353",
+    "presisi": "https://www.openstreetmap.org/relation/10660353"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0043",
+   "isi": {
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "cod_rencana": "https://listrikindonesia.com/detail/20790/psel-legok-nangka-pasok-listrik-untuk-pln-mulai-2029"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0002",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/pln-kembangkan-pembangkit-listrik-tenaga-bayu-200-mw-di-banten-bersama-afd-prancis"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0079",
+   "isi": {
+    "prov": "Jawa Barat"
+   },
+   "sumber": {
+    "prov": "https://finance.detik.com/energi/d-7740578/dibangun-jokowi-plta-jatigede-diresmikan-prabowo"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0219",
+   "isi": {
+    "prov": "Jawa Tengah"
+   },
+   "sumber": {
+    "prov": "https://www.wikidata.org/wiki/Q12501586"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0143",
+   "isi": {
+    "prov": "Jawa Tengah"
+   },
+   "sumber": {
+    "prov": "https://www.wikidata.org/wiki/Q19752532"
+   },
+   "ganti": []
+  },
+  {
+   "id": "gem_geothermal_L100001042931",
+   "isi": {
+    "prov": "Jawa Tengah",
+    "pemilik": {
+     "nama": "PT Geo Dipa Energi (Persero)",
+     "org_id": "p_7b70728bb7",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "prov": "https://esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/geodipa-mulai-proyek-pltp-small-scale-dieng-siap-pasok-listrik-130-mw",
+    "pemilik": "https://esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/geodipa-mulai-proyek-pltp-small-scale-dieng-siap-pasok-listrik-130-mw"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0137",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Gistec Prima Energindo",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -8.54801,
+    "lng": 120.43899,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/10825/pln-teken-pjbtl-pengembangan-pltm-wae-lega-di-flores",
+    "lat": "https://www.openstreetmap.org/relation/11228382",
+    "lng": "https://www.openstreetmap.org/relation/11228382",
+    "presisi": "https://www.openstreetmap.org/relation/11228382"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0266",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Supreme Energy Muara Laboh",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -1.55733,
+    "lng": 101.23948,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.supreme-energy.com/en/assets/pt-supreme-energy-muara-laboh",
+    "lat": "https://www.openstreetmap.org/relation/14954675",
+    "lng": "https://www.openstreetmap.org/relation/14954675",
+    "presisi": "https://www.openstreetmap.org/relation/14954675"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0240",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Star Energy Geothermal",
+     "org_id": "p_7a803f3b71",
+     "logo": "/img/logo/org/p_7a803f3b71.png",
+     "lainnya": 0
+    },
+    "lat": -7.06134,
+    "lng": 107.63429,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.thinkgeoenergy.com/preparations-ongoing-for-grid-synchornization-of-wayang-windu-3-geothermal-power-plant-indonesia/",
+    "lat": "https://www.openstreetmap.org/relation/14935959",
+    "lng": "https://www.openstreetmap.org/relation/14935959",
+    "presisi": "https://www.openstreetmap.org/relation/14935959"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0245",
+   "isi": {
+    "lat": -7.28766,
+    "lng": 110.40194,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/9686813",
+    "lng": "https://www.openstreetmap.org/relation/9686813",
+    "presisi": "https://www.openstreetmap.org/relation/9686813"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0009",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Prima Energi Lestari",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": 4.21226,
+    "lng": 97.91468,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.petromindo.com/news/article/prima-energi-to-develop-biomass-power-plant-in-aceh",
+    "lat": "https://www.openstreetmap.org/relation/8922310",
+    "lng": "https://www.openstreetmap.org/relation/8922310",
+    "presisi": "https://www.openstreetmap.org/relation/8922310"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0175",
+   "isi": {
+    "lat": -3.3201,
+    "lng": 120.9859,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/1271814364",
+    "lng": "https://www.openstreetmap.org/node/1271814364",
+    "presisi": "https://www.openstreetmap.org/node/1271814364"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0359",
+   "isi": {
+    "lat": -1.63818,
+    "lng": 105.76959,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/2290465824",
+    "lng": "https://www.openstreetmap.org/node/2290465824",
+    "presisi": "https://www.openstreetmap.org/node/2290465824"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0328",
+   "isi": {
+    "lat": 5.89275,
+    "lng": 95.32258,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/9020791",
+    "lng": "https://www.openstreetmap.org/relation/9020791",
+    "presisi": "https://www.openstreetmap.org/relation/9020791"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0374",
+   "isi": {
+    "lat": -9.56802,
+    "lng": 124.90583,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/6392146270",
+    "lng": "https://www.openstreetmap.org/node/6392146270",
+    "presisi": "https://www.openstreetmap.org/node/6392146270"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0315",
+   "isi": {
+    "lat": -8.21729,
+    "lng": 124.51842,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/6392146271",
+    "lng": "https://www.openstreetmap.org/node/6392146271",
+    "presisi": "https://www.openstreetmap.org/node/6392146271"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0007",
+   "isi": {
+    "lat": 4.21226,
+    "lng": 97.91468,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/8922310",
+    "lng": "https://www.openstreetmap.org/relation/8922310",
+    "presisi": "https://www.openstreetmap.org/relation/8922310"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "rp_b0ca60c6",
+   "isi": {
+    "lat": -6.1352,
+    "lng": 106.89349,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/7626002",
+    "lng": "https://www.openstreetmap.org/relation/7626002",
+    "presisi": "https://www.openstreetmap.org/relation/7626002"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0025",
+   "isi": {
+    "lat": -5.76077,
+    "lng": 134.23348,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/4354695416",
+    "lng": "https://www.openstreetmap.org/node/4354695416",
+    "presisi": "https://www.openstreetmap.org/node/4354695416"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0023",
+   "isi": {
+    "lat": -2.22568,
+    "lng": 125.93553,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/9518587",
+    "lng": "https://www.openstreetmap.org/relation/9518587",
+    "presisi": "https://www.openstreetmap.org/relation/9518587"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0018",
+   "isi": {
+    "lat": 0.11536,
+    "lng": 109.44032,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/10617607",
+    "lng": "https://www.openstreetmap.org/relation/10617607",
+    "presisi": "https://www.openstreetmap.org/relation/10617607"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0381",
+   "isi": {
+    "prov": "Papua Barat",
+    "lat": -0.97768,
+    "lng": 133.7538,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://www.openstreetmap.org/relation/14905731",
+    "lat": "https://www.openstreetmap.org/relation/14905731",
+    "lng": "https://www.openstreetmap.org/relation/14905731",
+    "presisi": "https://www.openstreetmap.org/relation/14905731"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0382",
+   "isi": {
+    "prov": "Papua Barat Daya",
+    "lat": -0.71256,
+    "lng": 130.30345,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://www.openstreetmap.org/relation/14954983",
+    "lat": "https://www.openstreetmap.org/relation/14954983",
+    "lng": "https://www.openstreetmap.org/relation/14954983",
+    "presisi": "https://www.openstreetmap.org/relation/14954983"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0148",
+   "isi": {
+    "prov": "Papua",
+    "lat": -2.3957,
+    "lng": 137.81688,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://www.openstreetmap.org/relation/7754447",
+    "lat": "https://www.openstreetmap.org/relation/7754447",
+    "lng": "https://www.openstreetmap.org/relation/7754447",
+    "presisi": "https://www.openstreetmap.org/relation/7754447"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0145",
+   "isi": {
+    "prov": "Papua Pegunungan",
+    "lat": -4.18375,
+    "lng": 138.88724,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://www.openstreetmap.org/relation/8681673",
+    "lat": "https://www.openstreetmap.org/relation/8681673",
+    "lng": "https://www.openstreetmap.org/relation/8681673",
+    "presisi": "https://www.openstreetmap.org/relation/8681673"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0279",
+   "isi": {
+    "prov": "Papua Selatan"
+   },
+   "sumber": {
+    "prov": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0144",
+   "isi": {
+    "prov": "Papua",
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "prov": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121",
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121"
+   },
+   "ganti": []
+  }
+ ]
+}

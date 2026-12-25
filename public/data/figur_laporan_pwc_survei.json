@@ -1,0 +1,1047 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-pwcsv-investasi-ruptl": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2025",
+      "ipp": 114.0,
+      "pln": 72.4,
+      "trans": 43.2,
+      "dist": 15.1,
+      "bunga": 10.5
+     },
+     {
+      "label": "2026",
+      "ipp": 49.9,
+      "pln": 84.7,
+      "trans": 44.3,
+      "dist": 20.5,
+      "bunga": 10.9
+     },
+     {
+      "label": "2027",
+      "ipp": 95.5,
+      "pln": 59.5,
+      "trans": 43.0,
+      "dist": 19.7,
+      "bunga": 10.4
+     },
+     {
+      "label": "2028",
+      "ipp": 102.2,
+      "pln": 44.4,
+      "trans": 23.9,
+      "dist": 25.4,
+      "bunga": 7.5
+     },
+     {
+      "label": "2029",
+      "ipp": 78.0,
+      "pln": 45.3,
+      "trans": 36.7,
+      "dist": 25.0,
+      "bunga": 5.3
+     },
+     {
+      "label": "2030",
+      "ipp": 173.2,
+      "pln": 42.3,
+      "trans": 80.4,
+      "dist": 13.1,
+      "bunga": 7.3
+     },
+     {
+      "label": "2031",
+      "ipp": 309.7,
+      "pln": 47.2,
+      "trans": 54.1,
+      "dist": 13.4,
+      "bunga": 9.4
+     },
+     {
+      "label": "2032",
+      "ipp": 233.7,
+      "pln": 47.0,
+      "trans": 27.2,
+      "dist": 13.2,
+      "bunga": 7.2
+     },
+     {
+      "label": "2033",
+      "ipp": 331.0,
+      "pln": 62.8,
+      "trans": 19.1,
+      "dist": 14.1,
+      "bunga": 6.7
+     },
+     {
+      "label": "2034",
+      "ipp": 78.9,
+      "pln": 62.0,
+      "trans": 20.2,
+      "dist": 13.7,
+      "bunga": 6.1
+     }
+    ],
+    "seri": [
+     {
+      "k": "ipp",
+      "nama": {
+       "id": "Pembangkit swasta",
+       "en": "IPP generation",
+       "zh": "独立发电商电站"
+      }
+     },
+     {
+      "k": "pln",
+      "nama": {
+       "id": "Pembangkit PLN",
+       "en": "PLN generation",
+       "zh": "PLN电站"
+      }
+     },
+     {
+      "k": "trans",
+      "nama": {
+       "id": "Transmisi dan lainnya",
+       "en": "Transmission and other",
+       "zh": "输电及其他"
+      }
+     },
+     {
+      "k": "dist",
+      "nama": {
+       "id": "Distribusi dan listrik desa",
+       "en": "Distribution and rural power",
+       "zh": "配电与农村电气化"
+      }
+     },
+     {
+      "k": "bunga",
+      "nama": {
+       "id": "Bunga masa konstruksi",
+       "en": "Interest during construction",
+       "zh": "建设期利息"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 2780
+    }
+   }
+  },
+  "lp-pwcsv-irr": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "<8%",
+      "a": 3,
+      "b": 3
+     },
+     {
+      "label": "8-10%",
+      "a": 45,
+      "b": 18
+     },
+     {
+      "label": "10-12%",
+      "a": 18,
+      "b": 16
+     },
+     {
+      "label": "12-14%",
+      "a": 21,
+      "b": 34
+     },
+     {
+      "label": "14-16%",
+      "a": 13,
+      "b": 21
+     },
+     {
+      "label": ">16%",
+      "a": 0,
+      "b": 8
+     }
+    ],
+    "kepA": {
+     "id": "IRR proyek",
+     "en": "Project IRR",
+     "zh": "项目IRR"
+    },
+    "kepB": {
+     "id": "IRR ekuitas",
+     "en": "Equity IRR",
+     "zh": "股本IRR"
+    },
+    "ringkas": {
+     "nilai": 45
+    }
+   }
+  },
+  "lp-pwcsv-biaya-utang": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "<4%",
+      "v": 11
+     },
+     {
+      "label": "4-6%",
+      "v": 21
+     },
+     {
+      "label": "6-8%",
+      "v": 47
+     },
+     {
+      "label": "8-10%",
+      "v": 8
+     },
+     {
+      "label": ">10%",
+      "v": 3
+     }
+    ],
+    "ringkas": {
+     "nilai": 47
+    }
+   }
+  },
+  "lp-pwcsv-dampak-harga": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Sangat negatif",
+       "en": "Very negative",
+       "zh": "非常负面"
+      },
+      "v": 11
+     },
+     {
+      "label": {
+       "id": "Negatif",
+       "en": "Negative",
+       "zh": "负面"
+      },
+      "v": 50
+     },
+     {
+      "label": {
+       "id": "Netral",
+       "en": "Neutral",
+       "zh": "中性"
+      },
+      "v": 28
+     },
+     {
+      "label": {
+       "id": "Positif",
+       "en": "Positive",
+       "zh": "正面"
+      },
+      "v": 11
+     }
+    ],
+    "ringkas": {
+     "nilai": 61
+    }
+   }
+  },
+  "lp-pwcsv-mekanisme-harga": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tarif tetap (feed-in tariff)",
+       "en": "Feed-in tariff",
+       "zh": "固定上网电价"
+      },
+      "v": 45
+     },
+     {
+      "label": {
+       "id": "Penyesuaian harga selama kontrak",
+       "en": "Price adjustment during the contract",
+       "zh": "合同期内调价"
+      },
+      "v": 19
+     },
+     {
+      "label": {
+       "id": "Harga batas atas dan bawah",
+       "en": "Ceiling and floor prices",
+       "zh": "上下限电价"
+      },
+      "v": 16
+     },
+     {
+      "label": {
+       "id": "Premi di atas harga pasar (feed-in premium)",
+       "en": "Feed-in premium",
+       "zh": "溢价上网电价"
+      },
+      "v": 16
+     },
+     {
+      "label": {
+       "id": "Lelang terbalik",
+       "en": "Reverse auction",
+       "zh": "反向拍卖"
+      },
+      "v": 4
+     }
+    ],
+    "ringkas": {
+     "nilai": 45
+    }
+   }
+  },
+  "lp-pwcsv-hambatan-pjbl": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Negosiasi dan persetujuan lama",
+       "en": "Slow negotiation and approval",
+       "zh": "谈判与审批耗时长"
+      },
+      "v": 24
+     },
+     {
+      "label": {
+       "id": "Alokasi risiko tidak jelas",
+       "en": "Unclear risk allocation",
+       "zh": "风险分担不清"
+      },
+      "v": 20
+     },
+     {
+      "label": {
+       "id": "Banyak isu aturan belum tuntas",
+       "en": "Unresolved regulatory issues",
+       "zh": "法规问题悬而未决"
+      },
+      "v": 18
+     },
+     {
+      "label": {
+       "id": "Jadwal pengadaan tidak pasti",
+       "en": "Uncertain procurement schedule",
+       "zh": "招标时间表不确定"
+      },
+      "v": 12
+     },
+     {
+      "label": {
+       "id": "Tidak ada templat baku",
+       "en": "No standard template",
+       "zh": "缺少标准范本"
+      },
+      "v": 12
+     },
+     {
+      "label": {
+       "id": "Komunikasi dengan PLN terbatas",
+       "en": "Limited communication with PLN",
+       "zh": "与PLN沟通有限"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "Kurang transparan",
+       "en": "Lack of transparency",
+       "zh": "透明度不足"
+      },
+      "v": 4
+     }
+    ],
+    "ringkas": {
+     "nilai": 24
+    }
+   }
+  },
+  "lp-pwcsv-saran-pjbl": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Bakukan kontrak, batasi negosiasi, bagi risiko adil",
+       "en": "Standardise, limit negotiation, share risk fairly",
+       "zh": "标准化、限定谈判、公平分担风险"
+      },
+      "v": 42
+     },
+     {
+      "label": {
+       "id": "Tambah daya tarik (kredit karbon, tarif layak bank)",
+       "en": "Add appeal (carbon credits, bankable tariffs)",
+       "zh": "增加吸引力（碳信用、可融资电价）"
+      },
+      "v": 29
+     },
+     {
+      "label": {
+       "id": "Tetapkan klausul yang boleh dinegosiasikan",
+       "en": "Define which clauses are negotiable",
+       "zh": "明确可谈判条款"
+      },
+      "v": 18
+     },
+     {
+      "label": {
+       "id": "Perbaiki izin lahan dan penerimaan warga",
+       "en": "Improve land permits and social acceptance",
+       "zh": "改善用地许可与社会接受度"
+      },
+      "v": 11
+     }
+    ],
+    "ringkas": {
+     "nilai": 42
+    }
+   }
+  },
+  "lp-pwcsv-risiko-bankir": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Perubahan aturan dan kebijakan",
+       "en": "Regulation and policy change",
+       "zh": "法规与政策变动"
+      },
+      "v": 28
+     },
+     {
+      "label": {
+       "id": "Negosiasi batal atau tertunda",
+       "en": "Failed or delayed negotiation",
+       "zh": "谈判失败或拖延"
+      },
+      "v": 26
+     },
+     {
+      "label": {
+       "id": "Penyelesaian proyek",
+       "en": "Project completion",
+       "zh": "项目完工"
+      },
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Fluktuasi suku bunga",
+       "en": "Interest rate swings",
+       "zh": "利率波动"
+      },
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Risiko operasional",
+       "en": "Operating risk",
+       "zh": "运营风险"
+      },
+      "v": 7
+     },
+     {
+      "label": {
+       "id": "Larangan penjaminan aset dan kerugian negara",
+       "en": "Negative pledge and state-loss rules",
+       "zh": "资产抵押限制与国家损失条款"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Sumber daya (radiasi atau angin)",
+       "en": "Resource (irradiation or wind)",
+       "zh": "资源（辐照或风速）"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Kelayakan finansial",
+       "en": "Financial viability",
+       "zh": "财务可行性"
+      },
+      "v": 3
+     }
+    ],
+    "ringkas": {
+     "nilai": 28
+    }
+   }
+  },
+  "lp-pwcsv-harga-simpan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Kelayakan turun, sulit dibenarkan",
+       "en": "Viability falls, hard to justify",
+       "zh": "可行性下降、难以论证"
+      },
+      "v": 50
+     },
+     {
+      "label": {
+       "id": "Ketidakpastian dan risiko naik",
+       "en": "Uncertainty and risk rise",
+       "zh": "不确定性与风险上升"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Tidak berpengaruh besar",
+       "en": "No major effect",
+       "zh": "影响不大"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "Bagian penting yang belum jelas",
+       "en": "An important gap still unclear",
+       "zh": "重要环节仍不明确"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Tidak masalah bila menang lewat penawaran terbaik",
+       "en": "Fine if awarded on best bid",
+       "zh": "若按最优报价中标则无妨"
+      },
+      "v": 3
+     }
+    ],
+    "ringkas": {
+     "nilai": 50
+    }
+   }
+  },
+  "lp-pwcsv-prioritas": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Reformasi kontrak jual beli dan pengadaan",
+       "en": "Contract and procurement reform",
+       "zh": "购电协议与招标改革"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Menyesuaikan struktur tarif terbarukan",
+       "en": "Adjust renewable tariff structure",
+       "zh": "调整可再生能源电价结构"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Izin lahan dan penerimaan warga",
+       "en": "Land permits and social acceptance",
+       "zh": "用地许可与社会接受度"
+      },
+      "v": 26
+     },
+     {
+      "label": {
+       "id": "Perkuat kerja sama pemerintah dan badan usaha serta penjaminan",
+       "en": "Strengthen PPPs and guarantees",
+       "zh": "加强政企合作与担保"
+      },
+      "v": 13
+     },
+     {
+      "label": {
+       "id": "Subsidi proyek terbarukan",
+       "en": "Subsidise renewable projects",
+       "zh": "补贴可再生能源项目"
+      },
+      "v": 11
+     },
+     {
+      "label": {
+       "id": "Perizinan efektif dan transparan",
+       "en": "Efficient, transparent licensing",
+       "zh": "高效透明的许可"
+      },
+      "v": 8
+     },
+     {
+      "label": {
+       "id": "Kurangi insentif energi fosil",
+       "en": "Disincentives for fossil energy",
+       "zh": "抑制化石能源"
+      },
+      "v": 8
+     }
+    ],
+    "ringkas": {
+     "nilai": 34
+    }
+   }
+  },
+  "lp-pwcsv-insentif": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Mengetahui seluruh insentif",
+       "en": "Aware of all incentives",
+       "zh": "了解全部激励"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Pernah memakai insentif",
+       "en": "Have used an incentive",
+       "zh": "使用过激励"
+      },
+      "v": 29
+     },
+     {
+      "label": {
+       "id": "Pernah memakai libur pajak (PMK 130/2020)",
+       "en": "Have used a tax holiday (PMK 130/2020)",
+       "zh": "使用过免税期（PMK 130/2020）"
+      },
+      "v": 37
+     },
+     {
+      "label": {
+       "id": "Pernah memakai fasilitas PPh, PPN, bea masuk",
+       "en": "Have used income tax, VAT or duty facilities",
+       "zh": "使用过所得税、增值税或关税优惠"
+      },
+      "v": 42
+     }
+    ],
+    "ringkas": {
+     "nilai": 29
+    }
+   }
+  },
+  "lp-pwcsv-subsidi-fosil": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Sangat setuju",
+       "en": "Strongly agree",
+       "zh": "非常赞成"
+      },
+      "v": 47
+     },
+     {
+      "label": {
+       "id": "Setuju",
+       "en": "Agree",
+       "zh": "赞成"
+      },
+      "v": 18
+     },
+     {
+      "label": {
+       "id": "Netral",
+       "en": "Neutral",
+       "zh": "中立"
+      },
+      "v": 29
+     },
+     {
+      "label": {
+       "id": "Tidak setuju",
+       "en": "Disagree",
+       "zh": "不赞成"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Sangat tidak setuju",
+       "en": "Strongly disagree",
+       "zh": "非常不赞成"
+      },
+      "v": 3
+     }
+    ],
+    "ringkas": {
+     "nilai": 65
+    }
+   }
+  },
+  "lp-pwcsv-belanja-listrik": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Energi terbarukan",
+       "en": "Renewables",
+       "zh": "可再生能源"
+      },
+      "a": 1.2,
+      "b": 8.4
+     },
+     {
+      "label": {
+       "id": "Transmisi dan distribusi",
+       "en": "Transmission and distribution",
+       "zh": "输配电"
+      },
+      "a": 1.3,
+      "b": 4.6
+     },
+     {
+      "label": {
+       "id": "Pembangkit fosil",
+       "en": "Fossil generation",
+       "zh": "化石能源发电"
+      },
+      "a": 3.1,
+      "b": 2.0
+     },
+     {
+      "label": {
+       "id": "Nuklir",
+       "en": "Nuclear",
+       "zh": "核电"
+      },
+      "a": 0.0,
+      "b": 1.1
+     },
+     {
+      "label": {
+       "id": "Penyimpanan",
+       "en": "Storage",
+       "zh": "储能"
+      },
+      "a": 0.0,
+      "b": 0.5
+     }
+    ],
+    "kepA": {
+     "id": "2024",
+     "en": "2024",
+     "zh": "2024年"
+    },
+    "kepB": {
+     "id": "2050 (proyeksi)",
+     "en": "2050 (projected)",
+     "zh": "2050年（预测）"
+    },
+    "ringkas": {
+     "nilai": 8.4
+    }
+   }
+  },
+  "lp-pwcsv-lima-sektor": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Transportasi",
+       "en": "Transport",
+       "zh": "交通"
+      },
+      "a": 50.2,
+      "b": 148.0
+     },
+     {
+      "label": {
+       "id": "Air",
+       "en": "Water",
+       "zh": "水务"
+      },
+      "a": 5.6,
+      "b": 17.2
+     },
+     {
+      "label": {
+       "id": "Listrik",
+       "en": "Power",
+       "zh": "电力"
+      },
+      "a": 5.7,
+      "b": 16.6
+     },
+     {
+      "label": {
+       "id": "Sosial (kesehatan dan pendidikan)",
+       "en": "Social (health and education)",
+       "zh": "社会（卫生与教育）"
+      },
+      "a": 5.5,
+      "b": 15.2
+     },
+     {
+      "label": {
+       "id": "Digital",
+       "en": "Digital",
+       "zh": "数字"
+      },
+      "a": 3.2,
+      "b": 5.0
+     }
+    ],
+    "kepA": {
+     "id": "2024",
+     "en": "2024",
+     "zh": "2024年"
+    },
+    "kepB": {
+     "id": "2050 (proyeksi)",
+     "en": "2050 (projected)",
+     "zh": "2050年（预测）"
+    },
+    "ringkas": {
+     "nilai": 16.6
+    }
+   }
+  },
+  "lp-pwcsv-lintasan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2025",
+      "v": 120
+     },
+     {
+      "label": "2030",
+      "v": 160
+     },
+     {
+      "label": "2040",
+      "v": 222
+     },
+     {
+      "label": "2050",
+      "v": 291
+     }
+    ],
+    "ringkas": {
+     "nilai": 291
+    }
+   }
+  },
+  "lp-pwcsv-kpbu": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2017",
+      "fc": 5,
+      "tender": 17,
+      "tawar": 1,
+      "siap": 21
+     },
+     {
+      "label": "2018",
+      "fc": 2,
+      "tender": 8,
+      "tawar": 7,
+      "siap": 21
+     },
+     {
+      "label": "2019",
+      "fc": 4,
+      "tender": 9,
+      "tawar": 1,
+      "siap": 19
+     },
+     {
+      "label": "2020",
+      "fc": 2,
+      "tender": 15,
+      "tawar": 14,
+      "siap": 37
+     },
+     {
+      "label": "2021",
+      "fc": 4,
+      "tender": 21,
+      "tawar": 7,
+      "siap": 55
+     },
+     {
+      "label": "2022",
+      "fc": 6,
+      "tender": 20,
+      "tawar": 3,
+      "siap": 44
+     },
+     {
+      "label": "2023",
+      "fc": 0,
+      "tender": 18,
+      "tawar": 2,
+      "siap": 50
+     },
+     {
+      "label": "2024",
+      "fc": 3,
+      "tender": 43,
+      "tawar": 13,
+      "siap": 44
+     },
+     {
+      "label": "2025",
+      "fc": 9,
+      "tender": 48,
+      "tawar": 9,
+      "siap": 31
+     }
+    ],
+    "seri": [
+     {
+      "k": "fc",
+      "nama": {
+       "id": "Sudah dibiayai",
+       "en": "Financial close",
+       "zh": "已融资关闭"
+      }
+     },
+     {
+      "k": "tender",
+      "nama": {
+       "id": "Sudah ditender",
+       "en": "Tendered",
+       "zh": "已招标"
+      }
+     },
+     {
+      "k": "tawar",
+      "nama": {
+       "id": "Siap ditawarkan",
+       "en": "Ready to offer",
+       "zh": "可招标"
+      }
+     },
+     {
+      "k": "siap",
+      "nama": {
+       "id": "Disiapkan",
+       "en": "Under preparation",
+       "zh": "准备中"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 9
+    }
+   }
+  },
+  "lp-pwcsv-batubara": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Produksi",
+       "en": "Production",
+       "zh": "产量"
+      },
+      "a": 16.92,
+      "b": 15.01
+     },
+     {
+      "label": {
+       "id": "Konsumsi dalam negeri",
+       "en": "Domestic consumption",
+       "zh": "国内消费"
+      },
+      "a": 6.36,
+      "b": 8.49
+     }
+    ],
+    "kepA": {
+     "id": "2024",
+     "en": "2024",
+     "zh": "2024年"
+    },
+    "kepB": {
+     "id": "2035 (proyeksi)",
+     "en": "2035 (projected)",
+     "zh": "2035年（预测）"
+    },
+    "ringkas": {
+     "nilai": 8.49
+    }
+   }
+  },
+  "lp-pwcsv-fosil-sektor": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业"
+      },
+      "bakar": 39,
+      "listrik": 5
+     },
+     {
+      "label": {
+       "id": "Transportasi",
+       "en": "Transport",
+       "zh": "交通"
+      },
+      "bakar": 32,
+      "listrik": null
+     },
+     {
+      "label": {
+       "id": "Rumah tangga",
+       "en": "Households",
+       "zh": "居民"
+      },
+      "bakar": 6,
+      "listrik": 6
+     },
+     {
+      "label": {
+       "id": "Komersial",
+       "en": "Commercial",
+       "zh": "商业"
+      },
+      "bakar": null,
+      "listrik": 4
+     }
+    ],
+    "seri": [
+     {
+      "k": "bakar",
+      "nama": {
+       "id": "Bahan bakar fosil langsung",
+       "en": "Direct fossil fuels",
+       "zh": "直接化石燃料"
+      }
+     },
+     {
+      "k": "listrik",
+      "nama": {
+       "id": "Listrik dari fosil",
+       "en": "Fossil-based electricity",
+       "zh": "化石发电电力"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 76
+    }
+   }
+  }
+ }
+}

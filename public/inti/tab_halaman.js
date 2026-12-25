@@ -27,7 +27,7 @@ export function tabHalaman(wadah, { label, tab, judul: kunciJudul }) {
   const dariHash = () => {
     const h = location.hash;
     const q = new URLSearchParams(location.search).get("tab");
-    return tab.find((d) => (d.cocok ? d.cocok(h) : h === "#" + (d.hash || d.k))) || tab.find((d) => d.k === q) || tab[0];
+    return tab.find((d) => (d.cocok ? d.cocok(h) : h === "#" + (d.hash || d.k) || d.lama?.includes(h.slice(1)))) || tab.find((d) => d.k === q || d.lama?.includes(q)) || tab[0];
   };
   const gagal = new Set(); // tab yang muat()-nya ditolak; tetap galat sampai halaman dimuat ulang
   const tulisHash = (d) => {

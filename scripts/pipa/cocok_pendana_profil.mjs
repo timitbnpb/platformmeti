@@ -9,6 +9,7 @@
 //   node scripts/pipa/cocok_pendana_profil.mjs
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 const TEK = ['surya', 'bayu', 'hidro', 'panas-bumi', 'bioenergi', 'biomassa-sampah', 'penyimpanan', 'hidrogen', 'nuklir']; // = cocok_rumus.js
@@ -64,6 +65,7 @@ export function bangun(pendanaan) {
     hasil.push(b);
   }
   hasil.sort((a, b) => a.nama.localeCompare(b.nama) || a.id.localeCompare(b.id));
+  for (const p of bacaPelengkap('pendana_profil.json')) pasang({ baris: hasil }, p);
   return {
     lapis: 'publik', dibangun_pada: pendanaan.dibangun_pada, tingkat_bukti: 'turunan',
     label: 'Kecocokan data, bukan rekomendasi atau jaminan pendanaan',

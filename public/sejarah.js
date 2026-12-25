@@ -46,7 +46,7 @@ function isiLinimasa() {
   if (st.tampil === "lajur") return gambarLajur($("sj-daftar"), { peristiwa: a, semua: d.peristiwa, kategori: d.kategori.filter((k) => !st.kat.size || st.kat.has(k)), dekade: st.dek, ikonKat: IK_KAT, judul: (e) => L(e.judul), tglTeks, kartuHtml: kartu });
   const per = new Map();
   for (const e of a) (per.get(e.dekade) ?? per.set(e.dekade, []).get(e.dekade)).push(e);
-  $("sj-daftar").innerHTML = [...per].map(([dk, es]) => `<section class="sj-dekade" aria-labelledby="dk-${dk}"><h3 id="dk-${dk}" class="sj-dh">${ikon("tahun", 18)}${esc(dekadeLabel(dk))}<span class="jm-bantu">${esc(tt("n_peristiwa", { n: es.length }))}</span></h3><ol class="sj-gar">${es.map(kartu).join("")}</ol></section>`).join("");
+  $("sj-daftar").innerHTML = [...per].map(([dk, es], i, semua) => `<details class="sj-dekade"${i === semua.length - 1 || per.size < 5 ? " open" : ""}><summary><h3 id="dk-${dk}" class="sj-dh">${ikon("tahun", 18)}${esc(dekadeLabel(dk))}<span class="jm-bantu">${esc(tt("n_peristiwa", { n: es.length }))}</span></h3></summary><ol class="sj-gar">${es.map(kartu).join("")}</ol></details>`).join("");
 }
 function chipsHtml() {
   const hit = (k) => d.peristiwa.filter((e) => e.kat === k).length;
@@ -107,7 +107,7 @@ function ubin() {
   $("ubin").innerHTML = ubinHtml([
     { ikon: "linimasa", nilai: num(d.jumlah), label: tt("ubin.peristiwa"), href: "#linimasa" },
     { ikon: "tahun", nilai: num(d.peristiwa.at(-1).tahun - d.peristiwa[0].tahun), satuan: tt("satuan.tahun"), label: tt("ubin.rentang", { a: d.peristiwa[0].tahun, b: d.peristiwa.at(-1).tahun }), href: "#linimasa" },
-    { ikon: "petir", nilai: num(total / 1000, 1), satuan: tt("satuan.gw"), label: tt("ubin.kap", { tahun: k.tahun[i] }), href: "#kapasitas" },
+    { ikon: "petir", nilai: num(total / 1000, 1), satuan: tt("satuan.gw"), label: tt("ubin.kap", { tahun: k.tahun[i] }) + " (IRENA)", href: "#kapasitas" },
   ]);
 }
 function gambar() {

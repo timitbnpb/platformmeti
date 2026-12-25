@@ -1,4 +1,4 @@
-/* Grafik berita (porting dari poskokarhutla banjir/berita.js: batang per hari + batang mendatar).
+/* Grafik berita (batang per hari + batang mendatar).
    ponytail: modul lokal; gabungkan ke public/grafik.js bila agent lain sudah menyediakannya. Warna lewat kelas, bukan hex. */
 import { esc } from "/inti/umum.js";
 import { t, angka, tanggal } from "/i18n.js";

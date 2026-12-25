@@ -26,11 +26,11 @@ export function bangunSemua() {
     sumber: [{ id: 's-comtrade-bulanan', judul: 'UN Comtrade, impor dan ekspor bulanan Indonesia (pelapor 360), HS EBT, API publik /preview', penerbit: 'United Nations Statistics Division (UN Comtrade)', tahun: 2026, url: 'https://comtradeapi.un.org', lisensi: 'Data publik UN Comtrade, dikutip dengan atribusi', tingkat_bukti: 'resmi', tanggal_ambil: TANGGAL }],
     bulan_terakhir: bulanTerakhir, bulan_terambil_per_hs: adaPerHs, baris: bulanan,
     meta: { celah: [
-      `Cakupan belum penuh: kuota API /preview berhenti dengan 403 setelah sekitar 130 panggilan per sesi (aturan panen: berhenti). Bulan terambil per HS: ${Object.entries(adaPerHs).map(([h, n]) => h + '=' + n).join(', ')} dari 58 yang direncanakan (2022-01 sampai 2026-10). Lanjutkan dengan scripts/panen/data_pemerintah_comtrade.mjs (berkas yang ada dilewati).`,
+      `Cakupan belum penuh: kuota API /preview terbatas. Bulan terambil per HS: ${Object.entries(adaPerHs).map(([h, n]) => h + '=' + n).join(', ')} dari 58 yang direncanakan (2022-01 sampai 2026-10).`,
       'API publik /preview Comtrade tanpa kunci: satu periode per panggilan, tanpa rincian 8 digit; nilai bisa direvisi.',
       'Bulan tanpa baris = belum dilaporkan Indonesia ke Comtrade atau tidak ada perdagangan; bukan bukti nol. Bulan terakhir tersedia bergantung pelaporan.',
       'HS 8410 (turbin hidrolik) dan 8419 (mesin pemanas-pendingin, termasuk pemanas air surya) mencakup barang non-EBT; HS 8504.40 memuat pengisi daya dan UPS; HS 8507.60 memuat semua baterai litium-ion.',
-      'HS 8541.42 dan 8541.43 baru ada sejak HS 2022, sehingga seri mulai 2022-01; tidak bisa disambung ke 8541.40 di dagang_komponen.json sebelum 2022.',
+      'HS 8541.42 dan 8541.43 baru ada sejak HS 2022, sehingga seri mulai 2022-01; tidak bisa disambung ke 8541.40 pada data dagang komponen sebelum 2022.',
       'Per baris hanya 15 mitra teratas; sisanya di lainnya_usd. Berat bersih (kg) bisa kosong untuk sebagian kode.',
     ] },
   });
@@ -50,8 +50,8 @@ export function bangunSemua() {
       'Realisasi investasi berasal dari laporan LKPM perusahaan menengah-besar; belum mencakup usaha kecil, dan PMA/PMDN menurut izin, bukan menurut sumber dana akhir.',
       'Negara asal PMA memuat negara perantara pajak (Hongkong, Singapura, Mauritius, BVI, Seychelles); bukan selalu pemilik akhir.',
       'Jumlah izin per sektor tidak ada di berkas ini; kolom baris = jumlah rekaman (kab/kota x KBLI x negara), bukan jumlah proyek atau izin.',
-      'Triwulan yang tidak muncul di triwulan_tersedia belum terbit di data.bkpm.go.id saat panen (mis. 2026 T4).',
-      'KBLI 26/27 (industri komputer-elektronik, peralatan listrik) di industri_peralatan_elektronik mencakup barang non-EBT; hanya proksi.',
+      'Triwulan yang tidak muncul belum terbit di data.bkpm.go.id saat data diambil (mis. 2026 T4).',
+      'KBLI 26/27 (industri komputer-elektronik, peralatan listrik) pada industri peralatan listrik dan elektronik mencakup barang non-EBT; hanya proksi.',
     ] },
   });
   // 3. IEA

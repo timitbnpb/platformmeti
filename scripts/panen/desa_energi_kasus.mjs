@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pasang, bacaPelengkap } from '../pipa/pelengkap.mjs';
 
 const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const PENYEBAB = ['komponen', 'biaya', 'kelembagaan', 'sdm', 'bencana', 'jaringan_pln', 'beban', 'tak_diketahui'];
@@ -75,6 +76,7 @@ export function bangun() {
       lokasi: { lat: k.lat, lng: k.lng, presisi: k.presisi, catatan: k.presisi === 'kabupaten' ? 'pusat kabupaten perkiraan, bukan lokasi desa' : 'pusat provinsi perkiraan, kabupaten tidak disebut sumber' },
       sumber: { ...S[sk] }, tingkat_bukti: 'berita' };
   });
+  for (const p of bacaPelengkap('desa_energi_mandiri.json')) pasang({ baris }, p);
   return {
     lapis: 'desa_energi_mandiri', tanggal_ambil: '2026-11-08', tingkat_bukti: 'berita', jumlah: baris.length,
     nasional: { sumber: { judul: 'Terkendala sumber daya manusia, beberapa pembangkit listrik EBT rusak', penerbit: 'Katadata', tanggal: '2018-12-10', url: 'https://katadata.co.id/berita/energi/5e9a558d01a63/terkendala-sumber-daya-manusia-beberapa-pembangkit-listrik-ebt-rusak' }, unit: 719, persen_rusak: 5, catatan: 'Pernyataan pejabat Ditjen EBTKE ESDM, Desember 2018: sekitar 5 persen dari 719 unit PLTMH dan PLTS desa rusak.' },

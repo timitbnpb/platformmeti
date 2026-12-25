@@ -23,7 +23,9 @@ const PER = 10;
 const num = (n, d = 0) => angka(n, { desimal: d });
 
 const namaTw = (p) => tt("tw.periode", { q: p.slice(-1), tahun: p.slice(0, 4) });
-const namaPeriode = (jenis, p) => (jenis === "triwulanan" ? namaTw(p) : jenis === "tahunan" ? p : new Intl.DateTimeFormat(bahasa(), { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(p + "-01T00:00:00Z")));
+const bulanTeks = (p) => new Intl.DateTimeFormat(bahasa(), { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(p + "-01T00:00:00Z"));
+const belumPenuh = (p) => p === S.idx?.sebagian; // bulan berjalan: ditandai dan tidak dibandingkan
+const namaPeriode = (jenis, p) => (jenis === "triwulanan" ? namaTw(p) : jenis === "tahunan" ? p : belumPenuh(p) ? t("rp.sebagian", { bulan: bulanTeks(p) }) : bulanTeks(p));
 const namaTek = (k) => (ada("an.tek." + k) ? t("an.tek." + k) : k);
 const kosong = (alasanKunci) => `<span class="rp-kosong" title="${esc(t(alasanKunci))}" tabindex="0">-</span>`;
 const sel = (label, isi, kelas = "") => `<td data-label="${esc(label)}"${kelas ? ` class="${kelas}"` : ""}>${isi}</td>`;
@@ -45,6 +47,7 @@ function isiTabel(id) {
 
 /* ---------- perbandingan: hanya metrik sebanding ---------- */
 const bulanKe = (p) => (/^\d{4}$/.test(p) ? p + "-12" : p);
+const catRegHtml = (r) => (r.regSampai ? `<p class="rp-cat">${ikon("info", 16)}<span>${esc(t("rp.reg_sampai", { tgl: tanggal(r.regSampai) }))}</span></p>` : "");
 function kartuBanding(r) {
   const sejak = r.cakupan?.berita_sejak || "", b = r.banding, th = r.jenis === "tahunan", berjalan = th && String(r.periode) === String(r.dibekukan).slice(0, 4);
   const lalu = namaPeriode(r.jenis, b.periode_lalu);
@@ -56,13 +59,13 @@ function kartuBanding(r) {
     else { const d = Math.round((now - prev) * 10) / 10; pil = `<span class="jm-pil ${d > 0 ? "jm-pil-ok" : d < 0 ? "jm-pil-bad" : ""}">${d > 0 ? "+" : ""}${esc(num(d, d % 1 ? 1 : 0))}</span>`; }
     baris.push(`<li class="rp-bk"><span class="rp-bk-ik">${ikon(ik, 20)}</span><div class="rp-bk-t"><span class="rp-bk-l">${esc(t(kunci))}</span><b class="rp-bk-n">${now == null ? kosong("rp.kosong.nilai") : esc(num(now, now % 1 ? 1 : 0))}</b><small>${esc(t("rp.bd.lalu", { p: lalu, n: prev == null ? "-" : num(prev, prev % 1 ? 1 : 0) }))}</small></div>${pil}</li>`);
   };
-  const tipBerita = t("rp.bd.tip_berita", { sejak });
+  const tipBerita = t("rp.bd.tip_berita", { sejak }), takPenuh = !th && belumPenuh(r.periode) ? t("rp.bd.tip_sebagian") : "";
   const berBelum = sejak && bulanKe(b.periode_lalu) < sejak;
-  metrik("rp.u.berita", "berita", bulanKe(r.periode) < sejak ? null : b.berita[0], berBelum ? null : b.berita[1], { tak: bulanKe(r.periode) < sejak || berBelum ? tipBerita : "" });
-  metrik("rp.u.reg", "regulasi", b.regulasi[0], b.regulasi[1]);
-  metrik("rp.u.tender", "palu", b.tender[0], b.tender[1]);
+  metrik("rp.u.reg", "regulasi", b.regulasi[0], b.regulasi[1], { tak: takPenuh });
+  metrik("rp.u.tender", "palu", b.tender[0], b.tender[1], { tak: takPenuh });
+  metrik("rp.u.berita", "berita", bulanKe(r.periode) < sejak ? null : b.berita[0], berBelum ? null : b.berita[1], { tak: takPenuh || (bulanKe(r.periode) < sejak || berBelum ? tipBerita : "") });
   if (th) metrik("rp.u.mw", "proyek", berjalan ? null : b.mw_baru?.[0] ?? null, b.mw_baru?.[1] ?? null, { tak: berjalan ? t("rp.bd.tip_berjalan") : "", catatan: t("rp.bd.tip_cod") });
-  return `<section class="rp-bag rp-banding" aria-labelledby="rpBd"><h2 id="rpBd" class="rp-h2">${ikon("tingkat", 20)}<span>${esc(t("rp.bd.j", { p: lalu }))}</span></h2><ul class="rp-bks">${baris.join("")}</ul>${(th && berjalan) || bulanKe(b.periode_lalu) < sejak ? `<p class="rp-cat">${ikon("info", 14)}<span>${esc(berjalan ? t("rp.bd.tip_berjalan") : tipBerita)}</span></p>` : ""}</section>`;
+  return `<section class="rp-bag rp-banding" aria-labelledby="rpBd"><h2 id="rpBd" class="rp-h2">${ikon("tingkat", 20)}<span>${esc(t("rp.bd.j", { p: lalu }))}</span></h2><ul class="rp-bks">${baris.join("")}</ul>${catRegHtml(r)}${(th && berjalan) || bulanKe(b.periode_lalu) < sejak ? `<p class="rp-cat">${ikon("info", 14)}<span>${esc(berjalan ? t("rp.bd.tip_berjalan") : tipBerita)}</span></p>` : ""}</section>`;
 }
 
 function ubinData(r) {
@@ -79,7 +82,7 @@ function ubinData(r) {
 function dataGrafik(r) {
   return r.jenis === "tahunan" && r.kapasitas_baru?.length
     ? { satuan: "MW", judul: t("rp.g.mw"), kol: r.kapasitas_baru.map((g) => ({ label: namaTek(g.teknologi), v: g.mw })) }
-    : { satuan: "", judul: t("rp.g.aktivitas"), kol: [{ label: t("rp.u.berita"), v: r.ubin.berita || 0 }, { label: t("rp.u.reg"), v: r.ubin.regulasi || 0 }, { label: t("rp.u.tender"), v: r.ubin.tender || 0 }] };
+    : { satuan: "", judul: t("rp.g.aktivitas"), kol: [{ label: t("rp.u.reg"), v: r.ubin.regulasi }, { label: t("rp.u.tender"), v: r.ubin.tender || 0 }, { label: t("rp.u.berita"), v: r.ubin.berita || 0 }].filter((k) => k.v != null) };
 }
 function grafikSvg(g) {
   const maks = Math.max(1, ...g.kol.map((k) => k.v)), W = 360, H = 190, dasar = 150, lebar = Math.min(48, (W - 20) / g.kol.length - 10), langkah = (W - 20) / g.kol.length;
@@ -261,7 +264,14 @@ async function referensi() {
   if (S.ref) return;
   const [orgs, reg, proyek] = await Promise.all([muatData("organisasi.json").then((o) => o.baris).catch(() => []), muatData("regulasi.json").then((o) => new Map(o.baris.map((x) => [x.id, x]))).catch(() => new Map()), muatData("proyek.json").then((o) => o.baris).catch(() => [])]);
   const pemb = proyek.filter((x) => !/^wb_/.test(x.id));
-  S.ref = { orgs, reg, pembTotal: pemb.length, pembDenganNilai: pemb.filter((x) => (x.nilai_investasi || []).length).length };
+  S.ref = { orgs, reg, regSampai: [...reg.values()].reduce((m, x) => (x.tanggal_ditetapkan > m ? x.tanggal_ditetapkan : m), ""), pembTotal: pemb.length, pembDenganNilai: pemb.filter((x) => (x.nilai_investasi || []).length).length };
+}
+
+/* periode sesudah tanggal aturan terbaru di data: kosong, bukan 0 */
+function batasiRegulasi(r) {
+  const sampai = S.ref.regSampai, lewat = (p) => !!sampai && String(p) > sampai.slice(0, String(p).length);
+  if (lewat(r.periode)) { r.ubin.regulasi = null; r.banding.regulasi[0] = null; r.regSampai = sampai; }
+  if (lewat(r.banding.periode_lalu)) r.banding.regulasi[1] = null;
 }
 
 let urutTampil = 0; /* klik beruntun: hanya permintaan terakhir yang boleh merender */
@@ -273,13 +283,13 @@ async function tampil(jenis, periode) {
   isi.innerHTML = hantuHtml(6);
   try { r = await muatData(`rapor/${periode}.json`); if (jenis !== "triwulanan") await referensi(); else S.tw = await Promise.all(S.idx.triwulanan.slice(0, 4).map((p) => muatData(`rapor/${p}.json`).catch(() => null))); } catch (e) { return no === urutTampil ? tampilGalat(isi, () => tampil(jenis, periode)) : undefined; }
   if (no !== urutTampil) return;
-  S.r = r;
+  S.r = r; if (jenis !== "triwulanan") batasiRegulasi(S.r);
   khUbin("rpUbin", ubinData(S.r).filter((u) => u.nilai !== "-")); /* ubin tanpa nilai disembunyikan */
   TB.clear();
   kepala(S.r, jenis, periode);
   isi.innerHTML = (jenis === "triwulanan" ? badanTriwulan(S.r) : badanRapor(S.r)) + `<div id="rpJanji"></div>` + arsipHtml();
   import("/rapor_janji.js").then((m) => m.pasangJanji($("rpJanji"))).catch(() => {}); /* F65-113: kartu skor target vs realisasi, dimuat malas */
-  document.title = $("rpKhJ").textContent + " | Direktori METI";
+  if (!$("pnRapor")?.hidden) document.title = $("rpKhJ").textContent + " | Direktori METI"; // muat yang selesai sesudah pindah tab tidak mengganti judul
 }
 
 async function mulai() {
@@ -287,7 +297,7 @@ async function mulai() {
   try { S.idx = await muatData("rapor/indeks.json"); } catch (e) { return tampilGalat($("rpIsi"), mulai); }
   await muatTeks("rapor").catch(() => { S.idx.triwulanan = []; }); // tanpa kamus, jenis triwulanan tidak ditawarkan
   const h = decodeURIComponent(location.hash.slice(1)), jenis = S.idx.tahunan.includes(h) ? "tahunan" : S.idx.triwulanan?.includes(h) ? "triwulanan" : "bulanan";
-  await tampil(jenis, S.idx[jenis].includes(h) ? h : S.idx.bulanan[0]);
+  await tampil(jenis, S.idx[jenis].includes(h) ? h : S.idx.bulanan.find((p) => !belumPenuh(p)) ?? S.idx.bulanan[0]);
   const klik = (e) => {
     const hl = e.target.closest("[data-hal]");
     if (hl && !hl.disabled) { const w = hl.closest("[data-rt]"); if (w) { const s = TB.get(w.dataset.rt); s.hal = +hl.dataset.hal; sorotHalaman(hl, s.hal); w.innerHTML = isiTabel(w.dataset.rt); w.scrollIntoView({ block: "nearest" }); return; } }

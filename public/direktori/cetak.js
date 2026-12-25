@@ -20,7 +20,7 @@ export default function pasang(INTI) {
     const total = L.lebar.reduce((a, b) => a + b, 0);   // lebar kolom dibagi proporsional ke 15.000 dxa (A4 lanskap)
     return new Blob([buatDocx({judul: L.judul, subjudul: kepala.slice(1).join(". "), kolom: L.kol.map((judul, i) => ({judul, lebar: Math.round(L.lebar[i] / total * 15000)})), baris: L.baris})], {type: TIPE.docx});
   }
-  /* PDF daftar pendek pakar: halaman cetak HTML meniru bahasa visual pangantara/lib/pdf/kit.ts (band navy gradien, garis aksen 2 px, kepala kolom navy rata tengah berulang, zebra, grid, "Hal n dari m"); foto dan logo tampil tanpa CORS lewat iframe + window.print() */
+  /* PDF daftar pendek pakar: halaman cetak HTML (band navy gradien, garis aksen 2 px, kepala kolom navy rata tengah berulang, zebra, grid, "Hal n dari m"); foto dan logo tampil tanpa CORS lewat iframe + window.print() */
   const CSS_CETAK = `@page{size:A4 landscape;margin:12mm 12mm 16mm;@bottom-left{content:"Direktori METI. Sumber data: OpenAlex, SINTA, ORCID";font:8px Roboto,Arial,sans-serif;color:var(--line-ctl)}@bottom-right{content:"Hal " counter(page) " dari " counter(pages);font:8px Roboto,Arial,sans-serif;color:var(--line-ctl)}}
 *{box-sizing:border-box}body{margin:0;font:9.5px/1.35 Roboto,Arial,Helvetica,sans-serif;color:var(--data1);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 svg.ak-ikon{width:10px;height:10px;fill:none;stroke:var(--w,currentColor);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}

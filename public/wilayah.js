@@ -56,9 +56,9 @@ function jawab() {
   const tot = urut.reduce((x, p) => x + p.terpasang_mw.nilai, 0), rued = data.baris.filter((p) => p.rued.perda).length;
   $("jawab").textContent = t("wl.kh.lead");
   $("ubin").innerHTML = ubinHtml([
-    { ikon: "analisis", nilai: num(a.terpasang_mw.nilai, 0), satuan: "MW", label: t("wl.kh.u1", { nama: a.nama }), href: "#h-peta" },
-    { ikon: "regulasi", nilai: num(rued), satuan: t("wl.kh.u2s", { n: data.baris.length }), label: t("wl.kh.u2"), href: "#h-urut" },
-    { ikon: "peta", nilai: num((a.terpasang_mw.nilai / tot) * 100, 0), satuan: "%", label: t("wl.kh.u3", { nama: a.nama }), href: "#h-urut", turunan: true },
+    { ikon: "analisis", nilai: num(a.terpasang_mw.nilai, 0), satuan: "MW", label: t("wl.kh.u1", { nama: a.nama }), href: "#peta" },
+    { ikon: "regulasi", nilai: num(rued), satuan: t("wl.kh.u2s", { n: data.baris.length }), label: t("wl.kh.u2"), href: "#urutan" },
+    { ikon: "peta", nilai: num((a.terpasang_mw.nilai / tot) * 100, 0), satuan: "%", label: t("wl.kh.u3", { nama: a.nama }), href: "#urutan", turunan: true },
   ]);
 }
 
@@ -67,7 +67,7 @@ function kartu() {
   const jp = B.reduce((s, p) => s + p.jumlah_proyek, 0);
   $("kartu").innerHTML =
     kartuHtml({ ikon: "analisis", judul: t("wl.k.terpasang"), nilai: num(tp.reduce((s, p) => s + p.terpasang_mw.nilai, 0), 0), satuan: "MW", turunan: true, penyebut: t("wl.sub_prov", { n: tp.length, total: B.length }), sumber: sumberHtml(tp[0]?.terpasang_mw) }) +
-    kartuHtml({ ikon: "peta", judul: t("wl.k.potensi"), nilai: num(pb.reduce((s, p) => s + p.potensi_panas_bumi.nilai, 0), 0), satuan: "MW", turunan: true, penyebut: t("wl.sub_prov", { n: pb.length, total: B.length }), sumber: sumberHtml(pb[0]?.potensi_panas_bumi) }) +
+    kartuHtml({ ikon: "peta", judul: t("wl.k.potensi"), nilai: num(pb.reduce((s, p) => s + p.potensi_panas_bumi.nilai, 0), 0), satuan: "MW", turunan: true, penyebut: t("wl.sub_panas", { n: pb.length, total: B.length }), sumber: sumberHtml(pb[0]?.potensi_panas_bumi) }) +
     kartuHtml({ ikon: "proyek", judul: t("wl.k.proyek"), nilai: num(jp), satuan: t("wl.proyek_sat"), penyebut: t("wl.tanpa_prov", { n: data.proyek_tanpa_provinsi }), sumber: sumberHtml({ sumber: t("wl.sumber_proyek"), tanggal: data.dibangun_pada }) }) +
     kartuHtml({ ikon: "regulasi", judul: t("wl.k.rued"), nilai: num(B.filter((p) => p.rued.perda).length), satuan: t("wl.prov_sat"), penyebut: t("wl.sub_prov", { n: B.filter((p) => p.rued.perda).length, total: B.length }), sumber: sumberHtml({ sumber: t("wl.sumber_rued"), tanggal: B.find((p) => p.rued.tanggal)?.rued.tanggal }) });
 }
@@ -84,6 +84,7 @@ function kelasPeta(m) {
 
 function urutan() {
   const m = metrik, B = urutM(m);
+  const kolNilai = m !== "rued"; // metrik RUED: kolom Perda sudah memuat nilainya
   const th = (k, s = "") => `<th class="${s}">${esc(t(k))}</th>`;
   const rr = (p) => { if (!p.rued.perda) return null; const [no, th] = p.rued.perda.split("/"), x = p.perda.find((q) => q.nomor === no && String(q.tahun) === th); return x && REG.get(x.id); };
   const perda = (p) => {
@@ -92,9 +93,9 @@ function urutan() {
     return r ? `<a class="jm-pil jm-wl-perda" href="/regulasi?id=${encodeURIComponent(r.id)}">${isi}</a>` : u ? `<a class="jm-pil jm-wl-perda" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${isi}</a>` : `<span class="jm-pil jm-wl-perda">${isi}</span>`;
   };
   const dok = (p) => (p.rued.perda ? `<span class="jm-wl-pd">${unduhRegHtml(rr(p) || { url_sumber: p.rued.url, judul: t("wl.rued_ada", { perda: p.rued.perda }) })}</span>` : `<span class="jm-wl-belum">-</span>`);
-  $("urutan").innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-wl-tabel"><colgroup><col class="jm-wl-c1"><col><col class="jm-wl-c3"><col class="jm-wl-c4"><col class="jm-wl-c5"></colgroup><thead><tr><th>#</th>${th("wl.col.prov")}<th class="jm-num">${esc(t("wl.m." + m))}</th>${th("wl.col.rued")}${th("wl.col.dok", "jm-tengah")}</tr></thead><tbody>${B.map((p, i) => {
+  $("urutan").innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-wl-tabel"><colgroup><col class="jm-wl-c1"><col>${kolNilai ? '<col class="jm-wl-c3">' : ""}<col class="jm-wl-c4"><col class="jm-wl-c5"></colgroup><thead><tr><th>#</th>${th("wl.col.prov")}${kolNilai ? `<th class="jm-num">${esc(t("wl.m." + m))}</th>` : ""}${th("wl.col.rued")}${th("wl.col.dok", "jm-tengah")}</tr></thead><tbody>${B.map((p, i) => {
     const v = METRIK[m].ambil(p), lbl = (k) => esc(t(k));
-    return `<tr data-href="/wilayah?prov=${esc(p.kode)}"><td data-label="#"><span class="jm-wl-no">${i + 1}</span></td><td data-label="${lbl("wl.col.prov")}"><a class="jm-wl-nama" href="/wilayah?prov=${esc(p.kode)}">${lambang(p)}<span>${esc(p.nama)}</span></a></td><td data-label="${esc(t("wl.col.nilai"))}" class="jm-num"><b class="jm-wl-nil">${esc(nilaiTeks(m, p))}</b></td><td data-label="${lbl("wl.col.rued")}">${perda(p)}</td><td data-label="${lbl("wl.col.dok")}" class="jm-tengah">${dok(p)}</td></tr>`;
+    return `<tr data-href="/wilayah?prov=${esc(p.kode)}"><td data-label="#"><span class="jm-wl-no">${i + 1}</span></td><td data-label="${lbl("wl.col.prov")}"><a class="jm-wl-nama" href="/wilayah?prov=${esc(p.kode)}">${lambang(p)}<span>${esc(p.nama)}</span></a></td>${kolNilai ? `<td data-label="${esc(t("wl.col.nilai"))}" class="jm-num"><b class="jm-wl-nil">${esc(nilaiTeks(m, p))}</b></td>` : ""}<td data-label="${lbl("wl.col.rued")}">${perda(p)}</td><td data-label="${lbl("wl.col.dok")}" class="jm-tengah">${dok(p)}</td></tr>`;
   }).join("")}</tbody></table></div>`;
   pasangBar($("urutan"));
 }
@@ -106,14 +107,15 @@ function legenda() {
   $("lg-isi").innerHTML = `<div class="jm-wl-rp"><div class="jm-wl-rp-s">${rentang.map((r) => `<span><i class="jm-wl-k${r.k}" aria-hidden="true"></i><small>${esc(m === "rued" ? t("wl.lg.ada") : fmt(r.min) + (m === "pakai" ? " %" : ""))}</small></span>`).join("")}</div>${kosong ? `<span class="jm-wl-rp-k"><i class="jm-wl-sw-kos" aria-hidden="true"></i><small>${esc(t("an.tanpa_data"))}</small></span>` : ""}</div>`;
   const pra = (m === "ebt" || m === "sisa" || m === "pakai") && daftarTek().some((k) => PEL.get("91")?.potensi[k]?.pra_pemekaran);
   const lebih = m === "pakai" && berdata(m).some((p) => METRIK[m].ambil(p) > 100);
-  $("lg-pita").hidden = !(pra || m === "pakai"); $("lg-pita").textContent = [m === "pakai" ? t("wl.rasio.cat") : "", lebih ? t("wl.rasio.lebih") : "", pra ? t("wl.pita.pra") : ""].filter(Boolean).join(" ");
+  const kecil = m === "capaian" && CAP.get(urutM(m)[0].kode); // rasio besar bisa datang dari basis kecil
+  $("lg-pita").hidden = !(pra || m === "pakai" || kecil); $("lg-pita").textContent = [m === "pakai" ? t("wl.rasio.cat") : "", lebih ? t("wl.rasio.lebih") : "", pra ? t("wl.pita.pra") : "", kecil ? t("wl.capaian.basis", { nama: urutM(m)[0].nama, ebt: num(kecil.ebt_mw, 0), total: num(kecil.total_mw, 0) }) : ""].filter(Boolean).join(" ");
   const tp = urutM(m)[0], tgt = METRIK[m].ambil(tp);
   const sumP = berdata(m).reduce((a, p) => a + METRIK[m].ambil(p), 0), top10 = urutM(m).slice(0, 10).reduce((a, p) => a + (METRIK[m].ambil(p) ?? 0), 0);
   $("j-peta").innerHTML = m === "rued" ? hlHtml("wl.j.rued", { n: data.baris.length }, num(berdata(m).length)) : hlHtml("wl.j.peta", { mj: t("wl.mj." + m), nilai: nilaiTeks(m, tp) }, tp.nama);
   $("sub-peta").innerHTML = `${esc(t("wl.sub.peta", { metrik: t("wl.m." + m), n: berdata(m).length, total: data.baris.length }))} ${pil("an.est")}`;
   const bd = berdata("pakai"), gab = rasioPersen(bd.reduce((a, p) => a + p.terpasang_mw.nilai, 0), bd.reduce((a, p) => a + potensiTotal(PEL.get(p.kode).potensi), 0));
-  $("j-urut").innerHTML = m === "pakai" ? hlHtml("wl.rasio.j_urut", { n: bd.length }, gab === null ? "-" : num(gab, 1) + "%") : m === "rued" ? hlHtml("wl.j.rued", { n: data.baris.length }, num(berdata(m).length)) : hlHtml("wl.j.urut", { mj: t("wl.mj." + m) }, num((top10 / sumP) * 100, 0) + "%");
-  $("sub-urut").innerHTML = `${esc(t("wl.sub.urut", { metrik: t("wl.m." + m) }))} ${pil("an.est")}`;
+  $("j-urut").innerHTML = m === "pakai" ? hlHtml("wl.rasio.j_urut", { n: bd.length }, gab === null ? "-" : num(gab, 1) + "%") : m === "rued" ? hlHtml("wl.j.rued", { n: data.baris.length }, num(berdata(m).length)) : m === "capaian" ? hlHtml("wl.j.capaian", { n: berdata(m).length }, num(berdata(m).filter((p) => METRIK[m].ambil(p) >= 100).length)) : hlHtml("wl.j.urut", { mj: t("wl.mj." + m) }, num((top10 / sumP) * 100, 0) + "%");
+  $("sub-urut").innerHTML = `${esc(t("wl.sub.urut", { metrik: t("wl.m." + m) }))} ${pil(m === "capaian" ? "wp.cap.hip" : "an.est")}`;
   for (const id of ["aksi-peta", "aksi-urut"]) { const el = $(id); el.querySelector(".jm-an-src")?.remove(); el.insertAdjacentHTML("beforeend", infoSumber()); }
 }
 

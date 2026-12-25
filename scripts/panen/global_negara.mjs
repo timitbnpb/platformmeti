@@ -4,6 +4,7 @@
 //   node scripts/panen/global_negara.mjs --selftest
 // Kapasitas/pembangkitan: IRENASTAT Country_ELECSTAT_2026_H2 (sambungan "All"); investasi publik: IRENASTAT PUBFIN_2026_H2;
 // bauran listrik: OWID energy-data (memuat Ember Yearly Electricity Data). Target/skema/lelang: global_negara_kurasi.mjs (kurasi bersumber URL).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -85,7 +86,7 @@ export function bangun(irena, pub, owid, tgl) {
 }
 
 async function ambilData(dir) {
-  fs.mkdirSync(dir, { recursive: true }); const H = { 'user-agent': 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)', 'content-type': 'application/json' };
+  fs.mkdirSync(dir, { recursive: true }); const H = { 'user-agent': `METI-Network-research/0.1 (+${ASAL})`, 'content-type': 'application/json' };
   const p = new Penambang({ jedaMs: 2100 }); const tidur = (m) => new Promise((r) => setTimeout(r, m));
   for (const [nama, url, iso] of [['irena_11.json', URL_ELEC, ISO3], ['irena_pubfin.json', URL_PUB, ISO3.filter((x) => !['PHL', 'AUS'].includes(x))]]) {
     const r = await fetch(url, { method: 'POST', headers: H, body: JSON.stringify({ query: [{ code: 'Country/area', selection: { filter: 'item', values: iso } }], response: { format: 'json-stat2' } }) });

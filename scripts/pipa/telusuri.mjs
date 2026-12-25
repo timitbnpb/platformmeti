@@ -1,13 +1,14 @@
 // Telusuri laman resmi sistem data dan skema pendanaan: robots.txt, jeda >= 2 dtk, UA METI, 403/429 = berhenti untuk host itu.
 //   node scripts/pipa/telusuri.mjs <tgl>   -> data/sistem_data/telusur.json dan data/pendanaan/telusur.json (hanya fakta yang terbaca dari laman)
 // Hasil tiap butir: terjangkau, judul, deskripsi, nama_cocok, lisensi (kutipan pola CC/ODbL), api (tautan), unduhan (<= 3), kontak (halaman kontak), teks (cuplikan untuk dibaca manusia, tidak dipublikasikan).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { robotsMelarang } from './sistem_data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const jeda = (ms) => new Promise((r) => setTimeout(r, ms));
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 const bersih = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -40,11 +41,11 @@ async function telusuri(butir, keluar, tgl) {
     const u = new URL(b.url), host = u.host;
     if (henti.has(host)) { hasil[b.id] = { terjangkau: false, catatan: 'berhenti (403/429 pada host ini)', tanggal: tgl }; continue; }
     if (!robots.has(host)) { await jeda(2100); const r = await ambilHalaman(`${u.origin}/robots.txt`); robots.set(host, r.status === 200 && robotsMelarang(r.html) ? 'melarang' : 'boleh'); }
-    if (robots.get(host) === 'melarang') { hasil[b.id] = { terjangkau: false, catatan: 'robots.txt melarang; butuh pemilik', tanggal: tgl }; console.log('robots melarang', b.id); continue; }
+    if (robots.get(host) === 'melarang') { hasil[b.id] = { terjangkau: false, catatan: 'situs tidak mengizinkan akses otomatis', tanggal: tgl }; console.log('robots melarang', b.id); continue; }
     await jeda(2100);
     const r = await ambilHalaman(b.url);
-    if (r.status === 403 || r.status === 429) { henti.add(host); hasil[b.id] = { terjangkau: false, http: r.status, catatan: 'ditolak server; butuh pemilik', tanggal: tgl }; console.log('BERHENTI', host, r.status); continue; }
-    if (!r.html) { hasil[b.id] = { terjangkau: false, http: r.status, catatan: r.status === 0 ? 'tidak terjangkau dari lingkungan ini; butuh pemilik' : 'bukan halaman teks', tanggal: tgl }; console.log(b.id, r.status); continue; }
+    if (r.status === 403 || r.status === 429) { henti.add(host); hasil[b.id] = { terjangkau: false, http: r.status, catatan: 'server menolak akses', tanggal: tgl }; console.log('BERHENTI', host, r.status); continue; }
+    if (!r.html) { hasil[b.id] = { terjangkau: false, http: r.status, catatan: r.status === 0 ? 'belum dapat diakses' : 'bukan halaman teks', tanggal: tgl }; console.log(b.id, r.status); continue; }
     hasil[b.id] = { terjangkau: true, http: 200, url_akhir: r.url, tanggal: tgl, ...ekstrak(r.html, r.url, b.kunci) };
     console.log(b.id, 200, hasil[b.id].nama_cocok ? 'cocok' : 'nama tak ditemukan');
   }

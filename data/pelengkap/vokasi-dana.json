@@ -1,0 +1,210 @@
+{
+ "berkas": "pendana_profil.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pn_asian-development-bank",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.adb.org/where-we-work/indonesia/overview"
+   }
+  },
+  {
+   "id": "pn_asian-infrastructure-investment-bank",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.aiib.org/en/projects/details/2026/proposed/indonesia-affordable-and-sustainable-energy-transition-program-subprogram-2.html"
+   }
+  },
+  {
+   "id": "pn_world-bank-ibrd-ida",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.worldbank.org/en/country/indonesia/overview"
+   }
+  },
+  {
+   "id": "ps_climateinvestmentfunds",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.cif.org/country/indonesia"
+   }
+  },
+  {
+   "id": "pn_green-climate-fund",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.greenclimate.fund/countries/indonesia"
+   }
+  },
+  {
+   "id": "pn_global-environment-facility",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.thegef.org/projects-operations/country-profiles/indonesia"
+   }
+  },
+  {
+   "id": "pn_jetp-indonesia-ipg-dan-gfanz",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://jetp-id.org/about"
+   }
+  },
+  {
+   "id": "pn_federal-ministry-for-economic-cooperatio",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.bmz.de/en/countries/indonesia"
+   }
+  },
+  {
+   "id": "pn_new-zealand-ministry-of-foreign-affairs-",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.mfat.govt.nz/en/countries-and-regions/asia/indonesia"
+   }
+  },
+  {
+   "id": "pn_danamart",
+   "isi": {
+    "instrumen": [
+     "campuran"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://www.danamart.id/",
+    "wilayah": "https://www.danamart.id/"
+   }
+  },
+  {
+   "id": "pn_netherlands-enterprise-agency",
+   "isi": {
+    "instrumen": [
+     "campuran"
+    ],
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://english.rvo.nl/subsidies-financing/d2b",
+    "tahap": "https://english.rvo.nl/subsidies-financing/d2b"
+   }
+  },
+  {
+   "id": "pn_norad-norwegian-agency-for-development-c",
+   "isi": {
+    "instrumen": [
+     "campuran"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://www.norad.no/en/"
+   }
+  },
+  {
+   "id": "pn_office-for-government-policy-coordinatio",
+   "isi": {
+    "instrumen": [
+     "hibah"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://d-portal.org/q.json?select=trans_finance_code&from=trans&aid=KR-GOV-100-1450000_2022_007"
+   }
+  },
+  {
+   "id": "pn_trade-and-development-agency",
+   "isi": {
+    "instrumen": [
+     "hibah"
+    ],
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://www.ustda.gov/",
+    "tahap": "https://www.ustda.gov/about/"
+   }
+  },
+  {
+   "id": "pn_private-infrastructure-development-group",
+   "isi": {
+    "instrumen": [
+     "campuran"
+    ],
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://www.pidg.org/what-we-do/",
+    "tahap": "https://www.pidg.org/solutions/project-development/"
+   }
+  },
+  {
+   "id": "pn_world-bank-trust-funds",
+   "isi": {
+    "instrumen": [
+     "hibah"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://www.worldbank.org/en/programs/trust-funds-and-programs"
+   }
+  },
+  {
+   "id": "ps_ptsaranamultiinfrastruktur",
+   "isi": {
+    "tahap": [
+     "rencana",
+     "konstruksi"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.ptsmi.co.id/"
+   }
+  }
+ ]
+}

@@ -1,5 +1,45 @@
 {
  "catatan": "Angka yang belum ada di berkas data terstruktur. Tiap baris wajib bersumber URL; dibaca scripts/pipa/angka_kunci.mjs.",
- "bauran_primer_esdm": { "nilai": 15.75, "tahun": 2025, "sumber": { "nama": "Kementerian ESDM, capaian bauran energi terbarukan 2025 (diberitakan Katadata)", "url": "https://katadata.co.id/berita/energi/695f76f7412bc/bauran-ebt-capai-15-75-pada-akhir-2025-plta-masih-yang-terbesar", "tanggal_periksa": "2026-11-08" }, "tingkat_bukti": "media" },
- "jetp": { "nilai": 20, "tahun": 2022, "sumber": { "nama": "Sekretariat JETP Indonesia, CIPP (komitmen yang diumumkan di KTT G20 2022)", "url": "https://jetp-id.org/cipp", "tanggal_periksa": "2026-11-08" }, "tingkat_bukti": "resmi" }
+ "bauran_primer_esdm": {
+  "nilai": 15.75,
+  "tahun": 2025,
+  "sumber": {
+   "nama": "Laporan Kinerja Ditjen EBTKE Tahun 2025, Tabel 3.7",
+   "pendek": "Kementerian ESDM",
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "tingkat_bukti": "resmi"
+ },
+ "jetp": {
+  "nilai": 21.8,
+  "tahun": 2026,
+  "sumber": {
+   "nama": "Kementerian Koordinator Bidang Perekonomian, Februari 2026 (diumumkan US$20 miliar pada 2022)",
+   "url": "https://www.ekon.go.id/publikasi/detail/6800/pencapaian-proyek-jetp-2026-perkuat-arah-transisi-energi-dan-ketahanan-energi-nasional",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "tingkat_bukti": "resmi"
+ },
+ "bauran_semester": {
+  "nama": "Kementerian ESDM, semester I 2026 (diberitakan CNBC Indonesia)",
+  "nilai": 17.3,
+  "tahun": 2026,
+  "url": "https://www.cnbcindonesia.com/news/20260902134330-4-764356/bauran-energi-baru-terbarukan-ri-baru-capai-173-di-semester-i-2026",
+  "catatan": "Angka tengah tahun dari pemberitaan, bukan angka tahunan; 1,7 poin di bawah 19%.",
+  "tanggal_periksa": "2026-12-25"
+ },
+ "kapasitas_semester": {
+  "nilai": 16320,
+  "tahun": 2026,
+  "url": "https://www.cnbcindonesia.com/news/20260902134330-4-764356/bauran-energi-baru-terbarukan-ri-baru-capai-173-di-semester-i-2026",
+  "catatan": "Angka tengah tahun dari pemberitaan, cakupan tidak dirinci.",
+  "tanggal_periksa": "2026-12-25"
+ },
+ "kapasitas_rilis": {
+  "nilai": 15630,
+  "tahun": 2025,
+  "catatan": "Termasuk 450 MW gasifikasi batu bara.",
+  "tanggal_periksa": "2026-12-25"
+ }
 }

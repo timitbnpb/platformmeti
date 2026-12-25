@@ -3,6 +3,14 @@
  "dibangun_pada": "2026-11-08",
  "sumber": [
   {
+   "id": "investortrust-prod-2025",
+   "penerbit": "Investortrust (keterangan Menteri ESDM)",
+   "judul": "Produksi batu bara 2025 turun jadi 790 juta ton, DMO 32% (8 Januari 2026)",
+   "url": "https://investortrust.id/business/90736/produksi-batu-bara-2025-turun-jadi-790-juta-ton-dmo-32",
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
    "id": "esdm-dmo-2023",
    "penerbit": "Kementerian ESDM",
    "judul": "DMO terpenuhi, produksi batubara lampaui target 2023 (tabel 2020-2023: produksi, DMO, ekspor)",
@@ -173,14 +181,14 @@
    },
    {
     "tahun": 2025,
-    "produksi": 817.48,
-    "dmo": 246.88,
-    "ekspor": null,
-    "sumber_id": "lakin-minerba-2025",
-    "tingkat_bukti": "resmi",
+    "produksi": 790,
+    "dmo": 254,
+    "ekspor": 514,
+    "sumber_id": "investortrust-prod-2025",
+    "tingkat_bukti": "media",
     "catatan": {
-     "id": "Angka LAKIN 2025. Menteri ESDM mengumumkan 790 juta ton pada 8 Januari 2026. Ekspor 2025: belum ada data.",
-     "en": "2025 performance report figure. The minister announced 790 million tonnes on 8 January 2026. Exports 2025: no data yet."
+     "id": "Keterangan Menteri ESDM 8 Januari 2026; ekspor, DMO, dan stok dibulatkan sehingga jumlahnya tidak persis sama dengan produksi. Sumber yang sama menyebut produksi 2024 sebesar 836 juta ton. Laporan kinerja Ditjen Minerba mencatat produksi 817,48 juta ton dan DMO 246,88 juta ton.",
+     "en": "Energy Minister statement, 8 January 2026; export, DMO and stock are rounded so they do not add exactly to production. The same source gives 836 Mt for 2024. The Minerba performance report gives 817.48 Mt output and 246.88 Mt DMO."
     },
     "tanggal": "2026-11-08"
    }
@@ -2219,16 +2227,16 @@
    {
     "id": "jetp-total",
     "label": {
-     "id": "Komitmen JETP Indonesia",
-     "en": "Indonesia JETP commitment"
+     "id": "Komitmen JETP Indonesia menurut CIPP 2023",
+     "en": "Indonesia JETP commitment per the 2023 CIPP"
     },
     "nilai": 21.6,
     "satuan": "miliar USD",
     "sumber_id": "enerdata-cipp",
     "tingkat_bukti": "media",
     "catatan": {
-     "id": "CIPP dirilis November 2023; sebagian sumber menyebut 21,4 miliar (Reuters, Des 2025).",
-     "en": "CIPP released November 2023; some sources cite 21.4 billion (Reuters, Dec 2025)."
+     "id": "CIPP dirilis November 2023. Komitmen terkini US$21,8 miliar (Kemenko Perekonomian, Februari 2026).",
+     "en": "CIPP released November 2023. The current commitment is US$21.8 billion (Coordinating Ministry for Economic Affairs, February 2026)."
     },
     "tanggal": "2026-11-08"
    },
@@ -2316,16 +2324,14 @@
   "celah": [
    "Produksi batubara per provinsi dan tenaga kerja tambang per provinsi (Sakernas BPS, Minerba One Data) tidak ditemukan dalam bentuk terbuka yang bisa dibaca; tab Pekerja memakai faktor per juta ton dan proksi MW PLTU per provinsi.",
    "Ketergantungan PAD/DBH batubara per kabupaten tidak diterbitkan sebagai tabel terbuka; hanya total DBH Kaltim (semua jenis) yang terlihat di siaran DJPb, jadi tidak ditampilkan sebagai angka batubara.",
-   "Ekspor batubara 2025 belum ada data di sini; produksi 2025 memakai laporan kinerja Ditjen Minerba (817,48 juta ton), berbeda dari pengumuman menteri (790 juta ton).",
    "Biaya pensiun dini per MW dihitung dari total dan MW yang dilaporkan (EST); ruang lingkup tiap taksiran berbeda (kompensasi kontrak, pembiayaan ulang, dukungan pekerja).",
-   "MW EBT pengganti memakai nameplate x faktor kapasitas dan bauran yang sama dengan captive_power.json (Hipotesis): tanpa baterai, transmisi, atau lahan; satu titik potensi tidak sama dengan lokasi tapak."
+   "MW EBT pengganti memakai nameplate x faktor kapasitas dan bauran yang sama dengan data pembangkit industri METI (Hipotesis): tanpa baterai, transmisi, atau lahan; satu titik potensi tidak sama dengan lokasi tapak."
   ],
   "celah_en": [
    "Coal output and mining jobs by province (BPS Sakernas, Minerba One Data) were not found in an openly readable form; the Workers tab uses a per-megatonne factor and plant MW per province as a proxy.",
    "Coal PAD/DBH dependence per regency is not published as an open table; only total East Kalimantan DBH (all types) appears in DJPb releases, so it is not shown as a coal figure.",
-   "No 2025 coal export data here; 2025 output uses the Minerba performance report (817.48 Mt), which differs from the minister announcement (790 Mt).",
    "Early-retirement cost per MW is derived from reported totals and MW (EST); scope differs across estimates (contract compensation, refinancing, worker support).",
-   "Replacement renewable MW uses nameplate x capacity factor and the same mix as captive_power.json (Hypothesis): no storage, transmission or land; a potential point is not a site."
+   "Replacement renewable MW uses nameplate x capacity factor and the same mix as METI industrial power data (Hypothesis): no storage, transmission or land; a potential point is not a site."
   ]
  }
 }

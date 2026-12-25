@@ -1,0 +1,2861 @@
+{
+ "laporan": [
+  {
+   "id": "konsultan-lazard-2026",
+   "judul": "Levelized Cost of Energy+ (July 2026)",
+   "penerbit": "Lazard",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-07",
+   "url_pdf": "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf",
+   "url_hal": "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf",
+   "bahasa": "en",
+   "halaman": 44,
+   "wilayah": "amerika-serikat",
+   "topik": [
+    "surya",
+    "bayu",
+    "panas-bumi",
+    "penyimpanan",
+    "data-statistik",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Kajian tahunan Lazard yang membandingkan biaya listrik rata-rata sepanjang umur pembangkit (LCOE) dan biaya penyimpanan di pasar Amerika Serikat. Energi terbarukan tanpa subsidi tetap pilihan pembangkit baru termurah, tetapi biayanya naik. Angkanya berguna sebagai pembanding, bukan harga Indonesia.",
+    "en": "Lazard's annual comparison of levelised generation and storage costs in the United States market. Unsubsidised renewables remain the cheapest new-build option although their costs have risen. The figures are a benchmark, not Indonesian prices.",
+    "zh": "Lazard 年度报告比较美国市场的平准化发电与储能成本。无补贴可再生能源仍是最便宜的新建电源，但成本有所上升。数据可作参照，并非印度尼西亚价格。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "40-98",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTS skala utilitas tanpa subsidi, Amerika Serikat, 2026",
+      "en": "Unsubsidised utility-scale solar LCOE, United States, 2026",
+      "zh": "美国公用事业级光伏无补贴平准化成本（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "37-99",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTB darat tanpa subsidi, Amerika Serikat, 2026",
+      "en": "Unsubsidised onshore wind LCOE, United States, 2026",
+      "zh": "美国陆上风电无补贴平准化成本（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "105-167",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTB lepas pantai tanpa subsidi, Amerika Serikat, 2026",
+      "en": "Unsubsidised offshore wind LCOE, United States, 2026",
+      "zh": "美国海上风电无补贴平准化成本（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "67-111",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE panas bumi tanpa subsidi, Amerika Serikat, 2026",
+      "en": "Unsubsidised geothermal LCOE, United States, 2026",
+      "zh": "美国地热无补贴平准化成本（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "61-156",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTS dengan baterai skala utilitas tanpa subsidi, Amerika Serikat, 2026",
+      "en": "Unsubsidised utility-scale solar plus storage LCOE, United States, 2026",
+      "zh": "美国公用事业级光伏加储能无补贴平准化成本（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "210-292",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "Biaya penyimpanan baterai 100 MW durasi 4 jam tanpa subsidi, Amerika Serikat, 2026",
+      "en": "Unsubsidised levelised cost of a 100 MW 4-hour battery, United States, 2026",
+      "zh": "美国100兆瓦4小时电池无补贴平准化储能成本（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 21
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi terbarukan tanpa subsidi masih menjadi pembangkit baru yang paling hemat menurut ukuran LCOE, walaupun semua teknologi menghadapi kenaikan biaya.",
+      "en": "On an LCOE basis unsubsidised renewables are still the most competitive new build, even as costs rise across all technologies.",
+      "zh": "按平准化成本，无补贴可再生能源仍是最具竞争力的新建电源，尽管各类技术成本都在上升。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Biaya listrik surya dan angin terus naik akibat belanja modal, suku bunga, tarif impor, dan penetapan ulang harga rantai pasok.",
+      "en": "Solar and wind costs keep rising because of capital costs, interest rates, tariffs and supply chain repricing.",
+      "zh": "资本开支、利率、关税及供应链重新定价推动风电和光伏成本继续上升。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Pembangkit gas siklus gabungan baru paling murah sebagai daya yang bisa diatur, tetapi pasokan turbin yang terbatas memperpanjang waktu pembangunan.",
+      "en": "New combined-cycle gas is the cheapest dispatchable option in some conditions, but turbine shortages stretch development timelines.",
+      "zh": "新建燃气联合循环在特定条件下是最便宜的可调度电源，但燃机供应紧张拉长建设周期。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-lazard-2024",
+   "judul": "Levelized Cost of Energy+ (June 2024)",
+   "penerbit": "Lazard",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2024-06",
+   "url_pdf": "https://www.lazard.com/media/xemfey0k/lazards-lcoeplus-june-2024-_vf.pdf",
+   "url_hal": "https://www.lazard.com/media/xemfey0k/lazards-lcoeplus-june-2024-_vf.pdf",
+   "bahasa": "en",
+   "halaman": 48,
+   "wilayah": "amerika-serikat",
+   "topik": [
+    "surya",
+    "bayu",
+    "panas-bumi",
+    "penyimpanan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Edisi 2024 kajian biaya listrik dan penyimpanan Lazard untuk pasar Amerika Serikat, disusun dengan dukungan Roland Berger. Berguna sebagai titik banding terhadap edisi 2026 untuk melihat arah biaya.",
+    "en": "The 2024 edition of Lazard's generation and storage cost study for the United States, supported by Roland Berger. Useful as a baseline against the 2026 edition to see where costs moved.",
+    "zh": "Lazard 2024年版美国发电与储能成本研究（罗兰贝格支持）。可与2026年版对比观察成本走势。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "29-92",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTS skala utilitas tanpa subsidi, Amerika Serikat, 2024",
+      "en": "Unsubsidised utility-scale solar LCOE, United States, 2024",
+      "zh": "美国公用事业级光伏无补贴平准化成本（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "27-73",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTB darat tanpa subsidi, Amerika Serikat, 2024",
+      "en": "Unsubsidised onshore wind LCOE, United States, 2024",
+      "zh": "美国陆上风电无补贴平准化成本（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "74-139",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE PLTB lepas pantai tanpa subsidi, Amerika Serikat, 2024",
+      "en": "Unsubsidised offshore wind LCOE, United States, 2024",
+      "zh": "美国海上风电无补贴平准化成本（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "64-106",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE panas bumi tanpa subsidi, Amerika Serikat, 2024",
+      "en": "Unsubsidised geothermal LCOE, United States, 2024",
+      "zh": "美国地热无补贴平准化成本（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "170-296",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "Biaya penyimpanan baterai 100 MW durasi 4 jam tanpa subsidi, Amerika Serikat, 2024",
+      "en": "Unsubsidised levelised cost of a 100 MW 4-hour battery, United States, 2024",
+      "zh": "美国100兆瓦4小时电池无补贴平准化储能成本（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 20
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Batas bawah LCOE naik untuk pertama kalinya karena tekanan biaya yang bertahan, sehingga rentang biaya menyempit.",
+      "en": "The low end of LCOE ranges rose for the first time as cost pressures persisted, narrowing the ranges.",
+      "zh": "成本压力持续，平准化成本下限首次上升，区间收窄。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Meski energi terbarukan bersaing secara biaya, armada pembangkit yang beragam masih diperlukan untuk memenuhi kebutuhan beban dasar jangka panjang.",
+      "en": "Despite renewable cost competitiveness, a diverse fleet is still needed to meet long-term baseload needs.",
+      "zh": "尽管可再生能源成本有竞争力，长期基荷仍需多元电源组合。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Makin besar porsi listrik terbarukan yang berselang, makin perlu pendamping berupa penyimpanan atau pembangkit yang bisa diatur.",
+      "en": "As intermittent renewables grow, they need firming from storage or dispatchable plants.",
+      "zh": "间歇性可再生能源占比越高，越需要储能或可调度电源提供支撑。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-eti-2026",
+   "judul": "Energy Transition Index 2026",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-06",
+   "url_pdf": "https://reports.weforum.org/docs/WEF_Energy_Transition_Index_2026.pdf",
+   "url_hal": "https://www.weforum.org/publications/energy-transition-index-2026/",
+   "bahasa": "en",
+   "halaman": 81,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "data-statistik",
+    "akses-listrik",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Peringkat kesiapan dan kinerja transisi energi negara-negara, termasuk Indonesia. Edisi 2026 menunjukkan kemajuan makin tidak merata dan faktor pendukung melemah, dengan jaringan listrik menjadi hambatan utama.",
+    "en": "Country ranking of energy transition performance and readiness, including Indonesia. The 2026 edition finds progress increasingly uneven and enabling conditions weakening, with grids a main bottleneck.",
+    "zh": "各国能源转型表现与准备度排名，含印度尼西亚。2026年版认为进展日益不均、支撑条件走弱，电网是主要瓶颈。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "57,8",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor Energy Transition Index Indonesia, 2026",
+      "en": "Indonesia's Energy Transition Index score, 2026",
+      "zh": "印度尼西亚能源转型指数得分（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "54",
+     "satuan": "peringkat",
+     "label": {
+      "id": "Peringkat Indonesia dalam Energy Transition Index, 2026",
+      "en": "Indonesia's Energy Transition Index rank, 2026",
+      "zh": "印度尼西亚能源转型指数排名（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "68,5",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kinerja sistem energi Indonesia, 2026",
+      "en": "Indonesia's system performance score, 2026",
+      "zh": "印度尼西亚能源系统表现得分（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "41,8",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kesiapan transisi Indonesia, 2026",
+      "en": "Indonesia's transition readiness score, 2026",
+      "zh": "印度尼西亚转型准备度得分（2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "2.500",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas proyek di dunia yang antre sambungan jaringan (lebih dari angka ini; mencakup energi terbarukan, penyimpanan, dan beban baru), 2026",
+      "en": "Capacity of projects waiting in grid connection queues worldwide (more than this figure; renewables, storage and new large loads), 2026",
+      "zh": "全球排队等待并网的项目容量（超过此数，含可再生能源、储能与新增大负荷），2026年"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hanya 24% negara yang membaik sekaligus pada keamanan, keterjangkauan, dan keberlanjutan.",
+      "en": "Only 24% of countries improved at once on security, affordability and sustainability.",
+      "zh": "仅24%的国家在安全、可负担性和可持续性上同时改善。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Sebagian besar investasi energi bersih masih terkumpul di sedikit ekonomi, sementara negara pendorong pertumbuhan permintaan menghadapi biaya pendanaan jauh lebih tinggi.",
+      "en": "Clean energy investment remains concentrated, while countries driving demand growth pay far higher financing costs.",
+      "zh": "清洁能源投资仍集中于少数经济体，需求增长主力国家融资成本高得多。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Tantangan bergeser dari membangun kapasitas menjadi mengintegrasikannya ke sistem, sehingga jaringan, fleksibilitas, dan penyimpanan perlu ditingkatkan.",
+      "en": "The challenge has shifted from building capacity to integrating it, requiring grids, flexibility and storage upgrades.",
+      "zh": "挑战已从建设装机转向并网消纳，需要升级电网、灵活性和储能。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-eti-2025",
+   "judul": "Fostering Effective Energy Transition 2025",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025-06",
+   "url_pdf": "https://reports.weforum.org/docs/WEF_Fostering_Effective_Energy_Transition_2025.pdf",
+   "url_hal": "https://www.weforum.org/publications/fostering-effective-energy-transition-2025/",
+   "bahasa": "en",
+   "halaman": 71,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "data-statistik",
+    "akses-listrik",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2025 Energy Transition Index. Skor global naik lebih cepat dari beberapa tahun sebelumnya, tetapi keamanan energi mandek. Indonesia berada di peringkat 58.",
+    "en": "The 2025 Energy Transition Index. Global scores rose faster than in recent years but energy security stagnated. Indonesia ranks 58th.",
+    "zh": "2025年能源转型指数。全球得分增速加快，但能源安全停滞。印度尼西亚排名第58。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "55,5",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor Energy Transition Index Indonesia, 2025",
+      "en": "Indonesia's Energy Transition Index score, 2025",
+      "zh": "印度尼西亚能源转型指数得分（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "58",
+     "satuan": "peringkat",
+     "label": {
+      "id": "Peringkat Indonesia dalam Energy Transition Index, 2025",
+      "en": "Indonesia's Energy Transition Index rank, 2025",
+      "zh": "印度尼西亚能源转型指数排名（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "66,8",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kinerja sistem energi Indonesia, 2025",
+      "en": "Indonesia's system performance score, 2025",
+      "zh": "印度尼西亚能源系统表现得分（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "38,7",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kesiapan transisi Indonesia, 2025",
+      "en": "Indonesia's transition readiness score, 2025",
+      "zh": "印度尼西亚转型准备度得分（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "37,8",
+     "satuan": "miliar ton CO2",
+     "label": {
+      "id": "Emisi CO2 terkait energi dunia, 2024",
+      "en": "Global energy-related CO2 emissions, 2024",
+      "zh": "全球能源相关二氧化碳排放（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Skor ETI global naik 1,1% dalam setahun, lebih dari dua kali laju rata-rata tiga tahun sebelumnya.",
+      "en": "Global ETI scores rose 1.1% year on year, over twice the recent average pace.",
+      "zh": "全球指数得分同比上升1.1%，超过此前三年均速两倍。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Keamanan energi tidak membaik karena diversifikasi terbatas, ketergantungan impor, dan sistem listrik yang kurang lentur.",
+      "en": "Energy security stalled due to limited diversification, import dependence and inflexible power systems.",
+      "zh": "能源安全停滞，原因是多元化不足、进口依赖和电力系统缺乏灵活性。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Investasi energi bersih melampaui 2 triliun dolar AS tetapi masih jauh di bawah kebutuhan tahunan hingga 2030.",
+      "en": "Clean energy investment passed 2 trillion US dollars yet remains far below annual needs to 2030.",
+      "zh": "清洁能源投资超过2万亿美元，但仍远低于2030年前的年度需求。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-eti-2024",
+   "judul": "Fostering Effective Energy Transition 2024",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2024-06",
+   "url_pdf": "https://www3.weforum.org/docs/WEF_Fostering_Effective_Energy_Transition_2024.pdf",
+   "url_hal": "https://www3.weforum.org/docs/WEF_Fostering_Effective_Energy_Transition_2024.pdf",
+   "bahasa": "en",
+   "halaman": 58,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "data-statistik",
+    "akses-listrik",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2024 Energy Transition Index. Skor rata-rata dunia mencapai titik tertinggi tetapi laju perbaikan melambat. Indonesia disebut termasuk ekonomi besar dengan momentum transisi kuat.",
+    "en": "The 2024 Energy Transition Index. Average scores hit a record but the pace of improvement slowed. Indonesia is named among major economies with strong momentum.",
+    "zh": "2024年能源转型指数。全球均分创新高但改善放缓，印度尼西亚被列为转型势头强劲的主要经济体之一。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "56,7",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor Energy Transition Index Indonesia, 2024",
+      "en": "Indonesia's Energy Transition Index score, 2024",
+      "zh": "印度尼西亚能源转型指数得分（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "54",
+     "satuan": "peringkat",
+     "label": {
+      "id": "Peringkat Indonesia dalam Energy Transition Index, 2024",
+      "en": "Indonesia's Energy Transition Index rank, 2024",
+      "zh": "印度尼西亚能源转型指数排名（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "69,9",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kinerja sistem energi Indonesia, 2024",
+      "en": "Indonesia's system performance score, 2024",
+      "zh": "印度尼西亚能源系统表现得分（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "36,9",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kesiapan transisi Indonesia, 2024",
+      "en": "Indonesia's transition readiness score, 2024",
+      "zh": "印度尼西亚转型准备度得分（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "107 dari 120 negara mencatat kemajuan dalam satu dekade terakhir, tetapi laju tiga tahun terakhir menurun.",
+      "en": "107 of 120 countries progressed over the past decade, though the recent pace has slowed.",
+      "zh": "过去十年120国中有107国取得进步，但近三年速度放缓。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Kesenjangan pendanaan transisi antara ekonomi maju dan berkembang makin lebar sehingga perlu dukungan internasional dan pendekatan baru.",
+      "en": "A widening financing gap between advanced and developing economies calls for more international support and new approaches.",
+      "zh": "发达与发展中经济体的转型融资缺口扩大，需要更多国际支持与新方式。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Indonesia, bersama China, Australia, Brasil, dan Kanada, termasuk ekonomi besar dengan momentum transisi paling kuat.",
+      "en": "Indonesia is among the major economies with the strongest transition momentum, with China, Australia, Brazil and Canada.",
+      "zh": "印度尼西亚与中国、澳大利亚、巴西、加拿大同属转型势头最强的主要经济体。"
+     },
+     "hlm": 16
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-eti-2023",
+   "judul": "Fostering Effective Energy Transition 2023",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2023-06",
+   "url_pdf": "https://www3.weforum.org/docs/WEF_Fostering_Effective_Energy_Transition_2023.pdf",
+   "url_hal": "https://www3.weforum.org/docs/WEF_Fostering_Effective_Energy_Transition_2023.pdf",
+   "bahasa": "en",
+   "halaman": 72,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "data-statistik",
+    "akses-listrik",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2023 Energy Transition Index dengan kerangka yang direvisi dan profil khusus Indonesia. Indonesia berada di peringkat 55 dari 120 negara, dengan perbaikan terbesar pada kesiapan transisi.",
+    "en": "The 2023 Energy Transition Index with a revised framework and an Indonesia profile. Indonesia ranks 55th of 120, improving most on transition readiness.",
+    "zh": "2023年能源转型指数（框架修订），含印度尼西亚专页。印尼在120国中排名第55，转型准备度改善最大。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "55,8",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor Energy Transition Index Indonesia, 2023",
+      "en": "Indonesia's Energy Transition Index score, 2023",
+      "zh": "印度尼西亚能源转型指数得分（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "55",
+     "satuan": "peringkat",
+     "label": {
+      "id": "Peringkat Indonesia dalam Energy Transition Index, 2023",
+      "en": "Indonesia's Energy Transition Index rank, 2023",
+      "zh": "印度尼西亚能源转型指数排名（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "67,3",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kinerja sistem energi Indonesia, 2023",
+      "en": "Indonesia's system performance score, 2023",
+      "zh": "印度尼西亚能源系统表现得分（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "38,6",
+     "satuan": "skor 0-100",
+     "label": {
+      "id": "Skor kesiapan transisi Indonesia, 2023",
+      "en": "Indonesia's transition readiness score, 2023",
+      "zh": "印度尼西亚转型准备度得分（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia memperbaiki skor ETI hampir 14% sejak 2014, terutama pada kesiapan transisi.",
+      "en": "Indonesia has raised its ETI score by almost 14% since 2014, mainly on readiness.",
+      "zh": "印尼自2014年以来得分提升近14%，主要来自转型准备度。"
+     },
+     "hlm": 50
+    },
+    {
+     "teks": {
+      "id": "Sebagai konsumen energi terbesar di Asia Tenggara dengan permintaan yang terus naik, Indonesia memegang peran kunci bagi transisi kawasan.",
+      "en": "As South-East Asia’s largest energy consumer with rising demand, Indonesia is pivotal to the regional transition.",
+      "zh": "印尼是东南亚最大且需求增长的能源消费国，对区域转型至关重要。"
+     },
+     "hlm": 50
+    },
+    {
+     "teks": {
+      "id": "Skor rata-rata dunia naik tiap tahun selama sepuluh tahun tetapi mendatar dalam tiga tahun terakhir karena tekanan pada keterjangkauan.",
+      "en": "The global average rose for a decade but plateaued over the last three years as equity came under pressure.",
+      "zh": "全球均分十年连升，但近三年因公平性承压而趋平。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-pembiayaan-2025",
+   "judul": "Financing the Energy Transition: Meeting a Rapidly Evolving Electricity Demand",
+   "penerbit": "World Economic Forum",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025-01",
+   "url_pdf": "https://reports.weforum.org/docs/WEF_Financing_the_Energy_Transition_2025.pdf",
+   "url_hal": "https://reports.weforum.org/docs/WEF_Financing_the_Energy_Transition_2025.pdf",
+   "bahasa": "en",
+   "halaman": 31,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "jaringan",
+    "kebijakan",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Kertas putih tentang kebutuhan dana transisi energi per kawasan, termasuk Asia Tenggara, dan instrumen untuk menutup kesenjangan. Penekanannya pada biaya modal yang lebih murah.",
+    "en": "White paper on energy transition financing needs by region, including Southeast Asia, and instruments to close the gap, with a focus on lowering the cost of capital.",
+    "zh": "白皮书分析各地区（含东南亚）能源转型融资需求及弥合缺口的工具，重点在降低资本成本。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "2",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Investasi transisi energi dunia, 2024",
+      "en": "Global energy transition investment, 2024",
+      "zh": "全球能源转型投资（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "4,5",
+     "satuan": "triliun dolar AS per tahun",
+     "label": {
+      "id": "Kebutuhan investasi transisi energi dunia menjelang awal 2030-an, proyeksi",
+      "en": "Projected annual global transition investment needed by the early 2030s",
+      "zh": "到2030年代初全球每年转型投资需求（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "15",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi investasi transisi energi dunia yang diterima negara berkembang",
+      "en": "Share of global transition investment received by developing countries",
+      "zh": "发展中国家获得的全球转型投资占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "72",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik Asia Tenggara dari sumber fosil",
+      "en": "Share of Southeast Asian electricity from fossil sources",
+      "zh": "东南亚化石能源发电占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "68",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi energi bersih India, 2023",
+      "en": "India clean energy investment, 2023",
+      "zh": "印度清洁能源投资（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Negara berkembang hanya menerima sekitar 15% investasi transisi energi dunia.",
+      "en": "Developing countries receive only about 15% of global transition investment.",
+      "zh": "发展中国家仅获得约15%的全球转型投资。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Akses pada pendanaan jangka panjang berbiaya rendah menjadi syarat utama, dengan fokus menurunkan biaya modal.",
+      "en": "Long-term, low-cost finance is essential, with the priority on cutting the cost of capital.",
+      "zh": "长期低成本融资是关键，重点是降低资本成本。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Kebutuhan investasi tahunan harus naik lebih dari dua kali lipat menjadi sekitar 4,5 triliun dolar AS.",
+      "en": "Annual investment needs to more than double to about 4.5 trillion US dollars.",
+      "zh": "年度投资需增加一倍以上至约4.5万亿美元。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-idn-sva-2021",
+   "judul": "System Value Analysis: Indonesia",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2021-11",
+   "url_pdf": "https://www3.weforum.org/docs/Indonesia_System_Value_Analysis_2021.pdf",
+   "url_hal": "https://www3.weforum.org/docs/Indonesia_System_Value_Analysis_2021.pdf",
+   "bahasa": "en",
+   "halaman": 28,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "jaringan",
+    "penyimpanan",
+    "pembiayaan",
+    "efisiensi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian khusus sistem listrik Indonesia yang menilai lima solusi transisi, antara lain mengganti rencana PLTU dengan surya skala utilitas, surya tersebar dengan baterai, dan digitalisasi jaringan. Data dasarnya RUPTL 2021-2030, jadi sebagian angka sudah perlu diperbarui.",
+    "en": "An Indonesia power system study assessing five transition solutions, including utility-scale solar in place of planned coal, distributed solar with storage and grid digitalisation. It rests on RUPTL 2021-2030, so some figures are dated.",
+    "zh": "针对印度尼西亚电力系统的研究，评估五类转型方案，包括以大型光伏替代规划煤电、分布式光伏加储能和电网数字化。以RUPTL 2021-2030为基础，部分数据已过时。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "400",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi maksimum energi terbarukan Indonesia (perkiraan lebih dari angka ini)",
+      "en": "Maximum renewable resource potential of Indonesia (more than)",
+      "zh": "印度尼西亚可再生能源最大潜力（超过）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "84",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pembangkitan listrik Indonesia dari sumber konvensional, 2019",
+      "en": "Share of Indonesian generation from conventional sources, 2019",
+      "zh": "印尼常规能源发电占比（2019年）"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "2,3",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Biaya susut jaringan listrik Indonesia tiap tahun",
+      "en": "Annual cost of network losses in Indonesia",
+      "zh": "印尼每年电网损耗成本"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "14",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU batu bara baru yang direncanakan hingga 2030 dalam RUPTL 2021-2030, proyeksi",
+      "en": "New coal capacity planned to 2030 in RUPTL 2021-2030",
+      "zh": "RUPTL 2021-2030规划至2030年的新增煤电"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya skala utilitas diperkirakan mencapai paritas biaya dengan batu bara pada 2027.",
+      "en": "Utility-scale solar is projected to reach cost parity with coal in 2027.",
+      "zh": "预计大型光伏在2027年与煤电成本持平。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Potensi energi terbarukan tiap pulau utama sekitar dua kali rencana pemasangan hingga 2030.",
+      "en": "Renewable potential on each main island is about twice what is planned for 2030.",
+      "zh": "各主要岛屿可再生潜力约为2030年规划装机的两倍。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "PLN menguasai seluruh jaringan transmisi dan distribusi, dan tidak ada sambungan antarpulau.",
+      "en": "PLN owns the whole transmission and distribution network and the islands are not interconnected.",
+      "zh": "PLN拥有全部输配电网，岛屿间尚无互联。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Solusi yang diusulkan mencakup zona energi terbarukan untuk surya skala utilitas menggantikan 5 GW rencana PLTU.",
+      "en": "Proposed solutions include renewable energy zones where utility solar replaces 5 GW of planned coal.",
+      "zh": "建议设立可再生能源区，以大型光伏替代5吉瓦规划煤电。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-asean-klaster-2026",
+   "judul": "Industrial Transformation in ASEAN: A Cluster-Driven Model for Regional and Global Collaboration",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-01",
+   "url_pdf": "https://reports.weforum.org/docs/WEF_Industrial_Transformation_in_ASEAN_A_Cluster-Driven_Model_for_Regional_and_Global_Collaboration_2026.pdf",
+   "url_hal": "https://reports.weforum.org/docs/WEF_Industrial_Transformation_in_ASEAN_A_Cluster-Driven_Model_for_Regional_and_Global_Collaboration_2026.pdf",
+   "bahasa": "en",
+   "halaman": 43,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "jaringan",
+    "hidrogen",
+    "karbon",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Kertas putih tentang klaster industri rendah karbon di ASEAN, termasuk contoh dari Indonesia. Menyoroti keselarasan kebijakan, ekosistem kolaboratif, dan mobilisasi pendanaan.",
+    "en": "White paper on low-carbon industrial clusters in ASEAN with examples from Indonesia, stressing policy alignment, collaborative ecosystems and finance.",
+    "zh": "东盟低碳产业集群白皮书，含印度尼西亚案例，强调政策协调、协作生态和融资。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "44",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik ASEAN dari batu bara, 2023",
+      "en": "Coal share of ASEAN electricity, 2023",
+      "zh": "东盟煤电占比（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "105",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Subsidi bahan bakar fosil ASEAN, 2022",
+      "en": "Fossil fuel subsidies in ASEAN, 2022",
+      "zh": "东盟化石燃料补贴（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "15,6",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pasokan energi primer ASEAN, 2022",
+      "en": "Renewable share of ASEAN total primary energy supply, 2022",
+      "zh": "东盟一次能源供应中可再生能源占比（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "33,6",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas pembangkit ASEAN, 2022",
+      "en": "Renewable share of ASEAN installed power capacity, 2022",
+      "zh": "东盟发电装机中可再生能源占比（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam kapasitas listrik ASEAN, 2030",
+      "en": "ASEAN target for renewable share of power capacity, 2030",
+      "zh": "东盟2030年可再生电力装机占比目标"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hampir 80% kebutuhan energi ASEAN masih dipenuhi bahan bakar fosil, sehingga ketergantungan pada impor yang harganya bergejolak makin dalam.",
+      "en": "Nearly 80% of ASEAN demand is still met by fossil fuels, deepening exposure to volatile imports.",
+      "zh": "东盟近80%的能源需求仍靠化石燃料，加深对波动进口的依赖。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "ASEAN diperkirakan menjadi importir bersih LNG pada 2032.",
+      "en": "ASEAN is expected to become a net LNG importer by 2032.",
+      "zh": "预计东盟到2032年成为液化天然气净进口方。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Penyelarasan standar seperti aturan jaringan, struktur tarif, dan sertifikat energi terbarukan akan memperkuat kepercayaan investor.",
+      "en": "Harmonising grid codes, tariffs and renewable certificates would strengthen investor confidence.",
+      "zh": "协调电网规范、电价结构和绿证机制可增强投资者信心。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-wef-electricity-reinvented-2026",
+   "judul": "Electricity Reinvented: How Innovation is Transforming the Future of Power Systems",
+   "penerbit": "World Economic Forum bersama Accenture",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-01",
+   "url_pdf": "https://reports.weforum.org/docs/WEF_Electricity_Reinvented_2026.pdf",
+   "url_hal": "https://reports.weforum.org/docs/WEF_Electricity_Reinvented_2026.pdf",
+   "bahasa": "en",
+   "halaman": 21,
+   "wilayah": "dunia",
+   "topik": [
+    "jaringan",
+    "penyimpanan",
+    "pembiayaan",
+    "kebijakan",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Naskah ringkas tentang inovasi yang mengubah sistem tenaga listrik: teknologi digital, model bisnis, dan pembiayaan. Ada bagian khusus ASEAN tentang integrasi jaringan.",
+    "en": "Briefing on innovations reshaping power systems: digital technology, business models and finance, with an ASEAN section on grid integration.",
+    "zh": "关于重塑电力系统的创新（数字技术、商业模式、融资）的简报，含东盟电网一体化专节。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "3,3",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Investasi energi dunia, 2025 (perkiraan)",
+      "en": "Expected global energy investment, 2025",
+      "zh": "全球能源投资（2025年预计）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "4,3",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan pemakaian listrik dunia, 2024",
+      "en": "Global electricity use growth, 2024",
+      "zh": "全球用电增速（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "37.800",
+     "satuan": "TWh",
+     "label": {
+      "id": "Permintaan listrik dunia pada 2035, proyeksi",
+      "en": "Projected global electricity demand in 2035",
+      "zh": "2035年全球电力需求（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "760",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi pembangkit dan transmisi yang dapat digerakkan ASEAN Power Grid sampai 2045, proyeksi",
+      "en": "Generation and transmission investment the ASEAN Power Grid could mobilise by 2045",
+      "zh": "东盟电网到2045年可带动的发电与输电投资"
+     },
+     "tahun": 2045,
+     "jenis": "proyeksi",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Permintaan listrik tumbuh dua kali lebih cepat daripada permintaan energi secara keseluruhan.",
+      "en": "Electricity demand is growing twice as fast as total energy demand.",
+      "zh": "电力需求增速是能源总需求的两倍。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Permintaan listrik Asia Tenggara diperkirakan berlipat dua pada 2040.",
+      "en": "Southeast Asian electricity demand is set to double by 2040.",
+      "zh": "东南亚电力需求预计到2040年翻一番。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Teknologi saja tidak cukup; cara sistem listrik dibiayai, diatur, dan dikelola menentukan kinerjanya.",
+      "en": "Technology alone is not enough; financing, regulation and management determine performance.",
+      "zh": "仅靠技术不够，融资、监管和管理方式决定系统表现。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-bnef-idn-factbook-2025",
+   "judul": "Indonesia Transition Factbook 2025",
+   "penerbit": "BloombergNEF",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025-10",
+   "url_pdf": "https://assets.bbhub.io/professional/sites/24/1000179-BNEFIndonesiaTransitionFactbook2025.pdf",
+   "url_hal": "https://about.bnef.com/insights/clean-energy/indonesia-transition-factbook-2025/",
+   "bahasa": "en",
+   "halaman": 73,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "penyimpanan",
+    "panas-bumi",
+    "kendaraan-listrik",
+    "mineral",
+    "pembiayaan",
+    "karbon",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Buku data BloombergNEF tentang transisi energi Indonesia: skenario sampai 2050, listrik bersih, transportasi, mineral, pendanaan, dan pasar karbon. Surya dan baterai mendominasi armada pembangkit masa depan dalam skenario ekonominya.",
+    "en": "BloombergNEF's data book on Indonesia's transition: scenarios to 2050, clean power, transport, minerals, finance and carbon markets. Solar and batteries dominate the future fleet in its economics-led scenario.",
+    "zh": "彭博新能源财经印度尼西亚转型数据手册，涵盖至2050年的情景、清洁电力、交通、矿产、融资与碳市场。其经济性情景中光伏与电池主导未来装机。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "531",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas listrik bersih Indonesia pada 2050 dalam skenario ekonomi BNEF, proyeksi",
+      "en": "Projected Indonesian clean power capacity in 2050, Economic Transition Scenario",
+      "zh": "经济转型情景下印尼2050年清洁电力装机（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "153",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas baterai Indonesia pada 2050, proyeksi",
+      "en": "Projected Indonesian battery capacity in 2050",
+      "zh": "印尼2050年电池储能装机（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "55",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE surya di Indonesia, 2025 (dolar riil 2024)",
+      "en": "Solar LCOE in Indonesia, 2025 (real 2024 dollars)",
+      "zh": "印尼光伏平准化成本（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "72",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE batu bara di Indonesia, 2025",
+      "en": "Coal LCOE in Indonesia, 2025",
+      "zh": "印尼煤电平准化成本（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "96",
+     "satuan": "dolar AS per MWh",
+     "label": {
+      "id": "LCOE angin darat di Indonesia, 2025",
+      "en": "Onshore wind LCOE in Indonesia, 2025",
+      "zh": "印尼陆上风电平准化成本（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "178",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi yang dibutuhkan untuk tujuan RUPTL 2025-2034",
+      "en": "Investment required by RUPTL 2025-2034",
+      "zh": "RUPTL 2025-2034所需投资"
+     },
+     "tahun": 2034,
+     "jenis": "proyeksi",
+     "hlm": 32
+    },
+    {
+     "nilai": "3,8",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Peluang investasi transformasi nol emisi Indonesia sampai 2050, proyeksi",
+      "en": "Projected net-zero investment opportunity in Indonesia to 2050",
+      "zh": "印尼至2050年净零转型投资机会（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "14",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kendaraan listrik dalam penjualan mobil penumpang Indonesia, Januari-Agustus 2025",
+      "en": "EV share of passenger vehicle sales in Indonesia, January to August 2025",
+      "zh": "印尼乘用车销量中电动车占比（2025年1至8月）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Biaya listrik surya di Indonesia sudah di bawah batu bara walaupun harga batu bara domestik dibatasi.",
+      "en": "Solar in Indonesia now undercuts coal despite the domestic coal price cap.",
+      "zh": "即使国内煤价受限，印尼光伏成本也已低于煤电。"
+     },
+     "hlm": 29
+    },
+    {
+     "teks": {
+      "id": "RUPTL 2025-2034 menargetkan penambahan 42 GW energi terbarukan hingga 57 GW pada 2034, tetapi jadwalnya mendahulukan batu bara dan gas.",
+      "en": "RUPTL 2025-2034 targets 42 GW of renewable growth to 57 GW by 2034, yet its schedule front-loads coal and gas.",
+      "zh": "RUPTL 2025-2034计划可再生装机增加42吉瓦至2034年的57吉瓦，但近期优先煤电和气电。"
+     },
+     "hlm": 27
+    },
+    {
+     "teks": {
+      "id": "Indonesia hanya memasang 1,1 GW surya dan penyimpanan selama 2015 sampai 2024.",
+      "en": "Indonesia installed only 1.1 GW of solar and storage from 2015 to 2024.",
+      "zh": "2015至2024年印尼光伏与储能合计仅装机1.1吉瓦。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Indonesia produsen panas bumi terbesar kedua di dunia dan mengincar posisi pertama.",
+      "en": "Indonesia is the world’s second-largest geothermal producer and aims for first.",
+      "zh": "印尼是全球第二大地热发电国，力争第一。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "konsultan-edb-mck-sea-renew",
+   "judul": "Powering progress in Southeast Asia’s renewables development",
+   "penerbit": "McKinsey & Company bersama Singapore EDB",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2023-12",
+   "url_pdf": "https://assets.app.optical.gov.sg/edb/production/published/collections/reports/en%252Fpowering-progress-in-southeast-asias-renewables-development/9ca98ede-9cfc-4e3a-a05e-54abbc21f8e9.pdf",
+   "url_hal": "https://www.edb.gov.sg/en/business-insights/market-and-industry-reports/powering-progress-in-southeast-asias-renewables-development.html",
+   "bahasa": "en",
+   "halaman": 16,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "kebijakan",
+    "pembiayaan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Artikel kajian McKinsey tentang potensi dan hambatan energi terbarukan di Asia Tenggara serta pelajaran bagi pengembang. Laju penambahan surya dan angin harus naik berlipat untuk mengejar target nol emisi.",
+    "en": "McKinsey study on renewable potential and barriers in Southeast Asia and lessons for developers: solar and wind additions must multiply to meet net-zero aims.",
+    "zh": "麦肯锡研究东南亚可再生能源潜力、障碍及开发商经验：要实现净零目标，风光新增装机须成倍提升。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "16",
+     "satuan": "TW",
+     "label": {
+      "id": "Potensi surya Asia Tenggara",
+      "en": "Southeast Asian solar potential",
+      "zh": "东南亚光伏潜力"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "36",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Penambahan surya yang dibutuhkan Asia Tenggara per tahun pada 2030-2050, proyeksi",
+      "en": "Annual solar PV additions needed in Southeast Asia, 2030-2050",
+      "zh": "2030-2050年东南亚每年需新增光伏（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "12",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Penambahan angin darat yang dibutuhkan per tahun pada 2030-2050, proyeksi",
+      "en": "Annual onshore wind additions needed, 2030-2050",
+      "zh": "2030-2050年每年需新增陆上风电（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi surya dan angin dalam listrik Asia Tenggara, sekitar, 2022",
+      "en": "Approximate solar and wind share of Southeast Asian power, 2022",
+      "zh": "东南亚风光发电占比约值（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "2,7",
+     "satuan": "% PDB",
+     "label": {
+      "id": "Subsidi bahan bakar fosil di Indonesia, sampai sekitar",
+      "en": "Fossil fuel subsidies in Indonesia, up to",
+      "zh": "印尼化石燃料补贴最高约占GDP"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Untuk mencapai nol emisi, penambahan tahunan surya dan angin darat harus naik tujuh sampai dua belas kali dibanding rata-rata 2018-2021.",
+      "en": "Net zero requires annual solar and onshore wind additions seven to twelve times the 2018-2021 average.",
+      "zh": "实现净零需风光年新增量达2018-2021年均值的7至12倍。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Asia Tenggara menarik investasi surya dan angin paling sedikit kedua di dunia selama lima tahun, terutama karena ketidakpastian kebijakan.",
+      "en": "Over five years the region drew the second-lowest solar and wind investment, largely due to policy uncertainty.",
+      "zh": "过去五年该地区风光投资额全球倒数第二，主因政策不确定。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Armada PLTU batu bara di kawasan termasuk yang paling muda di dunia.",
+      "en": "The region has one of the youngest coal fleets in the world.",
+      "zh": "该地区煤电机组是全球最年轻的机群之一。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "konsultan-ey-asia-pembiayaan",
+   "judul": "Understanding barriers to financing solar and wind energy projects in Asia",
+   "penerbit": "EY",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2023-11",
+   "url_pdf": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-sg/insights/energy-resources/documents/understanding-barriers-to-financing-solar-and-wind-energy-projects-in-asia.pdf",
+   "url_hal": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-sg/insights/energy-resources/documents/understanding-barriers-to-financing-solar-and-wind-energy-projects-in-asia.pdf",
+   "bahasa": "en",
+   "halaman": 151,
+   "wilayah": "asia",
+   "topik": [
+    "surya",
+    "bayu",
+    "pembiayaan",
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Kajian hambatan pendanaan proyek surya dan angin skala utilitas di sembilan negara Asia berdasarkan masukan lebih dari 170 pelaku pasar, dengan bab khusus Indonesia. Hambatan utamanya sering bukan ketersediaan dana, melainkan kebijakan, perizinan, lahan, dan tingkat komponen dalam negeri.",
+    "en": "Study of barriers to financing utility-scale solar and wind in nine Asian markets based on over 170 market participants, with an Indonesia chapter. The main obstacles are often policy, permits, land and local content rather than finance availability.",
+    "zh": "基于170多家市场主体意见，研究亚洲九国大型风光项目融资障碍，设印度尼西亚专章。主要障碍往往是政策、许可、土地和本地化要求，而非资金短缺。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "110",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang listrik Indonesia yang ditargetkan pada 2030",
+      "en": "Targeted total installed power capacity in Indonesia, 2030",
+      "zh": "印尼2030年发电总装机目标"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 22
+    },
+    {
+     "nilai": "71",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang listrik Indonesia, 2021",
+      "en": "Indonesian installed power capacity, 2021",
+      "zh": "印尼发电装机（2021年）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 22
+    },
+    {
+     "nilai": "291",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas surya terpasang Indonesia, 2022",
+      "en": "Installed solar capacity in Indonesia, 2022",
+      "zh": "印尼光伏装机（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 22
+    },
+    {
+     "nilai": "154",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas angin terpasang Indonesia, 2022",
+      "en": "Installed wind capacity in Indonesia, 2022",
+      "zh": "印尼风电装机（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 22
+    },
+    {
+     "nilai": "4,7",
+     "satuan": "GW",
+     "label": {
+      "id": "Target tambahan surya Indonesia 2021-2030 (RUPTL), proyeksi",
+      "en": "Targeted solar additions in Indonesia 2021-2030 (RUPTL)",
+      "zh": "印尼2021-2030年光伏新增目标"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 22
+    },
+    {
+     "nilai": "90",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan permintaan energi Asia hingga 2050, sekitar, proyeksi",
+      "en": "Projected growth of Asian energy demand to 2050, about",
+      "zh": "至2050年亚洲能源需求增长约值（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Ketersediaan dana umumnya bukan hambatan utama; pendanaan energi bersih akan mengalir bila hambatan nonkeuangan dibereskan.",
+      "en": "Finance availability is generally not the main barrier; clean energy money follows once non-financial barriers are addressed.",
+      "zh": "资金可得性通常不是主要障碍，解决非资金障碍后资金自会跟进。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Di Indonesia, hambatan tinggi mencakup target surya dan angin yang kurang ambisius dan persyaratan tingkat komponen dalam negeri.",
+      "en": "In Indonesia key barriers include unambitious solar and wind targets and local content requirements.",
+      "zh": "印尼的主要障碍包括风光目标不足和本地化含量要求。"
+     },
+     "hlm": 24
+    },
+    {
+     "teks": {
+      "id": "Perjanjian jual beli listrik dengan PLN umumnya dinilai layak dibiayai, tetapi syarat penguncian kepemilikan menyulitkan pengembang kecil mendaur ulang modal.",
+      "en": "PLN power purchase agreements are generally seen as bankable, but ownership lock-ins hinder smaller developers from recycling capital.",
+      "zh": "PLN购电协议一般被认为可融资，但股权锁定要求妨碍小型开发商资金回收。"
+     },
+     "hlm": 24
+    }
+   ]
+  },
+  {
+   "id": "konsultan-bain-sea-2026",
+   "judul": "Southeast Asia’s Green Economy Report 2026: The New Calculus",
+   "penerbit": "Bain & Company dan Standard Chartered",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026",
+   "url_pdf": "https://www.sc.com/en/uploads/sites/66/content/docs/bain-report-southeast-asia-green-economy-2026.pdf",
+   "url_hal": "https://www.edb.gov.sg/en/business-insights/market-and-industry-reports/southeast-asia-green-economy-2026-report.html",
+   "bahasa": "en",
+   "halaman": 141,
+   "wilayah": "asean",
+   "topik": [
+    "jaringan",
+    "pembiayaan",
+    "surya",
+    "kendaraan-listrik",
+    "penyimpanan",
+    "kebijakan",
+    "mineral"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan tentang ekonomi hijau Asia Tenggara. Edisi 2026 menilai jaringan listrik sebagai kendala utama, modal mengalir ke sektor dengan permintaan komersial nyata, dan memuat penilaian negara termasuk Indonesia.",
+    "en": "Annual report on Southeast Asia’s green economy. The 2026 edition sees the grid as the binding constraint and capital flowing where commercial demand is real, with country assessments including Indonesia.",
+    "zh": "东南亚绿色经济年度报告。2026年版认为电网是关键瓶颈，资本流向商业需求真实的领域，并含印度尼西亚等国评估。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "290",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Nilai ekonomi hijau Asia Tenggara, 2025",
+      "en": "Value of Southeast Asia’s green economy, 2025",
+      "zh": "东南亚绿色经济规模（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "430",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Nilai ekonomi hijau Asia Tenggara pada 2030, proyeksi",
+      "en": "Projected value of Southeast Asia’s green economy, 2030",
+      "zh": "东南亚绿色经济2030年规模（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "100",
+     "satuan": "TWh",
+     "label": {
+      "id": "Tambahan permintaan listrik Asia Tenggara 2025-2030, sekitar lebih dari angka ini, proyeksi",
+      "en": "Projected new Southeast Asian power demand 2025-2030 (about)",
+      "zh": "2025-2030年东南亚新增用电需求约值（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "29",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Investasi jaringan dan penyimpanan yang dibutuhkan Asia Tenggara pada 2035, proyeksi",
+      "en": "Grid and storage investment Southeast Asia needs per year by 2035",
+      "zh": "东南亚到2035年每年所需电网与储能投资（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 36
+    },
+    {
+     "nilai": "11",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi jaringan dan penyimpanan Asia Tenggara, 2024",
+      "en": "Southeast Asian grid and storage investment, 2024",
+      "zh": "东南亚电网与储能投资（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 36
+    },
+    {
+     "nilai": "10",
+     "satuan": "%",
+     "label": {
+      "id": "Capaian program surya Indonesia, sekitar",
+      "en": "Approximate realisation of Indonesia’s solar programme",
+      "zh": "印尼光伏计划实现率约值"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "15",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi mobil listrik dalam penjualan mobil Indonesia, sekitar, 2025",
+      "en": "Approximate 4-wheeler EV penetration in Indonesia, 2025",
+      "zh": "印尼电动乘用车渗透率约值（2025年）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 74
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kesenjangan pembiayaan jaringan sekitar 18 miliar dolar AS per tahun membuat transmisi, bukan pembangkit, menjadi kendala.",
+      "en": "A grid investment gap of about 18 billion US dollars a year makes transmission, not generation, the constraint.",
+      "zh": "每年约180亿美元电网投资缺口，使输电而非发电成为瓶颈。"
+     },
+     "hlm": 36
+    },
+    {
+     "teks": {
+      "id": "Sekitar 80% belanja modal hijau 2021-2025 mengalir ke rantai nilai kendaraan listrik serta pembangkit dan jaringan.",
+      "en": "About 80% of 2021-25 green capex went to the EV value chain and power and grids.",
+      "zh": "2021-2025年约80%绿色资本开支流向电动车价值链和电力电网。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Untuk Indonesia, laporan menyarankan membuka transmisi dan distribusi bagi modal swasta guna memutus kendala pendanaan PLN.",
+      "en": "For Indonesia it recommends opening transmission and distribution to private capital to break PLN’s financing constraint.",
+      "zh": "报告建议印尼向私人资本开放输配电，以突破PLN融资约束。"
+     },
+     "hlm": 128
+    },
+    {
+     "teks": {
+      "id": "Dari investasi baterai yang diumumkan di Indonesia lebih dari 14 miliar dolar AS, yang terealisasi mendekati 5 miliar.",
+      "en": "Indonesia has announced over 14 billion US dollars of battery investment but realised closer to 5 billion.",
+      "zh": "印尼公布的电池投资超140亿美元，实际落地约50亿美元。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "konsultan-bain-sea-2024",
+   "judul": "Southeast Asia’s Green Economy 2024: Moving the Needle",
+   "penerbit": "Bain & Company, GenZero, Standard Chartered, dan Temasek",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2024-04",
+   "url_pdf": "https://www.bain.com/globalassets/noindex/2024/bain_report_southeast_asias_green_economy_2024.pdf",
+   "url_hal": "https://www.bain.com/insights/southeast-asias-green-economy-2024/",
+   "bahasa": "en",
+   "halaman": 171,
+   "wilayah": "asean",
+   "topik": [
+    "pembiayaan",
+    "surya",
+    "kebijakan",
+    "karbon",
+    "kendaraan-listrik",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2024 laporan ekonomi hijau Asia Tenggara: kemajuan menuju target 2030, 13 gagasan investasi dekarbonisasi, pengungkit kebijakan, dan potret tiap negara termasuk Indonesia.",
+    "en": "The 2024 edition: progress toward 2030 targets, 13 investable decarbonisation ideas, policy accelerators and country snapshots including Indonesia.",
+    "zh": "2024年版：2030年目标进展、13项可投资脱碳方案、政策推动因素及包括印尼在内的国别概况。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "6,3",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi hijau swasta di Asia Tenggara, 2023",
+      "en": "Private green investment in Southeast Asia, 2023",
+      "zh": "东南亚私人绿色投资（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "1,5",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Kebutuhan dana transisi Asia Tenggara sampai 2030",
+      "en": "Funding needed for Southeast Asia’s transition by 2030",
+      "zh": "东南亚到2030年转型所需资金"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "300",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Tambahan pendapatan tahunan yang bisa dibuka ekonomi hijau pada 2030, proyeksi",
+      "en": "Potential extra annual green economy revenue by 2030",
+      "zh": "到2030年绿色经济可新增年收入（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "1.594",
+     "satuan": "juta dolar AS",
+     "label": {
+      "id": "Investasi hijau swasta di Indonesia, 2023",
+      "en": "Private green investment in Indonesia, 2023",
+      "zh": "印尼私人绿色投资（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 134
+    },
+    {
+     "nilai": "108",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Kebutuhan investasi modal Indonesia menurut penilaian laporan, proyeksi",
+      "en": "Capital investment Indonesia requires according to the report assessment, projection",
+      "zh": "报告评估认为印尼所需的资本投资（预测）"
+     },
+     "tahun": "2024",
+     "jenis": "proyeksi",
+     "hlm": 135
+    },
+    {
+     "nilai": "18",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pembangkitan listrik Indonesia",
+      "en": "Renewable share of Indonesian power generation",
+      "zh": "印尼可再生能源发电占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 135
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi terbarukan masih di bawah 10% pembangkitan listrik kawasan walaupun investasinya naik 9% pada 2023.",
+      "en": "Renewables remain below 10% of regional power generation despite a 9% rise in investment in 2023.",
+      "zh": "尽管2023年投资增长9%，可再生能源仍不足该地区发电量10%。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Permintaan listrik kawasan diperkirakan naik sekitar 50% pada 2040, sementara sambungan jaringan lintas kawasan masih kurang.",
+      "en": "Power demand may rise about 50% by 2040 while cross-regional grid links remain lacking.",
+      "zh": "到2040年电力需求或增约50%，而跨区电网仍不足。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Indonesia perlu 108 miliar dolar AS investasi tetapi investasi swasta 2023 hanya sekitar 1,6 miliar dolar AS.",
+      "en": "Indonesia needs 108 billion US dollars yet saw only about 1.6 billion in private investment in 2023.",
+      "zh": "印尼需1080亿美元投资，2023年私人投资仅约16亿美元。"
+     },
+     "hlm": 135
+    },
+    {
+     "teks": {
+      "id": "Jaringan listrik Indonesia dinilai belum memadai untuk transisi energi.",
+      "en": "Indonesia is judged to lack sufficient grid for the energy transition.",
+      "zh": "报告认为印尼电网不足以支撑能源转型。"
+     },
+     "hlm": 135
+    }
+   ]
+  },
+  {
+   "id": "konsultan-bain-sea-2023",
+   "judul": "Southeast Asia’s Green Economy 2023: Cracking the Code",
+   "penerbit": "Bain & Company, Temasek, GenZero, dan Amazon Web Services",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2023-06",
+   "url_pdf": "https://bain.com/link/e768f43a9d24498b893bcb2c30a25f1c.aspx",
+   "url_hal": "https://www.edb.gov.sg/en/business-insights/market-and-industry-reports/south-east-asias-green-economy-2023-report.html",
+   "bahasa": "en",
+   "halaman": 141,
+   "wilayah": "asean",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "jaringan",
+    "karbon",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2023 laporan ekonomi hijau Asia Tenggara yang berfokus pada energi dan alam: kesenjangan terhadap target iklim 2030, kebutuhan investasi, dan hambatan khas kawasan.",
+    "en": "The 2023 edition focuses on energy and nature: the gap to 2030 climate targets, investment needs and region-specific barriers.",
+    "zh": "2023年版聚焦能源与自然：与2030年气候目标的差距、投资需求和区域特有障碍。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "5,2",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi hijau di Asia Tenggara, 2022",
+      "en": "Green investment in Southeast Asia, 2022",
+      "zh": "东南亚绿色投资（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "1,5",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Investasi kumulatif yang dibutuhkan untuk memenuhi target 2030, proyeksi",
+      "en": "Cumulative investment needed to meet 2030 targets",
+      "zh": "实现2030年目标所需累计投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "42",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan kebutuhan energi Asia Tenggara 2020-2030, proyeksi",
+      "en": "Projected increase in Southeast Asian energy needs, 2020-2030",
+      "zh": "2020-2030年东南亚能源需求增幅（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "1,1",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Dana yang dibutuhkan untuk transisi energi Asia Tenggara dalam satu dekade, proyeksi",
+      "en": "Finance needed for Southeast Asia’s energy transition over a decade",
+      "zh": "东南亚十年能源转型所需资金（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 33
+    },
+    {
+     "nilai": "250.000",
+     "satuan": "pekerja",
+     "label": {
+      "id": "Pekerja di Indonesia yang terdampak penghentian batu bara, sekitar",
+      "en": "Approximate Indonesian workers affected by coal phase-out",
+      "zh": "煤炭退出影响的印尼工人约数"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 33
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tiga dari empat penghasil emisi terbesar kawasan, termasuk Indonesia, diperkirakan tidak akan mencapai target 2030.",
+      "en": "Three of the four top emitters, including Indonesia, are unlikely to be on track for 2030.",
+      "zh": "前四大排放国中的三个（含印尼）预计无法按期实现2030目标。"
+     },
+     "hlm": 43
+    },
+    {
+     "teks": {
+      "id": "Peningkatan interkoneksi jaringan di antara pulau-pulau utama Indonesia paling cepat tercapai pada 2028.",
+      "en": "Greater grid connection among Indonesia’s main islands is achievable in 2028 at the earliest.",
+      "zh": "印尼主要岛屿间电网互联最早2028年实现。"
+     },
+     "hlm": 33
+    },
+    {
+     "teks": {
+      "id": "Komitmen modal hijau dari pemerintah dan perusahaan naik tetapi belum berubah menjadi transaksi dan belanja berskala besar.",
+      "en": "Green capital commitments rose but have not become deals and spending at scale.",
+      "zh": "绿色资本承诺增加，但尚未转化为规模化交易与支出。"
+     },
+     "hlm": 25
+    }
+   ]
+  },
+  {
+   "id": "konsultan-bain-emo-2026",
+   "judul": "Global Energy and Materials Outlook 2026",
+   "penerbit": "Bain & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026",
+   "url_pdf": "https://www.bain.com/globalassets/noindex/2026/bain_report_global-energy-and-materials-outlook-2026.pdf",
+   "url_hal": "https://www.bain.com/insights/energy-and-materials-outlook-2026/",
+   "bahasa": "en",
+   "halaman": 18,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "bayu",
+    "penyimpanan",
+    "mineral",
+    "kendaraan-listrik",
+    "nuklir"
+   ],
+   "ringkas": {
+    "id": "Tiga skenario energi dan material sampai 2040. Permintaan listrik melonjak di semua skenario, energi terbarukan naik porsinya, tetapi bahan bakar fosil tetap besar.",
+    "en": "Three energy and materials scenarios to 2040: electricity demand surges in all of them and renewables gain share, yet fossil fuels persist.",
+    "zh": "到2040年的三种能源与材料情景：电力需求均大幅增长，可再生能源占比上升，但化石燃料仍占重要地位。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "40-70",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan permintaan listrik dunia pada 2040 di semua skenario, proyeksi",
+      "en": "Projected rise in global electricity demand by 2040 across scenarios",
+      "zh": "各情景下2040年全球电力需求增幅（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "52",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi fosil dalam pasokan energi dunia 2040 pada skenario rendah karbon, proyeksi",
+      "en": "Fossil share of global energy supply in 2040, low-carbon scenario",
+      "zh": "低碳情景下2040年化石能源占比（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "72",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi fosil dalam pasokan energi dunia 2040 bila dinamika sekarang berlanjut, proyeksi",
+      "en": "Fossil share in 2040 if present dynamics persist",
+      "zh": "现有趋势延续下2040年化石能源占比（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "2,1-2,9",
+     "satuan": "derajat Celsius",
+     "label": {
+      "id": "Pemanasan dunia pada 2100 di semua skenario, proyeksi",
+      "en": "Projected warming by 2100 across scenarios",
+      "zh": "各情景下2100年升温幅度（预测）"
+     },
+     "tahun": 2100,
+     "jenis": "proyeksi",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya dan angin menaikkan porsinya tiga sampai tujuh kali dan menjadi pilihan termurah di banyak pasar.",
+      "en": "Solar and wind raise their generation share three to seven times and become cheapest in many markets.",
+      "zh": "风光发电占比提高3至7倍，在许多市场成为最低成本选择。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Penghambat utama energi terbarukan bukan teknologinya, melainkan antrean interkoneksi, trafo, transmisi, mineral, modal, dan tenaga terampil.",
+      "en": "The barriers to renewables are not technology but interconnection delays, transformers, transmission, minerals, capital and skills.",
+      "zh": "可再生能源的主要障碍并非技术，而是并网延迟、变压器、输电、矿产、资本和技能短缺。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Tambahan konsumsi listrik terbesar datang dari rumah tangga, bukan pusat data atau mobil.",
+      "en": "The largest cumulative demand growth comes from homes, not data centres or cars.",
+      "zh": "用电累计增量最大来自住宅，而非数据中心或汽车。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "konsultan-deloitte-apac-netzero",
+   "judul": "Accelerating net-zero: Critical opportunities in Asia Pacific climate policy",
+   "penerbit": "Deloitte",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-critical-opportunities-in-asia-pacific-climate-policy.pdf",
+   "url_hal": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-critical-opportunities-in-asia-pacific-climate-policy.pdf",
+   "bahasa": "en",
+   "halaman": 39,
+   "wilayah": "asia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "hidrogen",
+    "mineral",
+    "penyimpanan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan induk tentang kebijakan iklim Asia Pasifik dengan empat pilar: bahan bakar masa depan, mineral kritis, baterai, dan transformasi industri. Indonesia dibahas dalam konteks JETP dan mineral.",
+    "en": "The umbrella report on Asia Pacific climate policy built on four pillars: future fuels, critical minerals, batteries and industrial transformation, touching on Indonesia’s JETP.",
+    "zh": "亚太气候政策总报告，聚焦未来燃料、关键矿产、电池和产业转型四大支柱，涉及印尼的公正能源转型伙伴关系。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "2,3",
+     "satuan": "triliun dolar AS per tahun",
+     "label": {
+      "id": "Investasi tahunan yang dibutuhkan transisi Asia Pasifik pada 2030, proyeksi",
+      "en": "Annual investment Asia Pacific needs by 2030",
+      "zh": "到2030年亚太每年所需转型投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 30
+    },
+    {
+     "nilai": "840",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi teknologi rendah karbon di Asia Pasifik, 2023",
+      "en": "Low-carbon technology investment in Asia Pacific, 2023",
+      "zh": "亚太低碳技术投资（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 30
+    },
+    {
+     "nilai": "67",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik Asia Pasifik dari bahan bakar fosil",
+      "en": "Share of Asia Pacific electricity from fossil fuels",
+      "zh": "亚太化石燃料发电占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "20",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Komitmen JETP untuk Indonesia, 2022",
+      "en": "JETP pledge secured by Indonesia, 2022",
+      "zh": "印尼获得的公正能源转型伙伴关系承诺（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 30
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tanpa campur tangan kebijakan, transisi akan macet; negara berkembang menghadapi modal yang lebih langka dan mahal.",
+      "en": "Without government action the transition stalls; developing economies face scarcer and costlier capital.",
+      "zh": "缺乏政府干预转型将停滞，发展中经济体面临资本稀缺且昂贵。"
+     },
+     "hlm": 30
+    },
+    {
+     "teks": {
+      "id": "Energi terbarukan sudah hampir 30% kapasitas pembangkit kawasan dan tumbuh lebih cepat daripada fosil.",
+      "en": "Renewables are already almost 30% of regional generating capacity and grow faster than fossil fuels.",
+      "zh": "可再生能源已占地区装机近30%，增速快于化石能源。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Surya dan angin telah menjadi sumber pembangkitan termurah di hampir semua pasar.",
+      "en": "Solar PV and wind have become the cheapest generation in almost all markets.",
+      "zh": "光伏和风电在几乎所有市场已成为最便宜的发电来源。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "konsultan-deloitte-baterai-2025",
+   "judul": "Accelerating net-zero: Batteries",
+   "penerbit": "Deloitte",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-chapter-3-batteries.pdf",
+   "url_hal": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-chapter-3-batteries.pdf",
+   "bahasa": "en",
+   "halaman": 18,
+   "wilayah": "asia",
+   "topik": [
+    "penyimpanan",
+    "kendaraan-listrik",
+    "jaringan",
+    "kebijakan",
+    "mineral"
+   ],
+   "ringkas": {
+    "id": "Bab baterai dari seri kebijakan Asia Pasifik: rantai pasok dunia, peran baterai di jaringan dan kendaraan listrik, serta pilihan kebijakan. Indonesia disebut sebagai salah satu ekonomi yang menyasar manufaktur baterai.",
+    "en": "Battery chapter of the Asia Pacific policy series: global supply chain, roles in grids and EVs, and policy options, noting Indonesia’s manufacturing ambitions.",
+    "zh": "亚太政策系列的电池章节：全球供应链、电网与电动车中的作用及政策选项，提及印尼的电池制造目标。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "1",
+     "satuan": "TWh",
+     "label": {
+      "id": "Permintaan baterai dunia per tahun, lebih dari angka ini, 2024",
+      "en": "Annual global battery demand, more than, 2024",
+      "zh": "全球电池年需求超过该值（2024年）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "85",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas baterai penyimpanan di jaringan listrik dunia, 2023",
+      "en": "Global grid battery storage capacity, 2023",
+      "zh": "全球电网侧电池储能装机（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "2,2",
+     "satuan": "TW",
+     "label": {
+      "id": "Potensi penyimpanan Asia Pasifik pada 2040, proyeksi",
+      "en": "Potential Asia Pacific storage by 2040",
+      "zh": "2040年亚太储能潜在规模（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "83",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Tiongkok dalam produksi baterai saat ini",
+      "en": "China’s share of current battery production",
+      "zh": "中国在当前电池生产中的占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "100",
+     "satuan": "dolar AS per kWh",
+     "label": {
+      "id": "Harga rata-rata penyimpanan baterai",
+      "en": "Average battery storage price",
+      "zh": "电池储能平均价格"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kapasitas manufaktur baterai dunia sudah melampaui 3 TWh, jauh di atas permintaan tahunan.",
+      "en": "Global battery manufacturing capacity has passed 3 TWh, well above annual demand.",
+      "zh": "全球电池产能已超3 TWh，远高于年需求。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Di pasar yang diregulasi, sinyal harga yang lemah membatasi investasi penyimpanan dan peningkatan jaringan.",
+      "en": "In regulated markets weak price signals limit investment in storage and grid upgrades.",
+      "zh": "在管制市场，价格信号弱限制了储能和电网升级投资。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Tidak semua negara mampu punya industri baterai sendiri; pemerintah disarankan memilih ceruk dan kemitraan jangka panjang.",
+      "en": "Not every country can sustain a battery industry; governments should pick niches and long-term partners.",
+      "zh": "并非所有国家都能支撑本土电池产业，应选择细分领域并建立长期合作。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "konsultan-deloitte-mineral",
+   "judul": "Accelerating net-zero: Critical minerals",
+   "penerbit": "Deloitte",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-chapter-2-critical-minerals.pdf",
+   "url_hal": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-chapter-2-critical-minerals.pdf",
+   "bahasa": "en",
+   "halaman": 17,
+   "wilayah": "asia",
+   "topik": [
+    "mineral",
+    "kebijakan",
+    "kendaraan-listrik",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Bab mineral kritis dari seri Asia Pasifik: lonjakan permintaan, kekurangan investasi, dan tarik ulur biaya, ketahanan, serta lingkungan. Indonesia dikelompokkan sebagai pasar kaya sumber daya yang ingin naik rantai nilai.",
+    "en": "Critical minerals chapter: surging demand, investment shortfalls and tensions between cost, resilience and responsibility, with Indonesia among resource-rich markets moving up the value chain.",
+    "zh": "关键矿产章节：需求激增、投资缺口及成本、韧性与环境责任的矛盾，印尼被列为寻求产业链升级的资源大国。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "671",
+     "satuan": "juta kendaraan",
+     "label": {
+      "id": "Armada kendaraan listrik Asia Pasifik pada 2050, proyeksi",
+      "en": "Projected Asia Pacific EV fleet in 2050",
+      "zh": "2050年亚太电动车保有量（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "320",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Nilai pasar mineral kritis dunia, 2022",
+      "en": "Global critical minerals market value, 2022",
+      "zh": "全球关键矿产市场规模（2022年）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "226",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan permintaan nikel pada 2050 dalam skenario nol emisi, proyeksi",
+      "en": "Projected rise in nickel demand by 2050, net-zero scenario",
+      "zh": "净零情景下2050年镍需求增幅（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "154",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan permintaan tembaga pada 2050 dalam skenario nol emisi, proyeksi",
+      "en": "Projected rise in copper demand by 2050, net-zero scenario",
+      "zh": "净零情景下2050年铜需求增幅（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Permintaan mineral kritis bisa naik dua kali pada 2030 menurut janji iklim yang sudah diumumkan.",
+      "en": "Critical mineral demand could double by 2030 under announced climate pledges.",
+      "zh": "按已宣布的气候承诺，到2030年关键矿产需求或翻番。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Investasi masih jauh dari cukup; perkiraan saat ini kurang sekurangnya 140 miliar dolar AS sampai 2050.",
+      "en": "Investment falls far short, by at least 140 billion US dollars through 2050.",
+      "zh": "投资远远不足，到2050年缺口至少1400亿美元。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Negara kaya sumber daya seperti Indonesia berusaha menaikkan ekspor dan masuk ke tahap pengolahan.",
+      "en": "Resource-rich markets such as Indonesia seek to grow exports and move into processing.",
+      "zh": "印尼等资源大国力求扩大出口并向加工环节升级。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "konsultan-deloitte-bahanbakar",
+   "judul": "Accelerating net-zero: Future fuels",
+   "penerbit": "Deloitte",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-chapter-1-future-fuels.pdf",
+   "url_hal": "https://www.deloitte.com/content/dam/assets-zone1/apac/en/docs/collections/2025/accelerating-net-zero-chapter-1-future-fuels.pdf",
+   "bahasa": "en",
+   "halaman": 18,
+   "wilayah": "asia",
+   "topik": [
+    "hidrogen",
+    "bioenergi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Bab bahan bakar masa depan: hidrogen bersih, bahan bakar sintetis, dan biofuel untuk industri berat, pelayaran, dan penerbangan. Hambatan utamanya biaya tinggi dan permintaan yang belum pasti.",
+    "en": "Future fuels chapter on clean hydrogen, synthetic fuels and biofuels for heavy industry, shipping and aviation; high cost and uncertain demand are the main hurdles.",
+    "zh": "未来燃料章节：清洁氢、合成燃料与生物燃料用于重工业、航运和航空，主要障碍是成本高和需求不确定。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "1.572",
+     "satuan": "proyek",
+     "label": {
+      "id": "Proyek hidrogen bersih yang diumumkan di dunia, Mei 2024",
+      "en": "Clean hydrogen projects announced worldwide, May 2024",
+      "zh": "全球已宣布的清洁氢项目（2024年5月）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "680",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi hidrogen bersih yang diumumkan sampai 2030",
+      "en": "Announced clean hydrogen investment through 2030",
+      "zh": "已宣布的清洁氢投资（至2030年）"
+     },
+     "tahun": 2030,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "434",
+     "satuan": "proyek",
+     "label": {
+      "id": "Proyek hidrogen bersih yang sudah diputuskan investasinya",
+      "en": "Clean hydrogen projects past final investment decision",
+      "zh": "已通过最终投资决定的清洁氢项目数"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "0,2",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi bahan bakar penerbangan berkelanjutan dalam konsumsi dunia, 2023",
+      "en": "Sustainable aviation fuel share of global use, 2023",
+      "zh": "可持续航空燃料占全球用量比例（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Komitmen investasi nyata masih kecil dibanding pengumuman, dan hanya sepertiganya berada di Asia Pasifik.",
+      "en": "Firm commitments remain modest against announcements, with only a third in Asia Pacific.",
+      "zh": "实际投资承诺远少于公告，且仅三分之一在亚太。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Bahan bakar fosil akan tetap lebih murah bila dampak iklim dan kualitas udara tidak dihargai.",
+      "en": "Fossil fuels stay cheaper unless climate and air-quality costs are priced in.",
+      "zh": "若不计入气候与空气质量成本，化石燃料仍更便宜。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Elektrifikasi terbatas untuk industri berat dan angkutan berat sehingga dibutuhkan bahan bakar rendah karbon.",
+      "en": "Electrification is limited in heavy industry and transport, so low-carbon fuels are needed.",
+      "zh": "重工业和重型运输电气化受限，需要低碳燃料。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "konsultan-kpmg-turning-tide",
+   "judul": "Turning the tide in scaling renewables (Horizon Scan)",
+   "penerbit": "KPMG India",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2024-10",
+   "url_pdf": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2024/10/Horizon-Scan-Turning-the-tide-in-scaling-TL.pdf.coredownload.inline.pdf",
+   "url_hal": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2024/10/Horizon-Scan-Turning-the-tide-in-scaling-TL.pdf.coredownload.inline.pdf",
+   "bahasa": "en",
+   "halaman": 42,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "bayu",
+    "hidro",
+    "jaringan",
+    "penyimpanan",
+    "pembiayaan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian hambatan memperbesar energi terbarukan di negara berkembang penghasil emisi terbesar, termasuk Indonesia: struktur pasar, perizinan, jaringan, dan kekurangan investasi.",
+    "en": "Study of barriers to scaling renewables in the top emitting emerging economies, including Indonesia: market structure, permitting, grids and investment gaps.",
+    "zh": "研究主要新兴排放国（含印尼）扩大可再生能源的障碍：市场结构、审批、电网和投资缺口。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "3.870",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas energi terbarukan terpasang dunia, 2023",
+      "en": "Global installed renewable capacity, 2023",
+      "zh": "全球可再生能源装机（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "1.419",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya dunia, 2023",
+      "en": "Global solar capacity, 2023",
+      "zh": "全球光伏装机（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "8.988",
+     "satuan": "TWh",
+     "label": {
+      "id": "Pembangkitan listrik terbarukan dunia, 2023",
+      "en": "Global renewable electricity generation, 2023",
+      "zh": "全球可再生能源发电量（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "14",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi energi total sepuluh negara berkembang penghasil emisi terbesar, 2023",
+      "en": "Share of renewables in total energy consumption of the top 10 emitting emerging economies, 2023",
+      "zh": "排放最多的10个新兴经济体能源消费总量中可再生能源占比，2023年"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dua hambatan terbesar adalah struktur pasar yang terpecah serta investasi yang tidak cukup dan timpang.",
+      "en": "The two biggest barriers are fragmented market structures and insufficient, uneven investment.",
+      "zh": "两大障碍是市场结构分散以及投资不足且不均。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Investasi jaringan dan penyimpanan relatif terabaikan karena negara berkembang masih sibuk membangun pembangkit.",
+      "en": "Grid and storage investment is overlooked while emerging economies build generation.",
+      "zh": "新兴经济体忙于建设电源，电网和储能投资被忽视。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Proses perizinan dan kontrak yang tidak baku menimbulkan keterlambatan birokrasi dan masalah hukum.",
+      "en": "Non-standard permitting and contracts cause bureaucratic delays and legal hassles.",
+      "zh": "审批与合同框架不规范导致行政延误和法律纠纷。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "konsultan-sc-asean-survey",
+   "judul": "ASEAN’s transition: taking the pulse from corporates",
+   "penerbit": "Standard Chartered",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-06",
+   "url_pdf": "https://www.sc.com/en/uploads/sites/66/content/docs/ASEAN-Transition-Survey.pdf",
+   "url_hal": "https://www.sc.com/en/uploads/sites/66/content/docs/ASEAN-Transition-Survey.pdf",
+   "bahasa": "en",
+   "halaman": 20,
+   "wilayah": "asean",
+   "topik": [
+    "pembiayaan",
+    "karbon",
+    "kendaraan-listrik",
+    "penyimpanan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Survei awal terhadap 15 klien korporasi di ASEAN tentang strategi transisi, investasi yang tertinggal, dan hambatannya. Sampelnya kecil sehingga hasilnya bersifat indikatif.",
+    "en": "Early survey of 15 ASEAN corporate clients on transition strategy, lagging investment and barriers; the small sample makes findings indicative.",
+    "zh": "对东盟15家企业客户的初步调查：转型战略、投资滞后与障碍；样本较小，结论仅具指示性。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "15",
+     "satuan": "perusahaan",
+     "label": {
+      "id": "Klien korporasi ASEAN yang disurvei",
+      "en": "ASEAN corporate clients surveyed",
+      "zh": "受访东盟企业客户数"
+     },
+     "tahun": 2026,
+     "jenis": "survei",
+     "hlm": 3
+    },
+    {
+     "nilai": "400",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Kebutuhan investasi per tahun untuk ekonomi rendah karbon ASEAN selama 2025-2050, proyeksi",
+      "en": "Annual investment needed for a low-carbon ASEAN economy over 2025-2050, projection",
+      "zh": "2025至2050年东盟建设低碳经济每年所需投资（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "74",
+     "satuan": "%",
+     "label": {
+      "id": "Responden yang menilai transisi ke ekonomi rendah karbon sepadan",
+      "en": "Respondents saying the low-carbon transition is worth it",
+      "zh": "认为低碳转型值得的受访者比例"
+     },
+     "tahun": 2026,
+     "jenis": "survei",
+     "hlm": 4
+    },
+    {
+     "nilai": "50",
+     "satuan": "%",
+     "label": {
+      "id": "Responden yang memperkirakan batu bara akan dihentikan pada 2050 atau sesudahnya, sekitar, survei 2026",
+      "en": "Respondents expecting coal to be phased out by 2050 or later, about, 2026 survey",
+      "zh": "认为煤炭将在2050年或之后淘汰的受访者（约），2026年调查"
+     },
+     "tahun": 2026,
+     "jenis": "survei",
+     "hlm": 7
+    },
+    {
+     "nilai": "67",
+     "satuan": "%",
+     "label": {
+      "id": "Responden yang memperkirakan paling banyak memakai obligasi atau pinjaman hijau",
+      "en": "Respondents expecting to use green or sustainability-linked bonds or loans",
+      "zh": "预计使用绿色或可持续挂钩债券/贷款的受访者比例"
+     },
+     "tahun": 2026,
+     "jenis": "survei",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Investasi saat ini jauh di bawah kebutuhan; keuangan berkelanjutan dinilai bisa menutup sebagian celah.",
+      "en": "Current investment is far below need; sustainable finance may help close the gap.",
+      "zh": "当前投资远低于需求，可持续金融或可填补部分缺口。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Sekitar 20% responden memperkirakan batu bara hanya berkurang sedikit atau malah naik.",
+      "en": "About 20% expect only a limited fall or even a rise in coal use.",
+      "zh": "约20%受访者认为煤炭消费仅小幅减少甚至增加。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Korporasi ASEAN memperkirakan permintaan gas turun lebih lambat daripada minyak atau batu bara.",
+      "en": "ASEAN firms expect gas demand to fall more slowly than oil or coal.",
+      "zh": "东盟企业预计天然气需求下降慢于石油和煤炭。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "konsultan-sc-dual-transition",
+   "judul": "The Dual Transition: AI x Sustainability Series, Chapter 1",
+   "penerbit": "Standard Chartered",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-05",
+   "url_pdf": "https://www.sc.com/en/uploads/sites/66/content/docs/SC-CIB-AI-Substainability-Series-Whitepaper-Ch-1-Dual-Transition-v161.pdf",
+   "url_hal": "https://www.sc.com/en/uploads/sites/66/content/docs/SC-CIB-AI-Substainability-Series-Whitepaper-Ch-1-Dual-Transition-v161.pdf",
+   "bahasa": "en",
+   "halaman": 12,
+   "wilayah": "asean",
+   "topik": [
+    "jaringan",
+    "pembiayaan",
+    "efisiensi",
+    "penyimpanan"
+   ],
+   "ringkas": {
+    "id": "Buku putih tentang pertumbuhan pusat data dan AI di Asia Tenggara serta kaitannya dengan pasokan listrik bersih, jaringan, dan perjanjian jual beli listrik terbarukan.",
+    "en": "White paper on data centre and AI growth in Southeast Asia and its link to clean power supply, grids and renewable power purchase agreements.",
+    "zh": "白皮书：东南亚数据中心与人工智能增长及其与清洁电力供应、电网和可再生能源购电协议的关系。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "9-15",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan daya tetap yang mungkin dibutuhkan pusat data AI Asia Tenggara sampai 2030, proyeksi",
+      "en": "Additional firm power AI data centres in Southeast Asia may need by 2030, projection",
+      "zh": "到2030年东南亚人工智能数据中心可能需要的新增稳定电力（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "106-194",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi infrastruktur AI Asia Tenggara pada 2030, proyeksi",
+      "en": "AI infrastructure investment in Southeast Asia by 2030, projection",
+      "zh": "到2030年东南亚人工智能基础设施投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "21",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Dana kesiapan listrik untuk infrastruktur AI sampai 2030, proyeksi",
+      "en": "Power-readiness spend needed for AI infrastructure by 2030",
+      "zh": "到2030年人工智能配套供电所需投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "2",
+     "satuan": "GW",
+     "label": {
+      "id": "Energi bersih yang dikontrak operator pusat data di Asia Tenggara sampai 2026",
+      "en": "Clean energy signed by data centre operators in SEA to 2026",
+      "zh": "东南亚数据中心运营商已签清洁能源量（至2026年）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "5,8",
+     "satuan": "kali",
+     "label": {
+      "id": "Potensi pertumbuhan konsumsi energi infrastruktur AI, 2025-2030, proyeksi",
+      "en": "Potential growth in AI infrastructure energy consumption, 2025-2030",
+      "zh": "2025-2030年人工智能基础设施能耗增长倍数（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Waktu pengadaan energi terbarukan dan kapasitas jaringan adalah kendala jangka pendek yang harus diatasi.",
+      "en": "Time to market for renewables and grid capacity are the near-term constraints.",
+      "zh": "可再生能源建设周期与电网容量是近期制约。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Tanpa investasi paralel pada jaringan dan pembangkit bersih, kawasan berisiko mengalami kemacetan listrik dan harga bergejolak.",
+      "en": "Without parallel grid and clean generation investment the region risks bottlenecks and price volatility.",
+      "zh": "若不同步投资电网和清洁电源，该地区恐面临电力瓶颈和价格波动。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Asia Tenggara bisa menjadi pengimpor neto gas pada 2027 sehingga teknologi rendah karbon penting bagi ketahanan energi.",
+      "en": "Southeast Asia could be a net gas importer by 2027, making low-carbon technology key to energy security.",
+      "zh": "东南亚到2027年或成天然气净进口地区，低碳技术关乎能源安全。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "konsultan-dbs-idn-energi-2022",
+   "judul": "Asian Insights SparX: Indonesia Energy Sector",
+   "penerbit": "DBS Group Research",
+   "jenis_lembaga": "bank",
+   "tanggal": "2022-11",
+   "url_pdf": "https://www.dbs.com/iwov-resources/pdf/sus-revamp/insights%20and%20reserach/Indonesia%20Energy%20Sparx%2020Nov2022.pdf",
+   "url_hal": "https://www.dbs.com/iwov-resources/pdf/sus-revamp/insights%20and%20reserach/Indonesia%20Energy%20Sparx%2020Nov2022.pdf",
+   "bahasa": "en",
+   "halaman": 33,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "surya",
+    "panas-bumi",
+    "hidro",
+    "mineral",
+    "kendaraan-listrik"
+   ],
+   "ringkas": {
+    "id": "Riset ekuitas tentang arah perusahaan energi Indonesia keluar dari batu bara, dengan gambaran potensi energi terbarukan, RUPTL 2021-2030, dan rantai pasok baterai. Isinya juga memuat rekomendasi saham, yang tidak perlu dibaca sebagai bagian data energi.",
+    "en": "Equity research on how Indonesian energy companies may move beyond coal, covering renewable potential, the 2021-2030 power plan and the battery supply chain. It also contains stock recommendations, which are not part of the energy data.",
+    "zh": "关于印尼能源企业如何摆脱对煤炭依赖的股票研究，涵盖可再生能源潜力、2021至2030年电力规划和电池供应链。报告亦含股票评级，不属于能源数据。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "207.898",
+     "satuan": "MW",
+     "label": {
+      "id": "Potensi energi surya Indonesia menurut tabel laporan",
+      "en": "Indonesia solar potential per the report table",
+      "zh": "报告表格所列印尼太阳能潜力"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "79",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas surya terpasang Indonesia menurut tabel laporan",
+      "en": "Installed solar capacity in Indonesia per the report table",
+      "zh": "报告表格所列印尼太阳能装机"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "29.544",
+     "satuan": "MW",
+     "label": {
+      "id": "Potensi panas bumi Indonesia menurut tabel laporan",
+      "en": "Indonesia geothermal potential per the report table",
+      "zh": "报告表格所列印尼地热潜力"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "51,6",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam tambahan kapasitas RUPTL 2021-2030, rencana",
+      "en": "Renewable share of planned capacity additions in the 2021-2030 power plan",
+      "zh": "2021至2030年电力规划新增装机中可再生能源占比（规划）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "24,8",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran listrik Indonesia pada 2030 menurut RUPTL 2021-2030, proyeksi",
+      "en": "Renewable share of the Indonesian power mix in 2030 under the 2021-2030 plan, projection",
+      "zh": "按2021至2030年电力规划，2030年印尼发电结构中可再生能源占比（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Potensi energi terbarukan sangat besar tetapi yang terpakai baru sebagian kecil, terutama surya dan angin.",
+      "en": "Renewable potential is very large but only a small part is used, especially solar and wind.",
+      "zh": "可再生能源潜力巨大，但开发比例很低，尤以太阳能和风能为甚。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Pengembangan energi terbarukan berskala besar selama ini tertahan oleh akses pendanaan, jaringan transmisi, dan lokasi.",
+      "en": "Large-scale renewables have historically been held back by access to finance, transmission and location.",
+      "zh": "大规模可再生能源历来受制于融资渠道、输电网络和选址。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Rantai pasok nikel untuk baterai membutuhkan listrik lebih bersih, yang dapat mempercepat pensiun PLTU bila program hilirisasi berhasil.",
+      "en": "The nickel battery supply chain needs cleaner power, which could speed up coal plant retirement if the downstream programme succeeds.",
+      "zh": "电池镍供应链需要更清洁的电力，若下游化成功，可能加速燃煤电厂退役。"
+     },
+     "hlm": 4
+    }
+   ]
+  }
+ ]
+}

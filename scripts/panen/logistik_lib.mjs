@@ -1,5 +1,6 @@
 // Pembangun public/data/global/logistik.json (offline). Angka ditranskripsi dari halaman yang diunduh 2026-11-08 (URL di SUMBER);
 // pangsa impor dan kapasitas lokal dihitung dari public/data/dagang_komponen.json dan rantai_pasok.json. Yang tak bersumber = null + CELAH, bukan tebakan.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { SUMBER as SUMBER_HARGA } from './harga_komponen_lib.mjs';
@@ -21,7 +22,7 @@ export const SUMBER = [
   { id: 's-bpk-pmk176', judul: 'PMK No. 176/PMK.011/2009: Pembebasan Bea Masuk atas Impor Mesin serta Barang dan Bahan untuk Pembangunan/Pengembangan Industri', penerbit: 'JDIH BPK', url: BPK + '167732/pmk-no-176pmk0112009', tingkat_bukti: 'resmi' },
   { id: 's-bpk-permendag118', judul: 'Permendag No. 118 Tahun 2018 dan perubahannya (76/2019, 37/2020, 44/2021): Ketentuan Impor Barang Modal Dalam Keadaan Tidak Baru', penerbit: 'JDIH BPK', url: BPK + '128503/permendag-no-118-tahun-2018', tingkat_bukti: 'resmi' },
   { id: 's-bpk-tkdn-modul', judul: 'Permenperin No. 34 Tahun 2024: Tata Cara Penghitungan Nilai TKDN Produk Modul Surya', penerbit: 'JDIH BPK', url: BPK + '296131/permenperin-no-34-tahun-2024', tingkat_bukti: 'resmi' },
-  { id: 's-lokal', judul: 'public/data/dagang_komponen.json (UN Comtrade, HS 6 digit) dan public/data/rantai_pasok.json (DJEBTKE, TKDN Kemenperin), diolah', penerbit: 'METI (olahan)', url: 'https://platformmeti.timitbnpb.workers.dev', tingkat_bukti: 'resmi' },
+  { id: 's-lokal', judul: 'public/data/dagang_komponen.json (UN Comtrade, HS 6 digit) dan public/data/rantai_pasok.json (DJEBTKE, TKDN Kemenperin), diolah', penerbit: 'METI (olahan)', url: ASAL, tingkat_bukti: 'resmi' },
 ];
 const P = (id, nama, negara, peran, lat, lon, catatan) => ({ id, nama, negara, peran, lat, lon, sumber_id: 's-wiki-pelabuhan', tingkat_bukti: 'via-pihak-ketiga', tanggal: TANGGAL, ...(catatan ? { catatan } : {}) });
 export const PELABUHAN = [
@@ -54,9 +55,9 @@ const L = (id, nama, ket, sid, tgl = TANGGAL) => ({ id, nama, keterangan: ket, s
 export const ATURAN = [
   L('modul-sni', 'Standar kualitas modul fotovoltaik silikon kristalin', 'Aturan standar modul PV yang diterapkan ESDM; tepatnya SNI wajib/pemberlakuan dan pemeriksaan kepabeanan perlu dibaca di teks aturan.', 's-bpk-esdm-2-2021'),
   L('bea-masuk-pembangkit', 'Pembebasan bea masuk barang modal pembangkitan listrik', 'PMK 66/PMK.010/2015 (sejarah: 154/PMK.011/2008 dan perubahan). Daftar barang dan syarat (masterlist) ada di lampiran; belum ditranskripsi.', 's-bpk-pmk66'),
-  L('bea-masuk-mesin', 'Pembebasan bea masuk mesin, barang, dan bahan industri', 'PMK 176/PMK.011/2009 (lihat insentif_fiskal.json: if_bea_masuk_mesin).', 's-bpk-pmk176'),
+  L('bea-masuk-mesin', 'Pembebasan bea masuk mesin, barang, dan bahan industri', 'PMK 176/PMK.011/2009 (lihat insentif fiskal: pembebasan bea masuk mesin).', 's-bpk-pmk176'),
   L('barang-modal-bekas', 'Impor barang modal tidak baru', 'Permendag 118/2018 dan perubahan: relevan bila proyek mengimpor peralatan bekas.', 's-bpk-permendag118'),
-  L('tkdn-modul', 'Penghitungan TKDN modul surya', 'Permenperin 34/2024; sertifikat TKDN produk ada di tkdn_produk.json.', 's-bpk-tkdn-modul'),
+  L('tkdn-modul', 'Penghitungan TKDN modul surya', 'Permenperin 34/2024; sertifikat TKDN produk ada pada daftar produk ber-TKDN.', 's-bpk-tkdn-modul'),
 ];
 const T = (urut, id, nama, pelaku, uraian, sid, durasi) => ({ urut, id, nama, pelaku, uraian, durasi_hari: durasi ?? null, durasi_status: durasi == null ? 'belum-bersumber' : 'bersumber', ...(sid ? { sumber_id: sid } : { sumber_id: null }), tingkat_bukti: sid ? (sid === 's-wiki-incoterms' ? 'via-pihak-ketiga' : 'resmi') : 'belum-bersumber', tanggal: TANGGAL });
 export const TAHAP = [
@@ -71,10 +72,10 @@ export const TAHAP = [
 export const CELAH = [
   'Lead time produksi per komponen (modul, inverter, trafo, turbin, baterai) tidak ditemukan di sumber terbuka yang diunduh; tahap produksi/FAT memakai durasi null.',
   'Durasi tahap kepabeanan (PIB, jalur merah/hijau), bongkar, dan antarpulau tidak bersumber; angka dari praktik forwarder tidak dimuat sebelum ada sumber.',
-  'Tarif kontainer rute Asia-Indonesia (Shanghai-Jakarta dll.) tidak ada di WCI gratis (delapan lajur Timur-Barat); SCFI/FBX rinci dan seri 2020-2026 berbayar atau tidak boleh disebarkan ulang. Deret biaya_angkut hanya berisi titik yang terbaca.',
-  'Pecahan biaya mendarat: hanya FOB yang bersumber (public/data/harga_komponen.json). Tarif bea masuk, PPN, premi asuransi, dan biaya lokal per komponen belum bersumber, sehingga bernilai null; antarmuka boleh meminta masukan pengguna dan menandainya sebagai asumsi.',
+  'Tarif kontainer rute Asia-Indonesia (Shanghai-Jakarta dll.) tidak ada di WCI gratis (delapan lajur Timur-Barat); SCFI/FBX rinci dan seri 2020-2026 berbayar atau tidak boleh disebarkan ulang. Deret biaya angkut hanya berisi titik yang terbaca.',
+  'Pecahan biaya mendarat: hanya FOB yang bersumber. Tarif bea masuk, PPN, premi asuransi, dan biaya lokal per komponen belum bersumber, sehingga dikosongkan; nilai yang Anda masukkan ditandai sebagai asumsi.',
   'Aturan lartas, Persetujuan Impor, SNI wajib, NPIK, Masterlist: hanya judul aturan yang terverifikasi; isi pasal belum ditranskripsi.',
-  'Forwarder/PPJK proyek energi tidak ada di direktori (peran_rantai logistik kosong); hanya EPC yang dirujuk. Tidak ada nama pribadi.',
+  'Forwarder/PPJK proyek energi tidak ada di direktori; hanya EPC yang dirujuk. Tidak ada nama pribadi.',
   'Contoh kasus proyek Indonesia timur dengan biaya logistik tidak ditemukan bersumber; ditunda.',
   'COVID dan tarif dagang tidak diberi butir gangguan karena belum ada sumber yang diunduh; Laut Merah dan Suez dari Drewry/UNCTAD/Wikipedia.',
 ];
@@ -104,7 +105,7 @@ export function bangun() {
   const fob = (komponen, deret, satuan) => { const t = f(deret); return { komponen, satuan, nilai: t ? t.y : null, tahun: t ? t.x : null, sumber_id: t ? t.sumber_id : null, tingkat_bukti: t ? t.tingkat_bukti : 'belum-bersumber' }; };
   const POS = ['fob', 'angkut', 'asuransi', 'bea_masuk', 'ppn', 'logistik_lokal'];
   const mendarat = [fob('modul', 'modul-eropa-2024', 'USD/W'), fob('baterai', 'pack', 'USD/kWh'), fob('turbin-di-luar-tiongkok', 'turbin-luar-tiongkok', 'USD/kW'), fob('turbin-tiongkok', 'turbin-tiongkok', 'USD/kW')]
-    .map((b) => ({ komponen: b.komponen, satuan: b.satuan, catatan: 'FOB = harga komponen tolok (harga_komponen.json), bukan penawaran pabrik ke Indonesia.', pos: POS.map((p) => (p === 'fob' ? { pos: p, nilai: b.nilai, tahun: b.tahun, sumber_id: b.sumber_id, tingkat_bukti: b.tingkat_bukti } : { pos: p, nilai: null, tingkat_bukti: 'belum-bersumber' })), rumus: 'mendarat = fob + angkut + asuransi + bea_masuk + ppn + logistik_lokal (pos null = belum bersumber)' }));
+    .map((b) => ({ komponen: b.komponen, satuan: b.satuan, catatan: 'FOB = harga komponen tolok , bukan penawaran pabrik ke Indonesia.', pos: POS.map((p) => (p === 'fob' ? { pos: p, nilai: b.nilai, tahun: b.tahun, sumber_id: b.sumber_id, tingkat_bukti: b.tingkat_bukti } : { pos: p, nilai: null, tingkat_bukti: 'belum-bersumber' })), rumus: 'mendarat = fob + angkut + asuransi + bea_masuk + ppn + logistik_lokal (pos null = belum bersumber)' }));
   return {
     lapis: 'publik', dibangun_pada: TANGGAL, sumber: [...SUMBER, ...SUMBER_HARGA.filter((x) => !SUMBER.some((y) => y.id === x.id))],
     tahap: TAHAP, aturan: ATURAN, pelabuhan: PELABUHAN, rute: rute(),

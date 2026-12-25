@@ -52,3 +52,7 @@
 .kdt-an li a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:767px){.kdt-brk p{display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 @media (max-width:767px){.kdt-tp{white-space:normal}}
+/* isi kumpulan data */
+dialog.kdt-dlg{width:min(1180px,calc(100vw - 32px));max-height:calc(100dvh - 48px);overflow:auto;overscroll-behavior:contain}
+.kdt-dlg-k{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.kdt-dlg-k h2{margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head)}

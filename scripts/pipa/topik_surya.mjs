@@ -2,7 +2,9 @@
 // Menyusun public/data/topik/surya.json dari data repo (dihitung, bukan diketik) + sumber publik bertanggal.
 // Pakai: node scripts/pipa/topik_surya.mjs [--selftest]
 // Aturan: tiap angka bersumber (kunci peta sumber); analisis sendiri berlabel "analisis METI (Hipotesis)"; bab tanpa data dikosongkan.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
+import { bersih as rapikan } from './topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { perdalam } from './topik_dalam_surya.mjs';
@@ -17,32 +19,34 @@ const HIPE = 'METI analysis (Hypothesis): ';
 
 export const SUMBER = {
   ed: { judul: 'Ringkasan editorial METI (penjelasan umum; bukan kutipan pasal)', penerbit: 'METI', tanggal: TGL, tahun: 2026, bukti: 'editorial' },
-  kap: S('IRENA, kapasitas terpasang surya Indonesia (diolah repo: public/data/kapasitas_tren.json)', 'IRENA', 'https://www.irena.org/Data', TGL, 'resmi', 'IRENA data terbuka'),
-  gsa: S('Global Solar Atlas 2.0, titik ibu kota provinsi (public/data/potensi_atlas.json)', 'World Bank Group / ESMAP, Solargis', 'https://globalsolaratlas.info/', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
-  lcoe: S('IRENA LCOE dan harga modul via Our World in Data (public/data/biaya_listrik.json)', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
+  kap: S('IRENA, kapasitas terpasang surya Indonesia', 'IRENA', 'https://www.irena.org/Data', TGL, 'resmi', 'IRENA data terbuka'),
+  gsa: S('Global Solar Atlas 2.0, titik ibu kota provinsi', 'World Bank Group / ESMAP, Solargis', 'https://globalsolaratlas.info/', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
+  lcoe: S('IRENA LCOE dan harga modul via Our World in Data', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
   irena24: S('IRENA, Renewable Power Generation Costs in 2024 (angka lewat ringkasan pers: LCOE surya USD 0,043 per kWh; biaya terpasang USD 691 per kW)', 'IRENA', 'https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024', '2025-06-01', 'resmi'),
-  rantai: S('DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia (public/data/rantai_plts.json)', 'DJEBTKE ESDM', 'https://ebtke.esdm.go.id/', '2026-11-07', 'resmi'),
-  owid: S('Our World in Data energy-data, memuat Ember Yearly Electricity Data (public/data/asean_energi.json)', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
-  irenaasean: S('IRENASTAT kapasitas energi terbarukan ASEAN (public/data/asean.json)', 'IRENA', 'https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/', TGL, 'resmi', 'IRENA data terbuka'),
-  kebijakan: S('Target KEN, RUKN, RUPTL 2025-2034 (public/data/kebijakan_info.json; teks PP 40/2025, Kepmen 85.K/2025, RUPTL)', 'Pemerintah RI, ESDM, PLN', 'https://peraturan.bpk.go.id/Details/328789', TGL, 'resmi'),
+  rantai: S('DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia', 'DJEBTKE ESDM', 'https://ebtke.esdm.go.id/', '2026-11-07', 'resmi'),
+  owid: S('Our World in Data energy-data, memuat Ember Yearly Electricity Data', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
+  irenaasean: S('IRENASTAT kapasitas energi terbarukan ASEAN', 'IRENA', 'https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/', TGL, 'resmi', 'IRENA data terbuka'),
+  kebijakan: S('Target KEN, RUKN, RUPTL 2025-2034 (teks PP 40/2025, Kepmen 85.K/2025, RUPTL)', 'Pemerintah RI, ESDM, PLN', 'https://peraturan.bpk.go.id/Details/328789', TGL, 'resmi'),
   ruptl: S('RUPTL PT PLN (Persero) 2025-2034', 'PLN, ESDM', 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', '2025-05-01', 'resmi'),
-  hitung: S('Kalkulator PLTS atap METI: tarif PLN Q3 2026 dan asumsi berlabel Hipotesis (public/data/plts_atap_hitung.json)', 'METI, tarif PLN via Antara', 'https://www.antaranews.com/berita/5719805', '2026-09-30', 'media'),
+  hitung: S('Kalkulator PLTS atap METI: tarif PLN Q4 2026 dan asumsi berlabel Hipotesis', 'METI, tarif PLN dari ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah', '2026-09-30', 'media'),
+  tarifq4: S('Tarif listrik triwulan IV 2026 tetap (siaran pers PLN)', 'PT PLN (Persero)', 'https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap', '2026-12-25', 'resmi'),
   permen2: S('Permen ESDM 2/2024 tentang PLTS Atap (naskah BPK)', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/288519', '2024-01-29', 'resmi'),
   bisnis2: S('Kementerian ESDM terbitkan aturan PLTS atap: ekspor tidak dihitung, kuota Pasal 7 sampai 11, transisi 10 tahun Pasal 47 (ringkasan pers)', 'Kontan, Bisnis, detik', 'https://industri.kontan.co.id/news/kementerian-esdm-terbitkan-aturan-terkait-plts-atap', '2024-02-23', 'media'),
   iesr2: S('IESR sayangkan revisi Permen PLTS atap condong berpihak ke PLN', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20240223/44/1743527/iesr-sayangkan-revisi-permen-plts-atap-condong-berpihak-ke-pln', '2024-02-23', 'media'),
   perpres112: S('Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2022-09-13', 'resmi'),
-  perpres112tarif: S('Perpres 112/2022: batas harga PLTS (ringkasan Databoks Katadata, USD 5,63 sen per kWh; tabel berjenjang perlu dicek di naskah)', 'Katadata Databoks', 'https://databoks.katadata.co.id/en/energy/statistics/35f260c297516a1/indonesias-renewable-energy-electricity-prices-cheap-or-expensive', TGL, 'media'),
+  perpres112tarif: S('Perpres 112/2022 Lampiran I: batas harga pembelian listrik PLTS berjenjang', 'Katadata Databoks', 'https://databoks.katadata.co.id/en/energy/statistics/35f260c297516a1/indonesias-renewable-energy-electricity-prices-cheap-or-expensive', TGL, 'media'),
   perpres112rev: S('Pemerintah mau tetapkan batas atas bawah tarif listrik EBT (revisi Perpres 112/2022)', 'CNBC Indonesia', 'https://www.cnbcindonesia.com/news/20260205161013-4-708547/siap-siap-pemerintah-mau-tetapkan-batas-atas-bawah-tarif-listrik-ebt', '2026-02-05', 'media'),
   tkdn: S('Permenperin 34/2024 tentang Tata Cara Penghitungan Nilai TKDN Produk Modul Surya', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/296131', '2024-07-25', 'resmi'),
   tkdn6: S('Permenperin 6/2022 tentang Spesifikasi, Peta Jalan, dan Penghitungan TKDN (PLTS)', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/227541', '2022-03-11', 'resmi'),
-  regul: S('Basis regulasi METI (public/data/regulasi.json, naskah BPK)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
-  tarifas: S('Bea masuk imbalan AS atas panel surya Indonesia 86 sampai 143 persen (public/data/rantai_plts.json)', 'ANTARA', 'https://www.antaranews.com/berita/5438654/panel-surya-ri-hingga-india-dikenakan-tarif-ratusan-persen-oleh-as', '2026-02-26', 'media'),
-  plts100: S('Program PLTS 100 GWp (public/data/program.json; laporan Menteri ESDM kepada Presiden)', 'ESDM, METI', 'https://ebtke.esdm.go.id/', '2026-08-25', 'resmi'),
+  regul: S('Basis regulasi METI (naskah BPK)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
+  tarifas: S('Putusan akhir bea masuk antidumping dan imbalan AS atas sel fotovoltaik silikon dari Indonesia (16 Sep 2026)', 'US Federal Register', 'https://www.federalregister.gov/d/2026-18940', '2026-09-16', 'resmi'),
+  draf100: S('Bahlil teken rancangan Perpres PLTS 100 GWp, ini tahap selanjutnya', 'Kontan', 'https://industri.kontan.co.id/news/bahlil-teken-rancangan-perpres-plts-100-gwp-ini-tahap-selanjutnya', '2026-12-10', 'media'),
+  harmon: S('Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir', 'CNBC Indonesia', 'https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir', '2026-12-22', 'media'),
+  plts100: S('Program PLTS 100 GWp (laporan Menteri ESDM kepada Presiden)', 'ESDM, METI', 'https://ebtke.esdm.go.id/', '2026-08-25', 'resmi'),
   itrpv: S('ITRPV: TOPCon melampaui PERC pada 2024 (ringkasan edisi 16 dan 17)', 'VDMA ITRPV via pv Europe', 'https://www.pveurope.eu/solar-modules/itrpv-topcon-technology-overcomes-perc-2024', '2025-04-15', 'kajian'),
   modul703: S('Pengapalan modul surya global 703 GW pada 2024', 'pv magazine', 'https://www.pv-magazine.com/2025/04/15/global-solar-module-shipments-hit-703-gw-in-2024/', '2025-04-15', 'media'),
   nrel: S('NREL, Best Research-Cell Efficiencies (revisi April 2024: tandem perovskit-silikon 33,9 persen)', 'NREL', 'https://www.nrel.gov/pv/assets/pdfs/best-research-cell-efficiencies.pdf', '2024-04-04', 'resmi'),
   masdar: S('Masdar: President of Indonesia inaugurates floating solar plant (9 Nov 2023)', 'Masdar', 'https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-floating-solar-plant', '2023-11-09', 'media'),
-  cirata: S('Media Indonesia: kepemilikan PLN NR 51% dan Masdar 49%, PPA Januari 2020, ekspansi 500 MWac (Antara, Republika, Kompas)', 'Antara dan media', 'https://www.antaranews.com/berita/5350241/masdar-uae-harap-ekspansi-plts-cirata-capai-kemajuan-konkret-tahun-ini', TGL, 'media'),
   ikn: S('PLTS IKN 50 MW, Nusantara Sembcorp: PLN NR 51% Sembcorp 49%, USD 64 juta, BESS 14,2 MWh, tahap 1 sinkron 22 Feb 2024, diresmikan 20 Jan 2025', 'Listrik Indonesia, Katadata, Kontan, Bisnis', 'https://listrikindonesia.com/detail/15447/plts-50-mw-resmi-beroperasi-di-ikn', '2025-01-20', 'media'),
   benban: S('Benban Solar Park (ringkasan Wikipedia; rujukan pembiayaan IFC, EBRD, MIGA)', 'Wikipedia', 'https://en.wikipedia.org/wiki/Benban_Solar_Park', TGL, 'via-pihak-ketiga', 'CC BY-SA 4.0'),
   ebrd: S('EBRD: Scaling up deployment of renewables, Egypt (Benban: USD 1,1 miliar di 16 PLTS 750 MW; lelang Kom Ombo USD 0,0247 per kWh)', 'EBRD', 'https://www.ebrd.com/home/who-we-are/ebrd-values/ebrd-environmental-social-sustainability/EBRD-green/green-case-studies/scaling-up-deployment-of-renewables-egypt.html', TGL, 'resmi'),
@@ -58,7 +62,6 @@ export const SUMBER = {
   gajah: S('Padamnya listrik tenaga surya di Gajah Makmur (3 Okt 2020)', 'Mongabay Indonesia', 'https://mongabay.co.id/2020/10/03/padamnya-listrik-tenaga-surya-di-gajah-makmur/', '2020-10-03', 'media'),
   kpk: S('KPK wanti-wanti program PLTS 100 GWp, ingatkan praktik korupsi proyek serupa', 'Katadata', 'https://katadata.co.id/ekonomi-hijau/investasi-hijau/6ae841b1b79c8/kpk-sorot-proyek-plts-100-gwp-ingatkan-praktik-korupsi-proyek-serupa', '2026-11-02', 'media'),
   kubu: S('PLTS Rp26 miliar di Karangasem terbengkalai (31 Agu 2026)', 'Listrik Indonesia', 'https://listrikindonesia.com/detail/21049/plts-rp26-miliar-di-karangasem-terbengkalai-panel-surya-kini-ditelan-semak', '2026-08-31', 'media'),
-  towea: S('Warga di Towea Muna keluhkan sudah 5 tahun PLTS tidak berfungsi normal', 'Antara Sultra', 'https://sultra.antaranews.com/berita/492426/warga-di-towea-muna-keluhkan-sudah-5-tahun-plts-tidak-berfungsi-normal', TGL, 'media'),
   karimun: S('Hampir semua PLTS di Parang Karimunjawa rusak sejak 2019', 'detikJateng', 'https://www.detik.com/jateng/berita/d-5979817/miris-hampir-semua-plts-di-parang-karimunjawa-rusak-sejak-2019', TGL, 'media'),
   iesrkop: S('Proyek PLTS untuk Koperasi Merah Putih, IESR ingatkan risiko mangkrak (3 Sep 2025)', 'Kompas.com Lestari', 'https://lestari.kompas.com/read/2025/09/03/081400186/proyek-plts-untuk-koperasi-merah-putih-iesr-ingatkan-risiko-mangkrak', '2025-09-03', 'media'),
   adbsumba: S('ADB support for Sumba transformation to 100% renewable energy island (21 Mei 2013)', 'Asian Development Bank', 'https://www.adb.org/news/adb-support-sumbas-transformation-100-renewable-energy-island', '2013-05-21', 'resmi'),
@@ -73,8 +76,8 @@ export const SUMBER = {
   eswiki: S('Solar power in Spain', 'Wikipedia', 'https://en.wikipedia.org/wiki/Solar_power_in_Spain', TGL, 'via-pihak-ketiga', 'CC BY-SA 4.0'),
   eiser: S('Spain loses its first renewable energy case in international courts (Eiser, 4 Mei 2017)', 'pv magazine', 'https://www.pv-magazine.com/2017/05/05/spain-loses-its-first-renewable-energy-case-in-international-courts/', '2017-05-05', 'media'),
   nextera: S('Spain ordered to pay EUR290m-plus over subsidy u-turn (6 Jun 2019)', 'PV Tech', 'https://www.pv-tech.org/spain-ordered-to-pay-290m-plus-over-subsidy-u-turn', '2019-06-06', 'media'),
-  direktori: S('Direktori METI: organisasi, proyek, inovasi (irisan otomatis public/data/topik/dasar-surya.json)', 'METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
-  pendanaan: S('Basis pendanaan METI (public/data/pendanaan.json, 338 skema dan proyek pendana)', 'METI, ADB, World Bank, AIIB dan lain-lain', 'https://www.adb.org/projects', '2026-11-08', 'via-pihak-ketiga'),
+  direktori: S('Direktori METI: organisasi, proyek, inovasi (irisan otomatis)', 'METI', ASAL, '2026-11-07', 'via-pihak-ketiga'),
+  pendanaan: S('Basis pendanaan METI (338 skema dan proyek pendana)', 'METI, ADB, World Bank, AIIB dan lain-lain', 'https://www.adb.org/projects', '2026-11-08', 'via-pihak-ketiga'),
 };
 
 function dariRepo() {
@@ -193,16 +196,16 @@ function susunDasar() {
     T('Produksi tahunan (GWh) = Kapasitas (MWp) x PVOUT (kWh per kWp per tahun) / 1.000', 'Annual output (GWh) = Capacity (MWp) x PVOUT (kWh per kWp per year) / 1,000'),
     T('Pendapatan tahunan (USD juta) = Produksi (GWh) x Tarif (sen USD per kWh) / 100', 'Annual revenue (USD million) = Output (GWh) x Tariff (USD cents per kWh) / 100'),
   ], contoh: [
-    T(`Contoh ilustrasi (EST): PLTS ${cap100} MWp dengan PVOUT ${pvj} (faktor kapasitas ${rf(cf)} persen) menghasilkan ${prod100} GWh per tahun; pada tarif USD 5,63 sen per kWh (batas harga ringkasan Databoks; tabel berjenjang belum diverifikasi) pendapatan sekitar USD ${rf(prod100 * 5.63 / 100)} juta per tahun, belum dikurangi O&M dan degradasi.`, `Illustrative example (EST): a ${cap100} MWp plant at PVOUT ${pvj} (capacity factor ${rf(cf)} percent) yields ${prod100} GWh per year; at USD 5.63 cents per kWh (Databoks ceiling summary; tier tables unverified) revenue is about USD ${rf(prod100 * 5.63 / 100)} million per year, before O&M and degradation.`),
+    T(`Contoh ilustrasi (EST): PLTS ${cap100} MWp dengan PVOUT ${pvj} (faktor kapasitas ${rf(cf)} persen) menghasilkan ${prod100} GWh per tahun; pada tarif USD 6,95 sen per kWh (batas harga di atas 20 MW, tahun 1 sampai 10, sebelum faktor lokasi F; Perpres 112/2022) pendapatan sekitar USD ${rf(prod100 * 6.95 / 100)} juta per tahun, belum dikurangi O&M dan degradasi.`, `Illustrative example (EST): a ${cap100} MWp plant at PVOUT ${pvj} (capacity factor ${rf(cf)} percent) yields ${prod100} GWh per year; at USD 6.95 cents per kWh (ceiling above 20 MW, years 1 to 10, before location factor F; Perpres 112/2022) revenue is about USD ${rf(prod100 * 6.95 / 100)} million per year, before O&M and degradation.`),
   ], catatan: T('Bukan data proyek nyata. Pendapatan tambahan kredit karbon dibahas di topik Karbon.', 'Not real project data. Carbon credit revenue is covered in the Carbon topic.') };
   bab['38'] = { tipe: 'teks', sumber: sm('ed'), paragraf: [
     T('Sumber: IRENA (kapasitas, biaya), Global Solar Atlas (PVOUT), Our World in Data dan Ember (porsi surya), JDIH BPK (aturan), berkas METI (proyek, tarif, pendanaan), rilis pemilik proyek (Masdar), EBRD, ADB, dan media kredibel. Angka dari media atau ringkasan pers diberi bukti media.', 'Sources: IRENA (capacity, cost), Global Solar Atlas (PVOUT), Our World in Data and Ember (solar share), JDIH BPK (regulations), METI files (projects, tariffs, funding), project owner releases (Masdar), EBRD, ADB and credible media. Figures from media or press summaries carry media evidence.'),
     T('Batas data: biaya dan tarif Cirata, hasil Sumba 2025, tarif Benban per kuartal, harga menang GEA-4, dan temuan BPK khusus PLTS terpusat tidak ditemukan; sengaja dikosongkan. Analisis berlabel Hipotesis. Pembacaan 8 Nov 2026.', 'Data limits: Cirata cost and tariff, Sumba 2025 outcomes, Benban quarterly tariffs, GEA-4 winning prices and BPK findings specific to centralised PLTS were not found; deliberately blank. Analysis is labelled Hypothesis. Read on 8 Nov 2026.'),
   ] };
-  bab['11'] = { tipe: 'teks', sumber: sm('rantai', 'tarifas', 'hitung'), paragraf: [
+  bab['11'] = { tipe: 'teks', sumber: sm('rantai', 'tarifas', 'hitung', 'tarifq4'), paragraf: [
     T(`Industri modul: ${r.rantai.pabrikan} pabrikan, ${r.rantai.total_mwp} MWp per tahun, ${r.rantai.lokal_mwp} MWp untuk pasar lokal, ${r.rantai.ekspor_mwp} MWp untuk ekspor (${r.rantai.ekspor_hanya_mwp} MWp khusus ekspor).`, `Module industry: ${r.rantai.pabrikan} factories, ${r.rantai.total_mwp} MWp per year, ${r.rantai.lokal_mwp} MWp domestic, ${r.rantai.ekspor_mwp} MWp export (${r.rantai.ekspor_hanya_mwp} MWp export-only).`),
-    T('Pasar ekspor terpukul: AS menetapkan bea masuk imbalan sementara 86 sampai 143 persen atas panel surya Indonesia (ANTARA, 26 Feb 2026).', 'Export market hit: the US set provisional countervailing duties of 86 to 143 percent on Indonesian solar panels (ANTARA, 26 Feb 2026).'),
-    T('Tarif PLN nonsubsidi Q3 2026: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; tarif nonsubsidi tetap sampai Q3 2026); patokan penghematan PLTS atap.', 'PLN non-subsidised tariffs Q3 2026: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; non-subsidised tariff unchanged through Q3 2026); the benchmark for rooftop savings.'),
+    T('Pasar ekspor terpukul: AS mengenakan bea masuk antidumping 94,36 persen dan bea imbalan 73,2 sampai 173,7 persen (putusan akhir Departemen Perdagangan AS, 16 September 2026) atas sel dan modul surya Indonesia.', 'Export market hit: the US imposed antidumping duties of 94.36 percent and countervailing duties of 73.2 to 173.7 percent (US Commerce Department final determination, 16 September 2026) on Indonesian solar cells and modules.'),
+    T('Tarif PLN nonsubsidi Q4 2026 sama dengan triwulan III: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; PLN menyatakan tarif Q4 2026 tetap); patokan penghematan PLTS atap.', 'PLN non-subsidised tariffs Q4 2026, unchanged from Q3: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; PLN states Q4 2026 tariffs are unchanged); the benchmark for rooftop savings.'),
   ] };
   // D
   const reg = [
@@ -214,7 +217,6 @@ function susunDasar() {
     baris: [
       { dok: T('Permen ESDM 2/2024', 'Energy Ministry Reg. 2/2024'), tgl: '2024-01-29', isi: T('PLTS atap tersambung jaringan IUPTLU; ekspor tidak dihitung; kuota per sistem; transisi 10 tahun bagi pengguna lama.', 'Rooftop solar connected to a licensed utility grid; exports not counted; quota per system; 10-year transition for existing users.'), url: 'https://peraturan.bpk.go.id/Details/288519' },
       { dok: T('Perpres 112/2022', 'Presidential Reg. 112/2022'), tgl: '2022-09-13', isi: T('Percepatan energi terbarukan; batas harga pembelian listrik EBT; dalam revisi sejak 2026.', 'Renewable acceleration; price ceilings for renewable power purchase; under revision since 2026.'), url: 'https://peraturan.bpk.go.id/Details/225308' },
-      { dok: T('Permenperin 34/2024', 'Industry Ministry Reg. 34/2024'), tgl: '2024-07-25', isi: T('Tata cara menghitung TKDN modul surya.', 'Method for calculating local content of solar modules.'), url: 'https://peraturan.bpk.go.id/Details/296131' },
       { dok: T('Permenperin 6/2022', 'Industry Ministry Reg. 6/2022'), tgl: '2022-03-11', isi: T('Spesifikasi, peta jalan, dan penghitungan TKDN (termasuk PLTS).', 'Specification, roadmap and local content calculation (including PLTS).'), url: 'https://peraturan.bpk.go.id/Details/227541' },
       { dok: T('Permen ESDM 26/2021', 'Energy Ministry Reg. 26/2021'), tgl: '2021-08-13', isi: T('PLTS atap versi sebelumnya; dicabut oleh Permen 2/2024.', 'Previous rooftop regulation; replaced by Reg. 2/2024.'), url: 'https://peraturan.bpk.go.id/Details/257416' },
     ], catatan: T('Ringkasan pokok bukan kutipan pasal; cocokkan dengan naskah sebelum dikutip.', 'Key points are a summary, not article quotes; check against the text before citing.') };
@@ -222,9 +224,11 @@ function susunDasar() {
     ...reg.map(([id, judul, tgl]) => ({ tanggal: tgl, reg: id, judul: T(judul, judul) })),
     { tanggal: '2026-02-05', judul: T('ESDM merevisi Perpres 112/2022 (batas atas dan bawah tarif EBT)', 'Energy Ministry revising Perpres 112/2022 (upper and lower renewable tariff bounds)'), url: SUMBER.perpres112rev.url },
     { tanggal: '2026-08-25', judul: T('Peluncuran dan groundbreaking Program PLTS 100 GWp (tahap awal 5,3 GWp, 14 proyek)', 'Launch and groundbreaking of the PLTS 100 GWp programme (first stage 5.3 GWp, 14 projects)'), url: SUMBER.plts100.url },
+    { tanggal: '2026-12-10', judul: T('Menteri ESDM meneken rancangan Perpres PLTS 100 GWp (belum diteken Presiden)', 'Energy Minister signs the draft 100 GWp solar regulation (not yet signed by the President)'), url: SUMBER.draf100.url },
+    { tanggal: '2026-12-22', judul: T('Perpres PLTS 100 GW masih disusun; revisi Perpres 112/2022 dalam harmonisasi', 'The 100 GW solar regulation still in drafting; Perpres 112/2022 revision in harmonisation'), url: SUMBER.harmon.url },
   ] };
   bab['14'] = { tipe: 'teks', sumber: sm('permen2', 'bisnis2', 'perpres112tarif', 'tkdn', 'iesr2'), paragraf: [
-    T('Insentif: batas harga PLTS Perpres 112/2022 sekitar USD 5,63 sen per kWh menurut ringkasan Databoks; tabel berjenjang dan faktor lokasi F harus dibaca dari naskah.', 'Incentive: the Perpres 112/2022 PLTS ceiling is about USD 5.63 cents per kWh per Databoks; tiered tables and location factor F must be read from the text.'),
+    T('Batas harga PLTS menurut Lampiran I Perpres 112/2022 berjenjang menurut kapasitas, sebelum faktor lokasi F: sampai 1 MW 11,47 sen dolar AS per kWh pada tahun 1 sampai 10, di atas 20 MW 6,95 sen lalu 4,17 sen sesudahnya. Angka 5,63 sen hanya untuk PLTS yang dibangun seluruhnya oleh pemerintah.', 'PLTS price ceilings in Annex I of Perpres 112/2022 are tiered by capacity, before location factor F: up to 1 MW 11.47 US cents per kWh in years 1 to 10, above 20 MW 6.95 cents then 4.17 cents. The 5.63 cent figure applies only to plants built entirely by government.'),
     T('Pembatas: PLTS atap kini berkuota dan ekspor tidak dibayar; IESR menilai revisi condong berpihak ke PLN.', 'Constraints: rooftop solar is now quota-based and exports are unpaid; IESR says the revision leans toward PLN.'),
     T('Kewajiban TKDN modul dihitung berdasarkan Permenperin 34/2024 dan 6/2022.', 'Module local content is calculated under Industry Ministry Regs. 34/2024 and 6/2022.'),
   ] };
@@ -243,7 +247,7 @@ function susunDasar() {
   // E
   bab['17'] = { tipe: 'teks', sumber: sm('itrpv', 'modul703', 'nrel', 'masdar'), paragraf: [
     T('Sel TOPCon (tipe-n) melampaui PERC pada 2024 menurut ITRPV; satu sumber menyebut sekitar 60 persen pengapalan 2024 (sumber lain 70 persen, definisi berbeda). Pengapalan modul global 703 GW pada 2024.', 'TOPCon (n-type) cells overtook PERC in 2024 per ITRPV; one source puts it near 60 percent of 2024 shipments (another says 70 percent, different definitions). Global module shipments were 703 GW in 2024.'),
-    T('Tandem perovskit-silikon: bagan NREL revisi April 2024 mencatat 33,9 persen; rekor lebih baru dilaporkan tetapi belum saya konfirmasi di bagan langsung.', 'Perovskite-silicon tandem: the April 2024 NREL chart lists 33.9 percent; newer records are reported but not confirmed on the live chart.'),
+    T('Tandem perovskit-silikon: bagan NREL revisi April 2024 mencatat 33,9 persen; rekor lebih baru dilaporkan tetapi belum terkonfirmasi pada bagan resmi.', 'Perovskite-silicon tandem: the April 2024 NREL chart lists 33.9 percent; newer records are reported but not confirmed on the live chart.'),
     T('Terapung: panel dekat air lebih sejuk dan mengurangi penguapan menurut pemilik Cirata (Masdar).', 'Floating: panels near water run cooler and reduce evaporation per the Cirata owner (Masdar).'),
   ], catatan: T('Bifacial dan agrivoltaik belum bersumber di naskah ini; lihat blok Inovasi.', 'Bifacial and agrivoltaics are not sourced in this text; see the Innovation block.') };
   bab['19'] = { tipe: 'grafik', jenis: 'garis', sumber: sm('lcoe', 'irena24'), label: T('Harga modul surya global (USD 2025 per W)', 'Global solar module price (USD 2025 per W)'), satuan: 'USD per W', d: 2,
@@ -251,7 +255,7 @@ function susunDasar() {
     catatan: T(`LCOE surya (sen USD per kWh): India ${r.lc('India', 2010)} (2010) ke ${r.lc('India', 2025)} (2025); Thailand ${r.lc('Thailand', 2025)} (2025); dunia ${r.lc('Dunia', 2025)} (2025). LCOE surya Indonesia tidak ada di rilis IRENA yang dibaca.`, `Solar LCOE (USD cents per kWh): India ${r.lc('India', 2010)} (2010) to ${r.lc('India', 2025)} (2025); Thailand ${r.lc('Thailand', 2025)} (2025); world ${r.lc('Dunia', 2025)} (2025). Indonesia solar LCOE is not in the IRENA release read.`) };
   // F
   bab['20'] = { tipe: 'tabel', per: 10, sumber: sm('owid', 'irenaasean'), catatan: T('Porsi surya dalam pembangkitan listrik (Ember via Our World in Data); kapasitas EBT total (IRENA). Brunei tanpa data kapasitas.', 'Solar share of electricity generation (Ember via Our World in Data); total renewable capacity (IRENA). Brunei has no capacity data.'),
-    kolom: [{ k: 'neg', l: T('Negara', 'Country') }, { k: 'surya', l: T('Porsi surya (persen)', 'Solar share (percent)'), num: true, d: 2 }, { k: 'th', l: T('Tahun data', 'Data year') }, { k: 'ebt', l: T('Porsi EBT total (persen)', 'Total renewable share (percent)'), num: true, d: 1 }, { k: 'kap', l: T('Kapasitas EBT (MW)', 'Renewable capacity (MW)'), num: true, d: 0 }],
+    kolom: [{ k: 'neg', l: T('Negara', 'Country') }, { k: 'surya', l: T('Porsi surya (persen)', 'Solar share (percent)'), num: true, d: 2 }, { k: 'th', l: T('Tahun data', 'Data year') }, { k: 'ebt', l: T('Porsi terbarukan total (persen)', 'Total renewable share (percent)'), num: true, d: 1 }, { k: 'kap', l: T('Kapasitas EBT (MW)', 'Renewable capacity (MW)'), num: true, d: 0 }],
     baris: r.asean.slice().sort((a, b) => b.bauran_listrik_persen.surya.nilai - a.bauran_listrik_persen.surya.nilai).map((x) => ({ neg: nama[x.nama] || x.nama, surya: x.bauran_listrik_persen.surya.nilai, th: String(x.bauran_listrik_persen.surya.tahun), ebt: x.bauran_listrik_persen.ebt_total.nilai, kap: r.asean2[x.iso3]?.kapasitas_ebt_mw?.nilai ?? '' })) };
   const kam = r.asean.find((x) => x.iso3 === 'KHM'), tha = r.asean.find((x) => x.iso3 === 'THA');
   bab['22'] = { tipe: 'teks', sumber: sm('owid'), paragraf: [
@@ -264,7 +268,7 @@ function susunDasar() {
   bab['24'] = { tipe: 'tabel', per: 8, sumber: sm('pendanaan'), catatan: T('Nilai untuk SELURUH energi terbarukan dan efisiensi di basis METI, bukan khusus surya; filter surya ada di blok Pendanaan.', 'Values cover ALL renewable energy and efficiency in the METI base, not solar only; the solar filter is in the Funding block.'),
     kolom: [{ k: 'p', l: T('Pemberi', 'Provider') }, { k: 'n', l: T('Jumlah proyek', 'Projects'), num: true, d: 0 }, { k: 'u', l: T('Total (USD)', 'Total (USD)'), num: true, d: 0 }],
     baris: pem.map((x) => ({ p: x.pemberi, n: x.jumlah_proyek, u: x.total_usd })) };
-  bab['26'] = { tipe: 'tabel', per: 8, sumber: sm('cirata', 'masdar', 'ikn', 'dhafra'), kolom: [{ k: 'p', l: T('Proyek', 'Project') }, { k: 'o', l: T('Struktur kepemilikan', 'Ownership') }, { k: 'n', l: T('Nilai', 'Value') }],
+  bab['26'] = { tipe: 'tabel', per: 8, sumber: sm('masdar', 'ikn', 'dhafra'), kolom: [{ k: 'p', l: T('Proyek', 'Project') }, { k: 'o', l: T('Struktur kepemilikan', 'Ownership') }, { k: 'n', l: T('Nilai', 'Value') }],
     baris: [
       { p: 'PLTS Terapung Cirata 192 MWp', o: T('PLN Nusantara Renewables 51 persen, Masdar 49 persen (media)', 'PLN Nusantara Renewables 51 percent, Masdar 49 percent (media)'), n: T('Tidak ditemukan di sumber', 'Not found in sources') },
       { p: 'PLTS IKN 50 MW', o: T('PLN Nusantara Renewables 51 persen, Sembcorp 49 persen', 'PLN Nusantara Renewables 51 percent, Sembcorp 49 percent'), n: T('USD 64 juta (media)', 'USD 64 million (media)') },
@@ -279,7 +283,7 @@ function susunDasar() {
   bab['28'] = { tipe: 'teks', sumber: sm('detik2016'), paragraf: [T('Pada 2016 ESDM mengakui SDM pengelola belum siap sehingga PLTS rusak; program Patriot Energi menempatkan mahasiswa teknik di lokasi terpencil untuk pemeliharaan berkala dan ESDM melatih operator bersamaan pembangunan. Data sertifikasi dan pelatihan lain belum bersumber.', 'In 2016 the Energy Ministry admitted unprepared operators left plants broken; the Patriot Energi programme places engineering students in remote sites for periodic maintenance and the ministry trains operators alongside construction. Other certification and training data is not yet sourced.')] };
   bab['29'] = { tipe: 'teks', sumber: sm('bisnis2', 'iesr2', 'tarifas', 'kpk'), paragraf: [
     T('Ekspor-impor PLTS atap: ESDM menghapusnya dan memberi kuota; IESR menilai revisi condong berpihak ke PLN dan dapat menyurutkan partisipasi publik.', 'Rooftop export-import: the ministry removed it and introduced quotas; IESR says the revision leans toward PLN and may dampen public participation.'),
-    T('Panel Indonesia kena bea masuk AS 86 sampai 143 persen; Wamen ESDM menyatakan yang terkena ialah panel yang tidak diproduksi di Indonesia dan hanya dilabeli atau ditranshipment (ANTARA).', 'Indonesian panels face 86 to 143 percent US duties; the Deputy Energy Minister said the affected panels are not made in Indonesia and are only labelled or transshipped (ANTARA).'),
+    T('Sel dan modul surya Indonesia kena bea masuk antidumping 94,36 persen dan bea imbalan 73,2 sampai 173,7 persen (putusan akhir Departemen Perdagangan AS, 16 September 2026).', 'Indonesian solar cells and modules face antidumping duties of 94.36 percent and countervailing duties of 73.2 to 173.7 percent (US Commerce Department final determination, 16 September 2026).'),
     T('KPK menemukan mark-up dan kolusi TKDN pada 629 PLTS ESDM 2023 dan mengingatkan risiko serupa pada PLTS 100 GWp.', 'KPK found mark-ups and TKDN collusion in 629 Energy Ministry PLTS in 2023 and warns of similar risks for PLTS 100 GWp.'),
   ] };
   // I
@@ -300,7 +304,7 @@ function susunDasar() {
   ] };
   bab['32'] = { tipe: 'teks', sumber: sm('perpres112rev', 'kpk', 'kebijakan', 'bisnis2', 'tarifas'), paragraf: [
     T('Revisi Perpres 112/2022 (harga EBT).', 'Revision of Perpres 112/2022 (renewable prices).'),
-    T('Perpres PLTS 100 GWp: KPK mencatat belum disahkan; pantau tata kelola (ETGF).', 'PLTS 100 GWp presidential regulation: KPK notes it is not yet enacted; watch governance (ETGF).'),
+    T('Perpres PLTS 100 GWp: rancangannya diteken Menteri ESDM (10 Des 2026) dan belum diteken Presiden; pantau tata kelola.', 'PLTS 100 GWp presidential regulation: the draft was signed by the Energy Minister (10 Dec 2026) and not yet by the President; watch governance.'),
     T('Evaluasi tahunan kuota PLTS atap dan keputusan bea masuk AS atas panel Indonesia.', 'Annual rooftop quota evaluation and the US duty decisions on Indonesian panels.'),
     T('Pembahasan RUU EBET di DPR.', 'Deliberation of the EBET bill in the House.'),
   ] };
@@ -314,7 +318,7 @@ function susunDasar() {
       sebab: [T('Faktor yang dinyatakan pemilik: kemitraan global, teknologi, dan lahan terbatas diatasi dengan permukaan air.', 'Factors stated by the owner: global partnership, technology, and limited land addressed with water surface.'), T(HIP + 'waduk PLTA sudah punya transmisi dan pembeli tunggal (PLN) sehingga risiko jaringan dan offtake rendah; belum diverifikasi dokumen proyek.', HIPE + 'the hydropower reservoir already has transmission and a single buyer (PLN), lowering grid and offtake risk; not verified against project documents.')],
       angka: [{ label: T('Rumah terlayani (pemilik)', 'Homes served (owner)'), nilai: 50000, d: 0, satuan: '', sumber: 'masdar', est: false }, { label: T('CO2 terhindar (pemilik; tidak dinyatakan per tahun)', 'CO2 offset (owner; not stated as annual)'), nilai: 214000, d: 0, satuan: 't', sumber: 'masdar', est: false }],
       pelajaran: [T('Waduk eksisting, mitra internasional, dan pembeli PLN mempercepat proyek; ekspansi sampai 500 MWac masih tahap studi (April 2025).', 'Existing reservoir, an international partner and a PLN buyer speed delivery; expansion up to 500 MWac is still at study stage (April 2025).')],
-      faktor: { lahan: true, ppa_tarif: true, pendanaan: true, kepastian_kebijakan: true }, sumber: ['masdar', 'cirata'] }),
+      faktor: { lahan: true, ppa_tarif: true, pendanaan: true, kepastian_kebijakan: true }, sumber: ['masdar'] }),
     kas({ id: 'ikn', nama: 'PLTS IKN (Nusantara Sembcorp)', jenis: 'berhasil', negara: 'ID', lokasi: T('Ibu Kota Nusantara, Kalimantan Timur', 'Nusantara capital, East Kalimantan'),
       profil: [{ label: T('Kapasitas', 'Capacity'), nilai: T('50 MW, tahap 1: 13,5 MWp / 10 MWac; BESS 14,2 MWh', '50 MW, stage 1: 13.5 MWp / 10 MWac; BESS 14.2 MWh') }, { label: T('Kepemilikan', 'Ownership'), nilai: T('PLN Nusantara Renewables 51 persen, Sembcorp 49 persen', 'PLN Nusantara Renewables 51 percent, Sembcorp 49 percent') }, { label: T('Nilai proyek', 'Project value'), nilai: T('USD 64 juta (media)', 'USD 64 million (media)') }, { label: T('Operasi', 'Operation'), nilai: T('Tahap 1 sinkron 22 Feb 2024; diresmikan 20 Jan 2025', 'Stage 1 synchronised 22 Feb 2024; inaugurated 20 Jan 2025') }],
       tindakan: [T('Kemitraan BUMN dan swasta asing, tahap bertingkat dengan baterai untuk stabilitas.', 'State-owned and foreign private partnership, staged build with batteries for stability.')],
@@ -362,7 +366,7 @@ function susunDasar() {
       terdampak: T('Warga yang kembali ke genset solar (Rp 200 ribu sampai Rp 500 ribu per bulan di Gajah Makmur) dan negara (potensi kerugian menurut KPK). Kasus per desa bukan sampel nasional dan tidak ada temuan BPK khusus PLTS terpusat yang ditemukan.', 'Villagers returning to diesel (IDR 200k to 500k per month at Gajah Makmur) and the state (loss potential per KPK). Village cases are not a national sample and no BPK finding specific to centralised PLTS was found.'),
       seharusnya: T(HIP + 'serah terima sah hanya bila ada operator terlatih, iuran atau anggaran O&M, dan kepemilikan aset tertulis, plus pemantauan pascaserah terima; selaras dengan rekomendasi KPK (tata kelola sejak perencanaan) dan peringatan IESR untuk program Koperasi Merah Putih.', HIPE + 'handover is valid only with a trained operator, an O&M fee or budget and written asset ownership, plus post-handover monitoring; consistent with KPK advice (governance from planning) and the IESR warning on the Koperasi Merah Putih programme.'),
       tanda_bahaya: [T('Dokumen serah terima tanpa nama pengelola dan anggaran O&M', 'Handover documents without a named operator and O&M budget'), T('Pengadaan terkonsentrasi pada sedikit vendor', 'Procurement concentrated on few vendors'), T('Tidak ada rencana interkoneksi atau pemakaian listrik', 'No interconnection or load plan')],
-      faktor: { pengelola_om: true, tata_kelola_pengadaan: true, jaringan: true }, sumber: ['detik2016', 'detikbpk', 'gajah', 'towea', 'karimun', 'kpk', 'iesrkop'], hak_jawab: true }),
+      faktor: { pengelola_om: true, tata_kelola_pengadaan: true, jaringan: true }, sumber: ['detik2016', 'detikbpk', 'gajah', 'karimun', 'kpk', 'iesrkop'], hak_jawab: true }),
     kas({ id: 'kubu', nama: 'PLTS Kubu, Karangasem (Bali)', jenis: 'gagal', negara: 'ID', lokasi: T('Kubu, Karangasem, Bali', 'Kubu, Karangasem, Bali'),
       kronologi: [{ tanggal: '2013-01-01', teks: T('Dibangun dengan APBN sekitar Rp 26 miliar, rancangan hingga 1 MWp di lahan sekitar 1,2 ha (tahun 2013 menurut media).', 'Built with state budget about IDR 26 billion, designed up to 1 MWp on about 1.2 ha (year 2013 per media).') }, { tanggal: '2017-01-01', teks: T('ESDM menghibahkan aset ke Pemkab Karangasem.', 'The Energy Ministry grants the asset to the Karangasem regency.') }, { tanggal: '2026-08-28', teks: T('Pengamatan lapangan: panel tertutup semak, sebagian rusak, pagar digembok, hampir tidak berfungsi.', 'Field observation: panels overgrown, some damaged, fence padlocked, almost not functioning.') }],
       sebab: [T('Belum ada OPD pemkab yang bertugas di usaha kelistrikan; rencana pengalihan ke Perusda atau Perseroda belum jalan (perlu penyertaan modal dan penilaian aset KPKNL); belum ada kerja sama B2B PLN dan Pemkab sehingga listrik tidak bisa disalurkan.', 'No regency agency has an electricity-business mandate; the plan to move it to a regional company has not started (needs capital injection and KPKNL asset valuation); no PLN to regency B2B deal so power cannot be delivered.')],
@@ -437,7 +441,7 @@ function susunDasar() {
     lead: T('PLTS skala utilitas, atap, terapung, dan hibrida desa: angka Indonesia, aturan, benchmark, dan pelajaran dari proyek berhasil dan gagal.', 'Utility-scale, rooftop, floating and village hybrid solar: Indonesia figures, rules, benchmarks and lessons from successful and failed projects.'),
     kunci,
     penting: [
-      T(`Kapasitas surya ${k25.kapasitas_mw} MW (${k25.tahun}) baru ${idn.bauran_listrik_persen.surya.nilai} persen listrik (2024).`, `Solar capacity of ${k25.kapasitas_mw} MW (${k25.tahun}) is only ${idn.bauran_listrik_persen.surya.nilai} percent of electricity (2024).`),
+      T(`Porsi surya dalam produksi listrik Indonesia 2024 (IRENA): ${idn.bauran_listrik_persen.surya.nilai} persen.`, `Solar share of Indonesia's electricity production in 2024 (IRENA): ${idn.bauran_listrik_persen.surya.nilai} percent.`),
       T('PLTS atap kini berkuota dan ekspor ke jaringan tidak dibayar (Permen ESDM 2/2024).', 'Rooftop solar is now quota-based and exports to the grid are unpaid (Energy Ministry Reg. 2/2024).'),
       T('Proyek besar berhasil bila PPA, jaringan, dan pengelola jelas; mangkrak bila serah terima tanpa pengelola dan anggaran O&M.', 'Large projects succeed with clear PPA, grid and operators; they stall when handed over without an operator and O&M budget.'),
     ],
@@ -447,7 +451,7 @@ function susunDasar() {
   };
 }
 
-export function susun() { return tambahJalanModel(perdalam(susunDasar(), SUMBER), 'surya'); }
+export function susun() { return rapikan(tambahJalanModel(perdalam(susunDasar(), SUMBER), 'surya')); }
 
 export function validasi(d) {
   const err = [];

@@ -83,7 +83,7 @@ export function bangun({ plts, tkdn, peny, rantai = { pemasok: [] }, ruptl = { b
     sumber: [
       { id: 'djebtke', judul: plts.sumber.judul, tanggal: plts.sumber.tanggal },
       { id: 'tkdn', judul: tkdn.sumber[0].judul + ', ' + tkdn.sumber[0].penerbit, tanggal: tkdn.dibangun_pada },
-      { id: 'rantai', judul: 'Sertifikat TKDN Kemenperin per kata kunci + seed bersumber (data/rantai/pemasok.json)', tanggal: rantai.dibangun_pada || tanggal },
+      { id: 'rantai', judul: 'Sertifikat TKDN Kemenperin per kata kunci + seed bersumber', tanggal: rantai.dibangun_pada || tanggal },
       { id: 'ruptl', judul: 'RUPTL 2025-2034, pembangkit EBT bernama menurut tahun COD', tanggal: ruptl.meta?.diperbarui || tanggal },
       { id: 'penyedia', judul: 'Daftar penyedia teknologi METI', tanggal: peny.dibangun_pada },
     ],

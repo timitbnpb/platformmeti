@@ -18,7 +18,7 @@ export function bangun() {
   const T = (id) => tr.target.find((t) => t.id === id);
   const beranda = baca('angka_kunci').angka.find((a) => a.id === 'bauran_energi_primer'); // angka yang tayang di beranda
   const jml = (a) => Math.round(a.reduce((s, x) => s + (x || 0), 0) * 100) / 100;
-  const sah = terpadu.baris.filter((r) => !r.ragu);
+  const sah = terpadu.baris.filter((r) => !r.ragu && r.status !== 'ditunda' && r.status !== 'dibatalkan'); // E-37
   const angin = rekon.besaran.find((b) => b.id === 'pembangkitan-bayu-2024');
   const real = sm.atap.realisasi.at(-1);
   const baris = [];
@@ -40,18 +40,19 @@ export function bangun() {
   b(mix, bi('Produksi listrik, Our World in Data', 'Electricity output, Our World in Data'), E('bauran').nilai, '%', E('bauran').tahun, bi('Pembangkitan listrik, olahan data Ember.', 'Electricity generation, derived from Ember.'), 'Our World in Data', '/ringkasan, /asean, /kebijakan');
 
   const pj = bi('Jumlah proyek', 'Project counts');
-  b(pj, bi('Proyek terlacak (angka yang dikutip)', 'Tracked projects (the figure to quote)'), sah.length, 'proyek', null, bi('Daftar terpadu tanpa pasangan yang diragukan kembar.', 'Unified list without suspected duplicate pairs.'), 'RUPTL, GEM, berita, METI', '/, /tentang, /insight, /proyek');
+  b(pj, bi('Proyek terlacak (angka yang dikutip)', 'Tracked projects (the figure to quote)'), sah.length, 'proyek', null, bi('Daftar terpadu tanpa proyek ditunda, dibatalkan, dan pasangan yang diragukan kembar.', 'Unified list without postponed, cancelled or suspected duplicate projects.'), 'RUPTL, GEM, berita, METI', '/, /tentang, /insight, /proyek');
   b(pj, bi('Baris daftar terpadu', 'Rows in the unified list'), terpadu.baris.length, 'proyek', null, bi('Termasuk pasangan yang diragukan; dipakai peta dan modul teknologi.', 'Includes suspected duplicates; used by maps and technology modules.'), 'METI', '/surya, /angin, /hidro');
   b(pj, bi('Proyek di daftar rinci', 'Projects in the detailed list'), proyek.baris.length, 'proyek', null, bi('Proyek yang punya halaman profil.', 'Projects with a profile page.'), 'METI', '/proyek, /indeks, /teknologi');
   b(pj, bi('Proyek terlambat (angka yang dikutip)', 'Late projects (the figure to quote)'), E('proyek').tambahan.terlambat, 'proyek', E('proyek').tahun, bi('Dari daftar terlacak: belum beroperasi dan COD rencana sudah lewat.', 'Tracked list: not operating and planned COD has passed.'), 'METI', '/proyek, /ringkasan');
 
   const wind = bi('Pembangkitan angin', 'Wind generation');
-  for (const [id, ket] of [['esdm', bi('Dipakai: produksi PLN termasuk beli dari swasta.', 'Used: PLN output including purchases.')], ['irena', bi('Tidak dipakai: setara faktor kapasitas 0,6 persen.', 'Not used: implies a 0.6 percent capacity factor.')]]) {
+  for (const [id, ket] of [['ember', bi('Dipakai di lembar dan rekonsiliasi.', 'Used in fact sheets and reconciliation.')], ['esdm', bi('Pembanding: produksi PLN termasuk beli dari swasta.', 'Comparison: PLN output including purchases.')], ['irena', bi('Tidak dipakai: setara faktor kapasitas 0,6 persen.', 'Not used: implies a 0.6 percent capacity factor.')]]) {
     const s = angin.sumber.find((x) => x.id === id);
-    b(wind, bi(id.toUpperCase(), id.toUpperCase()), s.nilai, s.satuan, s.tahun_data, ket, id === 'esdm' ? 'Statistik Ketenagalistrikan 2024' : 'IRENASTAT', '/lembar, /rekonsiliasi');
+    b(wind, bi(id.toUpperCase(), id.toUpperCase()), s.satuan === 'TWh' ? Math.round(s.nilai * 1000) : s.nilai, s.satuan === 'TWh' ? 'GWh' : s.satuan, s.tahun_data, ket, { esdm: 'Statistik Ketenagalistrikan 2024', ember: 'Ember', irena: 'IRENASTAT' }[id], '/lembar, /rekonsiliasi');
   }
 
   const pv = bi('PLTS atap', 'Rooftop solar');
+  b(pv, bi('Kuota 2025 (angka yang dikutip)', '2025 quota (the figure to quote)'), sm.atap.jumlah[sm.atap.tahun.indexOf(2025)], 'MW', 2025, bi('Kuota resmi nasional.', 'Official national quota.'), 'Permen ESDM 2/2024', '/target');
   b(pv, bi('Kuota 2026 (angka yang dikutip)', '2026 quota (the figure to quote)'), sm.atap.jumlah[sm.atap.tahun.indexOf(2026)], 'MW', 2026, bi('Kuota resmi per sistem.', 'Official quota by power system.'), 'Kepdirjen 279.K/TL.03/DJL.2/2024', '/surya, /target, /program');
   b(pv, bi('Dibuka Januari 2026', 'Opened January 2026'), sm.atap.kuota_2026_januari.dibuka_mw, 'MW', 2026, bi('Jendela permohonan Januari, termasuk daftar tunggu.', 'January application window, waiting list included.'), 'Katadata', '/surya');
   b(pv, bi('Tambahan menurut RUPTL', 'Addition in the RUPTL'), atap.total.per_tahun['2026'], 'MW', 2026, bi('Rencana tambahan PLN, bukan kuota.', 'PLN planned addition, not a quota.'), 'RUPTL 2025-2034, Tabel 2.6', '/surya');
@@ -70,7 +71,7 @@ export function bangun() {
 
   const lain = bi('Lain-lain', 'Other');
   b(lain, bi('Komitmen awal JETP', 'Initial JETP commitment'), 20, 'US$ miliar', 2022, bi('Pengumuman November 2022.', 'November 2022 announcement.'), 'JETP', '/insight, /jaringan');
-  b(lain, bi('Komitmen JETP terbaru', 'Latest JETP commitment'), T('jetp-dana').nilai, 'US$ miliar', 2026, bi('Komitmen yang diperbarui.', 'Updated commitment.'), 'InvestorTrust', '/target, /program');
+  b(lain, bi('Komitmen JETP terbaru', 'Latest JETP commitment'), T('jetp-dana').nilai, 'US$ miliar', 2026, bi('Komitmen yang diperbarui, Februari 2026.', 'Updated commitment, February 2026.'), 'Kemenko Perekonomian', '/target, /program');
   b(lain, bi('PLTU captive nikel, dibagi rata', 'Nickel captive coal, split evenly'), cap.meta.per_industri.nikel, 'MW', null, bi('Pembangkit multi-industri dibagi rata antarindustri.', 'Multi-industry plants split evenly between industries.'), 'Global Energy Monitor', '/industri');
   b(lain, bi('PLTU captive nikel, utuh', 'Nickel captive coal, whole plants'), cap.meta.mw_operasi_nikel, 'MW', null, bi('Seluruh kapasitas pembangkit yang melayani nikel.', 'Full capacity of every plant serving nickel.'), 'Global Energy Monitor', '/baterai-ev');
   b(lain, bi('Kurs asumsi biaya', 'Cost assumption exchange rate'), inv.kurs, 'Rp/US$', null, bi('Asumsi bulat untuk hitungan biaya.', 'Round assumption for cost calculations.'), 'METI (asumsi)', '/investasi');

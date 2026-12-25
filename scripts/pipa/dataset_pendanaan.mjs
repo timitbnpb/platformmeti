@@ -3,6 +3,7 @@
 // Hanya membaca berkas lokal (data-panen/*, public/data/*); tidak ada permintaan jaringan. Tambahan-saja: kelompok lain tak disentuh.
 //   node scripts/pipa/dataset_pendanaan.mjs          tulis ketiga berkas
 //   node scripts/pipa/dataset_pendanaan.mjs --cek    hanya cetak ringkasan
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -23,7 +24,7 @@ export const SUMBER = {
   's-idxcarbon': { id: 's-idxcarbon', judul: 'IDXCarbon Monthly Report (Carbon Market Trading Summary dan Listed Project)', penerbit: 'Bursa Efek Indonesia (IDXCarbon)', tahun: 2026, url: 'https://idxcarbon.co.id/id/data-monthly' },
   's-gem': { id: 's-gem', judul: 'Global Energy Monitor: Solar, Wind, Hydropower, Geothermal, dan Coal Plant Tracker (baris Indonesia; CC BY 4.0)', penerbit: 'Global Energy Monitor', tahun: 2026, url: 'https://globalenergymonitor.org/projects/', lisensi: 'CC BY 4.0', atribusi: 'Global Energy Monitor, Global Solar/Wind/Hydropower/Geothermal Power Tracker dan Global Coal Plant Tracker (rilis Feb, Feb, Mar, Mar, Jul 2026), CC BY 4.0' },
   's-tkdn': { id: 's-tkdn', judul: 'Sertifikat TKDN Barang (pencarian publik)', penerbit: 'Kementerian Perindustrian (P3DN)', tahun: 2026, url: 'https://tkdn.kemenperin.go.id/sertifikat' },
-  's-berita': { id: 's-berita', judul: 'Pemberitaan media nasional dan daerah (judul dan tautan; angka dikutip dari judul)', penerbit: 'media (lihat url tiap baris)', tahun: 2026, url: 'https://platformmeti.timitbnpb.workers.dev/berita' },
+  's-berita': { id: 's-berita', judul: 'Pemberitaan media nasional dan daerah (judul dan tautan; angka dikutip dari judul)', penerbit: 'media (lihat url tiap baris)', tahun: 2026, url: `${ASAL}/berita` },
 };
 const blokSumber = (ids) => ids.map((i) => SUMBER[i]);
 
@@ -44,7 +45,7 @@ const MEDIA = [
   { nama: 'PLTS Terapung Gajah Mungkur (investasi)', nilai_idr: 1.6e12, pemberi: null, penerima: null, tahun: 2026, status: 'konstruksi', proyek: /gajah mungkur/i, url: 'https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun', media: 'harianjogja.com', judul: 'PLTS Terapung Gajah Mungkur Mulai Dibangun, Investasi Rp1,6 Triliun', tanggal_berita: '2026-08-26' },
   { nama: 'PLTS berbasis baterai di 10 lokasi terisolasi (investasi)', nilai_idr: 3.3e12, pemberi: null, penerima: null, tahun: 2026, status: 'rencana', proyek: null, url: 'https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi', media: 'okezone.com', judul: 'Investasi Rp3,3 Triliun, PLTS Berbasis Baterai Dikembangkan di 10 Lokasi Terisolasi', tanggal_berita: '2026-09-22' },
   { nama: 'Urun dana (Danamart) PLTS Asmat', nilai_idr: 1e10, pemberi: 'Danamart', penerima: null, tahun: 2026, status: 'rencana', proyek: /asmat/i, url: 'https://keuangan.kontan.co.id/news/danamart-bidik-pendanaan-rp-10-miliar-untuk-proyek-plts-di-asmat', media: 'kontan.co.id', judul: 'Danamart Bidik Pendanaan Rp 10 Miliar untuk Proyek PLTS di Asmat', tanggal_berita: '2026-08-18' },
-  { nama: 'Program PLTS 100 GWp (perkiraan investasi)', nilai_idr: 1.14e15, pemberi: null, penerima: 'Danantara', tahun: 2026, status: 'rencana', proyek: null, url: 'https://www.antaranews.com/berita/5710388/bahlil-catat-potensi-investasi-plts-100-gwp-capai-rp1140-triliun', media: 'antaranews.com', judul: 'Bahlil catat potensi investasi PLTS 100 GWp capai Rp1.140 triliun', tanggal_berita: '2026-08-25' },
+  { nama: 'Program PLTS 100 GWp (perkiraan investasi)', nilai_idr: 1.14e15, pemberi: null, penerima: 'Danantara', tahun: 2026, status: 'rencana', proyek: null, url: 'https://katadata.co.id/berita/energi/6a8d5c2205b68/prabowo-resmikan-proyekplts-100-gwp-investasi-rp-1140-triliun', media: 'katadata.co.id', judul: 'Prabowo Resmikan Proyek PLTS 100 GWp, Investasi Rp 1.140 Triliun', tanggal_berita: '2026-08-25' },
 ];
 export function barisPendanaan() {
   const { orgId, proyekId, proyekAda } = penaut();
@@ -69,11 +70,11 @@ export function barisPendanaan() {
   return out.sort((a, b) => a.id.localeCompare(b.id));
 }
 const CELAH_KEU = [
-  'Pinjaman ADB, AIIB dan IFC untuk proyek EBT Indonesia belum dimasukkan: halaman proyek ADB/AIIB/IFC tidak dipanen pada 7 Nov 2026 (belum ada panen terverifikasi); tidak ada angka yang ditebak.',
-  'Daftar proyek CIPP JETP ada di PDF laporan penuh; unduhan PDF terpotong oleh server (98 KB) sehingga nilai per proyek belum terbaca. Hanya total komitmen USD 20 miliar dan proyek portofolio di jetp-id.org yang tercatat.',
-  'Green bond/sukuk hijau korporasi EBT (BEI) belum ada: situs idx.co.id menjawab 403 ke UA jujur dan tidak ditembus. Sukuk hijau negara (DJPPR) tercatat di kelompok green_finance.',
+  'Pinjaman ADB, AIIB dan IFC untuk proyek EBT Indonesia belum dimasukkan: halaman proyek ADB/AIIB/IFC belum diperiksa per 7 Nov 2026.',
+  'Daftar proyek CIPP JETP ada di PDF laporan penuh; nilai per proyek belum tersedia di sini. Hanya total komitmen USD 20 miliar dan proyek portofolio di jetp-id.org yang tercatat.',
+  'Green bond/sukuk hijau korporasi EBT (BEI) belum ada: situs idx.co.id tidak mengizinkan akses otomatis. Sukuk hijau negara (DJPPR) tercatat pada data keuangan hijau.',
   'Pinjaman World Bank memuat nilai komitmen API (USD) tanpa konversi IDR; sebagian proyek lama (<2000) bernilai 0 di API dan dilewati.',
-  'Baris tingkat_bukti "media" hanya mengutip angka dari judul berita (isi berita tidak dibaca); angka belum diverifikasi ke dokumen primer.',
+  'Baris bertingkat bukti "media" hanya mengutip angka dari judul berita (isi berita tidak dibaca); angka belum diverifikasi ke dokumen primer.',
 ];
 
 // ---------- 2. karbon ----------
@@ -117,12 +118,12 @@ export function barisSrn(urlLaporan, periode) {
   }));
 }
 const CELAH_KAR = [
-  'IDXCarbon tidak punya endpoint JSON publik: situs Odoo; halaman Data Bulanan hanya memuat tautan PDF (14 laporan, Sep 2025 sampai Okt 2026), halaman Data Harian kosong tanpa login. Skrip panen membaca PDF (scripts/panen/panen_tambahan.mjs --ambil).',
+  'IDXCarbon tidak punya endpoint JSON publik: situs Odoo; halaman Data Bulanan hanya memuat tautan PDF (14 laporan, Sep 2025 sampai Okt 2026), halaman Data Harian kosong tanpa login. Angka dibaca dari PDF tersebut.',
   'Label bulan di halaman Data Bulanan keliru untuk dua laporan (September 2024 dan November 2024 sebenarnya September 2025 dan November 2025 menurut isi PDF); periode di sini mengikuti isi PDF.',
-  'Harga per unit tidak diterbitkan; harga_rata_idr_per_tco2e diturunkan dari nilai dibagi volume bulanan. Harga dan volume per proyek tidak ada di laporan bulanan; daftar proyek_srn adalah proyek TERDAFTAR (listed), bukan yang sudah diperdagangkan.',
+  'Harga per unit tidak diterbitkan; Harga rata-rata per tCO2e diturunkan dari nilai dibagi volume bulanan. Harga dan volume per proyek tidak ada di laporan bulanan; daftar proyek SRN adalah proyek terdaftar, bukan yang sudah diperdagangkan.',
   'Laporan bulanan sebelum September 2025 tidak ada di halaman publik; bulan tanpa laporan (mis. Agustus 2025) tidak ada barisnya.',
   'REC PLN: tidak ada tabel harga atau volume publik yang ditemukan (belum diperiksa mendalam di situs PLN); tidak ada baris.',
-  'Transaksi karbon dari berita: tidak ada judul di berita.json yang memuat angka transaksi karbon; tidak ada baris media.',
+  'Transaksi karbon dari berita: belum ada judul berita yang memuat angka transaksi karbon.',
 ];
 
 // ---------- 3. TKDN ----------
@@ -141,10 +142,10 @@ export function barisTkdn() {
   return out.map((b, i) => ({ ...b, id: 'tkdn_' + String(i + 1).padStart(3, '0') }));
 }
 const CELAH_TKDN = [
-  'Nomor sertifikat tidak tampil di daftar hasil pencarian publik; halaman detail dan /api/ tidak dipanen (robots.txt melarang /api/ dan /cari). Kolom nomor_sertifikat null.',
+  'Nomor sertifikat tidak tampil di daftar hasil pencarian publik; halaman rinciannya tidak diambil. Nomor sertifikat dikosongkan.',
   'Pencarian "menara turbin angin" 0 hasil dan "wind tower" 8 hasil tak satupun menara turbin angin (7 Nov 2026); kategori menara kosong.',
   'Hasil pencarian kata kunci (modul surya, panel surya, inverter, baterai lithium, turbin, mikrohidro; maks 8 halaman tiap kata); sertifikat di luar halaman itu atau yang namanya tidak memuat kata kunci tidak tercakup. Baris tanpa nama produk dilewati.',
-  'Pihak ketiga mengakses: situs melarang GPTBot/ClaudeBot di robots.txt tetapi mengizinkan agen lain (*) untuk /sertifikat; UA METI jujur dipakai, jeda >= 2 detik.',
+  'Pihak ketiga mengakses: daftar sertifikat dibaca dari halaman publik.',
 ];
 
 // ---------- tulis ----------

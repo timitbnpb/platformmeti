@@ -95,7 +95,7 @@
    "bukti": "resmi"
   },
   "celah": {
-   "judul": "Catatan celah data transisi.json (pajak karbon: UU 7/2021 Pasal 13, tarif Rp30 per kg CO2e; naskah belum ada di korpus)",
+   "judul": "Catatan celah data transisi (pajak karbon: UU 7/2021 Pasal 13, tarif Rp30 per kg CO2e; naskah belum ada di basis data METI)",
    "penerbit": "Direktori METI",
    "tanggal": "2026-11-08",
    "bukti": "editorial"
@@ -117,7 +117,7 @@
    "bukti": "resmi"
   },
   "ipcc_ef": {
-   "judul": "IPCC Guidelines 2006 vol. 2 bab 2: faktor emisi bawaan bahan bakar",
+   "judul": "IPCC Guidelines 2006 vol. 2 bab “Jawaban cepat”: faktor emisi bawaan bahan bakar",
    "penerbit": "IPCC",
    "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol2.html",
    "tanggal": "2026-11-08",
@@ -125,7 +125,7 @@
    "bukti": "resmi"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -133,15 +133,15 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, GIZ dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "luar": {
-   "judul": "Our World in Data, grafik harga dan cakupan karbon (public/data/topik/luar_karbon.json); World Bank Carbon Pricing Dashboard membalas 403 sehingga tidak dipakai",
+   "judul": "Our World in Data, grafik harga dan cakupan karbon; World Bank Carbon Pricing Dashboard tidak dipakai",
    "penerbit": "Our World in Data",
    "url": "https://ourworldindata.org/grapher/carbon-tax-trading-coverage",
    "tanggal": "2026-11-08",
@@ -188,7 +188,7 @@
       "en": "Is a carbon tax already in force in Indonesia?"
      },
      "j": {
-      "id": "Seri harga karbon yang dipakai halaman ini mencatat Indonesia tanpa pajak karbon dan dengan ETS pada {tahun_luar}. Tarif minimal Rp30 per kg CO2e tercatat di UU 7/2021 Pasal 13, tetapi naskah dan aturan turunannya belum ada di korpus METI, jadi cek penerapan terbarunya ke sumber resmi.",
+      "id": "Seri harga karbon yang dipakai halaman ini mencatat Indonesia tanpa pajak karbon dan dengan ETS pada {tahun_luar}. Tarif minimal Rp30 per kg CO2e tercatat di UU 7/2021 Pasal 13, tetapi naskah dan aturan turunannya belum ada di basis data METI, jadi cek penerapan terbarunya ke sumber resmi.",
       "en": "The carbon price series used on this page records Indonesia with an ETS and no carbon tax in {tahun_luar}. A minimum rate of Rp30 per kg CO2e is noted in Law 7/2021 Article 13, but the text and its implementing rules are not in the METI corpus, so check the latest application with official sources."
      },
      "bab": 19
@@ -210,7 +210,7 @@
       "en": "Who can sell carbon units?"
      },
      "j": {
-      "id": "Pemilik proyek yang unitnya sudah tercatat di Sistem Registri Nasional dan terdaftar di bursa, seperti daftar proyek yang tampil di bab Proyek. Syarat rincinya ada di Perpres 110/2025 dan aturan turunannya; naskah turunan belum ada di korpus METI.",
+      "id": "Pemilik proyek yang unitnya sudah tercatat di Sistem Registri Nasional dan terdaftar di bursa, seperti daftar proyek yang tampil di bab Proyek. Syarat rincinya ada di Perpres 110/2025 dan aturan turunannya; naskah turunan belum ada di basis data METI.",
       "en": "Project owners whose units are recorded in the National Registry System and listed on the exchange, like the projects shown in the Projects chapter. Detailed requirements are in Presidential Regulation 110/2025 and its implementing rules; those rules are not yet in the METI corpus."
      },
      "bab": 12
@@ -254,7 +254,7 @@
       "en": "Where do grid emission factors come from?"
      },
      "j": {
-      "id": "Halaman ini menurunkan intensitas emisi tiap sistem PLN dari tabel RUPTL 2025-2034 (emisi GRK dibagi produksi listrik), lalu memberi label EST. Faktor emisi resmi ESDM per sistem belum ada di korpus METI, jadi angka resmi harus dipakai untuk dokumen proyek.",
+      "id": "Halaman ini menurunkan intensitas emisi tiap sistem PLN dari tabel RUPTL 2025-2034 (emisi GRK dibagi produksi listrik), lalu memberi label EST. Faktor emisi resmi ESDM per sistem belum ada di basis data METI, jadi angka resmi harus dipakai untuk dokumen proyek.",
       "en": "This page derives the emission intensity of each PLN system from the RUPTL 2025-2034 tables (GHG emissions divided by electricity production) and labels it EST. The official ESDM emission factor per system is not yet in the METI corpus, so official figures must be used for project documents."
      },
      "bab": 10
@@ -309,7 +309,7 @@
       "en": "How much does a solar plant earn from credits?"
      },
      "j": {
-      "id": "Contoh hipotesis PLTS 10 MW pada faktor kapasitas 18 persen menghasilkan 15.8 GWh dan dengan faktor emisi 0.68025 tCO2 per MWh sekitar 10.7 ribu tCO2e per tahun; pada harga bursa terakhir Rp79.421 per tCO2e itu sekitar Rp852 juta (EST, sebelum biaya MRV dan perantara; faktor emisi resmi untuk kredit bisa berbeda).",
+      "id": "Contoh hipotesis PLTS 10 MW pada faktor kapasitas 18 persen menghasilkan 15,8 GWh dan dengan faktor emisi 0.68025 tCO2 per MWh sekitar 10,7 ribu tCO2e per tahun; pada harga bursa terakhir Rp79.421 per tCO2e itu sekitar Rp852 juta (EST, sebelum biaya MRV dan perantara; faktor emisi resmi untuk kredit bisa berbeda).",
       "en": "A hypothetical 10 MW solar plant at an 18 percent capacity factor makes 15.8 GWh and at an emission factor of 0.68025 tCO2 per MWh about 10.7 thousand tCO2e a year; at the latest exchange price of IDR 79,421 per tCO2e that is about IDR 852 million (EST, before MRV and intermediary costs; the official emission factor for credits can differ)."
      },
      "bab": 19
@@ -515,7 +515,7 @@
       "en": "ITMO"
      },
      "arti": {
-      "id": "Internationally transferred mitigation outcome: hasil mitigasi yang dipindahkan antarnegara di bawah Pasal 6.2.",
+      "id": "Internationally transferred mitigation outcome: hasil mitigasi yang dipindahkan antarnegara di bawah Pasal 6,2.",
       "en": "Internationally transferred mitigation outcome: a mitigation result transferred between countries under Article 6.2."
      },
      "kat": "uang"
@@ -930,7 +930,7 @@
     "celah"
    ],
    "judul": {
-    "id": "Tercatat tetapi naskahnya belum ada di korpus",
+    "id": "Tercatat tetapi naskahnya belum ada di basis data METI",
     "en": "Recorded but not yet in the corpus"
    },
    "kolom": [
@@ -976,7 +976,7 @@
       "en": "Procedures for carbon economic value implementation"
      },
      "catatan": {
-      "id": "Disebut dalam kerangka pemilik; naskah belum di korpus",
+      "id": "Disebut dalam kerangka pemilik; naskah belum di basis data METI",
       "en": "Named in the owner's framework; text not yet in the corpus"
      },
      "id": "lokal-431"
@@ -988,7 +988,7 @@
       "en": "Carbon economic value for the power generation subsector"
      },
      "catatan": {
-      "id": "Disebut dalam kerangka pemilik; naskah belum di korpus",
+      "id": "Disebut dalam kerangka pemilik; naskah belum di basis data METI",
       "en": "Named in the owner's framework; text not yet in the corpus"
      },
      "id": "lokal-431"
@@ -1000,7 +1000,7 @@
       "en": "Carbon trading through the carbon exchange"
      },
      "catatan": {
-      "id": "Disebut dalam kerangka pemilik; naskah belum di korpus",
+      "id": "Disebut dalam kerangka pemilik; naskah belum di basis data METI",
       "en": "Named in the owner's framework; text not yet in the corpus"
      },
      "id": "lokal-431"
@@ -1074,8 +1074,8 @@
     {
      "tanggal": "2030-12-31",
      "judul": {
-      "id": "Tahun sasaran E-NDC 2022 (target.json, RUKN 2025)",
-      "en": "Target year of the 2022 E-NDC (target.json, RUKN 2025)"
+      "id": "Tahun sasaran E-NDC 2022 (RUKN 2025)",
+      "en": "Target year of the 2022 E-NDC (RUKN 2025)"
      }
     },
     {
@@ -1458,8 +1458,56 @@
    ],
    "paragraf": [
     {
-     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis ini.",
-     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in this base."
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
+    },
+    {
+     "id": "Pekerjaan baru: validator dan verifikator (LVV), penghitung emisi, auditor MRV, pengelola registri, dan perdagangan karbon. Sertifikasi kompetensi lewat LSP bidang lingkungan dan energi; kebutuhan pelatihan MRV untuk PLTS, PLTB, dan panas bumi belum terpetakan di basis data METI.",
+     "en": "New jobs: validators and verifiers (LVV), emission accountants, MRV auditors, registry managers and carbon traders. Competency certification through environment and energy LSPs; MRV training needs for solar, wind and geothermal are not yet mapped in the METI database."
     }
    ]
   },
@@ -1590,7 +1638,7 @@
       "en": "Implementing rules of Presidential Regulation 110/2025"
      },
      "isi": {
-      "id": "Naskah turunan menentukan siapa wajib, batas emisi, dan tata cara; belum ada di korpus.",
+      "id": "Naskah turunan menentukan siapa wajib, batas emisi, dan tata cara; belum ada di basis data METI.",
       "en": "The implementing rules decide who is obliged, emission caps and procedures; not yet in the corpus."
      },
      "pelaku": {

@@ -26,11 +26,11 @@ export const TEK = [
   { id: 'bio', grup: 'ebt', prod: ['PLTBg', 'PLTBm', 'PLTSa'], kap: 'PLT Bio', ruptl_mw: [0.5, 152.2], rencana_gwh: 3871, rencana_pakai: false, alasan: 'cakupan' },
 ];
 export const CELAH = [
-  'Produksi per unit atau per pembangkit tidak ada di data repo (GEM hanya memuat kapasitas; laporan operator tidak dipanen), maka tingkat terendah adalah jenis pembangkit per provinsi, bukan per unit.',
+  'Produksi per unit atau per pembangkit belum tersedia (GEM hanya memuat kapasitas; laporan operator belum diolah), maka tingkat terendah adalah jenis pembangkit per provinsi, bukan per unit.',
   'Produksi Statistik ESDM 2024 hanya produksi PLN (termasuk sewa dan beli IPP), sedangkan kapasitas ESDM mencakup semua pengusaha (termasuk captive dan non-PLN): faktor kapasitas per provinsi adalah batas bawah, terutama PLTS (PLTS atap dan captive tidak masuk produksi PLN) dan biomassa.',
   'Faktor kapasitas nasional memakai kapasitas sistem PLN dari RUPTL (Oktober 2024, tanpa Batam) dan produksi ESDM setahun penuh yang memuat Batam; kapasitas akhir tahun tidak diketahui, jadi angka tetap EST.',
   'Pembanding rencana RUPTL = energi rencana 2025 (skenario RE Base) dibagi kapasitas 2024 dan 8760 jam. Hanya dihitung untuk jenis yang armadanya relatif tetap (PLTU, gas, air, panas bumi); untuk PLTS, PLTB, biomassa, dan PLTD dibiarkan kosong karena kapasitas tumbuh cepat atau cakupannya berbeda, sehingga hasilnya menyesatkan.',
-  'Asumsi faktor kapasitas rencana dari IRENA atau RUPTL per proyek tidak dibaca: RUPTL tidak menyebut angka faktor kapasitas per jenis, dan rilis IRENA tidak diunduh dalam gelombang ini. Laporan emiten tidak tersedia di data repo.',
+  'Asumsi faktor kapasitas rencana dari IRENA atau RUPTL per proyek tidak dibaca: RUPTL tidak menyebut angka faktor kapasitas per jenis, dan rilis IRENA tidak diunduh dalam gelombang ini. Laporan emiten belum tersedia.',
   'Produksi yang melebihi kapasitas terpasang (PLTA Kalimantan Barat: 962 GWh dari 6 MW, diduga listrik impor yang tercatat pada jenis air) ditandai anomali dan tidak dihitung.',
   'PLTGB (450 MW) dan PLT Lain (18 MW) pada kapasitas ESDM tidak dipetakan ke jenis mana pun.',
 ];

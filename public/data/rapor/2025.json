@@ -1,14 +1,14 @@
 {
  "jenis": "tahunan",
  "periode": "2025",
- "dibekukan": "2026-11-08",
+ "dibekukan": "2026-11-07",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
  "ubin": {
   "mw_baru": 310,
   "proyek_cod": 16,
-  "regulasi": 15,
+  "regulasi": 36,
   "berita": 0
  },
  "alasan": {},
@@ -19,16 +19,16 @@
    0
   ],
   "regulasi": [
-   15,
+   36,
    14
   ],
   "tender": [
-   10,
+   9,
    0
   ],
   "mw_baru": [
    310,
-   159.3
+   164.3
   ]
  },
  "kapasitas_baru": [
@@ -62,9 +62,33 @@
    "jenis": "perda"
   },
   {
+   "id": "permen-klhk-28-2025",
+   "judul": "Besaran Nilai A, Nilai B1, Nilai B2, dan Nilai B3 pada Penerimaan Negara Bukan Pajak Pungutan atas Kegiatan Perizinan Berusaha Pemanfaatan Jasa Lingkungan Panas Bumi Tahap Eksploitasi dan Pemanfaatan pada Kawasan Konservasi",
+   "tanggal": "2025-12-23",
+   "jenis": "permen"
+  },
+  {
    "id": "perda-b348943-13-2025",
    "judul": "Penyelenggaraan Perizinan Berusaha Berbasis Risiko Di Daerah",
    "tanggal": "2025-12-22",
+   "jenis": "perda"
+  },
+  {
+   "id": "permen-esdm-19-2025",
+   "judul": "Pembangkit Listrik Tenaga HIbrida",
+   "tanggal": "2025-12-19",
+   "jenis": "permen"
+  },
+  {
+   "id": "perda-b350262-57-2025",
+   "judul": "Perhitungan Nilai Jual Tenaga Listrik Yang Dihasilkan Sendiri",
+   "tanggal": "2025-12-17",
+   "jenis": "perda"
+  },
+  {
+   "id": "perda-b343423-36-2025",
+   "judul": "Rencana Pembangunan Rendah Karbon Dan Berketahanan Iklim Daerah Provinsi Bengkulu Tahun 2025-2045",
+   "tanggal": "2025-12-15",
    "jenis": "perda"
   },
   {
@@ -72,30 +96,6 @@
    "judul": "Tata Cara Penyusunan Rencana Umum Ketenagalistrikan Daerah Daerah Istimewa Yogyakarta",
    "tanggal": "2025-11-25",
    "jenis": "perda"
-  },
-  {
-   "id": "perpres-109-2025",
-   "judul": "Penanganan Sampah Perkotaan Melalui Pengolahan Sampah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan",
-   "tanggal": "2025-10-10",
-   "jenis": "perpres"
-  },
-  {
-   "id": "perpres-110-2025",
-   "judul": "Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional",
-   "tanggal": "2025-10-10",
-   "jenis": "perpres"
-  },
-  {
-   "id": "inpres-16-2025",
-   "judul": "Penguatan Percepatan Pembangunan Kawasan Swasembada Pangan, Energi, dan Air Nasional",
-   "tanggal": "2025-09-19",
-   "jenis": "inpres"
-  },
-  {
-   "id": "pp-40-2025",
-   "judul": "Kebijakan Energi Nasional",
-   "tanggal": "2025-09-15",
-   "jenis": "pp"
   }
  ],
  "berita": [],
@@ -150,13 +150,6 @@
    "mw": 20
   },
   {
-   "id": "tdw_wkp_danau_ranau",
-   "judul": "Lelang WKP panas bumi Danau Ranau",
-   "tahap": "lelang",
-   "tanggal": "2025-09-17",
-   "mw": 40
-  },
-  {
    "id": "tdw_wkp_songgoriti",
    "judul": "Lelang WKP panas bumi Songgoriti",
    "tahap": "lelang",
@@ -166,7 +159,7 @@
   {
    "id": "tdw_wkp_telaga_ranau",
    "judul": "Lelang WKP panas bumi Telaga Ranau",
-   "tahap": "lelang",
+   "tahap": "selesai",
    "tanggal": "2025-09-17",
    "mw": 40
   }
@@ -175,32 +168,32 @@
   "pengembang": {
    "jumlah_pengembang": 58,
    "atas": 10,
-   "porsi_atas_persen": 78.5,
-   "mw_bernama": 31009,
+   "porsi_atas_persen": 79.6,
+   "mw_bernama": 30590,
    "mw_semua": null,
    "proyek_bernama": 138,
-   "proyek_ber_mw": 439,
+   "proyek_ber_mw": 440,
    "baris": [
     {
      "peringkat": 1,
      "nama": "PT Kayan Hydro Energy",
      "mw": 10375,
      "proyek": 6,
-     "porsi_persen": 33.5
+     "porsi_persen": 33.9
     },
     {
      "peringkat": 2,
      "nama": "PT PLN (Persero)",
      "mw": 5200,
      "proyek": 42,
-     "porsi_persen": 16.8
+     "porsi_persen": 17
     },
     {
      "peringkat": 3,
      "nama": "Sunseap Group Pte Ltd",
      "mw": 2200,
      "proyek": 1,
-     "porsi_persen": 7.1
+     "porsi_persen": 7.2
     },
     {
      "peringkat": 4,
@@ -221,14 +214,14 @@
      "nama": "PT PLN Indonesia Power",
      "mw": 998,
      "proyek": 10,
-     "porsi_persen": 3.2
+     "porsi_persen": 3.3
     },
     {
      "peringkat": 7,
      "nama": "PT PLN Nusantara Power PT",
-     "mw": 962,
+     "mw": 964,
      "proyek": 7,
-     "porsi_persen": 3.1
+     "porsi_persen": 3.2
     },
     {
      "peringkat": 8,
@@ -249,14 +242,14 @@
      "nama": "PT. Inalum",
      "mw": 603,
      "proyek": 2,
-     "porsi_persen": 1.9
+     "porsi_persen": 2
     },
     {
      "peringkat": 11,
      "nama": "INCO",
-     "mw": 467,
+     "mw": 437,
      "proyek": 3,
-     "porsi_persen": 1.5
+     "porsi_persen": 1.4
     },
     {
      "peringkat": 12,
@@ -395,66 +388,12 @@
    "proyek": [
     {
      "id": "pj_0362",
-     "nama": "Batam floating solar",
+     "nama": "PLTS Terapung Batam",
      "status": "ditunda",
      "mw": 2200,
      "tanggal": "2026-11-07",
      "dilaporkan_media": true,
      "sumber_url": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Indonesia"
-    },
-    {
-     "id": "wb_P040524",
-     "nama": "Java Power Distribution Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P040524"
-    },
-    {
-     "id": "wb_P121003",
-     "nama": "ID - Chiller Energy Efficiency Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P121003"
-    },
-    {
-     "id": "wb_P128568",
-     "nama": "ID-Renewable Energy for Electrification Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P128568"
-    },
-    {
-     "id": "wb_P036044",
-     "nama": "Eastern Indonesia Renewable Energy Development Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P036044"
-    },
-    {
-     "id": "wb_P171353",
-     "nama": "Indonesia Energy Transition Development Policy Loan",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171353"
-    },
-    {
-     "id": "wb_P093047",
-     "nama": "Electricity Access for Rural Transformation",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P093047"
     }
    ],
    "catatan": "Jumlah per tahun = judul berita bernada batal, mundur, atau tunda; bukan jumlah proyek."
@@ -465,14 +404,6 @@
    "dengan_ppa": 0,
    "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
    "baris": [
-    {
-     "id": "wb_P501217",
-     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
-     "nilai": 90000000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
     {
      "id": "wb_P115199",
      "nama": "Public Expenditure Support Facility (DPL-DDO)",
@@ -515,10 +446,18 @@
     },
     {
      "id": "wb_P172256",
-     "nama": "Development of Pumped Storage Hydropower in Java Bali System Project",
+     "nama": "PLTA Development of Pumped Storage Hydropower in Java Bali System Project",
      "nilai": 610000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P501217",
+     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
+     "nilai": 600000000,
+     "satuan": "USD",
+     "jenis": "perkiraan",
      "mw": null
     },
     {
@@ -563,7 +502,7 @@
     },
     {
      "id": "wb_P003979",
-     "nama": "Rural Electrification Project (02)",
+     "nama": "Rural Electrification Project (02) (P003979)",
      "nilai": 398000000,
      "satuan": "USD",
      "jenis": "dilaporkan",

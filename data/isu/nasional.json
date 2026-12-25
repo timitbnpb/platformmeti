@@ -5,7 +5,7 @@
   {
    "id": "ruu-ebet", "tema": "kebijakan", "status": "aktif", "bukti": "media",
    "judul": "RUU Energi Baru dan Energi Terbarukan (RUU EBET)",
-   "ringkas": "Pembahasan RUU EBET di Komisi XII DPR sudah lama memasuki tahap akhir, namun terus diperpanjang karena satu klausul yang paling diperdebatkan, yaitu pemanfaatan bersama jaringan transmisi (power wheeling). DPR menyatakan ingin mengesahkannya pada 2026, lalu beralih ke revisi UU Ketenagalistrikan.",
+   "ringkas": "Pembahasan RUU EBET di Komisi XII DPR sudah lama memasuki tahap akhir, namun terus diperpanjang karena satu klausul yang paling diperdebatkan, yaitu pemanfaatan bersama jaringan transmisi (power wheeling). DPR menyatakan ingin mengesahkannya pada 2026, tetapi per 22 Desember 2026 RUU ini belum disahkan.",
    "konsultasi_id": "ruu-ebet",
    "kata": ["ruu ebet", "ebet", "undang-undang energi baru"],
    "regulasi": ["uu-30-2009", "uu-21-2014"],
@@ -13,7 +13,9 @@
    "linimasa": [
     {"t": "2024-07-05", "p": "Pemberitaan menyebut RUU EBET tinggal satu pasal yang belum disepakati.", "s": 0},
     {"t": "2026-09-08", "p": "METI menyampaikan 22 substansi pokok dalam audiensi/RDPU Komisi XII DPR.", "s": 1},
-    {"t": "2026-09", "p": "Rapat paripurna DPR menyetujui perpanjangan waktu pembahasan; tanggal pasti tidak tercantum pada cuplikan sumber.", "s": 2}
+    {"t": "2026-09", "p": "Rapat paripurna DPR menyetujui perpanjangan waktu pembahasan; tanggal pasti tidak tercantum pada cuplikan sumber.", "s": 2},
+     {"t": "2026-09-18", "p": "Komisi XII memprioritaskan RUU Migas; RUU EBET belum dijadwalkan.", "s": 5},
+     {"t": "2026-12-22", "p": "RUU EBET belum disahkan; pemerintah menyebut tinggal sedikit lagi.", "s": 6}
    ],
    "pihak": [
     {"nama": "Komisi XII DPR RI", "org_id": "l_774a8755e8", "peran": "pembahas", "posisi": "Berkomitmen mengesahkan RUU pada 2026, kemudian menggarap revisi UU Ketenagalistrikan.", "s": 3},
@@ -25,7 +27,9 @@
     {"j": "Begini Update Kelanjutan RUU EBET dan UU Ketenagalistrikan", "p": "Listrik Indonesia", "u": "https://listrikindonesia.com/detail/21222/begini-update-kelanjutan-ruu-ebet-dan-uu-ketenagalistrikan"},
     {"j": "Paripurna DPR sepakati perpanjangan waktu pembahasan RUU EBET", "p": "Kontan", "u": "https://nasional.kontan.co.id/news/paripurna-dpr-sepakati-perpanjangan-waktu-pembahasan-ruu-ebet"},
     {"j": "DPR prioritaskan pengesahan RUU energi terbarukan pada tahun ini", "p": "Kontan", "u": "https://industri.kontan.co.id/news/dpr-prioritaskan-pengesahan-ruu-energi-terbarukan-pada-tahun-ini"},
-    {"j": "Presiden Prabowo tolak skema power wheeling, kelanjutan RUU EBET dipertanyakan", "p": "Kontan", "u": "https://industri.kontan.co.id/news/presiden-prabowo-tolak-skema-power-wheeling-kelanjutan-ruu-ebet-dipertanyakan"}
+    {"j": "Presiden Prabowo tolak skema power wheeling, kelanjutan RUU EBET dipertanyakan", "p": "Kontan", "u": "https://industri.kontan.co.id/news/presiden-prabowo-tolak-skema-power-wheeling-kelanjutan-ruu-ebet-dipertanyakan"},
+    {"j": "Begini update kelanjutan RUU EBET dan UU Ketenagalistrikan", "p": "Listrik Indonesia", "u": "https://listrikindonesia.com/detail/21222/begini-update-kelanjutan-ruu-ebet-dan-uu-ketenagalistrikan", "t": "2026-09-18"},
+    {"j": "Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir", "p": "CNBC Indonesia", "u": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir", "t": "2026-12-22"}
    ]
   },
   {
@@ -60,7 +64,9 @@
    "wilayah": [],
    "linimasa": [
     {"t": "2024-08-14", "p": "Pemerintah resmi merelaksasi TKDN PLTS dengan tenggat produksi modul sesuai TKDN akhir 2025 dan COD proyek paling lambat 30 Juni 2026.", "s": 0},
-    {"t": "2026-05-14", "p": "Pembahasan kesiapan industri panel surya menyongsong proyek PLTS 100 GW.", "s": 1}
+    {"t": "2026-05-14", "p": "Pembahasan kesiapan industri panel surya menyongsong proyek PLTS 100 GW.", "s": 1},
+     {"t": "2026-12-10", "p": "Menteri ESDM meneken rancangan Perpres PLTS 100 GWp untuk dilaporkan kepada Presiden.", "s": 3},
+     {"t": "2026-12-22", "p": "Perpres PLTS 100 GWp belum terbit.", "s": 4}
    ],
    "pihak": [
     {"nama": "Asosiasi Pabrikan Modul Surya Indonesia", "org_id": "l_67ed5e1422", "peran": "industri", "posisi": "Menekankan daya saing harga dan perlindungan pasar domestik di tengah penerapan TKDN.", "s": 1},
@@ -69,7 +75,9 @@
    "sumber": [
     {"j": "Pemerintah resmi relaksasi TKDN PLTS, cek jadwalnya", "p": "Kompas.com", "u": "https://lestari.kompas.com/read/2024/08/14/090000086/pemerintah-resmi-relaksasi-tkdn-plts-cek-jadwalnya", "t": "2024-08-14"},
     {"j": "Kesiapan industri panel surya RI menangkap peluang proyek PLTS 100 GW", "p": "Bisnis.com", "u": "https://ekonomi.bisnis.com/read/20260514/257/1973607/kesiapan-industri-panel-surya-ri-menangkap-peluang-proyek-plts-100-gw", "t": "2026-05-14"},
-    {"j": "Kapasitas PLTS Indonesia baru 1,5 GW, AESI soroti hambatan capai target 100 GW", "p": "Kompas.com", "u": "https://lestari.kompas.com/read/2026/09/04/160205286/kapasitas-plts-indonesia-baru-15-gw-aesi-soroti-hambatan-capai-target-100", "t": "2026-09-04"}
+    {"j": "Kapasitas PLTS Indonesia baru 1,5 GW, AESI soroti hambatan capai target 100 GW", "p": "Kompas.com", "u": "https://lestari.kompas.com/read/2026/09/04/160205286/kapasitas-plts-indonesia-baru-15-gw-aesi-soroti-hambatan-capai-target-100", "t": "2026-09-04"},
+    {"j": "Bahlil teken rancangan Perpres PLTS 100 GWp, ini tahap selanjutnya", "p": "Kontan", "u": "https://industri.kontan.co.id/news/bahlil-teken-rancangan-perpres-plts-100-gwp-ini-tahap-selanjutnya", "t": "2026-12-10"},
+    {"j": "Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir", "p": "CNBC Indonesia", "u": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir", "t": "2026-12-22"}
    ]
   },
   {
@@ -143,7 +151,7 @@
   {
    "id": "jetp-cipp", "tema": "pendanaan", "status": "aktif", "bukti": "media",
    "judul": "JETP dan Rencana Investasi dan Kebijakan Komprehensif (CIPP)",
-   "ringkas": "Kemitraan transisi energi berkeadilan (JETP) menjanjikan pendanaan besar untuk mempensiunkan batubara dan memperluas energi terbarukan. CIPP edisi November 2023 menjadi acuan prioritas, tetapi realisasi tersendat; pendanaan dilaporkan naik menjadi US$21,4 miliar sementara proyek percontohan pensiun dini PLTU dibatalkan.",
+   "ringkas": "Kemitraan transisi energi berkeadilan (JETP) menjanjikan pendanaan besar untuk mempensiunkan batubara dan memperluas energi terbarukan. CIPP edisi November 2023 menjadi acuan prioritas, tetapi realisasi tersendat; komitmennya naik menjadi US$21,8 miliar (Februari 2026) sementara proyek percontohan pensiun dini PLTU dibatalkan.",
    "kata": ["jetp", "cipp"],
    "regulasi": ["permen-esdm-10-2025"],
    "wilayah": [],
@@ -271,7 +279,7 @@
   {
    "id": "subsidi-tarif-listrik", "tema": "harga", "status": "aktif", "bukti": "media",
    "judul": "Subsidi dan kompensasi listrik, tarif ditahan",
-   "ringkas": "Tarif listrik PLN ditahan sejak 2017; tarif triwulan III 2026 juga tidak naik meski parameter makro mengarah naik. Alokasi APBN 2026 untuk subsidi dan kompensasi listrik mencapai sekitar Rp245,6 triliun dan piutang kompensasi PLN membesar. Tarif tertahan mengurangi ruang bagi harga energi terbarukan yang lebih tinggi.",
+   "ringkas": "Tarif listrik PLN ditahan sejak 2017; tarif sampai triwulan IV 2026 juga tidak naik meski parameter makro mengarah naik. Alokasi APBN 2026 untuk subsidi dan kompensasi listrik mencapai sekitar Rp245,6 triliun dan piutang kompensasi PLN membesar. Tarif tertahan mengurangi ruang bagi harga energi terbarukan yang lebih tinggi.",
    "kata": ["tarif listrik", "subsidi listrik", "kompensasi pln"],
    "regulasi": [],
    "wilayah": [],
@@ -318,7 +326,8 @@
    "linimasa": [
     {"t": "2025-07", "p": "PLN Nusantara Power dan ThorCon menandatangani MoU studi kelayakan PLTN di Bangka Belitung.", "s": 0},
     {"t": "2026-02-16", "p": "Mongabay mengangkat biaya dan risiko, mendorong pertimbangan ulang proyek PLTN.", "s": 1},
-    {"t": "2026-10-27", "p": "Katadata menyebut NEPIO belum disahkan.", "s": 2}
+    {"t": "2026-10-27", "p": "Katadata menyebut NEPIO belum disahkan.", "s": 2},
+     {"t": "2026-12-22", "p": "Rancangan Perpres NEPIO sudah dikirim ke kantor Presiden.", "s": 3}
    ],
    "pihak": [
     {"nama": "PT PLN Nusantara Power", "org_id": "p_ff7a390a42", "peran": "pelaksana (Bangka)", "posisi": "Menggarap studi kelayakan PLTN di Bangka.", "s": 0},
@@ -327,7 +336,8 @@
    "sumber": [
     {"j": "Pembangkit listrik tenaga nuklir bakal dibangun di Babel dan Kalbar", "p": "Detik Finance", "u": "https://finance.detik.com/energi/d-8296794/pembangkit-listrik-tenaga-nuklir-bakal-dibangun-di-babel-dan-kalbar"},
     {"j": "Lebih mahal dan berisiko, timbang ulang proyek PLTN", "p": "Mongabay Indonesia", "u": "https://mongabay.co.id/2026/02/16/lebih-mahal-dan-berisiko-timbang-ulang-proyek-pltn/", "t": "2026-02-16"},
-    {"j": "PLTN terus dibicarakan, mengapa aturan lembaga NEPIO tak kunjung disahkan?", "p": "Katadata", "u": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ae089077b2af/pltn-terus-dibicarakan-mengapa-aturan-lembaga-nepio-tak-kunjung-disahkan"}
+    {"j": "PLTN terus dibicarakan, mengapa aturan lembaga NEPIO tak kunjung disahkan?", "p": "Katadata", "u": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ae089077b2af/pltn-terus-dibicarakan-mengapa-aturan-lembaga-nepio-tak-kunjung-disahkan"},
+    {"j": "Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir", "p": "CNBC Indonesia", "u": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir", "t": "2026-12-22"}
    ]
   },
   {

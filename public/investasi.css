@@ -87,7 +87,7 @@ dialog.iv-dlg[open]::backdrop{animation:iv-pudar .22s ease-out}
 .iv-x:focus-visible{outline:2px solid var(--on-brand);outline-offset:2px}
 .iv-lh-isi{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:flex-end;justify-content:space-between;padding:4px 28px 24px}
 .iv-lh-teks{display:grid;gap:10px;min-width:0;flex:1 1 420px}
-.iv-lh-pil{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.iv-lh-pil,.iv-jl-pil{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .iv-lh h2{margin:0;font:700 var(--t-h1)/var(--lh-judul) var(--display);color:var(--on-brand);text-wrap:balance;overflow-wrap:anywhere}
 .iv-lh-meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0;font:400 var(--t-body)/var(--lh-rapat) var(--font)}
 .iv-lh-meta>span{display:inline-flex;align-items:center;gap:8px;min-width:0}
@@ -213,7 +213,6 @@ dialog.iv-dlg[open]::backdrop{animation:iv-pudar .22s ease-out}
 .iv-jl-ins{margin:0 0 2px;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
 .iv-jl-milik{margin:8px 0}
 .iv-jl-milik ul{margin:8px 0 0;padding-left:20px}
-.iv-jl-pil{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;padding:0;list-style:none}
 .iv-jl-ins-daftar{display:grid;gap:6px;margin:8px 0;padding-left:20px;overflow-wrap:anywhere}
 .iv-jl-ins-daftar small{color:var(--ink2)}
 .iv-mx{width:100%;border-collapse:collapse;font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}

@@ -3,7 +3,7 @@
  "periode": "2026-T3",
  "mulai": "2026-07-01",
  "akhir": "2026-09-30",
- "dibekukan": "2026-11-08",
+ "dibekukan": "2026-11-07",
  "berjalan": false,
  "sebelumnya": "2026-T2",
  "ambang": {
@@ -20,7 +20,7 @@
     "sumber": {
      "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
      "url": "https://github.com/owid/energy-data",
-     "tanggal": "2026-11-08"
+     "tanggal": "2026-12-25"
     }
    },
    "arah": "turun",
@@ -99,44 +99,22 @@
   {
    "kode": "kapasitas",
    "angka": {
-    "nilai": 13856,
+    "nilai": 15162,
     "satuan": "mw",
-    "label": "2024",
+    "label": "2025",
     "sumber": {
-     "judul": "Statistik Ketenagalistrikan Tahun 2024",
-     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
-     "tanggal": "2026-11-08"
+     "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026-12-25"
     }
    },
-   "arah": "naik",
-   "alasan": null,
-   "banding": {
-    "sebelum": 13313,
-    "label_sebelum": "2023",
-    "sekarang": 13856,
-    "label_sekarang": "2024",
-    "persen": 4.1
-   },
+   "arah": null,
+   "alasan": "tak_sebanding",
+   "banding": null,
    "seri": [
     {
-     "t": 2020,
-     "v": 10458
-    },
-    {
-     "t": 2021,
-     "v": 11531
-    },
-    {
-     "t": 2022,
-     "v": 12585
-    },
-    {
-     "t": 2023,
-     "v": 13312.51
-    },
-    {
-     "t": 2024,
-     "v": 13855.76
+     "t": 2025,
+     "v": 15162
     }
    ],
    "jumlah_peristiwa": 4,
@@ -237,13 +215,13 @@
     "sumber": {
      "judul": null,
      "url": "/regulasi",
-     "tanggal": "2026-11-08"
+     "tanggal": "2026-12-25"
     }
    },
-   "arah": "naik",
+   "arah": "tetap",
    "alasan": null,
    "banding": {
-    "sebelum": 3,
+    "sebelum": 4,
     "label_sebelum": "2026-T2",
     "sekarang": 5,
     "label_sekarang": "2026-T3"

@@ -48,7 +48,7 @@ export async function muatDasar() {
 function kepala() {
   khUbin("ubin", STATUS.map((s) => ({ ikon: IKON_ST[s], nilai: angka(S.ap.hitung[s]), label: t("mw.st." + s) })));
   const a = S.ap;
-  $("sumber").textContent = a.sumber ? t("mw.sumber", { tanggal: a.status_per ? tgl(a.status_per) : "-", sumber: a.sumber }) + (a.lainnya ? " " + t("mw.sumber_lain", { n: a.lainnya }) : "") : t("mw.sumber_kosong");
+  $("sumber").textContent = a.sumber ? t("mw.sumber", { tanggal: a.status_per ? tgl(a.status_per) : "-", sumber: a.sumber }) + " " + t("mw.ketua_catatan") : t("mw.sumber_kosong");
 }
 
 /* ---------- peta ---------- */
@@ -130,7 +130,7 @@ function kartu() {
     const th = tahunDari(b);
     const kaki = b.status === "belum" ? `${ik("tambah")}${esc(t("mw.daftar_tombol"))}` : `${esc(t("mw.lihat"))}${ik("panah-kanan")}`;
     return `<article class="mw-kartu mw-k-${b.status}"><header>${lambang(b.kode, 40)}<h3 title="${esc(b.nama)}">${esc(b.nama)}</h3>${pilStatus(b.status)}</header>
-      <ul class="mw-info"><li>${ik("orang")}<span>${b.ketua ? esc(b.ketua) : `<span class="mw-kos">${esc(t("mw.ketua_belum"))}</span>`}</span></li>${b.sekretariat ? `<li>${ik("lokasi")}<span>${esc(b.sekretariat)}</span></li>` : ""}${th ? `<li>${ik("tahun")}<span>${esc(t("mw.tahun", { tahun: th }))}</span></li>` : ""}</ul>
+      <ul class="mw-info">${b.ketua ? `<li>${ik("orang")}<span>${esc(b.ketua)}</span></li>` : ""}${b.sekretariat ? `<li>${ik("lokasi")}<span>${esc(b.sekretariat)}</span></li>` : ""}${th ? `<li>${ik("tahun")}<span>${esc(t("mw.tahun", { tahun: th }))}</span></li>` : ""}</ul>
       <a class="mw-kaki${b.status === "belum" ? " jm-tbl jm-tbl-utama" : ""}" href="/meti-wilayah/${esc(b.kode)}${b.status === "belum" ? "#ajukan" : ""}">${kaki}</a></article>`;
   }).join("") || `<p class="jm-bantu">${esc(t("mw.kosong"))}</p>`;
 }

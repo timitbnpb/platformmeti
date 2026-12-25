@@ -20,9 +20,13 @@ export function bentukAngka(teks, f) {
   return hasil;
 }
 
+/* Tahun, tanggal, pecahan di bawah satu, dan angka di dalam kalimat tidak dianimasikan: selama 0,8 detik pembaca akan melihat fakta yang salah. */
+export const bolehHitung = (teks) => /^[1-9][\d.,]*$/.test(teks) && !/^(19|20)\d\d$/.test(teks) && !/^\d$/.test(teks);
+const DIAM = "h1,h2,h3,h4,time,.jm-hl,[data-tanpa-gerak]";
+
 function hitung(el) {
   const simpul = el.firstChild, akhir = el.textContent.trim();
-  if (!simpul || simpul.nodeType !== 3 || el.childNodes.length !== 1 || !/^\d[\d.,]*$/.test(akhir) || akhir === "0") return;
+  if (!simpul || simpul.nodeType !== 3 || el.childNodes.length !== 1 || !bolehHitung(akhir) || el.closest(DIAM)) return;
   const mulai = performance.now();
   let terakhir = simpul.data = bentukAngka(akhir, 0);
   const langkah = (kini) => {

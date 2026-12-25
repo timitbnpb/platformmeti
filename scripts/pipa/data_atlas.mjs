@@ -11,7 +11,7 @@ export function bangun(wilayah, tanggal) {
     gti_optimal_kwh_per_m2_tahun: a.gti_optimal_kwh_per_m2_tahun, sudut_optimal_derajat: a.sudut_optimal_derajat, suhu_udara_c: a.suhu_udara_c, sumber_id: 'global-solar-atlas', tahun: 2026, url: a.url, tingkat_bukti: 'via-pihak-ketiga' }; });
   return {
     meta: { diperbarui: tanggal, jumlah: baris.length, lisensi: 'CC BY 4.0', atribusi: 'Global Solar Atlas 2.0, Solargis untuk World Bank Group/ESMAP', ukuran: 'satu titik per provinsi (ibu kota), BUKAN rata-rata provinsi; pakai sebagai indikasi relatif',
-      celah: ['Global Wind Atlas: tidak ada API terdokumentasi atau ringkasan per wilayah tanpa unduhan raster (ratusan MB); tebakan endpoint /api/gwa/custom/windSpeed dijawab HTTP 400 pada 7 Nov 2026. Potensi angin per provinsi kosong; kolom angin tidak diisi.', 'Rata-rata luas provinsi memerlukan pengolahan raster GeoTIFF di luar lingkup panen ini.'] },
+      celah: ['Global Wind Atlas: tidak ada API terdokumentasi atau ringkasan per wilayah tanpa unduhan raster (ratusan MB);  Potensi angin per provinsi kosong; kolom angin tidak diisi.', 'Rata-rata luas provinsi memerlukan pengolahan raster GeoTIFF yang belum dilakukan.'] },
     sumber: [{ id: 'global-solar-atlas', judul: 'Global Solar Atlas 2.0, data jangka panjang (api.globalsolaratlas.info/data/lta)', penerbit: 'World Bank Group / ESMAP, data Solargis', tahun: 2026, url: 'https://globalsolaratlas.info/' }],
     baris,
   };

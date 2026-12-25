@@ -25,13 +25,14 @@ function gambarBauran() {
   const a = angkaKunci("bauran_energi_primer"), g = angkaKunci("target_ken_2030"), el = $("bdBauran");
   if (!a) { el.hidden = true; return; }
   const lo = g?.nilai, hi = g?.nilai_maks ?? lo, maks = 30, X = (v) => (v / maks) * 600;
+  const p = a.pembanding?.[0]; // angka tengah tahun berjalan, bukan angka tahunan
   el.innerHTML = `<p class="bd-b-l">${esc(t("bd.bauran.l"))}</p>
     <p class="bd-b-n"><b>${esc(fmt(a.nilai))}%</b>${g ? `<span>${esc(t(hi > lo ? "bd.bauran.target" : "bd.bauran.target1", { a: fmt(lo), b: fmt(hi), tahun: g.tahun }))}</span>` : ""}</p>
     <svg class="bd-b-svg" viewBox="0 0 600 62" role="img" aria-label="${esc(t("bd.bauran.aria", { n: fmt(a.nilai), a: fmt(lo ?? 0), b: fmt(hi ?? 0) }))}">
       ${[0, 10, 20, 30].map((v) => `<path class="bd-b-sb" d="M${X(v)} 6V38"/>`).join("")}<path class="bd-b-sb" d="M0 38H600"/><rect class="bd-b-isi" x="0" y="13" width="${X(a.nilai).toFixed(1)}" height="20"><title>${esc(a.tahun)}: ${esc(fmt(a.nilai))}%</title></rect>
       ${g ? `<rect class="bd-b-tgt" x="${X(lo).toFixed(1)}" y="13" width="${Math.max(3, X(hi) - X(lo)).toFixed(1)}" height="20"><title>${esc(t("bd.bauran.t", { tahun: g.tahun }))}</title></rect><text x="${((X(lo) + X(hi)) / 2).toFixed(1)}" y="56" text-anchor="middle">${esc(t("bd.bauran.t", { tahun: g.tahun }))}</text>` : ""}
       <text x="${X(a.nilai).toFixed(1)}" y="56" text-anchor="end">${esc(a.tahun)}</text></svg>
-    ${sumber(a)}`;
+    ${sumber(a)}${p ? `<p class="bd-sbr bd-sbr-p">${esc(t("bd.banding", { nama: p.nama, n: fmt(p.nilai) + "%" }))}</p>` : ""}`;
 }
 /** Garis mini dari seri [{t, v}]; kosong bila kurang dari tiga titik. */
 function mini(seri) {
@@ -47,7 +48,7 @@ function gambarAngka() {
     if (!a) return "";
     const p = a.pembanding?.[0];
     return `<a class="bd-k" href="${ke}"><span class="bd-k-l">${ikon(ik, 18)}${esc(t("bd.k." + id))}</span><span class="bd-k-n"><b>${esc(fmt(a.nilai))}</b> ${esc(a.satuan === "%" ? "%" : ada("bd.u." + a.satuan) ? t("bd.u." + a.satuan) : a.satuan)}</span>
-      <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t(p.tahun && p.tahun !== a.tahun ? "bd.banding_th" : "bd.banding", { nama: p.nama, n: fmt(p.nilai) + (a.satuan === "%" ? "%" : ""), tahun: p.tahun }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${mini(a.seri)}</a>`;
+      <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t(p.tahun && p.tahun !== a.tahun ? "bd.banding_th" : "bd.banding", { nama: p.nama, n: fmt(p.nilai) + (a.satuan === "%" ? "%" : " " + a.satuan), tahun: p.tahun }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${a.lewat_jadwal ? `<span class="bd-sbr">${esc(t("bd.k.lewat", { n: angka(a.lewat_jadwal) }))}</span>` : ""}${mini(a.seri)}</a>`;
   }).join("");
 }
 function gambarPeta() {
@@ -55,7 +56,7 @@ function gambarPeta() {
   const batas = [50, 250, 750], kelas = (v) => (!Number.isFinite(v) ? 0 : 1 + batas.filter((b) => v >= b).length), teratas = prov.toSorted((a, b) => b.mw_terpasang - a.mw_terpasang).slice(0, 6);
   const isi = (x) => (Number.isFinite(x?.mw_terpasang) ? `${angka(x.mw_terpasang, { desimal: 0 })} MW` : t("bd.kosong"));
   el.innerHTML = exHtml({
-    ikon: "peta", topik: t("bd.peta.ey"), judulHtml: esc(t("bd.peta.j")), subHtml: esc(t("bd.peta.s", { tahun: Math.max(...B.provinsi.map((x) => x.tahun_terpasang || 0)) })),
+    ikon: "peta", topik: t("bd.peta.ey"), judulHtml: esc(t("bd.peta.j")), subHtml: esc(t("bd.peta.s", { tahun: Math.max(...B.provinsi.map((x) => x.tahun_terpasang || 0)) }) + (angkaKunci("kapasitas_terbarukan") ? " " + t("bd.peta.beda", { jumlah: angka(prov.reduce((n, x) => n + x.mw_terpasang, 0), { desimal: 0 }), nasional: angka(angkaKunci("kapasitas_terbarukan").nilai) }) : "")),
     isiHtml: `<svg class="bd-peta" viewBox="0 0 ${P.w} ${P.h}" role="group" aria-label="${esc(t("bd.peta.j"))}">${P.jalur.map(([k, d]) => { const x = per.get(k); return `<a href="/wilayah/${esc(k)}" aria-label="${esc(x?.nama ?? k)}: ${esc(isi(x))}"><path class="k${kelas(x?.mw_terpasang)}" d="${esc(d)}"><title>${esc(x?.nama ?? k)}: ${esc(isi(x))}</title></path></a>`; }).join("")}</svg>
       <ul class="bd-leg">${[1, 2, 3, 4, 0].map((k) => `<li><svg class="bd-peta" viewBox="0 0 14 14" aria-hidden="true"><path class="k${k}" d="M0 0h14v14H0z"/></svg>${esc(k === 0 ? t("bd.kosong") : k === 1 ? t("bd.leg.bawah", { n: angka(batas[0]) }) : k === 4 ? t("bd.leg.atas", { n: angka(batas[2]) }) : t("bd.leg.antara", { a: angka(batas[k - 2]), b: angka(batas[k - 1]) }))}</li>`).join("")}</ul>
       <ol class="bd-puncak">${teratas.map((x) => `<li><a href="/wilayah/${esc(x.kode)}"><span>${esc(x.nama)}</span><b>${esc(isi(x))}</b></a></li>`).join("")}</ol>`,

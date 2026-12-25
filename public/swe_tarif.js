@@ -3,7 +3,7 @@ import { B, t, ex, num, esc, ikon, tx, buktiS, kakiSumber, tabel, batangSvg, tip
 
 const CF = () => B.sw.tarif.contoh.faktor_kapasitas / 100;
 const hip = () => bukti("hipotesis", { sumber: "METI", cara: t("swe.hip.cara") });
-const estB = (cara) => bukti("est", { sumber: "psel.json, sampah_energi.json", cara });
+const estB = (cara) => bukti("est", { sumber: "METI", cara });
 /** Satu baris per tarif Perpres. */
 function tarifBaris() {
   return (B.psel?.regulasi || []).flatMap((r) => (r.tarif || []).map((x) => ({ reg: r, ...x })));
@@ -46,7 +46,7 @@ function invest() {
 }
 function tabInvest() {
   const el = document.getElementById("swe-t-inv"); if (!el) return;
-  tabel(el, { satuan: "swe.u.proyek_k", per: 6, urutAwal: 2, menurun: true, kolom: [
+  tabel(el, { satuan: "swe.u.proyek_psel", per: 6, urutAwal: 2, menurun: true, kolom: [
     { label: t("swe.c.proyek_kota"), v: (x) => x.r.kota, f: (x) => `<span class="rg3-idk"><b>${esc(x.r.kota)}</b><small>${esc(x.r.provinsi)}</small></span>` },
     { label: t("swe.u.ton_hari"), num: true, v: (x) => pertama(x.r.kapasitas_ton_hari), f: (x) => esc(num(pertama(x.r.kapasitas_ton_hari), 0)) },
     { label: t("swe.t.c.nilai"), num: true, v: (x) => x.rp ?? x.usd ?? 0, f: (x) => (x.rp ? `${esc(num(x.rp / 1e12, 2))} <small>${esc(t("swe.u.triliun"))}</small>` : `${esc(num(x.usd / 1e6, 0))} <small>${esc(t("swe.u.juta_usd"))}</small>`) },

@@ -2,11 +2,12 @@
 // power=line bertegangan >= 150 kV dan power=substation >= 150 kV di Indonesia. Sopan: satu kueri per pulau, berurutan, jeda antar kueri,
 // UA bernama. Lisensi ODbL 1.0: atribusi "© OpenStreetMap contributors" wajib tampil di peta dan sumber.
 // Pakai: node scripts/panen/osm_jaringan.mjs [--cache=<dir>]   (cache = simpan jawaban mentah per pulau agar bisa dilanjutkan)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const ENDPOINT = 'https://overpass-api.de/api/interpreter';
 export const JEDA_MS = 25000;
 export const BATAS_BYTE = 3 * 1024 * 1024;

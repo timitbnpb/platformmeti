@@ -37,8 +37,8 @@
  "meta": {
   "catatan": "provinsi sengaja kosong dan emisi nasional per subsektor kosong: tidak ada sumber emisi yang terbuka dan terjangkau. mitigasi BUKAN emisi dan tidak boleh ditampilkan sebagai emisi.",
   "celah": [
-   "SIGN SMART KLHK (signsmart.menlhk.go.id): host tidak ter-resolve dari lingkungan panen pada 2026-11-07; coba ulang dari jaringan lain.",
-   "Climate Watch (WRI): /api/ dilarang robots.txt, tidak dipanggil.",
+   "SIGN SMART KLHK (signsmart.menlhk.go.id): situsnya tidak dapat diakses pada 7 Nov 2026.",
+   "Climate Watch (WRI) tidak mengizinkan pengambilan otomatis, sehingga datanya belum dipakai.",
    "Emisi sektor energi per provinsi dan per subsektor nasional: tidak ada; perlu SIGN SMART atau Laporan Inventarisasi GRK/BUR (KLHK) yang diunduh manual."
   ]
  }

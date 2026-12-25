@@ -122,10 +122,10 @@ function pilihHtml() {
 const sumberBd = (id) => (S.D.prov?.banding?.sumber || []).find((x) => x.id === id);
 const namaSumber = (s) => (adaKunci("bd2.sb." + s.id) ? t("bd2.sb." + s.id) : s.judul);
 const tautSumberHtml = (s) => (!s ? "" : /^https:\/\//.test(s.url || "") ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.judul)}">${esc(namaSumber(s))}</a>` : `<span>${esc(namaSumber(s))}</span>`);
-const labelKetHtml = (mt, tahun) => (mt.est ? buktiHtml("est", { cara: t("bd2.est.cara") }) : mt.indikasi ? `<span class="jm-pil jm-pil-warn" title="${esc(t("bd2.indikasi.tip", { tahun }))}">${esc(t("bd2.indikasi"))}</span>` : "");
+const labelKetHtml = (mt, tahun) => (mt.hip ? buktiHtml("hipotesis", { cara: t("bd2.hip.rued") }) : mt.est ? buktiHtml("est", { cara: t("bd2.est.cara") }) : mt.indikasi ? `<span class="jm-pil jm-pil-warn" title="${esc(t("bd2.indikasi.tip", { tahun }))}">${esc(t("bd2.indikasi"))}</span>` : "");
 function ketHtml(mt, ent) {
   const k = ent.map((e) => e.ket?.[mt.k]).find((x) => x && (x.sumber_id || x.tahun));
-  if (!k) return "";
+  if (!k) return mt.hip ? `<span class="bd-ket">${labelKetHtml(mt)}</span>` : "";
   return `<span class="bd-ket">${tautSumberHtml(sumberBd(k.sumber_id))}${k.tahun ? `<span>${esc(t("bd2.data_tahun", { tahun: k.tahun }))}</span>` : ""}${labelKetHtml(mt, k.tahun)}</span>`;
 }
 function tabelHtml(ent) {
@@ -143,7 +143,7 @@ function tabelHtml(ent) {
   const kosong = `<span class="bd-kosong" title="${esc(t("bd2.kosong"))}" tabindex="0">-</span>`;
   const teksSel = (k, v) => (v == null ? kosong : `<span>${esc(k === "teknologi" ? t("pj.tek." + v) : k === "status" ? t("pj.st." + v) : k === "bukti" ? t(v === "kajian" ? "met.bk.kajian" : "pj.bukti." + v) : v)}</span>`);
   const barisTeks = S.mode === "pro" ? TEKS_PRO.map((k) => `<tr><th scope="row" class="bd-th-m"><span class="bd-mt"><span>${esc(t("bd2.tp." + k))}</span></span></th>${ent.map((e) => `<td data-label="${esc(e.nama)}" class="bd-n"><span class="bd-v">${teksSel(k, e.teks[k])}</span></td>`).join("")}</tr>`).join("") : "";
-  const sumber = sumberHtml(esc(t("bd2.sumber_" + S.mode) + (S.mode === "org" ? " " + t(S.komponen ? "bd2.sumber_tkdn_k" : "bd2.sumber_tkdn", { k: S.komponen ? t("rt2.kat." + S.komponen) : "" }) : "")) + ` <a href="/metode#banding">${esc(t("bd2.cara"))}</a>`);
+  const sumber = sumberHtml(esc(t("bd2.sumber_" + S.mode) + (S.mode === "org" ? " " + t(S.komponen ? "bd2.sumber_tkdn_k" : "bd2.sumber_tkdn", { k: S.komponen ? t("rt2.kat." + S.komponen) : "" }) : "")) + ` <a href="/metode">${esc(t("bd2.cara"))}</a>`);
   return exHtml({ id: "bd-angka", ikon: "tabel", topik: t("bd2.ey.angka"), judulHtml: judulAngka(ent), subHtml: esc(t("bd2.sub.angka")), aksiHtml: aksiHtml({ csv: true, png: true, pdf: true, bagi: false }) + sumber,
     isiHtml: `<div class="jm-gulir"><table class="jm-tabel bd-t"><thead><tr>${kep}</tr></thead><tbody>${barisTeks}${baris}</tbody></table></div>` });
 }

@@ -1,14 +1,14 @@
 {
  "jenis": "tahunan",
  "periode": "2022",
- "dibekukan": "2026-11-08",
+ "dibekukan": "2026-11-07",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
  "ubin": {
   "mw_baru": 197.1,
   "proyek_cod": 10,
-  "regulasi": 18,
+  "regulasi": 19,
   "berita": 0
  },
  "alasan": {},
@@ -19,8 +19,8 @@
    0
   ],
   "regulasi": [
-   18,
-   15
+   19,
+   20
   ],
   "tender": [
    0,
@@ -28,7 +28,7 @@
   ],
   "mw_baru": [
    197.1,
-   555.2
+   421.4
   ]
  },
  "kapasitas_baru": [
@@ -64,6 +64,12 @@
    "jenis": "perda"
   },
   {
+   "id": "permen-kemenkeu-159-pmk-02-2022-2022",
+   "judul": "PMK No. 159/PMK.02/2022 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 159/PMK.02/2021 tentang Tata Cara Penyediaan, Pencairan, dan Pertanggungjawaban Dana Kompensasi atas Kekurangan Penerimaan Badan Usaha Akibat Kebijakan Penetapan Harga Jual Eceran Bahan Bakar Minyak dan Tarif Tenaga Listrik",
+   "tanggal": "2022-11-07",
+   "jenis": "permen"
+  },
+  {
    "id": "pp-42-2022",
    "judul": "Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Tenaga Nuklir",
    "tanggal": "2022-11-01",
@@ -80,12 +86,6 @@
    "judul": "Penggunaan Kendaraan Bermotor Listrik Berbasis Baterai (Battery Electric Vehicle) Sebagai Kendaraan Dinas Operasional dan/atau Kendaraan Perorangan Dinas Instansi Pemerintah Pusat dan Pemerintahan Daerah",
    "tanggal": "2022-09-13",
    "jenis": "inpres"
-  },
-  {
-   "id": "perpres-112-2022",
-   "judul": "Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik",
-   "tanggal": "2022-09-13",
-   "jenis": "perpres"
   }
  ],
  "berita": [],
@@ -94,32 +94,32 @@
   "pengembang": {
    "jumlah_pengembang": 58,
    "atas": 10,
-   "porsi_atas_persen": 78.5,
-   "mw_bernama": 31009,
+   "porsi_atas_persen": 79.6,
+   "mw_bernama": 30590,
    "mw_semua": null,
    "proyek_bernama": 138,
-   "proyek_ber_mw": 439,
+   "proyek_ber_mw": 440,
    "baris": [
     {
      "peringkat": 1,
      "nama": "PT Kayan Hydro Energy",
      "mw": 10375,
      "proyek": 6,
-     "porsi_persen": 33.5
+     "porsi_persen": 33.9
     },
     {
      "peringkat": 2,
      "nama": "PT PLN (Persero)",
      "mw": 5200,
      "proyek": 42,
-     "porsi_persen": 16.8
+     "porsi_persen": 17
     },
     {
      "peringkat": 3,
      "nama": "Sunseap Group Pte Ltd",
      "mw": 2200,
      "proyek": 1,
-     "porsi_persen": 7.1
+     "porsi_persen": 7.2
     },
     {
      "peringkat": 4,
@@ -140,14 +140,14 @@
      "nama": "PT PLN Indonesia Power",
      "mw": 998,
      "proyek": 10,
-     "porsi_persen": 3.2
+     "porsi_persen": 3.3
     },
     {
      "peringkat": 7,
      "nama": "PT PLN Nusantara Power PT",
-     "mw": 962,
+     "mw": 964,
      "proyek": 7,
-     "porsi_persen": 3.1
+     "porsi_persen": 3.2
     },
     {
      "peringkat": 8,
@@ -168,14 +168,14 @@
      "nama": "PT. Inalum",
      "mw": 603,
      "proyek": 2,
-     "porsi_persen": 1.9
+     "porsi_persen": 2
     },
     {
      "peringkat": 11,
      "nama": "INCO",
-     "mw": 467,
+     "mw": 437,
      "proyek": 3,
-     "porsi_persen": 1.5
+     "porsi_persen": 1.4
     },
     {
      "peringkat": 12,
@@ -314,66 +314,12 @@
    "proyek": [
     {
      "id": "pj_0362",
-     "nama": "Batam floating solar",
+     "nama": "PLTS Terapung Batam",
      "status": "ditunda",
      "mw": 2200,
      "tanggal": "2026-11-07",
      "dilaporkan_media": true,
      "sumber_url": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Indonesia"
-    },
-    {
-     "id": "wb_P040524",
-     "nama": "Java Power Distribution Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P040524"
-    },
-    {
-     "id": "wb_P121003",
-     "nama": "ID - Chiller Energy Efficiency Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P121003"
-    },
-    {
-     "id": "wb_P128568",
-     "nama": "ID-Renewable Energy for Electrification Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P128568"
-    },
-    {
-     "id": "wb_P036044",
-     "nama": "Eastern Indonesia Renewable Energy Development Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P036044"
-    },
-    {
-     "id": "wb_P171353",
-     "nama": "Indonesia Energy Transition Development Policy Loan",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171353"
-    },
-    {
-     "id": "wb_P093047",
-     "nama": "Electricity Access for Rural Transformation",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P093047"
     }
    ],
    "catatan": "Jumlah per tahun = judul berita bernada batal, mundur, atau tunda; bukan jumlah proyek."
@@ -384,14 +330,6 @@
    "dengan_ppa": 0,
    "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
    "baris": [
-    {
-     "id": "wb_P501217",
-     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
-     "nilai": 90000000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
     {
      "id": "wb_P115199",
      "nama": "Public Expenditure Support Facility (DPL-DDO)",
@@ -434,10 +372,18 @@
     },
     {
      "id": "wb_P172256",
-     "nama": "Development of Pumped Storage Hydropower in Java Bali System Project",
+     "nama": "PLTA Development of Pumped Storage Hydropower in Java Bali System Project",
      "nilai": 610000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P501217",
+     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
+     "nilai": 600000000,
+     "satuan": "USD",
+     "jenis": "perkiraan",
      "mw": null
     },
     {
@@ -482,7 +428,7 @@
     },
     {
      "id": "wb_P003979",
-     "nama": "Rural Electrification Project (02)",
+     "nama": "Rural Electrification Project (02) (P003979)",
      "nilai": 398000000,
      "satuan": "USD",
      "jenis": "dilaporkan",

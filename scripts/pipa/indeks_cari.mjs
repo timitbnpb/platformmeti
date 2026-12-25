@@ -56,7 +56,7 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
   for (const p of baris(data("orang"))) if (p.kelompok?.kode === "tokoh-publik" && orgIds.has(p.organisasi_id))
     tambah("orang", b(namaGelar(p.nama, p.gelar), p.jabatan_terkini, "/o/" + p.organisasi_id, [p.jabatan_terkini, p.organisasi_terkini]));
 
-  for (const p of baris(data("proyek"))) tambah("proyek", b(p.nama, p.lokasi?.provinsi, "/p/" + p.id, [p.teknologi, ...Object.values(p.pihak || {}).flat().map((x) => x?.nilai)], { t: p.teknologi, st: p.status?.[0]?.nilai, b: p.tingkat_bukti }));
+  for (const p of baris(data("proyek"))) tambah("proyek", b(p.nama, p.lokasi?.provinsi, "/p/" + p.id, [p.teknologi, p.nama_sumber, ...Object.values(p.pihak || {}).flat().map((x) => x?.nilai)], { t: p.teknologi, st: p.status?.[0]?.nilai, b: p.tingkat_bukti }));
 
   for (const r of baris(data("regulasi"))) tambah("reg", b(r.judul, [String(r.jenis || "").toUpperCase(), r.nomor && r.tahun ? `${r.nomor}/${r.tahun}` : r.tahun].filter(Boolean).join(" "),
     "/regulasi?id=" + encodeURIComponent(r.id), [r.jenis, r.nomor, r.tahun, r.nomor && r.tahun ? `${r.nomor} ${r.tahun}` : "", r.instansi_penerbit], { b: "resmi" }));
@@ -101,6 +101,7 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
   // Produk METI (dokumen dan keluaran kerja METI yang sudah publik): tiap butir menunjuk bagian jenisnya di /produk-meti
   for (const r of baris(data("produk_meti"))) tambah("produk", b(r.judul.id, [r.jenis, r.tanggal].filter(Boolean).join(", "), "/produk-meti#pm-" + r.jenis, [r.judul.en, r.ringkas.id, ...r.terkait.map((x) => x.id)], { b: "resmi" }));
 
+  for (const k of data("pustaka_laporan")?.dokumen || []) tambah("pustaka", b(k.judul, [k.penerbit, k.tanggal].filter(Boolean).join(", "), "/pustaka?id=" + encodeURIComponent(k.id), [k.jenis, ...(k.kepakaran || [])]));
   for (const k of baris(data("pustaka"))) tambah("pustaka", b(k.judul, [k.penerbit, k.tanggal].filter(Boolean).join(", "), "/pustaka?id=" + encodeURIComponent(k.id), [k.jenis, ...(k.kepakaran || [])]));
 
   for (const w of baris(data("wilayah"))) tambah("wilayah", b(w.nama, w.identitas?.ibu_kota, "/wilayah/" + w.kode, ["provinsi", w.identitas?.ibu_kota], { p: w.kode }));

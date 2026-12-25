@@ -1,12 +1,15 @@
-/* /hidro: hidro ujung ke ujung. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (hdr_<nama>.js).
+/* /hidro: hidro. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (hdr_<nama>.js).
    Data baru: hidro.json (rujukan id + butir bersumber); data lama dirujuk saat runtime (hdr_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, proyekHidro, jumlahMw } from "/hdr_umum.js";
 
 const TAB = [
-  { k: "potensi", ikon: "peta" }, { k: "pembangkit", ikon: "petir" }, { k: "pumped", ikon: "baterai" }, { k: "bendungan", ikon: "air-energi" }, { k: "ruptl", ikon: "palu" },
-  { k: "biaya", ikon: "kalkulator" }, { k: "pemasok", ikon: "pabrik" }, { k: "pendanaan", ikon: "kartu" }, { k: "isu", ikon: "peringatan" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "potensi", ikon: "peta", g: "sumber" }, { k: "bendungan", ikon: "air-energi", g: "sumber" },
+  { k: "pembangkit", ikon: "petir", g: "proyek" }, { k: "pumped", ikon: "baterai", g: "proyek" },
+  { k: "pemasok", ikon: "pabrik", g: "rantai" },
+  { k: "ruptl", ikon: "palu", g: "aturan" }, { k: "biaya", ikon: "kalkulator", g: "aturan" }, { k: "pendanaan", ikon: "kartu", g: "aturan" },
+  { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=" + ({ ringkasan: "hidro", dasar: "hidro" })[d.k] : "/hdr_" + d.k + ".js" }));
 function kepala() {
   const S = B.hd?.sumber_daya, p = S?.potensi_mw?.[0], terp = S?.terpasang_mw?.[0], P = proyekHidro(), nPs = B.hd?.rujukan?.ps_ids?.length || 0;

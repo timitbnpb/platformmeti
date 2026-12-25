@@ -113,7 +113,7 @@ export function ringkasStatus(daftar, id) {
   for (const p of daftar) { const k = String(p.status || "-").toLowerCase(), a = m.get(k) || { n: 0, mw: 0 }; a.n++; a.mw += +p.mw || 0; m.set(k, a); }
   const a = [...m].sort((x, y) => y[1].mw - x[1].mw);
   const maks = Math.max(1, ...a.map((x) => x[1].mw));
-  const rows = a.map(([k, v], i) => ({ id: k, label: k, labelHtml: pilStatusProyek(k), bagian: [{ nilai: v.mw, kelas: "jm-an-c" + (1 + i % 4) }], teks: `${num(v.mw)} MW (${num(v.n)} ${u("kartu.angka.proyek")})` }));
+  const rows = a.map(([k, v], i) => ({ id: k, label: k, labelHtml: pilStatusProyek(k), bagian: [{ nilai: v.mw, kelas: "jm-an-c" + (1 + i % 4) }], teks: v.mw ? `${num(v.mw)} MW (${num(v.n)} ${u("kartu.angka.proyek")})` : `${num(v.n)} ${u("kartu.angka.proyek")}` }));
   return `<div class="jm-tp-status"><h3 class="jm-tp-h3">${esc(t("tp.mw_status"))}</h3>${batangHtml(rows, { maks, label: t("tp.mw_status"), satuan: "MW" })}</div>`;
 }
 

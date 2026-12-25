@@ -39,8 +39,8 @@ test('angka kunci sesuai sumber dan hitungan tangan', () => {
   assert.equal(S('plts-atap-industri').contoh_total_rp_miliar.rendah, 9); // 1 MW x Rp9 juta/kW = Rp9 miliar
   assert.equal(S('plts-atap-industri').contoh_total_rp_miliar.tinggi, 13);
   assert.equal(S('plts-program-100gwp').capex_rp_juta_kw.tengah, 11.4); // Rp1.140 T / 100 GWp
-  assert.equal(S('plts-terapung-cirata').hitung.usd_per_kw, 672); // 129 juta / 192 MWp
-  assert.equal(S('plts-terapung-cirata').hitung.rp_miliar, 2064);
+  assert.equal(S('plts-terapung-cirata').hitung.usd_per_kw, 755); // 145 juta / 192 MWp
+  assert.equal(S('plts-terapung-cirata').hitung.rp_miliar, 2672);
   assert.equal(S('pltb-sidrap-1').hitung.usd_per_kw, 2000);
   assert.equal(S('plts-bess-hibrid-sulteng').hitung.rp_juta_per_kw, 55); // Rp3,3 T / 60 MWp
   assert.equal(KURS, B.kurs_rp_usd.nilai);

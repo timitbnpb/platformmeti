@@ -243,3 +243,24 @@ nav.tabs.buka{position:absolute;inset:var(--top) 0 auto;display:grid;gap:2px;max
 @media (max-width:479px){.jm-sisi{gap:2px}header.top:has(#lonceng) #baruTbl{display:none}}
 /* HP 320: kepala meluber 32 px (diukur 25 Des 2026), logo mengalah */
 @media (max-width:359px){header.top:has(#lonceng) .jm-merek{display:none}}
+
+/* empat saringan atau lebih: kotak cari satu baris penuh supaya teks pilihan tidak terpotong */
+.jm-saring.jm-saring-lebar{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.jm-saring-lebar>.jm-cari{grid-column:1/-1}
+/* chip saklar (pembanding negara) dan pil saringan tabel */
+.jm-asb-chip{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);padding:0 14px;border:1px solid var(--line-ctl);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.jm-asb-chip[aria-pressed="true"]{border-color:var(--accent);background:var(--soft-hijau);color:var(--head)}
+.jm-asb-chip:disabled{cursor:default}
+.jm-asb-chip:disabled[aria-pressed="false"]{opacity:.5}
+.jm-asb-chip:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.jm-tk-pil{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-height:32px;padding:2px 10px;border:1px solid var(--line-cell);border-radius:var(--r-pil);background:var(--soft-hijau);color:var(--ink);font-size:var(--t-kecil);cursor:pointer}
+.jm-tk-pil>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jm-tk-chip{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+
+/* petak tautan: seluruh petak adalah satu tautan (galeri cerita, daftar alat) */
+.jm-petak{display:grid;gap:8px;align-content:start;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow);color:var(--ink);text-decoration:none}
+.jm-petak:hover{border-color:var(--accent)}
+.jm-petak:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+@media (max-width:767px){
+  .jm-tk-pil,.jm-tk-c-b,.jm-tk-cek{min-height:44px;min-width:44px}
+}

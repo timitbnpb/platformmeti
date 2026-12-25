@@ -335,7 +335,7 @@ export async function bagianWilayah(kode, namaProv) {
 
   const kw = (kaw?.baris || []).filter((b) => String(b.provinsi || "").toLowerCase() === nm);
   out.push(bagian({ id: "kawasan", ik: "kawasan", topik: "td.ey.kawasan", j: "td.j.kawasan", n: kw.length, tglData: kaw?.meta?.diperbarui, lihat: ["/kawasan", "td.lihat.kawasan"],
-    isi: tbl([["td.c.kawasan"], ["td.c.jenis"], ["td.c.sektor"], ["td.c.status"]], kw.slice(0, 20).map((b) => `<tr>${td("td.c.kawasan", esc(b.nama))}${td("td.c.jenis", esc(String(b.jenis || "").toUpperCase()))}${td("td.c.sektor", esc(b.sektor || "-"))}${td("td.c.status", esc(slug(b.status)))}</tr>`)) }));
+    isi: tbl([["td.c.kawasan"], ["td.c.jenis"], ["td.c.sektor"], ["td.c.status"]], kw.slice(0, 20).map((b) => `<tr>${td("td.c.kawasan", esc(b.nama))}${td("td.c.jenis", esc(t(b.jenis === "kek" ? "kw2.jenis.kek" : "kw2.jenis.ki")))}${td("td.c.sektor", esc(b.sektor || "-"))}${td("td.c.status", esc(slug(b.status)))}</tr>`)) }));
 
   const si = (sis?.baris || []).filter((b) => (b.provinsi || []).some((x) => String(x.kode) === k));
   out.push(bagian({ id: "sistem", ik: "sistem-listrik", topik: "td.ey.sistem", j: "td.j.sistem", n: si.length, tglData: sis?.dibangun_pada, lihat: ["/sistem", "td.lihat.sistem"],

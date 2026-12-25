@@ -1,0 +1,2889 @@
+{
+ "laporan": [
+  {
+   "id": "pemerintah-id-heesi2025",
+   "judul": "Handbook of Energy & Economic Statistics of Indonesia 2025",
+   "penerbit": "Kementerian Energi dan Sumber Daya Mineral",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2026",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/handbook-of-energy-economic-statistics-of-indonesia",
+   "bahasa": "en",
+   "halaman": 172,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "bioenergi",
+    "panas-bumi",
+    "surya",
+    "hidro"
+   ],
+   "ringkas": {
+    "id": "Buku statistik energi resmi Indonesia dengan data sampai 2025: pasokan energi primer, konsumsi akhir, pembangkit, dan energi terbarukan. Ini rujukan utama untuk angka bauran dan kapasitas.",
+    "en": "Indonesia official energy statistics up to 2025, covering primary supply, final consumption, power plants and renewables. It is the reference source for energy mix and capacity figures.",
+    "zh": "印度尼西亚官方能源统计，数据截至2025年，涵盖一次能源供应、终端消费、发电装机和可再生能源，是能源结构与装机数据的主要依据。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "2.078,5",
+     "satuan": "juta SBM",
+     "label": {
+      "id": "Pasokan energi primer Indonesia 2025",
+      "en": "Indonesia primary energy supply, 2025",
+      "zh": "2025年印尼一次能源供应量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "15,7",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi baru dan terbarukan dalam bauran energi primer 2025",
+      "en": "New and renewable energy share of primary mix, 2025",
+      "zh": "2025年新能源和可再生能源占一次能源比重"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "107,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang pembangkit nasional 2025",
+      "en": "Total installed power capacity, 2025",
+      "zh": "2025年全国发电装机容量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "16,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit energi baru dan terbarukan 2025 (15,0% dari total)",
+      "en": "New and renewable power capacity, 2025 (15.0% of total)",
+      "zh": "2025年新能源和可再生能源装机（占15.0%）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "78,4",
+     "satuan": "TWh",
+     "label": {
+      "id": "Produksi listrik dari energi baru dan terbarukan 2025 (15,9% dari total)",
+      "en": "Electricity from new and renewable sources, 2025 (15.9% of total)",
+      "zh": "2025年新能源和可再生能源发电量（占15.9%）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "15,7",
+     "satuan": "juta kiloliter",
+     "label": {
+      "id": "Produksi biodiesel 2025",
+      "en": "Biodiesel production, 2025",
+      "zh": "2025年生物柴油产量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "40,2",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi campuran biodiesel terhadap penjualan solar campuran domestik 2025",
+      "en": "Biodiesel blending rate relative to domestic biogasoil sales, 2025",
+      "zh": "2025年生物柴油掺混率"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 16
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Batu bara masih menjadi tulang punggung pasokan energi primer pada 2025, sekitar empat dari setiap sepuluh satuan energi.",
+      "en": "Coal remained the backbone of primary supply in 2025, around four units in ten.",
+      "zh": "2025年煤炭仍是一次能源供应主体，约占四成。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Porsi energi terbarukan masih di bawah rentang sasaran 19 sampai 23 persen yang ditetapkan untuk 2030.",
+      "en": "The renewable share is still below the 19 to 23 percent range targeted for 2030.",
+      "zh": "可再生能源占比仍低于2030年19%至23%的目标区间。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Penjualan listrik naik dua digit pada 2025, dengan industri sebagai pemakai terbesar.",
+      "en": "Electricity sales grew by double digits in 2025, led by industry.",
+      "zh": "2025年售电量两位数增长，工业为最大用户。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-ebtke2024",
+   "judul": "Laporan Kinerja Direktorat Jenderal EBTKE Tahun 2024",
+   "penerbit": "Direktorat Jenderal EBTKE, Kementerian ESDM",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2024.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 268,
+   "wilayah": "indonesia",
+   "topik": [
+    "bioenergi",
+    "panas-bumi",
+    "surya",
+    "hidro",
+    "pembiayaan",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Pertanggungjawaban kinerja 2024 direktorat yang mengurus energi terbarukan dan konservasi energi. Memuat tambahan kapasitas per teknologi, investasi, biodiesel, dan penurunan emisi.",
+    "en": "The 2024 performance report of the directorate in charge of renewables and energy conservation, with capacity additions by technology, investment, biodiesel use and emission cuts.",
+    "zh": "印尼可再生能源与节能总局2024年绩效报告，列出各类技术新增装机、投资、生物柴油用量和减排量。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "14.877",
+     "satuan": "MW",
+     "label": {
+      "id": "Total kapasitas terpasang pembangkit energi terbarukan sampai 2024",
+      "en": "Total installed renewable power capacity through 2024",
+      "zh": "截至2024年可再生能源发电总装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 73
+    },
+    {
+     "nilai": "1.114,63",
+     "satuan": "MW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit energi terbarukan 2024",
+      "en": "Renewable capacity added in 2024",
+      "zh": "2024年可再生能源新增装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "1,767",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Realisasi investasi subsektor energi terbarukan dan konservasi energi 2024",
+      "en": "Investment in renewables and energy conservation, 2024",
+      "zh": "2024年可再生能源与节能领域实际投资"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "14,68",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran energi nasional 2024 (angka sementara)",
+      "en": "Renewable share of national energy mix, 2024 (provisional)",
+      "zh": "2024年可再生能源占全国能源结构比重（初步值）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "13,15",
+     "satuan": "juta kiloliter",
+     "label": {
+      "id": "Pemanfaatan biodiesel 2024",
+      "en": "Biodiesel use, 2024",
+      "zh": "2024年生物柴油利用量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "147,61",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Penurunan emisi gas rumah kaca sektor energi 2024",
+      "en": "Energy sector greenhouse gas emission reduction, 2024",
+      "zh": "2024年能源部门温室气体减排量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan kapasitas 2024 terbesar datang dari tenaga air, disusul surya dan bioenergi; panas bumi hanya bertambah sedikit dan bayu tidak bertambah.",
+      "en": "Most 2024 additions came from hydro, then solar and bioenergy; geothermal added little and wind nothing.",
+      "zh": "2024年新增装机以水电为主，其次是太阳能和生物质；地热很少，风电为零。"
+     },
+     "hlm": 73
+    },
+    {
+     "teks": {
+      "id": "Kendala investasi terutama ada pada pengadaan, pendanaan, dan proyek yang belum masuk rencana kerja tahunan PLN.",
+      "en": "Investment is held back mainly by procurement, financing and projects missing from PLN annual budgets.",
+      "zh": "投资受阻主要在采购、融资以及项目未列入PLN年度预算。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Pada 2024 terbit aturan baru untuk PLTS atap dan untuk tingkat komponen dalam negeri.",
+      "en": "New 2024 rules cover rooftop solar and local content.",
+      "zh": "2024年出台屋顶光伏和本地含量新规。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-esdm2024",
+   "judul": "Laporan Kinerja Kementerian ESDM Tahun 2024",
+   "penerbit": "Kementerian Energi dan Sumber Daya Mineral",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2024.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 382,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "data-statistik",
+    "panas-bumi",
+    "pembiayaan",
+    "jaringan",
+    "akses-listrik"
+   ],
+   "ringkas": {
+    "id": "Laporan kinerja seluruh sektor energi dan mineral pada tahun terakhir RPJMN 2020-2024. Menyajikan kapasitas energi terbarukan terhadap sasaran RUEN, investasi, emisi, dan cadangan panas bumi.",
+    "en": "Ministry wide performance report for 2024, the final year of the 2020-2024 plan, comparing renewable capacity with national energy plan targets and reporting investment, emissions and geothermal reserves.",
+    "zh": "能源与矿产资源部2024年绩效报告，对照国家能源总体规划目标列出可再生能源装机，并报告投资、排放和地热储量。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "32,31",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi sektor energi dan sumber daya mineral 2024",
+      "en": "Energy and mineral sector investment, 2024",
+      "zh": "2024年能源与矿产部门投资额"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 244
+    },
+    {
+     "nilai": "1,77",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi subsektor energi terbarukan dan konservasi 2024",
+      "en": "Renewables and conservation investment, 2024",
+      "zh": "2024年可再生能源与节能投资"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 256
+    },
+    {
+     "nilai": "32,94",
+     "satuan": "%",
+     "label": {
+      "id": "Capaian kapasitas pembangkit energi terbarukan terhadap sasaran RUEN 45.156 MW, 2024",
+      "en": "Renewable capacity as share of the 45,156 MW national plan target, 2024",
+      "zh": "2024年可再生能源装机相对45156兆瓦规划目标的比例"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 165
+    },
+    {
+     "nilai": "23.741,35",
+     "satuan": "MWe",
+     "label": {
+      "id": "Sumber daya panas bumi Indonesia per Desember 2024",
+      "en": "Geothermal resources, December 2024",
+      "zh": "截至2024年12月地热资源量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 165
+    },
+    {
+     "nilai": "2.638,8",
+     "satuan": "MWe",
+     "label": {
+      "id": "Kapasitas terpasang panas bumi sampai Desember 2024",
+      "en": "Installed geothermal capacity, December 2024",
+      "zh": "截至2024年12月地热装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 165
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kesenjangan terhadap sasaran RUEN melebar: capaian relatif turun dari lebih dari 100 persen pada 2020 menjadi sekitar tiga perempat pada 2024.",
+      "en": "The gap to the national plan widened: achievement against target fell from about 100 percent in 2020 to about three quarters in 2024.",
+      "zh": "与规划目标的差距扩大：达成率从2020年约100%降至2024年约四分之三。"
+     },
+     "hlm": 165
+    },
+    {
+     "teks": {
+      "id": "Investasi energi terbarukan cenderung mandek sejak 2021 sebelum naik pada 2024.",
+      "en": "Renewables investment largely stagnated from 2021 before rising in 2024.",
+      "zh": "可再生能源投资自2021年起基本停滞，2024年回升。"
+     },
+     "hlm": 256
+    },
+    {
+     "teks": {
+      "id": "Kementerian menyebut kebutuhan investasi transisi mencapai lebih dari seribu miliar dolar AS.",
+      "en": "The ministry puts transition investment needs at more than a trillion US dollars.",
+      "zh": "该部称能源转型投资需求超过1万亿美元。"
+     },
+     "hlm": 35
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-gatrik2024",
+   "judul": "Laporan Kinerja Direktorat Jenderal Ketenagalistrikan Tahun 2024",
+   "penerbit": "Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ketenagalistrikan-tahun-2024.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 315,
+   "wilayah": "indonesia",
+   "topik": [
+    "jaringan",
+    "akses-listrik",
+    "data-statistik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kinerja 2024 subsektor ketenagalistrikan: kapasitas pembangkit, rasio elektrifikasi, konsumsi per kapita, dan porsi energi terbarukan dalam produksi listrik.",
+    "en": "The 2024 performance report for the electricity subsector, covering capacity, electrification, per capita use and the renewable share of generation.",
+    "zh": "电力总局2024年绩效报告，涵盖装机、通电率、人均用电和可再生能源发电占比。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "100,69",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit terpasang nasional Desember 2024",
+      "en": "National installed capacity, December 2024",
+      "zh": "2024年12月全国装机容量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 189
+    },
+    {
+     "nilai": "14,792",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pembangkit energi baru dan terbarukan dalam kapasitas terpasang 2024",
+      "en": "New and renewable share of installed capacity, 2024",
+      "zh": "2024年新能源和可再生能源装机占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 189
+    },
+    {
+     "nilai": "13,17",
+     "satuan": "%",
+     "label": {
+      "id": "Bauran energi terbarukan pembangkitan di wilayah usaha PLN 2024, termasuk bahan bakar nabati (target 14,29%)",
+      "en": "Renewable share of generation in PLN area, 2024, including biofuel (target 14.29%)",
+      "zh": "2024年PLN区域发电可再生能源占比（含生物燃料，目标14.29%）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 40
+    },
+    {
+     "nilai": "1.411",
+     "satuan": "kWh per kapita",
+     "label": {
+      "id": "Konsumsi listrik per kapita nasional 2024",
+      "en": "Electricity consumption per capita, 2024",
+      "zh": "2024年人均用电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 137
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pembangkit fosil masih mendominasi kapasitas terpasang nasional dengan porsi sekitar 85 persen.",
+      "en": "Fossil plants still make up about 85 percent of installed capacity.",
+      "zh": "化石能源机组仍占装机约85%。"
+     },
+     "hlm": 189
+    },
+    {
+     "teks": {
+      "id": "Porsi energi terbarukan dalam pembangkitan PLN pada 2024 di bawah target APBN.",
+      "en": "PLN renewable generation share missed the 2024 state budget target.",
+      "zh": "2024年PLN可再生能源发电占比未达预算目标。"
+     },
+     "hlm": 40
+    },
+    {
+     "teks": {
+      "id": "Sekitar seperlima kapasitas dimiliki pemegang izin pembangkit untuk kepentingan sendiri.",
+      "en": "About a fifth of capacity belongs to own use (captive) licence holders.",
+      "zh": "约五分之一装机属于自备电厂许可持有者。"
+     },
+     "hlm": 189
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-esdm2025",
+   "judul": "Laporan Kinerja Kementerian ESDM Tahun 2025",
+   "penerbit": "Kementerian Energi dan Sumber Daya Mineral",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2026",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2025.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 368,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "data-statistik",
+    "kendaraan-listrik",
+    "karbon",
+    "akses-listrik"
+   ],
+   "ringkas": {
+    "id": "Laporan kinerja 2025, tahun pertama Renstra 2025-2029. Memuat indeks ketahanan energi, bauran energi terbarukan, penurunan emisi, elektrifikasi, dan kendaraan listrik.",
+    "en": "The 2025 performance report, first year of the 2025-2029 strategic plan, with the energy security index, renewable mix, emission cuts, electrification and electric vehicles.",
+    "zh": "能源与矿产资源部2025年绩效报告（2025-2029战略规划首年），包含能源安全指数、可再生能源占比、减排、通电率和电动车数据。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "15,84",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi baru dan terbarukan dalam bauran nasional sampai Oktober 2025",
+      "en": "New and renewable share of national mix through October 2025",
+      "zh": "截至2025年10月新能源和可再生能源占比"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "165,31",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Penurunan emisi gas rumah kaca sampai Oktober 2025",
+      "en": "Greenhouse gas reduction through October 2025",
+      "zh": "截至2025年10月温室气体减排量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "99,83",
+     "satuan": "%",
+     "label": {
+      "id": "Rasio elektrifikasi sampai Desember 2025",
+      "en": "Electrification ratio, December 2025",
+      "zh": "2025年12月通电率"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "160,3",
+     "satuan": "ribu unit",
+     "label": {
+      "id": "Jumlah mobil penumpang listrik 2025",
+      "en": "Electric passenger cars, 2025",
+      "zh": "2025年电动乘用车保有量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "371,9",
+     "satuan": "ribu unit",
+     "label": {
+      "id": "Jumlah motor listrik 2025",
+      "en": "Electric motorcycles, 2025",
+      "zh": "2025年电动摩托车保有量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 76
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Jumlah mobil listrik lebih dari dua kali lipat dibanding 2024.",
+      "en": "The electric car fleet more than doubled from 2024.",
+      "zh": "电动汽车数量较2024年增加一倍以上。"
+     },
+     "hlm": 76
+    },
+    {
+     "teks": {
+      "id": "Ketergantungan impor masih tinggi, terutama untuk minyak, BBM, dan LPG.",
+      "en": "Import dependence remains high, especially for crude, fuels and LPG.",
+      "zh": "进口依赖仍高，尤其是原油、成品油和液化石油气。"
+     },
+     "hlm": 76
+    },
+    {
+     "teks": {
+      "id": "Indeks ketahanan energi 2025 memakai rumus baru sehingga tidak bisa dibandingkan dengan tahun sebelumnya.",
+      "en": "The 2025 energy security index uses a new formula and cannot be compared with earlier years.",
+      "zh": "2025年能源安全指数采用新公式，不可与往年比较。"
+     },
+     "hlm": 76
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-pln-statistik2025",
+   "judul": "Statistik PLN 2025",
+   "penerbit": "PT PLN (Persero)",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2026",
+   "url_pdf": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik-2025-2907.pdf",
+   "url_hal": "https://www.pln.co.id/statistical-reports-en",
+   "bahasa": "id",
+   "halaman": 110,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "jaringan",
+    "panas-bumi",
+    "hidro",
+    "surya",
+    "akses-listrik"
+   ],
+   "ringkas": {
+    "id": "Statistik tahunan PLN tentang pembangkit, produksi, jaringan, penjualan, dan pelanggan sampai akhir 2025. Berguna untuk melihat betapa kecil porsi surya dan bayu milik PLN.",
+    "en": "PLN annual statistics on generation, output, grid, sales and customers to the end of 2025. It shows how small solar and wind are in PLN own fleet.",
+    "zh": "PLN年度统计，涵盖截至2025年底的发电、电量、电网、售电和用户数据，显示PLN自有机组中太阳能和风电占比极小。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "80.189,32",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang nasional PLN termasuk sewa dan IPP, 2025",
+      "en": "Installed capacity including leased and IPP plants, 2025",
+      "zh": "2025年含租赁和独立发电商的装机容量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "47.464,24",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang pembangkit milik grup PLN, 2025",
+      "en": "PLN Group own installed capacity, 2025",
+      "zh": "2025年PLN集团自有装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "317.691,86",
+     "satuan": "GWh",
+     "label": {
+      "id": "Energi listrik terjual PLN 2025",
+      "en": "PLN electricity sales, 2025",
+      "zh": "2025年PLN售电量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "96.174.234",
+     "satuan": "pelanggan",
+     "label": {
+      "id": "Jumlah pelanggan PLN akhir 2025",
+      "en": "PLN customers, end 2025",
+      "zh": "2025年底PLN用户数"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "8,19",
+     "satuan": "%",
+     "label": {
+      "id": "Susut energi PLN 2025",
+      "en": "PLN network energy losses, 2025",
+      "zh": "2025年PLN电网损耗率"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dari pembangkit milik PLN, surya, bayu, dan biomassa gabungan hanya sekitar 0,05 persen kapasitas.",
+      "en": "In PLN own fleet, solar, wind and biomass together are only about 0.05 percent of capacity.",
+      "zh": "PLN自有机组中，太阳能、风电和生物质合计仅约占装机0.05%。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Hampir separuh produksi total PLN dibeli dari produsen listrik swasta.",
+      "en": "Nearly half of PLN total output is bought from independent producers.",
+      "zh": "PLN总电量近一半购自独立发电商。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Rumah tangga adalah kelompok pelanggan pemakai listrik terbesar.",
+      "en": "Households are the largest consuming customer group.",
+      "zh": "居民是最大的用电群体。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-pln-ar2025",
+   "judul": "Laporan Tahunan PT PLN (Persero) 2025 (Annual Report 2025)",
+   "penerbit": "PT PLN (Persero)",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2026",
+   "url_pdf": "https://www.pln.co.id/webapi/media/file/webkorp/asset/AR_PLN_2025.pdf",
+   "url_hal": "https://www.pln.co.id/laporan-tahunan-id",
+   "bahasa": "id",
+   "halaman": 879,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "hidro",
+    "panas-bumi",
+    "surya",
+    "jaringan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan PLN 2025 dengan kapasitas dan produksi listrik terbarukan per jenis, bauran, penjualan sertifikat energi terbarukan, dan tindak lanjut RUPTL 2025-2034.",
+    "en": "PLN 2025 annual report with renewable capacity and output by source, the generation mix, renewable energy certificate sales and follow up on the 2025-2034 supply plan.",
+    "zh": "PLN 2025年年报，列出各类可再生能源装机与发电量、发电结构、绿证销售及2025-2034年供电规划进展。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "9.386",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas pembangkit energi baru dan terbarukan PLN 2025",
+      "en": "New and renewable capacity reported by PLN, 2025",
+      "zh": "2025年PLN新能源和可再生能源装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 216
+    },
+    {
+     "nilai": "49.785",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik dari pembangkit energi baru dan terbarukan 2025",
+      "en": "Electricity from new and renewable plants, 2025",
+      "zh": "2025年新能源和可再生能源发电量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 218
+    },
+    {
+     "nilai": "14,03",
+     "satuan": "%",
+     "label": {
+      "id": "Bauran energi baru dan terbarukan dalam produksi listrik PLN 2025",
+      "en": "New and renewable share of PLN generation mix, 2025",
+      "zh": "2025年PLN发电结构中新能源和可再生能源占比"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 218
+    },
+    {
+     "nilai": "616,60",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Penjualan sertifikat energi terbarukan (REC) 2025",
+      "en": "Renewable energy certificate sales, 2025",
+      "zh": "2025年绿证销售额"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 114
+    },
+    {
+     "nilai": "69,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Penambahan pembangkit dalam RUPTL 2025-2034, 76% energi terbarukan dan penyimpanan (rencana)",
+      "en": "Capacity additions in the 2025-2034 plan, 76% renewables and storage (plan)",
+      "zh": "2025-2034年规划新增装机，76%为可再生能源和储能（规划）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 109
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan kapasitas 2025 terutama dari tenaga air, termasuk proyek Merangin, serta surya di IKN dan panas bumi Ijen.",
+      "en": "2025 additions came mainly from hydro, including Merangin, plus solar at the new capital and Ijen geothermal.",
+      "zh": "2025年新增以水电（含Merangin项目）为主，另有新首都光伏和Ijen地热。"
+     },
+     "hlm": 216
+    },
+    {
+     "teks": {
+      "id": "Produksi listrik surya PLN naik dari 425 GWh pada 2024 menjadi 516 GWh pada 2025, tetapi porsinya baru 0,14 persen.",
+      "en": "PLN solar output rose from 425 GWh in 2024 to 516 GWh in 2025, yet it is still only 0.14 percent of production.",
+      "zh": "PLN光伏发电量从2024年的425 GWh增至2025年的516 GWh，但占比仍仅为0.14%。"
+     },
+     "hlm": 218
+    },
+    {
+     "teks": {
+      "id": "Bauran bahan bakar minyak naik lagi pada 2025, sebagian karena penjualan di daerah terisolasi.",
+      "en": "The oil fuel share rose again in 2025, partly due to sales in isolated areas.",
+      "zh": "2025年燃油发电占比回升，部分因孤立地区售电增长。"
+     },
+     "hlm": 218
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-pln-climate2024",
+   "judul": "PLN Climate-Related Disclosure Report 2024",
+   "penerbit": "PT PLN (Persero)",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.pln.co.id/webapi/media/file/webkorp/asset/c48353c3-d173-4f61-b11a-7afd258a590b.pdf",
+   "url_hal": "https://www.pln.co.id/csr-reports-en",
+   "bahasa": "en",
+   "halaman": 82,
+   "wilayah": "indonesia",
+   "topik": [
+    "karbon",
+    "bioenergi",
+    "kebijakan",
+    "hidro",
+    "panas-bumi",
+    "nuklir"
+   ],
+   "ringkas": {
+    "id": "Pengungkapan risiko dan peluang iklim PLN mengikuti IFRS S2: skenario percepatan energi terbarukan, emisi per jenis pembangkit, dan program co-firing biomassa.",
+    "en": "PLN climate disclosure aligned with IFRS S2, covering the accelerated renewables scenario, emissions by plant type and the biomass co-firing programme.",
+    "zh": "PLN按IFRS S2编制的气候信息披露，涵盖可再生能源加速情景、各类机组排放和生物质混烧项目。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "61",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas skenario percepatan energi terbarukan (ARED) sampai 2040, 75% energi terbarukan (rencana)",
+      "en": "Capacity additions under the accelerated renewables scenario to 2040, 75% renewable (plan)",
+      "zh": "到2040年可再生能源加速情景新增装机，75%为可再生能源（规划）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "164,8",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca cakupan 1 dan 2 PLN 2024",
+      "en": "PLN scope 1 and 2 emissions, 2024",
+      "zh": "2024年PLN范围一和范围二排放"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 63
+    },
+    {
+     "nilai": "125,1",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi PLTU batu bara PLN 2024",
+      "en": "Emissions from PLN coal plants, 2024",
+      "zh": "2024年PLN燃煤电厂排放"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 63
+    },
+    {
+     "nilai": "1.624.889",
+     "satuan": "MWh",
+     "label": {
+      "id": "Listrik hijau dari co-firing biomassa 2024 (kumulatif Januari sampai Desember)",
+      "en": "Green electricity from biomass co-firing, January to December 2024",
+      "zh": "2024年生物质混烧绿电累计量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 40
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "PLTU batu bara menyumbang sekitar 80 persen emisi pembangkitan PLN.",
+      "en": "Coal plants account for about 80 percent of PLN generation emissions.",
+      "zh": "燃煤电厂约占PLN发电排放的80%。"
+     },
+     "hlm": 63
+    },
+    {
+     "teks": {
+      "id": "Co-firing biomassa sempat terhambat karena biayanya belum masuk hitungan biaya pokok, lalu disetujui Kementerian Keuangan pada 2024.",
+      "en": "Co-firing stalled because biomass cost was excluded from the supply cost base, until the finance ministry approved its inclusion in 2024.",
+      "zh": "生物质混烧曾因燃料成本未计入供电成本而受阻，2024年获财政部批准计入。"
+     },
+     "hlm": 40
+    },
+    {
+     "teks": {
+      "id": "Dalam skenario ARED, sebagian besar tambahan terbarukan berasal dari sumber yang bisa beroperasi terus seperti air dan panas bumi.",
+      "en": "In the ARED scenario most renewable additions come from dispatchable sources such as hydro and geothermal.",
+      "zh": "ARED情景中新增可再生能源以水电、地热等可调节电源为主。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-bps-neraca2024",
+   "judul": "Neraca Energi Indonesia 2020-2024 / Energy Balances of Indonesia 2020-2024",
+   "penerbit": "Badan Pusat Statistik (BPS)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025-12",
+   "url_pdf": "https://www.bps.go.id/en/publication/2025/12/31/08fbe1e409d6fe8a83688144/neraca-energi-indonesia-2020-2024.html",
+   "url_hal": "https://www.bps.go.id/en/publication/2025/12/31/08fbe1e409d6fe8a83688144/neraca-energi-indonesia-2020-2024.html",
+   "bahasa": "id",
+   "halaman": 78,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Neraca energi resmi BPS: produksi, impor, ekspor, konversi, dan konsumsi akhir per sumber dan sektor, 2020-2024, termasuk produksi listrik per jenis pembangkit.",
+    "en": "BPS official energy balance covering production, trade, conversion and final consumption by source and sector for 2020-2024, plus electricity output by plant type.",
+    "zh": "BPS官方能源平衡表，涵盖2020-2024年各能源的生产、进出口、转换和分部门终端消费，以及各类电厂发电量。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "7.930.428",
+     "satuan": "terajoule",
+     "label": {
+      "id": "Konsumsi akhir energi Indonesia 2024",
+      "en": "Indonesia final energy consumption, 2024",
+      "zh": "2024年印尼终端能源消费量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 45
+    },
+    {
+     "nilai": "56,9",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi industri dan konstruksi dalam konsumsi akhir energi 2024",
+      "en": "Industry and construction share of final consumption, 2024",
+      "zh": "2024年工业和建筑业占终端能源消费比重"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 45
+    },
+    {
+     "nilai": "343.909",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik Indonesia 2024",
+      "en": "Electricity production, 2024",
+      "zh": "2024年发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 42
+    },
+    {
+     "nilai": "67,5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi PLTU dalam produksi listrik 2024",
+      "en": "Steam (mostly coal) plant share of output, 2024",
+      "zh": "2024年蒸汽（以燃煤为主）电厂发电占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 42
+    },
+    {
+     "nilai": "21.505",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik tenaga air 2024",
+      "en": "Hydropower generation, 2024",
+      "zh": "2024年水电发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 71
+    },
+    {
+     "nilai": "425",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik tenaga surya 2024",
+      "en": "Solar generation, 2024",
+      "zh": "2024年太阳能发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 71
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sumber energi terbarukan selain air dan panas bumi nyaris tidak terlihat dalam produksi listrik; surya hanya sebagian kecil dari satu persen.",
+      "en": "Beyond hydro and geothermal, renewables barely register in power output; solar is a tiny fraction of one percent.",
+      "zh": "除水电和地热外，可再生能源在发电中几乎微不足道，太阳能远低于1%。"
+     },
+     "hlm": 71
+    },
+    {
+     "teks": {
+      "id": "Batu bara mendominasi ekspor energi Indonesia.",
+      "en": "Coal dominates Indonesia energy exports.",
+      "zh": "煤炭在印尼能源出口中占绝对主导。"
+     },
+     "hlm": 44
+    },
+    {
+     "teks": {
+      "id": "Produksi energi primer dalam negeri naik pada 2024, sementara produksi minyak mentah turun.",
+      "en": "Domestic primary production rose in 2024 while crude output fell.",
+      "zh": "2024年国内一次能源产量增加，原油产量下降。"
+     },
+     "hlm": 42
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-bps-arus2023",
+   "judul": "Neraca Arus Energi dan Neraca Emisi Gas Rumah Kaca Indonesia 2019-2023",
+   "penerbit": "Badan Pusat Statistik (BPS)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025-06",
+   "url_pdf": "https://www.bps.go.id/en/publication/2025/06/30/33b7eb7531a02c8c7eb9594f/indonesia-energy-flow-accounts-and-greenhouse-gas-emissions-accounts-2019-2023.html",
+   "url_hal": "https://www.bps.go.id/en/publication/2025/06/30/33b7eb7531a02c8c7eb9594f/indonesia-energy-flow-accounts-and-greenhouse-gas-emissions-accounts-2019-2023.html",
+   "bahasa": "id",
+   "halaman": 134,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "karbon",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Akun lingkungan BPS berkerangka SEEA: aliran energi dan emisi gas rumah kaca menurut lapangan usaha, intensitas, dan porsi energi terbarukan dalam konsumsi akhir.",
+    "en": "BPS environmental accounts under the SEEA framework, linking energy flows and greenhouse gas emissions to industries, with intensity and renewable share indicators.",
+    "zh": "BPS按SEEA框架编制的环境账户，按行业核算能源流和温室气体排放，并给出强度和可再生能源占比指标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5,26",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi akhir energi 2023",
+      "en": "Renewable share of final energy consumption, 2023",
+      "zh": "2023年可再生能源占终端能源消费比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 62
+    },
+    {
+     "nilai": "3,40",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi biomassa dalam konsumsi akhir energi 2023",
+      "en": "Biomass share of final consumption, 2023",
+      "zh": "2023年生物质占终端能源消费比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 62
+    },
+    {
+     "nilai": "96,81",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi sumber tidak terbarukan dalam energi yang diambil dari alam 2023",
+      "en": "Non renewable share of natural energy inputs, 2023",
+      "zh": "2023年自然能源投入中不可再生能源占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 37
+    },
+    {
+     "nilai": "29.647",
+     "satuan": "PJ",
+     "label": {
+      "id": "Total penyediaan produk energi 2023",
+      "en": "Total supply of energy products, 2023",
+      "zh": "2023年能源产品总供应量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 42
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Porsi energi terbarukan menurut akun ini jauh lebih rendah daripada bauran energi primer versi ESDM karena yang diukur adalah konsumsi akhir.",
+      "en": "The renewable share here is far lower than the ministry primary mix because it measures final consumption.",
+      "zh": "由于衡量口径是终端消费，此处可再生能源占比远低于能矿部的一次能源结构数据。"
+     },
+     "hlm": 62
+    },
+    {
+     "teks": {
+      "id": "Surya dan bayu masih sangat kecil, sekitar 0,05 persen.",
+      "en": "Solar and wind remain very small, around 0.05 percent.",
+      "zh": "太阳能和风电仍极小，约0.05%。"
+     },
+     "hlm": 62
+    },
+    {
+     "teks": {
+      "id": "Intensitas energi pertambangan turun hingga 20 persen pada 2023 dibanding 2019.",
+      "en": "Mining energy intensity fell up to 20 percent in 2023 against 2019.",
+      "zh": "2023年采矿业能源强度较2019年最多下降20%。"
+     },
+     "hlm": 61
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-bps-listrik2024",
+   "judul": "Statistik Listrik 2020-2024 / Electricity Statistics 2020-2024",
+   "penerbit": "Badan Pusat Statistik (BPS)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025-12",
+   "url_pdf": "https://www.bps.go.id/en/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html",
+   "url_hal": "https://www.bps.go.id/en/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html",
+   "bahasa": "id",
+   "halaman": 102,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "jaringan",
+    "surya",
+    "panas-bumi",
+    "hidro"
+   ],
+   "ringkas": {
+    "id": "Tabel kapasitas terpasang dan produksi listrik per provinsi dan jenis pembangkit, 2020-2024, dari survei perusahaan listrik BPS. Angkanya bisa berbeda dari statistik ESDM.",
+    "en": "Provincial tables of installed capacity and generation by plant type for 2020-2024, from the BPS electricity company survey. Figures can differ from ministry statistics.",
+    "zh": "BPS电力企业调查得出的2020-2024年分省、分类型装机与发电量表，数据可能与能矿部统计不同。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "75.936,46",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang pembangkit menurut survei BPS 2024 (angka sementara)",
+      "en": "Installed capacity in the BPS survey, 2024 (preliminary)",
+      "zh": "2024年BPS调查装机容量（初步值）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "243,50",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang PLTS 2024 menurut BPS",
+      "en": "Solar capacity, 2024, BPS survey",
+      "zh": "2024年太阳能装机（BPS）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 40
+    },
+    {
+     "nilai": "2.343,21",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang panas bumi 2024 menurut BPS",
+      "en": "Geothermal capacity, 2024, BPS survey",
+      "zh": "2024年地热装机（BPS）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 36
+    },
+    {
+     "nilai": "343.891,75",
+     "satuan": "GWh",
+     "label": {
+      "id": "Tenaga listrik yang dibangkitkan 2024 menurut BPS",
+      "en": "Electricity generated, 2024, BPS survey",
+      "zh": "2024年发电量（BPS）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 42
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kapasitas surya melonjak pada 2023 lalu hampir tidak bergerak pada 2024.",
+      "en": "Solar capacity jumped in 2023 and then barely moved in 2024.",
+      "zh": "太阳能装机2023年大增，2024年几乎停滞。"
+     },
+     "hlm": 40
+    },
+    {
+     "teks": {
+      "id": "Jawa Barat memimpin kapasitas surya, terutama karena tambahan besar pada 2023.",
+      "en": "West Java leads in solar capacity, mostly from a large 2023 addition.",
+      "zh": "西爪哇太阳能装机居首，主要来自2023年的大幅新增。"
+     },
+     "hlm": 40
+    },
+    {
+     "teks": {
+      "id": "Kapasitas tingkat provinsi terbesar ada di Jawa Tengah dan Jawa Barat.",
+      "en": "The largest provincial capacities are in Central and West Java.",
+      "zh": "省级装机最大的是中爪哇和西爪哇。"
+     },
+     "hlm": 31
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-bps-slhi2025",
+   "judul": "Statistik Lingkungan Hidup Indonesia 2025 / Environment Statistics of Indonesia 2025",
+   "penerbit": "Badan Pusat Statistik (BPS)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025-11",
+   "url_pdf": "https://www.bps.go.id/en/publication/2025/11/28/5533ef5bf73b9dd7bc5475ee/statistik-lingkungan-hidup-indonesia-2025.html",
+   "url_hal": "https://www.bps.go.id/en/publication/2025/11/28/5533ef5bf73b9dd7bc5475ee/statistik-lingkungan-hidup-indonesia-2025.html",
+   "bahasa": "id",
+   "halaman": 366,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Kumpulan statistik lingkungan BPS, termasuk emisi gas rumah kaca per sektor 2019-2023 dan neraca energi, yang menjadi konteks bagi transisi energi.",
+    "en": "BPS compendium of environment statistics, including greenhouse gas emissions by sector for 2019-2023 and energy balances, useful context for the energy transition.",
+    "zh": "BPS环境统计汇编，包含2019-2023年分部门温室气体排放和能源平衡，为能源转型提供背景。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "1.360.346,59",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Total emisi gas rumah kaca Indonesia 2023",
+      "en": "Indonesia total greenhouse gas emissions, 2023",
+      "zh": "2023年印尼温室气体排放总量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 210
+    },
+    {
+     "nilai": "752.279,84",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Emisi sektor energi 2023",
+      "en": "Energy sector emissions, 2023",
+      "zh": "2023年能源部门排放"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 210
+    },
+    {
+     "nilai": "636.452,69",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Emisi sektor energi 2019",
+      "en": "Energy sector emissions, 2019",
+      "zh": "2019年能源部门排放"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 210
+    },
+    {
+     "nilai": "220.743,67",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Emisi kehutanan dan penggunaan lahan lain 2023",
+      "en": "Forestry and other land use emissions, 2023",
+      "zh": "2023年林业和其他土地利用排放"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 210
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi adalah sumber emisi terbesar, lebih dari separuh total pada 2023.",
+      "en": "Energy is the largest source, more than half of the 2023 total.",
+      "zh": "能源是最大排放源，占2023年总量一半以上。"
+     },
+     "hlm": 210
+    },
+    {
+     "teks": {
+      "id": "Emisi energi turun pada 2020 lalu melampaui tingkat 2019 pada 2022.",
+      "en": "Energy emissions dipped in 2020 and exceeded the 2019 level by 2022.",
+      "zh": "能源排放2020年下降，2022年超过2019年水平。"
+     },
+     "hlm": 210
+    },
+    {
+     "teks": {
+      "id": "Kebakaran gambut membuat total emisi sangat berfluktuasi antar tahun.",
+      "en": "Peat fires make the national total swing widely between years.",
+      "zh": "泥炭火灾使年度排放总量波动很大。"
+     },
+     "hlm": 210
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-ebtke2023",
+   "judul": "Laporan Kinerja Direktorat Jenderal EBTKE Tahun 2023",
+   "penerbit": "Direktorat Jenderal EBTKE, Kementerian ESDM",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2024",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2023.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 210,
+   "wilayah": "indonesia",
+   "topik": [
+    "bioenergi",
+    "pembiayaan",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Kinerja 2023 direktorat energi terbarukan: tambahan kapasitas, investasi yang jauh di bawah target, biodiesel, dan penurunan emisi. Menjadi pembanding tahun 2024.",
+    "en": "The 2023 performance report of the renewables directorate, with capacity additions, investment far below target, biodiesel and emission cuts, a baseline for 2024.",
+    "zh": "可再生能源总局2023年绩效报告：新增装机、远低于目标的投资、生物柴油和减排，可作为2024年的对照。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "539,57",
+     "satuan": "MW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit energi terbarukan 2023",
+      "en": "Renewable capacity added in 2023",
+      "zh": "2023年可再生能源新增装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "1,48",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi subsektor energi terbarukan dan konservasi 2023 (33,6% dari target)",
+      "en": "Renewables and conservation investment, 2023 (33.6% of target)",
+      "zh": "2023年可再生能源与节能投资（目标的33.6%）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "13,21",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran nasional 2023 (angka sementara)",
+      "en": "Renewable share of national mix, 2023 (provisional)",
+      "zh": "2023年可再生能源占比（初步值）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "12,96",
+     "satuan": "juta kiloliter",
+     "label": {
+      "id": "Pemanfaatan biodiesel 2023",
+      "en": "Biodiesel use, 2023",
+      "zh": "2023年生物柴油利用量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Target investasi tidak tercapai terutama karena proyek tersangkut di pengadaan atau belum masuk rencana kerja PLN.",
+      "en": "The investment target was missed mainly because projects were stuck in procurement or absent from PLN budgets.",
+      "zh": "投资未达标主要因项目卡在采购环节或未列入PLN预算。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Penurunan emisi sektor energi 2023 diperkirakan melampaui target.",
+      "en": "Estimated 2023 energy sector emission cuts beat the target.",
+      "zh": "2023年能源部门减排估计超过目标。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Bauran energi terbarukan naik tipis dibanding 2022.",
+      "en": "The renewable share rose only slightly from 2022.",
+      "zh": "可再生能源占比较2022年仅小幅上升。"
+     },
+     "hlm": 18
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-esdm2023",
+   "judul": "Laporan Kinerja Kementerian ESDM Tahun 2023",
+   "penerbit": "Kementerian Energi dan Sumber Daya Mineral",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2024",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2023.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 448,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "panas-bumi",
+    "bioenergi",
+    "karbon",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan kinerja sektor energi 2023: rasio kapasitas energi terbarukan terhadap RUEN, panas bumi, biodiesel, dan penurunan emisi.",
+    "en": "The 2023 energy sector performance report: renewable capacity against the national plan, geothermal, biodiesel and emission cuts.",
+    "zh": "2023年能源部门绩效报告：可再生能源装机相对规划目标、地热、生物柴油和减排。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "13.155",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas pembangkit energi terbarukan 2023 (29,13% dari sasaran 45.156 MW)",
+      "en": "Renewable capacity, 2023 (29.13% of 45,156 MW target)",
+      "zh": "2023年可再生能源装机（45156兆瓦目标的29.13%）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 222
+    },
+    {
+     "nilai": "12,28",
+     "satuan": "juta kiloliter",
+     "label": {
+      "id": "Pemakaian biodiesel terhadap minyak solar 2023 menurut tabel kementerian",
+      "en": "Biodiesel blended into diesel, 2023, ministry table",
+      "zh": "2023年掺入柴油的生物柴油量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 229
+    },
+    {
+     "nilai": "127,67",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Penurunan emisi sektor energi 2023 (target 116 juta ton)",
+      "en": "Energy sector emission cuts, 2023 (target 116 Mt)",
+      "zh": "2023年能源部门减排（目标1.16亿吨）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 261
+    },
+    {
+     "nilai": "13,21",
+     "satuan": "%",
+     "label": {
+      "id": "Pangsa energi terbarukan dalam bauran energi primer 2023",
+      "en": "Renewable share of primary energy, 2023",
+      "zh": "2023年可再生能源占一次能源比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 262
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Capaian bauran sejak 2016 cenderung naik tetapi selalu di bawah target tahunan.",
+      "en": "The share has trended up since 2016 but always missed the annual target.",
+      "zh": "2016年以来占比总体上升，但每年都未达目标。"
+     },
+     "hlm": 262
+    },
+    {
+     "teks": {
+      "id": "Sasaran kebijakan energi nasional saat itu: energi terbarukan paling sedikit 23 persen pada 2025.",
+      "en": "The energy policy then in force required at least 23 percent renewables by 2025.",
+      "zh": "当时的国家能源政策要求2025年可再生能源至少23%。"
+     },
+     "hlm": 262
+    },
+    {
+     "teks": {
+      "id": "Penurunan emisi 2023 meningkat tajam dibanding tiga tahun sebelumnya.",
+      "en": "2023 emission cuts were markedly higher than in the prior three years.",
+      "zh": "2023年减排量较前三年显著增加。"
+     },
+     "hlm": 261
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-pln-statistik2024",
+   "judul": "Statistik PLN 2024",
+   "penerbit": "PT PLN (Persero)",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf",
+   "url_hal": "https://www.pln.co.id/statistical-reports-en",
+   "bahasa": "id",
+   "halaman": 106,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "jaringan",
+    "panas-bumi",
+    "hidro",
+    "akses-listrik"
+   ],
+   "ringkas": {
+    "id": "Statistik PLN 2024 tentang kapasitas, beban puncak, produksi, dan jaringan. Berguna sebagai pembanding tren dengan edisi 2025.",
+    "en": "PLN statistics for 2024 on capacity, peak load, output and grid, useful as a trend comparison with the 2025 edition.",
+    "zh": "PLN 2024年统计：装机、峰荷、电量和电网，可与2025年版对比趋势。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "46.833,23",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang pembangkit grup PLN 2024",
+      "en": "PLN Group installed capacity, 2024",
+      "zh": "2024年PLN集团装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "61.287,80",
+     "satuan": "MW",
+     "label": {
+      "id": "Beban puncak 2024",
+      "en": "Peak load, 2024",
+      "zh": "2024年峰值负荷"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "343.891,75",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi total PLN termasuk sewa dan beli 2024",
+      "en": "PLN total output including leased and purchased, 2024",
+      "zh": "2024年PLN总电量（含租赁和购电）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "72.655,85",
+     "satuan": "kms",
+     "label": {
+      "id": "Panjang jaringan transmisi akhir 2024",
+      "en": "Transmission network length, end 2024",
+      "zh": "2024年底输电线路长度"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pada pembangkit milik PLN, surya, bayu, dan biomassa gabungan hanya 0,04 persen kapasitas.",
+      "en": "In PLN own fleet, solar, wind and biomass together were just 0.04 percent.",
+      "zh": "PLN自有机组中太阳能、风电和生物质合计仅0.04%。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Hampir 70 persen kapasitas milik PLN berada di Jawa.",
+      "en": "Nearly 70 percent of PLN own capacity is in Java.",
+      "zh": "PLN自有装机近70%位于爪哇。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Listrik yang dibeli dari luar PLN naik hampir sepuluh persen dalam setahun.",
+      "en": "Power bought from outside PLN rose almost ten percent in a year.",
+      "zh": "PLN外购电一年增长近10%。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-oei2019",
+   "judul": "Outlook Energi Indonesia 2019",
+   "penerbit": "Sekretariat Jenderal Dewan Energi Nasional",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2019",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-outlook-energi-indonesia-2019-bahasa-indonesia.pdf",
+   "url_hal": "https://www.esdm.go.id/assets/media/content/content-outlook-energi-indonesia-2019-bahasa-indonesia.pdf",
+   "bahasa": "id",
+   "halaman": 94,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "data-statistik",
+    "bioenergi",
+    "surya",
+    "bayu",
+    "laut"
+   ],
+   "ringkas": {
+    "id": "Proyeksi energi sampai 2050 dalam tiga skenario beserta tabel potensi energi terbarukan versi 2018. Acuan lama, tetapi sering dipakai sebagai dasar angka potensi.",
+    "en": "Energy projections to 2050 in three scenarios with the 2018 renewable potential table. Older, but often cited for potential figures.",
+    "zh": "以三种情景展望至2050年的能源需求，并附2018年可再生能源潜力表；虽较旧，但潜力数据常被引用。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "442",
+     "satuan": "GW",
+     "label": {
+      "id": "Total potensi energi terbarukan untuk pembangkit (data 2018)",
+      "en": "Total renewable potential for power (2018 data)",
+      "zh": "可再生能源发电总潜力（2018年数据）"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "207,8",
+     "satuan": "GWp",
+     "label": {
+      "id": "Potensi surya (data 2018)",
+      "en": "Solar potential (2018 data)",
+      "zh": "太阳能潜力（2018年数据）"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "94,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi tenaga air (data 2018)",
+      "en": "Hydro potential (2018 data)",
+      "zh": "水电潜力（2018年数据）"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "2.214",
+     "satuan": "TWh",
+     "label": {
+      "id": "Permintaan listrik 2050 skenario BaU (proyeksi)",
+      "en": "Electricity demand in 2050, BaU scenario (projection)",
+      "zh": "2050年基准情景电力需求（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pemanfaatan energi terbarukan untuk listrik tertahan oleh harga yang sulit bersaing dengan batu bara.",
+      "en": "Renewable power was held back by costs that struggled to compete with coal.",
+      "zh": "可再生能源发电因成本难与煤炭竞争而受限。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Industri komponen dalam negeri yang lemah dan sulitnya pendanaan murah juga disebut sebagai penghambat.",
+      "en": "Weak domestic component supply and scarce cheap finance are also named as barriers.",
+      "zh": "本土配套产业薄弱和低息融资难也是障碍。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Permintaan listrik diproyeksikan tumbuh sekitar 11 sampai 12 persen menuju 2025.",
+      "en": "Electricity demand was projected to grow about 11 to 12 percent a year to 2025.",
+      "zh": "预计至2025年电力需求年增约11%至12%。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-oei2018",
+   "judul": "Outlook Energi Indonesia 2018",
+   "penerbit": "Dewan Energi Nasional",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2018",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-outlook-energi-indonesia-2018-bahasa-indonesia.pdf",
+   "url_hal": "https://www.esdm.go.id/assets/media/content/content-outlook-energi-indonesia-2018-bahasa-indonesia.pdf",
+   "bahasa": "id",
+   "halaman": 76,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "data-statistik",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Proyeksi energi sampai 2050 dalam skenario KS dan energi hijau. Berguna untuk membandingkan proyeksi lama dengan realisasi sekarang.",
+    "en": "Energy projections to 2050 under two scenarios, useful for comparing older forecasts with actual outcomes.",
+    "zh": "两种情景下至2050年的能源预测，可用于对照旧预测与实际结果。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "23",
+     "satuan": "%",
+     "label": {
+      "id": "Pangsa energi terbarukan 2025 pada skenario energi hijau (proyeksi)",
+      "en": "Renewable share in 2025, green energy scenario (projection)",
+      "zh": "2025年绿色能源情景可再生能源占比（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "90",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit 2025 skenario energi hijau (proyeksi)",
+      "en": "Power capacity in 2025, green scenario (projection)",
+      "zh": "2025年绿色情景发电装机（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "311",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit 2050 skenario energi hijau (proyeksi)",
+      "en": "Power capacity in 2050, green scenario (projection)",
+      "zh": "2050年绿色情景发电装机（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "441,7",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi energi terbarukan Indonesia (data 2017)",
+      "en": "Indonesia renewable potential (2017 data)",
+      "zh": "印尼可再生能源潜力（2017年数据）"
+     },
+     "tahun": 2017,
+     "jenis": "data",
+     "hlm": 21
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Untuk 2025, skenario energi hijau menempatkan pangsa energi terbarukan pada 23 persen, sedangkan skenario KS hanya 17 persen.",
+      "en": "For 2025 the green energy scenario puts the renewable share at 23 percent, against only 17 percent in the KS scenario.",
+      "zh": "就2025年而言，绿色能源情景下可再生能源占比为23%，而KS情景仅为17%。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Baru sekitar dua persen potensi energi terbarukan yang dimanfaatkan saat itu.",
+      "en": "Only about two percent of renewable potential was then in use.",
+      "zh": "当时可再生能源潜力仅利用约2%。"
+     },
+     "hlm": 21
+    },
+    {
+     "teks": {
+      "id": "Kapasitas pembangkit 2025 diperkirakan masih didominasi batu bara dan gas.",
+      "en": "Capacity in 2025 was still expected to be dominated by coal and gas.",
+      "zh": "预计2025年装机仍以煤和天然气为主。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-brin-892",
+   "judul": "Indonesia's Energy Transition Preparedness Framework Towards 2045",
+   "penerbit": "Badan Riset dan Inovasi Nasional (BRIN)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2023-12",
+   "url_pdf": "https://penerbit.brin.go.id/press/catalog/download/892/857/19896?inline=1",
+   "url_hal": "https://penerbit.brin.go.id/press/catalog/book/892",
+   "bahasa": "en",
+   "halaman": 377,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "laut",
+    "surya",
+    "transisi-berkeadilan",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Buku sunting BRIN tentang kesiapan transisi energi menuju 2045: regulasi, kelembagaan, pendanaan, konversi panas laut, surya atap tanpa baterai, dan transisi di daerah.",
+    "en": "An edited BRIN volume on readiness for the energy transition to 2045: rules, institutions, finance, ocean thermal, batteryless home solar and subnational action.",
+    "zh": "BRIN关于迈向2045年能源转型准备度的论文集：法规、机构、资金、海洋温差能、无电池户用光伏和地方转型。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "3.294",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi listrik surya Indonesia (data Ditjen EBTKE 2023)",
+      "en": "Indonesia solar power potential (ministry data, 2023)",
+      "zh": "印尼太阳能发电潜力（2023年数据）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 108
+    },
+    {
+     "nilai": "155",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi listrik tenaga angin",
+      "en": "Wind power potential",
+      "zh": "风电潜力"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 108
+    },
+    {
+     "nilai": "95",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi listrik tenaga air",
+      "en": "Hydropower potential",
+      "zh": "水电潜力"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 108
+    },
+    {
+     "nilai": "0,3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi potensi energi terbarukan untuk listrik yang sudah dimanfaatkan",
+      "en": "Share of renewable power potential already used",
+      "zh": "已开发的可再生能源发电潜力占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 108
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kesiapan transisi ditentukan oleh regulasi, kelembagaan, pendanaan, dan tenaga kerja.",
+      "en": "Readiness hinges on regulation, institutions, finance and manpower.",
+      "zh": "转型准备度取决于法规、机构、资金和人力。"
+     },
+     "hlm": 108
+    },
+    {
+     "teks": {
+      "id": "PLN memakai jaringan mikro pintar berisi surya dan baterai di beberapa pulau.",
+      "en": "PLN runs solar and battery smart microgrids on several islands.",
+      "zh": "PLN在若干岛屿运行光储智能微网。"
+     },
+     "hlm": 187
+    },
+    {
+     "teks": {
+      "id": "PLTU Jawa-3 dibatalkan dan peta jalan pensiun dini PLTU disusun bersama ESDM.",
+      "en": "The Java-3 coal project was terminated and an early retirement roadmap drawn up.",
+      "zh": "爪哇3号煤电项目终止，并制定了煤电提前退役路线图。"
+     },
+     "hlm": 187
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-brin-rebook",
+   "judul": "Renewable Energy: Policy and Strategy",
+   "penerbit": "Badan Riset dan Inovasi Nasional (BRIN)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2023-12",
+   "url_pdf": "https://penerbit.brin.go.id/press/catalog/download/900/789/19086",
+   "url_hal": "https://penerbit.brin.go.id/press/catalog/book/900",
+   "bahasa": "en",
+   "halaman": 256,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "laut",
+    "bioenergi",
+    "bayu",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Buku sunting BRIN tentang kebijakan energi terbarukan: energi laut, sampah jadi energi, kerangka regulasi, pembiayaan hijau termasuk sukuk wakaf, dan peran pemuda.",
+    "en": "An edited BRIN volume on renewable policy: ocean energy, waste to energy, regulation, green finance including waqf linked sukuk, and youth engagement.",
+    "zh": "BRIN关于可再生能源政策的论文集：海洋能、垃圾发电、法规框架、含瓦克夫挂钩伊斯兰债券的绿色融资和青年参与。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "288",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi teoretis energi laut Indonesia (data 2016)",
+      "en": "Theoretical ocean energy potential (2016 data)",
+      "zh": "海洋能理论潜力（2016年数据）"
+     },
+     "tahun": 2016,
+     "jenis": "data",
+     "hlm": 33
+    },
+    {
+     "nilai": "18-72",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi teknis energi laut Indonesia (data 2016)",
+      "en": "Technical ocean energy potential (2016 data)",
+      "zh": "海洋能技术潜力（2016年数据）"
+     },
+     "tahun": 2016,
+     "jenis": "data",
+     "hlm": 33
+    },
+    {
+     "nilai": "9,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi energi angin menurut tabel ADB yang dikutip",
+      "en": "Wind potential in the ADB table cited",
+      "zh": "所引亚行表格中的风能潜力"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "6.816",
+     "satuan": "TWh per tahun",
+     "label": {
+      "id": "Kapasitas teknologi turbin angin lepas pantai kecepatan rendah (studi Langer dkk.)",
+      "en": "Low wind speed offshore technical potential (Langer et al.)",
+      "zh": "低风速海上风电技术潜力（Langer等研究）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 39
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Potensi energi laut besar tetapi belum dikembangkan.",
+      "en": "Ocean energy potential is large but undeveloped.",
+      "zh": "海洋能潜力大但尚未开发。"
+     },
+     "hlm": 33
+    },
+    {
+     "teks": {
+      "id": "Angin Indonesia tergolong lemah, rata-rata sekitar 4 meter per detik.",
+      "en": "Indonesian winds are weak, averaging about 4 metres per second.",
+      "zh": "印尼风速偏低，平均约每秒4米。"
+     },
+     "hlm": 39
+    },
+    {
+     "teks": {
+      "id": "Tabel ADB yang dikutip menilai faktor sumber daya mendukung energi terbarukan, sementara akses lahan masih dicatat sebagai tantangan.",
+      "en": "The cited ADB table rates the resource base as favourable for renewables while flagging land access as a remaining challenge.",
+      "zh": "书中引用的亚行表格认为资源条件有利于可再生能源，但用地获取仍是一项难题。"
+     },
+     "hlm": 25
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-brin-biomassa696",
+   "judul": "Inovasi Teknologi Pemrosesan Biomassa Menjadi Biofuel untuk Mendukung Penerapan Energi Baru dan Terbarukan (EBT)",
+   "penerbit": "Badan Riset dan Inovasi Nasional (BRIN)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2022-10",
+   "url_pdf": "https://penerbit.brin.go.id/press/catalog/download/696/453/11357",
+   "url_hal": "https://penerbit.brin.go.id/press/catalog/book/696",
+   "bahasa": "id",
+   "halaman": 72,
+   "wilayah": "indonesia",
+   "topik": [
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Orasi pengukuhan profesor riset BRIN tentang teknologi mengolah biomassa menjadi bahan bakar nabati dan potensi bahan bakunya di Indonesia.",
+    "en": "A BRIN research professor inaugural lecture on turning biomass into biofuel and the feedstock potential in Indonesia.",
+    "zh": "BRIN研究教授就职演讲：生物质制生物燃料技术及印尼原料潜力。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "155,4",
+     "satuan": "juta ton per tahun",
+     "label": {
+      "id": "Perkiraan produksi biomassa Indonesia",
+      "en": "Estimated annual biomass output in Indonesia",
+      "zh": "印尼生物质年产量估计"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "11,31",
+     "satuan": "%",
+     "label": {
+      "id": "Kontribusi energi terbarukan dalam bauran energi 2020",
+      "en": "Renewable share of energy mix, 2020",
+      "zh": "2020年可再生能源占比"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "23-31",
+     "satuan": "%",
+     "label": {
+      "id": "Sasaran bauran energi terbarukan 2020-2050 menurut PP 79/2014",
+      "en": "Renewable mix targets for 2020-2050 under Regulation 79/2014",
+      "zh": "第79/2014号条例2020-2050年占比目标"
+     },
+     "tahun": 2014,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "56,01",
+     "satuan": "kJ/kg",
+     "label": {
+      "id": "Energi transesterifikasi biodiesel dengan reaktor static mixer, dibanding 478,64 kJ/kg pada pengaduk konvensional (uji BRIN)",
+      "en": "Biodiesel transesterification energy with a static mixer reactor, versus 478.64 kJ/kg with a conventional agitator (BRIN test)",
+      "zh": "静态混合反应器生产生物柴油的酯交换能耗，传统搅拌器为478.64 kJ/kg（BRIN试验）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 22
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Walau sumber biomassanya terbanyak di Asia Tenggara, Indonesia baru memakai sedikit sekali untuk energi.",
+      "en": "Despite holding the largest biomass resource in Southeast Asia, Indonesia uses very little of it for energy.",
+      "zh": "印尼的生物质资源居东南亚之首，但用于能源的部分很少。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Sumber biomassa berasal dari limbah pertanian, perkebunan, pengolahan kayu, dan kotoran hewan.",
+      "en": "Feedstocks include farm residue, plantations, wood processing and manure.",
+      "zh": "原料来自农业废弃物、种植园、木材加工和动物粪便。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Investasi industri untuk mengubah biomassa menjadi energi belum maksimal.",
+      "en": "Industrial investment in converting biomass to energy is still limited.",
+      "zh": "生物质能源化的产业投资仍不足。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-brin-biomassa709",
+   "judul": "Teknologi Konversi Biomassa untuk Pengembangan Bioproduk Berbasis Selulosa dan Lignin sebagai Sumber Energi Terbarukan dan Material Berkelanjutan",
+   "penerbit": "Badan Riset dan Inovasi Nasional (BRIN)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2022-11",
+   "url_pdf": "https://penerbit.brin.go.id/press/catalog/download/709/468/15002",
+   "url_hal": "https://penerbit.brin.go.id/press/catalog/book/709",
+   "bahasa": "id",
+   "halaman": 114,
+   "wilayah": "indonesia",
+   "topik": [
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Orasi profesor riset BRIN tentang konversi selulosa dan lignin menjadi bioetanol dan material, termasuk kendala logistik dan keekonomian.",
+    "en": "A BRIN research professor lecture on converting cellulose and lignin into bioethanol and materials, including logistics and cost barriers.",
+    "zh": "BRIN研究教授演讲：纤维素与木质素制生物乙醇及材料，以及物流和经济性障碍。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "70,85",
+     "satuan": "juta ton per tahun",
+     "label": {
+      "id": "Biomassa residu pertanian (singkong, jagung, jerami)",
+      "en": "Agricultural residue biomass (cassava, maize, straw)",
+      "zh": "农业残余生物质（木薯、玉米、稻秆）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "5,29",
+     "satuan": "juta ton kering per tahun",
+     "label": {
+      "id": "Tandan kosong kelapa sawit yang dapat dihasilkan",
+      "en": "Dry oil palm empty fruit bunches per year",
+      "zh": "每年油棕空果串干重"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "4,4",
+     "satuan": "juta kL",
+     "label": {
+      "id": "Potensi bioetanol dari konversi biomassa",
+      "en": "Bioethanol potential from biomass",
+      "zh": "生物质制乙醇潜力"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 41
+    },
+    {
+     "nilai": "13",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi bensin yang bisa diganti bioetanol tersebut",
+      "en": "Share of gasoline that bioethanol could replace",
+      "zh": "该乙醇可替代汽油比例"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 41
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Keekonomian bioetanol belum tercapai walau pemerintah mendukung penurunan emisi.",
+      "en": "Bioethanol is not yet economic despite government support for cleaner fuels.",
+      "zh": "尽管政府支持清洁燃料，生物乙醇尚不经济。"
+     },
+     "hlm": 41
+    },
+    {
+     "teks": {
+      "id": "Sebaran biomassa membuat biaya angkut dan kualitas pasokan menjadi kendala.",
+      "en": "Scattered biomass raises transport cost and quality variability.",
+      "zh": "生物质分散导致运输成本高、质量不稳。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Ongkos angkut bisa ditekan bila pabrik ditempatkan dekat sumber limbah dan digabung dengan industri yang menghasilkannya.",
+      "en": "Haulage costs can be cut by siting plants near the waste stream and integrating them with the industry that produces it.",
+      "zh": "将工厂设在废弃物产地附近并与产生废料的主业整合，可降低运输成本。"
+     },
+     "hlm": 41
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-brin-biodiesel",
+   "judul": "Pemanfaatan Biofuel dalam Mendukung Transisi Energi Berkelanjutan di Indonesia: Kasus Biodiesel",
+   "penerbit": "Badan Riset dan Inovasi Nasional (BRIN)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025-10",
+   "url_pdf": "https://penerbit.brin.go.id/others/catalog/download/2232/1289/32461",
+   "url_hal": "https://penerbit.brin.go.id/others/catalog/book/2232",
+   "bahasa": "id",
+   "halaman": 143,
+   "wilayah": "indonesia",
+   "topik": [
+    "bioenergi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Orasi ilmiah BRIN tentang riset biodiesel: bahan baku sawit dan alternatif, pelaksanaan B40, kapasitas industri, mutu, dan emisi.",
+    "en": "A BRIN scientific lecture on biodiesel research: palm and alternative feedstocks, the B40 mandate, industry capacity, quality and emissions.",
+    "zh": "BRIN关于生物柴油研究的学术演讲：棕榈及替代原料、B40政策、产能、品质与排放。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "19,15",
+     "satuan": "juta kL per tahun",
+     "label": {
+      "id": "Kapasitas 23 industri biodiesel anggota APROBI untuk program B40",
+      "en": "Capacity of 23 APROBI biodiesel producers for B40",
+      "zh": "APROBI旗下23家企业B40产能"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 50
+    },
+    {
+     "nilai": "23",
+     "satuan": "industri",
+     "label": {
+      "id": "Jumlah industri biodiesel yang tergabung dalam APROBI",
+      "en": "Biodiesel producers in APROBI",
+      "zh": "APROBI生物柴油企业数"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 50
+    },
+    {
+     "nilai": "2,4",
+     "satuan": "juta ha",
+     "label": {
+      "id": "Target peremajaan sawit rakyat 2025",
+      "en": "Smallholder palm replanting target for 2025",
+      "zh": "2025年小农油棕重植目标"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 34
+    },
+    {
+     "nilai": "54,7",
+     "satuan": "%",
+     "label": {
+      "id": "Realisasi program peremajaan sawit rakyat sampai 2022",
+      "en": "Replanting programme realisation to 2022",
+      "zh": "截至2022年重植计划完成率"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 34
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dari berbagai bahan bakar nabati, baru biodiesel yang memenuhi target peta jalan; bioetanol E5 masih uji coba.",
+      "en": "Only biodiesel has met the biofuel roadmap; E5 bioethanol is still on trial.",
+      "zh": "各类生物燃料中仅生物柴油达到路线图目标，E5乙醇仍在试验。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Hambatan peremajaan sawit meliputi legalitas lahan, bibit, tenaga kerja, dan modal.",
+      "en": "Replanting is held back by land legality, planting material, labour and capital.",
+      "zh": "重植受土地合法性、种苗、劳动力和资金制约。"
+     },
+     "hlm": 34
+    },
+    {
+     "teks": {
+      "id": "Untuk menambah hasil tanpa membuka lahan baru, penulis mengusulkan kebun sawit diremajakan sedikit demi sedikit, sekitar 4 persen luas per tahun.",
+      "en": "To keep yields up without clearing new land, the author proposes replanting oil palm gradually, about 4 percent of the area each year.",
+      "zh": "为在不开垦新地的前提下保持产量，作者建议分批更新油棕园，每年约占面积的4%。"
+     },
+     "hlm": 34
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-jetp-cipp",
+   "judul": "Just Energy Transition Partnership Indonesia: Comprehensive Investment and Policy Plan 2023",
+   "penerbit": "Sekretariat JETP Indonesia (dibentuk Pemerintah Indonesia dan International Partners Group)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2023-11",
+   "url_pdf": "https://jetp-id.org/storage/official-jetp-cipp-2023-vshare_f_en-1700532655.pdf",
+   "url_hal": "https://jetp-id.org/cipp",
+   "bahasa": "en",
+   "halaman": 334,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "pembiayaan",
+    "jaringan",
+    "kebijakan",
+    "surya",
+    "panas-bumi"
+   ],
+   "ringkas": {
+    "id": "Rencana investasi dan kebijakan JETP untuk sektor listrik on-grid: target emisi dan porsi energi terbarukan 2030, lima fokus investasi, kebutuhan dana, dan aspek keadilan.",
+    "en": "The JETP investment and policy plan for the on-grid power sector: 2030 emission and renewable targets, five investment areas, financing needs and just transition.",
+    "zh": "JETP针对并网电力部门的投资与政策计划：2030年排放与可再生能源目标、五大投资领域、资金需求和公正转型。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "250",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Batas emisi listrik on-grid 2030 dalam skenario JETP (target)",
+      "en": "On-grid power emissions cap in 2030, JETP scenario (target)",
+      "zh": "JETP情景2030年并网电力排放上限（目标）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 26
+    },
+    {
+     "nilai": "44",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam produksi listrik 2030 (target)",
+      "en": "Renewable share of generation in 2030 (target)",
+      "zh": "2030年可再生能源发电占比（目标）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 26
+    },
+    {
+     "nilai": "97,1",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Kebutuhan investasi minimum 2023-2030 (perkiraan)",
+      "en": "Minimum investment need 2023-2030 (estimate)",
+      "zh": "2023-2030年最低投资需求（估计）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 27
+    },
+    {
+     "nilai": "580,3",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Kebutuhan investasi 2023-2050 (perkiraan)",
+      "en": "Investment need 2023-2050 (estimate)",
+      "zh": "2023-2050年投资需求（估计）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 27
+    },
+    {
+     "nilai": "40,4",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan energi terbarukan variabel sampai 2030 (rencana)",
+      "en": "Variable renewables built by 2030 (plan)",
+      "zh": "到2030年波动性可再生能源新增（规划）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 27
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Komitmen awal 20 miliar dolar AS hanya menutup sekitar seperlima kebutuhan sampai 2030.",
+      "en": "The initial US$20 billion covers only about a fifth of needs to 2030.",
+      "zh": "最初的200亿美元仅覆盖到2030年需求的约五分之一。"
+     },
+     "hlm": 27
+    },
+    {
+     "teks": {
+      "id": "Pembangkit captive di luar jaringan tidak masuk cakupan rencana ini dan akan dikaji terpisah.",
+      "en": "Off-grid captive power is outside the plan and to be studied separately.",
+      "zh": "离网自备电厂不在本计划范围内，另行研究。"
+     },
+     "hlm": 27
+    },
+    {
+     "teks": {
+      "id": "Kelompok kerja teknis menilai mencapai semua target bersama mungkin tidak realistis.",
+      "en": "The technical working group judged that meeting all joint targets may not be realistic.",
+      "zh": "技术工作组认为同时实现全部联合目标可能不现实。"
+     },
+     "hlm": 26
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-sndc2025",
+   "judul": "Second Nationally Determined Contribution Republic of Indonesia 2025",
+   "penerbit": "Kementerian Lingkungan Hidup/BPLH, Republik Indonesia",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025-10",
+   "url_pdf": "https://kemenlh.go.id/dashboard/public/storage/publications/tV0vWoIlaWLykUZjyQrKpK8408r5TGUHB8NhtJMk.pdf",
+   "url_hal": "https://kemenlh.go.id/publikasi/detail/50",
+   "bahasa": "en",
+   "halaman": 56,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Komitmen iklim Indonesia untuk 2031-2035 yang memakai tahun acuan 2019, dengan proyeksi puncak emisi sekitar 2030 dan sasaran bauran energi terbarukan menurut PP 40/2025.",
+    "en": "Indonesia climate pledge for 2031-2035 using a 2019 reference year, projecting peak emissions around 2030 and citing the renewable mix targets of Regulation 40/2025.",
+    "zh": "印尼2031-2035年气候承诺，以2019年为基准年，预计排放约在2030年达峰，并引用第40/2025号条例的可再生能源占比目标。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1.345.707",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Perkiraan emisi puncak 2030 skenario LCCP_L (proyeksi)",
+      "en": "Peak emissions in 2030, LCCP_L scenario (projection)",
+      "zh": "LCCP_L情景2030年峰值排放（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "1.257.717",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Emisi 2035 skenario LCCP_L (proyeksi)",
+      "en": "Emissions in 2035, LCCP_L scenario (projection)",
+      "zh": "LCCP_L情景2035年排放（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "19-23",
+     "satuan": "%",
+     "label": {
+      "id": "Sasaran porsi energi baru dan terbarukan dalam pasokan energi primer 2030",
+      "en": "Target new and renewable share of primary energy, 2030",
+      "zh": "2030年新能源和可再生能源一次能源占比目标"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 16
+    },
+    {
+     "nilai": "70-72",
+     "satuan": "%",
+     "label": {
+      "id": "Sasaran porsi energi baru dan terbarukan 2060",
+      "en": "Target new and renewable share, 2060",
+      "zh": "2060年占比目标"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 16
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Emisi Indonesia diperkirakan memuncak pada 2030 lalu turun menuju 2035.",
+      "en": "Emissions are expected to peak by 2030 and fall by 2035.",
+      "zh": "预计排放2030年达峰，2035年下降。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Net zero diharapkan tercapai pada 2060 dalam skenario yang selaras dengan 1,5 derajat.",
+      "en": "Net zero is expected by 2060 under the 1.5 degree compatible scenario.",
+      "zh": "在与1.5度相容情景下预计2060年实现净零。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Perpres 112/2022 disebut sebagai kerangka untuk menarik investasi energi terbarukan.",
+      "en": "Regulation 112/2022 is cited as the framework to attract renewable investment.",
+      "zh": "第112/2022号总统条例被列为吸引可再生能源投资的框架。"
+     },
+     "hlm": 16
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-ge-netzero",
+   "judul": "A Green Economy for a Net-Zero Future: How Indonesia can build back better after COVID-19 with the Low Carbon Development Initiative (LCDI), Summary for Policymakers",
+   "penerbit": "Kementerian PPN/Bappenas (Low Carbon Development Initiative)",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2021",
+   "url_pdf": "https://newclimateeconomy.net/sites/default/files/2023-11/Exsum-GE-Report-Lowres-29-Sept.pdf",
+   "url_hal": "https://newclimateeconomy.net/sites/default/files/2023-11/Exsum-GE-Report-Lowres-29-Sept.pdf",
+   "bahasa": "en",
+   "halaman": 12,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "karbon",
+    "pembiayaan",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Ringkasan kebijakan skenario net zero Indonesia pada 2045, 2050, atau 2060 dan dampaknya pada pertumbuhan, pendapatan, lapangan kerja, dan emisi.",
+    "en": "Policy summary of net zero scenarios for 2045, 2050 or 2060 and their effects on growth, income, jobs and emissions.",
+    "zh": "关于2045、2050或2060年净零情景对增长、收入、就业和排放影响的决策摘要。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "1,8-2,2",
+     "satuan": "juta lapangan kerja",
+     "label": {
+      "id": "Tambahan lapangan kerja 2030 pada skenario net zero 2050 (proyeksi)",
+      "en": "New jobs in 2030 under net zero 2050 (projection)",
+      "zh": "2050净零情景下2030年新增就业（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "87-96",
+     "satuan": "miliar ton CO2e",
+     "label": {
+      "id": "Emisi yang dihindari 2021-2060 (proyeksi)",
+      "en": "Emissions avoided 2021-2060 (projection)",
+      "zh": "2021-2060年避免排放（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "30,9",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan emisi 2030 terhadap kasus acuan pada skenario net zero 2045 (proyeksi)",
+      "en": "2030 emission cut against reference, net zero 2045 (projection)",
+      "zh": "2045净零情景2030年较参考情景减排（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "40.000",
+     "satuan": "jiwa",
+     "label": {
+      "id": "Nyawa yang bisa diselamatkan pada 2045 berkat udara lebih bersih (proyeksi)",
+      "en": "Lives saved in 2045 from cleaner air (projection)",
+      "zh": "2045年因空气改善可挽救生命（预测）"
+     },
+     "tahun": 2045,
+     "jenis": "proyeksi",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Skenario net zero mengganti bahan bakar fosil dengan energi bersih, termasuk nuklir, dan menghapus subsidi fosil pada 2030.",
+      "en": "Net zero scenarios replace fossil fuels with clean energy including nuclear and end fossil subsidies by 2030.",
+      "zh": "净零情景以含核能的清洁能源替代化石燃料，并于2030年取消化石补贴。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Dua pertiga pengurangan emisi ada di sektor energi.",
+      "en": "Two thirds of the avoided emissions are in energy.",
+      "zh": "三分之二的减排来自能源部门。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Sektor berkarbon tinggi akan kehilangan pekerjaan sehingga perlu kebijakan transisi yang adil.",
+      "en": "High carbon sectors would shed jobs, calling for targeted just transition policy.",
+      "zh": "高碳部门将减少岗位，需公正转型政策。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-igrk2024",
+   "judul": "Laporan Inventarisasi Gas Rumah Kaca (GRK) dan Monitoring, Pelaporan, Verifikasi (MPV) Tahun 2024",
+   "penerbit": "Kementerian Lingkungan Hidup dan Kehutanan",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2024-12",
+   "url_pdf": "https://kemenlh.go.id/dashboard/public/storage/reports/izH4Jz57sTGzXaTLSEgoyfUsQD8SHQCUwjTj7NHd.pdf",
+   "url_hal": "https://kemenlh.go.id/dashboard/public/storage/reports/izH4Jz57sTGzXaTLSEgoyfUsQD8SHQCUwjTj7NHd.pdf",
+   "bahasa": "id",
+   "halaman": 169,
+   "wilayah": "indonesia",
+   "topik": [
+    "karbon",
+    "data-statistik",
+    "bioenergi",
+    "efisiensi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Inventarisasi emisi gas rumah kaca nasional sampai tahun 2023 beserta capaian aksi mitigasi yang dilaporkan. Sektor energi dirinci per aksi, termasuk biodiesel, pembangkit terbarukan, dan co-firing.",
+    "en": "The national greenhouse gas inventory up to 2023, with reported mitigation results. The energy sector is broken down by action, including biodiesel, renewable power and co-firing.",
+    "zh": "截至2023年的国家温室气体清单及减缓行动成效。能源部门按行动细分，包括生物柴油、可再生能源发电和混烧。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1.360.346,59",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca Indonesia 2023",
+      "en": "Indonesia greenhouse gas emissions, 2023",
+      "zh": "2023年印尼温室气体排放"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "752.279,84",
+     "satuan": "Gg CO2e",
+     "label": {
+      "id": "Emisi sektor energi Indonesia 2023",
+      "en": "Indonesia energy sector emissions, 2023",
+      "zh": "2023年印尼能源部门排放"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "55,30",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi sektor energi dalam emisi nasional 2023",
+      "en": "Energy sector share of national emissions, 2023",
+      "zh": "2023年能源部门占全国排放比重"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 58
+    },
+    {
+     "nilai": "143.155.878",
+     "satuan": "ton CO2e",
+     "label": {
+      "id": "Penurunan emisi terverifikasi sektor energi dari aksi mitigasi 2023",
+      "en": "Verified energy sector emission reduction from mitigation actions, 2023",
+      "zh": "2023年能源部门经核查的减排量"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 135
+    },
+    {
+     "nilai": "31.960.912",
+     "satuan": "ton CO2e",
+     "label": {
+      "id": "Penurunan emisi dari pemanfaatan biodiesel 2023",
+      "en": "Emission reduction from biodiesel use, 2023",
+      "zh": "2023年生物柴油带来的减排量"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 136
+    },
+    {
+     "nilai": "1.052.383",
+     "satuan": "ton CO2e",
+     "label": {
+      "id": "Penurunan emisi dari co-firing biomassa 2023",
+      "en": "Emission reduction from biomass co-firing, 2023",
+      "zh": "2023年生物质混烧减排量"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 136
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi kini sumber emisi terbesar, lebih dari separuh total nasional pada 2023.",
+      "en": "Energy is now the largest emitter, more than half of the national total in 2023.",
+      "zh": "能源现为最大排放源，2023年超过全国总量的一半。"
+     },
+     "hlm": 58
+    },
+    {
+     "teks": {
+      "id": "Emisi sektor energi naik 3,43 persen dibanding 2022.",
+      "en": "Energy sector emissions rose 3.43 percent from 2022.",
+      "zh": "能源部门排放较2022年增长3.43%。"
+     },
+     "hlm": 58
+    },
+    {
+     "teks": {
+      "id": "Aksi energi terbarukan menyumbang sekitar separuh penurunan emisi sektor energi 2023, dengan biodiesel sebagai penyumbang terbesar.",
+      "en": "Renewable energy actions delivered about half of the 2023 energy sector reductions, with biodiesel the largest single item.",
+      "zh": "可再生能源行动约占2023年能源部门减排的一半，其中生物柴油贡献最大。"
+     },
+     "hlm": 136
+    }
+   ]
+  },
+  {
+   "id": "pemerintah-id-lakin-den2024",
+   "judul": "Laporan Kinerja Sekretariat Jenderal Dewan Energi Nasional Tahun 2024",
+   "penerbit": "Sekretariat Jenderal Dewan Energi Nasional",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2025",
+   "url_pdf": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-sekjen-den-tahun-2024.pdf",
+   "url_hal": "https://www.esdm.go.id/id/publikasi/laporan-kinerja",
+   "bahasa": "id",
+   "halaman": 107,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan kinerja lembaga pendukung Dewan Energi Nasional untuk 2024. Memuat indeks ketahanan energi, ringkasan neraca energi, pembaruan Kebijakan Energi Nasional, dan pendampingan rencana umum energi daerah.",
+    "en": "The 2024 performance report of the National Energy Council secretariat. It covers the energy resilience index, an energy balance summary, the update of the National Energy Policy and support for provincial energy plans.",
+    "zh": "国家能源委员会秘书处2024年度绩效报告，涵盖能源韧性指数、能源平衡摘要、国家能源政策修订以及对省级能源规划的支持。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "6,69",
+     "satuan": "indeks",
+     "label": {
+      "id": "Indeks Ketahanan Energi Indonesia 2024, kategori tahan",
+      "en": "Indonesia Energy Resilience Index 2024, rated resilient",
+      "zh": "2024年印尼能源韧性指数（评级：有韧性）"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "13,3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi baru dan terbarukan dalam bauran energi nasional 2023, naik dari 12,3% pada 2022",
+      "en": "New and renewable share of the national energy mix in 2023, up from 12.3% in 2022",
+      "zh": "2023年新能源和可再生能源在全国能源结构中的占比（2022年为12.3%）"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "775",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Produksi batu bara Indonesia 2023",
+      "en": "Indonesia coal production, 2023",
+      "zh": "2023年印尼煤炭产量"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "32",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pasokan BBM yang diimpor 2023",
+      "en": "Imported share of oil fuel supply, 2023",
+      "zh": "2023年成品油供应中的进口占比"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "33",
+     "satuan": "Perda",
+     "label": {
+      "id": "Peraturan daerah rencana umum energi daerah yang sudah ditetapkan dengan pendampingan",
+      "en": "Provincial energy plan regulations enacted with council support",
+      "zh": "在委员会支持下已颁布的省级能源总体规划条例"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 35
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Ketahanan energi dinilai membaik, tetapi kilang, produksi minyak, substitusi LPG, cadangan penyangga, dan energi terbarukan masih perlu digarap.",
+      "en": "Resilience has improved, yet refining capacity, oil output, LPG substitution, buffer reserves and renewables still need work.",
+      "zh": "能源韧性有所改善，但炼油能力、石油产量、液化石油气替代、缓冲储备和可再生能源仍需加强。"
+     },
+     "hlm": 29
+    },
+    {
+     "teks": {
+      "id": "Sasaran 23 persen energi terbarukan pada 2025 disebut masih perlu perhatian serius.",
+      "en": "The report says the 23 percent renewable target for 2025 still needs serious attention.",
+      "zh": "报告称2025年可再生能源占比23%的目标仍需高度重视。"
+     },
+     "hlm": 57
+    },
+    {
+     "teks": {
+      "id": "Sebagian provinsi mulai merevisi Perda rencana energinya agar selaras dengan kebijakan pusat dan capaian setempat.",
+      "en": "Some provinces have begun revising their energy plan regulations to match national policy and local progress.",
+      "zh": "部分省份已开始修订能源规划条例，以对接中央政策和本地进展。"
+     },
+     "hlm": 36
+    }
+   ]
+  }
+ ]
+}

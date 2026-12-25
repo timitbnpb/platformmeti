@@ -34,7 +34,7 @@ function tabProv() {
     { label: t("hdr.c.terpasang"), num: true, v: (r) => r.terpasang ?? -1, f: (r) => (r.terpasang != null ? esc(num(r.terpasang, 0)) : "-") },
     { label: t("hdr.c.proyek"), num: true, v: (r) => r.n, f: (r) => esc(num(r.n, 0)) },
     { label: t("hdr.c.mw_proyek"), num: true, v: (r) => r.mw, f: (r) => esc(num(r.mw, 0)) },
-    { label: t("hdr.c.bukti"), v: () => "", f: () => bukti("via-pihak-ketiga", { sumber: "topik/hidro.json", tanggal: B.tp?.diperbarui || "" }) },
+    { label: t("hdr.c.bukti"), v: () => "", f: () => bukti("via-pihak-ketiga", { tanggal: B.tp?.diperbarui || "" }) },
   ], baris: barisProv() });
 }
 function tabDas() {

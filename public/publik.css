@@ -200,6 +200,7 @@ body[data-halaman="beranda"] .jm-halaman{padding-inline:clamp(16px,4vw,32px)}
 .jm-tl-item:hover{border-color:var(--accent)}
 .jm-tl-jn{grid-area:jn;display:inline-flex;align-items:center;min-width:64px;justify-content:center;min-height:24px;padding:0 8px;border-radius:6px;font:700 var(--t-label)/1 var(--display);letter-spacing:normal;text-transform:none;background:color-mix(in srgb,var(--data1) 20%,var(--card));color:var(--head)}
 .jm-jn-pp{background:color-mix(in srgb,var(--data2) 22%,var(--card))}.jm-jn-perpres{background:color-mix(in srgb,var(--data3) 26%,var(--card))}.jm-jn-permen{background:color-mix(in srgb,var(--data4) 30%,var(--card))}
+.jm-jn-kepmen{background:color-mix(in srgb,var(--data4) 18%,var(--card))}.jm-jn-ojk{background:color-mix(in srgb,var(--data2) 14%,var(--card))}
 .jm-jn-perda{background:color-mix(in srgb,var(--data5) 24%,var(--card))}.jm-jn-keppres,.jm-jn-inpres,.jm-jn-lainnya,.jm-jn-perppu{background:var(--surface)}
 .jm-tl-no{grid-area:no;border:0;background:none;padding:0;font:700 var(--t-body)/var(--lh-rapat) var(--display);color:var(--ink);cursor:pointer;white-space:nowrap}
 .jm-tl-item:hover .jm-tl-no,.jm-tl-no:hover{text-decoration:underline;text-underline-offset:3px}

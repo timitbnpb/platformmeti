@@ -25,7 +25,7 @@ const rekam = {
   proyek: (b) => ({ id: b.id, nama: namaProyek(b), lain: [b.nama, ...(b.nama_lain || [])], tek: b.teknologi, prov: b.lokasi?.provinsi, mw: (b.kapasitas || []).find((c) => /^MWp?$/.test(c.satuan))?.nilai, st: b.status?.[0]?.nilai }),
   org: (b) => ({ id: b.id, nama: b.nama, lain: [b.nama, b.singkatan, ...(b.nama_lain || [])], logo: b.logo, kat: b.kategori?.label }),
   orang: (b) => ({ id: b.id, nama: [b.gelar, b.nama].filter(Boolean).join(" "), lain: [b.nama], org: b.organisasi_id, id_lama: b.id_lama }),
-  regulasi: (b) => ({ id: b.id, nama: b.judul, lain: [], kode: `${KODE_REG[b.jenis] || String(b.jenis || "").toUpperCase()} ${b.nomor}/${b.tahun}`, tgl: b.tanggal_ditetapkan, status: b.status, pdf: b.url_pdf, sumber: b.url_sumber }),
+  regulasi: (b) => ({ id: b.id, nama: b.judul, lain: [], kode: b.tahun ? `${KODE_REG[b.jenis] || String(b.jenis || "").toUpperCase()} ${b.nomor}/${b.tahun}` : String(b.nomor), tgl: b.tanggal_ditetapkan, status: b.status, pdf: b.url_pdf, sumber: b.url_sumber }),
   event: (b) => ({ id: b.slug, nama: b.judul, lain: [], ada: !!b.slug, tgl: b.tanggal }),
   dokumen: (b) => ({ id: b.id, nama: b.judul, lain: [], tgl: b.tanggal, jenis: b.jenis, penerbit: b.penerbit }),
   program: (b) => ({ id: b.id, nama: b.nama, lain: [b.nama] }),
@@ -57,7 +57,7 @@ export const rinci = (j, kunci) => { const r = cari(j, kunci); return r && RUTE[
 const KODE_PROV = new Set(Object.values(PROV).map((k) => String(k)));
 const NAMA_PROV = new Map(Object.entries(PROV).map(([n, k]) => [String(k), n]));
 export const kodeProvinsi = (v) => { const s = String(v ?? "").trim(); return KODE_PROV.has(s) ? s : PROV[s.toLowerCase()] != null ? String(PROV[s.toLowerCase()]) : null; };
-export const namaProvinsiKode = (k) => NAMA_PROV.get(String(k))?.replace(/\b[a-z]/g, (c) => c.toUpperCase()) ?? String(k);
+export const namaProvinsiKode = (k) => NAMA_PROV.get(String(k))?.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/^Dki /, "DKI ").replace(/^Di /, "DI ") ?? String(k);
 
 /* ---------- penggambar ---------- */
 const ikonKecil = (j, r, kunci) => {
@@ -89,7 +89,7 @@ export function naikkan(akar = document) {
     const j = e.dataset.tautJ;
     if (j !== "provinsi" && j !== "teknologi" && !idx[j]) continue;
     const h = bangun(j, e.dataset.tautK, e.textContent || undefined);
-    if (h.startsWith("<a")) e.outerHTML = h; else if (!h.startsWith("<span")) e.removeAttribute("data-taut-j");
+    if (h.startsWith("<a")) e.outerHTML = h; else if (!h.startsWith("<span")) { e.removeAttribute("data-taut-j"); e.textContent ||= e.dataset.tautK; } /* tidak ada di indeks: namanya tetap tampil sebagai teks */
   }
 }
 export const tautProyek = (v, teks) => bangun("proyek", v, teks);

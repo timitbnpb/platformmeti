@@ -1,9 +1,11 @@
 /* /profil-saya: profil sendiri ala halaman profil profesional. Kepala bersampul + foto bulat yang bisa diklik, kolom kiri berisi bagian baca-saja,
    kolom kanan ringkasan (kelengkapan, KTA, pengaturan). Semua sunting lewat satu <dialog> per bagian; satu API (/api/profil/saya), server tetap menghakimi.
    INP: dialog berisi form kecil dan sinkron; daftar organisasi/proyek (besar) dimuat malas hanya saat kolomnya difokuskan. */
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { t, bahasa, tanggal, tanggalDariUnix, jam, angka } from "/i18n.js";
 import { api, esc, ikon, galatTeks, pesanHtml, hantuHtml, debounce, nanti, GalatApi } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
+import { kelengkapan } from "/saya_cocok.js";
 import { exHtml } from "/inti/komponen.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { pasangPilih } from "/inti/pilih.js";
@@ -204,16 +206,11 @@ async function kirimGantiSurel() {
 }
 
 /* ---------- samping ---------- */
-function kelengkapan() {
-  const p = S.p;
-  return [
-    ["foto", !!p.foto, "ganti-foto", ""], ["jabatan", !!(p.jabatan && p.instansi), "buka", "diri"], ["lokasi", !!(p.kota || p.kode_prov), "buka", "diri"],
-    ["bio", !!p.bio, "buka", "bio"], ["keahlian", !!p.keahlian?.length, "buka", "ahli"], ["pengalaman", daftarRw("pengalaman").length > 0, "tambah-rw", "pengalaman"],
-    ["pendidikan", daftarRw("pendidikan").length > 0, "tambah-rw", "pendidikan"], ["tautan", !!Object.keys(p.tautan || {}).length, "buka", "tautan"],
-  ];
-}
+/* satu daftar periksa dengan /saya (saya_cocok.js); di sini tiap butir diberi aksinya */
+const AKSI_LK = { foto: ["ganti-foto", ""], jabatan: ["buka", "diri"], organisasi: ["buka", "diri"], lokasi: ["buka", "diri"], bio: ["buka", "bio"], keahlian: ["buka", "ahli"], riwayat: ["tambah-rw", "pengalaman"], tautan: ["buka", "tautan"] };
+const daftarLengkap = () => kelengkapan(S.p).map(([id, ok]) => [id, ok, ...AKSI_LK[id]]);
 function gambarSamping() {
-  const p = S.p, k = kelengkapan(), n = Math.round((k.filter((x) => x[1]).length / k.length) * 100);
+  const p = S.p, k = daftarLengkap(), n = Math.round((k.filter((x) => x[1]).length / k.length) * 100);
   const data = (aksi, v) => (aksi === "buka" ? `data-bag="${v}"` : aksi === "tambah-rw" ? `data-jenis="${v}"` : "");
   const lk = kartu("daftar", "pf.lengkap.judul", `<p class="ps-persen"><b>${esc(t("pf.lengkap", { n }))}</b></p>
     <ul class="ps-cek">${k.map(([id, ok, aksi, v]) => `<li><button type="button" class="ps-cek-b${ok ? " ok" : ""}" data-aksi="${aksi}" ${data(aksi, v)}><span class="ps-cek-m">${ok ? ikon("centang", 14) : ""}</span><span>${esc(t("pf.lk." + id))}</span></button></li>`).join("")}</ul>`);
@@ -482,7 +479,7 @@ async function hapusFoto() {
 
 /* ---------- kolom bersaran (sumber dimuat malas: indeks nama organisasi, proyek 390 KB; hasil dibatasi 8 baris) ---------- */
 const SUMBER = {
-  org: async () => (S.orgs ??= fetch("/data/org_nama.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: x.nama }))).catch(() => [])),
+  org: async () => (S.orgs ??= namaOrganisasi().then((b) => b.map(([id, nama]) => ({ id, nama }))).catch(() => [])),
   proyek: async () => (S.proyek ??= fetch("/data/proyek.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: namaProyek(x) }))).catch(() => [])),
 };
 function pasangCombo(input, daftarEl, sumber, pilih) {

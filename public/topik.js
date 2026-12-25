@@ -18,10 +18,10 @@ function hubHtml(ind) {
   const n = ind.topik;
   const kartu = n.map((x) => {
     const nama = L(S.ui.topik[x.id].nama), ket = L(S.ui.topik[x.id].ket);
-    const angka = (x.angka || []).slice(0, 3).map((a) => `<li><b>${esc(a.nilai == null ? "-" : typeof a.nilai === "string" ? a.nilai : num(a.nilai, a.d || 0))}${a.satuan ? `<small>${esc(L(a.satuan))}</small>` : ""}</b><span>${esc(a.label ? L(a.label) : u(a.k))}</span></li>`).join("");
+    const angka = (x.angka || []).slice(0, 3).map((a) => `<li><b>${esc(a.nilai == null ? "-" : typeof a.nilai === "number" ? num(a.nilai, a.d || 0) : tok(a.nilai))}${a.satuan && typeof a.nilai !== "string" ? `<small>${esc(L(a.satuan))}</small>` : ""}</b><span>${esc(a.label ? L(a.label) : u(a.k))}</span></li>`).join("");
     const gambar = x.foto ? `<img src="${esc(x.foto)}" alt="" width="640" height="360" loading="lazy" decoding="async" data-galat="hapus">` : "";
     return `<a class="jm-tp-kt" href="${esc(rumahTopik(x.id))}" data-st="${esc(x.status)}"><div class="jm-tp-kt-foto jm-batik">${gambar}<span class="jm-tp-kt-ik">${ikonTek(x.ikon)}</span>${pilu("st." + x.status, x.status === "lengkap" ? "ok" : x.status === "terisi" ? "info" : "warn").replace("jm-pil ", "jm-pil jm-tp-kt-st ")}</div>
-      <div class="jm-tp-kt-isi"><h2>${esc(nama)}</h2><p>${esc(ket)}</p>${angka ? `<ul class="jm-tp-kt-angka">${angka}</ul>` : `<p class="jm-bantu">${esc(u("sedang"))}</p>`}<small>${esc(x.bab ? u("kartu.bab") + ": " + num(x.bab) : u("kartu.sumber"))}</small></div></a>`;
+      <div class="jm-tp-kt-isi"><h2>${esc(nama)}</h2><p>${esc(ket)}</p>${angka ? `<ul class="jm-tp-kt-angka">${angka}</ul>` : `<p class="jm-bantu">${esc(u("sedang"))}</p>`}${x.bab ? "" : `<small>${esc(u("kartu.sumber"))}</small>`}</div></a>`;
   }).join("");
   return `<div class="jm-tp-kisi-hub">${kartu}</div>`;
 }
@@ -30,7 +30,8 @@ async function hub() {
   if (!ind) throw new Error("data");
   const lengkap = ind.topik.filter((x) => x.status === "lengkap").length, disusun = ind.topik.filter((x) => x.status === "disusun").length;
   $("judul").textContent = u("hub.judul"); $("jawab").textContent = u("hub.lead");
-  khSisi("#kh", { ubin: [{ ikon: "topik", nilai: num(ind.topik.length), label: u("hub.u.topik") }, { ikon: "centang", nilai: num(lengkap), label: u("hub.u.lengkap") }, { ikon: "peringatan", nilai: num(disusun), label: u("hub.u.disusun") }] });
+  // hitungan lengkap dan sedang disusun hanya berarti bila ada topik yang belum lengkap
+  khSisi("#kh", { ubin: [{ ikon: "topik", nilai: num(ind.topik.length), label: u("hub.u.topik") }, ...(lengkap < ind.topik.length ? [{ ikon: "centang", nilai: num(lengkap), label: u("hub.u.lengkap") }, { ikon: "peringatan", nilai: num(disusun), label: u("hub.u.disusun") }] : [])] });
   document.title = u("hub.eyebrow") + " | " + t("jm.merek");
   $("isi").innerHTML = hubHtml(ind);
 }

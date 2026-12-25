@@ -1,12 +1,15 @@
-/* /angin: angin (PLTB darat dan lepas pantai) ujung ke ujung. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (ang_<nama>.js).
+/* /angin: angin (PLTB darat dan lepas pantai). Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (ang_<nama>.js).
    Data baru: angin.json (rujukan id + butir bersumber); data lama dirujuk saat runtime (ang_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, buktiS, proyekBayu, jumlahMw } from "/ang_umum.js";
 
 const TAB = [
-  { k: "potensi", ikon: "peta" }, { k: "proyek", ikon: "proyek" }, { k: "rantai", ikon: "pabrik" }, { k: "biaya", ikon: "kalkulator" }, { k: "lelang", ikon: "lelang" },
-  { k: "logistik", ikon: "kapal" }, { k: "kebijakan", ikon: "palu" }, { k: "isu", ikon: "peringatan" }, { k: "pemain", ikon: "gedung" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "potensi", ikon: "peta", g: "sumber" },
+  { k: "proyek", ikon: "proyek", g: "proyek" },
+  { k: "rantai", ikon: "pabrik", g: "rantai" }, { k: "logistik", ikon: "kapal", g: "rantai" },
+  { k: "biaya", ikon: "kalkulator", g: "aturan" }, { k: "lelang", ikon: "lelang", g: "aturan" }, { k: "kebijakan", ikon: "palu", g: "aturan" },
+  { k: "pemain", ikon: "gedung", g: "pelaku" }, { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=" + ({ ringkasan: "bayu", dasar: "bayu" })[d.k] : "/ang_" + d.k + ".js" }));
 function kepala() {
   const A = B.ang, P = proyekBayu(), op = P.filter((x) => x.status === "beroperasi"), pot = A ? A.potensi.darat_gw.nilai + A.potensi.lepas_gw.nilai : 0, terp = A?.potensi.terpasang_mw[0], rup = A?.potensi.target.find((x) => x.k === "ruptl");

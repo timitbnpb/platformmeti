@@ -1,0 +1,1183 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-mck-sea-bauran": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "batubara",
+      "nama": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤炭"
+      }
+     },
+     {
+      "k": "minyak",
+      "nama": {
+       "id": "Minyak",
+       "en": "Oil",
+       "zh": "石油"
+      }
+     },
+     {
+      "k": "gas",
+      "nama": {
+       "id": "Gas",
+       "en": "Gas",
+       "zh": "天然气"
+      }
+     },
+     {
+      "k": "hidro",
+      "nama": {
+       "id": "Hidro",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "w": 0
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Terbarukan lain",
+       "en": "Other renewables",
+       "zh": "其他可再生能源"
+      },
+      "w": 6
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Energi primer (6 negara)",
+       "en": "Primary energy (6 countries)",
+       "zh": "一次能源（6国）"
+      },
+      "minyak": 41,
+      "batubara": 29,
+      "gas": 20
+     },
+     {
+      "label": {
+       "id": "Listrik (4 negara)",
+       "en": "Electricity (4 countries)",
+       "zh": "电力（4国）"
+      },
+      "batubara": 46,
+      "gas": 29,
+      "hidro": 15,
+      "lain": 9
+     }
+    ],
+    "ringkas": {
+     "nilai": 46
+    }
+   }
+  },
+  "lp-mck-sea-surya-angin": {
+   "hasil": {
+    "kepA": {
+     "id": "2022",
+     "en": "2022",
+     "zh": "2022"
+    },
+    "kepB": {
+     "id": "Kebutuhan 2030",
+     "en": "Need in 2030",
+     "zh": "2030年需求"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "a": 40,
+      "b": 255
+     },
+     {
+      "label": {
+       "id": "Angin",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "a": 6,
+      "b": 40
+     }
+    ],
+    "ringkas": {
+     "nilai": 255
+    }
+   }
+  },
+  "lp-mck-sea-kapasitas-terbarukan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Vietnam",
+      "v": 27
+     },
+     {
+      "label": "Thailand",
+      "v": 23
+     },
+     {
+      "label": {
+       "id": "Indonesia (laporan)",
+       "en": "Indonesia (report)",
+       "zh": "印尼（报告）"
+      },
+      "v": 12
+     }
+    ],
+    "ringkas": {
+     "nilai": 12
+    }
+   },
+   "kita": {
+    "id": "pangsa_kapasitas_terbarukan",
+    "label": {
+     "id": "Indonesia, data platform 2024",
+     "en": "Indonesia, platform data 2024",
+     "zh": "印尼，平台数据2024年"
+    },
+    "kolom": "v"
+   }
+  },
+  "lp-mck-sea-permintaan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Indonesia",
+      "v": 30
+     },
+     {
+      "label": "Thailand",
+      "v": 19
+     },
+     {
+      "label": "Vietnam",
+      "v": 16
+     },
+     {
+      "label": "Malaysia",
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 7
+     }
+    ],
+    "ringkas": {
+     "nilai": 30,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-mck-laju-surya": {
+   "hasil": {
+    "kepA": {
+     "id": "Rata-rata 2016-2021",
+     "en": "2016-2021 average",
+     "zh": "2016-2021年均"
+    },
+    "kepB": {
+     "id": "Kebutuhan 2021-2030",
+     "en": "2021-2030 need",
+     "zh": "2021-2030年需求"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Afrika",
+       "en": "Africa",
+       "zh": "非洲"
+      },
+      "a": 1,
+      "b": 16
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "a": 2,
+      "b": 6
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "a": 46,
+      "b": 80
+     },
+     {
+      "label": {
+       "id": "Uni Eropa",
+       "en": "European Union",
+       "zh": "欧盟"
+      },
+      "a": 14,
+      "b": 50
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "a": 8,
+      "b": 67
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "a": 6,
+      "b": 9
+     },
+     {
+      "label": {
+       "id": "Amerika Latin",
+       "en": "Latin America",
+       "zh": "拉丁美洲"
+      },
+      "a": 5,
+      "b": 14
+     },
+     {
+      "label": {
+       "id": "Timur Tengah",
+       "en": "Middle East",
+       "zh": "中东"
+      },
+      "a": 3,
+      "b": 20
+     },
+     {
+      "label": {
+       "id": "Asia Tenggara",
+       "en": "Southeast Asia",
+       "zh": "东南亚"
+      },
+      "a": 4,
+      "b": 26
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "a": 12,
+      "b": 40
+     }
+    ],
+    "ringkas": {
+     "nilai": 6.4,
+     "nama": {
+      "id": "Asia Tenggara",
+      "en": "Southeast Asia",
+      "zh": "东南亚"
+     }
+    }
+   }
+  },
+  "lp-mck-fosil-wilayah": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Afrika",
+       "en": "Africa",
+       "zh": "非洲"
+      },
+      "v": 90
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "v": 87
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 83
+     },
+     {
+      "label": {
+       "id": "Uni Eropa",
+       "en": "European Union",
+       "zh": "欧盟"
+      },
+      "v": 70
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 90
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "v": 85
+     },
+     {
+      "label": {
+       "id": "Amerika Latin",
+       "en": "Latin America",
+       "zh": "拉丁美洲"
+      },
+      "v": 70
+     },
+     {
+      "label": {
+       "id": "Timur Tengah",
+       "en": "Middle East",
+       "zh": "中东"
+      },
+      "v": 99
+     },
+     {
+      "label": {
+       "id": "Asia Tenggara",
+       "en": "Southeast Asia",
+       "zh": "东南亚"
+      },
+      "v": 90
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "v": 81
+     }
+    ],
+    "ringkas": {
+     "nilai": 90,
+     "nama": {
+      "id": "Asia Tenggara",
+      "en": "Southeast Asia",
+      "zh": "东南亚"
+     }
+    }
+   }
+  },
+  "lp-mck-cadangan-nikel": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "v": 21
+     },
+     {
+      "label": "Indonesia",
+      "v": 21
+     },
+     {
+      "label": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      },
+      "v": 16
+     },
+     {
+      "label": {
+       "id": "Rusia",
+       "en": "Russia",
+       "zh": "俄罗斯"
+      },
+      "v": 8
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 5
+     },
+     {
+      "label": {
+       "id": "Kaledonia Baru",
+       "en": "New Caledonia",
+       "zh": "新喀里多尼亚"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Kanada",
+       "en": "Canada",
+       "zh": "加拿大"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Lainnya",
+       "en": "Others",
+       "zh": "其他"
+      },
+      "v": 21
+     }
+    ],
+    "ringkas": {
+     "nilai": 21,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-mck-bess-segmen": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "u",
+      "nama": {
+       "id": "Skala utilitas",
+       "en": "Utility scale",
+       "zh": "公用事业级"
+      },
+      "w": 5
+     },
+     {
+      "k": "c",
+      "nama": {
+       "id": "Komersial dan industri",
+       "en": "Commercial and industrial",
+       "zh": "工商业"
+      }
+     },
+     {
+      "k": "r",
+      "nama": {
+       "id": "Rumah tangga",
+       "en": "Residential",
+       "zh": "户用"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": "2023",
+      "u": 72,
+      "c": 21,
+      "r": 7
+     },
+     {
+      "label": "2024",
+      "u": 74,
+      "c": 19,
+      "r": 7
+     },
+     {
+      "label": "2025",
+      "u": 76,
+      "c": 18,
+      "r": 6
+     },
+     {
+      "label": "2026",
+      "u": 78,
+      "c": 16,
+      "r": 5
+     },
+     {
+      "label": "2027",
+      "u": 81,
+      "c": 14,
+      "r": 5
+     },
+     {
+      "label": "2028",
+      "u": 83,
+      "c": 13,
+      "r": 4
+     },
+     {
+      "label": "2029",
+      "u": 85,
+      "c": 11,
+      "r": 4
+     },
+     {
+      "label": "2030",
+      "u": 86,
+      "c": 10,
+      "r": 4
+     }
+    ],
+    "ringkas": {
+     "nilai": 86
+    }
+   }
+  },
+  "lp-mck-hidrogen-biaya": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Perkiraan lama",
+       "en": "Earlier estimate",
+       "zh": "此前估计"
+      },
+      "a": 4,
+      "b": 5
+     },
+     {
+      "label": {
+       "id": "Realisasi 2022",
+       "en": "Actual 2022",
+       "zh": "2022年实际"
+      },
+      "a": 5,
+      "b": 6.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 25
+    }
+   }
+  },
+  "lp-mck-abatmen-sektor": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Logistik",
+       "en": "Logistics",
+       "zh": "物流"
+      },
+      "a": 60,
+      "b": 80
+     },
+     {
+      "label": {
+       "id": "Mesin, otomotif, dirgantara",
+       "en": "Machinery, automotive, aerospace",
+       "zh": "机械、汽车与航空航天"
+      },
+      "a": 50,
+      "b": 60
+     },
+     {
+      "label": {
+       "id": "Kimia dan pertanian",
+       "en": "Chemicals and agriculture",
+       "zh": "化工与农业"
+      },
+      "a": 45,
+      "b": 45
+     },
+     {
+      "label": {
+       "id": "Tambang, minyak, dan gas",
+       "en": "Mining, oil and gas",
+       "zh": "采矿与油气"
+      },
+      "a": 40,
+      "b": 50
+     },
+     {
+      "label": {
+       "id": "Perjalanan",
+       "en": "Travel",
+       "zh": "旅行"
+      },
+      "a": 30,
+      "b": 40
+     },
+     {
+      "label": {
+       "id": "Barang konsumen",
+       "en": "Consumer goods",
+       "zh": "消费品"
+      },
+      "a": 30,
+      "b": 40
+     },
+     {
+      "label": {
+       "id": "Baterai dan semikonduktor",
+       "en": "Batteries and semiconductors",
+       "zh": "电池与半导体"
+      },
+      "a": 20,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "Farmasi dan kesehatan",
+       "en": "Pharma and health",
+       "zh": "医药与健康"
+      },
+      "a": 15,
+      "b": 25
+     },
+     {
+      "label": {
+       "id": "Logam dan material",
+       "en": "Metals and materials",
+       "zh": "金属与材料"
+      },
+      "a": 15,
+      "b": 15
+     }
+    ],
+    "ringkas": {
+     "nilai": 80,
+     "nama": {
+      "id": "Logistik",
+      "en": "Logistics",
+      "zh": "物流"
+     }
+    }
+   }
+  },
+  "lp-mck-hemat-capex-eropa": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "alat",
+      "nama": {
+       "id": "Turbin, atau modul dan inverter",
+       "en": "Turbines, or modules and inverters",
+       "zh": "风机，或组件与逆变器"
+      }
+     },
+     {
+      "k": "pendukung",
+      "nama": {
+       "id": "Komponen pendukung",
+       "en": "Balance of plant",
+       "zh": "配套部件"
+      }
+     },
+     {
+      "k": "jaringan",
+      "nama": {
+       "id": "Sambungan jaringan",
+       "en": "Grid connection",
+       "zh": "并网"
+      }
+     },
+     {
+      "k": "umum",
+      "nama": {
+       "id": "Biaya umum proyek",
+       "en": "Project overheads",
+       "zh": "项目管理费用"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "PLTB darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "alat": 2.4,
+      "pendukung": 1.8,
+      "jaringan": 1.2,
+      "umum": 0.6
+     },
+     {
+      "label": {
+       "id": "PLTS",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "alat": 0.6,
+      "pendukung": 2.0,
+      "jaringan": 0.8,
+      "umum": 0.6
+     }
+    ],
+    "ringkas": {
+     "nilai": 10
+    }
+   }
+  },
+  "lp-mck-skala-2050": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "kali",
+      "judul": {
+       "id": "Kelipatan",
+       "en": "Multiple",
+       "zh": "倍数"
+      }
+     },
+     {
+      "k": "a",
+      "judul": {
+       "id": "2020",
+       "en": "2020",
+       "zh": "2020"
+      },
+      "d": 1
+     },
+     {
+      "k": "b",
+      "judul": {
+       "id": "2050",
+       "en": "2050",
+       "zh": "2050"
+      },
+      "d": 0
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "CO2 ditangkap (juta ton)",
+       "en": "CO2 captured (million t)",
+       "zh": "二氧化碳捕集（百万吨）"
+      },
+      "kali": 190,
+      "a": 40,
+      "b": 7600
+     },
+     {
+      "label": {
+       "id": "Permintaan baterai (TWh)",
+       "en": "Battery demand (TWh)",
+       "zh": "电池需求（太瓦时）"
+      },
+      "kali": 70,
+      "a": 0.2,
+      "b": 14
+     },
+     {
+      "label": {
+       "id": "Produksi hidrogen (juta ton)",
+       "en": "Hydrogen output (million t)",
+       "zh": "氢产量（百万吨）"
+      },
+      "kali": 6,
+      "a": 90,
+      "b": 530
+     },
+     {
+      "label": {
+       "id": "Pemasangan terbarukan (GW per tahun)",
+       "en": "Renewable installs (GW per year)",
+       "zh": "可再生能源新增（吉瓦/年）"
+      },
+      "kali": 4,
+      "a": 250,
+      "b": 1000
+     }
+    ],
+    "ringkas": {
+     "nilai": 190
+    }
+   }
+  },
+  "lp-mck-ppa-per-jam": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Rata-rata jaringan",
+       "en": "Grid average",
+       "zh": "电网平均"
+      },
+      "a": 350,
+      "b": 380
+     },
+     {
+      "label": {
+       "id": "Surya, setara tahunan",
+       "en": "Solar, annual matching",
+       "zh": "光伏年度匹配"
+      },
+      "a": 200,
+      "b": 210
+     },
+     {
+      "label": {
+       "id": "Angin, setara tahunan",
+       "en": "Wind, annual matching",
+       "zh": "风电年度匹配"
+      },
+      "a": 110,
+      "b": 120
+     },
+     {
+      "label": {
+       "id": "Bersih 24/7",
+       "en": "24/7 clean",
+       "zh": "全天候清洁电力"
+      },
+      "a": 0,
+      "b": 0
+     }
+    ],
+    "ringkas": {
+     "nilai": 200
+    }
+   }
+  },
+  "lp-mck-tenaga-surya-angin": {
+   "hasil": {
+    "kepA": {
+     "id": "2021",
+     "en": "2021",
+     "zh": "2021"
+    },
+    "kepB": {
+     "id": "2030",
+     "en": "2030",
+     "zh": "2030"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Lapangan: pembangunan",
+       "en": "Field: development and construction",
+       "zh": "现场：开发与建设"
+      },
+      "a": 383,
+      "b": 1479
+     },
+     {
+      "label": {
+       "id": "Lapangan: operasi dan pemeliharaan",
+       "en": "Field: operations and maintenance",
+       "zh": "现场：运维"
+      },
+      "a": 441,
+      "b": 2129
+     },
+     {
+      "label": {
+       "id": "Kantor: pembangunan",
+       "en": "Office: development and construction",
+       "zh": "办公室：开发与建设"
+      },
+      "a": 73,
+      "b": 273
+     },
+     {
+      "label": {
+       "id": "Kantor: operasi dan pemeliharaan",
+       "en": "Office: operations and maintenance",
+       "zh": "办公室：运维"
+      },
+      "a": 286,
+      "b": 1352
+     }
+    ],
+    "ringkas": {
+     "nilai": 5232
+    }
+   }
+  },
+  "lp-mck-gangguan-trafo": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "1",
+      "v": 26.1
+     },
+     {
+      "label": "2",
+      "v": 18.8
+     },
+     {
+      "label": "3",
+      "v": 10.1
+     },
+     {
+      "label": "4",
+      "v": 13.0
+     },
+     {
+      "label": "5",
+      "v": 8.7
+     },
+     {
+      "label": "6",
+      "v": 7.2
+     },
+     {
+      "label": "7",
+      "v": 8.7
+     },
+     {
+      "label": "8",
+      "v": 2.9
+     },
+     {
+      "label": "9",
+      "v": 2.9
+     },
+     {
+      "label": "10",
+      "v": 1.4
+     }
+    ],
+    "ringkas": {
+     "nilai": 45
+    }
+   }
+  },
+  "lp-mck-celah-hidrogen": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "ada",
+      "nama": {
+       "id": "Sudah terisi",
+       "en": "Covered",
+       "zh": "已覆盖"
+      }
+     },
+     {
+      "k": "celah",
+      "nama": {
+       "id": "Celah",
+       "en": "Gap",
+       "zh": "缺口"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Produksi",
+       "en": "Production",
+       "zh": "生产"
+      },
+      "ada": 150,
+      "celah": 150
+     },
+     {
+      "label": {
+       "id": "Transmisi, distribusi, simpan",
+       "en": "Transmission, distribution, storage",
+       "zh": "输配与储存"
+      },
+      "ada": 35,
+      "celah": 165
+     },
+     {
+      "label": {
+       "id": "Pemakaian akhir",
+       "en": "End use",
+       "zh": "终端应用"
+      },
+      "ada": 55,
+      "celah": 145
+     }
+    ],
+    "ringkas": {
+     "nilai": 460
+    }
+   }
+  },
+  "lp-mck-lahan-angin": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Cocok menurut tata guna",
+       "en": "Suitable by land use",
+       "zh": "按土地用途适宜"
+      },
+      "v": 51
+     },
+     {
+      "label": {
+       "id": "Layak teknis",
+       "en": "Technically feasible",
+       "zh": "技术可行"
+      },
+      "v": 48
+     },
+     {
+      "label": {
+       "id": "Lolos pertimbangan lingkungan",
+       "en": "Passes environmental screen",
+       "zh": "通过环境筛选"
+      },
+      "v": 32
+     },
+     {
+      "label": {
+       "id": "Sesuai aturan",
+       "en": "Allowed by regulation",
+       "zh": "符合法规"
+      },
+      "v": 16
+     },
+     {
+      "label": {
+       "id": "Lolos semua batasan",
+       "en": "Passes all constraints",
+       "zh": "通过全部限制"
+      },
+      "v": 9
+     }
+    ],
+    "ringkas": {
+     "nilai": 9
+    }
+   }
+  },
+  "lp-mck-akuisisi-jaringan": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "sea",
+      "nama": {
+       "id": "Asia Tenggara",
+       "en": "Southeast Asia",
+       "zh": "东南亚"
+      }
+     },
+     {
+      "k": "eu",
+      "nama": {
+       "id": "Eropa",
+       "en": "Europe",
+       "zh": "欧洲"
+      }
+     },
+     {
+      "k": "au",
+      "nama": {
+       "id": "Asia Utara",
+       "en": "North Asia",
+       "zh": "北亚"
+      }
+     },
+     {
+      "k": "am",
+      "nama": {
+       "id": "Amerika Utara",
+       "en": "North America",
+       "zh": "北美"
+      }
+     },
+     {
+      "k": "al",
+      "nama": {
+       "id": "Amerika Latin",
+       "en": "Latin America",
+       "zh": "拉丁美洲"
+      }
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Lainnya",
+       "en": "Others",
+       "zh": "其他"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": "2015",
+      "eu": 52,
+      "au": 17,
+      "am": 11,
+      "al": 10,
+      "sea": 5,
+      "lain": 6
+     },
+     {
+      "label": "2016",
+      "eu": 45,
+      "au": 21,
+      "am": 15,
+      "al": 12,
+      "sea": 3,
+      "lain": 4
+     },
+     {
+      "label": "2017",
+      "eu": 51,
+      "au": 18,
+      "am": 11,
+      "al": 12,
+      "sea": 2,
+      "lain": 6
+     },
+     {
+      "label": "2018",
+      "eu": 39,
+      "au": 21,
+      "am": 12,
+      "al": 22,
+      "sea": 1,
+      "lain": 5
+     },
+     {
+      "label": "2019",
+      "eu": 43,
+      "au": 23,
+      "am": 17,
+      "al": 10,
+      "sea": 3,
+      "lain": 5
+     }
+    ],
+    "ringkas": {
+     "nilai": 3
+    }
+   }
+  }
+ }
+}

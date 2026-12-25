@@ -7,6 +7,7 @@
 // 403/429 = host itu dihentikan untuk sisa jalan (bukan memaksa); dicatat di gagal.jsonl.
 // Foto HANYA dari halaman resmi perusahaan (host sama dengan situs). Tanpa foto resmi = kosong, tidak dicari di tempat lain.
 // Pengurus hasil heuristik teks halaman (ekstraksi:'heuristik'); wajib ditinjau kurator sebelum tampil publik.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -14,7 +15,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { BENIH, TABEL_MODUL, SUMBER_BENIH } from './perusahaan_seed.mjs';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'data-panen/perusahaan');

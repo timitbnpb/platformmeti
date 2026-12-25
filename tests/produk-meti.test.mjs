@@ -9,7 +9,7 @@ import { bangunIndeks } from "../scripts/pipa/indeks_cari.mjs";
 const baca = (f) => readFileSync(new URL("../" + f, import.meta.url), "utf8");
 const json = (f) => JSON.parse(baca(f));
 const D = json("public/data/produk_meti.json");
-const JENIS = ["masukan", "roadmap", "siaran", "sikap", "profil"];
+const JENIS = ["masukan", "roadmap", "siaran", "kegiatan", "sikap", "profil"];
 const HALAMAN = new Set(["beranda", "isu", "regulasi", "program", "teknologi", "bidang"]);
 
 test("berkas terbit sama dengan keluaran pembangun (tanpa tangan)", () => assert.deepEqual(D, bangun()));

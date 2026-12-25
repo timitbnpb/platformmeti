@@ -157,7 +157,7 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
   cahaya("siang");
   return {
     kanvas, sorot, urai: setUrai, sudut, cahaya, buang,
-    aliran(nyala) { alir = !!nyala && !!gerak; minta(); },
+    aliran: (nyala) => { alir = !!nyala && !!gerak; minta(); },
     /** dipakai uji dan pembuat gambar: gambar sekarang juga, kembalikan angka render */
     ukur() { renderer.render(adegan, kamera); return { segitiga: renderer.info.render.triangles, panggilan: renderer.info.render.calls, tekstur: renderer.info.memory.textures, geometri: renderer.info.memory.geometries }; },
     potret(tipe = "image/webp", mutu = 0.82) { renderer.render(adegan, kamera); return kanvas.toDataURL(tipe, mutu); },

@@ -118,3 +118,8 @@ test("halaman topik: berkas CSS/JS ada dan tanpa pustaka luar", () => {
   for (const f of ["/topik.css", "/topik.js"]) assert.ok(h.includes(f) && existsSync("public" + f));
   assert.doesNotMatch(h, /<(script|link)[^>]+(src|href)="https?:/i);
 });
+
+test("indeks topik: tiap angka kartu punya nilai (teks seperti rentang tahun tidak hilang)", () => {
+  const d = JSON.parse(readFileSync(new URL("../public/data/topik/indeks.json", import.meta.url), "utf8"));
+  for (const t of d.topik) for (const a of t.angka) assert.ok(a.nilai !== null && a.nilai !== "", t.id);
+});

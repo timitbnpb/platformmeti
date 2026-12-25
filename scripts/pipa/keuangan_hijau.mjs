@@ -2,6 +2,7 @@
 // public/data/keuangan_hijau.json (FITUR-200 H02-H09, H13, H14, H03): investasi publik EBT vs fosil, obligasi/sukuk hijau, JETP, skema hibah, pembanding ASEAN.
 //   node scripts/pipa/keuangan_hijau.mjs ambil   (jaringan: pxweb.irena.org; UA jujur, jeda >= 2 dtk) -> data/keuangan_hijau/pubfin.json
 //   node scripts/pipa/keuangan_hijau.mjs bangun  (offline; membaca berkas data publik yang sudah ada)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { ambil } from './_panen_sopan.mjs';
@@ -16,7 +17,7 @@ export const SUMBER = [
   { id: 's-pubfin', judul: 'IRENA Public Finance Database 2026 H2 dan OECD DAC (investasi publik, juta USD 2023), penerima Indonesia', penerbit: 'IRENA dan OECD', tahun: 2026, url: 'https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/', lisensi: 'IRENA: pemakaian nonkomersial dengan atribusi (syarat penggunaan IRENA); pemakaian komersial perlu izin tertulis', tingkat_bukti: 'resmi' },
   { id: 's-djppr', judul: '2025 Green Sukuk Allocation and Impact Report', penerbit: 'DJPPR Kemenkeu', tahun: 2025, url: 'https://www.djppr.kemenkeu.go.id', lisensi: 'Publikasi pemerintah terbuka; atribusi', tingkat_bukti: 'resmi' },
   { id: 's-jetp', judul: 'JETP Indonesia Portfolio Dashboard', penerbit: 'Sekretariat JETP Indonesia', tahun: 2026, url: 'https://jetp-id.org/portfolio-sub/index', lisensi: 'Publikasi Sekretariat JETP; hanya fakta dan angka', tingkat_bukti: 'resmi' },
-  { id: 's-pendanaan', judul: 'Tab Pendanaan METI (pendanaan.json): skema dan pendana', penerbit: 'Platform Jaringan METI', tahun: 2026, url: 'https://platformmeti.timitbnpb.workers.dev/direktori', lisensi: 'Data METI; sumber per baris', tingkat_bukti: 'kata-pihak' },
+  { id: 's-pendanaan', judul: 'Tab Pendanaan METI (pendanaan.json): skema dan pendana', penerbit: 'Platform Jaringan METI', tahun: 2026, url: `${ASAL}/direktori`, lisensi: 'Data METI; sumber per baris', tingkat_bukti: 'kata-pihak' },
   { id: 's-ember', judul: 'Our World in Data energy-data (Ember Yearly Electricity), baris ASEAN', penerbit: 'Ember via Our World in Data', tahun: 2026, url: 'https://github.com/owid/energy-data', lisensi: 'CC BY 4.0', tingkat_bukti: 'via-pihak-ketiga' },
 ];
 export const CELAH = [

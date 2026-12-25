@@ -10,6 +10,7 @@ export function dalam(d) {
     ruptlp: S('RUPTL PT PLN (Persero) 2025-2034: bagian II.2.6 dan III.1.3 (program PLTN: 19 elemen infrastruktur IAEA, penilaian INIR 2009 16 dari 19, 28 wilayah potensial hingga 70 GW), tabel penambahan pembangkit EBT (PLTN 250 MW 2032 dan 250 MW 2033; jumlah 500 MW), proyek 28 Sumatera-Bangka dan 23 Kalimantan; dibaca penuh dari PDF 8 Nov 2026', 'PT PLN (Persero); disahkan Kementerian ESDM', RUPTL_PDF, '2026-11-08', 2025, 'resmi'),
     rooppur: WIKI('Rooppur Nuclear Power Plant (Bangladesh: 2 x VVER-1200, 2,4 GWe; unit 1 mencapai kritikalitas Oktober 2026 menurut artikel)', 'Rooppur_Nuclear_Power_Plant'),
     akkuyu: WIKI('Akkuyu Nuclear Power Plant (Turki: dalam konstruksi, peluncuran resmi Apr 2015, reaktor pertama diharapkan 2026 setelah tertunda tiga tahun)', 'Akkuyu_Nuclear_Power_Plant'),
+    enerdata_vn: S('Vietnam approves agreement for 2.4 GW Ninh Thuan 1 nuclear power plant (27 Agustus 2026)', 'Enerdata', 'https://www.enerdata.net/publications/daily-energy-news/vietnam-approves-agreement-24-gw-ninh-thuan-1-nuclear-power-plant.html', '2026-11-08', 2026, 'media'),
     vnnuk: WIKI('Nuclear power in Vietnam (rencana ditangguhkan November 2016; 2022 menteri menyebut nuklir tren tak terelakkan)', 'Nuclear_power_in_Vietnam'),
     idnuk: WIKI('Nuclear power in Indonesia (Indonesia menandatangani NPT 2 Mar 1970, diratifikasi UU 8/1978 pada 18 Des 1978)', 'Nuclear_power_in_Indonesia'),
     iaea: S('IAEA, Milestones in the Development of a National Infrastructure for Nuclear Power (19 isu infrastruktur; dirujuk RUPTL 2025-2034)', 'International Atomic Energy Agency', 'https://www.iaea.org/publications/8009/milestones-in-the-development-of-a-national-infrastructure-for-nuclear-power', '2026-11-08', 2026, 'resmi'),
@@ -106,9 +107,9 @@ export function dalam(d) {
   d.bab['20'].baris.push(
     { negara: 'Bangladesh: Rooppur', iso2: 'BD', ukuran: T('2 x VVER-1200, 2,4 GWe', '2 x VVER-1200, 2.4 GWe'), status: T('Unit 1 kritis Okt 2026 menurut artikel', 'Unit 1 critical Oct 2026 per the article'), catatan: T('Pembangkit nuklir pertama Bangladesh', 'Bangladesh\'s first nuclear plant') },
     { negara: 'Turki: Akkuyu', iso2: 'TR', ukuran: T('sekitar 10 persen listrik bila rampung', 'about 10 percent of electricity when complete'), status: T('Konstruksi; tertunda tiga tahun', 'Under construction; delayed three years'), catatan: T('Peluncuran resmi Apr 2015', 'Official launch Apr 2015') },
-    { negara: 'Vietnam', iso2: 'VN', ukuran: T('-', '-'), status: T('Rencana ditangguhkan Nov 2016; 2022 menteri menyebut nuklir tren tak terelakkan', 'Plans suspended Nov 2016; in 2022 a minister called nuclear an inevitable trend'), catatan: T('Pembanding ASEAN', 'ASEAN comparison') },
+    { negara: 'Vietnam', iso2: 'VN', ukuran: T('Ninh Thuan 1: 2,4 GW', 'Ninh Thuan 1: 2.4 GW'), status: T('Dilanjutkan sesudah ditangguhkan 2016; Ninh Thuan 1 (2,4 GW) disetujui parlemen 27 Agustus 2026', 'Resumed after the 2016 suspension; Ninh Thuan 1 (2.4 GW) approved by parliament on 27 August 2026'), catatan: T('Pembanding ASEAN', 'ASEAN comparison') },
   );
-  d.bab['20'].per = 10; pakaiSumber(d, '20', 'rooppur', 'akkuyu', 'vnnuk');
+  d.bab['20'].per = 10; pakaiSumber(d, '20', 'rooppur', 'akkuyu', 'vnnuk', 'enerdata_vn');
   const rpt = d.bab['8'].baris.length; void rpt;
   denganKode(d.bab['8'], 'wilayah');
   d.bab['8'].catatan = T('Kode BPS dari public/data/kelistrikan.json. RUPTL menyebut 28 wilayah potensial dan sistem Sumatera dan Kalimantan untuk PLTN awal; daftar 13 wilayah ini berasal dari sumber ESDM di naskah.', 'BPS codes from public/data/kelistrikan.json. RUPTL cites 28 potential regions and the Sumatra and Kalimantan systems for the first plants; this list of 13 regions comes from the Energy Ministry sources in the text.');

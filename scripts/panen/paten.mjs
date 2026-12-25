@@ -27,9 +27,9 @@ export function barisDariLens(h, organisasi = []) {
 
 async function utama() {
   const token = process.env.LENS_API_TOKEN, baris = [], celah = [];
-  celah.push('PATENTSCOPE WIPO: tidak ada API terbuka tanpa akun (pencarian JSF bersesi, hasil via AJAX); tidak dipanen otomatis.');
-  celah.push('PDKI DJKI (pdki-indonesia.dgip.go.id): gerbang pengalihan 302 tanpa data publik yang dapat dibaca skrip.');
-  celah.push('Lens.org: penelusuran web dilarang robots; Patent API butuh token (LENS_API_TOKEN). ' + (token ? '' : 'Token tidak ada: tidak ada paten terambil.'));
+  celah.push('PATENTSCOPE WIPO: tidak ada API terbuka tanpa akun (pencarian JSF bersesi, hasil via AJAX); belum diambil.');
+  celah.push('PDKI DJKI (pdki-indonesia.dgip.go.id): gerbang pengalihan 302 tanpa data publik yang dapat dibaca otomatis.');
+  celah.push('Lens.org: penelusuran otomatis tidak diizinkan dan API paten memerlukan akses khusus' + (token ? '.' : ', sehingga belum ada paten dari sumber ini.'));
   if (token) {
     const organisasi = bacaRef('public/data/organisasi.json').baris;
     const q = { query: { bool: { must: [{ terms: { 'class_cpc.symbol': ['Y02E', 'H01L31', 'F03D', 'H01M'] } }], should: [{ term: { 'applicant.residence': 'ID' } }, { term: { jurisdiction: 'ID' } }], minimum_should_match: 1 } }, size: 500, include: ['lens_id', 'biblio', 'year_published', 'jurisdiction', 'legal_status', 'publication_type'] };

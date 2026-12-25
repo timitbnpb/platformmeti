@@ -39,7 +39,7 @@ test('negaraDari, jagaNilai, fasilitas multinegara tidak dijumlahkan, obligasi I
   const r = { id: 'x', nama: 'Climate Investor One', pemberi: 'Green Climate Fund', nilai_usd: 8e8, satuan_nilai: 's', tahun: 2020, status: 'Pipeline', sumber_url: 'https://a.id', tanggal: '2026-11-08', tingkat_bukti: 'resmi' };
   assert.equal(proyekDariIati(r).nilai_usd, undefined);
   assert.equal(proyekDariIati({ ...r, nama: 'Proyek PLTS', pemberi: 'ADB', porsi_energi_persen: 50 }).nilai_usd, 4e8);
-  assert.equal(proyekDariObligasi({ instrumen: 'o', penerbit: 'P', nilai: 1815, satuan_nilai: 'IDR miliar', tahun: 2024, sumber_url: 'https://a.id', tanggal: 't', tingkat_bukti: 'resmi' }).nilai_usd, 1815e9 / KURS.usd_idr | 0 || Math.round(1815e9 / KURS.usd_idr));
+  assert.equal(proyekDariObligasi({ instrumen: 'o', penerbit: 'P', nilai: 1815, satuan_nilai: 'IDR miliar', tahun: 2024, sumber_url: 'https://a.id', tanggal: 't', tingkat_bukti: 'resmi' }).nilai_usd, Math.round(1815e9 / KURS.usd_idr));
   assert.equal(rakitNegara([{ id: 'a', pemberi_ref: 'DE-1', pemberi: 'BMZ', nilai_usd: 5, nama: 'n', sumber_url: 'u' }])[0].iso2, 'DE');
 });
 test('pendana: peringkat urut, jumlah sama dengan proyek, MW hanya bila tertaut, tanpa angka karangan', () => {

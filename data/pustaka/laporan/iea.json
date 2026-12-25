@@ -1,0 +1,3284 @@
+{
+ "laporan": [
+  {
+   "id": "iea-nze-indonesia",
+   "judul": "An Energy Sector Roadmap to Net Zero Emissions in Indonesia",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2022-09",
+   "url_pdf": "https://www.iea.org/files/b496b141-8c3b-47fc-adb2-90740eb0b3b8/AnEnergySectorRoadmaptoNetZeroEmissionsinIndonesia.pdf",
+   "url_hal": "https://www.iea.org/reports/an-energy-sector-roadmap-to-net-zero-emissions-in-indonesia",
+   "bahasa": "en",
+   "halaman": 232,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "surya",
+    "panas-bumi",
+    "mineral",
+    "pembiayaan",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Peta jalan yang disusun IEA bersama Kementerian ESDM untuk mencapai emisi nol bersih Indonesia paling lambat 2060. Efisiensi energi, listrik terbarukan, dan elektrifikasi transportasi menjadi pengungkit utama sampai 2030, dengan syarat reformasi kontrak pembangkit, subsidi, dan lelang.",
+    "en": "A roadmap prepared by the IEA with Indonesia's energy ministry for reaching net zero by 2060 or sooner. Efficiency, renewable power and transport electrification are the main levers to 2030, conditional on reform of power contracts, subsidies and auctions.",
+    "zh": "IEA与印尼能源和矿产资源部合作编制的路线图，目标是最迟2060年实现净零排放。到2030年的主要抓手是能效、可再生电力和交通电气化，前提是改革电力合同、补贴和招标制度。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "25",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya dan angin Indonesia lebih dari angka ini pada 2030, skenario APS (proyeksi)",
+      "en": "Solar PV and wind capacity in Indonesia exceeds this by 2030 in the APS (projection)",
+      "zh": "印尼到2030年光伏和风电装机超过该值（APS情景预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 17
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi batu bara dalam bauran pembangkitan Indonesia saat laporan terbit",
+      "en": "Coal share of Indonesia power generation at time of publication",
+      "zh": "报告发布时印尼发电结构中煤电占比"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "600",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi CO2 sektor energi Indonesia, 2021",
+      "en": "Indonesia energy sector CO2 emissions, 2021",
+      "zh": "2021年印尼能源部门二氧化碳排放量"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "25",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Investasi pembangkit terbarukan dan jaringan pada 2030, skenario APS (proyeksi)",
+      "en": "Investment in renewables generation and grids in 2030, APS (projection)",
+      "zh": "2030年可再生发电和电网投资（APS情景预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 18
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi penurunan emisi sektor energi sampai 2030 dari efisiensi, terbarukan, dan elektrifikasi (proyeksi)",
+      "en": "Share of energy sector emissions cuts to 2030 from efficiency, renewables and electrification (projection)",
+      "zh": "到2030年能效、可再生能源和电气化贡献的能源部门减排份额（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 16
+    },
+    {
+     "nilai": "190",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "CO2 yang ditangkap dengan CCUS di Indonesia pada 2060 (proyeksi)",
+      "en": "CO2 captured with CCUS in Indonesia in 2060 (projection)",
+      "zh": "2060年印尼CCUS捕集的二氧化碳量（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 18
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tanpa reformasi, proyek surya dan angin berisiko kalah bersaing dengan batu bara dan gas; hasil lelang di Indonesia dua kali lebih mahal daripada negara berkembang sebanding.",
+      "en": "Without reform, solar and wind risk being uncompetitive with coal and gas; Indonesian auction results were twice as costly as in comparable emerging economies.",
+      "zh": "如不改革，光伏和风电可能难以与煤电和气电竞争；印尼的招标价格是可比新兴经济体的两倍。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Pada 2050 dalam APS, Jawa mengimpor hampir separuh listriknya dari pulau tetangga, sehingga transmisi bawah laut antarwilayah diperlukan.",
+      "en": "By 2050 in the APS, Java imports nearly half its electricity from neighbouring islands, which requires undersea inter-regional transmission.",
+      "zh": "在APS情景下，到2050年爪哇近一半电力来自邻近岛屿，因此需要跨区域海底输电。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Sekitar 85% ekspor batu bara Indonesia menuju negara yang punya target nol bersih, sehingga prospek ekspor jangka panjang tidak pasti.",
+      "en": "About 85% of Indonesian coal exports go to countries with net zero targets, clouding long-term export prospects.",
+      "zh": "印尼约85%的煤炭出口流向设定了净零目标的国家，长期出口前景存疑。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Nilai produksi mineral kritis Indonesia dapat melampaui 30 miliar USD per tahun pada 2030, tetapi sektor ini jauh lebih sedikit menyerap tenaga kerja daripada tambang batu bara.",
+      "en": "Indonesian critical mineral output could exceed USD 30 billion a year by 2030, but it employs far fewer people than coal mining.",
+      "zh": "到2030年印尼关键矿产产值可超过每年300亿美元，但其吸纳就业远低于煤炭开采。"
+     },
+     "hlm": 19
+    }
+   ]
+  },
+  {
+   "id": "iea-indonesia-power-system",
+   "judul": "Enhancing Indonesia's Power System: Pathways to meet the renewables targets in 2025 and beyond",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2022",
+   "url_pdf": "https://www.iea.org/files/247b5328-2cd7-4fbb-a800-dd1c71f6e562/EnhancingIndonesiasPowerSystem.pdf",
+   "url_hal": "https://www.iea.org/reports/enhancing-indonesias-power-system",
+   "bahasa": "en",
+   "halaman": 88,
+   "wilayah": "indonesia",
+   "topik": [
+    "jaringan",
+    "surya",
+    "kebijakan",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Kajian integrasi sistem untuk Jawa-Bali dan Sumatra: aset yang ada mampu menampung surya 10% pada 2025 tanpa tambahan jaringan atau baterai. Penghambat utamanya adalah kontrak take-or-pay yang kaku antara PLN, produsen listrik swasta, dan pemasok gas.",
+    "en": "A system integration study of Java-Bali and Sumatra finding existing assets can absorb a 10% solar share by 2025 without new grids or storage. The main barrier is inflexible take-or-pay contracts with independent producers and gas suppliers.",
+    "zh": "针对爪哇-巴厘和苏门答腊系统的并网研究认为，现有设施无需新增电网或储能即可在2025年容纳10%的光伏电量。主要障碍是与独立发电商和天然气供应商签订的缺乏弹性的照付不议合同。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "10",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik surya yang dapat ditampung sistem Jawa-Bali dan Sumatra pada 2025 (proyeksi skenario)",
+      "en": "Solar share that Java-Bali and Sumatra could accommodate by 2025 (scenario projection)",
+      "zh": "爪哇-巴厘和苏门答腊系统2025年可容纳的光伏电量占比（情景预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "17,7",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya yang diperlukan pada skenario utama 2025, dibandingkan 2,8 GW dalam RUPTL (proyeksi)",
+      "en": "Solar capacity needed in the central 2025 scenario versus 2.8 GW in the RUPTL (projection)",
+      "zh": "2025年核心情景所需光伏装机，RUPTL中仅为2.8吉瓦（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "14",
+     "satuan": "%",
+     "label": {
+      "id": "Pemangkasan (curtailment) surya tahunan di Sumatra pada skenario utama (proyeksi)",
+      "en": "Annual solar curtailment in Sumatra in the central scenario (projection)",
+      "zh": "核心情景下苏门答腊年度弃光率（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi permintaan listrik Indonesia di Jawa-Bali dan Sumatra",
+      "en": "Share of Indonesia electricity demand in Java-Bali and Sumatra",
+      "zh": "爪哇-巴厘和苏门答腊占印尼电力需求的比重"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "224",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi sektor listrik Indonesia, 2019",
+      "en": "Indonesia power sector emissions, 2019",
+      "zh": "2019年印尼电力部门排放量"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "14",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran listrik Indonesia, 2021",
+      "en": "Renewables share of Indonesia power mix, 2021",
+      "zh": "2021年印尼电力结构中可再生能源占比"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 10
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kewajiban take-or-pay mengurangi ruang bagi pembangkit terbarukan baru, termasuk hidro dan panas bumi, serta menaikkan biaya sistem.",
+      "en": "Take-or-pay obligations leave less room for any new renewables, including hydro and geothermal, and raise system costs.",
+      "zh": "照付不议义务压缩了包括水电和地热在内的新增可再生能源空间，并推高系统成本。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Kapasitas batu bara milik produsen swasta di Jawa-Bali setara dua pertiga beban puncak 2025; dengan jaminan serapan 60%, ruang bauran sangat terbatas.",
+      "en": "Coal IPP capacity in Java-Bali equals two-thirds of 2025 peak demand; with 60% guaranteed offtake the room in the mix is narrow.",
+      "zh": "爪哇-巴厘独立发电商煤电装机相当于2025年峰荷的三分之二，在60%保证购电量下发电结构空间很小。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Pembakaran bersama biomassa berisiko memperkuat dominasi batu bara, karena tiap satu unit energi biomassa memaksa sembilan unit batu bara masuk ke sistem.",
+      "en": "Biomass co-firing may entrench coal, since each unit of biomass energy forces nine units of coal into the system.",
+      "zh": "生物质混烧可能强化煤电主导，因为每一单位生物质能量会迫使九单位煤电进入系统。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Rekomendasinya: kontrak baru harus fleksibel, subsidi batu bara termasuk batas harga pasokan dicabut, dan surya ditempatkan di pusat perencanaan.",
+      "en": "It recommends flexible new contracts, removal of coal subsidies including the supply price cap, and placing solar at the centre of planning.",
+      "zh": "建议新合同具备灵活性、取消包括供应限价在内的煤炭补贴，并将光伏置于规划核心。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "iea-seaeo-2026",
+   "judul": "Southeast Asia Energy Outlook 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-06",
+   "url_pdf": "https://www.iea.org/files/b99d4ce3-3ed4-4d82-b274-bbedd46146b8/SoutheastAsiaEnergyOutlook2026.pdf",
+   "url_hal": "https://www.iea.org/reports/southeast-asia-energy-outlook-2026",
+   "bahasa": "en",
+   "halaman": 187,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "pembiayaan",
+    "kendaraan-listrik",
+    "bioenergi",
+    "panas-bumi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Prospek energi Asia Tenggara edisi 2026 dibaca setelah krisis pasokan akibat konflik Timur Tengah yang membuka kerentanan impor minyak dan gas. Energi terbarukan, elektrifikasi, dan efisiensi diposisikan sebagai pengurang risiko, dengan jaringan, penyimpanan, dan biaya modal sebagai penentu.",
+    "en": "The 2026 Southeast Asia outlook, written after the Middle East supply shock exposed oil and gas import dependence. Renewables, electrification and efficiency are presented as ways to cut that risk, with grids, storage and cost of capital as deciding factors.",
+    "zh": "2026年版东南亚能源展望，发布于中东冲突引发供应冲击、暴露油气进口依赖之后。报告认为可再生能源、电气化和能效是降低风险的手段，电网、储能和资本成本是关键。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "120",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas energi terbarukan Asia Tenggara, 2024",
+      "en": "Southeast Asia renewable capacity, 2024",
+      "zh": "2024年东南亚可再生能源装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "245",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Tagihan impor energi kawasan pada 2035 tanpa perubahan struktural (proyeksi)",
+      "en": "Regional energy import bill by 2035 without structural change (projection)",
+      "zh": "若无结构性变化，2035年该地区能源进口支出（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "20",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Asia Tenggara dalam pertumbuhan permintaan energi global sampai 2035, hampir sebesar angka ini (proyeksi)",
+      "en": "Southeast Asia share of global energy demand growth to 2035, nearly this level (projection)",
+      "zh": "到2035年东南亚占全球能源需求增量的比重，接近该值（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "50",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi jaringan dan penyimpanan per tahun pada 2050 untuk memenuhi target yang diumumkan, dari 13 miliar USD kini (proyeksi)",
+      "en": "Annual grid and storage investment in 2050 under announced pledges, up from USD 13 billion (projection)",
+      "zh": "按已宣布承诺，2050年电网与储能年投资，目前为130亿美元（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "19",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas energi terbarukan yang dilelang di Asia Tenggara pada 2025, hampir sebesar angka ini",
+      "en": "Renewable capacity awarded through auctions in Southeast Asia in 2025, almost this level",
+      "zh": "2025年东南亚通过招标授予的可再生能源容量（接近该值）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "120",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk Asia Tenggara tanpa akses memasak bersih",
+      "en": "Southeast Asians without access to clean cooking",
+      "zh": "东南亚缺乏清洁炊事的人口"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kapasitas terbarukan diproyeksikan hampir tiga kali lipat pada 2035 dengan kebijakan sekarang, atau lima kali lipat bila target yang diumumkan tercapai.",
+      "en": "On today's policies renewable capacity almost triples by 2035; meeting announced targets would make it five times larger.",
+      "zh": "按现行政策到2035年可再生装机预计接近三倍；若实现已宣布目标则增至五倍。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Indonesia menghasilkan hampir 90% batu bara kawasan dan memakai hampir separuh dari permintaan batu bara Asia Tenggara.",
+      "en": "Indonesia mines close to nine tenths of the region's coal and accounts for almost half of its coal use.",
+      "zh": "印尼产煤量占该地区近九成，煤炭消费约占东南亚近一半。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Biaya modal di sebagian besar Asia Tenggara sekitar dua kali lipat ekonomi maju dan Tiongkok, sehingga memperlambat terbarukan dan jaringan.",
+      "en": "Cost of capital in much of the region is about twice that in advanced economies and China, slowing renewables and grids.",
+      "zh": "该地区大部分国家资本成本约为发达经济体和中国的两倍，拖慢可再生能源和电网建设。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Penjualan kendaraan listrik lebih dari dua kali lipat pada 2025 menjadi sekitar setengah juta unit, hampir 20% penjualan.",
+      "en": "Around half a million EVs were sold in 2025, over double the previous year and close to a fifth of the market.",
+      "zh": "2025年电动汽车销量增长一倍以上，达约50万辆，占销量近20%。"
+     },
+     "hlm": 12
+    }
+   ]
+  },
+  {
+   "id": "iea-seaeo-2024",
+   "judul": "Southeast Asia Energy Outlook 2024",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-10",
+   "url_pdf": "https://www.iea.org/files/ac357b64-0020-421c-98d7-f5c468dadb0f/SoutheastAsiaEnergyOutlook2024.pdf",
+   "url_hal": "https://www.iea.org/reports/southeast-asia-energy-outlook-2024",
+   "bahasa": "en",
+   "halaman": 200,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "surya",
+    "bayu",
+    "pembiayaan",
+    "kendaraan-listrik",
+    "mineral",
+    "akses-listrik",
+    "efisiensi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Asia Tenggara diproyeksikan menyumbang lebih dari seperempat pertumbuhan permintaan energi dunia sampai 2035. Energi bersih tumbuh cepat, tetapi fosil masih naik pada kebijakan sekarang, sehingga investasi, jaringan, dan biaya modal perlu dibenahi.",
+    "en": "Southeast Asia is projected to deliver more than a quarter of global energy demand growth to 2035. Clean energy expands fast, yet fossil use still rises on current policies, so investment, grids and cost of capital need work.",
+    "zh": "预计到2035年东南亚将贡献全球能源需求增长的四分之一以上。清洁能源快速增长，但按现行政策化石能源仍在上升，需要解决投资、电网和资本成本问题。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "25",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Asia Tenggara dalam pertumbuhan permintaan energi dunia sampai 2035, lebih dari angka ini (proyeksi)",
+      "en": "Southeast Asia share of global energy demand growth to 2035, more than this (projection)",
+      "zh": "到2035年东南亚占全球能源需求增量的比重超过该值（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "2.000",
+     "satuan": "TWh",
+     "label": {
+      "id": "Permintaan listrik kawasan pada 2035 melampaui angka ini, dari lebih 1.300 TWh kini (proyeksi)",
+      "en": "Regional electricity demand tops this by 2035, up from over 1,300 TWh (projection)",
+      "zh": "到2035年该地区电力需求超过该值，目前为1300多太瓦时（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "105",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Subsidi konsumsi bahan bakar fosil Asia Tenggara, 2022",
+      "en": "Southeast Asia fossil fuel consumption subsidies, 2022",
+      "zh": "2022年东南亚化石燃料消费补贴"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "190",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Kebutuhan investasi energi bersih pada 2035 agar sejalan dengan target iklim kawasan, lima kali tingkat sekarang (proyeksi)",
+      "en": "Clean energy investment needed in 2035 to meet regional climate goals, five times today (projection)",
+      "zh": "为实现地区气候目标2035年所需清洁能源投资，为当前的五倍（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "2",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Asia Tenggara dalam belanja energi bersih dunia, 2023",
+      "en": "Southeast Asia share of global clean energy spending, 2023",
+      "zh": "2023年东南亚占全球清洁能源支出比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "50",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi rumah tangga Indonesia yang punya AC pada 2035, dari kurang 15% kini (proyeksi)",
+      "en": "Share of Indonesian households with air conditioning by 2035, from under 15% (projection)",
+      "zh": "到2035年印尼拥有空调的家庭比例，目前不足15%（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi terbarukan memenuhi lebih dari separuh tambahan permintaan listrik sampai 2035, tetapi laju kawasan tertinggal dari tren dunia.",
+      "en": "Renewables meet more than half of added electricity demand to 2035, but the region lags the global trend.",
+      "zh": "到2035年可再生能源满足一半以上的新增用电，但该地区增速落后于全球。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Armada batu bara kawasan rata-rata berumur di bawah 15 tahun, sehingga pensiun dini perlu dana dan strategi penghentian yang tertata.",
+      "en": "The regional coal fleet averages under 15 years old, so early retirement needs funding and a managed phase-out strategy.",
+      "zh": "该地区煤电机组平均机龄不足15年，提前退役需要资金和有序淘汰策略。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Indonesia dan Filipina bersama memasok sekitar 65% nikel tambang dunia, dan Indonesia diarahkan menjadi pusat baterai litium kawasan.",
+      "en": "Indonesia and the Philippines supply about 65% of mined nickel, and Indonesia is set to be a regional lithium-ion battery hub.",
+      "zh": "印尼和菲律宾合计供应全球约65%的镍矿，印尼有望成为地区锂电池中心。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Biaya modal proyek energi bersih di kawasan sedikitnya dua kali lipat ekonomi maju atau Tiongkok.",
+      "en": "Financing clean energy in the region costs at least double what it does in China or in advanced economies.",
+      "zh": "该地区清洁能源项目资本成本至少是发达经济体或中国的两倍。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "iea-surya-bayu-asean",
+   "judul": "Integrating Solar and Wind in Southeast Asia: Status and outlook for secure and efficient strategies",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-09",
+   "url_pdf": "https://www.iea.org/files/b0b39b60-8686-4043-b060-1f7655e7536c/IntegratingsolarandwindinSoutheastAsia.pdf",
+   "url_hal": "https://www.iea.org/reports/integrating-solar-and-wind-in-southeast-asia",
+   "bahasa": "en",
+   "halaman": 92,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "jaringan",
+    "penyimpanan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Sebagian besar negara ASEAN masih di tahap awal integrasi surya dan angin, sehingga porsinya bisa dinaikkan sampai 2030 dengan langkah murah tanpa perombakan sistem. Indonesia digolongkan berkesiapan menengah dan perlu menambah sumber fleksibilitas serta memperkuat jaringan.",
+    "en": "Most ASEAN members are still in early integration phases and can raise solar and wind shares to 2030 with low-cost measures and no major overhaul. Indonesia is rated mid-readiness and needs more flexibility resources and stronger grids.",
+    "zh": "多数东盟国家仍处于风光并网初期阶段，到2030年无需大规模改造即可用低成本措施提高风光占比。印尼属中等就绪水平，需增加灵活性资源并加强电网。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "20",
+     "satuan": "TW",
+     "label": {
+      "id": "Potensi teknis surya dan angin Asia Tenggara yang belum dimanfaatkan",
+      "en": "Untapped solar and wind technical potential in Southeast Asia",
+      "zh": "东南亚尚未开发的风光技术潜力"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "55",
+     "satuan": "kali",
+     "label": {
+      "id": "Potensi surya dan angin dibanding total kapasitas pembangkit kawasan saat ini",
+      "en": "Solar and wind potential relative to current regional generation capacity",
+      "zh": "风光潜力相当于该地区现有发电装机的倍数"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "7",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan permintaan listrik kawasan pada 2024, lebih dari angka ini",
+      "en": "Regional electricity demand growth in 2024, above this level",
+      "zh": "2024年该地区电力需求增速超过该值"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "90",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan biaya surya sejak 2010",
+      "en": "Fall in solar PV costs since 2010",
+      "zh": "2010年以来光伏成本降幅"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi fleksibilitas sistem Indonesia yang dipasok batu bara dan gas",
+      "en": "Share of Indonesia system flexibility supplied by coal and gas",
+      "zh": "印尼系统灵活性中由煤电和气电提供的比重"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Semua negara ASEAN kecuali Vietnam berada di tahap integrasi 1 sampai 2, dan sebagian besar diperkirakan tetap di sana sampai 2030.",
+      "en": "All ASEAN states except Viet Nam are in integration phases 1 and 2, and most are expected to remain there to 2030.",
+      "zh": "除越南外东盟各国均处于并网第1至2阶段，多数预计到2030年仍保持在该阶段。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Fleksibilitas pembangkit termal tertahan kontrak jual beli listrik dan bahan bakar jangka panjang berklausul take-or-pay.",
+      "en": "Thermal flexibility is held back by long-term power and fuel contracts with take-or-pay obligations.",
+      "zh": "火电灵活性受到带照付不议条款的长期购电和燃料合同限制。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Bila negara-negara di dunia mengejar janji iklimnya, investasi jaringan perlu dua kali lipat pada 2035 agar pasokan tetap aman.",
+      "en": "If countries get on track for their pledges, grid investment would need to double by 2035 to keep supply secure.",
+      "zh": "若各国兑现气候承诺，到2035年电网投资需翻番以保障供电安全。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Indonesia, Malaysia, dan Thailand disarankan membangun mekanisme pengadaan fleksibilitas dan mereformasi perencanaan sistem.",
+      "en": "Indonesia, Malaysia and Thailand are advised to build flexibility procurement and reform system planning.",
+      "zh": "建议印尼、马来西亚和泰国建立灵活性采购机制并改革系统规划。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iea-asean-security",
+   "judul": "ASEAN Energy Security Review",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026",
+   "url_pdf": "https://www.iea.org/files/655ea561-4041-472c-9076-1c91d4c92fd3/ASEANEnergySecurityReview.pdf",
+   "url_hal": "https://www.iea.org/reports/asean-energy-security-review",
+   "bahasa": "en",
+   "halaman": 131,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "mineral",
+    "efisiensi",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Tinjauan keamanan energi ASEAN setelah guncangan pasokan akibat konflik Timur Tengah, mencakup minyak, gas, batu bara, listrik, mineral kritis, dan efisiensi. Agenda bersamanya adalah diversifikasi pasokan, pemanfaatan sumber domestik, serta percepatan elektrifikasi dan efisiensi.",
+    "en": "A review of ASEAN energy security after the Middle East supply shock, covering oil, gas, coal, power, critical minerals and efficiency. The common agenda is diversified supply, more domestic resources, and faster electrification and efficiency.",
+    "zh": "在中东冲突引发供应冲击后对东盟能源安全的评估，涵盖石油、天然气、煤炭、电力、关键矿产和能效。共同议程是供应多元化、利用本土资源以及加快电气化和提高能效。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5,4",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan permintaan listrik Asia Tenggara per tahun, 2026 sampai 2030 (proyeksi)",
+      "en": "Annual Southeast Asia electricity demand growth, 2026 to 2030 (projection)",
+      "zh": "2026至2030年东南亚电力需求年均增速（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "4,4",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan permintaan batu bara kawasan per tahun, 2026 sampai 2030 (proyeksi)",
+      "en": "Annual regional coal demand growth, 2026 to 2030 (projection)",
+      "zh": "2026至2030年该地区煤炭需求年均增速（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan produksi minyak mentah kawasan sejak puncaknya pada 1990-an",
+      "en": "Fall in regional crude output since its 1990s peak",
+      "zh": "该地区原油产量较1990年代峰值的降幅"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan impor minyak mentah sejak 2015",
+      "en": "Rise in crude oil imports since 2015",
+      "zh": "2015年以来原油进口增幅"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan permintaan energi per kapita dalam 10 tahun, hampir sebesar angka ini",
+      "en": "Rise in energy demand per capita over 10 years, almost this level",
+      "zh": "近10年人均能源需求增幅（接近该值）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Perencanaan keamanan listrik disarankan memadukan kecukupan, fleksibilitas, jaringan, ketahanan iklim, keamanan bahan bakar, dan keterjangkauan.",
+      "en": "The review advises that power security plans cover supply adequacy and flexibility together with networks, climate risk, fuel supply and affordability.",
+      "zh": "电力安全规划应综合充裕性、灵活性、电网、气候韧性、燃料安全和可负担性。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "ASEAN Power Grid disarankan dipakai untuk berbagi cadangan, fleksibilitas, dan bantuan darurat antarnegara.",
+      "en": "The ASEAN Power Grid should be used to share reserves, flexibility and emergency support.",
+      "zh": "建议利用东盟电网共享备用、灵活性和应急支援。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Peta jalan transisi batu bara perlu menimbang keamanan pasokan selain dekarbonisasi, terutama untuk armada yang masih muda.",
+      "en": "Coal transition roadmaps need to weigh supply security alongside decarbonisation, especially for young fleets.",
+      "zh": "煤炭转型路线图须在脱碳之外兼顾供应安全，尤其是机组较新的国家。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Untuk mineral kritis, soal utamanya adalah menangkap nilai tambah lebih besar sambil mengurangi paparan pada rantai pasok global yang terpusat.",
+      "en": "For critical minerals the challenge is capturing more value while reducing exposure to concentrated supply chains.",
+      "zh": "关键矿产方面的核心问题是获取更多附加值，同时降低对集中供应链的依赖。"
+     },
+     "hlm": 16
+    }
+   ]
+  },
+  {
+   "id": "iea-weo-2026",
+   "judul": "World Energy Outlook 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-11",
+   "url_pdf": "https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf",
+   "url_hal": "https://www.iea.org/reports/world-energy-outlook-2026",
+   "bahasa": "en",
+   "halaman": 565,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "jaringan",
+    "pembiayaan",
+    "efisiensi",
+    "mineral"
+   ],
+   "ringkas": {
+    "id": "Edisi 2026 dibaca di tengah gangguan pasokan terbesar akibat terhambatnya Selat Hormuz. Keamanan dan keterjangkauan energi mendorong diversifikasi, sumber domestik, dan elektrifikasi, tetapi kekhawatiran keamanan saja tidak cukup menahan pemanasan.",
+    "en": "The 2026 edition is set against the largest supply shock, from disruption in the Strait of Hormuz. Security and affordability push diversification, domestic resources and electrification, but security concerns alone will not rein in warming.",
+    "zh": "2026年版发布于霍尔木兹海峡受阻造成的最大供应冲击之中。安全与可负担性推动供应多元化、利用本土资源和电气化，但仅靠安全考量不足以遏制升温。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "33",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pembangkitan listrik dunia saat ini",
+      "en": "Renewables share of world electricity generation today",
+      "zh": "目前可再生能源占全球发电量比重"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "23",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik dalam konsumsi energi final dunia saat ini",
+      "en": "Electricity share of world final energy consumption today",
+      "zh": "目前电力占全球终端能源消费比重"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "25",
+     "satuan": "juta kilometer",
+     "label": {
+      "id": "Jalur listrik baru minimum yang dibutuhkan dunia dalam 10 tahun (proyeksi)",
+      "en": "Minimum new power lines needed worldwide over ten years (projection)",
+      "zh": "未来十年全球至少需新建的输电线路长度（预测）"
+     },
+     "tahun": 2036,
+     "jenis": "proyeksi",
+     "hlm": 22
+    },
+    {
+     "nilai": "103",
+     "satuan": "juta barel per hari",
+     "label": {
+      "id": "Permintaan minyak dunia mendatar pada tingkat ini sekitar 2030, skenario STEPS (proyeksi)",
+      "en": "World oil demand levels off at this by 2030, STEPS (projection)",
+      "zh": "STEPS情景下全球石油需求约在2030年见顶于该水平（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 19
+    },
+    {
+     "nilai": "2,5",
+     "satuan": "derajat Celsius",
+     "label": {
+      "id": "Pemanasan pada 2100 dalam skenario STEPS (proyeksi)",
+      "en": "Warming in 2100 under STEPS (projection)",
+      "zh": "STEPS情景下2100年升温（预测）"
+     },
+     "tahun": 2100,
+     "jenis": "proyeksi",
+     "hlm": 23
+    },
+    {
+     "nilai": "465",
+     "satuan": "Mtce",
+     "label": {
+      "id": "Produksi batu bara Indonesia pada 2035, turun dari 565 Mtce, skenario STEPS (proyeksi)",
+      "en": "Indonesian coal output in 2035, down from 565 Mtce, STEPS (projection)",
+      "zh": "2035年印尼煤炭产量，由5.65亿吨标煤下降（STEPS情景预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 236
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Terbarukan tumbuh kuat di semua skenario dan mencapai 45 sampai 50% pembangkitan dunia pada 2035 dalam CPS dan STEPS, dipimpin surya.",
+      "en": "Renewables grow strongly in all scenarios, reaching 45-50% of world generation by 2035 in CPS and STEPS, led by solar.",
+      "zh": "各情景下可再生能源均强劲增长，在CPS和STEPS情景中2035年占全球发电量45至50%，以光伏为首。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Tiongkok menjadi pemurni dominan untuk 19 dari 20 mineral strategis terkait energi.",
+      "en": "China is the dominant refiner for 19 of 20 energy-related strategic minerals.",
+      "zh": "在20种能源相关战略矿产中，中国是19种的主导精炼国。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Belanja tahunan negara pengimpor energi untuk listrik rendah emisi, efisiensi, elektrifikasi, jaringan, dan penyimpanan naik hampir 500 miliar USD sejak 2022.",
+      "en": "Since 2022 energy importing countries have raised yearly outlays on clean power, grids, storage, efficiency and electrification by nearly USD 500 billion.",
+      "zh": "2022年以来能源进口国在低排放电力、能效、电气化、电网和储能上的年支出增加近5000亿美元。"
+     },
+     "hlm": 25
+    },
+    {
+     "teks": {
+      "id": "Ekspor batu bara uap Indonesia tertekan permintaan Tiongkok yang melemah, padahal Tiongkok kini menyerap hampir separuh ekspornya.",
+      "en": "Indonesian steam coal exports are squeezed by weaker Chinese demand, while China now takes almost half of them.",
+      "zh": "中国需求走弱压制印尼动力煤出口，而中国目前吸收印尼近一半出口。"
+     },
+     "hlm": 236
+    }
+   ]
+  },
+  {
+   "id": "iea-renewables-2026",
+   "judul": "Renewables 2026: Analysis and forecasts to 2031",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-10",
+   "url_pdf": "https://www.iea.org/files/2e65f28e-b5f9-4f1b-86eb-942fc2946ceb/Renewables2026.pdf",
+   "url_hal": "https://www.iea.org/reports/renewables-2026",
+   "bahasa": "en",
+   "halaman": 261,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "bayu",
+    "hidro",
+    "bioenergi",
+    "penyimpanan",
+    "jaringan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Proyeksi energi terbarukan dunia sampai 2031, dengan krisis energi sebagai pendorong tambahan. Surya mendominasi penambahan kapasitas, integrasi sistem menjadi tantangan utama, dan prospek Indonesia untuk surya atap serta biodiesel disorot.",
+    "en": "World renewables forecast to 2031, with the energy crisis as an added driver. Solar PV dominates additions, system integration is the main challenge, and Indonesia stands out for distributed solar and biodiesel.",
+    "zh": "至2031年的全球可再生能源预测，能源危机成为额外推动力。光伏主导新增装机，系统消纳是主要挑战，印尼在分布式光伏和生物柴油方面受到关注。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "4.800",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas terbarukan dunia 2026 sampai 2031 (proyeksi)",
+      "en": "World renewable capacity added 2026-2031 (projection)",
+      "zh": "2026至2031年全球可再生能源新增装机（预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dalam listrik dunia pada 2031, hampir sebesar angka ini, dari 33% pada 2025 (proyeksi)",
+      "en": "Renewables share of world electricity in 2031, almost this level, up from 33% in 2025 (projection)",
+      "zh": "2031年可再生能源发电占比接近该值，2025年为33%（预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "9.710",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terbarukan dunia pada 2030, 2,6 kali tingkat 2022 (proyeksi)",
+      "en": "World renewable capacity by 2030, 2.6 times 2022 (projection)",
+      "zh": "2030年全球可再生装机，为2022年的2.6倍（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "35",
+     "satuan": "poin persen",
+     "label": {
+      "id": "Penurunan ketergantungan impor minyak solar (diesel) Indonesia berkat biodiesel, 2025",
+      "en": "Cut in Indonesia diesel import dependence due to biodiesel, 2025",
+      "zh": "2025年生物柴油使印尼柴油进口依赖度下降幅度"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 249
+    },
+    {
+     "nilai": "200",
+     "satuan": "TWh",
+     "label": {
+      "id": "Pemangkasan teknis surya dan angin di pasar utama mendekati angka ini pada 2025",
+      "en": "Technical curtailment of wind and solar in key markets, almost this level in 2025",
+      "zh": "2025年主要市场风光弃电量接近该值"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "670",
+     "satuan": "GWh",
+     "label": {
+      "id": "Baterai di belakang meter melampaui angka ini pada 2031 (proyeksi)",
+      "en": "Behind-the-meter battery storage exceeds this by 2031 (projection)",
+      "zh": "到2031年表后电池储能超过该值（预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia menyumbang kenaikan proyeksi surya terdistribusi terbesar di Asia Pasifik, didorong permintaan komersial dan industri serta kuota surya atap.",
+      "en": "Indonesia accounts for the largest upward revision in distributed solar in Asia Pacific, driven by commercial demand and rooftop quotas.",
+      "zh": "印尼是亚太分布式光伏预测上调幅度最大的国家，受工商业需求和屋顶配额推动。"
+     },
+     "hlm": 48
+    },
+    {
+     "teks": {
+      "id": "Indonesia, Filipina, Thailand, dan Vietnam sudah memperkuat target, tetapi sambungan jaringan, perizinan, pelaksanaan proyek, dan lahan masih menghambat.",
+      "en": "Targets are stronger in Indonesia, the Philippines, Thailand and Viet Nam, yet connecting to the grid, permits, delivery and land remain bottlenecks.",
+      "zh": "印尼、菲律宾、泰国和越南已提高目标，但并网、许可、项目执行和土地问题仍拖慢落地。"
+     },
+     "hlm": 47
+    },
+    {
+     "teks": {
+      "id": "Sistem hibrida surya, angin, dan baterai di banyak wilayah sudah dapat menghasilkan listrik di bawah 75 USD per MWh.",
+      "en": "Hybrid solar, wind and battery systems can already deliver power below USD 75 per MWh in many regions.",
+      "zh": "在许多地区，风光储混合系统的发电成本已可低于每兆瓦时75美元。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Antrean sambungan jaringan untuk proyek tahap lanjut naik 60% menjadi 3.000 GW, seluruh tambahannya dari baterai dan proyek hibrida.",
+      "en": "Advanced-stage grid connection queues rose 60% to 3,000 GW, with batteries and hybrids accounting for the whole increase.",
+      "zh": "处于后期阶段的并网排队容量增长60%至3000吉瓦，增量全部来自电池和混合项目。"
+     },
+     "hlm": 12
+    }
+   ]
+  },
+  {
+   "id": "iea-renewables-2025",
+   "judul": "Renewables 2025: Analysis and forecasts to 2030",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-10",
+   "url_pdf": "https://www.iea.org/files/76ad6eac-2aa6-4c55-9a55-b8dc0dba9f9e/Renewables2025.pdf",
+   "url_hal": "https://www.iea.org/reports/renewables-2025",
+   "bahasa": "en",
+   "halaman": 238,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "bayu",
+    "hidro",
+    "panas-bumi",
+    "bioenergi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Kapasitas terbarukan dunia diproyeksikan berlipat dua sampai 2030 dengan surya sebagai porsi terbesar, walau proyeksinya sedikit diturunkan karena perubahan kebijakan di Amerika Serikat dan Tiongkok. Indonesia disebut sebagai salah satu pendorong rekor panas bumi dan kenaikan biodiesel.",
+    "en": "World renewable capacity is projected to double to 2030, mostly solar PV, though the forecast is trimmed on US and Chinese policy changes. Indonesia is named among drivers of record geothermal additions and biodiesel growth.",
+    "zh": "预计到2030年全球可再生装机翻倍，以光伏为主，但因美中政策变化预测略有下调。印尼是地热新增创纪录和生物柴油增长的推动国之一。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "4.600",
+     "satuan": "GW",
+     "label": {
+      "id": "Kenaikan kapasitas terbarukan dunia 2025 sampai 2030 (proyeksi)",
+      "en": "Increase in world renewable capacity 2025-2030 (projection)",
+      "zh": "2025至2030年全球可再生装机增量（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi surya dalam kenaikan kapasitas terbarukan dunia, hampir sebesar angka ini (proyeksi)",
+      "en": "Solar PV share of the global increase, almost this level (projection)",
+      "zh": "光伏占全球增量接近该比例（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi surya dan angin dalam pasokan listrik dunia pada 2030, hampir sebesar angka ini (proyeksi)",
+      "en": "Wind and solar share of world electricity in 2030, almost this level (projection)",
+      "zh": "2030年风光占全球电力供应接近该比例（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi biodiesel dalam permintaan solar Indonesia pada 2030 (proyeksi)",
+      "en": "Biodiesel share of Indonesia diesel demand by 2030 (projection)",
+      "zh": "到2030年生物柴油占印尼柴油需求比重（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 157
+    },
+    {
+     "nilai": "2.000",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas angin dunia melampaui angka ini pada 2030 (proyeksi)",
+      "en": "World wind capacity tops this by 2030 (projection)",
+      "zh": "到2030年全球风电装机超过该值（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penambahan panas bumi tahunan diperkirakan mencapai rekor pada 2030, didorong antara lain oleh Amerika Serikat, Indonesia, dan Jepang.",
+      "en": "Annual geothermal additions are set to hit a record in 2030, driven by the United States, Indonesia, Japan and others.",
+      "zh": "预计2030年地热年新增装机创纪录，由美国、印尼、日本等推动。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Di Asia Tenggara, pemasangan surya dan angin menguat seiring target lebih ambisius dan lelang baru.",
+      "en": "Solar and wind deployment in Southeast Asia is accelerating with higher targets and new auctions.",
+      "zh": "随着目标提高和新招标推出，东南亚风光部署加快。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Proyeksi 2025 sampai 2030 lebih rendah 5% daripada laporan sebelumnya.",
+      "en": "The 2025-2030 forecast is 5% lower than the previous year's.",
+      "zh": "2025至2030年预测较上年报告下调5%。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Pemasok surya dan komponen utama tetap sangat terpusat, di atas 90% pada beberapa segmen sampai 2030.",
+      "en": "Key solar supply chain segments will stay above 90% concentrated in 2030.",
+      "zh": "到2030年光伏供应链关键环节集中度仍将高于90%。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iea-electricity-2026",
+   "judul": "Electricity 2026: Analysis and forecast to 2030",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-02",
+   "url_pdf": "https://www.iea.org/files/b73798cb-e452-42b9-9d8a-07542de7a041/Electricity_2026.pdf",
+   "url_hal": "https://www.iea.org/reports/electricity-2026",
+   "bahasa": "en",
+   "halaman": 225,
+   "wilayah": "dunia",
+   "topik": [
+    "jaringan",
+    "penyimpanan",
+    "data-statistik",
+    "surya",
+    "nuklir",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Permintaan listrik dunia diproyeksikan tumbuh cepat sampai 2030 dengan terbarukan dan nuklir menyediakan separuh pembangkitan. Jaringan dan fleksibilitas menjadi penghambat utama, dan laporan juga memuat bagian khusus tentang sistem listrik Indonesia.",
+    "en": "World electricity demand is forecast to grow fast to 2030, with renewables and nuclear supplying half of generation. Grids and flexibility are the main bottlenecks, and the report includes a dedicated Indonesia section.",
+    "zh": "预计到2030年全球用电需求快速增长，可再生能源和核电提供一半发电量。电网和灵活性是主要瓶颈，报告还设有印尼专节。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "3,6",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan permintaan listrik dunia per tahun, 2026 sampai 2030 (proyeksi)",
+      "en": "Annual world electricity demand growth 2026-2030 (projection)",
+      "zh": "2026至2030年全球用电需求年均增速（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "50",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dan nuklir dalam pembangkitan dunia pada 2030, sekitar angka ini (proyeksi)",
+      "en": "Renewables plus nuclear share of world generation by 2030, about half (projection)",
+      "zh": "2030年可再生能源和核电占全球发电量约一半（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "2.500",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas proyek yang tertahan di antrean sambungan jaringan dunia, lebih dari angka ini",
+      "en": "Project capacity stuck in grid connection queues worldwide, more than this",
+      "zh": "全球滞留在并网排队中的项目容量超过该值"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "400",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi jaringan dunia per tahun saat ini; perlu naik sekitar 50% pada 2030",
+      "en": "Current annual world grid investment, which needs to rise about 50% by 2030",
+      "zh": "当前全球年度电网投资，到2030年需增加约50%"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "6,7",
+     "satuan": "%",
+     "label": {
+      "id": "Pertumbuhan permintaan listrik Indonesia, 2025 (estimasi)",
+      "en": "Indonesia electricity demand growth, 2025 (estimate)",
+      "zh": "2025年印尼用电需求增速（估计）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 144
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Di Indonesia batu bara tetap sumber listrik utama walau gas dan terbarukan tumbuh cepat.",
+      "en": "In Indonesia coal remains the main power source even as gas and renewables expand fast.",
+      "zh": "在印尼，尽管气电和可再生能源快速扩张，煤电仍是主要电源。"
+     },
+     "hlm": 144
+    },
+    {
+     "teks": {
+      "id": "Pemadaman luas di Bali pada 2 Mei 2025 memutus listrik sekitar 80% wilayah provinsi dan lebih dari 940 ribu warga.",
+      "en": "On 2 May 2025 more than 940,000 people in Bali, with roughly four fifths of the province, lost electricity.",
+      "zh": "2025年5月2日巴厘岛大停电影响全省约80%地区和94万以上居民。"
+     },
+     "hlm": 125
+    },
+    {
+     "teks": {
+      "id": "Kebijakan Energi Nasional hasil revisi (PP 40/2025) menargetkan porsi energi terbarukan 19 sampai 23% pada 2030, dan 70 sampai 72% dari bauran energi saat emisi nol bersih pada 2060.",
+      "en": "Indonesia's revised National Energy Policy (GR 40/2025) aims for renewables at 19-23% in 2030 and 70-72% of the energy mix by the 2060 net zero date.",
+      "zh": "修订后的国家能源政策（第40/2025号政府条例）要求可再生能源占比2030年达19%至23%，2060年净零时占能源结构70%至72%。"
+     },
+     "hlm": 145
+    },
+    {
+     "teks": {
+      "id": "Sambungan jaringan yang fleksibel dan teknologi penguat jaringan dapat membuka ruang bagi 1.200 sampai 1.600 GW proyek yang mengantre.",
+      "en": "Flexible connections and grid-enhancing technologies could free room for 1,200 to 1,600 GW of queued projects.",
+      "zh": "灵活并网和电网增强技术可释放1200至1600吉瓦排队项目的接入空间。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iea-wei-2026",
+   "judul": "World Energy Investment 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-06",
+   "url_pdf": "https://www.iea.org/files/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf",
+   "url_hal": "https://www.iea.org/reports/world-energy-investment-2026",
+   "bahasa": "en",
+   "halaman": 260,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "surya",
+    "jaringan",
+    "mineral",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Investasi energi dunia diperkirakan 3,4 triliun USD pada 2026, sebagian besar ke terbarukan, jaringan, penyimpanan, efisiensi, dan elektrifikasi. Laporan ini juga mencatat posisi Indonesia dalam pengolahan nikel dan rantai pasok baterai.",
+    "en": "World energy investment is expected to reach USD 3.4 trillion in 2026, mostly for renewables, grids, storage, efficiency and electrification. It also records Indonesia's position in nickel processing and battery supply chains.",
+    "zh": "预计2026年全球能源投资达3.4万亿美元，大部分投向可再生能源、电网、储能、能效和电气化。报告还记录了印尼在镍加工和电池供应链中的地位。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "3,4",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi energi dunia, 2026 (perkiraan)",
+      "en": "World energy investment, 2026 (expected)",
+      "zh": "2026年全球能源投资（预计）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "2,2",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi ke terbarukan, nuklir, jaringan, penyimpanan, bahan bakar rendah emisi, efisiensi, dan elektrifikasi, 2026 (perkiraan)",
+      "en": "Expected 2026 spending on clean supply (renewables, nuclear, low-emissions fuels), grids, storage, efficiency and electrification",
+      "zh": "2026年投向可再生能源、核电、电网、储能、低排放燃料、能效和电气化的投资（预计）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "365",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi surya dunia per tahun",
+      "en": "Annual world solar investment",
+      "zh": "全球光伏年投资额"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "32",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi pengolahan nikel yang ditarik Indonesia sejak 2020",
+      "en": "Investment in nickel processing attracted by Indonesia since 2020",
+      "zh": "2020年以来印尼吸引的镍加工投资"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 243
+    },
+    {
+     "nilai": "70",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dalam belanja pembangkitan listrik dunia",
+      "en": "Renewables share of world power generation spending",
+      "zh": "可再生能源占全球发电投资比重"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "180",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi pasokan batu bara dunia, 2026, tertinggi sejak 2012 (perkiraan)",
+      "en": "World coal supply investment, 2026, highest since 2012 (expected)",
+      "zh": "2026年全球煤炭供应投资，2012年以来最高（预计）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Belanja proyek pembangkit terbarukan menurun sejak 2024, sebagian karena teknologi makin murah dan kebijakan di Tiongkok serta Amerika Serikat berubah.",
+      "en": "Renewable project spending has fallen since 2024, partly from cheaper technology and policy shifts in China and the US.",
+      "zh": "2024年以来可再生项目投资下降，部分源于技术成本下降和美中政策变化。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Di Asia Selatan dan Tenggara porsi investasi pembangkitan rendah emisi naik dari sekitar 60% pada 2019 menjadi 75% kini.",
+      "en": "In South and Southeast Asia the low-emissions share of generation investment rose from about 60% in 2019 to 75%.",
+      "zh": "南亚和东南亚低排放电源投资占比从2019年约60%升至目前的75%。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "CATL, Indonesia Battery Corporation, dan PT ANTAM memulai pembangunan fasilitas baterai senilai 6 miliar USD pada Oktober 2025.",
+      "en": "Work on a USD 6 billion battery plant in Indonesia, involving CATL, Indonesia Battery Corporation and ANTAM, began in October 2025.",
+      "zh": "CATL、印尼电池公司和ANTAM于2025年10月开工建设60亿美元的电池设施。"
+     },
+     "hlm": 243
+    },
+    {
+     "teks": {
+      "id": "Sekitar tiga perempat investasi energi 2026 sudah terkunci oleh keputusan sebelum konflik Timur Tengah.",
+      "en": "About three-quarters of 2026 energy investment was locked in by pre-conflict decisions.",
+      "zh": "约四分之三的2026年能源投资在中东冲突前就已敲定。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "iea-gevo-2026",
+   "judul": "Global EV Outlook 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-05",
+   "url_pdf": "https://www.iea.org/files/857aa690-2a43-453f-9f12-147cc8f0a1dd/GlobalEVOutlook2026.pdf",
+   "url_hal": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "bahasa": "en",
+   "halaman": 295,
+   "wilayah": "dunia",
+   "topik": [
+    "kendaraan-listrik",
+    "penyimpanan",
+    "mineral",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Penjualan mobil listrik melampaui 20 juta unit pada 2025 dan Asia Tenggara mencatat lonjakan, dipimpin Vietnam, Indonesia, dan Thailand. Laporan membahas harga, pengisian daya, baterai, serta target stasiun pengisian Indonesia.",
+    "en": "Electric car sales passed 20 million in 2025 and Southeast Asia surged, led by Viet Nam, Indonesia and Thailand. The report covers prices, charging, batteries and Indonesia's charging point target.",
+    "zh": "2025年全球电动汽车销量超过2000万辆，东南亚由越南、印尼和泰国带动大幅增长。报告涵盖价格、充电、电池以及印尼的充电桩目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "20",
+     "satuan": "juta unit",
+     "label": {
+      "id": "Penjualan mobil listrik dunia melampaui angka ini pada 2025, satu dari empat mobil baru",
+      "en": "World electric car sales exceeded this in 2025, one in four new cars",
+      "zh": "2025年全球电动汽车销量超过该值，占新车四分之一"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "20",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi penjualan mobil listrik di Asia Tenggara 2025, hampir sebesar angka ini",
+      "en": "Southeast Asia electric car sales share 2025, almost this level",
+      "zh": "2025年东南亚电动汽车销量占比接近该值"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "510",
+     "satuan": "juta unit",
+     "label": {
+      "id": "Armada kendaraan listrik dunia pada 2035 tanpa roda dua dan tiga, tanpa kebijakan baru (proyeksi)",
+      "en": "World EV fleet by 2035 excluding two and three-wheelers, no new policy (projection)",
+      "zh": "无新政策情况下2035年全球电动车保有量（不含两三轮车，预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Selisih harga rata-rata mobil listrik terhadap mobil bensin di Indonesia, 2025 (dari lebih 50% pada 2024)",
+      "en": "Average electric car price premium in Indonesia, 2025 (from over 50% in 2024)",
+      "zh": "2025年印尼电动汽车平均价格溢价（2024年超过50%）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "32.000",
+     "satuan": "titik",
+     "label": {
+      "id": "Target stasiun pengisian umum Indonesia pada 2030 (target, bukan realisasi)",
+      "en": "Indonesia public charging point target for 2030",
+      "zh": "印尼2030年公共充电桩目标"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 244
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Tiongkok dalam produksi sel baterai dunia 2025, lebih dari angka ini",
+      "en": "China share of world battery cell production 2025, over this level",
+      "zh": "2025年中国占全球电芯产量超过该比例"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Lebih dari separuh mobil listrik yang terjual di Asia Tenggara 2025 bermerek Tiongkok dan sepertiga dari pabrikan Vietnam.",
+      "en": "More than half of Southeast Asian electric car sales in 2025 were Chinese brands and one-third from a Vietnamese maker.",
+      "zh": "2025年东南亚售出的电动汽车一半以上为中国品牌，三分之一来自一家越南厂商。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Keterjangkauan di Indonesia bergantung pada realisasi pabrik lokal setelah pembebasan bea impor berakhir Desember 2025.",
+      "en": "Affordability in Indonesia now hinges on local manufacturing after import duty waivers expired in December 2025.",
+      "zh": "2025年12月进口关税减免到期后，印尼的价格可负担性取决于本地制造的落实。"
+     },
+     "hlm": 57
+    },
+    {
+     "teks": {
+      "id": "Tanpa kebijakan baru, permintaan listrik kendaraan listrik bisa melampaui 1.500 TWh pada 2035, sekitar enam kali tingkat 2025.",
+      "en": "Without new policy, EV electricity demand could top 1,500 TWh by 2035, about six times 2025.",
+      "zh": "无新政策下，2035年电动车用电量可能超过1500太瓦时，约为2025年的六倍。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Truk listrik mencapai 9% penjualan truk dunia pada 2025, sebagian besar di Tiongkok.",
+      "en": "Electric trucks reached 9% of world truck sales in 2025, mostly in China.",
+      "zh": "2025年电动卡车占全球卡车销量9%，主要在中国。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "iea-batteries",
+   "judul": "Batteries and Secure Energy Transitions",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-04",
+   "url_pdf": "https://www.iea.org/files/cb39c1bf-d2b3-446d-8c35-aae6b1f3a4a0/BatteriesandSecureEnergyTransitions.pdf",
+   "url_hal": "https://www.iea.org/reports/batteries-and-secure-energy-transitions",
+   "bahasa": "en",
+   "halaman": 159,
+   "wilayah": "dunia",
+   "topik": [
+    "penyimpanan",
+    "kendaraan-listrik",
+    "mineral",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Laporan khusus tentang baterai untuk kendaraan dan sistem listrik: biayanya turun tajam dan penambahannya cepat, tetapi rantai pasoknya sangat terpusat. Indonesia dibahas sebagai pemasok utama nikel dan pasar penyimpanan sistem bersurya tinggi.",
+    "en": "A special report on batteries for transport and power: costs have fallen sharply and deployment is fast, but supply chains are highly concentrated. Indonesia appears as the key nickel supplier and a solar-heavy storage market.",
+    "zh": "关于交通与电力用电池的专题报告：成本大幅下降、部署迅速，但供应链高度集中。印尼作为镍的主要供应国和高光伏占比储能市场被提及。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "42",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas penyimpanan baterai dunia, 2023",
+      "en": "World battery storage capacity added, 2023",
+      "zh": "2023年全球新增电池储能装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "140",
+     "satuan": "USD per kWh",
+     "label": {
+      "id": "Harga baterai litium-ion pada 2023, di bawah angka ini, dari 1.400 USD pada 2010",
+      "en": "Lithium-ion battery price in 2023, below this, from USD 1,400 in 2010",
+      "zh": "2023年锂离子电池价格低于该值，2010年为1400美元"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "90",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan biaya baterai litium-ion sejak 2010",
+      "en": "Lithium-ion cost reduction since 2010",
+      "zh": "2010年以来锂离子电池成本降幅"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "85",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Tiongkok dalam kapasitas produksi sel baterai dunia, hampir sebesar angka ini",
+      "en": "China share of world battery cell capacity, almost this level",
+      "zh": "中国占全球电芯产能接近该比例"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "330",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Nilai pasar baterai dunia pada 2030 dengan kebijakan sekarang (proyeksi)",
+      "en": "World battery market value in 2030 on current policy (projection)",
+      "zh": "按现行政策2030年全球电池市场规模（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Biaya rata-rata baterai litium-ion diproyeksikan turun lagi 40% antara 2023 dan 2030 dan baterai natrium-ion mulai masuk pasar.",
+      "en": "Average lithium-ion costs are projected to fall a further 40% from 2023 to 2030 as sodium-ion enters the market.",
+      "zh": "预计2023至2030年锂离子电池平均成本再降40%，钠离子电池进入市场。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Di India atau Indonesia yang porsi suryanya besar, baterai dapat diisi siang hari lalu memasok puncak sore.",
+      "en": "In solar-heavy India or Indonesia, batteries can charge at midday and serve the evening peak.",
+      "zh": "在光伏占比高的印度或印尼，电池可白天充电、傍晚高峰放电。"
+     },
+     "hlm": 97
+    },
+    {
+     "teks": {
+      "id": "Pemurnian lebih terpusat daripada penambangan; untuk nikel, Indonesia menguasai sebagian besar pemurnian.",
+      "en": "Refining is more concentrated than mining, and for nickel Indonesia controls most of it.",
+      "zh": "精炼环节比开采更集中，镍的精炼大部分由印尼掌控。"
+     },
+     "hlm": 63
+    },
+    {
+     "teks": {
+      "id": "Gagal menambah baterai sesuai kebutuhan berisiko menahan sekitar 500 GW surya yang diperlukan untuk melipattigakan terbarukan pada 2030.",
+      "en": "Failing to scale batteries risks losing close to 500 GW of solar needed to triple renewables by 2030.",
+      "zh": "电池部署不足可能使2030年可再生能源增至三倍所需的近500吉瓦光伏无法实现。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "iea-grids",
+   "judul": "Electricity Grids and Secure Energy Transitions",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-10",
+   "url_pdf": "https://www.iea.org/files/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf",
+   "url_hal": "https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions",
+   "bahasa": "en",
+   "halaman": 130,
+   "wilayah": "dunia",
+   "topik": [
+    "jaringan",
+    "kebijakan",
+    "pembiayaan",
+    "surya",
+    "bayu"
+   ],
+   "ringkas": {
+    "id": "Kajian global pertama IEA yang menyeluruh tentang jaringan listrik: investasi jaringan mandek sementara proyek terbarukan mengantre. Tanpa percepatan, transisi melambat dan ketergantungan pada gas serta batu bara bertahan.",
+    "en": "A global stocktake of electricity grids: grid investment has stagnated while renewable projects queue for connection. Without faster build-out, transitions stall and reliance on gas and coal persists.",
+    "zh": "对全球电网的系统盘点：电网投资停滞，可再生项目排队并网。若不加快建设，转型将放缓，对气煤的依赖将持续。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "80",
+     "satuan": "juta kilometer",
+     "label": {
+      "id": "Jaringan yang perlu ditambah atau diremajakan sampai 2040 agar target nasional tercapai (proyeksi)",
+      "en": "Grid length to add or refurbish by 2040 to meet national goals (projection)",
+      "zh": "为实现各国目标到2040年需新建或改造的电网长度（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "3.000",
+     "satuan": "GW",
+     "label": {
+      "id": "Proyek terbarukan yang mengantre sambungan jaringan di dunia, minimal",
+      "en": "Renewable projects waiting in grid connection queues worldwide, at least",
+      "zh": "全球至少排队等待并网的可再生项目容量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "600",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi jaringan per tahun yang diperlukan pada 2030, lebih dari angka ini (proyeksi)",
+      "en": "Annual grid investment needed by 2030, over this level (projection)",
+      "zh": "到2030年所需年度电网投资超过该值（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "58",
+     "satuan": "miliar ton CO2",
+     "label": {
+      "id": "Tambahan emisi CO2 sektor listrik sampai 2050 bila pembangunan jaringan tertunda (proyeksi)",
+      "en": "Extra power sector CO2 to 2050 if grids are delayed (projection)",
+      "zh": "若电网建设滞后到2050年电力部门多排放的二氧化碳（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "15",
+     "satuan": "tahun",
+     "label": {
+      "id": "Lama maksimum merencanakan, mengizinkan, dan menyelesaikan jaringan baru (kisaran 5 sampai angka ini)",
+      "en": "Upper end of the 5 to 15 years needed to plan, permit and build new grids",
+      "zh": "新电网规划、审批和建成所需时间上限（5至15年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Investasi terbarukan hampir berlipat dua sejak 2010, sedangkan investasi jaringan nyaris tidak berubah sekitar 300 miliar USD per tahun.",
+      "en": "Renewable investment nearly doubled since 2010 while grid investment stayed flat at about USD 300 billion a year.",
+      "zh": "2010年以来可再生投资几乎翻番，电网投资却停滞在每年约3000亿美元。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Dalam skenario jaringan tertunda, impor gas dunia lebih dari 80 miliar meter kubik per tahun lebih tinggi sesudah 2030.",
+      "en": "If grid build-out lags, the world would import over 80 bcm more gas each year after 2030.",
+      "zh": "在电网滞后情景中，2030年后全球天然气进口每年多出800亿立方米以上。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Di negara berkembang selain Tiongkok, investasi jaringan justru turun walau permintaan listrik dan kebutuhan akses tumbuh.",
+      "en": "In emerging economies outside China, grid investment has declined despite rising demand and access needs.",
+      "zh": "中国以外的新兴经济体电网投资不增反降，尽管用电需求和接入需求上升。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "RUPTL Indonesia disebut sebagai contoh rencana yang memuat pembangkitan sekaligus jaringan dan diperbarui mengikuti target nol bersih.",
+      "en": "Indonesia's RUPTL is cited as a plan covering both generation and grids, being updated for the net zero target.",
+      "zh": "印尼的电力供应规划（RUPTL）被列为同时涵盖发电与电网、并按净零目标更新的例子。"
+     },
+     "hlm": 70
+    }
+   ]
+  },
+  {
+   "id": "iea-minerals-2026",
+   "judul": "Global Critical Minerals Outlook 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-07",
+   "url_pdf": "https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+   "url_hal": "https://www.iea.org/reports/global-critical-minerals-outlook-2026",
+   "bahasa": "en",
+   "halaman": 372,
+   "wilayah": "dunia",
+   "topik": [
+    "mineral",
+    "penyimpanan",
+    "kendaraan-listrik",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Prospek mineral kritis 2026: pembatasan ekspor mengubah risiko konsentrasi pasokan menjadi nyata, harga pulih, dan investasi turun. Indonesia dibahas sebagai produsen utama nikel dengan tekanan kebijakan kuota dan biaya belerang.",
+    "en": "The 2026 critical minerals outlook: export controls turned concentration risk into reality, prices rebounded and investment fell. Indonesia is covered as the leading nickel producer under quota and sulphur cost pressure.",
+    "zh": "2026年关键矿产展望：出口管制使供应集中风险成为现实，价格回升而投资下降。印尼作为镍的主要生产国，面临配额政策和硫磺成本压力。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "25",
+     "satuan": "%",
+     "label": {
+      "id": "Defisit pasokan tembaga yang diproyeksikan pada 2035, menyempit dari sekitar 30%",
+      "en": "Projected copper supply deficit in 2035, narrowed from about 30%",
+      "zh": "预计2035年铜供应缺口，较上年约30%收窄"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "130",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan harga kobalt antara 2025 dan awal 2026, sekitar angka ini, terutama karena pembatasan ekspor Kongo",
+      "en": "Rise in cobalt prices over 2025 to early 2026, about this much, largely due to DRC export limits",
+      "zh": "2025年至2026年初钴价涨幅约该值，主要因刚果（金）出口限制"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "9",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan investasi mineral kritis, 2025",
+      "en": "Fall in critical mineral investment, 2025",
+      "zh": "2025年关键矿产投资降幅"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "3,5",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Permintaan nikel dunia 2025 setelah naik hampir 3%",
+      "en": "World nickel demand in 2025 after nearly 3% growth",
+      "zh": "2025年全球镍需求（增长近3%后）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 148
+    },
+    {
+     "nilai": "75",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Tiongkok dalam produksi nikel sulfat kelas baterai",
+      "en": "China share of battery-grade nickel sulphate output",
+      "zh": "中国占电池级硫酸镍产量比重"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 151
+    },
+    {
+     "nilai": "60",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi 10 tahun untuk memperkuat rantai pasok mineral strategis minor (proyeksi)",
+      "en": "Ten-year investment needed to secure strategic minor mineral chains (projection)",
+      "zh": "未来十年保障战略小金属供应链所需投资（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Produksi tambang nikel Indonesia diatur lewat kuota RKAB yang pada Oktober 2025 diperpendek masa berlakunya.",
+      "en": "Indonesian mined nickel is governed by RKAB production quotas, whose validity was shortened in October 2025.",
+      "zh": "印尼镍矿产量受RKAB生产配额管理，2025年10月缩短了配额期限。"
+     },
+     "hlm": 148
+    },
+    {
+     "teks": {
+      "id": "Indonesia mengekspor 75 ribu ton nickel matte ke Tiongkok pada 2025, sekitar 25% pasokannya, sehingga porsinya di pemurnian lebih kecil daripada di tambang.",
+      "en": "Indonesia exported 75 kt of nickel matte to China in 2025, about 25% of supply, so its refining share trails its mining share.",
+      "zh": "2025年印尼向中国出口7.5万吨镍锍，约占其供应的25%，因此其精炼份额低于开采份额。"
+     },
+     "hlm": 151
+    },
+    {
+     "teks": {
+      "id": "Gangguan penuh perdagangan grafit kelas baterai mengancam lebih dari 300 miliar USD produksi hilir per tahun di luar Tiongkok.",
+      "en": "A full disruption of battery-grade graphite trade would put over USD 300 billion a year of non-China output at risk.",
+      "zh": "电池级石墨贸易若完全中断，中国以外每年逾3000亿美元下游产出面临风险。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Biaya modal proyek pemurnian di luar pemasok dominan 20 sampai lebih dari 150% lebih tinggi dan biaya operasi rata-rata sekitar 50% lebih tinggi.",
+      "en": "Refining capital costs outside the dominant supplier are 20% to over 150% higher, and operating costs about 50% higher.",
+      "zh": "主导供应国以外的精炼项目资本成本高20%至150%以上，运营成本平均高约50%。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "iea-geothermal",
+   "judul": "The Future of Geothermal Energy",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-12",
+   "url_pdf": "https://www.iea.org/files/cbe6ad3a-eb3e-463f-8b2a-5d1fa4ce39bf/TheFutureofGeothermal.pdf",
+   "url_hal": "https://www.iea.org/reports/the-future-of-geothermal-energy",
+   "bahasa": "en",
+   "halaman": 128,
+   "wilayah": "dunia",
+   "topik": [
+    "panas-bumi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Kajian tentang panas bumi generasi baru yang memakai teknik pengeboran dari industri migas sehingga potensinya meluas jauh. Indonesia termasuk pengguna utama panas bumi konvensional dan disebut memakai pengeboran eksplorasi oleh PLN serta skema mitigasi risiko Bank Dunia.",
+    "en": "A study of next-generation geothermal using oil and gas drilling techniques that greatly widen its potential. Indonesia is among the main conventional users, with PLN exploration drilling and a World Bank risk-mitigation scheme.",
+    "zh": "关于利用油气钻井技术的新一代地热的研究，其潜力大幅扩展。印尼是常规地热主要利用国之一，由PLN开展勘探钻井并有世界银行的风险缓释机制。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "800",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas panas bumi dunia yang dapat dikerahkan secara ekonomis sampai 2050 (proyeksi)",
+      "en": "Geothermal capacity that could be cost-effectively deployed by 2050 (projection)",
+      "zh": "到2050年可经济部署的地热装机（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "15",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pertumbuhan permintaan listrik dunia sampai 2050 yang dapat dipenuhi panas bumi, maksimum (proyeksi)",
+      "en": "Maximum share of world demand growth to 2050 that geothermal could meet (projection)",
+      "zh": "到2050年地热最多可满足的全球用电增量比重（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "75",
+     "satuan": "%",
+     "label": {
+      "id": "Tingkat pemanfaatan rata-rata panas bumi dunia 2023, lebih dari angka ini, lawan kurang 30% angin",
+      "en": "World geothermal capacity factor 2023, above this, versus under 30% for wind",
+      "zh": "2023年全球地热平均利用率超过该值，风电不足30%"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "50",
+     "satuan": "USD per MWh",
+     "label": {
+      "id": "Harga listrik panas bumi generasi baru yang mungkin dicapai pada 2035 (proyeksi)",
+      "en": "Possible next-generation geothermal power cost by 2035 (projection)",
+      "zh": "到2035年新一代地热可能达到的电价（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "1",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi panas bumi kumulatif sampai 2035 bila biaya turun tajam (proyeksi)",
+      "en": "Cumulative geothermal investment by 2035 if costs fall sharply (projection)",
+      "zh": "若成本大幅下降，到2035年地热累计投资（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "145.000",
+     "satuan": "orang",
+     "label": {
+      "id": "Tenaga kerja industri panas bumi dunia saat ini, sekitar angka ini",
+      "en": "Current geothermal jobs worldwide, about this",
+      "zh": "全球地热行业现有就业人数（约）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 10
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hingga 80% investasi proyek panas bumi memakai kemampuan yang sudah lazim di industri minyak dan gas.",
+      "en": "Up to 80% of geothermal project investment involves skills and capacity common in oil and gas.",
+      "zh": "地热项目投资中多达80%涉及油气行业常见的能力和技术。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Kebijakan tertinggal: lebih dari 100 negara punya kebijakan surya atau angin darat, kurang dari 30 punya kebijakan panas bumi.",
+      "en": "Policy lags: over 100 countries have solar or onshore wind policies, fewer than 30 have geothermal ones.",
+      "zh": "政策滞后：100多个国家有光伏或陆上风电政策，有地热政策的不足30个。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Di Indonesia sebagian besar pengeboran eksplorasi panas bumi dilakukan PLN.",
+      "en": "In Indonesia most geothermal exploration drilling is carried out by PLN.",
+      "zh": "在印尼，大部分地热勘探钻井由PLN实施。"
+     },
+     "hlm": 32
+    },
+    {
+     "teks": {
+      "id": "Proyek mitigasi risiko sumber daya panas bumi Indonesia didanai Bank Dunia.",
+      "en": "Indonesia's geothermal resource risk mitigation project is funded by the World Bank.",
+      "zh": "印尼地热资源风险缓释项目由世界银行资助。"
+     },
+     "hlm": 121
+    }
+   ]
+  },
+  {
+   "id": "iea-hydropower",
+   "judul": "Hydropower Special Market Report: Analysis and forecast to 2030",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2021-07",
+   "url_pdf": "https://www.iea.org/files/4d2d4365-08c6-4171-9ea2-8549fabd1c8d/HydropowerSpecialMarketReport_corr.pdf",
+   "url_hal": "https://www.iea.org/reports/hydropower-special-market-report",
+   "bahasa": "en",
+   "halaman": 126,
+   "wilayah": "dunia",
+   "topik": [
+    "hidro",
+    "penyimpanan",
+    "jaringan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Acuan IEA tentang tenaga air: penyedia hampir separuh listrik rendah karbon dan fleksibilitas besar, tetapi pertumbuhannya melambat. Perizinan, penerimaan masyarakat, kepastian pendapatan, dan peremajaan pembangkit tua menjadi soal utama.",
+    "en": "The IEA reference on hydropower: it supplies almost half of low-carbon power and much flexibility, but growth is slowing. Permitting, public acceptance, revenue certainty and ageing fleets are the main issues.",
+    "zh": "IEA关于水电的权威报告：水电提供近一半低碳电力和大量灵活性，但增长放缓。许可、公众接受度、收益确定性和机组老化是主要问题。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "230",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas tenaga air dunia 2021 sampai 2030 (proyeksi)",
+      "en": "World hydropower capacity increase 2021-2030 (projection)",
+      "zh": "2021至2030年全球水电装机增量（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi tenaga air dalam kapasitas pasokan listrik fleksibel dunia, hampir sebesar angka ini",
+      "en": "Hydropower share of world flexible supply capacity, almost this level",
+      "zh": "水电占全球灵活供电容量接近该比例"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "300",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi peremajaan seluruh pembangkit air tua sampai 2030 (proyeksi)",
+      "en": "Investment to modernise all ageing hydro plants by 2030 (projection)",
+      "zh": "到2030年改造所有老旧水电站所需投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "1.500",
+     "satuan": "TWh",
+     "label": {
+      "id": "Energi yang dapat disimpan seluruh waduk tenaga air konvensional dalam satu siklus",
+      "en": "Energy storable in all conventional hydro reservoirs in one cycle",
+      "zh": "全部常规水电水库单个周期可储存的电量"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "17",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan kapasitas tenaga air dunia 2021 sampai 2030 (proyeksi)",
+      "en": "World hydropower capacity growth 2021-2030 (projection)",
+      "zh": "2021至2030年全球水电装机增幅（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penambahan bersih kapasitas tenaga air 2021 sampai 2030 diproyeksikan 23% lebih rendah daripada dekade sebelumnya.",
+      "en": "Net hydropower additions in 2021-2030 are forecast 23% below the previous decade.",
+      "zh": "预计2021至2030年水电净新增装机较前十年下降23%。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Sekitar separuh potensi tenaga air yang layak secara ekonomi di dunia belum dimanfaatkan.",
+      "en": "Around half of the world's economically viable hydropower potential is untapped.",
+      "zh": "全球经济可开发水电潜力约一半尚未利用。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Lebih dari 90% pembangkit air sejak 1950-an dibangun dengan jaminan pembelian atau kontrak jangka panjang.",
+      "en": "Over 90% of hydro plants since the 1950s were built with purchase guarantees or long-term contracts.",
+      "zh": "1950年代以来90%以上水电站在购电担保或长期合同下建成。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Indonesia dan Vietnam butuh fleksibilitas sistem untuk mengikuti pola permintaan yang berubah karena elektrifikasi.",
+      "en": "Indonesia and Viet Nam need system flexibility to follow demand profiles changed by electrification.",
+      "zh": "印尼和越南需要系统灵活性以适应电气化带来的负荷曲线变化。"
+     },
+     "hlm": 49
+    }
+   ]
+  },
+  {
+   "id": "iea-coal-2026",
+   "judul": "Coal 2026: Analysis and forecast to 2031",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-12",
+   "url_pdf": "https://www.iea.org/files/fd0c5cf6-7a82-4b43-b915-036a68c9e03c/Coal2026.pdf",
+   "url_hal": "https://www.iea.org/reports/coal-2026",
+   "bahasa": "en",
+   "halaman": 153,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "transisi-berkeadilan",
+    "mineral",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Permintaan batu bara dunia diperkirakan mencapai rekor 2026 akibat mahalnya LNG, lalu menurun sampai 2031. Indonesia termasuk pendorong pertumbuhan permintaan, terutama dari pengolahan nikel, sementara produksinya turun pada 2026.",
+    "en": "World coal demand is expected to hit a record in 2026 on costly LNG, then decline to 2031. Indonesia is among the drivers of demand growth, mainly from nickel processing, while its output falls in 2026.",
+    "zh": "受LNG价格高企影响，预计2026年全球煤炭需求创纪录，随后到2031年下降。印尼是需求增长推动者之一，主要来自镍加工，而其2026年产量下降。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "8,9",
+     "satuan": "miliar ton",
+     "label": {
+      "id": "Permintaan batu bara dunia, 2026 (perkiraan)",
+      "en": "World coal demand, 2026 (expected)",
+      "zh": "2026年全球煤炭需求（预计）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "8,64",
+     "satuan": "miliar ton",
+     "label": {
+      "id": "Permintaan batu bara dunia 2031 bila harga LNG kembali normal (proyeksi)",
+      "en": "World coal demand in 2031 if LNG prices normalise (projection)",
+      "zh": "若LNG价格回归正常，2031年全球煤炭需求（预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "9",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan produksi batu bara Indonesia, 2026 (perkiraan)",
+      "en": "Fall in Indonesian coal output, 2026 (expected)",
+      "zh": "2026年印尼煤炭产量降幅（预计）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "71",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Konsumsi batu bara pengolahan nikel primer Indonesia, 2025 (estimasi)",
+      "en": "Coal use in Indonesian primary nickel production, 2025 (estimate)",
+      "zh": "2025年印尼原生镍生产耗煤量（估计）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 125
+    },
+    {
+     "nilai": "12",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Konsumsi batu bara pengolahan nikel Indonesia, 2019",
+      "en": "Coal use in Indonesian nickel processing, 2019",
+      "zh": "2019年印尼镍加工耗煤量"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 125
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pembangkit captive luar jaringan dalam konsumsi batu bara nikel, lebih dari angka ini",
+      "en": "Off-grid captive power share of nickel coal use, above this",
+      "zh": "离网自备电厂占镍加工耗煤超过该比例"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 125
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sektor nikel adalah pendorong utama kenaikan permintaan batu bara Indonesia, naik enam kali lipat dalam enam tahun.",
+      "en": "Nickel is the main driver of Indonesia's coal demand growth, up sixfold in six years.",
+      "zh": "镍产业是印尼煤炭需求增长的主要推动力，六年增至六倍。"
+     },
+     "hlm": 125
+    },
+    {
+     "teks": {
+      "id": "India dan Asia Tenggara, terutama Indonesia, diproyeksikan mencatat pertumbuhan permintaan batu bara terkuat lima tahun ke depan.",
+      "en": "India and Southeast Asia, particularly Indonesia, should see the strongest coal demand growth over five years.",
+      "zh": "未来五年印度和东南亚（尤其是印尼）煤炭需求增长最强。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Volume perdagangan batu bara dunia diproyeksikan menyusut rata-rata 3% per tahun dari 2026 sampai 2031.",
+      "en": "World coal trade is set to shrink by an average 3% a year from 2026 to 2031.",
+      "zh": "预计2026至2031年全球煤炭贸易量年均萎缩3%。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Harga batu bara uap pada November 2026 sekitar 40% di atas awal tahun.",
+      "en": "By November 2026 thermal coal prices were about 40% above the start of the year.",
+      "zh": "到2026年11月动力煤价格较年初高约40%。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "iea-coal-just",
+   "judul": "Accelerating Just Transitions for the Coal Sector",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-03",
+   "url_pdf": "https://www.iea.org/files/4616ca1a-33a1-46be-80a9-e52ed40997a7/AcceleratingJustTransitionsfortheCoalSector-WEOSpecialReport.pdf",
+   "url_hal": "https://www.iea.org/reports/accelerating-just-transitions-for-the-coal-sector",
+   "bahasa": "en",
+   "halaman": 96,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi-berkeadilan",
+    "pembiayaan",
+    "jaringan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Pembaruan kajian IEA tentang keluar dari batu bara secara adil: operasi PLTU yang lebih fleksibel, pembiayaan pensiun dini, dan perlindungan pekerja. Indonesia menempati skor paparan transisi batu bara tertinggi di antara negara yang dinilai.",
+    "en": "An update on moving away from coal fairly: more flexible plant operation, financing for early retirement and support for workers. Indonesia scores highest on the coal transition exposure index.",
+    "zh": "关于公正退煤的更新研究：煤电灵活运行、提前退役融资和工人保障。印尼在煤炭转型风险指数上得分最高。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "5,7",
+     "satuan": "poin",
+     "label": {
+      "id": "Skor paparan transisi batu bara Indonesia (tertinggi), 2022",
+      "en": "Indonesia coal transition exposure score (highest), 2022",
+      "zh": "2022年印尼煤炭转型风险得分（最高）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "890",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Investasi listrik rendah emisi dan pendukungnya 2023 sampai 2030, skenario APS (proyeksi)",
+      "en": "Annual low-emissions power and support investment 2023-2030, APS (projection)",
+      "zh": "APS情景下2023至2030年低排放电力及配套年投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Faktor kapasitas PLTU negara berkembang pada 2030, dari sekitar 55% pada 2022 (proyeksi)",
+      "en": "Coal capacity factor in emerging economies by 2030, from about 55% in 2022 (projection)",
+      "zh": "到2030年新兴经济体煤电利用率，2022年约55%（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "5,6",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Tenaga kerja batu bara dunia pada 2030, dari 7,8 juta kini (proyeksi)",
+      "en": "World coal employment in 2030, from 7.8 million now (projection)",
+      "zh": "2030年全球煤炭就业人数，目前780万（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi batu bara dalam emisi CO2 sektor energi dunia, lebih dari angka ini",
+      "en": "Coal share of world energy sector CO2, above this",
+      "zh": "煤炭占全球能源部门二氧化碳排放超过该比例"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Keekonomian terbarukan saja tidak cukup, sebab di beberapa wilayah kontrak dan aturan pengoperasian melindungi PLTU dari persaingan.",
+      "en": "Renewable economics alone are not enough, since contract and dispatch terms shield some coal plants from competition.",
+      "zh": "仅靠可再生能源的经济性还不够，部分地区的合同和调度安排使煤电免受竞争。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Biaya mengganti pembangkitan batu bara dalam APS lebih dari tertutup oleh penghematan bahan bakar dalam jangka panjang.",
+      "en": "In the APS the costs of replacing coal are more than offset by long-term fuel savings.",
+      "zh": "在APS情景下，替代煤电的成本长期看被燃料节省完全抵消。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "ADB menjajaki pensiun dini satu unit PLTU Cirebon di Indonesia lewat program ETM.",
+      "en": "ADB is exploring early retirement of a unit at Indonesia's Cirebon coal plant under its ETM.",
+      "zh": "亚洲开发银行正通过ETM机制探讨印尼井里汶煤电厂一台机组提前退役。"
+     },
+     "hlm": 53
+    },
+    {
+     "teks": {
+      "id": "Sekitar separuh lebih kehilangan pekerjaan batu bara sampai 2030 berasal dari turunnya produksi, sisanya dari mekanisasi dan produktivitas.",
+      "en": "Just over half of coal job losses to 2030 come from lower output, the rest from mechanisation and productivity.",
+      "zh": "到2030年煤炭岗位减少略超一半源于产量下降，其余来自机械化和生产率提高。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iea-sdg7-2026",
+   "judul": "Tracking SDG 7: The Energy Progress Report 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-06",
+   "url_pdf": "https://www.iea.org/files/5e20ffbb-fdb0-4bc4-98ea-41add3575f2f/TrackingSDG7TheEnergyProgressReport,2026.pdf",
+   "url_hal": "https://www.iea.org/reports/tracking-sdg7-the-energy-progress-report-2026",
+   "bahasa": "en",
+   "halaman": 190,
+   "wilayah": "dunia",
+   "topik": [
+    "akses-listrik",
+    "data-statistik",
+    "efisiensi",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Laporan bersama IEA, IRENA, UNSD, Bank Dunia, dan WHO tentang akses listrik, memasak bersih, terbarukan, efisiensi, dan aliran dana. Kemajuan melambat dan target 2030 untuk akses universal masih jauh.",
+    "en": "The joint IEA, IRENA, UNSD, World Bank and WHO report on electricity access, clean cooking, renewables, efficiency and finance. Progress has slowed and universal access by 2030 remains off track.",
+    "zh": "由IEA、IRENA、联合国统计司、世界银行和世卫组织联合发布，涵盖电力接入、清洁炊事、可再生能源、能效和资金。进展放缓，2030年普遍接入目标仍遥远。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "655",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk dunia tanpa listrik, 2024",
+      "en": "People without electricity worldwide, 2024",
+      "zh": "2024年全球无电人口"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "92",
+     "satuan": "%",
+     "label": {
+      "id": "Tingkat akses listrik dunia yang mandek, 2024",
+      "en": "Stalled global electricity access rate, 2024",
+      "zh": "2024年停滞的全球通电率"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "2,0",
+     "satuan": "miliar orang",
+     "label": {
+      "id": "Penduduk tanpa memasak bersih, 2024, sekitar angka ini",
+      "en": "People without clean cooking, 2024, about this",
+      "zh": "2024年缺乏清洁炊事人口（约）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "18,0",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dalam konsumsi energi final dunia, 2023",
+      "en": "Renewables share of world final energy use, 2023",
+      "zh": "2023年可再生能源占全球终端能源消费比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "24,6",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Aliran dana publik internasional untuk energi bersih ke negara berkembang, 2024",
+      "en": "International public clean energy flows to developing countries, 2024",
+      "zh": "2024年流向发展中国家的国际清洁能源公共资金"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 17
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia menyumbang sekitar 10% penurunan global penduduk tanpa memasak bersih sejak 2010.",
+      "en": "Indonesia accounts for about 10% of the global fall in the clean cooking access deficit since 2010.",
+      "zh": "2010年以来全球清洁炊事缺口减少量中印尼约占10%。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Indonesia termasuk negara dengan kenaikan porsi terbarukan modern 5 sampai 7 poin antara 2013 dan 2023.",
+      "en": "Indonesia is among countries that raised their modern renewables share by 5 to 7 points between 2013 and 2023.",
+      "zh": "2013至2023年印尼现代可再生能源占比提高5至7个百分点。"
+     },
+     "hlm": 77
+    },
+    {
+     "teks": {
+      "id": "Aliran dana ke negara paling tertinggal turun 11% pada 2024 menjadi 3,7 miliar USD.",
+      "en": "Flows to least developed countries fell 11% in 2024 to USD 3.7 billion.",
+      "zh": "2024年流向最不发达国家的资金下降11%至37亿美元。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Sekitar 645 juta orang diproyeksikan masih tanpa listrik pada 2030, 85% di Afrika sub-Sahara.",
+      "en": "About 645 million people are projected to lack electricity in 2030, 85% in sub-Saharan Africa.",
+      "zh": "预计2030年仍有约6.45亿人无电，85%在撒哈拉以南非洲。"
+     },
+     "hlm": 18
+    }
+   ]
+  },
+  {
+   "id": "iea-cost-of-capital",
+   "judul": "Reducing the Cost of Capital: Strategies to unlock clean energy investment in emerging and developing economies",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-02",
+   "url_pdf": "https://www.iea.org/files/227da10f-c527-406d-b94f-dbaa38ae9abb/ReducingtheCostofCapital.pdf",
+   "url_hal": "https://www.iea.org/reports/reducing-the-cost-of-capital",
+   "bahasa": "en",
+   "halaman": 89,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "surya",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Survei pemodal menunjukkan biaya modal surya skala besar di negara berkembang lebih dari dua kali negara maju. Laporan menguraikan risiko pendapatan, pembayaran, jaringan, dan regulasi serta cara menurunkannya.",
+    "en": "A financier survey shows the cost of capital for utility-scale solar in developing economies is over twice that of advanced ones. The report sets out revenue, payment, grid and regulatory risks and how to cut them.",
+    "zh": "对金融机构的调查显示，新兴经济体大型光伏资本成本是发达经济体的两倍以上。报告分析收入、付款、电网和监管风险及应对办法。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "15",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi negara berkembang selain Tiongkok dalam investasi energi bersih dunia 2023, sekitar angka ini",
+      "en": "Share of emerging economies (ex China) in 2023 clean energy investment, about this",
+      "zh": "2023年中国以外新兴经济体占全球清洁能源投资比重（约）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "270",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi energi bersih tahunan negara berkembang saat ini; perlu 870 miliar pada awal 2030-an",
+      "en": "Current annual clean energy investment in developing economies, needing USD 870 billion by early 2030s",
+      "zh": "当前新兴经济体年度清洁能源投资，2030年代初需达8700亿美元"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "150",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Penghematan biaya pembiayaan bila selisih biaya modal turun 1 poin persen (proyeksi)",
+      "en": "Financing cost saving from a 1-point narrower cost of capital gap (projection)",
+      "zh": "资本成本差距缩小1个百分点可节省的融资成本（预测）"
+     },
+     "tahun": 2024,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "1,8",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi energi bersih dunia, 2023",
+      "en": "World clean energy investment, 2023",
+      "zh": "2023年全球清洁能源投资"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "20",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pendapatan PLN dari subsidi yang dilaporkan untuk 2022",
+      "en": "PLN revenue share from subsidies as reported for 2022",
+      "zh": "PLN报告的2022年补贴收入占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 49
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Biaya modal surya skala besar di negara berkembang jauh lebih dari dua kali lipat negara maju.",
+      "en": "Cost of capital for utility-scale solar in developing economies is well over twice that of advanced ones.",
+      "zh": "新兴经济体大型光伏资本成本远超发达经济体两倍。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Risiko tingkat proyek dan sektor, seperti regulasi dan keandalan pembayaran pembeli listrik, dapat menjelaskan 20 sampai 30% selisih biaya modal.",
+      "en": "Project and sector risks such as regulation and off-taker payment can explain 20-30% of the higher cost of capital.",
+      "zh": "监管和购电方付款等项目与行业风险可解释资本成本差额的20至30%。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Pada proyek surya di negara berkembang, biaya pembiayaan dapat mencapai separuh atau lebih dari biaya listrik yang dirata-ratakan.",
+      "en": "Financing can make up at least half of the lifetime cost of solar power in developing economies.",
+      "zh": "新兴经济体光伏项目融资成本可占平准化度电成本一半或更多。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Di Indonesia swasta secara hukum boleh mengoperasikan jaringan, tetapi ketiadaan rekam jejak regulasi menghambat kepercayaan pemodal.",
+      "en": "Indonesian law allows private grid operation, but lack of regulatory track record hampers investor trust.",
+      "zh": "印尼法律允许私营部门运营电网，但缺乏监管实践记录影响投资者信心。"
+     },
+     "hlm": 49
+    }
+   ]
+  },
+  {
+   "id": "iea-private-finance",
+   "judul": "Scaling up Private Finance for Clean Energy in Emerging and Developing Economies",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-06",
+   "url_pdf": "https://www.iea.org/files/a48fd497-d479-4d21-8d76-10619ce0a982/ScalingupPrivateFinanceforCleanEnergyinEmergingandDevelopingEconomies.pdf",
+   "url_hal": "https://www.iea.org/reports/scaling-up-private-finance-for-clean-energy-in-emerging-and-developing-economies",
+   "bahasa": "en",
+   "halaman": 173,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "transisi-berkeadilan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan bersama IEA dan IFC tentang cara menarik modal swasta ke energi bersih di negara berkembang. Investasi tahunan perlu lebih dari tiga kali lipat, didukung dana konsesional dan reformasi iklim investasi.",
+    "en": "A joint IEA and IFC report on drawing private capital into clean energy in developing economies. Annual investment must more than triple, backed by concessional finance and reforms to the investment climate.",
+    "zh": "IEA与IFC联合研究如何吸引私人资本投向新兴经济体清洁能源。年投资需增至三倍以上，并辅以优惠资金和投资环境改革。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "770",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Investasi energi bersih negara berkembang, 2022",
+      "en": "Clean energy investment in developing economies, 2022",
+      "zh": "2022年新兴经济体清洁能源投资"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "2,8",
+     "satuan": "triliun USD per tahun",
+     "label": {
+      "id": "Kebutuhan tahunan awal 2030-an, batas atas kisaran 2,2 sampai 2,8 (proyeksi)",
+      "en": "Upper end of the USD 2.2-2.8 trillion annual need by early 2030s (projection)",
+      "zh": "2030年代初年度投资需求上限（2.2至2.8万亿美元，预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pendanaan energi bersih negara berkembang (di luar Tiongkok) yang perlu datang dari swasta, sekitar angka ini (proyeksi)",
+      "en": "Share of EMDE (ex China) clean energy finance needed from the private sector, about this (projection)",
+      "zh": "中国以外新兴经济体清洁能源融资需来自私营部门的比例约该值（预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "100",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Dana konsesional yang diperlukan awal 2030-an, batas atas kisaran 80 sampai 100 (proyeksi)",
+      "en": "Upper end of USD 80-100 billion annual concessional finance needed by early 2030s (projection)",
+      "zh": "2030年代初所需优惠资金上限（800至1000亿美元，预测）"
+     },
+     "tahun": 2031,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "775",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk tanpa akses listrik saat laporan terbit, seluruhnya di negara berkembang",
+      "en": "People without electricity when published, all in developing economies",
+      "zh": "发布时无电人口，全部位于新兴经济体"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Investasi energi bersih sangat terpusat: tiga negara teratas menyerap lebih dari tiga perempat investasi di negara berkembang.",
+      "en": "Clean energy investment is concentrated: the top three countries take more than three-quarters of the developing-economy total.",
+      "zh": "清洁能源投资高度集中：前三个国家占新兴经济体总额四分之三以上。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Indonesia termasuk negara berkembang yang sangat bergantung pada batu bara sehingga perlu cara khusus untuk menggantikannya.",
+      "en": "Indonesia is among economies highly dependent on coal and needing tailored ways to replace it.",
+      "zh": "印尼属于高度依赖煤炭、需要针对性替代方案的经济体。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Subsidi yang memihak energi fosil, pengadaan tidak pasti, perizinan panjang, dan lahan yang tidak jelas menghalangi pemodal.",
+      "en": "Tilting subsidies, unpredictable procurement, long licensing and unclear land rights deter investors.",
+      "zh": "偏向化石能源的补贴、难预期的采购、冗长许可和土地权属不清阻碍投资者。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Untuk terbarukan skala besar, kunci keberhasilannya lelang kompetitif, kontrak jangka panjang dengan pembeli layak kredit, serta akses lahan dan jaringan.",
+      "en": "For utility-scale renewables success rests on competitive auctions, long-term PPAs with creditworthy buyers, and land and grid access.",
+      "zh": "大型可再生项目成功的关键是竞争性招标、与信用良好购电方的长期协议以及土地和电网接入。"
+     },
+     "hlm": 16
+    }
+   ]
+  },
+  {
+   "id": "iea-integrasi-surya-bayu",
+   "judul": "Integrating Solar and Wind: Global experience and emerging challenges",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-09",
+   "url_pdf": "https://www.iea.org/files/4e495603-7d8b-4f8b-8b60-896a5936a31d/IntegratingSolarandWind.pdf",
+   "url_hal": "https://www.iea.org/reports/integrating-solar-and-wind",
+   "bahasa": "en",
+   "halaman": 99,
+   "wilayah": "dunia",
+   "topik": [
+    "jaringan",
+    "surya",
+    "bayu",
+    "penyimpanan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Inventaris langkah integrasi surya dan angin di 50 sistem listrik dunia, memakai kerangka enam tahap. Sistem berporsi rendah dapat menerapkan langkah inti secara bertahap, sedangkan penundaan mengancam produksi terbarukan.",
+    "en": "A stocktake of solar and wind integration measures across 50 power systems using a six-phase framework. Low-share systems can apply core measures step by step, while delay puts renewable output at risk.",
+    "zh": "以六阶段框架盘点全球50个电力系统的风光并网措施。低占比系统可分步实施核心措施，延误则危及可再生电量。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "15",
+     "satuan": "%",
+     "label": {
+      "id": "Produksi surya dan angin 2030 yang terancam bila langkah integrasi ditunda, hingga angka ini (proyeksi)",
+      "en": "Solar and wind output at risk in 2030 if integration is delayed, up to (projection)",
+      "zh": "若并网措施延误，2030年最多有该比例风光电量面临风险（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "20",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan emisi sektor listrik yang hilang bila integrasi ditunda, hingga angka ini (proyeksi)",
+      "en": "Smaller power sector CO2 cut if integration is delayed, up to (projection)",
+      "zh": "延误并网导致电力部门减排减少最多达该比例（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "50",
+     "satuan": "sistem",
+     "label": {
+      "id": "Sistem listrik yang diinventarisasi, mencakup hampir 90% produksi surya dan angin dunia",
+      "en": "Power systems reviewed, covering nearly 90% of world solar and wind output",
+      "zh": "纳入盘点的电力系统数量，覆盖全球近90%风光发电"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "6",
+     "satuan": "tahap",
+     "label": {
+      "id": "Tahap integrasi energi terbarukan variabel dalam kerangka IEA",
+      "en": "Variable renewables integration phases in the IEA framework",
+      "zh": "IEA框架中的波动性可再生能源并网阶段数"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Kebutuhan fleksibilitas mingguan dan musiman India dan Indonesia pada 2030 yang dapat dipenuhi pembangkit termal, air, dan teknologi hampir matang, skenario APS, hingga angka ini (proyeksi)",
+      "en": "Share of 2030 weekly and seasonal flexibility needs in India and Indonesia that thermal, hydro and near-mature options could cover, APS, up to (projection)",
+      "zh": "2030年印度和印尼周度与季节灵活性需求中火电、水电及近成熟技术最多可覆盖的比例，APS情景（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 66
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Langkah inti yang dipakai semua sistem tahap 2 ke atas bisa diterapkan bertahap tanpa merombak sistem, aturan, atau pasar.",
+      "en": "Core measures used by all phase 2+ systems can be phased in without overhauling systems, rules or markets.",
+      "zh": "第2阶段及以上系统普遍采用的核心措施可分步实施，无需改造系统、法规或市场。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Tantangan integrasi tidak patut dijadikan alasan menahan pertumbuhan surya dan angin di sistem yang porsinya masih rendah.",
+      "en": "Integration challenges should not be seen as a major barrier where solar and wind shares are still low.",
+      "zh": "在风光占比尚低的系统中，并网挑战不应成为扩张的重大障碍。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Di India dan Indonesia pendorong terbesar kebutuhan fleksibilitas musiman tetap permintaan, terutama karena makin banyak orang memakai AC.",
+      "en": "In India and Indonesia demand, especially rising air conditioning, remains the main driver of seasonal flexibility needs.",
+      "zh": "在印度和印尼，需求（尤其是空调普及）仍是季节性灵活性需求的最大驱动因素。"
+     },
+     "hlm": 60
+    },
+    {
+     "teks": {
+      "id": "Mencapai tahap 4 atau 5 lebih bergantung pada penerapan teknologi yang sudah ada daripada penemuan baru.",
+      "en": "Reaching phase 4 or 5 depends more on deploying existing technology than new breakthroughs.",
+      "zh": "达到第4或第5阶段主要取决于部署现有技术，而非新突破。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iea-efficiency-2026",
+   "judul": "Energy Efficiency 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-11",
+   "url_pdf": "https://www.iea.org/files/57178a21-bab4-4bb8-9c6d-c526ebe45743/EnergyEfficiency2026.pdf",
+   "url_hal": "https://www.iea.org/reports/energy-efficiency-2026",
+   "bahasa": "en",
+   "halaman": 115,
+   "wilayah": "dunia",
+   "topik": [
+    "efisiensi",
+    "kebijakan",
+    "kendaraan-listrik",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Intensitas energi dunia diperkirakan membaik lebih cepat pada 2026 karena permintaan melambat di tengah krisis Hormuz, sebagian karena penghematan terpaksa. Elektrifikasi yang efisien menjadi fokus kebijakan jangka panjang, termasuk di Indonesia.",
+    "en": "Global energy intensity is expected to improve faster in 2026 as demand stalls amid the Hormuz crisis, partly through forced cuts. Efficient electrification is the focus of longer-term policy, including in Indonesia.",
+    "zh": "受霍尔木兹危机影响需求走平，预计2026年全球能源强度改善加快，部分源于被迫节能。高效电气化成为长期政策重点，印尼亦然。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "3",
+     "satuan": "%",
+     "label": {
+      "id": "Perbaikan intensitas energi primer dunia 2026, hampir sebesar angka ini, dari sekitar 2% pada 2025 (perkiraan)",
+      "en": "World primary energy intensity improvement 2026, nearly this, up from about 2% (estimate)",
+      "zh": "2026年全球一次能源强度改善接近该值，2025年约2%（估计）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "120",
+     "satuan": "negara",
+     "label": {
+      "id": "Negara yang mengeluarkan langkah hemat energi atau perlindungan konsumen saat krisis, sekitar angka ini",
+      "en": "Countries that introduced energy saving or consumer protection measures, about this",
+      "zh": "危机中出台节能或消费者保护措施的国家数（约）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "35",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi listrik dalam konsumsi energi final dunia 2035 yang didorong di COP31 (target)",
+      "en": "Electricity share of final energy by 2035 goal pushed at COP31 (target)",
+      "zh": "COP31推动的2035年电力占终端能源消费目标"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "25",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik dalam konsumsi energi final Indonesia 2024, hampir sebesar angka ini, dari sekitar 5% pada 1990",
+      "en": "Electricity share of Indonesia final energy 2024, nearly this, from about 5% in 1990",
+      "zh": "2024年印尼电力占终端能源比重接近该值，1990年约5%"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 19
+    },
+    {
+     "nilai": "90",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan maksimum tagihan pemanas rumah dengan pompa panas dan insulasi",
+      "en": "Maximum cut in household heating bills with heat pumps and insulation",
+      "zh": "热泵加隔热最多可降低家庭取暖账单的比例"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hampir 80% pemerintah yang membuat kebijakan jangka panjang memasukkan percepatan elektrifikasi efisien.",
+      "en": "Nearly 80% of governments with longer-term policies included faster efficient electrification.",
+      "zh": "出台长期政策的政府中近80%纳入了加速高效电气化的措施。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Sebagian perbaikan intensitas 2026 berasal dari pemangkasan konsumsi terpaksa yang mahal secara ekonomi dan sosial.",
+      "en": "Part of the 2026 improvement came from forced consumption cuts at economic and social cost.",
+      "zh": "2026年强度改善部分源于付出经济社会代价的被迫削减消费。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Di Indonesia, kulkas hemat energi masih terkumpul di segmen harga atas karena pelabelan baru diterapkan.",
+      "en": "In Indonesia efficient fridges remain concentrated in higher-end segments, with labelling recent.",
+      "zh": "在印尼，节能冰箱仍集中于高端市场，能效标识推行较晚。"
+     },
+     "hlm": 65
+    },
+    {
+     "teks": {
+      "id": "Kendaraan listrik sekitar tiga kali lebih efisien daripada mesin bakar dan pompa panas tiga sampai lima kali dibanding boiler fosil.",
+      "en": "EVs are about three times as efficient as combustion cars, heat pumps three to five times fossil boilers.",
+      "zh": "电动车效率约为燃油车的三倍，热泵为化石锅炉的三至五倍。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iea-etp-2026",
+   "judul": "Energy Technology Perspectives 2026",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-01",
+   "url_pdf": "https://www.iea.org/files/8483779b-e472-435b-b173-2156f92b8a33/EnergyTechnologyPerspectives2026.pdf",
+   "url_hal": "https://www.iea.org/reports/energy-technology-perspectives-2026",
+   "bahasa": "en",
+   "halaman": 388,
+   "wilayah": "dunia",
+   "topik": [
+    "kendaraan-listrik",
+    "surya",
+    "penyimpanan",
+    "panas-bumi",
+    "hidrogen",
+    "mineral"
+   ],
+   "ringkas": {
+    "id": "Terbitan utama IEA tentang teknologi energi bersih: pasar, manufaktur, dan perdagangan tetap tumbuh walau kebijakan bergeser. Indonesia disebut dalam konteks impor kendaraan listrik Tiongkok dan pertumbuhan panas bumi.",
+    "en": "The IEA flagship on clean energy technology: markets, manufacturing and trade keep growing despite policy shifts. Indonesia appears on Chinese EV imports and geothermal growth.",
+    "zh": "IEA清洁能源技术旗舰报告：尽管政策转向，市场、制造和贸易仍在增长。印尼在中国电动车进口和地热增长方面被提及。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "1,2",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Nilai pasar teknologi energi bersih dunia 2025, hampir sebesar angka ini",
+      "en": "World clean energy technology market value 2025, nearly this",
+      "zh": "2025年全球清洁能源技术市场规模接近该值"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "75",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan harga baterai dalam sepuluh tahun terakhir",
+      "en": "Fall in battery prices over the past decade",
+      "zh": "过去十年电池价格降幅"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi produksi surya dan angin dunia yang kini lebih murah daripada batu bara atau gas, sekitar angka ini",
+      "en": "Share of world solar and wind output now cheaper than coal or gas, about this",
+      "zh": "全球风光发电中成本低于煤电或气电的比例约该值"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "620",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Nilai perdagangan neto teknologi energi bersih dunia pada 2035, STEPS (proyeksi)",
+      "en": "World net trade value in clean technologies by 2035, STEPS (projection)",
+      "zh": "STEPS情景下2035年清洁技术净贸易额（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 18
+    },
+    {
+     "nilai": "32",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas panas bumi dunia pada 2035, STEPS (proyeksi)",
+      "en": "World geothermal capacity by 2035, STEPS (projection)",
+      "zh": "STEPS情景下2035年全球地热装机（预测）"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 149
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pembebasan bea impor yang terkait investasi membuat porsi penjualan mobil listrik Tiongkok di Indonesia naik dari 10% menjadi 66%.",
+      "en": "Investment-linked duty waivers lifted the Chinese share of Indonesian EV sales from 10% to 66%.",
+      "zh": "与投资挂钩的关税减免使中国品牌在印尼电动车销量中的份额从10%升至66%。"
+     },
+     "hlm": 253
+    },
+    {
+     "teks": {
+      "id": "Penambahan panas bumi tahunan diproyeksikan tiga kali lipat tingkat 2024 pada 2030, dengan Indonesia salah satu pendorongnya.",
+      "en": "Annual geothermal additions are projected to triple 2024 levels by 2030, with Indonesia a driver.",
+      "zh": "预计到2030年地热年新增装机为2024年的三倍，印尼是推动国之一。"
+     },
+     "hlm": 149
+    },
+    {
+     "teks": {
+      "id": "Nilai pasar energi bersih dunia dua kali lipat menjadi sekitar 2 triliun USD pada 2035 bahkan dalam skenario kebijakan sekarang.",
+      "en": "The clean technology market doubles to about USD 2 trillion by 2035 even under current policies.",
+      "zh": "即使按现行政策，到2035年清洁技术市场也将翻番至约2万亿美元。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Teknologi tahap awal seperti fusi nuklir kecil peluangnya meraih pangsa pasar berarti dalam sepuluh tahun.",
+      "en": "Early-stage technologies such as fusion are unlikely to gain significant market share within a decade.",
+      "zh": "核聚变等早期技术十年内难以取得显著市场份额。"
+     },
+     "hlm": 17
+    }
+   ]
+  },
+  {
+   "id": "iea-recycling-minerals",
+   "judul": "Recycling of Critical Minerals: Strategies to scale up recycling and urban mining",
+   "penerbit": "International Energy Agency (IEA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-11",
+   "url_pdf": "https://www.iea.org/files/d041f616-2f49-4694-861c-97d489ed1856/RecyclingofCriticalMinerals.pdf",
+   "url_hal": "https://www.iea.org/reports/recycling-of-critical-minerals",
+   "bahasa": "en",
+   "halaman": 163,
+   "wilayah": "dunia",
+   "topik": [
+    "mineral",
+    "penyimpanan",
+    "kendaraan-listrik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian pertama IEA khusus daur ulang mineral kritis: daur ulang menekan kebutuhan tambang baru dan emisi, tetapi strategi kebijakan kebanyakan belum lengkap. Relevan bagi Indonesia sebagai pusat nikel dan baterai.",
+    "en": "The IEA's first report on critical mineral recycling: it cuts new mining needs and emissions, yet most policy strategies are incomplete. Relevant to Indonesia as a nickel and battery hub.",
+    "zh": "IEA首份关键矿产回收专题报告：回收可减少新矿需求和排放，但多数政策战略尚不完善。对作为镍和电池中心的印尼具有参考价值。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan kebutuhan tambang baru pada 2050 bila daur ulang berhasil, batas atas kisaran 25 sampai 40 (proyeksi)",
+      "en": "Upper end of the 25-40% cut in new mining need by 2050 with scaled recycling (projection)",
+      "zh": "回收规模化后2050年新矿需求最多减少该比例（25至40%，预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Emisi gas rumah kaca mineral daur ulang lebih rendah daripada primer, rata-rata",
+      "en": "Average emissions cut of recycled versus primary minerals",
+      "zh": "再生矿产相比原生矿产的平均减排比例"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Tingkat pemulihan nikel dan kobalt dari bahan daur ulang baterai, 2023, lebih dari angka ini",
+      "en": "Nickel and cobalt recovery rate from available battery feedstock 2023, above this",
+      "zh": "2023年电池可回收原料中镍钴回收率超过该值"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "5",
+     "satuan": "%",
+     "label": {
+      "id": "Tingkat pengumpulan limbah elektronik di negara berkembang Asia dan Amerika Latin, di bawah angka ini",
+      "en": "E-waste collection rate in developing Asia and Latin America, below this",
+      "zh": "亚洲和拉美发展中经济体电子废弃物回收率低于该值"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "30",
+     "satuan": "kebijakan",
+     "label": {
+      "id": "Kebijakan baru daur ulang mineral kritis sejak 2022, lebih dari angka ini",
+      "en": "New critical mineral recycling policy measures since 2022, more than this",
+      "zh": "2022年以来关键矿产回收新政策数量超过该值"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hanya 3 dari 22 negara dan kawasan yang disurvei punya kerangka daur ulang lengkap dengan target, pelaksanaan, pemantauan, dan insentif.",
+      "en": "Only 3 of 22 countries and regions surveyed have a full framework with targets, delivery, monitoring and incentives.",
+      "zh": "22个受调查国家和地区中仅3个具备含目标、实施、监测和激励的完整框架。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Sampai 2030 sisa produksi pabrik masih dua pertiga bahan baku daur ulang; baterai bekas mengambil alih mulai 2035.",
+      "en": "Factory scrap remains two-thirds of feedstock in 2030; end-of-life batteries take over from 2035.",
+      "zh": "到2030年生产废料仍占回收原料三分之二，2035年起退役电池占主导。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Kapasitas daur ulang baterai yang diumumkan bisa lebih dari enam kali bahan baku tersedia pada 2030.",
+      "en": "Announced battery recycling capacity could exceed six times available feedstock in 2030.",
+      "zh": "已宣布的电池回收产能到2030年可能超过可用原料六倍。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Pada 2019 Indonesia mengirim balik sekitar 250 kontainer berisi limbah ke beberapa negara karena melanggar aturan impor bahan berbahaya.",
+      "en": "In 2019 Indonesia returned about 250 waste-filled containers for breaching hazardous import rules.",
+      "zh": "2019年印尼以违反危险品进口规定为由退回约250个装有废物的集装箱。"
+     },
+     "hlm": 116
+    }
+   ]
+  }
+ ]
+}

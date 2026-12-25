@@ -3,7 +3,7 @@
  "periode": "2026-T2",
  "mulai": "2026-04-01",
  "akhir": "2026-06-30",
- "dibekukan": "2026-11-08",
+ "dibekukan": "2026-11-07",
  "berjalan": false,
  "sebelumnya": "2026-T1",
  "ambang": {
@@ -20,7 +20,7 @@
     "sumber": {
      "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
      "url": "https://github.com/owid/energy-data",
-     "tanggal": "2026-11-08"
+     "tanggal": "2026-12-25"
     }
    },
    "arah": "turun",
@@ -99,44 +99,22 @@
   {
    "kode": "kapasitas",
    "angka": {
-    "nilai": 13856,
+    "nilai": 15162,
     "satuan": "mw",
-    "label": "2024",
+    "label": "2025",
     "sumber": {
-     "judul": "Statistik Ketenagalistrikan Tahun 2024",
-     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
-     "tanggal": "2026-11-08"
+     "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026-12-25"
     }
    },
-   "arah": "naik",
-   "alasan": null,
-   "banding": {
-    "sebelum": 13313,
-    "label_sebelum": "2023",
-    "sekarang": 13856,
-    "label_sekarang": "2024",
-    "persen": 4.1
-   },
+   "arah": null,
+   "alasan": "tak_sebanding",
+   "banding": null,
    "seri": [
     {
-     "t": 2020,
-     "v": 10458
-    },
-    {
-     "t": 2021,
-     "v": 11531
-    },
-    {
-     "t": 2022,
-     "v": 12585
-    },
-    {
-     "t": 2023,
-     "v": 13312.51
-    },
-    {
-     "t": 2024,
-     "v": 13855.76
+     "t": 2025,
+     "v": 15162
     }
    ],
    "jumlah_peristiwa": 4,
@@ -179,10 +157,10 @@
      "tanggal": "2026-11-07"
     }
    },
-   "arah": "naik",
+   "arah": "tetap",
    "alasan": null,
    "banding": {
-    "sebelum": 0,
+    "sebelum": 1,
     "label_sebelum": "2026-T1",
     "sekarang": 2,
     "label_sekarang": "2026-T2"
@@ -207,26 +185,32 @@
   {
    "kode": "regulasi",
    "angka": {
-    "nilai": 3,
+    "nilai": 4,
     "satuan": "aturan",
     "label": "2026-T2",
     "sumber": {
      "judul": null,
      "url": "/regulasi",
-     "tanggal": "2026-11-08"
+     "tanggal": "2026-12-25"
     }
    },
-   "arah": "turun",
+   "arah": "tetap",
    "alasan": null,
    "banding": {
-    "sebelum": 6,
+    "sebelum": 5,
     "label_sebelum": "2026-T1",
-    "sekarang": 3,
+    "sekarang": 4,
     "label_sekarang": "2026-T2"
    },
    "seri": null,
-   "jumlah_peristiwa": 3,
+   "jumlah_peristiwa": 4,
    "peristiwa": [
+    {
+     "tanggal": "2026-06-17",
+     "judul": "Kewajiban Pencampuran Bahan Bakar Nabati Jenis Biodiesel dengan Bahan Bakar Minyak berupa Minyak Solar sebesar 50% dalam Kerangka Pembiayaan oleh Badan Pengelola Dana Perkebunan",
+     "url": "https://ebtke.esdm.go.id/artikel/pengumuman/keputusan-menteri-esdm-tentang-kewajiban-pencampuran-bahan-bakar-nabati-jenis-biodiesel-dengan-bahan-bakar-minyak-berupa-minyak-solar-sebesar-50-dalam-kerangka-pembiayaan-oleh-badan-pengelola-dana-perkebunan",
+     "sumber": "Kementerian Energi dan Sumber Daya Mineral"
+    },
     {
      "tanggal": "2026-06-08",
      "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",

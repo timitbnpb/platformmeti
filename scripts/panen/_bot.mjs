@@ -3,6 +3,7 @@
 // berhenti di 403/429, tanpa login, tanpa Antara/media sosial, tanpa mengakali blokir.
 //   node scripts/panen/_bot.mjs --jadwal harian|mingguan|bulanan|kuartalan|manual [--sumber=a,b] [--paksa] [--kering]
 // Satu sumber gagal tidak menggagalkan putaran; hasil per sumber ditulis ke data/bot/status.json (status ok|basi|gagal|blokir|perlu_kunci).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -10,7 +11,7 @@ import { execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const UA = 'METI-Network-research/0.1 (+https://direktori.metiires.or.id)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const STATUS = ['ok', 'basi', 'gagal', 'blokir', 'perlu_kunci'];
 export const FREKUENSI = ['harian', 'mingguan', 'bulanan', 'kuartalan', 'tahunan', 'statis'];
 export const JADWAL = ['harian', 'mingguan', 'bulanan', 'kuartalan', 'manual'];

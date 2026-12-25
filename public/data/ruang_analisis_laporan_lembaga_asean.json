@@ -1,0 +1,420 @@
+{
+ "baris": [
+  {
+   "id": "lp-asean-kesehatan-pltu",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Dampak kesehatan PLTU menurut skenario, kajian 2023",
+    "en": "Coal plant health toll by scenario, 2023 study",
+    "zh": "各情景煤电健康代价（2023年研究）"
+   },
+   "tanya": {
+    "id": "Berapa kematian dan biaya kesehatan yang bisa dicegah bila PLTU dipensiunkan lebih cepat atau dipasangi pengendali polusi?",
+    "en": "How many deaths and how much health cost could faster coal retirement or pollution controls avoid?",
+    "zh": "加快煤电退役或加装污染控制设备可避免多少死亡与健康成本？"
+   },
+   "inti": {
+    "id": "kematian kumulatif sejak 2024 bila mengikuti Perpres 112/2022, hasil pemodelan",
+    "en": "cumulative deaths from 2024 under Presidential Regulation 112/2022, modelled",
+    "zh": "按第112/2022号总统条例，2024年起累计死亡人数（模型结果）"
+   },
+   "satuan": {
+    "id": "kematian",
+    "en": "deaths",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: Health Benefits of Just Energy Transition and Coal Phase-out in Indonesia, CREA dan IESR, terbit 2023. Jenis angka: proyeksi pemodelan sebaran polutan dan dampak kesehatan, bukan catatan kematian. Tabel 9 dan 10. APC berarti alat pengendali pencemaran udara di PLTU. Skenario 1,5 derajat memensiunkan sebagian besar PLTU pada 2035. Biaya dalam dolar AS. Angka berupa perkiraan tengah dengan rentang ketidakpastian yang lebar. Angka kumulatif dihitung dari 2024 sampai semua PLTU berhenti beroperasi.",
+    "en": "Report: Health Benefits of Just Energy Transition and Coal Phase-out in Indonesia, CREA and IESR, published 2023. Modelled projections of pollutant dispersion and health impacts, not recorded deaths. Tables 9 and 10. APC means air pollution controls at coal plants. The 1.5 degree scenario retires most coal plants by 2035. Costs in US dollars. Central estimates with wide uncertainty. Cumulative figures run from 2024 until the end of life of all coal plants.",
+    "zh": "报告：《印度尼西亚公正能源转型与退煤的健康效益》，CREA与IESR，2023年发布。数据为污染扩散与健康影响的模型预测，并非死亡登记。表9和表10。APC指煤电厂大气污染控制设备。1.5度情景下多数煤电厂在2035年前退役。成本以美元计。均为中心估计值，不确定区间较大。累计数值自2024年起计至所有煤电厂退役。"
+   },
+   "laporan": "ieefa-crea-crea-kesehatan-jetp",
+   "hlm": 49,
+   "tautan": [
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-asean-interkoneksi-ri",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Sambungan listrik Indonesia menurut profil 2026",
+    "en": "Indonesia's power links, 2026 profiles",
+    "zh": "印尼电力互联线路（2026年概况）"
+   },
+   "tanya": {
+    "id": "Sambungan lintas negara dan antarpulau mana yang melibatkan Indonesia, seberapa besar, dan kapan beroperasi?",
+    "en": "Which cross-border and inter-island links involve Indonesia, how large are they and when do they start?",
+    "zh": "哪些跨国与跨岛线路涉及印尼，规模多大、何时投运？"
+   },
+   "inti": {
+    "id": "sambungan terbesar, Batam ke Singapura, ditargetkan 2035",
+    "en": "largest link, Batam to Singapore, targeted for 2035",
+    "zh": "最大线路为巴淡至新加坡，目标2035年投运"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: ASEAN Power Grid Interconnections Project Profiles Update 2026, ASEAN Centre for Energy. Jenis angka: daya saluran dan tahun operasi komersial menurut profil proyek. Tahun di belakang nama sambungan adalah tahun operasi. Hanya Sarawak ke Kalimantan Barat yang sudah beroperasi (sejak 2016); lainnya rencana dan bisa berubah. Sumatra ke Semenanjung Malaysia tertulis paling besar 2.000 MW. Jawa ke Kalimantan (target 2040) tidak dimuat karena dayanya belum ditetapkan. Halaman 35, 34, 69, 72, dan 79 berkas PDF.",
+    "en": "Report: ASEAN Power Grid Interconnections Project Profiles Update 2026, ASEAN Centre for Energy. Line capacity and commercial operation year from the project profiles. The year after each link name is its operation year. Only Sarawak to West Kalimantan is operating (since 2016); the rest are plans and may change. Sumatra to Peninsular Malaysia is listed as up to 2,000 MW. Java to Kalimantan (target 2040) is left out because its capacity is not set. PDF pages 35, 34, 69, 72 and 79.",
+    "zh": "报告：《东盟电网互联项目概况2026年更新》，东盟能源中心。数据为项目概况所列线路容量与商业运行年份。线路名称后的年份为投运年份。仅沙捞越至西加里曼丹已投运（2016年起），其余为规划，可能调整。苏门答腊至马来西亚半岛标注为最高2000兆瓦。爪哇至加里曼丹（目标2040年）容量未定，未列入。PDF第35、34、69、72、79页。"
+   },
+   "laporan": "asean-apg-proyek",
+   "hlm": 72,
+   "tautan": [
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-asean-surya-koridor",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Lokasi surya Indonesia di jalur interkoneksi, 2026",
+    "en": "Indonesian solar sites along grid links, 2026",
+    "zh": "2026年印尼互联线路沿线光伏场址"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang menurut profil interkoneksi 2026 punya lahan surya untuk dipasangkan dengan sambungan baru?",
+    "en": "Which provinces have solar land to pair with new links, according to the 2026 interconnection profiles?",
+    "zh": "按2026年互联项目概况，哪些省份有可与新线路配套的光伏用地？"
+   },
+   "inti": {
+    "id": "potensi terbesar yang dicatat, di Kalimantan Tengah",
+    "en": "largest potential recorded, in Central Kalimantan",
+    "zh": "记录的最大潜力位于中加里曼丹"
+   },
+   "satuan": {
+    "id": "MWp",
+    "en": "MWp",
+    "zh": "兆瓦峰"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: ASEAN Power Grid Interconnections Project Profiles Update 2026, ASEAN Centre for Energy. Jenis angka: potensi teknis lokasi surya (tabel 8, 9, 25, 29, 30), bukan proyek yang sudah disetujui. Lokasi yang sama muncul di lebih dari satu sambungan, jadi tidak dijumlahkan. Daftar hanya memuat provinsi yang disebut pada jalur interkoneksi, bukan seluruh potensi surya provinsi.",
+    "en": "Report: ASEAN Power Grid Interconnections Project Profiles Update 2026, ASEAN Centre for Energy. Technical potential of solar sites (tables 8, 9, 25, 29, 30), not approved projects. The same site appears under more than one link, so values are not summed. Only provinces named along interconnection routes are listed, not each province's full solar potential.",
+    "zh": "报告：《东盟电网互联项目概况2026年更新》，东盟能源中心。数据为光伏场址的技术潜力（表8、9、25、29、30），并非已批准项目。同一场址出现在多条线路下，故不相加。仅列出互联线路沿线提及的省份，并非各省全部光伏潜力。"
+   },
+   "laporan": "asean-apg-proyek",
+   "hlm": 70,
+   "tautan": [
+    "/surya",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-asean-potensi-atap",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Potensi surya dan angin darat per wilayah Indonesia, 2025",
+    "en": "Solar and onshore wind potential by Indonesian region, 2025",
+    "zh": "2025年印尼各地区光伏与陆上风电潜力"
+   },
+   "tanya": {
+    "id": "Di wilayah mana surya lebih banyak bisa dipasang di bangunan daripada di atas tanah?",
+    "en": "Where can more solar go on buildings than on the ground?",
+    "zh": "哪些地区建筑光伏潜力大于地面光伏？"
+   },
+   "inti": {
+    "id": "batas atas surya pada bangunan di seluruh Indonesia",
+    "en": "upper limit for building-mounted solar across Indonesia",
+    "zh": "全印尼建筑光伏上限"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: Decarbonisation of ASEAN Energy Systems: Optimum Technology Selection Model Analysis up to 2060 (pembaruan 2025), ERIA. Jenis angka: batas atas potensi dari pemetaan spasial (Tabel 0.7, sumber asal Obane 2025), bukan rencana pembangunan. Angka besar adalah jumlah lima wilayah pada kolom bangunan. Asumsi lahan dan atapnya berbeda dari potensi resmi ESDM, jadi tidak disandingkan. Satuan GW sebagaimana tertulis di tabel.",
+    "en": "Report: Decarbonisation of ASEAN Energy Systems (updated 2025), ERIA. Upper limits from spatial mapping (Table 0.7, originally Obane 2025), not a build plan. The headline sums the building column over five regions. Land and roof assumptions differ from the energy ministry's official potential, so the two are not compared.",
+    "zh": "报告：《东盟能源系统脱碳》（2025年更新），ERIA。数据为空间制图得出的潜力上限（表0.7，原始来源Obane 2025），并非建设计划。主数字为五个地区建筑光伏之和。用地与屋顶假设不同于印尼能源部官方潜力，故不作对比。"
+   },
+   "laporan": "asean-eria-dekarbon",
+   "hlm": 23,
+   "tautan": [
+    "/surya",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-asean-kerja-2060",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Pekerjaan ASEAN yang bertambah dan hilang pada 2060",
+    "en": "ASEAN jobs gained and lost in 2060",
+    "zh": "2060年东盟就业增减"
+   },
+   "tanya": {
+    "id": "Di bidang mana pekerjaan bertambah dan berkurang bila ASEAN menempuh transisi terkoordinasi sampai 2060?",
+    "en": "Where do jobs grow and shrink if ASEAN follows a coordinated transition to 2060?",
+    "zh": "若东盟协调转型至2060年，哪些领域就业增加、哪些减少？"
+   },
+   "inti": {
+    "id": "lebih sedikit secara bersih di enam kelompok pekerjaan dibanding tren saat ini",
+    "en": "net fewer across six job groups than under the baseline",
+    "zh": "六类就业合计比基准情景净减少"
+   },
+   "satuan": {
+    "id": "ribu pekerjaan",
+    "en": "thousand jobs",
+    "zh": "千个岗位"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: 9th ASEAN Energy Outlook 2026-2060, ASEAN Centre for Energy, terbit 2026. Jenis angka: proyeksi model, selisih skenario transisi terkoordinasi (ACTS) terhadap skenario tren saat ini (BAS) pada 2060, untuk seluruh ASEAN. Ekstraksi gas nyaris tidak berubah dan tidak ditampilkan. Panjang batang menunjukkan besar perubahan; arahnya tertulis di label. Hanya enam kelompok pekerjaan yang dilacak; manufaktur dan konstruksi tidak termasuk dalam hitungan ini.",
+    "en": "Report: 9th ASEAN Energy Outlook 2026-2060, ASEAN Centre for Energy, published 2026. Model projection: coordinated transition scenario (ACTS) minus baseline (BAS) in 2060, ASEAN-wide. Gas extraction is about unchanged and not shown. Bar length shows the size of the change; the label gives its direction. Only six job groups are tracked; manufacturing and construction are not part of this tally.",
+    "zh": "报告：《第9版东盟能源展望2026-2060》，东盟能源中心，2026年发布。数据为模型预测：2060年协调转型情景（ACTS）减基准情景（BAS），覆盖全东盟。天然气开采基本不变，未列出。条形长度表示变化规模，方向见标签。仅追踪六类就业，制造与建筑业不在此统计内。"
+   },
+   "laporan": "asean-aeo9",
+   "hlm": 116,
+   "tautan": [
+    "/kerja"
+   ]
+  },
+  {
+   "id": "lp-asean-celah-investasi",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Perkiraan kekurangan investasi energi ASEAN pada 2030",
+    "en": "Estimates of ASEAN's 2030 energy investment gap",
+    "zh": "东盟2030年能源投资缺口估计"
+   },
+   "tanya": {
+    "id": "Seberapa besar kekurangan dana energi ASEAN pada 2030 menurut beberapa kajian?",
+    "en": "How large is ASEAN's 2030 energy funding gap according to several studies?",
+    "zh": "多项研究认为东盟2030年能源资金缺口有多大？"
+   },
+   "inti": {
+    "id": "perkiraan tertinggi untuk 2030",
+    "en": "highest estimate for 2030",
+    "zh": "2030年最高估计"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: ASEAN Energy Investment 2025, ASEAN Centre for Energy, terbit 2025. Tabel 2.3 merangkum proyeksi lembaga lain; cakupan dan cara hitungnya berbeda, sehingga tidak dijumlah atau dirata-rata. Tabel tidak menyebut apakah angka itu per tahun atau kumulatif. Perkiraan ISEAS sebesar 200 miliar dolar AS untuk 2050 tidak ditampilkan karena tahunnya lain.",
+    "en": "Report: ASEAN Energy Investment 2025, ASEAN Centre for Energy, published 2025. Table 2.3 compiles projections by other bodies with differing scope and methods, so they are not summed or averaged. The table does not say whether figures are annual or cumulative. The ISEAS estimate of USD 200 billion for 2050 is left out because the year differs.",
+    "zh": "报告：《东盟能源投资2025》，东盟能源中心，2025年发布。表2.3汇总其他机构的预测，范围与方法不同，不作相加或平均。表中未说明为年度值还是累计值。ISEAS对2050年2000亿美元的估计因年份不同未列入。"
+   },
+   "laporan": "asean-investasi2025",
+   "hlm": 28,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-asean-surya-bayu-negara",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Surya dan angin skala besar per negara ASEAN, 2023",
+    "en": "Utility-scale solar and wind by ASEAN country, 2023",
+    "zh": "2023年东盟各国大型风光装机"
+   },
+   "tanya": {
+    "id": "Di mana posisi Indonesia dalam pembangkit surya dan angin skala besar yang beroperasi di Asia Tenggara?",
+    "en": "Where does Indonesia stand in operating large solar and wind plants in Southeast Asia?",
+    "zh": "印尼在东南亚在运大型风光装机中处于什么位置？"
+   },
+   "inti": {
+    "id": "kapasitas Indonesia yang tercatat, terhadap 19,5 GW di Vietnam",
+    "en": "Indonesia's recorded capacity, against Vietnam's 19.5 GW",
+    "zh": "印尼记录容量，越南为19.5吉瓦"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: A Race to the Top 2024: Southeast Asia, Global Energy Monitor, terbit Januari 2024, memakai data pelacak sampai 2023. Hanya fase surya 20 MW ke atas dan angin 10 MW ke atas, sehingga surya atap dan pembangkit kecil tidak terhitung. Karena itu angka Indonesia jauh di bawah kapasitas nasional ESDM dan tidak disandingkan. Brunei, Laos, dan Timor-Leste tidak punya kapasitas tercatat.",
+    "en": "Report: A Race to the Top 2024: Southeast Asia, Global Energy Monitor, published January 2024 with tracker data to 2023. Only solar phases of 20 MW or more and wind of 10 MW or more, so rooftop and small plants are excluded. Indonesia's figure is therefore far below the national ministry total and is not compared. Brunei, Laos and Timor-Leste have no recorded capacity.",
+    "zh": "报告：《登顶竞赛2024：东南亚》，全球能源监测，2024年1月发布，追踪数据截至2023年。仅计20兆瓦及以上光伏和10兆瓦及以上风电，不含屋顶和小型电站。因此印尼数值远低于能源部全国装机，不作对比。文莱、老挝和东帝汶无记录装机。"
+   },
+   "laporan": "ieefa-crea-gem-race-sea",
+   "hlm": 6,
+   "tautan": [
+    "/surya",
+    "/angin"
+   ]
+  },
+  {
+   "id": "lp-asean-captive-kawasan",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "PLTU baru yang diumumkan untuk kawasan industri, 2025",
+    "en": "New coal plants announced for industrial parks, 2025",
+    "zh": "2025年为工业园区宣布的新煤电"
+   },
+   "tanya": {
+    "id": "Kawasan dan kelompok industri mana yang pada 2025 diumumkan akan membangun PLTU sendiri?",
+    "en": "Which industrial parks and groups had announced their own coal plants as of 2025?",
+    "zh": "截至2025年，哪些工业园区和企业集团宣布自建煤电？"
+   },
+   "inti": {
+    "id": "daya terbesar yang diumumkan, stasiun Xinyi di Kepulauan Riau",
+    "en": "largest announced, the Xinyi station in Riau Islands",
+    "zh": "宣布的最大项目为廖内群岛信义电站"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: Out of Sight, Out of Control, CREA dan Global Energy Monitor, terbit 2026, data Global Coal Plant Tracker per Juli 2025. Jenis angka: daya yang baru diumumkan, belum tentu dibangun. Laporan yang sama mencatat 630 MW PLTU kawasan industri sudah beroperasi pada 2025 dan memperkirakan sektor ini bisa mencapai 7,5 GW. Daftar ini hanya proyek besar untuk kawasan industri yang disebut laporan, bukan semua rencana PLTU industri.",
+    "en": "Report: Out of Sight, Out of Control, CREA and Global Energy Monitor, published 2026, Global Coal Plant Tracker data as of July 2025. Announced capacity that may never be built. The same report records 630 MW of industrial park coal already operating in 2025 and expects the segment could reach 7.5 GW. Only the major industrial park projects named in the report are listed, not every planned industrial coal plant.",
+    "zh": "报告：《视线之外，失控之中》，CREA与全球能源监测，2026年发布，数据取自全球煤电追踪器（截至2025年7月）。数值为已宣布容量，未必建成。该报告还记录2025年工业园区煤电已投运630兆瓦，并预计该领域可能达到7.5吉瓦。此处仅列报告点名的主要工业园区项目，并非全部规划中的工业煤电。"
+   },
+   "laporan": "ieefa-crea-crea-captive2025",
+   "hlm": 20,
+   "tautan": [
+    "/transisi-pltu",
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-asean-ruptl-komponen",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Investasi RUPTL 2025-2034 menurut komponen",
+    "en": "RUPTL 2025-2034 investment by component",
+    "zh": "2025-2034年RUPTL分项投资"
+   },
+   "tanya": {
+    "id": "Berapa dana yang dibutuhkan untuk tiap jenis pembangkit dan jaringan dalam RUPTL 2025-2034?",
+    "en": "How much money does each type of plant and grid asset need under RUPTL 2025-2034?",
+    "zh": "RUPTL 2025-2034中各类电源与电网资产需要多少资金？"
+   },
+   "inti": {
+    "id": "total sepuluh tahun untuk pembangkit, jaringan, dan pendukungnya",
+    "en": "ten-year total for plants, grid and related costs",
+    "zh": "电源、电网及配套的十年总额"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: Alternative Models for Transmission Financing in Indonesia, Climate Policy Initiative, terbit 2026. Gambar 1.1, sumber asal PLN (2025). Jenis angka: kebutuhan investasi menurut rencana, bukan realisasi. Total 188 miliar dolar AS tertulis di gambar; jumlah sembilan komponen berbeda sedikit karena pembulatan.",
+    "en": "Report: Alternative Models for Transmission Financing in Indonesia, Climate Policy Initiative, published 2026. Figure 1.1, originally PLN (2025). Planned investment need, not spending. The USD 188 billion total is printed in the figure; the nine components differ slightly because of rounding.",
+    "zh": "报告：《印度尼西亚输电融资替代模式》，气候政策倡议，2026年发布。图1.1，原始来源PLN（2025）。数据为规划投资需求，并非实际支出。图中标注总额1880亿美元，九项之和因四舍五入略有差异。"
+   },
+   "laporan": "ieefa-crea-cpi-transmisi",
+   "hlm": 7,
+   "tautan": [
+    "/investasi",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-asean-tambang-batubara",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_asean.json"
+   ],
+   "judul": {
+    "id": "Tambang batu bara ASEAN yang beroperasi, 2025",
+    "en": "Operating coal mines in ASEAN, 2025",
+    "zh": "2025年东盟在产煤矿"
+   },
+   "tanya": {
+    "id": "Bagaimana tambang dan produksi batu bara Indonesia dibanding negara ASEAN lain pada 2025?",
+    "en": "How do Indonesia's coal mines and output compare with other ASEAN countries in 2025?",
+    "zh": "2025年印尼的煤矿与产量与其他东盟国家相比如何？"
+   },
+   "inti": {
+    "id": "produksi batu bara Indonesia yang tercatat, terbesar di kawasan",
+    "en": "Indonesia's recorded coal output, the region's largest",
+    "zh": "印尼记录煤炭产量，居区域首位"
+   },
+   "satuan": {
+    "id": "juta ton per tahun",
+    "en": "million tonnes a year",
+    "zh": "百万吨/年"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: The Past, Present, and Future Role of Coal in the ASEAN Energy Landscape, ASEAN Centre for Energy, terbit 2025. Tabel 2, sumber asal Global Energy Monitor. Datanya tidak lengkap: produksi 23 tambang dan kapasitas 398 tambang tidak dilaporkan, sehingga produksi bisa melebihi kapasitas yang tercatat. Kamboja dan Malaysia, masing-masing satu tambang dengan produksi mendekati nol, tidak dimuat.",
+    "en": "Report: The Past, Present, and Future Role of Coal in the ASEAN Energy Landscape, ASEAN Centre for Energy, published 2025. Table 2, originally Global Energy Monitor. The data are incomplete: output for 23 mines and capacity for 398 are unreported, so output can exceed listed capacity. Cambodia and Malaysia, one mine each with near-zero output, are omitted.",
+    "zh": "报告：《煤炭在东盟能源格局中的过去、现在与未来》，东盟能源中心，2025年发布。表2，原始来源全球能源监测。数据不完整：23座煤矿产量和398座煤矿产能未报告，故产量可能超过所列产能。柬埔寨和马来西亚各一座煤矿、产量接近零，未列出。"
+   },
+   "laporan": "asean-batubara-peran",
+   "hlm": 28,
+   "tautan": [
+    "/transisi-pltu",
+    "/data"
+   ]
+  }
+ ]
+}

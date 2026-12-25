@@ -7,7 +7,14 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 export const BATAS = 150 * 1024, CONTOH = 30;
-const DIRI = 'perubahan_data.json', LEWATI = new Set([DIRI, 'katalog_data.json', 'kesegaran_publik.json', 'beranda.json', 'beranda_rinci.json']) /* potret tentang potret, bukan data */;
+const DIRI = 'perubahan_data.json', LEWATI = new Set([DIRI, 'katalog_data.json', 'kesegaran_publik.json', 'beranda.json', 'beranda_rinci.json', 'apa_baru_data.json', 'kuadran.json']) /* potret tentang potret atau turunan, bukan data */;
+// kolom teknis: baris yang hanya berubah di sini bukan kabar bagi pembaca
+const TEKNIS = new Set(['id_lama', 'id_kembar', 'm', 'k', 'presisi', 'ikon', 'berita_ids']);
+// judul untuk berkas yang tidak membawa judul sendiri (katalog hanya menurunkan nama berkas)
+const J = (id, en) => ({ id, en });
+export const JUDUL = { 'tkdn_produk.json': J('Sertifikat TKDN produk', 'TKDN product certificates'), 'wkp.json': J('Wilayah kerja panas bumi', 'Geothermal working areas'), 'peristiwa_ebt.json': J('Peristiwa energi terbarukan', 'Renewable energy events'),
+  'proyek_terpadu.json': J('Proyek', 'Projects'), 'proyek.json': J('Rincian proyek', 'Project details'), 'indeks.json': J('Indeks proyek dan provinsi', 'Project and province index'), 'orang.json': J('Orang', 'People'), 'organisasi.json': J('Lembaga', 'Organisations'),
+  'insentif.json': J('Insentif', 'Incentives'), 'investasi.json': J('Peluang investasi', 'Investment opportunities'), 'karbon_registri.json': J('Registri karbon', 'Carbon registry'), 'integritas_karbon.json': J('Integritas karbon', 'Carbon integrity') };
 const berbaris = (a) => Array.isArray(a) && a.length > 0 && a.every((x) => x && typeof x === 'object' && ['string', 'number'].includes(typeof x.id));
 /** Kumpulan baris ber-id di satu berkas: larik paling atas ('') atau tiap properti berupa larik ber-id. */
 export const kumpulan = (d) => new Map(Array.isArray(d) ? (berbaris(d) ? [['', d]] : []) : Object.entries(d || {}).filter(([, v]) => berbaris(v)));
@@ -23,7 +30,7 @@ export function beda(lama, kini) {
   const berubah = [];
   for (const r of K.values()) {
     const d = L.get(r.id); if (!d) continue;
-    const k = [...new Set([...Object.keys(d), ...Object.keys(r)])].filter((x) => JSON.stringify(d[x]) !== JSON.stringify(r[x]));
+    const k = [...new Set([...Object.keys(d), ...Object.keys(r)])].filter((x) => !TEKNIS.has(x) && JSON.stringify(d[x]) !== JSON.stringify(r[x]));
     if (!k.length) continue;
     for (const x of k) kolom.set(x, (kolom.get(x) || 0) + 1);
     berubah.push({ jenis: 'berubah', id: r.id, nama: nama(r), kolom: k.slice(0, 8) });
@@ -42,7 +49,7 @@ export function bangun(pasangan, tanggal, acuan, judul = {}) {
     const l = kumpulan(lama), k = kumpulan(kini);
     for (const kunci of new Set([...l.keys(), ...k.keys()])) {
       const b = beda(l.get(kunci) || [], k.get(kunci) || []);
-      if (b && !/^(titik_ditolak|dikeluarkan)$|(^|\.)(sumber|celah)$/.test(kunci || '')) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: judul[berkas] ?? null, ...b });
+      if (b && !/^(titik_ditolak|dikeluarkan)$|(^|\.)(sumber|celah)$/.test(kunci || '')) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: JUDUL[berkas] ?? judul[berkas] ?? null, ...b });
     }
   }
   K.sort((a, b) => b.baru - a.baru || b.berubah + b.hilang - (a.berubah + a.hilang) || a.id.localeCompare(b.id)); // baris baru lebih berarti bagi pembaca daripada hitung ulang

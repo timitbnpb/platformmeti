@@ -16,7 +16,7 @@
     "id": "Penyimpanan bernama dalam RUPTL 2025-2034",
     "en": "Named storage in RUPTL 2025-2034"
    },
-   "nilai": 6641,
+   "nilai": 6080,
    "d": 0,
    "satuan": {
     "id": "MW (BESS dan PLTA pompa)",
@@ -81,12 +81,12 @@
  ],
  "penting": [
   {
-   "id": "RUPTL 2025-2034 memuat 6641 MW penyimpanan (sekitar 2983 MW PLTA pompa), tetapi belum ada yang beroperasi di basis METI.",
-   "en": "The 2025-2034 RUPTL lists 6641 MW of storage (about 2983 MW pumped hydro) but none is operating in the METI base."
+   "id": "RUPTL 2025-2034 memuat 6080 MW penyimpanan (sekitar 2983 MW PLTA pompa), tetapi belum ada yang beroperasi di basis METI.",
+   "en": "The 2025-2034 RUPTL lists 6080 MW of storage (about 2983 MW pumped hydro) but none is operating in the METI base."
   },
   {
-   "id": "Pabrik sel HLI Green Power 10 GWh per tahun sudah berdiri dan proyek CATL, Antam, IBC dimulai; LG keluar dari paket lain pada April 2025.",
-   "en": "The 10 GWh a year HLI Green Power cell factory stands and the CATL, Antam, IBC project has begun; LG exited another package in April 2025."
+   "id": "Pabrik sel HLI Green Power 10 GWh per tahun sudah berdiri dan pabrik CATL, Antam, IBC (6,9 GWh) diresmikan 9 Desember 2026; LG keluar dari paket lain pada April 2025.",
+   "en": "The 10 GWh a year HLI Green Power cell factory stands and the CATL, Antam, IBC plant (6.9 GWh) was inaugurated on 9 December 2026; LG exited another package in April 2025."
   },
   {
    "id": "Nilai baterai ada pada layanan jaringan, dan kebakaran Moss Landing 2025 menunjukkan keselamatan tidak boleh ditawar.",
@@ -106,9 +106,9 @@
    "bukti": "editorial"
   },
   "proyek": {
-   "judul": "Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)",
+   "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -122,7 +122,7 @@
    "bukti": "resmi"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -130,7 +130,7 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -138,7 +138,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "ruuebet": {
-   "judul": "Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)",
+   "judul": "Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)",
    "penerbit": "METI, Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan",
    "tanggal": "2026-09-08",
@@ -223,6 +223,14 @@
    "url": "https://www.thejakartapost.com/business/2024/10/27/indonesia-bets-on-southeast-asias-first-battery-plant-to-become-ev-hub",
    "tanggal": "2024-10-27",
    "tahun": 2024,
+   "bukti": "media"
+  },
+  "catib": {
+   "judul": "Prabowo resmikan pabrik baterai CATIB di Karawang, kapasitas awal 6,9 GWh (9 Desember 2026)",
+   "penerbit": "Investortrust",
+   "url": "https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh",
+   "tanggal": "2026-12-09",
+   "tahun": 2026,
    "bukti": "media"
   },
   "dragon": {
@@ -349,6 +357,14 @@
    "tahun": 2024,
    "bukti": "kajian"
   },
+  "bnef117": {
+   "judul": "BloombergNEF, harga paket baterai lithium-ion naik 5 persen menjadi USD 117 per kWh (1 Des 2026)",
+   "penerbit": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "tanggal": "2026-12-01",
+   "tahun": 2026,
+   "bukti": "kajian"
+  },
   "iea_grid": {
    "judul": "IEA, Grid-scale storage (tracker teknologi penyimpanan skala jaringan)",
    "penerbit": "IEA",
@@ -366,7 +382,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -376,13 +392,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -390,9 +406,9 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -406,7 +422,9 @@
     "ruptl",
     "hliauto",
     "hprwiki",
+    "catib",
     "bnef115",
+    "bnef117",
     "iea_bat",
     "ikn"
    ],
@@ -428,8 +446,8 @@
       "en": "How much storage does PLN plan?"
      },
      "j": {
-      "id": "RUPTL 2025-2034 memuat 50 proyek penyimpanan bernama dengan total 6641 MW: sekitar 3658 MW BESS dan 2983 MW PLTA pompa (hitung sendiri dari tabel RUPTL).",
-      "en": "The 2025-2034 RUPTL lists 50 named storage projects totalling 6641 MW: about 3658 MW of BESS and 2983 MW of pumped hydro (own calculation from the RUPTL tables)."
+      "id": "RUPTL 2025-2034 memuat 50 proyek penyimpanan bernama dengan total 6080 MW: sekitar 3097 MW BESS dan 2983 MW PLTA pompa (hitung sendiri dari tabel RUPTL).",
+      "en": "The 2025-2034 RUPTL lists 50 named storage projects totalling 6080 MW: about 3097 MW of BESS and 2983 MW of pumped hydro (own calculation from the RUPTL tables)."
      },
      "bab": 10
     },
@@ -450,8 +468,8 @@
       "en": "Is there a battery cell factory in Indonesia?"
      },
      "j": {
-      "id": "Ya. HLI Green Power di Karawang berkapasitas 10 GWh per tahun diresmikan 3 Juli 2024; proyek CATL, Antam, dan IBC dengan 6,9 GWh tahap I dimulai pembangunannya 29 Juni 2025.",
-      "en": "Yes. HLI Green Power in Karawang with 10 GWh a year was inaugurated on 3 July 2024; the CATL, Antam and IBC project with 6.9 GWh in phase I broke ground on 29 June 2025."
+      "id": "Ya. HLI Green Power di Karawang berkapasitas 10 GWh per tahun diresmikan 3 Juli 2024; proyek CATL, Antam, dan IBC (CATIB) diresmikan 9 Desember 2026 dengan kapasitas awal 6,9 GWh dan rencana naik ke 15 GWh.",
+      "en": "Yes. HLI Green Power in Karawang with 10 GWh a year was inaugurated on 3 July 2024; the CATL, Antam and IBC plant (CATIB) was inaugurated on 9 December 2026 with 6.9 GWh, planned to rise to 15 GWh."
      },
      "bab": 10
     },
@@ -483,8 +501,8 @@
       "en": "What happened to LG in Indonesia?"
      },
      "j": {
-      "id": "LG Energy Solution keluar dari proyek ekosistem baterai bernilai sekitar USD 8,45 miliar pada April 2025; pemerintah menyatakan Huayou akan menggantikan. Lihat bab 40.",
-      "en": "LG Energy Solution exited a battery ecosystem project worth about USD 8.45 billion in April 2025; government said Huayou would replace it. See chapter 40."
+      "id": "LG Energy Solution keluar dari proyek ekosistem baterai bernilai sekitar USD 8,45 miliar pada April 2025; pemerintah menyatakan Huayou akan menggantikan. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "LG Energy Solution exited a battery ecosystem project worth about USD 8.45 billion in April 2025; government said Huayou would replace it. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 19
     },
@@ -494,8 +512,8 @@
       "en": "When will Upper Cisokan operate?"
      },
      "j": {
-      "id": "Laporan 2026 menyebut COD 2030; laporan lain sebelumnya menyebut 2025, 2027, atau 2028. Lihat bab 40.",
-      "en": "A 2026 report states COD 2030; earlier reports said 2025, 2027 or 2028. See chapter 40."
+      "id": "Laporan 2026 menyebut COD 2030; laporan lain sebelumnya menyebut 2025, 2027, atau 2028. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "A 2026 report states COD 2030; earlier reports said 2025, 2027 or 2028. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 10
     },
@@ -505,8 +523,8 @@
       "en": "How much do batteries cost now?"
      },
      "j": {
-      "id": "BloombergNEF mencatat harga paket baterai lithium-ion rata-rata dunia USD 115 per kWh pada survei akhir 2024, turun 20 persen dalam setahun. Harga sistem BESS utuh (termasuk inverter dan konstruksi) jauh lebih tinggi dan belum dikumpulkan di basis ini.",
-      "en": "BloombergNEF recorded a global average lithium-ion pack price of USD 115 per kWh in its late 2024 survey, down 20 percent in a year. The full BESS system price (including inverters and construction) is much higher and not collected in this base."
+      "id": "BloombergNEF mencatat harga paket baterai lithium-ion rata-rata dunia USD 117 per kWh pada 2026, naik 5 persen dalam setahun (USD 115 pada survei 2024). Harga sistem BESS utuh (termasuk inverter dan konstruksi) jauh lebih tinggi dan belum dikumpulkan di basis data METI.",
+      "en": "BloombergNEF recorded a global average lithium-ion pack price of USD 117 per kWh in 2026, up 5 percent in a year (USD 115 in the 2024 survey). The full BESS system price (including inverters and construction) is much higher and not collected in the METI database."
      },
      "bab": 19
     },
@@ -527,8 +545,8 @@
       "en": "How long do batteries last?"
      },
      "j": {
-      "id": "Sel LFP modern umumnya dirancang ribuan siklus; umur praktis 10 sampai 15 tahun dengan penurunan kapasitas bertahap. Contoh bab 5 memakai degradasi 2 persen per tahun sebagai asumsi hipotesis.",
-      "en": "Modern LFP cells are typically designed for thousands of cycles; practical life is 10 to 15 years with gradual capacity fade. The chapter 5 example uses 2 percent a year degradation as a hypothetical assumption."
+      "id": "Sel LFP modern umumnya dirancang ribuan siklus; umur praktis 10 sampai 15 tahun dengan penurunan kapasitas bertahap. Contoh bab “Sains dan cara hitung” memakai degradasi 2 persen per tahun sebagai asumsi hipotesis.",
+      "en": "Modern LFP cells are typically designed for thousands of cycles; practical life is 10 to 15 years with gradual capacity fade. The the chapter “Science and how to calculate” example uses 2 percent a year degradation as a hypothetical assumption."
      },
      "bab": 5
     },
@@ -571,8 +589,8 @@
       "en": "Who develops storage in Indonesia?"
      },
      "j": {
-      "id": "PLN (pembeli utama dan pengembang), IBC dan mitra asing untuk rantai sel, pengembang PLTS yang menambah baterai, dan integrator seperti Wartsila, Sungrow, dan Envision; daftar lengkap ber-id di bab 9.",
-      "en": "PLN (main buyer and developer), IBC and foreign partners for the cell chain, solar developers adding batteries and integrators such as Wartsila, Sungrow and Envision; the full list with ids is in chapter 9."
+      "id": "PLN (pembeli utama dan pengembang), IBC dan mitra asing untuk rantai sel, pengembang PLTS yang menambah baterai, dan integrator seperti Wartsila, Sungrow, dan Envision; daftar lengkap ber-id di bab “Pemain”.",
+      "en": "PLN (main buyer and developer), IBC and foreign partners for the cell chain, solar developers adding batteries and integrators such as Wartsila, Sungrow and Envision; the full list with ids is in the chapter “Players”."
      },
      "bab": 4
     }
@@ -943,8 +961,8 @@
      "en": "Storage lets solar and wind power be used when sun and wind are absent and keeps grid frequency stable. Hornsdale in South Australia showed a response of about 100 milliseconds versus 6,000 milliseconds for conventional frequency services."
     },
     {
-     "id": "Indonesia merencanakan 6641 MW penyimpanan dalam RUPTL 2025-2034, tetapi di basis METI belum ada yang berstatus beroperasi: pipeline besar, realisasi baru dimulai.",
-     "en": "Indonesia plans 6641 MW of storage in the 2025-2034 RUPTL, but none is marked operating in the METI base: a large pipeline with delivery only starting."
+     "id": "Indonesia merencanakan 6080 MW penyimpanan dalam RUPTL 2025-2034, tetapi di basis METI belum ada yang berstatus beroperasi: pipeline besar, realisasi baru dimulai.",
+     "en": "Indonesia plans 6080 MW of storage in the 2025-2034 RUPTL, but none is marked operating in the METI base: a large pipeline with delivery only starting."
     },
     {
      "id": "Topik ini juga mencakup ekosistem baterai nikel (IBC, HLI Green Power, proyek CATL) karena sel baterai Indonesia dipasarkan terutama ke kendaraan listrik, dan BESS jaringan memakai teknologi yang sama.",
@@ -999,7 +1017,7 @@
      "en": "Original Hornsdale at 100 MW / 129 MWh lasts 1.29 hours; after expansion 150 MW / 193.5 MWh it is also 1.29 hours (EST, own calculation)."
     },
     {
-     "id": "Pabrik HLI 10 GWh per tahun disebut cukup untuk lebih dari 150.000 kendaraan listrik; itu setara sekitar 66.7 kWh per kendaraan (EST, hitung sendiri dari angka pemberitaan).",
+     "id": "Pabrik HLI 10 GWh per tahun disebut cukup untuk lebih dari 150.000 kendaraan listrik; itu setara sekitar 66,7 kWh per kendaraan (EST, hitung sendiri dari angka pemberitaan).",
      "en": "The 10 GWh a year HLI plant is described as enough for over 150,000 electric vehicles; that is about 66.7 kWh per vehicle (EST, own calculation from press figures)."
     },
     {
@@ -1007,7 +1025,7 @@
      "en": "METI analysis (Hypothesis): two-hour duration suits shifting solar to evening in small systems; for Java-Bali longer duration from pumped hydro is still needed."
     },
     {
-     "id": "BESS contoh 100 MW / 200 MWh (durasi 2 jam), efisiensi 88 persen: tiap siklus melepas 176 MWh. Pada 330 siklus per tahun energi dilepas 58.1 GWh (EST, semua asumsi hipotesis).",
+     "id": "BESS contoh 100 MW / 200 MWh (durasi 2 jam), efisiensi 88 persen: tiap siklus melepas 176 MWh. Pada 330 siklus per tahun energi dilepas 58,1 GWh (EST, semua asumsi hipotesis).",
      "en": "Example BESS 100 MW / 200 MWh (2 hour duration), 88 percent efficiency: each cycle discharges 176 MWh. At 330 cycles a year the energy discharged is 58.1 GWh (EST, all assumptions hypothetical)."
     },
     {
@@ -1015,7 +1033,7 @@
      "en": "With 2 percent annual degradation the 200 MWh capacity falls to about 163 MWh in year 10 (EST)."
     },
     {
-     "id": "LCOS contoh tanpa biaya pengisian: CAPEX hipotesis USD 250 per kWh = USD 50 juta, faktor anuitas 0.1168 (8 persen, 15 tahun), O&M 2 persen CAPEX per tahun menghasilkan sekitar USD 118 per MWh dilepas (EST; angka CAPEX hanya ilustrasi, bukan harga pasar).",
+     "id": "LCOS contoh tanpa biaya pengisian: CAPEX hipotesis USD 250 per kWh = USD 50 juta, faktor anuitas 0,1168 (8 persen, 15 tahun), O&M 2 persen CAPEX per tahun menghasilkan sekitar USD 118 per MWh dilepas (EST; angka CAPEX hanya ilustrasi, bukan harga pasar).",
      "en": "Example LCOS without charging cost: hypothetical CAPEX USD 250 per kWh = USD 50 million, annuity factor 0.1168 (8 percent, 15 years), O&M 2 percent of CAPEX a year gives about USD 118 per MWh discharged (EST; the CAPEX figure is illustrative, not a market price)."
     }
    ]
@@ -1179,7 +1197,7 @@
       ],
       [
        "2026",
-       77
+       76
       ],
       [
        "2027",
@@ -1191,7 +1209,7 @@
       ],
       [
        "2029",
-       393
+       593
       ],
       [
        "2030",
@@ -1214,8 +1232,8 @@
        100
       ],
       [
-       "2029,2031",
-       905
+       "2032,2033",
+       150
       ],
       [
        "2026,2027",
@@ -1251,7 +1269,7 @@
       ],
       [
        "2026,2031,2033",
-       45
+       40
       ]
      ]
     }
@@ -1329,13 +1347,6 @@
      "u": "/wilayah?prov=35"
     },
     {
-     "prov": "Sumatera Utara",
-     "n": 2,
-     "mw": 955,
-     "kode": "12",
-     "u": "/wilayah?prov=12"
-    },
-    {
      "prov": "Lampung",
      "n": 4,
      "mw": 375,
@@ -1348,6 +1359,13 @@
      "mw": 250,
      "kode": "11",
      "u": "/wilayah?prov=11"
+    },
+    {
+     "prov": "Sumatera Utara",
+     "n": 2,
+     "mw": 250,
+     "kode": "12",
+     "u": "/wilayah?prov=12"
     },
     {
      "prov": "Kalimantan Utara",
@@ -1369,6 +1387,13 @@
      "mw": 225,
      "kode": "64",
      "u": "/wilayah?prov=64"
+    },
+    {
+     "prov": "Sumatera Selatan",
+     "n": 2,
+     "mw": 200,
+     "kode": "16",
+     "u": "/wilayah?prov=16"
     },
     {
      "prov": "Banten",
@@ -1393,17 +1418,10 @@
     },
     {
      "prov": "Nusa Tenggara Timur",
-     "n": 7,
-     "mw": 69,
+     "n": 6,
+     "mw": 62,
      "kode": "53",
      "u": "/wilayah?prov=53"
-    },
-    {
-     "prov": "Sumatera Selatan",
-     "n": 1,
-     "mw": 50,
-     "kode": "16",
-     "u": "/wilayah?prov=16"
     },
     {
      "prov": "Maluku Utara",
@@ -1499,7 +1517,7 @@
      },
      "proyek": 93,
      "u": "/o/su_ed074ff5",
-     "mw": 8039
+     "mw": 7639
     },
     {
      "nama": "PT PLN Indonesia Power",
@@ -1523,7 +1541,7 @@
      },
      "proyek": 5,
      "u": "/o/pm_129dbx35045",
-     "mw": 772
+     "mw": 742
     },
     {
      "nama": "Badan Pengelola Investasi Daya Anagata Nusantara",
@@ -1851,14 +1869,15 @@
     "proyek",
     "iea_bat",
     "bnef115",
+    "bnef117",
     "dragon2",
     "lgpet",
     "hliauto"
    ],
    "paragraf": [
     {
-     "id": "Pasar domestik BESS pada dasarnya adalah pesanan PLN: 50 proyek dalam RUPTL (3658 MW BESS), dan di basis METI 0 proyek penyimpanan berstatus beroperasi (2 di antaranya konstruksi, yaitu tahap Cisokan).",
-     "en": "The domestic BESS market is essentially PLN orders: 50 projects in the RUPTL (3658 MW BESS), and in the METI base 0 storage projects are operating (2 are under construction, the Cisokan phases)."
+     "id": "Pasar domestik BESS pada dasarnya adalah pesanan PLN: 50 proyek dalam RUPTL (3097 MW BESS), dan di basis METI 0 proyek penyimpanan berstatus beroperasi (2 di antaranya konstruksi, yaitu tahap Cisokan).",
+     "en": "The domestic BESS market is essentially PLN orders: 50 projects in the RUPTL (3097 MW BESS), and in the METI base 0 storage projects are operating (2 are under construction, the Cisokan phases)."
     },
     {
      "id": "Contoh BESS beroperasi di luar basis proyek: 14,2 MWh di PLTS IKN 50 MW (diresmikan 20 Januari 2025) dan pilot 5 MW antara PLN dan IBC.",
@@ -1869,8 +1888,8 @@
      "en": "PLN order structure: BESS 3658 MW (55 percent) and pumped hydro 2983 MW (45 percent) of 6641 MW named storage in the 2025-2034 RUPTL (EST, from the FAQ)."
     },
     {
-     "id": "Pasar global: nilai paket baterai kendaraan dan penyimpanan sekitar USD 120 miliar saat ini dan hampir USD 500 miliar pada 2030 dalam skenario NZE (IEA). Harga paket USD 115 per kWh pada akhir 2024 (BloombergNEF).",
-     "en": "Global market: battery pack value for vehicles and storage is about USD 120 billion today and nearly USD 500 billion in 2030 in the NZE scenario (IEA). Pack price was USD 115 per kWh in late 2024 (BloombergNEF)."
+     "id": "Pasar global: nilai paket baterai kendaraan dan penyimpanan sekitar USD 120 miliar saat ini dan hampir USD 500 miliar pada 2030 dalam skenario NZE (IEA). Harga paket USD 117 per kWh pada 2026 (BloombergNEF).",
+     "en": "Global market: battery pack value for vehicles and storage is about USD 120 billion today and nearly USD 500 billion in 2030 in the NZE scenario (IEA). Pack price was USD 117 per kWh in 2026 (BloombergNEF)."
     },
     {
      "id": "Pasokan sel domestik: HLI Green Power Karawang 10 GWh per tahun dan tahap I proyek Dragon 6,9 GWh; jumlah 16,9 GWh pasokan terencana, jauh melampaui kebutuhan BESS domestik sehingga pasar ekspor dan kendaraan menjadi penentu.",
@@ -1921,8 +1940,7 @@
       "en": "Accelerating the battery electric vehicle programme (basis of the battery ecosystem)"
      },
      "st": "diubah",
-     "u": "https://peraturan.bpk.go.id/Details/116973",
-     "id": "perpres-55-2019"
+     "id": "lokal-431"
     },
     {
      "dok": "Perpres 79/2023",
@@ -1931,8 +1949,7 @@
       "en": "Amendment of Perpres 55/2019"
      },
      "st": "berlaku",
-     "u": "https://peraturan.bpk.go.id/Details/273447",
-     "id": "perpres-79-2023"
+     "id": "lokal-431"
     },
     {
      "dok": "Permen LHK 12/2021",
@@ -1961,8 +1978,7 @@
       "en": "Specifications, roadmap and local content calculation for electric vehicles"
      },
      "st": "berlaku",
-     "u": "https://peraturan.bpk.go.id/Details/227541",
-     "id": "permen-kemenperin-6-2022"
+     "id": "lokal-431"
     },
     {
      "dok": "RUPTL 2025-2034",
@@ -2066,6 +2082,14 @@
      "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
     },
     {
+     "tanggal": "2026-12-09",
+     "judul": {
+      "id": "Pabrik baterai CATIB di Karawang diresmikan, kapasitas awal 6,9 GWh",
+      "en": "CATIB battery plant in Karawang inaugurated, initial capacity 6.9 GWh"
+     },
+     "url": "https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh"
+    },
+    {
      "tanggal": "2025-06-29",
      "judul": {
       "id": "Groundbreaking proyek Dragon CATL, Antam, IBC",
@@ -2114,6 +2138,14 @@
      "url": "https://about.bnef.com/blog/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/"
     },
     {
+     "tanggal": "2026-12-01",
+     "judul": {
+      "id": "BloombergNEF: harga paket baterai dunia USD 117 per kWh",
+      "en": "BloombergNEF: global battery pack price USD 117 per kWh"
+     },
+     "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+    },
+    {
      "tanggal": "2024-04-25",
      "judul": {
       "id": "IEA menerbitkan Batteries and Secure Energy Transitions",
@@ -2148,8 +2180,8 @@
      "en": "For grid BESS the main incentive is PLN procurement through the RUPTL; no storage-specific fiscal incentive was found in the sources read. Battery recycling emission standards sit in Environment Ministry Reg. 12/2021."
     },
     {
-     "id": "Kewajiban: TKDN untuk kendaraan listrik berbasis baterai (Permen Perindustrian 6/2022) dan baku mutu emisi daur ulang (Permen LHK 12/2021). Untuk BESS jaringan belum ada standar keselamatan kebakaran nasional yang ditemukan di basis ini; kasus Moss Landing dan Victorian Big Battery menjadi pelajaran.",
-     "en": "Obligations: local content rules for battery EVs (Industry Reg. 6/2022) and recycling emission standards (Environment Reg. 12/2021). No national fire safety standard for grid BESS was found in this base; the Moss Landing and Victorian Big Battery cases are lessons."
+     "id": "Kewajiban: TKDN untuk kendaraan listrik berbasis baterai (Permen Perindustrian 6/2022) dan baku mutu emisi daur ulang (Permen LHK 12/2021). Untuk BESS jaringan belum ada standar keselamatan kebakaran nasional yang ditemukan di basis data METI; kasus Moss Landing dan Victorian Big Battery menjadi pelajaran.",
+     "en": "Obligations: local content rules for battery EVs (Industry Reg. 6/2022) and recycling emission standards (Environment Reg. 12/2021). No national fire safety standard for grid BESS was found in the METI database; the Moss Landing and Victorian Big Battery cases are lessons."
     },
     {
      "id": "Insentif: pembelian PLN lewat RUPTL; kendaraan listrik memperoleh insentif PPN (Permen Keuangan 38/2023, 8/2024, 12/2025) yang menciptakan pasar hilir sel. Insentif fiskal khusus penyimpanan stasioner belum ditemukan.",
@@ -2166,8 +2198,8 @@
     "regul"
    ],
    "catatan": {
-    "id": "Alur umum; lama dan biaya per langkah belum bersumber sehingga tidak dicantumkan. Standar UL dan IEC disebut sebagai praktik industri, bukan kewajiban hukum Indonesia yang terverifikasi di basis ini.",
-    "en": "General flow; duration and cost per step are not sourced so not stated. UL and IEC standards are cited as industry practice, not verified Indonesian legal obligations in this base."
+    "id": "Alur umum; lama dan biaya per langkah belum ada sumbernya sehingga tidak dicantumkan. Standar UL dan IEC disebut sebagai praktik industri, bukan kewajiban hukum Indonesia yang terverifikasi di basis data METI.",
+    "en": "General flow; duration and cost per step are not sourced so not stated. UL and IEC standards are cited as industry practice, not verified Indonesian legal obligations in the METI database."
    },
    "butir": [
     {
@@ -2324,7 +2356,7 @@
      "en": "Fast battery response is a proven innovation: Hornsdale responds in about 100 milliseconds and delivers frequency services. On cells, Karawang plants of 10 GWh and 6.9 GWh in phase I add local production ability."
     },
     {
-     "id": "Jenis kimia sel (LFP, NMC, natrium-ion) dan biayanya belum bersumber di bab ini.",
+     "id": "Jenis kimia sel (LFP, NMC, natrium-ion) dan biayanya belum ada sumbernya di bab ini.",
      "en": "Cell chemistries (LFP, NMC, sodium-ion) and their cost are not sourced in this chapter."
     },
     {
@@ -2368,7 +2400,7 @@
     "hprwiki"
    ],
    "catatan": {
-    "id": "Satu-satunya data biaya penyimpanan bersumber di bab ini; angka biaya Hornsdale awal bertentangan di sumber (A$90 juta atau A$172 juta). Biaya BESS Indonesia belum bersumber.",
+    "id": "Satu-satunya data biaya penyimpanan bersumber di bab ini; angka biaya Hornsdale awal bertentangan di sumber (A$90 juta atau A$172 juta). Biaya BESS Indonesia belum ada sumbernya.",
     "en": "The only sourced storage cost data in this chapter; the original Hornsdale cost conflicts in the source (A$90 million or A$172 million). Indonesian BESS cost is not sourced."
    },
    "kolom": [
@@ -2517,8 +2549,8 @@
     {
      "n": "Indonesia",
      "f": {
-      "id": "50 proyek 6641 MW di RUPTL, belum ada yang beroperasi di basis",
-      "en": "50 projects 6641 MW in RUPTL, none operating in the base"
+      "id": "50 proyek 6080 MW di RUPTL, belum ada yang beroperasi di basis",
+      "en": "50 projects 6080 MW in RUPTL, none operating in the base"
      },
      "h": {
       "id": "Pipeline belum menjadi realisasi",
@@ -2556,8 +2588,8 @@
    ],
    "paragraf": [
     {
-     "id": "Indonesia merencanakan 6641 MW penyimpanan pada 2025-2034 sedangkan California sudah memiliki 16.942 MW baterai pada November 2025; dalam basis METI belum ada proyek penyimpanan yang berstatus beroperasi.",
-     "en": "Indonesia plans 6641 MW of storage over 2025-2034 while California already has 16,942 MW of batteries by November 2025; no storage project in the METI base is marked operating."
+     "id": "Indonesia merencanakan 6080 MW penyimpanan pada 2025-2034 sedangkan California sudah memiliki 16.942 MW baterai pada November 2025; dalam basis METI belum ada proyek penyimpanan yang berstatus beroperasi.",
+     "en": "Indonesia plans 6080 MW of storage over 2025-2034 while California already has 16,942 MW of batteries by November 2025; no storage project in the METI base is marked operating."
     },
     {
      "id": "Pada rantai nilai sel, Indonesia lebih maju: sudah memiliki pabrik sel 10 GWh (Karawang) dan membangun yang kedua.",
@@ -2693,8 +2725,8 @@
      "en": "Hornsdale: frequency service cost fell from A$470 per MWh to A$40 per MWh (down 91 percent) in 2019, with grid savings of about A$116 million (Aurecon, via Wikipedia)."
     },
     {
-     "id": "Di Indonesia pasar layanan frekuensi dan kapasitas untuk BESS belum terbentuk; pendapatan bergantung kontrak PLN. Angka ekonomi proyek Indonesia belum bersumber.",
-     "en": "In Indonesia a frequency and capacity service market for BESS is not formed; revenue depends on PLN contracts. Indonesian project economics are not yet sourced."
+     "id": "Di Indonesia pasar layanan frekuensi dan kapasitas untuk BESS belum terbentuk; pendapatan bergantung kontrak PLN. Angka ekonomi proyek Indonesia belum ada sumbernya.",
+     "en": "In Indonesia a frequency and capacity service market for BESS is not formed; revenue depends on PLN contracts. Indonesian project economics lack a published source."
     }
    ]
   },
@@ -2742,8 +2774,8 @@
      },
      "n": "USD 5,9 sampai 6 miliar",
      "k": {
-      "id": "Groundbreaking 29 Juni 2025; Karawang 6,9 GWh tahap I",
-      "en": "Groundbreaking 29 June 2025; Karawang 6.9 GWh phase I"
+      "id": "Pabrik Karawang 6,9 GWh diresmikan 9 Desember 2026",
+      "en": "Karawang 6.9 GWh plant inaugurated 9 December 2026"
      }
     },
     {
@@ -2797,7 +2829,7 @@
      "en": "Moss Landing fire impacts: about 1,200 residents evacuated; ground air samples found no hydrogen fluoride, but researchers reported sharply elevated nickel, magnesium and cobalt near the site."
     },
     {
-     "id": "Rantai pasok baterai Indonesia membawa isu tambang nikel di Halmahera Timur, peleburan, dan limbah; proyek Dragon juga mencakup daur ulang. Dampak lingkungan dan sosial tambang belum bersumber di bab ini dan perlu ditambah.",
+     "id": "Rantai pasok baterai Indonesia membawa isu tambang nikel di Halmahera Timur, peleburan, dan limbah; proyek Dragon juga mencakup daur ulang. Dampak lingkungan dan sosial tambang belum ada sumbernya di bab ini dan perlu ditambah.",
      "en": "The Indonesian battery supply chain brings issues of nickel mining in East Halmahera, smelting and waste; the Dragon project also includes recycling. Environmental and social impacts of mining are not sourced in this chapter and need to be added."
     }
    ]
@@ -2872,7 +2904,7 @@
       "id": "RUPTL 2025-2034: penyimpanan bernama",
       "en": "RUPTL 2025-2034: named storage"
      },
-     "v": 6641,
+     "v": 6080,
      "sat": "MW"
     },
     {
@@ -2933,6 +2965,7 @@
     "lgpet",
     "dragon2",
     "bnef115",
+    "bnef117",
     "ruuebet"
    ],
    "paragraf": [
@@ -2953,8 +2986,8 @@
    ],
    "paragraf": [
     {
-     "id": "Metode: proyek dan MW dari tabel RUPTL yang diolah repo (dihitung ulang, ditandai EST), kasus luar negeri dari ringkasan Wikipedia dan berita yang ditautkan, dan kebijakan dari basis regulasi METI. Beberapa halaman (Energy-Storage.news, Bisnis, ADB) memblokir pengambilan otomatis; isinya hanya dipakai lewat ringkasan pencarian dan ditandai tingkat bukti media. Sintesis berlabel Analisis METI (Hipotesis). Batas: biaya BESS Indonesia, tarif, dan tenaga kerja belum ditemukan; status produksi proyek Dragon belum terverifikasi.",
-     "en": "Method: projects and MW from RUPTL tables processed by the repo (recomputed, marked EST), foreign cases from linked Wikipedia summaries and news, and policy from the METI regulation base. Some pages (Energy-Storage.news, Bisnis, ADB) block automated fetching; their content was used only through search summaries and marked media evidence level. Synthesis is labelled METI analysis (Hypothesis). Limits: Indonesian BESS cost, tariffs and employment were not found; production status of the Dragon project is unverified."
+     "id": "Metode: proyek dan MW dari tabel RUPTL yang diolah METI (dihitung ulang, ditandai EST), kasus luar negeri dari ringkasan Wikipedia dan berita yang ditautkan, dan kebijakan dari basis regulasi METI. Sebagian butir dari berita belum diverifikasi dari halaman sumbernya. Sintesis berlabel Analisis METI (Hipotesis). Batas: biaya BESS Indonesia, tarif, dan tenaga kerja belum ditemukan; status produksi proyek Dragon belum terverifikasi.",
+     "en": "Method: projects and MW from RUPTL tables processed by METI (recomputed, marked EST), foreign cases from linked Wikipedia summaries and news, and policy from the METI regulation base. Some press items are not yet verified against the source page. Synthesis is labelled METI analysis (Hypothesis). Limits: Indonesian BESS cost, tariffs and employment were not found; production status of the Dragon project is unverified."
     }
    ]
   },
@@ -3801,8 +3834,8 @@
      ],
      "sebab": [
       {
-       "id": "Judul laporan menyebut baterai bukan satu-satunya penyebab; rincian penyebab tidak dapat dibaca karena halaman memblokir pengambilan otomatis.",
-       "en": "The report headline says batteries were not to blame alone; cause details could not be read because the page blocks automated fetching."
+       "id": "Judul laporan menyebut baterai bukan satu-satunya penyebab; rincian penyebab belum diverifikasi.",
+       "en": "The report headline says batteries were not to blame alone; cause details are not yet verified."
       }
      ],
      "terdampak": {
@@ -3835,8 +3868,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -4102,12 +4135,12 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek penyimpanan dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Di belakang meteran, Utilitas. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek penyimpanan dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Di belakang meteran, Utilitas. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a penyimpanan project from idea to commercial operation (COD), stage by stage, for these scales: Di belakang meteran, Utilitas. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -4920,8 +4953,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -5439,12 +5472,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek - tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life - years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek adalah Hipotesis METI. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project lifetime is a METI Hypothesis. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

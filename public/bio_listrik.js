@@ -3,6 +3,9 @@ import { B, t, ex, num, esc, ikon, tx, bukti, buktiS, kakiSumber, tabel, batangS
 
 const U = () => B.bio?.cofiring?.unit || [];
 const prog = () => (B.enb?.baris || []).find((b) => b.id === "cf-nasional");
+// Angka utama nasional di atas grafik, supaya daftar proyek tidak dibaca sebagai total.
+const sumberNasionalHtml = (k) => luar(k.url, k.sumber);
+const terpasangHtml = () => { const k = B.bio.kapasitas; return k ? `<div class="rg3-info">${ikon("petir", 18)}<p>${esc(t("bn.li.terpasang", { th: k.tahun, mw: num(k.mw) }))} ${sumberNasionalHtml(k)}</p></div>` : ""; };
 function volume() {
   const g = document.getElementById("bn-l-vol"); if (!g) return;
   const baris = U().filter((u) => u.volume_ton && u.periode !== "per bulan").sort((a, b) => b.volume_ton - a.volume_ton);
@@ -44,9 +47,9 @@ export function mulai(el) {
   const p = prog(), harga = butir((b) => b.sub?.includes("cofiring") && ["harga", "regulasi"].includes(b.jenis)), ang = Object.fromEntries((p?.angka || []).map((a) => [a.label.id, a.nilai]));
   el.innerHTML = [
     ex({ id: "bn-l-prog", ikon: "petir", topik: t("bn.li.ey.prog"), judulHtml: esc(t("bn.li.j.prog", { n: num(ang["PLTU co-firing 2025 (target)"] || 52) })), subHtml: esc(t("bn.li.s.prog")),
-      isiHtml: `<div id="bn-l-thn-l"></div><div id="bn-l-thn" class="ih-bagan"></div><div class="rg3-info">${ikon("info", 18)}<p>${esc(tx(p?.ringkas) || t("bn.belum"))} ${bukti(p?.tingkat_bukti === "media" ? "media" : "cuplikan", { sumber: "PLN, Kontan, Republika", tanggal: p?.tanggal_periksa })}</p></div>${catatan("bn.li.n.thn")}`, kakiHtml: kakiSumber(["kontan-cofiring"]) }),
+      isiHtml: `${terpasangHtml()}<div id="bn-l-thn-l"></div><div id="bn-l-thn" class="ih-bagan"></div><div class="rg3-info">${ikon("info", 18)}<p>${esc(tx(p?.ringkas) || t("bn.belum"))} ${bukti(p?.tingkat_bukti === "media" ? "media" : "cuplikan", { sumber: "PLN, Kontan, Republika", tanggal: p?.tanggal_periksa })}</p></div>${catatan("bn.li.n.thn")}`, kakiHtml: kakiSumber(["kontan-cofiring"]) }),
     ex({ id: "bn-l-unit", ikon: "industri", topik: t("bn.li.ey.unit"), judulHtml: esc(t("bn.li.j.unit")), subHtml: esc(t("bn.li.s.unit")), isiHtml: `<div id="bn-l-vol" class="ih-bagan"></div><div id="bn-l-tab"></div>${daftarCelah((B.bio.celah || []).filter((c, i) => i === 4).map(tx))}` }),
-    ex({ id: "bn-l-bahan", ikon: "tek-bio", topik: t("bn.li.ey.kom"), judulHtml: esc(t("bn.li.j.kom")), subHtml: esc(t("bn.li.s.kom")), isiHtml: `<div id="bn-l-kom-l"></div><div id="bn-l-kom" class="ih-bagan"></div><p class="jm-bantu ih-catatan">${esc(tx({ id: B.bio.cofiring.komposisi_catatan, en: B.bio.cofiring.komposisi_catatan }))}</p>` }),
+    ex({ id: "bn-l-bahan", ikon: "tek-bio", topik: t("bn.li.ey.kom"), judulHtml: esc(t("bn.li.j.kom")), subHtml: esc(t("bn.li.s.kom")), isiHtml: `<div id="bn-l-kom-l"></div><div id="bn-l-kom" class="ih-bagan"></div><p class="jm-bantu ih-catatan">${esc(tx(B.bio.cofiring.komposisi_catatan))}</p>` }),
     ex({ id: "bn-l-harga", ikon: "tag", topik: t("bn.li.ey.harga"), judulHtml: esc(t("bn.li.j.harga")), subHtml: esc(t("bn.li.s.harga")),
       isiHtml: `<div class="rg3-kisi">${harga.map((b) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(b.jenis === "harga" ? "tag" : "regulasi", 22)}<b>${esc(b.nilai)}</b></div><p>${esc(b.uraian)}</p><p class="jm-bantu">${esc(b.periode)}</p>${bukti(b.tingkat_bukti, { sumber: "ESDM / media", tanggal: b.tanggal_sumber })} ${luar(b.sumber_url, t("bn.buka"))}</div>`).join("")}</div><p class="jm-bantu">${tautRegulasi("permen-esdm-12-2023", "Permen ESDM 12/2023")}</p>` }),
     (B.biomassa?.baris || []).length ? ex({ id: "bn-l-pot", ikon: "peta", topik: t("bn.li.ey.pot"), judulHtml: esc(t("bn.li.j.pot")), subHtml: esc(t("bn.li.s.pot")), isiHtml: `<div id="bn-l-pot" class="ih-bagan"></div>${catatan("bn.li.n.pot")}` }) : "",

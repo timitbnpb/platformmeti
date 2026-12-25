@@ -4,7 +4,7 @@
 import * as hak from "./hak.js";
 import { aiJalan } from "./ai_pintu.js";
 import orangAlias from "../public/data/orang_alias.json" with { type: "json" };
-import { Galat, RE_EMAIL, acak, bacaBody, cacheTepi, gagal, json, perlu } from "./util.js";
+import { Galat, RE_EMAIL, acak, bacaBody, bacaPotret, cacheTepi, gagal, json, perlu } from "./util.js";
 import c_induk from "../data/contoh/induk.json" with { type: "json" };
 import c_kampus from "../data/contoh/kampus.json" with { type: "json" };
 import c_kontak from "../data/contoh/kontak.json" with { type: "json" };
@@ -329,8 +329,8 @@ const LAPIS_PERAN = (akun) => (PENGURUS.includes(akun.peran) ? ["publik", "anggo
 async function potretBaru(req, env, ctx, p) {
   const akun = perlu(p, ANGGOTA), benda = p.params.benda;
   if (!BENDA_POTRET.includes(benda)) throw new Galat("tidak_ditemukan");
-  if (!env.BERKAS) throw new Galat("layanan");
-  const lapis = LAPIS_PERAN(akun), baca = await Promise.all(lapis.map((l) => bacaLapis(env, l, benda)));
+  // Lapis publik dibaca dari berkas yang terbit bersama situs, jadi selalu sama dengan halaman lain; R2 hanya cadangan dan sumber lapis anggota ke atas.
+  const lapis = LAPIS_PERAN(akun), baca = await Promise.all(lapis.map(async (l) => (l === "publik" && env.ASSETS && await bacaPotret(env, req, benda)) || (env.BERKAS ? bacaLapis(env, l, benda) : null)));
   if (benda === "orang") for (const d of baca) if (d?.baris) d.baris = alihOrang(d.baris);
   const pub = baca[0];
   if (!pub) throw new Galat("tidak_ditemukan");

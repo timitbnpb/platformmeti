@@ -211,15 +211,15 @@
         "zh": "带电池的混合系统价格差异很大"
       },
       "isi": {
-        "id": "Contoh paket satu vendor pada 2026, terpasang dan belum termasuk PPN: 2,2 kWp dengan baterai 5 kWh Rp52 juta, 3,3 kWp dengan 5 kWh Rp72 juta, 4 kWp dengan 10 kWh Rp95 juta, dan 7,1 kWp dengan 20 kWh Rp195 juta. Bandingkan harga bersama kapasitas baterai, merek, dan PPN.",
-        "en": "One vendor's 2026 packages, installed and before VAT: 2.2 kWp with a 5 kWh battery Rp52 million, 3.3 kWp with 5 kWh Rp72 million, 4 kWp with 10 kWh Rp95 million and 7.1 kWp with 20 kWh Rp195 million. Compare price together with battery size, brand and VAT.",
-        "zh": "某商家2026年套餐（含安装、不含增值税）：2.2 kWp配5 kWh电池5200万印尼盾，3.3 kWp配5 kWh为7200万，4 kWp配10 kWh为9500万，7.1 kWp配20 kWh为1.95亿。比价时请同时比较电池容量、品牌和增值税。"
+        "id": "Penawaran ini sudah berakhir pada 30 April 2026. Contoh paket satu vendor saat itu, terpasang dan belum termasuk PPN: 2,2 kWp dengan baterai 5 kWh Rp52 juta, 3,3 kWp dengan 5 kWh Rp72 juta, 4 kWp dengan 10 kWh Rp95 juta, dan 7,1 kWp dengan 20 kWh Rp195 juta. Bandingkan harga bersama kapasitas baterai, merek, dan PPN.",
+        "en": "This offer ended on 30 April 2026. One vendor's packages at the time, installed and before VAT: 2.2 kWp with a 5 kWh battery Rp52 million, 3.3 kWp with 5 kWh Rp72 million, 4 kWp with 10 kWh Rp95 million and 7.1 kWp with 20 kWh Rp195 million. Compare price together with battery size, brand and VAT.",
+        "zh": "该报价已于2026年4月30日到期。某商家当时的套餐（含安装、不含增值税）：2.2 kWp配5 kWh电池5200万印尼盾，3.3 kWp配5 kWh为7200万，4 kWp配10 kWh为9500万，7.1 kWp配20 kWh为1.95亿。比价时请同时比较电池容量、品牌和增值税。"
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Kisaran bahan (Rp58,8 juta untuk 3,57 kWp sampai Rp181,8 juta untuk 15,47 kWp) tidak ditemukan di sumber, jadi diganti harga yang bisa dibaca. Penawaran vendor itu tertulis berlaku sampai 30 April 2026; minta harga terbaru.",
-        "en": "The material's range (Rp58.8 million for 3.57 kWp to Rp181.8 million for 15.47 kWp) was not found in any source, so readable prices replace it. The vendor offer is stated as valid until 30 April 2026; ask for current prices.",
-        "zh": "资料所列区间（3.57 kWp 5880万至15.47 kWp 1.818亿印尼盾）未找到来源，故改用可查价格。该报价注明有效期至2026年4月30日，请索取最新价格。"
+        "id": "Harga lama ini hanya gambaran. Minta harga terbaru.",
+        "en": "These old prices are only indicative. Ask for current prices.",
+        "zh": "旧价格仅供参考，请索取最新报价。"
       },
       "sumber": [
         {
@@ -255,9 +255,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Rentang bahan (Rp45 sampai 55 juta untuk 3 kWp, sampai Rp165 juta untuk 10 kWp) tidak ditemukan sumbernya; contoh yang terbaca lebih mahal untuk ukuran sekitar 3 kWp.",
-        "en": "No source was found for the material's range (Rp45 to 55 million for 3 kWp, up to Rp165 million for 10 kWp); the example we could read costs more at about 3 kWp.",
-        "zh": "资料区间（3 kWp 4500万至5500万，10 kWp最高1.65亿印尼盾）未找到来源；可查到的约3 kWp示例更贵。"
+        "id": "Rentang yang beredar (Rp45 sampai 55 juta untuk 3 kWp, sampai Rp165 juta untuk 10 kWp) tidak ditemukan sumbernya; contoh yang terbaca lebih mahal untuk ukuran sekitar 3 kWp.",
+        "en": "No source was found for the circulating range (Rp45 to 55 million for 3 kWp, up to Rp165 million for 10 kWp); the example we could read costs more at about 3 kWp.",
+        "zh": "流传说法区间（3 kWp 4500万至5500万，10 kWp最高1.65亿印尼盾）未找到来源；可查到的约3 kWp示例更贵。"
       },
       "sumber": [
         {
@@ -327,7 +327,7 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Rentang bahan terlalu sempit; sistem kecil atau pemakaian siang rendah bisa jauh lebih lama.",
+        "id": "Rentang yang beredar terlalu sempit; sistem kecil atau pemakaian siang rendah bisa jauh lebih lama.",
         "en": "The stated range is too narrow; small systems or low daytime use can take much longer.",
         "zh": "原区间过窄；小系统或白天用电少时回本要久得多。"
       },
@@ -404,9 +404,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut atap menghadap utara untuk semua; itu hanya tepat di selatan khatulistiwa. Di dekat khatulistiwa selisihnya kecil bila panel dipasang landai.",
-        "en": "The material says north-facing for everyone; that is right only south of the equator. Near the equator the difference is small on low tilts.",
-        "zh": "原文称一律朝北，仅适用于赤道以南。赤道附近低倾角安装时差别很小。"
+        "id": "Informasi yang beredar menyebut atap menghadap utara untuk semua; itu hanya tepat di selatan khatulistiwa. Di dekat khatulistiwa selisihnya kecil bila panel dipasang landai.",
+        "en": "Circulating information says north-facing for everyone; that is right only south of the equator. Near the equator the difference is small on low tilts.",
+        "zh": "流传说法称一律朝北，仅适用于赤道以南。赤道附近低倾角安装时差别很小。"
       },
       "sumber": [
         {
@@ -441,9 +441,9 @@
         "zh": "拖慢回本的因素"
       },
       "isi": {
-        "id": "Tagihan kecil (bahan memakai patokan di bawah Rp500 ribu per bulan), pemakaian dominan malam, bayangan pohon atau gedung, dan baterai. Vendor memperkirakan baterai menaikkan biaya sekitar 30 sampai 50%. Patokan Rp500 ribu hanya pegangan kasar, hitung pemakaian siang Anda.",
-        "en": "Small bills (the material uses under Rp500,000 a month), mostly night-time use, shade from trees or buildings, and batteries. A vendor estimates a battery adds about 30 to 50% to cost. The Rp500,000 mark is only a rule of thumb; calculate your daytime use.",
-        "zh": "电费低（资料以每月低于50万印尼盾为参考）、主要夜间用电、树木或建筑遮挡以及加装电池。某商家估计电池使成本增加约30至50%。50万只是经验值，请计算您的白天用电量。"
+        "id": "Tagihan kecil (patokan yang sering dipakai: di bawah Rp500 ribu per bulan), pemakaian dominan malam, bayangan pohon atau gedung, dan baterai. Vendor memperkirakan baterai menaikkan biaya sekitar 30 sampai 50%. Patokan Rp500 ribu hanya pegangan kasar, hitung pemakaian siang Anda.",
+        "en": "Small bills (a common rule of thumb is under Rp500,000 a month), mostly night-time use, shade from trees or buildings, and batteries. A vendor estimates a battery adds about 30 to 50% to cost. The Rp500,000 mark is only a rule of thumb; calculate your daytime use.",
+        "zh": "电费低（常见参考是每月低于50万印尼盾为参考）、主要夜间用电、树木或建筑遮挡以及加装电池。某商家估计电池使成本增加约30至50%。50万只是经验值，请计算您的白天用电量。"
       },
       "periksa": "sesuai",
       "catatan": null,
@@ -857,9 +857,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut SLO untuk semua sistem. Rumah biasanya masuk jalur surat pernyataan dengan tenggat 3 bulan, bukan 6 bulan.",
-        "en": "The material says every system needs an SLO. Homes usually follow the statement letter route, with a 3 month deadline, not 6.",
-        "zh": "资料称所有系统都需SLO。家庭通常走声明书途径，期限为3个月而非6个月。"
+        "id": "Informasi yang beredar menyebut SLO untuk semua sistem. Rumah biasanya masuk jalur surat pernyataan dengan tenggat 3 bulan, bukan 6 bulan.",
+        "en": "Circulating information says every system needs an SLO. Homes usually follow the statement letter route, with a 3 month deadline, not 6.",
+        "zh": "流传说法称所有系统都需SLO。家庭通常走声明书途径，期限为3个月而非6个月。"
       },
       "sumber": [
         {
@@ -1718,9 +1718,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut tagihan 3 bulan; panduan yang kami baca menyarankan 12 bulan dan survei di lokasi.",
-        "en": "The material says 3 months of bills; the guide we read advises 12 months and an on-site survey.",
-        "zh": "资料称3个月账单；我们查阅的指南建议12个月账单并现场勘察。"
+        "id": "Informasi yang beredar menyebut tagihan 3 bulan; panduan yang kami baca menyarankan 12 bulan dan survei di lokasi.",
+        "en": "Circulating information says 3 months of bills; the guide we read advises 12 months and an on-site survey.",
+        "zh": "流传说法称3个月账单；我们查阅的指南建议12个月账单并现场勘察。"
       },
       "sumber": [
         {
@@ -1756,9 +1756,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut minimal tiga; panduan yang kami baca menyebut minimal 2 sampai 3 pemasang.",
-        "en": "The material says at least three; the guide we read says at least 2 to 3 installers.",
-        "zh": "资料称至少三份；我们查阅的指南称至少2至3家安装商。"
+        "id": "Informasi yang beredar menyebut minimal tiga; panduan yang kami baca menyebut minimal 2 sampai 3 pemasang.",
+        "en": "Circulating information says at least three; the guide we read says at least 2 to 3 installers.",
+        "zh": "流传说法称至少三份；我们查阅的指南称至少2至3家安装商。"
       },
       "sumber": [
         {
@@ -2019,7 +2019,55 @@
             "en": "about 1,200 kWh a month",
             "zh": "每月约1,200 kWh"
           }
-        ],
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        },
+        {
+          "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
+          "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
+          "tanggal": "2026-10-12"
+        }
+      ],
+      "catatan": {
+        "id": "Semua harga dari satu vendor, belum termasuk PPN dan izin PLN. Kisaran Rp13 sampai 18 juta per kWp dari METI adalah hipotesis. Minta penawaran tertulis. Produksi adalah perkiraan vendor, bukan jaminan.",
+        "en": "All prices come from one vendor and exclude VAT and PLN permits. METI's range of Rp13 to 18 million per kWp is a hypothesis. Ask for a written quote. Output figures are vendor estimates, not guarantees.",
+        "zh": "所有价格均来自同一商家，不含增值税和PLN许可费用。METI给出的每kWp 1300万至1800万印尼盾区间属假设。请索取书面报价。发电量为商家估计，并非保证。"
+      }
+    },
+    {
+      "judul": {
+        "id": "Harga hybrid lama, penawaran berakhir 30 April 2026",
+        "en": "Old hybrid prices, offer ended 30 April 2026",
+        "zh": "旧混合系统价格（报价已于2026年4月30日到期）"
+      },
+      "kolom": [
+        {
+          "id": "Sistem",
+          "en": "System",
+          "zh": "系统"
+        },
+        {
+          "id": "Kapasitas",
+          "en": "Capacity",
+          "zh": "容量"
+        },
+        {
+          "id": "Harga",
+          "en": "Price",
+          "zh": "价格"
+        },
+        {
+          "id": "Perkiraan produksi",
+          "en": "Estimated output",
+          "zh": "预计发电量"
+        }
+      ],
+      "baris": [
         [
           "Hybrid",
           {
@@ -2095,25 +2143,15 @@
       ],
       "sumber": [
         {
-          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-          "tanggal": "2026-05-18"
-        },
-        {
           "nama": "PartnerSurya (vendor), paket residensial hybrid",
           "url": "https://partnersurya.id/paket-residensial/",
           "tanggal": "2026"
-        },
-        {
-          "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
-          "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
-          "tanggal": "2026-10-12"
         }
       ],
       "catatan": {
-        "id": "Semua harga dari satu vendor dan belum termasuk PPN; harga on-grid juga belum termasuk perizinan PLN. Penawaran hybrid tertulis berlaku sampai 30 April 2026. Produksi adalah perkiraan vendor, bukan jaminan.",
-        "en": "All prices come from one vendor and exclude VAT; on-grid prices also exclude PLN permitting. The hybrid offer is stated as valid until 30 April 2026. Output figures are vendor estimates, not guarantees.",
-        "zh": "所有价格均来自同一商家且不含增值税；并网价格亦不含PLN手续。混合系统报价注明有效期至2026年4月30日。发电量为商家估计，并非保证。"
+        "id": "Jangan dipakai sebagai harga sekarang. Satu vendor, belum termasuk PPN.",
+        "en": "Do not use these as current prices. One vendor, before VAT.",
+        "zh": "请勿当作现价使用。来自单一商家，不含增值税。"
       }
     }
   ]

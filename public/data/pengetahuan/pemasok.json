@@ -149,9 +149,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut aturan BSN dan kata permanen. Rumusan yang dibaca ada di Permen ESDM 2/2021: mudah dibaca dan tidak mudah hilang.",
-        "en": "The material cites BSN rules and 'permanent'. The text read is Permen ESDM 2/2021: easily readable and not easily removed.",
-        "zh": "原材料称依 BSN 规则并用“永久”一词。实际查阅的条文见 Permen ESDM 2/2021：易于辨读、不易脱落。"
+        "id": "Informasi yang beredar menyebut aturan BSN dan kata permanen. Rumusan yang dibaca ada di Permen ESDM 2/2021: mudah dibaca dan tidak mudah hilang.",
+        "en": "Circulating information cites BSN rules and 'permanent'. The text read is Permen ESDM 2/2021: easily readable and not easily removed.",
+        "zh": "流传说法称依 BSN 规则并用“永久”一词。实际查阅的条文见 Permen ESDM 2/2021：易于辨读、不易脱落。"
       },
       "sumber": [
         {
@@ -203,9 +203,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan tidak menyebut batas cakupan: aturan ini untuk penyediaan tenaga listrik bagi kepentingan umum, bukan semua pemasangan swasta.",
-        "en": "The material omits the scope limit: the rule concerns public electricity supply, not every private installation.",
-        "zh": "原材料未提适用范围限制：该条例针对公共供电，而非所有私人安装项目。"
+        "id": "Informasi yang beredar tidak menyebut batas cakupan: aturan ini untuk penyediaan tenaga listrik bagi kepentingan umum, bukan semua pemasangan swasta.",
+        "en": "Circulating information omits the scope limit: the rule concerns public electricity supply, not every private installation.",
+        "zh": "流传说法未提适用范围限制：该条例针对公共供电，而非所有私人安装项目。"
       },
       "sumber": [
         {
@@ -305,9 +305,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menghilangkan syarat tanggal perjanjian jual beli listrik dan rencana operasi.",
-        "en": "The material drops the conditions on the power purchase agreement date and planned operation.",
-        "zh": "原材料遗漏了购电协议签署日期和计划投运日期两项条件。"
+        "id": "Informasi yang beredar menghilangkan syarat tanggal perjanjian jual beli listrik dan rencana operasi.",
+        "en": "Circulating information drops the conditions on the power purchase agreement date and planned operation.",
+        "zh": "流传说法遗漏了购电协议签署日期和计划投运日期两项条件。"
       },
       "sumber": [
         {
@@ -339,9 +339,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut pengguna barang dan jasa juga kena daftar hitam. Teks aturan memisahkan keduanya.",
-        "en": "The material says users are also blacklisted. The regulation separates the two.",
-        "zh": "原材料称使用方也会列入黑名单，条例对两者作了区分。"
+        "id": "Informasi yang beredar menyebut pengguna barang dan jasa juga kena daftar hitam. Teks aturan memisahkan keduanya.",
+        "en": "Circulating information says users are also blacklisted. The regulation separates the two.",
+        "zh": "流传说法称使用方也会列入黑名单，条例对两者作了区分。"
       },
       "sumber": [
         {
@@ -367,9 +367,9 @@
         "zh": "本地成分证书的四项核查"
       },
       "isi": {
-        "id": "Menurut bahan METI, sebelum membeli modul cocokkan model atau seri, masa berlaku sampai tanggal serah terima, lokasi pabrik dengan dokumen pengapalan, serta daftar komponen dan negara asal. Menurut Permenperin 35/2025, nilai TKDN pada sertifikat berlaku 5 tahun sejak terbit. Sertifikat modul surya dari Permenperin 34/2024 tetap berlaku sampai masanya habis.",
-        "en": "According to METI material, before buying modules match the model or series, validity up to handover, factory location against shipping documents, and the component and origin list. Under Permenperin 35/2025 (industry ministry rule), the TKDN value on a certificate is valid for 5 years from issue. Solar module certificates issued under Permenperin 34/2024 stay valid until they expire.",
-        "zh": "据 METI 材料，采购组件前应核对型号系列、有效期是否覆盖移交日期、证书工厂地址与装运单据是否一致，以及部件与原产国清单。根据 Permenperin 35/2025，证书所载 TKDN 值自签发起 5 年有效。依 Permenperin 34/2024 签发的光伏组件证书在到期前继续有效。"
+        "id": "Menurut METI (belum diverifikasi), sebelum membeli modul cocokkan model atau seri, masa berlaku sampai tanggal serah terima, lokasi pabrik dengan dokumen pengapalan, serta daftar komponen dan negara asal. Menurut Permenperin 35/2025, nilai TKDN pada sertifikat berlaku 5 tahun sejak terbit. Sertifikat modul surya dari Permenperin 34/2024 tetap berlaku sampai masanya habis.",
+        "en": "According to METI, before buying modules match the model or series, validity up to handover, factory location against shipping documents, and the component and origin list. Under Permenperin 35/2025 (industry ministry rule), the TKDN value on a certificate is valid for 5 years from issue. Solar module certificates issued under Permenperin 34/2024 stay valid until they expire.",
+        "zh": "据METI，采购组件前应核对型号系列、有效期是否覆盖移交日期、证书工厂地址与装运单据是否一致，以及部件与原产国清单。根据 Permenperin 35/2025，证书所载 TKDN 值自签发起 5 年有效。依 Permenperin 34/2024 签发的光伏组件证书在到期前继续有效。"
       },
       "periksa": "dikoreksi",
       "catatan": {
@@ -431,9 +431,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut kewajiban tanpa nama standar. IEC 62619 dan status wajibnya tidak dipastikan.",
-        "en": "The material states a requirement without naming standards. IEC 62619 and mandatory status were not confirmed.",
-        "zh": "原材料未列标准名称。IEC 62619 及其强制性未经确认。"
+        "id": "Informasi yang beredar menyebut kewajiban tanpa nama standar. IEC 62619 dan status wajibnya tidak dipastikan.",
+        "en": "Circulating information states a requirement without naming standards. IEC 62619 and mandatory status were not confirmed.",
+        "zh": "流传说法未列标准名称。IEC 62619 及其强制性未经确认。"
       },
       "sumber": [
         {
@@ -509,9 +509,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyiratkan Tier 1 meminimalkan risiko klaim garansi. Sumbernya menyatakan bukan ukuran mutu; dokumen yang dibaca berjudul metodologi inverter.",
-        "en": "The material implies Tier 1 lowers warranty risk. The source says it is not a quality measure; the document read covers inverter methodology.",
-        "zh": "原材料暗示 Tier 1 可降低质保风险。来源称其非质量指标；所读文件为逆变器方法说明。"
+        "id": "Informasi yang beredar menyiratkan Tier 1 meminimalkan risiko klaim garansi. Sumbernya menyatakan bukan ukuran mutu; dokumen yang dibaca berjudul metodologi inverter.",
+        "en": "Circulating information implies Tier 1 lowers warranty risk. The source says it is not a quality measure; the document read covers inverter methodology.",
+        "zh": "流传说法暗示 Tier 1 可降低质保风险。来源称其非质量指标；所读文件为逆变器方法说明。"
       },
       "sumber": [
         {
@@ -538,9 +538,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyatakan pabrik ini membantu memenuhi ambang TKDN. Itu belum terbukti; 7,5 GW adalah kapasitas yang diumumkan perusahaan, dan mulai produksinya tidak dipastikan.",
-        "en": "The material says the plant helps meet local content thresholds. That is unproven; 7.5 GW is the company's announced capacity, and the production start is unconfirmed.",
-        "zh": "原材料称该厂有助达到本地成分门槛，尚未证实；7.5 GW 为企业公布产能，投产时间未确认。"
+        "id": "Informasi yang beredar menyatakan pabrik ini membantu memenuhi ambang TKDN. Itu belum terbukti; 7,5 GW adalah kapasitas yang diumumkan perusahaan, dan mulai produksinya tidak dipastikan.",
+        "en": "Circulating information says the plant helps meet local content thresholds. That is unproven; 7.5 GW is the company's announced capacity, and the production start is unconfirmed.",
+        "zh": "流传说法称该厂有助达到本地成分门槛，尚未证实；7.5 GW 为企业公布产能，投产时间未确认。"
       },
       "sumber": [
         {
@@ -835,9 +835,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut distributor berskala besar; syaratnya status pelaku usaha di KEK, bukan skala. PPnBM tidak diperiksa.",
-        "en": "The material refers to large distributors; the condition is KEK business status, not size. Luxury goods tax was not checked.",
-        "zh": "原材料称大型经销商可用；条件是区内企业身份而非规模。未核实奢侈品税。"
+        "id": "Informasi yang beredar menyebut distributor berskala besar; syaratnya status pelaku usaha di KEK, bukan skala. PPnBM tidak diperiksa.",
+        "en": "Circulating information refers to large distributors; the condition is KEK business status, not size. Luxury goods tax was not checked.",
+        "zh": "流传说法称大型经销商可用；条件是区内企业身份而非规模。未核实奢侈品税。"
       },
       "sumber": [
         {
@@ -1077,9 +1077,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut SKTTK sebagai sertifikat dan mencakup seluruh pengawas. SKTTK adalah standar kompetensi. Aturan yang dibaca menyebut penanggung jawab teknik dan tenaga teknik; pendaftaran di SIUJANG belum diperiksa.",
-        "en": "The material calls SKTTK a certificate and covers all supervisors. SKTTK is a competency standard. The text read names the technical person in charge and technical staff; SIUJANG registration was not checked.",
-        "zh": "原材料将 SKTTK 当作证书并称适用于所有监理人员。SKTTK 实为能力标准。所读条文指技术负责人和技术人员；SIUJANG 登记未核实。"
+        "id": "Informasi yang beredar menyebut SKTTK sebagai sertifikat dan mencakup seluruh pengawas. SKTTK adalah standar kompetensi. Aturan yang dibaca menyebut penanggung jawab teknik dan tenaga teknik; pendaftaran di SIUJANG belum diperiksa.",
+        "en": "Circulating information calls SKTTK a certificate and covers all supervisors. SKTTK is a competency standard. The text read names the technical person in charge and technical staff; SIUJANG registration was not checked.",
+        "zh": "流传说法将 SKTTK 当作证书并称适用于所有监理人员。SKTTK 实为能力标准。所读条文指技术负责人和技术人员；SIUJANG 登记未核实。"
       },
       "sumber": [
         {
@@ -1285,9 +1285,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan tidak menyebut batas kepentingan umum. Suku cadang, transmisi, dan distribusi tidak termasuk. PPN impor dan kemungkinan perubahan aturan tidak diperiksa.",
-        "en": "The material omits the public-supply limit. Spare parts, transmission and distribution are excluded. Import VAT and possible later amendments were not checked.",
-        "zh": "原材料未提公共供电限制。备件、输电和配电不在范围内。进口增值税及后续修订未核实。"
+        "id": "Informasi yang beredar tidak menyebut batas kepentingan umum. Suku cadang, transmisi, dan distribusi tidak termasuk. PPN impor dan kemungkinan perubahan aturan tidak diperiksa.",
+        "en": "Circulating information omits the public-supply limit. Spare parts, transmission and distribution are excluded. Import VAT and possible later amendments were not checked.",
+        "zh": "流传说法未提公共供电限制。备件、输电和配电不在范围内。进口增值税及后续修订未核实。"
       },
       "sumber": [
         {
@@ -1370,9 +1370,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut batas waktu 180 hari seolah tenggat bagi peserta.",
-        "en": "The material presents 180 days as a deadline for bidders.",
-        "zh": "原材料将 180 日当作投标人的截止期限。"
+        "id": "Informasi yang beredar menyebut batas waktu 180 hari seolah tenggat bagi peserta.",
+        "en": "Circulating information presents 180 days as a deadline for bidders.",
+        "zh": "流传说法将 180 日当作投标人的截止期限。"
       },
       "sumber": [
         {
@@ -1508,9 +1508,9 @@
   "tabel": [
     {
       "judul": {
-        "id": "Pabrikan modul surya lokal yang disebut bahan",
-        "en": "Local module makers named in the material",
-        "zh": "材料提及的本土组件厂商"
+        "id": "Pabrikan modul surya lokal",
+        "en": "Local module makers in Indonesia",
+        "zh": "印尼本土组件厂商"
       },
       "kolom": [
         {
@@ -1602,9 +1602,9 @@
       ],
       "sumber": [],
       "catatan": {
-        "id": "Angka dari daftar pabrikan modul surya Ditjen EBTKE yang dipakai situs ini, diterima 7 November 2026, tanpa tautan publik. Angkanya berbeda dari rentang 30 sampai 75 MWp di bahan, dan tempat Wijaya Karya tercatat Bogor, bukan khusus Cileungsi. TKDN, SPPT-SNI, dan kapasitas berubah, jadi periksa sertifikat aktif sebelum kontrak. Nama Indondaya di bahan tidak ada di daftar itu.",
-        "en": "Figures come from the EBTKE solar module maker list used by this site, received 7 November 2026, with no public link. They differ from the 30 to 75 MWp range in the material. Local content, SPPT-SNI and capacity change, so check active certificates before contracting. The name Indondaya in the material is not on that list.",
-        "zh": "数据来自本站采用的 EBTKE 组件厂商清单（2026 年 11 月 7 日收到，无公开链接），与原材料所称 30 至 75 MWp 区间不同。本地成分、SPPT-SNI 和产能会变化，签约前请核查有效证书。材料中的 Indondaya 不在该清单内。"
+        "id": "Angka dari daftar pabrikan modul surya Ditjen EBTKE yang dipakai situs ini, diterima 7 November 2026, tanpa tautan publik. Angkanya berbeda dari rentang 30 sampai 75 MWp yang beredar, dan tempat Wijaya Karya tercatat Bogor, bukan khusus Cileungsi. TKDN, SPPT-SNI, dan kapasitas berubah, jadi periksa sertifikat aktif sebelum kontrak. Nama Indondaya yang beredar tidak ada di daftar itu.",
+        "en": "Figures come from the EBTKE solar module maker list used by this site, received 7 November 2026, with no public link. They differ from the 30 to 75 MWp range in the circulating information. Local content, SPPT-SNI and capacity change, so check active certificates before contracting. The name Indondaya in the circulating information is not on that list.",
+        "zh": "数据来自本站采用的 EBTKE 组件厂商清单（2026 年 11 月 7 日收到，无公开链接），与流传说法所称 30 至 75 MWp 区间不同。本地成分、SPPT-SNI 和产能会变化，签约前请核查有效证书。流传说法的 Indondaya 不在该清单内。"
       }
     }
   ]

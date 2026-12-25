@@ -46,6 +46,8 @@ const kartu = ({ href, ikonNama, foto, lencana, judul, ket, pil, h }) => `<a cla
   <span class="jm-bd-vis${foto ? "" : " jm-batik"}">${foto ? `<img src="${esc(foto)}" data-foto="${esc(foto)}" alt="" width="640" height="360" loading="lazy" decoding="async">` : ikon(ikonNama, 40)}${lencana || ""}</span>
   <span class="jm-bd-isi"><span class="jm-bd-j">${esc(judul)}</span>${pil ? `<span class="jm-bd-pil">${pil}</span>` : ""}<span class="jm-bd-ket">${esc(ket)}</span></span>
   <span class="jm-bd-buka"><span>${esc(t("bid.buka_kt"))}</span>${ikon("panah-kanan", 18)}</span></a>`;
+/* nama ketua hanya untuk pengguna yang masuk (E-02) */
+const ketuaBidang = (s) => (SESI?.masuk ? bidangKe(SLUG.indexOf(s) + 1)?.anggota[0]?.nama : "");
 const lencanaHtml = (isi) => `<span class="jm-bd-lc">${isi}</span>`;
 const kartuAlat = (a) => {
   const masuk = a.h.startsWith("/direktori"), angka = ANGKA[a.h];
@@ -53,7 +55,7 @@ const kartuAlat = (a) => {
   const lencana = masuk && !angka ? lencanaHtml(`${KUNCI}${esc(t("bid.masuk"))}`) : angka ? lencanaHtml("") .replace('class="jm-bd-lc"', 'class="jm-bd-lc" hidden') : "";
   return kartu({ href: a.h, ikonNama: a.i, foto: ambilFoto(FOTO[a.h]), lencana, judul: t(a.k), ket: t("bid.a." + idAlat(a.h)), pil, h: angka ? a.h : "" });
 };
-const kartuBidang = (s) => kartu({ href: `/bidang/${s}`, ikonNama: BIDANG[s].ikon, foto: ambilFoto(FOTO_BIDANG[s]), lencana: lencanaHtml(esc(t("bid.b.alat", { n: angka(BIDANG[s].alat.length) }))), judul: t("bid.n." + s), ket: t("bid.d." + s) });
+const kartuBidang = (s) => kartu({ href: `/bidang/${s}`, ikonNama: BIDANG[s].ikon, foto: ambilFoto(FOTO_BIDANG[s]), lencana: lencanaHtml(esc(t("bid.b.alat", { n: angka(BIDANG[s].alat.length) }))), judul: t("bid.n." + s), ket: t("bid.d." + s), pil: ketuaBidang(s) ? `<span class="jm-pil">${esc(t("bid.ketua_n", { nama: ketuaBidang(s) }))}</span>` : "" });
 
 /* isi lencana angka sesudah data tiba */
 function isiLencana() {
@@ -72,7 +74,7 @@ function gambar() {
   else if (!slug) { $("judul").textContent = t("bid.judul"); $("jawab").textContent = t("bid.lead"); document.title = t("bid.judul") + " | " + t("jm.merek"); }
   else { $("judul").textContent = t("bid.n." + slug); $("jawab").textContent = t("bid.d." + slug); document.title = t("bid.n." + slug) + " | " + t("jm.merek"); }
   $("isi").innerHTML = B
-    ? `<a class="jm-bd-balik" href="/bidang">${esc(t("bid.semua"))}</a><div class="jm-bd-kisi">${B.alat.map(kartuAlat).join("")}</div><div id="produkBid" hidden></div><div id="forumBid"></div>`
+    ? `<div class="jm-bd-kisi">${B.alat.map(kartuAlat).join("")}</div><div id="produkBid" hidden></div><div id="forumBid"></div>`
     : `<div class="jm-bd-kisi">${SLUG.map(kartuBidang).join("")}</div>`;
   if (B) { pasangProdukTerkait("produkBid", { j: "bidang", k: slug }); pasangForum($("forumBid"), { bidang: slug, nama: t("bid.n." + slug), admin: ["admin", "super"].includes(SESI?.peran) }); }
   isiLencana(); isiKredit(); isiPengurus(B ? SLUG.indexOf(slug) + 1 : 0);
@@ -80,13 +82,14 @@ function gambar() {
 
 /* pemilik 9 Nov 2026: tiap bidang menampilkan ketua dan anggotanya (SK METI 0008/2026, pengurus-meti.json; urutan bidang = Bidang Kerja 1-9) */
 let PENGURUS = null;
+const bidangKe = (no) => PENGURUS?.bidang.find((b) => b.anggota.some((o) => new RegExp(`(Bidang Kerja|BK) ${no}\\b`).test(o.jabatan)));
 const inisialNama = (n) => String(n).split(/\s+/).filter((w) => /^\p{L}/u.test(w)).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 const avatarP = (o, u) => (o.foto ? `<img src="${esc(o.foto)}" alt="" width="${u}" height="${u}" loading="lazy" decoding="async">` : `<span aria-hidden="true">${esc(inisialNama(o.nama))}</span>`);
 async function isiPengurus(no) {
   const el = $("pengurusBid");
   if (!no) { el.hidden = true; return; }
   try { PENGURUS ||= await (await fetch("/data/pengurus-meti.json")).json(); } catch { el.hidden = true; return; }
-  const bid = PENGURUS.bidang.find((b) => b.anggota.some((o) => new RegExp(`(Bidang Kerja|BK) ${no}\\b`).test(o.jabatan)));
+  const bid = bidangKe(no);
   if (!bid || !el.isConnected) { el.hidden = true; return; }
   const [ketua, ...lain] = bid.anggota;
   el.innerHTML = `<div class="bd-png-k"><span class="bd-png-ey">${ikon("orang", 16)}${esc(t("bid.png.ey"))}</span><small>${esc(t("bid.png.sk", { periode: PENGURUS.periode }))}</small></div>
@@ -110,5 +113,6 @@ async function isiKredit() {
 }
 
 const SESI = await mulaiHalaman();
+if (SESI?.masuk) PENGURUS = await fetch("/data/pengurus-meti.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
 gambar();
 document.addEventListener("jm:bahasa", gambar);

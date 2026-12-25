@@ -31,12 +31,13 @@ const TEK_TAMPIL = (k) => (k.startsWith('hidro') ? 'hidro' : k);
 const KODE = Object.fromEntries(Object.entries(PROV).map(([k, [n]]) => [n, k]));
 
 export function hitung(ruptl) {
-  const tek = {}, prov = {}, dikeluarkan = { penyimpanan_mw: 0, tanpa_cod: 0, tanpa_cod_mw: 0 };
+  const tek = {}, prov = {}, dikeluarkan = { penyimpanan_mw: 0, nuklir_mw: 0, tanpa_cod: 0, tanpa_cod_mw: 0 };
   const buat = () => Object.fromEntries(TAHUN.map((y) => [y, { konstruksi: 0, om: 0 }]));
   let proyek = 0, mw = 0;
   for (const r of ruptl.baris) {
     const mwr = Number(r.kapasitas_mw) || 0;
     if (r.teknologi === 'penyimpanan') { dikeluarkan.penyimpanan_mw += mwr; continue; }
+    if (r.teknologi === 'nuklir') { dikeluarkan.nuklir_mw += mwr; continue; } // bukan energi terbarukan (E-37)
     const f = FAKTOR[kunciFaktor(r)];
     const cod = (r.cod_tahun || []).filter((c) => Number.isInteger(c));
     if (!f || !mwr) continue;
@@ -64,6 +65,7 @@ function utama() {
   d.sumber = [
     { id: 'rutovitz-2015', judul: 'Calculating global energy sector jobs: 2015 methodology update (Tabel 1 dan Tabel 6)', penerbit: 'Rutovitz, Dominish, Downes; UTS Institute for Sustainable Futures untuk Greenpeace International', tahun: 2015, url: 'https://opus.lib.uts.edu.au/bitstream/10453/43718/1/Rutovitzetal2015Calculatingglobalenergysectorjobsmethodology.pdf', tingkat_bukti: 'riset' },
     { id: 'ruptl-2025', judul: 'RUPTL PT PLN (Persero) 2025-2034 (Kepmen ESDM 188.K/TL.03/MEM.L/2025)', penerbit: 'PT PLN (Persero); Kementerian ESDM', tahun: 2025, url: ruptl.sumber[0].url, tingkat_bukti: 'resmi' },
+    { id: 'esdm-ruptl-tk', judul: 'Menteri ESDM Umumkan RUPTL PLN 2025-2034, Serap Lebih dari 1,7 Juta Tenaga Kerja Baru (26 Mei 2025)', penerbit: 'Kementerian ESDM', tahun: 2025, url: 'https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru', tingkat_bukti: 'resmi' },
     { id: 'irena-jobs', judul: 'Renewable Energy and Jobs: Annual Review 2025', penerbit: 'IRENA dan ILO', tahun: 2025, url: 'https://www.ilo.org/publications/renewable-energy-and-jobs-annual-review-2025', tingkat_bukti: 'resmi' },
   ];
   d.lsp = [

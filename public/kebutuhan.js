@@ -1,16 +1,19 @@
 /* /kebutuhan: jawaban per kelompok pengguna, tiap fakta bersumber, plus contoh dari negara lain. Data: /data/kebutuhan.json. */
-import { t, angka, bahasa } from "/i18n.js";
+import { t, angka, bahasa, tanggal } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, ikon, nanti, galatHtml } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
+import { periodePlts } from "/panduan_periode.js";
 
 const isi = document.getElementById("isi"), PIL = { lengkap: "ok", sebagian: "warn", belum: "bad" };
 const BUKU = new Set(["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"]); // yang punya buku di /pengetahuan
 let D = null, kini = "";
 const L = (o) => (typeof o === "string" ? o : o?.[bahasa()] || o?.en || o?.id || "");
 const aman = (u) => (/^(https:\/\/|\/(?!\/))/.test(u || "") ? u : "");
-const sumberHtml = (x) => `<small>${esc(t("pr.sumber"))}: <a href="${esc(aman(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.sumber)}</a>, ${esc(x.tanggal)}</small>`;
-const butirHtml = (b) => exHtml({ id: `${kini}-${b.k}`, tingkat: "h3", judulHtml: esc(L(b.tanya)), aksiHtml: `<span class="jm-pil jm-pil-${esc(PIL[b.status])}">${esc(t("kb.st." + b.status))}</span>`, isiHtml: `<div class="kb-badan"><p>${esc(L(b.jawab))}</p>
+// tanggal penuh diformat; "diakses" menandai tanggal baca, bukan tanggal terbit
+const tgl = (x) => { const s = String(x.tanggal).length === 10 ? tanggal(x.tanggal) : x.tanggal; return x.diakses ? t("kb.diakses", { tanggal: s }) : s; };
+const sumberHtml = (x) => `<small>${esc(t("pr.sumber"))}: <a href="${esc(aman(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.sumber)}</a>, ${esc(tgl(x))}</small>`;
+const butirHtml = (b) => exHtml({ id: `${kini}-${b.k}`, tingkat: "h3", judulHtml: esc(L(b.tanya)), aksiHtml: `<span class="jm-pil jm-pil-${esc(PIL[b.status])}">${esc(t("kb.st." + b.status))}</span>`, isiHtml: `<div class="kb-badan"><p>${esc(L(b.jawab))}</p>${kini === "rumah-tangga" && b.k === "prosedur" ? `<p><b>${esc(t("pd.periode", { periode: periodePlts(new Date(), bahasa()) }))}</b></p>` : ""}
   <div><h4>${esc(t("kb.fakta"))}</h4><ul class="kb-fakta">${b.fakta.map((f) => `<li><span>${esc(L(f.teks))}</span>${sumberHtml(f)}</li>`).join("")}</ul></div>
   ${b.lanjut.length ? `<div><h4>${esc(t("kb.lanjut"))}</h4><p class="kb-lanjut">${b.lanjut.map((x) => `<a class="jm-tbl jm-tbl-kecil" href="${esc(aman(x.href))}"><span>${esc(L(x.label))}</span></a>`).join("")}</p></div>` : ""}
   ${b.status !== "lengkap" && L(b.kurang) ? `<p class="kb-kurang"><b>${esc(t("kb.kurang"))}:</b> ${esc(L(b.kurang))}</p>` : ""}</div>` });
@@ -19,7 +22,7 @@ function benderaHtml(p) {
   return `<p class="kb-negara">${/^(gl|eu)$/.test(n) ? ikon("globe", 18) : `<img src="/img/bendera/${esc(n)}.svg" width="24" height="16" alt="" loading="lazy">`}<span>${esc(n === "gl" ? t("kb.global") : n === "eu" ? t("kb.eu") : L(p.negara_nama))}</span></p>`;
 }
 const praktikHtml = (p) => exHtml({ tingkat: "h3", judulHtml: esc(L(p.judul)), isiHtml: `<div class="kb-badan">${benderaHtml(p)}<p>${esc(L(p.isi))}</p>
-  <dl class="kb-angka">${p.angka.map((x) => `<div><dt>${esc(L(x.teks))}, ${esc(x.tanggal)}</dt><dd>${esc(L(x.nilai))}</dd></div>`).join("")}</dl>
+  <dl class="kb-angka">${p.angka.map((x) => `<div><dt>${esc(L(x.teks))}, ${esc(tgl(x))}</dt><dd>${esc(L(x.nilai))}</dd></div>`).join("")}</dl>
   <div><h4>${esc(t("kb.indonesia"))}</h4><p>${esc(L(p.indonesia))}</p></div>${sumberHtml(p)}</div>` });
 function isiHtml() {
   const g = D.kelompok.find((x) => x.k === kini), pr = D.praktik.filter((p) => p.kelompok.includes(kini));

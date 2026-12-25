@@ -62,9 +62,9 @@ export function bangun(regIds = null, baca = (bpk) => (fs.existsSync(berkas(bpk)
   return baris;
 }
 export const CELAH = [
-  'Besaran, ambang investasi, dan masa berlaku tiap fasilitas TIDAK dibaca dari teks peraturan (PDF); kolom basis_syarat = judul. Baca teks sebelum dikutip.',
+  'Besaran, ambang investasi, dan masa berlaku tiap fasilitas TIDAK dibaca dari teks peraturan (PDF); informasinya diambil dari judul. Baca teks sebelum dikutip.',
   'Peraturan BKPM 11/2020 (tata cara PP 78/2019) tidak dimasukkan: nomor itu pada JDIH BPK ternyata Klasifikasi Arsip BKPM; tata cara tax allowance terbaru belum teridentifikasi.',
-  'status_berlaku mengikuti JDIH BPK dan tidak menjamin tidak ada aturan pengganti; sumber Kemenkeu/DJP/BKPM langsung (pajak.go.id, bkpm.go.id) tidak dipanen pada putaran ini.',
+  'Status berlaku mengikuti JDIH BPK dan tidak menjamin tidak ada aturan pengganti; sumber Kemenkeu/DJP/BKPM langsung (pajak.go.id, bkpm.go.id) belum diperiksa.',
   'Insentif PPN DTP kendaraan listrik berlaku per tahun anggaran; periode terkini perlu dicek ke PMK terbaru.',
 ];
 function selftest() {

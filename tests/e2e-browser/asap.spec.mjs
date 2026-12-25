@@ -52,6 +52,8 @@ for (const peran of ["anggota", "super"]) {
       const isi = page.locator(".jm-isi-utama, main").first();
       await expect(isi, "isi utama ada").toBeAttached();
       await expect.poll(async () => ((await isi.innerText()).trim().length), { message: "teks terlihat di isi utama > 20", timeout: 8000 }).toBeGreaterThan(20);
+      // teks rusak di layar (25 Des 2026: "[object Object]" di /karbon, "RUU EBET/undefined" di /berita); textContent ikut memeriksa panel yang belum dibuka
+      expect((await isi.evaluate((el) => { const k = el.cloneNode(true); k.querySelectorAll("script,style").forEach((x) => x.remove()); return k.textContent; })).match(/.{0,40}(\[object \w+\]|\bundefined\b|\bNaN\b).{0,20}/g) ?? [], "teks rusak").toEqual([]);
       await expect(page.locator("header, #kepala, .jm-kepala").first(), "kepala situs").toBeAttached();
       await page.setViewportSize({ width: 375, height: 800 });
       // reflow setelah resize dinilai lewat poll (bukan tidur tetap); gagal bila lebar dokumen tetap melebihi viewport
@@ -59,3 +61,11 @@ for (const peran of ["anggota", "super"]) {
     });
   }
 }
+
+// Lowongan kosong (data/kerja.json 0 baris): muat() pernah berhenti di tengah, tab tak terbangun dan semua panel tetap hidden.
+test("anggota /kerja tanpa lowongan: panel dan formulir pasang tampil", async ({ page }) => {
+  await masuk(page, "anggota");
+  await page.goto("/kerja", { waitUntil: "load" });
+  await expect(page.locator("#kjP-lowongan")).toBeVisible();
+  await expect(page.locator("#kjPasangW")).toBeVisible();
+});

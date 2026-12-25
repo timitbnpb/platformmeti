@@ -7,13 +7,14 @@
 //   node panen_1001.mjs --selftest          uji parser tanpa jaringan
 // Etika: UA jujur, 1 permintaan serentak, jeda >= 2 dtk, 429 dihormati, 403 = berhenti total.
 // Tidak menyimpan: teks deskripsi, angka est, skor keyakinan, logo, surel/telepon. Path terlarang: /api/ /leads /map /stats.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
 const BASE = 'https://1001startup.id';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const OUT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../data-panen/1001');
 const RAW = path.join(OUT, 'raw');

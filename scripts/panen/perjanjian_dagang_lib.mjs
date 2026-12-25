@@ -23,7 +23,7 @@ export const BARIS = [
   { hs6: '841011', hs8: '84101100', uraian: 'Turbin hidro, daya sampai 1.000 kW', mfn: 10, pref: [{ perjanjian: 'rcep', pct: 2, mitra: ['cn'] }], repr: true },
   { hs6: '760110', hs8: '76011000', uraian: 'Aluminium tidak dipadu', mfn: 0, pref: [{ perjanjian: 'rcep', pct: 0, mitra: ['cn'] }], repr: true },
 ];
-export const PEMBACAAN = { tanggal: '2026-11-08', tingkat_bukti: 'agregator', catatan: 'treayo.com/en/compare (data otoritas bea cukai dan pajak menurut situs; robots mengizinkan); PPN 12%, PPh 22 impor 2,5% (API) atau 7,5% dikenakan terpisah.' };
+export const PEMBACAAN = { tanggal: '2026-11-08', tingkat_bukti: 'agregator', catatan: 'treayo.com/en/compare (data otoritas bea cukai dan pajak menurut situs); PPN 12%, PPh 22 impor 2,5% (API) atau 7,5% dikenakan terpisah.' };
 // Peta nama pasar benchmark_harga -> negara asal (iso2). Pasar tanpa asal jelas dikecualikan.
 const ASAL = [[/tiongkok|china/i, 'cn'], [/india/i, 'in']];
 export function asalDari(pasar) { if (/non-?\s?(tiongkok|china)/i.test(pasar)) return null; for (const [re, n] of ASAL) if (re.test(pasar)) return n; return null; }
@@ -61,7 +61,7 @@ export function bangun({ benchmark, tanggal }) {
       'Hanya preferensi RCEP (dokumen asal RCEP, asal Tiongkok) terbaca per HS; ACFTA, AKFTA, AJCEP, IJEPA, IA-CEPA, IK-CEPA belum terbaca per HS karena jdih.kemenkeu.go.id, insw.go.id tak terjangkau pembaca otomatis dan lampiran PMK berupa PDF besar. Nilai kosong = belum terbaca, bukan 0.',
       'Baris 8504.40, 8507.60, dan 8544 yang terbaca bukan baris EBT yang dimaksud (repr=false); baris inverter statis, baterai BESS/EV, dan kabel daya belum terbaca.',
       'Tarif MFN dari agregator, belum dicocokkan dengan lampiran PMK 26/2022 s.d. PMK 50/2026; verifikasi ke BTKI resmi sebelum dipakai keputusan.',
-      'BMAD/BMTP dan tarif tambahan lain tak termasuk; lihat kebijakan_dagang.json.',
+      'BMAD/BMTP dan tarif tambahan lain tak termasuk.',
     ],
   };
 }

@@ -15,10 +15,11 @@ import { pameran } from "/inti/papan_pameran.js";
 
 await mulaiHalaman();
 const PER = 12, akar = document.getElementById("isi");
-const GRUP = ["teknologi", "wilayah", "proyek", "kebijakan", "pelaku", "data", "kabar", "meti"];
+const GRUP = ["teknologi", "wilayah", "proyek", "kebijakan", "pelaku", "kabar", "data", "meti"];
+const BELAKANG = (g) => (g === "data" || g === "meti" ? 1 : 0); // urutan bawaan: yang dicari pembaca luar lebih dulu
 const BENTUK = ["batang", "kolom", "tumpuk", "garis", "sebar", "panas", "dumbbell", "tabel", "peta"];
 const URUT = ["grup", "judul", "bukti"];
-const BUKTI = { resmi: 0, turunan: 1, hipotesis: 2 };
+const BUKTI = { resmi: 0, turunan: 1, kajian: 2, hipotesis: 3 };
 let K = [], PS = null;
 const tayang = (ids, judul) => pameran(K, ids, judul);
 
@@ -38,7 +39,7 @@ function tersaring() {
   if (u === "bukti") return cocok.toSorted((a, z) => BUKTI[a.bukti] - BUKTI[z.bukti]);
   /* urut per grup: selang-seling supaya halaman pertama memperlihatkan semua grup */
   const ke = new Map(), no = new Map(cocok.map((a) => { const n = ke.get(a.grup) || 0; ke.set(a.grup, n + 1); return [a.id, n]; }));
-  return cocok.toSorted((a, z) => no.get(a.id) - no.get(z.id) || GRUP.indexOf(a.grup) - GRUP.indexOf(z.grup));
+  return cocok.toSorted((a, z) => BELAKANG(a.grup) - BELAKANG(z.grup) || no.get(a.id) - no.get(z.id) || GRUP.indexOf(a.grup) - GRUP.indexOf(z.grup));
 }
 
 /* ---------- daftar ---------- */

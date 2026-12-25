@@ -1,6 +1,8 @@
 // Pendalaman naskah Karbon (8 Nov 2026). Berbeda dari topik lain: karbon.json ditulis tangan (cetakan angka {token} di public/topik_karbon.js),
 // jadi skrip ini MEMBACA karbon.json, menambahkan butir yang belum ada (idempoten, dedup per kunci), lalu menulis kembali.
 // Pakai: node scripts/pipa/topik_karbon_dalam.mjs [--selftest]. Tanpa jaringan. Tidak menambah token {x} baru.
+import { bersih } from './topik_bersih.mjs';
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,7 +15,7 @@ const SUMBER_BARU = {
   icap: S('ICAP, ETS Prices (harga izin sistem perdagangan emisi dunia; data harian)', 'International Carbon Action Partnership', 'https://icapcarbonaction.com/en/ets-prices', TGL, 'resmi'),
   ipcc_ef: S('IPCC Guidelines 2006 vol. 2 bab 2: faktor emisi bawaan bahan bakar', 'IPCC', 'https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol2.html', TGL, 'resmi'),
   regul: S('Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
-  pendanaan: S('Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)', 'METI, ADB, World Bank, GIZ dan lain-lain', 'https://platformmeti.timitbnpb.workers.dev', TGL, 'via-pihak-ketiga'),
+  pendanaan: S('Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)', 'METI, ADB, World Bank, GIZ dan lain-lain', ASAL, TGL, 'via-pihak-ketiga'),
   luar: S('Our World in Data, grafik harga dan cakupan karbon (public/data/topik/luar_karbon.json); World Bank Carbon Pricing Dashboard membalas 403 sehingga tidak dipakai', 'Our World in Data', 'https://ourworldindata.org/grapher/carbon-tax-trading-coverage', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
 };
 
@@ -157,6 +159,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const d = perdalam(JSON.parse(fs.readFileSync(BERKAS, 'utf8')));
   const e = periksa(d);
   if (e.length) { console.error(e.join('\n')); process.exit(1); }
-  if (!process.argv.includes('--selftest')) fs.writeFileSync(BERKAS, JSON.stringify(d, null, 1) + '\n');
+  if (!process.argv.includes('--selftest')) fs.writeFileSync(BERKAS, JSON.stringify(bersih(d), null, 1) + '\n');
   console.log(`karbon: ${Object.keys(d.bab).length} bab, ${Object.keys(d.sumber).length} sumber${process.argv.includes('--selftest') ? ' (selftest, tidak ditulis)' : ''}`);
 }

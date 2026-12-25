@@ -40,9 +40,9 @@ export function susunKajian(indeks, peluang) {
     const b = per.get(p.kode), ctx = { bppNasional: b?.bpp?.nasional_rp_kwh };
     const alasan = urutSkor(p.komponen).map(([id]) => alasanKomponen(id, kom(p, id), ctx)).filter(Boolean).slice(0, 3);
     const lemah = urutSkor(p.komponen).reverse()[0];
-    const risiko = lemah ? { id: lemah[0], k: "ix.kj.risiko", p: { skor: lemah[1].skor } } : null;
+    const terlemah = lemah ? { id: lemah[0], k: "ix.kj.risiko", p: { skor: lemah[1].skor } } : null;
     const tek = sisaPotensi(b)[0] || null;
-    return { kode: p.kode, nama: p.nama, skor: p.skor, peringkat: p.peringkat, alasan, risiko, tek, kosong: p.kosong };
+    return { kode: p.kode, nama: p.nama, skor: p.skor, peringkat: p.peringkat, alasan, terlemah, tek, kosong: p.kosong };
   });
 
   const perTek = TEK.map((tek) => ({
@@ -52,9 +52,8 @@ export function susunKajian(indeks, peluang) {
 
   const investor = ber.map((p) => {
     const peluang = rata(["potensi", "ruptl", "bpp", "wkp"].map((id) => nilai(kom(p, id))).filter((v) => v !== null));
-    const risiko = (1 - p.kelengkapan) * 100 + Object.values(p.komponen).filter((k) => nilai(k) !== null && k.skor < 20).length * 10 + (nilai(kom(p, "rued")) === null ? 10 : 0);
-    return { kode: p.kode, nama: p.nama, peluang: bulat(peluang), risiko: bulat(risiko), rasio: bulat(peluang / (risiko + 10), 2) };
-  }).sort((a, b) => b.rasio - a.rasio).slice(0, 3);
+    return { kode: p.kode, nama: p.nama, peluang: bulat(peluang), tipis: p.kelengkapan < 1, tanpaRued: nilai(kom(p, "rued")) === null };
+  }).sort((a, b) => b.peluang - a.peluang).slice(0, 3);
   const pemda = ber.filter((p) => nilai(kom(p, "rued")) === null).slice(0, 3).map((p) => ({ kode: p.kode, nama: p.nama, skor: p.skor, peringkat: p.peringkat }));
   const pemasok = ber.map((p) => ({ kode: p.kode, nama: p.nama, plts: kom(p, "plts_atap")?.mentah ?? 0, ruptl: kom(p, "ruptl")?.mentah ?? 0 }))
     .map((x) => ({ ...x, total: bulat(x.plts + x.ruptl) })).sort((a, b) => b.total - a.total).slice(0, 3);

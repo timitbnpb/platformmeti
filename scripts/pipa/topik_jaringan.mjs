@@ -2,6 +2,7 @@
 // Naskah topik Jaringan dan transmisi -> public/data/topik/jaringan.json (TOPIK-SKEMA.md). Pakai: node scripts/pipa/topik_jaringan.mjs [--selftest]
 // Angka tabel dihitung dari berkas repo (transisi, asean_energi, regulasi); teks dari sumber publik yang dibaca 8 Nov 2026.
 // Sintesis sendiri berlabel "Analisis METI (Hipotesis)". Tanpa jaringan saat bangun.
+import { bersih } from './topik_bersih.mjs';
 import { fileURLToPath } from 'node:url';
 import { dalam } from './topik_jaringan_dalam.mjs';
 import { T, hp, S, ED, baca, teks, faq, glos, rumus, langkah, tabel, grafik, linimasa, kol, L, kunci, kas, rakit, selftest as st, jalankan, tabelRegulasi, kolRegulasi, validasi as val } from './topik_enam_lib.mjs';
@@ -96,7 +97,7 @@ function susunAsal() {
   ]);
   bab['7'] = grafik(['ruptl'], 'garis', ['Beban puncak seluruh sistem Indonesia', 'Indonesia peak load, all systems'], 'MW', 0, [[['Beban puncak (non-coincident)', 'Peak load (non-coincident)'], true, nasional.map((b) => [String(b.tahun), b.beban_puncak_mw])]],
     ['Tabel 4.48 RUPTL; 2024 sampai Oktober. Penurunan 2020 mencerminkan pandemi (Analisis METI (Hipotesis)).', 'RUPTL table 4.48; 2024 through October. The 2020 dip reflects the pandemic (METI analysis (Hypothesis)).']);
-  bab['8'] = tabel(['ruptl'], 10, [kol('sistem', 'Sistem kelistrikan', 'Power system'), kol('b25', 'Beban puncak neto 2025 (MW)', 'Net peak load 2025 (MW)', { num: true, d: 0 }), kol('b34', 'Beban puncak neto 2034 (MW)', 'Net peak load 2034 (MW)', { num: true, d: 0 }), kol('rm', 'Reserve margin 2025 (persen)', 'Reserve margin 2025 (percent)', { num: true, d: 1 }), kol('e25', 'Bauran EBT 2025 (persen)', 'Renewable mix 2025 (percent)', { num: true, d: 1 }), kol('e34', 'Bauran EBT 2034 (persen)', 'Renewable mix 2034 (percent)', { num: true, d: 1 })],
+  bab['8'] = tabel(['ruptl'], 10, [kol('sistem', 'Sistem kelistrikan', 'Power system'), kol('b25', 'Beban puncak neto 2025 (MW)', 'Net peak load 2025 (MW)', { num: true, d: 0 }), kol('b34', 'Beban puncak neto 2034 (MW)', 'Net peak load 2034 (MW)', { num: true, d: 0 }), kol('rm', 'Reserve margin 2025 (persen)', 'Reserve margin 2025 (percent)', { num: true, d: 1 }), kol('e25', 'Bauran terbarukan 2025 (persen)', 'Renewable mix 2025 (percent)', { num: true, d: 1 }), kol('e34', 'Bauran terbarukan 2034 (persen)', 'Renewable mix 2034 (percent)', { num: true, d: 1 })],
     FASE.map((id) => { const s = sis[id]; return { sistem: T(...NM[id]), b25: s.beban_puncak_neto_mw[0], b34: s.beban_puncak_neto_mw.at(-1), rm: s.reserve_margin_persen[0], e25: s.bauran_ebt_persen[0], e34: s.bauran_ebt_persen.at(-1) }; }),
     ['Sepuluh dari 16 sistem dalam RUPTL 2025-2034 (skenario RE Base); sisanya ada di public/data/transisi.json.', 'Ten of the 16 systems in RUPTL 2025-2034 (RE Base scenario); the rest are in public/data/transisi.json.']);
   bab['9'] = tabel(['esdm47', 'katadata100', 'kontan_prog', 'sl_sp', 'uhv1'], 10, [kol('nama', 'Pelaku', 'Actor'), kol('peran', 'Peran di topik ini', 'Role in this topic'), kol('rujuk', 'Dasar', 'Basis')], [
@@ -307,7 +308,7 @@ function susunAsal() {
     sumber: SUMBER, bab });
 }
 
-export function susun() { return dalam(susunAsal()); }
+export function susun() { return bersih(dalam(susunAsal())); }
 export const validasi = val;
 export const selftest = () => st(susun);
 jalankan(import.meta.url, 'jaringan', susun);

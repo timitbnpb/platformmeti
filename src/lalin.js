@@ -2,7 +2,7 @@ import * as hak from "./hak.js";
 import { sha } from "./util.js";
 
 // lalin.js: klasifikasi lalu lintas orang vs AI vs mesin pencari (murni, tanpa D1; tulis D1 ada di hak.js).
-// Tiru poskokarhutla/src/publik.js. Sumber daftar IP operator: diambil cron harian ke tabel lalin_ip lewat hak.js.
+// Sumber daftar IP operator: diambil cron harian ke tabel lalin_ip lewat hak.js.
 
 // [nama, pola UA, kunci daftar IP operator (null = operator tidak menerbitkan daftar)]
 export const AI_JAWAB = [["ChatGPT", /ChatGPT-User/i, "openai-user"], ["Claude", /Claude-User/i, null], ["Perplexity", /Perplexity-User/i, "perplexity-user"],

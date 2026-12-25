@@ -1,0 +1,798 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "ki_aceh_dir",
+   "isi": {
+    "lat": 5.64562,
+    "lng": 95.45872,
+    "kabupaten_kota": "Kabupaten Aceh Besar",
+    "pengelola": "PT Pembangunan Aceh (PEMA)",
+    "luas_ha": 66.89
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1320796700",
+    "lng": "https://www.openstreetmap.org/way/1320796700",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1320796700",
+    "pengelola": "https://www.industry.co.id/read/97570/tanam-duit-pt-alpine-green-jadi-investor-pertama-di-ki-ladong",
+    "luas_ha": "https://www.industry.co.id/read/97570/tanam-duit-pt-alpine-green-jadi-investor-pertama-di-ki-ladong"
+   }
+  },
+  {
+   "id": "ki_arthaindustrialhill_dir",
+   "isi": {
+    "lat": -6.38972,
+    "lng": 107.23657,
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/762323741",
+    "lng": "https://www.openstreetmap.org/way/762323741",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/762323741"
+   }
+  },
+  {
+   "id": "ki_batamindo_dir",
+   "isi": {
+    "lat": 1.06048,
+    "lng": 104.03032,
+    "kabupaten_kota": "Kota Batam",
+    "pengelola": "PT Batamindo Investment Cakrawala",
+    "luas_ha": 360,
+    "kegiatan": [
+     "Elektronik dan kelistrikan"
+    ]
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/41373817",
+    "lng": "https://www.openstreetmap.org/way/41373817",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "pengelola": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/03_02-1.pdf",
+    "luas_ha": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/03_02-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/03_02-1.pdf"
+   }
+  },
+  {
+   "id": "ki_dumai_dir",
+   "isi": {
+    "lat": 1.63117,
+    "lng": 101.62332,
+    "kabupaten_kota": "Kota Dumai"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1360215370",
+    "lng": "https://www.openstreetmap.org/way/1360215370",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1360215370"
+   }
+  },
+  {
+   "id": "ki_grandbatangcity_dir",
+   "isi": {
+    "lat": -6.93395,
+    "lng": 109.99239,
+    "kabupaten_kota": "Kabupaten Batang",
+    "pengelola": "PT Kawasan Industri Terpadu Batang",
+    "luas_ha": 4300,
+    "kegiatan": [
+     "Industri gas",
+     "Alat kesehatan",
+     "Keramik",
+     "Pipa",
+     "Komponen otomotif",
+     "Komponen elektronik",
+     "Alas kaki"
+    ]
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/13027299",
+    "lng": "https://www.openstreetmap.org/relation/13027299",
+    "kabupaten_kota": "https://www.openstreetmap.org/relation/13027299",
+    "pengelola": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_02-1.pdf",
+    "luas_ha": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_02-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_02-1.pdf"
+   }
+  },
+  {
+   "id": "ki_gresik_dir",
+   "isi": {
+    "lat": -7.14777,
+    "lng": 112.62378,
+    "kabupaten_kota": "Kabupaten Gresik",
+    "pengelola": "PT Kawasan Industri Gresik",
+    "luas_ha": 140
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/640066047",
+    "lng": "https://www.openstreetmap.org/way/640066047",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/640066047",
+    "pengelola": "https://jiipe.com/en/home/blogDetail/id/287",
+    "luas_ha": "https://jiipe.com/en/home/blogDetail/id/287"
+   }
+  },
+  {
+   "id": "ki_griyaidola_dir",
+   "isi": {
+    "lat": -6.23036,
+    "lng": 106.53566,
+    "kabupaten_kota": "Kabupaten Tangerang"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/569494500",
+    "lng": "https://www.openstreetmap.org/way/569494500",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/569494500"
+   }
+  },
+  {
+   "id": "ki_horizon_dir",
+   "isi": {
+    "lat": 1.02034,
+    "lng": 103.95036,
+    "kabupaten_kota": "Kota Batam",
+    "pengelola": "PT Lindungi Alam Batam",
+    "luas_ha": 40
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/825187138",
+    "lng": "https://www.openstreetmap.org/way/825187138",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_jatenglandsayung_dir",
+   "isi": {
+    "lat": -6.91659,
+    "lng": 110.55032,
+    "kabupaten_kota": "Kabupaten Demak",
+    "pengelola": "PT Jawa Tengah Lahan Andalan",
+    "luas_ha": 300
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/762328482",
+    "lng": "https://www.openstreetmap.org/way/762328482",
+    "kabupaten_kota": "https://cjip.jatengprov.go.id/detail-kawasan-industri/jatengland-industrial-park-sayung",
+    "pengelola": "https://cjip.jatengprov.go.id/detail-kawasan-industri/jatengland-industrial-park-sayung",
+    "luas_ha": "https://cjip.jatengprov.go.id/detail-kawasan-industri/jatengland-industrial-park-sayung"
+   }
+  },
+  {
+   "id": "ki_kaltim_dir",
+   "isi": {
+    "lat": 0.18074,
+    "lng": 117.48846,
+    "kabupaten_kota": "Kota Bontang",
+    "pengelola": "PT Kaltim Industrial Estate",
+    "luas_ha": 214.085
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1359301161",
+    "lng": "https://www.openstreetmap.org/way/1359301161",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1359301161",
+    "pengelola": "https://www.kie.co.id/",
+    "luas_ha": "https://www.kie.co.id/"
+   }
+  },
+  {
+   "id": "ki_kendal_dir",
+   "isi": {
+    "lat": -6.92373,
+    "lng": 110.26847,
+    "kabupaten_kota": "Kabupaten Kendal",
+    "pengelola": "PT Kawasan Industri Kendal",
+    "luas_ha": 2200,
+    "kegiatan": [
+     "Makanan dan minuman",
+     "Elektronik",
+     "Furnitur",
+     "Otomotif",
+     "Energi terbarukan",
+     "Mode"
+    ]
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1252879133",
+    "lng": "https://www.openstreetmap.org/way/1252879133",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1252879133",
+    "pengelola": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_03-1.pdf",
+    "luas_ha": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_03-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_03-1.pdf"
+   }
+  },
+  {
+   "id": "ki_maspion_dir",
+   "isi": {
+    "lat": -7.11487,
+    "lng": 112.61628,
+    "kabupaten_kota": "Kabupaten Gresik"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/640066051",
+    "lng": "https://www.openstreetmap.org/way/640066051",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/640066051"
+   }
+  },
+  {
+   "id": "ki_panbil_dir",
+   "isi": {
+    "lat": 1.07731,
+    "lng": 104.0245,
+    "kabupaten_kota": "Kota Batam",
+    "pengelola": "PT Nusatama Properta Panbil",
+    "luas_ha": 103
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/57934489",
+    "lng": "https://www.openstreetmap.org/way/57934489",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_puri2000_dir",
+   "isi": {
+    "lat": 1.11248,
+    "lng": 104.05595,
+    "kabupaten_kota": "Kota Batam",
+    "pengelola": "PT Teluk Pantaian Indah",
+    "luas_ha": 24
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1257114877",
+    "lng": "https://www.openstreetmap.org/way/1257114877",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_rungkut_dir",
+   "isi": {
+    "lat": -7.33117,
+    "lng": 112.75707,
+    "kabupaten_kota": "Kota Surabaya",
+    "pengelola": "PT Surabaya Industrial Estate Rungkut",
+    "luas_ha": 332,
+    "kegiatan": [
+     "Otomotif",
+     "Alat musik",
+     "Pengeras suara",
+     "Peleburan logam",
+     "Pertanian",
+     "Furnitur"
+    ]
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/385538240",
+    "lng": "https://www.openstreetmap.org/way/385538240",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/385538240",
+    "pengelola": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_05-1.pdf",
+    "luas_ha": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_05-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_05-1.pdf"
+   }
+  },
+  {
+   "id": "ki_samara_dir",
+   "isi": {
+    "lat": 1.12409,
+    "lng": 104.14511,
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1471512154",
+    "lng": "https://www.openstreetmap.org/way/1471512154",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1471512154"
+   }
+  },
+  {
+   "id": "ki_sidoarjorangkah_dir",
+   "isi": {
+    "lat": -7.45613,
+    "lng": 112.74699,
+    "kabupaten_kota": "Kabupaten Sidoarjo",
+    "luas_ha": 200
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/702106206",
+    "lng": "https://www.openstreetmap.org/way/702106206",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/702106206",
+    "luas_ha": "https://jiipe.com/en/home/blogDetail/id/287"
+   }
+  },
+  {
+   "id": "ki_tunas_dir",
+   "isi": {
+    "lat": 1.10613,
+    "lng": 104.072,
+    "kabupaten_kota": "Kota Batam",
+    "pengelola": "PT Tritunas Bangun Perkasa",
+    "luas_ha": 64
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/856963075",
+    "lng": "https://www.openstreetmap.org/node/856963075",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_wijayakusuma_dir",
+   "isi": {
+    "lat": -6.96648,
+    "lng": 110.33206,
+    "kabupaten_kota": "Kota Semarang",
+    "pengelola": "PT Kawasan Industri Wijayakusuma",
+    "kegiatan": [
+     "Tekstil dan pakaian",
+     "Pergudangan dan distribusi",
+     "Makanan",
+     "Furnitur",
+     "Komponen otomotif",
+     "Bahan bangunan",
+     "Komponen elektronik",
+     "Besi, baja, dan logam"
+    ],
+    "luas_ha": 315
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/relation/21113603",
+    "lng": "https://www.openstreetmap.org/relation/21113603",
+    "kabupaten_kota": "https://www.openstreetmap.org/relation/21113603",
+    "pengelola": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_06-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_06-1.pdf",
+    "luas_ha": "https://cjip.jatengprov.go.id/detail-kawasan-industri/kawasan-industri-wijayakusuma"
+   }
+  },
+  {
+   "id": "ki_patimban_ptwahana",
+   "isi": {
+    "lat": -6.23333,
+    "lng": 107.88941,
+    "kabupaten_kota": "Kabupaten Subang"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1409297772",
+    "lng": "https://www.openstreetmap.org/way/1409297772",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1409297772"
+   }
+  },
+  {
+   "id": "ki_morowali_dir",
+   "isi": {
+    "lat": -2.83685,
+    "lng": 122.16403,
+    "kabupaten_kota": "Kabupaten Morowali",
+    "luas_ha": 2000
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/299975400",
+    "lng": "https://www.openstreetmap.org/way/299975400",
+    "kabupaten_kota": "https://www.thejakartapost.com/business/2025/06/20/govt-to-sanction-morowali-industrial-park-for-environmental-violations",
+    "luas_ha": "https://www.thejakartapost.com/business/2025/06/20/govt-to-sanction-morowali-industrial-park-for-environmental-violations"
+   }
+  },
+  {
+   "id": "ki_dragon_dir",
+   "isi": {
+    "lat": 1.07228,
+    "lng": 104.12332,
+    "kabupaten_kota": "Kota Batam",
+    "luas_ha": 10
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/node/760553555",
+    "lng": "https://www.openstreetmap.org/node/760553555",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_kabil_dir",
+   "isi": {
+    "lat": 1.10981,
+    "lng": 104.13757,
+    "kabupaten_kota": "Kota Batam",
+    "pengelola": "PT Kabil Indonusa Estate dan PT Kabil Citranusa",
+    "luas_ha": 539
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1471507717",
+    "lng": "https://www.openstreetmap.org/way/1471507717",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_medanstar_dir",
+   "isi": {
+    "lat": 3.53591,
+    "lng": 98.8162,
+    "kabupaten_kota": "Kabupaten Deli Serdang"
+   },
+   "sumber": {
+    "lat": "https://www.openstreetmap.org/way/1090887998",
+    "lng": "https://www.openstreetmap.org/way/1090887998",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/1090887998"
+   }
+  },
+  {
+   "id": "ki_taiwaninternationalpark_dir",
+   "isi": {
+    "pengelola": "PT Sigma United International",
+    "luas_ha": 54,
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_union_dir",
+   "isi": {
+    "pengelola": "PT Karya Teknik Utama Group",
+    "luas_ha": 20.6,
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_wirarajaindonesia_dir",
+   "isi": {
+    "pengelola": "PT Wiraraja Tangguh",
+    "luas_ha": 112,
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "pengelola": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "luas_ha": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "kabupaten_kota": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_isentralamongan_dir",
+   "isi": {
+    "pengelola": "PT Jakamitra Indonesia",
+    "luas_ha": 1200,
+    "kabupaten_kota": "Kabupaten Lamongan",
+    "kegiatan": [
+     "Makanan dan minuman",
+     "Barang kebutuhan harian",
+     "Kimia",
+     "Pergudangan dan logistik",
+     "Teknologi tinggi",
+     "Manufaktur umum"
+    ]
+   },
+   "sumber": {
+    "pengelola": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-1.pdf",
+    "luas_ha": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-1.pdf"
+   }
+  },
+  {
+   "id": "ki_eastjakarta_pteastja",
+   "isi": {
+    "kegiatan": [
+     "Elektronik",
+     "Komponen otomotif dan sepeda motor",
+     "Makanan",
+     "Farmasi"
+    ],
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_01-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_01-1.pdf"
+   }
+  },
+  {
+   "id": "ki_greenlandinternationalin_ptpurade",
+   "isi": {
+    "kegiatan": [
+     "Otomotif",
+     "Logistik dan pergudangan",
+     "Pusat data",
+     "Makanan dan minuman"
+    ],
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-1.pdf"
+   }
+  },
+  {
+   "id": "ki_karawanginternationalind_ptmaligi",
+   "isi": {
+    "kegiatan": [
+     "Otomotif",
+     "Konstruksi",
+     "Listrik dan semikonduktor",
+     "Makanan dan barang kebutuhan harian",
+     "Kimia"
+    ],
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_03-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_03-1.pdf"
+   }
+  },
+  {
+   "id": "ki_mm2100_ptbekasi",
+   "isi": {
+    "kegiatan": [
+     "Otomotif",
+     "Makanan dan minuman",
+     "Logam dan baja",
+     "Logistik"
+    ],
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf"
+   }
+  },
+  {
+   "id": "ki_mm2100_ptmegalo",
+   "isi": {
+    "kegiatan": [
+     "Otomotif",
+     "Makanan dan minuman",
+     "Logam dan baja",
+     "Logistik"
+    ],
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf"
+   }
+  },
+  {
+   "id": "ki_pulogadung_ptjakart",
+   "isi": {
+    "kegiatan": [
+     "Otomotif",
+     "Elektronik",
+     "Peralatan laboratorium",
+     "Kosmetik",
+     "Makanan",
+     "Farmasi",
+     "Pemurnian minyak sawit"
+    ],
+    "kabupaten_kota": "Kota Jakarta Timur"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_07-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_07-1.pdf"
+   }
+  },
+  {
+   "id": "ki_millenium_ptbumici",
+   "isi": {
+    "kegiatan": [
+     "Elektronik",
+     "Logam dan baja",
+     "Segel karet",
+     "Gas industri",
+     "Pengecoran aluminium"
+    ],
+    "kabupaten_kota": "Kabupaten Tangerang"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_08-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_08-1.pdf"
+   }
+  },
+  {
+   "id": "ki_moderncikande_ptmodern",
+   "isi": {
+    "kegiatan": [
+     "Makanan",
+     "Kimia",
+     "Baja",
+     "Plastik",
+     "Otomotif"
+    ],
+    "kabupaten_kota": "Kabupaten Serang"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_09-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_09-1.pdf"
+   }
+  },
+  {
+   "id": "ki_bukitindah_ptindota",
+   "isi": {
+    "kegiatan": [
+     "Komponen otomotif dan sepeda motor",
+     "Makanan"
+    ]
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_10-1.pdf"
+   }
+  },
+  {
+   "id": "ki_javaintegratedindustrial_ptberkah",
+   "isi": {
+    "kegiatan": [
+     "Makanan dan minuman",
+     "Peleburan dan pemurnian logam",
+     "Atap logam ringan",
+     "Petrokimia",
+     "Kaca",
+     "Pengolahan emas",
+     "Beton pracetak"
+    ],
+    "kabupaten_kota": "Kabupaten Gresik"
+   },
+   "sumber": {
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_07-1.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_07-1.pdf"
+   }
+  },
+  {
+   "id": "kek_arun-lhokseumawe",
+   "isi": {
+    "luas_ha": 2622.48,
+    "kabupaten_kota": "Kota Lhokseumawe dan Kabupaten Aceh Utara"
+   },
+   "sumber": {
+    "luas_ha": "https://setkab.go.id/en/govt-stipulates-arun-lhokseumawe-sez/",
+    "kabupaten_kota": "https://setkab.go.id/en/govt-stipulates-arun-lhokseumawe-sez/"
+   }
+  },
+  {
+   "id": "ki_bantaeng_dir",
+   "isi": {
+    "luas_ha": 3000,
+    "kabupaten_kota": "Kabupaten Bantaeng",
+    "kegiatan": [
+     "Industri feronikel"
+    ]
+   },
+   "sumber": {
+    "luas_ha": "https://kppip.go.id/en/national-strategic-projects/s-priority-industry-zone-development-special-economic-zone/bantaeng-industrial-zone-south-sulawesi/",
+    "kabupaten_kota": "https://kppip.go.id/en/national-strategic-projects/s-priority-industry-zone-development-special-economic-zone/bantaeng-industrial-zone-south-sulawesi/",
+    "kegiatan": "https://kppip.go.id/en/national-strategic-projects/s-priority-industry-zone-development-special-economic-zone/bantaeng-industrial-zone-south-sulawesi/"
+   }
+  },
+  {
+   "id": "ki_buli_dir",
+   "isi": {
+    "luas_ha": 300,
+    "kabupaten_kota": "Kabupaten Halmahera Timur",
+    "kegiatan": [
+     "Industri feronikel",
+     "Baja nirkarat dan produk hulunya"
+    ]
+   },
+   "sumber": {
+    "luas_ha": "https://kppip.go.id/en/?p=9055",
+    "kabupaten_kota": "https://kppip.go.id/en/?p=9055",
+    "kegiatan": "https://kppip.go.id/en/?p=9055"
+   }
+  },
+  {
+   "id": "ki_jorongborneointegratedci_dir",
+   "isi": {
+    "pengelola": "PT Jorong Port Development",
+    "luas_ha": 968,
+    "kabupaten_kota": "Kabupaten Tanah Laut"
+   },
+   "sumber": {
+    "pengelola": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia",
+    "luas_ha": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia",
+    "kabupaten_kota": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia"
+   }
+  },
+  {
+   "id": "ki_sadai_dir",
+   "isi": {
+    "pengelola": "PT Ration Bangka Abadi",
+    "luas_ha": 3086,
+    "kabupaten_kota": "Kabupaten Bangka Selatan"
+   },
+   "sumber": {
+    "pengelola": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land",
+    "luas_ha": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land",
+    "kabupaten_kota": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land"
+   }
+  },
+  {
+   "id": "ki_industripergudangansafen_dir",
+   "isi": {
+    "luas_ha": 307,
+    "kabupaten_kota": "Kabupaten Sidoarjo",
+    "kegiatan": [
+     "Pergudangan",
+     "Industri"
+    ],
+    "pengelola": "PT Makmur Berkah Amanda Tbk",
+    "lat": -7.46309,
+    "lng": 112.74391
+   },
+   "sumber": {
+    "luas_ha": "https://jiipe.com/en/home/blogDetail/id/287",
+    "kabupaten_kota": "https://www.openstreetmap.org/way/702106205",
+    "kegiatan": "https://jiipe.com/en/home/blogDetail/id/287",
+    "pengelola": "https://beritajatim.com/?p=1385470",
+    "lat": "https://www.openstreetmap.org/way/702106205",
+    "lng": "https://www.openstreetmap.org/way/702106205"
+   }
+  },
+  {
+   "id": "ki_ngoroindustrialpersada_dir",
+   "isi": {
+    "pengelola": "PT Intiland Development Tbk",
+    "luas_ha": 500,
+    "kabupaten_kota": "Kabupaten Mojokerto"
+   },
+   "sumber": {
+    "pengelola": "https://industri.kontan.co.id/news/intiland-perluas-ngoro-industrial-park-di-2018",
+    "luas_ha": "https://industri.kontan.co.id/news/intiland-perluas-ngoro-industrial-park-di-2018",
+    "kabupaten_kota": "https://industri.kontan.co.id/news/intiland-perluas-ngoro-industrial-park-di-2018"
+   }
+  },
+  {
+   "id": "ki_stardustestateinvestment_dir",
+   "isi": {
+    "pengelola": "PT Stardust Estate Investment",
+    "kabupaten_kota": "Kabupaten Morowali Utara"
+   },
+   "sumber": {
+    "pengelola": "https://industri.kontan.co.id/news/cngr-indonesia-bidik-umkm-lokal-masuk-rantai-pasok-kawasan-industri-morowali",
+    "kabupaten_kota": "https://industri.kontan.co.id/news/cngr-indonesia-bidik-umkm-lokal-masuk-rantai-pasok-kawasan-industri-morowali"
+   }
+  },
+  {
+   "id": "ki_wirarajagreenrenewableen_dir",
+   "isi": {
+    "pengelola": "PT Galang Bumi Industri",
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "pengelola": "https://www.thejakartapost.com/front-row/2024/08/30/airlangga-bp-batam-head-launch-galang-islands-wiraraja-green-megaproject",
+    "kabupaten_kota": "https://www.thejakartapost.com/front-row/2024/08/30/airlangga-bp-batam-head-launch-galang-islands-wiraraja-green-megaproject"
+   }
+  },
+  {
+   "id": "ki_kualatanjung_dir",
+   "isi": {
+    "pengelola": "PT Prima Pengembangan Kawasan",
+    "kabupaten_kota": "Kabupaten Batu Bara"
+   },
+   "sumber": {
+    "pengelola": "https://pelindo.co.id/media/download/559/pelindo-mulai-membangun-kawasan-industri-terintegrasi-pelabuhan-di-kuala-tanjung",
+    "kabupaten_kota": "https://pelindo.co.id/media/download/559/pelindo-mulai-membangun-kawasan-industri-terintegrasi-pelabuhan-di-kuala-tanjung"
+   }
+  },
+  {
+   "id": "ki_muarawahau_dir",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Kutai Timur",
+    "kegiatan": [
+     "Pengolahan batu bara"
+    ]
+   },
+   "sumber": {
+    "kabupaten_kota": "https://www.openstreetmap.org/node/1308629186",
+    "kegiatan": "https://finance.detik.com/industri/d-3075858/menperin-kereta-akan-percepat-kawasan-industri-kalimantan"
+   }
+  }
+ ]
+}

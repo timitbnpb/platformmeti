@@ -1,0 +1,2819 @@
+{
+ "laporan": [
+  {
+   "id": "ren21-asosiasi-gsr25go",
+   "judul": "Renewables 2025 Global Status Report: Global Overview",
+   "penerbit": "REN21",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-06",
+   "url_pdf": "https://pure.iiasa.ac.at/id/eprint/20705/1/25-1395_GO_2025_Full_Report_12opt.pdf",
+   "url_hal": "https://pure.iiasa.ac.at/id/eprint/20705/",
+   "bahasa": "en",
+   "halaman": 84,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "surya",
+    "bayu",
+    "pembiayaan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Ikhtisar tahunan REN21 tentang energi terbarukan dunia dengan data 2024: tambahan kapasitas pembangkit mencapai rekor, sementara laju investasi melambat. Laporan ini juga mencatat Indonesia menurunkan target bauran energi terbarukan 2025.",
+    "en": "REN21 annual overview of global renewables using 2024 data: power capacity additions hit a record while investment growth slowed. It also notes that Indonesia lowered its 2025 renewable energy target.",
+    "zh": "REN21基于2024年数据的全球可再生能源年度综述：新增发电装机创纪录，但投资增速放缓。报告同时指出印尼下调了2025年可再生能源目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "741",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit energi terbarukan dunia, 2024",
+      "en": "Global renewable power capacity added, 2024",
+      "zh": "2024年全球可再生能源发电新增装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "602",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas surya PV dunia, 2024",
+      "en": "Global solar PV capacity added, 2024",
+      "zh": "2024年全球光伏新增装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "728",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi energi terbarukan dunia, 2024",
+      "en": "Global renewable energy investment, 2024",
+      "zh": "2024年全球可再生能源投资"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "13,5",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi energi final dunia, 2023",
+      "en": "Renewable share of global total final energy consumption, 2023",
+      "zh": "2023年可再生能源占全球终端能源消费比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "390",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Belanja jaringan listrik dunia, 2024",
+      "en": "Global power grid spending, 2024",
+      "zh": "2024年全球电网支出"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 34
+    },
+    {
+     "nilai": "54",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi penyimpanan energi dunia, 2024",
+      "en": "Global energy storage investment, 2024",
+      "zh": "2024年全球储能投资"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 34
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya PV menyumbang 81 persen tambahan kapasitas energi terbarukan 2024, sedangkan hidro hanya 2 persen.",
+      "en": "Solar PV made up 81% of 2024 renewable capacity additions, hydropower only 2%.",
+      "zh": "光伏占2024年可再生能源新增装机的81%，水电仅占2%。"
+     },
+     "hlm": 37
+    },
+    {
+     "teks": {
+      "id": "Indonesia menurunkan target energi terbarukan 2025 dari 23 persen menjadi 17 sampai 19 persen.",
+      "en": "Indonesia cut its 2025 renewable energy target from 23% to a range of 17% to 19%.",
+      "zh": "印尼将2025年可再生能源目标从23%下调至17%至19%。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "China menyumbang sekitar 60 persen tambahan kapasitas energi terbarukan dunia pada 2024, sehingga banyak kawasan lain masih tertinggal.",
+      "en": "China delivered about 60% of new renewable capacity in 2024, leaving many regions far behind.",
+      "zh": "2024年中国贡献了全球约60%的可再生能源新增装机，许多地区仍明显落后。"
+     },
+     "hlm": 37
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gsr24go",
+   "judul": "Renewables 2024 Global Status Report: Global Overview",
+   "penerbit": "REN21",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2024-06",
+   "url_pdf": "https://pure.iiasa.ac.at/id/eprint/19784/1/GSR2024_GlobalOverview_Full_Report_with_endnotes_web.pdf",
+   "url_hal": "https://pure.iiasa.ac.at/id/eprint/19784/",
+   "bahasa": "en",
+   "halaman": 51,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "surya",
+    "jaringan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Ikhtisar REN21 tentang perkembangan energi terbarukan dunia sepanjang 2023. Sorotannya antara lain rekor tambahan kapasitas dan antrean proyek yang belum tersambung ke jaringan.",
+    "en": "REN21 overview of global renewable energy developments in 2023, highlighting record capacity additions and the backlog of projects waiting for grid connection.",
+    "zh": "REN21对2023年全球可再生能源发展的综述，重点包括创纪录的新增装机和大量等待并网的项目。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "473",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit energi terbarukan dunia, 2023",
+      "en": "Global renewable power capacity added, 2023",
+      "zh": "2023年全球可再生能源发电新增装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "3000",
+     "satuan": "GW",
+     "label": {
+      "id": "Proyek energi terbarukan dunia yang menunggu sambungan jaringan, 2023",
+      "en": "Renewable projects awaiting grid connection worldwide, 2023",
+      "zh": "2023年全球等待并网的可再生能源项目"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "300",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi jaringan listrik dunia, 2023",
+      "en": "Global grid investment, 2023",
+      "zh": "2023年全球电网投资"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 19
+    },
+    {
+     "nilai": "745",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk dunia tanpa akses listrik, 2023 (perkiraan)",
+      "en": "People without electricity access worldwide, 2023 (estimate)",
+      "zh": "2023年全球无电人口（估计）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 18
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dari sekitar 3.000 GW proyek yang antre sambungan jaringan, separuhnya sudah tahap lanjut, tetapi hanya sekitar 500 GW yang berpeluang besar tersambung dalam lima tahun.",
+      "en": "Of roughly 3,000 GW of projects queuing for grid connection, half are at advanced stages, yet only about 500 GW have a high chance of connecting within five years.",
+      "zh": "约3000吉瓦项目排队等待并网，其中一半处于后期阶段，但仅约500吉瓦很可能在五年内并网。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Pendanaan jaringan hampir tidak tumbuh, hanya sekitar 3 persen per tahun sejak 2020, sementara investasi energi terbarukan naik pesat.",
+      "en": "Grid funding has stagnated at about 3% annual growth since 2020 while renewable investment surged.",
+      "zh": "自2020年以来电网投资年均仅增约3%，而可再生能源投资快速增长。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Surya PV mengisi sekitar tiga perempat tambahan kapasitas energi terbarukan 2023.",
+      "en": "Solar PV accounted for about three quarters of 2023 renewable capacity additions.",
+      "zh": "光伏约占2023年可再生能源新增装机的四分之三。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gsr24x19843",
+   "judul": "Renewables 2024 Global Status Report: Renewables in Energy Supply",
+   "penerbit": "REN21",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2024-06",
+   "url_pdf": "https://pure.iiasa.ac.at/id/eprint/19843/1/GSR2024_Supply.pdf",
+   "url_hal": "https://pure.iiasa.ac.at/id/eprint/19843/",
+   "bahasa": "en",
+   "halaman": 138,
+   "wilayah": "dunia",
+   "topik": [
+    "bioenergi",
+    "panas-bumi",
+    "surya",
+    "bayu",
+    "hidro",
+    "pembiayaan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Modul REN21 yang mengulas pasokan energi terbarukan 2023 per teknologi, dari bioenergi sampai angin. Indonesia muncul antara lain pada bahasan mandat biodiesel dan panas bumi.",
+    "en": "REN21 module reviewing 2023 renewable energy supply by technology, from bioenergy to wind. Indonesia features in the biodiesel mandate and geothermal sections.",
+    "zh": "REN21该分册按技术回顾2023年可再生能源供应，涵盖生物能到风电；印尼主要出现在生物柴油掺混与地热部分。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "622,5",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi baru energi terbarukan dunia (tanpa hidro besar), 2023",
+      "en": "Global new investment in renewable power and fuels (excluding large hydro), 2023",
+      "zh": "2023年全球可再生能源新增投资（不含大型水电）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 28
+    },
+    {
+     "nilai": "392,7",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi surya PV dunia, 2023",
+      "en": "Global solar PV investment, 2023",
+      "zh": "2023年全球光伏投资"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 28
+    },
+    {
+     "nilai": "57",
+     "satuan": "MW",
+     "label": {
+      "id": "Tambahan kapasitas panas bumi Indonesia, 2023",
+      "en": "Indonesia geothermal capacity added, 2023",
+      "zh": "2023年印尼地热新增装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 45
+    },
+    {
+     "nilai": "310,2",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi jaringan listrik dunia, 2023",
+      "en": "Global grid investment, 2023",
+      "zh": "2023年全球电网投资"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 20
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia menaikkan mandat campuran biodiesel dari B30 ke B35 pada 2023 dan berencana ke B40.",
+      "en": "Indonesia raised its biodiesel blend mandate from B30 to B35 in 2023 and planned B40.",
+      "zh": "印尼2023年将生物柴油掺混指令从B30提高到B35，并计划推进B40。"
+     },
+     "hlm": 36
+    },
+    {
+     "teks": {
+      "id": "Kapasitas panas bumi Indonesia tumbuh 24 persen dalam 2018 sampai 2023, dari 1,9 GW menjadi lebih dari 2,4 GW.",
+      "en": "Indonesia geothermal capacity grew 24% over 2018-2023, from 1.9 GW to more than 2.4 GW.",
+      "zh": "2018至2023年印尼地热装机增长24%，从1.9吉瓦增至2.4吉瓦以上。"
+     },
+     "hlm": 45
+    },
+    {
+     "teks": {
+      "id": "Antrean sambungan jaringan dunia diperkirakan 3 TW pada 2023, sehingga jaringan menjadi hambatan utama porsi energi terbarukan tinggi.",
+      "en": "Global connection queues were about 3 TW in 2023, making grids a major bottleneck for high renewable shares.",
+      "zh": "2023年全球并网排队约3太瓦，电网成为高比例可再生能源的主要瓶颈。"
+     },
+     "hlm": 20
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gsr24x20104",
+   "judul": "Renewables 2024 Global Status Report: Renewables in Energy Systems and Infrastructure",
+   "penerbit": "REN21",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2024",
+   "url_pdf": "https://pure.iiasa.ac.at/id/eprint/20104/1/gsr2024_SYSTEMS_module.pdf",
+   "url_hal": "https://pure.iiasa.ac.at/id/eprint/20104/",
+   "bahasa": "en",
+   "halaman": 43,
+   "wilayah": "dunia",
+   "topik": [
+    "jaringan",
+    "penyimpanan",
+    "data-statistik",
+    "hidrogen"
+   ],
+   "ringkas": {
+    "id": "Modul REN21 tentang jaringan listrik, penyimpanan, dan penggandengan sektor pada 2023. Fokusnya adalah infrastruktur yang belum secepat pertumbuhan pembangkit energi terbarukan.",
+    "en": "REN21 module on grids, storage and sector coupling in 2023, focused on infrastructure lagging behind renewable generation growth.",
+    "zh": "REN21关于2023年电网、储能与部门耦合的分册，关注基础设施滞后于可再生能源发电增长的问题。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "310,2",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi infrastruktur jaringan listrik dunia, 2023",
+      "en": "Global power grid infrastructure investment, 2023",
+      "zh": "2023年全球电网基础设施投资"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "120",
+     "satuan": "persen",
+     "label": {
+      "id": "Pertumbuhan penyimpanan baterai skala utilitas dunia, 2023",
+      "en": "Growth in utility-scale battery storage worldwide, 2023",
+      "zh": "2023年全球公用事业级电池储能增幅"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "6,48",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas pumped storage dunia, 2023",
+      "en": "Global pumped storage capacity added, 2023",
+      "zh": "2023年全球抽水蓄能新增装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "179",
+     "satuan": "GW",
+     "label": {
+      "id": "Total kapasitas pumped storage dunia, akhir 2023",
+      "en": "Total global pumped storage capacity, end-2023",
+      "zh": "2023年底全球抽水蓄能总装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sekitar 1.500 GW proyek energi terbarukan tahap lanjut menunggu sambungan jaringan pada 2023.",
+      "en": "About 1,500 GW of late-stage renewable projects were awaiting grid connection in 2023.",
+      "zh": "2023年约有1500吉瓦处于后期阶段的可再生能源项目等待并网。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Jaringan listrik kesulitan mengimbangi laju pemasangan energi terbarukan dan permintaan sambungan baru.",
+      "en": "Power networks struggled to keep pace with surging renewable deployment and connection requests.",
+      "zh": "电网难以跟上可再生能源的快速部署和不断增加的并网申请。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Pumped storage masih menjadi solusi paling umum untuk penyimpanan skala utilitas yang besar.",
+      "en": "Pumped storage is still the most common solution for large utility-scale storage.",
+      "zh": "抽水蓄能仍是大型公用事业级储能最常见的方案。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gsr24esvc",
+   "judul": "Renewables 2024 Global Status Report: Economic and Social Value Creation",
+   "penerbit": "REN21",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2024",
+   "url_pdf": "https://pure.iiasa.ac.at/20103/1/gsr2024_ESVC_Report.pdf",
+   "url_hal": "https://pure.iiasa.ac.at/20103/",
+   "bahasa": "en",
+   "halaman": 55,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi-berkeadilan",
+    "akses-listrik",
+    "pembiayaan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Modul REN21 tentang manfaat ekonomi dan sosial energi terbarukan: lapangan kerja, akses listrik, keterjangkauan, kepemilikan lokal, dan ketahanan iklim.",
+    "en": "REN21 module on the economic and social value of renewables: jobs, electricity access, affordability, local ownership and climate resilience.",
+    "zh": "REN21关于可再生能源经济与社会价值的分册：就业、用电普及、可负担性、地方所有权与气候韧性。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "16,2",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Pekerjaan langsung dan tidak langsung di energi terbarukan dunia, 2023",
+      "en": "Direct and indirect renewable energy jobs worldwide, 2023",
+      "zh": "2023年全球可再生能源直接和间接就业"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "7,1",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Pekerjaan di sektor surya PV dunia, 2023",
+      "en": "Jobs in solar PV worldwide, 2023",
+      "zh": "2023年全球光伏就业"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "685",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk dunia tanpa akses listrik, 2022",
+      "en": "People without electricity access worldwide, 2022",
+      "zh": "2022年全球无电人口"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "48",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk tersambung ke mini-grid di dunia, 2022",
+      "en": "People connected to mini-grids worldwide, 2022",
+      "zh": "2022年全球接入微电网人口"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 17
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pertumbuhan energi terbarukan dan teknologi pendukungnya menyumbang 7 persen pertumbuhan PDB dunia pada 2023.",
+      "en": "Renewables and enabling technologies accounted for 7% of global GDP growth in 2023.",
+      "zh": "2023年可再生能源及配套技术贡献了全球GDP增长的7%。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Dari 60 bank komersial terbesar pendana bahan bakar fosil, tidak satu pun punya target kapasitas energi terbarukan yang jelas hingga pertengahan 2024.",
+      "en": "None of the 60 banks largely responsible for fossil financing had clear renewable capacity targets as of mid-2024.",
+      "zh": "截至2024年中，为化石燃料融资的60家主要商业银行均无明确的可再生能源装机目标。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Kelompok pemilik terbesar proyek energi terbarukan adalah perorangan, dengan sekitar 30 persen kapasitas terpasang.",
+      "en": "Private individuals are the largest ownership group of renewable projects, with about 30 percent of installed capacity.",
+      "zh": "个人是可再生能源项目最大的所有者群体，约占装机容量的30%。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-iha26",
+   "judul": "2026 World Hydropower Outlook",
+   "penerbit": "International Hydropower Association",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2026",
+   "url_pdf": "https://indd.adobe.com/view/publication/21b06c58-a5c8-48de-b710-99dd5650b33e/pd6w/publication-web-resources/pdf/IHA2026_WHO_report_02.pdf",
+   "url_hal": "https://www.hydropower.org/publications/2026-world-hydropower-outlook",
+   "bahasa": "en",
+   "halaman": 90,
+   "wilayah": "dunia",
+   "topik": [
+    "hidro",
+    "penyimpanan",
+    "jaringan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan IHA tentang kapasitas, pembangkitan, dan proyek tenaga air serta pumped storage dunia hingga 2025. Indonesia termasuk negara dengan tambahan kapasitas terbesar pada 2025.",
+    "en": "IHA annual outlook on global hydropower and pumped storage capacity, generation and pipeline to 2025. Indonesia is among the top countries for capacity added in 2025.",
+    "zh": "IHA年度水电展望，涵盖截至2025年全球水电与抽水蓄能装机、发电量及项目储备；印尼位列2025年新增装机前列。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1.469",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang tenaga air dunia, akhir 2025",
+      "en": "Global installed hydropower capacity, end-2025",
+      "zh": "2025年底全球水电装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "1.129",
+     "satuan": "MW",
+     "label": {
+      "id": "Tambahan kapasitas tenaga air Indonesia, 2025",
+      "en": "Indonesia hydropower capacity added, 2025",
+      "zh": "2025年印尼水电新增装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "7.699",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang tenaga air Indonesia, akhir 2025",
+      "en": "Indonesia installed hydropower capacity, end-2025",
+      "zh": "2025年底印尼水电装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 87
+    },
+    {
+     "nilai": "27",
+     "satuan": "TWh",
+     "label": {
+      "id": "Pembangkitan listrik tenaga air Indonesia, 2025",
+      "en": "Indonesia hydropower generation, 2025",
+      "zh": "2025年印尼水电发电量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 87
+    },
+    {
+     "nilai": "4.495",
+     "satuan": "TWh",
+     "label": {
+      "id": "Pembangkitan listrik tenaga air dunia, 2025",
+      "en": "Global hydropower generation, 2025",
+      "zh": "2025年全球水电发电量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "621",
+     "satuan": "GW",
+     "label": {
+      "id": "Proyek pumped storage dalam pipeline dunia, 2025",
+      "en": "Global pumped storage pipeline, 2025",
+      "zh": "2025年全球抽水蓄能项目储备"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "RUPTL PLN 2025 sampai 2034 merencanakan tambahan 11,7 GW hidro konvensional dan 4,3 GW pumped storage hingga 2034.",
+      "en": "PLN 2025-2034 RUPTL plans 11.7 GW of conventional hydropower and 4.3 GW of pumped storage to be added by 2034.",
+      "zh": "PLN《2025至2034年电力供应业务计划》拟到2034年新增11.7吉瓦常规水电和4.3吉瓦抽水蓄能。"
+     },
+     "hlm": 83
+    },
+    {
+     "teks": {
+      "id": "Proyek PLTA Asahan-3 menjadi proyek pertama di Indonesia yang tersertifikasi Hydropower Sustainability Standard pada 2026.",
+      "en": "Asahan-3 became Indonesia first project certified under the Hydropower Sustainability Standard in 2026.",
+      "zh": "阿萨汉3号水电站于2026年成为印尼首个获得水电可持续性标准认证的项目。"
+     },
+     "hlm": 35
+    },
+    {
+     "teks": {
+      "id": "Tambahan pumped storage dunia hampir 12 GW pada 2025 merupakan yang tertinggi yang pernah tercatat.",
+      "en": "Nearly 12 GW of pumped storage added in 2025 was the highest annual deployment on record.",
+      "zh": "2025年抽水蓄能新增近12吉瓦，创历史最高年度纪录。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-wbagbs25",
+   "judul": "Global Bioenergy Statistics Report 2025",
+   "penerbit": "World Bioenergy Association",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-11",
+   "url_pdf": "https://www.worldbioenergy.org/uploads/251118%20GBSR.pdf",
+   "url_hal": "https://www.worldbioenergy.org/global-bioenergy-statistics/",
+   "bahasa": "en",
+   "halaman": 45,
+   "wilayah": "dunia",
+   "topik": [
+    "bioenergi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Statistik bioenergi dunia edisi ke-12: pasokan, listrik, panas, bahan bakar nabati, lapangan kerja, dan investasi. Indonesia dibahas sebagai produsen biodiesel terbesar.",
+    "en": "The 12th edition of WBA global bioenergy statistics covering supply, power, heat, biofuels, jobs and investment. Indonesia is discussed as the largest biodiesel producer.",
+    "zh": "WBA第12版全球生物能源统计，涵盖供应、电力、热力、生物燃料、就业与投资；印尼作为最大生物柴油生产国被重点提及。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "56",
+     "satuan": "EJ",
+     "label": {
+      "id": "Pasokan bioenergi dunia, 2023",
+      "en": "Global bioenergy supply, 2023",
+      "zh": "2023年全球生物能源供应"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "711",
+     "satuan": "TWh",
+     "label": {
+      "id": "Listrik dari bioenergi dunia, 2024",
+      "en": "Global bioenergy power generation, 2024",
+      "zh": "2024年全球生物质发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "151",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang bioenergi dunia, 2024",
+      "en": "Global bioenergy installed capacity, 2024",
+      "zh": "2024年全球生物能源装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "3,9",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Pekerjaan di sektor bioenergi dunia, 2023",
+      "en": "Bioenergy jobs worldwide, 2023",
+      "zh": "2023年全球生物能源就业"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "16",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi bioenergi dunia, 2025 (proyeksi)",
+      "en": "Global bioenergy investment, 2025 (projection)",
+      "zh": "2025年全球生物能源投资（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 37
+    },
+    {
+     "nilai": "50",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Produksi biodiesel FAME dunia, 2024",
+      "en": "Global FAME biodiesel production, 2024",
+      "zh": "2024年全球FAME生物柴油产量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 32
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia adalah produsen biodiesel terbesar dunia dan menyiapkan B40 pada 2025 serta B50 antara 2028 dan 2035.",
+      "en": "Indonesia is the largest biodiesel producer and planned B40 for 2025 and B50 between 2028 and 2035.",
+      "zh": "印尼是全球最大生物柴油生产国，计划2025年实施B40，2028至2035年间实施B50。"
+     },
+     "hlm": 32
+    },
+    {
+     "teks": {
+      "id": "Indonesia merencanakan bensin E5 pada 2025 untuk pasar nonsubsidi dan E10 antara 2029 dan 2035.",
+      "en": "Indonesia plans E5 gasoline in 2025 for the unsubsidised market and E10 between 2029 and 2035.",
+      "zh": "印尼计划2025年在非补贴汽油市场推出E5，2029至2035年间推行E10。"
+     },
+     "hlm": 30
+    },
+    {
+     "teks": {
+      "id": "Biomassa padat, sebagian besar kayu bakar dan arang tradisional, menyusun 83 persen pasokan biomassa dunia.",
+      "en": "Solid biomass, mostly traditional wood fuel and charcoal, makes up 83% of global biomass supply.",
+      "zh": "固体生物质（多为传统薪柴和木炭）占全球生物质供应的83%。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-wbagbs24",
+   "judul": "Global Bioenergy Statistics Report 2024",
+   "penerbit": "World Bioenergy Association",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2024-10",
+   "url_pdf": "https://www.worldbioenergy.org/uploads/241023_GBS_Report.pdf",
+   "url_hal": "https://www.worldbioenergy.org/global-bioenergy-statistics/",
+   "bahasa": "en",
+   "halaman": 51,
+   "wilayah": "dunia",
+   "topik": [
+    "bioenergi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Statistik bioenergi dunia edisi ke-11 dengan data terutama 2022 dan 2023. Memuat seri produksi biodiesel lima produsen terbesar, termasuk Indonesia.",
+    "en": "The 11th edition of WBA global bioenergy statistics, mainly with 2022 and 2023 data. It includes a production series for the top five biodiesel producers, including Indonesia.",
+    "zh": "WBA第11版全球生物能源统计，以2022和2023年数据为主，包含含印尼在内的五大生物柴油生产国产量序列。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "14",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Produksi biodiesel Indonesia, 2023",
+      "en": "Indonesia biodiesel production, 2023",
+      "zh": "2023年印尼生物柴油产量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 35
+    },
+    {
+     "nilai": "4",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Produksi biodiesel Indonesia, 2014",
+      "en": "Indonesia biodiesel production, 2014",
+      "zh": "2014年印尼生物柴油产量"
+     },
+     "tahun": 2014,
+     "jenis": "data",
+     "hlm": 35
+    },
+    {
+     "nilai": "697",
+     "satuan": "TWh",
+     "label": {
+      "id": "Listrik dari bioenergi dunia, 2023",
+      "en": "Global bioenergy power generation, 2023",
+      "zh": "2023年全球生物质发电量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "3,94",
+     "satuan": "EJ",
+     "label": {
+      "id": "Bahan bakar nabati di sektor transportasi dunia, 2022",
+      "en": "Biofuels used in transport worldwide, 2022",
+      "zh": "2022年全球交通领域生物燃料用量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia memimpin produksi biodiesel FAME dunia pada 2023 dengan hampir 14 miliar liter berbahan utama minyak sawit.",
+      "en": "Indonesia led world FAME biodiesel output in 2023 with nearly 14 billion litres, mainly from palm oil.",
+      "zh": "2023年印尼以近140亿升、以棕榈油为主要原料的产量位居全球FAME生物柴油首位。"
+     },
+     "hlm": 35
+    },
+    {
+     "teks": {
+      "id": "Mandat B35 dan B40 di Indonesia diperkirakan mendorong permintaan minyak sawit, bahan baku utama biodiesel.",
+      "en": "Indonesia B35 and B40 mandates are expected to raise demand for palm oil, the main biodiesel feedstock.",
+      "zh": "印尼的B35和B40指令预计将推高作为主要原料的棕榈油需求。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Vietnam menaikkan produksi pelet kayu 33 persen, memperkuat posisinya di Asia.",
+      "en": "Vietnam raised wood pellet output by 33%, strengthening its position in Asia.",
+      "zh": "越南木质颗粒产量增长33%，巩固了其在亚洲的地位。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gwec-gwr25",
+   "judul": "Global Wind Report 2025",
+   "penerbit": "Global Wind Energy Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-04",
+   "url_pdf": "https://26973329.fs1.hubspotusercontent-eu1.net/hubfs/26973329/2.%20Reports/Global%20Wind%20Report/GWEC%20Global%20Wind%20Report%202025.pdf",
+   "url_hal": "https://www.gwec.net/reports/globalwindreport",
+   "bahasa": "en",
+   "halaman": 108,
+   "wilayah": "dunia",
+   "topik": [
+    "bayu",
+    "kebijakan",
+    "jaringan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan GWEC tentang pemasangan turbin angin dunia pada 2024, hambatan pertumbuhan, dan proyeksi sampai 2030. Asia Tenggara disebut sebagai salah satu pasar baru yang diperkirakan menguat.",
+    "en": "GWEC annual report on 2024 wind installations, barriers to growth and the outlook to 2030. Southeast Asia is named among emerging markets expected to gain momentum.",
+    "zh": "GWEC年度报告，涵盖2024年全球风电装机、增长障碍与2030年前展望；东南亚被列为有望提速的新兴市场之一。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "117",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas angin baru dunia, 2024",
+      "en": "New wind capacity installed worldwide, 2024",
+      "zh": "2024年全球新增风电装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "1.136",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas angin terpasang kumulatif dunia, akhir 2024",
+      "en": "Cumulative global wind capacity, end-2024",
+      "zh": "2024年底全球风电累计装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "8,8",
+     "satuan": "persen",
+     "label": {
+      "id": "Laju pertumbuhan tahunan pasar angin dunia 2025 sampai 2030 (proyeksi)",
+      "en": "Projected compound annual growth of the wind market, 2025-2030",
+      "zh": "2025至2030年全球风电市场复合年增长率（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "70",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi China dalam pemasangan angin dunia, 2024",
+      "en": "China share of global wind installations, 2024",
+      "zh": "2024年中国占全球风电新增装机比重"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pemasangan angin masih terkonsentrasi: 86 persen terjadi di China, Eropa, dan Amerika Serikat.",
+      "en": "Installations remain concentrated: 86% happened in China, Europe and the US.",
+      "zh": "风电装机仍高度集中：86%位于中国、欧洲和美国。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Pasar baru di Asia Tenggara, Asia Tengah, serta Timur Tengah dan Afrika Utara diperkirakan menguat pada 2025 sampai 2030.",
+      "en": "Emerging markets in Southeast Asia, Central Asia and MENA are expected to gain momentum over 2025-2030.",
+      "zh": "预计2025至2030年东南亚、中亚及中东北非等新兴市场将提速。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Di negara berkembang, biaya modal tetap relatif tinggi karena persepsi risiko.",
+      "en": "In emerging and developing economies the cost of capital stays high because of risk perception.",
+      "zh": "在新兴和发展中经济体，由于风险认知，资本成本仍然偏高。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gwec-apacfin",
+   "judul": "Financing Offshore Wind in APAC: Assessing the Cost Competitiveness of Offshore Wind",
+   "penerbit": "Global Wind Energy Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-06",
+   "url_pdf": "https://26973329.fs1.hubspotusercontent-eu1.net/hubfs/26973329/2.%20Reports/Asia/20250609%20Financing%20Offshore%20Wind%20in%20APAC%20-%20Assessing%20the%20Cost%20Competitiveness%20of%20Offshore%20Wind.pdf",
+   "url_hal": "https://www.gwec.net/reports/asia/financing-offshore-wind-in-apac-assessing-the-cost-competitiveness-of-offshore-wind",
+   "bahasa": "en",
+   "halaman": 16,
+   "wilayah": "asia-pasifik",
+   "topik": [
+    "bayu",
+    "pembiayaan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian singkat GWEC tentang penggerak biaya listrik (LCOE) turbin angin lepas pantai dan pelajarannya bagi pasar Asia Pasifik. Intinya, biaya turun seiring pasar matang dan risiko berkurang.",
+    "en": "Short GWEC paper on offshore wind LCOE drivers and lessons for Asia-Pacific markets: costs fall as markets mature and risk declines.",
+    "zh": "GWEC关于海上风电平准化成本驱动因素及其对亚太市场启示的简报：市场成熟、风险下降时成本随之降低。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "61,9",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan LCOE angin lepas pantai Inggris, 2014 sampai 2021",
+      "en": "Fall in UK offshore wind LCOE, 2014 to 2021",
+      "zh": "2014至2021年英国海上风电LCOE降幅"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "294",
+     "satuan": "USD per MWh",
+     "label": {
+      "id": "LCOE angin lepas pantai Inggris, awal 2014",
+      "en": "UK offshore wind LCOE, early 2014",
+      "zh": "2014年初英国海上风电LCOE"
+     },
+     "tahun": 2014,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "112",
+     "satuan": "USD per MWh",
+     "label": {
+      "id": "LCOE angin lepas pantai Inggris, paruh kedua 2021",
+      "en": "UK offshore wind LCOE, second half of 2021",
+      "zh": "2021年下半年英国海上风电LCOE"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "65",
+     "satuan": "persen",
+     "label": {
+      "id": "Kenaikan LCOE angin lepas pantai Inggris, 2020 sampai 2024",
+      "en": "Rise in UK offshore wind LCOE, 2020 to 2024",
+      "zh": "2020至2024年英国海上风电LCOE涨幅"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Di pasar baru LCOE biasanya lebih tinggi, lalu turun tajam setelah kira-kira 2 sampai 3 GW pertama terbangun.",
+      "en": "LCOE is usually higher in new markets and tends to fall sharply after roughly the first 2-3 GW.",
+      "zh": "新市场LCOE通常较高，大约首批2至3吉瓦建成后明显下降。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Filipina dan Vietnam disebut sebagai contoh pasar Asia yang menyiapkan lelang dan rencana angin lepas pantai.",
+      "en": "The Philippines and Vietnam are cited as Asian markets preparing offshore wind auctions and plans.",
+      "zh": "菲律宾和越南被列为正在筹备海上风电拍卖与规划的亚洲市场。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Kondisi makroekonomi seperti suku bunga dan harga bahan baku berpengaruh langsung terhadap LCOE.",
+      "en": "Macroeconomic conditions such as interest rates and commodity prices directly affect LCOE.",
+      "zh": "利率和原材料价格等宏观经济状况直接影响LCOE。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-spe-gmo25",
+   "judul": "Global Market Outlook for Solar Power 2025-2029",
+   "penerbit": "SolarPower Europe",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-05",
+   "url_pdf": "https://api.solarpowereurope.org/uploads/Global_Market_Outlook_2025_v1_aaebd9698b.pdf",
+   "url_hal": "https://www.solarpowereurope.org/insights/outlooks/global-market-outlook-for-solar-power-2025-2029",
+   "bahasa": "en",
+   "halaman": 160,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "penyimpanan",
+    "data-statistik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan pasar surya dunia dengan data 2024 dan skenario sampai 2029 serta pembahasan per kawasan dan negara. Indonesia disebut belum mencapai pasar 1 GW per tahun pada 2024.",
+    "en": "Global solar market outlook with 2024 data, scenarios to 2029 and regional and country discussion. It notes Indonesia had not reached a 1 GW annual market in 2024.",
+    "zh": "全球光伏市场展望，含2024年数据、至2029年情景及区域与国别分析；指出2024年印尼年装机尚未达到吉瓦级。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "597",
+     "satuan": "GW",
+     "label": {
+      "id": "Pemasangan surya baru dunia, 2024",
+      "en": "New solar installations worldwide, 2024",
+      "zh": "2024年全球光伏新增装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "33",
+     "satuan": "persen",
+     "label": {
+      "id": "Pertumbuhan pasar surya dunia, 2024",
+      "en": "Global solar market growth, 2024",
+      "zh": "2024年全球光伏市场增幅"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "655",
+     "satuan": "GW",
+     "label": {
+      "id": "Pemasangan surya dunia 2025, skenario menengah (proyeksi)",
+      "en": "Global solar installations in 2025, medium scenario (projection)",
+      "zh": "2025年全球光伏装机中情景（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "930",
+     "satuan": "GW",
+     "label": {
+      "id": "Pemasangan surya tahunan dunia 2029, skenario menengah (proyeksi)",
+      "en": "Annual global solar installations in 2029, medium scenario (projection)",
+      "zh": "2029年全球光伏年装机中情景（预测）"
+     },
+     "tahun": 2029,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "7,1",
+     "satuan": "TW",
+     "label": {
+      "id": "Total kapasitas surya dunia 2030 (proyeksi)",
+      "en": "Total global solar capacity by 2030 (projection)",
+      "zh": "2030年全球光伏总装机（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "1,1",
+     "satuan": "GW",
+     "label": {
+      "id": "Pemasangan surya tahunan Filipina, 2024",
+      "en": "Philippines annual solar installations, 2024",
+      "zh": "2024年菲律宾光伏年装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 28
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia, Thailand, dan Malaysia belum mencapai pemasangan tingkat GW pada 2024 meski sudah punya pabrik sel atau modul.",
+      "en": "Indonesia, Thailand and Malaysia did not reach GW-level installations in 2024 despite having cell or module manufacturing.",
+      "zh": "尽管已有电池或组件制造产能，印尼、泰国和马来西亚2024年装机仍未达吉瓦级。"
+     },
+     "hlm": 28
+    },
+    {
+     "teks": {
+      "id": "Pertumbuhan surya sangat timpang: China memasang 329 GW pada 2024, pangsa pasar 55 persen.",
+      "en": "Growth is very uneven: China installed 329 GW in 2024, a 55% market share.",
+      "zh": "增长极不均衡：中国2024年装机329吉瓦，占全球55%。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Surya menyumbang 81 persen kapasitas energi terbarukan baru dunia pada 2024.",
+      "en": "Solar accounted for 81% of all new renewable capacity worldwide in 2024.",
+      "zh": "2024年光伏占全球新增可再生能源装机的81%。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gogla2025",
+   "judul": "Global Off-Grid Solar Market Report: Annual Sales and Impact Data 2025",
+   "penerbit": "GOGLA",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2026-06",
+   "url_pdf": "https://gogla.org/wp-content/uploads/2026/06/GOGLA_Global-Off-Grid-Solar-Market-Report_2026_DEF3.pdf",
+   "url_hal": "https://gogla.org/reports/semi-annual-solar-market-report/2025-global-off-grid-solar-market-report/",
+   "bahasa": "en",
+   "halaman": 57,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "akses-listrik",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Data penjualan dan dampak produk surya di luar jaringan sepanjang 2025 dari afiliasi GOGLA, termasuk bagian Asia Timur dan Pasifik. Angkanya hanya mencakup perusahaan yang melapor.",
+    "en": "Annual 2025 sales and impact data for off-grid solar products from GOGLA affiliates, including an East Asia and Pacific section. Figures cover reporting companies only.",
+    "zh": "GOGLA成员2025年离网太阳能产品销售与影响数据，含东亚及太平洋章节；数据仅涵盖申报企业。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "10,2",
+     "satuan": "juta unit",
+     "label": {
+      "id": "Penjualan paket energi surya di luar jaringan dunia, 2025",
+      "en": "Off-grid solar energy kits sold worldwide, 2025",
+      "zh": "2025年全球离网太阳能套件销量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "2,52",
+     "satuan": "juta unit",
+     "label": {
+      "id": "Penjualan sistem surya rumah dunia, 2025",
+      "en": "Solar home systems sold worldwide, 2025",
+      "zh": "2025年全球户用光伏系统销量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "5,11",
+     "satuan": "juta unit",
+     "label": {
+      "id": "Penjualan paket surya bayar-sesuai-pakai (PAYGo), 2025",
+      "en": "PAYGo solar kit sales, 2025",
+      "zh": "2025年先用后付（PAYGo）套件销量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "37.027",
+     "satuan": "unit",
+     "label": {
+      "id": "Penjualan peralatan surya di luar jaringan Asia Timur dan Pasifik, 2025",
+      "en": "Off-grid solar appliance sales in East Asia and Pacific, 2025",
+      "zh": "2025年东亚及太平洋离网太阳能电器销量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 49
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penjualan paket surya 2025 naik 10 persen dan menjadi yang tertinggi sejak pencatatan.",
+      "en": "2025 solar kit sales rose 10% to the highest year on record.",
+      "zh": "2025年太阳能套件销量增长10%，创有记录以来新高。"
+     },
+     "hlm": 21
+    },
+    {
+     "teks": {
+      "id": "Di Asia Timur dan Pasifik penjualan paket surya naik 39 persen pada 2025, tetapi masih di bawah tingkat 2023.",
+      "en": "In East Asia and Pacific, kit sales rose 39% in 2025 but stayed below 2023 levels.",
+      "zh": "2025年东亚及太平洋套件销量增长39%，但仍低于2023年水平。"
+     },
+     "hlm": 49
+    },
+    {
+     "teks": {
+      "id": "Penjualan di Asia Selatan terus turun, antara lain karena elektrifikasi jaringan yang tinggi di India dan Bangladesh.",
+      "en": "South Asian sales keep falling, driven partly by high grid electrification in India and Bangladesh.",
+      "zh": "南亚销量持续下滑，部分原因是印度和孟加拉国电网通电率高。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-goglaimpact24",
+   "judul": "Global Off-Grid Solar Market Report: Annual Sales and Impact Data 2024",
+   "penerbit": "GOGLA",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-05",
+   "url_pdf": "https://gogla.org/wp-content/uploads/2025/05/GOGLA_Sales-and-Impact-Report-H2-2024.pdf",
+   "url_hal": "https://gogla.org/wp-content/uploads/2025/05/GOGLA_Sales-and-Impact-Report-H2-2024.pdf",
+   "bahasa": "en",
+   "halaman": 56,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "akses-listrik",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Data penjualan dan dampak produk surya di luar jaringan sepanjang 2024, dengan rincian kawasan termasuk Asia Timur dan Pasifik.",
+    "en": "Annual 2024 off-grid solar sales and impact data with regional breakdowns including East Asia and Pacific.",
+    "zh": "2024年离网太阳能销售与影响年度数据，含东亚及太平洋等区域细分。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "9,3",
+     "satuan": "juta unit",
+     "label": {
+      "id": "Penjualan paket energi surya di luar jaringan dunia, 2024",
+      "en": "Off-grid solar energy kits sold worldwide, 2024",
+      "zh": "2024年全球离网太阳能套件销量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "270.000",
+     "satuan": "unit",
+     "label": {
+      "id": "Penjualan paket surya Asia Timur dan Pasifik, 2024",
+      "en": "Solar kit sales in East Asia and Pacific, 2024",
+      "zh": "2024年东亚及太平洋套件销量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 45
+    },
+    {
+     "nilai": "85",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas baru terpasang lewat paket surya di luar jaringan dunia, 2024",
+      "en": "New capacity installed through off-grid solar kits, 2024",
+      "zh": "2024年离网太阳能套件新增装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "138",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Perkiraan penduduk dunia yang saat ini tinggal di rumah tangga dengan akses energi lebih baik berkat produk afiliasi GOGLA, 2024",
+      "en": "Estimated people currently living in households with improved energy access through GOGLA affiliate products, 2024",
+      "zh": "2024年估计目前因GOGLA成员产品而能源获取改善的家庭人口"
+     },
+     "tahun": 2024,
+     "jenis": "survei",
+     "hlm": 49
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penjualan paket surya di Asia Timur dan Pasifik turun 40 persen pada 2024 dibanding 2023.",
+      "en": "East Asia and Pacific kit sales fell 40% in 2024 versus 2023.",
+      "zh": "2024年东亚及太平洋套件销量较2023年下降40%。"
+     },
+     "hlm": 45
+    },
+    {
+     "teks": {
+      "id": "Sekitar 3,6 juta orang memakai sistem surya rumah untuk menopang usaha.",
+      "en": "About 3.6 million people use their solar home system to support an enterprise.",
+      "zh": "约360万人用户用光伏系统支持经营活动。"
+     },
+     "hlm": 49
+    },
+    {
+     "teks": {
+      "id": "Sejak Juli 2010, paket surya di luar jaringan diperkirakan menghindarkan 120 juta ton emisi setara CO2 selama umur pakainya.",
+      "en": "Kits sold since July 2010 are estimated to avoid 120 million tonnes CO2e over their lifetime.",
+      "zh": "据估算，2010年7月以来售出的套件在寿命期内可避免1.2亿吨二氧化碳当量排放。"
+     },
+     "hlm": 49
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gh2law",
+   "judul": "Indonesia Green Hydrogen Contracting and Legislation: Certification and Categorisation",
+   "penerbit": "Green Hydrogen Organisation (GH2), disusun HHP Law Firm",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-04",
+   "url_pdf": "https://gh2.org/sites/default/files/2025-04/HHP%20Law%20Firm%20%28Third%20Report%29.pdf",
+   "url_hal": "https://gh2.org/indonesia-green-hydrogen-contracting-and-legislation-key-reports-launched-drive-industry-growth",
+   "bahasa": "en",
+   "halaman": 28,
+   "wilayah": "indonesia",
+   "topik": [
+    "hidrogen",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian hukum tentang pilihan sertifikasi dan kategorisasi hidrogen untuk Indonesia, membandingkan skema di beberapa negara dan mengusulkan rumusan pengaturan.",
+    "en": "Legal study on hydrogen certification and categorisation options for Indonesia, comparing schemes abroad and proposing regulatory wording.",
+    "zh": "关于印度尼西亚氢能认证与分类方案的法律研究，比较多国制度并提出法规条文建议。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "4",
+     "satuan": "kg CO2e/kg H2",
+     "label": {
+      "id": "Ambang intensitas emisi dalam usulan notifikasi hidrogen bersih Korea",
+      "en": "Emission threshold in the proposed Korean clean hydrogen notification",
+      "zh": "韩国清洁氢拟议公告中的排放阈值"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 19
+    },
+    {
+     "nilai": "3,4",
+     "satuan": "kg CO2e/kg H2",
+     "label": {
+      "id": "Ambang emisi hidrogen hijau dan biru menurut aturan Uni Eropa yang dikutip, termasuk pengangkutan",
+      "en": "Emissions threshold for green and blue hydrogen under the cited EU rules, including transport",
+      "zh": "报告引用的欧盟绿氢与蓝氢排放门槛（含运输）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "2,4",
+     "satuan": "kg CO2e/kg H2",
+     "label": {
+      "id": "Ambang emisi standar hidrogen rendah karbon Inggris sampai titik produksi",
+      "en": "Emissions threshold of the UK low carbon hydrogen standard up to the point of production",
+      "zh": "英国低碳氢标准排放门槛（至生产环节）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "70",
+     "satuan": "%",
+     "label": {
+      "id": "Pengurangan emisi yang disyaratkan aturan Uni Eropa untuk hidrogen hijau dan biru",
+      "en": "Emission reduction required by EU rules for green and blue hydrogen",
+      "zh": "欧盟规则要求绿氢和蓝氢达到的减排幅度"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 23
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sertifikasi dan kategorisasi hidrogen berbeda: yang pertama verifikasi resmi, yang kedua penggolongan menurut cara produksi atau asal.",
+      "en": "Certification is formal verification while categorisation classifies hydrogen by production method or origin.",
+      "zh": "认证是正式核验，分类则按生产方式或来源归类，二者不同。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Sertifikasi diperlukan untuk membuktikan hidrogen diproduksi berkelanjutan dan dapat menjadi syarat memperoleh insentif.",
+      "en": "Certification proves hydrogen was produced sustainably and can be a condition for incentives.",
+      "zh": "认证用于证明氢的可持续生产，并可作为获得激励的条件。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Penulis menyarankan ambang emisi dapat diatur lebih lanjut dalam peraturan turunan bila pemerintah butuh waktu menetapkannya.",
+      "en": "The authors suggest leaving the threshold to implementing rules if the government needs more time.",
+      "zh": "作者建议，若政府需要更多时间确定阈值，可在实施细则中另行规定。"
+     },
+     "hlm": 23
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gh2ao",
+   "judul": "Indonesia Green Hydrogen Contracting and Legislation: Funding Mechanisms and Project Financing",
+   "penerbit": "Green Hydrogen Organisation (GH2), disusun A&O Shearman",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-04",
+   "url_pdf": "https://gh2.org/sites/default/files/2025-04/A%26O%20Shearman%20%28First%20Report%29.pdf",
+   "url_hal": "https://gh2.org/indonesia-green-hydrogen-contracting-and-legislation-key-reports-launched-drive-industry-growth",
+   "bahasa": "en",
+   "halaman": 34,
+   "wilayah": "indonesia",
+   "topik": [
+    "hidrogen",
+    "pembiayaan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian hukum mekanisme pendanaan dan pembiayaan proyek hidrogen hijau di Indonesia: anggaran negara, dana energi terbarukan, platform PT SMI, dan syarat pemberi pinjaman.",
+    "en": "Legal review of funding and project finance for green hydrogen in Indonesia: state budget, renewable energy fund, the PT SMI platform and lender requirements.",
+    "zh": "印度尼西亚绿氢项目资金与项目融资法律研究，涉及国家预算、可再生能源基金、PT SMI平台及贷款方要求。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "500",
+     "satuan": "juta USD",
+     "label": {
+      "id": "Pinjaman kebijakan ADB yang disebut laporan sudah disetujui",
+      "en": "ADB policy-based loan cited as approved",
+      "zh": "报告提及已获批的亚开行政策性贷款"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "60-62",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan energi terbarukan yang dirancang dalam RUPTL 2024-2033 saat laporan ditulis (proyeksi)",
+      "en": "Renewable additions contemplated in the draft RUPTL 2024-2033 (projection)",
+      "zh": "起草中的RUPTL 2024-2033拟新增可再生能源装机（预测）"
+     },
+     "tahun": 2033,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "50",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi saham PLN di perusahaan proyek; di atas angka ini pemberi pinjaman sulit mengambil jaminan karena pembatasan Bank Dunia, Indonesia",
+      "en": "PLN shareholding in a project company above which taking project security is difficult for lenders under World Bank restrictions, Indonesia",
+      "zh": "印尼：PLN在项目公司持股超过该比例时，受世行限制贷款方难以取得项目担保"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "5,3",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Nilai nota kesepahaman ADB dengan ReNew Energy Global untuk investasi energi terbarukan termasuk hidrogen hijau (India), 2023",
+      "en": "Value of the ADB and ReNew Energy Global memorandum for renewable energy and green hydrogen investment (India), 2023",
+      "zh": "亚开行与ReNew Energy Global可再生能源及绿氢投资备忘录金额（印度，2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Belum ada mandat khusus untuk memakai APBN atau APBD membangun infrastruktur hidrogen hijau.",
+      "en": "There is no specific mandate to use state or regional budgets for green hydrogen infrastructure.",
+      "zh": "目前没有使用中央或地方预算建设绿氢基础设施的专门授权。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "RUPTL 2021-2030 belum menetapkan sasaran pembangunan hidrogen hijau pada 2030.",
+      "en": "RUPTL 2021-2030 sets no explicit 2030 target for green hydrogen.",
+      "zh": "RUPTL 2021-2030未明确设定2030年绿氢建设目标。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "PT SMI ditunjuk sebagai pengelola platform transisi energi menurut PMK 103/2023.",
+      "en": "PT SMI is the appointed platform manager under MOF Regulation 103/2023.",
+      "zh": "根据财政部第103/2023号条例，PT SMI被指定为能源转型平台管理方。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gh2steel",
+   "judul": "From Pipeline to Policy: Green Hydrogen-Based Iron and Steel in Asia Pacific",
+   "penerbit": "Green Hydrogen Organisation (GH2)",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2026",
+   "url_pdf": "https://gh2.org/sites/default/files/2026-12/GH2%20APAC%20Steel%20Report%20%20-%20Updated%2019%20Nov%20%281%29.pdf",
+   "url_hal": "https://gh2.org/sites/default/files/2026-12/GH2%20APAC%20Steel%20Report%20%20-%20Updated%2019%20Nov%20%281%29.pdf",
+   "bahasa": "en",
+   "halaman": 36,
+   "wilayah": "asia-pasifik",
+   "topik": [
+    "hidrogen",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Tujuh hambatan dan lima rekomendasi kebijakan agar proyek besi hijau berbasis hidrogen pertama di Asia Pasifik mencapai keputusan investasi.",
+    "en": "Seven barriers and five policy recommendations to bring the first hydrogen-based green iron projects in Asia Pacific to investment decisions.",
+    "zh": "亚太地区首批氢基绿色炼铁项目走向投资决策面临的七大障碍与五项政策建议。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "961",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Produksi baja Tiongkok, 2025",
+      "en": "China crude steel production, 2025",
+      "zh": "2025年中国粗钢产量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "10",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Kapasitas besi hampir nol emisi dunia pada 2030 (proyeksi)",
+      "en": "Near-zero emissions iron capacity by 2030 (projection)",
+      "zh": "2030年近零排放炼铁产能（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "25",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Kapasitas berlabel siap hampir nol yang punya rencana tegas beroperasi demikian pada 2030",
+      "en": "Near-zero-capable capacity with a stated plan to run near-zero by 2030",
+      "zh": "有明确2030年近零运行计划的产能"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 17
+    },
+    {
+     "nilai": "57",
+     "satuan": "%",
+     "label": {
+      "id": "Pabrik tanur tinggi dunia berumur 8 sampai 24 tahun yang memasuki jendela pelapisan ulang, 2023",
+      "en": "Share of blast furnace plants aged 8 to 24 years, 2023",
+      "zh": "2023年炉龄8至24年的高炉-转炉工厂占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Belum ada proyek besi hijau skala komersial yang mencapai keputusan investasi akhir.",
+      "en": "No commercial-scale green iron project has reached final investment decision.",
+      "zh": "尚无商业规模绿色炼铁项目作出最终投资决定。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Sekitar tiga perempat baja dunia dibuat di Asia Pasifik.",
+      "en": "Close to three quarters of world steel is made in Asia Pacific.",
+      "zh": "全球近四分之三的钢铁产自亚太地区。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Biaya modal justru membebani aset yang paling bersih.",
+      "en": "The cost of capital penalises the cleanest assets.",
+      "zh": "资本成本反而惩罚最清洁的资产。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gh2devfin",
+   "judul": "Development Finance for the Green Hydrogen Economy: Priority Actions for Development Finance Institutions",
+   "penerbit": "Green Hydrogen Organisation (GH2)",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2022",
+   "url_pdf": "https://gh2.org/sites/default/files/2023-09/GH2_Development%20Finance%20for%20the%20Green%20Hydrogen%20Economy_2022.pdf",
+   "url_hal": "https://gh2.org/sites/default/files/2023-09/GH2_Development%20Finance%20for%20the%20Green%20Hydrogen%20Economy_2022.pdf",
+   "bahasa": "en",
+   "halaman": 13,
+   "wilayah": "dunia",
+   "topik": [
+    "hidrogen",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Daftar tindakan prioritas bagi lembaga pembiayaan pembangunan untuk memperbesar investasi hidrogen hijau di negara berkembang.",
+    "en": "Priority actions for development finance institutions to scale up green hydrogen investment in emerging and developing economies.",
+    "zh": "发展融资机构扩大新兴与发展中经济体绿氢投资的优先行动。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "37",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Dana publik yang dijanjikan pemerintah dunia untuk pengembangan hidrogen",
+      "en": "Public funding committed by governments to hydrogen",
+      "zh": "各国政府承诺的氢能公共资金"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "300",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi hidrogen yang diumumkan sektor swasta",
+      "en": "Hydrogen investment announced by the private sector",
+      "zh": "私营部门宣布的氢能投资"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "1,2",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Kebutuhan investasi pasokan dan pemakaian hidrogen sampai 2030 (proyeksi)",
+      "en": "Hydrogen supply and use investment needed to 2030 (projection)",
+      "zh": "到2030年氢能供应与利用所需投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "50",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kapasitas produksi hidrogen yang diumumkan pada 2021 dari negara berkembang",
+      "en": "Share of hydrogen capacity announced in 2021 from developing countries",
+      "zh": "2021年宣布的氢产能中来自发展中国家的比例"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Industri berat dan transportasi berat menyumbang hampir sepertiga emisi CO2 dunia dan sulit dielektrifikasi.",
+      "en": "Heavy industry and heavy transport account for nearly a third of global CO2 and are hard to electrify.",
+      "zh": "重工业与重型运输约占全球二氧化碳排放近三分之一，难以电气化。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Prioritas pertama adalah membangun lingkungan kebijakan, regulasi, dan kontrak yang mendukung.",
+      "en": "The first priority is an enabling policy, regulatory and contractual environment.",
+      "zh": "首要任务是营造有利的政策、监管与合同环境。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Lembaga pembiayaan pembangunan berperan menurunkan biaya modal dengan mengurangi dan berbagi risiko.",
+      "en": "Development finance institutions can lower cost of capital by reducing and sharing risk.",
+      "zh": "发展融资机构可通过降低和分担风险来压低资本成本。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-ldes-bank",
+   "judul": "Accelerating LDES Bankability",
+   "penerbit": "Long Duration Energy Storage Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-12",
+   "url_pdf": "https://ldescouncil.com/wp-content/uploads/2025/12/Accelerating-LDES-Bankability-1.1.pdf",
+   "url_hal": "https://ldescouncil.com/wp-content/uploads/2025/12/Accelerating-LDES-Bankability-1.1.pdf",
+   "bahasa": "en",
+   "halaman": 26,
+   "wilayah": "dunia",
+   "topik": [
+    "penyimpanan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Hasil lokakarya investor dan penyedia teknologi tentang hambatan pembiayaan penyimpanan energi durasi panjang dan cara membuatnya layak didanai bank.",
+    "en": "Findings from investor and developer workshops on why long duration storage struggles to get financed and how to make it bankable.",
+    "zh": "投资者与技术方研讨会结论：长时储能融资障碍及提高可融资性的办法。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "8",
+     "satuan": "TW",
+     "label": {
+      "id": "Batas atas perkiraan kebutuhan penyimpanan durasi panjang dunia sampai 2040 (proyeksi)",
+      "en": "Upper estimate of global long duration storage need by 2040 (projection)",
+      "zh": "全球到2040年长时储能需求上限估计（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "50",
+     "satuan": "kali",
+     "label": {
+      "id": "Peningkatan skala yang diperlukan dari laju saat ini (proyeksi)",
+      "en": "Scale-up needed from today's pace (projection)",
+      "zh": "较当前速度需扩大的倍数（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "8",
+     "satuan": "jam",
+     "label": {
+      "id": "Durasi simpan minimum yang dipakai laporan untuk penyimpanan durasi panjang",
+      "en": "Minimum storage duration used to define long duration storage",
+      "zh": "报告界定长时储能的最短时长"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "33",
+     "satuan": "%",
+     "label": {
+      "id": "Perkiraan porsi investor strategis dan korporasi dalam investasi perusahaan penyimpanan durasi panjang terpilih",
+      "en": "Approximate share of strategic and corporate investors among selected LDES companies",
+      "zh": "所选长时储能企业投资中战略与企业投资者的大致占比"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Investor membiayai pendapatan jangka panjang yang dapat diperkirakan, bukan teknologinya.",
+      "en": "Investors finance predictable long-term revenue, not technology.",
+      "zh": "投资者为可预测的长期收入出资，而非为技术本身。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Biaya modal perlu diturunkan dengan memindahkan proyek dari ekuitas ventura ke utang dan pembiayaan proyek jangka panjang.",
+      "en": "Cost of capital must fall by shifting from venture equity to long-term debt and project finance.",
+      "zh": "需从风险股权转向长期债务与项目融资以降低资本成本。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Di pasar berkembang, jaminan negara digabung pembiayaan multilateral dan investasi lokal dapat menurunkan risiko politik dan kredit.",
+      "en": "In emerging markets, sovereign guarantees with multilateral and local co-investment can cut political and credit risk.",
+      "zh": "在新兴市场，主权担保结合多边融资与本地共同投资可降低政治与信用风险。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-ldes-journey",
+   "judul": "The Journey to Net-Zero: An Action Plan to Unlock a Secure, Net-Zero Power System",
+   "penerbit": "Long Duration Energy Storage Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2022-06",
+   "url_pdf": "https://ldescouncil.com/wp-content/uploads/2025/05/journey-to-net-zero-june2022.pdf",
+   "url_hal": "https://ldescouncil.com/wp-content/uploads/2025/05/journey-to-net-zero-june2022.pdf",
+   "bahasa": "en",
+   "halaman": 78,
+   "wilayah": "dunia",
+   "topik": [
+    "penyimpanan",
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Peta pilihan kebijakan untuk mempercepat penyimpanan energi durasi panjang: sinyal pasar jangka panjang, mekanisme pendapatan, dan dukungan teknologi.",
+    "en": "A policy toolkit for scaling long duration storage: long-term market signals, revenue mechanisms and direct technology support.",
+    "zh": "扩大长时储能的政策工具箱：长期市场信号、收入机制与直接技术支持。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi sektor listrik dalam emisi setara CO2 dunia",
+      "en": "Power sector share of global CO2e emissions",
+      "zh": "电力部门占全球二氧化碳当量排放比例"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "60-70",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kapasitas energi terbarukan saat kebutuhan penyimpanan durasi panjang melonjak",
+      "en": "Renewable capacity share at which long duration storage need rises sharply",
+      "zh": "长时储能需求显著上升时的可再生装机占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "1,5-2,5",
+     "satuan": "TW",
+     "label": {
+      "id": "Kebutuhan daya penyimpanan durasi panjang dunia pada 2040 (proyeksi)",
+      "en": "Global long duration storage power need by 2040 (projection)",
+      "zh": "2040年全球长时储能功率需求（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "85-140",
+     "satuan": "TWh",
+     "label": {
+      "id": "Kebutuhan energi penyimpanan durasi panjang dunia pada 2040 (proyeksi)",
+      "en": "Global long duration storage energy need by 2040 (projection)",
+      "zh": "2040年全球长时储能能量需求（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tanpa penyimpanan durasi panjang, fleksibilitas harus dipasok pembangkit gas yang mahal dan tinggi karbon, atau keandalan jaringan melemah.",
+      "en": "Without long duration storage, flexibility comes from costly high-carbon gas or grid reliability weakens.",
+      "zh": "若不部署长时储能，灵活性只能靠高成本高碳燃气提供，否则电网可靠性下降。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Mekanisme pasar tambahan tidak menggantikan sinyal harga yang baik di pasar penyeimbang, intraday, dan sehari di muka.",
+      "en": "These mechanisms are no substitute for good price signals in balancing, intraday and day-ahead markets.",
+      "zh": "这些机制不能替代平衡、日内与日前市场中完善的价格信号。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Penerapan kebijakan butuh waktu dan industri padat modal lambat membesar, jadi tindakan perlu dimulai sekarang.",
+      "en": "Policies take time and capital-intensive industry scales slowly, so action is needed now.",
+      "zh": "政策落地需时、资本密集型行业扩张缓慢，应即刻行动。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-ldes-heat",
+   "judul": "Net-Zero Heat: Long Duration Energy Storage to Accelerate Energy System Decarbonization",
+   "penerbit": "Long Duration Energy Storage Council dan McKinsey & Company",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2022-11",
+   "url_pdf": "https://ldescouncil.com/wp-content/uploads/2025/05/221108_NZH_LDES-brochure.pdf",
+   "url_hal": "https://ldescouncil.com/wp-content/uploads/2025/05/221108_NZH_LDES-brochure.pdf",
+   "bahasa": "en",
+   "halaman": 70,
+   "wilayah": "dunia",
+   "topik": [
+    "penyimpanan",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Kajian peran penyimpanan energi termal untuk memasok panas industri rendah emisi, termasuk biaya, potensi kapasitas, dan kelayakan bisnis.",
+    "en": "Assessment of thermal energy storage for low-emission industrial heat, covering cost, capacity potential and business cases.",
+    "zh": "热储能为工业供应低排放热量的评估，涵盖成本、装机潜力与商业案例。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "2-8",
+     "satuan": "TW",
+     "label": {
+      "id": "Potensi kapasitas terpasang penyimpanan durasi panjang dunia pada 2040 dengan penyimpanan termal (proyeksi)",
+      "en": "Global LDES capacity potential by 2040 including thermal storage (projection)",
+      "zh": "含热储能的2040年全球长时储能装机潜力（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "1,6-2,5",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi kumulatif terkait potensi tersebut sampai 2040 (proyeksi)",
+      "en": "Cumulative investment for that potential by 2040 (projection)",
+      "zh": "对应的2040年累计投资（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "540",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Penghematan biaya sistem per tahun yang diperkirakan dari penyimpanan termal, hingga (proyeksi)",
+      "en": "Estimated annual system cost reduction from thermal storage, up to (projection)",
+      "zh": "热储能每年最多可降低的系统成本（预测）"
+     },
+     "tahun": 2040,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi panas dalam seluruh emisi terkait energi",
+      "en": "Heat share of energy-related emissions",
+      "zh": "供热占能源相关排放比例"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penyimpanan termal memungkinkan elektrifikasi hemat biaya untuk penggunaan panas utama, yaitu uap dan udara panas.",
+      "en": "Thermal storage enables cost-efficient electrification of steam and hot air uses.",
+      "zh": "热储能可经济地实现蒸汽与热风用途的电气化。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Penyimpanan termal dapat menggandakan potensi kapasitas penyimpanan durasi panjang dunia pada jalur nol emisi.",
+      "en": "Thermal storage could double global LDES capacity potential in a net-zero pathway.",
+      "zh": "在净零路径下，热储能可使全球长时储能潜力翻倍。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Biaya modal penyimpanan durasi panjang untuk listrik diperkirakan turun 25 sampai 50 persen pada 2040.",
+      "en": "Power LDES capex is expected to fall 25 to 50 percent by 2040.",
+      "zh": "电力长时储能资本开支预计到2040年下降25%至50%。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-wecim25",
+   "judul": "World Energy Issues Monitor 2025",
+   "penerbit": "World Energy Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025",
+   "url_pdf": "https://www.worldenergy.org/assets/downloads/Issues_Monitor_2025_Full_report.pdf",
+   "url_hal": "https://www.worldenergy.org/assets/downloads/Issues_Monitor_2025_Full_report.pdf",
+   "bahasa": "en",
+   "halaman": 23,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Survei tahunan terhadap pemimpin energi tentang isu yang paling tidak pasti dan prioritas tindakan, dirinci per kawasan termasuk Asia.",
+    "en": "Annual survey of energy leaders on critical uncertainties and action priorities, broken down by region including Asia.",
+    "zh": "能源领袖年度调查：关键不确定性与行动优先事项，含亚洲等区域细分。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "3.000",
+     "satuan": "responden",
+     "label": {
+      "id": "Responden survei dunia, lebih dari, 2025",
+      "en": "Survey respondents worldwide, more than, 2025",
+      "zh": "2025年全球受访者人数（超过）"
+     },
+     "tahun": 2025,
+     "jenis": "survei",
+     "hlm": 5
+    },
+    {
+     "nilai": "100",
+     "satuan": "negara",
+     "label": {
+      "id": "Negara asal responden survei, lebih dari, 2025",
+      "en": "Countries represented in the survey, more than, 2025",
+      "zh": "2025年调查覆盖国家数（超过）"
+     },
+     "tahun": 2025,
+     "jenis": "survei",
+     "hlm": 5
+    },
+    {
+     "nilai": "24",
+     "satuan": "%",
+     "label": {
+      "id": "Responden dunia yang menilai ketahanan dinamis sebagai ketidakpastian kritis, 2025",
+      "en": "Global respondents rating dynamic resilience a critical uncertainty, 2025",
+      "zh": "2025年将动态韧性视为关键不确定性的全球受访者比例"
+     },
+     "tahun": 2025,
+     "jenis": "survei",
+     "hlm": 13
+    },
+    {
+     "nilai": "12",
+     "satuan": "%",
+     "label": {
+      "id": "Responden dunia yang menilai ketahanan dinamis sebagai prioritas dinamis, 2025",
+      "en": "Global respondents rating dynamic resilience a dynamic priority, 2025",
+      "zh": "2025年将动态韧性视为动态优先事项的全球受访者比例"
+     },
+     "tahun": 2025,
+     "jenis": "survei",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Harga komoditas tetap menjadi ketidakpastian terbesar.",
+      "en": "Commodity prices remain the top critical uncertainty.",
+      "zh": "大宗商品价格仍是首要关键不确定性。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Jaringan transmisi menjadi prioritas tindakan utama untuk tahun kedua berturut-turut.",
+      "en": "Transmission grids are the top action priority for a second year.",
+      "zh": "输电网连续第二年位居行动优先事项之首。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Keterlibatan masyarakat dan ekonomi sirkular menjadi titik buta yang sering terlewat.",
+      "en": "Social licence and the circular economy are often overlooked blind spots.",
+      "zh": "社会许可与循环经济是常被忽视的盲点。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-wbagbs23",
+   "judul": "Global Bioenergy Statistics 2023",
+   "penerbit": "World Bioenergy Association",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2023-12",
+   "url_pdf": "https://www.worldbioenergy.org/uploads/231219%20GBS%20Report.pdf",
+   "url_hal": "https://www.worldbioenergy.org/uploads/231219%20GBS%20Report.pdf",
+   "bahasa": "en",
+   "halaman": 43,
+   "wilayah": "dunia",
+   "topik": [
+    "bioenergi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Statistik tahunan bioenergi dunia: pasokan biomassa, listrik, panas, bahan bakar nabati, biogas, dan pelet kayu per benua.",
+    "en": "Annual global bioenergy statistics: biomass supply, power, heat, biofuels, biogas and wood pellets by continent.",
+    "zh": "全球生物能源年度统计：按大洲列示生物质供应、电力、热力、生物燃料、沼气与木颗粒。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "57,5",
+     "satuan": "EJ",
+     "label": {
+      "id": "Pasokan domestik biomassa dunia, 2020",
+      "en": "Global domestic biomass supply, 2020",
+      "zh": "2020年全球生物质国内供应量"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "685",
+     "satuan": "TWh",
+     "label": {
+      "id": "Listrik dari biomassa dunia, 2020",
+      "en": "World electricity from biomass, 2020",
+      "zh": "2020年全球生物质发电量"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "146",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Produksi bahan bakar nabati dunia, 2020",
+      "en": "World biofuel production, 2020",
+      "zh": "2020年全球生物燃料产量"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "38,1",
+     "satuan": "miliar m3",
+     "label": {
+      "id": "Produksi biogas dunia, 2020",
+      "en": "World biogas production, 2020",
+      "zh": "2020年全球沼气产量"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "46,4",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Produksi pelet kayu dunia, 2022",
+      "en": "World wood pellet production, 2022",
+      "zh": "2022年全球木颗粒产量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi fosil masih memasok 80 persen energi primer dunia, sedangkan energi terbarukan 15 persen pada 2021.",
+      "en": "Fossil fuels still supplied 80% of primary energy, renewables 15% in 2021.",
+      "zh": "2021年化石燃料仍占一次能源80%，可再生能源占15%。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Asia menjadi penyumbang utama pasokan biomassa padat, 40 persen dari pasokan dunia.",
+      "en": "Asia is the main contributor of solid biomass, 40% of global supply.",
+      "zh": "亚洲是固体生物质主要供应方，占全球40%。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Biomassa menyumbang 96 persen panas terbarukan.",
+      "en": "Biomass accounts for 96% of renewable heat.",
+      "zh": "生物质占可再生热力的96%。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-wectri26",
+   "judul": "World Energy Trilemma 2026: Rebalancing World Energy, Trade-Offs and Transformations",
+   "penerbit": "World Energy Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2026",
+   "url_pdf": "https://www.worldenergy.org/assets/downloads/World_Energy_Trilemma_2026_Report_FINAL.pdf",
+   "url_hal": "https://www.worldenergy.org/assets/downloads/World_Energy_Trilemma_2026_Report_FINAL.pdf",
+   "bahasa": "en",
+   "halaman": 33,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "penyimpanan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan Dewan Energi Dunia tentang pertukaran antara keamanan, pemerataan, dan keberlanjutan energi. Intinya, hambatan transisi bergeser dari pembangkit ke jaringan, penyimpanan, dan integrasi sistem.",
+    "en": "World Energy Council report on trade-offs between energy security, equity and sustainability. It argues that the binding constraints have moved from generation to grids, storage and system integration.",
+    "zh": "世界能源理事会关于能源安全、公平与可持续性权衡的报告，认为转型瓶颈已从发电转向电网、储能和系统整合。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "275",
+     "satuan": "pemimpin",
+     "label": {
+      "id": "Pemimpin energi senior yang ikut dialog regional penyusun laporan, lebih dari",
+      "en": "Senior energy leaders in the regional exchanges behind the report, more than",
+      "zh": "参与区域对话的高层能源领导者人数（超过）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "32",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi rata-rata energi bersih pada sistem yang sudah terjangkau sekaligus tangguh",
+      "en": "Average clean energy share of systems that are both affordable and resilient",
+      "zh": "兼具可负担性与韧性的系统的平均清洁能源占比"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "39",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi bersih pada kelompok penduduk terbesar (3,1 miliar), terjangkau tetapi kurang tangguh",
+      "en": "Clean energy share for the largest population group (3.1bn), affordable but less resilient",
+      "zh": "最大人口群体（31亿，可负担但韧性较弱）的清洁能源占比"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi rata-rata energi bersih negara yang tangguh tetapi kurang terjangkau, banyak di Eropa",
+      "en": "Average clean energy share of resilient but unaffordable countries, many in Europe",
+      "zh": "有韧性但负担较重国家（多在欧洲）的平均清洁能源占比"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hambatan utama transisi kini ada pada jaringan, penyimpanan, integrasi sistem, rantai pasok, lahan, air, dan tenaga terampil.",
+      "en": "The main bottlenecks now sit in grids, storage, system integration, supply chains, land, water and skills.",
+      "zh": "当前主要瓶颈在电网、储能、系统整合、供应链、土地、水资源和技能。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Negara pengimpor energi di Asia Selatan dan Tenggara menanggung guncangan pasokan paling tajam, dan sebagian kembali ke batu bara.",
+      "en": "Import-dependent economies in South and Southeast Asia took the sharpest supply shocks, and some are turning back to coal.",
+      "zh": "依赖进口的南亚和东南亚经济体受供应冲击最严重，部分重新转向煤炭。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Lima pertukaran sulit muncul berulang di semua kawasan, termasuk antara biaya hari ini dan investasi untuk sistem masa depan.",
+      "en": "Five hard trade-offs recur in every region, including today's costs against investment in tomorrow's system.",
+      "zh": "各地区反复出现五项艰难权衡，包括当下成本与未来系统投资之间的取舍。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gh2blend",
+   "judul": "Getting the Right Blend: Innovative Development Finance for the Large-Scale Renewable and Green Hydrogen Economy",
+   "penerbit": "Green Hydrogen Organisation (GH2)",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2023",
+   "url_pdf": "https://gh2.org/sites/default/files/2023-09/GH2_Getting%20the%20Right%20Blend_2023_0.pdf",
+   "url_hal": "https://gh2.org/our-initiatives/green-hydrogen-finance",
+   "bahasa": "en",
+   "halaman": 18,
+   "wilayah": "dunia",
+   "topik": [
+    "hidrogen",
+    "pembiayaan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian GH2 tentang cara lembaga pembiayaan pembangunan menarik modal swasta ke proyek besar energi terbarukan dan hidrogen hijau di negara berkembang, termasuk perkiraan biaya satu proyek acuan.",
+    "en": "GH2 study on how development finance institutions can draw private capital into large renewable and green hydrogen projects in developing countries, with cost estimates for a reference project.",
+    "zh": "GH2研究开发性金融机构如何吸引私人资本投向发展中国家大型可再生能源与绿氢项目，并给出参考项目成本估算。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "1",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Pembiayaan iklim eksternal per tahun yang dibutuhkan negara berkembang di luar China pada 2030 (proyeksi)",
+      "en": "Annual external climate finance needed by developing countries other than China by 2030 (projection)",
+      "zh": "除中国外发展中国家到2030年每年所需外部气候资金（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "1,875",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Biaya modal proyek acuan ekspor hidrogen hijau (surya 1 GW, elektroliser, pabrik amonia), model Oxford",
+      "en": "Capital cost of a reference green hydrogen export project (1 GW solar, electrolysers, ammonia plant), Oxford model",
+      "zh": "牛津模型绿氢出口参考项目资本成本（1吉瓦光伏、电解槽、氨厂）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "665",
+     "satuan": "juta USD",
+     "label": {
+      "id": "Biaya pembangkit surya 1 GW dalam proyek acuan",
+      "en": "Cost of 1 GW of solar generation in the reference project",
+      "zh": "参考项目中1吉瓦光伏发电成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "55",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Kebutuhan investasi sampai 2030 untuk sasaran hidrogen hijau enam negara Afrika terdepan, hingga (proyeksi)",
+      "en": "Investment needed by 2030 for the green hydrogen ambitions of six leading African countries, up to (projection)",
+      "zh": "非洲六个领先国家绿氢目标到2030年所需投资上限（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Aliran dana publik dan lembaga pembiayaan pembangunan per tahun perlu naik tiga kali lipat dalam lima tahun.",
+      "en": "Annual public and development finance flows need to triple within five years.",
+      "zh": "公共与开发性金融的年度资金流需在五年内增至三倍。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Proyek sebaiknya memaksimalkan porsi utang dengan tenor panjang agar biaya modal turun.",
+      "en": "Projects should maximise long tenor debt to bring down the cost of capital.",
+      "zh": "项目应尽量提高长期债务比例以降低资本成本。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Pada tahap penyiapan proyek, lembaga pembiayaan pembangunan dapat memberi bantuan teknis untuk strategi dan regulasi hidrogen.",
+      "en": "During project preparation, development finance institutions can provide technical assistance for hydrogen strategies and rules.",
+      "zh": "在项目准备阶段，开发性金融机构可为氢能战略和法规提供技术援助。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gh2pcc",
+   "judul": "Tackling Climate Change through Fast and Fair Permitting for Renewable Energy and Hydrogen: Recommendations from the Planning for Climate Commission",
+   "penerbit": "Planning for Climate Commission (sekretariat Green Hydrogen Organisation)",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2023-09",
+   "url_pdf": "https://gh2.org/sites/default/files/2023-09/GH2_PCC%20Report_18092023.pdf",
+   "url_hal": "https://gh2.org/article/global-commission-launches-recommendations-speed-permitting-address-climate-change",
+   "bahasa": "en",
+   "halaman": 25,
+   "wilayah": "dunia",
+   "topik": [
+    "kebijakan",
+    "surya",
+    "bayu",
+    "hidrogen",
+    "jaringan",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Rekomendasi agar perizinan proyek energi terbarukan dan hidrogen lebih cepat sekaligus adil bagi masyarakat, disertai contoh dari berbagai negara, termasuk panas bumi Sarulla di Indonesia.",
+    "en": "Recommendations for faster and fairer permitting of renewable energy and hydrogen projects, with country examples including the Sarulla geothermal project in Indonesia.",
+    "zh": "关于加快且公平地审批可再生能源与氢能项目的建议，附多国案例，包括印尼Sarulla地热项目。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "1.000",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan per tahun yang dibutuhkan pada 2030 untuk jalur 1,5 derajat (proyeksi)",
+      "en": "Annual renewable capacity additions needed by 2030 for a 1.5°C pathway (projection)",
+      "zh": "1.5摄氏度路径下到2030年每年所需可再生能源新增装机（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "2",
+     "satuan": "tahun",
+     "label": {
+      "id": "Batas waktu perizinan proyek baru menurut arahan Uni Eropa",
+      "en": "Maximum permitting time for new projects under the EU directive",
+      "zh": "欧盟指令规定的新项目最长审批时间"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "12",
+     "satuan": "tahun",
+     "label": {
+      "id": "Lama indikatif proyek angin lepas pantai; dapat dipangkas menjadi 5,5 tahun",
+      "en": "Indicative offshore wind timeline, which could be cut to 5.5 years",
+      "zh": "海上风电项目参考周期（可缩短至5.5年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "10",
+     "satuan": "tahun",
+     "label": {
+      "id": "Lama indikatif proyek angin darat; dapat dipangkas menjadi 4,5 tahun",
+      "en": "Indicative onshore wind timeline, which could be cut to 4.5 years",
+      "zh": "陆上风电项目参考周期（可缩短至4.5年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "4",
+     "satuan": "tahun",
+     "label": {
+      "id": "Lama indikatif proyek surya; dapat dipangkas menjadi 1 tahun",
+      "en": "Indicative solar timeline, which could be cut to 1 year",
+      "zh": "光伏项目参考周期（可缩短至1年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Di banyak tempat, mengurus izin proyek energi terbarukan besar lebih lama daripada membangunnya.",
+      "en": "In many places, getting a permit for a large renewable project takes longer than building it.",
+      "zh": "许多地区大型可再生能源项目的审批时间超过建设时间。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Percepatan izin tidak boleh mengorbankan persetujuan dan penerimaan masyarakat.",
+      "en": "Faster permitting must not come at the expense of community consent and acceptance.",
+      "zh": "加快审批不能以牺牲社区同意与社会接受为代价。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Komisi mengusulkan sembilan kelompok tindakan, antara lain pembagian manfaat, percepatan jaringan, dan penguatan kapasitas lembaga.",
+      "en": "The Commission proposes nine sets of actions, including benefit sharing, grid build-out and institutional capacity.",
+      "zh": "委员会提出九类行动，包括利益共享、电网建设和机构能力建设。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gogla-climate",
+   "judul": "Off-Grid Solar: Powering Climate Resilience",
+   "penerbit": "GOGLA, disusun Practical Action",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2025-03",
+   "url_pdf": "https://gogla.org/wp-content/uploads/2025/03/Gogla_Off-Grid_Solar-Powering-Climate-Resilience_Report_DEF-1.pdf",
+   "url_hal": "https://gogla.org/reports/powering-climate-resilience-the-role-of-off-grid-solar/",
+   "bahasa": "en",
+   "halaman": 30,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "akses-listrik",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Kajian peran surya di luar jaringan dalam membantu rumah tangga dan usaha kecil bertahan menghadapi dampak iklim, lewat listrik untuk layanan dasar, mata pencaharian, dan informasi.",
+    "en": "Study of how off-grid solar helps households and small businesses cope with climate impacts by powering essential services, livelihoods and information.",
+    "zh": "研究离网光伏如何通过为基本服务、生计和信息供电，帮助家庭和小企业应对气候影响。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "560",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk rentan iklim yang sudah memanfaatkan surya di luar jaringan, lebih dari",
+      "en": "Climate vulnerable people already benefiting from off-grid solar, more than",
+      "zh": "已受益于离网光伏的气候脆弱人口（超过）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "685",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk dunia yang belum punya listrik menurut laporan",
+      "en": "People worldwide without electricity access as cited",
+      "zh": "报告引用的全球无电人口"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "312",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk tanpa listrik yang juga hidup di bawah garis kemiskinan ekstrem",
+      "en": "People without power who also live below the extreme poverty line",
+      "zh": "无电且生活在极端贫困线以下的人口"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "9",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Tambahan pendapatan pelanggan berkat paket energi surya dari perusahaan afiliasi GOGLA, 2010 sampai 2024 (perkiraan)",
+      "en": "Additional customer income from GOGLA affiliate solar energy kits, 2010 to 2024 (estimate)",
+      "zh": "2010至2024年GOGLA成员太阳能套件为客户带来的额外收入（估计）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "16",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Penghematan belanja energi pelanggan, 2010 sampai 2024 (perkiraan)",
+      "en": "Customer savings on energy spending, 2010 to 2024 (estimate)",
+      "zh": "2010至2024年客户能源支出节省（估计）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 17
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kontribusi surya di luar jaringan bagi ketahanan iklim belum banyak diakui investor, donor, dan pemerintah.",
+      "en": "The contribution of off-grid solar to climate resilience is still little recognised by investors, donors and governments.",
+      "zh": "离网光伏对气候韧性的贡献尚未得到投资者、捐助方和政府的充分认识。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Dalam survei pelanggan pompa air surya di Afrika Timur dan Selatan, 90 persen melaporkan pendapatan naik.",
+      "en": "In a survey of solar water pump customers in East and Southern Africa, 90 percent reported higher income.",
+      "zh": "东部和南部非洲太阳能水泵用户调查中，90%称收入增加。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Survei pelanggan lemari pendingin di luar jaringan di Afrika Timur menemukan 48 persen mengalami kenaikan pendapatan.",
+      "en": "A survey of off-grid refrigerator customers in East Africa found 48 percent had higher incomes.",
+      "zh": "东非离网冰箱用户调查发现48%收入增加。"
+     },
+     "hlm": 17
+    }
+   ]
+  },
+  {
+   "id": "ren21-asosiasi-gscdpv",
+   "judul": "Scaling-up Distributed Solar Power: Strategic Action for People and Climate",
+   "penerbit": "Global Solar Council",
+   "jenis_lembaga": "asosiasi",
+   "tanggal": "2023",
+   "url_pdf": "https://www.globalsolarcouncil.org/documents/11855/GSC_Scaling-up-distributed-solar-PV_Updated.pdf-compressed.pdf",
+   "url_hal": "https://www.globalsolarcouncil.org/resources/scaling-up-distributed-solar-power/",
+   "bahasa": "en",
+   "halaman": 53,
+   "wilayah": "dunia",
+   "topik": [
+    "surya",
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Perbandingan izin dan aturan surya terdistribusi, terutama PLTS atap, di dua belas pasar, dengan rekomendasi untuk memangkas hambatan sambungan jaringan dan prosedur.",
+    "en": "Comparison of permitting and rules for distributed solar, mainly rooftop, across twelve markets, with recommendations to cut grid connection and procedural barriers.",
+    "zh": "比较十二个市场分布式（主要为屋顶）光伏的审批与法规，并提出减少并网和程序障碍的建议。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "240",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi gabungan PLTS atap di sebelas negara yang disurvei",
+      "en": "Aggregated rooftop solar potential of eleven surveyed countries",
+      "zh": "十一个受访国家屋顶光伏总潜力"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "16,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya terdistribusi Italia saat survei",
+      "en": "Distributed solar capacity of Italy at the time of the survey",
+      "zh": "调查时意大利分布式光伏装机"
+     },
+     "tahun": 2022,
+     "jenis": "survei",
+     "hlm": 15
+    },
+    {
+     "nilai": "630",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan surya dunia per tahun yang diperlukan pada 2030 menurut skenario nol bersih IEA yang dikutip (proyeksi)",
+      "en": "Annual global solar additions needed by 2030 in the cited IEA net zero scenario (projection)",
+      "zh": "报告引用的IEA净零情景下2030年全球每年所需光伏新增（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "16",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Perkiraan pekerjaan dari segmen surya terdistribusi dunia pada 2050 (proyeksi)",
+      "en": "Estimated jobs from distributed solar worldwide by 2050 (projection)",
+      "zh": "到2050年全球分布式光伏就业估计（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Rumitnya sambungan jaringan, prosedur izin yang tidak seragam, dan dukungan dana yang kurang menjadi penghambat utama.",
+      "en": "Complex grid connection, uneven permitting procedures and weak financial support are the main barriers.",
+      "zh": "并网复杂、审批程序不统一和资金支持不足是主要障碍。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "GSC menyarankan layanan satu pintu dengan batas waktu wajib untuk izin PLTS atap.",
+      "en": "The GSC recommends one-stop shops with mandatory maximum processing times for rooftop solar permits.",
+      "zh": "GSC建议设立一站式服务并规定屋顶光伏审批的强制时限。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Tiap negara disarankan memasang target khusus untuk PLTS atap dan skema net metering.",
+      "en": "Countries are advised to set specific rooftop solar targets and adopt net metering.",
+      "zh": "建议各国设定屋顶光伏专项目标并采用净计量。"
+     },
+     "hlm": 6
+    }
+   ]
+  }
+ ]
+}

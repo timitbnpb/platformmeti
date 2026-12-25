@@ -4,7 +4,7 @@
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
+import { aktif, terbarukan, agregat, kanonik } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = join(AKAR, 'public', 'data');
@@ -121,7 +121,7 @@ export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)
 
   // 2a. hitungan ringkas harus nol selisih
   const panjang = {
-    proyek: d.proyek_terpadu ? kanonik(d.proyek_terpadu).length : daftar(d.proyek).length, organisasi: daftar(d.organisasi).length,
+    proyek: d.proyek_terpadu ? kanonik(d.proyek_terpadu).filter(aktif).length : daftar(d.proyek).length, organisasi: daftar(d.organisasi).length,
     orang: daftar(d.orang).length, regulasi: daftar(d.regulasi).length,
     program: daftar(d.program).length, berita: daftar(d.berita).length,
     video: daftar(d.video).length, keuangan: daftar(d.keuangan).length, karbon: daftar(d.karbon).length,
@@ -134,7 +134,7 @@ export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)
   // 2b. MW ringkas harus sama dengan agregat proyek kanonik (satu definisi: public/inti/agregat_proyek.js)
   const kartu = (d.ringkas.kartu ?? []).find((x) => x.kode === 'kapasitas');
   if (kartu && d.proyek_terpadu) {
-    const n = agregat(kanonik(d.proyek_terpadu)).mw;
+    const n = agregat(kanonik(d.proyek_terpadu).filter(aktif).filter(terbarukan)).mw;   // E-37
     if (n !== kartu.nilai) gagal.selisih_ringkas.push({ kunci: 'mw', ringkas: kartu.nilai, berkas: n, selisih: kartu.nilai - n });
   }
 
@@ -153,7 +153,7 @@ export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)
       peringatan.angka_bertentangan.push({
         topik: t, label: kunci.label.id, nilai_topik_mw: kunci.nilai,
         proyek_beroperasi_mw: Math.round(dalam), rasio: Number(rasio.toFixed(2)),
-        catatan: 'proyek.json tidak lengkap atau beda definisi (terpasang nasional vs proyek terlacak)',
+        catatan: 'Daftar proyek tidak lengkap atau beda definisi (terpasang nasional vs proyek terlacak)',
       });
     }
   }

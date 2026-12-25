@@ -141,14 +141,13 @@ function kutipHtml() {
   return `<figure class="rm-kutip"><blockquote><p>${esc(k.teks)}</p></blockquote><figcaption><b>${esc(k.oleh)}</b><span>${esc(k.konteks)}</span></figcaption></figure>`;
 }
 
-const sumberKartuHtml = (sb) => (!sb ? "" : `<p class="jm-bantu">${sb.url ? `<a href="${esc(sb.url)}" target="_blank" rel="noopener noreferrer">${esc(sb.sumber)}</a>` : esc(sb.sumber)}</p>`);
 
 function kondisiHtml() {
   const [u, ...lain] = D.MACET, num = (s) => parseFloat(String(s).replace(",", "."));
   const m = /(\d+(?:,\d+)?)\s*GW/.exec(u[2]), a = num(u[0]), b = m ? num(m[1]) : 0;
   const bar = (v, kt, kelas) => `<div class="rm-bt"><p>${esc(t(kt))}</p><div class="rm-bt-j jm-gx"><i class="rm-bt-i ${kelas}" data-v="${v}" data-maks="${Math.max(a, b)}" data-tip="${esc(t(kt) + ": " + t("rm.kond.gw", { n: angka(v, { desimal: 2 }) }))}"></i><b>${esc(t("rm.kond.gw", { n: angka(v, { desimal: 2 }) }))}</b></div></div>`;
-  const utama = `<div class="rm-bn rm-bn-utama rm-rv"><p class="rm-bn-j">${esc(t("rm.kond.utama"))}</p>${sumberKartuHtml(u[3])}${b ? `<p class="rm-kali">${esc(t("rm.kond.kali", { n: angka(b / a, { desimal: 1 }) }))}</p>` : ""}${b ? bar(a, "rm.kond.b_historis", "rm-bt-a") + bar(b, "rm.kond.b_butuh", "rm-bt-b") : `<p class="rm-m-angka">${angkaStr(u[0])}</p>`}<p class="rm-m-cat">${esc(u[2])}</p></div>`;
-  const sel = lain.map(([x, s, c, sb], i) => `<div class="rm-bn rm-bn-${i + 1} rm-rv"><p class="rm-m-angka">${angkaStr(x)}</p><p class="rm-m-satuan">${esc(s)}</p><p class="rm-m-cat">${esc(c)}</p>${sumberKartuHtml(sb)}</div>`).join("");
+  const utama = `<div class="rm-bn rm-bn-utama rm-rv"><p class="rm-bn-j">${esc(t("rm.kond.utama"))}</p>${b ? `<p class="rm-kali">${esc(t("rm.kond.kali", { n: angka(u[3] ? num(u[3]) : b / a, { desimal: 1 }) }))}</p>` : ""}${b ? bar(a, "rm.kond.b_historis", "rm-bt-a") + bar(b, "rm.kond.b_butuh", "rm-bt-b") : `<p class="rm-m-angka">${angkaStr(u[0])}</p>`}<p class="rm-m-cat">${esc(u[2])}</p></div>`;
+  const sel = lain.map(([x, s, c], i) => `<div class="rm-bn rm-bn-${i + 1} rm-rv"><p class="rm-m-angka">${angkaStr(x)}</p><p class="rm-m-satuan">${esc(s)}</p><p class="rm-m-cat">${esc(c)}</p></div>`).join("");
   return bab("kondisi", "", `${kepalaBag("grafik", "kondisi", t("rm.kond.j"), t("rm.kond.lead"))}<div class="rm-bento">${utama}${sel}</div><p class="rm-sumber">${esc(t("rm.sumber_versi", { tgl: tgl() }))}</p>`);
 }
 
@@ -160,6 +159,7 @@ function liniHtml() {
     ${p.tonggak.map(([k, tx]) => `<a class="rm-tg" href="#${p.id}" data-k="${k}" data-tip="${esc(K[k] + ": " + tx)}" aria-label="${esc(t("rm.lini.tonggak", { k: K[k], n: tx }))}"></a>`).join("")}</div>`;
   const grup = (kelas, kunci) => { const a = D.PROGRAM.filter((p) => p.kelas === kelas); return a.length ? `<div class="rm-grup" data-kelas="${kelas}"><p class="rm-grup-j">${esc(t(kunci))}</p>${a.map(baris).join("")}</div>` : ""; };
   return bab("linimasa", "rm-latar", `${kepalaBag("linimasa", "linimasa", t("rm.lini.j"), t("rm.lini.lead"))}
+    <p class="rm-sumber">${esc(t("rm.lini.ajuan"))}</p>
     <div class="rm-alat rm-rv">
       <div class="rm-seg" role="group" aria-label="${esc(t("rm.lini.saring"))}">${["semua", "Pasti", "Bersyarat"].map((s) => `<button type="button" data-saring="${s}" aria-pressed="${s === saring}">${esc(s === "semua" ? t("rm.lini.semua") : t("rm.v." + s))}</button>`).join("")}</div>
       <div class="rm-kendali">
@@ -275,11 +275,12 @@ const jalurHtml = (items) => `<ol class="rm-jalur rm-jalur-${Math.min(items.leng
 const risikoHtml = (r) => `<li class="rm-risiko"><div class="rm-risiko-atas"><p class="rm-tebal">${esc(r.risiko)}</p>${pil(r.tingkat)}</div><p class="rm-langkah-teks"><b>${esc(t("rm.d.langkah"))}</b>${esc(r.langkah)}</p></li>`;
 function tataHtml() {
   return bab("tata", "rm-latar", `${kepalaBag("denah", "tata", t("rm.tk.j"), t("rm.tk.lead"))}
+    <details class="rm-rinci rm-rv"><summary>${ikon("daftar", 18)}<span>${esc(t("rm.tk.rinci"))}</span></summary>
     ${jalurHtml(D.tataKelola.map((r) => ({ judul: r.ritme, isi: r.kegiatan, kecil: r.siapa, luaran: r.keluaran })))}
     <h3 class="rm-sub rm-rv">${esc(t("rm.sh.j"))}<span>${esc(t("rm.sh.lead"))}</span></h3>
     ${jalurHtml(D.seratusHari.map((s) => ({ judul: s.rentang, tebal: s.fokus, daftar: s.langkah, kecil: t("rm.sh.pemilik", { p: s.pemilik }) })))}
     <div class="rm-dua-kolom"><div><h3 class="rm-sub rm-rv">${esc(t("rm.ru.j"))}</h3><ul class="rm-risiko-daftar rm-rv">${D.risikoUmum.map(risikoHtml).join("")}</ul></div>
-    <div><h3 class="rm-sub rm-rv">${esc(t("rm.kp.j"))}</h3><ul class="rm-centang rm-rv">${D.keputusan.map((k) => `<li>${ikon("centang", 18)}<span>${esc(k)}</span></li>`).join("")}</ul></div></div>`);
+    <div><h3 class="rm-sub rm-rv">${esc(t("rm.kp.j"))}</h3><ul class="rm-centang rm-rv">${D.keputusan.map((k) => `<li>${ikon("centang", 18)}<span>${esc(k)}</span></li>`).join("")}</ul></div></div></details>`);
 }
 function masukanHtml() {
   return bab("masukan", "rm-gelap", `<div class="rm-ajak"><div class="rm-rv"><p class="rm-ey">${ikon("tanya", 16)}</p><p class="rm-nas-j">${esc(t("rm.um.j"))}</p><h2 id="masukanJ">${esc(t("rm.um.ajak"))}</h2><p class="rm-lead">${esc(t("rm.um.lead"))}</p>${sukaHtml("UMUM")}</div><div class="rm-rv">${diskusiHtml("UMUM")}</div></div>`);
@@ -390,25 +391,9 @@ function gerak(awal) {
   }
 }
 
-/* ---------- adegan scroll: linimasa menempel dan bilah masukan ---------- */
-const mqPanggung = matchMedia("(min-width: 1000px) and (min-height: 760px) and (prefers-reduced-motion: no-preference)");
-function aturPanggung() {
-  const el = $("linimasa"), nav = document.querySelector(".rm-nav");
-  if (!el) return;
-  el.classList.toggle("rm-panggung", mqPanggung.matches);
-  if (!mqPanggung.matches) return;
-  putar(false);
-  $("rmRingkas")?.setAttribute("aria-live", "off");
-  if (nav) el.style.setProperty("--rm-atas", `${(parseFloat(getComputedStyle(nav).top) || 0) + nav.offsetHeight}px`);
-}
 let rafGulir = 0;
 function gulirAdegan() {
   rafGulir = 0;
-  const el = $("linimasa");
-  if (el?.classList.contains("rm-panggung")) {
-    const r = el.getBoundingClientRect(), k = Math.round(Math.max(0, Math.min(1, -r.top / (r.height - innerHeight))) * 8);
-    if (k !== q) setQ(k);
-  }
   const m = $("masukan")?.getBoundingClientRect().top ?? 0;
   $("rmApung")?.classList.toggle("rm-tampil", scrollY > innerHeight * 0.7 && m > innerHeight * 0.6);
 }
@@ -426,7 +411,7 @@ function gambar(awal = false) {
   $("rmIsi").dataset.saring = saring;
   aturLini();
   gerak(awal);
-  aturPanggung(); gulirAdegan();
+  gulirAdegan();
   if (awal && !sudahHitung) { sudahHitung = true; hitungNaik(); }
   if (document.querySelector(".rm-dk[data-dk=UMUM]")) muatKomentar("UMUM");
 }
@@ -467,7 +452,6 @@ function pasang() {
   document.addEventListener("pointerover", (e) => sorotSeg(e, true)); document.addEventListener("pointerout", (e) => sorotSeg(e, false));
   addEventListener("hashchange", sinkronHash);
   addEventListener("scroll", () => { rafGulir ||= requestAnimationFrame(gulirAdegan); }, { passive: true });
-  mqPanggung.addEventListener("change", () => { aturPanggung(); gulirAdegan(); });
   document.addEventListener("jm:bahasa", () => {
     putar(false); gambar(); muatRingkas();
     const dlg = $("rmPanel");

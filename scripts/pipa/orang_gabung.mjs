@@ -18,11 +18,27 @@ function lebur(a, b) {
   return r;
 }
 
+// Orang yang sama dengan lembaga berbeda (diperiksa manual): id lama -> id yang dipertahankan, plus isian yang ikut pindah.
+export const ALIAS_TANGAN = {
+  ot_9e37031178: { ke: 'o_9e37031178', ringkasan: 'Tri Mumpuni adalah pelopor listrik mikrohidro untuk desa terpencil melalui IBEKA (Institut Bisnis dan Ekonomi Kerakyatan) dan Anggota Dewan Pengawas Masyarakat Energi Terbarukan Indonesia (METI).',
+    jabatan: { organisasi_id: 'l_1192cb8a15', organisasi: 'IBEKA (Institut Bisnis dan Ekonomi Kerakyatan)', jabatan: 'Pelopor listrik mikrohidro desa', mulai: null, selesai: null, kini: true, sumber_url: 'https://id.wikipedia.org/wiki/Tri_Mumpuni' } },
+};
+
 /** {baris, alias: {id_lama: id}, antrean}. Yang dipertahankan: id berawalan o_, lalu urutan asal. */
 export function gabungGanda(baris) {
   const per = new Map();
   for (const o of baris) (per.get(kunci(o.nama)) || per.set(kunci(o.nama), []).get(kunci(o.nama))).push(o);
   const alias = {}, antrean = [], hasil = new Map(), buang = new Set();
+  const perId = new Map(baris.map((o) => [o.id, o]));
+  for (const [lama, t] of Object.entries(ALIAS_TANGAN)) {
+    const a = perId.get(t.ke), b = perId.get(lama);
+    if (!a || !b) continue;
+    const r = { ...lebur(a, b), ringkasan: t.ringkasan };
+    delete r.ringkasan_otomatis;
+    r.jabatan = [...(r.jabatan || []), t.jabatan];
+    alias[lama] = a.id; buang.add(lama); hasil.set(a.id, r);
+    const grup = per.get(kunci(b.nama)); grup.splice(grup.indexOf(b), 1); grup.splice(grup.indexOf(a), 1, r);
+  }
   for (const grup of per.values()) {
     if (grup.length < 2) continue;
     const utama = [];

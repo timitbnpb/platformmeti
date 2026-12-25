@@ -76,13 +76,13 @@
     "id": "Komitmen JETP Indonesia (2026)",
     "en": "JETP Indonesia pledges (2026)"
    },
-   "nilai": 21.4,
+   "nilai": 21.8,
    "d": 1,
    "satuan": {
     "id": "miliar USD",
     "en": "USD billion"
    },
-   "sumber": "jp_rusak",
+   "sumber": "ekon",
    "est": false,
    "deret": null
   }
@@ -93,8 +93,8 @@
    "en": "Indonesian green sukuk reached USD 7.7 billion global and IDR 108.9 trillion domestic, but only 3.59 percent of 2025 allocations went to renewable energy."
   },
   {
-   "id": "Komitmen jauh lebih besar daripada uang tersalur: SDG Indonesia One baru merealisasikan sekitar 12 persen dan JETP USD 3,1 miliar dari USD 21,4 miliar disetujui.",
-   "en": "Commitments far exceed money disbursed: SDG Indonesia One has realised about 12 percent and JETP USD 3.1 billion of USD 21.4 billion is approved."
+   "id": "Komitmen jauh lebih besar daripada uang tersalur: SDG Indonesia One baru merealisasikan sekitar 12 persen dan JETP USD 3,1 miliar dari USD 21,8 miliar disetujui per Februari 2026.",
+   "en": "Commitments far exceed money disbursed: SDG Indonesia One has realised about 12 percent and JETP USD 3.1 billion of USD 21.8 billion was approved as of February 2026."
   },
   {
    "id": "TKBI memberi bahasa klasifikasi (hijau, transisi, tidak memenuhi) tetapi dikritik masih memiliki celah greenwashing.",
@@ -106,6 +106,14 @@
   "en": "Indonesia's renewable electricity share of 18.1 percent (2024) is far below Vietnam's 45.4 percent (2025), so green financing needs remain large."
  },
  "sumber": {
+  "ekon": {
+   "judul": "Pencapaian Proyek JETP 2026 (komitmen USD 21,8 miliar, Feb 2026)",
+   "penerbit": "Kemenko Perekonomian",
+   "url": "https://www.ekon.go.id/publikasi/detail/6800/pencapaian-proyek-jetp-2026-perkuat-arah-transisi-energi-dan-ketahanan-energi-nasional",
+   "tanggal": "2026-12-25",
+   "tahun": 2026,
+   "bukti": "resmi"
+  },
   "ed": {
    "judul": "Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)",
    "penerbit": "METI",
@@ -114,7 +122,7 @@
    "bukti": "editorial"
   },
   "pubfin": {
-   "judul": "IRENA Public Finance Database dan OECD DAC, penerima Indonesia, juta USD 2023 (public/data/keuangan_hijau.json)",
+   "judul": "IRENA Public Finance Database dan OECD DAC, penerima Indonesia, juta USD 2023",
    "penerbit": "IRENA dan OECD",
    "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
    "tanggal": "2026-11-08",
@@ -123,15 +131,15 @@
    "lisensi": "IRENA: pemakaian nonkomersial dengan atribusi (syarat penggunaan IRENA); pemakaian komersial perlu izin tertulis"
   },
   "pendanaan": {
-   "judul": "Tab Pendanaan METI: skema dan pendana (public/data/keuangan_hijau.json, skema dan pemberi; ringkasan kata pihak masing-masing, bukan angka terverifikasi)",
+   "judul": "Tab Pendanaan METI: skema dan pendana (skema dan pemberi; ringkasan kata pihak masing-masing, bukan angka terverifikasi)",
    "penerbit": "Platform Jaringan METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "ember": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity), baris ASEAN (public/data/keuangan_hijau.json, tetangga)",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity), baris ASEAN (tetangga)",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -140,7 +148,7 @@
    "lisensi": "CC BY 4.0"
   },
   "djppr": {
-   "judul": "Green Sukuk Allocation and Impact Report 2025 (alokasi per sektor, public/data/keuangan_hijau.json) dan agregat DJPPR (public/data/obligasi_hijau.json)",
+   "judul": "Green Sukuk Allocation and Impact Report 2025 (alokasi per sektor) dan agregat DJPPR",
    "penerbit": "DJPPR, Kementerian Keuangan",
    "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
    "tanggal": "2026-11-08",
@@ -156,7 +164,7 @@
    "bukti": "resmi"
   },
   "tkbi2": {
-   "judul": "FAQ Taksonomi untuk Keuangan Berkelanjutan Indonesia versi 2 (hanya judul dan keberadaan dokumen dibaca; rilis 11 Feb 2025 menurut ringkasan hasil pencarian)",
+   "judul": "FAQ Taksonomi untuk Keuangan Berkelanjutan Indonesia versi 2 (belum diverifikasi; dokumennya ada; rilis 11 Feb 2025, belum diverifikasi)",
    "penerbit": "OJK",
    "url": "https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Documents/FAQ%20Taksonomi%20untuk%20Keuangan%20Berkelanjutan%20Indonesia%20versi%202.pdf",
    "tanggal": "2026-11-08",
@@ -164,7 +172,7 @@
    "bukti": "resmi"
   },
   "tkbi_hapus": {
-   "judul": "Hapus Kategori Kuning dan Merah di TKBI, Melunak? Ini Kata OJK (hanya judul dibaca)",
+   "judul": "Hapus Kategori Kuning dan Merah di TKBI, Melunak? Ini Kata OJK (belum diverifikasi)",
    "penerbit": "KabarBursa",
    "url": "https://www.kabarbursa.com/market-hari-ini/hapus-kategori-kuning-dan-merah-di-tkbi-melunak-ini-kata-ojk",
    "tanggal": "2026-11-08",
@@ -172,7 +180,7 @@
    "bukti": "media"
   },
   "tkbi_krit": {
-   "judul": "Taksonomi Keuangan Berkelanjutan Masih Punya Celah Greenwashing (20 Mei 2024; kritik TuK Indonesia dan IESR dari ringkasan hasil pencarian)",
+   "judul": "Taksonomi Keuangan Berkelanjutan Masih Punya Celah Greenwashing (20 Mei 2024; kritik TuK Indonesia dan IESR, belum diverifikasi)",
    "penerbit": "Kompas.com",
    "url": "https://lestari.kompas.com/read/2024/05/20/130000086/taksonomi-keuangan-berkelanjutan-masih-punya-celah-greenwashing-",
    "tanggal": "2026-11-08",
@@ -188,7 +196,7 @@
    "bukti": "media"
   },
   "gs_2018": {
-   "judul": "Indonesia sukuk gives fillip to nascent green market (green sukuk berdaulat pertama USD 1,25 miliar; dari ringkasan hasil pencarian)",
+   "judul": "Indonesia sukuk gives fillip to nascent green market (green sukuk berdaulat pertama USD 1,25 miliar; belum diverifikasi)",
    "penerbit": "GlobalCapital",
    "url": "https://www.globalcapital.com/article/28msrwf3i64sdcc3s6mq2/asia/indonesia-sukuk-gives-fillip-to-nascent-green-market",
    "tanggal": "2026-11-08",
@@ -196,15 +204,15 @@
    "bukti": "media"
   },
   "sio": {
-   "judul": "Indonesia secures USD 3.29 billion via SDG Indonesia One (13 Jun 2025)",
-   "penerbit": "ANTARA",
-   "url": "https://en.antaranews.com/news/359153/homepage-v2.html",
+   "judul": "Indonesia Tarik Investasi Rp 305 Triliun dengan Skema ESG (SDG Indonesia One USD 3,29 miliar, 13 Jun 2025)",
+   "penerbit": "Katadata",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/684b68ba4df2e/indonesia-tarik-investasi-rp-305-triliun-dengan-skema-esg",
    "tanggal": "2026-11-08",
    "tahun": 2025,
    "bukti": "media"
   },
   "sio_oecd": {
-   "judul": "SDG Indonesia One: integrated funding platform for sustainable infrastructure development (studi kasus blended finance; USD 3,3 miliar dari 37 mitra menurut ringkasan hasil pencarian)",
+   "judul": "SDG Indonesia One: integrated funding platform for sustainable infrastructure development (studi kasus blended finance; USD 3,3 miliar dari 37 mitra, belum diverifikasi)",
    "penerbit": "OECD",
    "url": "https://www.oecd.org/en/publications/blended-finance-case-studies_2fb90b9a-en/sdg-indonesia-one-integrated-funding-platform-for-sustainable-infrastructure-development_f083f580-en.html",
    "tanggal": "2026-11-08",
@@ -212,7 +220,7 @@
    "bukti": "kajian"
   },
   "smi": {
-   "judul": "PT SMI's journey in strengthening Indonesia's sustainable development (30 Jan 2026; komitmen Rp36,02 triliun dan nilai proyek kumulatif Rp1,166 kuadriliun per Nov 2025; dari ringkasan hasil pencarian)",
+   "judul": "PT SMI's journey in strengthening Indonesia's sustainable development (30 Jan 2026; komitmen Rp36,02 triliun dan nilai proyek kumulatif Rp1,166 kuadriliun per Nov 2025; belum diverifikasi)",
    "penerbit": "The Jakarta Post",
    "url": "https://www.thejakartapost.com/business/2026/01/30/pt-smis-journey-in-strengthening-indonesias-sustainable-development",
    "tanggal": "2026-11-08",
@@ -220,7 +228,7 @@
    "bukti": "media"
   },
   "ijen": {
-   "judul": "President Prabowo inaugurates Ijen Geothermal Power Plant, a renewable energy project supported by PT SMI (26 Jun 2025; fasilitas pembiayaan USD 144,9 juta; dari ringkasan hasil pencarian)",
+   "judul": "President Prabowo inaugurates Ijen Geothermal Power Plant, a renewable energy project supported by PT SMI (26 Jun 2025; fasilitas pembiayaan USD 144,9 juta; belum diverifikasi)",
    "penerbit": "Kyodo News PR Wire",
    "url": "https://kyodonewsprwire.jp/release/202506261283",
    "tanggal": "2026-11-08",
@@ -229,14 +237,14 @@
   },
   "arkora": {
    "judul": "IIF beri penjaminan hingga Rp645 miliar untuk sukuk berwawasan lingkungan PT Arkora Hydro (25 Mei 2026)",
-   "penerbit": "ANTARA",
-   "url": "https://www.antaranews.com/berita/5581897",
+   "penerbit": "Kontan",
+   "url": "https://keuangan.kontan.co.id/news/iif-gandeng-arkora-hydro-dorong-pembiayaan-energi-terbarukan-lewat-sukuk-hijau",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "media"
   },
   "in_rbi": {
-   "judul": "RBI details maiden sovereign green bond sales worth Rs 16,000 crore (tranche pertama 25 Jan 2023 Rs 8.000 crore: 5 tahun 7,10 persen dan 10 tahun 7,29 persen; dari ringkasan hasil pencarian)",
+   "judul": "RBI details maiden sovereign green bond sales worth Rs 16,000 crore (tranche pertama 25 Jan 2023 Rs 8.000 crore: 5 tahun 7,10 persen dan 10 tahun 7,29 persen; belum diverifikasi)",
    "penerbit": "Business Standard",
    "url": "https://bsppd.business-standard.com/article/economy-policy/rbi-details-maiden-sovereign-green-bond-sales-worth-rs-16-000-crore-123010600906_1.html",
    "tanggal": "2026-11-08",
@@ -260,7 +268,7 @@
    "bukti": "media"
   },
   "vn_obl": {
-   "judul": "Green bond market gathers momentum (Jun 2025; kumulatif sekitar USD 1,34 miliar menurut FiinRatings, dari ringkasan hasil pencarian)",
+   "judul": "Green bond market gathers momentum (Jun 2025; kumulatif sekitar USD 1,34 miliar menurut FiinRatings, belum diverifikasi)",
    "penerbit": "Vietstock",
    "url": "https://en.vietstock.vn/2025/06/green-bond-market-gathers-momentum-971-613827.htm",
    "tanggal": "2026-11-08",
@@ -268,7 +276,7 @@
    "bukti": "media"
   },
   "vn_hukum": {
-   "judul": "Fragmented legalities impede green bonds (Jun 2025; hanya judul dibaca)",
+   "judul": "Fragmented legalities impede green bonds (Jun 2025; belum diverifikasi)",
    "penerbit": "Vietstock",
    "url": "https://en.vietstock.vn/2025/06/fragmented-legalities-impede-green-bonds-974-613505.htm",
    "tanggal": "2026-11-08",
@@ -292,7 +300,7 @@
    "bukti": "media"
   },
   "ieefa": {
-   "judul": "Building credibility in Indonesia's energy transition (Feb 2026; USD 3,1 miliar disetujui; dari ringkasan hasil pencarian)",
+   "judul": "Building credibility in Indonesia's energy transition (Feb 2026; USD 3,1 miliar disetujui; belum diverifikasi)",
    "penerbit": "IEEFA",
    "url": "https://ieefa.org/sites/default/files/2026-02/IEEFA%20Briefing%20Note_Building%20credibility%20in%20Indonesia%27s%20energy%20transition_February2026.pdf",
    "tanggal": "2026-11-08",
@@ -300,9 +308,9 @@
    "bukti": "kajian"
   },
   "direktori": {
-   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)",
+   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -415,8 +423,8 @@
       "en": "What is SDG Indonesia One?"
      },
      "j": {
-      "id": "Platform pendanaan campuran sejak 2018, dikelola PT SMI di bawah Kemenkeu, dengan USD 3,29 miliar investasi terjamin dan 38 mitra (ANTARA, 13 Jun 2025).",
-      "en": "A blended funding platform since 2018 run by PT SMI under the Finance Ministry, with USD 3.29 billion secured and 38 partners (ANTARA, 13 Jun 2025)."
+      "id": "Platform pendanaan campuran sejak 2018, dikelola PT SMI di bawah Kemenkeu, dengan USD 3,29 miliar investasi terjamin dan 38 mitra (Katadata, 13 Jun 2025).",
+      "en": "A blended funding platform since 2018 run by PT SMI under the Finance Ministry, with USD 3.29 billion secured and 38 partners (Katadata, 13 Jun 2025)."
      },
      "bab": 3
     },
@@ -437,8 +445,8 @@
       "en": "How much is JETP money?"
      },
      "j": {
-      "id": "Komitmen USD 21,4 miliar, USD 3,1 miliar disetujui, dan hanya 2,6 persen hibah (The Conversation; IEEFA). Rincian ada di topik Transisi berkeadilan.",
-      "en": "Pledges of USD 21.4 billion, USD 3.1 billion approved and only 2.6 percent grants (The Conversation; IEEFA). Details are in the Just transition topic."
+      "id": "Komitmen USD 21,8 miliar, USD 3,1 miliar disetujui per Februari 2026, dan hanya 2,6 persen hibah (Kemenko Perekonomian; IEEFA). Rincian ada di topik Transisi berkeadilan.",
+      "en": "Pledges of USD 21.8 billion, USD 3.1 billion approved as of February 2026 and only 2.6 percent grants (Coordinating Economic Ministry; IEEFA). Details are in the Just transition topic."
      },
      "bab": 19
     },
@@ -470,7 +478,7 @@
       "en": "What is a government guarantee for power projects?"
      },
      "j": {
-      "id": "Permen Kemenkeu 5/2025 mengatur tata cara pemberian penjaminan pemerintah dan penanggungan risiko untuk proyek ketenagalistrikan dan energi baru (judul regulasi).",
+      "id": "Permen Kemenkeu 5/2025 mengatur tata cara pemberian penjaminan pemerintah dan penanggungan risiko untuk proyek ketenagalistrikan dan energi baru (menurut judul peraturannya).",
       "en": "Finance Ministry Reg. 5/2025 governs government guarantees and risk coverage for electricity and new-energy projects (regulation title)."
      },
      "bab": 10
@@ -525,8 +533,8 @@
       "en": "Where do I find funding schemes I can apply for?"
      },
      "j": {
-      "id": "Di tab Pendanaan METI (public/data/pendanaan.json): 24 skema dan 314 entri proyek berpendana; tabel bab Pembiayaan memuat 15 skema dengan id.",
-      "en": "In the METI Funding tab (public/data/pendanaan.json): 24 schemes and 314 funded project entries; the Financing chapter table lists 15 schemes with ids."
+      "id": "Di tab Pendanaan METI: 24 skema dan 314 entri proyek berpendana; tabel bab Pembiayaan memuat 15 skema dengan id.",
+      "en": "In the METI Funding tab: 24 schemes and 314 funded project entries; the Financing chapter table lists 15 schemes with ids."
      },
      "bab": 19
     }
@@ -942,8 +950,8 @@
    ],
    "contoh": [
     {
-     "id": "SDG Indonesia One: USD 396 juta / USD 3.290 juta = sekitar 12 persen terealisasi (EST; dua angka dari satu laporan ANTARA, 13 Jun 2025).",
-     "en": "SDG Indonesia One: USD 396 million / USD 3,290 million = about 12 percent realised (EST; two figures from one ANTARA report, 13 Jun 2025)."
+     "id": "SDG Indonesia One: USD 396 juta / USD 3.290 juta = sekitar 12 persen terealisasi (EST; dua angka dari satu laporan Katadata, 13 Jun 2025).",
+     "en": "SDG Indonesia One: USD 396 million / USD 3,290 million = about 12 percent realised (EST; two figures from one Katadata report, 13 Jun 2025)."
     },
     {
      "id": "India: tranche pertama obligasi hijau berdaulat diprediksi sekitar 6 bps di bawah patokan (CEEW); greenium tidak tetap antarlelang karena tranche kedua menyempit.",
@@ -1265,8 +1273,8 @@
     }
    ],
    "catatan": {
-    "id": "Basis IRENA dan OECD; tahun tanpa data ditulis nol. Jumlah kumulatif 2000 sampai 2024: terbarukan sekitar 8.704 juta USD, fosil sekitar 11.244 juta USD (EST, jumlah tahunan dari berkas repo).",
-    "en": "IRENA and OECD base; years without data are shown as zero. Cumulative 2000 to 2024: renewables about USD 8,704 million, fossil about USD 11,244 million (EST, annual sums from the repo file)."
+    "id": "Basis IRENA dan OECD; tahun tanpa data ditulis nol. Jumlah kumulatif 2000 sampai 2024: terbarukan sekitar 8.704 juta USD, fosil sekitar 11.244 juta USD (EST, jumlah tahunan dari data METI).",
+    "en": "IRENA and OECD base; years without data are shown as zero. Cumulative 2000 to 2024: renewables about USD 8,704 million, fossil about USD 11,244 million (EST, annual sums from METI data)."
    }
   },
   "8": {
@@ -1293,7 +1301,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "EBT dalam listrik (persen)",
+      "id": "Energi terbarukan dalam listrik (persen)",
       "en": "Renewables in electricity (percent)"
      },
      "num": true,
@@ -1497,7 +1505,7 @@
       "id": "Pengelola SDG Indonesia One dan penyedia pembiayaan (contoh PLTP Ijen USD 144,9 juta)",
       "en": "Manager of SDG Indonesia One and financier (e.g. Ijen geothermal USD 144.9 million)"
      },
-     "rujuk": "ANTARA, 13 Jun 2025; Kyodo, 26 Jun 2025",
+     "rujuk": "Katadata, 13 Jun 2025; Kyodo, 26 Jun 2025",
      "id": null,
      "mw": null
     },
@@ -1507,7 +1515,7 @@
       "id": "Penjamin sukuk Arkora Hydro hingga Rp645 miliar",
       "en": "Guarantor of the Arkora Hydro sukuk up to IDR 645 billion"
      },
-     "rujuk": "ANTARA, 25 Mei 2026",
+     "rujuk": "Kontan, 25 Mei 2026",
      "id": null,
      "mw": null
     },
@@ -1529,7 +1537,7 @@
       "id": "Penerbit sukuk negara, pemberi penjaminan pemerintah (Permen 5/2025)",
       "en": "Issuer of sovereign sukuk and giver of government guarantees (Reg. 5/2025)"
      },
-     "rujuk": "DJPPR; regulasi repo",
+     "rujuk": "DJPPR; regulasi METI",
      "mw": null
     },
     {
@@ -1672,7 +1680,7 @@
       "en": "Main offtaker and borrower for transmission"
      },
      "rujuk": "Direktori METI",
-     "mw": 9025.2
+     "mw": 8625.2
     },
     {
      "nama": "PT Pertamina Geothermal Energy Tbk",
@@ -1975,7 +1983,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://investasi.kontan.co.id/news/green-bond-pertamina-geothermal-pgeo-oversubscribed-825-kali",
-     "id": null
+     "id": "pd_ob_pge_green_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2038,7 +2046,7 @@
      "tahun": "2022",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_pbsg001_2022"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2047,7 +2055,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_pbsg001_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2056,7 +2064,7 @@
      "tahun": "2024",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_pbsg001_2024"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2065,7 +2073,7 @@
      "tahun": "2019",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st006_2019"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2074,7 +2082,7 @@
      "tahun": "2020",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st007_2020"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2083,7 +2091,7 @@
      "tahun": "2021",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st008_2021"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2092,7 +2100,7 @@
      "tahun": "2022",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st009_2022"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2101,7 +2109,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st010t4_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2110,7 +2118,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st011t4_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2119,7 +2127,7 @@
      "tahun": "2024",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st012t4_2024"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2128,7 +2136,7 @@
      "tahun": "2024",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st013t4_2024"
     },
     {
      "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
@@ -2137,7 +2145,7 @@
      "tahun": "2018",
      "tautan": "Sumber",
      "url": "https://www.ptsmi.co.id/green-bonds",
-     "id": null
+     "id": "pd_ob_smi_green_2018_a"
     },
     {
      "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
@@ -2146,7 +2154,7 @@
      "tahun": "2018",
      "tautan": "Sumber",
      "url": "https://www.ptsmi.co.id/green-bonds",
-     "id": null
+     "id": "pd_ob_smi_green_2018_b"
     },
     {
      "penerbit": "Star Energy Geothermal Salak Ltd dan Star Energy Geothermal Darajat II Ltd (Barito Pacific)",
@@ -2155,7 +2163,7 @@
      "tahun": "2020",
      "tautan": "Sumber",
      "url": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/",
-     "id": null
+     "id": "pd_ob_star_salak_darajat_t1_2020"
     },
     {
      "penerbit": "Star Energy Geothermal Salak Ltd dan Star Energy Geothermal Darajat II Ltd (Barito Pacific)",
@@ -2164,12 +2172,12 @@
      "tahun": "2020",
      "tautan": "Sumber",
      "url": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/",
-     "id": null
+     "id": "pd_ob_star_salak_darajat_t2_2020"
     }
    ],
    "catatan": {
-    "id": "Dari public/data/obligasi_hijau.json. Nilai kosong berarti sumber tidak menyebut nilai. Penerbitan swasta lain tidak dipanen.",
-    "en": "From public/data/obligasi_hijau.json. A blank value means the source does not state it. Other private issuances were not harvested."
+    "id": "Dari data METI. Nilai kosong berarti sumber tidak menyebut nilai. Penerbitan swasta lain belum tercakup.",
+    "en": "From METI data. A blank value means the source does not state it. Other private issuances were not harvested."
    }
   },
   "11": {
@@ -2180,7 +2188,7 @@
    ],
    "paragraf": [
     {
-     "id": "Green sukuk domestik Rp108,9 triliun dan global USD 7,7 miliar (Gubernur BI, 14 Okt 2026). Alokasi sukuk hijau 2025 ke energi terbarukan USD 414,3 juta (3.59 persen) dan efisiensi energi USD 317,2 juta (2.75 persen) menurut laporan DJPPR.",
+     "id": "Green sukuk domestik Rp108,9 triliun dan global USD 7,7 miliar (Gubernur BI, 14 Okt 2026). Alokasi sukuk hijau 2025 ke energi terbarukan USD 414,3 juta (3,59 persen) dan efisiensi energi USD 317,2 juta (2,75 persen) menurut laporan DJPPR.",
      "en": "Domestic green sukuk IDR 108.9 trillion and global USD 7.7 billion (BI Governor, 14 Oct 2026). The 2025 green sukuk allocation went USD 414.3 million (3.59 percent) to renewable energy and USD 317.2 million (2.75 percent) to energy efficiency per the DJPPR report."
     },
     {
@@ -2372,8 +2380,8 @@
     }
    ],
    "catatan": {
-    "id": "Dasar hukum TKBI: UU 21/2011 tentang OJK dan UU 4/2023 tentang P2SK (menurut halaman OJK); keduanya tidak ada di basis regulasi repo. POJK keuangan berkelanjutan juga tidak ada di basis ini.",
-    "en": "The TKBI legal basis: Law 21/2011 on OJK and Law 4/2023 on P2SK (per the OJK page); neither is in the repo regulation base. OJK sustainable finance regulations are also not in this base."
+    "id": "Dasar hukum TKBI: UU 21/2011 tentang OJK dan UU 4/2023 tentang P2SK (menurut halaman OJK); keduanya tidak ada di basis regulasi METI. POJK keuangan berkelanjutan juga tidak ada di basis data METI.",
+    "en": "The TKBI legal basis: Law 21/2011 on OJK and Law 4/2023 on P2SK (per the OJK page); neither is in the METI regulation base. OJK sustainable finance regulations are also not in the METI database."
    }
   },
   "13": {
@@ -2445,8 +2453,8 @@
     {
      "tanggal": "2025-02-11",
      "judul": {
-      "id": "OJK merilis TKBI versi 2 (menurut ringkasan hasil pencarian; dokumen FAQ versi 2 ada)",
-      "en": "OJK releases TKBI version 2 (per a search summary; the version 2 FAQ document exists)"
+      "id": "OJK merilis TKBI versi 2 (belum diverifikasi; dokumen FAQ versi 2 ada)",
+      "en": "OJK releases TKBI version 2 (not yet verified; the version 2 FAQ document exists)"
      },
      "url": "https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Documents/FAQ%20Taksonomi%20untuk%20Keuangan%20Berkelanjutan%20Indonesia%20versi%202.pdf"
     },
@@ -2464,7 +2472,7 @@
       "id": "SDG Indonesia One diumumkan menghimpun USD 3,29 miliar",
       "en": "SDG Indonesia One announced to have secured USD 3.29 billion"
      },
-     "url": "https://en.antaranews.com/news/359153/homepage-v2.html"
+     "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/684b68ba4df2e/indonesia-tarik-investasi-rp-305-triliun-dengan-skema-esg"
     },
     {
      "tanggal": "2025-06-26",
@@ -2488,7 +2496,7 @@
       "id": "IIF menjamin sukuk berwawasan lingkungan Arkora Hydro hingga Rp645 miliar",
       "en": "IIF guarantees Arkora Hydro's sustainability sukuk up to IDR 645 billion"
      },
-     "url": "https://www.antaranews.com/berita/5581897"
+     "url": "https://keuangan.kontan.co.id/news/iif-gandeng-arkora-hydro-dorong-pembiayaan-energi-terbarukan-lewat-sukuk-hijau"
     },
     {
      "tanggal": "2026-07-02",
@@ -2527,11 +2535,11 @@
      "en": "Borrower duty: government foreign loans use the Bappenas Green Book list (sk_greenbook in the directory)."
     },
     {
-     "id": "Penjaminan: Permen Kemenkeu 5/2025 mengatur tata cara penjaminan pemerintah dan penanggungan risiko (judul regulasi).",
+     "id": "Penjaminan: Permen Kemenkeu 5/2025 mengatur tata cara penjaminan pemerintah dan penanggungan risiko (menurut judul peraturannya).",
      "en": "Guarantees: Finance Ministry Reg. 5/2025 governs government guarantees and risk coverage (regulation title)."
     },
     {
-     "id": "Karbon: Perpres 110/2025 dan POJK 10/2026 mengatur nilai ekonomi karbon dan perdagangan karbon yang dapat menambah arus kas proyek (judul regulasi).",
+     "id": "Karbon: Perpres 110/2025 dan POJK 10/2026 mengatur nilai ekonomi karbon dan perdagangan karbon yang dapat menambah arus kas proyek (menurut judul peraturannya).",
      "en": "Carbon: Perpres 110/2025 and OJK Reg. 10/2026 govern carbon economic value and carbon trading that can add project cash flow (regulation titles)."
     },
     {
@@ -2543,8 +2551,8 @@
      "en": "Non-fiscal incentives: access to blended platforms such as SDG Indonesia One and IIF guarantees."
     },
     {
-     "id": "Sanksi: pelanggaran pelaporan efek mengikuti kewenangan OJK; rincian tidak dibaca di naskah ini.",
-     "en": "Sanctions: securities reporting breaches fall under OJK authority; detail is not read in this text."
+     "id": "Sanksi: pelanggaran pelaporan efek mengikuti kewenangan OJK; rincian belum ditinjau.",
+     "en": "Sanctions: securities reporting breaches fall under OJK authority; detail is not reviewed."
     },
     {
      "id": "Kewajiban kepatuhan taksonomi: TKBI bersifat panduan klasifikasi; apakah wajib dibahas di bab Isu (TKBI wajib atau tidak ada di FAQ).",
@@ -2848,8 +2856,8 @@
     }
    ],
    "catatan": {
-    "id": "Brasil, Tiongkok, dan negara ASEAN lain tidak dibaca.",
-    "en": "Brazil, China and other ASEAN countries were not read."
+    "id": "Brasil, Tiongkok, dan negara ASEAN lain belum ditinjau.",
+    "en": "Brazil, China and other ASEAN countries were not reviewed."
    }
   },
   "21": {
@@ -2890,8 +2898,8 @@
    ],
    "paragraf": [
     {
-     "id": "JETP (USD 21,4 miliar, mitra AS, Inggris, Jepang, dan Uni Eropa), ETM ADB, dan kerja sama PT SMI dengan Badan Pembangunan Prancis (AFD) yang diperpanjang pada 2025 (judul Katadata). Rincian JETP dan ETM ada di topik Transisi berkeadilan.",
-     "en": "JETP (USD 21.4 billion, partners the US, UK, Japan and the EU), ADB's ETM, and PT SMI's cooperation with the French development agency (AFD), renewed in 2025 (Katadata headline). JETP and ETM details are in the Just transition topic."
+     "id": "JETP (USD 21,8 miliar, mitra AS, Inggris, Jepang, dan Uni Eropa), ETM ADB, dan kerja sama PT SMI dengan Badan Pembangunan Prancis (AFD) yang diperpanjang pada 2025 (judul Katadata). Rincian JETP dan ETM ada di topik Transisi berkeadilan.",
+     "en": "JETP (USD 21.8 billion, partners the US, UK, Japan and the EU), ADB's ETM, and PT SMI's cooperation with the French development agency (AFD), renewed in 2025 (Katadata headline). JETP and ETM details are in the Just transition topic."
     }
    ]
   },
@@ -3055,8 +3063,8 @@
     }
    ],
    "catatan": {
-    "id": "Dari Tab Pendanaan METI (public/data/keuangan_hijau.json); uraian tiap skema ditulis pemberinya dan belum diverifikasi independen.",
-    "en": "From the METI Funding tab (public/data/keuangan_hijau.json); each scheme's description is written by its provider and not independently verified."
+    "id": "Dari Tab Pendanaan METI; uraian tiap skema ditulis pemberinya dan belum diverifikasi independen.",
+    "en": "From the METI Funding tab; each scheme's description is written by its provider and not independently verified."
    }
   },
   "25": {
@@ -3129,7 +3137,7 @@
       "en": "Arkora Hydro sukuk: IIF guarantee"
      },
      "nilai": "hingga Rp645 miliar",
-     "sumber": "ANTARA, 25 Mei 2026"
+     "sumber": "Kontan, 25 Mei 2026"
     },
     {
      "pos": {
@@ -3150,7 +3158,7 @@
      },
      "sumber": {
       "id": "Siaran PR Newswire 2025 via ringkasan pencarian",
-      "en": "PR Newswire release 2025 via search summary"
+      "en": "PR Newswire release 2025 via not yet verified"
      }
     },
     {
@@ -3159,8 +3167,19 @@
       "en": "Recorded funder: World Bank (IBRD/IDA)"
      },
      "nilai": {
-      "id": "USD 9,92 miliar, 33 proyek",
-      "en": "USD 9.92 billion, 33 projects"
+      "id": "USD 10,52 miliar, 34 proyek",
+      "en": "USD 10.52 billion, 34 projects"
+     },
+     "sumber": "Tab Pendanaan METI"
+    },
+    {
+     "pos": {
+      "id": "Pendana tercatat: Investor pasar modal",
+      "en": "Recorded funder: Investor pasar modal"
+     },
+     "nilai": {
+      "id": "USD 8,53 miliar, 19 proyek",
+      "en": "USD 8.53 billion, 19 projects"
      },
      "sumber": "Tab Pendanaan METI"
     },
@@ -3177,17 +3196,6 @@
     },
     {
      "pos": {
-      "id": "Pendana tercatat: Investor pasar modal",
-      "en": "Recorded funder: Investor pasar modal"
-     },
-     "nilai": {
-      "id": "USD 3,2 miliar, 5 proyek",
-      "en": "USD 3.2 billion, 5 projects"
-     },
-     "sumber": "Tab Pendanaan METI"
-    },
-    {
-     "pos": {
       "id": "Pendana tercatat: Federal Ministry for Economic Cooperation and Development (BMZ)",
       "en": "Recorded funder: Federal Ministry for Economic Cooperation and Development (BMZ)"
      },
@@ -3199,8 +3207,8 @@
     }
    ],
    "catatan": {
-    "id": "Angka PT SMI bersumber siaran perusahaan atau ringkasan hasil pencarian dan kurang terverifikasi; baris pendana dari Tab Pendanaan METI belum diverifikasi independen.",
-    "en": "PT SMI figures come from company releases or search summaries and are less verified; funder rows from the METI Funding tab are not independently verified."
+    "id": "Angka PT SMI bersumber siaran perusahaan atau belum diverifikasi dan kurang terverifikasi; baris pendana dari Tab Pendanaan METI belum diverifikasi independen.",
+    "en": "PT SMI figures come from company releases or unverified sources and are less verified; funder rows from the METI Funding tab are not independently verified."
    }
   },
   "29": {
@@ -3219,12 +3227,12 @@
      "en": "Greenwashing and the TKBI: the TKBI replaces red, yellow and green with does not meet classification, transition and green (OJK; KabarBursa headline). TuK Indonesia says merging yellow and red into transition blurs classification, and IESR sees greenwashing gaps (Kompas, 20 May 2024)."
     },
     {
-     "id": "Komitmen versus uang: hanya 2,6 persen komitmen JETP berupa hibah dan sekitar 50 paket pendanaan membuat belanja sulit dilacak (The Conversation). Di Vietnam, biaya penerbitan obligasi hijau jauh lebih tinggi sementara bunga tidak jauh berbeda (ringkasan hasil pencarian).",
-     "en": "Pledges versus money: only 2.6 percent of JETP pledges are grants and about 50 funding packages make spending hard to track (The Conversation). In Vietnam green bond issuance costs are much higher while interest rates do not differ much (search summary)."
+     "id": "Komitmen versus uang: hanya 2,6 persen komitmen JETP berupa hibah dan sekitar 50 paket pendanaan membuat belanja sulit dilacak (The Conversation). Di Vietnam, biaya penerbitan obligasi hijau jauh lebih tinggi sementara bunga tidak jauh berbeda (belum diverifikasi).",
+     "en": "Pledges versus money: only 2.6 percent of JETP pledges are grants and about 50 funding packages make spending hard to track (The Conversation). In Vietnam green bond issuance costs are much higher while interest rates do not differ much (not yet verified)."
     },
     {
-     "id": "Kontroversi 3, JETP: komitmen atau uang tersalur. Pemerintah dan mitra menekankan paket yang disetujui; IEEFA dan The Conversation menilai pencairan jauh di bawah komitmen USD 21,4 miliar. Angka resmi pencairan belum terbaca dari laman Sekretariat JETP (laporan 2025 tersedia di sana tetapi berkasnya tidak terbaca otomatis).",
-     "en": "Controversy 3, JETP: pledge or money disbursed. Government and partners stress approved packages; IEEFA and The Conversation judge disbursement far below the USD 21.4 billion pledge. The official disbursement figure could not be read from the JETP Secretariat site (the 2025 report is listed there but the file could not be read automatically)."
+     "id": "Kontroversi 3, JETP: komitmen atau uang tersalur. Pemerintah dan mitra menekankan paket yang disetujui; IEEFA dan The Conversation menilai pencairan jauh di bawah komitmen USD 21,8 miliar. Angka resmi pencairan belum terbaca dari laman Sekretariat JETP (laporan 2025 tersedia di sana tetapi berkasnya tidak terbaca otomatis).",
+     "en": "Controversy 3, JETP: pledge or money disbursed. Government and partners stress approved packages; IEEFA and The Conversation judge disbursement far below the USD 21.8 billion pledge. The official disbursement figure could not be read from the JETP Secretariat site (the 2025 report is listed there but the file could not be read automatically)."
     },
     {
      "id": "Kontroversi 4, pinjaman atau hibah. Pendukung pinjaman: cepat dan skala besar. Penolak: menambah utang proyek yang manfaatnya publik. Hipotesis METI: porsi hibah teknis untuk persiapan proyek menentukan jumlah proyek yang layak bank.",
@@ -3238,7 +3246,8 @@
    "sumber": [
     "jp_rusak",
     "vn_news",
-    "tkbi"
+    "tkbi",
+    "ekon"
    ],
    "kolom": [
     {
@@ -3468,7 +3477,7 @@
      }
     },
     {
-     "judul": "PERMEN 12/2025: Pajak Pertambahan Nilai Atas Kendaraan Bermotor Listrik Berbasis Baterai Roda Empat Tertentu dan Kendaraan Bermotor Listrik Berbasis Baterai Bus Tertentu Serta Pajak Penjualan Atas Barang Mewah Atas Penyerahan Barang Kena Pajak Yang Tergolong Mewah Berupa Kendaraan Bermotor Roda Empat Emisi Karbon Rendah Listrik Tertentu Yang Ditanggung Pemerintah Tahun Anggaran 2025",
+     "judul": "Permen 12/2025: Pajak Pertambahan Nilai Atas Kendaraan Bermotor Listrik Berbasis Baterai Roda Empat Tertentu dan Kendaraan Bermotor Listrik Berbasis Baterai Bus Tertentu Serta Pajak Penjualan Atas Barang Mewah Atas Penyerahan Barang Kena Pajak Yang Tergolong Mewah Berupa Kendaraan Bermotor Roda Empat Emisi Karbon Rendah Listrik Tertentu Yang Ditanggung Pemerintah Tahun Anggaran 2025",
      "id": "pk-reg-permen-kemenkeu-12-2025",
      "url": "/pustaka?id=pk-reg-permen-kemenkeu-12-2025",
      "penerbit": "Kementerian Keuangan",
@@ -3488,12 +3497,12 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: halaman OJK, ANTARA, Katadata, Jakarta Post, Business Standard, CEEW, Viet Nam News, dan berkas repo (keuangan_hijau, obligasi_hijau, regulasi), dibaca 8 Nov 2026. Beberapa halaman menolak baca penuh (Bisnis, CEEW, IEEFA); angkanya dari ringkasan hasil pencarian dan diberi catatan.",
-     "en": "Sources: OJK pages, ANTARA, Katadata, the Jakarta Post, Business Standard, CEEW, Viet Nam News and repo files (keuangan_hijau, obligasi_hijau, regulation), read on 8 Nov 2026. Some pages refused full reads (Bisnis, CEEW, IEEFA); their figures come from search summaries and are noted."
+     "id": "Sumber: halaman OJK, Kontan, Katadata, Jakarta Post, Business Standard, CEEW, Viet Nam News, dan data METI, dibaca 8 Nov 2026. Angka yang belum diverifikasi diberi catatan.",
+     "en": "Sources: OJK pages, Kontan, Katadata, the Jakarta Post, Business Standard, CEEW, Viet Nam News and METI data, read on 8 Nov 2026. Unverified figures are noted."
     },
     {
-     "id": "Batas: tidak ada data pasar obligasi hijau korporasi lengkap, total TKBI v2 tidak dibaca, dan rincian alokasi sektor lain DJPPR tidak ditampilkan. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
-     "en": "Limits: no complete corporate green bond market data, TKBI v2 was not read and other DJPPR sector allocations are not shown. EST means self-derived; Hypothesis means METI synthesis."
+     "id": "Batas: tidak ada data pasar obligasi hijau korporasi lengkap, total TKBI v2 belum ditinjau, dan rincian alokasi sektor lain DJPPR tidak ditampilkan. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
+     "en": "Limits: no complete corporate green bond market data, TKBI v2 was not reviewed and other DJPPR sector allocations are not shown. EST means self-derived; Hypothesis means METI synthesis."
     }
    ]
   },
@@ -3509,8 +3518,8 @@
     "in_rbi"
    ],
    "catatan": {
-    "id": "Pembiayaan bukan proyek tunggal; kasus di sini adalah platform dan instrumen. Angka SDG Indonesia One dari satu laporan ANTARA (komitmen, belum seluruhnya terealisasi).",
-    "en": "Financing is not a single project; the cases here are platforms and instruments. SDG Indonesia One figures come from one ANTARA report (commitments, not yet fully realised)."
+    "id": "Pembiayaan bukan proyek tunggal; kasus di sini adalah platform dan instrumen. Angka SDG Indonesia One dari satu laporan Katadata (komitmen, belum seluruhnya terealisasi).",
+    "en": "Financing is not a single project; the cases here are platforms and instruments. SDG Indonesia One figures come from one Katadata report (commitments, not yet fully realised)."
    },
    "butir": [
     {
@@ -3553,8 +3562,8 @@
      ],
      "sebab": [
       {
-       "id": "Satu pengelola, satu platform, dan penerima beragam: sekitar 63,85 persen badan usaha dan 36,15 persen pemda (ANTARA).",
-       "en": "One manager, one platform and varied beneficiaries: about 63.85 percent business entities and 36.15 percent local governments (ANTARA)."
+       "id": "Satu pengelola, satu platform, dan penerima beragam: sekitar 63,85 persen badan usaha dan 36,15 persen pemda (belum diverifikasi).",
+       "en": "One manager, one platform and varied beneficiaries: about 63.85 percent business entities and 36.15 percent local governments (not yet verified)."
       }
      ],
      "angka": [
@@ -3751,8 +3760,8 @@
      ],
      "tindakan": [
       {
-       "id": "RBI melelang dua tranche obligasi hijau berdaulat dengan kerangka yang dinilai CICERO medium green dan selaras Green Bond Principles ICMA (ringkasan hasil pencarian).",
-       "en": "The RBI auctioned two tranches of a sovereign green bond with a framework rated CICERO medium green and aligned with ICMA Green Bond Principles (search summary)."
+       "id": "RBI melelang dua tranche obligasi hijau berdaulat dengan kerangka yang dinilai CICERO medium green dan selaras Green Bond Principles ICMA (belum diverifikasi).",
+       "en": "The RBI auctioned two tranches of a sovereign green bond with a framework rated CICERO medium green and aligned with ICMA Green Bond Principles (not yet verified)."
       }
      ],
      "sebab": [
@@ -3870,10 +3879,10 @@
         "id": "Komitmen",
         "en": "Pledged"
        },
-       "nilai": 21.4,
+       "nilai": 21.8,
        "d": 1,
        "satuan": "miliar USD",
-       "sumber": "jp_rusak",
+       "sumber": "ekon",
        "est": false
       },
       {
@@ -4139,8 +4148,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {

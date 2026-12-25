@@ -8,13 +8,14 @@
 //   OWID energy-data (turunan Ember, CC BY 4.0), IRENASTAT PxWeb, World Bank API (CC BY 4.0).
 // Aturan: UA jujur, jeda >= 2 dtk, robots dicek, 403/429 berhenti. Nilai tanpa sumber TIDAK diisi. Data mentah tidak masuk repo.
 // Wikidata dan Ember files-host TIDAK diambil: robots.txt mereka melarang (lihat R23-WILAYAH.md).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'data-panen/wilayah');
@@ -272,7 +273,7 @@ function bangunProvinsi(gagalBaru, konflik) {
     baris.bpp = { nilai: null, alasan_kosong: 'BPP per sistem (Kepmen ESDM) belum terambil: jdih.esdm.go.id menolak (403); lihat gagal.jsonl. Angka nasional ada di meta', tanggal_periksa: HARI_INI };
     // RUED
     const rr = rued[kode] || [];
-    if (!rr.length) baris.rued = { nilai: null, alasan_kosong: 'Perda RUED provinsi ini tidak ada di data regulasi (belum dipanen atau belum terbit)', tanggal_periksa: HARI_INI };
+    if (!rr.length) baris.rued = { nilai: null, alasan_kosong: 'Perda RUED provinsi ini tidak ada di data regulasi (belum tercatat atau belum terbit)', tanggal_periksa: HARI_INI };
     else {
       const terbaru = rr.sort((x, y) => (y.tahun || 0) - (x.tahun || 0))[0];
       const f = `rued-${terbaru.id}.txt`;
@@ -285,7 +286,7 @@ function bangunProvinsi(gagalBaru, konflik) {
       }
       baris.rued = {
         perda: `${terbaru.nomor}/${terbaru.tahun}`, url_sumber: terbaru.url_sumber, url_pdf: terbaru.url_pdf, semua_perda: rr.map((x) => `${x.nomor}/${x.tahun}`),
-        target_ebt_persen: null, kandidat_seragam_per_tahun: per, kandidat: cand.slice(0, 8), ekstraksi: teksR.length > 5000 ? 'heuristik-kalimat: target_ebt_persen SENGAJA null sampai ditinjau manusia (uji menunjukkan angka nasional/skenario ikut terambil); kandidat_seragam_per_tahun hanya bila semua kutipan satu tahun berangka sama' : 'PDF tanpa lapisan teks atau tak terunduh; baca manual',
+        target_ebt_persen: null, kandidat_seragam_per_tahun: per, kandidat: cand.slice(0, 8), ekstraksi: teksR.length > 5000 ? 'Target energi terbarukan sengaja dikosongkan sampai diperiksa dari naskahnya, karena angka nasional atau skenario bisa ikut terbaca.' : 'PDF tanpa lapisan teks atau tak terunduh; baca manual',
         tingkat_bukti: 'resmi', tanggal_periksa: HARI_INI, sumber_url: terbaru.url_pdf,
       };
       if (teksR.length <= 5000) gagalBaru.push({ sumber: `RUED ${nama}`, url: terbaru.url_pdf, tanggal: HARI_INI, alasan: 'PDF hasil pindai tanpa lapisan teks (pdftotext kosong) atau tak terunduh', tindak_lanjut: 'baca manual atau OCR' });

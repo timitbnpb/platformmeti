@@ -9,6 +9,8 @@ export const SUMBER = {
   'fr-cvd-in': FR('2026-18947', '91 FR 58643', '2026-09-16', 'Crystalline Silicon Photovoltaic Cells From India: Final Affirmative Countervailing Duty Determination'),
   'fr-ad-la': FR('2026-18941', '91 FR 58633', '2026-09-16', "Crystalline Silicon Photovoltaic Cells From the Lao People's Democratic Republic: Final Affirmative Determination of Sales at Less Than Fair Value"),
   'fr-cvd-la': FR('2026-18942', '91 FR 58638', '2026-09-16', "Crystalline Silicon Photovoltaic Cells From the Lao People's Democratic Republic: Final Affirmative Countervailing Duty Determination"),
+  'fr-ad-order': FR('2026-22825', 'AD order', '2026-11-09', "Crystalline Silicon Photovoltaic Cells From the Lao People's Democratic Republic, India, and Indonesia: Amended Final Determination and Antidumping Duty Orders"),
+  'fr-cvd-order': FR('2026-22824', 'CVD orders', '2026-11-09', "Crystalline Silicon Photovoltaic Cells From India, Indonesia, and the Lao People's Democratic Republic: Countervailing Duty Orders"),
   'fr-itc': FR('2026-22565', '91 FR 69865', '2026-11-05', 'USITC: Crystalline Silicon Photovoltaic Cells From India, Indonesia, and Laos; Determinations (Inv. 701-TA-772-774, 731-TA-1756-1758 Final)'),
   'fr-ad-order': FR('2026-22825', 'Antidumping Duty Orders', '2026-11-09', "Crystalline Silicon Photovoltaic Cells From India, Indonesia, and the Lao People's Democratic Republic: Antidumping Duty Orders"),
   'fr-cvd-order': FR('2026-22824', 'Countervailing Duty Orders', '2026-11-09', "Crystalline Silicon Photovoltaic Cells From India, Indonesia, and the Lao People's Democratic Republic: Countervailing Duty Orders"),
@@ -21,7 +23,7 @@ export const SUMBER = {
   'eu-cbam': { judul: 'Regulation (EU) 2023/956 establishing a carbon border adjustment mechanism', penerbit: 'EUR-Lex (Uni Eropa)', url: 'https://eur-lex.europa.eu/eli/reg/2023/956/oj', dokumen: 'OJ L 130, 16 Mei 2023' },
   'bpk-34-2024': { judul: 'Permenperin 34 Tahun 2024: tata cara penghitungan nilai TKDN produk modul surya', penerbit: 'JDIH BPK (peraturan.bpk.go.id)', url: 'https://peraturan.bpk.go.id/Details/296131', dokumen: 'Permenperin 34/2024, ditetapkan 2024-07-25' },
 };
-const adcvdUS = (id, jenis, src, sasaran, besaran, produk) => ({ id, negara: 'us', jenis, sasaran, produk, hs: ['854142', '854143'], besaran, sumber_id: src, tingkat_bukti: 'resmi' });
+const adcvdUS = (id, jenis, src, sasaran, besaran, produk) => ({ id, negara: 'us', jenis, sasaran, produk, hs: ['854142', '854143'], besaran, sumber_id: src, tingkat_bukti: 'resmi', tanggal: '2026-12-25' });
 export const BUTIR = [
   { ...adcvdUS('us_ad_id_2026', 'antidumping', 'fr-ad-order', [{ negara: 'id', perusahaan: 'PT Blue Sky Solar Indonesia', tarif_pct: 94.36, catatan: 'berdasarkan fakta tersedia dengan inferensi merugikan' }, { negara: 'id', perusahaan: 'PT REC Solar Energy Indonesia', tarif_pct: 94.36, catatan: 'berdasarkan fakta tersedia dengan inferensi merugikan', organisasi_id: 'p_f9282cbf6b' }, { negara: 'id', perusahaan: null, tarif_pct: 94.36, catatan: 'All Others' }], 'margin dumping rata-rata tertimbang 94,36 persen (setoran tunai belum disesuaikan offset subsidi)', 'Sel fotovoltaik silikon kristalin, dirakit modul atau tidak'), status: 'perintah (order) AD/CVD terbit 2026-11-09; setoran tunai berlaku', tanggal_efektif: '2026-11-09', tanggal_putusan: '2026-09-16' },
   { ...adcvdUS('us_cvd_id_2026', 'bea-imbalan', 'fr-cvd-order', [{ negara: 'id', perusahaan: 'PT Blue Sky Solar Indonesia', tarif_pct: 173.70, catatan: 'fakta tersedia dengan inferensi merugikan' }, { negara: 'id', perusahaan: 'PT REC Solar Energy Indonesia', tarif_pct: 73.20, organisasi_id: 'p_f9282cbf6b' }, { negara: 'id', perusahaan: null, tarif_pct: 73.20, catatan: 'All Others' }], 'tarif subsidi 73,20 sampai 173,70 persen ad valorem', 'Sel fotovoltaik silikon kristalin, dirakit modul atau tidak'), status: 'perintah (order) AD/CVD terbit 2026-11-09; setoran tunai berlaku', tanggal_efektif: '2026-11-09', tanggal_putusan: '2026-09-16' },
@@ -42,8 +44,8 @@ export const BUTIR = [
 // Insentif bea masuk barang modal pembangkit: sambung ke insentif_fiskal.json (sumber sudah di sana).
 export const BUTIR_INSENTIF = ['if_bea_masuk_pembangkit', 'if_bea_masuk_mesin'];
 export const CELAH = [
-  'BMAD/BMTP Indonesia (KPPI/KADI) atas komponen EBT dan larangan-pembatasan impor modul/sel (Permendag): belum ditemukan dokumen resmi yang terverifikasi pada panen ini; tidak ada butir sampai ada tautan resmi.',
-  'India ALMM (MNRE): halaman mnre.gov.in tidak terbaca tanpa JavaScript dan PIB menolak (403, berhenti); belum ada butir.',
+  'BMAD/BMTP Indonesia (KPPI/KADI) atas komponen EBT dan larangan-pembatasan impor modul/sel (Permendag): belum ditemukan dokumen resmi yang terverifikasi; tidak ada butir sampai ada tautan resmi.',
+  'India ALMM (MNRE): belum ada butir. Penerbit resminya MNRE (mnre.gov.in).',
   'Nilai ekspor terdampak memakai Comtrade HS 854143 (pelaporan Indonesia); bukan nilai per perusahaan.',
 ];
 const ISO = /^[a-z]{2}$/;
@@ -62,7 +64,7 @@ export function bangun({ komponen, insentif, orgIds, tanggal }) {
     const g = sahkan(b);
     if (g) { ditolak.push([b.id, g]); continue; }
     const sasaran = b.sasaran.map((x) => (x.organisasi_id && !orgIds.has(x.organisasi_id) ? { ...x, organisasi_id: null } : x));
-    baris.push({ regulasi_id: null, ...b, sasaran, sumber_url: SUMBER[b.sumber_id].url, tanggal });
+    baris.push({ regulasi_id: null, tanggal, ...b, sasaran, sumber_url: SUMBER[b.sumber_id].url });
   }
   for (const id of BUTIR_INSENTIF) {
     const r = insentif.baris.find((x) => x.id === id);

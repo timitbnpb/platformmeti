@@ -21,7 +21,7 @@ const baca = () => { try { const a = JSON.parse(sessionStorage.getItem(KUNCI) ||
 const simpan = (a) => { try { sessionStorage.setItem(KUNCI, JSON.stringify(a.slice(0, MAKS))); } catch { /* penyimpanan dilarang: riwayat tak tersimpan */ } };
 let riwayat = baca(), ctl = null;
 
-const ubin = () => khUbin("tnyUbin", [{ ikon: "jejak", nilai: angka(riwayat.length), label: t("tny.kh.riwayat") }, { ikon: "centang", nilai: angka(riwayat.filter((r) => r.status === "jawab").length), label: t("tny.kh.dijawab") }, { ikon: "cari2", nilai: angka(riwayat.filter((r) => r.status === "kosong").length), label: t("tny.kh.kosong") }]);
+const ubin = () => khUbin("tnyUbin", !riwayat.length ? [] : [{ ikon: "jejak", nilai: angka(riwayat.length), label: t("tny.kh.riwayat") }, { ikon: "centang", nilai: angka(riwayat.filter((r) => r.status === "jawab").length), label: t("tny.kh.dijawab") }, { ikon: "cari2", nilai: angka(riwayat.filter((r) => r.status === "kosong").length), label: t("tny.kh.kosong") }]);
 const rangka = () => {
   $("tnyEx").innerHTML = exHtml({ id: "tnyIsi", ikon: "cari2", topik: t("tny.eyebrow"), judulHtml: esc(t("tny.mulai")), subHtml: esc(t("tny.petunjuk")),
     isiHtml: `<div class="tny-hasil tny-alur" id="tnyHasil" aria-live="polite"></div>

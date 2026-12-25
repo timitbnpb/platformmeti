@@ -1,6 +1,7 @@
 // Bangun public/data/topik/indeks.json dan public/data/topik/<id>.json dari data yang sudah ada di public/data (tanpa jaringan).
 // Hanya mengiris dan menghitung; tidak ada angka karangan. Naskah panjang tulisan tangan ada di <id>.json (tidak disentuh).
 // Pakai: node scripts/pipa/topik_bangun.mjs
+import { bersih } from './topik_bersih.mjs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 
 const D = "public/data/";
@@ -18,7 +19,7 @@ const TOPIK = [
   { id: "hidro", ikon: "hidro", foto: "/img/beranda/hidro-saguling.webp", kep: ["hidro"], tek: ["hidro"], reg: ["hidro"], kata: /hidro|plta|pltmh|bendungan|hydropower/i },
   { id: "bioenergi", ikon: "bioenergi", foto: "/img/beranda/bioenergi-sawit.webp", kep: ["bioenergi", "biomassa-sampah"], tek: ["bioenergi", "biomassa-sampah"], reg: ["bioenergi"], kata: /bioenergi|biomassa|biodiesel|bioetanol|biogas|psel|sampah/i },
   { id: "hidrogen", ikon: "hidrogen", foto: "/img/beranda/hidrogen-spbu.webp", kep: ["hidrogen"], tek: ["hidrogen"], reg: ["hidrogen"], kata: /hidrogen|hydrogen|amonia/i },
-  { id: "penyimpanan", ikon: "penyimpanan", foto: "/img/beranda/penyimpanan-baterai.webp", kep: ["penyimpanan"], tek: ["penyimpanan"], reg: ["penyimpanan"], kata: /baterai|battery|penyimpanan energi|bess|pumped/i },
+  { id: "penyimpanan", ikon: "penyimpanan", foto: "/img/beranda/penyimpanan-baterai.webp", kep: ["penyimpanan"], tek: ["penyimpanan"], reg: ["penyimpanan"], regKata: /baterai lithium|sistem penyimpanan energi/i, kata: /baterai|battery|penyimpanan energi|bess|pumped/i },
   { id: "kendaraan-listrik", ikon: "elektrifikasi", foto: "/img/beranda/kendaraan-listrik.webp", kep: ["elektrifikasi"], tek: [], reg: [], kata: /kendaraan listrik|mobil listrik|motor listrik|spklu|spbklu|\bkbl|ev charging|elektrifikasi/i, regKata: /kendaraan bermotor listrik|kendaraan listrik|spklu|baterai/i, regTolak: /remisi/i },
   { id: "jaringan", ikon: "jaringan", foto: "/img/beranda/jaringan.webp", kep: ["jaringan"], tek: [], reg: ["jaringan"], kata: /transmisi|jaringan listrik|smart grid|grid|gardu|sutet|interkoneksi|supergrid/i, batasReg: 40 },
   { id: "efisiensi", ikon: "efisiensi", foto: "/img/beranda/efisiensi.webp", kep: ["efisiensi"], tek: [], reg: ["efisiensi"], kata: /efisiensi energi|konservasi energi|hemat energi|audit energi/i },
@@ -31,6 +32,7 @@ const TOPIK = [
 
 const TOPIK_DALAM = new Set(["surya", "bayu", "panas-bumi", "hidro"]);
 const proyek = baca("proyek").baris, org = baca("organisasi").baris, reg = baca("regulasi").baris, inov = baca("inovasi").inovasi;
+const ADA_PROFIL = new Set(org.map((o) => o.id));   // pusat studi tanpa profil ditautkan ke webnya
 const berita = baca("berita").baris, kal = baca("kalender").baris, pus = baca("pustaka").baris, pakar = baca("pakar_riset"), studi = baca("pusat_studi"), riset = baca("riset");
 const sama = (a, b) => (a || []).some((x) => b.includes(x));
 const urut = (a, f, arah = -1) => [...a].sort((x, y) => (f(x) > f(y) ? arah : f(x) < f(y) ? -arah : 0));
@@ -65,7 +67,7 @@ const rinci = {
   acara: (k) => ({ id: k.id, slug: k.slug || null, judul: k.judul, tanggal: k.tanggal, mitra: k.mitra, jenis: k.jenis, url: k.sumber?.[0]?.url || null, diperiksa: k.sumber?.[0]?.tanggal_periksa || null }),
   pustaka: (p) => ({ id: p.id, judul: p.judul, jenis: p.jenis, penerbit: p.penerbit, tanggal: String(p.tanggal || ""), ringkasan: (p.ringkasan || "").slice(0, 260) }),
   pakar: (p) => ({ id: p.id, nama: p.nama, kampus: p.kampus, prov: p.prov, karya: p.karya, url: p.sumber_url, diperiksa: p.tanggal_periksa }),
-  studi: (s) => ({ id: s.id, nama: s.nama, singkatan: s.singkatan, kota: s.kota, web: s.web, logo: s.logo || null, diperiksa: s.diperiksa }),
+  studi: (s) => ({ id: s.id, nama: s.nama, singkatan: s.singkatan, kota: s.kota, web: s.web, logo: s.logo || null, diperiksa: s.diperiksa, ...(ADA_PROFIL.has(s.id) ? {} : { profil: false }) }),
   riset: (r) => ({ id: r.id, judul: r.judul, penulis: (r.penulis || []).slice(0, 3), jurnal: r.jurnal, tahun: r.tahun, sitasi: r.sitasi, url: r.doi ? "https://doi.org/" + r.doi : r.sumber_url, diperiksa: r.tanggal_periksa }),
 };
 
@@ -133,7 +135,7 @@ for (const T of TOPIK) {
   if (T.id === "karbon") out.karbon = blokKarbon();
   if (T.id === "pembiayaan-hijau") { const kh = baca("keuangan_hijau"); out.keuangan = { jetp_usd_miliar: kh.jetp.komitmen_usd_miliar, jetp_tanggal: kh.jetp.tanggal, instrumen: kh.instrumen_hijau.slice(0, 12).map((i) => ({ penerbit: i.penerbit, instrumen: i.instrumen, tahun: i.tahun, penggunaan: i.penggunaan_dana, url: i.sumber_url, tanggal: i.tanggal, bukti: i.tingkat_bukti })), skema: kh.skema.slice(0, 15).map((s) => ({ nama: s.nama, pemberi: s.pemberi, jenis: s.jenis, uraian: s.uraian, status: s.status, url: s.url, tanggal: s.tanggal })), jumlah_instrumen: kh.instrumen_hijau.length, jumlah_skema: kh.skema.length }; }
   per[T.id] = out;
-  writeFileSync(D + `topik/dasar-${T.id}.json`, JSON.stringify(out));
+  writeFileSync(D + `topik/dasar-${T.id}.json`, JSON.stringify(bersih(out)));
   const angkaHitung = ["proyek", "mw", "regulasi", "organisasi", "pakar", "riset", "inovasi", "berita"].filter((k) => hitung[k] > 0).slice(0, 3).map((k) => ({ k: "kartu.angka." + k, nilai: hitung[k], d: 0, satuan: "" }));
   let angka = angkaHitung;
   if (naskah?.kunci?.length && naskah.kunci.every((x) => x.nilai !== undefined)) angka = naskah.kunci.slice(0, 3).map((x) => ({ label: x.label, nilai: typeof x.nilai === "number" || typeof x.nilai === "string" ? x.nilai : null, d: x.d || 0, satuan: x.satuan || "" }));

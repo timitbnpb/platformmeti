@@ -2,12 +2,13 @@
 //   node scripts/pipa/inovasi.mjs ambil <dirMentah>        (jaringan; WP REST pencarian kampus, robots Allow, jeda >= 2 dtk, berhenti 403/429)
 //   node scripts/pipa/inovasi.mjs bangun <tgl>             (tanpa jaringan; data/inovasi/kurasi.json + public/data/tkdn.json -> public/data/inovasi.json)
 // Sumber: halaman publik kampus (ITS, UNDIP, IPB, PENS), sertifikat TKDN (tkdn.json), berita.json. TANPA 1001startup (C-13).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const JENIS = ['produk', 'alat', 'sistem', 'material', 'proses', 'layanan'];
 export const STATUS = ['purwarupa', 'uji lapangan', 'terpasang', 'dikomersialkan', 'berhenti'];
 export const SEKTOR = ['surya', 'bayu', 'hidro', 'panas-bumi', 'bioenergi', 'biomassa-sampah', 'nuklir', 'hidrogen', 'laut', 'penyimpanan', 'jaringan', 'efisiensi', 'elektrifikasi'];

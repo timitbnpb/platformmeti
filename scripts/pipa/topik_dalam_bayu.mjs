@@ -16,14 +16,14 @@ export function perdalam(d, SUMBER) {
 }
 
 function isi(d, SUMBER, ambilSumber) {
-  ambilSumber('etp1', 'etp2', 'ruen', 'p112', 'ruptl', 'esdm_sidrap', 'esdm_tolo', 'bt_tl', 'irena_cost', 'gwec', 'konsul', 'ember', 'antara_sk', 'wiki_ltwp', 'ci_h4');
+  ambilSumber('etp1', 'etp2', 'ruen', 'p112', 'ruptl', 'esdm_sidrap', 'esdm_tolo', 'bt_tl', 'irena_cost', 'gwec', 'konsul', 'ember', 'zb_sk', 'wiki_ltwp', 'ci_h4');
   const peluang = pub('peluang').baris.filter((r) => r.potensi?.bayu?.mw).sort((a, b) => b.potensi.bayu.mw - a.potensi.bayu.mw);
   const top3 = peluang.slice(0, 3), total = peluang.reduce((s, r) => s + r.potensi.bayu.mw, 0);
 
   ke(d, '2', 'faq', 'butir', FQ([
     ['Berapa lama dari konstruksi sampai COD?', 'How long from construction to COD?', 'PLTB Sidrap mulai dibangun Agustus 2015 dan beroperasi komersial 5 April 2018, sekitar 32 bulan (EST dari tanggal linimasa). Sebelum itu pengukuran angin minimal setahun, prakualifikasi DPT, izin lahan, dan PPA harus selesai (ETP).', 'The Sidrap wind farm started construction in August 2015 and entered commercial operation on 5 April 2018, about 32 months (EST from timeline dates). Before that a minimum of one year of wind measurement, DPT prequalification, land permits and a PPA must be completed (ETP).'],
     ['Bagaimana PLN membeli listrik dari PLTB?', 'How does PLN buy power from wind farms?', 'Lewat pemilihan langsung untuk semua kapasitas, dengan atau tanpa baterai; harga memakai harga patokan tertinggi atau harga kesepakatan yang disetujui Menteri, dan proses PPA paling lama 180 hari kalender untuk pemilihan langsung (Perpres 112/2022 Pasal 5, 6, 16).', 'Through direct selection for all capacities, with or without batteries; the price is the ceiling price or an agreed price approved by the Minister, and the PPA process takes up to 180 calendar days for direct selection (Presidential Reg. 112/2022 Articles 5, 6 and 16).'],
-    ['Apakah PLTB membahayakan burung dan kelelawar?', 'Do wind farms harm birds and bats?', 'Risiko kematian burung dan kelelawar nyata di dunia dan harus ditelaah dalam studi lingkungan dengan pemantauan sebelum dan sesudah pembangunan; METI belum menemukan data kematian satwa terbuka dari Sidrap atau Tolo.', 'Bird and bat mortality is a real risk worldwide and must be assessed in the environmental study with monitoring before and after construction; METI has not found open wildlife mortality data from Sidrap or Tolo.'],
+    ['Apakah PLTB membahayakan burung dan kelelawar?', 'Do wind farms harm birds and bats?', 'Risiko kematian burung dan kelelawar nyata di dunia dan harus ditelaah dalam studi lingkungan dengan pemantauan sebelum dan sesudah pembangunan; belum ada data kematian satwa terbuka dari Sidrap atau Tolo.', 'Bird and bat mortality is a real risk worldwide and must be assessed in the environmental study with monitoring before and after construction; METI has not found open wildlife mortality data from Sidrap or Tolo.'],
     ['Daerah mana yang punya potensi bayu terbesar?', 'Which regions have the largest wind potential?', `Menurut RUEN 2015 di basis peluang METI, tiga provinsi teratas ialah ${top3.map((r) => `${r.nama} (${fmt(r.potensi.bayu.mw)} MW)`).join(', ')}, dari total ${fmt(total)} MW yang tercatat per provinsi. Pengukuran terbuka per lokasi masih sangat terbatas.`, `Per RUEN 2015 in the METI opportunity base, the top three provinces are ${top3.map((r) => `${r.nama} (${fmtE(r.potensi.bayu.mw)} MW)`).join(', ')}, of ${fmtE(total)} MW recorded across provinces. Open per-site measurements remain very limited.`],
   ]), ['etp1', 'esdm_sidrap', 'p112', 'd_izin', 'd_pot']);
 
@@ -73,7 +73,7 @@ function isi(d, SUMBER, ambilSumber) {
   for (const [i3, i2, a, e] of ISO_BARU) {
     if (ada.has(i2)) continue;
     const s = dunia.seri[i3].wind_share_elec, th = Object.keys(s).map(Number).sort((a, b) => a - b).at(-1);
-    O.baris.push({ negara: T(a, e), iso2: i2, porsi: s[th], lcoe: null, mekanisme: T(`Porsi bayu ${th} dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI`, `Wind share ${th} from Ember via Our World in Data; support scheme not yet harvested by METI`) });
+    O.baris.push({ negara: T(a, e), iso2: i2, porsi: s[th], lcoe: null, mekanisme: T(`Porsi bayu ${th} dari Ember via Our World in Data; mekanisme dukungan belum tersedia`, `Wind share ${th} from Ember via Our World in Data; support scheme not yet available`) });
   }
   O.sumber = [...new Set([...(O.sumber || []), 'd_owid'])];
   d.bab['20'] = O; d.sumber.d_owid ||= { judul: 'Our World in Data energy-data (Ember Yearly Electricity Data), diiris ke data/topik_dunia/owid_negara.json', penerbit: 'Ember via Our World in Data', url: 'https://github.com/owid/energy-data', tanggal: '2026-11-08', tahun: 2026, bukti: 'via-pihak-ketiga', lisensi: 'CC BY 4.0' };

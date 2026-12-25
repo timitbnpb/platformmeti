@@ -40,7 +40,7 @@ export const urutStatus = (s) => ["beroperasi", "konstruksi", "pra-konstruksi", 
 export function ringkasAntarPulau(m) {
   const a = m?.antar_pulau || [], per = {};
   for (const x of a) per[x.status] = (per[x.status] || 0) + 1;
-  return { n: a.length, per, mwRencana: jumlah(a.filter((x) => x.status !== "beroperasi" && x.kelompok === "super-grid").map((x) => x.kapasitas_mw)) };
+  return { n: a.length, rencana: a.filter((x) => x.status !== "beroperasi" && x.status !== "tidak-layak").length, per, mwRencana: jumlah(a.filter((x) => x.status !== "beroperasi" && x.kelompok === "super-grid").map((x) => x.kapasitas_mw)) };
 }
 
 /** Ekspor ke Singapura: total GW per jenis izin dan jumlah proyek. */

@@ -39,7 +39,7 @@ export function gambarProgram(el) {
     { label: t("sur.c.provinsi"), v: (r) => r.prov || "", f: (r) => esc(r.prov || "-") },
     { label: "MW", num: true, v: (r) => r.mw ?? -1, f: (r) => (r.mw != null ? `<b>${esc(num(r.mw, r.mw < 10 ? 2 : 0))}</b>` : "-") },
     { label: t("sur.c.status"), v: (r) => r.st || "", f: (r) => chip("jm-md-st-" + (r.st === "rencana" ? "warn" : r.st === "konstruksi" ? "info" : "x"), "", t("sur.st." + (r.st || "tidak-diketahui"))) },
-    { label: t("sur.c.bukti"), v: (r) => r.b || "", f: (r) => bukti(r.b || "media", { sumber: r.s || "program_analisis.json" }) },
+    { label: t("sur.c.bukti"), v: (r) => r.b || "", f: (r) => bukti(r.b || "media", { sumber: r.s || "" }) },
   ], baris: [...(pa?.proyek || []).map((r) => ({ id: r.id, nama: r.nama, prov: r.prov, mw: r.sat?.toLowerCase().startsWith("gw") ? r.kap * 1000 : r.kap, st: r.st, b: "media", s: "METI (RUPTL, materi publik)" })),
     ...p.proyek_disebut.filter((d) => !(pa?.proyek || []).some((r) => (d.proyek_id && r.id === d.proyek_id) || r.nama.toLowerCase().replace(/^plts\s+(terapung\s+)?/, "") === d.nama.toLowerCase().replace(/^plts\s+(terapung\s+)?/, ""))).map((d) => ({ id: d.proyek_id, nama: d.nama, prov: "", mw: d.mw, st: "", b: d.tingkat_bukti, s: "TaiyangNews" }))] });
   const pl = el.querySelector("#sur-g-pl");

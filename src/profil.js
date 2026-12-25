@@ -18,6 +18,7 @@ async function muatIndeks(env, url, jenis) {
     const l = await bacaPotret(env, url, "global/lanskap_dunia");
     for (const x of [...(l?.perusahaan || []), ...(l?.startup || []), ...(l?.organisasi || [])]) if (x.id) peta.set(x.id, { id: x.id, nama: x.nama, dunia: true });
   }
+  for (const [lama, baru] of Object.entries(d.alias || {})) peta.set(lama, peta.get(baru)); // organisasi yang digabung: id lama tetap terbuka
   return (indeks[jenis] = peta);
 }
 
@@ -41,7 +42,7 @@ export async function halamanProfil(req, env, url, jenis, id) {
   if (!x) return null;
   const cangkang = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url)));
   if (!cangkang.ok) return cangkang;
-  const m = meta(jenis, x), judul = `${m.judul} | ${SITUS}`, kanon = `${url.origin}/${jenis}/${id}`;
+  const m = meta(jenis, x), judul = `${m.judul} | ${SITUS}`, kanon = `${url.origin}/${jenis}/${x.id}`;
   const tag = [
     `<meta name="description" content="${esc(m.deskripsi)}">`,
     `<link rel="canonical" href="${esc(kanon)}">`,

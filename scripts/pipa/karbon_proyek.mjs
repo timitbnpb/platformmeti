@@ -45,9 +45,9 @@ export function bangunData(vrod, gs, tgl, proyek, org) {
   baris.sort((a, b) => a.id.localeCompare(b.id));
   celah.push(`Verra: ${vcsLuar} proyek Indonesia di luar energi terbarukan (AFOLU, limbah/metana murni, transportasi, gas alam AM0029, dll.) dikeluarkan; filter = lingkup sektor "Energy industries" dan metodologi ACM0002, AMS-I.A/D/F, ACM0006, ACM0018 atau ACM0001.`);
   celah.push(`Gold Standard: ${gsLuar} proyek Indonesia non-pembangkit (efisiensi energi, A/R, memasak bersih, lainnya) dikeluarkan.`);
-  celah.push('Verra dibaca dari salinan Berkeley VROD (CC BY 4.0, rilis 2026-08), bukan langsung dari registry.verra.org: registry baru Verra adalah SPA berkunci API dan tidak dipanen. Karena itu tingkat_bukti = via-pihak-ketiga, lat/lng Verra kosong (tidak ada di ekspor), dan angka sampai tanggal rilis VROD.');
-  celah.push('SRN PPI KLHK (srn.menlhk.go.id) tidak terjangkau (koneksi gagal/ditolak) dan tidak dipanen; proyek yang hanya terdaftar di SRN/IDXCarbon tidak ada di berkas ini.');
-  celah.push('proyek_id hanya diisi bila kemiripan nama >= 0,6 tanpa pesaing seimbang dan provinsi/teknologi tidak bertentangan; selain itu kandidat_proyek berisi usulan untuk kurator (proyek.json memuat beberapa catatan untuk satu PLTP, sehingga banyak kasus ambigu). organisasi_id hanya untuk kecocokan nama eksak/hampir eksak.');
+  celah.push('Verra dibaca dari salinan Berkeley VROD (CC BY 4.0, rilis 2026-08), bukan langsung dari registry.verra.org: registri baru Verra memerlukan kunci akses. Karena itu tingkat bukti = lewat pihak ketiga, lat/lng Verra kosong (tidak ada di ekspor), dan angka sampai tanggal rilis VROD.');
+  celah.push('SRN PPI KLHK (srn.menlhk.go.id) tidak terjangkau saat data diambil; proyek yang hanya terdaftar di SRN/IDXCarbon belum tercakup.');
+  celah.push('Tautan ke profil proyek hanya dibuat bila kemiripan nama >= 0,6 tanpa pesaing seimbang dan provinsi/teknologi tidak bertentangan; satu PLTP bisa punya beberapa catatan proyek, sehingga banyak kasus belum pasti. Tautan organisasi hanya untuk kecocokan nama eksak/hampir eksak.');
   return { lapis: 'publik', dibangun_pada: tgl, jumlah: baris.length, baris, sumber: SUMBER, meta: { diperbarui: tgl, celah } };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

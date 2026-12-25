@@ -32,7 +32,7 @@ const sumberHtml = () => sumberKartu(d.sumber, d.dibangun_pada);
 /* deret sesuai cetakan RUPTL: penurunan tajam 2034 diberi catatan, bukan diubah */
 const turunHtml = (a) => (a?.[9] < a?.[8] * 0.8 ? catatan(t("sp2.ebt_turun", { a: num(a[8]), b: num(a[9]) })) : "");
 const keJaringan = () => `<p class="jm-bantu inf-cat"><a class="jm-tbl" href="/jaringan?tab=antar-pulau">${ikon("sambung", 16)}<span>${esc(t("jr.dari.sistem"))}</span></a></p>`;
-const interHtml = (ids) => `<ul class="sp-kartu">${d.interkoneksi.filter((x) => ids.includes(x.id)).map((x) => `<li><h3>${ikon("petir", 16)} ${esc(L(x.nama, bahasa()))}</h3><p>${esc(L(x.ket, bahasa()))}</p><div class="sp-baris"><span class="jm-pil jm-pil-warn">${esc(x.cod_target ? t("sp2.cod_target", { y: x.cod_target }) : t("sp2.cod_null"))}</span>${tautan(x.url, t("sp2.sumber"))}</div></li>`).join("")}</ul>`;
+const interHtml = (ids) => `<ul class="sp-kartu">${d.interkoneksi.filter((x) => ids.includes(x.id)).map((x) => `<li><h3>${ikon("petir", 16)} ${esc(L(x.nama, bahasa()))}</h3><p>${esc(L(x.ket, bahasa()))}</p><div class="sp-baris"><span class="jm-pil jm-pil-warn">${esc(x.cod ? t("sp2.cod", { tahun: x.cod }) : t("sp2.cod_null"))}</span>${tautan(x.url, t("sp2.sumber"))}</div></li>`).join("")}</ul>`;
 
 function indeks() {
   const S = d.baris, tot = S.reduce((a, s) => a + s.kapasitas_mw.total, 0), terendah = S.filter(rmMin).sort((a, z) => rmMin(a) - rmMin(z))[0];
@@ -54,6 +54,7 @@ function indeks() {
     { k: "rmmin", label: t("sp2.kol.rmmin"), v: rmMin, num: true, f: (s) => (rmMin(s) == null ? "-" : num(rmMin(s), 1) + "%") },
     { k: "bpp", label: t("sp2.kol.bpp"), v: (s) => bppRentang(s)?.[1] ?? null, num: true, f: bppTeks },
     { k: "ruptl", label: t("sp2.kol.ruptl"), v: (s) => s.ruptl.mw, num: true, f: (s) => num(s.ruptl.mw) },
+    { k: "simpan", label: t("sp2.kol.simpan"), v: (s) => s.ruptl.penyimpanan_mw, num: true, f: (s) => num(s.ruptl.penyimpanan_mw) },
   ];
   $("isi").innerHTML = `<div id="s-kap"></div><div id="s-bauran"></div><div id="s-treemap"></div><div id="s-tabel"></div><div id="s-inter"></div><div id="s-celah"></div>`;
   $("s-kap").innerHTML = seksi({ id: "kap", ik: "grafik", topik: t("sp2.kap.topik"), judul: t("sp2.kap.judul", { n: num(S.length), mw: num(tot) }), sub: t("sp2.kap.sub"), turunan: false, isi: `${narasi(t("sp2.kap.narasi"))}${lgJenis(JENIS)}<div id="bar-kap">${bar}</div>` });

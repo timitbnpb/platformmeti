@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { barisRinci } from '../../public/inti/agregat_proyek.js';
+import { aktif, barisRinci, terbarukan } from '../../public/inti/agregat_proyek.js';
 import { kodeProvinsi } from './_panen_umum.mjs';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
@@ -24,6 +24,7 @@ export const TEKNOLOGI = [
 ];
 const EST_RESMI = /Kementerian ESDM|Ditjen .*ESDM|ESDM/;
 const bi = (id, en) => ({ id, en });
+const NAMA_RUJUKAN = { irena: 'IRENA', ember: 'Ember', 'lakin-ebtke': 'Laporan Kinerja Ditjen EBTKE 2025, Kementerian ESDM' };
 const ada = (v) => typeof v === 'number' && Number.isFinite(v);
 const bulat = (v, d = 2) => Math.round(v * 10 ** d) / 10 ** d;
 const maks = (l) => l.filter(Boolean).sort().at(-1) ?? null;
@@ -37,7 +38,7 @@ const sahD5 = (a) => a.sumber.nama && a.sumber.url && /^\d{4}-\d{2}-\d{2}$/.test
 
 export function bangun({ tren, wilayah, proyek: rinci, terpadu, target, rekon }) {
   // proyek terlacak = baris kanonik dataset terpadu (sama dengan /proyek); rincian dari proyek.json
-  const proyek = { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, rinci) };
+  const proyek = { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, rinci).filter((p) => aktif({ status: p.status?.[0]?.nilai })) };
   const diProv = (kode) => proyek.baris.filter((p) => String(kodeProvinsi(p.lokasi?.provinsi)?.kode) === String(kode)).length;
   const tanggalBeku = maks([tren.dibangun_pada, wilayah.dibangun_pada, proyek.dibangun_pada, target.dibangun_pada, rekon.dibangun_pada]);
   const sumberTren = Object.fromEntries(tren.sumber.map((s) => [s.id, s]));
@@ -62,7 +63,7 @@ export function bangun({ tren, wilayah, proyek: rinci, terpadu, target, rekon })
     const lab = bi(`Kapasitas terpasang ${tek.id.toLowerCase()} ${k.tahun}`, `Installed ${tek.en.toLowerCase()} capacity ${k.tahun}`);
     const b = tek.rekon && k.jumlahBaris === 1 ? besaran.get(`kapasitas-${tek.rekon}-${k.tahun}`) : null;
     if (b?.rujukan && b.satuan === 'MW') {
-      return angka({ id: kunci, label: lab, nilai: bulat(b.rujukan.nilai), satuan: 'MW', tahun: b.rujukan.tahun_data, sumber: `Angka rujukan rekonsiliasi: ${b.nama.id} (${b.rujukan.id.toUpperCase()})`, url: b.rujukan.url, tanggal: b.rujukan.tanggal_periksa, tingkat_bukti: b.rujukan.tingkat_bukti, rekon: b.id });
+      return angka({ id: kunci, label: lab, nilai: bulat(b.rujukan.nilai), satuan: 'MW', tahun: b.rujukan.tahun_data, sumber: NAMA_RUJUKAN[b.rujukan.id] ?? b.rujukan.id, url: b.rujukan.url, tanggal: b.rujukan.tanggal_periksa, tingkat_bukti: b.rujukan.tingkat_bukti, rekon: b.id });
     }
     return angka({ id: kunci, label: lab, nilai: k.nilai, satuan: 'MW', tahun: k.tahun, ...dariTren(k.baris), est: k.jumlahBaris > 1, cara: bi('Jumlah kapasitas beberapa kelas sumber IRENA pada tahun yang sama.', 'Sum of several IRENA source classes in the same year.') });
   };
@@ -71,15 +72,17 @@ export function bangun({ tren, wilayah, proyek: rinci, terpadu, target, rekon })
   const totalEbt = tren.baris.filter((r) => r.teknologi === 'total_ebt' && ada(r.kapasitas_mw)).sort((a, b) => b.tahun - a.tahun)[0];
   const pangsa = (ind) => tren.pangsa.filter((p) => p.indikator === ind && ada(p.nilai)).sort((a, b) => b.tahun - a.tahun)[0];
   const pKap = pangsa('pangsa_kapasitas_ebt_persen'), pBang = pangsa('pangsa_pembangkitan_ebt_persen');
-  const ken = target.target.find((t) => t.id === 'ken-2030');
+  const ken = target.target.find((t) => t.id === 'ken-2030'), listrik = target.target.find((t) => t.id === 'rukn-2030');
+  const bEbt = totalEbt && besaran.get(`kapasitas-ebt-${totalEbt.tahun}`);
+  const persenId = (v) => v.toLocaleString('id');
   const nasional = [
-    totalEbt && angka({ id: 'kapasitas_ebt', label: bi(`Kapasitas terpasang energi terbarukan ${totalEbt.tahun}`, `Installed renewable capacity ${totalEbt.tahun}`), nilai: bulat(totalEbt.kapasitas_mw), satuan: 'MW', tahun: totalEbt.tahun, ...dariTren(totalEbt) }),
+    bEbt?.rujukan ? angka({ id: 'kapasitas_ebt', label: bi(`Kapasitas terpasang energi terbarukan ${bEbt.rujukan.tahun_data}`, `Installed renewable capacity ${bEbt.rujukan.tahun_data}`), nilai: bEbt.rujukan.nilai, satuan: 'MW', tahun: bEbt.rujukan.tahun_data, sumber: NAMA_RUJUKAN[bEbt.rujukan.id] ?? bEbt.rujukan.id, url: bEbt.rujukan.url, tanggal: bEbt.rujukan.tanggal_periksa, tingkat_bukti: bEbt.rujukan.tingkat_bukti, rekon: bEbt.id }) : totalEbt && angka({ id: 'kapasitas_ebt', label: bi(`Kapasitas terpasang energi terbarukan ${totalEbt.tahun}`, `Installed renewable capacity ${totalEbt.tahun}`), nilai: bulat(totalEbt.kapasitas_mw), satuan: 'MW', tahun: totalEbt.tahun, ...dariTren(totalEbt) }),
     pKap && angka({ id: 'pangsa_kapasitas', label: bi(`Pangsa energi terbarukan dalam kapasitas terpasang ${pKap.tahun}`, `Renewable share of installed capacity ${pKap.tahun}`), nilai: pKap.nilai, satuan: '%', tahun: pKap.tahun, ...dariTren(pKap) }),
-    pBang && angka({ id: 'pangsa_pembangkitan', label: bi(`Pangsa energi terbarukan dalam pembangkitan listrik ${pBang.tahun}`, `Renewable share of electricity generation ${pBang.tahun}`), nilai: pBang.nilai, satuan: '%', tahun: pBang.tahun, ...dariTren(pBang) }),
+    listrik?.terbaru ? angka({ id: 'pangsa_pembangkitan', label: bi(`Pangsa energi terbarukan di sektor listrik ${listrik.terbaru.t}`, `Renewable share of the electricity sector ${listrik.terbaru.t}`), nilai: listrik.terbaru.v, satuan: '%', tahun: listrik.terbaru.t, sumber: listrik.sumberRealisasi?.judul, url: listrik.sumberRealisasi?.url, tanggal: listrik.sumberRealisasi?.tgl, tingkat_bukti: 'resmi' }) : pBang && angka({ id: 'pangsa_pembangkitan', label: bi(`Pangsa energi terbarukan dalam pembangkitan listrik ${pBang.tahun}`, `Renewable share of electricity generation ${pBang.tahun}`), nilai: pBang.nilai, satuan: '%', tahun: pBang.tahun, ...dariTren(pBang) }),
     ...['surya', 'hidro', 'panas-bumi', 'bayu'].map((r) => kapasitasAngka(TEKNOLOGI.find((t) => t.ref === r), 'kapasitas_' + r)),
     angka({ id: 'proyek_terlacak', label: bi('Proyek energi terbarukan terlacak di platform', 'Renewable energy projects tracked on the platform'), nilai: proyek.baris.length, satuan: 'proyek', tahun: null, sumber: 'Basis proyek METI (proyek_terpadu.json)', url: '/proyek', tanggal: proyek.dibangun_pada, tingkat_bukti: 'turunan', est: true, cara: bi('Jumlah baris di basis proyek platform; bukan jumlah seluruh proyek di Indonesia.', 'Number of rows in the platform project base; not all projects in Indonesia.') }),
     ken && angka({ id: 'target_ken_2030', label: bi(`Target bauran energi baru dan terbarukan energi primer ${ken.tahun} (batas bawah)`, `Renewable primary energy mix target ${ken.tahun} (lower bound)`), nilai: ken.nilai, satuan: '%', tahun: ken.tahun, sumber: ken.dokumen + ', ' + ken.pasal, url: ken.url, tanggal: target.dibangun_pada, tingkat_bukti: 'resmi' }),
-    ken && angka({ id: 'capaian_ken_2030', label: bi('Capaian terhadap target KEN 2030', 'Progress toward the 2030 national energy policy target'), nilai: ken.capaianPersen, satuan: '%', tahun: ken.terbaru?.t ?? null, sumber: ken.sumberRealisasi?.judul, url: ken.sumberRealisasi?.url, tanggal: target.dibangun_pada, tingkat_bukti: 'turunan', est: true, cara: bi('Realisasi bauran terbaru dibagi target; realisasi memakai metode substitusi Energy Institute, bukan angka resmi ESDM.', 'Latest actual mix divided by target; the actual uses the Energy Institute substitution method, not the official ESDM figure.') }),
+    ken && angka({ id: 'capaian_ken_2030', label: bi('Capaian terhadap target KEN 2030', 'Progress toward the 2030 national energy policy target'), nilai: ken.capaianPersen, satuan: '%', tahun: ken.terbaru?.t ?? null, sumber: ken.sumberRealisasi?.judul, url: ken.sumberRealisasi?.url, tanggal: target.dibangun_pada, tingkat_bukti: 'turunan', est: true, cara: ken.terbaru && bi(`Bauran energi primer ${ken.terbaru.t} menurut Kementerian ESDM (${persenId(ken.terbaru.v)}%) dibagi batas bawah target (${ken.nilai}%).`, `${ken.terbaru.t} primary energy share reported by the Energy Ministry (${ken.terbaru.v}%) divided by the lower bound of the target (${ken.nilai}%).`) }),
   ];
 
   // ---- provinsi
@@ -111,16 +114,11 @@ export function bangun({ tren, wilayah, proyek: rinci, terpadu, target, rekon })
       const rows = tren.baris.filter((r) => t.tren.includes(r.taksonomi) && ada(r.pembangkitan_gwh));
       if (!rows.length) return null;
       const th = Math.max(...rows.map((r) => r.tahun)), isi = rows.filter((r) => r.tahun === th);
-      const label = bi(`Pembangkitan listrik ${th}`, `Electricity generation ${th}`);
-      const r = t.rekon ? besaran.get(`pembangkitan-${t.rekon}-${th}`) : null;
-      if (r?.rujukan && r.satuan === 'GWh') {
-        return angka({ id: 'pembangkitan', label, nilai: bulat(r.rujukan.nilai), satuan: 'GWh', tahun: r.rujukan.tahun_data, sumber: `Angka rujukan rekonsiliasi: ${r.nama.id} (${r.rujukan.id.toUpperCase()})`, url: r.rujukan.url, tanggal: r.rujukan.tanggal_periksa, tingkat_bukti: r.rujukan.tingkat_bukti, rekon: r.id });
-      }
-      const nilai = bulat(isi.reduce((a, x) => a + x.pembangkitan_gwh, 0));
-      // faktor kapasitas di bawah 5 persen pada armada >= 100 MW tidak masuk akal: lebih baik kosong daripada dikutip
-      if (k && k.tahun >= th && k.nilai >= 100 && nilai / (k.nilai * 8.76) < 0.05) return null;
-      return angka({ id: 'pembangkitan', label, nilai, satuan: 'GWh', tahun: th, ...dariTren(isi[0]), est: isi.length > 1, cara: bi('Jumlah beberapa kelas sumber IRENA pada tahun yang sama.', 'Sum of several IRENA source classes in the same year.') });
+      return { tahun: th, nilai: bulat(isi.reduce((a, r) => a + r.pembangkitan_gwh, 0)), baris: isi[0], gabung: isi.length > 1 };
     })();
+    // faktor kapasitas di bawah 5 persen pada armada >= 100 MW tidak masuk akal: lebih baik kosong daripada dikutip
+    const mustahil = pembangkit && k && k.tahun >= pembangkit.tahun && k.nilai >= 100 && pembangkit.nilai / (k.nilai * 8.76) < 0.05;
+    const bGen = pembangkit && !pembangkit.gabung && t.rekon ? besaran.get(`pembangkitan-${t.rekon}-${pembangkit.tahun}`) : null, ruj = bGen?.dasar_rujukan === 'putusan' ? bGen.rujukan : null;
     const lama = k && tren.baris.filter((r) => t.tren.includes(r.taksonomi) && r.tahun === k.tahun - 5 && ada(r.kapasitas_mw));
     const mwProyek = pb(t).map((p) => p.kapasitas?.find((c) => /^MWp?$/.test(c.satuan))?.nilai).filter(ada);
     const status = (s) => pb(t).filter((p) => p.status?.[0]?.nilai === s).length;
@@ -130,7 +128,7 @@ export function bangun({ tren, wilayah, proyek: rinci, terpadu, target, rekon })
       jenis: 'teknologi', ref: t.ref, nama: bi(t.id, t.en),
       angka: [
         kapasitasAngka(t, 'kapasitas'),
-        pembangkit,
+        ruj ? angka({ id: 'pembangkitan', label: bi(`Pembangkitan listrik ${ruj.tahun_data}`, `Electricity generation ${ruj.tahun_data}`), nilai: bulat(ruj.satuan === 'TWh' ? ruj.nilai * 1000 : ruj.nilai), satuan: 'GWh', tahun: ruj.tahun_data, sumber: NAMA_RUJUKAN[ruj.id] ?? ruj.id, url: ruj.url, tanggal: ruj.tanggal_periksa, tingkat_bukti: ruj.tingkat_bukti, rekon: bGen.id }) : pembangkit && !mustahil && angka({ id: 'pembangkitan', label: bi(`Pembangkitan listrik ${pembangkit.tahun}`, `Electricity generation ${pembangkit.tahun}`), nilai: pembangkit.nilai, satuan: 'GWh', tahun: pembangkit.tahun, ...dariTren(pembangkit.baris), est: pembangkit.gabung, cara: bi('Jumlah beberapa kelas sumber IRENA pada tahun yang sama.', 'Sum of several IRENA source classes in the same year.') }),
         k && totalEbt && totalEbt.tahun === k.tahun && angka({ id: 'pangsa_ebt', label: bi(`Pangsa dalam kapasitas energi terbarukan nasional ${k.tahun}`, `Share of national renewable capacity ${k.tahun}`), nilai: bulat((k.nilai / totalEbt.kapasitas_mw) * 100, 1), satuan: '%', tahun: k.tahun, ...dariTren(k.baris), est: true, cara: bi('Kapasitas teknologi dibagi total kapasitas energi terbarukan nasional (IRENA, tahun sama).', 'Technology capacity divided by total national renewable capacity (IRENA, same year).') }),
         k && lama?.length && angka({ id: 'tambahan_5_tahun', label: bi(`Perubahan kapasitas ${k.tahun - 5} sampai ${k.tahun}`, `Capacity change ${k.tahun - 5} to ${k.tahun}`), nilai: bulat(k.nilai - lama.reduce((a, r) => a + r.kapasitas_mw, 0)), satuan: 'MW', tahun: k.tahun, ...dariTren(k.baris), est: true, cara: bi(`Kapasitas ${k.tahun} dikurangi kapasitas ${k.tahun - 5} (IRENA).`, `${k.tahun} capacity minus ${k.tahun - 5} capacity (IRENA).`) }),
         angka({ id: 'proyek_terlacak', label: bi('Proyek di daftar platform', 'Projects in the platform list'), nilai: pb(t).length, satuan: 'proyek', ...proyekSrc, est: true, cara: bi('Jumlah baris basis proyek platform untuk teknologi ini; bukan semua proyek di Indonesia.', 'Number of platform project-base rows for this technology; not all projects in Indonesia.') }),

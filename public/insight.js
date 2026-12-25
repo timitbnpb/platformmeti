@@ -7,9 +7,10 @@ import { pasangBagi, IKON_BAGI } from "/insight_bagi.js";
 import { kolom, batang, dumbbell, garis } from "/grafik.js";
 import { pilihHtml, tabTautan } from "/inti/komponen.js";
 import { muatData, sumberLipat, pil, num, saatBahasa } from "/analisis.js";
+import { barisRinci } from "/inti/agregat_proyek.js";
 
 const $ = (id) => document.getElementById(id);
-const NAMA = ["proyek", "program", "regulasi", "berita", "wilayah", "asean", "rantai_plts", "kalender", "karbon", "keuangan"];
+const NAMA = ["proyek", "program", "regulasi", "berita", "wilayah", "asean", "rantai_plts", "kalender", "karbon", "keuangan", "proyek_terpadu", "angka_kunci", "surya_modul"];
 const D = {};
 let fTek = "", fProv = "", urut = "penting", tinjau = null;
 const HARI = 86400000;
@@ -42,14 +43,15 @@ function cPipeline() {
   const per = new Map();
   P.forEach((p) => per.set(cod(p), (per.get(cod(p)) ?? 0) + MW(p)));
   const th = [...per.keys()].sort((a, b) => a - b), total = jumlah([...per.values()]);
-  const puncak = th.reduce((m, y) => (per.get(y) > per.get(m) ? y : m), th[0]), terpasang = terpasangTotal();
+  const puncak = th.reduce((m, y) => (per.get(y) > per.get(m) ? y : m), th[0]);
+  const kap = D.angka_kunci?.angka?.find((x) => x.id === "kapasitas_terbarukan"), terpasang = kap?.nilai ?? null; // E-36
   return {
     id: "pipeline", topik: "proyek", bobot: 90, est: true,
     judul: t("ins.pip.j", { mw: num(total), a: th[0], b: th[th.length - 1], puncak, mwp: num(per.get(puncak)) }),
     nilai: num(total), satuan: "MW",
     penyebut: (terpasang ? t("ins.pip.vs", { persen: num((total / terpasang) * 100, 0), mw: num(terpasang) }) + " | " : "") + dariRinci(P.length, proyek().length),
     chart: () => kolom(th.map((y) => ({ label: String(y), v: Math.round(per.get(y)) })), { rata: Math.round(total / th.length), teksRata: t("ins.g.rata", { v: num(total / th.length) }), label: t("ins.pip.chart") }),
-    sumber: [sumberData("ins.s.proyek", "proyek"), S(terpasangMeta())],
+    sumber: [sumberData("ins.s.proyek", "proyek"), kap ? { sumber: kap.sumber.nama, url: kap.sumber.url, tahun: kap.tahun, tanggal: kap.sumber.tanggal_periksa } : null].filter(Boolean),
     cara: t("ins.pip.cara"), penting: t("ins.pip.penting"), tgl: D.proyek.dibangun_pada,
   };
 }
@@ -57,7 +59,7 @@ function cPipeline() {
 function cTerlambat() {
   const ada_ = proyek().filter((p) => belumJalan(p) && cod(p) != null);
   if (!ada_.length) return null;
-  const lewat = ada_.filter((p) => cod(p) < tahunIni()), mw = jumlah(lewat.map((p) => MW(p) ?? 0));
+  const lewat = ada_.filter((p) => p.lewat > 0), mw = jumlah(lewat.map((p) => MW(p) ?? 0));
   const per = new Map();
   lewat.forEach((p) => per.set(p.teknologi, (per.get(p.teknologi) ?? 0) + 1));
   const baris = [...per].filter(([k]) => namaTek(k)).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, n]) => ({ label: namaTek(k).slice(0, 10), v: n, tip: `${namaTek(k)}: ${num(n)}` }));
@@ -92,8 +94,9 @@ function cCelah() {
 
 function cPlts() {
   const r = D.rantai_plts?.ringkas, pr = D.rantai_plts?.program;
-  if (!r || !pr?.target_gwp) return null;
-  const butuh = pr.target_gwp / 5, /* 2025-2029, satu basis dengan /target dan /rantai */ lokal = r.lokal_mwp / 1000, persen = (lokal / butuh) * 100;
+  const sm = D.surya_modul?.program, tahun = sm?.target?.tahun_selesai - Number(sm?.peluncuran?.tanggal?.slice(0, 4));
+  if (!r || !pr?.target_gwp || !(tahun > 0)) return null;
+  const butuh = pr.target_gwp / tahun, lokal = r.lokal_mwp / 1000, persen = (lokal / butuh) * 100;
   return {
     id: "plts", topik: "rantai", bobot: 85, est: true, hip: true,
     judul: t("ins.plt.j", { persen: num(persen, 0), butuh: num(butuh, 1), lokal: num(lokal, 1) }),
@@ -104,7 +107,7 @@ function cPlts() {
       { label: t("ins.plt.lokal"), v: lokal, teks: num(lokal, 1) + " GWp", sorot: true },
     ], { label: t("ins.plt.chart") }),
     sumber: [S({ sumber: D.rantai_plts.sumber.judul, tanggal: D.rantai_plts.sumber.tanggal }), S({ sumber: pr.sumber, tanggal: pr.tanggal_sumber })],
-    cara: t("ins.plt.cara", { target: pr.target_gwp }), penting: t("ins.plt.penting"), tgl: D.rantai_plts.dibangun_pada,
+    cara: t("ins.plt.cara", { target: pr.target_gwp, tahun }), penting: t("ins.plt.penting"), tgl: D.rantai_plts.dibangun_pada,
   };
 }
 
@@ -183,9 +186,9 @@ const blnPendek = (p) => `${p.slice(5)}/${p.slice(2, 4)}`;
 function cJetp() {
   const re = keu("green_finance").find((r) => r.sektor === "Renewable Energy" && Number.isFinite(r.usd));
   if (!re) return null;
-  const jetp = keu("jetp").find((r) => r.jenis === "komitmen")?.total_usd_miliar, lain = keu("green_finance").filter((r) => r.jenis === "alokasi_kumulatif_2018_2024" && Number.isFinite(r.usd));
+  const jetp = keu("jetp").find((r) => r.jenis === "komitmen")?.total_usd_miliar, lain = keu("green_finance").filter((r) => r.jenis === "alokasi_kumulatif_2018_2024" && r.sektor && Number.isFinite(r.usd));
   const jt = D.program?.baris?.find((b) => b.id === "jetp"), usdJt = (v) => Math.round(v / 1e6);
-  const baris = lain.map((r) => ({ label: r.sektor ?? r.pemilik_proyek, v: usdJt(r.usd), teks: num(usdJt(r.usd)), sorot: r === re }));
+  const baris = lain.map((r) => ({ label: ada("ins.fin.sektor." + r.sektor) ? t("ins.fin.sektor." + r.sektor) : r.sektor, v: usdJt(r.usd), teks: num(usdJt(r.usd)), sorot: r === re }));
   return {
     id: "jetp", anchor: "pembiayaan", topik: "pembiayaan", bobot: 60,
     judul: t("ins.fin.j", { usd: num(usdJt(re.usd)), persen: num(re.porsi_persen, 1), jetp: jetp != null ? num(jetp) : t("an.tanpa_data") }),
@@ -364,7 +367,7 @@ function judulSorot(c) {
   return i < 0 ? j : j.slice(0, i) + `<span class="jm-hl">${kunci}</span>` + j.slice(i + kunci.length);
 }
 
-/* Bentuk kartu mengikuti "exhibit" Posko Karhutla: kepala (eyebrow, judul, sub tebal, satuan), badan grafik, kaki (catatan, sumber). */
+/* Bentuk kartu "exhibit": kepala (eyebrow, judul, sub tebal, satuan), badan grafik, kaki (catatan, sumber). */
 function isiKartu(c) {
   const grafik = c.chart(), metrik = (grafik.match(/aria-label="([^"]*)"/) ?? [])[1] ?? "";
   return `<header class="jm-ex-hd"><button type="button" class="jm-ins-bagi" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(t("ins.bagi"))}" title="${esc(t("ins.bagi"))}">${IKON_BAGI}</button>
@@ -390,9 +393,13 @@ function pasang(el, daftar) {
 
 /* tiga angka utama di hero, tiap ubin menaut ke kartunya */
 function ubin() {
-  const nilai = TEMUAN.map((f) => f()).filter(Boolean), U = ["terlambat", "pipeline", "plts"].map((id) => nilai.find((c) => c.id === id)).filter(Boolean);
-  const IK = { terlambat: "peringatan", pipeline: "grafik", plts: "panel-surya" };
-  $("ubin").innerHTML = U.map((c) => `<a class="jm-kh-ub" href="#ins-${esc(c.id)}"><span class="jm-kpi-ik">${ikon(IK[c.id] || "grafik", 18)}</span><p class="jm-kh-angka"><b>${esc(c.nilai)}</b>${c.satuan ? `<span>${esc(c.satuan)}</span>` : ""}</p><p class="jm-kh-lbl">${esc(t("ins.hero." + c.id))}</p></a>`).join("");
+  const nilai = TEMUAN.map((f) => f()).filter(Boolean), U = ["terlambat", "pipeline"].map((id) => nilai.find((c) => c.id === id)).filter(Boolean);
+  const IK = { terlambat: "peringatan", pipeline: "grafik" };
+  $("ubin").innerHTML = U.map((c) => `<a class="jm-kh-ub" href="#ins-${esc(c.id)}"><span class="jm-kpi-ik">${ikon(IK[c.id] || "grafik", 18)}</span><p class="jm-kh-angka"><b>${esc(c.nilai)}</b>${c.satuan ? `<span>${esc(c.satuan)}</span>` : ""}</p><p class="jm-kh-lbl">${esc(t("ins.hero." + c.id))}</p></a>`).join("") + ubinBauranHtml();
+}
+function ubinBauranHtml() {
+  const ak = (id) => D.angka_kunci?.angka?.find((x) => x.id === id), b = ak("bauran_energi_primer"), tg = ak("target_ken_2030");
+  return b && tg ? `<a class="jm-kh-ub" href="/target"><span class="jm-kpi-ik">${ikon("status", 18)}</span><p class="jm-kh-angka"><b>${esc(num(b.nilai, 2))}</b><span>%</span></p><p class="jm-kh-lbl">${esc(t("ins.hero.bauran", { tahun: b.tahun, target: num(tg.nilai), th: tg.tahun }))}</p></a>` : "";
 }
 
 function gambarTemuan() {
@@ -450,6 +457,8 @@ async function mulai() {
   await mulaiHalaman();
   $("temuan").innerHTML = hantuHtml(3);
   await Promise.all(NAMA.map(async (n) => { try { D[n] = await muatData(n + ".json"); } catch (e) { D[n] = null; } }));
+  /* daftar yang sama dengan /proyek; ditunda, dibatalkan, penyimpanan, dan nuklir tidak masuk hitungan utama (E-37) */
+  if (D.proyek && D.proyek_terpadu) D.proyek = { dibangun_pada: D.proyek_terpadu.dibangun_pada, baris: barisRinci(D.proyek_terpadu, D.proyek).filter((p) => !["ditunda", "dibatalkan"].includes(p.status?.[0]?.nilai) && !["penyimpanan", "nuklir"].includes(p.teknologi)) };
   isiFilter();
   pasangBagi();
   gambar();

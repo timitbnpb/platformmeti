@@ -40,7 +40,7 @@
 .alat-cara{display:grid;gap:8px;margin:0;padding-left:24px}
 .alat-fakta{display:grid;gap:10px;margin:0}
 .alat-fakta>div{display:grid;gap:4px;grid-template-columns:minmax(0,1fr);border-bottom:1px solid var(--line-cell);padding-bottom:8px}
-@media (min-width:700px){.alat-fakta>div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+@media (min-width:768px){.alat-fakta>div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
 .alat-fakta dt{font-weight:600}
 .alat-fakta dd{margin:0}
 .alat-kosong{color:var(--ink2)}
@@ -67,7 +67,7 @@
 .alat-simpul button{width:100%;min-height:var(--target);padding:6px 14px;border:1px solid var(--line-ctl);border-radius:var(--r-sm);background:var(--card);color:var(--ink);font:600 var(--t-body)/var(--lh-rapat) var(--font);text-align:left;cursor:pointer}
 .alat-simpul button[aria-pressed="true"]{background:var(--accent-isi);border-color:var(--accent-isi);color:var(--on-accent)}
 /* layar sempit: kolom nama baris menempel saat tabel digeser */
-@media (max-width:699px){
+@media (max-width:767px){
 .alat-seksi .jm-tabel :is(thead,tbody) th:first-child{position:sticky;left:0;z-index:1;min-width:128px}
 .alat-seksi .jm-tabel thead th:first-child{background:var(--accent-isi)}
 .alat-seksi .jm-tabel tbody th:first-child{background:var(--card)}

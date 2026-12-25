@@ -1,0 +1,440 @@
+{
+ "baris": [
+  {
+   "id": "lp-iea-surya-bayu-porsi",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Porsi listrik surya dan bayu ASEAN, 2023 ke rencana 2035",
+    "en": "ASEAN solar and wind power share, 2023 to 2035 plans",
+    "zh": "东南亚风光发电占比：2023年与2035年规划"
+   },
+   "tanya": {
+    "id": "Seberapa besar porsi surya dan bayu dalam listrik Indonesia pada 2035 menurut rencana, dibanding tetangga?",
+    "en": "How large a share do plans give solar and wind in Indonesia's power by 2035, compared with neighbours?",
+    "zh": "按规划，2035年印尼风光发电占比多大，与邻国相比如何？"
+   },
+   "inti": {
+    "id": "porsi Indonesia pada 2035 di sistem Jawa, Bali, dan Sumatra",
+    "en": "Indonesia's 2035 share in the Java-Bali-Sumatra system",
+    "zh": "爪哇-巴厘-苏门答腊系统2035年占比"
+   },
+   "satuan": {
+    "id": "% produksi listrik",
+    "en": "% of power generation",
+    "zh": "%发电量"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Integrating Solar and Wind in Southeast Asia, IEA, terbit September 2025. Angka 2023 adalah data; 2035 adalah penilaian IEA atas rencana pengembangan listrik nasional masing-masing negara (proyeksi). Untuk Indonesia hanya sistem Jawa, Bali, dan Sumatra yang tersambung jaringan, tanpa pembangkit captive, memakai angka RUPTL saat laporan disusun. Hanya lima negara yang diberi angka 2035.",
+    "en": "Source: Integrating Solar and Wind in Southeast Asia, IEA, published September 2025. 2023 is data; 2035 is the IEA's assessment of each country's power development plan (projection). Indonesia covers only the on-grid Java-Bali-Sumatra system, excluding captive plants, based on the RUPTL at the time of writing. Only five countries are given a 2035 value.",
+    "zh": "来源：国际能源署《东南亚风光并网》，2025年9月出版。2023年为实际数据；2035年为国际能源署依据各国电力发展规划所作评估（预测）。印尼仅含爪哇-巴厘-苏门答腊并网系统，不含自备电厂，依据编写时的RUPTL。仅五国给出2035年数值。"
+   },
+   "laporan": "iea-surya-bayu-asean",
+   "hlm": 33,
+   "tautan": [
+    "/surya",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-iea-surya-beban-harian",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Seberat apa surya bagi operator sistem pada 2030?",
+    "en": "How hard will solar be on grid operators in 2030?",
+    "zh": "2030年光伏给电网调度带来多大压力？"
+   },
+   "tanya": {
+    "id": "Apakah tantangan mengoperasikan sistem bersurya di Indonesia 2030 lebih berat daripada di negara yang sudah banyak memakai surya?",
+    "en": "Will running a solar-rich grid be harder in Indonesia in 2030 than in today's leading solar markets?",
+    "zh": "2030年印尼运行含光伏的电网，会比当今光伏大国更难吗？"
+   },
+   "inti": {
+    "id": "laju naik beban bersih terbesar dalam 3 jam di Indonesia 2030, terhadap beban puncak",
+    "en": "largest 3-hour net load ramp in Indonesia in 2030, against peak load",
+    "zh": "2030年印尼3小时最大净负荷爬坡，相对峰荷"
+   },
+   "satuan": {
+    "id": "% beban puncak",
+    "en": "% of peak load",
+    "zh": "%峰荷"
+   },
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Integrating Solar and Wind in Southeast Asia, IEA, terbit September 2025. Indonesia, Thailand, dan Vietnam adalah proyeksi 2030; Italia, Jepang, dan Spanyol data 2024. Indonesia memakai sistem Jawa, Bali, dan Sumatra. Porsi surya terhadap produksi listrik setahun; surya tersebar berkapasitas di bawah 1 MW, sebagai bagian dari seluruh surya; laju naik dan beban bersih terendah terhadap beban puncak tahunan. Beban bersih negatif berarti produksi surya dan bayu sesaat melebihi permintaan.",
+    "en": "Source: Integrating Solar and Wind in Southeast Asia, IEA, published September 2025. Indonesia, Thailand and Viet Nam are 2030 projections; Italy, Japan and Spain are 2024 data. Indonesia refers to the Java-Bali-Sumatra system. Solar share is of annual generation; distributed means below 1 MW, as a share of all solar; ramp and minimum net load are relative to annual peak load. A negative net load means wind and solar briefly exceed demand.",
+    "zh": "来源：国际能源署《东南亚风光并网》，2025年9月出版。印尼、泰国、越南为2030年预测；意大利、日本、西班牙为2024年数据。印尼指爪哇-巴厘-苏门答腊系统。光伏占比按年发电量计；分布式指1兆瓦以下，按占全部光伏计；爬坡与最小净负荷相对年峰荷。净负荷为负表示风光出力一时超过需求。"
+   },
+   "laporan": "iea-surya-bayu-asean",
+   "hlm": 39,
+   "tautan": [
+    "/surya",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-iea-paparan-batu-bara",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "harvey",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Paparan negara terhadap peralihan dari batu bara (2022)",
+    "en": "Exposure to the shift away from coal (2022)",
+    "zh": "各国退煤转型风险暴露（2022年）"
+   },
+   "tanya": {
+    "id": "Di sisi mana Indonesia paling rentan saat dunia mengurangi batu bara?",
+    "en": "Where is Indonesia most exposed as the world cuts coal?",
+    "zh": "全球减煤时，印尼在哪些方面最脆弱？"
+   },
+   "inti": {
+    "id": "skor gabungan Indonesia, tertinggi di antara 21 negara yang dinilai",
+    "en": "Indonesia's aggregate score, highest of 21 countries assessed",
+    "zh": "印尼综合得分，在21国中最高"
+   },
+   "satuan": {
+    "id": "skor",
+    "en": "score",
+    "zh": "分"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: An Energy Sector Roadmap to Net Zero Emissions in Indonesia, IEA, terbit 2022. Indeks paparan transisi batu bara (Coal Transition Exposure Index) susunan IEA dari data Harvard Kennedy School, Bank Dunia, S&P Global, dan GID terbitan 2021 sampai 2022. Lima tingkat dipetakan ke 0 (rendah) sampai 4 (sangat tinggi). Delapan dari 21 negara ditampilkan. Ini gambaran saat terbit, bukan keadaan sekarang.",
+    "en": "Source: An Energy Sector Roadmap to Net Zero Emissions in Indonesia, IEA, published 2022. The IEA's Coal Transition Exposure Index, built from 2021-2022 data by Harvard Kennedy School, World Bank, S&P Global and GID. Five levels are mapped to 0 (low) through 4 (very high). Eight of 21 countries are shown. It reflects the time of publication, not today.",
+    "zh": "来源：国际能源署《印尼能源部门净零排放路线图》，2022年出版。煤炭转型风险暴露指数由国际能源署依据哈佛肯尼迪学院、世界银行、标普全球和GID于2021至2022年发布的数据编制。五个等级对应0（低）至4（很高）。展示21国中的8国。反映出版时状况，并非现状。"
+   },
+   "laporan": "iea-nze-indonesia",
+   "hlm": 160,
+   "tautan": [
+    "/transisi-pltu",
+    "/kebijakan"
+   ]
+  },
+  {
+   "id": "lp-iea-batu-bara-ekspor",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "garis",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Produksi dan ekspor batu bara Indonesia, proyeksi 2025-2031",
+    "en": "Indonesia coal output and exports, 2025-2031 outlook",
+    "zh": "印尼煤炭产量与出口展望（2025-2031年）"
+   },
+   "tanya": {
+    "id": "Seberapa cepat pasar ekspor batu bara Indonesia diperkirakan menyusut sampai 2031?",
+    "en": "How fast is Indonesia's coal export market expected to shrink to 2031?",
+    "zh": "到2031年印尼煤炭出口市场预计收缩多快？"
+   },
+   "inti": {
+    "id": "perkiraan penurunan ekspor dari 2025 sampai 2031",
+    "en": "expected fall in exports from 2025 to 2031",
+    "zh": "2025至2031年出口预计降幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "juta ton",
+    "en": "million tonnes",
+    "zh": "百万吨"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Coal 2026: Analysis and forecast to 2031, IEA, terbit 2026. 2025 data sementara, 2026 perkiraan, 2028 dan 2031 proyeksi IEA; bukan target pemerintah. Seluruh jenis batu bara. Penurunan 35% dihitung dari ekspor 524 juta ton (2025) ke 342 juta ton (2031). Tahun pada sumbu tidak berjarak sama.",
+    "en": "Source: Coal 2026: Analysis and forecast to 2031, IEA, published 2026. 2025 is preliminary, 2026 estimated, 2028 and 2031 IEA forecasts, not government targets. All coal types. The 35% fall is from 524 Mt of exports (2025) to 342 Mt (2031). Years are unevenly spaced.",
+    "zh": "来源：国际能源署《2026年煤炭：至2031年分析与预测》，2026年出版。2025年为初步数据，2026年为估计，2028和2031年为国际能源署预测，并非政府目标。含全部煤种。35%降幅按出口量由5.24亿吨（2025年）降至3.42亿吨（2031年）计算。横轴年份间隔不等。"
+   },
+   "laporan": "iea-coal-2026",
+   "hlm": 136,
+   "tautan": [
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-iea-harga-karbon-nze",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Harga karbon Indonesia menurut skenario IEA, 2021-2050",
+    "en": "Indonesia carbon price in an IEA scenario, 2021-2050",
+    "zh": "国际能源署情景下印尼碳价（2021-2050年）"
+   },
+   "tanya": {
+    "id": "Setinggi apa harga karbon yang diandaikan IEA agar Indonesia menuju emisi nol bersih?",
+    "en": "How high a carbon price does the IEA assume for Indonesia on the way to net zero?",
+    "zh": "为迈向净零，国际能源署假设印尼碳价需多高？"
+   },
+   "inti": {
+    "id": "diandaikan pada 2050 untuk listrik, industri, dan produksi energi",
+    "en": "assumed in 2050 for power, industry and energy production",
+    "zh": "2050年电力、工业和能源生产的假设值"
+   },
+   "satuan": {
+    "id": "USD per ton CO2",
+    "en": "USD per tonne CO2",
+    "zh": "美元/吨二氧化碳"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: An Energy Sector Roadmap to Net Zero Emissions in Indonesia, IEA, terbit 2022. Skenario Announced Pledges (APS), yaitu janji iklim yang sudah diumumkan dipenuhi. Angka 2030 sampai 2050 adalah asumsi skenario, bukan perkiraan harga pasar atau kebijakan yang berlaku. Dolar riil 2021, kurs pasar.",
+    "en": "Source: An Energy Sector Roadmap to Net Zero Emissions in Indonesia, IEA, published 2022. Announced Pledges Scenario (APS), in which announced climate pledges are met. 2030-2050 values are scenario assumptions, not market price forecasts or current policy. Real 2021 US dollars at market exchange rates.",
+    "zh": "来源：国际能源署《印尼能源部门净零排放路线图》，2022年出版。承诺目标情景（APS），即已宣布的气候承诺全部兑现。2030至2050年数值为情景假设，并非市场价格预测或现行政策。按市场汇率的2021年不变价美元。"
+   },
+   "laporan": "iea-nze-indonesia",
+   "hlm": 60,
+   "tautan": [
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-iea-nikel-proyeksi",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "garis",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Produksi nikel Indonesia, 2021 sampai proyeksi 2040",
+    "en": "Indonesia nickel output, 2021 to 2040 projection",
+    "zh": "印尼镍产量：2021年至2040年预测"
+   },
+   "tanya": {
+    "id": "Masih akan tumbuhkah tambang dan pengolahan nikel Indonesia sesudah 2030?",
+    "en": "Will Indonesia's nickel mining and refining keep growing after 2030?",
+    "zh": "2030年后印尼镍开采和精炼还会增长吗？"
+   },
+   "inti": {
+    "id": "porsi Indonesia dalam tambang nikel dunia pada 2025",
+    "en": "Indonesia's share of world nickel mining in 2025",
+    "zh": "2025年印尼占全球镍矿产量比重"
+   },
+   "satuan": {
+    "id": "% dunia",
+    "en": "% of world",
+    "zh": "%全球"
+   },
+   "satuanNilai": {
+    "id": "ribu ton nikel",
+    "en": "thousand tonnes Ni",
+    "zh": "千吨镍"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Global Critical Minerals Outlook 2026, IEA, terbit Juli 2026. 2021 dan 2025 data; 2030 dan 2040 kasus dasar IEA (proyeksi) dari proyek yang sudah tercatat, bukan target pemerintah. Pengolahan mencakup nikel logam, oksida, pig iron nikel, feronikel, dan sulfat. Porsi 2025 dihitung dari 2.637 dibagi 4.207 ribu ton. Tahun pada sumbu tidak berjarak sama.",
+    "en": "Source: Global Critical Minerals Outlook 2026, IEA, published July 2026. 2021 and 2025 are data; 2030 and 2040 are the IEA base case (projection) from the current project pipeline, not government targets. Refining includes metal, oxide, nickel pig iron, ferronickel and sulphate. The 2025 share is 2,637 divided by 4,207 kt. Years are unevenly spaced.",
+    "zh": "来源：国际能源署《2026年全球关键矿产展望》，2026年7月出版。2021和2025年为实际数据；2030和2040年为基于现有项目的基准情景（预测），并非政府目标。精炼含金属、氧化物、镍生铁、镍铁和硫酸镍。2025年占比为2637除以4207千吨。横轴年份间隔不等。"
+   },
+   "laporan": "iea-minerals-2026",
+   "hlm": 354,
+   "tautan": [
+    "/industri",
+    "/rantai-global"
+   ]
+  },
+  {
+   "id": "lp-iea-impor-bahan-bakar",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Ketergantungan impor bahan bakar negara ASEAN, 2024-2025",
+    "en": "ASEAN fuel import dependence, 2024-2025",
+    "zh": "东盟各国燃料进口依存度（2024-2025年）"
+   },
+   "tanya": {
+    "id": "Bahan bakar apa yang paling membuat Indonesia bergantung pada impor, dibanding tetangga?",
+    "en": "Which fuels leave Indonesia most dependent on imports, compared with neighbours?",
+    "zh": "与邻国相比，哪些燃料让印尼最依赖进口？"
+   },
+   "inti": {
+    "id": "produk minyak Indonesia dipenuhi impor neto",
+    "en": "of Indonesia's oil product supply met by net imports",
+    "zh": "印尼成品油供应来自净进口的比重"
+   },
+   "satuan": {
+    "id": "% pasokan",
+    "en": "% of supply",
+    "zh": "%供应量"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: ASEAN Energy Security Review, IEA, terbit 2026. Ketergantungan impor = impor neto dibagi pasokan, termasuk perdagangan di dalam ASEAN. Gas dan batu bara memakai data 2025, minyak mentah dan produk minyak 2024. Nilai 0% mencakup negara pengekspor neto; sel kosong berarti tidak ada konsumsi domestik. Timor-Leste tidak tersedia.",
+    "en": "Source: ASEAN Energy Security Review, IEA, published 2026. Import dependency is net imports divided by supply, including intra-ASEAN trade. Gas and coal use 2025 data, crude oil and oil products 2024. 0% includes net exporters; blank cells mean no domestic consumption. Timor-Leste is not available.",
+    "zh": "来源：国际能源署《东盟能源安全评估》，2026年出版。进口依存度为净进口除以供应量，含东盟内部贸易。天然气和煤炭为2025年数据，原油和成品油为2024年数据。0%包括净出口国；空格表示无国内消费。无东帝汶数据。"
+   },
+   "laporan": "iea-asean-security",
+   "hlm": 21,
+   "tautan": [
+    "/gas"
+   ]
+  },
+  {
+   "id": "lp-iea-hidro-asean",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json",
+    "angka_kunci.json"
+   ],
+   "judul": {
+    "id": "Kapasitas tenaga air negara ASEAN, akhir 2025",
+    "en": "ASEAN hydropower capacity, end of 2025",
+    "zh": "东盟各国水电装机（2025年底）"
+   },
+   "tanya": {
+    "id": "Di mana posisi Indonesia dalam tenaga air dan penyimpanan terpompa di ASEAN?",
+    "en": "Where does Indonesia stand in ASEAN hydropower and pumped storage?",
+    "zh": "印尼的水电和抽水蓄能在东盟处于什么位置？"
+   },
+   "inti": {
+    "id": "kapasitas Indonesia, tanpa satu pun penyimpanan terpompa",
+    "en": "Indonesia's capacity, with no pumped storage at all",
+    "zh": "印尼装机容量，且没有抽水蓄能"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: 2026 World Hydropower Outlook, International Hydropower Association (asosiasi industri tenaga air), terbit 2026. Kapasitas terpasang 2025; air biasa dihitung sebagai total dikurangi penyimpanan terpompa. Brunei, Singapura, dan Timor-Leste bernilai 0 dan tidak ditampilkan. Batang pembanding adalah kapasitas hidro 2025 menurut ESDM, angka utama platform; cakupan dan cara catatnya tidak sama persis dengan IHA.",
+    "en": "Source: 2026 World Hydropower Outlook, International Hydropower Association (the industry body), published 2026. Installed capacity in 2025; conventional hydro is the total minus pumped storage. Brunei, Singapore and Timor-Leste are zero and omitted. The comparison bar is ESDM's 2025 hydro capacity, the platform headline figure; its coverage and accounting differ slightly from IHA's.",
+    "zh": "来源：国际水电协会（行业组织）《2026年世界水电展望》，2026年出版。2025年装机容量；常规水电为总量减去抽水蓄能。文莱、新加坡和东帝汶为0，未列出。对照条为能矿部2025年水电装机，即本平台主要数字；其统计范围与IHA略有差异。"
+   },
+   "laporan": "ren21-asosiasi-iha26",
+   "hlm": 87,
+   "tautan": [
+    "/hidro"
+   ]
+  },
+  {
+   "id": "lp-iea-biodiesel-produsen",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "garis",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Lima produsen biodiesel terbesar dunia, 2014-2023",
+    "en": "World's five largest biodiesel producers, 2014-2023",
+    "zh": "全球五大生物柴油生产方（2014-2023年）"
+   },
+   "tanya": {
+    "id": "Kapan Indonesia menyalip produsen biodiesel besar lain dalam 2014 sampai 2023?",
+    "en": "When did Indonesia overtake other large biodiesel producers between 2014 and 2023?",
+    "zh": "2014至2023年间，印尼何时超过其他生物柴油大国？"
+   },
+   "inti": {
+    "id": "produksi Indonesia 2023, terbesar di dunia",
+    "en": "Indonesia's 2023 output, the world's largest",
+    "zh": "2023年印尼产量，居全球首位"
+   },
+   "satuan": {
+    "id": "miliar liter",
+    "en": "billion litres",
+    "zh": "十亿升"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Global Bioenergy Statistics Report 2024, World Bioenergy Association (asosiasi industri), terbit Oktober 2024; angka asal dari laporan USDA GAIN. Produksi FAME biodiesel, dibulatkan ke miliar liter penuh, sehingga perubahan kecil tidak tampak. Data berhenti pada 2023.",
+    "en": "Source: Global Bioenergy Statistics Report 2024, World Bioenergy Association (industry body), published October 2024; figures originate from USDA GAIN reports. FAME biodiesel output, rounded to whole billion litres, so small changes are hidden. Data end in 2023.",
+    "zh": "来源：世界生物能源协会（行业组织）《2024年全球生物能源统计报告》，2024年10月出版；原始数据来自美国农业部GAIN报告。为FAME生物柴油产量，取整到十亿升，细微变化无法显示。数据截至2023年。"
+   },
+   "laporan": "ren21-asosiasi-wbagbs24",
+   "hlm": 35,
+   "tautan": [
+    "/bioenergi"
+   ]
+  },
+  {
+   "id": "lp-iea-listrik-asean-2050",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_iea.json"
+   ],
+   "judul": {
+    "id": "Listrik Asia Tenggara menurut sumber sampai 2050",
+    "en": "Southeast Asia power by source to 2050",
+    "zh": "到2050年东南亚各类电源发电量"
+   },
+   "tanya": {
+    "id": "Seberapa beda bauran listrik Asia Tenggara bila janji iklim dipenuhi, dibanding hanya kebijakan yang sudah dinyatakan?",
+    "en": "How different is Southeast Asia's power mix if climate pledges are met rather than only stated policies are followed?",
+    "zh": "若兑现气候承诺而非仅执行既定政策，东南亚电源结构有何不同？"
+   },
+   "inti": {
+    "id": "porsi energi terbarukan pada 2050 bila janji iklim dipenuhi",
+    "en": "renewables share in 2050 if pledges are met",
+    "zh": "承诺兑现时2050年可再生能源占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "太瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia Energy Outlook 2026, IEA, terbit 2026, tabel lampiran. 2024 data; 2035 dan 2050 proyeksi dengan dua skenario: Stated Policies (STEPS, kebijakan yang sudah dinyatakan) dan Announced Pledges (APS, janji iklim dipenuhi). Lainnya adalah sisa dari total: panas bumi, nuklir, minyak, hidrogen dan amonia, fosil dengan penangkapan karbon, dan sumber lain. Skenario Current Policies di tabel yang sama tidak ditampilkan. Angka kawasan, bukan Indonesia saja.",
+    "en": "Source: Southeast Asia Energy Outlook 2026, IEA, published 2026, annex table. 2024 is data; 2035 and 2050 are projections under the Stated Policies (STEPS) and Announced Pledges (APS) scenarios. Other is the remainder of the total: geothermal, nuclear, oil, hydrogen and ammonia, fossil fuels with carbon capture and other sources. The Current Policies scenario in the same table is not shown. Regional figures, not Indonesia alone.",
+    "zh": "来源：国际能源署《2026年东南亚能源展望》，2026年出版，附录表。2024年为实际数据；2035和2050年为既定政策情景（STEPS）和承诺目标情景（APS）下的预测。其他为总量余数：地热、核电、燃油、氢和氨、带碳捕集的化石燃料及其他。同表中的现行政策情景（CPS）未列出。为区域数据，非仅印尼。"
+   },
+   "laporan": "iea-seaeo-2026",
+   "hlm": 174,
+   "tautan": [
+    "/target",
+    "/sistem"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 // Pustaka kecil bersama enam naskah topik (jaringan, efisiensi, nuklir, energi-laut, transisi-berkeadilan, pembiayaan-hijau).
 // Bentuk keluaran mengikuti docs/perencanaan/TOPIK-SKEMA.md; polanya sama dengan topik_surya.mjs.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -114,12 +115,13 @@ export function selftest(susun) {
 }
 
 /* tabel regulasi dari public/data/regulasi.json; id yang tak ada = galat (tak ada rujukan karangan). cat[id] = [id,en] isi pokok untuk topik ini */
+const namaPer = (r) => /^RUU\b/.test(r.nomor) ? r.nomor : `${JENIS[r.jenis] || r.jenis} ${r.nomor}${r.tahun && !String(r.nomor).endsWith('/' + r.tahun) ? '/' + r.tahun : ''}`;
 const JENIS = { uu: 'UU', pp: 'PP', perpres: 'Perpres', permen: 'Permen', inpres: 'Inpres', keppres: 'Keppres', perda: 'Perda', lainnya: 'Peraturan' };
 export function tabelRegulasi(cat) {
   const R = new Map(baca('public/data/regulasi.json').baris.map((r) => [r.id, r]));
   return Object.entries(cat).map(([i, [a, b]]) => {
     const r = R.get(i); if (!r) throw new Error('regulasi tidak ada di repo: ' + i);
-    return { nama: `${JENIS[r.jenis] || r.jenis} ${r.nomor}/${r.tahun}`, judul: r.judul.length > 120 ? r.judul.slice(0, 117) + '...' : r.judul, status: r.status, tanggal: r.tanggal_ditetapkan || '-', ringkas: T(a, b), url: r.url_sumber };
+    return { nama: namaPer(r), judul: r.judul.length > 120 ? r.judul.slice(0, 117) + '...' : r.judul, status: r.status, tanggal: r.tanggal_ditetapkan || '-', ringkas: T(a, b), url: r.url_sumber };
   });
 }
 export const kolRegulasi = [
@@ -129,7 +131,7 @@ export const kolRegulasi = [
 /* sumber dari berkas regulasi repo (url BPK terverifikasi di repo) */
 export function regS(id, judul) {
   const r = baca('public/data/regulasi.json').baris.find((x) => x.id === id); if (!r) throw new Error('regulasi tidak ada: ' + id);
-  return S(judul || `${JENIS[r.jenis] || r.jenis} ${r.nomor}/${r.tahun} tentang ${r.judul}`, 'Pemerintah RI (JDIH BPK)', r.url_sumber, '2026-11-07', r.tahun, 'resmi');
+  return S(judul || `${namaPer(r)} tentang ${r.judul}`, 'Pemerintah RI (JDIH BPK)', r.url_sumber, '2026-11-07', r.tahun, 'resmi');
 }
 export const nf = (x, d = 1) => String(Number(x.toFixed(d))).replace('.', ',');
 export const SPUBFIN = S('IRENA Public Finance Database dan OECD DAC, penerima Indonesia, juta USD 2023 (public/data/keuangan_hijau.json)', 'IRENA dan OECD', 'https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/', '2026-11-08', 2026, 'resmi', 'IRENA: pemakaian nonkomersial dengan atribusi (syarat penggunaan IRENA); pemakaian komersial perlu izin tertulis');
@@ -159,7 +161,7 @@ export const cekId = (jenis, id) => {
   if (!s.has(id)) throw new Error(`id ${jenis} tidak ada di repo: ${id}`);
   return id;
 };
-export const SDIREKTORI = S('Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)', 'METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-08', 2026, 'via-pihak-ketiga');
+export const SDIREKTORI = S('Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)', 'METI', ASAL, '2026-11-08', 2026, 'via-pihak-ketiga');
 
 /* sel teks: string atau [id,en] */
 const sel = (v) => (Array.isArray(v) ? T(v[0], v[1]) : v);
@@ -192,7 +194,7 @@ export function proyek(d, peta, tambahan, judulKol = ['Proyek', 'Project']) {
 export function regulasi(d, cat) {
   const R = baca('public/data/regulasi.json').baris;
   const b = d.bab['12']; const ada = new Set();
-  const nm = (r) => `${JENIS[r.jenis] || r.jenis} ${r.nomor}/${r.tahun}`;
+  const nm = namaPer;
   const baris = b.baris.map((x) => { const r = R.find((q) => nm(q) === x.nama); if (r) ada.add(r.id); return { ...x, ...(r ? { id: r.id } : {}) }; });
   for (const [i, ring] of Object.entries(cat)) { if (ada.has(i)) continue; const t = tabelRegulasi({ [i]: ring })[0]; baris.push({ ...t, id: i }); ada.add(i); }
   d.bab['12'] = { ...b, baris, per: 10 };

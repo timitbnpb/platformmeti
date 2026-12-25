@@ -1,6 +1,7 @@
 // Pembangkit Indonesia dari OpenStreetMap (ODbL) -> public/data/pembangkit_osm.json, dicocokkan ke proyek.json.
 // Pakai: node scripts/pipa/pembangkit_osm.mjs --ambil   (kueri Overpass per sumber, jeda >= 5 dtk, simpan data-panen/osm-pembangkit.json)
 //        node scripts/pipa/pembangkit_osm.mjs           (bangun dari cache lokal tanpa jaringan)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,7 +9,7 @@ import { cocokkan, siapkanProyek } from './cocok_proyek.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CACHE = path.join(ROOT, 'data-panen/osm-pembangkit.json');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const HOSTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
 export const TERBARUKAN = ['solar', 'wind', 'hydro', 'geothermal', 'biomass', 'biogas', 'waste', 'battery'];
 export const KONTEKS = ['coal', 'gas', 'diesel'];

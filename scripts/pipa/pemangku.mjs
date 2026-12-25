@@ -10,6 +10,8 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
+const FOTO_ORANG = (id) => [`/img/orang/${id}.webp`, `/img/pakar/${id}.webp`].find((p) => fs.existsSync('public' + p));
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const baca = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf-8'));
 export const PERAN = ['pemilik', 'pengembang', 'epc', 'operator', 'pendana', 'pembeli', 'regulator', 'pemasok', 'pakar'];
@@ -202,7 +204,7 @@ export function bangun(D, tanggal) {
     for (const x of pakarRiset) if (kp && String(x.prov) === kp && (x.sektor || []).includes(tek)) pakarList.push({ id: x.id, nama: x.nama, info: [x.kampus, `${x.karya} karya`].filter(Boolean).join(', '), u: x.sumber_url, skor: 2 + Math.min(1, (x.karya || 0) / 500) });
     if (!pakarList.length) for (const o of pakarOrang) if (kepakaranOk(o) && (o.kepakaran || []).some((k) => k.kode === tek && k.utama) && o.wilayah?.lingkup === 'nasional') pakarList.push({ id: o.id, nama: o.nama, info: [o.jabatan_terkini, o.organisasi_terkini].filter(Boolean).join(', '), u: o.sumber_url, skor: 1 });
     pakarList.sort((a, b) => b.skor - a.skor || a.nama.localeCompare(b.nama)).slice(0, MAKS.pakar).forEach((x) => {
-      const n = tambahSimpul({ k: 'orang:' + x.id, j: 'orang', id: x.id, nama: x.nama, info: x.info, href: '/direktori?pakar=' + encodeURIComponent(x.id) });
+      const n = tambahSimpul({ k: 'orang:' + x.id, j: 'orang', id: x.id, nama: x.nama, info: x.info, href: '/direktori?pakar=' + encodeURIComponent(x.id), ...(FOTO_ORANG(x.id) && { foto: FOTO_ORANG(x.id) }) });
       tambahSisi('pakar', n.k, 'hipotesis', sumber(x.u, null), 'kandidat menurut kepakaran dan wilayah');
     });
     /* 10. berita: bukti tambahan untuk simpul organisasi yang disebut */
@@ -230,7 +232,7 @@ export function bangun(D, tanggal) {
   for (const [id, h] of hasil) { ada[id] = h.jumlah; for (const r of new Set(h.sisi.map((e) => e.p))) perPeran[r]++; }
   const indeks = {
     lapis: 'publik', dibangun_pada: tanggal, jumlah_proyek: proyek.length, proyek_berpeta: hasil.size, per_peran: perPeran,
-    metode: 'Pemilik, pengembang, EPC, operator dan pendana dari proyek.json, registri GEM, organisasi.json, IATI d-portal serta tautan Bank Dunia/AIIB; pembeli hanya dari RUPTL; regulator dari regulasi tertaut proyek/program dan pemda lokasi. Pemasok (produsen teknologi sama di provinsi sama), pakar (kepakaran dan wilayah sama) dan aturan bertopik sama adalah KANDIDAT berstatus hipotesis, bukan pernyataan keterlibatan.',
+    metode: 'Pemilik, pengembang, EPC, operator dan pendana dari daftar proyek, registri GEM, direktori organisasi, IATI d-portal serta tautan Bank Dunia/AIIB; pembeli hanya dari RUPTL; regulator dari regulasi tertaut proyek/program dan pemda lokasi. Pemasok (produsen teknologi sama di provinsi sama), pakar (kepakaran dan wilayah sama) dan aturan bertopik sama adalah KANDIDAT berstatus hipotesis, bukan pernyataan keterlibatan.',
     tingkat: { resmi: 'sumber resmi', kajian: 'turunan data terkurasi atau registri', media: 'pemberitaan', hipotesis: 'kandidat, belum terbukti terlibat' },
     ada,
   };

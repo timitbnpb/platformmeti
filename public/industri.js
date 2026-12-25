@@ -193,7 +193,7 @@ function pilihPL(id, terbang) {
 function panelZona() {
   $("inCPanelJ").firstElementChild.textContent = t("in3.c.panel"); C.zona = "";
   petaC && siapC && petaC.setFilter("pl-sel", ["==", ["get", "id"], ""]);
-  $("inCPanelIsi").innerHTML = `<ol class="in3-rank">${ZN.map((z, i) => `<li><button type="button" data-zona="${esc(z.id)}"><span class="in3-no">${i + 1}</span>${lambang(z.kode, 22)}<span class="in3-rank-n"><b>${esc(z.nama)}</b><small>${esc(t("in3.rank.emisi", { e: N(z.emisi_tco2e / 1e6, 1) }))}</small></span><span class="in3-pil in3-k-captive-pltu"><i class="in3-titik" aria-hidden="true"></i>${N(z.mw_operasi + z.mw_konstruksi)} MW</span></button></li>`).join("")}</ol>`;
+  $("inCPanelIsi").innerHTML = `<p class="in3-cat">${esc(t("in3.rank.dasar"))}</p><ol class="in3-rank">${ZN.map((z, i) => `<li><button type="button" data-zona="${esc(z.id)}"><span class="in3-no">${i + 1}</span>${lambang(z.kode, 22)}<span class="in3-rank-n"><b>${esc(z.nama)}</b><small>${esc(t("in3.rank.emisi", { e: N(z.emisi_tco2e / 1e6, 1) }))}</small></span><span class="in3-pil in3-k-captive-pltu" title="${esc(t("in3.rank.dasar"))}"><i class="in3-titik" aria-hidden="true"></i>${N(z.mw_operasi + z.mw_konstruksi)} MW</span></button></li>`).join("")}</ol>`;
 }
 function terbangZona(id) {
   const z = ZN_ID.get(id); if (!z || !petaC) return;
@@ -242,11 +242,11 @@ function analisa() {
     return `<tr><td data-urut="${i + 1}">${i + 1}</td><td>${lambang(z.kode, 20)}<b>${esc(z.nama)}</b><small>${esc(z.prov)}</small></td><td>${N(z.mw_operasi)}</td><td>${N(z.emisi_tco2e / 1e6, 1)}</td><td>${N(e.total)}</td><td>${N(e.total / z.mw_operasi, 1)}x</td><td>${prop ? N(prop) : kosong}</td><td>${prop ? N(Math.min(100, (prop / e.total) * 100)) + "%" : kosong}</td></tr>`;
   }).join("");
   const top = rows[0];
-  $("inCAnalisa").innerHTML = exHtml({ ikon: "kalkulator", topik: t("in3.a"), judulHtml: `${hlHtml("in3.a.j", N(totalE) + " MW", { p: N(totalP) })} ${estPil()} ${hipPil()}`, subHtml: esc(t("in3.a.s", { k: top.z.nama })), aksiHtml: aksiHtml({ csv: true }),
+  $("inCAnalisa").innerHTML = exHtml({ ikon: "kalkulator", topik: t("in3.a"), judulHtml: `${hlHtml("in3.a.j", N(totalE) + " MW", { p: N(totalP), t: N(M.mw_operasi) })} ${estPil()} ${hipPil()}`, subHtml: esc(t("in3.a.s", { k: top.z.nama })), aksiHtml: aksiHtml({ csv: true }),
     isiHtml: `<div class="jm-seg in3-seg" role="group" aria-label="${esc(t("in3.bauran"))}" id="inSegBauran">${seg}</div><p class="in3-lg">${["surya", "bayu", "firm"].map((k) => `<span class="in3-lgi"><i class="in3-s-${k}" aria-hidden="true"></i>${esc(t("in3.s." + k))}</span>`).join("")}</p><div id="inABatang">${batang}</div>
       <h3 class="in3-h3">${esc(t("in3.a.rank"))} ${sumberHtml(`${esc(t("in3.a.rumus"))}<br>${esc(t("in3.a.catatan"))}`, t("in3.a.cara"))}</h3>
       <div class="jm-tabel-bungkus"><table class="jm-tabel in3-tabel in3-tabel-an"><thead><tr><th>#</th><th>${esc(t("in3.th.kawasan"))}</th><th>${esc(t("in3.th.pltu"))}</th><th>${esc(t("in3.th.emisi"))}</th><th>${esc(t("in3.th.ebt"))}</th><th>${esc(t("in3.th.rasio"))}</th><th>${esc(t("in3.th.proyek"))}</th><th>${esc(t("in3.th.cakup"))}</th></tr></thead><tbody>${urut}</tbody></table></div>`,
-    kakiHtml: `<a class="in3-tautan" href="/metode#industri">${esc(t("in3.metode"))}</a>` });
+    kakiHtml: `<a class="in3-tautan" href="/metode">${esc(t("in3.metode"))}</a>` });
   pasangBar($("inABatang"));
 }
 
@@ -326,7 +326,9 @@ const SM_ID = new Map(SM.map((s) => [s.id, s]));
 function hilirKerangka() {
   isiH.innerHTML = `<div id="inHPeta"></div><div id="inHIntens"></div><div id="inHEkspor"></div><div id="inHTabel"></div>`;
   const seg = ["semua", "smelter", "prekursor", "sel", "logam"].map((k) => `<button type="button" data-rt="${k}" aria-pressed="${H.rt === k}">${ikon(IKON_RT[k] || "analisis", 18)}<span>${esc(t("in3.rt." + k))}</span><small>${N(k === "semua" ? SM.length : SM.filter((s) => s.rantai === k).length)}</small></button>`).join("");
-  $("inHPeta").innerHTML = exHtml({ ikon: "rantai", topik: t("in3.h.peta"), judulHtml: hlHtml("in3.h.peta.j", N(HI.meta.nikel_ton_operasi / 1000) + " " + t("in3.rb2"), { n: N(HI.meta.nikel_fasilitas_berangka), k: N(HI.meta.nikel_fasilitas_tanpa_angka) }), subHtml: `${esc(t("in3.h.peta.s"))} ${estPil()}`, aksiHtml: aksiHtml() + sumberHtml(sumberLink(HI.sumber)),
+  // hanya fasilitas nikel beroperasi yang memuat angka kapasitas yang dijumlah
+  const nikelOp = SM.filter((s) => s.status === "operasi" && (s.rantai === "smelter" || s.rantai === "prekursor")), berangka = nikelOp.filter((s) => s.ton_logam_tahun).length;
+  $("inHPeta").innerHTML = exHtml({ ikon: "rantai", topik: t("in3.h.peta"), judulHtml: hlHtml("in3.h.peta.j", N(HI.meta.nikel_ton_operasi / 1000) + " " + t("in3.rb2"), { n: N(berangka) }), subHtml: `${esc(t("in3.h.peta.belum", { daftar: nikelOp.filter((x) => !x.ton_logam_tahun).map((x) => x.nama).join("; ") }))} ${esc(t("in3.h.peta.s"))} ${estPil()}`, aksiHtml: aksiHtml() + sumberHtml(sumberLink(HI.sumber)),
     isiHtml: `<div class="jm-seg in3-seg" id="inSegRt" role="group" aria-label="${esc(t("in3.h.seg"))}">${seg}</div>
       <div class="in3-peta"><div id="inHKanvas" class="in3-kanvas" role="application" aria-label="${esc(t("in3.h.peta.label"))}"></div><div id="inHTip" class="in3-tip" role="status" hidden></div>
       <details class="in3-lapis" id="inHLapis" open><summary><span>${esc(t("in3.lapis"))}</span></summary><div class="in3-lapis-isi" id="inHLapisIsi"></div></details>

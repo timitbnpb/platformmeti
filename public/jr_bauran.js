@@ -27,11 +27,13 @@ function batangPanel() { // baris angka nasional + batang + legenda
 }
 
 function daftar() {
-  return sistemUrut().map((s) => {
+  const semua = sistemUrut(), lewat = semua.filter((s) => s.tidak_dihitung);
+  const butirHtml = (L) => L.map((s) => {
     const v = nilai(s);
     return `<li><button type="button" class="kje-sis" data-sis="${esc(s.id)}" aria-pressed="${s.id === S.sel}">
       <span class="kje-sis-n">${esc(s.nama)}</span><b>${v == null ? esc(t("kj.ba.tak")) : `${gi(v)}<small>g/kWh</small>`}</b>${v == null ? "" : batangBbm(s.persen)}</button></li>`;
   }).join("");
+  return butirHtml(semua.filter((s) => !s.tidak_dihitung)) + (lewat.length ? `<li><details><summary>${esc(t("kj.ba.lewat", { n: num(lewat.length) }))}</summary><ul>${butirHtml(lewat)}</ul></details></li>` : "");
 }
 
 /* ---- rincian sistem ---- */
@@ -62,7 +64,7 @@ function rincian() {
     <div class="kj-ang"><b>${gi(s.daur_hidup)}<small>g/kWh</small></b><span>${esc(t("kj.ba.nas.int_daur_hidup"))}</span></div>
     <div class="kj-ang"><b>${num(s.total)}<small>GWh</small></b><span>${esc(t("kj.ba.total"))}</span></div></div>
     <ul class="kje-jenis">${jenis.map((j) => `<li><i class="kje-sw" data-bbm="${j}"></i><span>${esc(namaBbm(j))}</span><b>${num(s.persen?.[j] ?? 0, 1)}%</b><small>${num(s.gwh[j])} GWh</small></li>`).join("")}</ul>
-    ${kakiFakta(s.st, s.src, s.tgl)}${blokSistem(S.E.kartu_sistem?.find((x) => x.id === s.id), { agregat: S.R?.ruptl_jaringan_agregat, wilayah: S.wil.get(s.id), gg: S.Dr?.gangguan_per_sistem?.[s.id] })}${terbit(s)}${faktor()}`;
+    ${kakiFakta(s.st, s.src, s.tgl)}${blokSistem(S.E.kartu_sistem?.find((x) => x.id === s.id), { wilayah: S.wil.get(s.id), gg: S.Dr?.gangguan_per_sistem?.[s.id] })}${terbit(s)}${faktor()}`;
 }
 
 /* ---- tren tahunan: hanya tahun berdata ---- */

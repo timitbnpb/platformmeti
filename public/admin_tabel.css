@@ -20,7 +20,6 @@
 .jm-tk-cek input{width:20px;height:20px;accent-color:var(--accent)}
 .jm-tk-reset{text-align:center}
 @media (max-width:767px){
-  .jm-tk-pil,.jm-tk-c-b,.jm-tk-cek{min-height:44px;min-width:44px}
   .jm-tk-kotak input{min-height:44px}
   .jm-tk-bar>.jm-tbl{flex:1 1 140px;justify-content:center;min-height:44px}
 }

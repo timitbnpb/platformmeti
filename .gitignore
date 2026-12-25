@@ -39,3 +39,4 @@ raw/
 # Worktree agent (lokal)
 .claude/worktrees/
 dist/
+__pycache__/

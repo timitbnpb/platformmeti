@@ -186,7 +186,7 @@
     "id": "PLTA dan PLTM dalam RUPTL 2025-2034",
     "en": "Hydro in PLN RUPTL 2025-2034"
    },
-   "nilai": 3972.83,
+   "nilai": 2658.13,
    "d": 0,
    "satuan": {
     "id": "MW (112 proyek bernama)",
@@ -225,7 +225,7 @@
   }
  ],
  "posisi": {
-  "id": "Porsi hidro 7.34 persen berada di tengah-bawah ASEAN, jauh di bawah Laos, Myanmar, dan Vietnam.",
+  "id": "Porsi hidro 7,34 persen berada di tengah-bawah ASEAN, jauh di bawah Laos, Myanmar, dan Vietnam.",
   "en": "A hydro share of 7.34 percent is mid-to-low in ASEAN, far below Laos, Myanmar and Vietnam."
  },
  "sumber": {
@@ -246,7 +246,7 @@
    "lisensi": "IRENA data terbuka"
   },
   "owid": {
-   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -255,7 +255,7 @@
    "lisensi": "CC BY 4.0"
   },
   "lcoe": {
-   "judul": "IRENA LCOE global via Our World in Data (public/data/biaya_listrik.json)",
+   "judul": "IRENA LCOE global via Our World in Data",
    "penerbit": "IRENA via Our World in Data",
    "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
    "tanggal": "2026-11-08",
@@ -264,9 +264,9 @@
    "lisensi": "CC BY 4.0"
   },
   "proyek": {
-   "judul": "Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)",
+   "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -280,7 +280,7 @@
    "bukti": "resmi"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -288,7 +288,7 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -304,7 +304,7 @@
    "bukti": "resmi"
   },
   "ruuebet": {
-   "judul": "Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)",
+   "judul": "Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)",
    "penerbit": "METI, Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan",
    "tanggal": "2026-09-08",
@@ -320,9 +320,9 @@
    "bukti": "resmi"
   },
   "jetp": {
-   "judul": "Platform JETP Indonesia dan CIPP (public/data/jetp_cipp.json)",
+   "judul": "Platform JETP Indonesia dan CIPP",
    "penerbit": "JETP Secretariat, METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -640,23 +640,23 @@
    "lisensi": "CC BY-SA 4.0"
   },
   "d_proyek": {
-   "judul": "Basis proyek METI (public/data/proyek.json: RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
+   "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_org": {
-   "judul": "Basis organisasi METI (public/data/organisasi.json; tiap organisasi membawa sumbernya sendiri)",
+   "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_reg": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -664,7 +664,7 @@
    "bukti": "resmi"
   },
   "d_stat": {
-   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi (public/data/statistik_pln.json)",
+   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi",
    "penerbit": "Ditjen Ketenagalistrikan ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -672,7 +672,7 @@
    "bukti": "resmi"
   },
   "d_pot": {
-   "judul": "Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025 (public/data/peluang.json)",
+   "judul": "Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025",
    "penerbit": "DEN, Kementerian ESDM",
    "url": "https://peraturan.bpk.go.id/Details/68772",
    "tanggal": "2026-11-07",
@@ -680,15 +680,15 @@
    "bukti": "resmi"
   },
   "d_pend": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_owid": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), diiris ke data/topik_dunia/owid_negara.json",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data)",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -697,7 +697,7 @@
    "lisensi": "CC BY 4.0"
   },
   "d_kap": {
-   "judul": "IRENA, kapasitas dan pembangkitan terpasang Indonesia (public/data/kapasitas_tren.json)",
+   "judul": "IRENA, kapasitas dan pembangkitan terpasang Indonesia",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Data",
    "tanggal": "2026-11-08",
@@ -706,7 +706,7 @@
    "lisensi": "IRENA data terbuka"
   },
   "d_lcoe": {
-   "judul": "IRENA LCOE dan harga modul via Our World in Data (public/data/biaya_listrik.json)",
+   "judul": "IRENA LCOE dan harga modul via Our World in Data",
    "penerbit": "IRENA via Our World in Data",
    "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
    "tanggal": "2026-11-08",
@@ -715,7 +715,7 @@
    "lisensi": "CC BY 4.0"
   },
   "d_target": {
-   "judul": "Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (public/data/target.json, halaman tertera di berkas)",
+   "judul": "Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (halaman tertera di berkas)",
    "penerbit": "Pemerintah RI, ESDM, PLN",
    "url": "https://peraturan.bpk.go.id/Details/328789",
    "tanggal": "2026-11-07",
@@ -723,7 +723,7 @@
    "bukti": "resmi"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (public/data/prodi_pelatihan.json, situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -731,15 +731,15 @@
    "bukti": "resmi"
   },
   "d_inov": {
-   "judul": "Basis inovasi METI (public/data/inovasi.json; tiap inovasi membawa sumbernya)",
+   "judul": "Basis inovasi METI (tiap inovasi membawa sumbernya)",
    "penerbit": "METI, kampus, BRIN dan startup",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "d_ins": {
-   "judul": "Basis insentif METI (public/data/insentif.json: PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
+   "judul": "Basis insentif METI (PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
    "tanggal": "2026-11-07",
@@ -747,7 +747,7 @@
    "bukti": "resmi"
   },
   "d_rpasok": {
-   "judul": "Kebutuhan MW per tahun dari RUPTL 2025-2034 (public/data/rantai_pasok.json)",
+   "judul": "Kebutuhan MW per tahun dari RUPTL 2025-2034",
    "penerbit": "PLN, ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -755,7 +755,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (public/data/izin_kontrak.json, tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -771,7 +771,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -781,13 +781,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -795,15 +795,15 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_amdal": {
-   "judul": "AMDALNET: pengumuman AMDAL tertaut proyek PLTA/PLTM (public/data/amdal.json, lead time ke COD target)",
+   "judul": "AMDALNET: pengumuman AMDAL tertaut proyek PLTA/PLTM (lead time ke COD target)",
    "penerbit": "Kementerian Lingkungan Hidup (AMDALNET)",
    "url": "https://amdalnet.kemenlh.go.id/",
    "tanggal": "2026-11-08",
@@ -832,7 +832,7 @@
       "en": "How much hydropower capacity does Indonesia have?"
      },
      "j": {
-      "id": "7587.47 MW pada 2025 menurut IRENA, naik dari 4202.11 MW pada 2000.",
+      "id": "7587,47 MW pada 2025 menurut IRENA, naik dari 4202,11 MW pada 2000.",
       "en": "7587.47 MW in 2025 per IRENA, up from 4202.11 MW in 2000."
      },
      "bab": 10
@@ -843,7 +843,7 @@
       "en": "What share of Indonesian electricity is hydro?"
      },
      "j": {
-      "id": "7.34 persen pada 2024 menurut Ember; batubara masih 61.48 persen.",
+      "id": "7,34 persen pada 2024 menurut Ember; batubara masih 61,48 persen.",
       "en": "7.34 percent in 2024 per Ember; coal is still 61.48 percent."
      },
      "bab": 4
@@ -876,8 +876,8 @@
       "en": "How many hydro projects are in the METI database?"
      },
      "j": {
-      "id": "182 proyek dengan total 23934 MW (rencana, konstruksi, dan beroperasi); 37 berstatus beroperasi.",
-      "en": "182 projects totalling 23934 MW (planned, under construction and operating); 37 are operating."
+      "id": "182 proyek dengan total 23257 MW (rencana, konstruksi, dan beroperasi); 41 berstatus beroperasi.",
+      "en": "182 projects totalling 23257 MW (planned, under construction and operating); 41 are operating."
      },
      "bab": 10
     },
@@ -898,8 +898,8 @@
       "en": "Why is Batang Toru controversial?"
      },
      "j": {
-      "id": "Lokasinya di habitat orangutan Tapanuli dan sejumlah bank meninjau ulang pendanaan. Lihat bab 40.",
-      "en": "It sits in Tapanuli orangutan habitat and several banks reviewed funding. See chapter 40."
+      "id": "Lokasinya di habitat orangutan Tapanuli dan sejumlah bank meninjau ulang pendanaan. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "It sits in Tapanuli orangutan habitat and several banks reviewed funding. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 40
     },
@@ -909,8 +909,8 @@
       "en": "Why do many village micro-hydros die?"
      },
      "j": {
-      "id": "Sumber menyebut kurangnya pemeliharaan, pengelola yang tidak siap, dan dana desa yang tidak cukup untuk perbaikan. Lihat bab 40.",
-      "en": "Sources cite lack of maintenance, unprepared operators and village funds too small for repairs. See chapter 40."
+      "id": "Sumber menyebut kurangnya pemeliharaan, pengelola yang tidak siap, dan dana desa yang tidak cukup untuk perbaikan. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "Sources cite lack of maintenance, unprepared operators and village funds too small for repairs. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 40
     },
@@ -1397,7 +1397,7 @@
    ],
    "contoh": [
     {
-     "id": "PLTA contoh: head 100 m, debit 10 m3/s, efisiensi 85 persen menghasilkan sekitar 8.34 MW. Dengan faktor kapasitas 50 persen, energi tahunan sekitar 36.5 GWh (EST, angka ilustrasi hitung sendiri).",
+     "id": "PLTA contoh: head 100 m, debit 10 m3/s, efisiensi 85 persen menghasilkan sekitar 8,34 MW. Dengan faktor kapasitas 50 persen, energi tahunan sekitar 36,5 GWh (EST, angka ilustrasi hitung sendiri).",
      "en": "Example plant: 100 m head, 10 m3/s flow, 85 percent efficiency gives about 8.34 MW. At a 50 percent capacity factor, annual energy is about 36.5 GWh (EST, illustrative own calculation)."
     },
     {
@@ -1718,7 +1718,7 @@
     }
    ],
    "catatan": {
-    "id": "Turunan hitung METI (EST) dari IRENA: tiap deret dibagi nilai 2015 dan dikali 100. Deret asli kapasitas (MW) tersimpan di grafik sebelumnya: 7587.47 MW pada 2025. Pembangkitan 2025 belum terbit.",
+    "id": "Turunan hitung METI (EST) dari IRENA: tiap deret dibagi nilai 2015 dan dikali 100. Deret asli kapasitas (MW) tersimpan di grafik sebelumnya: 7587,47 MW pada 2025. Pembangkitan 2025 belum terbit.",
     "en": "METI derived figures (EST) from IRENA: each series divided by its 2015 value times 100. The original capacity series (MW) is in the key figures. Generation for 2025 is not yet published."
    }
   },
@@ -1812,7 +1812,7 @@
      "kode": "11",
      "u": "/wilayah?prov=11",
      "proyek": 3,
-     "mw": 453,
+     "mw": 253,
      "operasi_mw": 0,
      "terpasang_mw": 38,
      "potensi_mw": 5062,
@@ -1823,7 +1823,7 @@
      "kode": "12",
      "u": "/wilayah?prov=12",
      "proyek": 21,
-     "mw": 2087,
+     "mw": 1937,
      "operasi_mw": 1174,
      "terpasang_mw": 1399,
      "potensi_mw": 3808,
@@ -1857,7 +1857,7 @@
      "u": "/wilayah?prov=15",
      "proyek": 3,
      "mw": 637,
-     "operasi_mw": 0,
+     "operasi_mw": 350,
      "terpasang_mw": 1,
      "potensi_mw": null,
      "potensi2_mw": 447
@@ -1879,7 +1879,7 @@
      "u": "/wilayah?prov=17",
      "proyek": 6,
      "mw": 469,
-     "operasi_mw": 210,
+     "operasi_mw": 215,
      "terpasang_mw": 308,
      "potensi_mw": null,
      "potensi2_mw": 108
@@ -1966,8 +1966,8 @@
      "kode": "35",
      "u": "/wilayah?prov=35",
      "proyek": 10,
-     "mw": 462,
-     "operasi_mw": 194,
+     "mw": 464,
+     "operasi_mw": 250,
      "terpasang_mw": 307,
      "potensi_mw": 525,
      "potensi2_mw": 1142
@@ -2021,7 +2021,7 @@
      "kode": "61",
      "u": "/wilayah?prov=61",
      "proyek": 3,
-     "mw": 112,
+     "mw": 12,
      "operasi_mw": 0,
      "terpasang_mw": 6,
      "potensi_mw": 4737,
@@ -2098,8 +2098,8 @@
      "kode": "73",
      "u": "/wilayah?prov=73",
      "proyek": 13,
-     "mw": 1869,
-     "operasi_mw": 563,
+     "mw": 1639,
+     "operasi_mw": 728,
      "terpasang_mw": 830,
      "potensi_mw": null,
      "potensi2_mw": 762
@@ -2109,7 +2109,7 @@
      "kode": "74",
      "u": "/wilayah?prov=74",
      "proyek": 6,
-     "mw": 655,
+     "mw": 656,
      "operasi_mw": 0,
      "terpasang_mw": 6,
      "potensi_mw": null,
@@ -2316,7 +2316,7 @@
      "relevansi": "teknologi",
      "negara": "ID",
      "proyek": 18,
-     "mw": 1727
+     "mw": 2609
     },
     {
      "nama": "PT PLN Nusantara Power",
@@ -2328,7 +2328,7 @@
      "relevansi": "teknologi",
      "negara": "ID",
      "proyek": 13,
-     "mw": 1958
+     "mw": 1960
     },
     {
      "nama": "PT Kayan Hydro Energy",
@@ -2350,9 +2350,9 @@
      "kategori": "Swasta",
      "peran": "pengembang",
      "relevansi": "teknologi",
-     "negara": "ID",
+     "negara": "BR",
      "proyek": 5,
-     "mw": 772
+     "mw": 742
     },
     {
      "nama": "PT Poso Energy",
@@ -2376,18 +2376,6 @@
      "relevansi": "teknologi",
      "negara": "ID",
      "proyek": 3,
-     "mw": 0
-    },
-    {
-     "nama": "Vale",
-     "id": "in_fe91e3c6a5",
-     "u": "/o/in_fe91e3c6a5",
-     "singkatan": "-",
-     "kategori": "Perusahaan Internasional di Indonesia",
-     "peran": "pengembang",
-     "relevansi": "teknologi",
-     "negara": "BR",
-     "proyek": 2,
      "mw": 0
     },
     {
@@ -2768,23 +2756,11 @@
      "u": "/o/su_ed074ff5",
      "singkatan": "-",
      "kategori": "BUMN",
-     "peran": "manufaktur",
+     "peran": "operator, pengembang",
      "relevansi": "pemilik proyek",
      "negara": "ID",
      "proyek": 93,
-     "mw": 3381
-    },
-    {
-     "nama": "PT Indonesia Power",
-     "id": "en_f5c43fed6f",
-     "u": "/o/en_f5c43fed6f",
-     "singkatan": "-",
-     "kategori": "Swasta",
-     "peran": "pengembang",
-     "relevansi": "pemilik proyek",
-     "negara": "ID",
-     "proyek": 5,
-     "mw": 882
+     "mw": 2981
     },
     {
      "nama": "IGIS Asset Management",
@@ -3025,6 +3001,30 @@
      "negara": "ID",
      "proyek": 0,
      "mw": 0
+    },
+    {
+     "nama": "Center of Economic and Law Studies",
+     "id": "l_488614e2c7",
+     "u": "/o/l_488614e2c7",
+     "singkatan": "CELIOS",
+     "kategori": "Think Tank dan Lembaga Riset",
+     "peran": "-",
+     "relevansi": "pemangku kebijakan",
+     "negara": "ID",
+     "proyek": 0,
+     "mw": 0
+    },
+    {
+     "nama": "International Energy Agency",
+     "id": "l_5bc6d9c59b",
+     "u": "/o/l_5bc6d9c59b",
+     "singkatan": "IEA",
+     "kategori": "Lembaga Donor",
+     "peran": "lembaga",
+     "relevansi": "pemangku kebijakan",
+     "negara": "ID",
+     "proyek": 0,
+     "mw": 0
     }
    ],
    "catatan": {
@@ -3086,9 +3086,7 @@
      "l": {
       "id": "Target COD",
       "en": "COD target"
-     },
-     "num": true,
-     "d": 0
+     }
     },
     {
      "k": "pemilik",
@@ -3108,7 +3106,7 @@
    ],
    "baris": [
     {
-     "nama": "Kayan 5 hydroelectric plant",
+     "nama": "PLTA Kayan 5",
      "id": "gem_hydropower_L100000602119",
      "u": "/p/gem_hydropower_L100000602119",
      "prov": "Kalimantan Utara",
@@ -3122,7 +3120,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kayan 3 hydroelectric plant",
+     "nama": "PLTA Kayan 3",
      "id": "gem_hydropower_L100000602117",
      "u": "/p/gem_hydropower_L100000602117",
      "prov": "Kalimantan Utara",
@@ -3136,7 +3134,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kayan 4 hydroelectric plant",
+     "nama": "PLTA Kayan 4",
      "id": "gem_hydropower_L100000602118",
      "u": "/p/gem_hydropower_L100000602118",
      "prov": "Kalimantan Utara",
@@ -3150,7 +3148,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Mentarang hydroelectric plant",
+     "nama": "PLTA Mentarang",
      "id": "gem_hydropower_L100000602132",
      "u": "/p/gem_hydropower_L100000602132",
      "prov": "Kalimantan Utara",
@@ -3164,7 +3162,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kayan 2 hydroelectric plant",
+     "nama": "PLTA Kayan 2",
      "id": "gem_hydropower_L100000602116",
      "u": "/p/gem_hydropower_L100000602116",
      "prov": "Kalimantan Utara",
@@ -3178,7 +3176,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Cirata hydro",
+     "nama": "PLTA Cirata",
      "id": "pj_0080",
      "u": "/p/pj_0080",
      "prov": "Jawa Barat",
@@ -3192,7 +3190,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Kayan 1 hydroelectric plant",
+     "nama": "PLTA Kayan 1",
      "id": "gem_hydropower_L100000602115",
      "u": "/p/gem_hydropower_L100000602115",
      "prov": "Kalimantan Utara",
@@ -3206,7 +3204,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Saguling hydro",
+     "nama": "PLTA Saguling",
      "id": "pj_0095",
      "u": "/p/pj_0095",
      "prov": "Jawa Barat",
@@ -3215,12 +3213,12 @@
      "status": "tidak tercatat",
      "cod": null,
      "pemilik": "PT. Indonesia Power",
-     "id_organisasi": "en_f5c43fed6f",
-     "uo": "/o/en_f5c43fed6f",
+     "id_organisasi": "p_5a2e7d0c63",
+     "uo": "/o/p_5a2e7d0c63",
      "bukti": "media"
     },
     {
-     "nama": "Saguling hydroelectric plant",
+     "nama": "PLTA Saguling",
      "id": "gem_hydropower_L100000602142",
      "u": "/p/gem_hydropower_L100000602142",
      "prov": "Jawa Barat",
@@ -3234,7 +3232,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTM Riorita Sulbagsel Sulbagsel Sulbagsel",
+     "nama": "PLTM Riorita",
      "id": "pj_0179",
      "u": "/p/pj_0179",
      "prov": "Sulawesi Tenggara",
@@ -3248,7 +3246,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Batang Toru hydropower project",
+     "nama": "PLTA Batang Toru",
      "id": "pj_0066",
      "u": "/p/pj_0066",
      "prov": "-",
@@ -3276,7 +3274,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Poso 3 hydroelectric plant",
+     "nama": "PLTA Poso 3",
      "id": "gem_hydropower_L100000602141",
      "u": "/p/gem_hydropower_L100000602141",
      "prov": "Sulawesi Tengah",
@@ -3290,13 +3288,13 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTA Merangin",
+     "nama": "PLTA Kerinci Merangin",
      "id": "pj_0078",
      "u": "/p/pj_0078",
      "prov": "Jambi",
      "kode": "15",
      "mw": 350,
-     "status": "rencana",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "PT Kerinci Merangin Hydro",
      "id_organisasi": "pm_c1a7cx70be7",
@@ -3304,7 +3302,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Tangga hydro",
+     "nama": "PLTA Tangga",
      "id": "pj_0216",
      "u": "/p/pj_0216",
      "prov": "Sumatera Utara",
@@ -3318,7 +3316,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Sigura-gura hydro",
+     "nama": "PLTA Sigura-gura",
      "id": "pj_0214",
      "u": "/p/pj_0214",
      "prov": "Sumatera Utara",
@@ -3332,7 +3330,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Pamona 2 hydro",
+     "nama": "PLTA Pamona 2",
      "id": "pj_0166",
      "u": "/p/pj_0166",
      "prov": "Sulawesi Tengah",
@@ -3346,21 +3344,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PLTA Kumbih-3 Sumatera",
-     "id": "pj_0055",
-     "u": "/p/pj_0055",
-     "prov": "Aceh",
-     "kode": "11",
-     "mw": 245,
-     "status": "rencana",
-     "cod": 2029,
-     "pemilik": "PLN",
-     "id_organisasi": "su_ed074ff5",
-     "uo": "/o/su_ed074ff5",
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Musi hydro",
+     "nama": "PLTA Musi",
      "id": "pj_0067",
      "u": "/p/pj_0067",
      "prov": "Bengkulu",
@@ -3374,21 +3358,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PLTM Tomoni i MPP Indonesia 1 Sulbagsel",
-     "id": "pj_0165",
-     "u": "/p/pj_0165",
-     "prov": "Sulawesi Selatan",
-     "kode": "73",
-     "mw": 210,
-     "status": "rencana",
-     "cod": 2025,
-     "pemilik": "PLN",
-     "id_organisasi": "su_ed074ff5",
-     "uo": "/o/su_ed074ff5",
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Musi hydroelectric plant",
+     "nama": "PLTA Musi",
      "id": "gem_hydropower_L100000602134",
      "u": "/p/gem_hydropower_L100000602134",
      "prov": "Bengkulu",
@@ -3402,7 +3372,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTA Buttu Batu n Sulbagsel",
+     "nama": "PLTA Buttu Batu",
      "id": "pj_0161",
      "u": "/p/pj_0161",
      "prov": "Sulawesi Selatan",
@@ -3416,7 +3386,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Poso Extension Stage 2 hydroelectric plant",
+     "nama": "PLTA Poso perluasan tahap 2",
      "id": "gem_hydropower_L100001045705",
      "u": "/p/gem_hydropower_L100001045705",
      "prov": "Sulawesi Tengah",
@@ -3444,21 +3414,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Larona hydro",
-     "id": "pj_0159",
-     "u": "/p/pj_0159",
-     "prov": "Sulawesi Selatan",
-     "kode": "73",
-     "mw": 195,
-     "status": "tidak tercatat",
-     "cod": null,
-     "pemilik": "INCO",
-     "id_organisasi": "pm_129dbx35045",
-     "uo": "/o/pm_129dbx35045",
-     "bukti": "media"
-    },
-    {
-     "nama": "Bakaru I & II hydro",
+     "nama": "PLTA Bakaru I & II",
      "id": "pj_0156",
      "u": "/p/pj_0156",
      "prov": "Sulawesi Selatan",
@@ -3472,7 +3428,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Karama hydroelectric plant",
+     "nama": "PLTA Karama",
      "id": "gem_hydropower_L100000602113",
      "u": "/p/gem_hydropower_L100000602113",
      "prov": "Sulawesi Barat",
@@ -3486,7 +3442,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Jatiluhur hydro",
+     "nama": "PLTA Jatiluhur",
      "id": "pj_0082",
      "u": "/p/pj_0082",
      "prov": "Jawa Barat",
@@ -3500,7 +3456,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PB. Sudirman hydro",
+     "nama": "PLTA PB. Sudirman",
      "id": "pj_0101",
      "u": "/p/pj_0101",
      "prov": "Jawa Tengah",
@@ -3509,12 +3465,12 @@
      "status": "beroperasi",
      "cod": null,
      "pemilik": "PT. Indonesia Power",
-     "id_organisasi": "en_f5c43fed6f",
-     "uo": "/o/en_f5c43fed6f",
+     "id_organisasi": "p_5a2e7d0c63",
+     "uo": "/o/p_5a2e7d0c63",
      "bukti": "media"
     },
     {
-     "nama": "Commander in Chief Sudirman Dam",
+     "nama": "PLTA Panglima Besar Sudirman",
      "id": "pj_0097",
      "u": "/p/pj_0097",
      "prov": "Jawa Tengah",
@@ -3528,7 +3484,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Kerinci hydro",
+     "nama": "PLTA Kerinci",
      "id": "pj_0076",
      "u": "/p/pj_0076",
      "prov": "Jambi",
@@ -3542,7 +3498,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Jatiluhur Dam",
+     "nama": "PLTA Jatiluhur",
      "id": "pj_0081",
      "u": "/p/pj_0081",
      "prov": "Jawa Barat",
@@ -3556,7 +3512,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Asahan I hydro",
+     "nama": "PLTA Asahan I",
      "id": "pj_0193",
      "u": "/p/pj_0193",
      "prov": "Sumatera Utara",
@@ -3570,7 +3526,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Singkarak hydro",
+     "nama": "PLTA Singkarak",
      "id": "pj_0190",
      "u": "/p/pj_0190",
      "prov": "Sumatera Barat",
@@ -3584,7 +3540,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Asahan III hydro",
+     "nama": "PLTA Asahan III",
      "id": "pj_0194",
      "u": "/p/pj_0194",
      "prov": "Sumatera Utara",
@@ -3598,7 +3554,21 @@
      "bukti": "media"
     },
     {
-     "nama": "Larona hydroelectric plant",
+     "nama": "PLTA Larona",
+     "id": "pj_0159",
+     "u": "/p/pj_0159",
+     "prov": "Sulawesi Selatan",
+     "kode": "73",
+     "mw": 165,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "INCO",
+     "id_organisasi": "pm_129dbx35045",
+     "uo": "/o/pm_129dbx35045",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTA Larona",
      "id": "gem_hydropower_L100000602124",
      "u": "/p/gem_hydropower_L100000602124",
      "prov": "Sulawesi Selatan",
@@ -3612,21 +3582,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTM Sumbagut",
-     "id": "pj_0212",
-     "u": "/p/pj_0212",
-     "prov": "Sumatera Utara",
-     "kode": "12",
-     "mw": 164.8,
-     "status": "rencana",
-     "cod": 2028,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Balambano hydro",
+     "nama": "PLTA Balambano",
      "id": "pj_0157",
      "u": "/p/pj_0157",
      "prov": "Sulawesi Selatan",
@@ -3640,7 +3596,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PLTA Bakaru 2 n Sulbagsel",
+     "nama": "PLTA Bakaru 2",
      "id": "pj_0160",
      "u": "/p/pj_0160",
      "prov": "Sulawesi Selatan",
@@ -3654,7 +3610,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Balambano hydroelectric plant",
+     "nama": "PLTA Balambano",
      "id": "gem_hydropower_L100000602103",
      "u": "/p/gem_hydropower_L100000602103",
      "prov": "Sulawesi Selatan",
@@ -3668,7 +3624,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Karebbe hydro",
+     "nama": "PLTA Karebbe",
      "id": "pj_0158",
      "u": "/p/pj_0158",
      "prov": "Sulawesi Selatan",
@@ -3682,7 +3638,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Bakaru hydroelectric plant",
+     "nama": "PLTA Bakaru",
      "id": "gem_hydropower_L100000602102",
      "u": "/p/gem_hydropower_L100000602102",
      "prov": "Sulawesi Selatan",
@@ -3710,7 +3666,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Peusangan 4 hydroelectric plant",
+     "nama": "PLTA Peusangan 4",
      "id": "gem_hydropower_L100000602139",
      "u": "/p/gem_hydropower_L100000602139",
      "prov": "Aceh",
@@ -3724,7 +3680,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Poso Extension Stage 1 hydroelectric plant",
+     "nama": "PLTA Poso perluasan tahap 1",
      "id": "gem_hydropower_L100001045707",
      "u": "/p/gem_hydropower_L100001045707",
      "prov": "Sulawesi Tengah",
@@ -3738,7 +3694,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Koto Panjang hydro",
+     "nama": "PLTA Koto Panjang",
      "id": "pj_0154",
      "u": "/p/pj_0154",
      "prov": "Riau",
@@ -3752,7 +3708,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Jatigede Power Plant",
+     "nama": "PLTA Jatigede",
      "id": "pj_0079",
      "u": "/p/pj_0079",
      "prov": "-",
@@ -3766,7 +3722,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Bendungan Merangin hydroelectric plant",
+     "nama": "PLTA Bendungan Merangin",
      "id": "gem_hydropower_L100000602105",
      "u": "/p/gem_hydropower_L100000602105",
      "prov": "Jambi",
@@ -3780,7 +3736,21 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sutami hydro",
+     "nama": "PLTA Sutami (Karangkates)",
+     "id": "pj_0106",
+     "u": "/p/pj_0106",
+     "prov": "Jawa Timur",
+     "kode": "35",
+     "mw": 105,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "PT PLN Nusantara Power",
+     "id_organisasi": "p_ff7a390a42",
+     "uo": "/o/p_ff7a390a42",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTA Sutami",
      "id": "pj_0111",
      "u": "/p/pj_0111",
      "prov": "Jawa Timur",
@@ -3791,34 +3761,6 @@
      "pemilik": "PT. Pembangkitan Jawa Bali",
      "id_organisasi": null,
      "uo": null,
-     "bukti": "media"
-    },
-    {
-     "nama": "PLTM Manajur Kalbar-2",
-     "id": "pj_0115",
-     "u": "/p/pj_0115",
-     "prov": "Kalimantan Barat",
-     "kode": "61",
-     "mw": 105,
-     "status": "tidak tercatat",
-     "cod": 2027,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Karangkates Hydroelectric Power Plant",
-     "id": "pj_0106",
-     "u": "/p/pj_0106",
-     "prov": "Jawa Timur",
-     "kode": "35",
-     "mw": 103,
-     "status": "beroperasi",
-     "cod": null,
-     "pemilik": "PT PLN Nusantara Power",
-     "id_organisasi": "p_ff7a390a42",
-     "uo": "/o/p_ff7a390a42",
      "bukti": "media"
     },
     {
@@ -3836,7 +3778,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bongka hydroelectric plant",
+     "nama": "PLTA Bongka",
      "id": "gem_hydropower_L100000602106",
      "u": "/p/gem_hydropower_L100000602106",
      "prov": "Sulawesi Tengah",
@@ -3850,7 +3792,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bonto Batu hydroelectric plant",
+     "nama": "PLTA Bonto Batu",
      "id": "gem_hydropower_L100000602107",
      "u": "/p/gem_hydropower_L100000602107",
      "prov": "Sulawesi Selatan",
@@ -3878,7 +3820,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Besai hydro",
+     "nama": "PLTA Besai",
      "id": "pj_0124",
      "u": "/p/pj_0124",
      "prov": "Lampung",
@@ -3892,7 +3834,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Malea hydroelectric plant",
+     "nama": "PLTA Malea",
      "id": "gem_hydropower_L100000602128",
      "u": "/p/gem_hydropower_L100000602128",
      "prov": "Sulawesi Tengah",
@@ -3934,7 +3876,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Lau Renun hydro",
+     "nama": "PLTA Lau Renun",
      "id": "pj_0195",
      "u": "/p/pj_0195",
      "prov": "Sumatera Utara",
@@ -3948,7 +3890,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Lau Renun hydroelectric plant",
+     "nama": "PLTA Lau Renun",
      "id": "gem_hydropower_L100000602125",
      "u": "/p/gem_hydropower_L100000602125",
      "prov": "Sumatera Utara",
@@ -3962,7 +3904,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Maninjau hydro",
+     "nama": "PLTA Maninjau",
      "id": "pj_0184",
      "u": "/p/pj_0184",
      "prov": "Sumatera Barat",
@@ -3990,7 +3932,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Semangka hydroelectric plant",
+     "nama": "PLTA Semangka",
      "id": "gem_hydropower_L100001045710",
      "u": "/p/gem_hydropower_L100001045710",
      "prov": "Lampung",
@@ -4004,13 +3946,13 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Wlingi hydro",
+     "nama": "PLTA Wlingi",
      "id": "pj_0113",
      "u": "/p/pj_0113",
      "prov": "Jawa Timur",
      "kode": "35",
      "mw": 54,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "PT. Pembangkitan Jawa Bali",
      "id_organisasi": null,
@@ -4032,7 +3974,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Wlingi-Brantas hydroelectric plant",
+     "nama": "PLTA Wlingi-Brantas",
      "id": "gem_hydropower_L100001023096",
      "u": "/p/gem_hydropower_L100001023096",
      "prov": "Jawa Timur",
@@ -4046,7 +3988,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Wlingi Dam",
+     "nama": "PLTA Wlingi",
      "id": "pj_0112",
      "u": "/p/pj_0112",
      "prov": "Jawa Timur",
@@ -4060,7 +4002,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Sipansihaporas hydro",
+     "nama": "PLTA Sipansihaporas",
      "id": "pj_0215",
      "u": "/p/pj_0215",
      "prov": "Sumatera Utara",
@@ -4074,7 +4016,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Rajamandala Power Plant",
+     "nama": "PLTA Rajamandala",
      "id": "pj_0094",
      "u": "/p/pj_0094",
      "prov": "Jawa Barat",
@@ -4086,6 +4028,20 @@
      "id_organisasi": "p_5a2e7d0c63",
      "uo": "/o/p_5a2e7d0c63",
      "bukti": "media"
+    },
+    {
+     "nama": "PLTA Kumbih-3 Sumatera",
+     "id": "pj_0055",
+     "u": "/p/pj_0055",
+     "prov": "Aceh",
+     "kode": "11",
+     "mw": 45,
+     "status": "rencana",
+     "cod": 2029,
+     "pemilik": "PLN",
+     "id_organisasi": "su_ed074ff5",
+     "uo": "/o/su_ed074ff5",
+     "bukti": "resmi"
     },
     {
      "nama": "PLTA Kelai",
@@ -4102,7 +4058,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Wampu hydro",
+     "nama": "PLTA Wampu",
      "id": "pj_0217",
      "u": "/p/pj_0217",
      "prov": "Sumatera Utara",
@@ -4144,7 +4100,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Hasang hydroelectric plant",
+     "nama": "PLTA Hasang",
      "id": "gem_hydropower_L100001064159",
      "u": "/p/gem_hydropower_L100001064159",
      "prov": "Sumatera Utara",
@@ -4158,7 +4114,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kesamben hydroelectric plant",
+     "nama": "PLTA Kesamben",
      "id": "gem_hydropower_L100001064149",
      "u": "/p/gem_hydropower_L100001064149",
      "prov": "Jawa Timur",
@@ -4172,7 +4128,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Tanggari I & II hydro",
+     "nama": "PLTA Tanggari I & II",
      "id": "pj_0181",
      "u": "/p/pj_0181",
      "prov": "Sulawesi Utara",
@@ -4186,7 +4142,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Tulungagung hydroelectric plant",
+     "nama": "PLTA Tulungagung",
      "id": "gem_hydropower_L100001064154",
      "u": "/p/gem_hydropower_L100001064154",
      "prov": "-",
@@ -4200,7 +4156,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Riam Kanan hydro",
+     "nama": "PLTA Riam Kanan",
      "id": "pj_0117",
      "u": "/p/pj_0117",
      "prov": "Kalimantan Selatan",
@@ -4214,7 +4170,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PLTA Poigar-2 Sulbagut",
+     "nama": "PLTA Poigar-2",
      "id": "pj_0180",
      "u": "/p/pj_0180",
      "prov": "Sulawesi Utara",
@@ -4226,6 +4182,48 @@
      "id_organisasi": null,
      "uo": null,
      "bukti": "resmi"
+    },
+    {
+     "nama": "PLTA Sengguruh",
+     "id": "pj_0110",
+     "u": "/p/pj_0110",
+     "prov": "Jawa Timur",
+     "kode": "35",
+     "mw": 28.46,
+     "status": "tidak tercatat",
+     "cod": null,
+     "pemilik": "PT PLN Nusantara Power",
+     "id_organisasi": "p_ff7a390a42",
+     "uo": "/o/p_ff7a390a42",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTA Batutegi",
+     "id": "pj_0123",
+     "u": "/p/pj_0123",
+     "prov": "Lampung",
+     "kode": "18",
+     "mw": 28,
+     "status": "tidak tercatat",
+     "cod": null,
+     "pemilik": "PT. PLN",
+     "id_organisasi": "su_ed074ff5",
+     "uo": "/o/su_ed074ff5",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTA Kedung Ombo",
+     "id": "pj_0099",
+     "u": "/p/pj_0099",
+     "prov": "Jawa Tengah",
+     "kode": "33",
+     "mw": 22.5,
+     "status": "tidak tercatat",
+     "cod": null,
+     "pemilik": "PT PLN Indonesia Power",
+     "id_organisasi": "p_5a2e7d0c63",
+     "uo": "/o/p_5a2e7d0c63",
+     "bukti": "media"
     }
    ],
    "catatan": {
@@ -4250,12 +4248,12 @@
      "en": "The Indonesian hydro market is single-buyer: PLN buys from its own plants and from IPPs. Large IPP examples are Poso Energy (515 MW) and Malea Energy (90 MW), inaugurated together on 25 February 2022."
     },
     {
-     "id": "RUPTL 2025-2034 memuat 112 proyek hidro bernama (3972.83 MW) dan 50 proyek penyimpanan (6641.234 MW), termasuk PLTA pompa; tahun COD memakai skenario RE Base.",
-     "en": "The 2025-2034 RUPTL lists 112 named hydro projects (3972.83 MW) and 50 storage projects (6641.234 MW), including pumped storage; COD years follow the RE Base scenario."
+     "id": "RUPTL 2025-2034 memuat 108 proyek hidro bernama (2658,13 MW) dan 50 proyek penyimpanan (6080.034 MW), termasuk PLTA pompa; tahun COD memakai skenario RE Base.",
+     "en": "The 2025-2034 RUPTL lists 108 named hydro projects (2658.13 MW) and 50 storage projects (6080.034 MW), including pumped storage; COD years follow the RE Base scenario."
     },
     {
-     "id": "Kebutuhan pasar RUPTL 2025-2034: 3.973 MW hidro dalam 112 proyek, puncak 2025 sebesar 905 MW (basis proyek RUPTL, EST).",
-     "en": "RUPTL 2025-2034 market demand: 3,973 MW of hydro in 112 projects, peaking in 2025 at 905 MW (RUPTL project base, EST)."
+     "id": "Kebutuhan pasar RUPTL 2025-2034: 2.658 MW hidro dalam 108 proyek, puncak 2025 sebesar 752 MW (basis proyek RUPTL, EST).",
+     "en": "RUPTL 2025-2034 market demand: 2,658 MW of hydro in 108 projects, peaking in 2025 at 752 MW (RUPTL project base, EST)."
     },
     {
      "id": "Listrik terjual PLN 2024: 306.219 GWh kepada 92.877.292 pelanggan; hidro menghasilkan 27.290 GWh, sekitar 8,9 persen dari penjualan (EST, perbandingan kasar karena cakupan berbeda).",
@@ -4426,43 +4424,29 @@
      "u": null
     },
     {
-     "dok": "Peraturan 14/2017",
-     "id": "lainnya-b188740-14-2017",
-     "u": "/regulasi?id=lainnya-b188740-14-2017",
-     "naskah": "BPK",
-     "tgl": "2017-08-25",
-     "judul": "Perubahan Atas Peraturan Kepala Badan Metereologi, Klimatologi, dan Geofisika Nomor Kep. 12 Tahun 2010 tentang Tata Cara Tetap Pelaksanaa...",
-     "isi": {
-      "id": "LAINNYA 14/2017 mengatur perubahan atas peraturan kepala badan metereologi, klimatologi, dan geofisika nomor kep. 12 tahun 2010 tentang tata cara tetap.",
-      "en": "LAINNYA 14/2017 mengatur perubahan atas peraturan kepala badan metereologi, klimatologi, dan geofisika nomor kep. 12 tahun 2010 tentang tata cara tetap. (ringkasan resmi basis regulasi, bahasa Indonesia)"
-     },
-     "status": "berlaku",
-     "url": "https://peraturan.bpk.go.id/Details/188740"
-    },
-    {
-     "dok": "Permen 09/PRT/M/2017/2017",
+     "dok": "Permen 09/PRT/M/2017",
      "id": "permen-b159770-09-prt-m-2017-2017",
      "u": "/regulasi?id=permen-b159770-09-prt-m-2017-2017",
      "naskah": "BPK",
      "tgl": "2017-04-28",
      "judul": "Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infrastruktur untuk Pembangkit List...",
      "isi": {
-      "id": "PERMEN 09/PRT/M/2017/2017 mengatur tata cara pemilihan badan usaha sebagai mitra pemanfaatan barang milik negara dalam rangka penyediaan infrastruktur untuk pembangkit listrik.",
-      "en": "PERMEN 09/PRT/M/2017/2017 mengatur tata cara pemilihan badan usaha sebagai mitra pemanfaatan barang milik negara dalam rangka penyediaan infrastruktur untuk pembangkit listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mi...",
+      "en": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mi... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/159770"
     },
     {
-     "dok": "Permen 09/PRT/M/2016/2016",
+     "dok": "Permen 09/PRT/M/2016",
      "id": "permen-b104458-09-prt-m-2016-2016",
      "u": "/regulasi?id=permen-b104458-09-prt-m-2016-2016",
      "naskah": "BPK",
      "tgl": "2016-03-07",
      "judul": "Tata Cara Pelaksanaan Kerjasama Pemerintah dan Badan Usaha dalam Pemanfaatan Infrastruktur Sumber Daya Air Untuk Pembangunan Pembangkit L...",
      "isi": {
-      "id": "PERMEN 09/PRT/M/2016/2016 mengatur tata cara pelaksanaan kerjasama pemerintah dan badan usaha dalam pemanfaatan infrastruktur sumber daya air untuk pembangunan pembangkit listrik.",
-      "en": "PERMEN 09/PRT/M/2016/2016 mengatur tata cara pelaksanaan kerjasama pemerintah dan badan usaha dalam pemanfaatan infrastruktur sumber daya air untuk pembangunan pembangkit listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Pedoman kerja sama pemerintah dan badan usaha untuk memanfaatkan bendungan dan prasarana air lain bagi pembangunan pembangkit listrik tenaga air, minihidro, dan mikrohidro. Diatur objek kerja sama, tahapan, pengadaan ...",
+      "en": "Pedoman kerja sama pemerintah dan badan usaha untuk memanfaatkan bendungan dan prasarana air lain bagi pembangunan pembangkit listrik tenaga air, minihidro, dan mikrohidro. Diatur objek kerja sama, tahapan, pengadaan ... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/104458"
@@ -4475,8 +4459,8 @@
      "tgl": "2015-01-12",
      "judul": "Prosedur Pembelian Tenaga Listrik Dan Harga Patokan Pembelian Tenaga Listrik Dari PLTU Mulut Tambang, PLTU Batubara, PLTG/PLTMG, Dan PLTA...",
      "isi": {
-      "id": "PERMEN 3/2015 mengatur prosedur pembelian tenaga listrik dan harga patokan pembelian tenaga listrik dari pltu mulut tambang, pltu batubara, pltg/pltmg, dan.",
-      "en": "PERMEN 3/2015 mengatur prosedur pembelian tenaga listrik dan harga patokan pembelian tenaga listrik dari pltu mulut tambang, pltu batubara, pltg/pltmg, dan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengatur cara dan harga patokan PLN membeli listrik dari PLTU mulut tambang, PLTU batu bara, pembangkit gas, dan PLTA melalui pemilihan langsung atau penunjukan langsung, beserta kriteria yang harus dipe...",
+      "en": "Peraturan ini mengatur cara dan harga patokan PLN membeli listrik dari PLTU mulut tambang, PLTU batu bara, pembangkit gas, dan PLTA melalui pemilihan langsung atau penunjukan langsung, beserta kriteria yang harus dipe... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/143072"
@@ -4489,8 +4473,8 @@
      "tgl": "2014-08-13",
      "judul": "Permen ESDM No. 22 Tahun 2014 tentang Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 12 Tahun 2014 Tentang Pembeli...",
      "isi": {
-      "id": "PERMEN 22/2014 mengatur permen esdm no. 22 tahun 2014 tentang perubahan atas peraturan menteri energi dan sumber daya mineral nomor 12.",
-      "en": "PERMEN 22/2014 mengatur permen esdm no. 22 tahun 2014 tentang perubahan atas peraturan menteri energi dan sumber daya mineral nomor 12. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengubah aturan pembelian listrik tenaga air oleh PLN. PLN ditugaskan membeli listrik dari pembangkit air berkapasitas sampai 10 MW, termasuk di waduk dan saluran irigasi, dengan harga yang sudah dianggap disetujui.",
+      "en": "Mengubah aturan pembelian listrik tenaga air oleh PLN. PLN ditugaskan membeli listrik dari pembangkit air berkapasitas sampai 10 MW, termasuk di waduk dan saluran irigasi, dengan harga yang sudah dianggap disetujui. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/143721"
@@ -4503,25 +4487,11 @@
      "tgl": "2012-10-30",
      "judul": "Kebijakan Pengelolaan Sistem Informasi Hidrologi, Hidrometeorologi, dan Hidrogeologi pada Tingkat Nasional",
      "isi": {
-      "id": "PERPRES 88/2012 mengatur kebijakan pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi pada tingkat nasional.",
-      "en": "PERPRES 88/2012 mengatur kebijakan pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi pada tingkat nasional. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Menetapkan kebijakan nasional pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi. Kebijakan ini menjadi acuan menteri dan kepala lembaga yang menangani sumber daya air, cuaca dan iklim, serta a...",
+      "en": "Menetapkan kebijakan nasional pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi. Kebijakan ini menjadi acuan menteri dan kepala lembaga yang menangani sumber daya air, cuaca dan iklim, serta a... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/41333"
-    },
-    {
-     "dok": "Peraturan KEP.12/2010",
-     "id": "lainnya-b191435-kep-12-2010",
-     "u": "/regulasi?id=lainnya-b191435-kep-12-2010",
-     "naskah": "BPK",
-     "tgl": "2010-12-17",
-     "judul": "Tata Cara Tetap Pelaksanaan Pembuatan Gas Hidrogen dan Pemeliharaan Tabung Gas",
-     "isi": {
-      "id": "LAINNYA KEP.12/2010 mengatur tata cara tetap pelaksanaan pembuatan gas hidrogen dan pemeliharaan tabung gas.",
-      "en": "LAINNYA KEP.12/2010 mengatur tata cara tetap pelaksanaan pembuatan gas hidrogen dan pemeliharaan tabung gas. (ringkasan resmi basis regulasi, bahasa Indonesia)"
-     },
-     "status": "diubah",
-     "url": "https://peraturan.bpk.go.id/Details/191435"
     },
     {
      "dok": "Permen 30/2006",
@@ -4531,8 +4501,8 @@
      "tgl": "2006-05-08",
      "judul": "Penetapan dan Pemberlakuan Standar Kompetensi Tenaga Teknik Ketenagalistrikan Bidang Pembangkitan Energi Baru dan Terbarukan, Pembangkit ...",
      "isi": {
-      "id": "PERMEN 30/2006 mengatur penetapan dan pemberlakuan standar kompetensi tenaga teknik ketenagalistrikan bidang pembangkitan energi baru dan terbarukan, pembangkit listrik tenaga mikro.",
-      "en": "PERMEN 30/2006 mengatur penetapan dan pemberlakuan standar kompetensi tenaga teknik ketenagalistrikan bidang pembangkitan energi baru dan terbarukan, pembangkit listrik tenaga mikro. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Memberlakukan standar kompetensi bagi tenaga teknik ketenagalistrikan yang bekerja di pembangkit listrik tenaga mikrohidro, biomassa, bayu atau angin, dan surya.",
+      "en": "Memberlakukan standar kompetensi bagi tenaga teknik ketenagalistrikan yang bekerja di pembangkit listrik tenaga mikrohidro, biomassa, bayu atau angin, dan surya. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/143855"
@@ -4545,8 +4515,8 @@
      "tgl": "2026-06-08",
      "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
      "isi": {
-      "id": "PERMEN 7/2026 mengatur standar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral.",
-      "en": "PERMEN 7/2026 mengatur standar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Menetapkan standar kegiatan usaha untuk perizinan berbasis risiko di sektor energi dan sumber daya mineral. Pelaku usaha wajib memiliki perizinan berusaha, yang diproses secara elektronik lewat sistem OSS setelah pers...",
+      "en": "Menetapkan standar kegiatan usaha untuk perizinan berbasis risiko di sektor energi dan sumber daya mineral. Pelaku usaha wajib memiliki perizinan berusaha, yang diproses secara elektronik lewat sistem OSS setelah pers... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/350238"
@@ -4559,8 +4529,8 @@
      "tgl": "2025-12-23",
      "judul": "Besaran Nilai A, Nilai B1, Nilai B2, dan Nilai B3 pada Penerimaan Negara Bukan Pajak Pungutan atas Kegiatan Perizinan Berusaha Pemanfaata...",
      "isi": {
-      "id": "PERMEN 28/2025 mengatur besaran nilai a, nilai b1, nilai b2, dan nilai b3 pada penerimaan negara bukan pajak pungutan atas kegiatan.",
-      "en": "PERMEN 28/2025 mengatur besaran nilai a, nilai b1, nilai b2, dan nilai b3 pada penerimaan negara bukan pajak pungutan atas kegiatan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nila...",
+      "en": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nila... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/341119"
@@ -4573,8 +4543,8 @@
      "tgl": "2025-11-12",
      "judul": "Pencabutan Peraturan Menteri Perindustrian Nomor 15/M-IND/PER/3/2016 tentang Standar Spesifikasi dan Standar Harga Tower Transmisi dan Ko...",
      "isi": {
-      "id": "PERMEN 39/2025 mengatur pencabutan peraturan menteri perindustrian nomor 15/m-ind/per/3/2016 tentang standar spesifikasi dan standar harga tower transmisi dan konduktor produk dalam.",
-      "en": "PERMEN 39/2025 mengatur pencabutan peraturan menteri perindustrian nomor 15/m-ind/per/3/2016 tentang standar spesifikasi dan standar harga tower transmisi dan konduktor produk dalam. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mencabut aturan lama tentang standar spesifikasi dan standar harga menara transmisi serta konduktor produksi dalam negeri, karena sudah tidak sesuai dengan kebijakan percepatan infrastruktur listrik yang baru.",
+      "en": "Mencabut aturan lama tentang standar spesifikasi dan standar harga menara transmisi serta konduktor produksi dalam negeri, karena sudah tidak sesuai dengan kebijakan percepatan infrastruktur listrik yang baru. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/343106"
@@ -4587,8 +4557,8 @@
      "tgl": "2025-11-06",
      "judul": "Tata Cara Penyediaan, Penghitungan, Pembayaran dan Pertanggungjawaban Dana Kompensasi Atas Kekuarangan Penerimaan Badan Usaha Akibat Kebi...",
      "isi": {
-      "id": "PERMEN 73/2025 mengatur tata cara penyediaan, penghitungan, pembayaran dan pertanggungjawaban dana kompensasi atas kekuarangan penerimaan badan usaha akibat kebijakan penetapan harga.",
-      "en": "PERMEN 73/2025 mengatur tata cara penyediaan, penghitungan, pembayaran dan pertanggungjawaban dana kompensasi atas kekuarangan penerimaan badan usaha akibat kebijakan penetapan harga. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, pe...",
+      "en": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, pe... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/333927"
@@ -4601,11 +4571,39 @@
      "tgl": "2025-10-10",
      "judul": "Penanganan Sampah Perkotaan Melalui Pengolahan Sampah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan",
      "isi": {
-      "id": "PERPRES 109/2025 mengatur penanganan sampah perkotaan melalui pengolahan sampah menjadi energi terbarukan berbasis teknologi ramah lingkungan.",
-      "en": "PERPRES 109/2025 mengatur penanganan sampah perkotaan melalui pengolahan sampah menjadi energi terbarukan berbasis teknologi ramah lingkungan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN mem...",
+      "en": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN mem... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/334718"
+    },
+    {
+     "dok": "Perpres 110/2025",
+     "id": "perpres-110-2025",
+     "u": "/regulasi?id=perpres-110-2025",
+     "naskah": "BPK",
+     "tgl": "2025-10-10",
+     "judul": "Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional",
+     "isi": {
+      "id": "Mengatur instrumen nilai ekonomi karbon dan pengendalian emisi gas rumah kaca nasional, meliputi alokasi karbon, target iklim nasional, kerangka transparansi, pemantauan, pendanaan, dan komite pengarah. Peraturan ini ...",
+      "en": "Mengatur instrumen nilai ekonomi karbon dan pengendalian emisi gas rumah kaca nasional, meliputi alokasi karbon, target iklim nasional, kerangka transparansi, pemantauan, pendanaan, dan komite pengarah. Peraturan ini ... (ringkasan resmi basis regulasi, bahasa Indonesia)"
+     },
+     "status": "berlaku",
+     "url": "https://peraturan.bpk.go.id/Details/334733"
+    },
+    {
+     "dok": "PP 40/2025",
+     "id": "pp-40-2025",
+     "u": "/regulasi?id=pp-40-2025",
+     "naskah": "BPK",
+     "tgl": "2025-09-15",
+     "judul": "Kebijakan Energi Nasional",
+     "isi": {
+      "id": "Peraturan Pemerintah ini menetapkan Kebijakan Energi Nasional sampai 2060, berisi sasaran, arah, strategi, rencana umum energi pusat dan daerah, serta pengawasan. Kebijakan diarahkan menuju emisi nol bersih pada 2060 ...",
+      "en": "Peraturan Pemerintah ini menetapkan Kebijakan Energi Nasional sampai 2060, berisi sasaran, arah, strategi, rencana umum energi pusat dan daerah, serta pengawasan. Kebijakan diarahkan menuju emisi nol bersih pada 2060 ... (ringkasan resmi basis regulasi, bahasa Indonesia)"
+     },
+     "status": "berlaku",
+     "url": "https://peraturan.bpk.go.id/Details/328789"
     }
    ],
    "catatan": {
@@ -4635,15 +4633,6 @@
      },
      "reg": "permen-esdm-30-2006",
      "url": "https://peraturan.bpk.go.id/Details/143855"
-    },
-    {
-     "tanggal": "2010-12-17",
-     "judul": {
-      "id": "Peraturan KEP.12/2010 ditetapkan: Tata Cara Tetap Pelaksanaan Pembuatan Gas Hidrogen dan Pemeliharaan Tabung Gas",
-      "en": "Peraturan KEP.12/2010 enacted: Tata Cara Tetap Pelaksanaan Pembuatan Gas Hidrogen dan Pemeliharaan Tabung Gas (official title in Indonesian)"
-     },
-     "reg": "lainnya-b191435-kep-12-2010",
-     "url": "https://peraturan.bpk.go.id/Details/191435"
     },
     {
      "tanggal": "2012-10-30",
@@ -4746,6 +4735,14 @@
      "url": "https://www.benarnews.org/english/news/indonesian/dam-setbacks-06142024161105.html"
     },
     {
+     "tanggal": "2026-12-31",
+     "judul": {
+      "id": "Target operasi komersial PLTA Batang Toru 510 MW (belum terkonfirmasi beroperasi)",
+      "en": "Commercial operation target of the 510 MW Batang Toru hydro plant (not yet confirmed)"
+     },
+     "url": "https://akurat.co/riil/916263/lebih-cepat-dari-target-plta-batang-toru-510-mw-siap-beroperasi"
+    },
+    {
      "tanggal": "2030-01-01",
      "judul": {
       "id": "Target COD Upper Cisokan menurut laporan 2026 (tahun saja)",
@@ -4775,32 +4772,8 @@
      "en": "METI analysis (Hypothesis): peaker status as at Poso shows capacity and flexibility value can be negotiated, not only a per-kWh price."
     },
     {
-     "id": "Badan usaha yang menjual listrik untuk kepentingan umum wajib memegang IUPTLU; izin ini berlaku paling lama 30 tahun dan dapat diperpanjang (Permen ESDM 11/2021 Pasal 11 dan 12).",
-     "en": "A business selling electricity for the public interest must hold an IUPTLU licence, valid for up to 30 years and renewable (Energy Ministry Reg. 11/2021, Articles 11 and 12)."
-    },
-    {
-     "id": "Pembangkit untuk kepentingan sendiri dengan total kapasitas lebih dari 500 kW dalam satu sistem instalasi wajib IUPTLS (paling lama 10 tahun, perpanjangan diajukan paling lambat 60 hari kerja sebelum berakhir); sampai 500 kW cukup menyampaikan laporan satu kali (Pasal 39 dan 40).",
-     "en": "A captive plant above 500 kW in one installation needs an IUPTLS licence (up to 10 years, renewal filed at least 60 working days before expiry); up to 500 kW only a one-time report is needed (Articles 39 and 40)."
-    },
-    {
-     "id": "Pembelian listrik PLN dari badan usaha memakai penunjukan langsung (paling lama 90 hari kalender) atau pemilihan langsung termasuk negosiasi harga (paling lama 180 hari kalender), dengan harga patokan tertinggi atau harga kesepakatan yang wajib disetujui Menteri (Perpres 112/2022 Pasal 5, 6, 15, 16).",
-     "en": "PLN buys power from businesses by direct appointment (up to 90 calendar days) or direct selection including price negotiation (up to 180 calendar days), at the ceiling price or an agreed price that the Minister must approve (Presidential Reg. 112/2022, Articles 5, 6, 15 and 16)."
-    },
-    {
-     "id": "Insentif yang dijanjikan Perpres 112/2022 Pasal 22 dan 23: insentif fiskal (PPh, bea masuk dan pajak impor, PBB), fasilitas pembiayaan atau penjaminan lewat BUMN, dan insentif nonfiskal; pemerintah daerah wajib mendukung sesuai kewenangannya.",
-     "en": "Presidential Reg. 112/2022 Articles 22 and 23 promise fiscal incentives (income tax, import duty and tax, property tax), financing or guarantee facilities through state enterprises, and non-fiscal incentives; local governments must support within their authority."
-    },
-    {
-     "id": "Bea masuk barang modal pembangkit dapat dibebaskan (PMK 66/PMK.010/2015) bila barang belum diproduksi dalam negeri, belum memenuhi spesifikasi, atau belum mencukupi; permohonan lewat BKPM dengan rencana impor yang disahkan Dirjen Ketenagalistrikan dan realisasi impor paling lama 24 bulan.",
-     "en": "Import duty on generation capital goods can be waived (MoF Reg. 66/PMK.010/2015) when goods are not made domestically, do not meet specifications, or are insufficient; applications go through BKPM with an import plan approved by the Director General of Electricity and imports must be realised within 24 months."
-    },
-    {
-     "id": "Tax holiday (PMK 130/PMK.010/2020) mengurangi PPh badan bagi usaha pionir menurut nilai investasi; apakah usaha pembangkit termasuk sektor pionir harus dicek di naskah, dan rincian persentasenya belum terbaca METI karena PDF pindai.",
-     "en": "Tax holiday (MoF Reg. 130/PMK.010/2020) reduces corporate income tax for pioneer businesses by investment value; whether power generation counts as a pioneer sector must be checked in the text, and the percentages are not yet read by METI because the PDF is a scan."
-    },
-    {
-     "id": "Kewajiban penggunaan produk dalam negeri untuk infrastruktur ketenagalistrikan diatur Permen ESDM 11/2024; ambang TKDN per komponen belum dibaca METI sehingga proyek perlu memeriksa naskahnya sebelum menyusun penawaran.",
-     "en": "Energy Ministry Reg. 11/2024 requires domestic products in electricity infrastructure; per-component TKDN thresholds are not yet read by METI, so projects must check the text before bidding."
+     "id": "Aturan izin usaha, kontrak jual beli listrik, insentif, dan TKDN berlaku sama untuk semua teknologi. Rinciannya beserta pasal ada di halaman Perizinan dan halaman Keuangan hijau.",
+     "en": "Business licences, power purchase contracts, incentives and local content rules apply to every technology. Details with articles are on the Permits page and the Green finance page."
     }
    ]
   },
@@ -4812,7 +4785,7 @@
     "jgslo"
    ],
    "catatan": {
-    "id": "Ringkasan alur umum; durasi dan biaya belum bersumber sehingga sengaja tidak dicantumkan.",
+    "id": "Ringkasan alur umum; durasi dan biaya belum ada sumbernya sehingga sengaja tidak dicantumkan.",
     "en": "General flow summary; durations and costs are not sourced and are deliberately omitted."
    },
    "butir": [
@@ -5252,8 +5225,8 @@
     }
    ],
    "catatan": {
-    "id": "Turunan hitung METI (EST) dari IRENA via Our World in Data (USD tetap); nilai absolut LCOE ada di FAQ dan teks bab 4. Indeks di bawah 100 berarti lebih murah daripada 2010.",
-    "en": "METI derived figures (EST) from IRENA via Our World in Data (constant USD); absolute LCOE values are in the FAQ and chapter 4 text. An index below 100 means cheaper than in 2010."
+    "id": "Turunan hitung METI (EST) dari IRENA via Our World in Data (USD tetap); nilai absolut LCOE ada di FAQ dan teks bab “Apa dan kenapa penting”. Indeks di bawah 100 berarti lebih murah daripada 2010.",
+    "en": "METI derived figures (EST) from IRENA via Our World in Data (constant USD); absolute LCOE values are in the FAQ and the chapter “What it is and why it matters” text. An index below 100 means cheaper than in 2010."
    }
   },
   "20": {
@@ -5299,7 +5272,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "Porsi EBT total (persen)",
+      "id": "Porsi terbarukan total (persen)",
       "en": "Total renewable share (percent)"
      },
      "num": true,
@@ -5578,11 +5551,11 @@
    ],
    "paragraf": [
     {
-     "id": "Porsi hidro Indonesia 7.34 persen berada di tengah-bawah ASEAN: jauh di bawah Laos (76,47), Myanmar (46,06), Vietnam (33,02), Kamboja (29,90), dan Malaysia (17,52), tetapi di atas Thailand (4,05).",
+     "id": "Porsi hidro Indonesia 7,34 persen berada di tengah-bawah ASEAN: jauh di bawah Laos (76,47), Myanmar (46,06), Vietnam (33,02), Kamboja (29,90), dan Malaysia (17,52), tetapi di atas Thailand (4,05).",
      "en": "Indonesia's hydro share of 7.34 percent is mid-to-low in ASEAN: far below Laos (76.47), Myanmar (46.06), Vietnam (33.02), Cambodia (29.90) and Malaysia (17.52), but above Thailand (4.05)."
     },
     {
-     "id": "Rank dalam tabel: 7 dari 10. Total EBT Indonesia 18.09 persen.",
+     "id": "Rank dalam tabel: 7 dari 10. Total energi terbarukan Indonesia 18,09 persen.",
      "en": "Rank in the table: 7 of 10. Indonesia's total renewable share is 18.09 percent."
     }
    ]
@@ -5721,6 +5694,16 @@
      "url": "https://www.ojk.go.id/"
     },
     {
+     "nama": "Matenggeng Hydropower Pumped Storage Project",
+     "id": "pw_P178779",
+     "pemberi": "World Bank (IBRD/IDA)",
+     "jenis": "proyek",
+     "status": "batal",
+     "nilai_usd": 826000000,
+     "iso2": "ID",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178779"
+    },
+    {
      "nama": "Pumped Storage Technical Assistance Project",
      "id": "pd_wb_P112158",
      "pemberi": "World Bank (IBRD/IDA)",
@@ -5751,6 +5734,26 @@
      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003826"
     },
     {
+     "nama": "Sumatera and Kalimantan Power Project",
+     "id": "pd_wb_P003910",
+     "pemberi": "World Bank (IBRD/IDA)",
+     "jenis": "pinjaman lunak",
+     "status": "beroperasi",
+     "nilai_usd": 260500000,
+     "iso2": "ID",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003910"
+    },
+    {
+     "nama": "Sustainable Hydropower",
+     "id": "pi_DE_1_201568252",
+     "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "jenis": "proyek",
+     "status": "berjalan",
+     "nilai_usd": 256147710,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201568252"
+    },
+    {
      "nama": "Power Project (10)",
      "id": "pd_wb_P003803",
      "pemberi": "World Bank (IBRD/IDA)",
@@ -5764,11 +5767,21 @@
      "nama": "Development of Pumped Storage Hydropower in Java Bali System (the Project)",
      "id": "pd_aiib_development-of-pumped-storage-hydropower-in-java-bali-system-the-proje",
      "pemberi": "Asian Infrastructure Investment Bank",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "disetujui",
      "nilai_usd": 230000000,
      "iso2": "ID",
      "url": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html"
+    },
+    {
+     "nama": "Sustainable Hydropower",
+     "id": "pi_DE_1_201468040",
+     "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "jenis": "proyek",
+     "status": "berjalan",
+     "nilai_usd": 169379980,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201468040"
     },
     {
      "nama": "Cirata Hydroelectric Phase (02) Project",
@@ -5781,84 +5794,44 @@
      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P004007"
     },
     {
+     "nama": "プサンガン水力発電所建設事業（第二期）",
+     "id": "pi_XM_DAC_701_8_202004819",
+     "pemberi": "Japan International Cooperation Agency (JICA)",
+     "jenis": "proyek",
+     "status": "selesai",
+     "nilai_usd": 101874850,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-701-8-202004819"
+    },
+    {
      "nama": "PLTS Terapung Gajah Mungkur (investasi)",
      "id": "pd_media_asirp16triliun",
      "pemberi": "-",
      "jenis": "proyek",
      "status": "konstruksi",
-     "nilai_usd": 88154270,
+     "nilai_usd": 86819686,
      "iso2": "ID",
      "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun"
     },
     {
-     "nama": "*Salido Kecil Mini Hydropower Plant",
-     "id": "pd_gs_716",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "tersertifikasi",
-     "nilai_usd": null,
+     "nama": "Renewable Energy Small Power (RESP) Project",
+     "id": "pd_wb_P042882",
+     "pemberi": "World Bank (IBRD/IDA)",
+     "jenis": "pinjaman lunak",
+     "status": "beroperasi",
+     "nilai_usd": 74400000,
      "iso2": "ID",
-     "url": "https://assurance-platform.goldstandard.org/project-documents/GS423"
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P042882"
     },
     {
-     "nama": "Mobuya Mini Hydro Power Plant 3 x 1000 kW North Sulawesi, Indonesia",
-     "id": "pd_vcs_238",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar terlambat verifikasi",
-     "nilai_usd": null,
+     "nama": "PNPM Micro-Hydro programme",
+     "id": "pi_NL_1_PPR_18737",
+     "pemberi": "Ministry of Foreign Affairs of the Netherlands",
+     "jenis": "proyek",
+     "status": "selesai",
+     "nilai_usd": 14760968,
      "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/238"
-    },
-    {
-     "nama": "50 MW Sipansihaporas Hydro Power Plant, North Sumatra",
-     "id": "pd_vcs_486",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/486"
-    },
-    {
-     "nama": "210 MW Musi Hydro Power Plant, Bengkulu",
-     "id": "pd_vcs_487",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/487"
-    },
-    {
-     "nama": "82 MW Lau Renun Hydro Power Plant, North Sumatra",
-     "id": "pd_vcs_488",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/488"
-    },
-    {
-     "nama": "Pendanaan Badan Pengelola Dana Lingkungan Hidup",
-     "id": "sk_bpdlh",
-     "pemberi": "Badan Pengelola Dana Lingkungan Hidup",
-     "jenis": "hibah",
-     "status": "berjalan",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://bpdlh.id/"
-    },
-    {
-     "nama": "Global Environment Facility",
-     "id": "sk_gef",
-     "pemberi": "Global Environment Facility",
-     "jenis": "hibah",
-     "status": "berjalan",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://www.thegef.org/"
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=NL-1-PPR-18737"
     }
    ],
    "catatan": {
@@ -5884,12 +5857,12 @@
    ],
    "contoh": [
     {
-     "id": "Untuk PLTA contoh 8.34 MW dengan 36.5 GWh per tahun, setiap perubahan tarif 1 sen USD per kWh mengubah pendapatan sekitar USD 365 ribu per tahun (EST, hitung sendiri; tanpa asumsi tarif karena tarif PJBL tidak dipublikasikan).",
+     "id": "Untuk PLTA contoh 8,34 MW dengan 36,5 GWh per tahun, setiap perubahan tarif 1 sen USD per kWh mengubah pendapatan sekitar USD 365 ribu per tahun (EST, hitung sendiri; tanpa asumsi tarif karena tarif PJBL tidak dipublikasikan).",
      "en": "For the 8.34 MW example plant with 36.5 GWh per year, each 1 US cent per kWh tariff change shifts revenue by about USD 365 thousand per year (EST, own calculation; no tariff assumed because PPA tariffs are not published)."
     },
     {
-     "id": "LCOE hidro dunia 2025 sekitar 6,17 sen USD per kWh (IRENA via OWID); biaya lokasi Indonesia berbeda dan belum bersumber.",
-     "en": "Global hydro LCOE in 2025 is about 6.17 US cents per kWh (IRENA via OWID); Indonesian site costs differ and are not yet sourced."
+     "id": "LCOE hidro dunia 2025 sekitar 6,17 sen USD per kWh (IRENA via OWID); biaya lokasi Indonesia berbeda dan belum ada sumbernya.",
+     "en": "Global hydro LCOE in 2025 is about 6.17 US cents per kWh (IRENA via OWID); Indonesian site costs differ and lack a published source."
     }
    ]
   },
@@ -5978,6 +5951,20 @@
      }
     },
     {
+     "p": "Matenggeng Hydropower Pumped Storage Project",
+     "o": {
+      "id": "World Bank (IBRD/IDA), status batal",
+      "en": "World Bank (IBRD/IDA), status batal"
+     },
+     "n": {
+      "id": "USD 826 juta (USD komitmen (totalcommamt API))",
+      "en": "USD 826 million (USD komitmen (totalcommamt API))"
+     },
+     "id": "pw_P178779",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178779",
+     "iso2": "ID"
+    },
+    {
      "p": "Pumped Storage Technical Assistance Project",
      "o": {
       "id": "World Bank (IBRD/IDA), status beroperasi",
@@ -6020,6 +6007,34 @@
      "iso2": "ID"
     },
     {
+     "p": "Sumatera and Kalimantan Power Project",
+     "o": {
+      "id": "World Bank (IBRD/IDA), status beroperasi",
+      "en": "World Bank (IBRD/IDA), status beroperasi"
+     },
+     "n": {
+      "id": "USD 261 juta (USD komitmen menurut sumber)",
+      "en": "USD 261 million (USD komitmen menurut sumber)"
+     },
+     "id": "pd_wb_P003910",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003910",
+     "iso2": "ID"
+    },
+    {
+     "p": "Sustainable Hydropower",
+     "o": {
+      "id": "Federal Ministry for Economic Cooperation and Development (BMZ), status berjalan",
+      "en": "Federal Ministry for Economic Cooperation and Development (BMZ), status berjalan"
+     },
+     "n": {
+      "id": "USD 256 juta (USD komitmen aktivitas (konversi oleh d-portal))",
+      "en": "USD 256 million (USD komitmen aktivitas (konversi oleh d-portal))"
+     },
+     "id": "pi_DE_1_201568252",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201568252",
+     "iso2": "ID"
+    },
+    {
      "p": "Power Project (10)",
      "o": {
       "id": "World Bank (IBRD/IDA), status beroperasi",
@@ -6045,34 +6060,6 @@
      },
      "id": "pd_aiib_development-of-pumped-storage-hydropower-in-java-bali-system-the-proje",
      "url": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html",
-     "iso2": "ID"
-    },
-    {
-     "p": "Cirata Hydroelectric Phase (02) Project",
-     "o": {
-      "id": "World Bank (IBRD/IDA), status beroperasi",
-      "en": "World Bank (IBRD/IDA), status beroperasi"
-     },
-     "n": {
-      "id": "USD 104 juta (USD komitmen menurut sumber)",
-      "en": "USD 104 million (USD komitmen menurut sumber)"
-     },
-     "id": "pd_wb_P004007",
-     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P004007",
-     "iso2": "ID"
-    },
-    {
-     "p": "PLTS Terapung Gajah Mungkur (investasi)",
-     "o": {
-      "id": "undefined, status konstruksi",
-      "en": "undefined, status konstruksi"
-     },
-     "n": {
-      "id": "USD 88 juta (Rp 18150 per US$ (2026-10-30))",
-      "en": "USD 88 million (Rp 18150 per US$ (2026-10-30))"
-     },
-     "id": "pd_media_asirp16triliun",
-     "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun",
      "iso2": "ID"
     }
    ]
@@ -6172,8 +6159,8 @@
     "d_rpasok"
    ],
    "catatan": {
-    "id": "Target COD memakai skenario RE Base RUPTL; jadwal proyek besar sering bergeser (lihat bab 40).",
-    "en": "COD targets use the RUPTL RE Base scenario; large project schedules often slip (see chapter 40)."
+    "id": "Target COD memakai skenario RE Base RUPTL; jadwal proyek besar sering bergeser (lihat bab “Proyek gagal, mangkrak, atau mundur”).",
+    "en": "COD targets use the RUPTL RE Base scenario; large project schedules often slip (see the chapter “Failed, stalled, or delayed projects”)."
    },
    "kolom": [
     {
@@ -6206,7 +6193,7 @@
       "id": "RUPTL 2025-2034, hidro bernama",
       "en": "RUPTL 2025-2034, named hydro"
      },
-     "v": 3972.83,
+     "v": 2658.13,
      "sat": "MW"
     },
     {
@@ -6214,7 +6201,7 @@
       "id": "RUPTL 2025-2034, penyimpanan (termasuk PLTA pompa)",
       "en": "RUPTL 2025-2034, storage (incl. pumped hydro)"
      },
-     "v": 6641.234,
+     "v": 6080.034,
      "sat": "MW"
     },
     {
@@ -6241,7 +6228,7 @@
       "id": "Hitungan METI 2030 (EST): 2024 + proyek RUPTL ber-COD sampai 2030",
       "en": "METI calculation 2030 (EST): 2024 + RUPTL projects reaching COD by 2030"
      },
-     "v": 10321,
+     "v": 9006,
      "sat": "MW"
     },
     {
@@ -6249,7 +6236,7 @@
       "id": "Hitungan METI 2045 (EST): interpolasi lurus 2034 ke 2060",
       "en": "METI calculation 2045 (EST): straight-line 2034 to 2060"
      },
-     "v": 36188,
+     "v": 35429,
      "sat": "MW"
     },
     {
@@ -6312,8 +6299,8 @@
      "en": "To watch: (1) Upper Cisokan COD and AIIB/World Bank loan disbursement; (2) RUU EBET deliberation; (3) new partners and permits for Kayan Cascade; (4) pumped storage versus BESS in RUPTL revisions; (5) commercial operation status of Jatigede."
     },
     {
-     "id": "Jadwal COD RUPTL 2025-2034: 32 proyek hidro (905 MW) pada 2025 dan 16 proyek (590 MW) pada 2026; selisih ke realisasi adalah indikator kesehatan pasar.",
-     "en": "RUPTL 2025-2034 COD schedule: 32 hydro projects (905 MW) in 2025 and 16 projects (590 MW) in 2026; the gap to delivery is a market health indicator."
+     "id": "Jadwal COD RUPTL 2025-2034: 31 proyek hidro (752 MW) pada 2025 dan 16 proyek (590 MW) pada 2026; selisih ke realisasi adalah indikator kesehatan pasar.",
+     "en": "RUPTL 2025-2034 COD schedule: 31 hydro projects (752 MW) in 2025 and 16 projects (590 MW) in 2026; the gap to delivery is a market health indicator."
     },
     {
      "id": "Revisi Perpres 112/2022 dan harga patokan PLTA.",
@@ -7634,8 +7621,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -7920,12 +7907,12 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek hidro dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Mikrohidro desa, Mini hidro, PLTA besar. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek hidro dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Mikrohidro desa, Mini hidro, PLTA besar. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a hidro project from idea to commercial operation (COD), stage by stage, for these scales: Mikrohidro desa, Mini hidro, PLTA besar. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -8583,20 +8570,20 @@
      },
      "biaya": {
       "mikro": {
-       "min": 34.8,
-       "maks": 38.6,
+       "min": 40.1,
+       "maks": 44.5,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       },
       "mini": {
-       "min": 34.8,
-       "maks": 38.6,
+       "min": 40.1,
+       "maks": 44.5,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       },
       "besar": {
-       "min": 16.2,
-       "maks": 70.5,
+       "min": 18.6,
+       "maks": 81.2,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -8871,27 +8858,27 @@
    },
    "modal": {
     "mikro": {
-     "rendah": 34.8,
-     "tengah": 38.6,
-     "tinggi": 38.6,
+     "rendah": 40.1,
+     "tengah": 44.5,
+     "tinggi": 44.5,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "pltm-asia-lain",
      "bulan_bangun": null
     },
     "mini": {
-     "rendah": 34.8,
-     "tengah": 38.6,
-     "tinggi": 38.6,
+     "rendah": 40.1,
+     "tengah": 44.5,
+     "tinggi": 44.5,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "pltm-asia-lain",
      "bulan_bangun": null
     },
     "besar": {
-     "rendah": 16.2,
-     "tengah": 36.3,
-     "tinggi": 70.5,
+     "rendah": 18.6,
+     "tengah": 41.8,
+     "tinggi": 81.2,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "plta-dunia",
@@ -8907,8 +8894,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -9440,167 +9427,167 @@
       "titik": [
        [
         "0",
-        -36300
+        -41800
        ],
        [
         "1",
-        -32795
+        -38419
        ],
        [
         "2",
-        -29313
+        -35060
        ],
        [
         "3",
-        -25851
+        -31722
        ],
        [
         "4",
-        -22411
+        -28406
        ],
        [
         "5",
-        -18992
+        -25111
        ],
        [
         "6",
-        -15595
+        -21837
        ],
        [
         "7",
-        -12218
+        -18585
        ],
        [
         "8",
-        -8863
+        -15353
        ],
        [
         "9",
-        -5528
+        -12142
        ],
        [
         "10",
-        -2214
+        -8952
        ],
        [
         "11",
-        1079
+        -5782
        ],
        [
         "12",
-        4352
+        -2633
        ],
        [
         "13",
-        7604
+        495
        ],
        [
         "14",
-        10836
+        3603
        ],
        [
         "15",
-        14048
+        6691
        ],
        [
         "16",
-        17239
+        9759
        ],
        [
         "17",
-        20411
+        12807
        ],
        [
         "18",
-        23562
+        15835
        ],
        [
         "19",
-        26694
+        18843
        ],
        [
         "20",
-        29806
+        21831
        ],
        [
         "21",
-        32898
+        24799
        ],
        [
         "22",
-        35971
+        27748
        ],
        [
         "23",
-        39024
+        30678
        ],
        [
         "24",
-        42058
+        33588
        ],
        [
         "25",
-        45073
+        36479
        ],
        [
         "26",
-        48069
+        39351
        ],
        [
         "27",
-        51045
+        42204
        ],
        [
         "28",
-        54003
+        45038
        ],
        [
         "29",
-        56941
+        47852
        ],
        [
         "30",
-        59861
+        50649
        ],
        [
         "31",
-        62762
+        53426
        ],
        [
         "32",
-        65645
+        56185
        ],
        [
         "33",
-        68509
+        58925
        ],
        [
         "34",
-        71355
+        61647
        ],
        [
         "35",
-        74182
+        64351
        ],
        [
         "36",
-        76991
+        67036
        ],
        [
         "37",
-        79782
+        69704
        ],
        [
         "38",
-        82555
+        72353
        ],
        [
         "39",
-        85310
+        74984
        ],
        [
         "40",
-        88048
+        77598
        ]
       ]
      }
@@ -9608,8 +9595,8 @@
     "ringkas": [
      {
       "id": "ipp",
-      "irr": 8.8,
-      "payback": 10.7
+      "irr": 7,
+      "payback": 12.8
      }
     ],
     "label": {
@@ -9617,12 +9604,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala besar); umur proyek 40 tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale the besar scale; project life 40 years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI (skala besar); umur proyek 40 tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale the besar scale; project life 40 years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

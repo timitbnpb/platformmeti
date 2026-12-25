@@ -1,0 +1,1031 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-bain-sea-jembatan-emisi-2030": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "2030, kebijakan saat ini",
+       "en": "2030, current policies",
+       "zh": "2030年现行政策"
+      },
+      "v": 4286,
+      "total": true
+     },
+     {
+      "label": {
+       "id": "Bioekonomi",
+       "en": "Bioeconomy",
+       "zh": "生物经济"
+      },
+      "v": -230
+     },
+     {
+      "label": {
+       "id": "Jaringan listrik",
+       "en": "Power grid",
+       "zh": "电网"
+      },
+      "v": -50
+     },
+     {
+      "label": {
+       "id": "Kendaraan listrik",
+       "en": "Electric vehicles",
+       "zh": "电动汽车"
+      },
+      "v": -40
+     },
+     {
+      "label": {
+       "id": "2030, dengan solusi",
+       "en": "2030, with solutions",
+       "zh": "2030年实施方案后"
+      },
+      "v": 3966,
+      "total": true
+     }
+    ],
+    "ringkas": {
+     "nilai": 320
+    }
+   }
+  },
+  "lp-bain-sea-emisi-sektor-2023": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "lahan",
+      "nama": {
+       "id": "Alih guna lahan dan hutan",
+       "en": "Land use and forestry",
+       "zh": "土地利用和林业"
+      },
+      "w": 2
+     },
+     {
+      "k": "tani",
+      "nama": {
+       "id": "Pertanian",
+       "en": "Agriculture",
+       "zh": "农业"
+      },
+      "w": 1
+     },
+     {
+      "k": "listrik",
+      "nama": {
+       "id": "Listrik",
+       "en": "Power",
+       "zh": "电力"
+      },
+      "w": 3
+     },
+     {
+      "k": "angkut",
+      "nama": {
+       "id": "Transportasi",
+       "en": "Transport",
+       "zh": "交通"
+      },
+      "w": 4
+     },
+     {
+      "k": "industri",
+      "nama": {
+       "id": "Industri dan manufaktur",
+       "en": "Industry and manufacturing",
+       "zh": "工业与制造业"
+      },
+      "w": 0
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Bangunan dan lainnya",
+       "en": "Buildings and others",
+       "zh": "建筑及其他"
+      },
+      "w": 6
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "lahan": 530,
+      "tani": 166,
+      "listrik": 298,
+      "angkut": 149,
+      "industri": 182,
+      "lain": 314
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "lahan": null,
+      "tani": 73,
+      "listrik": 151,
+      "angkut": 34,
+      "industri": 181,
+      "lain": 63
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "lahan": 14,
+      "tani": 74,
+      "listrik": 102,
+      "angkut": 69,
+      "industri": 152,
+      "lain": 51
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "lahan": 72,
+      "tani": 12,
+      "listrik": 143,
+      "angkut": 56,
+      "industri": 60,
+      "lain": 52
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "lahan": 3,
+      "tani": 66,
+      "listrik": 81,
+      "angkut": 36,
+      "industri": 36,
+      "lain": 36
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "lahan": null,
+      "tani": null,
+      "listrik": 27,
+      "angkut": 6,
+      "industri": 31,
+      "lain": 6
+     }
+    ],
+    "ringkas": {
+     "nilai": 32
+    }
+   }
+  },
+  "lp-bain-sea-susut-listrik": {
+   "hasil": {
+    "kepA": {
+     "id": "2024",
+     "en": "2024",
+     "zh": "2024年"
+    },
+    "kepB": {
+     "id": "2030 (proyeksi)",
+     "en": "2030 (projected)",
+     "zh": "2030年（预测）"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 31,
+      "b": 41
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 16,
+      "b": 22
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 15,
+      "b": 18
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 11,
+      "b": 15
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "a": 10,
+      "b": 13
+     }
+    ],
+    "ringkas": {
+     "nilai": 41
+    }
+   }
+  },
+  "lp-bain-sea-investasi-banding-fdi": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "p",
+      "judul": {
+       "id": "Kebutuhan 2030 terhadap investasi asing 2023 (%)",
+       "en": "2030 need as share of 2023 FDI (%)",
+       "zh": "2030年需求占2023年外资比例（%）"
+      }
+     },
+     {
+      "k": "min",
+      "judul": {
+       "id": "Kebutuhan 2030 terendah (miliar USD)",
+       "en": "2030 need, low (USD bn)",
+       "zh": "2030年需求下限（十亿美元）"
+      }
+     },
+     {
+      "k": "maks",
+      "judul": {
+       "id": "Kebutuhan 2030 tertinggi (miliar USD)",
+       "en": "2030 need, high (USD bn)",
+       "zh": "2030年需求上限（十亿美元）"
+      }
+     },
+     {
+      "k": "fdi",
+      "judul": {
+       "id": "Investasi asing 2023 (miliar USD)",
+       "en": "2023 FDI (USD bn)",
+       "zh": "2023年外资（十亿美元）"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "p": 140,
+      "min": 10,
+      "maks": 12,
+      "fdi": 7
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "p": 80,
+      "min": 18,
+      "maks": 20,
+      "fdi": 22
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "p": 55,
+      "min": 5,
+      "maks": 6,
+      "fdi": 9
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "p": 50,
+      "min": 3,
+      "maks": 4,
+      "fdi": 8
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "p": 36,
+      "min": 7,
+      "maks": 8,
+      "fdi": 19
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "p": 4,
+      "min": 5,
+      "maks": 6,
+      "fdi": 175
+     }
+    ],
+    "ringkas": {
+     "nilai": 80,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-bain-sea-investasi-energi-bersih": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2016-2020",
+      "v": 50
+     },
+     {
+      "label": "2021-2023",
+      "v": 40
+     },
+     {
+      "label": {
+       "id": "2024 (perkiraan)",
+       "en": "2024 (estimate)",
+       "zh": "2024年（估计）"
+      },
+      "v": 55
+     },
+     {
+      "label": {
+       "id": "2026-2030 (kebutuhan)",
+       "en": "2026-2030 (needed)",
+       "zh": "2026至2030年（需求）"
+      },
+      "v": 100
+     }
+    ],
+    "ringkas": {
+     "nilai": 100
+    }
+   }
+  },
+  "lp-bain-sea-investasi-hijau-negara": {
+   "hasil": {
+    "kepA": {
+     "id": "2023",
+     "en": "2023",
+     "zh": "2023年"
+    },
+    "kepB": {
+     "id": "2024",
+     "en": "2024",
+     "zh": "2024年"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "a": 913,
+      "b": 2681
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "a": 1029,
+      "b": 2302
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 1464,
+      "b": 1282
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 1593,
+      "b": 1241
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 394,
+      "b": 355
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 199,
+      "b": 161
+     }
+    ],
+    "ringkas": {
+     "nilai": 1241,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-bain-sea-pembiayaan-campuran": {
+   "hasil": {
+    "kepA": {
+     "id": "2021",
+     "en": "2021",
+     "zh": "2021年"
+    },
+    "kepB": {
+     "id": "2023",
+     "en": "2023",
+     "zh": "2023年"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 7.5,
+      "b": 8
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 3.4,
+      "b": 4
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 2.4,
+      "b": 2.4
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 1.5,
+      "b": 1.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 8,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-bain-sea-biaya-kerja-sama": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tiap negara sendiri",
+       "en": "Each country alone",
+       "zh": "各国单独行动"
+      },
+      "v": 7.2
+     },
+     {
+      "label": {
+       "id": "Kerja sama kawasan",
+       "en": "Regional cooperation",
+       "zh": "区域合作"
+      },
+      "v": 6.4
+     }
+    ],
+    "ringkas": {
+     "nilai": 6.4
+    }
+   }
+  },
+  "lp-bain-sea-potensi-kredit-alam": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 23
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 22
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 18
+     },
+     {
+      "label": {
+       "id": "Mongolia",
+       "en": "Mongolia",
+       "zh": "蒙古"
+      },
+      "v": 6
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Lainnya",
+       "en": "Others",
+       "zh": "其他"
+      },
+      "v": 12
+     }
+    ],
+    "ringkas": {
+     "nilai": 22,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-bain-sea-mobil-listrik-2030": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Eropa",
+       "en": "Europe",
+       "zh": "欧洲"
+      },
+      "a": 55,
+      "b": 60
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "a": 45,
+      "b": 50
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "a": 30,
+      "b": 35
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "a": 30,
+      "b": 35
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 25,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 20,
+      "b": 25
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 15,
+      "b": 20
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 8,
+      "b": 10
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "a": 8,
+      "b": 10
+     }
+    ],
+    "ringkas": {
+     "nilai": 15,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-bain-sea-motor-listrik-2024": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "a": 25,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 8,
+      "b": 13
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "a": 6,
+      "b": 6
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 2,
+      "b": 2
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 2,
+      "b": 2
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 2,
+      "b": 2
+     }
+    ],
+    "ringkas": {
+     "nilai": 2,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-bain-sea-margin-rantai-ev": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Bahan baku baterai",
+       "en": "Battery raw materials",
+       "zh": "电池原材料"
+      },
+      "a": 15,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "Bahan aktif dan sel baterai",
+       "en": "Active materials and cells",
+       "zh": "活性材料与电芯"
+      },
+      "a": 8,
+      "b": 11
+     },
+     {
+      "label": {
+       "id": "Pengisian daya",
+       "en": "Charging",
+       "zh": "充电服务"
+      },
+      "a": 7,
+      "b": 9
+     },
+     {
+      "label": {
+       "id": "Perakitan mobil listrik",
+       "en": "Electric car assembly",
+       "zh": "电动整车组装"
+      },
+      "a": 6,
+      "b": 8
+     }
+    ],
+    "ringkas": {
+     "nilai": 30
+    }
+   }
+  },
+  "lp-bain-sea-daya-pusat-data": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2022",
+      "v": 1.6
+     },
+     {
+      "label": "2023",
+      "v": 1.7
+     },
+     {
+      "label": "2024",
+      "v": 2.1
+     },
+     {
+      "label": {
+       "id": "2025 (proyeksi)",
+       "en": "2025 (projected)",
+       "zh": "2025年（预测）"
+      },
+      "v": 2.6
+     },
+     {
+      "label": {
+       "id": "2026 (proyeksi)",
+       "en": "2026 (projected)",
+       "zh": "2026年（预测）"
+      },
+      "v": 3.1
+     },
+     {
+      "label": {
+       "id": "2027 (proyeksi)",
+       "en": "2027 (projected)",
+       "zh": "2027年（预测）"
+      },
+      "v": 3.6
+     },
+     {
+      "label": {
+       "id": "2028 (proyeksi)",
+       "en": "2028 (projected)",
+       "zh": "2028年（预测）"
+      },
+      "v": 4.4
+     },
+     {
+      "label": {
+       "id": "2029 (proyeksi)",
+       "en": "2029 (projected)",
+       "zh": "2029年（预测）"
+      },
+      "v": 5.3
+     },
+     {
+      "label": {
+       "id": "2030 (proyeksi)",
+       "en": "2030 (projected)",
+       "zh": "2030年（预测）"
+      },
+      "v": 6.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 6.5
+    }
+   }
+  },
+  "lp-bain-sea-pangsa-pusat-data": {
+   "hasil": {
+    "kepA": {
+     "id": "2022",
+     "en": "2022",
+     "zh": "2022年"
+    },
+    "kepB": {
+     "id": "2027 (proyeksi)",
+     "en": "2027 (projected)",
+     "zh": "2027年（预测）"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "a": 72,
+      "b": 47
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "a": 7,
+      "b": 21
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 11,
+      "b": 19
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 4,
+      "b": 5
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 3,
+      "b": 4
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 2,
+      "b": 3
+     }
+    ],
+    "ringkas": {
+     "nilai": 19,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  }
+ }
+}

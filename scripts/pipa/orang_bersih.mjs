@@ -47,8 +47,82 @@ const TERJEMAH = [ // pola Inggris -> Indonesia baku (urut: spesifik dulu)
   [/^Chairman$/i, 'Ketua'],
   [/^Director of (.+)$/i, (m) => 'Direktur ' + m[1]],
 ];
+const PERSIS = { // jabatan korporat Inggris, dicocokkan utuh
+  "Vice Chair on Sustainability": "Wakil Ketua Bidang Keberlanjutan",
+  "Vice Chair on Supply Chain": "Wakil Ketua Bidang Rantai Pasok",
+  "Vice Chief SDU 1": "Wakil Kepala Unit Pelaksana Strategis 1",
+  "Vice Chief SDU 2": "Wakil Kepala Unit Pelaksana Strategis 2",
+  "Vice Chief SDU 3": "Wakil Kepala Unit Pelaksana Strategis 3",
+  "Consultant Program": "Konsultan Program",
+  "Consultant Finance Admin 1": "Konsultan Administrasi Keuangan 1",
+  "Consultant General Admin 2": "Konsultan Administrasi Umum 2",
+  "Bank MandiriDirektur Utama Bank Mandiri": "Direktur Utama",
+  "Chief Strategic Delivery Unit": "Kepala Unit Pelaksana Strategis",
+  "Senior Advisor Sekretaris Jenderal": "Penasihat Senior Sekretaris Jenderal",
+  "Senior Advisor Sekretaris Jenderal, kepengurusan 2025": "Penasihat Senior Sekretaris Jenderal, kepengurusan 2025",
+  "Commissioner": "Komisaris",
+  "Independent Commissioner": "Komisaris Independen",
+  "Chief Operating Officer": "Direktur Operasi",
+  "Chief Operation Officer": "Direktur Operasi",
+  "Chief Financial Officer": "Direktur Keuangan",
+  "Chief Technology Officer": "Direktur Teknologi",
+  "Chief Technical Officer": "Direktur Teknik",
+  "Chief Information Officer": "Direktur Informasi",
+  "Chairman and Chief Executive Officer": "Ketua dan CEO",
+  "Chairman of the Board and Senior Strategic Advisor": "Ketua Dewan dan Penasihat Strategi Senior",
+  "President and CEO": "Direktur Utama dan CEO",
+  "Chief People and Culture Officer": "Direktur Sumber Daya Manusia dan Budaya",
+  "Chief Sustainability Officer": "Direktur Keberlanjutan",
+  "Chief Health, Safety, Security & Environment Officer": "Direktur Kesehatan, Keselamatan, Keamanan, dan Lingkungan",
+  "Chief Risk Officer": "Direktur Risiko",
+  "Chief Investment Officer": "Direktur Investasi",
+  "Chief Audit Officer": "Direktur Audit",
+  "Chief Legal & Governance Officer": "Direktur Hukum dan Tata Kelola",
+  "Director & Chief Operating Officer": "Direktur Operasi",
+  "Director & Chief Growth Officer": "Direktur Pertumbuhan",
+  "Director & Chief Executive Officer": "Direktur dan CEO",
+  "Director & Chief Financial Officer": "Direktur Keuangan",
+  "Executive Director and Chief Operating Officer": "Direktur Eksekutif Operasi",
+  "Executive Director, Group Legal Counsel and Company Secretary": "Direktur Eksekutif Hukum Grup dan Sekretaris Perusahaan",
+  "Head of Engineering & Product": "Kepala Rekayasa dan Produk",
+  "Head of Government Relations": "Kepala Hubungan Pemerintah",
+  "Head of Policy Evaluation": "Kepala Evaluasi Kebijakan",
+  "Head of Project Management": "Kepala Manajemen Proyek",
+  "Head of Legal and Institution Relation": "Kepala Hukum dan Hubungan Kelembagaan",
+  "Head of Promotion and Communications": "Kepala Promosi dan Komunikasi",
+  "Head of Procurement": "Kepala Pengadaan",
+  "Head of Financial Innovation Structuring & Advisory": "Kepala Penstrukturan dan Konsultasi Inovasi Keuangan",
+  "Head of Sustainability": "Kepala Keberlanjutan",
+  "Head of Supply Chain": "Kepala Rantai Pasok",
+  "Head of Research and Technology": "Kepala Riset dan Teknologi",
+  "Vice Chair on Promotion and Communication": "Wakil Ketua Bidang Promosi dan Komunikasi",
+  "Vice Chair on Legal and Institution Relation": "Wakil Ketua Bidang Hukum dan Hubungan Kelembagaan",
+  "Vice Chair on Research and Technology": "Wakil Ketua Bidang Riset dan Teknologi",
+  "Senior Program Officer": "Pejabat Program Senior",
+  "Direktur Finance, Risk Management, and IT": "Direktur Keuangan, Manajemen Risiko, dan Teknologi Informasi",
+  "Direktur Finance and Risk Management": "Direktur Keuangan dan Manajemen Risiko",
+  "Direktur Institutional Affairs and Resources": "Direktur Kelembagaan dan Sumber Daya",
+  "Direktur Human Capital Management and Administration": "Direktur Sumber Daya Manusia dan Administrasi",
+  "Minister of Investment and Downstreaming / Head of BKPM; Chairman of Danantara Indonesia": "Menteri Investasi dan Hilirisasi, Kepala BKPM, dan Ketua Danantara Indonesia",
+  "Managing Director, Risk & Sustainability": "Direktur Pelaksana, Risiko dan Keberlanjutan",
+  "Managing Director, Global Relations & Communications": "Direktur Pelaksana, Hubungan Global dan Komunikasi",
+  "Managing Director, Digital Solutions": "Direktur Pelaksana, Solusi Digital",
+  "Managing Director, Human Resources & General Affairs": "Direktur Pelaksana, Sumber Daya Manusia dan Urusan Umum",
+  "Managing Director, Internal Audit": "Direktur Pelaksana, Audit Internal",
+  "Managing Director, Industrialization": "Direktur Pelaksana, Industrialisasi",
+  "Managing Director, Strategic Technology Initiatives": "Direktur Pelaksana, Inisiatif Teknologi Strategis",
+  "Managing Director, Chief Economist": "Direktur Pelaksana, Kepala Ekonom",
+  "Managing Director, Finance": "Direktur Pelaksana, Keuangan",
+  "Managing Director, Stakeholders Management": "Direktur Pelaksana, Pengelolaan Pemangku Kepentingan",
+  "Managing Director, Regulatory Legal": "Direktur Pelaksana, Hukum dan Regulasi",
+  "Managing Director, Office of The Board": "Direktur Pelaksana, Kantor Dewan",
+  "Managing Director, Legal & Compliance": "Direktur Pelaksana, Hukum dan Kepatuhan",
+  "Managing Director, Technology Advancement": "Direktur Pelaksana, Pengembangan Teknologi",
+};
 export function labelJabatan(s) {
   let t = rapi(s); if (!t) return t;
+  if (/^Mantan /.test(t)) return 'Mantan ' + labelJabatan(t.slice(7));
+  if (Object.hasOwn(PERSIS, t)) return PERSIS[t];
   const db = t.match(/^Daftar .*?((?:Duta Besar|Wakil Menteri|Menteri)\b(?:(?!Daftar ).)*)$/i); if (db) t = rapi(db[1].replace(/\bUntuk\b/g, 'untuk'));
   t = t.replace(/([a-z])(?=(?:Duta Besar|Wakil Menteri|Menteri) .*$)/, '$1\u0001').split('\u0001')[0];
   t = t.replace(/\s+ke-\d+$/i, '').replace(/Kamar Dagang dan Industri/g, 'Kadin').replace(/Badan Usaha Milik Negara/g, 'BUMN').replace(/^Chief Executive Officer$/i, 'CEO');
@@ -152,8 +226,11 @@ export function ringkas(o) {
     const ang = thn(utama.mulai);
     s.push(utama.kini ? `${nama} menjabat sebagai ${dengan(utama)}${ang ? ' sejak ' + ang : ''}.` : `${nama} pernah menjabat sebagai ${dengan(utama)}${rentang(utama)}.`);
   }
-  const lain = jb.filter((j) => j !== utama).slice(0, 2);
-  if (lain.length) s.push(`${utama?.kini ? 'Sebelumnya ia pernah menjabat' : 'Jabatan lainnya meliputi'} ${lain.map((j) => dengan(j) + rentang(j)).join(' dan ')}.`);
+  const lain = jb.filter((j) => j !== utama).slice(0, 2), daftar = (a) => a.map((j) => dengan(j) + rentang(j)).join(' dan ');
+  const juga = utama?.kini ? lain.filter((j) => j.kini) : [], dulu = utama?.kini ? lain.filter((j) => !j.kini) : [];
+  if (juga.length) s.push(`Ia juga menjabat ${daftar(juga)}.`);
+  if (dulu.length) s.push(`Sebelumnya ia pernah menjabat ${daftar(dulu)}.`);
+  if (!utama?.kini && lain.length) s.push(`Jabatan lainnya meliputi ${daftar(lain)}.`);
   const pd = (o.pendidikan || []).slice(0, 2);
   if (pd.length) s.push(`Pendidikan: ${pd.map((p) => [p.jenjang && JENJANG[p.jenjang], p.bidang, p.institusi].filter(Boolean).join(' ') + (p.lulus ? ` (${thn(p.lulus)})` : '')).join('; ')}.`);
   return s.slice(0, 3).join(' ');
@@ -183,11 +260,98 @@ export function bersihkan(d) {
     stat.jabatan_sebelum += (o.jabatan || []).length; stat.pendidikan_sebelum += (o.pendidikan || []).length; stat.tautan_sebelum += (o.tautan || []).length;
     const x = bersihkanOrang(o, d.dibangun_pada, labelOrg);
     // ringkasan: yang ditulis tangan/panjang dipertahankan; selainnya dibangun dari fakta
-    if (!o.ringkasan || o.ringkasan.length < 160 || o.ringkasan_otomatis) { const r = ringkas(x); if (r) { x.ringkasan = r; x.ringkasan_otomatis = true; } }
+    if (!o.sumber_isian?.ringkasan && (!o.ringkasan || o.ringkasan.length < 160 || o.ringkasan_otomatis)) { const r = ringkas(x); if (r) { x.ringkasan = r; x.ringkasan_otomatis = true; } }
     stat.jabatan_sesudah += x.jabatan.length; stat.pendidikan_sesudah += (x.pendidikan || []).length; stat.tautan_sesudah += (x.tautan || []).length;
     return x;
   });
   return stat;
+}
+
+// ---------- kepengurusan METI ----------
+const ORG_METI = 'l_41bf1f0b41', NAMA_METI = 'Masyarakat Energi Terbarukan Indonesia (METI)', SUMBER_SK = 'https://direktori.metiires.or.id/tentang';
+const kunciNama = (n) => lat(n).replace(/,.*/, '').replace(/^((prof|dr|drs|dra|ir|h|hj)\.?\s+)+/, '').replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+const metiKah = (j) => j.organisasi_id === ORG_METI || /^(masyarakat energi terbarukan indonesia|meti\b)/i.test(j.organisasi || '');
+/** SK pengurus terbaru (pengurus-meti.json) menang: nama di SK memakai jabatan SK; jabatan lama ditutup dan diberi tahun kepengurusannya. Idempoten. */
+export function selaraskanMeti(d, org, sk) {
+  const [mulai, selesai] = sk.periode.split('-');
+  const daftar = [...Object.values(sk.unit).flat().filter((x) => x.nama).map((x) => ({ nama: x.nama, jabatan: x.jabatan, orang_id: x.orang_id })),
+    ...sk.bidang.flatMap((b) => b.anggota.map((x) => ({ nama: x.nama, jabatan: `${x.jabatan} (${b.nama})` })))];
+  const idAda = new Set(d.baris.map((o) => o.id)), perNama = new Map(d.baris.map((o) => [kunciNama(o.nama), o.id]));
+  for (const x of daftar) { x.orang_id = idAda.has(x.orang_id) ? x.orang_id : perNama.get(kunciNama(x.nama)); }
+  const perId = new Map(); for (const x of daftar) if (x.orang_id) perId.set(x.orang_id, [...(perId.get(x.orang_id) || []), x]);
+  for (const o of d.baris) {
+    const baru = perId.get(o.id) || [], lama = (o.jabatan || []).filter((j) => metiKah(j) && j.mulai !== mulai);
+    if (!baru.length && !lama.length) continue;
+    for (const j of lama) { j.kini = false; j.selesai = mulai; }
+    o.jabatan = [...baru.map((x) => ({ organisasi_id: ORG_METI, organisasi: NAMA_METI, jabatan: x.jabatan, mulai, kini: true, sumber_url: SUMBER_SK })), ...(o.jabatan || []).filter((j) => !(metiKah(j) && j.mulai === mulai))];
+    if (o.organisasi_id === ORG_METI) o.jabatan_terkini = baru[0]?.jabatan ?? `${(o.jabatan_terkini || 'Pengurus').replace(/, kepengurusan \d{4}$/, '')}, kepengurusan ${lama[0].mulai || '2025'}`;
+    if (/periode 2025-2028|pernah menjabat/.test(o.ringkasan || '') && o.ringkasan.length < 400) delete o.ringkasan; // dibangun ulang dari jabatan
+  }
+  if (org) org.pengurus = daftar.map((x) => ({ ...(x.orang_id && { orang_id: x.orang_id }), nama: x.nama, jabatan: x.jabatan, mulai, selesai, sumber_url: SUMBER_SK }));
+  return daftar.length;
+}
+// Pergantian yang sudah diperiksa ke sumber terbuka. selesai = jabatan berjalan ditutup dan orangnya berstatus mantan.
+const WIKA_2026 = { selesai: '2026-05-11', sumber: 'https://www.kompas.com/properti/read/2026/05/12/081843421/wika-restrukturisasi-ini-susunan-komisaris-dan-direksi-yang-baru' };
+export const KOREKSI = {
+  o_00c8421ae3: WIKA_2026, o_10f33ce858: WIKA_2026, o_623c8b65f3: WIKA_2026, // tidak ada di susunan komisaris RUPST 11 Mei 2026
+  o_72c694e012: { mulai: WIKA_2026.selesai, sumber: WIKA_2026.sumber },
+  o_3bafdaed86: { selesai: '2025-06', sumber: 'https://market.bisnis.com/read/20250612/192/1884355/rups-inalum-tunjuk-melati-sarnita-jadi-dirut-baru-ini-profilnya' },
+  o_ea913a8630: { selesai: '2025-08-04', sumber: 'https://id.wikipedia.org/wiki/Darmawan_Junaidi' },
+  o_2618a6903f: { selesai: '2026-10-27', sumber: 'https://akurat.co/nasional/901964/kabar-duka-anggota-dpr-dari-golkar-gandung-pardiman-tutup-usia' }, // wafat
+  o_01edfd91a7: { kini: 'Direktur Teknologi, Engineering, dan Keberlanjutan' },
+  // struktur Kadin: di laman resminya nama mendahului jabatan; panen awal memasangkan nama dengan jabatan di atasnya (dicek 25 Desember 2026)
+  o_02b0410b12: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Investasi, Hilirisasi, Energi, dan Lingkungan Hidup', organisasi_id: 'l_2f86ba4616' },
+  o_1cabf6c3b2: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Hukum dan HAM, Sarana dan Prasarana', organisasi_id: 'l_2f86ba4616' },
+  o_267ac590b3: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Pembangunan Manusia, Kebudayaan, dan Pembangunan Berkelanjutan', organisasi_id: 'l_2f86ba4616' },
+  o_33d3d555f9: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Pengembangan Ekspor', organisasi_id: 'l_2f86ba4616' },
+  o_695debe5f6: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Organisasi, Komunikasi, dan Pemberdayaan Daerah', organisasi_id: 'l_2f86ba4616' },
+  o_71be393193: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan', organisasi_id: 'l_2f86ba4616' },
+  o_7bcf5383e7: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Pangan', organisasi_id: 'l_2f86ba4616' },
+  o_b479e14c9c: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Koperasi dan UMKM', organisasi_id: 'l_2f86ba4616' },
+  o_c423673886: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Luar Negeri', organisasi_id: 'l_2f86ba4616' },
+  o_e05f2b2afb: { jabatan: 'Wakil Ketua Umum Bidang Pengembangan Asosiasi, Himpunan, dan Anggota Luar Biasa', organisasi_id: 'l_2f86ba4616' },
+};
+function koreksi(o, k) {
+  if (!k) return;
+  if (k.selesai) o.status = 'mantan';
+  if (k.kini || k.jabatan) o.jabatan_terkini = k.kini || k.jabatan;
+  for (const j of o.jabatan || []) {
+    if (metiKah(j)) continue;
+    if (k.jabatan && j.organisasi_id === k.organisasi_id) j.jabatan = k.jabatan;
+    if (k.kini && j.jabatan !== k.kini) j.kini = false;
+    if (k.selesai) Object.assign(j, { kini: false, selesai: k.selesai, sumber_url: k.sumber });
+    if (k.mulai) Object.assign(j, { mulai: k.mulai, sumber_url: k.sumber });
+  }
+}
+/** Satu orang tercatat dua kali: id lama -> id yang dipakai. Isian kosong diambil dari baris lama, jabatan disatukan bersihkan(). */
+export const GABUNG_ORANG = { o_abdf056c28: 'o_a203f6bf28' }; // Rosan Perkasa Roeslani = Rosan Roeslani
+export function gabungOrang(d, peta = GABUNG_ORANG) {
+  const per = new Map(d.baris.map((o) => [o.id, o]));
+  for (const [dari, ke] of Object.entries(peta)) {
+    const a = per.get(dari), b = per.get(ke);
+    if (!a || !b) continue;
+    for (const [k, v] of Object.entries(a)) if (b[k] === undefined || b[k] === null || b[k] === '') b[k] = v;
+    b.jabatan = [...(b.jabatan || []), ...(a.jabatan || [])];
+    if (a.nama.length > b.nama.length) b.nama = a.nama; // nama lengkap
+  }
+  d.baris = d.baris.filter((o) => !(peta[o.id] && per.has(peta[o.id])));
+  return d;
+}
+/** Undangan yang belum dijawab bukan jabatan; pejabat yang sudah selesai tidak tampil seolah masih menjabat. */
+export function selaraskanStatus(d) {
+  for (const o of d.baris) {
+    koreksi(o, KOREKSI[o.id]);
+    if (o.jabatan_terkini) o.jabatan_terkini = o.jabatan_terkini.replace(/\s*\((?:diundang|TBC)[^)]*\)/gi, '');
+    if (o.status !== 'mantan') continue;
+    for (const j of o.jabatan || []) if (!metiKah(j)) j.kini = false;
+    if (o.jabatan_terkini && !/^mantan\b/i.test(o.jabatan_terkini)) o.jabatan_terkini = `Mantan ${o.jabatan_terkini}`;
+  }
+}
+
+/** Daftar pengurus di profil lembaga hanya memuat yang masih menjabat, dengan jabatan berbahasa Indonesia. */
+export function selaraskanPengurus(orgs) {
+  for (const o of orgs) if (o.pengurus) o.pengurus = o.pengurus.filter((p) => !KOREKSI[p.orang_id]?.selesai)
+    .map((p) => ({ ...p, jabatan: KOREKSI[p.orang_id]?.kini ?? labelJabatan(p.jabatan) }));
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -210,9 +374,24 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const tl = gabungTautan([{ jenis: 'wikipedia', url: 'https://id.wikipedia.org/wiki/A', sumber_url: 'x' }, { jenis: 'wikipedia', url: 'https://en.wikipedia.org/wiki/A', sumber_url: 'x' }, { jenis: 'profil-resmi', url: 'https://www.esdm.go.id/a/', sumber_url: 'y' }, { jenis: 'profil-resmi', url: 'https://esdm.go.id/a', sumber_url: 'z' }], 't');
     assert.equal(tl.length, 3); assert.ok(tl.some((t) => t.label === 'Wikipedia (id)'));
     assert.equal(nul('?'), null); assert.equal(rapi('a ,  , b'), 'a, b');
+    const M = { periode: '2026-2028', unit: { a: [{ nama: 'Budi Raharjo', jabatan: 'Ketua Umum' }, { nama: null, jabatan: 'x' }] }, bidang: [{ nama: 'Riset', anggota: [{ nama: "Sari, S.T.", jabatan: "Ketua Bidang Kerja 1" }] }] };
+    const lama = (n, i) => ({ id: i, nama: n, organisasi_id: ORG_METI, jabatan_terkini: 'Anggota Bidang 6', jabatan: [{ organisasi_id: ORG_METI, organisasi: NAMA_METI, jabatan: 'Anggota Bidang 6', mulai: '2025', selesai: '2028', kini: true }] });
+    const D = { baris: [lama('Budi Raharjo', 'a'), lama('Wati', 'b'), { id: 'c', nama: 'Eko', status: 'mantan', jabatan_terkini: 'Direktur (diundang, TBC)', jabatan: [{ organisasi: 'X', jabatan: 'Direktur', kini: true }] }] }, G = {};
+    for (let i = 0; i < 2; i++) { selaraskanMeti(D, G, M); selaraskanStatus(D); }
+    assert.deepEqual(D.baris[0].jabatan.map((x) => [x.jabatan, x.kini, x.selesai]), [['Ketua Umum', true, undefined], ['Anggota Bidang 6', false, '2026']]);
+    assert.equal(D.baris[1].jabatan_terkini, 'Anggota Bidang 6, kepengurusan 2025'); assert.equal(D.baris[2].jabatan_terkini, 'Mantan Direktur'); assert.equal(D.baris[2].jabatan[0].kini, false); assert.equal(G.pengurus.length, 2);
+    assert.equal(labelJabatan('Independent Commissioner'), 'Komisaris Independen'); assert.equal(labelJabatan('Managing Director, Finance'), 'Direktur Pelaksana, Keuangan');
+    const g = gabungOrang({ baris: [{ id: 'x', nama: 'Ani', foto: null }, { id: 'y', nama: 'Ani Wijaya', foto: '/f.webp', jabatan: [{ jabatan: 'A' }] }] }, { y: 'x' });
+    assert.equal(g.baris.length, 1); assert.equal(g.baris[0].id, 'x'); assert.equal(g.baris[0].nama, 'Ani Wijaya'); assert.equal(g.baris[0].foto, '/f.webp');
     console.log('orang_bersih selftest ok'); process.exit(0);
   }
   if (process.argv[2] !== 'terapkan') { console.error('pakai: terapkan | --selftest'); process.exit(1); }
-  const d = JSON.parse(fs.readFileSync(BERKAS, 'utf8')); const s = bersihkan(d);
-  fs.writeFileSync(BERKAS, JSON.stringify(d), 'utf8'); console.log('orang.json:', d.baris.length, 'orang', JSON.stringify(s));
+  const baca = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', f), 'utf8'));
+  const d = baca('orang.json'), O = baca('organisasi.json');
+  gabungOrang(d);
+  for (const f of ['wilayah.json']) { const p = path.join(ROOT, 'public/data', f); let s = fs.readFileSync(p, 'utf8'); for (const [a, b] of Object.entries(GABUNG_ORANG)) s = s.replaceAll(a, b); fs.writeFileSync(p, s); }
+  for (const o of O.baris) for (const x of o.pengurus || []) if (GABUNG_ORANG[x.orang_id]) x.orang_id = GABUNG_ORANG[x.orang_id];
+  selaraskanMeti(d, O.baris.find((x) => x.id === ORG_METI), baca('pengurus-meti.json')); selaraskanStatus(d); selaraskanPengurus(O.baris);
+  const s = bersihkan(d);
+  fs.writeFileSync(BERKAS, JSON.stringify(d), 'utf8'); fs.writeFileSync(path.join(ROOT, 'public/data/organisasi.json'), JSON.stringify(O), 'utf8'); console.log('orang.json:', d.baris.length, 'orang', JSON.stringify(s));
 }

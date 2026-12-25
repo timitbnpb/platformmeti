@@ -51,6 +51,7 @@ test('angka rujukan rekonsiliasi dipakai bila besaran ada; sumber yang sama deng
 test('angka tanpa sumber, tanggal, atau tingkat bukti ditolak dan dihitung (D5)', () => {
   const m = masukan();
   m.tren = { ...m.tren, baris: m.tren.baris.map((r) => (r.teknologi === 'total_ebt' ? { ...r, tingkat_bukti: null } : r)) };
+  m.rekon = { ...m.rekon, besaran: m.rekon.besaran.filter((b) => !b.id.startsWith('kapasitas-ebt-')) }; // tanpa rujukan ESDM: baris tren yang dipakai, lalu ditolak
   const d = bangun(m);
   assert.ok(d.meta.angka_ditolak >= 1);
   assert.ok(!d.lembar.find((l) => l.jenis === 'nasional').angka.some((a) => a.id === 'kapasitas_ebt'));

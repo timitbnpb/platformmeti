@@ -31,7 +31,7 @@ const UMUM = [
   ["RUEN", "Rencana Umum Energi Nasional", "Penjabaran KEN dalam Perpres 22/2017: target kapasitas dan bauran energi per jenis sampai 2050.", "The elaboration of KEN in Presidential Regulation 22/2017: capacity and mix targets by type up to 2050.", "rencana", ["KEN", "RUED"]],
   ["NZE", "Net Zero Emission", "Keadaan ketika emisi gas rumah kaca yang dilepas seimbang dengan yang diserap; target Indonesia 2060 atau lebih cepat.", "A state where greenhouse gas emissions released equal those removed; Indonesia targets 2060 or sooner.", "rencana", ["NDC", "SPE-GRK"]],
   ["NDC", "Nationally Determined Contribution", "Janji penurunan emisi tiap negara di bawah Persetujuan Paris.", "Each country's emission reduction pledge under the Paris Agreement.", "rencana", ["NZE", "JETP"]],
-  ["JETP", "Just Energy Transition Partnership", "Kemitraan pendanaan transisi energi berkeadilan antara Indonesia dan mitra internasional (USD 20 miliar).", "A just energy transition financing partnership between Indonesia and international partners (USD 20 billion).", "uang", ["CIPP", "NZE"]],
+  ["JETP", "Just Energy Transition Partnership", "Kemitraan pendanaan transisi energi berkeadilan antara Indonesia dan mitra internasional, senilai USD 21,8 miliar per Februari 2026.", "A just energy transition financing partnership between Indonesia and international partners, worth USD 21.8 billion as of February 2026.", "uang", ["CIPP", "NZE"]],
   ["CIPP", "Comprehensive Investment and Policy Plan", "Dokumen rencana investasi dan kebijakan JETP yang merinci proyek dan kebutuhan pendanaan.", "The JETP investment and policy plan detailing projects and funding needs.", "rencana", ["JETP"]],
   ["TKDN", "Tingkat Komponen Dalam Negeri", "Persentase nilai komponen buatan dalam negeri pada barang atau jasa; syarat pengadaan pembangkit.", "The share of domestically made content in goods or services; a requirement in plant procurement.", "aturan", ["PPA"]],
   ["PPA", "Power Purchase Agreement", "Perjanjian jual beli listrik jangka panjang antara pengembang dan pembeli (umumnya PLN) yang mengunci harga dan volume.", "A long-term electricity sale agreement between a developer and buyer (usually PLN) fixing price and volume.", "uang", ["IPP", "BPP", "COD"]],
@@ -117,6 +117,23 @@ const SALAH_PINDAI = [[/\[nstalasi/g, "Instalasi"], [/pernrakarsa\s+/g, ""], [/\
 export const bersihPindai = (s) => SALAH_PINDAI.reduce((a, [re, ke]) => a.replace(re, ke), bersih(s).replace(/^\d+\.\s+/, ""))
   .replace(/(?<![\p{L}-])(\p{L}{3,})(?:\s+\1(?![\p{L}-]))+(?!\s+Istimewa)/giu, "$1");
 
+// Definisi pasal hanya dipakai bila layak berlabel "Definisi resmi": bukan peraturan daerah (definisinya khusus daerah itu),
+// nama tidak diawali angka, subjek kalimat menyebut istilahnya, tanpa kata ganda dan tanpa sisa kop halaman hasil pindai.
+const DAERAH = /^(perda|pergub|perbup|perwal|perwali|qanun|perdasi|perdasus)\b/i;
+// juga pasal berikutnya yang ikut terbawa dan huruf rusak hasil pindai
+const KOP = /SK\s?No\b|REPUBUK|INDONESTA|PRESIDEN\s+REP|REPUBLIK\s+INDONESIA(\s*\d|\s*$)|\.\s+(Pasal\s?\d|BAB\s)|Pasal\s?\d+\s?\.\s?\.|\.\s?\.\s?\.|[\^~|{}]|\b(clan|dart|dengart|lagr|yangm\p{L}+|lzin)\b|\s[,.](?=\s|\p{L}|$)|:\s*$/u;
+// nama yang rusak: sisa daftar, huruf pindai, atau awal kalimat yang ikut terbawa
+const NAMA_RUSAK = /^\d|^ln|^lzin|^dengan\b|\.\.|!|\bReseruoir\b/;
+export function layakResmi(nama, teks, dok = "") {
+  if (DAERAH.test(dok) || NAMA_RUSAK.test(nama) || KOP.test(teks) || /(?<![\p{L}-])(\p{L}{3,})\s+\1(?![\p{L}-])/iu.test(teks)) return false;
+  const kerja = teks.search(/\b(adalah|ialah|merupakan)\b/i);
+  const subjek = ` ${norm(teks.slice(0, kerja > 0 ? Math.min(kerja, 200) : 120))} `;
+  return aliasDari(nama).some((a) => subjek.includes(` ${norm(a)} `));
+}
+// Urutan bila satu istilah punya beberapa definisi pasal: UU, PP, Perpres, Permen ESDM, lalu lainnya.
+const PANGKAT = [/^uu-/, /^pp-/, /^perpres-/, /^permen-esdm-/];
+const pangkat = (ref) => { const i = PANGKAT.findIndex((re) => re.test(ref)); return i < 0 ? 0 : PANGKAT.length - i; };
+
 function dariHukum() {
   const p = path.join(PUB, "data/hukum/katalog.json");
   if (!fs.existsSync(p)) return [];
@@ -126,10 +143,10 @@ function dariHukum() {
     if (!o || typeof o !== "object") return;
     const sini = o.judul || o.nama || o.id ? o : induk;
     if (Array.isArray(o.definisi)) for (const x of o.definisi) {
-      const nm = bersihPindai(x.istilah || x.nama || x.term), ar = bersihPindai(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en) || "[Indonesian legal text] " + ar;
-      if (!nm || !ar || /^\d+$|^disebut\b/i.test(nm)) continue; // bukan istilah
+      const nm = bersihPindai(x.istilah || x.nama || x.term), ar = bersihPindai(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en) || ar;
+      if (!nm || !ar || /^disebut\b/i.test(nm) || !layakResmi(nm, ar, String(x.dok || ""))) continue;
       const reg = sini?.judul?.id || sini?.judul || sini?.nama || sini?.id || x.dok || "";
-      keluar.push({ nama: nm, id: ar, en: aen, kat: "aturan", resmi: true, sumber: { jenis: "pasal", ref: String(sini?.id || x.dok || ""), judul: typeof reg === "string" ? reg : "", pasal: String(x.pasal || (x.label || "1").replace(/^Pasal\s+/i, "")), href: x.dok ? `/regulasi#hd=${x.dok}` : `/regulasi#${sini?.id || ""}` } });
+      keluar.push({ nama: nm, id: ar, en: aen, kat: "aturan", resmi: true, sumber: { jenis: "pasal", ref: String(x.dok || sini?.id || ""), judul: typeof reg === "string" ? reg : "", pasal: String(x.pasal || (x.label || "1").replace(/^Pasal\s+/i, "")), href: x.dok ? `/regulasi#hd=${x.dok}` : `/regulasi#${sini?.id || ""}` } });
     }
     for (const v of Object.values(o)) if (v && typeof v === "object") jalan(v, sini);
   };
@@ -164,9 +181,9 @@ export function gabung(masuk) {
   }
   const kuasa = (m) => (m.resmi ? 3 : m.umum ? 2 : 1);
   const hasil = kelompok.map((g) => {
-    const urut = [...g.item].sort((a, b) => kuasa(b) - kuasa(a) || b.id.length - a.id.length);
+    const urut = [...g.item].sort((a, b) => kuasa(b) - kuasa(a) || pangkat(b.sumber.ref || "") - pangkat(a.sumber.ref || "") || b.id.length - a.id.length);
     const utama = urut[0];
-    const resmi = g.item.find((m) => m.resmi);
+    const resmi = utama.resmi;
     const nama = (g.item.find((m) => m.umum) || utama).nama;
     const panjang = g.item.map((m) => m.panjang).find(Boolean) || "";
     const alias = [...new Set(g.item.flatMap((m) => m._al).map((a) => a.trim()))];
@@ -193,7 +210,7 @@ export function gabung(masuk) {
 
 const adaSingkatan = (a) => (a.match(/[A-Z]/g) || []).length >= 2;
 const pendek = (s) => { const k = s.split(/(?<=[.])\s/)[0]; return k.length > 150 ? k.slice(0, 147).replace(/\s+\S*$/, "") + "..." : k; };
-/** Hover seluruh situs (ditulis ke dua berkas: istilah_hover.json = m, istilah_hover_def.json = d): m = [alias, id, peka-huruf], d = {id: [nama, id, en, resmi]}. Alias ambigu dibuang. */
+/** Hover seluruh situs (ditulis ke dua berkas: istilah_hover.json = m, istilah_isi.json = d): m = [alias, id, peka-huruf], d = {id: [nama, id, en, resmi]}. Alias ambigu dibuang. */
 export function hover(daftar) {
   const hit = new Map();
   for (const h of daftar) for (const a of new Set([h.nama, ...h.alias])) {
@@ -218,9 +235,9 @@ export function bangun() {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = bangun();
   fs.writeFileSync(path.join(PUB, "data/istilah.json"), JSON.stringify(out) + "\n");
-  const { m, d } = hover(out.istilah); // indeks dimuat di tiap halaman, definisi baru saat istilah disentuh
+  const { m, d } = hover(out.istilah);   // daftar pencocokan dimuat bersama halaman, penjelasannya baru saat istilah disentuh
   fs.writeFileSync(path.join(PUB, "data/istilah_hover.json"), JSON.stringify({ m }) + "\n");
-  fs.writeFileSync(path.join(PUB, "data/istilah_hover_def.json"), JSON.stringify({ d }) + "\n");
+  fs.writeFileSync(path.join(PUB, "data/istilah_isi.json"), JSON.stringify(d) + "\n");
   (await import("./potong_data.mjs")).tulis(); // potongan untuk layar /panduan#istilah
   console.log(out.jumlah, "istilah gabungan;", JSON.stringify(out.sumber_hitung));
 }

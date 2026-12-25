@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { token, jaccard, klaster, hitungIsu, negaraMedia, tierMedia, ISU, DESAK, DESAK_KATA } from "../public/berita_kamus.js";
+import { token, jaccard, klaster, hitungIsu, negaraMedia, tierMedia, ISU } from "../public/berita_kamus.js";
 const tabel = JSON.parse(readFileSync(new URL("../public/data/media_tier.json", import.meta.url), "utf8"));
 const r = (id, judul, media, terbit, bahasa = "id") => ({ id, judul, media, terbit, bahasa, url: `https://${media}/x` });
 
@@ -23,11 +23,6 @@ test("kamus isu: hitungan 24 jam, 7 hari, pekan lalu", () => {
   const n = hitungIsu(rows, ak).find((x) => x.id === "nuklir");
   assert.deepEqual([n.h24, n.h7, n.lalu, n.selisih], [1, 2, 1, 100]);
   assert.equal(ISU.find(([id]) => id === "biodiesel")[1].test("Target B50 2026"), true);
-});
-test("desakan: kata desak + kategori", () => {
-  const j = "Pengusaha desak percepat izin PLTS atap";
-  assert.ok(DESAK_KATA.test(j) && DESAK.find(([id]) => id === "izin")[1].test(j));
-  assert.ok(!DESAK_KATA.test("Peresmian PLTS atap"));
 });
 test("negaraMedia: peta domain, TLD, generik, tak dikenal", () => {
   assert.equal(negaraMedia("www.thestar.com.my"), "my");

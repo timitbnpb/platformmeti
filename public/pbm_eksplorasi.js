@@ -21,7 +21,7 @@ function tabPemasok() {
     { label: t("pbm.c.negara"), v: (b) => b.negara_iso2, f: (b) => `<span class="rg3-neg">${bendera(b.negara_iso2, 20)}<span>${esc(namaNegara(b.negara_iso2))}</span></span>` },
     { label: t("pbm.c.jasa"), v: (b) => (b.subsegmen || []).join(), f: (b) => (b.subsegmen || []).filter((s) => sub.includes(s)).map((s) => `<span class="jm-pil">${esc(t("pbm.sub." + s))}</span>`).join(" ") },
     { label: t("pbm.c.situs"), v: () => "", f: (b) => luar(b.situs, t("pbm.situs")) },
-    { label: t("pbm.c.bukti"), v: () => "", f: () => bukti("via-pihak-ketiga", { sumber: "pemasok_lain.json", tanggal: B.lain?.dibangun_pada || "" }) },
+    { label: t("pbm.c.bukti"), v: () => "", f: () => bukti("via-pihak-ketiga", { tanggal: B.lain?.dibangun_pada || "" }) },
   ], baris });
 }
 export function mulai(el) {

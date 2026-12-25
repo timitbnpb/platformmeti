@@ -257,6 +257,15 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "katadata-pge26",
+   "judul": "Manuver PGEO kejar target kapasitas 1 GW pada 2028, laba naik 15,4% semester I",
+   "penerbit": "Katadata",
+   "url": "https://katadata.co.id/finansial/bursa/6a72ebbbb3c58/manuver-pgeo-kejar-target-kapasitas-1-gw-pada-2028-laba-naik-15-4-semester-i",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
    "id": "metro-potensi",
    "judul": "Produksi 2.744 MW, Indonesia posisi 2 dunia sebagai produsen listrik panas bumi (potensi 23.742 MW)",
    "penerbit": "Metro TV News",
@@ -321,7 +330,7 @@
   },
   {
    "id": "bisnis-450",
-   "judul": "ESDM siapkan Rp450 miliar untuk eksplorasi panas bumi (12 Januari 2021; hanya judul dibaca, isi tidak dapat diakses)",
+   "judul": "ESDM siapkan Rp450 miliar untuk eksplorasi panas bumi (12 Januari 2021; rincian belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20210112/44/1341802/esdm-siapkan-rp450-miliar-untuk-eksplorasi-panas-bumi",
    "tahun": 2021,
@@ -406,42 +415,38 @@
    "wkp_lahendong"
   ],
   "proyek_ids": [
-   "pj_0267",
-   "pj_0235",
    "pj_0244",
    "gem_geothermal_L100000700157",
-   "pj_0239",
    "pj_0228",
    "pj_0232",
-   "gem_geothermal_L100000700146",
-   "gem-geothermal-L100000700202",
+   "pj_0241",
    "pj_0243",
-   "rp_a01a061f",
+   "gem-geothermal-L100000700202",
    "gem_geothermal_L100000700144",
    "gem-geothermal-L100000700200",
    "pj_0272",
+   "pj_0230",
    "pj_0222",
-   "pj_0265",
-   "gem-geothermal-L100000700207",
+   "pj_0231",
    "pj_0247",
-   "pj_0233",
-   "pj_0266",
-   "pj_0240",
+   "pj_0239",
+   "pj_0267",
    "gem-geothermal-L100000700008",
    "pj_0224",
-   "pj_0246",
    "pj_0223",
-   "gem_geothermal_L100000700209",
    "gem-geothermal-L100000700213",
    "pj_0249",
-   "pj_0268",
+   "gem_geothermal_L100000700146",
    "gem-geothermal-L100001025666",
    "wkp25_jenawi",
+   "pj_0265",
    "pj_0260",
-   "gem-geothermal-L100000700014",
+   "pj_0266",
+   "pj_0246_sisa",
    "pj_0236",
    "pj_0242",
    "gem-geothermal-L100001025884",
+   "kor_muara_laboh_3",
    "gem-geothermal-L100000700201",
    "gem-geothermal-L100001062660",
    "pj_0225",
@@ -449,26 +454,32 @@
    "pj_0269",
    "pj_0270",
    "pj_0271",
+   "pjb_013",
+   "pj_0233",
+   "kor_patuha_3",
+   "gem_geothermal_L100000700147",
    "pj_0227",
    "pj_0245",
-   "gem_geothermal_L100000700147",
-   "gem-geothermal-L100000700216",
    "gem-geothermal-L100000700005",
    "gem_geothermal_L100001025662",
    "gem-geothermal-L100001025665",
-   "gem-geothermal-L100001025883",
    "gem-geothermal-L100000700112",
+   "pj_0235",
+   "gem-geothermal-L100001025883",
    "gem-geothermal-L100001025607",
    "pj_0238",
+   "gem_geothermal_L100001025604",
    "wkp25_cubudak_panti",
    "wkp25_kadidia",
-   "gem_geothermal_L100001025604",
    "wkp25_danau_ranau",
    "wkp25_songgoriti",
    "wkp25_telaga_ranau",
+   "pj_0246",
    "gem-geothermal-L100000700059",
+   "pj_0240",
    "wkp25_gunung_tampomas",
    "pj_0256",
+   "pj_0268",
    "pj_0261",
    "pj_0262",
    "pj_0263",
@@ -477,16 +488,16 @@
    "pj_0251",
    "pj_0257",
    "pj_0258",
+   "gem_geothermal_L100001063268",
    "wkp25_cisurupan_kertasari",
    "wkp25_tuang",
-   "gem_geothermal_L100001063268",
    "pj_0259",
    "gem_geothermal_L100001063273",
    "pj_0237",
    "pj_0273",
-   "gem_geothermal_L100001042931",
    "pj_0252",
    "pj_0234",
+   "gem_geothermal_L100001042931",
    "pj_0255",
    "pj_0250",
    "gem_geothermal_L100000700215",
@@ -494,8 +505,6 @@
    "pj_0253",
    "pj_0221",
    "pjb_012",
-   "jica_hululais",
-   "pjb_013",
    "wkp25_bandar_baru_sepa"
   ],
   "pemasok_segmen": "panas-bumi",
@@ -561,8 +570,8 @@
     "sumber_id": "irena",
     "tingkat_bukti": "resmi",
     "ket": {
-     "id": "IRENASTAT: dipakai sebagai angka utama (selaras topik panas bumi).",
-     "en": "IRENASTAT: used as the headline figure (consistent with the geothermal topic)."
+     "id": "IRENASTAT 2025. Laporan Kinerja Ditjen EBTKE 2025 mencatat 2.744 MW (angka utama nasional); HEESI 2025 mencatat 2.757,4 MW sebagai pembanding.",
+     "en": "IRENASTAT 2025. The 2025 EBTKE performance report records 2,744 MW (the national headline figure); HEESI 2025 records 2,757.4 MW for comparison."
     }
    },
    {
@@ -902,8 +911,8 @@
     "k": "rp450",
     "tahun": 2021,
     "teks": {
-     "id": "Anggaran Rp450 miliar untuk eksplorasi panas bumi disebut dalam judul laporan Bisnis.com; rincian belum dibaca.",
-     "en": "A Rp450 billion allocation for geothermal exploration appears in a Bisnis.com headline; details not read."
+     "id": "Anggaran Rp450 miliar untuk eksplorasi panas bumi disebut dalam judul laporan Bisnis.com; rinciannya belum diverifikasi.",
+     "en": "A Rp450 billion allocation for geothermal exploration appears in a Bisnis.com headline; details not yet verified."
     },
     "sumber_id": "bisnis-450",
     "tingkat_bukti": "via-pihak-ketiga"
@@ -1088,8 +1097,8 @@
    "en": "The location factor F is in Annex II of Perpres 112/2022 and is not transcribed; the page calculation uses F = 1."
   },
   "transkripsi_catatan": {
-   "id": "Transkripsi METI dari PDF yang dibaca OCR; angka uap kelas >100 MW tahun 11-30 (3,91) terbaca samar.",
-   "en": "METI transcription from an OCR-read PDF; the steam >100 MW years 11-30 figure (3.91) is faint."
+   "id": "Disalin dari naskah pindaian; angka uap kelas >100 MW tahun 11 sampai 30 (3,91) kurang jelas.",
+   "en": "Copied from a scanned text; the steam >100 MW years 11 to 30 figure (3.91) is unclear."
   },
   "contoh": {
    "mw": 55,
@@ -1190,7 +1199,10 @@
     "gem-geothermal-L100001025666",
     "gem-geothermal-L100001062660",
     "pj_0269",
-    "pj_0227"
+    "pj_0270",
+    "pj_0271",
+    "pj_0227",
+    "wkp25_cubudak_panti"
    ],
    "wkp_ids": [
     "wkp_ulubelu",
@@ -1220,6 +1232,14 @@
      },
      "sumber_id": "pge_kmj",
      "tingkat_bukti": "resmi"
+    },
+    {
+     "teks": {
+      "id": "Pada semester I 2026 PGE mengelola 15 wilayah kerja berkapasitas 1.932 MW: 727 MW dioperasikan sendiri dan 1.205 MW lewat kontrak operasi bersama.",
+      "en": "In the first half of 2026 PGE held 15 working areas with 1,932 MW: 727 MW operated directly and 1,205 MW through joint operating contracts."
+     },
+     "sumber_id": "katadata-pge26",
+     "tingkat_bukti": "media"
     }
    ]
   },
@@ -1231,6 +1251,7 @@
    ],
    "proyek_ids": [
     "pj_0239",
+    "pj_0240",
     "gem_geothermal_L100001063273"
    ],
    "wkp_ids": [],
@@ -1289,8 +1310,8 @@
     "pengembang"
    ],
    "proyek_ids": [
-    "pj_0246",
-    "gem-geothermal-L100000700014"
+    "pj_0246_sisa",
+    "pj_0246"
    ],
    "wkp_ids": [],
    "fakta": [
@@ -1335,11 +1356,11 @@
   }
  ],
  "celah": [
-  "Luas WKP (hektare) tidak tersedia: Geoportal ESDM melarang semua robot dan situs EBTKE tidak punya daftar WKP yang dapat dipanen; kolom luas ditampilkan kosong sampai ada sumber yang boleh dibaca.",
+  "Luas WKP (hektare) tidak tersedia: belum ada daftar WKP terbuka yang memuat luas; kolom luas dikosongkan.",
   "Daftar WKP nasional lengkap (SK penetapan, pemegang izin) belum tersedia; basis memuat 19 WKP/PSPE kurasi (data wilayah kerja panas bumi), bukan seluruhnya.",
   "Pemenang lelang 2025 (3 WKP dan 7 PSPE) belum ditemukan; pemegang dibiarkan kosong.",
   "Koordinat proyek berpresisi provinsi atau titik GEM; sebaran peta bukan batas WKP.",
   "Pemasok turbin per unit hanya Toshiba yang tertaut siaran; Fuji, Mitsubishi, Ansaldo, dan Ormat terdaftar sebagai pemasok panas bumi di basis tetapi unit yang dipasoknya belum terverifikasi.",
-  "Anggaran government drilling tahunan dan hasil sumur belum ditemukan dalam sumber yang boleh dibaca; hanya program dan lokasi awal."
+  "Anggaran government drilling tahunan dan hasil sumur belum ditemukan pada sumber terbuka; hanya program dan lokasi awal."
  ]
 }

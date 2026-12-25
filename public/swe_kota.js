@@ -14,7 +14,7 @@ function grafik() {
 function tabKota() {
   const el = document.getElementById("swe-k-tab"); if (!el) return;
   const baris = pselRows().filter((r) => !st || statusDari(r) === st);
-  tabel(el, { satuan: "swe.u.proyek_k", per: 8, urutAwal: 3, menurun: true, kolom: [
+  tabel(el, { satuan: "swe.u.proyek_psel", per: 8, urutAwal: 3, menurun: true, kolom: [
     { label: t("swe.c.proyek_kota"), v: (r) => r.kota, f: (r) => `<span class="rg3-idk"><b>${tautProyek(r.proyek_id, r.nama.replace(/\s*\(PSN nomor \d+\)/, ""))}</b><small>${tautProvinsi(String(r.kode_bps).slice(0, 2), r.provinsi)}</small></span>` },
     { label: t("swe.c.status"), v: (r) => statusDari(r), f: (r) => pil("swe.st.", statusDari(r)) },
     { label: t("swe.c.dasar"), v: (r) => (r.perpres_35_2018 ? 1 : 0), f: (r) => (r.perpres_35_2018 ? pil("swe.dasar.", "p35") : pil("swe.dasar.", "p109")) },
@@ -22,7 +22,7 @@ function tabKota() {
     { label: "MW", num: true, v: (r) => pertama(r.kapasitas_mw) ?? -1, f: (r) => (pertama(r.kapasitas_mw) != null ? esc(num(pertama(r.kapasitas_mw), 1)) : "-") },
     { label: t("swe.c.pengembang"), v: (r) => r.pengembang[0]?.nama || "", f: (r) => (r.pengembang[0] ? orgLogoSel(r.pengembang[0].organisasi_id, r.pengembang[0].nama.replace(/^Badan Pengelola Investasi Daya Anagata Nusantara \(Danantara\)$/, "Danantara")) : `<span class="jm-bantu">${esc(t("swe.belum_ada"))}</span>`) },
     { label: t("swe.c.cod"), num: true, v: (r) => pertama(r.cod_target) ?? 0, f: (r) => (pertama(r.cod_target) ? esc(String(pertama(r.cod_target))) : "-") },
-    { label: t("swe.c.bukti"), v: (r) => r.tingkat_bukti, f: (r) => bukti(r.tingkat_bukti || "media", { sumber: r.sumber?.[0]?.url ? new URL(r.sumber[0].url).hostname.replace(/^www\./, "") : "psel.json", tanggal: r.sumber?.[0]?.tanggal || "" }) },
+    { label: t("swe.c.bukti"), v: (r) => r.tingkat_bukti, f: (r) => bukti(r.tingkat_bukti || "media", { sumber: r.sumber?.[0]?.url ? new URL(r.sumber[0].url).hostname.replace(/^www\./, "") : "METI", tanggal: r.sumber?.[0]?.tanggal || "" }) },
   ], baris });
   siapTautan("proyek", "provinsi").then(() => naikkan(el));
 }
@@ -47,7 +47,7 @@ async function peta(el) {
 export function mulai(el) {
   if (!B.sw || !B.psel) { el.innerHTML = kosongTab("swe.kosong"); return; }
   const P = pselRows(), per = URUT().map((s) => [s, P.filter((r) => statusDari(r) === s)]).filter(([, a]) => a.length), ton = (a) => a.reduce((s, r) => s + (pertama(r.kapasitas_ton_hari) || 0), 0);
-  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("sampah-energi", 22)}<b>${esc(t("swe.st." + s))}</b></div><p class="jm-md-angka">${esc(num(a.length, 0))} <small>${esc(t("swe.u.proyek_k"))}</small></p><p class="jm-bantu">${esc(t("swe.k.ton", { n: num(ton(a), 0) }))}</p></div>`).join("");
+  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("sampah-energi", 22)}<b>${esc(t("swe.st." + s))}</b></div><p class="jm-md-angka">${esc(num(a.length, 0))} <small>${esc(t("swe.u.proyek_k"))}</small></p><p class="jm-bantu">${esc(ton(a) ? t("swe.k.ton", { n: num(ton(a), 0) }) : t("swe.belum_diketahui"))}</p></div>`).join("");
   const opsi = [["", t("swe.semua"), P.length], ...per.map(([s, a]) => [s, t("swe.st." + s), a.length])];
   const leg = ["beroperasi", "konstruksi", "rencana", "tidak-diketahui"].map((s) => `<li class="jm-md-leg swe-pin-${s}">${ikon("sampah-energi", 14)}<span>${esc(t("swe.st." + s))}</span></li>`).join("");
   el.innerHTML = [

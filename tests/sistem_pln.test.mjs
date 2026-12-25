@@ -27,7 +27,9 @@ test("sistem_pln: 10 sistem, provinsi tidak tumpang tindih, deret 10 tahun, susu
     assert.ok(s.bpp.length > 0, s.id);
   }
   assert.ok(d.meta.celah.some((c) => /Susut/.test(c)) && d.meta.celah.some((c) => /BPP/.test(c)));
-  assert.ok(d.interkoneksi.every((x) => x.cod === null && /^https:/.test(x.url)));
+  const antar = j("jaringan_modul.json").antar_pulau;
+  assert.deepEqual(d.interkoneksi.map((x) => [x.id, x.cod]), antar.map((x) => [x.id, x.cod ?? null]), "satu daftar dengan /jaringan");
+  assert.ok(d.interkoneksi.every((x) => /^https:/.test(x.url)));
 });
 test("kawasan_industri: 141 baris tertaut ke kawasan.json, yang diriset punya sumber, pengelola org_id valid", () => {
   const d = j("kawasan_industri.json"), kw = j("kawasan.json"), org = new Set(j("organisasi.json").baris.map((o) => o.id));

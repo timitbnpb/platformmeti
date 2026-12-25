@@ -1,6 +1,6 @@
 # Sumber logo
 
-Logo hanya untuk mengenali organisasi. Diambil 7 Nov 2026 dari ikon resmi di situs tiap organisasi (apple-touch-icon atau favicon besar), UA `METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)`, diperkecil maks 256 px. Tanpa Google Images atau situs logo pihak ketiga. Semua tile beranda kini berlogo. Logo hasil crop/trim ke kanvas persegi transparan 256 px; logo mendatar dipotong ke lambangnya (Adaro, OJK, Sumitomo).
+Logo hanya untuk mengenali organisasi. Diambil 7 Nov 2026 dari ikon resmi di situs tiap organisasi (apple-touch-icon atau favicon besar), UA `METI-Network-research/0.1 (+https://direktori.metiires.or.id)`, diperkecil maks 256 px. Tanpa Google Images atau situs logo pihak ketiga. Semua tile beranda kini berlogo. Logo hasil crop/trim ke kanvas persegi transparan 256 px; logo mendatar dipotong ke lambangnya (Adaro, OJK, Sumitomo).
 
 | berkas | sumber |
 | --- | --- |

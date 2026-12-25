@@ -24,9 +24,10 @@ test("METI (ratusan baris) hanya pimpinan", () => {
 
 test("METI: satu baris per masa jabatan, entri ganda digabung", () => {
   const h = pimpinanLembaga(orang, "l_41bf1f0b41");
-  assert.equal(h.baris.length, 18);
-  assert.equal(new Set(h.baris.map((r) => r.nama)).size, 18);
-  assert.ok(h.baris.every((r) => r.selesai === "2028"));
+  assert.equal(h.baris.length, 31); // pengurus 2025-2026 dan 2026-kini
+  assert.equal(new Set(h.baris.map((r) => r.nama)).size, 24);
+  assert.equal(new Set(h.baris.map((r) => `${r.nama}|${r.jabatan}|${r.mulai}`)).size, 31);
+  assert.ok(h.baris.every((r) => (r.mulai === "2025" ? r.selesai === "2026" : !r.selesai)));
   const j = (jabatan, selesai) => ({ organisasi_id: "x", jabatan, mulai: "2025", selesai, kini: true });
   assert.equal(pimpinanLembaga([{ nama: "a", jabatan: [j("Wakil Ketua I"), j("Wakil Ketua II"), j("Ketua Bidang 1"), j("Ketua Bidang 10")] }], "x").baris.length, 4);
   assert.equal(pimpinanLembaga([{ nama: "a", jabatan: [j("Menteri", "2026"), j("Menteri", "2028")] }], "x").baris.length, 2);

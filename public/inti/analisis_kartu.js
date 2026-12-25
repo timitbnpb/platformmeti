@@ -21,9 +21,14 @@ const muat = (url) => {
   if (!simpanan.has(url)) simpanan.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error(`${r.status} ${url}`); return r.json(); }).catch((e) => { simpanan.delete(url); throw e; }));
   return simpanan.get(url);
 };
-/* Satu berkas per paket; paket menambah namanya di sini. Entri boleh menyebut modul hitungnya (bawaan: grup). */
-const KATALOG = ["ruang_analisis", "ruang_analisis_ekosistem", "ruang_analisis_daerah", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok"];
-export const katalog = () => Promise.all(KATALOG.map((f) => muat(`/data/${f}.json`))).then((d) => d.flatMap((x) => x.baris));
+/* Satu berkas per paket. Daftarnya dibaca dari indeks (scripts/pipa/indeks_analisis.mjs), jadi paket baru cukup menambah berkasnya. */
+const indeks = () => muat("/data/indeks_grafik.json");
+export const katalog = async () => (await Promise.all((await indeks()).berkas.map((f) => muat(`/data/${f}.json`)))).flatMap((x) => x.baris);
+/** Satu analisis tanpa memuat katalog lain. */
+async function satu(id) {
+  const x = await indeks(), f = x.berkas[x.id[id]];
+  return f && (await muat(`/data/${f}.json`)).baris.find((b) => b.id === id);
+}
 export const ikonGrup = (g) => ({ teknologi: "petir", wilayah: "peta", proyek: "proyek", kebijakan: "palu", pelaku: "direktori", data: "analisis", kabar: "berita", meti: "perisai" })[g] || "grafik";
 
 export async function hitungAnalisis(a, param) {
@@ -54,12 +59,13 @@ const tautanHtml = (j) => { const h = SEMUA.find((x) => x.jalur === j); return h
 
 function ringkasHtml(a, h) {
   const r = h.ringkas, dari = /^\d+$/.test(String(r.nama ?? ""));
-  return `<p class="an-angka"><b>${esc(angka(r.nilai, { desimal: a.desimal }))}${satuanHtml(L(a.satuan))}</b><span>${esc(L(a.inti))}${r.nama ? ` <em>${esc(dari ? t("ra.dari", { n: angka(+r.nama) }) : L(r.nama))}</em>` : ""}</span></p>`;
+  return `<p class="an-angka"><b>${esc(angka(r.nilai, { desimal: a.desimal }))}${satuanHtml(L(a.satuan))}</b><span>${esc(L(a.inti))}${r.nama && !L(a.inti).toLowerCase().includes(L(r.nama).toLowerCase()) ? ` <em>${esc(dari ? t("ra.dari", { n: angka(+r.nama) }) : L(r.nama))}</em>` : ""}</span></p>`;
 }
 
 function kakiHtml(a, h, ringkas, param, per) {
   const sumber = [...a.sumber, ...(h.sumber_tambahan || [])];
-  return `<div class="an-kaki">${sumberHtml(`${esc(t("jm.sumber"))}: ${sumber.map((f) => `<a href="/data/${esc(f)}" download>${esc(sumberNama(f))}</a>`).join(", ")}. ${per ? esc(t("ra.per", { tgl: tanggal(per) })) : ""}`)}
+  const laporanHtml = () => (a.laporan ? `<a class="an-taut" href="/pustaka?id=${encodeURIComponent(a.laporan)}">${ikon("buku", 14)}${esc(t("ra.laporan_asal", { hlm: angka(a.hlm) }))}</a>` : "");
+  return `<div class="an-kaki">${laporanHtml()}${sumberHtml(`${esc(t("jm.sumber"))}: ${sumber.map((f) => `<a href="/data/${esc(f)}" download>${esc(sumberNama(f))}</a>`).join(", ")}. ${per ? esc(t("ra.per", { tgl: tanggal(per) })) : ""}`)}
     <details class="an-cara"><summary>${ikon("metode", 16)}${esc(t("ra.cara"))}</summary><p>${esc(L(a.metode))}</p></details>
     ${ringkas ? `<a class="jm-tbl jm-tbl-kecil an-buka" href="${esc(tautanAnalisis(a, param))}">${esc(t("ra.buka"))}</a>` : `<nav class="an-terkait-hal" aria-label="${esc(t("ra.halaman"))}">${a.tautan.map((j) => tautanHtml(j)).join("")}</nav>`}</div>`;
 }
@@ -97,7 +103,7 @@ export function kartuAnalisis(id, el, param = {}) {
   async function gambar() {
     const n = ++urut;
     try {
-      const a = (await katalog()).find((x) => x.id === id);
+      const a = await satu(id);
       if (!a) { el.innerHTML = `<div class="jm-kosong" role="status"><p>${esc(t("ra.tak_ada"))}</p></div>`; return; }
       const h = await hitungAnalisis(a, nilai);
       const kosong = !h.baris.length;

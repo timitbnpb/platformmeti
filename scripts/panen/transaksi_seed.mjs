@@ -65,7 +65,8 @@ export const SEED = [
     pihak: [["pembeli", "ISDN Holdings", null, "sg"], ["penerima", "PT Funda Konstruksi Engineering", null, "id"]],
     aset: "51% saham PT Funda (kontraktor sipil PLTA)", sumber: S("ISDN acquires 51% stake in PT Funda", "Energy Global", "https://www.energyglobal.com/other-renewables/25082025/isdn-acquires-51-stake-in-pt-funda/"), catatan: "Nilai tidak disebut." },
   { id: "jetp-2022", tanggal: "2022-11-15", jenis: "pma", nilai: { jumlah: 20000, mu: "USD" }, tek: null, status: "diumumkan", bukti: "media",
-    pihak: [["pendana", "Kelompok Mitra Internasional (AS dan Jepang memimpin)", null, "us", true], ["pendana", "Jepang (ketua bersama IPG)", null, "jp", true], ["penerima", "Pemerintah Indonesia", null, "id"]],
+    keterangan: "Saat diumumkan, AS dan Jepang memimpin. Awal 2025 AS mundur; Jerman dan Jepang kini memimpin bersama (Kementerian Pembangunan Jerman, 6 Mar 2025). US$20 miliar adalah komitmen, bukan pencairan.",
+    pihak: [["pendana", "Kelompok Mitra Internasional", null, "", true], ["pendana", "Jepang (ketua bersama IPG)", null, "jp", true], ["penerima", "Pemerintah Indonesia", null, "id"]],
     aset: "Kemitraan Transisi Energi yang Adil (JETP), setengah publik dan setengah swasta, 3-5 tahun", sumber: S("Indonesia JETP: Accelerating Indonesia's decarbonisation timeline", "Mayer Brown", "https://www.mayerbrown.com/en/insights/publications/2022/11/indonesia-jetp-accelerating-indonesias-decarbonisation-timeline"),
     catatan: "Komitmen yang akan dimobilisasi, bukan pencairan; tidak masuk total nilai selesai." },
   { id: "pln-pinjaman-hijau-2020", tanggal: "2020-12-30", jenis: "pembiayaan", nilai: { jumlah: 500, mu: "USD" }, tek: null, status: "selesai", bukti: "media",
@@ -85,8 +86,12 @@ export const SEED = [
     pihak: [["mitra", "Danantara", null, "id"], ["mitra", "PLN", "su_ed074ff5", "id"]],
     aset: "Head of Agreement investasi di anak usaha PLN pembangun pembangkit terbarukan", sumber: S("Danantara signs agreement with PLN to explore RE investments in Indonesia", "Southeast Asia Infra", "https://southeastasiainfra.com/danantara-signs-agreement-with-pln-to-explore-re-investments-in-indonesia/"), catatan: "Nilai tidak disebut." },
   // dari berita.json (judul dicocokkan; url dan tanggal diambil dari berkas berita)
-  { id: "yude-sedayu-2026", berita: "Yude Solar and SEDAYUSolar", jenis: "jv", nilai: null, tek: "surya", status: "diumumkan", bukti: "media",
+  { id: "yude-sedayu-2026", tanggal: "2026-10-12", sumber: S("Yude Solar and SEDAYUSolar Form Strategic Joint Venture to Develop Solar Projects in Indonesia", "PR Newswire (siaran pers Yude Solar)", "https://en.prnasia.com/releases/apac/yude-solar-and-sedayusolar-form-strategic-joint-venture-to-develop-solar-projects-in-indonesia-551227.shtml"), jenis: "jv", nilai: null, tek: "surya", status: "diumumkan", bukti: "media",
     pihak: [["mitra", "Yude Solar", null, ""], ["mitra", "Sedayu", "p_fb9fd602c6", "id"]], aset: "Usaha patungan strategis pengembangan proyek surya di Indonesia", catatan: "Nilai tidak disebut." },
   { id: "danamart-asmat-2026", berita: "Danamart Bidik Pendanaan Rp 10 Miliar", jenis: "pembiayaan", nilai: { jumlah: 10, mu: "IDR" }, tek: "surya", status: "diumumkan", bukti: "media",
     pihak: [["pendana", "Danamart (urun dana)", null, "id"]], aset: "PLTS di Asmat, Papua Selatan; target penghimpunan", catatan: "Target, belum terealisasi." },
+  { id: "kh-pt-arkora-hydro-tbk-2026", tanggal: "2026-05-20", jenis: "obligasi", nilai: null, tek: "hidro", status: "diumumkan", bukti: "media",
+    pihak: [["penerbit", "PT Arkora Hydro Tbk", "ix_arko", "id"]], aset: "Sukuk Ijarah Berkelanjutan Berwawasan Lingkungan I Tahun 2026; fasilitas penjaminan IIF hingga Rp645 miliar", sumber: S("IIF gandeng Arkora Hydro dorong pembiayaan energi terbarukan lewat sukuk hijau", "Kontan", "https://keuangan.kontan.co.id/news/iif-gandeng-arkora-hydro-dorong-pembiayaan-energi-terbarukan-lewat-sukuk-hijau"), catatan: "Nilai penerbitan tidak dimuat di sumber." },
+  { id: "kh-pt-arkora-hydro-tbk-2023", tanggal: "2023", jenis: "obligasi", nilai: null, tek: "hidro", status: "selesai", bukti: "media",
+    pihak: [["penerbit", "PT Arkora Hydro Tbk", "ix_arko", "id"]], aset: "Obligasi hijau korporasi 2023 untuk pembiayaan PLTA (bersama IIF)", sumber: S("IIF gandeng Arkora Hydro dorong pembiayaan energi terbarukan lewat sukuk hijau", "Kontan", "https://keuangan.kontan.co.id/news/iif-gandeng-arkora-hydro-dorong-pembiayaan-energi-terbarukan-lewat-sukuk-hijau"), catatan: "Nilai penerbitan tidak dimuat di sumber." },
 ];

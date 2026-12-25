@@ -49,7 +49,7 @@ test('kurasi: baris ganda tidak muncul lagi, PLTS 100 GWp dan panas bumi Jawa Ba
   const by = new Map(J('public/data/proyek_terpadu.json').baris.map((r) => [r.id, r]));
   for (const [buang, ke] of Object.entries(GANDA)) { assert.ok(!by.has(buang), buang); assert.ok(by.has(ke), ke); }
   for (const [id, st] of Object.entries(STATUS_BERITA)) assert.equal(by.get(id).status, st, id);
-  for (const id of ['pj_0239', 'pj_0228', 'pj_0235']) assert.equal(by.get(id).status, 'beroperasi', id);
+  for (const id of ['pj_0241', 'pj_0228', 'pj_0230']) assert.equal(by.get(id).status, 'beroperasi', id);
 });
 
 test('kembar tegas: dua sumber digabung; fase, pemilik beda, atau sumber sama tidak', async () => {

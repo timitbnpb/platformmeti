@@ -6,7 +6,7 @@ import { t, angka } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
-import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml } from "/inti/komponen.js";
+import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml, jenisPemilikHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
@@ -78,7 +78,7 @@ const jumlahMw = (a) => a.reduce((s, r) => s + (r.mw || 0), 0);
 const fmtMw = (v) => (v == null ? `<span class="jm-bantu">-</span>` : `${N(v, v < 10 ? 1 : 0)} <span class="jm-pj-sat">MW</span>`);
 const dasTerlihat = (rows) => new Set(rows.map((r) => r.das).filter(Boolean));
 const selPem = (r) => {
-  if (!r.pem) return `<span class="jm-bantu">-</span>`;
+  if (!r.pem) return jenisPemilikHtml(r);
   const logo = logoOrgSatu(r.pemId, r.pem, r.pemilik && r.pemilik.logo);
   return `<span class="pb-pem">${logo ? `<img class="pb-logo" src="${esc(logo)}" alt="" width="22" height="22" loading="lazy" data-galat="hapus">` : ""}<span class="pb-pem-t"><span>${r.pemId ? tautOrg(r.pemId, r.pem) : esc(r.pem)}</span></span></span>`;
 };
@@ -368,7 +368,7 @@ function gambarAir() {
     bagian: [{ nilai: b.koef_m3_mwh, kelas: "ae2-b-" + b.id }], teks: `${N(b.koef_m3_mwh, 1)} (${N(b.rentang[0], 2)} - ${N(b.rentang[1], 1)})` }));
   const kartu = A.baris.map((b) => `<div class="ae2-s"><span class="ae2-air-l ae2-a-${b.id}">${svg(IKK[b.id === "pltu" ? "tampungan" : b.id === "pltp" ? "spi" : "hth"])}</span><p class="ae2-s-l">${esc(t("ae2.air." + b.id))} ${b.label === "hipotesis" ? buktiHtml("hipotesis", { tag: "span", fokus: true }) : `<span class="jm-pil">${esc(t("ae2.rujukan"))}</span>`}</p><p class="ae2-s-n"><b>${N(b.juta_m3_op, b.juta_m3_op < 10 ? 2 : 0)}</b><span>${esc(t("ae2.sat.jtm3"))}</span></p><p class="jm-bantu">${esc(t("ae2.air.k", { mw: N(b.mw_op), fk: N(b.fk * 100) }))}</p></div>`).join("")
     + `<div class="ae2-s"><span class="ae2-air-l ae2-a-h2">${svg('<circle cx="7" cy="12" r="3.6"/><circle cx="17" cy="12" r="3.6"/><path d="M10.6 12h2.8"/>')}</span><p class="ae2-s-l">${esc(t("ae2.air.h2"))} <span class="jm-pil">${esc(t("ae2.rujukan"))}</span></p><p class="ae2-s-n"><b>${N(h2.per_100kt_juta_m3, 1)}</b><span>${esc(t("ae2.sat.jtm3"))}</span></p><p class="jm-bantu">${esc(t("ae2.air.h2.k", { ton: N(h2.ton_per_tahun || 0), jt: N(h2.juta_m3 || 0, 4) }))}</p></div>`;
-  $("aeAir").innerHTML = `<div class="ae2-air"><div><p class="pt2-leg-j">${esc(t("ae2.air.int"))}</p>${batangHtml(baris, { label: t("ae2.ex.air") })}</div><div class="ae2-air-k">${kartu}</div></div>`;
+  $("aeAir").innerHTML = `<div class="ae2-air"><div><p class="pt2-leg-j">${esc(t("ae2.air.int"))}</p>${batangHtml(baris, { label: t("ae2.ex.air") })}</div><div class="ae2-air-k">${kartu}</div></div><p class="jm-bantu">${esc(t("ae2.air.asumsi"))} ${buktiHtml("hipotesis", { tag: "span", fokus: true })}</p>`;
   pasangBar($("aeAir"));
   const lis = $("aeAir").querySelectorAll(".jm-batang>li.jm-bar-b");
   A.baris.toSorted((a, b) => b.koef_m3_mwh - a.koef_m3_mwh).forEach((b, i) => {

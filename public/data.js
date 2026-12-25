@@ -2,12 +2,12 @@
    lisensi, halaman pemakai; unduh JSON langsung, CSV dikonversi di klien untuk larik datar; sitasi. Teks di kamus i18n (awalan kdt.). */
 import { esc, hantuHtml, ikon, debounce } from "/inti/umum.js";
 import { muatData, tampilGalat, ubinHtml } from "/analisis.js";
-import { t, bahasa, tanggal } from "/i18n.js";
+import { t, ada, bahasa, tanggal } from "/i18n.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { kabar, unduhBlob } from "/inti/aksi_ex.js";
 import { perLayar } from "/inti/paginasi.js";
 import { muatTeks, L, num, seksi, catatan, narasi, tabel, saatBahasa } from "/info_kerangka.js";
-import { keCsv, barisDari, bahanSitasi } from "/data_unduh.js";
+import { keCsv, barisDari, bahanSitasi, kolomTampil, teksSel } from "/data_unduh.js";
 import { kesegaranBagian, riwayatBagian } from "/data_kesegaran.js";
 
 const $ = (id) => document.getElementById(id);
@@ -15,7 +15,8 @@ let K = null, SEG = null, RW = null;
 const st = { q: "", tema: "" };
 const ikTema = (id) => K.tema.find((x) => x.id === id)?.ikon ?? "tabel";
 const cocok = (b, q) => !q || [b.berkas, b.judul.id, b.judul.en, b.deskripsi.id, b.deskripsi.en, b.sumber.nama, ...b.halaman].some((s) => s && String(s).toLowerCase().includes(q));
-const saring = () => K.berkas.filter((b) => (!st.tema || b.tema === st.tema) && cocok(b, st.q.trim().toLowerCase()));
+/* daftar awal tanpa tema Pelaku (ratusan berkas profil); muncul saat temanya dipilih atau saat mencari */
+const saring = () => K.berkas.filter((b) => (st.tema ? b.tema === st.tema : st.q.trim() || b.tema !== "pelaku") && cocok(b, st.q.trim().toLowerCase()));
 const sitasi = (b) => { const x = bahanSitasi(b, { origin: location.origin, akses: new Date().toISOString().slice(0, 10), bahasa: bahasa() }); return t("kdt.sit.fmt", { sumber: x.sumber, tahun: x.tahun, judul: x.judul, tgl: tanggal(x.tanggal), url: x.url, akses: tanggal(x.akses) }); };
 const ukuran = (n) => (n >= 1048576 ? `${num(n / 1048576, 1)} MB` : `${num(Math.max(1, Math.round(n / 1024)))} KB`);
 
@@ -27,16 +28,17 @@ function ubin() {
     { ikon: "csv", nilai: num(K.berkas.filter((b) => b.csv != null).length), label: t("kdt.u.csv"), href: "#katalog" },
     { ikon: "tag", nilai: num(new Set(K.berkas.map((b) => b.tema)).size), label: t("kdt.u.tema"), href: "#katalog" },
     { ikon: "tautan", nilai: num(new Set(K.berkas.flatMap((b) => b.halaman)).size), label: t("kdt.u.halaman"), href: "#katalog" },
-    { ikon: "perisai", nilai: num(K.jumlah_dikecualikan), label: t("kdt.u.kecuali"), href: "#kebijakan" },
   ]);
 }
 
 const sarHtml = () => {
-  const tema = [["", t("kdt.tema.semua"), "tabel", K.jumlah], ...K.tema.map((x) => [x.id, t("kdt.tema." + x.id), x.ikon, K.berkas.filter((b) => b.tema === x.id).length])].filter((x) => x[3] > 0);
+  const tema = [["", t("kdt.tema.semua"), "tabel", K.berkas.filter((b) => b.tema !== "pelaku").length], ...K.tema.map((x) => [x.id, t("kdt.tema." + x.id), x.ikon, K.berkas.filter((b) => b.tema === x.id).length])].filter((x) => x[3] > 0);
   return `<div class="kdt-tema" role="group" aria-label="${esc(t("kdt.tema.label"))}">${tema.map(([id, l, ik, n]) => `<button type="button" data-tema="${esc(id)}" aria-pressed="${id === st.tema}">${ikon(ik, 16)}<span>${esc(l)}</span><b>${esc(num(n))}</b></button>`).join("")}</div>
   <div class="jm-saring kdt-sar">${cariHtml({ id: "kdtQ", label: t("kdt.cari"), placeholder: t("kdt.cari.ph") })}${hitungHtml({ id: "kdtN", teks: "" })}${hapusHtml({ id: "kdtHapus", label: t("kdt.hapus") })}</div>`;
 };
 
+const UTAMA = [["kapasitas", "kapasitas_tren"], ["proyek", "proyek_terpadu"], ["peluang", "peluang"], ["keuangan", "keuangan"], ["karbon", "karbon"], ["regulasi", "regulasi"], ["bpp", "dokumen/kepmen-bpp-pembangkitan"]];
+const utamaHtml = () => `<h3 class="kdt-sub">${esc(t("kdt.utama.t"))}</h3><div class="kdt-dua">${UTAMA.map(([k, f]) => { const b = K.berkas.find((x) => x.berkas === f + ".json"); return b ? `<div><h4 class="kdt-sub">${esc(t("kdt.utama." + k))}</h4><p class="jm-bantu">${esc(t("kdt.utama." + k + ".d"))}</p>${unduhHtml(b)}</div>` : ""; }).join("")}</div><h3 class="kdt-sub">${esc(t("kdt.utama.semua"))}</h3><p class="jm-bantu">${esc(t("kdt.utama.pelaku"))}</p>`;
 const chip = (h) => `<a href="/${esc(h)}">${esc("/" + h)}</a>`;
 /* analisis Ruang Analisis yang membaca berkas ini (B50), dari katalog analisisnya sendiri */
 let AN = new Map();
@@ -56,7 +58,30 @@ function unduhHtml(b) {
   const nm = esc(b.berkas), judulJ = esc(t("kdt.json.u", { ukuran: ukuran(b.ukuran) }));
   const csv = b.csv == null ? "" : `<button type="button" data-csv="${nm}" aria-label="${esc(t("kdt.csv.u"))}: ${nm}">${ikon("csv", 14)}CSV</button>`;
   const sit = `<button type="button" data-sit="${nm}" aria-label="${esc(t("kdt.sit.salin"))}: ${nm}">${ikon("tag", 14)}${esc(t("kdt.sit.k"))}</button>`;
-  return `<div class="kdt-aksi"><a href="/data/${nm}" download title="${judulJ}" aria-label="${judulJ}: ${nm}">${ikon("unduh", 14)}JSON</a>${csv}${sit}</div>`;
+  const isiHtml = () => (b.csv == null ? "" : `<button type="button" data-isi="${esc(b.berkas)}" aria-label="${esc(t("kdt.isi.u"))}: ${esc(b.berkas)}">${ikon("tabel", 14)}${esc(t("kdt.isi.k"))}</button>`);
+  return `<div class="kdt-aksi">${isiHtml()}<a href="/data/${nm}" download title="${judulJ}" aria-label="${judulJ}: ${nm}">${ikon("unduh", 14)}JSON</a>${csv}${sit}</div>`;
+}
+/* isi satu kumpulan data sebagai tabel berpaginasi, tanpa mengunduh */
+async function bukaIsi(b) {
+  const d = document.createElement("dialog");
+  d.className = "jm-dlg kdt-dlg";
+  d.setAttribute("aria-labelledby", "kdtDlgJ");
+  d.innerHTML = `<div class="kdt-dlg-k"><h2 id="kdtDlgJ">${esc(L(b.judul))}</h2><button type="button" class="jm-ikon-saja" data-tutup aria-label="${esc(t("jm.tutup"))}">${ikon("tutup", 18)}</button></div><div id="kdtDlgT">${hantuHtml(5)}</div>`;
+  document.body.append(d);
+  d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-tutup]")) d.close(); });
+  d.addEventListener("close", () => d.remove());
+  d.showModal();
+  const wadah = d.querySelector("#kdtDlgT");
+  try {
+    const rows = barisDari(await muatData(b.berkas), b.csv);
+    const nama = (k) => { const u = "kdt.kol." + k; if (ada(u)) return t(u); const s = k.replaceAll("_", " ").replace(/\b(mwp?|gwh?|kwh|usd|idr|pln|ruptl|url)\b/g, (x) => ({ mw: "MW", mwp: "MWp", gw: "GW", gwh: "GWh", kwh: "kWh" })[x] ?? x.toUpperCase()); return s[0].toUpperCase() + s.slice(1); };
+    wadah.replaceChildren();
+    tabel(wadah, { baris: rows, per: 10, label: L(b.judul), kolom: kolomTampil(rows).map((k) => {
+      const angkaKah = rows.every((r) => r?.[k] == null || typeof r[k] === "number"), tahun = /tahun|year/.test(k);
+      return { k, label: nama(k), num: angkaKah, v: (r) => (typeof r?.[k] === "number" ? r[k] : teksSel(r?.[k]) || null),
+        f: (r) => { const x = teksSel(r?.[k]); return /^https?:\/\//.test(x) ? `<a href="${esc(x)}" target="_blank" rel="noopener noreferrer">${esc(new URL(x).hostname)}</a>` : esc(angkaKah && !tahun && x ? num(r[k], Number.isInteger(r[k]) ? 0 : 2) : /^[a-z]+([_-][a-z]+)*$/.test(x) ? (x[0].toUpperCase() + x.slice(1)).replace(/[_-]/g, " ") : x || "-"); } };
+    }) });
+  } catch { tampilGalat(wadah, () => { d.close(); bukaIsi(b); }); }
 }
 let csvFn = null;
 function pasangCsv() { // dipasang ulang sesudah tiap tabel baru agar terakhir berjalan dan menimpa CSV kolom mentah tabel
@@ -78,7 +103,6 @@ function isiTabel() {
     { k: "baris", label: t("kdt.k.baris"), num: true, v: (b) => b.baris, f: (b) => (b.baris == null ? `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_baris"))}">-</span>` : num(b.baris)) },
     { k: "sumber", label: t("kdt.k.sumber"), v: (b) => b.sumber.nama, f: (b) => (b.sumber.nama ? (b.sumber.url ? `<a href="${esc(b.sumber.url)}" target="_blank" rel="noopener noreferrer">${esc(b.sumber.nama)}</a>` : esc(b.sumber.nama)) : `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_sumber"))}">-</span>`) },
     { k: "dibangun", label: t("kdt.k.dibangun"), tengah: true, v: (b) => b.dibangun, f: (b) => (b.dibangun ? esc(tanggal(b.dibangun)) : `<span class="jm-bantu">-</span>`) },
-    { k: "lisensi", label: t("kdt.k.lisensi"), v: (b) => b.lisensi, f: (b) => (b.lisensi ? esc(b.lisensi) : `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_lisensi"))}">-</span>`) },
     { k: "halaman", label: t("kdt.k.halaman"), v: (b) => b.halaman.length, f: halHtml },
     { k: "unduh", label: t("kdt.k.unduh"), tengah: true, v: (b) => b.ukuran, f: unduhHtml },
   ] });
@@ -86,16 +110,17 @@ function isiTabel() {
 }
 
 function katalog() {
-  $("kdtKat").innerHTML = seksi({ id: "katalog", ik: "tabel", topik: t("kdt.kat.t"), judul: t("kdt.kat.j", { n: num(K.jumlah) }), turunan: false, sub: t("kdt.kat.s"), csv: true, isi: `${sarHtml()}<div id="kdtTabel"></div>` });
+  $("kdtKat").innerHTML = seksi({ id: "katalog", ik: "tabel", topik: t("kdt.kat.t"), judul: t("kdt.kat.j", { n: num(K.jumlah) }), turunan: false, sub: t("kdt.kat.s"), csv: true, isi: `${utamaHtml()}${sarHtml()}<div id="kdtTabel"></div>` });
   isiTabel();
   const ex = $("katalog");
   pasangCsv();
   const ulang = debounce(() => isiTabel(), 150);
   ex.addEventListener("input", (e) => { if (e.target.id === "kdtQ") { st.q = e.target.value; ulang(); } });
   ex.addEventListener("click", async (e) => {
-    const tm = e.target.closest("[data-tema]"), hp = e.target.closest("#kdtHapus"), c = e.target.closest("[data-csv]"), s = e.target.closest("[data-sit]");
+    const tm = e.target.closest("[data-tema]"), hp = e.target.closest("#kdtHapus"), c = e.target.closest("[data-csv]"), s = e.target.closest("[data-sit]"), li = e.target.closest("[data-isi]");
     if (tm) { st.tema = tm.dataset.tema; for (const b of ex.querySelectorAll("[data-tema]")) b.setAttribute("aria-pressed", String(b.dataset.tema === st.tema)); ulang(); }
     else if (hp) { st.q = ""; st.tema = ""; $("kdtQ").value = ""; for (const b of ex.querySelectorAll("[data-tema]")) b.setAttribute("aria-pressed", String(b.dataset.tema === "")); isiTabel(); }
+    else if (li) bukaIsi(K.berkas.find((x) => x.berkas === li.dataset.isi));
     else if (s) { const b = K.berkas.find((x) => x.berkas === s.dataset.sit); try { await navigator.clipboard.writeText(sitasi(b)); kabar(t("kdt.sit.disalin")); } catch { kabar(sitasi(b)); } }
     else if (c) {
       const b = K.berkas.find((x) => x.berkas === c.dataset.csv); c.disabled = true;
@@ -114,9 +139,7 @@ function sitasiBagian() {
 }
 
 function kebijakan() {
-  const alasan = {};
-  for (const d of K.dikecualikan) alasan[d.alasan] = (alasan[d.alasan] || 0) + 1;
-  $("kdtKeb").innerHTML = seksi({ id: "kebijakan", ik: "perisai", topik: t("kdt.keb.t"), judul: t("kdt.keb.j", { n: num(K.jumlah_dikecualikan) }), turunan: false, sub: t("kdt.keb.s"), isi: `${narasi(L(K.kebijakan))}<ul class="kdt-ket">${K.daftar_tolak_diperiksa ? `<li class="kdt-pil kdt-p-ok">${esc(t("kdt.keb.tolak_ya"))}</li>` : `<li class="kdt-pil kdt-p-warn">${esc(t("kdt.keb.tolak_tidak"))}</li>`}</ul><ul class="kdt-ex">${Object.entries(alasan).map(([a, n]) => `<li><span>${esc(t("kdt.alasan." + a))}</span><b>${esc(num(n))}</b></li>`).join("")}</ul>` });
+  $("kdtKeb").innerHTML = seksi({ id: "kebijakan", ik: "perisai", topik: t("kdt.keb.t"), judul: t("kdt.keb.t"), turunan: false, isi: narasi(L(K.kebijakan)) });
 }
 
 function terkait() {

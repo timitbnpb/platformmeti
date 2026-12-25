@@ -1,0 +1,510 @@
+{
+ "baris": [
+  {
+   "id": "lp-bd-tambang-saringan",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Penghambat PLTS di lahan tambang batu bara Indonesia, kajian 2026",
+    "en": "What rules out solar on Indonesian coal mine land, 2026 study",
+    "zh": "2026年研究：印尼煤矿用地建光伏的主要限制"
+   },
+   "tanya": {
+    "id": "Faktor apa yang paling banyak menggugurkan lahan tambang batu bara untuk PLTS?",
+    "en": "Which factors rule out most coal mine sites for solar?",
+    "zh": "哪些因素淘汰了最多的煤矿光伏场址？"
+   },
+   "inti": {
+    "id": "area tambang gugur karena jauh dari gardu induk",
+    "en": "of mine polygons fail on substation distance",
+    "zh": "矿区因距变电站过远被淘汰"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Spatial Analysis of Coal Mining Lands for Renewable Energy Repurposing in Southeast Asia, Bank Dunia, 2026, Tabel 4. Jenis angka: analisis spasial atas 1.331 poligon tambang batu bara Indonesia (370.665 ha). Satu area bisa gugur oleh beberapa faktor, jadi persennya tidak dijumlah. Sesudah seluruh saringan tersisa 124 area (103.363 ha) yang berpotensi untuk PLTS. Ini saringan awal, bukan uji kelayakan tapak.",
+    "en": "Source: Spatial Analysis of Coal Mining Lands for Renewable Energy Repurposing in Southeast Asia, World Bank, 2026, Table 4. Spatial analysis of 1,331 Indonesian coal mine polygons (370,665 ha). One site can fail several factors, so shares do not add up. After all filters 124 sites (103,363 ha) remain potentially suitable for solar. A first screening, not a site feasibility study.",
+    "zh": "来源：世界银行《东南亚煤矿用地可再生能源再利用空间分析》，2026年，表4。对印尼1,331个煤矿多边形（370,665公顷）的空间分析。同一场址可能因多项因素被淘汰，比例不可相加。全部筛选后仍有124个场址（103,363公顷）具备光伏潜力。此为初步筛选，并非场址可行性研究。"
+   },
+   "laporan": "bank-dunia-lahan-tambang-sea-2026",
+   "hlm": 22,
+   "tautan": [
+    "/transisi-pltu",
+    "/surya",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-bd-rentan-batubara",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Provinsi paling rentan bila batu bara dikurangi, kajian 2025",
+    "en": "Provinces most exposed to a coal phase-down, 2025 study",
+    "zh": "2025年研究：退煤最脆弱的省份"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang paling rentan bila batu bara dikurangi?",
+    "en": "Which provinces are most vulnerable to a coal phase-down?",
+    "zh": "哪些省份在减煤时最脆弱？"
+   },
+   "inti": {
+    "id": "skor kerentanan tertinggi, Kalimantan Timur",
+    "en": "highest vulnerability score, East Kalimantan",
+    "zh": "最高脆弱性得分（东加里曼丹）"
+   },
+   "satuan": {
+    "id": "skor indeks",
+    "en": "index score",
+    "zh": "指数得分"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Spatial Analysis of Coal Transition Vulnerability in Indonesia, Bank Dunia, 2025, Tabel A1. Jenis angka: indeks gabungan buatan penulis dari paparan, kepekaan, dan kemampuan beradaptasi untuk provinsi yang punya tambang atau PLTU batu bara. Ditampilkan sepuluh skor tertinggi. Kemampuan beradaptasi yang tinggi menurunkan kerentanan. Skor bersifat relatif antardaerah, bukan ramalan dampak.",
+    "en": "Source: Spatial Analysis of Coal Transition Vulnerability in Indonesia, World Bank, 2025, Table A1. A composite index built by the authors from exposure, sensitivity and adaptive capacity for provinces with coal mines or coal plants. The ten highest scores are shown. Higher adaptive capacity lowers vulnerability. Scores are relative between regions, not an impact forecast.",
+    "zh": "来源：世界银行《印尼煤炭转型脆弱性空间分析》，2025年，表A1。作者以暴露度、敏感性和适应能力构建的综合指数，覆盖有煤矿或燃煤电厂的省份；此处列出得分最高的十个。适应能力越高，脆弱性越低。得分为地区间相对值，并非影响预测。"
+   },
+   "laporan": "bank-dunia-idn-batubara-2025",
+   "hlm": 38,
+   "tautan": [
+    "/transisi-pltu",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-iklim-pdrb-tambang-tutup",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Penurunan PDRB bila tambang batu bara tutup, simulasi 2025",
+    "en": "Output lost if coal mines close, 2025 model",
+    "zh": "2025年模拟：煤矿关闭的省级产出损失"
+   },
+   "tanya": {
+    "id": "Seberapa besar PDRB provinsi turun bila tambang tutup tanpa kebijakan pemulihan?",
+    "en": "How far would provincial output fall if mines close with no recovery policy?",
+    "zh": "若煤矿关闭且无复苏政策，各省产出下降多少？"
+   },
+   "inti": {
+    "id": "perubahan PDRB Kalimantan Timur tanpa kebijakan pemulihan",
+    "en": "East Kalimantan output change with no recovery policy",
+    "zh": "无复苏政策时东加里曼丹的产出变化"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Coal Transition Impacts and the Approach to Inclusive Just Transition Policies in Indonesia, IISD, 2025, Tabel 2. Jenis angka: simulasi input-output antarwilayah, bukan data kejadian. Skenario 1: tambang tutup tanpa pemulihan. Skenario pemulihan tidak digambar karena pertumbuhan PDRB-nya dipasang sebagai target belanja, bukan hasil hitungan. Angka lapangan kerja tidak ditampilkan karena grafik dan tabel laporan saling berbeda.",
+    "en": "Source: Coal Transition Impacts and the Approach to Inclusive Just Transition Policies in Indonesia, IISD, 2025, Table 2. An interregional input-output simulation, not observed data. Scenario 1: mines close with no recovery. Recovery scenarios are not drawn because their output growth is set as the spending target, not a result. Job figures are left out because the report's chart and table disagree.",
+    "zh": "来源：国际可持续发展研究所（IISD）《印尼煤炭转型影响与包容性公正转型政策》，2025年，表2。区域间投入产出模拟，并非实测数据。情景1：煤矿关闭且无复苏措施。复苏情景未绘出，因其产出增长是设定的支出目标，并非测算结果。就业数字因报告图表与表格不一致而未采用。"
+   },
+   "laporan": "un-iklim-iisd-justcoal2025",
+   "hlm": 30,
+   "tautan": [
+    "/transisi-pltu",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-iklim-dukungan-energi",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Ke mana dukungan pemerintah untuk energi mengalir, 2016-2020",
+    "en": "Where government energy support went, 2016-2020",
+    "zh": "2016-2020年政府能源支持流向"
+   },
+   "tanya": {
+    "id": "Berapa dukungan pemerintah untuk tiap sektor energi sepanjang 2016 sampai 2020?",
+    "en": "How much government support went to each energy sector in 2016-2020?",
+    "zh": "2016至2020年各能源部门获得多少政府支持？"
+   },
+   "inti": {
+    "id": "dukungan terhitung lima tahun; energi terbarukan di bawah 1%",
+    "en": "five-year quantified total; renewables under 1%",
+    "zh": "五年可量化支持总额，可再生能源不足1%"
+   },
+   "satuan": {
+    "id": "Rp triliun",
+    "en": "Rp trillion",
+    "zh": "万亿印尼盾"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia's Energy Support Measures, IISD, 2022, Tabel 1 sampai 5. Jenis angka: hitungan IISD untuk tahun anggaran 2016 sampai 2020, mencakup transfer langsung, pajak yang tidak dipungut, dan dukungan harga. Ini data lama. Listrik sebagian besar berbasis fosil. Kendaraan listrik (Rp19 miliar pada 2020) tidak digambar. Banyak insentif tidak bisa dihitung, jadi nilainya batas bawah.",
+    "en": "Source: Indonesia's Energy Support Measures, IISD, 2022, Tables 1 to 5. IISD estimates for fiscal years 2016 to 2020 covering direct transfers, forgone tax and price support. Older data. Electricity is mostly fossil based. Electric vehicles (Rp19 billion in 2020) are not drawn. Many incentives could not be quantified, so values are a lower bound.",
+    "zh": "来源：IISD《印尼能源支持措施》，2022年，表1至5。IISD对2016至2020财年的估算，包括直接转移、税收减免和价格支持。数据较早。电力支持主要对应化石发电。电动汽车（2020年190亿印尼盾）未绘出。许多激励无法量化，故数值为下限。"
+   },
+   "laporan": "un-iklim-iisd-support2022",
+   "hlm": 5,
+   "tautan": [
+    "/kebijakan",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-iklim-subsidi-bbm-lpg",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Subsidi dan kompensasi BBM dan LPG, 2021-2024",
+    "en": "Fuel and LPG subsidies and compensation, 2021-2024",
+    "zh": "2021-2024年燃油与液化气补贴及补偿"
+   },
+   "tanya": {
+    "id": "Berapa biaya menahan harga BBM dan LPG tiap tahun sepanjang 2021 sampai 2024?",
+    "en": "What did holding down fuel and LPG prices cost each year in 2021-2024?",
+    "zh": "2021至2024年压低油气价格每年花费多少？"
+   },
+   "inti": {
+    "id": "empat pos ini pada tahun anggaran 2024",
+    "en": "these four items in fiscal year 2024",
+    "zh": "2024财年这四项合计"
+   },
+   "satuan": {
+    "id": "Rp triliun",
+    "en": "Rp trillion",
+    "zh": "万亿印尼盾"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Energy Support Measures in Indonesia by Energy Source, Data and References Annex, IISD, 2026; angka asal Kementerian Keuangan. Jenis angka: data tahun anggaran, nilai nominal. Empat pos: subsidi LPG 3 kg, subsidi BBM, subsidi minyak tanah, dan kompensasi kepada Pertamina dan AKR atas harga jual yang diatur. Kompensasi dibayar belakangan sehingga bisa terkait pemakaian tahun sebelumnya. Bukan seluruh dukungan energi.",
+    "en": "Source: Energy Support Measures in Indonesia by Energy Source, Data and References Annex, IISD, 2026; figures from the Ministry of Finance. Fiscal year data, nominal values. Four items: 3 kg LPG subsidy, fuel subsidy, kerosene subsidy, and compensation to Pertamina and AKR for regulated prices. Compensation is paid in arrears and may relate to earlier consumption. Not the whole of energy support.",
+    "zh": "来源：IISD《印尼分能源类型支持措施：数据与参考附录》，2026年；原始数据来自财政部。财年名义值数据。四项为：3公斤液化气补贴、燃油补贴、煤油补贴，以及因限价向Pertamina和AKR支付的补偿。补偿为事后支付，可能对应此前年度消费。并非全部能源支持。"
+   },
+   "laporan": "un-iklim-iisd-annex2026",
+   "hlm": 34,
+   "tautan": [
+    "/kebijakan",
+    "/gas"
+   ]
+  },
+  {
+   "id": "lp-iklim-kompor-induksi",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Biaya masak bulanan: induksi lawan LPG bersubsidi, 2025",
+    "en": "Monthly cooking cost: induction vs subsidised LPG, 2025",
+    "zh": "2025年月度炊事成本：电磁炉与补贴液化气"
+   },
+   "tanya": {
+    "id": "Pada daya listrik berapa kompor induksi lebih murah daripada LPG bersubsidi?",
+    "en": "At which power connection is induction cheaper than subsidised LPG?",
+    "zh": "在哪种用电容量下电磁炉比补贴液化气便宜？"
+   },
+   "inti": {
+    "id": "sebulan untuk induksi pada daya 450 VA",
+    "en": "a month for induction on a 450 VA connection",
+    "zh": "450 VA用户使用电磁炉的月成本"
+   },
+   "satuan": {
+    "id": "Rp ribu per bulan",
+    "en": "Rp thousand per month",
+    "zh": "千印尼盾/月"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia's Next Cooking Transition, IISD, 2025, Tabel 8. Jenis angka: hitungan penulis untuk energi setara 11,4 kg LPG (89,1 kWh) sebulan dengan tarif PLN 2024. Hanya biaya energi, belum termasuk kompor, panci, dan tambah daya. Tabel ini memakai Rp495 per kWh untuk 450 VA, sedangkan tabel tarif di laporan menulis Rp415. LPG tanpa subsidi dihitung Rp182.400.",
+    "en": "Source: Indonesia's Next Cooking Transition, IISD, 2025, Table 8. Authors' calculation for energy equal to 11.4 kg of LPG (89.1 kWh) a month at 2024 PLN tariffs. Energy cost only, excluding stove, cookware and capacity upgrade. The table uses Rp495 per kWh for 450 VA while the report's tariff table gives Rp415. Unsubsidised LPG is put at Rp182,400.",
+    "zh": "来源：IISD《印尼下一步炊事转型》，2025年，表8。作者按每月相当于11.4公斤液化气（89.1千瓦时）的能量和2024年PLN电价计算。仅含能源成本，不含炉具、锅具和增容。该表对450 VA采用每千瓦时495印尼盾，而报告电价表为415印尼盾。无补贴液化气按182,400印尼盾计。"
+   },
+   "laporan": "un-iklim-iisd-cooking2025",
+   "hlm": 33,
+   "tautan": [
+    "/gas",
+    "/akses-energi"
+   ]
+  },
+  {
+   "id": "lp-bd-investasi-transisi-pln",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Kebutuhan dana prioritas transisi energi PLN sampai 2034",
+    "en": "PLN energy transition priority investment to 2034",
+    "zh": "至2034年PLN能源转型重点投资需求"
+   },
+   "tanya": {
+    "id": "Untuk apa dana prioritas transisi energi sampai 2034 dibutuhkan?",
+    "en": "What is the energy transition priority investment to 2034 needed for?",
+    "zh": "至2034年的转型重点投资用于何处？"
+   },
+   "inti": {
+    "id": "total kebutuhan investasi prioritas sampai 2034",
+    "en": "total priority investment need to 2034",
+    "zh": "至2034年重点投资总需求"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Accelerating Indonesia's Clean Energy Transition Program (Phase 1), Report and Recommendation of the President, Bank Pembangunan Asia, 2025. Jenis angka: proyeksi kebutuhan, bukan dana yang sudah tersedia. Beban dasar terbarukan mencakup air dan panas bumi; terbarukan variabel mencakup surya dan bayu. Laporan memperkirakan 80% pembiayaan pengembangan energi terbarukan perlu melibatkan swasta.",
+    "en": "Source: Accelerating Indonesia's Clean Energy Transition Program (Phase 1), Report and Recommendation of the President, Asian Development Bank, 2025. Projected need, not committed money. Renewable baseload covers hydro and geothermal; variable renewables cover solar and wind. The report expects 80% of renewable development financing to involve the private sector.",
+    "zh": "来源：亚洲开发银行《印尼清洁能源转型加速规划（第一阶段）》行长报告与建议书，2025年。数据为预计需求，并非已落实资金。可再生基荷含水电和地热；波动性可再生含光伏和风电。报告预计可再生能源开发融资的80%需私营部门参与。"
+   },
+   "laporan": "bank-dunia-adb-rrp-pln-2025",
+   "hlm": 11,
+   "tautan": [
+    "/investasi",
+    "/target",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-bd-dana-program-pln",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "wafel",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Siapa mendanai program energi bersih PLN 2026-2031",
+    "en": "Who funds PLN's clean energy programme, 2026-2031",
+    "zh": "2026-2031年PLN清洁能源规划由谁出资"
+   },
+   "tanya": {
+    "id": "Dari mana dana program transisi PLN senilai 1,6 miliar dolar itu berasal?",
+    "en": "Where does the money for PLN's USD 1.6 billion programme come from?",
+    "zh": "PLN这项16亿美元规划的资金从何而来？"
+   },
+   "inti": {
+    "id": "ditanggung PLN sendiri",
+    "en": "paid by PLN itself",
+    "zh": "由PLN自筹"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Accelerating Indonesia's Clean Energy Transition Program (Phase 1), Report and Recommendation of the President, Bank Pembangunan Asia, 2025, Tabel 4. Jenis angka: rencana pembiayaan 2026 sampai 2031, total US$1.608 juta, bukan realisasi. KfW dan AFD mendanai secara paralel. Lainnya: tiga pinjaman dana hijau ASEAN masing-masing US$10 juta dan hibah US$3 juta.",
+    "en": "Source: Accelerating Indonesia's Clean Energy Transition Program (Phase 1), Report and Recommendation of the President, Asian Development Bank, 2025, Table 4. Financing plan for 2026 to 2031, USD 1,608 million in total, not actual disbursement. KfW and AFD finance in parallel. Other: three ASEAN green facility loans of USD 10 million each and a USD 3 million grant.",
+    "zh": "来源：亚洲开发银行《印尼清洁能源转型加速规划（第一阶段）》行长报告与建议书，2025年，表4。2026至2031年融资计划，总额16.08亿美元，并非实际拨付。KfW与AFD为平行融资。其他：三笔各1000万美元的东盟绿色基金贷款和300万美元赠款。"
+   },
+   "laporan": "bank-dunia-adb-rrp-pln-2025",
+   "hlm": 17,
+   "tautan": [
+    "/investasi",
+    "/transaksi"
+   ]
+  },
+  {
+   "id": "lp-bd-industri-investasi",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "jembatan",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Modal menekan emisi industri Indonesia menurut jenis tindakan",
+    "en": "Capital to cut Indonesian industry emissions, by measure",
+    "zh": "按措施划分的印尼工业减排投资"
+   },
+   "tanya": {
+    "id": "Berapa modal peralatan untuk menekan emisi industri, dan paling banyak untuk apa?",
+    "en": "How much equipment capital does industrial decarbonisation need, and for what?",
+    "zh": "工业脱碳需多少设备投资，主要投向哪里？"
+   },
+   "inti": {
+    "id": "total modal peralatan, skenario model",
+    "en": "total equipment capital, modelled scenario",
+    "zh": "设备投资总额（模型情景）"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Industrial Decarbonization in East Asia, Bank Dunia, 2025, Gambar 3.27. Jenis angka: proyeksi model menuju 2050, hanya modal peralatan, sekitar 9% PDB Indonesia 2022. Jumlah label tiap langkah 123, total tertulis sekitar 122 karena pembulatan. CCUS berarti penangkapan, pemakaian, dan penyimpanan karbon.",
+    "en": "Source: Industrial Decarbonization in East Asia, World Bank, 2025, Figure 3.27. Model projection to 2050, equipment capital only, about 9% of Indonesia's 2022 GDP. The step labels add to 123 while the stated total is about 122 because of rounding. CCUS means carbon capture, utilisation and storage.",
+    "zh": "来源：世界银行《东亚工业脱碳》，2025年，图3.27。面向2050年的模型预测，仅含设备投资，约占印尼2022年GDP的9%。各步标注之和为123，文中总额约122，系四舍五入。CCUS指碳捕集、利用与封存。"
+   },
+   "laporan": "bank-dunia-industri-eap-2025",
+   "hlm": 101,
+   "tautan": [
+    "/industri",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bd-industri-biaya-tekan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Biaya per ton emisi industri Indonesia yang dipangkas",
+    "en": "Cost per tonne of Indonesian industrial emissions cut",
+    "zh": "印尼工业每吨减排成本"
+   },
+   "tanya": {
+    "id": "Tindakan industri mana yang menghemat uang dan mana yang paling mahal per ton emisi?",
+    "en": "Which industrial measures save money and which cost most per tonne?",
+    "zh": "哪些工业措施省钱，哪些每吨减排最贵？"
+   },
+   "inti": {
+    "id": "per ton untuk efisiensi; minus berarti hemat",
+    "en": "per tonne for efficiency; negative means savings",
+    "zh": "能效措施每吨成本，负值表示节省"
+   },
+   "satuan": {
+    "id": "USD per ton CO2",
+    "en": "USD per tonne CO2",
+    "zh": "美元/吨CO2"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Industrial Decarbonization in East Asia, Bank Dunia, 2025, Tabel 3.2. Jenis angka: hitungan model dengan umur alat 30 tahun, suku diskonto 7%, dan harga karbon US$50 per ton yang sudah masuk biaya energi. Modal disetahunkan lalu dijumlah dengan selisih biaya energi. Angka minus berarti penghematan.",
+    "en": "Source: Industrial Decarbonization in East Asia, World Bank, 2025, Table 3.2. Model calculation with 30-year equipment life, 7% discount rate and a USD 50 per tonne carbon price included in energy costs. Annualised capital plus the change in energy cost. Negative values are savings.",
+    "zh": "来源：世界银行《东亚工业脱碳》，2025年，表3.2。模型测算：设备寿命30年，折现率7%，能源成本含每吨50美元碳价。年化资本成本加能源成本变化；负值表示节省。"
+   },
+   "laporan": "bank-dunia-industri-eap-2025",
+   "hlm": 105,
+   "tautan": [
+    "/industri",
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-bd-panasbumi-tahap",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Biaya tiap tahap proyek panas bumi 50 MW, acuan 2012",
+    "en": "Cost by phase of a 50 MW geothermal project, 2012 guide",
+    "zh": "2012年指南：50兆瓦地热项目分阶段成本"
+   },
+   "tanya": {
+    "id": "Tahap mana yang paling mahal dan paling tidak pasti pada proyek panas bumi?",
+    "en": "Which geothermal project phase is costliest and least certain?",
+    "zh": "地热项目哪个阶段最贵、最不确定？"
+   },
+   "inti": {
+    "id": "total perkiraan tengah seluruh tahap",
+    "en": "total mid estimate across all phases",
+    "zh": "各阶段中位估算总额"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "USD million",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Geothermal Handbook: Planning and Financing Power Generation, ESMAP Bank Dunia, 2012, Tabel 1.6. Jenis angka: perkiraan indikatif biaya rendah, tengah, dan tinggi untuk pembangkit 50 MW. Total rendah US$142 juta, tinggi US$274 juta (US$2,8 sampai 5,5 juta per MW). Harga sekitar 2012; pakai untuk melihat susunan biaya, bukan harga sekarang.",
+    "en": "Source: Geothermal Handbook: Planning and Financing Power Generation, World Bank ESMAP, 2012, Table 1.6. Indicative low, medium and high estimates for a 50 MW plant. Totals run from USD 142 million to 274 million (USD 2.8 to 5.5 million per MW). Prices of about 2012: use for the cost structure, not current prices.",
+    "zh": "来源：世界银行ESMAP《地热手册：发电规划与融资》，2012年，表1.6。50兆瓦电站的低、中、高指示性估算。总额1.42亿至2.74亿美元（每兆瓦280万至550万美元）。价格约为2012年水平，适合看成本结构，不代表现价。"
+   },
+   "laporan": "bank-dunia-panasbumi-handbook-2012",
+   "hlm": 53,
+   "tautan": [
+    "/panas-bumi",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bd-mineral-asean",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_bankdunia.json"
+   ],
+   "judul": {
+    "id": "Porsi ASEAN atas mineral dunia menurut kajian 2025",
+    "en": "ASEAN share of world minerals, 2025 study",
+    "zh": "2025年研究：东盟在全球矿产中的占比"
+   },
+   "tanya": {
+    "id": "Mineral transisi mana yang porsi ASEAN-nya besar di cadangan dan produksi dunia?",
+    "en": "For which transition minerals is ASEAN large in reserves and output?",
+    "zh": "东盟在哪些转型矿产的储量和产量中占比大？"
+   },
+   "inti": {
+    "id": "produksi nikel dunia berasal dari ASEAN",
+    "en": "of world nickel output comes from ASEAN",
+    "zh": "全球镍产量来自东盟"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Decarbonising Southeast Asia's Hard-to-Abate and High-Emitting Sectors, ERIA dan Bank Pembangunan Asia, 2025, Tabel 3.2, mengutip Wiratama Bhaskara (2025). Jenis angka: data porsi dunia; tahun data tidak ditulis di tabel. Hanya mineral yang punya kedua angka ditampilkan. Kobalt, bauksit, dan timah yang datanya hanya sebelah tidak digambar.",
+    "en": "Source: Decarbonising Southeast Asia's Hard-to-Abate and High-Emitting Sectors, ERIA and Asian Development Bank, 2025, Table 3.2, citing Wiratama Bhaskara (2025). World shares; the table does not state the data year. Only minerals with both figures are shown, so cobalt, bauxite and tin, which have one side only, are not drawn.",
+    "zh": "来源：东盟与东亚经济研究院（ERIA）和亚洲开发银行《东南亚难减排与高排放部门脱碳》，2025年，表3.2，引自Wiratama Bhaskara（2025）。全球占比数据，表中未注明数据年份。仅列出两项数据齐全的矿产，只有单项数据的钴、铝土矿和锡未绘出。"
+   },
+   "laporan": "bank-dunia-adb-dekarbon-asean-2025",
+   "hlm": 152,
+   "tautan": [
+    "/rantai-global",
+    "/baterai-ev"
+   ]
+  }
+ ]
+}

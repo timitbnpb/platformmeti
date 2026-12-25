@@ -20,14 +20,14 @@ test("target.json: sumber, target, seri realisasi, kapasitas, celah EST konsiste
   for (const k of Object.keys(rukn)) assert.ok(rukn[k] >= rukn[String(k - 1)] || k === "2025", k); // tidak turun
   for (const [nama, seri] of Object.entries(d.realisasi)) for (const r of seri) { assert.ok(ids.has(r.sumber_id), nama); assert.ok(r.tahun >= 2015 && r.nilai > 0 && r.nilai < 100, nama + r.tahun); }
   assert.equal(d.realisasi.pembangkitan_ebt_persen.length, 10);
-  assert.deepEqual(d.kapasitas_ebt.map((k) => k.tahun), [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]);
+  assert.deepEqual(d.kapasitas_ebt.map((k) => k.tahun), [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]); // 2025 dari Lakin EBTKE (E-36)
   for (const k of d.kapasitas_ebt) {
     assert.ok(ids.has(k.sumber_id)); const j = k.hidro_mw + k.panas_bumi_mw + k.surya_mw + k.bayu_mw + k.bioenergi_mw;
     assert.ok(Math.abs(j - k.total_ebt_mw) < 0.02, "jumlah " + k.tahun);
   }
   assert.ok(Math.abs(d.kapasitas_ebt[5].total_ebt_mw / 1000 - d.kapasitas_ebt_gw_esdm["2020"]) < 0.05); // cocok Lakin 10,46 GW
   for (const c of d.celah) { assert.equal(c.label, "EST"); if (c.metode === "proksi") assert.ok(c.celah_mw.rendah > c.celah_mw.dasar && c.celah_mw.dasar > c.celah_mw.tinggi); }
-  const r = d.celah.find((c) => c.target_id === "ruptl-2034-kapasitas"); assert.equal(r.celah_mw, 42569); assert.equal(r.per_tahun_mw, 4256.9);
+  const r = d.celah.find((c) => c.target_id === "ruptl-2034-kapasitas"); assert.equal(r.celah_mw, 41263); assert.equal(r.per_tahun_mw, 4584.8); // 42.569 dikurangi yang terbangun 2025, dibagi 9 tahun (E-36)
 });
 
 test("kelistrikan.json: 38 provinsi, sumber per angka, wilayah PLN jumlah cocok total", () => {

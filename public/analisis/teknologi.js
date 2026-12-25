@@ -2,6 +2,9 @@ import { n, TEK, nama, num, jumlah, persen, median, turun, kelompok } from "./al
 
 export const hitung = {
   "potensi-terpakai": (d, p = {}) => {
+    /* nasional: potensi ESDM 2026 (media) dan kapasitas LAKIN 2025; provinsi: RUEN 2015 dan HEESI 2025 */
+    const esdm = !p.provinsi && d["peluang.json"].meta?.potensi_nasional_esdm;
+    const lakin = new Map(esdm ? d["angka_kunci.json"]?.angka.map((x) => [x.id, x.nilai]) : []);
     const prov = d["peluang.json"].baris.filter((x) => !p.provinsi || x.kode === p.provinsi);
     const pot = (k) => jumlah(prov, (x) => x.potensi?.[k]?.mw);
     /* RUEN memberi potensi PLTA sebagian provinsi hanya per kelompok: dijumlah sekali per kelompok, dan hanya pada angka nasional */
@@ -10,13 +13,13 @@ export const hitung = {
     /* HEESI menggabung PLTA dan mikrohidro pada angka terpasang, jadi potensinya ikut digabung */
     const POT = { surya: pot("surya"), hidro: hidroAda ? pot("hidro") + pot("mikrohidro") + jumlah(kelompokHidro) : 0, "panas-bumi": pot("panas_bumi"), bioenergi: pot("bioenergi"), bayu: pot("bayu") };
     const baris = [["surya", "surya"], ["hidro", "hidro"], ["panas_bumi", "panas-bumi"], ["bioenergi", "bioenergi"], ["bayu", "bayu"]].map(([k, t]) => {
-      const pas = jumlah(prov, (x) => x.terpasang?.[k]?.mw);
-      return { label: nama(TEK, t), pot: POT[t] / 1000, pas, v: persen(pas, POT[t]) };
+      const pas = lakin.get("kapasitas_" + k) ?? jumlah(prov, (x) => x.terpasang?.[k]?.mw), pot = esdm ? esdm.gw[k] * 1000 : POT[t];
+      return { label: nama(TEK, t), pot: pot / 1000, pas, v: persen(pas, pot) };
     }).filter((x) => x.pot > 0);
     return {
       baris: turun(baris),
       kolom: [{ k: "v", judul: n("Terpakai (%)", "Used (%)", "利用率（%）"), d: 2 }, { k: "pot", judul: n("Potensi (GW)", "Potential (GW)", "潜力（GW）"), d: 1 }, { k: "pas", judul: n("Terpasang (MW)", "Installed (MW)", "装机（MW）"), d: 0 }],
-      ringkas: { nilai: persen(jumlah(baris, (x) => x.pas), jumlah(baris, (x) => x.pot * 1000)) },
+      ringkas: { nilai: persen(jumlah(baris, (x) => x.pas), jumlah(baris, (x) => x.pot * 1000)), nama: esdm ? n("potensi ESDM 2026, dilaporkan media", "ESDM 2026 potential, as reported by media", "能矿部 2026 年潜力（媒体报道）") : n("data 2015, totalnya jauh di bawah angka ESDM 2026", "2015 data, the total is far below the 2026 ESDM figure", "2015 年数据，总量远低于能矿部 2026 年数字") },
     };
   },
   /* angka utama ESDM, IRENA pembanding bernama (keputusan E-15) */

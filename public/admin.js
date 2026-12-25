@@ -80,7 +80,7 @@ function jalan() {
 
   /* ---------- rangka dan tab ---------- */
 
-  /* Satu navigasi di semua lebar (pola Sistem Pabrik): kelompok bisa dilipat dan diingat; di layar sempit isinya pindah ke laci <dialog>. */
+  /* Satu navigasi di semua lebar: kelompok bisa dilipat dan diingat; di layar sempit isinya pindah ke laci <dialog>. */
   const LIPAT = "jm-adm-lipat";
   const lipatan = () => { try { return JSON.parse(localStorage.getItem(LIPAT)) || []; } catch (e) { return []; } };
   const sisiHtml = () => `<p class="jm-sisi-merek"><img src="/img/logo-meti-tanda.png" alt="" width="32" height="32"><b>${esc(t("adm.merek"))}</b></p>` + MENU.map(([m, kunci, ik]) => `<details class="jm-sisi-grup" data-grup="${m}"${lipatan().includes(m) && m !== menuDari(tab) ? "" : " open"}><summary class="jm-sisi-j">${ikon(ik, 18)}<span>${esc(t(kunci))}</span></summary>${TAB.filter((x) => x[3] === m).map(([k, kt, ikt]) => `<button type="button" class="jm-sisi-t" id="sk-${k}" data-sk="${k}"${k === tab ? ' aria-current="page"' : ""}>${ikon(ikt, 18)}<span>${esc(t(kt))}</span></button>`).join("")}</details>`).join("") + '<div class="jm-sisi-kaki" id="sisiKaki"></div>';

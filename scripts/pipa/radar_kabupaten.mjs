@@ -102,7 +102,7 @@ export function bangun() {
       { id: 'paket', judul: 'paket pemda METI: MW proyek, dokumen AMDAL, dan Perda yang menyebut kabupaten/kota (hasil pembacaan teks, dicocokkan lewat nama)', url: '/data/paket_pemda.json', tanggal: '2026-11-07' },
     ],
     celah: [
-      'Peta koroplet per kabupaten tidak tersedia: tidak ada geometri atau koordinat kabupaten di repo (public/geo hanya provinsi, transmisi, gardu). Peta menampilkan provinsi (rata-rata skor kabupatennya) dan tabel menampilkan 514 kabupaten/kota.',
+      'Peta koroplet per kabupaten tidak tersedia: batas wilayah dan koordinat kabupaten belum tersedia. Peta menampilkan provinsi (rata-rata skor kabupatennya) dan tabel menampilkan 514 kabupaten/kota.',
       'Kecepatan angin dan jaringan/gardu per kabupaten tidak masuk skor: tidak ada raster angin dan tidak ada titik gardu yang bisa dipetakan ke kabupaten tanpa poligon.',
       'Komponen sumber daya, BPP, harga patokan, dan akses desa bernilai sama untuk semua kabupaten dalam satu provinsi (diwarisi); hanya pasar, AMDAL, dan Perda yang membedakan kabupaten, dan hanya untuk kabupaten yang namanya cocok di paket pemda METI.',
       'Potensi RUEN bertahun 2015; BPP terbaru yang ada di berkas adalah BPP 2020.',

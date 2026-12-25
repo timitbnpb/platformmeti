@@ -7,8 +7,8 @@ import { esc, ikon } from "/inti/umum.js";
 import { exHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { rumahTek } from "/inti/rumah_tek.js";
 
-export const JENIS = ["masukan", "roadmap", "siaran", "sikap", "profil"];
-export const IKON_JENIS = { masukan: "palu", roadmap: "kompas", siaran: "siaran", sikap: "mikrofon", profil: "buku" };
+export const JENIS = ["masukan", "roadmap", "siaran", "kegiatan", "sikap", "profil"];
+export const IKON_JENIS = { masukan: "palu", roadmap: "kompas", siaran: "siaran", kegiatan: "kalender", sikap: "mikrofon", profil: "buku" };
 const RUTE = { isu: (k) => "/isu#" + encodeURIComponent(k), program: (k) => "/program/" + encodeURIComponent(k), reg: (k) => "/regulasi?id=" + encodeURIComponent(k), tek: rumahTek, bidang: (k) => "/bidang/" + k };
 const IKON_TAUT = { isu: "peringatan", program: "bintang", reg: "regulasi", tek: "tek-surya", bidang: "direktori" };
 export const L = (o) => (o && (o[bahasaData()] ?? o.id)) || "";

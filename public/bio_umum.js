@@ -19,7 +19,7 @@ export const tx = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id |
 export const src = (id) => (B.bio?.sumber || []).find((s) => s.id === id) || null;
 /** Lencana bukti untuk satu sumber (tingkat bukti = tingkat butir, bukan sumber). */
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "" }); };
-export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}, ${s.tahun}`) : ""; };
+export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, s.tahun ? `${s.penerbit}, ${s.tahun}` : s.penerbit) : ""; };
 /** Daftar sumber (id) sebagai butir "i" di kepala exhibit. */
 export const kakiSumber = (ids) => `<div class="jm-md-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="jm-md-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
 export const orgBaris = (id) => (B.org?.baris || []).find((b) => b.id === id) || null;

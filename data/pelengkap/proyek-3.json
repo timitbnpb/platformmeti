@@ -1,0 +1,310 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "gem-hydropower-L100001064180",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Tujuan Mulia Makmur",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/16784/proyek-plta-batoq-kelo-diteken-target-operasi-2030"
+   }
+  },
+  {
+   "id": "pj_0142",
+   "isi": {
+    "prov": "Sulawesi Tengah",
+    "prov_kode": "72"
+   },
+   "sumber": {
+    "prov": "https://www.gem.wiki/Poso_2_hydroelectric_plant",
+    "prov_kode": "https://www.gem.wiki/Poso_2_hydroelectric_plant"
+   }
+  },
+  {
+   "id": "gem-wind-L100001020762",
+   "isi": {
+    "prov": "Sulawesi Selatan",
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov_kode": "73"
+   },
+   "sumber": {
+    "prov": "https://www.gem.wiki/Sulbagsel_wind_farm",
+    "pemilik": "https://indonesiabusinesspost.com/risks-opportunities/pln-to-build-three-wind-power-plants-by-2027-enhancing-green-energy-commitment/",
+    "prov_kode": "https://www.gem.wiki/Sulbagsel_wind_farm"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100000602107",
+   "isi": {
+    "lat": -3.6,
+    "lng": 119.8,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Enrekang",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Enrekang",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Enrekang"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100000916662",
+   "isi": {
+    "lat": -7.2047,
+    "lng": 107.8876,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Garut"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100000916677",
+   "isi": {
+    "lat": -8.0059,
+    "lng": 110.2648,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Pantai_Samas",
+    "lng": "https://id.wikipedia.org/wiki/Pantai_Samas",
+    "presisi": "https://id.wikipedia.org/wiki/Pantai_Samas"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100001020737",
+   "isi": {
+    "lat": -10.1636,
+    "lng": 123.5903,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Kupang",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Kupang",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Kupang"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100001020736",
+   "isi": {
+    "lat": -2.9,
+    "lng": 108.05,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Belitung_Timur",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Belitung_Timur",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Belitung_Timur"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-geothermal-L100001025665",
+   "isi": {
+    "prov": "Jawa Tengah",
+    "prov_kode": "33"
+   },
+   "sumber": {
+    "prov": "https://www.dunia-energi.com/pengembangan-candradimuka-terganjal-kesepakatan-harga-listrik-dengan-pln/",
+    "prov_kode": "https://www.dunia-energi.com/pengembangan-candradimuka-terganjal-kesepakatan-harga-listrik-dengan-pln/"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100001063268",
+   "isi": {
+    "prov": "Maluku",
+    "prov_kode": "81"
+   },
+   "sumber": {
+    "prov": "https://lestari.kompas.com/read/2025/04/07/090000586/menteri-esdm-perintahkan-pln-bangun-pembangkit-panas-bumi-di-maluku",
+    "prov_kode": "https://lestari.kompas.com/read/2025/04/07/090000586/menteri-esdm-perintahkan-pln-bangun-pembangkit-panas-bumi-di-maluku"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100001063273",
+   "isi": {
+    "prov": "Jawa Barat",
+    "prov_kode": "32"
+   },
+   "sumber": {
+    "prov": "https://www.thinkgeoenergy.com/star-energy-completes-testing-of-15-5-mw-salak-binary-geothermal-power-plant/",
+    "prov_kode": "https://www.thinkgeoenergy.com/star-energy-completes-testing-of-15-5-mw-salak-binary-geothermal-power-plant/"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066553",
+   "isi": {
+    "prov": "Kepulauan Bangka Belitung",
+    "prov_kode": "19"
+   },
+   "sumber": {
+    "prov": "https://www.gem.wiki/Bangka_Barat_solar_project",
+    "prov_kode": "https://www.gem.wiki/Bangka_Barat_solar_project"
+   }
+  },
+  {
+   "id": "pj_0340",
+   "isi": {
+    "lat": -7.9167,
+    "lng": 111.0,
+    "presisi": "kabupaten",
+    "pemilik": {
+     "nama": "PT PLN Indonesia Power",
+     "org_id": "p_5a2e7d0c63",
+     "logo": "/img/logo/org/p_5a2e7d0c63.png",
+     "lainnya": 0
+    },
+    "cod_rencana": 2027
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Wonogiri",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Wonogiri",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Wonogiri",
+    "pemilik": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/02/work-starts-on-floating-solar-farm-in-central-java",
+    "cod_rencana": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/02/work-starts-on-floating-solar-farm-in-central-java"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0256",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Sokoria Geothermal Indonesia",
+     "org_id": "pm_f63b1x0858a",
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -8.7938,
+    "lng": 121.7662,
+    "presisi": "titik_persis"
+   },
+   "sumber": {
+    "pemilik": "https://www.gem.wiki/Sokoria_geothermal_power_plant",
+    "lat": "https://www.gem.wiki/Sokoria_geothermal_power_plant",
+    "lng": "https://www.gem.wiki/Sokoria_geothermal_power_plant",
+    "presisi": "https://www.gem.wiki/Sokoria_geothermal_power_plant"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "rp_4b8f8bfe",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Energi Alam Sentosa",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/barata-indonesia-dapat-kontrak-pembangunan-pltm-sisira-rp-216-miliar"
+   }
+  },
+  {
+   "id": "wkp25_telaga_ranau",
+   "isi": {
+    "lat": 1.4171,
+    "lng": 127.5526,
+    "presisi": "kabupaten",
+    "pemilik": {
+     "nama": "PT Ormat Geothermal Indonesia",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat",
+    "pemilik": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0044",
+   "isi": {
+    "mw": 36,
+    "cod_rencana": 2028,
+    "pemilik": {
+     "nama": "PT Wangneng Bekasi Environment Nusantara",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "mw": "https://www.metrotvnews.com/read/KXyCW7Rr-pln-siapkan-gardu-hubung-untuk-listrik-psel-bekasi",
+    "cod_rencana": "https://listrikindonesia.com/index.php/detail/21014/danantara-mulai-proyek-psel-rp3-triliun-di-bekasi",
+    "pemilik": "https://listrikindonesia.com/index.php/detail/21014/danantara-mulai-proyek-psel-rp3-triliun-di-bekasi"
+   }
+  },
+  {
+   "id": "pjb_005",
+   "isi": {
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "cod_rencana": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "gem-solar-L100000800828",
+   "isi": {
+    "cod_rencana": 2024
+   },
+   "sumber": {
+    "cod_rencana": "https://web.archive.org/web/20240201112930/https://www.pv-magazine.com/2021/07/21/sunseap-announces-2-2-gw-floating-pv-project-at-indonesian-water-reservoir/"
+   }
+  }
+ ]
+}

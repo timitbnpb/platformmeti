@@ -1,5 +1,6 @@
 // Pembantu panen sopan: UA jujur, robots.txt, jeda >= 2 dtk, satu percobaan ulang. Dipakai skrip ambil J.
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+import { ASAL } from '../mesin/asal.mjs';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 let terakhir = 0;
 const robotsCache = new Map();

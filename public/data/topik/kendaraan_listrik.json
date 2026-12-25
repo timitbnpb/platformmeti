@@ -13,44 +13,44 @@
  "kunci": [
   {
    "label": {
-    "id": "SPKLU PLN roda empat (Maret 2025)",
-    "en": "PLN four-wheel charging stations (March 2025)"
+    "id": "SPKLU beroperasi (November 2026; target 2026 sebanyak 9.633)",
+    "en": "Public charging stations operating (November 2026; 2026 target 9,633)"
    },
-   "nilai": 3772,
-   "d": 0,
-   "satuan": {
-    "id": "unit di 2.515 lokasi",
-    "en": "units at 2,515 locations"
-   },
-   "sumber": "oto",
-   "est": false
-  },
-  {
-   "label": {
-    "id": "SPKLU disiagakan saat Nataru 2025",
-    "en": "Stations on standby for Christmas-New Year 2025"
-   },
-   "nilai": 4516,
-   "d": 0,
-   "satuan": {
-    "id": "unit di 2.935 titik",
-    "en": "units at 2,935 points"
-   },
-   "sumber": "nataru",
-   "est": false
-  },
-  {
-   "label": {
-    "id": "Penjualan grosir mobil listrik 2024",
-    "en": "Wholesale electric car sales 2024"
-   },
-   "nilai": 43000,
+   "nilai": 5677,
    "d": 0,
    "satuan": {
     "id": "unit",
     "en": "units"
    },
-   "sumber": "kontanev",
+   "sumber": "spklu2611",
+   "est": false
+  },
+  {
+   "label": {
+    "id": "Penjualan grosir mobil listrik 2025",
+    "en": "Wholesale electric car sales 2025"
+   },
+   "nilai": 103931,
+   "d": 0,
+   "satuan": {
+    "id": "unit",
+    "en": "units"
+   },
+   "sumber": "jawapos25",
+   "est": false
+  },
+  {
+   "label": {
+    "id": "Penjualan mobil listrik murni Januari sampai November 2026",
+    "en": "Pure electric car sales January to November 2026"
+   },
+   "nilai": 154293,
+   "d": 0,
+   "satuan": {
+    "id": "unit",
+    "en": "units"
+   },
+   "sumber": "kontan2611",
    "est": false,
    "deret": [
     [
@@ -123,7 +123,7 @@
    "bukti": "editorial"
   },
   "owid": {
-   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data, memuat Ember Yearly Electricity Data",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -132,15 +132,15 @@
    "lisensi": "CC BY 4.0"
   },
   "proyek": {
-   "judul": "Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)",
+   "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -148,7 +148,7 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -156,10 +156,42 @@
    "bukti": "via-pihak-ketiga"
   },
   "ruuebet": {
-   "judul": "Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)",
+   "judul": "Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)",
    "penerbit": "METI, Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan",
    "tanggal": "2026-09-08",
+   "tahun": 2026,
+   "bukti": "media"
+  },
+  "spklu2611": {
+   "judul": "5.677 SPKLU sudah beroperasi di Indonesia (data ESDM per November 2026; 15 Desember 2026)",
+   "penerbit": "CNN Indonesia",
+   "url": "https://cnnindonesia.com/otomotif/20261215121810-603-1439013/5677-spklu-sudah-beroperasi-di-indonesia",
+   "tanggal": "2026-12-15",
+   "tahun": 2026,
+   "bukti": "media"
+  },
+  "kontan2611": {
+   "judul": "Penjualan mobil naik 19,2 persen hingga November 2026 (BEV Januari sampai Oktober 134.571 unit, November 19.722 unit; 11 Desember 2026)",
+   "penerbit": "Kontan",
+   "url": "https://industri.kontan.co.id/news/penjualan-mobil-naik-192-hingga-november-2026-tetapi-lcgc-masih-tertekan",
+   "tanggal": "2026-12-11",
+   "tahun": 2026,
+   "bukti": "media"
+  },
+  "jawapos25": {
+   "judul": "Penjualan mobil listrik meledak 141 persen, terjual 103.931 unit pada 2025 (13 Januari 2026)",
+   "penerbit": "JawaPos",
+   "url": "https://www.jawapos.com/bisnis/2601130201/penjualan-mobil-listrik-meledak-141-persen-terjual-103931-unit-pada-2025",
+   "tanggal": "2026-01-13",
+   "tahun": 2026,
+   "bukti": "media"
+  },
+  "catib": {
+   "judul": "Prabowo resmikan pabrik baterai CATIB di Karawang, kapasitas awal 6,9 GWh (9 Desember 2026)",
+   "penerbit": "Investortrust",
+   "url": "https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh",
+   "tanggal": "2026-12-09",
    "tahun": 2026,
    "bukti": "media"
   },
@@ -229,9 +261,9 @@
   },
   "motor23": {
    "judul": "Menperin: serapan subsidi motor listrik 2023 capai 11 ribu unit (kuota 200 ribu)",
-   "penerbit": "Antara",
-   "url": "https://www.antaranews.com/berita/3898152/menperin-serapan-subsidi-motor-listrik-2023-capai-11-ribu-unit",
-   "tanggal": "2024-01-01",
+   "penerbit": "Republika",
+   "url": "https://ekonomi.republika.co.id/berita/s6ooa5490/serapan-subsidi-motor-listrik-2023-hanya-capai-11-ribu-unit",
+   "tanggal": "2024-01-03",
    "tahun": 2024,
    "bukti": "media"
   },
@@ -253,9 +285,9 @@
   },
   "motor24": {
    "judul": "Kemenperin: subsidi motor listrik sudah tersalurkan 30.083 unit (60,1 persen target 2024)",
-   "penerbit": "Antara",
-   "url": "https://www.antaranews.com/berita/4125147/kemenperin-subsidi-motor-listrik-sudah-tersalurkan-30083-unit",
-   "tanggal": "2024-12-01",
+   "penerbit": "Investortrust",
+   "url": "https://investortrust.id/market/28295/kemenperin-ungkap-subsidi-motor-listrik-capai-30083-unit",
+   "tanggal": "2024-05-29",
    "tahun": 2024,
    "bukti": "media"
   },
@@ -365,6 +397,14 @@
    "tahun": 2024,
    "bukti": "kajian"
   },
+  "bnef117": {
+   "judul": "BloombergNEF, harga paket baterai lithium-ion naik 5 persen menjadi USD 117 per kWh (1 Des 2026)",
+   "penerbit": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "tanggal": "2026-12-01",
+   "tahun": 2026,
+   "bukti": "kajian"
+  },
   "iea_bat2": {
    "judul": "IEA, Batteries and Secure Energy Transitions (2024): permintaan mineral kritis untuk baterai naik enam kali pada 2030 dalam skenario NZE",
    "penerbit": "IEA",
@@ -384,6 +424,9 @@
     "pmk",
     "cbu",
     "kontanev",
+    "jawapos25",
+    "spklu2611",
+    "catib",
     "gevo25",
     "iea",
     "iea_bat2"
@@ -406,8 +449,8 @@
       "en": "How many electric cars are sold?"
      },
      "j": {
-      "id": "Sekitar 10.000 unit pada 2022, 17.000 pada 2023, dan 43.000 pada 2024 menurut pemberitaan Kontan; satu sumber mengutip Gaikindo 103.931 unit grosir BEV pada 2025 (belum diverifikasi).",
-      "en": "About 10,000 units in 2022, 17,000 in 2023 and 43,000 in 2024 per Kontan; one source citing Gaikindo gives 103,931 wholesale BEV units in 2025 (unverified)."
+      "id": "Sekitar 10.000 unit pada 2022, 17.000 pada 2023, 43.000 pada 2024, dan 103.931 pada 2025 (grosir, data Gaikindo menurut pemberitaan).",
+      "en": "About 10,000 units in 2022, 17,000 in 2023 43,000 in 2024, and 103,931 in 2025 (wholesale, Gaikindo data per press reports)."
      },
      "bab": 4
     },
@@ -450,8 +493,8 @@
       "en": "Who makes EV batteries in Indonesia?"
      },
      "j": {
-      "id": "HLI Green Power (Hyundai, LG, IBC) di Karawang dengan 10 GWh per tahun sejak Juli 2024; proyek CATL, Antam, IBC menyusul. Lihat topik Penyimpanan.",
-      "en": "HLI Green Power (Hyundai, LG, IBC) in Karawang with 10 GWh a year since July 2024; the CATL, Antam, IBC project follows. See the Storage topic."
+      "id": "HLI Green Power (Hyundai, LG, IBC) di Karawang dengan 10 GWh per tahun sejak Juli 2024; pabrik CATIB (CATL, Antam, IBC) diresmikan 9 Desember 2026 dengan kapasitas awal 6,9 GWh. Lihat topik Penyimpanan.",
+      "en": "HLI Green Power (Hyundai, LG, IBC) in Karawang with 10 GWh a year since July 2024; the CATIB plant (CATL, Antam, IBC) was inaugurated on 9 December 2026 with an initial 6.9 GWh. See the Storage topic."
      },
      "bab": 10
     },
@@ -461,8 +504,8 @@
       "en": "How green is an electric car in Indonesia?"
      },
      "j": {
-      "id": "Bergantung pada jaringan: intensitas 680.25 gCO2 per kWh pada 2024 berarti mobil listrik 15 kWh per 100 km menghasilkan sekitar 102 gCO2 per km dibanding sekitar 193 untuk mobil bensin 12 km per liter (EST, asumsi hipotesis). Lihat bab 27.",
-      "en": "It depends on the grid: 680.25 gCO2 per kWh in 2024 means a 15 kWh per 100 km electric car emits about 102 gCO2 per km versus about 193 for a 12 km per litre petrol car (EST, hypothetical assumptions). See chapter 27."
+      "id": "Bergantung pada jaringan: intensitas 680,25 gCO2 per kWh pada 2024 berarti mobil listrik 15 kWh per 100 km menghasilkan sekitar 102 gCO2 per km dibanding sekitar 193 untuk mobil bensin 12 km per liter (EST, asumsi hipotesis). Lihat bab “Lingkungan dan sosial”.",
+      "en": "It depends on the grid: 680.25 gCO2 per kWh in 2024 means a 15 kWh per 100 km electric car emits about 102 gCO2 per km versus about 193 for a 12 km per litre petrol car (EST, hypothetical assumptions). See the chapter “Environment and society”."
      },
      "bab": 5
     },
@@ -472,8 +515,8 @@
       "en": "Why did the electric motorcycle subsidy lag?"
      },
      "j": {
-      "id": "Menperin menyebut kemampuan baterai dan lamanya pengisian sebagai salah satu penyebab. Lihat bab 40.",
-      "en": "The Industry Minister cited battery capability and charging time as one cause. See chapter 40."
+      "id": "Menperin menyebut kemampuan baterai dan lamanya pengisian sebagai salah satu penyebab. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "The Industry Minister cited battery capability and charging time as one cause. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 27
     },
@@ -516,7 +559,7 @@
       "en": "How long does charging take?"
      },
      "j": {
-      "id": "Contoh baterai 60 kWh dari 10 ke 80 persen: sekitar 6.7 jam pada pengisi AC 7 kW dan sekitar 28 menit pada pengisi DC 100 kW tanpa memperhitungkan penurunan daya (EST).",
+      "id": "Contoh baterai 60 kWh dari 10 ke 80 persen: sekitar 6,7 jam pada pengisi AC 7 kW dan sekitar 28 menit pada pengisi DC 100 kW tanpa memperhitungkan penurunan daya (EST).",
       "en": "For a 60 kWh battery from 10 to 80 percent: about 6.7 hours on a 7 kW AC charger and about 28 minutes on a 100 kW DC charger ignoring taper (EST)."
      },
      "bab": 5
@@ -718,7 +761,7 @@
     },
     {
      "istilah": {
-      "id": "EV 3.0 (Thailand)",
+      "id": "EV 3,0 (Thailand)",
       "en": "EV 3.0 (Thailand)"
      },
      "arti": {
@@ -961,7 +1004,7 @@
    ],
    "contoh": [
     {
-     "id": "Intensitas jaringan Indonesia 680.25 gCO2 per kWh (2024). Mobil listrik 15 kWh per 100 km menghasilkan sekitar 102 gCO2 per km. Mobil bensin 12 km per liter dengan 2,31 kg CO2 per liter menghasilkan sekitar 193 gCO2 per km (EST; konsumsi 15 kWh per 100 km dan 12 km per liter adalah asumsi hipotesis).",
+     "id": "Intensitas jaringan Indonesia 680,25 gCO2 per kWh (2024). Mobil listrik 15 kWh per 100 km menghasilkan sekitar 102 gCO2 per km. Mobil bensin 12 km per liter dengan 2,31 kg CO2 per liter menghasilkan sekitar 193 gCO2 per km (EST; konsumsi 15 kWh per 100 km dan 12 km per liter adalah asumsi hipotesis).",
      "en": "Indonesian grid intensity is 680.25 gCO2 per kWh (2024). A 15 kWh per 100 km electric car emits about 102 gCO2 per km. A 12 km per litre petrol car at 2.31 kg CO2 per litre emits about 193 gCO2 per km (EST; 15 kWh per 100 km and 12 km per litre are hypothetical assumptions)."
     },
     {
@@ -973,11 +1016,11 @@
      "en": "Energy cost per km: an EV at 15 kWh per 100 km at IDR 1445 is about IDR 217; a petrol car at 12 km per litre and IDR 10,000 is about IDR 833 (EST, all hypothetical)."
     },
     {
-     "id": "Titik impas bila mobil listrik lebih mahal Rp100 juta: Rp100.000.000 / (833 - 217) sekitar 162 ribu km, atau 10.8 tahun pada 15.000 km per tahun (EST); inilah alasan insentif harga masih berperan.",
+     "id": "Titik impas bila mobil listrik lebih mahal Rp100 juta: Rp100.000.000 / (833 - 217) sekitar 162 ribu km, atau 10,8 tahun pada 15.000 km per tahun (EST); inilah alasan insentif harga masih berperan.",
      "en": "Break-even if the EV costs IDR 100 million more: IDR 100,000,000 / (833 - 217) is about 162 thousand km, or 10.8 years at 15,000 km a year (EST); this is why price incentives still matter."
     },
     {
-     "id": "Pengisian baterai 60 kWh dari 10 ke 80 persen: 6.7 jam pada AC 7 kW, 28 menit pada DC 100 kW (EST, tanpa penurunan daya pengisian).",
+     "id": "Pengisian baterai 60 kWh dari 10 ke 80 persen: 6,7 jam pada AC 7 kW, 28 menit pada DC 100 kW (EST, tanpa penurunan daya pengisian).",
      "en": "Charging a 60 kWh battery from 10 to 80 percent: 6.7 hours on 7 kW AC, 28 minutes on 100 kW DC (EST, ignoring charge taper)."
     }
    ]
@@ -1104,7 +1147,7 @@
    "jenis": "kolom",
    "sumber": [
     "kontanev",
-    "bakrie"
+    "jawapos25"
    ],
    "label": {
     "id": "Penjualan grosir mobil listrik Indonesia",
@@ -1133,18 +1176,18 @@
       ],
       [
        "2024",
-       43000
+       43188
       ],
       [
-       "2025 (belum diverifikasi)",
+       "2025",
        103931
       ]
      ]
     }
    ],
    "catatan": {
-    "id": "Angka 2022 sampai 2024 dibulatkan dalam pemberitaan; angka 2025 dari satu sumber yang mengutip Gaikindo dan belum diverifikasi ke rilis Gaikindo.",
-    "en": "Figures for 2022 to 2024 are rounded in press; the 2025 figure is from one source citing Gaikindo and unverified against a Gaikindo release."
+    "id": "Angka 2022 dan 2023 dibulatkan dalam pemberitaan; angka 2024 dan 2025 data grosir Gaikindo menurut pemberitaan.",
+    "en": "Figures for 2022 and 2023 are rounded in press; 2024 and 2025 are Gaikindo wholesale data per press reports."
    }
   },
   "8": {
@@ -1294,7 +1337,7 @@
      },
      "proyek": 93,
      "u": "/o/su_ed074ff5",
-     "mw": 8039
+     "mw": 7639
     },
     {
      "nama": "Badan Pengelola Investasi Daya Anagata Nusantara",
@@ -1731,12 +1774,12 @@
    ],
    "butir": [
     {
-     "tanggal": "2023-09-19",
+     "tanggal": "2023-08-28",
      "judul": {
       "id": "Bantuan motor listrik berubah menjadi satu KTP satu unit",
       "en": "Motorcycle aid changes to one ID one unit"
      },
-     "url": "https://www.antaranews.com/berita/3898152/menperin-serapan-subsidi-motor-listrik-2023-capai-11-ribu-unit"
+     "url": "https://peraturan.bpk.go.id/Details/268779/permenperin-no-21-tahun-2023"
     },
     {
      "tanggal": "2024-07-03",
@@ -1906,7 +1949,7 @@
     "regul"
    ],
    "catatan": {
-    "id": "Alur dasar SPKLU dan kendaraan; lama dan biaya per langkah belum bersumber sehingga tidak dicantumkan.",
+    "id": "Alur dasar SPKLU dan kendaraan; lama dan biaya per langkah belum ada sumbernya sehingga tidak dicantumkan.",
     "en": "Basic charger and vehicle flow; duration and cost per step are not sourced so not stated."
    },
    "butir": [
@@ -2021,6 +2064,7 @@
     "jagorawi",
     "hliauto",
     "bnef_pack",
+    "bnef117",
     "gevo25",
     "mesin",
     "hlitempo",
@@ -2036,8 +2080,8 @@
      "en": "Local cell production (10 GWh a year in Karawang) allows the Kona Electric to be built with Indonesian cells."
     },
     {
-     "id": "1. Harga baterai: paket rata-rata dunia USD 115 per kWh pada 2024 (BloombergNEF), turun 20 persen dalam setahun; mendorong paritas harga dengan mobil bensin di Tiongkok.",
-     "en": "1. Battery price: global average pack USD 115 per kWh in 2024 (BloombergNEF), down 20 percent in a year; pushing price parity with petrol cars in China."
+     "id": "1. Harga baterai: paket rata-rata dunia USD 117 per kWh pada 2026 (BloombergNEF), naik 5 persen dalam setahun (USD 115 pada 2024); mendorong paritas harga dengan mobil bensin di Tiongkok.",
+     "en": "1. Battery price: global average pack USD 117 per kWh in 2026 (BloombergNEF), up 5 percent in a year (USD 115 in 2024); pushing price parity with petrol cars in China."
     },
     {
      "id": "2. LFP dan natrium-ion: LFP menjadi kimia dominan untuk mobil terjangkau; natrium-ion dalam tahap awal untuk kota dan roda dua.",
@@ -2167,7 +2211,7 @@
       "en": "Chinese brands over 70 percent of the EV market; subsidy up to THB 150,000 per unit with 1.5:1 production"
      },
      "h": {
-      "id": "Program EV 3.0",
+      "id": "Program EV 3,0",
       "en": "EV 3.0 programme"
      },
      "iso2": "TH"
@@ -2275,7 +2319,7 @@
      "en": "Norway succeeded through a fiscal package making electric cars cheaper than petrol cars (25 percent VAT exemption, purchase tax, tolls and other fees) over many years, with a goal of all new sales zero-emission by 2025. China succeeded through industry and supply chain: over 11 million electric cars in 2024."
     },
     {
-     "id": "Thailand menunjukkan sisi lain: insentif EV 3.0 menarik merek Tiongkok yang mendominasi (lebih dari 70 persen), lalu perang harga dan kelebihan pasokan, dan Neta gagal memenuhi komitmen produksi sebelum induknya bangkrut pada Juni 2025.",
+     "id": "Thailand menunjukkan sisi lain: insentif EV 3,0 menarik merek Tiongkok yang mendominasi (lebih dari 70 persen), lalu perang harga dan kelebihan pasokan, dan Neta gagal memenuhi komitmen produksi sebelum induknya bangkrut pada Juni 2025.",
      "en": "Thailand shows the other side: EV 3.0 incentives drew Chinese brands that dominate (over 70 percent), then a price war and oversupply, and Neta missed its production commitment before its parent went bankrupt in June 2025."
     }
    ]
@@ -2362,6 +2406,16 @@
      "id": "sk_greenbook"
     },
     {
+     "nama": "Strengthening Sumatra Power Distribution Results-Based Project",
+     "pem": "Asian Infrastructure Investment Bank",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html",
+     "id": "pd_aiib_strengthening-sumatra-power-distribution-results-based-project"
+    },
+    {
      "nama": "PLTS berbasis baterai di 10 lokasi terisolasi (investasi)",
      "jenis": {
       "id": "proyek",
@@ -2371,34 +2425,74 @@
      "id": "pd_media_kasiterisolasi"
     },
     {
-     "nama": "Energy Policy Consulting Projects(Establishment of Indonesia e-vehicle Master Plan Using Solar Power Utilization)",
-     "pem": "Office for Government Policy Coordination",
+     "nama": "Rural Electrification Project",
+     "pem": "World Bank (IBRD/IDA)",
      "jenis": {
       "id": "proyek",
       "en": "project"
      },
-     "u": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-100-1450000_2021_038",
-     "id": "pi_KR_GOV_100_1450000_2021_038"
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P003918",
+     "id": "pd_wb_P003918"
     },
     {
-     "nama": "Installation of solar charged e-vehicle system in Indonesia",
-     "pem": "Office for Government Policy Coordination",
+     "nama": "Rural Electrification Project (02)",
+     "pem": "World Bank (IBRD/IDA)",
      "jenis": {
       "id": "proyek",
       "en": "project"
      },
-     "u": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-100-1450000_2022_007",
-     "id": "pi_KR_GOV_100_1450000_2022_007"
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P003979",
+     "id": "pd_wb_P003979"
     },
     {
-     "nama": "Enhancing Readiness for the Transition to Electric Vehicles in Indonesia (ENTREV)",
-     "pem": "Global Environment Facility",
+     "nama": "Solar Home Systems  Project",
+     "pem": "World Bank (IBRD/IDA)",
      "jenis": {
       "id": "proyek",
       "en": "project"
      },
-     "u": "https://d-portal.org/ctrack.html#view=act&aid=XI-BRIDGE-6385676864-10641",
-     "id": "pi_XI_BRIDGE_6385676864_10641"
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P035544",
+     "id": "pd_wb_P035544"
+    },
+    {
+     "nama": "Renewable Energy Small Power (RESP) Project",
+     "pem": "World Bank (IBRD/IDA)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P042882",
+     "id": "pd_wb_P042882"
+    },
+    {
+     "nama": "Indonesia Sustainable Least-cost Electrification-1 (ISLE-1) Program",
+     "pem": "World Bank (IBRD/IDA)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P174350",
+     "id": "pd_wb_P174350"
+    },
+    {
+     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
+     "pem": "World Bank (IBRD/IDA)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P501217",
+     "id": "pd_wb_P501217"
+    },
+    {
+     "nama": "1000 Islands Renewable Energy for Electrification Program (REEP), Phase 2",
+     "pem": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201567676",
+     "id": "pi_DE_1_201567676"
     }
    ]
   },
@@ -2512,7 +2606,7 @@
    ],
    "paragraf": [
     {
-     "id": "Manfaat iklim kendaraan listrik di Indonesia bergantung pada jaringan yang masih 680.25 gCO2 per kWh: dengan asumsi hipotesis, mobil listrik sekitar 102 gCO2 per km berbanding sekitar 193 untuk mobil bensin (EST). Manfaat meningkat bila pengisian memakai surya atau jaringan yang makin hijau.",
+     "id": "Manfaat iklim kendaraan listrik di Indonesia bergantung pada jaringan yang masih 680,25 gCO2 per kWh: dengan asumsi hipotesis, mobil listrik sekitar 102 gCO2 per km berbanding sekitar 193 untuk mobil bensin (EST). Manfaat meningkat bila pengisian memakai surya atau jaringan yang makin hijau.",
      "en": "The climate benefit of electric vehicles in Indonesia depends on a grid still at 680.25 gCO2 per kWh: under hypothetical assumptions an electric car emits about 102 gCO2 per km versus about 193 for a petrol car (EST). The benefit rises as charging uses solar or a greener grid."
     },
     {
@@ -2520,7 +2614,7 @@
      "en": "METI analysis (Hypothesis): electric motorcycles (most of Indonesia's vehicles) give a larger per-kilometre benefit than cars, but subsidy uptake was low; policy priority may need to shift there."
     },
     {
-     "id": "Daur ulang baterai diatur baku mutu emisi Permen LHK 12/2021; dampak tambang nikel pada ekosistem baterai belum bersumber di bab ini.",
+     "id": "Daur ulang baterai diatur baku mutu emisi Permen LHK 12/2021; dampak tambang nikel pada ekosistem baterai belum ada sumbernya di bab ini.",
      "en": "Battery recycling emissions are governed by Environment Ministry Reg. 12/2021; nickel mining impacts of the battery ecosystem are not sourced in this chapter."
     }
    ]
@@ -2544,7 +2638,7 @@
      "en": "Electric motorcycles: the Industry Minister cited battery capability and charging time for low 2023 subsidy uptake; others see pre-simplification eligibility rules as too complex. Industry responses to this critique are not yet carried."
     },
     {
-     "id": "Thailand: pendukung EV 3.0 menyebut produksi lokal tumbuh; pengamat menyebut perang harga dan Neta yang gagal memenuhi kuota produksi.",
+     "id": "Thailand: pendukung EV 3,0 menyebut produksi lokal tumbuh; pengamat menyebut perang harga dan Neta yang gagal memenuhi kuota produksi.",
      "en": "Thailand: EV 3.0 supporters say local production grew; observers point to the price war and Neta missing its production quota."
     },
     {
@@ -2562,8 +2656,8 @@
     "iea"
    ],
    "catatan": {
-    "id": "Target adalah rencana; target 60.000 unit 2025 dilampaui pada penjualan grosir menurut sumber yang belum diverifikasi.",
-    "en": "Targets are plans; the 60,000-unit 2025 target was exceeded in wholesale sales per an unverified source."
+    "id": "Target adalah rencana; target 60.000 unit 2025 dilampaui pada penjualan grosir (103.931 unit).",
+    "en": "Targets are plans; the 60,000-unit 2025 target was exceeded in wholesale sales (103,931 units)."
    },
    "kolom": [
     {
@@ -2676,7 +2770,8 @@
     "oto",
     "lgjp",
     "gaikindo",
-    "bnef_pack"
+    "bnef_pack",
+    "bnef117"
    ],
    "paragraf": [
     {
@@ -2696,8 +2791,8 @@
    ],
    "paragraf": [
     {
-     "id": "Metode: SPKLU dari data PLN yang dikutip Otodriver dan Bisnis, penjualan dari Kontan dan satu sumber yang mengutip Gaikindo, kebijakan dari basis regulasi METI, DDTC, dan Jakarta Globe, perbandingan negara dari IEA dan ringkasan Wikipedia. Beberapa halaman (Bisnis, Kontan) memblokir pengambilan otomatis sehingga hanya judul dan ringkasan pencarian dipakai. Sintesis berlabel Analisis METI (Hipotesis). Batas: angka penjualan 2025 belum diverifikasi ke Gaikindo, status insentif 2026 tidak terkonfirmasi, tarif SPKLU dan harga mobil tidak ditemukan.",
-     "en": "Method: chargers from PLN data quoted by Otodriver and Bisnis, sales from Kontan and one source citing Gaikindo, policy from the METI regulation base, DDTC and Jakarta Globe, country comparison from the IEA and Wikipedia summaries. Some pages (Bisnis, Kontan) block automated fetching so only headlines and search summaries were used. Synthesis is labelled METI analysis (Hypothesis). Limits: 2025 sales are not verified against Gaikindo, the 2026 incentive status is unconfirmed, charger tariffs and car prices were not found."
+     "id": "Metode: SPKLU dari data PLN yang dikutip Otodriver dan Bisnis, penjualan dari Kontan dan satu sumber yang mengutip Gaikindo, kebijakan dari basis regulasi METI, DDTC, dan Jakarta Globe, perbandingan negara dari IEA dan ringkasan Wikipedia. Sebagian butir dari berita belum diverifikasi dari halaman sumbernya. Sintesis berlabel Analisis METI (Hipotesis). Batas: angka penjualan diambil dari pemberitaan, belum dari rilis Gaikindo, status insentif 2026 tidak terkonfirmasi, tarif SPKLU dan harga mobil tidak ditemukan.",
+     "en": "Method: chargers from PLN data quoted by Otodriver and Bisnis, sales from Kontan and one source citing Gaikindo, policy from the METI regulation base, DDTC and Jakarta Globe, country comparison from the IEA and Wikipedia summaries. Some press items are not yet verified against the source page. Synthesis is labelled METI analysis (Hypothesis). Limits: 2025 sales are not verified against Gaikindo, the 2026 incentive status is unconfirmed, charger tariffs and car prices were not found."
     }
    ]
   },
@@ -3663,8 +3758,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {

@@ -6,7 +6,7 @@ import { muatPembaruan } from "/inti/pembaruan.js";
 import { hantuHtml } from "/inti/umum.js";
 import { pasangHalaman } from "/inti/halaman_lembaga.js";
 import { pasangTombolSurat } from "/inti/surat.js";
-import { terkaitHtml } from "/inti/komponen.js";
+import { terkaitHtml, judulIkon } from "/inti/komponen.js";
 import { muatSensus } from "/inti/org_sensus.js";
 import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
@@ -43,19 +43,20 @@ function tabelProgram(prog, rows) {
 
 async function mulai() {
   akar.innerHTML = hantuHtml(6);
-  const id = idJalur();
+  let id = idJalur();
   if (id.startsWith("dn_")) return (await import("/dunia.js")).profilDunia(akar, id); // pemain dunia tanpa profil direktori
   let org, proyek, prog, reg, berT, orang, mitra, foto, kbl;
   try {
     [org, proyek, prog, reg, berT, orang, mitra, foto, kbl] = await Promise.all(["organisasi", "proyek", "program", "regulasi", "berita", "orang", "mitra-meti"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("keberlanjutan").catch(() => ({}))));
   } catch { akar.innerHTML = galatHtml("pf.galat"); return; }
   await terapkanRevisi(orang.baris);
+  id = org.alias?.[id] || id; // id lama organisasi yang digabung
   const o = org.baris.find((x) => x.id === id);
   if (!o) { akar.innerHTML = galatHtml("pf.o.tak"); return; }
   document.title = `${o.nama} | ${t("pf.situs")}`;
 
   const idProyek = new Set(o.proyek_ids || []);
-  for (const p of proyek.baris) if (Object.values(p.pihak || {}).flat().some((x) => x.organisasi_id === id)) idProyek.add(p.id);
+  for (const p of proyek.baris) if (Object.values(p.pihak || {}).flat().some((x) => (org.alias?.[x.organisasi_id] || x.organisasi_id) === id)) idProyek.add(p.id);
   const rows = proyek.baris.filter((p) => idProyek.has(p.id)).map(barisProyek).sort((a, b) => (b.kap ?? -1) - (a.kap ?? -1) || a.nama.localeCompare(b.nama));
   const nProv = new Set(rows.map((r) => r.prov).filter(Boolean)).size;
   const kapMw = rows.filter((r) => r.kap !== null && /^MWp?$/i.test(r.sat)).reduce((s, r) => s + r.kap, 0);
@@ -65,8 +66,8 @@ async function mulai() {
   const beritas = berT.baris.filter((x) => (x.organisasi_ids || []).includes(id) || (o.berita_ids || []).includes(x.id));
   const p0 = new Map();
   const orangId = new Map(orang.baris.map((p) => [p.id, p]));
-  for (const p of o.pengurus || []) { const q = orangId.get(p.orang_id) || {}; const rv = !!q._revisi; p0.set(p.orang_id || p.nama, { nama: rv ? q.nama : p.nama, gelar: q.gelar, jabatan: (rv && q.jabatan_terkini) || p.jabatan, jenis: q.jenis, foto: (rv && /^\/api\//.test(q.foto || "") && q.foto) || p.foto || q.foto || (q.id ? `/img/orang/${q.id}.webp` : ""), sumber_url: p.sumber_url }); }
-  for (const p of orang.baris) if (p.organisasi_id === id && !p0.has(p.id)) p0.set(p.id, { nama: p.nama, gelar: p.gelar, jabatan: p.jabatan_terkini, jenis: p.jenis, foto: p.foto || `/img/orang/${p.id}.webp`, sumber_url: "" });
+  for (const p of o.pengurus || []) { const q = orangId.get(p.orang_id) || {}; const rv = !!q._revisi; p0.set(p.orang_id || p.nama, { nama: rv ? q.nama : p.nama, gelar: q.gelar, jabatan: (rv && q.jabatan_terkini) || p.jabatan, jenis: q.jenis, foto: (rv && /^\/api\//.test(q.foto || "") && q.foto) || p.foto || q.foto || "", sumber_url: p.sumber_url }); }
+  for (const p of orang.baris) if (p.organisasi_id === id && !p0.has(p.id)) p0.set(p.id, { nama: p.nama, gelar: p.gelar, jabatan: p.jabatan_terkini, jenis: p.jenis, foto: p.foto || "", sumber_url: "" });
   const pengurus = [...p0.values()];
   const rel = relasi(o, org.baris), progT = tabelProgram(prog.baris, rows);
   const anggotaMeti = o.meti || new Set((org.baris.find((x) => x.id === "l_41bf1f0b41")?.anggota || []).map((a) => a.organisasi_id)).has(id) || (mitra.anggota || []).some((a) => norm(o.nama).includes(norm(a.nama)));
@@ -92,6 +93,7 @@ async function mulai() {
     + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
     + `</div>`;
   pasangRingkas(akar, o);
+  judulIkon(akar.querySelector(".oj-aksi"));
   pasangTombolSurat(akar.querySelector(".oj-aksi"), "org:" + id, "oj-tb"); // hubungi pengelola lembaga
   catatanDikoreksi("organisasi", id, akar.querySelector(".oj-kepala-kiri"));
   pasangHalaman(akar.querySelector("#hlHalaman"), { jenis: "organisasi", ref: id }); // halaman susunan lembaga sendiri

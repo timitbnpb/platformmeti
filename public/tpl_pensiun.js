@@ -31,7 +31,7 @@ export function mulai(el) {
     ex({ id: "tpl-p-kan", ikon: "linimasa", topik: t("tpl.pn.ey.kan"), judulHtml: esc(t("tpl.pn.j.kan")), subHtml: esc(t("tpl.pn.s.kan")), isiHtml: `<div class="tpl-kisi">${kartu()}</div><p class="jm-bantu">${tautRegulasi("perpres-112-2022", "Perpres 112/2022")}</p>`, kakiHtml: kakiSumber(["jetp-cipp", "crea-jetp", "petromindo-cir1"]) }),
     ex({ id: "tpl-p-biayaex", ikon: "tag", topik: t("tpl.pn.ey.biaya"), judulHtml: esc(t("tpl.pn.j.biaya", { n: num(rata, 2) })), subHtml: esc(t("tpl.pn.s.biaya")), isiHtml: `<div id="tpl-p-biaya"></div>${catatan("tpl.pn.n.biaya")}` }),
     ex({ id: "tpl-p-jadex", ikon: "kalender", topik: t("tpl.pn.ey.jad"), judulHtml: esc(t("tpl.pn.j.jad")), subHtml: esc(t("tpl.pn.s.jad")), isiHtml: `<div id="tpl-p-jad" class="ih-bagan"></div>${catatan("tpl.pn.n.jad")}`, kakiHtml: kakiSumber(["gem-gcpt"]) }),
-    daftarCelah([tx({ id: B.tp.meta.celah[3], en: B.tp.meta.celah_en[3] })]),
+    daftarCelah([tx({ id: B.tp.meta.celah[2], en: B.tp.meta.celah_en[2] })]),
   ].join("");
   biaya(); jadwal();
   siapTautan("regulasi").then(() => naikkan(el));

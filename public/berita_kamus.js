@@ -1,5 +1,5 @@
 /* Kamus dan hitungan murni analisis berita (tanpa DOM, tanpa impor; diuji di Node). Hasilnya EST/Hipotesis: kata kunci pada judul, bukan pemahaman isi.
-   Ditiru dari poskokarhutla scripts/data/berita.py (ISU, tuntutan_dari) dan index.html (negaraMedia). Tanpa skor sentimen (belum teruji). */
+   Tanpa skor sentimen (belum teruji). */
 const HARI = 86400000, JAM = 3600000;
 
 /** Isu EBET: [id, regex judul, kata cari untuk filter daftar]. */
@@ -9,13 +9,6 @@ export const ISU = [
   ["tarif", /tarif|harga patokan|\bHPP\b|\bBPP\b|feed-?in/i, "tarif"], ["atap", /PLTS\s+atap|rooftop/i, "atap"], ["psel", /\bPSEL\b|waste.to.energy|\bWtE\b|sampah.{0,25}(energi|listrik)|(energi|listrik).{0,25}sampah/i, "sampah"],
   ["panasbumi", /panas\s*bumi|geotherm|\bWKP\b/i, "panas bumi"], ["tkdn", /\bTKDN\b|local content/i, "tkdn"], ["karbon", /IDXCarbon|bursa karbon|perdagangan karbon|carbon (market|credit|trading)|kredit karbon/i, "karbon"],
   ["nuklir", /nuklir|nuclear|\bPLTN\b|\bSMR\b/i, "nuklir"], ["hidrogen", /hidrogen|hydrogen/i, "hidrogen"], ["baterai", /baterai|battery|batteries|kendaraan listrik|\bEV\b|electric vehicle/i, "baterai"],
-];
-/** Desakan publik: [id, regex topik]. Syarat tambahan: DESAK_KATA pada judul yang sama. */
-export const DESAK_KATA = /\b(desak|minta|dorong|tuntut|usul|harap|urge[sd]?|call(?:s|ed)? for|demand)/i;
-export const DESAK = [
-  ["izin", /(percepat|permudah|sederhana|simplif|streamline).{0,25}(izin|perizinan|permit)|izin.{0,25}(cepat|mudah|berbelit)|perizinan|permit/i], ["insentif", /insentif|tarif|harga|subsidi|incentive|tariff/i],
-  ["regulasi", /kepastian|regulasi|aturan|payung hukum|regulat|policy certainty/i], ["tkdn", /\bTKDN\b|local content|produk dalam negeri/i],
-  ["pensiun", /pensiun|PLTU|batu ?bara|coal/i], ["dana", /pendanaan|pembiayaan|investasi|dana\b|financ|funding|investment/i],
 ];
 /** Kabar kebijakan dan tenggat. */
 export const KEBIJAKAN = [

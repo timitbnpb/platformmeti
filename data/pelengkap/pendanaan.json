@@ -1,0 +1,1457 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pd_ob_ri_global_2022",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_ob_ri_global_2023",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_ob_ri_pbsg001_2023",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pw_P178779",
+   "isi": {
+    "uraian": "Pembangunan PLTA pompa simpan Matenggeng berikut transmisi 500 kV untuk menambah kapasitas beban puncak sistem Jawa-Bali; data Bank Dunia mencatatnya dibatalkan.",
+    "sektor": [
+     "hidro",
+     "penyimpanan",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P178779&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P178779&fl=*"
+   }
+  },
+  {
+   "id": "pi_CA_3_P010807001",
+   "isi": {
+    "uraian": "Kontribusi Kanada ke program CIF untuk mempercepat peralihan dari batu bara ke energi bersih di India, Indonesia, Filipina, dan Afrika Selatan.",
+    "sektor": [
+     "transisi-adil"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=CA-3-P010807001",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=CA-3-P010807001"
+   }
+  },
+  {
+   "id": "pd_ob_star_salak_darajat_t2_2020",
+   "isi": {
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/"
+   }
+  },
+  {
+   "id": "pd_wb_P112158",
+   "isi": {
+    "uraian": "Pinjaman untuk PLTA pompa simpan Upper Cisokan serta penguatan kemampuan PLN merencanakan proyek pompa simpan dan tenaga air.",
+    "sektor": [
+     "hidro",
+     "penyimpanan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P112158&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P112158&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P172256",
+   "isi": {
+    "uraian": "Pembangunan PLTA pompa simpan skala besar pertama di Indonesia untuk kapasitas beban puncak sistem Jawa-Bali, disertai penguatan PLN di bidang tenaga air.",
+    "sektor": [
+     "hidro",
+     "penyimpanan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P172256&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P172256&fl=*"
+   }
+  },
+  {
+   "id": "pd_ob_ri_global_2024",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_wb_P501217",
+   "isi": {
+    "uraian": "Program berbasis hasil untuk memperluas akses listrik berkelanjutan di Kalimantan dan Sumatra, dilengkapi bantuan teknis perencanaan pembangkitan.",
+    "sektor": [
+     "elektrifikasi",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P501217&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P501217&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50016_001_LN3560",
+   "isi": {
+    "uraian": "Pinjaman berbasis hasil untuk mengembangkan jaringan distribusi listrik di Indonesia bagian timur.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50016-001-LN3560",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50016-001-LN3560",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50016-001-LN3560"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51114_001_LN4009",
+   "isi": {
+    "uraian": "Tahap kedua program penguatan jaringan listrik Indonesia timur, mencakup Kalimantan, Maluku, dan Papua.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-51114-001-LN4009",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-51114-001-LN4009",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-51114-001-LN4009"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_53220_001_LN4164",
+   "isi": {
+    "uraian": "Pinjaman berbasis hasil bagi PLN untuk listrik yang terjangkau dan andal di Jawa bagian barat dan tengah serta pemakaian energi bersih.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-53220-001-LN4164",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-53220-001-LN4164",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-53220-001-LN4164"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49080_001_LN3339",
+   "isi": {
+    "uraian": "Program ADB untuk memperkuat jaringan listrik Sumatra sebagai bagian dari peningkatan ketahanan energi.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49080-001-LN3339",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49080-001-LN3339",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49080-001-LN3339"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st009_2022",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_aiib_strengthening-sumatra-power-distribution-results-based-project",
+   "isi": {
+    "uraian": "Usulan pembiayaan berbasis hasil untuk memperluas akses listrik serta memperbaiki keandalan dan efisiensi distribusi di Sumatra.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html",
+    "jenis": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html",
+    "sektor": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html"
+   }
+  },
+  {
+   "id": "pd_wb_P154291",
+   "isi": {
+    "uraian": "Pinjaman kebijakan untuk menekan biaya fiskal listrik, memperbaiki iklim investasi, mengurangi hambatan energi terbarukan, dan memperluas akses energi.",
+    "sektor": [
+     "kebijakan",
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P154291&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P154291&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P171353",
+   "isi": {
+    "uraian": "Rancangan pinjaman kebijakan untuk pembiayaan infrastruktur berkelanjutan dan transisi energi; data Bank Dunia mencatatnya dibatalkan.",
+    "sektor": [
+     "kebijakan",
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P171353&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P171353&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P174350",
+   "isi": {
+    "uraian": "Program untuk memperluas akses listrik yang berkelanjutan dan lebih murah di Maluku dan Nusa Tenggara serta memperkuat operasi perusahaan listrik.",
+    "sektor": [
+     "elektrifikasi",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P174350&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P174350&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49043_003_LN4256",
+   "isi": {
+    "uraian": "Subprogram ketiga dukungan reformasi sektor energi: keberlanjutan fiskal, tata kelola, dan perluasan investasi swasta.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan",
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-003-LN4256",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-003-LN4256",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-003-LN4256"
+   }
+  },
+  {
+   "id": "pw_P180992",
+   "isi": {
+    "uraian": "Program untuk meningkatkan pasokan dan keandalan listrik di Jawa, Madura, dan Bali serta mengintegrasikan sumber energi tersebar.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_56368_001_LN4487",
+   "isi": {
+    "uraian": "Dukungan kebijakan untuk mempercepat transisi energi dan mencapai target emisi subsektor ketenagalistrikan.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan",
+     "transisi-adil"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-56368-001-LN4487",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-56368-001-LN4487",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-56368-001-LN4487"
+   }
+  },
+  {
+   "id": "pd_ob_ri_pbsg001_2024",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_56140_001_LN4687",
+   "isi": {
+    "uraian": "Dukungan ADB untuk memperluas pasokan energi bersih dan aman di Indonesia.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-56140-001-LN4687",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-56140-001-LN4687",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-56140-001-LN4687"
+   }
+  },
+  {
+   "id": "pd_ob_pge_green_2023",
+   "isi": {
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://investasi.kontan.co.id/news/green-bond-pertamina-geothermal-pgeo-oversubscribed-825-kali"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49043_001_LN3303",
+   "isi": {
+    "uraian": "Subprogram pertama dukungan reformasi energi: akses listrik, ketahanan energi, dan pasokan yang lebih berkelanjutan.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-001-LN3303",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-001-LN3303",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-001-LN3303"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49043_002_LN3561",
+   "isi": {
+    "uraian": "Subprogram kedua reformasi energi: perbaikan fiskal dan tata kelola, investasi swasta, serta akses energi bersih.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-002-LN3561",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-002-LN3561",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-49043-002-LN3561"
+   }
+  },
+  {
+   "id": "pd_wb_P003979",
+   "isi": {
+    "uraian": "Dukungan program listrik perdesaan PLN dan koperasi, termasuk pembangkit energi terbarukan serta keterlibatan pelaku lokal dan swasta.",
+    "sektor": [
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003979&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003979&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P004021",
+   "isi": {
+    "uraian": "Penguatan transmisi 500 kV dan 150 kV serta jaringan distribusi di sistem Jawa-Bali.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P004021&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P004021&fl=*"
+   }
+  },
+  {
+   "id": "pd_ob_ri_pbsg001_2022",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pi_DE_1_202268464",
+   "isi": {
+    "uraian": "Pembangunan transmisi 275 kV dan gardu induk di Sulawesi, dari PLTA Bakaru II ke Palopo dan ke Bantaeng.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202268464",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202268464"
+   }
+  },
+  {
+   "id": "pd_wb_P003920",
+   "isi": {
+    "uraian": "Peningkatan efisiensi sektor ketenagalistrikan, antara lain rehabilitasi PLTA lama dan pembangkit diesel serta perluasan distribusi.",
+    "sektor": [
+     "efisiensi",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003920&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003920&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P003918",
+   "isi": {
+    "uraian": "Pembangunan sarana untuk melistriki desa dan menurunkan biaya distribusi listrik perdesaan.",
+    "sektor": [
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003918&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003918&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P123994",
+   "isi": {
+    "uraian": "Penguatan dan perluasan jaringan transmisi listrik untuk memenuhi pertumbuhan kebutuhan.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P123994&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P123994&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P166071",
+   "isi": {
+    "uraian": "Memperbesar investasi panas bumi lewat fasilitas pembiayaan yang menanggung sebagian risiko pengeboran eksplorasi.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P166071&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P166071&fl=*"
+   }
+  },
+  {
+   "id": "pd_ob_star_salak_darajat_t1_2020",
+   "isi": {
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/"
+   }
+  },
+  {
+   "id": "pd_aiib_pln-east-java-bali-power-distribution-strengthening-project",
+   "isi": {
+    "uraian": "Penguatan jaringan distribusi PLN untuk memperbaiki akses dan mutu listrik di Jawa Timur dan Bali.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://www.aiib.org/en/projects/details/2021/approved/Indonesia-PLN-East-Java-Bali-Power-Distribution-Strengthening-Project.html",
+    "jenis": "https://www.aiib.org/en/projects/details/2021/approved/Indonesia-PLN-East-Java-Bali-Power-Distribution-Strengthening-Project.html",
+    "sektor": "https://www.aiib.org/en/projects/details/2021/approved/Indonesia-PLN-East-Java-Bali-Power-Distribution-Strengthening-Project.html"
+   }
+  },
+  {
+   "id": "pi_DE_1_202467991",
+   "isi": {
+    "uraian": "Pinjaman berbasis hasil yang dibiayai bersama ADB, KfW, dan AFD untuk transisi listrik bersih menuju emisi nol bersih.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "transisi-adil",
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202467991",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202467991",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202467991"
+   }
+  },
+  {
+   "id": "pd_wb_P003825",
+   "isi": {
+    "uraian": "Proyek kelistrikan yang mencakup perluasan PLTP Kamojang 110 MW, perbaikan jaringan distribusi PLN, dan pelatihan.",
+    "sektor": [
+     "panas-bumi",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003825&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003825&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_52282_001_LN3928",
+   "isi": {
+    "uraian": "Perluasan kapasitas panas bumi melalui GDE, badan usaha milik negara di bidang eksplorasi dan pengembangan panas bumi.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-001-LN3928",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-001-LN3928",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-001-LN3928"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st011t4_2023",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st007_2020",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_wb_P003826",
+   "isi": {
+    "uraian": "Pembangunan bendungan dan PLTA Cirata di Sungai Citarum berkapasitas 500 MW untuk beban puncak Jawa.",
+    "sektor": [
+     "hidro"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003826&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003826&fl=*"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st012t4_2024",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_wb_P003975",
+   "isi": {
+    "uraian": "Perluasan dan peningkatan jaringan transmisi sistem Jawa-Bali untuk memenuhi pertumbuhan permintaan listrik.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003975&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003975&fl=*"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st008_2021",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st013t4_2024",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_wb_P003910",
+   "isi": {
+    "uraian": "Reformasi sektor listrik disertai pembangunan pembangkit di Sumatra dan Kalimantan, termasuk PLTA Besai.",
+    "sektor": [
+     "hidro",
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003910&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003910&fl=*"
+   }
+  },
+  {
+   "id": "pi_DE_1_201568252",
+   "isi": {
+    "uraian": "Dukungan bagi PLN untuk membangun, memperluas, atau merehabilitasi pembangkit listrik tenaga air.",
+    "sektor": [
+     "hidro"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-201568252",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-201568252"
+   }
+  },
+  {
+   "id": "pd_wb_P003803",
+   "isi": {
+    "uraian": "Pembangunan PLTA Saguling di Sungai Citarum untuk kapasitas beban puncak sistem Jawa, disertai penguatan kemampuan PLN.",
+    "sektor": [
+     "hidro"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003803&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003803&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_42916_014_LN3089",
+   "isi": {
+    "uraian": "Pengembangan lapangan uap Sarulla di Sumatra Utara dan tiga unit pembangkit panas bumi berkapasitas total sekitar 320 MW.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42916-014-LN3089",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42916-014-LN3089"
+   }
+  },
+  {
+   "id": "pi_DE_1_200966358",
+   "isi": {
+    "uraian": "Program kerja sama Jerman di bidang energi panas bumi.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-200966358",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-200966358"
+   }
+  },
+  {
+   "id": "pd_aiib_development-of-pumped-storage-hydropower-in-java-bali-system-the-proje",
+   "isi": {
+    "uraian": "Pembangunan PLTA pompa simpan Upper Cisokan, dibiayai bersama Bank Dunia, disertai penguatan kemampuan PLN.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "hidro",
+     "penyimpanan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html",
+    "jenis": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html",
+    "sektor": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html"
+   }
+  },
+  {
+   "id": "pd_wb_P117323",
+   "isi": {
+    "uraian": "Penguatan sistem transmisi di Jawa dan Sumatra bagian selatan tengah serta dukungan penyiapan proyek tenaga air.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P117323&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P117323&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_42362_013_LN3083",
+   "isi": {
+    "uraian": "Pembangunan transmisi tegangan ekstra tinggi sepanjang 220 km untuk memperkuat sistem Jawa-Bali dan memenuhi kebutuhan Bali.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42362-013-LN3083",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42362-013-LN3083",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42362-013-LN3083"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP083",
+   "isi": {
+    "uraian": "Pendanaan Green Climate Fund untuk mitigasi risiko sumber daya panas bumi di Indonesia.",
+    "jenis": "blended",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-41317-FP083",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-41317-FP083",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-41317-FP083"
+   }
+  },
+  {
+   "id": "pd_wb_P003835",
+   "isi": {
+    "uraian": "Perluasan pasokan listrik, mencakup dua unit PLTU batu bara 400 MW di Suralaya dan jaringan distribusi di Jawa.",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P003835&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P003835&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_701_8_201942390",
+   "isi": {
+    "uraian": "Pembangunan PLTP Hululais di Bengkulu yang tersambung ke sistem Sumatra untuk menambah dan menstabilkan pasokan listrik.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-701-8-201942390",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-701-8-201942390"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_52282_003_LN4673",
+   "isi": {
+    "uraian": "Tambahan pembiayaan kelebihan biaya untuk PLTP Patuha Unit 2 berkapasitas 110 MW di Jawa Barat.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-003-LN4673",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-003-LN4673",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-003-LN4673"
+   }
+  },
+  {
+   "id": "pd_media_kasiterisolasi",
+   "isi": {
+    "uraian": "Rencana PLTS dengan baterai di 10 lokasi terisolasi di Sulawesi Tengah untuk mengurangi pemakaian diesel.",
+    "sektor": [
+     "surya",
+     "penyimpanan",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi",
+    "sektor": "https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st010t4_2023",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50330_001_LN3647",
+   "isi": {
+    "uraian": "Pengembangan lapangan uap dan pembangkit panas bumi sekitar 90 MW di Sumatra Selatan.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50330-001-LN3647",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50330-001-LN3647"
+   }
+  },
+  {
+   "id": "pd_wb_P113078",
+   "isi": {
+    "uraian": "Investasi untuk menambah listrik dari panas bumi, termasuk konfirmasi sumber daya dan pengembangan lapangan uap.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P113078&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P113078&fl=*"
+   }
+  },
+  {
+   "id": "pi_DE_1_201468040",
+   "isi": {
+    "uraian": "Dukungan bagi PLN untuk membangun, memperluas, atau merehabilitasi pembangkit listrik tenaga air.",
+    "sektor": [
+     "hidro"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-201468040",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-201468040"
+   }
+  },
+  {
+   "id": "pi_CA_3_P006167001",
+   "isi": {
+    "uraian": "Pendanaan Kanada untuk menahan perluasan batu bara melalui energi surya, angin, panas bumi, efisiensi, dan peningkatan jaringan.",
+    "sektor": [
+     "transisi-adil",
+     "surya",
+     "bayu",
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=CA-3-P006167001",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=CA-3-P006167001"
+   }
+  },
+  {
+   "id": "pi_FR_3_CID112901",
+   "isi": {
+    "uraian": "Pinjaman anggaran 150 juta euro dari AFD, dibiayai bersama ADB dan KfW, untuk kerangka kebijakan transisi energi.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan",
+     "transisi-adil"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=FR-3-CID112901",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=FR-3-CID112901",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=FR-3-CID112901"
+   }
+  },
+  {
+   "id": "pd_aiib_affordable-and-sustainable-energy-transition-program-subprogram-2",
+   "isi": {
+    "uraian": "Usulan program untuk kebijakan transisi energi bersih serta penguatan tata kelola dan kesehatan keuangan sektor listrik.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan",
+     "transisi-adil"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://www.aiib.org/en/projects/details/2026/proposed/indonesia-affordable-and-sustainable-energy-transition-program-subprogram-2.html",
+    "jenis": "https://www.aiib.org/en/projects/details/2026/proposed/indonesia-affordable-and-sustainable-energy-transition-program-subprogram-2.html",
+    "sektor": "https://www.aiib.org/en/projects/details/2026/proposed/indonesia-affordable-and-sustainable-energy-transition-program-subprogram-2.html"
+   }
+  },
+  {
+   "id": "pw_P093047",
+   "isi": {
+    "uraian": "Rancangan pembiayaan akses listrik perdesaan; data Bank Dunia mencatatnya dibatalkan.",
+    "sektor": [
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P093047&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P093047&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P063913",
+   "isi": {
+    "uraian": "Perbaikan keandalan dan efisiensi sistem listrik Jawa-Bali serta dukungan restrukturisasi PLN dan PGN.",
+    "sektor": [
+     "jaringan",
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P063913&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P063913&fl=*"
+   }
+  },
+  {
+   "id": "pi_US_GOV_18_IDN_2750BXCOMD_GRN_PRSPTY_0377",
+   "isi": {
+    "uraian": "Fasilitas pendanaan proyek rendah karbon di bidang energi terbarukan dan pengelolaan sumber daya alam.",
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-18-IDN-2750BXCOMD-GRN_PRSPTY-0377",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-18-IDN-2750BXCOMD-GRN_PRSPTY-0377"
+   }
+  },
+  {
+   "id": "pd_wb_P004007",
+   "isi": {
+    "uraian": "Penyelesaian PLTA Cirata tahap kedua dengan tambahan empat unit pembangkit 125 MW.",
+    "sektor": [
+     "hidro"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P004007&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P004007&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_701_8_202004819",
+   "isi": {
+    "uraian": "Pembangunan PLTA Peusangan di Aceh beserta transmisi untuk mengurangi kekurangan pasokan sistem Aceh dan Sumatra Utara.",
+    "sektor": [
+     "hidro",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-701-8-202004819",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-701-8-202004819"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_44906_014_LN2740",
+   "isi": {
+    "uraian": "Pinjaman ADB kepada Indonesia Eximbank dalam kerangka strategi negara untuk pertumbuhan yang berpihak pada warga miskin.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-44906-014-LN2740",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-44906-014-LN2740",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-44906-014-LN2740"
+   }
+  },
+  {
+   "id": "pd_media_asirp16triliun",
+   "isi": {
+    "uraian": "Pembangunan PLTS terapung di Waduk Gajah Mungkur, Wonogiri, yang ditargetkan beroperasi pada akhir 2027.",
+    "sektor": [
+     "surya"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun",
+    "sektor": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_42916_014_LN8277",
+   "isi": {
+    "uraian": "Pengembangan lapangan uap Sarulla di Sumatra Utara dan tiga unit pembangkit panas bumi berkapasitas total sekitar 320 MW.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42916-014-LN8277",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-42916-014-LN8277"
+   }
+  },
+  {
+   "id": "pi_DE_1_201567676",
+   "isi": {
+    "uraian": "Tahap kedua program energi terbarukan untuk elektrifikasi pulau-pulau kecil.",
+    "sektor": [
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-201567676",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-201567676"
+   }
+  },
+  {
+   "id": "pd_ob_ri_st006_2019",
+   "isi": {
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "sektor": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8"
+   }
+  },
+  {
+   "id": "pd_wb_P042882",
+   "isi": {
+    "uraian": "Mendorong pembangkit energi terbarukan skala kecil oleh swasta, koperasi, dan LSM yang menjual listrik ke PLN.",
+    "sektor": [
+     "hidro",
+     "bioenergi",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P042882&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P042882&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50156_001_LN3487",
+   "isi": {
+    "uraian": "Pengembangan uap dan satu unit pembangkit panas bumi sekitar 80 MW di Muara Laboh, Solok Selatan.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50156-001-LN3487",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50156-001-LN3487"
+   }
+  },
+  {
+   "id": "pd_jetp_35",
+   "isi": {
+    "uraian": "PLTS terapung di Waduk Saguling yang dibiayai DEG, Proparco, dan Standard Chartered."
+   },
+   "sumber": {
+    "uraian": "https://finance.detik.com/energi/d-7892187/proyek-plts-saguling-diguyur-rp-1-triliun"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51209_001_LN3606",
+   "isi": {
+    "uraian": "Tahap pertama pembangunan dan pengoperasian PLTB 72 MW di Jeneponto, Sulawesi Selatan.",
+    "sektor": [
+     "bayu"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-51209-001-LN3606",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-51209-001-LN3606"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_40061_013_LN2619",
+   "isi": {
+    "uraian": "Peningkatan efisiensi dan mutu distribusi listrik PLN di Jawa-Bali agar gangguan lebih jarang dan lebih singkat.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "efisiensi",
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-40061-013-LN2619",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-40061-013-LN2619",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-40061-013-LN2619"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_45064_001_LN2805",
+   "isi": {
+    "uraian": "Program pembangunan rendah karbon dan tangguh iklim yang mendukung target penurunan emisi Indonesia.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-45064-001-LN2805",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-45064-001-LN2805",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-45064-001-LN2805"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_47937_001_LN8283",
+   "isi": {
+    "uraian": "Tahap eksplorasi dan pengeboran proyek panas bumi Rantau Dedap 240 MW di Sumatra Selatan.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-47937-001-LN8283",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-47937-001-LN8283"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_41074_013_LN3015",
+   "isi": {
+    "uraian": "Investasi transmisi strategis untuk memperkuat jaringan listrik Kalimantan Barat dan menyalurkan listrik yang lebih murah.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "jaringan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-41074-013-LN3015",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-41074-013-LN3015",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-41074-013-LN3015"
+   }
+  },
+  {
+   "id": "pd_wb_P155047",
+   "isi": {
+    "uraian": "Fasilitas mitigasi risiko pengeboran eksplorasi panas bumi untuk mendorong investasi pembangkit panas bumi.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P155047&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P155047&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P036044",
+   "isi": {
+    "uraian": "Rancangan proyek energi terbarukan di Indonesia bagian timur; data Bank Dunia mencatatnya dibatalkan."
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P036044&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_57311_001_LN4474",
+   "isi": {
+    "uraian": "Pembangkit panas bumi baru 82,7 MW di Muara Laboh, melengkapi pembangkit yang sudah dibiayai ADB.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-57311-001-LN4474",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-57311-001-LN4474"
+   }
+  },
+  {
+   "id": "pi_AU_5_INO093",
+   "isi": {
+    "uraian": "Kemitraan Australia dan Indonesia bernama Kinetik untuk mendorong investasi dan kebijakan transisi energi menuju emisi nol bersih.",
+    "sektor": [
+     "transisi-adil",
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=AU-5-INO093",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=AU-5-INO093"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_52282_001_LN8380",
+   "isi": {
+    "uraian": "Perluasan kapasitas panas bumi melalui GDE agar sistem listrik lebih berkelanjutan dan tangguh.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-001-LN8380",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-001-LN8380",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-52282-001-LN8380"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_5_7_6618680",
+   "isi": {
+    "uraian": "Pembayaran Jerman ke Energy Transition Mechanism ADB untuk mendanai pensiun dini PLTU dan penggantinya yang ramah iklim.",
+    "sektor": [
+     "transisi-adil",
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-5-7-6618680",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-5-7-6618680"
+   }
+  },
+  {
+   "id": "pi_AU_5_INN037",
+   "isi": {
+    "uraian": "Kemitraan Australia untuk mutu keputusan dan praktik pembangunan infrastruktur di Asia Tenggara.",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=AU-5-INN037",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=AU-5-INN037"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_40009_013_LN2264",
+   "isi": {
+    "uraian": "Pinjaman untuk membantu pemerintah menyiapkan proyek kerja sama dengan badan usaha, terutama listrik, jalan tol, dan transportasi.",
+    "jenis": "pinjaman lunak",
+    "sektor": [
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-40009-013-LN2264",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-40009-013-LN2264",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-40009-013-LN2264"
+   }
+  },
+  {
+   "id": "pi_AU_5_INO672",
+   "isi": {
+    "uraian": "Modal investasi Australia untuk menarik pembiayaan swasta bagi usaha kecil dan menengah yang mendukung transisi energi bersih.",
+    "sektor": [
+     "pembiayaan",
+     "transisi-adil"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=AU-5-INO672",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=AU-5-INO672"
+   }
+  },
+  {
+   "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+   "isi": {
+    "uraian": "Pembiayaan PLTS terapung 100 MW di Waduk Gajah Mungkur, Kabupaten Wonogiri, Jawa Tengah.",
+    "sektor": [
+     "surya"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "sektor": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
+   }
+  },
+  {
+   "id": "pd_aiib_proyek-hijaunesia-staple-financing-pasuruan-100-mw-solar-pv-project",
+   "isi": {
+    "uraian": "Pembiayaan PLTS darat 100 MW di Pasuruan, Jawa Timur, bersama ADB sebagai pemberi pinjaman utama.",
+    "sektor": [
+     "surya"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://www.aiib.org/en/projects/details/2025/approved/indonesia-proyek-hijaunesia-staple-financing-pasuruan-100-mw-solar-pv-project.html",
+    "sektor": "https://www.aiib.org/en/projects/details/2025/approved/indonesia-proyek-hijaunesia-staple-financing-pasuruan-100-mw-solar-pv-project.html"
+   }
+  },
+  {
+   "id": "pi_DE_1_202121689",
+   "isi": {
+    "uraian": "Kerja sama Jerman untuk membantu lembaga pemerintah menghadapi kenaikan kebutuhan energi sambil menurunkan emisi.",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202121689",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=DE-1-202121689"
+   }
+  },
+  {
+   "id": "pd_wb_P035544",
+   "isi": {
+    "uraian": "Penyediaan sistem surya rumahan bagi warga perdesaan yang sulit dijangkau listrik konvensional, dengan keterlibatan swasta.",
+    "sektor": [
+     "surya",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://search.worldbank.org/api/v3/projects?format=json&id=P035544&fl=*",
+    "sektor": "https://search.worldbank.org/api/v3/projects?format=json&id=P035544&fl=*"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50156_001_LN8315",
+   "isi": {
+    "uraian": "Pengembangan uap dan satu unit pembangkit panas bumi sekitar 80 MW di Muara Laboh, Solok Selatan.",
+    "sektor": [
+     "panas-bumi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50156-001-LN8315",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XM-DAC-46004-50156-001-LN8315"
+   }
+  },
+  {
+   "id": "pi_US_GOV_20_NN4009020",
+   "isi": {
+    "uraian": "Pendanaan bagi laboratorium nasional Amerika Serikat untuk kerja sama pengawasan bahan nuklir dengan regulator dan operator negara lain."
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-20-NN4009020"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_OAA_A_17_00010",
+   "isi": {
+    "uraian": "Kemitraan antara utilitas listrik dan gas serta pembuat kebijakan di negara berkembang dengan mitra dari Amerika Serikat.",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-1-AID-OAA-A-17-00010",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-1-AID-OAA-A-17-00010"
+   }
+  },
+  {
+   "id": "pi_US_GOV_20_DN4001020_30281",
+   "isi": {
+    "uraian": "Pendanaan bagi laboratorium nasional Amerika Serikat untuk kerja sama pengawasan bahan nuklir dengan regulator dan operator negara lain."
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-20-DN4001020-30281"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_720DD122T00002",
+   "isi": {
+    "uraian": "Perjanjian USAID dengan laboratorium energi terbarukan NREL untuk sistem energi rendah karbon dan tahan iklim.",
+    "sektor": [
+     "transisi-adil"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-1-720DD122T00002",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-1-720DD122T00002"
+   }
+  },
+  {
+   "id": "pi_NL_1_PPR_18737",
+   "isi": {
+    "uraian": "Program mikrohidro berbasis masyarakat melalui fasilitas pendukung PNPM.",
+    "sektor": [
+     "hidro",
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=NL-1-PPR-18737",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=NL-1-PPR-18737"
+   }
+  },
+  {
+   "id": "pi_NL_1_PPR_13996",
+   "isi": {
+    "uraian": "Kerja sama Belanda untuk memperluas akses energi terbarukan di Indonesia.",
+    "sektor": [
+     "elektrifikasi"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=NL-1-PPR-13996",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=NL-1-PPR-13996"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_6_17981_17981A0101",
+   "isi": {
+    "uraian": "Program pelatihan Swedia untuk pengembangan organisasi mitra dalam proyek infrastruktur berkelanjutan yang layak dibiayai."
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=SE-0-SE-6-17981-17981A0101"
+   }
+  },
+  {
+   "id": "pi_KR_GOV_100_1450000_2022_007",
+   "isi": {
+    "uraian": "Penyaluran sistem kendaraan listrik bertenaga surya beserta infrastrukturnya untuk mengurangi emisi gas rumah kaca.",
+    "jenis": "hibah",
+    "sektor": [
+     "surya"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=KR-GOV-100-1450000_2022_007",
+    "jenis": "https://d-portal.org/q.json?select=*&from=act&aid=KR-GOV-100-1450000_2022_007",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=KR-GOV-100-1450000_2022_007"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_EPP_A_00_07_00008",
+   "isi": {
+    "uraian": "Kemitraan antara utilitas listrik dan gas serta pembuat kebijakan di negara berkembang dengan mitra dari Amerika Serikat.",
+    "sektor": [
+     "kebijakan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-1-AID-EPP-A-00-07-00008",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=US-GOV-1-AID-EPP-A-00-07-00008"
+   }
+  },
+  {
+   "id": "pi_XI_IATI_EC_INTPA_2024_PC_37854",
+   "isi": {
+    "uraian": "Fasilitas Uni Eropa untuk transisi energi Indonesia dalam kerangka fasilitas investasi Asia Pasifik.",
+    "sektor": [
+     "transisi-adil",
+     "pembiayaan"
+    ]
+   },
+   "sumber": {
+    "uraian": "https://d-portal.org/q.json?select=*&from=act&aid=XI-IATI-EC_INTPA-2024-PC-37854",
+    "sektor": "https://d-portal.org/q.json?select=*&from=act&aid=XI-IATI-EC_INTPA-2024-PC-37854"
+   }
+  }
+ ]
+}

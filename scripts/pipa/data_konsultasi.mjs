@@ -28,7 +28,7 @@ export function bangun(seed, posisi, tanggalBangun = TGL) {
   }
   baris.sort((a, b) => (a.tenggat || '9').localeCompare(b.tenggat || '9') || a.id.localeCompare(b.id));
   return { lapis: 'publik', dibangun_pada: tanggalBangun, jumlah: baris.length, baris,
-    meta: { ditolak, celah: ['JDIH ESDM (uji publik) 403 untuk bot, partisipasi.setkab.go.id tidak terjangkau, dan DPR belum dipanen: tenggat masukan hanya diisi bila ada sumber resmi; tidak ditebak.', 'Hanya RUU EBET yang punya sumber terverifikasi; RPP/RPerpres/RPermen lain belum dimuat.'] } };
+    meta: { ditolak, celah: ['JDIH ESDM (uji publik) tidak mengizinkan akses otomatis, partisipasi.setkab.go.id tidak terjangkau, dan situs DPR belum diperiksa: tenggat masukan hanya diisi bila ada sumber resmi; tidak ditebak.', 'Hanya RUU EBET yang punya sumber terverifikasi; RPP/RPerpres/RPermen lain belum dimuat.'] } };
 }
 /** Baris kalender jenis "tenggat" dari butir yang punya tenggat terverifikasi. Id tg_* supaya bisa diganti ulang. */
 export const tenggatDari = (k) => k.baris.filter((b) => b.tenggat).map((b) => ({ id: 'tg_' + b.id, tanggal: b.tenggat, judul: `Tenggat masukan: ${b.judul}`, mitra: b.instansi, jenis: 'tenggat', sumber: { label: 'konsultasi', url: b.tautan, tanggal: b.tanggal_periksa } }));

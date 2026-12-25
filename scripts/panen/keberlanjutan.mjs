@@ -90,6 +90,6 @@ const org = new Set(JSON.parse(readFileSync("public/data/organisasi.json", "utf8
 export function bangun() {
   const ket = {};
   for (const [id, v] of Object.entries(BENIH)) { if (!org.has(id)) throw new Error("org_id tak ada: " + id); ket[id] = v; }
-  return { lapis: "keberlanjutan", dibangun_pada: TGL, catatan: "Angka dibaca dari PDF laporan resmi; PDF tidak disimpan di repo. Cakupan baru sebagian: lihat jumlah.", jumlah: Object.keys(ket).length, org: ket };
+  return { lapis: "keberlanjutan", dibangun_pada: TGL, catatan: "Angka dibaca dari PDF laporan resmi; PDF asli ada pada tautan sumber. Cakupan baru sebagian: lihat jumlah.", jumlah: Object.keys(ket).length, org: ket };
 }
 if (process.argv[1]?.endsWith("keberlanjutan.mjs")) { writeFileSync("public/data/keberlanjutan.json", JSON.stringify(bangun(), null, 1) + "\n"); console.log("ok", Object.keys(BENIH).length); }

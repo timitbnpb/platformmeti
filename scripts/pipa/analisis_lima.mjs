@@ -4,7 +4,8 @@
 //   node scripts/pipa/analisis_lima.mjs
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
-import { lajuTren, tahunTercapai, ujiBalik } from "../../public/inti/proyeksi_rumus.js";
+import { lajuHistoris } from "./target_realisasi.mjs";
+import { tahunTercapai, ujiBalik } from "../../public/inti/proyeksi_rumus.js";
 import { PENDANAAN, hitung } from "../../public/inti/finansial_rumus.js";
 import { ujiMacet } from "../../public/inti/macet_rumus.js";
 import { kepekaan } from "../../public/inti/siap_rumus.js";
@@ -18,7 +19,8 @@ const sumber = (judul, url, tanggal) => ({ judul, url, tanggal });
 
 /* ---------- 1. proyeksi ----------
    E-15: titik awal dan garis utama memakai angka ESDM (kapasitas per teknologi dari target.json = seri angka_kunci;
-   bauran dari angka_kunci). IRENA dan Energy Institute hanya pembanding bernama. Laju = cara /target (lajuTren). */
+   bauran dari angka_kunci). IRENA dan Energy Institute hanya pembanding bernama. Laju = cara /target (lajuHistoris, E-36),
+   dihitung dari Statistik Ketenagalistrikan saja; titik 2025 (Laporan Kinerja) dipakai sebagai titik awal, bukan untuk laju. */
 export const TEK_PROYEKSI = { surya: "surya_mw", hidro: "hidro_mw", bayu: "bayu_mw", "panas-bumi": "panas_bumi_mw", bioenergi: "bioenergi_mw" };
 export function deretKapasitas(tren, teknologi) {
   const m = new Map();
@@ -29,23 +31,26 @@ export function proyeksiData({ tren, target, kapasitas, angka }) {
   const T = (id) => target.target.find((x) => x.id === id), A = (id) => angka.angka.find((x) => x.id === id);
   const ruptl = T("ruptl-ebt-2034"), ken30 = T("ken-2030"), ken50 = T("ken-2050");
   const tek = Object.fromEntries(Object.entries(TEK_PROYEKSI).map(([k, f]) => [k, kapasitas.map((r) => [r.tahun, bulat(r[f])])]));
+  const dariStat = new Set(kapasitas.filter((r) => String(r.sumber_id).startsWith("stat-")).map((r) => r.tahun));
+  const stat = Object.fromEntries(Object.entries(tek).map(([k, d]) => [k, d.filter((x) => dariStat.has(x[0]))]));
+  const laju1 = (d) => lajuHistoris(d.map(([t, v]) => ({ t, v })));
   const total = kapasitas.map((r) => [r.tahun, bulat(r.total_ebt_mw)]), irenaDeret = deretKapasitas(tren, ["total_ebt"]);
   const primer = A("bauran_energi_primer"), kap = A("kapasitas_terbarukan"), ei = ken30.seri.map((s) => [s.t, s.v]);
   const uji = (d) => { const u = ujiBalik(d, 5, 3); return { h: u.h, n: u.n, galat: bulat(u.galat), galatNaif: bulat(u.galatNaif), cakupan: bulat(u.cakupan), lolos: u.lolos }; };
   const irena = tren.sumber[0];
   const ken = [ken30, ken50].map((k) => ({ tahun: k.tahun, persen: k.nilai }));
-  const lajuEi = lajuTren(ei), eiAkhir = ei.at(-1);
+  const lajuEi = laju1(ei), eiAkhir = ei.at(-1);
   return {
     lapis: "publik", dibangun_pada: tanggalData(target), tek, total, irena: irenaDeret,
     bauran: [primer.tahun, primer.nilai], bauranEi: ei,
-    laju: Object.fromEntries(Object.entries(tek).map(([k, d]) => [k, bulat(lajuTren(d))])), lajuBauran: bulat(lajuEi, 3),
+    laju: Object.fromEntries(Object.entries(stat).map(([k, d]) => [k, bulat(laju1(d))])), lajuBauran: bulat(lajuEi, 3),
     // pembanding: hitungan /target (awal Energy Institute), supaya beda tahun capaian bisa dijelaskan di layar
     tahunEi: ken.map((k) => tahunTercapai(k.persen - eiAkhir[1], lajuEi, eiAkhir[0])),
     target: {
-      ruptl: { tambah_mw: bulat(ruptl.nilai - ruptl.jalur[0][1]), dari: ruptl.jalur[0][0], tahun: ruptl.tahun, dokumen: ruptl.dokumen },
+      ruptl: { tambah_mw: bulat(ruptl.nilai - ruptl.dasar), dari: kapasitas.find((r) => Math.abs(r.total_ebt_mw - ruptl.dasar) < 1).tahun, tahun: ruptl.tahun, dokumen: ruptl.dokumen },
       ken, dokumenKen: ken30.dokumen,
     },
-    uji: { total: uji(Object.values(tek)), bauran: uji([ei]) },
+    uji: { total: uji(Object.values(stat)), bauran: uji([ei]) },
     sumber: [sumber(kap.sumber.nama, kap.sumber.url, kap.sumber.tanggal_periksa), sumber(primer.sumber.nama, primer.sumber.url, primer.sumber.tanggal_periksa),
       sumber(irena.judul, irena.url, tren.dibangun_pada), sumber(ken30.sumberRealisasi.judul, ken30.sumberRealisasi.url, ken30.sumberRealisasi.tgl),
       sumber(ruptl.dokumen, ruptl.url, tanggalData(target)), sumber(ken30.dokumen, ken30.url, tanggalData(target)), sumber("Pelacak target METI", "/target", tanggalData(target))],

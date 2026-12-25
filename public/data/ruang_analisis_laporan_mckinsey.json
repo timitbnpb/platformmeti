@@ -1,0 +1,775 @@
+{
+ "baris": [
+  {
+   "id": "lp-mck-sea-bauran",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Batu bara di listrik dan energi Asia Tenggara, terbitan 2022",
+    "en": "Coal in Southeast Asia's power and energy, 2022 edition",
+    "zh": "东南亚电力与能源中的煤炭（2022年版）"
+   },
+   "tanya": {
+    "id": "Seberapa besar porsi batu bara pada listrik dibanding energi primer Asia Tenggara dalam data terbitan 2022?",
+    "en": "How large is coal's share of power compared with primary energy in Southeast Asia, per data published in 2022?",
+    "zh": "按2022年发布的数据，东南亚发电中的煤炭占比与一次能源相比有多大？"
+   },
+   "inti": {
+    "id": "porsi batu bara dalam pembangkitan listrik",
+    "en": "coal share of electricity generation",
+    "zh": "发电量中煤炭占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: data dari BP energy outlook 2022; tahun data tidak disebut. Energi primer mencakup 6 negara, listrik hanya 4 negara (Indonesia, Malaysia, Thailand, Vietnam), jadi kedua baris tidak setara dan bukan angka Indonesia. Jumlah tiap baris tidak genap 100%. Di halaman yang sama ada angka fosil di atas 90% dan di atas 82% yang tidak sejalan.",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: data from BP energy outlook 2022; data year not stated. Primary energy covers 6 countries, electricity only 4 (Indonesia, Malaysia, Thailand, Vietnam), so the two rows are not like for like and neither is an Indonesian figure. Rows do not add to 100%. The same page gives fossil shares of over 90% and over 82%, which disagree.",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：数据来自BP 2022能源展望，未注明数据年份。一次能源覆盖6国，电力仅覆盖4国（印尼、马来西亚、泰国、越南），两行口径不同，均非印尼数据。各行合计不足100%。同页给出的化石能源占比“超过90%”与“超过82%”互相矛盾。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 148,
+   "tautan": [
+    "/banding",
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-mck-sea-surya-angin",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Surya dan angin Asia Tenggara: 2022 lawan kebutuhan 2030",
+    "en": "Southeast Asian solar and wind: 2022 against 2030 need",
+    "zh": "东南亚光伏与风电：2022年与2030年需求"
+   },
+   "tanya": {
+    "id": "Berapa kapasitas surya dan angin Asia Tenggara yang dibutuhkan pada 2030 agar komitmen iklimnya tercapai?",
+    "en": "How much solar and wind does Southeast Asia need by 2030 to meet its climate commitments?",
+    "zh": "东南亚要兑现气候承诺，2030年需要多少光伏与风电装机？"
+   },
+   "inti": {
+    "id": "kapasitas surya yang dibutuhkan pada 2030",
+    "en": "solar capacity needed in 2030",
+    "zh": "2030年所需光伏装机"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: proyeksi McKinsey untuk jalur komitmen iklim tercapai; asumsinya tidak dirinci. Angin 2030 tertulis lebih dari 40 GW. Teks asli menyebut kapasitas tahunan, tetapi besarannya tampak sebagai kapasitas kumulatif. Angka kawasan, bukan target Indonesia.",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: McKinsey projection for a pathway that meets climate commitments; assumptions are not detailed. Wind in 2030 is written as more than 40 GW. The original text says annual capacity, but the size suggests cumulative capacity. A regional figure, not an Indonesian target.",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：麦肯锡对兑现气候承诺路径的预测，假设未详列。2030年风电写作“超过40吉瓦”。原文称年度装机，但量级看似累计装机。为区域数据，非印尼目标。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 148,
+   "tautan": [
+    "/surya",
+    "/angin",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-mck-sea-kapasitas-terbarukan",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_mckinsey.json",
+    "angka_kunci.json"
+   ],
+   "judul": {
+    "id": "Porsi terbarukan dalam kapasitas: Indonesia dan tetangga, 2022",
+    "en": "Renewable share of capacity: Indonesia and neighbours, 2022",
+    "zh": "可再生能源装机占比：印尼与邻国（2022年）"
+   },
+   "tanya": {
+    "id": "Seberapa jauh porsi energi terbarukan dalam kapasitas terpasang Indonesia dari Vietnam dan Thailand pada terbitan 2022?",
+    "en": "How far was Indonesia's renewable share of installed capacity behind Vietnam and Thailand in the 2022 publication?",
+    "zh": "在2022年的报告中，印尼可再生能源装机占比比越南和泰国落后多少？"
+   },
+   "inti": {
+    "id": "porsi Indonesia menurut laporan",
+    "en": "Indonesia's share according to the report",
+    "zh": "报告所列印尼占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: data kompilasi dari Vietnam Briefing 2022, NBR 2022, dan Kementerian Investasi Indonesia. Tahun data dan definisi terbarukan tiap negara tidak disebut dan mungkin berbeda. Baris platform memakai porsi kapasitas terbarukan Indonesia tahun 2024, jadi selisihnya dengan baris laporan bukan ukuran pertumbuhan.",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: compiled data from Vietnam Briefing 2022, NBR 2022 and Indonesia's Investment Ministry. Data year and each country's renewable definition are not stated and may differ. The platform row is Indonesia's 2024 renewable capacity share, so the gap to the report row is not a measure of growth.",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：汇编数据，来自Vietnam Briefing 2022、NBR 2022及印尼投资部。各国数据年份与可再生能源定义未注明，可能不同。平台行为印尼2024年可再生能源装机占比，与报告行的差值不代表增长。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 148,
+   "tautan": [
+    "/banding",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-mck-sea-permintaan",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Pemakai energi terbesar di Asia Tenggara, terbitan 2022",
+    "en": "Largest energy users in Southeast Asia, 2022 edition",
+    "zh": "东南亚最大能源消费国（2022年版）"
+   },
+   "tanya": {
+    "id": "Berapa bagian permintaan energi Asia Tenggara yang dipakai Indonesia menurut data terbitan 2022?",
+    "en": "What share of Southeast Asian energy demand is Indonesia's, per data published in 2022?",
+    "zh": "按2022年发布的数据，印尼占东南亚能源需求的多大比例？"
+   },
+   "inti": {
+    "id": "bagian Indonesia dari permintaan energi kawasan",
+    "en": "Indonesia's share of regional energy demand",
+    "zh": "印尼占区域能源需求比例"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: data dari BP energy outlook 2022; tahun data tidak disebut. Hanya enam negara terbesar yang ditampilkan.",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: data from BP energy outlook 2022; data year not stated. Only the six largest countries are shown.",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：数据来自BP 2022能源展望，未注明数据年份。仅列出最大的六个国家。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 148,
+   "tautan": [
+    "/banding"
+   ]
+  },
+  {
+   "id": "lp-mck-laju-surya",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Laju pasang surya 2016-2021 lawan kebutuhan 2021-2030",
+    "en": "Solar build rate 2016-2021 against 2021-2030 need",
+    "zh": "2016-2021年光伏装机速度与2021-2030年需求"
+   },
+   "tanya": {
+    "id": "Berapa kali lebih cepat tiap wilayah harus memasang surya sampai 2030 dibanding 2016-2021?",
+    "en": "How much faster must each region install solar to 2030 than in 2016-2021?",
+    "zh": "到2030年各地区的光伏装机速度需比2016-2021年快多少？"
+   },
+   "inti": {
+    "id": "lipat percepatan yang dibutuhkan Asia Tenggara",
+    "en": "faster needed in Southeast Asia",
+    "zh": "东南亚需要提速的倍数"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: kolom 2016-2021 adalah data (IRENA 2022), kolom 2021-2030 adalah kebutuhan menurut skenario komitmen tercapai dari McKinsey Global Energy Perspective 2022, bukan ramalan. Angka GW dibulatkan, sehingga kelipatan 6,4 kali dihitung dari angka sebelum dibulatkan. RUPTL 2025-2034 adalah rencana satu negara sepuluh tahun dan tidak disandingkan.",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: 2016-2021 is data (IRENA 2022); 2021-2030 is the need under the achieved commitments scenario of McKinsey Global Energy Perspective 2022, not a forecast. GW values are rounded, so the 6.4 multiple comes from unrounded figures. Indonesia's RUPTL 2025-2034 is a single-country ten-year plan and is not compared.",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：2016-2021为数据（IRENA 2022）；2021-2030为麦肯锡《2022全球能源展望》“兑现承诺”情景下的需求，并非预测。吉瓦数经过四舍五入，6.4倍按未舍入数计算。印尼RUPTL 2025-2034为单一国家十年规划，不作对比。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 33,
+   "tautan": [
+    "/surya",
+    "/banding"
+   ],
+   "satuanNilai": {
+    "id": "GW per tahun",
+    "en": "GW per year",
+    "zh": "吉瓦/年"
+   }
+  },
+  {
+   "id": "lp-mck-fosil-wilayah",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Porsi fosil dalam energi primer per wilayah, 2021",
+    "en": "Fossil share of primary energy by region, 2021",
+    "zh": "2021年各地区一次能源中的化石占比"
+   },
+   "tanya": {
+    "id": "Seberapa bergantung energi primer Asia Tenggara pada fosil dibanding wilayah lain pada 2021?",
+    "en": "How fossil-dependent was Southeast Asian primary energy compared with other regions in 2021?",
+    "zh": "2021年东南亚一次能源对化石燃料的依赖与其他地区相比如何？"
+   },
+   "inti": {
+    "id": "porsi fosil energi primer Asia Tenggara",
+    "en": "fossil share of Southeast Asian primary energy",
+    "zh": "东南亚一次能源化石占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: data 2021 dari BP 2022 dan McKinsey; yang ditampilkan energi primer, bukan listrik. Bauran energi primer Indonesia 2025 di platform memakai cara hitung dan tahun berbeda sehingga tidak disandingkan.",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: 2021 data from BP 2022 and McKinsey; this is primary energy, not electricity. The platform's 2025 Indonesian primary energy mix uses a different method and year, so it is not compared.",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：BP 2022与麦肯锡的2021年数据；指一次能源而非电力。平台上印尼2025年一次能源结构的算法与年份不同，不作对比。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 42,
+   "tautan": [
+    "/banding"
+   ]
+  },
+  {
+   "id": "lp-mck-cadangan-nikel",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Cadangan nikel dunia menurut negara, data 2022",
+    "en": "World nickel reserves by country, 2022 data",
+    "zh": "2022年全球镍储量分布"
+   },
+   "tanya": {
+    "id": "Berapa bagian cadangan nikel dunia yang ada di Indonesia menurut data 2022?",
+    "en": "What share of world nickel reserves did Indonesia hold in the 2022 data?",
+    "zh": "按2022年数据，印尼占全球镍储量的多大比例？"
+   },
+   "inti": {
+    "id": "bagian cadangan nikel dunia di Indonesia",
+    "en": "Indonesia's share of world nickel reserves",
+    "zh": "印尼占全球镍储量比例"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Jenis angka: data USGS Mineral Commodity Summaries 2022, kandungan logam, total sekitar 98,7 juta ton. Angka cadangan berubah tiap tahun. Di halaman berikutnya laporan menulis Indonesia menghasilkan 29% nikel dunia pada 2021 tetapi tidak termasuk lima pemakai akhir terbesar (McKinsey MineSpans).",
+    "en": "Report: McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022). Type: USGS Mineral Commodity Summaries 2022, metal content, about 98.7 million tonnes in total. Reserve estimates change yearly. The next page states Indonesia produced 29% of world nickel in 2021 but was not among the five largest end users (McKinsey MineSpans).",
+    "zh": "报告：McKinsey & Company, The energy transition: A region-by-region agenda for near-term action (2022)。类型：USGS《2022矿产品概要》，金属含量，总计约9870万吨。储量估计每年变化。下一页指出2021年印尼占全球镍产量29%，但不在五大终端消费国之列（McKinsey MineSpans）。"
+   },
+   "laporan": "mckinsey-region-agenda-2022",
+   "hlm": 38,
+   "tautan": [
+    "/rantai-global",
+    "/baterai-ev"
+   ]
+  },
+  {
+   "id": "lp-mck-bess-segmen",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Tambahan baterai dunia menurut segmen, proyeksi 2023-2030",
+    "en": "World battery additions by segment, 2023-2030 projection",
+    "zh": "全球新增储能分部门结构（2023-2030年预测）"
+   },
+   "tanya": {
+    "id": "Segmen mana yang diproyeksikan menyerap tambahan baterai dunia sampai 2030?",
+    "en": "Which segment is projected to take most new batteries worldwide to 2030?",
+    "zh": "到2030年全球新增电池储能预计主要由哪个部门吸收？"
+   },
+   "inti": {
+    "id": "porsi skala utilitas pada tambahan 2030",
+    "en": "utility-scale share of 2030 additions",
+    "zh": "2030年新增中公用事业级占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Accelerating the journey to net zero (2023). Jenis angka: proyeksi model pasar penyimpanan McKinsey. Total tambahan tahunan diperkirakan 110-140 GWh pada 2023 dan 520-700 GWh pada 2030 (energi). RUPTL mencatat daya dalam MW untuk Indonesia, jadi tidak disandingkan. Jumlah bisa tidak tepat 100% karena pembulatan.",
+    "en": "Report: McKinsey & Company, Accelerating the journey to net zero (2023). Type: projection from McKinsey's storage market model. Total annual additions are put at 110-140 GWh in 2023 and 520-700 GWh in 2030 (energy). Indonesia's RUPTL records power in MW, so no comparison is made. Rows may not add to 100% due to rounding.",
+    "zh": "报告：McKinsey & Company, Accelerating the journey to net zero (2023)。类型：麦肯锡储能市场模型预测。年度新增总量2023年为110-140吉瓦时，2030年为520-700吉瓦时（电量）。印尼RUPTL以兆瓦功率计，不作对比。因四舍五入各年合计可能不为100%。"
+   },
+   "laporan": "mck-net-zero-2023",
+   "hlm": 84,
+   "tautan": [
+    "/baterai-ev",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-mck-hidrogen-biaya",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Hidrogen hijau di AS 2022 lebih mahal dari perkiraan",
+    "en": "US green hydrogen in 2022 cost more than expected",
+    "zh": "2022年美国绿氢成本高于此前预期"
+   },
+   "tanya": {
+    "id": "Berapa biaya hidrogen hijau pada 2022 dibanding perkiraan sebelumnya untuk elektrolisis alkali 1 GW di Amerika Serikat?",
+    "en": "What did green hydrogen cost in 2022 against earlier estimates for 1 GW of alkaline electrolysis in the United States?",
+    "zh": "美国1吉瓦碱性电解项目的绿氢成本，2022年实际与此前估计相比如何？"
+   },
+   "inti": {
+    "id": "kenaikan biaya terhadap perkiraan lama",
+    "en": "cost rise against the earlier estimate",
+    "zh": "成本较此前估计的涨幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Accelerating the journey to net zero (2023). Jenis angka: data dan analisis Hydrogen Council serta McKinsey; kenaikan sekitar 25% tertulis di figur. Laporan mengaitkannya dengan elektroliser (naik 40%) dan biaya operasi (naik 40%), sebagian diimbangi listrik yang lebih murah (turun 17%). Kisaran Indonesia di RHAN 2025 (USD 4,3 sampai 8,3 per kg) berbeda lokasi, tahun, dan asumsi.",
+    "en": "Report: McKinsey & Company, Accelerating the journey to net zero (2023). Type: data and analysis by the Hydrogen Council and McKinsey; the figure states a rise of about 25%. It attributes this to electrolysers (up 40%) and operating cost (up 40%), partly offset by cheaper power (down 17%). Indonesia's RHAN 2025 range (USD 4.3 to 8.3 per kg) differs in location, year and assumptions.",
+    "zh": "报告：McKinsey & Company, Accelerating the journey to net zero (2023)。类型：氢能委员会与麦肯锡的数据及分析；图中注明涨幅约25%。原因包括电解槽（涨40%）与运营成本（涨40%），部分被更低电价（降17%）抵消。印尼RHAN 2025区间（每公斤4.3至8.3美元）的地点、年份与假设不同。"
+   },
+   "laporan": "mck-net-zero-2023",
+   "hlm": 154,
+   "tautan": [
+    "/hidrogen"
+   ],
+   "satuanNilai": {
+    "id": "USD per kg",
+    "en": "USD per kg",
+    "zh": "美元/公斤"
+   }
+  },
+  {
+   "id": "lp-mck-abatmen-sektor",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Emisi yang bisa dipangkas secara hemat biaya per sektor, 2030",
+    "en": "Emissions that can be cut cost-effectively by sector, 2030",
+    "zh": "2030年各行业可经济减排的比例"
+   },
+   "tanya": {
+    "id": "Sektor usaha mana yang bisa memangkas emisi paling banyak tanpa merugi pada 2030?",
+    "en": "Which business sectors can cut the most emissions without losing money by 2030?",
+    "zh": "到2030年哪些行业能在不亏损的情况下减排最多？"
+   },
+   "inti": {
+    "id": "batas atas pengurangan di sektor logistik",
+    "en": "upper reduction bound in logistics",
+    "zh": "物流业减排上限"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Accelerating the journey to net zero (2023). Jenis angka: perkiraan global dari alat McKinsey Catalyst Zero, berdasar nilai kini bersih, cakupan emisi 1 sampai 3. Bukan hasil khusus Indonesia; penerbit menjual jasa pada topik ini.",
+    "en": "Report: McKinsey & Company, Accelerating the journey to net zero (2023). Type: global estimate from McKinsey's Catalyst Zero tool, based on net present value, scopes 1 to 3. Not Indonesia-specific; the publisher sells services on this topic.",
+    "zh": "报告：McKinsey & Company, Accelerating the journey to net zero (2023)。类型：麦肯锡Catalyst Zero工具的全球估算，基于净现值，范围1至3排放。非印尼专项；发布方在该领域提供收费服务。"
+   },
+   "laporan": "mck-net-zero-2023",
+   "hlm": 74,
+   "tautan": [
+    "/karbon",
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-mck-hemat-capex-eropa",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Peluang hemat modal PLTB darat dan PLTS Eropa, 2019-2021",
+    "en": "Capex savings potential in EU onshore wind and solar, 2019-2021",
+    "zh": "欧盟陆上风电与光伏资本开支节省空间（2019-2021年）"
+   },
+   "tanya": {
+    "id": "Komponen mana yang paling banyak bisa dihemat bila proyek PLTB darat dan PLTS Eropa mendekati kinerja terbaik?",
+    "en": "Which cost items offer the most savings if EU wind and solar projects approach top-quartile performance?",
+    "zh": "若欧盟风光项目接近前四分之一水平，哪些成本项节省最多？"
+   },
+   "inti": {
+    "id": "total peluang hemat per tahun",
+    "en": "total annual savings potential",
+    "zh": "年度节省潜力合计"
+   },
+   "satuan": {
+    "id": "miliar euro",
+    "en": "billion euros",
+    "zh": "十亿欧元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Accelerating the journey to net zero (2023). Jenis angka: data benchmark kontrak rekayasa, pengadaan, dan konstruksi (EPC) McKinsey, 15 perusahaan, sekitar 4 GW, selisih rata-rata terhadap kuartil teratas. Data sebelum lonjakan inflasi dan khusus Uni Eropa. Angka per tahun adalah perkiraan.",
+    "en": "Report: McKinsey & Company, Accelerating the journey to net zero (2023). Type: McKinsey EPC benchmark data, 15 companies, about 4 GW, average gap to the top quartile. Data predate the inflation surge and cover the EU only. Annual values are estimates.",
+    "zh": "报告：McKinsey & Company, Accelerating the journey to net zero (2023)。类型：麦肯锡EPC对标数据，15家企业、约4吉瓦，为平均值与前四分之一的差距。数据早于通胀飙升且仅限欧盟。年度数值为估算。"
+   },
+   "laporan": "mck-net-zero-2023",
+   "hlm": 148,
+   "tautan": [
+    "/angin",
+    "/surya",
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "miliar euro per tahun",
+    "en": "billion euros per year",
+    "zh": "十亿欧元/年"
+   }
+  },
+  {
+   "id": "lp-mck-skala-2050",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Berapa kali teknologi rendah karbon harus tumbuh, 2020-2050",
+    "en": "How many times low-carbon technologies must grow, 2020-2050",
+    "zh": "低碳技术需增长多少倍（2020-2050年）"
+   },
+   "tanya": {
+    "id": "Teknologi rendah karbon mana yang harus diperbesar paling cepat dari 2020 ke 2050?",
+    "en": "Which low-carbon technology has to scale fastest from 2020 to 2050?",
+    "zh": "从2020年到2050年，哪项低碳技术需要扩张最快？"
+   },
+   "inti": {
+    "id": "lipat kenaikan CO2 yang ditangkap",
+    "en": "growth in captured CO2",
+    "zh": "二氧化碳捕集增长倍数"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Accelerating the journey to net zero (2023). Jenis angka: proyeksi dunia untuk dekarbonisasi, dari IEA dan McKinsey Global Institute (Januari 2022). Satuan tiap baris berbeda, jadi yang dibandingkan hanya kelipatannya. Kelipatan mengikuti angka di figur.",
+    "en": "Report: McKinsey & Company, Accelerating the journey to net zero (2023). Type: global decarbonisation projection from the IEA and McKinsey Global Institute (January 2022). Units differ by row, so only the multiples are comparable. Multiples are as printed.",
+    "zh": "报告：McKinsey & Company, Accelerating the journey to net zero (2023)。类型：IEA与麦肯锡全球研究院（2022年1月）的全球脱碳预测。各行单位不同，仅倍数可比。倍数按原图。"
+   },
+   "laporan": "mck-net-zero-2023",
+   "hlm": 153,
+   "tautan": [
+    "/teknologi",
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-mck-ppa-per-jam",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Emisi listrik menurut jenis kontrak listrik bersih, data 2021",
+    "en": "Power emissions by type of clean energy contract, 2021 data",
+    "zh": "不同清洁电力合同下的用电排放（2021年数据）"
+   },
+   "tanya": {
+    "id": "Apakah kontrak surya atau angin yang hanya disetarakan setahun sudah menghapus emisi listrik pembeli?",
+    "en": "Do solar or wind contracts matched only annually remove the buyer's power emissions?",
+    "zh": "仅按年度匹配的光伏或风电合同能否消除购电方的用电排放？"
+   },
+   "inti": {
+    "id": "batas bawah emisi yang tersisa pada kontrak surya tahunan",
+    "en": "lower bound of emissions left under an annual solar contract",
+    "zh": "年度光伏合同下剩余排放下限"
+   },
+   "satuan": {
+    "id": "gCO2e per kWh",
+    "en": "gCO2e per kWh",
+    "zh": "克二氧化碳当量/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Jenis angka: analisis LDES Council dan McKinsey (Mei 2022) untuk Jerman dan California, data 2021, dihitung per jam dengan listrik jaringan saat terbarukan kurang. Kontrak 24/7 bernilai nol menurut rancangan hitungannya. Bukan hasil untuk jaringan Indonesia yang lebih banyak batu bara.",
+    "en": "Report: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Type: LDES Council and McKinsey analysis (May 2022) for Germany and California, 2021 data, computed hourly with grid power filling renewable shortfalls. The 24/7 contract is zero by construction. Not a result for Indonesia's more coal-heavy grid.",
+    "zh": "报告：McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022)。类型：长时储能理事会与麦肯锡（2022年5月）针对德国与加州的分析，2021年数据，按小时计算，可再生不足时用电网电力。24/7合同按设定为零。不适用于煤电占比更高的印尼电网。"
+   },
+   "laporan": "mck-epng-2022",
+   "hlm": 31,
+   "tautan": [
+    "/pasar-listrik-hijau",
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-mck-tenaga-surya-angin",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Tenaga kerja surya dan angin dunia, 2021 ke 2030",
+    "en": "World solar and wind workforce, 2021 to 2030",
+    "zh": "全球风光行业劳动力（2021至2030年）"
+   },
+   "tanya": {
+    "id": "Pekerjaan surya dan angin mana yang kebutuhannya paling banyak bertambah sampai 2030?",
+    "en": "Which solar and wind jobs will need the most additional people by 2030?",
+    "zh": "到2030年哪类风光岗位新增需求最大？"
+   },
+   "inti": {
+    "id": "yang dibutuhkan pada 2030",
+    "en": "thousand workers needed in 2030",
+    "zh": "2030年所需劳动力（千人）"
+   },
+   "satuan": {
+    "id": "ribu orang",
+    "en": "thousand people",
+    "zh": "千人"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Jenis angka: proyeksi McKinsey memakai skenario Achieved Commitments, dunia tanpa Tiongkok, dalam pekerja setara penuh waktu. Total 2021 sebanyak 1.183 ribu dan 2030 sebanyak 5.232 ribu. Faktor serapan per MW yang dipakai platform untuk proyek Indonesia berbeda cara hitung.",
+    "en": "Report: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Type: McKinsey projection using the Achieved Commitments scenario, world excluding China, in full-time equivalents. Totals are 1,183 thousand in 2021 and 5,232 thousand in 2030. The platform's jobs-per-MW factors for Indonesian projects use a different method.",
+    "zh": "报告：McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022)。类型：麦肯锡基于“兑现承诺”情景的预测，全球（不含中国），按全职当量。2021年合计118.3万，2030年523.2万。平台用于印尼项目的每兆瓦就业系数算法不同。"
+   },
+   "laporan": "mck-epng-2022",
+   "hlm": 68,
+   "tautan": [
+    "/kerja",
+    "/surya",
+    "/angin"
+   ]
+  },
+  {
+   "id": "lp-mck-gangguan-trafo",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Gangguan trafo menumpuk di kelompok berkondisi terburuk, 2021",
+    "en": "Transformer failures cluster in the worst-condition group, 2021",
+    "zh": "变压器故障集中于状态最差组别（2021年）"
+   },
+   "tanya": {
+    "id": "Seberapa banyak gangguan trafo transmisi bisa ditebak dari skor kondisi asetnya?",
+    "en": "How well do asset condition scores pick out transmission transformer failures?",
+    "zh": "资产状态评分能在多大程度上识别输电变压器故障？"
+   },
+   "inti": {
+    "id": "porsi gangguan pada dua desil terburuk",
+    "en": "share of failures in the two worst deciles",
+    "zh": "最差两个十分位的故障占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Jenis angka: data satu utilitas Amerika Utara dengan model McKinsey UtilityX, 89 gangguan, desil 1 adalah kondisi terburuk menurut prediksi model. Contoh satu perusahaan, bukan angka PLN.",
+    "en": "Report: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Type: data from one North American utility with McKinsey's UtilityX model, 89 failures; decile 1 is the worst predicted condition. One company's example, not PLN data.",
+    "zh": "报告：McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022)。类型：一家北美公用事业公司数据与McKinsey UtilityX模型，89起故障；第1分位为模型预测状态最差。单一企业案例，非PLN数据。"
+   },
+   "laporan": "mck-epng-2022",
+   "hlm": 40,
+   "tautan": [
+    "/jaringan",
+    "/keandalan"
+   ]
+  },
+  {
+   "id": "lp-mck-celah-hidrogen",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Celah investasi hidrogen dunia sampai 2030",
+    "en": "World hydrogen investment gap to 2030",
+    "zh": "到2030年全球氢能投资缺口"
+   },
+   "tanya": {
+    "id": "Di bagian mana investasi hidrogen dunia paling tertinggal dari kebutuhan 2030?",
+    "en": "Where does world hydrogen investment lag furthest behind 2030 needs?",
+    "zh": "全球氢能投资在哪个环节距2030年需求差距最大？"
+   },
+   "inti": {
+    "id": "celah investasi seluruh rantai",
+    "en": "investment gap across the chain",
+    "zh": "全链条投资缺口"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "billion USD",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Jenis angka: proyeksi Hydrogen Council dan McKinsey Hydrogen Insights per Mei 2022. Bagian terisi dihitung dari target dikurangi celah. Daftar proyek sudah berubah sejak itu. McKinsey bermitra dengan Hydrogen Council.",
+    "en": "Report: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Type: projection by the Hydrogen Council and McKinsey Hydrogen Insights as of May 2022. The covered part is the target minus the gap. The project pipeline has changed since. McKinsey is a Hydrogen Council partner.",
+    "zh": "报告：McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022)。类型：氢能委员会与McKinsey Hydrogen Insights截至2022年5月的预测。已覆盖部分为目标减缺口。此后项目清单已有变化。麦肯锡是氢能委员会合作方。"
+   },
+   "laporan": "mck-epng-2022",
+   "hlm": 89,
+   "tautan": [
+    "/hidrogen",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-mck-lahan-angin",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Lahan Jerman yang lolos untuk turbin angin darat, 2022",
+    "en": "German land that passes for onshore wind, 2022",
+    "zh": "德国可用于陆上风电的土地（2022年）"
+   },
+   "tanya": {
+    "id": "Berapa persen lahan yang tersisa untuk turbin angin setelah semua batasan diterapkan di Jerman?",
+    "en": "What share of German land remains for wind turbines after all constraints?",
+    "zh": "叠加全部限制后，德国还剩多少土地可建风机？"
+   },
+   "inti": {
+    "id": "luas lahan yang lolos semua batasan",
+    "en": "land passing every constraint",
+    "zh": "通过全部限制的土地占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Jenis angka: model lahan McKinsey SpaceFit, turbin setinggi 150 m, skala nasional. Saringan teknis, aturan, dan lingkungan dihitung sejajar terhadap 51% lahan yang cocok, bukan berurutan. Caranya berguna untuk menyaring lahan di Indonesia, angkanya tidak.",
+    "en": "Report: McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022). Type: McKinsey SpaceFit land model, 150 m turbines, national scale. Technical, regulatory and environmental screens are applied in parallel to the 51% suitable by land use, not one after another. The method transfers to Indonesia, the numbers do not.",
+    "zh": "报告：McKinsey & Company, Navigating the energy transition: Electric power and natural gas 2022 (2022)。类型：McKinsey SpaceFit土地模型，150米风机，全国尺度。技术、法规与环境筛选并行作用于按用途适宜的51%土地，并非依次叠加。方法可借鉴于印尼，数值不可。"
+   },
+   "laporan": "mck-epng-2022",
+   "hlm": 61,
+   "tautan": [
+    "/angin"
+   ]
+  },
+  {
+   "id": "lp-mck-akuisisi-jaringan",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_mckinsey.json"
+   ],
+   "judul": {
+    "id": "Akuisisi perusahaan jaringan listrik dunia, 2015-2019",
+    "en": "Global power grid mergers and acquisitions, 2015-2019",
+    "zh": "全球电网并购（2015-2019年）"
+   },
+   "tanya": {
+    "id": "Seberapa kecil bagian Asia Tenggara dalam transaksi akuisisi transmisi dan distribusi listrik 2015-2019?",
+    "en": "How small was Southeast Asia's part in power grid deals over 2015-2019?",
+    "zh": "2015-2019年东南亚在输配电并购交易中占比有多小？"
+   },
+   "inti": {
+    "id": "porsi Asia Tenggara dari transaksi 2019",
+    "en": "Southeast Asia's share of 2019 deals",
+    "zh": "2019年交易中东南亚占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan: McKinsey & Company, Voices on Infrastructure: Preparing for energy transition in infrastructure (2021). Jenis angka: data Dealogic. Nilai transaksi total US$34 miliar (2015), US$65 miliar (2016), US$82 miliar (2017), US$68 miliar (2018), dan US$87 miliar (2019). Porsi dihitung dari transaksi, dan jumlah bisa tidak genap 100% karena pembulatan. Data lama, bukan keadaan sekarang.",
+    "en": "Report: McKinsey & Company, Voices on Infrastructure: Preparing for energy transition in infrastructure (2021). Type: Dealogic data. Total deal value was US$34 billion (2015), US$65 billion (2016), US$82 billion (2017), US$68 billion (2018) and US$87 billion (2019). Shares are of deals and may not add to 100% due to rounding. Old data, not the current state.",
+    "zh": "报告：McKinsey & Company, Voices on Infrastructure: Preparing for energy transition in infrastructure (2021)。类型：Dealogic数据。交易总额2015年340亿、2016年650亿、2017年820亿、2018年680亿、2019年870亿美元。占比按交易计，因四舍五入合计可能不为100%。为历史数据，非现状。"
+   },
+   "laporan": "mck-voices-infra-2021",
+   "hlm": 22,
+   "tautan": [
+    "/jaringan",
+    "/investasi"
+   ]
+  }
+ ]
+}

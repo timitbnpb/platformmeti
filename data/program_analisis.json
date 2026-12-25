@@ -1,6 +1,6 @@
 {
  "meta": {
-  "diperbarui": "2026-11-08",
+  "diperbarui": "2026-12-25",
   "catatan": "Sumber tulisan: berita media nasional dan rilis kementerian yang ditautkan pada tiap butir; ringkasan diparafrase. Tingkat bukti diturunkan dari host sumber. Posisi METI hanya dari arsip non-rahasia."
  },
  "program": [
@@ -15,8 +15,8 @@
    "gambar": "surya-cirata",
    "tahap": "rencana",
    "tahap_ket": [
-    "Payung hukum (Perpres) masih disusun; tahap awal sekitar 17 GW disetujui Presiden, proyek percontohan koperasi sudah dibangun.",
-    "The legal basis (presidential regulation) is still being drafted; a first phase of about 17 GW is approved, and cooperative pilot plants are under construction."
+    "Rancangan Perpres menunggu pengesahan Presiden: diteken Menteri ESDM 10 Desember 2026 dan belum terbit per 22 Desember 2026. Tahap awal sekitar 17 GW disetujui Presiden.",
+    "The draft presidential regulation awaits the President: the Energy Minister signed it on 10 December 2026 and it was not yet issued as of 22 December 2026. A first phase of about 17 GW is approved."
    ],
    "ringkasan": [
     "Program membangun PLTS hingga 100 GW pada 2029. Sekitar 80 GW dirancang lewat Koperasi Desa/Kelurahan Merah Putih dan sisanya oleh PLN dan swasta. Tahap awal sekitar 17 GW disetujui, dengan 13 GW diprioritaskan lebih dulu.",
@@ -27,8 +27,8 @@
      "reg": "perpres-112-2022",
      "nama": "Perpres 112/2022",
      "ket": [
-      "Percepatan energi terbarukan untuk tenaga listrik; sedang direvisi (izin prakarsa turun Februari 2026).",
-      "Renewable acceleration for power supply; under revision (initiative permit issued February 2026)."
+      "Percepatan energi terbarukan untuk tenaga listrik; revisinya masih diharmonisasi per 22 Desember 2026.",
+      "Renewable acceleration for power supply; its revision was still being harmonized as of 22 December 2026."
      ]
     },
     {
@@ -117,6 +117,22 @@
      "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6aaa40b388eda/pemerintah-dikejar-waktu-susun-perpres-plts-100-gwp-sejauh-mana-progresnya"
     },
     {
+     "tgl": "2026-12-10",
+     "t": [
+      "Menteri ESDM meneken rancangan Perpres untuk dilaporkan kepada Presiden; Tahap awal 14 proyek berkapasitas 5,3 GWp sudah diluncurkan sebelumnya.",
+      "The Energy Minister signs the draft regulation for submission to the President; A first phase of 14 projects totalling 5.3 GWp had been launched earlier."
+     ],
+     "url": "https://industri.kontan.co.id/news/bahlil-teken-rancangan-perpres-plts-100-gwp-ini-tahap-selanjutnya"
+    },
+    {
+     "tgl": "2026-12-22",
+     "t": [
+      "Perpres PLTS 100 GWp belum terbit; RUPTL akan disesuaikan.",
+      "The 100 GWp regulation is still not issued; the RUPTL is to be adjusted."
+     ],
+     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
+    },
+    {
      "tgl": "2029",
      "t": [
       "Tenggat target 100 GW.",
@@ -182,7 +198,7 @@
       "Pembeli listrik dan pelaksana proyek",
       "Offtaker and project executor"
      ],
-     "orang": "o_5497a8db00"
+     "orang": "o_da0236222d"
     },
     {
      "kel": "pelaksana",
@@ -255,8 +271,8 @@
     }
    ],
    "pendanaan_catatan": [
-    "Nilai investasi total belum ditemukan pada sumber resmi.",
-    "A total investment figure was not found in official sources."
+    "Pemerintah memperkirakan investasi sekitar Rp1.140 triliun dan 5,5 juta tenaga kerja (22 Desember 2026).",
+    "The government estimates about Rp1,140 trillion of investment and 5.5 million workers (22 December 2026)."
    ],
    "isu": [
     {
@@ -267,10 +283,10 @@
       "Legal basis not yet issued"
      ],
      "u": [
-      "Perpres belum terbit dan target 100 GW belum masuk RUKN dan RUPTL, sehingga dasar pengadaan dan pembelian listrik belum jelas.",
-      "The regulation is not issued and the 100 GW target is not in RUKN or RUPTL, so procurement and offtake rules remain unclear."
+      "Perpres belum terbit per 22 Desember 2026 dan target 100 GW belum masuk RUKN dan RUPTL, sehingga dasar pengadaan dan pembelian listrik belum jelas.",
+      "The regulation was not issued as of 22 December 2026 and the 100 GW target is not in RUKN or RUPTL, so procurement and offtake rules remain unclear."
      ],
-     "url": "https://www.bloombergtechnoz.com/detail-news/116941/plts-100-gw-tak-ada-di-rukn-dasar-hukum-dinilai-belum-jelas/2"
+     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
     },
     {
      "jenis": "lahan",
@@ -778,7 +794,7 @@
       "PLN membuka konversi hingga 250 MW PLTD ke PLTS dan baterai.",
       "PLN opens conversion of up to 250 MW of PLTD to solar and batteries."
      ],
-     "url": "https://www.antaranews.com/berita/5524365/pln-akan-eliminasi-2139-mesin-pembangkit-listrik-tenaga-diesel",
+     "url": "https://listrikindonesia.com/detail/9241/pln-konversi-250-mw-pembangkit-diesel-ke-surya-di-2022",
      "perkiraan": true
     },
     {
@@ -993,12 +1009,12 @@
    "gambar": "bioenergi-sawit",
    "tahap": "berjalan",
    "tahap_ket": [
-    "B40 berlaku sejak 1 Januari 2025; B50 berlaku sejak 1 Juli 2026 dengan masa transisi tiga bulan, penyaluran penuh ditargetkan 1 Oktober 2026. Tenggat itu sudah lewat; data ini belum punya angka resmi sesudah Juli 2026.",
-    "B40 applied from 1 January 2025; B50 applies from 1 July 2026 with a three-month transition, full distribution targeted for 1 October 2026. That date has passed; this data has no official figure after July 2026."
+    "B50 berlaku sejak 1 Juli 2026. Per 5 September 2026, 6.050 dari 6.412 SPBU penyalur Biosolar (94,4 persen) sudah menyalurkan; angka sesudah target penuh 1 Oktober 2026 belum ditemukan.",
+    "B50 applies from 1 July 2026. As of 5 September 2026, 6,050 of 6,412 Biosolar stations (94.4 percent) were distributing it; no figure after the 1 October 2026 full-distribution target was found."
    ],
    "ringkasan": [
-    "Mandatori campuran biodiesel berbasis sawit (FAME) pada solar. B40 berlaku 2025 dan B50 ditetapkan lewat Kepmen ESDM 257.K/EK.01/MEM.E/2026 mulai 1 Juli 2026. Distribusi B50 mencapai sekitar 67 persen pada pertengahan Juli 2026.",
-    "A mandatory palm-based biodiesel (FAME) blend in diesel. B40 applied in 2025 and B50 was set by ESDM Decree 257.K/EK.01/MEM.E/2026 from 1 July 2026. B50 distribution reached about 67 percent by mid-July 2026."
+    "Mandatori campuran biodiesel berbasis sawit (FAME) pada solar. B40 berlaku 2025 dan B50 ditetapkan lewat Kepmen ESDM 257.K/EK.01/MEM.E/2026 mulai 1 Juli 2026. Per 5 September 2026 B50 sudah disalurkan di 94,4 persen SPBU penyalur Biosolar.",
+    "A mandatory palm-based biodiesel (FAME) blend in diesel. B40 applied in 2025 and B50 was set by ESDM Decree 257.K/EK.01/MEM.E/2026 from 1 July 2026. As of 5 September 2026 B50 was available at 94.4 percent of Biosolar stations."
    ],
    "dasar_hukum": [
     {
@@ -1095,6 +1111,14 @@
      "url": "https://listrikindonesia.com/detail/20468/b50-berlaku-1-juli-pengusaha-diminta-bersiap-transisi"
     },
     {
+     "tgl": "2026-09-08",
+     "t": [
+      "6.050 dari 6.412 SPBU penyalur Biosolar sudah menyalurkan B50 (data 5 September).",
+      "6,050 of 6,412 Biosolar stations distribute B50 (data of 5 September)."
+     ],
+     "url": "https://katadata.co.id/berita/energi/6a9fd7f63c4d2/pertamina-sebut-94-spbu-nya-jual-b50-362-unit-masih-transisi"
+    },
+    {
      "tgl": "2026-10-01",
      "t": [
       "Target penyaluran B50 penuh.",
@@ -1111,11 +1135,11 @@
       "B50 distribution"
      ],
      "nilai": [
-      "sekitar 67 persen",
-      "about 67 percent"
+      "94,4 persen SPBU penyalur Biosolar (6.050 dari 6.412)",
+      "94.4 percent of Biosolar stations (6,050 of 6,412)"
      ],
-     "per": "2026-07",
-     "url": "https://www.jawapos.com/energi/2607200274/kementerian-esdm-targetkan-penyaluran-biodiesel-b50-capai-100-persen-pada-oktober-2026"
+     "per": "2026-09",
+     "url": "https://katadata.co.id/berita/energi/6a9fd7f63c4d2/pertamina-sebut-94-spbu-nya-jual-b50-362-unit-masih-transisi"
     },
     {
      "label": [
@@ -1612,7 +1636,7 @@
    ],
    "ikon": "jaringan",
    "gambar": "hidro-saguling",
-   "tahap": "konstruksi",
+   "tahap": "berjalan",
    "tahap_ket": [
     "Dokumen berlaku sejak Mei 2025; proyek di dalamnya berada pada tahap rencana hingga konstruksi, dengan PLN menyatakan ribuan proyek mulai berjalan.",
     "The plan applies since May 2025; its projects range from planning to construction, with PLN stating thousands of projects have started."
@@ -1761,7 +1785,7 @@
       "Penyusun RUPTL dan pembeli listrik",
       "RUPTL author and electricity buyer"
      ],
-     "orang": "o_5497a8db00"
+     "orang": "o_da0236222d"
     },
     {
      "kel": "pelaksana",
@@ -1957,14 +1981,14 @@
    ],
    "ikon": "jaringan",
    "gambar": "panas-bumi-sibayak",
-   "tahap": "konstruksi",
+   "tahap": "berjalan",
    "tahap_ket": [
     "Daftar PSN 2025-2029 telah ditetapkan; proyek energi berada pada tahap rencana hingga konstruksi.",
     "The 2025-2029 PSN list is set; energy projects range from planning to construction."
    ],
    "ringkasan": [
-    "Proyek energi yang diberi status Proyek Strategis Nasional, yang membuka percepatan perizinan dan dukungan KPPIP. Contoh terbaru: tiga proyek PSEL ditetapkan PSN pada Juni 2026 dan interkoneksi HVDC Sumatera-Jawa tercatat sebagai proyek prioritas.",
-    "Energy projects given national strategic project status, which opens permit acceleration and KPPIP support. Recent examples: three PSEL projects became PSN in June 2026 and the Sumatra-Java HVDC interconnection is listed as a priority project."
+    "Proyek energi yang diberi status Proyek Strategis Nasional, yang membuka percepatan perizinan dan dukungan KPPIP. Contoh terbaru: tiga proyek PSEL ditetapkan PSN pada Juni 2026 dan interkoneksi HVDC Sumatera-Jawa tercatat sebagai proyek prioritas. Daftar resmi Permenko 16/2025 memuat 226 proyek semua sektor; yang dilacak di sini 29 butir energi.",
+    "Energy projects given national strategic project status, which opens permit acceleration and KPPIP support. Recent examples: three PSEL projects became PSN in June 2026 and the Sumatra-Java HVDC interconnection is listed as a priority project. The official list in Permenko 16/2025 has 226 projects across all sectors; 29 energy items are tracked here."
    ],
    "dasar_hukum": [
     {
@@ -1995,8 +2019,19 @@
    "target": [
     {
      "label": [
-      "PSN dalam RKP 2026",
-      "PSN in the 2026 plan"
+      "Butir energi dari daftar PSN Permenko 16/2025 (226 proyek resmi)",
+      "Energy items in the PSN list of Permenko 16/2025 (226 official projects)"
+     ],
+     "angka": "29",
+     "satuan": "butir",
+     "tahun": 2025,
+     "url": "https://peraturan.bpk.go.id/Details/330372/permenko-perekonomian-no-16-tahun-2025",
+     "tgl": "2025-09-24"
+    },
+    {
+     "label": [
+      "Seluruh PSN semua sektor dalam RKP 2026",
+      "All-sector PSN in the 2026 plan"
      ],
      "angka": "219",
      "satuan": "proyek",
@@ -2236,14 +2271,14 @@
    ],
    "ikon": "jaringan",
    "gambar": "bayu-sidrap",
-   "tahap": "konstruksi",
+   "tahap": "berjalan",
    "tahap_ket": [
     "Fase kedua implementasi dimulai Januari 2026 dengan JETP Delivery Unit; pencairan berjalan lebih lambat dari kebutuhan.",
     "The second implementation phase began in January 2026 with the JETP Delivery Unit; disbursement is slower than needed."
    ],
    "ringkasan": [
-    "Kemitraan pendanaan transisi energi berkeadilan antara Indonesia dan mitra internasional. Komitmen awal sekitar US$20 miliar naik menjadi sekitar US$21,4 miliar pada Februari 2026 dan sekitar US$21,8 miliar dengan tambahan US$400 juta. Realisasi dilaporkan sekitar US$3,4 miliar hingga Januari 2026, sebagian besar berupa pinjaman komersial.",
-    "A just energy transition financing partnership between Indonesia and international partners. The initial commitment of about US$20 billion rose to about US$21.4 billion in February 2026 and about US$21.8 billion with an extra US$400 million. Disbursement was reported at about US$3.4 billion by January 2026, mostly commercial loans."
+    "Kemitraan pendanaan transisi energi berkeadilan antara Indonesia dan mitra internasional. Komitmen awal sekitar US$20 miliar pada 2022 naik menjadi US$21,8 miliar per Februari 2026. Realisasi dilaporkan sekitar US$3,4 miliar hingga Januari 2026, sebagian besar berupa pinjaman komersial.",
+    "A just energy transition financing partnership between Indonesia and international partners. The initial commitment of about US$20 billion in 2022 rose to US$21.8 billion as of February 2026. Disbursement was reported at about US$3.4 billion by January 2026, mostly commercial loans."
    ],
    "dasar_hukum": [
     {
@@ -2504,8 +2539,8 @@
       "Gap between commitment and need"
      ],
      "u": [
-      "Kebutuhan investasi sampai 2030 sekitar US$66,9 miliar, jauh di atas komitmen sekitar US$20 miliar.",
-      "Investment need to 2030 is about US$66.9 billion, far above the commitment of about US$20 billion."
+      "Kebutuhan investasi sampai 2030 sekitar US$66,9 miliar, jauh di atas komitmen awal sekitar US$20 miliar.",
+      "Investment need to 2030 is about US$66.9 billion, far above the initial commitment of about US$20 billion."
      ],
      "url": "https://www.thejakartapost.com/opinion/2026/03/07/the-worlds-largest-climate-finance-deal-was-built-to-flounder"
     },
@@ -3199,8 +3234,8 @@
     "Operating under annual quotas in ESDM Regulation 2/2024; the 2026 national quota is 1,065 MW."
    ],
    "ringkasan": [
-    "Pelanggan PLN memasang PLTS atap yang terhubung jaringan di bawah kuota tahunan sistem ketenagalistrikan. Kuota nasional 901 MW (2024), 1.004 MW (2025), dan 1.065 MW (2026). Realisasi pelanggan PLN 772,9 MWp dari sekitar 11.300 pelanggan per November 2025.",
-    "PLN customers install grid-connected rooftop solar under annual quotas per power system. The national quota is 901 MW (2024), 1,004 MW (2025), and 1,065 MW (2026). PLN customers had installed 772.9 MWp across about 11,300 customers as of November 2025."
+    "Pelanggan PLN memasang PLTS atap yang terhubung jaringan di bawah kuota tahunan sistem ketenagalistrikan. Kuota nasional 901 MW (2024), 1.004 MW (2025), dan 1.065 MW (2026). Sampai Juni 2026 terpasang sekitar 938 MWp menurut asosiasi surya AESI.",
+    "PLN customers install grid-connected rooftop solar under annual quotas per power system. The national quota is 901 MW (2024), 1,004 MW (2025), and 1,065 MW (2026). About 938 MWp was installed by June 2026 according to the solar association AESI."
    ],
    "dasar_hukum": [
     {
@@ -3294,12 +3329,12 @@
       "Installed rooftop solar"
      ],
      "nilai": [
-      "772,9 MWp dari 11.329 pelanggan",
-      "772.9 MWp from 11,329 customers"
+      "938 MWp, naik dari 445 MW pada Mei 2025",
+      "938 MWp, up from 445 MW in May 2025"
      ],
-     "per": "2025-11",
-      "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6a561cff17b08/pln-usulkan-penambahan-229-mw-kuota-plts-atap"
-     }
+     "per": "2026-06",
+     "url": "https://industri.kontan.co.id/news/antrean-plts-atap-industri-218-mw-skema-pendaftaran-baru-dinilai-jadi-angin-segar"
+    }
    ],
    "proyek": {},
    "pelaksana": [
@@ -3381,7 +3416,7 @@
      ],
      "u": [
       "Realisasi 2026 dan pelanggan belum ditemukan pada sumber resmi yang boleh diambil.",
-      "2026 installed capacity and customer data were not found in official sources that may be harvested."
+      "2026 installed capacity and customer data were not found in official sources."
      ],
      "url": "https://ekonomi.bisnis.com/read/20240729/44/1786005/kian-melesat-plts-atap-di-bawah-aturan-main-baru"
     }
@@ -3438,12 +3473,12 @@
    "gambar": "penyimpanan-baterai",
    "tahap": "berjalan",
    "tahap_ket": [
-    "Program berjalan: sekitar 4.892 SPKLU per Mei 2026; insentif PPN DTP masih dievaluasi.",
-    "Program is running: about 4,892 public chargers as of May 2026; the VAT incentive is still under review."
+    "Program berjalan: 5.677 SPKLU per November 2026, di bawah target 2026 sebanyak 9.633; insentif PPN DTP masih dievaluasi pada Juli 2026.",
+    "Program is running: 5,677 public chargers as of November 2026, below the 2026 target of 9,633; the VAT incentive was still under review in July 2026."
    ],
    "ringkasan": [
-    "Percepatan kendaraan listrik berbasis baterai lewat insentif fiskal, kewajiban TKDN, dan pembangunan stasiun pengisian (SPKLU). ESDM mencatat sekitar 4.892 SPKLU per Mei 2026 dengan target sekitar 62 ribu unit pada 2030, dan sekitar 274 ribu kendaraan listrik berbasis baterai hingga 2025.",
-    "Acceleration of battery electric vehicles through fiscal incentives, local content rules, and public charging (SPKLU). ESDM counted about 4,892 SPKLU in May 2026 against a target of about 62 thousand by 2030, and about 274 thousand battery EVs through 2025."
+    "Percepatan kendaraan listrik berbasis baterai lewat insentif fiskal, kewajiban TKDN, dan pembangunan stasiun pengisian (SPKLU). ESDM mencatat 5.677 SPKLU per November 2026 dengan target sekitar 62 ribu unit pada 2030, dan sekitar 274 ribu kendaraan listrik berbasis baterai hingga 2025.",
+    "Acceleration of battery electric vehicles through fiscal incentives, local content rules, and public charging (SPKLU). ESDM counted 5,677 SPKLU as of November 2026 against a target of about 62 thousand by 2030, and about 274 thousand battery EVs through 2025."
    ],
    "dasar_hukum": [
     {
@@ -3480,6 +3515,17 @@
     }
    ],
    "target": [
+    {
+     "label": [
+      "SPKLU nasional 2026",
+      "National SPKLU in 2026"
+     ],
+     "angka": "9.633",
+     "satuan": "unit",
+     "tahun": 2026,
+     "url": "https://cnnindonesia.com/otomotif/20261215121810-603-1439013/5677-spklu-sudah-beroperasi-di-indonesia",
+     "tgl": "2026-12"
+    },
     {
      "label": [
       "SPKLU nasional 2030",
@@ -3537,6 +3583,14 @@
       "The national VAT incentive is under review; regional vehicle tax waivers are instructed."
      ],
      "url": "https://techno.viva.co.id/otomotif/31104-niat-beli-mobil-listrik-intip-dilema-pajak-dan-realita-antre-spklu-juli-2026"
+    },
+    {
+     "tgl": "2026-11",
+     "t": [
+      "Tercatat 5.677 SPKLU beroperasi.",
+      "5,677 public chargers are recorded in operation."
+     ],
+     "url": "https://cnnindonesia.com/otomotif/20261215121810-603-1439013/5677-spklu-sudah-beroperasi-di-indonesia"
     }
    ],
    "realisasi": [
@@ -3546,11 +3600,11 @@
       "Public chargers"
      ],
      "nilai": [
-      "4.892 unit",
-      "4,892 units"
+      "5.677 unit",
+      "5,677 units"
      ],
-     "per": "2026-05",
-     "url": "https://www.jawapos.com/energi/2605110427/esdm-patok-target-fantastis-jumlah-spklu-62-ribu-hingga-2030-saat-ini-baru-4892-unit"
+     "per": "2026-11",
+     "url": "https://cnnindonesia.com/otomotif/20261215121810-603-1439013/5677-spklu-sudah-beroperasi-di-indonesia"
     },
     {
      "label": [
@@ -3677,10 +3731,10 @@
       "Charger gap"
      ],
      "u": [
-      "Jumlah 4.892 unit jauh dari target 62 ribu pada 2030; antrean SPKLU dilaporkan pada musim mudik.",
-      "4,892 units is far from the 62 thousand target for 2030; queues were reported in holiday seasons."
+      "5.677 unit per November 2026 masih di bawah target 2026 (9.633) dan jauh dari 62 ribu pada 2030; antrean SPKLU dilaporkan pada musim mudik.",
+      "5,677 units as of November 2026 is below the 2026 target (9,633) and far from 62 thousand by 2030; queues were reported in holiday seasons."
      ],
-     "url": "https://www.jawapos.com/energi/2605110427/esdm-patok-target-fantastis-jumlah-spklu-62-ribu-hingga-2030-saat-ini-baru-4892-unit"
+     "url": "https://cnnindonesia.com/otomotif/20261215121810-603-1439013/5677-spklu-sudah-beroperasi-di-indonesia"
     },
     {
      "jenis": "teknis",
@@ -4035,11 +4089,11 @@
    "gambar": "nuklir-siwabessy",
    "tahap": "rencana",
    "tahap_ket": [
-    "Tahap kajian kelayakan dan penetapan tapak; tender menunggu tapak, organisasi pelaksana (NEPIO) masih menunggu Perpres.",
-    "At feasibility and siting stage; the tender awaits a site and the implementing organization (NEPIO) awaits a presidential regulation."
+    "Tahap kajian kelayakan dan penetapan tapak; rancangan Perpres organisasi pelaksana (NEPIO) sudah dikirim ke kantor Presiden per 22 Desember 2026.",
+    "At feasibility and siting stage; the draft presidential regulation on the implementing organization (NEPIO) had been sent to the President's office as of 22 December 2026."
    ],
    "ringkasan": [
-    "RUPTL 2025-2034 memuat PLTN awal sekitar 500 MW untuk 2032 sampai 2034, terbagi sistem Sumatera dan Kalimantan. Lokasi yang paling sering disebut adalah Bangka Tengah dan Bengkayang (Kalimantan Barat) dari puluhan kandidat tapak.",
+    "RUPTL 2025-2034 memuat PLTN awal sekitar 500 MW untuk 2032 sampai 2033, terbagi sistem Sumatera dan Kalimantan. Lokasi yang paling sering disebut adalah Bangka Tengah dan Bengkayang (Kalimantan Barat) dari puluhan kandidat tapak.",
     "The 2025-2034 RUPTL includes an initial PLTN of about 500 MW for 2032 to 2034, split between the Sumatra and Kalimantan systems. The most cited sites are Central Bangka and Bengkayang (West Kalimantan) among dozens of candidates."
    ],
    "dasar_hukum": [
@@ -4119,6 +4173,15 @@
      "perkiraan": true
     },
     {
+     "tgl": "2026",
+     "t": [
+      "Tender PLTN menunggu penetapan tapak; ESDM mengkaji tambahan kandidat lokasi.",
+      "The PLTN tender awaits siting; ESDM reviews additional candidate locations."
+     ],
+     "url": "https://katadata.co.id/berita/energi/6ada3a8dbc6b3/tender-pltn-tunggu-penetapan-tapak-esdm-kaji-tambahan-kandidat-lokasi",
+     "perkiraan": true
+    },
+    {
      "tgl": "2026-02-16",
      "t": [
       "Mongabay menyoroti biaya dan risiko, meminta proyek PLTN ditimbang ulang.",
@@ -4135,13 +4198,12 @@
      "url": "https://journalarta.com/news/2026/06/21/percepatan-energi-nuklir-indonesia-gandeng-jepang-target-pltn-2032/"
     },
     {
-     "tgl": "2026",
+     "tgl": "2026-12-22",
      "t": [
-      "Tender PLTN menunggu penetapan tapak; ESDM mengkaji tambahan kandidat lokasi.",
-      "The PLTN tender awaits siting; ESDM reviews additional candidate locations."
+      "Rancangan Perpres NEPIO sudah dikirim ke kantor Presiden.",
+      "The draft NEPIO regulation has been sent to the President's office."
      ],
-     "url": "https://katadata.co.id/berita/energi/6ada3a8dbc6b3/tender-pltn-tunggu-penetapan-tapak-esdm-kaji-tambahan-kandidat-lokasi",
-     "perkiraan": true
+     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
     }
    ],
    "realisasi": [],
@@ -4273,10 +4335,10 @@
       "NEPIO institution"
      ],
      "u": [
-      "Perpres badan pelaksana NEPIO dilaporkan menunggu tanda tangan; belum terkonfirmasi.",
-      "The NEPIO implementing body regulation was reported awaiting signature; unconfirmed."
+      "Perpres badan pelaksana (NEPIO) belum terbit; rancangannya sudah dikirim ke kantor Presiden per 22 Desember 2026.",
+      "The NEPIO regulation is not issued; the draft had been sent to the President's office as of 22 December 2026."
      ],
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6968bccbe5f7d/menuju-pltn-komersial-pertama-progres-dan-deretan-mitra-asing/"
+     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
     },
     {
      "jenis": "teknis",
@@ -4765,7 +4827,7 @@
       "Pembangun dan pemilik transmisi",
       "Transmission builder and owner"
      ],
-     "orang": "o_5497a8db00"
+     "orang": "o_da0236222d"
     },
     {
      "kel": "pendana",

@@ -8,9 +8,6 @@ body[data-halaman="program"]{overflow-x:clip}
 .jm-pg-foto figcaption{position:absolute;inset:auto 0 0 0;padding:6px 12px;font:400 var(--t-label)/var(--lh-rapat) var(--font);color:var(--on-brand);background:color-mix(in srgb,var(--brand) 78%,transparent)}
 @media (min-width:1000px){.jm-pg-foto img{height:240px}}
 .jm-pg-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0;font:400 var(--t-tombol)/var(--lh-isi) var(--font);color:var(--ink2)}
-.jm-pg-balik{display:inline-flex;align-items:center;gap:6px;min-height:var(--target);font:600 var(--t-tombol)/1 var(--font);color:var(--accent);text-decoration:none}
-.jm-pg-balik:hover{text-decoration:underline}
-.jm-pg-balik:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .jm-pg-ket{margin:12px 0 0;max-width:none;text-align:left;hyphens:manual;color:var(--ink2);font:400 var(--t-body)/var(--lh-isi) var(--font)}
 .jm-pg-sub{margin:20px 0 8px;font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
 .jm-pg-sub:first-child{margin-top:0}

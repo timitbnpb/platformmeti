@@ -180,12 +180,13 @@ function seksiAnggota() {
 }
 
 /* ---------- seksi: koreksi saya (status usulan dan catatan putusan) ---------- */
+const entitasKoreksiHtml = (r) => (["organisasi", "proyek", "regulasi"].includes(r.entitas) ? sebutan(r.entitas, r.entitas_id) : esc(r.entitas_id));
 function seksiKoreksi() {
   const a = S.koreksi;
   if (!a.length) return "";
   const hal = Math.min(S.hal.syKoreksi, Math.ceil(a.length / PER));
-  const baris = (r) => kartu(`${lead("ubah")}${pil("status", t("kor.s." + r.status), r.status === "setuju" ? 2 : r.status === "tolak" ? 5 : 4)}`, `${labelKolom(r.kolom)}: ${r.nilai_usulan}`, r.dokumen_nama ? `/api/koreksi/${encodeURIComponent(r.id)}/dokumen` : "",
-    `<small>${esc(tanggal(tanggalDariUnix(r.dibuat_pada)))}</small>${r.catatan_admin ? `<small>${esc(t("kor.saya.catatan"))}: ${esc(r.catatan_admin)}</small>` : ""}`);
+  const baris = (r) => kartu(`${lead("ubah")}${pil("status", t("kor.s." + r.status), r.status === "setuju" ? 2 : r.status === "tolak" ? 5 : 4)}`, t("kor.saya.usulan", { kolom: labelKolom(r.kolom), nilai: r.nilai_usulan }), r.dokumen_nama ? `/api/koreksi/${encodeURIComponent(r.id)}/dokumen` : "",
+    `<small>${entitasKoreksiHtml(r)}</small><small>${esc(tanggal(tanggalDariUnix(r.dibuat_pada)))}</small>${r.catatan_admin ? `<small>${esc(t("kor.saya.catatan"))}: ${esc(r.catatan_admin)}</small>` : ""}`);
   const isiHtml = '<div class="sy-kisi">' + potong(a, hal).map((r) => baris(r)).join("") + "</div>" + pag(a, hal);
   return exHtml({ id: "syKoreksi", ikon: "ubah", topik: t("kor.saya.topik"), judulHtml: esc(t("kor.saya.judul")), subHtml: esc(t("kor.saya.sub")), isiHtml });
 }
@@ -317,7 +318,7 @@ document.getElementById("isi").insertAdjacentHTML("beforebegin", '<div id="syIur
 import("/iuran_ingat.js").then((m) => m.pasangIngatIuran(document.getElementById("syIuranWadah"))).catch(() => {});
 if (location.hash === "#syKoreksi") document.getElementById("syKoreksi")?.scrollIntoView();
 /* Ringkasan tujuh hari (B60): di atas #isi, tidak ikut digambar ulang. */
-document.getElementById("isi").insertAdjacentHTML("beforebegin", '<div id="syMingguWadah" class="sy-isi"></div>');
+document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="syMingguWadah" class="sy-isi"></div>');
 import("/saya_ringkas.js").then((m) => m.pasangRingkasSaya(document.getElementById("syMingguWadah"))).catch(() => {});
 /* Perkenalan (G45-206): kartu sendiri di bawah #isi, tidak ikut digambar ulang. */
 document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="syPerkenalanWadah" class="sy-isi sy-pkn"></div>');

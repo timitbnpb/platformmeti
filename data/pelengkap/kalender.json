@@ -1,0 +1,200 @@
+{
+ "berkas": "kalender.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kd_wfes_2027",
+   "isi": {
+    "situs": "https://www.worldfutureenergysummit.com/en-gb.html",
+    "daftar_url": "https://register.worldfutureenergysummit.com/reed_shop/WFE--27",
+    "jam": "12 Januari 07.30-17.00, 13-14 Januari 09.00-17.00 waktu setempat"
+   },
+   "sumber": {
+    "situs": "https://www.worldfutureenergysummit.com/en-gb.html",
+    "daftar_url": "https://www.worldfutureenergysummit.com/en-gb.html",
+    "jam": "https://www.worldfutureenergysummit.com/en-gb.html"
+   }
+  },
+  {
+   "id": "kd_stanford_geothermal_2027",
+   "isi": {
+    "situs": "https://geothermal.stanford.edu/events/workshop",
+    "daftar_url": "https://pangea.stanford.edu/ERE/db/GeoConf/"
+   },
+   "sumber": {
+    "situs": "https://geothermal.stanford.edu/events/workshop",
+    "daftar_url": "https://geothermal.stanford.edu/events/workshop"
+   }
+  },
+  {
+   "id": "kd_wsed_2027",
+   "isi": {
+    "situs": "https://www.wsed.at/information/wsed-2027",
+    "daftar_url": "https://www.wsed.at/online-registration"
+   },
+   "sumber": {
+    "situs": "https://www.wsed.at/information/wsed-2027",
+    "daftar_url": "https://www.wsed.at/information/wsed-2027"
+   }
+  },
+  {
+   "id": "kd_asee_bangkok_2027",
+   "isi": {
+    "situs": "https://www.aseancleanenergyexpo.com/",
+    "daftar_url": "https://www.aseancleanenergyexpo.com/order/order.php?id=46"
+   },
+   "sumber": {
+    "situs": "https://www.aseancleanenergyexpo.com/",
+    "daftar_url": "https://www.aseancleanenergyexpo.com/"
+   }
+  },
+  {
+   "id": "kd_world_hydropower_congress_2027",
+   "isi": {
+    "situs": "https://www.worldhydropowercongress.org/",
+    "daftar_url": "https://arinex.eventsair.com/whc2027/form"
+   },
+   "sumber": {
+    "situs": "https://www.worldhydropowercongress.org/",
+    "daftar_url": "https://www.worldhydropowercongress.org/"
+   }
+  },
+  {
+   "id": "kd_ssl_malaysia_2027",
+   "isi": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-malaysia/index.stm",
+    "daftar_url": "https://secure.terrapinn.com/V5/step1.aspx?E=11149"
+   },
+   "sumber": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-malaysia/index.stm",
+    "daftar_url": "https://www.terrapinn.com/exhibition/solar-storage-live-malaysia/index.stm"
+   }
+  },
+  {
+   "id": "kd_ssl_philippines_2027",
+   "isi": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-philippines/index.stm",
+    "daftar_url": "https://secure.terrapinn.com/V5/step1.aspx?E=11158"
+   },
+   "sumber": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-philippines/index.stm",
+    "daftar_url": "https://www.terrapinn.com/exhibition/solar-storage-live-philippines/index.stm"
+   }
+  },
+  {
+   "id": "kd_ssl_vietnam_2027",
+   "isi": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-vietnam/index.stm",
+    "daftar_url": "https://secure.terrapinn.com/V5/step1.aspx?E=11168"
+   },
+   "sumber": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-vietnam/index.stm",
+    "daftar_url": "https://www.terrapinn.com/exhibition/solar-storage-live-vietnam/index.stm"
+   }
+  },
+  {
+   "id": "kd_ssl_indonesia_2027",
+   "isi": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index.stm",
+    "daftar_url": "https://secure.terrapinn.com/V5/step1.aspx?E=11233"
+   },
+   "sumber": {
+    "situs": "https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index.stm",
+    "daftar_url": "https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index.stm"
+   }
+  },
+  {
+   "id": "kd_solartech_indonesia_2027",
+   "isi": {
+    "situs": "https://solartech-exhibition.net/",
+    "daftar_url": "https://isetw.reg-gemindonesia.net/"
+   },
+   "sumber": {
+    "situs": "https://solartech-exhibition.net/",
+    "daftar_url": "https://www.battery-exhibition.net/visitor-registration"
+   }
+  },
+  {
+   "id": "kd_intersolar_europe_2027",
+   "isi": {
+    "situs": "https://www.intersolar.de/home",
+    "jam": "09.00-18.00, hari terakhir sampai 17.00 waktu setempat"
+   },
+   "sumber": {
+    "situs": "https://www.intersolar.de/home",
+    "jam": "https://www.intersolar.de/for-visitors/faq"
+   }
+  },
+  {
+   "id": "kd_windenergy_apac_2027",
+   "isi": {
+    "situs": "https://www.windenergyhamburg.com/the-event/windenergyapac"
+   },
+   "sumber": {
+    "situs": "https://www.windenergyhamburg.com/the-event/windenergyapac"
+   }
+  },
+  {
+   "id": "kd_asew_2027",
+   "isi": {
+    "situs": "https://asew-expo.com/2027/en/index.asp",
+    "daftar_url": "https://ers-th.informa-info.com/2027ase"
+   },
+   "sumber": {
+    "situs": "https://asew-expo.com/2027/en/index.asp",
+    "daftar_url": "https://asew-expo.com/2027/en/index.asp"
+   }
+  },
+  {
+   "id": "kd_indo_renergy_2027",
+   "isi": {
+    "situs": "https://indorenergy.com/",
+    "daftar_url": "https://indorenergy.com/to-visit/",
+    "jam": "24-25 Agustus 10.00-18.00, 26 Agustus 10.00-17.30 WIB"
+   },
+   "sumber": {
+    "situs": "https://indorenergy.com/",
+    "daftar_url": "https://indorenergy.com/to-visit/",
+    "jam": "https://indorenergy.com/to-visit/"
+   }
+  },
+  {
+   "id": "kd_electric_power_indonesia_2027",
+   "isi": {
+    "situs": "https://www.electricindonesia.com/",
+    "jam": "8-9 September 10.00-18.00, 10 September 09.30-18.00 WIB"
+   },
+   "sumber": {
+    "situs": "https://www.electricindonesia.com/",
+    "jam": "https://www.electricindonesia.com/visitors-faq/"
+   }
+  },
+  {
+   "id": "kd_enlit_asia_2027",
+   "isi": {
+    "situs": "https://www.enlit-asia.com/"
+   },
+   "sumber": {
+    "situs": "https://www.enlit-asia.com/"
+   }
+  },
+  {
+   "id": "kd_geothermal_rising_2027",
+   "isi": {
+    "situs": "https://geothermal.org/events/2027-geothermal-rising-conference"
+   },
+   "sumber": {
+    "situs": "https://geothermal.org/events/2027-geothermal-rising-conference"
+   }
+  },
+  {
+   "id": "ac_023",
+   "isi": {
+    "daftar_url": "https://www.indoebtke.com/registration"
+   },
+   "sumber": {
+    "daftar_url": "https://www.indoebtke.com"
+   }
+  }
+ ]
+}

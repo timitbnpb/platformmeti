@@ -18,6 +18,9 @@ const KELUAR = AKAR + "public/data/siaran_pers.json", FOTO = AKAR + "public/data
 const API = "https://api.metiires.or.id/api", SITUS = "https://metiires.or.id";
 const TGL = new Date().toISOString().slice(0, 10);
 const JENIS = ["siaran_pers", "liputan_media", "liputan_kegiatan"];
+/* "METI" juga nama kementerian ekonomi Jepang: liputan yang membahasnya bukan tentang METI kita (diperiksa per butir). */
+const METI_JEPANG = new Set("441727bb7c 676fadd140 0302b3d84e a035b0113a 0863118e31 778769e9ef 5a87f4f7ce e24dc96556 dceb6a6986 f7d855c140 cb71982277".split(" "));
+export const metiJepang = (x) => x.jenis === "liputan_media" && (METI_JEPANG.has(x.id) || (/jepang|japan|nishimura/i.test(`${x.judul} ${x.ringkasan}`) && !/Masyarakat Energi Terbarukan|EBTKE/i.test(`${x.judul} ${x.ringkasan}`)));
 const RE_METI = /\bMETI\b|Masyarakat Energi Terbarukan Indonesia|Indonesia Renewable Energy Society/;
 const BULAN = { januari: 1, februari: 2, maret: 3, april: 4, mei: 5, juni: 6, juli: 7, agustus: 8, september: 9, oktober: 10, november: 11, desember: 12 };
 
@@ -207,7 +210,7 @@ async function utama() {
     for (const x of await panenMedia(kosong, 400)) baru.set(x.id, x);
   }
   if (process.argv.includes("--media")) for (const x of await panenMedia(kandidatMedia(arg("gdelt")), +arg("maks") || 400)) baru.set(x.id, x);
-  const baris = [...baru.values()].sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.id.localeCompare(b.id));
+  const baris = [...baru.values()].filter((x) => !metiJepang(x)).sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.id.localeCompare(b.id));
   tautkan(baris);
   writeFileSync(KELUAR, JSON.stringify({ lapis: "publik", dibangun_pada: TGL, sumber: "metiires.or.id; liputan media (tautan, ringkasan singkat)", jumlah: baris.length, baris }, null, 1) + "\n");
   console.log(JENIS.map((j) => `${j}: ${baris.filter((x) => x.jenis === j).length}`).join(", "));

@@ -15,6 +15,6 @@ test('tiap baris punya basis dwibahasa, sumber, dan nilai', () => {
 test('angka yang dikutip satu basis: proyek terlacak, terlambat, angin, PLTS atap', () => {
   assert.equal(cari('Proyek terlacak (angka yang dikutip)').nilai, J('public/data/ringkas.json').kartu.find((k) => k.kode === 'proyek').nilai);
   const bayu = J('public/data/lembar_fakta.json').lembar.find((l) => l.ref === 'bayu').angka.find((a) => a.id === 'pembangkitan');
-  assert.equal(bayu.nilai, cari('ESDM').nilai);
-  assert.equal(J('public/data/target_realisasi.json').target.find((t) => t.id === 'plts-atap-2026').nilai, cari('Kuota 2026 (angka yang dikutip)').nilai);
+  assert.equal(bayu.nilai, cari('EMBER').nilai);
+  assert.equal(J('public/data/target_realisasi.json').target.find((t) => t.id === 'plts-atap-2025').nilai, cari('Kuota 2025 (angka yang dikutip)').nilai);
 });

@@ -5,12 +5,13 @@
 // Etika (KPV §6): UA jujur, 1 permintaan serentak, jeda >= 2 dtk, robots.txt dicek per host (Disallow grup *),
 // pengalihan diikuti manual dan robots host tujuan dicek juga, 403/429 = dicatat "menolak", tidak ditembus.
 // Satu entri hanya lolos bila halaman menjawab 2xx DAN memuat kata kunci `harus` (nama resmi); jika tidak, dibuang.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2300;
 export const TGL = '2026-11-07';
 const HERE = path.dirname(fileURLToPath(import.meta.url));

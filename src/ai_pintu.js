@@ -1,5 +1,5 @@
 // ai_pintu.js: SATU pintu untuk env.AI.run (E-17: Llama di Workers AI). Plafon harian bersama, catatan pemakaian tanpa isi,
-// dan galat apa pun = null supaya pemanggil turun ke jawaban kata kunci. Gagasan dari sistem-pabrik/src/log-ai.js.
+// dan galat apa pun = null supaya pemanggil turun ke jawaban kata kunci.
 import * as hak from "./hak.js";
 import { sha } from "./util.js";
 

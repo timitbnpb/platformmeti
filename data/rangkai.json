@@ -322,6 +322,7 @@
   "scripts/mesin/cek_mobile.mjs": "alat pemeriksa tampilan lokal, bukan data",
   "scripts/mesin/periksa_tulisan.mjs": "pemeriksa gaya tulisan (GAYA-TULIS.md), bukan data",
   "scripts/mesin/seed_lokal.mjs": "benih D1 lokal untuk pengembangan, bukan data produksi",
+  "scripts/mesin/buat_super.mjs": "alat membuat akun Super pertama, dijalankan tangan, bukan pipa data",
   "scripts/pipa/seed_konsultasi.mjs": "benih konsultasi sekali jalan; kini dikurasi di D1",
   "scripts/panen/foto_inovasi.mjs": "unduh foto sekali; aset sudah di public/img",
   "scripts/panen/logo_kampus.mjs": "unduh logo sekali; aset sudah di public/img",

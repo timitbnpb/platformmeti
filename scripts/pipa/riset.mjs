@@ -3,6 +3,7 @@
 //   node scripts/pipa/riset.mjs verifikasi        (jaringan: situs seed aset dicek memuat kata kunci; hasil di cache)
 //   node scripts/pipa/riset.mjs bangun [tgl]      (tanpa jaringan: cache + riset_ebt.json + organisasi + prodi_pelatihan + program_analisis -> 4 berkas)
 // Lisensi: OpenAlex CC0 (atribusi di tiap berkas). Garuda: metadata saja (atribusi Kemdiktisaintek). Surel/telepon penulis TIDAK diambil.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,7 +13,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const MENTAH = path.join(ROOT, 'data-panen/riset');
 const PUB = (f) => path.join(ROOT, 'public/data', f);
 const baca = (f) => JSON.parse(fs.readFileSync(f, 'utf-8'));
-const MAILTO = 'mailto=riset@platformmeti.timitbnpb.workers.dev';
+const MAILTO = `mailto=riset@${new URL(ASAL).host}`;
 const PERIODE = '2019-2026';
 const BASE = 'https://api.openalex.org';
 export const LISENSI = 'OpenAlex CC0 (https://openalex.org); Garuda Kemdiktisaintek, metadata saja';

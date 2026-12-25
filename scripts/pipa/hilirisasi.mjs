@@ -1,5 +1,6 @@
 // public/data/hilirisasi.json: smelter nikel/aluminium/tembaga, prekursor, sel baterai + tautan captive power, organisasi, ekspor Comtrade, intensitas emisi (EST).
 //   node scripts/pipa/hilirisasi.mjs [--selftest]      (tanpa jaringan; masukan: smelter_kurasi.mjs, captive_power.json, ekspor_comtrade.json, organisasi.json, korporat.json)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -61,7 +62,7 @@ export function bangun({ cp, ekspor, org, entitas, korporat, logoAda = () => fal
   const konstruksi = (st) => nikel.filter((b) => b.status === st).reduce((a, b) => a + b.ton_logam_tahun, 0);
   return {
     lapis: 'hilirisasi', dibangun_pada: tanggal, parameter: PARAMETER,
-    sumber: [{ id: 'kurasi', judul: 'Kurasi smelter dan baterai (scripts/panen/smelter_kurasi.mjs), sumber per baris', penerbit: 'METI Network', url: 'https://platformmeti.timitbnpb.workers.dev', tingkat_bukti: 'laporan-publik' }, ekspor.sumber],
+    sumber: [{ id: 'kurasi', judul: 'Kurasi smelter dan baterai (scripts/panen/smelter_kurasi.mjs), sumber per baris', penerbit: 'METI Network', url: ASAL, tingkat_bukti: 'laporan-publik' }, ekspor.sumber],
     meta: {
       jumlah: baris.length, jumlah_operasi: op.length, jumlah_smelter_nikel: baris.filter((b) => ['matte', 'rkef', 'feni', 'hpal'].includes(b.jenis)).length,
       nikel_ton_operasi: konstruksi('operasi'),

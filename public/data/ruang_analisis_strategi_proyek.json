@@ -1,0 +1,390 @@
+{
+ "baris": [
+  {
+   "id": "st-provinsi-kuadran",
+   "grup": "wilayah",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "gelembung",
+   "sumber": [
+    "peluang.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Provinsi penggerak utama dan raksasa tidur",
+    "en": "Front-runner and sleeping-giant provinces",
+    "zh": "各省：领跑者与沉睡的巨人"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang potensinya besar tetapi baru sedikit dipakai?",
+    "en": "Which provinces have large potential but use little of it?",
+    "zh": "哪些省潜力大但利用少？"
+   },
+   "inti": {
+    "id": "provinsi berpotensi di atas median dengan pemakaian di median atau di bawahnya",
+    "en": "provinces with above-median potential and at or below median use",
+    "zh": "个省潜力高于中位数而利用率不高于中位数"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "个省"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Potensi surya, bayu, dan bioenergi dari RUEN (data 2015) serta panas bumi dan kapasitas terpasang dari HEESI 2025. Hidro tidak dihitung karena sebagian hanya tersedia per kelompok provinsi. Besar lingkaran adalah MW proyek belum beroperasi di pelacak (2026). Batas kuadran adalah median. Provinsi pemekaran tanpa angka potensi dilewati. Potensi bioenergi Kalimantan Timur dan Kalimantan Utara hanya tersedia gabungan, jadi bioenergi kedua provinsi tidak ikut dihitung.",
+    "en": "Solar, wind and bioenergy potential from the national energy plan (2015 data); geothermal and installed capacity from the 2025 energy handbook. Hydro is left out because some of it is only given for province groups. Bubble size is tracker MW not yet operating (2026). Quadrant lines are medians. New provinces without potential figures are skipped. East and North Kalimantan bioenergy potential is only given combined, so bioenergy is left out for both.",
+    "zh": "太阳能、风能和生物质潜力来自国家能源总体规划（2015年数据），地热和装机来自2025年能源手册。水电部分仅有省组数据，故不计入。气泡大小为项目库未投运兆瓦（2026年）。象限线为中位数。无潜力数据的新设省份不计。东加里曼丹与北加里曼丹的生物质潜力仅有合并数，故两省不计生物质。"
+   },
+   "tautan": [
+    "/wilayah",
+    "/proyek"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "st-teknologi-kuadran",
+   "grup": "teknologi",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "gelembung",
+   "sumber": [
+    "kapasitas_tren.json"
+   ],
+   "judul": {
+    "id": "Matriks pertumbuhan dan pangsa teknologi terbarukan, 2020 sampai 2025",
+    "en": "Growth and share matrix of renewable technologies, 2020 to 2025",
+    "zh": "可再生技术增长与占比矩阵，2020至2025年"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang tumbuh cepat dan mana yang hanya besar?",
+    "en": "Which technologies grow fast and which are merely big?",
+    "zh": "哪些技术增长快，哪些只是体量大？"
+   },
+   "inti": {
+    "id": "pertumbuhan tertinggi per tahun",
+    "en": "fastest growth per year",
+    "zh": "为最高年均增速"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kapasitas terpasang menurut IRENA (bukan angka ESDM), 2020 dan 2025. Pertumbuhan adalah rata-rata majemuk per tahun. Garis tegak adalah pangsa bila semua teknologi sama besar, garis datar pertumbuhan seluruh energi terbarukan. Pertumbuhan tinggi dari basis kecil belum berarti tambahan MW besar.",
+    "en": "Installed capacity according to IRENA (not the energy ministry figure), 2020 and 2025. Growth is the compound annual rate. The vertical line is an equal share per technology, the horizontal line the growth of all renewables. High growth from a small base does not mean many added MW.",
+    "zh": "装机容量采用IRENA数据（非能矿部数据），2020年与2025年。增速为年复合增长率。竖线为各技术均分占比，横线为全部可再生能源增速。小基数上的高增速不代表新增兆瓦多。"
+   },
+   "tautan": [
+    "/teknologi",
+    "/target"
+   ]
+  },
+  {
+   "id": "st-susut-proyek",
+   "grup": "proyek",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "susut",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Sedikit proyek besar memegang banyak MW",
+    "en": "A few large projects hold much of the MW",
+    "zh": "少数大项目占据大量兆瓦"
+   },
+   "tanya": {
+    "id": "Berapa porsi MW yang dipegang proyek terbesar?",
+    "en": "What share of MW sits in the largest projects?",
+    "zh": "最大的项目占多少兆瓦？"
+   },
+   "inti": {
+    "id": "MW dipegang 5% proyek terbesar",
+    "en": "of MW is held by the largest 5% of projects",
+    "zh": "的兆瓦集中在最大的5%项目"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek pelacak terpadu 2026 yang punya angka MW dan tidak dibatalkan, termasuk yang sudah beroperasi dan penyimpanan. Dugaan data kembar dikeluarkan. Bukan kapasitas terpasang.",
+    "en": "2026 tracker projects with a MW figure and not cancelled, including operating ones and storage. Suspected duplicates are excluded. Not installed capacity.",
+    "zh": "2026年项目库中有兆瓦数且未取消的项目，含已运营和储能。疑似重复记录已剔除。并非装机容量。"
+   },
+   "tautan": [
+    "/proyek"
+   ]
+  },
+  {
+   "id": "st-susut-pengembang",
+   "grup": "pelaku",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "susut",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Sedikit pengembang memegang banyak MW",
+    "en": "A few developers hold much of the MW",
+    "zh": "少数开发商占据大量兆瓦"
+   },
+   "tanya": {
+    "id": "Seberapa terpusat MW di tangan pengembang terbesar?",
+    "en": "How concentrated is MW among the largest developers?",
+    "zh": "兆瓦在最大开发商手中有多集中？"
+   },
+   "inti": {
+    "id": "MW bernama pemilik dipegang 5 pengembang terbesar",
+    "en": "of MW with a named owner is held by the top 5 developers",
+    "zh": "的具名业主兆瓦由前5大开发商持有"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek pelacak 2026 yang tidak dibatalkan dan mencantumkan pemilik. Anak usaha PLN serta ejaan Pertamina dan Barito Renewables digabung; anak usaha lain dihitung sesuai nama di sumber. Proyek ditunda ikut dihitung. Hanya pemilik utama yang dihitung, sehingga saham mitra tidak terbagi. MW tanpa nama pemilik tidak ikut.",
+    "en": "2026 tracker projects not cancelled that name an owner. PLN subsidiaries and Pertamina and Barito Renewables spellings are grouped; other subsidiaries count under the name in the source. Delayed projects are included. Only the lead owner counts, so partner stakes are not split. MW without an owner name is excluded.",
+    "zh": "2026年项目库中未取消且列明业主的项目。合并PLN子公司以及Pertamina和Barito Renewables的不同写法；其他子公司按来源名称单列。含暂缓项目。仅计主业主，不拆分合作方股份。无业主名的兆瓦不计。"
+   },
+   "tautan": [
+    "/proyek"
+   ]
+  },
+  {
+   "id": "st-linimasa-provinsi",
+   "grup": "proyek",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "linimasa",
+   "sumber": [
+    "proyek_terpadu.json",
+    "peluang.json"
+   ],
+   "judul": {
+    "id": "Jadwal operasi proyek di sepuluh provinsi teratas",
+    "en": "Commissioning schedule in the ten leading provinces",
+    "zh": "前十省份项目投运时间表"
+   },
+   "tanya": {
+    "id": "Kapan proyek di provinsi teratas dijadwalkan beroperasi?",
+    "en": "When are projects in the leading provinces due online?",
+    "zh": "领先省份的项目何时投运？"
+   },
+   "inti": {
+    "id": "MW berjadwal di sepuluh provinsi ini ditargetkan paling lambat 2030",
+    "en": "of dated MW in these ten provinces is due by 2030",
+    "zh": "的已排期兆瓦计划在2030年前投运"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek pelacak 2026 yang belum beroperasi, tidak dibatalkan, dan punya tahun target mulai tahun ini. Tahun memakai jadwal terbaru, bila kosong jadwal rencana. Proyek tanpa tahun atau lewat jadwal tidak tampil. Jadwal adalah rencana, bukan kepastian. Sepuluh provinsi dipilih menurut MW berjadwal terbesar.",
+    "en": "2026 tracker projects not operating, not cancelled, with a target year from this year on. Latest schedule, else planned. Undated and overdue projects are not shown. Schedules are plans, not certainties. The ten provinces are those with the most scheduled MW.",
+    "zh": "2026年项目库中未运营、未取消且目标年份不早于今年的项目。优先用最新时间表。无年份或已逾期项目不显示。时间表仅为计划。十个省按已排期兆瓦最多选取。"
+   },
+   "tautan": [
+    "/proyek",
+    "/wilayah"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "st-mekko-tahap",
+   "grup": "proyek",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "mekko",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Isi tiap tahap proyek menurut teknologi, 2026",
+    "en": "What fills each project stage, by technology, 2026",
+    "zh": "2026年各项目阶段的技术构成"
+   },
+   "tanya": {
+    "id": "Teknologi apa yang mengisi tiap tahap proyek?",
+    "en": "Which technologies fill each project stage?",
+    "zh": "各项目阶段由哪些技术构成？"
+   },
+   "inti": {
+    "id": "MW terlacak sudah beroperasi",
+    "en": "of tracked MW already operates",
+    "zh": "的跟踪兆瓦已运营"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek pelacak terpadu 2026, tidak dibatalkan, tanpa dugaan data kembar. Lebar kolom adalah MW tiap tahap, tinggi adalah porsi teknologi. MW kapasitas proyek, bukan terpasang nasional.",
+    "en": "2026 tracker projects, not cancelled, suspected duplicates removed. Column width is MW per stage, height is technology share. Project capacity, not national installed capacity.",
+    "zh": "2026年项目库，未取消，剔除疑似重复。列宽为各阶段兆瓦，高度为技术占比。为项目容量，非全国装机。"
+   },
+   "tautan": [
+    "/proyek",
+    "/teknologi"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "st-aliran-pulau",
+   "grup": "proyek",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "aliran",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Dari pulau ke teknologi sampai tahap proyek, 2026",
+    "en": "From island group to technology to project stage, 2026",
+    "zh": "2026年从岛群到技术再到项目阶段"
+   },
+   "tanya": {
+    "id": "Di pulau mana MW proyek berada, teknologinya apa, dan sampai tahap mana?",
+    "en": "Where is project MW, in which technology, and how far along?",
+    "zh": "项目兆瓦位于何处、什么技术、进展到哪一步？"
+   },
+   "inti": {
+    "id": "MW terlacak ada di pulau terbesar",
+    "en": "of tracked MW is in the leading island group",
+    "zh": "的跟踪兆瓦位于第一大岛群"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek pelacak terpadu 2026, tidak dibatalkan, tanpa dugaan data kembar. Proyek tanpa provinsi ditulis tanpa lokasi. Tebal pita adalah GW kapasitas proyek.",
+    "en": "2026 tracker projects, not cancelled, suspected duplicates removed. Projects without a province are shown as no location. Band width is GW of project capacity.",
+    "zh": "2026年项目库，未取消，剔除疑似重复。无省份项目列为无地点。带宽为项目容量吉瓦。"
+   },
+   "tautan": [
+    "/proyek",
+    "/peta"
+   ],
+   "satuanNilai": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   }
+  },
+  {
+   "id": "st-harvey-siap",
+   "grup": "wilayah",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "harvey",
+   "sumber": [
+    "paket_pemda.json"
+   ],
+   "judul": {
+    "id": "Kesiapan provinsi per komponen indeks",
+    "en": "Provincial readiness by index component",
+    "zh": "各省准备度分项"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang sudah siap, dan komponen mana yang masih lemah?",
+    "en": "Which provinces are ready, and which components are still weak?",
+    "zh": "哪些省已就绪，哪些分项仍薄弱？"
+   },
+   "inti": {
+    "id": "provinsi berskor siap (0,75 ke atas)",
+    "en": "provinces score as ready (0.75 or higher)",
+    "zh": "个省得分达到就绪（0.75及以上）"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "个省"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Indeks hipotesis dari paket daerah, November 2026, belum diuji balik. Tiap komponen bernilai 0 sampai 1 lalu dibulatkan ke 0 sampai 4. Komponen tanpa data ditulis belum ada dan tidak dihitung nol. Data listrik 2024. Komponen listrik, proyek, dan aturan daerah adalah nilai relatif antarprovinsi, jadi nol berarti terendah, bukan tidak ada sama sekali. Skor provinsi dengan satu komponen kosong dihitung dari komponen sisanya.",
+    "en": "A hypothesis index from the regional pack, November 2026, not back-tested. Each component runs 0 to 1 and is rounded to 0 to 4. Components without data are marked as missing, not zero. Electricity data 2024. The electricity, project and local rule components are relative across provinces, so zero means lowest, not none. A province missing one component is scored on the rest.",
+    "zh": "地区数据包中的假设性指数（2026年11月），未经回测。各分项为0至1，四舍五入为0至4。无数据分项标为缺失，不按零计。电力数据为2024年。电气化、项目和地方法规分项为省际相对值，零表示最低而非完全没有。缺一个分项的省按其余分项计分。"
+   },
+   "tautan": [
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "st-jembatan-ruptl",
+   "grup": "kebijakan",
+   "modul": "paket_strategi_proyek",
+   "bentuk": "jembatan",
+   "sumber": [
+    "angka_kunci.json",
+    "ruptl.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Dari target RUPTL 2034 ke proyek yang bisa dilacak",
+    "en": "From the RUPTL 2034 target to projects that can be traced",
+    "zh": "从RUPTL 2034目标到可追踪项目"
+   },
+   "tanya": {
+    "id": "Berapa dari tambahan terbarukan RUPTL sudah punya proyek bernama, dan sampai tahap mana?",
+    "en": "How much of the RUPTL renewable addition has a named project, and how far along?",
+    "zh": "RUPTL新增可再生容量中有多少已有具名项目，进展如何？"
+   },
+   "inti": {
+    "id": "target belum punya proyek bernama yang terbaca di lampiran",
+    "en": "of the target has no named project readable in the annex",
+    "zh": "的目标在附件可读内容中无具名项目"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Target tambahan terbarukan RUPTL 2025 sampai 2034, tanpa penyimpanan. Proyek adalah baris bernama di lampiran RUPTL 2025, juga tanpa penyimpanan. Tahap mengikuti pelacak 2026, bila tak tertaut mengikuti status di RUPTL. Kuota tersebar dan tabel berupa gambar tidak terbaca, jadi sisa bukan berarti tidak ada rencana. Pencocokan ke pelacak belum diuji balik: sebagian baris bertanda operasi mencatat tahun operasi sebelum 2025, mungkin unit lama, jadi angka operasi bisa terlalu tinggi. Baris yang dibatalkan masuk tertunda atau tak jelas.",
+    "en": "RUPTL 2025 to 2034 renewable additions, excluding storage. Projects are named rows in the 2025 RUPTL annex, also excluding storage. Stage follows the 2026 tracker, else the RUPTL status. Dispersed quotas and image tables are not read, so the remainder does not mean no plan exists. The match to the tracker is not back-tested: some rows marked operating record a start year before 2025, possibly an older unit, so the operating figure may be too high. Cancelled rows fall under delayed or unclear.",
+    "zh": "RUPTL 2025至2034年新增可再生容量，不含储能。项目为2025年RUPTL附件中的具名条目，同样不含储能。阶段以2026年项目库为准，未关联者用RUPTL状态。分散配额和图片表格未读取，故余量不代表没有规划。与项目库的匹配未经回测：部分标为运营的条目投运年份早于2025年，可能是旧机组，故运营量可能偏高。取消条目归入暂缓或不明。"
+   },
+   "tautan": [
+    "/target",
+    "/proyek"
+   ],
+   "satuanNilai": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   }
+  }
+ ]
+}

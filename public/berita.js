@@ -1,4 +1,5 @@
 import { mulaiHalaman } from "/inti/kepala.js";
+import { tabHalaman } from "/inti/tab_halaman.js";
 import { khUbin } from "/inti/kh.js";
 import { pasangBasi } from "/inti/umur.js";
 import { t, angka, tanggal } from "/i18n.js";
@@ -68,20 +69,23 @@ const ikTek = (k) => IKT[k] || ikon(TEMA_IKON[k] || "tek-listrik", 18);
 const klsTek = (k) => "jm-tek-" + (TEK_WARNA.has(k) ? k : "lain");
 const PROGRAM = { "plts-100gw": [/100\s*GW/i, "100 GW"], b50: [/\bB-?50\b|biodiesel/i, "B50"], e20: [/\bE-?20\b|etanol/i, "E20"], jetp: [/\bJETP\b/i, "JETP"], wte: [/\bPSEL\b|waste to energy|\bWtE\b|sampah.{0,25}(energi|listrik)|(energi|listrik).{0,25}sampah/i, "sampah"], ruptl: [/RUPTL/i, "RUPTL"], psn: [/\bPSN\b|Proyek Strategis Nasional/i, "PSN"] };
 const regulasiDisebut = () => { const m = new Map(); for (const r of B) for (const id of r.regulasi_ids || []) m.set(id, (m.get(id) || 0) + 1); return [...m].map(([id, n]) => ({ g: REG.find((q) => q.id === id), n })).filter((x) => x.g).sort((a, b) => b.n - a.n); };
-/** Perubahan 7 hari terakhir terhadap 7 hari sebelumnya (kosong bila sebelumnya nol). */
-const tren = (f) => { const ak = Date.parse(B[0].terbit), d = (r) => (ak - Date.parse(r.terbit)) / HARI; const a = B.filter((r) => f(r) && d(r) < 7).length, b = B.filter((r) => f(r) && d(r) >= 7 && d(r) < 14).length; return b ? Math.round((a / b - 1) * 100) : null; };
+/** Perubahan 7 hari terakhir terhadap 7 hari sebelumnya (kosong bila sebelumnya di bawah 5 berita: persennya tidak bermakna). */
+const tren = (f) => { const ak = Date.parse(B[0].terbit), d = (r) => (ak - Date.parse(r.terbit)) / HARI; const a = B.filter((r) => f(r) && d(r) < 7).length, b = B.filter((r) => f(r) && d(r) >= 7 && d(r) < 14).length; return b >= 5 ? Math.round((a / b - 1) * 100) : null; };
 const urutHitung = (f) => { const m = new Map(); for (const r of B) for (const k of f(r)) m.set(k, (m.get(k) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
 
 function gambarPeta() {
   const A = agregat(B), est = `<span class="jm-pil jm-pil-est">${esc(t("an.est"))}</span>`;
   const el = document.getElementById("r-peta");
   if (!A.prov.length) { el.replaceChildren(); return; }
-  el.innerHTML = exHtml({ id: "ex-peta", ikon: "wilayah", topik: t("brt.ex.peta.ey"), tingkat: "h2", judulHtml: hlHtml("brt.ex.peta.j", A.prov[0].nama, { n: angka(A.berlokasi) }),
+  el.innerHTML = exHtml({ id: "ex-peta", ikon: "wilayah", topik: t("brt.ex.peta.ey"), tingkat: "h2", judulHtml: esc(t("brt.ex.peta.ey")),
     subHtml: `${esc(t("brt.ex.peta.sub", { p: angka(Math.round(A.berlokasi / B.length * 100)) }))} ${est}`, isiHtml: "",
     aksiHtml: aksiHtml({ csv: false }) + sumberHtml(`${esc(t("brt.sumber.peta"))} ${esc(tanggal(DIBANGUN))}.`) }) + petaHtml();
   pasangPeta(B, { onCari: (nama) => cariKe(nama), baris: barisMini });
 }
-function cariKe(q) { ubah(() => { S.tab = "berita"; S.q = q; gambarTab(); gambarSaring(); }); document.getElementById("ex-semua").scrollIntoView({ block: "start" }); }
+let tabUtama;
+/** Penyaringan dari grafik atau kartu menampilkan daftarnya di tab Semua berita. */
+const keSemua = () => { tabUtama?.buka("semua"); document.getElementById("brtTab").scrollIntoView({ block: "start" }); };
+function cariKe(q) { ubah(() => { S.tab = "berita"; S.q = q; gambarTab(); gambarSaring(); }); keSemua(); }
 
 function gambarRingkas() {
   const ak = B[0].terbit, est = `<span class="jm-pil jm-pil-est">${esc(t("an.est"))}</span>`;
@@ -94,13 +98,13 @@ function gambarRingkas() {
   const prg = PRG.map((p) => [p, B.filter((r) => PROGRAM[p.id]?.[0].test(r.judul)).length]).filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]);
   const reg = regulasiDisebut();
   const logo = (id, nama) => { const s = LOGO_ORG[id]; return `<span class="brt-lg">${s ? `<img src="/img/logo/${s}.png" width="22" height="22" alt="" loading="lazy">` : ikon("berita", 14)}</span>`; };
-  let h = ex({ id: "ex-teknologi", ikon: "topik", topik: t("brt.ex.tek.ey"), judulHtml: hlHtml("brt.ex.tek.j", tek(tekTop[0][0])), subHtml: `${esc(t("brt.ex.tek.sub"))} ${est}`,
+  let h = ex({ id: "ex-teknologi", ikon: "topik", topik: t("brt.ex.tek.ey"), judulHtml: esc(t("brt.ex.tek.ey")), subHtml: `${esc(t("brt.ex.tek.sub"))} ${est}`,
     isiHtml: batangMendatar(tekTop.map(([k, v]) => [tek(k), v, k, { ikon: ikTek(k), kelas: klsTek(k), tren: tren((r) => (r.kepakaran || []).includes(k)) }]), "topik") });
-  if (orgTop.length && ORG.size) h += ex({ id: "ex-pelaku", ikon: "orang", topik: t("brt.ex.org.ey"), judulHtml: hlHtml("brt.ex.org.j", ORG.get(orgTop[0][0]) || ""), subHtml: esc(t("brt.ex.org.sub")), sumberKunci: "brt.sumber.tag",
+  if (orgTop.length && ORG.size) h += ex({ id: "ex-pelaku", ikon: "orang", topik: t("brt.ex.org.ey"), judulHtml: esc(t("brt.ex.org.ey")), subHtml: esc(t("brt.ex.org.sub")), sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(orgTop.filter(([id]) => ORG.has(id)).map(([id, v]) => [ORG.get(id), v, id, { ikon: logo(id, ORG.get(id)) }]), "org") });
-  if (prg.length) h += ex({ id: "ex-program", ikon: "proyek", topik: t("brt.ex.prg.ey"), judulHtml: hlHtml("brt.ex.prg.j", prg[0][0].nama), subHtml: `${esc(t("brt.ex.prg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
+  if (prg.length) h += ex({ id: "ex-program", ikon: "proyek", topik: t("brt.ex.prg.ey"), judulHtml: esc(t("brt.ex.prg.ey")), subHtml: `${esc(t("brt.ex.prg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(prg.map(([p, v]) => [p.nama, v, PROGRAM[p.id][1], { ikon: ikon("proyek", 18) }]), "cari") });
-  if (reg.length) h += ex({ id: "ex-regulasi", ikon: "regulasi", topik: t("brt.ex.reg.ey"), judulHtml: hlHtml("brt.ex.reg.j", namaRegulasi(reg[0].g)), subHtml: `${esc(t("brt.ex.reg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
+  if (reg.length) h += ex({ id: "ex-regulasi", ikon: "regulasi", topik: t("brt.ex.reg.ey"), judulHtml: esc(t("brt.ex.reg.ey")), subHtml: `${esc(t("brt.ex.reg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(reg.slice(0, 8).map((x) => [namaRegulasi(x.g), x.n, namaRegulasi(x.g), { ikon: ikon("regulasi", 18), aksi: unduhRegHtml(x.g) }]), "cari") });
   document.getElementById("r-lain").innerHTML = h;
 }
@@ -248,7 +252,7 @@ async function mulai() {
     if (e.target.closest("[data-aksi=ulang]")) return mulai();
     const ds = e.target.closest("[data-ds]");
     if (ds) { const r = B.find((x) => x.id === ds.dataset.ds); return bukaDiskusi({ jenis: "berita", id: r.id, judul: r.judul, url: "/diskusi?jenis=berita&id=" + encodeURIComponent(r.id) }, () => isiHitung(ds.parentElement, "berita")); }
-    const pg = e.target.closest("[data-hal]"); if (pg) { S.n = Number(pg.dataset.hal); sorotHalaman(pg, S.n); nanti(gambarIsi); return document.getElementById("ex-semua").scrollIntoView({ block: "start" }); }
+    const pg = e.target.closest("[data-hal]"); if (pg) { S.n = Number(pg.dataset.hal); sorotHalaman(pg, S.n); nanti(gambarIsi); return keSemua(); }
     const c = e.target.closest("[data-topik]"); if (c) { ubah(() => { S.tek = c.dataset.topik; document.getElementById("f-tek").value = S.tek; }); }
   });
   document.getElementById("tab").addEventListener("click", (e) => {
@@ -261,7 +265,7 @@ async function mulai() {
     const c = e.target.closest("[data-cari]"); if (c && !c.closest("#brPn")) return cariKe(c.dataset.cari);
     const k = e.target.closest("[data-topik],[data-media],[data-lihat],[data-org]"); if (!k) return;
     ubah(() => { S.tab = "berita"; if (k.dataset.lihat) S.tek = k.dataset.lihat; else if (k.dataset.topik) S.tek = k.dataset.topik; else if (k.dataset.org) S.org = k.dataset.org; else S.media = k.dataset.media; gambarTab(); gambarSaring(); });
-    document.getElementById("ex-semua").scrollIntoView({ block: "start" });
+    keSemua();
   });
   addEventListener("error", (e) => { const i = e.target; if (i.tagName !== "IMG" || !i.closest(".brt-sampul,.brt-lg,.brt-lb")) return; if (i.dataset.fav) { i.src = i.dataset.fav; i.className = "brt-fv"; delete i.dataset.fav; } else i.remove(); }, true);
   const cariTunda = debounce(() => ubah(() => {}), 120);
@@ -269,5 +273,11 @@ async function mulai() {
   sr.addEventListener("input", (e) => { if (e.target.id === "f-q") { S.q = e.target.value; cariTunda(); } });
   sr.addEventListener("change", (e) => { const k = e.target.id.slice(2); if (e.target.id.startsWith("f-") && k in S && k !== "q") ubah(() => { S[k] = e.target.value; }); });
   sr.addEventListener("click", (e) => { if (e.target.closest("#f-hapus")) ubah(() => { Object.assign(S, { q: "", tek: "", media: "", periode: "", bahasa: "", org: "" }); gambarSaring(); }); });
+  tabUtama = tabHalaman("brtTab", { label: "brt.eyebrow", judul: "brt.title", tab: [
+    { k: "terbaru", ikon: "berita", teks: "brt.t.terbaru", panel: "pnBrTerbaru", muat: async () => {} },
+    { k: "analisis", hash: "analisis-berita", ikon: "analisis", teks: "brt.t.analisis", panel: "pnBrAnalisis", muat: async () => {} },
+    { k: "semua", hash: "semua-berita", ikon: "daftar", teks: "brt.t.semua", panel: "pnBrSemua", muat: async () => {} },
+  ] });
   await mulai();
+  if (["q", "tek", "media", "org"].some((k) => S[k])) tabUtama.buka("semua");
 })();

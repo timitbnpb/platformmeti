@@ -161,9 +161,9 @@ export function bangun() {
     { id: 'konsesi', ok: true, sumber: 'KLHK via Global Forest Watch (HTI gfw_wood_fiber v202106, HPH/IUPHHK gfw_logging v202106, sawit gfw_oil_palm v20191031)', lisensi: 'data portal KLHK/GFW, CC BY 4.0 di GFW', tahun: 2021 },
     { id: 'mangrove', ok: true, sumber: 'Global Mangrove Watch 2016', lisensi: 'CC BY 4.0', tahun: 2016 },
     { id: 'hutan', ok: true, sumber: 'KLHK Kawasan Hutan 2017 via Global Forest Watch', lisensi: 'data portal KLHK', tahun: 2017 },
-    { id: 'adat', ok: false, alasan: 'LandMark (CC BY-SA 4.0) tidak memuat poligon Indonesia; BRWA (brwa.id) tidak dipanen karena robots.txt menolak crawler AI dan unduhan poligon butuh akun.', fitur: adatN },
-    { id: 'ps', ok: false, alasan: 'Peta Perhutanan Sosial KLHK (pskl/geoportal.menlhk.go.id) tidak terjangkau dari lingkungan panen (koneksi gagal, 8 Nov 2026); poligon tidak dikarang.' },
-    { id: 'tambang', ok: false, alasan: 'gfw_mining_concessions tidak punya ubin vektor publik (404).' },
+    { id: 'adat', ok: false, alasan: 'LandMark (CC BY-SA 4.0) tidak memuat poligon Indonesia; peta wilayah adat BRWA (brwa.id) belum dipakai karena berkasnya hanya tersedia untuk pemilik akun.', fitur: adatN },
+    { id: 'ps', ok: false, alasan: 'Peta Perhutanan Sosial KLHK (pskl/geoportal.menlhk.go.id) tidak dapat diakses pada 8 Nov 2026, sehingga poligonnya belum tersedia.' },
+    { id: 'tambang', ok: false, alasan: 'Data konsesi tambang GFW belum tersedia sebagai peta vektor publik.' },
     { id: 'gambut', ok: true, sumber: 'dipakai ulang oleh /risiko (public/data/geo/risiko_gambut.geojson), tidak digandakan di sini' },
   ];
   const nasional = { ha: {}, tumpang: {} }; for (const P of Object.values(provOut)) { for (const [k, v] of Object.entries(P.ha)) nasional.ha[k] = (nasional.ha[k] || 0) + v; for (const [k, v] of Object.entries(P.tumpang)) nasional.tumpang[k] = (nasional.tumpang[k] || 0) + v; }

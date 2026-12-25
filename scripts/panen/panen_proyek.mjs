@@ -18,12 +18,13 @@
 // Setiap nilai atribut = {nilai, ..., sumber_id}; nilai bertentangan antar sumber tetap berjajar dan dicatat di konflik.jsonl.
 // Koordinat: sumber (GEM, JETP, resmi) lebih dulu, lalu titik pusat wilayah geoBoundaries; presisi_lokasi jujur; tidak ada koordinat karangan.
 // Overpass (/api/) dan Nominatim (/search) dilarang robots.txt-nya: TIDAK dipakai.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'data-panen/proyek');
@@ -524,7 +525,7 @@ const TEK_RUPTL = { PLTS: 'surya', 'PLTS+BESS': 'surya', 'PLTS+BESS ': 'surya', 
 const STATUS_RUPTL = { konstruksi: 'konstruksi', rencana: 'rencana', ppa: 'rencana', committed: 'rencana', pengadaan: 'rencana', pendanaan: 'rencana', eksplorasi: 'rencana' };
 const RE_STATUS = /(Konstruksi|Rencana|PPA|Committed|Pengadaan|Pendanaan|Eksplorasi|Dilanjutkan|Operasi|Studi|Perencanaan)\s+(SH-PLN|PLN|IPP|[A-Za-z][A-Za-z/&+-]{1,15})\s*$/;
 const RE_TAHAP = /((?:\d+x)?\d[\d.,]*)\*?\s+(20\d\d|-)\s+(20\d\d|-)(?=\s|$)/g;
-const RE_JENIS = /(?:^|\s)(PLTS\s?\+\s?BESS|PLT Bio|PLT[A-Za-z]{1,3}|BESS|PS)(?=\s|$)/;
+const RE_JENIS = /(?:^|\s)(PLTS\s?\+\s?BESS|PLT Bio|PLT[A-Za-z]{1,3}(?:\/[A-Za-z]{0,3})*|BESS|PS)(?=\s|$)/;
 const numId = (s) => { const [a, b] = String(s).includes('x') ? String(s).split('x') : [1, s]; return +(Number(a) * Number(String(b).replace(/\./g, '').replace(',', '.'))).toFixed(3); }; // 3.567,7 -> 3567.7 ; 9,8 -> 9.8 ; 2,08 -> 2.08
 const RE_STATUS_LONGGAR = /(Konstru\s*ksi|Konstru|Rencana|PPA|Committed|Pengadaan|Pendanaan|Eksplorasi|Dilanjutkan|Operasi)\b/;
 const RE_PENG = /(?:^|\s)(SH-PLN|PLN|IPP)\s*$/;
@@ -556,12 +557,17 @@ export function ruptlDari(teks) {
       const jm = l.match(RE_JENIS); const utama = !!jm && jm.index + jm[0].length - jm[1].length < lok - 3;
       if (sejakTajuk && !utama && RE_TAJUK_ISI.test(l)) continue; // sisa tajuk bertingkat
       if (utama) sejakTajuk = 0;
-      isi.push({ l, lok, utama, jenis: utama ? jm[1].replace(/\s/g, '').replace('PLTBio', 'PLTBio') : null, hal: hal[k] });
+      isi.push({ l, lok, utama, jenis: utama ? jm[1].replace(/\s/g, '') : null, hal: hal[k] });
     }
+    // "PLTM" dengan "G" terpotong di baris bawahnya = PLTMG (gas), bukan minihidro
+    isi.forEach((x, i) => { if (x.jenis === 'PLTM' && [isi[i + 1], isi[i + 2]].some((y) => y && /^\s{0,24}G\s*$/.test(y.l))) x.jenis = 'PLTMG'; });
+    // sel kapasitas dua nilai yang dipusatkan: baris utama tanpa angka diapit baris berangka miliknya (mis. Sorik Marapi 33/65, Asahan III 87/87)
+    const punya = new Map(); const adaTahap = (x) => !!x && !x.utama && new RegExp(RE_TAHAP.source).test(x.l);
+    isi.forEach((x, i) => { if (x.utama && !new RegExp(RE_TAHAP.source).test(x.l) && adaTahap(isi[i - 1]) && adaTahap(isi[i + 1])) { punya.set(i - 1, i); punya.set(i + 1, i); } });
     // 2. tiap baris bukan-utama dibagi ke baris utama terdekat: separuh atas ke sebelumnya, sisanya ke sesudahnya
     const utamaIdx = isi.map((x, i) => (x.utama ? i : -1)).filter((i) => i >= 0);
     const blok = utamaIdx.map((i) => ({ sek, jenis: isi[i].jenis, halaman: isi[i].hal, baris: [isi[i]] }));
-    const taruh = (a, b, ke) => { for (let i = a; i < b; i++) blok[ke].baris.push(isi[i]); };
+    const taruh = (a, b, ke) => { for (let i = a; i < b; i++) blok[punya.has(i) ? utamaIdx.indexOf(punya.get(i)) : ke].baris.push(isi[i]); };
     // baris utama yang sudah memuat nama sendiri tidak mengambil pecahan tetangga; pecahan tanpa pemilik jelas dibagi dua
     const sendiri = utamaIdx.map((i) => { const x = isi[i]; const tm = x.l.match(new RegExp(RE_TAHAP.source)); const sm = x.l.match(RE_STATUS_LONGGAR); const potong = Math.min(x.l.length, tm ? tm.index : 1e9, sm && sm.index > x.lok ? sm.index : 1e9); return x.l.slice(Math.max(0, x.lok - 3), potong).trim().length > 0; });
     if (utamaIdx.length) {
@@ -593,7 +599,7 @@ export function ruptlDari(teks) {
       const st = ekor.length ? ekor.join('').replace(/\s/g, '').replace(/^Konstru(ksi)?$/, 'Konstruksi') : null;
       const nama = nm.join(' ').replace(/\s+/g, ' ').replace(/([a-z])\d\)/g, '$1').replace(/\s\d\)/g, '').replace(/\*/g, '').trim();
       const bersihNama = nama.replace(/\b(Jawa-Bali|Jawa Barat|Jawa Tengah|Jawa Timur|Sumatera\(Kuo|Tersebar|Upper)\b\s*/g, (m) => (m.startsWith('Upper') ? m : '')).replace(/\s+/g, ' ').trim();
-      if (/kuota|dedieselisasi|isolated|lisdes/i.test(nama) || !bersihNama) { lewat.kuota++; continue; }
+      if (/kuota|dedieselisasi|isolated|lisdes|\bta\)|uota\)/i.test(nama) || !bersihNama) { lewat.kuota++; continue; }
       if (!tahap.length) { lewat.tanpa_tahap++; if (process.env.DEBUG_RUPTL) console.error('TANPA', sek, b.jenis, JSON.stringify(nama), b.baris.length); continue; }
       const kunci = [sek, tek, bersihNama.toLowerCase()].join('|');
       const h = hasil.get(kunci) || { sek, provinsi: PROV_RUPTL[sek] ?? null, jenis: b.jenis, tek, nama: bersihNama, tahap: [], st, peng, halaman: b.halaman, baris: 0 };

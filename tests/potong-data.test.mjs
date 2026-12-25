@@ -17,7 +17,7 @@ test('penjaga: sumber ada dan potongan tidak kosong', () => {
 test('berkas terbit sama dengan keluaran potong_data.mjs, tanpa potongan basi', () => {
   for (const [k, v] of Object.entries(o)) assert.ok(fs.existsSync(path.join(DATA, k)) && fs.readFileSync(path.join(DATA, k), 'utf-8') === v, `${k} basi: jalankan node scripts/pipa/potong_data.mjs`);
   const ada = DIR.flatMap((d) => fs.readdirSync(path.join(DATA, d)).map((n) => d + '/' + n));
-  assert.deepEqual(ada.sort(), Object.keys(o).sort());
+  assert.deepEqual(ada.sort(), Object.keys(o).filter((k) => k.includes('/')).sort());
 });
 
 test('deterministik: dua kali bangun sama persis', () => assert.deepEqual(bangun(), o));

@@ -298,7 +298,7 @@ dialog.jm-dlg-lebar{width:min(920px,calc(100vw - 24px));max-height:calc(100dvh -
 .kal-libur-daftar li{display:grid;grid-template-columns:18px minmax(120px,190px) minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:var(--r-sm);font:500 var(--t-body)/var(--lh-rapat) var(--font)}
 .kal-libur-daftar li.kal-libur{background:var(--bad-bg)}.kal-libur-daftar li.kal-cuti{background:var(--warn-bg)}
 .kal-libur-daftar em{font-style:normal;font:600 var(--t-kecil)/1 var(--font);color:var(--ink2)}
-@media (max-width:759px){.kal-libur-daftar li{grid-template-columns:18px minmax(0,1fr);}.kal-libur-daftar li em{grid-column:2}}
+@media (max-width:759px){.kal-libur-daftar li{grid-template-columns:18px minmax(0,1fr);}.kal-libur-daftar li>span,.kal-libur-daftar li em{grid-column:2}}
 
 /* poster kosong: ikon jenis + logo penyelenggara di bawah foto (foto dicopot bila gagal dimuat) */
 .kal-th{position:relative;overflow:hidden;display:grid;place-items:center;align-content:center;gap:8px;color:var(--accent)}

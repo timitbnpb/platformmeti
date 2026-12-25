@@ -15,7 +15,7 @@
   },
   {
    "id": "ruptl",
-   "judul": "RUPTL PT PLN (Persero) 2025-2034, baris PLTN Tersebar (public/data/proyek.json, pj_0220)",
+   "judul": "RUPTL PT PLN (Persero) 2025-2034, baris PLTN Tersebar (pj_0220)",
    "penerbit": "PT PLN (Persero); disahkan Kementerian ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
    "tahun": 2025,
@@ -69,7 +69,7 @@
   },
   {
    "id": "brin_sdm",
-   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, dari ringkasan hasil pencarian)",
+   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, belum diverifikasi)",
    "penerbit": "Katadata",
    "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/66a736d696b88/peneliti-sebut-sdm-indonesia-sudah-mumpuni-bangun-pembangkit-nuklir",
    "tahun": 2024,
@@ -78,7 +78,7 @@
   },
   {
    "id": "rsg",
-   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; dari ringkasan hasil pencarian)",
+   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; belum diverifikasi)",
    "penerbit": "Wikipedia (merujuk laporan BATAN)",
    "url": "https://en.wikipedia.org/wiki/Reaktor_Serba_Guna_G.A._Siwabessy",
    "tahun": 2025,
@@ -87,7 +87,7 @@
   },
   {
    "id": "brin_bbn",
-   "judul": "BRIN Revitalisasi Fasilitas Bahan Bakar Nuklir untuk Menjamin Operasi Reaktor RSG-GAS (Mar 2026; hanya judul dibaca)",
+   "judul": "BRIN Revitalisasi Fasilitas Bahan Bakar Nuklir untuk Menjamin Operasi Reaktor RSG-GAS (Mar 2026; belum diverifikasi)",
    "penerbit": "RRI",
    "url": "https://rri.co.id/makassar/berita-lain/2297760/brin-revitalisasi-fasilitas-bahan-bakar-nuklir-untuk-menjamin-operasi-reaktor-rs",
    "tahun": 2026,
@@ -96,9 +96,9 @@
   },
   {
    "id": "direktori",
-   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)",
+   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tahun": 2026,
    "tingkat_bukti": "via-pihak-ketiga",
    "tanggal_periksa": "2026-11-08"
@@ -132,7 +132,7 @@
   },
   {
    "id": "nuscale2",
-   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar dari ringkasan hasil pencarian)",
+   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar, belum diverifikasi)",
    "penerbit": "E&E News",
    "url": "https://www.eenews.net/articles/nuscale-cancels-first-of-a-kind-nuclear-project-as-costs-surge/",
    "tahun": 2023,
@@ -393,11 +393,20 @@
   },
   {
    "id": "bapeten-fnpp",
-   "judul": "Bapeten discusses regulatory framework for floating nuclear power plants through workshop (29-30 April 2026; ringkasan hasil pencarian)",
+   "judul": "Bapeten discusses regulatory framework for floating nuclear power plants through workshop (29-30 April 2026; belum diverifikasi)",
    "penerbit": "Bapeten",
    "url": "https://bapeten.go.id/berita/bapeten-discusses-regulatory-framework-for-floating-nuclear-power-plants-through-workshop-105238",
    "tahun": 2026,
    "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
+   "id": "investortrust-mentok",
+   "judul": "Bapeten Setujui Evaluasi Tapak PLTN di Bangka, PLN NP Usung Reaktor SMR 250 MWe (27 November 2026)",
+   "penerbit": "Investortrust",
+   "url": "https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
    "tanggal_periksa": "2026-11-08"
   },
   {
@@ -411,7 +420,7 @@
   },
   {
    "id": "detik-bapeten-proses",
-   "judul": "Perizinan PLTN Thorcon masih proses di Bapeten, belum sampai ESDM (Agustus 2025; hanya judul dan ringkasan pencarian)",
+   "judul": "Perizinan PLTN Thorcon masih proses di Bapeten, belum sampai ESDM (Agustus 2025; belum diverifikasi)",
    "penerbit": "detikFinance",
    "url": "https://finance.detik.com/energi/d-8068301/perizinan-pltn-thorcon-masih-proses-di-bapeten-belum-sampai-esdm",
    "tahun": 2025,
@@ -420,7 +429,7 @@
   },
   {
    "id": "kedglobal-khnp",
-   "judul": "KHNP menandatangani MOU dengan PLN Nusantara Power untuk i-SMR di Indonesia (Desember 2023; ringkasan hasil pencarian)",
+   "judul": "KHNP menandatangani MOU dengan PLN Nusantara Power untuk i-SMR di Indonesia (Desember 2023; belum diverifikasi)",
    "penerbit": "KED Global",
    "url": "https://amp.kedglobal.com/newsView/ked202312040014",
    "tahun": 2023,
@@ -465,7 +474,7 @@
   },
   {
    "id": "atom-bangka",
-   "judul": "Uncovering the distribution zones of uranium and thorium in Bangka Island (ringkasan hasil pencarian)",
+   "judul": "Uncovering the distribution zones of uranium and thorium in Bangka Island (belum diverifikasi)",
    "penerbit": "Atom Indonesia (BRIN)",
    "url": "https://atomindonesia.brin.go.id/index.php/aij/article/view/1288",
    "tahun": 2023,
@@ -474,7 +483,7 @@
   },
   {
    "id": "jp-uranium-reg",
-   "judul": "Government prepares regulations on uranium, thorium processing (23 Juni 2025; hanya judul dan ringkasan pencarian)",
+   "judul": "Government prepares regulations on uranium, thorium processing (23 Juni 2025; belum diverifikasi)",
    "penerbit": "The Jakarta Post",
    "url": "https://www.thejakartapost.com/business/2025/06/23/government-prepares-regulations-on-uranium-thorium-processing",
    "tahun": 2025,
@@ -483,7 +492,7 @@
   },
   {
    "id": "republika-bbn",
-   "judul": "BRIN: Indonesia bisa buat bahan bakar nuklir secara mandiri (23 Maret 2022; hanya judul)",
+   "judul": "BRIN: Indonesia bisa buat bahan bakar nuklir secara mandiri (23 Maret 2022; belum diverifikasi)",
    "penerbit": "Republika",
    "url": "https://ekonomi.republika.co.id/berita/r9701b383/brin-indonesia-bisa-buat-bahan-bakar-nuklir-secara-mandiri",
    "tahun": 2022,
@@ -501,7 +510,7 @@
   },
   {
    "id": "idx-den73",
-   "judul": "DEN sebut 73,37 persen masyarakat setuju pembangunan PLTN (Januari 2024; ringkasan hasil pencarian)",
+   "judul": "DEN sebut 73,37 persen masyarakat setuju pembangunan PLTN (Januari 2024; belum diverifikasi)",
    "penerbit": "IDX Channel",
    "url": "https://www.idxchannel.com/economics/den-sebut-7337-persen-masyarakat-setuju-pembangunan-pltn/all",
    "tahun": 2024,
@@ -537,7 +546,7 @@
   },
   {
    "id": "adb-energi",
-   "judul": "ADB updates energy policy to strengthen focus on energy access and security (24 November 2025; ringkasan hasil pencarian)",
+   "judul": "ADB updates energy policy to strengthen focus on energy access and security (24 November 2025; belum diverifikasi)",
    "penerbit": "Asian Development Bank",
    "url": "https://www.adb.org/news/adb-updates-energy-policy-strengthen-focus-energy-access-and-security",
    "tahun": 2025,
@@ -555,7 +564,7 @@
   },
   {
    "id": "nucnet-vn",
-   "judul": "Russia and Vietnam sign agreement to build Ninh Thuan 1 nuclear plant (23 Maret 2026; ringkasan hasil pencarian)",
+   "judul": "Russia and Vietnam sign agreement to build Ninh Thuan 1 nuclear plant (23 Maret 2026; belum diverifikasi)",
    "penerbit": "NucNet",
    "url": "https://www.nucnet.org/news/russia-and-vietnam-sign-agreement-to-build-ninh-thuan-1-nuclear-plant-3-1-2026",
    "tahun": 2026,
@@ -564,7 +573,7 @@
   },
   {
    "id": "lawphil-12305",
-   "judul": "Republic Act No. 12305 (18 September 2025), pembentukan PhilATOM (ringkasan hasil pencarian)",
+   "judul": "Republic Act No. 12305 (18 September 2025), pembentukan PhilATOM (belum diverifikasi)",
    "penerbit": "Project Lawphil",
    "url": "https://lawphil.net/statutes/repacts/ra2025/ra_12305_2025.html",
    "tahun": 2025,
@@ -591,7 +600,7 @@
   },
   {
    "id": "kompas-limbah",
-   "judul": "Indonesia siap bangun PLTN, bagaimana mitigasi pembuangan limbahnya (30 Juni 2025; ringkasan hasil pencarian)",
+   "judul": "Indonesia siap bangun PLTN, bagaimana mitigasi pembuangan limbahnya (30 Juni 2025; belum diverifikasi)",
    "penerbit": "Kompas",
    "url": "https://lestari.kompas.com/read/2025/06/30/141600386/indonesia-siap-bangun-pltn-bagaimana-mitigasi-pembuangan-limbahnya-",
    "tahun": 2025,
@@ -654,8 +663,8 @@
     "satuan": "MW",
     "tahun": 2033,
     "ket": {
-     "id": "RUPTL 2025-2034, skenario RE Base: 250 MW di Sumatera (2032) dan 250 MW di Kalimantan Barat (2033). Daftar proyek platform baru memuat yang di Sumatera.",
-     "en": "RUPTL 2025-2034, RE Base scenario: 250 MW in Sumatra (2032) and 250 MW in West Kalimantan (2033). The platform project list only holds the Sumatra one so far."
+     "id": "RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2033).",
+     "en": "RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2033)."
     },
     "sumber_id": "ruptlp",
     "tingkat_bukti": "resmi"
@@ -984,8 +993,8 @@
     ],
     "status": "beroperasi",
     "ket": {
-     "id": "Reaktor TRIGA Bandung pertama beroperasi 1965 pada 250 kW; sumber hasil pencarian menyebut peningkatan ke 2 MW pada 2000 (angka belum dibaca dari dokumen penuh).",
-     "en": "The Bandung TRIGA first operated in 1965 at 250 kW; search results cite an upgrade to 2 MW in 2000 (figure not read from the full document)."
+     "id": "Reaktor TRIGA Bandung pertama beroperasi 1965 pada 250 kW; ada sumber yang menyebut peningkatan ke 2 MW pada 2000 (angka belum diverifikasi).",
+     "en": "The Bandung TRIGA first operated in 1965 at 250 kW; one source cites an upgrade to 2 MW in 2000 (figure not yet verified)."
     },
     "sumber_id": "detik-kartini",
     "tingkat_bukti": "media"
@@ -1216,15 +1225,18 @@
     "k": "bangka_barat",
     "nama": "Bangka Barat",
     "prov_kode": "19",
-    "status": "kandidat",
-    "pihak": [],
+    "status": "evaluasi-tapak",
+    "pihak": [
+     "PLN Nusantara Power"
+    ],
     "ket": {
-     "id": "Disebut BRIN sebagai satu dari tiga lokasi yang dinilai paling siap; data Bangka paling banyak menurut Dirjen EBTKE.",
-     "en": "Named by BRIN as one of the three sites judged most ready; Bangka has the most data per the EBTKE director general."
+     "id": "Persetujuan evaluasi tapak Bapeten (bukan izin tapak) untuk PLN Nusantara Power di Teluk Menggris, Mentok; SMR 250 MWe, diajukan 8 Juli 2026 dan diberitakan 27 November 2026.",
+     "en": "Bapeten site evaluation approval (not a site permit) for PLN Nusantara Power at Teluk Menggris, Mentok; 250 MWe SMR, filed 8 July 2026 and reported 27 November 2026."
     },
-    "sumber_id": "katadata-nepio",
+    "sumber_id": "investortrust-mentok",
     "tingkat_bukti": "media",
     "sumber_tambahan": [
+     "katadata-nepio",
      "detik-babel-kalbar"
     ]
    },
@@ -1538,8 +1550,8 @@
     "ukuran_mw": 2400,
     "status": "kontrak",
     "ket": {
-     "id": "Ninh Thuan 1: dua unit, 2,4 GW, perjanjian antarpemerintah dengan Rusia 23 Maret 2026 dan disetujui parlemen 27 Agustus 2026; Rosatom pengembang. Pinjaman Rusia disebut hingga 85 persen biaya, operasi ditargetkan sebelum akhir 2031 (ringkasan hasil pencarian). Ninh Thuan 2: Korea Selatan kandidat utama setelah Jepang mundur.",
-     "en": "Ninh Thuan 1: two units, 2.4 GW, intergovernmental agreement with Russia on 23 March 2026 and parliament approval on 27 August 2026; Rosatom is the developer. The Russian loan is said to cover up to 85 percent of cost, with operation targeted before end 2031 (search summary). Ninh Thuan 2: South Korea is the leading contender after Japan withdrew."
+     "id": "Ninh Thuan 1: dua unit, 2,4 GW, perjanjian antarpemerintah dengan Rusia 23 Maret 2026 dan disetujui parlemen 27 Agustus 2026; Rosatom pengembang. Pinjaman Rusia disebut hingga 85 persen biaya, operasi ditargetkan sebelum akhir 2031 (belum diverifikasi). Ninh Thuan 2: Korea Selatan kandidat utama setelah Jepang mundur.",
+     "en": "Ninh Thuan 1: two units, 2.4 GW, intergovernmental agreement with Russia on 23 March 2026 and parliament approval on 27 August 2026; Rosatom is the developer. The Russian loan is said to cover up to 85 percent of cost, with operation targeted before end 2031 (not yet verified). Ninh Thuan 2: South Korea is the leading contender after Japan withdrew."
     },
     "sumber_id": "enerdata-vn",
     "tingkat_bukti": "media",
@@ -1739,7 +1751,7 @@
   "Survei opini nasional independen sesudah 2024 tidak ditemukan; survei Bangka Belitung 2025 melibatkan pengembang proyek.",
   "Status nuklir Malaysia, Singapura, Myanmar, Kamboja, dan Laos tidak ditemukan dalam sumber yang dapat diverifikasi; hanya Vietnam, Filipina, dan Thailand yang ditampilkan.",
   "Volume dan kapasitas penyimpanan limbah radioaktif nasional serta status strategi nasional pengelolaan limbah dan bahan bakar bekas tidak ditemukan sebagai angka; hanya pernyataan perlunya menambah kapasitas.",
-  "Fasilitas pengayaan atau fabrikasi bahan bakar komersial tidak ditemukan; rantai pasok nuklir belum ada di global/pemasok_lain.json.",
-  "Beberapa butir hanya terbaca dari ringkasan hasil pencarian atau judul (bertingkat bukti cuplikan atau judulnya berketerangan); teks penuh belum dibaca. Halaman Bapeten dan Enerdata tertentu tidak dapat dibuka (403), sehingga tidak dipaksa."
+  "Fasilitas pengayaan atau fabrikasi bahan bakar komersial tidak ditemukan; rantai pasok nuklir belum terpetakan.",
+  "Sebagian butir belum diverifikasi dari dokumen penuhnya."
  ]
 }

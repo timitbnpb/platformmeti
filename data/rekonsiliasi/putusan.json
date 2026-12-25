@@ -1,6 +1,33 @@
 {
  "catatan": "Putusan kurator atas angka rujukan: { id_besaran: { sumber_id, alasan } }. Alasan wajib; tanpa alasan putusan diabaikan. Kosong = rujukan menurut tingkat bukti lalu tanggal data.",
  "putusan": {
-  "pembangkitan-bayu-2024": { "sumber_id": "esdm", "alasan": "Angka IRENA 7,7 GWh pada 152 MW berarti faktor kapasitas 0,6 persen dan tidak berubah sejak 2018. Statistik ESDM 2024 (465 GWh, faktor kapasitas sekitar 35 persen) sejalan dengan Ember (467 GWh)." }
+  "kapasitas-surya-2025": {
+   "sumber_id": "lakin-ebtke",
+   "alasan": "Keputusan E-36: angka utama nasional mengikuti Laporan Kinerja Ditjen EBTKE 2025; sumber lain tampil sebagai pembanding."
+  },
+  "kapasitas-hidro-2025": {
+   "sumber_id": "lakin-ebtke",
+   "alasan": "Keputusan E-36: angka utama nasional mengikuti Laporan Kinerja Ditjen EBTKE 2025; sumber lain tampil sebagai pembanding."
+  },
+  "kapasitas-panas-bumi-2025": {
+   "sumber_id": "lakin-ebtke",
+   "alasan": "Keputusan E-36: angka utama nasional mengikuti Laporan Kinerja Ditjen EBTKE 2025; sumber lain tampil sebagai pembanding."
+  },
+  "kapasitas-ebt-2025": {
+   "sumber_id": "lakin-ebtke",
+   "alasan": "Keputusan E-36: angka utama nasional mengikuti Laporan Kinerja Ditjen EBTKE 2025; sumber lain tampil sebagai pembanding."
+  },
+  "bauran-primer-2025": {
+   "sumber_id": "lakin-ebtke",
+   "alasan": "Keputusan E-36: angka utama nasional mengikuti Laporan Kinerja Ditjen EBTKE 2025; sumber lain tampil sebagai pembanding."
+  },
+  "pembangkitan-bayu-2024": {
+   "sumber_id": "ember",
+   "alasan": "Baris IRENA mencatat 7,7 GWh dan datar bertahun-tahun padahal kapasitas bayu di atas 140 MW, jadi dianggap janggal; dipakai Ember 467 GWh."
+  },
+  "kapasitas-bayu-2025": {
+   "sumber_id": "lakin-ebtke",
+   "alasan": "Keputusan E-36: angka utama nasional mengikuti Laporan Kinerja Ditjen EBTKE 2025; sumber lain tampil sebagai pembanding."
+  }
  }
 }

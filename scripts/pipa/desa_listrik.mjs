@@ -29,9 +29,9 @@ export function bangun(pdf) {
     ...SUMBER, jenis: 'desa_listrik',
     nasional: { tahun: 2024, jumlah_desa: tot[2], desa_pln: tot[0], desa_non_pln: tot[1], desa_berlistrik: tot[0] + tot[1], belum_berlistrik: tot[2] - tot[0] - tot[1], persen_berlistrik: tot[3], tren },
     meta: {
-      catatan: 'jumlah_desa = kolom TOTAL DESA sumber; desa_berlistrik = PLN + non-PLN; belum_berlistrik = jumlah_desa - desa_berlistrik (turunan sederhana, bukan angka terbit; cocok dengan persen sumber). Tabel 9 memuat tahun 2024 saja.',
+      catatan: 'Jumlah desa = kolom TOTAL DESA sumber; desa berlistrik = PLN + non-PLN; belum berlistrik = jumlah desa dikurangi desa berlistrik (turunan sederhana, bukan angka terbit; cocok dengan persen sumber). Tabel 9 memuat tahun 2024 saja.',
       celah: [
-        'BPS Podes (desa belum berlistrik / non-PLN per kabupaten): bps.go.id adalah SPA tanpa JSON terbuka, API perlu kunci; tidak dipanen.',
+        'BPS Podes (desa belum berlistrik / non-PLN per kabupaten): belum tersedia di sini. Penerbit resminya Badan Pusat Statistik (bps.go.id).',
         'Tingkat kabupaten dan lokasi desa 3T: tidak ada daftar terbuka yang ditemukan.',
         'Provinsi dengan desa non-PLN tinggi (Papua Pegunungan 2.084, Papua Tengah 903, Papua Barat Daya 434) = kandidat prioritas elektrifikasi, tetapi ini non-PLN (PLTS/diesel komunal), bukan desa gelap.',
       ],

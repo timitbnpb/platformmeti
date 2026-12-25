@@ -6,7 +6,7 @@ import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { muatPembaruan } from "/inti/pembaruan.js";
 import { khUbinHtml, khFaktaHtml } from "/inti/kh.js";
 import { hantuHtml } from "/inti/umum.js";
-import { terkaitHtml } from "/inti/komponen.js";
+import { terkaitHtml, judulIkon } from "/inti/komponen.js";
 import { tautOrg } from "/inti/tautan.js";
 import { t, angka, esc, ikon, muat, urlAman, label, hlHtml, pilTek, pilStatus, idJalur, provHtml, lambang, inisial, barisProyek, kapTeks, kepalaHtml, metaItem, statHtml, seksi, tabel, td, tabelBerita, tabelRegulasi, tabelSumber, kartuProgram, petaTitik, galatHtml, ringkasTgl, tglSel, TAHUN } from "/profil.js";
 
@@ -46,10 +46,11 @@ function linimasa(r) {
 
 async function mulai() {
   akar.innerHTML = hantuHtml(6);
-  const id = idJalur();
+  let id = idJalur();
   let proyek, org, prog, reg, ber, foto, terpadu;
   try { [proyek, org, prog, reg, ber, foto, terpadu] = await Promise.all(["proyek", "organisasi", "program", "regulasi", "berita"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("proyek_terpadu").catch(() => null))); } catch { akar.innerHTML = galatHtml("pf.galat"); return; }
   // status dan kapasitas mengikuti dataset terpadu, sama dengan /proyek dan /peta; id yang sudah dilebur tetap memakai baris aslinya
+  id = proyek.baris.find((x) => x.id === id)?.gabung_ke || id;   // id proyek yang digabung tetap terbuka
   const p = barisRinci(terpadu, proyek).find((x) => x.id === id && x.profil) || proyek.baris.find((x) => x.id === id);
   if (!p) { akar.innerHTML = galatHtml("pf.p.tak"); return; }
   const r = barisProyek(p);
@@ -64,15 +65,14 @@ async function mulai() {
   const sumber = esc(t("pf.sumber_data", { tanggal: ringkasTgl(dibangun) }));
 
   const pil = `${pilTek(r.tek)}${pilStatus(r.st)}${p.nama_perlu_tinjau ? `<span class="jm-pil jm-pil-warn">${esc(t("pj.tinjau"))}</span>` : ""}`;
-  const meta = (r.kap !== null ? metaItem("analisis", esc(kapTeks(r))) : "") + (r.prov ? metaItem("peta", `${lambang(r.prov, 18)}${esc([kab, r.prov].filter(Boolean).join(", "))}`) : "") + (r.cod !== null ? metaItem("kalender", esc(t("pf.cod_target", { tahun: r.cod }))) : "");
+  const meta = (r.prov ? metaItem("peta", `${lambang(r.prov, 18)}${esc([kab, r.prov].filter(Boolean).join(", "))}`) : "");
   const stat = [
-    r.kap !== null && { ik: "analisis", nilai: kapTeks(r), label: t("pf.s.kap_proyek"), lapor: { entitas: "proyek", id, nama: r.nama, kolom: "kapasitas", nilai: kapTeks(r) } },
-    r.cod !== null && { ik: "kalender", nilai: String(r.cod), label: t("pj.c.cod"), lapor: { entitas: "proyek", id, nama: r.nama, kolom: "cod_target", nilai: String(r.cod) } },
+    r.kap !== null && { ik: "analisis", nilai: kapTeks(r), label: t("pf.s.kap_proyek") },
+    r.cod !== null && { ik: "kalender", nilai: String(r.cod), label: t("pj.c.cod") },
     programs.length && { ik: "regulasi", nilai: angka(programs.length), label: t("pf.s.program") },
     regs.length && { ik: "regulasi", nilai: angka(regs.length), label: t("pf.s.regulasi") },
     beritas.length && { ik: "berita", nilai: angka(beritas.length), label: t("pf.s.berita") },
   ].filter(Boolean);
-  const ringkasan = seksi({ id: "ringkasan", ik: "info", topik: t("pf.ey.ringkasan"), judulHtml: r.kap !== null ? hlHtml("pf.j.p_kap", kapTeks(r), { nama: r.nama }) : esc(t("pf.j.p_profil", { nama: r.nama })), subHtml: esc(t("pf.sub.ringkasan_p")), isiHtml: stat.length ? statHtml(stat) : "", sumber });
   const km = kelasMw(proyek.baris, id);
   const sebaranHtml = km ? seksi({ id: "sejenis", ik: "analisis", topik: t("wpr.kelas.ey"), judulHtml: hlHtml("wpr.kelas.j", angka(km.n), { total: angka(km.total), tek: label("pj.tek.", km.tek), kelas: km.kelas }), subHtml: esc(t("wpr.kelas.sub", { n: angka(km.total), semua: angka(proyek.baris.filter((x) => x.teknologi === km.tek).length) })),
     isiHtml: kolom(km.items, { label: t("wpr.kelas.label", { tek: label("pj.tek.", km.tek) }) }), sumber }) : "";
@@ -84,11 +84,11 @@ async function mulai() {
   const peristiwa = await peristiwaProyek(id);
   const pk = await pemangkuSeksi(id, sumber);
   const dataBaru = await bagianProyek(id).catch(() => "");
-  const sisi = stat.length ? khUbinHtml(stat.slice(0, 3).map((x) => ({ ikon: x.ik, nilai: x.nilai, label: x.label })))
+  const sisi = stat.length ? khUbinHtml(stat.map((x) => ({ ikon: x.ik, nilai: x.nilai, label: x.label })))
     : khFaktaHtml([{ ikon: "proyek", label: t("kh.jenis"), nilai: label("pj.tek.", r.tek) }, { ikon: "peta", label: t("kh.lokasi"), nilai: [kab, r.prov].filter(Boolean).join(", ") }]);
   const wadah = (x) => "<div class=\"tp-wadah\" id=\"tp" + x + "\"></div>";
-  akar.innerHTML = kepalaHtml({ avatar: `<span class="pf-av pf-av-tek">${ikonTek(r.tek)}</span>`, nama: r.nama, pil, meta, balik: ["/proyek", t("pf.ke_proyek")], sisi })
-    + `<div class="pf-bagian">${ringkasan}${lokasi}${wadah("Tapak")}${wadah("Analisis")}` + sebaranHtml
+  akar.innerHTML = kepalaHtml({ avatar: `<span class="pf-av pf-av-tek">${ikonTek(r.tek)}</span>`, nama: r.nama, pil, meta, sisi })
+    + `<div class="pf-bagian">${lokasi}${wadah("Tapak")}${wadah("Analisis")}` + sebaranHtml
     + seksi({ id: "pihak", ik: "orang", topik: t("pf.ey.pihak"), judulHtml: esc(t("pf.j.pihak")), isiHtml: pihakHtml, csv: true, sumber })
     + pk.html + dataBaru
     + seksi({ id: "program", ik: "regulasi", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(programs.length)), isiHtml: kartuProgram(programs.map((g) => ({ g }))), csv: false, sumber })
@@ -100,7 +100,7 @@ async function mulai() {
     + wadah("Serupa") + terkait + wadah("Rapor")
     + seksi({ id: "sumber", ik: "tautan", topik: t("pf.ey.sumber"), judulHtml: esc(t("pf.j.sumber")), isiHtml: tabelSumber(p.sumber, new Map(ber.baris.map((b) => [b.url, b.judul]))), csv: true, sumber })
     + `</div>`;
-  akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", `<p class="pf-koreksi">${tombolKoreksi({ entitas: "proyek", id, nama: r.nama })} ${tombolIkuti({ jenis: "proyek", id, nama: r.nama })}</p>`);
+  akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", `<p class="pf-koreksi jm-ikon-saja">${tombolKoreksi({ entitas: "proyek", id, nama: r.nama })} ${tombolIkuti({ jenis: "proyek", id, nama: r.nama })}</p>`);
   akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", diperbaruiHtml({ jenis: "proyek", id, nama: r.nama, tgl: dibangun }));
   /* pil "diduga macet" (G45-508): menyusul, tidak menahan render profil */
   import("/macet.js").then((m) => m.pilMacetProfil(id)).then((h) => { if (h) akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", h); }).catch(() => {});
@@ -128,7 +128,7 @@ async function mulai() {
   akar.querySelector(".pf-bagian")?.insertAdjacentHTML("beforeend", '<div id="pfKiriman" class="pf-kiriman"></div>');
   akar.querySelector(".pf-bagian")?.insertAdjacentHTML("beforeend", '<div id="pfLaporan" class="pf-kiriman"></div>'); // laporan warga atas proyek ini (F65-214)
   import("/kiriman.js").then((m) => { m.pasangProyek(document.getElementById("pfKiriman"), { id, namaOrg: (x) => orgById.get(x)?.nama || x }); m.pasangLaporan(document.getElementById("pfLaporan"), { id }); }).catch(() => {});
-  pasangIkuti(akar); muatPembaruan("proyek", id, akar.querySelector(".pf-bagian"));
+  judulIkon(akar.querySelector(".pf-koreksi")); pasangIkuti(akar); muatPembaruan("proyek", id, akar.querySelector(".pf-bagian"));
   petaTitik(document.getElementById("pfPeta"), [r], { zoomSatu: persis ? 11 : 6, klik: false });
 }
 mulaiHalaman().then(mulai);

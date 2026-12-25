@@ -1,5 +1,5 @@
 // Pendana multilateral -> proyek.json. Sumber: Bank Dunia (data-panen/proyek/tambahan_worldbank.jsonl, API CC BY 4.0, sudah dipanen
-// panen_lanjutan.mjs --wb) dan daftar proyek publik AIIB (aiib.org/en/projects/list/.content/all-projects-data.js, robots mengizinkan).
+// panen_lanjutan.mjs --wb) dan daftar proyek publik AIIB (aiib.org/en/projects/list/.content/all-projects-data.js, diizinkan situs).
 // ADB: adb.org/projects dijawab 403 untuk bot, jadi berhenti (tidak dilewati).
 //   node scripts/pipa/pendana_proyek.mjs aiib            ambil daftar AIIB -> data/pendanaan/aiib_indonesia.json
 //   node scripts/pipa/pendana_proyek.mjs bangun <tgl>    cocokkan WB + AIIB ke proyek.json -> data/pendanaan/tautan_proyek.json

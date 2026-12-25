@@ -18,14 +18,15 @@ const hariAntara = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5)
 export function bangun(D, tanggal = TANGGAL) {
   const tahun = Number(tanggal.slice(0, 4));
   const T = D.target, kap = T.kapasitas_ebt.at(-1);
-  const real = T.realisasi.pembangkitan_ebt_persen.at(-1);
+  const esdm = T.realisasi.pembangkitan_ebt_persen_esdm?.at(-1), real = esdm ?? T.realisasi.pembangkitan_ebt_persen.at(-1); // E-36: angka resmi ESDM dulu
+  const tingkatReal = esdm ? 'resmi' : 'via-pihak-ketiga';
   const angka = [];
 
   angka.push({ kode: 'kapasitas', ikon: 'petir', nilai: bulat(kap.total_ebt_mw, 0), satuan: 'MW', tahun: kap.tahun, tingkat: 'resmi',
     sumber: sumberDari(T.sumber, kap.sumber_id, { halaman: kap.halaman }) });
 
-  angka.push({ kode: 'bauran', ikon: 'grafik', nilai: bulat(real.nilai, 1), satuan: '%', tahun: real.tahun, tingkat: 'via-pihak-ketiga',
-    sumber: sumberDari(T.sumber, real.sumber_id, { tingkat_bukti: 'via-pihak-ketiga' }) });
+  angka.push({ kode: 'bauran', ikon: 'grafik', nilai: bulat(real.nilai, 1), satuan: '%', tahun: real.tahun, tingkat: tingkatReal,
+    sumber: sumberDari(T.sumber, real.sumber_id, { tingkat_bukti: tingkatReal }) });
 
   // semua entri proyek pendanaan kecuali batal atau ditarik (bukan nilai_per_pemberi yang hanya 10 teratas)
   const entri = D.pendanaan.pendanaan.filter((x) => x.jenis_entri === 'proyek' && !['batal', 'ditarik'].includes(x.status));

@@ -52,7 +52,7 @@ test("deret: tahun kosong null bukan nol; negara tak dikenal diabaikan", () => {
 test("ruedBanding: hanya yang berangka dua-duanya; sama dengan rued_capaian.json", () => {
   const r = ruedBanding(baca("target_realisasi.json").rued), asli = baca("rued_capaian.json").baris;
   assert.equal(r.rows.length, asli.filter((x) => x.target_2025_persen != null && x.realisasi_persen != null).length);
-  assert.deepEqual([r.rows.length, r.total, r.tanpaTarget, r.capai], [24, 29, 5, 8]);
+  assert.deepEqual([r.rows.length, r.total, r.tanpaTarget, r.capai], [26, 29, 3, 9]);
   assert.equal(r.tanpaReal, 0);
   assert.equal(new Set(r.rows.map((x) => x.kode)).size, r.rows.length);
   for (const urut of [[null, 14], [14, null]]) assert.equal(ruedBanding(urut.map((target) => ({ kode: "65", target, realisasi: 1.6 }))).rows[0].target, 14);
@@ -82,16 +82,16 @@ test("imporTren: 4 seri x 10 tahun; mitra tak ada = null", () => {
   assert.deepEqual(imporTren(th, "tak-ada"), []);
 });
 
-test("pustaka: kolom tahun + sebelum 2000 = 457; kepakaran sesuai data", () => {
+test("pustaka: kolom tahun + sebelum 2000 = 445; kepakaran sesuai data", () => {
   const b = baca("pustaka.json").baris, t2 = perTahun(b);
-  assert.equal(t2.sebelum + t2.kolom.reduce((a, x) => a + x.n, 0), 457);
+  assert.equal(t2.sebelum + t2.kolom.reduce((a, x) => a + x.n, 0), 445);
   assert.equal(t2.kolom[0].th, 2000);
   assert.equal(perKepakaran(b)[0].n, b.filter((d) => d.kepakaran.includes(perKepakaran(b)[0].k)).length);
   assert.deepEqual(perTahun([{ tanggal: "" }, {}]), { kolom: [], sebelum: 0, bertanggal: 0, total: 2 });
 });
 
 test("puncakTahun: tahun seri disebut semua; kosong tidak punya puncak", () => {
-  assert.deepEqual(puncakTahun(perTahun(baca("pustaka.json").baris).kolom), { n: 29, th: [2014, 2023] });
+  assert.deepEqual(puncakTahun(perTahun(baca("pustaka.json").baris).kolom), { n: 28, th: [2014, 2019, 2023] });
   assert.deepEqual(puncakTahun([]), { n: 0, th: [] });
   assert.deepEqual(puncakTahun([{ th: 2000, n: 0 }]), { n: 0, th: [] });
 });

@@ -1,5 +1,6 @@
 /* /proyek: pelacak proyek nasional (K17, JM-P02/P03). Data = potret statis /data/*.json, tanpa rute Worker.
    INP: chrome filter/sort berubah seketika; peta, corong, tabel menyusul lewat nanti(); tabel dipaging 50 baris. */
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { buktiHtml, estPil } from "/inti/bukti.js";
 import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
 import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
@@ -22,7 +23,7 @@ import { mwProyek } from "/inti/mw.js";
 import { buatGrafik, warnai } from "/proyek_grafik.js";
 import { statusProyek } from "/inti/status_proyek.js";
 import "/inti/tip_grafik.js";
-import { barisRinci } from "/inti/agregat_proyek.js";
+import { aktif, barisRinci, terbarukan } from "/inti/agregat_proyek.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const $ = (id) => document.getElementById(id);
@@ -97,7 +98,7 @@ const SEMUA = DATA.baris.map((p) => {
     psn: /\(PSN nomor \d+\)/i.test(p.nama || ""), peng: pengembang(p),
     cod: cods.length ? Math.min(...cods) : null, ada: Number.isFinite(L.lat) && Number.isFinite(L.lng),
   };
-  r.telat = Math.max(0, p.telat || 0);   // definisi satu: scripts/pipa/proyek_terpadu.mjs keterlambatan()
+  r.telat = p.lewat || 0;   // definisi satu: lewatCod() di inti/agregat_proyek.js
   r.cari = [r.nama, pemilik, r.prov, kab, ...(p.nama_lain || [])].join(" ").toLowerCase();
   return r;
 });
@@ -157,9 +158,10 @@ const progNamaPendek = (id) => (ada("pj.pn." + id) ? t("pj.pn." + id) : progNama
 let REKON = null;
 muatRekon().then((r) => { REKON = r; if (r) { const el = document.getElementById("pjCakupan"); if (el) el.innerHTML = cakupanHtml(r, { id: "selisih" }); gambarHero(); if (location.hash === "#selisih") document.getElementById("selisih")?.scrollIntoView(); } });
 function gambarHero() {
-  const n = SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
+  // E-37: jumlah utama tanpa ditunda dan dibatalkan; MW juga tanpa penyimpanan dan nuklir
+  const utama = SEMUA.filter((r) => aktif({ status: r.st })), mwRows = utama.filter((r) => terbarukan(r)), n = utama.length, mw = jumlahMW(mwRows), st = hitung(SEMUA, (r) => r.st);
   const [kv, ks] = mw >= 10000 ? [num(mw / 1000, 1), "GW"] : [num(mw, 0), "MW"];
-  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(st.konstruksi || 0), label: labSt("konstruksi") }, { ikon: "centang", nilai: num(st.beroperasi || 0), label: labSt("beroperasi") }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: t("pj.k.telat") }]);
+  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(mwRows.length) }) }, { ikon: "status", nilai: num(st.konstruksi || 0), label: labSt("konstruksi") }, { ikon: "centang", nilai: num(st.beroperasi || 0), label: labSt("beroperasi") }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: t("pj.k.telat") }]);
   segarHero(); kepalaSeksi();
 }
 function segarHero() {
@@ -635,7 +637,7 @@ async function isiTerkait(r) {
   const el = $("pjRelBag"), ber = $("pjBerBag");
   if (!el) return;
   try {
-    const [rg, br, og, bf] = await Promise.all([lazy("/data/regulasi.json"), lazy("/data/berita.json"), lazy("/data/organisasi.json"), lazy("/data/berita_foto.json").catch(() => ({}))]);
+    const [rg, br, og, bf] = await Promise.all([lazy("/data/regulasi.json"), lazy("/data/berita.json"), namaOrganisasi(), lazy("/data/berita_foto.json").catch(() => ({}))]);
     if (!el.isConnected || dlg.dataset.id !== r.id) return;
     const ids = new Set([...(r.p.regulasi_ids || []), ...r.prog.flatMap((id) => (PROG.baris.find((g) => g.id === id) || {}).regulasi_ids || [])]);
     const regs = rg.baris.filter((x) => ids.has(x.id) || (x.proyek_ids || []).includes(r.id));
@@ -646,7 +648,7 @@ async function isiTerkait(r) {
       ber.innerHTML = brs.length ? `<h3>${esc(t("pj.rel.ber"))}</h3><div class="jm-pj-kartubag"><ul class="jm-pj-ber">${brs.map((x) => `<li><a href="${esc(urlAman(x.url) || "#")}" target="_blank" rel="noopener noreferrer">${(bf || {})[x.id] ? `<img class="jm-pj-ber-img" src="${esc(urlAman(bf[x.id]) || "")}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : `<span class="jm-pj-ber-t jm-pj-ber-kos" aria-hidden="true">${ikon("berita", 22)}</span>`}<span><b>${esc(x.judul)}</b><small>${esc(x.media || "")}, ${esc(tglIso(x.terbit))}</small></span></a></li>`).join("")}</ul></div>` : "";
       ber.hidden = !brs.length;
     }
-    const nama = new Map(og.baris.map((o) => [o.id, o.nama]));
+    const nama = new Map(og);
     for (const a of dlg.querySelectorAll("[data-org]")) if (nama.has(a.dataset.org)) { const b = a.querySelector("b"); if (b) b.textContent = nama.get(a.dataset.org); }
     for (const k of ["pjKiri", "pjKanan"]) { const c = $(k); if (c && !c.querySelector("section:not([hidden])")) c.hidden = true; }
     $("pjDua").classList.toggle("jm-pj-tunggal", $("pjKanan").hidden || $("pjKiri").hidden);

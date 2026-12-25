@@ -38,9 +38,9 @@ export function bangun(seed, wilayah, tanggal) {
       wilayah_pln: seed.wilayah_pln,
       rumus: { konsumsi_per_kapita_kwh_est: 'penjualan_pln_gwh x 1.000.000 / penduduk (EST; penjualan PLN 2024, penduduk 2025; tanpa listrik non-PLN)' },
       celah: [
-        'Penjualan (GWh) dan pelanggan hanya terbit per wilayah PLN (Tabel 37 dan 42), sebagian gabungan beberapa provinsi; provinsi di wilayah gabungan bernilai null dan menunjuk wilayah_pln_id (lihat meta.wilayah_pln). Jumlah pelanggan dan penjualan tahun 2024 saja.',
+        'Penjualan (GWh) dan pelanggan hanya terbit per wilayah PLN (Tabel 37 dan 42), sebagian gabungan beberapa provinsi; provinsi di wilayah gabungan bernilai null dan merujuk wilayah PLN-nya. Jumlah pelanggan dan penjualan tahun 2024 saja.',
         'Konsumsi per kapita resmi hanya nasional (1.411 kWh, 2024); angka provinsi di sini EST dari penjualan PLN per penduduk, hanya untuk wilayah PLN satu provinsi, dan lebih rendah dari konsumsi sebenarnya (tanpa non-PLN).',
-        'Penduduk dan PDRB berasal dari Wikipedia yang mengutip BPS (via pihak ketiga); BPS tidak dipanen langsung (API butuh kunci, halaman tabel SPA).',
+        'Penduduk dan PDRB berasal dari Wikipedia yang mengutip BPS (via pihak ketiga); angka belum diambil langsung dari BPS.',
         'Rasio elektrifikasi PLN Batam termasuk Kepulauan Riau; Kepulauan Riau digabung dengan Riau pada wilayah PLN.',
       ],
     },

@@ -48,7 +48,7 @@ export const SUMBER = [
   S('li-uco-6000', 'Kilang Pertamina Internasional siap olah minyak jelantah 6.000 barel per hari', 'listrikindonesia.com', 'https://listrikindonesia.com/detail/15029/kilang-pertamina-internasional-siap-olah-minyak-jelantah-6000-barel-per-hari', 2024),
   S('it-biorefinery', 'Investasi US$1,1 miliar, biorefinery Cilacap ditargetkan produksi 887 KL biofuel per hari', 'Investortrust', 'https://investortrust.id/business/115854/investasi-us-1-1-miliar-biorefinery-cilacap-ditargetkan-produksi-887-kl-biofuel-per-hari', 2026),
   S('katadata-biorefinery', 'Pertamina targetkan proyek biorefinery Cilacap Rp19 triliun beroperasi 2029', 'Katadata', 'https://katadata.co.id/amp/berita/energi/6aa338c250f04/pertamina-targetkan-proyek-biorefinery-cilacap-rp19-triliun-beroperasi-2029', 2026),
-  S('kontan-cofiring', 'Pasokan biomassa co-firing PLN EPI (rujukan butir pemasok_lain)', 'Kontan', 'https://industri.kontan.co.id/news/pln-epi-targetkan-pasokan-biomassa-co-firing-naik-jadi-407-juta-ton-pada-2027', 2026),
+  S('kontan-cofiring', 'Pasokan biomassa co-firing PLN EPI', 'Kontan', 'https://industri.kontan.co.id/news/pln-epi-targetkan-pasokan-biomassa-co-firing-naik-jadi-407-juta-ton-pada-2027', 2026),
   S('gnfi-pltbg', 'PLTBg Sei Mangkei olah limbah POME jadi energi hijau (Pertamina NRE dan PTPN III)', 'Good News from Indonesia', 'https://www.goodnewsfromindonesia.id/2025/12/30/pltbg-sei-mangkei-24-mw-olah-limbah-pome-jadi-energi-hijau', 2025),
   S('katadata-biogas', 'Penggunaan biogas RI 28,5 juta meter kubik, 40% dari limbah sawit; potensi POME 5,2 miliar m3 per tahun', 'Katadata', 'https://katadata.co.id/amp/berita/energi/64e86e6b0008b/penggunaan-biogas-ri-28-5-juta-metrik-kubik-40-dari-limbah-sawit', 2023),
   S('li-biocng', 'PLN EPI bidik pengembangan bio-CNG dari limbah sawit (untuk PLTGU Belawan 1.184 MW)', 'listrikindonesia.com', 'https://listrikindonesia.com/detail/20271/pln-epi-bidik-pengembangan-bio-cng-dari-limbah-sawit', 2026),
@@ -62,6 +62,7 @@ export const SUMBER = [
   S('bisnis-b40-47t', 'Implementasi biodiesel B40 diproyeksi butuh dana Rp47 triliun pada 2025', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20241107/44/1814182/implementasi-biodiesel-b40-diproyeksi-butuh-dana-rp47-triliun-pada-2025', 2024),
   S('bisnis-subsidi-51t', 'ESDM ungkap alasan alokasi dana subsidi biodiesel B40 bertambah Rp16 triliun (total Rp51 triliun)', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20250812/44/1901454/esdm-ungkap-alasan-alokasi-dana-subsidi-biodiesel-b40-bertambah-rp16-triliun/1', 2025),
   S('bisnis-insentif-2023', 'Biodiesel B35 sedot dana sawit Rp4,04 triliun pada semester I 2023', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20230809/44/1683069/biodiesel-b35-sedot-dana-sawit-rp404-triliun-siapa-penikmatnya', 2023),
+  S('kontan-pmk9', 'Inilah tarif ekspor sawit terbaru mulai 2 Maret 2026, CPO jadi 12,5%', 'Kontan', 'https://nasional.kontan.co.id/news/inilah-tarif-ekspor-sawit-terbaru-mulai-2-maret-2026-cpo-jadi-125', 2026),
   S('kontan-pmk30', 'Mulai 17 Mei 2025 pungutan ekspor CPO naik jadi 10% (PMK 30/2025)', 'Kontan', 'https://nasional.kontan.co.id/news/mulai-17-mei-2025-pungutan-ekspor-cpo-naik-jadi-10', 2025),
   S('metro-pangan', 'Bahlil pastikan B50 tak bikin stok minyak goreng jebol (kebutuhan CPO minyak goreng sekitar 4,99 juta ton per tahun)', 'Metro TV', 'https://www.metrotvnews.com/read/K5nC7VeY-bahlil-pastikan-b50-tak-bikin-stok-minyak-goreng-jebol', 2026),
   S('metro-b50', 'Kebijakan B50 diyakini tak ganggu pasokan CPO untuk minyak goreng (B50 sekitar 5,3 juta ton CPO; kajian BPDP 20,1 juta kl atau 18,69 juta ton CPO)', 'Metro TV', 'https://www.metrotvnews.com/read/koGCdMdv-kebijakan-b50-diyakini-tak-ganggu-pasokan-cpo-untuk-minyak-goreng', 2026),
@@ -75,11 +76,16 @@ export const SUMBER = [
 const A = (tahun, alokasi, realisasi, sa, sr, ket) => ({ tahun, alokasi_kl: alokasi, realisasi_kl: realisasi, sumber_alokasi: sa, sumber_realisasi: sr, catatan: ket });
 const H = (bulan, bd, be, sd, se) => ({ bulan, biodiesel_rp_l: bd, bioetanol_rp_l: be ?? null, sumber_id: sd, sumber_etanol: se ?? null, tingkat_bukti: 'cuplikan' });
 
+// Angka utama nasional (keputusan E-36): dibaca dari angka kunci, tidak disalin tangan.
+function kapasitasNasional() {
+  let k; JSON.stringify(j('public/data/angka_kunci.json'), (_, v) => { if (v?.id === 'kapasitas_bioenergi') k = v; return v; });
+  return { mw: k.nilai, tahun: k.tahun, sumber: k.sumber.nama, url: k.sumber.url };
+}
 export function bangun() {
   const bio = j('public/data/riset/biomassa.json'), pl = j('public/data/global/pemasok_lain.json');
   const sawit = bio.baris.map((b) => b.kode_prov);
   return {
-    lapis: 'bioenergi', dibangun_pada: T,
+    lapis: 'bioenergi', dibangun_pada: T, kapasitas: kapasitasNasional(),
     rujukan: {
       note: 'Berkas ini merujuk, tidak menyalin. Pembaca (public/bio_*.js) membuka berkas rujukan saat runtime.',
       biomassa_provinsi: 'riset/biomassa.json', pemasok: 'global/pemasok_lain.json', cofiring: ['cf-nasional', 'cf-bangka', 'cf-kendari'], energi_baru: 'energi_baru.json',
@@ -102,7 +108,7 @@ export function bangun() {
       A(2020, null, 8400000, null, 'li-tren-bd', 'B30'), A(2021, null, 9300000, null, 'li-tren-bd', 'B30'), A(2022, null, 10400000, null, 'li-tren-bd', 'B30'),
       A(2023, 13148594, 12300000, 'esdm-alokasi-2023', 'li-tren-bd', 'B35'), A(2024, 13410000, 13200000, 'ibp-alokasi-2024', 'li-tren-bd', 'B35'),
       A(2025, 15600000, 14200000, 'cnbc-b40-2025', 'esdm-b40-2025', 'B40; realisasi Januari-Desember 2025 menurut Kementerian ESDM (8 Januari 2026); pemberitaan Aprobi menyebut 14,94 juta kl'),
-      { ...A(2026, 15646372, null, null, null, 'B40/B50; alokasi dari butir pemasok_lain (siaran ESDM)'), rujuk_butir: { segmen: 'biofuel', jenis: 'kebijakan', org: null, cocok: '15.646.372' } },
+      { ...A(2026, 15646372, null, null, null, 'alokasi ditetapkan pada B40 (siaran ESDM); B50 berlaku sejak Juli 2026'), rujuk_butir: { segmen: 'biofuel', jenis: 'kebijakan', org: null, cocok: '15.646.372' } },
     ],
     hip: [
       H('2025-12', 13381, null, 'kontan-hip-jan'), H('2026-01', 13631, null, 'kontan-hip-jan'), H('2026-02', 13856, null, 'gnfi-hip-feb'), H('2026-03', 13980, null, 'bisnis-hip-mar'),
@@ -147,13 +153,13 @@ export function bangun() {
         { id: 'tenayan', nama: L('PLTU Tenayan', 'Tenayan coal plant'), prov: '14', persen: null, volume_ton: 5000, periode: 'per bulan', org_id: 'en_7aaca4416c', rujuk: 'pemasok_lain#PLTU Tenayan' },
       ],
       komposisi: [{ k: 'sawdust', persen: 54.6 }, { k: 'woodchip', persen: 22.4 }, { k: 'lain', persen: 23 }],
-      komposisi_rujuk: 'pemasok_lain#serbuk gergaji (sawdust) 54,6%', komposisi_catatan: 'lain = sisa (100 - 54,6 - 22,4), dihitung; bukan angka sumber.',
+      komposisi_rujuk: 'pemasok_lain#serbuk gergaji (sawdust) 54,6%', komposisi_catatan: L('Bahan lain dihitung sebagai sisa (100 dikurangi 54,6 dan 22,4); bukan angka dari sumber.', 'Other feedstock is computed as the remainder (100 less 54.6 and 22.4); not a source figure.'),
       tahunan: [{ tahun: 2023, volume_juta_t: null }, { tahun: 2025, volume_juta_t: 2.4, target: 10.2 }, { tahun: 2026, target: 3.65 }, { tahun: 2027, target: 4.07 }],
       tahunan_rujuk: 'pemasok_lain#Realisasi serapan biomassa co-firing 2025',
     },
     biogas: {
       pltbg: [
-        { id: 'sei-mangkei', nama: L('PLTBg Sei Mangkei (POME)', 'Sei Mangkei biogas plant (POME)'), prov: '12', mw: 2.4, org_ids: ['p_10e0dde689'], sumber_id: 'gnfi-pltbg', tingkat_bukti: 'cuplikan', catatan: L('Alamat artikel menulis 24 MW, isi artikel 2,4 MW; dipakai 2,4 MW, perlu verifikasi.', 'The URL says 24 MW, the article text 2.4 MW; 2.4 MW used, to be verified.') },
+        { id: 'sei-mangkei', nama: L('PLTBg Sei Mangkei (POME)', 'Sei Mangkei biogas plant (POME)'), prov: '12', mw: 2.4, org_ids: ['p_10e0dde689'], sumber_id: 'gnfi-pltbg', tingkat_bukti: 'cuplikan', catatan: L('Sumber memuat dua angka berbeda (24 MW di judul tautan, 2,4 MW di isi); dipakai 2,4 MW, perlu verifikasi.', 'The source carries two figures (24 MW in the link title, 2.4 MW in the text); 2.4 MW used, to be verified.') },
       ],
       nasional: [
         { k: 'pemanfaatan', nilai: 28.5, satuan: 'juta m3', ket: L('Pemanfaatan biogas nasional (2023), 40% dari limbah sawit.', 'National biogas use (2023), 40% from palm waste.'), sumber_id: 'katadata-biogas', tingkat_bukti: 'cuplikan' },
@@ -174,12 +180,13 @@ export function bangun() {
       industri: [
         { k: 'pks_jepang', nilai: 4.5, satuan: 'juta t/tahun', ket: L('Ekspor cangkang sawit (PKS) ke Jepang; produksi PKS nasional sekitar 14 juta ton, sekitar 35% diekspor.', 'Palm kernel shell (PKS) exports to Japan; national PKS output is about 14 million t, about 35% exported.'), sumber_id: 'kontan-pks-jepang', tingkat_bukti: 'cuplikan' },
         { k: 'pelet_porsi', nilai: 67.2, satuan: '% Korsel', ket: L('Pembagian ekspor pelet kayu 2021-2024: Korea Selatan 67,2%, Jepang 32,5% (riset yang dikutip Mongabay); sumber industri menyebut Jepang sekitar 80%.', 'Wood pellet export split 2021-2024: South Korea 67.2%, Japan 32.5% (research cited by Mongabay); an industry source says Japan about 80%.'), sumber_id: 'mongabay-pelet', tingkat_bukti: 'cuplikan' },
-        { k: 'pelet_izin', nilai: 35, satuan: 'industri', ket: L('35 industri pelet kayu berizin 3,18 juta m3; produksi riil 2024 hanya 333.971 m3 (rujukan butir pemasok_lain).', '35 licensed wood-pellet plants with 3.18 million m3 of permits; actual 2024 output only 333,971 m3 (see pemasok_lain item).'), sumber_id: 'kontan-pelet', tingkat_bukti: 'cuplikan' },
+        { k: 'pelet_izin', nilai: 35, satuan: 'industri', ket: L('35 industri pelet kayu berizin 3,18 juta m3; produksi riil 2024 hanya 333.971 m3.', '35 licensed wood-pellet plants with 3.18 million m3 of permits; actual 2024 output only 333,971 m3 (see pemasok_lain item).'), sumber_id: 'kontan-pelet', tingkat_bukti: 'cuplikan' },
       ],
       org_ids: ['en_2b3a981f9c', 'en_7aaca4416c', 'en_659d53839c'],
     },
     dana: {
       tarif: [
+        { berlaku: '2026-03-02', cpo_persen: 12.5, sebelum_persen: 10, dasar: 'PMK 9/2026', sumber_id: 'kontan-pmk9', tingkat_bukti: 'media', ket: L('Olein dan stearin mentah 9,5 menjadi 12%; RBD olein 7,5 menjadi 10%; RBD olein bermerek sampai 25 kg 4,75 menjadi 7,25%; inti sawit (PKM) US$25 menjadi US$30 dan cangkang (PKS) US$3 menjadi US$5 per ton.', 'Crude olein and stearin 9.5 to 12%; RBD olein 7.5 to 10%; branded RBD olein up to 25 kg 4.75 to 7.25%; palm kernel meal US$25 to US$30 and shells US$3 to US$5 per tonne.') },
         { berlaku: '2025-05-17', cpo_persen: 10, sebelum_persen: 7.5, dasar: 'PMK 30/2025', sumber_id: 'kontan-pmk30', tingkat_bukti: 'cuplikan', ket: L('Turunan CPO 4,75-9,5% (sebelumnya 3-6%).', 'CPO derivatives 4.75-9.5% (previously 3-6%).') },
       ],
       penerimaan: [
@@ -194,9 +201,10 @@ export function bangun() {
         { tahun: 2023, k: 'insentif-sem1', triliun: 4.04, ket: L('Insentif biodiesel B35 semester I 2023.', 'B35 biodiesel incentive, H1 2023.'), sumber_id: 'bisnis-insentif-2023', tingkat_bukti: 'cuplikan' },
       ],
       regulasi: [
-        { id: 'permen-esdm-12-2023', teks: L('Permen ESDM 12/2023 Pemanfaatan Biomassa sebagai Bahan Bakar PLTU: harga patokan = harga batubara FOB x k (maks 1,2) x Fc.', 'Energy Ministry Reg. 12/2023 on biomass for coal plants: benchmark price = FOB coal price x k (max 1.2) x Fc.') },
-        { id: 'perpres-112-2022', teks: L('Perpres 112/2022 Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik.', 'Presidential Reg. 112/2022 on accelerating renewables for electricity supply.') },
-        { id: null, nama: 'PMK 30/2025', teks: L('Tarif pungutan ekspor CPO 10% sejak 17 Mei 2025.', 'CPO export levy 10% from 17 May 2025.'), sumber_id: 'kontan-pmk30' },
+        { id: 'permen-esdm-12-2023', nama: 'Permen ESDM 12/2023', teks: L('Permen ESDM 12/2023 Pemanfaatan Biomassa sebagai Bahan Bakar PLTU: harga patokan = harga batubara FOB x k (maks 1,2) x Fc.', 'Energy Ministry Reg. 12/2023 on biomass for coal plants: benchmark price = FOB coal price x k (max 1.2) x Fc.') },
+        { id: 'perpres-112-2022', nama: 'Perpres 112/2022', teks: L('Perpres 112/2022 Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik.', 'Presidential Reg. 112/2022 on accelerating renewables for electricity supply.') },
+        { id: null, nama: 'PMK 9/2026', teks: L('Tarif pungutan ekspor CPO 12,5% sejak Maret 2026.', 'CPO export levy 12.5% since March 2026.'), sumber_id: 'kontan-pmk9' },
+        { id: null, nama: 'PMK 30/2025', teks: L('Tarif pungutan ekspor CPO 10% sejak 17 Mei 2025; sudah diganti PMK 9/2026.', 'CPO export levy 10% from 17 May 2025; since replaced by PMK 9/2026.'), sumber_id: 'kontan-pmk30' },
         { id: null, nama: 'Kepmen ESDM 3.K/EK.05/DJE/2024', teks: L('Rumus HIP biodiesel: (harga CPO KPB + US$85/ton) x 870 kg/m3 + ongkos angkut.', 'Biodiesel HIP formula: (KPB CPO price + US$85/t) x 870 kg/m3 + freight.'), sumber_id: 'it-hip-agu' },
       ],
     },
@@ -227,11 +235,11 @@ export function bangun() {
       { id: 'biomassa-hutan', kat: 'deforestasi', pihak: L('Mongabay, FWI', 'Mongabay, FWI'), ket: L('Ekspor pelet kayu ke Jepang dan Korea dikaitkan dengan deforestasi hutan alam; pengusaha menyebutnya kampanye hitam.', 'Wood-pellet exports to Japan and Korea are linked to natural-forest loss; businesses call it a black campaign.'), sumber_id: 'mongabay-pelet', tingkat_bukti: 'cuplikan' },
     ],
     celah: [
-      L('Luas dan produksi per kabupaten (Ditjenbun) tidak terbuka; modul memakai tingkat provinsi (BPS 2023, riset/biomassa).', 'Area and output by district (Ditjenbun) are not open; the module uses province level (BPS 2023, riset/biomassa).'),
+      L('Luas dan produksi per kabupaten (Ditjenbun) tidak terbuka; yang dipakai data tingkat provinsi (BPS 2023).', 'Area and output by district (Ditjenbun) are not open; province-level data is used (BPS 2023).'),
       L('Produksi tebu (batang), sekam padi, dan limbah kayu per tahun belum ditemukan dari BPS; singkong hanya dari Kementan.', 'Cane stalk output, rice husk and wood waste by year were not found from BPS; cassava only from Kementan.'),
       L('Alokasi biodiesel 2020-2022 dan realisasi 2025 penuh tidak ditemukan dengan tautan sumber; kolom dibiarkan kosong, tidak diisi tebakan.', 'Biodiesel allocation for 2020-2022 and full-year 2025 actuals were not found with a source link; cells are left blank, not guessed.'),
       L('Ekspor biodiesel (HS 3826) dan HIP September sampai November 2026 tidak terkonfirmasi (satu media memberi Rp15.072 untuk Oktober dan Rp14.312 untuk November, tanggalnya tidak konsisten).', 'Biodiesel exports (HS 3826) and HIP for September to November 2026 are unconfirmed (one outlet gives Rp15,072 for October and Rp14,312 for November, with inconsistent dating).'),
-      L('Kapasitas PLTBm (biomassa) terpasang nasional dan daftar lengkap PLTU co-firing (48-52 lokasi) dengan persen campuran belum ada; hanya unit yang terbaca.', 'National installed biomass-plant capacity and the complete co-firing list (48-52 sites) with blend percentages are missing; only readable units are shown.'),
+      L('Rincian khusus PLTBm dan daftar lengkap PLTU co-firing (48 sampai 52 lokasi) beserta persen campurannya belum tersedia; hanya sebagian unit yang tercatat.', 'A separate figure for biomass plants and the full list of co-firing coal plants (48 to 52 sites) with blend percentages are not available; only some units are recorded.'),
       L('Kapasitas HVO Cilacap yang berjalan beredar dengan angka berbeda antarsumber (3.000 hingga 9.000 barel per hari); tidak dimuat sebagai angka.', 'Running HVO capacity at Cilacap differs across sources (3,000 to 9,000 barrels per day); not shown as a number.'),
     ],
   };

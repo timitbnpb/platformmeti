@@ -52,7 +52,7 @@ function jaringan() {
     { id: 'iea-2022-jb-sum', lingkup: 'Jawa-Bali + Sumatera (gabungan)', metrik: 'pangsa energi surya tahunan yang dapat ditampung aset eksisting', batas_persen: 10, tahun: 2025, catatan: 'Surya 17,7 GW (RUPTL saat itu 2,8 GW); tanpa tambahan jaringan atau penyimpanan; batubara dan hidro cukup fleksibel.', sumber_id: 'iea-2022', tingkat_bukti: 'Hipotesis' },
   ];
   return bungkus('jaringan', pilih('ruptl', 'iea', 'tumiran'), baris, [
-    'Kebutuhan penyimpanan dalam MWh per sistem tidak tercantum di RUPTL yang diurai; hanya MW (penyimpanan_ruptl_mw, termasuk pumped storage).',
+    'Kebutuhan penyimpanan dalam MWh per sistem tidak tercantum di RUPTL yang diurai; hanya MW (termasuk pumped storage).',
     'Studi batas penetrasi lain (UGM 2018 skripsi: 10,95% beban puncak; IESR: bauran EBT 32/35/35/51% Jawa-Bali/Sumatera/Kalimantan/Sulawesi 2030) muncul di hasil pencarian tetapi berkasnya belum dibuka; tidak dimasukkan sebagai angka.',
     'ADB, NREL, GIZ: tidak ditemukan studi batas penetrasi Indonesia yang dapat dibaca. Batas antarstudi memakai metrik dan tahun berbeda: jangan dibandingkan langsung.',
   ], { studi_batas_penetrasi: studi });
@@ -92,8 +92,8 @@ function permintaan(teks) {
   }
   for (const p of Object.values(proy)) for (const k of Object.keys(p)) p[k] = round(p[k]);
   return bungkus('permintaan_baru', pilih('ruptl'), baris, [
-    'Hanya Lampiran E.1 (Sumatera-Kalimantan) dan E.2 (Jawa-Madura-Bali) diurai; E.3 (Sulawesi, Maluku, Papua, Nusra: IMIP, Weda Bay, dll) bertata letak tengah-vertikal dan belum diurai. Smelter Sulawesi/Maluku lihat captive_power.json.',
-    'Satuan MVA permintaan PLN (bukan MW); mw_est = MVA x 0,9 faktor daya (asumsi, EST). Butir diurai_ragu=true (urut kolom meragukan: awal>akhir, provinsi gagal, nama bercampur) dikeluarkan dari proyeksi_2030 dan perlu dicek ke PDF.',
+    'Hanya Lampiran E.1 (Sumatera-Kalimantan) dan E.2 (Jawa-Madura-Bali) diurai; E.3 (Sulawesi, Maluku, Papua, Nusra: IMIP, Weda Bay, dll) bertata letak tengah-vertikal dan belum diurai. Smelter Sulawesi dan Maluku ada pada data pembangkit captive.',
+    'Satuan MVA permintaan PLN (bukan MW); MW perkiraan = MVA x 0,9 faktor daya (asumsi, EST). Butir yang diragukan (urut kolom meragukan: awal>akhir, provinsi gagal, nama bercampur) dikeluarkan dari proyeksi 2030 dan perlu dicek ke PDF.',
     'MVA akhir = puncak yang diminta pelanggan, belum tentu terealisasi; RUPTL membangun infrastruktur hanya bila tingkat kepastian terpenuhi (PJBTL, MOU). Sumber listrik per butir tidak diurai.',
     `${tanpaProv} butir terurai tetapi provinsinya gagal dicocokkan ke kode BPS (kolom bocor): dibuang, bukan dipakai.`,
     'MW per kawasan (di luar daftar RUPTL) dan data center di luar Jabodetabek-Batam-Bintan tidak ditemukan di sumber resmi.',
@@ -120,7 +120,7 @@ function terapung(teks) {
   const jml = round(waduk.reduce((a, b) => a + b.mw_20persen, 0), 0);
   return bungkus('plts_terapung', pilih('ruptl', 'gem'), [...wd, ...proyek], [
     `RUPTL Tabel 2.2 (surat Menteri PUPR 2 Agt 2023 dan ESDM 1 Des 2023): potensi dihitung 20% luas bendungan; teks menyebut 13,9 GW di 109 lokasi, diurai ${waduk.length} baris = ${jml} MW (Gembong tercatat dua kali di sumber, tidak dibuang).`,
-    'Tabel PU tak memuat koordinat: jarak ke gardu hanya untuk proyek GEM berkoordinat dan dalam cakupan gardu.json (bbox OSM terbatas; Batam di luar cakupan, jarak null). Titik GEM "approximate".',
+    'Tabel PU tak memuat koordinat: jarak ke gardu hanya untuk proyek GEM berkoordinat dan dalam cakupan data gardu (cakupan OpenStreetMap terbatas; Batam di luar cakupan, jarak null). Titik GEM "approximate".',
     'Cirata (192 MWp, 2023) tak ada di tabel PU; Saguling 60 MW, Singkarak 48-50 MW, Karangkates 100 MW dan Tembesi/Duriangkang berstatus sesuai GEM: status konstruksi terkini belum diverifikasi ke PLN/ACWA.',
   ], { ringkasan: { jumlah_waduk: wd.length, potensi_mw_20persen_luas: jml, klaim_ruptl_gw: 13.9, klaim_ruptl_lokasi: 109 } });
 }
@@ -164,7 +164,7 @@ function ps_offshore() {
   ];
   const offshore = [
     { id: 'owf-nasional-wb', jenis: 'angin-lepas-pantai', nama: 'Potensi teknis angin lepas pantai Indonesia (Bank Dunia)', kode_prov: null, wilayah: 'nasional; area disebut: selatan Jawa dekat Jakarta, Aceh, Natuna, Sulawesi, Indonesia timur', potensi_gw: 277, proyek_id: null, sumber_url: 'https://katadata.co.id/ekonomi-hijau/energi-baru/6a27fd9abe1b4/indonesia-miliki-277-gw-potensi-energi-angin-lepas-pantai-yang-belum-tersentuh', tanggal: '2026-06-09', tingkat_bukti: 'EST', catatan: 'Dikutip Katadata (9 Jun 2026) dari Bank Dunia; belum dicocokkan dengan peta ESMAP "Technical Potential for Offshore Wind in Indonesia" (2021). Potensi teknis = hanya kecepatan angin dan kedalaman laut.' },
-    { id: 'owf-papua-selatan', jenis: 'angin-lepas-pantai', nama: 'Pesisir selatan Papua (kajian kebijakan PonderaSEA)', kode_prov: '93', wilayah: 'Papua Selatan (pesisir selatan)', potensi_gw: null, proyek_id: null, sumber_url: 'https://www.eeas.europa.eu/sites/default/files/documents/2024/Offshore%20Wind%20Opportunities%20in%20Indonesia%20-%20Executive%20Summary.pdf', tanggal: '2024-11-21', tingkat_bukti: 'Hipotesis', catatan: 'Hasil pencarian menyebut lebih dari 50 GW potensi teknis di pesisir selatan Papua; berkas PDF tak terbaca mesin, angka belum diverifikasi: potensi_gw dikosongkan.' },
+    { id: 'owf-papua-selatan', jenis: 'angin-lepas-pantai', nama: 'Pesisir selatan Papua (kajian kebijakan PonderaSEA)', kode_prov: '93', wilayah: 'Papua Selatan (pesisir selatan)', potensi_gw: null, proyek_id: null, sumber_url: 'https://www.eeas.europa.eu/sites/default/files/documents/2024/Offshore%20Wind%20Opportunities%20in%20Indonesia%20-%20Executive%20Summary.pdf', tanggal: '2024-11-21', tingkat_bukti: 'Hipotesis', catatan: 'Hasil pencarian menyebut lebih dari 50 GW potensi teknis di pesisir selatan Papua; PDF-nya tidak dapat dibaca otomatis, angka belum diverifikasi, sehingga potensi dikosongkan.' },
   ];
   return bungkus('pumped_storage_offshore', [S.ruptl, { id: 'katadata-2026', judul: 'Indonesia Miliki 277 GW Potensi Energi Angin Lepas Pantai yang Belum Tersentuh', penerbit: 'Katadata', tahun: 2026, url: offshore[0].sumber_url, lisensi: 'Berita; dikutip dengan sumber', tingkat_bukti: 'EST' }, { id: 'ponderasea-2024', judul: 'Policy Recommendation Paper for Offshore Wind in Indonesia (Final Version)', penerbit: 'PonderaSEA (via EEAS)', tahun: 2024, url: offshore[1].sumber_url, lisensi: 'Dokumen publik; dikutip dengan sumber', tingkat_bukti: 'Hipotesis' }], [...ps, ...lain, ...offshore], [
     'Total pumped storage RUPTL 2025-2034 disebut sekitar 4,3 GW oleh sumber sekunder; di RUPTL yang diurai: Cisokan 1.040, Matenggeng 943, Grindulu 1.000, tersebar Jawa Barat 760 MW. Sumatera Utara PS 500 MW hanya dari berita (tidak dimasukkan). Dokumen Bank Dunia lama menyebut Matenggeng +-880 MW (RUPTL 943,2).',
@@ -190,8 +190,8 @@ function tenaga_kerja() {
   ];
   const sertifikasi = [{ id: 'skkni-plts', uraian: 'SKKNI PLTS: perencanaan, pemasangan, pemeriksaan, pengoperasian, pemeliharaan', rujukan: 'Kompas.com 19 Jun 2025; Kepmenaker 166/2019 (pemasangan) disebut; nomor perencanaan 2017 terbaca rancu', url: 'https://lestari.kompas.com/read/2025/06/19/194300586/peluang-green-jobs-di-indonesia-besar-tapi-produktivitas-sdm-masih-rendah', tingkat_bukti: 'Hipotesis' }];
   return bungkus('tenaga_kerja', [...k.sumber.filter((s) => s.id === 'rutovitz-2015').map((s) => ({ ...s, lisensi: 'Riset akademik; dikutip dengan sumber' })), { id: 'iesr-ilo', judul: 'IESR dan ILO ringkasan (sekunder)', penerbit: 'IESR; ILO', tahun: 2024, url: 'https://iesr.or.id/en?p=99791', lisensi: 'Dikutip dengan sumber', tingkat_bukti: 'EST' }], baris, [
-    'Faktor orang-tahun/MW diturunkan dari kerja.json (Rutovitz 2015 x pengali Asia 2,4 asumsi METI): tidak ada faktor khusus Indonesia dari IRENA/ILO/IESR yang ditemukan; jangan menghitung ulang di tempat lain.',
-    'Jabatan per tahap proyek (mis. teknisi, penyelia) dan kode SKKNI/skema LSP per jabatan tidak ditemukan di sumber yang dapat dibaca; hanya SKKNI PLTS (sekunder) dan LSP BPSDM ESDM/PPSDM KEBTKE dari kerja.json.',
+    'Faktor orang-tahun/MW diturunkan dari data tenaga kerja (Rutovitz 2015 x pengali Asia 2,4 asumsi METI): tidak ada faktor khusus Indonesia dari IRENA/ILO/IESR yang ditemukan; jangan menghitung ulang di tempat lain.',
+    'Jabatan per tahap proyek (mis. teknisi, penyelia) dan kode SKKNI/skema LSP per jabatan tidak ditemukan di sumber yang dapat dibaca; hanya SKKNI PLTS (sekunder) dan LSP BPSDM ESDM/PPSDM KEBTKE dari data tenaga kerja.',
   ], { pembanding: banding, sertifikasi });
 }
 
@@ -209,7 +209,7 @@ function daur_ulang() {
     { id: 'brin', nama: 'BRIN (pilot plant daur ulang baterai)', org_id: 'l_973f60de15', jenis: 'baterai-EV', status: 'pilot plant dikembangkan (2024)', url: 'https://lestari.kompas.com/read/2024/08/13/110000986/dukung-daur-ulang-baterai-brin-kembangkan-pabrik-percontohan', tingkat_bukti: 'EST' },
   ];
   return bungkus('daur_ulang', [S.irenastat, { id: 'iea-pvps-eol', judul: 'End-of-life management of PV panels (IEA PVPS Task 12 dan IRENA 2016): limbah kumulatif 1,7-8,0 Mt (2030), 60-78 Mt (2050); umur modul sekitar 30 tahun', penerbit: 'IEA PVPS', tahun: 2016, url: 'https://iea-pvps.org/key-topics/end-of-life-management-of-photovoltaic-panels-trends-in-pv-module-recycling-technologies/', lisensi: 'Dikutip dengan sumber', tingkat_bukti: 'EST' }, { id: 'ui-2023', judul: 'Policy and projection of solar PV waste management: Indonesia case (modul 25-30 tahun, inverter 10-15 tahun)', penerbit: 'Maharani, Nurcahyo, Gabriel (UI)', tahun: 2023, url: 'https://scholar.ui.ac.id/en/publications/policy-and-projection-of-solar-pv-waste-management-indonesia-case/', lisensi: 'Abstrak publik; dikutip dengan sumber', tingkat_bukti: 'EST' }], baris, [
-    'TONASE TIDAK DIHITUNG: faktor massa modul per MW tidak ditemukan pada sumber IRENA/IEA PVPS yang dapat dibaca (IRENA 403). Yang dikeluarkan hanya MW yang melewati umur desain, dari riwayat terpasang IRENASTAT.',
+    'Tonase tidak dihitung: faktor massa modul per MW tidak ditemukan pada sumber IRENA/IEA PVPS yang dapat dibaca (situs IRENA menolak akses otomatis). Yang dikeluarkan hanya MW yang melewati umur desain, dari riwayat terpasang IRENASTAT.',
     'Proyeksi sampai 2040 dengan umur 25-30 tahun hanya bergantung pada pemasangan sampai 2015 (Indonesia sangat kecil); gelombang besar baru setelah 2050. Skenario kehilangan dini (early-loss) tak dimodelkan.',
     'Pembanding tak terverifikasi: studi UGM (sekunder) menaksir 996 t (2025) dan 1,5 Mt kumulatif 2050; belum dibuka berkasnya.',
     'Limbah baterai (BESS dan EV): tak ada riwayat/proyeksi bersumber. Pelaku daur ulang PANEL SURYA yang beroperasi tidak ditemukan; yang ada hanya rencana/riset daur ulang baterai EV.',

@@ -8742,12 +8742,12 @@
   }
  ],
  "meta": {
-  "catatan": "per_provinsi: jumlah karya per kampus dijumlah per provinsi kampus; karya bersama antarkampus dihitung berulang dan topik tumpang tindih, jadi jangan dijumlah lintas kampus/topik sebagai karya unik. Per kampus dan per pakar ada di riset_kampus.json (tidak diulang). Artikel Garuda: metadata saja (judul, penulis, jurnal, DOI, tautan), tanpa abstrak/PDF. usulan_orang_id = kecocokan nama persis ke orang.json, usulan untuk kurator.",
+  "catatan": "Per provinsi: jumlah karya per kampus dijumlah per provinsi kampus; karya bersama antarkampus dihitung berulang dan topik tumpang tindih, jadi jangan dijumlah lintas kampus/topik sebagai karya unik. Per kampus dan per pakar ada pada data riset kampus. Artikel Garuda: metadata saja (judul, penulis, jurnal, DOI, tautan), tanpa abstrak/PDF. Tautan profil hanya usulan dari kecocokan nama persis.",
   "celah": [
    "Kampus yang dihitung = 100 institusi pendidikan teratas OpenAlex; kampus tanpa data provinsi OpenAlex masuk karya_kampus_tanpa_provinsi. Provinsi tanpa kampus di 100 teratas tidak muncul.",
-   "Garuda: hanya 5 halaman pertama per kueri (urutan relevansi Garuda), bukan seluruh dokumen; total_dokumen_garuda memuat jumlah penuh per kueri. Pencarian judul bahasa Indonesia saja; satu kueri per topik.",
-   "SINTA 403 untuk bot (robots maupun halaman): profil pakar/skor SINTA tidak diambil. Proceeding nasional tidak punya sumber terbuka tersendiri: yang masuk Garuda ikut terhitung.",
-   "Nama penulis Garuda tanpa gelar dan sering disingkat: kecocokan ke orang.json konservatif (nama persis), banyak pakar tidak tertaut."
+   "Garuda: hanya 5 halaman pertama per kueri (urutan relevansi Garuda), bukan seluruh dokumen; total dokumen Garuda memuat jumlah penuh per kueri. Pencarian judul bahasa Indonesia saja; satu kueri per topik.",
+   "SINTA tidak mengizinkan akses otomatis: profil pakar/skor SINTA tidak diambil. Proceeding nasional tidak punya sumber terbuka tersendiri: yang masuk Garuda ikut terhitung.",
+   "Nama penulis Garuda tanpa gelar dan sering disingkat: kecocokan ke direktori orang hati-hati (nama persis), banyak pakar tidak tertaut."
   ]
  }
 }

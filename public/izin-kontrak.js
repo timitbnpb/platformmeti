@@ -4,7 +4,7 @@ import { esc, hantuHtml, nanti } from "/inti/umum.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { t } from "/i18n.js";
-import { JENIS_ALUR, langkahIzin, luasLahan } from "/inti/izin_alur.js";
+import { JENIS_ALUR, langkahIzin } from "/inti/izin_alur.js";
 import { muatTeks, tt, L, num, tautan, seksi, catatan, narasi, sumber, butuhDaftar, tabel, labelPil, saatBahasa } from "/info_kerangka.js";
 
 const $ = (id) => document.getElementById(id);
@@ -13,12 +13,12 @@ const dok = (k) => d.dok[k];
 const pasalHtml = (psl) => psl.map((x) => (dok(x.dok) ? `${tautan(dok(x.dok).pdf, dok(x.dok).nama)}: ${esc(x.pasal)}` : esc(x.pasal))).join("; ");
 const JENIS = ["semua", "umum", "surya", "hidro", "panas-bumi", "bioenergi"];
 const TINGKAT = ["semua", "tinggi", "sedang", "rendah"];
-const SUM = () => ["p112", "m11", "m2", "uu25"].map((k) => ({ sumber: dok(k).nama, url: dok(k).url, tanggal: d.dibangun_pada }));
+const SUM = () => ["p112", "m5", "m11", "m2", "uu25"].map((k) => ({ sumber: dok(k).nama, url: dok(k).url, tanggal: d.dibangun_pada }));
 
 function ubin() {
   $("izUbin").innerHTML = ubinHtml([
     { ikon: "palu", nilai: num(d.tanya.length), label: tt("ubin.tanya"), href: "#tanya" },
-    { ikon: "linimasa", nilai: d.lead_time.ringkas.median == null ? "-" : num(d.lead_time.ringkas.median, 0), satuan: tt("satuan.bulan"), label: tt("ubin.lead", { n: d.lead_time.ringkas.n }), href: "#leadtime", turunan: true },
+    { ikon: "linimasa", nilai: d.lead_time.ringkas.rata == null ? "-" : num(d.lead_time.ringkas.rata, 0), satuan: tt("satuan.bulan"), label: tt("ubin.lead", { n: d.lead_time.ringkas.n }), href: "#leadtime", turunan: true },
     { ikon: "kunci", nilai: num(d.klausul.length), label: tt("ubin.klausul"), href: "#klausul" },
   ]);
 }
@@ -40,8 +40,8 @@ function bagTanya() {
 function isiAlur() {
   const l = langkahIzin(d.tanya, alur);
   const batas = `<ul class="iz-batas">${d.batas_waktu.map((b) => `<li><span class="jm-pil">${esc(`${tt("bw." + b.id)}: ${num(b.hari)} ${tt("satuan.hari")}`)}</span> <span class="inf-pasal">${pasalHtml([b.pasal])}</span></li>`).join("")}</ul>`;
-  $("isi-alur").innerHTML = `<ol class="inf-qa iz-alur">${l.map((x) => `<li><details><summary><span class="iz-no" aria-hidden="true">${x.no}</span><span class="iz-q">${esc(L(x.q))}</span><span class="jm-pil">${esc(tt("jn." + x.jenis))}</span></summary><div class="inf-jawab"><p>${esc(L(x.a))}</p><p class="inf-pasal">${pasalHtml(x.pasal)}</p>${x.id === "waktu" ? batas : ""}${x.verifikasi ? `<p>${labelPil("tanya.cek")}</p>` : ""}</div></details></li>`).join("")}</ol>`;
-  $("alur").querySelector(".jm-ex-j").textContent = t("iz.alur.j", { n: l.length, jenis: tt("jn." + alur) });
+  $("isi-alur").innerHTML = `<div class="inf-qa">${l.map((x) => `<details><summary><span class="iz-q">${esc(L(x.q))}</span><span class="jm-pil">${esc(tt("jn." + x.jenis))}</span></summary><div class="inf-jawab"><p>${esc(L(x.a))}</p><p class="inf-pasal">${pasalHtml(x.pasal)}</p>${x.id === "waktu" ? batas : ""}${x.verifikasi ? `<p>${labelPil("tanya.cek")}</p>` : ""}</div></details>`).join("")}</div>`;
+  $("alur").querySelector(".jm-ex-j").textContent = t("iz.alur.j", { n: l.length, jenis: tt("jn." + alur).toLowerCase() });
 }
 function bagAlur() {
   $("s-alur").innerHTML = seksi({
@@ -49,24 +49,6 @@ function bagAlur() {
     isi: `<div class="inf-sel">${pilihHtml({ id: "pilih-alur", ikon: "daftar2", label: tt("seg.jenis"), opsi: JENIS_ALUR.map((k) => [k, tt("jn." + k)]), nilai: alur })}</div><div id="isi-alur"></div>${catatan(t("iz.alur.urutan"))}${sumber(SUM())}`,
   });
   isiAlur();
-}
-
-/* ---------- penaksir lahan (F65-108): luas per MW isian pengguna karena belum ada data bersumber di repo ---------- */
-function hitungLahan() {
-  const n = (id) => { const v = $(id).value; return v === "" ? NaN : +v; }, mw = n("izMw"), a = n("izMin"), b = n("izMaks");
-  const r = luasLahan(mw, a, b), terbalik = Number.isFinite(a) && Number.isFinite(b) && b < a;
-  $("izLuas").textContent = r == null ? "-" : r.min === r.maks ? `${num(r.min, 1)} ha` : t("iz.lahan.rentang", { min: num(r.min, 1), maks: num(r.maks, 1) });
-  const p = $("izIsi"); p.hidden = r != null; p.textContent = t(terbalik ? "iz.lahan.salah" : "iz.lahan.isi");
-}
-function bagLahan() {
-  const f = (id, k) => `<label class="iz-f"><span>${esc(t("iz.lahan.f." + k))}</span><input id="${id}" type="number" inputmode="decimal" min="0" step="any"></label>`;
-  $("s-lahan").innerHTML = seksi({
-    id: "lahan", ik: "kalkulator", topik: t("iz.lahan.ey"), judul: t("iz.lahan.j"), turunan: true, sub: t("iz.lahan.sub"),
-    isi: `<div class="iz-lahan"><div class="iz-in">${f("izMw", "mw")}${f("izMin", "min")}${f("izMaks", "maks")}</div>
-      <div><dl class="iz-h"><div><dt>${esc(t("iz.lahan.o.luas"))}</dt><dd><b id="izLuas">-</b></dd></div></dl><p id="izIsi" class="jm-bantu" role="status">${esc(t("iz.lahan.isi"))}</p>
-      <p class="jm-bantu"><a href="#alur">${esc(t("iz.lahan.ke_alur"))}</a></p></div></div>${catatan(t("iz.lahan.batas"))}`,
-  });
-  $("lahan").addEventListener("input", hitungLahan);
 }
 
 function bagLead() {
@@ -94,7 +76,7 @@ function bagKlausul() {
   const tinggi = d.klausul.filter((k) => k.risiko_tingkat === "tinggi").length;
   $("s-klausul").innerHTML = seksi({
     id: "klausul", ik: "kunci", topik: tt("kl.topik"), judul: tt("kl.judul", { n: d.klausul.length, k: tinggi }), sub: tt("kl.sub"),
-    isi: `${narasi(tt("kl.narasi"))}<div class="inf-sel">${pilihHtml({ id: "pilih-tingkat", ikon: "peringatan", label: tt("seg.tingkat"), opsi: TINGKAT.map((k) => [k, tt("rt." + k)]), nilai: tingkat })}</div><div id="isi-klausul"></div>${catatan(tt("kl.catatan"))}${butuhDaftar(d.butuh_unduhan, ["ppa"])}${sumber(SUM().slice(0, 1))}`,
+    isi: `${narasi(tt("kl.narasi"))}<div class="inf-sel">${pilihHtml({ id: "pilih-tingkat", ikon: "peringatan", label: tt("seg.tingkat"), opsi: TINGKAT.map((k) => [k, tt("rt." + k)]), nilai: tingkat })}</div><div id="isi-klausul"></div>${catatan(tt("kl.catatan"))}${butuhDaftar(d.butuh_unduhan, ["ppa"])}${sumber(SUM().slice(0, 2))}`,
   });
   isiKlausul();
 }
@@ -105,8 +87,8 @@ function bagMetode() {
 
 async function gambar() {
   ubin();
-  for (const id of ["s-tanya", "s-alur", "s-lahan", "s-lead", "s-klausul", "s-izmetode"]) if (!$(id)) $("izPanel").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
-  bagTanya(); bagAlur(); bagLahan(); bagLead(); bagKlausul(); bagMetode();
+  for (const id of ["s-tanya", "s-alur", "s-lead", "s-klausul", "s-izmetode"]) if (!$(id)) $("izPanel").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
+  bagTanya(); bagAlur(); bagLead(); bagKlausul(); bagMetode();
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
 }
 

@@ -1,0 +1,524 @@
+{
+ "baris": [
+  {
+   "id": "lp-pwcbk-biaya-tarif",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "garis",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Biaya listrik PLN lawan tarif rata-rata, 2012-2022",
+    "en": "PLN supply cost against average tariff, 2012-2022",
+    "zh": "2012至2022年PLN供电成本与平均电价"
+   },
+   "tanya": {
+    "id": "Seberapa jauh tarif rata-rata berada di bawah biaya penyediaan listrik selama 2012 sampai 2022?",
+    "en": "How far was the average tariff below supply cost from 2012 to 2022?",
+    "zh": "2012至2022年平均电价比供电成本低多少？"
+   },
+   "inti": {
+    "id": "selisih biaya dan tarif rata-rata per kWh pada 2022",
+    "en": "gap between cost and average tariff per kWh in 2022",
+    "zh": "2022年每千瓦时成本与平均电价之差"
+   },
+   "satuan": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data 2012 sampai 2022, sumber asal yang tertulis: Statistik PLN. Biaya di sini biaya penyediaan penuh, bukan biaya pokok pembangkitan (BPP) yang dipakai halaman lain platform, jadi keduanya tidak disandingkan.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. Data for 2012-2022 from PLN Statistics as cited. This is the full cost of supply, not the generation cost (BPP) used elsewhere on the platform, so the two are not compared.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。2012至2022年数据，原始来源为PLN统计。此处为完整供电成本，并非本平台其他页面使用的发电成本(BPP)，故不作对比。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 24,
+   "tautan": [
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-pwcbk-subsidi",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Subsidi listrik PLN, 2012-2022",
+    "en": "PLN electricity subsidy, 2012-2022",
+    "zh": "2012至2022年PLN电力补贴"
+   },
+   "tanya": {
+    "id": "Bagaimana besar subsidi listrik berubah selama 2012 sampai 2022?",
+    "en": "How did the electricity subsidy change from 2012 to 2022?",
+    "zh": "2012至2022年电力补贴如何变化？"
+   },
+   "inti": {
+    "id": "subsidi listrik pada 2022",
+    "en": "electricity subsidy in 2022",
+    "zh": "2022年电力补贴"
+   },
+   "satuan": {
+    "id": "Rp triliun",
+    "en": "Rp trillion",
+    "zh": "万亿印尼盾"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data 2012 sampai 2022, sumber asal yang tertulis: Statistik PLN. Nilai rupiah berlaku, tanpa koreksi inflasi. Angka sesudah 2022 tidak ada di laporan ini.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. Data for 2012-2022 from PLN Statistics as cited, in current rupiah. The report has nothing after 2022.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。2012至2022年数据，原始来源为PLN统计，按当年价格印尼盾计。报告不含2022年之后数据。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 24,
+   "tautan": [
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-pwcbk-kapasitas",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Kapasitas pembangkit menurut jenis, 2010-2022",
+    "en": "Generating capacity by type, 2010-2022",
+    "zh": "2010至2022年各类型发电装机"
+   },
+   "tanya": {
+    "id": "Jenis pembangkit mana yang menambah kapasitas paling banyak selama 2010 sampai 2022?",
+    "en": "Which plant type added the most capacity from 2010 to 2022?",
+    "zh": "2010至2022年哪类电厂新增装机最多？"
+   },
+   "inti": {
+    "id": "kapasitas seluruh pembangkit pada 2022",
+    "en": "total generating capacity in 2022",
+    "zh": "2022年全部发电装机"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data 2010 sampai 2022; sumber asal yang tertulis: HEESI 2022 dan RUPTL 2021-2030. Mencakup semua pembangkit termasuk fosil. Total nasional platform untuk 2024 (100.647 MW) tidak ditambahkan ke grafik karena tidak terpecah menurut jenis yang sama.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. Data for 2010-2022 citing HEESI 2022 and RUPTL 2021-2030, all plants including fossil. The platform's 2024 national total (100,647 MW) is not added because it is not split the same way.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。2010至2022年数据，引自HEESI 2022和RUPTL 2021-2030，含化石燃料电厂。本平台2024年全国总量(100,647兆瓦)分类口径不同，未并入图中。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 18,
+   "tautan": [
+    "/sistem"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "lp-pwcbk-cadangan-2022",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Cadangan daya tiap sistem kelistrikan, 2022",
+    "en": "Reserve margin of each power system, 2022",
+    "zh": "2022年各电力系统备用率"
+   },
+   "tanya": {
+    "id": "Sistem listrik mana yang cadangan dayanya paling tipis pada 2022?",
+    "en": "Which power system had the thinnest reserve in 2022?",
+    "zh": "2022年哪个电力系统备用最紧？"
+   },
+   "inti": {
+    "id": "cadangan daya sistem Bangka, paling tipis pada 2022 (Jawa-Bali 10%)",
+    "en": "reserve margin of the Bangka system, the thinnest in 2022 (Java-Bali 10%)",
+    "zh": "邦加系统备用率，2022年最低（爪哇-巴厘为10%）"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data 2022 dari Kementerian ESDM: daya mampu dibandingkan beban puncak. Basis dan pembagian sistemnya berbeda dari neraca daya RUPTL 2025-2034 di platform, jadi tidak boleh dibaca sebagai satu deret. Laporan juga menyebut rata-rata cadangan nasional sekitar 50%.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. 2022 data from the energy ministry: available capacity against peak load. Basis and system boundaries differ from the RUPTL 2025-2034 balance on the platform, so they are not one series. The report also cites a national average of about 50%.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。能矿部2022年数据：可用容量对比峰值负荷。口径和系统划分与本平台的RUPTL 2025-2034电力平衡不同，不能视为同一序列。报告另称全国平均备用率约50%。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 16,
+   "tautan": [
+    "/keandalan",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-pwcbk-kapita-asean",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Konsumsi listrik per orang di negara ASEAN, 2022",
+    "en": "Electricity use per person in ASEAN, 2022",
+    "zh": "2022年东盟各国人均用电量"
+   },
+   "tanya": {
+    "id": "Di mana posisi konsumsi listrik per orang Indonesia di ASEAN pada 2022?",
+    "en": "Where did Indonesia's per-person electricity use rank in ASEAN in 2022?",
+    "zh": "2022年印尼人均用电量在东盟处于什么位置？"
+   },
+   "inti": {
+    "id": "per orang di Indonesia pada 2022",
+    "en": "per person in Indonesia in 2022",
+    "zh": "2022年印尼人均"
+   },
+   "satuan": {
+    "id": "MWh",
+    "en": "MWh",
+    "zh": "兆瓦时"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data 2022; sumber asal yang tertulis: Business Monitor International dan Kementerian ESDM. Angka Thailand, Malaysia, Vietnam, Laos, Filipina, Kamboja, dan Myanmar bertanda estimasi. Brunei tidak ada di figur. Angka Indonesia 2022 sama dengan data platform; platform sudah punya angka lebih baru (1.411 kWh pada 2024 dan 1.584 kWh pada 2025) yang tidak disandingkan karena tahunnya berbeda.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. 2022 data citing Business Monitor International and the energy ministry. Thailand, Malaysia, Vietnam, Laos, Philippines, Cambodia and Myanmar are flagged as estimates; Brunei is absent. Indonesia's 2022 value matches the platform, which also has newer figures (1,411 kWh in 2024, 1,584 kWh in 2025).",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。2022年数据，引自Business Monitor International和能矿部。泰、马、越、老、菲、柬、缅标注为估计值，不含文莱。印尼2022年数值与本平台一致，平台另有新数据(2024年1,411千瓦时，2025年1,584千瓦时)。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 14,
+   "tautan": [
+    "/akses-energi"
+   ]
+  },
+  {
+   "id": "lp-pwcbk-transmisi",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Jaringan transmisi per wilayah dan tegangan, 2022",
+    "en": "Transmission network by region and voltage, 2022",
+    "zh": "2022年各地区各电压等级输电网"
+   },
+   "tanya": {
+    "id": "Seberapa timpang panjang jaringan transmisi antarwilayah pada 2022?",
+    "en": "How uneven was transmission length across regions in 2022?",
+    "zh": "2022年各地区输电线路长度差异多大？"
+   },
+   "inti": {
+    "id": "panjang seluruh transmisi pada 2022",
+    "en": "total transmission length in 2022",
+    "zh": "2022年输电线路总长"
+   },
+   "satuan": {
+    "id": "km sirkuit",
+    "en": "circuit km",
+    "zh": "回路公里"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data 2022 dari Statistik PLN, diolah PwC. Satuan kilometer sirkuit. Kelompok 70 kV ke bawah menggabungkan 25-30 kV dan 70 kV.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. 2022 data from PLN Statistics, compiled by PwC, in circuit kilometres. The 70 kV and below group combines 25-30 kV and 70 kV.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。2022年PLN统计数据，经普华永道整理，单位为回路公里。70千伏及以下合并25-30千伏与70千伏。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 25,
+   "tautan": [
+    "/jaringan",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-pwcbk-bioenergi-bahan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Potensi listrik bioenergi per bahan baku, data 2020",
+    "en": "Bioenergy power potential by feedstock, 2020 data",
+    "zh": "各原料生物质发电潜力（2020年数据）"
+   },
+   "tanya": {
+    "id": "Bahan baku dan wilayah mana yang menyimpan potensi listrik bioenergi terbesar menurut data 2020?",
+    "en": "Which feedstocks and regions held the most bioenergy power potential in the 2020 data?",
+    "zh": "按2020年数据，哪些原料和地区生物质发电潜力最大？"
+   },
+   "inti": {
+    "id": "potensi teknis seluruh bahan baku",
+    "en": "technical potential across all feedstocks",
+    "zh": "全部原料的技术潜力"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Potensi teknis, bukan kapasitas terpasang dan bukan potensi ekonomis. Sumber asal yang tertulis: Renstra EBTKE 2020-2024. Laporan menyebut terpasang baru 1,88 GW. Nusa Tenggara, Maluku, dan Papua digabung sebagai wilayah lain.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. Technical potential, not installed or economic potential, citing the EBTKE strategic plan 2020-2024. The report puts installed capacity at only 1.88 GW. Nusa Tenggara, Maluku and Papua are merged as other regions.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。为技术潜力，并非装机或经济潜力，引自新能源总司2020-2024战略规划。报告称装机仅1.88吉瓦。努沙登加拉、马鲁古和巴布亚合并为其他地区。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 133,
+   "tautan": [
+    "/bioenergi"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "lp-pwcbk-plts-apung",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Potensi PLTS apung per wilayah, data 2020",
+    "en": "Floating solar potential by region, 2020 data",
+    "zh": "各地区漂浮光伏潜力（2020年数据）"
+   },
+   "tanya": {
+    "id": "Di wilayah mana potensi PLTS apung terbesar menurut data PUPR 2020?",
+    "en": "Which region had the most floating solar potential in the 2020 public works data?",
+    "zh": "按2020年公共工程部数据，哪个地区漂浮光伏潜力最大？"
+   },
+   "inti": {
+    "id": "potensi di lima kelompok wilayah",
+    "en": "potential across five region groups",
+    "zh": "五个地区组合计潜力"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Potensi, bukan proyek. Sumber asal yang tertulis: Kementerian PUPR 2020. Platform mencatat angka lain yang lebih baru, sekitar 13,9 GW di bendungan (diberitakan 2025); basisnya berbeda sehingga tidak disandingkan.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. Potential, not projects, citing the public works ministry 2020. The platform records a newer figure of about 13.9 GW on dams (reported 2025) on a different basis, so the two are not compared.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。为潜力而非项目，引自公共工程部2020年数据。本平台另记录较新的水库潜力约13.9吉瓦(2025年报道)，口径不同，不作对比。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 140,
+   "tautan": [
+    "/surya"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "lp-pwcbk-investasi-asing",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Perkiraan modal asing dan lokal energi terbarukan, 2020-2025",
+    "en": "Projected foreign and local renewable capital, 2020-2025",
+    "zh": "2020至2025年可再生能源内外资预测"
+   },
+   "tanya": {
+    "id": "Berapa bagian investasi energi terbarukan 2020 sampai 2025 yang diperkirakan datang dari modal asing?",
+    "en": "What share of 2020-2025 renewable investment was expected from foreign capital?",
+    "zh": "预计2020至2025年可再生能源投资中外资占多少？"
+   },
+   "inti": {
+    "id": "dari perkiraan investasi berasal dari pemodal asing",
+    "en": "of projected investment from foreign investors",
+    "zh": "的预测投资来自外资"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Proyeksi, bukan realisasi. Sumber asal yang tertulis: Tetra Tech, Indonesia Renewable Energy Business Opportunities. Label panas bumi asing di laporan tertulis salah dan dibaca 13.721 juta USD karena cocok dengan totalnya. Laporan juga mencatat realisasi investasi 2022 hanya USD 1,6 miliar dari target USD 3,9 miliar.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. A projection, not actuals, citing Tetra Tech. The foreign geothermal label is mistyped in the report and read as USD 13,721 million to match the total. The report also notes 2022 actual investment of USD 1.6 billion against a USD 3.9 billion target.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。为预测而非实际值，引自Tetra Tech。报告中地热外资标签有误，按合计读作137.21亿美元。报告另称2022年实际投资16亿美元，目标39亿美元。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 116,
+   "tautan": [
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "juta USD",
+    "en": "USD million",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "lp-pwcbk-program-35gw",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "wafel",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Kemajuan program 35 GW per Desember 2022",
+    "en": "Progress of the 35 GW programme, December 2022",
+    "zh": "35吉瓦计划进展（2022年12月）"
+   },
+   "tanya": {
+    "id": "Berapa bagian program pembangkit 35 GW yang sudah beroperasi pada akhir 2022?",
+    "en": "What share of the 35 GW programme was operating at the end of 2022?",
+    "zh": "到2022年底35吉瓦计划中有多少已投运？"
+   },
+   "inti": {
+    "id": "dari program sudah beroperasi pada Desember 2022",
+    "en": "of the programme operating in December 2022",
+    "zh": "的计划装机已于2022年12月投运"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data Desember 2022 dari Kementerian ESDM. Program diluncurkan 2015. Persentase dibulatkan di sumbernya sehingga jumlahnya 101. Halaman yang sama juga menyebut kapasitas beroperasi 16.595 MW (swasta 11.897, PLN 4.698), tidak cocok dengan 10,5 GW di grafik. Status sesudah 2022 tidak ada di laporan ini.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. December 2022 data from the energy ministry; the programme was launched in 2015. Source percentages are rounded and add to 101. The same page also cites 16,595 MW operating (private 11,897, PLN 4,698), which does not match the 10.5 GW in the chart. The report has no later status.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。能矿部2022年12月数据，计划于2015年启动。原始百分比经四舍五入，合计101。同页另称已投运16,595兆瓦(民营11,897，PLN 4,698)，与图中10.5吉瓦不一致。报告不含之后进展。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 80,
+   "tautan": [
+    "/sistem",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-pwcbk-porsi-swasta",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Jatah PLN dan swasta dalam rencana RUPTL 2021-2030",
+    "en": "PLN and private shares in the RUPTL 2021-2030 plan",
+    "zh": "RUPTL 2021-2030中PLN与民营份额"
+   },
+   "tanya": {
+    "id": "Berapa bagian tambahan pembangkit yang dalam RUPTL 2021-2030 dijatahkan kepada swasta?",
+    "en": "What share of new capacity did RUPTL 2021-2030 allot to private producers?",
+    "zh": "RUPTL 2021-2030将多少新增装机分配给民营发电商？"
+   },
+   "inti": {
+    "id": "dari tambahan rencana dijatahkan kepada swasta",
+    "en": "of planned additions allotted to private producers",
+    "zh": "的规划新增装机分配给民营"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Rencana lama yang sudah digantikan RUPTL 2025-2034; tampil sebagai riwayat. Mencakup semua jenis pembangkit termasuk fosil, total 40.575 MW, sehingga tidak sebanding dengan tambahan terbarukan RUPTL 2025-2034 di platform.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. A superseded plan (replaced by RUPTL 2025-2034), shown as history. It covers all plant types including fossil, 40,575 MW in total, so it is not comparable with the platform's RUPTL 2025-2034 renewable additions.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。该规划已被RUPTL 2025-2034取代，仅作历史展示。含化石燃料在内的全部类型共40,575兆瓦，与本平台RUPTL 2025-2034可再生能源新增量不可比。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 77,
+   "tautan": [
+    "/sistem"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "lp-pwcbk-gas-pipa-asean",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_buku.json"
+   ],
+   "judul": {
+    "id": "Harga gas pipa lima negara ASEAN, sekitar 2017",
+    "en": "Piped gas prices in five ASEAN countries, circa 2017",
+    "zh": "东盟五国管道气价格（约2017年）"
+   },
+   "tanya": {
+    "id": "Bagian mana dari harga gas pipa Indonesia yang lebih mahal daripada tetangganya sekitar 2017?",
+    "en": "Which part of Indonesia's piped gas price was higher than its neighbours' around 2017?",
+    "zh": "约2017年印尼管道气价格的哪一部分高于邻国？"
+   },
+   "inti": {
+    "id": "biaya angkut gas pipa Indonesia sekitar 2017",
+    "en": "Indonesia's pipeline transport cost around 2017",
+    "zh": "约2017年印尼管道输气费"
+   },
+   "satuan": {
+    "id": "USD/MMBtu",
+    "en": "USD/MMBtu",
+    "zh": "美元/百万英热"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, edisi 7, terbit Agustus 2023. Data sekitar 2017; sumber asal yang tertulis: paparan operator hulu migas dan analisis PwC. Angka ini dari sebelum batas harga gas untuk industri tertentu (2020), jadi bukan keadaan sekarang dan tidak disandingkan dengan harga di modul gas.",
+    "en": "PwC Indonesia, Power in Indonesia: Investment and Taxation Guide, 7th edition, August 2023. Data from around 2017 citing an upstream operator presentation and PwC analysis, before the 2020 price cap for selected industries, so not current and not compared with the gas module.",
+    "zh": "普华永道印尼《Power in Indonesia: Investment and Taxation Guide》第7版，2023年8月。约2017年数据，引自上游运营商报告和普华永道分析，早于2020年特定行业气价上限，不代表现状，也不与天然气模块对比。"
+   },
+   "laporan": "pwc-power-guide-2023",
+   "hlm": 92,
+   "tautan": [
+    "/gas"
+   ]
+  }
+ ]
+}

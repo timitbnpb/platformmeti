@@ -3,7 +3,7 @@
  "periode": "2026-T1",
  "mulai": "2026-01-01",
  "akhir": "2026-03-31",
- "dibekukan": "2026-11-08",
+ "dibekukan": "2026-11-07",
  "berjalan": false,
  "sebelumnya": "2025-T4",
  "ambang": {
@@ -20,7 +20,7 @@
     "sumber": {
      "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
      "url": "https://github.com/owid/energy-data",
-     "tanggal": "2026-11-08"
+     "tanggal": "2026-12-25"
     }
    },
    "arah": "turun",
@@ -99,44 +99,22 @@
   {
    "kode": "kapasitas",
    "angka": {
-    "nilai": 13856,
+    "nilai": 15162,
     "satuan": "mw",
-    "label": "2024",
+    "label": "2025",
     "sumber": {
-     "judul": "Statistik Ketenagalistrikan Tahun 2024",
-     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
-     "tanggal": "2026-11-08"
+     "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026-12-25"
     }
    },
-   "arah": "naik",
-   "alasan": null,
-   "banding": {
-    "sebelum": 13313,
-    "label_sebelum": "2023",
-    "sekarang": 13856,
-    "label_sekarang": "2024",
-    "persen": 4.1
-   },
+   "arah": null,
+   "alasan": "tak_sebanding",
+   "banding": null,
    "seri": [
     {
-     "t": 2020,
-     "v": 10458
-    },
-    {
-     "t": 2021,
-     "v": 11531
-    },
-    {
-     "t": 2022,
-     "v": 12585
-    },
-    {
-     "t": 2023,
-     "v": 13312.51
-    },
-    {
-     "t": 2024,
-     "v": 13855.76
+     "t": 2025,
+     "v": 15162
     }
    ],
    "jumlah_peristiwa": 3,
@@ -164,7 +142,7 @@
   {
    "kode": "pengadaan",
    "angka": {
-    "nilai": 0,
+    "nilai": 1,
     "satuan": "tahap",
     "label": "2026-T1",
     "sumber": {
@@ -173,28 +151,35 @@
      "tanggal": "2026-11-07"
     }
    },
-   "arah": "turun",
+   "arah": "tetap",
    "alasan": null,
    "banding": {
     "sebelum": 2,
     "label_sebelum": "2025-T4",
-    "sekarang": 0,
+    "sekarang": 1,
     "label_sekarang": "2026-T1"
    },
    "seri": null,
-   "jumlah_peristiwa": 0,
-   "peristiwa": []
+   "jumlah_peristiwa": 1,
+   "peristiwa": [
+    {
+     "tanggal": "2026-01-08",
+     "judul": "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu): Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.",
+     "url": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
+     "sumber": "Kontan"
+    }
+   ]
   },
   {
    "kode": "regulasi",
    "angka": {
-    "nilai": 6,
+    "nilai": 5,
     "satuan": "aturan",
     "label": "2026-T1",
     "sumber": {
      "judul": null,
      "url": "/regulasi",
-     "tanggal": "2026-11-08"
+     "tanggal": "2026-12-25"
     }
    },
    "arah": "turun",
@@ -202,15 +187,15 @@
    "banding": {
     "sebelum": 12,
     "label_sebelum": "2025-T4",
-    "sekarang": 6,
+    "sekarang": 5,
     "label_sekarang": "2026-T1"
    },
    "seri": null,
-   "jumlah_peristiwa": 6,
+   "jumlah_peristiwa": 5,
    "peristiwa": [
     {
      "tanggal": "2026-03-16",
-     "judul": "Pemanfaatan dan pembagian bonus produksi panas bumi",
+     "judul": "Pemanfaatan dan Pembagian Bonus Produksi Panas Bumi",
      "url": "https://peraturan.bpk.go.id/Details/350217",
      "sumber": "Pemerintah Kabupaten Bondowoso"
     },
@@ -231,12 +216,6 @@
      "judul": "Sistem Proteksi Fisik Instalasi Nuklir dan Bahan Nuklir",
      "url": "https://peraturan.bpk.go.id/Details/344440",
      "sumber": "Badan Pengawas Tenaga Nuklir"
-    },
-    {
-     "tanggal": "2026-01-12",
-     "judul": "Sistem Proteksi Fisik Instalasi Nuklir dan Bahan Nuklir",
-     "url": "https://peraturan.bpk.go.id/Details/349123",
-     "sumber": "Badan Tenaga Nuklir Nasional"
     },
     {
      "tanggal": "2026-01-05",

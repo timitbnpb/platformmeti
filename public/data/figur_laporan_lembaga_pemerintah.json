@@ -1,0 +1,1014 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-jetp-investasi-fokus": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Terbarukan yang bisa diatur",
+       "en": "Dispatchable renewables",
+       "zh": "可调度可再生能源"
+      },
+      "v": 49.2
+     },
+     {
+      "label": {
+       "id": "Surya dan bayu",
+       "en": "Solar and wind",
+       "zh": "太阳能与风能"
+      },
+      "v": 25.7
+     },
+     {
+      "label": {
+       "id": "Transmisi dan jaringan",
+       "en": "Transmission and grid",
+       "zh": "输电与电网"
+      },
+      "v": 19.7
+     },
+     {
+      "label": {
+       "id": "Penghentian terkelola PLTU",
+       "en": "Managed coal phase-out",
+       "zh": "煤电有序退出"
+      },
+      "v": 1.3
+     },
+     {
+      "label": {
+       "id": "Pensiun dini PLTU",
+       "en": "Early coal retirement",
+       "zh": "煤电提前退役"
+      },
+      "v": 1.1
+     },
+     {
+      "label": {
+       "id": "Kajian transisi berkeadilan",
+       "en": "Just transition assessment",
+       "zh": "公正转型评估"
+      },
+      "v": 0.2
+     }
+    ],
+    "ringkas": {
+     "nilai": 97.3
+    }
+   }
+  },
+  "lp-jetp-pekerjaan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Transmisi dan jaringan",
+       "en": "Transmission and grid",
+       "zh": "输电与电网"
+      },
+      "v": 226.3
+     },
+     {
+      "label": {
+       "id": "PLTS",
+       "en": "Solar plants",
+       "zh": "太阳能电站"
+      },
+      "v": 97.0
+     },
+     {
+      "label": {
+       "id": "PLTA",
+       "en": "Hydro plants",
+       "zh": "水电站"
+      },
+      "v": 24.2
+     },
+     {
+      "label": {
+       "id": "PLTB",
+       "en": "Wind farms",
+       "zh": "风电场"
+      },
+      "v": 23.7
+     },
+     {
+      "label": {
+       "id": "Pembangkit biomassa",
+       "en": "Biomass plants",
+       "zh": "生物质电厂"
+      },
+      "v": 7.1
+     },
+     {
+      "label": {
+       "id": "PLTP",
+       "en": "Geothermal plants",
+       "zh": "地热电站"
+      },
+      "v": 4.7
+     }
+    ],
+    "ringkas": {
+     "nilai": 383.0
+    }
+   }
+  },
+  "lp-jetp-janji-publik": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Dana ETM",
+       "en": "ETM funds",
+       "zh": "ETM（CIF与多边银行）"
+      },
+      "lunak": 1999,
+      "komersial": 540,
+      "hibah": 20,
+      "ekuitas": 0,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "lunak": 0,
+      "komersial": 1000,
+      "hibah": 66.7,
+      "ekuitas": 0,
+      "jamin": 1000,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "lunak": 1700,
+      "komersial": 0,
+      "hibah": 0,
+      "ekuitas": 0,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "lunak": 1474.5,
+      "komersial": 0,
+      "hibah": 167.2,
+      "ekuitas": 9.5,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Inggris",
+       "en": "United Kingdom",
+       "zh": "英国"
+      },
+      "lunak": 0,
+      "komersial": 50,
+      "hibah": 0,
+      "ekuitas": 25,
+      "jamin": 1000,
+      "lain": 75
+     },
+     {
+      "label": {
+       "id": "Uni Eropa",
+       "en": "European Union",
+       "zh": "欧盟"
+      },
+      "lunak": 1091.1,
+      "komersial": 0,
+      "hibah": 29.6,
+      "ekuitas": 0,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Prancis",
+       "en": "France",
+       "zh": "法国"
+      },
+      "lunak": 540.5,
+      "komersial": 0,
+      "hibah": 0,
+      "ekuitas": 0,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Italia",
+       "en": "Italy",
+       "zh": "意大利"
+      },
+      "lunak": 0,
+      "komersial": 0,
+      "hibah": 0,
+      "ekuitas": 0,
+      "jamin": 0,
+      "lain": 270.3
+     },
+     {
+      "label": {
+       "id": "Norwegia",
+       "en": "Norway",
+       "zh": "挪威"
+      },
+      "lunak": 0,
+      "komersial": 0,
+      "hibah": 0,
+      "ekuitas": 250,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Denmark",
+       "en": "Denmark",
+       "zh": "丹麦"
+      },
+      "lunak": 60,
+      "komersial": 0,
+      "hibah": 1.9,
+      "ekuitas": 100,
+      "jamin": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Kanada",
+       "en": "Canada",
+       "zh": "加拿大"
+      },
+      "lunak": 81.4,
+      "komersial": 0,
+      "hibah": 10,
+      "ekuitas": 0,
+      "jamin": 0,
+      "lain": 0
+     }
+    ],
+    "seri": [
+     {
+      "k": "lunak",
+      "nama": {
+       "id": "Pinjaman lunak",
+       "en": "Concessional loan",
+       "zh": "优惠贷款"
+      }
+     },
+     {
+      "k": "komersial",
+      "nama": {
+       "id": "Pinjaman non-lunak",
+       "en": "Non-concessional loan",
+       "zh": "非优惠贷款"
+      }
+     },
+     {
+      "k": "hibah",
+      "nama": {
+       "id": "Hibah dan bantuan teknis",
+       "en": "Grants and TA",
+       "zh": "赠款与技术援助"
+      }
+     },
+     {
+      "k": "ekuitas",
+      "nama": {
+       "id": "Penyertaan modal",
+       "en": "Equity",
+       "zh": "股权"
+      }
+     },
+     {
+      "k": "jamin",
+      "nama": {
+       "id": "Jaminan bank pembangunan",
+       "en": "MDB guarantee",
+       "zh": "多边银行担保"
+      }
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Belum ditentukan",
+       "en": "To be defined",
+       "zh": "待定"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 11.6
+    }
+   }
+  },
+  "lp-dea-lcoe-2023-2050": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "PLTN (PWR)",
+       "en": "Nuclear (PWR)",
+       "zh": "核电（压水堆）"
+      },
+      "a": 161,
+      "b": 126
+     },
+     {
+      "label": {
+       "id": "Biomassa",
+       "en": "Biomass",
+       "zh": "生物质"
+      },
+      "a": 119,
+      "b": 106
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "a": 87,
+      "b": 79
+     },
+     {
+      "label": {
+       "id": "PLTA",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "a": 60,
+      "b": 53
+     },
+     {
+      "label": {
+       "id": "PLTS darat",
+       "en": "Ground solar",
+       "zh": "地面光伏"
+      },
+      "a": 62,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "PLTS terapung",
+       "en": "Floating solar",
+       "zh": "漂浮光伏"
+      },
+      "a": 75,
+      "b": 28
+     },
+     {
+      "label": {
+       "id": "Bayu darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "a": 92,
+      "b": 42
+     },
+     {
+      "label": {
+       "id": "Bayu lepas pantai",
+       "en": "Offshore wind",
+       "zh": "海上风电"
+      },
+      "a": 189,
+      "b": 111
+     },
+     {
+      "label": {
+       "id": "Bayu terapung",
+       "en": "Floating wind",
+       "zh": "漂浮式风电"
+      },
+      "a": 272,
+      "b": 115
+     }
+    ],
+    "kepA": {
+     "id": "2023",
+     "en": "2023",
+     "zh": "2023年"
+    },
+    "kepB": {
+     "id": "2050 (proyeksi)",
+     "en": "2050 (projection)",
+     "zh": "2050年（预测）"
+    },
+    "ringkas": {
+     "nilai": 157
+    }
+   }
+  },
+  "lp-dea-modal-rentang": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "PLTS skala besar",
+       "en": "Utility-scale solar",
+       "zh": "大型光伏"
+      },
+      "a": 0.7,
+      "t": 0.79,
+      "b": 1.2
+     },
+     {
+      "label": {
+       "id": "PLTS terapung",
+       "en": "Floating solar",
+       "zh": "漂浮光伏"
+      },
+      "a": 0.83,
+      "t": 0.89,
+      "b": 1.43
+     },
+     {
+      "label": {
+       "id": "PLTS atap",
+       "en": "Rooftop solar",
+       "zh": "屋顶光伏"
+      },
+      "a": 1.15,
+      "t": 1.32,
+      "b": 2.0
+     },
+     {
+      "label": {
+       "id": "PLTB darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "a": 1.2,
+      "t": 1.5,
+      "b": 2.35
+     },
+     {
+      "label": {
+       "id": "PLTB lepas pantai",
+       "en": "Offshore wind",
+       "zh": "海上风电"
+      },
+      "a": 2.4,
+      "t": 3.5,
+      "b": 3.7
+     },
+     {
+      "label": {
+       "id": "PLTA besar",
+       "en": "Large hydro",
+       "zh": "大型水电"
+      },
+      "a": 1.65,
+      "t": 2.08,
+      "b": 2.25
+     },
+     {
+      "label": {
+       "id": "PLTMH",
+       "en": "Mini and micro hydro",
+       "zh": "微小水电"
+      },
+      "a": 1.2,
+      "t": 2.7,
+      "b": 4.0
+     },
+     {
+      "label": {
+       "id": "Panas bumi besar",
+       "en": "Large geothermal",
+       "zh": "大型地热"
+      },
+      "a": 2.7,
+      "t": 4.0,
+      "b": 5.75
+     },
+     {
+      "label": {
+       "id": "Biomassa skala kecil",
+       "en": "Small biomass",
+       "zh": "小型生物质"
+      },
+      "a": 1.3,
+      "t": 2.0,
+      "b": 2.25
+     },
+     {
+      "label": {
+       "id": "PLTU superkritis",
+       "en": "Supercritical coal",
+       "zh": "超临界煤电"
+      },
+      "a": 1.05,
+      "t": 1.4,
+      "b": 1.75
+     },
+     {
+      "label": {
+       "id": "PLTGU",
+       "en": "Combined cycle gas",
+       "zh": "燃气联合循环"
+      },
+      "a": 0.65,
+      "t": 0.69,
+      "b": 1.0
+     }
+    ],
+    "tengahNama": {
+     "id": "Nilai tengah",
+     "en": "Central value",
+     "zh": "中值"
+    },
+    "ringkas": {
+     "nilai": 0.79
+    }
+   }
+  },
+  "lp-klhk-aksi-emisi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Biodiesel",
+       "en": "Biodiesel",
+       "zh": "生物柴油"
+      },
+      "v": 31.96
+     },
+     {
+      "label": {
+       "id": "PLT biomassa",
+       "en": "Biomass power",
+       "zh": "生物质发电"
+      },
+      "v": 20.35
+     },
+     {
+      "label": {
+       "id": "Manajemen energi",
+       "en": "Energy management",
+       "zh": "能源管理"
+      },
+      "v": 18.16
+     },
+     {
+      "label": {
+       "id": "Konversi minyak tanah ke LPG",
+       "en": "Kerosene to LPG",
+       "zh": "煤油改LPG"
+      },
+      "v": 14.74
+     },
+     {
+      "label": {
+       "id": "Peralatan rumah tangga hemat",
+       "en": "Efficient appliances",
+       "zh": "节能家电"
+      },
+      "v": 11.93
+     },
+     {
+      "label": {
+       "id": "PLTU superkritis",
+       "en": "Supercritical coal",
+       "zh": "超临界煤电"
+      },
+      "v": 9.51
+     },
+     {
+      "label": {
+       "id": "PLTP",
+       "en": "Geothermal power",
+       "zh": "地热发电"
+      },
+      "v": 6.47
+     },
+     {
+      "label": {
+       "id": "Pembangkit gas baru",
+       "en": "New gas plants",
+       "zh": "新建燃气电厂"
+      },
+      "v": 5.06
+     },
+     {
+      "label": {
+       "id": "PLTA",
+       "en": "Large hydro",
+       "zh": "大型水电"
+      },
+      "v": 4.94
+     },
+     {
+      "label": {
+       "id": "PLTM",
+       "en": "Mini hydro",
+       "zh": "小水电"
+      },
+      "v": 4.66
+     }
+    ],
+    "ringkas": {
+     "nilai": 143.16
+    }
+   }
+  },
+  "lp-esdm-investasi-ebtke": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2020",
+      "pb": 730,
+      "bio": 110,
+      "aneka": 540,
+      "kons": 10
+     },
+     {
+      "label": "2021",
+      "pb": 730,
+      "bio": 340,
+      "aneka": 480,
+      "kons": 10
+     },
+     {
+      "label": "2022",
+      "pb": 620,
+      "bio": 200,
+      "aneka": 810,
+      "kons": 20
+     },
+     {
+      "label": "2023",
+      "pb": 610,
+      "bio": 220,
+      "aneka": 620,
+      "kons": 30
+     },
+     {
+      "label": "2024",
+      "pb": 750,
+      "bio": 90,
+      "aneka": 910,
+      "kons": 20
+     },
+     {
+      "label": "2025",
+      "pb": 1159.9,
+      "bio": 267.1,
+      "aneka": 865.5,
+      "kons": 22.1
+     }
+    ],
+    "seri": [
+     {
+      "k": "pb",
+      "w": 2,
+      "nama": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      }
+     },
+     {
+      "k": "bio",
+      "w": 1,
+      "nama": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物质能"
+      }
+     },
+     {
+      "k": "aneka",
+      "w": 6,
+      "nama": {
+       "id": "Air, surya, bayu, dan lain",
+       "en": "Hydro, solar, wind, other",
+       "zh": "水光风及其他"
+      }
+     },
+     {
+      "k": "kons",
+      "nama": {
+       "id": "Konservasi energi",
+       "en": "Energy conservation",
+       "zh": "节能"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 2314.68
+    }
+   }
+  },
+  "lp-pln-biaya-operasi-kwh": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "PLTA",
+      "tot": 312.85,
+      "bb": 47.57,
+      "rawat": 48.61,
+      "susut": 186.29,
+      "lain": 30.38
+     },
+     {
+      "label": "PLTU",
+      "tot": 930.13,
+      "bb": 715.05,
+      "rawat": 73.14,
+      "susut": 121.69,
+      "lain": 20.25
+     },
+     {
+      "label": "PLTD",
+      "tot": 5669.65,
+      "bb": 5043.74,
+      "rawat": 404.56,
+      "susut": 150.0,
+      "lain": 71.35
+     },
+     {
+      "label": "PLTG",
+      "tot": 5305.48,
+      "bb": 4895.06,
+      "rawat": 199.13,
+      "susut": 174.0,
+      "lain": 37.29
+     },
+     {
+      "label": "PLTP",
+      "tot": 1258.51,
+      "bb": 1052.05,
+      "rawat": 31.66,
+      "susut": 126.99,
+      "lain": 47.81
+     },
+     {
+      "label": "PLTGU",
+      "tot": 445.11,
+      "bb": 209.8,
+      "rawat": 31.31,
+      "susut": 178.01,
+      "lain": 25.99
+     },
+     {
+      "label": "PLTS",
+      "tot": 13973.66,
+      "bb": 0.28,
+      "rawat": 4809.44,
+      "susut": 7378.58,
+      "lain": 1785.36
+     }
+    ],
+    "kolom": [
+     {
+      "k": "tot",
+      "judul": {
+       "id": "Total",
+       "en": "Total",
+       "zh": "合计"
+      },
+      "d": 0
+     },
+     {
+      "k": "bb",
+      "judul": {
+       "id": "Bahan bakar",
+       "en": "Fuel",
+       "zh": "燃料"
+      },
+      "d": 0
+     },
+     {
+      "k": "rawat",
+      "judul": {
+       "id": "Perawatan",
+       "en": "Maintenance",
+       "zh": "维护"
+      },
+      "d": 0
+     },
+     {
+      "k": "susut",
+      "judul": {
+       "id": "Penyusutan",
+       "en": "Depreciation",
+       "zh": "折旧"
+      },
+      "d": 0
+     },
+     {
+      "k": "lain",
+      "judul": {
+       "id": "Lainnya",
+       "en": "Other",
+       "zh": "其他"
+      },
+      "d": 0
+     }
+    ],
+    "ringkas": {
+     "nilai": 312.85
+    }
+   }
+  },
+  "lp-pln-susut-jaringan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2016",
+      "t": 2.29,
+      "d": 7.19
+     },
+     {
+      "label": "2017",
+      "t": 2.39,
+      "d": 6.53
+     },
+     {
+      "label": "2018",
+      "t": 2.32,
+      "d": 7.37
+     },
+     {
+      "label": "2019",
+      "t": 2.26,
+      "d": 7.24
+     },
+     {
+      "label": "2020",
+      "t": 2.08,
+      "d": 7.22
+     },
+     {
+      "label": "2021",
+      "t": 1.97,
+      "d": 6.77
+     },
+     {
+      "label": "2022",
+      "t": 1.92,
+      "d": 6.94
+     },
+     {
+      "label": "2023",
+      "t": 2.01,
+      "d": 6.71
+     },
+     {
+      "label": "2024",
+      "t": 2.03,
+      "d": 6.65
+     },
+     {
+      "label": "2025",
+      "t": 1.94,
+      "d": 6.38
+     }
+    ],
+    "seri": [
+     {
+      "k": "d",
+      "nama": {
+       "id": "Distribusi",
+       "en": "Distribution",
+       "zh": "配电"
+      }
+     },
+     {
+      "k": "t",
+      "nama": {
+       "id": "Transmisi",
+       "en": "Transmission",
+       "zh": "输电"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 6.38
+    }
+   }
+  },
+  "lp-giz-hidrogen-pupuk": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Pupuk Kaltim, Bontang",
+      "v": 485
+     },
+     {
+      "label": "Pusri, Palembang",
+      "v": 324
+     },
+     {
+      "label": "Petrokimia, Gresik",
+      "v": 196
+     },
+     {
+      "label": "Iskandar Muda, Aceh",
+      "v": 134
+     },
+     {
+      "label": "Kujang, Cikampek",
+      "v": 117
+     }
+    ],
+    "ringkas": {
+     "nilai": 1256
+    }
+   }
+  },
+  "lp-dea-potensi-ntb": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "PLTS",
+       "en": "Solar",
+       "zh": "太阳能"
+      },
+      "sbw": 9628,
+      "lbk": 1000
+     },
+     {
+      "label": {
+       "id": "Bayu darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "sbw": 1667,
+      "lbk": 938
+     },
+     {
+      "label": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物质能"
+      },
+      "sbw": 19,
+      "lbk": 297
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "sbw": 75,
+      "lbk": 100
+     },
+     {
+      "label": {
+       "id": "Air",
+       "en": "Hydro",
+       "zh": "水能"
+      },
+      "sbw": 26,
+      "lbk": 26
+     },
+     {
+      "label": {
+       "id": "Sampah kota",
+       "en": "Municipal waste",
+       "zh": "城市垃圾"
+      },
+      "sbw": 0,
+      "lbk": 32
+     }
+    ],
+    "seri": [
+     {
+      "k": "sbw",
+      "nama": "Sumbawa"
+     },
+     {
+      "k": "lbk",
+      "nama": "Lombok"
+     }
+    ],
+    "ringkas": {
+     "nilai": 9628
+    }
+   }
+  }
+ }
+}

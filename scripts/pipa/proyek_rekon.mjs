@@ -11,8 +11,9 @@ const PETA = { surya: 'surya', hidro: 'hidro', panas_bumi: 'panas-bumi' };   // 
 const bulat1 = (x) => Math.round(x * 10) / 10;
 
 // Sumber angka nasional tiap teknologi: diambil dari naskah topik (kunci "kapasitas ... terpasang" + registri sumber), lengkap dengan URL dan tahun data.
+const kunciKapasitas = (topik) => (topik?.kunci ?? []).find((x) => /kapasitas/i.test(x.label?.id ?? '') && /terpasang/i.test(x.label?.id ?? ''));
 export function sumberNasional(topik) {
-  const k = (topik.kunci ?? []).find((x) => /kapasitas/i.test(x.label?.id ?? '') && /terpasang/i.test(x.label?.id ?? ''));
+  const k = kunciKapasitas(topik);
   const reg = Array.isArray(topik.sumber) ? topik.sumber.find((x) => x.id === k?.sumber) : topik.sumber?.[k?.sumber];
   if (!k || !reg?.url) return null;
   return { penerbit: reg.penerbit, judul: reg.judul, url: reg.url, tahun_data: Number(k.deret?.at(-1)?.[0]) || null, diambil: reg.tanggal, lisensi: reg.lisensi };
@@ -22,13 +23,20 @@ export function bangun(terpadu, lama, konsistensi, topik = {}) {
   const tanpa = (f) => baris.filter(f).length;
   const kap = (tek) => baris.filter((r) => r.tek === tek && r.status === 'beroperasi').reduce((s, r) => s + (r.mw || 0), 0);
   const tekMap = {};
-  for (const w of konsistensi.peringatan.angka_bertentangan) {
-    const tek = PETA[w.topik]; if (!tek) continue;
+  for (const [t, tek] of Object.entries(PETA)) {
+    // semua teknologi direkonsiliasi, juga yang selisihnya sudah di bawah ambang peringatan konsistensi (dipakai besaran.json)
+    let w = konsistensi.peringatan.angka_bertentangan.find((x) => x.topik === t);
+    if (!w) {
+      const k = kunciKapasitas(topik[t]); if (k?.satuan?.id !== 'MW') continue;
+      const lamaMw = lama.baris.filter((p) => p.teknologi === tek && (p.status ?? []).some((s) => s.nilai === 'beroperasi'))
+        .reduce((s, p) => s + (Number((p.kapasitas ?? []).find((x) => x.satuan === 'MW' || x.satuan === 'MWp')?.nilai) || 0), 0);
+      w = { nilai_topik_mw: k.nilai, label: k.label.id, proyek_beroperasi_mw: Math.round(lamaMw) };
+    }
     const terlacak = kap(tek), nasional = w.nilai_topik_mw;
     tekMap[tek] = {
       nasional_mw: nasional, terlacak_mw: bulat1(terlacak), cakupan_persen: nasional ? bulat1(Math.min(100, terlacak / nasional * 100)) : null,
       melebihi: terlacak > nasional, sisa_mw: bulat1(Math.max(0, nasional - terlacak)), label_nasional: w.label,
-      proyek_json_lama_mw: w.proyek_beroperasi_mw, sumber_nasional: topik[w.topik] ? sumberNasional(topik[w.topik]) : null,
+      proyek_json_lama_mw: w.proyek_beroperasi_mw, sumber_nasional: topik[t] ? sumberNasional(topik[t]) : null,
     };
   }
   return {

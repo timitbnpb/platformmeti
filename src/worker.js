@@ -272,7 +272,7 @@ async function halaman(req, env, url, akun) {
     return new Response(null, { status: 301, headers: { location: ke + (q.size ? "?" + q : "") + (hash ? "#" + hash : "") } });
   }
   // /sektor?id=<id> (rincian satu sektor) dialihkan ke /direktori; /sektor tanpa id tetap peta sektor.
-  if (path === "/sektor" && url.searchParams.has("id") && (req.method === "GET" || req.method === "HEAD")) return new Response(null, { status: 301, headers: { location: "/direktori" } });
+  if (path === "/sektor" && url.searchParams.has("id") && (req.method === "GET" || req.method === "HEAD")) return new Response(null, { status: 301, headers: { location: "/direktori?sektor=" + encodeURIComponent(url.searchParams.get("id")) } });
   for (const k of TERKUNCI) {
     if (!k.re.test(path)) continue;
     if (k.peran && !k.peran.includes(akun.peran)) return halamanPrivat(new Response("Dilarang", { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } }));
@@ -412,6 +412,7 @@ export default {
     }
     res = new Response(res.body, res);
     if (!res.headers.has("x-content-type-options")) res.headers.set("x-content-type-options", "nosniff");
+    if (!res.headers.has("strict-transport-security")) res.headers.set("strict-transport-security", "max-age=31536000; includeSubDomains");
     res.headers.set("x-permintaan", idMinta);
     // Lalu lintas orang vs AI: dihitung sebelum gerbang masuk berlaku (bot yang menabrak /masuk tetap tercatat); galat tak pernah mengganggu respons.
     ctx?.waitUntil?.(catatHit(env, req, res.status).catch((e) => console.error("lalin", e?.message)));

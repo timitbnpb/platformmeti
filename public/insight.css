@@ -26,7 +26,7 @@ article.jm-ins-kartu[data-belum]{min-height:360px}
 .jm-ins-t2{fill:var(--data3)}
 .jm-ins-bagian{scroll-margin-top:calc(var(--top) + 56px)}
 
-/* kartu "exhibit" (anatomi Posko Karhutla): kepala bergradasi, badan grafik, kaki */
+/* kartu "exhibit": kepala bergradasi, badan grafik, kaki */
 article.jm-ins-kartu{padding:0;overflow:hidden;gap:0}
 .jm-ex-hd{position:relative;padding:18px 22px 14px;background:linear-gradient(180deg,var(--surface),color-mix(in srgb,var(--surface) 40%,var(--card)));border-bottom:1px solid var(--line)}
 .jm-ex-ey{display:inline-block;margin-bottom:8px;padding:3px 9px;border-radius:var(--r-pil);background:var(--soft-hijau);font:700 var(--t-label)/var(--lh-rapat) var(--font);letter-spacing:normal;text-transform:none}

@@ -55,7 +55,7 @@ export function bangun() {
       id: 'masukan-ruu-ebet', jenis: 'masukan', tanggal: kons.posisi_meti.tanggal,
       judul: dua('Masukan METI untuk RUU EBET: 22 butir dalam 5 pilar', 'METI input on the EBET Bill: 22 points in 5 pillars'),
       ringkas: dua(kons.posisi_ringkas, '22 core points in 5 pillars were presented by METI at the audience/public hearing (RDPU) with Commission XII of the DPR RI.'),
-      butir: ps.length, pembuat: 'METI', sumber: sumberMasukan.url ? { url: sumberMasukan.url, label: sumberMasukan.label } : { url: '/regulasi#konsultasi', label: 'Arsip METI' }, buka: '/regulasi#konsultasi',
+      butir: ps.length, pembuat: 'METI', sumber: sumberMasukan.url ? { url: sumberMasukan.url, label: sumberMasukan.label || 'Sumber berita' } : { url: '/regulasi#konsultasi', label: 'Arsip METI' }, buka: '/regulasi#konsultasi',
       terkait, halaman: halamanDari(terkait, ['beranda']),
     });
   }
@@ -104,11 +104,20 @@ export function bangun() {
     }
   }
 
+  // 6. Kegiatan METI yang terbit di situs METI (bukan siaran pers, bukan liputan media)
+  for (const s of [...siar.values()].filter((x) => x.jenis === 'liputan_kegiatan' && /^https:\/\/metiires\.or\.id\//.test(x.url_sumber) && x.tanggal >= '2026-10-01')) {
+    const terkait = urut([...(s.topik || []).filter((k) => /^(surya|bayu|hidro|panas-bumi|bioenergi|biomassa-sampah|penyimpanan|hidrogen|nuklir)$/.test(k)).map((k) => T('tek', k)), T('bidang', 'komunikasi')]);
+    tambah({
+      id: 'kegiatan-' + s.id.slice(0, 40), jenis: 'kegiatan', tanggal: s.tanggal, judul: dua(s.judul), ringkas: dua(potong(s.ringkasan)),
+      pembuat: 'METI', sumber: { url: s.url_sumber, label: 'metiires.or.id' }, buka: '/siaran-pers/' + s.id, terkait, halaman: halamanDari(terkait),
+    });
+  }
+
   baris.sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.id.localeCompare(b.id));
   return {
     lapis: 'publik', dibangun_pada: '2026-11-09', jumlah: baris.length, baris,
     catatan: 'Hanya dokumen dan pernyataan METI yang sudah publik, tiap butir dengan tanggal dan tautan sumber. Dokumen internal METI tidak dimuat; posisi METI hanya butir 1-22 (RDPU Komisi XII, 8 Sep 2026) dan hanya jumlahnya.',
-    celah: ['Hanya dokumen yang sudah punya tautan publik yang dimuat; dokumen tanpa tautan publik tidak ditayangkan.', 'Tahap RUU EBET menurut arsip METI dan berita, belum dicek ke situs DPR (robots.txt melarang).'],
+    celah: ['Hanya dokumen yang sudah punya tautan publik yang dimuat; dokumen tanpa tautan publik tidak ditayangkan.', 'Tahap RUU EBET menurut arsip METI dan berita, belum dicek ke situs DPR .'],
   };
 }
 

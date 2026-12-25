@@ -54,8 +54,8 @@ export function bangun({ orgIds, tanggal, namaOrg = {} }) {
     lapis: 'publik', dibangun_pada: tanggal, periode: '2024-2026', jenis: JENIS, jumlah: baris.length, per_jenis, baris, ditolak,
     celah: [
       'Cakupan bergantung pada pencarian web terbuka; bukan sensus semua peristiwa rantai pasok. Peristiwa pemasok lokal non-surya (trafo, kabel, inverter) belum ditemukan dengan tanggal terverifikasi.',
-      'Beberapa tanggal diambil dari jalur URL atau ringkasan pencarian (ditandai catatan_tanggal); halaman Vestas Varde, Mabey Bridge, dan ANTARA tidak dibaca (403 atau tanpa tanggal) sehingga tidak dimasukkan.',
-      'Ringkasan diparafrasekan; tidak ada foto. Tautan org_id hanya bila entitas ada di organisasi.json/pelaku_global.json.',
+      'Beberapa tanggal diambil dari jalur URL atau ringkasan pencarian (diberi catatan tanggal); halaman Vestas Varde, Mabey Bridge, dan satu sumber lain tidak dapat dibaca atau tanpa tanggal sehingga tidak dimasukkan.',
+      'Ringkasan diparafrasekan; tidak ada foto. Tautan profil hanya ada bila organisasinya tercatat di direktori.',
     ],
   };
 }

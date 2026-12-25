@@ -3,7 +3,7 @@
 // a = indeks opsi benar; cek = potongan teks sumber yang membuktikan jawaban (dipakai uji keterpaduan, bukan layar).
 export const KUNCI_AKADEMI = {
   "dasar-ebt-1": { a: 0, cek: "produksi maksimum teoretis" },
-  "dasar-ebt-2": { a: 1, cek: "0.36 persen" },
+  "dasar-ebt-2": { a: 1, cek: "0,36 persen" },
   "dasar-ebt-3": { a: 2, cek: "7,34 persen" },
   "dasar-ebt-4": { a: 3, cek: "72.5" },
   "plts-atap-1": { a: 1, cek: "IUPTLS" },
@@ -15,7 +15,7 @@ export const KUNCI_AKADEMI = {
   "perizinan-3": { a: 2, cek: "90 hari" },
   "perizinan-4": { a: 3, cek: "20 orang" },
   "pembiayaan-1": { a: 0, cek: "mengunci harga dan volume" },
-  "pembiayaan-2": { a: 2, cek: "USD 3,1 miliar dari USD 21,4 miliar" },
+  "pembiayaan-2": { a: 2, cek: "USD 3,1 miliar dari USD 21,8 miliar" },
   "pembiayaan-3": { a: 3, cek: "3,59 persen" },
   "pembiayaan-4": { a: 0, cek: "hijau, transisi, tidak memenuhi" },
   "karbon-1": { a: 0, cek: "mengimbangi emisinya" },

@@ -34,12 +34,19 @@ async function kurs() {
   const d = await r.json(), tgl = Object.keys(d.rates).sort().at(-1);
   return { terakhir: { tanggal: tgl, nilai: d.rates[tgl].IDR }, bulanan: rataBulan(d.rates).filter((x) => x.bulan >= "2021-01"), sumber: { penerbit: "European Central Bank via Frankfurter", judul: "Euro foreign exchange reference rates (USD/IDR)", url: "https://frankfurter.dev/" } };
 }
+/** Turunkan kurs terakhir ke modul rumus (public/inti/kurs.js) dan asumsi kalkulator (alat_asumsi.json). */
+export function tulisKurs({ tanggal, nilai }) {
+  const ganti = (f, pola, baru) => writeFileSync(f, readFileSync(f, "utf8").replace(pola, baru));
+  ganti("public/inti/kurs.js", /KURS_USD_IDR = \d+/, `KURS_USD_IDR = ${nilai}`);
+  ganti("public/inti/kurs.js", /KURS_TANGGAL = "[^"]*"/, `KURS_TANGGAL = "${tanggal}"`);
+  ganti(D + "alat_asumsi.json", /"kurs": \{[^}]*\}/, `"kurs": ${JSON.stringify({ nilai, satuan: "Rp/USD", sumber: `Bank Sentral Eropa, kurs acuan ${tanggal}`, tahun: tanggal.slice(0, 4), url: "https://frankfurter.dev/", tingkat: "resmi" })}`);
+}
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const arg = Object.fromEntries(process.argv.slice(2).map((a) => a.replace(/^--/, "").split("="))), lama = (() => { try { return baca("pasar.json"); } catch { return {}; } })();
   const terpadu = baca("proyek_terpadu.json"), hk = baca("harga_komponen.json"), kb = baca("karbon_pasar.json"), tr = baca("target_realisasi.json");
   const deret = (id) => { const s = hk.deret.find((x) => x.id === id), src = hk.sumber.find((x) => x.id === s.titik.at(-1).sumber_id); return { satuan: s.satuan, titik: s.titik.toSorted((a, b) => a.x - b.x).filter((p) => p.x >= 2010).map((p) => ({ x: p.x, y: p.y })), sumber: { penerbit: src.penerbit, judul: src.judul, url: src.url } }; };
-  const bauran = ["ken-2030", "rukn-2030", "rukn-2034", "jetp-ebt"].map((id) => { const x = tr.target.find((y) => y.id === id), a = x.seri.at(-1); const e = id.startsWith("ken") && baca("angka_kunci.json").angka.find((y) => y.id === "bauran_energi_primer"); // angka utama ESDM, bukan deret Energy Institute
-    return { id, nama: x.nama, nilai: x.nilai, tahun: x.tahun, kini: e ? e.nilai : a.v, kini_tahun: e ? e.tahun : Math.floor(a.t), url: x.url, dokumen: x.dokumen, pembanding: x.sumberRealisasi }; });
+  const bauran = ["ken-2030", "rukn-2030", "rukn-2034", "jetp-ebt"].map((id) => { const x = tr.target.find((y) => y.id === id), a = x.terbaru; // realisasi yang sama dengan /target (ESDM)
+    return { id, nama: x.nama, nilai: x.nilai, tahun: x.tahun, kini: a.v, kini_tahun: Math.floor(a.t), url: x.url, dokumen: x.dokumen, pembanding: x.sumberRealisasi }; });
   const k = kb.idxcarbon.bulanan, sk = kb.sumber.find((x) => x.id === kb.idxcarbon.sumber_id);
   const o = {
     lapis: "publik", dibangun_pada: arg.tanggal ?? new Date().toISOString().slice(0, 10), resmi: resmi(baca("wilayah.json").baris), proyek: { per_prov: perProvinsi(terpadu), dibangun_pada: terpadu.dibangun_pada },
@@ -49,5 +56,6 @@ kapasitas_gw: (({ nilai, tahun, sumber }) => ({ nilai: nilai / 1000, tahun, sumb
     kurs: "kurs" in arg ? await kurs().catch((e) => { console.error("kurs lama dipakai:", e.message); return lama.kurs; }) : lama.kurs,
   };
   writeFileSync(D + "pasar.json", JSON.stringify(o) + "\n");
+  if (o.kurs?.terakhir) tulisKurs(o.kurs.terakhir);
   console.log("pasar.json", JSON.stringify(o).length, o.kurs?.terakhir, Object.keys(o.proyek.per_prov).length, "provinsi", o.kapasitas_gw);
 }

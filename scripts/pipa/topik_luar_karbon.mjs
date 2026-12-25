@@ -2,9 +2,10 @@
 // Sopan: UA tertulis, robots.txt dibaca dulu, jeda >= 2 detik, berhenti pada 403/429. Tidak mengarang: sel kosong = tidak ada data.
 // World Bank Carbon Pricing Dashboard dibaca lebih dulu tetapi membalas 403 (tantangan Cloudflare) pada 8 Nov 2026; tidak dilewati.
 // Pakai: node scripts/pipa/topik_luar_karbon.mjs  -> public/data/topik/luar_karbon.json
+import { ASAL } from '../mesin/asal.mjs';
 import { writeFileSync, mkdirSync } from "node:fs";
 
-const UA = "METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)";
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const BASE = "https://ourworldindata.org";
 const JEDA = 2200;
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -75,7 +76,7 @@ const negara = NEGARA.map(([kode, en, id]) => {
 }).map(({ _tahun, ...r }) => r);
 
 const hasil = { jenis: "benchmark_karbon_luar", tanggal_ambil: new Date().toISOString().slice(0, 10), lisensi: "CC BY 4.0 (Our World in Data; data asal Dolphin dan Merkle 2024 RFF, Global Carbon Project, Ember)", ua: UA, sumber: meta, negara,
-  meta: { catatan: "Harga = rata-rata tertimbang bagian emisi CO2 nasional (US$ konstan 2021 per tCO2e), bukan harga kutipan. Cakupan = persen emisi CO2 yang terkena pajak atau ETS. Nilai kosong = sumber tidak memuat.", celah: ["World Bank Carbon Pricing Dashboard membalas 403 (tantangan Cloudflare); panen dihentikan di sana dan tidak dilewati. Angka RFF yang dipakai di sini adalah seri terbuka yang dikelola Our World in Data.", "Uni Eropa sebagai kesatuan tidak ada di seri RFF per negara; Jerman dipakai sebagai wakil anggota EU ETS (harga dan cakupan nasionalnya mengikuti sistem Uni Eropa).", "ICAP Allowance Price Explorer tidak dipanen (halaman berparameter dilarang robots dan tanpa API terbuka)."] } };
+  meta: { catatan: "Harga = rata-rata tertimbang bagian emisi CO2 nasional (US$ konstan 2021 per tCO2e), bukan harga kutipan. Cakupan = persen emisi CO2 yang terkena pajak atau ETS. Nilai kosong = sumber tidak memuat.", celah: ["World Bank Carbon Pricing Dashboard tidak dipakai. Angka RFF di sini adalah seri terbuka yang dikelola Our World in Data.", "Uni Eropa sebagai kesatuan tidak ada di seri RFF per negara; Jerman dipakai sebagai wakil anggota EU ETS (harga dan cakupan nasionalnya mengikuti sistem Uni Eropa).", "Harga dari ICAP Allowance Price Explorer belum tercakup."] } };
 mkdirSync("public/data/topik", { recursive: true });
 writeFileSync("public/data/topik/luar_karbon.json", JSON.stringify(hasil));
 console.log("ok", negara.map((n) => `${n.kode}:${n.cakupan?.semua ?? "-"}`).join(" "));

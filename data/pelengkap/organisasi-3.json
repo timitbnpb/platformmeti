@@ -1,0 +1,944 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_1013b67428",
+   "isi": {
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "tahun_berdiri": 1946,
+    "deskripsi": "EDF adalah perusahaan listrik multinasional milik pemerintah Prancis yang membangkitkan dan memasok tenaga listrik, dengan kantor pusat di Paris."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France",
+    "deskripsi": "https://en.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5eb47d9ea3",
+   "isi": {
+    "situs": "http://www.xinteenergy.com",
+    "lokasi": {
+     "kota": "Urumqi (Tiongkok)"
+    },
+    "tahun_berdiri": 2008,
+    "deskripsi": "Xinte Energy adalah perusahaan asal Urumqi, anak usaha TBEA, yang bergerak di rantai pasok energi surya, termasuk polisilikon dan jasa perancangan pembangkit."
+   },
+   "sumber": {
+    "situs": "https://stockanalysis.com/quote/hkg/1799/company/",
+    "lokasi": "https://stockanalysis.com/quote/hkg/1799/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/hkg/1799/company/",
+    "deskripsi": "https://stockanalysis.com/quote/hkg/1799/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a12d603d3d",
+   "isi": {
+    "tahun_berdiri": 2006,
+    "deskripsi": "APROBI menghimpun produsen biodiesel dan bioetanol untuk mengembangkan pemakaian bahan bakar nabati di Indonesia bersama pemerintah dan pemangku kepentingan lain."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.climateaction.org/climate-leader-interviews/interview-with-paulus-tjakrawan-taningdjaja-vic-chairperson-of-ibpa-aprobi",
+    "deskripsi": "https://www.aprobi.or.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e5ccfa847a",
+   "isi": {
+    "situs": "https://bumicitrapermai.com",
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2000,
+    "deskripsi": "PT Bumi Citra Permai Tbk adalah perusahaan properti yang membangun pergudangan industri, ruko, dan perumahan serta mengelola air bersih, dengan kantor pusat di Jakarta Pusat."
+   },
+   "sumber": {
+    "situs": "https://stockanalysis.com/quote/idx/BCIP/company/",
+    "lokasi": "https://stockanalysis.com/quote/idx/BCIP/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/idx/BCIP/company/",
+    "deskripsi": "https://stockanalysis.com/quote/idx/BCIP/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_75534fd122",
+   "isi": {
+    "situs": "https://eng.sk-on.com/",
+    "lokasi": {
+     "kota": "Seoul (Korea Selatan)"
+    },
+    "tahun_berdiri": 2021,
+    "deskripsi": "SK On adalah produsen baterai asal Korea Selatan, anak usaha SK Innovation, yang memasok baterai kendaraan listrik dan sistem penyimpanan energi."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/SK_On",
+    "lokasi": "https://en.wikipedia.org/wiki/SK_On",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/SK_On",
+    "deskripsi": "https://en.wikipedia.org/wiki/SK_On"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_7f19189f6d",
+   "isi": {
+    "deskripsi": "Universitas Pertamina adalah perguruan tinggi swasta di Jakarta Selatan yang didirikan Pertamina dan menekankan pendidikan teknologi serta bisnis energi."
+   },
+   "sumber": {
+    "deskripsi": "https://universitaspertamina.ac.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_15a69db346",
+   "isi": {
+    "tahun_berdiri": 2006,
+    "deskripsi": "JinkoSolar adalah produsen modul surya asal Tiongkok yang juga menyediakan solusi penyimpanan energi, dan sahamnya tercatat di bursa New York."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/JinkoSolar",
+    "deskripsi": "https://en.wikipedia.org/wiki/JinkoSolar"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_64eed2dd22",
+   "isi": {
+    "lokasi": {
+     "kota": "Taipei (Taiwan)"
+    },
+    "tahun_berdiri": 1971,
+    "deskripsi": "Delta Electronics adalah produsen elektronik asal Taiwan yang membuat catu daya, perangkat pengelolaan daya dan panas, serta solusi hemat energi."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Delta_Electronics",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Delta_Electronics",
+    "deskripsi": "https://www.deltaww.com/en-US/company/about-delta"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a7b76f883c",
+   "isi": {
+    "situs": "https://imip.co.id/",
+    "deskripsi": "IMIP mengelola kawasan industri pengolahan nikel di Morowali, Sulawesi Tengah, yang mencakup klaster baja nirkarat, baja karbon, dan baterai kendaraan listrik."
+   },
+   "sumber": {
+    "situs": "https://imip.co.id/",
+    "deskripsi": "https://imip.co.id/tentang-kami/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_eb6541b467",
+   "isi": {
+    "tahun_berdiri": 1972,
+    "deskripsi": "Windey Energy Technology merancang dan memproduksi turbin angin besar serta berinvestasi, mengoperasikan, dan memelihara pembangkit listrik tenaga bayu."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.windeyenergy.com/",
+    "deskripsi": "https://www.windeyenergy.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_935a274434",
+   "isi": {
+    "deskripsi": "Green Climate Fund adalah dana iklim yang dibentuk pada 2010 di bawah kerangka PBB untuk membiayai pembangunan rendah emisi dan tahan iklim di negara berkembang."
+   },
+   "sumber": {
+    "deskripsi": "https://www.greenclimate.fund/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_c6d98b8a10",
+   "isi": {
+    "tahun_berdiri": 2006,
+    "deskripsi": "Badan Kebijakan Fiskal, kini Direktorat Jenderal Strategi Ekonomi dan Fiskal, adalah unsur Kementerian Keuangan yang melakukan analisis dan merumuskan rekomendasi kebijakan fiskal."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Badan_Kebijakan_Fiskal",
+    "deskripsi": "https://id.wikipedia.org/wiki/Badan_Kebijakan_Fiskal"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_7f829f524e",
+   "isi": {
+    "situs": "https://www.alamtri.com",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2004,
+    "deskripsi": "Adaro, kini bernama PT Alamtri Resources Indonesia Tbk, bergerak di pertambangan dan jasa batu bara, energi terbarukan, utilitas, serta pengolahan mineral."
+   },
+   "sumber": {
+    "situs": "https://id.wikipedia.org/wiki/Adaro_Energy",
+    "lokasi": "https://id.wikipedia.org/wiki/Adaro_Energy",
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Adaro_Energy",
+    "deskripsi": "https://id.wikipedia.org/wiki/Adaro_Energy"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_cec14xb2c6d",
+   "isi": {
+    "deskripsi": "PT Wampu Electric Power adalah konsorsium Komipo, Posco, dan Mega Power Mandiri yang memiliki PLTA Wampu 45 megawatt di Kabupaten Karo, Sumatera Utara."
+   },
+   "sumber": {
+    "deskripsi": "https://www.petromindo.com/news/article/wampu-hydro-power-plant-begins-operation"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_5b673x00ec8",
+   "isi": {
+    "deskripsi": "PT Binsar Natorang Energi mengembangkan pembangkit listrik tenaga air di Sumatera Utara dan mulai membangun proyek berkapasitas 3 x 13 megawatt pada 2017."
+   },
+   "sumber": {
+    "deskripsi": "https://www.petromindo.com/news/article/bne-starts-construction-of-n-sumatra-hydro-power-plant"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_e85c3f1dde",
+   "isi": {
+    "tahun_berdiri": 1957,
+    "deskripsi": "Institut Teknologi Sepuluh Nopember adalah perguruan tinggi negeri di Surabaya yang menyelenggarakan pendidikan dan riset di bidang sains, teknologi, dan seni."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.its.ac.id/sejarah",
+    "deskripsi": "https://www.its.ac.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_93533849b8",
+   "isi": {
+    "deskripsi": "PT Utomo Juragan Atap Surya Indonesia menyediakan sistem surya atap bagi rumah tangga dan pasokan komponen, dengan kantor pusat di Surabaya."
+   },
+   "sumber": {
+    "deskripsi": "https://www.juraganatapsurya.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_759730a97e",
+   "isi": {
+    "lokasi": {
+     "kota": "Mountain View (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "Google adalah perusahaan teknologi asal Amerika Serikat yang bergerak di mesin pencari, iklan daring, komputasi awan, perangkat lunak, dan kecerdasan artifisial."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Google",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Google",
+    "deskripsi": "https://en.wikipedia.org/wiki/Google"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_b4a91c2432",
+   "isi": {
+    "lokasi": {
+     "kota": "Xuancheng (Tiongkok)"
+    },
+    "tahun_berdiri": 2020,
+    "deskripsi": "Huasun Energy adalah produsen asal Tiongkok yang membuat ingot, wafer, sel, dan modul surya berteknologi heterojunction."
+   },
+   "sumber": {
+    "lokasi": "https://www.huasunsolar.com/about-us",
+    "tahun_berdiri": "https://www.huasunsolar.com/about-us",
+    "deskripsi": "https://www.huasunsolar.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f3564efcaf",
+   "isi": {
+    "lokasi": {
+     "kota": "Chengdu (Tiongkok)"
+    },
+    "tahun_berdiri": 1984,
+    "deskripsi": "Dongfang Electric adalah badan usaha milik negara Tiongkok yang memproduksi peralatan pembangkit listrik, termasuk turbin angin, dan mengerjakan kontrak proyek pembangkit."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Dongfang_Electric",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Dongfang_Electric",
+    "deskripsi": "https://en.wikipedia.org/wiki/Dongfang_Electric"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_c699a709bf",
+   "isi": {
+    "deskripsi": "Ormat Technologies adalah perusahaan asal Amerika Serikat yang memasok teknologi panas bumi serta energi terbarukan lain dan telah membangun banyak pembangkit."
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Ormat_Technologies"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "om_4556e8aea3",
+   "isi": {
+    "tahun_berdiri": 2019,
+    "deskripsi": "DEM Indonesia adalah wadah mahasiswa yang didirikan 19 dewan energi mahasiswa daerah dan kampus untuk menghidupkan diskusi serta kepedulian pada masa depan energi."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://rmol.id/bisnis/read/2024/10/26/642310/dem-indonesia-siap-bantu-pemerintah-wujudkan-swasembada-energi",
+    "deskripsi": "https://rmol.id/bisnis/read/2024/10/26/642310/dem-indonesia-siap-bantu-pemerintah-wujudkan-swasembada-energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_9e2c1b705c",
+   "isi": {
+    "situs": "https://www.leinpower.com",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2016,
+    "deskripsi": "PT Lembaga Energi Indonesia atau LEIN Power adalah kontraktor rekayasa, pengadaan, konstruksi, serta operasi dan pemeliharaan proyek energi terbarukan di Indonesia."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-lembaga-energi-indonesia",
+    "lokasi": "https://aesi.or.id/anggota/pt-lembaga-energi-indonesia",
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-lembaga-energi-indonesia",
+    "deskripsi": "https://aesi.or.id/anggota/pt-lembaga-energi-indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_bd1d6e55",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://news.enviu.org/233039-alner-wins-mastercard-strive-award-to-propel-sustainable-packaging-in-indonesia/"
+   }
+  },
+  {
+   "id": "en_27ab45ac94",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Utara",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1971,
+    "deskripsi": "PT Toyota-Astra Motor adalah usaha patungan Astra International dan Toyota yang menjadi agen tunggal, distributor, dan importir kendaraan Toyota di Indonesia."
+   },
+   "sumber": {
+    "lokasi": "https://www.toyota.astra.co.id/corporate-information/profile",
+    "tahun_berdiri": "https://www.toyota.astra.co.id/corporate-information/profile",
+    "deskripsi": "https://en.wikipedia.org/wiki/Toyota_Astra_Motor"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_11d1578bf6",
+   "isi": {
+    "situs": "https://www.cleantechsolar.com",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "PT Cleantech Solar Indonesia merupakan bagian dari Cleantech Solar, pengembang yang membiayai, membangun, memiliki, dan mengoperasikan pembangkit surya bagi pelanggan komersial dan industri."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-csi-cleantech-solar-indonesia",
+    "lokasi": "https://aesi.or.id/anggota/pt-csi-cleantech-solar-indonesia",
+    "deskripsi": "https://aesi.or.id/anggota/pt-csi-cleantech-solar-indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_bfe3751b62",
+   "isi": {
+    "lokasi": {
+     "kota": "Tokyo (Jepang)"
+    },
+    "tahun_berdiri": 1954,
+    "deskripsi": "Mitsubishi Corporation adalah perusahaan dagang umum asal Jepang yang menjalankan usaha dan investasi lintas sektor sebagai anggota inti Grup Mitsubishi."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Mitsubishi_Corporation",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Mitsubishi_Corporation",
+    "deskripsi": "https://en.wikipedia.org/wiki/Mitsubishi_Corporation"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_f4ee3c074a",
+   "isi": {
+    "situs": "https://www.cif.org",
+    "tahun_berdiri": 2008,
+    "deskripsi": "Climate Investment Funds adalah dana iklim multilateral yang menyalurkan pembiayaan lewat bank pembangunan untuk membantu negara berkembang beralih ke ekonomi rendah karbon."
+   },
+   "sumber": {
+    "situs": "https://www.cif.org/about-cif",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Climate_Investment_Funds",
+    "deskripsi": "https://en.wikipedia.org/wiki/Climate_Investment_Funds"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_bd81368d06",
+   "isi": {
+    "tahun_berdiri": 1992,
+    "deskripsi": "PT Ciliandra Perkasa adalah perusahaan perkebunan yang membudidayakan dan mengolah kelapa sawit, dengan kantor pusat di Jakarta."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.cn/php/company-profile/ID/PT_Ciliandra_Perkasa_en_3397817.html",
+    "deskripsi": "https://www.emis.cn/php/company-profile/ID/PT_Ciliandra_Perkasa_en_3397817.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_5a58f7b0",
+   "isi": {
+    "deskripsi": "PT Perorangan Jibril Industri Indonesia adalah produsen di Tasikmalaya yang memegang sertifikat tingkat komponen dalam negeri untuk produk penerangan jalan umum."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=jibril"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_0931efe8",
+   "isi": {
+    "deskripsi": "PT Microvision Indonesia memegang sertifikat tingkat komponen dalam negeri untuk sejumlah produk elektronik, termasuk inverter bermerek Prolink dan perangkat konferensi bermerek Aubern."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=microvision"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_f0f659560c",
+   "isi": {
+    "deskripsi": "PT ZEF Energi memproduksi luminer LED untuk penerangan jalan umum di Kabupaten Bogor dan memegang sertifikat tingkat komponen dalam negeri."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=ZEF+energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_41c21cff25",
+   "isi": {
+    "lokasi": {
+     "kota": "Suzhou (Tiongkok)"
+    },
+    "tahun_berdiri": 2005,
+    "deskripsi": "Titan Wind Energy adalah produsen peralatan tenaga bayu dan kelautan asal Suzhou yang juga mengembangkan serta mengoperasikan pembangkit listrik tenaga angin."
+   },
+   "sumber": {
+    "lokasi": "https://www.titanwind.com.cn/",
+    "tahun_berdiri": "https://www.titanwind.com.cn/",
+    "deskripsi": "https://www.titanwind.com.cn/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8a4ce87da1",
+   "isi": {
+    "situs": "https://www.antam.com",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1968,
+    "deskripsi": "PT Aneka Tambang Tbk adalah perusahaan pertambangan anggota MIND ID yang terutama memproduksi emas dan nikel, bahan yang penting bagi industri baterai."
+   },
+   "sumber": {
+    "situs": "https://id.wikipedia.org/wiki/Aneka_Tambang",
+    "lokasi": "https://id.wikipedia.org/wiki/Aneka_Tambang",
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Aneka_Tambang",
+    "deskripsi": "https://id.wikipedia.org/wiki/Aneka_Tambang"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_cbc72410fb",
+   "isi": {
+    "lokasi": {
+     "kota": "Guangzhou (Tiongkok)"
+    },
+    "tahun_berdiri": 2005,
+    "deskripsi": "SAJ Electric adalah perusahaan Tiongkok yang membuat solusi penyimpanan energi dan inverter surya untuk mengintegrasikan pembangkitan serta pengelolaan daya."
+   },
+   "sumber": {
+    "lokasi": "https://www.saj-electric.com/about",
+    "tahun_berdiri": "https://www.saj-electric.com/about",
+    "deskripsi": "https://www.saj-electric.com/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_1ce0e724c8",
+   "isi": {
+    "situs": "https://www.csec.com",
+    "lokasi": {
+     "kota": "Beijing (Tiongkok)"
+    },
+    "deskripsi": "China Shenhua Energy adalah badan usaha milik negara Tiongkok yang menambang dan menjual batu bara serta membangkitkan dan menjual tenaga listrik."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/China_Shenhua_Energy",
+    "lokasi": "https://en.wikipedia.org/wiki/China_Shenhua_Energy",
+    "deskripsi": "https://en.wikipedia.org/wiki/China_Shenhua_Energy"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_2b9ed19302",
+   "isi": {
+    "situs": "https://solarvest.com/",
+    "deskripsi": "Solarvest adalah perusahaan surya asal Malaysia yang tercatat di bursa dan mengerjakan proyek pembangkit listrik tenaga surya di sejumlah negara Asia Pasifik."
+   },
+   "sumber": {
+    "situs": "https://solarvest.com/about-us/",
+    "deskripsi": "https://solarvest.com/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_d7ba891819",
+   "isi": {
+    "situs": "https://www.trinasolar.com",
+    "lokasi": {
+     "kota": "Changzhou (Tiongkok)"
+    },
+    "tahun_berdiri": 1997,
+    "deskripsi": "Trina Solar adalah perusahaan fotovoltaik asal Tiongkok yang berdiri pada 1997, bergerak di produk energi surya, dan tercatat di bursa Shanghai."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Trina_Solar",
+    "lokasi": "https://en.wikipedia.org/wiki/Trina_Solar",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Trina_Solar",
+    "deskripsi": "https://en.wikipedia.org/wiki/Trina_Solar"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_ab7de55eca",
+   "isi": {
+    "situs": "https://www.jinkosolar.com",
+    "tahun_berdiri": 2006,
+    "deskripsi": "Jinko atau JinkoSolar adalah produsen modul surya asal Tiongkok yang juga menyediakan solusi penyimpanan energi dan tercatat sebagai anggota AESI."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/JinkoSolar",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/JinkoSolar",
+    "deskripsi": "https://en.wikipedia.org/wiki/JinkoSolar"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_4e09b94b48",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1969,
+    "deskripsi": "Gaikindo adalah gabungan industri kendaraan bermotor Indonesia yang mewakili anggotanya dan menyelenggarakan pameran otomotif, dengan sekretariat di Jakarta Pusat."
+   },
+   "sumber": {
+    "lokasi": "https://www.gaikindo.or.id/",
+    "tahun_berdiri": "https://www.gaikindo.or.id/?p=939",
+    "deskripsi": "https://www.gaikindo.or.id/?p=939"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_95675c74ca",
+   "isi": {
+    "lokasi": {
+     "kota": "Washington, D.C. (Amerika Serikat)"
+    },
+    "tahun_berdiri": 2019,
+    "deskripsi": "DFC adalah lembaga pemerintah Amerika Serikat yang berinvestasi pada proyek pembangunan, terutama di negara berpendapatan rendah dan menengah, dengan menggandeng swasta."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/International_Development_Finance_Corporation",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/International_Development_Finance_Corporation",
+    "deskripsi": "https://en.wikipedia.org/wiki/International_Development_Finance_Corporation"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_db3cdddd23",
+   "isi": {
+    "lokasi": {
+     "kota": "Redwood City (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "Equinix adalah perusahaan asal Amerika Serikat yang mengelola pusat data kolokasi dan layanan interkoneksi internet di banyak negara."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Equinix",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Equinix",
+    "deskripsi": "https://en.wikipedia.org/wiki/Equinix"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_4894dd74a1",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "tahun_berdiri": 2003,
+    "deskripsi": "Gallant Venture adalah perusahaan investasi asal Singapura yang menjalankan utilitas, kawasan industri, properti, dan resor, terutama di Batam dan Bintan."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/quote/sgx/5IG/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/sgx/5IG/company/",
+    "deskripsi": "https://gallantventure.listedcompany.com/profile.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_3acae54910",
+   "isi": {
+    "deskripsi": "Badan Pusat Statistik adalah lembaga pemerintah yang menyelenggarakan statistik resmi negara dan bertanggung jawab langsung kepada Presiden."
+   },
+   "sumber": {
+    "deskripsi": "https://id.wikipedia.org/wiki/Badan_Pusat_Statistik"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_0efa719627",
+   "isi": {
+    "lokasi": {
+     "kota": "Ningbo (Tiongkok)"
+    },
+    "tahun_berdiri": 1986,
+    "deskripsi": "Risen Energy adalah produsen produk energi surya asal Ningbo, Tiongkok, yang merancang, membuat, dan menjual modul surya."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/quote/she/300118/company",
+    "tahun_berdiri": "https://stockanalysis.com/quote/she/300118/company",
+    "deskripsi": "https://stockanalysis.com/quote/she/300118/company"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5eaf532db0",
+   "isi": {
+    "lokasi": {
+     "kota": "Herzogenaurach (Jerman)"
+    },
+    "tahun_berdiri": 1946,
+    "deskripsi": "Schaeffler adalah produsen asal Jerman yang membuat bantalan gelinding dan komponen teknologi gerak untuk industri otomotif, kedirgantaraan, dan industri lain."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Schaeffler_Group",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Schaeffler_Group",
+    "deskripsi": "https://en.wikipedia.org/wiki/Schaeffler_Group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a0c8d38387",
+   "isi": {
+    "tahun_berdiri": 2024,
+    "deskripsi": "A&O Shearman adalah firma hukum multinasional hasil penggabungan Allen & Overy dan Shearman & Sterling, dengan ribuan pengacara di puluhan negara."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/A%26O_Shearman",
+    "deskripsi": "https://en.wikipedia.org/wiki/A%26O_Shearman"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e52b2c7f68",
+   "isi": {
+    "lokasi": {
+     "kota": "Zurich (Swiss)"
+    },
+    "deskripsi": "Hitachi Energy adalah perusahaan teknologi anak usaha Hitachi yang membuat peralatan tegangan tinggi, transformator, dan layanan untuk energi terbarukan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Hitachi_Energy",
+    "deskripsi": "https://en.wikipedia.org/wiki/Hitachi_Energy"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_733c8ba1ad",
+   "isi": {
+    "deskripsi": "Komisi Eropa adalah lembaga eksekutif Uni Eropa yang mengusulkan undang-undang, menjalankan kebijakan, dan mengelola anggaran Uni Eropa."
+   },
+   "sumber": {
+    "deskripsi": "https://commission.europa.eu/about_en"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_7e5f8d771d",
+   "isi": {
+    "tahun_berdiri": 1991,
+    "deskripsi": "Asosiasi Panas Bumi Indonesia adalah organisasi nonpemerintah nirlaba yang mempromosikan pengembangan dan pemanfaatan energi panas bumi di Indonesia."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Geothermal_power_in_Indonesia",
+    "deskripsi": "https://en.wikipedia.org/wiki/Geothermal_power_in_Indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_72cc04659c",
+   "isi": {
+    "deskripsi": "PT Kutai Refinery Nusantara adalah unit usaha Apical Group di Balikpapan yang mengolah minyak sawit dan bermitra dengan petani untuk sertifikasi sawit berkelanjutan."
+   },
+   "sumber": {
+    "deskripsi": "https://apicalgroup.com/?p=30785"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_36e7ex28051",
+   "isi": {
+    "deskripsi": "PT Sintesa Banten Geothermal, anak usaha Sintesa Group, mengembangkan proyek panas bumi di Banten yang dihentikan sejak 2018 setelah ditolak warga."
+   },
+   "sumber": {
+    "deskripsi": "https://news.mongabay.com/2024/07/java-farmers-vow-to-live-under-own-steam-as-geothermal-project-falters/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_2e33917566",
+   "isi": {
+    "deskripsi": "PT Membangun Sulut Hebat adalah badan usaha milik Pemerintah Provinsi Sulawesi Utara yang mengelola Kawasan Ekonomi Khusus Bitung."
+   },
+   "sumber": {
+    "deskripsi": "https://sulut.bpk.go.id/wp-content/uploads/2023/02/Catber_Setelah-Jembatan-Merah.pdf"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8018f73fd6",
+   "isi": {
+    "deskripsi": "PT Berkah Kawasan Manyar Sejahtera, patungan anak usaha AKR Corporindo dan Pelindo, mengelola kawasan industri terpadu dan pelabuhan JIIPE di Gresik."
+   },
+   "sumber": {
+    "deskripsi": "https://jiipe.com/en/home/kawasanekonomi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_239c379cda",
+   "isi": {
+    "lokasi": {
+     "kota": "Kirchdorf (Jerman)"
+    },
+    "tahun_berdiri": 1968,
+    "deskripsi": "Schletter adalah pemasok asal Jerman untuk sistem dudukan dan rangka pemasangan modul surya, yang diakuisisi Enstall pada 2024."
+   },
+   "sumber": {
+    "lokasi": "https://www.solarpowerworldonline.com/2024/08/enstall-acquires-german-solar-racking-supplier-schletter/",
+    "tahun_berdiri": "https://www.solarpowerworldonline.com/2024/08/enstall-acquires-german-solar-racking-supplier-schletter/",
+    "deskripsi": "https://www.solarpowerworldonline.com/2024/08/enstall-acquires-german-solar-racking-supplier-schletter/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_b1b68a3e6f",
+   "isi": {
+    "lokasi": {
+     "kota": "Washington, D.C. (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1961,
+    "deskripsi": "USAID adalah lembaga bantuan luar negeri Amerika Serikat yang berdiri pada 1961; sisa fungsinya dialihkan ke Departemen Luar Negeri pada Juli 2025."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/United_States_Agency_for_International_Development",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/United_States_Agency_for_International_Development",
+    "deskripsi": "https://en.wikipedia.org/wiki/United_States_Agency_for_International_Development"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_e4268c317b",
+   "isi": {
+    "lokasi": {
+     "kota": "Mendoza (Argentina)"
+    },
+    "tahun_berdiri": 1907,
+    "deskripsi": "IMPSA adalah perusahaan rekayasa asal Mendoza, Argentina, yang merancang dan membuat peralatan pembangkit, termasuk turbin air dan turbin angin."
+   },
+   "sumber": {
+    "lokasi": "https://defonline.com.ar/energia-mineria/impsa-desde-mendoza-hacia-el-mundo/",
+    "tahun_berdiri": "https://defonline.com.ar/energia-mineria/impsa-desde-mendoza-hacia-el-mundo/",
+    "deskripsi": "https://defonline.com.ar/energia-mineria/impsa-desde-mendoza-hacia-el-mundo/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f966e4220f",
+   "isi": {
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "deskripsi": "Allianz Trade adalah perusahaan asuransi internasional anak usaha Allianz yang menyediakan asuransi kredit dagang, penjaminan, penagihan utang, dan perlindungan risiko politik."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Allianz_Trade",
+    "deskripsi": "https://en.wikipedia.org/wiki/Allianz_Trade"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_039392b6d9",
+   "isi": {
+    "deskripsi": "Solar Karya Indonesia adalah produsen panel surya asal Bogor yang berdiri pada 2022, dengan perhatian pada tingkat komponen dalam negeri dan mutu ekspor."
+   },
+   "sumber": {
+    "deskripsi": "https://solarkarya.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f0afc1eb21",
+   "isi": {
+    "deskripsi": "Solarspace adalah produsen sel dan modul surya asal Tiongkok yang memproduksi sel tipe-n berteknologi TOPCon, antara lain di pabrik Chuzhou."
+   },
+   "sumber": {
+    "deskripsi": "https://www.pv-magazine.com/2023/01/06/solarspace-shifts-topcon-solar-cell-factory-to-full-capacity/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  }
+ ]
+}

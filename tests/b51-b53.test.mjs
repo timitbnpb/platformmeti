@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import { bangun as beda, BATAS } from '../scripts/pipa/beda_potret.mjs';
 import { tambah, turunkan } from '../scripts/pipa/riwayat_angka.mjs';
 import { bangun as rilis } from '../scripts/pipa/kalender_rilis.mjs';
-import { barisRinci } from '../public/inti/agregat_proyek.js';
+import { aktif, barisRinci } from '../public/inti/agregat_proyek.js';
 import { namaProv } from '../scripts/pipa/potret_wilayah.mjs';
 import { kembarTegas } from '../scripts/pipa/proyek_terpadu.mjs';
 
@@ -45,7 +45,7 @@ test('proyek besar dan wilayah mengikuti agregat kanonik', () => {
   const t = baca('public/data/proyek_terpadu.json'), lebur = new Set(t.baris.flatMap((r) => r.id_kembar || []));
   const besar = Object.values(baca('public/data/proyek_besar.json').besar).flat();
   assert.ok(besar.every((r) => !lebur.has(r.id)));
-  const rinci = barisRinci(t, baca('public/data/proyek.json'));
+  const rinci = barisRinci(t, baca('public/data/proyek.json')).filter((r) => aktif({ status: r.status?.[0]?.nilai }));   // E-37
   for (const w of baca('public/data/wilayah.json').baris) assert.equal(w.jumlah_proyek, rinci.filter((r) => namaProv(r.lokasi?.provinsi) === w.nama).length, w.nama);
 });
 

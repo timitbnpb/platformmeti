@@ -61,7 +61,7 @@ export function pakar(blok) {
   const { pakar: p = [], studi: s = [], riset: r = [] } = blok;
   if (!p.length && !s.length && !r.length) return null;
   let h = "", csv = false;
-  if (s.length) h += subjudul(u("pakar.studi")) + `<div class="jm-tp-pemain-baris">${s.map((x) => `<a class="jm-tp-pemain" href="/o/${esc(x.id)}"><span class="jm-tp-logo">${x.logo ? `<img src="${esc(x.logo)}" alt="" width="36" height="36" loading="lazy" data-galat="hapus">` : ""}${ikon("gedung", 20)}</span><b>${esc(x.singkatan || x.nama)}</b><small>${esc(x.nama)}${x.kota ? " | " + esc(x.kota) : ""}</small></a>`).join("")}</div>`;
+  if (s.length) h += subjudul(u("pakar.studi")) + `<div class="jm-tp-pemain-baris">${s.map((x) => `<a class="jm-tp-pemain" href="${x.profil === false ? esc(aman(x.web) || "/direktori") : "/o/" + esc(x.id)}"><span class="jm-tp-logo">${x.logo ? `<img src="${esc(x.logo)}" alt="" width="36" height="36" loading="lazy" data-galat="hapus">` : ""}${ikon("gedung", 20)}</span><b>${esc(x.singkatan || x.nama)}</b><small>${esc(x.nama)}${x.kota ? " | " + esc(x.kota) : ""}</small></a>`).join("")}</div>`;
   if (p.length) h += subjudul(u("pakar.pakar")) + daftarTabel("pakar-" + S.id, [
     { k: "nama", l: u("k.nama"), f: (x) => tautan(x.url, x.nama), v: (x) => x.nama }, { k: "kampus", l: u("k.kampus"), f: (x) => esc(x.kampus || "-"), v: (x) => x.kampus }, { k: "karya", l: u("k.karya"), num: true, f: (x) => num(x.karya), v: (x) => x.karya }], p, 6) + lihatSemuaHtml("/direktori?tampil=pakar", u("lihat.pakar"));
   if (r.length) { h += subjudul(u("pakar.riset")) + daftarTabel("riset-" + S.id, [

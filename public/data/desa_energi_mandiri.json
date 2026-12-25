@@ -677,7 +677,7 @@
    "provinsi": "Kalimantan Selatan",
    "kode_prov": "63",
    "kapasitas_kw": 17,
-   "tahun_bangun": null,
+   "tahun_bangun": 2010,
    "status": "mati",
    "tahun_henti": null,
    "penyebab": [
@@ -696,7 +696,10 @@
     "tanggal": "2026-02-26",
     "url": "https://mongabay.co.id/2026/02/26/ketika-upaya-warga-meratus-mandiri-energi-minim-dukungan-pemerintah/"
    },
-   "tingkat_bukti": "berita"
+   "tingkat_bukti": "berita",
+   "sumber_isian": {
+    "tahun_bangun": "https://mongabay.co.id/2026/02/26/ketika-upaya-warga-meratus-mandiri-energi-minim-dukungan-pemerintah/"
+   }
   },
   {
    "id": "de-karangtengah",

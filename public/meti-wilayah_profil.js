@@ -33,8 +33,7 @@ function kepalaHtml(b, w, anggota) {
     { ikon: "direktori", nilai: angka(anggota.organisasi), label: t("mw.u.organisasi") },
     { ikon: "daftar", nilai: angka((w?.bidang || []).length || BIDANG_STD.length), label: t("mw.u.bidang") },
   ];
-  return { html: `<nav class="mw-remah" aria-label="${esc(t("mw.remah"))}"><a href="/meti-wilayah">${ikon("panah-kiri", 16)}<span>${esc(t("mw.judul"))}</span></a></nav>
-    <section class="jm-kh mw-kh" aria-labelledby="judul-p"><div class="jm-kh-teks mw-kh-isi">${lambang(b.kode, 112)}<div class="mw-kh-t">
+  return { html: `<section class="jm-kh mw-kh" aria-labelledby="judul-p"><div class="jm-kh-teks mw-kh-isi">${lambang(b.kode, 112)}<div class="mw-kh-t">
       <p class="jm-kh-ey">${ikon("wilayah", 16)}<span>${esc(t("mw.eyebrow"))}</span></p>
       <h1 id="judul-p">${esc(namaWilayah(b.nama))}</h1>
       <div class="mw-kh-baris">${pilStatus(b.status)}${tombolIkuti({ jenis: "provinsi", id: b.kode, nama: b.nama })}</div>

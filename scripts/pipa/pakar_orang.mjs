@@ -5,6 +5,7 @@
 // Cocok = nama persis (tanpa gelar, >= 2 kata) DAN afiliasi OpenAlex beririsan dengan organisasi orang itu (kata nama lembaga, sinonim ID/EN);
 // nama persis tanpa irisan afiliasi -> dilewati (bisa orang lain). Tanpa kontak pribadi. Dipanggil juga oleh potret.mjs.
 // Sopan: UA METI, jeda 2,1 dtk, 429/403 berhenti. OPENALEX_KEY dari env bila ada (tidak dicetak).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -12,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { normNama } from './foto_orang_gabung.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const PAKAR = path.join(ROOT, 'data-panen/orang/pakar.jsonl'), CACHE = path.join(ROOT, 'data-panen/orang/raw/pakar/orang_cari.json');
 const SINONIM = [[/\besdm\b/g, 'energi sumber daya mineral'], [/institute of technology/g, 'institut teknologi'], [/\buniversity of\b/g, 'universitas'], [/\buniversity\b/g, 'universitas'], [/state\b/g, 'negeri'], [/\bgadjah mada\b/g, 'gadjah mada ugm'], [/bandung institute/g, 'institut teknologi bandung itb'], [/\bpln\b/g, 'pln perusahaan listrik negara'], [/\bpertamina\b/g, 'pertamina'], [/kementerian energi dan sumber daya mineral/g, 'kementerian energi sumber daya mineral'], [/\bdan\b|\bof\b|\bthe\b|\bpt\b|\btbk\b|\bpersero\b/g, ' ']];
 const tok = (s) => { let t = ' ' + String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ') + ' '; for (const [re, r] of SINONIM) t = t.replace(re, ' ' + r + ' '); return new Set(t.split(' ').filter((x) => x.length > 2 && !['institut', 'universitas', 'indonesia', 'negeri', 'badan', 'republik'].includes(x) || /^(itb|ugm|ipb|its)$/.test(x))); };

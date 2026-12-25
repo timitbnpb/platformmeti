@@ -24,10 +24,10 @@ test("B04 harga patokan: pita kapasitas, faktor lokasi, pengali, harga tetap", (
   assert.equal(barisPatokan(B, "PLTS", "standar", 3).kapasitas, ">1-3 MW");
   assert.equal(barisPatokan(B, "PLTS", "standar", 3.5).kapasitas, ">3-5 MW");
   assert.equal(barisPatokan(B, "PLTS", "standar", 0), null);
-  // PLTS ekspansi 10 MW di Sumatera (F 1,1): 8,26 x 1,1 x 0,8 = 7,2688 sen; kurs bawaan JISDOR Rp18.423 -> Rp1.339
+  // PLTS ekspansi 10 MW di Sumatera (F 1,1): 8,26 x 1,1 x 0,8 = 7,2688 sen; kurs 18.429 -> Rp1.340
   const h = hargaPatokan(barisPatokan(B, "PLTS", "ekspansi", 10), 1.1);
   dekat(h.awal, 7.2688, 1e-9); dekat(h.lanjut, 3.968, 1e-9);
-  dekat(angka(hitung("B04", { tek: "PLTS", varian: "ekspansi", mw: "10", prov: "12" }), "patokan_awal"), 1339.13, 0.1);
+  dekat(angka(hitung("B04", { tek: "PLTS", varian: "ekspansi", mw: "10", prov: "12" }), "patokan_awal"), 1339.6, 0.1);
   const tetap = B.find((b) => b.kelompok === "tarif" && !b.pakai_faktor_f && b.teknologi === "PLTS");
   assert.equal(hargaPatokan(tetap, 1.5).awal, tetap.thn_1_10_dasar);
 });

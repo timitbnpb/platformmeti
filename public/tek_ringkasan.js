@@ -14,6 +14,7 @@ import { namaMedia, logoLokal } from "/inti/nama_media.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { namaProyek } from "/inti/nama_proyek.js";
 import { muat, namaRegulasi, kelasStatus } from "/publik.js";
+import { aktif, barisRinci } from "/inti/agregat_proyek.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
 import { mwProyek } from "/inti/mw.js";
 
@@ -65,6 +66,7 @@ function olah() {
   return { prov, proyek, ruptl, reg, org, ber };
 }
 const kapProyek = (p) => mwProyek(p) ?? 0;
+const dijumlah = (a) => a.filter((p) => aktif({ status: p.status?.[0]?.nilai }));
 
 /* daftar yang sudah punya tab sendiri di modulnya tidak diulang di Ringkasan */
 const tampil = (k) => !C.dobel?.includes(k);
@@ -72,6 +74,10 @@ const tampil = (k) => !C.dobel?.includes(k);
 for (const h of ["/analisis.css", "/grafik.css", "/teknologi.css"]) if (!document.querySelector(`link[href="${h}"]`)) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" href="${h}">`);
 
 /* ---------- bagian ---------- */
+
+// potensi nasional ESDM (GW), pembanding untuk jumlah potensi provinsi
+const POT_ESDM = { surya: 3294, bayu: 155, hidro: 95, "energi-laut": 63, laut: 63, bioenergi: 57, "panas-bumi": 24 };
+const SRC_ESDM = { sumber: "Kementerian ESDM, diberitakan CNBC Indonesia", url: "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04", tanggal: "2026-12-10" };
 
 function sPotensi(D) {
   if (!D.prov.length) return "";
@@ -85,8 +91,8 @@ function sPotensi(D) {
   const s1 = D.prov.find((r) => r.sp)?.sp, s2 = D.prov.find((r) => r.st)?.st;
   return bagian("tk-potensi", "peta", "potensi", {
     judulHtml: hlHtml("tk.s.potensi.j", num(potN), { ter: num(terN, 1), n: D.prov.length }),
-    sub: `${esc(t("tk.s.potensi.sub"))} ${pil("an.est")}`, isiHtml: grafik + `<h3 class="jm-tk-sub">${esc(t("tk.g.tabel"))}</h3>` + tabel(["tk.c.prov", "tk.c.potensi", "tk.c.terpasang", "tk.c.rasio", "tk.c.celah"], baris),
-    sumber: sumberLipat([s1 && sumberPel(s1.sumber_id, s1.halaman), s2 && sumberPel(s2.sumber_id, s2.halaman)]), csv: true,
+    sub: `${esc(t("tk.s.potensi.sub"))}${POT_ESDM[KODE] ? " " + esc(t("tk.s.potensi.esdm", { gw: num(POT_ESDM[KODE]) })) : ""} ${pil("an.est")}`, isiHtml: grafik + `<h3 class="jm-tk-sub">${esc(t("tk.g.tabel"))}</h3>` + tabel(["tk.c.prov", "tk.c.potensi", "tk.c.terpasang", "tk.c.rasio", "tk.c.celah"], baris),
+    sumber: sumberLipat([s1 && sumberPel(s1.sumber_id, s1.halaman), s2 && sumberPel(s2.sumber_id, s2.halaman), POT_ESDM[KODE] && SRC_ESDM]), csv: true,
   });
 }
 
@@ -114,13 +120,13 @@ function sProyek(D) {
     const fid = (p.berita_ids || []).find((b) => fotoBerita(FOTO, b)), foto = fid ? fotoBerita(FOTO, fid) : "";
     const ubin = foto ? `<span class="jm-tk-pt"><img src="${esc(foto)}" alt="" width="64" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>`
       : `<span class="jm-tk-pt jm-tk-pt-k jm-tek-${esc(KODE)}">${ikonTek(KODE)}<b>${k ? esc(num(k.nilai, 0)) : "-"}</b>${k ? `<small>${esc(k.satuan)}</small>` : ""}</span>`;
-    const nama = `<span class="jm-tk-pj">${ubin}<span class="jm-tk-pj-t"><a href="/p/${esc(p.id)}">${esc(namaProyek(p))}</a>${pem ? `<small>${tautOrg(pem)}</small>` : ""}</span></span>`;
+    const nama = `<span class="jm-tk-pj">${ubin}<span class="jm-tk-pj-t">${p.profil === false ? `<b>${esc(namaProyek(p))}</b>` : `<a href="/p/${esc(p.id)}">${esc(namaProyek(p))}</a>`}${pem ? `<small>${tautOrg(pem)}</small>` : ""}</span></span>`;
     const lok = p.lokasi?.provinsi ? tautProvinsi(p.lokasi.provinsi) : `<span class="jm-tk-redup">${esc(t("tk.lokasi_belum"))}</span>`;
     return `<tr${i >= BATAS_PROYEK ? " hidden" : ""}>${sel("tk.c.nama", nama)}${sel("tk.c.prov", lok)}${sel("tk.c.kap", k ? `${esc(num(k.nilai, 1))} ${esc(k.satuan)}` : "-", "jm-num")}${sel("tk.c.status", pilStatus(p.status?.[0]?.nilai || "tidak-diketahui"), "jm-tengah")}${sel("tk.c.cod", cod(p) ?? "-", "jm-num")}</tr>`;
   }).join("");
   const lebih = navLokal({ total: urutP.length, per: BATAS_PROYEK, satuan: "jm.pag.u.proyek" });
   return bagian("tk-proyek", "proyek", "proyek", {
-    judulHtml: hlHtml("tk.s.proyek.j", num(urutP.length), { mw: num(jumlah(D.proyek.map(kapProyek))) }), sub: esc(t("tk.s.proyek.sub")),
+    judulHtml: hlHtml("tk.s.proyek.j", num(dijumlah(urutP).length), { mw: num(jumlah(dijumlah(urutP).map(kapProyek))) }), sub: esc(t("tk.s.proyek.sub")),
     isiHtml: tabel(["tk.c.nama", "tk.c.prov", "tk.c.kap", "tk.c.status", "tk.c.cod"], baris) + lebih,
     sumber: src("tk.src.proyek", PROY.dibangun_pada), csv: true,
     kakiHtml: lihatSemuaHtml(`/proyek?teknologi=${encodeURIComponent(KODE)}`, t("tk.lihat.proyek"), num(urutP.length)),
@@ -198,7 +204,7 @@ const mono = (nama, kunci) => `<b class="${warnaMono(kunci)}">${esc(inisial(nama
 function sPemain(D) {
   if (!D.org.length) return "";
   const stat = new Map();
-  for (const p of D.proyek) for (const id of new Set(Object.values(p.pihak || {}).flat().map((a) => a?.organisasi_id).filter(Boolean))) {
+  for (const p of dijumlah(D.proyek)) for (const id of new Set(Object.values(p.pihak || {}).flat().map((a) => a?.organisasi_id).filter(Boolean))) {
     const x = stat.get(id) || { n: 0, mw: 0 }; x.n++; x.mw += kapProyek(p); stat.set(id, x);
   }
   const berlogo = (o) => { const l = logoOrgSatu(o.id, o.nama, o.logo); return l && !l.startsWith("/img/logo/org/") ? 0 : 1; };
@@ -209,7 +215,7 @@ function sPemain(D) {
     const neg = String(o.internasional?.negara || "").toLowerCase(), bendera = /^[a-z]{2}$/.test(neg) ? `<img class="tkp-bd" src="/img/bendera/${neg}.svg" width="18" height="13" alt="${esc(neg.toUpperCase())}" loading="lazy" decoding="async" data-lg="1">` : "";
     const peran = (o.peran_rantai || []).slice(0, 2).map((r) => `<span class="tkp-pil tkp-peran">${esc(ada("tk.peran." + r) ? t("tk.peran." + r) : r)}</span>`).join("");
     const s = stat.get(o.id);
-    return `<li class="tkp-li"${i >= PER_PEMAIN ? " hidden" : ""}><a class="tkp-kartu" href="/o/${esc(o.id)}"><span class="tkp-lg">${mono(nama, o.id)}${lg ? `<img src="${esc(lg)}" data-lg="1" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}</span><span class="tkp-nm">${bendera}<strong>${esc(nama)}</strong></span><span class="tkp-pils">${kp}${peran}</span><small class="tkp-st">${esc(s ? t("tk.u.pemain.proyek", { n: num(s.n), mw: num(s.mw) }) : t("tk.u.pemain.nol"))}</small></a></li>`;
+    return `<li class="tkp-li"${i >= PER_PEMAIN ? " hidden" : ""}><a class="tkp-kartu" href="/o/${esc(o.id)}"><span class="tkp-lg">${mono(nama, o.id)}${lg ? `<img src="${esc(lg)}" data-lg="1" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}</span><span class="tkp-nm">${bendera}<strong>${esc(nama)}</strong></span><span class="tkp-pils">${kp}${peran}</span><small class="tkp-st">${esc(s ? t(s.mw ? "tk.u.pemain.proyek" : "tk.u.pemain.tanpa_mw", { n: num(s.n), mw: num(s.mw) }) : t("tk.u.pemain.nol"))}</small></a></li>`;
   }).join("");
   return bagian("tk-pemain", "direktori", "pemain", {
     judulHtml: hlHtml("tk.s.pemain.j", num(D.org.length), { nama: nm(KODE) }), sub: esc(t("tk.s.pemain.sub")),
@@ -260,6 +266,7 @@ export async function mulai(el) {
   [PEL, RUPTL, PROY, RANTAI, TKDN, REG, ORG, BER, FOTO, WKP, ATAP] = await Promise.all(
     ["peluang", "ruptl", "proyek", C.rantai ? "rantai_plts" : null, C.tkdn ? "tkdn" : null, "regulasi", "organisasi", "berita", "berita_foto", C.wkp ? "wkp" : null, C.atap ? "plts_atap" : null].map((n) => (n ? ambil(n) : null)),
   );
+  const terpadu = await ambil("proyek_terpadu"); if (PROY && terpadu) PROY = { ...PROY, baris: barisRinci(terpadu, PROY) };   // daftar yang sama dengan /proyek dan hub
   if (!PEL && !PROY && !REG && !BER) { el.replaceChildren(); tampilGalat(el, () => location.reload()); return; }
   const D = olah();
   el.innerHTML = [sPotensi(D), sRuptl(D), tampil("proyek") ? sProyek(D) : "", C.rantai || C.tkdn ? sRantai() : "", C.wkp ? sWkp() : "", C.atap ? sAtap() : "", sHarga(), tampil("reg") ? sReg(D) : "", tampil("pemain") ? sPemain(D) : "", sBerita(D), sTelusur(), sCara(D)].join("");

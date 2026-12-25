@@ -67,12 +67,12 @@ export function bagianPenjualan() {
   const P = X.be?.penjualan; if (!P) return "";
   const motor = P.motor, bev25 = P.bev.at(-1), pangsa = P.pangsa_bev.at(-1), tot = P.total_motor?.[0];
   const ubin = [
-    { l: t("bev.pj.bev", { th: bev25.tahun }), v: num(bev25.unit), s: t("bev.pj.unit"), b: buktiBe(bev25) },
+    { l: t("bev.pj.bev", { th: bev25.periode || bev25.tahun }), v: num(bev25.unit), s: t("bev.pj.unit"), b: buktiBe(bev25) },
     { l: t("bev.pj.pangsa", { th: pangsa.tahun }), v: num(pangsa.persen, 1) + "%", s: "", b: buktiBe(pangsa) },
     { l: t("bev.pj.byd"), v: num(P.merek_bev[0].pangsa) + "%", s: P.merek_bev[0].periode, b: buktiBe(P.merek_bev[0]) },
     { l: t("bev.pj.motor", { th: motor.at(-1).tahun }), v: num(motor.at(-1).unit), s: t("bev.pj.unit"), b: buktiBe(motor.at(-1)) },
   ];
-  return ex({ id: "bev-kendaraan-jual", ikon: "grafik", topik: t("bev.ey.jual"), judulHtml: esc(t("bev.j.jual", { th: bev25.tahun, n: num(bev25.unit) })), subHtml: esc(t("bev.s.jual")),
+  return ex({ id: "bev-kendaraan-jual", ikon: "grafik", topik: t("bev.ey.jual"), judulHtml: esc(t("bev.j.jual", { th: bev25.periode || bev25.tahun, n: num(bev25.unit) })), subHtml: esc(t("bev.s.jual")),
     isiHtml: `<div class="rg3-kisi">${ubin.map((u) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(u.l)}</span><p class="bev-angka"><b>${esc(u.v)}</b><span>${esc(u.s)}</span></p><span class="rg3-ab">${u.b}</span></div>`).join("")}</div>
 <h3 class="rg3-sub">${esc(t("bev.pj.mobil"))}</h3>${legendaHtml([{ kelas: "rg3-s-dunia", label: t("bev.pj.s.bev") }, { kelas: "rg3-s-banding", label: t("bev.pj.s.lain") }])}<div id="bev-kendaraan-jg" class="ih-bagan"></div>
 <h3 class="rg3-sub">${esc(t("bev.pj.motor_j"))}</h3><div id="bev-kendaraan-jm" class="ih-bagan"></div>${catatan("bev.n.jual", { n: num(tot?.unit || 0) })}`, kakiHtml: `<span class="bev-sumber">${sumberHtmlBe([...P.bev, ...P.motor, ...P.elektrifikasi].map((r) => r.sumber_id))}</span>` });
@@ -81,7 +81,7 @@ export function gambarPenjualan(el) {
   const P = X.be?.penjualan, a = el.querySelector("#bev-kendaraan-jg"), b = el.querySelector("#bev-kendaraan-jm"); if (!P || !a) return;
   const lain = new Map(P.elektrifikasi.map((e) => [e.tahun, e.unit]));
   a.innerHTML = kolomSvg({ el: a, satuan: t("bev.pj.unit"), label: t("bev.pj.mobil"), seri: [{ k: "bev", kelas: "rg3-s-dunia", label: t("bev.pj.s.bev") }, { k: "lain", kelas: "rg3-s-banding", label: t("bev.pj.s.lain") }],
-    kategori: P.bev.map((r, i) => { const l = lain.has(r.tahun) ? lain.get(r.tahun) - r.unit : 0, prev = P.bev[i - 1]; return { label: String(r.tahun), nilai: { bev: r.unit, lain: l }, tip: `${r.tahun}: ${num(r.unit)}`, th: tipHtml(String(r.tahun), [[t("bev.pj.s.bev"), num(r.unit)], ...(l ? [[t("bev.pj.s.lain"), num(l)]] : []), ...(prev ? [[t("bev.pj.tumbuh"), `${num(((r.unit - prev.unit) / prev.unit) * 100, 0)}%`]] : [])]) }; }) });
+    kategori: P.bev.map((r, i) => { const l = lain.has(r.tahun) ? lain.get(r.tahun) - r.unit : 0, prev = P.bev[i - 1]; const th = String(r.periode || r.tahun); return { label: th, nilai: { bev: r.unit, lain: l }, tip: `${th}: ${num(r.unit)}`, th: tipHtml(th, [[t("bev.pj.s.bev"), num(r.unit)], ...(l ? [[t("bev.pj.s.lain"), num(l)]] : []), ...(prev && !r.periode ? [[t("bev.pj.tumbuh"), `${num(((r.unit - prev.unit) / prev.unit) * 100, 0)}%`]] : [])]) }; }) });
   b.innerHTML = kolomSvg({ el: b, satuan: t("bev.pj.unit"), label: t("bev.pj.motor_j"), seri: [{ k: "m", kelas: "rg3-s-id", label: t("bev.pj.motor_j") }],
     kategori: P.motor.map((r) => ({ label: String(r.tahun), nilai: { m: r.unit }, tip: `${r.tahun}: ${num(r.unit)}`, th: tipHtml(String(r.tahun), [[t("bev.pj.motor_j"), num(r.unit)]]) })) });
 }

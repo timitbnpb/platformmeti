@@ -6,13 +6,14 @@
 //   node scripts/pipa/orang_wikidata.mjs --selftest
 // Etika: UA jujur, 1 permintaan serentak, jeda >= 2 dtk, 403/429 = berhenti. api.php Wikidata = antarmuka mesin resmi (pengecualian robots
 // yang sama dengan rekam_jejak.mjs). Cocok nama hanya diterima bila label PERSIS, manusia, WNI, dan >= 2 token bukti sama dengan jabatan/organisasi.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { bersihkan, labelJabatan, labelKampus } from './orang_bersih.mjs';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BERKAS = path.join(ROOT, 'public/data/orang.json');
 const CACHE = path.join(ROOT, 'data-panen/orang/raw/rekam/wd_kaya.json');

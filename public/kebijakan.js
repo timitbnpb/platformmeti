@@ -52,10 +52,11 @@ function bagMasukan() {
 function bagDampak() {
   const per = {};
   for (const r of d.regulasi_terbaru) for (const t of r.topik) per[t] = (per[t] || 0) + 1;
-  const urut = Object.entries(per).sort((a, z) => z[1] - a[1]), [tp, n] = urut[0] || ["", 0];
+  const urut = Object.entries(per).sort((a, z) => z[1] - a[1]), n = urut[0]?.[1] || 0;
+  const teratas = urut.filter(([, c]) => c === n).map(([t]) => tt("bd." + t)).join(", "); // seri disebut semua
   const bar = batangHtml(urut.slice(0, 8).map(([t, c]) => ({ id: t, label: tt("bd." + t), bagian: [{ nilai: c, kelas: "jm-an-c1" }], teks: `${num(c)} ${tt("satuan.aturan")}` })), { label: tt("dampak.bar") });
   $("s-dampak").innerHTML = seksi({
-    id: "dampak", ik: "analisis", topik: tt("dampak.topik"), judul: tt("dampak.judul", { n: d.regulasi_terbaru.length, bidang: tt("bd." + tp), k: n }), sub: tt("dampak.sub"), csv: true,
+    id: "dampak", ik: "analisis", topik: tt("dampak.topik"), judul: tt("dampak.judul", { n: d.regulasi_terbaru.length, bidang: teratas, k: n }), sub: tt("dampak.sub"), csv: true,
     isi: `${narasi(tt("dampak.narasi"))}<h3 class="jm-bantu">${esc(tt("dampak.bar"))}</h3>${bar}<div id="t-dampak"></div>${catatan(tt("dampak.catatan"))}${sumber(SUM())}`,
   });
   pasangBar($("s-dampak"));
@@ -89,9 +90,9 @@ function bagTarget() {
   const seri = d.realisasi.pembangkitan_ebt_persen.map((p) => ({ x: p.tahun, y: p.nilai, teks: `${p.tahun}: ${num(p.nilai, 1)}%` }));
   const rup = d.target.find((x) => x.id === "ruptl-2034-bauran"), ndc = d.target.find((x) => x.id === "ndc-2030");
   const g = garisSvg({ titik: seri, ref: [{ y: rup.min, teks: tt("target.ref_ruptl", { v: num(rup.min, 1) }) }], lebar: Math.min(720, ($("isi").clientWidth || 640) - 40), label: tt("target.grafik") });
-  const akhir = seri[seri.length - 1];
+  const akhir = d.realisasi.pembangkitan_ebt_persen_esdm?.at(-1); // judul memakai angka utama ESDM (E-36); grafik tetap seri OWID sebagai pembanding
   $("s-target").innerHTML = seksi({
-    id: "target", ik: "grafik", topik: tt("target.topik"), judul: tt("target.judul", { v: num(akhir.y, 1), tahun: akhir.x, t: num(rup.min, 1), ndc: num(ndc.min, 1) }), sub: tt("target.sub"), csv: false,
+    id: "target", ik: "grafik", topik: tt("target.topik"), judul: tt("target.judul", { v: num(akhir.nilai, 1), tahun: akhir.tahun, t: num(rup.min, 1), ndc: num(ndc.min, 1) }), sub: tt("target.sub"), csv: false,
     isi: `${narasi(tt("target.narasi"))}<h3 class="jm-bantu">${esc(tt("target.grafik"))}</h3>${g}<p class="jm-bantu"><a href="/target">${esc(tt("target.ke_target"))}</a></p>${catatan(tt("target.catatan"))}${sumber(Object.values(d.target_sumber).slice(0, 4).map((s) => ({ sumber: s.judul, url: s.url, tanggal: d.dibangun_pada })))}`,
   });
 }

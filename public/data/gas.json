@@ -2,8 +2,17 @@
  "lapis": "gas",
  "dibangun_pada": "2026-11-08",
  "tanggal": "2026-11-08",
- "keterangan": "Modul gas jembatan transisi ujung ke ujung. Berkas ini hanya memuat rujukan id ke data yang sudah ada (organisasi, regulasi, isu, energi baru) dan butir baru bersumber; tidak ada pembangkit gas di proyek_terpadu.json atau gem_pembangkit.json sehingga semua butir pembangkit, terminal, pipa, dan harga di sini baru.",
+ "keterangan": "Modul gas jembatan transisi ujung ke ujung. Modul ini merujuk data organisasi, regulasi, isu, dan energi baru, ditambah butir baru bersumber untuk pembangkit gas, terminal, pipa, dan harga.",
  "sumber": [
+  {
+   "id": "katadata-lng-13",
+   "judul": "ESDM: kebijakan harga LNG industri hanya berlaku hingga 31 Desember 2026 (US$13 per MMBTU; 10 Juli 2026)",
+   "penerbit": "Katadata",
+   "url": "https://katadata.co.id/berita/energi/6a509ce2ef462/esdm-kebijakan-harga-lng-industri-hanya-berlaku-hingga-31-desember-2026",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
   {
    "id": "kontan-6529",
    "judul": "PLN targetkan tambahan kapasitas pembangkit gas 6.529 MW hingga 2034 (PLTG dan PLTMG; proyek bernama; target 2027 941 MW)",
@@ -24,7 +33,7 @@
   },
   {
    "id": "ibp-cerah",
-   "judul": "Gas-fired power plants expansion could cost Indonesia up to Rp155.8 T yearly (CERAH; hanya judul dan ringkasan hasil pencarian dibaca)",
+   "judul": "Gas-fired power plants expansion could cost Indonesia up to Rp155.8 T yearly (CERAH; belum diverifikasi)",
    "penerbit": "Indonesia Business Post",
    "url": "https://indonesiabusinesspost.com/4956/society-environment-and-culture/gas-fired-power-plants-expansion-could-cost-indonesia-up-to-rp155-8-t-yearly",
    "tahun": 2025,
@@ -33,7 +42,7 @@
   },
   {
    "id": "bisnis-pltg10",
-   "judul": "Tambahan PLTG 10 GW bisa bebani negara hingga Rp155 triliun per tahun (hanya judul dibaca, situs menolak akses otomatis)",
+   "judul": "Tambahan PLTG 10 GW bisa bebani negara hingga Rp155 triliun per tahun (belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20250809/44/1900730/tambahan-pltg-10-gw-bisa-bebani-negara-hingga-rp155-triliun-per-tahun",
    "tahun": 2025,
@@ -42,7 +51,7 @@
   },
   {
    "id": "tanahair-gas",
-   "judul": "Gas supply, a key challenge amid gas-fired power plants dominance in 2025-2034 electricity plan (kumulatif PLTG sekitar 10,5 GW; hanya cuplikan hasil pencarian dibaca)",
+   "judul": "Gas supply, a key challenge amid gas-fired power plants dominance in 2025-2034 electricity plan (kumulatif PLTG sekitar 10,5 GW; belum diverifikasi)",
    "penerbit": "Tanah Air",
    "url": "https://tanahair.net/?p=11784",
    "tahun": 2025,
@@ -51,7 +60,7 @@
   },
   {
    "id": "hukumonline-ruptl",
-   "judul": "Bahlil resmi umumkan RUPTL tahun 2025-2034 (hanya judul dibaca)",
+   "judul": "Bahlil resmi umumkan RUPTL tahun 2025-2034 (belum diverifikasi)",
    "penerbit": "Hukumonline",
    "url": "https://www.hukumonline.com/berita/a/bahlil-resmi-umumkan-ruptl-tahun-2025-2034-lt68344d6f0dc8a",
    "tahun": 2025,
@@ -60,7 +69,7 @@
   },
   {
    "id": "cat-indonesia",
-   "judul": "Climate Action Tracker, Indonesia: policies and action (kritik RUPTL 2025-2034: tambahan EBT ditunda ke setelah 2030, gas dan batubara bertambah; cuplikan hasil pencarian)",
+   "judul": "Climate Action Tracker, Indonesia: policies and action (kritik RUPTL 2025-2034: tambahan EBT ditunda ke setelah 2030, gas dan batubara bertambah; belum diverifikasi)",
    "penerbit": "Climate Action Tracker",
    "url": "https://climateactiontracker.org/countries/indonesia/2025-12-08/policies-action/",
    "tahun": 2025,
@@ -69,7 +78,7 @@
   },
   {
    "id": "mitsubishi-bisnis",
-   "judul": "Bidik PLTGU Jawa, Mitsubishi Power lirik proyek baru di RUPTL teranyar (hanya judul dibaca)",
+   "judul": "Bidik PLTGU Jawa, Mitsubishi Power lirik proyek baru di RUPTL teranyar (belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20260214/44/1952967/bidik-pltu-jawa-mitsubishi-power-lirik-proyek-baru-di-ruptl-teranyar",
    "tahun": 2026,
@@ -96,7 +105,7 @@
   },
   {
    "id": "pertamina-jawa1",
-   "judul": "Reducing carbon emissions by 3.3 million tons per year, Jawa-1 PLTGU, the largest in Southeast Asia, is ready to operate (hanya judul dibaca)",
+   "judul": "Reducing carbon emissions by 3.3 million tons per year, Jawa-1 PLTGU, the largest in Southeast Asia, is ready to operate (belum diverifikasi)",
    "penerbit": "Pertamina",
    "url": "https://pertamina.com/en/news-room/news-release/reducing-carbon-emissions-by-3.3-million-tons-per-year-jawa-1-pltgu-the-largest-in-southeast-asia-is-ready-to-operate",
    "tahun": 2024,
@@ -132,7 +141,7 @@
   },
   {
    "id": "voi-lampung",
-   "judul": "FSRU Lampung receives 20th LNG cargo with a capacity of 130,000 m3 (penyimpanan 170.000 m3, regasifikasi 240 MMSCFD; cuplikan hasil pencarian)",
+   "judul": "FSRU Lampung receives 20th LNG cargo with a capacity of 130,000 m3 (penyimpanan 170.000 m3, regasifikasi 240 MMSCFD; belum diverifikasi)",
    "penerbit": "VOI",
    "url": "https://voi.id/en/amp/534822",
    "tahun": 2025,
@@ -141,7 +150,7 @@
   },
   {
    "id": "migas-lampung",
-   "judul": "FSRU Lampung pasok gas untuk listrik (hanya judul dibaca)",
+   "judul": "FSRU Lampung pasok gas untuk listrik (belum diverifikasi)",
    "penerbit": "Ditjen Migas, Kementerian ESDM",
    "url": "https://migas.esdm.go.id/post/fsru-lampung-pasok-gas-untuk-listrik",
    "tahun": 2014,
@@ -150,7 +159,7 @@
   },
   {
    "id": "woodmac-arun",
-   "judul": "Asset report: Arun regas LNG regasification terminal (3,0 mtpa nominal; penyimpanan 636.000 m3 dalam 5 tangki; cuplikan hasil pencarian)",
+   "judul": "Asset report: Arun regas LNG regasification terminal (3,0 mtpa nominal; penyimpanan 636.000 m3 dalam 5 tangki; belum diverifikasi)",
    "penerbit": "Wood Mackenzie",
    "url": "https://www.woodmac.com/reports/lng-arun-regas-lng-regas-terminal-13895599/",
    "tahun": null,
@@ -168,7 +177,7 @@
   },
   {
    "id": "jakpost-badak",
-   "judul": "Badak plant and the future of Indonesia's LNG industry (Bontang delapan train, 22,5 mtpa; 2021 hanya dua train beroperasi; cuplikan hasil pencarian)",
+   "judul": "Badak plant and the future of Indonesia's LNG industry (Bontang delapan train, 22,5 mtpa; 2021 hanya dua train beroperasi; belum diverifikasi)",
    "penerbit": "The Jakarta Post",
    "url": "https://www.thejakartapost.com/paper/2021/07/19/badak-plant-and-the-future-of-indonesias-lng-industry.html",
    "tahun": 2021,
@@ -177,7 +186,7 @@
   },
   {
    "id": "porttech-lng",
-   "judul": "The changing face of Indonesian LNG and LPG markets (Tangguh 7,6 mtpa, ekspansi menuju 11,4 mtpa; Donggi-Senoro 2 mtpa sejak 2014; pasokan swap ke Arun dan FSRU Jawa Barat; cuplikan hasil pencarian)",
+   "judul": "The changing face of Indonesian LNG and LPG markets (Tangguh 7,6 mtpa, ekspansi menuju 11,4 mtpa; Donggi-Senoro 2 mtpa sejak 2014; pasokan swap ke Arun dan FSRU Jawa Barat; belum diverifikasi)",
    "penerbit": "Port Technology International",
    "url": "https://www.porttechnology.org/technical-papers/the_changing_face_of_indonesian_lng_and_lpg_markets/",
    "tahun": null,
@@ -204,7 +213,7 @@
   },
   {
    "id": "katadata-cisem-86",
-   "judul": "Pipa gas Cisem tahap 2 ditargetkan rampung Maret 2026, progres sudah 86% (cuplikan hasil pencarian)",
+   "judul": "Pipa gas Cisem tahap 2 ditargetkan rampung Maret 2026, progres sudah 86% (belum diverifikasi)",
    "penerbit": "Katadata",
    "url": "https://katadata.co.id/amp/berita/industri/68da284a3c8d0/pipa-gas-cisem-tahap-2-ditargetkan-rampung-maret-2026-progres-sudah-86/",
    "tahun": 2025,
@@ -240,7 +249,7 @@
   },
   {
    "id": "bisnis-hgbt5",
-   "judul": "Kemenperin lega HGBT dilanjut 5 tahun meski harga naik (hanya judul dibaca)",
+   "judul": "Kemenperin lega HGBT dilanjut 5 tahun meski harga naik (belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20250123/257/1834367/kemenperin-lega-hgbt-dilanjut-5-tahun-meski-harga-naik",
    "tahun": 2025,
@@ -249,7 +258,7 @@
   },
   {
    "id": "bisnis-hgbt2027",
-   "judul": "Bahlil pastikan pasokan gas murah industri (HGBT) terpenuhi pada 2027 (hanya judul dibaca)",
+   "judul": "Bahlil pastikan pasokan gas murah industri (HGBT) terpenuhi pada 2027 (belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20251028/44/1924002/bahlil-pastikan-pasokan-gas-murah-industri-hgbt-terpenuhi-pada-2027",
    "tahun": 2025,
@@ -294,7 +303,7 @@
   },
   {
    "id": "bisnis-dmo-gas",
-   "judul": "Pengusaha usul DMO gas demi penuhi kebutuhan domestik (hanya judul dibaca)",
+   "judul": "Pengusaha usul DMO gas demi penuhi kebutuhan domestik (belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20250717/257/1894119/pengusaha-usul-dmo-gas-demi-penuhi-kebutuhan-domestik",
    "tahun": 2025,
@@ -303,7 +312,7 @@
   },
   {
    "id": "petromindo-dmo-lng",
-   "judul": "Strengthening domestic gas supply, Aspebindo pushes government to implement LNG DMO (hanya judul dibaca)",
+   "judul": "Strengthening domestic gas supply, Aspebindo pushes government to implement LNG DMO (belum diverifikasi)",
    "penerbit": "Petromindo",
    "url": "https://www.petromindo.com/news/article/strengthening-domestic-gas-supply-aspebindo-pushes-government-to-implement-lng-dmo",
    "tahun": 2025,
@@ -312,7 +321,7 @@
   },
   {
    "id": "warta-lng2026",
-   "judul": "Prioritas domestik, pemerintah atur ulang alokasi ekspor LNG 2026 (hanya judul dibaca)",
+   "judul": "Prioritas domestik, pemerintah atur ulang alokasi ekspor LNG 2026 (belum diverifikasi)",
    "penerbit": "Warta Ekonomi",
    "url": "https://wartaekonomi.co.id/read595083/prioritas-domestik-pemerintah-atur-ulang-alokasi-ekspor-lng-2026",
    "tahun": 2026,
@@ -348,7 +357,7 @@
   },
   {
    "id": "li-h2-pln",
-   "judul": "Hidrogen jadi andalan baru PLN (PLTGU Priok menunggu pasokan hidrogen skala besar; cuplikan hasil pencarian)",
+   "judul": "Hidrogen jadi andalan baru PLN (PLTGU Priok menunggu pasokan hidrogen skala besar; belum diverifikasi)",
    "penerbit": "listrikindonesia.com",
    "url": "https://listrikindonesia.com/detail/16621/hidrogen-jadi-andalan-baru-pln",
    "tahun": 2025,
@@ -425,8 +434,8 @@
     "sumber_id": "tanahair-gas",
     "tingkat_bukti": "via-pihak-ketiga",
     "ket": {
-     "id": "Kumulatif tambahan PLTG pada 2034 menurut kutipan dokumen RUPTL (cuplikan; dokumen asli belum dibaca).",
-     "en": "Cumulative PLTG additions by 2034 per a quote of the RUPTL document (snippet; original not read)."
+     "id": "Kumulatif tambahan PLTG pada 2034 menurut kutipan dokumen RUPTL (belum diverifikasi).",
+     "en": "Cumulative PLTG additions by 2034 per a quote of the RUPTL document (not yet verified)."
     }
    },
    {
@@ -981,8 +990,8 @@
    {
     "k": "lima_tahun",
     "teks": {
-     "id": "Media memberitakan HGBT dilanjutkan lima tahun dengan harga lebih tinggi (hanya judul dibaca); lama berlaku tidak tertulis dalam siaran ESDM.",
-     "en": "Media report HGBT continuing for five years at a higher price (headline only); the duration is not stated in the ESDM release."
+     "id": "Media memberitakan HGBT dilanjutkan lima tahun dengan harga lebih tinggi (belum diverifikasi); lama berlaku tidak tertulis dalam siaran ESDM.",
+     "en": "Media report HGBT continuing for five years at a higher price (not yet verified); the duration is not stated in the ESDM release."
     },
     "sumber_id": "bisnis-hgbt5",
     "tingkat_bukti": "via-pihak-ketiga"
@@ -990,14 +999,23 @@
    {
     "k": "pasokan2027",
     "teks": {
-     "id": "Menteri ESDM disebut memastikan pasokan HGBT terpenuhi pada 2027 (hanya judul dibaca).",
-     "en": "The Minister of ESDM is reported to assure HGBT supply will be met in 2027 (headline only)."
+     "id": "Menteri ESDM disebut memastikan pasokan HGBT terpenuhi pada 2027 (belum diverifikasi).",
+     "en": "The Minister of ESDM is reported to assure HGBT supply will be met in 2027 (not yet verified)."
     },
     "sumber_id": "bisnis-hgbt2027",
     "tingkat_bukti": "via-pihak-ketiga"
    }
   ],
   "kontrak": [
+   {
+    "k": "lng_industri",
+    "teks": {
+     "id": "LNG untuk industri di luar harga gas tertentu (HGBT): US$13 per MMBTU, sebelumnya sekitar US$20 sampai 23; berlaku sampai 31 Desember 2026 dan perpanjangannya belum diputuskan.",
+     "en": "LNG for industry outside the specified gas price (HGBT): US$13 per MMBTU, previously about US$20 to 23; valid until 31 December 2026, with no decision yet on an extension."
+    },
+    "sumber_id": "katadata-lng-13",
+    "tingkat_bukti": "media"
+   },
    {
     "k": "jawa1_ppa",
     "teks": {
@@ -1184,8 +1202,8 @@
    },
    {
     "teks": {
-     "id": "Pemerintah mengalihkan sebagian jatah ekspor LNG ke kebutuhan domestik dan mengevaluasi kontrak ekspor secara berkala (hanya judul dibaca).",
-     "en": "The government is diverting part of LNG export allocations to domestic needs and reviewing export contracts periodically (headline only)."
+     "id": "Pemerintah mengalihkan sebagian jatah ekspor LNG ke kebutuhan domestik dan mengevaluasi kontrak ekspor secara berkala (belum diverifikasi).",
+     "en": "The government is diverting part of LNG export allocations to domestic needs and reviewing export contracts periodically (not yet verified)."
     },
     "sumber_id": "warta-lng2026",
     "tingkat_bukti": "via-pihak-ketiga"
@@ -1200,7 +1218,7 @@
    },
    {
     "teks": {
-     "id": "Pengusaha (HIPMI) dan asosiasi (Aspebindo) mengusulkan DMO gas formal pada pertengahan 2025 (hanya judul dibaca), yang menandakan DMO gas belum berlaku sebagai kewajiban formal pada saat itu.",
+     "id": "Pengusaha (HIPMI) dan asosiasi (Aspebindo) mengusulkan DMO gas formal pada pertengahan 2025 (belum diverifikasi), yang menandakan DMO gas belum berlaku sebagai kewajiban formal pada saat itu.",
      "en": "Businesses (HIPMI) and an association (Aspebindo) proposed a formal gas DMO in mid-2025 (headlines only), implying a gas DMO was not yet in force as a formal obligation."
     },
     "sumber_id": "bisnis-dmo-gas",
@@ -1251,8 +1269,8 @@
      "en": "CERAH"
     },
     "teks": {
-     "id": "Tambahan 10,3 GW gas dapat menambah biaya hingga Rp155,8 triliun per tahun (ringkasan hasil pencarian; analisis asli belum dibaca).",
-     "en": "The extra 10.3 GW of gas could add up to Rp155.8 trillion a year (search summary; original analysis not read)."
+     "id": "Tambahan 10,3 GW gas dapat menambah biaya hingga Rp155,8 triliun per tahun (belum diverifikasi).",
+     "en": "The extra 10.3 GW of gas could add up to Rp155.8 trillion a year (not yet verified)."
     },
     "sumber_id": "ibp-cerah",
     "tingkat_bukti": "via-pihak-ketiga"
@@ -1264,8 +1282,8 @@
      "en": "Climate Action Tracker"
     },
     "teks": {
-     "id": "RUPTL menunda sebagian besar tambahan EBT hingga setelah 2030 sambil menambah batubara dan gas lima tahun ke depan, sehingga memperbesar risiko kelebihan pasokan, aset terdampar, dan keterkungkungan jangka panjang (cuplikan).",
-     "en": "The RUPTL back-loads most renewable additions beyond 2030 while expanding coal and gas in the next five years, raising risks of oversupply, stranded assets and long-term lock-in (snippet)."
+     "id": "RUPTL menunda sebagian besar tambahan EBT hingga setelah 2030 sambil menambah batubara dan gas lima tahun ke depan, sehingga memperbesar risiko kelebihan pasokan, aset terdampar, dan keterkungkungan jangka panjang (belum diverifikasi).",
+     "en": "The RUPTL back-loads most renewable additions beyond 2030 while expanding coal and gas in the next five years, raising risks of oversupply, stranded assets and long-term lock-in (not yet verified)."
     },
     "sumber_id": "cat-indonesia",
     "tingkat_bukti": "kajian"
@@ -1322,8 +1340,8 @@
    },
    {
     "teks": {
-     "id": "PLTGU Priok dilaporkan tinggal menunggu pasokan hidrogen skala besar (cuplikan hasil pencarian); hasil uji di Priok dan Muara Karang tidak ditemukan.",
-     "en": "The Priok combined-cycle plant is reported to be waiting only for large-scale hydrogen supply (search snippet); test results at Priok and Muara Karang were not found."
+     "id": "PLTGU Priok dilaporkan tinggal menunggu pasokan hidrogen skala besar (belum diverifikasi); hasil uji di Priok dan Muara Karang tidak ditemukan.",
+     "en": "The Priok combined-cycle plant is reported to be waiting only for large-scale hydrogen supply (not yet verified); test results at Priok and Muara Karang were not found."
     },
     "sumber_id": "li-h2-pln",
     "tingkat_bukti": "via-pihak-ketiga"
@@ -1499,7 +1517,7 @@
    "fakta": [
     {
      "teks": {
-      "id": "Membidik tiga hingga empat proyek PLTGU di Jawa dalam RUPTL terbaru (hanya judul dan ringkasan dibaca).",
+      "id": "Membidik tiga hingga empat proyek PLTGU di Jawa dalam RUPTL terbaru (belum diverifikasi).",
       "en": "Eyeing three to four combined-cycle projects in Java under the latest RUPTL (headline and summary only)."
      },
      "sumber_id": "mitsubishi-bisnis",
@@ -1809,9 +1827,9 @@
   "Kontrak jual beli gas pembangkit (harga, volume, take-or-pay) tidak ditemukan di sumber publik; yang tercatat hanya kontrak listrik 25 tahun Jawa-1 dan angka kargo PLN EPI.",
   "Kapasitas FSRU Jawa Satu, terminal Benoa, dan FSRU Jawa Tengah (Cilacap) tidak ditemukan dalam sumber yang dapat dibuka; status terkini Nusantara Regas Satu dan Arun juga belum diverifikasi.",
   "Panjang total jaringan pipa transmisi dan distribusi nasional serta status ruas Sumatra lain tidak ditemukan; hanya Cisem II, Dumai-Sei Mangkei, dan pipa FSRU Jawa-1.",
-  "Dokumen resmi Neraca Gas Bumi 2025-2034 tidak ditemukan; yang dipakai proyeksi PGN dan pernyataan Menteri ESDM. Situs Bisnis.com menolak akses otomatis (403) sehingga sejumlah sumbernya hanya terbaca judulnya.",
+  "Dokumen resmi Neraca Gas Bumi 2025-2034 tidak ditemukan; yang dipakai proyeksi PGN dan pernyataan Menteri ESDM. Sebagian sumbernya belum diverifikasi.",
   "Status hukum DMO gas formal (nomor dan tahun Permen) tidak terverifikasi.",
   "Hasil uji co-firing hidrogen di PLTGU Priok dan PLTG Muara Karang tidak ditemukan; satu-satunya uji terdokumentasi di PLTDG Pesanggaran, dengan asal hidrogen tidak disebut.",
-  "Emisi metana rantai pasok gas Indonesia tidak ditemukan dalam sumber yang boleh dibaca, sehingga perbandingan emisi daur hidup gas dengan batubara tidak ditampilkan."
+  "Emisi metana rantai pasok gas Indonesia tidak ditemukan dalam sumber terbuka, sehingga perbandingan emisi daur hidup gas dengan batubara tidak ditampilkan."
  ]
 }

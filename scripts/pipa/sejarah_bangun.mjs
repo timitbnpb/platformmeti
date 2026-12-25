@@ -1,11 +1,12 @@
 // Bangun public/data/sejarah.json dari kurasi sejarah_data.mjs + kapasitas_tren.json (IRENA) + regulasi.json.
 // Tidak ada permintaan jaringan; cek URL terpisah: node scripts/pipa/sejarah_bangun.mjs --cek-url (UA proyek, jeda 2 dtk, berhenti di 403/429).
+import { ASAL } from '../mesin/asal.mjs';
 import { readFileSync, writeFileSync } from "node:fs";
 import { PERISTIWA } from "./sejarah_data.mjs";
 import { namaProyek } from "../../public/inti/nama_proyek.js";
 import { logoOrgSatu } from "../../public/inti/logo_org.js";
 
-const TOPIK = { surya: ["Energi surya", "Solar energy"], bayu: ["Energi bayu", "Wind energy"], hidro: ["Hidro", "Hydro"], "panas-bumi": ["Panas bumi", "Geothermal"], karbon: ["Karbon", "Carbon"], "transisi-berkeadilan": ["Transisi berkeadilan", "Just transition"], "pembiayaan-hijau": ["Pembiayaan hijau", "Green finance"], "sampah-energi": ["Sampah menjadi energi", "Waste to energy"] };
+const TOPIK = { bioenergi: ["Bioenergi", "Bioenergy"], surya: ["Energi surya", "Solar energy"], bayu: ["Energi bayu", "Wind energy"], hidro: ["Hidro", "Hydro"], "panas-bumi": ["Panas bumi", "Geothermal"], karbon: ["Karbon", "Carbon"], "transisi-berkeadilan": ["Transisi berkeadilan", "Just transition"], "pembiayaan-hijau": ["Pembiayaan hijau", "Green finance"], "sampah-energi": ["Sampah menjadi energi", "Waste to energy"] };
 const JENIS = { uu: "UU", pp: "PP", perpres: "Perpres", keppres: "Keppres", inpres: "Inpres", "permen-esdm": "Permen ESDM", "permen-kemenkeu": "PMK", "permen-kemenperin": "Permenperin", perda: "Perda" };
 export const labelReg = (r) => `${JENIS[r.id.replace(/-\d+-\d{4}$/, "").replace(/-b?\d+.*$/, "")] ?? JENIS[r.jenis] ?? r.jenis} ${r.nomor}/${r.tahun}`;
 
@@ -51,13 +52,13 @@ export function bangun(hariIni = new Date().toISOString().slice(0, 10)) {
   const total = tren.baris.filter((b) => b.teknologi === "total_ebt").map((b) => ({ tahun: b.tahun, mw: b.kapasitas_mw }));
   return { lapis: "publik", dibangun_pada: hariIni, jumlah: peristiwa.length, kategori: KATEGORI, peristiwa,
     kapasitas: { tahun, seri, total_irena: total, sumber: tren.sumber.filter((s) => s.id === "s-irena"), tingkat_bukti: "resmi", catatan_id: "Kapasitas terpasang akhir tahun menurut IRENA (on-grid dan off-grid); angka PLN/ESDM bisa berbeda. Tahun terbaru bersifat sementara.", catatan_en: "Year-end installed capacity per IRENA (on- and off-grid); PLN/ESDM figures can differ. The latest year is provisional." },
-    celah: ["Sebelum 2000 tidak ada deret kapasitas terbuka yang kami baca; grafik mulai 2000.", "Tahun PLTA kolonial (Bengkok, Plengan, Tonsealama, Rasak Bungo) berasal dari media dan bervariasi antar sumber; belum diverifikasi ke arsip primer.", "Bengkok dan Plengan belum ada di proyek.json sehingga tidak bertaut ke profil proyek."] };
+    celah: ["Sebelum 2000 tidak ada deret kapasitas terbuka yang kami baca; grafik mulai 2000.", "Tahun PLTA kolonial (Bengkok, Plengan, Tonsealama, Rasak Bungo) berasal dari media dan bervariasi antar sumber; belum diverifikasi ke arsip primer.", "Bengkok dan Plengan belum ada di daftar proyek sehingga tidak bertaut ke profil proyek."] };
 }
 
 if (process.argv[1] === new URL(import.meta.url).pathname) {
   const d = bangun();
   if (process.argv.includes("--cek-url")) {
-    const UA = "METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)";
+    const UA = `METI-Network-research/0.1 (+${ASAL})`;
     const urls = [...new Set(d.peristiwa.flatMap((e) => e.sumber.map((s) => s.url)))];
     for (const u of urls) {
       const r = await fetch(u, { method: "GET", headers: { "user-agent": UA }, redirect: "follow" }).catch((e) => ({ status: "ERR " + e.message }));

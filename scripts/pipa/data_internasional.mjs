@@ -6,6 +6,7 @@
 //   node scripts/pipa/data_internasional.mjs --selftest
 // Aturan: entitas tanpa sumber berurl TIDAK dibangun. Negara = inferensi (benih) sampai situs terbaca; situs wajib memuat nama.
 // Tanpa LinkedIn/medsos/login/paywall; tanpa data pribadi; tanpa surel di UA.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -15,7 +16,7 @@ import { CALON, MULTI } from './internasional_seed.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const D = path.join(ROOT, 'data/internasional');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP = 2200;
 const J = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
 const norm = (s) => ' ' + String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
@@ -40,7 +41,7 @@ function korpus() {
   for (const b of J('public/data/tkdn.json').baris) add([b.produsen, b.merk].join(' ; '), b.sumber_url, b.tanggal, 'resmi', 'tkdn', 'sertifikat TKDN Kemenperin: ' + b.produsen);
   for (const b of J('public/data/video.json').baris) add(b.judul, b.url, b.tanggal_ambil, 'media', 'video', 'video ' + b.kanal);
   const af = path.join(D, 'antara.json'); const KONTEKS_ID = /(indonesia|pertamina|\bpln\b|esdm|\bri\b|\bitb\b|barito|nusantara|jakarta|batam|jawa|sumatera|kalimantan|sulawesi|papua|bali)/i;
-  if (fs.existsSync(af)) for (const rows of Object.values(JSON.parse(fs.readFileSync(af, 'utf8')).baris)) for (const r of rows) if (KONTEKS_ID.test(r.judul)) add(r.judul, r.url, r.tanggal, 'media', 'berita', 'judul berita Antara (pencarian)');
+  if (fs.existsSync(af)) for (const rows of Object.values(JSON.parse(fs.readFileSync(af, 'utf8')).baris)) for (const r of rows) if (KONTEKS_ID.test(r.judul)) add(r.judul, r.url, r.tanggal, 'media', 'berita', 'judul berita ' + r.media);
   const wf = path.join(D, 'wiki.json');
   if (fs.existsSync(wf)) for (const [h, tx] of Object.entries(JSON.parse(fs.readFileSync(wf, 'utf8')).halaman)) if (tx && !/^(Hydrogen_economy|Asia_Pacific)/.test(h)) for (const par of tx.split(/\n\n+/)) if (par.length > 40 && /(energy|power|solar|wind|geothermal|hydro|electric|renewable|battery|batteries|coal|nuclear|nickel|biofuel|biodiesel|hydrogen|lng|grid|turbine|jetp|loan|grant|fund|financ)/i.test(par)) add(par.replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, '$1'), 'https://en.wikipedia.org/wiki/' + h, TGL, 'media', 'wikipedia', 'Wikipedia (CC BY-SA), artikel ' + h.replace(/_/g, ' ') + ', tentang Indonesia');
   const proyek = J('public/data/proyek.json').baris; const peta = new Map();
@@ -128,32 +129,6 @@ async function cmdSitus() {
   fs.writeFileSync(f, JSON.stringify(lama, null, 1) + '\n');
 }
 
-// ---------- antara: judul berita Antara (robots.txt mengizinkan /search; jeda >= 2,2 dtk) untuk calon tanpa sumber ----------
-const BULAN = { januari: 1, februari: 2, maret: 3, april: 4, mei: 5, juni: 6, juli: 7, agustus: 8, september: 9, oktober: 10, november: 11, desember: 12 };
-const KATA_ENERGI = /(energi|listrik|surya|angin|bayu|panas bumi|geotermal|pembangkit|plts|pltb|pltp|plta|hidrogen|baterai|investasi|pendanaan|hibah|pinjaman|kerja sama|kemitraan|jetp|transisi|karbon|kendaraan listrik|nikel|biodiesel|sampah|pabrik|modul)/i;
-export function uraiAntara(html) {
-  const out = []; const re = /<h2 class="h5"><a href="(https:\/\/www\.antaranews\.com\/berita\/[^"]+)" title="([^"]*)"[\s\S]*?<span class="text-dark text-capitalize">([^<]+)<\/span>/g;
-  for (const m of html.matchAll(re)) { const d = m[3].trim().toLowerCase().match(/(\d{1,2}) ([a-z]+) (\d{4})/); out.push({ url: m[1], judul: m[2].replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'"), tanggal: d && BULAN[d[2]] ? `${d[3]}-${String(BULAN[d[2]]).padStart(2, '0')}-${d[1].padStart(2, '0')}` : TGL }); }
-  return out;
-}
-async function cmdAntara() {
-  const f = path.join(D, 'antara.json'); const lama = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { baris: {} };
-  const b = JSON.parse(fs.readFileSync(path.join(D, 'bukti.json'), 'utf8')); const calon = parseCalon();
-  const belum = calon.filter((c) => !b.baris.some((x) => x.nama === c.nama) && !lama.baris[c.nama]);
-  if (!(await bolehRobots('https://www.antaranews.com/search?q=x'))) { console.error('robots melarang'); return; }
-  for (const c of belum) {
-    const q = encodeURIComponent(c.nama.replace(/\(.*?\)/g, '').trim() + ' energi');
-    try {
-      const res = await fetch('https://www.antaranews.com/search?q=' + q, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) }); await sleep(GAP);
-      if (res.status === 403 || res.status === 429) { console.error('berhenti HTTP', res.status); break; }
-      if (!res.ok) { lama.baris[c.nama] = []; continue; }
-      lama.baris[c.nama] = uraiAntara(await res.text()).filter((r) => c.pola.some((p) => norm(r.judul).includes(p)) && KATA_ENERGI.test(r.judul));
-    } catch (e) { console.error(c.nama, e.message); continue; }
-    fs.writeFileSync(f, JSON.stringify(lama, null, 1) + '\n'); console.error(c.nama, lama.baris[c.nama].length);
-  }
-  fs.writeFileSync(f, JSON.stringify(lama, null, 1) + '\n');
-}
-
 // ---------- wiki: artikel Wikipedia tentang energi Indonesia lewat /wiki/Judul?action=raw (jalur yang dibolehkan robots.txt) ----------
 const HALAMAN_WIKI = ['Geothermal_power_in_Indonesia', 'Wind_power_in_Indonesia', 'Solar_power_in_Indonesia', 'Renewable_energy_in_Indonesia', 'Electricity_sector_in_Indonesia', 'Energy_in_Indonesia', 'Hydroelectric_power_in_Indonesia', 'Just_Energy_Transition_Partnership', 'Cirata_Floating_Solar_Power_Station', 'Sidrap_Wind_Farm', 'Sarulla_Geothermal_Power_Station', 'Wayang_Windu_Geothermal_Power_Station', 'Salak_Geothermal_Power_Station', 'Darajat_Geothermal_Power_Station', 'Dieng_Geothermal_Power_Station', 'Patuha_Geothermal_Power_Station', 'Muara_Laboh_Geothermal_Power_Station', 'Rantau_Dedap_Geothermal_Power_Station', 'Sorik_Marapi_Geothermal_Power_Station', 'List_of_power_stations_in_Indonesia', 'Coal_in_Indonesia', 'Nuclear_power_in_Indonesia', 'Batang_Toru_Hydroelectric_Power_Plant', 'Upper_Cisokan_Pumped_Storage_Power_Station', 'Indonesia_Morowali_Industrial_Park', 'Indonesia_Battery_Corporation', 'Biofuel_in_Indonesia', 'Electric_vehicle_industry_in_Indonesia', 'Perusahaan_Listrik_Negara', 'Pertamina', 'Pertamina_Geothermal_Energy', 'Medco_Energi', 'Star_Energy_Geothermal', 'Paiton_Power_Station', 'Cirebon_Power_Station', 'Tanjung_Jati_B_Power_Station', 'Suralaya_Power_Station', 'Celukan_Bawang_Power_Station', 'Jawa_Power_Station', 'Tangguh_LNG', 'Donggi-Senoro_LNG', 'Weda_Bay_Industrial_Park', 'Vale_Indonesia', 'Freeport-McMoRan', 'Bintan_Industrial_Estate', 'Batam', 'Danantara', 'Indonesia_Investment_Authority', 'Java-Bali_Power_Grid', 'Pertamina_Energy_Tower', 'Muara_Karang_Power_Station', 'Gresik_Power_Station', 'Indonesia%E2%80%93Japan_relations', 'Indonesia%E2%80%93South_Korea_relations', 'Indonesia%E2%80%93China_relations', 'Indonesia%E2%80%93Singapore_relations', 'Indonesia%E2%80%93Germany_relations', 'Indonesia%E2%80%93United_States_relations', 'Nickel_industry_in_Indonesia', 'Energy_policy_of_Indonesia', 'Indonesia_Power', 'Pembangkitan_Jawa-Bali'];
 async function cmdWiki() {
@@ -203,4 +178,4 @@ function selftest() {
   console.log('selftest ok');
 }
 const cmd = process.argv[2];
-if (cmd === '--selftest') selftest(); else if (cmd === 'bukti') cmdBukti(); else if (cmd === 'situs') await cmdSitus(); else if (cmd === 'wiki') await cmdWiki(); else if (cmd === 'antara') await cmdAntara(); else if (cmd === 'bangun') cmdBangun(); else console.log('pakai: bukti | situs | bangun | --selftest');
+if (cmd === '--selftest') selftest(); else if (cmd === 'bukti') cmdBukti(); else if (cmd === 'situs') await cmdSitus(); else if (cmd === 'wiki') await cmdWiki(); else if (cmd === 'bangun') cmdBangun(); else console.log('pakai: bukti | situs | bangun | --selftest');

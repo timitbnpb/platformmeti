@@ -29,7 +29,8 @@ test('rued: tiap kutipan target ada di teks PDF (bila PDF diunduh)', t => {
 
 test('rued.json: sumber wajib, angka masuk akal, tiap perda unik', () => {
   const j = baca('rued.json');
-  assert.equal(j.baris.length, TARGET.length);
+  assert.equal(j.baris.length, TARGET.length - j.riwayat.length); // perda yang digantikan pindah ke riwayat
+  assert.equal(new Set(j.baris.map(b => b.kode)).size, j.baris.length, 'satu RUED berlaku per provinsi');
   assert.equal(new Set(j.baris.map(b => b.perda_id)).size, j.baris.length);
   for (const b of j.baris) {
     wajibSumber(b);

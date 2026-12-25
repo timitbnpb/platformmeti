@@ -77,8 +77,8 @@ export function bangun() {
     ],
     ambang_penyimpanan: { rm_persen_maks: 35, ebt_rasio_persen_min: 50 }, tren_nasional: tren, susut_nasional: susut, sistem,
     celah: [
-      'SAIDI dan SAIFI per wilayah atau UID PLN tidak terbit sebagai berkas terbuka yang dapat dipanen (Statistik ESDM dan RUPTL hanya memuat angka nasional; web.pln.co.id tidak dapat diakses dari lingkungan panen). Tidak diisi, tidak dikarang.',
-      'Curtailment atau pembatasan EBT: tidak ada angka bersumber di repo (berita yang dipanen tidak memuatnya). Tidak diisi.',
+      'SAIDI dan SAIFI per UID dan UIW tersedia dari Statistik PLN 2014-2024; cakupan unit tidak selalu sama dengan provinsi. Angka per UP3 atau ULP belum kami muat.',
+      'Curtailment atau pembatasan EBT: belum ada angka bersumber.',
       'Pemetaan sistem ke provinsi mengikuti uraian RUPTL; Sulawesi Tengah hanya sebagian ke Sulbagut, Kepulauan Riau (sistem Batam) tidak punya neraca di RUPTL ini.',
       'Pembangkit EBT pada neraca daya mencakup hidro dan panas bumi (daya mampu), bukan hanya EBT variabel; rasio EBT terhadap beban puncak adalah pendekatan Hipotesis.',
     ],

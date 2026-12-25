@@ -318,8 +318,8 @@ function blokEnergi(j, o) {
   if (!ENERGI) return "";
   const cat = (x) => (x?.catatan ? `<p class="kj-cat">${esc(x.catatan)}</p>` : "");
   if (j === "sis") {
-    const ks = ENERGI.kartu_sistem?.find((x) => x.id === o.id), bp = ks?.beban_puncak; if (!bp) return blokSistem(ks, { agregat: S.kj?.ringkas?.ruptl_jaringan_agregat, wilayah: o.wilayah_ruptl, gg: DERET?.gangguan_per_sistem?.[o.id] });
-    return blokSistem(ks, { agregat: S.kj?.ringkas?.ruptl_jaringan_agregat, wilayah: o.wilayah_ruptl, gg: DERET?.gangguan_per_sistem?.[o.id] }) + `<section class="kj-enb"><h4>${esc(t("kj.peta.bp.j"))}</h4><div class="kj-angs kj-angs-1"><div class="kj-ang"><b>${esc(num(bp.mw))} <small>MW</small></b><span>${esc(t("kj.peta.bp.tile", { tahun: bp.tahun }))}</span>${chipSt(bp.st)}${chipSrc(bp.src)}</div></div>${bp.unit ? `<p class="kj-cat">${esc(t("kj.peta.bp.unit", { unit: [].concat(bp.unit).join(", ") }))}</p>` : ""}${cat(bp)}</section>`;
+    const ks = ENERGI.kartu_sistem?.find((x) => x.id === o.id), bp = ks?.beban_puncak; if (!bp) return blokSistem(ks, { wilayah: o.wilayah_ruptl, gg: DERET?.gangguan_per_sistem?.[o.id] });
+    return blokSistem(ks, { wilayah: o.wilayah_ruptl, gg: DERET?.gangguan_per_sistem?.[o.id] }) + `<section class="kj-enb"><h4>${esc(t("kj.peta.bp.j"))}</h4><div class="kj-angs kj-angs-1"><div class="kj-ang"><b>${esc(num(bp.mw))} <small>MW</small></b><span>${esc(t("kj.peta.bp.tile", { tahun: bp.tahun }))}</span>${chipSt(bp.st)}${chipSrc(bp.src)}</div></div>${bp.unit ? `<p class="kj-cat">${esc(t("kj.peta.bp.unit", { unit: [].concat(bp.unit).join(", ") }))}</p>` : ""}${cat(bp)}</section>`;
   }
   if (j !== "prov") return "";
   const kp = ENERGI.kartu_provinsi?.find((x) => x.kode === o.kode); if (!kp) return "";
@@ -462,7 +462,7 @@ function kartuLapis(j, o) {
   let isi;
   const g1 = o.gardu, g2 = o.gardu_150, gardu = `<section class="kj-enb"><h4>${esc(t("kj.lp.gardu"))}</h4><ul class="kj-mini">${gl(g1, t("kj.lp.terdekat"))}${g2 && g2.id !== g1?.id ? gl(g2, t("kj.lp.g150")) : ""}</ul><p class="kj-cat">${esc(t("kj.lp.garis_lurus"))}</p></section>`;
   if (j === "rpb") isi = `<h3 class="jr-pn-j">${esc(o.nama)}</h3><p class="jr-pn-m"><span class="rg3-lain">${esc(t("kj.peta.jenis.rpb"))}</span>${chipStatus(o.status)}<span class="rg3-lain">${esc(jenisPb(o.jenis))}</span>${o.captive ? `<span class="rg3-lain">${esc(t("kj.peta.captive"))}</span>` : ""}</p>
-    <div class="kj-angs">${ang(o.mw, "MW", t("kj.lp.mw"))}${ang(o.tahun, "", t("kj.lp.tahun"))}</div><p class="jr-pn-t">${esc(t("kj.peta.pemilik"))}: ${esc(o.pemilik || "-")}${o.prov?.nama ? `, ${esc(o.prov.nama)}` : ""}</p>${gardu}${kakiLP(o)}<p class="kj-cat">${esc(t("kj.lp.cat_rpb"))}</p>`;
+    <div class="kj-angs">${ang(o.mw, "MW", t("kj.lp.mw"))}${ang(o.tahun && o.tahun < new Date().getFullYear() ? t("kj.rk.pp.lewat", { tahun: o.tahun }) : o.tahun, "", t("kj.lp.tahun"))}</div><p class="jr-pn-t">${esc(t("kj.peta.pemilik"))}: ${esc(o.pemilik || "-")}${o.prov?.nama ? `, ${esc(o.prov.nama)}` : ""}</p>${gardu}${kakiLP(o)}<p class="kj-cat">${esc(t("kj.lp.cat_rpb"))}</p>`;
   else {
     const cp = o.captive_terdekat, kap = o.kapasitas;
     isi = `<h3 class="jr-pn-j">${esc(o.nama)}</h3><p class="jr-pn-m"><span class="rg3-lain">${esc(t("kj.lp.jenis." + o.jenis))}</span><span class="rg3-lain">${esc(t("kj.lp.st." + o.status))}</span></p>

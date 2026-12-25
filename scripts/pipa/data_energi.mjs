@@ -2,6 +2,7 @@
 // Masukan: data-panen/proyek/seed/ruptl.jsonl (hasil panen_proyek.mjs --ruptl-teks, lokal, tidak di repo),
 //          data/energi/seed.json (kuota PLTS atap dari RUPTL Tabel 2.6, WKP kurasi), public/data/{proyek,berita,organisasi}.json.
 // Tanpa jaringan; tanggal berasal dari masukan (bukan jam). Pakai: node scripts/pipa/data_energi.mjs [ruptl|plts_atap|wkp]
+import { bacaKoreksi, rapikanNama, terapkanProyek } from './proyek_koreksi.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -32,8 +33,11 @@ function petaBerita(seed) {
 const jumlahKunci = (arr, f) => arr.reduce((o, x) => { const k = f(x); o[k] = (o[k] || 0) + 1; return o; }, {});
 const urut = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)));
 
-export function bangunRuptl(seedJsonl, proyek, seed) {
+// nama potongan tabel PDF yang tidak bisa dirapikan otomatis (dicocokkan ke halaman RUPTL)
+const koreksiNama = new Map(Object.entries(JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../../data/proyek_koreksi.json'), 'utf8')).nama_ruptl));
+export function bangunRuptl(seedJsonl, proyek, seed, koreksi = []) {
   const baris = []; let hal = null; let tanggal = null;
+  const gabung = new Map(koreksi.filter((k) => k.medan === 'gabung_ke').map((k) => [k.id, k.nilai]));
   const lines = seedJsonl.trim().split('\n').map((l) => JSON.parse(l));
   const peta = new Map(); // (nama normal | provinsi) -> id proyek
   for (const p of proyek) if ((p.program_ids || []).includes('ruptl')) peta.set(norm(p.nama) + '|' + (p.lokasi?.provinsi || ''), p.id);
@@ -41,9 +45,10 @@ export function bangunRuptl(seedJsonl, proyek, seed) {
   for (const r of lines) {
     if (r._sumber) { hal = Number(String(r._sumber.halaman).replace(/\D/g, '')); tanggal = r._sumber.tanggal_ambil; continue; }
     const sek = (r.catatan.match(/RUPTL ([ABC]\d+)/) || [])[1];
+    r.nama = koreksiNama.get(rapikanNama(r.nama)) || rapikanNama(r.nama);
     const kunci = [sek, r.teknologi, norm(r.nama)].join('|');
     const nm = norm(r.nama);
-    const pid = peta.get(nm + '|' + (r.provinsi || '')) || petaNama.get(nm) || null;
+    const cocok = peta.get(nm + '|' + (r.provinsi || '')) || petaNama.get(nm) || null, pid = gabung.get(cocok) || cocok;
     baris.push({
       id: 'rp_' + crypto.createHash('sha1').update(kunci).digest('hex').slice(0, 8),
       nama: r.nama, teknologi: r.teknologi, provinsi: r.provinsi ?? null, regional: TEK_REGIONAL(sek), tabel_ruptl: sek,
@@ -55,7 +60,8 @@ export function bangunRuptl(seedJsonl, proyek, seed) {
       sumber_id: 'ruptl-2025', tahun: 2025, halaman: hal,
     });
   }
-  const dedup = new Set(); for (const b of baris) { if (dedup.has(b.id)) b.id += '_' + baris.filter((x) => x.id.startsWith(b.id)).length; dedup.add(b.id); }
+  const dedup = new Map(); for (const b of baris) { const n = (dedup.get(b.id) || 0) + 1; dedup.set(b.id, n); if (n > 1) b.id += '_' + n; }
+  for (const k of koreksi) { const b = k.medan === 'mw' && baris.find((x) => x.id === k.id); if (b) Object.assign(b, { kapasitas_mw: k.nilai, kapasitas_catatan: k.catatan || null }); }
   baris.sort((a, b) => a.tabel_ruptl.localeCompare(b.tabel_ruptl, 'en', { numeric: true }) || a.nama.localeCompare(b.nama));
   const mw = (f) => { const o = {}; for (const b of baris) { const k = f(b); o[k] = +(((o[k]) || 0) + b.kapasitas_mw).toFixed(3); } return urut(o); };
   const sumber = [SUMBER['ruptl-2025']];
@@ -70,7 +76,7 @@ export function bangunRuptl(seedJsonl, proyek, seed) {
         'Provinsi null untuk tabel gabungan Papua (C9, C10): provinsi per baris tidak pasti.',
         'Kapasitas baris bergabung = jumlah tahap/unit bernama sama dalam satu provinsi; COD per tahap tidak dipisah.',
         'Status null berarti kolom status tidak terbaca di PDF (dicatat tidak-diketahui).',
-        'Nama berstatus nama_perlu_tinjau terpotong oleh tata letak PDF; belum dicocokkan manual.',
+        'Sebagian nama terpotong oleh tata letak PDF; belum dicocokkan manual.',
         'Pembangkit non-EBT (PLTU/PLTG/PLTGU) tidak dimasukkan.',
       ],
     },
@@ -89,7 +95,7 @@ export function bangunPltsAtap(seed, bt) {
       diperbarui: '2026-11-07', jumlah: baris.length,
       keterangan: 'Kuota PLTS atap PLN per regional (Tabel 2.6 RUPTL 2025-2034; kerangka Permen ESDM 2/2024: kuota per periode 5 tahun, dievaluasi tahunan, dipublikasikan IUPTLU). Kuota per UP3/klaster tidak dipublikasikan di dokumen ini.',
       celah: [
-        'Realisasi (MW) dan jumlah pelanggan PLTS atap belum ditemukan pada sumber resmi yang boleh dipanen (laman EBTKE berupa SPA tanpa API publik terdokumentasi); kolom null.',
+        'Realisasi (MW) dan jumlah pelanggan PLTS atap belum ditemukan pada sumber resmi yang boleh dipanen (laman EBTKE tidak menyediakan data terbuka); kolom dikosongkan.',
         'Kuota per sistem/UP3 (aplikasi PLN Mobile) tidak dipanen; hanya 4 regional dari RUPTL.',
         'Angka kuota RUPTL dapat berubah (dievaluasi tiap tahun); ini angka dokumen 2025.',
       ],
@@ -129,12 +135,11 @@ export function bangunWkp(seed, bt, proyekIds, orgIds) {
       diperbarui: '2026-11-07', jumlah: baris.length,
       keterangan: 'Daftar kurasi WKP/PSPE panas bumi yang punya bukti publik: lelang 2025 (3 WKP + 7 PSPE) dan WKP/PLTP yang disebut berita 2026 atau dokumen resmi. Bukan daftar lengkap seluruh WKP nasional.',
       celah: [
-        'Geoportal ESDM melarang semua robot (robots.txt Disallow /); koordinat WKP tidak dipanen (lat/lng null).',
-        'Situs EBTKE (SPA) tidak punya daftar WKP yang dapat dipanen sopan; daftar WKP nasional lengkap (SK penetapan, pemegang izin) belum tersedia.',
-        'Kapasitas terpasang hanya Kamojang (data proyek Wikipedia/Wikidata); lainnya null, belum ada sumber resmi per WKP.',
-        'Hasil lelang 2025 (pemenang) belum ditemukan; pemegang null.',
-        'Tingkat bukti media untuk semua entri berita; status mengikuti judul/isi berita, bukan Kepmen.',
-        'Geo Dipa Energi belum ada di data organisasi METI; organisasi_id null.',
+        'Koordinat wilayah kerja belum tersedia. Sumber: Geoportal ESDM.',
+        'Daftar lengkap wilayah kerja nasional beserta pemegang izin belum tersedia. Sumber: Direktorat Jenderal EBTKE.',
+        'Kapasitas terpasang baru tersedia untuk Kamojang; wilayah lain belum ada sumber resmi per wilayah kerja.',
+        'Dari lelang 2025, baru Telaga Ranau yang pemenangnya diketahui (PT Ormat Geothermal Indonesia, 8 Januari 2026).',
+        'Entri yang bersumber dari berita berlabel media; status mengikuti isi berita, bukan keputusan menteri.',
       ],
     },
     sumber: [...sumber.values()].sort((a, b) => a.id.localeCompare(b.id)),
@@ -148,7 +153,9 @@ function main() {
   if (a === 'semua' || a === 'ruptl') {
     const p = path.join(ROOT, 'data-panen/proyek/seed/ruptl.jsonl');
     if (!fs.existsSync(p)) { console.error('ruptl.jsonl tidak ada: jalankan panen_proyek.mjs --ruptl-teks=...'); process.exit(a === 'ruptl' ? 1 : 0); }
-    const d = bangunRuptl(fs.readFileSync(p, 'utf8'), proyek, seed);
+    const koreksi = bacaKoreksi();
+    // nama sebelum dan sesudah koreksi sama-sama dikenali sebagai proyek yang sama
+    const d = bangunRuptl(fs.readFileSync(p, 'utf8'), [...proyek.map((p) => ({ ...p, nama: p.nama_asal || p.nama })), ...terapkanProyek(structuredClone(proyek), koreksi)], seed, koreksi);
     d.sumber.push(...seed.berita_ruptl.map(bt).filter(Boolean)); d.meta.berita_terkait = seed.berita_ruptl.map((i) => 'berita-' + i);
     tulis('public/data/ruptl.json', d); console.log('ruptl', d.baris.length, 'tautan', d.meta.tautan_proyek);
   }

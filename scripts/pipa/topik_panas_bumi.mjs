@@ -2,6 +2,7 @@
 // Bagian tulisan tangan ada di file ini (bersumber, bertanggal); bagian tabel/grafik diiris dari public/data (tanpa jaringan).
 // Pakai: node scripts/pipa/topik_panas_bumi.mjs [--selftest]   (selftest: bangun di memori + validasi, tidak menulis berkas)
 import { readFileSync, writeFileSync } from "node:fs";
+import { bersih as rapikan } from './topik_bersih.mjs';
 import { fileURLToPath } from "node:url";
 import { perdalam } from "./topik_dalam_panas_bumi.mjs";
 import { tambahJalanModel } from './topik_jalan_lib.mjs';
@@ -22,8 +23,8 @@ const sumber = {
   uu21: S("UU 21/2014 tentang Panas Bumi", "JDIH BPK", "https://peraturan.bpk.go.id/Details/38684", 2014, "resmi", "Dokumen publik pemerintah"),
   pp7: S("PP 7/2017 tentang Panas Bumi untuk Pemanfaatan Tidak Langsung", "JDIH BPK", "https://peraturan.bpk.go.id/Details/5827", 2017, "resmi", "Dokumen publik pemerintah"),
   pp49: S("PP 49/2022 (Bab V, Pasal 25), PPN dibebaskan atas impor barang kontraktor panas bumi", "JDIH BPK", "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022", 2022, "resmi", "Dokumen publik pemerintah"),
-  wkp: S("Daftar kurasi WKP/PSPE panas bumi METI (public/data/wkp.json)", "METI Network", "/data/wkp.json", 2026, "editorial", "CC BY 4.0 (METI)"),
-  proyek: S("Data proyek METI (public/data/proyek.json; Wikipedia/Wikidata/GEM/RUPTL)", "METI Network", "/data/proyek.json", 2026, "editorial", "CC BY 4.0 (METI)"),
+  wkp: S("Daftar kurasi WKP/PSPE panas bumi METI", "METI Network", "/data/wkp.json", 2026, "editorial", "CC BY 4.0 (METI)"),
+  proyek: S("Data proyek METI (Wikipedia/Wikidata/GEM/RUPTL)", "METI Network", "/data/proyek.json", 2026, "editorial", "CC BY 4.0 (METI)"),
   lelang: S("Investasi capai US$ 1,99 miliar, Kementerian ESDM lelang 3 WKP Panas Bumi dan 7 PSP", "Kontan", "https://industri.kontan.co.id/news/investasi-capai-us-199-miliar-kementerian-esdm-lelang-3-wkp-panas-bumi-dan-7-psp", 2025, "media"),
   lelang2: S("Bahlil Lelang 10 Wilayah Panas Bumi RI Tahun 2025, Ini Daftarnya", "CNBC Indonesia", "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya", 2025, "media"),
   esmap: S("ESMAP, Harding-Newman, data pengeboran panas bumi (presentasi 2012)", "ESMAP / Bank Dunia", "https://esmap.org/sites/esmap.org/files/Harding_Drilling%20data_%28Day%203%29.pdf", 2012, "kajian", "Dokumen publik ESMAP"),
@@ -35,8 +36,8 @@ const sumber = {
   tgefund: S("New funding schemes in Jakarta, Indonesia to fund geothermal exploration", "ThinkGeoEnergy", "https://www.thinkgeoenergy.com/new-funding-schemes-in-jarkarta-indonesia-to-fund-geothermal-exploration/", 2016, "media"),
   waesano: S("SMI to provide $30m fund for Waesano geothermal exploration project", "Petromindo", "https://www.petromindo.com/news/article/smi-to-provide-30m-fund-for-waesano-geothermal-exploration-project", 2017, "media"),
   jica: S("JICA, siaran pers perjanjian pinjaman PLTP Hululais", "JICA", "https://www.jica.go.jp/english/information/press/2025/20260330_11.html", 2026, "resmi"),
-  insentif: S("Katalog insentif METI (public/data/insentif.json)", "METI Network", "/data/insentif.json", 2026, "editorial", "CC BY 4.0 (METI)"),
-  keuangan: S("Tarif Perpres 112/2022 Lampiran I, transkripsi METI (public/data/keuangan.json, kelompok tarif)", "METI Network", "/data/keuangan.json", 2026, "editorial", "CC BY 4.0 (METI)"),
+  insentif: S("Katalog insentif METI", "METI Network", "/data/insentif.json", 2026, "editorial", "CC BY 4.0 (METI)"),
+  keuangan: S("Tarif Perpres 112/2022 Lampiran I, transkripsi METI (kelompok tarif)", "METI Network", "/data/keuangan.json", 2026, "editorial", "CC BY 4.0 (METI)"),
   pge_q3: S("PGE, pendapatan US$318,86 juta s.d. Q3 2025, tambahan kapasitas Lumut Balai Unit 2", "PT Pertamina Geothermal Energy Tbk", "https://www.pge.pertamina.com/en/press-release/pge-posts-us318-86-million-in-revenue-through-q3-2025-with-additional-capacity-at-lumut-balai-unit-2-a-key-driver", 2025, "resmi"),
   pge_q1: S("PGE, pendapatan US$101,51 juta kuartal I 2025", "PT Pertamina Geothermal Energy Tbk", "https://www.pge.pertamina.com/en/siaran-pers/raih-pendapatan-us101-51-di-kuartal-i-2025-pge-dorong-hadirnya-ekosistem-energi-berkelanjutan", 2025, "resmi"),
   pge_1gw: S("PGE mempercepat ekspansi panas bumi menuju kapasitas 1 GW", "PT Pertamina Geothermal Energy Tbk", "https://www.pge.pertamina.com/en/press-release/maintaining-strong-financial-fundamentals-pge-accelerates-geothermal-expansion-to-1-gw-capacity", 2025, "resmi"),
@@ -78,7 +79,7 @@ const sumber = {
   talang26: S("Perempuan Gunung Talang kukuh menolak proyek panas bumi", "Mongabay Indonesia", "https://mongabay.co.id/2026/03/17/perempuan-gunung-talang-kukuh-menolak-proyek-panas-bumi/", 2026, "media"),
   talang17: S("Ketika warga di Solok protes pembangunan pembangkit panas bumi, mengapa?", "Mongabay Indonesia", "https://mongabay.co.id/2017/09/30/ketika-warga-di-solok-protes-pembagunan-pembangkit-panas-bumi-mengapa/", 2017, "media"),
   talang18: S("Arcandra heran ada penolakan proyek panas bumi di Sumbar", "Republika", "https://ekonomi.republika.co.id/berita/pj073p430/arcandra-heran-ada-penolakan-proyek-panas-bumi-di-sumbar", 2018, "media"),
-  ungaran1: S("PLN sebut PLTP Gunung Ungaran masih tahap kajian", "Antara", "https://www.antaranews.com/berita/5728691/pln-sebut-pltp-gunung-ungaran-masih-tahap-kajian", 2026, "media"),
+  ungaran1: S("PLN Siap Kembangkan Panas Bumi Gunung Ungaran, Kajian Lingkungan dan Sosial Jadi Perhatian", "Kompas.com", "https://lestari.kompas.com/mulai-dari-kamu/artikel/2026/09/21/200202586/twitter.com", 2026, "media"),
   ungaran2: S("Kementerian ESDM izinkan PLN kembangkan panas bumi Gunung Ungaran jadi PLTP", "Koran Jakarta", "https://koran-jakarta.com/2026-08-26/kementerian-esdm-izinkan-pln-kembangkan-panas-bumi-gunung-ungaran-jadi-pltp-perkuat-energi-bersih-nasional", 2026, "media"),
   ungaran3: S("Warga menolak, proyek panas bumi Ungaran terus berjalan", "Mongabay Indonesia", "https://mongabay.co.id/short-article/2026/09/warga-menolak-proyek-panas-bumi-ungaran-terus-berjalan/", 2026, "media"),
   puna_hei: S("Puna Geothermal Venture back online after 2.5 years, sends power to Hawaii Island grid", "Hawaiian Electric", "https://www.hawaiianelectric.com/puna-geothermal-venture-back-online-after-two-and-a-half-years-sends-power-to-hawaii-island-grid", 2020, "resmi"),
@@ -92,7 +93,7 @@ const sumber = {
   geodipa: S("Geo Dipa bidik RI jadi negara berkapasitas panas bumi nomor 1 dunia", "CNN Indonesia", "https://www.cnnindonesia.com/ekonomi/20261106171043-85-1424202/geo-dipa-bidik-ri-jadi-negara-berkapasitas-panas-bumi-nomor-1-dunia", 2026, "media"),
   sdgone: S("SDG Indonesia One (PT SMI)", "PT Sarana Multi Infrastruktur", "https://www.ptsmi.co.id/", 2026, "resmi"),
   ruptl: S("RUPTL PT PLN (Persero) 2025-2034 (lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025)", "PT PLN (Persero); Kementerian ESDM", "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf", 2025, "resmi"),
-  geoportal: S("Catatan METI: Geoportal ESDM melarang robot (robots.txt Disallow /); koordinat WKP tidak dipanen", "METI Network", "/data/wkp.json", 2026, "editorial", "CC BY 4.0 (METI)"),
+  geoportal: S("Daftar kurasi WKP panas bumi METI (koordinat WKP belum tersedia)", "METI Network", "/data/wkp.json", 2026, "editorial", "CC BY 4.0 (METI)"),
 };
 
 /* ---------------- data dari repo ---------------- */
@@ -416,14 +417,14 @@ const kasusGagal = [
       { label: T("Status per September 2026", "Status as of September 2026"), nilai: T("masih tahap kajian menurut PLN", "still at study stage per PLN") },
     ],
     sebab: [
-      T("PLN menyatakan proyek masih tahap kajian (Antara, 6 September 2026) walau ESDM sudah mengizinkan PLN mengembangkan (Koran Jakarta, 25 Agustus 2026); Mongabay melaporkan penolakan warga sementara proyek terus berjalan.", "PLN says the project is still at study stage (Antara, 6 September 2026) even though ESDM allowed PLN to develop it (Koran Jakarta, 25 August 2026); Mongabay reports resident opposition while the project continues."),
+      T("PLN menyatakan proyek masih tahap kajian (Kompas.com, 21 September 2026) walau ESDM sudah mengizinkan PLN mengembangkan (Koran Jakarta, 25 Agustus 2026); Mongabay melaporkan penolakan warga sementara proyek terus berjalan.", "PLN says the project is still at study stage (Kompas.com, 21 September 2026) even though ESDM allowed PLN to develop it (Koran Jakarta, 25 August 2026); Mongabay reports resident opposition while the project continues."),
     ],
     terdampak: T("Warga sekitar Gunung Ungaran; isi keberatan warga perlu dibaca pada laporan Mongabay yang ditautkan (METI baru membaca judul dan ringkasan).", "Residents around Mount Ungaran; the substance of objections should be read in the linked Mongabay report (METI has read only the headline and summary)."),
     seharusnya: H("status kajian dan izin diumumkan sejajar dengan sosialisasi supaya warga tidak membaca proyek sudah berjalan sementara pengembang menyebutnya kajian.", "study and permit status should be announced in step with outreach so residents do not read the project as proceeding while the developer calls it a study."),
     tanda_bahaya: [T("Dua pernyataan status yang berbeda dari pihak berbeda dalam sebulan.", "Two different status statements from different parties within a month.")],
     kronologi: [
       { tanggal: "2026-08-25", teks: T("Kementerian ESDM mengizinkan PLN mengembangkan panas bumi Gunung Ungaran (Koran Jakarta).", "The Ministry of ESDM allows PLN to develop Mount Ungaran geothermal (Koran Jakarta).") },
-      { tanggal: "2026-09-06", teks: T("PLN menyebut masih tahap kajian (Antara).", "PLN says it is still at study stage (Antara).") },
+      { tanggal: "2026-09-21", teks: T("PLN menyebut masih tahap studi (Kompas.com).", "PLN says it is still at study stage (Kompas.com).") },
     ],
     faktor: { sosial: true, perizinan: true },
     sumber: ["ungaran1", "ungaran2", "ungaran3"],
@@ -533,7 +534,7 @@ function bangunDasar() {
         { k: "status", l: T("Status (menurut sumber)", "Status (per source)") }, { k: "rencana_mw", l: T("Rencana (MW)", "Plan (MW)"), num: true, d: 0 }, { k: "bukti", l: T("Bukti", "Evidence") },
         { k: "url_sumber", l: T("Sumber", "Source"), url: "url_sumber" },
       ], baris: wk,
-      catatan: T("Daftar kurasi 19 WKP/PSPE dengan bukti publik, bukan seluruh WKP nasional. Koordinat tidak dipanen karena robots.txt Geoportal ESDM melarang robot; hasil lelang 2025 (pemenang) belum ditemukan; semua status berdasar berita (bukti media), bukan Kepmen.", "A curated list of 19 WKP/PSPE with public evidence, not all national WKP. Coordinates are not harvested because the ESDM Geoportal robots.txt disallows robots; 2025 auction results (winners) were not found; all statuses are based on news (media evidence), not ministerial decrees."),
+      catatan: T("Daftar kurasi 19 WKP/PSPE dengan bukti publik, bukan seluruh WKP nasional. Koordinat WKP belum tersedia terbuka; hasil lelang 2025 (pemenang) belum ditemukan; semua status berdasar berita (bukti media), bukan Kepmen.", "A curated list of 19 WKP/PSPE with public evidence, not all national WKP. WKP coordinates are not openly available; 2025 auction results (winners) were not found; all statuses are based on news (media evidence), not ministerial decrees."),
       sumber: ["wkp", "lelang", "lelang2", "geoportal"] },
     9: { tipe: "tabel", per: 12, judul: T("Pemain panas bumi di basis METI", "Geothermal players in the METI base"),
       kolom: [{ k: "nama", l: T("Organisasi", "Organisation") }, { k: "kategori", l: T("Kategori", "Category") }, { k: "peran", l: T("Peran rantai", "Chain role") }, { k: "proyek", l: T("Proyek tercatat", "Recorded projects"), num: true, d: 0 }], baris: pemain,
@@ -586,11 +587,11 @@ function bangunDasar() {
         { negara: T("Kenya", "Kenya"), kap: null, tahun: "-", skema: T("GDC milik negara menanggung risiko uap, KenGen dan Ormat membangkitkan", "State-owned GDC carries steam risk, KenGen and Ormat generate"), bukti: "media" },
         { negara: T("Islandia", "Iceland"), kap: null, tahun: "-", skema: T("Pemanfaatan langsung: 97% keluaran pemanas dari panas bumi", "Direct use: 97% of heating output from geothermal"), bukti: "resmi" },
       ],
-      catatan: T("Sel kapasitas kosong berarti METI belum punya angka bersumber yang sebanding; sengaja tidak diisi. Tiongkok, India, Jepang, Korea, Uni Eropa, AS, Australia, Brasil, dan Afrika Selatan belum dipanen.", "An empty capacity cell means METI has no comparable sourced figure; deliberately left blank. China, India, Japan, Korea, EU, USA, Australia, Brazil and South Africa have not been harvested."),
+      catatan: T("Sel kapasitas kosong berarti METI belum punya angka bersumber yang sebanding; sengaja tidak diisi. Tiongkok, India, Jepang, Korea, Uni Eropa, AS, Australia, Brasil, dan Afrika Selatan belum tersedia di sini.", "An empty capacity cell means METI has no comparable sourced figure; deliberately left blank. China, India, Japan, Korea, EU, USA, Australia, Brazil and South Africa are not yet available here."),
       sumber: ["irena", "tr_kapsarc", "ph_edc", "kenya", "iceland_oecd"] },
     21: { tipe: "teks", paragraf: [
       H("tiga negara yang berhasil (Kenya, Filipina, Turki) menempuh tiga jalan berbeda untuk satu masalah yang sama, yakni siapa yang menanggung risiko eksplorasi: negara lewat GDC (Kenya), negara lewat badan nasional lalu privatisasi (Filipina), atau pasar lewat tarif beli terjamin (Turki). Indonesia kini menggabungkan dua: PISP untuk pengeboran pemerintah dan harga patokan tertinggi untuk pembeli.", "the three successful countries (Kenya, Philippines, Turkey) took three different roads to the same problem, namely who bears exploration risk: the state through GDC (Kenya), the state through a national body then privatisation (Philippines), or the market through a guaranteed tariff (Turkey). Indonesia now combines two: PISP for government drilling and a ceiling price for the buyer."),
-      T("Negara yang gagal atau tertahan dibahas di bab 40 (kasus Puna, Hawaii). Selandia Baru belum dipanen untuk bab ini.", "Failed or stalled cases are in chapter 40 (the Puna, Hawaii case). New Zealand has not been harvested for this chapter."),
+      T("Negara yang gagal atau tertahan dibahas di bab 40 (kasus Puna, Hawaii). Selandia Baru belum dibahas di bab ini.", "Failed or stalled cases are in chapter 40 (the Puna, Hawaii case). New Zealand is not yet covered in this chapter."),
     ], sumber: ["kenya", "tiwi", "tr_kapsarc", "puna_hei"] },
     22: { tipe: "teks", paragraf: [
       T(`Kapasitas terpasang Indonesia ${akhir.kapasitas_mw} MW (IRENA 2025) melampaui Turki 1.691,4 MW (April 2024) dengan catatan beda tahun dan cakupan. Pangsa Indonesia dalam pembangkitan 2024 ialah 16.763 GWh.`, `Indonesia's installed capacity of ${akhir.kapasitas_mw} MW (IRENA 2025) exceeds Turkey's 1,691.4 MW (April 2024), with caveats on year and scope. Indonesia's 2024 generation was 16,763 GWh.`),
@@ -639,7 +640,7 @@ function bangunDasar() {
       T("Yang perlu dipantau: hasil lelang 3 WKP dan 7 PSPE 2025 (pemenang belum ditemukan METI); pembaruan harga patokan Perpres 112/2022 lewat Kepmen ESDM; pembukaan kembali sumur dan hasil proses hukum Sorik Marapi; keputusan Gunung Talang dan Ungaran; penyelesaian pinjaman JICA untuk Hululais; dan realisasi target PGE 1 GW pada 2028.", "To watch: results of the 2025 auction of 3 WKP and 7 PSPE (winners not found by METI); updates to the Perpres 112/2022 ceiling prices via ministerial decree; the outcome of legal processes at Sorik Marapi; decisions on Gunung Talang and Ungaran; the JICA loan for Hululais; and delivery of the PGE 1 GW target by 2028."),
     ], sumber: ["lelang2", "perpres112", "sorik_esdm", "talang26", "ungaran3", "jica", "pge_1gw"] },
     38: { tipe: "teks", paragraf: [
-      T("Sumber: IRENASTAT (kapasitas dan pembangkitan), JDIH BPK (aturan), berkas METI (proyek, WKP, tarif, insentif), rilis PGE dan Sumitomo/Supreme Energy, ESDM, Bank Dunia/ESMAP, serta media kredibel (Bisnis.com, Kontan, Antara, Mongabay, ThinkGeoEnergy, Jakarta Post, detik). Panen sopan: UA METI-Network-research/0.1, hormati robots, jeda minimal 2 detik, berhenti pada 403/429, tanpa login atau media sosial.", "Sources: IRENASTAT (capacity and generation), JDIH BPK (rules), METI files (projects, WKP, tariffs, incentives), PGE and Sumitomo/Supreme Energy releases, ESDM, World Bank/ESMAP, and credible media (Bisnis.com, Kontan, Antara, Mongabay, ThinkGeoEnergy, Jakarta Post, detik). Polite harvesting: UA METI-Network-research/0.1, robots respected, at least 2 s delay, stop on 403/429, no login or social media."),
+      T("Sumber: IRENASTAT (kapasitas dan pembangkitan), JDIH BPK (aturan), berkas METI (proyek, WKP, tarif, insentif), rilis PGE dan Sumitomo/Supreme Energy, ESDM, Bank Dunia/ESMAP, serta media kredibel (Bisnis.com, Kontan, Mongabay, ThinkGeoEnergy, Jakarta Post, detik).", "Sources: IRENASTAT (capacity and generation), JDIH BPK (rules), METI files (projects, WKP, tariffs, incentives), PGE and Sumitomo/Supreme Energy releases, ESDM, World Bank/ESMAP, and credible media (Bisnis.com, Kontan, Mongabay, ThinkGeoEnergy, Jakarta Post, detik)."),
       T("Batas data: pencarian web dibaca lewat ringkasan; beberapa halaman media hanya terbaca judul. Tingkat bukti: resmi, kajian, media, via-pihak-ketiga, editorial. Sintesis METI diberi label \"Analisis METI (Hipotesis)\". Angka turunan diberi label EST.", "Data limits: web searches were read through summaries; some media pages were read by headline only. Evidence levels: official, study, media, third-party, editorial. METI synthesis is labelled \"METI analysis (Hypothesis)\". Derived figures are labelled EST."),
     ], sumber: ["irena", "wkp", "geoportal"] },
     39: { tipe: "kasus", butir: kasusBerhasil },
@@ -741,7 +742,7 @@ export function periksa(n) {
   return m;
 }
 
-function bangun() { return tambahJalanModel(perdalam(bangunDasar(), sumber), 'panas-bumi'); }
+function bangun() { return rapikan(tambahJalanModel(perdalam(bangunDasar(), sumber), "panas-bumi")); }
 export const naskah = bangun;
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const n = bangun(); const m = periksa(n);

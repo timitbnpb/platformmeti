@@ -3,6 +3,7 @@
 import { t, ada, angka, tanggal, tanggalDariUnix, bahasa } from "/i18n.js";
 import { api, esc, ikon, nanti, galatTeks, galatHtml, kosongHtml, hantuHtml, pesanHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { tombolPerkenalanHtml } from "/perkenalan.js";
@@ -229,7 +230,7 @@ document.addEventListener("visibilitychange", segarkan);
 document.addEventListener("jm:bahasa", () => { kerangka(); });
 
 try {
-  const [p, org] = await Promise.all([api("/api/surat/pilihan"), fetch("/data/organisasi.json", { credentials: "same-origin" }).then((r) => r.json()).catch(() => ({ baris: [] }))]);
-  S.terima = p.terima; S.ORG = new Map(org.baris.map((o) => [o.id, o.nama]));
+  const [p, org] = await Promise.all([api("/api/surat/pilihan"), namaOrganisasi().catch(() => [])]);
+  S.terima = p.terima; S.ORG = new Map(org);
   kerangka(); muatDaftar();
 } catch (e) { akar.innerHTML = galatHtml(e.kode); akar.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload()); }

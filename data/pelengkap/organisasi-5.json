@@ -1,0 +1,982 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_18505b4c85",
+   "isi": {
+    "lokasi": {
+     "kota": "Mumbai (India)"
+    },
+    "tahun_berdiri": 1938,
+    "deskripsi": "Larsen and Toubro adalah konglomerat India yang mengerjakan proyek rekayasa, pengadaan, dan konstruksi, manufaktur berteknologi tinggi, serta layanan di lebih dari 50 negara."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Larsen_&_Toubro",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Larsen_&_Toubro",
+    "deskripsi": "https://www.larsentoubro.com/corporate/about-lt-group/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_6c53907a61",
+   "isi": {
+    "lokasi": {
+     "kota": "Levallois-Perret (Prancis)"
+    },
+    "tahun_berdiri": 1918,
+    "deskripsi": "Saft adalah perusahaan Prancis yang merancang dan membuat baterai untuk transportasi, industri, dan pertahanan, serta menjadi anak usaha TotalEnergies sejak 2016."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Saft_(company)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Saft_(company)",
+    "deskripsi": "https://en.wikipedia.org/wiki/Saft_(company)"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_aac574f476",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "PT Indonesia Weda Bay Industrial Park mengelola kawasan industri terpadu di Halmahera Tengah untuk pengolahan mineral dan produksi komponen baterai kendaraan listrik."
+   },
+   "sumber": {
+    "lokasi": "https://iwip.co.id/tentang-iwip/",
+    "deskripsi": "https://iwip.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_ef8aa692a9",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1986,
+    "deskripsi": "PT Asahimas Chemical adalah produsen bahan kimia dasar klor alkali dan vinil klorida yang mengoperasikan pabrik terpadu di Cilegon, Banten."
+   },
+   "sumber": {
+    "lokasi": "https://www.asc.co.id/",
+    "tahun_berdiri": "https://www.asc.co.id/",
+    "deskripsi": "https://www.asc.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_abdca05a83",
+   "isi": {
+    "lokasi": {
+     "kota": "Wenzhou (Tiongkok)"
+    },
+    "tahun_berdiri": 1988,
+    "deskripsi": "Tsingshan adalah kelompok usaha swasta Tiongkok di bidang baja nirkarat, nikel, dan aluminium, yang masuk ke industri nikel Indonesia sejak 2009."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Tsingshan_Holding_Group",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Tsingshan_Holding_Group",
+    "deskripsi": "https://en.wikipedia.org/wiki/Tsingshan_Holding_Group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_8e8a5c07cc",
+   "isi": {
+    "situs": "https://hexamultienergi.com/",
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur"
+    },
+    "tahun_berdiri": 2022,
+    "deskripsi": "Hexa Multi Energi bergerak di bidang konsultasi serta pemasangan panel surya untuk pelanggan rumah tangga, komersial, dan industri di Indonesia."
+   },
+   "sumber": {
+    "situs": "https://hexamultienergi.com/",
+    "lokasi": "https://hexamultienergi.com/",
+    "tahun_berdiri": "https://hexamultienergi.com/",
+    "deskripsi": "https://hexamultienergi.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_3a7bc78b",
+   "isi": {
+    "deskripsi": "Rebricks mengolah sampah plastik yang jarang didaur ulang menjadi bahan bangunan ramah lingkungan sebagai salah satu jalan keluar persoalan plastik di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://rebricks.id/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_21b8116e01",
+   "isi": {
+    "lokasi": {
+     "kota": "Slingerlands (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1997,
+    "deskripsi": "Plug Power adalah perusahaan Amerika Serikat yang mengembangkan sel bahan bakar hidrogen dan elektroliser serta membangun infrastruktur untuk memproduksi, mengangkut, dan menyimpan hidrogen."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Plug_Power",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Plug_Power",
+    "deskripsi": "https://en.wikipedia.org/wiki/Plug_Power"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_74834x0600",
+   "isi": {
+    "lokasi": {
+     "kota": "Northbrook (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1894,
+    "deskripsi": "UL Solutions adalah perusahaan asal Amerika Serikat di bidang ilmu keselamatan yang menyediakan layanan dan keahlian untuk mendukung dunia yang lebih aman dan berkelanjutan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/UL_(safety_organization)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/UL_(safety_organization)",
+    "deskripsi": "https://www.ul.com/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_b24e776dbd",
+   "isi": {
+    "tahun_berdiri": 1974,
+    "deskripsi": "Keppel Seghers adalah penyedia solusi lingkungan berakar di Belgia, termasuk pembangkit energi dari sampah dan pengolahan air, yang kini berada di bawah Keppel dari Singapura."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.keppelseghers.com/en/about-us/history-and-heritage/",
+    "deskripsi": "https://www.keppelseghers.com/en/about-us/history-and-heritage/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f265c59e51",
+   "isi": {
+    "lokasi": {
+     "kota": "Xi'an (Tiongkok)"
+    },
+    "tahun_berdiri": 1959,
+    "deskripsi": "XD Electric adalah bagian dari kelompok badan usaha milik negara Tiongkok yang membuat peralatan transmisi dan distribusi listrik tegangan tinggi, termasuk transformator."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/China_XD_Group",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/China_XD_Group",
+    "deskripsi": "https://en.wikipedia.org/wiki/China_XD_Group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_c462bee334",
+   "isi": {
+    "deskripsi": "Mitsubishi Heavy Industries adalah perusahaan rekayasa dan manufaktur Jepang berkantor pusat di Tokyo, dengan lini usaha antara lain energi, mesin, pertahanan, dan kedirgantaraan."
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "om_2b15467179",
+   "isi": {
+    "deskripsi": "SRE Untirta adalah komunitas mahasiswa Universitas Sultan Ageng Tirtayasa dalam jaringan Society of Renewable Energy yang aktif mengikuti kegiatan transisi energi."
+   },
+   "sumber": {
+    "deskripsi": "https://listrikindonesia.com/detail/17370/generasi-muda-bergerak-sre-untirta-aktif-di-festival-energi-hijau"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_9cc79df071",
+   "isi": {
+    "situs": "https://deltamas-solusindo.com/",
+    "tahun_berdiri": 1997,
+    "deskripsi": "Deltamas Solusindo mengerjakan sistem tata udara serta mekanikal dan elektrikal, juga merakit modul surya dan baterai litium dengan merek Solar Quest."
+   },
+   "sumber": {
+    "situs": "https://deltamas-solusindo.com/",
+    "tahun_berdiri": "https://deltamas-solusindo.com/",
+    "deskripsi": "https://deltamas-solusindo.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_b5ff083b",
+   "isi": {
+    "deskripsi": "Blitz Electric Mobility adalah penyedia layanan logistik dan pengiriman ekspres dengan armada kendaraan listrik yang beroperasi di berbagai kota di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://rideblitz.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_277f1a390c",
+   "isi": {
+    "deskripsi": "JFE Engineering adalah perusahaan rekayasa Jepang yang membangun antara lain fasilitas pengolahan sampah, pembangkit energi, sistem air, jaringan pipa, dan jembatan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.jfe-eng.co.jp/en/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_79d4b37bfd",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1938,
+    "deskripsi": "Sinar Mas adalah kelompok usaha Indonesia dengan beberapa pilar bisnis, antara lain pulp dan kertas, agribisnis, properti, keuangan, telekomunikasi, serta energi dan infrastruktur."
+   },
+   "sumber": {
+    "lokasi": "https://id.wikipedia.org/wiki/Sinar_Mas",
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Sinar_Mas",
+    "deskripsi": "https://id.wikipedia.org/wiki/Sinar_Mas"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_ba20856fbc",
+   "isi": {
+    "lokasi": {
+     "kota": "Meudon (Prancis)"
+    },
+    "tahun_berdiri": 1957,
+    "deskripsi": "Vallourec adalah produsen Prancis pipa baja tanpa sambungan yang memasok industri energi, termasuk minyak dan gas, serta industri konstruksi dan otomotif."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Vallourec",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Vallourec",
+    "deskripsi": "https://en.wikipedia.org/wiki/Vallourec"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f885d28578",
+   "isi": {
+    "lokasi": {
+     "kota": "Baoding (Tiongkok)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "Yingli Green Energy adalah produsen panel surya asal Tiongkok dengan rantai produksi dari pencetakan ingot dan wafer sampai perakitan modul."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Yingli",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Yingli",
+    "deskripsi": "https://en.wikipedia.org/wiki/Yingli"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_dfb3ec26f0",
+   "isi": {
+    "situs": "https://www.hyundaimotorgroup.com/",
+    "lokasi": {
+     "kota": "Seoul (Korea Selatan)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "Hyundai Motor Group adalah konglomerat Korea Selatan yang berpusat pada otomotif dan mengembangkan teknologi mobilitas, elektrifikasi, hidrogen, serta robotika."
+   },
+   "sumber": {
+    "situs": "https://www.hyundaimotorgroup.com/",
+    "lokasi": "https://en.wikipedia.org/wiki/Hyundai_Motor_Group",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Hyundai_Motor_Group",
+    "deskripsi": "https://www.hyundaimotorgroup.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "om_f7f09fd4c7",
+   "isi": {
+    "deskripsi": "DEM Sulawesi Utara adalah organisasi mahasiswa di bidang energi yang antara lain menggelar seminar nasional tentang transisi energi menuju emisi nol bersih 2060."
+   },
+   "sumber": {
+    "deskripsi": "https://beritamanado.com/dem-sulut-gelar-seminar-nasional-fokus-bahas-indonesia-nze-2060"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_ab4c81173f",
+   "isi": {
+    "situs": "https://www.tmlenergy.co.id/",
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat"
+    },
+    "tahun_berdiri": 2011,
+    "deskripsi": "PT Tritama Mitra Lestari atau TMLEnergy adalah kontraktor rekayasa, pengadaan, dan konstruksi pembangkit listrik tenaga surya yang berbasis di Bandung."
+   },
+   "sumber": {
+    "situs": "https://www.tmlenergy.co.id/",
+    "lokasi": "https://listrikindonesia.com/detail/10666/tmlenergy-gencar-bangun-plts-hingga-ke-pelosok-negeri",
+    "tahun_berdiri": "https://www.tmlenergy.co.id/",
+    "deskripsi": "https://listrikindonesia.com/detail/10666/tmlenergy-gencar-bangun-plts-hingga-ke-pelosok-negeri"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_2c8a694f89",
+   "isi": {
+    "lokasi": {
+     "kota": "Fredericia (Denmark)"
+    },
+    "tahun_berdiri": 2006,
+    "deskripsi": "Orsted adalah perusahaan energi multinasional Denmark yang sebagian besar sahamnya dimiliki negara dan sebelumnya bernama DONG Energy."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)",
+    "deskripsi": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_f1af67d742",
+   "isi": {
+    "tahun_berdiri": 2007,
+    "deskripsi": "Akuo adalah produsen listrik independen asal Prancis yang mengembangkan pembangkit energi terbarukan, termasuk tenaga surya terapung dan agrivoltaik."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.akuoenergy.com/en",
+    "deskripsi": "https://www.akuoenergy.com/en"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_10e0dde689",
+   "isi": {
+    "tahun_berdiri": 2016,
+    "deskripsi": "Pertamina New & Renewable Energy adalah subholding Pertamina untuk pembangkitan listrik dan energi terbarukan, antara lain panas bumi, tenaga surya, dan hidrogen hijau."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://pertaminanre.com/id/tentang-kami/sekilas",
+    "deskripsi": "https://pertaminanre.com/id/tentang-kami/sekilas"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_b6a6de514d",
+   "isi": {
+    "deskripsi": "PT Sari Dumai Sejati adalah perusahaan dalam kelompok Apical yang mengoperasikan pabrik biodiesel dan oleokimia berbasis minyak sawit di Dumai, Riau."
+   },
+   "sumber": {
+    "deskripsi": "https://www.apicalgroup.com/our-business/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_4f3c5322",
+   "isi": {
+    "deskripsi": "PT Utomo Solar Panel Terapung Erpo memproduksi pelampung plastik untuk pembangkit listrik tenaga surya terapung di Kawasan Industri Tanjunguncang, Batam."
+   },
+   "sumber": {
+    "deskripsi": "https://listrikindonesia.com/detail/15701/usopater-resmi-operasikan-pabrik-pelampung-plts-apung"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_34d6683e4e",
+   "isi": {
+    "tahun_berdiri": 2005,
+    "deskripsi": "Ginlong Technologies adalah produsen Tiongkok inverter surya dan sistem penyimpanan energi bermerek Solis untuk pemakaian rumah tangga, komersial, industri, dan skala utilitas."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.solisinverters.com/global/companyprofile.html",
+    "deskripsi": "https://www.solisinverters.com/global/companyprofile.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8591faaa0d",
+   "isi": {
+    "situs": "https://www.starenergygeothermal.co.id/",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "Star Energy Geothermal Salak adalah bagian dari Star Energy Geothermal yang mengelola operasi panas bumi Salak, sekitar 70 kilometer dari Jakarta."
+   },
+   "sumber": {
+    "situs": "https://www.starenergygeothermal.co.id/",
+    "lokasi": "https://www.starenergygeothermal.co.id/",
+    "deskripsi": "https://www.starenergygeothermal.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c64d3fcde2",
+   "isi": {
+    "lokasi": {
+     "kota": "Zurich (Swiss)"
+    },
+    "tahun_berdiri": 1988,
+    "deskripsi": "ABB adalah perusahaan teknologi Swedia dan Swiss di bidang elektrifikasi dan otomasi, hasil penggabungan ASEA dan BBC."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/ABB",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/ABB",
+    "deskripsi": "https://en.wikipedia.org/wiki/ABB"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_08fa7a594e",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    },
+    "tahun_berdiri": 1974,
+    "deskripsi": "Temasek adalah perusahaan investasi milik negara Singapura yang menanamkan modal secara global sebagai pemegang saham aktif."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Temasek_Holdings",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Temasek_Holdings",
+    "deskripsi": "https://en.wikipedia.org/wiki/Temasek_Holdings"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "ix_toba",
+   "isi": {
+    "situs": "https://thisistbs.com/en",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2007,
+    "deskripsi": "PT TBS Energi Utama Tbk adalah pengembang infrastruktur berkelanjutan yang beralih dari batu bara ke pengelolaan limbah, energi terbarukan, dan kendaraan listrik."
+   },
+   "sumber": {
+    "situs": "https://thisistbs.com/en",
+    "lokasi": "https://id.wikipedia.org/wiki/TBS_Energi_Utama",
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/TBS_Energi_Utama",
+    "deskripsi": "https://thisistbs.com/en"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_1fec9f73f0",
+   "isi": {
+    "deskripsi": "Sankeindo memasarkan perangkat energi surya, antara lain panel surya atap, inverter, baterai, lampu LED, dan lampu penerangan jalan umum."
+   },
+   "sumber": {
+    "deskripsi": "https://www.sankeindo.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_c6c4e478c0",
+   "isi": {
+    "deskripsi": "Supreme Energy adalah produsen listrik panas bumi Indonesia dengan proyek di Muara Laboh, Rantau Dedap, dan Rajabasa."
+   },
+   "sumber": {
+    "deskripsi": "https://www.supreme-energy.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_70b9963319",
+   "isi": {
+    "lokasi": {
+     "kota": "Helsinki (Finlandia)"
+    },
+    "tahun_berdiri": 1918,
+    "deskripsi": "Kementerian Luar Negeri Finlandia adalah kementerian dalam pemerintahan Finlandia yang menyiapkan dan melaksanakan kebijakan luar negeri negara tersebut."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Ministry_for_Foreign_Affairs_(Finland)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Ministry_for_Foreign_Affairs_(Finland)",
+    "deskripsi": "https://en.wikipedia.org/wiki/Ministry_for_Foreign_Affairs_(Finland)"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_40ff04513d",
+   "isi": {
+    "lokasi": {
+     "kota": "Lohne (Jerman)"
+    },
+    "tahun_berdiri": 2002,
+    "deskripsi": "EnviTec Biogas adalah perusahaan Jerman yang bergerak di pembangunan dan pengelolaan pabrik biogas dan memperluas usahanya ke pasar global."
+   },
+   "sumber": {
+    "lokasi": "https://www.envitec-biogas.com/imprint",
+    "tahun_berdiri": "https://www.envitec-biogas.com/company",
+    "deskripsi": "https://www.envitec-biogas.com/company"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8a443b6597",
+   "isi": {
+    "deskripsi": "PT Biru Karbon Nusantara memasarkan kredit karbon bersertifikat Gold Standard yang dihasilkan dari program biogas rumah tangga di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://www.petromindo.com/news/article/gold-standard-certified-bkn-offers-community-driven-biogas-carbon-credits-to-global-buyers"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_caaca00333",
+   "isi": {
+    "lokasi": {
+     "kota": "Changji (Tiongkok)"
+    },
+    "deskripsi": "TBEA adalah produsen Tiongkok transformator dan peralatan listrik yang juga mengembangkan proyek transmisi serta energi terbarukan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/TBEA",
+    "deskripsi": "https://en.wikipedia.org/wiki/TBEA"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_1cae38753a",
+   "isi": {
+    "deskripsi": "Quantum Power Asia adalah pengembang energi terbarukan yang bersama ib vogt mengusulkan proyek surya dan penyimpanan energi di Riau untuk ekspor listrik ke Singapura."
+   },
+   "sumber": {
+    "deskripsi": "https://www.pv-magazine-australia.com/2022/04/20/3-5-gw-indonesian-solar-plus-storage-facility-proposes-export-to-singapore/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_07295d7592",
+   "isi": {
+    "deskripsi": "Dinas ESDM Provinsi Papua Barat adalah perangkat daerah yang menangani urusan energi dan sumber daya mineral di Provinsi Papua Barat."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.papuabaratprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_2b3245fb7a",
+   "isi": {
+    "situs": "https://www.hijau.co.id/",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "PT Investasi Hijau Selaras atau HIJAU adalah perusahaan teknologi berkelanjutan yang menyediakan PLTS atap dan solusi efisiensi energi tanpa investasi awal bagi pelaku usaha."
+   },
+   "sumber": {
+    "situs": "https://www.hijau.co.id/",
+    "lokasi": "https://www.hijau.co.id/",
+    "deskripsi": "https://www.hijau.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_4c0257e314",
+   "isi": {
+    "lokasi": {
+     "kota": "Tianjin (Tiongkok)"
+    },
+    "tahun_berdiri": 1997,
+    "deskripsi": "Lishen adalah perusahaan milik negara Tiongkok di Tianjin yang termasuk perintis riset dan produksi baterai litium ion di negaranya."
+   },
+   "sumber": {
+    "lokasi": "https://www.lishen.com.cn/",
+    "tahun_berdiri": "https://www.lishen.com.cn/",
+    "deskripsi": "https://www.lishen.com.cn/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_949f198d47",
+   "isi": {
+    "lokasi": {
+     "kota": "Stuttgart (Jerman)"
+    },
+    "tahun_berdiri": 1922,
+    "deskripsi": "Fichtner adalah kelompok konsultan rekayasa independen asal Jerman yang melayani proyek energi, lingkungan, air, infrastruktur, dan digitalisasi."
+   },
+   "sumber": {
+    "lokasi": "https://www.fichtnergroup.com/about-fichtner/fichtner-group/",
+    "tahun_berdiri": "https://www.fichtnergroup.com/about-fichtner/fichtner-group/",
+    "deskripsi": "https://www.fichtnergroup.com/about-fichtner/fichtner-group/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_da023ea393",
+   "isi": {
+    "lokasi": {
+     "kota": "Montreal (Kanada)"
+    },
+    "tahun_berdiri": 1959,
+    "deskripsi": "WSP adalah konsultan rekayasa dan jasa profesional asal Kanada yang memberi layanan teknis serta nasihat untuk lingkungan alam dan lingkungan terbangun."
+   },
+   "sumber": {
+    "lokasi": "https://www.wsp.com/en-gl/who-we-are/our-history",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/WSP_Global",
+    "deskripsi": "https://en.wikipedia.org/wiki/WSP_Global"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_4828a8b867",
+   "isi": {
+    "situs": "https://www.ksorka.com/",
+    "lokasi": {
+     "kota": "Singapura"
+    },
+    "deskripsi": "KS Orka adalah perusahaan patungan Islandia dan Tiongkok berbasis di Singapura yang mengembangkan panas bumi, termasuk proyek Sorik Marapi di Sumatra Utara."
+   },
+   "sumber": {
+    "situs": "https://www.ksorka.com/",
+    "lokasi": "https://www.thinkgeoenergy.com/ks-orka-acquires-controlling-stake-in-240-mw-sorik-marapi-project-in-indonesia/",
+    "deskripsi": "https://www.thinkgeoenergy.com/ks-orka-acquires-controlling-stake-in-240-mw-sorik-marapi-project-in-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_38ba1d6f56",
+   "isi": {
+    "tahun_berdiri": 2010,
+    "deskripsi": "Direktorat Jenderal EBTKE merumuskan dan melaksanakan kebijakan pembinaan serta pengawasan panas bumi, bioenergi, aneka energi terbarukan, dan konservasi energi di Indonesia."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Direktorat_Jenderal_Energi_Baru,_Terbarukan,_dan_Konservasi_Energi",
+    "deskripsi": "https://id.wikipedia.org/wiki/Direktorat_Jenderal_Energi_Baru,_Terbarukan,_dan_Konservasi_Energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_0ed28ca920",
+   "isi": {
+    "lokasi": {
+     "kota": "Seoul (Korea Selatan)"
+    },
+    "tahun_berdiri": 1959,
+    "deskripsi": "OCI Holdings adalah perusahaan induk asal Korea Selatan dari usaha kimia OCI, yang dahulu bernama Oriental Chemical Industries."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/OCI_(company)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/OCI_(company)",
+    "deskripsi": "https://en.wikipedia.org/wiki/OCI_(company)"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5d780964c7",
+   "isi": {
+    "tahun_berdiri": 2006,
+    "deskripsi": "Asia Silicon adalah produsen polisilikon berkemurnian tinggi di Tiongkok, bahan baku industri surya, dengan pabrik di Xining, Provinsi Qinghai."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.jiemian.com/article/9065715.html",
+    "deskripsi": "https://www.bernreuter.com/newsroom/polysilicon-news/article/asia-silicon-to-expand-its-polysilicon-capacity-by-30-000-tons/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a015fe0b54",
+   "isi": {
+    "lokasi": {
+     "kota": "Amagasaki (Jepang)"
+    },
+    "tahun_berdiri": 1938,
+    "deskripsi": "Takuma adalah perusahaan Jepang yang merancang dan membangun ketel uap, pembangkit, fasilitas pengolahan sampah, serta peralatan pengendali pencemaran."
+   },
+   "sumber": {
+    "lokasi": "https://www.takuma.co.jp/english/company/outline.html",
+    "tahun_berdiri": "https://www.takuma.co.jp/english/company/outline.html",
+    "deskripsi": "https://www.takuma.co.jp/english/company/outline.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e4b898a277",
+   "isi": {
+    "tahun_berdiri": 1866,
+    "deskripsi": "TUV SUD adalah penyedia jasa pengujian, inspeksi, dan sertifikasi asal Jerman yang berawal dari asosiasi pemeriksa ketel uap pada 1866."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.prnewswire.com/in/news-releases/inspiring-trust-since-1866-tuv-sud-celebrates-its-150th-anniversary-564346331.html",
+    "deskripsi": "https://www.prnewswire.com/in/news-releases/inspiring-trust-since-1866-tuv-sud-celebrates-its-150th-anniversary-564346331.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_7c9f6d4654",
+   "isi": {
+    "tahun_berdiri": 1905,
+    "deskripsi": "Kementerian Pertanian adalah kementerian dalam Pemerintah Indonesia yang membidangi urusan pertanian dan dipimpin oleh Menteri Pertanian."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Kementerian_Pertanian_Republik_Indonesia",
+    "deskripsi": "https://id.wikipedia.org/wiki/Kementerian_Pertanian_Republik_Indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_2bf70x9366e",
+   "isi": {
+    "situs": "https://www.jasatirta2.co.id/",
+    "tahun_berdiri": 1967,
+    "deskripsi": "Perum Jasa Tirta II adalah badan usaha milik negara pengelola sumber daya air, termasuk pembangkit listrik tenaga air di Jatiluhur dan penyediaan air baku."
+   },
+   "sumber": {
+    "situs": "https://www.jasatirta2.co.id/",
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Jasa_Tirta_II",
+    "deskripsi": "https://www.jasatirta2.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_6bcb3f34b1",
+   "isi": {
+    "lokasi": {
+     "kota": "Hangzhou (Tiongkok)"
+    },
+    "tahun_berdiri": 2012,
+    "deskripsi": "Hoymiles adalah produsen Tiongkok inverter mikro surya dan sistem penyimpanan energi yang menjual produknya ke banyak negara."
+   },
+   "sumber": {
+    "lokasi": "https://www.hoymiles.com/contact-us.html",
+    "tahun_berdiri": "https://www.hoymiles.com/about-us.html",
+    "deskripsi": "https://www.hoymiles.com/about-us.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_aa131f3299",
+   "isi": {
+    "lokasi": {
+     "kota": "Hallein (Austria)"
+    },
+    "tahun_berdiri": 2019,
+    "deskripsi": "Vlinder Austria GmbH adalah perusahaan Austria yang terdaftar di Hallein dengan bidang usaha pengembangan perangkat lunak dan jasa teknologi informasi."
+   },
+   "sumber": {
+    "lokasi": "https://www.evi.gv.at/f/514224m",
+    "tahun_berdiri": "https://www.evi.gv.at/f/514224m",
+    "deskripsi": "https://www.evi.gv.at/f/514224m"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_ee9533b44d",
+   "isi": {
+    "lokasi": {
+     "kota": "Niestetal (Jerman)"
+    },
+    "tahun_berdiri": 1981,
+    "deskripsi": "SMA Solar Technology adalah produsen Jerman inverter dan sistem fotovoltaik untuk instalasi tersambung jaringan, di luar jaringan, dan cadangan daya."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/SMA_Solar_Technology",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/SMA_Solar_Technology",
+    "deskripsi": "https://en.wikipedia.org/wiki/SMA_Solar_Technology"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_a402f0b258",
+   "isi": {
+    "lokasi": {
+     "kota": "Zurich (Swiss)"
+    },
+    "tahun_berdiri": 2002,
+    "deskripsi": "myclimate adalah organisasi nirlaba perlindungan iklim asal Swiss, hasil pemisahan dari ETH Zurich, yang bekerja melalui penghindaran, pengurangan, dan kompensasi emisi."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Myclimate",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Myclimate",
+    "deskripsi": "https://en.wikipedia.org/wiki/Myclimate"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_e0b79e0beb",
+   "isi": {
+    "tahun_berdiri": 1997,
+    "deskripsi": "Badan Standardisasi Nasional adalah lembaga pemerintah nonkementerian yang membina dan mengoordinasikan kegiatan standardisasi serta penilaian kesesuaian di Indonesia."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Badan_Standardisasi_Nasional",
+    "deskripsi": "https://id.wikipedia.org/wiki/Badan_Standardisasi_Nasional"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_16c91071",
+   "isi": {
+    "deskripsi": "GreenTeams adalah perusahaan teknologi lingkungan yang menyediakan perangkat pemantauan dan tata kelola lingkungan berbasis data di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://wartaekonomi.co.id/read572666/raih-pendanaan-greenteams-perluas-ekspansi-regional"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_fdafea5dce",
+   "isi": {
+    "lokasi": {
+     "kota": "Shanghai (Tiongkok)"
+    },
+    "tahun_berdiri": 1995,
+    "deskripsi": "East Hope Group adalah kelompok usaha Tiongkok pimpinan Liu Yongxing di bidang agribisnis, kimia, dan logam nonbesi, dengan kantor pusat di Shanghai."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Liu_Yongxing",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Liu_Yongxing",
+    "deskripsi": "https://en.wikipedia.org/wiki/Liu_Yongxing"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_7f04db4544",
+   "isi": {
+    "situs": "https://www.adani.com/businesses/energy-utilities/solar-manufacturing",
+    "deskripsi": "Adani Solar adalah usaha manufaktur surya Adani Group di India yang memproduksi ingot, wafer, sel, dan modul fotovoltaik di Mundra."
+   },
+   "sumber": {
+    "situs": "https://www.adani.com/businesses/energy-utilities/solar-manufacturing",
+    "deskripsi": "https://www.adani.com/businesses/energy-utilities/solar-manufacturing"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_e4f0f03487",
+   "isi": {
+    "deskripsi": "Direktorat Bioenergi adalah unit di bawah Direktorat Jenderal Energi Baru, Terbarukan, dan Konservasi Energi yang menangani bidang bioenergi."
+   },
+   "sumber": {
+    "deskripsi": "https://id.wikipedia.org/wiki/Direktorat_Jenderal_Energi_Baru,_Terbarukan,_dan_Konservasi_Energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  }
+ ]
+}

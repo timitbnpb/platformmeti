@@ -180,9 +180,9 @@
    "lisensi": "IRENA data terbuka"
   },
   "proyek": {
-   "judul": "Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)",
+   "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -196,7 +196,7 @@
    "bukti": "resmi"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -204,7 +204,7 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -212,7 +212,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "ruuebet": {
-   "judul": "Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)",
+   "judul": "Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)",
    "penerbit": "METI, Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan",
    "tanggal": "2026-09-08",
@@ -445,7 +445,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -455,13 +455,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -469,17 +469,17 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_psel": {
-   "judul": "Basis PSEL dan pemasok teknologi WTE METI (public/data/psel.json, public/data/global/pemasok_wte.json)",
+   "judul": "Basis PSEL dan pemasok teknologi WTE METI",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -575,8 +575,8 @@
       "en": "Why did so many old projects stall?"
      },
      "j": {
-      "id": "Ombudsman dan KESDM menyebut harga listrik rendah, daerah tak mampu membayar tipping fee, dan kepastian investasi lemah. Lihat bab 40.",
-      "en": "The Ombudsman and KESDM cite low electricity price, local governments unable to pay tipping fees and weak investment certainty. See chapter 40."
+      "id": "Ombudsman dan KESDM menyebut harga listrik rendah, daerah tak mampu membayar tipping fee, dan kepastian investasi lemah. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "The Ombudsman and KESDM cite low electricity price, local governments unable to pay tipping fees and weak investment certainty. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 19
     },
@@ -586,8 +586,8 @@
       "en": "Is incineration safe?"
      },
      "j": {
-      "id": "Debatnya nyata: pendukung menyebut pengurangan volume dan listrik; kritik menyebut biaya, emisi, dan ketidakadilan. Kualitas pemilahan dan kadar air sampah sangat menentukan. Lihat bab 29.",
-      "en": "The debate is real: supporters cite volume reduction and power; critics cite cost, emissions and unfairness. Sorting quality and moisture decide much. See chapter 29."
+      "id": "Debatnya nyata: pendukung menyebut pengurangan volume dan listrik; kritik menyebut biaya, emisi, dan ketidakadilan. Kualitas pemilahan dan kadar air sampah sangat menentukan. Lihat bab “Isu dan kontroversi”.",
+      "en": "The debate is real: supporters cite volume reduction and power; critics cite cost, emissions and unfairness. Sorting quality and moisture decide much. See the chapter “Issues and controversies”."
      },
      "bab": 19
     },
@@ -619,8 +619,8 @@
       "en": "Does PSEL replace recycling?"
      },
      "j": {
-      "id": "Tidak menurut hirarki pengelolaan sampah (Waste Framework Directive Uni Eropa dan UU 18/2008): cegah dan daur ulang didahulukan, pulih energi untuk residu. Kritik menyebut pasokan minimum 1.000 ton per hari dapat mengurangi insentif memilah; lihat bab 29.",
-      "en": "No under the waste hierarchy (EU Waste Framework Directive and Law 18/2008): prevention and recycling come first and energy recovery is for residue. Critics say a 1,000 tonne a day minimum can weaken sorting incentives; see chapter 29."
+      "id": "Tidak menurut hirarki pengelolaan sampah (Waste Framework Directive Uni Eropa dan UU 18/2008): cegah dan daur ulang didahulukan, pulih energi untuk residu. Kritik menyebut pasokan minimum 1.000 ton per hari dapat mengurangi insentif memilah; lihat bab “Isu dan kontroversi”.",
+      "en": "No under the waste hierarchy (EU Waste Framework Directive and Law 18/2008): prevention and recycling come first and energy recovery is for residue. Critics say a 1,000 tonne a day minimum can weaken sorting incentives; see the chapter “Issues and controversies”."
      },
      "bab": 12
     },
@@ -1095,7 +1095,7 @@
      "en": "Benowo (9 MW, 1,000 tonnes a day) equals about 216 kWh per tonne and Putri Cempo (5 MW, 545 tonnes a day) about 220 kWh per tonne at full load (EST, own calculation from KESDM figures)."
     },
     {
-     "id": "Pada USD 0,20 per kWh, 216 kWh per ton berarti sekitar USD 43 per ton sampah dari listrik; fasilitas 9 MW dengan beban 85 persen menghasilkan sekitar USD 13.4 juta per tahun (EST). Sebagai pembanding, bantuan tipping fee lama dibatasi Rp500.000 per ton atau sekitar USD 30.",
+     "id": "Pada USD 0,20 per kWh, 216 kWh per ton berarti sekitar USD 43 per ton sampah dari listrik; fasilitas 9 MW dengan beban 85 persen menghasilkan sekitar USD 13,4 juta per tahun (EST). Sebagai pembanding, bantuan tipping fee lama dibatasi Rp500.000 per ton atau sekitar USD 30.",
      "en": "At USD 0.20 per kWh, 216 kWh per tonne means about USD 43 per tonne of waste from electricity; a 9 MW facility at 85 percent load earns about USD 13.4 million a year (EST). For comparison the old tipping fee assistance was capped at IDR 500,000 per tonne, about USD 30."
     },
     {
@@ -1103,7 +1103,7 @@
      "en": "METI analysis (Hypothesis): gasification kWh per tonne does not automatically apply to incineration; developers must use measured local waste calorific value, because Timarpur (Delhi) failed over a calorific mismatch."
     },
     {
-     "id": "Skenario hipotesis 1.000 ton per hari dengan 0.5 MWh per ton memberi 20.8 MW netto; pada faktor beban 85 persen menghasilkan 155 GWh per tahun. Pada USD 0,20 per kWh (Perpres 109/2025) pendapatan listrik sekitar USD 31 juta per tahun (EST; 0.5 MWh per ton adalah asumsi hipotesis).",
+     "id": "Skenario hipotesis 1.000 ton per hari dengan 0,5 MWh per ton memberi 20,8 MW netto; pada faktor beban 85 persen menghasilkan 155 GWh per tahun. Pada USD 0,20 per kWh (Perpres 109/2025) pendapatan listrik sekitar USD 31 juta per tahun (EST; 0,5 MWh per ton adalah asumsi hipotesis).",
      "en": "Hypothetical 1,000 tonnes a day at 0.5 MWh per tonne gives 20.8 MW net; at an 85 percent load factor that is 155 GWh a year. At USD 0.20 per kWh (Perpres 109/2025) power revenue is about USD 31 million a year (EST; 0.5 MWh per tonne is a hypothetical assumption)."
     },
     {
@@ -1393,48 +1393,16 @@
     {
      "prov": "Jawa Barat",
      "n": 6,
-     "mw": 2941,
+     "mw": 41,
      "op": 0,
      "kode": "32",
      "u": "/wilayah?prov=32"
     },
     {
-     "prov": "Bali",
-     "n": 1,
-     "mw": 1200,
-     "op": 0,
-     "kode": "51",
-     "u": "/wilayah?prov=51"
-    },
-    {
-     "prov": "Banten",
-     "n": 3,
-     "mw": 1000,
-     "op": 0,
-     "kode": "36",
-     "u": "/wilayah?prov=36"
-    },
-    {
-     "prov": "Jawa Tengah",
-     "n": 3,
-     "mw": 1000,
-     "op": 0,
-     "kode": "33",
-     "u": "/wilayah?prov=33"
-    },
-    {
-     "prov": "DI Yogyakarta",
-     "n": 1,
-     "mw": 1000,
-     "op": 0,
-     "kode": "34",
-     "u": "/wilayah?prov=34"
-    },
-    {
      "prov": "Sumatera Selatan",
      "n": 1,
      "mw": 18,
-     "op": 0,
+     "op": 1,
      "kode": "16",
      "u": "/wilayah?prov=16"
     },
@@ -1447,9 +1415,33 @@
      "u": "/wilayah?prov=35"
     },
     {
+     "prov": "Jawa Tengah",
+     "n": 3,
+     "mw": 5,
+     "op": 1,
+     "kode": "33",
+     "u": "/wilayah?prov=33"
+    },
+    {
+     "prov": "Banten",
+     "n": 3,
+     "mw": null,
+     "op": 0,
+     "kode": "36",
+     "u": "/wilayah?prov=36"
+    },
+    {
+     "prov": "Bali",
+     "n": 1,
+     "mw": null,
+     "op": 0,
+     "kode": "51",
+     "u": "/wilayah?prov=51"
+    },
+    {
      "prov": "DKI Jakarta",
      "n": 1,
-     "mw": 0,
+     "mw": null,
      "op": 0,
      "kode": "31",
      "u": "/wilayah?prov=31"
@@ -1457,7 +1449,7 @@
     {
      "prov": "Sulawesi Selatan",
      "n": 1,
-     "mw": 0,
+     "mw": null,
      "op": 0,
      "kode": "73",
      "u": "/wilayah?prov=73"
@@ -1465,15 +1457,23 @@
     {
      "prov": "Sulawesi Utara",
      "n": 1,
-     "mw": 0,
+     "mw": null,
      "op": 0,
      "kode": "71",
      "u": "/wilayah?prov=71"
     },
     {
+     "prov": "DI Yogyakarta",
+     "n": 1,
+     "mw": null,
+     "op": 0,
+     "kode": "34",
+     "u": "/wilayah?prov=34"
+    },
+    {
      "prov": "Sumatera Utara",
      "n": 1,
-     "mw": 0,
+     "mw": null,
      "op": 0,
      "kode": "12",
      "u": "/wilayah?prov=12"
@@ -1481,7 +1481,7 @@
     {
      "prov": "Lampung",
      "n": 1,
-     "mw": 0,
+     "mw": null,
      "op": 0,
      "kode": "18",
      "u": "/wilayah?prov=18"
@@ -1552,7 +1552,7 @@
      },
      "proyek": 93,
      "u": "/o/su_ed074ff5",
-     "mw": 8039
+     "mw": 7639
     },
     {
      "nama": "PT PLN Indonesia Power",
@@ -2004,8 +2004,8 @@
      "en": "Penalties and gaps: Perpres 109/2025 does not clarify take-or-pay and has no PPA penalty for waste shortfall (Ashurst note). For investors this is volume risk; for cities it is room to contract better sorting."
     },
     {
-     "id": "Insentif nonfiskal: AMDAL otomatis disetujui dalam dua bulan dan PPA wajib dalam 10 hari kerja setelah izin prakonstruksi. Insentif fiskal rinci (pajak, bea masuk mesin) belum dikumpulkan di basis ini.",
-     "en": "Non-fiscal incentives: AMDAL is automatically approved within two months and the PPA must follow within 10 working days of pre-construction permits. Detailed fiscal incentives (tax, machinery duty) are not collected in this base yet."
+     "id": "Insentif nonfiskal: AMDAL otomatis disetujui dalam dua bulan dan PPA wajib dalam 10 hari kerja setelah izin prakonstruksi. Insentif fiskal rinci (pajak, bea masuk mesin) belum dikumpulkan di basis data METI.",
+     "en": "Non-fiscal incentives: AMDAL is automatically approved within two months and the PPA must follow within 10 working days of pre-construction permits. Detailed fiscal incentives (tax, machinery duty) are not collected in the METI database yet."
     }
    ]
   },
@@ -2018,8 +2018,8 @@
     "tahap2"
    ],
    "catatan": {
-    "id": "Alur menurut Perpres 109/2025 dan pemberitaan Danantara; lama setiap langkah di luar yang tertulis belum bersumber.",
-    "en": "Flow per Perpres 109/2025 and Danantara reporting; the duration of each step beyond what is stated is not yet sourced."
+    "id": "Alur menurut Perpres 109/2025 dan pemberitaan Danantara; lama setiap langkah di luar yang tertulis belum ada sumbernya.",
+    "en": "Flow per Perpres 109/2025 and Danantara reporting; the duration of each step beyond what is stated lacks a published source."
    },
    "butir": [
     {
@@ -2183,8 +2183,8 @@
      "en": "The two operating PSEL plants use gasification (Benowo 9 MW, Putri Cempo 5 MW with plasma technology per the operator name). Danantara says new projects use more advanced technology than in China, and Bekasi will work with the Army pyrolysis technology."
     },
     {
-     "id": "Analisis METI (Hipotesis): pilihan teknologi harus diuji pada sampah Indonesia yang 55 sampai 60 persen organik dan basah; teknologi impor yang dirancang untuk sampah kering terbukti gagal di Delhi dan Addis Ababa (bab 40).",
-     "en": "METI analysis (Hypothesis): technology choice must be tested on Indonesian waste that is 55 to 60 percent organic and wet; imported technology designed for dry waste failed in Delhi and Addis Ababa (chapter 40)."
+     "id": "Analisis METI (Hipotesis): pilihan teknologi harus diuji pada sampah Indonesia yang 55 sampai 60 persen organik dan basah; teknologi impor yang dirancang untuk sampah kering terbukti gagal di Delhi dan Addis Ababa (bab “Proyek gagal, mangkrak, atau mundur”).",
+     "en": "METI analysis (Hypothesis): technology choice must be tested on Indonesian waste that is 55 to 60 percent organic and wet; imported technology designed for dry waste failed in Delhi and Addis Ababa (the chapter “Failed, stalled, or delayed projects”)."
     },
     {
      "id": "1. Pembakar grate bergerak (mass burn) dengan pemulihan panas: teknologi mapan di Jepang dan Singapura; efisiensi listrik netto sekitar 20 sampai 27 persen. Danantara memastikan proyek PSEL memakai teknologi ramah lingkungan.",
@@ -2215,8 +2215,8 @@
      "en": "7. Landfill gas recovery: capturing landfill methane for power (the Bantargebang case in the METI funding base)."
     },
     {
-     "id": "8. Sensor pemantauan emisi daring dan pelaporan publik: jawaban atas kritik transparansi (bab 29).",
-     "en": "8. Online emission monitoring sensors and public reporting: an answer to transparency critique (chapter 29)."
+     "id": "8. Sensor pemantauan emisi daring dan pelaporan publik: jawaban atas kritik transparansi (bab “Isu dan kontroversi”).",
+     "en": "8. Online emission monitoring sensors and public reporting: an answer to transparency critique (the chapter “Issues and controversies”)."
     }
    ]
   },
@@ -2399,7 +2399,7 @@
    ],
    "paragraf": [
     {
-     "id": "Kapasitas listrik sampah terbarukan Indonesia 18.24 MW (IRENA 2025) dengan pembangkitan 30 GWh pada 2024, jauh lebih kecil daripada Jepang yang memiliki sekitar 1.200 fasilitas insinerasi.",
+     "id": "Kapasitas listrik sampah terbarukan Indonesia 18,24 MW (IRENA 2025) dengan pembangkitan 30 GWh pada 2024, jauh lebih kecil daripada Jepang yang memiliki sekitar 1.200 fasilitas insinerasi.",
      "en": "Indonesia's renewable municipal waste capacity is 18.24 MW (IRENA 2025) with 30 GWh generation in 2024, far smaller than Japan with about 1,200 incineration facilities."
     },
     {
@@ -2676,7 +2676,7 @@
      "en": "Risks: ash and flue gas need treatment; Singapore ships ash to Semakau, projected full by 2035; 55 to 60 percent organic content lowers efficiency; civil-society critics call incinerators costly and unfair."
     },
     {
-     "id": "Aspek pemulung dan komunitas sekitar TPA belum bersumber di bab ini. Pengingat dari Addis Ababa: longsor TPA Koshe pada 2017 menewaskan sekitar 114 sampai 116 orang menurut berbagai laporan.",
+     "id": "Aspek pemulung dan komunitas sekitar TPA belum ada sumbernya di bab ini. Pengingat dari Addis Ababa: longsor TPA Koshe pada 2017 menewaskan sekitar 114 sampai 116 orang menurut berbagai laporan.",
      "en": "The position of waste pickers and landfill communities is not sourced in this chapter. A reminder from Addis Ababa: the 2017 Koshe landfill landslide killed about 114 to 116 people in different reports."
     }
    ]
@@ -2844,8 +2844,8 @@
    ],
    "paragraf": [
     {
-     "id": "Metode: kapasitas dari IRENA, proyek dari basis METI dan RUPTL, dan sebagian besar fakta kebijakan serta proyek dari berita kredibel dan ringkasan hukum yang ditautkan. Beberapa halaman (Bisnis, WALHI) memblokir pengambilan otomatis sehingga hanya judul dan ringkasan pencarian yang dipakai; angka dari halaman tersebut ditandai tingkat bukti media. Sintesis berlabel Analisis METI (Hipotesis). Batas: status proyek berubah cepat; data kapasitas MW proyek baru, tenaga kerja, dan pemulung belum ditemukan.",
-     "en": "Method: capacity from IRENA, projects from the METI base and RUPTL, and most policy and project facts from credible news and linked legal summaries. Some pages (Bisnis, WALHI) block automated fetching so only headlines and search summaries were used; figures from them carry media evidence level. Synthesis is labelled METI analysis (Hypothesis). Limits: project status changes fast; MW capacity of new projects, employment and waste-picker data were not found."
+     "id": "Metode: kapasitas dari IRENA, proyek dari basis METI dan RUPTL, dan sebagian besar fakta kebijakan serta proyek dari berita kredibel dan ringkasan hukum yang ditautkan. Sebagian butir dari berita belum diverifikasi dari halaman sumbernya. Sintesis berlabel Analisis METI (Hipotesis). Batas: status proyek berubah cepat; data kapasitas MW proyek baru, tenaga kerja, dan pemulung belum ditemukan.",
+     "en": "Method: capacity from IRENA, projects from the METI base and RUPTL, and most policy and project facts from credible news and linked legal summaries. Some press items are not yet verified against the source page. Synthesis is labelled METI analysis (Hypothesis). Limits: project status changes fast; MW capacity of new projects, employment and waste-picker data were not found."
     }
    ]
   },
@@ -2858,8 +2858,8 @@
     "sgnea"
    ],
    "catatan": {
-    "id": "Keberhasilan operasional di sini tidak berarti bebas kritik: lihat bab 29. Kapasitas dan biaya yang tidak ditemukan sengaja dikosongkan.",
-    "en": "Operational success here does not mean free of critique: see chapter 29. Capacity and costs not found are deliberately blank."
+    "id": "Keberhasilan operasional di sini tidak berarti bebas kritik: lihat bab “Isu dan kontroversi”. Kapasitas dan biaya yang tidak ditemukan sengaja dikosongkan.",
+    "en": "Operational success here does not mean free of critique: see the chapter “Issues and controversies”. Capacity and costs not found are deliberately blank."
    },
    "butir": [
     {
@@ -3560,8 +3560,8 @@
      ],
      "sebab": [
       {
-       "id": "Halaman sumber memblokir pengambilan otomatis; rincian alasan pembatalan belum kami baca dan sengaja tidak ditulis.",
-       "en": "The source page blocks automated fetching; cancellation reasons were not read and are deliberately not written."
+       "id": "Alasan pembatalan belum diverifikasi, jadi tidak ditulis.",
+       "en": "The cancellation reasons are not yet verified, so they are not stated."
       }
      ],
      "terdampak": {
@@ -3781,8 +3781,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -4049,16 +4049,16 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek sampah energi dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Biogas TPA dan pengolahan skala kota kecil, Pengolahan sampah menjadi energi listrik. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek sampah energi dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Biogas TPA dan pengolahan skala kota kecil, Pengolahan sampah menjadi energi listrik. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a sampah energi project from idea to commercial operation (COD), stage by stage, for these scales: Biogas TPA dan pengolahan skala kota kecil, Pengolahan sampah menjadi energi listrik. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     },
     {
-     "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok (public/data/psel.json, public/data/global/pemasok_wte.json). Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
-     "en": "Data references: the METI PSEL file holds 23 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers (public/data/psel.json, public/data/global/pemasok_wte.json). Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
+     "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
+     "en": "Data references: the METI PSEL file holds 23 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers. Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
     }
    ],
    "skala": [
@@ -4884,8 +4884,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -4908,8 +4908,8 @@
      "en": "Two groups are covered separately: revenue models (where project money comes from) and financing models (where capital comes from). The 1-to-5 scores in the matrix are METI Hypothesis for quick comparison, not statistical measures."
     },
     {
-     "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok (public/data/psel.json, public/data/global/pemasok_wte.json). Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
-     "en": "Data references: the METI PSEL file holds 23 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers (public/data/psel.json, public/data/global/pemasok_wte.json). Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
+     "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
+     "en": "Data references: the METI PSEL file holds 23 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers. Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
     }
    ],
    "models": [
@@ -5255,12 +5255,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek - tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life - years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek adalah Hipotesis METI. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project lifetime is a METI Hypothesis. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

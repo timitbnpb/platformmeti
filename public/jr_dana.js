@@ -46,7 +46,7 @@ export function mulai(el) {
     ex({ id: "jr-d-iati", ikon: "kartu", topik: t("jr.d.ey"), judulHtml: esc(t("jr.d.j", { n: num(d.baris.length), usd: num(juta(d.total), 0) })), subHtml: esc(t("jr.d.s")),
       isiHtml: `<div id="jr-d-l"></div><div id="jr-d-g" class="ih-bagan"></div><h3 class="rg3-sub">${esc(t("jr.d.per_tahun"))}</h3><div id="jr-d-t" class="ih-bagan"></div><div id="jr-d-tb"></div>${catatan("jr.d.n_cat")}`, kakiHtml: sumberBerkas(D.pi) }),
     ex({ id: "jr-d-pln", ikon: "info", topik: t("jr.d.ey_pln"), judulHtml: esc(t("jr.d.j_pln")), subHtml: esc(t("jr.d.s_pln")),
-      isiHtml: `<ul class="rg3-pj jr-pj">${pern.map((x) => `<li class="rg3-ub"><b>US$ ${esc(num(x.usd_miliar, 0))} ${esc(t("jr.d.miliar"))}</b><small>${esc(L(x.teks))}</small>${buktiSumber(x.bukti, x.sumber_id)}</li>`).join("")}</ul><h3 class="rg3-sub">${esc(t("jr.d.donor"))}</h3>${donor()}${daftarCelah(P().celah.map(L))}` }),
+      isiHtml: `<ul class="rg3-pj jr-pj">${pern.map((x) => `<li class="rg3-ub"><b>US$ ${esc(num(x.usd_miliar, Number.isInteger(x.usd_miliar) ? 0 : 1))} ${esc(t("jr.d.miliar"))}</b><small>${esc(L(x.teks))}</small>${buktiSumber(x.bukti, x.sumber_id)}</li>`).join("")}</ul><h3 class="rg3-sub">${esc(t("jr.d.donor"))}</h3>${donor()}${daftarCelah(P().celah.map(L))}` }),
   ].join("");
   nanti(perPemberi); nanti(perTahun); nanti(tabelIati);
 }

@@ -61,7 +61,7 @@ const adaFilter = () => !!(S.q || S.tek || S.prov || S.ukuran || S.skor);
 /* ---------- kartu ---------- */
 function kartu(b) {
   const m = b.model, dipilih = S.banding.includes(b.id);
-  const model = m.galat ? `<p class="iv-k-tanpa">${ikon("info", 16)}<span>${esc(t("iv.c.tanpa_model"))}</span></p>`
+  const model = m.galat ? `<p class="iv-k-tanpa">${ikon("info", 16)}<span>${esc(t(m.galat.includes("tarif-ekspor") ? "iv.c.tanpa_tarif_ekspor" : "iv.c.tanpa_model"))}</span></p>`
     : `<ul class="iv-k-model"><li><span>${esc(t("iv.c.irr"))}</span><b>${esc(pct(m.irr))}</b></li><li><span>${esc(t("iv.c.lcoe"))}</span><b>${esc(rpkwh(m.lcoe))}</b></li><li><span>${esc(t("iv.c.dana"))}</span><b>${esc(usd(m.capex_usd_juta))}</b></li></ul>`;
   return `<article class="iv-kartu jm-tek-${esc(b.tek)}" data-id="${esc(b.id)}"><header class="iv-k-hd"><span class="iv-k-pil">${pilTek(b.tek)}${pilTahap(b)}</span>
     <button type="button" class="iv-bd-tb" data-banding="${esc(b.id)}" aria-pressed="${dipilih}" title="${esc(t("iv.c.banding"))}">${ikon("banding", 16)}<span>${esc(t("iv.c.banding"))}</span></button></header>
@@ -97,7 +97,7 @@ const opsiSkor = () => [["", t("iv.f.skor"), "grafik"], ...["t", "s", "r"].map((
 const opsiUrut = () => Object.keys(URUT).map((k) => [k, t("iv.urut." + k), "tabel"]);
 
 function kerangka() {
-  const sk = sumberHtml(D.sumber.map((s) => `${esc(s.judul)} (${esc(s.berkas)}, ${esc(s.tanggal)})`).join("<br>") + `<br><a href="/metode#investasi">${esc(t("iv.met.link"))}</a>`);
+  const sk = sumberHtml(D.sumber.map((s) => `${esc(s.judul)} (${esc(s.tanggal)})`).join("<br>") + `<br><a href="/metode#investasi">${esc(t("iv.met.link"))}</a>`);
   isi.innerHTML = `${exHtml({ id: "exIv", ikon: "medali", topik: t("iv.ex.ey"), judulHtml: hlHtml("iv.ex.j", N(D.baris.length)), subHtml: `${esc(t("iv.ex.s"))} ${hipPil()}`, aksiHtml: sk,
     isiHtml: `<div class="jm-saring iv-saring">${cariHtml({ id: "ivQ", label: t("iv.f.cari"), placeholder: t("iv.f.cari") })}
       ${pilihHtml({ id: "ivTek", ikon: "tek:surya", label: t("iv.f.tek"), opsi: opsiTek(), nilai: S.tek })}${pilihHtml({ id: "ivProv", ikon: "peta", label: t("iv.f.prov"), opsi: opsiProv(), nilai: S.prov })}

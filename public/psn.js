@@ -15,7 +15,7 @@ import { geserPanel } from "/inti/panel_geser.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { logoOrg } from "/inti/logo_org.js";
 import { PROV } from "/inti/prov_singkat.js";
-import { SEKTOR, IKON_SEKTOR, STATUS, IKON_STATUS, DANA, IKON_DANA, NEGARA, saring, totalInvestasi, hitungPer, barisLinimasa, tahunDari, barisCsv } from "/psn_hitung.js";
+import { SEKTOR, IKON_SEKTOR, STATUS, IKON_STATUS, DANA, IKON_DANA, NEGARA, saring, totalInvestasi, hitungPer, barisLinimasa, tahunDari, barisCsv, jenisEnergi } from "/psn_hitung.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -40,7 +40,7 @@ try {
   throw e;
 }
 const SEMUA = D.baris, PROYEK = SEMUA.filter((b) => b.tipe === "proyek");
-const S = { q: "", sektor: "", prov: "", status: "", energi: "", dana: "", lengkap: false, hal: 1, uk: "prio", ua: 1, sel: "" };
+const S = { q: "", sektor: "", prov: "", status: "", energi: "", jenis: "", dana: "", lengkap: false, hal: 1, uk: "prio", ua: 1, sel: "" };
 let HASIL = SEMUA;
 
 const energiInti = SEMUA.filter((b) => b.energi === "inti");
@@ -51,12 +51,13 @@ const provAda = [...new Set(SEMUA.flatMap((b) => b.prov_kode))].sort();
 const opsiProv = [["", t("psn.f.prov"), "wilayah"], ...provAda.map((k) => [k, provNama(k), "prov:" + k, SEMUA.filter((b) => b.prov_kode.includes(k)).length])];
 const opsiStatus = [["", t("psn.f.status"), "daftar2"], ...STATUS.map((s) => [s, t("psn.status." + s), IKON_STATUS[s], SEMUA.filter((b) => b.status === s).length])];
 const opsiDana = [["", t("psn.f.dana"), "daftar2"], ...DANA.map((s) => [s, t("psn.dana." + s), IKON_DANA[s], SEMUA.filter((b) => b.dana.includes(s)).length])];
+const opsiJenis = [["", t("psn.f.jenis"), "daftar2"], ...["terbarukan", "fosil"].map((j) => [j, t("psn.jenis." + j), j === "terbarukan" ? "tek:surya" : "tek:industri", SEMUA.filter((b) => jenisEnergi(b) === j).length])];
 const ex = (o) => exHtml({ tingkat: "h2", ...o });
 
 function rangka() {
   isi.innerHTML = [
     ex({ id: "psnSaring", ikon: "cari2", topik: t("psn.ey.saring"), judulHtml: hlHtml("psn.t.saring", t("psn.t.saring.hl")), subHtml: esc(t("psn.s.saring")),
-      isiHtml: `<div class="jm-saring psn-saring">${cariHtml({ id: "psnQ", label: t("psn.f.q"), placeholder: t("psn.f.q") })}${pilihHtml({ id: "psnSek", ikon: "daftar2", label: t("psn.f.sektor"), opsi: opsiSektor })}${pilihHtml({ id: "psnProv", ikon: "wilayah", label: t("psn.f.prov"), opsi: opsiProv })}${pilihHtml({ id: "psnSt", ikon: "status", label: t("psn.f.status"), opsi: opsiStatus })}${pilihHtml({ id: "psnDn", ikon: "kartu", label: t("psn.f.dana"), opsi: opsiDana })}
+      isiHtml: `<div class="jm-saring psn-saring">${cariHtml({ id: "psnQ", label: t("psn.f.q"), placeholder: t("psn.f.q") })}${pilihHtml({ id: "psnJn", ikon: "petir", label: t("psn.f.jenis"), opsi: opsiJenis })}${pilihHtml({ id: "psnSek", ikon: "daftar2", label: t("psn.f.sektor"), opsi: opsiSektor })}${pilihHtml({ id: "psnProv", ikon: "wilayah", label: t("psn.f.prov"), opsi: opsiProv })}${pilihHtml({ id: "psnSt", ikon: "status", label: t("psn.f.status"), opsi: opsiStatus })}${pilihHtml({ id: "psnDn", ikon: "kartu", label: t("psn.f.dana"), opsi: opsiDana })}
         <button type="button" class="psn-chip" id="psnLengkap" aria-pressed="false">${ikon("centang", 16)}<span>${esc(t("psn.f.lengkap"))}</span></button>${hapusHtml({ id: "psnHapus", label: t("psn.f.hapus") })}</div><p class="psn-bantu" id="psnHitung" aria-live="polite"></p>` }),
     ex({ id: "psnPeta", ikon: "peta", topik: t("psn.ey.peta"), judulHtml: `<span id="psnJPeta"></span>`, subHtml: esc(t("psn.s.peta")), aksiHtml: aksiHtml({ csv: false, pdf: false, sajian: false }),
       isiHtml: `<div class="psn-peta" id="psnPetaW"><div id="psnKanvas" class="psn-kanvas" role="application" aria-label="${esc(t("psn.peta.label"))}"></div><div id="psnTip" class="psn-tip" role="status" hidden></div>
@@ -70,9 +71,9 @@ function rangka() {
         <div class="psn-celah"><h3>${ikon("peringatan", 18)}<span>${esc(t("psn.celah"))}</span></h3><ul><li>${ikon("info", 14)}<span>${esc(D.meta.catatan)}</span></li><li>${ikon("info", 14)}<span>${esc(D.meta.terbaru_dicek)}</span></li></ul></div>` }),
   ].join("");
   $("psnQ").addEventListener("input", debounce(() => { S.q = $("psnQ").value; terap(); }, 200));
-  for (const [id, k] of [["psnSek", "sektor"], ["psnProv", "prov"], ["psnSt", "status"], ["psnDn", "dana"]]) $(id).addEventListener("change", () => { S[k] = $(id).value; terap(); });
+  for (const [id, k] of [["psnSek", "sektor"], ["psnProv", "prov"], ["psnSt", "status"], ["psnDn", "dana"], ["psnJn", "jenis"]]) $(id).addEventListener("change", () => { S[k] = $(id).value; terap(); });
   $("psnLengkap").addEventListener("click", () => { S.lengkap = !S.lengkap; $("psnLengkap").setAttribute("aria-pressed", String(S.lengkap)); terap(); });
-  $("psnHapus").addEventListener("click", () => { Object.assign(S, { q: "", sektor: "", prov: "", status: "", energi: "", dana: "", lengkap: false }); $("psnQ").value = ""; for (const id of ["psnSek", "psnProv", "psnSt", "psnDn"]) { $(id).value = ""; $(id).dispatchEvent(new Event("jm:segar")); } $("psnLengkap").setAttribute("aria-pressed", "false"); terap(); });
+  $("psnHapus").addEventListener("click", () => { Object.assign(S, { q: "", sektor: "", prov: "", status: "", energi: "", jenis: "", dana: "", lengkap: false }); $("psnQ").value = ""; for (const id of ["psnSek", "psnProv", "psnSt", "psnDn", "psnJn"]) { $(id).value = ""; $(id).dispatchEvent(new Event("jm:segar")); } $("psnLengkap").setAttribute("aria-pressed", "false"); terap(); });
   isi.addEventListener("click", (e) => {
     const b = e.target.closest("[data-buka]"); if (b) return bukaRincian(b.dataset.buka);
     const f = e.target.closest("[data-saring]"); if (f) { const [k, v] = f.dataset.saring.split(":"); S[k] = S[k] === v ? "" : v; const id = { sektor: "psnSek", prov: "psnProv", dana: "psnDn" }[k]; $(id).value = S[k]; $(id).dispatchEvent(new Event("change", { bubbles: true })); }
@@ -120,7 +121,7 @@ function gambarGantt() {
 }
 
 /* ---------- tabel ---------- */
-const KOLOM = { prio: (b) => (b.energi === "inti" ? 0 : b.energi === "turunan" ? 1 : 2) * 100000 + (b.lengkap ? 0 : 50000) + b.no + (b.tipe === "proyek" ? 0 : 1000), no: (b) => b.no + (b.tipe === "proyek" ? 0 : 1000), nama: (b) => b.nama, sektor: (b) => b.sektor, status: (b) => STATUS.indexOf(b.status), invest: (b) => b.investasi?.usd_miliar ?? (b.investasi?.rp_triliun ? b.investasi.rp_triliun / 16 : -1), cod: (b) => b.cod ?? 9999 };
+const KOLOM = { prio: (b) => (jenisEnergi(b) === "terbarukan" ? 0 : 1) * 1000000 + (b.energi === "inti" ? 0 : b.energi === "turunan" ? 1 : 2) * 100000 + (b.lengkap ? 0 : 50000) + b.no + (b.tipe === "proyek" ? 0 : 1000), no: (b) => b.no + (b.tipe === "proyek" ? 0 : 1000), nama: (b) => b.nama, sektor: (b) => b.sektor, status: (b) => STATUS.indexOf(b.status), invest: (b) => b.investasi?.usd_miliar ?? (b.investasi?.rp_triliun ? b.investasi.rp_triliun / 16 : -1), cod: (b) => b.cod ?? 9999 };
 function gambarTabel() {
   const f = KOLOM[S.uk] || KOLOM.no, urut = HASIL.toSorted((a, c) => { const x = f(a), y = f(c); return (typeof x === "string" ? x.localeCompare(y, "id") : x - y) * S.ua || a.id.localeCompare(c.id); });
   const awal = (S.hal - 1) * PER, hal = urut.slice(awal, awal + PER);
@@ -201,7 +202,7 @@ $("psnDlg").addEventListener("click", (e) => { if (e.target.closest("[data-tutup
 /* ---------- terap saringan ---------- */
 function terap() {
   S.hal = 1; HASIL = saring(SEMUA, S);
-  $("psnHapus").hidden = !(S.q || S.sektor || S.prov || S.status || S.energi || S.dana || S.lengkap);
+  $("psnHapus").hidden = !(S.q || S.sektor || S.prov || S.status || S.energi || S.jenis || S.dana || S.lengkap);
   $("psnHitung").textContent = t("psn.hitung", { a: N(HASIL.length), b: N(SEMUA.length) });
   $("psnJPeta").textContent = t("psn.j.peta", { n: N(HASIL.filter((b) => b.lat != null).length) });
   $("psnJTabel").textContent = t("psn.j.tabel", { n: N(HASIL.length) });

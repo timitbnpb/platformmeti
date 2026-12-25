@@ -100,7 +100,7 @@ const S = {
   btoday: { id: "businesstoday-2023", judul: "Singapore approves to import 2GW low carbon electricity from Indonesia (8 Sep 2023)", penerbit: "Business Today Malaysia", tahun: 2023, url: "https://www.businesstoday.com.my/2023/09/08/singapore-approves-to-import-2gw-low-carbon-electricity-from-indonesia/", tingkat_bukti: "media" },
   fmtLtms: { id: "fmt-ltms-2025", judul: "Multidirectional power trade under LTMS-PIP now fully operational (16 Oct 2025)", penerbit: "Free Malaysia Today", tahun: 2025, url: "https://fmtv5.freemalaysiatoday.com/category/nation/2025/10/16/multidirectional-power-trade-under-ltms-pip-now-fully-operational", tingkat_bukti: "media" },
   ecoGrid: { id: "ecobusiness-grid-2024", judul: "Huge financing gap for grid infrastructure as investors see unattractive returns: Indonesia's state utility (11 Jun 2024)", penerbit: "Eco-Business", tahun: 2024, url: "https://www.eco-business.com/news/huge-financing-gap-for-grid-infrastructure-as-investors-see-unattractive-returns-indonesias-state-utility/", tingkat_bukti: "media" },
-  iati: { id: "iati-pendanaan", judul: "Pendanaan internasional (IATI): public/data/pendanaan_internasional.json", penerbit: "IATI Registry (ADB, IsDB, FCDO)", tahun: 2026, url: "https://iatiregistry.org/", tingkat_bukti: "resmi" },
+  iati: { id: "iati-pendanaan", judul: "Pendanaan internasional (IATI), diolah METI", penerbit: "IATI Registry (ADB, IsDB, FCDO)", tahun: 2026, url: "https://iatiregistry.org/", tingkat_bukti: "resmi" },
 };
 
 const lt = (id, en) => ({ id, en });
@@ -198,7 +198,7 @@ const EKSPOR = {
     { id: "singa-renewables", pengembang: "Singa Renewables Pte Ltd", org: ["TotalEnergies"], mitra: "TotalEnergies, RGE (Royal Golden Eagle)", gw: 1.0, izin: "conditional-licence", tanggal: "2025-05-30", cod_target: 2029, sumber_id: "ema-singa-2025", bukti: "resmi" },
     { id: "shell-vena", pengembang: "Shell Eastern Trading (Pte.) Ltd", org: ["Shell", "Vena Energy"], mitra: "Vena Energy", gw: 0.4, gw_turunan: true, izin: "conditional-approval", tanggal: "2024-09-05", sumber_id: "solarquarter-2024", bukti: "media" },
   ],
-  catatan: lt("Kapasitas per perusahaan dari SolarQuarter (9 Sep 2024); EMA tidak dapat dibaca langsung karena situs dilindungi penantang bot, jadi angka per perusahaan berstatus media. Keadaan setelah Mei 2025 (lisensi importir, konstruksi, kabel) tidak terverifikasi. Lima pemegang conditional licence disebut berekspor mulai 2028 (Eco-Business).", "Per-company capacities are from SolarQuarter (9 Sep 2024); the EMA site could not be read directly because it sits behind a bot challenge, so per-company figures carry media-level evidence. Status after May 2025 (importer licence, construction, cable) is unverified. The five conditional-licence holders are said to export from 2028 (Eco-Business)."),
+  catatan: lt("Kapasitas per perusahaan dari SolarQuarter (9 Sep 2024); situs EMA tidak dapat dibaca langsung, jadi angka per perusahaan berstatus media. Keadaan setelah Mei 2025 (lisensi importir, konstruksi, kabel) tidak terverifikasi. Lima pemegang conditional licence disebut berekspor mulai 2028 (Eco-Business).", "Per-company capacities are from SolarQuarter (9 Sep 2024); the EMA site could not be read directly, so per-company figures carry media-level evidence. Status after May 2025 (importer licence, construction, cable) is unverified. The five conditional-licence holders are said to export from 2028 (Eco-Business)."),
 };
 
 const PENYIMPANAN = {
@@ -210,13 +210,13 @@ const PENDANAAN = {
   ids_iati: ["pi_XM_DAC_46004_41074_013_GRNT0354", "pi_XM_DAC_46004_41074_013_LN3015", "pi_XM_DAC_46004_42362_013_LN3083", "pi_XM_DAC_46004_49080_001_LN3339", "pi_XM_DAC_46004_50016_001_LN3560", "pi_XM_DAC_46004_51114_001_LN4009", "pi_XM_DAC_46025_IDN1007", "pi_GB_GOV_1_400400_402"],
   pernyataan_pln: [
     { id: "kebutuhan-supergrid", usd_miliar: 25, teks: lt("Estimasi PLN: jaringan antar-wilayah untuk menyambung sumber EBT membutuhkan sekitar US$25 miliar.", "PLN estimate: an inter-regional grid to connect renewable sources needs about US$25 billion."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
-    { id: "jetp-mobilisasi", usd_miliar: 20, teks: lt("JETP: US$20 miliar menurut pernyataan PLN Juni 2024, komitmen CIPP US$21,6 miliar; untuk transisi energi, tidak khusus transmisi.", "JETP: US$20 billion per a PLN statement of June 2024, CIPP commitment US$21.6 billion; for the energy transition, not transmission-specific."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
+    { id: "jetp-mobilisasi", usd_miliar: 21.8, teks: lt("JETP: komitmen US$21,8 miliar per Februari 2026 untuk transisi energi (bukan khusus transmisi); sebagian besar berupa pinjaman, belum semuanya cair.", "JETP: US$21.8 billion committed as of February 2026 for the energy transition (not transmission-specific); mostly loans, not all disbursed."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
     { id: "adb-etm", usd_miliar: 4, teks: lt("Energy Transition Mechanism ADB: lebih dari US$4 miliar (bukan khusus transmisi).", "ADB Energy Transition Mechanism: over US$4 billion (not transmission-specific)."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
   ],
   pemberi_org: { "Asian Development Bank": "in_9a375db244", "Islamic Development Bank": "in_41e3e0c573" },
   donor_rujukan: ["in_9a375db244", "in_0d1892cd4f", "in_eb327fef3a", "in_41e3e0c573", "l_c455b2f724"],
   celah: [
-    lt("World Bank dan JICA: tidak ada pinjaman transmisi PLN yang terverifikasi di berkas IATI repo maupun di sumber terbuka yang dibaca; tidak diisi, tidak dikarang.", "World Bank and JICA: no verified PLN transmission loan in the repo IATI file or in the open sources read; left empty, not invented."),
+    lt("World Bank dan JICA: tidak ada pinjaman transmisi PLN yang terverifikasi pada data IATI maupun di sumber terbuka yang dibaca; tidak diisi, tidak dikarang.", "World Bank and JICA: no verified PLN transmission loan in the IATI data or in the open sources read; left empty, not invented."),
     lt("Pernyataan PLN (Juni 2024): investasi transmisi lebih sulit dibiayai daripada pembangkit karena imbal hasilnya lebih rendah, sehingga sebagian besar jatuh ke sektor publik.", "PLN statement (June 2024): transmission is harder to finance than generation because returns are lower, so it falls largely to the public sector."),
   ],
 };
@@ -263,8 +263,8 @@ function bangun() {
         "Garis rencana dan lintas negara pada peta bersifat skematik (garis lurus antar titik acuan), BUKAN trase; RUPTL tidak menerbitkan koordinat trase.",
         "Peta jaringan eksisting berasal dari OpenStreetMap (sukarelawan, ODbL) pada enam ubin bbox; tidak lengkap dan bukan data PLN.",
         "Tabel rencana mengikuti skenario RE Base RUPTL 2025-2034; skenario ARED berbeda tipis (47.758 kms nasional).",
-        "Proyek impor listrik Singapura: EMA tidak dapat dibaca langsung (penantang bot), angka per perusahaan dari media; status setelah Mei 2025 tidak terverifikasi.",
-        "SAIDI dan SAIFI hanya nasional (keandalan.json); pasar_listrik.json belum terbit di repo sehingga tidak ada rincian per wilayah.",
+        "Proyek impor listrik Singapura: situs EMA tidak dapat dibaca langsung, sehingga angka per perusahaan berasal dari media; status setelah Mei 2025 tidak terverifikasi.",
+        "SAIDI dan SAIFI hanya nasional; data pasar listrik per wilayah belum tersedia sehingga tidak ada rincian per wilayah.",
       ],
     },
     rencana: { ...rencana, ruas: RUAS, sumber_id: "ruptl-2025", bukti: "resmi" },

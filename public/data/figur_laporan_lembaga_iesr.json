@@ -1,0 +1,535 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-iesr-surya-100gwp-jalur": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Skala utilitas",
+       "en": "Utility scale",
+       "zh": "集中式电站"
+      },
+      "v": 30.97
+     },
+     {
+      "label": {
+       "id": "Penciptaan permintaan",
+       "en": "Demand creation",
+       "zh": "创造需求"
+      },
+      "v": 24.13
+     },
+     {
+      "label": {
+       "id": "Pengganti PLTD",
+       "en": "Diesel replacement",
+       "zh": "替代柴油电站"
+      },
+      "v": 12.48
+     },
+     {
+      "label": {
+       "id": "Surya terapung",
+       "en": "Floating solar",
+       "zh": "漂浮光伏"
+      },
+      "v": 10.72
+     },
+     {
+      "label": {
+       "id": "Surya atap",
+       "en": "Rooftop solar",
+       "zh": "屋顶光伏"
+      },
+      "v": 9.35
+     },
+     {
+      "label": {
+       "id": "Kawasan industri nonatap",
+       "en": "Industrial areas, ground",
+       "zh": "工业区非屋顶光伏"
+      },
+      "v": 7.49
+     },
+     {
+      "label": {
+       "id": "Luar jaringan produktif",
+       "en": "Off-grid productive use",
+       "zh": "离网生产性用电"
+      },
+      "v": 4.36
+     },
+     {
+      "label": {
+       "id": "Daerah 3T",
+       "en": "Frontier and outer areas",
+       "zh": "偏远及边境地区"
+      },
+      "v": 0.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 100
+    }
+   }
+  },
+  "lp-iesr-harga-modul-tkdn": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tiongkok FOB",
+       "en": "China FOB",
+       "zh": "中国离岸价"
+      },
+      "v": 11
+     },
+     {
+      "label": {
+       "id": "Impor CIF",
+       "en": "Import CIF",
+       "zh": "进口到岸价"
+      },
+      "v": 11.7
+     },
+     {
+      "label": {
+       "id": "Lokal TKDN 25%",
+       "en": "Local, 25% content",
+       "zh": "本地含量25%"
+      },
+      "v": 13
+     },
+     {
+      "label": {
+       "id": "Lokal TKDN 40%",
+       "en": "Local, 40% content",
+       "zh": "本地含量40%"
+      },
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Lokal TKDN >40%",
+       "en": "Local, over 40%",
+       "zh": "本地含量超40%"
+      },
+      "v": 18.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 18.5
+    }
+   }
+  },
+  "lp-iesr-permintaan-2035": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Skenario biasa",
+       "en": "Business as usual",
+       "zh": "常规情景"
+      },
+      "v": 695,
+      "total": true
+     },
+     {
+      "label": {
+       "id": "Transportasi",
+       "en": "Transport",
+       "zh": "交通"
+      },
+      "v": 45
+     },
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业"
+      },
+      "v": 43
+     },
+     {
+      "label": {
+       "id": "Rumah tangga",
+       "en": "Households",
+       "zh": "居民"
+      },
+      "v": 24
+     },
+     {
+      "label": {
+       "id": "Ekspor listrik",
+       "en": "Power exports",
+       "zh": "电力出口"
+      },
+      "v": 47
+     },
+     {
+      "label": {
+       "id": "Pusat data",
+       "en": "Data centres",
+       "zh": "数据中心"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Pembulatan dan lainnya",
+       "en": "Rounding and other",
+       "zh": "舍入及其他"
+      },
+      "v": -3
+     },
+     {
+      "label": {
+       "id": "Elektrifikasi tinggi",
+       "en": "High electrification",
+       "zh": "高电气化"
+      },
+      "v": 855,
+      "total": true
+     }
+    ],
+    "ringkas": {
+     "nilai": 855
+    }
+   }
+  },
+  "lp-iesr-apbd-terbarukan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Aceh",
+      "v": 107.54
+     },
+     {
+      "label": "Kalimantan Timur",
+      "v": 104.9
+     },
+     {
+      "label": "Nusa Tenggara Timur",
+      "v": 88.92
+     },
+     {
+      "label": "DKI Jakarta",
+      "v": 23.03
+     },
+     {
+      "label": "Kepulauan Riau",
+      "v": 16.43
+     },
+     {
+      "label": "Kalimantan Tengah",
+      "v": 12.52
+     },
+     {
+      "label": "Riau",
+      "v": 10.78
+     },
+     {
+      "label": "Jawa Barat",
+      "v": 8.25
+     },
+     {
+      "label": "Banten",
+      "v": 8.2
+     },
+     {
+      "label": "Sulawesi Tengah",
+      "v": 7.23
+     },
+     {
+      "label": "Sumatera Utara",
+      "v": 6.5
+     },
+     {
+      "label": "Nusa Tenggara Barat",
+      "v": 5.62
+     },
+     {
+      "label": "Jawa Timur",
+      "v": 3.92
+     },
+     {
+      "label": "Jambi",
+      "v": 3.73
+     },
+     {
+      "label": "Kalimantan Utara",
+      "v": 2.93
+     }
+    ],
+    "ringkas": {
+     "nilai": 426.73
+    }
+   }
+  },
+  "lp-iesr-biaya-produksi-industri": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Kaca",
+       "en": "Glass",
+       "zh": "玻璃"
+      },
+      "v": 72.6
+     },
+     {
+      "label": {
+       "id": "Keramik",
+       "en": "Ceramics",
+       "zh": "陶瓷"
+      },
+      "v": 33.2
+     },
+     {
+      "label": {
+       "id": "Pupuk",
+       "en": "Fertiliser",
+       "zh": "化肥"
+      },
+      "v": 30
+     },
+     {
+      "label": {
+       "id": "Besi dan baja",
+       "en": "Iron and steel",
+       "zh": "钢铁"
+      },
+      "v": 29
+     },
+     {
+      "label": {
+       "id": "Olefin",
+       "en": "Olefins",
+       "zh": "烯烃"
+      },
+      "v": 17
+     },
+     {
+      "label": {
+       "id": "Semen",
+       "en": "Cement",
+       "zh": "水泥"
+      },
+      "v": 15
+     }
+    ],
+    "ringkas": {
+     "nilai": 72.6
+    }
+   }
+  },
+  "lp-iesr-biaya-simpan": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "sek",
+      "judul": {
+       "id": "Respons sekunder",
+       "en": "Secondary response",
+       "zh": "二次调频"
+      },
+      "d": 2
+     },
+     {
+      "k": "puncak",
+      "judul": {
+       "id": "Beban puncak",
+       "en": "Peaker replacement",
+       "zh": "调峰替代"
+      },
+      "d": 2
+     },
+     {
+      "k": "dagang",
+      "judul": {
+       "id": "Jual beli energi",
+       "en": "Energy trade",
+       "zh": "电量交易"
+      },
+      "d": 2
+     },
+     {
+      "k": "andal",
+      "judul": {
+       "id": "Keandalan",
+       "en": "Reliability",
+       "zh": "供电可靠性"
+      },
+      "d": 2
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Litium LFP",
+       "en": "Lithium LFP",
+       "zh": "磷酸铁锂"
+      },
+      "sek": 12.61,
+      "puncak": 20.94,
+      "dagang": 22.85,
+      "andal": 19.62
+     },
+     {
+      "label": {
+       "id": "Litium NCM",
+       "en": "Lithium NCM",
+       "zh": "三元锂"
+      },
+      "sek": 14.22,
+      "puncak": 25.95,
+      "dagang": 27.63,
+      "andal": 24.51
+     },
+     {
+      "label": {
+       "id": "Baterai aliran vanadium",
+       "en": "Vanadium flow",
+       "zh": "全钒液流"
+      },
+      "sek": 14.4,
+      "puncak": 28.84,
+      "dagang": 26.03,
+      "andal": 22.3
+     },
+     {
+      "label": {
+       "id": "Pompa air",
+       "en": "Pumped hydro",
+       "zh": "抽水蓄能"
+      },
+      "sek": 8.65,
+      "puncak": 23.89,
+      "dagang": 15.82,
+      "andal": null
+     }
+    ],
+    "ringkas": {
+     "nilai": 8.65
+    }
+   }
+  },
+  "lp-iesr-rentan-batubara": {
+   "hasil": {
+    "kepA": "2013",
+    "kepB": "2022",
+    "baris": [
+     {
+      "label": "Kalimantan Timur",
+      "a": 40.8,
+      "b": 58.7
+     },
+     {
+      "label": "Kalimantan Selatan",
+      "a": 45.4,
+      "b": 56.8
+     },
+     {
+      "label": "Kalimantan Tengah",
+      "a": 48.9,
+      "b": 53.0
+     },
+     {
+      "label": "Sumatera Selatan",
+      "a": 29.9,
+      "b": 31.9
+     },
+     {
+      "label": "Jambi",
+      "a": 17.3,
+      "b": 30.5
+     },
+     {
+      "label": "Kalimantan Utara",
+      "a": 20.8,
+      "b": 24.5
+     },
+     {
+      "label": "Banten",
+      "a": 30.9,
+      "b": 23.0
+     },
+     {
+      "label": "Jawa Tengah",
+      "a": 25.7,
+      "b": 20.9
+     },
+     {
+      "label": "Sulawesi Tenggara",
+      "a": 10.0,
+      "b": 20.7
+     },
+     {
+      "label": "Sumatera Barat",
+      "a": 14.7,
+      "b": 18.7
+     },
+     {
+      "label": "Jawa Barat",
+      "a": 15.0,
+      "b": 16.7
+     },
+     {
+      "label": "Papua Barat",
+      "a": 16.1,
+      "b": 16.3
+     }
+    ],
+    "ringkas": {
+     "nilai": 58.7,
+     "nama": "Kalimantan Timur"
+    }
+   }
+  },
+  "lp-iesr-biaya-batal-pltu": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Batalkan 2,9 GW",
+       "en": "Cancel 2.9 GW",
+       "zh": "取消2.9吉瓦"
+      },
+      "v": 238,
+      "total": true
+     },
+     {
+      "label": {
+       "id": "Pensiun dini 10,9 GW",
+       "en": "Retire 10.9 GW early",
+       "zh": "提前退役10.9吉瓦"
+      },
+      "v": 2200
+     },
+     {
+      "label": {
+       "id": "Tambahan biaya sistem",
+       "en": "Extra system cost",
+       "zh": "新增系统成本"
+      },
+      "v": 3010
+     },
+     {
+      "label": {
+       "id": "Total",
+       "en": "Total",
+       "zh": "合计"
+      },
+      "v": 5450,
+      "total": true
+     }
+    ],
+    "ringkas": {
+     "nilai": 5450
+    }
+   }
+  }
+ }
+}

@@ -93,9 +93,9 @@
         "zh": "2026年可再生能源占比：注意统计期"
       },
       "isi": {
-        "id": "Bauran energi primer 2025 adalah 15,75%. Pada 2026 ESDM menyebut 18,3% untuk triwulan I dan 17,30% untuk triwulan II. Satu media daerah melaporkan 16,57% untuk triwulan III, tetapi angka ini belum ditemukan di sumber ESDM. Selalu tulis periode dan sumbernya, karena angka bergerak tiap triwulan.",
-        "en": "The primary energy share was 15.75% in 2025. For 2026 the ministry cited 18.3% for Q1 and 17.30% for Q2. One regional outlet reported 16.57% for Q3, but this was not found in a ministry source. Always state the period and source, because the figure moves every quarter.",
-        "zh": "2025年一次能源占比为15.75%。2026年能源部称一季度为18.3%，二季度为17.30%。一家地方媒体报道三季度为16.57%，但未在能源部来源中找到。该数字逐季变化，引用时务必注明时期和来源。"
+        "id": "Bauran energi primer 2025 adalah 15,75%. Pada 2026 ESDM menyebut 18,3% untuk triwulan I dan 17,30% untuk semester I. Satu media daerah melaporkan 16,57% untuk triwulan III, tetapi angka ini belum ditemukan di sumber ESDM. Selalu tulis periode dan sumbernya, karena angka bergerak tiap triwulan.",
+        "en": "The primary energy share was 15.75% in 2025. For 2026 the ministry cited 18.3% for Q1 and 17.30% for the first half. One regional outlet reported 16.57% for Q3, but this was not found in a ministry source. Always state the period and source, because the figure moves every quarter.",
+        "zh": "2025年一次能源占比为15.75%。2026年能源部称一季度为18.3%，上半年为17.30%。一家地方媒体报道三季度为16.57%，但未在能源部来源中找到。该数字逐季变化，引用时务必注明时期和来源。"
       },
       "periksa": "dikoreksi",
       "catatan": {
@@ -293,9 +293,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan memakai triwulan I 2025: Rasio Desa Berlistrik PLN 93,13% dan Rasio Elektrifikasi PLN 98,51%. Keduanya tidak ditemukan di sumber yang dibaca, jadi diganti data 2026.",
-        "en": "The material used Q1 2025: PLN village ratio 93.13% and PLN household ratio 98.51%. Neither was found in the sources read, so 2026 data is used.",
-        "zh": "原材料用2025年一季度数据：PLN村通电率93.13%、户通电率98.51%。所查来源均未找到，故改用2026年数据。"
+        "id": "Informasi yang beredar memakai triwulan I 2025: Rasio Desa Berlistrik PLN 93,13% dan Rasio Elektrifikasi PLN 98,51%. Keduanya tidak ditemukan di sumber yang dibaca, jadi diganti data 2026.",
+        "en": "Circulating information used Q1 2025: PLN village ratio 93.13% and PLN household ratio 98.51%. Neither was found in the sources read, so 2026 data is used.",
+        "zh": "流传说法用2025年一季度数据：PLN村通电率93.13%、户通电率98.51%。所查来源均未找到，故改用2026年数据。"
       },
       "sumber": [
         {
@@ -403,15 +403,15 @@
         "zh": "衡量减排成效"
       },
       "isi": {
-        "id": "Pada Desember 2026 ESDM menyebut kapasitas terpasang 15,2 GW memberi penurunan emisi 81,6 juta ton. Menurut bahan METI, total lintas sektor sekitar 196 juta ton menuju target 358 juta ton CO2 pada 2030. Cek cakupan dan tahunnya sebelum membandingkan.",
-        "en": "In December 2026 the ministry said 15.2 GW installed yields an 81.6 million tonne cut. According to METI material, the cross-sector total is about 196 million tonnes against a 2030 target of 358 million tonnes CO2. Check scope and year before comparing.",
-        "zh": "2026年12月能源部称15.2吉瓦装机带来8160万吨减排。据METI材料，跨部门合计约1.96亿吨，2030年目标为3.58亿吨二氧化碳。比较前请核对范围和年份。"
+        "id": "Kapasitas terpasang energi terbarukan 15,16 GW pada akhir 2025 (laporan kinerja Ditjen EBTKE); angka terbaru yang diberitakan media adalah 16,32 GW per Juni 2026. Pada Desember 2026 pejabat ESDM menyebut 15,2 GW tanpa periode data dan penurunan emisi 81,6 juta ton. METI mencatat total lintas sektor sekitar 196 juta ton menuju target 358 juta ton CO2 pada 2030, belum diverifikasi. Cek cakupan dan tahunnya sebelum membandingkan.",
+        "en": "Installed renewable capacity was 15.16 GW at the end of 2025 (EBTKE directorate performance report); the latest media-reported figure is 16.32 GW as of June 2026. In December 2026 ministry officials cited 15.2 GW, with no data period, and an 81.6 million tonne emission cut. METI records a cross-sector total of about 196 million tonnes against a 2030 target of 358 million tonnes CO2, not verified. Check scope and year before comparing.",
+        "zh": "2025年底可再生能源装机15.16 GW（EBTKE总司绩效报告）；媒体报道的最新数字为2026年6月的16.32 GW。2026年12月能矿部官员提到15.2 GW（未注明数据期）和8160万吨减排。METI记录跨部门合计约1.96亿吨，2030年目标为3.58亿吨二氧化碳，尚未核实。比较前请核对范围和年份。"
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Rilis ESDM Januari 2026 mencatat kapasitas 15.630 MW pada akhir 2025, berbeda dari 15,2 GW. Angka 196 dan 358 juta ton belum diperiksa ke dokumen resmi.",
-        "en": "The ministry's January 2026 release records 15,630 MW at end 2025, differing from 15.2 GW. The 196 and 358 million tonne figures are unchecked.",
-        "zh": "能源部2026年1月稿记录2025年底装机15,630兆瓦，与15.2吉瓦不同。1.96亿吨与3.58亿吨未对照官方文件。"
+        "id": "Angka kapasitas berbeda menurut tanggal dan cakupan data. Angka 196 dan 358 juta ton belum diperiksa ke dokumen resmi.",
+        "en": "Capacity figures differ by data date and coverage. The 196 and 358 million tonne figures are unchecked.",
+        "zh": "装机数字因数据日期和口径而异。1.96亿吨与3.58亿吨未对照官方文件。"
       },
       "sumber": [
         {
@@ -423,6 +423,16 @@
           "nama": "Kementerian ESDM, capaian 2025",
           "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
           "tanggal": "2026-01-09"
+        },
+        {
+          "nama": "Ditjen EBTKE, Laporan Kinerja 2025",
+          "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "Diberitakan Metro TV News: 16,32 GW per Juni 2026",
+          "url": "https://www.metrotvnews.com/read/b2lC6R2D-esdm-potensi-ebt-indonesia-capai-3-687-gw-tapi-baru-dimanfaatkan-16-32-gw",
+          "tanggal": "2026-07-29"
         }
       ],
       "tautan": []
@@ -486,9 +496,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Tambahan 1,4 GW ditemukan di RUPTL bab V.5.5. Angka 4,9 GW berjalan dalam bahan tidak ditemukan; ESDM menyebut 3,2 GW beroperasi dan 3,1 GW konstruksi.",
-        "en": "The additional 1.4 GW is in RUPTL section V.5.5. The 4.9 GW ongoing figure in the material was not found; the ministry cites 3.2 GW operating and 3.1 GW under construction.",
-        "zh": "新增1.4吉瓦见RUPTL第V.5.5节。材料中的4.9吉瓦在建数未找到；能源部称3.2吉瓦已投运、3.1吉瓦在建。"
+        "id": "Tambahan 1,4 GW ditemukan di RUPTL bab V.5.5. Angka 4,9 GW berjalan yang beredar tidak ditemukan; ESDM menyebut 3,2 GW beroperasi dan 3,1 GW konstruksi.",
+        "en": "The additional 1.4 GW is in RUPTL section V.5.5. The 4.9 GW ongoing figure in the circulating information was not found; the ministry cites 3.2 GW operating and 3.1 GW under construction.",
+        "zh": "新增1.4吉瓦见RUPTL第V.5.5节。流传说法的4.9吉瓦在建数未找到；能源部称3.2吉瓦已投运、3.1吉瓦在建。"
       },
       "sumber": [
         {
@@ -610,9 +620,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menulis 705 (2025) dan 710 (2024) untuk Indonesia serta 418 untuk Korea Selatan; data yang dibaca berbeda.",
-        "en": "The material said 705 (2025) and 710 (2024) for Indonesia and 418 for South Korea; the data read differs.",
-        "zh": "原材料称印尼705（2025年）和710（2024年）、韩国418；与所查数据不同。"
+        "id": "Informasi yang beredar menulis 705 (2025) dan 710 (2024) untuk Indonesia serta 418 untuk Korea Selatan; data yang dibaca berbeda.",
+        "en": "Circulating information said 705 (2025) and 710 (2024) for Indonesia and 418 for South Korea; the data read differs.",
+        "zh": "流传说法称印尼705（2025年）和710（2024年）、韩国418；与所查数据不同。"
       },
       "sumber": [
         {
@@ -759,9 +769,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan mengaitkan status B3 dengan kandungan kobalt, nikel, atau litium. Lampiran PP mencantumkan aki dan baterai bekas tanpa syarat bahan itu.",
-        "en": "The material tied B3 status to cobalt, nickel or lithium content. The annex lists used batteries without that condition.",
-        "zh": "原材料将B3属性与钴、镍、锂含量挂钩；条例附件列出废旧电池时并无此条件。"
+        "id": "Informasi yang beredar mengaitkan status B3 dengan kandungan kobalt, nikel, atau litium. Lampiran PP mencantumkan aki dan baterai bekas tanpa syarat bahan itu.",
+        "en": "Circulating information tied B3 status to cobalt, nickel or lithium content. The annex lists used batteries without that condition.",
+        "zh": "流传说法将B3属性与钴、镍、锂含量挂钩；条例附件列出废旧电池时并无此条件。"
       },
       "sumber": [
         {
@@ -909,9 +919,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan belum mencatat bahwa masa pengajuan tax holiday sudah berakhir.",
-        "en": "The material did not note that the tax holiday application window has ended.",
-        "zh": "原材料未注明免税期申请期限已过。"
+        "id": "Informasi yang beredar belum mencatat bahwa masa pengajuan tax holiday sudah berakhir.",
+        "en": "Circulating information did not note that the tax holiday application window has ended.",
+        "zh": "流传说法未注明免税期申请期限已过。"
       },
       "sumber": [
         {
@@ -1110,9 +1120,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Pembagian tahap dalam bahan (sampai 2030, 2030 sampai 2040, 2040 sampai 2060) dibetulkan mengikuti pemberitaan peluncuran RHAN.",
-        "en": "The phase years in the material (to 2030, 2030 to 2040, 2040 to 2060) were corrected to match reporting on the RHAN launch.",
-        "zh": "材料中的阶段年份（至2030年、2030至2040年、2040至2060年）已按RHAN发布报道更正。"
+        "id": "Pembagian tahap yang beredar (sampai 2030, 2030 sampai 2040, 2040 sampai 2060) dibetulkan mengikuti pemberitaan peluncuran RHAN.",
+        "en": "The phase years in the circulating information (to 2030, 2030 to 2040, 2040 to 2060) were corrected to match reporting on the RHAN launch.",
+        "zh": "流传说法的阶段年份（至2030年、2030至2040年、2040至2060年）已按RHAN发布报道更正。"
       },
       "sumber": [
         {
@@ -1304,9 +1314,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut RUPTL tidak memuat penghentian PLTU. RUPTL menyatakannya untuk pembangkit tua, sedangkan Permen 10/2025 tetap membuka percepatan pengakhiran.",
-        "en": "The material said RUPTL has no coal shutdowns. The RUPTL states this for old plants, while Regulation 10/2025 still allows early retirement.",
-        "zh": "原材料称RUPTL无煤电关停。RUPTL此说针对老旧电厂，而第10/2025号部令仍允许提前退役。"
+        "id": "Informasi yang beredar menyebut RUPTL tidak memuat penghentian PLTU. RUPTL menyatakannya untuk pembangkit tua, sedangkan Permen 10/2025 tetap membuka percepatan pengakhiran.",
+        "en": "Circulating information said RUPTL has no coal shutdowns. The RUPTL states this for old plants, while Regulation 10/2025 still allows early retirement.",
+        "zh": "流传说法称RUPTL无煤电关停。RUPTL此说针对老旧电厂，而第10/2025号部令仍允许提前退役。"
       },
       "sumber": [
         {
@@ -1765,9 +1775,9 @@
             "zh": "一次能源中可再生能源占比"
           },
           {
-            "id": "15,75% (2025); 17,30% (triwulan II 2026); 16,57% (triwulan III 2026, satu media, belum terkonfirmasi)",
-            "en": "15.75% (2025); 17.30% (Q2 2026); 16.57% (Q3 2026, one outlet, unconfirmed)",
-            "zh": "15.75%（2025年）；17.30%（2026年二季度）；16.57%（2026年三季度，单一媒体，未证实）"
+            "id": "15,75% (2025); 17,30% (semester I 2026); 16,57% (triwulan III 2026, satu media, belum terkonfirmasi)",
+            "en": "15.75% (2025); 17.30% (first half of 2026); 16.57% (Q3 2026, one outlet, unconfirmed)",
+            "zh": "15.75%（2025年）；17.30%（2026年上半年）；16.57%（2026年三季度，单一媒体，未证实）"
           },
           {
             "id": "19 sampai 23% pada 2030",
@@ -1885,9 +1895,9 @@
         }
       ],
       "catatan": {
-        "id": "Bauran energi primer dan bauran listrik dihitung berbeda; jangan disandingkan. Angka 16,32 pada bahan adalah kapasitas 16,32 GW, bukan persen bauran.",
-        "en": "Primary-energy and electricity shares are measured differently; do not compare them. The 16.32 in the source material is a 16.32 GW capacity figure, not a share.",
-        "zh": "一次能源占比与发电占比算法不同，不可直接比较。原材料中的16.32是16.32吉瓦装机，并非占比。"
+        "id": "Bauran energi primer dan bauran listrik dihitung berbeda; jangan disandingkan. Angka 16,32 yang beredar adalah kapasitas 16,32 GW, bukan persen bauran.",
+        "en": "Primary-energy and electricity shares are measured differently; do not compare them. The 16.32 quoted elsewhere is a 16.32 GW capacity figure, not a share.",
+        "zh": "一次能源占比与发电占比算法不同，不可直接比较。流传说法中的16.32是16.32吉瓦装机，并非占比。"
       }
     }
   ]

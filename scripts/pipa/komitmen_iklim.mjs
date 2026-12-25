@@ -4,6 +4,7 @@
 //   node scripts/pipa/komitmen_iklim.mjs --ambil   unduh ke data-panen/komitmen/ (UA METI, robots dicek, jeda >= 2 dtk)
 //   node scripts/pipa/komitmen_iklim.mjs           bangun dari cache; --selftest uji murni
 // Batas: RE100 hanya memuat kolom HQ, bukan "beroperasi di Indonesia"; SBTi `location` = negara kantor pusat.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -12,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DIR = path.join(ROOT, 'data-panen/komitmen');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const U_SBTI = 'https://files.sciencebasedtargets.org/production/files/companies-excel.xlsx';
 const H_SBTI = 'https://sciencebasedtargets.org/target-dashboard';
 const U_RE100 = 'https://www.there100.org/re100-members';

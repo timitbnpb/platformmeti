@@ -135,7 +135,8 @@ test("ringkasan keanggotaan: iuran menunggu, perlu perpanjang, lunas, belum, tan
   assert.deepEqual(st({ boleh: true, tarif: 500000, kta: { berlaku_sampai: "2026-12-31" }, riwayat: [lunas] }), { st: "perlu", tarif: 500000, lunasPada: 1700000000 });
   assert.equal(st({ boleh: true, tarif: 500000, kta: { berlaku_sampai: "2027-12-31" }, riwayat: [{ status: "ditolak" }, lunas] }).st, "lunas");
   assert.equal(st({ boleh: true, tarif: 500000, kta: { berlaku_sampai: "2027-12-31" }, riwayat: [] }).st, "belum");
-  assert.equal(st({ boleh: false, tarif: null, riwayat: [] }).st, "tanpa");
+  assert.equal(st({ boleh: false, tarif: null, riwayat: [] }), undefined);   // belum punya KTA dan belum pernah membayar: status iuran belum diketahui, kartunya tidak tampil
+  assert.equal(st({ boleh: false, tarif: null, kta: { berlaku_sampai: "2027-12-31" }, riwayat: [] }).st, "tanpa");
   assert.equal(st({ boleh: false, riwayat: [lunas] }).st, "lunas");
 });
 test("ringkasan keanggotaan: sertifikat akademi hanya tautan /sertifikat/, acara berikutnya dari kalender", () => {

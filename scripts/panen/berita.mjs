@@ -1,17 +1,18 @@
 #!/usr/bin/env node
 // Mesin berita EBET: GDELT DOC 2.0 (utama) + RSS langsung media -> data-panen/berita/berita.jsonl. Node stdlib saja.
-//   node scripts/panen/berita.mjs          panen sungguhan (--sumber=gdelt,rss bawaan; google hanya bila diminta dan robots mengizinkan)
+//   node scripts/panen/berita.mjs          panen sungguhan (--sumber=gdelt,rss bawaan; google hanya bila diminta dan diizinkan situs)
 //   node scripts/panen/berita.mjs --uji    baca tests/fixture/berita/*.xml, tanpa jaringan, tanpa menulis
 // Disimpan: judul + tautan + media + tanggal SAJA, tidak pernah isi artikel (hak cipta).
 // entitas_disebut = KANDIDAT rujukan orang (nama persis sama dengan orang.jsonl), bukan fakta; kurator yang memutuskan.
 // Port dari poskokarhutla scripts/umum/berita.py; geocoder, topik, sentimen, cerita sengaja tidak dibawa.
+import { ASAL } from '../mesin/asal.mjs';
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, renameSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const JEDA_MS = 2100, ANGGARAN_GDELT_MS = 15 * 60e3;
 const EDISI = { id: { hl: 'id', gl: 'ID', ceid: 'ID:id' }, en: { hl: 'en-US', gl: 'US', ceid: 'US:en' } };
 

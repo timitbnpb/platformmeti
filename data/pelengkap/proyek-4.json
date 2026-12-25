@@ -1,0 +1,286 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "gem-solar-L100001063281",
+   "isi": {
+    "pemilik": {
+     "nama": "Aslan Energy Capital",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Kepulauan Riau"
+   },
+   "sumber": {
+    "pemilik": "https://www.prnewswire.com/apac/news-releases/aslan-energy-capital-signs-heads-of-agreement-with-the-government-of-karimun-regency-to-develop-mu-city-a-next-generation-ecosystem-for-clean-energy-e-mobility-advanced-manufacturing-and-digital-innovation-powered-by-a-2-gw-302624269.html",
+    "prov": "https://www.prnewswire.com/apac/news-releases/aslan-energy-capital-signs-heads-of-agreement-with-the-government-of-karimun-regency-to-develop-mu-city-a-next-generation-ecosystem-for-clean-energy-e-mobility-advanced-manufacturing-and-digital-innovation-powered-by-a-2-gw-302624269.html"
+   }
+  },
+  {
+   "id": "pj_0337",
+   "isi": {
+    "lat": -6.52361,
+    "lng": 107.38833,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://en.wikipedia.org/wiki/Jatiluhur_Dam",
+    "lng": "https://en.wikipedia.org/wiki/Jatiluhur_Dam",
+    "presisi": "https://en.wikipedia.org/wiki/Jatiluhur_Dam"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0333",
+   "isi": {
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "cod_rencana": "https://barometerbali.com/kawal-plts-300-mwp-gilimanuk-koster-percepat-energi-bersih-dan-kemandirian-energi-bali/"
+   }
+  },
+  {
+   "id": "gem-hydropower-L100000602123",
+   "isi": {
+    "cod_rencana": 2030
+   },
+   "sumber": {
+    "cod_rencana": "https://www.power-technology.com/?p=223889"
+   }
+  },
+  {
+   "id": "pj_0267",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Supreme Energy Rantau Dedap",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.supreme-energy.com/pt-supreme-energy-rantau-dedap"
+   }
+  },
+  {
+   "id": "gem-geothermal-L100001025666",
+   "isi": {
+    "prov": "Bengkulu"
+   },
+   "sumber": {
+    "prov": "https://www.thinkgeoenergy.com/pertamina-geothermal-energy-starts-exploration-at-bukit-daun-project/"
+   }
+  },
+  {
+   "id": "gem-geothermal-L100001062660",
+   "isi": {
+    "prov": "Lampung"
+   },
+   "sumber": {
+    "prov": "https://katadata.co.id/ekonomi-hijau/energi-baru/676569e79f78a/pgeo-mulai-eksplorasi-di-gunung-tiga-lampung-bidik-sumber-panas-bumi-baru"
+   }
+  },
+  {
+   "id": "gem-wind-L100000901255",
+   "isi": {
+    "prov": "DI Yogyakarta"
+   },
+   "sumber": {
+    "prov": "https://esdm.go.id/id/media-center/arsip-berita/pltb-kapasitas-50-mw-segera-dibangun-di-daerah-istimewa-yogyakarta"
+   }
+  },
+  {
+   "id": "gem-hydropower-L100001045709",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://kppip.go.id/en/priority-projects/electricity/water-to-energy/"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100001064149",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://kppip.go.id/en/priority-projects/electricity/water-to-energy/"
+   }
+  },
+  {
+   "id": "wkp25_cubudak_panti",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": "p_dda1e51dae",
+     "logo": "/img/logo/org/p_dda1e51dae.png",
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/19044/pgeo-menang-seleksi-pspe-panas-bumi-cubadak-panti"
+   }
+  },
+  {
+   "id": "gem_solar_L100000808623",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": "p_ef20787d46",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/id/media-center/arsip-berita/menengok-ladang-panel-surya-terbesar-di-indonesia"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024229",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": "p_ef20787d46",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.pv-tech.org/news/adb-finances-venas-42mw-of-large-scale-solar-projects-in-indonesia"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024230",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": "p_ef20787d46",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.pv-tech.org/news/adb-finances-venas-42mw-of-large-scale-solar-projects-in-indonesia"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024237",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Amman Mineral Nusa Tenggara",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/kegiatan-operasional-amman-mineral-nusa-tenggara-amnt-sudah-didukung-plts"
+   }
+  },
+  {
+   "id": "rp_5fc98b84",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Tiara Tirta Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.waterpowermagazine.com/news/salu-noling-enters-commercial-operation-in-indonesia/"
+   }
+  },
+  {
+   "id": "pj_0187",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Brantas Total Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://finance.detik.com/energi/d-6287737/brantas-energi-manfaatkan-bendungan-batang-hari-buat-bangun-pltm"
+   }
+  },
+  {
+   "id": "pj_0377",
+   "isi": {
+    "prov": "Kepulauan Riau"
+   },
+   "sumber": {
+    "prov": "https://esdm.go.id/id/media-center/arsip-berita/dari-gilimanuk-hingga-pulau-rengit-program-plts-100-gwp-dorong-kemandirian-energi-nasional"
+   }
+  },
+  {
+   "id": "pj_0038",
+   "isi": {
+    "mw": 30
+   },
+   "sumber": {
+    "mw": "https://industri.kontan.co.id/news/progres-psel-danantara-di-bali-capai-27-ditargetkan-rampung-akhir-2027"
+   }
+  },
+  {
+   "id": "pj_0050",
+   "isi": {
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "cod_rencana": "https://www.bloombergtechnoz.com/detail-news/125054/denera-klaim-pembiayaan-8-proyek-psel-3-6-kali-oversubscribed/2"
+   }
+  },
+  {
+   "id": "pjb_003",
+   "isi": {
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "cod_rencana": "https://www.bloombergtechnoz.com/detail-news/125054/denera-klaim-pembiayaan-8-proyek-psel-3-6-kali-oversubscribed/2"
+   }
+  },
+  {
+   "id": "pj_0141",
+   "isi": {
+    "prov": "Sulawesi Tengah",
+    "pemilik": {
+     "nama": "PT Poso Energy",
+     "org_id": "pm_00b67x9e389",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "prov": "https://esdm.go.id/id/media-center/arsip-berita/presiden-joko-widodo-resmikan-plta-di-kabupaten-poso",
+    "pemilik": "https://esdm.go.id/id/media-center/arsip-berita/presiden-joko-widodo-resmikan-plta-di-kabupaten-poso"
+   }
+  },
+  {
+   "id": "pjb_015",
+   "isi": {
+    "mw": 0.42
+   },
+   "sumber": {
+    "mw": "https://keuangan.kontan.co.id/news/danamart-bidik-pendanaan-rp-10-miliar-untuk-proyek-plts-di-asmat"
+   }
+  }
+ ]
+}

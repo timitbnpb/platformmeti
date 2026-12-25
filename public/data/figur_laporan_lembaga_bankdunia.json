@@ -1,0 +1,877 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-bd-tambang-saringan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Jauh dari gardu induk",
+       "en": "Far from substation",
+       "zh": "距变电站过远"
+      },
+      "v": 69
+     },
+     {
+      "label": {
+       "id": "Luas area terlalu kecil",
+       "en": "Site too small",
+       "zh": "面积过小"
+      },
+      "v": 60
+     },
+     {
+      "label": {
+       "id": "Jauh dari transmisi",
+       "en": "Far from power line",
+       "zh": "距输电线过远"
+      },
+      "v": 31
+     },
+     {
+      "label": {
+       "id": "Kawasan lindung",
+       "en": "Protected area",
+       "zh": "保护区"
+      },
+      "v": 6
+     },
+     {
+      "label": {
+       "id": "Dekat bandara",
+       "en": "Near airport",
+       "zh": "临近机场"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Sinar matahari kurang",
+       "en": "Weak sunshine",
+       "zh": "日照不足"
+      },
+      "v": 0
+     }
+    ],
+    "ringkas": {
+     "nilai": 69
+    }
+   }
+  },
+  "lp-bd-rentan-batubara": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "c",
+      "judul": {
+       "id": "Kerentanan",
+       "en": "Vulnerability",
+       "zh": "脆弱性"
+      }
+     },
+     {
+      "k": "p",
+      "judul": {
+       "id": "Paparan",
+       "en": "Exposure",
+       "zh": "暴露度"
+      }
+     },
+     {
+      "k": "s",
+      "judul": {
+       "id": "Kepekaan",
+       "en": "Sensitivity",
+       "zh": "敏感性"
+      }
+     },
+     {
+      "k": "a",
+      "judul": {
+       "id": "Adaptasi",
+       "en": "Adaptive capacity",
+       "zh": "适应能力"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Kalimantan Timur",
+       "en": "East Kalimantan",
+       "zh": "东加里曼丹"
+      },
+      "c": 52,
+      "p": 67,
+      "s": 78,
+      "a": 90
+     },
+     {
+      "label": {
+       "id": "Kalimantan Selatan",
+       "en": "South Kalimantan",
+       "zh": "南加里曼丹"
+      },
+      "c": 44,
+      "p": 50,
+      "s": 38,
+      "a": 57
+     },
+     {
+      "label": {
+       "id": "Sumatra Selatan",
+       "en": "South Sumatra",
+       "zh": "南苏门答腊"
+      },
+      "c": 37,
+      "p": 34,
+      "s": 24,
+      "a": 48
+     },
+     {
+      "label": {
+       "id": "Papua",
+       "en": "Papua",
+       "zh": "巴布亚"
+      },
+      "c": 32,
+      "p": 16,
+      "s": 0,
+      "a": 21
+     },
+     {
+      "label": {
+       "id": "Jambi",
+       "en": "Jambi",
+       "zh": "占碑"
+      },
+      "c": 28,
+      "p": 36,
+      "s": 9,
+      "a": 60
+     },
+     {
+      "label": {
+       "id": "Kalimantan Utara",
+       "en": "North Kalimantan",
+       "zh": "北加里曼丹"
+      },
+      "c": 27,
+      "p": 33,
+      "s": 7,
+      "a": 61
+     },
+     {
+      "label": {
+       "id": "Aceh",
+       "en": "Aceh",
+       "zh": "亚齐"
+      },
+      "c": 27,
+      "p": 23,
+      "s": 6,
+      "a": 48
+     },
+     {
+      "label": {
+       "id": "Kalimantan Tengah",
+       "en": "Central Kalimantan",
+       "zh": "中加里曼丹"
+      },
+      "c": 26,
+      "p": 33,
+      "s": 12,
+      "a": 69
+     },
+     {
+      "label": {
+       "id": "Bengkulu",
+       "en": "Bengkulu",
+       "zh": "明古鲁"
+      },
+      "c": 26,
+      "p": 29,
+      "s": 5,
+      "a": 56
+     },
+     {
+      "label": {
+       "id": "Sumatra Barat",
+       "en": "West Sumatra",
+       "zh": "西苏门答腊"
+      },
+      "c": 24,
+      "p": 35,
+      "s": 2,
+      "a": 64
+     }
+    ],
+    "ringkas": {
+     "nilai": 52,
+     "nama": {
+      "id": "Kalimantan Timur",
+      "en": "East Kalimantan",
+      "zh": "东加里曼丹"
+     }
+    }
+   }
+  },
+  "lp-iklim-pdrb-tambang-tutup": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Kalimantan Timur",
+       "en": "East Kalimantan",
+       "zh": "东加里曼丹"
+      },
+      "v": -45.79
+     },
+     {
+      "label": {
+       "id": "Kalimantan Selatan",
+       "en": "South Kalimantan",
+       "zh": "南加里曼丹"
+      },
+      "v": -37.63
+     },
+     {
+      "label": {
+       "id": "Sumatra Selatan",
+       "en": "South Sumatra",
+       "zh": "南苏门答腊"
+      },
+      "v": -26.42
+     },
+     {
+      "label": {
+       "id": "Kalimantan Tengah",
+       "en": "Central Kalimantan",
+       "zh": "中加里曼丹"
+      },
+      "v": -13.23
+     },
+     {
+      "label": {
+       "id": "Jambi",
+       "en": "Jambi",
+       "zh": "占碑"
+      },
+      "v": -6.02
+     }
+    ],
+    "ringkas": {
+     "nilai": -45.8,
+     "nama": {
+      "id": "Kalimantan Timur",
+      "en": "East Kalimantan",
+      "zh": "东加里曼丹"
+     }
+    }
+   }
+  },
+  "lp-iklim-dukungan-energi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2016",
+      "migas": 72.98,
+      "bara": 19.5,
+      "listrik": 96.2,
+      "nabati": 10.8,
+      "terbarukan": 3.1
+     },
+     {
+      "label": "2017",
+      "migas": 99.47,
+      "bara": 21.78,
+      "listrik": 67.0,
+      "nabati": 10.4,
+      "terbarukan": 2.3
+     },
+     {
+      "label": "2018",
+      "migas": 126.06,
+      "bara": 51.76,
+      "listrik": 89.2,
+      "nabati": 5.7,
+      "terbarukan": 2.5
+     },
+     {
+      "label": "2019",
+      "migas": 103.33,
+      "bara": 66.34,
+      "listrik": 92.7,
+      "nabati": 3.1,
+      "terbarukan": 1.5
+     },
+     {
+      "label": "2020",
+      "migas": 73.52,
+      "bara": 61.04,
+      "listrik": 111.7,
+      "nabati": 30.8,
+      "terbarukan": 2.1
+     }
+    ],
+    "seri": [
+     {
+      "k": "migas",
+      "nama": {
+       "id": "Minyak dan gas",
+       "en": "Oil and gas",
+       "zh": "油气"
+      }
+     },
+     {
+      "k": "bara",
+      "nama": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤炭"
+      }
+     },
+     {
+      "k": "listrik",
+      "nama": {
+       "id": "Listrik",
+       "en": "Electricity",
+       "zh": "电力"
+      }
+     },
+     {
+      "k": "nabati",
+      "nama": {
+       "id": "Bahan bakar nabati",
+       "en": "Biofuels",
+       "zh": "生物燃料"
+      }
+     },
+     {
+      "k": "terbarukan",
+      "nama": {
+       "id": "Energi terbarukan",
+       "en": "Renewables",
+       "zh": "可再生能源"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 1225
+    }
+   }
+  },
+  "lp-iklim-subsidi-bbm-lpg": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2021",
+      "komp": 68.64,
+      "lpg": 67.62,
+      "bbm": 13.51,
+      "tanah": 2.67
+     },
+     {
+      "label": "2022",
+      "komp": 275.33,
+      "lpg": 100.39,
+      "bbm": 10.13,
+      "tanah": 5.1
+     },
+     {
+      "label": "2023",
+      "komp": 126.87,
+      "lpg": 74.3,
+      "bbm": 16.57,
+      "tanah": 4.72
+     },
+     {
+      "label": "2024",
+      "komp": 116.07,
+      "lpg": 80.21,
+      "bbm": 17.12,
+      "tanah": 4.47
+     }
+    ],
+    "seri": [
+     {
+      "k": "komp",
+      "nama": {
+       "id": "Kompensasi BBM",
+       "en": "Fuel compensation",
+       "zh": "燃油补偿"
+      }
+     },
+     {
+      "k": "lpg",
+      "nama": {
+       "id": "Subsidi LPG 3 kg",
+       "en": "3 kg LPG subsidy",
+       "zh": "3公斤液化气补贴"
+      }
+     },
+     {
+      "k": "bbm",
+      "nama": {
+       "id": "Subsidi BBM",
+       "en": "Fuel subsidy",
+       "zh": "燃油补贴"
+      }
+     },
+     {
+      "k": "tanah",
+      "nama": {
+       "id": "Subsidi minyak tanah",
+       "en": "Kerosene subsidy",
+       "zh": "煤油补贴"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 217.9
+    }
+   }
+  },
+  "lp-iklim-kompor-induksi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "450 VA",
+      "a": 44.1,
+      "b": 79.8
+     },
+     {
+      "label": {
+       "id": "900 VA bersubsidi",
+       "en": "900 VA subsidised",
+       "zh": "900 VA补贴档"
+      },
+      "a": 53.9,
+      "b": 79.8
+     },
+     {
+      "label": {
+       "id": "900 VA tanpa subsidi",
+       "en": "900 VA unsubsidised",
+       "zh": "900 VA非补贴档"
+      },
+      "a": 120.4,
+      "b": 79.8
+     },
+     {
+      "label": "1.300-2.200 VA",
+      "a": 128.7,
+      "b": 79.8
+     },
+     {
+      "label": {
+       "id": "3.500 VA ke atas",
+       "en": "3,500 VA and above",
+       "zh": "3500 VA及以上"
+      },
+      "a": 151.4,
+      "b": 79.8
+     }
+    ],
+    "kepA": {
+     "id": "Induksi",
+     "en": "Induction",
+     "zh": "电磁炉"
+    },
+    "kepB": {
+     "id": "LPG bersubsidi",
+     "en": "Subsidised LPG",
+     "zh": "补贴液化气"
+    },
+    "ringkas": {
+     "nilai": 44.1
+    }
+   }
+  },
+  "lp-bd-investasi-transisi-pln": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Air dan panas bumi",
+       "en": "Hydro and geothermal",
+       "zh": "水电与地热"
+      },
+      "v": 63
+     },
+     {
+      "label": {
+       "id": "Surya dan bayu",
+       "en": "Solar and wind",
+       "zh": "光伏与风电"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Transmisi dan gardu",
+       "en": "Transmission, substations",
+       "zh": "输电与变电站"
+      },
+      "v": 24
+     },
+     {
+      "label": {
+       "id": "Distribusi, jaringan pintar",
+       "en": "Distribution, smart grid",
+       "zh": "配电与智能电网"
+      },
+      "v": 16
+     },
+     {
+      "label": {
+       "id": "Baterai",
+       "en": "Battery storage",
+       "zh": "电池储能"
+      },
+      "v": 4
+     }
+    ],
+    "ringkas": {
+     "nilai": 141
+    }
+   }
+  },
+  "lp-bd-dana-program-pln": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "ADB",
+      "v": 29.3
+     },
+     {
+      "label": "PLN",
+      "v": 25.1
+     },
+     {
+      "label": {
+       "id": "KfW Jerman",
+       "en": "KfW Germany",
+       "zh": "德国KfW"
+      },
+      "v": 21.8
+     },
+     {
+      "label": {
+       "id": "AFD Prancis",
+       "en": "AFD France",
+       "zh": "法国AFD"
+      },
+      "v": 21.8
+     },
+     {
+      "label": {
+       "id": "Lainnya",
+       "en": "Other",
+       "zh": "其他"
+      },
+      "v": 2.0
+     }
+    ],
+    "ringkas": {
+     "nilai": 25.1
+    }
+   }
+  },
+  "lp-bd-industri-investasi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Efisiensi",
+       "en": "Efficiency",
+       "zh": "能效"
+      },
+      "v": 6,
+      "total": true
+     },
+     {
+      "label": {
+       "id": "Listrik, mudah",
+       "en": "Easy electric",
+       "zh": "易电气化"
+      },
+      "v": 22
+     },
+     {
+      "label": {
+       "id": "Listrik, lain",
+       "en": "Other electric",
+       "zh": "其他电气化"
+      },
+      "v": 48
+     },
+     {
+      "label": {
+       "id": "CCUS",
+       "en": "CCUS",
+       "zh": "CCUS"
+      },
+      "v": 32
+     },
+     {
+      "label": {
+       "id": "Hidrogen hijau",
+       "en": "Green hydrogen",
+       "zh": "绿氢"
+      },
+      "v": 13
+     },
+     {
+      "label": {
+       "id": "Bahan baku bersih",
+       "en": "Clean feedstocks",
+       "zh": "清洁原料"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Total",
+       "en": "Total",
+       "zh": "总计"
+      },
+      "v": 122,
+      "total": true
+     }
+    ],
+    "ringkas": {
+     "nilai": 122
+    }
+   }
+  },
+  "lp-bd-industri-biaya-tekan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Efisiensi",
+       "en": "Efficiency",
+       "zh": "能效"
+      },
+      "a": 5,
+      "b": -196
+     },
+     {
+      "label": {
+       "id": "Elektrifikasi mudah",
+       "en": "Easy electrification",
+       "zh": "易电气化"
+      },
+      "a": 14,
+      "b": -19
+     },
+     {
+      "label": {
+       "id": "CCUS",
+       "en": "CCUS",
+       "zh": "CCUS"
+      },
+      "a": 59,
+      "b": 48
+     },
+     {
+      "label": {
+       "id": "Elektrifikasi lain",
+       "en": "Other electrification",
+       "zh": "其他电气化"
+      },
+      "a": 57,
+      "b": 115
+     },
+     {
+      "label": {
+       "id": "Bahan baku bersih",
+       "en": "Clean feedstocks",
+       "zh": "清洁原料"
+      },
+      "a": 52,
+      "b": 239
+     },
+     {
+      "label": {
+       "id": "Hidrogen hijau",
+       "en": "Green hydrogen",
+       "zh": "绿氢"
+      },
+      "a": 54,
+      "b": 341
+     }
+    ],
+    "kepA": {
+     "id": "Modal saja",
+     "en": "Capital only",
+     "zh": "仅资本成本"
+    },
+    "kepB": {
+     "id": "Modal dan energi",
+     "en": "Capital and energy",
+     "zh": "资本加能源"
+    },
+    "ringkas": {
+     "nilai": -196
+    }
+   }
+  },
+  "lp-bd-panasbumi-tahap": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Survei dan izin",
+       "en": "Survey and permits",
+       "zh": "初勘与许可"
+      },
+      "a": 1,
+      "t": 2,
+      "b": 5
+     },
+     {
+      "label": {
+       "id": "Eksplorasi",
+       "en": "Exploration",
+       "zh": "勘探"
+      },
+      "a": 2,
+      "t": 3,
+      "b": 4
+     },
+     {
+      "label": {
+       "id": "Bor uji dan uji sumur",
+       "en": "Test drilling",
+       "zh": "试钻与测井"
+      },
+      "a": 11,
+      "t": 18,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "Studi kelayakan",
+       "en": "Feasibility study",
+       "zh": "可行性研究"
+      },
+      "a": 5,
+      "t": 7,
+      "b": 10
+     },
+     {
+      "label": {
+       "id": "Pengeboran 20 sumur",
+       "en": "Drilling 20 wells",
+       "zh": "钻井20口"
+      },
+      "a": 45,
+      "t": 70,
+      "b": 100
+     },
+     {
+      "label": {
+       "id": "Pembangkit",
+       "en": "Power plant",
+       "zh": "电站建设"
+      },
+      "a": 65,
+      "t": 75,
+      "b": 95
+     },
+     {
+      "label": {
+       "id": "Pipa uap dan sambungan",
+       "en": "Steam lines and grid",
+       "zh": "集汽与并网"
+      },
+      "a": 10,
+      "t": 16,
+      "b": 22
+     },
+     {
+      "label": {
+       "id": "Uji operasi",
+       "en": "Commissioning",
+       "zh": "调试投运"
+      },
+      "a": 3,
+      "t": 5,
+      "b": 8
+     }
+    ],
+    "tengahNama": {
+     "id": "Perkiraan tengah",
+     "en": "Mid estimate",
+     "zh": "中位估算"
+    },
+    "ringkas": {
+     "nilai": 196
+    }
+   }
+  },
+  "lp-bd-mineral-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Nikel",
+       "en": "Nickel",
+       "zh": "镍"
+      },
+      "a": 46,
+      "b": 63
+     },
+     {
+      "label": {
+       "id": "Tanah jarang",
+       "en": "Rare earths",
+       "zh": "稀土"
+      },
+      "a": 20,
+      "b": 8
+     },
+     {
+      "label": {
+       "id": "Tembaga",
+       "en": "Copper",
+       "zh": "铜"
+      },
+      "a": 4,
+      "b": 4
+     },
+     {
+      "label": {
+       "id": "Mangan",
+       "en": "Manganese",
+       "zh": "锰"
+      },
+      "a": 3,
+      "b": 3
+     }
+    ],
+    "kepA": {
+     "id": "Cadangan",
+     "en": "Reserves",
+     "zh": "储量"
+    },
+    "kepB": {
+     "id": "Produksi",
+     "en": "Production",
+     "zh": "产量"
+    },
+    "ringkas": {
+     "nilai": 63,
+     "nama": {
+      "id": "Nikel",
+      "en": "Nickel",
+      "zh": "镍"
+     }
+    }
+   }
+  }
+ }
+}

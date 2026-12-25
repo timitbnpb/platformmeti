@@ -1,13 +1,14 @@
 // Panen daftar PSN resmi: lampiran Permenko Perekonomian 16/2025 (Perubahan Kedelapan atas Permenko 7/2021), salinan JDIH BPK.
 //   node scripts/panen/psn_permenko.mjs <dirUnduh>   -> <dirUnduh>/p16.pdf, lalu data/psn/permenko-16-2025.txt (pdftotext -layout)
 // Aturan panen: UA proyek, robots.txt dibaca dulu (peraturan.bpk.go.id Disallow hanya /Admin /Identity /Account /Manage /health /Error), jeda >= 2 dtk, berhenti pada 403/429, tanpa login.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const HALAMAN = 'https://peraturan.bpk.go.id/Details/330372/permenko-perekonomian-no-16-tahun-2025';
 const PDF = 'https://peraturan.bpk.go.id/Download/392383/2025PermenkoEkon016.pdf';
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));

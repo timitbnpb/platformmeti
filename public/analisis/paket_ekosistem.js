@@ -158,7 +158,7 @@ export const hitung = {
       ringkas: { nilai: persen(b.filter((x) => x.bukti === "media").length, b.length), nama: `${b.length}` } };
   },
   "tren-berita": (d) => {
-    const bulan = [...kelompok(d["berita.json"].baris, (x) => x.terbit?.slice(0, 7))].filter(([, r]) => r.length >= 100).toSorted();
+    const bulan = [...kelompok(d["berita.json"].baris, (x) => x.terbit?.slice(0, 7))].filter(([, r]) => r.length >= 30).toSorted();
     const T = ["surya", "hidro", "panas-bumi", "bayu", "bioenergi"];
     const baris = bulan.map(([bl, r]) => ({ label: `${bl.slice(5)}/${bl.slice(2, 4)}`, ...Object.fromEntries(T.map((t) => [t, bulat(persen(r.filter((x) => sebut(t, x)).length, r.length))])) }));
     const akhir = baris.at(-1), top = turun(T, (t) => akhir?.[t] ?? 0)[0];

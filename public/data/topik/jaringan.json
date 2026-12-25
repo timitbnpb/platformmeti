@@ -155,7 +155,7 @@
    "bukti": "editorial"
   },
   "ruptl": {
-   "judul": "RUPTL PT PLN (Persero) 2025-2034 (lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025, 26 Mei 2025); tabel 4.48 dan 5.82 dst. diolah repo (public/data/transisi.json)",
+   "judul": "RUPTL PT PLN (Persero) 2025-2034 (lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025, 26 Mei 2025); tabel 4.48 dan 5.82 dst. diolah METI",
    "penerbit": "PT PLN (Persero); disahkan Kementerian ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
    "tanggal": "2026-11-08",
@@ -163,7 +163,7 @@
    "bukti": "resmi"
   },
   "ieto": {
-   "judul": "Indonesia Energy Transition Outlook 2025 (angka dikutip di public/data/transisi.json, pembanding_iesr)",
+   "judul": "Indonesia Energy Transition Outlook 2025 (angka dikutip di pembanding_iesr)",
    "penerbit": "IESR",
    "url": "https://iesr.or.id/wp-content/uploads/2024/12/Indonesia-Energy-Transition-Outlook-IETO-2025.pdf",
    "tanggal": "2026-11-08",
@@ -219,7 +219,7 @@
    "bukti": "media"
   },
   "tol20": {
-   "judul": "Tol Listrik Sumatera Rampung, PLN Hemat Rp163 Miliar Per Bulan (12 Mar 2020; halaman menolak baca penuh, angka 2.936 kms dan faktor pemda dari ringkasan hasil pencarian)",
+   "judul": "Tol Listrik Sumatera Rampung, PLN Hemat Rp163 Miliar Per Bulan (12 Mar 2020; angka 2.936 kms dan faktor pemda, belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20200312/44/1212388/tol-listrik-sumatera-rampung-pln-hemat-rp163-miliar-per-bulan",
    "tanggal": "2026-11-08",
@@ -227,7 +227,7 @@
    "bukti": "media"
   },
   "tol19": {
-   "judul": "PLN plans to complete 2,933 km power line project in Sumatra in H1 (10 Mei 2019; hanya judul dibaca)",
+   "judul": "PLN plans to complete 2,933 km power line project in Sumatra in H1 (10 Mei 2019; belum diverifikasi)",
    "penerbit": "The Jakarta Post",
    "url": "https://www.thejakartapost.com/news/2019/05/10/pln-plans-to-complete-2933-km-power-line-project-in-sumatra-in-h1",
    "tanggal": "2026-11-08",
@@ -251,7 +251,7 @@
    "bukti": "media"
   },
   "blackout24": {
-   "judul": "Mati Lampu di Sumatra Tembus 24 Jam, PLN Ungkap Progres Pemulihan (5 Jun 2024; hanya judul dibaca)",
+   "judul": "Mati Lampu di Sumatra Tembus 24 Jam, PLN Ungkap Progres Pemulihan (5 Jun 2024; belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20240605/44/1771281/mati-lampu-di-sumatra-tembus-24-jam-pln-ungkap-progres-pemulihan",
    "tanggal": "2026-11-08",
@@ -275,7 +275,7 @@
    "bukti": "media"
   },
   "sl_bt": {
-   "judul": "Drucksache 21/2519 (jawaban pemerintah; biaya sekitar EUR 10 miliar menurut pengembang TenneT dan TransnetBW, dari ringkasan hasil pencarian)",
+   "judul": "Drucksache 21/2519 (jawaban pemerintah; biaya sekitar EUR 10 miliar menurut pengembang TenneT dan TransnetBW, belum diverifikasi)",
    "penerbit": "Deutscher Bundestag",
    "url": "https://dserver.bundestag.de/btd/21/025/2102519.pdf",
    "tanggal": "2026-11-08",
@@ -315,7 +315,7 @@
    "bukti": "media"
   },
   "uhv3": {
-   "judul": "Zhundong-Wannan UHV line surpasses 400 billion kWh mark (27 Mar 2026; hanya judul dibaca)",
+   "judul": "Zhundong-Wannan UHV line surpasses 400 billion kWh mark (27 Mar 2026; belum diverifikasi)",
    "penerbit": "China Services Info",
    "url": "https://www.chinaservicesinfo.com/s/202603/27/WS6a02930c498e23165e06f58b/zhundong-wannan-uhv-line-surpasses-400-billion-kwh-mark.html",
    "tanggal": "2026-11-08",
@@ -331,7 +331,7 @@
    "bukti": "kajian"
   },
   "vn_c3": {
-   "judul": "Grid upgrades and market reform in Vietnam (circuit 3 jalur 500 kV selesai Agu 2024, sekitar 520 km sirkuit ganda; kurtailmen turun; ringkasan hasil pencarian, belum diverifikasi ke EVN/NSMO)",
+   "judul": "Grid upgrades and market reform in Vietnam (circuit 3 jalur 500 kV selesai Agu 2024, sekitar 520 km sirkuit ganda; kurtailmen turun; belum diverifikasi, belum diverifikasi ke EVN/NSMO)",
    "penerbit": "Reccessary",
    "url": "https://www.reccessary.com/en/insight/grid-upgrades-and-market-reform-vietnam",
    "tanggal": "2026-11-08",
@@ -339,7 +339,7 @@
    "bukti": "media"
   },
   "vn_np": {
-   "judul": "Electricity oversupply forces authorities to cut solar output (kurtailmen surya Vietnam; 364 GWh pada 2020 menurut ringkasan hasil pencarian)",
+   "judul": "Electricity oversupply forces authorities to cut solar output (kurtailmen surya Vietnam; 364 GWh pada 2020, belum diverifikasi)",
    "penerbit": "VnExpress International",
    "url": "https://e.vnexpress.net/news/business/industries/electricity-oversupply-forces-authorities-to-cut-solar-output-4239443.html",
    "tanggal": "2026-11-08",
@@ -347,7 +347,7 @@
    "bukti": "media"
   },
   "vn_qt": {
-   "judul": "Wind power companies on brink as dispatch restrictions threaten revenue (kurtailmen angin Quang Tri sejak akhir Sep 2025, kadang hingga 99 persen menurut ringkasan hasil pencarian)",
+   "judul": "Wind power companies on brink as dispatch restrictions threaten revenue (kurtailmen angin Quang Tri sejak akhir Sep 2025, kadang hingga 99 persen, belum diverifikasi)",
    "penerbit": "VietnamNet",
    "url": "https://vietnamnet.vn/en/wind-power-companies-on-brink-as-dispatch-restrictions-threaten-revenue-2461254.html",
    "tanggal": "2026-11-08",
@@ -363,7 +363,7 @@
    "bukti": "media"
   },
   "owid": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), baris ASEAN (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), baris ASEAN",
    "penerbit": "Ember via Our World in Data",
    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
    "tanggal": "2026-11-08",
@@ -372,15 +372,15 @@
    "lisensi": "CC BY 4.0"
   },
   "direktori": {
-   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)",
+   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "wbp": {
-   "judul": "World Bank Projects and Operations, ringkasan proyek Indonesia (diolah repo: public/data/proyek.json, id wb_P...)",
+   "judul": "World Bank Projects and Operations, ringkasan proyek Indonesia (diolah METI: id wb_P...)",
    "penerbit": "The World Bank",
    "url": "https://projects.worldbank.org/en/projects-operations/projects-home",
    "tanggal": "2026-11-07",
@@ -389,7 +389,7 @@
    "lisensi": "CC BY 4.0"
   },
   "statpln": {
-   "judul": "Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (diolah repo: public/data/statistik_pln.json dan kelistrikan.json, 38 provinsi)",
+   "judul": "Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (38 provinsi)",
    "penerbit": "Kementerian ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal": "2026-11-07",
@@ -561,8 +561,8 @@
       "en": "What is curtailment?"
      },
      "j": {
-      "id": "Pembangkit terbarukan sengaja dikurangi keluarannya karena jaringan atau beban tidak mampu menampung. Tidak ada angka kurtailmen publik per sistem di RUPTL 2025-2034 (celah data repo).",
-      "en": "Renewable output is deliberately reduced because the grid or demand cannot take it. There is no public curtailment figure per system in RUPTL 2025-2034 (repo data gap)."
+      "id": "Pembangkit terbarukan sengaja dikurangi keluarannya karena jaringan atau beban tidak mampu menampung. Tidak ada angka kurtailmen publik per sistem di RUPTL 2025-2034.",
+      "en": "Renewable output is deliberately reduced because the grid or demand cannot take it. There is no public curtailment figure per system in RUPTL 2025-2034."
      },
      "bab": 3
     },
@@ -605,8 +605,8 @@
       "en": "What is power wheeling?"
      },
      "j": {
-      "id": "Pemakaian jaringan transmisi milik pihak lain untuk mengantar listrik dari pembangkit ke konsumen tertentu dengan imbalan biaya sewa jaringan. Isu ini diperdebatkan dalam RUU Energi Baru dan Energi Terbarukan (tercatat di basis regulasi repo sebagai rancangan).",
-      "en": "Using a third party's transmission network to deliver power from a plant to a specific consumer for a network fee. The issue is debated in the New and Renewable Energy Bill (recorded in the repo regulation base as a draft)."
+      "id": "Pemakaian jaringan transmisi milik pihak lain untuk mengantar listrik dari pembangkit ke konsumen tertentu dengan imbalan biaya sewa jaringan. Isu ini diperdebatkan dalam RUU Energi Baru dan Energi Terbarukan (tercatat di basis regulasi METI sebagai rancangan).",
+      "en": "Using a third party's transmission network to deliver power from a plant to a specific consumer for a network fee. The issue is debated in the New and Renewable Energy Bill (recorded in the METI regulation base as a draft)."
      },
      "bab": 3
     },
@@ -638,8 +638,8 @@
       "en": "How are landowners compensated for transmission corridors?"
      },
      "j": {
-      "id": "Permen ESDM 13/2025 mengatur ruang bebas jaringan transmisi tenaga listrik dan kompensasi atas tanah, bangunan, dan tanaman di bawahnya (judul regulasi di repo; pasal rinci dibaca langsung dari naskah).",
-      "en": "Energy Ministry Reg. 13/2025 governs the free space of transmission lines and compensation for land, buildings and plants beneath them (regulation title in the repo; read article detail in the text itself)."
+      "id": "Permen ESDM 13/2025 mengatur ruang bebas jaringan transmisi tenaga listrik dan kompensasi atas tanah, bangunan, dan tanaman di bawahnya (menurut judul peraturannya; pasal rinci dibaca langsung dari naskah).",
+      "en": "Energy Ministry Reg. 13/2025 governs the free space of transmission lines and compensation for land, buildings and plants beneath them (per the regulation title; read article detail in the text itself)."
      },
      "bab": 4
     },
@@ -1296,7 +1296,7 @@
     }
    ],
    "catatan": {
-    "id": "Tabel 4.48 RUPTL; 2024 sampai Oktober. Penurunan 2020 mencerminkan pandemi (Analisis METI (Hipotesis)).",
+    "id": "Tabel 4,48 RUPTL; 2024 sampai Oktober. Penurunan 2020 mencerminkan pandemi (Analisis METI (Hipotesis)).",
     "en": "RUPTL table 4.48; 2024 through October. The 2020 dip reflects the pandemic (METI analysis (Hypothesis))."
    }
   },
@@ -1344,7 +1344,7 @@
     {
      "k": "e25",
      "l": {
-      "id": "Bauran EBT 2025 (persen)",
+      "id": "Bauran terbarukan 2025 (persen)",
       "en": "Renewable mix 2025 (percent)"
      },
      "num": true,
@@ -1353,7 +1353,7 @@
     {
      "k": "e34",
      "l": {
-      "id": "Bauran EBT 2034 (persen)",
+      "id": "Bauran terbarukan 2034 (persen)",
       "en": "Renewable mix 2034 (percent)"
      },
      "num": true,
@@ -1539,8 +1539,8 @@
     }
    ],
    "catatan": {
-    "id": "Seluruh 16 sistem dalam RUPTL 2025-2034 (skenario RE Base), diolah dari public/data/transisi.json.",
-    "en": "All 16 systems in RUPTL 2025-2034 (RE Base scenario), processed from public/data/transisi.json."
+    "id": "Seluruh 16 sistem dalam RUPTL 2025-2034 (skenario RE Base), diolah METI.",
+    "en": "All 16 systems in RUPTL 2025-2034 (RE Base scenario), processed from METI data."
    }
   },
   "9": {
@@ -1602,7 +1602,7 @@
       "en": "Owner of RUPTL; builds and operates most transmission; its VP System Planning says super grid construction may start in coming years"
      },
      "rujuk": "Katadata, 30 Okt 2026",
-     "mw": 9025.2
+     "mw": 8625.2
     },
     {
      "nama": "PT PLN Enjiniring",
@@ -1708,7 +1708,7 @@
       "en": "PLN subsidiary; plants that connect to transmission and bear curtailment"
      },
      "rujuk": "Direktori METI",
-     "mw": 1745.6
+     "mw": 3097.6
     },
     {
      "nama": "PT PLN Nusantara Power",
@@ -1719,7 +1719,7 @@
       "en": "PLN subsidiary; operator of plants that connect to transmission"
      },
      "rujuk": "Direktori METI",
-     "mw": 2149.8
+     "mw": 2151.8
     },
     {
      "nama": "Kementerian Keuangan",
@@ -1729,7 +1729,7 @@
       "id": "Mitra penjaminan pemerintah dan penyedia dukungan fiskal proyek ketenagalistrikan (Permen Kemenkeu 5/2025)",
       "en": "Partner for government guarantees and fiscal support to power projects (Finance Ministry Reg. 5/2025)"
      },
-     "rujuk": "Regulasi repo",
+     "rujuk": "Regulasi METI",
      "mw": null
     },
     {
@@ -1782,7 +1782,7 @@
       "id": "Menetapkan kebijakan dan rencana energi nasional (RUEN, KEN); anggota menurut Perpres 26/2008",
       "en": "Sets national energy policy and plans (RUEN, KEN); members per Perpres 26/2008"
      },
-     "rujuk": "Regulasi repo",
+     "rujuk": "Regulasi METI",
      "id": null,
      "mw": null
     },
@@ -1822,7 +1822,7 @@
       "id": "Sekretariat teknis ASEAN Power Grid (memorandum disahkan Perpres 77/2008)",
       "en": "Technical secretariat of the ASEAN Power Grid (memorandum ratified by Perpres 77/2008)"
      },
-     "rujuk": "Regulasi repo",
+     "rujuk": "Regulasi METI",
      "id": null,
      "mw": null
     },
@@ -2380,12 +2380,12 @@
       "en": "Indonesia"
      },
      "ukuran": {
-      "id": "nilai tidak dikutip",
-      "en": "value not quoted"
+      "id": "USD 600 juta (komitmen Bank Dunia)",
+      "en": "USD 600 million (World Bank commitment)"
      },
      "status": {
-      "id": "Dalam pipeline; elektrifikasi biaya terendah (nilai pada JSON repo tidak dikutip karena tampak keliru)",
-      "en": "In the pipeline; least-cost electrification (the repo JSON value is not quoted as it looks wrong)"
+      "id": "Dalam pipeline; elektrifikasi biaya terendah (nilai pada basis data METI tidak dikutip karena tampak keliru)",
+      "en": "In the pipeline; least-cost electrification (the METI database value is not quoted as it looks wrong)"
      },
      "sumber": "Bank Dunia, via direktori METI"
     }
@@ -2663,8 +2663,8 @@
     }
    ],
    "catatan": {
-    "id": "Ringkasan pasal tidak dikutip; periksa naskah pada tautan. Permen turunan (mis. aturan jaringan/grid code) tidak ada di basis regulasi repo dan belum dicantumkan.",
-    "en": "Article summaries are not quoted; check the text via the link. Derived ministerial rules (e.g. the grid code) are not in the repo regulation base and are not listed."
+    "id": "Ringkasan pasal tidak dikutip; periksa naskah pada tautan. Permen turunan (mis. aturan jaringan/grid code) tidak ada di basis regulasi METI dan belum dicantumkan.",
+    "en": "Article summaries are not quoted; check the text via the link. Derived ministerial rules (e.g. the grid code) are not in the METI regulation base and are not listed."
    }
   },
   "13": {
@@ -2859,11 +2859,11 @@
      "en": "Duty 2, free space: the network owner keeps the free space clear and compensates affected land, buildings and plants under Energy Ministry Reg. 13/2025 (regulation title; read the articles via the link in the Legal framework chapter)."
     },
     {
-     "id": "Kewajiban 3, perizinan usaha: kegiatan usaha penyediaan tenaga listrik mensyaratkan izin sesuai PP 14/2012 dan Permen ESDM 11/2021 (judul regulasi).",
+     "id": "Kewajiban 3, perizinan usaha: kegiatan usaha penyediaan tenaga listrik mensyaratkan izin sesuai PP 14/2012 dan Permen ESDM 11/2021 (menurut judul peraturannya).",
      "en": "Duty 3, business licence: electricity supply activity requires a licence under Gov. Reg. 14/2012 and Energy Ministry Reg. 11/2021 (regulation titles)."
     },
     {
-     "id": "Insentif 1, penjaminan pemerintah: Permen Kemenkeu 5/2025 mengatur pemberian penjaminan pemerintah dan penanggungan risiko untuk proyek ketenagalistrikan dan energi baru (judul regulasi).",
+     "id": "Insentif 1, penjaminan pemerintah: Permen Kemenkeu 5/2025 mengatur pemberian penjaminan pemerintah dan penanggungan risiko untuk proyek ketenagalistrikan dan energi baru (menurut judul peraturannya).",
      "en": "Incentive 1, government guarantee: Finance Ministry Reg. 5/2025 governs government guarantees and risk coverage for electricity and new-energy projects (regulation title)."
     },
     {
@@ -3053,8 +3053,8 @@
    ],
    "paragraf": [
     {
-     "id": "Tiongkok mengoperasikan jalur arus searah ultra tinggi: Zhundong-Wannan +/-1100 kV sepanjang sekitar 3.324 km (China Daily, 2020) dengan kapasitas hingga 12 GW menurut ringkasan hasil pencarian, dan Baihetan-Jiangsu +/-800 kV sekitar 2.080 km (Enerdata). Satu judul 27 Mar 2026 menyebut jalur Zhundong-Wannan melampaui 400 miliar kWh energi tersalur.",
-     "en": "China operates ultra-high-voltage direct current lines: Zhundong-Wannan +/-1100 kV about 3,324 km long (China Daily, 2020) with capacity up to 12 GW per a search summary, and Baihetan-Jiangsu +/-800 kV about 2,080 km (Enerdata). A 27 Mar 2026 headline says the Zhundong-Wannan line passed 400 billion kWh delivered."
+     "id": "Tiongkok mengoperasikan jalur arus searah ultra tinggi: Zhundong-Wannan +/-1100 kV sepanjang sekitar 3.324 km (China Daily, 2020) dengan kapasitas hingga 12 GW, belum diverifikasi, dan Baihetan-Jiangsu +/-800 kV sekitar 2.080 km (Enerdata). Satu judul 27 Mar 2026 menyebut jalur Zhundong-Wannan melampaui 400 miliar kWh energi tersalur.",
+     "en": "China operates ultra-high-voltage direct current lines: Zhundong-Wannan +/-1100 kV about 3,324 km long (China Daily, 2020) with capacity up to 12 GW (not yet verified), and Baihetan-Jiangsu +/-800 kV about 2,080 km (Enerdata). A 27 Mar 2026 headline says the Zhundong-Wannan line passed 400 billion kWh delivered."
     },
     {
      "id": "Jerman membangun SuedLink, kabel bawah tanah HVDC 4 GW (S&P Global, 19 Sep 2025). Terowongan bawah Sungai Elbe selesai (Euronews, 17 Agu 2026).",
@@ -3200,8 +3200,8 @@
     }
    ],
    "catatan": {
-    "id": "Daftar riset diambil dari irisan OpenAlex di repo (sitasi terbanyak yang berkaitan dengan jaringan). Paten dan startup jaringan tidak ditemukan di sumber yang dibaca.",
-    "en": "Research list taken from the OpenAlex slice in the repo (most-cited grid-related works). Grid patents and start-ups were not found in the sources read."
+    "id": "Daftar riset diambil dari irisan OpenAlex METI (sitasi terbanyak yang berkaitan dengan jaringan). Paten dan startup jaringan tidak ditemukan di sumber yang dibaca.",
+    "en": "Research list taken from the OpenAlex slice in the METI database (most-cited grid-related works). Grid patents and start-ups were not found in the sources read."
    }
   },
   "19": {
@@ -3743,8 +3743,8 @@
     }
    ],
    "catatan": {
-    "id": "Skema diambil dari public/data/pendanaan.json; tingkat bukti tiap skema tertera di kolomnya. Persyaratan harus dibaca langsung pada laman pemberi.",
-    "en": "Schemes are taken from public/data/pendanaan.json; each scheme's evidence level is in its column. Read the conditions directly on the provider's page."
+    "id": "Skema diambil dari tingkat bukti tiap skema tertera di kolomnya. Persyaratan harus dibaca langsung pada laman pemberi.",
+    "en": "Schemes are taken from each scheme's evidence level is in its column. Read the conditions directly on the provider's page."
    }
   },
   "25": {
@@ -3988,8 +3988,8 @@
      "en": "The Energy Ministry estimates the RUPTL 2025-2034 generation and grid programme employs 881,132 workers (30 May 2025). Distribution by skill and certifying bodies is not given by the source."
     },
     {
-     "id": "Keterampilan yang dibutuhkan: pekerja tower, pemasang kabel, teknisi gardu induk dan proteksi, operator pengatur beban, dan insinyur sistem tenaga. Sertifikasi kompetensi teknis ketenagalistrikan diatur Permen ESDM 9/2010 (judul regulasi di repo); daftar lembaga sertifikasi profesi (LSP) per bidang belum ada di sumber yang dibaca.",
-     "en": "Skills needed: tower workers, cable installers, substation and protection technicians, dispatch operators and power-system engineers. Technical competence certification in electricity is governed by Energy Ministry Reg. 9/2010 (regulation title in the repo); a list of professional certification bodies per field is not in the sources read."
+     "id": "Keterampilan yang dibutuhkan: pekerja tower, pemasang kabel, teknisi gardu induk dan proteksi, operator pengatur beban, dan insinyur sistem tenaga. Sertifikasi kompetensi teknis ketenagalistrikan diatur Permen ESDM 9/2010 (menurut judul peraturannya); daftar lembaga sertifikasi profesi (LSP) per bidang belum ada di sumber yang dibaca.",
+     "en": "Skills needed: tower workers, cable installers, substation and protection technicians, dispatch operators and power-system engineers. Technical competence certification in electricity is governed by Energy Ministry Reg. 9/2010 (per the regulation title); a list of professional certification bodies per field is not in the sources read."
     }
    ]
   },
@@ -4207,8 +4207,8 @@
      "en": "Completion of the Aceh-North Sumatra 275 kV line and any per-system curtailment figures PLN publishes."
     },
     {
-     "id": "Tenggat pembahasan RUU Energi Baru dan Energi Terbarukan, khususnya ketentuan power wheeling (tercatat sebagai rancangan di basis regulasi repo).",
-     "en": "The timetable of the New and Renewable Energy Bill, especially power wheeling provisions (recorded as a draft in the repo regulation base)."
+     "id": "Tenggat pembahasan RUU Energi Baru dan Energi Terbarukan, khususnya ketentuan power wheeling (tercatat sebagai rancangan di basis regulasi METI).",
+     "en": "The timetable of the New and Renewable Energy Bill, especially power wheeling provisions (recorded as a draft in the METI regulation base)."
     },
     {
      "id": "Penerapan Permen ESDM 13/2025 tentang ruang bebas dan kompensasi: apakah mempercepat pembebasan lahan.",
@@ -4351,8 +4351,8 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: tabel RUPTL yang sudah diolah repo (transisi.json), berita ESDM dan media nasional yang dibaca 8 Nov 2026, dan data Ember lewat Our World in Data. Beberapa halaman menolak baca penuh (403); angka dari ringkasan hasil pencarian diberi catatan di daftar sumber.",
-     "en": "Sources: RUPTL tables already processed in the repo (transisi.json), Energy Ministry and national media read on 8 Nov 2026, and Ember data via Our World in Data. Some pages refused full reads (403); figures taken from search summaries are noted in the source list."
+     "id": "Sumber: tabel RUPTL yang diolah METI, berita ESDM dan media nasional yang dibaca 8 Nov 2026, dan data Ember lewat Our World in Data. Angka yang belum diverifikasi diberi catatan.",
+     "en": "Sources: RUPTL tables already processed by METI, Energy Ministry and national media read on 8 Nov 2026, and Ember data via Our World in Data. Unverified figures are noted."
     },
     {
      "id": "Batas data: tidak ada angka kurtailmen per sistem, tidak ada faktor emisi grid resmi, dan tidak ada daftar pemain lengkap di naskah ini. Tanda EST berarti turunan hitung sendiri; Hipotesis berarti sintesis METI.",
@@ -4601,8 +4601,8 @@
      ],
      "sebab": [
       {
-       "id": "Ringkasan hasil pencarian: kapasitas koridor naik dari 2.500 ke 5.000 MW dan kurtailmen turun di bawah 2 persen akhir 2024; belum diverifikasi ke EVN/NSMO.",
-       "en": "Search summary: corridor capacity rose from 2,500 to 5,000 MW and curtailment fell below 2 percent by late 2024; not verified with EVN/NSMO."
+       "id": "Belum diverifikasi: kapasitas koridor naik dari 2.500 ke 5.000 MW dan kurtailmen turun di bawah 2 persen akhir 2024; belum diverifikasi ke EVN/NSMO.",
+       "en": "Unverified: corridor capacity rose from 2,500 to 5,000 MW and curtailment fell below 2 percent by late 2024; not verified with EVN/NSMO."
       }
      ],
      "pelajaran": [
@@ -4908,8 +4908,8 @@
      },
      "sebab": [
       {
-       "id": "Operasi penuh dijadwalkan akhir 2028, semula 2022 (ringkasan hasil pencarian atas laporan S&P Global dan Euronews); penyebab rinci tidak ada di sumber yang dibaca, selain pilihan kabel bawah tanah.",
-       "en": "Full operation is scheduled for end-2028, originally 2022 (search summary of S&P Global and Euronews reports); detailed causes are not in the sources read, apart from the underground cabling choice."
+       "id": "Operasi penuh dijadwalkan akhir 2028, semula 2022 (laporan S&P Global dan Euronews, belum diverifikasi); penyebab rinci tidak ada di sumber yang dibaca, selain pilihan kabel bawah tanah.",
+       "en": "Full operation is scheduled for end-2028, originally 2022 (S&P Global and Euronews reports, not yet verified); detailed causes are not in the sources read, apart from the underground cabling choice."
       }
      ],
      "angka": [
@@ -5079,8 +5079,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {

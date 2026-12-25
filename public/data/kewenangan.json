@@ -2,7 +2,7 @@
  "lapis": "publik",
  "dibangun_pada": "2026-11-15",
  "tingkat_bukti": "resmi",
- "catatan": "Butir disalin dari teks pasal di korpus hukum/ repo ini (hasil baca PDF; salah baca huruf dirapikan, isi tidak diubah). Urusan tanpa teks pasal di korpus ditulis kosong, tidak diisi dari sumber lain. Baris lingkup adalah ringkasan Pasal 5 UU Panas Bumi, bukan salinan kata demi kata.",
+ "catatan": "Butir disalin dari teks pasal peraturannya (salah baca huruf dirapikan, isi tidak diubah). Urusan tanpa teks pasal ditulis kosong, tidak diisi dari sumber lain. Baris lingkup adalah ringkasan Pasal 5 UU Panas Bumi, bukan salinan kata demi kata.",
  "sumber": [
   {
    "id": "uu-6-2023",
@@ -167,7 +167,7 @@
    "ikon": "topik",
    "dasar": null,
    "diubah": null,
-   "belum": "UU 30/2007 tentang Energi tidak ada di korpus hukum/ repo ini.",
+   "belum": "UU 30/2007 tentang Energi belum tersedia di halaman ini; baca naskahnya di peraturan.bpk.go.id.",
    "tingkat": {
     "pusat": {
      "rujukan": null,
@@ -192,7 +192,7 @@
    "ikon": "gedung",
    "dasar": null,
    "diubah": null,
-   "belum": "UU 23/2014 tentang Pemerintahan Daerah dan lampiran pembagian urusannya tidak ada di korpus hukum/ repo ini.",
+   "belum": "UU 23/2014 tentang Pemerintahan Daerah dan lampiran pembagian urusannya belum tersedia di halaman ini; baca naskahnya di peraturan.bpk.go.id.",
    "tingkat": {
     "pusat": {
      "rujukan": null,

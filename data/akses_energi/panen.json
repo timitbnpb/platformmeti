@@ -5,7 +5,9 @@
     "esdm-lokasi-2026": { "judul": "Masih ada 10.068 lokasi belum berlistrik, ini strategi pemerintah kejar target 2029", "penerbit": "Kontan (keterangan Dit. Pembinaan Program Ketenagalistrikan, Kementerian ESDM)", "terbit": "2026-07-06", "url": "https://industri.kontan.co.id/news/masih-ada-10068-lokasi-belum-berlistrik-ini-strategi-pemerintah-kejar-target-2029", "tingkat_bukti": "media" },
     "rdb-papua-2026": { "judul": "PLN UIW Papua kebut elektrifikasi di tengah tantangan geografis ekstrem (data RD PLN triwulan I 2026, Kementerian ESDM)", "penerbit": "Listrik Indonesia", "terbit": "2026-09-14", "url": "https://listrikindonesia.com/detail/21173/pln-uiw-papua-kebut-elektrifikasi-di-tengah-tantangan-geografis-ekstrem", "tingkat_bukti": "media" },
     "re-papua-2026": { "judul": "Rasio elektrifikasi RI 98,56%, Papua Pegunungan jadi prioritas (data Mei 2026)", "penerbit": "Bloomberg Technoz", "terbit": null, "url": "https://www.bloombergtechnoz.com/detail-news/114095/rasio-elektrifikasi-ri-98-56-papua-pegunungan-jadi-prioritas/2", "tingkat_bukti": "media" },
-    "desa-5758": { "judul": "5.758 desa di RI belum teraliri listrik, ESDM target tersambung 2029", "penerbit": "Bisnis.com", "terbit": "2025-09-02", "url": "https://ekonomi.bisnis.com/read/20250902/44/1908047/5758-desa-di-ri-belum-teraliri-listrik-esdm-target-tersambung-2029", "tingkat_bukti": "media" },
+    "esdm-kapita-2025": { "judul": "Kapasitas pembangkit naik 7 GW, akses listrik masyarakat meningkat", "penerbit": "Kementerian ESDM", "terbit": "2026-01-09", "url": "https://esdm.go.id/id/media-center/arsip-berita/kapasitas-pembangkit-naik-7-gw-akses-listrik-masyarakat-meningkat", "tingkat_bukti": "resmi" },
+    "spklu-kontan-2026": { "judul": "Kendaraan listrik melonjak, pembangunan SPKLU baru capai 61,1% dari target", "penerbit": "Kontan", "terbit": "2026-12-16", "url": "https://industri.kontan.co.id/news/kendaraan-listrik-melonjak-pembangunan-spklu-baru-capai-611-dari-target", "tingkat_bukti": "media" },
+    "desa-5758": { "judul": "Peningkatan akses listrik desa jadi prioritas pemerintah, menjangkau 1,2 juta rumah tangga", "penerbit": "Kementerian ESDM", "terbit": "2025-09-02", "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga", "tingkat_bukti": "resmi" },
     "spklu-databoks-2025": { "judul": "Stasiun pengisian daya kendaraan listrik Indonesia terkonsentrasi di Jawa (2025; sumber data Kementerian ESDM)", "penerbit": "Databoks Katadata", "terbit": null, "url": "https://databoks.katadata.co.id/utilitas/statistik/6a8f9b7fb72b7/stasiun-pengisian-daya-kendaraan-listrik-indonesia-terkonsentrasi-di-jawa-2025", "tingkat_bukti": "media" },
     "spklu-pulau-2025": { "judul": "3.700 EV charging stations have been built in Indonesia, Java still dominates (data PLN Maret 2025)", "penerbit": "KatadataOTO", "terbit": "2025-04-26", "url": "https://auto.katadata.co.id/car/3700-ev-charging-stations-have-been-built-in-indonesia-java-still-dominates-18765", "tingkat_bukti": "media" },
     "spklu-nataru-2025": { "judul": "PLN siagakan 4.516 SPKLU di 2.935 titik selama libur Nataru", "penerbit": "Bisnis.com", "terbit": "2025-12-24", "url": "https://ekonomi.bisnis.com/read/20251224/44/1939435/pln-siagakan-4516-spklu-di-2935-titik-selama-libur-nataru", "tingkat_bukti": "media" },
@@ -19,6 +21,7 @@
     "irena-gender-2025": { "judul": "Renewable Energy: A Gender Perspective, edisi kedua (Oktober 2025), diberitakan International Water Power", "penerbit": "IRENA (via International Water Power)", "terbit": "2026-01-20", "url": "https://www.waterpowermagazine.com/news/gender-gap-persists-across-global-renewable-energy-workforce-irena-report-finds/", "tingkat_bukti": "media" },
     "pln-srikandi-2024": { "judul": "Srikandi PLN: peran aktif keterlibatan perempuan dalam produktivitas kinerja perusahaan", "penerbit": "Klik Positif", "terbit": "2024-10-13", "url": "https://klikpositif.com/srikandi-pln-peran-aktif-keterlibatan-perempuan-dalam-produktivitas-kinerja-perusahaan", "tingkat_bukti": "media" }
   },
+  "konsumsi_kapita_2025": { "tahun": 2025, "kwh_per_kapita": 1584, "sumber_id": "esdm-kapita-2025" },
   "lokasi_belum_berlistrik": {
     "sumber_id": "esdm-lokasi-2026", "periode": "2026-07", "satuan": "lokasi (desa dan dusun; sumber tidak memisahkan)", "nasional": 10068,
     "wilayah": [
@@ -54,7 +57,8 @@
       { "periode": "2025-03", "jumlah": 3772, "ket": { "id": "PLN, roda empat", "en": "PLN, four-wheel" }, "sumber_id": "spklu-pulau-2025" },
       { "periode": "2025-12", "jumlah": 4516, "ket": { "id": "PLN siagakan Nataru, 2.935 titik", "en": "PLN on standby for year-end, 2,935 points" }, "sumber_id": "spklu-nataru-2025" },
       { "periode": "2025-12", "jumlah": 4778, "ket": { "id": "Data ESDM 2025 (Databoks)", "en": "ESDM data 2025 (Databoks)" }, "sumber_id": "spklu-databoks-2025" },
-      { "periode": "2026-04", "jumlah": 5037, "ket": { "id": "Ditjen EBTKE", "en": "Directorate General of EBTKE" }, "sumber_id": "spklu-2026" }
+      { "periode": "2026-04", "jumlah": 5037, "ket": { "id": "Ditjen EBTKE", "en": "Directorate General of EBTKE" }, "sumber_id": "spklu-2026" },
+      { "periode": "2026-11", "jumlah": 5887, "ket": { "id": "Ditjen Gatrik; ada juga laporan 5.677 unit", "en": "Directorate General of Electricity; 5,677 units were also reported" }, "sumber_id": "spklu-kontan-2026" }
     ],
     "pulau": { "sumber_id": "spklu-pulau-2025", "periode": "2025-03", "baris": [
       { "id": "jawa", "unit": 2667, "lokasi": 1645, "ket": { "id": "Jawa", "en": "Java" } },

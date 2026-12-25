@@ -6,6 +6,7 @@ import { esc, nanti, ikon, hantuHtml } from "/inti/umum.js";
 import { exHtml, tabTautan } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { khSisi } from "/inti/kh.js";
+import { barisRinci } from "/inti/agregat_proyek.js";
 import { sumberLipat, pil, num, saatBahasa, tampilGalat, muatData } from "/analisis.js";
 import { batang, dumbbell } from "/grafik.js";
 import { ikonTek } from "/inti/ikon_tek.js";
@@ -51,14 +52,16 @@ const bantu = (kunci, p) => `<p class="jm-bantu">${esc(t(kunci, p))}</p>`;
 const kesimpulan = (teks) => `<p class="jm-st-kes"><span class="jm-pil jm-pil-warn">${esc(t("st.hipotesis"))}</span> ${esc(teks)}</p>`;
 
 /* ---------- 1. kesenjangan target ---------- */
+const thnCapai = (v) => (v == null ? "-" : v > 2070 ? t("st.lewat2070") : String(v)); // proyeksi garis lurus puluhan tahun ke depan tidak ditulis sebagai tahun
 const namaTarget = (x) => `${x.dok} ${x.tahun}${x.ukuran === "primer" ? " " + t("st.bauran.primer") : ""}`;
 function eBauran() {
   const K = A.kes, b34 = K.bauran.find((x) => x.id === "ruptl-2034"), real = K.real, rukn = D.target.target.find((x) => x.id === "rukn-2025-pembangkitan").seri;
   const th = Array.from({ length: 20 }, (_, i) => 2015 + i), akhir = real.at(-1);
-  const reg = H.regresi(real.map((r) => r.tahun), real.map((r) => r.nilai));
+  const reg = H.ujung(real);
   const seri = [
-    { nama: t("st.bauran.s_real"), sorot: true, v: th.map((y) => real.find((r) => r.tahun === y)?.nilai ?? null) },
+    { nama: t("st.bauran.s_real"), v: th.map((y) => real.find((r) => r.tahun === y)?.nilai ?? null) },
     { nama: t("st.bauran.s_tren"), putus: true, v: th.map((y) => (y >= akhir.tahun ? reg.a + reg.b * y : null)) },
+    { nama: t("st.bauran.s_esdm"), sorot: true, v: th.map((y) => (y === K.esdm?.tahun ? K.esdm.nilai : null)) },
     { nama: t("st.bauran.s_rukn"), v: th.map((y) => rukn[y] ?? null) },
     { nama: t("st.bauran.s_ruptl"), v: th.map((y) => (y === 2034 ? b34.target : null)) },
   ];
@@ -70,10 +73,10 @@ function eBauran() {
     { k: "p", l: "st.c.perlu_poin", v: (x) => x.perlu_poin, f: (x) => n2(x.perlu_poin), num: true, est: true },
     { k: "e", l: "st.c.tren_poin", v: (x) => x.tren_poin, f: (x) => n2(x.tren_poin), num: true, est: true },
     { k: "k", l: "st.c.kali", v: (x) => x.kali, f: (x) => (x.kali == null ? "-" : n1(x.kali) + "x"), num: true, est: true },
-    { k: "y", l: "st.c.tahun_capai", v: (x) => x.tahun_capai, f: (x) => (x.tahun_capai == null ? "-" : x.tahun_capai), num: true, est: true },
-    { k: "l", l: "st.c.terlambat", v: (x) => x.terlambat, f: (x) => (x.terlambat == null ? "-" : n0(x.terlambat)), num: true, est: true },
+    { k: "y", l: "st.c.tahun_capai", v: (x) => x.tahun_capai, f: (x) => esc(thnCapai(x.tahun_capai)), num: true, est: true },
+    { k: "l", l: "st.c.terlambat", v: (x) => x.terlambat, f: (x) => (x.terlambat == null || x.tahun_capai > 2070 ? "-" : n0(x.terlambat)), num: true, est: true },
   ], K.bauran, 6);
-  const kes = t("st.bauran.kes", { target: pct(b34.target), tahun: b34.tahun, capai: b34.tahun_capai ?? "-", telat: b34.terlambat ?? "-" });
+  const kes = t(b34.tahun_capai > 2070 ? "st.bauran.kes_lewat" : "st.bauran.kes", { target: pct(b34.target), tahun: b34.tahun, capai: thnCapai(b34.tahun_capai), telat: b34.terlambat ?? "-" });
   return ex("bauran", "grafik", "bauran", {
     judul: hlHtml("st.bauran.judul", n2(b34.perlu_poin), { tren: n2(b34.tren_poin), tahun: b34.tahun }),
     isi: garisTip(th.map(String), seri, { d: 1, satuan: "%", label: t("st.bauran.grafik") }) + bantu("st.bauran.catatan") + tab + kesimpulan(kes),
@@ -89,11 +92,11 @@ function eKapasitas() {
     { k: "p", l: "st.c.perlu_mw", v: (x) => x.perlu_mw, f: (x) => n0(x.perlu_mw), num: true, est: true },
     { k: "h", l: "st.c.laju_hist", v: (x) => x.laju, f: (x) => n0(x.laju), num: true },
     { k: "k", l: "st.c.kali", v: (x) => x.kali, f: (x) => n1(x.kali) + "x", num: true, est: true },
-    { k: "y", l: "st.c.tahun_capai", v: (x) => x.tahun_capai, f: (x) => x.tahun_capai, num: true, est: true },
+    { k: "y", l: "st.c.tahun_capai", v: (x) => x.tahun_capai, f: (x) => esc(thnCapai(x.tahun_capai)), num: true, est: true },
   ], K.kapasitas, 6);
   return ex("kap", "kompas", "kap", {
     judul: hlHtml("st.kap.judul", n0(ru.perlu_mw), { kali: n1(ru.kali), laju: n0(ru.laju) }),
-    isi: grafik + bantu("st.kap.catatan") + tab + kesimpulan(t("st.kap.kes", { dok: `${ru.dok} ${ru.tahun}`, capai: ru.tahun_capai, kali: n1(ru.kali) })),
+    isi: grafik + bantu("st.kap.catatan") + tab,
     sumber: src("target", "tren"), csv: true,
   });
 }
@@ -108,11 +111,11 @@ function eTek() {
     { k: "b", l: "st.c.bernama", v: (x) => x.bernama_mw, f: (x) => n0(x.bernama_mw), num: true },
     { k: "p", l: "st.c.perlu_mw", v: (x) => x.perlu_mw, f: (x) => n0(x.perlu_mw), num: true, est: true },
     { k: "k", l: "st.c.kali", v: (x) => x.kali, f: (x) => (x.kali == null ? "-" : n1(x.kali) + "x"), num: true, est: true },
-    { k: "y", l: "st.c.tahun_capai", v: (x) => x.tahun_capai, f: (x) => (x.tahun_capai == null ? "-" : x.tahun_capai), num: true, est: true },
+    { k: "y", l: "st.c.tahun_capai", v: (x) => x.tahun_capai, f: (x) => esc(thnCapai(x.tahun_capai)), num: true, est: true },
   ], p, 5);
   return ex("tek", "tek-surya", "tek", {
     judul: hlHtml("st.tek.judul", tekL(t1.tek), { kali: n1(t1.kali) }),
-    isi: grafik + bantu("st.tek.catatan", { total: n0(K.ruptl_total_mw), nama: n0(K.bernama_total_mw), sisa: n0(K.tidak_terperinci_mw) }) + tab + kesimpulan(t("st.tek.kes", { tek: tekL(t1.tek), tahun: t1.tahun_capai, target: t1.tahun_target })),
+    isi: grafik + bantu("st.tek.catatan", { total: n0(K.ruptl_total_mw), nama: n0(K.bernama_total_mw), sisa: n0(K.tidak_terperinci_mw) }) + tab + kesimpulan(t("st.tek.kes", { tek: tekL(t1.tek), tahun: thnCapai(t1.tahun_capai), target: t1.tahun_target })),
     sumber: src("target", "ruptl", "tren"), csv: true,
   });
 }
@@ -374,7 +377,7 @@ function paramTemuan(f) {
     if (k === "tek") p[k] = tekL(p[k]);
     else if (typeof p[k] === "number") p[k] = Math.abs(p[k]) >= 1e6 ? usd(p[k]) : Number.isInteger(p[k]) && p[k] > 1900 && p[k] < 2200 ? String(p[k]) : num(p[k], Math.abs(p[k]) < 100 && !Number.isInteger(p[k]) ? 1 : 0);
   }
-  if (f.id === "bauran") { p.tren = n2(f.param.tren); p.real = pct(f.param.real); p.target = pct(f.param.target); }
+  if (f.id === "bauran") { p.capai = thnCapai(f.param.capai || null); p.tren = n2(f.param.tren); p.real = pct(f.param.real); p.target = pct(f.param.target); }
   if (f.id === "bumn") { p.dari = pct(f.param.dari, 0); p.ke = pct(f.param.ke, 0); }
   if (f.id === "celah_dana") { p.pangsa_mw = pct(f.param.pangsa_mw); p.pangsa_dana = pct(f.param.pangsa_dana); p.celah = usd(f.param.celah); p.total = usd(f.param.total); }
   if (f.id === "hhi") p.pangsa = pct(f.param.pangsa, 0);
@@ -407,7 +410,7 @@ function ubin() {
   const K = A.kes, ru = K.kapasitas.find((x) => x.id === "ruptl-2034-kapasitas"), b34 = K.bauran.find((x) => x.id === "ruptl-2034"), top = A.peta.top[0];
   khSisi("#stKh", { ubin: [
     { ikon: "kompas", nilai: n1(ru.kali) + "x", label: t("st.u1") },
-    { ikon: "linimasa", nilai: String(b34.tahun_capai ?? "-"), label: t("st.u2", { target: pct(b34.target), tahun: b34.tahun }) },
+    { ikon: "linimasa", nilai: thnCapai(b34.tahun_capai), label: t("st.u2", { target: pct(b34.target), tahun: b34.tahun }) },
     { ikon: "peringatan", nilai: n0(A.radar.per.tinggi.n), label: t("st.u3", { total: n0(A.radar.baris.length) }) },
     { ikon: "peta", nilai: n0(top.skor), label: t("st.u4", { prov: top.prov, tek: tekL(top.tek) }) },
   ] });
@@ -469,9 +472,11 @@ function pasang() {
 async function mulai() {
   $("stIsi").innerHTML = hantuHtml(4);
   try {
-    const nama = { target: "target", ruptl: "ruptl", proyek: "proyek", peluang: "peluang", kapasitas_tren: "kapasitas_tren", pendanaan: "pendanaan", pendanaan_int: "pendanaan_internasional", jetp: "jetp_cipp", keuangan_hijau: "keuangan_hijau", indeks: "indeks", berita: "berita", peristiwa: "peristiwa_ebt", rued: "rued", transisi: "transisi" };
+    const nama = { proyek_terpadu: "proyek_terpadu", target: "target", target_realisasi: "target_realisasi", ruptl: "ruptl", proyek: "proyek", peluang: "peluang", kapasitas_tren: "kapasitas_tren", pendanaan: "pendanaan", pendanaan_int: "pendanaan_internasional", jetp: "jetp_cipp", keuangan_hijau: "keuangan_hijau", indeks: "indeks", berita: "berita", peristiwa: "peristiwa_ebt", rued: "rued", transisi: "transisi" };
     const hasil = await Promise.all(Object.values(nama).map((n) => muatData(n + ".json")));
     Object.keys(nama).forEach((k, i) => (D[k] = hasil[i]));
+    // E-37: hitungan proyek memakai daftar terpadu yang sama dengan /proyek
+    D.proyek = { dibangun_pada: D.proyek_terpadu.dibangun_pada, baris: barisRinci(D.proyek_terpadu, D.proyek) };
     REF = { tahun: Number(D.target.meta.diperbarui.slice(0, 4)) };
     A = H.analisis(D, REF);
   } catch (e) { tampilGalat($("stIsi"), mulai); return; }

@@ -3,8 +3,9 @@
 //   node scripts/panen/baterai_ev_comtrade.mjs ambil   (jaringan, sekali) -> scratchpad/baterai-ev/
 //   node scripts/panen/baterai_ev.mjs [dir-mentah]       (offline) -> public/data/baterai_ev.json
 import fs from 'node:fs';
+import { bersih } from '../pipa/topik_bersih.mjs';
 import { fileURLToPath } from 'node:url';
-import { SUMBER, PEMAIN, KAPASITAS, KEBIJAKAN, ISU, HARGA, PENJUALAN, PENGISIAN, CELAH, TGL } from './baterai_ev_kurasi.mjs';
+import { SUMBER, PEMAIN, KAPASITAS, KEBIJAKAN, ISU, HARGA, PENJUALAN, PENGISIAN, CELAH, TGL, FASILITAS_TA } from './baterai_ev_kurasi.mjs';
 import { HS_TAMBAH, ringkas, DIR_BAWAAN } from './baterai_ev_comtrade.mjs';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
@@ -21,7 +22,8 @@ export const TAHAP = [
 ];
 
 /** Murni: gabungkan kurasi + ringkasan Comtrade jadi berkas. Mengembalikan {data, galat}. */
-export function bangun({ org, hilirisasi, dagang, mitraRef }) {
+export function bangun(x) { const r = bangunMentah(x); return { ...r, data: bersih(r.data) }; }
+function bangunMentah({ org, hilirisasi, dagang, mitraRef }) {
   const galat = [];
   const orgAda = new Set((org?.baris || []).map((b) => b.id));
   const hiliIds = new Set((hilirisasi?.baris || []).map((b) => b.id));
@@ -46,18 +48,20 @@ export function bangun({ org, hilirisasi, dagang, mitraRef }) {
   return {
     data: {
       lapis: 'publik', dibangun_pada: TGL, sumber: SUMBER.map(({ ...s }) => s),
-      tahap, kebijakan: KEBIJAKAN.map((k) => ({ ...k, tingkat_bukti: 'media', tanggal: TGL })), harga: HARGA, penjualan: PENJUALAN, pengisian: PENGISIAN,
+      tahap, kebijakan: KEBIJAKAN.map((k) => ({ ...k, tingkat_bukti: 'media', tanggal: TGL })), fasilitas_ta: FASILITAS_TA, harga: HARGA, penjualan: PENJUALAN, pengisian: PENGISIAN,
       dagang: { hs: HS_TAMBAH, baris: dagang.map((d) => ({ ...d, sumber_id: 's-comtrade', tingkat_bukti: 'resmi' })), mitra: [...pakai].filter((k) => peta.has(k)).map((k) => peta.get(k)) },
       neraca: { param: { kwh_bev: 45, kwh_motor: 2, kwh_hybrid: 1.5 }, skenario_bess_gwh: [{ k: 'tanpa', gwh: 0 }, { k: 'bali', gwh: 3.3 }, { k: 'pln100', gwh: 82.5 }], skenario_sel: [{ k: 'hli', gwh: 10 }, { k: 'hli-catl1', gwh: 16.9 }, { k: 'hli-catl2', gwh: 25 }], catatan: 'Hipotesis: kWh per kendaraan adalah asumsi, bukan angka sumber.' },
       sumber_comtrade: { id: 's-comtrade', judul: 'UN Comtrade, impor dan ekspor Indonesia (pelapor 360) menurut HS 6 digit, API publik /preview', penerbit: 'United Nations Statistics Division (UN Comtrade)', url: 'https://comtradeapi.un.org', tingkat_bukti: 'resmi', tanggal_ambil: TGL },
-      meta: { diperbarui: TGL, celah: [...CELAH.map((c) => c.id), { id: 'HS 8711.60 (motor listrik) gagal diambil: Comtrade membalas 403 sehingga panen dihentikan sesuai aturan; seri HS 8703.80 untuk mobil sudah ada.', en: 'HS 8711.60 (e-motorcycles) could not be fetched: Comtrade returned 403 and harvesting stopped per policy; the HS 8703.80 car series is present.' }] },
+      meta: { diperbarui: TGL, celah: [...CELAH.map((c) => c.id), { id: 'Data impor dan ekspor HS 8711.60 (motor listrik) belum tersedia; seri HS 8703.80 untuk mobil sudah ada.', en: 'Trade data for HS 8711.60 (e-motorcycles) is not yet available; the HS 8703.80 car series is present.' }] },
     }, galat,
   };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dagang = ringkas(process.argv[2] || DIR_BAWAAN);
+  const lama = baca('public/data/baterai_ev.json').dagang; // tanpa unduhan mentah Comtrade, seri dagang yang sudah ada dipertahankan
   const { data, galat } = bangun({ org: baca('public/data/organisasi.json'), hilirisasi: baca('public/data/hilirisasi.json'), dagang, mitraRef: baca('data/dagang_komponen/mitra.json').results });
   if (galat.length) { console.error(galat.join('\n')); process.exit(1); }
+  if (!data.dagang.baris.length) data.dagang = lama;
   fs.writeFileSync(AKAR + 'public/data/baterai_ev.json', JSON.stringify(data) + '\n');
   console.log('tahap', data.tahap.length, 'dagang', data.dagang.baris.length, 'mitra', data.dagang.mitra.length, 'ukuran', JSON.stringify(data).length);
 }

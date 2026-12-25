@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-07",
+ "diperbarui": "2026-12-25",
  "fasilitas": [
   {
    "id": "f_tmai_sel",
@@ -24,24 +24,12 @@
    "tkdn": null,
    "pemilik": "Trina Solar; PT PLN Indonesia Power Renewables; PT Dian Swastatika Sentosa",
    "negara_investor": "Tiongkok",
-   "catatan": "Pabrik sel dan modul terintegrasi pertama di Indonesia (TOPCon), KEK Kendal; investasi Rp1,5 triliun; rencana naik ke 3 GW dalam 2-3 tahun; modulnya sudah tercatat di daftar DJEBTKE.",
+   "catatan": "Pabrik sel dan modul terintegrasi (TOPCon) di Kawasan Industri Kendal; kapasitas 1 GW per tahun, investasi lebih dari Rp1,5 triliun.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/4911013/menperin-meresmikan-pabrik-panel-surya-terbesar-di-indonesia",
-     "media": "ANTARA",
+     "url": "https://www.industry.co.id/read/142699/resmikan-pabrik-di-kawasan-industri-kendal-tmai-siap-produksi-panel-surya-terbesar-di-indonesia",
+     "media": "Industry.co.id",
      "tanggal": "2025-06-19",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/5037269/menteri-bahlil-datangi-perusahaan-solar-pv-untuk-realisasi-plts-100-gw",
-     "media": "ANTARA",
-     "tanggal": "2025-08-14",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/4800125/pln-indonesia-power-perkuat-industri-plts-dari-hulu-hingga-hilir",
-     "media": "ANTARA",
-     "tanggal": "2025-04-28",
      "tingkat_bukti": "media"
     }
    ]
@@ -52,10 +40,7 @@
    "perusahaan_id": "p_1caeeedd8b",
    "merek": "SEG Solar",
    "komponen": [
-    "ingot",
-    "wafer",
-    "sel surya",
-    "modul surya"
+    "sel surya"
    ],
    "lokasi": {
     "kota": "Batang",
@@ -64,32 +49,20 @@
     "lng": 109.73,
     "koordinat_perkiraan": true
    },
-   "kapasitas": 5000,
+   "kapasitas": 2000,
    "satuan": "MWp/tahun",
-   "status": "konstruksi",
+   "status": "beroperasi",
    "pasar": null,
-   "tahun_mulai": 2024,
+   "tahun_mulai": 2025,
    "tkdn": null,
    "pemilik": "SEG Solar Inc.; ATW Group (mitra Indonesia)",
    "negara_investor": "Amerika Serikat",
-   "catatan": "Rencana 5 GW ingot-wafer, 5 GW sel, 5 GW modul di KITB/Grand Batang City; fase 1: 5 GW sel (10 lini TOPCon) + 3 GW modul, target Q2 2025; investasi US$500 juta (Rp5 triliun) di lahan 40 ha. Status terakhir fase 1 belum terverifikasi. Pabrik modul SEG ada di daftar DJEBTKE (2.000 MWp).",
+   "catatan": "Tahap pertama sel surya 2 GW per tahun mulai produksi komersial (diberitakan Mei 2025); rencana sel diperbesar menjadi 5 GW, ditambah ingot, wafer, dan modul.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/4370775/seg-solar-mulai-bangun-kawasan-industri-fotovoltaik-terintegrasi-dan-terbesar-di-indonesia",
-     "media": "ANTARA/PRNewswire",
-     "tanggal": "2024-10-02",
-     "tingkat_bukti": "kata-pihak"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/4106301/seg-solar-dan-grand-batang-city-resmikan-perjanjian-pemanfaatan-tanah-industri-untuk-kawasan-industri-pv",
-     "media": "ANTARA/PRNewswire",
-     "tanggal": "2024-05-16",
-     "tingkat_bukti": "kata-pihak"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/4367439/bkpm-sebut-pabrik-seg-solar-di-kitb-dorong-pemanfaatan-energi-bersih",
-     "media": "ANTARA",
-     "tanggal": "2024-09-30",
+     "url": "https://www.pv-tech.org/seg-solar-commissions-2gw-cell-manufacturing-facility-indonesia/",
+     "media": "PV Tech",
+     "tanggal": "2025-05-12",
      "tingkat_bukti": "media"
     }
    ]
@@ -118,13 +91,13 @@
    "tkdn": null,
    "pemilik": "Gstar",
    "negara_investor": "Tiongkok",
-   "catatan": "Groundbreaking Mei 2024; 182 mm dan 210 mm; target produksi akhir 2024; lahan 60.000 m2. Rilis hanya menyebut 'Jakarta, Indonesia' (baris dateline), lokasi pabrik tidak terkonfirmasi, jadi dikosongkan. Status terkini belum terverifikasi.",
+   "catatan": "Peletakan batu pertama diumumkan April 2024; 3 GW penarikan kristal dan 3 GW pemotongan wafer di Jakarta, semula ditargetkan berproduksi akhir 2024. Status terkini belum terverifikasi.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/4090908/gstar-umumkan-langkah-strategis-peletakan-batu-pertama-pabrik-silicon-wafer-di-indonesia",
-     "media": "ANTARA/PRNewswire",
-     "tanggal": "2024-05-06",
-     "tingkat_bukti": "kata-pihak"
+     "url": "https://www.pv-magazine.com/2024/04/30/gstar-working-on-3-gw-silicon-wafer-factory-in-indonesia/",
+     "media": "pv magazine",
+     "tanggal": "2024-04-30",
+     "tingkat_bukti": "media"
     }
    ]
   },
@@ -151,13 +124,13 @@
    "tkdn": null,
    "pemilik": "Yingfa Ruineng",
    "negara_investor": "Tiongkok",
-   "catatan": "Sel N-type TOPCon 7,5 GW; basis manufaktur pertama Yingfa di luar negeri; hub pasokan Asia Tenggara dan Timur Tengah sekaligus untuk TKDN lokal. Rilis hanya menyebut acara di Jakarta; lokasi pabrik tidak disebut.",
+   "catatan": "Sel N-type TOPCon 7,5 GW; basis manufaktur pertama Yingfa di luar negeri. Sumber tidak menyebut lokasi pabrik maupun tanggal mulai produksi.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/5828235/yingfa-perkuat-manufaktur-sel-surya-di-indonesia-dengan-kapasitas-produksi-75-gw-dukung-rantai-pasok-lokal-dan-regulasi-tkdn",
-     "media": "ANTARA/PRNewswire",
+     "url": "http://www.pv-magazine.com/2026/11/03/yingfa-ruineng-establishes-7-5-gw-pv-manufacturing-plant-in-indonesia/",
+     "media": "pv magazine",
      "tanggal": "2026-11-03",
-     "tingkat_bukti": "kata-pihak"
+     "tingkat_bukti": "media"
     }
    ]
   },
@@ -184,24 +157,12 @@
    "tkdn": null,
    "pemilik": "Xinyi Group (Hong Kong)",
    "negara_investor": "Tiongkok/Hong Kong",
-   "catatan": "KEK JIIPE; PGN pasok gas 18 BBTUD (Agu 2024); produk diekspor ke 45 negara, serapan kerja lokal 70 persen (Menperin, Okt 2026). Kapasitas kaca tidak disebut.",
+   "catatan": "Kaca panel surya di Kawasan Ekonomi Khusus Gresik JIIPE; dipasok gas PGN 18 BBTUD (Agustus 2024). Kapasitas kaca belum tersedia.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/4262787/pgnpasok-gas-bumi-18-bbtudke-industri-panel-surya-di-gresik",
-     "media": "ANTARA",
+     "url": "https://industri.kontan.co.id/news/pgn-pasok-gas-18-bbtud-ke-pt-xinyi-solar-indonesia",
+     "media": "Kontan",
      "tanggal": "2024-08-15",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/5791489/menperin-tekankan-penataan-sdm-di-kawasan-industri-gresik",
-     "media": "ANTARA",
-     "tanggal": "2026-10-16",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/5790837/menperin-jiipe-berkontribusi-tingkatkan-aktivitas-ekonomi-gresik",
-     "media": "ANTARA",
-     "tanggal": "2026-10-16",
      "tingkat_bukti": "media"
     }
    ]
@@ -229,19 +190,13 @@
    "tkdn": null,
    "pemilik": "Xinyi Group",
    "negara_investor": "Tiongkok/Hong Kong",
-   "catatan": "MoU 28 Jul 2023 dengan BKPM; investasi US$11,5-11,6 miliar, 10 proyek (hilirisasi pasir kuarsa, kaca, panel surya); sekitar 95 persen untuk ekspor (Bahlil). Terhambat konflik lahan Rempang 2023; status terkini belum terverifikasi.",
+   "catatan": "Kerja sama 28 Juli 2023, komitmen investasi US$11,6 miliar di Pulau Rempang. Terhambat persoalan lahan; status terkini belum terverifikasi.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/3656814/jokowi-gaet-investasi-115-miliar-dolar-as-dari-industri-kaca-china",
-     "media": "ANTARA",
+     "url": "https://setkab.go.id/en/indonesia-establishes-cooperation-with-chinese-glass-giant/",
+     "media": "Sekretariat Kabinet",
      "tanggal": "2023-07-28",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/3752781/bahlil-investasi-116-miliar-dolar-as-di-rempang-proyek-besar",
-     "media": "ANTARA",
-     "tanggal": "2023-10-02",
-     "tingkat_bukti": "media"
+     "tingkat_bukti": "resmi"
     }
    ]
   },
@@ -266,11 +221,11 @@
    "tkdn": null,
    "pemilik": null,
    "negara_investor": null,
-   "catatan": "Groundbreaking 8 Okt 2026 di Indonesia Weda Bay Industrial Park; berita hanya menyebut nama proyek (komponen tidak dijelaskan). Total tujuh groundbreaking IWIP senilai US$10,2 miliar.",
+   "catatan": "Peletakan batu pertama 8 Oktober 2026 di Indonesia Weda Bay Industrial Park; komponen yang akan dibuat belum dijelaskan.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/5776614/prabowo-luncurkan-ekspor-perdana-baterai-ev-dan-11-proyek-di-iwip",
-     "media": "ANTARA",
+     "url": "https://katadata.co.id/amp/berita/nasional/6ac755d6b8d63/prabowo-saksikan-ekspor-perdana-baterai-ev-dan-7-proyek-baru-di-kawasan-iwip",
+     "media": "Katadata",
      "tanggal": "2026-10-08",
      "tingkat_bukti": "media"
     }
@@ -302,8 +257,8 @@
    "catatan": "Pabrik sel baterai EV pertama Indonesia, diresmikan 3 Jul 2024; LG dilaporkan mundur dari konsorsium Apr 2025, pabrik HLI tetap beroperasi (Hyundai).",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/4791589/hyundai-sebut-pabrik-baterai-ev-hli-tetap-beroperasi-meski-lg-mundur",
-     "media": "ANTARA",
+     "url": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+     "media": "Katadata",
      "tanggal": "2025-04-24",
      "tingkat_bukti": "media"
     }
@@ -334,24 +289,12 @@
    "tkdn": null,
    "pemilik": "Indonesia Battery Corporation (MIND ID/Danantara); konsorsium CATL-Brunp-Lygend",
    "negara_investor": "Tiongkok",
-   "catatan": "Kawasan Artha Industrial Hills; fase 1 6,9 GWh, fase 2 total 15 GWh; investasi sekitar Rp7 triliun; produk baterai EV dan energy storage; mulai beroperasi bertahap per Agu 2026, peresmian menunggu jadwal Presiden.",
+   "catatan": "Kawasan Artha Industrial Hills, Karawang; diresmikan 9 Desember 2026 dengan tahap pertama 6,9 GWh per tahun, total direncanakan 15 GWh.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/5705060/esdm-sebut-pembangunan-pabrik-baterai-ev-di-karawang-sudah-rampung",
-     "media": "ANTARA",
-     "tanggal": "2026-08-21",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/5390942/pabrik-baterai-ev-di-karawang-ditargetkan-mulai-operasi-pada-q3-2026",
-     "media": "ANTARA",
-     "tanggal": "2026-02-02",
-     "tingkat_bukti": "media"
-    },
-    {
-     "url": "https://www.antaranews.com/berita/5356533/battery-manufacture-selesai-diinstalasi-wujudkan-ekosistem-baterai-terintegrasi-di-indonesia",
-     "media": "ANTARA",
-     "tanggal": "2026-01-16",
+     "url": "https://www.pv-magazine-australia.com/2026/12/14/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia/",
+     "media": "pv magazine Australia",
+     "tanggal": "2026-12-14",
      "tingkat_bukti": "media"
     }
    ]
@@ -382,8 +325,8 @@
    "catatan": "Satu dari empat proyek IWIP yang memasuki tahap komersial pada 8 Okt 2026, bersamaan ekspor perdana baterai EV; kapasitas dan investor tidak disebut dalam berita.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/5776614/prabowo-luncurkan-ekspor-perdana-baterai-ev-dan-11-proyek-di-iwip",
-     "media": "ANTARA",
+     "url": "https://katadata.co.id/amp/berita/nasional/6ac755d6b8d63/prabowo-saksikan-ekspor-perdana-baterai-ev-dan-7-proyek-baru-di-kawasan-iwip",
+     "media": "Katadata",
      "tanggal": "2026-10-08",
      "tingkat_bukti": "media"
     }
@@ -416,9 +359,9 @@
    "catatan": "Kerangka kerja sama 30 Jan 2026; Bahlil: dirancang juga untuk baterai penyimpan PLTS (program 100 GW). Lokasi dan kapasitas belum diumumkan di berita ini.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/5386382/menteri-bahlil-proyek-baterai-konsorsium-huayou-dukung-100-gw-plts",
-     "media": "ANTARA",
-     "tanggal": "2026-01-30",
+     "url": "https://www.marklines.com/en/news/339693",
+     "media": "MarkLines",
+     "tanggal": "2026-02-09",
      "tingkat_bukti": "media"
     }
    ]
@@ -449,9 +392,9 @@
    "catatan": "Produksi tahap 1 dimulai 8 Okt 2024 di Kendal Industrial Park; berita menyebut pasokan baterai LFP global, bukan sel jadi.",
    "sumber": [
     {
-     "url": "https://www.antaranews.com/berita/4386582/konsorsium-indonesia-china-mulai-produksi-baterai-lfp",
-     "media": "ANTARA",
-     "tanggal": "2024-10-09",
+     "url": "https://finance.detik.com/energi/d-7577643/luhut-resmikan-pabrik-lfp-rp-5-46-t-di-kip-kendal",
+     "media": "detikFinance",
+     "tanggal": "2024-10-08",
      "tingkat_bukti": "media"
     }
    ]
@@ -462,8 +405,8 @@
    "label": "Kemenperin: 33 pabrikan modul, 4,3 GW/tahun",
    "nilai_mwp": 4300,
    "sumber": {
-    "url": "https://www.antaranews.com/berita/4735373/kemenperin-perkuat-industri-modul-surya-dukung-elektrifikasi-ebt",
-    "media": "ANTARA",
+    "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/67e2539a7055d/kemenperin-ri-punya-33-pabrik-panel-surya-tapi-masih-dalam-tahap-perakitan",
+    "media": "Katadata",
     "tanggal": "2025-03-25",
     "tingkat_bukti": "media"
    }
@@ -472,37 +415,36 @@
    "label": "Kemenko Perekonomian: 34 pabrikan modul, 10.994 MWp/tahun",
    "nilai_mwp": 10994,
    "sumber": {
-    "url": "https://www.antaranews.com/berita/5764577/pemerintah-tarif-as-114-persen-buka-peluang-pasar-panel-surya-lokal",
-    "media": "ANTARA",
-    "tanggal": "2026-09-30",
+    "url": "https://rri.co.id/en/business/2776462/indonesia-seeks-domestic-demand-as-us-solar-tariffs-reach-114-percent",
+    "media": "RRI",
+    "tanggal": "2026-10-01",
     "tingkat_bukti": "media"
    }
   }
  ],
  "tarif_as": [
   {
-   "isi": "Departemen Perdagangan AS menetapkan bea masuk imbalan sementara 86-143 persen atas panel surya Indonesia (Laos 81, India 125,87 persen).",
+   "isi": "Perintah bea masuk antidumping AS atas sel surya Indonesia, India, dan Laos terbit 9 November 2026. Indonesia 94,36 persen untuk semua eksportir; India 123,04 persen; Laos 65,76 persen.",
    "sumber": {
-    "url": "https://www.antaranews.com/berita/5438654/panel-surya-ri-hingga-india-dikenakan-tarif-ratusan-persen-oleh-as",
-    "media": "ANTARA",
-    "tanggal": "2026-02-26",
-    "tingkat_bukti": "media"
+    "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22825/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-lao-peoples",
+    "media": "Federal Register AS",
+    "tanggal": "2026-11-09",
+    "tingkat_bukti": "resmi"
    }
   },
   {
-   "isi": "Wamen ESDM: panel yang kena tarif tinggi adalah panel yang tidak diproduksi di Indonesia, hanya dilabeli/transhipment.",
+   "isi": "Perintah bea masuk imbalan AS terbit bersamaan. Indonesia 73,20 persen untuk umumnya eksportir (termasuk REC Solar Energy Indonesia) dan 173,70 persen khusus Blue Sky Solar Indonesia; India 126,09 persen; Laos 82,03 persen (Vietnam Sunergy 153,67 persen).",
    "sumber": {
-    "url": "https://www.antaranews.com/berita/5441786/esdm-perjuangkan-panel-surya-produksi-dalam-negeri-tak-kena-tarif-as",
-    "media": "ANTARA",
-    "tanggal": "2026-02-27",
-    "tingkat_bukti": "media"
+    "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22824/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-india-indonesia",
+    "media": "Federal Register AS",
+    "tanggal": "2026-11-09",
+    "tingkat_bukti": "resmi"
    }
   }
  ],
  "celah": [
-  "Nama dan kapasitas pabrik Batam (ekspor AS) tidak dapat ditelusuri dari berita yang diizinkan robots; hanya daftar DJEBTKE.",
-  "Belum ada sumber terverifikasi untuk: polisilikon, EVA/backsheet, frame aluminium, inverter, mounting, kabel DC, pak BESS di luar CATIB.",
-  "Lokasi Gstar dan BCI/Yingfa tidak disebut sumber.",
-  "Situs resmi (PV Tech, IESR, Kemenperin, Bisnis) 403/502 atau memblok; Kontan/Kompas melarang alat otomatis."
+  "Nama dan kapasitas pabrik Batam yang mengekspor ke AS belum tersedia; hanya tercatat di daftar DJEBTKE.",
+  "Belum ada sumber terverifikasi untuk polisilikon, EVA atau backsheet, bingkai aluminium, inverter, penyangga, kabel DC, dan paket baterai penyimpan di luar CATIB.",
+  "Lokasi pabrik Gstar dan BCI (Yingfa) belum disebut sumber."
  ]
 }

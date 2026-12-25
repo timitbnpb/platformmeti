@@ -349,13 +349,7 @@
      }
     }
    ],
-   "dipakai_di": [
-    {
-     "berkas": "lembar_fakta.json",
-     "jalur": "lembar.[ref=bayu].angka.[id=pembangkitan].nilai",
-     "desimal": 2
-    }
-   ]
+   "dipakai_di": []
   },
   {
    "id": "kapasitas-surya-2025",
@@ -384,18 +378,93 @@
       "berkas": "kapasitas_tren.json",
       "jalur": "baris.[tahun=2025;teknologi=surya].kapasitas_mw"
      }
+    },
+    {
+     "id": "lakin-ebtke",
+     "nilai": 1494,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-12-25",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "target.json",
+      "jalur": "kapasitas_ebt.[tahun=2025].surya_mw"
+     }
     }
    ],
    "dipakai_di": [
     {
      "berkas": "kapasitas_tren.json",
      "jalur": "baris.[tahun=2025;teknologi=surya].kapasitas_mw",
-     "desimal": 2
+     "desimal": 0
     },
     {
      "berkas": "proyek_rekon.json",
      "jalur": "kapasitas.surya.nasional_mw",
-     "desimal": 2
+     "desimal": 0
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-bayu-2025",
+   "nama": {
+    "id": "Kapasitas terpasang bayu Indonesia 2025",
+    "en": "Installed capacity wind Indonesia 2025"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 152.3,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2025;teknologi=bayu].kapasitas_mw"
+     }
+    },
+    {
+     "id": "lakin-ebtke",
+     "nilai": 152,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-12-25",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "target.json",
+      "jalur": "kapasitas_ebt.[tahun=2025].bayu_mw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2025;teknologi=bayu].kapasitas_mw",
+     "desimal": 0
     }
    ]
   },
@@ -426,18 +495,37 @@
       "berkas": "kapasitas_tren.json",
       "jalur": "baris.[tahun=2025;teknologi=air].kapasitas_mw"
      }
+    },
+    {
+     "id": "lakin-ebtke",
+     "nilai": 7587,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-12-25",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "target.json",
+      "jalur": "kapasitas_ebt.[tahun=2025].hidro_mw"
+     }
     }
    ],
    "dipakai_di": [
     {
      "berkas": "kapasitas_tren.json",
      "jalur": "baris.[tahun=2025;teknologi=air].kapasitas_mw",
-     "desimal": 2
+     "desimal": 0
     },
     {
      "berkas": "proyek_rekon.json",
      "jalur": "kapasitas.hidro.nasional_mw",
-     "desimal": 2
+     "desimal": 0
     }
    ]
   },
@@ -468,17 +556,155 @@
       "berkas": "kapasitas_tren.json",
       "jalur": "baris.[tahun=2025;teknologi=panas_bumi].kapasitas_mw"
      }
+    },
+    {
+     "id": "lakin-ebtke",
+     "nilai": 2744,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-12-25",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "target.json",
+      "jalur": "kapasitas_ebt.[tahun=2025].panas_bumi_mw"
+     }
     }
    ],
    "dipakai_di": [
     {
      "berkas": "kapasitas_tren.json",
      "jalur": "baris.[tahun=2025;teknologi=panas_bumi].kapasitas_mw",
-     "desimal": 2
+     "desimal": 0
     },
     {
      "berkas": "proyek_rekon.json",
      "jalur": "kapasitas.panas-bumi.nasional_mw",
+     "desimal": 0
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-ebt-2025",
+   "nama": {
+    "id": "Kapasitas terpasang energi terbarukan Indonesia 2025",
+    "en": "Installed renewable capacity Indonesia 2025"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "lakin-ebtke",
+     "nilai": 15162,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-12-25",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "target.json",
+      "jalur": "kapasitas_ebt.[tahun=2025].total_ebt_mw"
+     }
+    },
+    {
+     "id": "irena",
+     "nilai": 15180.34,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2025;teknologi=total_ebt].kapasitas_mw"
+     }
+    },
+    {
+     "id": "heesi",
+     "nilai": 15652,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "angka_kunci.json",
+     "jalur": "angka.[id=kapasitas_terbarukan].nilai",
+     "desimal": 0
+    }
+   ]
+  },
+  {
+   "id": "bauran-primer-2025",
+   "nama": {
+    "id": "Bauran energi terbarukan (energi primer) Indonesia 2025",
+    "en": "Renewable primary energy share Indonesia 2025"
+   },
+   "satuan": "%",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "lakin-ebtke",
+     "nilai": 15.75,
+     "satuan": "%",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-12-25",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     }
+    },
+    {
+     "id": "energy-institute",
+     "nilai": 10.95,
+     "satuan": "%",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://github.com/owid/energy-data",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "angka_kunci.json",
+     "jalur": "angka.[id=bauran_energi_primer].nilai",
      "desimal": 2
     }
    ]

@@ -89,12 +89,12 @@
  ],
  "penting": [
   {
-   "id": "PP 40/2025 menempatkan nuklir bukan opsi terakhir; target PLTN pertama 2032 sampai 2034, tetapi belum ada izin tapak per Agustus 2025.",
-   "en": "PP 40/2025 places nuclear as no longer a last resort; the first plant is targeted for 2032 to 2034, but no site permit existed as of August 2025."
+   "id": "PP 40/2025 menempatkan nuklir bukan opsi terakhir; target PLTN pertama 2032 sampai 2034, tetapi belum ada izin tapak.",
+   "en": "PP 40/2025 places nuclear as no longer a last resort; the first plant is targeted for 2032 to 2034, but no site permit has been issued."
   },
   {
-   "id": "Satu-satunya pemohon yang diketahui, Thorcon di Pulau Gelasa, baru memegang persetujuan evaluasi tapak Bapeten dan menghadapi penolakan lokal.",
-   "en": "The only known applicant, Thorcon on Gelasa Island, holds only a Bapeten site evaluation approval and faces local opposition."
+   "id": "Dua pengusul, Thorcon di Pulau Gelasa dan PLN Nusantara Power di Teluk Menggris (Bangka Barat), baru memegang persetujuan evaluasi tapak Bapeten, bukan izin tapak. Rencana di Gelasa menghadapi penolakan lokal.",
+   "en": "Two applicants, Thorcon on Gelasa Island and PLN Nusantara Power at Teluk Menggris (West Bangka), hold only Bapeten site evaluation approvals, not site permits. The Gelasa plan faces local opposition."
   },
   {
    "id": "Dunia menunjukkan dua jalan: Barakah selesai tepat dengan kontrak harga tetap, sedangkan Bataan mangkrak dan proyek SMR NuScale dibatalkan.",
@@ -122,7 +122,7 @@
    "bukti": "resmi"
   },
   "ruptl": {
-   "judul": "RUPTL PT PLN (Persero) 2025-2034, baris PLTN Tersebar (public/data/proyek.json, pj_0220)",
+   "judul": "RUPTL PT PLN (Persero) 2025-2034, baris PLTN Tersebar (pj_0220)",
    "penerbit": "PT PLN (Persero); disahkan Kementerian ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
    "tanggal": "2026-11-07",
@@ -161,6 +161,14 @@
    "tahun": 2025,
    "bukti": "media"
   },
+  "plnnp_mentok": {
+   "judul": "Bapeten Setujui Evaluasi Tapak PLTN di Bangka, PLN NP Usung Reaktor SMR 250 MWe (27 November 2026)",
+   "penerbit": "Investortrust",
+   "url": "https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe",
+   "tanggal": "2026-11-27",
+   "tahun": 2026,
+   "bukti": "media"
+  },
   "mongabay_gelasa": {
    "judul": "Tuai Kritik, Bagaimana Perkembangan PLTN di Pulau Gelasa? (23 Feb 2025)",
    "penerbit": "Mongabay Indonesia",
@@ -170,7 +178,7 @@
    "bukti": "media"
   },
   "tapak_kontan": {
-   "judul": "Thorcon Persiapkan Izin Tapak untuk PLTN di Pulau Kelasa, Bangka Belitung (hanya judul dibaca)",
+   "judul": "Thorcon Persiapkan Izin Tapak untuk PLTN di Pulau Kelasa, Bangka Belitung (belum diverifikasi)",
    "penerbit": "Kontan",
    "url": "https://industri.kontan.co.id/news/thorcon-persiapkan-izin-tapak-untuk-pltn-di-pulau-kelasa-bangka-belitung",
    "tanggal": "2026-11-08",
@@ -178,7 +186,7 @@
    "bukti": "media"
   },
   "brin_sdm": {
-   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, dari ringkasan hasil pencarian)",
+   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, belum diverifikasi)",
    "penerbit": "Katadata",
    "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/66a736d696b88/peneliti-sebut-sdm-indonesia-sudah-mumpuni-bangun-pembangkit-nuklir",
    "tanggal": "2026-11-08",
@@ -186,7 +194,7 @@
    "bukti": "media"
   },
   "rsg": {
-   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; dari ringkasan hasil pencarian)",
+   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; belum diverifikasi)",
    "penerbit": "Wikipedia (merujuk laporan BATAN)",
    "url": "https://en.wikipedia.org/wiki/Reaktor_Serba_Guna_G.A._Siwabessy",
    "tanggal": "2026-11-08",
@@ -195,7 +203,7 @@
    "lisensi": "CC BY-SA 4.0"
   },
   "brin_bbn": {
-   "judul": "BRIN Revitalisasi Fasilitas Bahan Bakar Nuklir untuk Menjamin Operasi Reaktor RSG-GAS (Mar 2026; hanya judul dibaca)",
+   "judul": "BRIN Revitalisasi Fasilitas Bahan Bakar Nuklir untuk Menjamin Operasi Reaktor RSG-GAS (Mar 2026; belum diverifikasi)",
    "penerbit": "RRI",
    "url": "https://rri.co.id/makassar/berita-lain/2297760/brin-revitalisasi-fasilitas-bahan-bakar-nuklir-untuk-menjamin-operasi-reaktor-rs",
    "tanggal": "2026-11-08",
@@ -227,7 +235,7 @@
    "bukti": "media"
   },
   "nuscale2": {
-   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar dari ringkasan hasil pencarian)",
+   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar, belum diverifikasi)",
    "penerbit": "E&E News",
    "url": "https://www.eenews.net/articles/nuscale-cancels-first-of-a-kind-nuclear-project-as-costs-surge/",
    "tanggal": "2026-11-08",
@@ -243,7 +251,7 @@
    "bukti": "resmi"
   },
   "owid": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), baris ASEAN (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), baris ASEAN",
    "penerbit": "Ember via Our World in Data",
    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
    "tanggal": "2026-11-08",
@@ -252,9 +260,9 @@
    "lisensi": "CC BY 4.0"
   },
   "direktori": {
-   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)",
+   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -284,6 +292,14 @@
    "tahun": 2026,
    "bukti": "via-pihak-ketiga",
    "lisensi": "CC BY-SA 4.0"
+  },
+  "enerdata_vn": {
+   "judul": "Vietnam approves agreement for 2.4 GW Ninh Thuan 1 nuclear power plant (27 Agustus 2026)",
+   "penerbit": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/vietnam-approves-agreement-24-gw-ninh-thuan-1-nuclear-power-plant.html",
+   "tanggal": "2026-11-08",
+   "tahun": 2026,
+   "bukti": "media"
   },
   "vnnuk": {
    "judul": "Nuclear power in Vietnam (rencana ditangguhkan November 2016; 2022 menteri menyebut nuklir tren tak terelakkan)",
@@ -368,7 +384,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -378,13 +394,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -392,9 +408,9 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -406,7 +422,8 @@
    "sumber": [
     "den26",
     "ibp25",
-    "detik_tapak"
+    "detik_tapak",
+    "plnnp_mentok"
    ],
    "butir": [
     {
@@ -426,8 +443,8 @@
       "en": "Is there a site permit yet?"
      },
      "j": {
-      "id": "Belum per 12 Agu 2025: Bapeten baru menerbitkan persetujuan evaluasi tapak untuk Thorcon 500 di Pulau Kelasa, dan Direktur Jenderal EBTKE menyatakan belum ada yang menerima izin tapak.",
-      "en": "Not as of 12 Aug 2025: Bapeten has only issued a site evaluation approval for Thorcon 500 on Kelasa Island, and the EBTKE director general said no one has received a site permit."
+      "id": "Belum. Bapeten sudah menerbitkan persetujuan evaluasi tapak untuk dua pengusul: Thorcon 500 di Pulau Kelasa (2025) dan PLN Nusantara Power di Teluk Menggris, Mentok, Bangka Barat (SMR 250 MWe, November 2026). Persetujuan evaluasi tapak bukan izin tapak atau izin konstruksi.",
+      "en": "Not yet. Bapeten has issued site evaluation approvals for two applicants: Thorcon 500 on Kelasa Island (2025) and PLN Nusantara Power at Teluk Menggris, Mentok, West Bangka (250 MWe SMR, November 2026). A site evaluation approval is neither a site permit nor a construction licence."
      },
      "bab": 12
     },
@@ -558,8 +575,8 @@
       "en": "Who bears the loss in a nuclear accident?"
      },
      "j": {
-      "id": "PP 46/2009 mengatur batas pertanggungjawaban kerugian nuklir (judul regulasi di repo); besarnya dan skema asuransi dibaca pada naskah peraturan itu.",
-      "en": "Gov. Reg. 46/2009 sets the limit of liability for nuclear damage (regulation title in the repo); read the amount and insurance scheme in that text."
+      "id": "PP 46/2009 mengatur batas pertanggungjawaban kerugian nuklir (menurut judul peraturannya); besarnya dan skema asuransi dibaca pada naskah peraturan itu.",
+      "en": "Gov. Reg. 46/2009 sets the limit of liability for nuclear damage (per the regulation title); read the amount and insurance scheme in that text."
      },
      "bab": 9
     },
@@ -580,8 +597,8 @@
       "en": "Who supervises the safety of nuclear installations?"
      },
      "j": {
-      "id": "Bapeten; keselamatan dan keamanan instalasi nuklir diatur PP 54/2012, dan sistem proteksi fisik diatur peraturan Bapeten 1/2026 (judul regulasi di repo).",
-      "en": "Bapeten; safety and security of nuclear installations are governed by Gov. Reg. 54/2012, and physical protection by Bapeten regulation 1/2026 (regulation titles in the repo)."
+      "id": "Bapeten; keselamatan dan keamanan instalasi nuklir diatur PP 54/2012, dan sistem proteksi fisik diatur peraturan Bapeten 1/2026 (menurut judul peraturannya).",
+      "en": "Bapeten; safety and security of nuclear installations are governed by Gov. Reg. 54/2012, and physical protection by Bapeten regulation 1/2026 (per the regulation title)."
      },
      "bab": 9
     }
@@ -1403,8 +1420,8 @@
     }
    ],
    "catatan": {
-    "id": "Kode BPS dari public/data/kelistrikan.json. RUPTL menyebut 28 wilayah potensial dan sistem Sumatera dan Kalimantan untuk PLTN awal; daftar 13 wilayah ini berasal dari sumber ESDM di naskah.",
-    "en": "BPS codes from public/data/kelistrikan.json. RUPTL cites 28 potential regions and the Sumatra and Kalimantan systems for the first plants; this list of 13 regions comes from the Energy Ministry sources in the text."
+    "id": "Kode BPS dari data kelistrikan METI. RUPTL menyebut 28 wilayah potensial dan sistem Sumatera dan Kalimantan untuk PLTN awal; daftar 13 wilayah ini berasal dari sumber ESDM di naskah.",
+    "en": "BPS codes from METI electricity data. RUPTL cites 28 potential regions and the Sumatra and Kalimantan systems for the first plants; this list of 13 regions comes from the Energy Ministry sources in the text."
    }
   },
   "9": {
@@ -1525,7 +1542,7 @@
       "en": "Prospective sole buyer of nuclear power; owner of the RUPTL that lists the 2 x 250 MW quotas"
      },
      "rujuk": "RUPTL 2025-2034",
-     "mw": 9025.2
+     "mw": 8625.2
     },
     {
      "nama": "Kementerian Energi dan Sumber Daya Mineral",
@@ -2035,7 +2052,7 @@
     {
      "nama": "Peraturan 3/2021",
      "judul": "Standar Kegiatan Usaha dan Standar Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Ketenaganukl...",
-     "status": "berlaku",
+     "status": "diubah",
      "tanggal": "2021-03-31",
      "ringkas": {
       "id": "Standar kegiatan usaha dan produk perizinan berbasis risiko ketenaganukliran.",
@@ -2047,7 +2064,7 @@
     {
      "nama": "Perpres 46/2013",
      "judul": "Badan Tenaga Nuklir Nasional",
-     "status": "berlaku",
+     "status": "diubah",
      "tanggal": "2013-07-10",
      "ringkas": {
       "id": "Badan Tenaga Nuklir Nasional (kelembagaan lama; BRIN kini memegang riset).",
@@ -2190,8 +2207,8 @@
     }
    ],
    "catatan": {
-    "id": "Peraturan Bapeten 1/2022 sendiri tidak ada di basis repo; yang tertaut adalah peraturan perizinan berbasis risiko yang tercatat.",
-    "en": "Bapeten Regulation 1/2022 itself is not in the repo base; the linked items are the recorded risk-based licensing rules."
+    "id": "Peraturan Bapeten 1/2022 sendiri tidak ada di basis data METI; yang tertaut adalah peraturan perizinan berbasis risiko yang tercatat.",
+    "en": "Bapeten Regulation 1/2022 itself is not in the METI database base; the linked items are the recorded risk-based licensing rules."
    }
   },
   "13": {
@@ -2373,6 +2390,14 @@
      "url": "https://www.cnbcindonesia.com/news/20260303145941-4-715590/ambisi-ri-2060-bisa-punya-44-gw-pembangkit-nuklir"
     },
     {
+     "tanggal": "2026-11-27",
+     "judul": {
+      "id": "Bapeten menyetujui evaluasi tapak PLN Nusantara Power di Teluk Menggris, Bangka Barat",
+      "en": "Bapeten approves PLN Nusantara Power site evaluation at Teluk Menggris, West Bangka"
+     },
+     "url": "https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe"
+    },
+    {
      "tanggal": "2032-01-01",
      "judul": {
       "id": "Tahun awal target operasi PLTN pertama (tahun 2032; tanggal tepat tidak ada)",
@@ -2393,19 +2418,19 @@
    ],
    "paragraf": [
     {
-     "id": "Kewajiban 1, izin: pemanfaatan tenaga nuklir wajib berizin; tahapan izin instalasi nuklir diatur PP 2/2014 dan Peraturan Bapeten 1/2022 (judul regulasi).",
+     "id": "Kewajiban 1, izin: pemanfaatan tenaga nuklir wajib berizin; tahapan izin instalasi nuklir diatur PP 2/2014 dan Peraturan Bapeten 1/2022 (menurut judul peraturannya).",
      "en": "Duty 1, licence: use of nuclear energy requires a licence; the licensing stages of nuclear installations are in Gov. Reg. 2/2014 and Bapeten Regulation 1/2022 (regulation titles)."
     },
     {
-     "id": "Kewajiban 2, keselamatan dan keamanan: PP 54/2012 mengatur keselamatan dan keamanan instalasi nuklir (judul regulasi).",
+     "id": "Kewajiban 2, keselamatan dan keamanan: PP 54/2012 mengatur keselamatan dan keamanan instalasi nuklir (menurut judul peraturannya).",
      "en": "Duty 2, safety and security: Gov. Reg. 54/2012 governs safety and security of nuclear installations (regulation title)."
     },
     {
-     "id": "Kewajiban 3, proteksi fisik: Peraturan Bapeten 1/2026 mengatur sistem proteksi fisik instalasi dan bahan nuklir (judul regulasi).",
+     "id": "Kewajiban 3, proteksi fisik: Peraturan Bapeten 1/2026 mengatur sistem proteksi fisik instalasi dan bahan nuklir (menurut judul peraturannya).",
      "en": "Duty 3, physical protection: Bapeten Regulation 1/2026 governs the physical protection of installations and nuclear material (regulation title)."
     },
     {
-     "id": "Kewajiban 4, pertanggungjawaban: PP 46/2009 menetapkan batas pertanggungjawaban kerugian nuklir (judul regulasi); asuransi atau jaminan keuangan dibaca pada naskahnya.",
+     "id": "Kewajiban 4, pertanggungjawaban: PP 46/2009 menetapkan batas pertanggungjawaban kerugian nuklir (menurut judul peraturannya); asuransi atau jaminan keuangan dibaca pada naskahnya.",
      "en": "Duty 4, liability: Gov. Reg. 46/2009 sets the limit of nuclear damage liability (regulation title); read insurance or financial security in the text."
     },
     {
@@ -2720,8 +2745,8 @@
     }
    ],
    "catatan": {
-    "id": "Riset dari irisan OpenAlex di repo. Inovasi tercatat di direktori METI untuk nuklir belum ada.",
-    "en": "Research from the OpenAlex slice in the repo. No nuclear innovation is yet recorded in the METI directory."
+    "id": "Riset dari irisan OpenAlex METI. Inovasi tercatat di direktori METI untuk nuklir belum ada.",
+    "en": "Research from the OpenAlex slice in the METI database. No nuclear innovation is yet recorded in the METI directory."
    }
   },
   "19": {
@@ -2842,7 +2867,8 @@
     "owid",
     "rooppur",
     "akkuyu",
-    "vnnuk"
+    "vnnuk",
+    "enerdata_vn"
    ],
    "kolom": [
     {
@@ -2982,12 +3008,12 @@
      "negara": "Vietnam",
      "iso2": "VN",
      "ukuran": {
-      "id": "-",
-      "en": "-"
+      "id": "Ninh Thuan 1: 2,4 GW",
+      "en": "Ninh Thuan 1: 2.4 GW"
      },
      "status": {
-      "id": "Rencana ditangguhkan Nov 2016; 2022 menteri menyebut nuklir tren tak terelakkan",
-      "en": "Plans suspended Nov 2016; in 2022 a minister called nuclear an inevitable trend"
+      "id": "Dilanjutkan sesudah ditangguhkan 2016; Ninh Thuan 1 (2,4 GW) disetujui parlemen 27 Agustus 2026",
+      "en": "Resumed after the 2016 suspension; Ninh Thuan 1 (2.4 GW) approved by parliament on 27 August 2026"
      },
      "catatan": {
       "id": "Pembanding ASEAN",
@@ -3022,8 +3048,8 @@
    ],
    "paragraf": [
     {
-     "id": "Menurut data OWID/Ember yang dimuat repo, tidak ada negara ASEAN dalam daftar dengan porsi listrik nuklir di atas nol; porsi nuklir Indonesia 0 persen (2024).",
-     "en": "Per the OWID/Ember data held in the repo, no ASEAN country in the list has a nuclear electricity share above zero; Indonesia's nuclear share is 0 percent (2024)."
+     "id": "Menurut data OWID/Ember yang diolah METI, tidak ada negara ASEAN dalam daftar dengan porsi listrik nuklir di atas nol; porsi nuklir Indonesia 0 persen (2024).",
+     "en": "Per the OWID/Ember data held by METI, no ASEAN country in the list has a nuclear electricity share above zero; Indonesia's nuclear share is 0 percent (2024)."
     }
    ],
    "catatan": {
@@ -3040,8 +3066,8 @@
    ],
    "paragraf": [
     {
-     "id": "Perpres 42/2011 mengesahkan persetujuan kerja sama Indonesia dan Korea (dasar kerja sama tertaut di basis regulasi METI; isi persetujuan tidak dibaca). Peta jalan PLTN mengikuti pedoman IAEA (Feb 2025).",
-     "en": "Perpres 42/2011 ratifies an Indonesia-Korea cooperation agreement (linked in the METI regulation base; the agreement text was not read). The nuclear roadmap follows IAEA guidance (Feb 2025)."
+     "id": "Perpres 42/2011 mengesahkan persetujuan kerja sama Indonesia dan Korea (dasar kerja sama tertaut di basis regulasi METI; isi persetujuan belum ditinjau). Peta jalan PLTN mengikuti pedoman IAEA (Feb 2025).",
+     "en": "Perpres 42/2011 ratifies an Indonesia-Korea cooperation agreement (linked in the METI regulation base; the agreement text was not reviewed). The nuclear roadmap follows IAEA guidance (Feb 2025)."
     },
     {
      "id": "Pembanding kawasan: KHNP Korea mendanai studi rehabilitasi Bataan (Okt 2024).",
@@ -3617,8 +3643,8 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: media nasional dan internasional, profil negara World Nuclear Association, dan basis regulasi serta data proyek repo, dibaca 8 Nov 2026. Beberapa halaman menolak baca penuh; angka dari ringkasan hasil pencarian diberi catatan.",
-     "en": "Sources: national and international media, World Nuclear Association country profiles, and the repo regulation and project data, read on 8 Nov 2026. Some pages refused full reads; figures from search summaries are noted."
+     "id": "Sumber: media nasional dan internasional, profil negara World Nuclear Association, dan basis regulasi serta data proyek METI, dibaca 8 Nov 2026. Angka yang belum diverifikasi diberi catatan.",
+     "en": "Sources: national and international media, World Nuclear Association country profiles, and METI regulation and project data, read on 8 Nov 2026. Unverified figures are noted."
     },
     {
      "id": "Batas: tidak ada dokumen resmi KEN/RUKN yang dibaca langsung; status Bapeten setelah Agu 2025 tidak ditemukan; angka kapasitas awal berbeda antarpernyataan. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
@@ -3635,8 +3661,8 @@
     "brin_bbn"
    ],
    "catatan": {
-    "id": "Hanya satu kasus berhasil Indonesia (reaktor riset) dan satu luar negeri (Barakah) yang bersumber; kasus Korea dan Prancis tidak dibaca.",
-    "en": "Only one Indonesian success (a research reactor) and one foreign success (Barakah) are sourced; Korea and France cases were not read."
+    "id": "Hanya satu kasus berhasil Indonesia (reaktor riset) dan satu luar negeri (Barakah) yang bersumber; kasus Korea dan Prancis belum ditinjau.",
+    "en": "Only one Indonesian success (a research reactor) and one foreign success (Barakah) are sourced; Korea and France cases were not reviewed."
    },
    "butir": [
     {
@@ -3873,8 +3899,8 @@
     "detik_tapak"
    ],
    "catatan": {
-    "id": "Hak jawab: pihak yang disebut dapat mengirim koreksi lewat formulir koreksi platform. Tidak ada proyek PLTN Indonesia yang mangkrak di sumber yang dibaca; kasus Thorcon dimasukkan sebagai proyek berjalan dalam bab 29.",
-    "en": "Right of reply: named parties can send corrections through the platform correction form. No stalled Indonesian nuclear project appears in the sources read; the Thorcon case is covered as an ongoing project in chapter 29."
+    "id": "Hak jawab: pihak yang disebut dapat mengirim koreksi lewat formulir koreksi platform. Tidak ada proyek PLTN Indonesia yang mangkrak di sumber yang dibaca; kasus Thorcon dimasukkan sebagai proyek berjalan dalam bab “Isu dan kontroversi”.",
+    "en": "Right of reply: named parties can send corrections through the platform correction form. No stalled Indonesian nuclear project appears in the sources read; the Thorcon case is covered as an ongoing project in the chapter “Issues and controversies”."
    },
    "butir": [
     {
@@ -4117,8 +4143,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -4338,12 +4364,12 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek nuklir dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Reaktor riset dan pilot kecil, PLTN komersial. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek nuklir dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Reaktor riset dan pilot kecil, PLTN komersial. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a nuklir project from idea to commercial operation (COD), stage by stage, for these scales: Reaktor riset dan pilot kecil, PLTN komersial. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -5185,8 +5211,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -5479,12 +5505,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek - tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life - years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek adalah Hipotesis METI. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project lifetime is a METI Hypothesis. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

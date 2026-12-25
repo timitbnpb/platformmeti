@@ -4,7 +4,7 @@
 // Jalankan sesudah angka_kunci.mjs:  node scripts/pipa/beranda.mjs
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
+import { agregat, aktif, terbarukan, kanonik } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 export const BATAS = 40 * 1024;
@@ -71,7 +71,7 @@ export function bangun(d, hariIni) {
   const rows = kanonik(d.proyek_terpadu), ag = agregat(rows);
   const tek = {};
   for (const k of Object.keys(ag.tek).sort()) {
-    const r = rows.filter((x) => x.tek === k);
+    const r = rows.filter((x) => x.tek === k && aktif(x));
     tek[k] = { n: r.length, mw_operasi: mw(r.filter((x) => x.status === 'beroperasi')), mw_bangun: mw(r.filter((x) => x.status === 'konstruksi')), mw_rencana: mw(r.filter((x) => RENCANA.includes(x.status))) };
   }
   const perKategori = {};
@@ -91,14 +91,14 @@ export function bangun(d, hariIni) {
     tahap: ag.status,
     teknologi: tek,
     provinsi: d.wilayah.baris.map((w) => {
-      const r = rows.filter((x) => String(x.prov_kode) === String(w.kode));
-      return { kode: w.kode, nama: w.nama, mw_terpasang: w.terpasang_mw?.nilai ?? null, tahun_terpasang: w.terpasang_mw?.tahun ?? null, mw_rencana: mw(r.filter((x) => RENCANA.includes(x.status))), n_proyek: r.length };
+      const r = rows.filter((x) => aktif(x) && String(x.prov_kode) === String(w.kode));
+      return { kode: w.kode, nama: w.nama, mw_terpasang: w.terpasang_mw?.nilai ?? null, tahun_terpasang: w.terpasang_mw?.tahun ?? null, mw_rencana: mw(r.filter((x) => terbarukan(x) && RENCANA.includes(x.status))), n_proyek: r.length };
     }),
-    proyek_tanpa_provinsi: rows.filter((x) => !x.prov_kode).length,
+    proyek_tanpa_provinsi: rows.filter((x) => aktif(x) && !x.prov_kode).length,
     agenda: d.kalender.baris.filter((k) => k.jenis !== 'regulasi' && (k.tanggal_selesai || k.tanggal) >= (hariIni || hari)).sort((a, b) => a.tanggal.localeCompare(b.tanggal)).slice(0, 4)
       .map((k) => tanpaKosong({ judul: rapi(k.judul), tanggal: k.tanggal, tanggal_selesai: k.tanggal_selesai, tautan: k.slug ? '/event/' + k.slug : '/kalender', tempat: k.lokasi?.kota, poster: k.poster?.file })),
     hitung: {
-      organisasi: d.organisasi.baris.length, orang: d.orang.baris.length, proyek: ag.jumlah, regulasi: d.regulasi.baris.length, dokumen: d.pustaka.baris.length, dataset: d.katalog_data.jumlah,
+      organisasi: d.organisasi.baris.length, orang: d.orang.baris.length, proyek: rows.filter(aktif).length, regulasi: d.regulasi.baris.length, dokumen: d.pustaka.baris.length, dataset: d.katalog_data.jumlah,
       organisasi_per_kategori: perKategori,
     },
     logo: logo(d.organisasi.baris),

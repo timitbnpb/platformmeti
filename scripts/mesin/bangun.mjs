@@ -3,6 +3,7 @@
    1. Modul tiap halaman digabung (esbuild, pecahan bersama), komentar dibuang, nama bersidik di /a/ sehingga boleh disimpan selamanya.
    2. Kamus dipotong per halaman: kunci bersama satu berkas, sisanya hanya kunci yang disebut modul halaman itu.
    3. HTML memuat awal (preload) semua modul dan kamusnya, jadi tidak ada antrean berjenjang.
+   4. Berkas lain yang tersalin (.js dan .css di luar vendor/) diperkecil di tempat, tanpa komentar.
    Kunci kamus yang luput dari analisis tetap tampil: i18n.js memuat kamus penuh sebagai cadangan. */
 import { build, transform } from "esbuild";
 import { createHash } from "node:crypto";
@@ -141,8 +142,14 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
     writeFileSync(join(tujuan, jalur(p)), jadi);
     ringkas.push({ hal: jalur(p), berkas: awal.size + modul.length, js: [...awal, ...modul.map((j) => pintuKe.get(j))].reduce((n, o) => n + statSync(join(tujuan, o)).size, 0), kamus: statSync(join(tujuan, kh.id)).size + statSync(join(tujuan, kamusInti.id)).size });
   }
+  /* Salinan yang bukan hasil esbuild (skrip klasik, sw.js, gaya asli) masih membawa komentar sumber dan terbaca lewat view source.
+     Hanya spasi dan komentar yang dibuang: jalur dan nama global tetap. a/ sudah diperkecil dan namanya bersidik, vendor/ apa adanya. */
+  await Promise.all(jelajah(tujuan, /\.(js|css)$/).filter((p) => !/^(a|vendor)\//.test(p.slice(tujuan.length + 1).replaceAll("\\", "/"))).map(async (p) => {
+    const { code } = await transform(readFileSync(p, "utf8"), { loader: p.endsWith(".css") ? "css" : "js", minifyWhitespace: true, legalComments: "none", charset: "utf8" });
+    writeFileSync(p, code);
+  }));
   if (!diam) console.log(`bangun: ${html.length} halaman, ${luaran.size} modul, versi data ${versi}, ${Math.round(performance.now() - mulai)} ms`);
-  return { ringkas, versi, pintu, luaran, inti: inti.size };
+  return { ringkas, versi, pintu, luaran, masukan: Object.keys(hasil.metafile.inputs), inti: inti.size };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

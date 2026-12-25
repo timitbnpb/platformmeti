@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 export const TGL = '2026-11-08';
 const baca = (f) => JSON.parse(fs.readFileSync(AKAR + 'public/data/' + f, 'utf8'));
-const S = (id, penerbit, judul, tahun, url, tingkat_bukti, catatan) => ({ id, penerbit, judul, tahun, url, tingkat_bukti, tanggal_akses: TGL, ...(catatan ? { catatan } : {}) });
+const BARU = { 'li-hba-2026-12': '2026-12-25', 'esdm-hba-2026-12': '2026-12-25' }; // dibaca sesudah TGL
+const S = (id, penerbit, judul, tahun, url, tingkat_bukti, catatan) => ({ id, penerbit, judul, tahun, url, tingkat_bukti, tanggal_akses: BARU[id] || TGL, ...(catatan ? { catatan } : {}) });
 const HESSI = 'https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2024.pdf';
 const STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
 
@@ -20,19 +21,22 @@ export const SUMBER = [
   S('esdm-hba-2025-07', 'Kementerian ESDM', 'Harga Batubara Acuan Periode Pertama Juli 2025 Naik USD8,74 Per Ton (dasar Kepmen 72 Tahun 2025; terbit 11 Juli 2025; memuat HBA periode II Juni 2025 USD 98,61)', 2025, 'https://esdm.go.id/id/media-center/arsip-berita/harga-batubara-acuan-periode-pertama-juli-2025-naik-usd874-per-ton', 'resmi'),
   S('cnbc-hba-2025-11', 'CNBC Indonesia', 'Harga Batu Bara Acuan (HBA) RI November Turun US$ 103,75 per Ton (Kepmen 348.K/MB.01/MEM.B/2025; 3 November 2025; periode sebelumnya, awal September 2025: 105,33)', 2025, 'https://www.cnbcindonesia.com/news/20251103112445-4-681656/harga-batu-bara-acuan--hba--ri-november-turun-us--10375-per-ton/amp', 'media'),
   S('cnbc-hba-2026-02', 'CNBC Indonesia', 'Harga Batu Bara Acuan Periode I Februari 2026 Naik, Tembus US$ 106,11 (hanya judul dibaca)', 2026, 'https://www.cnbcindonesia.com/news/20260202100414-4-707245/harga-batu-bara-acuan-periode-i-februari-2026-naik-tembus-us--10611/amp', 'media'),
-  S('bisnis-hba-2026', 'Bisnis.com', 'Seri berita HBA 2026 (judul): Periode II Mei 116,32; Juni 121,83 (Kepmen 227.K/MB.01/MEM.B/2026); Periode I Juli 126,58; Periode II Juli 131,85, kelas kalori tertinggi', 2026, 'https://ekonomi.bisnis.com/read/20260602/44/1977748/harga-batu-bara-acuan-hba-juni-2026-memanas-tertinggi-us12183-per-ton', 'media', 'Hanya judul dan ringkasan hasil pencarian dibaca; halaman berita membalas 403 pada pembacaan terpisah.'),
+  S('bisnis-hba-2026', 'Bisnis.com', 'Seri berita HBA 2026 (judul): Periode II Mei 116,32; Juni 121,83 (Kepmen 227.K/MB.01/MEM.B/2026); Periode I Juli 126,58; Periode II Juli 131,85, kelas kalori tertinggi', 2026, 'https://ekonomi.bisnis.com/read/20260602/44/1977748/harga-batu-bara-acuan-hba-juni-2026-memanas-tertinggi-us12183-per-ton', 'media', 'Isi diambil dari judul dan ringkasan berita.'),
   S('ddtc-hba-2026-11', 'DDTC News', 'Harga Batu Bara Acuan Periode I November 2026 Turun jadi US$125,60/ton (periode sebelumnya, II Oktober 2026: 126,81; tanda Kepmen 409 atau 401 .K/MB.01/MEM.B/2026 tidak konsisten di artikel)', 2026, 'https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823764/harga-batu-bara-acuan-periode-i-november-2026-turun-jadi-us12560ton', 'media'),
+  S('li-hba-2026-12', 'Listrik Indonesia', 'Harga Batu Bara Acuan Desember 2026 Naik, Tembus USD 136 per Ton (memuat periode I Desember 136,01 dan periode II November 130,81; terbit 2 Desember 2026)', 2026, 'https://listrikindonesia.com/detail/21965/harga-batu-bara-acuan-desember-2026-naik-tembus-usd-136-per-ton', 'media'),
+  S('esdm-hba-2026-12', 'Kementerian ESDM', 'HBA Desember 2026 Tembus USD136,48 per Ton (periode II, 15 sampai 31 Desember; terbit 15 Desember 2026)', 2026, 'https://esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir', 'resmi'),
   S('kepmen-1395-2018', 'Kementerian ESDM', 'Kepmen ESDM 1395 K/30/MEM/2018 tanggal 9 Maret 2018: Harga Jual Batubara untuk Penyediaan Tenaga Listrik untuk Kepentingan Umum (teks keputusan)', 2018, 'https://jdih.esdm.go.id/storage/document/Kepmen-esdm-1395-Thn%202018.pdf', 'resmi'),
   S('esdm-dmo-2020', 'Kementerian ESDM', 'Per 1 Januari 2020, DMO Dipatok 25% dan Harga Jual ke Pembangkit USD 70 per Ton (Kepmen 261 K/30/MEM/2019; siaran pers 019.Pers/04/SJI/2020, 7 Januari 2020)', 2020, 'https://www.esdm.go.id/id/media-center/arsip-berita/per-1-januari-2020-dmo-dipatok-25-dan-harga-jual-ke-pembangkit-usd-70-per-ton', 'resmi'),
   S('kepmen-255-2020', 'Kementerian ESDM', 'Abstrak Kepmen ESDM 255 K/30/MEM/2020 (29 Desember 2020): Pemenuhan Kebutuhan Batubara Dalam Negeri Tahun 2021, harga USD 70 FOB vessel', 2020, 'https://jdih.esdm.go.id/storage/document/Abstrak%20Kepmen%20ESDM%20No.%20255%20K_30_MEM_2020.pdf', 'resmi'),
   S('warta-dmo-267', 'Warta Ekonomi', 'ESDM tegaskan harga DMO batu bara tetap US$70 per ton (menyebut dasar Kepmen ESDM 267.K/MB.01/MEM.B/2022; teks keputusan tidak ditemukan di JDIH)', 2022, 'https://wartaekonomi.co.id/read618336/esdm-tegaskan-harga-dmo-batu-bara-tetap-us70-per-ton-belum-berubah-tahun-ini', 'media', 'Nomor keputusan hanya dari ringkasan hasil pencarian; artikel tidak dibuka.'),
-  S('bisnis-dmo-2026-02', 'Bisnis.com', 'ESDM Pastikan Tak Ada Kenaikan Harga DMO Batu Bara Tahun Ini (12 Februari 2026; ringkasan: harga listrik USD 70, semen dan pupuk USD 90, porsi DMO 25% ke 30%)', 2026, 'https://ekonomi.bisnis.com/read/20260212/12/1952562/esdm-pastikan-tak-ada-kenaikan-harga-dmo-batu-bara-tahun-ini', 'media', 'Halaman membalas 403; isi hanya dari ringkasan hasil pencarian.'),
+  S('bisnis-dmo-2026-02', 'Bisnis.com', 'ESDM Pastikan Tak Ada Kenaikan Harga DMO Batu Bara Tahun Ini (12 Februari 2026; ringkasan: harga listrik USD 70, semen dan pupuk USD 90, porsi DMO 25% ke 30%)', 2026, 'https://ekonomi.bisnis.com/read/20260212/12/1952562/esdm-pastikan-tak-ada-kenaikan-harga-dmo-batu-bara-tahun-ini', 'media', 'Isi diambil dari ringkasan berita.'),
   S('cnbc-dmo-2026-06', 'CNBC Indonesia', 'Harga Patokan DMO Batu Bara US$70/Ton Bakal Diubah? Ini Kata ESDM (22 Juni 2026: harga tidak berubah sejak 2018; Menteri ESDM menyebut rumus sedang dihitung ulang)', 2026, 'https://www.cnbcindonesia.com/news/20260622192933-4-744811/harga-patokan-dmo-batu-bara-us-70-ton-bakal-diubah-ini-kata-esdm/amp', 'media'),
   S('ima-dmo-2025', 'Indonesian Mining Association', 'Realisasi DMO Batu Bara Oktober 2025 Capai 180,98 Juta Ton (27,36% produksi nasional sampai Oktober)', 2025, 'https://ima-api.org/realisasi-dmo-batu-bara-oktober-2025-capai-18098-juta-ton/', 'media', 'Angka sampai Oktober, bukan setahun penuh.'),
   S('esdm-tarif-2019q1', 'Kementerian ESDM', 'Tarif Listrik Triwulan I Tahun 2019 Tidak Naik, Tidak Berubah Sejak 2017 (siaran pers 0008.Pers/04/SJI/2019, 3 Januari 2019)', 2019, 'https://esdm.go.id/id/media-center/arsip-berita/tarif-listrik-triwulan-i-tahun-2019-tidak-naik-tidak-berubah-sejak-2017', 'resmi'),
   S('esdm-tarif-2020q1', 'Kementerian ESDM', 'Tarif Listrik Triwulan I 2020 Tetap (siaran pers 004.Pers/04/SJI/2020, 2 Januari 2020)', 2020, 'https://esdm.go.id/en/media-center/news-archives/tarif-listrik-triwulan-i-2020-tetap', 'resmi'),
   S('esdm-tarif-2020q4', 'Kementerian ESDM', 'Menteri ESDM Tetapkan Tarif Listrik Pelanggan Tegangan Rendah Nonsubsidi Turun (siaran pers 264.Pers/04/SJI/2020, 1 September 2020; periode Oktober-Desember 2020)', 2020, 'https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-tetapkan-tarif-listrik-pelanggan-tegangan-rendah-nonsubsidi-turun', 'resmi'),
   S('esdm-tarif-2022q3', 'Kementerian ESDM', 'Pemerintah Terapkan Penyesuaian Tarif Listrik kepada Golongan Masyarakat Mampu Berdaya 3.500 VA ke Atas dan Golongan Pemerintah (siaran pers 227.Pers/04/SJI/2022, 13 Juni 2022; surat Menteri T-162/TL.04/MEM.L/2022)', 2022, 'https://esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah', 'resmi'),
+  S('pln-tarif-2026q4', 'PLN', 'Tarif Triwulan IV 2026 Tetap, PLN Jaga Pertumbuhan Ekonomi Masyarakat Indonesia (siaran pers, 3 November 2026)', 2026, 'https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap', 'resmi'),
   S('katadata-tarif-2025q4', 'Katadata', 'Pemerintah Putuskan Tarif Listrik sampai Akhir 2025 Tidak Naik (25 September 2025; pernyataan Plt. Dirjen Ketenagalistrikan)', 2025, 'https://katadata.co.id/amp/berita/energi/68d4c59e06b7f/pemerintah-putuskan-tarif-listrik-sampai-akhir-2025-tidak-naik/', 'media'),
   S('detik-900va-2017', 'Detik Finance', 'Tarif Listrik 18,7 Juta Pelanggan PLN 900 VA akan Naik Bertahap 3 Kali (jadwal 1 Januari, 1 Maret, 1 Mei 2017: Rp605 ke 791, 1.034, 1.352 per kWh)', 2017, 'https://finance.detik.com/energi/d-3322612/tarif-listrik-18-7-juta-pelanggan-pln-900-va-akan-naik-bertahap-3-kali', 'media', 'Angka dari ringkasan hasil pencarian; halaman tidak dibuka. Nilai akhir 1.352 sama dengan siaran pers ESDM 2019 dan 2020.'),
   S('katadata-subsidi-2026', 'Katadata', 'Tarif Listrik Ajeg sejak 2017, ESDM Sebut Jadi Beban Subsidi dan Kompensasi Naik (5 Juni 2026; Plt. Dirjen Ketenagalistrikan di Komisi XII DPR, 4 Juni 2026)', 2026, 'https://katadata.co.id/berita/energi/6a226e7bf3139/tarif-listrik-ajeg-sejak-2017-esdm-sebut-jadi-beban-subsidi-dan-kompensasi-naik', 'kata-pihak'),
@@ -40,7 +44,7 @@ export const SUMBER = [
   S('investortrust-subsidi-2026', 'Investortrust', 'Subsidi Listrik 2026 Diusulkan Naik Jadi Rp 104 Triliun (30 Juni 2025; APBN 2025 Rp87,72 triliun; usulan 2026 Rp104,97 triliun untuk 44,88 juta pelanggan; Dirjen Ketenagalistrikan di Komisi XII DPR)', 2025, 'https://investortrust.id/business/71086/subsidi-listrik-2026-diusulkan-naik-jadi-rp-104-triliun-ini-3-hal-yang-mempengaruhi', 'kata-pihak'),
 ];
 
-const mk = (sumber_id, tingkat_bukti, extra = {}) => ({ ...extra, sumber_id, tingkat_bukti, tanggal: TGL });
+const mk = (sumber_id, tingkat_bukti, extra = {}) => ({ ...extra, sumber_id, tingkat_bukti, tanggal: BARU[sumber_id] || TGL });
 
 // ---------- 1. HBA ----------
 const HBA_TAHUN = { 2014: 72.62, 2015: 60.13, 2016: 61.84, 2017: 85.92, 2018: 98.96, 2019: 77.89, 2020: 58.17, 2021: 121.47, 2022: 276.58, 2023: 201.15, 2024: 121.48 };
@@ -59,6 +63,9 @@ const HBA_PERIODE = [
   ['2026-07-II', 131.85, null, 'bisnis-hba-2026', 'media'],
   ['2026-10-II', 126.81, null, 'ddtc-hba-2026-11', 'media'],
   ['2026-11-I', 125.6, '409.K/MB.01/MEM.B/2026 (artikel juga menyebut 401)', 'ddtc-hba-2026-11', 'media'],
+  ['2026-11-II', 130.81, null, 'li-hba-2026-12', 'media'],
+  ['2026-12-I', 136.01, null, 'li-hba-2026-12', 'media'],
+  ['2026-12-II', 136.48, null, 'esdm-hba-2026-12', 'resmi'],
 ];
 
 // ---------- 2. DMO ----------
@@ -107,7 +114,7 @@ const SERI = [
   { id: 'p2', nama: 'P-2 (pemerintah tegangan menengah)', golongan: ['P-2'], awal: [['2017-01-01', 1114.74, 'esdm-tarif-2020q1', 'resmi'], ['2022-07-01', 1522.88, 'esdm-tarif-2022q3', 'resmi']] },
   { id: 'i4', nama: 'I-4 (industri besar tegangan tinggi)', golongan: ['I-4'], awal: [['2017-01-01', 996.74, 'esdm-tarif-2020q1', 'resmi']] },
 ];
-const TRIWULAN = []; for (let y = 2017; y <= 2026; y++) for (let q = 1; q <= (y === 2026 ? 3 : 4); q++) TRIWULAN.push([y, q]);
+const TRIWULAN = []; for (let y = 2017; y <= 2026; y++) for (let q = 1; q <= 4; q++) TRIWULAN.push([y, q]);
 const mulaiQ = (y, q) => `${y}-${String((q - 1) * 3 + 1).padStart(2, '0')}-01`;
 function deretTriwulan() {
   return TRIWULAN.map(([y, q]) => {
@@ -152,7 +159,7 @@ export function bangun() {
     hba: { satuan: 'USD per ton, FOB vessel, kelas kalori acuan 6.322 kcal/kg GAR', tahunan: hbaTahunan, bulanan: hbaBulanan, periode: HBA_PERIODE.map(([p, v, kep, sid, tb]) => ({ periode: p, usd_ton: v, keputusan: kep, ...mk(sid, tb) })),
       catatan: 'HBA berubah rumus berkali-kali (rata-rata tahunan 2014-2024 dari Ditjen Minerba; sejak 2025 terbit dua kali sebulan). Angka 2025 dan 2026 hanya periode yang dibaca; bukan deret lengkap.' },
     dmo: { harga_usd_ton: 70, tidak_berubah_sejak: 2018, aturan: DMO_ATURAN, volume, regulasi: [{ id: 'permen-esdm-19-2017', peran: 'Pemanfaatan batubara untuk pembangkit listrik dan pembelian kelebihan tenaga listrik (Permen 19/2017)' }] },
-    tarif: { golongan: TARIF, tahun: TARIF_TAHUN, seri, triwulan: deretTriwulan(), tingkat_triwulan: 'EST', catatan_triwulan: 'Nilai pada hari pertama triwulan = peristiwa tarif terakhir yang diketahui dibawa maju. Dasar: siaran pers ESDM bahwa tarif nonsubsidi tidak berubah sejak 2017 sampai penurunan Q4 2020 dan kenaikan Q3 2022, dan keputusan "tetap" Q4 2025 sampai Q3 2026. Q4 2026 belum diverifikasi.' },
+    tarif: { golongan: TARIF, tahun: TARIF_TAHUN, seri, triwulan: deretTriwulan(), tingkat_triwulan: 'EST', catatan_triwulan: 'Nilai pada hari pertama triwulan = peristiwa tarif terakhir yang diketahui dibawa maju. Dasar: siaran pers ESDM bahwa tarif nonsubsidi tidak berubah sejak 2017 sampai penurunan Q4 2020 dan kenaikan Q3 2022, dan keputusan "tetap" Q4 2025 sampai Q3 2026. Untuk Q4 2026, PLN menyatakan tarif tetap (3 November 2026).' },
     subsidi: {
       realisasi: Object.entries(SUBSIDI).map(([y, [t, kwh]]) => ({ tahun: +y, subsidi_rp_triliun: t, energi_bersubsidi_kwh: kwh, ...mk('stat-gatrik-2024', 'resmi') })),
       pagu_vs_realisasi: [
@@ -176,7 +183,7 @@ export function bangun() {
       celah: [
         'HBA bulanan 2016 sampai 2024 tidak dimuat: portal minerba.esdm.go.id dalam perbaikan (halaman HBA tidak berisi data) dan keputusan bulanan tidak ditemukan terkumpul; hanya rata-rata tahunan Handbook ESDM 2014-2024, bulanan 2015, dan beberapa periode 2025-2026.',
         'Seri HBA 2025-2026 hanya periode yang tertangkap berita dan siaran pers; kelas kalori tinggi 2026 menurut judul berita; periode lain tidak ada.',
-        'Teks Kepmen DMO 2022 sampai 2026 tidak ditemukan di JDIH; nomor 267.K/MB.01/MEM.B/2022 dan porsi 30% tahun 2026 berasal dari berita yang sebagian membalas 403.',
+        'Teks Kepmen DMO 2022 sampai 2026 tidak ditemukan di JDIH; nomor 267.K/MB.01/MEM.B/2022 dan porsi 30% tahun 2026 berasal dari pemberitaan.',
         'Volume DMO bukan target atau realisasi MODI per tahun: yang dimuat penjualan batubara dalam negeri ke pembangkit (Handbook ESDM) dan batubara terbakar di pembangkit PLN; realisasi terhadap target per tahun tidak dibaca.',
         'Tarif per golongan per triwulan 2017-2019 tidak ada tabel resmi per triwulan yang dibaca; deret triwulan dibawa maju dari peristiwa (EST). Golongan bersubsidi dimuat tetap sejak 2014 menurut buku statistik; tarif 24 golongan lengkap menurut Permen ESDM belum ditranskripsi.',
         'Selisih tarif B-3, I-3, P-2: buku statistik 1.122,10 versus siaran pers ESDM 1.114,74. Keduanya dicatat.',

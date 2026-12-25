@@ -1,5 +1,6 @@
 // Pembantu bersama keempat dataset (pendanaan_internasional, insentif, obligasi_hijau, tarif_harga).
 // Hanya stdlib. Tanggal berasal dari masukan, bukan jam (ilmu pipa butir 13).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,7 +9,7 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 // Rujukan baca-saja ke repo asal (organisasi.json, proyek.json, regulasi.json) selama repo dipindah.
 export const REPO = process.env.META_REPO || ROOT;
 export const TGL = process.env.TANGGAL_AMBIL || '2026-11-07';
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const TINGKAT = ['resmi', 'media', 'situs-sendiri', 'turunan'];   // turunan: nilai dari rilis resmi lama yang dinyatakan tetap oleh rilis berikutnya (inferensi)
 
 export const baca = (p, akar = REPO) => JSON.parse(fs.readFileSync(path.join(akar, p), 'utf8'));

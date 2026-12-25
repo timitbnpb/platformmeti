@@ -23,6 +23,9 @@ const S = { q: "", jenis: "", topik: "", tahun: "", penerbit: "", urut: "pilihan
 const KUNCI = ["q", "jenis", "topik", "tahun", "penerbit", "urut", "id", "hal"];
 let D = null, SAYA = null, DAFTAR = [];
 
+const L = (x) => (x && typeof x === "object" ? x[bahasa()] ?? x.id : String(x ?? "")); // laporan lembaga bertiga bahasa, dokumen lama satu bahasa
+const KEL = { pemerintah: "pusat", "lembaga-internasional": "dunia", "think-tank": "riset", kampus: "riset", asosiasi: "asosiasi", konsultan: "konsultan", bank: "konsultan", perusahaan: "lain" };
+const LEMBAGA = new Map(); // penerbit -> kelompok lembaga (dari laporan)
 const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const tahunDari = (d) => (String(d.tanggal || "").match(/^\d{4}/) || [""])[0];
 const labelJenis = (j) => (ada("pu.jenis." + j) ? t("pu.jenis." + j) : j);
@@ -49,6 +52,7 @@ function ringkasPen(n) {
 }
 function grupPen(n) {
   const s = String(n || "");
+  if (LEMBAGA.has(s)) return LEMBAGA.get(s);
   if (/^Pemerintah (Provinsi|Kabupaten|Kota)\b/i.test(s)) return "daerah";
   if (/^(Kementerian|Badan |Direktorat|Pemerintah Pusat)/i.test(s)) return "pusat";
   if (/universitas|institut|centre|center|research|riset|foundation|yayasan|\(METI\)|IESR|CELIOS|publishing|puslitbang/i.test(s) && !/^PT\b/.test(s)) return "riset";
@@ -56,7 +60,7 @@ function grupPen(n) {
   if (/^(Pemerintah Pusat|Presiden|Kementerian|Badan |Sekretariat|Dewan|Otoritas|Naskah RUU)|DPR|DPD|BRIN/i.test(s)) return "pusat";
   return "lain";
 }
-const GRUP_URUT = ["pusat", "daerah", "bumn", "riset", "lain"];
+const GRUP_URUT = ["pusat", "daerah", "bumn", "riset", "dunia", "asosiasi", "konsultan", "lain"];
 const ikonTopik = (k) => (IKON_TEK[k] ? "tek:" + k : "topik");
 const pilTopik = (k) => `<span class="jm-pil pu-topik pu-t-${esc(k)}" title="${esc(labelTopik(k))}">${IKON_TEK[k] || ikon("topik", 14)}<span>${esc(labelTopik(k))}</span></span>`;
 const pilUg = (d) => (d._ug ? `<span class="jm-pil pu-ug">${ikon("lencana", 14)}<span>${esc(t("pu.ug.lencana"))}</span></span>` : "");
@@ -95,13 +99,14 @@ async function unggahan() {
   });
 }
 async function muat() {
-  const [dasar, ulasan, peta, ug] = await Promise.all([statis("/data/pustaka.json"), statis("/data/pustaka_ulasan.json").catch(() => ({ dokumen: [], ulasan: {} })), api("/api/pustaka"), unggahan()]);
+  const [dasar, ulasan, laporan, peta, ug] = await Promise.all([statis("/data/pustaka.json"), statis("/data/pustaka_ulasan.json").catch(() => ({ dokumen: [], ulasan: {} })), statis("/data/pustaka_laporan.json").catch(() => ({ dokumen: [] })), api("/api/pustaka"), unggahan()]);
   SAYA = peta.saya;
   const api_ = new Map(peta.dokumen.map((d) => [d.id, d]));
-  const docs = [...dasar.baris, ...(ulasan.dokumen || [])].filter((d) => d.lapis === "publik" && !d.rahasia && api_.has(d.id)).map((d) => {
+  for (const d of laporan.dokumen) if (KEL[d.lembaga]) LEMBAGA.set(d.penerbit, KEL[d.lembaga]);
+  const docs = [...dasar.baris, ...(ulasan.dokumen || []), ...laporan.dokumen.map((d) => ({ ...d, _lap: true }))].filter((d) => d.lapis === "publik" && !d.rahasia && api_.has(d.id)).map((d) => {
     const a = api_.get(d.id), u = ulasan.ulasan?.[d.id] || {};
-    const d2 = { ...d, u, n: a.jumlah_unduh, bisa: a.bisa_unduh, berkas: a.berkas, tahun: tahunDari(d), diperbarui: ulasan.ulasan?.[d.id] ? ulasan.dibangun_pada : dasar.dibangun_pada };
-    d2.cari = norm([d.judul, d.penerbit, d.ringkasan, d.acara, ...(d.kepakaran || []).map(labelTopik), labelJenis(d.jenis)].join(" "));
+    const d2 = { ...d, u, n: a.jumlah_unduh, bisa: a.bisa_unduh, berkas: a.berkas, tahun: tahunDari(d), diperbarui: d._lap ? laporan.dibangun_pada : ulasan.ulasan?.[d.id] ? ulasan.dibangun_pada : dasar.dibangun_pada };
+    d2.cari = norm([d.judul, d.penerbit, L(d.ringkasan), d.acara, ...(d.kepakaran || []).map(labelTopik), labelJenis(d.jenis)].join(" "));
     return d2;
   });
   docs.push(...ug);
@@ -122,14 +127,14 @@ function tulisUrl() {
 }
 const adaFilter = () => !!(S.q || S.jenis || S.topik || S.tahun || S.penerbit);
 const urutan = {
-  // bawaan: kajian, laporan, dan paparan dulu; salinan daftar regulasi (mayoritas koleksi) sesudahnya
-  pilihan: (a, b) => ((a.jenis === "regulasi") - (b.jenis === "regulasi")) || (!!b.u.sampul - !!a.u.sampul) || (!!b.u.temuan - !!a.u.temuan) || String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
+  pilihan: (a, b) => (b.relevansi || 0) - (a.relevansi || 0) || (!!b.u.sampul - !!a.u.sampul) || (!!b.u.temuan - !!a.u.temuan) || String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
   terbaru: (a, b) => String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
   terunduh: (a, b) => b.n - a.n || String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
 };
 function saring() {
   const q = norm(S.q.trim());
-  return D.docs.filter((d) => (!S.jenis || d.jenis === S.jenis) && (!S.topik || (d.kepakaran || []).includes(S.topik)) && (!S.tahun || d.tahun === S.tahun)
+  const bawaan = !adaFilter(); // tanpa saringan: salinan regulasi disembunyikan, rumahnya /regulasi
+  return D.docs.filter((d) => !(bawaan && d.jenis === "regulasi") && (!S.jenis || d.jenis === S.jenis) && (!S.topik || (d.kepakaran || []).includes(S.topik)) && (!S.tahun || d.tahun === S.tahun)
     && (!S.penerbit || d.penerbit === S.penerbit) && (!q || d.cari.includes(q))).sort(urutan[S.urut]);
 }
 function gambarSaring() {
@@ -153,10 +158,10 @@ function gambarSaring() {
 
 /* --------------------------------------------------- kartu -------------------------------------------------- */
 function sampulHtml(d, kelas = "", ceper = false) {
-  const jenisIk = IKON_JENIS[d.jenis] || "buku";
+  const jenisIk = IKON_JENIS[d.jenis] || "buku", tk = d._lap ? (d.kepakaran || [])[0] : null; /* laporan lembaga tanpa sampul: topik utamanya yang tampil, supaya kisi tidak berisi kartu kembar */
   return d.u.sampul
     ? `<span class="pu-sampul ${kelas}">${d.u.sampul_lanskap ? `<img class="pu-blur" src="${esc(d.u.sampul)}" width="600" height="849" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ""}<img${d.u.sampul_lanskap ? ' class="pu-lanskap"' : ""} src="${esc(d.u.sampul)}" width="600" height="849" alt="" loading="${ceper ? "eager" : "lazy"}" decoding="async"></span>`
-    : `<span class="pu-sampul pu-sampul-ik ${kelas}" data-jenis="${esc(d.jenis)}"><span class="pu-sampul-lingkar">${ikon(jenisIk, 34)}</span><b>${esc(labelJenis(d.jenis))}</b>${d.tahun ? `<small>${esc(d.tahun)}</small>` : ""}</span>`;
+    : `<span class="pu-sampul pu-sampul-ik ${tk ? `pu-t-${esc(tk)}` : ""} ${kelas}" data-jenis="${esc(d.jenis)}"><span class="pu-sampul-lingkar">${(tk && IKON_TEK[tk]) || ikon(jenisIk, 34)}</span><b>${esc(tk ? labelTopik(tk) : labelJenis(d.jenis))}</b>${d.tahun ? `<small>${esc(d.tahun)}</small>` : ""}</span>`;
 }
 const atr = esc; // atribut title (nama lengkap), bukan teks tampak
 const penBaris = (d) => (d.penerbit ? `<p class="pu-pen-baris" title="${atr(d.penerbit)}">${logoImg(d.penerbit, 18)}<span>${tautOrg(d.penerbit, ringkasPen(d.penerbit))}</span></p>` : "");
@@ -170,7 +175,7 @@ function kartuHtml(d) {
       ${penBaris(d)}
       <p class="pu-meta"><span class="pu-m" title="${esc(t("pu.i.terbit"))}">${ikon("tahun", 14)}<span>${esc(d.tahun || "-")}</span></span>${d._ug ? "" : `<span class="pu-m pu-n" title="${esc(t("pu.diunduh", { n: angka(d.n) }))}">${ikon("unduh", 14)}<span>${esc(angka(d.n))}</span></span>`}</p>
       ${top ? `<p class="pu-meta pu-topik-baris">${pilTopik(top)}</p>` : ""}${d._ug ? `<p class="pu-meta pu-ug-baris">${pilUg(d)}</p>` : ""}
-      <p class="pu-ring">${esc(d.ringkasan || "")}</p></div>
+      <p class="pu-ring">${esc(L(d.ringkasan))}</p></div>
     <footer class="pu-kaki"><button type="button" class="pu-lanjut" data-buka="${esc(d.id)}" aria-label="${b}">${esc(t("pu.selengkapnya"))}${ikon("panah-kanan", 16)}</button><span class="pu-m">${dok}</span></footer></article>`;
 }
 function gambarKisi() {
@@ -183,7 +188,8 @@ function gambarKisi() {
   const isi = document.getElementById("isi"), hal = document.getElementById("lagi");
   if (!baris.length) { isi.innerHTML = kosongHtml("pu.kosong", { data: "reset", kunci: "jm.kosong.reset" }); hal.replaceChildren(); return; }
   const potong = baris.slice((S.hal - 1) * PER, S.hal * PER);
-  isi.innerHTML = `<div class="pu-kisi">${potong.map(kartuHtml).join("")}</div>`;
+  const reg = S.jenis === "regulasi" || !adaFilter() ? `<p class="jm-bantu">${esc(t(S.jenis ? "pu.reg_rumah" : "pu.reg_sembunyi"))} <a href="/regulasi">${esc(t("pu.reg_buka"))}</a></p>` : "";
+  isi.innerHTML = reg + `<div class="pu-kisi">${potong.map(kartuHtml).join("")}</div>`;
   hal.innerHTML = paginasiHtml({ hal: S.hal, total: baris.length, per: PER, satuan: "jm.pag.u.dokumen" });
 }
 function ubin() {
@@ -230,23 +236,24 @@ const KATEGORI = [[/emisi|karbon|co2|gas rumah kaca/i, "peringatan"], [/investas
 const ikonPoin = (txt) => (KATEGORI.find(([re]) => re.test(txt)) || [])[1] || "";
 const pdfUrl = (d) => (/^https?:\/\/\S+\.pdf(\?\S*)?$/i.test(d.url || "") ? d.url : "");
 function hlmPil(d, hlm) {
-  const n = /\d+/.exec(hlm || ""); if (!n) return "";
+  const n = /\d+/.exec(String(hlm ?? "")); if (!n) return "";
   const isi = `${ikon("pdf", 14)}<span>${esc(t("pu.hlm.pendek", { n: n[0] }))}</span>`, u = pdfUrl(d);
   return u ? `<a class="pu-hlm" href="${esc(u)}#page=${n[0]}" target="_blank" rel="noopener noreferrer" title="${esc(t("pu.hlm.buka", { n: n[0] }))}">${isi}</a>` : `<span class="pu-hlm">${isi}</span>`;
 }
-const ptsHtml = (daftar, d) => `<ol class="pu-poin${daftar.length >= 4 ? " pu-dua" : ""}">${daftar.map((p) => { const ik = ikonPoin(p.teks); return `<li><span class="pu-no" aria-hidden="true"></span><span class="pu-poin-t">${ik ? `<span class="pu-poin-ik">${ikon(ik, 16)}</span>` : ""}<span>${angkaTebal(p.teks)}</span></span>${hlmPil(d, p.hlm)}</li>`; }).join("")}</ol>`;
+const ptsHtml = (daftar, d) => `<ol class="pu-poin${daftar.length >= 4 ? " pu-dua" : ""}">${daftar.map((p) => { const ik = ikonPoin(L(p.teks)); return `<li><span class="pu-no" aria-hidden="true"></span><span class="pu-poin-t">${ik ? `<span class="pu-poin-ik">${ikon(ik, 16)}</span>` : ""}<span>${angkaTebal(L(p.teks))}</span></span>${hlmPil(d, p.hlm)}</li>`; }).join("")}</ol>`;
 function overviewHtml(d) {
-  const angkaH = (d.u.angka || []).length ? `<div class="pu-angka">${d.u.angka.map((a) => `<div class="pu-ang"><span class="pu-ang-ik">${ikon(ikonPoin(a.label + " " + (a.satuan || "")) || "analisis", 18)}</span><div><p><b>${esc(a.nilai)}</b>${a.satuan ? `<span>${esc(a.satuan)}</span>` : ""}</p><small>${esc(a.label)}</small>${hlmPil(d, a.hlm)}</div></div>`).join("")}</div>` : "";
-  return `<section>${sh("info", "pu.ringkasan")}<p>${esc(d.ringkasan || "")}</p></section>
+  const angkaH = (d.u.angka || []).length ? `<div class="pu-angka">${d.u.angka.map((a) => `<div class="pu-ang"><span class="pu-ang-ik">${ikon(ikonPoin(L(a.label) + " " + (a.satuan || "")) || "analisis", 18)}</span><div><p><b>${esc(a.nilai)}</b>${a.satuan ? `<span>${esc(a.satuan)}</span>` : ""}</p><small>${esc(L(a.label))}${a.jenis === "proyeksi" || a.jenis === "survei" ? ` <span class="jm-pil">${esc(t("pu.jenis_angka." + a.jenis))}</span>` : ""}</small>${hlmPil(d, a.hlm)}</div></div>`).join("")}</div>` : "";
+  return `<section>${sh("info", "pu.ringkasan")}<p>${esc(L(d.ringkasan))}</p>${/^\/dokumen-data#[a-z0-9-]+$/.test(d.data_href || "") ? `<p><a class="pu-chip" href="${esc(d.data_href)}">${esc(t("pu.angka_halaman"))}</a></p>` : ""}</section>
     ${angkaH ? `<section>${sh("analisis", "pu.angka")}${angkaH}</section>` : ""}
     ${(d.poin_kunci || []).length ? `<section>${sh("centang", "pu.poin")}${ptsHtml(d.poin_kunci, d)}</section>` : ""}`;
 }
 function insightHtml(d) {
-  const tt = d.u.temuan || [], tau = d.u.tautan || [];
-  if (!tt.length && !tau.length) return `<div class="jm-kosong">${ikon("info", 28)}<p>${esc(t("pu.insight.kosong"))}</p></div>`;
+  const tt = d.u.temuan || [], tau = d.u.tautan || [], gr = d.u.grafik || [];
+  const grafikHtml = () => gr.map((g) => `<a class="pu-chip" href="/ruang-analisis?a=${encodeURIComponent(g.id)}">${esc(L(g.judul))}</a>`).join("");
+  if (!tt.length && !tau.length && !gr.length) return `<div class="jm-kosong">${ikon("info", 28)}<p>${esc(t("pu.insight.kosong"))}</p></div>`;
   const kel = (j) => tau.filter((x) => x.jenis === j);
   const grup = ["regulasi", "proyek", "organisasi", "provinsi", "teknologi"].filter((j) => kel(j).length).map((j) => `<div class="pu-tau"><h4>${esc(t("pu.tautan." + j))}</h4><div class="pu-chips">${kel(j).map((x) => `<a class="pu-chip" href="${esc(x.href)}">${esc(x.label)}</a>`).join("")}</div></div>`).join("");
-  return `${tt.length ? `<section>${sh("insight", "pu.temuan")}${ptsHtml(tt, d)}</section>` : ""}${grup ? `<section>${sh("tautan", "pu.tautan")}<p class="pu-bantu">${esc(t("pu.tautan.bantu"))}</p>${grup}</section>` : ""}`;
+  return `${tt.length ? `<section>${sh("insight", "pu.temuan")}${ptsHtml(tt, d)}</section>` : ""}${gr.length ? `<section>${sh("grafik", "pu.grafik")}<div class="pu-chips">${grafikHtml()}</div></section>` : ""}${d.u.catatan ? `<section>${sh("info", "pu.catatan")}<p>${esc(L(d.u.catatan))}</p></section>` : ""}${grup ? `<section>${sh("tautan", "pu.tautan")}<p class="pu-bantu">${esc(t("pu.tautan.bantu"))}</p>${grup}</section>` : ""}`;
 }
 const namaBerkas = (d, b) => b.nama || (b.id === "utama" ? t("pu.berkas.utama") : b.id);
 function berkasHtml(d) {
@@ -295,6 +302,7 @@ function bukaDetail(id) {
   const d = D.byId.get(id), dlg = document.getElementById("detail");
   if (!d) return;
   S.id = id; tulisUrl();
+  if (d._lap && !d._rinci) { d._rinci = true; statis("/data/laporan/" + encodeURIComponent(id) + ".json").then((r) => { d.u = { ...d.u, ...r }; if (S.id !== id || !dlg.open) return; dlg.querySelector("#pu-p-overview").innerHTML = overviewHtml(d); dlg.querySelector("#pu-p-insight").innerHTML = insightHtml(d); }).catch(() => { d._rinci = false; }); }
   dlg.innerHTML = detailHtml(d);
   dlg.setAttribute("aria-labelledby", "pu-dj");
   if (!d._ug) terkaitHtml("dokumen", id).then((h) => { const a = dlg.querySelector(".pu-d-kanan") || dlg; if (h && dlg.open && S.id === id && !dlg.querySelector("#terkait")) a.insertAdjacentHTML("beforeend", h); });

@@ -64,8 +64,8 @@ test("siaran pers: satu bidang saja, di luar kata kunci tidak dipakai", () => {
 test("deret angka kunci: hanya bila titik terakhir sama dengan angka yang tampil", () => {
   const E = { target: baca("target.json"), harga: baca("harga_komponen.json"), ember: baca("ember_bulanan.json") };
   const angka = baca("ringkasan_eksekutif.json").angka, ambil = (k) => angka.find((a) => a.kode === k);
-  for (const [k, d] of [["kapasitas", 0], ["bauran", 1], ["modul", 2], ["emisi", 1]]) assert.ok(deretAngka(ambil(k), E, d)?.seri.length >= 2, k);
-  for (const k of ["investasi", "proyek", "regulasi", "kerja"]) assert.equal(deretAngka(ambil(k), E), null, k);
+  for (const [k, d] of [["modul", 2], ["emisi", 1]]) assert.ok(deretAngka(ambil(k), E, d)?.seri.length >= 2, k);
+  for (const k of ["kapasitas", "bauran", "investasi", "proyek", "regulasi", "kerja"]) assert.equal(deretAngka(ambil(k), E), null, k); // kapasitas dan bauran: angka utama E-36 (ESDM 2025) tidak punya deret sumber yang sama
   assert.equal(deretAngka({ ...ambil("emisi"), nilai: 1 }, E, 1), null);
   assert.equal(deret("toString", E), null);
   assert.equal(deretSvgHtml([{ v: 1 }], "x"), "");

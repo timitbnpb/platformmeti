@@ -28,3 +28,6 @@
   .tp-waktu li{grid-template-columns:auto 1fr;gap:4px 8px}
   .tp-waktu li>:last-child{grid-column:1/-1}
 }
+.tp-an-hal{margin-block-start:var(--gut)}
+.tp-an-kp{display:flex;flex-wrap:wrap;gap:var(--gut);align-items:center;justify-content:space-between}
+.tp-an-kp h2{margin:0}

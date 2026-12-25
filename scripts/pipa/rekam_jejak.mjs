@@ -13,13 +13,14 @@
 // Etika: UA jujur, 1 permintaan serentak, jeda >= 2 dtk, 403 = berhenti, 429 = tunggu Retry-After.
 // Pengecualian robots yang disengaja: api.php Wikidata/Wikipedia/Commons dan SPARQL (antarmuka mesin resmi Wikimedia,
 // diatur kebijakan User-Agent, bukan robots; pemilik menyebut SPARQL dan Commons eksplisit). Halaman HTML tetap cek robots.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const D = (...p) => path.join(ROOT, 'data-panen', ...p);

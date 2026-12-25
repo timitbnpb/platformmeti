@@ -5,41 +5,41 @@
   {
    "kode": "kapasitas",
    "ikon": "petir",
-   "nilai": 13856,
+   "nilai": 15162,
    "satuan": "MW",
-   "tahun": 2024,
+   "tahun": 2025,
    "tingkat": "resmi",
    "sumber": {
-    "judul": "Statistik Ketenagalistrikan Tahun 2024",
-    "penerbit": "Ditjen Ketenagalistrikan, Kementerian ESDM",
-    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+    "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+    "penerbit": "Ditjen EBTKE, Kementerian ESDM",
+    "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
     "tingkat_bukti": "",
-    "halaman": "Tabel 21 hlm 21; hidro=PLTA/M; PLTS termasuk PLTS Atap; PLTGB (30 MW 2022, 250 MW 2023, 450 MW 2024) tidak dihitung"
+    "halaman": "Tabel 3.9; 15.630 MW dikurangi 468 MW gasifikasi batu bara dan panas buang"
    }
   },
   {
    "kode": "bauran",
    "ikon": "grafik",
-   "nilai": 18.1,
+   "nilai": 16.3,
    "satuan": "%",
-   "tahun": 2024,
-   "tingkat": "via-pihak-ketiga",
+   "tahun": 2025,
+   "tingkat": "resmi",
    "sumber": {
-    "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
-    "penerbit": "Our World in Data (CC BY 4.0)",
-    "url": "https://github.com/owid/energy-data",
-    "tingkat_bukti": "via-pihak-ketiga"
+    "judul": "Bauran EBT di sektor listrik lampaui target RUKN (9 Januari 2026)",
+    "penerbit": "Kementerian ESDM",
+    "url": "https://www.esdm.go.id/id/media-center/arsip-berita/bauran-ebt-di-sektor-listrik-lampaui-target-rukn",
+    "tingkat_bukti": "resmi"
    }
   },
   {
    "kode": "investasi",
    "ikon": "kartu",
-   "nilai": 23.4,
+   "nilai": 29.3,
    "satuan": "USD miliar",
    "tahun": 2026,
    "tingkat": "campuran",
    "sumber": {
-    "judul": "Pendanaan tercatat di Direktori METI: jumlah nilai 265 entri proyek bernilai, tanpa yang batal atau ditarik",
+    "judul": "Pendanaan tercatat di Direktori METI: jumlah nilai 280 entri proyek bernilai, tanpa yang batal atau ditarik",
     "penerbit": "Direktori METI",
     "url": "/pendanaan",
     "tingkat_bukti": "campuran"
@@ -48,18 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 67,
+   "nilai": 61,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 45,
-    "dasar": 250,
-    "total": 590,
-    "beroperasi": 135
+    "terlambat": 36,
+    "dasar": 251,
+    "total": 570,
+    "beroperasi": 141
    },
    "sumber": {
-    "judul": "Proyek terlacak (590); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (570); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -76,7 +76,7 @@
     "bulan_ini": 0
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 500 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 490 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"
@@ -85,13 +85,13 @@
   {
    "kode": "kerja",
    "ikon": "koper",
-   "nilai": 21322,
+   "nilai": 11810,
    "satuan": "orang",
    "tahun": 2026,
    "tingkat": "est",
    "est": true,
    "sumber": {
-    "judul": "Kebutuhan tenaga kerja konstruksi dan O&M dari 221 proyek RUPTL (11119 MW) dikali faktor Rutovitz, tahun 2026; estimasi, bukan data lowongan",
+    "judul": "Kebutuhan tenaga kerja konstruksi dan O&M dari 212 proyek RUPTL (8681 MW) dikali faktor Rutovitz, tahun 2026; estimasi, bukan data lowongan",
     "penerbit": "Direktori METI",
     "url": "/kerja",
     "tingkat_bukti": "riset"
@@ -148,8 +148,8 @@
    "periode": "2026-11",
    "lalu": "2026-10",
    "berita": [
-    26,
-    80
+    65,
+    22
    ],
    "regulasi": [
     0,
@@ -166,9 +166,9 @@
    "kode": "celah",
    "ikon": "tingkat",
    "angka": {
-    "celah_mw": 42569,
-    "per_tahun": 4256.9,
-    "kali": 7.2,
+    "celah_mw": 41263,
+    "per_tahun": 4584.8,
+    "kali": 7.7,
     "laju": 592.6,
     "tahun": 2034
    },
@@ -178,20 +178,20 @@
    "kode": "bauran",
    "ikon": "grafik",
    "angka": {
-    "real": 18.1,
-    "tahun_real": 2024,
+    "real": 16.3,
+    "tahun_real": 2025,
     "target": 34.3,
     "tahun_target": 2034,
-    "selisih": 16.2
+    "selisih": 18
    }
   },
   {
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 45,
-    "dari": 250,
-    "persen": 18,
+    "lambat": 36,
+    "dari": 251,
+    "persen": 14,
     "tahun": 2026
    }
   },

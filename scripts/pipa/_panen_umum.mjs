@@ -1,10 +1,11 @@
 // Pembantu bersama panen C: angka format Indonesia, kode provinsi BPS, halaman PDF (pdftotext), UA/jeda sopan.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 export const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const TANGGAL = (process.argv.find(a => a.startsWith('--tanggal=')) || '--tanggal=2026-11-07').slice(10);
 export const tidur = ms => new Promise(r => setTimeout(r, ms));
 

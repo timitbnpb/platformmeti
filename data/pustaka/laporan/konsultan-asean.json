@@ -1,0 +1,230 @@
+{
+ "laporan": [
+  {
+   "id": "bain-sea-green-2025",
+   "judul": "Southeast Asia's Green Economy 2025: Unlocking Systems for Growth and Impact",
+   "penerbit": "Bain & Company, GenZero, Google, Standard Chartered, Temasek",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025-05",
+   "url_pdf": null,
+   "url_hal": "https://www.bain.com/insights/southeast-asias-green-economy-2025/",
+   "bahasa": "en",
+   "halaman": 174,
+   "wilayah": "Asia Tenggara",
+   "topik": [
+    "jaringan",
+    "bioenergi",
+    "kendaraan-listrik",
+    "pembiayaan",
+    "karbon",
+    "kebijakan",
+    "efisiensi",
+    "mineral",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan ini menilai kemajuan ekonomi hijau enam negara ASEAN dan mengusulkan tiga solusi lintas sistem: bioekonomi, jaringan listrik generasi baru, dan ekosistem kendaraan listrik, ditopang pembiayaan, pasar karbon, dan kecerdasan buatan. Ada halaman khusus Indonesia tentang emisi dan investasi hijau.",
+    "en": "This annual report tracks the green economy in six ASEAN countries and proposes three system-wide solutions: bioeconomy, a next-generation power grid and an electric vehicle ecosystem, backed by finance, carbon markets and AI. It has Indonesia pages on emissions and green investment.",
+    "zh": "这份年度报告评估东盟六国绿色经济进展，提出生物经济、新一代电网和电动汽车生态三项系统性方案，并以融资、碳市场和人工智能为支撑。报告设有印尼排放与绿色投资专页。"
+   },
+   "relevansi": 5,
+   "catatan": {
+    "id": "Sudah terbit edisi 2026 yang belum dibaca di sini. Data terutama 2023 dan 2024; angka 2030 ke atas adalah proyeksi atau sasaran penulis. Penulis punya kepentingan usaha di pasar ini. Investasi hijau hanya transaksi swasta di atas 10 juta dolar AS. Ada ketidakcocokan internal: tambahan PDB kendaraan listrik sekitar 55 miliar dolar (halaman 89) lawan 53 miliar (halaman 96); porsi kredit terbit terhadap potensi ditulis 1% (halaman 68) dan 3% (halaman 120) dengan basis berbeda; total emisi pusat data sekitar 80 juta ton sedangkan bagiannya 45 dan 30.",
+    "en": "A 2026 edition has since been published and is not covered here. Data are mainly 2023 and 2024; figures for 2030 onward are the authors' projections or targets. The authors have commercial interests in this market. Green investment counts only private deals above USD 10 million. Internal inconsistencies: electric vehicle GDP gain about USD 55 billion (page 89) versus 53 billion (page 96); credits issued against potential put at 1% (page 68) and 3% (page 120) on different bases; data centre emissions total about 80 Mt while the parts are 45 and 30.",
+    "zh": "其后已发布2026年版，本条未涵盖。数据主要为2023和2024年；2030年及以后的数字为作者预测或目标。作者在该市场有商业利益。绿色投资仅计1000万美元以上的私人交易。内部不一致：电动汽车带来的GDP增量约550亿美元（第89页）与530亿美元（第96页）；碳信用签发量占潜力比例写作1%（第68页）和3%（第120页），口径不同；数据中心排放合计约8000万吨，而分项为4500万和3000万吨。"
+   },
+   "angka": [
+    {
+     "nilai": "320",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Penurunan emisi dari tiga solusi, Asia Tenggara, 2030",
+      "en": "Emissions cut from three solutions, Southeast Asia, 2030",
+      "zh": "三项方案减排量，东南亚，2030年"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 57
+    },
+    {
+     "nilai": "30",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Kebutuhan investasi jaringan listrik menurut IEA yang dikutip laporan, Asia Tenggara, 2035",
+      "en": "Grid investment needed per the IEA as cited, Southeast Asia, 2035",
+      "zh": "报告引用IEA的电网投资需求，东南亚，2035年"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 75
+    },
+    {
+     "nilai": "9 dari 18",
+     "satuan": "proyek",
+     "label": {
+      "id": "Sambungan listrik lintas batas yang sudah beroperasi, Asia Tenggara, 2025",
+      "en": "Cross-border power links in operation, Southeast Asia, 2025",
+      "zh": "已投运的跨境联网项目，东南亚，2025年"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 79
+    },
+    {
+     "nilai": "41",
+     "satuan": "TWh",
+     "label": {
+      "id": "Susut transmisi dan distribusi, Indonesia, 2030",
+      "en": "Transmission and distribution losses, Indonesia, 2030",
+      "zh": "输配电损耗，印尼，2030年"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 75
+    },
+    {
+     "nilai": "18 sampai 20",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Kebutuhan investasi hijau untuk tiga solusi, Indonesia, 2030",
+      "en": "Green investment need for three solutions, Indonesia, 2030",
+      "zh": "三项方案绿色投资需求，印尼，2030年"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 25
+    },
+    {
+     "nilai": "1.241",
+     "satuan": "juta USD",
+     "label": {
+      "id": "Investasi hijau swasta, Indonesia, 2024",
+      "en": "Private green investment, Indonesia, 2024",
+      "zh": "私人绿色投资，印尼，2024年"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 164
+    },
+    {
+     "nilai": "8,0",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Modal pembiayaan campuran kumulatif, Indonesia, 2023",
+      "en": "Cumulative blended finance capital, Indonesia, 2023",
+      "zh": "累计混合融资资本，印尼，2023年"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 108
+    },
+    {
+     "nilai": "1.655",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca, Indonesia, 2023",
+      "en": "Greenhouse gas emissions, Indonesia, 2023",
+      "zh": "温室气体排放，印尼，2023年"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 163
+    },
+    {
+     "nilai": "6,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Kebutuhan daya pusat data, Asia Tenggara, 2030",
+      "en": "Data centre power demand, Southeast Asia, 2030",
+      "zh": "数据中心用电功率，东南亚，2030年"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 133
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi sekitar bahan bakar fosil dalam pembangkitan listrik, Asia Tenggara, tahun data tidak disebut (terbit 2025)",
+      "en": "Approximate fossil share of power generation, Southeast Asia, data year not stated (published 2025)",
+      "zh": "化石燃料发电大致占比，东南亚，数据年份未注明（2025年发布）"
+     },
+     "tahun": null,
+     "jenis": "data",
+     "hlm": 38
+    },
+    {
+     "nilai": "15 sampai 20",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi mobil listrik baterai dalam penjualan mobil baru, Indonesia, 2030",
+      "en": "Battery electric share of new car sales, Indonesia, 2030",
+      "zh": "纯电动车占新车销量比例，印尼，2030年"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 92
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Rencanakan pembangkit terbarukan sepaket dengan transmisi. Tanpa penguatan jaringan, produksi terpangkas dan imbal hasil proyek turun.",
+      "en": "Plan renewable plants together with transmission. Without grid reinforcement output is curtailed and returns fall.",
+      "zh": "可再生电源应与输电一并规划。若不加强电网，出力会被削减，项目回报下降。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Mulai sambungan listrik dari pasangan dua negara, dan sepakati lebih dulu tarif titip daya, pembagian biaya, serta standar teknis.",
+      "en": "Start interconnection with two-country links, agreeing wheeling tariffs, and technical standards first.",
+      "zh": "联网宜从双边线路起步，先商定过网费和技术标准。"
+     },
+     "hlm": 79
+    },
+    {
+     "teks": {
+      "id": "Kawasan industri hijau dapat menjadi tempat uji: pembangkit terbarukan, transmisi, pabrik, dan pusat data dihubungkan lewat perjanjian jual beli listrik jangka panjang.",
+      "en": "Green industrial parks can be test beds linking renewable plants, transmission, factories and data centres through long-term power purchase agreements.",
+      "zh": "绿色工业园可作试验场，以长期购电协议连接可再生电源、输电、工厂和数据中心。"
+     },
+     "hlm": 83
+    },
+    {
+     "teks": {
+      "id": "Kaji teknologi peningkat kapasitas jalur yang sudah ada sebelum membangun jalur baru.",
+      "en": "Assess technologies that raise the capacity of existing lines before building new ones.",
+      "zh": "新建线路前，先评估提升现有线路容量的技术。"
+     },
+     "hlm": 87
+    },
+    {
+     "teks": {
+      "id": "Pensiun dini PLTU memerlukan kredit transisi yang dapat diverifikasi, pinjaman lunak atau jaminan, kontrak beli multi tahun, dan rencana transisi berkeadilan.",
+      "en": "Early coal retirement needs verifiable transition credits, concessional loans or guarantees, multi-year offtake and a just transition plan.",
+      "zh": "煤电提前退役需要可核查的转型信用、优惠贷款或担保、多年期购电合同和公正转型计划。"
+     },
+     "hlm": 127
+    },
+    {
+     "teks": {
+      "id": "Elektrifikasi kendaraan niaga lewat koridor angkutan tertentu dengan pengisi daya berpasok listrik terbarukan, diuji kecil dulu.",
+      "en": "Electrify commercial fleets along chosen freight corridors with renewably supplied chargers, piloting small first.",
+      "zh": "沿选定货运走廊推进商用车电动化，以可再生电力供电充电，先小规模试点。"
+     },
+     "hlm": 99
+    },
+    {
+     "teks": {
+      "id": "Kebijakan campuran bahan bakar nabati perlu sertifikasi dan keterlacakan bahan baku limbah agar tidak mendorong pembukaan lahan.",
+      "en": "Biofuel blending policy needs certification and traceability of waste feedstock so it does not drive land clearing.",
+      "zh": "生物燃料掺混政策需对废弃物原料实行认证和溯源，避免诱发毁林开垦。"
+     },
+     "hlm": 72
+    }
+   ]
+  }
+ ]
+}

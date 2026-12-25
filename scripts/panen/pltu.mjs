@@ -143,7 +143,7 @@ export function bangun() {
     jumlah_unit: unit.length, jumlah_pembangkit: pembangkit.length, dibatalkan_dikecualikan: batal, mw_operasi: op.reduce((s, x) => s + x.mw, 0), mw_captive_operasi: op.filter((x) => x.captive).reduce((s, x) => s + x.mw, 0),
     mw_konstruksi: unit.filter((x) => x.st === 'konstruksi').reduce((s, x) => s + x.mw, 0), unit_operasi: op.length, umur_rata_tertimbang: +(op.reduce((s, x) => s + (x.umur || 0) * x.mw, 0) / op.reduce((s, x) => s + x.mw, 0)).toFixed(1),
     emisi_ct_total_t: Math.round(pembangkit.reduce((s, p) => s + (p.emisi_ct_t || 0), 0)), tahun_acuan_umur: TAHUN,
-    catatan: 'Unit berstatus cancelled tidak dimuat. Umur = 2026 dikurangi tahun operasi (hanya unit beroperasi). emisi_ct = jumlah aset Climate TRACE yang cocok per pembangkit (estimasi satelit/model, bukan laporan operator). co2_gem_jt = estimasi GEM per unit. kematian_est dan biaya_est per provinsi = alokasi kasar nasional CREA 2023 menurut MW operasi, label EST, bukan hasil CREA per wilayah.',
+    catatan: 'Unit berstatus cancelled tidak dimuat. Umur = 2026 dikurangi tahun operasi (hanya unit beroperasi). Emisi Climate TRACE = jumlah aset Climate TRACE yang cocok per pembangkit (estimasi satelit/model, bukan laporan operator). Emisi CO2 GEM = estimasi per unit. Perkiraan kematian dan biaya per provinsi = alokasi kasar nasional CREA 2023 menurut MW operasi, label EST, bukan hasil CREA per wilayah.',
   };
   return { lapis: 'publik', dibangun_pada: '2026-11-08', jumlah: pembangkit.length, sumber: SUMBER, meta, baris: pembangkit, unit, kandidat: [...kandidat, ...gemRencana, ...usia], dampak: { nasional: DAMPAK_NASIONAL, provinsi, toxic20_nama: TOXIC20 } };
 }

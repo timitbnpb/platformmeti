@@ -8,6 +8,7 @@
 // Etika (sama dengan panen_perusahaan.mjs): UA jujur tanpa surel, robots.txt dibaca dulu + Crawl-delay, jeda >= 2 dtk per host,
 // 403/429 = host dihentikan, tanpa login/CAPTCHA/medsos/LinkedIn/paywall. Foto hanya dari domain situs yang sama. Tanpa surel/HP orang.
 // Ekstraksi heuristik teks halaman (ekstraksi:'heuristik', tingkat_bukti 'kata-pihak'). Daftar tolak: nama di daftar-tolak-calon.jsonl dilewati.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -17,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 import { teks, namaOk, kunciNama, jenisJabatan, fotoKandidat, uraiPengurus } from './panen_perusahaan.mjs';
 import { namaBaku } from '../../public/inti/nama_baku.js';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');
 const HARI_INI = new Date().toISOString().slice(0, 10);

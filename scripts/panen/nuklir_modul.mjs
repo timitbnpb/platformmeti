@@ -7,6 +7,7 @@
 // Panen mentah (bila perlu) memakai scripts/pipa/_panen_sopan.mjs (UA sopan, robots, jeda >= 2 dtk, stop 403/429).
 // Pakai: --bangun | --selftest | --cek-url
 import fs from 'node:fs';
+import { bersih } from '../pipa/topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -31,6 +32,7 @@ export const SUMBER_BARU = [
   S('wnn-us-smr', 'USA, Indonesia announce partnership on SMRs (20 Maret 2023)', 'World Nuclear News', 'https://world-nuclear-news.org/articles/usa,-indonesia-announce-partnership-on-smrs', 2023),
   S('wnn-rosatom-fpu', 'Rosatom signs floating nuclear power deal for Indonesia (19 Oktober 2026)', 'World Nuclear News', 'https://world-nuclear-news.org/articles/rosatom-signs-floating-nuclear-power-deal-for-indonesia', 2026),
   S('bapeten-fnpp', 'Bapeten discusses regulatory framework for floating nuclear power plants through workshop (29-30 April 2026; ringkasan hasil pencarian)', 'Bapeten', 'https://bapeten.go.id/berita/bapeten-discusses-regulatory-framework-for-floating-nuclear-power-plants-through-workshop-105238', 2026, 'resmi'),
+  S('investortrust-mentok', 'Bapeten Setujui Evaluasi Tapak PLTN di Bangka, PLN NP Usung Reaktor SMR 250 MWe (27 November 2026)', 'Investortrust', 'https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe', 2026, 'media'),
   S('republika-evaluasi', 'Bapeten setujui evaluasi tapak pembangunan reaktor nuklir Thorcon di Bangka Belitung (8 Agustus 2025)', 'Republika', 'https://ekonomi.republika.co.id/berita/t0nfv5490/bapeten-setujui-evaluasi-tapak-pembangunan-reaktor-nuklir-thorcon-di-bangka-belitung', 2025),
   S('detik-bapeten-proses', 'Perizinan PLTN Thorcon masih proses di Bapeten, belum sampai ESDM (Agustus 2025; hanya judul dan ringkasan pencarian)', 'detikFinance', 'https://finance.detik.com/energi/d-8068301/perizinan-pltn-thorcon-masih-proses-di-bapeten-belum-sampai-esdm', 2025),
   S('kedglobal-khnp', 'KHNP menandatangani MOU dengan PLN Nusantara Power untuk i-SMR di Indonesia (Desember 2023; ringkasan hasil pencarian)', 'KED Global', 'https://amp.kedglobal.com/newsView/ked202312040014', 2023),
@@ -71,7 +73,8 @@ export function sumberGabung() {
 const ORG = { pln: 'su_ed074ff5', esdm: 'l_7278e0528a', brin: 'l_973f60de15', brin_energi: 'l_0d81cf4cb1', pln_np: 'p_ff7a390a42', pln_ip: 'p_5a2e7d0c63', hyundai: 'en_fd9cbcff6c' };
 const b = (id, sumber_id, tingkat_bukti, extra = {}) => ({ ...id, sumber_id, tingkat_bukti, ...extra });
 
-export function bangun() {
+export function bangun() { return bersih(bangunMentah()); }
+function bangunMentah() {
   return {
     lapis: 'nuklir', dibangun_pada: T, tanggal: T,
     keterangan: 'Modul nuklir ujung ke ujung. Berkas ini hanya memuat rujukan id ke data yang sudah ada dan butir baru bersumber; butir energi baru, tabel topik nuklir, proyek, regulasi, isu, dan organisasi dibaca dari berkasnya sendiri saat runtime.',
@@ -85,7 +88,7 @@ export function bangun() {
     },
     rencana: {
       angka: [
-        b({ k: 'ruptl', nilai: 500, satuan: 'MW', tahun: 2033, ket: L('RUPTL 2025-2034, skenario RE Base: 250 MW di Sumatera (2032) dan 250 MW di Kalimantan Barat (2033). Daftar proyek platform baru memuat yang di Sumatera.', 'RUPTL 2025-2034, RE Base scenario: 250 MW in Sumatra (2032) and 250 MW in West Kalimantan (2033). The platform project list only holds the Sumatra one so far.') }, 'ruptlp', 'resmi'),
+        b({ k: 'ruptl', nilai: 500, satuan: 'MW', tahun: 2033, ket: L('RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2033).', 'RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2033).') }, 'ruptlp', 'resmi'),
         b({ k: 'pln7', nilai: 7, satuan: 'GW', tahun: 2040, ket: L('Tambahan sekitar 7 GW hingga 2040 menurut Direktur Utama PLN, di luar RUPTL.', 'About 7 GW more by 2040 per PLN\'s president director, outside the RUPTL.') }, 'detik-7gw', 'media'),
         b({ k: 'den44', nilai: 44, satuan: 'GW', tahun: 2060, ket: L('Sekretaris Jenderal DEN: 35 GW listrik dan 9 GW hidrogen; ESDM Februari 2025 menyebut 42 GW.', 'DEN Secretary General: 35 GW power and 9 GW hydrogen; the Energy Ministry said 42 GW in February 2025.') }, 'den26', 'media'),
       ],
@@ -152,7 +155,7 @@ export function bangun() {
     tapak: {
       sorotan: [
         { k: 'muria', nama: 'Muria', prov_kode: '33', status: 'kandidat', pihak: [], ket: L('Disebut BRIN sebagai satu dari tiga lokasi yang dinilai paling siap.', 'Named by BRIN as one of the three sites judged most ready.'), sumber_id: 'katadata-nepio', tingkat_bukti: 'media' },
-        { k: 'bangka_barat', nama: 'Bangka Barat', prov_kode: '19', status: 'kandidat', pihak: [], ket: L('Disebut BRIN sebagai satu dari tiga lokasi yang dinilai paling siap; data Bangka paling banyak menurut Dirjen EBTKE.', 'Named by BRIN as one of the three sites judged most ready; Bangka has the most data per the EBTKE director general.'), sumber_id: 'katadata-nepio', tingkat_bukti: 'media', sumber_tambahan: ['detik-babel-kalbar'] },
+        { k: 'bangka_barat', nama: 'Bangka Barat', prov_kode: '19', status: 'evaluasi-tapak', pihak: ['PLN Nusantara Power'], ket: L('Persetujuan evaluasi tapak Bapeten (bukan izin tapak) untuk PLN Nusantara Power di Teluk Menggris, Mentok; SMR 250 MWe, diajukan 8 Juli 2026 dan diberitakan 27 November 2026.', 'Bapeten site evaluation approval (not a site permit) for PLN Nusantara Power at Teluk Menggris, Mentok; 250 MWe SMR, filed 8 July 2026 and reported 27 November 2026.'), sumber_id: 'investortrust-mentok', tingkat_bukti: 'media', sumber_tambahan: ['katadata-nepio', 'detik-babel-kalbar'] },
         { k: 'bangka_selatan', nama: 'Bangka Selatan', prov_kode: '19', status: 'kandidat', pihak: [], ket: L('Disebut BRIN sebagai satu dari tiga lokasi yang dinilai paling siap.', 'Named by BRIN as one of the three sites judged most ready.'), sumber_id: 'katadata-nepio', tingkat_bukti: 'media' },
         { k: 'kelasa', nama: 'Pulau Kelasa (Gelasa)', prov_kode: '19', status: 'evaluasi-tapak', pihak: ['ThorCon'], ket: L('Persetujuan evaluasi tapak Bapeten untuk Thorcon 500; izin tapak belum terbit; warga dan organisasi sipil menyuarakan penolakan.', 'Bapeten site evaluation approval for Thorcon 500; site permit not yet issued; residents and civil society voiced objections.'), sumber_id: 'republika-evaluasi', tingkat_bukti: 'media', sumber_tambahan: ['detik_tapak', 'mongabay_gelasa'] },
         { k: 'kalbar', nama: 'Kalimantan Barat', prov_kode: '61', status: 'studi', pihak: ['PLN', 'NuScale'], ket: L('Lokasi RUPTL; tahap pra-FS, kajian bersama AS dan Jepang menuju FEED. Datanya belum jelas menurut Dirjen EBTKE.', 'RUPTL site; pre-feasibility stage, joint study with the US and Japan heading to FEED. Data still unclear per the EBTKE director general.'), sumber_id: 'detik-babel-kalbar', tingkat_bukti: 'media', sumber_tambahan: ['petromindo-feed'] },

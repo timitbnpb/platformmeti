@@ -176,8 +176,10 @@ function chartHtml(b, umur) {
   const W = 760, H = 300, L = 62, R = 18, T = 16, B = 38, n = b.length;
   const v = b.flatMap((x) => [x.kumProyek, x.kumEkuitas]), lo = Math.min(0, ...v), hi = Math.max(0, ...v), rg = hi - lo || 1;
   const X = (i) => L + (i / (n - 1)) * (W - L - R), Y = (y) => T + (1 - (y - lo) / rg) * (H - T - B);
+  // satuan sumbu mengikuti besar proyek: di bawah Rp1 miliar pakai juta
+  const juta = Math.max(hi, -lo) < 1e9, bagi = juta ? 1e6 : 1e9;
   let g = "";
-  for (let i = 0; i <= 4; i++) { const y = lo + (rg * i) / 4; g += `<line class="mk-grid" x1="${L}" x2="${W - R}" y1="${Y(y).toFixed(1)}" y2="${Y(y).toFixed(1)}"/><text class="mk-sb" x="${L - 6}" y="${(Y(y) + 4).toFixed(1)}" text-anchor="end">${esc(N(y / 1e9, 1))}</text>`; }
+  for (let i = 0; i <= 4; i++) { const y = lo + (rg * i) / 4; g += `<line class="mk-grid" x1="${L}" x2="${W - R}" y1="${Y(y).toFixed(1)}" y2="${Y(y).toFixed(1)}"/><text class="mk-sb" x="${L - 6}" y="${(Y(y) + 4).toFixed(1)}" text-anchor="end">${esc(N(y / bagi, 1))}</text>`; }
   g += `<line class="mk-nol" x1="${L}" x2="${W - R}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}"/>`;
   const langkah = Math.ceil(n / 10);
   b.forEach((x, i) => { if (i % langkah === 0 || i === n - 1) g += `<text class="mk-sb" x="${X(i).toFixed(1)}" y="${H - B + 16}" text-anchor="middle">${x.tahun}</text>`; });
@@ -189,7 +191,7 @@ function chartHtml(b, umur) {
     g += `<rect class="mk-hit" x="${(X(i) - kolW / 2).toFixed(1)}" y="${T}" width="${kolW.toFixed(1)}" height="${H - T - B}"><title>${esc(t("mk.tip.tahun", { n: x.tahun }))}: ${esc(t("mk.lg.proyek"))} ${esc(rp(x.kumProyek))}; ${esc(t("mk.lg.ekuitas"))} ${esc(rp(x.kumEkuitas))}</title></rect>`;
   });
   const leg = `<ul class="mk-leg"><li><i class="mk-sw1"></i>${esc(t("mk.lg.proyek"))}</li><li><i class="mk-sw2"></i>${esc(t("mk.lg.ekuitas"))}</li></ul>`;
-  return exHtml({ id: "mk-grafik", ikon: "grafik", topik: t("mk.gr.ey"), judulHtml: esc(t("mk.gr.j", { n: umur })), subHtml: esc(t("mk.gr.s")) + " " + pil("an.est"),
+  return exHtml({ id: "mk-grafik", ikon: "grafik", topik: t("mk.gr.ey"), judulHtml: esc(t("mk.gr.j", { n: umur, u: t(juta ? "mk.gr.u.juta" : "mk.gr.u.miliar") })), subHtml: esc(t("mk.gr.s") + (S.bis === "netmeter" ? " " + t("mk.bis.netmeter.ket") : "")) + " " + pil("an.est"),
     isiHtml: `${leg}<div class="mk-svgw"><svg class="jm-gx mk-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("mk.gr.label"))}" focusable="false">${g}</svg></div>` });
 }
 

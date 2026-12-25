@@ -1,5 +1,6 @@
 // Pustaka panen isu: aturan sopan santun (UA, robots.txt, jeda, berhenti saat 403/429) tanpa jaringan di fungsi murni.
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+import { ASAL } from '../mesin/asal.mjs';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const JEDA_MS = 2200; // >= 2 detik antarpermintaan ke host yang sama
 export const DILARANG_HOST = /(^|\.)(antaranews\.com|facebook\.com|instagram\.com|x\.com|twitter\.com|tiktok\.com|youtube\.com|linkedin\.com|t\.me)$/i;
 

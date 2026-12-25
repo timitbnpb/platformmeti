@@ -2,6 +2,7 @@
 // Berkas bulanan global Ember TIDAK memuat Indonesia (diperiksa 2026-11-07: tak ada ISO IDN), jadi resolusi = tahunan 2015-terbaru
 // dari berkas yearly publik. Bila bulanan kelak memuat IDN, tambahkan baris resolusi "bulanan" (bidang `bulan`).
 // Pakai: node scripts/pipa/ember_bulanan.mjs --ambil | tanpa flag (dari data-panen/ember_tahunan.csv)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,7 +11,7 @@ import { parseCsv } from './gppd.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CSV = path.join(ROOT, 'data-panen/ember_tahunan.csv');
 const URL_TAHUNAN = 'https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const n = (v) => (v === '' || v == null || isNaN(+v) ? null : +v);
 
 export function bangun(teksCsv, tanggal) {
@@ -23,7 +24,7 @@ export function bangun(teksCsv, tanggal) {
     sumber: [{ id: 'ember-tahunan', judul: 'Ember Yearly Electricity Data (release_generation_yearly_global), baris Indonesia', penerbit: 'Ember', tahun: Math.max(...tahun), url: 'https://ember-energy.org/data/yearly-electricity-data/', lisensi: 'CC BY 4.0' }],
     meta: {
       diperbarui: tanggal, jumlah: baris.length, tahun_awal: Math.min(...tahun), tahun_akhir: Math.max(...tahun),
-      celah: ['Bulanan tidak tersedia untuk Indonesia: berkas bulanan Ember tidak memuat IDN; API Ember butuh kunci. Berkas ini tahunan.', 'Panas bumi tidak dipisah (masuk "Other renewables").', 'Angka tahun terbaru bisa estimasi/sementara menurut Ember.', 'Berkas diunduh dari files.ember-energy.org yang robots.txt-nya melarang perayapan; satu unduhan berkas publik yang ditautkan Ember, tanpa perayapan.'],
+      celah: ['Bulanan tidak tersedia untuk Indonesia: berkas bulanan Ember tidak memuat IDN; API Ember butuh kunci. Berkas ini tahunan.', 'Panas bumi tidak dipisah (masuk "Other renewables").', 'Angka tahun terbaru bisa estimasi/sementara menurut Ember.', 'Sumbernya berkas publik bulanan yang ditautkan Ember, diunduh satu kali.'],
     },
     baris,
   };

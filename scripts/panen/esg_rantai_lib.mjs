@@ -10,7 +10,7 @@ export const SUMBER = [
   S('s-iea-pvps-t12', 'IEA PVPS Task 12, Life Cycle Assessment Fact Sheet (pembaruan 2023): PLTS atap rumah 3 kWp Eropa, 976 kWh/kWp; sistem mono-Si 35,8 dan modul mono-Si 20,2 g CO2-eq per kWh', 'IEA PVPS Task 12', 'https://iea-pvps.org/wp-content/uploads/2024/05/Slides_IEA-PVPS-T12_Fact-Sheet-update-2023_v2.0.pdf', 'resmi', 'PDF tidak terbaca mesin; angka dari ringkasan pencarian atas dek slide ini. Tidak ada rincian per negara produksi di bacaan kami.'),
   S('s-peiseler-2024', 'Peiseler dkk. (Nature Communications, 2024) via ringkasan batterydesign.net: jejak produksi sel rata-rata Eropa 57, AS dan Korea Selatan 67, Tiongkok 90-96 kg CO2e/kWh; LFP 31-71, NMC811 59-115', 'batterydesign.net meringkas Peiseler dkk.', 'https://www.batterydesign.net/carbon-footprint-vs-cell-chemistry/', 'media', 'Makalah primer tidak dibaca.'),
   S('s-greenpeace-2025', 'Greenpeace East Asia, Charging Toward Zero Emissions (Jul 2025), dimuat Eco-Business 16 Jul 2025: sel NMC Prancis 52, Jerman 126,5, Tiongkok 99-136 kg CO2e/kWh', 'Greenpeace via Eco-Business', 'https://www.eco-business.com/news/worlds-largest-ev-battery-makers-need-cleaner-grids-to-decarbonise-report', 'media', 'Tidak ada angka per produsen (CATL, BYD, LGES) di teks.'),
-  S('s-dhs-uflpa', 'UFLPA Entity List', 'U.S. Department of Homeland Security', 'https://www.dhs.gov/uflpa-entity-list', 'resmi', 'Dibaca lewat ringkasan WebFetch (bukan tabel mentah); tanggal penambahan 3 Agu 2026 dan keanggotaan perlu diverifikasi langsung di laman DHS sebelum dipakai.'),
+  S('s-dhs-uflpa', 'UFLPA Entity List', 'U.S. Department of Homeland Security', 'https://www.dhs.gov/uflpa-entity-list', 'resmi', 'Berasal dari ringkasan laman, bukan tabel lengkap; tanggal penambahan 3 Agu 2026 dan keanggotaan perlu diverifikasi langsung di laman DHS sebelum dipakai.'),
   S('s-spw-uflpa-2025', '5 solar entities included in latest batch of banned products under UFLPA (Solar Power World, 15 Jan 2025)', 'Solar Power World', 'https://www.solarpowerworldonline.com/2025/01/5-solar-entities-included-in-latest-batch-of-banned-products-under-uflpa/', 'media', 'Menyebut Hoshine, Daqo, East Hope, dan GCL New Energy sebagai pencantum sebelumnya.'),
   S('s-ssi-jasolar-suspend', 'SSI suspends JA Solar membership following UFLPA listing (PV Tech, 16 Jan 2025)', 'PV Tech', 'https://www.pv-tech.org/ssi-suspends-ja-solar-membership-following-uflpa-listing', 'media'),
   S('s-ssi-trina', 'Trinasolar module factories awarded silver supply chain traceability certificates by SSI (PV Tech, 11 Mei 2026): Yiwu dan Yancheng, TUV SUD', 'PV Tech', 'https://www.pv-tech.org/trinasolar-module-factories-awarded-silver-supply-chain-traceability-certificates-by-ssi/', 'media'),
@@ -93,7 +93,7 @@ export const CELAH_SERTIFIKASI = [
 // Rantai mineral kritis ke sel baterai. Tahap prekursor dan sel DIRUJUK ke hilirisasi.json (id), tidak disalin angkanya; pCAM/katoda ditambah di sini.
 export const RANTAI_MINERAL = {
   tahap: [
-    { urut: 1, id: 'tambang', nama: 'Tambang bijih nikel/kobalt', catatan: 'Lihat hilirisasi.json dan lapisan tambang; tidak diulang.' },
+    { urut: 1, id: 'tambang', nama: 'Tambang bijih nikel/kobalt', catatan: 'Lihat halaman hilirisasi dan lapisan peta tambang.' },
     { urut: 2, id: 'smelter', nama: 'Smelter (RKEF, matte)', hilirisasi_ids_rantai: 'smelter' },
     { urut: 3, id: 'prekursor', nama: 'Prekursor antara (MHP, HPAL)', hilirisasi_ids: ['vale-pomalaa', 'harita-hpal', 'nic-enc', 'hnc-hpal'] },
     { urut: 4, id: 'pcam', nama: 'Prekursor katoda (pCAM) dan katoda', pemain: ['cngr-pcam-kalsel'] },
@@ -112,7 +112,7 @@ export const RANTAI_MINERAL = {
   ],
   celah: [
     'Kapasitas pCAM CNGR terpasang, status pabrik pCAM/katoda Huayou dan pemain katoda lain di Indonesia: tidak terbaca.',
-    'Jejak karbon per tahap (smelter berbasis PLTU captive) ada di hilirisasi.json (intensitas_tco2e_per_ton); tidak digabung ke jejak per kWh sel karena perlu faktor alokasi yang tidak bersumber.',
+    'Jejak karbon per tahap (smelter berbasis PLTU captive) ada di halaman hilirisasi (ton CO2e per ton produk); tidak digabung ke jejak per kWh sel karena perlu faktor alokasi yang tidak bersumber.',
   ],
 };
 export function bangun() {

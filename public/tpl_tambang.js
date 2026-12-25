@@ -23,7 +23,7 @@ function selisih() {
     { label: t("tpl.tb.vol_plt"), num: true, v: (r) => r.volume_pembangkit_juta_t, f: (r) => `${esc(num(r.volume_pembangkit_juta_t, 1))} <small class="rg3-catat">${esc(t("tpl.u.juta_t"))}</small>` },
     { label: t("tpl.tb.selisih"), num: true, v: (r) => r.selisih_sen_kwh, f: (r) => `${esc(num(r.selisih_sen_kwh, 2))} <small class="rg3-catat">${esc(t("tpl.u.sen"))}</small>` },
     { label: t("tpl.tb.subsidi"), num: true, v: (r) => r.subsidi_tersirat_usd_miliar, f: (r) => `<b>${esc(num(r.subsidi_tersirat_usd_miliar, 1))}</b> <small class="rg3-catat">${esc(t("tpl.u.miliar_usd"))}</small>` },
-    { label: t("tpl.c.bukti"), v: () => "", f: () => bukti("est", { sumber: "METI, pasar_listrik.json", cara: B.pasar.analisis.rumus }) },
+    { label: t("tpl.c.bukti"), v: () => "", f: () => bukti("est", { sumber: "METI", cara: B.pasar.analisis.rumus }) },
   ], baris: B.pasar.analisis.tahunan });
 }
 function pasokan() {
@@ -42,7 +42,7 @@ export function mulai(el) {
     B.pasar ? ex({ id: "tpl-t-hbaex", ikon: "tag", topik: t("tpl.tb.ey.hba"), judulHtml: esc(t("tpl.tb.j.hba")), subHtml: esc(t("tpl.tb.s.hba", { n: dmo.harga_usd_ton, th: dmo.tidak_berubah_sejak })),
       isiHtml: `<div id="tpl-t-hba" class="ih-bagan"></div><div id="tpl-t-tab"></div>${catatan("tpl.tb.n.hba")}`, kakiHtml: kakiSumber(["hessi-2024"]) + `<span class="jm-md-sumber"><a class="rg3-tautan" href="/sistem">${esc(t("tpl.tb.lihat_sistem"))}</a></span>` }) : "",
     B.pasar ? ex({ id: "tpl-t-pasex", ikon: "industri", topik: t("tpl.tb.ey.pas"), judulHtml: esc(t("tpl.tb.j.pas")), subHtml: esc(t("tpl.tb.s.pas")), isiHtml: `<div id="tpl-t-pas-l"></div><div id="tpl-t-pas" class="ih-bagan"></div>${catatan("tpl.tb.n.pas")}` }) : "",
-    daftarCelah((B.tp.meta.celah_en && document.documentElement.lang !== "id" ? B.tp.meta.celah_en : B.tp.meta.celah).filter((c, i) => i === 0 || i === 2)),
+    daftarCelah((B.tp.meta.celah_en && document.documentElement.lang !== "id" ? B.tp.meta.celah_en : B.tp.meta.celah).slice(0, 1)),
   ].join("");
   produksi(); hba(); selisih(); pasokan();
 }

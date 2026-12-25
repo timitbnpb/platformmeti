@@ -1,0 +1,766 @@
+{
+ "baris": [
+  {
+   "id": "lp-pwcsv-investasi-ruptl",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Kebutuhan investasi listrik RUPTL 2025-2034 per tahun",
+    "en": "RUPTL power investment need by year, 2025-2034",
+    "zh": "2025-2034年RUPTL逐年电力投资需求"
+   },
+   "tanya": {
+    "id": "Berapa investasi listrik yang dibutuhkan tiap tahun sepanjang 2025 sampai 2034, dan untuk apa?",
+    "en": "How much power investment is needed each year from 2025 to 2034, and for what?",
+    "zh": "2025至2034年每年需要多少电力投资，投向何处？"
+   },
+   "inti": {
+    "id": "total kebutuhan sepuluh tahun, proyeksi RUPTL",
+    "en": "ten-year total, RUPTL projection",
+    "zh": "十年总需求（RUPTL预测）"
+   },
+   "satuan": {
+    "id": "Rp triliun",
+    "en": "Rp trillion",
+    "zh": "万亿印尼盾"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: proyeksi RUPTL PLN 2025-2034 yang dikutip laporan, bukan jawaban survei. Total sepuluh tahun adalah jumlah angka tahunan di grafik, mencakup pembangkit, transmisi, distribusi, listrik desa, dan bunga masa konstruksi.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. Projection from PLN's RUPTL 2025-2034 as quoted by the report, not a survey answer. The ten-year total sums the annual figures and covers generation, transmission, distribution, rural electrification and interest during construction.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。数据类型：报告引用的PLN《RUPTL 2025-2034》预测，并非调查答案。十年总额为图中各年之和，含发电、输电、配电、农村电气化及建设期利息。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 24,
+   "tautan": [
+    "/investasi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-irr",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Imbal hasil minimum investor listrik swasta, survei 2026",
+    "en": "Minimum returns sought by private power investors, 2026",
+    "zh": "2026年民营电力投资者要求的最低回报率"
+   },
+   "tanya": {
+    "id": "Berapa imbal hasil (IRR) minimum dalam dolar AS yang diminta responden pada 2026?",
+    "en": "What minimum US dollar IRR did respondents require in 2026?",
+    "zh": "2026年受访者要求的美元最低内部收益率是多少？"
+   },
+   "inti": {
+    "id": "cukup dengan IRR proyek 8 sampai 10%",
+    "en": "accept a project IRR of 8 to 10%",
+    "zh": "受访者接受8%至10%的项目内部收益率"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Tiap baris adalah rentang IRR; angka menunjukkan porsi responden yang memilihnya. Ringkasan laporan (halaman 13) menulis 45% pada rentang 10 sampai 12%, sedangkan grafik dan teks halaman 28 menulis 8 sampai 10%; yang dipakai di sini grafiknya. Angka 2018 tidak ditampilkan karena rentang jawabannya berbeda. Persentase grafik rupiah (halaman 29) sama persis dengan grafik dolar, hanya rentangnya lebih tinggi, sehingga perlu dikonfirmasi ke penulis.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Each row is an IRR band; values are the share of respondents choosing it. The report's summary (page 13) puts the 45% at 10 to 12%, while the chart and text on page 28 say 8 to 10%; the chart is used here. 2018 is omitted because its answer bands differ. The rupiah chart (page 29) has exactly the same percentages as the dollar chart, only in higher bands, which needs confirmation.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。每行为一个收益率区间，数值为选择该区间的受访者占比。报告摘要（第13页）称45%对应10%至12%，而第28页图表与正文为8%至10%，此处以图表为准。2018年的选项区间不同，故不展示。第29页印尼盾图表的百分比与美元图表完全相同，仅区间更高，有待作者确认。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 28,
+   "tautan": [
+    "/investasi",
+    "/proyek"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "lp-pwcsv-biaya-utang",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Perkiraan bunga utang dolar proyek listrik swasta, 2026",
+    "en": "Expected dollar debt cost for private power projects, 2026",
+    "zh": "2026年民营电力项目美元债务成本预期"
+   },
+   "tanya": {
+    "id": "Berapa bunga utang dolar AS yang diperkirakan responden untuk proyek listrik swasta pada 2026?",
+    "en": "What dollar interest rate did respondents expect for private power projects in 2026?",
+    "zh": "2026年受访者预计民营电力项目的美元借款利率是多少？"
+   },
+   "inti": {
+    "id": "memperkirakan bunga 6 sampai 8%",
+    "en": "expect a rate of 6 to 8%",
+    "zh": "受访者预计利率为6%至8%"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Pertanyaan: utang dolar AS bertenor 10 sampai 15 tahun dengan jaminan sponsor. Jawaban 2026 berjumlah 90% dan sisanya tidak dirinci, walau catatan kaki menyebut jawaban boleh lebih dari satu. Tidak disandingkan dengan asumsi bunga model proyek platform karena model itu dalam rupiah.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Question: US dollar debt with a 10 to 15 year tenor and sponsor support. The 2026 answers total 90% with the rest not broken down, although a footnote says multiple answers were allowed. Not compared with the platform's project-model interest rate, which is in rupiah.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。问题为：有发起人担保、期限10至15年的美元债务。2026年答案合计90%，其余未说明，尽管脚注称可多选。平台项目模型利率以印尼盾计，口径不同，故不作对比。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 29,
+   "tautan": [
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "lp-pwcsv-dampak-harga",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Harga beli PLN dan kelayakan proyek, survei 2026",
+    "en": "PLN tariffs and project viability, 2026 survey",
+    "zh": "PLN购电价与项目可行性（2026年调查）"
+   },
+   "tanya": {
+    "id": "Pada 2026, bagaimana struktur harga beli PLN memengaruhi kelayakan proyek menurut pelaku?",
+    "en": "In 2026, how did PLN's tariff structure affect project viability?",
+    "zh": "2026年PLN购电价结构如何影响项目财务可行性？"
+   },
+   "inti": {
+    "id": "merasakan dampak negatif atau sangat negatif",
+    "en": "report a negative or very negative effect",
+    "zh": "受访者认为影响为负面或非常负面"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Angka besar menjumlahkan jawaban negatif (50%) dan sangat negatif (11%). Di halaman yang sama 63% menjawab harga patokan tertinggi Perpres 112/2022 tidak mendorong investasi energi terbarukan.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. The headline adds negative (50%) and very negative (11%). On the same page, 63% said the ceiling prices in Presidential Regulation 112/2022 do not encourage renewable investment.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。大数字为负面（50%）与非常负面（11%）之和。同页另有63%认为第112/2022号总统令的上限电价不能鼓励可再生能源投资。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 51,
+   "tautan": [
+    "/regulasi",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-mekanisme-harga",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Mekanisme harga terbarukan pilihan pelaku, 2026",
+    "en": "Preferred renewable pricing mechanism, 2026",
+    "zh": "2026年业界偏好的可再生能源定价机制"
+   },
+   "tanya": {
+    "id": "Mekanisme harga mana yang pada 2026 dinilai paling bermanfaat untuk listrik terbarukan?",
+    "en": "Which pricing mechanism was rated most useful for renewable power in 2026?",
+    "zh": "2026年哪种可再生电力定价机制被认为最有用？"
+   },
+   "inti": {
+    "id": "memilih tarif tetap (feed-in tariff)",
+    "en": "chose a feed-in tariff",
+    "zh": "受访者选择固定上网电价（FIT）"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Angka diambil dari grafik halaman 52. Ringkasan laporan menulis feed-in premium 15%, grafiknya 16%.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. As charted on page 52. The report's summary gives feed-in premium as 15%, the chart as 16%.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。数据取自第52页图表。报告摘要称溢价上网电价为15%，图表为16%。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 52,
+   "tautan": [
+    "/regulasi",
+    "/lelang"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-hambatan-pjbl",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Hambatan kontrak jual beli listrik, survei 2026",
+    "en": "Barriers in power purchase agreements, 2026",
+    "zh": "购电协议障碍（2026年调查）"
+   },
+   "tanya": {
+    "id": "Apa hambatan terbesar dalam pengadaan dan kontrak jual beli listrik pada 2026?",
+    "en": "What were the biggest barriers in procurement and power purchase agreements in 2026?",
+    "zh": "2026年购电招标与签约的最大障碍是什么？"
+   },
+   "inti": {
+    "id": "menunjuk negosiasi dan persetujuan yang lama",
+    "en": "point to slow negotiation and approval",
+    "zh": "指向谈判与审批耗时长"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Responden memilih tiga hambatan; angka adalah porsi dari pilihan seperti tertulis di grafik.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Respondents picked three barriers; figures are shares as printed in the chart.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。受访者可选三项障碍，数值为图表所列占比。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 40,
+   "tautan": [
+    "/lelang",
+    "/perizinan"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-saran-pjbl",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Cara membenahi kontrak jual beli listrik, usul 2026",
+    "en": "How to fix power purchase agreements, 2026",
+    "zh": "改进购电协议的建议（2026年）"
+   },
+   "tanya": {
+    "id": "Langkah apa yang pada 2026 dinilai paling relevan untuk mengatasi masalah kontrak jual beli listrik?",
+    "en": "Which step was seen in 2026 as most relevant to fixing power purchase agreements?",
+    "zh": "2026年解决购电协议问题最相关的措施是什么？"
+   },
+   "inti": {
+    "id": "memilih pembakuan kontrak dengan batas negosiasi dan risiko yang adil",
+    "en": "chose a standard contract with negotiation limits and fair risk sharing",
+    "zh": "选择标准化合同、限定谈判并公平分担风险"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Terpisah dari pertanyaan ini, 89% responden menjawab templat kontrak baku akan membuat proses lebih efisien (halaman 46).",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Separately, 89% said a standard agreement template would make the process more efficient (page 46).",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。另一问题中，89%认为标准合同范本可提高效率（第46页）。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 44,
+   "tautan": [
+    "/lelang",
+    "/regulasi"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-risiko-bankir",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Risiko proyek terbarukan bagi pembiayaan, survei 2026",
+    "en": "Financing risks for renewable projects, 2026",
+    "zh": "可再生能源项目融资风险（2026年调查）"
+   },
+   "tanya": {
+    "id": "Risiko apa yang pada 2026 paling perlu diatasi agar proyek terbarukan bisa dibiayai?",
+    "en": "Which risks most needed addressing in 2026 to finance renewable projects?",
+    "zh": "2026年为使可再生能源项目获得融资，最需解决哪些风险？"
+   },
+   "inti": {
+    "id": "menunjuk perubahan aturan dan kebijakan",
+    "en": "point to changes in regulation and policy",
+    "zh": "指向法规与政策变动"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Pertanyaan diajukan dari sudut pandang pembiayaan. Risiko sumber daya (radiasi atau angin) hanya dipilih 3%.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Asked from a financing perspective. Resource risk (irradiation or wind) was chosen by only 3%.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。问题从融资角度提出。资源风险（辐照或风速）仅3%选择。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 49,
+   "tautan": [
+    "/investasi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-harga-simpan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Penyimpanan energi tanpa harga beli khusus, 2026",
+    "en": "Energy storage without its own tariff, 2026",
+    "zh": "储能缺少专门电价（2026年）"
+   },
+   "tanya": {
+    "id": "Apa dampak tidak adanya harga beli khusus penyimpanan terhadap minat investasi pada 2026?",
+    "en": "How did the lack of a storage tariff affect investment appetite in 2026?",
+    "zh": "2026年缺少储能专门电价对投资意愿有何影响？"
+   },
+   "inti": {
+    "id": "menyebut kelayakan proyek turun dan sulit dibenarkan",
+    "en": "say viability falls and is hard to justify",
+    "zh": "认为项目可行性下降、难以论证"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Laporan juga mencatat RUPTL 2025-2034 merencanakan lebih dari 10 GW baterai dan PLTA pompa (halaman 26).",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. The report also notes that RUPTL 2025-2034 plans more than 10 GW of batteries and pumped hydro (page 26).",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。报告另指出RUPTL 2025-2034规划电池与抽水蓄能超过10吉瓦（第26页）。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 53,
+   "tautan": [
+    "/baterai-ev",
+    "/lelang"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-prioritas",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Prioritas pemerintah menarik investasi terbarukan, 2026",
+    "en": "Government priorities to attract renewable investment, 2026",
+    "zh": "政府吸引可再生能源投资的优先事项（2026年）"
+   },
+   "tanya": {
+    "id": "Apa yang pada 2026 diminta pelaku untuk diprioritaskan pemerintah agar investasi swasta masuk?",
+    "en": "What did industry ask government to prioritise in 2026 to draw private investment?",
+    "zh": "2026年业界希望政府优先做什么以吸引民间投资？"
+   },
+   "inti": {
+    "id": "memilih pembenahan kontrak dan pengadaan, sama kuat dengan tarif",
+    "en": "chose contract and procurement reform, level with tariffs",
+    "zh": "选择合同与招标改革，与电价调整并列"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Jawaban boleh lebih dari satu, jadi jumlahnya melebihi 100%.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Multiple answers allowed, so the total exceeds 100%.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。可多选，故合计超过100%。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 33,
+   "tautan": [
+    "/kebijakan",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-insentif",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Insentif transisi energi: dikenal dan dipakai, 2026",
+    "en": "Transition incentives: awareness and use, 2026",
+    "zh": "能源转型激励：知晓与使用（2026年）"
+   },
+   "tanya": {
+    "id": "Seberapa banyak pelaku yang pada 2026 mengetahui dan memakai insentif transisi energi?",
+    "en": "How many players knew of and used transition incentives in 2026?",
+    "zh": "2026年有多少业者知晓并使用能源转型激励？"
+   },
+   "inti": {
+    "id": "pernah memakai insentif yang tersedia",
+    "en": "have ever used the incentives on offer",
+    "zh": "使用过现有激励"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Gabungan pertanyaan di halaman 34 sampai 36; tiap baris adalah porsi yang menjawab ya pada pertanyaannya sendiri. Laporan tidak menulis jumlah penjawab per pertanyaan. Angkanya tidak selaras: 29% menjawab pernah memakai insentif, tetapi porsi untuk libur pajak (37%) dan fasilitas pajak lain (42%) lebih besar.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. Combines the questions on pages 34 to 36; each bar is the share answering yes to its own question. Respondent counts per question are not given. The figures do not reconcile: 29% say they have used an incentive, yet the shares for tax holidays (37%) and other tax facilities (42%) are higher.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。合并第34至36页的问题，每条为该题回答“是”的占比。报告未给出各题作答人数。数字并不一致：29%称使用过激励，但免税期（37%）与其他税收优惠（42%）的占比反而更高。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 34,
+   "tautan": [
+    "/regulasi",
+    "/perizinan"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-subsidi-fosil",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Pengalihan subsidi fosil ke energi terbarukan, 2026",
+    "en": "Shifting fossil subsidies to renewables, 2026",
+    "zh": "化石补贴转向可再生能源（2026年）"
+   },
+   "tanya": {
+    "id": "Apakah pelaku industri listrik pada 2026 setuju subsidi fosil dialihkan ke insentif terbarukan?",
+    "en": "Did power industry players in 2026 back shifting fossil subsidies to renewable incentives?",
+    "zh": "2026年电力业者是否赞成把化石能源补贴转为可再生能源激励？"
+   },
+   "inti": {
+    "id": "setuju atau sangat setuju",
+    "en": "agree or strongly agree",
+    "zh": "赞成或非常赞成"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "%受访者"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesian Power Industry Survey 2026, PwC Indonesia bersama APLSI (asosiasi produsen listrik swasta), terbit 2026. Jenis angka: survei 38 pelaku industri listrik, jadi ini pendapat responden dan bukan data pasar. Angka besar menjumlahkan sangat setuju (47%) dan setuju (18%). Di halaman yang sama 50% menilai subsidi fosil hambatan besar bagi proyek energi terbarukan.",
+    "en": "Source: Indonesian Power Industry Survey 2026, PwC Indonesia with APLSI (the independent power producers' association), published 2026. A survey of 38 power industry participants: respondents' views, not market data. The headline adds strongly agree (47%) and agree (18%). On the same page, 50% call fossil subsidies a major barrier to renewable projects.",
+    "zh": "来源：《2026年印尼电力行业调查》，普华永道印尼与独立发电商协会（APLSI），2026年出版。受访者为38位电力行业人士，反映观点而非市场数据。大数字为非常赞成（47%）与赞成（18%）之和。同页另有50%认为化石补贴是可再生能源项目的重大障碍。"
+   },
+   "laporan": "pwc-power-survey-2026",
+   "hlm": 37,
+   "tautan": [
+    "/kebijakan",
+    "/isu"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-belanja-listrik",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Belanja listrik menurut segmen, 2024 dan proyeksi 2050",
+    "en": "Power spending by segment, 2024 and 2050 outlook",
+    "zh": "电力支出分项：2024年与2050年预测"
+   },
+   "tanya": {
+    "id": "Ke mana belanja listrik Indonesia diproyeksikan bergeser dari 2024 ke 2050?",
+    "en": "Where is Indonesia's power spending projected to shift from 2024 to 2050?",
+    "zh": "2024至2050年印尼电力支出预计转向何处？"
+   },
+   "inti": {
+    "id": "belanja energi terbarukan per tahun pada 2050, proyeksi",
+    "en": "annual renewables spending in 2050, projected",
+    "zh": "2050年可再生能源年度支出（预测）"
+   },
+   "satuan": {
+    "id": "US$ miliar per tahun",
+    "en": "US$ billion a year",
+    "zh": "十亿美元/年"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, terbit 2026. Jenis angka: proyeksi skenario dasar model Oxford Economics (PwC Global Infrastructure Outlook 2025-2050), harga riil 2023. Data per 31 Juli 2026. Rincian metode ada di laporan global, bukan di laporan ini. Angka 2024 nuklir dan penyimpanan tertulis nol. Jumlah segmen 2024 berbeda 0,1 dari total 5,7 karena pembulatan.",
+    "en": "Source: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, published 2026. Base-scenario projection from the Oxford Economics model (PwC Global Infrastructure Outlook 2025-2050), real 2023 prices, data as at 31 July 2026. The method is detailed in the global report, not here. Nuclear and storage are printed as zero for 2024. The 2024 segments differ by 0.1 from the 5.7 total because of rounding.",
+    "zh": "来源：普华永道印尼《2025-2050年印尼基础设施展望》，2026年出版。数据类型：牛津经济研究院模型的基准情景预测（普华永道《全球基础设施展望》），2023年不变价，数据截至2026年7月31日。详细方法见全球报告。核电与储能2024年标为零。2024年分项与合计5.7相差0.1系四舍五入。"
+   },
+   "laporan": "pwc-infra-2026",
+   "hlm": 22,
+   "tautan": [
+    "/investasi",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-lima-sektor",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Belanja listrik di antara sektor lain, 2024 dan 2050",
+    "en": "Power among other infrastructure sectors, 2024 and 2050",
+    "zh": "电力与其他基建领域支出：2024与2050年"
+   },
+   "tanya": {
+    "id": "Seberapa besar belanja listrik dibanding sektor infrastruktur lain pada 2024 dan proyeksi 2050?",
+    "en": "How does power spending compare with other sectors in 2024 and the 2050 projection?",
+    "zh": "2024年及2050年预测中电力支出与其他领域相比如何？"
+   },
+   "inti": {
+    "id": "belanja sektor listrik per tahun pada 2050, proyeksi",
+    "en": "annual power sector spending in 2050, projected",
+    "zh": "2050年电力领域年度支出（预测）"
+   },
+   "satuan": {
+    "id": "US$ miliar per tahun",
+    "en": "US$ billion a year",
+    "zh": "十亿美元/年"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, terbit 2026. Jenis angka: proyeksi skenario dasar model Oxford Economics (PwC Global Infrastructure Outlook 2025-2050), harga riil 2023. Data per 31 Juli 2026. Rincian metode ada di laporan global, bukan di laporan ini. Angka diambil dari halaman tiap sektor (18, 22, 25, 28, 31). Lima sektor ini tidak mencakup seluruh total belanja infrastruktur di laporan.",
+    "en": "Source: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, published 2026. Base-scenario projection from the Oxford Economics model (PwC Global Infrastructure Outlook 2025-2050), real 2023 prices, data as at 31 July 2026. The method is detailed in the global report, not here. Figures come from each sector page (18, 22, 25, 28, 31). The five sectors do not add up to the report's total infrastructure spending.",
+    "zh": "来源：普华永道印尼《2025-2050年印尼基础设施展望》，2026年出版。数据类型：牛津经济研究院模型的基准情景预测（普华永道《全球基础设施展望》），2023年不变价，数据截至2026年7月31日。详细方法见全球报告。数据取自各领域页面（18、22、25、28、31页）。五个领域不等于报告的基建总支出。"
+   },
+   "laporan": "pwc-infra-2026",
+   "hlm": 22,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-lintasan",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Belanja infrastruktur tahunan 2025-2050, proyeksi",
+    "en": "Annual infrastructure spending 2025-2050, projected",
+    "zh": "2025-2050年基建年度支出预测"
+   },
+   "tanya": {
+    "id": "Seberapa cepat belanja infrastruktur Indonesia diproyeksikan naik sampai 2050?",
+    "en": "How fast is Indonesia's infrastructure spending projected to grow to 2050?",
+    "zh": "到2050年印尼基建支出预计增长多快？"
+   },
+   "inti": {
+    "id": "belanja per tahun pada 2050, semua sektor, proyeksi",
+    "en": "annual spending in 2050, all sectors, projected",
+    "zh": "2050年全部领域年度支出（预测）"
+   },
+   "satuan": {
+    "id": "US$ miliar per tahun",
+    "en": "US$ billion a year",
+    "zh": "十亿美元/年"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, terbit 2026. Jenis angka: proyeksi skenario dasar model Oxford Economics (PwC Global Infrastructure Outlook 2025-2050), harga riil 2023. Data per 31 Juli 2026. Rincian metode ada di laporan global, bukan di laporan ini. Judul grafik asli menyebut kumulatif, padahal angkanya belanja per tahun. Semua sektor infrastruktur, bukan hanya energi.",
+    "en": "Source: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, published 2026. Base-scenario projection from the Oxford Economics model (PwC Global Infrastructure Outlook 2025-2050), real 2023 prices, data as at 31 July 2026. The method is detailed in the global report, not here. The original chart title says cumulative, but the figures are annual spending. All infrastructure sectors, not only energy.",
+    "zh": "来源：普华永道印尼《2025-2050年印尼基础设施展望》，2026年出版。数据类型：牛津经济研究院模型的基准情景预测（普华永道《全球基础设施展望》），2023年不变价，数据截至2026年7月31日。详细方法见全球报告。原图标题称累计值，实为年度支出。涵盖全部基建领域，不限能源。"
+   },
+   "laporan": "pwc-infra-2026",
+   "hlm": 12,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-kpbu",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Proyek kerja sama pemerintah dan badan usaha, 2017-2025",
+    "en": "Public-private partnership projects by stage, 2017-2025",
+    "zh": "2017-2025年政企合作项目阶段分布"
+   },
+   "tanya": {
+    "id": "Dari daftar proyek kerja sama pemerintah dan badan usaha 2017 sampai 2025, berapa yang tercatat sudah mendapat pembiayaan?",
+    "en": "Of the PPP projects listed from 2017 to 2025, how many are recorded at financial close?",
+    "zh": "2017至2025年政企合作项目清单中，有多少记为已完成融资关闭？"
+   },
+   "inti": {
+    "id": "tercatat pada tahap pembiayaan penuh di daftar 2025",
+    "en": "recorded at financial close in the 2025 list",
+    "zh": "个项目在2025年清单中记为已融资关闭"
+   },
+   "satuan": {
+    "id": "proyek",
+    "en": "projects",
+    "zh": "个"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, terbit 2026. Jenis angka: data dari PPP Book 2025 (Bappenas), diolah PwC. Mencakup semua sektor infrastruktur, bukan hanya listrik. Tiap batang adalah jumlah proyek menurut tahap dalam daftar tahun itu; laporan menyebut 35 proyek mencapai pembiayaan sejak 2017 (halaman 10).",
+    "en": "Source: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, published 2026. Data from Bappenas PPP Book 2025, processed by PwC. Covers all infrastructure sectors, not only power. Each bar counts projects by stage in that year's list; the report states 35 projects reached financial close since 2017 (page 10).",
+    "zh": "来源：普华永道印尼《2025-2050年印尼基础设施展望》，2026年出版。数据来自国家发展规划部《PPP项目手册2025》，经普华永道整理，涵盖全部基建领域。每根柱为当年清单中各阶段的项目数；报告称2017年以来有35个项目完成融资关闭（第10页）。"
+   },
+   "laporan": "pwc-infra-2026",
+   "hlm": 11,
+   "tautan": [
+    "/investasi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-batubara",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Batu bara: produksi dan konsumsi, 2024 ke 2035",
+    "en": "Coal production and use, 2024 to 2035",
+    "zh": "煤炭产量与消费：2024至2035年"
+   },
+   "tanya": {
+    "id": "Apakah pemakaian batu bara dalam negeri diproyeksikan turun antara 2024 dan 2035?",
+    "en": "Is domestic coal use projected to fall between 2024 and 2035?",
+    "zh": "2024至2035年国内煤炭消费预计会下降吗？"
+   },
+   "inti": {
+    "id": "konsumsi batu bara dalam negeri pada 2035, proyeksi naik",
+    "en": "domestic coal use in 2035, projected to rise",
+    "zh": "2035年国内煤炭消费（预计上升）"
+   },
+   "satuan": {
+    "id": "EJ (exajoule)",
+    "en": "EJ (exajoules)",
+    "zh": "艾焦"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, terbit 2026. Jenis angka: proyeksi BMI dan EIA (2025) dengan analisis PwC; angka 2024 adalah titik awalnya. Satuan energi, bukan ton. Skenario tidak disebut.",
+    "en": "Source: Indonesia Infrastructure Outlook 2025-2050, PwC Indonesia, published 2026. Projection from BMI and EIA (2025) with PwC analysis; 2024 is the base. Energy units, not tonnes. The scenario is not stated.",
+    "zh": "来源：普华永道印尼《2025-2050年印尼基础设施展望》，2026年出版。数据为BMI与EIA（2025）预测及普华永道分析，2024年为基期。以能量单位计而非吨，未说明情景。"
+   },
+   "laporan": "pwc-infra-2026",
+   "hlm": 20,
+   "tautan": [
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-pwcsv-fosil-sektor",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_pwc_survei.json"
+   ],
+   "judul": {
+    "id": "Energi fosil dalam konsumsi akhir per sektor, 2023",
+    "en": "Fossil share of final energy use by sector, 2023",
+    "zh": "2023年各部门终端能源中的化石能源"
+   },
+   "tanya": {
+    "id": "Sektor mana yang pada 2023 paling banyak memakai energi fosil, lewat bahan bakar maupun listrik?",
+    "en": "Which sectors used the most fossil energy in 2023, as fuel or through electricity?",
+    "zh": "2023年哪些部门通过燃料或电力使用化石能源最多？"
+   },
+   "inti": {
+    "id": "porsi fosil industri dan transportasi dari seluruh konsumsi akhir",
+    "en": "fossil use in industry and transport as a share of all final energy",
+    "zh": "工业与交通化石能源占全部终端消费"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Energy Transition Statement of Capabilities, PwC Indonesia (brosur jasa, 2024). Jenis angka: data dari Handbook of Energy and Economic Statistics of Indonesia 2023 (ESDM), diakses Mei 2024. Persen dari seluruh konsumsi energi akhir; irisan terbarukan tidak ditampilkan dan irisan tanpa label dibiarkan kosong. Teks laporan menyebut sekitar 70% konsumsi fosil untuk industri dan transportasi, sedangkan label grafik berjumlah 76% dari seluruh konsumsi akhir bila listrik industri ikut.",
+    "en": "Source: Indonesia Energy Transition Statement of Capabilities, PwC Indonesia (services brochure, 2024). Data from the ESDM Handbook of Energy and Economic Statistics 2023, accessed May 2024. Percent of all final energy use; renewable slices are not shown and unlabelled slices are left blank. The text says industry and transport are about 70% of fossil use, while the chart labels add to 76% of all final energy including industrial electricity.",
+    "zh": "来源：普华永道印尼《能源转型服务能力手册》（2024年）。数据取自能矿部《2023年能源与经济统计手册》（2024年5月查阅）。单位为占全部终端能源消费百分比；未展示可再生部分，无标签部分留空。正文称工业与交通约占化石消费70%，而图表标签计入工业用电后占全部终端消费76%。"
+   },
+   "laporan": "pwc-transisi-2024",
+   "hlm": 6,
+   "tautan": [
+    "/sistem",
+    "/target"
+   ]
+  }
+ ]
+}

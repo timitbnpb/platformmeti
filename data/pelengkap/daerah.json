@@ -1,0 +1,40 @@
+{
+ "berkas": "rued.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "17",
+   "isi": {
+    "target": {
+     "ebt_2025_persen": 37,
+     "ebt_akhir": {
+      "tahun": 2050,
+      "persen": 52
+     },
+     "jenis": "pemodelan",
+     "catatan": "Hasil pemodelan bauran energi primer pada lampiran Perda 7/2019; porsi 2025 sama dengan porsi 2015"
+    }
+   },
+   "sumber": {
+    "target": "https://peraturan.bpk.go.id/Download/141455/Perda%202019-7%20Rencana%20Umum%20Energi%20Daerah.pdf"
+   }
+  },
+  {
+   "id": "52",
+   "isi": {
+    "target": {
+     "ebt_2025_persen": 23,
+     "ebt_akhir": {
+      "tahun": 2050,
+      "persen": 31
+     },
+     "jenis": "ruen",
+     "catatan": "Target bauran energi keseluruhan menurut paparan Dinas ESDM NTB yang dikutip DPRD DIY; lampiran Perda 3/2019 tidak tersedia"
+    }
+   },
+   "sumber": {
+    "target": "https://dprd-diy.jogjaprov.go.id/dprd-diy-dalami-energi-terbarukan-di-lombok-ntb/"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2766 @@
+{
+ "laporan": [
+  {
+   "id": "thinktank-id-1-cpi-power2025",
+   "judul": "Indonesia Power Sector Finance Dashboard",
+   "penerbit": "CPI Indonesia (Climate Policy Initiative)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-10",
+   "url_pdf": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/11/Indonesia-Power-Sector-Report-2025.pdf",
+   "url_hal": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/11/Indonesia-Power-Sector-Report-2025.pdf",
+   "bahasa": "en",
+   "halaman": 44,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "jaringan",
+    "surya",
+    "panas-bumi",
+    "hidro",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Dasbor yang memetakan aliran investasi sektor listrik Indonesia 2019-2023, termasuk perkiraan investasi PLTU captive yang tidak dilaporkan. Porsi fosil masih jauh lebih besar daripada energi terbarukan.",
+    "en": "A dashboard tracing investment flows into Indonesia’s power sector in 2019-2023, including an estimate of unreported captive coal investment. Fossil fuels still take a far larger share than renewables.",
+    "zh": "该报告梳理了2019至2023年印尼电力部门的投资流向，并估算了未申报的自备燃煤电厂投资。化石能源所占份额仍远高于可再生能源。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "38,02",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Total investasi sektor listrik Indonesia yang dilaporkan, 2019-2023",
+      "en": "Reported power sector investment in Indonesia, 2019-2023",
+      "zh": "2019至2023年印尼已申报电力投资总额"
+     },
+     "tahun": "2019-2023",
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "10,63",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Perkiraan investasi fosil yang tidak dilaporkan (terutama PLTU captive), Indonesia, 2019-2023",
+      "en": "Estimated unreported fossil investment, mainly captive coal, Indonesia, 2019-2023",
+      "zh": "2019至2023年印尼未申报化石能源投资估算（主要为自备煤电）"
+     },
+     "tahun": "2019-2023",
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "8,85",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi energi terbarukan di sektor listrik Indonesia, 2019-2023",
+      "en": "Renewable power investment in Indonesia, 2019-2023",
+      "zh": "2019至2023年印尼可再生能源电力投资"
+     },
+     "tahun": "2019-2023",
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "118,5",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Kebutuhan investasi energi terbarukan untuk target iklim Indonesia 2030 (periode 2018-2030), proyeksi pemerintah",
+      "en": "Renewable investment required for Indonesia’s 2030 climate target (2018-2030), government projection",
+      "zh": "实现印尼2030年气候目标所需可再生能源投资（2018至2030年，政府预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 16
+    },
+    {
+     "nilai": "43",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi listrik captive dalam investasi sektor listrik Indonesia, 2019-2023",
+      "en": "Share of captive power in Indonesian power investment, 2019-2023",
+      "zh": "2019至2023年自备电源占印尼电力投资的比重"
+     },
+     "tahun": "2019-2023",
+     "jenis": "data",
+     "hlm": 30
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Fosil menyerap 62 persen investasi listrik 2019-2023, lebih dari dua kali porsi energi terbarukan.",
+      "en": "Fossil technologies absorbed 62 percent of 2019-2023 power investment, more than twice the renewable share.",
+      "zh": "2019至2023年化石能源占电力投资的62%，是可再生能源的两倍多。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Untuk pendanaan energi terbarukan, swasta tetap dominan dengan sekitar 60 persen.",
+      "en": "Private finance remained the main source of renewable investment at about 60 percent.",
+      "zh": "可再生能源投资仍以私营资金为主，约占60%。"
+     },
+     "hlm": 42
+    },
+    {
+     "teks": {
+      "id": "Sebagian besar investasi terbarukan masih menuju pembangkit beban dasar seperti hidro dan panas bumi, bukan surya atau bayu.",
+      "en": "Most renewable money still goes to baseload plants such as hydro and geothermal rather than solar or wind.",
+      "zh": "可再生能源投资大多仍流向水电和地热等基荷电站，而非太阳能或风电。"
+     },
+     "hlm": 42
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-cpi-siapa",
+   "judul": "Siapa Bayar Apa untuk Transisi Hijau?",
+   "penerbit": "CPI Indonesia (Climate Policy Initiative)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025",
+   "url_pdf": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/05/Siapa-Bayar-Apa-Untuk-Transisi-Hijau.pdf",
+   "url_hal": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/05/Siapa-Bayar-Apa-Untuk-Transisi-Hijau.pdf",
+   "bahasa": "id",
+   "halaman": 270,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "transisi-berkeadilan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Buku yang membahas kebutuhan biaya transisi energi Indonesia serta kemampuan APBN, perbankan, dana campuran, dan pasar karbon untuk menutupnya. Kesimpulannya, pasokan pembiayaan saat ini jauh dari cukup.",
+    "en": "A book on what Indonesia’s energy transition costs and whether the state budget, banks, blended finance and carbon markets can cover it. It concludes that current supply of finance falls far short.",
+    "zh": "该书探讨印尼能源转型的资金需求，以及国家预算、银行、混合融资和碳市场能否承担。结论是现有资金供给远远不足。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "11",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Perkiraan kebutuhan pembiayaan pembangkit energi terbarukan Indonesia sampai 2050, proyeksi",
+      "en": "Estimated annual finance need for renewable power plants in Indonesia to 2050, projection",
+      "zh": "到2050年印尼可再生能源电站年均融资需求（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "73-76",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Perkiraan median kebutuhan investasi transisi energi Indonesia (cakupan luas, skenario 1,5 derajat), proyeksi sampai 2050",
+      "en": "Median estimate of annual energy transition investment need in Indonesia, broad scope, projection to 2050",
+      "zh": "印尼能源转型年度投资需求中位数（广义口径，到2050年预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 75
+    },
+    {
+     "nilai": "21",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Kebutuhan investasi cakupan sempit (subsektor pembangkit, JETP), Indonesia, proyeksi",
+      "en": "Narrow-scope annual investment need (power subsector, JETP), Indonesia, projection",
+      "zh": "印尼电力子行业口径年度投资需求（JETP，预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 75
+    },
+    {
+     "nilai": "20",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Investasi terbaru di sektor energi Indonesia menurut data yang tersedia",
+      "en": "Latest annual investment in Indonesia’s energy sector per available data",
+      "zh": "现有数据显示的印尼能源部门最新年度投资"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 75
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kebutuhan investasi sektor energi diperkirakan harus naik 3,6 sampai 3,8 kali dari tingkat saat ini.",
+      "en": "Energy sector investment would need to rise 3.6 to 3.8 times from recent levels.",
+      "zh": "能源部门投资需提高到当前水平的3.6至3.8倍。"
+     },
+     "hlm": 75
+    },
+    {
+     "teks": {
+      "id": "Perbankan domestik dinilai tidak sanggup membiayai proyek pembangkit energi terbarukan sendirian.",
+      "en": "Domestic banks are judged unable to finance the renewable power pipeline on their own.",
+      "zh": "研究认为印尼国内银行无力单独为可再生能源电站项目融资。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Pasokan pembiayaan yang tersedia sebagian besar berupa utang luar negeri, sementara ruang fiskal dan likuiditas terbatas.",
+      "en": "Available finance is mostly foreign debt, while fiscal space and liquidity are limited.",
+      "zh": "可得资金主要是外债，而财政空间和流动性有限。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-cpi-landscape",
+   "judul": "Landscape of Climate-Aligned Investment in Indonesia’s Financial Sector",
+   "penerbit": "CPI Indonesia (Climate Policy Initiative)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-12",
+   "url_pdf": "https://www.climatepolicyinitiative.org/wp-content/uploads/2023/12/Landscape-of-Climate-Aligned-Investment-in-Indonesias-Financial-Sector-CPI-December-2023.pdf",
+   "url_hal": "https://www.climatepolicyinitiative.org/wp-content/uploads/2023/12/Landscape-of-Climate-Aligned-Investment-in-Indonesias-Financial-Sector-CPI-December-2023.pdf",
+   "bahasa": "en",
+   "halaman": 21,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Paparan analitis tentang seberapa besar investasi sektor keuangan Indonesia yang selaras dengan target iklim, termasuk bank pembangunan, bank komersial, dan investor lembaga.",
+    "en": "An analytical deck on how much of Indonesian financial sector investment is climate-aligned, covering development banks, commercial banks and institutional investors.",
+    "zh": "该分析报告评估印尼金融部门投资中有多少与气候目标一致，涵盖开发性银行、商业银行和机构投资者。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "3,5",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Investasi selaras iklim lembaga keuangan publik Indonesia, rata-rata 2015-2021",
+      "en": "Climate-aligned investment by public financial institutions in Indonesia, 2015-2021 average",
+      "zh": "2015至2021年印尼公共金融机构年均气候投资"
+     },
+     "tahun": "2015-2021",
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "34",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi kebutuhan investasi iklim Indonesia yang ditutup anggaran pemerintah",
+      "en": "Share of Indonesia’s climate investment need covered by the government budget",
+      "zh": "政府预算覆盖的印尼气候投资需求比重"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "3",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi investasi swasta Indonesia yang selaras iklim, 2015-2021",
+      "en": "Share of private financial investment in Indonesia that is climate-aligned, 2015-2021",
+      "zh": "2015至2021年印尼私营金融投资中气候一致部分的比重"
+     },
+     "tahun": "2015-2021",
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "15",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi kebutuhan investasi iklim Indonesia yang disumbang sektor keuangan",
+      "en": "Share of Indonesia’s climate investment need contributed by the financial sector",
+      "zh": "金融部门贡献的印尼气候投资需求比重"
+     },
+     "tahun": "2015-2021",
+     "jenis": "data",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sektor keuangan hanya menyumbang sekitar 15 persen kebutuhan investasi iklim.",
+      "en": "The financial sector contributes only about 15 percent of climate investment needs.",
+      "zh": "金融部门仅贡献约15%的气候投资需求。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Kinerja pencairan dana iklim lewat lembaga pembiayaan publik rata-rata di bawah separuh.",
+      "en": "Average disbursement performance of public climate funds is below half.",
+      "zh": "公共气候资金的平均拨付率不足一半。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Portofolio hijau bank komersial lebih banyak mengalir ke sektor lahan, terutama sawit bersertifikat, daripada energi.",
+      "en": "Green portfolios of commercial banks go mostly to land use, notably certified palm oil, rather than energy.",
+      "zh": "商业银行的绿色投资组合主要流向土地利用（尤其是认证棕榈油），而非能源。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-eria-decarb",
+   "judul": "Decarbonisation of ASEAN Energy Systems: Optimum Technology Selection Model Analysis up to 2060, Updated 2024",
+   "penerbit": "ERIA",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-06",
+   "url_pdf": "https://www.eria.org/uploads/Decarbonisation-of-ASEAN-Energy-Systems-Updated-2024.pdf",
+   "url_hal": "https://www.eria.org/uploads/Decarbonisation-of-ASEAN-Energy-Systems-Updated-2024.pdf",
+   "bahasa": "en",
+   "halaman": 112,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "hidro",
+    "panas-bumi",
+    "bioenergi",
+    "hidrogen",
+    "jaringan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Pemodelan bersama IEEJ tentang pilihan teknologi termurah agar 10 negara ASEAN mencapai netralitas karbon sampai 2060, lengkap dengan batas atas potensi energi terbarukan.",
+    "en": "Joint modelling with IEEJ of least-cost technology choices for the ten ASEAN states to reach carbon neutrality by 2060, including upper limits for renewable capacity.",
+    "zh": "该研究与日本能源经济研究所合作，用模型分析东盟十国到2060年实现碳中和的最低成本技术组合，并给出可再生能源装机上限。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "3.284",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas atas kapasitas surya ASEAN yang dipakai model (asumsi model)",
+      "en": "Upper limit of ASEAN solar capacity used in the model (model assumption)",
+      "zh": "模型采用的东盟光伏装机上限（模型假设）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "315",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas atas kapasitas angin darat ASEAN (asumsi model)",
+      "en": "Upper limit of ASEAN onshore wind capacity (model assumption)",
+      "zh": "东盟陆上风电装机上限（模型假设）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "843",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas atas kapasitas angin lepas pantai ASEAN (asumsi model)",
+      "en": "Upper limit of ASEAN offshore wind capacity (model assumption)",
+      "zh": "东盟海上风电装机上限（模型假设）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "304",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas atas kapasitas hidro ASEAN (asumsi model)",
+      "en": "Upper limit of ASEAN hydropower capacity (model assumption)",
+      "zh": "东盟水电装机上限（模型假设）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "24",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas atas kapasitas panas bumi ASEAN (asumsi model)",
+      "en": "Upper limit of ASEAN geothermal capacity (model assumption)",
+      "zh": "东盟地热装机上限（模型假设）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 22
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Potensi surya kawasan jauh lebih besar daripada sumber terbarukan lain dalam model.",
+      "en": "Solar potential in the region dwarfs other renewable resources in the model.",
+      "zh": "在模型中，该地区太阳能潜力远超其他可再生资源。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Indonesia menonjol dalam potensi panas bumi dan biomassa.",
+      "en": "Indonesia stands out for geothermal and biomass potential.",
+      "zh": "印尼在地热和生物质潜力方面尤为突出。"
+     },
+     "hlm": 22
+    },
+    {
+     "teks": {
+      "id": "Gas tetap penting dalam bauran ASEAN, sementara CCUS diandalkan untuk menekan emisi pembangkit fosil dan industri.",
+      "en": "Gas stays a key part of the ASEAN mix while CCUS is relied on to cut emissions from fossil power and industry.",
+      "zh": "天然气仍是东盟能源结构的重要部分，并依靠碳捕集技术降低化石电厂和工业排放。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-eria-grid",
+   "judul": "Layered Market Approach to ASEAN Power Grid Development",
+   "penerbit": "ERIA",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026",
+   "url_pdf": "https://www.eria.org/uploads/Layered-Market-Approach-to-ASEAN-Power-Grid-Development.pdf",
+   "url_hal": "https://www.eria.org/uploads/Layered-Market-Approach-to-ASEAN-Power-Grid-Development.pdf",
+   "bahasa": "en",
+   "halaman": 106,
+   "wilayah": "asean",
+   "topik": [
+    "jaringan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan yang menilai kesiapan negara ASEAN untuk perdagangan listrik jangka pendek lintas batas dan mengusulkan peta jalan bertahap dan sukarela menuju pasar regional.",
+    "en": "This report assesses ASEAN readiness for short-term cross-border power trading and proposes a phased, voluntary roadmap towards a regional market.",
+    "zh": "该报告评估东盟开展跨境短期电力交易的准备程度，并提出分阶段、自愿参与的区域市场路线图。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "7,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas interkoneksi lintas batas ASEAN yang sudah beroperasi",
+      "en": "Operational cross-border interconnection capacity in ASEAN",
+      "zh": "东盟已投运的跨境互联容量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "13,7",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas interkoneksi lintas batas ASEAN yang direncanakan sampai 2040 (lebih dari nilai ini), rencana",
+      "en": "Planned ASEAN cross-border interconnector capacity by 2040 (more than this value), plan",
+      "zh": "到2040年东盟规划的跨境互联容量（高于该值），规划数"
+     },
+     "tahun": "2040",
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "3,2",
+     "satuan": "dari skala 5",
+     "label": {
+      "id": "Rata-rata indeks kesiapan ASEAN untuk perdagangan listrik bilateral jangka pendek",
+      "en": "ASEAN average readiness index for short-term bilateral power trade",
+      "zh": "东盟短期双边电力交易准备度平均分"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "2,0",
+     "satuan": "dari skala 5",
+     "label": {
+      "id": "Skor kesiapan kelompok negara kepulauan (Indonesia dan Filipina)",
+      "en": "Readiness score of the archipelagic group (Indonesia and the Philippines)",
+      "zh": "群岛国家组（印尼和菲律宾）的准备度得分"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Belum ada negara ASEAN yang menjalankan perdagangan listrik bilateral per jam atau sehari di muka.",
+      "en": "No ASEAN country yet trades electricity bilaterally on an hourly or day-ahead basis.",
+      "zh": "目前没有任何东盟国家开展小时级或日前双边电力交易。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Indonesia masuk kelompok kesiapan rendah karena interkoneksi terbatas dan sistem yang terpisah-pisah.",
+      "en": "Indonesia falls in the low-readiness group because of limited interconnection and fragmented systems.",
+      "zh": "由于互联有限、系统分散，印尼被列为低准备度国家。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Produk jangka pendek dinilai dapat mengurangi pembuangan daya surya dan bayu yang tidak terserap.",
+      "en": "Short-term products are seen as a way to reduce curtailment of variable renewables.",
+      "zh": "短期交易产品有助于减少可变可再生能源的弃电。"
+     },
+     "hlm": 12
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-eria-bio",
+   "judul": "Development of the Bioenergy Supply Chain in AZEC Partner Countries",
+   "penerbit": "ERIA",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025",
+   "url_pdf": "https://www.eria.org/uploads/Development-of-the-Bioenergy-Supply-Chain-in-AZEC-Partner-Countries.pdf",
+   "url_hal": "https://www.eria.org/uploads/Development-of-the-Bioenergy-Supply-Chain-in-AZEC-Partner-Countries.pdf",
+   "bahasa": "en",
+   "halaman": 170,
+   "wilayah": "asean",
+   "topik": [
+    "bioenergi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Pemetaan pasokan dan permintaan bioenergi di Indonesia, Thailand, dan Viet Nam, termasuk kesiapan biomassa untuk co-firing PLTU dan rekomendasi rantai pasok.",
+    "en": "A mapping of bioenergy supply and demand in Indonesia, Thailand and Viet Nam, including biomass availability for coal co-firing and supply chain recommendations.",
+    "zh": "该报告梳理印尼、泰国和越南的生物能源供需，包括燃煤电厂掺烧所需生物质的可得性及供应链建议。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "37",
+     "satuan": "PLTU",
+     "label": {
+      "id": "PLTU yang sudah co-firing komersial (dari 52 target PLN), Indonesia, 2022, pada rasio 1-4 persen",
+      "en": "Coal plants doing commercial co-firing (of 52 targeted by PLN), Indonesia, 2022, at 1-4 percent",
+      "zh": "2022年印尼开展商业掺烧的燃煤电厂数（PLN目标52座，掺烧比例1-4%）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 39
+    },
+    {
+     "nilai": "85",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Batu bara untuk panas industri dan listrik off-grid, Indonesia, 2022",
+      "en": "Coal used for industrial heat and off-grid power, Indonesia, 2022",
+      "zh": "2022年印尼用于工业供热和离网发电的煤炭量"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 52
+    },
+    {
+     "nilai": "5,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas bioenergi Indonesia 2025 menurut proyeksi RUEN",
+      "en": "Indonesian bioenergy capacity in 2025 as projected by the national energy plan (RUEN)",
+      "zh": "国家能源总体规划（RUEN）预测的2025年印尼生物能源装机"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "69,92",
+     "satuan": "juta ton setara minyak per tahun",
+     "label": {
+      "id": "Potensi biomassa Thailand per tahun",
+      "en": "Thailand’s annual biomass potential",
+      "zh": "泰国年度生物质潜力"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Di sebagian besar provinsi, sumber biomassa diperkirakan melebihi kebutuhan co-firing PLTU on-grid pada 2030.",
+      "en": "In most provinces biomass resources are projected to exceed on-grid co-firing demand by 2030.",
+      "zh": "预计到2030年，多数省份的生物质资源将超过并网电厂掺烧需求。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Di provinsi dengan permintaan listrik tinggi, pasokan serbuk gergaji tidak cukup.",
+      "en": "In high-demand provinces, sawdust supply is not enough for co-firing.",
+      "zh": "在用电需求高的省份，锯末供应不足以支撑掺烧。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Laporan menganjurkan pembuatan pelet di dekat sumber bahan baku untuk mengatasi kendala simpan dan angkut.",
+      "en": "Pelletising near feedstock areas is recommended to ease storage and transport limits.",
+      "zh": "报告建议在原料产地附近制粒，以缓解储运难题。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-lpem-wp081",
+   "judul": "Employment Impacts of Energy Transition in Indonesia",
+   "penerbit": "LPEM FEB UI",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2024-08",
+   "url_pdf": "https://lpem.org/wp-content/uploads/2024/09/WP-LPEM_081_August_2024.pdf",
+   "url_hal": "https://lpem.org/wp-content/uploads/2024/09/WP-LPEM_081_August_2024.pdf",
+   "bahasa": "en",
+   "halaman": 20,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "surya",
+    "kendaraan-listrik"
+   ],
+   "ringkas": {
+    "id": "Kertas kerja yang memproyeksikan lapangan kerja langsung, tidak langsung, dan ikutan dari transisi sektor listrik Indonesia 2020-2050 dalam tiga skenario, ditambah bahasan sektor otomotif.",
+    "en": "A working paper projecting direct, indirect and induced jobs from Indonesia’s power transition in 2020-2050 under three scenarios, with a discussion of the car industry.",
+    "zh": "该工作论文按三种情景预测2020至2050年印尼电力转型带来的直接、间接和引致就业，并讨论汽车行业。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5,86",
+     "satuan": "juta tahun-kerja",
+     "label": {
+      "id": "Pekerjaan langsung sektor listrik Indonesia dalam skenario Paris, 2020-2050, proyeksi",
+      "en": "Direct job-years in Indonesia’s power sector under the Paris scenario, 2020-2050, projection",
+      "zh": "巴黎情景下2020至2050年印尼电力部门直接就业人年（预测）"
+     },
+     "tahun": "2020-2050",
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "2,67",
+     "satuan": "juta tahun-kerja",
+     "label": {
+      "id": "Tambahan pekerjaan langsung dibanding skenario biasa, proyeksi",
+      "en": "Extra direct job-years versus business as usual, projection",
+      "zh": "相对基准情景新增直接就业人年（预测）"
+     },
+     "tahun": "2020-2050",
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "26,46",
+     "satuan": "juta tahun-kerja",
+     "label": {
+      "id": "Total dampak pekerjaan dalam skenario Paris, Indonesia, 2020-2050, proyeksi",
+      "en": "Total job-years under the Paris scenario, Indonesia, 2020-2050, projection",
+      "zh": "巴黎情景下印尼总就业人年（预测）"
+     },
+     "tahun": "2020-2050",
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "14,07",
+     "satuan": "juta tahun-kerja",
+     "label": {
+      "id": "Total dampak pekerjaan dalam skenario biasa, Indonesia, 2020-2050, proyeksi",
+      "en": "Total job-years under business as usual, Indonesia, 2020-2050, projection",
+      "zh": "基准情景下印尼总就业人年（预测）"
+     },
+     "tahun": "2020-2050",
+     "jenis": "proyeksi",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya fotovoltaik menjadi sumber utama penciptaan kerja meski ada kehilangan dari pensiun PLTU.",
+      "en": "Solar PV is the main source of new jobs despite losses from coal retirement.",
+      "zh": "尽管煤电退役会减少岗位，光伏仍是新增就业的主要来源。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Sebagian besar pekerjaan langsung muncul pada tahap konstruksi dan pemasangan pembangkit.",
+      "en": "Most direct jobs arise in plant construction and installation.",
+      "zh": "大部分直接就业出现在电站建设和安装阶段。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Pemerintah menargetkan 15,2 juta unit kendaraan listrik, sehingga dampak kerja di otomotif perlu diperhatikan.",
+      "en": "The government targets 15.2 million electric vehicle units, so job effects in the car industry matter.",
+      "zh": "政府设定1520万辆电动车目标，汽车行业就业影响值得关注。"
+     },
+     "hlm": 16
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-lpem-koneksi",
+   "judul": "Towards Inclusive Energy Transition in Indonesia: Simulating the Impact of Energy Sector Decarbonization on the Welfare of Vulnerable Groups",
+   "penerbit": "LPEM FEB UI, ANU, IESR, dan SMERU",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2024-10",
+   "url_pdf": "https://lpem.org/wp-content/uploads/2024/10/KONEKSI_WHITE-PAPER_rev.pdf",
+   "url_hal": "https://lpem.org/wp-content/uploads/2024/10/KONEKSI_WHITE-PAPER_rev.pdf",
+   "bahasa": "en",
+   "halaman": 58,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Simulasi model GCAM dan mikrosimulasi rumah tangga tentang dampak jalur net zero terhadap harga, kemiskinan, dan ketimpangan, khususnya bagi kelompok rentan.",
+    "en": "A GCAM and household microsimulation of how net zero pathways affect prices, poverty and inequality, with a focus on vulnerable households.",
+    "zh": "该研究结合GCAM模型与家庭微观模拟，评估净零路径对价格、贫困和不平等的影响，重点关注弱势家庭。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "4,60",
+     "satuan": "persen",
+     "label": {
+      "id": "Tingkat kemiskinan 2045 dalam skenario NZE 2050 tanpa kebijakan perlindungan, Indonesia, proyeksi",
+      "en": "Poverty rate in 2045 under NZE 2050 without protective policy, Indonesia, projection",
+      "zh": "无保护政策下NZE 2050情景的2045年印尼贫困率（预测）"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 35
+    },
+    {
+     "nilai": "0,93",
+     "satuan": "persen",
+     "label": {
+      "id": "Tingkat kemiskinan 2045 dalam skenario acuan tanpa kebijakan iklim, proyeksi",
+      "en": "Poverty rate in 2045 in the no-policy reference scenario, projection",
+      "zh": "无气候政策参考情景的2045年贫困率（预测）"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 35
+    },
+    {
+     "nilai": "2,68",
+     "satuan": "poin persen",
+     "label": {
+      "id": "Pengurangan tingkat kemiskinan 2045 berkat stimulus perlindungan sosial dalam skenario NZE 2050, Indonesia, proyeksi",
+      "en": "Reduction in the 2045 poverty rate from a social protection stimulus under the NZE 2050 scenario, Indonesia, projection",
+      "zh": "在2050净零情景下社会保护刺激使2045年贫困率下降幅度，印尼，预测"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 32
+    },
+    {
+     "nilai": "43,5-83",
+     "satuan": "persen",
+     "label": {
+      "id": "Rentang porsi energi terbarukan sektor listrik 2050 di berbagai dokumen rencana Indonesia",
+      "en": "Range of renewable power share by 2050 across Indonesian planning documents",
+      "zh": "印尼各规划文件中2050年可再生能源发电占比区间"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 10
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tanpa kebijakan pendukung, jalur net zero memperlambat penurunan kemiskinan dan ketimpangan.",
+      "en": "Without supporting policy, net zero pathways slow the fall in poverty and inequality.",
+      "zh": "缺乏配套政策时，净零路径会放缓减贫和缩小不平等的进程。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Rumah tangga dengan penyandang disabilitas menghadapi tingkat kemiskinan terburuk dalam simulasi.",
+      "en": "Households with a disabled member face the worst poverty rates in the simulation.",
+      "zh": "模拟显示有残疾成员的家庭贫困率最高。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Penerimaan dari harga karbon dapat dipakai untuk melindungi kelompok rentan.",
+      "en": "Carbon pricing revenue could be used to protect vulnerable groups.",
+      "zh": "碳定价收入可用于保护弱势群体。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-lpem-wp080",
+   "judul": "Indonesia’s Decarbonization Plans Diagnostic: A Policy Paper",
+   "penerbit": "LPEM FEB UI",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2024-07",
+   "url_pdf": "https://lpem.org/wp-content/uploads/2024/08/WP-LPEM-080_Indonesia_S_Decarbonization_Plans_Diagnostic_A_Policy_Paper.pdf",
+   "url_hal": "https://lpem.org/wp-content/uploads/2024/08/WP-LPEM-080_Indonesia_S_Decarbonization_Plans_Diagnostic_A_Policy_Paper.pdf",
+   "bahasa": "en",
+   "halaman": 34,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "karbon",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Peta strategi, program, dan kesenjangan pelaksanaan dekarbonisasi Indonesia lintas sektor menuju visi 2045 dan net zero 2060.",
+    "en": "A map of Indonesia’s cross-sector decarbonisation strategies, programmes and implementation gaps towards the 2045 vision and net zero by 2060.",
+    "zh": "该政策文件梳理印尼各部门脱碳战略、项目与实施缺口，对应2045愿景和2060净零目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "10,8",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran pembangkitan listrik Indonesia, 2022",
+      "en": "Renewable share of Indonesia’s power generation mix, 2022",
+      "zh": "2022年印尼发电结构中可再生能源占比"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "93,5",
+     "satuan": "persen",
+     "label": {
+      "id": "Target penurunan intensitas emisi gas rumah kaca terhadap 2010 pada 2045",
+      "en": "Target cut in emission intensity below 2010 levels by 2045",
+      "zh": "到2045年排放强度较2010年下降目标"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "20,9",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas terbarukan menurut RUPTL 2021-2030",
+      "en": "Additional renewable capacity under RUPTL 2021-2030",
+      "zh": "RUPTL 2021-2030规划的新增可再生能源装机"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "56",
+     "satuan": "GW",
+     "label": {
+      "id": "Penyimpanan baterai yang direncanakan sampai 2060 dalam peta jalan net zero Kementerian ESDM (mulai 2034), rencana",
+      "en": "Battery storage planned by 2060 in the energy ministry's net zero roadmap (from 2034), plan",
+      "zh": "能源部净零路线图中到2060年规划的电池储能（2034年起），规划数"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 14
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kurangnya koneksi dan infrastruktur jaringan menghambat integrasi pembangkit terbarukan.",
+      "en": "Weak grid connections and infrastructure hinder renewable integration.",
+      "zh": "电网连接和基础设施不足阻碍可再生能源并网。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Hidrogen hijau belum bersaing secara biaya dengan teknologi lain.",
+      "en": "Green hydrogen is not yet cost-competitive with alternatives.",
+      "zh": "绿氢成本尚无法与其他技术竞争。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Porsi terbarukan 2022 masih jauh dari target 23 persen pada 2025.",
+      "en": "The 2022 renewable share was far from the 23 percent target for 2025.",
+      "zh": "2022年可再生能源占比距2025年23%目标仍有很大差距。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-lpem-wp052",
+   "judul": "Unlocking Renewable Energy Potential in Indonesia: Assessment on Project Viability",
+   "penerbit": "LPEM FEB UI",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2020-06",
+   "url_pdf": "https://lpem.org/wp-content/uploads/2023/08/WP-LPEM-052-Unlocking_Renewable_Energy_Potential_in_Indonesia_rev.pdf",
+   "url_hal": "https://lpem.org/wp-content/uploads/2023/08/WP-LPEM-052-Unlocking_Renewable_Energy_Potential_in_Indonesia_rev.pdf",
+   "bahasa": "en",
+   "halaman": 13,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "hidro",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Acuan yang menguji kelayakan finansial 242 proyek pembangkit energi terbarukan dalam RUPTL 2019-2028 di bawah kebijakan harga yang berlaku.",
+    "en": "A reference study testing the financial viability of 242 renewable projects in RUPTL 2019-2028 under the pricing policy in force.",
+    "zh": "该研究检验了RUPTL 2019-2028中242个可再生能源项目在现行电价政策下的财务可行性。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "103",
+     "satuan": "proyek",
+     "label": {
+      "id": "Proyek terbarukan yang layak dari 242 sampel RUPTL 2019-2028",
+      "en": "Viable renewable projects out of 242 RUPTL 2019-2028 samples",
+      "zh": "RUPTL 2019-2028的242个样本项目中可行项目数"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "2.452",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas proyek yang layak dari total sampel 5.888 MW",
+      "en": "Capacity of viable projects out of 5,888 MW sampled",
+      "zh": "样本5888兆瓦中可行项目容量"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "14,8",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran listrik Indonesia, 2019",
+      "en": "Renewable share of Indonesia’s power mix, 2019",
+      "zh": "2019年印尼电力结构中可再生能源占比"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "10,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang terbarukan dari total 69,6 GW, Indonesia, 2019",
+      "en": "Installed renewable capacity out of 69.6 GW, Indonesia, 2019",
+      "zh": "2019年印尼总装机69.6吉瓦中可再生能源装机"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kurang dari separuh proyek sampel layak secara finansial.",
+      "en": "Fewer than half of the sampled projects are financially viable.",
+      "zh": "不足一半的样本项目在财务上可行。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Hidro paling banyak yang layak, disusul biomassa.",
+      "en": "Hydro shows the highest viability, followed by biomass.",
+      "zh": "水电可行性最高，其次是生物质。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Perubahan kebijakan harga yang cepat menimbulkan ketidakpastian bagi usaha.",
+      "en": "Fast-changing pricing policy creates uncertainty for business.",
+      "zh": "电价政策频繁变动给企业带来不确定性。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-pyc-ford",
+   "judul": "Reformasi Sektor Energi Indonesia: Mendukung Transisi Energi Dalam Rangka Meningkatkan Ketahanan Energi dan Ekonomi",
+   "penerbit": "Purnomo Yusgiantoro Center (PYC)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024",
+   "url_pdf": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2025/04/Full-Report-PYC-Ford-Reformasi-Sektor-Energi-Indonesia-Mendukung-Transisi-Energi-dalam-rangka-Meningkatkan-Ketahanan-Energi-dan-Ekonomi.pdf",
+   "url_hal": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2025/04/Full-Report-PYC-Ford-Reformasi-Sektor-Energi-Indonesia-Mendukung-Transisi-Energi-dalam-rangka-Meningkatkan-Ketahanan-Energi-dan-Ekonomi.pdf",
+   "bahasa": "id",
+   "halaman": 164,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "transisi-berkeadilan",
+    "jaringan",
+    "pembiayaan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Kajian lengkap tentang reformasi sektor energi Indonesia lewat tujuh pilar, dari regulasi, kelembagaan, pasar, subsidi, dan infrastruktur sampai SDM serta kesetaraan gender dan inklusi sosial.",
+    "en": "A full study on reforming Indonesia’s energy sector through seven pillars, from regulation, institutions, markets, subsidies and infrastructure to skills and gender and social inclusion.",
+    "zh": "该报告从法规、机构、市场、补贴、基础设施、人力资源以及性别与社会包容七大支柱系统研究印尼能源部门改革。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "13,09",
+     "satuan": "persen",
+     "label": {
+      "id": "Realisasi porsi energi terbarukan dalam bauran energi Indonesia, 2023",
+      "en": "Renewable share of Indonesia’s energy mix, 2023",
+      "zh": "2023年印尼能源结构中可再生能源占比"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "3.294",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi energi surya Indonesia",
+      "en": "Indonesia’s solar potential",
+      "zh": "印尼太阳能潜力"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 93
+    },
+    {
+     "nilai": "155",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi energi bayu Indonesia",
+      "en": "Indonesia’s wind potential",
+      "zh": "印尼风能潜力"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 93
+    },
+    {
+     "nilai": "23",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi panas bumi Indonesia",
+      "en": "Indonesia’s geothermal potential",
+      "zh": "印尼地热潜力"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 93
+    },
+    {
+     "nilai": "35,97",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Subsidi listrik Indonesia yang terealisasi sampai Juli 2024",
+      "en": "Electricity subsidy realised to July 2024, Indonesia",
+      "zh": "截至2024年7月印尼电力补贴支出"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 57
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Realisasi energi terbarukan masih jauh di bawah target bauran 23 persen pada 2025.",
+      "en": "Renewable deployment remains far below the 23 percent mix target for 2025.",
+      "zh": "可再生能源实际占比远低于2025年23%的目标。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Lebih dari 80 persen responden mendukung reformasi subsidi energi.",
+      "en": "More than 80 percent of respondents support energy subsidy reform.",
+      "zh": "超过80%的受访者支持能源补贴改革。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Hambatan utama meliputi ketidakpastian regulasi, infrastruktur terbatas, struktur pasar yang tidak kompetitif, dan kurangnya tenaga terampil.",
+      "en": "Main barriers are regulatory uncertainty, limited infrastructure, an uncompetitive market structure and a skills shortage.",
+      "zh": "主要障碍包括监管不确定、基础设施不足、市场缺乏竞争和技术人才短缺。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-pyc-br5",
+   "judul": "Brief Report Vol. (V): Potential of Renewable Energy-Based Data Center Industry to Support National Security",
+   "penerbit": "Purnomo Yusgiantoro Center (PYC)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024-12",
+   "url_pdf": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2025/07/Eng_Brief-Report-V.pdf",
+   "url_hal": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2025/07/Eng_Brief-Report-V.pdf",
+   "bahasa": "en",
+   "halaman": 34,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "efisiensi",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Laporan singkat tentang peluang industri pusat data berbasis energi terbarukan di Indonesia, hambatannya, serta usulan seperti sertifikat energi terbarukan dan power wheeling.",
+    "en": "A brief on the opportunity for renewable-powered data centres in Indonesia, the obstacles, and proposals such as renewable energy certificates and power wheeling.",
+    "zh": "该简报探讨印尼发展可再生能源数据中心的机遇与障碍，并建议采用绿证和电力过网代输等机制。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "650",
+     "satuan": "MW",
+     "label": {
+      "id": "Total kapasitas pusat data di Indonesia (sedikitnya 141 pusat data)",
+      "en": "Total data centre capacity in Indonesia (at least 141 facilities)",
+      "zh": "印尼数据中心总容量（至少141座）"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "22,8",
+     "satuan": "persen per tahun",
+     "label": {
+      "id": "Perkiraan pertumbuhan industri pusat data Indonesia 2024-2029, proyeksi (mengutip Mordor Intelligence)",
+      "en": "Projected annual growth of Indonesia’s data centre industry, 2024-2029 (citing Mordor Intelligence)",
+      "zh": "2024至2029年印尼数据中心产业年均增速（预测）（引自Mordor Intelligence）"
+     },
+     "tahun": "2029",
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "11,2",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Perkiraan nilai industri pusat data Indonesia 2029, proyeksi (mengutip Mordor Intelligence)",
+      "en": "Projected value of Indonesia’s data centre industry in 2029 (citing Mordor Intelligence)",
+      "zh": "2029年印尼数据中心产业规模（预测）（引自Mordor Intelligence）"
+     },
+     "tahun": "2029",
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "79,5",
+     "satuan": "persen",
+     "label": {
+      "id": "Penetrasi internet di Indonesia, 2024",
+      "en": "Internet penetration in Indonesia, 2024",
+      "zh": "2024年印尼互联网普及率"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Konsumsi energi adalah tantangan utama pusat data sehingga perlu beralih ke sumber terbarukan.",
+      "en": "Energy use is the main challenge for data centres, calling for a shift to renewables.",
+      "zh": "能耗是数据中心的主要挑战，需转向可再生能源。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Laporan menganjurkan penyederhanaan izin, penguatan infrastruktur terbarukan, dan insentif bagi investor.",
+      "en": "It recommends simpler licensing, stronger renewable infrastructure and investor incentives.",
+      "zh": "报告建议简化许可、加强可再生能源基础设施并给予投资者激励。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Jakarta masih menjadi pusat utama dengan 83 pusat data.",
+      "en": "Jakarta remains the main hub with 83 data centres.",
+      "zh": "雅加达仍是主要聚集地，有83座数据中心。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-pyc-br3",
+   "judul": "Strategi Pengarusutamaan GESI untuk Transisi Energi Berkeadilan di Indonesia (Laporan Singkat Vol. III)",
+   "penerbit": "Purnomo Yusgiantoro Center (PYC)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024-07",
+   "url_pdf": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2025/01/Ind_Brief-Report-Vol.-III.pdf",
+   "url_hal": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2025/01/Ind_Brief-Report-Vol.-III.pdf",
+   "bahasa": "id",
+   "halaman": 35,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "akses-listrik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan singkat tentang penerapan kesetaraan gender dan inklusi sosial dalam transisi energi, berbasis diskusi kelompok, survei, dan studi literatur.",
+    "en": "A brief on applying gender equality and social inclusion in the energy transition, based on focus groups, a survey and literature review.",
+    "zh": "该简报基于焦点小组、问卷和文献研究，探讨在能源转型中落实性别平等与社会包容。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "5",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi perempuan di antara pengambil keputusan sektor energi Indonesia (UNDP)",
+      "en": "Share of women among energy sector decision makers in Indonesia (UNDP)",
+      "zh": "印尼能源部门决策者中女性占比（UNDP）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "80",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi laki-laki di jabatan pimpinan tinggi pemerintahan",
+      "en": "Share of men in senior government posts",
+      "zh": "政府高级职位中男性占比"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "19",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi keputusan energi rumah tangga yang diambil perempuan sendiri",
+      "en": "Share of household energy decisions taken by women alone",
+      "zh": "由女性单独作出的家庭能源决策占比"
+     },
+     "tahun": "2024",
+     "jenis": "survei",
+     "hlm": 23
+    },
+    {
+     "nilai": "42",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi keputusan energi rumah tangga yang diambil laki-laki",
+      "en": "Share of household energy decisions taken by men",
+      "zh": "由男性作出的家庭能源决策占比"
+     },
+     "tahun": "2024",
+     "jenis": "survei",
+     "hlm": 23
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kebijakan pendukung sudah ada, tetapi pelaksanaannya di sektor energi belum terarah dan konsisten.",
+      "en": "Supporting policies exist but implementation in the energy sector is uneven and unfocused.",
+      "zh": "支持政策虽已出台，但在能源部门的落实缺乏方向和一致性。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Data terpilah menurut jenis kelamin tentang akses dan penggunaan energi masih kurang.",
+      "en": "Sex-disaggregated data on energy access and use are lacking.",
+      "zh": "缺乏按性别分列的能源获取与使用数据。"
+     },
+     "hlm": 24
+    },
+    {
+     "teks": {
+      "id": "Laporan menganjurkan akses pembiayaan, peningkatan kompetensi, dan partisipasi bagi perempuan serta kelompok rentan.",
+      "en": "It recommends access to finance, skills and participation for women and vulnerable groups.",
+      "zh": "报告建议为女性和弱势群体提供融资渠道、能力建设和参与机会。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-pyc-br2",
+   "judul": "Meningkatkan Peran Strategis Pemerintah Daerah dalam Transisi Energi Indonesia (Laporan Singkat Vol. II)",
+   "penerbit": "Purnomo Yusgiantoro Center (PYC)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024-05",
+   "url_pdf": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2024/09/Ind_Brief-Report-Vol.-II.pdf",
+   "url_hal": "https://purnomoyusgiantorocenter.org/wp-content/uploads/2024/09/Ind_Brief-Report-Vol.-II.pdf",
+   "bahasa": "id",
+   "halaman": 35,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan singkat tentang peran pemerintah daerah dalam transisi energi, status RUED, serta selisih capaian dan target bauran energi terbarukan per provinsi.",
+    "en": "A brief on the role of local governments in the energy transition, the status of regional energy plans and provincial gaps between renewable targets and achievement.",
+    "zh": "该简报讨论地方政府在能源转型中的作用、地区能源总体规划状况，以及各省可再生能源目标与实际的差距。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "33",
+     "satuan": "provinsi",
+     "label": {
+      "id": "Provinsi yang sudah menetapkan Perda RUED, awal 2024",
+      "en": "Provinces that had enacted a regional energy plan bylaw, early 2024",
+      "zh": "截至2024年初已颁布地区能源总体规划条例的省份"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "23,56",
+     "satuan": "persen",
+     "label": {
+      "id": "Capaian bauran energi terbarukan Jawa Barat, 2022",
+      "en": "Renewable share achieved by West Java, 2022",
+      "zh": "2022年西爪哇省可再生能源占比"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "0,17",
+     "satuan": "persen",
+     "label": {
+      "id": "Capaian bauran energi terbarukan Maluku, 2022 (target 2025: 21,3 persen)",
+      "en": "Renewable share in Maluku, 2022 (2025 target 21.3 percent)",
+      "zh": "2022年马鲁古省可再生能源占比（2025年目标21.3%）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "9,6",
+     "satuan": "persen",
+     "label": {
+      "id": "Capaian bauran energi terbarukan Jawa Tengah, 2022 (target 2025: 21,3 persen)",
+      "en": "Renewable share in Central Java, 2022 (2025 target 21.3 percent)",
+      "zh": "2022年中爪哇省可再生能源占比（2025年目标21.3%）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Peran pemerintah daerah masih terbatas karena desentralisasi energi dan regulasi pendukung belum memadai.",
+      "en": "Local government’s role stays limited because energy decentralisation and supporting rules are weak.",
+      "zh": "由于能源权力下放和配套法规不足，地方政府作用仍有限。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Banyak provinsi masih jauh dari target bauran 2025 menurut data Dewan Energi Nasional.",
+      "en": "Many provinces remain far from their 2025 mix targets per National Energy Council data.",
+      "zh": "国家能源委员会数据显示，许多省份距2025年能源结构目标仍很远。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Laporan menyarankan peningkatan SDM dan koordinasi dulu, lalu integrasi rencana terbarukan ke perencanaan daerah.",
+      "en": "It advises building staff capacity and coordination first, then folding renewable plans into regional planning.",
+      "zh": "报告建议先加强人力和协调，再将可再生能源规划纳入地区发展规划。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-rm-pabum24",
+   "judul": "ReforMiner Note: Peran Penting Industri Panas Bumi dalam Kebijakan Transisi, Ketahanan Energi dan Ekonomi Nasional",
+   "penerbit": "ReforMiner Institute",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024-06",
+   "url_pdf": "https://reforminer.com/wp-content/uploads/2024/06/ReforMIner-Note_Peran-Penting-Industri-Panas-Bumi-dalam-Kebijakan-Transisi-Ketahanan-Energi-dan-Ekonomi-Nasional_.pdf",
+   "url_hal": "https://reforminer.com/wp-content/uploads/2024/06/ReforMIner-Note_Peran-Penting-Industri-Panas-Bumi-dalam-Kebijakan-Transisi-Ketahanan-Energi-dan-Ekonomi-Nasional_.pdf",
+   "bahasa": "id",
+   "halaman": 6,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Catatan kebijakan tentang potensi dan realisasi panas bumi Indonesia serta perannya bagi target net zero, ketahanan energi, dan devisa.",
+    "en": "A policy note on Indonesia’s geothermal potential and deployment and its role for net zero, energy security and foreign exchange.",
+    "zh": "该政策简报分析印尼地热潜力与开发现状，以及地热对净零目标、能源安全和外汇的作用。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "23.765,5",
+     "satuan": "MW",
+     "label": {
+      "id": "Potensi sumber daya panas bumi Indonesia",
+      "en": "Indonesia’s geothermal resource potential",
+      "zh": "印尼地热资源潜力"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "2.597,51",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang PLTP Indonesia sampai akhir 2023",
+      "en": "Installed geothermal capacity in Indonesia, end 2023",
+      "zh": "截至2023年底印尼地热装机"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "10,3",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi potensi panas bumi yang sudah dimanfaatkan, 2023",
+      "en": "Share of geothermal potential in use, 2023",
+      "zh": "2023年地热潜力开发率"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "182,32",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Potensi penurunan emisi bila seluruh potensi panas bumi dimanfaatkan, perhitungan",
+      "en": "Emission cut if all geothermal potential were used, estimate",
+      "zh": "若全部开发地热潜力可实现的减排量（估算）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "6,07",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Penghematan devisa impor migas bila seluruh PLTD diganti PLTP (asumsi minyak 100 USD per barel), perhitungan",
+      "en": "Annual import savings if all diesel plants were replaced by geothermal at USD 100 oil, estimate",
+      "zh": "若以地热替代全部柴油电厂每年节省的油气进口外汇（油价100美元，估算）"
+     },
+     "tahun": "2024",
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Panas bumi dinilai belum menjadi prioritas utama dalam dokumen kebijakan transisi energi.",
+      "en": "Geothermal is judged not yet a top priority in transition policy documents.",
+      "zh": "研究认为地热在能源转型政策文件中尚非首要重点。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "RUPTL 2021-2030 menempatkan sebagian besar tambahan terbarukan pada PLTA dan PLTS, sedangkan panas bumi hanya 3,4 GW.",
+      "en": "RUPTL 2021-2030 puts most renewable additions in hydro and solar, with only 3.4 GW of geothermal.",
+      "zh": "RUPTL 2021-2030将大部分可再生增量放在水电和光伏，地热仅3.4吉瓦。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Selama 2017-2023 kapasitas panas bumi hanya bertambah sekitar 789 MW.",
+      "en": "Geothermal capacity grew by only about 789 MW in 2017-2023.",
+      "zh": "2017至2023年地热装机仅增加约789兆瓦。"
+     },
+     "hlm": 2
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-rm-ruptl",
+   "judul": "ReforMiner Notes: Urgensi Penyempurnaan Kebijakan Industri Panas Bumi untuk Mencapai Target RUPTL 2025-2034",
+   "penerbit": "ReforMiner Institute",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025",
+   "url_pdf": "https://reforminer.com/wp-content/uploads/2026/10/ReforMiner-Note_Urgensi-Penyempurnaan-Kebijakan-Industri-Panas-Bumi-Untuk-Mencapai-Target-RUPTL-2025-2034.pdf",
+   "url_hal": "https://reforminer.com/wp-content/uploads/2026/10/ReforMiner-Note_Urgensi-Penyempurnaan-Kebijakan-Industri-Panas-Bumi-Untuk-Mencapai-Target-RUPTL-2025-2034.pdf",
+   "bahasa": "id",
+   "halaman": 5,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Catatan yang membandingkan kebijakan panas bumi Filipina dan Turki dengan Indonesia serta mengusulkan perbaikan regulasi, perizinan, dan pembelian listrik agar target RUPTL tercapai.",
+    "en": "A note comparing Philippine and Turkish geothermal policy with Indonesia’s and proposing fixes to regulation, licensing and power purchase so RUPTL targets can be met.",
+    "zh": "该简报比较菲律宾、土耳其与印尼的地热政策，并建议改进法规、许可和购电安排以实现RUPTL目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas PLTP dalam RUPTL 2025-2034, rencana",
+      "en": "Geothermal additions in RUPTL 2025-2034, plan",
+      "zh": "RUPTL 2025-2034规划新增地热装机"
+     },
+     "tahun": "2034",
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "42,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan pembangkit EBET (energi baru dan terbarukan) dalam RUPTL 2025-2034, skenario tinggi, rencana",
+      "en": "New and renewable additions in RUPTL 2025-2034, high scenario, plan",
+      "zh": "RUPTL 2025-2034高情景新能源与可再生能源新增装机（规划）"
+     },
+     "tahun": "2034",
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "11,5",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi potensi panas bumi Indonesia yang sudah terpasang",
+      "en": "Share of Indonesia’s geothermal potential installed",
+      "zh": "印尼地热潜力已装机比重"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "48,07",
+     "satuan": "persen",
+     "label": {
+      "id": "Rasio kapasitas terhadap potensi panas bumi Filipina",
+      "en": "Geothermal capacity-to-potential ratio of the Philippines",
+      "zh": "菲律宾地热装机占潜力比重"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "328,23",
+     "satuan": "persen",
+     "label": {
+      "id": "Pertumbuhan kapasitas PLTP Turki, 2014-2024",
+      "en": "Growth of Turkish geothermal capacity, 2014-2024",
+      "zh": "2014至2024年土耳其地热装机增幅"
+     },
+     "tahun": "2014-2024",
+     "jenis": "data",
+     "hlm": 2
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pasar dengan pembeli tunggal menjadi salah satu penyebab pengembangan panas bumi lambat.",
+      "en": "A single-offtaker market is one reason geothermal development is slow.",
+      "zh": "单一购电方市场是地热开发缓慢的原因之一。"
+     },
+     "hlm": 2
+    },
+    {
+     "teks": {
+      "id": "Feed-in tariff, izin yang dipercepat, dan jaminan bagi investor mendorong lonjakan panas bumi Turki.",
+      "en": "Feed-in tariffs, faster permits and investor guarantees drove Turkey’s geothermal surge.",
+      "zh": "固定上网电价、快速审批和投资保障推动了土耳其地热激增。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "ReforMiner menilai regulasi dasar dan turunan panas bumi perlu direvisi.",
+      "en": "ReforMiner argues the basic and implementing geothermal rules need revision.",
+      "zh": "ReforMiner认为地热基本法规及实施细则需要修订。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-rm-negara",
+   "judul": "ReforMiner Notes: Kunci Keberhasilan Pengembangan dan Pengusahaan Industri Panas Bumi di Sejumlah Negara",
+   "penerbit": "ReforMiner Institute",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025",
+   "url_pdf": "https://reforminer.com/wp-content/uploads/2026/10/ReforMiner-Note_Kunci-Keberhasilan-Pengembangan-dan-Pengusahaan-Industri-Panas-Bumi-di-Sejumlah-Negara.pdf",
+   "url_hal": "https://reforminer.com/wp-content/uploads/2026/10/ReforMiner-Note_Kunci-Keberhasilan-Pengembangan-dan-Pengusahaan-Industri-Panas-Bumi-di-Sejumlah-Negara.pdf",
+   "bahasa": "id",
+   "halaman": 6,
+   "wilayah": "dunia",
+   "topik": [
+    "panas-bumi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Perbandingan kebijakan panas bumi di Filipina, Meksiko, Turki, Kenya, dan negara lain sebagai pelajaran bagi Indonesia.",
+    "en": "A comparison of geothermal policy in the Philippines, Mexico, Turkey, Kenya and others as lessons for Indonesia.",
+    "zh": "该简报比较菲律宾、墨西哥、土耳其、肯尼亚等国地热政策，为印尼提供借鉴。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "11",
+     "satuan": "persen",
+     "label": {
+      "id": "Kapasitas panas bumi terpasang Indonesia terhadap total potensinya",
+      "en": "Indonesia’s installed geothermal capacity relative to potential",
+      "zh": "印尼地热装机占总潜力比重"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "48,07",
+     "satuan": "persen",
+     "label": {
+      "id": "Rasio kapasitas PLTP terhadap potensi, Filipina, akhir 2024",
+      "en": "Capacity-to-potential ratio, Philippines, end 2024",
+      "zh": "2024年底菲律宾地热装机占潜力比重"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "40,01",
+     "satuan": "persen",
+     "label": {
+      "id": "Rasio kapasitas PLTP terhadap potensi, Meksiko",
+      "en": "Capacity-to-potential ratio, Mexico",
+      "zh": "墨西哥地热装机占潜力比重"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "1.734",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas PLTP Turki 2024, naik dari 405 MW pada 2014",
+      "en": "Turkish geothermal capacity in 2024, up from 405 MW in 2014",
+      "zh": "2024年土耳其地热装机（2014年为405兆瓦）"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Negara yang berhasil umumnya punya payung hukum khusus dan dukungan kuat dari pengambil kebijakan.",
+      "en": "Successful countries generally have a dedicated legal framework and strong policy support.",
+      "zh": "成功国家通常拥有专门法律框架和决策层的有力支持。"
+     },
+     "hlm": 2
+    },
+    {
+     "teks": {
+      "id": "Filipina memberi insentif fiskal dan jaminan koneksi penuh untuk listrik panas bumi.",
+      "en": "The Philippines offers fiscal incentives and full grid connection for geothermal power.",
+      "zh": "菲律宾提供财政激励并保障地热电力并网。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Meksiko menyediakan asuransi mitigasi risiko eksplorasi dan sertifikat energi bersih yang dapat diperdagangkan.",
+      "en": "Mexico offers exploration risk insurance and tradable clean energy certificates.",
+      "zh": "墨西哥提供勘探风险保险和可交易清洁能源证书。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-indef-rez",
+   "judul": "Mempercepat Transisi Energi Industri Indonesia: Peran Kawasan Energi Terbarukan (Renewable Energy Zones)",
+   "penerbit": "INDEF dan Systemiq",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-04",
+   "url_pdf": "https://www.systemiq.earth/wp-content/uploads/2026/04/Advancing_Indonesias_Industrial_Energy_Transition_The_Role_of_Renewable_Energy_Zones_BAHASA.pdf",
+   "url_hal": "https://www.systemiq.earth/wp-content/uploads/2026/04/Advancing_Indonesias_Industrial_Energy_Transition_The_Role_of_Renewable_Energy_Zones_BAHASA.pdf",
+   "bahasa": "id",
+   "halaman": 104,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "surya",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Studi tentang kawasan energi terbarukan yang disetujui di muka untuk menyambungkan listrik bersih dengan kawasan ekonomi khusus dan industri baru.",
+    "en": "A study of pre-approved renewable energy zones that link clean power to special economic zones and new industry.",
+    "zh": "该研究探讨预先批准的可再生能源区，将清洁电力与经济特区和新兴产业连接起来。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "200",
+     "satuan": "TWh per tahun",
+     "label": {
+      "id": "Tambahan permintaan listrik Indonesia bila industrialisasi diselaraskan dengan energi terbarukan, estimasi awal",
+      "en": "Extra annual power demand if industrialisation is aligned with renewables, early estimate",
+      "zh": "工业化与可再生能源协同带来的印尼年新增用电需求（初步估算）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "525-600",
+     "satuan": "TWh per tahun",
+     "label": {
+      "id": "Perkiraan konsumsi listrik tahunan Indonesia sesudah tambahan permintaan, proyeksi",
+      "en": "Projected annual power consumption after the added demand",
+      "zh": "新增需求后的印尼年用电量（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "26",
+     "satuan": "persen",
+     "label": {
+      "id": "Pangsa manufaktur terhadap PDB yang dapat dituju (dari sekitar 19 persen), Indonesia",
+      "en": "Manufacturing share of GDP that could be reached, from about 19 percent",
+      "zh": "制造业占GDP比重可望达到的水平（目前约19%）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "8",
+     "satuan": "persen",
+     "label": {
+      "id": "Sasaran pertumbuhan ekonomi Indonesia 2030 yang menjadi konteks studi",
+      "en": "Indonesia’s 2030 economic growth ambition framing the study",
+      "zh": "研究背景中的印尼2030年经济增长目标"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Perencanaan listrik, tata ruang, dan strategi industri masih terpisah-pisah.",
+      "en": "Power planning, spatial planning and industrial strategy remain fragmented.",
+      "zh": "电力规划、空间规划与产业战略仍然割裂。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Siklus pengadaan pembangkit kerap memakan empat sampai enam tahun.",
+      "en": "Procurement cycles often take four to six years.",
+      "zh": "项目采购周期往往长达四到六年。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Tanpa percepatan terbarukan dan jaringan, Indonesia berisiko menghadapi gesekan dagang seperti dari CBAM.",
+      "en": "Without faster renewables and grids Indonesia risks trade friction such as from the EU CBAM.",
+      "zh": "若不加快可再生能源和电网建设，印尼可能面临欧盟碳边境机制等贸易摩擦。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-tg-china",
+   "judul": "Political-Economy Landscape for Advancing Indonesia-China Energy Transition Agenda",
+   "penerbit": "Tenggara Strategics",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-03",
+   "url_pdf": "https://asset.tenggara.id/assets/source/file-research/2025/file/%5bFinal%20Report%5d%20Political-Economic%20Landscape%20Study%20on%20Advancing%20the%20Indonesia-China%20Renewable%20Energy%20Agenda%20-%20By%20Tenggara%20Strategics.pdf",
+   "url_hal": "https://asset.tenggara.id/assets/source/file-research/2025/file/%5bFinal%20Report%5d%20Political-Economic%20Landscape%20Study%20on%20Advancing%20the%20Indonesia-China%20Renewable%20Energy%20Agenda%20-%20By%20Tenggara%20Strategics.pdf",
+   "bahasa": "en",
+   "halaman": 106,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "mineral",
+    "kendaraan-listrik",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Kajian ekonomi politik tentang peluang dan hambatan kerja sama Indonesia dan Tiongkok dalam transisi energi, dari pembiayaan, pembangkit, sampai kendaraan listrik.",
+    "en": "A political economy study of opportunities and obstacles for Indonesia-China energy transition cooperation, from finance and power plants to electric vehicles.",
+    "zh": "该研究从政治经济角度分析印尼与中国能源转型合作的机遇与障碍，涵盖融资、电站和电动车。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "15,6",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi Tiongkok di sektor energi Indonesia dalam Belt and Road Initiative, 2013-2023",
+      "en": "Chinese investment in Indonesia's energy sector under the Belt and Road Initiative, 2013-2023",
+      "zh": "2013-2023年“一带一路”下中国对印尼能源部门投资"
+     },
+     "tahun": "2013-2023",
+     "jenis": "data",
+     "hlm": 45
+    },
+    {
+     "nilai": "74",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi dana Tiongkok tersebut yang mengalir ke PLTU batu bara (US$11,5 miliar)",
+      "en": "Share of that Chinese finance going to coal plants",
+      "zh": "其中流向燃煤电厂的比例"
+     },
+     "tahun": "2013-2023",
+     "jenis": "data",
+     "hlm": 45
+    },
+    {
+     "nilai": "54",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Nilai nota kesepahaman dengan PLN untuk investasi sektor listrik Indonesia",
+      "en": "Value of understandings with PLN on power sector investment",
+      "zh": "与PLN签署的电力投资谅解备忘录金额"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 44
+    },
+    {
+     "nilai": "15,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU captive di Sulawesi Tengah, Sulawesi Tenggara, dan Maluku Utara, pertengahan 2024 (2019: 5,7 GW)",
+      "en": "Captive coal plant capacity in Central Sulawesi, Southeast Sulawesi and North Maluku, mid-2024 (2019: 5.7 GW)",
+      "zh": "中苏拉威西、东南苏拉威西和北马鲁古自备煤电装机，2024年年中（2019年为5.7吉瓦）"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 47
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sebagian besar dana energi Tiongkok di Indonesia masih terkait batu bara.",
+      "en": "Most Chinese energy money in Indonesia is still tied to coal.",
+      "zh": "中国在印尼的能源资金大部分仍与煤炭相关。"
+     },
+     "hlm": 45
+    },
+    {
+     "teks": {
+      "id": "Draf Kebijakan Energi Nasional memperlambat laju energi terbarukan dan mempertahankan target 23 persen sampai 2030.",
+      "en": "The draft National Energy Policy slows renewables, keeping the 23 percent target until 2030.",
+      "zh": "国家能源政策草案放缓可再生能源步伐，23%目标延至2030年。"
+     },
+     "hlm": 98
+    },
+    {
+     "teks": {
+      "id": "Penulis menganjurkan pemanfaatan kekuatan Tiongkok dalam pembiayaan dan surplus kapasitas terbarukan.",
+      "en": "The authors advise drawing on China’s financing strength and renewable manufacturing surplus.",
+      "zh": "作者建议利用中国的融资优势和过剩可再生产能。"
+     },
+     "hlm": 98
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-tg-jetp",
+   "judul": "Risks and Challenges of the Just Energy Transition Partnership (JETP) Indonesia",
+   "penerbit": "Tenggara Strategics",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-07",
+   "url_pdf": "https://tenggara.id/pdf/renewable/%5BENG%20version%5D%20JETP%20Policy%20Paper.pdf",
+   "url_hal": "https://tenggara.id/pdf/renewable/%5BENG%20version%5D%20JETP%20Policy%20Paper.pdf",
+   "bahasa": "en",
+   "halaman": 66,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "pembiayaan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Naskah kebijakan yang memetakan risiko JETP Indonesia, mulai dari posisi PLN sebagai pembeli tunggal, kelebihan pasokan listrik, porsi hibah, sampai tata kelola.",
+    "en": "A policy paper mapping risks to Indonesia’s JETP, from PLN’s single-buyer position and power oversupply to the grant share and governance.",
+    "zh": "该政策报告梳理印尼JETP面临的风险，包括PLN单一购电地位、电力过剩、赠款占比和治理问题。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "20",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Komitmen pendanaan JETP Indonesia dari publik dan swasta",
+      "en": "JETP funding pledge to Indonesia from public and private sources",
+      "zh": "印尼JETP公共和私营承诺资金"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "160",
+     "satuan": "juta USD",
+     "label": {
+      "id": "Porsi hibah dalam pendanaan JETP, hanya 0,8 persen dari kebutuhan",
+      "en": "Grant portion of JETP funding, just 0.8 percent of the need",
+      "zh": "JETP赠款部分，仅占所需资金0.8%"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "34",
+     "satuan": "persen",
+     "label": {
+      "id": "Target porsi energi baru dan terbarukan dalam bauran 2030 menurut komitmen JETP",
+      "en": "New and renewable share of the mix by 2030 under the JETP commitment",
+      "zh": "JETP承诺的2030年新能源与可再生能源占比"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "167,7",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit energi baru dan terbarukan yang dibutuhkan pada 2050 menurut RUEN",
+      "en": "New and renewable capacity required by 2050 under RUEN",
+      "zh": "RUEN要求的2050年新能源与可再生能源装机"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Posisi PLN sebagai satu-satunya pembeli listrik membuat struktur industri kurang menarik bagi investor swasta.",
+      "en": "PLN’s single-buyer role makes the market structure unattractive to private investors.",
+      "zh": "PLN的单一购电地位使市场结构对私营投资者缺乏吸引力。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Kelebihan pasokan di Jawa-Bali dan Sumatra sampai 2029 menahan pengembangan terbarukan, tetapi membuka peluang pensiun dini PLTU.",
+      "en": "Oversupply in Java-Bali and Sumatra until 2029 holds back renewables but opens room for early coal retirement.",
+      "zh": "爪哇-巴厘和苏门答腊至2029年的供应过剩抑制可再生能源发展，但为煤电提前退役提供了机会。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Hibah dinilai terlalu kecil untuk membiayai persiapan proyek.",
+      "en": "Grants are judged too small to fund project preparation.",
+      "zh": "研究认为赠款过少，不足以支持项目前期准备。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-csis-stir26",
+   "judul": "Laporan Perdagangan dan Investasi Berkelanjutan Indonesia 2026: Dari Fragmentasi ke Transformasi",
+   "penerbit": "CSIS Indonesia",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-06",
+   "url_pdf": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/STIR.pdf",
+   "url_hal": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/STIR.pdf",
+   "bahasa": "id",
+   "halaman": 181,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "data-statistik",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan tentang perdagangan dan investasi berkelanjutan, termasuk capaian kapasitas energi terbarukan dibanding RUPTL dan agenda investasi hijau.",
+    "en": "An annual report on sustainable trade and investment, including renewable capacity delivery against RUPTL and the green investment agenda.",
+    "zh": "该年度报告关注可持续贸易与投资，包括可再生能源装机相对RUPTL的完成情况和绿色投资议程。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "15,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Realisasi kapasitas pembangkit energi terbarukan Indonesia, 2025",
+      "en": "Installed renewable power capacity in Indonesia, 2025",
+      "zh": "2025年印尼可再生能源装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 81
+    },
+    {
+     "nilai": "42,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan pembangkit terbarukan dalam RUPTL 2025-2034, rencana",
+      "en": "Renewable additions in RUPTL 2025-2034, plan",
+      "zh": "RUPTL 2025-2034规划新增可再生装机"
+     },
+     "tahun": "2034",
+     "jenis": "proyeksi",
+     "hlm": 80
+    },
+    {
+     "nilai": "29,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit fosil 2020-2025 (target 16,3 GW)",
+      "en": "Fossil capacity added in 2020-2025 against a 16.3 GW target",
+      "zh": "2020至2025年化石能源新增装机（目标16.3吉瓦）"
+     },
+     "tahun": "2020-2025",
+     "jenis": "data",
+     "hlm": 81
+    },
+    {
+     "nilai": "1,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit surya Indonesia, 2025",
+      "en": "Solar capacity in Indonesia, 2025",
+      "zh": "2025年印尼光伏装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 81
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan terbarukan lima tahun terakhir hanya sekitar separuh target RUPTL 2021-2030.",
+      "en": "Renewable additions over five years reached only about half of the RUPTL 2021-2030 target.",
+      "zh": "过去五年可再生能源新增量仅约为RUPTL 2021-2030目标的一半。"
+     },
+     "hlm": 81
+    },
+    {
+     "teks": {
+      "id": "Penambahan fosil justru melampaui target hampir dua kali lipat.",
+      "en": "Fossil additions instead overshot their target by nearly double.",
+      "zh": "化石能源新增反而超出目标近一倍。"
+     },
+     "hlm": 81
+    },
+    {
+     "teks": {
+      "id": "Rencana 16,6 GW pembangkit fosil dinilai tidak sejalan dengan niat menghentikan izin PLTU baru.",
+      "en": "The planned 16.6 GW of fossil plants is seen as at odds with the pledge to stop new coal permits.",
+      "zh": "规划中的16.6吉瓦化石电厂与停止新批煤电的承诺不一致。"
+     },
+     "hlm": 81
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-csis-stir25",
+   "judul": "Laporan Perdagangan dan Investasi Berkelanjutan Indonesia 2025: Membangun Ketahanan dalam Ketidakpastian",
+   "penerbit": "CSIS Indonesia",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-06",
+   "url_pdf": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/STIR_2025.pdf",
+   "url_hal": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/STIR_2025.pdf",
+   "bahasa": "id",
+   "halaman": 108,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "karbon",
+    "pembiayaan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan yang menilai perdagangan dan investasi berkelanjutan Indonesia, termasuk bauran energi, pasar karbon, rencana ketenagalistrikan, dan ekspor listrik hijau.",
+    "en": "An annual assessment of Indonesia’s sustainable trade and investment, covering the energy mix, carbon markets, power planning and green electricity exports.",
+    "zh": "该年度报告评估印尼可持续贸易与投资，涵盖能源结构、碳市场、电力规划和绿电出口。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "6,1",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam total pasokan energi Indonesia menurut laporan (ASEAN 33,6 persen)",
+      "en": "Renewable share of Indonesia’s total energy supply per the report (ASEAN 33.6 percent)",
+      "zh": "报告所示印尼能源总供应中可再生占比（东盟为33.6%）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 51
+    },
+    {
+     "nilai": "69,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit dalam RUPTL 2025-2034, rencana",
+      "en": "Total capacity additions in RUPTL 2025-2034, plan",
+      "zh": "RUPTL 2025-2034规划新增总装机"
+     },
+     "tahun": "2034",
+     "jenis": "proyeksi",
+     "hlm": 62
+    },
+    {
+     "nilai": "10,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan penyimpanan energi dalam RUPTL 2025-2034, rencana",
+      "en": "Storage additions in RUPTL 2025-2034, plan",
+      "zh": "RUPTL 2025-2034规划新增储能"
+     },
+     "tahun": "2034",
+     "jenis": "proyeksi",
+     "hlm": 62
+    },
+    {
+     "nilai": "73,6",
+     "satuan": "persen",
+     "label": {
+      "id": "Target porsi energi baru dan terbarukan pada 2060 dalam RUKN",
+      "en": "New and renewable share targeted for 2060 in the national power plan",
+      "zh": "国家电力总体规划2060年新能源与可再生能源目标占比"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 62
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Batu bara, minyak, dan gas masih menyumbang sekitar 93 persen pasokan energi.",
+      "en": "Coal, oil and gas still make up about 93 percent of energy supply.",
+      "zh": "煤、油、气仍占能源供应约93%。"
+     },
+     "hlm": 51
+    },
+    {
+     "teks": {
+      "id": "Ekspor listrik hijau ke Singapura sekitar 3 sampai 3,4 GW diperkirakan membawa investasi lebih dari USD 10 miliar.",
+      "en": "Green power exports to Singapore of about 3 to 3.4 GW could bring over USD 10 billion of investment.",
+      "zh": "向新加坡出口约3至3.4吉瓦绿电预计带来超过100亿美元投资。"
+     },
+     "hlm": 65
+    },
+    {
+     "teks": {
+      "id": "Rencana 2030-2034 jauh lebih condong ke energi terbarukan daripada 2025-2029.",
+      "en": "The 2030-2034 plan tilts far more to renewables than 2025-2029.",
+      "zh": "2030至2034年规划比2025至2029年明显更偏向可再生能源。"
+     },
+     "hlm": 62
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-eria-azec",
+   "judul": "Realising Asia Zero Emission Community: Strategic Research Programmes and Multi-Stakeholder Engagement",
+   "penerbit": "ERIA Asia Zero Emission Center",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-08",
+   "url_pdf": "https://www.eria.org/uploads/media/AZEC/ERIA-Asia-Zero-Emission-Center-Report.pdf",
+   "url_hal": "https://www.eria.org/uploads/media/AZEC/ERIA-Asia-Zero-Emission-Center-Report.pdf",
+   "bahasa": "en",
+   "halaman": 33,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "efisiensi",
+    "hidrogen",
+    "bioenergi",
+    "jaringan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Ringkasan temuan riset dekarbonisasi ERIA untuk ASEAN serta program penelitian Asia Zero Emission Center, dari proyeksi energi sampai pembiayaan transisi.",
+    "en": "A summary of ERIA decarbonisation research on ASEAN and the research programmes of its Asia Zero Emission Center, from energy projections to transition finance.",
+    "zh": "该报告概述ERIA针对东盟的脱碳研究成果及亚洲零排放中心的研究计划，涵盖能源预测到转型融资。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "43",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi batu bara dalam produksi listrik ASEAN, 2019",
+      "en": "Coal share of ASEAN electricity production, 2019",
+      "zh": "2019年东盟发电中煤电占比"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "22",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan permintaan energi akhir ASEAN pada 2050 dalam skenario rendah karbon dibanding biasa (hampir), proyeksi",
+      "en": "Cut in ASEAN final energy demand by 2050 in the low-carbon scenario versus business as usual (almost), projection",
+      "zh": "低碳情景下2050年东盟终端能源需求较基准下降近该幅度（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "3.848",
+     "satuan": "TWh",
+     "label": {
+      "id": "Produksi listrik ASEAN 2050 dalam skenario rendah karbon, proyeksi",
+      "en": "ASEAN power generation in 2050 under the low-carbon scenario",
+      "zh": "低碳情景下2050年东盟发电量（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "252",
+     "satuan": "TWh",
+     "label": {
+      "id": "Listrik dari hidrogen dan amonia di ASEAN pada 2050, proyeksi",
+      "en": "ASEAN hydrogen and ammonia power generation in 2050",
+      "zh": "2050年东盟氢氨发电量（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penurunan pasokan energi terbesar dalam skenario rendah karbon berasal dari batu bara.",
+      "en": "Coal accounts for the deepest supply cut in the low-carbon scenario.",
+      "zh": "低碳情景中煤炭的供应削减幅度最大。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Listrik panas bumi naik 43 persen dan terbarukan lain lebih dari dua kali lipat dibanding skenario biasa.",
+      "en": "Geothermal output rises 43 percent and other renewables more than double versus business as usual.",
+      "zh": "相比基准，地热发电增加43%，其他可再生能源增长一倍以上。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Listrik batu bara dan gas turun sekitar 90 persen pada 2050 dibanding skenario biasa.",
+      "en": "Coal and gas power fall about 90 percent by 2050 versus business as usual.",
+      "zh": "到2050年煤电和气电较基准下降约90%。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-rm-payung",
+   "judul": "Komitmen Transisi Energi dan Peran Penting Payung Hukum Pengelolaan dan Pengusahaan EBET Nasional",
+   "penerbit": "ReforMiner Institute",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026",
+   "url_pdf": "https://reforminer.com/wp-content/uploads/2026/10/ReforMiner-Note_Komitmen-Transisi-Energi-dan-Peran-Penting-Payung-Hukum-Pengelolaan-dan-Pengusahaan-EBT-Nasional.pdf",
+   "url_hal": "https://reforminer.com/wp-content/uploads/2026/10/ReforMiner-Note_Komitmen-Transisi-Energi-dan-Peran-Penting-Payung-Hukum-Pengelolaan-dan-Pengusahaan-EBT-Nasional.pdf",
+   "bahasa": "id",
+   "halaman": 6,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Catatan yang berpendapat transisi energi memerlukan undang-undang EBET (energi baru dan energi terbarukan) dan menilai kekuatan serta batas Perpres 112/2022.",
+    "en": "A note arguing the transition needs a new and renewable energy law, weighing the strengths and limits of Presidential Regulation 112/2022.",
+    "zh": "该简报认为能源转型需要新能源与可再生能源法，并评析第112/2022号总统条例的作用与局限。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "15,75",
+     "satuan": "persen",
+     "label": {
+      "id": "Realisasi porsi energi baru dan terbarukan dalam bauran energi nasional, 2025",
+      "en": "New and renewable share of the national energy mix, 2025",
+      "zh": "2025年全国能源结构中新能源与可再生能源实际占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "23",
+     "satuan": "persen",
+     "label": {
+      "id": "Target porsi energi baru dan terbarukan 2025 dalam Kebijakan Energi Nasional",
+      "en": "New and renewable target for 2025 in the National Energy Policy",
+      "zh": "国家能源政策2025年新能源与可再生能源目标"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "85",
+     "satuan": "persen",
+     "label": {
+      "id": "Batas tarif lama energi terbarukan terhadap BPP pembangkitan wilayah, sebelum Perpres 112/2022",
+      "en": "Former renewable tariff cap relative to regional generation cost, before Perpres 112/2022",
+      "zh": "第112/2022号条例之前可再生电价相对地区发电成本的上限"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "20",
+     "satuan": "tahun",
+     "label": {
+      "id": "Lama tarif Feed in Tariff tetap yang rata-rata ditawarkan untuk proyek surya di Vietnam dan Filipina",
+      "en": "Average duration of the flat feed-in tariff offered to solar projects in Vietnam and the Philippines",
+      "zh": "越南与菲律宾为光伏项目提供的固定上网电价平均年限"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Perpres mudah diubah oleh pemerintahan berikutnya sehingga kepastian jangka panjang butuh undang-undang.",
+      "en": "A presidential regulation can be changed by the next government, so long-term certainty needs a law.",
+      "zh": "总统条例易被下届政府修改，长期确定性需要立法。"
+     },
+     "hlm": 2
+    },
+    {
+     "teks": {
+      "id": "Perpres 112/2022 mengganti acuan tarif BPP dengan harga patokan tertinggi.",
+      "en": "Perpres 112/2022 replaced the generation cost benchmark with ceiling prices.",
+      "zh": "第112/2022号条例以最高限价取代发电成本基准。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Ketiadaan power wheeling dinilai perlu dimasukkan dalam revisi.",
+      "en": "Power wheeling is missing and should be added in a revision.",
+      "zh": "过网代输机制缺失，应在修订中纳入。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-kic-persepsi",
+   "judul": "Persepsi Masyarakat terhadap Energi Terbarukan: Survei terhadap 4821 Responden",
+   "penerbit": "Katadata Insight Center",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2022-04",
+   "url_pdf": "https://cdn1.katadata.co.id/media/files/2022/12/22/2022_12_22-14_58_37_6a6695039c4bd9122e5736eaf9e9ae51.pdf",
+   "url_hal": "https://cdn1.katadata.co.id/media/files/2022/12/22/2022_12_22-14_58_37_6a6695039c4bd9122e5736eaf9e9ae51.pdf",
+   "bahasa": "id",
+   "halaman": 49,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Survei daring terhadap 4.821 orang dewasa pada Februari sampai Maret 2022 tentang pengetahuan, pemakaian, dan kesediaan beralih ke energi terbarukan. Sampelnya tidak acak dan sebagian besar dari Jawa.",
+    "en": "An online survey of 4,821 adults in February to March 2022 on awareness, use and willingness to switch to renewable energy. The sample is non-random and mostly from Java.",
+    "zh": "2022年2月至3月对4821名成年人进行的网络调查，涉及可再生能源认知、使用和转用意愿。样本为非概率抽样，多数来自爪哇。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "38,6",
+     "satuan": "persen",
+     "label": {
+      "id": "Responden yang pernah mendengar energi terbarukan dan tahu artinya, Indonesia, survei 2022",
+      "en": "Respondents who had heard of renewable energy and knew its meaning, Indonesia, 2022 survey",
+      "zh": "听说过并了解可再生能源含义的受访者，印尼，2022年调查"
+     },
+     "tahun": "2022",
+     "jenis": "survei",
+     "hlm": 20
+    },
+    {
+     "nilai": "4,3",
+     "satuan": "persen",
+     "label": {
+      "id": "Responden yang memakai panel surya, Indonesia, survei 2022",
+      "en": "Respondents using solar panels, Indonesia, 2022 survey",
+      "zh": "使用太阳能板的受访者，印尼，2022年调查"
+     },
+     "tahun": "2022",
+     "jenis": "survei",
+     "hlm": 12
+    },
+    {
+     "nilai": "48,7",
+     "satuan": "persen",
+     "label": {
+      "id": "Responden yang setuju atau sangat setuju memakai energi terbarukan karena lebih baik bagi lingkungan, survei 2022",
+      "en": "Respondents agreeing or strongly agreeing to use renewables because they are better for the environment, 2022 survey",
+      "zh": "认同因更有利于环境而愿意使用可再生能源的受访者（前两档），2022年调查"
+     },
+     "tahun": "2022",
+     "jenis": "survei",
+     "hlm": 38
+    },
+    {
+     "nilai": "18,8",
+     "satuan": "persen",
+     "label": {
+      "id": "Responden yang setuju atau sangat setuju tetap memakai energi terbarukan meski lebih mahal, survei 2022",
+      "en": "Respondents agreeing or strongly agreeing to use renewables even if more expensive, 2022 survey",
+      "zh": "认同即使更贵也愿意使用可再生能源的受访者（前两档），2022年调查"
+     },
+     "tahun": "2022",
+     "jenis": "survei",
+     "hlm": 38
+    },
+    {
+     "nilai": "55,9",
+     "satuan": "persen",
+     "label": {
+      "id": "Alasan ingin ikut mengembangkan energi terbarukan, di antara 2.424 responden yang bersedia membayar lebih, survei 2022",
+      "en": "Wanting to help renewables grow as a reason, among 2,424 respondents willing to pay more, 2022 survey",
+      "zh": "愿意多付费的2424名受访者中以支持可再生能源发展为理由的比例，2022年调查"
+     },
+     "tahun": "2022",
+     "jenis": "survei",
+     "hlm": 40
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kurang dari separuh responden benar-benar paham apa itu energi terbarukan.",
+      "en": "Fewer than half of respondents really understand what renewable energy is.",
+      "zh": "真正了解可再生能源的受访者不到一半。"
+     },
+     "hlm": 48
+    },
+    {
+     "teks": {
+      "id": "Dukungan turun tajam ketika energi terbarukan berharga lebih mahal atau harus dibeli lebih jauh.",
+      "en": "Support falls sharply when renewable options cost more or must be bought farther away.",
+      "zh": "当可再生能源更贵或需到更远处购买时，支持度明显下降。"
+     },
+     "hlm": 38
+    },
+    {
+     "teks": {
+      "id": "Penolak harga lebih tinggi umumnya menilai label ramah lingkungan bukan alasan untuk membayar lebih.",
+      "en": "Those refusing a premium mostly say being eco-friendly does not justify a higher price.",
+      "zh": "不愿支付溢价者多认为环保并非涨价理由。"
+     },
+     "hlm": 41
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-cpi-jetfund",
+   "judul": "Just Energy Transition Fund: Discussion Paper",
+   "penerbit": "CPI Indonesia (Climate Policy Initiative)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-11",
+   "url_pdf": "https://www.climatepolicyinitiative.org/wp-content/uploads/2026/11/Just-Energy-Transition-Fund.pdf",
+   "url_hal": "https://www.climatepolicyinitiative.org/wp-content/uploads/2026/11/Just-Energy-Transition-Fund.pdf",
+   "bahasa": "en",
+   "halaman": 39,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "transisi-berkeadilan",
+    "akses-listrik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Naskah diskusi yang mengusulkan dana transisi energi berkeadilan, termasuk sumber dana, tata kelola, dan tahapan pembentukannya, dengan perhatian pada listrik terbarukan di perdesaan.",
+    "en": "A discussion paper proposing a just energy transition fund, covering funding sources, governance and staged set-up, with attention to renewable electricity in rural areas.",
+    "zh": "一份建议设立公正能源转型基金的讨论文件，涵盖资金来源、治理与分阶段组建，重点关注农村可再生电力。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "304",
+     "satuan": "GW",
+     "label": {
+      "id": "Perkiraan tambahan kapasitas pembangkit terbarukan untuk net zero Indonesia 2060, proyeksi",
+      "en": "Estimated additional renewable capacity for Indonesia net zero by 2060, projection",
+      "zh": "印尼2060年净零所需新增可再生能源装机估计值，预测"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "30,3",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Kebutuhan investasi pembangkit terbarukan Indonesia sampai 2060 menurut ESDM, proyeksi",
+      "en": "Annual investment needed in Indonesian renewable plants to 2060 per the energy ministry, projection",
+      "zh": "能源部估计印尼到2060年可再生电站年投资需求，预测"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "1,2",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Rata-rata realisasi investasi pembangkit energi bersih Indonesia, 2019-2023",
+      "en": "Average realised investment in clean power plants in Indonesia, 2019-2023",
+      "zh": "2019-2023年印尼清洁电站年均实际投资"
+     },
+     "tahun": "2019-2023",
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "29,1",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Kebutuhan investasi pembangkit terbarukan yang belum tertutup, perkiraan",
+      "en": "Uncovered annual investment need for renewable plants, estimate",
+      "zh": "可再生电站尚未覆盖的年投资缺口，估计"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 10
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Realisasi investasi pembangkit bersih jauh di bawah kebutuhan tahunan.",
+      "en": "Actual clean power investment is far below the annual need.",
+      "zh": "清洁电力实际投资远低于年度需求。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Dana yang diusulkan diarahkan untuk menurunkan hambatan investasi swasta dan menjaga kegiatan transisi di komunitas perdesaan.",
+      "en": "The proposed fund aims to lower barriers to private investment and sustain transition activities in rural communities.",
+      "zh": "拟议基金旨在降低私人投资障碍，并支持农村社区的转型活动。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Makalah menyarankan dana publik dan filantropi menjadi modal pertama.",
+      "en": "The paper advises that public and philanthropic money be the first capital in.",
+      "zh": "文件建议以公共和慈善资金作为首批资本。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "thinktank-id-1-cpi-paris",
+   "judul": "Paris Alignment of Power Sector Finance Flows in Indonesia: Challenges, Opportunities and Innovative Solutions",
+   "penerbit": "CPI Indonesia (Climate Policy Initiative)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2022-03",
+   "url_pdf": "https://www.climatepolicyinitiative.org/wp-content/uploads/2022/03/Paris-Alignment-of-Power-Sector-Finance-Flows-in-Indonesia.pdf",
+   "url_hal": "https://www.climatepolicyinitiative.org/wp-content/uploads/2022/03/Paris-Alignment-of-Power-Sector-Finance-Flows-in-Indonesia.pdf",
+   "bahasa": "en",
+   "halaman": 39,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "jaringan",
+    "surya",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Analisis pendanaan listrik Indonesia 2015-2020 dibandingkan dengan kebutuhan skenario net zero Kementerian ESDM, disertai instrumen pembiayaan untuk menarik modal swasta.",
+    "en": "An analysis of Indonesian power finance in 2015-2020 against the needs of the energy ministry net zero scenario, with instruments to draw private capital.",
+    "zh": "将2015-2020年印尼电力融资与能源部净零情景的需求进行比较，并提出吸引私人资本的工具。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "16,1",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Rata-rata kebutuhan investasi energi terbarukan untuk target 87 persen pada 2060, proyeksi",
+      "en": "Average annual renewable investment needed for the 87 percent target by 2060, projection",
+      "zh": "实现2060年87%目标所需年均可再生能源投资，预测"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "2,7",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Rata-rata investasi energi terbarukan yang terlacak, Indonesia, 2015-2020",
+      "en": "Average tracked annual renewable investment, Indonesia, 2015-2020",
+      "zh": "2015-2020年印尼追踪到的年均可再生能源投资"
+     },
+     "tahun": "2015-2020",
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "84",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi komitmen pendanaan pembangkit fosil yang mengalir ke proyek batu bara, 2015-2020",
+      "en": "Share of fossil power finance commitments going to coal, 2015-2020",
+      "zh": "2015-2020年化石电力融资承诺中流向煤电的比例"
+     },
+     "tahun": "2015-2020",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "4,6",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Selisih investasi surya yang perlu ditutup untuk target 2060, proyeksi",
+      "en": "Annual solar investment gap to close for the 2060 target, projection",
+      "zh": "为实现2060年目标需弥补的光伏年投资缺口，预测"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya memiliki selisih pendanaan terbesar di antara jenis energi terbarukan.",
+      "en": "Solar shows the widest financing gap among renewable types.",
+      "zh": "在各类可再生能源中，光伏的资金缺口最大。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Pendanaan energi terbarukan naik pada 2017-2019, lalu berbalik turun pada 2020.",
+      "en": "Renewable finance rose in 2017-2019, then reversed in 2020.",
+      "zh": "可再生能源融资在2017至2019年增长，2020年转为下降。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Belanja publik dalam negeri untuk listrik terbarukan masih lebih kecil daripada untuk bahan bakar fosil.",
+      "en": "Domestic public spending on renewable power is still smaller than support for fossil fuels.",
+      "zh": "国内公共部门对可再生电力的支出仍少于对化石燃料的支持。"
+     },
+     "hlm": 7
+    }
+   ]
+  }
+ ]
+}

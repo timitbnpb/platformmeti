@@ -9,7 +9,9 @@ import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { kodeProvinsi } from './_panen_umum.mjs';
 import { barisRinci } from '../../public/inti/agregat_proyek.js';
-import { proyekProvinsi } from './potret_wilayah.mjs';
+import { mwProyek, proyekProvinsi } from './potret_wilayah.mjs';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
+import { bacaKoreksi, terapkanProyek, terapkanTerpadu } from './proyek_koreksi.mjs';
 
 export const AMBANG_GABUNG = 0.85;
 export const AMBANG_RAGU = 0.6;
@@ -22,6 +24,29 @@ const GENERIK = /^(sh-pln|pln|ipp|-|tidak diketahui)$/i;
 const LAZIM = new Set(['plta', 'pltp', 'plts', 'pltb', 'pltbm', 'pltmh', 'pltsa', 'pltbg', 'pltu', 'bess', 'pltn', 'power', 'plant', 'station', 'project', 'geothermal', 'hydropower', 'solar', 'wind', 'farm', 'pembangkit', 'listrik', 'tenaga', 'panas', 'bumi', 'air', 'surya', 'bayu', 'ftp2', 'ftp1', 'unit', 'tahap', 'phase', 'pt', 'ii', 'iii', 'i', 'terapung', 'floating', 'ebt', 'mw']);
 
 export const tokenNama = (n) => String(n || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter((x) => x && !LAZIM.has(x));
+/* Nama mentah berbahasa Inggris (GEM, Wikipedia) dibakukan sekali di sini: "Kayan 5 hydroelectric plant" -> "PLTA Kayan 5".
+   Nama sumber disimpan di nama_sumber supaya tetap bisa dicari dan pencocokan pada bangun ulang membaca masukan yang sama. */
+const AWALAN = { surya: 'PLTS', bayu: 'PLTB', hidro: 'PLTA', 'panas-bumi': 'PLTP', bioenergi: 'PLTBm', penyimpanan: 'PLTA Pompa' };
+const INGGRIS = /\b(hydro|hydroelectric|hydropower|geothermal|solar|wind|power (plant|station)|dam)\b/i;
+const JENIS = /\b(pumped storage hydro|hydroelectric power (plant|station)|hydroelectric plant|hydropower project|geothermal power (plant|station)|wind farm|floating solar( pv)?( farm| power plant)?|solar (power project|project|farm|plant|base)|power plant|hydro|geothermal|dam)\b/gi;
+const PADANAN = [[/\bWest Java\b/g, 'Jawa Barat'], [/\bCentral Java\b/g, 'Jawa Tengah'], [/\bEast Java\b/g, 'Jawa Timur'], [/\bJava Island\b/g, 'Pulau Jawa'], [/\bJava MEMR\b/g, 'Jawa (ESDM)'],
+  [/\bEast Kalimantan\b/g, 'Kalimantan Timur'], [/\bWest Kalimantan\b/g, 'Kalimantan Barat'], [/\bSouth Sulawesi\b/g, 'Sulawesi Selatan'], [/\bEast Nusa Tenggara\b/g, 'Nusa Tenggara Timur'], [/\bWest Nusa Tenggara\b/g, 'Nusa Tenggara Barat'],
+  [/\bEast Bali\b/g, 'Bali Timur'], [/\bEast Lombok\b/g, 'Lombok Timur'], [/\bEast Belitung\b/g, 'Belitung Timur'], [/\bSula Islands\b/g, 'Kepulauan Sula'], [/\bCitlim Island\b/g, 'Pulau Citlim'], [/\bTembesi Reservoir\b/g, 'Waduk Tembesi'],
+  [/\bMorowali Industrial Park\b/g, 'Kawasan Industri Morowali'], [/\bMount Sibayak\b/g, 'Gunung Sibayak'], [/\bCommander in Chief Sudirman\b/g, 'Panglima Besar Sudirman'], [/\b(Poso) Extension Stage (\d)/g, '$1 perluasan tahap $2'],
+  [/\bSmall Scale\b/g, 'skala kecil'], [/\bKab(upaten)? (?=Lebak|Serang|Semarang)/g, ''], [/ Regency\b/g, ''], [/ \(Indonesia\)/g, ''], [/\bSumba Solar Gigafarm\b/g, 'Sumba (gigafarm)'], [/^Test (?=I+ hydro)/, 'Tes ']];
+export function namaIndonesia(nama, tek) {
+  const awalan = AWALAN[tek];
+  if (!awalan || !(INGGRIS.test(nama) || /\bGigafarm\b/.test(nama))) return nama;
+  if (/^Riau Solar and Storage Power Plant$/.test(nama)) return 'PLTS dan baterai Riau';
+  // GEM mencatat dua ladang 60 MW bernama sama dalam dua bahasa; keduanya dipertahankan dan dibedakan
+  if (nama === 'Jawa Barat wind farm') return 'PLTB Jawa Barat 2';
+  let n = PADANAN.reduce((s, [a, b]) => s.replace(a, b), nama);
+  const terapung = /\bfloating\b/i.test(n);
+  n = n.replace(JENIS, ' ').replace(/\s+/g, ' ').trim();
+  if (/^PLT/.test(n)) return n;
+  return `${awalan}${terapung ? ' Terapung' : ''} ${n}`;
+}
+
 const jaccard = (a, b) => { const A = new Set(a), B = new Set(b); if (!A.size || !B.size) return 0; let i = 0; for (const x of A) if (B.has(x)) i++; return i / (A.size + B.size - i); };
 const jarakKm = (a, b) => Math.hypot((a.lng - b.lng) * 111.3 * Math.cos((a.lat * Math.PI) / 180), (a.lat - b.lat) * 111.3);
 
@@ -75,18 +100,14 @@ export const GANDA = {
   gem_hydropower_L100000602102: 'pj_0156', // Bakaru
   gem_hydropower_L100000602103: 'pj_0157', // Balambano 140 MW
   pj_0111: 'pj_0106', // Sutami = Karangkates
-  pj_0097: 'pj_0101', // Panglima Besar Sudirman
   pj_0082: 'pj_0081', // Jatiluhur
-  pj_0241: 'pj_0239', // Wayang Windu
   pj_0229: 'pj_0228', // Darajat
-  pj_0230: 'pj_0235', pj_0231: 'pj_0235', // Gunung Salak
-  pj_0342: 'pj_0343', // PLTS terapung Karangkates
 };
 // Kapasitas seluruh pembangkit menurut GEM untuk baris yang menampung gabungan (baris asal hanya memuat satu unit).
-const MW_GEM = { pj_0239: { mw: 308.9 }, pj_0228: { mw: 274 }, pj_0235: { mw: 377.5, nama: 'PLTP Gunung Salak' } };
+const MW_GEM = { pj_0228: { mw: 274 } };
 const PLTS100 = { jenis: 'berita', tanggal: '2026-11-07', media: 'Kontan', url: 'https://industri.kontan.co.id/news/pemerintah-resmi-mulai-program-plts-100-gwp-14-proyek-pertama-bidik-53-gwp' };
 // status 14 proyek pertama PLTS 100 GWp: "siap tender" = rencana; groundbreaking dan konstruksi = konstruksi
-export const STATUS_BERITA = { pj_0333: 'rencana', pj_0335: 'rencana', pj_0336: 'rencana', pj_0337: 'rencana', pj_0344: 'rencana', pj_0340: 'konstruksi', pj_0341: 'konstruksi', pj_0339: 'konstruksi', pj_0343: 'konstruksi' };
+export const STATUS_BERITA = { pj_0333: 'rencana', pj_0335: 'rencana', pj_0336: 'rencana', pj_0337: 'rencana', pj_0344: 'rencana', pj_0340: 'konstruksi', pj_0341: 'konstruksi', pj_0339: 'konstruksi' };
 const PSEL_BEKASI = { jenis: 'berita', tanggal: '2026-08-26', media: 'Investortrust', url: 'https://investortrust.id/business/114145/danantara-mulai-groundbreaking-proyek-psel-bekasi-senilai-rp-3-triliun-target-beroperasi-2028' };
 /* Kembar tegas di baris dasar (satu pembangkit ditulis dua sumber): nama tanpa kata generik sama persis (angka dan romawi ikut),
    teknologi sama, provinsi sama (atau salah satu kosong dan titik tepatnya berjarak di bawah 1 km), MW beda <= 2%, sumbernya tidak beririsan, pemilik tidak bertentangan. Lainnya hanya masuk antrean. */
@@ -112,12 +133,12 @@ export const KOREKSI_LOKASI = {
 };
 /** Profil dan peta /proyek memakai titik yang sama dengan daftar terpadu: titik yang ditolak atau dikoreksi disalin ke proyek.json,
     titik sumbernya disimpan di lokasi.titik_asli supaya bangun ulang tetap membaca masukan yang sama. Mengembalikan jumlah baris berubah. */
-export function samakanTitik(baris, d) {
-  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI)]);
+export function samakanTitik(baris, d, koreksi = []) {
+  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI), ...koreksi.filter((k) => k.medan === 'lokasi').map((k) => k.id)]);
   let n = 0;
   for (const p of baris) {
     const r = ubah.has(p.id) && per.get(p.id), L = p.lokasi;
-    if (!r || !L || r.lat == null || (L.lat === r.lat && L.lng === r.lng)) continue;
+    if (!r || !L || r.lat == null || (L.lat === r.lat && L.lng === r.lng && L.presisi === r.presisi)) continue;
     L.titik_asli ??= { lat: L.lat, lng: L.lng, presisi: L.presisi };
     Object.assign(L, { lat: r.lat, lng: r.lng, presisi: r.presisi }); n++;
   }
@@ -134,7 +155,7 @@ function leburKembar(a, b) {
 }
 
 /** masukan: {proyek, ruptl, gem, peristiwa, organisasi}; kembalikan objek keluaran. */
-export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum }, tanggal) {
+export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [], pelengkap = [] }, tanggal) {
   const tahunData = Number(String(tanggal).slice(0, 4));
   const io = indeksOrganisasi(organisasi);
   const rilis = Object.fromEntries((gem.sumber || []).map((s) => [s.tracker, s.rilis]));
@@ -154,7 +175,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     const s0 = (p.status || [])[0] || {}, sumber = (p.sumber || []).find((s) => s.id === s0.sumber_id) || (p.sumber || [])[0] || {};
     const loc = { ...p.lokasi, ...p.lokasi?.titik_asli }, pv = provDari(loc.provinsi);
     const r = {
-      id: p.id, profil: true, nama: p.nama, tek: p.teknologi, status: STATUS.includes(s0.nilai) ? s0.nilai : 'tidak-diketahui',
+      id: p.id, profil: true, nama: p.nama_sumber || p.nama, tek: p.teknologi, status: STATUS.includes(s0.nilai) ? s0.nilai : 'tidak-diketahui',
       status_sumber: { jenis: sumber.jenis || 'proyek', tanggal: sumber.tanggal || '', url: sumber.url || '' },
       mw: mwDari(p.kapasitas), ...pv, lat: loc.lat ?? null, lng: loc.lng ?? null, presisi: loc.presisi || 'provinsi',
       cod_rencana: minTahun(p.cod_target), cod_terbaru: minTahun(p.cod_aktual), cod_jenis: p.cod_aktual && p.cod_aktual.length ? 'aktual' : null,
@@ -173,8 +194,12 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     const gs = gemUntuk.get(p.id) || [];
     if (gs.length) {
       const g = gs.reduce((a, b) => ((b.kapasitas_mw || 0) > (a.kapasitas_mw || 0) ? b : a));
-      r.status = GEM_STATUS[g.status] || r.status; r.status_sumber = { jenis: 'gem', tanggal: rilis[g.tracker] || '', url: g.url_wiki || '' };
-      if (g.tahun_mulai) { r.cod_terbaru = g.tahun_mulai; r.cod_jenis = r.status === 'beroperasi' ? 'aktual' : 'perkiraan'; }
+      // "beroperasi" dengan tahun mulai sebelum COD RUPTL = pembangkit lama di lokasi yang sama; baris ini tahap ekspansinya
+      if (GEM_STATUS[g.status] === 'beroperasi' && g.tahun_mulai && r.cod_rencana > g.tahun_mulai) { r.cod_terbaru = null; r.cod_jenis = null; }
+      else {
+        r.status = GEM_STATUS[g.status] || r.status; r.status_sumber = { jenis: 'gem', tanggal: rilis[g.tracker] || '', url: g.url_wiki || '' };
+        if (g.tahun_mulai) { r.cod_terbaru = g.tahun_mulai; r.cod_jenis = r.status === 'beroperasi' ? 'aktual' : 'perkiraan'; }
+      }
       if (!r.mw && g.kapasitas_mw) r.mw = g.kapasitas_mw;
       if (!r.pemilik) r.pemilik = pemilikDari(g.pemilik, io);
       r.gem_id = g.id; if (!r.asal.includes('gem')) r.asal.push('gem');
@@ -244,12 +269,29 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     baris.push(t);
   }
 
+  // koreksi tulisan tangan menang atas semua sumber; PLTM (minihidro) di atas 10 MW = salah urai, ditahan sampai ditinjau
+  terapkanTerpadu(baris, koreksi);
+  // isian dari sumber publik (data/pelengkap/proyek-*.json) sebelum titik dan jenis pemilik diturunkan
+  for (const p of pelengkap) pasang({ baris }, p);
+  for (const r of baris) {
+    if (r.sumber_isian?.prov) Object.assign(r, provDari(r.prov));
+    if (r.sumber_isian?.pemilik) r.pemilik = pemilikDari([{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id }], io) || r.pemilik;
+  }
+  for (const r of baris) if (/^PLTM\b/.test(r.nama) && r.mw > 10) r.ragu = true;
+  for (const r of baris) { const n = namaIndonesia(r.nama, r.tek); if (n !== r.nama) { r.nama_sumber = r.nama; r.nama = n; } }
+
   // ---- 3. pasangan mirip di dalam baris dasar dilaporkan saja (tidak digabung)
   const dasar = baris.filter((r) => !r.ragu);
   for (let i = 0; i < dasar.length; i++) for (let j = i + 1; j < dasar.length; j++) {
     const s = skor(dasar[i], dasar[j]);
     if (s >= AMBANG_RAGU && !antrean.some((q) => (q.a === dasar[i].id && q.b === dasar[j].id) || (q.a === dasar[j].id && q.b === dasar[i].id))) antrean.push({ a: dasar[i].id, a_nama: dasar[i].nama, b: dasar[j].id, b_nama: dasar[j].nama, skor: s, alasan: 'kemiripan-dalam-data' });
   }
+
+  // perusahaannya belum tercatat, tetapi RUPTL menyebut siapa yang membangun: PLN atau pengembang swasta (IPP)
+  const jenisPihak = new Map(); const catatJenis = (id, v) => { const s = String(v || '').trim(); if (/^(sh-pln|pln|ipp)$/i.test(s) && !jenisPihak.has(id)) jenisPihak.set(id, /ipp/i.test(s) ? 'ipp' : 'pln'); };
+  for (const p of proyek.baris || []) for (const x of (p.pihak || {}).pemilik || []) catatJenis(p.id, x.nilai);
+  for (const x of ruptl.baris || []) { catatJenis(x.id, x.pengembang_status); if (x.proyek_id) catatJenis(x.proyek_id, x.pengembang_status); }
+  for (const r of baris) if (!r.pemilik && jenisPihak.has(r.id)) r.pemilik_jenis = jenisPihak.get(r.id);
 
   // titik yang jatuh jauh di luar provinsinya dikosongkan supaya jatuh ke pusat provinsi, dan dicatat untuk ditinjau
   const titikDitolak = [];
@@ -330,15 +372,18 @@ export function pusatProvinsi(geo) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + new Date().toISOString().slice(0, 10)).slice(10);
-  const d = bangun({ proyek: J('public/data/proyek.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
+  const P = J('public/data/proyek.json'), koreksi = bacaKoreksi();
+  terapkanProyek(P.baris, koreksi);
+  const d = bangun({ proyek: P, koreksi, pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
-  const P = J('public/data/proyek.json');
-  if (samakanTitik(P.baris, d)) fs.writeFileSync('public/data/proyek.json', JSON.stringify(P));
+  samakanTitik(P.baris, d, koreksi);
+  for (const p of P.baris) { const n = namaIndonesia(p.nama, p.teknologi); if (n !== p.nama) { p.nama_sumber = p.nama; p.nama_asal ??= p.nama; p.nama = n; } }
+  fs.writeFileSync('public/data/proyek.json', JSON.stringify(P));
   // wilayah.json dibangun potret.mjs sebelum berkas ini: daftar dan jumlah proyek disamakan dengan agregat kanonik
   if (fs.existsSync('public/data/wilayah.json')) {
     const w = J('public/data/wilayah.json'), teks = fs.readFileSync('public/data/wilayah.json', 'utf8');
     const per = proyekProvinsi(barisRinci(d, J('public/data/proyek.json')), J('public/data/organisasi.json').baris);
-    for (const x of w.baris) { x.proyek = per.per.get(x.nama) || []; x.jumlah_proyek = x.proyek.length; }
+    for (const x of w.baris) { x.proyek = per.per.get(x.nama) || []; x.jumlah_proyek = x.proyek.length; Object.assign(x, mwProyek(x.proyek)); }
     w.proyek_tanpa_provinsi = per.tanpa;
     fs.writeFileSync('public/data/wilayah.json', JSON.stringify(w, null, /^\{\s*\n/.test(teks) ? 1 : 0) + (teks.endsWith('\n') ? '\n' : ''));
   }

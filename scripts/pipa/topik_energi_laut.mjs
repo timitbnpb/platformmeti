@@ -2,6 +2,7 @@
 // Naskah topik Energi laut (arus, gelombang, panas laut/OTEC) -> public/data/topik/energi_laut.json (TOPIK-SKEMA.md).
 // Catatan: id topik "energi-laut" belum terdaftar di ui.json/indeks.json/topik_bangun.mjs (berkas cetakan, bukan milik pengerja ini).
 // Pakai: node scripts/pipa/topik_energi_laut.mjs [--selftest]
+import { bersih } from './topik_bersih.mjs';
 import { dalam } from './topik_energi_laut_dalam.mjs';
 import { T, hp, S, ED, baca, regS, nf, nfe, SPUBFIN, teks, faq, glos, rumus, langkah, tabel, grafik, linimasa, kol, L, kunci, kas, rakit, selftest as st, jalankan, tabelRegulasi, kolRegulasi, validasi as val } from './topik_enam_lib.mjs';
 import { tambahJalanModel } from './topik_jalan_lib.mjs';
@@ -239,7 +240,7 @@ function susunAsal() {
     sumber: SUMBER, bab });
 }
 
-export function susun() { return tambahJalanModel(dalam(susunAsal()), 'energi-laut'); }
+export function susun() { return bersih(tambahJalanModel(dalam(susunAsal()), 'energi-laut')); }
 export const validasi = val;
 export const selftest = () => st(susun);
 jalankan(import.meta.url, 'energi_laut', susun);

@@ -8,7 +8,7 @@ const J = (f) => JSON.parse(readFileSync(new URL(`../public/${f}`, import.meta.u
 const o = J("data/target_realisasi.json");
 const S = (seri, nilai, tahun, extra = {}) => nilaiStatus({ seri: seri.map(([t, v]) => ({ t, v })), nilai, tahun, ...extra }, 2026.85);
 
-test("laju historis: kemiringan kuadrat terkecil", () => {
+test("laju historis: selisih ujung dibagi jumlah tahun (E-36)", () => {
   assert.equal(lajuHistoris([{ t: 2020, v: 1 }, { t: 2021, v: 3 }, { t: 2022, v: 5 }]), 2);
   assert.equal(lajuHistoris([{ t: 2020, v: 1 }]), null);
 });
@@ -39,7 +39,7 @@ test("target_realisasi.json: id unik, status sah, sumber http, kategori dikenal"
     if (d.status !== "tidak-ada-data") assert.ok(d.seri.length >= 1 && d.capaianPersen != null, d.id);
     for (const p of d.pejabat) assert.match(p.url, /^https?:\/\//);
   }
-  const wajib = ["ken-2030", "rukn-2030", "ruptl-ebt-2034", "ndc-2030", "jetp-ebt", "b50-campuran", "plts-100gw", "cofiring-2026", "pensiun-pltu", "plts-atap-2026", "spklu-2030"];
+  const wajib = ["ken-2030", "rukn-2030", "ruptl-ebt-2034", "ndc-2030", "jetp-ebt", "b50-campuran", "plts-100gw", "cofiring-2026", "pensiun-pltu", "plts-atap-2025", "spklu-2030"];
   for (const w of wajib) assert.ok(ids.has(w), w);
 });
 test("rued: jumlah sama dengan rued_capaian.json dan status sah", () => {

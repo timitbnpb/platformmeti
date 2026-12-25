@@ -13,7 +13,7 @@ import { ruedBanding } from "/asean_banding_hitung.js";
 
 const $ = (id) => document.getElementById(id);
 const D = {};
-const ST = { kat: "semua" };
+const ST = { kat: "bauran" };
 const L = (o) => (o && (o[bahasaData()] ?? o.id)) ?? "";
 const KAT = ["bauran", "kapasitas", "emisi", "bahan-bakar", "kendaraan"];
 const IK_KAT = { semua: "bendera", bauran: "grafik", kapasitas: "tek-surya", emisi: "pabrik", "bahan-bakar": "tek-bio", kendaraan: "petir", daerah: "wilayah" };
@@ -85,7 +85,7 @@ function tampilTip(svg, ev) {
   if (pr != null && !c.real) baris.push([t("tg2.tip.proy"), nt(d.satuan, pr)]);
   if (c.st != null) baris.push([t("tg2.tip.tahunan"), nt(d.satuan, c.st)]);
   if (c.tgt != null) baris.push([t("tg2.tip.target"), nt(d.satuan, c.tgt)]);
-  const sel = c.real && d.nilai ? ` ${t("tg2.tip.capai", { p: num(c.real.v / d.nilai * 100, 0) })}` : "";
+  const sel = c.real && d.nilai && d.capaianPersen != null ? ` ${t("tg2.tip.capai", { p: num((c.real.v - (d.dasar || 0)) / (d.nilai - (d.dasar || 0)) * 100, 0) })}` : "";
   const k = kotak(); k.replaceChildren();
   const b = document.createElement("b"); b.textContent = (c.real?.tgl ? tglTeks(c.real.tgl) : Number.isInteger(c.t) ? String(c.t) : tglTeks(c.real?.tgl) || String(Math.floor(c.t))) + " - " + L(d.nama); k.append(b);
   for (const [a, v] of baris) { const s = document.createElement("span"); s.textContent = `${a}: ${v}`; k.append(s); }
@@ -110,16 +110,16 @@ addEventListener("scroll", sembunyiTip, { passive: true });
 /* ---------- kartu ---------- */
 const fakta = (lbl, nil, kls = "") => `<div class="tg-fk${kls ? " " + kls : ""}"><span class="tg-fk-l">${esc(lbl)}</span><b>${esc(nil)}</b></div>`;
 function kartu(d) {
-  const cap = d.capaianPersen == null ? "-" : num(d.capaianPersen, 0) + "%";
+  const persenHtml = () => d.capaianPersen == null ? "" : `<p class="tg-ang"><b>${esc(num(d.capaianPersen, 0))}%</b><span>${esc(t(d.dasar ? "tg2.capai_tambah" : "tg2.capai"))}</span></p>`;
   return `<article class="tg-kartu tg-s-${d.status}" data-buka="${esc(d.id)}"><header class="tg-k-hd">${pilKat(d.kat)}${pilSt(d.status)}</header>
   <h3 class="tg-nama">${esc(L(d.nama))}</h3>
-  <p class="tg-ang"><b>${esc(cap)}</b><span>${esc(t("tg2.capai"))}</span></p>
+  ${persenHtml()}
   ${grafik(d, false)}
   <div class="tg-fks">${fakta(t("tg2.real"), nt(d.satuan, d.terbaru?.v))}${fakta(t("tg2.target") + " " + thn(d), nt(d.satuan, d.nilai))}${fakta(t("tg2.butuh"), lajuTeks(d.satuan, d.butuhPerTahun))}${fakta(t("tg2.laju"), lajuTeks(d.satuan, d.lajuHistoris))}</div>
   <button type="button" class="tg-buka" data-buka-b="${esc(d.id)}">${ikon("grafik", 16)}<span>${esc(t("tg2.lihat"))}</span></button></article>`;
 }
 function isiKisi() {
-  const a = D.o.target.filter((x) => ST.kat === "semua" || x.kat === ST.kat);
+  const a = D.o.target.filter((x) => x.kat === ST.kat);
   $("tgKisi").innerHTML = a.map(kartu).join("");
   $("tgHit").textContent = t("tg2.hitung", { n: a.length });
 }
@@ -180,7 +180,7 @@ function grafikRued() {
 }
 
 /* ---------- halaman ---------- */
-const seg = () => `<div class="jm-tab" role="tablist" aria-label="${esc(t("tg2.saring"))}" data-seg="kat">${["semua", ...KAT, "daerah"].map((v) => `<button type="button" role="tab" data-v="${v}" aria-selected="${v === ST.kat}">${ikon(IK_KAT[v], 18)}<span>${esc(t("tg2.kat." + v))}</span></button>`).join("")}</div>`;
+const seg = () => `<div class="jm-tab" role="tablist" aria-label="${esc(t("tg2.saring"))}" data-seg="kat">${[...KAT, "daerah"].map((v) => `<button type="button" role="tab" data-v="${v}" aria-selected="${v === ST.kat}">${ikon(IK_KAT[v], 18)}<span>${esc(t("tg2.kat." + v))}</span></button>`).join("")}</div>`;
 function tampil() {
   const o = D.o, a = o.target, baik = a.filter((x) => BAIK.has(x.status)).length, lag = a.filter((x) => x.status === "tertinggal" || x.status === "jauh-tertinggal").length;
   $("tgJawab").textContent = t("tg2.lead");
@@ -202,7 +202,7 @@ function tampil() {
   aturTampil();
 }
 function aturTampil() {
-  $("tgRued").hidden = !(ST.kat === "semua" || ST.kat === "daerah");
+  $("tgRued").hidden = !(ST.kat === "daerah");
   $("tgKisi").hidden = $("tgHit").hidden = ST.kat === "daerah";
 }
 function pasang() {

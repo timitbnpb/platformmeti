@@ -26,16 +26,17 @@ const pilRe = (r) => `<span class="jm-pil-st kr-re">${ikon("petir", 14).replace(
 const pilSk = (k) => `<span class="jm-pil-st kr-sk-${k}">${ikon(SKEMA[k], 14).replace('class="jm-ik"', 'class="jm-ik jm-ikt-s"')}<span>${esc(t("kr2.sk." + k))}</span></span>`;
 const kosong = '<span class="ih-kosong">-</span>';
 const sbtiOk = (p) => p.sbti && p.sbti.status === "disetujui";
+const jmlMw = () => d.ppa.filter((x) => x.mw != null).length, jmlRec = () => d.ppa.filter((x) => x.skema === "rec").length;
 const totalMw = () => d.ppa.reduce((s, x) => s + (x.mw || 0), 0);
 const stRank = (k) => (k ? STATUS.indexOf(k) : 9);
 
 function ubin() {
   const sb = d.perusahaan.filter(sbtiOk).length, re = d.perusahaan.filter((p) => p.re100).length;
-  $("jawab").textContent = t("kr2.lead", { n: d.perusahaan.length, mw: num(totalMw(), 0) });
+  $("jawab").textContent = t("kr2.lead", { n: d.perusahaan.length, mw: num(totalMw(), 0), p: jmlMw(), rec: jmlRec() });
   $("ubin").innerHTML = ubinHtml([
     { ikon: "pabrik", nilai: num(d.perusahaan.length), label: t("kr2.u1"), href: "#tabel" },
     { ikon: "centang", nilai: num(sb), label: t("kr2.u2", { re }), href: "#tabel" },
-    { ikon: "petir", nilai: num(totalMw(), 0), satuan: "MW", label: t("kr2.u3", { n: d.ppa.length }), href: "#ppa" },
+    { ikon: "petir", nilai: num(totalMw(), 0), satuan: "MW", label: t("kr2.u3", { n: jmlMw(), rec: jmlRec() }), href: "#ppa" },
   ]);
 }
 
@@ -50,11 +51,11 @@ function rangka() {
   $("isi").innerHTML = [
     ex({ id: "sektor", ikon: "analisis", topik: t("kr2.ey.sektor"), judulHtml: hlHtml("kr2.t.sektor", `${sb} ${t("kr2.dari")} ${d.perusahaan.length}`, { dicabut }) + est, subHtml: esc(t("kr2.s.sektor")),
       isiHtml: `${legendaHtml(STATUS.map((k) => ({ kelas: "kr-b-" + k, label: t("kr2.st." + k) })))}<div id="g-sektor" class="ih-bagan"></div>${sumberDari(["s-sbti", "s-re100"])}` }),
-    ex({ id: "tahun", ikon: "tahun", topik: t("kr2.ey.tahun"), judulHtml: hlHtml("kr2.t.tahun", String(modus), { n: nModus }) + est, subHtml: esc(t("kr2.s.tahun")),
+    ex({ id: "tahun", ikon: "tahun", topik: t("kr2.ey.tahun"), judulHtml: hlHtml("kr2.t.tahun", String(modus), { n: nModus }) + est, subHtml: esc(`${t("kr2.s.tahun")}. ${t("kr2.n.tahun", { a: d.perusahaan.filter((p) => p.sbti?.tahun_sasaran).length, n: d.perusahaan.length, z: d.perusahaan.filter((p) => p.sbti?.tahun_net_zero).length })}`),
       isiHtml: `${tabTahun}<div id="g-tahun" class="ih-bagan"></div>${sumberDari(["s-sbti", "s-re100"])}` }),
     ex({ id: "tabel", ikon: "tabel", topik: t("kr2.ey.tabel"), judulHtml: hlHtml("kr2.t.tabel", String(d.perusahaan.length), { k: d.meta.kantor_pusat, b: d.meta.beroperasi }), subHtml: esc(t("kr2.s.tabel")), csv: true,
       isiHtml: `${tabSt}<div id="tb-p" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("kr2.n.tabel"))}</p>${sumberDari(["s-sbti", "s-re100"])}` }),
-    ex({ id: "ppa", ikon: "petir", topik: t("kr2.ey.ppa"), judulHtml: hlHtml("kr2.t.ppa", `${num(totalMw(), 0)} MW`, { n: d.ppa.length }), subHtml: esc(t("kr2.s.ppa")), csv: true,
+    ex({ id: "ppa", ikon: "petir", topik: t("kr2.ey.ppa"), judulHtml: hlHtml("kr2.t.ppa", `${num(totalMw(), 0)} MW`, { n: jmlMw(), rec: jmlRec() }), subHtml: esc(t("kr2.s.ppa")), csv: true,
       isiHtml: `<div id="g-ppa" class="ih-bagan"></div><div id="tb-ppa" class="ih-tabel"></div><ul class="kr-agr">${agr}</ul><p class="jm-bantu ih-catatan">${esc(t("kr2.n.ppa"))}</p>` }),
     ex({ id: "celah", ikon: "info", topik: t("kr2.ey.celah"), judulHtml: hlHtml("kr2.t.celah", String(d.meta.celah.length)), subHtml: esc(t("kr2.s.celah")),
       isiHtml: `<ul class="ih-lis">${d.meta.celah.map((_, i) => `<li>${esc(t("kr2.celah." + (i + 1)))}</li>`).join("")}</ul>` }),
@@ -62,7 +63,7 @@ function rangka() {
   tbPerusahaan(); tbPpa();
 }
 
-const namaSel = (p) => `<span class="ih-tn kr-nm">${mono(p.nama, p.logo)}<span><b>${esc(p.nama)}</b>${p.kelompok === "beroperasi" ? `<small>${bendera(p.negara)}${esc(t("kr2.asing"))}</small>` : `<small>${bendera("ID")}${esc(t("kr2.kantor"))}</small>`}</span></span>`;
+const namaSel = (p) => `<span class="ih-tn kr-nm">${mono(p.nama, p.logo)}<span><b>${esc(p.nama)}</b>${p.kelompok === "beroperasi" ? `<small>${bendera(p.negara)}${esc(t("kr2.asing"))}</small>` : `<small>${bendera("ID")}${esc(t("kr2.kantor"))}</small>`}${p.id === "k_app" || p.id === "k_app-sinar-mas" ? `<small>${esc(t("kr2.app"))}</small>` : ""}</span></span>`;
 function tbPerusahaan() {
   const baris = d.perusahaan.filter((p) => stat === "semua" || p.sbti?.status === stat);
   const th = (v) => (v ? ` <small class="kr-th">${v}</small>` : "");
@@ -84,7 +85,8 @@ function tbPpa() {
     { label: t("kr2.c.kap"), num: true, v: (x) => x.mw ?? (x.mwh != null ? x.mwh / 8760 : null), f: mwTeks },
     { label: t("kr2.c.tek"), v: (x) => x.teknologi || "", f: (x) => (x.teknologi ? pilTek(x.teknologi) : kosong) },
     { label: t("kr2.c.tahun"), num: true, v: (x) => x.tahun, f: (x) => (x.tahun ? String(x.tahun) : kosong) },
-    { label: t("kr2.c.sumber"), v: (x) => x.sumber.penerbit, f: (x) => `<a class="ih-tautan kr-src" href="${esc(x.sumber.url)}" target="_blank" rel="noopener noreferrer" title="${esc(x.sumber.judul)}">${esc(x.sumber.penerbit)}</a>` },
+    { label: t("kr2.c.status"), v: (x) => x.status, f: (x) => esc(t("kr2.ppa_st." + x.status)) },
+    { label: t("kr2.c.sumber"), v: (x) => x.sumber.penerbit, f: (x) => `<a class="ih-tautan kr-src" href="${esc(x.sumber.url)}" target="_blank" rel="noopener noreferrer" title="${esc(x.sumber.judul)}">${esc(x.sumber.penerbit)}</a>${x.sumber_lain ? ` <a class="ih-tautan kr-src" href="${esc(x.sumber_lain.url)}" target="_blank" rel="noopener noreferrer" title="${esc(x.sumber_lain.judul)}">${esc(x.sumber_lain.penerbit)}</a>` : ""}` },
   ], baris: d.ppa });
 }
 

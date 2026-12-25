@@ -2,11 +2,11 @@
    Dipakai bersama oleh Kembaran (jr_peta), Bauran (jr_bauran), dan Aliran (jr_aliran). Tiap angka: status + sumber + tanggal; tren berupa sparkline SVG. */
 import { t, esc, num } from "/jr_umum.js";
 import { tanggal } from "/i18n.js";
-import { chipSt, chipSrc } from "/jr_kj.js";
+import { chipSt, chipUnik } from "/jr_kj.js";
 
 const n = (v, d) => (v == null ? "-" : num(v, d ?? (Number.isInteger(v) ? 0 : 1)));
 const ids = (s) => String(s || "").split(",").map((x) => x.trim()).filter(Boolean);
-const kaki = (st, src, tgl, ekstra = "") => `<p class="kj-kaki">${chipSt(st)}${ekstra}${ids(src).map(chipSrc).join("")}${tgl ? `<span class="kj-tgl">${esc(t("kj.per", { tgl: /^\d{4}$/.test(tgl) ? tgl : tanggal(tgl) }))}</span>` : ""}</p>`;
+const kaki = (st, src, tgl, ekstra = "") => `<p class="kj-kaki">${chipSt(st)}${ekstra}${chipUnik(ids(src))}${tgl ? `<span class="kj-tgl">${esc(t("kj.per", { tgl: /^\d{4}$/.test(tgl) ? tgl : tanggal(tgl) }))}</span>` : ""}</p>`;
 const cat = (x) => (x ? `<p class="kj-cat">${esc(x)}</p>` : "");
 const ubin = (nilai, sat, label) => `<div class="kj-ang"><b>${nilai}${sat ? ` <small>${esc(sat)}</small>` : ""}</b><span>${esc(label)}</span></div>`;
 const pihak3 = (x) => (x?.bukti === "via-pihak-ketiga" ? `<span class="kj-st kj-st-est">${esc(t("kj.kt.pihak3"))}</span>` : "");
@@ -74,14 +74,14 @@ function gangguan(arr) {
   const li = arr.map((g) => `<li><b>${esc(tanggal(g.tanggal))}</b> <span>${esc(g.nama)}</span>${g.ringkas ? `<p class="kj-cat">${esc(g.ringkas)}</p>` : ""}${g.terdampak ? `<p class="kj-cat">${esc(t("kj.kt.gg.terdampak", { p: g.terdampak.pelanggan_teks || n(g.terdampak.pelanggan), mw: n(g.terdampak.beban_mw) }))}</p>` : ""}${kaki(g.st, [g.src, ...(g.src_tambahan || [])].join(","), g.tgl)}</li>`).join("");
   return `<section class="kj-enb"><h4>${esc(t("kj.kt.gg.j"))}</h4><ol class="kj-line">${li}</ol></section>`;
 }
-/** Tabel tarif golongan dan selisih terhadap BPP nasional 2020 (peringatan dari pembanding_bpp.ket). */
+/** Tabel tarif golongan, dengan satu angka BPP 2025 sebagai konteks. Tanpa selisih per golongan: BPP rata-rata bukan biaya melayani satu golongan. */
 export function blokTarif(tr) {
   if (!tr?.golongan?.length) return "";
-  const pb = tr.pembanding_bpp, b = tr.berlaku;
-  const rows = tr.golongan.map((g) => `<tr><th scope="row">${esc(g.kode)}</th><td>${esc(g.golongan)} <small>${esc(g.batas_daya || "")}</small></td><td class="kj-rk-n">${n(g.harga_rp_kwh)}</td><td class="kj-rk-n">${g.selisih_bpp_rp_kwh == null ? "-" : n(g.selisih_bpp_rp_kwh)}</td><td class="kj-rk-n">${g.selisih_bpp_persen == null ? "-" : n(g.selisih_bpp_persen) + "%"}</td></tr>`).join("");
+  const b = tr.berlaku;
+  const rows = tr.golongan.map((g) => `<tr><th scope="row">${esc(g.kode)}</th><td>${esc(g.golongan)} <small>${esc(g.batas_daya || "")}</small></td><td class="kj-rk-n">${n(g.harga_rp_kwh)}</td></tr>`).join("");
   return `<h4>${esc(t("kj.kt.tf.j"))}</h4><p class="kj-cat">${esc(t("kj.kt.tf.berlaku", { dari: tanggal(b?.dari), sampai: tanggal(b?.sampai) }))}</p>
-    <div class="kj-tabel" tabindex="0" role="region" aria-label="${esc(t("kj.kt.tf.j"))}"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("kj.kt.tf.kode"))}</th><th scope="col">${esc(t("kj.kt.tf.gol"))}</th><th scope="col" class="kj-rk-n">Rp/kWh</th><th scope="col" class="kj-rk-n">${esc(t("kj.kt.tf.sel"))}</th><th scope="col" class="kj-rk-n">%</th></tr></thead><tbody>${rows}</tbody></table></div>
-    ${pb ? `<div class="kj-rk-peringatan" role="note"><p>${esc(pb.ket)}</p></div>${kaki(pb.st, pb.src, pb.tgl)}` : ""}${kaki(tr.st, tr.src, tr.tgl)}${cat(tr.catatan)}`;
+    <div class="kj-tabel" tabindex="0" role="region" aria-label="${esc(t("kj.kt.tf.j"))}"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("kj.kt.tf.kode"))}</th><th scope="col">${esc(t("kj.kt.tf.gol"))}</th><th scope="col" class="kj-rk-n">Rp/kWh</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="kj-cat">${esc(t("kj.kt.tf.bpp2025", { v: n(1829) }))} <a class="rg3-tautan" href="https://gatrik.esdm.go.id/assets/uploads/download_index/files/daa0b-faq-ruptl-pln-2025-2034.pdf" rel="noopener" target="_blank">${esc(t("kj.kt.tf.bpp_sumber"))}</a></p>${kaki(tr.st, tr.src, tr.tgl)}${cat(tr.catatan)}`;
 }
 const BAHAYA = ["banjir", "longsor", "gempabumi", "tsunami"];
 /** Kartu gardu: risiko bencana IRBI 2025 per kabupaten. f = fakta {k:"risiko", v:{...}}. */
@@ -93,18 +93,17 @@ export function blokRisiko(f) {
 }
 
 /** Kartu sistem: BPP 2020 dan rencana EBT RUPTL. */
-export function blokSistem(ks, { agregat = null, wilayah = "", gg = null } = {}) {
+export function blokSistem(ks, { wilayah = "", gg = null } = {}) {
   if (!ks) return "";
   const bagian = ks.provinsi_bagian?.daftar?.length ? `<section class="kj-enb">${ks.provinsi_bagian.daftar.map((x) => `<p class="kj-cat">${esc(t("kj.kt.bagian", { prov: x.nama, n: num(x.gardu), dari: num(x.dari) }))}</p>`).join("")}${cat(ks.provinsi_bagian.catatan)}</section>` : "";
   const wil = wilayah ? `<p class="kj-cat">${esc(t("kj.kt.wilayah", { w: wilayah }))}</p>` : "";
-  const agr = agregat ? `<p class="kj-cat">${esc(t("kj.kt.agregat", { prov: n(agregat.total_kms_provinsi), sis: n(agregat.total_kms_kartu_sistem), sel: n(agregat.selisih_kms) }))}</p>` : "";
   const b = ks.bpp;
   const bpp = b ? `<section class="kj-enb"><h4>${esc(t("kj.kt.bpp.j"))}</h4>
     <div class="kj-angs">${ubin(b.rp_kwh_min === b.rp_kwh_maks ? n(b.rp_kwh_min, 0) : t("kj.kt.bpp.rentang", { min: n(b.rp_kwh_min, 0), maks: n(b.rp_kwh_maks, 0) }), "Rp/kWh", t("kj.kt.bpp.tahun", { tahun: b.tahun }))}${ubin(n(b.nasional_rp_kwh, 0), "Rp/kWh", t("kj.kt.bpp.nas"))}</div>
     ${deret(t("kj.kt.bpp.deret"), Object.entries(b.per_tahun || {}).map(([y, o]) => ({ x: +y, y: (o.min + o.maks) / 2 })), (b.rp_kwh_min + b.rp_kwh_maks) / 2, "Rp/kWh")}
     ${b.dikeluarkan?.length ? `<p class="kj-cat">${esc(t("kj.kt.bpp.keluar"))}</p><ul class="kj-mini">${b.dikeluarkan.map((x) => `<li><span>${esc(x.nama)}</span><b>${n(x.rp_kwh, 0)} Rp/kWh</b></li><li class="kj-cat">${esc(x.alasan)}</li>`).join("")}</ul>` : ""}
     ${kaki(b.st, b.src, b.tgl, b.ragu ? `<span class="kj-st kj-st-est">${esc(t("kj.kt.ragu"))}</span>` : "")}${cat(b.catatan)}</section>` : "";
-  return wil + bagian + bpp + proyeksi(ks.proyeksi) + jaringan(ks.ruptl_jaringan) + agr + ebt(ks.ruptl_ebt) + gangguan(gg);
+  return wil + bagian + bpp + proyeksi(ks.proyeksi) + jaringan(ks.ruptl_jaringan) + ebt(ks.ruptl_ebt) + gangguan(gg);
 }
 
 /** Kartu provinsi: penduduk, kWh per kapita, elektrifikasi, potensi EBT, keandalan, deret MVA, rencana EBT; jual = sertakan deret penjualan. */

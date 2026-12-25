@@ -43,3 +43,11 @@ test("label RUED tidak memakai 'Tercapai' untuk pangsa kapasitas vs target baura
     assert.match(j("teks_pemda.json")[bhs]["st.tercapai"], /kapasitas|capacity/i);
   }
 });
+
+// paket pemda dan indeks perizinan harus dibangun ulang tiap daftar RUED berubah
+test("RUED di perizinan dan paket pemda sama dengan rued.json", () => {
+  const rued = new Map(j("rued.json").baris.map((r) => [r.kode, r.perda]));
+  const izin = j("perizinan_provinsi.json").baris.filter((r) => r.komponen.rued.nilai).map((r) => [r.kode, r.komponen.rued.nilai.perda]);
+  const pemda = j("paket_pemda.json").provinsi.filter((r) => r.rued).map((r) => [r.kode, r.rued.perda]);
+  for (const d of [izin, pemda]) assert.deepEqual(new Map(d.sort()), new Map([...rued].sort()));
+});

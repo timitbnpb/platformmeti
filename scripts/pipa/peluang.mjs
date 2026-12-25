@@ -4,6 +4,7 @@
 // Masukan: data/peluang/ruen_potensi.json (RUEN Lamp. I), data/peluang/harga_patokan.json (Perpres 112/2022),
 //   public/data/wilayah.json (HEESI 2025: terpasang + potensi panas bumi), public/data/proyek.json (proyek rencana).
 // Angka tanpa sumber TIDAK diisi: null + catatan celah. BPP: data/peluang/bpp.json (transkripsi Kepmen ESDM; tahun BPP terbaru yang ada di berkas).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -43,7 +44,7 @@ const SUMBER = [
   { id: 'heesi2025', judul: 'Handbook of Energy and Economic Statistics of Indonesia 2025: Tabel 6.4.9 (kapasitas terpasang) dan 6.5.1 (potensi panas bumi)', penerbit: 'Kementerian ESDM', tahun: 2025, url: 'https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf' },
   { id: 'perpres112', judul: 'Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik, Lampiran I dan II', penerbit: 'Pemerintah RI (Sekretariat Negara)', tahun: 2022, url: 'https://peraturan.bpk.go.id/Details/225308' },
   { id: 'kepmen-bpp', judul: 'Kepmen ESDM Besaran BPP Pembangkitan PT PLN (Persero): 1404 K/20/MEM/2017 (BPP 2016), 1772 K/20/MEM/2018 (BPP 2017), 55 K/20/MEM/2019 (BPP 2018), 169.K/HK.02/MEM.M/2021 (BPP 2020); transkripsi di data BPP METI', penerbit: 'Kementerian ESDM', tahun: 2021, url: 'https://jdih.esdm.go.id/' },
-  { id: 'proyek-meti', judul: 'Direktori proyek EBT METI (data proyek METI; sumber per proyek di berkasnya)', penerbit: 'Jaringan METI', tahun: 2026, url: 'https://platformmeti.timitbnpb.workers.dev/data/proyek.json' },
+  { id: 'proyek-meti', judul: 'Direktori proyek EBT METI (data proyek METI; sumber per proyek di berkasnya)', penerbit: 'Jaringan METI', tahun: 2026, url: `${ASAL}/data/proyek.json` },
 ];
 
 // BPP per provinsi dari bpp.json: nilai = sistem utama provinsi pada tahun terbaru; sistem[] = semua sistem yang menyentuh provinsi; riwayat = sistem utama per tahun.
@@ -68,6 +69,9 @@ function bppProvinsi(bpp, kode) {
     sistem_utama: { kunci: utama, nama: bpp.sistem[utama].nama }, sistem, riwayat: riwayat.reverse(), sumber_id: 'kepmen-bpp',
     catatan: `BPP pembangkitan sistem utama provinsi, BPP tahun ${akhir.tahun} (Kepmen ESDM ${akhir.kepmen}); bukan BPP tersambung/tegangan. Sistem kecil terisolasi dan "sub sistem kecil lainnya" tercantum di sistem[]` };
 }
+
+/* Potensi nasional terbaru (dilaporkan media, dibuka 25 Des 2026). Potensi per provinsi tetap RUEN 2015. */
+const POTENSI_ESDM = { total_gw: 3687, gw: { surya: 3294, bayu: 155, hidro: 95, laut: 63, bioenergi: 57, panas_bumi: 24 }, tingkat_bukti: 'media', penerbit: 'CNBC Indonesia, mengutip Dirjen EBTKE', url: 'https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04', tanggal: '2026-12-10' };
 
 export function bangun({ ruen, harga, wilayah, proyek, bpp }) {
   const baris = wilayah.baris;
@@ -157,8 +161,9 @@ export function bangun({ ruen, harga, wilayah, proyek, bpp }) {
       jumlah: hasil.length,
       proyek_tanpa_provinsi: tanpaProv,
       definisi_tanpa_pengembang: 'status proyek "rencana" dan tidak ada pemilik, atau pemilik hanya label generik "IPP" (RUPTL); proyek tanpa provinsi atau tanpa status tidak dihitung',
-      catatan: 'Potensi RUEN bertahun data 2015 (34 provinsi); hidro RUEN Tabel 37 memang per kelompok wilayah (14 baris, total 75.091 MW cocok; hanya 7 baris tunggal provinsi): null per provinsi dengan kelompok_mw terisi; angka Papua/Papua Barat induk tampil pada provinsi induk (pra_pemekaran) dan tidak dibagi ke provinsi pemekaran. Terpasang dan rasio dari HEESI 2025. BPP: Kepmen ESDM terbaru yang ada di berkas = BPP 2020 (Kepmen 169.K/2021); BPP 2021 ke atas belum terambil. Mikrohidro terpasang tidak dipisah dari hidro. Laut: potensi praktis RUEN, tanpa terpasang.',
+      catatan: 'Potensi RUEN bertahun data 2015 (34 provinsi); hidro RUEN Tabel 37 memang per kelompok wilayah (14 baris, total 75.091 MW cocok; hanya 7 baris tunggal provinsi): null per provinsi dengan nilai kelompok terisi; angka Papua/Papua Barat induk tampil pada provinsi induk (sebelum pemekaran) dan tidak dibagi ke provinsi pemekaran. Terpasang dan rasio dari HEESI 2025. BPP: Kepmen ESDM terbaru yang tersedia = BPP 2020 (Kepmen 169.K/2021); BPP 2021 ke atas belum terambil. Mikrohidro terpasang tidak dipisah dari hidro. Laut: potensi praktis RUEN, tanpa terpasang.',
       celah: [...celah],
+      potensi_nasional_esdm: POTENSI_ESDM,
     },
     sumber: SUMBER,
     harga_patokan: { sumber_id: 'perpres112', tahun: harga.tahun, satuan: harga.satuan, catatan: harga.catatan, teknologi: harga.teknologi, faktor_lokasi: harga.faktor_lokasi, faktor_lokasi_kecil: harga.faktor_lokasi_kecil },

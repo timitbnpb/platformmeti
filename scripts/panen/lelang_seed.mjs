@@ -27,6 +27,8 @@ export const SUMBER = [
   { id: "s-bisnis-bren", judul: "Manuver BREN Prajogo Pangestu incar tender proyek pembangkit listrik PLN", penerbit: "Bisnis.com", url: "https://market.bisnis.com/read/20250221/192/1841464/manuver-bren-prajogo-pangestu-incar-tender-proyek-pembangkit-listrik-pln", terbit: "2025-02-21" },
   { id: "s-bisnis-tanah", judul: "PLN buka seleksi penyedia tanah untuk PLTS dan BESS", penerbit: "Bisnis.com", url: "https://ekonomi.bisnis.com/read/20261008/44/2010962/pln-buka-seleksi-penyedia-tanah-untuk-plts-dan-bess", terbit: "2026-10-08" },
   { id: "s-cnbc-lelang-2025", judul: "Bahlil lelang 10 wilayah panas bumi RI tahun 2025, ini daftarnya", penerbit: "CNBC Indonesia", url: "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya", terbit: "2025-09-17" },
+  { id: "s-kontan-telaga", judul: "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera", terbit: "2026-02-18" },
+  { id: "s-rmol-ranau", judul: "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang", penerbit: "RMOL", url: "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang", terbit: "2026-12-22", tanggal_ambil: "2026-12-25" },
 ];
 
 const PLN = { nama: "PLN", org_id: "su_ed074ff5" };
@@ -48,6 +50,19 @@ export const HASIL_TENDER = {
 };
 
 export const PUTARAN = [
+  { id: "lel_tdw_wkp_telaga_ranau", nama: "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu)", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Halmahera Barat, Maluku Utara", ["82"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
+    riwayat: [
+      { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
+      { tahap: "pemenang", tanggal: "2026-01-08", presisi: "hari", catatan: "Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.", sumber_id: "s-kontan-telaga" },
+    ],
+    peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Ormat Geothermal Indonesia", org_id: null }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-kontan-telaga", tingkat_bukti: "media", catatan: "CNBC menulis 40 MW; Kontan menulis potensi setara sekitar 85 MW." },
+  { id: "lel_tdw_wkp_danau_ranau", nama: "Lelang WKP panas bumi Danau Ranau", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Lampung", ["18"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2026,
+    riwayat: [
+      { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
+      { tahap: "pengumuman", tanggal: "2026-12-21", presisi: "hari", catatan: "Dilelang ulang; pendaftaran dibuka 21 Desember 2026.", sumber_id: "s-rmol-ranau" },
+      { tahap: "penawaran", tanggal: "2027-01-25", presisi: "hari", tentatif: true, catatan: "Batas akhir pendaftaran.", sumber_id: "s-rmol-ranau" },
+    ],
+    peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-rmol-ranau", tingkat_bukti: "media", catatan: "Cadangan sekitar 42,6 MWe menurut RMOL." },
   { id: "lel_cirata_2019", nama: "PLTS Terapung Cirata (PJB dan mitra IPP)", kategori: "anak_usaha", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 145, kapasitas_satuan: "MWac", lokasi: L("Waduk Cirata, Jawa Barat", ["32"]), skema: "kerja_sama_anak_usaha", tahap: "cod", tahun: 2019,
     riwayat: [
       { tahap: "pengumuman", tanggal: "2017-11", presisi: "bulan", catatan: "Perjanjian pengembangan proyek PJB dengan Masdar akhir November 2017; PJB ditunjuk PLN sebagai pemegang proyek dan menggandeng IPP.", sumber_id: "s-kontan-cirata" },
@@ -60,7 +75,7 @@ export const PUTARAN = [
     pemenang: [{ ...MASDAR }, { nama: "PT Pembangkitan Jawa Bali Masdar Solar Energi", org_id: "tk_7d9f65bf", negara: "id" }],
     harga: { jenis: "ppa", usd_sen_kwh: 5.8179, tahun_harga: 2020, basis: "PPA yang disepakati", sumber_id: "s-nse-cirata" },
     investasi_usd_juta: 129, proyek_id: ["pj_0334"], program_id: ["plts-100gw"], regulasi_id: [],
-    sumber_id: "s-nse-cirata", tingkat_bukti: "media", catatan: "Pengadaan melalui pemilihan langsung berdasarkan Permen ESDM 50/2017 (PLN wajib membeli EBT lewat pemilihan langsung). Nama tujuh peserta lain tidak diumumkan." },
+    sumber_id: "s-nse-cirata", tingkat_bukti: "media", catatan: "Pengadaan melalui pemilihan langsung berdasarkan Permen ESDM 50/2017 (PLN wajib membeli EBT lewat pemilihan langsung). Nama tujuh peserta lain tidak diumumkan. Investasi US$129 juta adalah perkiraan awal 2019; saat pendanaan tuntas (Agustus 2021) disebut US$145 juta (CNBC Indonesia)." },
 
   { id: "lel_bali_barat_2019", nama: "PLTS Bali Barat", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 25, kapasitas_satuan: "MW", lokasi: L("Bali Barat", ["51"]), skema: "pemilihan_langsung", tahap: "pemenang", tahun: 2019,
     riwayat: [
@@ -113,7 +128,7 @@ export const PUTARAN = [
   { id: "lel_tobelo_2025", nama: "PLTS Tobelo 10 MW dengan baterai 8,4 MWh", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 10, kapasitas_satuan: "MW", lokasi: L("Tobelo Utara, Halmahera Utara, Maluku Utara", ["82"]), skema: "tidak_dinyatakan", tahap: "pemenang", tahun: 2025,
     riwayat: [{ tahap: "pemenang", tanggal: "2025-12-05", presisi: "hari", catatan: "KEEN ditetapkan pemenang tender IPP; PPA dengan PLN akan menjadi yang pertama bagi KEEN untuk PLTS; konstruksi mulai kuartal II 2026, sekitar 18 bulan.", sumber_id: "s-warta-tobelo" }],
     peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Kencana Energi Lestari Tbk", org_id: "ix_keen", negara: "id" }], harga: null, investasi_usd_juta: null, proyek_id: ["pj_0309"], program_id: [], regulasi_id: [],
-    sumber_id: "s-warta-tobelo", tingkat_bukti: "media", catatan: "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA dan tanggal PPA tidak disebut. pj_0309 adalah BESS Tobelo 10 MW pada data proyek." },
+    sumber_id: "s-warta-tobelo", tingkat_bukti: "media", catatan: "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA dan tanggal PPA tidak disebut. Proyek ini adalah BESS Tobelo 10 MW." },
 
   { id: "lel_giga_mentari1", nama: "GIGA ONE: PLTS Mentari Nusantara I (22 lokasi, 1.225 MW)", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 1225, kapasitas_satuan: "MW", lokasi: L("Sumatera, Kalimantan, Jawa, Sulawesi, NTB, Maluku-Papua", []), skema: "pemilihan_langsung", tahap: "penawaran", tahun: 2026,
     riwayat: [
@@ -149,7 +164,7 @@ export const PUTARAN = [
     riwayat: [{ tahap: "rencana", tanggal: "2025-02-21", presisi: "hari", catatan: "Bisnis.com: PLN akan segera melelang dua PLTB (60 MW dan 70 MW), dekat PLTB Sidrap I dan II milik BREN.", sumber_id: "s-bisnis-bren" }],
     peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [],
     paket: [{ wilayah: "Paket 1", mw: 60 }, { wilayah: "Paket 2", mw: 70 }],
-    sumber_id: "s-bisnis-bren", tingkat_bukti: "media", catatan: "Halaman sumber menolak pembacaan langsung (HTTP 403); fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi." },
+    sumber_id: "s-bisnis-bren", tingkat_bukti: "media", catatan: "Halaman sumber tidak dapat dibaca langsung; fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi." },
 
   { id: "lel_plts7_pemerintah_2026", nama: "Tujuh PLTS pemerintah ditawarkan ke IPP (Purwakarta, Jatiluhur, Cirata, Jatigede, Madura, Gilimanuk, Buleleng)", kategori: "pemerintah", penyelenggara: { nama: "Pemerintah (Kementerian ESDM)", org_id: null }, teknologi: "surya", kapasitas_mw: 4666, kapasitas_satuan: "MWp", lokasi: L("Jawa Barat, Jawa Timur, Bali", ["32", "35", "51"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2026,
     riwayat: [{ tahap: "pengumuman", tanggal: "2026-08-26", presisi: "hari", catatan: "Bila penawaran tidak kompetitif atau swasta tidak berminat, pemerintah membangun lewat Danantara. Tarif, jadwal, dan biaya proyek tidak disebut.", sumber_id: "s-listrik-7plts" }],
@@ -163,7 +178,7 @@ export const DPT = [
   { id: "dpt_2020_plts_bio", tahun: 2020, nama: "Undangan DPT 2020: PLTS dan PLTBio", jumlah: null, jenis: "ipp_ebt", teks: "Surat undangan DPT-1103-20201106-0009 (26 November 2020, PLTBio) dan DPT-1103-20201012-0001 (7 Desember 2020, PLTS). Syarat: badan usaha Indonesia atau dari negara berhubungan diplomatik; pengalaman minimal satu kontrak IPP, EPC, atau O&M dalam 10 tahun terakhir dengan kinerja memuaskan satu tahun operasi per unit; peringkat kredit sendiri dari D&B, S&P, Moody's, atau Fitch (bukan induk); khusus PLTS laporan keuangan audit tiga tahun milik perusahaan sendiri.", sumber_id: "s-kontan-dpt20", tingkat_bukti: "media" },
   { id: "dpt_2023_hijaunesia", tahun: 2023, nama: "DPT dan SOQ untuk Hijaunesia 2023", jumlah: null, jenis: "ipp_ebt", teks: "Hanya perusahaan DPT yang boleh ikut; yang belum terdaftar mengajukan DPT dengan Statement of Qualification dan harus terdaftar saat penyerahan RFP.", sumber_id: "s-solarq-hijaunesia", tingkat_bukti: "media" },
   { id: "dpt_2026_giga", tahun: 2026, nama: "DPT PLTS untuk tender GIGA ONE", jumlah: null, jenis: "ipp_ebt", teks: "Tender Mentari Nusantara I terbuka bagi semua IPP terdaftar di DPT PLTS PLN, dalam dan luar negeri.", sumber_id: "s-kontan-giga1", tingkat_bukti: "media" },
-  { id: "dpt_2026_tanah", tahun: 2026, nama: "DPT penyedia tanah PLTS dan BESS", jumlah: null, jenis: "tanah", teks: "Seleksi penyedia tanah untuk PLTS dan baterai dibuka sampai 29 Oktober 2026 lewat aplikasi eProc PLN; peserta wajib berstatus penyedia terverifikasi (VMS); tanpa biaya. Ini daftar penyedia tanah, bukan DPT pembangkit.", sumber_id: "s-bisnis-tanah", tingkat_bukti: "media", catatan: "Halaman sumber HTTP 403; isi dari ringkasan hasil pencarian." },
+  { id: "dpt_2026_tanah", tahun: 2026, nama: "DPT penyedia tanah PLTS dan BESS", jumlah: null, jenis: "tanah", teks: "Seleksi penyedia tanah untuk PLTS dan baterai dibuka sampai 29 Oktober 2026 lewat aplikasi eProc PLN; peserta wajib berstatus penyedia terverifikasi (VMS); tanpa biaya. Ini daftar penyedia tanah, bukan DPT pembangkit.", sumber_id: "s-bisnis-tanah", tingkat_bukti: "media", catatan: "Halaman sumber tidak dapat dibaca langsung; isi dari ringkasan hasil pencarian." },
 ];
 
 export const PERISTIWA = [
