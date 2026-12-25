@@ -72,10 +72,19 @@ export function keterlambatan(r, tahunData) {
   return r.cod_rencana < tahunData ? { tahun: tahunData - r.cod_rencana, jenis: 'lewat' } : { tahun: 0, jenis: 'lewat' };
 }
 
-function indeksOrganisasi(org) {
+/** Jenis pemilik dari organisasi tertaut: grup PLN -> pln; swasta, asing, atau BUMN lain -> ipp; captive dan lembaga lain dibiarkan kosong. */
+export function jenisDariPemilik(o, alias = {}) {
+  if (!o) return null;
+  if ((alias.grup_pln || []).includes(o.id)) return 'pln';
+  return !alias.bukan_ipp?.[o.id] && ['swasta', 'internasional', 'bumn'].includes(o.kategori?.kode) ? 'ipp' : null;
+}
+
+function indeksOrganisasi(org, alias = {}) {
   const m = new Map();
   for (const o of org.baris || []) for (const n of [o.nama, o.singkatan, ...(o.nama_lain || [])]) { const k = normNama(n); if (k.length > 3 && !m.has(k)) m.set(k, o); }
-  return { cari: (nama) => m.get(normNama(nama)) || m.get(normNama(String(nama).replace(/^PT\.?\s+/i, '').replace(/\s+(Tbk|\(Persero\))\.?$/i, ''))) || null, ada: new Set((org.baris || []).map((o) => o.id)), per: new Map((org.baris || []).map((o) => [o.id, o])) };
+  const per = new Map((org.baris || []).map((o) => [o.id, o]));
+  for (const [n, id] of Object.entries(alias.alias || {})) if (per.has(id)) m.set(normNama(n), per.get(id));   // data/pemilik_alias.json menang
+  return { cari: (nama) => m.get(normNama(nama)) || m.get(normNama(String(nama).replace(/^PT\.?\s+/i, '').replace(/\s+(Tbk|\(Persero\))\.?$/i, ''))) || null, ada: new Set((org.baris || []).map((o) => o.id)), per };
 }
 
 function pemilikDari(daftar, io) {
@@ -155,9 +164,9 @@ function leburKembar(a, b) {
 }
 
 /** masukan: {proyek, ruptl, gem, peristiwa, organisasi}; kembalikan objek keluaran. */
-export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [], pelengkap = [] }, tanggal) {
+export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [], pelengkap = [], alias = {} }, tanggal) {
   const tahunData = Number(String(tanggal).slice(0, 4));
-  const io = indeksOrganisasi(organisasi);
+  const io = indeksOrganisasi(organisasi, alias);
   const rilis = Object.fromEntries((gem.sumber || []).map((s) => [s.tracker, s.rilis]));
   const gemPer = new Map((gem.baris || []).map((g) => [g.id, g]));
   const ruptlPer = new Map();
@@ -215,6 +224,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
   for (let i = 0; i < baris.length; i++) for (let j = i + 1; j < baris.length; j++) {
     if (!kembarTegas(baris[i], baris[j])) continue;
     if (baris[j].id.startsWith('pj_') && !baris[i].id.startsWith('pj_')) [baris[i], baris[j]] = [baris[j], baris[i]];
+    if (koreksi.some((k) => k.medan === 'gabung_ke' && k.id === baris[i].id && k.nilai === baris[j].id)) [baris[i], baris[j]] = [baris[j], baris[i]];   // arah koreksi menang
     leburKembar(baris[i], baris[j]); baris.splice(j--, 1); digabung++;
   }
 
@@ -277,6 +287,8 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     if (r.sumber_isian?.prov) Object.assign(r, provDari(r.prov));
     if (r.sumber_isian?.pemilik) r.pemilik = pemilikDari([{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id }], io) || r.pemilik;
   }
+  // pemilik tertulis yang belum tertaut (mis. isian "PLN") ditautkan lewat alias
+  for (const r of baris) { const o = r.pemilik && !r.pemilik.org_id && io.cari(r.pemilik.nama); if (o) r.pemilik = { ...r.pemilik, nama: o.nama, org_id: o.id, logo: typeof o.logo === 'string' ? o.logo : null }; }
   for (const r of baris) if (/^PLTM\b/.test(r.nama) && r.mw > 10) r.ragu = true;
   for (const r of baris) { const n = namaIndonesia(r.nama, r.tek); if (n !== r.nama) { r.nama_sumber = r.nama; r.nama = n; } }
 
@@ -291,7 +303,10 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
   const jenisPihak = new Map(); const catatJenis = (id, v) => { const s = String(v || '').trim(); if (/^(sh-pln|pln|ipp)$/i.test(s) && !jenisPihak.has(id)) jenisPihak.set(id, /ipp/i.test(s) ? 'ipp' : 'pln'); };
   for (const p of proyek.baris || []) for (const x of (p.pihak || {}).pemilik || []) catatJenis(p.id, x.nilai);
   for (const x of ruptl.baris || []) { catatJenis(x.id, x.pengembang_status); if (x.proyek_id) catatJenis(x.proyek_id, x.pengembang_status); }
-  for (const r of baris) if (!r.pemilik && jenisPihak.has(r.id)) r.pemilik_jenis = jenisPihak.get(r.id);
+  for (const r of baris) {
+    const j = (r.pemilik?.org_id && jenisDariPemilik(io.per.get(r.pemilik.org_id), alias)) || (!r.pemilik?.org_id && jenisPihak.get(r.id));
+    if (j) r.pemilik_jenis = j;
+  }
 
   // titik yang jatuh jauh di luar provinsinya dikosongkan supaya jatuh ke pusat provinsi, dan dicatat untuk ditinjau
   const titikDitolak = [];
@@ -374,7 +389,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + new Date().toISOString().slice(0, 10)).slice(10);
   const P = J('public/data/proyek.json'), koreksi = bacaKoreksi();
   terapkanProyek(P.baris, koreksi);
-  const d = bangun({ proyek: P, koreksi, pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
+  const d = bangun({ proyek: P, koreksi, alias: J('data/pemilik_alias.json'), pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
   samakanTitik(P.baris, d, koreksi);
   for (const p of P.baris) { const n = namaIndonesia(p.nama, p.teknologi); if (n !== p.nama) { p.nama_sumber = p.nama; p.nama_asal ??= p.nama; p.nama = n; } }

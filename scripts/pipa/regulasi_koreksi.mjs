@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { dokRegulasi } from './pustaka.mjs';
 
 const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const POLA = [
@@ -65,6 +66,18 @@ const ASING = /\b(?:uu|pp|perppu|perpres|keppres|inpres|permen|kepmen|perda|lain
 /** Entri regulasi di Pustaka memakai nama, ringkasan, dan hubungan dari regulasi.json, bukan kode id. */
 export function selaraskanPustaka(pustaka, regulasi) {
   const peta = new Map(regulasi.baris.map((r) => [r.id, r])), rapi = (teks) => teks.replace(/\b[a-z]+(?:-[a-z0-9]+)*-\d{4}\b/g, (id) => (peta.has(id) ? namaAturan(peta.get(id)) : id));
+  // tiap aturan di basis punya entri Pustaka; yang belum ada dibuat dengan bentuk yang sama seperti scripts/pipa/pustaka.mjs (tanpa perlu data panen)
+  const sudah = new Set(pustaka.baris.map((b) => b.regulasi_id)), mentah = {};
+  for (const r of regulasi.baris) for (const i of r.ikatan || []) {
+    ((mentah[r.id] ||= {})[i.jenis === 'mencabut' ? 'mencabut' : 'mengubah'] ||= []).push(i.ke);
+    if (i.jenis === 'mencabut') (mentah[i.ke] ||= {}).dicabut_oleh ||= r.id;
+  }
+  for (const r of regulasi.baris) {
+    if (sudah.has(r.id)) continue;
+    const { terkait_regulasi: rt, ...d } = dokRegulasi(r, mentah), ids = rt.filter((x) => peta.has(x));
+    pustaka.baris.push({ ...d, terkait: ids.length ? { regulasi_ids: ids } : {} });
+  }
+  if (typeof pustaka.jumlah === 'number') pustaka.jumlah = pustaka.baris.length;
   for (const b of pustaka.baris) {
     const r = peta.get(b.regulasi_id);
     if (!r) continue;

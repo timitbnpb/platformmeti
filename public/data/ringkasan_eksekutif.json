@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-12-25",
+ "dibangun_pada": "2026-11-07",
  "angka": [
   {
    "kode": "kapasitas",
@@ -55,11 +55,11 @@
    "tambahan": {
     "terlambat": 34,
     "dasar": 260,
-    "total": 564,
-    "beroperasi": 141
+    "total": 576,
+    "beroperasi": 154
    },
    "sumber": {
-    "judul": "Proyek terlacak (564); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (576); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -68,7 +68,7 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 16,
+   "nilai": 23,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
@@ -76,7 +76,7 @@
     "bulan_ini": 0
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 490 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 492 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"

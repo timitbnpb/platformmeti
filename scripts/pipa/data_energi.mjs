@@ -108,7 +108,15 @@ export function bangunPltsAtap(seed, bt) {
   };
 }
 
-export function bangunWkp(seed, bt, proyekIds, orgIds) {
+/** titik: Map id -> {lat, lng, presisi} dari proyek. WKP tidak punya koordinat wilayah kerja, jadi titiknya perkiraan dari proyek terkait; presisi provinsi tidak dipakai. */
+export function titikWkp(w, titik) {
+  const calon = [...(w.proyek_ids || []), ...(w.koordinat_dari ? [w.koordinat_dari] : [])].map((id) => [id, titik.get(id)])
+    .filter(([, t]) => t && t.lat != null && t.lng != null && (t.presisi === 'titik_persis' || t.presisi === 'kabupaten'));
+  const [id, t] = calon.find(([, x]) => x.presisi === 'titik_persis') || calon[0] || [];
+  return t ? { lat: t.lat, lng: t.lng, koordinat_dari: id, koordinat_presisi: t.presisi } : { lat: null, lng: null, koordinat_dari: null, koordinat_presisi: null };
+}
+
+export function bangunWkp(seed, bt, proyekIds, orgIds, titik = new Map()) {
   const sumber = new Map(); const pakai = (s) => { if (s && !sumber.has(s.id)) sumber.set(s.id, s); return s?.id; };
   const baris = seed.wkp.map((w) => {
     const sid = [];
@@ -125,7 +133,7 @@ export function bangunWkp(seed, bt, proyekIds, orgIds) {
       status: w.status, status_asli: w.status_asli,
       terpasang_mw: w.terpasang_mw ?? null, terpasang_sumber_id: w.terpasang_mw != null ? 'proyek-json' : null,
       rencana_mw: w.rencana_mw ?? null, rencana_catatan: w.rencana_catatan ?? null,
-      lat: null, lng: null, proyek_ids: w.proyek_ids ?? [],
+      ...titikWkp(w, titik), proyek_ids: w.proyek_ids ?? [],
       tahun: w.tahun, tingkat_bukti: resmi ? 'resmi' : (adaBerita ? 'media' : 'tidak-diketahui'),
       sumber_ids: [...new Set(sid.filter(Boolean))],
     };
@@ -135,7 +143,7 @@ export function bangunWkp(seed, bt, proyekIds, orgIds) {
       diperbarui: '2026-11-07', jumlah: baris.length,
       keterangan: 'Daftar kurasi WKP/PSPE panas bumi yang punya bukti publik: lelang 2025 (3 WKP + 7 PSPE) dan WKP/PLTP yang disebut berita 2026 atau dokumen resmi. Bukan daftar lengkap seluruh WKP nasional.',
       celah: [
-        'Koordinat wilayah kerja belum tersedia. Sumber: Geoportal ESDM.',
+        'Batas wilayah kerja belum tersedia (sumber: Geoportal ESDM). Titik di peta adalah perkiraan dari lokasi proyek terkait; wilayah kerja tanpa proyek berlokasi tidak digambar.',
         'Daftar lengkap wilayah kerja nasional beserta pemegang izin belum tersedia. Sumber: Direktorat Jenderal EBTKE.',
         'Kapasitas terpasang baru tersedia untuk Kamojang; wilayah lain belum ada sumber resmi per wilayah kerja.',
         'Dari lelang 2025, baru Telaga Ranau yang pemenangnya diketahui (PT Ormat Geothermal Indonesia, 8 Januari 2026).',
@@ -162,7 +170,9 @@ function main() {
   if (a === 'semua' || a === 'plts_atap') { const d = bangunPltsAtap(seed, bt); tulis('public/data/plts_atap.json', d); console.log('plts_atap', d.baris.length); }
   if (a === 'semua' || a === 'wkp') {
     const org = new Set(baca('public/data/organisasi.json').baris.map((x) => x.id));
-    const d = bangunWkp(seed, bt, new Set(proyek.map((x) => x.id)), org); tulis('public/data/wkp.json', d); console.log('wkp', d.baris.length);
+    // terpadu dulu, proyek.json menimpa untuk id yang sama
+    const titik = new Map([...baca('public/data/proyek_terpadu.json').baris.filter((r) => !r.ragu), ...proyek.filter((p) => p.lokasi?.lat != null).map((p) => ({ id: p.id, ...p.lokasi }))].map((r) => [r.id, r]));
+    const d = bangunWkp(seed, bt, new Set(proyek.map((x) => x.id)), org, titik); tulis('public/data/wkp.json', d); console.log('wkp', d.baris.length);
   }
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

@@ -18,7 +18,9 @@ const DAMPAK = {
 
 export function bangun(d) {
   const pelacak = [];
-  for (const r of [...d.kebijakan_proses.baris, ...d.konsultasi.baris]) {
+  // /kebijakan menulis pelacaknya sebagai "rancangan undang-undang", jadi rancangan lain dipisah (tampil di /regulasi)
+  const ruuSaja = d.kebijakan_proses.baris.filter((r) => (r.jenis || 'ruu') === 'ruu'), rancanganLain = d.kebijakan_proses.baris.filter((r) => !ruuSaja.includes(r));
+  for (const r of [...ruuSaja, ...d.konsultasi.baris]) {
     const ada = pelacak.find((x) => x.id === r.id);
     if (ada) { ada.url ||= URL_OK(r.tautan || r.sumber?.url); ada.instansi = r.instansi || ada.instansi; continue; }
     pelacak.push({ id: r.id, jenis: r.jenis || 'ruu', nama: r.nama || r.judul, instansi: r.instansi || 'DPR RI', tahap: r.tahap, tanggal: r.tanggal || null, url: URL_OK(r.tautan || r.sumber?.url), label: r.sumber?.label || null, catatan: r.catatan || null, dpr_terverifikasi: false, langkah: r.langkah || ['usul', 'prolegnas', 'pembahasan', 'pengesahan', 'diundangkan'] });
@@ -52,7 +54,7 @@ export function bangun(d) {
   return {
     lapis: 'publik', dibangun_pada: TANGGAL, periode: TANGGAL.slice(0, 7),
     catatan_dpr: 'Status tahap diambil dari arsip METI dan berita, belum dicek ke situs DPR.',
-    pelacak, program, masukan, posisi, dampak_kamus: DAMPAK, regulasi_terbaru: peristiwaAkhir, regulasi_topik_tahun: per,
+    pelacak, rancangan_lain: rancanganLain, program, masukan, posisi, dampak_kamus: DAMPAK, regulasi_terbaru: peristiwaAkhir, regulasi_topik_tahun: per,
     asean, target, target_sumber: sumberT, realisasi: d.target.realisasi, celah: d.target.celah, kapasitas_ebt: d.target.kapasitas_ebt, jetp,
     butuh_unduhan: {
       prolegnas: { sumber: 'Daftar Prolegnas DPR RI dan situs Badan Keahlian DPR', url: 'https://www.dpr.go.id/', alasan: 'status resmi Prolegnas belum tersedia di halaman ini; lihat situs DPR.' },

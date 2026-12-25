@@ -1,5 +1,5 @@
 /* Pembantu bersama /investasi (kartu, lembar, banding): format angka, pil, lambang, dan teks masukan tiap komponen skor. Teks lewat t() (kunci iv.*). */
-import { t, angka } from "/i18n.js";
+import { t, angka, bahasaData } from "/i18n.js";
 import { esc, ikon, rupiah } from "/inti/umum.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
@@ -31,6 +31,13 @@ export const pilTingkat = (skor) => {
   return k ? `<span class="jm-pil iv-sk iv-sk-${k}">${ikon(k === "t" ? "centang" : k === "s" ? "info" : "peringatan", 14)}<span>${esc(t("iv.tingkat." + k))}</span></span>` : `<span class="jm-pil">${esc(t("iv.tingkat.n"))}</span>`;
 };
 export const skorHtml = (b) => (b.skor == null ? `<b class="iv-angka">-</b>` : `<b class="iv-angka iv-sk-${b.tingkat}">${esc(N(b.skor, 1))}</b>`);
+/* Teks biaya pasang (data/teks_modal.json), dipakai juga /analisis-lima. Panggil muatTm() sekali sebelum menggambar. */
+let TM = null;
+export const muatTm = async () => (TM ||= await fetch("/data/teks_modal.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+export const tm = (k, p = {}) => String(TM?.[bahasaData()]?.[k] ?? "").replace(/\{(\w+)\}/g, (_, n) => p[n] ?? "");
+/** Kalimat angka utama, rentang, dan pembanding biaya pasang satu model ({ nilai, rendah, tinggi, pembanding }). */
+export const ketCapex = (c) => !c ? "" : [tm("md.capex", { n: N(c.nilai), r: N(c.rendah), t: N(c.tinggi) }), c.pembanding.length ? tm("md.banding", { x: c.pembanding.map((x) => `${bahasaData() === "id" ? x.nama : x.nama_en} ${N(x.usd)} US$/kW`).join("; ") }) : ""].filter(Boolean).join(" ");
+
 export const nilaiPil = (x) => (x == null ? `<span class="iv-redup" title="${esc(t("iv.mk.kosong"))}">-</span>` : `<span class="jm-pil iv-nilai iv-nl-${x >= 0.6 ? "t" : x >= 0.4 ? "s" : "r"}"><i aria-hidden="true"></i><b>${esc(N(x * 100))}</b></span>`);
 
 /** Tautan ke /model-keuangan dengan parameter proyek terisi (model bisnis IPP, harga patokan, kapasitas, provinsi, faktor lokasi, skala biaya). */

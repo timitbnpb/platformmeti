@@ -24,7 +24,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   } else {
     const komponen = baca('public/data/dagang_komponen.json');
     const orgIds = new Set(baca('public/data/organisasi.json').baris.map((o) => o.id));
-    const d = bangun({ komponen, insentif: baca('public/data/insentif_fiskal.json'), orgIds, tanggal: komponen.dibangun_pada });
+    const d = bangun({ komponen, jalur: baca('public/data/jalur_dagang.json'), insentif: baca('public/data/insentif_fiskal.json'), orgIds, tanggal: '2026-11-08' }); // tanggal periksa butir tanpa tanggal sendiri
+    d.dibangun_pada = komponen.dibangun_pada;
     if (d.ditolak.length) console.error('ditolak', JSON.stringify(d.ditolak));
     fs.mkdirSync(AKAR + 'public/data/global/', { recursive: true });
     fs.writeFileSync(AKAR + 'public/data/global/kebijakan_dagang.json', JSON.stringify(d) + '\n');

@@ -9,7 +9,7 @@ import { pasang, bacaPelengkap } from '../pipa/pelengkap.mjs';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, f), 'utf-8'));
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-12-25').slice(10);
 const pct = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : null);
 
 export function bangun() {

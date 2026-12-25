@@ -8,7 +8,7 @@ import { tipHtml, tabel, batangSvg, kolomSvg, legendaHtml } from "/info_hijau.js
 export { t, ada, tanggal, ex, bukti, luar, bendera, namaNegara, negaraSel, logoHtml, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, cariSumber, tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan, tipHtml, tabel, batangSvg, kolomSvg, legendaHtml };
 
 export const H = {};
-const BERKAS = { h2: "hidrogen.json", enb: "energi_baru.json", lain: "global/pemasok_lain.json", proyek: "proyek.json", atlas: "global/potensi_atlas.json", bb: "biaya_bangun.json", pi: "pendanaan_internasional.json", org: "organisasi.json" };
+const BERKAS = { h2: "hidrogen.json", enb: "energi_baru.json", lain: "global/pemasok_lain.json", proyek: "proyek.json", atlas: "global/potensi_atlas.json", bb: "biaya_bangun.json", pi: "pendanaan_internasional.json", org: "organisasi_ringkas.json" };
 export async function muat() {
   await Promise.all(Object.entries(BERKAS).map(async ([k, f]) => { try { const r = await fetch("/data/" + f, { credentials: "same-origin" }); H[k] = r.ok ? await r.json() : null; } catch { H[k] = null; } }));
   R.orgAda = new Set((H.org?.baris || []).map((b) => b.id));

@@ -10,3 +10,5 @@ eu.svg dan no.svg: ditambah 8 Nov 2026 dari flag-icons 7.2.3 (MIT) untuk tab Pen
 | pt.svg, at.svg, ch.svg | flag-icons 7.2.3 (MIT), cdn.jsdelivr.net, 8 Nov 2026 |
 
 Ditambah 8 Nov 2026 untuk /harga-komponen (negara asal dan tujuan impor-ekspor), dari flag-icons 7.2.3 (MIT), cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/<iso2>.svg, disimpan lokal, tanpa elemen `<script>`: af, ar, at, be, bg, bj, bo, bz, ch, cl, cm, cz, dj, ee, et, fj, ge, gr, hr, hu, ie, jo, ki, kw, kz, lt, lu, mo, mv, mx, mz, om, pg, pl, pt, py, ro, sb, sh, sk, sv, tk, ua, ug, vg, ws, ye.
+
+co.svg, ml.svg, zm.svg, zw.svg: digambar sendiri (bendera sederhana, 25 Des 2026), mitra dagang 2025; lambang burung dan elang tidak digambar.

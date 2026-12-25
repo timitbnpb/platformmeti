@@ -2,13 +2,14 @@
    Luas dan tumpang tindih = perkiraan raster (Hipotesis). Berkas besar (geojson) dimuat saat exhibit terlihat. */
 import { esc, ikon } from "/inti/umum.js";
 import { t } from "/i18n.js";
+import { muatTeks, tt } from "/info_kerangka.js";
 import { exHtml, sumberHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { geoProvinsi, rapikanPeta } from "/inti/peta_indonesia.js";
 import { muatMapLibre } from "/inti/maplibre.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
-import { WARNA, muatJson, fmt, warna, pilLapis, pasangCss } from "/klaim_lahan_ui.js";
+import { WARNA, muatJson, fmt, warna, pilLapis as pilLapisHtml, pasangCss } from "/klaim_lahan_ui.js";
 
 const LAPIS_TAMPIL = ["hti", "hph", "sawit", "mangrove", "lindung", "produksi", "adat"];
 const GRUP = { konsesi: { geo: "lahan_konsesi", ids: ["hti", "hph", "re", "sawit"] }, mangrove: { geo: "lahan_mangrove", ids: ["mangrove"] }, hutan: { geo: "lahan_hutan", ids: ["lindung", "produksi"] } };
@@ -20,17 +21,19 @@ export async function isiKlaim(p) {
   const el = document.getElementById("wp-klaim"); if (!el) return;
   try {
     pasangCss();
+    await muatTeks("wilayah").catch(() => {});
     const K = await muatJson("/data/klaim_lahan.json"), P = K.provinsi[p.kode];
     if (!P) { el.remove(); return; }
-    const proy = K.proyek.filter((x) => x.prov === p.kode);
-    const ubin = LAPIS_TAMPIL.map((id) => `<div class="kl2-u">${pilLapis(id)}<b>${P.ha[id] ? fmt(P.ha[id]) : "-"}</b><small>${esc(t("kl2.ha"))}</small></div>`).join("");
+    const proy = K.proyek.filter((x) => x.prov === p.kode).sort((a, b) => !!a.tak_dinilai - !!b.tak_dinilai);
+    const takNilai = P.ebt_tak_dinilai ? " " + tt("wil.klaim.tak_nilai", { n: fmt(P.ebt_tak_dinilai), total: fmt(P.ebt) }) : "";
+    const ubin = LAPIS_TAMPIL.map((id) => `<div class="kl2-u">${pilLapisHtml(id)}<b>${P.ha[id] ? fmt(P.ha[id]) : "-"}</b><small>${esc(t("kl2.ha"))}</small></div>`).join("");
     const nTum = Object.values(P.tumpang).reduce((a, b) => a + b, 0), konsesiHa = (P.ha.hti || 0) + (P.ha.hph || 0) + (P.ha.sawit || 0);
-    const peng = P.pengklaim.length ? P.pengklaim.map((x, i) => `<div class="kl2-baris"><span class="kl2-no">${i + 1}</span><span class="kl2-nm"><b>${x.org ? (logoOrgSatu(x.org, x.nama) ? `<img src="${esc(logoOrgSatu(x.org, x.nama))}" alt="" loading="lazy">` : "") : ""}${esc(x.nama.replace(/\s+/g, " ").trim())}</b><span>${pilLapis(x.jenis)}</span></span><span class="kl2-ha">${fmt(x.ha)} ${esc(t("kl2.ha"))}</span></div>`).join("") : `<p class="kl2-kos">-</p>`;
-    const tum = Object.entries(P.tumpang).sort((a, b) => b[1] - a[1]).map(([k, v]) => { const [a, b] = k.split("+"); return `<div class="kl2-pas"><span>${pilLapis(a)} <span class="kl2-x">&times;</span> ${pilLapis(b)}</span><b class="kl2-ha">${fmt(v)} ${esc(t("kl2.ha"))}</b></div>`; }).join("") || `<p class="kl2-kos">${esc(t("kl2.tum_kosong"))}</p>`;
-    const pr = proy.length ? proy.slice(0, 12).map((x) => `<div class="kl2-pas"><span><b>${esc(x.nama)}</b><br><small class="kl2-x">${esc(t(x.jenis === "karbon" ? "kl2.jenis_karbon" : "kl2.jenis_ebt"))}${x.kab ? " - " + esc(K.kabupaten[x.kab]?.nama || "") : ""}</small></span><span>${Object.keys(x.hit).length ? Object.entries(x.hit).slice(0, 3).map(([k, v]) => pilLapis(k)).join(" ") : '<span class="kl2-x">-</span>'}</span></div>`).join("") : `<p class="kl2-kos">${esc(t("kl2.proyek_kosong"))}</p>`;
+    const peng = P.pengklaim.length ? P.pengklaim.map((x, i) => `<div class="kl2-baris"><span class="kl2-no">${i + 1}</span><span class="kl2-nm"><b>${x.org ? (logoOrgSatu(x.org, x.nama) ? `<img src="${esc(logoOrgSatu(x.org, x.nama))}" alt="" loading="lazy">` : "") : ""}${esc(x.nama.replace(/\s+/g, " ").trim())}</b><span>${pilLapisHtml(x.jenis)}</span></span><span class="kl2-ha">${fmt(x.ha)} ${esc(t("kl2.ha"))}</span></div>`).join("") : `<p class="kl2-kos">-</p>`;
+    const tum = Object.entries(P.tumpang).sort((a, b) => b[1] - a[1]).map(([k, v]) => { const [a, b] = k.split("+"); return `<div class="kl2-pas"><span>${pilLapisHtml(a)} <span class="kl2-x">&times;</span> ${pilLapisHtml(b)}</span><b class="kl2-ha">${fmt(v)} ${esc(t("kl2.ha"))}</b></div>`; }).join("") || `<p class="kl2-kos">${esc(t("kl2.tum_kosong"))}</p>`;
+    const pr = proy.length ? proy.slice(0, 12).map((x) => `<div class="kl2-pas"><span><b>${esc(x.nama)}</b><br><small class="kl2-x">${esc(t(x.jenis === "karbon" ? "kl2.jenis_karbon" : "kl2.jenis_ebt"))}${x.kab ? " - " + esc(K.kabupaten[x.kab]?.nama || "") : ""}</small></span><span>${x.tak_dinilai ? `<small class="kl2-x">${esc(tt("wil.klaim.lokasi"))}</small>` : Object.keys(x.hit).length ? Object.entries(x.hit).slice(0, 3).map(([k, v]) => pilLapisHtml(k)).join(" ") : '<span class="kl2-x">-</span>'}</span></div>`).join("") : `<p class="kl2-kos">${esc(t("kl2.proyek_kosong"))}</p>`;
     const sumber = K.status.filter((s) => s.sumber || s.alasan).map((s) => `<p><b>${esc(t("kl2.l." + (s.id === "ps" || s.id === "tambang" ? s.id : s.id)))}</b>: ${esc(s.sumber || s.alasan)}${s.lisensi ? " (" + esc(s.lisensi) + ")" : ""}</p>`).join("") + `<p>${esc(K.metode.catatan)}</p>`;
     const seg = Object.keys(GRUP).map((g, i) => `<button type="button" data-g="${g}" aria-pressed="${g !== "hutan"}">${esc(t("kl2.g." + g))}</button>`).join("");
-    el.outerHTML = exHtml({ id: "klaim", ikon: "peta", topik: t("kl2.ey"), judulHtml: hlHtml("kl2.j", fmt(konsesiHa), { nama: p.nama }), subHtml: `${esc(t("kl2.sub", { karbon: P.karbon, ebt: P.ebt, tum: fmt(nTum) }))} <span class="kl2-hip">${esc(t("kl2.hip"))}</span>`, aksiHtml: aksiHtml({ csv: false }) + sumberHtml(sumber, t("jm.sumber")),
+    el.outerHTML = exHtml({ id: "klaim", ikon: "peta", topik: t("kl2.ey"), judulHtml: hlHtml("kl2.j", fmt(konsesiHa), { nama: p.nama }), subHtml: `${esc(t("kl2.sub", { karbon: P.karbon, ebt: P.ebt, tum: fmt(nTum) }) + takNilai)} <span class="kl2-hip">${esc(t("kl2.hip"))}</span>`, aksiHtml: aksiHtml({ csv: false }) + sumberHtml(sumber, t("jm.sumber")),
       isiHtml: `<div class="kl2-ubin">${ubin}</div><div class="kl2-seg" role="group" aria-label="${esc(t("kl2.g.judul"))}">${seg}</div>
       <div class="kl2-peta-w" id="kl2-pw"><div class="kl2-peta" id="kl2-peta"></div><aside class="kl2-panel" id="kl2-panel"><h3>${esc(t("kl2.peng"))}</h3>${peng}</aside></div>
       <div class="kl2-dua"><section class="kl2-kartu"><h3>${ikon("banding", 18)}${esc(t("kl2.tum"))}</h3>${tum}</section><section class="kl2-kartu"><h3>${ikon("proyek", 18)}${esc(t("kl2.proyek"))} (${proy.length})</h3>${pr}</section></div>` });
@@ -62,7 +65,7 @@ async function bukaPeta(p, K, proy) {
         peta.addSource(gr, { type: "geojson", data: d });
         peta.addLayer({ id: gr + "-isi", type: "fill", source: gr, paint: { "fill-color": warnaMatch, "fill-opacity": gr === "hutan" ? 0.22 : 0.4 } }, "prov");
         peta.addLayer({ id: gr + "-gr", type: "line", source: gr, paint: { "line-color": warnaMatch, "line-width": 0.8, "line-opacity": 0.8 } }, "prov");
-        peta.on("click", gr + "-isi", (e) => { const s = e.features[0].properties, j = s.j; new maplibregl.Popup({ maxWidth: "280px" }).setLngLat(e.lngLat).setHTML(`<div class="kl2-pop"><b>${esc(s.n || t("kl2.l." + j))}</b>${pilLapis(j)}${s.ha ? `<span>${esc(fmt(s.ha))} ${esc(t("kl2.ha"))} (${esc(t("kl2.atribut"))})</span>` : ""}</div>`).addTo(peta); });
+        peta.on("click", gr + "-isi", (e) => { const s = e.features[0].properties, j = s.j; new maplibregl.Popup({ maxWidth: "280px" }).setLngLat(e.lngLat).setHTML(`<div class="kl2-pop"><b>${esc(s.n || t("kl2.l." + j))}</b>${pilLapisHtml(j)}${s.ha ? `<span>${esc(fmt(s.ha))} ${esc(t("kl2.ha"))} (${esc(t("kl2.atribut"))})</span>` : ""}</div>`).addTo(peta); });
         peta.on("mouseenter", gr + "-isi", () => { peta.getCanvas().style.cursor = "pointer"; }); peta.on("mouseleave", gr + "-isi", () => { peta.getCanvas().style.cursor = ""; });
       };
       const tampil = (gr, on) => { if (!peta.getSource(gr)) return; for (const s of ["-isi", "-gr"]) peta.setLayoutProperty(gr + s, "visibility", on ? "visible" : "none"); };

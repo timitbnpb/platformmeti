@@ -1,0 +1,65 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0066",
+   "isi": {
+    "cod_terbaru": 2027,
+    "cod_jenis": "perkiraan"
+   },
+   "ganti": [
+    "cod_terbaru",
+    "cod_jenis"
+   ],
+   "sumber": {
+    "cod_terbaru": "https://investortrust.id/business/122472/plta-batang-toru-ditargetkan-cod-1-januari-2027-pasok-listrik-510-mw-ke-sumatra",
+    "cod_jenis": "https://investortrust.id/business/122472/plta-batang-toru-ditargetkan-cod-1-januari-2027-pasok-listrik-510-mw-ke-sumatra"
+   }
+  },
+  {
+   "id": "pj_0339",
+   "isi": {
+    "cod_terbaru": 2027,
+    "cod_jenis": "perkiraan"
+   },
+   "ganti": [
+    "cod_terbaru",
+    "cod_jenis"
+   ],
+   "sumber": {
+    "cod_terbaru": "https://listrikindonesia.com/detail/21042/plts-terapung-saguling-sudah-47-persen-ditargetkan-beroperasi-april-2027",
+    "cod_jenis": "https://listrikindonesia.com/detail/21042/plts-terapung-saguling-sudah-47-persen-ditargetkan-beroperasi-april-2027"
+   }
+  },
+  {
+   "id": "gem_solar_L100000801387",
+   "isi": {
+    "cod_terbaru": 2027,
+    "cod_jenis": "perkiraan"
+   },
+   "ganti": [
+    "cod_terbaru",
+    "cod_jenis"
+   ],
+   "sumber": {
+    "cod_terbaru": "https://lestari.kompas.com/read/2025/01/21/070000786/ditarget-beroperasi-2027-plts-terapung-danau-singkarak-terbesar-di-sumatera",
+    "cod_jenis": "https://lestari.kompas.com/read/2025/01/21/070000786/ditarget-beroperasi-2027-plts-terapung-danau-singkarak-terbesar-di-sumatera"
+   }
+  },
+  {
+   "id": "pj_0341",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN Indonesia Power",
+     "org_id": "p_5a2e7d0c63",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.plnindonesiapower.co.id/news/pln-indonesia-power-dukung-percepatan-energi-surya-melalui-program-plts-100-gwp"
+   }
+  }
+ ]
+}

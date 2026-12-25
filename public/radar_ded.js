@@ -5,8 +5,9 @@ import { esc, nanti, ikon } from "/inti/umum.js";
 import { exHtml, sumberHtml, pilihHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { batang } from "/grafik.js";
-import { hemat, ASUMSI, tingkatPrioritas } from "/radar_rumus.js";
+import { batang, garis } from "/grafik.js";
+import { muatTeks, tt } from "/info_kerangka.js";
+import { hemat, hargaImpas, ASUMSI, tingkatPrioritas } from "/radar_rumus.js";
 import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
@@ -19,11 +20,12 @@ const ringkas = (x) => (Math.abs(x) >= 1000 ? `Rp${N(x / 1000, 1)} ${t("rd2.d.pT
 const miliar = (x) => (Math.abs(x) >= 1000 ? `${N(x / 1000, 1)} ${t("rd2.d.triliun")}` : `${N(x, 1)} ${t("rd2.d.miliar")}`);
 
 let D, isi;
-const S = { s: 0.5, sk: "dasar", uk: "bbm", ua: -1, hal: 1 };
+const S = { s: 0.5, sk: "dasar", uk: "bbm", ua: -1, hal: 1, h: null };
+const hargaL = () => S.h ?? D.harga_solar.rp_per_liter;
 
 function hitung(b) {
   if (!b.pltd_gwh) return null;
-  return hemat({ pltdGwh: b.pltd_gwh, s: S.s, hargaL: D.harga_solar.rp_per_liter, skenario: S.sk, pvout: b.pvout });
+  return hemat({ pltdGwh: b.pltd_gwh, s: S.s, hargaL: hargaL(), skenario: S.sk, pvout: b.pvout });
 }
 const rows = () => D.baris.filter((b) => b.pltd_gwh).map((b) => ({ b, h: hitung(b) }));
 function urut() {
@@ -35,7 +37,8 @@ function kerangka() {
   const seg = (nama, daftar, aktif, lab) => `<div class="rd2-seg-blok"><span class="rd2-seg-j">${esc(t(lab))}</span><div class="jm-pel-seg rd2-seg3" role="group" aria-label="${esc(t(lab))}">${daftar.map(([v, teks, ik]) => `<button type="button" class="jm-kl-tb" data-${nama}="${esc(v)}" aria-pressed="${String(aktif) === String(v)}">${ikon(ik, 20)}<span>${esc(teks)}</span></button>`).join("")}</div></div>`;
   isi.innerHTML = `
   <div id="dedAsumsi">${exHtml({ id: "exDedKontrol", ikon: "kalkulator", topik: t("rd2.d.ex.kontrol"), judulHtml: esc(t("rd2.d.ex.kontrol.j")), subHtml: `${esc(t("rd2.d.ex.kontrol.s", { dex: N(D.harga_solar.rp_per_liter), sfc: N(ASUMSI.sfc_l_kwh, 2), kurs: N(ASUMSI.kurs) }))} ${hipPil()}`, aksiHtml: sumberHtml(`${D.harga_solar.label ? `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span> ` : ""}${esc(D.harga_solar.produk)} ${esc(D.harga_solar.wilayah)}${D.harga_solar.berlaku_sejak ? `, ${esc(t("rd2.d.sejak"))} ${esc(D.harga_solar.berlaku_sejak)}` : ""}<br>${D.sumber.map((x) => esc(x.judul)).join("<br>")}`),
-    isiHtml: seg("s", ASUMSI.pangsa.map((p) => [p, `${N(p * 100)}%`, "petir"]), S.s, "rd2.d.pangsa") + seg("sk", Object.keys(ASUMSI.biaya_sen_usd_kwh).map((k) => [k, `${t("rd2.d.sk." + k)} (${N(ASUMSI.biaya_sen_usd_kwh[k])} ${t("rd2.d.sen")})`, "tek-surya"]), S.sk, "rd2.d.skenario") })}</div>
+    isiHtml: seg("s", ASUMSI.pangsa.map((p) => [p, `${N(p * 100)}%`, "petir"]), S.s, "rd2.d.pangsa") + seg("sk", Object.keys(ASUMSI.biaya_sen_usd_kwh).map((k) => [k, `${t("rd2.d.sk." + k)} (${N(ASUMSI.biaya_sen_usd_kwh[k])} ${t("rd2.d.sen")})`, "tek-surya"]), S.sk, "rd2.d.skenario") + `<label class="rd2-seg-blok"><span class="rd2-seg-j">${esc(tt("wil.impas.geser"))}: <output id="dedHargaV">Rp${esc(N(hargaL()))}</output></span><input type="range" id="dedHarga" min="10000" max="20000" step="500" value="${Number(hargaL())}"></label>` })}</div>
+  <div id="dedImpas">${exHtml({ id: "exDedImpas", ikon: "grafik", topik: "", judulHtml: "", isiHtml: `<div id="dedImpasIsi"></div>` })}</div>
   <div id="dedGrafik">${exHtml({ id: "exDedGrafik", ikon: "grafik", topik: "", judulHtml: "", isiHtml: `<div id="dedBatang"></div>` })}</div>
   <div id="dedBpp">${exHtml({ id: "exDedBpp", ikon: "tag", topik: "", judulHtml: "", isiHtml: `<div id="dedBppIsi"></div>` })}</div>
   <div id="dedTabel">${exHtml({ id: "exDedTabel", ikon: "tabel", topik: "", judulHtml: "", isiHtml: `<div id="dedTabelIsi"></div>` })}</div>
@@ -65,6 +68,18 @@ function bpp() {
   $("dedBppIsi").querySelectorAll("rect.jm-gf-sorot title, rect.jm-gf-abu title").forEach((ti, i) => { const x = l[i]; if (x) ti.textContent = `${x.nama}, ${x.provinsi}: ${t("rd2.d.tip.bpp", { bpp: N(x.bpp_rp_kwh), p: N((x.bpp_rp_kwh / 1027.7 - 1) * 100) })}`; });
 }
 
+/* Titik impas: nilai solar yang dihemat (naik mengikuti harga) lawan biaya PLTS + baterai (tetap, tiga skenario), seluruh PLTD pada pangsa terpilih. */
+function impas() {
+  const gwh = D.baris.reduce((a, b) => a + (b.pltd_gwh || 0), 0), harga = Array.from({ length: 11 }, (_, i) => 10000 + i * 1000);
+  const T = (h, sk) => hemat({ pltdGwh: gwh, s: S.s, hargaL: h, skenario: sk });
+  const bersih = T(hargaL(), S.sk).bersih_miliar;
+  kepala("dedImpas", { ikon: "grafik", topik: tt("wil.impas.ey"), judulHtml: esc(tt("wil.impas.j", { sen: N(ASUMSI.biaya_sen_usd_kwh[S.sk]), impas: N(Math.round(hargaImpas(S.sk) / 50) * 50) })), subHtml: `${esc(tt("wil.impas.s", { harga: N(hargaL()), hasil: miliar(Math.abs(bersih)), arah: tt(bersih >= 0 ? "wil.impas.hemat" : "wil.impas.rugi"), s: N(S.s * 100) }))} ${hipPil()}`, aksiHtml: src() });
+  $("dedImpasIsi").innerHTML = garis(harga.map((h) => `Rp${N(h / 1000)} ${tt("wil.impas.ribu")}`), [
+    { nama: tt("wil.impas.solar"), v: harga.map((h) => T(h, S.sk).bbm_miliar / 1000), sorot: true },
+    ...Object.keys(ASUMSI.biaya_sen_usd_kwh).map((sk) => ({ nama: `${N(ASUMSI.biaya_sen_usd_kwh[sk])} ${t("rd2.d.sen")}`, v: harga.map((h) => T(h, sk).biaya_miliar / 1000) })),
+  ], { d: 1, label: tt("wil.impas.ey") }) + `<p class="jm-bantu">${esc(tt("wil.impas.sumbu"))}</p>`;
+}
+
 const KOL = [["prov", "rd2.d.c.prov", ""], ["pltd", "rd2.d.c.pltd", "MW"], ["pangsa", "rd2.d.c.pangsa", "%"], ["bpp", "rd2.d.c.bpp", "Rp/kWh"], ["bbm", "rd2.d.c.bbm", "rd2.d.miliar"], ["bersih", "rd2.d.c.bersih", "rd2.d.miliar"], ["mwp", "rd2.d.c.mwp", "MWp"], ["prio", "rd2.d.c.prio", ""]];
 function tabel() {
   const semua = urut(), maks = Math.max(1, Math.ceil(semua.length / PER));
@@ -87,9 +102,13 @@ function metode() {
       <section><h3>${ikon("analisis", 16)}<span>${esc(t("rd2.d.metode.prio"))}</span></h3><p class="rd2-p">${esc(t("rd2.d.prio.cara"))}</p><ul class="rd2-bobot">${Object.entries(D.bobot_prioritas).map(([id, w]) => `<li><b>${esc(t("rd2.d.b." + id))}</b><span>${esc(N(w * 100))}%</span></li>`).join("")}</ul></section>
       <section><h3>${ikon("peringatan", 16)}<span>${esc(t("rd2.metode.celah"))}</span></h3><ul class="rd2-celah">${D.celah.map((c, i) => `<li>${ikon("info", 14)}<span>${esc(t("rd2.d.celah." + (i + 1)))}</span></li>`).join("")}</ul></section></div>` });
 }
-function segarkan() { grafik(); tabel(); }
+function segarkan() { grafik(); impas(); tabel(); }
 let terpasang = false;
 function pasang() {
+  isi.addEventListener("input", (e) => {
+    if (e.target.id !== "dedHarga") return;
+    S.h = +e.target.value; S.hal = 1; $("dedHargaV").textContent = `Rp${N(S.h)}`; nanti(segarkan);
+  });
   isi.addEventListener("click", (e) => {
     const a = e.target.closest("[data-s],[data-sk]");
     if (a) {
@@ -111,7 +130,8 @@ function pasang() {
   }, true);
   document.addEventListener("jm:bahasa", () => nanti(() => { kerangka(); metode(); bpp(); segarkan(); }));
 }
-export function mulai(data) {
+export async function mulai(data) {
+  await muatTeks("wilayah");
   isi = $("rdDedIsi"); D = data;
   if (!terpasang) { terpasang = true; pasang(); }
   kerangka(); metode(); bpp(); segarkan();

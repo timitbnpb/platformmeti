@@ -2,7 +2,7 @@
    lapisan /data/geo/risiko_{hutan,gambut,adat}.geojson (dimuat saat dinyalakan) dan /img/risiko/bahaya_multi.png (InaRISK).
    Peta panas isu kebijakan per teknologi di risiko_kebijakan.js.
    INP: saringan menyalakan chrome seketika, peta, grafik, tabel menyusul lewat nanti(). */
-import { t, angka } from "/i18n.js";
+import { t, angka, bahasaData } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
@@ -43,7 +43,8 @@ await mulaiHalaman();
 siapTautan("org");
 const isi = $("rsIsi");
 isi.innerHTML = hantuHtml(6);
-let D, SEMUA;
+let D, SEMUA, TEKS = null; // kalimat cakupan (teks_portofolio.json); gagal = tidak tampil
+fetch("/data/teks_portofolio.json").then((r) => r.json()).then((x) => { TEKS = x; if (SEMUA) gambarCakupan(); }).catch(() => {});
 try {
   D = await fetch("/data/risiko_proyek.json", { credentials: "same-origin" }).then((r) => { if (!r.ok) throw new Error("data"); return r.json(); });
 } catch (e) {
@@ -126,7 +127,15 @@ function gambarKepala() {
     lapis("tek-listrik", "gambut", (c) => c.v >= 50, "rs3.kh.gambut"),
   ]);
 }
+function gambarCakupan() {
+  const p = D.meta.pipa, teks = TEKS && (TEKS[bahasaData()] || TEKS.id)["risiko.cakupan"], kh = document.querySelector("#judul + .jm-kh-lead");
+  if (!p || !teks || !kh) return;
+  let el = document.getElementById("rsCakupan");
+  if (!el) { el = Object.assign(document.createElement("p"), { id: "rsCakupan", className: "jm-bantu" }); kh.after(el); }
+  el.textContent = teks.replace("{a}", N(p.dinilai)).replace("{n}", N(p.n)).replace("{sisa}", N(p.n - p.dinilai));
+}
 function gambarSemua() {
+  gambarCakupan();
   const rows = terpilih();
   $("rsHapus").hidden = !(S.q || S.tek || S.st || S.kelas);
   judulEx("rs-saring", hlHtml("rs3.ex.saring.j", N(rows.length)), esc(t("rs3.ex.saring.s", { mw: N(jumlahMw(rows)) })));

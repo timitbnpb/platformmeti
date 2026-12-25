@@ -10,6 +10,9 @@ import { num, pil, saatBahasa, tampilGalat, muatData, sumberLipat, amanUrl } fro
 import { nt, pilSt, des } from "/target_format.js";
 import { dumbbell } from "/grafik.js";
 import { ruedBanding } from "/asean_banding_hitung.js";
+import { legTumpukHtml, tumpukTegakHtml, warnai } from "/proyek_grafik.js";
+import { lipatan } from "/inti/lipatan_porto.js";
+import { codBernama } from "/inti/portofolio_proyek.js";
 
 const $ = (id) => document.getElementById(id);
 const D = {};
@@ -169,6 +172,20 @@ function tabelRued() {
   return `<div class="jm-gulir"><table class="jm-tabel tg-tabel"><colgroup><col class="tg-c1"><col><col><col><col class="tg-c5"><col></colgroup><thead><tr>${kep}</tr></thead><tbody>${baris}</tbody></table></div>`;
 }
 
+/* proyek bernama per tahun COD lawan kebutuhan tambahan RUPTL (lipatan, data diambil saat dibuka) */
+const TOKEN_TEK = { surya: "--tp-surya", bayu: "--tp-bayu", hidro: "--tp-hidro", "panas-bumi": "--tp-panas", bioenergi: "--tp-bio", "biomassa-sampah": "--tp-sampah" };
+function gambarCodBernama(tt, terpadu, target) {
+  const d = codBernama(terpadu), c = target.celah.find((x) => x.target_id === "ruptl-2034-kapasitas");
+  const gw = (v) => num(v / 1000, 1), akhir = d.kolom.at(-1);
+  const labTek = (k) => (TOKEN_TEK[k] ? t("pj.tek." + k) : tt("cod.lain"));
+  const bagian = (tek, label) => Object.entries(tek).map(([k, v]) => ({ token: TOKEN_TEK[k] || "--ink2", v, tip: `${label}, ${labTek(k)}: ${num(v, 0)} MW` }));
+  const kolom = d.kolom.map((x, i) => { const label = i ? String(x.tahun) : "≤" + x.tahun; return { label, total: x.total, teks: gw(x.total), bagian: bagian(x.tek, label), ref: c.per_tahun_mw * (x.tahun - c.tahun_awal + 1) }; });
+  kolom.push({ label: tt("cod.tanpa"), total: d.mwTanpa, teks: gw(d.mwTanpa), bagian: bagian(d.tanpa, tt("cod.tanpa")) });
+  const judul = tt("cod.j", { bernama: gw(akhir.total), akhir: akhir.tahun, perlu: gw(c.celah_mw) });
+  const tek = [...new Set([...Object.keys(akhir.tek), ...Object.keys(d.tanpa)])];
+  return `<h3>${esc(judul)}</h3>${legTumpukHtml(tek.map((k) => [TOKEN_TEK[k] || "--ink2", labTek(k)]))}${tumpukTegakHtml(kolom, judul, "MW", tt("cod.ref"))}<p class="jm-bantu">${esc(tt("cod.ket", { tanggal: tanggal(terpadu.dibangun_pada), awal: "≤" + d.tahunData, tanpa: gw(d.mwTanpa), sesudah: gw(d.sesudah), akhir: akhir.tahun }))} <a href="/proyek">${esc(tt("sumber"))}</a></p>`;
+}
+
 /* layar sempit: kolom label 17 huruf; nama lengkap tetap ada di tooltip */
 const pendek = (n) => n.replace(/^Nusa Tenggara/, "NT").replace(/^Kepulauan/, "Kep.").replace(/^(Sulawesi|Kalimantan|Sumatera)(?= )/, (m) => m.slice(0, 3) + ".");
 function grafikRued() {
@@ -198,6 +215,9 @@ function tampil() {
     exHtml({ id: "tgLj", ikon: "tautan", topik: t("tg2.lj.topik"), judulHtml: esc(t("tg2.lj.judul")), isiHtml: `<div class="tg-ljs">${lj.map(([h, n, dk, ik]) => `<a class="tg-lj-k" href="${h}"><span class="jm-kpi-ik">${ikon(ik, 20)}</span><b>${esc(t(n))}</b><small>${esc(t(dk))}</small></a>`).join("")}</div>` }) +
     `<dialog class="tg-modal" id="tgModal" aria-labelledby="tgMJ"></dialog>`;
   isiKisi();
+  const wadahCod = document.createElement("div");
+  $("tgTarget").after(wadahCod);
+  lipatan(wadahCod, "cod.ringkas", ["proyek_terpadu", "target"], gambarCodBernama, warnai);
   pasangUrutTabel($("tgRued"));
   aturTampil();
 }

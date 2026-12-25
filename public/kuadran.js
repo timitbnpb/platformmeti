@@ -9,6 +9,9 @@ import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import "/inti/tip_grafik.js";
+import { lipatan } from "/inti/lipatan_porto.js";
+import { portofolio } from "/inti/portofolio_proyek.js";
+import { legTumpukHtml, tumpukMendatarHtml, warnai } from "/proyek_grafik.js";
 
 const $ = (id) => document.getElementById(id);
 const KAM = { id: {}, en: {} };
@@ -265,6 +268,22 @@ function metode() {
     <ul class="kq-sum">${sumberHtml(D.sumber.map((s) => ({ judul: s.judul + (s.lisensi ? " (" + s.lisensi + ")" : ""), url: s.url, tanggal: s.rilis || s.tanggal })))}</ul>`;
 }
 
+/* ---------- portofolio pipeline dari proyek terpadu (lipatan, data diambil saat dibuka) ---------- */
+const ST_PORTO = [["beroperasi", "--ok"], ["konstruksi", "--warn"], ["izin", "--data5"], ["rencana", "--info"]];
+function gambarPorto(tt, terpadu) {
+  const d = portofolio(terpadu), mw = (v) => angka(Math.round(v));
+  if (!d.baris.length) return "";
+  const judul = tt("porto.j", { nama: d.baris[0].nama, mw: mw(d.baris[0].pipa) });
+  const baris = d.baris.map((b) => ({ label: ringkas(b.nama), teks: mw(b.total) + " MW", bagian: ST_PORTO.map(([s, token]) => ({ token, v: b.st[s] || 0, tip: `${b.nama}, ${tt("kat." + s)}: ${mw(b.st[s] || 0)} MW` })) }));
+  return `<h3>${esc(judul)}</h3>${legTumpukHtml(ST_PORTO.map(([s, token]) => [token, tt("kat." + s)]))}${tumpukMendatarHtml(baris, judul)}<p class="jm-bantu">${esc(tt("porto.ket", { tanggal: tgl(terpadu.dibangun_pada), ada: mw(d.mwBerpemilik), semua: mw(d.mwPipa) }))} <a href="/proyek">${esc(tt("sumber"))}</a></p>`;
+}
+function pasangPorto() {
+  document.head.append(Object.assign(document.createElement("link"), { rel: "stylesheet", href: "/grafik.css" }));
+  const wadah = document.createElement("div");
+  $("kqMetode").before(wadah);
+  lipatan(wadah, "porto.ringkas", ["proyek_terpadu"], gambarPorto, warnai);
+}
+
 /* ---------- peristiwa ---------- */
 function ubahChrome() { alat(); }
 function gambarUlang() { nanti(() => { plot(); tabel(); }); }
@@ -323,6 +342,7 @@ export async function pasang() {
   [S.x, S.y] = D.pasangan[0];
   lebar = $("kqPlotBungkus").clientWidth;
   semua();
+  pasangPorto();
   const id = new URL(location.href).searchParams.get("pemain");
   if (id && BYID.has(id)) nanti(() => buka(id));
   document.addEventListener("jm:bahasa", () => { semua(); if (S.id) buka(S.id); });

@@ -8,7 +8,7 @@ import { tabel } from "/info_hijau.js";
 export { t, ada, tanggal, ex, bukti, luar, bendera, namaNegara, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, logoHtml, tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan, tabel };
 
 export const B = {};
-const BERKAS = { pb: "panas_bumi.json", wkp: "wkp.json", pt: "proyek_terpadu.json", lain: "global/pemasok_lain.json", isu: "isu.json", reg: "regulasi.json", org: "organisasi.json", bb: "biaya_bangun.json" };
+const BERKAS = { pb: "panas_bumi.json", wkp: "wkp.json", pt: "proyek_terpadu.json", lain: "global/pemasok_lain.json", isu: "isu.json", reg: "regulasi.json", org: "organisasi_ringkas.json", bb: "biaya_bangun.json" };
 export async function muat() {
   await Promise.all(Object.entries(BERKAS).map(async ([k, f]) => { try { const r = await fetch("/data/" + f, { credentials: "same-origin" }); B[k] = r.ok ? await r.json() : null; } catch { B[k] = null; } }));
   R.orgAda = new Set((B.org?.baris || []).map((b) => b.id));

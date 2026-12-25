@@ -147,7 +147,7 @@ export const PUTARAN = [
     ],
     peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: ["plts-100gw"], regulasi_id: ["perpres-112-2022"],
     paket: [{ wilayah: "Sumatera", mw: 35 }, { wilayah: "Kalimantan", mw: 340 }, { wilayah: "Jawa", mw: 600 }, { wilayah: "Sulawesi", mw: 50 }, { wilayah: "Nusa Tenggara Barat", mw: 80 }, { wilayah: "Maluku dan Papua", mw: 120 }],
-    sumber_id: "s-kontan-giga1", tingkat_bukti: "media", catatan: "Hasil penawaran dan peserta belum ditemukan pada sumber terbuka sampai 8 November 2026." },
+    sumber_id: "s-kontan-giga1", tingkat_bukti: "media", catatan: "Hasil penawaran dan peserta belum ditemukan pada sumber terbuka sampai 25 Desember 2026." },
   { id: "lel_giga_hidro_sumatra", nama: "GIGA ONE Hydro: tahap pertama Sumatera baseload 350 MW (dari 1.800 MW)", kategori: "pln", penyelenggara: PLN, teknologi: "hidro", kapasitas_mw: 350, kapasitas_satuan: "MW", lokasi: L("Sumatera", []), skema: "tidak_dinyatakan", tahap: "pengumuman", tahun: 2026,
     riwayat: [{ tahap: "pengumuman", tanggal: "2026-08", presisi: "bulan", tentatif: true, catatan: "Direktur PLN menyebut tender diluncurkan 'pekan depan' (sekitar pekan 10 Agustus 2026). Sisa kapasitas ditahan sampai interkoneksi Sumatera-Jawa rampung.", sumber_id: "s-petro-sumatra" }],
     peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [],
@@ -179,7 +179,7 @@ export const PUTARAN = [
     riwayat: [{ tahap: "pengumuman", tanggal: "2026-08-26", presisi: "hari", catatan: "Bila penawaran tidak kompetitif atau swasta tidak berminat, pemerintah membangun lewat Danantara. Tarif, jadwal, dan biaya proyek tidak disebut.", sumber_id: "s-listrik-7plts" }],
     peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: ["pj_0335", "pj_0336", "pj_0337"], program_id: ["plts-100gw"], regulasi_id: [],
     paket: [{ wilayah: "Purwakarta (darat, lahan Bank Tanah)", mw: 69 }, { wilayah: "Jatiluhur (terapung)", mw: 1688 }, { wilayah: "Cirata (terapung)", mw: 1250 }, { wilayah: "Jatigede (terapung)", mw: 636 }, { wilayah: "Madura", mw: 605 }, { wilayah: "Gilimanuk", mw: 300 }, { wilayah: "Buleleng", mw: 118 }],
-    sumber_id: "s-listrik-7plts", tingkat_bukti: "media", catatan: "Cirata dan Jatigede dalam daftar ini juga disebut dalam perjanjian PLN-Masdar April 2025; hubungannya belum diumumkan. Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi." },
+    sumber_id: "s-listrik-7plts", tingkat_bukti: "media", catatan: "Cirata dan Jatigede dalam daftar ini juga disebut dalam perjanjian PLN-Masdar April 2025; hubungannya belum diumumkan. Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi. Pembanding: Kontan (20 Oktober 2026) menyebut enam proyek siap ditenderkan, total 4.548,92 MWp, tanpa Buleleng." },
 ];
 
 export const DPT = [

@@ -16,6 +16,18 @@ const lolosBerita = (j) => /^[0-9a-f]{10}$/.test(j.id);
 const prov2 = (k) => String(k).slice(0, 2);
 const urut = (a, b) => String(a).localeCompare(String(b));
 const koma = (n) => String(n).replace(".", ",");
+/** Aktif tanpa kabar 6 bulan menjadi mereda. Tanggal parsial dihitung sampai akhir periodenya; tanpa tanggal tidak diubah (layar melabelinya "belum ada kabar"). */
+export const PER_TANGGAL = '2026-12-25';
+export function statusKabar(status, kabar, per = PER_TANGGAL) {
+  const akhir = kabar.filter(Boolean).map((t) => String(t).length === 4 ? t + '-12-31' : String(t).length === 7 ? t + '-28' : String(t).slice(0, 10)).sort().at(-1);
+  const batas = new Date(per + 'T00:00:00Z'); batas.setUTCMonth(batas.getUTCMonth() - 6);
+  return status === 'aktif' && akhir && akhir < batas.toISOString().slice(0, 10) ? 'mereda' : status;
+}
+/** Posisi METI yang tercatat pada program yang dasar hukumnya memuat salah satu aturan isu ini; bukan posisi atas isunya. */
+export function posisiProgram(regIds, program, maks = 3) {
+  return program.filter((p) => p.posisi_meti?.length && (p.dasar_hukum || []).some((d) => regIds.includes(d.reg_id)))
+    .slice(0, maks).map((p) => ({ program_id: p.program_id, nama: p.nama, posisi: p.posisi_meti }));
+}
 
 /** Tanggal ISO parsial (YYYY, YYYY-MM, YYYY-MM-DD) dibandingkan sebagai teks setelah dilengkapi. */
 export const lengkapi = (t) => String(t).length === 4 ? t + '-01-01' : String(t).length === 7 ? t + '-01' : String(t);
@@ -126,6 +138,7 @@ export function bangun() {
   const tur = turunan({ prov, desa: baca('public/data/desa_energi_mandiri.json'), rued: baca('public/data/rued_capaian.json'), besar: baca('public/data/proyek_besar.json'), risiko: baca('public/data/risiko_proyek.json'), psel, proyekAda, regAda, kuratorProyek: new Set([...kuratorProyek].map((id) => id.replace(/^psel_/, ''))) });
   const kons = baca('public/data/konsultasi.json').baris;
   const berita = baca('public/data/berita.json').baris.filter(lolosBerita);
+  const program = baca('public/data/program_analisis.json').baris;
   const semua = [
     ...nas.isu.map((i) => normal(i, 'nasional')), ...dae.isu.map((i) => normal(i, 'daerah')),
     ...tur.map((i) => normal(i, 'daerah', true)),
@@ -139,8 +152,9 @@ export function bangun() {
     }
     i.berita_ids = i._kata.length ? berita.filter((b) => cocokBerita(i._kata, b.judul)).sort((a, b) => b.terbit.localeCompare(a.terbit)).slice(0, 8).map((b) => b.id) : [];
     delete i._kata; delete i._konsultasi;
-    // kabar terakhir sebelum tahun data: tidak lagi ditandai aktif
-    if (i.status === 'aktif' && i.terbaru && lengkapi(i.terbaru) < nas.tanggal_ambil.slice(0, 4) + '-01-01') i.status = 'mereda';
+    i.status = statusKabar(i.status, [i.terbaru, ...i.berita_ids.map((id) => berita.find((b) => b.id === id).terbit)]);
+    const pp = posisiProgram(i.regulasi_ids, program);
+    if (pp.length) i.posisi_program = pp;
   }
   // keterkaitan antarisu: proyek sama (kuat), atau regulasi sama
   for (const i of semua) {
@@ -152,7 +166,7 @@ export function bangun() {
   for (const i of semua) for (const k of i.prov) perProv[k] = (perProv[k] || 0) + 1;
   return {
     lapis: 'isu', dibangun_pada: nas.tanggal_ambil, tanggal_ambil: nas.tanggal_ambil, tingkat_bukti: 'media',
-    catatan: 'Ringkasan berparafrase. Isu turunan (auto) dihitung dari lapis data lain; klaim dukungan/penolakan warga berasal dari media dan bisa saling bertentangan. Isu tanpa kabar sejak awal tahun data ditandai Mereda.',
+    catatan: 'Ringkasan berparafrase. Isu turunan (auto) dihitung dari lapis data lain; klaim dukungan/penolakan warga berasal dari media dan bisa saling bertentangan. Isu aktif tanpa kabar 6 bulan ditandai Mereda.',
     meta: { jumlah: semua.length, nasional: semua.filter((i) => i.tingkat === 'nasional').length, daerah: semua.filter((i) => i.tingkat === 'daerah').length, auto: semua.filter((i) => i.auto).length, per_provinsi: Object.fromEntries(Object.entries(perProv).sort(([a], [b]) => urut(a, b))) },
     baris: semua.sort((a, b) => (a.tingkat === b.tingkat ? lengkapi(b.terbaru || '0') .localeCompare(lengkapi(a.terbaru || '0')) || urut(a.id, b.id) : a.tingkat === 'nasional' ? -1 : 1)),
   };

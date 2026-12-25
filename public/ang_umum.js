@@ -9,7 +9,7 @@ import { tabel, batangSvg, kolomSvg, tipHtml } from "/info_hijau.js";
 export { t, ada, tanggal, ex, bukti, luar, bendera, namaNegara, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, logoHtml, tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan, tabel, batangSvg, kolomSvg, tipHtml };
 
 export const B = {};
-const BERKAS = { ang: "angin.json", pt: "proyek_terpadu.json", ruptl: "ruptl.json", lain: "global/pemasok_lain.json", isu: "isu.json", reg: "regulasi.json", org: "organisasi.json", lel: "lelang.json", log: "global/logistik.json", atlas: "global/potensi_atlas.json", pel: "peluang.json", dk: "dagang_komponen.json", tb: "topik/bayu.json" };
+const BERKAS = { ang: "angin.json", pt: "proyek_terpadu.json", ruptl: "ruptl.json", lain: "global/pemasok_lain.json", isu: "isu.json", reg: "regulasi.json", org: "organisasi_ringkas.json", lel: "lelang.json", log: "global/logistik.json", atlas: "global/potensi_atlas.json", pel: "peluang.json", dk: "dagang_komponen.json", tb: "topik/bayu.json" };
 const janji = {};
 /** Muat berkas bernama (kunci BERKAS) sekali; gagal = null. Mengisi B dan R.orgAda. */
 export function muat(kunci) {

@@ -2246,7 +2246,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2007,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Yokohama",
+    "negara_iso2": "JP"
+   },
    "situs": null,
    "logo": null,
    "kapasitas": [],
@@ -4252,7 +4255,28 @@
    },
    "situs": "https://www.huasunsolar.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas produksi HJT 20 GW per tahun menurut situs perusahaan.",
+     "segmen": [
+      "wafer",
+      "sel",
+      "modul"
+     ],
+     "nilai": 20,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://www.huasunsolar.com/",
+     "sumber_judul": "Situs resmi Huasun",
+     "sumber_penerbit": "Huasun Energy",
+     "tanggal_terbit": null,
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -7029,7 +7053,26 @@
     "tanggal_periksa": "2026-11-08",
     "tingkat_bukti": "situs-sendiri"
    },
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas produksi tracker dan struktur di seluruh dunia mencapai 12 GW menurut situs perusahaan.",
+     "segmen": [
+      "tracker-mounting"
+     ],
+     "nilai": 12,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://pvhardware.com/en/about-us/our-story/",
+     "sumber_judul": "Our story",
+     "sumber_penerbit": "PV Hardware",
+     "tanggal_terbit": null,
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [
     {
      "kutipan": "Peringkat 4 pengapalan tracker dunia 2024.",
@@ -7730,7 +7773,44 @@
     "tanggal_periksa": "2026-11-08",
     "tingkat_bukti": "situs-sendiri"
    },
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas produksi inverter 9 GW per tahun menurut situs perusahaan.",
+     "segmen": [
+      "inverter-string"
+     ],
+     "nilai": 9,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://www.saj-electric.com/about",
+     "sumber_judul": "About SAJ",
+     "sumber_penerbit": "SAJ Electric",
+     "tanggal_terbit": null,
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    },
+    {
+     "kutipan": "Kapasitas produksi sistem penyimpanan energi 7,2 GWh per tahun menurut situs perusahaan.",
+     "segmen": [
+      "bess"
+     ],
+     "nilai": 7.2,
+     "satuan": "GWh/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://www.saj-electric.com/about",
+     "sumber_judul": "About SAJ",
+     "sumber_penerbit": "SAJ Electric",
+     "tanggal_terbit": null,
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -8130,7 +8210,26 @@
    "kantor_pusat": null,
    "situs": "https://www.seraphim-energy.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas produksi global 13 GW menurut situs perusahaan.",
+     "segmen": [
+      "modul"
+     ],
+     "nilai": 13,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://www.seraphim-energy.com/",
+     "sumber_judul": "Situs resmi Seraphim",
+     "sumber_penerbit": "Seraphim Solar",
+     "tanggal_terbit": null,
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],

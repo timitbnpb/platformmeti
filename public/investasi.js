@@ -11,7 +11,7 @@ import { exHtml, cariHtml, pilihHtml, hapusHtml, hitungHtml, sumberHtml, pasangU
 import { hlHtml, kabar } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { BOBOT, KELAS_UKURAN, AMBANG } from "/inti/investasi_rumus.js";
-import { KOMP, N, pct, rpkwh, usd, hipPil, pilTek, pilTahap, pilTingkat, skorHtml, lokasiHtml, pemilikHtml } from "/investasi_umum.js";
+import { muatTm, tm, KOMP, N, pct, rpkwh, usd, hipPil, pilTek, pilTahap, pilTingkat, skorHtml, lokasiHtml, pemilikHtml } from "/investasi_umum.js";
 import { lembarHtml, cetakHtml, bandingHtml } from "/investasi_lembar.js";
 
 const $ = (id) => document.getElementById(id);
@@ -62,7 +62,7 @@ const adaFilter = () => !!(S.q || S.tek || S.prov || S.ukuran || S.skor);
 function kartu(b) {
   const m = b.model, dipilih = S.banding.includes(b.id);
   const model = m.galat ? `<p class="iv-k-tanpa">${ikon("info", 16)}<span>${esc(t(m.galat.includes("tarif-ekspor") ? "iv.c.tanpa_tarif_ekspor" : "iv.c.tanpa_model"))}</span></p>`
-    : `<ul class="iv-k-model"><li><span>${esc(t("iv.c.irr"))}</span><b>${esc(pct(m.irr))}</b></li><li><span>${esc(t("iv.c.lcoe"))}</span><b>${esc(rpkwh(m.lcoe))}</b></li><li><span>${esc(t("iv.c.dana"))}</span><b>${esc(usd(m.capex_usd_juta))}</b></li></ul>`;
+    : `<ul class="iv-k-model"><li><span>${esc(t("iv.c.irr"))}</span><b>${esc(pct(m.irr))}</b>${m.irr_rentang ? `<small title="${esc(tm("md.irr_rentang"))}">${esc(tm("md.rentang", { a: pct(m.irr_rentang[0]), b: pct(m.irr_rentang[1]) }))}</small>` : ""}</li><li><span>${esc(t("iv.c.lcoe"))}</span><b>${esc(rpkwh(m.lcoe))}</b></li><li><span>${esc(t("iv.c.dana"))}</span><b>${esc(usd(m.capex_usd_juta))}</b></li></ul>`;
   return `<article class="iv-kartu jm-tek-${esc(b.tek)}" data-id="${esc(b.id)}"><header class="iv-k-hd"><span class="iv-k-pil">${pilTek(b.tek)}${pilTahap(b)}</span>
     <button type="button" class="iv-bd-tb" data-banding="${esc(b.id)}" aria-pressed="${dipilih}" title="${esc(t("iv.c.banding"))}">${ikon("banding", 16)}<span>${esc(t("iv.c.banding"))}</span></button></header>
     <h3 class="iv-k-j"><button type="button" class="iv-buka" data-lembar="${esc(b.id)}">${esc(b.nama)}</button></h3>
@@ -110,7 +110,7 @@ function kerangka() {
 
 function metode() {
   const kp = (k) => `<tr><td data-label="${esc(t("iv.col.komp"))}"><b>${esc(t("iv.kp." + k))}</b></td><td data-label="${esc(t("iv.col.bobot"))}" class="jm-num">${esc(N(BOBOT[k] * 100) + "%")}</td><td data-label="${esc(t("iv.col.cara"))}">${esc(t("iv.met.cara." + k))}</td></tr>`;
-  const ol = (p, n) => `<ol class="iv-cara">${Array.from({ length: n }, (_, i) => `<li>${esc(t(p + (i + 1)))}</li>`).join("")}</ol>`;
+  const ol = (p, n) => `<ol class="iv-cara">${Array.from({ length: n }, (_, i) => i + 1).map((i) => `<li>${esc(t(p + i))}</li>`).join("")}</ol>`;
   return exHtml({ id: "exMetode", ikon: "metode", topik: t("iv.met.ey"), judulHtml: esc(t("iv.met.j")), subHtml: hipPil(), aksiHtml: `<a class="jm-tbl" href="/metode#investasi">${ikon("metode", 16)}<span>${esc(t("iv.met.link"))}</span></a>`,
     isiHtml: `<div class="iv-met"><div>${ol("iv.cara", 4)}<p class="iv-cat">${esc(t("iv.cara.f1"))}</p></div>
       <div><div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap" data-urut="tidak"><thead><tr><th scope="col">${esc(t("iv.col.komp"))}</th><th scope="col" class="jm-num">${esc(t("iv.col.bobot"))}</th><th scope="col">${esc(t("iv.col.cara"))}</th></tr></thead><tbody>${KOMP.map(kp).join("")}</tbody></table></div></div></div>
@@ -213,6 +213,7 @@ try { D = await fetch("/data/investasi.json", { credentials: "same-origin" }).th
   isi.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
   throw new Error("data investasi");
 }
+await muatTm();
 CTX = { D, per: new Map(D.baris.map((b) => [b.id, b])), pn: new Map(D.pendana.map((p) => [p.id, p])) };
 bacaUrl();
 for (const k of ["banding"]) { const v = new URLSearchParams(location.search).get(k); if (v) S.banding = v.split(",").filter((id) => CTX.per.has(id)).slice(0, MAKS_BANDING); }

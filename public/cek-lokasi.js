@@ -2,6 +2,7 @@
    (geo/provinsi, geo/gardu, geo/transmisi, data/geo/*.geojson, img/risiko/bahaya_multi.png, potensi_atlas, lokasi_hijau, radar_kabupaten, proyek).
    Geometri: inti/geo_titik.js; skor: cek_lokasi_hitung.js (Hipotesis, rumus di /metode#cek-lokasi).
    INP: peta, kolom, dan penanda berubah seketika; hitung berat (titik-dalam-poligon, jarak ke 2.700 saluran) menyusul lewat nanti(). */
+import { muatTeks, tt } from "/info_kerangka.js";
 import { t, angka } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, rupiah } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
@@ -172,13 +173,19 @@ function kartuWilayah(kode) {
      <div class="cl-kab"><p class="cl-fl">${esc(t("cl.kab.pilih"))}</p>${sel}<div id="clKabHasil" class="cl-kab-hasil"></div></div>`,
     tautan("/wilayah/" + kode, "wilayah", "cl.taut.wilayah") + tautan("/investasi?prov=" + kode + "#peluang", "kompas", "cl.taut.peluang"));
 }
-function kartuSumber(kode) {
-  const a = ATLAS_PROV.get(kode);
+/* PVOUT titik pusat kabupaten/kota terdekat di provinsi itu (angka yang sama dengan /radar dan /atlas); tanpa berkasnya: titik ibu kota provinsi. */
+const atlasKab = () => muat("atlaskab", async () => { await muatTeks("wilayah"); return ambil("/data/global/potensi_atlas.json"); });
+function atlasTerdekat(a, p, kode) {
+  const d = (b) => (b.titik.lat - p.lat) ** 2 + ((b.titik.lng - p.lng) * Math.cos((p.lat * Math.PI) / 180)) ** 2;
+  const k = (a?.baris ?? []).filter((b) => b.kode_provinsi === kode && b.surya).sort((x, y) => d(x) - d(y))[0];
+  return k ? { ...k.surya, kab: k.nama } : ATLAS_PROV.get(kode);
+}
+function kartuSumber(kode, a) {
   if (!a) return kartu("sumber", "tek-surya", t("cl.kom.sumber"), kosongKartu("cl.tanpa_data"), tautan("/surya?tab=dasar", "topik", "cl.taut.surya"));
   return kartu("sumber", "tek-surya", t("cl.kom.sumber"),
     `<p class="cl-angka"><b>${N(a.pvout_kwh_per_kwp_tahun)}</b><span>${esc(t("cl.sat.pvout"))}</span></p>
      <dl class="cl-d">${baris(t("cl.f.ghi"), N(a.ghi_kwh_per_m2_tahun) + " kWh/m2")}${baris(t("cl.f.sudut"), N(a.sudut_optimal_derajat) + " derajat")}${baris(t("cl.f.angin"), esc(t("cl.f.angin.tanpa")))}</dl>
-     <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.catatan.atlas"))}</span></p>`,
+     <p class="cl-bantu">${ikon("info", 14)}<span>${esc(a.kab ? tt("wil.cek.atlas", { kab: a.kab }) : t("cl.catatan.atlas"))}</span></p>`,
     tautan("/surya?tab=dasar", "topik", "cl.taut.surya") + tautan("/investasi#biaya", "kalkulator", "cl.taut.biaya"), buktiHtml("kajian"));
 }
 function kartuJaringan(j) {
@@ -266,11 +273,11 @@ async function hitung(jalan) {
   if (jalan !== S.jalan) return;
   if (!kode) { el.innerHTML = `<div class="cl-kosong">${ikon("peringatan", 28)}<p>${esc(t("cl.luar"))}</p></div>`; return; }
   el.innerHTML = [ex({ id: "clHasilDetail", ikon: "lokasi", topik: t("cl.ey.hasil"), judulHtml: hlHtml("cl.t.hasil", `${N(p.lat, 4)}, ${N(p.lng, 4)}`) + " " + est(), subHtml: esc(t("cl.s.hasil", { prov: NAMA_PROV.get(kode) })), isiHtml: `<div class="cl-grid" id="clGrid">${hantuHtml(3)}</div>` })].join("");
-  const [j, l, b, pj] = await Promise.all([jaringanDi(p), lahanDi(p), bahayaDi(p), proyekDi(p)]);
+  const [j, l, b, pj, ak] = await Promise.all([jaringanDi(p), lahanDi(p), bahayaDi(p), proyekDi(p), atlasKab()]);
   if (jalan !== S.jalan) return;
-  const lp = LH_PROV.get(kode), atlas = ATLAS_PROV.get(kode);
+  const lp = LH_PROV.get(kode), atlas = atlasTerdekat(ak, p, kode);
   const r = skorLokasi({ pvout: atlas?.pvout_kwh_per_kwp_tahun ?? null, jaringanKm: j.tercakup ? j.km : null, lahan: l.galat ? null : l.kelas, bahaya: b.galat ? null : b.indeks, bpp: lp?.bpp?.rp_kwh ?? null, bppSemua: BPP_SEMUA });
-  $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(kode), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
+  $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(kode, atlas), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
   el.insertAdjacentHTML("beforeend", kartuSkor(r, kode) + kartuInter(j));
   $("clInter").addEventListener("input", hitungInter);
   pasangPilih();

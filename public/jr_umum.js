@@ -9,7 +9,7 @@ export { t };
 export const D = {};
 const BERKAS = {
   m: "/data/jaringan_modul.json", riset: "/data/riset/jaringan.json", curt: "/data/riset/curtailment.json", ps: "/data/riset/pumped_storage_offshore.json",
-  ke: "/data/keandalan.json", pi: "/data/pendanaan_internasional.json", org: "/data/organisasi.json", lain: "/data/global/pemasok_lain.json",
+  ke: "/data/keandalan.json", pi: "/data/pendanaan_internasional.json", org: "/data/organisasi_ringkas.json", lain: "/data/global/pemasok_lain.json",
 };
 export async function muatSemua() {
   await Promise.all(Object.entries(BERKAS).map(async ([k, f]) => {
