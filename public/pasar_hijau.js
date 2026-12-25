@@ -43,6 +43,7 @@ function rangka() {
     km && ex({ id: "komitmen", ikon: "perisai", topik: t("km.ey"), judulHtml: hlHtml("km.judul", String(km.baris.length), { n: km.meta.sbti, r: km.meta.re100 }), subHtml: esc(t("km.sub")), csv: true,
       isiHtml: `<div id="tb-komitmen" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("km.catatan", { tgl: tanggal(km.dibangun_pada) }))}</p>${sumberLipat(km.sumber.map((s) => ({ sumber: s.penerbit, halaman: s.judul, url: s.url, tahun: s.tahun, tanggal: km.dibangun_pada })))}` }),
     ex({ id: "rec", ikon: "tag", topik: t("pm.ey.rec"), judulHtml: hlHtml("pm.t.rec", "6,43 TWh"), subHtml: esc(t("pm.s.rec")), isiHtml: `<ul>${d.rec.map((r) => `<li>${esc(t("pm.rec." + r.kunci))} <a class="ih-tautan" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.penerbit)}, ${esc(tanggal(r.tanggal))}</a></li>`).join("")}</ul>` }),
+    exHtml({ id: "wtp", ikon: "tag", tingkat: "h2", topik: t("rs.wtp.ey"), judulHtml: esc(t("rs.wtp.j")), isiHtml: `<details id="wtpLipat"${location.hash === "#wtp" ? " open" : ""}><summary>${esc(t("rs.wtp.buka"))}</summary><div id="wtpIsi"></div></details>` }),
     ex({ id: "celah", ikon: "unduh", topik: t("pm.ey.celah"), judulHtml: hlHtml("pm.t.celah", String(d.celah.length)), subHtml: esc(t("pm.s.celah")), isiHtml: celahHtml(d.celah, "pm.celah") }),
   ].filter(Boolean).join("");
   tabelTabel();
@@ -96,12 +97,14 @@ async function mulai() {
   $("isi").innerHTML = hantuHtml(3);
   try { d = await muatData("pasar_hijau.json"); } catch (e) { tampilGalat($("isi"), mulai); return; }
   [km, orgs] = await Promise.all([muatKomitmen(), muatData("organisasi_ringkas.json").then((o) => o.baris).catch(() => [])]);
-  const gambar = () => { ubin(); rangka(); bagan(); };
+  let wtp = false;
+  const muatWtp = () => { const l = $("wtpLipat"); if (!l?.open || wtp) return; wtp = true; import("/wtp.js").then((m) => m.pasang($("wtpIsi"))); };
+  const gambar = () => { ubin(); wtp = false; rangka(); bagan(); muatWtp(); };
   gambar();
   saatBahasa(gambar);
   pasangDetail($("isi"));
   // grafik di dalam lipatan baru punya lebar sesudah dibuka
-  $("isi").addEventListener("toggle", (e) => { if (e.target.id === "gppd" && e.target.open) nanti(bagan); }, true);
+  $("isi").addEventListener("toggle", (e) => { if (e.target.id === "gppd" && e.target.open) nanti(bagan); if (e.target.id === "wtpLipat") muatWtp(); }, true);
   // formulir minat listrik hijau korporat + agregat per provinsi (F65-207)
   $("isi").insertAdjacentHTML("afterend", '<div id="krHijauW"></div>');
   import("/kiriman.js").then((m) => m.pasangHijau($("krHijauW"))).catch(() => {});

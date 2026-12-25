@@ -53,11 +53,6 @@
 .kb-fase b{font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--accent)}
 @media (max-width:575px){.kb-fase{grid-template-columns:minmax(0,1fr)}}
 .kb-b-pt{background:var(--tp-panas);fill:var(--tp-panas)}.kb-b-gr{background:var(--tp-listrik);fill:var(--tp-listrik)}.kb-b-ebt{background:var(--tp-efisiensi);fill:var(--tp-efisiensi)}
-.kb-pajak{display:grid;gap:12px;align-content:start}
-.kb-pajak-n{display:grid;gap:4px;padding:16px;border-radius:var(--r);background:var(--surface)}
-.kb-pajak-n b{font:700 var(--t-angka)/var(--lh-rapat) var(--font);color:var(--accent)}
-.kb-pajak-n span{color:var(--ink2);font:400 var(--t-kecil)/var(--lh-isi) var(--font)}
-.kb-pajak p{margin:0}
 .kb-fakta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
 .kb-fakta>div{display:grid;gap:4px;padding:16px;border-radius:var(--r);background:var(--surface)}
 .kb-fakta dt{color:var(--ink2);font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}

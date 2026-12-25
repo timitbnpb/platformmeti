@@ -1,0 +1,858 @@
+{
+ "diperiksa": "2026-12-25",
+ "sambungan": [
+  "pasar_hijau.json",
+  "pasar_listrik.json",
+  "pusat-data/pusat_data.json"
+ ],
+ "cara_baca": {
+  "id": "Niat dalam survei dan pembelian nyata disimpan terpisah. Premi survei berupa persen tagihan atau uang per bulan; Rp/kWh hanya dihitung bila tarif dasarnya jelas.",
+  "en": "Survey intentions and actual purchases are kept apart. Survey premiums are a share of the bill or money per month; Rp/kWh is computed only when the base tariff is clear."
+ },
+ "niat_survei": [
+  {
+   "id": "id-eria-2022",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Indonesia",
+    "en": "Indonesia"
+   },
+   "metode": "eksperimen pilihan diskret (conditional logit)",
+   "tahun_lapangan": null,
+   "responden": 1000,
+   "hasil": {
+    "id": "Perubahan tagihan bulanan yang bersedia dibayar (porsi terbarukan 20/30/40/50%, kini 11%): surya -4,08%, -2,25%, -0,43%, +1,40%; angin, panas bumi, dan biomassa negatif di semua tingkat. Negatif berarti rata-rata responden baru menerima bila tagihannya turun.",
+    "en": "Willingness to pay as a change in the monthly bill (renewable share 20/30/40/50%, now 11%): solar -4.08%, -2.25%, -0.43%, +1.40%; wind, geothermal and biomass are negative at every level. Negative means the average respondent accepts only with a lower bill."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Analysis of survey results: Indonesia and Malaysia (bab 6, ERIA Research Project Report FY2022 No. 12)",
+    "penerbit": "ERIA",
+    "tahun": 2023,
+    "url": "https://www.eria.org/uploads/media/Research-Project-Report/RPR-2022-12/13_ch.6-Analysis-Survey-Results-Indonesia-Malaysia.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan dan kota tidak tercantum pada bab ini. Koefisien tidak signifikan ikut dihitung. Tagihan rata-rata sampel USD 31,2 per bulan.",
+     "en": "Fieldwork year and cities are not stated in this chapter. Insignificant coefficients are included. Mean sample bill USD 31.2 a month."
+    }
+   ],
+   "akses": "teks penuh"
+  },
+  {
+   "id": "id-pratikto",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga nonsubsidi",
+    "en": "unsubsidised households"
+   },
+   "wilayah": {
+    "id": "Indonesia",
+    "en": "Indonesia"
+   },
+   "metode": "eksperimen pilihan diskret",
+   "tahun_lapangan": null,
+   "responden": 324,
+   "hasil": {
+    "id": "Kesediaan membayar naik bersama porsi terbarukan.",
+    "en": "Willingness to pay rises with the renewable share."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Are they willing to pay higher prices for greener electricity? (Pratikto, Ariningsih, Rikardo)",
+    "penerbit": "SSRN",
+    "tahun": 2022,
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4024816",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    },
+    {
+     "id": "Besaran premi tidak terbaca; situs menolak akses otomatis.",
+     "en": "Premium size not read; the site refused automated access."
+    }
+   ],
+   "akses": "hanya cuplikan pencarian"
+  },
+  {
+   "id": "id-jakarta-2025",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga R-1, R-2, R-3",
+    "en": "R-1, R-2, R-3 households"
+   },
+   "wilayah": {
+    "id": "Indonesia (DKI Jakarta)",
+    "en": "Indonesia (Jakarta)"
+   },
+   "metode": "survei kesediaan dan kemampuan membayar",
+   "tahun_lapangan": null,
+   "responden": 164,
+   "hasil": {
+    "id": "Bersedia membayar tarif lebih tinggi: R-1 54,13%, R-2 47,83%, R-3 33,33% (R-1 lain 11,93% bersedia dengan syarat). Kenaikan yang terjangkau sekitar 5% tagihan (R-1, Rp15.000-43.846 per bulan) dan paling banyak 10% (R-2 dan R-3, Rp171.625-311.875 per bulan).",
+    "en": "Willing to pay a higher tariff: R-1 54.13%, R-2 47.83%, R-3 33.33% (a further 11.93% of R-1 willing with conditions). Affordable increase about 5% of the bill (R-1, Rp15,000-43,846 a month) and at most 10% (R-2 and R-3, Rp171,625-311,875 a month)."
+   },
+   "rp_kwh": {
+    "nilai": [
+     72,
+     170
+    ],
+    "bukti": "EST",
+    "rumus": "5% x Rp1.444,70 (R-1 1.300 VA ke atas) sampai 10% x Rp1.699,53; ini kemampuan bayar. Pelanggan 450 dan 900 VA bertarif lebih rendah, sehingga 5% bagi mereka di bawah Rp72/kWh."
+   },
+   "sumber": {
+    "judul": "Willingness and Ability to Pay for Renewable Energy in Jakarta",
+    "penerbit": "Jurnal Ilmu Lingkungan, Undip",
+    "tahun": 2025,
+    "url": "https://ejournal.undip.ac.id/index.php/ilmulingkungan/article/view/68467",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    },
+    {
+     "id": "Sampel kecil (164 jawaban).",
+     "en": "Small sample (164 responses)."
+    }
+   ],
+   "akses": "teks penuh"
+  },
+  {
+   "id": "id-bandung-2020",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga perkotaan",
+    "en": "urban households"
+   },
+   "wilayah": {
+    "id": "Indonesia (Bandung)",
+    "en": "Indonesia (Bandung)"
+   },
+   "metode": "eksperimen pilihan diskret (mixed logit, latent class)",
+   "tahun_lapangan": null,
+   "responden": 1600,
+   "hasil": {
+    "id": "Kesediaan membayar untuk tambahan listrik tenaga air Rp12.700 sampai Rp155.400 per bulan menurut besar pemakaian (sebagaimana dikutip studi Jakarta 2025). 1.600 adalah kuesioner yang dibagikan.",
+    "en": "Willingness to pay for more hydropower of Rp12,700 to Rp155,400 a month depending on consumption (as cited by the 2025 Jakarta study). 1,600 is questionnaires distributed."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Consumers' willingness to pay for electricity service attributes (Siyaranamual dkk.)",
+    "penerbit": "Energy Reports",
+    "tahun": 2020,
+    "url": "https://doi.org/10.1016/j.egyr.2020.02.018",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    },
+    {
+     "id": "Angka dikutip dari studi lain, bukan dibaca dari artikel aslinya.",
+     "en": "Figure taken from a citing study, not read in the original."
+    }
+   ],
+   "akses": "abstrak"
+  },
+  {
+   "id": "id-medan",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Indonesia (Medan)",
+    "en": "Indonesia (Medan)"
+   },
+   "metode": "valuasi kontingensi",
+   "tahun_lapangan": null,
+   "responden": null,
+   "hasil": null,
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "The willingness to pay for electricity from renewable energy sources: Medan (Yacob dkk.)",
+    "penerbit": "SSRN",
+    "tahun": 2025,
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5123745",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Angka tidak terbaca; situs menolak akses otomatis.",
+     "en": "Figures not read; the site refused automated access."
+    }
+   ],
+   "akses": "tidak terbaca"
+  },
+  {
+   "id": "th-eria",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Thailand",
+    "en": "Thailand"
+   },
+   "metode": "eksperimen pilihan diskret",
+   "tahun_lapangan": null,
+   "responden": 250,
+   "hasil": {
+    "id": "Surya, porsi terbarukan 20/30/40% (kini 9%): +2,92%, +4,23%, +5,54% tagihan bulanan.",
+    "en": "Solar, renewable share 20/30/40% (now 9%): +2.92%, +4.23%, +5.54% of the monthly bill."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Analysis of survey results on the willingness to pay for renewable energy in five ASEAN cities (bab 6, RPR FY2021 No. 22)",
+    "penerbit": "ERIA",
+    "tahun": 2022,
+    "url": "https://www.eria.org/uploads/media/Research-Project-Report/RPR-2021-22-Public-Attitudes-Towards-Energy-Policy-and-Sustainable-Development-in-ASEAN-Countries/13_Chapter-6-Analysis-of-Survey-Results-on-the-Willingness-to-Pay-for-Renewable-Energy-in-Five-ASEAN-Cities.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    },
+    {
+     "id": "Sampel satu kota.",
+     "en": "One-city sample."
+    },
+    {
+     "id": "Angka dihitung dari seluruh koefisien, termasuk yang tidak signifikan.",
+     "en": "Figures use all coefficients, including insignificant ones."
+    }
+   ],
+   "akses": "teks penuh"
+  },
+  {
+   "id": "my-eria",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Malaysia",
+    "en": "Malaysia"
+   },
+   "metode": "eksperimen pilihan diskret",
+   "tahun_lapangan": null,
+   "responden": 300,
+   "hasil": {
+    "id": "Surya, porsi 10/20/30% (kini 6%): +2,97%, +4,52%, +6,06% tagihan.",
+    "en": "Solar, share 10/20/30% (now 6%): +2.97%, +4.52%, +6.06% of the bill."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Analysis of survey results on the willingness to pay for renewable energy in five ASEAN cities (bab 6, RPR FY2021 No. 22)",
+    "penerbit": "ERIA",
+    "tahun": 2022,
+    "url": "https://www.eria.org/uploads/media/Research-Project-Report/RPR-2021-22-Public-Attitudes-Towards-Energy-Policy-and-Sustainable-Development-in-ASEAN-Countries/13_Chapter-6-Analysis-of-Survey-Results-on-the-Willingness-to-Pay-for-Renewable-Energy-in-Five-ASEAN-Cities.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    },
+    {
+     "id": "Angka dihitung dari seluruh koefisien, termasuk yang tidak signifikan.",
+     "en": "Figures use all coefficients, including insignificant ones."
+    }
+   ],
+   "akses": "teks penuh"
+  },
+  {
+   "id": "ph-eria-dce",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Filipina",
+    "en": "Philippines"
+   },
+   "metode": "eksperimen pilihan diskret",
+   "tahun_lapangan": null,
+   "responden": 250,
+   "hasil": {
+    "id": "Surya, porsi 40/50/60% (kini 30%): +17,31%, +20,11%, +22,91% tagihan.",
+    "en": "Solar, share 40/50/60% (now 30%): +17.31%, +20.11%, +22.91% of the bill."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Analysis of survey results on the willingness to pay for renewable energy in five ASEAN cities (bab 6, RPR FY2021 No. 22)",
+    "penerbit": "ERIA",
+    "tahun": 2022,
+    "url": "https://www.eria.org/uploads/media/Research-Project-Report/RPR-2021-22-Public-Attitudes-Towards-Energy-Policy-and-Sustainable-Development-in-ASEAN-Countries/13_Chapter-6-Analysis-of-Survey-Results-on-the-Willingness-to-Pay-for-Renewable-Energy-in-Five-ASEAN-Cities.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    },
+    {
+     "id": "Angka dihitung dari seluruh koefisien, termasuk yang tidak signifikan.",
+     "en": "Figures use all coefficients, including insignificant ones."
+    }
+   ],
+   "akses": "teks penuh"
+  },
+  {
+   "id": "ph-eria-cvm",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Filipina",
+    "en": "Philippines"
+   },
+   "metode": "valuasi kontingensi",
+   "tahun_lapangan": null,
+   "responden": 250,
+   "hasil": {
+    "id": "Untuk porsi 50% pada 2030: rata-rata +15,2% (dua tahap) sampai +21,1% (satu tahap); lebih dari 63% bersedia +5%.",
+    "en": "For a 50% share by 2030: mean +15.2% (double-bounded) to +21.1% (single-bounded); over 63% would pay +5%."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Analysis of survey results on the willingness to pay for renewable energy in five ASEAN cities (bab 6, RPR FY2021 No. 22)",
+    "penerbit": "ERIA",
+    "tahun": 2022,
+    "url": "https://www.eria.org/uploads/media/Research-Project-Report/RPR-2021-22-Public-Attitudes-Towards-Energy-Policy-and-Sustainable-Development-in-ASEAN-Countries/13_Chapter-6-Analysis-of-Survey-Results-on-the-Willingness-to-Pay-for-Renewable-Energy-in-Five-ASEAN-Cities.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Tahun lapangan tidak tercantum pada teks yang terbaca.",
+     "en": "Fieldwork year not stated in the text read."
+    }
+   ],
+   "akses": "teks penuh"
+  },
+  {
+   "id": "dunia-meta-2015",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "rumah tangga",
+    "en": "households"
+   },
+   "wilayah": {
+    "id": "Dunia",
+    "en": "World"
+   },
+   "metode": "meta-analisis",
+   "tahun_lapangan": null,
+   "responden": null,
+   "hasil": {
+    "id": "Ringkasan: USD 7,16 per bulan di atas tagihan energi kini.",
+    "en": "Summary: USD 7.16 a month above the current energy bill."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Willingly or grudgingly? (Soon dan Ahmad)",
+    "penerbit": "Renewable and Sustainable Energy Reviews",
+    "tahun": 2015,
+    "url": "https://ideas.repec.org/a/eee/rensus/v44y2015icp877-887.html",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Per bulan, bukan per kWh.",
+     "en": "Per month, not per kWh."
+    }
+   ],
+   "akses": "abstrak"
+  },
+  {
+   "id": "swiss-perusahaan",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "bisnis",
+    "en": "businesses"
+   },
+   "wilayah": {
+    "id": "Swiss",
+    "en": "Switzerland"
+   },
+   "metode": "eksperimen pilihan pengadaan",
+   "tahun_lapangan": null,
+   "responden": 91,
+   "hasil": {
+    "id": "91 pembeli perusahaan, 860 pilihan hipotetis: lebih suka harga rendah dan kontrak pendek; perusahaan besar bersedia membayar premi cukup besar untuk listrik lokal, usaha kecil menengah lebih memperhatikan jenis teknologi.",
+    "en": "91 corporate buyers, 860 hypothetical choices: they prefer lower prices and shorter contracts; large firms would pay substantial premiums for local power, while SMEs weigh the technology more."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "Green on demand? Offtaker preferences for corporate power purchase agreements (Mili, Côté)",
+    "penerbit": "Energy Policy 196",
+    "tahun": 2025,
+    "url": "https://ideas.repec.org/a/eee/enepol/v196y2025ics0301421524004282.html",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Besaran premi tidak terbaca.",
+     "en": "Premium size not read."
+    }
+   ],
+   "akses": "abstrak"
+  },
+  {
+   "id": "amerika-utara-engie",
+   "jenis": "niat-survei",
+   "kelompok": {
+    "id": "bisnis (menurut perantara)",
+    "en": "businesses (as reported by intermediaries)"
+   },
+   "wilayah": {
+    "id": "Amerika Utara",
+    "en": "North America"
+   },
+   "metode": "survei perantara (agregator, broker, konsultan energi) oleh pemasok",
+   "tahun_lapangan": 2024,
+   "responden": null,
+   "hasil": {
+    "id": "62% menyatakan pelanggan bersedia membayar premi kecil (2023: 56%); 18% menyatakan pelanggan tidak bersedia membayar premi (2023: 28%).",
+    "en": "62% say customers would pay a small premium (2023: 56%); 18% say customers would pay none (2023: 28%)."
+   },
+   "rp_kwh": {
+    "nilai": null,
+    "bukti": "tidak ada",
+    "rumus": null
+   },
+   "sumber": {
+    "judul": "ENGIE unveils key trends for renewable energy buying in North America",
+    "penerbit": "PR Newswire (ENGIE)",
+    "tahun": 2024,
+    "url": "https://www.prnewswire.com/news-releases/engie-unveils-key-trends-for-renewable-energy-buying-in-north-america-302171990.html",
+    "diperiksa": "2026-12-25"
+   },
+   "batas": [
+    {
+     "id": "Ini pandangan lebih dari 100 perantara, bukan jawaban pembeli listrik; survei pemasok.",
+     "en": "These are the views of more than 100 intermediaries, not electricity buyers; vendor survey."
+    }
+   ],
+   "akses": "ringkasan halaman"
+  }
+ ],
+ "sikap_perusahaan": {
+  "jenis": "niat-survei",
+  "judul": {
+   "id": "Survei WRI Indonesia dan ACEC, 56 perusahaan, 2026",
+   "en": "WRI Indonesia and ACEC survey, 56 companies, 2026"
+  },
+  "responden": 56,
+  "tahun": 2026,
+  "hasil": {
+   "biaya_pertimbangan_utama_pct": 79,
+   "kemudahan_izin_pct": 55,
+   "pakai_rec_lepas_kini_pct": 49
+  },
+  "bukan_wtp": true,
+  "sumber": {
+   "judul": "Biaya dan perizinan jadi tantangan pengadaan listrik hijau bagi industri",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2026,
+   "url": "https://ecobiz.asia/biaya-dan-perizinan-jadi-tantangan-pengadaan-listrik-hijau-bagi-industri-indonesia/",
+   "diperiksa": "2026-12-25"
+  }
+ },
+ "belum_ada_data": [
+  {
+   "kelompok": {
+    "id": "bisnis",
+    "en": "businesses"
+   },
+   "wilayah": {
+    "id": "Indonesia",
+    "en": "Indonesia"
+   },
+   "nilai": null,
+   "alasan": {
+    "id": "Tidak ditemukan studi premi per kWh.",
+    "en": "No study of a per-kWh premium found."
+   }
+  },
+  {
+   "kelompok": {
+    "id": "industri",
+    "en": "industry"
+   },
+   "wilayah": {
+    "id": "Indonesia",
+    "en": "Indonesia"
+   },
+   "nilai": null,
+   "alasan": {
+    "id": "Tidak ditemukan studi premi per kWh.",
+    "en": "No study of a per-kWh premium found."
+   }
+  },
+  {
+   "kelompok": {
+    "id": "pusat data",
+    "en": "data centres"
+   },
+   "wilayah": {
+    "id": "Indonesia",
+    "en": "Indonesia"
+   },
+   "nilai": null,
+   "alasan": {
+    "id": "Tidak ditemukan survei; harga kontrak tidak diumumkan.",
+    "en": "No survey found; contract prices not disclosed."
+   }
+  },
+  {
+   "kelompok": {
+    "id": "pusat data",
+    "en": "data centres"
+   },
+   "wilayah": {
+    "id": "Dunia",
+    "en": "World"
+   },
+   "nilai": null,
+   "alasan": {
+    "id": "Tidak ditemukan survei kesediaan membayar; yang ada model biaya pencocokan per jam.",
+    "en": "No willingness-to-pay survey found; only cost models of hourly matching."
+   }
+  }
+ ],
+ "pembelian_nyata": {
+  "jenis": "pembelian-nyata",
+  "penjual": "PLN",
+  "volume_rec": [
+   {
+    "tahun": 2021,
+    "nilai": 308610,
+    "satuan": "MWh",
+    "sumber": {
+     "judul": "PLN catat penjualan energi hijau tembus 13,68 TWh pada semester I 2025 (deret tahunan)",
+     "penerbit": "Kontan",
+     "tahun": 2025,
+     "url": "https://industri.kontan.co.id/news/pln-catat-penjualan-energi-hijau-tembus-1368-twh-pada-semester-i-2025",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "tahun": 2022,
+    "nilai": 1762953,
+    "satuan": "MWh",
+    "sumber": {
+     "judul": "PLN catat penjualan energi hijau tembus 13,68 TWh pada semester I 2025 (deret tahunan)",
+     "penerbit": "Kontan",
+     "tahun": 2025,
+     "url": "https://industri.kontan.co.id/news/pln-catat-penjualan-energi-hijau-tembus-1368-twh-pada-semester-i-2025",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "tahun": 2023,
+    "nilai": 3543638,
+    "satuan": "MWh",
+    "sumber": {
+     "judul": "PLN catat penjualan energi hijau tembus 13,68 TWh pada semester I 2025 (deret tahunan)",
+     "penerbit": "Kontan",
+     "tahun": 2025,
+     "url": "https://industri.kontan.co.id/news/pln-catat-penjualan-energi-hijau-tembus-1368-twh-pada-semester-i-2025",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "tahun": 2024,
+    "nilai": 5382245,
+    "satuan": "MWh",
+    "sumber": {
+     "judul": "PLN catat penjualan energi hijau tembus 13,68 TWh pada semester I 2025 (deret tahunan)",
+     "penerbit": "Kontan",
+     "tahun": 2025,
+     "url": "https://industri.kontan.co.id/news/pln-catat-penjualan-energi-hijau-tembus-1368-twh-pada-semester-i-2025",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "tahun": 2025,
+    "nilai": 6430000,
+    "satuan": "MWh",
+    "sumber": {
+     "judul": "PLN catat penjualan REC 6,43 TWh sepanjang 2025",
+     "penerbit": "Kontan",
+     "tahun": 2026,
+     "url": "https://industri.kontan.co.id/news/tumbuh-1965-yoy-pln-catat-penjualan-rec-643-twh-sepanjang-2025",
+     "diperiksa": "2026-12-25"
+    }
+   }
+  ],
+  "pelanggan_geas": [
+   {
+    "tahun": 2023,
+    "nilai": 3378,
+    "sumber": {
+     "judul": "Serba-serbi Renewable Energy Certificate PLN",
+     "penerbit": "Kompas Lestari",
+     "tahun": 2025,
+     "url": "https://lestari.kompas.com/read/2025/02/01/130000686/serba-serbi-renewable-energy-certificate-pln--kelebihan-bagi-swasta-dan",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "tahun": 2024,
+    "nilai": 7354,
+    "sumber": {
+     "judul": "Serba-serbi Renewable Energy Certificate PLN",
+     "penerbit": "Kompas Lestari",
+     "tahun": 2025,
+     "url": "https://lestari.kompas.com/read/2025/02/01/130000686/serba-serbi-renewable-energy-certificate-pln--kelebihan-bagi-swasta-dan",
+     "diperiksa": "2026-12-25"
+    }
+   }
+  ],
+  "porsi_10_pembeli_terbesar_2025_pct": {
+   "nilai": 55,
+   "sumber": {
+    "judul": "PLN catat penjualan REC 6,43 TWh sepanjang 2025",
+    "penerbit": "Kontan",
+    "tahun": 2026,
+    "url": "https://industri.kontan.co.id/news/tumbuh-1965-yoy-pln-catat-penjualan-rec-643-twh-sepanjang-2025",
+    "diperiksa": "2026-12-25"
+   },
+   "catatan": {
+    "id": "Tambang, manufaktur, kimia, pulp dan kertas, makanan.",
+    "en": "Mining, manufacturing, chemicals, pulp and paper, food."
+   }
+  },
+  "harga_rp_kwh": {
+   "label": {
+    "id": "Harga REC",
+    "en": "REC price"
+   },
+   "nilai": [
+    35,
+    57.75
+   ],
+   "satuan": "Rp/kWh",
+   "tahun": 2025,
+   "bukti": "media",
+   "sumber": {
+    "judul": "Serba-serbi Renewable Energy Certificate PLN",
+    "penerbit": "Kompas Lestari",
+    "tahun": 2025,
+    "url": "https://lestari.kompas.com/read/2025/02/01/130000686/serba-serbi-renewable-energy-certificate-pln--kelebihan-bagi-swasta-dan",
+    "diperiksa": "2026-12-25"
+   },
+   "catatan": {
+    "id": "Harga bergantung jenis dan umur pembangkit (artikel Februari 2025); harga transaksi rata-rata tidak diumumkan.",
+    "en": "Price depends on plant type and age (February 2025 article); average transaction price is not published."
+   }
+  },
+  "nilai_2025_rp_miliar": {
+   "label": {
+    "id": "Perkiraan nilai penjualan REC",
+    "en": "Estimated REC sales value"
+   },
+   "nilai": [
+    225,
+    371
+   ],
+   "satuan": {
+    "id": "Rp miliar",
+    "en": "Rp billion"
+   },
+   "tahun": 2025,
+   "bukti": "EST",
+   "sumber": {
+    "judul": "PLN catat penjualan REC 6,43 TWh sepanjang 2025",
+    "penerbit": "Kontan",
+    "tahun": 2026,
+    "url": "https://industri.kontan.co.id/news/tumbuh-1965-yoy-pln-catat-penjualan-rec-643-twh-sepanjang-2025",
+    "diperiksa": "2026-12-25"
+   },
+   "rumus": "6,43 TWh x Rp35.000 sampai Rp57.750 per MWh"
+  },
+  "kontrak_pusat_data": [
+   {
+    "nama": "Microsoft",
+    "mw": 200,
+    "tahun": 2026,
+    "harga": null,
+    "alasan": {
+     "id": "Tidak diumumkan.",
+     "en": "Not disclosed."
+    },
+    "sumber": {
+     "judul": "Microsoft secures 200 MW renewable energy to power Indonesian data centers",
+     "penerbit": "W.Media",
+     "tahun": 2026,
+     "url": "https://w.media/microsoft-secures-200-mw-renewable-energy-to-power-indonesian-data-centers/",
+     "diperiksa": "2026-12-25"
+    }
+   }
+  ],
+  "kumulatif_rec": {
+   "label": {
+    "id": "Penjualan REC kumulatif sampai Juli",
+    "en": "Cumulative REC sales to July"
+   },
+   "nilai": 20.7,
+   "satuan": "TWh",
+   "tahun": 2026,
+   "bukti": "media",
+   "sumber": {
+    "judul": "Biaya dan perizinan jadi tantangan pengadaan listrik hijau bagi industri",
+    "penerbit": "Ecobiz Asia",
+    "tahun": 2026,
+    "url": "https://ecobiz.asia/biaya-dan-perizinan-jadi-tantangan-pengadaan-listrik-hijau-bagi-industri-indonesia/",
+    "diperiksa": "2026-12-25"
+   }
+  }
+ },
+ "banding": [
+  {
+   "butir": {
+    "id": "Premi yang benar-benar dibayar lewat REC",
+    "en": "Premium actually paid via RECs"
+   },
+   "rp_kwh": [
+    35,
+    57.75
+   ],
+   "jenis": {
+    "id": "pembelian nyata",
+    "en": "actual purchase"
+   },
+   "label_pendek": {
+    "id": "Premi REC yang dibayar",
+    "en": "REC premium paid"
+   }
+  },
+  {
+   "butir": {
+    "id": "Sebagai porsi tarif Rp1.114,74",
+    "en": "As a share of the Rp1,114.74 tariff"
+   },
+   "persen": [
+    3.1,
+    5.2
+   ],
+   "jenis": {
+    "id": "EST",
+    "en": "EST"
+   }
+  },
+  {
+   "butir": {
+    "id": "Kemampuan bayar rumah tangga Jakarta",
+    "en": "Jakarta household ability to pay"
+   },
+   "rp_kwh": [
+    72,
+    170
+   ],
+   "jenis": {
+    "id": "EST dari niat",
+    "en": "EST from stated intention"
+   },
+   "label_pendek": {
+    "id": "Daya bayar RT Jakarta",
+    "en": "Jakarta households"
+   }
+  },
+  {
+   "butir": {
+    "id": "Tambahan biaya contoh 50 MW di atas tarif, campuran panas bumi, surya, baterai",
+    "en": "Extra cost over tariff in the 50 MW geothermal, solar and battery mix"
+   },
+   "rp_kwh": [
+    458,
+    805
+   ],
+   "jenis": {
+    "id": "EST biaya pasok",
+    "en": "EST of supply cost"
+   },
+   "label_pendek": {
+    "id": "Tambahan biaya 50 MW",
+    "en": "50 MW extra cost"
+   }
+  },
+  {
+   "butir": {
+    "id": "Selisih tarif keekonomian dan tarif B-3/I-3 (2024), ditutup negara",
+    "en": "Gap between the economic and charged B-3/I-3 tariff (2024), covered by the state"
+   },
+   "rp_kwh": [
+    485
+   ],
+   "jenis": {
+    "id": "EST",
+    "en": "EST"
+   },
+   "rumus": "1.599,82 - 1.114,74",
+   "label_pendek": {
+    "id": "Ditutup negara (B-3/I-3)",
+    "en": "State-covered gap"
+   }
+  }
+ ]
+}

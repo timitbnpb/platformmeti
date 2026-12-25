@@ -515,37 +515,37 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/karbon` Karbon
 
 - Pertanyaan: Proyek karbon apa yang terdaftar dan bagaimana pasarnya?
-- Isi dan tab: Tab registri, kredit per tahun dan sektor, pasar energi, daya saing vs PLTU (rumus EST), hukum NEK, minat
-- Data: `karbon_registri.json`, `karbon_pasar.json`, `integritas_karbon.json`, `klaim_lahan.json`, `/api/minat-unit`
+- Isi dan tab: Tab registri, kredit per tahun dan sektor, pasar energi (termasuk bursa hulu ke hilir), pajak dan daya saing (simulasi pajak bisa digeser, CBAM, daya saing vs PLTU, rumus EST), hukum NEK, minat
+- Data: `karbon_registri.json`, `karbon_pasar.json`, `integritas_karbon.json`, `klaim_lahan.json`, `karbon_bursa.json`, `karbon_pajak.json`, `/api/minat-unit`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: saring registri, nyatakan minat unit
 - Terkait: `/investasi`, `/regulasi`
-- Berkas: `public/karbon.html`, `public/karbon.js`, `public/karbon_integritas.js`
-- Uji: `tests/karbon_registri.test.mjs`, `tests/karbon_rumus.test.mjs`, `tests/karbon_proyek.test.mjs`, `tests/minat.test.mjs`
+- Berkas: `public/karbon.html`, `public/karbon.js`, `public/karbon_integritas.js`, `public/karbon_bursa.js`, `public/karbon_pajak.js`, `public/inti/karbon_pajak_rumus.js`, `scripts/pipa/karbon_pusat_data.mjs`
+- Uji: `tests/karbon_registri.test.mjs`, `tests/karbon_rumus.test.mjs`, `tests/karbon_proyek.test.mjs`, `tests/minat.test.mjs`, `tests/karbon_pusat_data.test.mjs`
 
 ### `/pasar-listrik-hijau` Pasar listrik hijau
 
 - Pertanyaan: Siapa IPP-nya, siapa berkomitmen RE100, dan apakah tarif hijau tersedia?
-- Isi dan tab: IPP (dari GPPD), proyek per wilayah, komitmen RE100; REC, green tariff ditandai belum tersedia; Klub pembeli
-- Data: `pasar_hijau.json`, `organisasi.json`, `/api/klub/saya|agregat|gabung|keluar`, `/api/permintaan-hijau`
+- Isi dan tab: IPP (dari GPPD), proyek per wilayah, komitmen RE100; REC, green tariff ditandai belum tersedia; kesediaan membayar per kWh (lipatan); Klub pembeli
+- Data: `pasar_hijau.json`, `wtp.json`, `organisasi.json`, `/api/klub/saya|agregat|gabung|keluar`, `/api/permintaan-hijau`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: gabung atau keluar klub pembeli
 - Terkait: `/korporat`, `/o/<id>`
-- Berkas: `public/pasar-listrik-hijau.html`, `public/pasar_hijau.js`, `public/klub.js`
-- Uji: `tests/pasar-hijau.test.mjs`, `tests/skema-0049.test.mjs`
+- Berkas: `public/pasar-listrik-hijau.html`, `public/pasar_hijau.js`, `public/klub.js`, `public/wtp.js`
+- Uji: `tests/pasar-hijau.test.mjs`, `tests/skema-0049.test.mjs`, `tests/karbon_pusat_data.test.mjs`
 
 **Subkelompok: Industri dan pasokan**
 
 ### `/industri` Industri dalam negeri
 
 - Pertanyaan: Industri mana pakai PLTU sendiri dan bagaimana hilirisasi mineral kritis?
-- Isi dan tab: Tab Captive (peta, MW EBT pengganti) dan Hilirisasi (smelter, sel, intensitas emisi)
-- Data: `captive_power.json`, `hilirisasi.json`
+- Isi dan tab: Tab Captive (peta, MW EBT pengganti) dan Hilirisasi (smelter, sel, intensitas emisi) dan Pusat data (kebutuhan, pasokan 24 jam, contoh 50 MW, biaya per kWh, jalur hukum)
+- Data: `captive_power.json`, `hilirisasi.json`, `pusat_data.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: saring kawasan dan komoditas
 - Terkait: `/kawasan`, `/baterai-ev`
-- Berkas: `public/industri.html`, `public/industri.js`
-- Uji: `tests/industri.test.mjs`, `tests/esg_rantai.test.mjs`
+- Berkas: `public/industri.html`, `public/industri.js`, `public/industri_pusat_data.js`, `public/inti/riset_ui.js`
+- Uji: `tests/industri.test.mjs`, `tests/esg_rantai.test.mjs`, `tests/karbon_pusat_data.test.mjs`
 
 ### `/rantai-global` Rantai pasok global
 
