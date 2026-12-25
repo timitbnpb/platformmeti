@@ -81,8 +81,8 @@
  ],
  "penting": [
   {
-   "id": "RUPTL 2025-2034 memuat 6080 MW penyimpanan (sekitar 2983 MW PLTA pompa), tetapi belum ada yang beroperasi di basis METI.",
-   "en": "The 2025-2034 RUPTL lists 6080 MW of storage (about 2983 MW pumped hydro) but none is operating in the METI base."
+   "id": "RUPTL 2025-2034 skenario ARED merencanakan 10,3 GW penyimpanan (baterai 6,0 GW, PLTA pompa 4,3 GW), tetapi belum ada yang beroperasi di basis METI.",
+   "en": "The 2025-2034 RUPTL plans, in its ARED scenario, 10.3 GW of storage (6.0 GW batteries, 4.3 GW pumped hydro) but none is operating in the METI base."
   },
   {
    "id": "Pabrik sel HLI Green Power 10 GWh per tahun sudah berdiri dan pabrik CATL, Antam, IBC (6,9 GWh) diresmikan 9 Desember 2026; LG keluar dari paket lain pada April 2025.",
@@ -446,8 +446,8 @@
       "en": "How much storage does PLN plan?"
      },
      "j": {
-      "id": "RUPTL 2025-2034 memuat 50 proyek penyimpanan bernama dengan total 6080 MW: sekitar 3097 MW BESS dan 2983 MW PLTA pompa (hitung sendiri dari tabel RUPTL).",
-      "en": "The 2025-2034 RUPTL lists 50 named storage projects totalling 6080 MW: about 3097 MW of BESS and 2983 MW of pumped hydro (own calculation from the RUPTL tables)."
+      "id": "RUPTL 2025-2034 skenario ARED merencanakan 10,3 GW penyimpanan (baterai 6,0 GW, PLTA pompa 4,3 GW). Di antaranya 50 proyek bernama di lampiran berjumlah 6080 MW: sekitar 3097 MW BESS dan 2983 MW PLTA pompa (hitung sendiri dari tabel RUPTL).",
+      "en": "The 2025-2034 RUPTL plans, in its ARED scenario, 10.3 GW of storage (6.0 GW batteries, 4.3 GW pumped hydro). Of that, 50 named projects in its annexes total 6080 MW: about 3097 MW of BESS and 2983 MW of pumped hydro (own calculation from the RUPTL tables)."
      },
      "bab": 10
     },
@@ -961,8 +961,8 @@
      "en": "Storage lets solar and wind power be used when sun and wind are absent and keeps grid frequency stable. Hornsdale in South Australia showed a response of about 100 milliseconds versus 6,000 milliseconds for conventional frequency services."
     },
     {
-     "id": "Indonesia merencanakan 6080 MW penyimpanan dalam RUPTL 2025-2034, tetapi di basis METI belum ada yang berstatus beroperasi: pipeline besar, realisasi baru dimulai.",
-     "en": "Indonesia plans 6080 MW of storage in the 2025-2034 RUPTL, but none is marked operating in the METI base: a large pipeline with delivery only starting."
+     "id": "Indonesia merencanakan 10,3 GW penyimpanan (baterai 6,0 GW, PLTA pompa 4,3 GW) dalam RUPTL 2025-2034 skenario ARED, tetapi di basis METI belum ada yang berstatus beroperasi: pipeline besar, realisasi baru dimulai.",
+     "en": "Indonesia plans 10.3 GW of storage (6.0 GW batteries, 4.3 GW pumped hydro) in the ARED scenario of the 2025-2034 RUPTL, but none is marked operating in the METI base: a large pipeline with delivery only starting."
     },
     {
      "id": "Topik ini juga mencakup ekosistem baterai nikel (IBC, HLI Green Power, proyek CATL) karena sel baterai Indonesia dipasarkan terutama ke kendaraan listrik, dan BESS jaringan memakai teknologi yang sama.",
@@ -2549,8 +2549,8 @@
     {
      "n": "Indonesia",
      "f": {
-      "id": "50 proyek 6080 MW di RUPTL, belum ada yang beroperasi di basis",
-      "en": "50 projects 6080 MW in RUPTL, none operating in the base"
+      "id": "50 proyek bernama 6080 MW di lampiran RUPTL, belum ada yang beroperasi di basis",
+      "en": "50 named projects 6080 MW in the RUPTL annexes, none operating in the base"
      },
      "h": {
       "id": "Pipeline belum menjadi realisasi",
@@ -2588,8 +2588,8 @@
    ],
    "paragraf": [
     {
-     "id": "Indonesia merencanakan 6080 MW penyimpanan pada 2025-2034 sedangkan California sudah memiliki 16.942 MW baterai pada November 2025; dalam basis METI belum ada proyek penyimpanan yang berstatus beroperasi.",
-     "en": "Indonesia plans 6080 MW of storage over 2025-2034 while California already has 16,942 MW of batteries by November 2025; no storage project in the METI base is marked operating."
+     "id": "Indonesia merencanakan 10,3 GW penyimpanan (baterai 6,0 GW, PLTA pompa 4,3 GW) pada 2025-2034 (RUPTL skenario ARED) sedangkan California sudah memiliki 16.942 MW baterai pada November 2025; dalam basis METI belum ada proyek penyimpanan yang berstatus beroperasi.",
+     "en": "Indonesia plans 10.3 GW of storage (6.0 GW batteries, 4.3 GW pumped hydro) over 2025-2034 (RUPTL ARED scenario) while California already has 16,942 MW of batteries by November 2025; no storage project in the METI base is marked operating."
     },
     {
      "id": "Pada rantai nilai sel, Indonesia lebih maju: sudah memiliki pabrik sel 10 GWh (Karawang) dan membangun yang kedua.",

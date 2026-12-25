@@ -82,4 +82,6 @@ export async function pasang() {
   amat.observe($("tkTren"));
   /* potensi dan arah tiap energi (P6) */
   import("/arah.js").then((x) => x.saatDekat($("tkArah"), x.pasangPotensi, ["potensi-arah"])).catch((e) => console.error(e));
+  /* inovasi ke depan (LEMBAR-LENGKAP §8): modul dan data baru diunduh saat mendekati layar */
+  import("/arah.js").then((x) => x.saatDekat($("inovasi-depan"), (w) => import("/inovasi_depan.js").then((m) => m.pasang(w)), ["inovasi-depan"])).catch((e) => console.error(e));
 }
