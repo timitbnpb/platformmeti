@@ -4248,8 +4248,8 @@
      "en": "The Indonesian hydro market is single-buyer: PLN buys from its own plants and from IPPs. Large IPP examples are Poso Energy (515 MW) and Malea Energy (90 MW), inaugurated together on 25 February 2022."
     },
     {
-     "id": "RUPTL 2025-2034 memuat 108 proyek hidro bernama (2658,13 MW) dan 50 proyek penyimpanan (6080.034 MW), termasuk PLTA pompa; tahun COD memakai skenario RE Base.",
-     "en": "The 2025-2034 RUPTL lists 108 named hydro projects (2658.13 MW) and 50 storage projects (6080.034 MW), including pumped storage; COD years follow the RE Base scenario."
+     "id": "RUPTL 2025-2034 memuat 108 proyek hidro bernama (2658,13 MW) dan 50 proyek penyimpanan bernama (6080 MW), termasuk PLTA pompa (proyek bernama di lampiran, bukan seluruh rencana penyimpanan 10,3 GW skenario ARED); tahun COD memakai skenario RE Base.",
+     "en": "The 2025-2034 RUPTL lists 108 named hydro projects (2658.13 MW) and 50 named storage projects (6080 MW), including pumped storage (named annex projects, not the full 10.3 GW ARED scenario storage plan); COD years follow the RE Base scenario."
     },
     {
      "id": "Kebutuhan pasar RUPTL 2025-2034: 2.658 MW hidro dalam 108 proyek, puncak 2025 sebesar 752 MW (basis proyek RUPTL, EST).",
@@ -6238,8 +6238,8 @@
     },
     {
      "d": {
-      "id": "RUPTL 2025-2034, penyimpanan (termasuk PLTA pompa)",
-      "en": "RUPTL 2025-2034, storage (incl. pumped hydro)"
+      "id": "RUPTL 2025-2034, penyimpanan bernama di lampiran (termasuk PLTA pompa)",
+      "en": "RUPTL 2025-2034, named annex storage (incl. pumped hydro)"
      },
      "v": 6080.034,
      "sat": "MW"

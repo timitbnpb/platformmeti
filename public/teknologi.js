@@ -85,4 +85,6 @@ export async function pasang() {
   /* patokan dunia lawan Indonesia (P17); wadah dibuat di sini supaya teknologi.html tidak berubah */
   $("tkArah").insertAdjacentHTML("afterend", '<div id="tkSota"></div>');
   import("/arah.js").then((x) => x.saatDekat($("tkSota"), (w) => import("/sota_teknologi.js").then((y) => y.pasang(w)), ["sota"])).catch((e) => console.error(e));
+  /* inovasi ke depan (LEMBAR-LENGKAP §8): modul dan data baru diunduh saat mendekati layar */
+  import("/arah.js").then((x) => x.saatDekat($("inovasi-depan"), (w) => import("/inovasi_depan.js").then((m) => m.pasang(w)), ["inovasi-depan"])).catch((e) => console.error(e));
 }

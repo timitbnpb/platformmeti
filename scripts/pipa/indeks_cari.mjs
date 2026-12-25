@@ -95,6 +95,8 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
 
   for (const i of data("inovasi")?.inovasi || []) tambah("inovasi", b(i.nama, [i.jenis, i.status].filter(Boolean).join(", "), "/direktori?tampil=inovasi", [...(i.sektor || []), ...(i.pembuat || []).map((x) => x?.nama), String(i.ringkasan || "").slice(0, 160)]));
 
+  for (const i of baris(data("inovasi_depan"))) tambah("inovasi", b(i.nama.id, "Inovasi ke depan", `/teknologi?iv=${i.id}#inovasi-depan`, [i.nama.en, i.apa.id], { n: { en: i.nama.en } }));
+
   for (const d of data("pendanaan")?.pendanaan || []) tambah("pendanaan", b(d.nama, [d.pemberi, d.jenis].filter(Boolean).join(", "), "/direktori?tampil=pendanaan", [d.pemberi, ...(d.sektor || []), ...(d.sasaran || [])], { b: d.tingkat_bukti }));
 
   for (const g of baris(data("program_analisis"))) tambah("program", b(g.nama?.id, g.tahap_ket?.id ? String(g.tahap_ket.id).slice(0, 90) : "", "/program/" + encodeURIComponent(g.kode), ["program nasional", g.nama?.en]));
