@@ -2,6 +2,7 @@
    Render hanya saat ada perubahan, dihaluskan bertahap saat diam (nyata.js), dan ditunda selama kanvas atau tab tidak terlihat. Dimuat baru saat "Putar 3D" ditekan. */
 import * as THREE from "/vendor/three/three.module.min.js";
 import { OrbitControls } from "/vendor/three/addons/controls/OrbitControls.js";
+import { SEBAR, uraiOtomatis } from "/alat-3d/urai.js";
 import { buatBahan } from "/alat-3d/bahan.js";
 import { lingkungan, hidupkan, siapkan, lantaiStudio, bertahap } from "/alat-3d/nyata.js";
 
@@ -31,11 +32,12 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat, na
   adegan.add(isi);
 
   const bahan = buatBahan(THREE);
-  const { akar, bagian, urai, gerak, rapat = 0.92, miring = ARAH.miring } = buat(THREE, bahan);
+  const { akar, bagian, urai, pecah, gerak, rapat = 0.92, miring = ARAH.miring } = buat(THREE, bahan);
   adegan.add(akar);
   const kotak = new THREE.Box3().setFromObject(akar), ukur = kotak.getSize(new THREE.Vector3()), R = ukur.length() / 2;
   const u = { skala: { value: 1 / R }, sekitar: { value: 1 } }, pakai = new Set();
-  akar.traverse((o) => { if (o.isMesh) for (const m of [].concat(o.material)) if (!pakai.has(m)) { pakai.add(m); hidupkan(m, u); } });
+  const hidupkanSemua = () => akar.traverse((o) => { if (o.isMesh) for (const m of [].concat(o.material)) if (!pakai.has(m)) { pakai.add(m); hidupkan(m, u); } });
+  hidupkanSemua();
   const lantai = lantaiStudio(THREE, R, u);
   adegan.add(lantai);
 
@@ -61,11 +63,11 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat, na
   kendali.addEventListener("change", minta);
 
   // bingkai: pas-kan kotak bagian pada keadaan urai sekarang
-  let arah = "miring", nilaiUrai = 0;
+  let arah = "miring", nilaiUrai = 0, otomatis = null, pecahan = null;
   const bingkai = () => {
     const k = new THREE.Box3().setFromObject(akar), c = k.getCenter(new THREE.Vector3()), r = k.getSize(new THREE.Vector3()).length() / 2;
     const setengah = Math.tan(THREE.MathUtils.degToRad(kamera.fov / 2)) * Math.min(1, kamera.aspect);
-    const jarak = (r * rapat) / Math.sin(Math.atan(setengah));
+    const jarak = (r * (rapat + (1.08 - rapat) * nilaiUrai * !!(otomatis?.pusat))) / Math.sin(Math.atan(setengah));
     for (const l of [surya, langit]) { // bayangan dipas-kan ke bola yang memuat model
       l.position.sub(l.target.position); l.target.position.copy(c); l.position.setLength(r * 4).add(c); l.target.updateMatrixWorld();
       Object.assign(l.shadow.camera, { left: -r * 1.05, right: r * 1.05, top: r * 1.05, bottom: -r * 1.05, near: r * 0.5, far: r * 12 }); l.shadow.camera.updateProjectionMatrix(); l.shadow.normalBias = r * 0.0025;
@@ -86,9 +88,21 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat, na
   };
 
   const asal = Object.fromEntries(Object.entries(bagian).map(([k, o]) => [k, o.position.clone()]));
+  /* jarak urai: dari modelnya, dari denah (tiap alat pecah jadi komponennya), atau dihitung otomatis. Aliran ikut memanjang supaya tetap menyambung. */
+  const siapUrai = () => {
+    if (pecah) { pecahan = pecah(); hidupkanSemua(); catatAsli(); warnai(); return; }
+    if (Object.keys(urai).length) { otomatis = { geser: urai, aliran: new Set() }; return; }
+    const aliran = new Set(Object.keys(bagian).filter((k) => { let ada = false; bagian[k].traverse((o) => { ada ||= !!o.isInstancedMesh; }); return ada; }));
+    otomatis = { ...uraiOtomatis(THREE, Object.fromEntries(Object.entries(bagian).filter(([k]) => !aliran.has(k)).map(([k, o]) => [k, new THREE.Box3().setFromObject(o)]))), aliran };
+  };
   const setUrai = (t) => {
     nilaiUrai = Math.min(1, Math.max(0, +t || 0));
-    for (const [k, o] of Object.entries(bagian)) o.position.set(...(urai[k] || [0, 0, 0])).multiplyScalar(nilaiUrai).add(asal[k]);
+    if (!otomatis && !pecahan) { if (!nilaiUrai) return; siapUrai(); }
+    pecahan?.(nilaiUrai);
+    if (otomatis) for (const [k, o] of Object.entries(bagian)) {
+      if (otomatis.aliran.has(k)) { o.scale.setScalar(1 + SEBAR * nilaiUrai); o.position.set(...otomatis.pusat).multiplyScalar(-SEBAR * nilaiUrai).add(asal[k]); }
+      else o.position.set(...(otomatis.geser[k] || [0, 0, 0])).multiplyScalar(nilaiUrai).add(asal[k]);
+    }
     bingkai();
   };
 
@@ -99,7 +113,8 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat, na
     if (!simpan.has(m)) { const s = hidupkan(m.clone(), u); s.emissive.setHex(0x7a3fd0); s.emissiveIntensity = (m.transparent ? 0.9 : 0.35) * kuat; if (m.transparent) s.opacity = 0.85 * kuat; simpan.set(m, s); }
     return simpan.get(m);
   };
-  for (const o of Object.values(bagian)) o.traverse((x) => { if (x.isMesh) x.userData.asli = x.material; });
+  const catatAsli = () => { for (const o of Object.values(bagian)) o.traverse((x) => { if (x.isMesh) x.userData.asli ??= x.material; }); };
+  catatAsli();
   let pilih = new Set(), disentuh = null;
   const warnai = () => {
     for (const [k, o] of Object.entries(bagian)) o.traverse((x) => {
@@ -118,7 +133,7 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat, na
   const di = (e) => {
     const r = kanvas.getBoundingClientRect();
     sinar.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), kamera);
-    const kena = sinar.intersectObject(akar, true).map((h) => ({ h, k: kunciDari(h.object) })).filter((x) => x.k);
+    const kena = sinar.intersectObject(akar, true).filter((h) => h.object.visible && h.object.parent.visible).map((h) => ({ h, k: kunciDari(h.object) })).filter((x) => x.k);
     const bening = (x) => !!(x.h.object.userData.asli ?? x.h.object.material).transparent;
     if (!kena.length || !bening(kena[0])) return kena[0]?.k ?? null;
     const kotakK = new THREE.Box3().setFromObject(bagian[kena[0].k]).expandByScalar(R * 0.01);

@@ -23,9 +23,9 @@ const ditolak = async (metode, jalur, badan) => { const s = await st(metode, jal
 
 before(async () => {
   ({ env: E, tutup } = await buatEnv({ tambahan: { BERKAS } }));
-  await akun("a"); await akun("b");
+  await akun("a"); await akun("b"); await akun("pemutus");
   for (const [n, o] of [["a", "org_a"], ["b", "org_b"]]) {
-    await q("INSERT INTO org_klaim (akun_id, organisasi_id, status, diputus_pada, diputus_oleh) VALUES (?, ?, 'setuju', unixepoch(), ?)", AKUN[n], o, AKUN[n]).run();
+    await q("INSERT INTO org_klaim (akun_id, organisasi_id, status, diputus_pada, diputus_oleh) VALUES (?, ?, 'setuju', unixepoch(), ?)", AKUN[n], o, AKUN.pemutus).run(); // pemutus harus orang lain (migrasi 0077)
     await q("INSERT OR IGNORE INTO org_anggota (organisasi_id, akun_id, peran_org) VALUES (?, ?, 'pemilik')", o, AKUN[n]).run();
   }
 });

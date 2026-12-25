@@ -31,7 +31,15 @@ test("tema.js memasang atribut dan lembar gaya sebelum cat; nilai asing dan loca
   assert.deepEqual(tema(gudang({ "jm-huruf": "<x>" })).d, {});
   const c = tema({ getItem() { throw new Error("SecurityError"); } });
   assert.deepEqual(c.d, {});
-  assert.match(c.sisip, /baca\.css/);
+  assert.equal(c.sisip + tema(gudang({ "jm-huruf": "<x>" })).sisip, "", "tanpa pilihan: lembar gaya tidak diunduh");
+});
+test("lembar baca.css hanya berisi aturan beratribut, dan dimuat sekali saat pilihan dinyalakan", () => {
+  const css = baca("inti/baca.css").replace(/\/\*[\s\S]*?\*\//g, "").replace(/@media[^{]*\{/g, "");
+  for (const [, pilih] of css.matchAll(/([^{}]+)\{[^{}]*\}/g)) for (const x of pilih.split(/,(?![^(]*\))/)) if (x.trim()) assert.match(x, /data-(kontras|huruf)|\.jm-baca/, x);
+  const sisip = [], akar = { dataset: {}, querySelector: () => sisip[0] || null, ownerDocument: { head: { insertAdjacentHTML: (_, h) => sisip.push(h) } } };
+  atur(akar, "huruf", "", gudang()); assert.equal(sisip.length, 0);
+  atur(akar, "huruf", "besar", gudang()); atur(akar, "kontras", "tinggi", gudang());
+  assert.equal(sisip.length, 1); assert.match(sisip[0], /href="\/inti\/baca\.css"/);
 });
 test("tombol kaki mencerminkan keadaan; CSS punya blok terang dan gelap untuk kontras", () => {
   const h = bacaHtml((k) => k, { dataset: { huruf: "besar" } });

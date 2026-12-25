@@ -194,8 +194,12 @@ test("laporkan angka dataset: badan POST /api/koreksi memuat entitas dataset, be
   const pil = page.locator('.jm-bukti[data-ke="dataset"]').first();
   await pil.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "instant" }));   // gulir halus yang masih berjalan menutup tooltip (pendengar scroll)
   const tampil = await pil.getAttribute("data-kn");
-  await pil.hover();                                       // arahkan penunjuk: tooltip bukti memuat aksi Laporkan angka ini
-  await page.locator(".jm-bukti-tip [data-lapor]").click();
+  // arahkan penunjuk: tooltip bukti memuat aksi Laporkan angka ini; di mesin lambat tata letak yang masih bergeser menutupnya, jadi diarahkan ulang
+  await expect(async () => {
+    await page.mouse.move(0, 0);
+    await pil.hover({ timeout: 2000 });
+    await page.locator(".jm-bukti-tip [data-lapor]").click({ timeout: 1500 });
+  }).toPass({ timeout: 20000 });
   await expect(page.locator("#korNow")).toHaveText(tampil);
   await page.locator("#korNilai").fill("0,5");
   await page.locator("#korAlasan").fill("Uji bentuk badan koreksi dataset.");

@@ -78,7 +78,7 @@ function hitung(el) {
       isiHtml: `<div class="jru-sistem-deret" id="jruSistem" role="group" aria-label="${esc(t("jru.sis.pilih"))}"></div><div id="jruHari"></div>` })
     + exHtml({ id: "jru-asumsi", ikon: "metode", topik: t("jru.ey.asumsi"), judulHtml: esc(t("jru.j.asumsi", { n: angka(M.teknologi.length) })), 
       isiHtml: `<div class="jm-gulir" tabindex="0" role="region" aria-label="${esc(t("jru.ey.asumsi"))}"><table class="jm-tabel kjp-tabel"><thead><tr>${KOL_TEK.map((k) => `<th scope="col">${esc(t("jru.k." + k))}</th>`).join("")}</tr></thead><tbody>${M.teknologi.map((x, i) => tekBarisHtml(x, i)).join("")}</tbody></table></div>
-        ${(M.kajian_lain || []).length ? `<details class="an-cara"><summary>${ikon("kajian", 16)}${esc(t("jru.kajian_lain", { n: angka(M.kajian_lain.length) }))}</summary><ul class="kjp-daftar">${M.kajian_lain.map((x, i) => lainHtml(x, i)).join("")}</ul></details>` : ""}${celahHtml(M)}` });
+        ${(M.kajian_lain || []).length ? `<details class="an-cara"><summary>${ikon("kajian", 16)}${esc(t("jru.kajian_lain", { n: angka(M.kajian_lain.length) }))}</summary><ul class="kjp-daftar">${M.kajian_lain.map((x, i) => lainHtml(x, i)).join("")}</ul></details>` : ""}${celahHtml(M)}`, kakiHtml: srcHtml([...new Set(M.teknologi.flatMap((x) => x.sumber ?? []))]) });
   const ulang = () => nanti(() => segarkan(el));
   el.oninput = (e) => {
     const i = e.target.closest("input[type=range]"); if (!i) return;

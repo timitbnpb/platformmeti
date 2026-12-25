@@ -173,6 +173,8 @@ function awal() {
   if (!halamanLayak()) return;
   pasangEvent();
   idle(() => mulai());
-  idle(() => import("/inti/taut_otomatis.js").then((m) => m.mulai()).catch(() => {})); // nama lembaga, proyek, provinsi, regulasi di prosa
+  /* nama lembaga, proyek, provinsi, regulasi di prosa: indeksnya tidak ikut muatan awal, menunggu gerak pertama pembaca */
+  const pemicu = ["scroll", "pointermove", "pointerdown", "keydown"], taut = () => { for (const e of pemicu) removeEventListener(e, taut); idle(() => import("/inti/taut_otomatis.js").then((m) => m.mulai()).catch(() => {})); };
+  for (const e of pemicu) addEventListener(e, taut, { passive: true });
 }
 if (document.readyState === "complete") awal(); else addEventListener("load", awal, { once: true });

@@ -23,16 +23,16 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 | Kelompok | Subkelompok | Halaman | Di menu |
 | --- | --- | --- | --- |
 | Beranda | Beranda, Cari dan tanya | 4 | 1 |
-| Teknologi | Semua teknologi, Energi terbarukan, Energi baru dan transisi | 12 | 12 |
-| Wilayah | Peta dan daerah, Sistem kelistrikan, Akses dan tapak | 15 | 15 |
+| Teknologi | Semua teknologi, Energi terbarukan, Energi baru dan transisi | 14 | 14 |
+| Wilayah | Peta dan daerah, Sistem kelistrikan, Akses dan tapak | 16 | 16 |
 | Proyek | Proyek dan pengadaan, Investasi dan pasar, Industri dan pasokan | 10 | 9 |
-| Kebijakan | Aturan dan izin, Target dan program, Isu dan politik | 9 | 9 |
+| Kebijakan | Aturan dan izin, Target dan program, Isu dan politik | 11 | 11 |
 | Pelaku | Direktori, Peta pelaku, Tenaga kerja | 8 | 6 |
-| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 22 | 22 |
+| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 23 | 23 |
 | Kabar | Kabar, Agenda, Dokumentasi | 12 | 6 |
 | METI | Profil dan arah, Kerja organisasi | 5 | 4 |
 | Akun | Masuk dan daftar, Ruang anggota, Verifikasi, Kerja internal, Halaman sistem | 26 | 0 |
-| Total |  | 123 | 84 |
+| Total |  | 129 | 90 |
 
 ## Menambah halaman
 
@@ -109,6 +109,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Berkas: `public/teknologi.html`, `public/teknologi_halaman.js`, `public/teknologi.js`, `public/pelacak.js`, `public/tek_kematangan.js`
 - Uji: `tests/arah.test.mjs`, `tests/gas_modul.test.mjs`, `tests/produk-meti.test.mjs`, `tests/treemap.test.mjs`, `tests/rute-gabung.test.mjs`
 
+### `/penerapan` Energi per sektor
+
+- Pertanyaan: Energi terbarukan apa yang cocok untuk satu sektor pengguna?
+- Isi dan tab: Daftar sektor yang bisa dicari, inovasi terapan, dan sistem hibrida; rincian `?s=<id>`: Ringkasan, Penerapan, Kasus, Potensi, Hambatan, Langkah
+- Data: `penerapan/indeks.json`, `penerapan/<id>.json`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: cari sektor, saring teknologi, buka rincian
+- Terkait: `/teknologi`, `/industri`, `/jenis-pembangkit`
+- Berkas: `public/penerapan.html`, `public/penerapan.js`, `public/inovasi_terapan.js`, `public/hibrida_layar.js`
+- Uji: belum ada uji khusus
+
 **Subkelompok: Energi terbarukan**
 
 ### `/surya` Surya
@@ -176,6 +187,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/program`, `/rantai-global`
 - Berkas: `public/sampah-energi.html`, `public/sampah-energi.js`, `public/swe_umum.js`
 - Uji: `tests/sampah_energi_modul.test.mjs`, `tests/topik_sampah_energi.test.mjs`
+
+### `/energi-laut` Energi ombak dan laut
+
+- Pertanyaan: Seberapa siap energi ombak, arus, pasang surut, dan panas laut untuk Indonesia?
+- Isi dan tab: Enam kelompok: ringkasan dan dasar, sumber daya, teknologi dan pemasok, proyek di Indonesia dan dunia, biaya dan kebijakan, pelaku dan riset
+- Data: `energi_laut.json`, `topik/energi_laut.json`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: ganti tab, buka bagian, hitung biaya per unit
+- Terkait: `/hidro`, `/angin`, `/potensi`
+- Berkas: `public/energi-laut.html`, `public/energi-laut.js`, `public/laut_umum.js`
+- Uji: `tests/topik_enam.test.mjs`, `tests/e2e-browser/laut.spec.mjs`
 
 **Subkelompok: Energi baru dan transisi**
 
@@ -314,6 +336,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/wilayah`, `/perizinan`
 - Berkas: `public/pemda.html`, `public/pemda.js`
 - Uji: `tests/gerbang-konsistensi-data.test.mjs`, `tests/paket_info.test.mjs`
+
+### `/potensi` Potensi Indonesia
+
+- Pertanyaan: Di mana posisi Indonesia di dunia dan apa yang menghambat potensinya dipakai?
+- Isi dan tab: Posisi di dunia, Banding negara, Peta potensi, Masalah dan peluang, Siapa harus apa
+- Data: `potensi/dunia.json`, `potensi/banding.json`, `potensi/lapisan.json`, `potensi/provinsi.json`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: ganti tab, pilih lapisan peta dan negara pembanding
+- Terkait: `/peta`, `/radar`, `/banding`
+- Berkas: `public/potensi.html`, `public/potensi.js`, `public/potensi_dunia.js`, `public/potensi_banding.js`, `public/potensi_peta.js`
+- Uji: `tests/potensi_layar.test.mjs`
 
 **Subkelompok: Sistem kelistrikan**
 
@@ -597,6 +630,28 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Berkas: `public/program.html`, `public/program.js`, `public/program_kartu.js`, `public/psn.js`
 - Uji: `tests/program-analisis.test.mjs`, `tests/psn.test.mjs`
 
+### `/kajian-program` Kajian program
+
+- Pertanyaan: Apa isi, biaya, dan dampak program roadmap METI?
+- Isi dan tab: Papan program dan rincian `?p=<kode>`: Ringkasan, Model, Keuangan, Teknologi, Pemain, Peta jalan; hasil hitungan berlabel hipotesis
+- Data: `kajian_program/indeks.json`, `kajian_program/<kode>.json`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: ganti skenario dan asumsi, ganti mata uang, salin tautan
+- Terkait: `/program`, `/kalkulator-dampak`, `/roadmap`
+- Berkas: `public/kajian-program.html`, `public/kajian-program.js`, `public/inti/kajian_rumus.js`
+- Uji: `tests/kajian_data.test.mjs`, `tests/kajian_rumus.test.mjs`, `tests/e2e-browser/kajian.spec.mjs`
+
+### `/jalan-uruguay` Belajar dari Uruguay
+
+- Pertanyaan: Apa yang bisa ditiru Indonesia dari transisi listrik Uruguay?
+- Isi dan tab: Cerita Uruguay, Bisa ditiru?, Hitung jalannya, Dampak dan penghematan, Dana dan tenaga kerja, Siapa berbuat apa; porsi listrik dan porsi seluruh energi dipisah
+- Data: `uruguay/uruguay.json`, `uruguay/terjemahan.json`, `uruguay/model.json`, `uruguay/dana-kerja.json`, `uruguay/dampak.json`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: ubah kendali model, ganti tab, buka sumber
+- Terkait: `/target`, `/kajian-program`, `/investasi`
+- Berkas: `public/jalan-uruguay.html`, `public/jalan-uruguay.js`, `public/inti/jalan_terbarukan.js`
+- Uji: `tests/jalan_terbarukan.test.mjs`
+
 **Subkelompok: Isu dan politik**
 
 ### `/isu` Isu
@@ -808,6 +863,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/insight`, `/sejarah`
 - Berkas: `public/cerita.html`, `public/cerita.js`, `public/cerita_hitung.js`
 - Uji: `tests/cerita.test.mjs`
+
+### `/kalkulator-dampak` Kalkulator dampak
+
+- Pertanyaan: Apakah satu proyek layak dan berapa nilai sosialnya?
+- Isi dan tab: Kelayakan proyek, SROI, Cara menghitung; semua hasil berlabel hipotesis, isian tersimpan di peramban saja
+- Data: `kajian_program/metode.json`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: isi angka, mulai dari contoh kajian, unduh CSV, bagikan tautan
+- Terkait: `/hitung`, `/kajian-program`, `/berkas-proyek`
+- Berkas: `public/kalkulator-dampak.html`, `public/kalkulator-dampak.js`, `public/inti/laba_sosial.js`
+- Uji: `tests/laba_sosial.test.mjs`
 
 **Subkelompok: Data dan metode**
 
