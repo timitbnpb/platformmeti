@@ -23,7 +23,16 @@
       "harian"
      ]
     },
-    {"skrip": "scripts/pipa/pasar.mjs", "args": ["--kurs"], "jadwal": ["mingguan", "manual"]},
+    {
+     "skrip": "scripts/pipa/pasar.mjs",
+     "args": [
+      "--kurs"
+     ],
+     "jadwal": [
+      "mingguan",
+      "manual"
+     ]
+    },
     {
      "skrip": "scripts/pipa/apa_baru.mjs",
      "jadwal": [
@@ -351,7 +360,9 @@
   "scripts/pipa/topik_karbon_dalam.mjs": "naskah topik ditulis tangan (header skrip)",
   "scripts/pipa/keunggulan.mjs": "data/keunggulan hasil riset yang sudah diperiksa menjadi public/data/potensi (E-49); dijalankan saat bahannya berubah",
   "scripts/pipa/wawasan.mjs": "data/uruguay, data/laut, dan spirulina hasil riset yang sudah diperiksa menjadi public/data; dijalankan saat bahannya berubah",
-  "scripts/pipa/kajian_program.mjs": "dibangun dari data/kajian yang disusun dan diperiksa tangan (E-46); dijalankan saat bahannya berubah", "scripts/pipa/penerapan.mjs": "dibangun dari data/penerapan yang disusun dan diperiksa tangan (E-47); dijalankan saat bahannya berubah",   "scripts/pipa/topik_nuklir.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
+  "scripts/pipa/kajian_program.mjs": "dibangun dari data/kajian yang disusun dan diperiksa tangan (E-46); dijalankan saat bahannya berubah",
+  "scripts/pipa/penerapan.mjs": "dibangun dari data/penerapan yang disusun dan diperiksa tangan (E-47); dijalankan saat bahannya berubah",
+  "scripts/pipa/topik_nuklir.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_pembiayaan_hijau.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_transisi_berkeadilan.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/panen/big_satupeta.mjs": "panen BIG Satu Peta atas perintah, mentah di luar repo; dijalankan manual untuk kembaran jaringan (KJ-14)",
@@ -366,6 +377,31 @@
   "scripts/panen/tarif_kurasi.py": "kurasi tarif tenaga listrik PLN per golongan Triwulan IV 2026 dari dokumen pindai PLN (dibaca dari gambar, di luar repo) ke data/kembaran/tarif.json; manual untuk kembaran jaringan",
   "scripts/panen/geonames_kota.mjs": "saring GeoNames ID.zip (CC BY 4.0) jadi daftar kota kecil data/kembaran/geonames_kota.json untuk nama sistem; manual untuk kembaran jaringan",
   "scripts/panen/penduduk_provinsi.mjs": "penduduk provinsi dari kelistrikan.json (sumber sementara, via pihak ketiga) ke data/kembaran/pelengkap.json; manual untuk kembaran jaringan",
-  "scripts/pipa/graf_jaringan.mjs": "bangun kembaran jaringan dari mentah OSM di luar repo (argumen dirMentah dan tanggal); manual setelah panen, tidak ikut bot"
+  "scripts/pipa/graf_jaringan.mjs": "bangun kembaran jaringan dari mentah OSM di luar repo (argumen dirMentah dan tanggal); manual setelah panen, tidak ikut bot",
+  "scripts/pipa/informasi/biaya-dan-harga.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/emisi-iklim-dan-karbon.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/emisi-iklim-dan-karbon_dua.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/industri-dan-pusat-data.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/industri-dan-pusat-data_lanjut.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/kebijakan-dan-aturan.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/lingkungan-lahan-dan-air.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/lingkungan-lahan-dan-air_rinci.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/pekerjaan-dan-keterampilan.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/pendanaan-dan-investasi.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/penyimpanan.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/perbandingan-negara.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/perbandingan-negara_alat.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/perbandingan-negara_dua.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/rantai-pasok-dan-perdagangan.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/rumah-tangga-dan-umkm.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/rumah-tangga-dan-umkm_lanjut.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/sistem-listrik-dan-jaringan.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/sistem-listrik-dan-jaringan_lanjut.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/sosial-kesehatan-dan-akses.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/sosial-kesehatan-dan-akses_lanjut.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/sumber-daya-dan-potensi.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/sumber-daya-dan-potensi_rinci.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/teknologi-dan-alat-lanjutan.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
+  "scripts/pipa/informasi/teknologi-dan-alat.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang"
  }
 }

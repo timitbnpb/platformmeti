@@ -38,7 +38,7 @@
 .iv-panel .ar-isi .iv-biaya { padding: 0; }
 .iv-panel h4 { padding-top: 8px; border-top: 1px solid var(--line); }
 .iv-panel .iv-bantu h4, .iv-panel .iv-beban h4 { border: 0; padding: 0; }
-@media (max-width: 760px) {
+@media (max-width: 767px) {
   .iv-peta { display: flex; flex-direction: column; gap: 16px; }
   .iv-kol { display: flex; flex-direction: column; }
   .iv-kol.iv-sumbu, .iv-sel.iv-nol { display: none; }
