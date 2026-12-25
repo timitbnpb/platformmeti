@@ -1,0 +1,37 @@
+{
+ "berkas": "global/pabrik_dunia.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pd-xinte-poli",
+   "isi": {
+    "kapasitas": {
+     "nilai": 300000,
+     "satuan": "ton/tahun",
+     "cakupan": "total perusahaan"
+    },
+    "catatan": "Tiga pabrik di Urumqi, Baotou, dan Zhundong, masing-masing 100.000 ton per tahun. Organisasi induk: TBEA."
+   },
+   "sumber": {
+    "kapasitas": "https://www.bernreuter.com/polysilicon/manufacturers/",
+    "catatan": "https://www.bernreuter.com/polysilicon/manufacturers/"
+   },
+   "ganti": [
+    "kapasitas",
+    "catatan"
+   ]
+  },
+  {
+   "id": "pd-firstsolar-dongnam",
+   "isi": {
+    "kota": "Ho Chi Minh City"
+   },
+   "sumber": {
+    "kota": "https://en.wikipedia.org/wiki/First_Solar"
+   },
+   "ganti": [
+    "kota"
+   ]
+  }
+ ]
+}

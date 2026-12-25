@@ -1,0 +1,63 @@
+/* /energi-laut: token tema saja. Kerangka, tab, kartu, chip, dan tabel memakai kelas bersama (.jm-md-*, .rg3-*, .pnr-*, .kjp-*). Di sini hanya gambar cara kerja, peta titik, dan beberapa susunan kecil. */
+.elt-prosa{margin:0 0 12px;max-width:80ch;line-height:var(--lh-isi)}
+.elt-atas{margin-top:12px}
+.elt-baris{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.elt-baris>*{max-width:100%;white-space:normal}
+.elt-status{display:grid;gap:8px;margin:16px 0}
+.elt-status p{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0}
+.elt-hit{display:inline-flex;align-items:center;gap:6px}
+.elt-hit b{font-variant-numeric:tabular-nums}
+.elt-st{gap:6px}
+.elt-st-beroperasi{background:var(--ok-bg);color:var(--ok)}
+.elt-st-uji-coba{background:var(--info-bg);color:var(--info)}
+.elt-st-rencana{background:var(--warn-bg);color:var(--warn)}
+.elt-st-berhenti{background:var(--bad-bg);color:var(--bad)}
+.elt-st-lain{background:var(--surface);color:var(--ink2)}
+.elt-ket{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none;color:var(--ink);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.elt-ket li{padding-left:12px;border-left:3px solid var(--line)}
+.elt-ket p{margin:4px 0 0}
+.elt-ket small{color:var(--ink2)}
+.elt-riset{font-size:var(--t-body)}
+.elt-tiga{grid-template-columns:repeat(3,minmax(0,1fr))}
+.elt-dua{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center;margin-bottom:12px}
+.elt-cara{margin:0 0 12px;line-height:var(--lh-isi)}
+/* gambar cara kerja: diam, warna mengikuti tema terang dan gelap */
+.elt-g{display:block;width:100%;max-width:340px;height:auto;margin-inline:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.elt-g-air{fill:color-mix(in srgb,var(--info) 22%,var(--card))}
+.elt-g-air2{fill:color-mix(in srgb,var(--info) 40%,var(--card))}
+.elt-g-hangat{fill:color-mix(in srgb,var(--warn) 24%,var(--card))}
+.elt-g-ombak{fill:none;stroke:var(--info);stroke-width:2}
+.elt-g-dasar,.elt-g-darat{fill:color-mix(in srgb,var(--ink2) 34%,var(--card))}
+.elt-g-beton{fill:color-mix(in srgb,var(--ink2) 55%,var(--card))}
+.elt-g-alat{fill:var(--accent)}
+.elt-g-gen{fill:var(--warn)}
+.elt-g-bilah,.elt-g-petir{fill:none;stroke:var(--card);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.elt-g-garis,.elt-g-udara{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.elt-g-udara{stroke-dasharray:3 4}
+.elt-g-arus{fill:none;stroke:var(--info);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:8 6}
+.elt-g-selaput{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:4 3}
+.elt-g-no circle{fill:var(--card);stroke:var(--head);stroke-width:1.5}
+.elt-g-no text{fill:var(--head);font-weight:700;font-size:var(--t-kecil)}
+.elt-tek-deret{display:grid;gap:12px}
+.elt-tek{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.elt-tek-i{display:grid;gap:10px;align-content:start;min-width:0}
+.elt-tek-i>*{margin:0}
+.elt-tek h3{font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.elt-langkah{display:grid;gap:4px;padding-left:22px;line-height:var(--lh-isi)}
+.elt-langkah li::marker{font-weight:700;color:var(--head)}
+/* peta titik lokasi */
+.elt-peta-w{margin-bottom:12px}
+.elt-peta{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.elt-prov path{fill:var(--card);stroke:var(--line-ctl);stroke-width:.6}
+.elt-t{stroke:var(--card);stroke-width:1;fill-opacity:.85}
+.elt-t-gelombang,.elt-sw-gelombang{fill:var(--info);background:var(--info)}
+.elt-t-arus,.elt-sw-arus{fill:var(--accent);background:var(--accent)}
+.elt-t-otec,.elt-sw-otec{fill:var(--warn);background:var(--warn)}
+.elt-t-pasang-surut,.elt-sw-pasang-surut{fill:var(--tp-surya);background:var(--tp-surya)}
+.elt-t-lain,.elt-t-salinitas,.elt-sw-lain,.elt-sw-salinitas{fill:var(--ink2);background:var(--ink2)}
+@media (min-width:768px){
+  .elt-tek{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+  .elt-dua{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+  .elt-butir3{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1000px){.elt-dua-g{grid-template-columns:repeat(2,minmax(0,1fr))}}

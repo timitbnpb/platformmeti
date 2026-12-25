@@ -218,6 +218,22 @@
   },
   {
    "tanggal_ambil": "2026-12-25",
+   "id": "s-petro-cubadak",
+   "judul": "PGE wins Cubadak Panti geothermal PSPE mandate in West Sumatra",
+   "penerbit": "Petromindo",
+   "url": "https://www.petromindo.com/news/article/pge-wins-cubadak-panti-geothermal-pspe-mandate-in-west-sumatra",
+   "terbit": null
+  },
+  {
+   "tanggal_ambil": "2026-12-25",
+   "id": "s-rmol-sulsel",
+   "judul": "PLN teken PPA dua proyek PLTB berkapasitas 130 MW di Sulsel",
+   "penerbit": "RMOL",
+   "url": "https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel",
+   "terbit": "2026-12-06"
+  },
+  {
+   "tanggal_ambil": "2026-12-25",
    "id": "s-rmol-ranau",
    "judul": "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang",
    "penerbit": "RMOL",
@@ -228,7 +244,7 @@
  "putaran": [
   {
    "id": "lel_tdw_wkp_telaga_ranau",
-   "nama": "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu)",
+   "nama": "Lelang WKP panas bumi Telaga Ranu",
    "kategori": "pemerintah",
    "penyelenggara": {
     "nama": "Kementerian ESDM",
@@ -281,6 +297,70 @@
    "tanggal": "2026-01-08"
   },
   {
+   "id": "lel_tdw_pspe_cubudak_panti",
+   "nama": "Lelang PSPE panas bumi Cubadak Panti",
+   "kategori": "pemerintah",
+   "penyelenggara": {
+    "nama": "Kementerian ESDM",
+    "org_id": null
+   },
+   "teknologi": "panas-bumi",
+   "kapasitas_mw": 40,
+   "kapasitas_satuan": "MW",
+   "lokasi": {
+    "teks": "Sumatera Barat",
+    "kode_bps": [
+     "13"
+    ]
+   },
+   "skema": "lelang_pemerintah",
+   "tahap": "pemenang",
+   "tahun": 2025,
+   "riwayat": [
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2025-09-17",
+     "presisi": "hari",
+     "catatan": "Masuk daftar lelang panas bumi 2025.",
+     "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-01",
+     "presisi": "bulan",
+     "catatan": "PT Pertamina Geothermal Energy Tbk diumumkan sebagai calon pelaksana PSPE.",
+     "sumber_id": "s-petro-cubadak"
+    }
+   ],
+   "peserta_jumlah": null,
+   "peserta": [
+    {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": "p_dda1e51dae",
+     "negara": "id",
+     "peran": "peringkat pertama"
+    }
+   ],
+   "pemenang": [
+    {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": "p_dda1e51dae"
+    }
+   ],
+   "harga": null,
+   "investasi_usd_juta": null,
+   "proyek_id": [],
+   "program_id": [],
+   "regulasi_id": [],
+   "sumber_id": "s-petro-cubadak",
+   "tingkat_bukti": "media",
+   "catatan": "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+   "tanggal": "2026-01",
+   "sumber_isian": {
+    "peserta": "https://bcasekuritas.co.id/latest-news/news/pge-siap-dorong-pengembangan-panas-bumi-nasional"
+   }
+  },
+  {
    "id": "lel_tdw_wkp_danau_ranau",
    "nama": "Lelang WKP panas bumi Danau Ranau",
    "kategori": "pemerintah",
@@ -328,14 +408,17 @@
    "peserta": [],
    "pemenang": [],
    "harga": null,
-   "investasi_usd_juta": null,
+   "investasi_usd_juta": 214,
    "proyek_id": [],
    "program_id": [],
    "regulasi_id": [],
    "sumber_id": "s-rmol-ranau",
    "tingkat_bukti": "media",
    "catatan": "Cadangan sekitar 42,6 MWe menurut RMOL.",
-   "tanggal": "2026-12-21"
+   "tanggal": "2026-12-21",
+   "sumber_isian": {
+    "investasi_usd_juta": "https://industri.kontan.co.id/news/kementerian-esdm-buka-lelang-wkp-danau-ranau-tawarkan-pengembangan-panas-bumi-40-mwe"
+   }
   },
   {
    "id": "lel_cirata_2019",
@@ -465,9 +548,33 @@
      "sumber_id": "s-kontan-bali"
     }
    ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
+   "peserta_jumlah": 60,
+   "peserta": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id",
+     "peran": "konsorsium pemenang"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph",
+     "peran": "konsorsium pemenang"
+    }
+   ],
+   "pemenang": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": 22.23,
    "proyek_id": [
@@ -478,7 +585,12 @@
    "sumber_id": "s-kontan-bali",
    "tingkat_bukti": "media",
    "catatan": "Skema 2017-2020 menurut IESR: pemilihan langsung berbasis kuota PLN dengan prakualifikasi DPT (Bali 2 x 25 MWp). Harga tawar tidak diumumkan.",
-   "tanggal": "2019"
+   "tanggal": "2019",
+   "sumber_isian": {
+    "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
+    "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
+    "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
+   }
   },
   {
    "id": "lel_bali_timur_2019",
@@ -509,9 +621,33 @@
      "sumber_id": "s-kontan-bali"
     }
    ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
+   "peserta_jumlah": 60,
+   "peserta": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id",
+     "peran": "konsorsium pemenang"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph",
+     "peran": "konsorsium pemenang"
+    }
+   ],
+   "pemenang": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": 21.3,
    "proyek_id": [],
@@ -520,7 +656,12 @@
    "sumber_id": "s-kontan-bali",
    "tingkat_bukti": "media",
    "catatan": "Nilai proyek sekitar US$21,3 juta menurut Kontan; bukan harga jual listrik.",
-   "tanggal": "2019"
+   "tanggal": "2019",
+   "sumber_isian": {
+    "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
+    "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
+    "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
+   }
   },
   {
    "id": "lel_hijaunesia_2023",
@@ -597,8 +738,12 @@
    "kapasitas_mw": 500,
    "kapasitas_satuan": "MW",
    "lokasi": {
-    "teks": "Lima lokasi (tidak disebut)",
-    "kode_bps": []
+    "teks": "Banyuwangi, Pasuruan, Gajah Mungkur, Kedung Ombo, dan Jatigede",
+    "kode_bps": [
+     "32",
+     "33",
+     "35"
+    ]
    },
    "skema": "kerja_sama_anak_usaha",
    "tahap": "penawaran",
@@ -624,7 +769,7 @@
    "regulasi_id": [],
    "sumber_id": "s-dunia-hijaunesia",
    "tingkat_bukti": "media",
-   "catatan": "Hasil akhir paket ini tidak ditemukan pada sumber terbuka yang dibaca.",
+   "catatan": "Lima lokasi masing-masing 100 MW, tiga di antaranya terapung. Hasil akhir paket ini tidak ditemukan pada sumber terbuka yang dibaca.",
    "tanggal": "2024-04-06"
   },
   {
@@ -655,7 +800,32 @@
     }
    ],
    "peserta_jumlah": 4,
-   "peserta": [],
+   "peserta": [
+    {
+     "nama": "GCL (Golden Concord Limited)",
+     "org_id": null,
+     "negara": "cn",
+     "peran": "mitra"
+    },
+    {
+     "nama": "Vena Energy",
+     "org_id": "p_ef20787d46",
+     "negara": "sg",
+     "peran": "mitra"
+    },
+    {
+     "nama": "Masdar",
+     "org_id": "p_45c7d8a27f",
+     "negara": "ae",
+     "peran": "mitra"
+    },
+    {
+     "nama": "ACWA Power",
+     "org_id": "p_0e6d34a26d",
+     "negara": "sa",
+     "peran": "mitra"
+    }
+   ],
    "pemenang": [
     {
      "nama": "GCL (China)",
@@ -689,7 +859,10 @@
    "sumber_id": "s-cnbc-adb300",
    "tingkat_bukti": "media",
    "catatan": "Sumber menyebut keempat mitra 'akan bergabung'; belum ada PPA yang disebut. Nama proyek dan lokasi tidak ditulis.",
-   "tanggal": "2025-11-04"
+   "tanggal": "2025-11-04",
+   "sumber_isian": {
+    "peserta": "https://www.cnbcindonesia.com/news/20251104152449-4-682209/pln-gandeng-adb-garap-3-plts-berkapasitas-300-mw"
+   }
   },
   {
    "id": "lel_jatigede_2025",
@@ -1270,7 +1443,7 @@
   },
   {
    "id": "lel_pltb_sulbagsel_2025",
-   "nama": "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW (rencana)",
+   "nama": "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW",
    "kategori": "pln",
    "penyelenggara": {
     "nama": "PLN",
@@ -1280,13 +1453,13 @@
    "kapasitas_mw": 130,
    "kapasitas_satuan": "MW",
    "lokasi": {
-    "teks": "Sulawesi Selatan",
+    "teks": "Jeneponto, Sulawesi Selatan",
     "kode_bps": [
      "73"
     ]
    },
    "skema": "tidak_dinyatakan",
-   "tahap": "rencana",
+   "tahap": "ppa",
    "tahun": 2025,
    "riwayat": [
     {
@@ -1295,11 +1468,27 @@
      "presisi": "hari",
      "catatan": "Bisnis.com: PLN akan segera melelang dua PLTB (60 MW dan 70 MW), dekat PLTB Sidrap I dan II milik BREN.",
      "sumber_id": "s-bisnis-bren"
+    },
+    {
+     "tahap": "ppa",
+     "tanggal": "2026-12-06",
+     "presisi": "hari",
+     "catatan": "Perjanjian jual beli listrik dua proyek diteken; tanggal mengikuti pemberitaan.",
+     "sumber_id": "s-rmol-sulsel"
     }
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [],
+   "pemenang": [
+    {
+     "nama": "PT Nusantara Bayu Jeneponto (Vena Energy dan PLN Nusantara Renewables), 70 MW",
+     "org_id": null
+    },
+    {
+     "nama": "PT Indonesia Bayu Jeneponto (Vena Energy dan PLN Indonesia Power Renewables), 60 MW",
+     "org_id": null
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [],
@@ -1315,10 +1504,10 @@
      "mw": 70
     }
    ],
-   "sumber_id": "s-bisnis-bren",
+   "sumber_id": "s-rmol-sulsel",
    "tingkat_bukti": "media",
-   "catatan": "Halaman sumber tidak dapat dibaca langsung; fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi.",
-   "tanggal": "2025-02-21"
+   "catatan": "Dua proyek di Jeneponto dikembangkan bersama Vena Energy. Proses lelang resmi tidak terkonfirmasi.",
+   "tanggal": "2026-12-06"
   },
   {
    "id": "lel_plts7_pemerintah_2026",
@@ -1457,48 +1646,6 @@
     "teks": "Jawa Barat",
     "kode_bps": [
      "32"
-    ]
-   },
-   "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
-   "tahun": 2025,
-   "riwayat": [
-    {
-     "tahap": "pengumuman",
-     "tanggal": "2025-09-17",
-     "presisi": "hari",
-     "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
-     "sumber_id": "s-cnbc-lelang-2025"
-    }
-   ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
-   "harga": null,
-   "investasi_usd_juta": null,
-   "proyek_id": [],
-   "program_id": [],
-   "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
-   "tingkat_bukti": "media",
-   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
-  },
-  {
-   "id": "lel_tdw_pspe_cubudak_panti",
-   "nama": "Lelang PSPE panas bumi Cubudak-Panti",
-   "kategori": "pemerintah",
-   "penyelenggara": {
-    "nama": "Kementerian ESDM",
-    "org_id": null
-   },
-   "teknologi": "panas-bumi",
-   "kapasitas_mw": 40,
-   "kapasitas_satuan": "MW",
-   "lokasi": {
-    "teks": "Sumatera Barat",
-    "kode_bps": [
-     "13"
     ]
    },
    "skema": "lelang_pemerintah",

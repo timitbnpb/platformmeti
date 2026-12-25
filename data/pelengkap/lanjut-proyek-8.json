@@ -1,0 +1,130 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "gem-hydropower-L100001064180",
+   "isi": {
+    "cod_rencana": 2030
+   },
+   "sumber": {
+    "cod_rencana": "https://listrikindonesia.com/detail/16784/proyek-plta-batoq-kelo-diteken-target-operasi-2030"
+   }
+  },
+  {
+   "id": "gem-hydropower-L100000602135",
+   "isi": {
+    "cod_rencana": 2035
+   },
+   "sumber": {
+    "cod_rencana": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=268"
+   }
+  },
+  {
+   "id": "pj_0272",
+   "isi": {
+    "cod_terbaru": 2019
+   },
+   "sumber": {
+    "cod_terbaru": "https://www.thinkgeoenergy.com/first-45-mw-of-sorik-marapi-geothermal-project-started-commercial-operation/"
+   }
+  },
+  {
+   "id": "pj_0237",
+   "isi": {
+    "pemilik": {
+     "nama": "Star Energy Geothermal",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/pltp-salak-binary-rampung-kapasitas-pltp-barito-renewables-bren-tambah-155-mw"
+   }
+  },
+  {
+   "id": "pj_0199",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Berkah Alam Lestari Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/barata-indonesia-akan-bangun-dua-pltm-di-sumatera-utara"
+   }
+  },
+  {
+   "id": "pj_0147",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Tengah"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121",
+    "prov": "https://id.wikipedia.org/wiki/Topo_Jaya,_Uwapa,_Nabire"
+   }
+  },
+  {
+   "id": "rp_6fb89bad",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Barat Daya"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1144",
+    "prov": "https://id.wikipedia.org/wiki/Teminabuan,_Sorong_Selatan"
+   }
+  },
+  {
+   "id": "rp_e2375f20",
+   "isi": {
+    "prov": "Papua Barat Daya"
+   },
+   "sumber": {
+    "prov": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1144"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066605",
+   "isi": {
+    "pemilik": {
+     "nama": "Pemerintah Kabupaten Karangasem",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/21049/plts-rp26-miliar-di-karangasem-terbengkalai-panel-surya-kini-ditelan-semak"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066588",
+   "isi": {
+    "pemilik": {
+     "nama": "Danone-AQUA",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/danone-aqua-pasang-plts-atap-dengan-kapasitas-2112-kwp-di-pabrik-mekarsari"
+   }
+  }
+ ]
+}

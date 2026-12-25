@@ -324,6 +324,7 @@ export async function mulaiHalaman() {
   pasangPilih();
   if (saya.masuk) { catatHalaman(); pantauSesi(); }
   if (saya.masuk) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(location.pathname.replace(/\/$/, ""))).catch(() => {});
+  if (saya.masuk) import("/inti/angka_bicara.js").then((m) => m.pasangAngkaBicara()).catch(() => {}); // angka bicara dan risiko sektor, dimuat malas di kaki halaman
   ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});
   return saya;

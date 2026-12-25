@@ -1,0 +1,186 @@
+{
+ "berkas": "statistik_pln.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "11",
+   "isi": {
+    "beban_puncak_mw": 675
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "12",
+   "isi": {
+    "beban_puncak_mw": 2181
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "13",
+   "isi": {
+    "beban_puncak_mw": 699
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "14",
+   "isi": {
+    "beban_puncak_mw": 1073
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "15",
+   "isi": {
+    "beban_puncak_mw": 519
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "16",
+   "isi": {
+    "beban_puncak_mw": 1221
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "17",
+   "isi": {
+    "beban_puncak_mw": 254
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "18",
+   "isi": {
+    "beban_puncak_mw": 1318
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "19",
+   "isi": {
+    "beban_puncak_mw": 325.29
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
+  },
+  {
+   "id": "31",
+   "isi": {
+    "beban_puncak_mw": 5917
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "32",
+   "isi": {
+    "beban_puncak_mw": 8725
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "33",
+   "isi": {
+    "beban_puncak_mw": 4296
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "34",
+   "isi": {
+    "beban_puncak_mw": 622
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "35",
+   "isi": {
+    "beban_puncak_mw": 6937
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "36",
+   "isi": {
+    "beban_puncak_mw": 4143
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "51",
+   "isi": {
+    "beban_puncak_mw": 1164
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  },
+  {
+   "id": "52",
+   "isi": {
+    "beban_puncak_mw": 617.53
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
+  },
+  {
+   "id": "53",
+   "isi": {
+    "beban_puncak_mw": 367.81
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
+  },
+  {
+   "id": "81",
+   "isi": {
+    "beban_puncak_mw": 228.5
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   }
+  },
+  {
+   "id": "82",
+   "isi": {
+    "beban_puncak_mw": 114.15
+   },
+   "sumber": {
+    "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   }
+  }
+ ]
+}

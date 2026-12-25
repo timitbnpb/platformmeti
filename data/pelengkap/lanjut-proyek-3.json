@@ -1,0 +1,187 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0128",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1077"
+   }
+  },
+  {
+   "id": "pj_0175",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1039"
+   }
+  },
+  {
+   "id": "pj_0263",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=963"
+   }
+  },
+  {
+   "id": "pj_0282",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1122"
+   }
+  },
+  {
+   "id": "pj_0313",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1077"
+   }
+  },
+  {
+   "id": "pj_0171",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=980"
+   }
+  },
+  {
+   "id": "pj_0114",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=735"
+   }
+  },
+  {
+   "id": "pj_0143",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN Indonesia Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://id.wikipedia.org/wiki/PLN_Indonesia_Power"
+   }
+  },
+  {
+   "id": "pj_0221",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Sabang Geothermal Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://petromindo.com/news/article/sabang-geothermal-seeks-partner-to-finance-pltp-project"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024228",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.power-technology.com/marketdata/power-plant-profile-lombok-solar-pv-park-1-indonesia/"
+   }
+  },
+  {
+   "id": "gem_wind_L100001062466",
+   "isi": {
+    "pemilik": {
+     "nama": "PT UPC Renewables Indonesia",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.power-technology.com/marketdata/power-plant-profile-sukabumi-wind-farm-indonesia/"
+   }
+  },
+  {
+   "id": "gem-solar-L100000801458",
+   "isi": {
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "cod_rencana": "https://www.power-technology.com/data-insights/power-plant-profile-pt-bukit-asam-solar-pv-park-ii-indonesia/"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100000602132",
+   "isi": {
+    "cod_rencana": 2030
+   },
+   "sumber": {
+    "cod_rencana": "https://www.dunia-energi.com/kayan-hydropower-akan-kebut-proyek-plta-mentarang-pertengahan-2025/"
+   }
+  },
+  {
+   "id": "pj_0293",
+   "isi": {
+    "mw": 1040
+   },
+   "sumber": {
+    "mw": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Indonesia"
+   }
+  }
+ ]
+}

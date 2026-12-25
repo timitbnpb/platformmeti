@@ -1,0 +1,1419 @@
+{
+ "id": "kesehatan",
+ "nama": {
+  "id": "Kesehatan",
+  "en": "Health"
+ },
+ "lead": {
+  "id": "Puskesmas dan rumah sakit butuh listrik yang tidak putus untuk persalinan, vaksin, oksigen, dan alat medis. Surya dengan atau tanpa baterai, ditambah hemat energi, dapat menjawabnya asalkan perawatannya dibiayai sejak awal.",
+  "en": "Health centres and hospitals need uninterrupted power for childbirth, vaccines, oxygen and medical devices. Solar with or without batteries, plus efficiency, can meet that need if upkeep is funded from the start."
+ },
+ "angka": [
+  {
+   "label": {
+    "id": "Penduduk yang dilayani fasilitas kesehatan tanpa listrik atau dengan listrik tidak andal (negara berpendapatan rendah dan menengah bawah)",
+    "en": "People served by health facilities with no or unreliable electricity (low and lower-middle income countries)"
+   },
+   "nilai": 1000000000,
+   "satuan": {
+    "id": "orang (mendekati)",
+    "en": "people (close to)"
+   },
+   "tahun": 2023,
+   "lingkup": "dunia",
+   "sumber": "s2"
+  },
+  {
+   "label": {
+    "id": "Fasilitas kesehatan tanpa listrik sama sekali di Afrika sub-Sahara",
+    "en": "Health facilities with no electricity at all in sub-Saharan Africa"
+   },
+   "nilai": 15,
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "tahun": 2023,
+   "lingkup": "dunia",
+   "sumber": "s1"
+  },
+  {
+   "label": {
+    "id": "Kebutuhan dana mendesak untuk elektrifikasi minimum fasilitas kesehatan",
+    "en": "Urgent funding needed for minimum electrification of health facilities"
+   },
+   "nilai": 4.9,
+   "satuan": {
+    "id": "miliar dolar AS",
+    "en": "billion US dollars"
+   },
+   "tahun": 2023,
+   "lingkup": "dunia",
+   "sumber": "s2"
+  },
+  {
+   "label": {
+    "id": "Jumlah puskesmas",
+    "en": "Number of community health centres (puskesmas)"
+   },
+   "nilai": 10268,
+   "satuan": {
+    "id": "unit",
+    "en": "units"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s3"
+  },
+  {
+   "label": {
+    "id": "Jumlah rumah sakit",
+    "en": "Number of hospitals"
+   },
+   "nilai": 3155,
+   "satuan": {
+    "id": "unit",
+    "en": "units"
+   },
+   "tahun": 2023,
+   "lingkup": "Indonesia",
+   "sumber": "s4"
+  },
+  {
+   "label": {
+    "id": "Timbulan limbah medis sebelum pandemi",
+    "en": "Medical waste generated before the pandemic"
+   },
+   "nilai": 290,
+   "satuan": {
+    "id": "ton per hari",
+    "en": "tonnes per day"
+   },
+   "tahun": 2019,
+   "lingkup": "Indonesia",
+   "sumber": "s5"
+  },
+  {
+   "label": {
+    "id": "Limbah medis yang tidak terkelola dengan baik sebelum pandemi",
+    "en": "Medical waste not properly managed before the pandemic"
+   },
+   "nilai": 74,
+   "satuan": {
+    "id": "ton per hari",
+    "en": "tonnes per day"
+   },
+   "tahun": 2019,
+   "lingkup": "Indonesia",
+   "sumber": "s5"
+  },
+  {
+   "label": {
+    "id": "Kulkas dan pembeku vaksin surya langsung yang sudah dikirim UNICEF",
+    "en": "Solar direct-drive vaccine fridges and freezers delivered by UNICEF"
+   },
+   "nilai": 130000,
+   "satuan": {
+    "id": "unit (lebih dari)",
+    "en": "units (more than)"
+   },
+   "tahun": 2026,
+   "lingkup": "dunia",
+   "sumber": "s6"
+  }
+ ],
+ "rantai": [
+  {
+   "tahap": "kebutuhan",
+   "isi": {
+    "id": "Listrik untuk lampu persalinan, rantai dingin vaksin, alat medis, oksigen, komunikasi, dan air bersih. Sebagian besar harus menyala juga pada malam hari.",
+    "en": "Power for delivery room lighting, the vaccine cold chain, medical devices, oxygen, communication and clean water. Much of it must run at night too."
+   },
+   "pelaku": {
+    "id": "Puskesmas, puskesmas pembantu, klinik, rumah sakit, dinas kesehatan",
+    "en": "Health centres, auxiliary centres, clinics, hospitals, district health offices"
+   },
+   "sumber": [
+    "s1"
+   ]
+  },
+  {
+   "tahap": "sumber_daya",
+   "isi": {
+    "id": "Sinar matahari tersedia di hampir semua lokasi. Sebagai patokan proyeksi, atap 416 kWp di Kudus diperkirakan menghasilkan 584,4 MWh per tahun.",
+    "en": "Sunlight is available at almost every site. As a projection benchmark, a 416 kWp roof in Kudus is expected to produce 584.4 MWh a year."
+   },
+   "pelaku": {
+    "id": "Pengelola gedung, perencana energi",
+    "en": "Building managers, energy planners"
+   },
+   "sumber": [
+    "s12"
+   ]
+  },
+  {
+   "tahap": "teknologi",
+   "isi": {
+    "id": "Panel surya dengan atau tanpa baterai, kulkas vaksin yang digerakkan surya langsung, konsentrator oksigen surya, serta lampu dan alat hemat energi.",
+    "en": "Solar panels with or without batteries, solar direct-drive vaccine fridges, solar oxygen concentrators, and efficient lights and devices."
+   },
+   "pelaku": {
+    "id": "Perekayasa, pemasok alat kesehatan dan energi",
+    "en": "Engineers, medical and energy equipment suppliers"
+   },
+   "sumber": [
+    "s6",
+    "s9"
+   ]
+  },
+  {
+   "tahap": "pemasok",
+   "isi": {
+    "id": "Pemasok PLTS dan pemasang swasta untuk rumah sakit, penyedia lewat katalog elektronik untuk puskesmas, dan pemasok alat rantai dingin yang lolos prakualifikasi WHO.",
+    "en": "Private solar developers for hospitals, e-catalogue vendors for health centres, and WHO prequalified cold chain suppliers."
+   },
+   "pelaku": {
+    "id": "Pengembang PLTS, penyedia katalog, pabrikan alat rantai dingin",
+    "en": "Solar developers, catalogue vendors, cold chain manufacturers"
+   },
+   "sumber": [
+    "s12",
+    "s16",
+    "s8"
+   ]
+  },
+  {
+   "tahap": "pembiayaan",
+   "isi": {
+    "id": "Anggaran daerah dan pusat, kerja sama jangka panjang dengan pengembang, tanggung jawab sosial perusahaan, dan hibah lembaga internasional.",
+    "en": "Local and national budgets, long-term developer agreements, corporate social responsibility and international grants."
+   },
+   "pelaku": {
+    "id": "Pemerintah daerah, pengembang, BUMN, donor",
+    "en": "Local governments, developers, state companies, donors"
+   },
+   "sumber": [
+    "s12",
+    "s15",
+    "s16",
+    "s18"
+   ]
+  },
+  {
+   "tahap": "pemasangan",
+   "isi": {
+    "id": "Daftar beban vital dibuat lebih dulu dan instalasi listrik dipisah menurut kelompok beban, agar sistem cadangan tidak kelebihan beban saat PLN padam.",
+    "en": "List vital loads first and split the wiring by load group, so the backup system is not overloaded during grid outages."
+   },
+   "pelaku": {
+    "id": "Pemasang, teknisi fasilitas, dinas kesehatan",
+    "en": "Installers, facility technicians, health office"
+   },
+   "sumber": [
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "tahap": "operasi",
+   "isi": {
+    "id": "Perlu petugas yang tinggal dekat lokasi, kontrak garansi dan suku cadang, serta anggaran ganti baterai.",
+    "en": "Needs a nearby operator, warranty and spare part contracts, and a budget for battery replacement."
+   },
+   "pelaku": {
+    "id": "Petugas puskesmas, teknisi daerah, penyedia",
+    "en": "Health staff, local technicians, vendors"
+   },
+   "sumber": [
+    "s16",
+    "s19"
+   ]
+  },
+  {
+   "tahap": "hasil",
+   "isi": {
+    "id": "Persalinan malam lebih aman, vaksin tetap dingin, oksigen tersedia, dan tagihan listrik atau solar genset berkurang.",
+    "en": "Safer night deliveries, vaccines kept cold, oxygen available, and lower electricity or generator fuel bills."
+   },
+   "pelaku": {
+    "id": "Tenaga kesehatan, pasien",
+    "en": "Health workers, patients"
+   },
+   "sumber": [
+    "s9",
+    "s10",
+    "s18"
+   ]
+  },
+  {
+   "tahap": "akhir_pakai",
+   "isi": {
+    "id": "Panel berumur panjang tetapi baterai bekas harus ditangani. Desain tanpa baterai, seperti kulkas surya langsung, mengurangi beban itu.",
+    "en": "Panels last long but used batteries must be handled. Battery-free designs such as direct-drive fridges reduce that burden."
+   },
+   "pelaku": {
+    "id": "Penyedia, pengelola limbah berizin",
+    "en": "Vendors, licensed waste handlers"
+   },
+   "sumber": [
+    "s7"
+   ]
+  }
+ ],
+ "penerapan": [
+  {
+   "id": "plts_puskesmas_terpencil",
+   "nama": {
+    "id": "PLTS dan baterai untuk puskesmas terpencil",
+    "en": "Solar and battery system for remote health centres"
+   },
+   "kegiatan": {
+    "id": "Layanan 24 jam, persalinan, gawat darurat",
+    "en": "24 hour services, childbirth, emergencies"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan"
+   ],
+   "cara_kerja": {
+    "id": "Panel mengisi baterai pada siang hari; inverter menyalurkan listrik ke beban vital siang dan malam, sendiri atau mendampingi PLN dan genset.",
+    "en": "Panels charge batteries by day; an inverter supplies vital loads day and night, alone or alongside the grid and a generator."
+   },
+   "skala": {
+    "id": "Satu fasilitas, dirancang dari daftar beban vital",
+    "en": "One facility, sized from its vital load list"
+   },
+   "biaya": {
+    "id": "Contoh Ambon: Rp3,6 miliar untuk empat puskesmas, sebagai sistem cadangan.",
+    "en": "Ambon example: Rp3.6 billion for four health centres, as backup systems."
+   },
+   "manfaat": {
+    "id": "Lampu, inkubator, dan alat vital tidak bergantung pada pasokan yang sering padam atau pada solar genset.",
+    "en": "Lights, incubators and vital devices no longer depend on an unreliable supply or generator fuel."
+   },
+   "cocok_bila": {
+    "id": "Pasokan sering padam atau tidak ada, dan ada anggaran perawatan tahunan.",
+    "en": "Supply is often down or absent and there is an annual maintenance budget."
+   },
+   "hindari_bila": {
+    "id": "Tidak ada teknisi, penyedia, atau dana ganti baterai.",
+    "en": "There is no technician, vendor or battery replacement fund."
+   },
+   "perawatan": {
+    "id": "Bersihkan panel, pantau baterai dan beban, pegang kontrak garansi.",
+    "en": "Clean panels, monitor batteries and loads, keep a warranty contract."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "paket_lampu_persalinan",
+   "nama": {
+    "id": "Paket surya ringkas untuk ruang persalinan",
+    "en": "Compact solar kit for delivery rooms"
+   },
+   "kegiatan": {
+    "id": "Penerangan persalinan malam dan daya alat kecil",
+    "en": "Night delivery lighting and small device power"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan",
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Satu kotak berisi pengatur, baterai, lampu LED, dan colokan yang diisi panel surya kecil.",
+    "en": "A single case with controller, battery, LED lights and outlets, charged by a small solar panel."
+   },
+   "skala": {
+    "id": "Satu ruang persalinan",
+    "en": "One delivery room"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Uji di 30 fasilitas Uganda: dipakai pada 83 persen persalinan malam. Setahun kemudian lampu masih menyala di 90 persen fasilitas, tetapi semua komponen utuh hanya di 60 persen.",
+    "en": "Trial in 30 Ugandan facilities: used in 83 percent of night deliveries. A year later lights still worked in 90 percent, but all components only in 60 percent."
+   },
+   "cocok_bila": {
+    "id": "Fasilitas kecil dengan penerangan buruk dan belum mampu membeli sistem besar.",
+    "en": "Small facilities with poor lighting that cannot yet afford a large system."
+   },
+   "hindari_bila": {
+    "id": "Beban yang dibutuhkan besar, misalnya pendingin ruangan atau alat laboratorium berat.",
+    "en": "Loads are large, such as air conditioning or heavy laboratory equipment."
+   },
+   "perawatan": {
+    "id": "Latih bidan memakainya dan sediakan penggantian komponen kecil.",
+    "en": "Train midwives to use it and stock replacements for small parts."
+   },
+   "kesiapan": "baru-di-luar",
+   "tepat_guna": false,
+   "sumber": [
+    "s10"
+   ]
+  },
+  {
+   "id": "kulkas_vaksin_surya",
+   "nama": {
+    "id": "Kulkas vaksin surya tanpa baterai",
+    "en": "Battery-free solar vaccine refrigerator"
+   },
+   "kegiatan": {
+    "id": "Penyimpanan vaksin",
+    "en": "Vaccine storage"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Panel menggerakkan kompresor secara langsung dan dingin disimpan dalam bahan beku, sehingga suhu terjaga tanpa baterai.",
+    "en": "The panel drives the compressor directly and cold is stored as a frozen medium, so temperature holds without a battery."
+   },
+   "skala": {
+    "id": "Satu puskesmas atau pos imunisasi",
+    "en": "One health centre or immunisation post"
+   },
+   "biaya": {
+    "id": "Sekitar 2.500 dolar AS per unit menurut perkiraan UNICEF tahun 2015.",
+    "en": "About US$2,500 per unit by UNICEF's 2015 estimate."
+   },
+   "manfaat": {
+    "id": "Tanpa biaya bahan bakar atau tagihan listrik, dan tanpa ganti baterai.",
+    "en": "No fuel or electricity bill and no battery replacement."
+   },
+   "cocok_bila": {
+    "id": "Listrik tidak ada atau andal kurang dari delapan jam sehari.",
+    "en": "No electricity or less than eight reliable hours a day."
+   },
+   "hindari_bila": {
+    "id": "Lokasi pemasangan panel tertutup bayangan sepanjang hari.",
+    "en": "The panel site is shaded for most of the day."
+   },
+   "perawatan": {
+    "id": "Bersihkan panel, catat suhu harian, pakai unit yang lolos prakualifikasi WHO.",
+    "en": "Clean panels, log temperature daily, use WHO prequalified units."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s7",
+    "s8"
+   ]
+  },
+  {
+   "id": "pembeku_es_vaksin",
+   "nama": {
+    "id": "Pembeku surya untuk paket es pembawa vaksin",
+    "en": "Solar freezer for vaccine carrier ice packs"
+   },
+   "kegiatan": {
+    "id": "Imunisasi keliling ke dusun dan pulau",
+    "en": "Outreach immunisation to hamlets and islands"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Pembeku surya langsung membekukan paket es untuk tas dan kotak pembawa vaksin.",
+    "en": "A direct-drive freezer freezes ice packs for vaccine carriers and cold boxes."
+   },
+   "skala": {
+    "id": "Satu puskesmas dengan jangkauan beberapa desa",
+    "en": "One health centre serving several villages"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Petugas bisa membawa vaksin ke lokasi sulit dijangkau.",
+    "en": "Health workers can carry vaccines to hard-to-reach communities."
+   },
+   "cocok_bila": {
+    "id": "Ada jadwal imunisasi keliling dan listrik tidak andal.",
+    "en": "Outreach sessions are scheduled and power is unreliable."
+   },
+   "hindari_bila": {
+    "id": "Sudah ada listrik andal dan pembeku memadai.",
+    "en": "Reliable power and adequate freezers already exist."
+   },
+   "perawatan": {
+    "id": "Sama dengan kulkas vaksin surya.",
+    "en": "Same as the solar vaccine refrigerator."
+   },
+   "kesiapan": "baru-di-luar",
+   "tepat_guna": false,
+   "sumber": [
+    "s6"
+   ]
+  },
+  {
+   "id": "oksigen_surya",
+   "nama": {
+    "id": "Konsentrator oksigen bertenaga surya",
+    "en": "Solar-powered oxygen concentrator"
+   },
+   "kegiatan": {
+    "id": "Terapi oksigen anak dengan pneumonia dan kondisi gawat",
+    "en": "Oxygen therapy for children with pneumonia and emergencies"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan"
+   ],
+   "cara_kerja": {
+    "id": "Panel dan bank baterai menyalakan konsentrator yang memekatkan oksigen dari udara, tanpa tabung dan tanpa jaringan listrik.",
+    "en": "Panels and a battery bank run a concentrator that extracts oxygen from air, with no cylinders or grid."
+   },
+   "skala": {
+    "id": "Ruang anak di rumah sakit atau puskesmas rawat inap",
+    "en": "Paediatric ward of a rural hospital or inpatient centre"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Uji di 20 fasilitas perdesaan Uganda: kematian 48 jam turun dari 5,1 menjadi 2,9 persen.",
+    "en": "Trial in 20 rural Ugandan facilities: 48 hour mortality fell from 5.1 to 2.9 percent."
+   },
+   "cocok_bila": {
+    "id": "Pasokan tabung sulit dan ada tenaga yang memantau pasien.",
+    "en": "Cylinder supply is difficult and staff can monitor patients."
+   },
+   "hindari_bila": {
+    "id": "Kebutuhan aliran oksigen tinggi melebihi kemampuan konsentrator.",
+    "en": "Required oxygen flow exceeds what concentrators deliver."
+   },
+   "perawatan": {
+    "id": "Cek kemurnian oksigen, saringan, dan baterai; siapkan cadangan. Jauhkan api dan rokok dari oksigen.",
+    "en": "Check oxygen purity, filters and batteries; keep a backup. Keep flames and smoking away from oxygen."
+   },
+   "kesiapan": "baru-di-luar",
+   "tepat_guna": false,
+   "sumber": [
+    "s9"
+   ]
+  },
+  {
+   "id": "plts_atap_rumah_sakit",
+   "nama": {
+    "id": "PLTS atap rumah sakit tersambung jaringan",
+    "en": "Grid-tied rooftop solar for hospitals"
+   },
+   "kegiatan": {
+    "id": "Beban siang: pendingin ruangan, alat, penerangan",
+    "en": "Daytime loads: cooling, equipment, lighting"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Listrik panel dipakai langsung oleh gedung pada siang hari; PLN menutup sisanya.",
+    "en": "The building uses solar power directly by day; the grid covers the rest."
+   },
+   "skala": {
+    "id": "Puluhan sampai ratusan kWp per rumah sakit",
+    "en": "Tens to hundreds of kWp per hospital"
+   },
+   "biaya": {
+    "id": "Studi RSUD Trenggalek: 55 kWp bernilai investasi Rp2,04 miliar, balik modal sekitar 18 tahun.",
+    "en": "Trenggalek regional hospital study: 55 kWp with Rp2.04 billion investment, payback about 18 years."
+   },
+   "manfaat": {
+    "id": "Mengurangi pembelian listrik; dapat dibiayai pengembang lewat kerja sama jangka panjang.",
+    "en": "Cuts grid purchases; a developer can finance it under a long-term agreement."
+   },
+   "cocok_bila": {
+    "id": "Atap kuat, bebas bayangan, dan beban siang besar.",
+    "en": "Strong unshaded roof and large daytime load."
+   },
+   "hindari_bila": {
+    "id": "Yang dicari listrik cadangan: PLTS tersambung jaringan tanpa baterai ikut mati saat PLN padam. Juga bila modal sendiri terbatas dan balik modal panjang tidak bisa diterima.",
+    "en": "Backup power is the goal: grid-tied solar without batteries also shuts off during outages. Also when own capital is limited and a long payback is unacceptable."
+   },
+   "perawatan": {
+    "id": "Pembersihan modul, pemeriksaan inverter, pemantauan produksi.",
+    "en": "Module cleaning, inverter checks, output monitoring."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s12",
+    "s14"
+   ]
+  },
+  {
+   "id": "cadangan_baterai_vital",
+   "nama": {
+    "id": "Listrik cadangan surya untuk beban vital",
+    "en": "Solar backup power for vital loads"
+   },
+   "kegiatan": {
+    "id": "Menjaga vaksin, laboratorium, dan ruang obat saat PLN padam",
+    "en": "Keeping vaccines, laboratory and pharmacy running during outages"
+   },
+   "teknologi": [
+    "surya",
+    "penyimpanan"
+   ],
+   "cara_kerja": {
+    "id": "Beban vital dipisah pada jalur sendiri yang otomatis beralih ke baterai saat PLN padam.",
+    "en": "Vital loads sit on a separate circuit that switches to battery when the grid fails."
+   },
+   "skala": {
+    "id": "Beberapa kilowatt per fasilitas",
+    "en": "A few kilowatts per facility"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Layanan penting tetap jalan tanpa menyalakan genset.",
+    "en": "Essential services continue without starting a generator."
+   },
+   "cocok_bila": {
+    "id": "Padam sering tetapi jaringan tersedia.",
+    "en": "Outages are frequent but a grid exists."
+   },
+   "hindari_bila": {
+    "id": "Semua peralatan gedung akan disambung tanpa pembagian beban.",
+    "en": "All building equipment would be connected without load separation."
+   },
+   "perawatan": {
+    "id": "Uji peralihan berkala dan awasi agar beban tidak bertambah diam-diam.",
+    "en": "Test changeover regularly and stop loads from creeping up."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "efisiensi_dan_beban",
+   "nama": {
+    "id": "Lampu LED, audit beban, dan pengaturan instalasi",
+    "en": "LED lighting, load audit and circuit planning"
+   },
+   "kegiatan": {
+    "id": "Seluruh layanan",
+    "en": "All services"
+   },
+   "teknologi": [
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Catat daya tiap alat, ganti lampu boros, matikan yang tidak perlu, dan pisahkan jalur vital.",
+    "en": "List every device's power draw, replace wasteful lamps, switch off what is not needed and separate vital circuits."
+   },
+   "skala": {
+    "id": "Semua ukuran fasilitas",
+    "en": "Any facility size"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Memperkecil ukuran PLTS dan baterai yang harus dibeli serta mencegah kelebihan beban.",
+    "en": "Shrinks the solar and battery system to buy and prevents overload."
+   },
+   "cocok_bila": {
+    "id": "Selalu, sebelum membeli pembangkit.",
+    "en": "Always, before buying generation."
+   },
+   "hindari_bila": {
+    "id": "Tidak ada alasan menunda; hati-hati hanya saat memindah jalur alat medis.",
+    "en": "No reason to delay; only take care when rewiring medical devices."
+   },
+   "perawatan": {
+    "id": "Perbarui daftar beban setiap ada alat baru.",
+    "en": "Update the load list whenever equipment is added."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": true,
+   "sumber": [
+    "s12",
+    "s16"
+   ]
+  },
+  {
+   "id": "sterilisasi_uap_surya",
+   "nama": {
+    "id": "Sterilisasi alat dengan uap surya pasif",
+    "en": "Passive solar steam sterilisation"
+   },
+   "kegiatan": {
+    "id": "Sterilisasi alat medis",
+    "en": "Sterilising medical instruments"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Kolektor surya berlapis isolator tembus pandang menghasilkan uap bertekanan untuk autoklaf tanpa listrik atau bahan bakar.",
+    "en": "A solar collector with a transparent insulator makes pressurised steam for an autoclave without electricity or fuel."
+   },
+   "skala": {
+    "id": "Autoklaf klinik kecil dengan kolektor sekitar 2 meter persegi",
+    "en": "Small clinic autoclave with a collector of about 2 square metres"
+   },
+   "biaya": {
+    "id": "Peneliti memperkirakan sekitar 160 dolar AS bila bahan isolatornya sudah diproduksi massal.",
+    "en": "Researchers estimate about US$160 once the insulator is mass produced."
+   },
+   "manfaat": {
+    "id": "Alat tetap steril di lokasi tanpa listrik andal.",
+    "en": "Instruments stay sterile where power is unreliable."
+   },
+   "cocok_bila": {
+    "id": "Riset terapan dengan mitra kampus di daerah banyak matahari.",
+    "en": "Applied research with a university partner in sunny areas."
+   },
+   "hindari_bila": {
+    "id": "Dipakai sebagai satu-satunya alat sterilisasi; teknologinya masih purwarupa.",
+    "en": "It would be the only steriliser; the technology is still a prototype."
+   },
+   "perawatan": {
+    "id": "Verifikasi suhu, tekanan, dan waktu pada tiap siklus.",
+    "en": "Verify temperature, pressure and time on every cycle."
+   },
+   "kesiapan": "uji-coba",
+   "tepat_guna": false,
+   "sumber": [
+    "s11"
+   ]
+  },
+  {
+   "id": "autoklaf_limbah",
+   "nama": {
+    "id": "Pemilahan dan autoklaf limbah infeksius",
+    "en": "Segregation and autoclaving of infectious waste"
+   },
+   "kegiatan": {
+    "id": "Pengelolaan limbah medis",
+    "en": "Medical waste management"
+   },
+   "teknologi": [
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Limbah dipilah di sumber; yang cocok disterilkan dengan uap di autoklaf berpencacah sebagai pilihan selain insinerator. Sumber listriknya perlu dihitung; pasokan penuh dari surya belum kami temukan buktinya.",
+    "en": "Waste is segregated at source and suitable fractions are treated in an autoclave with shredder instead of incineration. Power supply must be sized; we found no evidence of a fully solar-powered setup."
+   },
+   "skala": {
+    "id": "Rumah sakit atau pusat pengolahan bersama",
+    "en": "Hospital or shared treatment hub"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Kajian menilainya relatif mudah, murah, dan ramah lingkungan untuk sebagian limbah infeksius.",
+    "en": "A review rates it relatively simple, cheap and environmentally sound for part of infectious waste."
+   },
+   "cocok_bila": {
+    "id": "Pemilahan di sumber berjalan dan izin pengolahan bisa diurus.",
+    "en": "Source segregation works and a treatment permit is obtainable."
+   },
+   "hindari_bila": {
+    "id": "Limbah tercampur, atau jenisnya tidak boleh diautoklaf.",
+    "en": "Waste is mixed or of types that must not be autoclaved."
+   },
+   "perawatan": {
+    "id": "Uji keberhasilan sterilisasi dan rawat pencacah.",
+    "en": "Test sterilisation performance and maintain the shredder."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s5"
+   ]
+  },
+  {
+   "id": "air_surya_faskes",
+   "nama": {
+    "id": "Pompa dan pengolahan air bertenaga surya",
+    "en": "Solar water pumping and treatment"
+   },
+   "kegiatan": {
+    "id": "Air bersih untuk kebersihan dan persalinan",
+    "en": "Clean water for hygiene and childbirth"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Panel menggerakkan pompa saat siang dan air ditampung di tandon, sehingga tangki menggantikan baterai.",
+    "en": "Panels run the pump by day and water is stored in a tank, so the tank replaces the battery."
+   },
+   "skala": {
+    "id": "Satu fasilitas atau dipakai bersama desa",
+    "en": "One facility or shared with the village"
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Air tersedia tanpa bahan bakar pompa.",
+    "en": "Water supply without pump fuel."
+   },
+   "cocok_bila": {
+    "id": "Ada sumber air yang cukup dan lahan untuk tandon.",
+    "en": "A sufficient water source and room for a tank."
+   },
+   "hindari_bila": {
+    "id": "Sumber air kering musiman atau tercemar tanpa pengolahan.",
+    "en": "The source dries seasonally or is contaminated without treatment."
+   },
+   "perawatan": {
+    "id": "Bersihkan panel dan tandon, periksa pompa.",
+    "en": "Clean panels and tank, check the pump."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": true,
+   "sumber": [
+    "s6",
+    "s1"
+   ]
+  }
+ ],
+ "kasus": [
+  {
+   "id": "mardi_rahayu",
+   "nama": {
+    "id": "PLTS atap RS Mardi Rahayu",
+    "en": "Mardi Rahayu Hospital rooftop solar"
+   },
+   "lokasi": {
+    "id": "Kudus",
+    "en": "Kudus"
+   },
+   "provinsi": "Jawa Tengah",
+   "negara": "id",
+   "tahun": 2026,
+   "kapasitas": {
+    "id": "416 kWp",
+    "en": "416 kWp"
+   },
+   "hasil": {
+    "id": "Diproyeksikan 584,4 MWh per tahun; belum ada data produksi setahun penuh.",
+    "en": "Projected 584.4 MWh a year; no full-year output data yet."
+   },
+   "pelajaran": {
+    "id": "Kerja sama 25 tahun dengan pengembang memungkinkan rumah sakit 24 jam memasang tanpa menghentikan layanan.",
+    "en": "A 25 year developer agreement let a 24 hour hospital install without interrupting care."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s12"
+   ]
+  },
+  {
+   "id": "primaya_karawang",
+   "nama": {
+    "id": "PLTS atap Primaya Hospital Karawang",
+    "en": "Primaya Hospital Karawang rooftop solar"
+   },
+   "lokasi": {
+    "id": "Karawang",
+    "en": "Karawang"
+   },
+   "provinsi": "Jawa Barat",
+   "negara": "id",
+   "tahun": 2025,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Pengelola menyebut saat terik surya bisa menutup sampai 50 persen kebutuhan rumah sakit.",
+    "en": "The operator says solar can cover up to 50 percent of demand at peak sun."
+   },
+   "pelajaran": {
+    "id": "Angka puncak sesaat bukan porsi tahunan; minta data kWh bulanan saat menilai.",
+    "en": "A peak figure is not an annual share; ask for monthly kWh data."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s13"
+   ]
+  },
+  {
+   "id": "soedomo_trenggalek",
+   "nama": {
+    "id": "PLTS atap IGD RSUD dr. Soedomo",
+    "en": "Emergency unit rooftop solar, Soedomo regional hospital"
+   },
+   "lokasi": {
+    "id": "Trenggalek",
+    "en": "Trenggalek"
+   },
+   "provinsi": "Jawa Timur",
+   "negara": "id",
+   "tahun": 2026,
+   "kapasitas": {
+    "id": "55 kWp",
+    "en": "55 kWp"
+   },
+   "hasil": {
+    "id": "Kajian menghitung 79 MWh per tahun, hemat Rp114 juta per tahun, balik modal sekitar 18 tahun.",
+    "en": "The study computes 79 MWh a year, Rp114 million savings a year, payback about 18 years."
+   },
+   "pelajaran": {
+    "id": "Menambah baterai membuat balik modal menjadi 33,6 tahun; baterai perlu alasan keandalan, bukan penghematan.",
+    "en": "Adding batteries stretches payback to 33.6 years; justify them by reliability, not savings."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s14"
+   ]
+  },
+  {
+   "id": "puskesmas_komodo",
+   "nama": {
+    "id": "PLTS Puskesmas Komodo",
+    "en": "Komodo health centre solar"
+   },
+   "lokasi": {
+    "id": "Pulau Komodo, Manggarai Barat",
+    "en": "Komodo Island, West Manggarai"
+   },
+   "provinsi": "Nusa Tenggara Timur",
+   "negara": "id",
+   "tahun": 2025,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Menurut penyelenggara, layanan penting kini tidak terganggu padam; sebelumnya persalinan pernah memakai senter.",
+    "en": "The organisers say critical services are no longer interrupted by outages; deliveries had been done by torchlight."
+   },
+   "pelajaran": {
+    "id": "Hibah perusahaan bisa menutup kebutuhan mendesak; kinerja jangka panjang belum dilaporkan.",
+    "en": "A corporate grant can meet an urgent need; long-term performance is not yet reported."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s15"
+   ]
+  },
+  {
+   "id": "puskesmas_ambon",
+   "nama": {
+    "id": "PLTS cadangan empat puskesmas Kota Ambon",
+    "en": "Backup solar at four Ambon health centres"
+   },
+   "lokasi": {
+    "id": "Poka, Tawiri, Air Besar, Air Salobar",
+    "en": "Poka, Tawiri, Air Besar, Air Salobar"
+   },
+   "provinsi": "Maluku",
+   "negara": "id",
+   "tahun": 2026,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Baterai di beberapa puskesmas terganggu; dinas menyebut penyebabnya beban berlebih dan perbaikan menunggu suku cadang, masih bergaransi sampai 2027.",
+    "en": "Batteries at some centres failed; the health office blames overload, repairs waited for parts, warranty runs to 2027."
+   },
+   "pelajaran": {
+    "id": "Pisahkan jalur beban vital sebelum serah terima dan pastikan suku cadang tersedia dekat lokasi.",
+    "en": "Separate vital circuits before handover and secure nearby spare parts."
+   },
+   "status": "tidak-diketahui",
+   "proyek_id": null,
+   "sumber": [
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "id": "uganda_oksigen",
+   "nama": {
+    "id": "Uji oksigen surya di 20 fasilitas",
+    "en": "Solar oxygen trial in 20 facilities"
+   },
+   "lokasi": {
+    "id": "Uganda perdesaan",
+    "en": "Rural Uganda"
+   },
+   "provinsi": null,
+   "negara": "ug",
+   "tahun": 2021,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Pemakaian oksigen naik dari 50 menjadi 99 persen dan kematian 48 jam turun dari 5,1 menjadi 2,9 persen.",
+    "en": "Oxygen use rose from 50 to 99 percent and 48 hour mortality fell from 5.1 to 2.9 percent."
+   },
+   "pelajaran": {
+    "id": "Energi terbarukan paling terasa bila dirancang bersama layanan klinisnya.",
+    "en": "Renewables matter most when designed together with the clinical service."
+   },
+   "status": "selesai-uji",
+   "proyek_id": null,
+   "sumber": [
+    "s9"
+   ]
+  },
+  {
+   "id": "uganda_persalinan",
+   "nama": {
+    "id": "Paket surya ruang persalinan di 30 fasilitas",
+    "en": "Solar delivery room kits in 30 facilities"
+   },
+   "lokasi": {
+    "id": "Uganda perdesaan",
+    "en": "Rural Uganda"
+   },
+   "provinsi": null,
+   "negara": "ug",
+   "tahun": 2021,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Penerangan dan sebagian mutu layanan membaik; setahun kemudian hanya 60 persen fasilitas yang semua komponennya berfungsi.",
+    "en": "Lighting and some care quality improved; a year later only 60 percent of facilities had all components working."
+   },
+   "pelajaran": {
+    "id": "Rencana perawatan harus dibiayai sejak awal, dan listrik saja tidak cukup untuk menaikkan mutu layanan.",
+    "en": "Fund maintenance from the start; power alone does not fix care quality."
+   },
+   "status": "selesai-uji",
+   "proyek_id": null,
+   "sumber": [
+    "s10"
+   ]
+  },
+  {
+   "id": "zimbabwe_solar_for_health",
+   "nama": {
+    "id": "Program Solar for Health",
+    "en": "Solar for Health programme"
+   },
+   "lokasi": {
+    "id": "Zimbabwe",
+    "en": "Zimbabwe"
+   },
+   "provinsi": null,
+   "negara": "zw",
+   "tahun": 2019,
+   "kapasitas": {
+    "id": "405 fasilitas kesehatan dipasangi sistem surya",
+    "en": "405 health facilities equipped with solar"
+   },
+   "hasil": {
+    "id": "Ditujukan untuk sistem informasi, rantai dingin, persalinan, dan layanan prioritas lain.",
+    "en": "Aimed at information systems, cold chain, maternity and other priority services."
+   },
+   "pelajaran": {
+    "id": "Program serentak dalam jumlah besar mungkin dilakukan bila kementerian kesehatan memimpin dan ada pendanaan global.",
+    "en": "Large scale rollout is possible with health ministry leadership and global funding."
+   },
+   "status": "tidak-diketahui",
+   "proyek_id": null,
+   "sumber": [
+    "s18"
+   ]
+  }
+ ],
+ "potensi": [
+  {
+   "nama": {
+    "id": "PLTS untuk seluruh puskesmas",
+    "en": "Solar for all puskesmas"
+   },
+   "nilai": 51.3,
+   "satuan": {
+    "id": "MWp",
+    "en": "MWp"
+   },
+   "dasar": {
+    "id": "Hitungan kasar: 10.268 puskesmas x asumsi 5 kWp per unit. Asumsi 5 kWp bukan hasil survei beban; tidak memisahkan yang sudah berlistrik andal. Dengan rasio 1.405 kWh per kWp per tahun (proyeksi Kudus) setara sekitar 72 GWh per tahun.",
+    "en": "Rough estimate: 10,268 centres x an assumed 5 kWp each. The 5 kWp figure is not from load surveys and ignores centres that already have reliable power. At 1,405 kWh per kWp a year (Kudus projection) this is about 72 GWh a year."
+   },
+   "bukti": "hitungan",
+   "sumber": [
+    "s3",
+    "s12"
+   ]
+  },
+  {
+   "nama": {
+    "id": "PLTS atap rumah sakit",
+    "en": "Hospital rooftop solar"
+   },
+   "nilai": 315.5,
+   "satuan": {
+    "id": "MWp",
+    "en": "MWp"
+   },
+   "dasar": {
+    "id": "Hitungan kasar: 3.155 rumah sakit x asumsi rata-rata 100 kWp. Contoh nyata berkisar 55 sampai 416 kWp; luas atap dan beban tiap rumah sakit tidak diperiksa. Dengan 1.405 kWh per kWp setara sekitar 443 GWh per tahun.",
+    "en": "Rough estimate: 3,155 hospitals x an assumed average of 100 kWp. Real examples range from 55 to 416 kWp; roof area and load were not checked. At 1,405 kWh per kWp this is about 443 GWh a year."
+   },
+   "bukti": "hitungan",
+   "sumber": [
+    "s4",
+    "s12",
+    "s14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kebutuhan dana elektrifikasi fasilitas kesehatan negara berpendapatan rendah dan menengah",
+    "en": "Health facility electrification need in low and middle income countries"
+   },
+   "nilai": 4.9,
+   "satuan": {
+    "id": "miliar dolar AS",
+    "en": "billion US dollars"
+   },
+   "dasar": {
+    "id": "Analisis kebutuhan Bank Dunia dalam laporan bersama WHO untuk mencapai standar elektrifikasi minimum.",
+    "en": "World Bank needs analysis in the joint WHO report, to reach minimum electrification."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "s2"
+   ]
+  }
+ ],
+ "model_usaha": [
+  {
+   "nama": {
+    "id": "Pengadaan pemerintah dengan garansi dan pemeliharaan",
+    "en": "Public procurement with warranty and maintenance"
+   },
+   "isi": {
+    "id": "Dinas membeli lewat katalog; penyedia menanggung perbaikan selama masa pemeliharaan. Setelah masa itu perlu pos anggaran sendiri.",
+    "en": "The health office buys through the e-catalogue; the vendor covers repairs during the maintenance period. A budget line is needed afterwards."
+   },
+   "contoh": {
+    "id": "Empat puskesmas Ambon, garansi sampai 2027",
+    "en": "Four Ambon health centres, warranty to 2027"
+   },
+   "sumber": [
+    "s16"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kerja sama jangka panjang dengan pengembang",
+    "en": "Long-term developer agreement"
+   },
+   "isi": {
+    "id": "Pengembang merencanakan, memasang, dan mengelola; rumah sakit memakai listriknya selama masa kontrak.",
+    "en": "The developer designs, installs and manages; the hospital takes the power over the contract term."
+   },
+   "contoh": {
+    "id": "RS Mardi Rahayu, kerja sama 25 tahun",
+    "en": "Mardi Rahayu Hospital, 25 year agreement"
+   },
+   "sumber": [
+    "s12"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Tanggung jawab sosial perusahaan bersama yayasan",
+    "en": "Corporate social responsibility with a foundation"
+   },
+   "isi": {
+    "id": "Perusahaan mendanai, yayasan melaksanakan, puskesmas menerima. Perawatan sesudahnya harus disepakati di awal.",
+    "en": "A company funds, a foundation delivers, the centre receives. Agree on upkeep up front."
+   },
+   "contoh": {
+    "id": "Puskesmas Komodo",
+    "en": "Komodo health centre"
+   },
+   "sumber": [
+    "s15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Hibah program kesehatan internasional",
+    "en": "International health programme grants"
+   },
+   "isi": {
+    "id": "Dana program penyakit dipakai untuk listrik surya fasilitas dan gudang obat, dikelola bersama kementerian.",
+    "en": "Disease programme funds pay for solar at facilities and drug stores, managed with the ministry."
+   },
+   "contoh": {
+    "id": "Solar for Health (UNDP dan Global Fund)",
+    "en": "Solar for Health (UNDP and Global Fund)"
+   },
+   "sumber": [
+    "s18"
+   ]
+  }
+ ],
+ "regulasi": [
+  {
+   "id": "permen-esdm-2-2024",
+   "guna": {
+    "id": "Mengatur PLTS atap yang tersambung jaringan, termasuk untuk rumah sakit: kuota, meter, dan tanpa pengurangan tagihan dari listrik yang masuk ke jaringan.",
+    "en": "Governs grid-tied rooftop solar, including hospitals: quota, meter and no export credit."
+   }
+  },
+  {
+   "id": "permen-esdm-3-2025",
+   "guna": {
+    "id": "Dasar penghematan energi dan penganggarannya di instansi pemerintah, termasuk fasilitas kesehatan milik pemerintah daerah.",
+    "en": "Basis for energy saving and its budgeting in government bodies, including public health facilities."
+   }
+  },
+  {
+   "id": "pp-33-2023",
+   "guna": {
+    "id": "Bangunan pemakai energi mulai 500 setara ton minyak per tahun, yang bisa mencakup rumah sakit besar, wajib manajemen energi.",
+    "en": "Buildings using from 500 tonnes of oil equivalent a year, which can include large hospitals, must run energy management."
+   }
+  }
+ ],
+ "hambatan": [
+  {
+   "masalah": {
+    "id": "Sistem terpasang tetapi tidak dirawat karena operator jauh dan iuran macet, seperti pada PLTS desa.",
+    "en": "Systems are installed but not maintained because operators are far and fees stall, as in village solar."
+   },
+   "jalan_keluar": {
+    "id": "Tunjuk operator setempat dan anggarkan perawatan sebelum membangun.",
+    "en": "Appoint a local operator and budget upkeep before building."
+   },
+   "sumber": [
+    "s19"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Beban melebihi kapasitas saat PLN padam dan baterai terganggu.",
+    "en": "Load exceeds capacity during outages and batteries suffer."
+   },
+   "jalan_keluar": {
+    "id": "Pisahkan jalur vital, pasang pembatas beban, latih petugas.",
+    "en": "Separate vital circuits, fit load limiters, train staff."
+   },
+   "sumber": [
+    "s16",
+    "s17"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Suku cadang lama datang.",
+    "en": "Spare parts arrive slowly."
+   },
+   "jalan_keluar": {
+    "id": "Masukkan batas waktu perbaikan dan stok suku cadang dalam kontrak.",
+    "en": "Put repair deadlines and spare stock in the contract."
+   },
+   "sumber": [
+    "s16"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Balik modal PLTS atap rumah sakit bisa panjang, lebih panjang lagi dengan baterai.",
+    "en": "Hospital rooftop solar payback can be long, longer with batteries."
+   },
+   "jalan_keluar": {
+    "id": "Hitung dari data beban nyata, pertimbangkan kerja sama pengembang, pakai baterai hanya untuk beban vital.",
+    "en": "Calculate from real load data, consider developer agreements, use batteries only for vital loads."
+   },
+   "sumber": [
+    "s14"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Listrik yang andal belum otomatis menaikkan mutu layanan.",
+    "en": "Reliable power does not automatically raise care quality."
+   },
+   "jalan_keluar": {
+    "id": "Gabungkan dengan alat, pelatihan, dan perbaikan mutu klinis.",
+    "en": "Pair it with equipment, training and clinical quality work."
+   },
+   "sumber": [
+    "s10"
+   ]
+  }
+ ],
+ "langkah": [
+  {
+   "siapa": {
+    "id": "Kepala puskesmas atau direktur rumah sakit",
+    "en": "Head of health centre or hospital director"
+   },
+   "isi": {
+    "id": "Catat alat, daya, dan jam pakai; tandai beban yang tidak boleh mati.",
+    "en": "List devices, power and hours of use; mark loads that must never stop."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Teknisi fasilitas",
+    "en": "Facility technician"
+   },
+   "isi": {
+    "id": "Ganti lampu boros dan pisahkan jalur listrik vital.",
+    "en": "Replace wasteful lamps and separate vital circuits."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Dinas kesehatan",
+    "en": "District health office"
+   },
+   "isi": {
+    "id": "Petakan fasilitas yang listriknya padam atau belum ada, mulai dari yang melayani persalinan dan vaksin.",
+    "en": "Map facilities with outages or no power, starting with those handling deliveries and vaccines."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Dinas kesehatan bersama dinas energi",
+    "en": "Health and energy offices"
+   },
+   "isi": {
+    "id": "Pilih paket sesuai kebutuhan: kulkas surya langsung, paket persalinan, atau PLTS dan baterai.",
+    "en": "Choose the package that fits: direct-drive fridge, delivery kit, or solar with batteries."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pejabat pengadaan",
+    "en": "Procurement officer"
+   },
+   "isi": {
+    "id": "Cantumkan garansi, batas waktu perbaikan, suku cadang, dan pelatihan dalam kontrak.",
+    "en": "Write warranty, repair deadlines, spares and training into the contract."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pemerintah daerah atau pimpinan rumah sakit",
+    "en": "Local government or hospital management"
+   },
+   "isi": {
+    "id": "Sediakan anggaran tahunan perawatan dan ganti baterai.",
+    "en": "Set an annual budget for upkeep and battery replacement."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Operator setempat",
+    "en": "Local operator"
+   },
+   "isi": {
+    "id": "Catat produksi, gangguan, dan suhu vaksin tiap hari lalu laporkan.",
+    "en": "Log output, faults and vaccine temperature daily and report them."
+   }
+  }
+ ],
+ "sumber": {
+  "s1": {
+   "judul": "Electricity in health-care facilities (lembar fakta)",
+   "penerbit": "World Health Organization",
+   "tahun": 2026,
+   "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities"
+  },
+  "s2": {
+   "judul": "Close to one billion people globally are served by health-care facilities with no electricity access or with unreliable electricity",
+   "penerbit": "World Health Organization",
+   "tahun": 2023,
+   "url": "https://www.who.int/news/item/14-01-2023-close-to-one-billion-people-globally-are-served-by-health-care-facilities-with-no-electricity-access-or-with-unreliable-electricity"
+  },
+  "s3": {
+   "judul": "Jumlah Puskesmas Indonesia 2020-2024 (mengutip Profil Kesehatan Indonesia 2024)",
+   "penerbit": "GoodStats",
+   "tahun": 2025,
+   "url": "https://data.goodstats.id/statistic/jumlah-puskesmas-indonesia-2020-2024-TFp0K"
+  },
+  "s4": {
+   "judul": "Jumlah rumah sakit di Indonesia meningkat, tapi masih belum merata (mengutip BPS)",
+   "penerbit": "Kompas.com",
+   "tahun": 2024,
+   "url": "https://lestari.kompas.com/read/2024/03/18/140000686/jumlah-rumah-sakit-di-indonesia-meningkat-tapi-masih-belum-merata"
+  },
+  "s5": {
+   "judul": "Kajian literatur pengelolaan limbah B3 medis rumah sakit",
+   "penerbit": "Jurnal Ilmu Lingkungan, Universitas Diponegoro",
+   "tahun": 2024,
+   "url": "https://ejournal.undip.ac.id/index.php/ilmulingkungan/article/download/52356/pdf"
+  },
+  "s6": {
+   "judul": "Solarization",
+   "penerbit": "UNICEF Supply Division",
+   "tahun": 2026,
+   "url": "https://www.unicef.org/supply/solarization"
+  },
+  "s7": {
+   "judul": "Using the Sun to Keep Vaccines Cool",
+   "penerbit": "UNICEF",
+   "tahun": 2015,
+   "url": "https://www.unicef.org/innovation/stories/using-sun-keep-vaccines-cool"
+  },
+  "s8": {
+   "judul": "Solar-powered refrigeration systems",
+   "penerbit": "UNICEF Supply Division",
+   "tahun": 2026,
+   "url": "https://www.unicef.org/supply/documents/solar-powered-refrigeration-systems-price-data"
+  },
+  "s9": {
+   "judul": "Solar-powered O2 delivery for the treatment of children with hypoxaemia in Uganda: a stepped-wedge, cluster randomised controlled trial",
+   "penerbit": "The Lancet (abstrak lewat Europe PMC)",
+   "tahun": 2024,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38367643&resultType=core&format=json"
+  },
+  "s10": {
+   "judul": "Impact of solar light installation in Ugandan maternity facilities",
+   "penerbit": "Global Health: Science and Practice",
+   "tahun": 2021,
+   "url": "https://ghspjournal.org/index.php/ghsp/article/download/647/1499/4898?inline=1"
+  },
+  "s11": {
+   "judul": "A passive solar system for steam sterilization in remote areas",
+   "penerbit": "MIT News",
+   "tahun": 2020,
+   "url": "https://news.mit.edu/2020/autoclave-sterilize-medical-solar-1118"
+  },
+  "s12": {
+   "judul": "RS Mardi Rahayu operasikan PLTS atap 416 kWp",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "url": "https://investortrust.id/esg/118178/rs-mardi-rahayu-operasikan-plts-atap-416-kwp-tekan-emisi-521-ton-co-per-tahun"
+  },
+  "s13": {
+   "judul": "Panel surya topang hingga 50 persen listrik Primaya Hospital Karawang",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2025,
+   "url": "https://wartaekonomi.co.id/read589664/panel-surya-topang-hingga-50-operasional-listrik-primaya-hospital-karawang"
+  },
+  "s14": {
+   "judul": "Analisis tekno-ekonomi PLTS on-grid rooftop IGD RSUD Soedomo Trenggalek",
+   "penerbit": "Transmisi: Jurnal Ilmiah Teknik Elektro, Universitas Diponegoro",
+   "tahun": 2026,
+   "url": "https://ejournal.undip.ac.id/index.php/transmisi/article/download/80753/pdf"
+  },
+  "s15": {
+   "judul": "Peresmian panel surya: PT SMI dan Rumah Asuh tingkatkan layanan Puskesmas Komodo",
+   "penerbit": "Yayasan Rumah Asuh",
+   "tahun": 2025,
+   "url": "https://rumahasuh.org/peresmian-panel-surya-pt-smi-dan-rumah-asuh-tingkatkan-layanan-puskesmas-komodo/"
+  },
+  "s16": {
+   "judul": "Pengadaan PLTS empat puskesmas, kendala teknis masih ditangani penyedia",
+   "penerbit": "MantikNews",
+   "tahun": 2026,
+   "url": "https://mantiknews.com/pengadaan-plts-empat-puskesmas-transparan-norimarna-kendala-teknis-masih-ditangani-penyedia/"
+  },
+  "s17": {
+   "judul": "Operasional PLTS di empat puskesmas Kota Ambon",
+   "penerbit": "Dinamika Maluku",
+   "tahun": 2026,
+   "url": "https://dinamikamaluku.com/kadinkes-ambon-operasional-plts-di-empat-puskesmas-sesuai-aturan-main/"
+  },
+  "s18": {
+   "judul": "Solar for Health: five ways solar power can make universal healthcare a reality",
+   "penerbit": "United Nations",
+   "tahun": 2019,
+   "url": "https://www.un.org/en/node/50448"
+  },
+  "s19": {
+   "judul": "Membangun PLTS bukan sekadar dipasang lalu ditinggal",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "url": "https://lestari.kompas.com/read/2025/05/18/100000486/membangun-plts-bukan-sekadar-dipasang-lalu-ditinggal"
+  }
+ }
+}

@@ -310,6 +310,14 @@
      "jadwal": [
       "harian"
      ]
+    },
+    {
+     "skrip": "scripts/pipa/angka_bicara.mjs",
+     "jadwal": [
+      "mingguan",
+      "bulanan",
+      "manual"
+     ]
     }
    ]
   }
@@ -341,7 +349,9 @@
   "scripts/pipa/topik_efisiensi.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_energi_laut.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_karbon_dalam.mjs": "naskah topik ditulis tangan (header skrip)",
-  "scripts/pipa/topik_nuklir.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
+  "scripts/pipa/keunggulan.mjs": "data/keunggulan hasil riset yang sudah diperiksa menjadi public/data/potensi (E-49); dijalankan saat bahannya berubah",
+  "scripts/pipa/wawasan.mjs": "data/uruguay, data/laut, dan spirulina hasil riset yang sudah diperiksa menjadi public/data; dijalankan saat bahannya berubah",
+  "scripts/pipa/kajian_program.mjs": "dibangun dari data/kajian yang disusun dan diperiksa tangan (E-46); dijalankan saat bahannya berubah", "scripts/pipa/penerapan.mjs": "dibangun dari data/penerapan yang disusun dan diperiksa tangan (E-47); dijalankan saat bahannya berubah",   "scripts/pipa/topik_nuklir.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_pembiayaan_hijau.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_transisi_berkeadilan.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/panen/big_satupeta.mjs": "panen BIG Satu Peta atas perintah, mentah di luar repo; dijalankan manual untuk kembaran jaringan (KJ-14)",

@@ -798,5 +798,1222 @@
    }
   ],
   "asal": "kampus"
+ },
+ {
+  "id": "in_pv_angin_kendali_cerdas_its",
+  "nama": "Pembangkit hibrida surya dan angin berkendali cerdas ITS",
+  "jenis": "sistem",
+  "sektor": [
+   "surya",
+   "bayu"
+  ],
+  "status": "uji lapangan",
+  "ringkasan": "Gagasan guru besar ITS yang memadukan panel surya berpenjejak matahari dengan turbin angin sumbu vertikal berbentuk spiral.",
+  "masalah": "Pasokan dari satu sumber tidak menerus, sementara sebagian daerah terpencil belum mendapat listrik.",
+  "cara_kerja": "Panel surya bekerja siang hari dan turbin Savonius heliks berputar saat ada angin, termasuk malam. Saat mendung, kendali cerdas beralih ke perhitungan posisi matahari secara astronomis.",
+  "pembuat": [
+   {
+    "nama": "Imam Abadi, Teknik Fisika ITS",
+    "lembaga_id": "l_e85c3f1dde"
+   }
+  ],
+  "mitra": [],
+  "tahun": 2026,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Pembuat menyatakan turbin mulai menghasilkan tegangan pada angin 2,5 m per detik dan sistem penjejak cerdas menaikkan efisiensi sampai 25,12 persen dibanding panel biasa dalam uji lapangan. Lokasi uji dan hasil uji gabungan surya dan angin tidak disebut.",
+  "sumber": [
+   {
+    "url": "https://www.its.ac.id/news/dukung-swasembada-energi-profesor-its-ciptakan-pv-wind-turbin/",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_pju_hibrida_lontar_polban",
+  "nama": "Lampu jalan hibrida angin dan surya berbilah pelepah lontar",
+  "jenis": "alat",
+  "sektor": [
+   "bayu",
+   "surya"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Lampu penerangan jalan mandiri dengan turbin angin sebagai sumber utama dan panel surya sebagai tambahan. Bilahnya memakai pelepah lontar bekas.",
+  "masalah": "Penerangan jalan di daerah terpencil sulit dipasok dari pembangkit yang letaknya jauh.",
+  "cara_kerja": "Turbin berprofil airfoil melengkung memutar generator; panel surya ikut mengisi baterai ketika angin kurang. Tim membuat tiga purwarupa berurutan.",
+  "pembuat": [
+   {
+    "nama": "Politeknik Negeri Bandung",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": 2026,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Tim menyatakan turbin berputar mulai 2,1 m per detik dan lampu dapat menyala 10 sampai 14 jam saat angin tidak cukup.",
+  "sumber": [
+   {
+    "url": "https://rri.co.id/en/education/2902203/bandung-polytechnic-develops-hybrid-wind-solar-street-lighting",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_pju_hibrida_iot_ums",
+  "nama": "Lampu jalan hibrida surya dan angin berpemantauan internet UMS",
+  "jenis": "alat",
+  "sektor": [
+   "surya",
+   "bayu"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Purwarupa penerangan jalan dengan panel 50 Wp, turbin angin sumbu vertikal 12 V, dan pemantauan lewat ponsel.",
+  "masalah": "Lampu jalan yang bergantung pada jaringan ikut padam saat pasokan terganggu, terutama di daerah sulit dijangkau.",
+  "cara_kerja": "Kedua sumber mengisi satu aki 12 V. Mikrokontroler ESP32 membaca arus dan tegangan lalu mengirimnya ke aplikasi Blynk.",
+  "pembuat": [
+   {
+    "nama": "Universitas Muhammadiyah Surakarta",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Penulis melaporkan rata-rata 15,42 W dari panel dan 4,63 W dari turbin pada angin 3,10 m per detik dalam pengujian skala kecil.",
+  "sumber": [
+   {
+    "url": "https://eprints.ums.ac.id/146454/1/NASPUB_SANDY%20TRIYANSYAH%20PUTRA_D400220026.pdf",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_plth_portabel_kalteng",
+  "nama": "Pembangkit hibrida portabel untuk pesisir Kalimantan Tengah",
+  "jenis": "alat",
+  "sektor": [
+   "surya",
+   "bayu"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Purwarupa pembangkit kecil yang mudah dipindahkan, memadukan panel surya dan turbin angin sumbu mendatar.",
+  "masalah": "Sebagian desa pesisir belum dialiri listrik PLN.",
+  "cara_kerja": "Panel surya dan turbin saling melengkapi sesuai cuaca. Tim merancang, membuat, dan menguji alat di luar ruang.",
+  "pembuat": [
+   {
+    "nama": "Harie Setiyadi Jaya dan rekan, Universitas Palangka Raya",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Penulis melaporkan tegangan puncak panel 20 V dan turbin 24 V pada 360 putaran per menit; daya keluaran tidak dinyatakan dalam abstrak.",
+  "sumber": [
+   {
+    "url": "https://e-journal.upr.ac.id/index.php/JPTM/article/download/20308/7711/53999",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_bintang_laut_its_orela",
+  "nama": "Bintang Laut, pembangkit hibrida terapung untuk bagan nelayan",
+  "jenis": "sistem",
+  "sektor": [
+   "surya",
+   "bayu"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Panel surya di ponton dan turbin angin vertikal untuk lampu bagan dan sensor kualitas air. Penerapan di Desa Ujungpangkah masih direncanakan; yang sudah dilakukan adalah survei lokasi.",
+  "masalah": "Nelayan bagan menanggung biaya bahan bakar untuk penerangan dan belum punya data kualitas air.",
+  "cara_kerja": "Panel surya dan turbin Darrieus-Savonius memasok lampu serta sensor pH, salinitas, oksigen terlarut, kekeruhan, dan suhu.",
+  "pembuat": [
+   {
+    "nama": "Tim Bintang Laut ITS",
+    "lembaga_id": "l_e85c3f1dde"
+   },
+   {
+    "nama": "Orela Shipyard",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "Pertamina Foundation"
+  ],
+  "tahun": 2025,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Ketua tim menyebut sistem dirancang menghasilkan 2 sampai 3 kWh per hari; hasil pengukuran belum dilaporkan.",
+  "sumber": [
+   {
+    "url": "https://www.its.ac.id/tkelautan/its-kuatkan-riset-pesisir-tim-dtk-lakukan-survei-bagan-dan-kualitas-air-laut-di-ujungpangkah/",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_terangin_its",
+  "nama": "Terangin, turbin angin dan surya untuk lampu perangkap hama",
+  "jenis": "alat",
+  "sektor": [
+   "bayu",
+   "surya"
+  ],
+  "status": "dikomersialkan",
+  "ringkasan": "Jaringan mikro kecil bertenaga angin dan surya yang menyalakan lampu jebakan hama di lahan pertanian.",
+  "masalah": "Hama menimbulkan gagal panen dan lahan jauh dari sumber listrik.",
+  "cara_kerja": "Turbin memakai pondasi modular yang bisa dibongkar pasang dan rem angin mekanis tanpa listrik. Listriknya juga bisa dipakai untuk penyiraman.",
+  "pembuat": [
+   {
+    "nama": "Terangin, perusahaan rintisan mahasiswa ITS",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "PT Pertamina (Persero)"
+  ],
+  "tahun": 2026,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Pendiri menyatakan hasil 2,1 kWh per hari, biaya pondasi delapan kali lebih rendah dari beton, dan omzet ratusan juta rupiah dari penjualan serta hibah.",
+  "sumber": [
+   {
+    "url": "https://www.its.ac.id/news/raih-top-6-di-as-terangin-its-menjadi-solusi-cerdas-untuk-petani/",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_plth_pantai_baru",
+  "nama": "PLTH Pantai Baru, hibrida angin dan surya di pesisir Bantul",
+  "jenis": "sistem",
+  "sektor": [
+   "bayu",
+   "surya",
+   "penyimpanan"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Kawasan pembangkit hibrida sekitar 90 kW yang dibangun mulai 2010 untuk warung, lampu jalan, dan mesin es. Keterangan dari laman ESDM tertanggal September 2017; kondisi terkini belum diperiksa.",
+  "masalah": "Warung dan usaha di pesisir membutuhkan listrik, sedangkan angin tidak menentu.",
+  "cara_kerja": "34 kincir angin dan 238 modul surya mengisi 160 aki, lalu inverter menyalurkannya. Menurut ESDM, panel surya memberi pasokan lebih ajek dan optimalisasi kincir baru sekitar 30 persen.",
+  "pembuat": [
+   {
+    "nama": "Kementerian Riset dan Teknologi",
+    "lembaga_id": null
+   },
+   {
+    "nama": "Pemerintah Kabupaten Bantul",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": 2010,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Bantul",
+   "provinsi": "Daerah Istimewa Yogyakarta",
+   "lat": -7.987,
+   "lng": 110.222,
+   "presisi": "lokasi"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://esdm.go.id/id/media-center/arsip-berita/tamasya-energi-hibrida-di-daerah-istimewa",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "pemerintah",
+  "lokasi": null
+ },
+ {
+  "id": "in_sky_dancer_500_lan",
+  "nama": "Turbin angin mikro The Sky Dancer 500 W",
+  "jenis": "alat",
+  "sektor": [
+   "bayu"
+  ],
+  "status": "uji lapangan",
+  "ringkasan": "Turbin angin skala mikro yang dikembangkan dan diuji di pantai Ciheras. Pengembangnya melaporkan pembangkit hibrida 100 turbin serupa di empat desa di Sumba pada sekitar 2013.",
+  "masalah": "Angin di sebagian besar Indonesia lemah, sementara turbin impor dirancang untuk angin lebih kencang.",
+  "cara_kerja": "Bilah memutar generator tiga fasa; pengendali menyearahkan keluaran untuk mengisi baterai, lalu inverter mengubahnya menjadi listrik rumah 220 V.",
+  "pembuat": [
+   {
+    "nama": "Lentera Bumi Nusantara dan Lentera Angin Nusantara",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "PT Pertamina",
+   "IBEKA"
+  ],
+  "tahun": 2012,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Tasikmalaya",
+   "provinsi": "Jawa Barat",
+   "lat": -7.327,
+   "lng": 108.221,
+   "presisi": "kota"
+  },
+  "klaim": "Daya pengenal 500 W menurut pengembang.",
+  "sumber": [
+   {
+    "url": "https://journal.ubpkarawang.ac.id/index.php/BuanaIlmu/article/view/2342/1538",
+    "tanggal": "2026-12-25"
+   },
+   {
+    "url": "https://greennetwork.id/?p=968",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_antasena_ugm",
+  "nama": "Turbin angin Antasena untuk angin lemah",
+  "jenis": "alat",
+  "sektor": [
+   "bayu"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Turbin angin yang dikembangkan UGM bersama PLN untuk daerah terdepan, terpencil, dan tertinggal. Uji lapangan atau produksi massal belum ditemukan.",
+  "masalah": "Kecepatan angin di banyak daerah terlalu rendah untuk turbin biasa.",
+  "cara_kerja": "Bilah komposit dengan pengisi karbon dari limbah PLTU dirancang agar berputar pada angin rendah.",
+  "pembuat": [
+   {
+    "nama": "Universitas Gadjah Mada",
+    "lembaga_id": null
+   },
+   {
+    "nama": "Puslitbang PLN",
+    "lembaga_id": "su_ed074ff5"
+   }
+  ],
+  "mitra": [],
+  "tahun": 2024,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Peneliti menyatakan turbin mulai berputar sekitar 2,5 m per detik dengan koefisien daya sampai 55 persen.",
+  "sumber": [
+   {
+    "url": "https://ugm.ac.id/en/news/optimizing-renewable-energy-ugm-develops-antasena-turbine-for-3t-regions/",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_smart_microgrid_nusa_penida",
+  "nama": "Smart microgrid Nusa Penida",
+  "jenis": "sistem",
+  "sektor": [
+   "surya",
+   "penyimpanan",
+   "elektrifikasi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Sistem kendali digital yang mengatur PLTS 3,5 MWp, baterai 1,8 MWh, dan diesel untuk Nusa Penida, Lembongan, dan Ceningan.",
+  "masalah": "Tiga pulau itu sebelumnya sangat bergantung pada pembangkit diesel.",
+  "cara_kerja": "Pengendali mengatur pembangkit dan baterai secara otomatis agar pasokan surya dan cadangan diesel seimbang dari waktu ke waktu.",
+  "pembuat": [
+   {
+    "nama": "PT PLN (Persero)",
+    "lembaga_id": "su_ed074ff5"
+   }
+  ],
+  "mitra": [],
+  "tahun": 2025,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Klungkung",
+   "provinsi": "Bali",
+   "lat": -8.539,
+   "lng": 115.404,
+   "presisi": "kota"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://listrikindonesia.com/detail/18427/pln-aktifkan-smart-microgrid-di-nusa-penida",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_supersun_pln",
+  "nama": "SuperSUN, listrik surya bermeter untuk daerah belum berlistrik",
+  "jenis": "sistem",
+  "sektor": [
+   "surya",
+   "penyimpanan",
+   "elektrifikasi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Paket panel surya, baterai, dan meter untuk rumah, sekolah, dan fasilitas umum. Per September 2025 dilaporkan 1.200 unit di tiga provinsi Sulawesi dan 30 unit di Sorong.",
+  "masalah": "Desa terpencil mahal dijangkau jaringan dan diesel mahal dioperasikan.",
+  "cara_kerja": "Listrik surya disimpan di baterai dan disalurkan lewat meter sehingga pemakaian pelanggan terpantau.",
+  "pembuat": [
+   {
+    "nama": "PLN Puslitbang Ketenagalistrikan",
+    "lembaga_id": "su_ed074ff5"
+   }
+  ],
+  "mitra": [],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "PLN menargetkan tarif sekitar Rp1.200 sampai Rp1.400 per kWh.",
+  "sumber": [
+   {
+    "url": "https://listrikindonesia.com/detail/17711/supersun-pln-puslitbang-hadir-jawab-tantangan-elektrifikasi-di-wilayah-3t",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_solar2wave_its",
+  "nama": "Solar2Wave, purwarupa PLTS terapung di laut",
+  "jenis": "sistem",
+  "sektor": [
+   "surya",
+   "penyimpanan"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Struktur apung enam panel surya berkapasitas 600 W dengan pemecah gelombang. Purwarupa diuji di galangan di Gresik; proyek percontohan direncanakan di Gili Ketapang.",
+  "masalah": "PLTS terapung umumnya baru di waduk, sedangkan di laut panel rawan rusak oleh gelombang.",
+  "cara_kerja": "Panel dipasang di kubus apung yang dikelilingi pemecah gelombang dan mengisi baterai 12 V 65 Ah.",
+  "pembuat": [
+   {
+    "nama": "Institut Teknologi Sepuluh Nopember",
+    "lembaga_id": "l_e85c3f1dde"
+   }
+  ],
+  "mitra": [
+   "Cranfield University",
+   "Universitas Pattimura",
+   "Orela Shipyard",
+   "Innovate UK"
+  ],
+  "tahun": 2024,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Gresik",
+   "provinsi": "Jawa Timur",
+   "lat": -7.157,
+   "lng": 112.655,
+   "presisi": "kota"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://www.its.ac.id/news/?p=89093",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_aerator_hibrida_iot_its",
+  "nama": "Aerator tambak otomatis bertenaga surya hibrida ITS",
+  "jenis": "alat",
+  "sektor": [
+   "surya",
+   "efisiensi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Aerator difuser dengan pemantauan internet untuk tambak lele, dipasang lewat kuliah kerja nyata disertai pelatihan.",
+  "masalah": "Tambak tradisional tanpa aerasi kekurangan oksigen saat padat tebar tinggi.",
+  "cara_kerja": "Sistem surya hibrida menjalankan aerator secara otomatis, termasuk malam dan saat mendung, tanpa jaringan utama.",
+  "pembuat": [
+   {
+    "nama": "Institut Teknologi Sepuluh Nopember",
+    "lembaga_id": "l_e85c3f1dde"
+   }
+  ],
+  "mitra": [
+   "Peternak lele Desa Wringinrejo"
+  ],
+  "tahun": 2025,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Banyuwangi",
+   "provinsi": "Jawa Timur",
+   "lat": -8.219,
+   "lng": 114.369,
+   "presisi": "kota"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://www.its.ac.id/news/tingkatkan-produktivitas-tambak-its-inovasikan-aerator-cerdas-berbasis-iot/",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_turbin_ulir_pikohidro_ums",
+  "nama": "Pikohidro turbin ulir Archimedes untuk saluran irigasi",
+  "jenis": "alat",
+  "sektor": [
+   "hidro"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Purwarupa turbin ulir berdaya sangat kecil yang diuji di saluran irigasi pada tiga sudut kemiringan.",
+  "masalah": "Saluran berdebit dan bertinggi jatuh rendah tidak cocok untuk turbin air biasa.",
+  "cara_kerja": "Aliran memutar ulir, generator magnet permanen mengisi baterai lewat pengendali.",
+  "pembuat": [
+   {
+    "nama": "Universitas Muhammadiyah Surakarta",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Daya rata-rata tertinggi yang dilaporkan 8,22 W pada kemiringan 30 derajat.",
+  "sumber": [
+   {
+    "url": "https://eprints.ums.ac.id/147834/1/NasPub%20Rizaldy%20acc%20Eprint.pdf",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_kendali_beban_iot_pnup",
+  "nama": "Pengatur beban mikrohidro berbasis internet PNUP",
+  "jenis": "alat",
+  "sektor": [
+   "hidro"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Purwarupa turbin Pelton kecil dengan pengaturan beban dan pemantauan jarak jauh, diuji di skala percobaan.",
+  "masalah": "Tegangan mikrohidro kecil naik turun mengikuti perubahan beban.",
+  "cara_kerja": "Mikrokontroler ESP32 membaca tegangan, arus, dan debit lalu mengatur beban.",
+  "pembuat": [
+   {
+    "nama": "Politeknik Negeri Ujung Pandang",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": 2025,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Penulis melaporkan efisiensi tertinggi 8,93 persen pada beban 6 W dalam pengujian purwarupa.",
+  "sumber": [
+   {
+    "url": "https://jurnal.poliupg.ac.id/index.php/Sinergi/article/download/5012/4519/16798",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_pemantauan_iot_pltmh_argamukti",
+  "nama": "Pemantauan PLTMH lewat internet di Desa Argamukti",
+  "jenis": "sistem",
+  "sektor": [
+   "hidro"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Sensor dan pemantauan internet dipasang pada PLTMH desa, disertai pelatihan warga.",
+  "masalah": "Pengelola tidak bisa memantau produksi listrik secara langsung.",
+  "cara_kerja": "Data produksi dikirim lewat internet agar gangguan dan penurunan kinerja cepat diketahui.",
+  "pembuat": [
+   {
+    "nama": "Universitas Majalengka",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "Warga Desa Argamukti"
+  ],
+  "tahun": 2025,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Majalengka",
+   "provinsi": "Jawa Barat",
+   "lat": -6.836,
+   "lng": 108.228,
+   "presisi": "kota"
+  },
+  "klaim": "Penulis melaporkan efisiensi produksi naik 20 persen dibanding sebelum dipasang.",
+  "sumber": [
+   {
+    "url": "https://jurnalpasca.unram.ac.id/index.php/UJCS/article/view/782",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_koperasi_pltmh_cinta_mekar",
+  "nama": "PLTMH Cinta Mekar, bagi hasil listrik antara koperasi dan investor",
+  "jenis": "layanan",
+  "sektor": [
+   "hidro",
+   "elektrifikasi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "PLTMH 120 kW yang menjual listrik ke PLN. Sisa hasil setelah biaya dibagi sama antara investor dan koperasi warga. Keterangan bersumber dari data sampai 2014, ketika hasil listrik dilaporkan menurun; kondisi terkini belum diperiksa.",
+  "masalah": "Warga desa tidak berlistrik dan tidak punya modal membangun pembangkit sendiri.",
+  "cara_kerja": "Warga ikut membangun dan menjadi operator. Bagian koperasi dipakai untuk beasiswa, kesehatan, dan pinjaman usaha.",
+  "pembuat": [
+   {
+    "nama": "IBEKA",
+    "lembaga_id": "l_1192cb8a15"
+   },
+   {
+    "nama": "Koperasi Mekar Sari",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "PT Hidropiranti Inti Bakti Sadaya",
+   "PLN",
+   "UNESCAP"
+  ],
+  "tahun": 2004,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Subang",
+   "provinsi": "Jawa Barat",
+   "lat": -6.571,
+   "lng": 107.759,
+   "presisi": "kota"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://ejournal.undip.ac.id/index.php/gema_teknologi/article/download/19154/13328",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "masyarakat",
+  "lokasi": null
+ },
+ {
+  "id": "in_pltbm_bambu_mentawai",
+  "nama": "PLTBm gasifikasi bambu di Siberut, Mentawai",
+  "jenis": "sistem",
+  "sektor": [
+   "bioenergi",
+   "elektrifikasi"
+  ],
+  "status": "berhenti",
+  "ringkasan": "Tiga pembangkit berbahan bambu berkapasitas total 700 kW untuk 1.233 keluarga, diresmikan 2019. Pada Februari 2024 dilaporkan terbengkalai setelah beroperasi sekitar enam bulan.",
+  "masalah": "Siberut bergantung pada diesel dan banyak desa belum berlistrik.",
+  "cara_kerja": "Bambu dari kebun warga digasifikasi dengan reaktor aliran turun, gasnya menggerakkan generator, dan listriknya dibeli PLN.",
+  "pembuat": [
+   {
+    "nama": "Clean Power Indonesia",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "Millennium Challenge Corporation",
+   "PLN",
+   "Pemerintah Kabupaten Kepulauan Mentawai"
+  ],
+  "tahun": 2019,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Kepulauan Mentawai",
+   "provinsi": "Sumatera Barat",
+   "lat": -2.035,
+   "lng": 99.588,
+   "presisi": "kota"
+  },
+  "klaim": "Saat peresmian 2019, Menteri PPN menyebut potensi penghematan Rp14 miliar per tahun dibanding diesel. Pembangkit kemudian dilaporkan terbengkalai karena kekurangan pasokan dan mesin rusak.",
+  "sumber": [
+   {
+    "url": "https://finance.detik.com/foto-bisnis/d-7185783/aduh-sayang-banget-pembangkit-listrik-biomassa-di-sumbar-mangkrak",
+    "tanggal": "2026-12-25"
+   },
+   {
+    "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltbm-bambu-siberut-terangi-3-desa-hemat-biaya-penyediaan-listrik-hingga-14-miliar",
+    "tanggal": "2026-12-25"
+   },
+   {
+    "url": "https://ruralelec.org/?p=3280",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_biocng_blangkahan_kis",
+  "nama": "BioCNG dari limbah cair sawit di Blangkahan",
+  "jenis": "sistem",
+  "sektor": [
+   "bioenergi"
+  ],
+  "status": "dikomersialkan",
+  "ringkasan": "Pabrik biometana terkompresi komersial pertama di Indonesia menurut ESDM, berkapasitas 15.500 m3 per hari.",
+  "masalah": "Gas dari limbah cair pabrik sawit terbuang, sementara industri memakai elpiji dan bahan bakar fosil.",
+  "cara_kerja": "Biogas dari limbah cair dimurnikan menjadi biometana lalu dimampatkan untuk dikirim ke pemakai.",
+  "pembuat": [
+   {
+    "nama": "PT KIS Biofuel Indonesia",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "Unilever",
+   "AEP"
+  ],
+  "tahun": 2024,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Langkat",
+   "provinsi": "Sumatera Utara",
+   "lat": 3.75,
+   "lng": 98.45,
+   "presisi": "kota"
+  },
+  "klaim": "Perusahaan merencanakan 25 pabrik serupa.",
+  "sumber": [
+   {
+    "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pabrik-biocng-komersial-pertama-di-indonesia-diresmikan",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_biolita_kalisari",
+  "nama": "Biogas limbah tahu Desa Kalisari",
+  "jenis": "sistem",
+  "sektor": [
+   "bioenergi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Empat unit pengolah limbah cair tahu menyalurkan gas ke rumah warga. Keterangan ini dari laporan 2015; kondisi terkini belum diperiksa.",
+  "masalah": "Limbah cair ratusan perajin tahu mencemari sungai dan berbau.",
+  "cara_kerja": "Limbah dialirkan lewat pipa, diendapkan, diurai tanpa udara, lalu gas metana disalurkan untuk memasak dan penerangan.",
+  "pembuat": [
+   {
+    "nama": "Badan Pengkajian dan Penerapan Teknologi",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "Perajin tahu Desa Kalisari"
+  ],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Banyumas",
+   "provinsi": "Jawa Tengah",
+   "lat": -7.514,
+   "lng": 109.294,
+   "presisi": "kota"
+  },
+  "klaim": "Satu unit disebut menghasilkan sekitar 400 liter gas metana per hari. Sekitar 100 dari 240 perajin saat itu belum tersambung.",
+  "sumber": [
+   {
+    "url": "https://www.liputan6.com/news/read/2179677/energi-baru-limbah-tahu",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "pemerintah",
+  "lokasi": null
+ },
+ {
+  "id": "in_toss_pelet_klungkung",
+  "nama": "TOSS, pelet sampah untuk campuran bahan bakar PLTU",
+  "jenis": "layanan",
+  "sektor": [
+   "biomassa-sampah",
+   "bioenergi"
+  ],
+  "status": "uji lapangan",
+  "ringkasan": "Sampah diolah di tempat menjadi pelet, lalu diuji sebagai campuran batu bara di PLTU Jeranjang, Nusa Tenggara Barat.",
+  "masalah": "Sampah menumpuk di sumbernya dan PLTU mencari pengganti sebagian batu bara.",
+  "cara_kerja": "Sampah diolah di Tempat Olah Sampah Setempat hingga dapat dipadatkan menjadi pelet biomassa.",
+  "pembuat": [
+   {
+    "nama": "Sekolah Tinggi Teknik PLN",
+    "lembaga_id": null
+   },
+   {
+    "nama": "PT PLN Indonesia Power",
+    "lembaga_id": "p_5a2e7d0c63"
+   },
+   {
+    "nama": "Pemerintah Kabupaten Klungkung",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [
+   "PLN"
+  ],
+  "tahun": 2020,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Klungkung",
+   "provinsi": "Bali",
+   "lat": -8.539,
+   "lng": 115.404,
+   "presisi": "kota"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://esdm.go.id/id/media-center/arsip-berita/dukung-target-bauran-ebt-pln-lakukan-uji-coba-metode-co-firing-pltu",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_pltsa_merah_putih",
+  "nama": "PLTSa Merah Putih Bantargebang",
+  "jenis": "sistem",
+  "sektor": [
+   "biomassa-sampah"
+  ],
+  "status": "uji lapangan",
+  "ringkasan": "Pembangkit percontohan pengolah sampah 100 ton per hari dengan daya sekitar 700 kW.",
+  "masalah": "Sampah kota menumpuk di tempat pemrosesan akhir.",
+  "cara_kerja": "Sampah diolah untuk menghasilkan listrik; rincian prosesnya tidak disebut sumber.",
+  "pembuat": [
+   {
+    "nama": "Badan Riset dan Inovasi Nasional",
+    "lembaga_id": "l_973f60de15"
+   }
+  ],
+  "mitra": [],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Bekasi",
+   "provinsi": "Jawa Barat",
+   "lat": -6.238,
+   "lng": 106.975,
+   "presisi": "kota"
+  },
+  "klaim": "Peneliti BRIN menyatakan teknologi ini siap direplikasi, termasuk untuk daerah terpencil.",
+  "sumber": [
+   {
+    "url": "https://lestari.kompas.com/read/2026/04/16/210714886/brin-dorong-pengembangan-pltsa-untuk-tangani-sampah-di-wilayah-3t",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "brin",
+  "lokasi": null
+ },
+ {
+  "id": "in_turbin_gas_mikro_brin",
+  "nama": "Turbin gas mikro multibahan bakar BRIN",
+  "jenis": "alat",
+  "sektor": [
+   "biomassa-sampah",
+   "bioenergi",
+   "hidrogen"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Konsep turbin kecil yang dirancang berjalan dengan gas sintesis, hidrogen, atau biogas untuk pembangkit terdesentralisasi. Masih dikembangkan; hasil uji purwarupa belum dilaporkan.",
+  "masalah": "Sampah kota belum termanfaatkan dan daerah terpencil butuh pembangkit ringkas.",
+  "cara_kerja": "Sampah digasifikasi menjadi gas sintesis yang menjadi bahan bakar turbin. Pengembangannya memadukan simulasi komputer dan pengujian percobaan.",
+  "pembuat": [
+   {
+    "nama": "Badan Riset dan Inovasi Nasional",
+    "lembaga_id": "l_973f60de15"
+   }
+  ],
+  "mitra": [],
+  "tahun": 2026,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Satu unit dirancang 100 kW dan dapat digabung sampai sekitar 1 MW. Tar, partikel, dan variasi sampah disebut sebagai tantangan.",
+  "sumber": [
+   {
+    "url": "https://rri.co.id/en/technology/2942187/brin-develops-turbine-to-turn-urban-waste-into-power",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "brin",
+  "lokasi": null
+ },
+ {
+  "id": "in_faspol_petasol",
+  "nama": "Faspol, mesin pirolisis plastik menjadi Petasol",
+  "jenis": "alat",
+  "sektor": [
+   "biomassa-sampah"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Mesin pirolisis cepat yang mengubah sampah plastik menjadi bahan bakar setara solar untuk mesin pertanian. Ini pemanfaatan sampah, bukan energi terbarukan murni karena bahan asalnya fosil.",
+  "masalah": "Sampah plastik perlu diolah, sementara mesin pertanian membutuhkan bahan bakar.",
+  "cara_kerja": "Plastik diolah dengan pirolisis cepat menjadi bahan bakar. Hasil dan mutunya makin baik bila plastik bersih dan kering.",
+  "pembuat": [
+   {
+    "nama": "Bank Sampah Banjarnegara",
+    "lembaga_id": null
+   },
+   {
+    "nama": "Badan Riset dan Inovasi Nasional",
+    "lembaga_id": "l_973f60de15"
+   }
+  ],
+  "mitra": [
+   "Pemerintah Kabupaten Banjarnegara"
+  ],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Banjarnegara",
+   "provinsi": "Jawa Tengah",
+   "lat": -7.398,
+   "lng": 109.695,
+   "presisi": "kota"
+  },
+  "klaim": "Pengelola menyebut lebih dari 52 mitra telah meniru mesinnya. BRIN dan Lemigas menguji bahan bakarnya setara solar tanpa campuran nabati.",
+  "sumber": [
+   {
+    "url": "https://lestari.kompas.com/read/2025/03/24/110000686/brin-dan-pemkab-banjarnegara-olah-sampah-plastik-jadi-bbm-setara-solar",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "masyarakat",
+  "lokasi": null
+ },
+ {
+  "id": "in_pltp_biner_lahendong",
+  "nama": "PLTP siklus biner 500 kW Lahendong",
+  "jenis": "sistem",
+  "sektor": [
+   "panas-bumi"
+  ],
+  "status": "uji lapangan",
+  "ringkasan": "Pembangkit percontohan yang memanfaatkan uap basah dan panas sisa. Uji kinerja selesai Desember 2022. Peralatan pembangkitnya dipasok perusahaan Tiongkok.",
+  "masalah": "Panas bersuhu rendah sampai sedang tidak termanfaatkan oleh turbin uap biasa.",
+  "cara_kerja": "Panas air panas bumi menguapkan fluida kerja bertitik didih rendah yang memutar turbin (siklus Rankine organik).",
+  "pembuat": [
+   {
+    "nama": "PT Pertamina Geothermal Energy Tbk",
+    "lembaga_id": "p_dda1e51dae"
+   }
+  ],
+  "mitra": [
+   "Kaishan",
+   "Yokogawa"
+  ],
+  "tahun": 2022,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Tomohon",
+   "provinsi": "Sulawesi Utara",
+   "lat": 1.325,
+   "lng": 124.839,
+   "presisi": "kota"
+  },
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://www.thinkgeoenergy.com/pertamina-completes-testing-of-lahendong-orc-geothermal-pilot-plant/?amp=1",
+    "tanggal": "2026-12-25"
+   },
+   {
+    "url": "https://www.thinkgeoenergy.com/small-scale-binary-geothermal-plant-ready-to-operate-at-lahendong/?noamp=mobile",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_flow2max_pge",
+  "nama": "Flow2Max, pengukur aliran dua fasa sumur panas bumi",
+  "jenis": "alat",
+  "sektor": [
+   "panas-bumi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Alat ukur aliran uap dan air sumur secara langsung, berawal dari riset doktoral. Dipasang di lima sumur produksi Lahendong.",
+  "masalah": "Kinerja sumur sulit dipantau terus-menerus sehingga gangguan terlambat diketahui.",
+  "cara_kerja": "Pelat orifis berdesain khusus pada pipa dua fasa menimbulkan sinyal yang dapat diukur dan diolah.",
+  "pembuat": [
+   {
+    "nama": "Mohamad Husni Mubarok, PT Pertamina Geothermal Energy",
+    "lembaga_id": "p_dda1e51dae"
+   }
+  ],
+  "mitra": [
+   "Ecolab"
+  ],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Tomohon",
+   "provinsi": "Sulawesi Utara",
+   "lat": 1.325,
+   "lng": 124.839,
+   "presisi": "kota"
+  },
+  "klaim": "PGE menyatakan teknologi ini yang pertama di dunia dengan cara kerja tersebut dan akan dipasarkan global bersama Ecolab.",
+  "sumber": [
+   {
+    "url": "https://www.thinkgeoenergy.com/pertamina-harnessing-innovative-technologies-to-optimize-geothermal-operations/",
+    "tanggal": "2026-12-25"
+   },
+   {
+    "url": "https://www.cnbcindonesia.com/news/20251216151133-4-694698/kembangkan-energi-panas-bumi-pge-kenalkan-teknologi-flow2max",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_pengering_kopi_panas_bumi",
+  "nama": "Pengeringan kopi dengan uap panas bumi Kamojang",
+  "jenis": "sistem",
+  "sektor": [
+   "panas-bumi",
+   "efisiensi"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Rumah pengering kopi yang memakai uap buangan PLTP Kamojang.",
+  "masalah": "Penjemuran matahari lama dan mutunya tidak seragam.",
+  "cara_kerja": "Uap buangan memanaskan ruang pengering sehingga pengeringan berjalan walau cuaca lembap.",
+  "pembuat": [
+   {
+    "nama": "PT Pertamina Geothermal Energy Tbk",
+    "lembaga_id": "p_dda1e51dae"
+   }
+  ],
+  "mitra": [
+   "Kelompok tani kopi Kamojang"
+  ],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Bandung",
+   "provinsi": "Jawa Barat",
+   "lat": -7.02,
+   "lng": 107.63,
+   "presisi": "kota"
+  },
+  "klaim": "PGE menyatakan waktu kering turun dari 30 sampai 45 hari menjadi 3 sampai 10 hari; seorang petani mitra dalam berita yang sama menyebut 8 sampai 12 hari.",
+  "sumber": [
+   {
+    "url": "https://lestari.kompas.com/read/2025/07/26/095443286/pgeo-manfaatkan-panas-bumi-untuk-kembangkan-ekonomi-sirkuler-di-kamojang?page=all",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_pupuk_organik_panas_bumi",
+  "nama": "GeO-Fert, pupuk organik berbantuan uap panas bumi",
+  "jenis": "sistem",
+  "sektor": [
+   "panas-bumi",
+   "biomassa-sampah"
+  ],
+  "status": "terpasang",
+  "ringkasan": "Fermentasi limbah pertanian dan rumah tangga menjadi pupuk dengan panas dari lapangan Kamojang.",
+  "masalah": "Pupuk kimia mahal dan limbah tani tidak termanfaatkan.",
+  "cara_kerja": "Uap bersuhu 60 sampai 70 derajat Celsius menjaga proses fermentasi.",
+  "pembuat": [
+   {
+    "nama": "PT Pertamina Geothermal Energy Tbk",
+    "lembaga_id": "p_dda1e51dae"
+   }
+  ],
+  "mitra": [
+   "Petani Kamojang"
+  ],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Bandung",
+   "provinsi": "Jawa Barat",
+   "lat": -7.02,
+   "lng": 107.63,
+   "presisi": "kota"
+  },
+  "klaim": "PGE menyebut fermentasi 12 jam, 28,8 ton pupuk kering per tahun, dipakai lebih dari 160 petani.",
+  "sumber": [
+   {
+    "url": "https://lestari.kompas.com/read/2025/07/26/095443286/pgeo-manfaatkan-panas-bumi-untuk-kembangkan-ekonomi-sirkuler-di-kamojang?page=all",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_booster_silika_dieng",
+  "nama": "Booster tanaman cair dari endapan silika panas bumi Dieng",
+  "jenis": "material",
+  "sektor": [
+   "panas-bumi"
+  ],
+  "status": "uji lapangan",
+  "ringkasan": "Endapan silika yang biasanya limbah pembangkit diolah menjadi penyubur cair dan dicoba pada kentang.",
+  "masalah": "Silika mengendap di fasilitas panas bumi dan menjadi limbah.",
+  "cara_kerja": "Silika dan unsur ikutannya diproses menjadi partikel nano dalam larutan yang disemprotkan ke tanaman.",
+  "pembuat": [
+   {
+    "nama": "Pusat Penelitian Panas Bumi UGM",
+    "lembaga_id": null
+   },
+   {
+    "nama": "PT Geo Dipa Energi (Persero)",
+    "lembaga_id": "p_7b70728bb7"
+   }
+  ],
+  "mitra": [
+   "Petani Kecamatan Batur"
+  ],
+  "tahun": 2024,
+  "trl": null,
+  "lokasi_uji": {
+   "kota": "Banjarnegara",
+   "provinsi": "Jawa Tengah",
+   "lat": -7.398,
+   "lng": 109.695,
+   "presisi": "kota"
+  },
+  "klaim": "Tim menyatakan booster meningkatkan pertumbuhan dan ketahanan terhadap hama; angka hasil panen tidak disebut.",
+  "sumber": [
+   {
+    "url": "https://ugm.ac.id/id/berita/tim-peneliti-ugm-kembangkan-booster-cair-dari-endapan-silika-panas-bumi/",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "kampus",
+  "lokasi": null
+ },
+ {
+  "id": "in_owc_multiruang_brin",
+  "nama": "Desain pembangkit gelombang OWC multiruang BRIN",
+  "jenis": "sistem",
+  "sektor": [
+   "laut"
+  ],
+  "status": "purwarupa",
+  "ringkasan": "Desain kolom air berosilasi berbentuk L yang dikaji lewat percobaan dan simulasi. Belum ada pemasangan di laut.",
+  "masalah": "Energi gelombang belum dimanfaatkan dan pembangkit perlu berbagi biaya dengan bangunan pelindung pantai.",
+  "cara_kerja": "Naik turun air mendorong udara di beberapa ruang untuk memutar turbin; bisa dipadukan dengan pemecah gelombang.",
+  "pembuat": [
+   {
+    "nama": "Badan Riset dan Inovasi Nasional",
+    "lembaga_id": "l_973f60de15"
+   }
+  ],
+  "mitra": [],
+  "tahun": 2026,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "BRIN menyebut efisiensi sistem 86 persen pada sudut 40 derajat dari percobaan dan simulasi, bukan hasil lapangan.",
+  "sumber": [
+   {
+    "url": "https://rri.co.id/iptek/2543239/brin-garap-desain-pembangkit-listrik-tenaga-gelombang-laut",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "brin",
+  "lokasi": null
+ },
+ {
+  "id": "in_nearon_iot_synapsis",
+  "nama": "Nearon IoT, pemantauan energi gedung",
+  "jenis": "sistem",
+  "sektor": [
+   "efisiensi"
+  ],
+  "status": "dikomersialkan",
+  "ringkasan": "Layanan pemantauan suhu, kelembapan, dan konsumsi energi gedung dalam satu dasbor.",
+  "masalah": "Pengelola gedung dan industri sulit menemukan pemborosan energi tanpa data langsung.",
+  "cara_kerja": "Sensor internet mengirim data ke dasbor dengan kecerdasan buatan dan kembaran digital.",
+  "pembuat": [
+   {
+    "nama": "PT Synapsis Sinergi Digital",
+    "lembaga_id": null
+   }
+  ],
+  "mitra": [],
+  "tahun": 2025,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": "Perusahaan menyatakan sistemnya terintegrasi; angka penghematan tidak disebut.",
+  "sumber": [
+   {
+    "url": "https://industri.kontan.co.id/news/digitalisasi-pengelolaan-gedung-meningkat-synapsis-bawa-solusi-iot-dan-ai",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
+ },
+ {
+  "id": "in_reoc_pln_ip",
+  "nama": "REOC, pusat optimasi pembangkit berbantuan kecerdasan buatan",
+  "jenis": "sistem",
+  "sektor": [
+   "efisiensi"
+  ],
+  "status": "dikomersialkan",
+  "ringkasan": "Sistem digital PLN Indonesia Power untuk meningkatkan efisiensi pembangkit, ditawarkan sebagai bagian layanan solusi energi. Cakupan pada pembangkit terbarukan tidak dirinci sumber.",
+  "masalah": "Penurunan efisiensi dan keandalan pembangkit perlu diketahui sejak dini.",
+  "cara_kerja": "Data operasi pembangkit dianalisis terpusat dengan bantuan kecerdasan buatan.",
+  "pembuat": [
+   {
+    "nama": "PT PLN Indonesia Power",
+    "lembaga_id": "p_5a2e7d0c63"
+   }
+  ],
+  "mitra": [],
+  "tahun": null,
+  "trl": null,
+  "lokasi_uji": null,
+  "klaim": null,
+  "sumber": [
+   {
+    "url": "https://www.metrotvnews.com/read/NxGCP2LG-strategi-pln-ip-buat-kejar-transisi-energi-dan-digitalisasi",
+    "tanggal": "2026-12-25"
+   }
+  ],
+  "asal": "perusahaan",
+  "lokasi": null
  }
 ]

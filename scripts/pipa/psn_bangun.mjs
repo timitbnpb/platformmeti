@@ -174,9 +174,11 @@ export function bangun(tglDibuat) {
   // isian dari sumber publik; tiap sumbernya masuk daftar sumber butir
   for (const p of bacaPelengkap('psn.json')) pasang({ baris: masuk }, p);
   for (const b of masuk) {
-    const baru = [...new Set(Object.values(b.sumber_isian || {}))].filter((u) => !b.sumber.some((s) => s.url === u));
+    const butir = [...b.tonggak, ...b.isu, b.investasi, b.kapasitas].filter((x) => /^https?:/.test(x?.sumber || ''));
+    const baru = [...new Set([...Object.values(b.sumber_isian || {}), ...butir.map((x) => x.sumber)])].filter((u) => !b.sumber.some((s) => s.url === u));
     if (!b.sumber_isian) continue;
     b.sumber = [...b.sumber, ...baru.map((url, i) => { const penerbit = new URL(url).hostname.replace(/^www\./, ''); return { id: `isian-${i + 1}`, judul: penerbit, penerbit, url, tanggal: null, bukti: 'media' }; })];
+    for (const x of butir) x.sumber = b.sumber.find((s) => s.url === x.sumber).id;
     if (b.sumber.length > 1) { b.lengkap = 1; if (b.tingkat_bukti === 'resmi' && !b.sumber.some((s) => s.bukti === 'resmi' && s.id !== 'bpk16')) b.tingkat_bukti = 'media'; }
   }
   const keluarPer = {}; for (const b of keluar) keluarPer[b.sektor] = (keluarPer[b.sektor] || 0) + 1;

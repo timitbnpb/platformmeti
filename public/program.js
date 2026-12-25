@@ -29,7 +29,7 @@ const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", kon
 const BATAS_PROYEK = perLayar(20);
 const segmen = decodeURIComponent(location.pathname.split("/").filter(Boolean)[1] || "");
 const HARI_INI = new Date().toISOString().slice(0, 10);
-let D, PSN = null, NAS = null;
+let D, PSN = null, NAS = null, KAJIAN = null;
 let peta = null, popup = null;
 
 /* ---------- pembantu ---------- */
@@ -262,7 +262,9 @@ function sIndikator(g) {
 
 function sLain(g) {
   const li = D.baris.toSorted((a, z) => a.urut - z.urut).map((x) => `<li><a href="/program/${esc(x.kode)}"${x.kode === g.kode ? ' aria-current="page"' : ""}>${ikonTek(x.ikon)}<span>${esc(L(x.nama))}</span></a></li>`).join("");
-  return exHtml({ id: "pg-lain", ikon: "proyek", topik: t("pg.s.lain.ey"), judulHtml: esc(t("pg.s.lain.j")), isiHtml: `<ul class="jm-pg-lain">${li}</ul>${g.kode === "nuklir" ? `<p class="jm-bantu"><a href="/nuklir?tab=rencana">${esc(t("nkl.dari_program"))}</a></p>` : ""}${g.kode === "wte" ? `<p class="jm-bantu"><a href="/sampah-energi?tab=kota">${esc(t("swe.ln.program"))}</a></p>` : g.kode === "plts-100gw" ? `<p class="jm-bantu"><a href="/surya?tab=proyek">${esc(t("sur.dari_program"))}</a></p>` : ""}` });
+  /* tautan balik ke kajian program ini (/kajian-program); peta program ke kajian ada di kajian_program/indeks.json */
+  const kajianHtml = () => (KAJIAN?.program || []).filter((p) => (p.program || []).includes(g.kode)).flatMap((p) => (p.kajian || []).map((k) => ({ ...k, nama: L(p.nama) }))).map((k) => `<p class="jm-bantu"><a class="jm-tbl jm-tbl-kecil" href="/kajian-program?p=${encodeURIComponent(k.kode)}">${ikon("kajian", 16)}<span>${esc(t("int.ke_kajian", { k: k.nama }))}</span></a></p>`).join("");
+  return exHtml({ id: "pg-lain", ikon: "proyek", topik: t("pg.s.lain.ey"), judulHtml: esc(t("pg.s.lain.j")), isiHtml: `<ul class="jm-pg-lain">${li}</ul>${kajianHtml()}${g.kode === "nuklir" ? `<p class="jm-bantu"><a href="/nuklir?tab=rencana">${esc(t("nkl.dari_program"))}</a></p>` : ""}${g.kode === "wte" ? `<p class="jm-bantu"><a href="/sampah-energi?tab=kota">${esc(t("swe.ln.program"))}</a></p>` : g.kode === "plts-100gw" ? `<p class="jm-bantu"><a href="/surya?tab=proyek">${esc(t("sur.dari_program"))}</a></p>` : ""}` });
 }
 
 function sCara() {
@@ -359,6 +361,7 @@ isi.innerHTML = hantuHtml(6);
 try {
   D = await muat("program_analisis");
   NAS = segmen ? null : await muat("program").catch(() => null);
+  KAJIAN = segmen ? await fetch("/data/kajian_program/indeks.json", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
   PSN = segmen ? null : await fetch("/data/psn.json", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 } catch (e) { D = null; }
 if (!D) { isi.replaceChildren(); tampilGalat(isi, () => location.reload()); } else {

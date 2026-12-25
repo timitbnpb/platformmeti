@@ -1,0 +1,2486 @@
+{
+ "mengapa": [
+  {
+   "alasan": {
+    "id": "Kebutuhan modal jauh melampaui kemampuan sendiri.",
+    "en": "Capital needs far exceed domestic means."
+   },
+   "bukti": {
+    "id": "RUPTL memerlukan sekitar US$188 miliar; PLN menyatakan hanya mampu membiayai sendiri sekitar US$30 miliar.",
+    "en": "The power plan needs about US$188 billion; PLN says it can self-fund only about US$30 billion."
+   },
+   "bila_tidak": {
+    "id": "Proyek dalam rencana tidak sampai penutupan pembiayaan.",
+    "en": "Planned projects never reach financial close."
+   },
+   "sumber": [
+    "c2",
+    "c31"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Biaya modal Indonesia lebih tinggi daripada negara maju.",
+    "en": "Indonesia's cost of capital is higher than in advanced economies."
+   },
+   "bukti": {
+    "id": "IEA: biaya modal rata-rata PLTS Indonesia 9,4 persen pada 2024 (nominal, dalam rupiah), dibanding 5,0 sampai 6,5 persen di negara maju.",
+    "en": "IEA: the average cost of capital for solar in Indonesia was 9.4 percent in 2024 (nominal, local currency), against 5.0 to 6.5 percent in advanced economies."
+   },
+   "bila_tidak": {
+    "id": "Tarif listrik bersih terlihat mahal dan proyek kalah oleh pembangkit fosil yang sudah ada.",
+    "en": "Clean power looks expensive and loses to existing fossil plants."
+   },
+   "sumber": [
+    "c12"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Janji JETP besar, realisasinya kecil.",
+    "en": "JETP pledges are large, delivery is small."
+   },
+   "bukti": {
+    "id": "Komitmen sekitar US$21,8 miliar; realisasi sekitar US$3,4 miliar hingga Januari 2026. IESR mencatat sekitar US$3,93 miliar teralokasi per Agustus 2026, sebagian besar baru diteken.",
+    "en": "About US$21.8 billion committed; about US$3.4 billion realised to January 2026. IESR counts about US$3.93 billion allocated by August 2026, mostly signed only."
+   },
+   "bila_tidak": {
+    "id": "Kepercayaan mitra turun dan dana berpindah ke negara lain.",
+    "en": "Partner confidence falls and money moves elsewhere."
+   },
+   "sumber": [
+    "c48",
+    "c5"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Danantara sudah masuk sebagai penanam modal, sehingga perlu aturan main pembiayaan campuran.",
+    "en": "Danantara is already investing, so blended finance rules are needed."
+   },
+   "bukti": {
+    "id": "Denera (Danantara) menargetkan 15 sampai 16 proyek PSEL ditenderkan sampai akhir 2026 dengan 34 lembaga keuangan dalam panel; pemerintah menyebut Danantara siap mengerjakan PLTS bila swasta tidak mau.",
+    "en": "Danantara targets 15 to 16 waste-to-energy tenders by end-2026 with 34 lenders on its panel; the government says Danantara will build solar if private firms will not."
+   },
+   "bila_tidak": {
+    "id": "Modal negara berisiko mendesak modal swasta, bukan menariknya.",
+    "en": "State capital risks crowding private money out instead of drawing it in."
+   },
+   "sumber": [
+    "c49",
+    "c23"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Banyak proyek belum siap dibiayai.",
+    "en": "Many projects are not yet bankable."
+   },
+   "bukti": {
+    "id": "IEA menunjuk terbatasnya daftar proyek; IESR mencatat hambatan izin, pengadaan PLN, negosiasi kontrak, dan jaringan.",
+    "en": "The IEA points to a thin pipeline; IESR cites permits, PLN procurement, contract negotiation and the grid."
+   },
+   "bila_tidak": {
+    "id": "Pinjaman lunak yang tersedia tidak terserap.",
+    "en": "Available concessional money goes unused."
+   },
+   "sumber": [
+    "c12",
+    "c5"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Sinyal internasional mendukung pembiayaan campuran, walau tanpa keputusan resmi COP31.",
+    "en": "International signals favour blended finance, though with no formal COP31 decision."
+   },
+   "bukti": {
+    "id": "Antalya Green Industrialisation Compact, didukung Uni Eropa, menyebut mahalnya modal dan perlunya pinjaman lunak; keputusan payung COP31 tidak diadopsi.",
+    "en": "The EU-endorsed Antalya Green Industrialisation Compact notes high capital costs and the need for concessional finance; the COP31 cover decision was not adopted."
+   },
+   "bila_tidak": {
+    "id": "Indonesia tidak membawa daftar proyek saat mitra mencari tujuan dana.",
+    "en": "Indonesia has no project list when partners look for places to lend."
+   },
+   "sumber": [
+    "c51"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Keberatan terkuat: fasilitas ini menambah utang valuta asing dan menyubsidi proyek yang akan dibiayai bank juga.",
+    "en": "Strongest objection: the facility adds foreign currency debt and subsidises projects banks would fund anyway."
+   },
+   "bukti": {
+    "id": "Sanggahan: batasi dana lunak pada risiko yang tidak mau diambil bank (penyiapan proyek, baterai, pulau kecil), wajibkan bukti tambahan, dan buka laporan per proyek. IEA memang mencatat persaingan pemberi pinjaman yang kuat untuk PLTS besar, jadi keberatan ini berdasar.",
+    "en": "Rebuttal: limit concessional money to risks banks will not take (preparation, batteries, small islands), require proof of additionality and publish per-project reports. The IEA does note strong lender competition for utility solar, so the objection has grounds."
+   },
+   "bila_tidak": {
+    "id": "Tanpa syarat itu dana lunak hanya menaikkan laba pihak yang sudah mampu.",
+    "en": "Without these conditions concessional money only raises margins for those already able."
+   },
+   "sumber": [
+    "c12",
+    "c5"
+   ],
+   "sanggahan": true
+  }
+ ],
+ "integrasi": [
+  {
+   "sistem": {
+    "id": "JETP Indonesia dan sekretariatnya",
+    "en": "JETP Indonesia and its secretariat"
+   },
+   "keadaan": {
+    "id": "Berjalan sejak November 2022; Jerman memimpin bersama Jepang sejak Amerika Serikat mundur pada awal 2025.",
+    "en": "Running since November 2022; Germany has co-led with Japan since the United States withdrew in early 2025."
+   },
+   "cara_sambung": {
+    "id": "Daftar proyek siap danai dipadankan dengan rencana investasi JETP.",
+    "en": "Match the ready project list to the JETP investment plan."
+   },
+   "syarat": {
+    "id": "Status tiap proyek dibuka berkala.",
+    "en": "Project status is published regularly."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c33",
+    "c61",
+    "c32"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Platform mekanisme transisi energi di PT SMI",
+    "en": "Energy transition mechanism platform at PT SMI"
+   },
+   "keadaan": {
+    "id": "PT SMI ditunjuk sebagai pengelola platform pada 2022.",
+    "en": "PT SMI was appointed platform manager in 2022."
+   },
+   "cara_sambung": {
+    "id": "Fasilitas pinjaman campuran PLTS ditempatkan di platform ini.",
+    "en": "Host the blended solar loan facility there."
+   },
+   "syarat": {
+    "id": "Kriteria kelayakan dan porsi dana lunak disepakati Kementerian Keuangan.",
+    "en": "The finance ministry agrees eligibility and concessional shares."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c36"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Danantara dan anak usaha investasinya",
+    "en": "Danantara and its investment arms"
+   },
+   "keadaan": {
+    "id": "Aktif di PSEL; disebut sebagai pendana dalam rancangan Perpres PLTS 100 GWp.",
+    "en": "Active in waste-to-energy; named as financier in the draft solar regulation."
+   },
+   "cara_sambung": {
+    "id": "Danantara mengambil porsi ekuitas atau lapisan risiko pertama, bukan menggantikan swasta.",
+    "en": "Danantara takes equity or first loss rather than replacing private firms."
+   },
+   "syarat": {
+    "id": "Mandat investasi dan batas imbal hasil ditulis terbuka.",
+    "en": "The investment mandate and return limits are public."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c49",
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Perjanjian pembiayaan hijau PLN dengan lembaga pembangunan",
+    "en": "PLN green finance agreements with development lenders"
+   },
+   "keadaan": {
+    "id": "Komitmen US$2,94 miliar diumumkan di COP31 pada November 2026 dan PLN menjajaki sekitar US$500 juta lagi.",
+    "en": "US$2.94 billion of commitments was announced at COP31 in November 2026, and PLN is exploring about US$500 million more."
+   },
+   "cara_sambung": {
+    "id": "Forum pendanaan METI menautkan pengembang swasta ke paket yang sama agar tidak hanya PLN yang mendapat bunga lunak.",
+    "en": "The METI forum links private developers to comparable packages so cheap debt is not PLN only."
+   },
+   "syarat": {
+    "id": "Jalur penerusan pinjaman ke swasta.",
+    "en": "An on-lending channel to private firms."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c31",
+    "c30"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Taksonomi Keuangan Berkelanjutan Indonesia versi 3",
+    "en": "Indonesia Sustainable Finance Taxonomy version 3"
+   },
+   "keadaan": {
+    "id": "Diterbitkan OJK pada 5 Februari 2026.",
+    "en": "Issued by OJK on 5 February 2026."
+   },
+   "cara_sambung": {
+    "id": "Kelayakan fasilitas memakai kriteria taksonomi sehingga bank bisa melaporkannya.",
+    "en": "Use taxonomy criteria for eligibility so banks can report it."
+   },
+   "syarat": {
+    "id": "Kemampuan verifikasi di bank.",
+    "en": "Verification capacity at banks."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c37"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Aturan nilai ekonomi karbon (Perpres 110/2025)",
+    "en": "Carbon economic value rule (Presidential Regulation 110/2025)"
+   },
+   "keadaan": {
+    "id": "Sudah terbit.",
+    "en": "Issued."
+   },
+   "cara_sambung": {
+    "id": "Pendapatan karbon diperlakukan sebagai tambahan, bukan dasar kelayakan.",
+    "en": "Treat carbon revenue as upside, not the basis of viability."
+   },
+   "syarat": {
+    "id": "Kepastian otorisasi dan penghindaran klaim ganda.",
+    "en": "Clear authorisation and no double claiming."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c38"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Program PLTS 100 GWp",
+    "en": "100 GWp solar programme"
+   },
+   "keadaan": {
+    "id": "Perkiraan investasi berbeda: US$73 miliar menurut Menteri ESDM, US$88 miliar menurut PLN; Perpres hampir terbit.",
+    "en": "Estimates differ: US$73 billion per the energy minister, US$88 billion per PLN; the regulation is near issuance."
+   },
+   "cara_sambung": {
+    "id": "Fasilitas campuran menjadi salah satu sumber utang proyek.",
+    "en": "The blended facility becomes one debt source."
+   },
+   "syarat": {
+    "id": "Lelang terbuka dan kontrak yang bisa dijadikan jaminan.",
+    "en": "Open tenders and financeable contracts."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c24",
+    "c52",
+    "c21"
+   ]
+  }
+ ],
+ "jejaring": {
+  "simpul": [
+   {
+    "id": "kemenko",
+    "nama": "Kementerian Koordinator Bidang Perekonomian",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Melaporkan kemajuan JETP.",
+     "en": "Reports JETP progress."
+    },
+    "org_id": null
+   },
+   {
+    "id": "kemenkeu",
+    "nama": "Kementerian Keuangan",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Menugaskan PT SMI dan mengatur fiskal.",
+     "en": "Mandates PT SMI and sets fiscal rules."
+    },
+    "org_id": "l_7b43a2574c"
+   },
+   {
+    "id": "esdm",
+    "nama": "Kementerian Energi dan Sumber Daya Mineral",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Menetapkan rencana dan lelang.",
+     "en": "Sets plans and tenders."
+    },
+    "org_id": "l_7278e0528a"
+   },
+   {
+    "id": "danantara",
+    "nama": "Badan Pengelola Investasi Daya Anagata Nusantara",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Penanam modal negara.",
+     "en": "State investor."
+    },
+    "org_id": "l_43f00f6a72"
+   },
+   {
+    "id": "denera",
+    "nama": "PT Daya Energi Bersih Nusantara",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Menjalankan proyek PSEL.",
+     "en": "Runs waste-to-energy projects."
+    },
+    "org_id": "p_0ed65b38b8"
+   },
+   {
+    "id": "smi",
+    "nama": "PT Sarana Multi Infrastruktur (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pengelola platform transisi energi.",
+     "en": "Energy transition platform manager."
+    },
+    "org_id": "p_a235c21f23"
+   },
+   {
+    "id": "pii",
+    "nama": "PT Penjaminan Infrastruktur Indonesia",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Perjanjian pembiayaan pendukung proyek JETP.",
+     "en": "Financing agreements supporting JETP projects."
+    },
+    "org_id": null
+   },
+   {
+    "id": "pln",
+    "nama": "PT PLN (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pembeli listrik dan peminjam terbesar.",
+     "en": "Power buyer and largest borrower."
+    },
+    "org_id": "su_ed074ff5"
+   },
+   {
+    "id": "jetp",
+    "nama": "Sekretariat JETP Indonesia",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Menyusun rencana investasi.",
+     "en": "Prepares the investment plan."
+    },
+    "org_id": "l_c455b2f724"
+   },
+   {
+    "id": "jepang",
+    "nama": "Pemerintah Jepang",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Ketua bersama mitra internasional.",
+     "en": "Co-lead of international partners."
+    },
+    "org_id": null
+   },
+   {
+    "id": "jerman",
+    "nama": "Pemerintah Republik Federal Jerman",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Ketua bersama mitra internasional.",
+     "en": "Co-lead of international partners."
+    },
+    "org_id": null
+   },
+   {
+    "id": "gfanz",
+    "nama": "Glasgow Financial Alliance for Net Zero",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Komitmen pembiayaan swasta.",
+     "en": "Private finance pledge."
+    },
+    "org_id": null
+   },
+   {
+    "id": "wb",
+    "nama": "World Bank",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman dan hibah.",
+     "en": "Loans and grants."
+    },
+    "org_id": "in_0d1892cd4f"
+   },
+   {
+    "id": "adb",
+    "nama": "Asian Development Bank",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman program.",
+     "en": "Programme loans."
+    },
+    "org_id": "in_9a375db244"
+   },
+   {
+    "id": "afd",
+    "nama": "Agence Française de Développement",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pembiayaan hijau PLN.",
+     "en": "Green finance for PLN."
+    },
+    "org_id": "in_12222945f1"
+   },
+   {
+    "id": "jica",
+    "nama": "Japan International Cooperation Agency",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman pembangunan.",
+     "en": "Development loans."
+    },
+    "org_id": "in_eb327fef3a"
+   },
+   {
+    "id": "kfw",
+    "nama": "KfW",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman jaringan hijau.",
+     "en": "Green grid loan."
+    },
+    "org_id": null
+   },
+   {
+    "id": "deg",
+    "nama": "DEG",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman komersial PLTS terapung.",
+     "en": "Commercial loan for floating solar."
+    },
+    "org_id": "in_4a05a779f3"
+   },
+   {
+    "id": "proparco",
+    "nama": "Proparco",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman komersial PLTS terapung.",
+     "en": "Commercial loan for floating solar."
+    },
+    "org_id": "in_6abe276544"
+   },
+   {
+    "id": "sc",
+    "nama": "Standard Chartered",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman komersial PLTS terapung.",
+     "en": "Commercial loan for floating solar."
+    },
+    "org_id": "in_1964fb1e88"
+   },
+   {
+    "id": "saguling",
+    "nama": "Proyek PLTS terapung Saguling",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Proyek penerima pinjaman.",
+     "en": "Borrowing project."
+    },
+    "org_id": null
+   },
+   {
+    "id": "iesr",
+    "nama": "Institute for Essential Services Reform",
+    "jenis": "riset",
+    "peran": {
+     "id": "Mengkaji celah dana.",
+     "en": "Studies the funding gap."
+    },
+    "org_id": null
+   },
+   {
+    "id": "meti",
+    "nama": "Masyarakat Energi Terbarukan Indonesia",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Suara pengembang.",
+     "en": "Voice of developers."
+    },
+    "org_id": "l_41bf1f0b41"
+   },
+   {
+    "id": "cirebon",
+    "nama": "Cirebon Electric Power",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Pemilik PLTU yang batal dipensiunkan dini.",
+     "en": "Owner of the coal plant whose early retirement was dropped."
+    },
+    "org_id": null
+   }
+  ],
+  "tautan": [
+   {
+    "dari": "kemenko",
+    "ke": "jetp",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Melaporkan realisasi JETP.",
+     "en": "Reports JETP realisation."
+    },
+    "sumber": [
+     "c48"
+    ]
+   },
+   {
+    "dari": "kemenkeu",
+    "ke": "smi",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Penunjukan pengelola platform.",
+     "en": "Platform manager appointment."
+    },
+    "sumber": [
+     "c36"
+    ]
+   },
+   {
+    "dari": "kemenkeu",
+    "ke": "pii",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Perjanjian pembiayaan proyek JETP.",
+     "en": "JETP project financing agreements."
+    },
+    "sumber": [
+     "c48"
+    ]
+   },
+   {
+    "dari": "pii",
+    "ke": "jetp",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Mendukung keberlanjutan proyek JETP.",
+     "en": "Supports JETP projects."
+    },
+    "sumber": [
+     "c48"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "pln",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Menetapkan RUPTL.",
+     "en": "Approves the power plan."
+    },
+    "sumber": [
+     "c1"
+    ]
+   },
+   {
+    "dari": "danantara",
+    "ke": "denera",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "Anak usaha untuk PSEL.",
+     "en": "Waste-to-energy subsidiary."
+    },
+    "sumber": [
+     "c49"
+    ]
+   },
+   {
+    "dari": "danantara",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Peran pendanaan dalam program PLTS.",
+     "en": "Financing role in the solar programme."
+    },
+    "sumber": [
+     "c22"
+    ]
+   },
+   {
+    "dari": "smi",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Penyiapan proyek PLTA pompa PLN dalam skema pembiayaan campuran.",
+     "en": "Preparation of PLN pumped hydro projects under blended finance."
+    },
+    "sumber": [
+     "c36"
+    ]
+   },
+   {
+    "dari": "jepang",
+    "ke": "jetp",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Ketua bersama mitra pendana.",
+     "en": "Co-lead of funding partners."
+    },
+    "sumber": [
+     "c61",
+     "c32"
+    ]
+   },
+   {
+    "dari": "jerman",
+    "ke": "jetp",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Ketua bersama mitra pendana.",
+     "en": "Co-lead of funding partners."
+    },
+    "sumber": [
+     "c61",
+     "c32"
+    ]
+   },
+   {
+    "dari": "gfanz",
+    "ke": "jetp",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Komitmen swasta.",
+     "en": "Private pledge."
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "wb",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Bagian komitmen US$2,94 miliar.",
+     "en": "Part of US$2.94 billion."
+    },
+    "sumber": [
+     "c31"
+    ]
+   },
+   {
+    "dari": "adb",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Pinjaman US$470 juta.",
+     "en": "US$470 million loan."
+    },
+    "sumber": [
+     "c34"
+    ]
+   },
+   {
+    "dari": "afd",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Bagian komitmen US$2,94 miliar.",
+     "en": "Part of US$2.94 billion."
+    },
+    "sumber": [
+     "c31"
+    ]
+   },
+   {
+    "dari": "jica",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Bagian komitmen US$2,94 miliar.",
+     "en": "Part of US$2.94 billion."
+    },
+    "sumber": [
+     "c31"
+    ]
+   },
+   {
+    "dari": "kfw",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Pinjaman lunak 300 juta euro untuk koridor hijau Sulawesi, diumumkan Februari 2026.",
+     "en": "EUR 300 million concessional loan for the Sulawesi green corridor, announced February 2026."
+    },
+    "sumber": [
+     "c48",
+     "c32"
+    ]
+   },
+   {
+    "dari": "deg",
+    "ke": "saguling",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Bagian pinjaman US$60 juta.",
+     "en": "Part of a US$60 million loan."
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "proparco",
+    "ke": "saguling",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Bagian pinjaman US$60 juta.",
+     "en": "Part of a US$60 million loan."
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "sc",
+    "ke": "saguling",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Bagian pinjaman US$60 juta.",
+     "en": "Part of a US$60 million loan."
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "saguling",
+    "ke": "pln",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Proyek PLTS terapung untuk sistem PLN.",
+     "en": "Floating solar project for the PLN system."
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "jetp",
+    "ke": "saguling",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Masuk portofolio JETP.",
+     "en": "Part of the JETP portfolio."
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "iesr",
+    "ke": "jetp",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Kajian realisasi JETP.",
+     "en": "Study of JETP delivery."
+    },
+    "sumber": [
+     "c5"
+    ]
+   },
+   {
+    "dari": "meti",
+    "ke": "esdm",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Perkiraan investasi PLTS 100 GWp.",
+     "en": "Investment estimate for 100 GWp."
+    },
+    "sumber": [
+     "c25"
+    ]
+   },
+   {
+    "dari": "adb",
+    "ke": "cirebon",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kesepakatan 2022 membahas pensiun dini; rencana dibatalkan 2025.",
+     "en": "2022 agreement to discuss early retirement; dropped in 2025."
+    },
+    "sumber": [
+     "c62",
+     "c50"
+    ]
+   },
+   {
+    "dari": "cirebon",
+    "ke": "pln",
+    "jenis": "memasok",
+    "ket": {
+     "id": "PLTU 660 MW dalam sistem PLN.",
+     "en": "660 MW coal plant in the PLN system."
+    },
+    "sumber": [
+     "c50"
+    ]
+   }
+  ]
+ },
+ "keuangan": {
+  "unit": {
+   "id": "Satu fasilitas pinjaman campuran US$100 juta untuk PLTS",
+   "en": "One US$100 million blended loan facility for solar"
+  },
+  "satuan_produksi": {
+   "id": "tahun angsuran portofolio",
+   "en": "portfolio instalment years"
+  },
+  "param": {
+   "capex_usd": {
+    "nilai": 100000000,
+    "min": 50000000,
+    "maks": 250000000,
+    "satuan": {
+     "id": "dolar AS",
+     "en": "US dollars"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pokok dana yang dipinjamkan fasilitas, ukuran percontohan.",
+     "en": "Principal lent by the facility, a pilot size."
+    },
+    "sumber": []
+   },
+   "opex_usd_tahun": {
+    "nilai": 1000000,
+    "min": 700000,
+    "maks": 2000000,
+    "satuan": {
+     "id": "dolar AS per tahun",
+     "en": "US dollars a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "1 persen dari pokok untuk pengelolaan, uji tuntas, dan pemantauan.",
+     "en": "1 percent of principal for management, due diligence and monitoring."
+    },
+    "sumber": []
+   },
+   "bahan_baku_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0,
+    "satuan": {
+     "id": "dolar AS per tahun",
+     "en": "US dollars a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tidak ada bahan baku.",
+     "en": "No feedstock."
+    },
+    "sumber": []
+   },
+   "produksi_tahun": {
+    "nilai": 1,
+    "min": 1,
+    "maks": 1,
+    "satuan": {
+     "id": "tahun angsuran portofolio",
+     "en": "portfolio instalment years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Satu angsuran tahunan seluruh portofolio.",
+     "en": "One annual instalment of the whole portfolio."
+    },
+    "sumber": []
+   },
+   "harga_jual_usd": {
+    "nilai": 11329000,
+    "min": 10296000,
+    "maks": 12768000,
+    "satuan": {
+     "id": "dolar AS per tahun",
+     "en": "US dollars a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Angsuran anuitas US$100 juta, 15 tahun, bunga 7,5 persen dalam dolar (rentang 6 sampai 9,5). Angka 9,4 persen dari IEA adalah biaya modal rupiah, jadi tidak bisa dibandingkan langsung.",
+     "en": "Annuity on US$100 million over 15 years at 7.5 percent in US dollars (range 6 to 9.5). The IEA 9.4 percent is a rupiah cost of capital, so the two are not directly comparable."
+    },
+    "sumber": [
+     "c12"
+    ]
+   },
+   "pendapatan_lain_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 1000000,
+    "satuan": {
+     "id": "dolar AS per tahun",
+     "en": "US dollars a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Biaya provisi tidak dihitung.",
+     "en": "Fees are ignored."
+    },
+    "sumber": []
+   },
+   "penurunan_produksi": {
+    "nilai": 0.01,
+    "min": 0.0,
+    "maks": 0.03,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Perkiraan tunggakan yang tidak tertagih.",
+     "en": "Expected unrecovered arrears."
+    },
+    "sumber": []
+   },
+   "kenaikan_harga": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Angsuran tetap.",
+     "en": "Fixed instalments."
+    },
+    "sumber": []
+   },
+   "kenaikan_opex": {
+    "nilai": 0.02,
+    "min": 0.01,
+    "maks": 0.04,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Inflasi biaya dolar.",
+     "en": "US dollar cost inflation."
+    },
+    "sumber": []
+   },
+   "umur_tahun": {
+    "nilai": 15,
+    "min": 10,
+    "maks": 18,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Sama dengan tenor pinjaman PLTS.",
+     "en": "Equal to the solar loan tenor."
+    },
+    "sumber": []
+   },
+   "bangun_tahun": {
+    "nilai": 1,
+    "min": 1,
+    "maks": 2,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Masa penyaluran.",
+     "en": "Disbursement period."
+    },
+    "sumber": []
+   },
+   "porsi_utang": {
+    "nilai": 0.7,
+    "min": 0.5,
+    "maks": 0.8,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Dana pinjaman lembaga pembangunan atau JETP ke pengelola.",
+     "en": "Development bank or JETP debt to the manager."
+    },
+    "sumber": []
+   },
+   "bunga_utang": {
+    "nilai": 0.05,
+    "min": 0.035,
+    "maks": 0.065,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pinjaman dolar lunak; acuan atas obligasi PLN 4,75 sampai 5,45 persen.",
+     "en": "Concessional US dollar debt; PLN bonds at 4.75 to 5.45 percent as upper reference."
+    },
+    "sumber": [
+     "c9"
+    ]
+   },
+   "tenor_tahun": {
+    "nilai": 15,
+    "min": 12,
+    "maks": 20,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tenor panjang lembaga pembangunan.",
+     "en": "Long development bank tenor."
+    },
+    "sumber": []
+   },
+   "tenggang_tahun": {
+    "nilai": 2,
+    "min": 1,
+    "maks": 4,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Masa tenggang.",
+     "en": "Grace period."
+    },
+    "sumber": []
+   },
+   "pajak": {
+    "nilai": 0.22,
+    "min": 0.0,
+    "maks": 0.22,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Tarif PPh badan menurut UU 7/2021.",
+     "en": "Corporate income tax under Law 7/2021."
+    },
+    "sumber": [
+     "c40"
+    ]
+   },
+   "penyusutan_tahun": {
+    "nilai": 15,
+    "min": 15,
+    "maks": 15,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pengganti pemulihan pokok agar pokok yang kembali tidak dipajaki.",
+     "en": "Stands in for principal recovery so returned principal is not taxed."
+    },
+    "sumber": []
+   },
+   "imbal_ekuitas": {
+    "nilai": 0.1,
+    "min": 0.07,
+    "maks": 0.13,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Modal negara atau lapisan risiko pertama.",
+     "en": "State equity or first loss layer."
+    },
+    "sumber": []
+   }
+  },
+  "pos_capex": [
+   {
+    "nama": {
+     "id": "Pinjaman PLTS skala utilitas",
+     "en": "Utility solar loans"
+    },
+    "porsi": 0.55
+   },
+   {
+    "nama": {
+     "id": "Pinjaman PLTS dengan baterai di pulau",
+     "en": "Island solar plus battery loans"
+    },
+    "porsi": 0.3
+   },
+   {
+    "nama": {
+     "id": "Lapisan jaminan dan risiko pertama",
+     "en": "Guarantee and first loss layer"
+    },
+    "porsi": 0.1
+   },
+   {
+    "nama": {
+     "id": "Penyiapan proyek",
+     "en": "Project preparation"
+    },
+    "porsi": 0.05
+   }
+  ],
+  "pos_opex": [
+   {
+    "nama": {
+     "id": "Staf pengelola",
+     "en": "Management staff"
+    },
+    "porsi": 0.45
+   },
+   {
+    "nama": {
+     "id": "Uji tuntas teknis, hukum, sosial",
+     "en": "Technical, legal and social due diligence"
+    },
+    "porsi": 0.3
+   },
+   {
+    "nama": {
+     "id": "Pemantauan dan verifikasi",
+     "en": "Monitoring and verification"
+    },
+    "porsi": 0.15
+   },
+   {
+    "nama": {
+     "id": "Audit dan laporan",
+     "en": "Audit and reporting"
+    },
+    "porsi": 0.1
+   }
+  ],
+  "catatan": {
+   "id": "Pada angka dasar fasilitas ini rugi bila modal sendiri menuntut 10 persen: NPV sekitar minus US$11,9 juta pada biaya modal rata-rata 5,7 persen, IRR proyek 3,8 persen, IRR ekuitas 3,5 persen. Pada bunga pinjaman 9,5 persen NPV mendekati nol (minus US$1,4 juta); pada 6 persen minus US$19 juta. Jadi bunga 7,5 persen memerlukan hibah, atau modal yang cukup murah sehingga biaya modal rata-rata turun di bawah 3,8 persen. Model sederhana: angsuran pinjaman diperlakukan sebagai pendapatan, pemulihan pokok didekati dengan penyusutan, cadangan kerugian hanya lewat penurunan 1 persen.",
+   "en": "At base values the facility loses money if equity demands 10 percent: NPV about minus US$11.9 million at a 5.7 percent weighted cost of capital, project IRR 3.8 percent, equity IRR 3.5 percent. At a 9.5 percent lending rate NPV is near zero (minus US$1.4 million); at 6 percent it is minus US$19 million. So a 7.5 percent rate needs grants, or capital cheap enough to bring the weighted cost of capital below 3.8 percent. Simplified model: instalments are treated as revenue, principal recovery is proxied by depreciation and losses only by the 1 percent decline."
+  }
+ },
+ "sroi": {
+  "unit": {
+   "id": "Satu fasilitas pinjaman campuran US$100 juta untuk PLTS",
+   "en": "One US$100 million blended loan facility for solar"
+  },
+  "tahun_analisis": 20,
+  "diskonto_sosial": 0.08,
+  "investasi_usd": 109600000.0,
+  "hasil": [
+   {
+    "id": "bahan-bakar",
+    "penerima": {
+     "id": "Perekonomian nasional",
+     "en": "National economy"
+    },
+    "hasil": {
+     "id": "Bahan bakar pembangkit fosil yang tidak dibakar",
+     "en": "Fossil power plant fuel not burned"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 257000,
+    "satuan": {
+     "id": "MWh listrik fosil",
+     "en": "MWh of fossil electricity"
+    },
+    "nilai_satuan_usd": 68.5,
+    "min_usd": 42,
+    "maks_usd": 81,
+    "cara_nilai": "biaya-terhindar",
+    "dasar": {
+     "id": "Biaya bahan bakar rata-rata per MWh listrik fosil PLN, dihitung dari laporan keuangan PLN dan produksi listrik nasional. Dihitung supaya caranya sama dengan kajian PLTS desa, B50, dan E10. Potongan (tanpa program, kontribusi, tergeser) sama dengan baris karbon.",
+     "en": "Average fuel cost per MWh of PLN fossil power, derived from PLN financial statements and national generation. Counted so the method matches the village solar, B50 and E10 studies. Deductions match the carbon line."
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.5,
+    "tergeser": 0.1,
+    "susut": 0.005,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "bb-d4",
+     "bb-d1"
+    ]
+   },
+   {
+    "id": "karbon",
+    "penerima": {
+     "id": "Masyarakat dunia",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi CO2 yang dihindari PLTS yang dibiayai",
+     "en": "CO2 avoided by the financed solar"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 154000,
+    "satuan": {
+     "id": "tCO2e",
+     "en": "tCO2e"
+    },
+    "nilai_satuan_usd": 50,
+    "min_usd": 25,
+    "maks_usd": 190,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "Pinjaman US$100 juta sebagai 70 persen capex berarti proyek US$143 juta, sekitar 190 MWp pada US$750 per kWp, sekitar 257.000 MWh per tahun; dikali 0,6 tCO2e per MWh (campuran batu bara dan gas dikurangi daur hidup surya 48 g). Deadweight 50 persen karena IEA mencatat persaingan pemberi pinjaman yang kuat untuk PLTS besar; kontribusi 50 persen untuk porsi fasilitas; pergeseran 10 persen. Batas bawah US$25 memakai lantai IMF untuk negara berpendapatan rendah; batas atas US$190 adalah perkiraan US EPA (emisi 2020, diskonto 2 persen, dolar 2020).",
+     "en": "A US$100 million loan as 70 percent of capex means US$143 million of projects, about 190 MWp at US$750 per kWp and 257,000 MWh a year; times 0.6 tCO2e per MWh (coal and gas mix less 48 g solar life cycle). Deadweight 50 percent given the strong lender competition the IEA notes for utility solar; attribution 50 percent for the facility's share; displacement 10 percent. The US$25 low end is the IMF floor for low-income countries; the US$190 high end is the US EPA estimate (2020 emissions, 2 percent discounting, 2020 dollars)."
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.5,
+    "tergeser": 0.1,
+    "susut": 0.005,
+    "durasi_tahun": 20,
+    "bukti": "kajian",
+    "sumber": [
+     "c46",
+     "c45",
+     "c60"
+    ]
+   },
+   {
+    "id": "kesehatan",
+    "penerima": {
+     "id": "Warga sekitar pembangkit batu bara",
+     "en": "Residents near coal plants"
+    },
+    "hasil": {
+     "id": "Berkurangnya penyakit akibat polusi udara",
+     "en": "Less illness from air pollution"
+    },
+    "jenis": "sosial",
+    "jumlah_tahun": 128000,
+    "satuan": {
+     "id": "MWh batu bara dikurangi",
+     "en": "MWh of coal avoided"
+    },
+    "nilai_satuan_usd": 30,
+    "min_usd": 10,
+    "maks_usd": 50,
+    "cara_nilai": "nilai-kesehatan",
+    "dasar": {
+     "id": "Separuh produksi dianggap menggantikan batu bara; US$30 per MWh dari NewClimate dan IESR. Deadweight 50 persen karena IEA mencatat persaingan pemberi pinjaman yang kuat untuk PLTS besar; kontribusi 50 persen untuk porsi fasilitas; pergeseran 10 persen. Rentang US$10 sampai 50 adalah asumsi uji kepekaan.",
+     "en": "Half of output assumed to replace coal; US$30 per MWh from NewClimate and IESR. Deadweight 50 percent given the strong lender competition the IEA notes for utility solar; attribution 50 percent for the facility's share; displacement 10 percent. The US$10 to 50 range is a sensitivity assumption."
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.5,
+    "tergeser": 0.1,
+    "susut": 0.005,
+    "durasi_tahun": 20,
+    "bukti": "kajian",
+    "sumber": [
+     "c44"
+    ]
+   },
+   {
+    "id": "kerja",
+    "penerima": {
+     "id": "Pekerja lokal",
+     "en": "Local workers"
+    },
+    "hasil": {
+     "id": "Tambahan pendapatan masa konstruksi",
+     "en": "Extra income during construction"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 600,
+    "satuan": {
+     "id": "orang-tahun",
+     "en": "person-years"
+    },
+    "nilai_satuan_usd": 2000,
+    "min_usd": 1000,
+    "maks_usd": 3000,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Asumsi 600 orang-tahun dengan tambahan US$2.000 di atas pekerjaan pengganti; sekali saja.",
+     "en": "Assumed 600 person-years gaining US$2,000 over their alternative; one-off."
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.5,
+    "tergeser": 0.3,
+    "susut": 0,
+    "durasi_tahun": 1,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "lahan",
+    "penerima": {
+     "id": "Petani dan pemilik lahan",
+     "en": "Farmers and landholders"
+    },
+    "hasil": {
+     "id": "Hasil lahan yang hilang",
+     "en": "Lost land output"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 190,
+    "satuan": {
+     "id": "hektare",
+     "en": "hectares"
+    },
+    "nilai_satuan_usd": -1000,
+    "min_usd": -3000,
+    "maks_usd": -500,
+    "cara_nilai": "harga-pasar",
+    "dasar": {
+     "id": "Sekitar 1 hektare per MWp (rancangan Perpres menyebut 0,8 sampai 1); nilai hasil US$1.000 per hektare per tahun adalah asumsi.",
+     "en": "About 1 hectare per MWp (draft regulation cites 0.8 to 1); US$1,000 a hectare a year is assumed."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "c22"
+    ]
+   },
+   {
+    "id": "limbah",
+    "penerima": {
+     "id": "Lingkungan dan pengelola limbah",
+     "en": "Environment and waste handlers"
+    },
+    "hasil": {
+     "id": "Biaya penanganan panel bekas",
+     "en": "Cost of handling spent panels"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 10000,
+    "satuan": {
+     "id": "ton panel",
+     "en": "tonnes of panels"
+    },
+    "nilai_satuan_usd": -100,
+    "min_usd": -300,
+    "maks_usd": -50,
+    "cara_nilai": "biaya-pengganti",
+    "dasar": {
+     "id": "Asumsi sekitar 55 ton per MWp dan US$100 per ton; dibebankan di tahun pertama sehingga terlalu berat.",
+     "en": "Assumed about 55 tonnes per MWp at US$100 a tonne; charged in year one, which overstates it."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 1,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "integrasi",
+    "penerima": {
+     "id": "Operator sistem dan pelanggan",
+     "en": "System operator and customers"
+    },
+    "hasil": {
+     "id": "Biaya tambahan mengimbangi pasokan surya",
+     "en": "Extra cost of balancing solar supply"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 257000,
+    "satuan": {
+     "id": "MWh surya",
+     "en": "MWh of solar"
+    },
+    "nilai_satuan_usd": -5,
+    "min_usd": -12,
+    "maks_usd": -2,
+    "cara_nilai": "biaya-pengganti",
+    "dasar": {
+     "id": "Asumsi US$5 per MWh untuk cadangan dan penyesuaian jaringan.",
+     "en": "Assumed US$5 per MWh for reserves and grid adjustments."
+    },
+    "tanpa_program": 0.5,
+    "kontribusi": 0.5,
+    "tergeser": 0,
+    "susut": 0.005,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": []
+   }
+  ],
+  "tidak_dinilai": [
+   {
+    "id": "Bayaran jasa atau penjualan listrik yang diterima pemilik proyek adalah pindahan antarpihak, jadi tidak dihitung. Yang dihitung adalah bahan bakar yang tidak dibakar.",
+    "en": "Service fees or power sales received by the owner are transfers and are not counted. The fuel not burned is counted instead."
+   },
+   {
+    "id": "Selisih bunga yang dinikmati peminjam adalah pindahan antarpihak, bukan manfaat baru.",
+    "en": "The interest saving to borrowers is a transfer, not a new benefit."
+   },
+   {
+    "id": "Pokok pinjaman kembali ke fasilitas dan bisa dipinjamkan lagi, tetapi seluruh US$100 juta tetap dihitung sebagai masukan; rasio karena itu batas bawah.",
+    "en": "Principal returns and can be lent again, yet the full US$100 million counts as input, so the ratio is a lower bound."
+   },
+   {
+    "id": "Pendalaman pasar keuangan dan pengalaman bank lokal: penting tetapi belum terukur.",
+    "en": "Market deepening and local bank learning: material but not yet measurable."
+   },
+   {
+    "id": "Risiko gagal bayar PLN dan nilai tukar: masuk analisis keuangan, bukan SROI.",
+    "en": "PLN payment and currency risk belong in the financial analysis, not SROI."
+   }
+  ],
+  "catatan": {
+   "id": "Nilai bahan bakar fosil yang tidak dibakar dihitung sebagai manfaat, sama seperti kajian lain, supaya rasionya bisa dibandingkan.",
+   "en": "The value of fossil fuel not burned counts as a benefit, as in the other studies, so the ratios can be compared."
+  }
+ },
+ "riset": [
+  {
+   "topik": {
+    "id": "Daftar proyek siap danai",
+    "en": "Investment-ready project list"
+   },
+   "pertanyaan": {
+    "id": "Proyek mana yang lengkap izin, lahan, sambungan, dan kontraknya?",
+    "en": "Which projects have permits, land, connection and contracts in place?"
+   },
+   "mengapa": {
+    "id": "Agenda METI 2027 dan syarat semua pendana.",
+    "en": "It is METI's 2027 agenda and every lender's precondition."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "METI, PT SMI, sekretariat JETP",
+    "en": "METI, PT SMI, JETP secretariat"
+   },
+   "lama_bulan": 9,
+   "biaya_usd": 150000,
+   "hasil": {
+    "id": "Daftar terbuka dengan skor kesiapan. Biaya perkiraan sendiri.",
+    "en": "Public list with readiness scores. Cost is our estimate."
+   },
+   "sumber": [
+    "c12",
+    "c5"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Penguraian biaya modal",
+    "en": "Cost of capital breakdown"
+   },
+   "pertanyaan": {
+    "id": "Berapa bagian premi yang berasal dari nilai tukar, pembeli, izin, dan jaringan?",
+    "en": "How much of the premium comes from currency, offtaker, permits and grid?"
+   },
+   "mengapa": {
+    "id": "Menentukan instrumen yang tepat, bukan sekadar bunga murah.",
+    "en": "It picks the right instrument, not just cheap interest."
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "Perguruan tinggi, IESR, bank",
+    "en": "Universities, IESR, banks"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": 200000,
+   "hasil": {
+    "id": "Model premi risiko per jenis proyek. Biaya perkiraan sendiri.",
+    "en": "Risk premium model per project type. Cost is our estimate."
+   },
+   "sumber": [
+    "c12"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Uji tambahan (additionality) pembiayaan campuran",
+    "en": "Additionality test for blended finance"
+   },
+   "pertanyaan": {
+    "id": "Proyek mana yang tidak akan jalan tanpa dana lunak?",
+    "en": "Which projects would not proceed without concessional money?"
+   },
+   "mengapa": {
+    "id": "Menjawab keberatan bahwa dana lunak mendesak bank.",
+    "en": "Answers the crowding out objection."
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Lembaga riset independen",
+    "en": "Independent research body"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": 150000,
+   "hasil": {
+    "id": "Aturan uji dan contoh penerapan. Biaya perkiraan sendiri.",
+    "en": "Test rule with worked cases. Cost is our estimate."
+   },
+   "sumber": [
+    "c12"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Lindung nilai untuk kontrak berdolar",
+    "en": "Hedging dollar contracts"
+   },
+   "pertanyaan": {
+    "id": "Skema lindung nilai apa yang paling murah bagi proyek berpendapatan rupiah?",
+    "en": "Which hedge is cheapest for rupiah revenue projects?"
+   },
+   "mengapa": {
+    "id": "Pinjaman lunak umumnya dalam valuta asing.",
+    "en": "Concessional loans are usually in foreign currency."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Bank Indonesia, PT SMI, kampus",
+    "en": "Bank Indonesia, PT SMI, universities"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Usulan instrumen dan biayanya.",
+    "en": "Instrument proposal and cost."
+   },
+   "sumber": [
+    "c9",
+    "c39"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Jaminan untuk pembeli tunggal",
+    "en": "Guarantees for the single buyer"
+   },
+   "pertanyaan": {
+    "id": "Bentuk jaminan apa yang menurunkan risiko pembayaran tanpa membebani APBN tak terduga?",
+    "en": "Which guarantee cuts payment risk without open-ended budget exposure?"
+   },
+   "mengapa": {
+    "id": "Pembeli listrik praktis hanya PLN.",
+    "en": "PLN is effectively the only buyer."
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "PII, Kementerian Keuangan, akademisi",
+    "en": "PII, finance ministry, academics"
+   },
+   "lama_bulan": 9,
+   "biaya_usd": 150000,
+   "hasil": {
+    "id": "Rancangan jaminan dan batas paparan. Biaya perkiraan sendiri.",
+    "en": "Guarantee design and exposure cap. Cost is our estimate."
+   },
+   "sumber": [
+    "c48"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Data kinerja proyek untuk pemberi pinjaman",
+    "en": "Project performance data for lenders"
+   },
+   "pertanyaan": {
+    "id": "Berapa hasil nyata, gangguan, dan pembatasan PLTS yang sudah beroperasi?",
+    "en": "What yield, outages and curtailment do operating solar plants see?"
+   },
+   "mengapa": {
+    "id": "Tanpa data, bank memberi premi risiko lebih tinggi.",
+    "en": "Without data banks price in more risk."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "PLN, asosiasi surya, BRIN",
+    "en": "PLN, solar association, BRIN"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": 250000,
+   "hasil": {
+    "id": "Basis data anonim. Biaya perkiraan sendiri.",
+    "en": "Anonymised database. Cost is our estimate."
+   },
+   "sumber": [
+    "c12"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Ukuran manfaat sosial proyek yang dibiayai",
+    "en": "Measuring social benefit of financed projects"
+   },
+   "pertanyaan": {
+    "id": "Angka kesehatan, kerja, dan lahan setempat berapa sebenarnya?",
+    "en": "What are the real local health, jobs and land figures?"
+   },
+   "mengapa": {
+    "id": "SROI di berkas ini banyak bertumpu pada asumsi.",
+    "en": "The SROI here rests heavily on assumptions."
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "Perguruan tinggi daerah dan masyarakat",
+    "en": "Regional universities and civil society"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": 300000,
+   "hasil": {
+    "id": "Survei sebelum dan sesudah di 3 lokasi. Biaya perkiraan sendiri.",
+    "en": "Before and after surveys at 3 sites. Cost is our estimate."
+   },
+   "sumber": [
+    "c44"
+   ]
+  }
+ ],
+ "kerja_sama": [
+  {
+   "bentuk": {
+    "id": "Forum pendanaan energi terbarukan",
+    "en": "Renewable energy funding forum"
+   },
+   "pihak": {
+    "id": "METI, Dewan Pengawas, OJK, bank, Danantara, PT SMI",
+    "en": "METI, its supervisory board, OJK, banks, Danantara, PT SMI"
+   },
+   "isi": {
+    "id": "Temu rutin pengembang dengan pendana memakai daftar proyek.",
+    "en": "Regular developer and lender meetings around the project list."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Pendana mendapat proyek tersaring; anggota mendapat akses.",
+    "en": "Lenders get screened projects, members get access."
+   },
+   "prasyarat": {
+    "id": "Aturan benturan kepentingan.",
+    "en": "Conflict of interest rules."
+   },
+   "langkah_pertama": {
+    "id": "Survei kebutuhan dana anggota pada triwulan I 2027.",
+    "en": "Member funding survey in Q1 2027."
+   },
+   "contoh": {
+    "id": "Forum ini agenda METI 2028.",
+    "en": "The forum is METI's 2028 agenda."
+   },
+   "sumber": [
+    "c5"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Fasilitas pinjaman campuran PLTS",
+    "en": "Blended solar loan facility"
+   },
+   "pihak": {
+    "id": "PT SMI, Kementerian Keuangan, lembaga pembangunan",
+    "en": "PT SMI, finance ministry, development lenders"
+   },
+   "isi": {
+    "id": "Dana lunak digabung modal domestik dan diteruskan ke swasta.",
+    "en": "Concessional money blended with domestic capital and on-lent to private firms."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Pendana menyalurkan lebih cepat; pengembang mendapat tenor panjang.",
+    "en": "Lenders deploy faster, developers get long tenor."
+   },
+   "prasyarat": {
+    "id": "Kriteria tambahan dan taksonomi.",
+    "en": "Additionality and taxonomy criteria."
+   },
+   "langkah_pertama": {
+    "id": "Nota konsep bersama.",
+    "en": "Joint concept note."
+   },
+   "contoh": {
+    "id": "Penyiapan proyek PLTA pompa PLN oleh PT SMI dengan skema pembiayaan campuran.",
+    "en": "PT SMI preparation of PLN pumped hydro projects under blended finance."
+   },
+   "sumber": [
+    "c36",
+    "c37"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Sindikasi bank internasional dan lembaga pembangunan",
+    "en": "Syndication of international and development banks"
+   },
+   "pihak": {
+    "id": "DEG, Proparco, Standard Chartered, bank domestik",
+    "en": "DEG, Proparco, Standard Chartered, domestic banks"
+   },
+   "isi": {
+    "id": "Pinjaman bersama proyek PLTS berikutnya.",
+    "en": "Co-lending on the next solar projects."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Risiko terbagi; bank domestik belajar menilai proyek.",
+    "en": "Shared risk, domestic banks learn appraisal."
+   },
+   "prasyarat": {
+    "id": "Kontrak jual beli yang layak dibiayai.",
+    "en": "Bankable purchase agreements."
+   },
+   "langkah_pertama": {
+    "id": "Jajaki dari proyek dalam daftar.",
+    "en": "Sound out lenders from the list."
+   },
+   "contoh": {
+    "id": "PLTS terapung Saguling, pinjaman US$60 juta.",
+    "en": "Saguling floating solar, US$60 million loan."
+   },
+   "sumber": [
+    "c32"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Penjaminan proyek",
+    "en": "Project guarantees"
+   },
+   "pihak": {
+    "id": "PT PII, Kementerian Keuangan, World Bank",
+    "en": "PT PII, finance ministry, World Bank"
+   },
+   "isi": {
+    "id": "Jaminan risiko pembayaran dan pemerintah.",
+    "en": "Cover for payment and government risk."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Bunga turun; paparan negara terukur.",
+    "en": "Lower rates with measured state exposure."
+   },
+   "prasyarat": {
+    "id": "Batas paparan yang disetujui.",
+    "en": "An approved exposure cap."
+   },
+   "langkah_pertama": {
+    "id": "Kajian satu kelas proyek.",
+    "en": "Study one project class."
+   },
+   "contoh": {
+    "id": "Perjanjian pembiayaan pendukung JETP.",
+    "en": "Financing agreements backing JETP."
+   },
+   "sumber": [
+    "c48",
+    "c35"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama Australia dan Jepang untuk penyiapan proyek",
+    "en": "Project preparation with Australia and Japan"
+   },
+   "pihak": {
+    "id": "ESDM, mitra Australia, JICA",
+    "en": "ESDM, Australian partners, JICA"
+   },
+   "isi": {
+    "id": "Bantuan teknis dan tenaga ahli.",
+    "en": "Technical assistance and expertise."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Mitra mendapat jalur investasi; Indonesia mendapat studi.",
+    "en": "Partners get an investment route, Indonesia gets studies."
+   },
+   "prasyarat": {
+    "id": "Daftar prioritas bersama.",
+    "en": "Shared priority list."
+   },
+   "langkah_pertama": {
+    "id": "Tindak lanjuti perjanjian yang diumumkan di COP31.",
+    "en": "Follow up the COP31 announcement."
+   },
+   "contoh": {
+    "id": "Kesepakatan Australia dan Indonesia di sekitar COP31.",
+    "en": "The Australia and Indonesia deal around COP31."
+   },
+   "sumber": [
+    "c51",
+    "c31"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Laporan terbuka janji lawan realisasi",
+    "en": "Open pledge versus delivery reporting"
+   },
+   "pihak": {
+    "id": "Sekretariat JETP, IESR, METI",
+    "en": "JETP secretariat, IESR, METI"
+   },
+   "isi": {
+    "id": "Tabel triwulan per proyek dan instrumen.",
+    "en": "Quarterly table by project and instrument."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Mitra melihat hambatan; publik melihat kemajuan.",
+    "en": "Partners see blockers, the public sees progress."
+   },
+   "prasyarat": {
+    "id": "Izin publikasi data.",
+    "en": "Permission to publish data."
+   },
+   "langkah_pertama": {
+    "id": "Sepakati definisi komitmen, teken, dan cair.",
+    "en": "Agree definitions of committed, signed, disbursed."
+   },
+   "contoh": {
+    "id": "Seremoni capaian proyek JETP pada Februari 2026 yang mengumumkan angka komitmen dan realisasi.",
+    "en": "The February 2026 JETP project ceremony that published commitment and realisation figures."
+   },
+   "sumber": [
+    "c48",
+    "c5"
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "peluang": {
+    "id": "Pinjaman campuran untuk program PLTS 100 GWp",
+    "en": "Blended loans for the 100 GWp programme"
+   },
+   "ukuran": {
+    "id": "Kebutuhan US$73 sampai 88 miliar menurut pemerintah dan PLN",
+    "en": "US$73 to 88 billion per government and PLN"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Perpres dan lelang terbuka",
+    "en": "Regulation and open tenders"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c24",
+    "c52"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Pembiayaan baterai dan surya di pulau berdiesel",
+    "en": "Finance for island solar and storage"
+   },
+   "ukuran": {
+    "id": "Proyek awal sudah dikontrak PLN",
+    "en": "First projects already contracted by PLN"
+   },
+   "kapan": {
+    "id": "2027 sampai 2029",
+    "en": "2027 to 2029"
+   },
+   "syarat": {
+    "id": "Paket gugus pulau",
+    "en": "Clustered packages"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c30"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Pembiayaan transmisi",
+    "en": "Transmission finance"
+   },
+   "ukuran": {
+    "id": "Sekitar US$2,7 miliar per tahun",
+    "en": "About US$2.7 billion a year"
+   },
+   "kapan": {
+    "id": "2028 sampai 2030",
+    "en": "2028 to 2030"
+   },
+   "syarat": {
+    "id": "Aturan tarif jasa transmisi",
+    "en": "Transmission tariff rule"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c5",
+    "c7"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Obligasi dan sukuk hijau untuk membiayai ulang proyek beroperasi",
+    "en": "Green bonds and sukuk to refinance operating projects"
+   },
+   "ukuran": {
+    "id": "Belum dihitung",
+    "en": "Not yet sized"
+   },
+   "kapan": {
+    "id": "Sesudah 2029",
+    "en": "After 2029"
+   },
+   "syarat": {
+    "id": "Rekam data operasi dan taksonomi",
+    "en": "Operating record and taxonomy"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c37"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Pendapatan karbon sebagai tambahan arus kas",
+    "en": "Carbon revenue as extra cash flow"
+   },
+   "ukuran": {
+    "id": "Belum dihitung",
+    "en": "Not yet sized"
+   },
+   "kapan": {
+    "id": "Sesudah 2029",
+    "en": "After 2029"
+   },
+   "syarat": {
+    "id": "Otorisasi karbon yang jelas",
+    "en": "Clear carbon authorisation"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c38"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Pensiun dini PLTU pengganti Cirebon-1",
+    "en": "Early retirement of a plant replacing Cirebon-1"
+   },
+   "ukuran": {
+    "id": "Belum ditetapkan",
+    "en": "Not yet chosen"
+   },
+   "kapan": {
+    "id": "Sesudah kandidat dan dana jelas",
+    "en": "Once candidate and funding are clear"
+   },
+   "syarat": {
+    "id": "Pengganti daya, jaringan, dan kompensasi",
+    "en": "Replacement power, grid and compensation"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c50"
+   ]
+  }
+ ],
+ "keputusan": [
+  {
+   "keputusan": {
+    "id": "Tetapkan pengelola dan aturan fasilitas campuran",
+    "en": "Name the manager and rules of the blended facility"
+   },
+   "siapa": {
+    "id": "Kementerian Keuangan",
+    "en": "Ministry of Finance"
+   },
+   "paling_lambat": {
+    "id": "Akhir 2027",
+    "en": "End of 2027"
+   },
+   "bila_tertunda": {
+    "id": "Komitmen mitra tidak punya saluran ke swasta.",
+    "en": "Partner pledges have no route to private firms."
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Tulis batas peran Danantara terhadap swasta",
+    "en": "Define Danantara's role relative to private firms"
+   },
+   "siapa": {
+    "id": "Presiden, Danantara",
+    "en": "President, Danantara"
+   },
+   "paling_lambat": {
+    "id": "Saat Perpres PLTS diteken",
+    "en": "When the solar regulation is signed"
+   },
+   "bila_tertunda": {
+    "id": "Swasta menahan diri karena takut tersaingi modal negara.",
+    "en": "Private firms hold back for fear of state competition."
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Sepakati jalur penerusan pinjaman ke pengembang swasta",
+    "en": "Agree on-lending to private developers"
+   },
+   "siapa": {
+    "id": "Kementerian Keuangan, PT SMI, pemberi pinjaman",
+    "en": "Finance ministry, PT SMI, lenders"
+   },
+   "paling_lambat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "bila_tertunda": {
+    "id": "Bunga lunak hanya dinikmati PLN.",
+    "en": "Cheap debt stays with PLN."
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Buka daftar proyek dan status JETP per triwulan",
+    "en": "Publish the JETP project list quarterly"
+   },
+   "siapa": {
+    "id": "Kementerian Koordinator Perekonomian dan sekretariat JETP",
+    "en": "Coordinating ministry and JETP secretariat"
+   },
+   "paling_lambat": {
+    "id": "Pertengahan 2027",
+    "en": "Mid-2027"
+   },
+   "bila_tertunda": {
+    "id": "Hambatan tidak terlihat dan angka terus diperdebatkan.",
+    "en": "Blockers stay hidden and figures stay disputed."
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Putuskan pengganti Cirebon-1 untuk dana pensiun dini",
+    "en": "Choose the replacement for Cirebon-1 retirement funds"
+   },
+   "siapa": {
+    "id": "ESDM, ADB, PLN",
+    "en": "ESDM, ADB, PLN"
+   },
+   "paling_lambat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "bila_tertunda": {
+    "id": "Dana pensiun dini menganggur.",
+    "en": "Retirement money sits idle."
+   }
+  }
+ ],
+ "indikator": [
+  {
+   "nama": {
+    "id": "Realisasi pendanaan JETP kumulatif",
+    "en": "Cumulative JETP realisation"
+   },
+   "satuan": {
+    "id": "miliar dolar AS",
+    "en": "billion US dollars"
+   },
+   "dasar": 3.4,
+   "sasaran": 10,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "Kementerian Koordinator Perekonomian; sasaran usulan",
+    "en": "Coordinating ministry; proposed target"
+   }
+  },
+  {
+   "nama": {
+    "id": "Proyek dalam daftar siap danai",
+    "en": "Projects on the ready list"
+   },
+   "satuan": {
+    "id": "proyek",
+    "en": "projects"
+   },
+   "dasar": null,
+   "sasaran": 30,
+   "tahun_sasaran": 2027,
+   "sumber_data": {
+    "id": "METI; sasaran usulan",
+    "en": "METI; proposed target"
+   }
+  },
+  {
+   "nama": {
+    "id": "Modal swasta per dolar dana lunak",
+    "en": "Private dollars per concessional dollar"
+   },
+   "satuan": {
+    "id": "rasio",
+    "en": "ratio"
+   },
+   "dasar": null,
+   "sasaran": 2,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "Laporan pengelola fasilitas; sasaran usulan",
+    "en": "Facility manager reports; proposed target"
+   }
+  },
+  {
+   "nama": {
+    "id": "Biaya modal rata-rata PLTS",
+    "en": "Median solar cost of capital"
+   },
+   "satuan": {
+    "id": "persen (nominal, rupiah)",
+    "en": "percent (nominal, rupiah)"
+   },
+   "dasar": 9.4,
+   "sasaran": 8,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "IEA; dasar 2024, sasaran usulan",
+    "en": "IEA; 2024 base, proposed target"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kapasitas yang ditutup pembiayaannya lewat fasilitas",
+    "en": "Capacity financed through the facility"
+   },
+   "satuan": {
+    "id": "MWp",
+    "en": "MWp"
+   },
+   "dasar": 0,
+   "sasaran": 190,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "Laporan pengelola fasilitas",
+    "en": "Facility manager reports"
+   }
+  },
+  {
+   "nama": {
+    "id": "Waktu dari pemenang lelang ke penutupan pembiayaan",
+    "en": "Time from award to financial close"
+   },
+   "satuan": {
+    "id": "bulan",
+    "en": "months"
+   },
+   "dasar": null,
+   "sasaran": 9,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "PLN dan pengelola fasilitas; sasaran usulan",
+    "en": "PLN and facility manager; proposed target"
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Angka realisasi JETP berbeda dasar: US$3,1 miliar disetujui (Desember 2025), US$3,4 miliar (Januari 2026), US$3,93 miliar teralokasi (Agustus 2026). Angka cair murni tidak ditemukan; dasbor situs JETP tidak menampilkan nilai.",
+   "en": "JETP figures use different bases: US$3.1 billion approved (December 2025), US$3.4 billion (January 2026), US$3.93 billion allocated (August 2026). No pure disbursement figure; the JETP dashboard shows no values."
+  },
+  {
+   "id": "Halaman UNFCCC tidak dapat dibuka. Tidak ada keputusan resmi COP31 tentang pinjaman murah; jangan disebut sebagai hasil COP31.",
+   "en": "UNFCCC pages could not be opened. No official COP31 decision on cheap lending; do not present it as a COP31 outcome."
+  },
+  {
+   "id": "Syarat bunga, tenor, dan porsi dana lunak fasilitas seperti ini di Indonesia tidak ditemukan; semua parameter pinjaman adalah asumsi.",
+   "en": "Rates, tenor and concessional share for such a facility in Indonesia were not found; all loan parameters are assumed."
+  },
+  {
+   "id": "Realisasi investasi energi terbarukan Danantara tidak ditemukan.",
+   "en": "No realised Danantara renewable investment figure was found."
+  },
+  {
+   "id": "Biaya PLTS per kWp (US$750), jam surya, jumlah pekerja, nilai lahan, limbah panel, dan biaya integrasi adalah asumsi atau turunan data proyek lama.",
+   "en": "Solar cost per kWp (US$750), yield, jobs, land value, panel waste and integration cost are assumptions or derived from older project data."
+  },
+  {
+   "id": "Perkiraan biaya PLTS 100 GWp bertentangan: US$73 miliar, US$88 miliar, US$100 miliar, dan US$171 sampai 258 miliar.",
+   "en": "100 GWp cost estimates conflict: US$73, 88, 100 and 171 to 258 billion."
+  },
+  {
+   "id": "Biaya riset, sasaran indikator, dan porsi rincian capex serta opex adalah perkiraan sendiri.",
+   "en": "Research costs, indicator targets and capex and opex shares are our estimates."
+  }
+ ],
+ "sumber": {
+  "c1": {
+   "judul": "RUPTL PT PLN (Persero) 2025-2034",
+   "penerbit": "Kementerian ESDM dan PLN",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "c2": {
+   "judul": "PLN sebut materi revisi RUPTL sudah diserahkan, PLTS 100 GW masuk",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-10",
+   "url": "https://wartaekonomi.co.id/read646798/pln-sebut-materi-revisi-ruptl-sudah-diserahkan-ke-bahlil-plts-100-gw-masuk-di-dalamnya"
+  },
+  "c5": {
+   "judul": "Indonesia faces energy transition funding gap as IESR flags barriers to investment",
+   "penerbit": "tanahair.net",
+   "tahun": 2026,
+   "tanggal": "2026-12-02",
+   "url": "https://tanahair.net/indonesia-faces-energy-transition-funding-gap-as-iesr-flags-barriers-to-investment/"
+  },
+  "c7": {
+   "judul": "PLN buka peluang swasta bangun transmisi antarpulau",
+   "penerbit": "Infobanknews",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://infobanknews.com/pln-buka-peluang-swasta-bangun-transmisi-listrik-antarpulau-ini-skemanya"
+  },
+  "c9": {
+   "judul": "Menggalang pembiayaan global di balik proyek super grid hijau PLN",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-04",
+   "url": "https://katadata.co.id/berita/energi/6b12ad5e97651/menggalang-pembiayaan-global-di-balik-proyek-super-grid-hijau-pln"
+  },
+  "c12": {
+   "judul": "High cost of capital and limited project pipeline hinder clean energy investment in Southeast Asia",
+   "penerbit": "International Energy Agency",
+   "tahun": 2025,
+   "tanggal": "2025-10-08",
+   "url": "https://www.iea.org/commentaries/high-cost-of-capital-and-limited-project-pipeline-hinder-clean-energy-investment-in-southeast-asia"
+  },
+  "c21": {
+   "judul": "Perpres segera terbit, ESDM siapkan lelang PLTS 100 GWp",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://www.cnbcindonesia.com/news/20261210160041-4-792984/perpres-segera-terbit-esdm-siapkan-lelang-plts-100-gwp"
+  },
+  "c22": {
+   "judul": "Perpres PLTS 100 GWp disiapkan, atur peran PLN, Danantara, swasta",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://wartaekonomi.co.id/read632438/perpres-plts-100-gwp-disiapkan-atur-peran-pln-danantara-hingga-swasta"
+  },
+  "c23": {
+   "judul": "Danantara siap ambil alih proyek PLTS 100 GWp jika swasta tak mau",
+   "penerbit": "Okezone",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://economy.okezone.com/read/2026/08/25/320/3238185/danantara-siap-ambil-alih-proyek-plts-100-gwp-jika-swasta-tak-mau"
+  },
+  "c24": {
+   "judul": "Nilai investasi dan tarif listrik proyek PLTS 100 GW",
+   "penerbit": "Jawa Pos",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://jawapos.com/energi/2608250365/bahlil-beberkan-nilai-investasi-dan-tarif-listrik-proyek-plts-100-gw"
+  },
+  "c25": {
+   "judul": "METI proyeksi investasi program PLTS 100 GW",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-02",
+   "url": "https://www.cnnindonesia.com/ekonomi/20260902104736-85-1399054/meti-proyeksi-investasi-program-plts-100-gw-capai-rp1440-triliun"
+  },
+  "c30": {
+   "judul": "PLN mobilisasi pembiayaan hijau US$2,94 miliar di COP31",
+   "penerbit": "Index Sumut",
+   "tahun": 2026,
+   "tanggal": "2026-11-27",
+   "url": "https://indexsumut.com/2026/11/27/pln-mobilisasi-pembiayaan-hijau-usd-294-miliar-hingga-realisasi-proyek-ebt-perkuat-portofolio-energi-bersih-di-cop31/"
+  },
+  "c31": {
+   "judul": "PLN secures US$2.94 billion in green financing commitments",
+   "penerbit": "Jakarta Globe",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://jakartaglobe.id/business/pln-secures-294b-in-green-financing-commitments-for-energy-transition"
+  },
+  "c32": {
+   "judul": "Indonesia's JETP money jumps to US$21.4 billion, US$3.1 billion greenlit",
+   "penerbit": "Jakarta Globe",
+   "tahun": 2025,
+   "tanggal": "2025-12-05",
+   "url": "https://jakartaglobe.id/business/indonesias-jetp-money-jumps-to-214-billion-despite-us-exit-31-billion-greenlit"
+  },
+  "c33": {
+   "judul": "JETP Indonesia",
+   "penerbit": "Sekretariat JETP Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://jetp-id.org"
+  },
+  "c34": {
+   "judul": "ADB approves US$470 million loan to accelerate Indonesia's clean energy transition",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2025,
+   "tanggal": "2025-11-19",
+   "url": "https://ecobiz.asia/adb-approves-us-470-million-loan-to-accelerate-indonesias-clean-energy-transition/"
+  },
+  "c35": {
+   "judul": "World Bank approves investments to boost Indonesia's economic growth and access to clean energy",
+   "penerbit": "World Bank",
+   "tahun": 2025,
+   "tanggal": "2025-06-16",
+   "url": "https://www.worldbank.org/en/news/press-release/2025/06/16/-world-bank-approves-investments-to-boost-indonesia-s-economic-growth-and-access-to-clean-energy"
+  },
+  "c36": {
+   "judul": "PT SMI as ETM country platform manager, paparan lokakarya JETP dan OECD",
+   "penerbit": "OECD dan PT SMI",
+   "tahun": 2025,
+   "tanggal": "2025-12-03",
+   "url": "https://www.oecd.org/content/dam/oecd/en/events/2025/12/jetp-indonesia/presentations-3-dec/presentation-pt-smi-oecd-jetp-workshop-03-dec-2025.pdf"
+  },
+  "c37": {
+   "judul": "Indonesia Taxonomy for Sustainable Finance version 3",
+   "penerbit": "Otoritas Jasa Keuangan",
+   "tahun": 2026,
+   "tanggal": "2026-02-05",
+   "url": "https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Pages/Indonesia-Taxonomy-for-Sustainable-Finance-TKBI-Version-3.aspx"
+  },
+  "c38": {
+   "judul": "Perpres 110/2025 tentang nilai ekonomi karbon",
+   "penerbit": "Kementerian Kehutanan",
+   "tahun": 2025,
+   "tanggal": "2025",
+   "url": "https://www.kehutanan.go.id/news/perpres-110-tahun-2025-perkuat-kedaulatan-negara-dalam-pengelolaan-karbon-dan-hutan-berkelanjutan"
+  },
+  "c39": {
+   "judul": "BI naikkan suku bunga jadi 6,25%",
+   "penerbit": "Industry.co.id",
+   "tahun": 2026,
+   "tanggal": "2026-12-17",
+   "url": "https://www.industry.co.id/read/160867/bi-naikkan-suku-bunga-jadi-625-jaga-rupiah-dan-inflasi-2027"
+  },
+  "c40": {
+   "judul": "Tarif PPh badan tetap 22%",
+   "penerbit": "DDTCNews",
+   "tahun": 2021,
+   "tanggal": "2021-10-07",
+   "url": "https://news.ddtc.co.id/berita/nasional/33471/tarif-pph-badan-batal-turun-ke-20-ini-alasan-pemerintah"
+  },
+  "c44": {
+   "judul": "Identifying finance needs for a just transformation of Indonesia's power sector",
+   "penerbit": "NewClimate Institute dan IESR",
+   "tahun": 2024,
+   "tanggal": "2024-02",
+   "url": "https://newclimate.org/sites/default/files/2024-02/indonesiajetp_financeneeds_newclimate_iesr_fullreport_3.pdf"
+  },
+  "c45": {
+   "judul": "Why countries must cooperate on carbon prices",
+   "penerbit": "International Monetary Fund",
+   "tahun": 2022,
+   "tanggal": "2022-05-19",
+   "url": "https://www.imf.org/en/blogs/articles/2022/05/19/blog-why-countries-must-cooperate-on-carbon-prices"
+  },
+  "c46": {
+   "judul": "AR5 Working Group III, Annex III: technology-specific cost and performance parameters",
+   "penerbit": "IPCC",
+   "tahun": 2014,
+   "tanggal": "2014",
+   "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf"
+  },
+  "c48": {
+   "judul": "Menko Airlangga sebut realisasi pendanaan JETP capai US$3,4 miliar",
+   "penerbit": "Merdeka.com",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://www.merdeka.com/uang/read/8078535/menko-airlangga-sebut-realisasi-pendanaan-jetp-capai-usd34-miliar"
+  },
+  "c49": {
+   "judul": "Danantara rampungkan tender 16 proyek PSEL hingga akhir 2026",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-10-26",
+   "url": "https://investortrust.id/esg/120507/kejar-target-danantara-rampungkan-tender-16-proyek-psel-hingga-akhir-2026"
+  },
+  "c50": {
+   "judul": "PLTU Cirebon-1 batal pensiun dini, diganti pembangkit lain",
+   "penerbit": "iNews",
+   "tahun": 2025,
+   "tanggal": "2025-12-05",
+   "url": "https://www.inews.id/news/nasional/pltu-cirebon-1-batal-pensiun-dini-diganti-pembangkit-lain"
+  },
+  "c51": {
+   "judul": "COP31 ends in deadlock, but side deals on energy and finance move ahead",
+   "penerbit": "Green Central Banking",
+   "tahun": 2026,
+   "tanggal": "2026-11-25",
+   "url": "https://greencentralbanking.com/2026/11/25/cop-31-deadlock-side-deals-energy-finance-announced/"
+  },
+  "c52": {
+   "judul": "PLN tawarkan proyek PLTS 100 GWp di New Asia Forum 2026",
+   "penerbit": "Nusa Perdana",
+   "tahun": 2026,
+   "tanggal": "2026-12-05",
+   "url": "https://finance.nusaperdana.com/pln-tawarkan-proyek-plts-100-gwp-di-new-asia-forum-2026"
+  },
+  "c61": {
+   "judul": "Japan, Germany Step Up on Indonesia Climate Deal as US Exits",
+   "penerbit": "Energy Connects",
+   "tahun": 2025,
+   "tanggal": "2025-03",
+   "url": "https://energyconnects.com/news/renewables/2025/march/japan-germany-step-up-on-indonesia-climate-deal-as-us-exits"
+  },
+  "c62": {
+   "judul": "ADB, Indonesia Partners Sign Landmark MOU on Early Retirement Plan for First Coal Power Plant under ETM",
+   "penerbit": "Asian Development Bank",
+   "tahun": 2022,
+   "tanggal": "2022-11-14",
+   "url": "https://www.adb.org/news/adb-indonesia-partners-sign-landmark-mou-early-retirement-plan-first-coal-power-plant-etm"
+  },
+  "c60": {
+   "judul": "Report on the Social Cost of Greenhouse Gases: Estimates Incorporating Recent Scientific Advances",
+   "penerbit": "US Environmental Protection Agency",
+   "tahun": 2023,
+   "tanggal": "2023-12",
+   "url": "https://www.energy.gov/sites/default/files/2024-02/114.%20EPA%2C%20Final%20Report%20on%20the%20Social%20Cost%20of%20GHGs.pdf"
+  },
+  "bb-d4": {
+   "judul": "Laporan Keuangan Konsolidasian 31 Desember 2025 (diaudit)",
+   "penerbit": "PT PLN (Persero)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/4171c1f0-0e72-4f7b-a974-bbf97ab16d02.pdf"
+  },
+  "bb-d1": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  }
+ }
+}

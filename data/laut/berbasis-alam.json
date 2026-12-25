@@ -1,0 +1,820 @@
+{
+ "batas": {
+  "definisi": {
+   "id": "Menurut IUCN, solusi berbasis alam adalah tindakan melindungi, mengelola secara lestari, dan memulihkan ekosistem alami atau yang sudah diubah, untuk menjawab tantangan masyarakat sekaligus memberi manfaat bagi manusia dan keanekaragaman hayati. Standar globalnya, edisi kedua (2025), berisi 8 kriteria dan 27 indikator; edisi pertama (2020) berisi 28 indikator.",
+   "en": "IUCN defines nature-based solutions as actions to protect, sustainably manage and restore natural or modified ecosystems that address societal challenges while benefiting people and biodiversity. The second edition (2025) of its global standard has 8 criteria and 27 indicators; the 2020 first edition had 28."
+  },
+  "yang_bukan": {
+   "id": "Memakai makhluk hidup sebagai bahan atau mesin produksi, misalnya kolam spirulina, reaktor biogas, atau kebun monokultur, adalah teknologi berbasis hayati. Itu tidak otomatis menjadi solusi berbasis alam.",
+   "en": "Using organisms as feedstock or production machinery, such as spirulina ponds, biogas reactors or monoculture plantations, is bio-based technology. It is not automatically a nature-based solution."
+  },
+  "penggolongan": {
+   "id": "Penggolongan per butir di sini adalah penilaian penyusun terhadap definisi IUCN, bukan sertifikasi. Tidak satu pun butir diperiksa terhadap 8 kriteria.",
+   "en": "The grouping of each item is the author's judgement against the IUCN definition, not certification. No item was assessed against the 8 criteria."
+  },
+  "energi": {
+   "id": "Sebagian besar manfaat energinya tidak langsung: melindungi aset dan pasokan air. Angka laboratorium, model, kapasitas, dan jumlah rumah tangga tidak boleh dijumlahkan menjadi potensi nasional.",
+   "en": "Most energy benefits are indirect: protecting assets and water supply. Laboratory yields, model results, capacity and household counts must not be added into a national potential."
+  },
+  "skala_kesiapan": {
+   "id": "Skala penyusun: 0 gagasan, 1 laboratorium, 2 uji coba atau unit awal yang belum mantap, 3 diterapkan di sejumlah lokasi, 4 lazim beroperasi.",
+   "en": "Author's scale: 0 idea, 1 laboratory, 2 trial or early unit not yet stable, 3 applied at several sites, 4 commonly operating."
+  }
+ },
+ "golongan": [
+  {
+   "id": "berbasis-alam",
+   "nama": {
+    "id": "Berbasis alam",
+    "en": "Nature-based"
+   },
+   "arti": {
+    "id": "Ekosistem dilindungi, dikelola, atau dipulihkan.",
+    "en": "An ecosystem is protected, managed or restored."
+   }
+  },
+  {
+   "id": "berbasis-hayati",
+   "nama": {
+    "id": "Berbasis hayati",
+    "en": "Bio-based"
+   },
+   "arti": {
+    "id": "Makhluk hidup atau biomassa dipakai sebagai bahan atau proses produksi energi.",
+    "en": "Organisms or biomass serve as energy feedstock or process."
+   }
+  },
+  {
+   "id": "gabungan",
+   "nama": {
+    "id": "Gabungan",
+    "en": "Combined"
+   },
+   "arti": {
+    "id": "Memadukan teknologi dengan fungsi tanah, air, atau tanaman; manfaat bagi ekosistem harus dibuktikan per lokasi.",
+    "en": "Pairs technology with land, water or plant functions; ecosystem benefit must be shown site by site."
+   }
+  }
+ ],
+ "solusi": [
+  {
+   "id": "mangrove-pelindung-pesisir",
+   "nama": {
+    "id": "Sabuk mangrove pelindung pembangkit pesisir",
+    "en": "Mangrove belts protecting coastal power assets"
+   },
+   "golongan": "berbasis-alam",
+   "kaitan_energi": {
+    "id": "Melindungi pantai tempat pembangkit, gardu, dan dermaga bahan bakar berdiri. Mangrove tidak menghasilkan listrik.",
+    "en": "Protects the shore where power plants, substations and fuel jetties stand. Mangroves generate no electricity."
+   },
+   "cara": {
+    "id": "Menjaga mangrove yang ada dan memulihkan yang rusak sehingga akar dan batang meredam gelombang serta menahan abrasi. Perlu jalur yang cukup lebar dan lokasi yang sesuai.",
+    "en": "Conserve existing mangroves and restore damaged ones so roots and trunks damp waves and hold back erosion. It needs a wide enough belt and a suitable site."
+   },
+   "manfaat_energi": null,
+   "manfaat_lain": {
+    "id": "Tinjauan 2012: tinggi gelombang berkurang 13 sampai 66 persen sepanjang 100 m mangrove, terutama diukur pada gelombang kecil di bawah 70 cm. Angka ini bukan ukuran perlindungan suatu pembangkit. Habitat ikan dan simpanan karbon menjadi manfaat tambahan.",
+    "en": "A 2012 review found wave height falls 13 to 66 percent over 100 m of mangroves, mostly measured on small waves under 70 cm. This is not a measure of protection for any particular plant. Fish habitat and carbon storage are added benefits."
+   },
+   "contoh_indonesia": {
+    "id": "Peta Mangrove Nasional 2024 mencatat 3.440.464 ha. PLN melaporkan penanaman 218.179 bibit dan rehabilitasi 158 ha sampai Oktober 2025 sebagai program perusahaan, tanpa ukuran dampak pada pembangkit.",
+    "en": "The 2024 National Mangrove Map records 3,440,464 ha. PLN reported 218,179 seedlings planted and 158 ha rehabilitated up to October 2025 as a company programme, with no measured effect on power assets."
+   },
+   "biaya": {
+    "id": "Proyek Mangroves for Coastal Resilience: biaya total USD 419 juta, termasuk pinjaman Bank Dunia USD 400 juta, dengan target rehabilitasi 75.000 ha. Biaya juga mencakup kebijakan dan penghidupan, jadi tidak boleh dibagi menjadi biaya per hektare penanaman.",
+    "en": "Mangroves for Coastal Resilience project: total cost USD 419 million, including a USD 400 million World Bank loan, targeting 75,000 ha of rehabilitation. The cost also covers policy and livelihoods, so it should not be divided into a planting cost per hectare."
+   },
+   "risiko": {
+    "id": "Penanaman di lokasi yang tidak cocok mudah mati. Gelombang badai besar kurang diteliti. Rehabilitasi nasional 84.000 ha dalam lima tahun sampai 2025, jauh di bawah target 600.000 ha yang semula dipatok untuk 2024.",
+    "en": "Planting on unsuitable sites fails easily. Large storm waves are poorly studied. National rehabilitation reached 84,000 ha over five years to 2025, far below the 600,000 ha target originally set for 2024."
+   },
+   "kesiapan": 3,
+   "halaman": "/energi-laut",
+   "sumber_ids": [
+    "ba-mangrove-peta",
+    "ba-tnc-ombak",
+    "ba-pln-mangrove",
+    "ba-wb-m4cr",
+    "ba-wb-api",
+    "ba-kemenhut-mangrove"
+   ],
+   "tingkat_bukti": "kajian",
+   "organisasi_ids": [
+    "l_3d20494e0a"
+   ]
+  },
+  {
+   "id": "karbon-biru-mangrove",
+   "nama": {
+    "id": "Karbon biru mangrove",
+    "en": "Mangrove blue carbon"
+   },
+   "golongan": "berbasis-alam",
+   "kaitan_energi": {
+    "id": "Terkait energi lewat neraca emisi dan pasar karbon. Kredit karbon tidak menambah listrik dan tidak boleh dihitung sebagai energi terbarukan.",
+    "en": "Linked to energy through emissions accounting and carbon markets. Carbon credits add no electricity and must not be counted as renewable energy."
+   },
+   "cara": {
+    "id": "Melindungi dan memulihkan mangrove, lalu mengukur dan memverifikasi karbon yang tersimpan sebelum diperdagangkan.",
+    "en": "Protect and restore mangroves, then measure and verify stored carbon before any trading."
+   },
+   "manfaat_energi": null,
+   "manfaat_lain": {
+    "id": "Nilai perlindungan pantai mangrove di sebagian wilayah Indonesia melebihi USD 10.000 per ha per tahun menurut Bank Dunia, bergantung pada penduduk dan aset di sekitarnya.",
+    "en": "The World Bank puts the coastal protection value of mangroves in parts of Indonesia above USD 10,000 per ha per year, depending on nearby people and assets."
+   },
+   "contoh_indonesia": {
+    "id": "Proyek M4CR yang didukung Bank Dunia awalnya berjalan di Riau, Sumatera Selatan, Kalimantan Utara, dan Kalimantan Timur; dijadwalkan selesai April 2027.",
+    "en": "The World Bank backed M4CR project started in Riau, South Sumatra, North Kalimantan and East Kalimantan and is scheduled to close in April 2027."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Kredit karbon bisa dipakai untuk menunda pengurangan emisi di sumbernya. Ketidakpastian ukuran, kebocoran, dan hak masyarakat pesisir perlu dijaga.",
+    "en": "Credits can be used to delay cutting emissions at source. Measurement uncertainty, leakage and coastal community rights need safeguards."
+   },
+   "kesiapan": 3,
+   "halaman": "/karbon",
+   "sumber_ids": [
+    "ba-wb-m4cr",
+    "ba-wb-api",
+    "ba-iucn-standar"
+   ],
+   "tingkat_bukti": "resmi",
+   "organisasi_ids": [
+    "l_3d20494e0a"
+   ]
+  },
+  {
+   "id": "hutan-tangkapan-plta",
+   "nama": {
+    "id": "Pemulihan daerah tangkapan air PLTA",
+    "en": "Restoring hydropower catchments"
+   },
+   "golongan": "berbasis-alam",
+   "kaitan_energi": {
+    "id": "Menahan erosi yang mengisi waduk dengan endapan sehingga tampungan untuk PLTA berkurang.",
+    "en": "Holds back erosion that fills reservoirs with sediment and shrinks hydropower storage."
+   },
+   "cara": {
+    "id": "Menjaga hutan hulu, menanam kembali lahan kritis, dan memakai wanatani di lahan garapan. Dipadukan dengan pengerukan dan penggelontoran waduk.",
+    "en": "Protect upstream forest, replant degraded land and use agroforestry on farmed slopes, combined with dredging and flushing."
+   },
+   "manfaat_energi": null,
+   "manfaat_lain": {
+    "id": "Simulasi InVEST wanatani di DAS Saguling memperkirakan sedimen yang terangkut turun 67,65 persen dan erosi turun 35,83 persen, tetapi hasil air tahunan juga turun 3,68 persen. Ini bukan pengukuran, dan dampaknya pada listrik tidak dihitung.",
+    "en": "An InVEST simulation of agroforestry in the Saguling watershed estimates sediment export falls 67.65 percent and erosion 35.83 percent, but annual water yield also falls 3.68 percent. These are not measurements, and the effect on electricity is not calculated."
+   },
+   "contoh_indonesia": {
+    "id": "Saguling (700,72 MW) menjadi objek simulasi. Di Mrica, operator mencatat volume tampungan aktif turun dari 46 juta menjadi 19 juta m3, tersisa sekitar 41 persen pada Agustus 2020.",
+    "en": "Saguling (700.72 MW) is the modelled case. At Mrica the operator recorded active storage down from 46 million to 19 million m3, about 41 percent left in August 2020."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Ada tukar guling: pohon memakai lebih banyak air sehingga hasil air tahunan bisa turun. Hasil baru terasa bertahun-tahun dan bergantung pada kesepakatan dengan petani hulu.",
+    "en": "There is a trade-off: trees use more water, so annual water yield can fall. Results take years and depend on agreement with upstream farmers."
+   },
+   "kesiapan": 2,
+   "halaman": "/hidro",
+   "sumber_ids": [
+    "ba-saguling-model",
+    "ba-mrica-ip",
+    "ba-mrica-sedimen"
+   ],
+   "tingkat_bukti": "kajian",
+   "organisasi_ids": [
+    "p_5a2e7d0c63"
+   ]
+  },
+  {
+   "id": "hutan-desa-pltmh",
+   "nama": {
+    "id": "Hutan desa yang menopang PLTMH",
+    "en": "Community forests sustaining micro hydro"
+   },
+   "golongan": "gabungan",
+   "kaitan_energi": {
+    "id": "Aliran sungai dari hutan yang terjaga memutar turbin desa, dan manfaat listrik memberi alasan warga menjaga hutan.",
+    "en": "Streams from protected forest drive village turbines, and the power gives villagers a reason to protect the forest."
+   },
+   "cara": {
+    "id": "Turbin kecil dikelola lembaga desa, disertai aturan menjaga hutan tangkapan air. BRIN mengembangkan skema imbal jasa lingkungan untuk mendukungnya.",
+    "en": "A small turbine run by a village body, with rules protecting the catchment. BRIN has developed a watershed service payment scheme to support it."
+   },
+   "manfaat_energi": null,
+   "manfaat_lain": {
+    "id": "Mendukung usaha mikro desa dan memberi insentif menjaga hutan.",
+    "en": "Supports village micro enterprises and gives an incentive to keep the forest."
+   },
+   "contoh_indonesia": {
+    "id": "Kajian BRIN 2009 sampai 2019 di 14 desa sekitar hutan di Sulawesi, Kalimantan, dan Nusa Tenggara Timur menunjukkan keberhasilan sangat ditentukan faktor masyarakat.",
+    "en": "A BRIN study from 2009 to 2019 in 14 forest-edge villages in Sulawesi, Kalimantan and East Nusa Tenggara found that success depends heavily on community factors."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Data hidrologi terbatas, desain teknis kurang akurat, kapasitas pengelolaan warga terbatas, dan rasa memiliki lemah bila warga tidak dilibatkan.",
+    "en": "Limited hydrological data, inaccurate technical design, limited local management capacity and weak ownership when villagers are not involved."
+   },
+   "kesiapan": 4,
+   "halaman": "/hidro",
+   "sumber_ids": [
+    "ba-brin-pltmh"
+   ],
+   "tingkat_bukti": "media",
+   "organisasi_ids": []
+  },
+  {
+   "id": "rumput-laut-biogas",
+   "nama": {
+    "id": "Rumput laut dan limbahnya untuk biogas",
+    "en": "Seaweed and seaweed waste for biogas"
+   },
+   "golongan": "berbasis-hayati",
+   "kaitan_energi": {
+    "id": "Biomassa laut tanpa lahan sawah yang secara teknis bisa menghasilkan metana. Di Indonesia masih tahap laboratorium.",
+    "en": "Marine biomass needing no farmland that can technically yield methane. In Indonesia it is still at laboratory stage."
+   },
+   "cara": {
+    "id": "Rumput laut dicuci untuk menurunkan kadar garam, lalu diurai tanpa oksigen, sendiri atau dicampur limbah lain.",
+    "en": "Seaweed is washed to lower salt, then digested without oxygen, alone or mixed with other waste."
+   },
+   "manfaat_energi": {
+    "nilai": 0.108,
+    "satuan": {
+     "id": "m3 metana per kg padatan organik (Gracilaria verrucosa dicuci, uji botol 28 hari)",
+     "en": "m3 methane per kg volatile solids (washed Gracilaria verrucosa, 28 day bottle test)"
+    }
+   },
+   "manfaat_lain": {
+    "id": "Budidaya memberi penghasilan pesisir. Produksi 2025 sebesar 11,65 juta ton menurut Menteri Kelautan dan Perikanan.",
+    "en": "Farming gives coastal income. 2025 output was 11.65 million tonnes according to the fisheries minister."
+   },
+   "contoh_indonesia": {
+    "id": "Uji laboratorium Gracilaria di IPB menghasilkan 11,6 L metana per kg bahan. Penggunaan energi yang sudah terpasang ada di pengeringan: UNDIP meresmikan pengering rumput laut surya-biomassa di Brebes pada September 2026, itu bukan biogas rumput laut.",
+    "en": "An IPB laboratory test of Gracilaria gave 11.6 L of methane per kg of feedstock. The installed energy use is in drying: UNDIP opened a solar-biomass seaweed dryer in Brebes in September 2026, which is not seaweed biogas."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Bersaing dengan pasar bernilai lebih tinggi. Garam menghambat bakteri dan pencucian memakai air tawar. Angka laboratorium belum tentu tercapai di lapangan.",
+    "en": "Competes with higher value markets. Salt inhibits the microbes and washing uses fresh water. Laboratory yields may not be reached in the field."
+   },
+   "kesiapan": 1,
+   "halaman": "/bioenergi",
+   "sumber_ids": [
+    "ba-gracilaria-bmp",
+    "ba-gracilaria-batch",
+    "ba-rumput-produksi",
+    "ba-undip-pengering"
+   ],
+   "tingkat_bukti": "kajian",
+   "organisasi_ids": [
+    "l_09a0eabcbd"
+   ]
+  },
+  {
+   "id": "azolla",
+   "nama": {
+    "id": "Azolla sebagai bahan biogas",
+    "en": "Azolla as biogas feedstock"
+   },
+   "golongan": "berbasis-hayati",
+   "kaitan_energi": {
+    "id": "Paku air yang cepat tumbuh dan bisa menjadi campuran bahan biogas di tingkat desa. Belum ditemukan pemakaian energi di Indonesia.",
+    "en": "A fast growing water fern that could feed village biogas digesters. No energy use in Indonesia was found."
+   },
+   "cara": {
+    "id": "Dibudidayakan di kolam atau sawah, dipanen, lalu diurai tanpa oksigen.",
+    "en": "Grown in ponds or paddies, harvested and digested without oxygen."
+   },
+   "manfaat_energi": {
+    "nilai": 247.7,
+    "satuan": {
+     "id": "mL metana per g padatan organik (hasil tertinggi satu studi, dengan NaOH 9 persen)",
+     "en": "mL methane per g volatile solids (best result of one study, with 9 percent NaOH)"
+    }
+   },
+   "manfaat_lain": {
+    "id": "Manfaat lain seperti pupuk hijau atau pakan belum diperiksa dalam kajian ini.",
+    "en": "Other uses such as green manure or feed were not checked here."
+   },
+   "contoh_indonesia": {
+    "id": "Tidak ditemukan proyek energi azolla di Indonesia.",
+    "en": "No azolla energy project was found in Indonesia."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Hasil terbaik memerlukan bahan kimia. Kandungan airnya tinggi dan pertumbuhan liar bisa mengganggu perairan.",
+    "en": "The best yield needs chemical treatment. Water content is high and uncontrolled growth can choke waterways."
+   },
+   "kesiapan": 1,
+   "halaman": "/bioenergi",
+   "sumber_ids": [
+    "ba-azolla-metana"
+   ],
+   "tingkat_bukti": "kajian",
+   "organisasi_ids": []
+  },
+  {
+   "id": "agrivoltaik",
+   "nama": {
+    "id": "Panel surya berpadu tanaman (agrivoltaik)",
+    "en": "Solar panels combined with crops (agrivoltaics)"
+   },
+   "golongan": "gabungan",
+   "kaitan_energi": {
+    "id": "Satu lahan menghasilkan listrik dan pangan. Listriknya bisa memompa air atau mengisi kendaraan.",
+    "en": "One plot yields both power and food. The power can pump water or charge vehicles."
+   },
+   "cara": {
+    "id": "Panel dipasang tinggi atau berjarak di atas tanaman yang tahan naungan seperti sayuran daun dan cabai.",
+    "en": "Panels are raised or spaced above shade tolerant crops such as leafy vegetables and chilli."
+   },
+   "manfaat_energi": {
+    "nilai": 2.6,
+    "satuan": {
+     "id": "kWp terpasang pada unit UGM di Pandowoharjo, Sleman",
+     "en": "kWp installed at the UGM unit in Pandowoharjo, Sleman"
+    }
+   },
+   "manfaat_lain": {
+    "id": "Studi di Indonesia banyak memakai tanaman hortikultura; hasilnya beragam, dari tidak turun nyata sampai berkurang (terung). Kedelai dan jagung cenderung turun pada naungan tinggi.",
+    "en": "Indonesian studies mostly use horticultural crops with mixed results, from no notable loss to reduced yield (eggplant). Soybean and maize tend to lose yield under heavy shade."
+   },
+   "contoh_indonesia": {
+    "id": "UGM memasang unit hibrida 2,6 kWp untuk BUMDes dan kelompok wanita tani di Sleman pada 2026.",
+    "en": "UGM installed a 2.6 kWp hybrid unit for a village enterprise and a women farmers group in Sleman in 2026."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Biaya awal tinggi dan hasil panen bisa turun, tergantung tanaman dan kerapatan panel.",
+    "en": "High upfront cost and possible yield loss depending on crop and panel density."
+   },
+   "kesiapan": 2,
+   "halaman": "/surya",
+   "sumber_ids": [
+    "ba-brin-agrivoltaik",
+    "ba-ugm-agrivoltaik"
+   ],
+   "tingkat_bukti": "kajian",
+   "organisasi_ids": [
+    "l_973f60de15"
+   ]
+  },
+  {
+   "id": "biogas-limbah-tahu",
+   "nama": {
+    "id": "Biogas dari limbah cair tahu",
+    "en": "Biogas from tofu wastewater"
+   },
+   "golongan": "berbasis-hayati",
+   "kaitan_energi": {
+    "id": "Mengubah limbah industri kecil menjadi gas masak.",
+    "en": "Turns small industry waste into cooking gas."
+   },
+   "cara": {
+    "id": "Limbah cair perajin dialirkan lewat pipa ke reaktor tanpa oksigen, lalu gas disalurkan ke rumah.",
+    "en": "Wastewater from producers is piped to an anaerobic reactor and the gas is piped to homes."
+   },
+   "manfaat_energi": {
+    "nilai": 105,
+    "satuan": {
+     "id": "rumah tangga memakai biogas di Kalisari (pernyataan 2013)",
+     "en": "households using biogas in Kalisari (2013 statement)"
+    }
+   },
+   "manfaat_lain": {
+    "id": "Mengurangi pencemaran sungai dan lepasnya metana.",
+    "en": "Reduces river pollution and methane release."
+   },
+   "contoh_indonesia": {
+    "id": "Desa Kalisari, Banyumas. Pada 2013 disebut sekitar 105 rumah tangga terpasok dan baru sekitar 21 persen limbah desa tertangani. Kondisi terkini belum diperiksa.",
+    "en": "Kalisari village, Banyumas. In 2013 about 105 households were said to be supplied, with only about 21 percent of village waste treated. Current condition not checked."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Perlu perawatan pipa dan reaktor; pasokan turun bila produksi tahu turun. Air keluaran masih perlu diolah lanjut.",
+    "en": "Pipes and reactors need upkeep and supply falls when tofu output falls. Effluent still needs further treatment."
+   },
+   "kesiapan": 3,
+   "halaman": "/bioenergi",
+   "sumber_ids": [
+    "ba-kalisari"
+   ],
+   "tingkat_bukti": "media",
+   "organisasi_ids": []
+  },
+  {
+   "id": "lahan-basah-pascadigester",
+   "nama": {
+    "id": "Lahan basah buatan sesudah reaktor biogas",
+    "en": "Constructed wetland after a biogas digester"
+   },
+   "golongan": "gabungan",
+   "kaitan_energi": {
+    "id": "Pelengkap biogas: membersihkan air keluaran reaktor. Lahan basahnya sendiri tidak menghasilkan energi.",
+    "en": "A companion to biogas that cleans digester effluent. The wetland itself produces no energy."
+   },
+   "cara": {
+    "id": "Air keluaran reaktor dialirkan pelan di bawah permukaan media bertanaman, misalnya rumput odot.",
+    "en": "Digester effluent flows slowly below the surface of a planted bed, for example dwarf elephant grass."
+   },
+   "manfaat_energi": null,
+   "manfaat_lain": {
+    "id": "Uji skala kecil melaporkan penyisihan padatan tersuspensi 61 sampai 90 persen pada limbah tahu, sedangkan bak kontrol tanpa tanaman 8 sampai 85 persen; rumputnya dapat dipanen.",
+    "en": "A small test reported 61 to 90 percent removal of suspended solids from tofu effluent, against 8 to 85 percent in the unplanted control; the grass can be harvested."
+   },
+   "contoh_indonesia": {
+    "id": "Penelitian 2022 pada efluen IPAL tahu dengan rumput odot. Belum ditemukan unit gabungan yang beroperasi.",
+    "en": "A 2022 study on tofu treatment effluent using dwarf elephant grass. No operating combined unit was found."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Butuh lahan, bisa tersumbat, dan bisa mengeluarkan gas rumah kaca bila salah rancang (asumsi, belum diperiksa untuk kasus ini).",
+    "en": "Needs land, can clog and may emit greenhouse gas if poorly designed (assumption, not checked for this case)."
+   },
+   "kesiapan": 1,
+   "halaman": "/bioenergi",
+   "sumber_ids": [
+    "ba-cw-tahu"
+   ],
+   "tingkat_bukti": "kajian",
+   "organisasi_ids": []
+  },
+  {
+   "id": "bambu-pembangkit-desa",
+   "nama": {
+    "id": "Bambu untuk pembangkit desa",
+    "en": "Bamboo for village power"
+   },
+   "golongan": "berbasis-hayati",
+   "kaitan_energi": {
+    "id": "Bambu digasifikasi untuk listrik di pulau yang bergantung pada diesel.",
+    "en": "Bamboo is gasified for power on diesel dependent islands."
+   },
+   "cara": {
+    "id": "Warga menanam dan menjual batang bambu ke pembangkit gasifikasi desa.",
+    "en": "Villagers grow and sell bamboo culms to a village gasification plant."
+   },
+   "manfaat_energi": {
+    "nilai": 700,
+    "satuan": {
+     "id": "kW kapasitas terpasang di tiga desa Siberut (2019; status kini belum pasti)",
+     "en": "kW installed across three Siberut villages (2019; current status uncertain)"
+    }
+   },
+   "manfaat_lain": {
+    "id": "Penghasilan warga dari bambu. Klaim hemat Rp14 miliar per tahun terhadap diesel disebut sebagai potensi, bukan realisasi.",
+    "en": "Village income from bamboo. A saving of IDR 14 billion a year against diesel was stated as potential, not achieved."
+   },
+   "contoh_indonesia": {
+    "id": "PLTBm Siberut, Mentawai. Pada 2021 pembangkit Saliguma sempat memakai diesel karena baterai dan peralatan rusak, sedangkan dua lainnya menyala enam jam sehari.",
+    "en": "The Siberut plants in Mentawai. In 2021 the Saliguma plant had been running on diesel after battery and equipment faults, while the other two ran six hours a day."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Pasokan bambu kurang, harga beli dianggap tidak sepadan, permintaan rendah, dan perawatan lemah.",
+    "en": "Short bamboo supply, a purchase price seen as too low, weak demand and poor maintenance."
+   },
+   "kesiapan": 2,
+   "halaman": "/bioenergi",
+   "sumber_ids": [
+    "ba-bambu-esdm",
+    "ba-bambu-2021"
+   ],
+   "tingkat_bukti": "media",
+   "organisasi_ids": []
+  },
+  {
+   "id": "tanaman-energi-lahan-kritis",
+   "nama": {
+    "id": "Tanaman energi di lahan kritis",
+    "en": "Energy crops on degraded land"
+   },
+   "golongan": "gabungan",
+   "kaitan_energi": {
+    "id": "Gamal, kaliandra, indigofera, dan akasia ditanam untuk memasok biomassa bagi pencampuran dengan batu bara di PLTU. Pencampuran tetap memakai batu bara.",
+    "en": "Gliricidia, calliandra, indigofera and acacia are planted to supply biomass for cofiring with coal. Cofiring still burns coal."
+   },
+   "cara": {
+    "id": "Ditanam monokultur atau tumpang sari di lahan kering atau kritis, lalu biomassanya dipasok ke PLTU.",
+    "en": "Planted as monoculture or intercrop on dry or degraded land, with the biomass supplied to coal plants."
+   },
+   "manfaat_energi": null,
+   "manfaat_lain": {
+    "id": "Berpeluang memulihkan tutupan lahan kritis dan memberi penghasilan bila jenisnya cocok dengan tanah setempat.",
+    "en": "Can restore cover on degraded land and add income when species suit the local soil."
+   },
+   "contoh_indonesia": {
+    "id": "PLN EPI dan Kementerian Pertanian pada 2025 memulai program di 50 titik seluas 500 ha di Jawa, tahap pertama 160 ribu bibit. Lahan kritis nasional 12,4 juta ha pada 2023. Menurut PLN, pemanfaatan biomassa nasional 2024 mencapai 1,62 juta ton, di bawah target 2,83 juta ton; angka itu dari semua jenis biomassa, bukan hanya tanaman ini.",
+    "en": "In 2025 PLN EPI and the Agriculture Ministry began a programme on 500 ha at 50 sites on Java, with 160,000 seedlings in the first phase. National degraded land was 12.4 million ha in 2023. According to PLN, national biomass use was 1.62 million tonnes in 2024, below the 2.83 million tonne target; that covers all biomass, not only these crops."
+   },
+   "biaya": null,
+   "risiko": {
+    "id": "Hasil rendah di lahan buruk, persaingan dengan pangan, serta tekanan pembukaan lahan bila permintaan PLTU membesar.",
+    "en": "Low yields on poor land, competition with food, and clearing pressure if power plant demand grows."
+   },
+   "kesiapan": 2,
+   "halaman": "/bioenergi",
+   "sumber_ids": [
+    "ba-plnepi-tanaman",
+    "ba-lahan-kritis",
+    "ba-pln-cofiring"
+   ],
+   "tingkat_bukti": "kata-pihak",
+   "organisasi_ids": [
+    "en_9d908c0d85"
+   ]
+  }
+ ],
+ "spirulina_kedudukan": {
+  "golongan": "berbasis-hayati",
+  "teks": {
+   "id": "Spirulina dan mikroalga di kolam atau reaktor adalah teknologi berbasis hayati: biakan dipelihara, diberi hara, dan dipanen. Tidak ada ekosistem yang dilindungi atau dipulihkan, jadi tidak disebut solusi berbasis alam menurut IUCN. Bila dipakai mengolah air limbah, fungsinya mendekati pengolahan alami, tetapi tetap perlu dinilai per lokasi. Potensi dan angkanya dibahas di bagian spirulina tersendiri.",
+   "en": "Spirulina and microalgae in ponds or reactors are bio-based technology: a culture is kept, fed and harvested. No ecosystem is protected or restored, so under IUCN it is not called a nature-based solution. Used to treat wastewater it resembles natural treatment, but that needs site by site assessment. Its potential and figures are covered in the separate spirulina section."
+  },
+  "sumber_ids": [
+   "ba-iucn",
+   "ba-iucn-standar"
+  ],
+  "tingkat_bukti": "asumsi"
+ },
+ "beda_dengan_platform": [],
+ "celah": [
+  {
+   "id": "Tidak ditemukan pengukuran dampak sabuk mangrove pada pembangkit atau gardu tertentu di Indonesia.",
+   "en": "No measurement of mangrove protection for a specific Indonesian power plant or substation was found."
+  },
+  {
+   "id": "Angka karbon tersimpan mangrove Indonesia tidak dicantumkan karena makalah rujukan tidak bisa dibuka.",
+   "en": "No Indonesian mangrove carbon stock figure is given because the reference paper could not be opened."
+  },
+  {
+   "id": "Tidak ada data terukur yang menghubungkan tutupan hutan hulu dengan produksi listrik PLTA di Indonesia.",
+   "en": "No measured data linking upstream forest cover to Indonesian hydropower output was found."
+  },
+  {
+   "id": "Status PLTBm Siberut sesudah 2021 belum dapat dipastikan dari laman yang boleh dibuka.",
+   "en": "The status of the Siberut bamboo plants after 2021 could not be confirmed from accessible pages."
+  },
+  {
+   "id": "Kondisi biogas tahu Kalisari sesudah 2013 belum diperiksa dari sumber yang bisa dibaca.",
+   "en": "The state of Kalisari tofu biogas after 2013 was not verified from a readable source."
+  },
+  {
+   "id": "Tidak ditemukan uji coba lapangan biogas rumput laut atau proyek energi azolla di Indonesia.",
+   "en": "No field trial of seaweed biogas or azolla energy project in Indonesia was found."
+  },
+  {
+   "id": "Biaya per unit untuk agrivoltaik, lahan basah, biogas tahu, PLTMH, dan tanaman energi tidak ditemukan.",
+   "en": "Unit costs for agrivoltaics, wetlands, tofu biogas, micro hydro and energy crops were not found."
+  },
+  {
+   "id": "Luas mangrove dikutip lewat GoodStats; keputusan menteri aslinya tidak dibuka.",
+   "en": "The mangrove area is quoted through GoodStats; the original ministerial decree was not opened."
+  },
+  {
+   "id": "Berkas penelitian spirulina belum ada saat bagian ini ditulis, jadi belum dicocokkan.",
+   "en": "The spirulina research file did not exist when this was written, so it was not cross-checked."
+  },
+  {
+   "id": "Rencana IPB membuat pengisian motor listrik berbasis agrivoltaik tidak dicantumkan karena laman IPB tidak bisa dibuka saat diperiksa.",
+   "en": "IPB's planned agrivoltaic electric motorcycle charging is not listed because the IPB page could not be opened during checking."
+  }
+ ],
+ "sumber": [
+  {
+   "id": "ba-iucn",
+   "judul": "NbS Definition",
+   "penerbit": "IUCN, International Nature-based Solutions",
+   "url": "https://inbs.iucn.org/understand/nbs-definition/",
+   "tahun": null,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-iucn-standar",
+   "judul": "IUCN Global Standard for Nature-based Solutions, Second Edition",
+   "penerbit": "IUCN",
+   "url": "https://portals.iucn.org/library/sites/library/files/documents/2020-020-En-2nd.pdf",
+   "tahun": 2025,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-mangrove-peta",
+   "judul": "10 Provinsi dengan Ekosistem Mangrove Terluas 2024 (mengutip Kepmenhut 594 Tahun 2025)",
+   "penerbit": "GoodStats",
+   "url": "https://data.goodstats.id/statistic/10-provinsi-dengan-ekosistem-mangrove-terluas-2024-mSmiO",
+   "tahun": 2025,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-tnc-ombak",
+   "judul": "Reduction of Wind and Swell Waves by Mangroves",
+   "penerbit": "The Nature Conservancy dan Wetlands International (salinan SPREP)",
+   "url": "https://library.sprep.org/sites/default/files/reduction-wind-swell-waves-by-mangvoes.pdf",
+   "tahun": 2012,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-wb-m4cr",
+   "judul": "Mangroves for Coastal Resilience (lembar proyek)",
+   "penerbit": "World Bank",
+   "url": "https://thedocs.worldbank.org/en/doc/0935b0ec10bea6dfdc655b31aac6d6a5-0070012022/original/M4CR-ENG.pdf",
+   "tahun": 2022,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-wb-api",
+   "judul": "Data proyek P178009, Mangroves for Coastal Resilience",
+   "penerbit": "World Bank",
+   "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P178009&fl=*",
+   "tahun": null,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-kemenhut-mangrove",
+   "judul": "Kemenhut: 84.000 hektare mangrove direhabilitasi selama 5 tahun terakhir",
+   "penerbit": "Kompas.com Lestari",
+   "url": "https://lestari.kompas.com/read/2025/04/16/171500786/kemenhut--84.000-hektare-mangrove-direhabilitasi-selama-5-tahun-terakhir-",
+   "tahun": 2025,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-pln-mangrove",
+   "judul": "PLN tanam 72.400 pohon mangrove",
+   "penerbit": "Kompas.com Lestari (siaran pers PLN)",
+   "url": "https://lestari.kompas.com/read/2025/10/14/144252286/pln-tanam-72400-pohon-mangrove-untuk-lindungi-pesisir-dan-dukung-ketahanan",
+   "tahun": 2025,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-saguling-model",
+   "judul": "Assessing the Potential Effects of Agroforestry-Based Land Rehabilitation on Water Yield, Sedimentation, and Carbon Storage in the Saguling Watershed",
+   "penerbit": "Jurnal Penelitian Pendidikan IPA, Universitas Mataram",
+   "url": "https://jppipa.unram.ac.id/index.php/jppipa/article/download/13636/10734",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-mrica-ip",
+   "judul": "Data Teknis Waduk Mrica",
+   "penerbit": "PLN Indonesia Power (salinan laman dosen UGM)",
+   "url": "https://istiarto.staff.ugm.ac.id/files/Data-Teknis-Waduk-Mrica-PLN-Indonesia-Power.pdf",
+   "tahun": 2020,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-mrica-sedimen",
+   "judul": "Mrica Reservoir Sedimentation: Current Situation and Future Necessary Management",
+   "penerbit": "Journal of the Civil Engineering Forum, UGM",
+   "url": "https://jurnal.ugm.ac.id/jcef/article/download/26640/17207",
+   "tahun": 2017,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-brin-pltmh",
+   "judul": "Riset BRIN ungkap mikrohidro dorong ekonomi desa sekaligus jaga ekosistem",
+   "penerbit": "InfoPublik",
+   "url": "https://infopublik.id/kategori/nasional-sosial-budaya/965840/riset-brin-ungkap-mikrohidro-dorong-ekonomi-desa-sekaligus-jaga-ekosistem",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-rumput-produksi",
+   "judul": "Produksi perikanan RI tumbuh capai 26,25 juta ton",
+   "penerbit": "Bloomberg Technoz",
+   "url": "https://www.bloombergtechnoz.com/detail-news/105273/produksi-perikanan-ri-tumbuh-3-8-capai-26-25-juta-ton",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-gracilaria-bmp",
+   "judul": "Effect of pre-treatment on anaerobic biodegradability of Gracilaria verrucosa",
+   "penerbit": "IOP Conf. Series: Earth and Environmental Science 475",
+   "url": "https://doi.org/10.1088/1755-1315/475/1/012064",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-gracilaria-batch",
+   "judul": "Anaerobic Digestion of Macroalga Gracilaria sp. in Batch System to Produce Bio-methane",
+   "penerbit": "Jurnal Ilmu dan Teknologi Kelautan Tropis, IPB",
+   "url": "https://doi.org/10.29244/jitkt.v8i2.15824",
+   "tahun": 2017,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-undip-pengering",
+   "judul": "Peneliti UNDIP terapkan teknologi pengering rumput laut surya-biomassa di Brebes",
+   "penerbit": "Universitas Diponegoro",
+   "url": "https://undip.ac.id/post/59212/peneliti-undip-terapkan-teknologi-pengering-rumput-laut-surya-biomassa-tingkatkan-nilai-tambah-produk-budidaya-kelautan-di-pesisir-brebes.html",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-azolla-metana",
+   "judul": "Methane Production Potential of Azolla Under Different Ratios of C/N, Chemical and Thermal Pre-Treatment",
+   "penerbit": "Acta Technologica Agriculturae (abstrak dibaca lewat OpenAlex)",
+   "url": "https://doi.org/10.2478/ata-2020-0020",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-brin-agrivoltaik",
+   "judul": "Agrivoltaics systems in Indonesia: Opportunities, challenges, and lessons from other countries",
+   "penerbit": "AIMS Energy 13(5), Aziz dkk. (BRIN dan Kyungpook National University)",
+   "url": "https://www.aimspress.com/aimspress-data/aimse/2025/5/PDF/energy-13-05-040.pdf",
+   "tahun": 2025,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-ugm-agrivoltaik",
+   "judul": "Agrovoltaic innovation by UGM researchers supports smart farming development",
+   "penerbit": "Universitas Gadjah Mada",
+   "url": "https://ugm.ac.id/en/news/agrovoltaic-innovation-by-ugm-researchers-supports-smart-farming-development/",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-kalisari",
+   "judul": "Di desa ini tahu bisa disulap jadi energi gas",
+   "penerbit": "detikFinance",
+   "url": "https://finance.detik.com/energi/d-2395517/di-desa-ini-tahu-bisa-disulap-jadi-energi-gas",
+   "tahun": 2013,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-cw-tahu",
+   "judul": "Constructed Wetland Tipe Horizontal Subsurface Flow Menggunakan Rumput Odot untuk Pengolahan Efluen IPAL Tahu (abstrak)",
+   "penerbit": "Jurnal Serambi Engineering 7(3), lewat Garuda",
+   "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2842522",
+   "tahun": 2022,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-bambu-esdm",
+   "judul": "PLTBm Bambu Siberut terangi 3 desa",
+   "penerbit": "Kementerian ESDM, Ditjen EBTKE",
+   "url": "https://www.esdm.go.id/en/berita-unit/directorate-general-ebtke/pltbm-bambu-siberut-terangi-3-desa-hemat-biaya-penyediaan-listrik-hingga-14-miliar",
+   "tahun": null,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-bambu-2021",
+   "judul": "Betting on bamboo: Indonesian villages struggle to source safe, green power",
+   "penerbit": "Eco-Business (Thomson Reuters Foundation)",
+   "url": "https://www.eco-business.com/news/betting-on-bamboo-indonesian-villages-struggle-to-source-safe-green-power/",
+   "tahun": 2021,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-lahan-kritis",
+   "judul": "12,4 juta hektar lahan kritis, pemerintah dorong rehabilitasi",
+   "penerbit": "Kompas.com Lestari (data Ditjen PDASRH)",
+   "url": "https://lestari.kompas.com/read/2025/08/21/075405186/124-juta-hektar-lahan-kritis-pemerintah-dorong-rehabilitasi-berbasis-ekonomi",
+   "tahun": 2025,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-plnepi-tanaman",
+   "judul": "PLN EPI sediakan 160 ribu bibit untuk ekosistem biomassa",
+   "penerbit": "Metro TV News (keterangan PLN EPI)",
+   "url": "https://www.metrotvnews.com/read/koGCdwjZ-pln-epi-sediakan-160-ribu-bibit-untuk-dukung-ekosistem-biomassa-dan-cofiring-pltu",
+   "tahun": 2025,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ba-pln-cofiring",
+   "judul": "PLN akui realisasi pemanfaatan biomassa masih di bawah target",
+   "penerbit": "Republika",
+   "url": "https://ekonomi.republika.co.id/berita/t8wbqq416/pln-akui-realisasi-pemanfaatan-biomassa-masih-di-bawah-target",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "berkas": "karbon_registri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kr_vcs674",
+   "isi": {
+    "luas_ha": 64977
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/674"
+   }
+  },
+  {
+   "id": "kr_vcs5620",
+   "isi": {
+    "luas_ha": 78
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5620"
+   }
+  },
+  {
+   "id": "kr_vcs5631",
+   "isi": {
+    "luas_ha": 34250
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5631"
+   }
+  },
+  {
+   "id": "kr_vcs5905",
+   "isi": {
+    "luas_ha": 44214
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5905"
+   }
+  },
+  {
+   "id": "kr_vcs5534",
+   "isi": {
+    "luas_ha": 10141
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5534"
+   }
+  },
+  {
+   "id": "kr_vcs5798",
+   "isi": {
+    "luas_ha": 141849
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5798"
+   }
+  },
+  {
+   "id": "kr_vcs3587",
+   "isi": {
+    "luas_ha": 2400
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/3587"
+   }
+  },
+  {
+   "id": "kr_vcs5032",
+   "isi": {
+    "luas_ha": 66700
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5032"
+   }
+  },
+  {
+   "id": "kr_vcs5845",
+   "isi": {
+    "luas_ha": 15591
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5845"
+   }
+  },
+  {
+   "id": "kr_vcs4967",
+   "isi": {
+    "luas_ha": 23247,
+    "tanggal_registrasi": "2026-12-08"
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/4967",
+    "tanggal_registrasi": "https://registry.verra.org/verra/public/program/VCS/projects/4967"
+   }
+  },
+  {
+   "id": "kr_vcs5585",
+   "isi": {
+    "luas_ha": 60000
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5585"
+   }
+  },
+  {
+   "id": "kr_vcs5695",
+   "isi": {
+    "luas_ha": 28506
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5695"
+   }
+  },
+  {
+   "id": "kr_vcs5796",
+   "isi": {
+    "luas_ha": 54976
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/5796"
+   }
+  },
+  {
+   "id": "kr_vcs4381",
+   "isi": {
+    "luas_ha": 37875
+   },
+   "sumber": {
+    "luas_ha": "https://registry.verra.org/verra/public/program/VCS/projects/4381"
+   }
+  },
+  {
+   "id": "kr_gs5303",
+   "isi": {
+    "tanggal_registrasi": "2017-01-01",
+    "validator": "CTI Centre Testing International",
+    "verifikator": "TUV NORD CERT GmbH"
+   },
+   "sumber": {
+    "tanggal_registrasi": "https://globalgoals.goldstandard.org/standards/DEV_617-Deviation-Request.pdf",
+    "validator": "https://globalgoals.goldstandard.org/standards/DEV_192-Deviation-Request.pdf",
+    "verifikator": "https://globalgoals.goldstandard.org/standards/DEV_192-Deviation-Request.pdf"
+   }
+  },
+  {
+   "id": "kr_pv_nanga_lauk",
+   "isi": {
+    "luas_ha": 1430
+   },
+   "sumber": {
+    "luas_ha": "https://s3.eu-west-2.amazonaws.com/assets.planvivo.org/documents/PV-Climate-Certified-Projects/Nanga-Lauk-Project-Documents/Nanga-Lauk-Verification-Report-2018-2022.pdf"
+   }
+  },
+  {
+   "id": "kr_vcs5323",
+   "isi": {
+    "kapasitas_mw": 3
+   },
+   "sumber": {
+    "kapasitas_mw": "https://viva.co.id/english/1597380-pasadena-biofuels-mandiri-reach-commercial-operation-date?page=all"
+   }
+  }
+ ]
+}

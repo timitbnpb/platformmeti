@@ -6,7 +6,7 @@ export default defineConfig({
   globalSetup: "./masuk-sekali.mjs",
   retries: 0,
   timeout: 30000,
-  outputDir: "../../.wrangler/e2e-browser-hasil",
+  outputDir: process.env.E2E_HASIL || "../../.wrangler/e2e-browser-hasil",
   reporter: [["list"]],
   use: {
     channel: process.env.E2E_KANAL || undefined, // E2E_KANAL=chrome memakai Chrome terpasang bila Chromium Playwright belum diunduh
@@ -16,6 +16,11 @@ export default defineConfig({
   projects: [
     { name: "chromium", testMatch: "alur.spec.mjs", use: { browserName: "chromium" } },
     { name: "asap", testMatch: "asap.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "kajian", testMatch: "kajian.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "angka", testMatch: "angka.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "uruguay", testMatch: "uruguay.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "potensi", testMatch: "potensi.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "laut", testMatch: "laut.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "anggaran", testMatch: "anggaran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "pwa", testMatch: "pwa.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "totp", testMatch: "totp.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },

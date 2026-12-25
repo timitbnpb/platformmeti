@@ -1,0 +1,2139 @@
+{
+ "posisi": {
+  "ringkas": {
+   "id": "Rencana sudah besar dan rinci: 47.758 kms transmisi, 42,6 GW energi terbarukan, dan 10,3 GW penyimpanan sampai 2034. Pelaksanaan tertinggal: sekitar 3.700 kms beroperasi sampai Juni 2026, dana transmisi 2025 jauh di bawah kebutuhan, dan penyimpanan skala jaringan hampir belum ada. Program PLTS 100 GWp menambah tekanan sementara revisi RUPTL dan Perpresnya belum final.",
+   "en": "The plan is large and detailed: 47,758 ckm of lines, 42.6 GW of renewables and 10.3 GW of storage by 2034. Delivery lags: about 3,700 ckm in operation by June 2026, 2025 line spending far below need and grid-scale storage barely exists. The 100 GWp solar programme adds pressure while the plan revision and regulation are not final."
+  },
+  "tanggal": "2026-12-25",
+  "angka": [
+   {
+    "label": {
+     "id": "Panjang transmisi PLN terpasang (Oktober 2024)",
+     "en": "Installed PLN transmission length (October 2024)"
+    },
+    "nilai": 71866,
+    "satuan": {
+     "id": "kilometer sirkuit",
+     "en": "circuit kilometres"
+    },
+    "tahun": 2024,
+    "sumber": "a1"
+   },
+   {
+    "label": {
+     "id": "Rencana transmisi baru RUPTL 2025-2034",
+     "en": "New transmission planned in RUPTL 2025-2034"
+    },
+    "nilai": 47758,
+    "satuan": {
+     "id": "kilometer sirkuit",
+     "en": "circuit kilometres"
+    },
+    "tahun": 2034,
+    "sumber": "a1"
+   },
+   {
+    "label": {
+     "id": "Transmisi RUPTL yang sudah beroperasi, kumulatif 2025 sampai Juni 2026",
+     "en": "RUPTL transmission in operation, cumulative 2025 to June 2026"
+    },
+    "nilai": 3694,
+    "satuan": {
+     "id": "kilometer sirkuit",
+     "en": "circuit kilometres"
+    },
+    "tahun": 2026,
+    "sumber": "a4"
+   },
+   {
+    "label": {
+     "id": "Transmisi yang sudah dilelang pada 2026 (target 9.219)",
+     "en": "Transmission tendered in 2026 (target 9,219)"
+    },
+    "nilai": 7022,
+    "satuan": {
+     "id": "kilometer sirkuit",
+     "en": "circuit kilometres"
+    },
+    "tahun": 2026,
+    "sumber": "a4"
+   },
+   {
+    "label": {
+     "id": "Penyimpanan energi dalam RUPTL (baterai 6 GW, PLTA pompa 4,3 GW)",
+     "en": "Storage in RUPTL (batteries 6 GW, pumped hydro 4.3 GW)"
+    },
+    "nilai": 10.3,
+    "satuan": {
+     "id": "GW",
+     "en": "GW"
+    },
+    "tahun": 2034,
+    "sumber": "a20"
+   },
+   {
+    "label": {
+     "id": "Energi terbarukan termanfaatkan untuk listrik",
+     "en": "Renewable power capacity in use"
+    },
+    "nilai": 17.8,
+    "satuan": {
+     "id": "GW",
+     "en": "GW"
+    },
+    "tahun": 2026,
+    "sumber": "a37"
+   },
+   {
+    "label": {
+     "id": "Kebutuhan investasi transmisi dan gardu induk RUPTL",
+     "en": "RUPTL investment need for transmission and substations"
+    },
+    "nilai": 24,
+    "satuan": {
+     "id": "miliar dolar AS",
+     "en": "billion US dollars"
+    },
+    "tahun": 2034,
+    "sumber": "a2"
+   },
+   {
+    "label": {
+     "id": "Komitmen pembiayaan hijau PLN dari lembaga internasional untuk transisi energi dan infrastruktur listrik",
+     "en": "Green finance committed to PLN by international lenders for the energy transition and power infrastructure"
+    },
+    "nilai": 2.94,
+    "satuan": {
+     "id": "miliar dolar AS",
+     "en": "billion US dollars"
+    },
+    "tahun": 2026,
+    "sumber": "a12"
+   },
+   {
+    "label": {
+     "id": "Kebutuhan baterai tahap pertama PLTS 55,4 GWp menurut PLN",
+     "en": "Battery need for the first 55.4 GWp solar stage per PLN"
+    },
+    "nilai": 154.7,
+    "satuan": {
+     "id": "GWh",
+     "en": "GWh"
+    },
+    "tahun": 2026,
+    "sumber": "a17"
+   },
+   {
+    "label": {
+     "id": "Kapasitas awal pabrik sel baterai Karawang",
+     "en": "Initial capacity of the Karawang battery cell plant"
+    },
+    "nilai": 6.9,
+    "satuan": {
+     "id": "GWh per tahun",
+     "en": "GWh per year"
+    },
+    "tahun": 2026,
+    "sumber": "a21"
+   }
+  ],
+  "status_hukum": {
+   "id": "Berlaku: UU 30/2009 tentang Ketenagalistrikan, RUPTL 2025-2034 (Kepmen ESDM 188.K/2025), Permen ESDM 13/2025 tentang kompensasi ruang bebas. Menunggu: revisi RUPTL (diserahkan PLN 9 November 2026) dan Perpres PLTS 100 GWp (disebut diteken menteri, belum Presiden; per 22 Desember masih disusun). RUU EBET belum disahkan. Belum ada aturan khusus perusahaan transmisi swasta.",
+   "en": "In force: Electricity Law 30/2009, RUPTL 2025-2034 (ministerial decree 188.K/2025), Regulation 13/2025 on right-of-way compensation. Pending: the RUPTL revision (submitted 9 November 2026) and the 100 GWp solar presidential regulation (reportedly signed by the minister, not yet the President; still being drafted as of 22 December). The renewables bill has not passed. No specific rule yet for private transmission companies."
+  },
+  "tonggak": [
+   {
+    "tanggal": "2025-05-26",
+    "isi": {
+     "id": "RUPTL 2025-2034 disahkan: 47.758 kms transmisi, 42,6 GW energi terbarukan, 10,3 GW penyimpanan.",
+     "en": "RUPTL 2025-2034 enacted: 47,758 ckm of lines, 42.6 GW renewables, 10.3 GW storage."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a1",
+     "a20"
+    ]
+   },
+   {
+    "tanggal": "2025-11-19",
+    "isi": {
+     "id": "ADB menyetujui pinjaman US$470 juta kepada PLN untuk surya, bayu, dan penguatan jaringan (program 2026-2031).",
+     "en": "ADB approved a US$470 million loan to PLN for solar, wind and grid strengthening (2026-2031 program)."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a14"
+    ]
+   },
+   {
+    "tanggal": "2026-05-02",
+    "isi": {
+     "id": "Konstruksi PLTA pompa Upper Cisokan (1.040 MW) dihentikan sementara akibat longsor.",
+     "en": "Construction of the 1,040 MW Upper Cisokan pumped storage plant paused after a landslide."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a24"
+    ]
+   },
+   {
+    "tanggal": "2026-05-22",
+    "isi": {
+     "id": "Pemadaman luas di Sumatra, dipicu gangguan transmisi tersambar petir di Merangin; pulih 24 Mei.",
+     "en": "Wide blackout in Sumatra triggered by a lightning strike on a line at Merangin; restored 24 May."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a25"
+    ]
+   },
+   {
+    "tanggal": "2026-07-02",
+    "isi": {
+     "id": "PLN melaporkan ke DPR: 3.694 kms transmisi beroperasi sampai Juni 2026, 82 proyek transmisi dalam konstruksi.",
+     "en": "PLN told parliament: 3,694 ckm in operation by June 2026, 82 transmission projects under construction."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a4",
+     "a5"
+    ]
+   },
+   {
+    "tanggal": "2026-09-15",
+    "isi": {
+     "id": "Kekeringan memangkas daya mampu PLTA Sulawesi bagian selatan sekitar 600 MW.",
+     "en": "Drought cut South Sulawesi hydro output by about 600 MW."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a26"
+    ]
+   },
+   {
+    "tanggal": "2026-09-23",
+    "isi": {
+     "id": "PBB meluncurkan Global Grids Accelerator untuk Afrika dan Asia Tenggara.",
+     "en": "The UN launched the Global Grids Accelerator for Africa and South-East Asia."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a32"
+    ]
+   },
+   {
+    "tanggal": "2026-11-09",
+    "isi": {
+     "id": "PLN menyerahkan materi revisi RUPTL (memuat PLTS 100 GW) ke Kementerian ESDM; belum disetujui.",
+     "en": "PLN submitted the RUPTL revision (including 100 GW solar) to the energy ministry; not yet approved."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a2"
+    ]
+   },
+   {
+    "tanggal": "2026-11-13",
+    "isi": {
+     "id": "Di sela COP31, badan PBB (UNOPS) menyatakan kontribusi pertama akselerator jaringan di Asia Tenggara berupa kajian interkoneksi untuk Indonesia.",
+     "en": "On the sidelines of COP31, the UN agency UNOPS said the grids accelerator's first Southeast Asian contribution is an interconnection assessment for Indonesia."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a33"
+    ]
+   },
+   {
+    "tanggal": "2026-12-09",
+    "isi": {
+     "id": "PLN dan Vena Energy meneken perjanjian jual beli listrik bayu 130 MW dengan baterai 43 MWh di Sulawesi Selatan.",
+     "en": "PLN and Vena Energy signed PPAs for 130 MW wind with 43 MWh batteries in South Sulawesi."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a22"
+    ]
+   },
+   {
+    "tanggal": "2026-12-10",
+    "isi": {
+     "id": "Menteri ESDM disebut meneken rancangan Perpres PLTS 100 GWp; menunggu Presiden. Pada 22 Desember pejabat ESDM menyebut penyusunannya masih berjalan.",
+     "en": "The energy minister reportedly signed the draft 100 GWp solar regulation, awaiting the President. On 22 December a ministry official said drafting was still under way."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a18",
+     "a19",
+     "a41"
+    ]
+   },
+   {
+    "tanggal": "2026-12-11",
+    "isi": {
+     "id": "PLN meneken tujuh kontrak transmisi sepanjang 2.068 kms, disusul delapan kontrak transmisi dan gardu induk sekitar 120,8 kms pada 23 Desember.",
+     "en": "PLN signed seven transmission contracts covering 2,068 ckm, followed on 23 December by eight line and substation contracts of about 120.8 ckm."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a7",
+     "a8"
+    ]
+   },
+   {
+    "tanggal": "2028",
+    "isi": {
+     "id": "Target operasi PLTA pompa Upper Cisokan menurut pemberitaan; progres 16,61 persen pada pertengahan 2026 dan sempat terhenti.",
+     "en": "Reported target for Upper Cisokan operation; 16.61 percent progress in mid-2026 and a stoppage since."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a23",
+     "a1"
+    ]
+   },
+   {
+    "tanggal": "2031",
+    "isi": {
+     "id": "Target interkoneksi Sumatra-Jawa (bertahap 2,6 GW) dan Sumatra-Batam 1.200 MW.",
+     "en": "Target for the Sumatra-Java link (2.6 GW in steps) and Sumatra-Batam 1,200 MW."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a1"
+    ]
+   },
+   {
+    "tanggal": "2033",
+    "isi": {
+     "id": "Target selesainya tahap smart grid terakhir PLN.",
+     "en": "Target for PLN's final smart grid stage."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a27"
+    ]
+   }
+  ]
+ },
+ "rantai": [
+  {
+   "tahap": {
+    "id": "Perencanaan dan aturan",
+    "en": "Planning and rules"
+   },
+   "kebutuhan": {
+    "id": "RUPTL yang memuat PLTS 100 GW beserta transmisi dan penyimpanannya, ditambah aturan pemakaian jaringan.",
+    "en": "A plan covering 100 GW solar with its lines and storage, plus grid-use rules."
+   },
+   "sekarang": {
+    "id": "RUPTL 2025-2034 berlaku; revisi belum disetujui; pemakaian bersama jaringan belum disepakati di RUU EBET.",
+    "en": "RUPTL 2025-2034 applies; revision unapproved; shared grid use unresolved in the renewables bill."
+   },
+   "nilai_butuh": null,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "dokumen",
+    "en": "document"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Rencana transmisi rinci ada, tetapi belum menyesuaikan lonjakan surya.",
+    "en": "A detailed line plan exists but does not yet reflect the solar surge."
+   },
+   "sumber": [
+    "a1",
+    "a2",
+    "a28"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pembiayaan transmisi",
+    "en": "Transmission finance"
+   },
+   "kebutuhan": {
+    "id": "Sekitar US$2,7 miliar per tahun.",
+    "en": "About US$2.7 billion a year."
+   },
+   "sekarang": {
+    "id": "Realisasi 2025 sekitar US$1,02 miliar; CPI menilai baru 5,5 persen dari kebutuhan US$24 miliar terbiayai.",
+    "en": "About US$1.02 billion spent in 2025; CPI finds only 5.5 percent of the US$24 billion financed."
+   },
+   "nilai_butuh": 2.7,
+   "nilai_kini": 1.02,
+   "satuan": {
+    "id": "miliar dolar AS per tahun",
+    "en": "billion US dollars per year"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Kemampuan dana PLN terbatas dan skema swasta belum ada.",
+    "en": "PLN funding is limited and no private scheme exists yet."
+   },
+   "sumber": [
+    "a11",
+    "a10",
+    "a13"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pemasok peralatan jaringan",
+    "en": "Grid equipment supply"
+   },
+   "kebutuhan": {
+    "id": "Konduktor, menara, trafo, dan kabel laut untuk 47.758 kms dan 107.950 MVA.",
+    "en": "Conductors, towers, transformers and subsea cable for 47,758 ckm and 107,950 MVA."
+   },
+   "sekarang": {
+    "id": "Asosiasi kabel melaporkan tiga anggota pabrik baru dan ekspansi 10 sampai 30 persen; bahan baku dan kurs jadi risiko. Data trafo 500 kV dan konverter HVDC tidak ditemukan.",
+    "en": "The cable association reports three new member plants and 10 to 30 percent expansion; inputs and exchange rates are risks. No data found for 500 kV transformers or HVDC converters."
+   },
+   "nilai_butuh": null,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "kapasitas pabrik",
+    "en": "plant capacity"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Kabel relatif siap; peralatan tegangan ekstra tinggi belum terbukti cukup.",
+    "en": "Cables are fairly ready; extra-high-voltage equipment is unproven."
+   },
+   "sumber": [
+    "a1",
+    "a30"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pengadaan dan kontrak",
+    "en": "Procurement and contracting"
+   },
+   "kebutuhan": {
+    "id": "9.219 kms transmisi dilelang pada 2026.",
+    "en": "9,219 ckm tendered in 2026."
+   },
+   "sekarang": {
+    "id": "7.022 kms sudah dilelang pada pertengahan 2026; 2.068 kms dikontrak 11 Desember.",
+    "en": "7,022 ckm tendered by mid-2026; 2,068 ckm contracted on 11 December."
+   },
+   "nilai_butuh": 9219,
+   "nilai_kini": 7022,
+   "satuan": {
+    "id": "kilometer sirkuit",
+    "en": "circuit kilometres"
+   },
+   "kesiapan": 3,
+   "alasan": {
+    "id": "Lelang bergerak cepat setelah RUPTL, meski belum semua jadi kontrak.",
+    "en": "Tendering has moved quickly, though not all is contracted."
+   },
+   "sumber": [
+    "a4",
+    "a7"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Lahan, izin, dan konstruksi transmisi",
+    "en": "Land, permits and line construction"
+   },
+   "kebutuhan": {
+    "id": "Rata-rata sekitar 4.776 kms per tahun selama 2025-2034.",
+    "en": "About 4,776 ckm a year on average over 2025-2034."
+   },
+   "sekarang": {
+    "id": "Rata-rata 2025-2026 sekitar 2.069 kms per tahun (prognosis 4.138 kms).",
+    "en": "2025-2026 average about 2,069 ckm a year (4,138 ckm forecast)."
+   },
+   "nilai_butuh": 4776,
+   "nilai_kini": 2069,
+   "satuan": {
+    "id": "kms per tahun",
+    "en": "ckm per year"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Laju harus naik lebih dari dua kali; jalur terhambat lahan dan izin.",
+    "en": "The pace must more than double; land and permits hold lines back."
+   },
+   "sumber": [
+    "a1",
+    "a4",
+    "a6"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Penyimpanan energi",
+    "en": "Energy storage"
+   },
+   "kebutuhan": {
+    "id": "10,3 GW pada 2034 (RUPTL); jauh lebih besar bila PLTS 100 GW dijalankan.",
+    "en": "10.3 GW by 2034 (RUPTL); far more if 100 GW solar goes ahead."
+   },
+   "sekarang": {
+    "id": "Belum ada angka resmi total baterai jaringan yang beroperasi (IESR mencatat 14,2 MWh di IKN); PLTA pompa pertama baru 16,61 persen.",
+    "en": "No official total of operating grid batteries (IESR records 14.2 MWh at the new capital); the first pumped hydro plant is at 16.61 percent."
+   },
+   "nilai_butuh": 10.3,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "GW",
+    "en": "GW"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Proyek masih di kontrak dan penawaran; sel baterai dalam negeri baru mulai 6,9 GWh per tahun.",
+    "en": "Projects are at contract or offer stage; domestic cells only start at 6.9 GWh a year."
+   },
+   "sumber": [
+    "a20",
+    "a23",
+    "a21",
+    "a17",
+    "a42"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Operasi sistem dan jaringan pintar",
+    "en": "System operation and smart grid"
+   },
+   "kebutuhan": {
+    "id": "Pusat kendali energi terbarukan, prakiraan cuaca, kendali otomatis, dan meter pintar di seluruh sistem (perkiraan awal US$5 miliar sampai 2034).",
+    "en": "Renewable control centre, weather forecasting, automatic control and smart meters system-wide (initial estimate US$5 billion to 2034)."
+   },
+   "sekarang": {
+    "id": "Peta jalan tiga fase: 12 provinsi 2027-2028, 17 provinsi 2029-2030, 9 provinsi 2031-2033. Capaian terkini tidak ditemukan.",
+    "en": "Three phases: 12 provinces 2027-2028, 17 provinces 2029-2030, 9 provinces 2031-2033. No current progress figure found."
+   },
+   "nilai_butuh": 38,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Rencana ada, pendanaan belum pasti karena imbal hasil rendah.",
+    "en": "A plan exists; funding is uncertain because returns are low."
+   },
+   "sumber": [
+    "a1",
+    "a27"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Penyaluran pembangkit terbarukan",
+    "en": "Delivering renewable generation"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 57,4 GW energi terbarukan pada 2034 (14,8 GW awal ditambah 42,6 GW RUPTL; perhitungan sendiri).",
+    "en": "About 57.4 GW renewables by 2034 (14.8 GW base plus 42.6 GW in RUPTL; own calculation)."
+   },
+   "sekarang": {
+    "id": "17,8 GW termanfaatkan per Desember 2026 (16,32 GW pada data September).",
+    "en": "17.8 GW in use as of December 2026 (16.32 GW in September data)."
+   },
+   "nilai_butuh": 57.4,
+   "nilai_kini": 17.8,
+   "satuan": {
+    "id": "GW",
+    "en": "GW"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Kontrak listrik bertambah, tetapi proyek surya dan bayu butuh 4 sampai 6 tahun sampai beroperasi.",
+    "en": "Power contracts are growing, but solar and wind take 4 to 6 years to operate."
+   },
+   "sumber": [
+    "a1",
+    "a37",
+    "a38",
+    "a11"
+   ]
+  }
+ ],
+ "ideal": {
+  "isi": [
+   {
+    "id": "Tulang punggung Sumatra, Jawa, Kalimantan, dan Sulawesi tersambung bertahap, sehingga listrik air, panas bumi, dan surya sampai ke pusat beban.",
+    "en": "Backbones in Sumatra, Java, Kalimantan and Sulawesi are linked in stages so hydro, geothermal and solar reach demand centres."
+   },
+   {
+    "id": "Transmisi dan penyimpanan direncanakan dan dibiayai mendahului pembangkit, dalam satu jadwal yang terbuka.",
+    "en": "Lines and storage are planned and funded ahead of generation, on one public schedule."
+   },
+   {
+    "id": "Penyimpanan baterai dan PLTA pompa menggeser surya ke malam hari, menjaga frekuensi, dan menyediakan cadangan.",
+    "en": "Batteries and pumped hydro shift solar into the evening, hold frequency and provide reserves."
+   },
+   {
+    "id": "Operator memprakirakan surya dan bayu, mengendalikan pembangkit dan beban secara otomatis, dan menerbitkan data gangguan serta listrik terbuang tiap bulan.",
+    "en": "The operator forecasts solar and wind, controls supply and demand automatically and publishes monthly outage and curtailment data."
+   },
+   {
+    "id": "Satu gangguan saluran tidak memadamkan seluruh pulau.",
+    "en": "A single line fault does not black out a whole island."
+   },
+   {
+    "id": "Modal swasta dapat membangun jaringan dengan tarif jasa yang diatur, sementara penguasaan negara dan pengoperasian sistem tetap terjaga.",
+    "en": "Private capital can build lines under a regulated tariff while state control and system operation remain."
+   }
+  ],
+  "sumber": [
+   "a1",
+   "a10",
+   "a25",
+   "a31"
+  ]
+ },
+ "kesenjangan": [
+  {
+   "nama": {
+    "id": "Laju bangun transmisi",
+    "en": "Line construction pace"
+   },
+   "besar": {
+    "id": "Sekitar 2.069 kms per tahun dibanding kebutuhan rata-rata 4.776.",
+    "en": "About 2,069 ckm a year against an average need of 4,776."
+   },
+   "akar": {
+    "id": "Pembebasan ruang bebas, izin lintas daerah dan kawasan hutan, serta eksekusi yang terlambat.",
+    "en": "Right of way, cross-regional and forest permits, and slow execution."
+   },
+   "penutup": {
+    "id": "Tim lintas kementerian untuk jalur prioritas, dengan lahan dan izin selesai sebelum lelang konstruksi.",
+    "en": "A cross-ministry team for priority corridors, clearing land and permits before construction tenders."
+   },
+   "penanggung": {
+    "id": "Kementerian ESDM, ATR/BPN, Kehutanan, pemda, PLN",
+    "en": "Energy, land and forestry ministries, regions, PLN"
+   },
+   "tenggat": {
+    "id": "2027, lalu berjalan",
+    "en": "2027, then ongoing"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a1",
+    "a4",
+    "a6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pembiayaan jaringan",
+    "en": "Grid financing"
+   },
+   "besar": {
+    "id": "Kurang sekitar US$1,7 miliar per tahun terhadap kebutuhan US$2,7 miliar.",
+    "en": "About US$1.7 billion a year short of a US$2.7 billion need."
+   },
+   "akar": {
+    "id": "Neraca PLN terbatas dan belum ada tarif jasa transmisi untuk investor.",
+    "en": "PLN's balance sheet is limited and there is no transmission tariff for investors."
+   },
+   "penutup": {
+    "id": "Uji coba perusahaan transmisi swasta pada satu atau dua koridor dengan tarif jasa yang diatur, digabung pinjaman lunak.",
+    "en": "Pilot private transmission on one or two corridors under a regulated tariff, blended with concessional loans."
+   },
+   "penanggung": {
+    "id": "ESDM, Kementerian Keuangan, PLN, Danantara",
+    "en": "Energy and finance ministries, PLN, Danantara"
+   },
+   "tenggat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a11",
+    "a9",
+    "a10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penyimpanan belum terbangun",
+    "en": "Storage not yet built"
+   },
+   "besar": {
+    "id": "10,3 GW di RUPTL; tahap pertama PLTS 100 GW saja menyebut 154,7 GWh baterai.",
+    "en": "10.3 GW in RUPTL; the first 100 GW solar stage alone cites 154.7 GWh of batteries."
+   },
+   "akar": {
+    "id": "Belum ada pasar atau pembayaran jasa penyimpanan yang jelas, dan PLTA pompa butuh waktu panjang.",
+    "en": "No clear market or payment for storage services, and pumped hydro takes years."
+   },
+   "penutup": {
+    "id": "Lelang baterai rutin, baik berdiri sendiri maupun gabung surya, dengan pembayaran kapasitas dan jasa jaringan dalam kontrak.",
+    "en": "Regular battery auctions, standalone or solar-paired, paying for capacity and grid services."
+   },
+   "penanggung": {
+    "id": "ESDM, PLN, pengembang",
+    "en": "Energy ministry, PLN, developers"
+   },
+   "tenggat": {
+    "id": "Lelang pertama 2027",
+    "en": "First auction 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a1",
+    "a17",
+    "a20",
+    "a24"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rencana belum selaras dengan PLTS 100 GW",
+    "en": "Plan out of step with 100 GW solar"
+   },
+   "besar": {
+    "id": "RUPTL berlaku memuat 17,1 GW surya, jauh di bawah 100 GWp.",
+    "en": "The enacted plan holds 17.1 GW of solar, far below 100 GWp."
+   },
+   "akar": {
+    "id": "Target baru datang setelah RUPTL disahkan; revisi dan Perpres belum final.",
+    "en": "The new target came after enactment; the revision and regulation are not final."
+   },
+   "penutup": {
+    "id": "Sahkan revisi RUPTL yang memuat jaringan dan penyimpanan per sistem serta peta daya tampung tiap gardu induk.",
+    "en": "Approve a revision with lines and storage per system and a hosting-capacity map per substation."
+   },
+   "penanggung": {
+    "id": "Kementerian ESDM, PLN",
+    "en": "Energy ministry, PLN"
+   },
+   "tenggat": {
+    "id": "Triwulan I 2027",
+    "en": "Q1 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a2",
+    "a3",
+    "a19"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Keandalan sistem pulau",
+    "en": "Island system reliability"
+   },
+   "besar": {
+    "id": "Satu gangguan memadamkan Sumatra pada Mei 2026; Sulawesi Selatan kehilangan sekitar 600 MW air.",
+    "en": "One fault blacked out Sumatra in May 2026; South Sulawesi lost about 600 MW of hydro."
+   },
+   "akar": {
+    "id": "Aliran daya jarak jauh yang bertumpu pada sedikit jalur dan pasokan kurang beragam.",
+    "en": "Long-distance flows on few paths and an undiverse supply mix."
+   },
+   "penutup": {
+    "id": "Perkuat jalur ganda, skema pertahanan sistem, dan cadangan baterai di bagian yang lemah.",
+    "en": "Reinforce parallel paths, system defence schemes and battery reserves at weak points."
+   },
+   "penanggung": {
+    "id": "PLN, Ditjen Ketenagalistrikan",
+    "en": "PLN, electricity directorate"
+   },
+   "tenggat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a25",
+    "a26"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jaringan pintar dan operasi",
+    "en": "Smart grid and operation"
+   },
+   "besar": {
+    "id": "Fase pertama baru 12 provinsi pada 2027-2028.",
+    "en": "The first phase covers only 12 provinces in 2027-2028."
+   },
+   "akar": {
+    "id": "Imbal hasil rendah sehingga butuh dukungan dana pemerintah.",
+    "en": "Low returns, so public funding support is needed."
+   },
+   "penutup": {
+    "id": "Dahulukan prakiraan surya dan bayu, pusat kendali energi terbarukan, dan kendali otomatis pembangkit.",
+    "en": "Put solar and wind forecasting, a renewable control centre and automatic generation control first."
+   },
+   "penanggung": {
+    "id": "PLN, ESDM, mitra pinjaman",
+    "en": "PLN, energy ministry, lenders"
+   },
+   "tenggat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a1",
+    "a27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Akses jaringan bagi pembeli energi terbarukan",
+    "en": "Grid access for renewable buyers"
+   },
+   "besar": {
+    "id": "Tidak ada jalan bagi pabrik membeli langsung; penjualan sertifikat naik cepat.",
+    "en": "Factories cannot buy directly; certificate sales are rising fast."
+   },
+   "akar": {
+    "id": "Perbedaan sikap soal pemanfaatan bersama jaringan; kekhawatiran biaya tetap pelanggan lain.",
+    "en": "Disagreement over shared grid use; concern about fixed costs for other customers."
+   },
+   "penutup": {
+    "id": "Rancang sewa jaringan dengan tarif terbuka dan batas yang melindungi pelanggan umum, lalu uji di kawasan industri.",
+    "en": "Design grid leasing with a transparent fee and safeguards, then test it in industrial estates."
+   },
+   "penanggung": {
+    "id": "DPR, ESDM, PLN",
+    "en": "Parliament, energy ministry, PLN"
+   },
+   "tenggat": {
+    "id": "Pertengahan 2027 bila RUU dilanjutkan",
+    "en": "Mid-2027 if the bill proceeds"
+   },
+   "dampak": "sedang",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a28"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rantai pasok dalam negeri",
+    "en": "Domestic supply chain"
+   },
+   "besar": {
+    "id": "Sel baterai 6,9 GWh per tahun; pemerintah menyebut pabrik itu dapat memenuhi 20 sampai 30 persen kebutuhan baterai program.",
+    "en": "6.9 GWh a year of cells; the government says the plant could meet 20 to 30 percent of programme battery demand."
+   },
+   "akar": {
+    "id": "Permintaan belum pasti dan peralatan tegangan tinggi bergantung impor atau belum terdata.",
+    "en": "Demand is uncertain and high-voltage equipment is imported or unmapped."
+   },
+   "penutup": {
+    "id": "Terbitkan jadwal pengadaan multitahun agar pabrik berani menambah kapasitas, dengan syarat kandungan lokal bertahap.",
+    "en": "Publish a multi-year procurement calendar so plants can expand, with phased local content."
+   },
+   "penanggung": {
+    "id": "Kementerian Perindustrian, ESDM, PLN",
+    "en": "Industry and energy ministries, PLN"
+   },
+   "tenggat": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a21",
+    "a30"
+   ]
+  }
+ ],
+ "peran": [
+  {
+   "pihak": "pemerintah-pusat",
+   "tugas": [
+    {
+     "id": "Sahkan revisi RUPTL dan Perpres PLTS 100 GWp beserta jaringan dan penyimpanannya.",
+     "en": "Approve the RUPTL revision and the 100 GWp solar regulation with grids and storage."
+    },
+    {
+     "id": "Terbitkan tarif jasa transmisi dan aturan peran swasta.",
+     "en": "Issue a transmission tariff and rules for private participation."
+    },
+    {
+     "id": "Selesaikan lahan dan izin koridor prioritas.",
+     "en": "Clear land and permits for priority corridors."
+    },
+    {
+     "id": "Tetapkan pembayaran jasa penyimpanan.",
+     "en": "Set payments for storage services."
+    }
+   ],
+   "ukuran": {
+    "id": "Revisi terbit, tarif terbit, dan kms beroperasi per tahun diumumkan.",
+    "en": "Revision and tariff issued; ckm commissioned published yearly."
+   },
+   "sumber": [
+    "a2",
+    "a10",
+    "a19"
+   ]
+  },
+  {
+   "pihak": "pemda",
+   "tugas": [
+    {
+     "id": "Masukkan koridor transmisi dan lokasi penyimpanan ke tata ruang.",
+     "en": "Put line corridors and storage sites into spatial plans."
+    },
+    {
+     "id": "Bantu musyawarah dan pembayaran kompensasi ruang bebas sesuai Permen ESDM 13/2025.",
+     "en": "Help consult on and pay right-of-way compensation under Ministerial Regulation 13/2025."
+    },
+    {
+     "id": "Satu pintu izin daerah untuk menara dan gardu.",
+     "en": "One-stop local permits for towers and substations."
+    }
+   ],
+   "ukuran": {
+    "id": "Waktu izin daerah per ruas dan jumlah sengketa jalur.",
+    "en": "Local permit time per section and number of corridor disputes."
+   },
+   "sumber": [
+    "a29",
+    "a6"
+   ]
+  },
+  {
+   "pihak": "bumn",
+   "tugas": [
+    {
+     "id": "PLN mengubah lelang menjadi konstruksi tepat waktu.",
+     "en": "PLN turns tenders into on-time construction."
+    },
+    {
+     "id": "Terbitkan peta daya tampung jaringan dan data listrik terbuang bulanan.",
+     "en": "Publish hosting-capacity maps and monthly curtailment data."
+    },
+    {
+     "id": "Bangun pusat kendali energi terbarukan dan skema pertahanan sistem.",
+     "en": "Build a renewable control centre and system defence schemes."
+    },
+    {
+     "id": "Lelang baterai dan selesaikan Upper Cisokan.",
+     "en": "Auction batteries and finish Upper Cisokan."
+    },
+    {
+     "id": "Siapkan koridor percontohan bersama Danantara dan investor.",
+     "en": "Prepare pilot corridors with Danantara and investors."
+    }
+   ],
+   "ukuran": {
+    "id": "Kms dan MVA beroperasi terhadap RUPTL, MWh penyimpanan beroperasi, lama padam.",
+    "en": "ckm and MVA commissioned against plan, storage MWh in operation, outage duration."
+   },
+   "sumber": [
+    "a4",
+    "a9",
+    "a27",
+    "a23"
+   ]
+  },
+  {
+   "pihak": "swasta",
+   "tugas": [
+    {
+     "id": "Mengikuti lelang surya, bayu, dan baterai dengan kontrak siap danai.",
+     "en": "Bid in solar, wind and battery auctions with bankable contracts."
+    },
+    {
+     "id": "Menawarkan modal dan kemampuan konstruksi transmisi dalam skema percontohan.",
+     "en": "Offer capital and construction capacity for transmission pilots."
+    },
+    {
+     "id": "Menambah pabrik konduktor, trafo, dan sel baterai.",
+     "en": "Expand conductor, transformer and battery cell manufacturing."
+    }
+   ],
+   "ukuran": {
+    "id": "Proyek mencapai pendanaan dan operasi sesuai jadwal.",
+    "en": "Projects reach financial close and operation on schedule."
+   },
+   "sumber": [
+    "a9",
+    "a21",
+    "a22",
+    "a30"
+   ]
+  },
+  {
+   "pihak": "lembaga-keuangan",
+   "tugas": [
+    {
+     "id": "Cairkan komitmen pinjaman lunak ke proyek jaringan dan penyimpanan yang jelas.",
+     "en": "Disburse concessional commitments into named grid and storage projects."
+    },
+    {
+     "id": "Danai penyiapan proyek transmisi.",
+     "en": "Fund transmission project preparation."
+    },
+    {
+     "id": "Rancang penjaminan untuk skema transmisi swasta.",
+     "en": "Design guarantees for private transmission."
+    }
+   ],
+   "ukuran": {
+    "id": "Persentase kebutuhan US$24 miliar yang sudah terbiayai, dari 5,5 persen.",
+    "en": "Share of the US$24 billion financed, from 5.5 percent."
+   },
+   "sumber": [
+    "a10",
+    "a12",
+    "a13",
+    "a15"
+   ]
+  },
+  {
+   "pihak": "petani-koperasi-masyarakat",
+   "tugas": [
+    {
+     "id": "Ikut musyawarah jalur dan menyampaikan keberatan sejak awal.",
+     "en": "Join corridor consultations and raise objections early."
+    },
+    {
+     "id": "Koperasi desa mengelola PLTS dan baterai lokal di daerah yang jauh dari jaringan.",
+     "en": "Village cooperatives run local solar and batteries far from the grid."
+    },
+    {
+     "id": "Menjaga ruang bebas dan melaporkan gangguan.",
+     "en": "Keep right of way clear and report faults."
+    }
+   ],
+   "ukuran": {
+    "id": "Sengketa selesai tanpa penundaan panjang; listrik desa menyala 24 jam.",
+    "en": "Disputes settled without long delays; village power available 24 hours."
+   },
+   "sumber": [
+    "a29",
+    "a37"
+   ]
+  },
+  {
+   "pihak": "perguruan-tinggi",
+   "tugas": [
+    {
+     "id": "Kaji stabilitas sistem dengan surya tinggi per pulau.",
+     "en": "Study system stability under high solar per island."
+    },
+    {
+     "id": "Didik tenaga HVDC, proteksi, dan operasi baterai.",
+     "en": "Train HVDC, protection and battery operation staff."
+    },
+    {
+     "id": "Uji terbuka model kebutuhan penyimpanan.",
+     "en": "Openly test storage-need models."
+    }
+   ],
+   "ukuran": {
+    "id": "Kajian terbit dan dipakai dalam RUPTL; jumlah lulusan bersertifikat.",
+    "en": "Studies published and used in planning; certified graduates."
+   },
+   "sumber": [
+    "a27"
+   ]
+  },
+  {
+   "pihak": "asosiasi-meti",
+   "tugas": [
+    {
+     "id": "2027: susun peta antrean proyek terbarukan yang menunggu jaringan.",
+     "en": "2027: map renewable projects waiting for grid access."
+    },
+    {
+     "id": "2027: usulkan green connection dan baterai untuk revisi RUPTL.",
+     "en": "2027: propose green connections and batteries for the RUPTL revision."
+    },
+    {
+     "id": "2028: kawal pengaturan pemakaian bersama jaringan di RUU EBET.",
+     "en": "2028: follow shared grid-use provisions in the renewables bill."
+    },
+    {
+     "id": "Minta data daya tampung dan listrik terbuang diterbitkan.",
+     "en": "Ask for hosting-capacity and curtailment data to be published."
+    }
+   ],
+   "ukuran": {
+    "id": "Peta antrean terbit 2027 dan diperbarui; usulan tercatat dalam dokumen resmi.",
+    "en": "Queue map published in 2027 and updated; proposals recorded in official documents."
+   },
+   "sumber": [
+    "a28"
+   ]
+  },
+  {
+   "pihak": "mitra-luar",
+   "tugas": [
+    {
+     "id": "Bantu kajian interkoneksi lewat Global Grids Accelerator.",
+     "en": "Support interconnection studies through the Global Grids Accelerator."
+    },
+    {
+     "id": "Sediakan pinjaman lunak dan hibah penyiapan (Bank Dunia, ADB, KfW, AFD, JICA).",
+     "en": "Provide concessional loans and preparation grants (World Bank, ADB, KfW, AFD, JICA)."
+    },
+    {
+     "id": "Alih kemampuan HVDC dan kabel laut.",
+     "en": "Transfer HVDC and subsea cable know-how."
+    }
+   ],
+   "ukuran": {
+    "id": "Kajian interkoneksi selesai dan koridor mendapat pembiayaan.",
+    "en": "Interconnection assessment completed and corridors financed."
+   },
+   "sumber": [
+    "a32",
+    "a33",
+    "a12",
+    "a16"
+   ]
+  }
+ ],
+ "peta_jalan": [
+  {
+   "fase": {
+    "id": "Fase 1: rencana dan antrean",
+    "en": "Phase 1: plan and queue"
+   },
+   "mulai": 2027,
+   "akhir": 2027,
+   "fokus": {
+    "id": "Menyelaraskan RUPTL, membuka data jaringan, dan memulai lahan koridor.",
+    "en": "Align the plan, open grid data and start corridor land work."
+   },
+   "hasil": [
+    {
+     "id": "Revisi RUPTL dan Perpres berlaku.",
+     "en": "Revised plan and solar regulation in force."
+    },
+    {
+     "id": "METI: peta antrean proyek dan usulan green connection serta baterai.",
+     "en": "METI: project queue map and green connection and battery proposal."
+    },
+    {
+     "id": "Lelang baterai pertama dengan pembayaran jasa jaringan.",
+     "en": "First battery auction with grid-service payments."
+    }
+   ],
+   "gerbang": {
+    "id": "Daftar koridor prioritas disahkan beserta sumber dana dan status lahan.",
+    "en": "Priority corridor list approved with funding and land status."
+   }
+  },
+  {
+   "fase": {
+    "id": "Fase 2: percontohan dan aturan",
+    "en": "Phase 2: pilots and rules"
+   },
+   "mulai": 2028,
+   "akhir": 2028,
+   "fokus": {
+    "id": "Uji pembiayaan swasta untuk transmisi dan aturan pemakaian jaringan.",
+    "en": "Test private transmission finance and grid-use rules."
+   },
+   "hasil": [
+    {
+     "id": "Satu atau dua koridor percontohan ditenderkan.",
+     "en": "One or two pilot corridors tendered."
+    },
+    {
+     "id": "METI: kawal pasal jaringan bersama di RUU EBET.",
+     "en": "METI: follow shared grid clauses in the renewables bill."
+    },
+    {
+     "id": "Smart grid fase 1 di 12 provinsi.",
+     "en": "Smart grid phase 1 in 12 provinces."
+    }
+   ],
+   "gerbang": {
+    "id": "Laju transmisi sedikitnya 4.000 kms setahun dan tarif jasa transmisi terbit (usulan kajian ini).",
+    "en": "Lines at 4,000 ckm a year or more and a transmission tariff issued (this study's proposal)."
+   }
+  },
+  {
+   "fase": {
+    "id": "Fase 3: koridor besar",
+    "en": "Phase 3: major corridors"
+   },
+   "mulai": 2029,
+   "akhir": 2031,
+   "fokus": {
+    "id": "Membangun interkoneksi Sumatra-Jawa, Sumatra-Batam, dan tulang punggung Kalimantan.",
+    "en": "Build Sumatra-Java, Sumatra-Batam and the Kalimantan backbone."
+   },
+   "hasil": [
+    {
+     "id": "Interkoneksi 2031 beroperasi sesuai RUPTL.",
+     "en": "2031 links in operation per plan."
+    },
+    {
+     "id": "Upper Cisokan dan baterai skala besar beroperasi.",
+     "en": "Upper Cisokan and large batteries operating."
+    }
+   ],
+   "gerbang": {
+    "id": "Koridor lulus uji operasi dan listrik terbuang terukur terbuka.",
+    "en": "Corridors pass commissioning and curtailment is publicly measured."
+   }
+  },
+  {
+   "fase": {
+    "id": "Fase 4: integrasi penuh",
+    "en": "Phase 4: full integration"
+   },
+   "mulai": 2032,
+   "akhir": 2034,
+   "fokus": {
+    "id": "Menuntaskan 47.758 kms, 10,3 GW penyimpanan, dan smart grid di seluruh provinsi.",
+    "en": "Complete 47,758 ckm, 10.3 GW of storage and smart grid in all provinces."
+   },
+   "hasil": [
+    {
+     "id": "Target RUPTL transmisi dan penyimpanan tercapai.",
+     "en": "RUPTL line and storage targets met."
+    },
+    {
+     "id": "Kajian lanjutan untuk surya di atas RUPTL.",
+     "en": "Follow-up study for solar beyond the plan."
+    }
+   ],
+   "gerbang": {
+    "id": "Evaluasi terbuka capaian terhadap RUPTL.",
+    "en": "Public review of delivery against the plan."
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "nama": {
+    "id": "Lahan dan izin menunda koridor",
+    "en": "Land and permits delay corridors"
+   },
+   "peluang": 5,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Selesaikan lahan sebelum lelang, musyawarah dini, kompensasi jelas.",
+    "en": "Clear land before tender, consult early, pay clearly."
+   },
+   "sumber": [
+    "a6",
+    "a29"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Dana transmisi tidak cukup",
+    "en": "Transmission funding falls short"
+   },
+   "peluang": 4,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Tarif jasa transmisi, pinjaman lunak, percontohan swasta, urutkan koridor bernilai tertinggi.",
+    "en": "Tariff, concessional loans, private pilots, sequence the highest-value corridors."
+   },
+   "sumber": [
+    "a10",
+    "a11"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Surya tumbuh lebih cepat daripada jaringan dan baterai sehingga listrik terbuang",
+    "en": "Solar outpaces grid and batteries, causing curtailment"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Peta daya tampung, baterai satu titik sambung dengan surya, sambungan bersyarat.",
+    "en": "Hosting maps, co-located batteries, non-firm connections."
+   },
+   "sumber": [
+    "a17",
+    "a31",
+    "a19"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pemadaman luas berulang",
+    "en": "Repeat wide-area blackout"
+   },
+   "peluang": 3,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Audit independen, skema pertahanan, jalur ganda, cadangan cepat.",
+    "en": "Independent audit, defence schemes, parallel paths, fast reserves."
+   },
+   "sumber": [
+    "a25"
+   ]
+  },
+  {
+   "nama": {
+    "id": "PLTA pompa terlambat akibat geologi",
+    "en": "Pumped hydro delayed by geology"
+   },
+   "peluang": 4,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Kaji ulang lereng dan siapkan baterai sebagai pengganti sementara.",
+    "en": "Reassess slopes and use batteries as interim cover."
+   },
+   "sumber": [
+    "a24",
+    "a23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Harga baterai dan bahan baku naik, kurs melemah",
+    "en": "Battery and input prices rise, currency weakens"
+   },
+   "peluang": 3,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Kontrak bertahap dengan indeks harga, jadwal pengadaan multitahun, lindung nilai.",
+    "en": "Indexed staged contracts, multi-year calendar, hedging."
+   },
+   "sumber": [
+    "a36",
+    "a30"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kebijakan berubah atau tertunda",
+    "en": "Policy shifts or stalls"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Kunci koridor yang tetap berguna di semua skenario pembangkit.",
+    "en": "Lock in corridors that pay off under any generation mix."
+   },
+   "sumber": [
+    "a2",
+    "a3",
+    "a28"
+   ]
+  }
+ ],
+ "model": {
+  "param": {
+   "tahun_awal": {
+    "nilai": 2026,
+    "min": 2026,
+    "maks": 2026,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tahun dasar: data terkini per 25 Desember 2026; penambahan dihitung mulai 2027.",
+     "en": "Base year: latest data as of 25 December 2026; additions counted from 2027."
+    },
+    "sumber": []
+   },
+   "tahun_target": {
+    "nilai": 2034,
+    "min": 2034,
+    "maks": 2034,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Tahun akhir RUPTL.",
+     "en": "Final year of the RUPTL."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "transmisi_target_km": {
+    "nilai": 43620,
+    "min": 40000,
+    "maks": 47758,
+    "satuan": {
+     "id": "kilometer sirkuit",
+     "en": "circuit kilometres"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Sisa target: 47.758 kms RUPTL 2025-2034 dikurangi prognosis 4.138 kms yang beroperasi 2025-2026. Dibandingkan dengan penambahan 2027-2034.",
+     "en": "Remaining target: 47,758 ckm in RUPTL 2025-2034 less the 4,138 ckm forecast for 2025-2026. Compare with 2027-2034 additions."
+    },
+    "sumber": [
+     "a1",
+     "a4"
+    ]
+   },
+   "bangun_awal_km_tahun": {
+    "nilai": 2069,
+    "min": 900,
+    "maks": 3300,
+    "satuan": {
+     "id": "kms per tahun",
+     "en": "ckm per year"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Rata-rata 2025-2026 (4.138/2). Ditjen Gatrik mencatat 3.241 kms pada 2025, PLN menyebut angka lain yang lebih rendah; rata-rata 2015-2024 sekitar 3.300.",
+     "en": "2025-2026 average (4,138/2). The directorate recorded 3,241 ckm for 2025, PLN figures differ; the 2015-2024 average is about 3,300."
+    },
+    "sumber": [
+     "a4",
+     "a6",
+     "a1"
+    ]
+   },
+   "pertumbuhan_bangun": {
+    "nilai": 0.12,
+    "min": 0,
+    "maks": 0.35,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kenaikan laju bangun per tahun; tidak ada sumber. Batas atas mencerminkan lelang 7.022 kms yang sudah berjalan.",
+     "en": "Yearly growth of build rate; no source. Upper bound reflects the 7,022 ckm already tendered."
+    },
+    "sumber": [
+     "a4"
+    ]
+   },
+   "bangun_maks_km_tahun": {
+    "nilai": 4800,
+    "min": 3300,
+    "maks": 8800,
+    "satuan": {
+     "id": "kms per tahun",
+     "en": "ckm per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Batas kemampuan tahunan. Minimum kira-kira rata-rata historis; maksimum rencana RUPTL satu tahun (8.756 kms pada 2025) yang ternyata tidak tercapai.",
+     "en": "Annual execution ceiling. Minimum near the historical average; maximum is the largest planned year (8,756 ckm in 2025), which was missed."
+    },
+    "sumber": [
+     "a1",
+     "a6"
+    ]
+   },
+   "capex_usd_juta_km": {
+    "nilai": 0.5,
+    "min": 0.4,
+    "maks": 0.9,
+    "satuan": {
+     "id": "juta dolar AS per kms",
+     "en": "million US dollars per ckm"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "US$24 miliar dibagi 47.758 kms, sudah termasuk gardu induk. Tabel RUPTL dalam rupiah memberi angka sedikit lebih rendah (sekitar 0,45). Koridor laut HVDC lebih mahal.",
+     "en": "US$24 billion over 47,758 ckm, substations included. The rupiah table gives slightly less (about 0.45). Subsea HVDC costs more."
+    },
+    "sumber": [
+     "a2",
+     "a1"
+    ]
+   },
+   "simpan_awal_gw": {
+    "nilai": 0.05,
+    "min": 0,
+    "maks": 0.3,
+    "satuan": {
+     "id": "GW",
+     "en": "GW"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tidak ada angka resmi total baterai jaringan beroperasi. IESR mencatat 14,2 MWh di IKN, disebut menggandakan total terpasang PLN; PLTA pompa belum jadi. Nilai dibulatkan sebagai perkiraan.",
+     "en": "No official total of operating grid batteries. IESR records 14.2 MWh at the new capital, described as doubling PLN's installed total; pumped hydro is unfinished. The value is a rounded estimate."
+    },
+    "sumber": [
+     "a42",
+     "a23"
+    ]
+   },
+   "simpan_target_gw": {
+    "nilai": 10.3,
+    "min": 10.3,
+    "maks": 33,
+    "satuan": {
+     "id": "GW",
+     "en": "GW"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "RUPTL: 6 GW baterai dan 4,3 GW PLTA pompa. Batas atas mengacu pada rencana tahap awal PLTS 100 GW (BESS 33 GW menurut Wamen ESDM; satuannya tidak pasti).",
+     "en": "RUPTL: 6 GW batteries and 4.3 GW pumped hydro. Upper bound reflects the 33 GW BESS cited for the first solar stage (unit uncertain)."
+    },
+    "sumber": [
+     "a1",
+     "a20",
+     "a40"
+    ]
+   },
+   "tambah_simpan_gw_tahun": {
+    "nilai": 0.25,
+    "min": 0.05,
+    "maks": 1.0,
+    "satuan": {
+     "id": "GW per tahun",
+     "en": "GW per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Laju awal penambahan penyimpanan; proyek yang terkontrak masih puluhan MWh.",
+     "en": "Starting storage additions; contracted projects are still tens of MWh."
+    },
+    "sumber": [
+     "a22"
+    ]
+   },
+   "pertumbuhan_simpan": {
+    "nilai": 0.3,
+    "min": 0,
+    "maks": 0.7,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pertumbuhan laju tambah per tahun; belum ada rekam jejak.",
+     "en": "Yearly growth of additions; no track record."
+    },
+    "sumber": [
+     "a17"
+    ]
+   },
+   "simpan_maks_gw_tahun": {
+    "nilai": 1.2,
+    "min": 0.3,
+    "maks": 3.0,
+    "satuan": {
+     "id": "GW per tahun",
+     "en": "GW per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "RUPTL menjadwalkan baterai paling banyak 1,25 GW dalam satu tahun dan PLTA pompa sampai 1,5 GW.",
+     "en": "RUPTL schedules at most 1.25 GW of batteries and 1.5 GW of pumped hydro in one year."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "jam_simpan": {
+    "nilai": 4.5,
+    "min": 2,
+    "maks": 6,
+    "satuan": {
+     "id": "jam",
+     "en": "hours"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "27 GWh untuk 6 GW baterai.",
+     "en": "27 GWh for 6 GW of batteries."
+    },
+    "sumber": [
+     "a20"
+    ]
+   },
+   "capex_baterai_usd_kwh": {
+    "nilai": 150,
+    "min": 109,
+    "maks": 300,
+    "satuan": {
+     "id": "dolar AS per kWh",
+     "en": "US dollars per kWh"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Rata-rata dunia sistem siap pakai US$109 (India US$124) menurut BNEF 2026; ditambah premi kepulauan dan sambungan. PLTA pompa tidak dimodelkan terpisah.",
+     "en": "BNEF 2026 global turnkey average is US$109 (India US$124); plus an archipelago and connection premium. Pumped hydro is not modelled separately."
+    },
+    "sumber": [
+     "a36"
+    ]
+   },
+   "terbarukan_awal_gw": {
+    "nilai": 17.8,
+    "min": 16.32,
+    "maks": 17.9,
+    "satuan": {
+     "id": "GW",
+     "en": "GW"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Pernyataan Wakil Menteri ESDM Desember 2026; data September 16,32 GW.",
+     "en": "Vice minister's December 2026 figure; September data showed 16.32 GW."
+    },
+    "sumber": [
+     "a37",
+     "a38"
+    ]
+   },
+   "terbarukan_target_gw": {
+    "nilai": 57.4,
+    "min": 50,
+    "maks": 120,
+    "satuan": {
+     "id": "GW",
+     "en": "GW"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "14,8 GW awal (angka 2024 dibaca dari deret ESDM) ditambah 42,6 GW RUPTL. Batas atas bila PLTS 100 GW masuk.",
+     "en": "14.8 GW base (2024, read from the ministry's series) plus 42.6 GW in RUPTL. Upper bound if 100 GW solar is included."
+    },
+    "sumber": [
+     "a1",
+     "a38"
+    ]
+   },
+   "tambah_terbarukan_gw_tahun": {
+    "nilai": 1.5,
+    "min": 1.0,
+    "maks": 4,
+    "satuan": {
+     "id": "GW per tahun",
+     "en": "GW per year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Kapasitas naik dari 12 GW (2021) ke 17,8 GW (2026), sekitar 1,2 GW per tahun; nilai dasar sedikit lebih tinggi karena kontrak baru.",
+     "en": "Capacity rose from 12 GW (2021) to 17.8 GW (2026), about 1.2 GW a year; base slightly higher given new contracts."
+    },
+    "sumber": [
+     "a38",
+     "a37"
+    ]
+   },
+   "pertumbuhan_terbarukan": {
+    "nilai": 0.2,
+    "min": 0,
+    "maks": 0.45,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pertumbuhan laju tambah per tahun.",
+     "en": "Yearly growth of additions."
+    },
+    "sumber": []
+   },
+   "km_per_gw_terbarukan": {
+    "nilai": 1121,
+    "min": 600,
+    "maks": 1400,
+    "satuan": {
+     "id": "kms per GW",
+     "en": "ckm per GW"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "47.758 kms dibagi 42,6 GW. Perbandingan kasar: sebagian transmisi melayani beban, bukan energi terbarukan.",
+     "en": "47,758 ckm over 42.6 GW. Rough ratio: some lines serve demand, not renewables."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "faktor_kapasitas_terbarukan": {
+    "nilai": 0.36,
+    "min": 0.17,
+    "maks": 0.45,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Perkiraan tertimbang bauran RUPTL (air, surya, bayu, panas bumi) dengan faktor kapasitas umum. Turun mendekati 0,17 bila didominasi surya.",
+     "en": "Estimate weighted over the RUPTL mix with typical capacity factors. Falls towards 0.17 if solar dominates."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "pangsa_terbuang_bila_kurang": {
+    "nilai": 0.3,
+    "min": 0.1,
+    "maks": 0.6,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Bagian produksi dari kapasitas yang tidak tertampung jaringan yang akhirnya terbuang; tidak ada data listrik terbuang Indonesia.",
+     "en": "Share of output from capacity beyond grid support that is curtailed; no Indonesian curtailment data."
+    },
+    "sumber": []
+   },
+   "kurs_rp_usd": {
+    "nilai": 18429,
+    "min": 17500,
+    "maks": 19500,
+    "satuan": {
+     "id": "rupiah per dolar AS",
+     "en": "rupiah per US dollar"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Kurs acuan 24 Desember 2026.",
+     "en": "Reference rate on 24 December 2026."
+    },
+    "sumber": [
+     "a39"
+    ]
+   }
+  },
+  "skenario": [
+   {
+    "id": "tren",
+    "nama": {
+     "id": "Laju sekarang",
+     "en": "Current pace"
+    },
+    "cerita": {
+     "id": "Transmisi bertahan sekitar 2.069 kms per tahun, penyimpanan merayap, dan energi terbarukan bertambah seperti lima tahun terakhir. Semua target 2034 meleset jauh.",
+     "en": "Lines stay near 2,069 ckm a year, storage crawls and renewables grow as in the past five years. All 2034 targets are badly missed."
+    },
+    "ubah": {
+     "pertumbuhan_bangun": 0,
+     "bangun_maks_km_tahun": 3300,
+     "tambah_simpan_gw_tahun": 0.1,
+     "pertumbuhan_simpan": 0.1,
+     "simpan_maks_gw_tahun": 0.3,
+     "tambah_terbarukan_gw_tahun": 1.2,
+     "pertumbuhan_terbarukan": 0.03
+    }
+   },
+   {
+    "id": "dasar",
+    "nama": {
+     "id": "Perbaikan bertahap",
+     "en": "Gradual improvement"
+    },
+    "cerita": {
+     "id": "Lelang 2026 menjadi konstruksi, lahan membaik, dan baterai mulai dilelang rutin. Transmisi naik ke sekitar 4.600 kms per tahun pada 2034 tetapi target 2034 belum tercapai.",
+     "en": "2026 tenders turn into construction, land handling improves and battery auctions become routine. Lines rise to about 4,600 ckm a year by 2034 but the 2034 target is still missed."
+    },
+    "ubah": {
+     "pertumbuhan_bangun": 0.12,
+     "bangun_maks_km_tahun": 4800,
+     "tambah_simpan_gw_tahun": 0.25,
+     "pertumbuhan_simpan": 0.15,
+     "simpan_maks_gw_tahun": 1.2,
+     "tambah_terbarukan_gw_tahun": 1.5,
+     "pertumbuhan_terbarukan": 0.1
+    }
+   },
+   {
+    "id": "cepat",
+    "nama": {
+     "id": "Dipercepat",
+     "en": "Accelerated"
+    },
+    "cerita": {
+     "id": "Transmisi swasta percontohan berjalan 2028, tim lahan bekerja, dan kontrak membayar jasa baterai. Transmisi dan penyimpanan masih di bawah target 2034 dan baru menyusul sesudahnya.",
+     "en": "Private transmission pilots run in 2028, a land team works and contracts pay battery services. Lines and storage still fall short of the 2034 targets and catch up later."
+    },
+    "ubah": {
+     "pertumbuhan_bangun": 0.22,
+     "bangun_maks_km_tahun": 6500,
+     "tambah_simpan_gw_tahun": 0.4,
+     "pertumbuhan_simpan": 0.2,
+     "simpan_maks_gw_tahun": 1.8,
+     "tambah_terbarukan_gw_tahun": 2.0,
+     "pertumbuhan_terbarukan": 0.15
+    }
+   },
+   {
+    "id": "target",
+    "nama": {
+     "id": "Target tepat waktu",
+     "en": "On-time target"
+    },
+    "cerita": {
+     "id": "Laju transmisi naik cepat sampai sekitar 8.800 kms per tahun pada 2033, setara tahun tersibuk di rencana RUPTL; penyimpanan naik sampai 2,5 GW per tahun dan energi terbarukan sampai sekitar 7,5 GW per tahun. Ketiga target 2034 tercapai, tetapi ini menuntut dana swasta, lahan yang selesai lebih dulu, dan pasokan peralatan yang terjamin.",
+     "en": "Line building climbs to about 8,800 ckm a year by 2033, on par with the busiest year in the RUPTL plan; storage rises to 2.5 GW a year and renewables to about 7.5 GW a year. All three 2034 targets are met, but this needs private money, land cleared in advance and secured equipment supply."
+    },
+    "ubah": {
+     "pertumbuhan_bangun": 0.3,
+     "bangun_maks_km_tahun": 8800,
+     "tambah_simpan_gw_tahun": 0.5,
+     "pertumbuhan_simpan": 0.3,
+     "simpan_maks_gw_tahun": 2.5,
+     "tambah_terbarukan_gw_tahun": 2.5,
+     "pertumbuhan_terbarukan": 0.2
+    }
+   }
+  ]
+ },
+ "celah": [
+  {
+   "id": "Kapasitas baterai jaringan yang sudah beroperasi tidak ditemukan dari sumber resmi.",
+   "en": "No official figure for operating grid battery capacity."
+  },
+  {
+   "id": "Realisasi transmisi 2025 bertentangan: 3.241 kms (Ditjen Gatrik, lewat media) lawan 2.317 kms (PLN, lewat media). Model memakai rata-rata 2025-2026 dari paparan PLN di DPR.",
+   "en": "2025 line additions conflict: 3,241 ckm (directorate) versus 2,317 ckm (PLN), both via media. The model uses PLN's 2025-2026 average."
+  },
+  {
+   "id": "Angka 4.138 kms disebut prognosis akhir 2026 oleh Kontan dan realisasi oleh CNBC Indonesia; realisasi akhir 2026 belum terbit.",
+   "en": "4,138 ckm is called a forecast by one outlet and actual by another; year-end actuals are not out."
+  },
+  {
+   "id": "Revisi RUPTL dan Perpres PLTS 100 GWp belum terbukti disahkan per 25 Desember 2026; kabar terbaru (22 Desember) menyebut Perpres masih disusun.",
+   "en": "Neither the RUPTL revision nor the solar regulation is shown as approved as of 25 December 2026; the latest report (22 December) says the regulation is still being drafted."
+  },
+  {
+   "id": "Data listrik terbuang dan daya tampung jaringan Indonesia tidak diterbitkan; pangsa terbuang adalah asumsi.",
+   "en": "No published curtailment or hosting-capacity data; the curtailment share is an assumption."
+  },
+  {
+   "id": "Jumlah meter pintar terpasang dan capaian smart grid terkini tidak ditemukan dari sumber yang konsisten.",
+   "en": "No consistent current figure for smart meters or smart grid progress."
+  },
+  {
+   "id": "Laporan IEEFA tentang pembiayaan transmisi, Statistik PLN 2025, paparan RUPTL di situs Gatrik, dan laman berita UNFCCC tidak dapat dibuka; angkanya tidak dipakai.",
+   "en": "The IEEFA transmission report, PLN Statistics 2025, the RUPTL slides and the UNFCCC news page could not be opened; their figures are not used."
+  },
+  {
+   "id": "Global Grids Accelerator diluncurkan Sekretaris Jenderal PBB di New York pada 23 September 2026 dan masuk tahap pelaksanaan di COP31; bukan keputusan perundingan COP31. Komitmen listrik 35 persen bersifat sukarela.",
+   "en": "The Global Grids Accelerator was launched by the UN chief in New York and moved to delivery at COP31; it is not a negotiated COP31 decision."
+  },
+  {
+   "id": "Teks RUPTL dibaca dari salinan teks dokumen resmi yang sudah diunduh lebih dulu di mesin ini, bukan diunduh ulang.",
+   "en": "The RUPTL text was read from an earlier local text copy of the official document, not downloaded again."
+  },
+  {
+   "id": "Tautan kurs adalah alamat layanan Frankfurter untuk tanggal itu; nilainya diambil dari data platform, lamannya tidak dibuka ulang.",
+   "en": "The exchange rate comes from platform data; the Frankfurter link was not reopened."
+  },
+  {
+   "id": "Menurut Carbon Brief, teks keputusan penutup COP31 ditolak dan tidak disahkan; tidak ditemukan keputusan perundingan tentang jaringan atau penyimpanan.",
+   "en": "Per Carbon Brief the COP31 cover decision was rejected; no negotiated decision on grids or storage was found."
+  },
+  {
+   "id": "Dengan rumus kajian, energi terbarukan yang tertahan jaringan bernilai nol di skenario tren, dasar, dan cepat karena pembangkit diasumsikan tumbuh lebih lambat daripada jalur; ini sifat model, bukan bukti bahwa jaringan tidak menghambat.",
+   "en": "With the study formula, renewables held back by the grid are zero in the trend, base and fast scenarios because generation is assumed to grow more slowly than lines; this is a property of the model, not evidence that the grid is no constraint."
+  }
+ ],
+ "sumber": {
+  "a1": {
+   "judul": "RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025",
+   "penerbit": "PT PLN (Persero), disahkan Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "a2": {
+   "judul": "PLN sebut materi revisi RUPTL sudah diserahkan ke Menteri ESDM",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-10",
+   "url": "https://wartaekonomi.co.id/read646798/pln-sebut-materi-revisi-ruptl-sudah-diserahkan-ke-bahlil-plts-100-gw-masuk-di-dalamnya"
+  },
+  "a3": {
+   "judul": "Revisi RUPTL ditargetkan rampung akhir 2026",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-13",
+   "url": "https://wartaekonomi.co.id/read647798/revisi-ruptl-ditargetkan-rampung-akhir-2026-sejumlah-pltu-bakal-beralih-ke-gas"
+  },
+  "a4": {
+   "judul": "Progres RUPTL PLN 2025-2034: 40% masuk tahap eksekusi",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-07-02",
+   "url": "https://industri.kontan.co.id/news/progres-ruptl-pln-2025-2034-40-masuk-tahap-eksekusi-143-proyek-sudah-beroperasi"
+  },
+  "a5": {
+   "judul": "40% proyek ketenagalistrikan di RUPTL 2025-2034 mulai dieksekusi",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-07-02",
+   "url": "https://www.cnbcindonesia.com/news/20260702184629-4-747653/40-proyek-ketenagalistrikan-di-ruptl-2025-2034-mulai-dieksekusi"
+  },
+  "a6": {
+   "judul": "Realisasi jaringan transmisi 2025 hanya 37% dari target RUPTL (mengutip Ditjen Gatrik)",
+   "penerbit": "Info Malang Raya",
+   "tahun": 2026,
+   "tanggal": "2026-07-09",
+   "url": "https://infomalangraya.com/realisasi-jaringan-transmisi-2025-hanya-37-dari-target-ruptl/"
+  },
+  "a7": {
+   "judul": "PLN bangun jaringan transmisi 2.068 kms",
+   "penerbit": "SuaraBaru",
+   "tahun": 2026,
+   "tanggal": "2026-12-13",
+   "url": "https://suarabaru.id/2026/12/13/pln-bangun-jaringan-transmisi-2-068-kms-kejagung-dampingi-aspek-hukum-proyek-strategis"
+  },
+  "a8": {
+   "judul": "Kebut realisasi RUPTL, PLN kembali teken 11 kontrak strategis",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261224120205-625-1442612/kebut-realisasi-ruptl-pln-kembali-teken-11-kontrak-strategis"
+  },
+  "a9": {
+   "judul": "PLN buka peluang swasta bangun transmisi antarpulau",
+   "penerbit": "Infobanknews",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://infobanknews.com/pln-buka-peluang-swasta-bangun-transmisi-listrik-antarpulau-ini-skemanya"
+  },
+  "a10": {
+   "judul": "CPI kenalkan model Perusahaan Transmisi Independen",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-10-14",
+   "url": "https://www.cnbcindonesia.com/news/20261014165616-4-776229/cpi-kenalkan-model-perusahaan-transmisi-independen-simak-tujuannya"
+  },
+  "a11": {
+   "judul": "Indonesia faces energy transition funding gap as IESR flags barriers to investment",
+   "penerbit": "tanahair.net",
+   "tahun": 2026,
+   "tanggal": "2026-12-02",
+   "url": "https://tanahair.net/indonesia-faces-energy-transition-funding-gap-as-iesr-flags-barriers-to-investment/"
+  },
+  "a12": {
+   "judul": "PLN kunci pembiayaan hijau US$2,94 miliar di sela COP31",
+   "penerbit": "Dunia Energi",
+   "tahun": 2026,
+   "tanggal": "2026-11-20",
+   "url": "https://www.dunia-energi.com/disela-cop31-pln-kunci-pembiayaan-hijau-us294-miliar-untuk-transisi-energi/"
+  },
+  "a13": {
+   "judul": "PLN amankan komitmen pendanaan hijau US$2,94 miliar",
+   "penerbit": "Investor Daily",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://investor.id/business/465410/pln-amankan-komitmen-pendanaan-hijau-us-294-miliar-di-cop31-antalya"
+  },
+  "a14": {
+   "judul": "ADB approves US$470 million loan to accelerate Indonesia's clean energy transition",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2025,
+   "tanggal": "2025-11-19",
+   "url": "https://ecobiz.asia/adb-approves-us-470-million-loan-to-accelerate-indonesias-clean-energy-transition/"
+  },
+  "a15": {
+   "judul": "Menggalang pembiayaan global di balik proyek super grid hijau PLN",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-04",
+   "url": "https://katadata.co.id/berita/energi/6b12ad5e97651/menggalang-pembiayaan-global-di-balik-proyek-super-grid-hijau-pln"
+  },
+  "a16": {
+   "judul": "Inggris disebut siap biayai proyek transmisi Sumatra-Jawa",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-26",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261125181044-532-1431482/inggris-disebut-siap-biayai-proyek-transmisi-listrik-sumatra-jawa"
+  },
+  "a17": {
+   "judul": "PLN tawarkan 22 proyek PLTS dan BESS di New Asia Forum 2026",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261207123956-625-1435827/pln-tawarkan-22-proyek-plts-dan-bess-di-new-asia-forum-2026"
+  },
+  "a18": {
+   "judul": "Perpres segera terbit, ESDM siapkan lelang PLTS 100 GWp",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://www.cnbcindonesia.com/news/20261210160041-4-792984/perpres-segera-terbit-esdm-siapkan-lelang-plts-100-gwp"
+  },
+  "a19": {
+   "judul": "Perpres PLTS 100 GWp hampir rampung",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://wartaekonomi.co.id/read653903/perpres-plts-100-gwp-hampir-rampung-bangun-plts-atap-tak-lagi-dibatasi"
+  },
+  "a20": {
+   "judul": "PLTS dan BESS bakal jadi andalan PLN capai target RUPTL",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-04-14",
+   "url": "https://industri.kontan.co.id/news/plts-dan-bess-bakal-jadi-andalan-pln-capai-target-ruptl-hingga-dedieselisasi"
+  },
+  "a21": {
+   "judul": "Pabrik baterai Karawang (CATIB) diresmikan",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://www.cnbcindonesia.com/news/20261209154324-4-792455/ri-bisa-hemat-300000-kilo-liter-bbm-gegara-proyek-baterai-ev-karawang"
+  },
+  "a22": {
+   "judul": "Vena Energy and PLN sign PPAs for 130 MW wind and 43 MWh BESS",
+   "penerbit": "SolarQuarter",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://solarquarter.com/2026/12/09/vena-energy-and-pln-sign-ppas-for-130-mw-wind-and-43-mwh-bess-projects-in-indonesia/"
+  },
+  "a23": {
+   "judul": "PLTA Upper Cisokan bangun infrastruktur di Bandung Barat dan Cianjur",
+   "penerbit": "Jabar News",
+   "tahun": 2026,
+   "tanggal": "2026-08-10",
+   "url": "https://www.jabarnews.com/daerah/plta-upper-cisokan-infrastruktur-pln-bandung-barat-cianjur/"
+  },
+  "a24": {
+   "judul": "Landslide halts Upper Cisokan pumped storage project",
+   "penerbit": "Petromindo",
+   "tahun": 2026,
+   "tanggal": "2026-05-04",
+   "url": "https://www.petromindo.com/news/article/landslide-halts-upper-cisokan-pumped-storage-project"
+  },
+  "a25": {
+   "judul": "Wamen ESDM ungkap penyebab blackout Sumatera",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-05-25",
+   "url": "https://money.kompas.com/read/2026/05/25/170015826/wamen-esdm-ungkap-penyebab-blackout-sumatera-jaringan-transmisi-tersambar"
+  },
+  "a26": {
+   "judul": "Daya mampu PLTA Sulawesi bagian selatan anjlok 600 MW",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-15",
+   "url": "https://katadata.co.id/berita/energi/6aa8d15145207/pasokan-listrik-tertekan-daya-mampu-plta-sulawesi-bagian-selatan-anjlok-600-mw"
+  },
+  "a27": {
+   "judul": "PLN targetkan smart grid bertahap hingga 2033",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-05-28",
+   "url": "https://listrikindonesia.com/detail/20187/pln-targetkan-smart-grid-selesai-bertahap-hingga-2033-ini-peta-jalannya"
+  },
+  "a28": {
+   "judul": "RUU EBET and power wheeling: why the bill is still not law in 2026",
+   "penerbit": "Satu Energy",
+   "tahun": 2026,
+   "tanggal": "2026-11-10",
+   "url": "https://satuenergy.com/insights/ebet-bill-power-wheeling/"
+  },
+  "a29": {
+   "judul": "PLN rampungkan kompensasi ROW SUTT Kubu-Amlapura (merujuk Permen ESDM 13/2025)",
+   "penerbit": "Indonesiapers",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://indonesiapers.com/news-8546-prinsip-gcg-diterapkan-pln-rampungkan-kompensasi-row-sutt-kubuamlapura-di-karangasem-seluruhnya"
+  },
+  "a30": {
+   "judul": "Prospek bisnis kabel bakal ditopang sektor ketenagalistrikan",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-04-06",
+   "url": "https://industri.kontan.co.id/news/prospek-bisnis-kabel-bakal-ditopang-sektor-ketenagalistrikan"
+  },
+  "a31": {
+   "judul": "Electricity 2026: Grids",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://www.iea.org/reports/electricity-2026/grids"
+  },
+  "a32": {
+   "judul": "UN Secretary-General launches Global Grids Accelerator",
+   "penerbit": "UNOPS",
+   "tahun": 2026,
+   "tanggal": "2026-09-23",
+   "url": "https://www.unops.org/news-and-stories/news/un-secretary-general-launches-global-grids-accelerator-to-power-growth-and-clean-energy-in-africa-and-south-east-asia"
+  },
+  "a33": {
+   "judul": "Indonesia joins global rooftop solar push promoted at COP31",
+   "penerbit": "Energy Tracker Asia",
+   "tahun": 2026,
+   "tanggal": "2026-11-16",
+   "url": "https://energytracker.asia/indonesia-joins-global-rooftop-solar-push-promoted-at-cop31/"
+  },
+  "a36": {
+   "judul": "Energy Storage System Cost Survey 2026",
+   "penerbit": "BloombergNEF",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://about.bnef.com/insights/commodities/energy-storage-costs-2026/"
+  },
+  "a37": {
+   "judul": "ESDM: potensi energi terbarukan 3.687 GW, termanfaatkan 17,8 GW",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-15",
+   "url": "https://www.cnbcindonesia.com/news/20261215133633-4-794353/ri-ternyata-kaya-raya-energi-hijau-ini-datanya"
+  },
+  "a38": {
+   "judul": "ESDM sebut kapasitas terpasang energi terbarukan terus meningkat",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-02",
+   "url": "https://www.cnnindonesia.com/ekonomi/20260902111603-85-1399070/esdm-sebut-kapasitas-terpasang-ebt-ri-terus-meningkat"
+  },
+  "a39": {
+   "judul": "Kurs acuan USD/IDR 24 Desember 2026 (lewat Frankfurter)",
+   "penerbit": "Bank Sentral Eropa",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://api.frankfurter.app/2026-12-24?from=USD&to=IDR"
+  },
+  "a40": {
+   "judul": "Pemerintah siapkan BESS 33 GW untuk tahap awal PLTS 100 GW",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-06-02",
+   "url": "https://money.kompas.com/read/2026/06/02/201000126/plts-100-gw-dikebut-pemerintah-siapkan-baterai-penyimpanan-energi-33-gw"
+  },
+  "a41": {
+   "judul": "Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
+  },
+  "a42": {
+   "judul": "Indonesia Energy Transition Outlook 2026",
+   "penerbit": "IESR",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://iesr.or.id/wp-content/uploads/2025/11/Indonesia-Energy-Transition-Outlook-IETO-2026-IESR.pdf"
+  },
+  "a43": {
+   "judul": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
+   "penerbit": "Carbon Brief",
+   "tahun": 2026,
+   "tanggal": "2026-11-23",
+   "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-"
+  }
+ }
+}

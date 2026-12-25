@@ -1,0 +1,1705 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Tiongkok",
+    "en": "China"
+   },
+   "iso2": "cn",
+   "program": {
+    "id": "Tulang punggung transmisi tegangan sangat tinggi (UHV) dan penyimpanan jenis baru",
+    "en": "Ultra-high-voltage (UHV) backbone and new-type storage"
+   },
+   "mulai": {
+    "id": "Rentang yang ditelaah 2016 sampai 2026",
+    "en": "Period reviewed: 2016 to 2026"
+   },
+   "hasil": {
+    "id": "43 proyek UHV beroperasi dengan kapasitas lintas wilayah di atas 380 GW. Jalur Shaanxi-Anhui 800 kV diresmikan Juni 2026. Penyimpanan jenis baru 153 GW pada akhir Juni 2026.",
+    "en": "43 UHV projects in operation with more than 380 GW of cross-regional capacity. The 800 kV Shaanxi-Anhui link opened in June 2026. New-type storage reached 153 GW at end-June 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Proyek UHV beroperasi",
+      "en": "UHV projects commissioned"
+     },
+     "nilai": 43,
+     "satuan": {
+      "id": "proyek",
+      "en": "projects"
+     },
+     "tahun": 2026,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Kapasitas transmisi lintas wilayah",
+      "en": "Cross-regional transfer capacity"
+     },
+     "nilai": 380,
+     "satuan": {
+      "id": "GW (lebih dari)",
+      "en": "GW (more than)"
+     },
+     "tahun": 2026,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Penyimpanan jenis baru",
+      "en": "New-type storage"
+     },
+     "nilai": 153,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2026,
+     "sumber": "b5"
+    },
+    {
+     "label": {
+      "id": "Porsi angin dan surya pada daya yang dikirim lewat UHVDC",
+      "en": "Wind and solar share of power carried on UHVDC"
+     },
+     "nilai": 20,
+     "satuan": {
+      "id": "% (kira-kira)",
+      "en": "% (about)"
+     },
+     "tahun": 2026,
+     "sumber": "b7"
+    }
+   ],
+   "deret": [
+    [
+     2020,
+     3
+    ],
+    [
+     2025,
+     136
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW penyimpanan jenis baru, akhir tahun",
+    "en": "GW of new-type storage, year end"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Perencanaan pusat lima tahunan yang menyatukan basis pembangkit, jalur, dan pusat beban",
+     "en": "Central five-year planning that ties generation bases, lines and load centres together"
+    },
+    {
+     "id": "BUMN jaringan sebagai pemodal: State Grid merencanakan CNY 4 triliun pada periode lima tahun ke-15",
+     "en": "State-owned grid companies as financiers: State Grid plans CNY 4 trillion in the 15th five-year period"
+    },
+    {
+     "id": "Lima belas jalur UHV baru direncanakan 2026 sampai 2030",
+     "en": "Fifteen new UHV lines planned for 2026 to 2030"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Skala dan kecepatan: jalur 3.324 km berkapasitas 12 GW selesai dalam kurang dari empat tahun. Baterai melampaui pompa hidro pada akhir 2024 dan siklus pakainya naik.",
+    "en": "Scale and speed: a 3,324 km, 12 GW line was built in under four years. Batteries overtook pumped hydro at end-2024 and their use rose."
+   },
+   "yang_gagal": {
+    "id": "Jalur UHV masih banyak membawa batu bara: angin dan surya hanya sekitar seperlima daya yang dikirim, batu bara 42 persen, dan porsinya hampir tidak berubah sejak 2021.",
+    "en": "UHV lines still carry much coal: wind and solar are only about a fifth of transmitted power, coal 42 percent, barely changed since 2021."
+   },
+   "pelajaran": {
+    "id": "Transmisi jarak jauh tidak otomatis bersih. Syaratkan porsi energi terbarukan minimum untuk jalur antarpulau baru, dan ukur realisasinya tiap tahun.",
+    "en": "Long-distance transmission is not automatically clean. Set a minimum renewable share for new inter-island links and report it every year."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b9"
+   ]
+  },
+  {
+   "negara": {
+    "id": "India",
+    "en": "India"
+   },
+   "iso2": "in",
+   "program": {
+    "id": "Green Energy Corridor dan jaringan antarnegara bagian (ISTS)",
+    "en": "Green Energy Corridor and the inter-state transmission system (ISTS)"
+   },
+   "mulai": {
+    "id": "Lima tahun terakhir sampai 2026; rencana jaringan sampai tahun fiskal 2031-32",
+    "en": "The five years to 2026; grid plan to FY2031-32"
+   },
+   "hasil": {
+    "id": "Jaringan sekitar 503.661 ckm dengan rencana 648.190 ckm pada tahun fiskal 2031-32. Realisasi target tahunan sekitar 80 persen dan mulai terjadi pemangkasan pembangkitan.",
+    "en": "Network of about 503,661 ckm, planned 648,190 ckm by FY2031-32. About 80 percent of annual targets achieved, and curtailment has appeared."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Energi terpangkas karena transmisi, triwulan I 2026",
+      "en": "Energy curtailed by transmission, Q1 2026"
+     },
+     "nilai": 300,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "tahun": 2026,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Realisasi target transmisi tahunan, rata-rata lima tahun",
+      "en": "Share of annual transmission target achieved, five-year average"
+     },
+     "nilai": 80,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Proyek terbarukan menunggu sambungan lebih dari empat bulan",
+      "en": "Renewables facing connection delays over four months"
+     },
+     "nilai": 20,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2026,
+     "sumber": "b10"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Hibah modal dan pembiayaan lunak untuk jaringan intra negara bagian lewat Green Energy Corridor",
+     "en": "Capital subsidy and concessional finance for intra-state grids under the Green Energy Corridor"
+    },
+    {
+     "id": "Perencanaan terpusat jaringan antarnegara bagian",
+     "en": "Central planning of the inter-state grid"
+    },
+    {
+     "id": "Ruang sambungan baterai 236 GW di gardu pengumpul",
+     "en": "236 GW of battery connection headroom at pooling stations"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Jaringan nasional besar dibangun beriringan dengan target terbarukan, dengan dukungan dana pusat untuk jaringan daerah.",
+    "en": "A large national grid built alongside renewable targets, with central money for state-level grids."
+   },
+   "yang_gagal": {
+    "id": "Pembangkit terbarukan selesai dalam 12 sampai 18 bulan, transmisi 36 sampai 60 bulan. Satu dari empat skema ISTS terlambat setahun atau lebih, terutama karena pembebasan jalur.",
+    "en": "Renewables are built in 12 to 18 months, transmission in 36 to 60. One in four ISTS schemes is a year or more late, mainly due to right of way."
+   },
+   "pelajaran": {
+    "id": "Urus jalur transmisi lebih dulu daripada lelang pembangkit. Sambil menunggu jalur, baterai 2 jam di gardu pengumpul dapat menyerap sebagian besar pemangkasan.",
+    "en": "Secure transmission corridors before tendering generation. While lines lag, 2-hour batteries at pooling stations can absorb most curtailment."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b10"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "iso2": "au",
+   "program": {
+    "id": "Rencana sistem terpadu (ISP), zona energi terbarukan, dan baterai skala jaringan",
+    "en": "Integrated System Plan (ISP), renewable energy zones and grid-scale batteries"
+   },
+   "mulai": {
+    "id": "ISP terbit tiap dua tahun, edisi terbaru Juni 2026",
+    "en": "ISP published every two years, latest June 2026"
+   },
+   "hasil": {
+    "id": "Baterai terpasang di pasar listrik timur melampaui 10 GW atau 23 GWh pada akhir triwulan III 2026 dan memasok lebih banyak daripada gas pada puncak malam. Jalur VNI West dinyatakan akan dibatalkan pemerintah Victoria yang baru.",
+    "en": "Installed batteries in the eastern market passed 10 GW or 23 GWh by end-Q3 2026 and supplied more than gas at the evening peak. The new Victorian government says it will scrap the VNI West line."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Baterai skala jaringan terpasang di NEM",
+      "en": "Grid-scale battery capacity in the NEM"
+     },
+     "nilai": 10,
+     "satuan": {
+      "id": "GW (lebih dari)",
+      "en": "GW (more than)"
+     },
+     "tahun": 2026,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Porsi baterai pada puncak malam triwulan III",
+      "en": "Battery share of evening peak generation, Q3"
+     },
+     "nilai": 8.0,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Transmisi tambahan yang diperlukan sampai 2050",
+      "en": "Additional transmission needed to 2050"
+     },
+     "nilai": 6000,
+     "satuan": {
+      "id": "km (kira-kira)",
+      "en": "km (about)"
+     },
+     "tahun": 2026,
+     "sumber": "b11"
+    },
+    {
+     "label": {
+      "id": "Rekor pelepasan puncak baterai",
+      "en": "Record battery peak discharge"
+     },
+     "nilai": 4616,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b12"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Rencana induk sistem yang diperbarui berkala oleh operator independen",
+     "en": "A regularly updated system blueprint by an independent operator"
+    },
+    {
+     "id": "Uji sensitivitas biaya bila transmisi terlambat",
+     "en": "Cost sensitivity testing for delayed transmission"
+    },
+    {
+     "id": "Penekanan pada izin sosial masyarakat",
+     "en": "Emphasis on social licence"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Baterai menggantikan gas pada puncak malam dan menyerap surya siang hari.",
+    "en": "Batteries displaced gas at the evening peak and absorbed midday solar."
+   },
+   "yang_gagal": {
+    "id": "Penolakan petani dan pengadaan lahan paksa membuat VNI West, dengan perkiraan AUD 7,6 sampai 11,4 miliar, menjadi sasaran pembatalan politik pada November 2026. Dalam uji kepekaan keterlambatan, AEMO mengasumsikan biaya proyek terdampak naik rata-rata 30 persen.",
+    "en": "Farmer opposition and compulsory acquisition made VNI West, estimated at AUD 7.6 to 11.4 billion, a target for political cancellation in November 2026. In its delayed-delivery sensitivity AEMO assumes affected project costs rise 30 percent on average."
+   },
+   "pelajaran": {
+    "id": "Kompensasi dan musyawarah dengan warga sepanjang jalur harus dirancang sejak awal; tanpanya proyek dapat batal saat pemerintahan berganti.",
+    "en": "Design compensation and consultation with corridor communities from the start; without it a project can die when governments change."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b11",
+    "b12",
+    "b13"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Amerika Serikat (Texas)",
+    "en": "United States (Texas)"
+   },
+   "iso2": "us",
+   "program": {
+    "id": "Competitive Renewable Energy Zones (CREZ) dan baterai ERCOT",
+    "en": "Competitive Renewable Energy Zones (CREZ) and ERCOT batteries"
+   },
+   "mulai": {
+    "id": "Aturan CREZ 2007, jalur selesai awal 2014; baterai melonjak 2023 sampai 2026",
+    "en": "CREZ rule 2007, lines done early 2014; batteries surged 2023 to 2026"
+   },
+   "hasil": {
+    "id": "Sekitar 3.600 mil jalur selesai pada awal 2014 untuk kapasitas angin sekitar 18.500 MW. Baterai operasional 18,7 GW atau 33,4 GWh pada akhir September 2026.",
+    "en": "About 3,600 miles of lines were complete by early 2014 to carry about 18,500 MW of wind. Operating batteries reached 18.7 GW or 33.4 GWh at end-September 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Biaya realisasi CREZ",
+      "en": "Realised CREZ cost"
+     },
+     "nilai": 7,
+     "satuan": {
+      "id": "miliar USD (lebih dari)",
+      "en": "USD billion (over)"
+     },
+     "tahun": 2014,
+     "sumber": "b14"
+    },
+    {
+     "label": {
+      "id": "Panjang jalur CREZ",
+      "en": "CREZ line length"
+     },
+     "nilai": 3600,
+     "satuan": {
+      "id": "mil (hampir)",
+      "en": "miles (nearly)"
+     },
+     "tahun": 2014,
+     "sumber": "b14"
+    },
+    {
+     "label": {
+      "id": "Baterai operasional ERCOT",
+      "en": "ERCOT operating battery capacity"
+     },
+     "nilai": 18.7,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Pendapatan rata-rata baterai 2026 sampai pertengahan Agustus",
+      "en": "Average battery revenue, 2026 to mid August"
+     },
+     "nilai": 24,
+     "satuan": {
+      "id": "USD per kW-tahun",
+      "en": "USD per kW-year"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    }
+   ],
+   "deret": [
+    [
+     2023,
+     2.0
+    ],
+    [
+     2024,
+     3.9
+    ],
+    [
+     2025,
+     6.05
+    ]
+   ],
+   "deret_satuan": {
+    "id": "GW baterai baru per tahun di ERCOT",
+    "en": "GW of new batteries per year in ERCOT"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Regulator menetapkan lima zona lebih dulu, lalu jalur dibangun mendahului pembangkit",
+     "en": "The regulator designated five zones first, then lines were built ahead of generation"
+    },
+    {
+     "id": "Pembangunan dibagi ke beberapa pengembang transmisi",
+     "en": "Construction shared among several transmission developers"
+    },
+    {
+     "id": "Pasar energi terbuka untuk baterai",
+     "en": "An open energy market for batteries"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Jalur selesai sesuai jadwal; pemangkasan angin dan harga negatif turun seiring jalur dioperasikan.",
+    "en": "Lines were delivered on schedule; wind curtailment and negative prices fell as they came online."
+   },
+   "yang_gagal": {
+    "id": "Biaya naik dari perkiraan sekitar USD 5 miliar menjadi lebih dari USD 7 miliar. Pendapatan baterai jatuh dan antrean baru pada triwulan III 2026 hanya 2,4 GW, terendah sejak 2020.",
+    "en": "Cost rose from about USD 5 billion to over USD 7 billion. Battery revenue collapsed and only 2.4 GW entered the queue in Q3 2026, the lowest since 2020."
+   },
+   "pelajaran": {
+    "id": "Bangun jaringan menuju zona sumber daya sebelum pengembang antre. Jangan mengandalkan pendapatan pasar saja untuk membiayai baterai.",
+    "en": "Build lines to resource zones before developers queue. Do not rely on market revenue alone to finance batteries."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b14",
+    "b15",
+    "b16"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Jerman",
+    "en": "Germany"
+   },
+   "iso2": "de",
+   "program": {
+    "id": "SuedLink: kabel bawah tanah arus searah 525 kV dari utara ke selatan",
+    "en": "SuedLink: 525 kV underground HVDC from north to south"
+   },
+   "mulai": {
+    "id": "Konstruksi kabel dimulai 2023; semula ditargetkan selesai 2022",
+    "en": "Cable construction began 2023; originally due 2022"
+   },
+   "hasil": {
+    "id": "Belum beroperasi. Target akhir 2028, izin bagian terakhir terbit Oktober 2025. Dua sambungan masing-masing 2 GW, sekitar 700 km.",
+    "en": "Not yet operating. Target end-2028, last section approved October 2025. Two links of 2 GW each, about 700 km."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Biaya pengelolaan kemacetan jaringan",
+      "en": "Grid congestion management cost"
+     },
+     "nilai": 3071,
+     "satuan": {
+      "id": "juta EUR",
+      "en": "EUR million"
+     },
+     "tahun": 2025,
+     "sumber": "b20"
+    },
+    {
+     "label": {
+      "id": "Energi terbarukan terpangkas",
+      "en": "Renewable energy curtailed"
+     },
+     "nilai": 9379,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "tahun": 2025,
+     "sumber": "b20"
+    },
+    {
+     "label": {
+      "id": "Keterlambatan dibanding target semula",
+      "en": "Delay against the original target"
+     },
+     "nilai": 6,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "tahun": 2023,
+     "sumber": "b19"
+    }
+   ],
+   "deret": [
+    [
+     2024,
+     2954
+    ],
+    [
+     2025,
+     3071
+    ]
+   ],
+   "deret_satuan": {
+    "id": "juta EUR biaya pengelolaan kemacetan",
+    "en": "EUR million of congestion management cost"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Prioritas kabel bawah tanah",
+     "en": "Underground cable priority"
+    },
+    {
+     "id": "Izin mulai konstruksi dini per seksi",
+     "en": "Early construction permits by section"
+    },
+    {
+     "id": "Pinjaman European Investment Bank sampai sekitar EUR 1 miliar",
+     "en": "European Investment Bank loan of up to about EUR 1 billion"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Setelah desain diubah, izin per seksi dan izin dini membuat pekerjaan berjalan paralel.",
+    "en": "After the redesign, section-by-section and early permits let work proceed in parallel."
+   },
+   "yang_gagal": {
+    "id": "Penolakan warga menunda proyek sekitar enam tahun. Temuan geologi pada 2026 memaksa perencanaan ulang sekitar 3 km. Biaya kemacetan tetap sekitar EUR 3 miliar per tahun.",
+    "en": "Public opposition delayed the project by about six years. Geological findings in 2026 forced about 3 km of replanning. Congestion costs stayed around EUR 3 billion a year."
+   },
+   "pelajaran": {
+    "id": "Keterlambatan transmisi punya biaya tahunan yang bisa dihitung. Masukkan biaya itu ke studi kelayakan jalur antarpulau.",
+    "en": "Transmission delay has a measurable annual cost. Put that cost into feasibility studies for inter-island links."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b17",
+    "b18",
+    "b19",
+    "b20"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Brasil",
+    "en": "Brazil"
+   },
+   "iso2": "br",
+   "program": {
+    "id": "Lelang konsesi transmisi dan lelang perdana kapasitas baterai",
+    "en": "Transmission concession auctions and the first battery capacity auctions"
+   },
+   "mulai": {
+    "id": "Lelang transmisi nomor 4 tahun 2026 (Oktober); lelang baterai Desember 2026",
+    "en": "Transmission auction 4/2026 (October); battery auctions December 2026"
+   },
+   "hasil": {
+    "id": "Lelang transmisi Oktober 2026 menjual habis 8 paket dengan diskon rata-rata 50,10 persen. Lelang baterai 2 Desember 2026 mengontrak 2,17 GW dengan diskon 53,58 persen. Namun pemangkasan angin dan surya tetap besar.",
+    "en": "The October 2026 transmission auction awarded all 8 lots at an average 50.10 percent discount. The 2 December 2026 battery auction contracted 2.17 GW at a 53.58 percent discount. Curtailment of wind and solar nevertheless remains large."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Diskon rata-rata lelang transmisi terhadap plafon",
+      "en": "Average transmission auction discount to cap"
+     },
+     "nilai": 50.1,
+     "satuan": {
+      "id": "%",
+      "en": "%"
+     },
+     "tahun": 2026,
+     "sumber": "b21"
+    },
+    {
+     "label": {
+      "id": "Kapasitas baterai dikontrak lelang 05/2026",
+      "en": "Battery capacity contracted in auction 05/2026"
+     },
+     "nilai": 2.17,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2026,
+     "sumber": "b23"
+    },
+    {
+     "label": {
+      "id": "Energi angin dan surya terpangkas, 1 Januari sampai 23 Desember",
+      "en": "Wind and solar curtailed, 1 January to 23 December"
+     },
+     "nilai": 39.57,
+     "satuan": {
+      "id": "TWh",
+      "en": "TWh"
+     },
+     "tahun": 2026,
+     "sumber": "b22"
+    }
+   ],
+   "deret": [
+    [
+     2025,
+     38.25
+    ],
+    [
+     2026,
+     39.57
+    ]
+   ],
+   "deret_satuan": {
+    "id": "TWh terpangkas, 1 Januari sampai 23 Desember",
+    "en": "TWh curtailed, 1 January to 23 December"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Konsesi jangka panjang dengan pendapatan tahunan tetap, dimenangkan penawar terendah",
+     "en": "Long-term concessions with fixed annual revenue, won by the lowest bid"
+    },
+    {
+     "id": "Target operasi 42 sampai 60 bulan",
+     "en": "Delivery deadline of 42 to 60 months"
+    },
+    {
+     "id": "Kontrak baterai 15 tahun dengan syarat kandungan lokal",
+     "en": "15-year battery contracts with local content rules"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Swasta bersaing membangun dan memiliki konsesi jaringan; penghematan lelang Oktober 2026 diperkirakan R$20,7 miliar selama 30 tahun.",
+    "en": "Private firms compete to build and hold grid concessions; the October 2026 auction is estimated to save R$20.7 billion over 30 years."
+   },
+   "yang_gagal": {
+    "id": "Pembangkit tumbuh lebih cepat daripada kemampuan sistem menyerapnya: 39,57 TWh terbuang pada 2026. Hasil lelang baterai masih sementara menunggu kualifikasi.",
+    "en": "Generation grew faster than the system could absorb: 39.57 TWh wasted in 2026. Battery auction results are still provisional pending qualification."
+   },
+   "pelajaran": {
+    "id": "Skema lelang bangun dan operasikan transmisi dapat diadaptasi dengan PLN sebagai pemegang sistem, asal jadwal pembangkit dan jaringan disatukan.",
+    "en": "A build-and-operate transmission auction can be adapted with PLN keeping system control, provided generation and grid schedules are aligned."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b21",
+    "b23",
+    "b22"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Vietnam",
+    "en": "Viet Nam"
+   },
+   "iso2": "vn",
+   "program": {
+    "id": "Ledakan surya lewat tarif pembelian tetap, lalu jalur 500 kV sirkuit ketiga",
+    "en": "Feed-in-tariff solar boom, then the third 500 kV circuit"
+   },
+   "mulai": {
+    "id": "2019 sampai 2024",
+    "en": "2019 to 2024"
+   },
+   "hasil": {
+    "id": "Sekitar 3.000 MW surya masuk dalam tiga bulan terakhir 2020 dan pemangkasan melonjak. Jalur 519 km Quang Trach ke Pho Noi beroperasi Agustus 2024 setelah enam bulan konstruksi.",
+    "en": "About 3,000 MW of solar arrived in the last three months of 2020 and curtailment surged. The 519 km Quang Trach to Pho Noi line opened in August 2024 after six months of construction."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Energi surya terpangkas karena beban lebih jaringan",
+      "en": "Solar curtailed due to grid overload"
+     },
+     "nilai": 400,
+     "satuan": {
+      "id": "GWh (kira-kira)",
+      "en": "GWh (about)"
+     },
+     "tahun": 2020,
+     "sumber": "b25"
+    },
+    {
+     "label": {
+      "id": "Kapasitas transfer tengah ke utara sesudah sirkuit ketiga",
+      "en": "Central to north transfer capacity after circuit three"
+     },
+     "nilai": 5000,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2024,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "Proyek surya dan angin dalam sengketa tarif",
+      "en": "Solar and wind projects in tariff dispute"
+     },
+     "nilai": 173,
+     "satuan": {
+      "id": "proyek",
+      "en": "projects"
+     },
+     "tahun": 2026,
+     "sumber": "b27"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Tarif pembelian tetap dengan batas waktu",
+     "en": "Feed-in tariffs with deadlines"
+    },
+    {
+     "id": "Rencana tenaga listrik VIII yang direvisi: baterai 10 sampai 16,3 GW pada 2030",
+     "en": "Revised Power Development Plan VIII: 10 to 16.3 GW of batteries by 2030"
+    },
+    {
+     "id": "Aturan harga penyimpanan, Surat Edaran 62/2025",
+     "en": "Storage pricing rule, Circular 62/2025"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Jalur 500 kV mendesak selesai sangat cepat karena dipimpin langsung dari tingkat tertinggi; transfer naik dari 2.500 ke 5.000 MW.",
+    "en": "The urgent 500 kV line was delivered very fast under top-level leadership; transfer rose from 2,500 to 5,000 MW."
+   },
+   "yang_gagal": {
+    "id": "Surya tumbuh jauh di depan jaringan, pemangkasan tanpa kompensasi, dan tarif 173 proyek kini dipersoalkan secara surut.",
+    "en": "Solar grew far ahead of the grid, curtailment came without compensation, and tariffs for 173 projects are now being questioned retroactively."
+   },
+   "pelajaran": {
+    "id": "Jangan membuka kuota surya besar tanpa peta kapasitas jaringan per gardu. Atur risiko pemangkasan di kontrak dan jangan ubah tarif secara surut.",
+    "en": "Do not open large solar quotas without a substation-level grid capacity map. Allocate curtailment risk in contracts and never change tariffs retroactively."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b25",
+    "b24",
+    "b26",
+    "b27"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Chili",
+    "en": "Chile"
+   },
+   "iso2": "cl",
+   "program": {
+    "id": "Penyimpanan baterai skala besar dan jalur arus searah Kimal-Lo Aguirre",
+    "en": "Large-scale batteries and the Kimal-Lo Aguirre HVDC line"
+   },
+   "mulai": {
+    "id": "Baterai melonjak 2023 sampai 2026; konstruksi HVDC dimulai 2026",
+    "en": "Batteries surged 2023 to 2026; HVDC construction started 2026"
+   },
+   "hasil": {
+    "id": "Baterai beroperasi dan uji coba sekitar 7.111 MW pada September 2026. Jalur 1.346 km, 3.000 MW ditargetkan beroperasi Mei 2029.",
+    "en": "About 7,111 MW of batteries operating or testing in September 2026. The 1,346 km, 3,000 MW line targets operation in May 2029."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Energi terpangkas",
+      "en": "Energy curtailed"
+     },
+     "nilai": 6044,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "tahun": 2025,
+     "sumber": "b29"
+    },
+    {
+     "label": {
+      "id": "Baterai beroperasi dan uji coba",
+      "en": "Batteries operating and testing"
+     },
+     "nilai": 7111,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b29"
+    },
+    {
+     "label": {
+      "id": "Nilai investasi jalur HVDC menurut dokumen lingkungan",
+      "en": "HVDC line investment in the environmental filing"
+     },
+     "nilai": 1.48,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2026,
+     "sumber": "b30"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Penyimpanan memperoleh pendapatan dari pasar energi dan kapasitas",
+     "en": "Storage earns from energy and capacity markets"
+    },
+    {
+     "id": "Jalur HVDC direncanakan lewat proses perencanaan transmisi teregulasi",
+     "en": "HVDC line planned through regulated transmission planning"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Pemangkasan Januari sampai Agustus 2026 turun 4 persen walau pembangkitan baru bertambah 2.887 GWh.",
+    "en": "January to August 2026 curtailment fell 4 percent despite 2,887 GWh of extra new generation."
+   },
+   "yang_gagal": {
+    "id": "Transmisi tertinggal sehingga sekitar 16 persen listrik surya dan angin terbuang pada 2025; pemangkasan angin masih naik 20 persen pada 2026.",
+    "en": "Transmission lagged so that about 16 percent of solar and wind output was wasted in 2025; wind curtailment still rose 20 percent in 2026."
+   },
+   "pelajaran": {
+    "id": "Baterai cepat dipasang dan menolong siang hari, tetapi tidak menggantikan transmisi.",
+    "en": "Batteries are quick to deploy and help at midday, but they do not replace transmission."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b28",
+    "b29",
+    "b30"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Zona energi terbarukan dengan transmisi dibangun mendahului pembangkit",
+    "en": "Renewable energy zones with transmission built ahead of generation"
+   },
+   "isi": {
+    "id": "Pemerintah menetapkan zona sumber daya, lalu membangun jalur ke zona itu sebelum pengembang dipilih.",
+    "en": "Government designates resource zones and builds lines to them before developers are chosen."
+   },
+   "bukti_hasil": {
+    "id": "Texas: sekitar 3.600 mil selesai awal 2014 dan pemangkasan angin turun.",
+    "en": "Texas: about 3,600 miles complete by early 2014 and wind curtailment fell."
+   },
+   "syarat_di_indonesia": {
+    "id": "Peta zona surya, angin, dan panas bumi yang mengikat RUPTL, serta jaminan pemulihan biaya jalur yang dibangun lebih dulu.",
+    "en": "Binding solar, wind and geothermal zone maps in RUPTL and assured cost recovery for anticipatory lines."
+   },
+   "negara": [
+    "us",
+    "au"
+   ],
+   "sumber": [
+    "b14",
+    "b15",
+    "b11"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lelang bangun dan operasikan transmisi",
+    "en": "Competitive build-and-operate transmission auctions"
+   },
+   "isi": {
+    "id": "Paket jalur dilelang; pemenang menawar pendapatan tahunan terendah untuk masa konsesi panjang.",
+    "en": "Line packages are auctioned; the winner bids the lowest annual revenue for a long concession."
+   },
+   "bukti_hasil": {
+    "id": "Brasil Oktober 2026: 8 dari 8 paket terjual, diskon 50,10 persen.",
+    "en": "Brazil October 2026: 8 of 8 lots awarded, 50.10 percent discount."
+   },
+   "syarat_di_indonesia": {
+    "id": "Dasar hukum bangun-sewa atau bangun-serah dengan PLN tetap mengendalikan sistem, dan pembagian risiko lahan yang jelas.",
+    "en": "A legal basis for build-lease or build-transfer with PLN retaining system control, and clear allocation of land risk."
+   },
+   "negara": [
+    "br"
+   ],
+   "sumber": [
+    "b21",
+    "b42"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Sambungan tidak penuh (non-firm) untuk mengurai antrean",
+    "en": "Non-firm connections to clear queues"
+   },
+   "isi": {
+    "id": "Pembangkit atau beban disambungkan lebih cepat dengan syarat boleh dibatasi saat jaringan penuh.",
+    "en": "Generators or loads connect sooner on condition they can be limited when the grid is full."
+   },
+   "bukti_hasil": {
+    "id": "IEA memperkirakan 750 sampai 900 GW proyek antrean dunia dapat dibuka dengan cara ini (perkiraan, bukan hasil terukur).",
+    "en": "IEA estimates 750 to 900 GW of queued projects worldwide could be unlocked this way (an estimate, not a measured result)."
+   },
+   "syarat_di_indonesia": {
+    "id": "Aturan jaringan yang mengizinkan sambungan bersyarat, telemetri dan kendali jarak jauh, serta klausul pemangkasan dalam perjanjian jual beli listrik.",
+    "en": "Grid code allowing conditional connection, telemetry and remote control, and curtailment clauses in power purchase agreements."
+   },
+   "negara": [],
+   "sumber": [
+    "b2",
+    "b1"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Teknologi peningkat jaringan lebih dulu sebelum jalur baru",
+    "en": "Grid-enhancing technology before new lines"
+   },
+   "isi": {
+    "id": "Rating jalur dinamis, pengatur aliran daya, penggantian konduktor, dan kenaikan tegangan pada koridor yang ada.",
+    "en": "Dynamic line rating, power flow control, reconductoring and voltage uprating on existing corridors."
+   },
+   "bukti_hasil": {
+    "id": "IEA: berpotensi membuka 450 sampai 700 GW. Uji Ohio pada jalur 345 kV: kapasitas rata-rata naik 61 persen dari rating statis.",
+    "en": "IEA: potential to unlock 450 to 700 GW. An Ohio pilot on a 345 kV line: average capacity up 61 percent over static rating."
+   },
+   "syarat_di_indonesia": {
+    "id": "Data sensor dan cuaca per jalur, aturan operasi yang mengakui rating dinamis, dan izin padam untuk penggantian konduktor. RUPTL sudah membuka opsi reconductoring dan uprating.",
+    "en": "Line-level sensor and weather data, operating rules that recognise dynamic ratings, and outage windows for reconductoring. RUPTL already allows reconductoring and uprating."
+   },
+   "negara": [
+    "us"
+   ],
+   "sumber": [
+    "b2",
+    "b35",
+    "b34",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lelang penyimpanan dengan kontrak kapasitas jangka panjang",
+    "en": "Storage auctions with long-term capacity contracts"
+   },
+   "isi": {
+    "id": "Baterai dibayar atas ketersediaan selama 15 tahun sehingga tidak bergantung pada selisih harga pasar.",
+    "en": "Batteries are paid for availability over 15 years rather than relying on market price spreads."
+   },
+   "bukti_hasil": {
+    "id": "Italia 2025: 10 GWh habis dengan harga rata-rata di bawah EUR 13.000 per MWh per tahun, plafon EUR 37.000. Brasil 2026: diskon 53,58 persen.",
+    "en": "Italy 2025: all 10 GWh awarded at an average below EUR 13,000 per MWh per year against a 37,000 cap. Brazil 2026: 53.58 percent discount."
+   },
+   "syarat_di_indonesia": {
+    "id": "Produk penyimpanan terpisah di pengadaan PLN, tarif kapasitas yang diatur, dan definisi layanan (puncak, frekuensi, black start).",
+    "en": "A separate storage product in PLN procurement, a regulated capacity tariff and defined services (peak, frequency, black start)."
+   },
+   "negara": [
+    "it",
+    "br"
+   ],
+   "sumber": [
+    "b31",
+    "b23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penyimpanan di titik kemacetan untuk menyerap pemangkasan",
+    "en": "Storage at congested nodes to absorb curtailment"
+   },
+   "isi": {
+    "id": "Baterai 2 sampai 4 jam ditempatkan di gardu pengumpul atau dekat surya.",
+    "en": "2 to 4 hour batteries placed at pooling substations or next to solar."
+   },
+   "bukti_hasil": {
+    "id": "India: 3 sampai 4 GW baterai 2 jam akan menyerap sebagian besar pemangkasan (simulasi). Chili: tambahan pengisian baterai 2.017 GWh pada Januari sampai Agustus 2026.",
+    "en": "India: 3 to 4 GW of 2-hour storage would absorb most curtailment (modelled). Chile: 2,017 GWh of extra battery charging January to August 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Data pemangkasan per gardu yang dipublikasikan, yang saat ini belum tersedia untuk Indonesia.",
+    "en": "Published curtailment data by substation, not currently available for Indonesia."
+   },
+   "negara": [
+    "cl",
+    "in"
+   ],
+   "sumber": [
+    "b10",
+    "b29"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rencana sistem terpadu yang diperbarui berkala dan terbuka",
+    "en": "Regularly updated and open integrated system plan"
+   },
+   "isi": {
+    "id": "Pembangkit, transmisi, dan penyimpanan direncanakan bersama dengan skenario dan uji keterlambatan yang dipublikasikan.",
+    "en": "Generation, transmission and storage are planned together with published scenarios and delay tests."
+   },
+   "bukti_hasil": {
+    "id": "Australia: ISP 2026 menghitung 6.000 km tambahan jaringan dan menguji keterlambatan pembangunan dengan asumsi biaya proyek terdampak naik rata-rata 30 persen.",
+    "en": "Australia: the 2026 ISP sizes 6,000 km of network additions and tests delayed delivery assuming affected project costs rise 30 percent on average."
+   },
+   "syarat_di_indonesia": {
+    "id": "RUKN dan RUPTL dengan data jaringan terbuka per gardu dan antrean proyek. Ini cocok dengan agenda METI 2027: peta antrean proyek.",
+    "en": "RUKN and RUPTL with open substation data and a project queue. This fits METI's 2027 agenda of a project queue map."
+   },
+   "negara": [
+    "au"
+   ],
+   "sumber": [
+    "b11",
+    "b41"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Baterai grid-forming diwajibkan atau dibeli sebagai layanan",
+    "en": "Grid-forming batteries required or procured as a service"
+   },
+   "isi": {
+    "id": "Inverter pembentuk jaringan menyediakan tegangan, frekuensi, inersia sintetis, dan black start.",
+    "en": "Grid-forming inverters provide voltage, frequency, synthetic inertia and black start."
+   },
+   "bukti_hasil": {
+    "id": "Tiongkok: unit 1 GW atau 4 GWh tersambung 2026 dengan kemampuan black start.",
+    "en": "China: a 1 GW / 4 GWh unit with black start connected in 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Persyaratan teknis di aturan jaringan (saat ini Permen ESDM 20/2020) dan uji kepatuhan; prioritas untuk sistem pulau dan setelah pemadaman Sumatera Mei 2026.",
+    "en": "Technical requirements in the grid code (currently MEMR Regulation 20/2020) and compliance testing; priority for island systems and after the May 2026 Sumatra blackout."
+   },
+   "negara": [
+    "cn"
+   ],
+   "sumber": [
+    "b8",
+    "b38"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Transmisi arus searah tegangan sangat tinggi",
+    "en": "Ultra-high-voltage direct current"
+   },
+   "isi": {
+    "id": "Mengirim daya besar sangat jauh dengan susut rendah.",
+    "en": "Moves very large power over very long distances with low losses."
+   },
+   "terbaik": {
+    "id": "Changji-Guquan: 1.100 kV, 12 GW, 3.324 km, biaya USD 5,9 miliar (2019).",
+    "en": "Changji-Guquan: 1,100 kV, 12 GW, 3,324 km, USD 5.9 billion (2019)."
+   },
+   "lazim_indonesia": {
+    "id": "Tulang punggung 500 kV dan 275 kV arus bolak-balik; arus searah antarpulau masih rencana (Sumatera-Jawa 2.600 MW).",
+    "en": "500 kV and 275 kV AC backbone; inter-island HVDC is still planned (Sumatra-Java 2,600 MW)."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Sekitar USD 5,9 miliar untuk jalur 3.324 km di Tiongkok; tidak bisa dipindahkan langsung ke proyek laut Indonesia.",
+    "en": "About USD 5.9 billion for the 3,324 km Chinese line; not transferable to Indonesian subsea projects."
+   },
+   "kapan_masuk": {
+    "id": "Kelas 500 kV arus searah pada awal 2030-an untuk antarpulau; kelas 800 kV ke atas tidak diperlukan dalam RUPTL ini.",
+    "en": "500 kV class HVDC in the early 2030s for inter-island links; 800 kV and above is not needed in this RUPTL."
+   },
+   "sumber": [
+    "b9",
+    "b3",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kabel arus searah 525 kV berisolasi XLPE",
+    "en": "525 kV XLPE HVDC cable"
+   },
+   "isi": {
+    "id": "Kabel darat dan laut untuk koridor yang sulit dibangun menara serta penghubung pulau.",
+    "en": "Land and subsea cable for corridors where towers are hard and for island links."
+   },
+   "terbaik": {
+    "id": "Proyek LanWin2 dan SuedLink: 525 kV, 2 GW per sambungan.",
+    "en": "LanWin2 and SuedLink: 525 kV, 2 GW per link."
+   },
+   "lazim_indonesia": {
+    "id": "Kabel laut tegangan ekstra tinggi baru terbatas; antarpulau besar masih studi.",
+    "en": "Extra-high-voltage subsea cable is limited; major inter-island links are still under study."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Untuk Sumatera-Jawa sekitar 2031 menurut RUPTL.",
+    "en": "Sumatra-Java around 2031 per RUPTL."
+   },
+   "sumber": [
+    "b36",
+    "b17",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rating jalur dinamis",
+    "en": "Dynamic line rating"
+   },
+   "isi": {
+    "id": "Sensor dan data cuaca menaikkan batas hantar jalur yang ada saat kondisi memungkinkan.",
+    "en": "Sensors and weather data raise the capacity of existing lines when conditions allow."
+   },
+   "terbaik": {
+    "id": "Uji Ohio: rata-rata 61 persen di atas rating statis dan 23 persen di atas rating menurut suhu udara. Rentang umum minus 8 sampai 40 persen.",
+    "en": "Ohio pilot: average 61 percent above static and 23 percent above ambient-adjusted rating. Typical range minus 8 to 40 percent."
+   },
+   "lazim_indonesia": {
+    "id": "Tidak ditemukan penyebutan di RUPTL 2025-2034.",
+    "en": "No mention found in RUPTL 2025-2034."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "USD 45.000 sampai 50.000 per mil, waktu 3 sampai 9 bulan (AS).",
+    "en": "USD 45,000 to 50,000 per mile, 3 to 9 months (US)."
+   },
+   "kapan_masuk": {
+    "id": "Uji coba 2027 sampai 2028 di koridor padat Jawa dan Sumatera (usulan).",
+    "en": "Proposed pilots in 2027 to 2028 on congested Java and Sumatra corridors."
+   },
+   "sumber": [
+    "b34",
+    "b35",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penggantian konduktor berkinerja tinggi",
+    "en": "Advanced reconductoring"
+   },
+   "isi": {
+    "id": "Konduktor lama diganti konduktor berkapasitas lebih besar pada menara dan jalur yang sama.",
+    "en": "Old conductors are replaced with higher-capacity ones on the same towers and corridor."
+   },
+   "terbaik": {
+    "id": "Kapasitas tambah 50 sampai 110 persen dalam 18 sampai 36 bulan; bisa 50 sampai 75 persen lebih murah daripada jalur baru.",
+    "en": "Adds 50 to 110 percent capacity in 18 to 36 months; can be 50 to 75 percent cheaper than a new line."
+   },
+   "lazim_indonesia": {
+    "id": "RUPTL sudah mencantumkan reconductoring dan uprating untuk jalur yang tidak memenuhi N-1.",
+    "en": "RUPTL already lists reconductoring and uprating for lines that fail N-1."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "USD 600.000 sampai 1 juta per mil (AS).",
+    "en": "USD 600,000 to 1 million per mile (US)."
+   },
+   "kapan_masuk": {
+    "id": "Sekarang.",
+    "en": "Now."
+   },
+   "sumber": [
+    "b34",
+    "b35",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Baterai skala jaringan LFP",
+    "en": "Grid-scale LFP batteries"
+   },
+   "isi": {
+    "id": "Menggeser surya siang ke puncak malam dan menjaga frekuensi.",
+    "en": "Shifts midday solar to the evening peak and supports frequency."
+   },
+   "terbaik": {
+    "id": "Biaya sistem lengkap rata-rata dunia USD 109 per kWh, Tiongkok USD 75, India USD 124 (survei BNEF 2026).",
+    "en": "Global average turnkey cost USD 109 per kWh, China USD 75, India USD 124 (BNEF 2026 survey)."
+   },
+   "lazim_indonesia": {
+    "id": "IKN 14,2 MWh bersama surya 50 MW. PLN menawarkan 22 proyek surya dan baterai; tahap pertama direncanakan 154,7 GWh baterai.",
+    "en": "IKN has 14.2 MWh with 50 MW solar. PLN is offering 22 solar-plus-battery projects; stage one plans 154.7 GWh of storage."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "USD 109 per kWh rata-rata dunia (BNEF 2026); IETO 2026 dari IESR mengutip angka dunia sebelumnya USD 165 per kWh.",
+    "en": "USD 109 per kWh global average (BNEF 2026); IESR's IETO 2026 cites an earlier global figure of USD 165 per kWh."
+   },
+   "kapan_masuk": {
+    "id": "Sekarang, meningkat tajam bila program surya 100 GW berjalan.",
+    "en": "Now, rising sharply if the 100 GW solar programme proceeds."
+   },
+   "sumber": [
+    "b32",
+    "b40",
+    "b45"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Baterai pembentuk jaringan (grid-forming)",
+    "en": "Grid-forming batteries"
+   },
+   "isi": {
+    "id": "Inverter bertindak sebagai sumber tegangan sehingga sistem tetap stabil saat porsi surya tinggi.",
+    "en": "Inverters act as a voltage source, keeping the system stable at high solar shares."
+   },
+   "terbaik": {
+    "id": "Dong-Su, Mongolia Dalam: 1 GW atau 4 GWh, biaya USD 445 juta, sekitar 1 TWh per tahun.",
+    "en": "Dong-Su, Inner Mongolia: 1 GW / 4 GWh, USD 445 million, about 1 TWh a year."
+   },
+   "lazim_indonesia": {
+    "id": "RUPTL menyebut konverter grid-forming sebagai opsi; kewajiban di aturan jaringan tidak ditemukan.",
+    "en": "RUPTL names grid-forming converters as an option; no grid code requirement was found."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "USD 445 juta untuk 4 GWh (Tiongkok).",
+    "en": "USD 445 million for 4 GWh (China)."
+   },
+   "kapan_masuk": {
+    "id": "2027 sampai 2030, mulai dari sistem pulau dan gardu rawan.",
+    "en": "2027 to 2030, starting with island systems and weak nodes."
+   },
+   "sumber": [
+    "b8",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pompa hidro",
+    "en": "Pumped storage hydro"
+   },
+   "isi": {
+    "id": "Air dipompa saat listrik berlebih dan dilepas saat puncak; penyimpanan berjam-jam berumur panjang.",
+    "en": "Water is pumped at surplus and released at peak; long-life storage over many hours."
+   },
+   "terbaik": {
+    "id": "Fengning, Tiongkok: 3,6 GW, terbesar di dunia.",
+    "en": "Fengning, China: 3.6 GW, the world's largest."
+   },
+   "lazim_indonesia": {
+    "id": "Upper Cisokan 1.040 MW sedang dibangun, yang pertama di Indonesia.",
+    "en": "Upper Cisokan, 1,040 MW, under construction, Indonesia's first."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Cisokan dalam periode RUPTL; RUPTL menjadwalkan operasi 2028, sebelum penghentian sementara akibat longsor Mei 2026.",
+    "en": "Cisokan within the RUPTL period; RUPTL schedules operation in 2028, set before the May 2026 landslide halt."
+   },
+   "sumber": [
+    "b37",
+    "b44",
+    "b6",
+    "b39"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Baterai natrium-ion",
+    "en": "Sodium-ion batteries"
+   },
+   "isi": {
+    "id": "Alternatif tanpa litium, lebih sedikit penurunan kapasitas.",
+    "en": "A lithium-free alternative with less capacity fade."
+   },
+   "terbaik": {
+    "id": "Lebih dari 70 GWh perjanjian pasokan; biaya milik selama 20 tahun diperkirakan 21 persen lebih rendah daripada LFP.",
+    "en": "More than 70 GWh of supply agreements; 20-year ownership cost estimated 21 percent below LFP."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ditemukan proyek jaringan.",
+    "en": "No grid project found."
+   },
+   "kesiapan_trl": 7,
+   "biaya": {
+    "id": "Sistem USD 229 per kWh, LFP USD 200 per kWh (Wood Mackenzie, 2026).",
+    "en": "USD 229 per kWh system against USD 200 for LFP (Wood Mackenzie, 2026)."
+   },
+   "kapan_masuk": {
+    "id": "Uji coba 2027 sampai 2030; paritas sistem sesudah 2030.",
+    "en": "Pilots 2027 to 2030; system parity after 2030."
+   },
+   "sumber": [
+    "b33"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Meter pintar dan infrastruktur pengukuran lanjut",
+    "en": "Smart meters and advanced metering infrastructure"
+   },
+   "isi": {
+    "id": "Pengukuran dua arah untuk tarif waktu pakai, respons beban, dan integrasi surya atap.",
+    "en": "Two-way metering for time-of-use tariffs, demand response and rooftop solar."
+   },
+   "terbaik": {
+    "id": "Sudah teknologi baku; angka pembanding negara lain tidak dikumpulkan.",
+    "en": "Standard technology; no international comparison figure was collected."
+   },
+   "lazim_indonesia": {
+    "id": "Sekitar 5 sampai 7 juta dari 85 juta pelanggan (RUPTL mencatat 1,2 juta meter sampai November 2024), jauh dari rencana RUPTL 14,4 juta kumulatif pada 2029.",
+    "en": "About 5 to 7 million of 85 million customers (RUPTL records 1.2 million meters by November 2024), far below the RUPTL plan of 14.4 million cumulative by 2029."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Bertahap sampai 2029 dan sesudahnya.",
+    "en": "Phased to 2029 and beyond."
+   },
+   "sumber": [
+    "b43",
+    "b38"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Teks resmi COP31 tidak terbaca: cop31.tr menolak sambungan dan berkas di unfccc.int kosong. Menurut Carbon Brief keputusan penutup ditolak. Global Grids Accelerator adalah prakarsa PBB yang diluncurkan 23 September 2026 (UNOPS), bukan keputusan perundingan COP31.",
+   "en": "Official COP31 texts could not be read: cop31.tr refused the connection and the unfccc.int file was empty. Per Carbon Brief the cover decision was rejected. The Global Grids Accelerator is a UN initiative launched on 23 September 2026 (UNOPS), not a negotiated COP31 decision."
+  },
+  {
+   "id": "Angka lebih dari 2.500 GW proyek antre jaringan adalah temuan IEA Electricity 2026 (Februari 2026), bukan hasil COP31.",
+   "en": "The figure of over 2,500 GW of projects in grid queues is an IEA Electricity 2026 finding (February 2026), not a COP31 outcome."
+  },
+  {
+   "id": "Menurut laporan media, janji elektrifikasi 35 persen pada 2035 di COP31 didukung sekitar 75 sampai 80 negara, tidak mengikat, dan tidak masuk keputusan penutup.",
+   "en": "According to media reports, the COP31 pledge of 35 percent electrification by 2035 has about 75 to 80 backers, is non-binding and is not part of a cover decision."
+  },
+  {
+   "id": "Tidak ada data pemangkasan terukur untuk Indonesia, sehingga kebutuhan penyimpanan per gardu belum bisa dihitung.",
+   "en": "No measured curtailment data exist for Indonesia, so storage need by substation cannot be computed."
+  },
+  {
+   "id": "Total resmi baterai skala jaringan yang beroperasi di Indonesia tidak ditemukan; IESR mencatat 14,2 MWh di IKN, disebut menggandakan total terpasang PLN.",
+   "en": "No official total of operating grid batteries in Indonesia was found; IESR records 14.2 MWh at the new capital, described as doubling PLN's installed total."
+  },
+  {
+   "id": "Realisasi transmisi 2025 bertentangan: 3.241 kms atau 37 persen (dikaitkan ke Ditjen Gatrik, laman sekunder bermutu rendah) dan 2.317 kms atau 26 persen (PLN, dikutip IEEFA). Angka PLN lebih dapat ditelusuri.",
+   "en": "2025 transmission delivery figures conflict: 3,241 kms or 37 percent (attributed to the electricity directorate on a low-quality secondary page) and 2,317 kms or 26 percent (PLN, cited by IEEFA). The PLN figure is more traceable."
+  },
+  {
+   "id": "Jumlah meter pintar terpasang berbeda: 1,2 juta sampai November 2024 (RUPTL) dan 5 sampai 7 juta pelanggan (pernyataan rektor ITPLN, Oktober 2026).",
+   "en": "Installed smart meter counts differ: 1.2 million by November 2024 (RUPTL) and 5 to 7 million customers (ITPLN rector, October 2026)."
+  },
+  {
+   "id": "Kapasitas Sumatera-Jawa bertentangan: 2.600 MW di RUPTL dan sekitar 5 GW dalam pernyataan pemerintah November 2026.",
+   "en": "Sumatra-Java capacity conflicts: 2,600 MW in RUPTL and about 5 GW in a November 2026 government statement."
+  },
+  {
+   "id": "Pemakaian jaringan bersama (power wheeling) menurut ESDM pada November 2026 tidak dibahas dalam RUU EBET; agenda METI 2028 tentang hal ini menghadapi hambatan politik. Sumber: https://katadata.co.id/berita/energi/6af1e5b6b4b63/ruu-ebet-masuk-prolegnas-dpr-esdm-pastikan-power-wheeling-tak-masuk-pembahasan",
+   "en": "Per the energy ministry in November 2026, shared grid use (power wheeling) is not being discussed in the renewable energy bill; METI's 2028 agenda on it faces a political obstacle. Source: https://katadata.co.id/berita/energi/6af1e5b6b4b63/ruu-ebet-masuk-prolegnas-dpr-esdm-pastikan-power-wheeling-tak-masuk-pembahasan"
+  },
+  {
+   "id": "Deret pemangkasan dan tingkat pemakaian jalur UHV Tiongkok tidak ditemukan.",
+   "en": "No China curtailment series or UHV line utilisation rate was found."
+  },
+  {
+   "id": "Angka pemangkasan angin Texas sebelum dan sesudah CREZ tidak terverifikasi dari laman yang dibuka.",
+   "en": "Texas wind curtailment figures before and after CREZ were not verified on any opened page."
+  },
+  {
+   "id": "Deret pemangkasan Vietnam sesudah 2020 dan kapasitas baterai beroperasinya tidak ditemukan.",
+   "en": "No Vietnam curtailment series after 2020 or operating battery capacity was found."
+  },
+  {
+   "id": "Jadwal dan progres Kimal-Lo Aguirre diambil dari sumber sekunder yang mengutip operator sistem.",
+   "en": "Kimal-Lo Aguirre schedule and progress come from a secondary source citing the system operator."
+  },
+  {
+   "id": "Beberapa nilai praktik adalah perkiraan model atau pemasok (IEA, ACORE, Wood Mackenzie), bukan hasil terukur, dan biaya dari AS tidak mencerminkan biaya Indonesia.",
+   "en": "Several practice values are model or vendor estimates (IEA, ACORE, Wood Mackenzie), not measured results, and US costs do not reflect Indonesian costs."
+  }
+ ],
+ "sumber": {
+  "b1": {
+   "judul": "Electricity 2026: Grids",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://www.iea.org/reports/electricity-2026/grids"
+  },
+  "b2": {
+   "judul": "Electricity 2026: Executive summary",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://www.iea.org/reports/electricity-2026/executive-summary"
+  },
+  "b3": {
+   "judul": "China launches major UHV power link to deliver renewable electricity",
+   "penerbit": "CGTN",
+   "tahun": 2026,
+   "tanggal": "2026-06-30",
+   "url": "https://news.cgtn.com/news/2026-06-30/China-launches-major-UHV-power-link-to-deliver-renewable-electricity-1OoL69sTI9W/p.html"
+  },
+  "b4": {
+   "judul": "China plans 15 new ultra-high voltage transmission lines by 2030",
+   "penerbit": "Enerdata",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/china-plans-15-new-ultra-high-voltage-transmission-lines-2030.html"
+  },
+  "b5": {
+   "judul": "China's new-type energy storage capacity at end of June 2026",
+   "penerbit": "gov.cn",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://english.www.gov.cn/archive/statistics/202607/31/content_WS6a6bfe29c6d00ca5f9a0c7e7.html"
+  },
+  "b6": {
+   "judul": "China Energy Transition Review 2026: deeper integration",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://ember-energy.org/latest-insights/china-energy-transition-review-2026/deeper-integration/"
+  },
+  "b7": {
+   "judul": "China wind and solar brief: coal in the UHV delivery system",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://globalenergymonitor.org/sites/default/files/2026-07/GEM%20China%20Wind%20&%20Solar%20brief%20July%202026.pdf.pdf"
+  },
+  "b8": {
+   "judul": "World's largest grid-forming LFP battery energy storage system connected in China",
+   "penerbit": "GO15",
+   "tahun": 2026,
+   "tanggal": "2026-08-19",
+   "url": "https://www.go15.org/2026/08/19/worlds-largest-grid-forming-lfp-battery-energy-storage-system-connected-in-china/"
+  },
+  "b9": {
+   "judul": "Changji-Guquan UHVDC transmission project",
+   "penerbit": "NS Energy",
+   "tahun": 2019,
+   "tanggal": null,
+   "url": "https://www.nsenergybusiness.com/projects/changji-guquan-uhvdc-transmission-project/"
+  },
+  "b10": {
+   "judul": "Transmission gaps are beginning to constrain India's rapid renewables integration",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://ember-energy.org/latest-insights/transmission-gaps-are-beginning-to-constrain-indias-rapid-renewables-integration/"
+  },
+  "b11": {
+   "judul": "2026 Integrated System Plan",
+   "penerbit": "AEMO",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/isp/2026/2026-integrated-system-plan-isp.pdf"
+  },
+  "b12": {
+   "judul": "Quarterly Energy Dynamics Q3 2026",
+   "penerbit": "AEMO",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q3-2026.pdf"
+  },
+  "b13": {
+   "judul": "Does a Coalition government mean VNI West is dead?",
+   "penerbit": "ABC News",
+   "tahun": 2026,
+   "tanggal": "2026-11-30",
+   "url": "https://www.abc.net.au/news/2026-11-30/does-a-coalition-government-mean-vni-west-is-dead/107439790"
+  },
+  "b14": {
+   "judul": "EPRG working paper 2616 on the Texas CREZ",
+   "penerbit": "University of Cambridge EPRG",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.jbs.cam.ac.uk/wp-content/uploads/2026/07/eprg-wp2616.pdf"
+  },
+  "b15": {
+   "judul": "Fewer wind curtailments and negative power prices seen in Texas after major grid expansion",
+   "penerbit": "Utility Dive",
+   "tahun": 2014,
+   "tanggal": null,
+   "url": "https://www.utilitydive.com/news/texas-crez-lines-delivering-grid-benefits-at-7b-price-tag/278834"
+  },
+  "b16": {
+   "judul": "ERCOT BESS buildout Q3 2026",
+   "penerbit": "Modo Energy",
+   "tahun": 2026,
+   "tanggal": "2026-10-19",
+   "url": "https://modoenergy.com/research/en/ercot-bess-buildout-q3-2026"
+  },
+  "b17": {
+   "judul": "SuedLink: approval of the last section (press release, German)",
+   "penerbit": "Bundesnetzagentur",
+   "tahun": 2025,
+   "tanggal": "2025-10-10",
+   "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20251010_SL.html"
+  },
+  "b18": {
+   "judul": "Germany's SuedLink grid project secures over EUR 1 billion EIB loan",
+   "penerbit": "Rigzone",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://www.rigzone.com/news/germanys_suedlink_grid_project_secures_over_1b_eib_loan-09-dec-2026-185268-article/"
+  },
+  "b19": {
+   "judul": "Grid operator lays first underground cables of key energy transition power line",
+   "penerbit": "Clean Energy Wire",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.cleanenergywire.org/news/grid-operator-lays-first-underground-cables-key-energy-transition-power-line"
+  },
+  "b20": {
+   "judul": "Volume of congestion management measures in 2025",
+   "penerbit": "SMARD (Bundesnetzagentur)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.smard.de/page/en/topic-article/5892/220534/volume-of-measures-stable-in-the-year-as-a-whole"
+  },
+  "b21": {
+   "judul": "Brazil awards all 8 transmission lots with 50% discount (auction 4/2026)",
+   "penerbit": "Energia Estrategica",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.energiaestrategica.com/energiaestrategica/en/notes/brasil-adjudica-los-8-lotes-de-transmision-por-r-8800-millones-y-logra-50-de-descuento"
+  },
+  "b22": {
+   "judul": "Curtailment in Brazil (from ONS open data)",
+   "penerbit": "BrazilGrid",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://brazilgrid.com/en/curtailment/brasil/"
+  },
+  "b23": {
+   "judul": "Brazil's first battery auction has 14 winning groups",
+   "penerbit": "Canal Solar",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://canalsolar.com.br/en/first-auction-of-winning-batteries-in-Brazil/"
+  },
+  "b24": {
+   "judul": "Prime Minister attends inauguration of 500kV circuit-3 power transmission line",
+   "penerbit": "Viet Nam Government News",
+   "tahun": 2024,
+   "tanggal": "2024-08-29",
+   "url": "https://en.baochinhphu.vn/500kv-circuit-3-power-transmission-line-inaugurated-111240829143515542.htm"
+  },
+  "b25": {
+   "judul": "Vietnam's VRE curtailment summary 2020-2021",
+   "penerbit": "GIZ and ERAV",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://www.esp.org.vn/wp-content/uploads/vietnams-vre-curtailment-summary-2020-2021-1.pdf"
+  },
+  "b26": {
+   "judul": "Power Generation, Transmission and Distribution 2026: Vietnam trends",
+   "penerbit": "Chambers and Partners",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://practiceguides.chambers.com/practice-guides/power-generation-transmission-distribution-2026/vietnam/trends-and-developments/O26469"
+  },
+  "b27": {
+   "judul": "Vietnam's solar and wind feed-in tariff dispute",
+   "penerbit": "Market Research Vietnam",
+   "tahun": 2026,
+   "tanggal": "2026-10-02",
+   "url": "https://marketresearchvietnam.com/insights/articles/the-fit-reckoning-vietnams-solar-and-wind-feed-in-tariff-dispute-puts-investor-trust-at-risk"
+  },
+  "b28": {
+   "judul": "Chile battery storage and the grid bottleneck",
+   "penerbit": "Econosur",
+   "tahun": 2026,
+   "tanggal": "2026-09-28",
+   "url": "https://econosur.org/insights/chile/battery-storage-grid-bottleneck/"
+  },
+  "b29": {
+   "judul": "Vertimiento y baterias (column)",
+   "penerbit": "SPEC",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.spec.cl/en/columnas/vertimiento-y-baterias/"
+  },
+  "b30": {
+   "judul": "Kimal-Lo Aguirre: Chile's HVDC procurement chain",
+   "penerbit": "Econosur",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://econosur.org/insights/chile/kimal-lo-aguirre-transmission-line/"
+  },
+  "b31": {
+   "judul": "With MACSE, the Italian BESS market looks to stability",
+   "penerbit": "Pexapark",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://pexapark.com/blog/with-macse-the-italian-bess-market-looks-to-stability-instead-of-merchant-upside/"
+  },
+  "b32": {
+   "judul": "Energy Storage System Cost Survey 2026",
+   "penerbit": "BloombergNEF",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://about.bnef.com/insights/commodities/energy-storage-costs-2026/"
+  },
+  "b33": {
+   "judul": "Sodium-ion storage crosses 70 GWh of orders",
+   "penerbit": "Saur Energy",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.saurenergy.com/solar-energy-news/sodium-ion-storage-crosses-70-gwh-of-orders-12805289"
+  },
+  "b34": {
+   "judul": "Advanced transmission technologies (presentation)",
+   "penerbit": "ACORE",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.nasuca.org/wp-content/uploads/2026/03/ACORE_ATT-presentation_NASUCA-Fox.pdf"
+  },
+  "b35": {
+   "judul": "Advanced Transmission Technologies report",
+   "penerbit": "Public Utilities Commission of Ohio",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://dam.assets.ohio.gov/image/upload/puco.ohio.gov/empliibrary/files/OPA/Website%20files/Electricity/PUCO_ATT_Report.pdf"
+  },
+  "b36": {
+   "judul": "Nexans and TenneT launch 525 kV cable production for German offshore grid connection",
+   "penerbit": "Nexans",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.nexans.no/en/newsroom/news/details/2026/11/Nexans-and-TenneT-Launch-Cable-Production-for-Major-German-Offshore-Wind-Grid-Connection.html"
+  },
+  "b37": {
+   "judul": "Fengning Pumped Storage Power Station",
+   "penerbit": "Wikipedia",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://en.wikipedia.org/wiki/Fengning_Pumped_Storage_Power_Station"
+  },
+  "b38": {
+   "judul": "RUPTL PLN 2025-2034",
+   "penerbit": "PLN / Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "b39": {
+   "judul": "Indonesia Power Sector Action Plan",
+   "penerbit": "Dewan Energi Nasional",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.cleanenergyministerial.org/content/uploads/2026/10/idn-action-plan-oct-2026.pdf"
+  },
+  "b40": {
+   "judul": "Indonesia Energy Transition Outlook 2026",
+   "penerbit": "IESR",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://iesr.or.id/wp-content/uploads/2025/11/Indonesia-Energy-Transition-Outlook-IETO-2026-IESR.pdf"
+  },
+  "b41": {
+   "judul": "Target PLTS 100 GW butuh perencanaan ketenagalistrikan yang lebih transparan",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2026,
+   "tanggal": "2026-10-03",
+   "url": "https://lestari.kompas.com/read/2026/10/03/210946386/target-plts-100-gw-butuh-perencanaan-ketenagalistrikan-yang-lebih-transparan"
+  },
+  "b42": {
+   "judul": "Luhut dorong swasta bangun transmisi listrik, pengamat usulkan skema bangun-sewa",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-12-02",
+   "url": "https://industri.kontan.co.id/news/luhut-dorong-swasta-bangun-transmisi-listrik-pengamat-usulkan-skema-bangun-sewa"
+  },
+  "b43": {
+   "judul": "Meteran PLTU bisa jegal rencana RI buat tarif listrik real time",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026-10-09",
+   "url": "https://www.bloombergtechnoz.com/detail-news/124097/meteran-pltu-bisa-jegal-rencana-ri-buat-tarif-listrik-real-time"
+  },
+  "b44": {
+   "judul": "PLTA pumped storage Upper Cisokan",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://rri.co.id/en/national/2445058/indonesia-speeds-up-pumped-storage-power-project-in-west-java"
+  },
+  "b45": {
+   "judul": "PLN tawarkan 22 proyek PLTS dan BESS di NAF 2026",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://katadata.co.id/berita/energi/6b1299e4676e3/pln-tawarkan-22-proyek-plts-dan-bess-senilai-us5-2-miliar-di-naf-2026"
+  }
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "berkas": "proyek.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0229",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "Star Energy Geothermal (Salak-Darajat) B.V.",
+       "organisasi_id": "p_7a803f3b71",
+       "sumber_id": "s1"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://www.liputan6.com/bisnis/read/5169833/barito-pacific-tambah-kepemilikan-3-aset-geothermal"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  },
+  {
+   "id": "pj_0231",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "Star Energy Geothermal (Salak-Darajat) B.V.",
+       "organisasi_id": "p_7a803f3b71",
+       "sumber_id": "s1"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://www.liputan6.com/bisnis/read/5169833/barito-pacific-tambah-kepemilikan-3-aset-geothermal"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  },
+  {
+   "id": "pj_0241",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "Star Energy Geothermal (Wayang Windu) Ltd.",
+       "organisasi_id": "p_7a803f3b71",
+       "sumber_id": "s1"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://www.liputan6.com/bisnis/read/5169833/barito-pacific-tambah-kepemilikan-3-aset-geothermal"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  },
+  {
+   "id": "pj_0273",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "PT Dizamatra Powerindo",
+       "organisasi_id": "pm_06e29x94a26",
+       "sumber_id": "s1"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://db.thinkgeoenergy.com/plants/3188"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  },
+  {
+   "id": "gem_solar_L100001080948",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "PT Nusantara Tembesi Baru Energi",
+       "organisasi_id": "pm_98da7xe7dc6",
+       "sumber_id": "gem-solar-L100001080948"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://industri.kontan.co.id/news/progres-plts-terapung-tembesi-di-batam-sudah-mencapai-74"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  },
+  {
+   "id": "pj_0081",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "Perum Jasa Tirta II",
+       "organisasi_id": "pm_2bf70x9366e",
+       "sumber_id": "gem-hydropower-L100000602112"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://ekonomi.republika.co.id/berita/tnelud490/pjt-ii-siapkan-pengembangan-plts-terapung-di-2-waduk-ini-daftarnya"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  },
+  {
+   "id": "pj_0003",
+   "isi": {
+    "pihak": {
+     "pemilik": [
+      {
+       "nilai": "PLN",
+       "catatan": "kolom Pengembang pada RUPTL 2025-2034",
+       "sumber_id": "s66"
+      }
+     ]
+    }
+   },
+   "sumber": {
+    "pihak": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831"
+   },
+   "ganti": [
+    "pihak"
+   ]
+  }
+ ]
+}

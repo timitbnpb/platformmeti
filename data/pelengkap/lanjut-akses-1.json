@@ -1,0 +1,356 @@
+{
+ "berkas": "akses_energi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "11",
+   "isi": {
+    "rd_pln_2026q1": 100,
+    "spklu_2025": 36
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "12",
+   "isi": {
+    "rd_pln_2026q1": 99.28
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "13",
+   "isi": {
+    "rd_pln_2026q1": 100
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "14",
+   "isi": {
+    "rd_pln_2026q1": 100,
+    "spklu_2025": 49
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "21",
+   "isi": {
+    "rd_pln_2026q1": 99.761,
+    "spklu_2025": 5
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "15",
+   "isi": {
+    "rd_pln_2026q1": 99.874,
+    "spklu_2025": 25
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "17",
+   "isi": {
+    "rd_pln_2026q1": 100,
+    "spklu_2025": 13
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "19",
+   "isi": {
+    "rd_pln_2026q1": 100,
+    "spklu_2025": 33
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "16",
+   "isi": {
+    "rd_pln_2026q1": 99.356,
+    "spklu_2025": 64
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "18",
+   "isi": {
+    "rd_pln_2026q1": 99.774
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "36",
+   "isi": {
+    "rd_pln_2026q1": 99.936
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "32",
+   "isi": {
+    "rd_pln_2026q1": 100
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "31",
+   "isi": {
+    "rd_pln_2026q1": 100
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "33",
+   "isi": {
+    "rd_pln_2026q1": 100
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "34",
+   "isi": {
+    "rd_pln_2026q1": 100,
+    "spklu_2025": 48
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "35",
+   "isi": {
+    "rd_pln_2026q1": 99.965
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "51",
+   "isi": {
+    "rd_pln_2026q1": 100
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "52",
+   "isi": {
+    "rd_pln_2026q1": 99.571,
+    "spklu_2025": 41
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "53",
+   "isi": {
+    "rd_pln_2026q1": 96.804,
+    "spklu_2025": 38
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "61",
+   "isi": {
+    "rd_pln_2026q1": 85.874,
+    "spklu_2025": 55
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "62",
+   "isi": {
+    "rd_pln_2026q1": 83.832,
+    "spklu_2025": 25
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "63",
+   "isi": {
+    "rd_pln_2026q1": 99.454,
+    "spklu_2025": 53
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "64",
+   "isi": {
+    "rd_pln_2026q1": 92.967
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
+   }
+  },
+  {
+   "id": "65",
+   "isi": {
+    "rd_pln_2026q1": 81.95,
+    "spklu_2025": 7
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "71",
+   "isi": {
+    "rd_pln_2026q1": 99.565,
+    "spklu_2025": 32
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "75",
+   "isi": {
+    "rd_pln_2026q1": 99.863,
+    "spklu_2025": 8
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "72",
+   "isi": {
+    "rd_pln_2026q1": 95.935,
+    "spklu_2025": 21
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "74",
+   "isi": {
+    "rd_pln_2026q1": 97.899,
+    "spklu_2025": 13
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "76",
+   "isi": {
+    "rd_pln_2026q1": 97.222,
+    "spklu_2025": 8
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "73",
+   "isi": {
+    "rd_pln_2026q1": 98.987,
+    "spklu_2025": 71
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "81",
+   "isi": {
+    "rd_pln_2026q1": 90.688,
+    "spklu_2025": 15
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "82",
+   "isi": {
+    "rd_pln_2026q1": 94.262,
+    "spklu_2025": 9
+   },
+   "sumber": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "92",
+   "isi": {
+    "spklu_2025": 9
+   },
+   "sumber": {
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  },
+  {
+   "id": "91",
+   "isi": {
+    "spklu_2025": 23
+   },
+   "sumber": {
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
+   }
+  }
+ ]
+}

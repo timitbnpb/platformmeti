@@ -1,0 +1,277 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_05afd6a188",
+   "isi": {
+    "tahun_berdiri": 2000,
+    "lokasi": {
+     "kota": "Pontianak",
+     "provinsi": "Kalimantan Barat"
+    },
+    "situs": "https://prcfindonesia.org/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://prcfindonesia.org/sejarah/",
+    "lokasi": "https://prcfindonesia.org/sejarah/",
+    "situs": "https://prcfindonesia.org/"
+   }
+  },
+  {
+   "id": "en_277f1a390c",
+   "isi": {
+    "tahun_berdiri": 2003,
+    "lokasi": {
+     "kota": "Tokyo (Jepang)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.jfe-eng.co.jp/en/information/history.html",
+    "lokasi": "https://www.jfe-eng.co.jp/en/information/company.html"
+   }
+  },
+  {
+   "id": "en_35b2f8ab9a",
+   "isi": {
+    "tahun_berdiri": 2001,
+    "lokasi": {
+     "kota": "Tianjin (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://epaper.cs.com.cn/zgzqb/images/2025-12/16/B079/zqB07916.pdf",
+    "lokasi": "https://epaper.cs.com.cn/zgzqb/images/2025-12/16/B079/zqB07916.pdf"
+   }
+  },
+  {
+   "id": "en_4943f59989",
+   "isi": {
+    "tahun_berdiri": 1982,
+    "lokasi": {
+     "kota": "Xianyang (Tiongkok)"
+    },
+    "situs": "http://www.ch.com.cn/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.wikidata.org/wiki/Q5973509",
+    "lokasi": "http://www.ch.com.cn/",
+    "situs": "http://www.ch.com.cn/"
+   }
+  },
+  {
+   "id": "en_727f78b7f5",
+   "isi": {
+    "tahun_berdiri": 2003
+   },
+   "sumber": {
+    "tahun_berdiri": "https://basic.10jqka.com.cn/603806/company.html"
+   }
+  },
+  {
+   "id": "en_8d7c565560",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://ewsdata.rightsindevelopment.org/files/documents/14/ADB-42916-014_5WP0z0S.pdf"
+   }
+  },
+  {
+   "id": "en_a23a859808",
+   "isi": {
+    "lokasi": {
+     "kota": "Fort Myers (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.cbinsights.com/company/terrasmart"
+   }
+  },
+  {
+   "id": "en_aac574f476",
+   "isi": {
+    "tahun_berdiri": 2018
+   },
+   "sumber": {
+    "tahun_berdiri": "https://iwip.co.id/"
+   }
+  },
+  {
+   "id": "en_caaca00333",
+   "isi": {
+    "tahun_berdiri": 1993
+   },
+   "sumber": {
+    "tahun_berdiri": "https://basic.10jqka.com.cn/600089/company.html"
+   }
+  },
+  {
+   "id": "en_f0afc1eb21",
+   "isi": {
+    "tahun_berdiri": 2011,
+    "lokasi": {
+     "kota": "Xuzhou (Tiongkok)"
+    },
+    "situs": "https://www.solarspace.cn"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://pdf.dfcfw.com/pdf/H2_AN202309281600191895_1.pdf",
+    "lokasi": "https://pdf.dfcfw.com/pdf/H2_AN202309281600191895_1.pdf",
+    "situs": "https://pdf.dfcfw.com/pdf/H2_AN202309281600191895_1.pdf"
+   }
+  },
+  {
+   "id": "in_0b9f1d6242",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://upcrenewables.com/about"
+   }
+  },
+  {
+   "id": "in_69e0337f94",
+   "isi": {
+    "tahun_berdiri": 2012
+   },
+   "sumber": {
+    "tahun_berdiri": "https://kosherclimate.com/about/"
+   }
+  },
+  {
+   "id": "in_b126d8de5b",
+   "isi": {
+    "situs": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office"
+   },
+   "sumber": {
+    "situs": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office"
+   }
+  },
+  {
+   "id": "in_ef86dc676d",
+   "isi": {
+    "lokasi": {
+     "kota": "Foshan (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.lesso.com/contact"
+   }
+  },
+  {
+   "id": "l_808d114d4a",
+   "isi": {
+    "deskripsi": "Perangkat daerah Pemerintah Provinsi Sulawesi Tenggara yang menangani urusan energi dan sumber daya mineral serta berkantor di Kota Kendari."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.sultraprov.go.id/profil/tugas_pokok_fungsi"
+   }
+  },
+  {
+   "id": "p_05568287bd",
+   "isi": {
+    "tahun_berdiri": 1997,
+    "lokasi": {
+     "kota": "Jakarta Barat",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://www.multi-kabel.com"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.multi-kabel.com/about-us",
+    "lokasi": "https://www.multi-kabel.com/about-us",
+    "situs": "https://www.multi-kabel.com/about-us"
+   }
+  },
+  {
+   "id": "p_5fc1234af4",
+   "isi": {
+    "tahun_berdiri": 2005,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://bmtasiaindonesia.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://bmtasiaindonesia.com/about",
+    "lokasi": "https://aesi.or.id/anggota/pt-bmt-asia-indonesia/",
+    "situs": "https://aesi.or.id/anggota/pt-bmt-asia-indonesia/"
+   }
+  },
+  {
+   "id": "p_83cc0319b3",
+   "isi": {
+    "tahun_berdiri": 1996,
+    "lokasi": {
+     "kota": "Cilegon",
+     "provinsi": "Banten"
+    },
+    "situs": "https://www.kce.co.id"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.kce.co.id/en/about/who-we-are",
+    "lokasi": "https://aesi.or.id/anggota/pt-krakatau-chandra-energi/",
+    "situs": "https://aesi.or.id/anggota/pt-krakatau-chandra-energi/"
+   }
+  },
+  {
+   "id": "p_a0b4bd211a",
+   "isi": {
+    "tahun_berdiri": 2019,
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara"
+    },
+    "situs": "https://www.solarjayaenergy.co.id"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-solar-jaya-energy-indonesia/",
+    "lokasi": "https://aesi.or.id/anggota/pt-solar-jaya-energy-indonesia/",
+    "situs": "https://aesi.or.id/anggota/pt-solar-jaya-energy-indonesia/"
+   }
+  },
+  {
+   "id": "pm_06e29x94a26",
+   "isi": {
+    "tahun_berdiri": 1994,
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://dizamatra.com"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://dizamatra.com",
+    "lokasi": "https://www.emis.com/php/company-profile/ID/Pt_Dizamatra_Powerindo_en_7296989.html",
+    "situs": "https://dizamatra.com"
+   }
+  },
+  {
+   "id": "tk_bac43920",
+   "isi": {
+    "tahun_berdiri": 1993,
+    "situs": "https://www.sentramitradayautama.com"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.sentramitradayautama.com",
+    "situs": "https://www.sentramitradayautama.com"
+   }
+  },
+  {
+   "id": "p_f0f659560c",
+   "isi": {
+    "tahun_berdiri": 2012
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.cn/php/company-profile/ID/Pt_Zef_Energi_en_9299373.html"
+   }
+  }
+ ]
+}

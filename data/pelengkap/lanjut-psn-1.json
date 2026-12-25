@@ -1,0 +1,293 @@
+{
+ "berkas": "psn.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "psn-091",
+   "isi": {
+    "tonggak": [
+     {
+      "tgl": "2013-10",
+      "teks": "MoU Tsingshan Holding Group dan Bintang Delapan Group untuk proyek di Morowali",
+      "sumber": "https://en.wikipedia.org/wiki/Morowali_Industrial_Park"
+     },
+     {
+      "tgl": "2014-12-05",
+      "teks": "Peletakan batu pembangunan kawasan oleh Menteri Perindustrian",
+      "sumber": "https://en.wikipedia.org/wiki/Morowali_Industrial_Park"
+     },
+     {
+      "tgl": "2015-04",
+      "teks": "Perusahaan di kawasan mulai beroperasi",
+      "sumber": "https://en.wikipedia.org/wiki/Morowali_Industrial_Park"
+     },
+     {
+      "tgl": "2015-05-28",
+      "teks": "Presiden Joko Widodo meresmikan smelter",
+      "sumber": "https://en.wikipedia.org/wiki/Morowali_Industrial_Park"
+     }
+    ]
+   },
+   "sumber": {
+    "tonggak": "https://en.wikipedia.org/wiki/Morowali_Industrial_Park"
+   }
+  },
+  {
+   "id": "psn-094",
+   "isi": {
+    "pemrakarsa": [
+     {
+      "nama": "PT Kalimantan Industrial Park Indonesia (KIPI)",
+      "org_id": null
+     }
+    ]
+   },
+   "sumber": {
+    "pemrakarsa": "https://finance.detik.com/energi/d-5867779/terbesar-di-dunia-proyek-kawasan-industri-hijau-murni-digarap-swasta"
+   }
+  },
+  {
+   "id": "psn-097",
+   "isi": {
+    "tonggak": [
+     {
+      "tgl": "2018-04",
+      "teks": "Pembangunan kawasan industri dimulai",
+      "sumber": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park"
+     },
+     {
+      "tgl": "2018-08-30",
+      "teks": "PT IWIP berdiri",
+      "sumber": "https://iwip.co.id"
+     },
+     {
+      "tgl": "2019-10",
+      "teks": "Kegiatan tambang dimulai",
+      "sumber": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park"
+     },
+     {
+      "tgl": "2020-04",
+      "teks": "Produksi metalurgi dimulai",
+      "sumber": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park"
+     }
+    ]
+   },
+   "sumber": {
+    "tonggak": "https://en.wikipedia.org/wiki/Weda_Bay_Industrial_Park"
+   }
+  },
+  {
+   "id": "psn-113",
+   "isi": {
+    "listrik_ebt": "Direncanakan fasilitas penyimpanan energi baterai sodium-ion hingga 150 MW oleh PT Energy Tech Indonesia untuk mendukung pasokan energi kawasan"
+   },
+   "sumber": {
+    "listrik_ebt": "https://www.industry.co.id/read/148092/psn-wiraraja-perusahaan-raksasa-as-teken-kerja-sama-bangun-industri-semikonduktor-di-batam"
+   }
+  },
+  {
+   "id": "psn-207",
+   "isi": {
+    "listrik_ebt": "RDMP Balikpapan dipasok listrik dari pembangkit turbin gas (GTG) melalui 16 gardu"
+   },
+   "sumber": {
+    "listrik_ebt": "https://kpb.pertamina.com/en/media/news/press-releases/balikpapan-rdmps-power-grid-officially-100-operational-integrated-system-ready-to-support-strategic-unit-operations"
+   }
+  },
+  {
+   "id": "psn-205",
+   "isi": {
+    "investasi": {
+     "usd_miliar": 0.963,
+     "ket": "nilai investasi kapal FLNG saja (Agustus 2025), bukan seluruh proyek",
+     "sumber": "https://www.dunia-energi.com/floating-lng-pertama-di-indonesia-mulai-beroperasi-tahun-2027/"
+    }
+   },
+   "sumber": {
+    "investasi": "https://www.dunia-energi.com/floating-lng-pertama-di-indonesia-mulai-beroperasi-tahun-2027/"
+   }
+  },
+  {
+   "id": "psn-206",
+   "isi": {
+    "listrik_ebt": "Direncanakan pembangkit kogenerasi berbahan bakar LNG 570 MW di kilang"
+   },
+   "sumber": {
+    "listrik_ebt": "https://www.enerdata.net/publications/daily-energy-news/indonesias-pertamina-plans-gas-fired-plant-refinery-project-rosneft.html"
+   }
+  },
+  {
+   "id": "psn-208",
+   "isi": {
+    "kapasitas": {
+     "nilai": 150000,
+     "satuan": "barel minyak per hari (RDMP Balongan, naik dari 125 ribu)",
+     "ket": "kompleks petrokimia tidak termasuk angka ini"
+    },
+    "pemrakarsa": [
+     {
+      "nama": "Pertamina",
+      "org_id": "p_b1c52ad7b0"
+     }
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Kilang Pertamina Internasional",
+      "org_id": null
+     }
+    ],
+    "dana": [
+     "bumn"
+    ],
+    "tonggak": [
+     {
+      "tgl": "2021-02",
+      "teks": "Perombakan unit penyulingan minyak mentah (CDU) selesai dikerjakan sebagai bagian Fase 1",
+      "sumber": "https://www.industry.co.id/read/93735/lampaui-target-realisasi-konstruksi-rdmp-balongan-sudah-mencapai-3622-persen"
+     },
+     {
+      "tgl": "2021-09",
+      "teks": "EPC Fase 1 mencapai 30,43 persen",
+      "sumber": "https://www.industry.co.id/read/93735/lampaui-target-realisasi-konstruksi-rdmp-balongan-sudah-mencapai-3622-persen"
+     },
+     {
+      "tgl": "2022",
+      "teks": "RDMP Balongan selesai",
+      "sumber": "https://www.metrotvnews.com/read/N6GCxQBe-tingkatkan-produksi-bbm-dan-lpg-ini-peta-jalan-pembangunan-kilang-pertamina"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://www.metrotvnews.com/read/N6GCxQBe-tingkatkan-produksi-bbm-dan-lpg-ini-peta-jalan-pembangunan-kilang-pertamina",
+    "pemrakarsa": "https://kppip.go.id/en/priority-projects/refinery/refinery-development-master-plan-rdmp/",
+    "pelaksana": "https://www.industry.co.id/read/93735/lampaui-target-realisasi-konstruksi-rdmp-balongan-sudah-mencapai-3622-persen",
+    "dana": "https://kppip.go.id/en/priority-projects/refinery/refinery-development-master-plan-rdmp/",
+    "tonggak": "https://www.metrotvnews.com/read/N6GCxQBe-tingkatkan-produksi-bbm-dan-lpg-ini-peta-jalan-pembangunan-kilang-pertamina"
+   }
+  },
+  {
+   "id": "psn-209",
+   "isi": {
+    "kapasitas": {
+     "nilai": 67500,
+     "satuan": "kiloliter (13 tangki BBM PSN yang sudah beroperasi, September 2023)",
+     "ket": "tidak termasuk tangki Maumere yang saat itu dibangun"
+    },
+    "pemrakarsa": [
+     {
+      "nama": "Pertamina",
+      "org_id": "p_b1c52ad7b0"
+     }
+    ],
+    "pelaksana": [
+     {
+      "nama": "PT Pertamina Patra Niaga",
+      "org_id": null
+     }
+    ],
+    "tonggak": [
+     {
+      "tgl": "2023-09",
+      "teks": "13 tangki BBM PSN beroperasi dan tangki BBM Maumere sedang dibangun",
+      "sumber": "https://www.cnnindonesia.com/ekonomi/20230926094801-625-1003749/pertamina-patra-niaga-kebut-psn-tanki-bbm-dan-lpg-di-indonesia-timur/amp"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://www.cnnindonesia.com/ekonomi/20230926094801-625-1003749/pertamina-patra-niaga-kebut-psn-tanki-bbm-dan-lpg-di-indonesia-timur/amp",
+    "pemrakarsa": "https://www.cnnindonesia.com/ekonomi/20230926094801-625-1003749/pertamina-patra-niaga-kebut-psn-tanki-bbm-dan-lpg-di-indonesia-timur/amp",
+    "pelaksana": "https://www.cnnindonesia.com/ekonomi/20230926094801-625-1003749/pertamina-patra-niaga-kebut-psn-tanki-bbm-dan-lpg-di-indonesia-timur/amp",
+    "tonggak": "https://www.cnnindonesia.com/ekonomi/20230926094801-625-1003749/pertamina-patra-niaga-kebut-psn-tanki-bbm-dan-lpg-di-indonesia-timur/amp"
+   }
+  },
+  {
+   "id": "psn-211",
+   "isi": {
+    "investasi": {
+     "rp_triliun": 1.152,
+     "ket": "anggaran APBN paket jargas 2025-2026 (115.264 sambungan), bukan total program",
+     "sumber": "https://migas.esdm.go.id/post/ditjen-migas-percepat-proyek-jargas-multi-years-tekankan-target-serapan-anggaran-dan-kinerja-kontraktor"
+    }
+   },
+   "sumber": {
+    "investasi": "https://migas.esdm.go.id/post/ditjen-migas-percepat-proyek-jargas-multi-years-tekankan-target-serapan-anggaran-dan-kinerja-kontraktor"
+   }
+  },
+  {
+   "id": "psn-214",
+   "isi": {
+    "listrik_ebt": "Metanol dari pabrik di Bojonegoro akan menopang program bahan bakar nabati",
+    "tonggak": [
+     {
+      "tgl": "2023-02",
+      "teks": "Ditetapkan sebagai salah satu dari 10 Proyek Strategis Nasional baru",
+      "sumber": "https://insight.kontan.co.id/news/proyek-biofuel-us-14-miliar-dimulai"
+     },
+     {
+      "tgl": "2027-12",
+      "teks": "Target pabrik metanol selesai",
+      "sumber": "https://www.thejakartapost.com/business/2025/09/29/ri-to-establish-methanol-ethanol-factories-to-curb-imports"
+     }
+    ]
+   },
+   "sumber": {
+    "listrik_ebt": "https://www.dunia-energi.com/?p=72662",
+    "tonggak": "https://insight.kontan.co.id/news/proyek-biofuel-us-14-miliar-dimulai"
+   }
+  },
+  {
+   "id": "psn-221",
+   "isi": {
+    "kapasitas": {
+     "nilai": 238.5,
+     "satuan": "kiloliter bensin sawit per hari (rencana pabrik)",
+     "ket": "rencana di Musi Banyuasin dan Pelalawan menurut ESDM, Januari 2022"
+    },
+    "pemrakarsa": [
+     {
+      "nama": "Institut Teknologi Bandung (Pusat Rekayasa Katalisis)",
+      "org_id": null
+     },
+     {
+      "nama": "BPDPKS",
+      "org_id": null
+     }
+    ],
+    "listrik_ebt": "Minyak sawit industri (IVO) diolah menjadi bensin sawit sebagai bahan bakar nabati pengganti bensin fosil",
+    "tonggak": [
+     {
+      "tgl": "2022-01-11",
+      "teks": "Demonstrasi produksi bensin sawit di Kudus",
+      "sumber": "https://itb.ac.id/news/in-cooperation-with-bpdpks-itb-developed-palm-gasoline-or-bensa/58377"
+     },
+     {
+      "tgl": "2022-01-25",
+      "teks": "Menteri ESDM meninjau pabrik percontohan di Kudus",
+      "sumber": "https://www.esdm.go.id/en/media-center/news-archives/after-biodesel-and-bioavtur-indonesia-trials-palm-oil-gasoline"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://www.esdm.go.id/en/media-center/news-archives/after-biodesel-and-bioavtur-indonesia-trials-palm-oil-gasoline",
+    "pemrakarsa": "https://itb.ac.id/news/in-cooperation-with-bpdpks-itb-developed-palm-gasoline-or-bensa/58377",
+    "listrik_ebt": "https://itb.ac.id/news/in-cooperation-with-bpdpks-itb-developed-palm-gasoline-or-bensa/58377",
+    "tonggak": "https://itb.ac.id/news/in-cooperation-with-bpdpks-itb-developed-palm-gasoline-or-bensa/58377"
+   }
+  },
+  {
+   "id": "psn-p01c",
+   "isi": {
+    "tonggak": [
+     {
+      "tgl": "2022-04-19",
+      "teks": "Quantum dan ib vogt mengumumkan rencana PLTS 3,5 GW dengan baterai 12 GWh di Kepulauan Riau",
+      "sumber": "https://www.argusmedia.com/en/news/2323287-firms-partner-to-export-clean-electricity-to-singapore"
+     }
+    ]
+   },
+   "sumber": {
+    "tonggak": "https://www.argusmedia.com/en/news/2323287-firms-partner-to-export-clean-electricity-to-singapore"
+   }
+  }
+ ]
+}

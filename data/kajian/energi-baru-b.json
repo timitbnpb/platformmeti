@@ -1,0 +1,1564 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Uni Emirat Arab",
+    "en": "United Arab Emirates"
+   },
+   "iso2": "ae",
+   "program": {
+    "id": "PLTN Barakah, empat unit APR1400 oleh konsorsium Korea",
+    "en": "Barakah plant, four APR1400 units by a Korean consortium"
+   },
+   "mulai": {
+    "id": "Kontraktor dipilih Desember 2009, beton pertama 2012",
+    "en": "Contractor chosen December 2009, first concrete 2012"
+   },
+   "hasil": {
+    "id": "Empat unit beroperasi komersial sejak September 2024, sekitar 40 TWh per tahun atau seperempat listrik negara.",
+    "en": "All four units in commercial operation since September 2024, about 40 TWh a year or a quarter of national power."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Nilai kontrak pembangunan dan bahan bakar awal",
+      "en": "Construction and initial fuel contract"
+     },
+     "nilai": 20.4,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2009,
+     "sumber": "b1"
+    },
+    {
+     "label": {
+      "id": "Pembiayaan proyek",
+      "en": "Project finance"
+     },
+     "nilai": 24.4,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2016,
+     "sumber": "b1"
+    },
+    {
+     "label": {
+      "id": "Kapasitas neto empat unit",
+      "en": "Net capacity of four units"
+     },
+     "nilai": 5348,
+     "satuan": {
+      "id": "MWe",
+      "en": "MWe"
+     },
+     "tahun": 2026,
+     "sumber": "b1"
+    },
+    {
+     "label": {
+      "id": "Porsi listrik nasional",
+      "en": "Share of national electricity"
+     },
+     "nilai": 25,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2026,
+     "sumber": "b1"
+    }
+   ],
+   "deret": [
+    [
+     2021,
+     1337
+    ],
+    [
+     2022,
+     2674
+    ],
+    [
+     2023,
+     4011
+    ],
+    [
+     2024,
+     5348
+    ]
+   ],
+   "deret_satuan": {
+    "id": "MWe neto beroperasi komersial pada akhir tahun (dihitung dari tanggal operasi tiap unit)",
+    "en": "Net MWe in commercial operation at year end (derived from unit dates)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Satu desain referensi dibangun empat unit berurutan di satu tapak",
+     "en": "One reference design built four times in sequence on one site"
+    },
+    {
+     "id": "Regulator nuklir tersendiri (FANR) yang memberi izin bertahap",
+     "en": "A dedicated nuclear regulator (FANR) licensing in stages"
+    },
+    {
+     "id": "Mitra pemasok ikut menanam modal lewat perusahaan patungan",
+     "en": "The vendor took equity through a joint venture"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Negara tanpa pengalaman nuklir mengoperasikan empat unit besar dalam sekitar 12 tahun sejak beton pertama.",
+    "en": "A newcomer had four large units running about 12 years after first concrete."
+   },
+   "yang_gagal": {
+    "id": "Start unit 1 mundur sedikitnya 18 bulan karena regulator menemukan lebih dari 400 catatan kesiapan operator.",
+    "en": "Unit 1 start-up slipped by at least 18 months after the regulator raised over 400 findings on operator readiness."
+   },
+   "pelajaran": {
+    "id": "Siapkan orang dan organisasi operator sejak awal; bangunan selesai belum berarti siap operasi.",
+    "en": "Build the operator's people and organisation early; a finished plant is not a ready plant."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b1"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Korea Selatan",
+    "en": "South Korea"
+   },
+   "iso2": "kr",
+   "program": {
+    "id": "Armada PLTN dengan desain yang dibakukan dan diekspor",
+    "en": "A reactor fleet built on standardised designs and exported"
+   },
+   "mulai": {
+    "id": "Program alih teknologi pembakuan desain dimulai 1987",
+    "en": "Technology transfer for standardisation started in 1987"
+   },
+   "hasil": {
+    "id": "Sekitar 25,6 GWe beroperasi, 29 persen listrik 2025, faktor kapasitas sekitar 85 persen; mengekspor ke UEA dan Ceko.",
+    "en": "About 25.6 GWe operating, 29 percent of 2025 power, capacity factor about 85 percent; exports to the UAE and Czechia."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas reaktor beroperasi",
+      "en": "Operable reactor capacity"
+     },
+     "nilai": 25.6,
+     "satuan": {
+      "id": "GWe",
+      "en": "GWe"
+     },
+     "tahun": 2026,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Listrik nuklir",
+      "en": "Nuclear generation"
+     },
+     "nilai": 185,
+     "satuan": {
+      "id": "TWh",
+      "en": "TWh"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Faktor kapasitas armada",
+      "en": "Fleet capacity factor"
+     },
+     "nilai": 85,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Kontrak dua unit Dukovany, Ceko",
+      "en": "Contract for two Dukovany units, Czechia"
+     },
+     "nilai": 18.6,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Alih teknologi bertahap sampai desain sendiri (OPR1000 lalu APR1400)",
+     "en": "Staged technology transfer up to own designs (OPR1000 then APR1400)"
+    },
+    {
+     "id": "Kebijakan penghentian nuklir 2017 dibalik pada 2022, dan dua unit baru ditegaskan Januari 2026",
+     "en": "The 2017 phase-out policy was reversed in 2022, and two new units were confirmed in January 2026"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Membangun desain yang sama berulang kali membentuk industri lokal yang mampu mengekspor.",
+    "en": "Repeating one design built a domestic industry able to export."
+   },
+   "yang_gagal": {
+    "id": "Kebijakan berubah saat ganti pemerintahan (beberapa unit rencana dibatalkan) dan pernah ada masalah kabel serta komponen yang menunda proyek lebih dari setahun.",
+    "en": "Policy swung with government changes (several planned units cancelled), and faulty cabling and parts delayed projects by more than a year."
+   },
+   "pelajaran": {
+    "id": "Pilih sedikit desain, ulangi, dan sepakati arah jangka panjang lintas pemerintahan.",
+    "en": "Pick few designs, repeat them, and secure a long-term direction across governments."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b2"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Turki",
+    "en": "Turkey"
+   },
+   "iso2": "tr",
+   "program": {
+    "id": "PLTN Akkuyu 4 x 1.200 MWe dengan skema bangun, miliki, operasikan oleh Rosatom",
+    "en": "Akkuyu 4 x 1,200 MWe under a Rosatom build-own-operate scheme"
+   },
+   "mulai": {
+    "id": "Perjanjian antarpemerintah Mei 2010, beton unit 1 April 2018",
+    "en": "Intergovernmental agreement May 2010, unit 1 concrete April 2018"
+   },
+   "hasil": {
+    "id": "Per 22 Desember 2026 unit 1 belum tercatat beroperasi. Uji hidrolik dingin selesai Oktober; menteri menargetkan start awal dalam beberapa minggu (13 November 2026).",
+    "en": "As of 22 December 2026 unit 1 is not recorded as operating. Cold hydraulic tests finished in October; the minister targeted initial start-up within weeks (13 November 2026)."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Nilai proyek pada perjanjian 2010",
+      "en": "Project value in the 2010 agreement"
+     },
+     "nilai": 20,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2010,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Harga beli listrik tetap sebagian produksi, 15 tahun",
+      "en": "Fixed purchase price for part of output, 15 years"
+     },
+     "nilai": 12.35,
+     "satuan": {
+      "id": "sen USD per kWh",
+      "en": "US cents per kWh"
+     },
+     "tahun": 2010,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Kapasitas bruto empat unit",
+      "en": "Gross capacity of four units"
+     },
+     "nilai": 4800,
+     "satuan": {
+      "id": "MWe",
+      "en": "MWe"
+     },
+     "tahun": 2026,
+     "sumber": "b3"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Pemasok membiayai, memiliki, dan mengoperasikan",
+     "en": "The vendor finances, owns and operates"
+    },
+    {
+     "id": "Jaminan beli 70 persen listrik unit 1 dan 2 serta 30 persen unit 3 dan 4",
+     "en": "Purchase guarantee for 70 percent of units 1 and 2 output and 30 percent of units 3 and 4"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Konstruksi empat unit berjalan tanpa modal awal dari negara tuan rumah.",
+    "en": "Four units are under construction without host-state upfront capital."
+   },
+   "yang_gagal": {
+    "id": "Lebih dari delapan tahun setelah beton pertama, unit 1 belum beroperasi; ketergantungan pada satu negara pemasok membawa risiko sanksi dan peralatan.",
+    "en": "More than eight years after first concrete, unit 1 is not operating; reliance on one supplier country carries sanction and equipment risk."
+   },
+   "pelajaran": {
+    "id": "Skema pemasok memiliki pembangkit mengurangi beban modal, tetapi mengunci harga dan ketergantungan untuk puluhan tahun.",
+    "en": "Vendor ownership lowers the capital burden but locks in price and dependence for decades."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b3",
+    "b4"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Bangladesh",
+    "en": "Bangladesh"
+   },
+   "iso2": "bd",
+   "program": {
+    "id": "PLTN Rooppur 2 x 1.200 MWe (VVER) dengan kredit Rusia",
+    "en": "Rooppur 2 x 1,200 MWe (VVER) on Russian credit"
+   },
+   "mulai": {
+    "id": "Kontrak umum Desember 2015, beton unit 1 November 2017",
+    "en": "General contract December 2015, unit 1 concrete November 2017"
+   },
+   "hasil": {
+    "id": "Unit 1 tersambung jaringan 17 November 2026 (uji, awal 350 MW). Target operasi komersial Desember 2026 belum terkonfirmasi; unit 2 ditargetkan Desember 2027.",
+    "en": "Unit 1 reached the grid on 17 November 2026 (test run, 350 MW initially). The December 2026 commercial target is unconfirmed; unit 2 is targeted for December 2027."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Nilai kontrak utama",
+      "en": "Main contract value"
+     },
+     "nilai": 12.65,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2015,
+     "sumber": "b5"
+    },
+    {
+     "label": {
+      "id": "Kredit Rusia untuk 90 persen proyek",
+      "en": "Russian credit for 90 percent of the project"
+     },
+     "nilai": 11.38,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2016,
+     "sumber": "b5"
+    },
+    {
+     "label": {
+      "id": "Kenaikan biaya yang disetujui, terutama akibat kurs",
+      "en": "Approved cost increase, mainly exchange rate"
+     },
+     "nilai": 23,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2026,
+     "sumber": "b5"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Kontrak terima jadi, operator pemasok merawat tahun pertama",
+     "en": "Turnkey contract with the vendor maintaining the first year"
+    },
+    {
+     "id": "Kredit ekspor berbunga mengambang dengan batas 4 persen, tenor 28 tahun",
+     "en": "Export credit at a floating rate capped at 4 percent over 28 years"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Negara dengan jaringan lemah berhasil memasukkan listrik nuklir pertama.",
+    "en": "A country with a weak grid delivered its first nuclear power."
+   },
+   "yang_gagal": {
+    "id": "Jadwal unit 2 semula 2024; sanksi mengganggu pembayaran dolar, saluran transmisi dan katup pengaman menunda, dan biaya rupiah lokal membengkak karena taka melemah.",
+    "en": "Unit 2 was first due in 2024; sanctions disrupted dollar payments, transmission and safety valves caused delays, and local-currency cost rose as the taka weakened."
+   },
+   "pelajaran": {
+    "id": "Hitung risiko kurs, sanksi, dan jaringan transmisi sebelum menandatangani kredit pemasok.",
+    "en": "Price in currency, sanction and transmission risk before signing vendor credit."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b5",
+    "b6",
+    "b30",
+    "b31"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Amerika Serikat",
+    "en": "United States"
+   },
+   "iso2": "us",
+   "program": {
+    "id": "Vogtle 3 dan 4 (AP1000) serta proyek SMR NuScale di Utah yang batal",
+    "en": "Vogtle 3 and 4 (AP1000) and the cancelled NuScale SMR project for Utah utilities"
+   },
+   "mulai": {
+    "id": "Kontrak Vogtle April 2008",
+    "en": "Vogtle contract April 2008"
+   },
+   "hasil": {
+    "id": "Vogtle 3 dan 4 tersambung 2023 dan 2024 jauh lebih mahal dari rencana. Proyek NuScale enam modul dibatalkan November 2023.",
+    "en": "Vogtle 3 and 4 connected in 2023 and 2024 far over budget. The six-module NuScale project was cancelled in November 2023."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Perkiraan awal biaya Vogtle",
+      "en": "Initial Vogtle cost estimate"
+     },
+     "nilai": 14,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2008,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Perkiraan total Vogtle",
+      "en": "Vogtle total price estimate"
+     },
+     "nilai": 30.34,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2022,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Harga listrik SMR NuScale saat rencana",
+      "en": "NuScale SMR power price as planned"
+     },
+     "nilai": 55,
+     "satuan": {
+      "id": "USD per MWh",
+      "en": "USD per MWh"
+     },
+     "tahun": 2021,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Batas atas harga SMR setelah inflasi biaya",
+      "en": "Upper NuScale price after cost inflation"
+     },
+     "nilai": 100,
+     "satuan": {
+      "id": "USD per MWh",
+      "en": "USD per MWh"
+     },
+     "tahun": 2022,
+     "sumber": "b7"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Biaya Vogtle masuk basis tarif utilitas teregulasi sehingga ditanggung pelanggan",
+     "en": "Vogtle costs entered the regulated utility rate base, so customers carry them"
+    },
+    {
+     "id": "Dukungan pinjaman federal dan kredit pajak produksi",
+     "en": "Federal loan guarantees and production tax credits"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Kedua unit akhirnya beroperasi dan desain AP1000 kini diperbarui sertifikasinya.",
+    "en": "Both units now run and the AP1000 design certification is being renewed."
+   },
+   "yang_gagal": {
+    "id": "Unit pertama dari suatu desain membengkak lebih dari dua kali; pemasok utama bermasalah keuangan; SMR batal saat perkiraan harga listrik naik tajam.",
+    "en": "First-of-a-kind units more than doubled in cost, the lead vendor ran into financial trouble, and the SMR project died when its power price jumped."
+   },
+   "pelajaran": {
+    "id": "Jangan jadi pembeli unit pertama suatu desain; minta desain yang sudah selesai dibangun dan pembagian risiko biaya yang jelas.",
+    "en": "Do not be the first buyer of a design; require one already built and a clear split of cost risk."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b7"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Filipina",
+    "en": "Philippines"
+   },
+   "iso2": "ph",
+   "program": {
+    "id": "PLTN Bataan 621 MWe yang tidak pernah beroperasi dan rencana kebangkitan nuklir",
+    "en": "The never-operated 621 MWe Bataan plant and the nuclear revival plan"
+   },
+   "mulai": {
+    "id": "Konstruksi Bataan Juli 1976; organisasi pelaksana nuklir baru 2016",
+    "en": "Bataan construction July 1976; new nuclear implementing organisation in 2016"
+   },
+   "hasil": {
+    "id": "Bataan selesai 1984 tetapi tidak pernah diisi bahan bakar. Studi kelayakan KHNP dimulai Januari 2025; rancangan aturan September 2026 menyebut pasokan nuklir dari 2038, lebih lambat dari target 2032.",
+    "en": "Bataan was completed in 1984 but never fuelled. A KHNP feasibility study started January 2025; a September 2026 draft rule speaks of nuclear supply from 2038, later than the 2032 target."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Biaya pembangunan Bataan",
+      "en": "Bataan construction cost"
+     },
+     "nilai": 1.9,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 1984,
+     "sumber": "b8"
+    },
+    {
+     "label": {
+      "id": "Perkiraan biaya menghidupkan kembali",
+      "en": "Estimated refurbishment cost"
+     },
+     "nilai": 2.3,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2022,
+     "sumber": "b8"
+    },
+    {
+     "label": {
+      "id": "Biaya perawatan pembangkit mati",
+      "en": "Upkeep of the idle plant"
+     },
+     "nilai": 800000,
+     "satuan": {
+      "id": "USD per tahun",
+      "en": "USD per year"
+     },
+     "tahun": null,
+     "sumber": "b8"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Undang-undang RA 12305 (September 2025) membentuk regulator PhilATOM",
+     "en": "Republic Act 12305 (September 2025) created the PhilATOM regulator"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Kerangka hukum regulator sudah disahkan dan swasta besar mulai menjajaki studi.",
+    "en": "The regulator law is in place and large private firms have started studies."
+   },
+   "yang_gagal": {
+    "id": "Proyek pertama gagal karena masalah keuangan, keraguan keselamatan gempa, dan keputusan politik setelah Chernobyl. Per Oktober 2026 komisioner PhilATOM belum diangkat.",
+    "en": "The first project failed on finances, earthquake safety doubts and a political decision after Chernobyl. As of October 2026 no PhilATOM commissioners had been appointed."
+   },
+   "pelajaran": {
+    "id": "Regulator harus berfungsi, bukan hanya disahkan; kepercayaan publik dan kajian gempa menentukan sejak pemilihan tapak.",
+    "en": "A regulator must function, not just exist in law; public trust and seismic study matter from siting."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b8"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "iso2": "au",
+   "program": {
+    "id": "Hidrogen terbarukan dengan kredit produksi Hydrogen Headstart",
+    "en": "Renewable hydrogen with Hydrogen Headstart production credits"
+   },
+   "mulai": {
+    "id": "Program Headstart diumumkan dalam anggaran 2023-24",
+    "en": "Headstart announced in the 2023-24 Budget"
+   },
+   "hasil": {
+    "id": "Dua proyek menang putaran 1; tujuh masuk daftar pendek putaran 2 (Mei 2026). Anggaran putaran 2 dipangkas dan sejumlah proyek besar batal.",
+    "en": "Two projects won round 1; seven were shortlisted for round 2 (May 2026). Round 2 funding was cut and some large projects were dropped."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Komitmen putaran 1 untuk dua proyek, lebih dari",
+      "en": "Round 1 commitment to two projects, more than"
+     },
+     "nilai": 1.2,
+     "satuan": {
+      "id": "miliar dolar Australia",
+      "en": "AUD billion"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    },
+    {
+     "label": {
+      "id": "Anggaran putaran 2 setelah dipangkas",
+      "en": "Round 2 budget after revision"
+     },
+     "nilai": 1,
+     "satuan": {
+      "id": "miliar dolar Australia",
+      "en": "AUD billion"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    },
+    {
+     "label": {
+      "id": "Elektroliser tujuh proyek daftar pendek (dijumlah dari tabel)",
+      "en": "Electrolysis in seven shortlisted projects (summed from the table)"
+     },
+     "nilai": 2180,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    },
+    {
+     "label": {
+      "id": "Proyek BP H2Kwinana yang dibatalkan",
+      "en": "Cancelled BP H2Kwinana project"
+     },
+     "nilai": 105,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2026,
+     "sumber": "b10"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Kredit produksi 10 tahun menutup selisih biaya hidrogen terbarukan dan harga pasar",
+     "en": "A ten-year production credit bridges cost and market price"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Dukungan per hasil produksi dan dibagikan lewat lelang kompetitif; pengaju besar tetap datang.",
+    "en": "Support paid on output through competition still draws large applicants."
+   },
+   "yang_gagal": {
+    "id": "BP membatalkan H2Kwinana setelah tidak lolos pendanaan, meski sudah punya perjanjian beli dengan empat pelanggan.",
+    "en": "BP cancelled H2Kwinana after missing funding, despite offtake agreements with four customers."
+   },
+   "pelajaran": {
+    "id": "Jangan umumkan target produksi tanpa pembeli dan tanpa dana penutup selisih harga.",
+    "en": "Do not set output targets without buyers and money to cover the price gap."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b9",
+    "b10"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Chili",
+    "en": "Chile"
+   },
+   "iso2": "cl",
+   "program": {
+    "id": "Strategi Nasional Hidrogen Hijau 2020 dan pembaruannya 2026",
+    "en": "National Green Hydrogen Strategy of 2020 and its 2026 update"
+   },
+   "mulai": {
+    "id": "2020",
+    "en": "2020"
+   },
+   "hasil": {
+    "id": "Pembaruan yang dikonsultasikan menurunkan ambisi: target 25 GW elektroliser 2030 diganti sasaran produksi 100 sampai 200 ribu ton untuk dalam negeri di awal dekade berikut.",
+    "en": "The consulted update lowered ambition: the 25 GW electrolyser target for 2030 gave way to 100 to 200 kt of domestic output early next decade."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Target elektroliser 2030 dalam strategi 2020",
+      "en": "2030 electrolyser target in the 2020 strategy"
+     },
+     "nilai": 25,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2020,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Perkiraan biaya produksi 2030, kurang dari",
+      "en": "Expected 2030 production cost, below"
+     },
+     "nilai": 4,
+     "satuan": {
+      "id": "USD per kg",
+      "en": "USD per kg"
+     },
+     "tahun": 2026,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Investasi proyek disetujui atau dalam kajian lingkungan, lebih dari",
+      "en": "Project investment approved or under environmental review, over"
+     },
+     "nilai": 30,
+     "satuan": {
+      "id": "miliar USD",
+      "en": "USD billion"
+     },
+     "tahun": 2026,
+     "sumber": "b11"
+    },
+    {
+     "label": {
+      "id": "Potensi produksi proyek tersebut",
+      "en": "Potential output of those projects"
+     },
+     "nilai": 980,
+     "satuan": {
+      "id": "ribu ton per tahun",
+      "en": "kt per year"
+     },
+     "tahun": 2026,
+     "sumber": "b11"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Fasilitas pembiayaan lebih dari USD 1 miliar untuk menurunkan biaya modal",
+     "en": "A finance facility of over USD 1 billion to cut capital cost"
+    },
+    {
+     "id": "Rancangan insentif pajak bagi pembeli hidrogen lewat lelang, batas USD 5 per kg pada 2026",
+     "en": "A draft auctioned tax credit for hydrogen buyers, capped at USD 5 per kg in 2026"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Pemerintah berani merevisi target dan mengalihkan fokus ke pemakaian dalam negeri serta infrastruktur.",
+    "en": "The government revised targets openly and turned to domestic use and infrastructure."
+   },
+   "yang_gagal": {
+    "id": "Sasaran biaya USD 1,5 per kg dan 25 GW terbukti jauh dari kenyataan; pembeli proyek besar sulit didapat.",
+    "en": "The USD 1.5 per kg and 25 GW goals proved far from reality; large projects struggle to find buyers."
+   },
+   "pelajaran": {
+    "id": "Ukur keberhasilan dari permintaan dan infrastruktur, bukan dari GW yang diumumkan.",
+    "en": "Measure success by demand and infrastructure, not by announced GW."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b11",
+    "b12"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Badan pelaksana program nuklir sebelum memilih vendor",
+    "en": "A programme organisation before choosing a vendor"
+   },
+   "isi": {
+    "id": "Satu organisasi dengan mandat presiden mengurus tapak, hukum, orang, dan pendanaan sebelum tender.",
+    "en": "One body with a head-of-government mandate handles siting, law, people and finance before tendering."
+   },
+   "bukti_hasil": {
+    "id": "Vietnam membentuk komite pengarah pada Januari 2025 setelah parlemen menghidupkan lagi programnya; Filipina membentuk organisasi serupa pada 2016. Indonesia pernah merencanakannya pada 2016 tetapi tidak jadi.",
+    "en": "Vietnam formed a steering committee in January 2025 after parliament restarted its programme; the Philippines formed a similar body in 2016. Indonesia planned one in 2016 but it did not happen."
+   },
+   "syarat_di_indonesia": {
+    "id": "Perpres NEPIO terbit; per 21 Desember 2026 rancangannya sudah di Sekretariat Negara dan menunggu keputusan Presiden. Agenda METI 2027 dapat mendorong lewat usulan pasal di RUU EBET.",
+    "en": "The NEPIO decree has to be issued; as of 21 December 2026 the draft is at the State Secretariat awaiting the President. METI's 2027 agenda can push this through proposed articles in the new and renewable energy bill."
+   },
+   "negara": [
+    "vn",
+    "ph"
+   ],
+   "sumber": [
+    "b13",
+    "b8",
+    "b15",
+    "b16",
+    "b32"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Regulator yang sudah bekerja dan berani menunda",
+    "en": "A working regulator that can say no"
+   },
+   "isi": {
+    "id": "Regulator mandiri dengan staf, anggaran, dan pimpinan lengkap sebelum izin konstruksi.",
+    "en": "An independent regulator with staff, budget and leadership in place before construction licensing."
+   },
+   "bukti_hasil": {
+    "id": "FANR menunda start Barakah 1 sampai operator siap; Filipina sudah punya undang-undang tetapi komisionernya belum diangkat per Oktober 2026.",
+    "en": "FANR held back Barakah 1 until the operator was ready; the Philippines has the law but no commissioners as of October 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Perkuat Bapeten untuk menilai desain reaktor besar, SMR, dan reaktor terapung: jumlah penilai, dana, dan kerja sama peninjauan dengan regulator negara asal desain.",
+    "en": "Strengthen Bapeten to assess large, small and floating designs: reviewers, budget and cooperation with the origin-country regulator."
+   },
+   "negara": [
+    "ae",
+    "ph"
+   ],
+   "sumber": [
+    "b1",
+    "b8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Desain referensi yang sudah terbangun, diulang",
+    "en": "A proven reference design, repeated"
+   },
+   "isi": {
+    "id": "Pilih desain yang unitnya sudah beroperasi, lalu bangun beberapa unit berurutan.",
+    "en": "Choose a design with operating units and build several in sequence."
+   },
+   "bukti_hasil": {
+    "id": "Korea membakukan desain sejak 1987 dan Barakah mengulang APR1400 empat kali; Vogtle sebagai unit awal AP1000 di AS membengkak lebih dari dua kali.",
+    "en": "Korea standardised from 1987 and Barakah repeated the APR1400 four times; Vogtle, the early US AP1000, more than doubled in cost."
+   },
+   "syarat_di_indonesia": {
+    "id": "Syarat tender: desain referensi beroperasi dan rencana lebih dari satu unit, termasuk porsi pasokan lokal yang realistis.",
+    "en": "Tender condition: an operating reference plant, a multi-unit plan and a realistic local supply share."
+   },
+   "negara": [
+    "kr",
+    "ae",
+    "us"
+   ],
+   "sumber": [
+    "b2",
+    "b1",
+    "b7"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pembiayaan dan risiko disepakati tertulis sebelum konstruksi",
+    "en": "Finance and risk settled before construction"
+   },
+   "isi": {
+    "id": "Tentukan siapa menanggung pembengkakan biaya, kurs, sanksi, dan penundaan, serta bagaimana listrik dibeli.",
+    "en": "Fix who bears cost overrun, currency, sanction and delay risk, and how power is bought."
+   },
+   "bukti_hasil": {
+    "id": "Turki memakai harga beli tetap sebagian produksi; Bangladesh memakai kredit pemasok dan terkena kenaikan biaya akibat kurs serta masalah pembayaran dolar.",
+    "en": "Turkey uses a fixed offtake price for part of output; Bangladesh used vendor credit and was hit by currency cost and dollar payment problems."
+   },
+   "syarat_di_indonesia": {
+    "id": "Skema beli PLN dan jaminan negara harus selaras dengan Perpres tarif dan kemampuan fiskal.",
+    "en": "PLN offtake and state guarantees must fit tariff rules and fiscal capacity."
+   },
+   "negara": [
+    "tr",
+    "bd",
+    "ae"
+   ],
+   "sumber": [
+    "b3",
+    "b5",
+    "b1"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jaringan, bahan bakar bekas, dan komisioning direncanakan bersama pembangkit",
+    "en": "Grid, spent fuel and commissioning planned with the plant"
+   },
+   "isi": {
+    "id": "Transmisi, cadangan sistem, dan jalur limbah masuk jadwal dan anggaran yang sama.",
+    "en": "Transmission, system reserve and the waste route sit in the same schedule and budget."
+   },
+   "bukti_hasil": {
+    "id": "Rooppur sempat menunggu saluran transmisi (selesai Juni 2025) lalu tertahan katup pengaman (September 2026); Finlandia menyiapkan fasilitas pembuangan dalam selama puluhan tahun dan mendapat izin operasi Oktober 2026.",
+    "en": "Rooppur waited on its transmission line (done June 2025) and then on safety valves (September 2026); Finland prepared deep disposal over decades and licensed it in October 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Unit 250 MW di Sumatera-Bangka dan Kalimantan perlu kajian cadangan sistem dan perkuatan jaringan; dana limbah dipungut sejak operasi pertama.",
+    "en": "The 250 MW units need reserve and grid studies; collect waste funds from first operation."
+   },
+   "negara": [
+    "bd",
+    "fi"
+   ],
+   "sumber": [
+    "b31",
+    "b30",
+    "b14",
+    "b15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Persetujuan publik dan daerah sebelum tapak dikunci",
+    "en": "Public and local consent before locking a site"
+   },
+   "isi": {
+    "id": "Proses musyawarah terbuka dengan hak pendapat daerah, bukan sekadar sosialisasi.",
+    "en": "Open deliberation with a real local say, not just outreach."
+   },
+   "bukti_hasil": {
+    "id": "Korea melanjutkan dua unit pada 2017 setelah komite warga memilih 59,5 persen; di Finlandia dewan kota tuan rumah fasilitas pembuangan punya hak veto dan mendukung.",
+    "en": "Korea resumed two units in 2017 after a citizens' committee voted 59.5 percent; in Finland the host municipality had a veto and supported disposal."
+   },
+   "syarat_di_indonesia": {
+    "id": "Survei independen terbaru di tiap calon tapak; survei nasional BATAN terakhir 2010 sampai 2016.",
+    "en": "Fresh independent surveys at each candidate site; the last national series ran 2010 to 2016."
+   },
+   "negara": [
+    "kr",
+    "fi"
+   ],
+   "sumber": [
+    "b2",
+    "b14",
+    "b15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Hidrogen rendah emisi dimulai dari pemakai yang sudah ada",
+    "en": "Start low-emissions hydrogen with existing users"
+   },
+   "isi": {
+    "id": "Ganti sebagian hidrogen fosil di pupuk dan kilang sebelum mencari pasar baru atau ekspor.",
+    "en": "Replace part of fossil hydrogen in fertiliser and refining before new uses or export."
+   },
+   "bukti_hasil": {
+    "id": "IEA mencatat penyerapan hidrogen rendah emisi terutama di kilang dan industri; kemajuan kontrak tender paling nyata di kilang dan pupuk di Eropa dan India; Chili merevisi strategi ke pemakaian dalam negeri.",
+    "en": "IEA finds uptake concentrated in refining and industry; contracted tenders are mostly refining and fertiliser in Europe and India; Chile refocused on domestic use."
+   },
+   "syarat_di_indonesia": {
+    "id": "Konsumsi sekitar 1,75 juta ton per tahun, 88 persen untuk urea; perlu kontrak beli Pupuk Indonesia dan Pertamina.",
+    "en": "Use is about 1.75 Mt a year, 88 percent for urea; needs offtake from Pupuk Indonesia and Pertamina."
+   },
+   "negara": [
+    "cl",
+    "in"
+   ],
+   "sumber": [
+    "b19",
+    "b12",
+    "b21"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Dukungan selisih harga yang dilelang",
+    "en": "Auctioned support for the price gap"
+   },
+   "isi": {
+    "id": "Kontrak selisih harga atau kredit produksi diberikan lewat persaingan untuk volume yang dibatasi.",
+    "en": "Contracts for difference or production credits awarded competitively for capped volumes."
+   },
+   "bukti_hasil": {
+    "id": "Jepang memilih enam pemenang kontrak selisih harga hampir 130 ribu ton (Mei 2026); Australia menyalurkan kredit produksi 10 tahun.",
+    "en": "Japan picked six contract-for-difference winners for nearly 130 kt (May 2026); Australia pays ten-year production credits."
+   },
+   "syarat_di_indonesia": {
+    "id": "Ruang fiskal dan aturan sertifikasi emisi; mulai dari satu lelang kecil untuk pupuk atau kilang.",
+    "en": "Fiscal room and emissions certification; start with one small auction for fertiliser or refining."
+   },
+   "negara": [
+    "jp",
+    "au"
+   ],
+   "sumber": [
+    "b20",
+    "b9"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kompleks hidrogen dan amonia tanpa jaringan dengan produksi lentur",
+    "en": "Off-grid hydrogen and ammonia complex with flexible output"
+   },
+   "isi": {
+    "id": "Angin, surya, baterai, elektroliser, dan sintesis amonia dirancang satu sistem yang mengikuti naik turun pasokan.",
+    "en": "Wind, solar, batteries, electrolysers and ammonia synthesis designed as one system that follows supply swings."
+   },
+   "bukti_hasil": {
+    "id": "Kompleks Envision di Chifeng beroperasi 320 ribu ton amonia terbarukan per tahun dengan pembeli jangka panjang Marubeni.",
+    "en": "Envision's Chifeng complex runs at 320 kt a year of renewable ammonia with a long-term buyer in Marubeni."
+   },
+   "syarat_di_indonesia": {
+    "id": "Lokasi dengan sumber energi terbarukan murah dan dekat pabrik pupuk atau pelabuhan; kajian sumber angin dan surya per lokasi.",
+    "en": "Sites with cheap renewable resource near fertiliser plants or ports; per-site resource studies."
+   },
+   "negara": [
+    "cn"
+   ],
+   "sumber": [
+    "b22"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Reaktor air bertekanan besar generasi III+",
+    "en": "Large generation III+ pressurised water reactor"
+   },
+   "isi": {
+    "id": "APR1400, VVER-1200, dan AP1000 berdaya sekitar 1.100 sampai 1.400 MWe per unit dengan fitur keselamatan pasif atau berlapis.",
+    "en": "APR1400, VVER-1200 and AP1000 units of about 1,100 to 1,400 MWe with passive or layered safety."
+   },
+   "terbaik": {
+    "id": "Armada Korea berfaktor kapasitas sekitar 85 persen (2025); rata-rata seumur hidup reaktor Finlandia di atas 90 persen.",
+    "en": "Korea's fleet ran at about 85 percent (2025); Finland's lifetime average is above 90 percent."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada; RUPTL hanya memuat dua unit 250 MW.",
+    "en": "None; the RUPTL has only two 250 MW units."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Barakah: kontrak USD 20,4 miliar untuk 5,35 GWe",
+    "en": "Barakah: USD 20.4 billion contract for 5.35 GWe"
+   },
+   "kapan_masuk": {
+    "id": "Setelah 2035, bila jaringan Jawa-Bali atau Sumatera siap",
+    "en": "After 2035, once the Java-Bali or Sumatra grid can take it"
+   },
+   "sumber": [
+    "b1",
+    "b2",
+    "b14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Reaktor modular kecil berpendingin air",
+    "en": "Light water small modular reactor"
+   },
+   "isi": {
+    "id": "Unit 100 sampai 300 MWe yang modulnya dibuat di pabrik, misalnya ACP100 (Tiongkok) dan BWRX-300 (Kanada).",
+    "en": "Factory-built modules of 100 to 300 MWe, such as ACP100 (China) and BWRX-300 (Canada)."
+   },
+   "terbaik": {
+    "id": "ACP100 di Hainan menuju komisioning 2026; BWRX-300 pertama di Darlington mulai dibangun Juni 2026; pada November 2026 target operasi Oktober 2030 dan perkiraan biayanya dinyatakan tidak akan tercapai.",
+    "en": "ACP100 in Hainan heading to commissioning in 2026; the first BWRX-300 at Darlington started construction in June 2026; in November 2026 its October 2030 operation target and cost estimate were declared out of reach."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada unit; ini cocok dengan ukuran 250 MW di RUPTL.",
+    "en": "No unit yet; the size fits the 250 MW RUPTL entries."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "Biaya terbukti belum ada; proyek NuScale batal saat target harga naik dari USD 55 ke 90 sampai 100 per MWh",
+    "en": "No proven cost; NuScale was cancelled as its price rose from USD 55 to 90 to 100 per MWh"
+   },
+   "kapan_masuk": {
+    "id": "Unit pertama RUPTL sekitar 2032 sampai 2033 (target pemerintah, berisiko mundur)",
+    "en": "First RUPTL units around 2032 to 2033 (official target, at risk of slipping)"
+   },
+   "sumber": [
+    "b24",
+    "b26",
+    "b7",
+    "b15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Reaktor terapung",
+    "en": "Floating nuclear power unit"
+   },
+   "isi": {
+    "id": "Reaktor kecil di atas tongkang untuk daerah dan kawasan industri terpencil.",
+    "en": "Small reactors on barges for remote areas and industrial zones."
+   },
+   "terbaik": {
+    "id": "Rencana ekspor pertama Rosatom: dua unit FPU-100 total 200 MWe untuk Halmahera (perjanjian Oktober 2026).",
+    "en": "Rosatom's first planned export: two FPU-100 units totalling 200 MWe for Halmahera (October 2026 agreement)."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada; perjanjian swasta dengan Rosatom ditandatangani, izin belum tercatat.",
+    "en": "None; a private agreement with Rosatom is signed, no licence recorded."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekitar 2031 menurut usulan pengembang",
+    "en": "About 2031 per the proposal"
+   },
+   "sumber": [
+    "b15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Reaktor gas suhu tinggi",
+    "en": "High temperature gas-cooled reactor"
+   },
+   "isi": {
+    "id": "Bahan bakar bola grafit dan pendingin helium; suhu 750 derajat cocok untuk panas industri dan hidrogen.",
+    "en": "Graphite pebble fuel with helium cooling; 750 degree heat suits industry and hydrogen."
+   },
+   "terbaik": {
+    "id": "HTR-PM Shidaowan 210 MWe beroperasi komersial sejak Desember 2023.",
+    "en": "The 210 MWe Shidaowan HTR-PM in commercial operation since December 2023."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada rencana dalam RUPTL.",
+    "en": "Not in the RUPTL."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "Prototipe sekitar USD 6.000 per kW menurut perkiraan perancang",
+    "en": "Prototype about USD 6,000 per kW per the designer"
+   },
+   "kapan_masuk": {
+    "id": "Setelah 2035 untuk panas industri",
+    "en": "After 2035 for industrial heat"
+   },
+   "sumber": [
+    "b24"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Reaktor garam cair berbahan torium",
+    "en": "Thorium molten salt reactor"
+   },
+   "isi": {
+    "id": "Bahan bakar cair bertekanan rendah yang dapat diisi tanpa mematikan reaktor.",
+    "en": "Low-pressure liquid fuel that can be refuelled online."
+   },
+   "terbaik": {
+    "id": "TMSR-LF1 (2 MWt) di Tiongkok pertama kali mengubah torium menjadi uranium (November 2025); demonstrasi 100 MWt ditargetkan 2035.",
+    "en": "China's 2 MWt TMSR-LF1 achieved thorium to uranium conversion (November 2025); a 100 MWt demonstrator is targeted by 2035."
+   },
+   "lazim_indonesia": {
+    "id": "ThorCon mengusulkan 2 x 250 MWe di Pulau Gelasa, Bangka; desainnya belum pernah dibangun.",
+    "en": "ThorCon proposes 2 x 250 MWe on Gelasa Island, Bangka; the design has never been built."
+   },
+   "kesiapan_trl": 5,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Komersial paling cepat setelah 2035; jadwal pengembang 2031 belum teruji",
+    "en": "Commercial after 2035 at the earliest; the developer's 2031 date is untested"
+   },
+   "sumber": [
+    "b25",
+    "b15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penyimpanan bahan bakar bekas di batuan dalam",
+    "en": "Deep geological disposal"
+   },
+   "isi": {
+    "id": "Kapsul tembaga dan penghalang lempung di batuan stabil, ujung hilir siklus bahan bakar.",
+    "en": "Copper canisters and clay barriers in stable rock, the back end of the fuel cycle."
+   },
+   "terbaik": {
+    "id": "Onkalo Finlandia mendapat izin operasi Oktober 2026, sampai 6.500 ton bahan bakar bekas hingga 2070.",
+    "en": "Finland's Onkalo was licensed in October 2026 for up to 6,500 tonnes until 2070."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada strategi bahan bakar bekas yang ditemukan.",
+    "en": "No spent fuel strategy found."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "Total biaya pembuangan sekitar EUR 3 miliar (Finlandia)",
+    "en": "Total disposal cost about EUR 3 billion (Finland)"
+   },
+   "kapan_masuk": {
+    "id": "Keputusan strategi sebelum unit pertama beroperasi; fasilitas puluhan tahun kemudian",
+    "en": "Strategy before first operation; facility decades later"
+   },
+   "sumber": [
+    "b14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Elektroliser alkali dan membran (PEM)",
+    "en": "Alkaline and PEM electrolysers"
+   },
+   "isi": {
+    "id": "Memecah air dengan listrik terbarukan; teknologi hulu hidrogen yang sudah komersial.",
+    "en": "Split water with renewable power; the commercial upstream route."
+   },
+   "terbaik": {
+    "id": "Kapasitas dunia lewat 4 GW pada 2025; Tiongkok menetapkan standar 47,2 kWh per kg di tingkat tumpukan sel pada 2028.",
+    "en": "World capacity passed 4 GW in 2025; China set a stack standard of 47.2 kWh per kg for 2028."
+   },
+   "lazim_indonesia": {
+    "id": "PLN memiliki 22 unit penghasil hidrogen hijau, sekitar 203 ton per tahun.",
+    "en": "PLN reports 22 green hydrogen units, about 203 tonnes a year."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sudah masuk skala kecil; skala puluhan MW mulai 2028 bila ada pembeli",
+    "en": "Already small scale; tens of MW from 2028 if buyers exist"
+   },
+   "sumber": [
+    "b18",
+    "b20",
+    "b28"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Elektroliser oksida padat (SOEC)",
+    "en": "Solid oxide electrolyser"
+   },
+   "isi": {
+    "id": "Elektrolisis suhu tinggi yang memanfaatkan panas sisa atau panas bumi sehingga listriknya lebih hemat.",
+    "en": "High temperature electrolysis using waste or geothermal heat to save electricity."
+   },
+   "terbaik": {
+    "id": "Unit 250 kW di Islandia memakai listrik 38,6 kWh per kg ditambah sekitar 8 kWh panas (klaim vendor dengan tinjauan pihak ketiga).",
+    "en": "A 250 kW unit in Iceland used 38.6 kWh per kg of power plus about 8 kWh of heat (vendor claim with third party review)."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada; menarik untuk dipasangkan dengan panas bumi.",
+    "en": "None; attractive with geothermal heat."
+   },
+   "kesiapan_trl": 7,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Percontohan 2028 sampai 2030",
+    "en": "Pilot 2028 to 2030"
+   },
+   "sumber": [
+    "b23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Amonia terbarukan skala besar dengan operasi lentur",
+    "en": "Large flexible renewable ammonia"
+   },
+   "isi": {
+    "id": "Hidrogen diubah jadi amonia untuk pupuk, bahan kimia, dan pelayaran; lebih mudah disimpan dan diangkut.",
+    "en": "Hydrogen turned into ammonia for fertiliser, chemicals and shipping, easier to store and ship."
+   },
+   "terbaik": {
+    "id": "320 ribu ton per tahun beroperasi di Chifeng, rencana sekitar 5 juta ton pada 2028.",
+    "en": "320 kt a year operating at Chifeng, about 5 Mt planned by 2028."
+   },
+   "lazim_indonesia": {
+    "id": "Amonia dan urea masih dari gas; belum ada pabrik amonia terbarukan skala komersial yang terverifikasi.",
+    "en": "Ammonia and urea still come from gas; no commercial renewable ammonia plant verified."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Pencampuran ke pabrik pupuk yang ada sekitar 2028 sampai 2030",
+    "en": "Blending into existing fertiliser plants about 2028 to 2030"
+   },
+   "sumber": [
+    "b22",
+    "b21"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "COP31 (Antalya) berakhir tanpa keputusan penutup menurut pencarian; tidak ditemukan keputusan atau ikrar COP31 khusus nuklir atau hidrogen, dan laman UNFCCC tidak dapat dibuka. Ringkasan kementerian tentang posisi Indonesia yang dibaca juga tidak menyebut nuklir atau hidrogen. Kolom hasil COP31 di peta jalan untuk program ini memang kosong.",
+   "en": "No COP31 nuclear or hydrogen decision or pledge was found and the UNFCCC page could not be opened."
+  },
+  {
+   "id": "Perpres NEPIO: tidak ada bukti terbit sampai 25 Desember 2026; kabar terakhir (21 Desember 2026) menyebut rancangannya di Sekretariat Negara.",
+   "en": "NEPIO decree: no evidence of issuance by 25 December 2026; the latest report (21 December 2026) puts the draft at the State Secretariat."
+  },
+  {
+   "id": "Akkuyu: tidak ditemukan konfirmasi start reaktor pada Desember 2026. Rooppur: operasi komersial belum terkonfirmasi.",
+   "en": "Akkuyu start-up in December 2026 and Rooppur commercial operation are unconfirmed."
+  },
+  {
+   "id": "Kapasitas PLTN Indonesia berbeda antarsumber: RUPTL 500 MWe (250 MW 2032 dan 250 MW 2033); ringkasan WNA menyebut 500 MWe pada 2034. PP 40/2025 menargetkan 0,4 persen bauran 2032 dan 12,1 persen 2060.",
+   "en": "Indonesian nuclear figures differ by source: RUPTL 500 MWe in 2032 and 2033; the WNA summary says 500 MWe by 2034."
+  },
+  {
+   "id": "Biaya akhir Vogtle: dipakai perkiraan USD 30,34 miliar (2022) dari WNA; liputan lain menyebut sekitar USD 36 miliar tetapi lamannya tidak dibuka.",
+   "en": "Vogtle final cost: the 2022 WNA figure is used; other reports of about USD 36 billion were not opened."
+  },
+  {
+   "id": "Kapasitas elektroliser dan produksi hidrogen terbarukan Australia serta Chili yang beroperasi tidak diperoleh: laman kementerian menolak atau gagal dimuat. Deret tahunan hidrogen dikosongkan.",
+   "en": "Operating electrolyser capacity for Australia and Chile was not obtained because official pages refused or failed."
+  },
+  {
+   "id": "Strategi Hidrogen Chili 2026 hanya dibaca lewat liputan media tentang naskah konsultasi; naskah final resmi tidak terbuka.",
+   "en": "Chile's 2026 strategy was read only through media coverage of the consultation draft."
+  },
+  {
+   "id": "Biaya produksi hidrogen hijau Indonesia tidak dipakai karena dokumen DPR menolak dibuka; angka di berkas platform (USD 4,3 sampai 8,3 per kg) belum diperiksa ulang.",
+   "en": "Indonesian hydrogen production cost was not rechecked because the parliament document refused access."
+  },
+  {
+   "id": "Tahapan infrastruktur nuklir IAEA (tiga tahap, 19 unsur) tidak diperiksa di sumbernya karena laman IAEA menolak akses otomatis.",
+   "en": "The IAEA milestones pages refused automated access."
+  },
+  {
+   "id": "Jepang hanya muncul untuk dukungan harga hidrogen; pengalaman nuklirnya tidak dirinci. Vietnam dan Finlandia masuk praktik, bukan pembanding, karena batas delapan negara.",
+   "en": "Japan appears only for hydrogen support; Vietnam and Finland sit under practices because of the eight-country limit."
+  },
+  {
+   "id": "Tenggat dan agenda METI 2027 sampai 2028 untuk program ini (usulan pasal energi baru di RUU EBET, kolaborasi HIMNI, kajian SMR, torium, dan hidrogen bersama kampus) berasal dari peta jalan; isi RUU EBET terbaru tidak diperiksa di kajian pembanding ini.",
+   "en": "METI 2027 to 2028 agenda items come from the roadmap; the latest bill text was not checked here."
+  }
+ ],
+ "sumber": {
+  "b30": {
+   "judul": "Rooppur Nuclear Power Plant: Faulty safety valves delay electricity supply to national grid, says Minister",
+   "penerbit": "Prothom Alo",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://en.prothomalo.com/bangladesh/3fhten75fw"
+  },
+  "b31": {
+   "judul": "Transmission line commissioned, yet Rooppur not ready",
+   "penerbit": "Prothom Alo",
+   "tahun": 2025,
+   "tanggal": "2025-06-16",
+   "url": "https://en.prothomalo.com/bangladesh/5ncslaklsd"
+  },
+  "b1": {
+   "judul": "Nuclear Power in the United Arab Emirates",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": "2026-12-23",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-t-z/united-arab-emirates"
+  },
+  "b2": {
+   "judul": "Nuclear Power in South Korea",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-o-s/south-korea"
+  },
+  "b3": {
+   "judul": "Nuclear Power in Turkey",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-t-z/turkey"
+  },
+  "b4": {
+   "judul": "Türkiye targets initial Akkuyu reactor startup within weeks",
+   "penerbit": "Hurriyet Daily News",
+   "tahun": 2026,
+   "tanggal": "2026-11-14",
+   "url": "https://www.hurriyetdailynews.com/turkiye-targets-initial-akkuyu-reactor-startup-within-weeks-229388"
+  },
+  "b5": {
+   "judul": "Nuclear Power in Bangladesh",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": "2026-11-17",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/bangladesh"
+  },
+  "b6": {
+   "judul": "Bangladesh's Rooppur begins supplying nuclear electricity to grid",
+   "penerbit": "American Nuclear Society, Nuclear Newswire",
+   "tahun": 2026,
+   "tanggal": "2026-11-19",
+   "url": "https://www.ans.org/news/2026-11-19/article-8591/bangladeshs-rooppur-begins-supplying-nuclear-electricity-to-grid/"
+  },
+  "b7": {
+   "judul": "Nuclear Power in the USA",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-t-z/usa-nuclear-power"
+  },
+  "b8": {
+   "judul": "Nuclear Power in the Philippines",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-o-s/philippines"
+  },
+  "b9": {
+   "judul": "ARENA shortlists major projects to scale Australia's renewable hydrogen industry",
+   "penerbit": "Australian Renewable Energy Agency",
+   "tahun": 2026,
+   "tanggal": "2026-05-13",
+   "url": "https://arena.gov.au/assets/2026/05/ARENA-Media-Release_H2H-R2_13052026_FINAL.pdf"
+  },
+  "b10": {
+   "judul": "BP drops Australia green H2 project after fund snub",
+   "penerbit": "Argus Media",
+   "tahun": 2026,
+   "tanggal": "2026-06-24",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2843551-bp-drops-australia-green-h2-project-after-fund-snub"
+  },
+  "b11": {
+   "judul": "La relevancia de impulsar la industria del hidrógeno verde y sus derivados en Chile",
+   "penerbit": "Ministerio de Economía, Chile",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.economia.gob.cl/wp-content/uploads/2026/03/documento-industria-del-hidrogeno-verde-y-sus-derivados-en-chile.pdf"
+  },
+  "b12": {
+   "judul": "Chile recalibra su brújula de hidrógeno verde: qué cambió en los objetivos desde 2020",
+   "penerbit": "Energía Estratégica",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://energiaestrategica.com/energiaestrategica/es/notes/chile-recalibra-su-brujula-de-hidrogeno-verde-que-cambio-en-los-objetivos-desde-2020"
+  },
+  "b13": {
+   "judul": "Nuclear Power in Vietnam",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": "2026-08-12",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-t-z/vietnam"
+  },
+  "b14": {
+   "judul": "Nuclear Power in Finland",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": "2026-10-23",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/finland"
+  },
+  "b15": {
+   "judul": "Nuclear Power in Indonesia",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/indonesia"
+  },
+  "b16": {
+   "judul": "PLTN Terus Dibicarakan, Mengapa Aturan Lembaga NEPIO Tak Kunjung Disahkan?",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-10-27",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ae089077b2af/pltn-terus-dibicarakan-mengapa-aturan-lembaga-nepio-tak-kunjung-disahkan"
+  },
+  "b18": {
+   "judul": "Global Hydrogen Review 2026, Production",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2026/production"
+  },
+  "b19": {
+   "judul": "Global Hydrogen Review 2026, Demand",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2026/demand"
+  },
+  "b20": {
+   "judul": "Global Hydrogen Review 2026, Policy",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2026/policy"
+  },
+  "b21": {
+   "judul": "Konsumsi Hidrogen di RI Capai 1,75 Juta Ton per Tahun, Industri Pupuk Pengguna Tertinggi",
+   "penerbit": "IDXChannel",
+   "tahun": 2026,
+   "tanggal": "2026-02-11",
+   "url": "https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi"
+  },
+  "b22": {
+   "judul": "Envision: Chinese renewable ammonia exports to hit the market this year",
+   "penerbit": "Ammonia Energy Association",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://ammoniaenergy.org/articles/envision-chinese-renewable-ammonia-exports-to-hit-the-market-this-year"
+  },
+  "b23": {
+   "judul": "Dynelectro's SOEC unit in Iceland, third party review (laporan dari vendor)",
+   "penerbit": "Hydrogen Central",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://hydrogen-central.com/dynelectros-soec-unit-in-iceland-delivers-86-lhv-electrical-efficiency-at-system-level-with-no-stack-degradation-measurable-3rd-party-review-confirms/"
+  },
+  "b24": {
+   "judul": "Nuclear Power in China",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/china-nuclear-power"
+  },
+  "b25": {
+   "judul": "Chinese molten salt reactor achieves conversion of thorium-uranium fuel",
+   "penerbit": "World Nuclear News",
+   "tahun": 2025,
+   "tanggal": "2025-11-04",
+   "url": "https://world-nuclear-news.org/articles/chinese-msr-achieves-conversion-of-thorium-uranium-fuel"
+  },
+  "b26": {
+   "judul": "Nuclear Power in Canada",
+   "penerbit": "World Nuclear Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/canada-nuclear-power"
+  },
+  "b28": {
+   "judul": "Indonesia's first: PLN launches green hydrogen refueling station",
+   "penerbit": "Indonesia Business Post",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://indonesiabusinesspost.com/2178/business-and-investment/indonesias-first-pln-launches-green-hydrogen-refueling-station"
+  },
+  "b29": {
+   "judul": "Di Konferensi Iklim Dunia, Indonesia Tegaskan Aksi Nyata Harus Didukung, Bukan Dibebani Kewajiban Baru",
+   "penerbit": "Kementerian Lingkungan Hidup/BPLH",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://kemenlh.go.id/news/detail/di-konferensi-iklim-dunia-indonesia-tegaskan-aksi-nyata-harus-didukung-bukan-dibebani-kewajiban-baru"
+  },
+  "b32": {
+   "judul": "Pembentukan NEPIO sudah di Setneg, kerja sama PLTN tunggu presiden",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://investortrust.id/business/126361/pembentukan-nepio-sudah-di-setneg-kerja-sama-pltn-tunggu-presiden"
+  }
+ }
+}

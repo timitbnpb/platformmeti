@@ -1,0 +1,2354 @@
+{
+ "posisi": {
+  "ringkas": {
+   "id": "Per 25 Desember 2026 pemerintah menyatakan E10 mulai 2027, awalnya hanya untuk bensin nonsubsidi. Dasar hukum yang berlaku masih menjadwalkan E5 pada 2026-2027 dan E10 pada 2028-2030. Etanol bahan bakar yang siap baru sekitar 70 ribu kL per tahun, sedangkan 10% untuk bensin nonsubsidi 2027 butuh sekitar 681 ribu kL. Bensin E5 baru dijual komersial di sekitar 190 SPBU di Jawa, dan pemasok serta alokasi wajibnya belum ditetapkan.",
+   "en": "As of 25 December 2026 the government says E10 starts in 2027, first for non-subsidised gasoline only. The legal schedule in force still sets E5 for 2026-2027 and E10 for 2028-2030. Ready fuel ethanol is about 70 thousand kL a year, while 10% in 2027 non-subsidised gasoline needs about 681 thousand kL. E5 is sold commercially at about 190 stations in Java, and mandatory suppliers and allocations are not yet set."
+  },
+  "tanggal": "2026-12-25",
+  "angka": [
+   {
+    "label": {
+     "id": "Kapasitas etanol bahan bakar siap pakai",
+     "en": "Ready fuel-grade ethanol capacity"
+    },
+    "nilai": 70500,
+    "satuan": {
+     "id": "kL per tahun",
+     "en": "kL per year"
+    },
+    "tahun": 2026,
+    "sumber": "a6"
+   },
+   {
+    "label": {
+     "id": "Kebutuhan 10% pada bensin nonsubsidi",
+     "en": "Need for 10% in non-subsidised gasoline"
+    },
+    "nilai": 681000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "tahun": 2027,
+    "sumber": "a5"
+   },
+   {
+    "label": {
+     "id": "Kebutuhan 5% pada bensin nonsubsidi",
+     "en": "Need for 5% in non-subsidised gasoline"
+    },
+    "nilai": 333000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "tahun": 2026,
+    "sumber": "a5"
+   },
+   {
+    "label": {
+     "id": "Kebutuhan E20 yang dipaparkan ke DPR",
+     "en": "E20 need presented to parliament"
+    },
+    "nilai": 1390000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "tahun": 2028,
+    "sumber": "a6"
+   },
+   {
+    "label": {
+     "id": "Konsumsi bensin nasional",
+     "en": "National gasoline consumption"
+    },
+    "nilai": 36860000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "tahun": 2025,
+    "sumber": "a14"
+   },
+   {
+    "label": {
+     "id": "Impor bensin",
+     "en": "Gasoline imports"
+    },
+    "nilai": 22180000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "tahun": 2025,
+    "sumber": "a14"
+   },
+   {
+    "label": {
+     "id": "Harga indeks bioetanol",
+     "en": "Bioethanol market index price"
+    },
+    "nilai": 12014,
+    "satuan": {
+     "id": "Rp per liter",
+     "en": "Rp per litre"
+    },
+    "tahun": 2026,
+    "sumber": "a3"
+   },
+   {
+    "label": {
+     "id": "Tambahan pabrik yang dibutuhkan menurut peta jalan 2027",
+     "en": "Additional plants in the 2027 roadmap"
+    },
+    "nilai": 15,
+    "satuan": {
+     "id": "pabrik",
+     "en": "plants"
+    },
+    "tahun": 2027,
+    "sumber": "a5"
+   },
+   {
+    "label": {
+     "id": "Investasi satu pabrik sekitar 30 ribu kL",
+     "en": "Investment per plant of about 30 thousand kL"
+    },
+    "nilai": 800,
+    "satuan": {
+     "id": "miliar rupiah",
+     "en": "billion rupiah"
+    },
+    "tahun": 2026,
+    "sumber": "a22"
+   },
+   {
+    "label": {
+     "id": "Titik jual bensin E5",
+     "en": "E5 retail points"
+    },
+    "nilai": 190,
+    "satuan": {
+     "id": "SPBU",
+     "en": "stations"
+    },
+    "tahun": 2026,
+    "sumber": "a1"
+   }
+  ],
+  "status_hukum": {
+   "id": "Kepmen ESDM 113.K/EK.05/MEM.E/2026 (3 Maret 2026): E5 2026-2027 di Jawa lalu Bali, E10 2028-2030 di Jawa, Bali, dan Lampung. Target E10 2027, E20 2028, E30 2029, dan E50 2030 adalah pernyataan kebijakan; perubahan Kepmen belum ditemukan. Perpres 40/2023 sedang dikaji untuk dilonggarkan. PMK 34/2026 mempermudah pembebasan cukai etanol untuk campuran BBM. Perjanjian dagang dengan AS menyebut E5 2028 dan E10 2030 serta tidak menghambat impor etanol AS.",
+   "en": "ESDM Decree 113/2026 (3 March 2026): E5 in 2026-2027 in Java then Bali, E10 in 2028-2030 in Java, Bali and Lampung. The E10 2027, E20 2028, E30 2029 and E50 2030 targets are policy statements; no amended decree was found. Presidential Regulation 40/2023 is under review for relaxation. Finance Regulation 34/2026 eases the excise exemption for blending ethanol. The trade agreement with the US refers to E5 in 2028 and E10 in 2030 and bars measures that block US ethanol."
+  },
+  "tonggak": [
+   {
+    "tanggal": "2023-06-16",
+    "isi": {
+     "id": "Perpres 40/2023: target bioetanol paling sedikit 1,2 juta kL paling lambat 2030.",
+     "en": "Presidential Regulation 40/2023: at least 1.2 million kL of bioethanol by 2030."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a44"
+    ]
+   },
+   {
+    "tanggal": "2024-04-19",
+    "isi": {
+     "id": "Satgas gula dan bioetanol Merauke dibentuk (Keppres 15/2024).",
+     "en": "Merauke sugar and bioethanol task force formed (Presidential Decree 15/2024)."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a25"
+    ]
+   },
+   {
+    "tanggal": "2026-02-06",
+    "isi": {
+     "id": "Peletakan batu pertama pabrik Glenmore, Banyuwangi, 30 ribu kL per tahun.",
+     "en": "Groundbreaking of the 30 thousand kL Glenmore plant, Banyuwangi."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a19"
+    ]
+   },
+   {
+    "tanggal": "2026-03-03",
+    "isi": {
+     "id": "Kepmen 113/2026 mengatur penahapan E5 lalu E10.",
+     "en": "Decree 113/2026 sets the E5 then E10 phasing."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a8",
+     "a7"
+    ]
+   },
+   {
+    "tanggal": "2026-05-25",
+    "isi": {
+     "id": "PMK 34/2026 mempermudah pembebasan cukai etanol campuran.",
+     "en": "Finance Regulation 34/2026 eases the blending ethanol excise exemption."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a17"
+    ]
+   },
+   {
+    "tanggal": "2026-06-10",
+    "isi": {
+     "id": "Diberitakan: Pemprov Lampung, Pertamina NRE, dan Toyota meneken deklarasi bersama untuk ekosistem bioetanol Lampung.",
+     "en": "Reported: the Lampung government, Pertamina NRE and Toyota signed a joint declaration on a Lampung bioethanol ecosystem."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a20",
+     "a21"
+    ]
+   },
+   {
+    "tanggal": "2026-07-09",
+    "isi": {
+     "id": "Menteri ESDM menegaskan mandatori E10 dimulai 2027.",
+     "en": "Energy minister restates that mandatory E10 starts in 2027."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a48"
+    ]
+   },
+   {
+    "tanggal": "2026-09-08",
+    "isi": {
+     "id": "Peta jalan sampai 2030 dipaparkan ke Komisi XII: 15 pabrik tambahan pada 2027.",
+     "en": "Roadmap to 2030 presented to parliament: 15 more plants in 2027."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a4",
+     "a5"
+    ]
+   },
+   {
+    "tanggal": "2026-09-14",
+    "isi": {
+     "id": "Pertamina NRE membuka pusat pengembangan bioetanol di Lampung (unit percontohan 60 kL per tahun).",
+     "en": "Pertamina NRE opens a bioethanol development centre in Lampung (60 kL a year pilot)."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a50"
+    ]
+   },
+   {
+    "tanggal": "2026-09-17",
+    "isi": {
+     "id": "Presiden memerintahkan penyusunan langkah menuju E50 dalam sidang Dewan Energi Nasional.",
+     "en": "The President orders steps towards E50 at the National Energy Council."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a28"
+    ]
+   },
+   {
+    "tanggal": "2026-12-10",
+    "isi": {
+     "id": "ESDM: harga indeks untuk tetes, jagung, singkong dan penunjukan pemasok masih disusun.",
+     "en": "ESDM: index prices for molasses, maize, cassava and supplier selection still being prepared."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a1",
+     "a2"
+    ]
+   },
+   {
+    "tanggal": "2027-01-01",
+    "isi": {
+     "id": "E10 nonsubsidi ditargetkan; uji jalan E20 disiapkan awal tahun.",
+     "en": "Non-subsidised E10 targeted; E20 road test to be prepared early in the year."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a1",
+     "a9"
+    ]
+   },
+   {
+    "tanggal": "2027-07-01",
+    "isi": {
+     "id": "Giling tebu perdana Merauke ditargetkan Juni atau Juli 2027.",
+     "en": "First Merauke cane crush targeted for June or July 2027."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a23"
+    ]
+   },
+   {
+    "tanggal": "2028-06-30",
+    "isi": {
+     "id": "Glenmore diperkirakan selesai (24 bulan sejak Juni 2026).",
+     "en": "Glenmore expected complete (24 months from June 2026)."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a19"
+    ]
+   },
+   {
+    "tanggal": "2028-12-31",
+    "isi": {
+     "id": "Pabrik Lampung 60 ribu kL ditargetkan beroperasi kuartal IV 2028.",
+     "en": "60 thousand kL Lampung plant targeted to operate in Q4 2028."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a20",
+     "a21"
+    ]
+   }
+  ]
+ },
+ "rantai": [
+  {
+   "tahap": {
+    "id": "Bahan baku",
+    "en": "Feedstock"
+   },
+   "kebutuhan": {
+    "id": "Setara 2,8 juta ton tetes bila 681 ribu kL seluruhnya dari tetes (242 L per ton).",
+    "en": "About 2.8 million tonnes of molasses if all 681 thousand kL came from molasses (242 L per tonne)."
+   },
+   "sekarang": {
+    "id": "Produksi tetes 1,83 juta ton (2025), 742 ribu ton diekspor; pihak lain menyatakan semuanya sudah terserap.",
+    "en": "Molasses output 1.83 million tonnes (2025), 742 thousand exported; others say all is already used."
+   },
+   "nilai_butuh": 2814000,
+   "nilai_kini": 742000,
+   "satuan": {
+    "id": "ton tetes",
+    "en": "tonnes of molasses"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Bahkan seluruh ekspor tetes hanya cukup untuk sekitar 180 ribu kL.",
+    "en": "Even all molasses exports yield only about 180 thousand kL."
+   },
+   "sumber": [
+    "a13",
+    "a3",
+    "a12"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Lahan dan kebun energi",
+    "en": "Land and energy crops"
+   },
+   "kebutuhan": {
+    "id": "Kebun tebu atau singkong baru; METI memperkirakan 1-2 juta hektare untuk E50.",
+    "en": "New cane or cassava estates; METI estimates 1-2 million hectares for E50."
+   },
+   "sekarang": {
+    "id": "Merauke tertanam sekitar 16 ribu hektare; sorgum Lampung baru pilot 10 hektare.",
+    "en": "About 16 thousand hectares planted in Merauke; Lampung sorghum is a 10 hectare pilot."
+   },
+   "nilai_butuh": null,
+   "nilai_kini": 16000,
+   "satuan": {
+    "id": "hektare",
+    "en": "hectares"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Luas dan status lahan masih dihitung ulang, ada keberatan masyarakat adat.",
+    "en": "Land area and status are being recalculated and indigenous communities object."
+   },
+   "sumber": [
+    "a23",
+    "a21",
+    "a12",
+    "a24",
+    "a28"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pabrik etanol bahan bakar",
+    "en": "Fuel ethanol plants"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 680 ribu kL untuk 10% nonsubsidi pada 2027.",
+    "en": "About 680 thousand kL for 10% non-subsidised in 2027."
+   },
+   "sekarang": {
+    "id": "Sekitar 70,5 ribu kL; total kapasitas etanol semua mutu sekitar 300-366 ribu kL.",
+    "en": "About 70.5 thousand kL; all-grade ethanol capacity about 300-366 thousand kL."
+   },
+   "nilai_butuh": 681000,
+   "nilai_kini": 70500,
+   "satuan": {
+    "id": "kL per tahun",
+    "en": "kL per year"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Proyek bernama yang berjadwal (90 ribu kL) baru selesai 2028; rencana dua pabrik Merauke sekitar 300 ribu kL belum berjadwal.",
+    "en": "Named projects with a date (90 thousand kL) finish only in 2028; two planned Merauke plants of about 300 thousand kL have no date."
+   },
+   "sumber": [
+    "a5",
+    "a10",
+    "a11",
+    "a19",
+    "a20",
+    "a23"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Logistik dan pencampuran",
+    "en": "Logistics and blending"
+   },
+   "kebutuhan": {
+    "id": "Terminal dengan tangki etanol dan fasilitas campur di seluruh wilayah wajib.",
+    "en": "Terminals with ethanol tanks and blending across mandated areas."
+   },
+   "sekarang": {
+    "id": "Pertamax Green 95 dari terminal di Jawa; terminal lain sedang disiapkan.",
+    "en": "Pertamax Green 95 supplied from Java terminals; others being prepared."
+   },
+   "nilai_butuh": null,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "terminal",
+    "en": "terminals"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Pertamina menyatakan siap mempercepat; jumlah terminal siap tidak diumumkan.",
+    "en": "Pertamina says it can accelerate; no count of ready terminals published."
+   },
+   "sumber": [
+    "a18",
+    "a1"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Penyaluran SPBU",
+    "en": "Retail"
+   },
+   "kebutuhan": {
+    "id": "Seluruh penjualan bensin nonsubsidi di wilayah wajib.",
+    "en": "All non-subsidised gasoline sales in mandated areas."
+   },
+   "sekarang": {
+    "id": "Sekitar 190 SPBU; penjualan Pertamax Green rata-rata 132 kL per hari (September 2026), setara sekitar 48 ribu kL setahun.",
+    "en": "About 190 stations; Pertamax Green sales average 132 kL a day (September 2026), about 48 thousand kL a year."
+   },
+   "nilai_butuh": 6810000,
+   "nilai_kini": 48000,
+   "satuan": {
+    "id": "kL bensin campuran",
+    "en": "kL of blended gasoline"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Jaringan ada dan penjualan naik cepat, tetapi masih di bawah 1% dari volume yang dibutuhkan.",
+    "en": "The network exists and sales are rising fast, but volume is still under 1% of what is needed."
+   },
+   "sumber": [
+    "a5",
+    "a1"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Kendaraan",
+    "en": "Vehicles"
+   },
+   "kebutuhan": {
+    "id": "Armada aman pada 10%; uji dan sertifikasi untuk 20%.",
+    "en": "Fleet safe at 10%; testing and certification for 20%."
+   },
+   "sekarang": {
+    "id": "Sebagian besar merek siap E10; E20 belum untuk sebagian besar merek.",
+    "en": "Most brands ready for E10; most not ready for E20."
+   },
+   "nilai_butuh": null,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "status",
+    "en": "status"
+   },
+   "kesiapan": 3,
+   "alasan": {
+    "id": "E10 relatif siap, E20 ke atas belum.",
+    "en": "E10 is largely ready, E20 and above are not."
+   },
+   "sumber": [
+    "a26",
+    "a27"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Harga, pemasok, dan regulasi",
+    "en": "Price, offtake and regulation"
+   },
+   "kebutuhan": {
+    "id": "Harga indeks semua bahan baku, alokasi pemasok, skema selisih harga.",
+    "en": "Index prices for all feedstocks, supplier allocation, price-gap scheme."
+   },
+   "sekarang": {
+    "id": "Harga indeks baru untuk tetes; alokasi dan skema pembiayaan belum final; cukai sudah dibebaskan.",
+    "en": "Index price exists only for molasses; allocation and financing not final; excise solved."
+   },
+   "nilai_butuh": 3,
+   "nilai_kini": 1,
+   "satuan": {
+    "id": "harga indeks bahan baku",
+    "en": "feedstock index prices"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Aturan dasar ada, mekanisme pasar belum.",
+    "en": "Base rules exist, market mechanism does not."
+   },
+   "sumber": [
+    "a1",
+    "a7",
+    "a6",
+    "a30"
+   ]
+  }
+ ],
+ "ideal": {
+  "isi": [
+   {
+    "id": "E10 wajib berjalan bertahap menurut wilayah yang pasokannya sudah terkontrak, dengan jadwal Kepmen yang sama dengan jadwal yang diumumkan.",
+    "en": "E10 is mandatory in phases where supply is contracted, with the decree matching the announced schedule."
+   },
+   {
+    "id": "Sebagian besar etanol berasal dari dalam negeri dengan beberapa bahan baku; impor hanya menutup selisih yang diumumkan dan menyusut tiap tahun.",
+    "en": "Most ethanol is domestic from several feedstocks; imports only fill a published gap that shrinks yearly."
+   },
+   {
+    "id": "Pasokan dikontrak multi-tahun dengan formula harga per bahan baku dan sumber dana selisih harga yang jelas.",
+    "en": "Supply is contracted multi-year with a price formula per feedstock and a clear source of gap funding."
+   },
+   {
+    "id": "Bahan baku tambahan berasal dari kenaikan hasil per hektare dan lahan yang status hukumnya bersih, dengan persetujuan masyarakat adat.",
+    "en": "Extra feedstock comes from higher yields and legally clear land, with indigenous consent."
+   },
+   {
+    "id": "Emisi daur hidup tiap pemasok diukur dan dilaporkan, termasuk perubahan penggunaan lahan.",
+    "en": "Lifecycle emissions of each supplier are measured and reported, including land-use change."
+   },
+   {
+    "id": "Kendaraan, terminal, dan SPBU sudah teruji untuk kadar yang diwajibkan sebelum kadar dinaikkan.",
+    "en": "Vehicles, terminals and stations are tested for a blend level before it is raised."
+   }
+  ],
+  "sumber": [
+   "a39",
+   "a40",
+   "a42",
+   "a37",
+   "a27"
+  ]
+ },
+ "kesenjangan": [
+  {
+   "nama": {
+    "id": "Kapasitas pabrik",
+    "en": "Plant capacity"
+   },
+   "besar": {
+    "id": "Kurang sekitar 610 ribu kL untuk 10% nonsubsidi 2027.",
+    "en": "Short by about 610 thousand kL for 10% non-subsidised in 2027."
+   },
+   "akar": {
+    "id": "Pasar bensin etanol belum terbentuk sehingga pabrik menahan investasi atau beralih ke etanol industri.",
+    "en": "No fuel ethanol market, so plants hold back or shift to industrial ethanol."
+   },
+   "penutup": {
+    "id": "Tender kontrak serap 10 tahun sebelum pabrik dibangun, dengan rekening penampung untuk bank.",
+    "en": "Tender 10-year offtake before construction, with escrow for lenders."
+   },
+   "penanggung": {
+    "id": "ESDM, Pertamina, Danantara, swasta",
+    "en": "ESDM, Pertamina, Danantara, private firms"
+   },
+   "tenggat": {
+    "id": "kontrak 2027, operasi 2029",
+    "en": "contracts 2027, operation 2029"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a10",
+    "a40",
+    "a41"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bahan baku",
+    "en": "Feedstock"
+   },
+   "besar": {
+    "id": "Tetes yang tersedia hanya sebagian kecil kebutuhan.",
+    "en": "Available molasses covers a small part of the need."
+   },
+   "akar": {
+    "id": "Tetes dipakai MSG, ragi, pakan, dan ekspor; kebun baru belum berproduksi.",
+    "en": "Molasses goes to MSG, yeast, feed and export; new estates not yet producing."
+   },
+   "penutup": {
+    "id": "Buka jalur jagung, singkong nonpangan, dan sorgum dengan harga indeks sendiri serta naikkan hasil tebu.",
+    "en": "Open maize, non-food cassava and sorghum routes with their own index prices and raise cane yields."
+   },
+   "penanggung": {
+    "id": "Kementan, Kemenko Pangan, ESDM",
+    "en": "Agriculture, Food Coordinating Ministry, ESDM"
+   },
+   "tenggat": {
+    "id": "harga indeks 2027, pasokan 2028-2030",
+    "en": "index prices 2027, supply 2028-2030"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a12",
+    "a13",
+    "a7",
+    "a34"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jadwal resmi tidak selaras",
+    "en": "Official schedules do not match"
+   },
+   "besar": {
+    "id": "Tiga jadwal: E10 2027 (pernyataan), 2028 (Kepmen), 2030 (perjanjian AS).",
+    "en": "Three schedules: E10 2027 (statements), 2028 (decree), 2030 (US agreement)."
+   },
+   "akar": {
+    "id": "Target dipercepat tanpa mengubah dokumen penahapan.",
+    "en": "Targets accelerated without updating the phasing documents."
+   },
+   "penutup": {
+    "id": "Terbitkan satu Kepmen revisi beserta peta jalan, wilayah, volume, dan syarat naik kadar.",
+    "en": "Issue one revised decree with roadmap, areas, volumes and step-up conditions."
+   },
+   "penanggung": {
+    "id": "ESDM, DEN",
+    "en": "ESDM, National Energy Council"
+   },
+   "tenggat": {
+    "id": "triwulan I 2027",
+    "en": "Q1 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "rendah",
+   "sumber": [
+    "a8",
+    "a16",
+    "a4"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Harga dan pembiayaan selisih",
+    "en": "Price and gap funding"
+   },
+   "besar": {
+    "id": "Setiap selisih Rp1.000 per liter pada 681 ribu kL berarti sekitar Rp0,68 triliun per tahun (hitungan sendiri).",
+    "en": "Each Rp1,000 per litre gap on 681 thousand kL is about Rp0.68 trillion a year (own calculation)."
+   },
+   "akar": {
+    "id": "Skema untuk selisih belum final; mandat nonsubsidi membebankan selisih ke pembeli yang bisa pindah ke bensin lain.",
+    "en": "Gap scheme not final; a non-subsidised mandate puts the cost on buyers who can switch fuel."
+   },
+   "penutup": {
+    "id": "Tetapkan formula harga dan pembayar selisih sebelum alokasi dibagikan.",
+    "en": "Set the price formula and who pays the gap before allocations."
+   },
+   "penanggung": {
+    "id": "ESDM, Kemenkeu",
+    "en": "ESDM, Finance Ministry"
+   },
+   "tenggat": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a30",
+    "a3",
+    "a31",
+    "a5"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Alokasi pemasok",
+    "en": "Supplier allocation"
+   },
+   "besar": {
+    "id": "Belum ada daftar pemasok wajib dan volumenya.",
+    "en": "No list of obligated suppliers and volumes."
+   },
+   "akar": {
+    "id": "Mekanisme meniru biodiesel belum diputuskan.",
+    "en": "The biodiesel-like mechanism is not decided."
+   },
+   "penutup": {
+    "id": "Terbitkan alokasi per badan usaha dan per terminal dengan sanksi dan kelonggaran pasokan.",
+    "en": "Publish allocations per company and terminal with penalties and supply waivers."
+   },
+   "penanggung": {
+    "id": "ESDM",
+    "en": "ESDM"
+   },
+   "tenggat": {
+    "id": "semester I 2027",
+    "en": "first half 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "rendah",
+   "sumber": [
+    "a1",
+    "a9"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Impor sebagai penutup",
+    "en": "Imports as a bridge"
+   },
+   "besar": {
+    "id": "Sekitar 0,6 juta kL perlu diimpor bila 10% nonsubsidi dipaksakan 2027.",
+    "en": "About 0.6 million kL would be imported if 10% is forced in 2027."
+   },
+   "akar": {
+    "id": "Jadwal lebih cepat daripada pembangunan pabrik; perjanjian dagang membuka impor AS bertarif nol.",
+    "en": "Schedule outruns plant construction; the trade deal opens zero-tariff US imports."
+   },
+   "penutup": {
+    "id": "Pasang porsi impor maksimum yang turun tiap tahun dan syarat serap produksi lokal lebih dulu.",
+    "en": "Set a declining import cap and take domestic output first."
+   },
+   "penanggung": {
+    "id": "ESDM, Kemendag",
+    "en": "ESDM, Trade Ministry"
+   },
+   "tenggat": {
+    "id": "bersamaan dengan alokasi",
+    "en": "with the allocation"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a15",
+    "a16",
+    "a29"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lahan dan hak masyarakat",
+    "en": "Land and community rights"
+   },
+   "besar": {
+    "id": "Rencana awal 2 juta hektare sedang dihitung ulang.",
+    "en": "The initial 2 million hectare plan is being recalculated."
+   },
+   "akar": {
+    "id": "Tumpang tindih dengan kawasan hutan dan tanah ulayat.",
+    "en": "Overlap with forest areas and customary land."
+   },
+   "penutup": {
+    "id": "Pemetaan lahan terbuka untuk publik, persetujuan bebas dan diinformasikan, larangan buka hutan alam.",
+    "en": "Public land mapping, free and informed consent, no natural forest clearing."
+   },
+   "penanggung": {
+    "id": "Kemenko Pangan, ATR/BPN, Kehutanan, pemda",
+    "en": "Food Coordinating Ministry, Land Agency, Forestry, local governments"
+   },
+   "tenggat": {
+    "id": "sebelum izin baru",
+    "en": "before new permits"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a12",
+    "a24"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kompatibilitas di atas 10%",
+    "en": "Compatibility above 10%"
+   },
+   "besar": {
+    "id": "E20 belum didukung sebagian besar merek; motor dan mobil lama belum terjawab.",
+    "en": "Most brands do not support E20; older cars and motorcycles unaddressed."
+   },
+   "akar": {
+    "id": "Belum ada uji jalan bersama.",
+    "en": "No joint road test yet."
+   },
+   "penutup": {
+    "id": "Uji statis dan jalan bersama pabrikan termasuk sepeda motor; label nozel dan bensin pelindung.",
+    "en": "Joint bench and road tests including motorcycles; pump labels and a protection grade."
+   },
+   "penanggung": {
+    "id": "ESDM, Kemenperin, Gaikindo",
+    "en": "ESDM, Industry Ministry, Gaikindo"
+   },
+   "tenggat": {
+    "id": "2027-2028",
+    "en": "2027-2028"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a27",
+    "a26",
+    "a1",
+    "a43"
+   ]
+  }
+ ],
+ "peran": [
+  {
+   "pihak": "pemerintah-pusat",
+   "tugas": [
+    {
+     "id": "Selaraskan Kepmen, peta jalan, dan perjanjian dagang.",
+     "en": "Align decree, roadmap and trade agreement."
+    },
+    {
+     "id": "Tetapkan harga indeks tiap bahan baku dan pembayar selisih.",
+     "en": "Set index prices per feedstock and who pays the gap."
+    },
+    {
+     "id": "Terbitkan alokasi pemasok dan batas impor.",
+     "en": "Publish supplier allocations and import caps."
+    },
+    {
+     "id": "Jalankan uji kendaraan sebelum kadar naik.",
+     "en": "Test vehicles before raising blends."
+    }
+   ],
+   "ukuran": {
+    "id": "Kepmen revisi terbit dan realisasi campuran dilaporkan tiap triwulan.",
+    "en": "Revised decree issued and blend performance reported quarterly."
+   },
+   "sumber": [
+    "a1",
+    "a4"
+   ]
+  },
+  {
+   "pihak": "pemda",
+   "tugas": [
+    {
+     "id": "Petakan lahan bahan baku tanpa sengketa.",
+     "en": "Map dispute-free feedstock land."
+    },
+    {
+     "id": "Percepat izin pabrik dan jalan angkut.",
+     "en": "Speed up plant permits and haul roads."
+    },
+    {
+     "id": "Dampingi penanam singkong, jagung, dan sorgum.",
+     "en": "Support cassava, maize and sorghum growers."
+    }
+   ],
+   "ukuran": {
+    "id": "Hektare terkontrak dan izin terbit tepat waktu.",
+    "en": "Contracted hectares and permits on time."
+   },
+   "sumber": [
+    "a21",
+    "a20"
+   ]
+  },
+  {
+   "pihak": "bumn",
+   "tugas": [
+    {
+     "id": "Pertamina: kontrak serap panjang dan fasilitas campur di terminal.",
+     "en": "Pertamina: long offtake contracts and terminal blending."
+    },
+    {
+     "id": "PTPN dan SGN: pasok tetes dan bangun pabrik di pabrik gula.",
+     "en": "PTPN and SGN: supply molasses and build plants at sugar mills."
+    },
+    {
+     "id": "Danantara: biayai pabrik awal yang layak.",
+     "en": "Danantara: finance viable first plants."
+    }
+   ],
+   "ukuran": {
+    "id": "kL terkontrak dan pabrik beroperasi sesuai jadwal.",
+    "en": "Contracted kL and plants operating on time."
+   },
+   "sumber": [
+    "a19",
+    "a22",
+    "a18"
+   ]
+  },
+  {
+   "pihak": "swasta",
+   "tugas": [
+    {
+     "id": "Hidupkan pabrik yang berhenti dan tambah unit pemurnian 99,5%.",
+     "en": "Restart idle plants and add 99.5% dehydration."
+    },
+    {
+     "id": "Bangun pabrik multi bahan baku di dekat kebun.",
+     "en": "Build multi-feedstock plants near farms."
+    },
+    {
+     "id": "Pabrikan kendaraan: publikasikan daftar kompatibilitas.",
+     "en": "Vehicle makers: publish compatibility lists."
+    },
+    {
+     "id": "Teken kemitraan harga dengan petani.",
+     "en": "Sign price partnerships with farmers."
+    }
+   ],
+   "ukuran": {
+    "id": "Kapasitas fuel grade dan tingkat utilisasi.",
+    "en": "Fuel-grade capacity and utilisation."
+   },
+   "sumber": [
+    "a1",
+    "a27",
+    "a11"
+   ]
+  },
+  {
+   "pihak": "lembaga-keuangan",
+   "tugas": [
+    {
+     "id": "Biayai pabrik berdasarkan kontrak serap dan rekening penampung.",
+     "en": "Lend against offtake contracts and escrow."
+    },
+    {
+     "id": "Sediakan kredit kebun sesuai masa tanam.",
+     "en": "Offer crop-cycle farm credit."
+    },
+    {
+     "id": "Syaratkan uji lahan dan sosial pada pinjaman.",
+     "en": "Require land and social screening."
+    }
+   ],
+   "ukuran": {
+    "id": "Pabrik mencapai penutupan pembiayaan.",
+    "en": "Plants reach financial close."
+   },
+   "sumber": [
+    "a40"
+   ]
+  },
+  {
+   "pihak": "petani-koperasi-masyarakat",
+   "tugas": [
+    {
+     "id": "Tanam varietas unggul dalam kemitraan berkontrak.",
+     "en": "Plant better varieties under contract."
+    },
+    {
+     "id": "Koperasi mengolah etanol mutu rendah untuk dimurnikan pabrik.",
+     "en": "Cooperatives make low-grade ethanol for plants to dehydrate."
+    },
+    {
+     "id": "Masyarakat adat memberi atau menolak persetujuan secara bebas.",
+     "en": "Indigenous communities freely give or withhold consent."
+    }
+   ],
+   "ukuran": {
+    "id": "Hasil per hektare, harga diterima, dan sengketa yang selesai.",
+    "en": "Yield per hectare, price received and disputes resolved."
+   },
+   "sumber": [
+    "a13",
+    "a24"
+   ]
+  },
+  {
+   "pihak": "perguruan-tinggi",
+   "tugas": [
+    {
+     "id": "Kembangkan varietas sorgum, singkong, dan tebu.",
+     "en": "Breed sorghum, cassava and cane."
+    },
+    {
+     "id": "Ukur emisi daur hidup per jalur.",
+     "en": "Measure lifecycle emissions per route."
+    },
+    {
+     "id": "Uji jalur selulosa dari tongkol jagung dan limbah sawit pada skala pilot.",
+     "en": "Pilot cellulosic routes from corn cobs and palm residues."
+    }
+   ],
+   "ukuran": {
+    "id": "Varietas dilepas dan data emisi terbit.",
+    "en": "Varieties released and emission data published."
+   },
+   "sumber": [
+    "a46",
+    "a28",
+    "a38"
+   ]
+  },
+  {
+   "pihak": "asosiasi-meti",
+   "tugas": [
+    {
+     "id": "Susun usulan formula harga dan hitungan devisa bersih.",
+     "en": "Propose price formula and net foreign exchange accounting."
+    },
+    {
+     "id": "Pertemukan produsen, petani, bank, dan pabrikan kendaraan.",
+     "en": "Convene producers, farmers, banks and vehicle makers."
+    },
+    {
+     "id": "Terbitkan pemantauan kapasitas dan pasokan tahunan.",
+     "en": "Publish an annual capacity and supply monitor."
+    }
+   ],
+   "ukuran": {
+    "id": "Usulan diadopsi dalam aturan turunan.",
+    "en": "Proposals adopted in implementing rules."
+   },
+   "sumber": [
+    "a28",
+    "a10"
+   ]
+  },
+  {
+   "pihak": "mitra-luar",
+   "tugas": [
+    {
+     "id": "Pemasok AS dan lain: kontrak impor jembatan berjangka pendek.",
+     "en": "US and other suppliers: short-term bridge import contracts."
+    },
+    {
+     "id": "Mitra Jepang: alih teknologi multi bahan baku dan 2G.",
+     "en": "Japanese partners: multi-feedstock and 2G technology transfer."
+    },
+    {
+     "id": "Belajar dari Brasil dan India soal kontrak serap dan uji kadar.",
+     "en": "Learn from Brazil and India on offtake and blend testing."
+    }
+   ],
+   "ukuran": {
+    "id": "Porsi impor turun dan staf lokal terlatih.",
+    "en": "Import share falls and local staff are trained."
+   },
+   "sumber": [
+    "a15",
+    "a21",
+    "a39",
+    "a42"
+   ]
+  }
+ ],
+ "peta_jalan": [
+  {
+   "fase": {
+    "id": "Fondasi",
+    "en": "Foundations"
+   },
+   "mulai": 2027,
+   "akhir": 2027,
+   "fokus": {
+    "id": "E5 wajib di Jawa dan 10% terbatas di terminal yang pasokannya terkontrak.",
+    "en": "Mandatory E5 in Java and 10% only at contracted terminals."
+   },
+   "hasil": [
+    {
+     "id": "Kepmen selaras dan alokasi terbit",
+     "en": "Aligned decree and allocations"
+    },
+    {
+     "id": "Harga indeks tiga bahan baku",
+     "en": "Index prices for three feedstocks"
+    },
+    {
+     "id": "Kontrak serap ditender",
+     "en": "Offtake tendered"
+    },
+    {
+     "id": "Uji jalan E20 dimulai",
+     "en": "E20 road test started"
+    }
+   ],
+   "gerbang": {
+    "id": "Realisasi E5 di wilayah wajib sedikitnya 90% dari alokasi.",
+    "en": "E5 delivery in mandated areas at least 90% of allocation."
+   }
+  },
+  {
+   "fase": {
+    "id": "E10 wilayah wajib",
+    "en": "E10 in mandated areas"
+   },
+   "mulai": 2028,
+   "akhir": 2030,
+   "fokus": {
+    "id": "E10 nonsubsidi di Jawa, Bali, Lampung.",
+    "en": "Non-subsidised E10 in Java, Bali, Lampung."
+   },
+   "hasil": [
+    {
+     "id": "Glenmore dan Lampung beroperasi",
+     "en": "Glenmore and Lampung operating"
+    },
+    {
+     "id": "Kapasitas sekitar 700 ribu kL",
+     "en": "About 700 thousand kL capacity"
+    },
+    {
+     "id": "Impor turun tiap tahun",
+     "en": "Imports falling yearly"
+    }
+   ],
+   "gerbang": {
+    "id": "Pasokan dalam negeri terkontrak sedikitnya 80% dari kebutuhan E10.",
+    "en": "Contracted domestic supply covers at least 80% of E10 need."
+   }
+  },
+  {
+   "fase": {
+    "id": "Perluasan",
+    "en": "Expansion"
+   },
+   "mulai": 2031,
+   "akhir": 2035,
+   "fokus": {
+    "id": "E10 nasional termasuk bensin subsidi, lalu E20 di wilayah yang siap.",
+    "en": "National E10 including subsidised gasoline, then E20 where ready."
+   },
+   "hasil": [
+    {
+     "id": "Kapasitas 4 juta kL lebih",
+     "en": "Over 4 million kL capacity"
+    },
+    {
+     "id": "Kendaraan baru wajib E20",
+     "en": "New vehicles must be E20 ready"
+    },
+    {
+     "id": "Emisi per pemasok terverifikasi",
+     "en": "Verified supplier emissions"
+    }
+   ],
+   "gerbang": {
+    "id": "Uji E20 lulus dan hasil bahan baku naik tanpa membuka hutan alam.",
+    "en": "E20 tests passed and feedstock grows without clearing natural forest."
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "nama": {
+    "id": "E10 2027 tidak tercapai karena pabrik belum ada",
+    "en": "E10 2027 missed for lack of plants"
+   },
+   "peluang": 5,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Terapkan per terminal sesuai pasokan terkontrak.",
+    "en": "Phase by terminal to contracted supply."
+   },
+   "sumber": [
+    "a1",
+    "a10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ketergantungan impor bensin berganti menjadi impor etanol",
+    "en": "Gasoline import reliance becomes ethanol import reliance"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Batas impor yang menurun dan serap lokal lebih dulu.",
+    "en": "Declining import cap and domestic first."
+   },
+   "sumber": [
+    "a15",
+    "a16"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Harga tetes dan gula bergejolak, industri lain kekurangan",
+    "en": "Molasses price swings and other users short"
+   },
+   "peluang": 4,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Alokasi tetes dan diversifikasi bahan baku.",
+    "en": "Molasses allocation and diversification."
+   },
+   "sumber": [
+    "a13",
+    "a12"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Konflik lahan dan deforestasi",
+    "en": "Land conflict and deforestation"
+   },
+   "peluang": 4,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Persetujuan bebas dan diinformasikan, larangan hutan alam, peta terbuka.",
+    "en": "Free informed consent, no natural forest, open maps."
+   },
+   "sumber": [
+    "a24",
+    "a12"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Selisih harga tak terdanai saat minyak turun",
+    "en": "Unfunded price gap when oil falls"
+   },
+   "peluang": 3,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Sepakati pembayar selisih dan batas anggaran sebelum wajib.",
+    "en": "Agree payer and budget cap before mandating."
+   },
+   "sumber": [
+    "a30",
+    "a31"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Keluhan kendaraan dan penolakan konsumen",
+    "en": "Vehicle complaints and consumer rejection"
+   },
+   "peluang": 2,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Uji bersama, label, dan bensin pelindung untuk kendaraan lama.",
+    "en": "Joint testing, labels and a protection grade for old vehicles."
+   },
+   "sumber": [
+    "a27",
+    "a26",
+    "a43"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pabrik menganggur karena serapan di bawah kapasitas",
+    "en": "Plants idle as offtake lags capacity"
+   },
+   "peluang": 3,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Bangun mengikuti kontrak, bukan target; India mengalami utilisasi rendah.",
+    "en": "Build to contracts, not targets; India saw low utilisation."
+   },
+   "sumber": [
+    "a41",
+    "a10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Manfaat emisi lebih kecil dari klaim",
+    "en": "Emission benefit below claims"
+   },
+   "peluang": 3,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Hitung daur hidup termasuk perubahan lahan.",
+    "en": "Count lifecycle including land-use change."
+   },
+   "sumber": [
+    "a37"
+   ]
+  }
+ ],
+ "model": {
+  "param": {
+   "permintaan_bensin_kl": {
+    "nilai": 37220000,
+    "min": 36860000,
+    "maks": 40000000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Konsumsi 2025 36,86 juta kL dinaikkan satu tahun; pernyataan lain menyebut 37-40 juta.",
+     "en": "2025 consumption of 36.86 million kL grown one year; other statements say 37-40 million."
+    },
+    "sumber": [
+     "a14",
+     "a29",
+     "a28"
+    ]
+   },
+   "pertumbuhan_bensin": {
+    "nilai": 0.0096,
+    "min": -0.02,
+    "maks": 0.03,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction per year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Laju majemuk 2018-2025 (34,49 ke 36,86 juta kL), hitungan sendiri.",
+     "en": "2018-2025 compound rate (34.49 to 36.86 million kL), own calculation."
+    },
+    "sumber": [
+     "a14"
+    ]
+   },
+   "kadar_awal": {
+    "nilai": 0.05,
+    "min": 0,
+    "maks": 0.05,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Kadar E5 menurut Kepmen 2026; sebagai rata-rata nasional realisasinya masih nyaris nol (sekitar 132 kL Pertamax Green per hari).",
+     "en": "E5 level in the 2026 decree; as a national average delivery is still near zero (about 132 kL of Pertamax Green a day)."
+    },
+    "sumber": [
+     "a8",
+     "a5"
+    ]
+   },
+   "kadar_target": {
+    "nilai": 0.1,
+    "min": 0.05,
+    "maks": 0.2,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Target E10; E20 diwacanakan 2028.",
+     "en": "E10 target; E20 floated for 2028."
+    },
+    "sumber": [
+     "a1",
+     "a4"
+    ]
+   },
+   "tahun_awal": {
+    "nilai": 2026,
+    "min": 2026,
+    "maks": 2026,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tahun dasar model.",
+     "en": "Model base year."
+    },
+    "sumber": []
+   },
+   "tahun_target": {
+    "nilai": 2027,
+    "min": 2027,
+    "maks": 2035,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Pernyataan pemerintah 2027; Kepmen 2028-2030; perjanjian AS 2030.",
+     "en": "Government says 2027; decree 2028-2030; US agreement 2030."
+    },
+    "sumber": [
+     "a1",
+     "a8",
+     "a16"
+    ]
+   },
+   "cakupan_wilayah": {
+    "nilai": 0.18,
+    "min": 0.05,
+    "maks": 1,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "681 ribu kL pada 10% berarti 6,8 juta kL bensin nonsubsidi dari sekitar 37,6 juta kL. Ini seluruh bensin nonsubsidi nasional; wilayah wajib Kepmen (Jawa, Bali, Lampung) lebih kecil.",
+     "en": "681 thousand kL at 10% implies 6.8 million kL of non-subsidised gasoline out of about 37.6 million. This is all non-subsidised gasoline nationally; the decree areas (Java, Bali, Lampung) are smaller."
+    },
+    "sumber": [
+     "a5",
+     "a4",
+     "a14"
+    ]
+   },
+   "kapasitas_fuel_grade_kl": {
+    "nilai": 70500,
+    "min": 26000,
+    "maks": 70500,
+    "satuan": {
+     "id": "kL per tahun",
+     "en": "kL per year"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Angka ESDM dan asosiasi produsen; pembanding lain 26 ribu kL.",
+     "en": "ESDM and producer association figure; another source says 26 thousand kL."
+    },
+    "sumber": [
+     "a6",
+     "a10",
+     "a11"
+    ]
+   },
+   "tambah_kapasitas_kl_tahun": {
+    "nilai": 30000,
+    "min": 0,
+    "maks": 800000,
+    "satuan": {
+     "id": "kL per tahun per tahun",
+     "en": "kL per year added each year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Glenmore 30 ribu dan Lampung 60 ribu kL selesai 2028, rata-rata 30 ribu per tahun. Batas atas di atas rencana ESDM 373 ribu kL pada 2027.",
+     "en": "Glenmore 30 thousand and Lampung 60 thousand kL finish 2028, about 30 thousand a year. Upper bound exceeds the ESDM plan of 373 thousand kL in 2027."
+    },
+    "sumber": [
+     "a19",
+     "a20",
+     "a7"
+    ]
+   },
+   "utilisasi_maks": {
+    "nilai": 0.85,
+    "min": 0.57,
+    "maks": 0.95,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Praktik pabrik baik; realisasi semua mutu sekitar 57% (172 dari 303 ribu kL).",
+     "en": "Good plant practice; all-grade actual about 57% (172 of 303 thousand kL)."
+    },
+    "sumber": [
+     "a11"
+    ]
+   },
+   "porsi_tetes": {
+    "nilai": 1.0,
+    "min": 0,
+    "maks": 1,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Pasokan bahan bakar saat ini berbasis tetes.",
+     "en": "Current fuel supply is molasses based."
+    },
+    "sumber": [
+     "a9",
+     "a7"
+    ]
+   },
+   "porsi_tebu": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.5,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Belum ada jalur nira tebu khusus bahan bakar.",
+     "en": "No dedicated cane juice fuel route yet."
+    },
+    "sumber": []
+   },
+   "porsi_jagung": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.6,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Disebut pemerintah, belum berharga indeks.",
+     "en": "Named by government, no index price yet."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "porsi_singkong": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.5,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Disebut pemerintah, belum berharga indeks.",
+     "en": "Named by government, no index price yet."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "porsi_sorgum": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.3,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Baru pilot di Lampung.",
+     "en": "Only a Lampung pilot."
+    },
+    "sumber": [
+     "a21"
+    ]
+   },
+   "l_per_t_tetes": {
+    "nilai": 242,
+    "min": 220,
+    "maks": 260,
+    "satuan": {
+     "id": "liter per ton",
+     "en": "litres per tonne"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Formula harga indeks memakai 4,125 kg tetes per liter.",
+     "en": "The index price formula uses 4.125 kg molasses per litre."
+    },
+    "sumber": [
+     "a3"
+    ]
+   },
+   "l_per_t_tebu": {
+    "nilai": 70,
+    "min": 63,
+    "maks": 81,
+    "satuan": {
+     "id": "liter per ton",
+     "en": "litres per tonne"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Rendemen global FAO. Rentang asumsi.",
+     "en": "FAO global conversion. Range assumed."
+    },
+    "sumber": [
+     "a32"
+    ]
+   },
+   "l_per_t_jagung": {
+    "nilai": 400,
+    "min": 370,
+    "maks": 410,
+    "satuan": {
+     "id": "liter per ton",
+     "en": "litres per tonne"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Rendemen global FAO. Rentang asumsi.",
+     "en": "FAO global conversion. Range assumed."
+    },
+    "sumber": [
+     "a32"
+    ]
+   },
+   "l_per_t_singkong": {
+    "nilai": 180,
+    "min": 150,
+    "maks": 200,
+    "satuan": {
+     "id": "liter per ton",
+     "en": "litres per tonne"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Rendemen global FAO; rentang asumsi.",
+     "en": "FAO global conversion; range assumed."
+    },
+    "sumber": [
+     "a32"
+    ]
+   },
+   "l_per_t_sorgum": {
+    "nilai": 380,
+    "min": 340,
+    "maks": 400,
+    "satuan": {
+     "id": "liter per ton",
+     "en": "litres per tonne"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Rendemen biji sorgum global FAO. Rentang asumsi.",
+     "en": "FAO global grain sorghum conversion. Range assumed."
+    },
+    "sumber": [
+     "a32"
+    ]
+   },
+   "t_ha_tebu": {
+    "nilai": 69.35,
+    "min": 62,
+    "maks": 93,
+    "satuan": {
+     "id": "ton per hektare",
+     "en": "tonnes per hectare"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Rata-rata nasional 2025 menurut Kementerian Pertanian 69,35 t/ha; Outlook Tebu memakai 77 t/ha untuk hitungan biaya; batas atas target Perpres 93. Batas bawah asumsi.",
+     "en": "2025 national average per the Agriculture Ministry is 69.35 t/ha; the Sugarcane Outlook uses 77 t/ha for cost estimates; upper bound is the 93 regulation target. Lower bound assumed."
+    },
+    "sumber": [
+     "a49",
+     "a34",
+     "a44"
+    ]
+   },
+   "t_ha_jagung": {
+    "nilai": 5.96,
+    "min": 5.5,
+    "maks": 7.6,
+    "satuan": {
+     "id": "ton per hektare",
+     "en": "tonnes per hectare"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Produksi 16,16 juta ton dibagi 2,71 juta hektare (2025). Rentang asumsi.",
+     "en": "16.16 million tonnes over 2.71 million hectares (2025). Range assumed."
+    },
+    "sumber": [
+     "a45"
+    ]
+   },
+   "t_ha_singkong": {
+    "nilai": 27.42,
+    "min": 20,
+    "maks": 35,
+    "satuan": {
+     "id": "ton per hektare",
+     "en": "tonnes per hectare"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Rata-rata 2020-2024; rentang asumsi.",
+     "en": "2020-2024 average; range assumed."
+    },
+    "sumber": [
+     "a33"
+    ]
+   },
+   "t_ha_sorgum": {
+    "nilai": 3,
+    "min": 1.3,
+    "maks": 5.8,
+    "satuan": {
+     "id": "ton per hektare",
+     "en": "tonnes per hectare"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Antara rata-rata global 1,3 (FAO) dan potensi varietas 5,79.",
+     "en": "Between the 1.3 global average (FAO) and a 5.79 variety potential."
+    },
+    "sumber": [
+     "a32",
+     "a46"
+    ]
+   },
+   "tetes_tersedia_t": {
+    "nilai": 742000,
+    "min": 0,
+    "maks": 1000000,
+    "satuan": {
+     "id": "ton",
+     "en": "tonnes"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "Volume ekspor tetes 2025 yang bisa dialihkan; Kemenko Pangan menyebut semuanya terserap, ekonom menyebut sekitar 1 juta ton belum terserap.",
+     "en": "2025 molasses exports that could be redirected; the food ministry says all is absorbed, an economist says about 1 million tonnes is not."
+    },
+    "sumber": [
+     "a13",
+     "a12",
+     "a11"
+    ]
+   },
+   "harga_etanol_usd_l": {
+    "nilai": 0.664,
+    "min": 0.48,
+    "maks": 0.8,
+    "satuan": {
+     "id": "USD per liter",
+     "en": "USD per litre"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "HIP Desember 2026 Rp12.014 pada kurs formula Rp18.090. Pembanding: FOB Santos 0,63 dan FOB Houston 0,48.",
+     "en": "December 2026 index Rp12,014 at the formula rate Rp18,090. Compare FOB Santos 0.63 and FOB Houston 0.48."
+    },
+    "sumber": [
+     "a3",
+     "a31"
+    ]
+   },
+   "harga_bensin_usd_l": {
+    "nilai": 0.659,
+    "min": 0.49,
+    "maks": 0.8,
+    "satuan": {
+     "id": "USD per liter",
+     "en": "USD per litre"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Bensin premium CNF Singapura 2 Desember 2026; setahun sebelumnya 0,49. Bukan harga eceran.",
+     "en": "Premium gasoline CNF Singapore 2 December 2026; 0.49 a year earlier. Not the pump price."
+    },
+    "sumber": [
+     "a31"
+    ]
+   },
+   "rasio_energi": {
+    "nilai": 0.67,
+    "min": 0.65,
+    "maks": 0.7,
+    "satuan": {
+     "id": "rasio",
+     "en": "ratio"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "76.330 dibanding sekitar 114.000 Btu per galon.",
+     "en": "76,330 versus about 114,000 Btu per gallon."
+    },
+    "sumber": [
+     "a36"
+    ]
+   },
+   "emisi_bensin_kg_l": {
+    "nilai": 2.348,
+    "min": 2.2,
+    "maks": 2.4,
+    "satuan": {
+     "id": "kg CO2 per liter",
+     "en": "kg CO2 per litre"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "8.887 gram per galon AS, pembakaran saja.",
+     "en": "8,887 grams per US gallon, combustion only."
+    },
+    "sumber": [
+     "a35"
+    ]
+   },
+   "penurunan_emisi": {
+    "nilai": 0.4,
+    "min": 0,
+    "maks": 0.81,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kajian daur hidup memberi 22-81% menurut bahan baku; nilai tengah dipilih rendah untuk tetes dan perubahan lahan. Bisa nol atau negatif bila membuka hutan.",
+     "en": "Lifecycle studies give 22-81% by feedstock; a low central value chosen for molasses and land change. Could be zero or negative if forest is cleared."
+    },
+    "sumber": [
+     "a37"
+    ]
+   },
+   "impor_bensin_kl": {
+    "nilai": 22180000,
+    "min": 20000000,
+    "maks": 23000000,
+    "satuan": {
+     "id": "kL",
+     "en": "kL"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Impor 2025 menurut Ditjen Migas.",
+     "en": "2025 imports per the oil and gas directorate."
+    },
+    "sumber": [
+     "a14"
+    ]
+   },
+   "kurs_rp_usd": {
+    "nilai": 18429,
+    "min": 17500,
+    "maks": 19500,
+    "satuan": {
+     "id": "rupiah per USD",
+     "en": "rupiah per USD"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Kurs acuan 24 Desember 2026; rentang asumsi.",
+     "en": "Reference rate 24 December 2026; range assumed."
+    },
+    "sumber": [
+     "a47"
+    ]
+   }
+  },
+  "skenario": [
+   {
+    "id": "tren",
+    "nama": {
+     "id": "Laju sekarang",
+     "en": "Current pace"
+    },
+    "cerita": {
+     "id": "Hanya Glenmore dan Lampung yang terbangun. Pada 2030 kapasitas sekitar 160 ribu kL, jauh di bawah kebutuhan E10 nonsubsidi; sisanya diimpor atau kadar diturunkan.",
+     "en": "Only Glenmore and Lampung get built. Capacity is about 160 thousand kL in 2030, far below the non-subsidised E10 need; the rest is imported or the blend is cut."
+    },
+    "ubah": {
+     "tahun_target": 2030,
+     "tambah_kapasitas_kl_tahun": 22500
+    }
+   },
+   {
+    "id": "dasar",
+    "nama": {
+     "id": "Mengikuti Kepmen",
+     "en": "Following the decree"
+    },
+    "cerita": {
+     "id": "E10 wilayah wajib pada 2030. Perlu sekitar 180 ribu kL kapasitas baru tiap tahun mulai 2027 (sekitar enam pabrik 30 ribu kL) dan bahan baku di luar tetes.",
+     "en": "E10 in mandated areas by 2030. Needs about 180 thousand kL of new capacity a year from 2027 (about six 30 thousand kL plants) and feedstock beyond molasses."
+    },
+    "ubah": {
+     "tahun_target": 2030,
+     "tambah_kapasitas_kl_tahun": 180000,
+     "porsi_tetes": 0.25,
+     "porsi_tebu": 0.2,
+     "porsi_jagung": 0.3,
+     "porsi_singkong": 0.2,
+     "porsi_sorgum": 0.05
+    }
+   },
+   {
+    "id": "cepat",
+    "nama": {
+     "id": "Dipercepat ke 2028",
+     "en": "Accelerated to 2028"
+    },
+    "cerita": {
+     "id": "Pabrik lama dinaikkan mutunya, sekitar 340 ribu kL ditambah tiap tahun pada 2027-2028 lewat kontrak serap 2027 dan unit pemurnian di pabrik yang sudah ada.",
+     "en": "Existing plants upgrade and about 340 thousand kL is added each year in 2027-2028 through 2027 offtake contracts and dehydration units at existing plants."
+    },
+    "ubah": {
+     "tahun_target": 2028,
+     "tambah_kapasitas_kl_tahun": 340000,
+     "porsi_tetes": 0.25,
+     "porsi_tebu": 0.05,
+     "porsi_jagung": 0.4,
+     "porsi_singkong": 0.3,
+     "porsi_sorgum": 0
+    }
+   },
+   {
+    "id": "target",
+    "nama": {
+     "id": "Target resmi tepat waktu",
+     "en": "Official target on time"
+    },
+    "cerita": {
+     "id": "E10 nonsubsidi 2027 dari produksi dalam negeri menuntut sekitar 730 ribu kL kapasitas baru dalam setahun. Waktu bangun pabrik tidak memungkinkannya, jadi secara praktis selisih harus diimpor.",
+     "en": "Non-subsidised E10 in 2027 from domestic output needs about 730 thousand kL of new capacity in one year. Plant build times rule this out, so in practice the gap must be imported."
+    },
+    "ubah": {
+     "tahun_target": 2027,
+     "tambah_kapasitas_kl_tahun": 730000,
+     "porsi_tetes": 0.25,
+     "porsi_tebu": 0,
+     "porsi_jagung": 0.45,
+     "porsi_singkong": 0.3,
+     "porsi_sorgum": 0
+    }
+   }
+  ]
+ },
+ "celah": [
+  {
+   "id": "Teks Kepmen ESDM 113/2026 tidak dibuka langsung dari JDIH; isinya diambil dari dua media. Ada juga laporan soal Kepmen 275/2026 yang tidak bisa dikonfirmasi.",
+   "en": "The text of Decree 113/2026 was not opened from the official database; contents come from two media. A reported Decree 275/2026 could not be confirmed."
+  },
+  {
+   "id": "Realisasi volume E5 wajib 2026 dan keputusan alokasi pemasok tidak ditemukan.",
+   "en": "No 2026 mandatory E5 volumes or supplier allocation decree found."
+  },
+  {
+   "id": "Harga indeks untuk jagung dan singkong belum ditemukan terbit sampai 25 Desember 2026.",
+   "en": "No index prices for maize or cassava found as of 25 December 2026."
+  },
+  {
+   "id": "Persentase kemajuan fisik Glenmore dan kepastian peletakan batu pertama Lampung tidak ditemukan.",
+   "en": "No physical progress figure for Glenmore and no confirmed Lampung groundbreaking."
+  },
+  {
+   "id": "Kapasitas etanol bahan bakar per pabrik bertentangan (26 ribu, 60 ribu, 70,5 ribu kL).",
+   "en": "Fuel ethanol capacity figures conflict (26, 60 and 70.5 thousand kL)."
+  },
+  {
+   "id": "Rencana 2027 disebut 373 ribu kL di satu sumber dan 333 ribu kL di sumber lain untuk 15 pabrik.",
+   "en": "The 2027 plan for 15 plants is given as 373 thousand kL by one source and 333 thousand by another."
+  },
+  {
+   "id": "Perkiraan konsumsi nonsubsidi (6,65 juta kL) tidak sama dengan hasil kali data harian 2025 (sekitar 8,8 juta kL).",
+   "en": "The non-subsidised estimate (6.65 million kL) differs from the 2025 daily data (about 8.8 million kL)."
+  },
+  {
+   "id": "Kebutuhan lahan resmi per hektare untuk E10 dan nilai investasi total program dari pemerintah tidak ditemukan.",
+   "en": "No official land need for E10 and no government total investment figure found."
+  },
+  {
+   "id": "Laporan USDA tentang biofuel Indonesia 2026 serta beberapa media (Bisnis, Tempo, Tirto, Mongabay) menolak akses dan tidak dipakai.",
+   "en": "The 2026 USDA Indonesia biofuels report and some media refused access and were not used."
+  },
+  {
+   "id": "Produktivitas sorgum nasional dan rendemen lapangan Indonesia untuk jagung, singkong, sorgum tidak ditemukan; dipakai angka global.",
+   "en": "No national sorghum yield or Indonesian conversion rates for maize, cassava, sorghum; global figures used."
+  },
+  {
+   "id": "Penurunan emisi etanol Indonesia per jalur belum ada kajian yang dibuka; nilai model adalah asumsi.",
+   "en": "No Indonesian route-specific emission study was opened; the model value is an assumption."
+  },
+  {
+   "id": "Kebutuhan etanol E10 2027 juga disebut sekitar 1,2 juta kL dalam paparan yang sama di DPR (seluruh bensin), berbeda dari 681 ribu kL untuk nonsubsidi.",
+   "en": "The 2027 E10 need is also quoted as about 1.2 million kL in the same parliamentary hearing (all gasoline), against 681 thousand kL for non-subsidised."
+  },
+  {
+   "id": "Penjualan Pertamax Green bertentangan: 812 kL sepanjang 2025 (Katadata) lawan rata-rata 132 kL per hari pada September 2026 (Pertamina, lewat Republika); dipakai yang terbaru.",
+   "en": "Pertamax Green sales conflict: 812 kL in all of 2025 (Katadata) against 132 kL a day in September 2026 (Pertamina, via Republika); the newer one is used."
+  },
+  {
+   "id": "Status berlakunya perjanjian dagang dengan AS setelah ditandatangani Februari 2026 tidak diperiksa.",
+   "en": "Whether the US trade agreement signed in February 2026 is in force was not checked."
+  },
+  {
+   "id": "Skenario mengikuti Kepmen memakai cakupan seluruh bensin nonsubsidi (18%), sehingga kebutuhan untuk wilayah Jawa, Bali, dan Lampung saja cenderung lebih kecil.",
+   "en": "The decree scenario uses all non-subsidised gasoline (18%), so the need for Java, Bali and Lampung alone is likely smaller."
+  }
+ ],
+ "sumber": {
+  "a1": {
+   "judul": "Target E10 2027, produksi etanol RI baru 70.000 kL",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://wartaekonomi.co.id/read653892/target-e10-2027-di-depan-mata-tapi-produksi-etanol-ri-baru-70000-kl"
+  },
+  "a2": {
+   "judul": "RI confirms to start mandatory 10% bioethanol blend next year",
+   "penerbit": "GAPKI (mengutip Jakarta Globe)",
+   "tahun": 2026,
+   "tanggal": "2026-12-19",
+   "url": "https://gapki.id/en/news/2026/12/19/ri-confirms-start-mandatory-10-bioethanol-blend-next-year/"
+  },
+  "a3": {
+   "judul": "Harga bioetanol naik jadi Rp12.014 per liter per Desember 2026",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-03",
+   "url": "https://www.cnbcindonesia.com/news/20261203080016-4-790680/harga-bioetanol-ri-resmi-naik-jadi-rp12014-liter-per-desember-2026"
+  },
+  "a4": {
+   "judul": "Bensin campur etanol 20% ditargetkan jalan 2028",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-09-08",
+   "url": "https://finance.detik.com/energi/d-8654088/bensin-campur-etanol-20-ditargetkan-jalan-2028"
+  },
+  "a5": {
+   "judul": "Bioetanol E20 ditargetkan berlaku 2028",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "tanggal": "2026-09-09",
+   "url": "https://ekonomi.republika.co.id/berita/tl2mkk416/bioetanol-e20-ditargetkan-berlaku-2028"
+  },
+  "a6": {
+   "judul": "E20 ditargetkan jalan 2028",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-08",
+   "url": "https://www.cnbcindonesia.com/news/20260908180442-4-766321/bbm-bensin-campur-etanol-20--e20--ditargetkan-jalan-2028"
+  },
+  "a7": {
+   "judul": "Mandatori bioetanol: Jawa bertahap 2026, Bali dan Lampung menyusul",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026-09-09",
+   "url": "https://www.bloombergtechnoz.com/detail-news/120994/mandatori-bioetanol-jawa-bertahap-2026-bali-lampung-menyusul/2"
+  },
+  "a8": {
+   "judul": "Biodiesel B50 sudah jalan, bioetanol belum mandatori",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-07-07",
+   "url": "https://www.cnnindonesia.com/otomotif/20260707140140-579-1377874/biodiesel-b50-sudah-jalan-bioetanol-belum-mandatori-di-indonesia"
+  },
+  "a9": {
+   "judul": "Mandatori bensin E5: siapa pemasok dan berapa gap pasokannya",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-06-23",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a3a2e61c7570/mandatori-bensin-e5-siapa-pemasok-bioetanol-dan-berapa-gap-pasokannya"
+  },
+  "a10": {
+   "judul": "Program E20 terancam terkendala kapasitas bioetanol",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-08-10",
+   "url": "https://industri.kontan.co.id/news/program-e20-terancam-terkendala-kapasitas-bioetanol-ri-baru-18-dari-kebutuhan"
+  },
+  "a11": {
+   "judul": "Potensi 1 juta ton tetes tebu untuk bioetanol",
+   "penerbit": "AFU.id",
+   "tahun": 2026,
+   "tanggal": "2026-07-26",
+   "url": "https://afu.id/ekonomi/punya-potensi-1-juta-ton-tetes-tebu-untuk-bioetanol-core-soroti-hambatan-logistik-dan-pasokan-fge"
+  },
+  "a12": {
+   "judul": "Bahan baku bioetanol terbatas, Kemenko Pangan hitung ulang target E50",
+   "penerbit": "Liputan6",
+   "tahun": 2026,
+   "tanggal": "2026-11-06",
+   "url": "https://www.liputan6.com/bisnis/read/8329901/bahan-baku-bioetanol-terbatas-kemenko-pangan-hitung-ulang-target-e50"
+  },
+  "a13": {
+   "judul": "Petani tebu yang belum merdeka",
+   "penerbit": "Alinea.id",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://www.alinea.id/kolom/petani-tebu-yang-belum-merdeka-b2pYc9SsW"
+  },
+  "a14": {
+   "judul": "ESDM: ketergantungan impor bensin masih 59 persen",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "tanggal": "2026-04-08",
+   "url": "https://ekonomi.republika.co.id/berita/td69mq522/esdm-ketergantungan-impor-bbm-indonesia-masih-59-persen"
+  },
+  "a15": {
+   "judul": "Mandatori E5 mulai 2028, impor dari AS",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-02-23",
+   "url": "https://www.cnbcindonesia.com/news/20260223192137-4-713219/ri-bakal-mandatori-campuran-etanol-5-mulai-2028-impor-dari-as"
+  },
+  "a16": {
+   "judul": "Bakal impor bioetanol dari AS, Apsendo minta kepastian pasar",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-03-01",
+   "url": "https://industri.kontan.co.id/news/bakal-impor-1-juta-bioetanol-dari-as-apsendo-minta-kepastian-pasar-dalam-negeri"
+  },
+  "a17": {
+   "judul": "PMK 34/2026 tentang pembebasan cukai etanol campuran BBM",
+   "penerbit": "Expert Tax Consulting",
+   "tahun": 2026,
+   "tanggal": "2026-05-26",
+   "url": "https://expert-taxindonesia.com/pemerintah-dukung-campuran-etanol-dalam-bbm-aturan-pembebasan-cukai-diperbarui-melalui-pmk-34-2026/"
+  },
+  "a18": {
+   "judul": "Pertamina siapkan infrastruktur bensin E20",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-11",
+   "url": "https://katadata.co.id/berita/energi/6aa3ac880ff87/pertamina-siapkan-infrastruktur-bensin-e20-target-selesai-pada-2028"
+  },
+  "a19": {
+   "judul": "Sinergi Pertamina dan SGN bangun pabrik bioetanol",
+   "penerbit": "Beritabuana",
+   "tahun": 2026,
+   "tanggal": "2026-02-08",
+   "url": "https://beritabuana.co/2026/02/08/sinergi-pertamina-dan-sgn-bangun-pabrik-bioetanol-mulai-juni-2026-rampung-dalam-2-tahun/"
+  },
+  "a20": {
+   "judul": "Pabrik bioetanol Pertamina-Toyota beroperasi 2028",
+   "penerbit": "Fortune Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-06-10",
+   "url": "https://www.fortuneidn.com/news/pabrik-bioetanol-pertamina-dan-toyota-ditargetkan-beroperasi-pada-2028-00-my5jv-7dy6x0"
+  },
+  "a21": {
+   "judul": "Proyek bioetanol Lampung memasuki tahap baru",
+   "penerbit": "Metro TV",
+   "tahun": 2026,
+   "tanggal": "2026-04-21",
+   "url": "https://www.metrotvnews.com/read/kBVCMqrj-proyek-bioetanol-lampung-memasuki-tahap-baru"
+  },
+  "a22": {
+   "judul": "PTPN siapkan ekspansi pabrik bioetanol, investasi Rp8 triliun",
+   "penerbit": "Metro TV",
+   "tahun": 2026,
+   "tanggal": "2026-10-29",
+   "url": "https://www.metrotvnews.com/read/NgxCl5r1-ptpn-siapkan-ekspansi-pabrik-bioetanol-investasi-rp8-triliun"
+  },
+  "a23": {
+   "judul": "Tahun depan, proyek tebu di Merauke siap dipanen",
+   "penerbit": "Suara Merauke",
+   "tahun": 2026,
+   "tanggal": "2026-04-21",
+   "url": "https://suara.merauke.go.id/post/4867/category-style1.html"
+  },
+  "a24": {
+   "judul": "Masyarakat adat di Merauke tersingkir proyek tebu dan bioetanol",
+   "penerbit": "Trend Asia",
+   "tahun": 2025,
+   "tanggal": "2025-06-28",
+   "url": "https://trendasia.org/masyarakat-adat-di-merauke-tersingkir-proyek-tebu-dan-bioetanol-transisi-energi-berkeadilan/"
+  },
+  "a25": {
+   "judul": "Pemerintah bentuk Satgas swasembada gula dan bioetanol di Merauke",
+   "penerbit": "Sekretariat Kabinet",
+   "tahun": 2024,
+   "tanggal": "2024-04-24",
+   "url": "https://setkab.go.id/pemerintah-bentuk-satgas-swasembada-gula-dan-bioetanol-di-merauke/"
+  },
+  "a26": {
+   "judul": "Bensin E10 berlaku 2027, apakah mobil lama bisa pakai",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-23",
+   "url": "https://www.cnnindonesia.com/otomotif/20261222191755-579-1441997/dewan-energi-nasional-sebut-mobil-di-indonesia-mentok-bensin-e10"
+  },
+  "a27": {
+   "judul": "E20 belum bisa digunakan sebagian besar merek",
+   "penerbit": "GAIKINDO",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://www.gaikindo.or.id/bahan-bakar-etanol-20-persen-belum-bisa-digunakan-sebagian-besar-merek-mobil/"
+  },
+  "a28": {
+   "judul": "E50 butuh 200 pabrik bioetanol, investasi Rp107 triliun",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-29",
+   "url": "https://wartaekonomi.co.id/read651179/e50-butuh-200-pabrik-bioetanol-investasi-tembus-rp107-triliun"
+  },
+  "a29": {
+   "judul": "RI disebut bisa terbebas dari impor bensin",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://www.cnbcindonesia.com/news/20261208113330-4-791923/ri-disebut-bisa-terbebas-dari-impor-bbm-bensin-begini-caranya"
+  },
+  "a30": {
+   "judul": "BBM campur etanol 10% siap berlaku 2027, insentif masih ditimbang",
+   "penerbit": "Sindonews",
+   "tahun": 2026,
+   "tanggal": "2026-08-04",
+   "url": "https://ekbis.sindonews.com/read/1735499/34/bbm-campur-etanol-10-siap-berlaku-2027-bahlil-masih-menimbang-beri-insentif-1785823721"
+  },
+  "a31": {
+   "judul": "Ethanol Market and Pricing Data, 2 December 2026",
+   "penerbit": "U.S. Grains and BioProducts Council",
+   "tahun": 2026,
+   "tanggal": "2026-12-02",
+   "url": "https://grains.org/wp-content/uploads/2026/12/Ethanol-Market-and-Pricing-Report-12022026.pdf"
+  },
+  "a32": {
+   "judul": "The State of Food and Agriculture 2008, bab 2 (tabel rendemen biofuel)",
+   "penerbit": "FAO",
+   "tahun": 2008,
+   "tanggal": "2008-10-01",
+   "url": "https://www.fao.org/4/i0100e/i0100e02.pdf"
+  },
+  "a33": {
+   "judul": "Statistik Pertanian (produktivitas ubi kayu 2020-2024)",
+   "penerbit": "Kementerian Pertanian",
+   "tahun": 2025,
+   "tanggal": "2025-01-01",
+   "url": "https://repository.pertanian.go.id/bitstreams/18d86d4e-c3da-4686-81cb-4d29f5a7cfc3/download"
+  },
+  "a34": {
+   "judul": "Outlook Tebu 2025",
+   "penerbit": "Pusdatin Kementerian Pertanian",
+   "tahun": 2025,
+   "tanggal": "2025-12-01",
+   "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/OUTLOOK_TEBU_2025_sign_compressed.pdf"
+  },
+  "a35": {
+   "judul": "Greenhouse Gas Equivalencies Calculator, calculations and references",
+   "penerbit": "US EPA",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://www.epa.gov/energy/greenhouse-gases-equivalencies-calculator-calculations-and-references"
+  },
+  "a36": {
+   "judul": "Ethanol Basics (kandungan energi)",
+   "penerbit": "US DOE AFDC",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://afdc.energy.gov/files/u/publication/ethanol_basics.pdf"
+  },
+  "a37": {
+   "judul": "Biofuels in Emerging Markets, factsheet G20",
+   "penerbit": "IEA Bioenergy",
+   "tahun": 2024,
+   "tanggal": "2024-10-01",
+   "url": "https://www.ieabioenergy.com/wp-content/uploads/2024/10/Biofuels-in-Emerging-Markets-Factsheet-G20.pdf"
+  },
+  "a38": {
+   "judul": "Tracking cellulosic ethanol: commercialization and regional insights",
+   "penerbit": "IEA Bioenergy / Biofpr",
+   "tahun": 2025,
+   "tanggal": "2025-10-01",
+   "url": "https://www.ieabioenergy.com/wp-content/uploads/2026/02/2025_Backovsky_Sonnleiter_Leal-Silva_Souza_Tracking-cullolosic-ethanol-commercialization-regional-insights_Biofpr.pdf"
+  },
+  "a39": {
+   "judul": "Ethanol Blended Petrol programme: klarifikasi",
+   "penerbit": "PIB India",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292225&reg=3&lang=1"
+  },
+  "a40": {
+   "judul": "OMC tripartite-cum-escrow agreement untuk pabrik etanol khusus",
+   "penerbit": "PIB India",
+   "tahun": 2022,
+   "tanggal": "2022-05-11",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1824398"
+  },
+  "a41": {
+   "judul": "How India can boost ethanol use (kapasitas vs serapan)",
+   "penerbit": "Business Standard",
+   "tahun": 2026,
+   "tanggal": "2026-03-09",
+   "url": "https://www.business-standard.com/industry/news/how-india-can-kick-the-west-asian-oil-habit-by-boosting-ethanol-use-126030901339_1.html"
+  },
+  "a42": {
+   "judul": "Brazil E32 gasoline blend mandate guide",
+   "penerbit": "Brazilian NR",
+   "tahun": 2026,
+   "tanggal": "2026-08-01",
+   "url": "https://braziliannr.com/2026/08/01/brazil-mandates-e32-gasoline-blend-regulatory-compliance/"
+  },
+  "a43": {
+   "judul": "Thailand proposed fuel overhaul",
+   "penerbit": "Global Fleet",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://www.globalfleet.com/en/safety-environment/global/features/thailands-proposed-fuel-overhaul-would-affect-millions-vehicles"
+  },
+  "a44": {
+   "judul": "Peraturan Presiden 40/2023",
+   "penerbit": "JDIH BPK",
+   "tahun": 2023,
+   "tanggal": "2023-06-16",
+   "url": "https://peraturan.bpk.go.id/Details/251973"
+  },
+  "a45": {
+   "judul": "Luas panen dan produksi jagung pipilan 2025",
+   "penerbit": "BPS",
+   "tahun": 2026,
+   "tanggal": "2026-02-02",
+   "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2538/luas-panen-jagung-pipilan-pada-2025-sebesar-2-71-juta-hektare--mengalami-kenaikan-sebesar-0-16-juta-hektare-atau-6-35-persen.html"
+  },
+  "a46": {
+   "judul": "IPB kembangkan sorgum, potensi 5,79 ton per hektare",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2026,
+   "tanggal": "2026-08-27",
+   "url": "https://lestari.kompas.com/read/2026/08/27/123400186/ipb-kembangkan-sorgum-varietas-unggul-potensi-produksi-5-79-ton-per-hektare-"
+  },
+  "a48": {
+   "judul": "Tiru Brasil, pabrik gula akan dibuat swappable ke bioetanol",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026-07-21",
+   "url": "https://www.bloombergtechnoz.com/detail-news/115693/tiru-brasil-pabrik-gula-ri-akan-dibuat-swappable-ke-bioetanol/2"
+  },
+  "a47": {
+   "judul": "Kurs acuan 24 Desember 2026",
+   "penerbit": "Bank Sentral Eropa lewat Frankfurter",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://api.frankfurter.app/2026-12-24?from=USD&to=IDR"
+  },
+  "a49": {
+   "judul": "Produksi Gula RI Capai 2,67 Juta Ton Sepanjang 2025",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-02-07",
+   "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8344924/produksi-gula-ri-capai-2-67-juta-ton-sepanjang-2025"
+  },
+  "a50": {
+   "judul": "Pertamina Bioethanol Development Center in Lampung",
+   "penerbit": "Sirkularium",
+   "tahun": 2026,
+   "tanggal": "2026-09",
+   "url": "https://sirkularium.com/en/insight/pertamina-bioethanol-development-center-lampung"
+  }
+ }
+}

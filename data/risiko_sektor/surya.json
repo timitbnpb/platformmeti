@@ -1,0 +1,1571 @@
+{
+ "sektor": [
+  {
+   "kode": "surya",
+   "nama": {
+    "id": "Panel surya (skala besar, atap, terapung)",
+    "en": "Solar PV (utility, rooftop, floating)"
+   },
+   "risiko": [
+    {
+     "id": "surya-lahan",
+     "nama": {
+      "id": "Pembebasan lahan dan perizinan lambat",
+      "en": "Slow land acquisition and permitting"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Menurut Ember, lahan adalah tempat proyek surya Indonesia paling banyak kehilangan waktu.",
+      "en": "Ember says land is where Indonesian solar projects lose the most time."
+     },
+     "bukti": {
+      "id": "Ember: tahap sebelum konstruksi, yang didominasi lahan dan izin, bisa memakan hingga 40 bulan (durasi terlama yang tercatat), lebih lama dari konstruksinya.",
+      "en": "Ember: pre-construction, dominated by land and permits, can take up to 40 months (longest recorded), longer than construction."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Siapkan lahan dan akses jaringan sebelum lelang; jadikan sewa lahan pilihan baku.",
+      "en": "Pre-clear land and grid access before tenders; make leasing a default option."
+     },
+     "penanggung": {
+      "id": "Pemerintah, PLN, ATR/BPN",
+      "en": "Government, PLN, land agency"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-izin-terapung",
+     "nama": {
+      "id": "Izin kawasan hutan, waduk, dan jalur transmisi PLTS terapung",
+      "en": "Forest, reservoir and transmission permits for floating solar"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Izin untuk jalur transmisi yang pendek saja bisa menahan seluruh proyek.",
+      "en": "A permit for a short transmission corridor can hold the whole project."
+     },
+     "bukti": {
+      "id": "Di Saguling, izin penggunaan kawasan hutan untuk sekitar 4,4 km jalur belum terbit pada Mei 2026.",
+      "en": "At Saguling, the forest use permit for about 4.4 km of corridor was still pending in May 2026."
+     },
+     "contoh_indonesia": {
+      "id": "PLTS terapung Saguling: target operasi 30 Juni 2026 diperkirakan mundur ke Maret 2027.",
+      "en": "Saguling floating solar: the 30 June 2026 target was expected to slip to March 2027."
+     },
+     "mitigasi": {
+      "id": "Petakan seluruh izin termasuk jalur transmisi sebelum pendanaan ditutup.",
+      "en": "Map every permit, including the transmission route, before financial close."
+     },
+     "penanggung": {
+      "id": "Pengembang, Kementerian Kehutanan, pemerintah provinsi",
+      "en": "Developer, forestry ministry, provincial government"
+     },
+     "sumber": [
+      "surya-2",
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-tarif-lelang",
+     "nama": {
+      "id": "Plafon tarif dan pengadaan PLN yang lambat atau batal",
+      "en": "Tariff caps and slow or cancelled PLN procurement"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "PLN pembeli tunggal; tanpa lelang dan kontrak, proyek tidak berjalan.",
+      "en": "PLN is the single buyer; without tender and contract there is no project."
+     },
+     "bukti": {
+      "id": "Ember: harga plafon tidak diperbarui sejak 2022, lelang bisa dibatalkan tanpa alasan jelas, dan lelang surya Sumatra 2017 dibatalkan.",
+      "en": "Ember: ceiling prices not updated since 2022, tenders can be cancelled without clear reason, and a 2017 Sumatra solar auction was cancelled."
+     },
+     "contoh_indonesia": {
+      "id": "Lelang surya awal di luar Jawa hanya menghasilkan 15 MW dari tujuh putaran.",
+      "en": "Early solar tenders outside Java allocated only 15 MW across seven rounds."
+     },
+     "mitigasi": {
+      "id": "Lelang terbalik, paket besar, jadwal pengadaan yang mengikat, kontrak baku.",
+      "en": "Reverse auctions, larger bundles, binding procurement schedule, standard contracts."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and the energy ministry"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-atap-kuota",
+     "nama": {
+      "id": "Kuota PLTS atap habis",
+      "en": "Rooftop solar quota runs out"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Permintaan melebihi kuota di awal tahun; calon pelanggan menunggu.",
+      "en": "Demand exceeds quota early in the year; applicants wait."
+     },
+     "bukti": {
+      "id": "Kuota Januari 2026 sebesar 485 MW, dengan 304 MW sudah dialokasikan untuk daftar tunggu. Ember menilai penghambat yang lebih besar adalah listrik ekspor yang tidak dibayar, bukan kuota.",
+      "en": "The January 2026 quota was 485 MW, with 304 MW already allocated to the waiting list. Ember argues the bigger barrier is unpaid exports, not the quota."
+     },
+     "contoh_indonesia": {
+      "id": "Antrean industri sekitar 218 MW menurut asosiasi surya.",
+      "en": "About 218 MW of industrial requests were queued, per the solar association."
+     },
+     "mitigasi": {
+      "id": "Kuota berbasis daya tampung gardu, pendaftaran sepanjang tahun, batas waktu jawaban.",
+      "en": "Quota based on substation hosting capacity, year-round application, response deadline."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and the energy ministry"
+     },
+     "sumber": [
+      "surya-3",
+      "surya-4",
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-atap-ekonomi",
+     "nama": {
+      "id": "Kelebihan listrik atap tidak dibayar",
+      "en": "Exported rooftop power earns nothing"
+     },
+     "jenis": "aturan",
+     "tahap": "operasi",
+     "peluang": 5,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Aturan sudah berlaku sejak 2024 untuk pelanggan baru.",
+      "en": "The rule has applied to new customers since 2024."
+     },
+     "bukti": {
+      "id": "Sejak 2024 pemilik PLTS atap tidak mendapat kompensasi atas listrik yang diekspor ke jaringan.",
+      "en": "Since 2024 rooftop owners get no credit for power exported to the grid."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Ukur sistem sesuai pemakaian siang; pertimbangkan baterai; kebijakan net billing.",
+      "en": "Size to daytime use; consider batteries; net billing policy."
+     },
+     "penanggung": {
+      "id": "Pelanggan, Kementerian ESDM",
+      "en": "Customers, energy ministry"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-mangkrak",
+     "nama": {
+      "id": "Pembangkit rusak atau berhenti setelah dibangun (proyek pemerintah)",
+      "en": "Government-built plants break down or sit idle"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Berulang pada proyek komunal dan hibah; aset berhenti memberi manfaat.",
+      "en": "Recurring in communal and grant projects; the asset stops delivering."
+     },
+     "bukti": {
+      "id": "KPK menyebut sebagian besar dari 629 PLTS komunal ESDM tahun 2023 tidak berjalan.",
+      "en": "The anti-corruption commission says most of 629 communal plants from 2023 are not running."
+     },
+     "contoh_indonesia": {
+      "id": "PLTS Kubu, Karangasem (1 MWp, Rp26 miliar) terbengkalai karena pengelola dan kerja sama dengan PLN tidak ada.",
+      "en": "The 1 MWp Kubu plant in Karangasem (Rp26 billion) sits idle with no operator or PLN agreement."
+     },
+     "mitigasi": {
+      "id": "Tetapkan operator, anggaran perawatan, dan kontrak penyaluran sebelum membangun.",
+      "en": "Name an operator, a maintenance budget and an offtake contract before building."
+     },
+     "penanggung": {
+      "id": "ESDM dan pemerintah daerah",
+      "en": "Energy ministry and local governments"
+     },
+     "sumber": [
+      "surya-5",
+      "surya-6"
+     ]
+    },
+    {
+     "id": "surya-tata-kelola",
+     "nama": {
+      "id": "Mark-up dan pengaturan pengadaan",
+      "en": "Price mark-up and rigged procurement"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sudah ada temuan lembaga antikorupsi; bisa membatalkan manfaat proyek.",
+      "en": "Documented by the anti-corruption commission; it can wipe out project value."
+     },
+     "bukti": {
+      "id": "KPK menemukan mark-up dan kolusi pemenuhan TKDN dengan potensi kerugian Rp2,5 triliun.",
+      "en": "The commission found mark-ups and local content collusion with potential losses of Rp2.5 trillion."
+     },
+     "contoh_indonesia": {
+      "id": "Proyek 629 PLTS komunal ESDM tahun 2023.",
+      "en": "The 2023 programme of 629 communal solar plants."
+     },
+     "mitigasi": {
+      "id": "Lelang terbuka, harga acuan, audit hasil operasi, bukan hanya serah terima.",
+      "en": "Open tenders, reference prices, audit of operation and not only handover."
+     },
+     "penanggung": {
+      "id": "ESDM, KPK, BPK",
+      "en": "Energy ministry, KPK, state auditor"
+     },
+     "sumber": [
+      "surya-5"
+     ]
+    },
+    {
+     "id": "surya-produksi",
+     "nama": {
+      "id": "Produksi di bawah perkiraan",
+      "en": "Output below forecast"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Terukur luas di Amerika Serikat; langsung mengurangi pendapatan. Data Indonesia tidak ditemukan.",
+      "en": "Widely measured in the United States; directly cuts revenue. No Indonesian data found."
+     },
+     "bukti": {
+      "id": "kWh Analytics (2025): PLTS di Amerika Serikat rata-rata menghasilkan 8,6% di bawah perkiraan.",
+      "en": "kWh Analytics (2025): United States solar plants underperform estimates by 8.6% on average."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Pakai asumsi produksi konservatif, garansi kinerja, pemantauan per inverter.",
+      "en": "Use conservative yield assumptions, performance guarantees, inverter-level monitoring."
+     },
+     "penanggung": {
+      "id": "Pengembang dan kontraktor",
+      "en": "Developer and contractor"
+     },
+     "sumber": [
+      "surya-8"
+     ]
+    },
+    {
+     "id": "surya-api-cuaca",
+     "nama": {
+      "id": "Kebakaran, petir, banjir, dan longsor",
+      "en": "Fire, lightning, floods and landslides"
+     },
+     "jenis": "cuaca-bencana",
+     "tahap": "operasi",
+     "peluang": 2,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Jarang per lokasi, tetapi kerusakannya berat.",
+      "en": "Rare per site, but the damage is heavy."
+     },
+     "bukti": {
+      "id": "kWh Analytics: 84% kejadian api di PLTS adalah kebakaran semak yang dipicu peralatan. ESDM menyebut banjir, longsor, dan petir sebagai sebab kerusakan berat pembangkit kecil.",
+      "en": "kWh Analytics: 84% of PV fire events are equipment-driven brush fires. The ministry cites floods, landslides and lightning as causes of severe damage to small plants."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Bersihkan vegetasi, proteksi petir, kajian banjir lokasi, asuransi.",
+      "en": "Clear vegetation, lightning protection, flood study, insurance."
+     },
+     "penanggung": {
+      "id": "Pengembang dan kontraktor",
+      "en": "Developer and contractor"
+     },
+     "sumber": [
+      "surya-9",
+      "surya-10"
+     ]
+    },
+    {
+     "id": "surya-jaringan",
+     "nama": {
+      "id": "Jaringan tidak siap dan daya dipangkas",
+      "en": "Grid not ready and output curtailed"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Belum mengikat pada 1,5 GW, tetapi naik tajam bila target 100 GWp dikejar.",
+      "en": "Not binding at 1.5 GW, but rises sharply if the 100 GWp target is pursued."
+     },
+     "bukti": {
+      "id": "Ember memperingatkan risiko pemangkasan siang hari pada skala program 100 GWp.",
+      "en": "Ember warns of midday curtailment at the scale of the 100 GWp programme."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Baterai, operasi pembangkit yang lentur, transmisi baru, klausul pemangkasan di kontrak.",
+      "en": "Batteries, flexible plant operation, new transmission, curtailment clauses."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and the energy ministry"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-warga",
+     "nama": {
+      "id": "Klaim adat dan persetujuan warga sekitar waduk atau danau",
+      "en": "Customary claims and community consent around reservoirs and lakes"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Air dipakai banyak pihak; penolakan bisa menunda lokasi.",
+      "en": "Water bodies have many users; opposition can delay a site."
+     },
+     "bukti": {
+      "id": "Ember mencatat PLTS terapung menghadapi rantai izin air, lahan darat, dan klaim adat.",
+      "en": "Ember notes floating solar faces water approvals, onshore land and customary claims."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Konsultasi sejak awal, batasi tutupan permukaan, bagi manfaat bagi nelayan.",
+      "en": "Consult early, limit water coverage, share benefits with fishers."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemerintah daerah",
+      "en": "Developer and local government"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "surya-ekspor",
+     "nama": {
+      "id": "Proyek ekspor listrik bergantung pada hubungan antarnegara",
+      "en": "Export projects depend on bilateral politics"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Proyek terbesar di data platform ada di Kepulauan Riau dan berstatus ditunda.",
+      "en": "The largest projects in platform data are in Riau Islands and marked shelved."
+     },
+     "bukti": {
+      "id": "Katadata (Desember 2026) melaporkan negosiasi ekspor ke Singapura kembali buntu di tengah ketegangan akibat asap lintas batas.",
+      "en": "Katadata (December 2026) reports export talks stalled again amid haze-related tension."
+     },
+     "contoh_indonesia": {
+      "id": "PLTS dan baterai Riau (3.500 MW) dan PLTS Batam (2.200 MW) tercatat ditunda di data platform; sebab penundaannya tidak disebut.",
+      "en": "The Riau solar-plus-storage (3,500 MW) and Batam solar (2,200 MW) projects are listed as shelved in platform data; no reason is given."
+     },
+     "mitigasi": {
+      "id": "Siapkan pembeli dalam negeri sebagai cadangan; bangun bertahap mengikuti izin ekspor.",
+      "en": "Keep a domestic buyer as fallback; phase construction to export licences."
+     },
+     "penanggung": {
+      "id": "Pemerintah, Danantara, pengembang",
+      "en": "Government, Danantara, developers"
+     },
+     "sumber": [
+      "surya-11",
+      "surya-12",
+      "surya-13"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "surya-k-antrean-as",
+     "ukuran": {
+      "id": "Kapasitas surya yang antre sambungan 2000-2020 dan sudah beroperasi akhir 2025",
+      "en": "Solar capacity queued 2000-2020 that was operating by end 2025"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 11,
+     "tahun": "2000-2025",
+     "batas": {
+      "id": "Amerika Serikat; angka dibaca dari grafik (perkiraan); antrean sambungan memuat banyak usulan spekulatif.",
+      "en": "United States; value read from a chart (approximate); queues include many speculative requests."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "id": "surya-k-sesudah-kontrak",
+     "ukuran": {
+      "id": "Kapasitas yang sudah meneken perjanjian sambungan 2000-2022 dan beroperasi",
+      "en": "Capacity with signed interconnection agreements 2000-2022 now operating"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 43,
+     "tahun": "2000-2025",
+     "batas": {
+      "id": "Amerika Serikat; semua teknologi, bukan hanya surya; hanya sebagian wilayah jaringan yang punya tanggal perjanjian; 41% mundur dan 15% masih aktif.",
+      "en": "United States; all technologies, not only solar; only some grid regions report agreement dates; 41% withdrew and 15% are still active."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "id": "surya-k-serah-terima",
+     "ukuran": {
+      "id": "Proyek pembangkit energi terbarukan pemerintah yang sudah diserahterimakan",
+      "en": "Government renewable power projects formally handed over"
+     },
+     "wilayah": "Indonesia",
+     "n": 566,
+     "dari": 708,
+     "persen": 80,
+     "tahun": "2011-2017",
+     "batas": {
+      "id": "Gabungan semua jenis, bukan hanya surya; diambil dari berita atas audit BPK. ESDM memberi angka lain (686 unit, 126 belum diserahterimakan) dan menyebut pembangunannya selesai tetapi sebagian rusak.",
+      "en": "All technologies, not only solar; taken from news on the state audit. The energy ministry gives other figures (686 units, 126 not handed over) and says construction was completed but some units are damaged."
+     },
+     "bukti": "media",
+     "sumber": [
+      "surya-15",
+      "surya-10"
+     ]
+    },
+    {
+     "id": "surya-k-jadwal-platform",
+     "ukuran": {
+      "id": "Proyek surya berjadwal di data platform yang tidak tercatat terlambat",
+      "en": "Scheduled solar projects in platform data not flagged late"
+     },
+     "wilayah": "Indonesia",
+     "n": 43,
+     "dari": 50,
+     "persen": 86,
+     "tahun": "2026",
+     "batas": {
+      "id": "Hanya 50 dari 160 proyek surya yang dihitung platform punya jadwal yang bisa dibandingkan; sebagian besar dari 50 itu masih rencana, jadi tanpa tanda terlambat belum tentu tepat waktu.",
+      "en": "Only 50 of the 160 solar projects counted by the platform have a comparable schedule; most of those 50 are still plans, so not flagged does not mean on time."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "surya-13"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Rata-rata pembengkakan biaya proyek surya (data Flyvbjerg, dikutip dari sumber sekunder)",
+      "en": "Average solar cost overrun (Flyvbjerg data, cited second-hand)"
+     },
+     "nilai": 1,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "2023",
+     "sumber": [
+      "surya-17"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata pembengkakan biaya semua proyek energi (bukan khusus surya)",
+      "en": "Average cost overrun across all energy projects (not solar only)"
+     },
+     "nilai": 40,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "1936-2024",
+     "sumber": [
+      "surya-18"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Lama terlama tahap sebelum konstruksi proyek surya skala besar",
+      "en": "Longest recorded pre-construction stage for utility-scale solar"
+     },
+     "nilai": 40,
+     "satuan": {
+      "id": "bulan",
+      "en": "months"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2026",
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Keterlambatan PLTS terapung Cirata dari target November 2022 ke peresmian November 2023",
+      "en": "Cirata floating solar delay, November 2022 target to November 2023 inauguration"
+     },
+     "nilai": 12,
+     "satuan": {
+      "id": "bulan",
+      "en": "months"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2023",
+     "sumber": [
+      "surya-19",
+      "surya-20"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Perkiraan keterlambatan PLTS terapung Saguling (30 Juni 2026 ke Maret 2027)",
+      "en": "Expected Saguling delay (30 June 2026 to March 2027)"
+     },
+     "nilai": 9,
+     "satuan": {
+      "id": "bulan",
+      "en": "months"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2026",
+     "sumber": [
+      "surya-2",
+      "surya-1"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "PLTS komunal ESDM 2023 (629 unit)",
+      "en": "Ministry communal solar 2023 (629 units)"
+     },
+     "tempat": {
+      "id": "Indonesia",
+      "en": "Indonesia"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "Menurut KPK: mark-up, kolusi TKDN, tanpa interkoneksi dan perawatan; sebagian besar tidak berjalan.",
+      "en": "Per the anti-corruption commission: mark-ups, local-content collusion, no interconnection or maintenance; most are not running."
+     },
+     "pelajaran": {
+      "id": "Pengadaan selesai bukan berarti proyek berhasil.",
+      "en": "Completed procurement is not a successful project."
+     },
+     "sumber": [
+      "surya-5"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS Kubu 1 MWp",
+      "en": "Kubu 1 MWp solar plant"
+     },
+     "tempat": {
+      "id": "Karangasem, Bali",
+      "en": "Karangasem, Bali"
+     },
+     "tahun": "2026",
+     "sebab": {
+      "id": "Sesudah dihibahkan ke kabupaten tidak ada dinas pengelola dan kerja sama dengan PLN.",
+      "en": "After transfer to the regency there was no operating agency and no PLN agreement."
+     },
+     "pelajaran": {
+      "id": "Siapkan pengelola dan pembeli sebelum aset diserahkan.",
+      "en": "Secure operator and offtaker before handing over assets."
+     },
+     "sumber": [
+      "surya-6"
+     ]
+    },
+    {
+     "nama": {
+      "id": "142 proyek pembangkit energi terbarukan tidak termanfaatkan (semua jenis)",
+      "en": "142 unused renewable power projects (all types)"
+     },
+     "tempat": {
+      "id": "Indonesia",
+      "en": "Indonesia"
+     },
+     "tahun": "2017",
+     "sebab": {
+      "id": "Menurut BPK: kerusakan, proses hibah berlarut, dan pergantian kepala daerah. ESDM menyatakan pembangunannya selesai, tetapi sebagian rusak saat operasi.",
+      "en": "Per the state auditor: damage, a drawn-out asset transfer and changes of regional heads. The energy ministry says construction was completed but some units broke down in operation."
+     },
+     "pelajaran": {
+      "id": "Anggarkan perbaikan; lelang perbaikan 2017 bahkan tidak diminati.",
+      "en": "Budget for repairs; the 2017 repair tender drew no bidders."
+     },
+     "sumber": [
+      "surya-15",
+      "surya-10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS terapung Saguling tertahan izin (tertunda, belum gagal)",
+      "en": "Saguling floating solar held by permit (delayed, not failed)"
+     },
+     "tempat": {
+      "id": "Jawa Barat",
+      "en": "West Java"
+     },
+     "tahun": "2026",
+     "sebab": {
+      "id": "Izin kawasan hutan untuk jalur transmisi belum terbit pada Mei 2026: rekomendasi gubernur ditahan menunggu komitmen lahan pengganti (baru 159 dari 1.081 hektare), dan Kementerian Kehutanan menyebut syarat permohonan belum lengkap.",
+      "en": "The forest-use permit for the transmission route had not been issued in May 2026: the governor’s recommendation awaited a replacement-land commitment (159 of 1,081 hectares so far), and the forestry ministry said the application was incomplete."
+     },
+     "pelajaran": {
+      "id": "Izin transmisi sama pentingnya dengan izin pembangkit.",
+      "en": "Transmission permits matter as much as plant permits."
+     },
+     "sumber": [
+      "surya-2"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTS terapung Cirata 192 MWp",
+      "en": "Cirata 192 MWp floating solar"
+     },
+     "tempat": {
+      "id": "Jawa Barat",
+      "en": "West Java"
+     },
+     "tahun": "2023",
+     "kunci": {
+      "id": "Anak usaha PLN bermitra dengan Masdar, PLN sebagai pembeli, pendanaan bank internasional; tetap mundur sekitar setahun.",
+      "en": "PLN subsidiary partnered with Masdar, PLN as buyer, international bank finance; still about a year late."
+     },
+     "sumber": [
+      "surya-19",
+      "surya-20",
+      "surya-28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS Likupang 21 MWp",
+      "en": "Likupang 21 MWp solar"
+     },
+     "tempat": {
+      "id": "Sulawesi Utara",
+      "en": "North Sulawesi"
+     },
+     "tahun": "2019",
+     "kunci": {
+      "id": "Produsen listrik swasta memasok jaringan PLN Sulutgo sejak September 2019.",
+      "en": "An independent producer has supplied the PLN North Sulawesi grid since September 2019."
+     },
+     "sumber": [
+      "surya-21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS terapung Karangkates 133 MWp (menjelang operasi)",
+      "en": "Karangkates 133 MWp floating solar (nearing operation)"
+     },
+     "tempat": {
+      "id": "Jawa Timur",
+      "en": "East Java"
+     },
+     "tahun": "2026",
+     "kunci": {
+      "id": "Semua 187.380 panel terpasang dan progres 83,23% per 8 Desember 2026; target operasi akhir Januari 2027.",
+      "en": "All 187,380 panels installed and 83.23% progress on 8 December 2026; operation targeted end January 2027."
+     },
+     "sumber": [
+      "surya-22"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di Indonesia, sekitar 1 dari 5 proyek pembangkit energi terbarukan pemerintah tahun 2011-2017 belum diserahterimakan saat diaudit BPK (semua jenis, bukan hanya surya).",
+      "en": "In Indonesia, about 1 in 5 government renewable power projects from 2011-2017 had not been handed over when audited (all types, not only solar)."
+     },
+     "n": 142,
+     "dari": 708,
+     "sumber": [
+      "surya-15"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di data platform per Desember 2026, 7 dari 50 proyek surya Indonesia yang berjadwal tercatat terlambat; sebagian besar lainnya masih rencana.",
+      "en": "In platform data as of December 2026, 7 of 50 scheduled Indonesian solar projects are flagged late; most of the rest are still plans."
+     },
+     "n": 7,
+     "dari": 50,
+     "sumber": [
+      "surya-13"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Amerika Serikat, hanya sekitar 1 dari 9 MW surya yang antre sambungan pada 2000-2020 sudah beroperasi pada akhir 2025.",
+      "en": "In the United States, only about 1 in 9 MW of solar queued in 2000-2020 was operating by end 2025."
+     },
+     "n": 1,
+     "dari": 9,
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Indonesia, sekitar 6 dari 10 MW kuota PLTS atap yang dibuka Januari 2026 sudah dialokasikan untuk daftar tunggu lama.",
+      "en": "In Indonesia, about 6 of every 10 MW of the rooftop quota opened in January 2026 went to the existing waiting list."
+     },
+     "n": 304,
+     "dari": 485,
+     "sumber": [
+      "surya-4"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Dalam data kerugian asuransi yang dianalisis kWh Analytics (laporan 2026, wilayah tidak dirinci), sekitar 8 dari 10 kejadian api di PLTS adalah kebakaran semak yang dipicu peralatan.",
+      "en": "In loss data analysed by kWh Analytics (2026 report, region not specified), about 8 in 10 solar-site fire events were equipment-driven brush fires."
+     },
+     "n": 84,
+     "dari": 100,
+     "sumber": [
+      "surya-9"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "penyimpanan",
+   "nama": {
+    "id": "Penyimpanan energi (baterai dan pompa)",
+    "en": "Energy storage (batteries and pumped)"
+   },
+   "risiko": [
+    {
+     "id": "simpan-integrasi",
+     "nama": {
+      "id": "Cacat integrasi dan pemasangan",
+      "en": "Integration and assembly defects"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Sebab kegagalan baterai yang paling sering; bisa berujung kebakaran.",
+      "en": "The most common root cause of battery failures; can end in fire."
+     },
+     "bukti": {
+      "id": "EPRI: integrasi, perakitan, dan konstruksi adalah akar sebab terbanyak pada 26 insiden yang dianalisis.",
+      "en": "EPRI: integration, assembly and construction was the most common root cause among 26 analysed incidents."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Satu integrator yang bertanggung jawab, uji komisioning penuh, inspeksi pabrik.",
+      "en": "One accountable integrator, full commissioning tests, factory inspection."
+     },
+     "penanggung": {
+      "id": "Pengembang dan kontraktor",
+      "en": "Developer and contractor"
+     },
+     "sumber": [
+      "surya-23"
+     ]
+    },
+    {
+     "id": "simpan-kebakaran",
+     "nama": {
+      "id": "Kebakaran dan pelepasan panas berantai",
+      "en": "Fire and thermal runaway"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 2,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Jarang dan tingkatnya turun tajam, tetapi satu kejadian bisa menghabiskan aset.",
+      "en": "Rare and falling sharply, but one event can destroy the asset."
+     },
+     "bukti": {
+      "id": "Tingkat kegagalan global turun 97% pada 2018-2023; Moss Landing 2025 merusak sekitar 55% dari kira-kira 100.000 baterai.",
+      "en": "Global failure rate fell 97% over 2018-2023; the 2025 Moss Landing fire damaged about 55% of roughly 100,000 batteries."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Jarak antarunit, pemisahan modul, deteksi dini, rencana tanggap bersama pemadam.",
+      "en": "Unit spacing, compartments, early detection, joint fire response plan."
+     },
+     "penanggung": {
+      "id": "Pemilik aset dan integrator",
+      "en": "Asset owner and integrator"
+     },
+     "sumber": [
+      "surya-23",
+      "surya-24"
+     ]
+    },
+    {
+     "id": "simpan-pemadam",
+     "nama": {
+      "id": "Cacat sistem pemadam dan pendingin",
+      "en": "Defective fire suppression and cooling"
+     },
+     "jenis": "teknologi",
+     "tahap": "bangun",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sering ditemukan saat inspeksi pabrik.",
+      "en": "Frequently found in factory inspections."
+     },
+     "bukti": {
+      "id": "Clean Energy Associates: 28% sistem yang diinspeksi pada 2024 punya masalah pemadam api; EPRI juga mencatat cacat manajemen panas.",
+      "en": "Clean Energy Associates: 28% of systems inspected in 2024 had fire suppression issues; EPRI also notes thermal management defects."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Uji terima di pabrik dan di lokasi sebelum energisasi.",
+      "en": "Factory and site acceptance tests before energisation."
+     },
+     "penanggung": {
+      "id": "Pengembang dan kontraktor",
+      "en": "Developer and contractor"
+     },
+     "sumber": [
+      "surya-8",
+      "surya-23"
+     ]
+    },
+    {
+     "id": "simpan-kendali",
+     "nama": {
+      "id": "Sistem kendali salah membaca atau membiarkan batas terlampaui",
+      "en": "Control system misreads or lets limits be exceeded"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Operasi adalah akar sebab kedua terbanyak dan semuanya lewat sistem kendali.",
+      "en": "Operation is the second most common root cause, always via controls."
+     },
+     "bukti": {
+      "id": "Accure: galat perkiraan isi baterai LFP bisa melampaui 15%.",
+      "en": "Accure: state of charge error in LFP batteries can exceed 15%."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Batasi rentang isi, kalibrasi berkala, analitik independen.",
+      "en": "Limit the charge window, recalibrate, independent analytics."
+     },
+     "penanggung": {
+      "id": "Operator",
+      "en": "Operator"
+     },
+     "sumber": [
+      "surya-23",
+      "surya-8"
+     ]
+    },
+    {
+     "id": "simpan-awal-umur",
+     "nama": {
+      "id": "Masa rawan komisioning dan dua tahun pertama",
+      "en": "Vulnerable period at commissioning and first two years"
+     },
+     "jenis": "operasi",
+     "tahap": "bangun",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Sebagian besar kegagalan yang umurnya diketahui terjadi di masa ini.",
+      "en": "Most failures of known age happen in this window."
+     },
+     "bukti": {
+      "id": "EPRI (data dunia, 2024): dari kegagalan yang umur sistemnya diketahui, 72% terjadi saat konstruksi, komisioning, atau dua tahun pertama.",
+      "en": "EPRI (global data, 2024): of failures with known system age, 72% occurred during construction, commissioning or the first two years."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Pemantauan aktif sejak hari pertama, alarm isolasi ditindaklanjuti, garansi kinerja.",
+      "en": "Monitoring from day one, escalate insulation alarms, performance warranty."
+     },
+     "penanggung": {
+      "id": "Integrator dan operator",
+      "en": "Integrator and operator"
+     },
+     "sumber": [
+      "surya-23"
+     ]
+    },
+    {
+     "id": "simpan-aturan",
+     "nama": {
+      "id": "Belum ada kerangka aturan untuk baterai berdiri sendiri",
+      "en": "No framework for standalone batteries"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "RUPTL menargetkan baterai besar tetapi aturan pendapatannya belum ada.",
+      "en": "The power plan targets large storage but revenue rules are missing."
+     },
+     "bukti": {
+      "id": "Ember: hibrida surya dan baterai sudah punya kategori, baterai berdiri sendiri belum.",
+      "en": "Ember: solar plus storage has a category, standalone storage does not."
+     },
+     "contoh_indonesia": {
+      "id": "RUPTL 2025-2034 merencanakan 6 GW baterai berdiri sendiri sampai 2034.",
+      "en": "The 2025-2034 plan has 6 GW of standalone storage by 2034."
+     },
+     "mitigasi": {
+      "id": "Terbitkan aturan pengadaan, alokasi risiko, dan pembayaran layanan jaringan.",
+      "en": "Issue rules on procurement, risk allocation and grid service payments."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and the energy ministry"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "simpan-pendanaan",
+     "nama": {
+      "id": "Pendapatan tidak pasti sehingga sulit didanai",
+      "en": "Uncertain revenue hampers financing"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Tanpa arus kas jangka panjang, pemberi pinjaman menahan diri.",
+      "en": "Without long-term cash flow lenders hold back."
+     },
+     "bukti": {
+      "id": "IEA, dikutip Ember, menyebut ketiadaan aturan baterai berdiri sendiri sebagai penghambat kelayakan pinjaman.",
+      "en": "The IEA, cited by Ember, names the missing standalone rule as a bankability barrier."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Kontrak kapasitas jangka panjang atau gabungan beberapa sumber pendapatan.",
+      "en": "Long-term capacity contracts or stacked revenues."
+     },
+     "penanggung": {
+      "id": "PLN dan Kementerian ESDM",
+      "en": "PLN and the energy ministry"
+     },
+     "sumber": [
+      "surya-1"
+     ]
+    },
+    {
+     "id": "simpan-antrean",
+     "nama": {
+      "id": "Proyek usulan tidak sampai beroperasi",
+      "en": "Proposed projects never reach operation"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 5,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Di Amerika Serikat, sebagian besar kapasitas baterai yang diusulkan akhirnya mundur.",
+      "en": "In the United States most proposed battery capacity ended up withdrawn."
+     },
+     "bukti": {
+      "id": "LBNL: hanya sekitar 7% kapasitas baterai yang antre pada 2000-2020 sudah beroperasi akhir 2025; data Indonesia belum ada.",
+      "en": "LBNL: only about 7% of battery capacity queued in 2000-2020 was operating by end 2025; no Indonesian data."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Saring kesiapan lahan, sambungan, dan pembeli sebelum mengumumkan proyek.",
+      "en": "Screen land, grid and buyer readiness before announcing."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "id": "simpan-lingkungan",
+     "nama": {
+      "id": "Pembersihan dan dampak warga setelah kebakaran",
+      "en": "Cleanup and community impact after a fire"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "akhir",
+     "peluang": 2,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Jarang, tetapi pemulihannya lama.",
+      "en": "Rare, but recovery is long."
+     },
+     "bukti": {
+      "id": "EPA masih mengawasi pembongkaran baterai Moss Landing lebih dari setahun setelah kebakaran Januari 2025.",
+      "en": "The US EPA was still overseeing battery removal more than a year after the January 2025 Moss Landing fire."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Jauhkan dari permukiman, rencana penanganan limbah baterai, dana jaminan.",
+      "en": "Site away from homes, battery waste plan, financial guarantee."
+     },
+     "penanggung": {
+      "id": "Pemilik aset dan regulator",
+      "en": "Owner and regulator"
+     },
+     "sumber": [
+      "surya-24",
+      "surya-25"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "simpan-k-antrean",
+     "ukuran": {
+      "id": "Kapasitas baterai yang antre sambungan 2000-2020 dan sudah beroperasi akhir 2025",
+      "en": "Battery capacity queued 2000-2020 operating by end 2025"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 7,
+     "tahun": "2000-2025",
+     "batas": {
+      "id": "Amerika Serikat; dibaca dari grafik (perkiraan).",
+      "en": "United States; read from a chart (approximate)."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "id": "simpan-k-hibrida",
+     "ukuran": {
+      "id": "Kapasitas surya plus baterai yang antre 2000-2020 dan sudah beroperasi",
+      "en": "Solar plus battery capacity queued 2000-2020 now operating"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 9,
+     "tahun": "2000-2025",
+     "batas": {
+      "id": "Amerika Serikat; dibaca dari grafik (perkiraan); banyak yang masih aktif antre.",
+      "en": "United States; read from a chart (approximate); many are still active."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "id": "simpan-k-jadwal-platform",
+     "ukuran": {
+      "id": "Proyek penyimpanan berjadwal di data platform yang tidak tercatat terlambat",
+      "en": "Scheduled storage projects in platform data not flagged late"
+     },
+     "wilayah": "Indonesia",
+     "n": 47,
+     "dari": 49,
+     "persen": 96,
+     "tahun": "2026",
+     "batas": {
+      "id": "Sebagian besar masih rencana sehingga belum diuji; bukan tingkat penyelesaian.",
+      "en": "Most are still planned and untested; not a completion rate."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "surya-13"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Amerika Serikat: waktu tengah dari permohonan sambungan sampai operasi, proyek yang selesai 2025 (semua teknologi)",
+      "en": "United States: median time from interconnection request to operation, projects completed in 2025 (all technologies)"
+     },
+     "nilai": 61,
+     "satuan": {
+      "id": "bulan",
+      "en": "months"
+     },
+     "wilayah": "negara lain",
+     "tahun": "2025",
+     "sumber": [
+      "surya-14"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata pembengkakan biaya semua proyek energi (angka khusus baterai tidak ditemukan)",
+      "en": "Average overrun across all energy projects (no battery figure found)"
+     },
+     "nilai": 40,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "1936-2024",
+     "sumber": [
+      "surya-18"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "Kebakaran baterai Moss Landing 300",
+      "en": "Moss Landing 300 battery fire"
+     },
+     "tempat": {
+      "id": "California, Amerika Serikat",
+      "en": "California, United States"
+     },
+     "tahun": "2025",
+     "sebab": {
+      "id": "Penyebab resmi tidak ditemukan dalam sumber yang dibaca; linimasa EPA mencatat penyelidikan masih berjalan.",
+      "en": "No official cause was found in the sources read; the EPA timeline records the investigation as ongoing."
+     },
+     "pelajaran": {
+      "id": "Satu gedung berisi banyak modul memperbesar kerugian dan waktu pemulihan.",
+      "en": "Packing many modules in one building enlarges loss and recovery time."
+     },
+     "sumber": [
+      "surya-24",
+      "surya-25"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kebakaran sistem baterai di Korea Selatan",
+      "en": "South Korean battery storage fires"
+     },
+     "tempat": {
+      "id": "Korea Selatan",
+      "en": "South Korea"
+     },
+     "tahun": "2017-2019",
+     "sebab": {
+      "id": "Pertumbuhan cepat tanpa standar keselamatan kuat; penyelidikan kedua mengaitkan 4 dari 5 kasus dengan kelainan baterai, temuan yang dibantah kedua produsen baterai.",
+      "en": "Rapid growth without strong safety standards; a second investigation linked 4 of 5 cases to battery abnormalities, a finding both battery makers disputed."
+     },
+     "pelajaran": {
+      "id": "Standar keselamatan harus ada sebelum insentif besar.",
+      "en": "Safety standards must precede large incentives."
+     },
+     "sumber": [
+      "surya-23",
+      "surya-26",
+      "surya-27"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kebakaran baterai Elkhorn",
+      "en": "Elkhorn battery fire"
+     },
+     "tempat": {
+      "id": "California, Amerika Serikat",
+      "en": "California, United States"
+     },
+     "tahun": "2022",
+     "sebab": {
+      "id": "Air hujan masuk akibat pemasangan yang salah, alarm isolasi tidak diteruskan.",
+      "en": "Rainwater entered after faulty installation and insulation alarms were not escalated."
+     },
+     "pelajaran": {
+      "id": "Alarm kecil harus ditindaklanjuti segera.",
+      "en": "Minor alarms must be acted on at once."
+     },
+     "sumber": [
+      "surya-23"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "Penurunan tingkat kegagalan baterai skala jaringan",
+      "en": "Fall in grid battery failure rate"
+     },
+     "tempat": {
+      "id": "Dunia",
+      "en": "Worldwide"
+     },
+     "tahun": "2018-2023",
+     "kunci": {
+      "id": "Pelajaran insiden awal dimasukkan ke desain dan praktik; tingkat kegagalan turun 97%.",
+      "en": "Lessons from early incidents went into designs and practice; failure rate fell 97%."
+     },
+     "sumber": [
+      "surya-23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA pompa Upper Cisokan 1.040 MW (sedang dibangun, belum terbukti)",
+      "en": "Upper Cisokan 1,040 MW pumped storage (under construction, unproven)"
+     },
+     "tempat": {
+      "id": "Jawa Barat",
+      "en": "West Java"
+     },
+     "tahun": "2026",
+     "kunci": {
+      "id": "Tercatat konstruksi dengan jadwal operasi 2027-2028 di data platform.",
+      "en": "Recorded as under construction with a 2027-2028 schedule in platform data."
+     },
+     "sumber": [
+      "surya-13"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di dunia, menurut data EPRI sampai 2024, sekitar 7 dari 10 kegagalan baterai skala besar yang umur sistemnya diketahui terjadi saat pembangunan, komisioning, atau dua tahun pertama.",
+      "en": "Worldwide, in EPRI data to 2024, about 7 in 10 large battery failures with known system age happened during construction, commissioning or the first two years."
+     },
+     "n": 72,
+     "dari": 100,
+     "sumber": [
+      "surya-23",
+      "surya-8"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di basis data EPRI (dunia, sampai 2024), hanya 3 dari 26 insiden yang sebabnya terklasifikasi berasal langsung dari sel baterai.",
+      "en": "In EPRI’s global database (to 2024), only 3 of 26 classified incidents were attributed directly to battery cells."
+     },
+     "n": 3,
+     "dari": 26,
+     "sumber": [
+      "surya-23"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di basis data EPRI (dunia, sampai 2024), hanya sekitar 1 dari 3 insiden baterai stasioner punya informasi cukup untuk menentukan sebabnya.",
+      "en": "In EPRI’s global database (to 2024), only about 1 in 3 stationary battery incidents had enough information to assign a cause."
+     },
+     "n": 26,
+     "dari": 81,
+     "sumber": [
+      "surya-23"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Dalam inspeksi pabrik Clean Energy Associates pada 2024, sekitar 1 dari 4 sistem penyimpanan energi punya masalah pemadam api.",
+      "en": "In Clean Energy Associates factory inspections in 2024, about 1 in 4 energy storage systems had fire suppression issues."
+     },
+     "n": 28,
+     "dari": 100,
+     "sumber": [
+      "surya-8"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Dari 30 insiden baterai di dunia pada 2018-2019 dalam basis data EPRI, 27 terjadi di Korea Selatan.",
+      "en": "Of 30 battery incidents worldwide in 2018-2019 in the EPRI database, 27 were in South Korea."
+     },
+     "n": 27,
+     "dari": 30,
+     "sumber": [
+      "surya-23"
+     ]
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Tidak ditemukan rasio keberhasilan resmi untuk proyek surya atau baterai di Indonesia (berapa persen rencana menjadi beroperasi).",
+   "en": "No official success rate for Indonesian solar or storage projects was found."
+  },
+  {
+   "id": "Tidak ditemukan data pembengkakan biaya atau keterlambatan rata-rata khusus proyek surya Indonesia; contoh hanya Cirata dan Saguling.",
+   "en": "No Indonesian average for solar cost overrun or delay; only Cirata and Saguling examples."
+  },
+  {
+   "id": "Tidak ditemukan statistik pembengkakan biaya dan keterlambatan khusus baterai.",
+   "en": "No battery-specific cost overrun or delay statistics found."
+  },
+  {
+   "id": "Tidak ditemukan insiden atau proyek baterai skala besar Indonesia yang gagal atau berhasil dengan sumber memadai.",
+   "en": "No adequately sourced Indonesian large battery failure or success found."
+  },
+  {
+   "id": "Angka penyelesaian per teknologi LBNL dibaca dari grafik, jadi perkiraan.",
+   "en": "LBNL per-technology completion values are read from a chart, so approximate."
+  },
+  {
+   "id": "Angka 1% pembengkakan surya (Flyvbjerg) berasal dari kutipan sekunder; bukunya tidak dibuka.",
+   "en": "The 1% solar overrun (Flyvbjerg) is a secondary quote; the book was not opened."
+  },
+  {
+   "id": "Angka BPK dan KPK diambil dari berita; laporan auditnya tidak dibuka.",
+   "en": "Audit and commission figures come from press reports; the reports were not opened."
+  },
+  {
+   "id": "Statistik baterai dan produksi surya terutama dari Amerika Serikat dan data global.",
+   "en": "Battery and yield statistics are mainly US and global."
+  },
+  {
+   "id": "Laporan IESR 2027 dan beberapa laman (Mongabay, PV Magazine, Bisnis) tidak bisa dibuka.",
+   "en": "The IESR 2027 report and some pages (Mongabay, PV Magazine, Bisnis) could not be opened."
+  },
+  {
+   "id": "Batas bawah lama tahap sebelum konstruksi surya tidak disebut Ember; hanya durasi terlama (40 bulan).",
+   "en": "Ember gives no lower bound for solar pre-construction time, only the maximum (40 months)."
+  },
+  {
+   "id": "Angka BPK (708 proyek, 142 belum diserahterimakan) berbeda dari angka ESDM (686 unit, 126 belum diserahterimakan).",
+   "en": "State audit figures (708 projects, 142 not handed over) differ from the energy ministry’s (686 units, 126)."
+  }
+ ],
+ "sumber": {
+  "surya-1": {
+   "judul": "Governance reforms can accelerate the deployment of Indonesia's 100 GWp solar target",
+   "penerbit": "Ember",
+   "tahun": "2026",
+   "tanggal": "2026-11",
+   "url": "https://ember-energy.org/app/uploads/2026/11/EN-Governance-reforms-can-accelerate-the-deployment-of-Indonesias-100-GWp-solar-target.pdf"
+  },
+  "surya-2": {
+   "judul": "Proyek PLTS Terapung Saguling Terancam Molor, Purbaya Turun Tangan",
+   "penerbit": "CNN Indonesia",
+   "tahun": "2026",
+   "tanggal": "2026-05-07",
+   "url": "https://www.cnnindonesia.com/ekonomi/20260507152556-532-1356193/proyek-plts-terapung-saguling-terancam-molor-purbaya-turun-tangan"
+  },
+  "surya-3": {
+   "judul": "Antrean PLTS atap industri 218 MW, skema pendaftaran baru",
+   "penerbit": "Kontan",
+   "tahun": "2026",
+   "tanggal": "2026-12-15",
+   "url": "https://industri.kontan.co.id/news/antrean-plts-atap-industri-218-mw-skema-pendaftaran-baru-dinilai-jadi-angin-segar"
+  },
+  "surya-4": {
+   "judul": "PLN Usulkan Penambahan 229 MW Kuota PLTS Atap",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-07-14",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6a561cff17b08/pln-usulkan-penambahan-229-mw-kuota-plts-atap"
+  },
+  "surya-5": {
+   "judul": "KPK Wanti-wanti Program PLTS 100 GWp",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-11-02",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6ae841b1b79c8/kpk-sorot-proyek-plts-100-gwp-ingatkan-praktik-korupsi-proyek-serupa"
+  },
+  "surya-6": {
+   "judul": "PLTS Rp26 Miliar di Karangasem Terbengkalai",
+   "penerbit": "Listrik Indonesia",
+   "tahun": "2026",
+   "tanggal": "2026-08-31",
+   "url": "https://listrikindonesia.com/detail/21049/plts-rp26-miliar-di-karangasem-terbengkalai-panel-surya-kini-ditelan-semak"
+  },
+  "surya-8": {
+   "judul": "kWh Analytics reveals top risk management challenges for renewable energy and BESS",
+   "penerbit": "Energy Global",
+   "tahun": "2025",
+   "tanggal": "2025-06-12",
+   "url": "https://www.energyglobal.com/special-reports/12062025/kwh-analytics-reveals-top-risk-management-challenges-for-renewable-energy-and-bess/"
+  },
+  "surya-9": {
+   "judul": "Solar Risk Assessment",
+   "penerbit": "kWh Analytics",
+   "tahun": "2026",
+   "tanggal": "2026-05-09",
+   "url": "https://kwhanalytics.com/solar-risk-assessment/"
+  },
+  "surya-10": {
+   "judul": "Soal Proyek Energi yang Terbengkalai, Ini Penjelasan ESDM",
+   "penerbit": "detikFinance",
+   "tahun": "2017",
+   "tanggal": "2017-12-19",
+   "url": "https://finance.detik.com/energi/d-3776021/soal-proyek-harta-karun-energi-yang-terbengkalai-ini-penjelasan-esdm"
+  },
+  "surya-11": {
+   "judul": "Jalan Panjang Kesepakatan Ekspor Listrik ke Singapura",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-07-07",
+   "url": "https://katadata.co.id/berita/energi/6a4ca005c5a5b/jalan-panjang-kesepakatan-ekspor-listrik-ke-singapura-berawal-dari-era-jokowi"
+  },
+  "surya-12": {
+   "judul": "Manuver Baru Pemerintah di Tengah Gelombang Penutupan Pabrik Panel Surya",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-12-03",
+   "url": "https://katadata.co.id/indepth/telaah/6b113fd86a054/manuver-baru-pemerintah-di-tengah-gelombang-penutupan-pabrik-panel-surya"
+  },
+  "surya-13": {
+   "judul": "Data proyek terpadu platform (status dari Global Energy Monitor dan berita)",
+   "penerbit": "Platform METI",
+   "tahun": "2026",
+   "tanggal": "2026-12-25",
+   "url": "https://direktori.metiires.or.id/data/proyek_terpadu.json"
+  },
+  "surya-14": {
+   "judul": "Queued Up: 2026 Edition",
+   "penerbit": "Lawrence Berkeley National Laboratory",
+   "tahun": "2026",
+   "tanggal": "2026-06",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+  },
+  "surya-15": {
+   "judul": "BPK Temukan Pembangkit EBT Rp 467 M Kondisinya Rusak",
+   "penerbit": "detikFinance",
+   "tahun": "2017",
+   "tanggal": "2017-12-12",
+   "url": "https://finance.detik.com/energi/d-3766759/bpk-temukan-pembangkit-ebt-rp-467-m-kondisinya-rusak"
+  },
+  "surya-17": {
+   "judul": "How big energy projects get done: cost and schedule (kutipan Inside Climate News atas data Flyvbjerg)",
+   "penerbit": "The Motley Fool Community",
+   "tahun": "2023",
+   "tanggal": "2023-03-30",
+   "url": "https://discussion.fool.com/t/how-big-energy-projects-get-done-cost-and-schedule/90723"
+  },
+  "surya-18": {
+   "judul": "Investment risk for energy infrastructure construction is highest for nuclear, lowest for solar",
+   "penerbit": "ScienceDaily (Boston University)",
+   "tahun": "2025",
+   "tanggal": "2025-05-20",
+   "url": "https://sciencedaily.com/releases/2025/05/250519204507.htm"
+  },
+  "surya-19": {
+   "judul": "Capai Financial Close, PLTS Terapung Cirata Mulai Tahap Konstruksi",
+   "penerbit": "Kementerian ESDM",
+   "tahun": "2021",
+   "tanggal": "2021-08-04",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/capai-financial-close-plts-terapung-cirata-mulai-tahap-konstruksi"
+  },
+  "surya-20": {
+   "judul": "President of Indonesia inaugurates Southeast Asia's largest floating solar plant",
+   "penerbit": "Masdar",
+   "tahun": "2023",
+   "tanggal": "2023-11-09",
+   "url": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-floating-solar-plant"
+  },
+  "surya-21": {
+   "judul": "Menengok Ladang Panel Surya Terbesar di Indonesia",
+   "penerbit": "Kementerian ESDM",
+   "tahun": "2020",
+   "tanggal": "2020-03-13",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menengok-ladang-panel-surya-terbesar-di-indonesia"
+  },
+  "surya-22": {
+   "judul": "Pemasangan 187.380 panel surya rampung, PLTS terapung Karangkates siap beroperasi Januari 2027",
+   "penerbit": "Investortrust",
+   "tahun": "2026",
+   "tanggal": "2026-12-08",
+   "url": "https://investortrust.id/business/124974/pemasangan-187380-panel-surya-rampung-plts-terapung-karangkates-siap-beroperasi-januari-2027"
+  },
+  "surya-23": {
+   "judul": "Insights from EPRI's BESS Failure Incident Database: Analysis of Failure Root Cause",
+   "penerbit": "EPRI",
+   "tahun": "2024",
+   "tanggal": "2024-05",
+   "url": "https://restservice.epri.com/publicdownload/000000003002030360/0/Product"
+  },
+  "surya-24": {
+   "judul": "Moss Landing Vistra Battery Fire Response",
+   "penerbit": "US EPA",
+   "tahun": "2025",
+   "tanggal": "2025-06-23",
+   "url": "https://www.epa.gov/ca/moss-landing-vistra-battery-fire"
+  },
+  "surya-25": {
+   "judul": "Moss Landing Vistra Battery Fire Response Timeline",
+   "penerbit": "US EPA",
+   "tahun": "2026",
+   "tanggal": "2026",
+   "url": "https://www.epa.gov/ca/moss-landing-vistra-battery-fire-updates"
+  },
+  "surya-26": {
+   "judul": "ESS fire secondary investigation team: 4 out of 5 cases caused by battery",
+   "penerbit": "Asiae",
+   "tahun": "2020",
+   "tanggal": "2020-02-06",
+   "url": "https://www.asiae.co.kr/en/article/2020020611270525356"
+  },
+  "surya-27": {
+   "judul": "ESS Fire Not Due to Battery Defect: Samsung and LG Refute Government Investigation",
+   "penerbit": "The Asia Business Daily",
+   "tahun": "2020",
+   "tanggal": "2020-02-06",
+   "url": "https://www.asiae.co.kr/en/article/2020020614590317745"
+  },
+  "surya-28": {
+   "judul": "Ripple effect: Floating solar project sets a template for Southeast Asia",
+   "penerbit": "Societe Generale",
+   "tahun": "2021",
+   "tanggal": "2021-09-13",
+   "url": "https://wholesale.banking.societegenerale.com/en/news-insights/clients-successes/clients-successes-details/news/ripple-effect-floating-solar-project-sets-template-for-southeast-asia/"
+  }
+ }
+}

@@ -1,0 +1,1607 @@
+{
+ "sektor": [
+  {
+   "kode": "hidrogen",
+   "nama": {
+    "id": "Hidrogen hijau",
+    "en": "Green hydrogen"
+   },
+   "risiko": [
+    {
+     "id": "hid-pembeli",
+     "nama": {
+      "id": "Belum ada pembeli yang mengikat",
+      "en": "No binding buyer yet"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 5,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Sebagian besar proyek yang diumumkan belum mencapai keputusan investasi; tanpa kontrak beli, proyek berhenti sebelum dibangun.",
+      "en": "Most announced projects have not reached an investment decision; without offtake they stop before construction."
+     },
+     "bukti": {
+      "id": "Hanya 5 persen volume proyek ekspor yang sudah mencapai keputusan investasi; IEA menyebut proyek itu umumnya tanpa pembeli. Kontrak beli baru turun dari 2,4 juta ton per tahun (2023) ke 1,7 juta ton (2024).",
+      "en": "Only 5 percent of export-oriented volume has reached FID, typically lacking offtakers. New offtake deals fell from 2.4 Mtpa (2023) to 1.7 Mtpa (2024)."
+     },
+     "contoh_indonesia": {
+      "id": "IESR menilai potensi hidrogen hijau tidak menjadi proyek nyata bila tidak ada permintaan produknya.",
+      "en": "IESR says potential will not become projects without demand for the product."
+     },
+     "mitigasi": {
+      "id": "Kunci kontrak beli jangka panjang dengan industri pemakai (pupuk, kilang, baja) sebelum keputusan investasi.",
+      "en": "Secure long-term offtake with users (fertiliser, refining, steel) before FID."
+     },
+     "penanggung": {
+      "id": "PLN, Pertamina, pengembang swasta",
+      "en": "PLN, Pertamina, private developers"
+     },
+     "sumber": [
+      "baru-1",
+      "baru-4",
+      "baru-27"
+     ]
+    },
+    {
+     "id": "hid-biaya",
+     "nama": {
+      "id": "Biaya produksi jauh di atas hidrogen fosil",
+      "en": "Production cost far above fossil hydrogen"
+     },
+     "jenis": "biaya",
+     "tahap": "persiapan",
+     "peluang": 5,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Selisih harga sudah terukur dan diperkirakan bertahan dalam waktu dekat.",
+      "en": "The price gap is measured and expected to persist in the near term."
+     },
+     "bukti": {
+      "id": "IEA 2026: di sebagian besar dunia kecuali Tiongkok, hidrogen rendah emisi masih lebih mahal dalam waktu dekat.",
+      "en": "IEA 2026: outside China, low-emissions hydrogen stays costlier in the near term in most places."
+     },
+     "contoh_indonesia": {
+      "id": "IESR: 87 persen potensi produksi di Indonesia masih di atas 12 dolar AS per kilogram, padahal harga bersaing sekitar 4 sampai 6 dolar.",
+      "en": "IESR: 87 percent of Indonesia's potential is above USD 12/kg versus a competitive USD 4 to 6."
+     },
+     "mitigasi": {
+      "id": "Pilih lokasi dengan listrik terbarukan murah dan stabil, gabungkan permintaan dalam satu kawasan, minta dukungan selisih harga.",
+      "en": "Choose cheap, steady renewable power, cluster demand, seek price-gap support."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan pengembang",
+      "en": "Government and developers"
+     },
+     "sumber": [
+      "baru-2",
+      "baru-27"
+     ]
+    },
+    {
+     "id": "hid-kebijakan",
+     "nama": {
+      "id": "Subsidi dan aturan berubah atau terlambat",
+      "en": "Subsidies and rules change or arrive late"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Proyek bergantung pada dukungan kebijakan; pembatalan setelah keputusan investasi sudah terjadi.",
+      "en": "Projects depend on policy support; cancellations even after FID have happened."
+     },
+     "bukti": {
+      "id": "Fortescue membatalkan dua proyek yang sudah diputuskan investasinya pada 2025: hub di Arizona di tengah ketidakpastian kebijakan Amerika Serikat dan percepatan berakhirnya subsidi 45V, serta PEM50 di Australia karena berpindah teknologi. IEA 2026 menyebut penerapan kebijakan lambat dan tidak pasti.",
+      "en": "Fortescue dropped two projects that had reached final investment decision in 2025: the Arizona hub amid US policy uncertainty and an earlier end of the 45V subsidy, and PEM50 in Australia because it moved away from that technology. IEA 2026 calls policy implementation slow and uncertain."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Jangan mengambil keputusan investasi hanya atas dasar insentif yang belum pasti; uji kelayakan tanpa subsidi.",
+      "en": "Do not take FID on uncertain incentives; stress-test without subsidy."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan pengembang",
+      "en": "Government and developers"
+     },
+     "sumber": [
+      "baru-2",
+      "baru-18"
+     ]
+    },
+    {
+     "id": "hid-pendanaan",
+     "nama": {
+      "id": "Pendanaan kurang di tengah pembangunan",
+      "en": "Funding runs short mid-construction"
+     },
+     "jenis": "pendanaan",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Lebih jarang karena baru terjadi setelah lolos keputusan investasi, tetapi dapat menghentikan proyek setengah jadi.",
+      "en": "Less frequent since it follows FID, but can strand a half-built plant."
+     },
+     "bukti": {
+      "id": "Stegra di Swedia menambah pendanaan 1,4 miliar euro pada Juni 2026 dan menurut laporan pers masih kurang sekitar 30 miliar krona untuk menyelesaikan pabrik.",
+      "en": "Sweden's Stegra raised EUR 1.4 billion in June 2026 and per press reports still lacked about SEK 30 billion."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Siapkan cadangan biaya besar dan komitmen modal tambahan dari pemegang saham sejak awal.",
+      "en": "Hold large contingencies and committed standby equity."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemberi pinjaman",
+      "en": "Developers and lenders"
+     },
+     "sumber": [
+      "baru-21"
+     ]
+    },
+    {
+     "id": "hid-listrik",
+     "nama": {
+      "id": "Listrik terbarukan tidak cukup murah atau stabil",
+      "en": "Renewable power not cheap or steady enough"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Hidrogen hijau hanya seefisien pasokan listriknya; pasokan naik turun menurunkan produksi.",
+      "en": "Output depends on the power supply; fluctuations cut production."
+     },
+     "bukti": {
+      "id": "Di Kuqa, Tiongkok, elektroliser 260 MW bermasalah pada beban rendah sehingga produksi jauh di bawah target.",
+      "en": "At Kuqa, China, 260 MW of electrolysers struggled at low load, producing far below target."
+     },
+     "contoh_indonesia": {
+      "id": "Pilot Ulubelu dan produksi di Kamojang memakai panas bumi; IESR menyebut harga paling konsisten ada pada hidrogen dari panas bumi.",
+      "en": "The Ulubelu pilot and Kamojang production use geothermal power; IESR says geothermal gives the most consistent hydrogen price."
+     },
+     "mitigasi": {
+      "id": "Rancang pembangkit, penyimpanan, dan elektroliser sebagai satu sistem; pakai data angin dan surya jangka panjang.",
+      "en": "Design generation, storage and electrolyser as one system using long-term resource data."
+     },
+     "penanggung": {
+      "id": "Pengembang dan PLN",
+      "en": "Developers and PLN"
+     },
+     "sumber": [
+      "baru-20",
+      "baru-23",
+      "baru-24",
+      "baru-27"
+     ]
+    },
+    {
+     "id": "hid-teknologi",
+     "nama": {
+      "id": "Elektroliser tidak mencapai kinerja yang dijanjikan",
+      "en": "Electrolysers miss promised performance"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Teknologi dasarnya lama, tetapi skala ratusan MW dengan beban berubah masih baru.",
+      "en": "The basic technology is old, but hundreds of MW under variable load is new."
+     },
+     "bukti": {
+      "id": "Kuqa: tiga pemasok mengalami masalah serupa; rentang operasi nyata diperkirakan 50 sampai 100 persen, bukan 30 sampai 100 persen.",
+      "en": "Kuqa: three suppliers hit similar issues; the real range is estimated at 50 to 100 percent, not 30 to 100."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Minta jaminan kinerja dan uji beban minimum sebelum serah terima; bangun bertahap.",
+      "en": "Require performance guarantees and minimum-load tests; build in stages."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemasok",
+      "en": "Developers and suppliers"
+     },
+     "sumber": [
+      "baru-20"
+     ]
+    },
+    {
+     "id": "hid-jadwal",
+     "nama": {
+      "id": "Pembangunan dan operasi mundur dari jadwal",
+      "en": "Commissioning slips"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 5,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Penundaan adalah hasil paling umum menurut dua sumber terpisah.",
+      "en": "Delay is the most common outcome in two independent sources."
+     },
+     "bukti": {
+      "id": "Dari kapasitas yang pada 2021 diumumkan beroperasi 2023 di dunia, 86 persen tertunda dan 14 persen hilang. IEA 2025 memperkirakan separuh proyek yang diumumkan akan mundur dari tanggal operasinya.",
+      "en": "Of the capacity announced in 2021 for 2023 worldwide, 86 percent was delayed and 14 percent disappeared. IEA 2025 estimates that half of announced projects face deferred start dates."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Jadwalkan berdasarkan tahap nyata, bukan tanggal pengumuman; kunci pesanan peralatan lebih awal.",
+      "en": "Schedule by real stage, not announcement date; order equipment early."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developers"
+     },
+     "sumber": [
+      "baru-3",
+      "baru-5"
+     ]
+    },
+    {
+     "id": "hid-infrastruktur",
+     "nama": {
+      "id": "Pipa, penyimpanan, dan pelabuhan belum ada",
+      "en": "Pipelines, storage and ports missing"
+     },
+     "jenis": "konstruksi",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Infrastruktur yang diumumkan jauh lebih sedikit terbangun daripada rencananya.",
+      "en": "Very little announced infrastructure is committed."
+     },
+     "bukti": {
+      "id": "Kurang dari 6 persen dari sekitar 37.000 km pipa hidrogen yang diumumkan sudah mencapai keputusan investasi.",
+      "en": "Under 6 percent of about 37,000 km of announced hydrogen pipelines has reached FID."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Mulai dari pemakaian di lokasi produksi atau kawasan industri yang berdampingan.",
+      "en": "Start with on-site use or adjacent industrial clusters."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan pengelola kawasan",
+      "en": "Government and industrial estate operators"
+     },
+     "sumber": [
+      "baru-4"
+     ]
+    },
+    {
+     "id": "hid-permintaan-transport",
+     "nama": {
+      "id": "Pasar kendaraan hidrogen tidak tumbuh",
+      "en": "Hydrogen vehicle market fails to grow"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Mobil baterai jauh lebih terjangkau sehingga pasar kendaraan hidrogen sulit tumbuh.",
+      "en": "Battery cars are far more affordable, so the hydrogen vehicle market struggles to grow."
+     },
+     "bukti": {
+      "id": "Jakarta Post Juli 2026 melaporkan biaya sebagai hambatan utama dibanding kendaraan listrik baterai.",
+      "en": "Jakarta Post (July 2026) reports cost as the main barrier versus battery EVs."
+     },
+     "contoh_indonesia": {
+      "id": "PLN memperkirakan hanya 75 dari 200 ton hidrogen tahunannya yang terpakai.",
+      "en": "PLN estimates only 75 of its 200 tonnes a year is used."
+     },
+     "mitigasi": {
+      "id": "Utamakan pemakaian industri yang sudah memakai hidrogen sebelum membangun stasiun pengisian.",
+      "en": "Serve existing industrial hydrogen users before building refuelling stations."
+     },
+     "penanggung": {
+      "id": "PLN, Pertamina, pengembang swasta",
+      "en": "PLN, Pertamina, private developers"
+     },
+     "sumber": [
+      "baru-26"
+     ]
+    },
+    {
+     "id": "hid-keselamatan",
+     "nama": {
+      "id": "Kebocoran, kebakaran, dan ledakan",
+      "en": "Leaks, fire and explosion"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 2,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Jarang, tetapi satu kejadian dapat menutup fasilitas dan menurunkan kepercayaan.",
+      "en": "Rare, but one event can shut sites and damage trust."
+     },
+     "bukti": {
+      "id": "Kebakaran stasiun Kjorbo di Norwegia (2019) berasal dari kesalahan perakitan satu sumbat tangki.",
+      "en": "The 2019 Kjorbo station fire in Norway traced to a mis-assembled tank plug."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Terapkan standar industri migas, pemeriksaan sambungan bertekanan, dan sensor kebocoran.",
+      "en": "Apply oil and gas grade standards, check pressure joints, install leak sensors."
+     },
+     "penanggung": {
+      "id": "Operator fasilitas",
+      "en": "Facility operator"
+     },
+     "sumber": [
+      "baru-19"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "hid-tepat-2023",
+     "ukuran": {
+      "id": "Kapasitas elektroliser yang diumumkan selesai tepat waktu pada 2023",
+      "en": "Announced electrolyser capacity finished on schedule in 2023"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 7,
+     "tahun": "2023",
+     "batas": {
+      "id": "Persen kapasitas, bukan jumlah proyek; melacak 190 proyek di dunia. Untuk target operasi 2022 hasilnya 6 persen.",
+      "en": "Share of capacity, not project count; 190 projects tracked worldwide. For the 2022 target year the result was 6 percent."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-5"
+     ]
+    },
+    {
+     "id": "hid-fid-dunia",
+     "ukuran": {
+      "id": "Bagian proyek 2030 yang sudah mencapai keputusan investasi",
+      "en": "Share of 2030 pipeline at final investment decision"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 9,
+     "tahun": "2025",
+     "batas": {
+      "id": "Berbasis potensi produksi; keputusan investasi belum berarti sudah beroperasi.",
+      "en": "Based on production potential; FID is not operation."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-1"
+     ]
+    },
+    {
+     "id": "hid-fid-asean",
+     "ukuran": {
+      "id": "Bagian produksi yang diumumkan di Asia Tenggara dengan keputusan investasi",
+      "en": "Announced Southeast Asian output with FID"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 6,
+     "tahun": "2025",
+     "batas": {
+      "id": "Angka kawasan; terkonsentrasi di Indonesia dan Malaysia, tidak dipisah per negara.",
+      "en": "Regional figure concentrated in Indonesia and Malaysia, not split by country."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-1"
+     ]
+    },
+    {
+     "id": "hid-fid-afrika",
+     "ukuran": {
+      "id": "Proyek yang diumumkan untuk 2030 di Afrika yang mencapai keputusan investasi",
+      "en": "African 2030 projects reaching FID"
+     },
+     "wilayah": "negara lain",
+     "n": 1,
+     "dari": 31,
+     "persen": 3.2,
+     "tahun": "2026",
+     "batas": {
+      "id": "Hanya Afrika.",
+      "en": "Africa only."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-2"
+     ]
+    },
+    {
+     "id": "hid-fid-ekspor",
+     "ukuran": {
+      "id": "Volume proyek berorientasi ekspor yang mencapai keputusan investasi",
+      "en": "Export-oriented volume reaching FID"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 5,
+     "tahun": "2025",
+     "batas": {
+      "id": "Berbasis volume, bukan jumlah proyek.",
+      "en": "Volume based, not project count."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-4"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Kapasitas yang diumumkan 2021 untuk 2023 yang tertunda",
+      "en": "Capacity announced in 2021 for 2023 that was delayed"
+     },
+     "nilai": 86,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "2023",
+     "sumber": [
+      "baru-5"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Kapasitas yang diumumkan 2022 untuk 2023 yang tertunda",
+      "en": "Capacity announced in 2022 for 2023 that was delayed"
+     },
+     "nilai": 76,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "2023",
+     "sumber": [
+      "baru-5"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Perkiraan IEA: proyek yang diumumkan yang akan mundur dari tanggal operasinya",
+      "en": "IEA estimate: announced projects facing deferred start dates"
+     },
+     "nilai": 50,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "2025",
+     "sumber": [
+      "baru-3"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Potensi produksi 2030 dari proyek yang diumumkan, turun dari 49 juta ton pada tinjauan 2024",
+      "en": "Potential 2030 output from announced projects, down from 49 million tonnes in the 2024 review"
+     },
+     "nilai": 27,
+     "satuan": {
+      "id": "juta ton per tahun",
+      "en": "Mt per year"
+     },
+     "wilayah": "dunia",
+     "tahun": "2026",
+     "sumber": [
+      "baru-1",
+      "baru-2"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "Hub PEM Fortescue di Arizona dan PEM50 Gladstone",
+      "en": "Fortescue Arizona hub and Gladstone PEM50"
+     },
+     "tempat": {
+      "id": "Amerika Serikat dan Australia",
+      "en": "United States and Australia"
+     },
+     "tahun": "2025",
+     "sebab": {
+      "id": "Hub Arizona terdampak ketidakpastian kebijakan energi Amerika Serikat. PEM50 di Gladstone dihentikan karena perusahaan beralih dari teknologi PEM.",
+      "en": "The Arizona hub was hit by US energy policy uncertainty. PEM50 in Gladstone was stopped because the company moved away from PEM technology."
+     },
+     "pelajaran": {
+      "id": "Keputusan investasi pun belum menjamin proyek selesai.",
+      "en": "Even FID does not guarantee completion."
+     },
+     "sumber": [
+      "baru-18"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Proyek hidrogen hijau H2OK Woodside",
+      "en": "Woodside H2OK green hydrogen"
+     },
+     "tempat": {
+      "id": "Oklahoma, Amerika Serikat",
+      "en": "Oklahoma, United States"
+     },
+     "tahun": "2025",
+     "sebab": {
+      "id": "Woodside keluar pada Juli 2025 dengan alasan kenaikan biaya dan permintaan hidrogen yang lebih rendah dari perkiraan.",
+      "en": "Woodside exited in July 2025, citing cost escalation and lower than expected hydrogen demand."
+     },
+     "pelajaran": {
+      "id": "Uji biaya dan kepastian pembeli sebelum mengambil keputusan investasi.",
+      "en": "Test costs and offtake certainty before the investment decision."
+     },
+     "sumber": [
+      "baru-29",
+      "baru-18"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kebakaran stasiun pengisian hidrogen Kjorbo",
+      "en": "Kjorbo hydrogen station fire"
+     },
+     "tempat": {
+      "id": "Norwegia",
+      "en": "Norway"
+     },
+     "tahun": "2019",
+     "sebab": {
+      "id": "Kesalahan perakitan sumbat tangki menimbulkan kebocoran yang terbakar.",
+      "en": "A mis-assembled tank plug leaked and ignited."
+     },
+     "pelajaran": {
+      "id": "Mutu perakitan dan pemeriksaan sama pentingnya dengan desain.",
+      "en": "Assembly quality and inspection matter as much as design."
+     },
+     "sumber": [
+      "baru-19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Produksi Kuqa di bawah target",
+      "en": "Kuqa under-performance"
+     },
+     "tempat": {
+      "id": "Xinjiang, Tiongkok",
+      "en": "Xinjiang, China"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "Efisiensi elektroliser lebih rendah daripada janji pemasok dan rentang beban terendahnya belum diuji. Ini masalah kinerja, bukan pembatalan.",
+      "en": "Electrolyser efficiency was lower than promised and the minimum load had not been tested. This is a performance problem, not a cancellation."
+     },
+     "pelajaran": {
+      "id": "Uji rentang beban sebelum membeli dalam skala besar.",
+      "en": "Test the load range before buying at scale."
+     },
+     "sumber": [
+      "baru-20"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "Produksi hidrogen hijau PLTP Kamojang",
+      "en": "Kamojang geothermal green hydrogen"
+     },
+     "tempat": {
+      "id": "Jawa Barat, Indonesia",
+      "en": "West Java, Indonesia"
+     },
+     "tahun": "2024",
+     "kunci": {
+      "id": "Skala kecil (sekitar 4,3 ton per tahun) memakai air kondensat panas bumi dan fasilitas yang sudah ada, dengan pemakai di stasiun Senayan.",
+      "en": "Small (about 4.3 t/yr), using geothermal condensate at an existing plant, supplying the Senayan station."
+     },
+     "sumber": [
+      "baru-23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "NEOM Green Hydrogen selesai dibangun",
+      "en": "NEOM Green Hydrogen construction completed"
+     },
+     "tempat": {
+      "id": "Arab Saudi",
+      "en": "Saudi Arabia"
+     },
+     "tahun": "2026",
+     "kunci": {
+      "id": "Pembeli tunggal 30 tahun dan pendanaan tuntas sejak 2023; operasi komersial baru ditargetkan 2027.",
+      "en": "A 30-year single offtaker and 2023 financial close; commercial operation is still targeted for 2027."
+     },
+     "sumber": [
+      "baru-22"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di Afrika, 1 dari 31 proyek hidrogen rendah emisi yang diumumkan untuk 2030 sudah mencapai keputusan investasi (IEA, 2026).",
+      "en": "In Africa, 1 in 31 low-emissions hydrogen projects announced for 2030 has reached final investment decision (IEA, 2026)."
+     },
+     "n": 1,
+     "dari": 31,
+     "sumber": [
+      "baru-2"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, hanya 7 dari 100 bagian kapasitas hidrogen hijau yang diumumkan untuk 2023 selesai tepat waktu.",
+      "en": "Worldwide, only 7 in 100 units of green hydrogen capacity announced for 2023 were finished on time."
+     },
+     "n": 7,
+     "dari": 100,
+     "sumber": [
+      "baru-5"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, sekitar 1 dari 2 proyek hidrogen rendah emisi yang diumumkan diperkirakan mundur dari tanggal operasinya (IEA, 2025).",
+      "en": "Worldwide, about 1 in 2 announced low-emissions hydrogen projects is expected to miss its start date (IEA, 2025)."
+     },
+     "n": 1,
+     "dari": 2,
+     "sumber": [
+      "baru-3"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, proyek hidrogen untuk ekspor baru diputuskan investasinya sekitar 1 dari 20 bagian (IEA, 2025).",
+      "en": "Worldwide, only about 1 in 20 of export-oriented hydrogen projects has reached final investment decision (IEA, 2025)."
+     },
+     "n": 1,
+     "dari": 20,
+     "sumber": [
+      "baru-4"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "nuklir",
+   "nama": {
+    "id": "Nuklir",
+    "en": "Nuclear"
+   },
+   "risiko": [
+    {
+     "id": "nuk-biaya",
+     "nama": {
+      "id": "Biaya membengkak",
+      "en": "Cost overrun"
+     },
+     "jenis": "biaya",
+     "tahap": "bangun",
+     "peluang": 5,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Pembengkakan adalah hal biasa pada nuklir dan nilainya miliaran dolar.",
+      "en": "Overruns are the norm for nuclear and run into billions."
+     },
+     "bukti": {
+      "id": "Rata-rata pembengkakan biaya konstruksi PLTN 102,5 persen. Flamanville 3 naik dari 4,3 ke 25,6 miliar dolar AS.",
+      "en": "Average nuclear construction overrun is 102.5 percent. Flamanville 3 rose from USD 4.3 to 25.6 billion."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Pakai desain yang sudah pernah dibangun, selesaikan rancangan sebelum konstruksi, bagi risiko biaya dalam kontrak.",
+      "en": "Use a proven design, finish engineering before construction, allocate cost risk by contract."
+     },
+     "penanggung": {
+      "id": "Pemerintah, pengembang, vendor",
+      "en": "Government, developer, vendor"
+     },
+     "sumber": [
+      "baru-6",
+      "baru-7"
+     ]
+    },
+    {
+     "id": "nuk-jadwal",
+     "nama": {
+      "id": "Pembangunan molor bertahun-tahun",
+      "en": "Multi-year construction delay"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 5,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Waktu nyata rata-rata hampir dua kali klaim lima tahun.",
+      "en": "Actual build time averages nearly twice the claimed five years."
+     },
+     "bukti": {
+      "id": "69 reaktor yang tersambung 2015 sampai 2024 butuh rata-rata 9,4 tahun; dari 63 yang sedang dibangun, 23 tercatat tertunda.",
+      "en": "69 reactors connected 2015 to 2024 took 9.4 years on average; 23 of 63 under construction are documented as delayed."
+     },
+     "contoh_indonesia": {
+      "id": "Skenario percepatan RUPTL 2025-2034 memuat unit pertama 250 MW di Sumatera-Bangka pada 2032; jadwal ini ketat dibanding rata-rata dunia.",
+      "en": "The accelerated scenario of RUPTL 2025-2034 puts the first 250 MW unit in Sumatra-Bangka in 2032, a tight schedule against the world average."
+     },
+     "mitigasi": {
+      "id": "Masukkan cadangan beberapa tahun dalam neraca daya dan siapkan pembangkit pengganti.",
+      "en": "Plan years of slack in the supply balance with backup capacity."
+     },
+     "penanggung": {
+      "id": "PLN dan ESDM",
+      "en": "PLN and ESDM"
+     },
+     "sumber": [
+      "baru-7",
+      "baru-8"
+     ]
+    },
+    {
+     "id": "nuk-lembaga",
+     "nama": {
+      "id": "Lembaga pelaksana dan aturan belum lengkap",
+      "en": "Programme organisation and rules incomplete"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Keputusan mulai masih menunggu dan sudah lama tertunda.",
+      "en": "The go decision is still pending and long delayed."
+     },
+     "bukti": {
+      "id": "Katadata (Oktober 2026): Perpres pembentukan NEPIO belum diteken. Lembaga ini disyaratkan IAEA.",
+      "en": "Katadata (October 2026): the presidential regulation creating NEPIO is unsigned. The IAEA requires such a body."
+     },
+     "contoh_indonesia": {
+      "id": "Lembaga pelaksana pernah direncanakan terbit 2016 dan tidak terlaksana.",
+      "en": "A programme body was planned for 2016 and did not happen."
+     },
+     "mitigasi": {
+      "id": "Terbitkan NEPIO dengan kewenangan dan anggaran jelas sebelum menunjuk vendor.",
+      "en": "Establish NEPIO with clear mandate and budget before picking vendors."
+     },
+     "penanggung": {
+      "id": "Presiden, DEN, ESDM",
+      "en": "President, National Energy Council, ESDM"
+     },
+     "sumber": [
+      "baru-8",
+      "baru-12"
+     ]
+    },
+    {
+     "id": "nuk-penolakan",
+     "nama": {
+      "id": "Penolakan warga dan daerah",
+      "en": "Local and regional opposition"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Penolakan pernah menghentikan rencana nasional.",
+      "en": "Opposition has halted a national plan before."
+     },
+     "bukti": {
+      "id": "PLN menangguhkan rencana PLTN Muria di tengah penolakan publik dan LSM (2009). Survei BATAN 2016 mencatat dukungan 77,5 persen, jadi penerimaan berbeda menurut tempat dan waktu.",
+      "en": "PLN shelved Muria amid public and NGO opposition (2009). A 2016 BATAN survey showed 77.5 percent support, so acceptance varies by place and time."
+     },
+     "contoh_indonesia": {
+      "id": "DPRD Bangka Belitung pada November 2025 meminta Thorcon menghentikan sementara kegiatan di lapangan.",
+      "en": "In November 2025 the Bangka Belitung parliament asked Thorcon to pause field work."
+     },
+     "mitigasi": {
+      "id": "Konsultasi terbuka sejak studi tapak, dengan data yang dapat diperiksa warga dan hak menyatakan keberatan.",
+      "en": "Open consultation from site studies, with checkable data and a channel to object."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemda",
+      "en": "Developer and local government"
+     },
+     "sumber": [
+      "baru-8",
+      "baru-9",
+      "baru-30"
+     ]
+    },
+    {
+     "id": "nuk-pengembang",
+     "nama": {
+      "id": "Pengembang mundur atau bubar",
+      "en": "Developer withdraws or dissolves"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Perusahaan baru dengan teknologi belum terbukti menanggung biaya bertahun-tahun tanpa pendapatan.",
+      "en": "New firms with unproven designs carry years of cost without revenue."
+     },
+     "bukti": {
+      "id": "PT Thorcon Power Indonesia diputuskan bubar pada 20 Oktober 2026.",
+      "en": "PT Thorcon Power Indonesia was voted dissolved on 20 October 2026."
+     },
+     "contoh_indonesia": {
+      "id": "Rencana pembangkit torium di Pulau Gelasa kini tanpa kelanjutan yang pasti.",
+      "en": "The Gelasa thorium plan now has no clear path."
+     },
+     "mitigasi": {
+      "id": "Uji kekuatan modal pengembang dan syaratkan penjamin sebelum memberi status proyek.",
+      "en": "Test developer capital and require backing before granting project status."
+     },
+     "penanggung": {
+      "id": "ESDM dan BAPETEN",
+      "en": "ESDM and BAPETEN"
+     },
+     "sumber": [
+      "baru-10",
+      "baru-11"
+     ]
+    },
+    {
+     "id": "nuk-pembeli",
+     "nama": {
+      "id": "Harga listrik tidak diterima pembeli",
+      "en": "Power price rejected by buyers"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Kenaikan biaya langsung menaikkan harga; pembeli bisa mundur.",
+      "en": "Cost rises feed straight into price and buyers can walk."
+     },
+     "bukti": {
+      "id": "Proyek SMR NuScale di Idaho dibatalkan 2023 karena langganan tidak cukup setelah harga target naik dari 58 ke 89 dolar AS per MWh.",
+      "en": "NuScale's Idaho SMR was cancelled in 2023 for lack of subscribers after the target price rose from USD 58 to 89/MWh."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Sepakati mekanisme tarif dan pembeli sebelum biaya desain besar dikeluarkan.",
+      "en": "Agree tariff mechanism and buyer before heavy design spending."
+     },
+     "penanggung": {
+      "id": "PLN dan ESDM",
+      "en": "PLN and ESDM"
+     },
+     "sumber": [
+      "baru-14"
+     ]
+    },
+    {
+     "id": "nuk-tapak",
+     "nama": {
+      "id": "Tapak tidak lolos kajian keselamatan",
+      "en": "Site fails safety assessment"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 2,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Kajian awal menilai Bangka baik, tetapi evaluasi rinci belum selesai.",
+      "en": "Early study rates Bangka well, but detailed evaluation is unfinished."
+     },
+     "bukti": {
+      "id": "WNISR: di Jepang permohonan Tsuruga 2 ditolak karena patahan aktif di bawah tapak tidak dapat disangkal. Studi BATAN menyebut Bangka berkegempaan rendah.",
+      "en": "WNISR: Japan rejected Tsuruga 2 as an active fault under the site could not be ruled out. BATAN found Bangka low-seismic."
+     },
+     "contoh_indonesia": {
+      "id": "BAPETEN menyetujui program evaluasi tapak PLN Nusantara Power di Teluk Menggris, Bangka Barat (November 2026). Ini bukan izin membangun.",
+      "en": "BAPETEN approved PLN Nusantara Power's site evaluation programme at Teluk Menggris, West Bangka (November 2026). It is not a construction licence."
+     },
+     "mitigasi": {
+      "id": "Selesaikan penyelidikan tapak penuh dan siapkan tapak cadangan.",
+      "en": "Complete full site investigation and keep a backup site."
+     },
+     "penanggung": {
+      "id": "PLN NP dan BAPETEN",
+      "en": "PLN NP and BAPETEN"
+     },
+     "sumber": [
+      "baru-7",
+      "baru-8",
+      "baru-13"
+     ]
+    },
+    {
+     "id": "nuk-kecelakaan",
+     "nama": {
+      "id": "Kecelakaan besar",
+      "en": "Major accident"
+     },
+     "jenis": "cuaca-bencana",
+     "tahap": "operasi",
+     "peluang": 1,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Sangat jarang, tetapi kerugiannya berlangsung puluhan tahun.",
+      "en": "Very rare, but losses last decades."
+     },
+     "bukti": {
+      "id": "Pemerintah Jepang pada 2016 menaksir biaya Fukushima 21,5 triliun yen, hampir dua kali taksiran 2013.",
+      "en": "In 2016 Japan estimated Fukushima costs at 21.5 trillion yen, nearly double the 2013 figure."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Desain keselamatan pasif, rencana darurat, pengawas independen, dan skema tanggung rugi.",
+      "en": "Passive safety, emergency plans, independent regulator, liability scheme."
+     },
+     "penanggung": {
+      "id": "BAPETEN, operator, pemerintah",
+      "en": "BAPETEN, operator, government"
+     },
+     "sumber": [
+      "baru-17"
+     ]
+    },
+    {
+     "id": "nuk-pasok",
+     "nama": {
+      "id": "Ketergantungan pada vendor dan geopolitik",
+      "en": "Vendor dependence and geopolitics"
+     },
+     "jenis": "teknologi",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sedikit negara menjual reaktor sehingga sanksi atau sengketa berdampak langsung.",
+      "en": "Few countries sell reactors, so sanctions or disputes hit directly."
+     },
+     "bukti": {
+      "id": "Proyek rancangan Rusia di lima dari tujuh negara tercatat tertunda, sebagian akibat sanksi.",
+      "en": "Russian-designed projects in five of seven countries are delayed, partly due to sanctions."
+     },
+     "contoh_indonesia": {
+      "id": "Rosatom mengajukan usulan PLTN terapung untuk Kalimantan Barat pada April 2025.",
+      "en": "Rosatom proposed a floating plant for West Kalimantan in April 2025."
+     },
+     "mitigasi": {
+      "id": "Nilai pemasok juga dari risiko sanksi, pasokan bahan bakar cadangan, dan alih kemampuan.",
+      "en": "Assess suppliers for sanction risk, backup fuel supply and skills transfer."
+     },
+     "penanggung": {
+      "id": "ESDM dan pengembang",
+      "en": "ESDM and developer"
+     },
+     "sumber": [
+      "baru-7",
+      "baru-8"
+     ]
+    },
+    {
+     "id": "nuk-limbah",
+     "nama": {
+      "id": "Bahan bakar bekas tanpa tempat akhir",
+      "en": "Spent fuel without a final destination"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "akhir",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Penyimpanan limbah berjalan untuk reaktor riset; rencana akhir untuk reaktor daya belum kami temukan.",
+      "en": "Waste handling exists for research reactors; we found no final plan for power reactor fuel."
+     },
+     "bukti": {
+      "id": "BRIN menjalankan program limbah radioaktif termasuk bahan bakar bekas reaktor riset, dan Indonesia menandatangani konvensi limbah 1997.",
+      "en": "BRIN runs a radioactive waste programme including research reactor spent fuel; Indonesia signed the joint convention in 1997."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Tetapkan strategi dan dana limbah sejak izin pertama.",
+      "en": "Set a waste strategy and fund from the first licence."
+     },
+     "penanggung": {
+      "id": "BRIN, BAPETEN, pemerintah",
+      "en": "BRIN, BAPETEN, government"
+     },
+     "sumber": [
+      "baru-8"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "nuk-tidak-ditinggalkan",
+     "ukuran": {
+      "id": "Pembangunan reaktor yang tidak ditinggalkan atau ditangguhkan",
+      "en": "Reactor constructions not abandoned or suspended"
+     },
+     "wilayah": "dunia",
+     "n": 722,
+     "dari": 817,
+     "persen": 88.4,
+     "tahun": "1951-2025",
+     "batas": {
+      "id": "Dihitung dari sedikitnya 95 yang ditinggalkan atau ditangguhkan, jadi ini batas atas; termasuk unit yang masih dibangun. Laporan membulatkan sisi gagal menjadi 11,5 persen.",
+      "en": "Derived from at least 95 abandoned or suspended, so an upper bound; includes units still being built. The report states the failed side as 11.5 percent."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "id": "nuk-jadwal-2024",
+     "ukuran": {
+      "id": "Reaktor yang dijadwalkan menyala pada 2024 dan benar-benar tersambung",
+      "en": "Reactors scheduled for 2024 that connected"
+     },
+     "wilayah": "dunia",
+     "n": 7,
+     "dari": 14,
+     "persen": 50,
+     "tahun": "2024",
+     "batas": {
+      "id": "Satu tahun dan 14 unit saja.",
+      "en": "One year, 14 units."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "id": "nuk-tanpa-tunda",
+     "ukuran": {
+      "id": "Reaktor dalam pembangunan yang belum tercatat tertunda",
+      "en": "Units under construction not documented as delayed"
+     },
+     "wilayah": "dunia",
+     "n": 40,
+     "dari": 63,
+     "persen": 63.5,
+     "tahun": "2025",
+     "batas": {
+      "id": "26 dari 40 baru dimulai dalam tiga tahun terakhir dan data Tiongkok terbatas, jadi angka ini terlalu optimistis.",
+      "en": "26 of the 40 started within three years and China data are limited, so this is optimistic."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "baru-7"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Rata-rata pembengkakan biaya konstruksi PLTN",
+      "en": "Average nuclear construction cost overrun"
+     },
+     "nilai": 102.5,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "1936-2024",
+     "sumber": [
+      "baru-6"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata lama bangun dari beton pertama sampai tersambung jaringan",
+      "en": "Average time from first concrete to grid"
+     },
+     "nilai": 9.4,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "dunia",
+     "tahun": "2015-2024",
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata lama bangun di Tiongkok (37 unit)",
+      "en": "Average build time in China (37 units)"
+     },
+     "nilai": 6.3,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "negara lain",
+     "tahun": "2015-2024",
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Lama bangun Olkiluoto 3, rencana 4,4 tahun",
+      "en": "Olkiluoto 3 build time, planned 4.4 years"
+     },
+     "nilai": 16.6,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "negara lain",
+     "tahun": "2022-2024",
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Lama bangun Vogtle 4, rencana 5 tahun",
+      "en": "Vogtle 4 build time, planned 5 years"
+     },
+     "nilai": 10.3,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "negara lain",
+     "tahun": "2024",
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Lama bangun Barakah 4, rencana 5 tahun",
+      "en": "Barakah 4 build time, planned 5 years"
+     },
+     "nilai": 8.6,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "negara lain",
+     "tahun": "2024",
+     "sumber": [
+      "baru-7"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "Rencana PLTN Muria",
+      "en": "Muria nuclear plan"
+     },
+     "tempat": {
+      "id": "Jepara, Jawa Tengah, Indonesia",
+      "en": "Jepara, Central Java, Indonesia"
+     },
+     "tahun": "2009",
+     "sebab": {
+      "id": "PLN menangguhkan rencana di tengah penolakan publik dan LSM.",
+      "en": "PLN shelved it amid public and NGO opposition."
+     },
+     "pelajaran": {
+      "id": "Studi teknis lengkap tidak cukup tanpa penerimaan warga.",
+      "en": "A full technical study is not enough without public acceptance."
+     },
+     "sumber": [
+      "baru-8",
+      "baru-9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pembangkit torium Thorcon di Pulau Gelasa",
+      "en": "Thorcon thorium plant on Gelasa Island"
+     },
+     "tempat": {
+      "id": "Bangka Belitung, Indonesia",
+      "en": "Bangka Belitung, Indonesia"
+     },
+     "tahun": "2026",
+     "sebab": {
+      "id": "Pemegang saham membubarkan perusahaan pengembang pada Oktober 2026; alasan resmi tidak diumumkan. Bloomberg Technoz mengaitkannya dengan penantian izin dan kepastian aturan yang lama serta hitung ulang investasi.",
+      "en": "Shareholders dissolved the developer in October 2026; no official reason was announced. Bloomberg Technoz links it to the long wait for licences and regulatory certainty and to shareholders recalculating the investment."
+     },
+     "pelajaran": {
+      "id": "Persetujuan evaluasi tapak bukan jaminan proyek terbangun.",
+      "en": "A site evaluation approval does not mean a plant will be built."
+     },
+     "sumber": [
+      "baru-10",
+      "baru-30",
+      "baru-11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTN Bataan yang selesai tetapi tidak pernah menyala",
+      "en": "Bataan plant completed but never run"
+     },
+     "tempat": {
+      "id": "Filipina",
+      "en": "Philippines"
+     },
+     "tahun": "1986",
+     "sebab": {
+      "id": "Masalah keuangan dan kekhawatiran keselamatan, termasuk gempa, setelah biaya sekitar 1,9 miliar dolar AS.",
+      "en": "Financial and safety concerns, including earthquakes, after about USD 1.9 billion."
+     },
+     "pelajaran": {
+      "id": "Keputusan politik dan keselamatan harus mantap sebelum membangun.",
+      "en": "Settle political and safety questions before building."
+     },
+     "sumber": [
+      "baru-15"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Proyek SMR NuScale UAMPS",
+      "en": "NuScale UAMPS SMR project"
+     },
+     "tempat": {
+      "id": "Idaho, Amerika Serikat",
+      "en": "Idaho, United States"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "Pelanggan tidak cukup setelah harga target naik.",
+      "en": "Too few subscribers after the price rose."
+     },
+     "pelajaran": {
+      "id": "Reaktor kecil pun terkena kenaikan biaya.",
+      "en": "Small reactors face cost escalation too."
+     },
+     "sumber": [
+      "baru-14"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTN Barakah empat unit",
+      "en": "Barakah four units"
+     },
+     "tempat": {
+      "id": "Uni Emirat Arab",
+      "en": "United Arab Emirates"
+     },
+     "tahun": "2024",
+     "kunci": {
+      "id": "Satu desain diulang empat kali; keempat unit beroperasi dan memasok hingga seperempat listrik negara, meski tiap unit melampaui rencana lima tahun.",
+      "en": "One design repeated four times; all four run and supply up to a quarter of power, though units exceeded the five-year plan."
+     },
+     "sumber": [
+      "baru-7",
+      "baru-16",
+      "baru-28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Program reaktor Tiongkok",
+      "en": "China reactor programme"
+     },
+     "tempat": {
+      "id": "Tiongkok",
+      "en": "China"
+     },
+     "tahun": "2015-2024",
+     "kunci": {
+      "id": "Pembangunan dalam jumlah besar: 37 dari 69 unit yang tersambung di dunia, dengan rata-rata 6,3 tahun dibanding rata-rata dunia 9,4 tahun.",
+      "en": "Built at volume: 37 of the 69 units connected worldwide, averaging 6.3 years against a world average of 9.4."
+     },
+     "sumber": [
+      "baru-7"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di dunia, sedikitnya 1 dari 9 pembangunan reaktor nuklir sejak 1951 sampai pertengahan 2025 ditinggalkan atau ditangguhkan.",
+      "en": "Worldwide, at least 1 in 9 nuclear reactor constructions from 1951 to mid-2025 was abandoned or suspended."
+     },
+     "n": 95,
+     "dari": 817,
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, lebih dari 1 dari 3 reaktor yang sedang dibangun pada pertengahan 2025 tercatat tertunda.",
+      "en": "Worldwide, more than 1 in 3 reactors under construction in mid-2025 was documented as delayed."
+     },
+     "n": 23,
+     "dari": 63,
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, 1 dari 2 reaktor yang dijadwalkan menyala pada 2024 mundur setidaknya ke 2025.",
+      "en": "Worldwide, 1 in 2 reactors scheduled to start in 2024 slipped to 2025 or later."
+     },
+     "n": 7,
+     "dari": 14,
+     "sumber": [
+      "baru-7"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Lebih dari 1 dari 2 reaktor yang sedang dibangun di dunia pada pertengahan 2025 berada di Tiongkok.",
+      "en": "More than 1 in 2 reactors under construction worldwide in mid-2025 was in China."
+     },
+     "n": 32,
+     "dari": 63,
+     "sumber": [
+      "baru-7"
+     ]
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Persentase pembengkakan biaya rata-rata khusus proyek hidrogen tidak ketemu; siaran Boston University hanya menyebut signifikan dan naskah jurnal tidak terbuka.",
+   "en": "No average cost overrun percentage for hydrogen projects; the Boston University release only says significant and the paper was not accessible."
+  },
+  {
+   "id": "Tidak ada rasio keberhasilan proyek hidrogen hijau khusus Indonesia, termasuk berapa dari 93 inisiatif ESDM yang sudah beroperasi.",
+   "en": "No Indonesia-specific success ratio for green hydrogen, including how many of ESDM's 93 initiatives operate."
+  },
+  {
+   "id": "Tidak menemukan proyek hidrogen hijau Indonesia yang resmi gagal atau dibatalkan; contoh gagal hidrogen berasal dari luar negeri.",
+   "en": "No officially failed or cancelled Indonesian green hydrogen project found; failure examples are foreign."
+  },
+  {
+   "id": "Operasi pilot Ulubelu (target 2026) belum terkonfirmasi.",
+   "en": "Operation of the Ulubelu pilot (targeted 2026) is unconfirmed."
+  },
+  {
+   "id": "Indonesia belum punya PLTN, jadi tidak ada rasio keberhasilan nuklir nasional.",
+   "en": "Indonesia has no power reactor, so there is no national nuclear success ratio."
+  },
+  {
+   "id": "Angka biaya Fukushima yang dipakai adalah taksiran 2016; pembaruan sesudahnya tidak diperiksa.",
+   "en": "The Fukushima cost is the 2016 estimate; later updates were not checked."
+  },
+  {
+   "id": "Status persetujuan tapak Thorcon sesudah pembubaran belum diumumkan BAPETEN atau ESDM sejauh yang ditemukan.",
+   "en": "No BAPETEN or ESDM statement found on Thorcon's site approval after dissolution."
+  }
+ ],
+ "sumber": {
+  "baru-1": {
+   "judul": "Global Hydrogen Review 2025, ringkasan eksekutif",
+   "penerbit": "IEA",
+   "tahun": "2025",
+   "tanggal": "2025-09",
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2025/executive-summary"
+  },
+  "baru-2": {
+   "judul": "Global Hydrogen Review 2026, ringkasan eksekutif",
+   "penerbit": "IEA",
+   "tahun": "2026",
+   "tanggal": "2026",
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2026/executive-summary"
+  },
+  "baru-3": {
+   "judul": "Global Hydrogen Review 2025, prospek produksi 2030",
+   "penerbit": "IEA",
+   "tahun": "2025",
+   "tanggal": "2025-09",
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2025/production-prospects-to-2030-2"
+  },
+  "baru-4": {
+   "judul": "Global Hydrogen Review 2025, perdagangan dan infrastruktur",
+   "penerbit": "IEA",
+   "tahun": "2025",
+   "tanggal": "2025-09",
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2025/trade-and-infrastructure"
+  },
+  "baru-5": {
+   "judul": "The green hydrogen ambition and implementation gap (Odenweller dan Ueckerdt)",
+   "penerbit": "Nature Energy",
+   "tahun": "2025",
+   "tanggal": "2025",
+   "url": "https://publications.pik-potsdam.de/pubman/item/item_31787_2/component/file_31788/s41560-024-01684-7.pdf"
+  },
+  "baru-6": {
+   "judul": "Investment risk for energy infrastructure construction is highest for nuclear power plants, lowest for solar (studi Sovacool dan Ryu)",
+   "penerbit": "Boston University Institute for Global Sustainability",
+   "tahun": "2025",
+   "tanggal": "2025-05-19",
+   "url": "https://www.bu.edu/igs/2025/05/19/investment-risk-for-energy-infrastructure-construction-is-highest-for-nuclear-power-plants-lowest-for-solar/"
+  },
+  "baru-7": {
+   "judul": "World Nuclear Industry Status Report 2025",
+   "penerbit": "Mycle Schneider Consulting",
+   "tahun": "2025",
+   "tanggal": "2025-09",
+   "url": "https://www.worldnuclearreport.org/IMG/pdf/wnisr2025-v1.pdf"
+  },
+  "baru-8": {
+   "judul": "Nuclear Power in Indonesia",
+   "penerbit": "World Nuclear Association",
+   "tahun": "2026",
+   "tanggal": "2026-10-23",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/indonesia"
+  },
+  "baru-9": {
+   "judul": "Government shelves nuclear power plan",
+   "penerbit": "The Jakarta Post",
+   "tahun": "2009",
+   "tanggal": "2009-06-16",
+   "url": "https://www.thejakartapost.com/news/2009/06/16/government-shelves-nuclear-power-plan.html"
+  },
+  "baru-10": {
+   "judul": "Rekam Jejak Thorcon di RI: Ambisi PLTN Terapung hingga Dibubarkan",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": "2026",
+   "tanggal": "2026-10-26",
+   "url": "https://www.bloombergtechnoz.com/detail-news/125794/rekam-jejak-thorcon-di-ri-ambisi-pltn-terapung-hingga-dibubarkan"
+  },
+  "baru-11": {
+   "judul": "US Thorcon collapse puts Indonesia's US$1.2 billion thorium power project in doubt",
+   "penerbit": "Indonesia Business Post",
+   "tahun": "2026",
+   "tanggal": "2026-11-20",
+   "url": "https://indonesiabusinesspost.com/7884/energy-and-resources/us-thorcon-collapse-puts-indonesia-s-us-1-2-billion-thorium-power-project-in-doubt"
+  },
+  "baru-12": {
+   "judul": "PLTN terus dibicarakan, mengapa aturan lembaga NEPIO tak kunjung disahkan",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-10-27",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6ae089077b2af/pltn-terus-dibicarakan-mengapa-aturan-lembaga-nepio-tak-kunjung-disahkan"
+  },
+  "baru-13": {
+   "judul": "BAPETEN terbitkan persetujuan evaluasi tapak PLTN PLN di Bangka Belitung",
+   "penerbit": "Katadata",
+   "tahun": "2026",
+   "tanggal": "2026-11-27",
+   "url": "https://katadata.co.id/amp/berita/energi/6b08fd8814243/bapeten-terbitkan-persetujuan-evaluasi-tapak-pltn-pln-di-bangka-belitung"
+  },
+  "baru-14": {
+   "judul": "NuScale, UAMPS terminate small modular reactor project in Idaho",
+   "penerbit": "Utility Dive",
+   "tahun": "2023",
+   "tanggal": "2023-11-08",
+   "url": "https://www.utilitydive.com/news/nuscale-uamps-terminate-small-modular-nuclear-reactor-smr-project-idaho/699281"
+  },
+  "baru-15": {
+   "judul": "Nuclear Power in the Philippines",
+   "penerbit": "World Nuclear Association",
+   "tahun": "2026",
+   "tanggal": "2026-10-23",
+   "url": "https://world-nuclear.org/information-library/country-profiles/countries-o-s/philippines"
+  },
+  "baru-16": {
+   "judul": "Fourth unit at UAE's Barakah plant enters commercial operation",
+   "penerbit": "American Nuclear Society",
+   "tahun": "2024",
+   "tanggal": "2024-09",
+   "url": "https://www.ans.org/news/article-6366/fourth-unit-at-uaes-barakah-plant-enters-commercial-operation"
+  },
+  "baru-17": {
+   "judul": "Japan nearly doubles Fukushima disaster-related cost",
+   "penerbit": "Reuters (Yahoo Finance)",
+   "tahun": "2016",
+   "tanggal": "2016-12-09",
+   "url": "https://ca.finance.yahoo.com/news/japan-doubles-fukushima-disaster-related-cost-21-5-011404027--business.html"
+  },
+  "baru-18": {
+   "judul": "Fortescue scraps US, Australia green hydrogen projects",
+   "penerbit": "Argus Media",
+   "tahun": "2025",
+   "tanggal": "2025-07-24",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2713521-fortescue-scraps-us-australia-green-hydrogen-projects"
+  },
+  "baru-19": {
+   "judul": "Status and Q&A regarding the Kjorbo incident",
+   "penerbit": "Nel Hydrogen",
+   "tahun": "2019",
+   "tanggal": "2019-08-28",
+   "url": "https://nelhydrogen.com/status-and-qa-regarding-the-kjorbo-incident/"
+  },
+  "baru-20": {
+   "judul": "World's largest green hydrogen project faces complications",
+   "penerbit": "oEnergetice",
+   "tahun": "2024",
+   "tanggal": "2024-01-06",
+   "url": "https://oenergetice.cz/en/hydrogen/worlds-largest-green-hydrogen-project-faces-complications"
+  },
+  "baru-21": {
+   "judul": "Swedish government to consider increasing state participation in Stegra",
+   "penerbit": "GMK Center",
+   "tahun": "2026",
+   "tanggal": "2026-12-02",
+   "url": "https://gmk.center/?p=132378"
+  },
+  "baru-22": {
+   "judul": "Construction completed on $8.5bn Neom hydrogen project",
+   "penerbit": "MEED",
+   "tahun": "2026",
+   "tanggal": "2026-08",
+   "url": "https://guest.meed.com/acwa-completes-construction-of-85bn-hydrogen-project/"
+  },
+  "baru-23": {
+   "judul": "Kamojang geothermal power plant in Indonesia starts green hydrogen production",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": "2024",
+   "tanggal": "2024-02-23",
+   "url": "https://www.thinkgeoenergy.com/kamojang-geothermal-power-plant-in-indonesia-starts-green-hydrogen-production/"
+  },
+  "baru-24": {
+   "judul": "Pertamina breaks ground on $3m green hydrogen project",
+   "penerbit": "The Jakarta Post",
+   "tahun": "2025",
+   "tanggal": "2025-09-10",
+   "url": "https://www.thejakartapost.com/business/2025/09/10/pertamina-breaks-ground-on-3m-green-hydrogen-project.html"
+  },
+  "baru-26": {
+   "judul": "Hydrogen vehicle push risks hitting early roadblock over costs",
+   "penerbit": "The Jakarta Post",
+   "tahun": "2026",
+   "tanggal": "2026-07-26",
+   "url": "https://www.thejakartapost.com/business/2026/07/26/hydrogen-vehicle-push-risks-hitting-early-roadblock-over-costs"
+  },
+  "baru-27": {
+   "judul": "Potensi hidrogen hijau di Indonesia mencapai 345,6 juta ton per tahun (kajian IESR)",
+   "penerbit": "Kompas.com Lestari",
+   "tahun": "2026",
+   "tanggal": "2026-03-12",
+   "url": "https://lestari.kompas.com/read/2026/03/12/171800586/potensi-hidrogen-hijau-di-indonesia-capai-345-6-juta-ton-per-tahun-apa"
+  },
+  "baru-28": {
+   "judul": "UAE's first nuclear plant begins full commercial operation",
+   "penerbit": "Power Technology",
+   "tahun": "2024",
+   "tanggal": "2024-09",
+   "url": "https://www.power-technology.com/news/uaes-first-nuclear-plant-begins-full-commercial-operation/"
+  },
+  "baru-29": {
+   "judul": "Woodside pulls pin on H2OK Project in the United States",
+   "penerbit": "ESD News",
+   "tahun": "2025",
+   "tanggal": "2025-07",
+   "url": "https://esdnews.com.au/woodside-pulls-pin-on-h2ok-project-in-the-united-states/"
+  },
+  "baru-30": {
+   "judul": "Rekam Jejak Thorcon di RI: Ambisi PLTN Terapung hingga Dibubarkan (halaman 2)",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": "2026",
+   "tanggal": "2026-10-26",
+   "url": "https://www.bloombergtechnoz.com/detail-news/125794/rekam-jejak-thorcon-di-ri-ambisi-pltn-terapung-hingga-dibubarkan/2"
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "berkas": "air_energi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0078",
+   "isi": {
+    "waduk": {
+     "nama": "Danau Kerinci",
+     "fungsi": [
+      "plta"
+     ],
+     "tampungan_juta_m3": 1700
+    }
+   },
+   "sumber": {
+    "waduk": "https://ijape.iaescore.com/index.php/IJAPE/article/download/20394/13040"
+   }
+  },
+  {
+   "id": "pj_0067",
+   "isi": {
+    "waduk": {
+     "nama": "Waduk pengambilan (intake dam) Musi",
+     "fungsi": [
+      "plta"
+     ],
+     "tampungan_juta_m3": null
+    }
+   },
+   "sumber": {
+    "waduk": "https://id.wikipedia.org/wiki/Pembangkit_Listrik_Tenaga_Air_Musi"
+   }
+  },
+  {
+   "id": "pj_0195",
+   "isi": {
+    "waduk": {
+     "nama": "Kolam pengatur (regulating pond) Renun",
+     "fungsi": [
+      "plta"
+     ],
+     "tampungan_juta_m3": 0.567
+    }
+   },
+   "sumber": {
+    "waduk": "https://www2.jica.go.jp/en/evaluation/pdf/2008_IP-376_4_f.pdf"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100001045710",
+   "isi": {
+    "waduk": {
+     "nama": "Waduk PLTA Semangka (Tanggamus)",
+     "fungsi": [
+      "plta"
+     ],
+     "tampungan_juta_m3": null
+    }
+   },
+   "sumber": {
+    "waduk": "https://www.koreatimes.co.kr/amp/business/others/20250708/inside-komipos-remote-tanggamus-hydropower-plant-in-indonesia"
+   }
+  },
+  {
+   "id": "pj_0215",
+   "isi": {
+    "waduk": {
+     "nama": "Waduk PLTA Sipansihaporas",
+     "fungsi": [
+      "plta"
+     ],
+     "tampungan_juta_m3": null
+    }
+   },
+   "sumber": {
+    "waduk": "https://www.goodnewsfromindonesia.id/indonesiana/nasional/plta-sipansihaporas-pembangkit-ramah-lingkungan-yang-bantu-selamatkan-desa-dari-banjir"
+   }
+  }
+ ]
+}

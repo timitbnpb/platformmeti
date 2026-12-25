@@ -1,0 +1,2252 @@
+{
+ "beda": [
+  {
+   "aspek": {
+    "id": "Penduduk dan luas",
+    "en": "Population and area"
+   },
+   "uruguay": {
+    "id": "Sekitar 3,4 juta penduduk (2024) di wilayah 176 ribu km2.",
+    "en": "About 3.4 million people (2024) on 176 thousand km2."
+   },
+   "indonesia": {
+    "id": "Sekitar 283,5 juta penduduk (2024) di wilayah 1,9 juta km2.",
+    "en": "About 283.5 million people (2024) on 1.9 million km2."
+   },
+   "arti": {
+    "id": "Penduduk sekitar 84 kali dan wilayah sekitar 11 kali Uruguay. Satu rencana nasional harus dipecah per sistem kelistrikan.",
+    "en": "About 84 times the people and 11 times the area. One national plan has to be broken down by power system."
+   },
+   "sumber": [
+    "t5",
+    "t6"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Skala dan pertumbuhan listrik",
+    "en": "Scale and growth of electricity"
+   },
+   "uruguay": {
+    "id": "Pembangkitan sekitar 17,2 TWh (2024, data kementerian energi). Pengelola pasar memperkirakan permintaan hanya tumbuh rata-rata 0,2 persen per tahun pada 2020 sampai 2024, termasuk penurunan 2020 akibat pandemi.",
+    "en": "Generation about 17.2 TWh (2024, energy ministry data). The market administrator forecast average demand growth of only 0.2 percent a year for 2020 to 2024, including the 2020 pandemic drop."
+   },
+   "indonesia": {
+    "id": "Pembangkitan sekitar 371,5 TWh (2024), konsumsi 1.411 kWh per orang. Kebijakan Energi Nasional menargetkan 2.346 sampai 3.075 kWh per orang pada 2030.",
+    "en": "Generation about 371.5 TWh (2024), consumption 1,411 kWh per person. The National Energy Policy targets 2,346 to 3,075 kWh per person in 2030."
+   },
+   "arti": {
+    "id": "Skalanya sekitar 22 kali lipat dan masih tumbuh cepat. Energi terbarukan harus menutup permintaan baru sekaligus menggantikan batu bara.",
+    "en": "The scale is about 22 times larger and still growing fast. Renewables must cover new demand and also replace coal."
+   },
+   "sumber": [
+    "t1",
+    "t5",
+    "t7",
+    "t20",
+    "t30"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Bentuk jaringan",
+    "en": "Grid shape"
+   },
+   "uruguay": {
+    "id": "Satu jaringan nasional dengan tulang punggung 500 kV dan sambungan ke Argentina serta Brasil. Ekspor setara 21 persen pembangkitan pada 2019.",
+    "en": "One national grid with a 500 kV backbone and links to Argentina and Brazil. Exports equalled 21 percent of generation in 2019."
+   },
+   "indonesia": {
+    "id": "Banyak sistem pulau yang terpisah. Interkoneksi Sumatra dan Jawa baru ditargetkan 2031, dan transmisi yang terbangun tertinggal dari rencana.",
+    "en": "Many separate island systems. The Sumatra to Java link is only targeted for 2031, and transmission build lags the plan."
+   },
+   "arti": {
+    "id": "Indonesia tidak punya tetangga besar untuk menampung kelebihan surya dan angin. Penyeimbang harus dibangun di dalam negeri.",
+    "en": "Indonesia has no large neighbour to absorb surplus solar and wind. Balancing has to be built at home."
+   },
+   "sumber": [
+    "t1",
+    "t10",
+    "t23"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Bauran listrik",
+    "en": "Electricity mix"
+   },
+   "uruguay": {
+    "id": "Energi terbarukan 61 persen pada 2008 dan 99 persen pada 2024, tanpa batu bara. Untuk seluruh energi, porsinya 63 persen pada 2019 karena minyak masih besar.",
+    "en": "Renewables were 61 percent in 2008 and 99 percent in 2024, with no coal. For all energy the share was 63 percent in 2019 because oil was still large."
+   },
+   "indonesia": {
+    "id": "Energi terbarukan sekitar 18 persen dan batu bara sekitar 61 persen listrik (2024).",
+    "en": "Renewables about 18 percent and coal about 61 percent of electricity (2024)."
+   },
+   "arti": {
+    "id": "Uruguay mengganti terutama minyak impor yang mahal. Indonesia harus mengganti batu bara milik sendiri yang dianggap murah. Capaian Uruguay yang hampir penuh berlaku untuk listrik, bukan seluruh energi.",
+    "en": "Uruguay mainly replaced costly imported oil. Indonesia has to replace its own coal, seen as cheap. Uruguay's near total result applies to electricity, not all energy."
+   },
+   "sumber": [
+    "t1",
+    "t5"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Tenaga air sebagai penyeimbang",
+    "en": "Hydropower as balancer"
+   },
+   "uruguay": {
+    "id": "Sekitar 1.538 MW tenaga air milik Uruguay sudah ada sebelum angin masuk; porsinya 51 persen listrik pada 2008. Potensi besarnya hampir habis terpakai.",
+    "en": "About 1,538 MW of Uruguayan hydro existed before wind arrived; it was 51 percent of electricity in 2008. Large sites are nearly fully used."
+   },
+   "indonesia": {
+    "id": "Tenaga air terpasang 7.058 MW (2024), hanya sekitar 7 persen listrik. Rencana PLN menambah 11,7 GW sampai 2034.",
+    "en": "Installed hydro 7,058 MW (2024), only about 7 percent of electricity. The PLN plan adds 11.7 GW by 2034."
+   },
+   "arti": {
+    "id": "Penyeimbang murah yang dinikmati Uruguay belum ada di Jawa. Baterai, PLTA pompa, dan pembangkit fleksibel harus masuk dalam biaya.",
+    "en": "The cheap balancer Uruguay enjoyed does not yet exist in Java. Batteries, pumped hydro and flexible plants must be costed in."
+   },
+   "sumber": [
+    "t1",
+    "t5",
+    "t9",
+    "t20"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Umur PLTU dan kontraknya",
+    "en": "Coal plant age and contracts"
+   },
+   "uruguay": {
+    "id": "Tidak memakai batu bara. Pembangkit yang ditinggalkan adalah pembangkit berbahan bakar minyak.",
+    "en": "No coal. The plants left behind burned oil."
+   },
+   "indonesia": {
+    "id": "Sekitar 60,6 GW PLTU beroperasi, 19,6 GW di antaranya untuk industri sendiri, umur rata-rata tertimbang 11 tahun. Sebagian PLTU pemasok PLN terikat kontrak ambil atau bayar.",
+    "en": "About 60.6 GW of coal plants operate, 19.6 GW of them captive industrial plants, capacity weighted average age 11 years. Some plants supplying PLN are under take or pay contracts."
+   },
+   "arti": {
+    "id": "Ini perbedaan terbesar. Menutup aset muda yang terikat kontrak perlu negosiasi, pembiayaan ulang, dan urutan penutupan. Rencana pensiun dini PLTU Cirebon-1 sudah batal pada Desember 2025.",
+    "en": "This is the biggest difference. Closing young, contracted assets needs negotiation, refinancing and a closure sequence. The early retirement plan for Cirebon-1 was already cancelled in December 2025."
+   },
+   "sumber": [
+    "t17",
+    "t21",
+    "t31"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Kecukupan pasokan",
+    "en": "Supply adequacy"
+   },
+   "uruguay": {
+    "id": "Sebelum transisi pasokan kurang dan bergantung pada hujan serta impor. Pembangkit baru langsung dibutuhkan.",
+    "en": "Before the transition supply was short and depended on rain and imports. New plants were needed at once."
+   },
+   "indonesia": {
+    "id": "Jawa Bali punya cadangan di atas kebutuhan (margin rencana 44 persen pada 2025, turun ke 33 persen pada 2034), tetapi tetap padam pada Juni 2026 karena pasokan batu bara dan masalah teknis.",
+    "en": "Java and Bali have capacity above need (planned reserve margin 44 percent in 2025, falling to 33 percent in 2034), yet blackouts hit in June 2026 due to coal supply and technical problems."
+   },
+   "arti": {
+    "id": "Di Jawa Bali, pembangkit baru bersaing dengan kapasitas yang sudah dikontrak. Sistem di luar Jawa dan pembangkit diesel adalah ruang masuk yang lebih mudah.",
+    "en": "In Java and Bali new plants compete with contracted capacity. Systems outside Java and diesel plants are the easier entry point."
+   },
+   "sumber": [
+    "t10",
+    "t17",
+    "t19"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Sistem politik dan pengambilan keputusan",
+    "en": "Political system and decision making"
+   },
+   "uruguay": {
+    "id": "Kebijakan 2005 sampai 2030 disetujui pemerintah pada 2008 dan disahkan komisi energi lintas partai pada 2010.",
+    "en": "The 2005 to 2030 policy was approved by the government in 2008 and ratified by a multiparty energy commission in 2010."
+   },
+   "indonesia": {
+    "id": "Kebijakan Energi Nasional ditetapkan pemerintah dengan persetujuan DPR (PP 40/2025). Menurut Mahkamah Konstitusi, rencana umum ketenagalistrikan nasional cukup dengan pertimbangan DPR, bukan persetujuan. Puncak emisi energi ditetapkan 2035.",
+    "en": "The National Energy Policy is set by the government with parliamentary approval (GR 40/2025). The Constitutional Court held that the national electricity general plan needs parliament's consideration, not its approval. Energy emissions are set to peak in 2035."
+   },
+   "arti": {
+    "id": "Kesepakatan lintas partai bisa dititipkan pada persetujuan DPR atas Kebijakan Energi Nasional dan pada undang-undang, supaya bertahan lewat pergantian pemerintah.",
+    "en": "A cross party pact can rest on parliament's approval of the National Energy Policy and on statute, so it survives changes of government."
+   },
+   "sumber": [
+    "t1",
+    "t7",
+    "t11"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Pembeli listrik",
+    "en": "Electricity buyer"
+   },
+   "uruguay": {
+    "id": "UTE milik negara menguasai transmisi dan distribusi, praktis menjadi satu-satunya pembeli, dan menandatangani kontrak sekitar 20 tahun dalam dolar.",
+    "en": "State owned UTE controls transmission and distribution, is in practice the only buyer, and signed contracts of about 20 years in dollars."
+   },
+   "indonesia": {
+    "id": "PLN mendapat prioritas sebagai usaha ketenagalistrikan negara yang terintegrasi; swasta dan koperasi boleh ikut. Rencana 2025 sampai 2034 menyerahkan 73 persen kapasitas baru ke pengembang swasta.",
+    "en": "PLN has priority as the integrated state utility; private firms and cooperatives may take part. The 2025 to 2034 plan gives 73 percent of new capacity to independent producers."
+   },
+   "arti": {
+    "id": "Kesamaan paling berguna: pembeli tunggal negara bisa menjalankan lelang dan kontrak panjang tanpa memecah PLN.",
+    "en": "The most useful similarity: a single state buyer can run auctions and long contracts without breaking up PLN."
+   },
+   "sumber": [
+    "t1",
+    "t3",
+    "t9",
+    "t11"
+   ]
+  },
+  {
+   "aspek": {
+    "id": "Tarif dan subsidi",
+    "en": "Tariffs and subsidies"
+   },
+   "uruguay": {
+    "id": "Pemerintah menetapkan tarif dan memakai laba UTE untuk fiskal. Warga mengeluhkan tarif tetap tinggi walau pembangkitan makin bersih.",
+    "en": "The government sets tariffs and uses UTE profits for the budget. People complain tariffs stayed high although generation became cleaner."
+   },
+   "indonesia": {
+    "id": "Sebagian besar tarif tidak naik sejak 2017. Subsidi dan kompensasi listrik Rp201 triliun pada 2025; PLN memproyeksikan Rp325 triliun pada 2027.",
+    "en": "Most tariffs have not risen since 2017. Electricity subsidy and compensation were Rp201 trillion in 2025; PLN projects Rp325 trillion for 2027."
+   },
+   "arti": {
+    "id": "Penghematan biaya pembangkitan lebih dulu meringankan APBN, belum tentu menurunkan tagihan. Janji kepada publik harus jujur soal ini.",
+    "en": "Cheaper generation first eases the state budget and may not lower bills. Public promises must be honest about this."
+   },
+   "sumber": [
+    "t3",
+    "t15",
+    "t16"
+   ]
+  }
+ ],
+ "pelajaran": [
+  {
+   "nama": {
+    "id": "Kebijakan negara jangka panjang lintas partai",
+    "en": "A long term cross party state policy"
+   },
+   "di_uruguay": {
+    "id": "Kebijakan 25 tahun disetujui 2008 lalu diperkuat kesepakatan partai di parlemen pada 2010.",
+    "en": "A 25 year policy approved in 2008 was reinforced by a parliamentary party agreement in 2010."
+   },
+   "di_indonesia": {
+    "id": "Kesepakatan energi yang dikunci lewat persetujuan DPR atas Kebijakan Energi Nasional, pertimbangan DPR atas rencana ketenagalistrikan, dan payung undang-undang.",
+    "en": "An energy pact locked in through parliamentary approval of the National Energy Policy, parliament's consideration of the electricity plan and a statutory base."
+   },
+   "bisa_ditiru": 3,
+   "syarat": {
+    "id": "Sasaran terukur, laporan tahunan ke DPR, dan ruang koreksi tiap lima tahun.",
+    "en": "Measurable targets, annual reporting to parliament, and a five year review."
+   },
+   "siapa": {
+    "id": "Presiden, DPR, Dewan Energi Nasional, ESDM.",
+    "en": "President, parliament, National Energy Council, energy ministry."
+   },
+   "sumber": [
+    "t1",
+    "t2",
+    "t7",
+    "t11"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Cerita kedaulatan dan biaya, bukan hanya iklim",
+    "en": "A story of sovereignty and cost, not only climate"
+   },
+   "di_uruguay": {
+    "id": "Transisi ditawarkan sebagai cara mengurangi impor minyak, menstabilkan biaya, dan membangun industri lokal.",
+    "en": "The transition was offered as a way to cut oil imports, stabilise costs and build local industry."
+   },
+   "di_indonesia": {
+    "id": "Mulai dari yang menghemat: ganti diesel di sistem terpencil, kurangi beban subsidi, bangun pabrik modul dan baterai.",
+    "en": "Start where it saves money: replace diesel in remote systems, cut the subsidy burden, build module and battery factories."
+   },
+   "bisa_ditiru": 4,
+   "syarat": {
+    "id": "Angka penghematan per sistem diterbitkan dan diperiksa pihak independen.",
+    "en": "Savings per system are published and independently checked."
+   },
+   "siapa": {
+    "id": "Presiden, ESDM, PLN, Kementerian Keuangan.",
+    "en": "President, energy ministry, PLN, finance ministry."
+   },
+   "sumber": [
+    "t2",
+    "t14",
+    "t16"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lelang terbuka, rutin, dan bersaing",
+    "en": "Open, regular, competitive auctions"
+   },
+   "di_uruguay": {
+    "id": "Lelang terbalik untuk proyek besar membuat modal swasta masuk cepat.",
+    "en": "Reverse auctions for large projects brought private capital in quickly."
+   },
+   "di_indonesia": {
+    "id": "Kalender lelang multi-tahun per sistem, paket besar, kontrak baku, dan hasil harga yang diumumkan.",
+    "en": "A multi year auction calendar per system, large packages, standard contracts and published price results."
+   },
+   "bisa_ditiru": 4,
+   "syarat": {
+    "id": "Revisi Perpres 112/2022 selesai, lahan dan sambungan disiapkan sebelum lelang, batas waktu keputusan mengikat.",
+    "en": "The revision of PR 112/2022 is finished, land and grid connection are prepared before bidding, decision deadlines are binding."
+   },
+   "siapa": {
+    "id": "ESDM, PLN, Danantara, pengembang.",
+    "en": "Energy ministry, PLN, Danantara, developers."
+   },
+   "sumber": [
+    "t4",
+    "t8",
+    "t14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kontrak panjang dengan pembeli yang dipercaya",
+    "en": "Long contracts with a trusted buyer"
+   },
+   "di_uruguay": {
+    "id": "Kontrak sekitar 20 tahun dengan UTE menekan risiko dan memudahkan pinjaman. Biayanya: UTE terikat harga lama dan pernah membayar listrik angin yang tidak terpakai.",
+    "en": "Contracts of about 20 years with UTE lowered risk and eased lending. The cost: UTE is locked into older prices and has paid for unused wind power."
+   },
+   "di_indonesia": {
+    "id": "Kontrak baku yang layak dibiayai, dengan pembagian risiko pemangkasan, lindung kurs, dan harga yang turun mengikuti lelang berikutnya.",
+    "en": "Standard bankable contracts that share curtailment risk, hedge currency, and let prices fall with later auctions."
+   },
+   "bisa_ditiru": 3,
+   "syarat": {
+    "id": "Keuangan PLN sehat, jaminan pembayaran, dan tidak mengulang ambil atau bayar yang kaku.",
+    "en": "A sound PLN balance sheet, payment guarantees, and no repeat of rigid take or pay."
+   },
+   "siapa": {
+    "id": "PLN, Kementerian Keuangan, lembaga penjamin, bank.",
+    "en": "PLN, finance ministry, guarantee agencies, banks."
+   },
+   "sumber": [
+    "t2",
+    "t3",
+    "t17"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perusahaan listrik negara sebagai pelaksana transisi",
+    "en": "The state utility as the engine of the transition"
+   },
+   "di_uruguay": {
+    "id": "UTE menyeleksi proyek, membeli listriknya, membangun sebagian ladang angin sendiri, dan tetap memegang jaringan.",
+    "en": "UTE selected projects, bought their power, built some wind farms itself and kept the grid."
+   },
+   "di_indonesia": {
+    "id": "PLN tetap pengendali sistem, diberi mandat dan ukuran kinerja energi terbarukan, serta dibayar layak untuk jaringan dan fleksibilitas.",
+    "en": "PLN stays system operator, gets a renewable mandate with performance measures, and is paid properly for grid and flexibility."
+   },
+   "bisa_ditiru": 4,
+   "syarat": {
+    "id": "Tata kelola pengadaan terbuka dan pemisahan pembukuan antara peran pembeli dan peran pemilik pembangkit.",
+    "en": "Open procurement governance and separate accounts for the buyer role and the plant owner role."
+   },
+   "siapa": {
+    "id": "PLN, Danantara, ESDM, serikat pekerja.",
+    "en": "PLN, Danantara, energy ministry, unions."
+   },
+   "sumber": [
+    "t2",
+    "t3",
+    "t11"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perencanaan berbasis data bersama kampus",
+    "en": "Data based planning with universities"
+   },
+   "di_uruguay": {
+    "id": "Universitas negeri ikut memetakan angin, memodelkan pasokan, dan menguji turbin percontohan.",
+    "en": "The public university helped map wind, model supply and test a pilot turbine."
+   },
+   "di_indonesia": {
+    "id": "Konsorsium kampus per sistem dengan data beban, surya, angin, dan air yang dibuka untuk diuji.",
+    "en": "A university consortium per power system with load, solar, wind and water data opened for scrutiny."
+   },
+   "bisa_ditiru": 4,
+   "syarat": {
+    "id": "PLN dan ESDM membuka data jam demi jam dan daya tampung gardu.",
+    "en": "PLN and the ministry release hourly data and substation hosting capacity."
+   },
+   "siapa": {
+    "id": "Kampus, BRIN, PLN, ESDM.",
+    "en": "Universities, the national research agency, PLN, energy ministry."
+   },
+   "sumber": [
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Angin dan surya besar diseimbangkan air",
+    "en": "Large wind and solar balanced by hydro"
+   },
+   "di_uruguay": {
+    "id": "Angin pernah mencapai sekitar 40 persen listrik (2020) dan 28 persen pada 2025, diseimbangkan tenaga air, biomassa, pembangkit fosil cadangan, dan pertukaran dengan negara tetangga, tanpa baterai besar.",
+    "en": "Wind once reached about 40 percent of electricity (2020) and 28 percent in 2025, balanced by hydro, biomass, standby fossil plants and trade with neighbours, without large batteries."
+   },
+   "di_indonesia": {
+    "id": "Campuran per pulau: surya dengan baterai, tenaga air dan PLTA pompa, panas bumi, angin di lokasi yang terbukti, ditambah interkoneksi.",
+    "en": "A mix per island: solar with batteries, hydro and pumped hydro, geothermal, wind where proven, plus interconnection."
+   },
+   "bisa_ditiru": 2,
+   "syarat": {
+    "id": "Transmisi dan penyimpanan dibangun sejalan dengan pembangkit, dengan studi keandalan per sistem.",
+    "en": "Transmission and storage are built in step with generation, with reliability studies per system."
+   },
+   "siapa": {
+    "id": "PLN, ESDM, pengembang.",
+    "en": "PLN, energy ministry, developers."
+   },
+   "sumber": [
+    "t1",
+    "t2",
+    "t5",
+    "t9",
+    "t30"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Industri dan lapangan kerja lokal sejak awal",
+    "en": "Local industry and jobs from the start"
+   },
+   "di_uruguay": {
+    "id": "Lelang dikaitkan dengan pekerja, bahan, dan infrastruktur lokal. Kajian mengutip sekitar 50 ribu pekerjaan, tetapi metodenya tidak ditemukan; perkiraan resmi 2020 hanya 4.231 pekerjaan di sektor energi terbarukan.",
+    "en": "Auctions were tied to local workers, materials and infrastructure. A study cites about 50 thousand jobs, but no method was found; an official 2020 estimate counts only 4,231 jobs in renewable energy."
+   },
+   "di_indonesia": {
+    "id": "Volume pesanan multi-tahun supaya pabrik modul, baterai, dan kabel berani berinvestasi, dengan syarat kandungan lokal yang stabil.",
+    "en": "Multi year order volumes so module, battery and cable factories dare to invest, with stable local content rules."
+   },
+   "bisa_ditiru": 3,
+   "syarat": {
+    "id": "Syarat kandungan lokal tidak menghambat pembiayaan, dan pelatihan disiapkan sebelum konstruksi.",
+    "en": "Local content rules do not block finance, and training is ready before construction."
+   },
+   "siapa": {
+    "id": "Kementerian Perindustrian, ESDM, Kementerian Ketenagakerjaan, swasta.",
+    "en": "Industry ministry, energy ministry, manpower ministry, private firms."
+   },
+   "sumber": [
+    "t2",
+    "t9",
+    "t14",
+    "t35"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rundingan dengan serikat pekerja",
+    "en": "Negotiation with unions"
+   },
+   "di_uruguay": {
+    "id": "Penutupan pembangkit dirundingkan dengan serikat; dipakai pensiun dini dan pelatihan ulang. Serikat tetap mengkritik porsi swasta.",
+    "en": "Plant closures were negotiated with unions, using early retirement and retraining. Unions still criticised the private share."
+   },
+   "di_indonesia": {
+    "id": "Perjanjian transisi per PLTU dan per daerah tambang, disepakati sebelum jadwal penutupan diumumkan.",
+    "en": "A transition agreement per coal plant and mining area, agreed before closure dates are announced."
+   },
+   "bisa_ditiru": 3,
+   "syarat": {
+    "id": "Data pekerja langsung, kontraktor, dan informal tersedia serta dana perlindungan tersedia.",
+    "en": "Data on direct, contractor and informal workers exists and protection is funded."
+   },
+   "siapa": {
+    "id": "Kementerian Ketenagakerjaan, PLN, pemilik pembangkit dan tambang, serikat pekerja, pemda.",
+    "en": "Manpower ministry, PLN, plant and mine owners, unions, local government."
+   },
+   "sumber": [
+    "t2",
+    "t3",
+    "t4",
+    "t24"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Manfaat bagi pemilik lahan",
+    "en": "Benefits for landholders"
+   },
+   "di_uruguay": {
+    "id": "Peternak bisa menyewakan lahan untuk turbin sambil tetap menggembala.",
+    "en": "Cattle farmers could host turbines while still grazing."
+   },
+   "di_indonesia": {
+    "id": "Sewa lahan sebagai pilihan baku, lahan ganda (surya terapung, atap, lahan terdegradasi), dan saham atau bagi hasil bagi desa dan masyarakat adat.",
+    "en": "Land leasing as the default, dual use (floating solar, rooftops, degraded land), and equity or revenue shares for villages and indigenous peoples."
+   },
+   "bisa_ditiru": 3,
+   "syarat": {
+    "id": "Persetujuan atas dasar informasi awal tanpa paksaan, status tanah jelas, dan saluran keberatan yang independen.",
+    "en": "Free, prior and informed consent, clear land status and an independent grievance channel."
+   },
+   "siapa": {
+    "id": "ATR/BPN, pemda, pengembang, masyarakat.",
+    "en": "Land agency, local government, developers, communities."
+   },
+   "sumber": [
+    "t2",
+    "t28"
+   ]
+  }
+ ],
+ "pihak": [
+  {
+   "id": "presiden-dpr",
+   "nama": {
+    "id": "Presiden dan DPR",
+    "en": "President and parliament"
+   },
+   "kepentingan": {
+    "id": "Swasembada energi, pertumbuhan, dan kendali negara.",
+    "en": "Energy self sufficiency, growth and state control."
+   },
+   "kekhawatiran": {
+    "id": "Beban fiskal, pemadaman, dan dominasi asing.",
+    "en": "Fiscal burden, blackouts and foreign dominance."
+   },
+   "pengaruh": 5,
+   "dukungan": 4,
+   "alasan": {
+    "id": "Presiden meluncurkan PLTS 100 GWp, tetapi puncak emisi ditetapkan 2035 dan RUU energi terbarukan belum disahkan.",
+    "en": "The President launched the 100 GWp solar programme, but the emissions peak is set at 2035 and the renewable energy bill is not passed."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Terbitkan Perpres PLTS 100 GWp dan selesaikan revisi Perpres 112.",
+      "en": "Issue the 100 GWp solar regulation and finish revising PR 112."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Sepakati naskah kesepakatan energi lintas fraksi.",
+      "en": "Agree a cross faction energy pact."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Sahkan RUU Energi Baru dan Energi Terbarukan serta revisi UU Ketenagalistrikan.",
+      "en": "Pass the New and Renewable Energy bill and the electricity law revision."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Tinjau sasaran tiap lima tahun lewat persetujuan Kebijakan Energi Nasional.",
+      "en": "Review targets every five years through approval of the National Energy Policy."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Tawarkan sebagai agenda kedaulatan dan penghematan APBN, dengan hasil yang terlihat di daerah pemilihan.",
+    "en": "Frame it as a sovereignty and budget saving agenda with visible results in constituencies."
+   },
+   "sumber": [
+    "t7",
+    "t11",
+    "t12",
+    "t14"
+   ]
+  },
+  {
+   "id": "esdm",
+   "nama": {
+    "id": "Kementerian ESDM",
+    "en": "Energy and Mineral Resources Ministry"
+   },
+   "kepentingan": {
+    "id": "Pasokan andal, sasaran bauran, dan investasi.",
+    "en": "Reliable supply, mix targets and investment."
+   },
+   "kekhawatiran": {
+    "id": "Jaringan tidak siap, harga, dan konflik antaraturan.",
+    "en": "An unready grid, prices and clashing rules."
+   },
+   "pengaruh": 5,
+   "dukungan": 4,
+   "alasan": {
+    "id": "Sedang menyusun Perpres surya dan revisi Perpres 112, sambil tetap merencanakan pembangkit fosil baru.",
+    "en": "Drafting the solar regulation and revising PR 112 while still planning new fossil plants."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Sahkan revisi RUPTL dengan peta daya tampung per sistem.",
+      "en": "Approve the revised PLN plan with hosting capacity maps."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Terbitkan kalender lelang multi-tahun.",
+      "en": "Publish a multi year auction calendar."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Terbitkan aturan penyimpanan, jasa jaringan, dan tarif transmisi.",
+      "en": "Issue rules for storage, grid services and transmission tariffs."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Kelola urutan penutupan PLTU dalam rencana resmi.",
+      "en": "Manage the coal retirement order in the official plan."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Beri dasbor capaian terbuka dan tim lintas kementerian untuk izin dan lahan.",
+    "en": "Provide a public progress dashboard and a cross ministry team for permits and land."
+   },
+   "sumber": [
+    "t9",
+    "t14"
+   ]
+  },
+  {
+   "id": "keuangan",
+   "nama": {
+    "id": "Kementerian Keuangan",
+    "en": "Finance Ministry"
+   },
+   "kepentingan": {
+    "id": "Defisit terkendali dan subsidi turun.",
+    "en": "A contained deficit and lower subsidies."
+   },
+   "kekhawatiran": {
+    "id": "Jaminan yang menjadi utang tersembunyi dan biaya penutupan PLTU.",
+    "en": "Guarantees turning into hidden debt and coal closure costs."
+   },
+   "pengaruh": 5,
+   "dukungan": 3,
+   "alasan": {
+    "id": "Penghematan subsidi menarik, tetapi ruang fiskal sempit dan peringkat negara berprospek negatif.",
+    "en": "Subsidy savings are attractive, but fiscal space is tight and the sovereign outlook is negative."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Hitung penghematan subsidi per proyek pengganti diesel dan gas.",
+      "en": "Calculate subsidy savings per diesel and gas replacement project."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Sediakan penjaminan dan pendanaan campuran dengan batas risiko yang diumumkan.",
+      "en": "Offer guarantees and blended finance with published risk caps."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Terbitkan aturan dukungan fiskal pensiun PLTU.",
+      "en": "Issue fiscal support rules for coal retirement."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Alihkan subsidi ke bantuan tepat sasaran secara bertahap.",
+      "en": "Shift subsidies gradually to targeted support."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Bawa angka arus kas APBN lima dan sepuluh tahun, bukan hanya angka emisi.",
+    "en": "Bring five and ten year budget cash flows, not only emission figures."
+   },
+   "sumber": [
+    "t8",
+    "t15",
+    "t16",
+    "t32"
+   ]
+  },
+  {
+   "id": "pln",
+   "nama": {
+    "id": "PLN",
+    "en": "PLN"
+   },
+   "kepentingan": {
+    "id": "Keandalan, keuangan sehat, dan peran pengendali sistem.",
+    "en": "Reliability, sound finances and the system operator role."
+   },
+   "kekhawatiran": {
+    "id": "Kelebihan pasokan, ambil atau bayar, dan pelanggan besar pergi.",
+    "en": "Oversupply, take or pay and large customers leaving."
+   },
+   "pengaruh": 5,
+   "dukungan": 3,
+   "alasan": {
+    "id": "Mendorong surya dan baterai untuk menekan biaya, tetapi terikat kontrak PLTU.",
+    "en": "It pushes solar and batteries to cut costs but is bound by coal contracts."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Ganti diesel di sistem terpencil dengan surya dan baterai lewat lelang.",
+      "en": "Replace remote diesel with solar and batteries through auctions."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Buka data beban dan daya tampung jaringan.",
+      "en": "Open load and grid capacity data."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Rundingkan ulang jadwal dan fleksibilitas kontrak pembangkit fosil.",
+      "en": "Renegotiate timing and flexibility of fossil power contracts."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Operasikan sistem dengan porsi surya dan angin tinggi.",
+      "en": "Run systems with high solar and wind shares."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Jamin PLN tetap pemegang jaringan dan dibayar untuk transisi, seperti peran UTE.",
+    "en": "Assure PLN keeps the grid and is paid for the transition, as UTE was."
+   },
+   "sumber": [
+    "t2",
+    "t16",
+    "t17"
+   ]
+  },
+  {
+   "id": "danantara",
+   "nama": {
+    "id": "Danantara",
+    "en": "Danantara"
+   },
+   "kepentingan": {
+    "id": "Imbal hasil dan hilirisasi.",
+    "en": "Returns and downstream industry."
+   },
+   "kekhawatiran": {
+    "id": "Proyek tidak layak dan risiko tata kelola.",
+    "en": "Unviable projects and governance risk."
+   },
+   "pengaruh": 4,
+   "dukungan": 4,
+   "alasan": {
+    "id": "Disebut dalam rancangan program PLTS 100 GWp sebagai pihak yang dapat membantu pembiayaan.",
+    "en": "Named in the drafting of the 100 GWp solar programme as a possible source of finance."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Terbitkan kriteria investasi dan portofolio energi.",
+      "en": "Publish investment criteria and the energy portfolio."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Ikut modal pada transmisi, penyimpanan, dan pabrik komponen.",
+      "en": "Take equity in transmission, storage and component factories."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Daur ulang modal ke proyek baru setelah proyek matang.",
+      "en": "Recycle capital into new projects once assets mature."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Tawarkan proyek yang sudah siap lahan, sambungan, dan kontraknya.",
+    "en": "Offer projects with land, connection and contracts ready."
+   },
+   "sumber": [
+    "t33"
+   ]
+  },
+  {
+   "id": "pemda",
+   "nama": {
+    "id": "Pemerintah daerah",
+    "en": "Regional governments"
+   },
+   "kepentingan": {
+    "id": "Pendapatan, lapangan kerja, dan listrik andal.",
+    "en": "Revenue, jobs and reliable power."
+   },
+   "kekhawatiran": {
+    "id": "Kehilangan pendapatan batu bara dan konflik lahan.",
+    "en": "Loss of coal revenue and land conflict."
+   },
+   "pengaruh": 3,
+   "dukungan": 3,
+   "alasan": {
+    "id": "Daerah berpotensi terbarukan diuntungkan, daerah batu bara menanggung risiko.",
+    "en": "Regions with renewable potential gain while coal regions carry risk."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Masukkan proyek dan lahan ke tata ruang dan rencana energi daerah.",
+      "en": "Put projects and land into spatial and regional energy plans."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Susun rencana diversifikasi ekonomi daerah batu bara.",
+      "en": "Draw up diversification plans for coal regions."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Kelola dana transisi daerah secara terbuka.",
+      "en": "Manage regional transition funds openly."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Berikan bagian manfaat yang jelas dan pendanaan diversifikasi.",
+    "en": "Give a clear share of benefits and funding for diversification."
+   },
+   "sumber": [
+    "t8",
+    "t25"
+   ]
+  },
+  {
+   "id": "swasta-pengembang",
+   "nama": {
+    "id": "Pengembang swasta",
+    "en": "Private developers"
+   },
+   "kepentingan": {
+    "id": "Proyek yang layak dibiayai dan jadwal pasti.",
+    "en": "Bankable projects and firm schedules."
+   },
+   "kekhawatiran": {
+    "id": "Harga dibatasi, proses lama, dan risiko dibebankan ke pengembang.",
+    "en": "Capped prices, slow process and risk pushed onto developers."
+   },
+   "pengaruh": 3,
+   "dukungan": 5,
+   "alasan": {
+    "id": "Rencana PLN menyediakan 73 persen kapasitas baru untuk mereka.",
+    "en": "The PLN plan reserves 73 percent of new capacity for them."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Siapkan daftar proyek siap lelang dan mitra lokal.",
+      "en": "Prepare auction ready projects and local partners."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Bangun surya, angin, air, dan penyimpanan hasil lelang.",
+      "en": "Build auctioned solar, wind, hydro and storage."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Latih dan rekrut tenaga lokal.",
+      "en": "Train and hire local workers."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Berinvestasi di rantai pasok dalam negeri.",
+      "en": "Invest in domestic supply chains."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Kepastian kalender lelang dan kontrak baku lebih penting daripada insentif sesaat.",
+    "en": "A firm auction calendar and standard contracts matter more than one off incentives."
+   },
+   "sumber": [
+    "t8",
+    "t9"
+   ]
+  },
+  {
+   "id": "industri-pembeli",
+   "nama": {
+    "id": "Industri pembeli listrik",
+    "en": "Industrial power buyers"
+   },
+   "kepentingan": {
+    "id": "Listrik murah, andal, dan bersih untuk pasar ekspor.",
+    "en": "Cheap, reliable and clean power for export markets."
+   },
+   "kekhawatiran": {
+    "id": "Tarif naik dan tidak bisa membeli energi terbarukan langsung.",
+    "en": "Higher tariffs and no way to buy renewable power directly."
+   },
+   "pengaruh": 3,
+   "dukungan": 3,
+   "alasan": {
+    "id": "Sebagian butuh energi bersih, tetapi pemilik PLTU sendiri punya aset batu bara besar.",
+    "en": "Some need clean power, but captive plant owners hold large coal assets."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Daftarkan kebutuhan listrik bersih per kawasan.",
+      "en": "Register clean power demand per industrial estate."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Pasang surya atap dan teken paket listrik hijau dengan PLN.",
+      "en": "Install rooftop solar and sign green supply packages with PLN."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Ubah PLTU sendiri sesuai batas 2050.",
+      "en": "Convert captive coal plants in line with the 2050 limit."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Sediakan paket listrik hijau lewat jaringan PLN dengan sewa yang terbuka bila aturan mengizinkan.",
+    "en": "Offer green supply over the PLN grid with transparent fees where the rules allow."
+   },
+   "sumber": [
+    "t8",
+    "t12",
+    "t21"
+   ]
+  },
+  {
+   "id": "bank-investor",
+   "nama": {
+    "id": "Bank dan investor",
+    "en": "Banks and investors"
+   },
+   "kepentingan": {
+    "id": "Imbal hasil sesuai risiko dan tenor panjang.",
+    "en": "Risk matched returns and long tenor."
+   },
+   "kekhawatiran": {
+    "id": "Kurs, peraturan berubah, dan kemampuan bayar pembeli.",
+    "en": "Currency, rule changes and the buyer's ability to pay."
+   },
+   "pengaruh": 4,
+   "dukungan": 3,
+   "alasan": {
+    "id": "Minat ada, tetapi persetujuan dan pencairan jauh di bawah janji.",
+    "en": "Interest exists but approvals and disbursement lag pledges."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Sepakati kontrak baku yang bisa dibiayai.",
+      "en": "Agree a bankable standard contract."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Sediakan pinjaman rupiah bertenor panjang bersama lembaga negara.",
+      "en": "Offer long tenor rupiah loans with state institutions."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Danai transmisi dan penyimpanan dengan modal campuran.",
+      "en": "Fund transmission and storage with blended capital."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Biayai ulang proyek beroperasi lewat obligasi.",
+      "en": "Refinance operating projects with bonds."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Tunjukkan daftar proyek dengan status dan risiko yang diperbarui tiap triwulan.",
+    "en": "Show a project list with status and risks updated quarterly."
+   },
+   "sumber": [
+    "t2",
+    "t22",
+    "t23"
+   ]
+  },
+  {
+   "id": "serikat-pekerja",
+   "nama": {
+    "id": "Serikat pekerja",
+    "en": "Trade unions"
+   },
+   "kepentingan": {
+    "id": "Pekerjaan, keselamatan, dan peran negara di listrik.",
+    "en": "Jobs, safety and the state role in electricity."
+   },
+   "kekhawatiran": {
+    "id": "Pemutusan kerja, liberalisasi, dan beban PLN.",
+    "en": "Layoffs, liberalisation and burdens on PLN."
+   },
+   "pengaruh": 3,
+   "dukungan": 2,
+   "alasan": {
+    "id": "Serikat PLN menolak pemakaian bersama jaringan dan mengingatkan risiko kapasitas yang sudah dikontrak PLN menganggur; sikap ini bukan penolakan atas energi terbarukan.",
+    "en": "The PLN union opposes grid sharing and warns that capacity already contracted by PLN could sit idle; this is not rejection of renewable energy."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Ikut memetakan pekerja dan keterampilan.",
+      "en": "Help map workers and skills."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Rundingkan perjanjian transisi per pembangkit.",
+      "en": "Negotiate transition agreements per plant."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Awasi mutu penempatan ulang.",
+      "en": "Monitor the quality of redeployment."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Libatkan sejak awal, pertahankan jaringan di PLN, dan tulis jaminan pelatihan serta penghasilan.",
+    "en": "Involve them early, keep the grid with PLN, and put training and income guarantees in writing."
+   },
+   "sumber": [
+    "t4",
+    "t18",
+    "t24"
+   ]
+  },
+  {
+   "id": "masyarakat-koperasi",
+   "nama": {
+    "id": "Masyarakat dan koperasi desa",
+    "en": "Communities and village cooperatives"
+   },
+   "kepentingan": {
+    "id": "Listrik andal, tanah dan air terjaga, serta manfaat ekonomi.",
+    "en": "Reliable power, protected land and water, and economic benefit."
+   },
+   "kekhawatiran": {
+    "id": "Kehilangan lahan, sosialisasi formalitas, dan sistem desa mangkrak.",
+    "en": "Land loss, token consultation and abandoned village systems."
+   },
+   "pengaruh": 3,
+   "dukungan": 3,
+   "alasan": {
+    "id": "Desa tanpa listrik andal mendukung; sebagian warga sekitar panas bumi di Flores menolak.",
+    "en": "Villages lacking reliable power support it; some communities near geothermal sites in Flores oppose."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Susun kebutuhan listrik produktif desa.",
+      "en": "Define village productive power needs."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Kelola surya desa dengan model sesuai kemampuan, dimulai dari desa berdiesel.",
+      "en": "Run village solar with a model matched to capacity, starting with diesel villages."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Ikut memiliki saham atau bagi hasil proyek setempat.",
+      "en": "Hold equity or revenue shares in local projects."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Informasi risiko yang utuh, hak berkata tidak, dan manfaat yang tertulis.",
+    "en": "Full risk information, the right to say no, and written benefits."
+   },
+   "sumber": [
+    "t28",
+    "t29",
+    "t34"
+   ]
+  },
+  {
+   "id": "kampus",
+   "nama": {
+    "id": "Perguruan tinggi dan lembaga riset",
+    "en": "Universities and research bodies"
+   },
+   "kepentingan": {
+    "id": "Riset terpakai dan lulusan terserap.",
+    "en": "Applied research and employed graduates."
+   },
+   "kekhawatiran": {
+    "id": "Data tertutup dan dana riset tidak berlanjut.",
+    "en": "Closed data and unstable research funding."
+   },
+   "pengaruh": 2,
+   "dukungan": 5,
+   "alasan": {
+    "id": "Peran ini terbukti penting di Uruguay.",
+    "en": "This role proved important in Uruguay."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Bentuk konsorsium pemodelan per sistem.",
+      "en": "Form modelling consortia per system."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Buka program keahlian integrasi jaringan dan penyimpanan.",
+      "en": "Open programmes in grid integration and storage."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Terbitkan kajian tahunan capaian transisi.",
+      "en": "Publish an annual transition review."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Minta mereka menguji rencana secara terbuka, dengan data dan dana yang pasti.",
+    "en": "Ask them to stress test plans openly, with data and secure funding."
+   },
+   "sumber": [
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "asosiasi-meti",
+   "nama": {
+    "id": "METI dan asosiasi energi",
+    "en": "METI and energy associations"
+   },
+   "kepentingan": {
+    "id": "Iklim usaha energi terbarukan yang pasti.",
+    "en": "A predictable climate for renewable business."
+   },
+   "kekhawatiran": {
+    "id": "Aturan tertunda dan berubah.",
+    "en": "Delayed and shifting rules."
+   },
+   "pengaruh": 3,
+   "dukungan": 5,
+   "alasan": {
+    "id": "METI menyampaikan masukan RUU ke DPR pada September 2026.",
+    "en": "METI submitted input on the bill to parliament in September 2026."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Susun usulan pasal dan naskah kesepakatan bersama.",
+      "en": "Draft clause proposals and a joint pact text."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Jadi tuan rumah forum lintas pihak termasuk serikat dan masyarakat.",
+      "en": "Host a forum including unions and communities."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Terbitkan rapor capaian tiap tahun.",
+      "en": "Publish an annual scorecard."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Dorong sertifikasi dan standar mutu pekerja.",
+      "en": "Promote worker certification and quality standards."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Posisikan sebagai penghubung dengan data terbuka, bukan hanya suara pengembang.",
+    "en": "Act as a broker with open data, not only the voice of developers."
+   },
+   "sumber": [
+    "t12"
+   ]
+  },
+  {
+   "id": "mitra-luar",
+   "nama": {
+    "id": "Mitra internasional",
+    "en": "International partners"
+   },
+   "kepentingan": {
+    "id": "Penurunan emisi dan peluang investasi.",
+    "en": "Emission cuts and investment openings."
+   },
+   "kekhawatiran": {
+    "id": "Reformasi lambat dan proyek tidak siap.",
+    "en": "Slow reform and unready projects."
+   },
+   "pengaruh": 3,
+   "dukungan": 4,
+   "alasan": {
+    "id": "JETP menjanjikan US$21,4 miliar, baru US$3,92 miliar disetujui per 30 Juni 2026.",
+    "en": "JETP pledged US$21.4 billion; only US$3.92 billion was approved by 30 June 2026."
+   },
+   "tindakan": [
+    {
+     "isi": {
+      "id": "Umumkan angka pencairan per proyek.",
+      "en": "Publish disbursement per project."
+     },
+     "waktu": "2027"
+    },
+    {
+     "isi": {
+      "id": "Utamakan pinjaman lunak untuk transmisi dan penyimpanan.",
+      "en": "Prioritise concessional loans for transmission and storage."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Danai satu percontohan pensiun PLTU dengan perlindungan pekerja.",
+      "en": "Fund one coal retirement pilot with worker protection."
+     },
+     "waktu": "2028-2030"
+    },
+    {
+     "isi": {
+      "id": "Dukung bantuan teknis operasi sistem.",
+      "en": "Support technical assistance for system operation."
+     },
+     "waktu": "2031-2040"
+    }
+   ],
+   "cara_ajak": {
+    "id": "Selaraskan dengan prioritas nasional dan tawarkan proyek siap, bukan syarat baru yang panjang.",
+    "en": "Align with national priorities and offer ready projects, not long new conditions."
+   },
+   "sumber": [
+    "t22",
+    "t23"
+   ]
+  }
+ ],
+ "tahap": [
+  {
+   "nama": {
+    "id": "Sepakati aturan main",
+    "en": "Agree the rules"
+   },
+   "mulai": 2027,
+   "akhir": 2027,
+   "fokus": {
+    "id": "Kepastian hukum, data, dan proyek pertama.",
+    "en": "Legal certainty, data and first projects."
+   },
+   "langkah": [
+    {
+     "isi": {
+      "id": "Tandatangani kesepakatan energi lintas partai.",
+      "en": "Sign the cross party energy pact."
+     },
+     "siapa": {
+      "id": "Presiden dan DPR",
+      "en": "President and parliament"
+     }
+    },
+    {
+     "isi": {
+      "id": "Sahkan revisi RUPTL dan Perpres pengadaan.",
+      "en": "Approve the revised PLN plan and procurement regulations."
+     },
+     "siapa": {
+      "id": "ESDM dan PLN",
+      "en": "Ministry and PLN"
+     }
+    },
+    {
+     "isi": {
+      "id": "Terbitkan data daya tampung jaringan.",
+      "en": "Publish grid hosting capacity."
+     },
+     "siapa": {
+      "id": "PLN",
+      "en": "PLN"
+     }
+    },
+    {
+     "isi": {
+      "id": "Lelang baterai dan surya pengganti diesel.",
+      "en": "Auction batteries and diesel replacing solar."
+     },
+     "siapa": {
+      "id": "PLN dan ESDM",
+      "en": "PLN and ministry"
+     }
+    },
+    {
+     "isi": {
+      "id": "Petakan pekerja dan daerah batu bara.",
+      "en": "Map coal workers and regions."
+     },
+     "siapa": {
+      "id": "Kementerian Ketenagakerjaan dan pemda",
+      "en": "Manpower ministry and local government"
+     }
+    }
+   ],
+   "tanda_berhasil": {
+    "id": "Kalender lelang terbit dan kontrak baru ditandatangani tepat waktu.",
+    "en": "The auction calendar is out and new contracts are signed on time."
+   },
+   "gerbang": {
+    "id": "Lanjut bila revisi RUPTL sah, model kontrak disetujui pemberi pinjaman, dan jalur transmisi prioritas punya lahan.",
+    "en": "Proceed once the revised plan is approved, lenders accept the contract model, and priority lines have land."
+   }
+  },
+  {
+   "nama": {
+    "id": "Bangun besar dan kuatkan jaringan",
+    "en": "Build at scale and strengthen the grid"
+   },
+   "mulai": 2028,
+   "akhir": 2030,
+   "fokus": {
+    "id": "Lelang rutin, transmisi, penyimpanan, dan industri.",
+    "en": "Regular auctions, transmission, storage and industry."
+   },
+   "langkah": [
+    {
+     "isi": {
+      "id": "Jalankan lelang tahunan per sistem.",
+      "en": "Run annual auctions per system."
+     },
+     "siapa": {
+      "id": "PLN",
+      "en": "PLN"
+     }
+    },
+    {
+     "isi": {
+      "id": "Percepat transmisi dari sekitar 2.069 kms per tahun (2025 sampai 2026) menuju kebutuhan rencana sekitar 4.776 kms per tahun.",
+      "en": "Speed transmission from about 2,069 circuit km a year (2025 to 2026) towards the planned need of about 4,776 a year."
+     },
+     "siapa": {
+      "id": "PLN dan investor",
+      "en": "PLN and investors"
+     }
+    },
+    {
+     "isi": {
+      "id": "Bangun penyimpanan dan PLTA pompa.",
+      "en": "Build storage and pumped hydro."
+     },
+     "siapa": {
+      "id": "PLN dan pengembang",
+      "en": "PLN and developers"
+     }
+    },
+    {
+     "isi": {
+      "id": "Latih teknisi dan operator sistem.",
+      "en": "Train technicians and system operators."
+     },
+     "siapa": {
+      "id": "Kampus dan industri",
+      "en": "Universities and industry"
+     }
+    },
+    {
+     "isi": {
+      "id": "Uji satu pensiun PLTU dengan paket pekerja dan daerah.",
+      "en": "Pilot one coal retirement with a worker and region package."
+     },
+     "siapa": {
+      "id": "Kementerian Keuangan, PLN, mitra",
+      "en": "Finance ministry, PLN, partners"
+     }
+    }
+   ],
+   "tanda_berhasil": {
+    "id": "Bauran energi primer terbarukan dan energi baru 19 sampai 23 persen pada 2030 dan diesel terpencil berkurang tajam.",
+    "en": "New and renewable energy reaches 19 to 23 percent of primary energy in 2030 and remote diesel falls sharply."
+   },
+   "gerbang": {
+    "id": "Lanjut ke penutupan PLTU lebih luas bila cadangan dan keandalan tiap sistem lolos uji dan pengganti sudah beroperasi.",
+    "en": "Widen coal retirement only when reserves and reliability pass and replacements are operating."
+   }
+  },
+  {
+   "nama": {
+    "id": "Gantikan batu bara bertahap",
+    "en": "Replace coal step by step"
+   },
+   "mulai": 2031,
+   "akhir": 2034,
+   "fokus": {
+    "id": "Interkoneksi, fleksibilitas, dan penurunan jam operasi PLTU.",
+    "en": "Interconnection, flexibility and fewer coal running hours."
+   },
+   "langkah": [
+    {
+     "isi": {
+      "id": "Operasikan interkoneksi Sumatra dan Jawa.",
+      "en": "Commission the Sumatra to Java link."
+     },
+     "siapa": {
+      "id": "PLN",
+      "en": "PLN"
+     }
+    },
+    {
+     "isi": {
+      "id": "Ubah PLTU menjadi cadangan fleksibel sebelum ditutup.",
+      "en": "Turn coal plants into flexible reserve before closure."
+     },
+     "siapa": {
+      "id": "PLN dan pemilik pembangkit",
+      "en": "PLN and plant owners"
+     }
+    },
+    {
+     "isi": {
+      "id": "Tutup unit tua dan mahal lebih dulu sesuai kriteria resmi.",
+      "en": "Close old, costly units first under official criteria."
+     },
+     "siapa": {
+      "id": "ESDM",
+      "en": "Energy ministry"
+     }
+    },
+    {
+     "isi": {
+      "id": "Jalankan diversifikasi ekonomi daerah batu bara.",
+      "en": "Run diversification in coal regions."
+     },
+     "siapa": {
+      "id": "Pemda dan pusat",
+      "en": "Regional and central government"
+     }
+    }
+   ],
+   "tanda_berhasil": {
+    "id": "Jam operasi PLTU turun tanpa pemadaman tambahan dan subsidi per kWh turun.",
+    "en": "Coal running hours fall without extra blackouts and subsidy per kWh falls."
+   },
+   "gerbang": {
+    "id": "Lanjut bila indikator pekerja terserap dan keandalan tiap sistem terpenuhi.",
+    "en": "Proceed once worker placement and reliability indicators are met."
+   }
+  },
+  {
+   "nama": {
+    "id": "Menuju sistem rendah emisi",
+    "en": "Towards a low emission system"
+   },
+   "mulai": 2035,
+   "akhir": 2040,
+   "fokus": {
+    "id": "Emisi turun setelah puncak 2035, listrik untuk transportasi dan industri.",
+    "en": "Emissions fall after the 2035 peak, electricity for transport and industry."
+   },
+   "langkah": [
+    {
+     "isi": {
+      "id": "Perluas penyimpanan jangka panjang dan respons permintaan.",
+      "en": "Expand long duration storage and demand response."
+     },
+     "siapa": {
+      "id": "PLN dan industri",
+      "en": "PLN and industry"
+     }
+    },
+    {
+     "isi": {
+      "id": "Elektrifikasi transportasi dan panas industri.",
+      "en": "Electrify transport and industrial heat."
+     },
+     "siapa": {
+      "id": "Kementerian dan swasta",
+      "en": "Ministries and private firms"
+     }
+    },
+    {
+     "isi": {
+      "id": "Perbarui kesepakatan dengan sasaran 2050.",
+      "en": "Renew the pact with 2050 targets."
+     },
+     "siapa": {
+      "id": "Presiden dan DPR",
+      "en": "President and parliament"
+     }
+    },
+    {
+     "isi": {
+      "id": "Selesaikan rencana akhir PLTU industri sebelum 2050.",
+      "en": "Settle end plans for captive coal plants before 2050."
+     },
+     "siapa": {
+      "id": "ESDM dan industri",
+      "en": "Ministry and industry"
+     }
+    }
+   ],
+   "tanda_berhasil": {
+    "id": "Bauran energi primer terbarukan dan energi baru 36 sampai 40 persen pada 2040 atau lebih tinggi.",
+    "en": "New and renewable energy reaches 36 to 40 percent of primary energy in 2040 or more."
+   },
+   "gerbang": {
+    "id": "Sasaran energi baru dan terbarukan 70 sampai 72 persen pada 2060 ditinjau ulang dengan data biaya dan keandalan terbaru.",
+    "en": "The 70 to 72 percent new and renewable energy target for 2060 is reviewed with fresh cost and reliability data."
+   }
+  }
+ ],
+ "aturan": [
+  {
+   "nama": {
+    "id": "RUU Energi Baru dan Energi Terbarukan",
+    "en": "New and Renewable Energy bill"
+   },
+   "ubah": {
+    "id": "Sahkan dengan sasaran terukur, dana transisi, dan perlindungan masyarakat.",
+    "en": "Pass it with measurable targets, a transition fund and community safeguards."
+   },
+   "mengapa": {
+    "id": "Belum disahkan; DPR mendahulukan RUU Migas. Kementerian ESDM menyatakan pemakaian bersama jaringan tidak dibahas dalam rancangan ini.",
+    "en": "Not passed; parliament put the oil and gas bill first. The energy ministry says grid sharing is not part of this bill."
+   },
+   "sumber": [
+    "t12",
+    "t13",
+    "t14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perpres 112/2022",
+    "en": "Presidential Regulation 112/2022"
+   },
+   "ubah": {
+    "id": "Selesaikan revisi: jadwal lelang mengikat, harga hasil persaingan, penyimpanan sebagai jasa tersendiri, dan pembagian risiko yang adil.",
+    "en": "Finish the revision: binding auction timelines, competitive prices, storage as a separate service and fair risk sharing."
+   },
+   "mengapa": {
+    "id": "Aturan sekarang memakai harga patokan tertinggi dan negosiasi; revisi masih diharmonisasi.",
+    "en": "The current rule uses ceiling prices and negotiation; the revision is still being harmonised."
+   },
+   "sumber": [
+    "t8",
+    "t14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pengecualian dan penutupan PLTU",
+    "en": "Coal exemptions and retirement"
+   },
+   "ubah": {
+    "id": "Perketat pengecualian PLTU industri, terbitkan peta jalan berurutan beserta aturan dukungan fiskal.",
+    "en": "Tighten the captive coal exemption and publish a sequenced roadmap with fiscal support rules."
+   },
+   "mengapa": {
+    "id": "Pasal 3 melarang PLTU baru, kecuali yang sudah masuk RUPTL sebelumnya atau yang terpadu dengan industri atau proyek strategis nasional, dengan syarat memangkas emisi 35 persen dalam 10 tahun dan beroperasi paling lama sampai 2050.",
+    "en": "Article 3 bans new coal plants except those already in the PLN plan, or those integrated with industry or national strategic projects that cut emissions 35 percent within 10 years and run no later than 2050."
+   },
+   "sumber": [
+    "t8",
+    "t21"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kontrak ambil atau bayar",
+    "en": "Take or pay contracts"
+   },
+   "ubah": {
+    "id": "Rundingkan penundaan operasi, fleksibilitas jam operasi, atau pembiayaan ulang dengan imbalan yang sah; hindari pola sama pada kontrak baru.",
+    "en": "Negotiate delayed start, flexible running or refinancing with lawful compensation; avoid the pattern in new contracts."
+   },
+   "mengapa": {
+    "id": "Kewajiban bayar membuat energi terbarukan sulit masuk saat pasokan berlebih.",
+    "en": "Payment obligations block renewables where supply is surplus."
+   },
+   "sumber": [
+    "t9",
+    "t17"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rencana ketenagalistrikan dan peran DPR",
+    "en": "Electricity plan and the role of parliament"
+   },
+   "ubah": {
+    "id": "Selaraskan RUKN, RUPTL, dan program surya, lalu pakai pertimbangan DPR atas RUKN dan persetujuan DPR atas Kebijakan Energi Nasional untuk memperbarui kesepakatan.",
+    "en": "Align the national plan, PLN plan and solar programme, and use parliament's consideration of the national plan and approval of the National Energy Policy to renew the pact."
+   },
+   "mengapa": {
+    "id": "Mahkamah Konstitusi mensyaratkan pertimbangan DPR dalam penyusunan RUKN, dan RUPTL berlaku belum memuat program 100 GWp.",
+    "en": "The Constitutional Court requires parliament's consideration in drafting the national plan, and the current PLN plan does not include the 100 GWp programme."
+   },
+   "sumber": [
+    "t11",
+    "t14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Transmisi dan akses jaringan",
+    "en": "Transmission and grid access"
+   },
+   "ubah": {
+    "id": "Buat tarif jasa transmisi dan model pendanaan swasta yang tetap dalam penguasaan negara. Jangan bergantung pada sewa jaringan oleh pihak lain, karena saat ini ditolak pemerintah.",
+    "en": "Create transmission service tariffs and private funding models under state control. Do not rely on third party use of the grid, which the government currently rejects."
+   },
+   "mengapa": {
+    "id": "Dana transmisi jauh di bawah kebutuhan, dan putusan MK membatasi pemisahan usaha.",
+    "en": "Transmission funding is far below need, and the court limits unbundling."
+   },
+   "sumber": [
+    "t11",
+    "t13",
+    "t23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Tarif dan subsidi",
+    "en": "Tariffs and subsidies"
+   },
+   "ubah": {
+    "id": "Ubah bertahap ke subsidi tepat sasaran, dengan perlindungan pelanggan miskin sebelum ada penyesuaian tarif.",
+    "en": "Move gradually to targeted subsidies, with poor customers protected before any tariff change."
+   },
+   "mengapa": {
+    "id": "Beban subsidi dan kompensasi terus naik.",
+    "en": "The subsidy and compensation burden keeps rising."
+   },
+   "sumber": [
+    "t15",
+    "t16"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perizinan, lahan, dan persetujuan masyarakat",
+    "en": "Permits, land and community consent"
+   },
+   "ubah": {
+    "id": "Satu pintu dengan batas waktu, lahan siap sebelum lelang, dan persetujuan atas dasar informasi awal tanpa paksaan yang tertulis dalam aturan.",
+    "en": "One window with deadlines, land ready before bidding, and free, prior and informed consent written into rules."
+   },
+   "mengapa": {
+    "id": "Izin lintas instansi lambat dan sosialisasi formalitas memicu penolakan.",
+    "en": "Cross agency permits are slow and token consultation triggers opposition."
+   },
+   "sumber": [
+    "t14",
+    "t28"
+   ]
+  }
+ ],
+ "kesepakatan": {
+  "judul": {
+   "id": "Rancangan kesepakatan energi lintas partai",
+   "en": "Draft cross party energy pact"
+  },
+  "pembuka": {
+   "id": "Usulan peneliti, bukan dokumen resmi. Berlaku lintas masa pemerintahan sampai 2040 dan ditinjau tiap lima tahun.",
+   "en": "A researcher's proposal, not an official document. It spans governments to 2040 and is reviewed every five years."
+  },
+  "butir": [
+   {
+    "id": "Listrik andal dan terjangkau dari sumber dalam negeri adalah tujuan bersama; energi terbarukan adalah jalan utamanya.",
+    "en": "Reliable, affordable power from domestic sources is the shared goal; renewable energy is the main route."
+   },
+   {
+    "id": "Sasaran minimal mengikuti Kebijakan Energi Nasional, tidak diturunkan tanpa persetujuan DPR dan alasan yang diumumkan.",
+    "en": "Minimum targets follow the National Energy Policy and are not lowered without parliamentary approval and published reasons."
+   },
+   {
+    "id": "Negara tetap mengendalikan sistem lewat PLN; pembangkit baru dipilih lewat lelang terbuka bagi BUMN, swasta, daerah, dan koperasi.",
+    "en": "The state keeps control of the system through PLN; new plants are chosen by open auction for state firms, private firms, regions and cooperatives."
+   },
+   {
+    "id": "Kontrak yang sah dihormati; perubahan dilakukan lewat perundingan, bukan sepihak.",
+    "en": "Lawful contracts are honoured; changes come through negotiation, not unilaterally."
+   },
+   {
+    "id": "Tidak ada PLTU ditutup sebelum listrik pengganti, jaringan, dan paket pekerja siap.",
+    "en": "No coal plant closes before replacement power, grid and the worker package are ready."
+   },
+   {
+    "id": "Pelanggan miskin dilindungi dan penghematan dilaporkan terbuka.",
+    "en": "Poor customers are protected and savings are reported openly."
+   },
+   {
+    "id": "Masyarakat adat dan warga terdampak berhak atas informasi utuh, persetujuan, dan bagian manfaat.",
+    "en": "Indigenous peoples and affected residents have the right to full information, consent and a share of benefits."
+   },
+   {
+    "id": "Data sistem dibuka dan satu laporan capaian disampaikan ke DPR tiap tahun.",
+    "en": "System data is opened and one progress report goes to parliament each year."
+   }
+  ]
+ },
+ "adil": [
+  {
+   "kelompok": {
+    "id": "Pekerja tambang dan PLTU",
+    "en": "Coal mine and power plant workers"
+   },
+   "dampak": {
+    "id": "Puluhan ribu pekerjaan terancam oleh pensiun PLTU; tambang juga terpukul saat produksi dipangkas. Perhimpunan ahli pertambangan (Perhapi) memperkirakan sekitar 500 pekerja terancam tiap pemangkasan 1 juta ton; ini perkiraan pihak berkepentingan, bukan data resmi.",
+    "en": "Tens of thousands of jobs are at risk from coal plant retirement; mines suffer too when output is cut. The mining experts association (Perhapi) estimates about 500 workers at risk per million tonnes cut; this is an interested party estimate, not official data."
+   },
+   "perlindungan": {
+    "id": "Pendataan termasuk pekerja kontrak, pelatihan berbayar sebelum penutupan, jembatan penghasilan, pensiun dini sukarela, dan prioritas rekrutmen proyek baru.",
+    "en": "A register including contract workers, paid training before closure, income bridging, voluntary early retirement and hiring priority in new projects."
+   },
+   "sumber": [
+    "t24",
+    "t26"
+   ]
+  },
+  {
+   "kelompok": {
+    "id": "Daerah penghasil batu bara",
+    "en": "Coal producing regions"
+   },
+   "dampak": {
+    "id": "Produksi 790 juta ton pada 2025, 514 juta ton diekspor. Pendapatan daerah rentan terhadap permintaan luar negeri bahkan tanpa transisi di dalam negeri.",
+    "en": "Output was 790 million tonnes in 2025, 514 million exported. Regional income is exposed to foreign demand even without a domestic transition."
+   },
+   "perlindungan": {
+    "id": "Rencana diversifikasi sejak sekarang, dana transisi daerah, dan penempatan pabrik serta proyek energi terbarukan di wilayah tersebut.",
+    "en": "Start diversification plans now, create regional transition funds, and site factories and renewable projects there."
+   },
+   "sumber": [
+    "t25"
+   ]
+  },
+  {
+   "kelompok": {
+    "id": "Pelanggan miskin",
+    "en": "Low income customers"
+   },
+   "dampak": {
+    "id": "Penyesuaian tarif atau pengalihan subsidi bisa langsung terasa. Usulan subsidi 2027 mencakup 45,91 juta pelanggan.",
+    "en": "Tariff or subsidy changes could hit directly. The 2027 subsidy proposal covers 45.91 million customers."
+   },
+   "perlindungan": {
+    "id": "Bantuan berbasis data rumah tangga, uji coba sebelum berlaku nasional, saluran sanggah, dan listrik desa andal 24 jam.",
+    "en": "Household data based support, trials before national roll out, an appeal channel and reliable 24 hour village power."
+   },
+   "sumber": [
+    "t9",
+    "t15"
+   ]
+  },
+  {
+   "kelompok": {
+    "id": "Masyarakat adat dan warga sekitar proyek",
+    "en": "Indigenous peoples and neighbouring residents"
+   },
+   "dampak": {
+    "id": "Panas bumi, tenaga air, dan lahan surya bisa mengenai tanah, mata air, dan ruang hidup. Di Flores warga mempersoalkan informasi yang tidak utuh.",
+    "en": "Geothermal, hydro and solar land can affect land, springs and living space. In Flores residents say information was incomplete."
+   },
+   "perlindungan": {
+    "id": "Persetujuan atas dasar informasi awal tanpa paksaan, kajian dampak terbuka, hak menolak, pemantauan air oleh pihak independen, dan bagi hasil.",
+    "en": "Free, prior and informed consent, open impact studies, the right to refuse, independent water monitoring and revenue sharing."
+   },
+   "sumber": [
+    "t28"
+   ]
+  }
+ ],
+ "kritik": [
+  {
+   "kritik": {
+    "id": "Uruguay terlalu kecil untuk dibandingkan.",
+    "en": "Uruguay is too small to compare."
+   },
+   "jawaban": {
+    "id": "Benar untuk skala dan teknik. Yang bisa dipinjam adalah cara memutuskan, membeli, dan merundingkan, lalu diterapkan per sistem pulau.",
+    "en": "True for scale and engineering. What can be borrowed is how to decide, buy and negotiate, applied per island system."
+   },
+   "sumber": [
+    "t2",
+    "t5"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Uruguay berhasil karena tenaga airnya.",
+    "en": "Uruguay succeeded because of its hydro."
+   },
+   "jawaban": {
+    "id": "Sebagian besar benar. Indonesia harus membiayai penyeimbang lewat baterai, PLTA pompa, dan interkoneksi, sehingga biayanya tidak boleh disembunyikan.",
+    "en": "Largely true. Indonesia must pay for balancing through batteries, pumped hydro and interconnection, and that cost must not be hidden."
+   },
+   "sumber": [
+    "t1",
+    "t5"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Kontrak panjang dengan swasta hanya mengulang masalah ambil atau bayar.",
+    "en": "Long private contracts just repeat the take or pay problem."
+   },
+   "jawaban": {
+    "id": "Risikonya nyata; UTE pun membayar listrik angin yang tidak terpakai. Bedanya harus pada volume sesuai kebutuhan, lelang bertahap, dan pembagian risiko pemangkasan.",
+    "en": "The risk is real; UTE also paid for unused wind power. The difference must be volumes matched to need, staged auctions and shared curtailment risk."
+   },
+   "sumber": [
+    "t3",
+    "t17"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Ini privatisasi listrik terselubung.",
+    "en": "This is privatisation by stealth."
+   },
+   "jawaban": {
+    "id": "Di Uruguay serikat pekerja memang menyebutnya begitu. Jaringan tetap di perusahaan negara, tetapi sebagian pendapatan pembangkitan pindah ke swasta. Indonesia perlu menyatakan porsi itu terbuka dan memberi ruang bagi PLN, daerah, dan koperasi.",
+    "en": "In Uruguay the union did call it that. The grid stayed with the state utility, but part of generation income went private. Indonesia should state that share openly and keep room for PLN, regions and cooperatives."
+   },
+   "sumber": [
+    "t3",
+    "t9"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Energi terbarukan akan menurunkan tagihan listrik.",
+    "en": "Renewables will lower electricity bills."
+   },
+   "jawaban": {
+    "id": "Belum tentu. Di Uruguay harga stabil tetapi tetap dikeluhkan tinggi. Di Indonesia manfaat pertama kemungkinan berupa subsidi yang lebih ringan.",
+    "en": "Not necessarily. In Uruguay prices were stable but still criticised as high. In Indonesia the first gain is likely a lighter subsidy bill."
+   },
+   "sumber": [
+    "t2",
+    "t3",
+    "t15"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Surya dan angin membuat listrik tidak andal.",
+    "en": "Solar and wind make power unreliable."
+   },
+   "jawaban": {
+    "id": "Uruguay menunjukkan porsi angin tinggi bisa dikelola bila ada penyeimbang. Indonesia juga padam dengan sistem yang didominasi batu bara. Jawabannya studi per sistem, cadangan, dan jaringan, bukan asumsi.",
+    "en": "Uruguay shows a high wind share can be managed with balancing. Indonesia has blackouts with a coal dominated system too. The answer is study per system, reserves and grid, not assumption."
+   },
+   "sumber": [
+    "t2",
+    "t19"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Kita punya batu bara, mengapa ditinggalkan?",
+    "en": "We have coal, why leave it?"
+   },
+   "jawaban": {
+    "id": "Batu bara menopang pendapatan dan pekerjaan, itu alasan sah untuk bertahap. Namun ada biaya kesehatan (perkiraan kajian US$7,4 miliar per tahun) dan risiko pasar ekspor.",
+    "en": "Coal supports income and jobs, a valid reason to phase gradually. But it carries health costs (a study estimates US$7.4 billion a year) and export market risk."
+   },
+   "sumber": [
+    "t25",
+    "t27"
+   ]
+  },
+  {
+   "kritik": {
+    "id": "Kesepakatan politik akan dilanggar pemerintah berikutnya.",
+    "en": "The next government will break the pact."
+   },
+   "jawaban": {
+    "id": "Bisa terjadi. Perlindungannya undang-undang, persetujuan DPR atas Kebijakan Energi Nasional, kontrak yang mengikat, dan manfaat daerah yang membuat banyak pihak ikut menjaga.",
+    "en": "It can happen. Protection comes from law, parliamentary approval of the National Energy Policy, binding contracts and regional benefits that give many parties a stake."
+   },
+   "sumber": [
+    "t2",
+    "t11"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Bagian terjemahan ini tidak memakai karya Ramón Méndez Galain secara langsung; karyanya dibahas di bagian Uruguay. Pelajaran di sini disusun dari sumber lain.",
+   "en": "This adaptation section does not draw directly on the work of Ramón Méndez Galain, which is covered in the Uruguay section. The lessons here come from other sources."
+  },
+  {
+   "id": "Teks asli kesepakatan lintas partai Uruguay 2010, aturan lelang, dan perjanjian dengan serikat tidak dibuka; isinya dari sumber sekunder.",
+   "en": "The original 2010 party agreement, auction rules and union agreements were not opened; details come from secondary sources."
+  },
+  {
+   "id": "Jumlah pekerja tambang batu bara dan PLTU yang resmi dan terkini tidak ditemukan.",
+   "en": "No current official count of coal mine and plant workers was found."
+  },
+  {
+   "id": "Porsi batu bara dalam ekonomi dan pendapatan tiap daerah penghasil tidak diperoleh dari dokumen yang berhasil dibuka.",
+   "en": "Coal's share of each producing region's economy and revenue was not obtained from any document that could be opened."
+  },
+  {
+   "id": "Nilai, sisa masa, dan klausul kontrak ambil atau bayar per PLTU tidak diterbitkan. Angka 80 persen yang pernah disebut Menteri ESDM berbicara tentang pembangkit yang dibangun tanpa jaringan memadai, sehingga tidak dipakai sebagai ukuran kontrak PLTU.",
+   "en": "The value, remaining term and clauses of take or pay contracts per plant are not published. The 80 percent figure once cited by the energy minister referred to plants built without adequate grid, so it is not used as a measure of coal contracts."
+  },
+  {
+   "id": "Status RUU energi terbarukan diambil dari berita September sampai Desember 2026, tidak diverifikasi ke DPR.",
+   "en": "The bill's status comes from news from September to December 2026, not verified with parliament."
+  },
+  {
+   "id": "Perpres PLTS 100 GWp dan revisi Perpres 112 belum terbit per 25 Desember 2026 sehingga isinya belum bisa dinilai.",
+   "en": "The solar regulation and the PR 112 revision were not issued by 25 December 2026, so their content cannot be assessed."
+  },
+  {
+   "id": "Angka RUPTL, JETP, produksi batu bara, PLTU, dan sistem pulau sebagian diambil dari data platform yang sudah mencatat sumbernya; dokumen aslinya tidak dibuka ulang.",
+   "en": "Some PLN plan, JETP, coal output, coal plant and island system figures come from platform data that records their sources; originals were not reopened."
+  },
+  {
+   "id": "Angka pembangkitan Uruguay 2024 dari Our World in Data (sekitar 13,4 TWh) jauh di bawah data kementerian energi Uruguay (17,2 TWh); yang dipakai data kementerian. Porsi per sumber keduanya juga berbeda.",
+   "en": "Our World in Data generation for Uruguay in 2024 (about 13.4 TWh) is far below Uruguay energy ministry data (17.2 TWh); the ministry figure is used. Shares by source also differ."
+  },
+  {
+   "id": "Skor pengaruh dan dukungan tiap pihak adalah penilaian peneliti, bukan survei.",
+   "en": "Influence and support scores are the researcher's judgement, not a survey."
+  }
+ ],
+ "sumber": {
+  "t1": {
+   "judul": "Renewable Energies in Uruguay",
+   "penerbit": "Uruguay XXI",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://www.uruguayxxi.gub.uy/uploads/informacion/29a569e6547662d108368a8ec0e57eae2dd1bbb1.pdf"
+  },
+  "t2": {
+   "judul": "From crisis to energy security: how Uruguay built national backing for its renewable energy revolution",
+   "penerbit": "SOAS University of London",
+   "tahun": 2025,
+   "tanggal": "2025-07",
+   "url": "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+  },
+  "t3": {
+   "judul": "Energy transition in Uruguay: market dominance or public-social power? (Bruno Fornillo)",
+   "penerbit": "Ambiente & Sociedade 24",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://doi.org/10.1590/1809-4422asoc20190229r1vu2021L1DE"
+  },
+  "t4": {
+   "judul": "Uruguay's wind development program attracted private investment to transform the power sector",
+   "penerbit": "World Resources Institute",
+   "tahun": 2024,
+   "tanggal": "2024-08-22",
+   "url": "https://www.wri.org/update/uruguay-net-zero-sectoral-policy-wind-development-private-investment"
+  },
+  "t5": {
+   "judul": "Energy dataset (owid-energy-data.csv, sumber Ember dan lainnya)",
+   "penerbit": "Our World in Data",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv"
+  },
+  "t6": {
+   "judul": "Surface area (AG.SRF.TOTL.K2), 2023",
+   "penerbit": "World Bank",
+   "tahun": 2026,
+   "tanggal": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/URY;IDN/indicator/AG.SRF.TOTL.K2?format=json&date=2023"
+  },
+  "t7": {
+   "judul": "Peraturan Pemerintah Nomor 40 Tahun 2025 tentang Kebijakan Energi Nasional",
+   "penerbit": "Pemerintah Republik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-09-15",
+   "url": "https://peraturan.go.id/files/pp-no-40-tahun-2025.pdf"
+  },
+  "t8": {
+   "judul": "Peraturan Presiden Nomor 112 Tahun 2022",
+   "penerbit": "Pemerintah Republik Indonesia",
+   "tahun": 2022,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf"
+  },
+  "t9": {
+   "judul": "Menteri ESDM umumkan RUPTL PLN 2025-2034",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru"
+  },
+  "t10": {
+   "judul": "RUPTL PT PLN (Persero) 2025-2034 (dibaca lewat data platform keandalan dan sistem PLN)",
+   "penerbit": "PLN dan Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "t11": {
+   "judul": "Summary of decision for case number 39/PUU-XXI/2023",
+   "penerbit": "Mahkamah Konstitusi Republik Indonesia",
+   "tahun": 2024,
+   "tanggal": "2024-11-29",
+   "url": "https://en.mkri.id/download/summary/summary_2213_1765511793_6017a494cc4652fbafe8.pdf"
+  },
+  "t12": {
+   "judul": "Begini update kelanjutan RUU EBET dan UU Ketenagalistrikan",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-18",
+   "url": "https://listrikindonesia.com/detail/21222/begini-update-kelanjutan-ruu-ebet-dan-uu-ketenagalistrikan"
+  },
+  "t13": {
+   "judul": "RUU EBET masuk Prolegnas DPR, ESDM pastikan power wheeling tak masuk pembahasan",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-11-09",
+   "url": "https://katadata.co.id/berita/energi/6af1e5b6b4b63/ruu-ebet-masuk-prolegnas-dpr-esdm-pastikan-power-wheeling-tak-masuk-pembahasan"
+  },
+  "t14": {
+   "judul": "Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
+  },
+  "t15": {
+   "judul": "Tarif listrik tak naik 9 tahun, beban subsidi dan kompensasi tembus Rp201 triliun",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-06-04",
+   "url": "https://investortrust.id/business/105366/tarif-listrik-tak-naik-9-tahun-beban-subsidi-dan-kompensasi-tembus-rp-201-triliun"
+  },
+  "t16": {
+   "judul": "PLN proyeksikan subsidi listrik bengkak jadi Rp325 triliun pada 2027",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://katadata.co.id/berita/energi/6b1bd1a58999e/pln-proyeksikan-subsidi-listrik-bengkak-jadi-rp325-triliun-pada-2027"
+  },
+  "t17": {
+   "judul": "Skema take or pay bebani PLN, DEN minta RUPTL lebih realistis",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-07-02",
+   "url": "https://industri.kontan.co.id/news/skema-take-or-pay-bebani-pln-den-minta-ruptl-lebih-realistis"
+  },
+  "t18": {
+   "judul": "Kemenko Polkam terima masukan SP PLN soal ketahanan energi nasional",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-08-27",
+   "url": "https://investortrust.id/business/114379/kemenko-polkam-terima-masukan-sp-pln-soal-ketahanan-energi-nasional"
+  },
+  "t19": {
+   "judul": "Listrik Indonesia berlebih tapi tetap padam, apa jalan keluarnya?",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-07-06",
+   "url": "https://katadata.co.id/analisisdata/6a4b5ab36f807/listrik-indonesia-berlebih-tapi-tetap-padam-apa-jalan-keluarnya"
+  },
+  "t20": {
+   "judul": "Statistik Ketenagalistrikan 2024 (dibaca lewat data platform)",
+   "penerbit": "Ditjen Ketenagalistrikan ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  "t21": {
+   "judul": "Global Coal Plant Tracker, rilis Juli 2026 (dibaca lewat data platform)",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": "2026-07",
+   "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+  },
+  "t22": {
+   "judul": "JDU Newsletter edisi pertama, data per 30 Juni 2026 (dibaca lewat catatan riset platform)",
+   "penerbit": "JETP Delivery Unit",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://jetpindonesia.id/storage/jdu_2026/jdu-newsletter-first-ed.pdf"
+  },
+  "t23": {
+   "judul": "Indonesia faces energy transition funding gap as IESR flags barriers (dibaca lewat catatan riset platform)",
+   "penerbit": "tanahair.net",
+   "tahun": 2026,
+   "tanggal": "2026-12-02",
+   "url": "https://tanahair.net/indonesia-faces-energy-transition-funding-gap-as-iesr-flags-barriers-to-investment/"
+  },
+  "t24": {
+   "judul": "Pensiun dini batu bara ancam ribuan pekerja, Menaker perlu petakan green jobs",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "tanggal": "2025-10-13",
+   "url": "https://lestari.kompas.com/read/2025/10/13/123000186/pensiun-dini-batu-bara-ancam-ribuan-pekerja-menaker-perlu-petakan-green-jobs"
+  },
+  "t25": {
+   "judul": "Produksi batu bara 2025 turun jadi 790 juta ton, DMO 32% (dibaca lewat data platform)",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-01-08",
+   "url": "https://investortrust.id/business/90736/produksi-batu-bara-2025-turun-jadi-790-juta-ton-dmo-32"
+  },
+  "t26": {
+   "judul": "Penambang: tiap potongan RKAB 1 juta ton, 500 pekerja dirumahkan (perkiraan Perhapi)",
+   "penerbit": "Indonesian Mining Association",
+   "tahun": 2026,
+   "tanggal": "2026-07-17",
+   "url": "https://ima-api.org/penambang-tiap-potongan-rkab-1-juta-ton-500-pekerja-dirumahkan/"
+  },
+  "t27": {
+   "judul": "Health benefits of just energy transition and coal phase-out in Indonesia (dibaca lewat data platform)",
+   "penerbit": "CREA dan IESR",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://energyandcleanair.org/wp/wp-content/uploads/2023/07/CREA_IESR_Health-Benefits-of-Just-Energy-Transition-and-Coal-Phase-out-in-Indonesia_EN_07.2023.pdf"
+  },
+  "t28": {
+   "judul": "Panas bumi Nusa Tenggara Timur: ketika janji energi bersih terbentur krisis informasi",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://katadata.co.id/analisisdata/6a291134008ff/panas-bumi-nusa-tenggara-timur-ketika-janji-energi-bersih-terbentur-krisis-informasi"
+  },
+  "t29": {
+   "judul": "IESR ungkap tiga model pengelolaan PLTS untuk desa (dibaca lewat catatan riset platform)",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-05-31",
+   "url": "https://investortrust.id/business/104842/iesr-ungkap-tiga-model-pengelolaan-plts-untuk-desa-indonesia"
+  },
+  "t30": {
+   "judul": "Generación de electricidad por fuente (data terbuka)",
+   "penerbit": "Ministerio de Industria, Energía y Minería, Uruguay",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://catalogodatos.gub.uy/dataset/miem-generacion-de-electricidad-por-fuente"
+  },
+  "t31": {
+   "judul": "Canceled Cirebon-1 shutdown raises questions for JETP",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2025,
+   "tanggal": "2025-12-15",
+   "url": "https://www.thejakartapost.com/business/2025/12/15/canceled-cirebon-1-shutdown-raises-questions-for-jetp"
+  },
+  "t32": {
+   "judul": "More doubt over RI credit rating as Fitch cuts view to negative",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "tanggal": "2026-03-05",
+   "url": "https://www.thejakartapost.com/business/2026/03/05/more-doubt-over-ri-credit-rating-as-fitch-cuts-view-to-negative"
+  },
+  "t33": {
+   "judul": "Perpres PLTS 100 GWp disiapkan, atur peran PLN-Danantara hingga swasta",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://wartaekonomi.co.id/read632438/perpres-plts-100-gwp-disiapkan-atur-peran-pln-danantara-hingga-swasta"
+  },
+  "t34": {
+   "judul": "Proyek PLTS untuk Koperasi Merah Putih, IESR ingatkan risiko mangkrak",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "tanggal": "2025-09-03",
+   "url": "https://lestari.kompas.com/read/2025/09/03/081400186/proyek-plts-untuk-koperasi-merah-putih-iesr-ingatkan-risiko-mangkrak"
+  },
+  "t35": {
+   "judul": "Informe final: Energías renovables (lapangan kerja sektor energi terbarukan Uruguay)",
+   "penerbit": "Ministerio de Trabajo y Seguridad Social, Uruguay",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/sites/ministerio-trabajo-seguridad-social/files/documentos/publicaciones/Informe%20final%20Energ%C3%ADas%20renovables%20(web).pdf"
+  }
+ }
+}

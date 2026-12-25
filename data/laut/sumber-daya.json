@@ -1,0 +1,1508 @@
+{
+ "gelombang": {
+  "nasional": [
+   {
+    "jenis": "teoritis",
+    "gw": 510,
+    "metode": {
+     "id": "Angka ratifikasi ASELI 2011. Rincian metode tidak tersedia di salinan yang dibaca.",
+     "en": "ASELI 2011 ratified figure. Method details are not in the copy read."
+    },
+    "tahun": 2011,
+    "sumber_ids": [
+     "sd-aseli11"
+    ],
+    "tingkat_bukti": "kata-pihak"
+   },
+   {
+    "jenis": "teknis",
+    "gw": 2,
+    "metode": {
+     "id": "Angka ratifikasi ASELI 2011; rincian metode tidak tersedia.",
+     "en": "ASELI 2011 ratified figure; method details unavailable."
+    },
+    "tahun": 2011,
+    "sumber_ids": [
+     "sd-aseli11"
+    ],
+    "tingkat_bukti": "kata-pihak"
+   },
+   {
+    "jenis": "praktis",
+    "gw": 1.2,
+    "metode": {
+     "id": "Angka ratifikasi ASELI 2011; rincian metode tidak tersedia.",
+     "en": "ASELI 2011 ratified figure; method details unavailable."
+    },
+    "tahun": 2011,
+    "sumber_ids": [
+     "sd-aseli11"
+    ],
+    "tingkat_bukti": "kata-pihak"
+   },
+   {
+    "jenis": "praktis",
+    "gw": 2,
+    "metode": {
+     "id": "Angka ESDM berbasis data 2022 dari BBSPGL, bagian dari 63 GW energi laut. Siaran pers 2023 membulatkannya menjadi 2 GW (22 titik); pejabat ESDM yang dikutip media pada 2023 menyebut 1,99 GW di 23 lokasi. Daftar lokasi dan asumsi alat tidak ada di laman yang dibaca.",
+     "en": "Ministry figure based on 2022 data from its marine geology centre, part of the 63 GW ocean total. A 2023 press release rounds it to 2 GW (22 points); a ministry official quoted in the media in 2023 gave 1.99 GW at 23 sites. Site list and device assumptions are not on the pages read."
+    },
+    "tahun": 2022,
+    "sumber_ids": [
+     "sd-esdm63",
+     "sd-geologi25",
+     "sd-investortrust23"
+    ],
+    "tingkat_bukti": "resmi"
+   }
+  ],
+  "lokasi": [
+   {
+    "id": "sd-lok-enggano",
+    "nama": {
+     "id": "Lepas pantai Enggano",
+     "en": "Off Enggano"
+    },
+    "prov": "17",
+    "lat": -5.8,
+    "lng": 102.3,
+    "hs_m": 1.96,
+    "periode_s": 9.7,
+    "kw_per_m": 19.7,
+    "musim": {
+     "id": "Puncak Agustus 30,4 kW/m, terendah November 13,4 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 30.4 kW/m, lowest November 13.4 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau terluar berpenduduk kecil.",
+     "en": "Small outlying island community."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-sipora",
+    "nama": {
+     "id": "Perairan barat laut Sipora, dekat Selat Sipora",
+     "en": "Waters northwest of Sipora, near the Sipora Strait"
+    },
+    "prov": "13",
+    "lat": -2.2,
+    "lng": 99.4,
+    "hs_m": 1.14,
+    "periode_s": 10.0,
+    "kw_per_m": 6.8,
+    "musim": {
+     "id": "Puncak Agustus 10,0 kW/m, terendah Januari 4,7 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 10.0 kW/m, lowest January 4.7 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Kajian lain: listrik Sipora sebagian besar dari diesel; sekitar 20 ribu penduduk di Tuapejat.",
+     "en": "Other studies: Sipora relies mostly on diesel; about 20,000 people in Tuapejat."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-sipora-pre",
+     "sd-pertala21"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-siberut",
+    "nama": {
+     "id": "Barat Siberut, Mentawai",
+     "en": "West of Siberut, Mentawai"
+    },
+    "prov": "13",
+    "lat": -1.4,
+    "lng": 98.5,
+    "hs_m": 1.62,
+    "periode_s": 10.4,
+    "kw_per_m": 14.5,
+    "musim": {
+     "id": "Puncak Agustus 21,4 kW/m, terendah Januari 9,8 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 21.4 kW/m, lowest January 9.8 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Kajian 2025: 23 dari 43 desa di perairan Mentawai belum berlistrik jaringan.",
+     "en": "A 2025 study: 23 of 43 Mentawai villages are off grid."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi",
+     "wisata"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-satrio25"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-nias",
+    "nama": {
+     "id": "Barat Nias",
+     "en": "West of Nias"
+    },
+    "prov": "12",
+    "lat": 1.0,
+    "lng": 97.0,
+    "hs_m": 1.51,
+    "periode_s": 10.5,
+    "kw_per_m": 12.7,
+    "musim": {
+     "id": "Puncak Agustus 19,1 kW/m, terendah Januari 8,2 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 19.1 kW/m, lowest January 8.2 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau berpenduduk dengan desa pesisir dan wisata selancar.",
+     "en": "Populated island with coastal villages and surf tourism."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi",
+     "wisata"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-simeulue",
+    "nama": {
+     "id": "Barat Simeulue",
+     "en": "West of Simeulue"
+    },
+    "prov": "11",
+    "lat": 2.4,
+    "lng": 95.5,
+    "hs_m": 1.64,
+    "periode_s": 10.5,
+    "kw_per_m": 15.1,
+    "musim": {
+     "id": "Puncak Agustus 23,1 kW/m, terendah Januari 9,3 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 23.1 kW/m, lowest January 9.3 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau terpisah dari daratan Sumatera.",
+     "en": "Island separate from mainland Sumatra."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-krui",
+    "nama": {
+     "id": "Lepas pantai Krui, Lampung",
+     "en": "Off Krui, Lampung"
+    },
+    "prov": "18",
+    "lat": -5.4,
+    "lng": 103.5,
+    "hs_m": 1.82,
+    "periode_s": 10.0,
+    "kw_per_m": 17.5,
+    "musim": {
+     "id": "Puncak Agustus 26,7 kW/m, terendah November 12,0 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 26.7 kW/m, lowest November 12.0 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pesisir barat dengan wisata selancar.",
+     "en": "West coast with surf tourism."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "wisata",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-palabuhanratu",
+    "nama": {
+     "id": "Selatan Palabuhanratu",
+     "en": "South of Palabuhanratu"
+    },
+    "prov": "32",
+    "lat": -7.5,
+    "lng": 106.0,
+    "hs_m": 1.92,
+    "periode_s": 9.6,
+    "kw_per_m": 18.7,
+    "musim": {
+     "id": "Puncak Juli 27,9 kW/m, terendah November 12,0 kW/m (rata-rata 2021-2025).",
+     "en": "Peak July 27.9 kW/m, lowest November 12.0 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pelabuhan perikanan dan jaringan Jawa.",
+     "en": "Fishing port and the Java grid."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "pelabuhan"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-kapal23"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-cilacap",
+    "nama": {
+     "id": "Selatan Cilacap",
+     "en": "South of Cilacap"
+    },
+    "prov": "33",
+    "lat": -8.0,
+    "lng": 109.0,
+    "hs_m": 1.79,
+    "periode_s": 10.1,
+    "kw_per_m": 17.1,
+    "musim": {
+     "id": "Puncak Agustus 24,9 kW/m, terendah November 11,0 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 24.9 kW/m, lowest November 11.0 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Kota industri dan pelabuhan di jaringan Jawa.",
+     "en": "Industrial port city on the Java grid."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "pelabuhan"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-wahyudie20"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-gunungkidul",
+    "nama": {
+     "id": "Selatan Gunungkidul",
+     "en": "South of Gunungkidul"
+    },
+    "prov": "34",
+    "lat": -8.5,
+    "lng": 110.5,
+    "hs_m": 1.91,
+    "periode_s": 10.1,
+    "kw_per_m": 19.5,
+    "musim": {
+     "id": "Puncak Juli 28,3 kW/m, terendah November 12,1 kW/m (rata-rata 2021-2025).",
+     "en": "Peak July 28.3 kW/m, lowest November 12.1 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pesisir karst yang sering kekurangan air bersih, dengan wisata pantai.",
+     "en": "Karst coast often short of fresh water, with beach tourism."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "desalinasi",
+     "wisata"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-wahyudie20"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-pacitan",
+    "nama": {
+     "id": "Selatan Pacitan",
+     "en": "South of Pacitan"
+    },
+    "prov": "35",
+    "lat": -8.5,
+    "lng": 111.0,
+    "hs_m": 1.82,
+    "periode_s": 10.2,
+    "kw_per_m": 17.9,
+    "musim": {
+     "id": "Puncak Agustus 25,9 kW/m, terendah November 11,3 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 25.9 kW/m, lowest November 11.3 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pelabuhan perikanan dan jaringan Jawa.",
+     "en": "Fishing port and the Java grid."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "pelabuhan"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-jember",
+    "nama": {
+     "id": "Selatan Jember dan Lumajang",
+     "en": "South of Jember and Lumajang"
+    },
+    "prov": "35",
+    "lat": -9.0,
+    "lng": 113.5,
+    "hs_m": 1.87,
+    "periode_s": 10.3,
+    "kw_per_m": 19.3,
+    "musim": {
+     "id": "Puncak Agustus 27,5 kW/m, terendah November 11,8 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 27.5 kW/m, lowest November 11.8 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pesisir selatan Jawa Timur di jaringan Jawa.",
+     "en": "East Java south coast on the Java grid."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "pelabuhan"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-nusapenida",
+    "nama": {
+     "id": "Selatan Nusa Penida",
+     "en": "South of Nusa Penida"
+    },
+    "prov": "51",
+    "lat": -9.0,
+    "lng": 115.5,
+    "hs_m": 1.74,
+    "periode_s": 10.1,
+    "kw_per_m": 16.5,
+    "musim": {
+     "id": "Puncak Agustus 23,9 kW/m, terendah November 10,0 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 23.9 kW/m, lowest November 10.0 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau wisata dengan kebutuhan air tawar.",
+     "en": "Tourism island that needs fresh water."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "wisata",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-rizal"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-lombok",
+    "nama": {
+     "id": "Selatan Lombok",
+     "en": "South of Lombok"
+    },
+    "prov": "52",
+    "lat": -9.0,
+    "lng": 116.0,
+    "hs_m": 1.65,
+    "periode_s": 10.3,
+    "kw_per_m": 15.0,
+    "musim": {
+     "id": "Puncak Agustus 21,7 kW/m, terendah November 9,3 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 21.7 kW/m, lowest November 9.3 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Kawasan wisata selatan Lombok.",
+     "en": "South Lombok tourism area."
+    },
+    "cocok_untuk": [
+     "jaringan",
+     "wisata",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-rizal",
+     "sd-ribal20"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-sumbawa",
+    "nama": {
+     "id": "Selatan Sumbawa",
+     "en": "South of Sumbawa"
+    },
+    "prov": "52",
+    "lat": -9.5,
+    "lng": 117.5,
+    "hs_m": 1.71,
+    "periode_s": 10.2,
+    "kw_per_m": 15.9,
+    "musim": {
+     "id": "Puncak Agustus 22,9 kW/m, terendah November 9,5 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 22.9 kW/m, lowest November 9.5 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Proyek percontohan 125 kW Ingine bersama PLN Indonesia Power di Desa Tatar, Sumbawa Barat, masih dikerjakan menurut paparan pengembang Juni 2026; target awal akhir 2025. Belum ada bukti sudah beroperasi. Desa sudah tersambung jaringan tetapi pasokannya terbatas.",
+     "en": "Ingine's 125 kW pilot with PLN Indonesia Power at Tatar village, West Sumbawa, was still in progress per a June 2026 developer presentation; the earlier target was end 2025. No evidence it operates yet. The village is grid-connected but supply-constrained."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "jaringan",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo",
+     "sd-ingine25",
+     "sd-ingine26"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-sumba",
+    "nama": {
+     "id": "Selatan Sumba",
+     "en": "South of Sumba"
+    },
+    "prov": "53",
+    "lat": -10.5,
+    "lng": 119.5,
+    "hs_m": 1.64,
+    "periode_s": 9.6,
+    "kw_per_m": 13.8,
+    "musim": {
+     "id": "Puncak Agustus 19,8 kW/m, terendah November 7,8 kW/m (rata-rata 2021-2025).",
+     "en": "Peak August 19.8 kW/m, lowest November 7.8 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Sistem listrik pulau yang terpisah.",
+     "en": "Isolated island power system."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-rote",
+    "nama": {
+     "id": "Selatan Rote",
+     "en": "South of Rote"
+    },
+    "prov": "53",
+    "lat": -11.0,
+    "lng": 122.5,
+    "hs_m": 1.36,
+    "periode_s": 9.0,
+    "kw_per_m": 8.9,
+    "musim": {
+     "id": "Puncak Juli 12,1 kW/m, terendah November 4,7 kW/m (rata-rata 2021-2025).",
+     "en": "Peak July 12.1 kW/m, lowest November 4.7 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau kecil terluar dengan kebutuhan air tawar.",
+     "en": "Small outer island needing fresh water."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "desalinasi"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-tanimbar",
+    "nama": {
+     "id": "Kepulauan Tanimbar, Laut Arafura",
+     "en": "Tanimbar, Arafura Sea"
+    },
+    "prov": "81",
+    "lat": -8.5,
+    "lng": 131.0,
+    "hs_m": 1.07,
+    "periode_s": 5.9,
+    "kw_per_m": 4.1,
+    "musim": {
+     "id": "Puncak Juni 6,4 kW/m, terendah November 1,5 kW/m (rata-rata 2021-2025).",
+     "en": "Peak June 6.4 kW/m, lowest November 1.5 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Gugus pulau kecil; beban listrik tersebar.",
+     "en": "Small island group with scattered demand."
+    },
+    "cocok_untuk": [
+     "budidaya",
+     "pulau-kecil"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-biak",
+    "nama": {
+     "id": "Utara Biak, Pasifik",
+     "en": "North of Biak, Pacific"
+    },
+    "prov": "91",
+    "lat": 0.0,
+    "lng": 136.0,
+    "hs_m": 1.14,
+    "periode_s": 7.7,
+    "kw_per_m": 5.7,
+    "musim": {
+     "id": "Puncak Februari 11,0 kW/m, terendah Agustus 2,0 kW/m (rata-rata 2021-2025).",
+     "en": "Peak February 11.0 kW/m, lowest August 2.0 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau di tepi Pasifik.",
+     "en": "Island on the Pacific edge."
+    },
+    "cocok_untuk": [
+     "pulau-kecil",
+     "budidaya"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-talaud",
+    "nama": {
+     "id": "Kepulauan Talaud",
+     "en": "Talaud Islands"
+    },
+    "prov": "71",
+    "lat": 4.5,
+    "lng": 127.5,
+    "hs_m": 1.19,
+    "periode_s": 7.3,
+    "kw_per_m": 6.1,
+    "musim": {
+     "id": "Puncak Februari 12,3 kW/m, terendah Juni 1,9 kW/m (rata-rata 2021-2025).",
+     "en": "Peak February 12.3 kW/m, lowest June 1.9 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau perbatasan dengan sistem listrik kecil.",
+     "en": "Border islands with small power systems."
+    },
+    "cocok_untuk": [
+     "pulau-kecil"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   },
+   {
+    "id": "sd-lok-natuna",
+    "nama": {
+     "id": "Laut Natuna Utara",
+     "en": "North Natuna Sea"
+    },
+    "prov": "21",
+    "lat": 4.5,
+    "lng": 108.5,
+    "hs_m": 0.93,
+    "periode_s": 5.6,
+    "kw_per_m": 4.5,
+    "musim": {
+     "id": "Puncak Januari 15,0 kW/m, terendah Juni 0,5 kW/m (rata-rata 2021-2025).",
+     "en": "Peak January 15.0 kW/m, lowest June 0.5 kW/m (2021-2025 mean)."
+    },
+    "jarak_pantai_km": null,
+    "beban_sekitar": {
+     "id": "Pulau perbatasan; gelombang hanya kuat pada musim utara.",
+     "en": "Border islands; waves are strong only in the north monsoon."
+    },
+    "cocok_untuk": [
+     "pulau-kecil"
+    ],
+    "sumber_ids": [
+     "sd-openmeteo"
+    ],
+    "tingkat_bukti": "asumsi"
+   }
+  ]
+ },
+ "lain": [
+  {
+   "jenis": "arus",
+   "teoritis_gw": 160,
+   "teknis_gw": 22.5,
+   "praktis_gw": 20.01,
+   "lokasi": [
+    {
+     "nama": {
+      "id": "Selat Larantuka",
+      "en": "Larantuka Strait"
+     },
+     "prov": "53",
+     "lat": -8.32,
+     "lng": 123.0,
+     "ukuran": {
+      "id": "Kajian yang dirangkum BRIN: sekitar 200 MW teknis; arus di titik tertentu di atas 4 m/s.",
+      "en": "Study summarised by BRIN: about 200 MW extractable; currents above 4 m/s at some spots."
+     },
+     "sumber_ids": [
+      "sd-brin23",
+      "sd-esdm17"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Selat Alas",
+      "en": "Alas Strait"
+     },
+     "prov": "52",
+     "lat": -8.65,
+     "lng": 116.67,
+     "ukuran": {
+      "id": "Kajian Orhan yang dirangkum BRIN: sekitar 2.258 MW.",
+      "en": "Orhan study summarised by BRIN: about 2,258 MW."
+     },
+     "sumber_ids": [
+      "sd-brin23",
+      "sd-esdm17"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Selat Lombok",
+      "en": "Lombok Strait"
+     },
+     "prov": "52",
+     "lat": -8.6,
+     "lng": 115.75,
+     "ukuran": {
+      "id": "Masuk 17 titik survei BBSPGL; ukuran per selat tidak diterbitkan.",
+      "en": "One of 17 surveyed sites; per-strait size not published."
+     },
+     "sumber_ids": [
+      "sd-esdm17"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Selat Toyapakeh, Nusa Penida",
+      "en": "Toyapakeh Strait, Nusa Penida"
+     },
+     "prov": "51",
+     "lat": -8.68,
+     "lng": 115.48,
+     "ukuran": {
+      "id": "Masuk 17 titik survei BBSPGL.",
+      "en": "One of 17 surveyed sites."
+     },
+     "sumber_ids": [
+      "sd-esdm17"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Selat Pantar",
+      "en": "Pantar Strait"
+     },
+     "prov": "53",
+     "lat": -8.3,
+     "lng": 124.3,
+     "ukuran": {
+      "id": "Masuk 17 titik survei BBSPGL.",
+      "en": "One of 17 surveyed sites."
+     },
+     "sumber_ids": [
+      "sd-esdm17"
+     ]
+    }
+   ],
+   "ket": {
+    "id": "Teoritis dan teknis: ASELI 2011 (arus pasang surut). Praktis: angka ESDM 2022 (ASELI 2011 menyebut 4,8 GW). Dua angka itu beda sumber dan metode, jangan dibaca sebagai satu rangkaian. Belum ada pembangkit komersial. Koordinat selat adalah perkiraan untuk peta.",
+    "en": "Theoretical and technical: ASELI 2011 (tidal stream). Practical: ministry figure 2022 (ASELI 2011 says 4.8 GW). Different sources and methods. No commercial plant. Strait coordinates are approximate, for mapping."
+   },
+   "sumber_ids": [
+    "sd-aseli11",
+    "sd-esdm63",
+    "sd-esdm17",
+    "sd-brin23",
+    "sd-investortrust23"
+   ]
+  },
+  {
+   "jenis": "pasang-surut",
+   "teoritis_gw": null,
+   "teknis_gw": null,
+   "praktis_gw": null,
+   "lokasi": [
+    {
+     "nama": {
+      "id": "Teluk Klabat, Bangka",
+      "en": "Klabat Bay, Bangka"
+     },
+     "prov": "19",
+     "lat": -1.7,
+     "lng": 105.7,
+     "ukuran": {
+      "id": "Tinggi pasang rata-rata 1,77 m; rancangan 34 MW, sekitar 99 GWh per tahun; tesis menilai skalanya kecil dan biaya bendungnya tidak bersaing. Status: kajian, tidak dibangun menurut sumber yang dibaca.",
+      "en": "Mean tidal range 1.77 m; concept 34 MW, about 99 GWh a year; the thesis finds it small and the barrage cost uncompetitive. Status: study only in the sources read."
+     },
+     "sumber_ids": [
+      "sd-klabat12"
+     ]
+    }
+   ],
+   "ket": {
+    "id": "Ini energi beda tinggi pasang (bendung), bukan arus. Tidak ada angka nasional yang terbaca. Satu makalah menyebut pasang di bagian timur bisa di atas 2 sampai 4 m, dan maksimum 5,7 m di wilayah Riau dan Kalimantan Barat.",
+    "en": "Tidal range (barrage) energy, not current. No national figure was read. One paper says range in the east can exceed 2 to 4 m, with a 5.7 m maximum in the Riau and West Kalimantan region."
+   },
+   "sumber_ids": [
+    "sd-purba15",
+    "sd-klabat12"
+   ]
+  },
+  {
+   "jenis": "otec",
+   "teoritis_gw": 57,
+   "teknis_gw": 52,
+   "praktis_gw": 43,
+   "lokasi": [
+    {
+     "nama": {
+      "id": "Namrole, Buru Selatan",
+      "en": "Namrole, South Buru"
+     },
+     "prov": "81",
+     "lat": -3.85,
+     "lng": 126.74,
+     "ukuran": {
+      "id": "Lokasi paling menguntungkan dalam kajian: 13 km dari titik sambung, LCOE 15,6 sen USD per kWh (harga 2018, skenario biaya rendah).",
+      "en": "Most favourable site in the study: 13 km from the connection point, LCOE 15.6 US cents per kWh (2018 prices, low-cost case)."
+     },
+     "sumber_ids": [
+      "sd-langer21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Provinsi Maluku (potensi ekonomi)",
+      "en": "Maluku province (economic potential)"
+     },
+     "prov": "81",
+     "lat": -3.2,
+     "lng": 129.5,
+     "ukuran": {
+      "id": "1.400 MWe layak ekonomi dalam skenario biaya rendah; NTT 300, Papua 200, Maluku Utara 100 MWe; skenario biaya tinggi nol.",
+      "en": "1,400 MWe economic in the low-cost case; East Nusa Tenggara 300, Papua 200, North Maluku 100 MWe; zero in the high-cost case."
+     },
+     "sumber_ids": [
+      "sd-langer21"
+     ]
+    }
+   ],
+   "ket": {
+    "id": "Teoritis 57, teknis 52, praktis 43 GW (ASELI 2011, dikutip juga Langer 2021). ESDM 2022 memakai 41 GW praktis dan pejabat ESDM pernah menyebut sekitar 240 GW total. Kajian GIS Langer: praktis 102,1 GWe (1.021 titik), layak ekonomi 0 sampai 2 GWe; skenario pembelajaran teknologi sampai 45 GW pada 2050. Belum ada pembangkit komersial. Titik peta Maluku hanya penanda provinsi.",
+    "en": "Theoretical 57, technical 52, practical 43 GW (ASELI 2011, also cited by Langer 2021). The ministry used 41 GW practical in 2022 and an official once cited about 240 GW total. Langer GIS study: 102.1 GWe practical (1,021 sites), 0 to 2 GWe economic; learning scenarios up to 45 GW by 2050. No commercial plant. The Maluku point is only a province marker."
+   },
+   "sumber_ids": [
+    "sd-aseli11",
+    "sd-langer21",
+    "sd-langer22",
+    "sd-esdm63",
+    "sd-esdm240"
+   ]
+  },
+  {
+   "jenis": "salinitas",
+   "teoritis_gw": null,
+   "teknis_gw": null,
+   "praktis_gw": null,
+   "lokasi": [],
+   "ket": {
+    "id": "Energi dari beda kadar garam di muara. Angka Indonesia tidak ditemukan. Pembanding dunia menurut IRENA 2014: 3.158 GW teoritis dan 647 GW teknis, tanpa memperhitungkan batas ekologi dan hukum; Asia 1.015 dan 208 GW.",
+    "en": "Energy from salinity difference at river mouths. No Indonesian figure found. World comparison per IRENA 2014: 3,158 GW theoretical and 647 GW technical, before ecological and legal limits; Asia 1,015 and 208 GW."
+   },
+   "sumber_ids": [
+    "sd-irena14"
+   ]
+  }
+ ],
+ "musiman": [
+  {
+   "wilayah": {
+    "id": "Barat Sumatera (titik Enggano)",
+    "en": "West Sumatra (Enggano point)"
+   },
+   "kw_per_m_bulan": [
+    13.6,
+    15.2,
+    14.4,
+    16.4,
+    20.0,
+    24.2,
+    29.3,
+    30.4,
+    25.1,
+    19.5,
+    13.4,
+    14.7
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Mentawai barat (titik Siberut)",
+    "en": "West Mentawai (Siberut point)"
+   },
+   "kw_per_m_bulan": [
+    9.8,
+    10.2,
+    10.4,
+    12.6,
+    15.4,
+    18.8,
+    20.9,
+    21.4,
+    17.4,
+    15.0,
+    10.9,
+    11.2
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Selatan Jawa Barat (Palabuhanratu)",
+    "en": "South West Java (Palabuhanratu)"
+   },
+   "kw_per_m_bulan": [
+    13.1,
+    15.5,
+    13.9,
+    15.3,
+    18.8,
+    23.0,
+    27.9,
+    27.8,
+    23.7,
+    18.6,
+    12.0,
+    14.2
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Selatan DIY (Gunungkidul)",
+    "en": "South Yogyakarta (Gunungkidul)"
+   },
+   "kw_per_m_bulan": [
+    14.5,
+    16.6,
+    14.9,
+    16.3,
+    20.0,
+    23.9,
+    28.3,
+    28.3,
+    24.6,
+    19.3,
+    12.1,
+    15.0
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Selatan Lombok",
+    "en": "South Lombok"
+   },
+   "kw_per_m_bulan": [
+    11.8,
+    13.4,
+    11.3,
+    12.2,
+    14.7,
+    17.5,
+    21.0,
+    21.7,
+    19.0,
+    15.6,
+    9.3,
+    12.1
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Selatan Sumba",
+    "en": "South Sumba"
+   },
+   "kw_per_m_bulan": [
+    12.2,
+    13.7,
+    10.2,
+    11.0,
+    13.6,
+    16.6,
+    19.1,
+    19.8,
+    17.0,
+    14.1,
+    7.8,
+    10.8
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Utara Biak (Pasifik)",
+    "en": "North Biak (Pacific)"
+   },
+   "kw_per_m_bulan": [
+    10.5,
+    11.0,
+    8.0,
+    6.4,
+    4.2,
+    2.4,
+    2.4,
+    2.0,
+    2.5,
+    4.2,
+    5.4,
+    9.6
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Talaud",
+    "en": "Talaud"
+   },
+   "kw_per_m_bulan": [
+    12.2,
+    12.3,
+    8.0,
+    5.9,
+    3.6,
+    1.9,
+    2.8,
+    2.3,
+    3.1,
+    4.9,
+    5.8,
+    10.4
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Laut Natuna Utara",
+    "en": "North Natuna Sea"
+   },
+   "kw_per_m_bulan": [
+    15.0,
+    8.6,
+    4.6,
+    1.7,
+    0.7,
+    0.5,
+    0.9,
+    0.5,
+    0.9,
+    2.8,
+    5.9,
+    11.9
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  },
+  {
+   "wilayah": {
+    "id": "Laut Jawa (dekat Karimunjawa, pembanding lemah)",
+    "en": "Java Sea (near Karimunjawa, weak contrast)"
+   },
+   "kw_per_m_bulan": [
+    1.7,
+    1.5,
+    0.7,
+    0.3,
+    0.7,
+    0.9,
+    1.4,
+    1.5,
+    1.0,
+    0.4,
+    0.3,
+    1.3
+   ],
+   "sumber_ids": [
+    "sd-openmeteo"
+   ]
+  }
+ ],
+ "dunia_banding": [
+  {
+   "negara": {
+    "id": "Australia (barat daya)",
+    "en": "Australia (south-west)"
+   },
+   "iso2": "AU",
+   "kw_per_m": 47.2,
+   "ket": {
+    "id": "Rata-rata tahunan 1980-2017, pantai barat daya.",
+    "en": "1980-2017 annual mean, south-west coast."
+   },
+   "sumber_ids": [
+    "sd-review24"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Irlandia",
+    "en": "Ireland"
+   },
+   "iso2": "IE",
+   "kw_per_m": 35,
+   "ket": {
+    "id": "Angka gelombang rata-rata yang disebut situs proyek; lokasi tepat tidak dirinci.",
+    "en": "Average cited on a project site; exact location not stated."
+   },
+   "sumber_ids": [
+    "sd-wedusea"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Chile (pantai tengah selatan)",
+    "en": "Chile (central-south coast)"
+   },
+   "iso2": "CL",
+   "kw_per_m": 27.5,
+   "ket": {
+    "id": "Titik tengah rentang 25 sampai 30 kW/m, rata-rata tahunan model 1989-2013.",
+    "en": "Midpoint of a 25 to 30 kW/m range, 1989-2013 modelled annual mean."
+   },
+   "sumber_ids": [
+    "sd-review24"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Sri Lanka (barat daya sampai tenggara)",
+    "en": "Sri Lanka (south-west to south-east)"
+   },
+   "iso2": "LK",
+   "kw_per_m": 15,
+   "ket": {
+    "id": "Titik tengah 10 sampai 20 kW/m lepas pantai; naik ke sekitar 30 saat monsun barat daya.",
+    "en": "Midpoint of 10 to 20 kW/m offshore; about 30 in the south-west monsoon."
+   },
+   "sumber_ids": [
+    "sd-srilanka"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Prancis (Atlantik)",
+    "en": "France (Atlantic)"
+   },
+   "iso2": "FR",
+   "kw_per_m": 12.5,
+   "ket": {
+    "id": "Kerapatan rata-rata yang disebut situs proyek.",
+    "en": "Average density cited on a project site."
+   },
+   "sumber_ids": [
+    "sd-wedusea"
+   ]
+  },
+  {
+   "negara": {
+    "id": "India (pantai selatan)",
+    "en": "India (southern coast)"
+   },
+   "iso2": "IN",
+   "kw_per_m": 8,
+   "ket": {
+    "id": "Titik tengah 6 sampai 10 kW/m, 2000-2018.",
+    "en": "Midpoint of 6 to 10 kW/m, 2000-2018."
+   },
+   "sumber_ids": [
+    "sd-review24"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Tiongkok",
+    "en": "China"
+   },
+   "iso2": "CN",
+   "kw_per_m": 6,
+   "ket": {
+    "id": "Kerapatan rata-rata pesisir yang disebut situs proyek.",
+    "en": "Average coastal density cited on a project site."
+   },
+   "sumber_ids": [
+    "sd-wedusea"
+   ]
+  }
+ ],
+ "beda_dengan_platform": [
+  {
+   "id": "Platform menulis praktis gelombang 1,99 GW. ASELI 2011 menyebut teoritis 510, teknis 2, praktis 1,2 GW. Tampilkan sebagai dua sumber berbeda, bukan satu angka.",
+   "en": "The platform shows 1.99 GW practical wave. ASELI 2011 gives 510 theoretical, 2 technical, 1.2 practical. Show them as two sources."
+  },
+  {
+   "id": "Jumlah lokasi gelombang tidak sama antar sumber: siaran pers ESDM 2023 menyebut 22 titik potensial, pejabat ESDM yang dikutip media 2023 menyebut 1,99 GW di 23 lokasi (data 2022), sedangkan laman Badan Geologi 2025 menyebut hanya tiga lokasi yang disurvei.",
+   "en": "Wave site counts differ: a 2023 ministry press release cites 22 potential points, a ministry official quoted in 2023 cites 1.99 GW at 23 sites (2022 data), while the 2025 Geological Agency page says only three wave sites were surveyed."
+  },
+  {
+   "id": "Platform: OTEC 41 GW. Sumber lain: praktis 43 GW (ASELI 2011), praktis 102,1 GWe (Langer 2021), layak ekonomi hanya 0 sampai 2 GWe. Platform juga mengutip 103,2 GW praktis dari kajian lain; angka itu tidak diperiksa di sini.",
+   "en": "Platform: OTEC 41 GW. Others: 43 GW practical (ASELI 2011), 102.1 GWe practical (Langer 2021), only 0 to 2 GWe economic. The platform also cites 103.2 GW practical from another study, not checked here."
+  },
+  {
+   "id": "Platform: arus 20,01 GW praktis. ASELI 2011 hanya 4,8 GW praktis untuk arus pasang surut.",
+   "en": "Platform: 20.01 GW practical current. ASELI 2011 gives only 4.8 GW practical tidal stream."
+  },
+  {
+   "id": "Total 63 GW hanya mencakup arus, gelombang, dan OTEC; angka praktis bukan kapasitas yang pasti layak secara ekonomi.",
+   "en": "The 63 GW total covers only current, wave and OTEC; a practical figure is not proven economic capacity."
+  }
+ ],
+ "celah": [
+  {
+   "id": "Daftar lokasi gelombang di balik angka 1,99 GW (disebut 23 lokasi) dan metode hitungnya tidak ditemukan.",
+   "en": "The wave sites behind the 1.99 GW figure (cited as 23) and their method were not found."
+  },
+  {
+   "id": "Dokumen asli ratifikasi ASELI 2011 tidak terbuka; angka dibaca dari salinan berita di blog.",
+   "en": "The original ASELI 2011 ratification was not available; figures come from a news copy on a blog."
+  },
+  {
+   "id": "Nilai per titik adalah hitungan sendiri: rata-rata per jam 0,49 x Hs kuadrat x Te (kW/m, air dalam) dari ERA5-Ocean 2021-2025, kisi sekitar 50 km. Asumsi: periode rata-rata model dipakai sebagai periode energi. Bukan pengukuran pantai; dekat pantai bisa jauh berbeda. Rentang ketidakpastian wajar sekitar 30 persen ke atas atau bawah (asumsi). Titik yang terhalang daratan (Sipora, Rote) tampak lebih rendah.",
+   "en": "Point values are own calculations: hourly mean of 0.49 x Hs squared x Te (kW/m, deep water) from ERA5-Ocean 2021-2025, about 50 km grid. Assumption: the model mean period is used as energy period. Not nearshore measurements. A plausible uncertainty is about plus or minus 30 percent (assumption). Points shielded by land (Sipora, Rote) read lower."
+  },
+  {
+   "id": "Jarak ke pantai, kedalaman, dan jarak ke jaringan per titik belum dihitung. Kolom cocok_untuk dan sebagian beban sekitar adalah penilaian awal (asumsi).",
+   "en": "Distance to shore, depth and grid distance per point were not computed. Suitability and some demand notes are first-pass assumptions."
+  },
+  {
+   "id": "Kajian literatur memberi angka lebih tinggi (30 sampai 40 kW/m pada Juni sampai Agustus di selatan Jawa; 20 kW/m setahun di Mentawai barat) dibanding hitungan di sini untuk sebagian titik; pracetak Sipora memberi 9,7 sampai 10,2 kW/m. Angka 164 sampai 252 MW/m di jurnal Kapal tampak salah satuan dan tidak dipakai.",
+   "en": "Literature gives higher values (30 to 40 kW/m June to August south of Java; 20 kW/m yearly west of Mentawai) than some points here; a Sipora preprint gives 9.7 to 10.2 kW/m. The 164 to 252 MW/m in the Kapal journal looks like a unit error and was not used."
+  },
+  {
+   "id": "Data pelampung jangka panjang untuk validasi tidak ditemukan. Teks penuh Ribal 2020 berbayar; hanya abstrak dibaca.",
+   "en": "No long-term buoy data found for validation. Ribal 2020 full text is paywalled; only the abstract was read."
+  },
+  {
+   "id": "Potensi nasional pasang surut dan beda kadar garam Indonesia tidak ditemukan.",
+   "en": "No national tidal range or salinity gradient potential for Indonesia was found."
+  },
+  {
+   "id": "Pembanding dunia memakai cara dan periode berbeda-beda; Portugal, Skotlandia (EMEC), dan Amerika Serikat belum terisi dari sumber yang dibaca.",
+   "en": "World comparisons use different methods and periods; Portugal, Scotland (EMEC) and the US are not filled from sources read."
+  },
+  {
+   "id": "Status pilot 125 kW Sumbawa Barat sesudah paparan Juni 2026 tidak terkonfirmasi; sumber 2025 menyebutnya instalasi darat, paparan 2026 menyebut anjungan sekitar 250 m dari pantai.",
+   "en": "The status of the 125 kW West Sumbawa pilot after the June 2026 presentation is not confirmed; a 2025 source calls it onshore, the 2026 deck a platform about 250 m offshore."
+  },
+  {
+   "id": "Bab energi laut RUPTL 2025-2034 tidak berhasil diunduh penuh untuk dicek ulang soal gelombang.",
+   "en": "The RUPTL 2025-2034 ocean chapter could not be fully downloaded to recheck wave items."
+  }
+ ],
+ "sumber": [
+  {
+   "id": "sd-aseli11",
+   "judul": "ASELI Usulkan Prioritas Pengembangan Energi Laut Indonesia (salinan berita ESDM dan Ristek pada blog, ratifikasi potensi ASELI 2011)",
+   "penerbit": "Blog Study of Ocean Energy Technology",
+   "url": "https://studyofoceanenergytechnologies.blogspot.com/2011/",
+   "tahun": 2011,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-esdm63",
+   "judul": "Gelar Oceanovation, Kementerian ESDM Dukung Inovasi Potensi Energi Wilayah Laut",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/gelar-oceanovation-kementerian-esdm-dukung-inovasi-potensi-energi-wilayah-laut",
+   "tahun": 2023,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-esdm17",
+   "judul": "Petakan Potensi Laut Indonesia, Kepala BBSPGL: 17 Titik Capai 60 GW",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/petakan-potensi-laut-indonesia-kepala-bbspgl-17-titik-capai-60-gw-",
+   "tahun": 2023,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-esdm240",
+   "judul": "Potensi Energi Laut Indonesia Terbesar di Dunia",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/potensi-energi-laut-indonesia-terbesar-di-dunia",
+   "tahun": 2017,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-geologi25",
+   "judul": "Potensi Energi Laut Indonesia",
+   "penerbit": "Badan Geologi, Kementerian ESDM",
+   "url": "https://geologi.esdm.go.id/media-center/potensi-energi-laut-indonesia",
+   "tahun": 2025,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-ribal20",
+   "judul": "A high-resolution wave energy resource assessment of Indonesia (abstrak)",
+   "penerbit": "Renewable Energy 160 (Ribal dkk.), lewat IDEAS RePEc",
+   "url": "https://ideas.repec.org/a/eee/renene/v160y2020icp1349-1363.html",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-rizal",
+   "judul": "Preliminary study of wave energy resource assessment and its seasonal variation along the southern coasts of Java, Bali, and Nusa Tenggara waters (abstrak)",
+   "penerbit": "Journal of Renewable and Sustainable Energy, lewat Tethys PNNL",
+   "url": "https://tethys-engineering.pnnl.gov/publications/preliminary-study-wave-energy-resource-assessment-its-seasonal-variation-along",
+   "tahun": 2019,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-wahyudie20",
+   "judul": "Wave Power Assessment in the Middle Part of the Southern Coast of Java Island (abstrak)",
+   "penerbit": "Energies (Wahyudie dkk.), lewat Tethys PNNL",
+   "url": "https://tethys-engineering.pnnl.gov/publications/wave-power-assessment-middle-part-southern-coast-java-island",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-pertala21",
+   "judul": "Kajian penempatan pembangkit gelombang di Sipora (Pertala dkk.)",
+   "penerbit": "IOP Conference Series, salinan Tethys PNNL",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Pertala-et-al-2021.pdf",
+   "tahun": 2021,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-satrio25",
+   "judul": "Modified Floater of Heaving Device Wave Energy Converter: An Experimental and Numerical Study",
+   "penerbit": "Pomorstvo 39 (Satrio dkk.)",
+   "url": "https://hrcak.srce.hr/file/478525",
+   "tahun": 2025,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-sipora-pre",
+   "judul": "Evaluation of a floating wave energy converter for Sipora Island (pracetak, belum ditinjau sejawat)",
+   "penerbit": "engrXiv",
+   "url": "https://engrxiv.org/preprint/view/8511",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-kapal23",
+   "judul": "Kajian gelombang dan LCOE di Samudra Hindia selatan Jawa",
+   "penerbit": "Kapal: Jurnal Ilmu Pengetahuan dan Teknologi Kelautan 20(3)",
+   "url": "https://ejournal.undip.ac.id/index.php/kapal/article/download/60005/25286",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-openmeteo",
+   "judul": "Marine Weather API, reanalisis gelombang ERA5-Ocean (Copernicus C3S), unduhan per jam 2021-2025",
+   "penerbit": "Open-Meteo",
+   "url": "https://open-meteo.com/en/docs/marine-weather-api",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-ingine25",
+   "judul": "Ingine to launch wave energy pilot in Indonesia by end-2025",
+   "penerbit": "Petromindo",
+   "url": "https://www.petromindo.com/news/article/ingine-to-launch-wave-energy-pilot-in-indonesia-by-end-2025",
+   "tahun": 2025,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-brin23",
+   "judul": "Ocean Renewable Energy in Indonesia: A Brief on the Current State and Development Potential (bab 2)",
+   "penerbit": "Penerbit BRIN",
+   "url": "https://penerbit.brin.go.id/press/catalog/download/900/798/19076?inline=1",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-langer21",
+   "judul": "Plant siting and economic potential of ocean thermal energy conversion in Indonesia",
+   "penerbit": "Energy 224 (Langer dkk.), salinan Tethys PNNL",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Langer.J_2021.pdf",
+   "tahun": 2021,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-langer22",
+   "judul": "Upscaling scenarios for ocean thermal energy conversion with technological learning in Indonesia",
+   "penerbit": "Renewable and Sustainable Energy Reviews 158 (Langer dkk.)",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Langer-et-al-2022.pdf",
+   "tahun": 2022,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-irena14",
+   "judul": "Salinity Gradient Energy: Technology Brief",
+   "penerbit": "IRENA",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2014/Salinity_Energy_v4_WEB.pdf",
+   "tahun": 2014,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-purba15",
+   "judul": "Kajian energi laut terbarukan di perairan Indonesia (Purba dkk.)",
+   "penerbit": "Energy Procedia 65, salinan Tethys PNNL",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Purba-et-al-2015.pdf",
+   "tahun": 2015,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-klabat12",
+   "judul": "Tidal power in the Klabat bay, Indonesia (tesis N.C. de Groot)",
+   "penerbit": "TU Delft",
+   "url": "https://repository.tudelft.nl/file/File_d7178966-5fef-4250-83c5-9cadfc215c8c",
+   "tahun": 2012,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-review24",
+   "judul": "Ocean Wave Energy Conversion: A Review (tabel kajian sumber daya per wilayah)",
+   "penerbit": "Journal of Marine Science and Engineering 12(11)",
+   "url": "https://www.mdpi.com/2077-1312/12/11/1922",
+   "tahun": 2024,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-srilanka",
+   "judul": "Evaluation of spatio-temporal variability of ocean wave power resource around Sri Lanka",
+   "penerbit": "Strathprints (Karunarathna dkk.)",
+   "url": "https://strathprints.strath.ac.uk/id/eprint/84394",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-wedusea",
+   "judul": "Wave energy around the world",
+   "penerbit": "Proyek WEDUSEA",
+   "url": "https://wedusea.eu/wave-energy-around-the-world/",
+   "tahun": null,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-investortrust23",
+   "judul": "Kementerian ESDM Paparkan Peluang Implementasi Energi Laut, Simak Rinciannya",
+   "penerbit": "Investortrust",
+   "url": "https://investortrust.id/esg/11088/kementerian-esdm-paparkan-peluang-implementasi-energi-laut-simak-rinciannya",
+   "tahun": 2023,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "sd-ingine26",
+   "judul": "Wave Energy for Coastal and Island Communities: INGINE's Technology and the Indonesia Pilot (paparan pengembang, forum ADB, Juni 2026)",
+   "penerbit": "Ingine, lewat Development Asia (ADB)",
+   "url": "https://events.development.asia/system/files/materials/2026/06/session-6-yongjun-sung-wave-energy.pdf",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ]
+}

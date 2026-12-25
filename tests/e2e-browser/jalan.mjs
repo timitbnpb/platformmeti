@@ -11,7 +11,6 @@ import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), "../..");
-const NEGARA = process.env.E2E_NEGARA || join(AKAR, ".wrangler/e2e-browser"); // E2E_NEGARA: folder D1 sendiri bila dua uji jalan bersamaan. .wrangler/ sudah di .gitignore
 const sh = (args) => spawnSync("npx", args, { cwd: AKAR, encoding: "utf8", maxBuffer: 64 << 20 }); // wrangler mencetak ulang tabel semua migrasi untuk tiap migrasi: 74 berkas sudah lewat 1 MB bawaan
 const wajib = (r, apa) => {
   if (r.status !== 0) { console.error(`SETUP GAGAL (${apa}${r.error ? ", " + r.error.code : ""}), bukan asersi uji:\n${r.stdout ?? ""}${r.stderr ?? ""}`); process.exit(2); }
@@ -23,7 +22,7 @@ const q = (s) => `'${String(s).replaceAll("'", "''")}'`;
 
 const SANDI = randomBytes(12).toString("hex");
 const kerja = mkdtempSync(join(tmpdir(), "jm-e2e-"));
-rmSync(NEGARA, { recursive: true, force: true });
+const NEGARA = process.env.E2E_NEGARA || join(kerja, "negara"), HASIL = join(AKAR, `.wrangler/e2e-browser-hasil/${process.pid}`); // per proses: dua jalan bersamaan tidak saling menghapus D1 dan kue
 mkdirSync(NEGARA, { recursive: true });
 
 wajib(sh(["wrangler", "d1", "migrations", "apply", "jaringan-meti", "--local", "--persist-to", NEGARA]), "migrasi D1 lokal");
@@ -60,7 +59,7 @@ const pekerja = spawn("npx", ["wrangler", "dev", "--local", "--port", String(por
   // tanpa pengawas berkas: di macOS wrangler membuka satu berkas per aset (sampai 9.600), tiga server bersamaan menghabiskan jatah sistem
   env: { ...process.env, CHOKIDAR_USEPOLLING: "1", CHOKIDAR_INTERVAL: "86400000" },
 });
-const tutup = () => { try { process.kill(-pekerja.pid, "SIGTERM"); } catch {} rmSync(kerja, { recursive: true, force: true }); };
+const tutup = () => { try { process.kill(-pekerja.pid, "SIGTERM"); } catch {} rmSync(kerja, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); };
 process.on("SIGINT", () => { tutup(); process.exit(130); });
 
 const dasar = `http://127.0.0.1:${port}`;
@@ -72,7 +71,8 @@ for (let i = 0; i < 480 && !siap; i++) {
 if (!siap) { console.error("SETUP GAGAL (wrangler dev tidak siap dalam 240 dtk), bukan asersi uji"); tutup(); process.exit(2); }
 
 const uji = spawnSync("npx", ["playwright", "test", "-c", "tests/e2e-browser/playwright.config.mjs", ...process.argv.slice(2)], {
-  cwd: AKAR, stdio: "inherit", env: { ...process.env, E2E_DASAR: dasar, E2E_SANDI: SANDI },
+  cwd: AKAR, stdio: "inherit", env: { ...process.env, E2E_DASAR: dasar, E2E_SANDI: SANDI, E2E_HASIL: HASIL },
 });
 tutup();
+if (uji.status === 0) rmSync(HASIL, { recursive: true, force: true }); // yang gagal ditinggal untuk diperiksa
 process.exit(uji.status ?? 1);

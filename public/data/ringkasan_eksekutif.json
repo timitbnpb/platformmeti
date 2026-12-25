@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-11-07",
+ "dibangun_pada": "2026-12-25",
  "angka": [
   {
    "kode": "kapasitas",
@@ -48,18 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 61,
+   "nilai": 57,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 36,
-    "dasar": 251,
-    "total": 570,
+    "terlambat": 34,
+    "dasar": 260,
+    "total": 564,
     "beroperasi": 141
    },
    "sumber": {
-    "judul": "Proyek terlacak (570); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (564); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -68,7 +68,7 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 23,
+   "nilai": 16,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
@@ -189,9 +189,9 @@
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 36,
-    "dari": 251,
-    "persen": 14,
+    "lambat": 34,
+    "dari": 260,
+    "persen": 13,
     "tahun": 2026
    }
   },

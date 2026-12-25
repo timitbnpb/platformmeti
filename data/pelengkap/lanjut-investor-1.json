@@ -1,0 +1,170 @@
+{
+ "berkas": "investasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pn_asian-development-bank",
+   "isi": {
+    "url": "https://www.adb.org/"
+   },
+   "sumber": {
+    "url": "https://www.adb.org/"
+   }
+  },
+  {
+   "id": "pn_world-bank-ibrd-ida",
+   "isi": {
+    "url": "https://www.worldbank.org/"
+   },
+   "sumber": {
+    "url": "https://www.worldbank.org/"
+   }
+  },
+  {
+   "id": "pn_federal-ministry-for-economic-cooperatio",
+   "isi": {
+    "url": "https://www.bmz.de/en"
+   },
+   "sumber": {
+    "url": "https://www.bmz.de/en"
+   }
+  },
+  {
+   "id": "pn_green-climate-fund",
+   "isi": {
+    "url": "https://www.greenclimate.fund/"
+   },
+   "sumber": {
+    "url": "https://www.greenclimate.fund/"
+   }
+  },
+  {
+   "id": "pn_asian-infrastructure-investment-bank",
+   "isi": {
+    "url": "https://www.aiib.org/"
+   },
+   "sumber": {
+    "url": "https://www.aiib.org/"
+   }
+  },
+  {
+   "id": "pn_ministry-of-foreign-affairs-of-the-nethe",
+   "isi": {
+    "url": "https://www.government.nl/ministries/ministry-of-foreign-affairs"
+   },
+   "sumber": {
+    "url": "https://www.government.nl/ministries/ministry-of-foreign-affairs"
+   }
+  },
+  {
+   "id": "pn_office-for-government-policy-coordinatio",
+   "isi": {
+    "url": "https://www.opm.go.kr/en/index.do"
+   },
+   "sumber": {
+    "url": "https://www.opm.go.kr/en/index.do"
+   }
+  },
+  {
+   "id": "pn_private-infrastructure-development-group",
+   "isi": {
+    "url": "https://pidg.org/"
+   },
+   "sumber": {
+    "url": "https://pidg.org/"
+   }
+  },
+  {
+   "id": "pn_norad-norwegian-agency-for-development-c",
+   "isi": {
+    "url": "https://www.norad.no/en/"
+   },
+   "sumber": {
+    "url": "https://www.norad.no/en/"
+   }
+  },
+  {
+   "id": "pn_jetp-indonesia-ipg-dan-gfanz",
+   "isi": {
+    "url": "https://jetp-id.org/"
+   },
+   "sumber": {
+    "url": "https://jetp-id.org/"
+   }
+  },
+  {
+   "id": "pn_global-environment-facility",
+   "isi": {
+    "url": "https://www.thegef.org/"
+   },
+   "sumber": {
+    "url": "https://www.thegef.org/"
+   }
+  },
+  {
+   "id": "pn_afd",
+   "isi": {
+    "url": "https://www.afd.fr/en"
+   },
+   "sumber": {
+    "url": "https://www.afd.fr/en"
+   }
+  },
+  {
+   "id": "pn_department-of-energy",
+   "isi": {
+    "url": "https://www.energy.gov/"
+   },
+   "sumber": {
+    "url": "https://www.energy.gov/"
+   }
+  },
+  {
+   "id": "pn_world-bank-trust-funds",
+   "isi": {
+    "url": "https://www.worldbank.org/en/programs/trust-funds-and-programs"
+   },
+   "sumber": {
+    "url": "https://www.worldbank.org/en/programs/trust-funds-and-programs"
+   }
+  },
+  {
+   "id": "pn_danamart",
+   "isi": {
+    "url": "https://danamart.id/",
+    "negara": "ID"
+   },
+   "sumber": {
+    "url": "https://danamart.id/",
+    "negara": "https://danamart.id/"
+   }
+  },
+  {
+   "id": "pn_united-nations-development-programme",
+   "isi": {
+    "url": "https://www.undp.org/"
+   },
+   "sumber": {
+    "url": "https://www.wikidata.org/wiki/Q161718"
+   }
+  },
+  {
+   "id": "pn_australia-aid",
+   "isi": {
+    "url": "https://www.dfat.gov.au/development/australias-development-program"
+   },
+   "sumber": {
+    "url": "https://en.wikipedia.org/wiki/Australian_Aid"
+   }
+  },
+  {
+   "id": "pn_foreign-affairs-trade-and-development-ca",
+   "isi": {
+    "url": "https://international.canada.ca/en/global-affairs"
+   },
+   "sumber": {
+    "url": "https://international.canada.ca/en/global-affairs"
+   }
+  }
+ ]
+}
