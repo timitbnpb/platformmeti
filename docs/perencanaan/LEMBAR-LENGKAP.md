@@ -122,3 +122,6 @@ Bagian "Inovasi ke depan" di `/teknologi` (dalam batas enam tab), data `public/d
 
 ## 24. Siapa saja di dalam proyek (permintaan pemilik 25 Des 2026)
 - Per bidang (elektro, mesin, sipil, kebumian, kimia/proses, data sumber energi, lingkungan-sosial, keuangan, hukum, pengadaan, pelaksanaan, operasi): peran, jabatan, tahap terlibat, hasil kerja, jurusan, sertifikat, jumlah orang per ukuran proyek (bersumber atau null), per energi. Sambungkan ke /kerja dan uruguay/dana-kerja.json (keahlian), jangan digandakan.
+
+## 25. Kaji semua modul dan halaman (permintaan pemilik 25 Des 2026)
+"cek semua ... potensi dari modul dan halaman yang sudah ada untuk: 1. diintegrasikan 2. disempurnakan dengan data tambahan". Satukan dengan bagian 14 (grafik dan peta serupa). Hasil: daftar berperingkat, lalu dikerjakan.
