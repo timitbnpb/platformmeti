@@ -77,6 +77,7 @@ async function putar(tombol) {
     const [m, model] = await Promise.all([import("/alat-3d/mesin3d.js"), import(`/alat-3d/jenis/${f.id}.js`)]);
     const hasil = await m.pasangAdegan(layar, j.id, {
       buat: model.JENIS[j.id], onHilang: gagal,
+      nama: (k) => isi.querySelector(`.jp-bagian [data-sorot="${k}"]`)?.textContent,
       onPilih: (k) => { const b = k && isi.querySelector(`.jp-bagian [data-sorot="${k}"]`); if (b) tandai([k], b); },
     });
     if (!layar.isConnected) { hasil.buang(); return; }

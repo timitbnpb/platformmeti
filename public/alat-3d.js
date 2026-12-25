@@ -111,7 +111,7 @@ async function putar(tombol) {
   try {
     const m = await import("/alat-3d/mesin3d.js");
     const hasil = await m.pasangAdegan(layar, data.id, {
-      onHilang: gagal,
+      onHilang: gagal, nama: (k) => isi.querySelector(`[data-bagian="${k}"]`)?.textContent,
       onPilih: (k) => { const b = k && isi.querySelector(`[data-bagian="${k}"]`); if (b) tandai([k], b); },
     });
     if (!layar.isConnected) { hasil.buang(); return; }

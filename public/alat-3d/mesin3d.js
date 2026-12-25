@@ -12,7 +12,7 @@ export const CAHAYA = ["siang", "senja"];
 const CONTOH = 128, MULAI_TAMPIL = 10; // banyaknya contoh yang dirata-rata saat diam, dan kapan rata-ratanya mulai ditampilkan
 siapkan(THREE);
 
-export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } = {}) {
+export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat, nama } = {}) {
   buat ??= (await import(`/alat-3d/model/${idModel}.js`)).buat; // denah membawa perakitnya sendiri
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: false });
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
@@ -94,34 +94,59 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
 
   // sorot: bagian terpilih diberi pendar, sisanya jadi bayang tembus pandang
   const hantu = new THREE.MeshStandardMaterial({ color: 0x9aa7a2, transparent: true, opacity: 0.09, depthWrite: false });
-  const terang = new Map();
-  const pendar = (m) => {
-    if (!terang.has(m)) { const s = hidupkan(m.clone(), u); s.emissive.setHex(0x7a3fd0); s.emissiveIntensity = m.transparent ? 0.9 : 0.35; if (m.transparent) s.opacity = 0.85; terang.set(m, s); }
-    return terang.get(m);
+  const terang = new Map(), sentuhan = new Map();
+  const pendar = (m, simpan = terang, kuat = 1) => {
+    if (!simpan.has(m)) { const s = hidupkan(m.clone(), u); s.emissive.setHex(0x7a3fd0); s.emissiveIntensity = (m.transparent ? 0.9 : 0.35) * kuat; if (m.transparent) s.opacity = 0.85 * kuat; simpan.set(m, s); }
+    return simpan.get(m);
   };
   for (const o of Object.values(bagian)) o.traverse((x) => { if (x.isMesh) x.userData.asli = x.material; });
-  const sorot = (kunci) => {
-    const pilih = new Set([].concat(kunci || []).filter((k) => k in bagian));
+  let pilih = new Set(), disentuh = null;
+  const warnai = () => {
     for (const [k, o] of Object.entries(bagian)) o.traverse((x) => {
       if (!x.isMesh) return;
-      x.material = !pilih.size ? x.userData.asli : pilih.has(k) ? pendar(x.userData.asli) : hantu;
+      const asli = x.userData.asli;
+      x.material = pilih.has(k) ? pendar(asli) : k === disentuh ? pendar(asli, sentuhan, 0.55) : pilih.size ? hantu : asli;
       x.castShadow = x.material !== hantu && !x.material.transparent;
     });
     minta();
   };
+  const sorot = (kunci) => { pilih = new Set([].concat(kunci || []).filter((k) => k in bagian)); warnai(); };
 
   const sinar = new THREE.Raycaster();
-  let turun = null;
-  kanvas.addEventListener("pointerdown", (e) => { turun = [e.clientX, e.clientY]; });
-  kanvas.addEventListener("pointerup", (e) => {
-    if (!turun || Math.hypot(e.clientX - turun[0], e.clientY - turun[1]) > 5) return;
+  const kunciDari = (o) => { while (o && o.parent !== akar) o = o.parent; return Object.keys(bagian).find((k) => bagian[k] === o) || null; };
+  /* bagian di bawah penunjuk. Yang tembus pandang ikut terpilih, kecuali ada benda padat di dalamnya (teras di balik kaca bejana). */
+  const di = (e) => {
     const r = kanvas.getBoundingClientRect();
     sinar.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), kamera);
-    const kena = sinar.intersectObject(akar, true).find((h) => h.object.material !== hantu && !h.object.material.transparent);
-    let o = kena?.object;
-    while (o && o.parent !== akar) o = o.parent;
-    onPilih?.(Object.keys(bagian).find((k) => bagian[k] === o) || null);
+    const kena = sinar.intersectObject(akar, true).map((h) => ({ h, k: kunciDari(h.object) })).filter((x) => x.k);
+    const bening = (x) => !!(x.h.object.userData.asli ?? x.h.object.material).transparent;
+    if (!kena.length || !bening(kena[0])) return kena[0]?.k ?? null;
+    const kotakK = new THREE.Box3().setFromObject(bagian[kena[0].k]).expandByScalar(R * 0.01);
+    return (kena.find((x) => !bening(x) && kotakK.containsPoint(x.h.point)) ?? kena[0]).k;
+  };
+  /* sentuhan tetikus: nama bagian di dekat penunjuk, bagiannya berpendar tipis. Di layar sentuh cukup ketuk. */
+  const tip = document.createElement("span");
+  tip.className = "alat-tip"; tip.hidden = true; tip.setAttribute("aria-hidden", "true"); wadah.append(tip);
+  let turun = null, geserKe = null, antreSentuh = 0;
+  const sentuh = (k, e) => {
+    const teks = k && nama?.(k);
+    tip.hidden = !teks;
+    if (teks) {
+      tip.textContent = teks;
+      const r = wadah.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      tip.style.left = Math.max(4, Math.min(x + 14, r.width - tip.offsetWidth - 6)) + "px"; tip.style.top = (y > 46 ? y - 38 : y + 20) + "px";
+    }
+    kanvas.classList.toggle("alat-tunjuk", !!k);
+    if (k !== disentuh) { disentuh = k; warnai(); }
+  };
+  kanvas.addEventListener("pointermove", (e) => {
+    if (e.pointerType === "touch" || e.buttons) return;
+    geserKe = e;
+    antreSentuh ||= requestAnimationFrame(() => { antreSentuh = 0; if (!mati && geserKe) sentuh(di(geserKe), geserKe); });
   });
+  kanvas.addEventListener("pointerleave", () => { geserKe = null; if (!mati) sentuh(null); });
+  kanvas.addEventListener("pointerdown", (e) => { turun = [e.clientX, e.clientY]; geserKe = null; sentuh(null); });
+  kanvas.addEventListener("pointerup", (e) => { if (turun && Math.hypot(e.clientX - turun[0], e.clientY - turun[1]) <= 5) onPilih?.(di(e)); });
   kanvas.addEventListener("keydown", (e) => {
     const geser = { ArrowLeft: [-0.2, 0], ArrowRight: [0.2, 0], ArrowUp: [0, -0.12], ArrowDown: [0, 0.12] }[e.key];
     const zum = { "+": 0.88, "=": 0.88, "-": 1.14 }[e.key];
@@ -147,10 +172,10 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
 
   function buang() {
     if (mati) return;
-    mati = true; cancelAnimationFrame(antre);
+    mati = true; cancelAnimationFrame(antre); cancelAnimationFrame(antreSentuh); tip.remove();
     ubah.disconnect(); lihat.disconnect(); document.removeEventListener("visibilitychange", tampak); kendali.dispose();
     adegan.traverse((o) => { o.geometry?.dispose(); o.material?.map?.dispose(); o.material?.dispose(); o.isInstancedMesh && o.dispose(); });
-    for (const m of [...Object.values(bahan).filter((x) => x.isMaterial), ...terang.values(), hantu, lantai.material]) m.dispose();
+    for (const m of [...Object.values(bahan).filter((x) => x.isMaterial), ...terang.values(), ...sentuhan.values(), hantu, lantai.material]) m.dispose();
     surya.shadow.map?.dispose(); langit.shadow.map?.dispose(); halus?.buang(); env.dispose(); renderer.dispose(); kanvas.remove();
   }
 

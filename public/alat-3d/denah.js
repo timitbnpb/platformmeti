@@ -91,7 +91,7 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
       const ids = [...new Set(denah.simpul.flatMap((x) => (x.alat ? [x.alat] : [])))];
       const [mesin, { susun }, ...modul] = await Promise.all([import("/alat-3d/mesin3d.js"), import("/alat-3d/denah3d.js"), ...ids.map((i) => import(`/alat-3d/model/${i}.js`))]);
       const model = Object.fromEntries(ids.map((i, n) => [i, modul[n].buat]));
-      adegan = await mesin.pasangAdegan(layar, denah.id, { buat: (THREE, b) => susun(THREE, b, denah, model, tx, { labelAlur: layar.clientWidth >= 600 }), onHilang: gagal, onPilih: (k) => { if (k && k !== terpilih) pilih(k); } });
+      adegan = await mesin.pasangAdegan(layar, denah.id, { buat: (THREE, b) => susun(THREE, b, denah, model, tx, { labelAlur: layar.clientWidth >= 600 }), onHilang: gagal, nama: (k) => simpul.has(k) ? namaSimpul(simpul.get(k)) : "", onPilih: (k) => { if (k && k !== terpilih) pilih(k); } });
       if (!akar.isConnected) { adegan.buang(); return; }
       adegan.kanvas.setAttribute("aria-label", t("alat3d.kanvas", { nama }));
       layar.classList.add("alat-hidup"); tombol.hidden = true; status.textContent = "";
