@@ -43,7 +43,7 @@ test('statistik_pln: kapasitas dan produksi cocok total nasional sumber', () => 
   assert.ok(Math.abs(prod - 343891.75) < 1, 'produksi ' + prod);
   const jual = j.wilayah_pln.reduce((a, w) => a + w.penjualan_gwh, 0);
   assert.ok(Math.abs(jual - 306219.424) < 1, 'penjualan ' + jual);
-  assert.equal(j.baris.find(b => b.provinsi === 'Riau').beban_puncak_mw, null); // tidak dikarang
+  j.baris.forEach(b => assert.ok(b.beban_puncak_mw == null || b.beban_puncak_mw > 0)); const riau = j.baris.find(b => b.provinsi === 'Riau'); assert.ok(riau.beban_puncak_mw === null || riau.sumber_isian?.beban_puncak_mw); // tidak dikarang
 });
 
 test('emisi_provinsi: tidak memalsukan emisi dari mitigasi', () => {

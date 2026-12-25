@@ -334,13 +334,14 @@ export async function profilProvinsi(p, data, $) {
   try { d = await muatData("wilayah/" + encodeURIComponent(p.kode) + ".json"); } catch (e) { /* bagian tambahan disembunyikan */ }
   let ds = null;
   try { ds = await muatData("desa_energi.json"); } catch (e) { /* bagian status desa disembunyikan */ }
-  $("profil-isi").innerHTML = kepala(data, p) + [ringkasan(p), kelistrikan(p), desa(p, ds), potensi(p), '<div id="wpr-ruptl" class="jm-hantu"></div>', '<div class="tp-wadah" id="tpAnalisis"></div>', rued(p, cap), K.petaSeksi(p), klaimTempat(), proyek(p), K.organisasi(p), '<div id="wp-meti"></div>', pakar(p, d), regulasi(p), K.emisi(p, d), await bagianWilayah(p.kode, p.nama).catch(() => ""), berita(p, d), '<div class="tp-wadah" id="tpWaktu"></div>', K.banding(data, p), '<div class="tp-wadah" id="tpRapor"></div>', await terkaitHtml("provinsi", String(p.kode), { kecuali: ["proyek", "org", "berita"] })].join("");
+  $("profil-isi").innerHTML = kepala(data, p) + [ringkasan(p), kelistrikan(p), desa(p, ds), potensi(p), '<div id="wp-ptn"></div>', '<div id="wpr-ruptl" class="jm-hantu"></div>', '<div class="tp-wadah" id="tpAnalisis"></div>', rued(p, cap), K.petaSeksi(p), klaimTempat(), proyek(p), K.organisasi(p), '<div id="wp-meti"></div>', pakar(p, d), regulasi(p), K.emisi(p, d), await bagianWilayah(p.kode, p.nama).catch(() => ""), berita(p, d), '<div class="tp-wadah" id="tpWaktu"></div>', K.banding(data, p), '<div class="tp-wadah" id="tpRapor"></div>', await terkaitHtml("provinsi", String(p.kode), { kecuali: ["proyek", "org", "berita"] })].join("");
   $("cara").innerHTML = `<p>${esc(t("wl.cara_profil"))}</p>${["potensi", "sisa", "capaian", "peringkat", "emisi"].map((k) => `<p><b>${esc(t("met.pw." + k + ".j"))}.</b> ${esc(t("met.pw." + k))}</p>`).join("")}<p><a href="/metode#peta-wilayah">${esc(t("wl.cara_link"))}</a></p>`;
   $("profil-isi").querySelector(".jm-wp-nama .jm-ex-aksi")?.insertAdjacentHTML("afterbegin", tombolIkuti({ jenis: "provinsi", id: p.kode, nama: p.nama }));
   pasangIkuti($("profil-isi"));
   pasangBar($("profil-isi")); warnaiDesa($("profil-isi")); petaMini(p);
   isiRuptl(p, document.getElementById("wpr-ruptl"));
   isiMetiWilayah(p); isiKlaim(p);
+  import("/potensi_prov.js").then((m) => m.pasangDiWilayah(document.getElementById("wp-ptn"), p.kode)).catch(() => {}); /* analisis Potensi Indonesia (E-49); berkas belum terbit = kartu tidak tampil */
   K.pasang($("profil-isi")); pasangPakar($("profil-isi"));
   RAPOR = { p, C: cap }; if (!raporTerpasang) { raporTerpasang = true; pasangRapor($("profil-isi"), () => RAPOR); }
   K.bukaPeta(p);

@@ -1,0 +1,68 @@
+{
+ "berkas": "wkp.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "wkp_bora_pulu",
+   "isi": {
+    "pemegang": "PT EDC Indonesia"
+   },
+   "sumber": {
+    "pemegang": "https://www.petromindo.com/news/article/edc-completes-3g-surveys-at-bora-pulu-geothermal-block"
+   }
+  },
+  {
+   "id": "pspe_cubudak_panti",
+   "isi": {
+    "pemegang": "Pertamina Geothermal Energy"
+   },
+   "sumber": {
+    "pemegang": "https://www.bloombergtechnoz.com/detail-news/97502/pgeo-menang-lelang-eksplorasi-blok-panas-bumi-cubadak-panti"
+   }
+  },
+  {
+   "id": "wkp_patuha",
+   "isi": {
+    "terpasang_mw": 55,
+    "rencana_mw": 55
+   },
+   "sumber": {
+    "terpasang_mw": "https://katadata.co.id/ekonomi-hijau/energi-baru/6abfc5b18ab11/geo-dipa-bidik-1-gw-pembangkit-panas-bumi-dalam-10-tahun-butuh-rp-102-triliun",
+    "rencana_mw": "https://katadata.co.id/ekonomi-hijau/energi-baru/6abfc5b18ab11/geo-dipa-bidik-1-gw-pembangkit-panas-bumi-dalam-10-tahun-butuh-rp-102-triliun"
+   }
+  },
+  {
+   "id": "wkp_kamojang",
+   "isi": {
+    "pemegang": "Pertamina Geothermal Energy",
+    "rencana_mw": 5
+   },
+   "sumber": {
+    "pemegang": "https://investortrust.id/business/84756/pltp-kamojang-pge-pgeo-salurkan-1-326-gwh-listrik-hingga-kuartal-iii-2025",
+    "rencana_mw": "https://investortrust.id/business/84756/pltp-kamojang-pge-pgeo-salurkan-1-326-gwh-listrik-hingga-kuartal-iii-2025"
+   }
+  },
+  {
+   "id": "wkp_ulubelu",
+   "isi": {
+    "terpasang_mw": 220,
+    "rencana_mw": 30
+   },
+   "sumber": {
+    "terpasang_mw": "https://lestari.kompas.com/read/2025/03/16/170200386/20-persen-listrik-lampung-sudah-berasal-dari-energi-terbarukan",
+    "rencana_mw": "https://katadata.co.id/finansial/bursa/6a8a7d81a7884/pge-pgeo-kebut-bisnis-panas-bumi-garap-3-proyek-di-sumatra-sulawesi"
+   }
+  },
+  {
+   "id": "wkp_lahendong",
+   "isi": {
+    "terpasang_mw": 120,
+    "rencana_mw": 15
+   },
+   "sumber": {
+    "terpasang_mw": "https://www.thinkgeoenergy.com/pertamina-geothermal-submits-technical-documents-for-lahendong-field-expansion-projects/",
+    "rencana_mw": "https://katadata.co.id/finansial/bursa/6a8a7d81a7884/pge-pgeo-kebut-bisnis-panas-bumi-garap-3-proyek-di-sumatra-sulawesi"
+   }
+  }
+ ]
+}

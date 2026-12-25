@@ -1,0 +1,2096 @@
+{
+ "sektor": [
+  {
+   "kode": "jaringan",
+   "nama": {
+    "id": "Transmisi, gardu, dan jaringan",
+    "en": "Transmission, substations and grid"
+   },
+   "risiko": [
+    {
+     "id": "lahan-row",
+     "nama": {
+      "id": "Pembebasan tapak tower dan ruang bebas berlarut",
+      "en": "Tower sites and right of way take years to acquire"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "bangun",
+     "peluang": 5,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Muncul di kedua evaluasi proyek transmisi yang dibaca dan disebut Kementerian ESDM; menunda seluruh jalur walau hanya beberapa tapak yang tersisa.",
+      "en": "Found in both transmission evaluations reviewed and cited by the energy ministry; a few missing tower sites can hold up a whole line."
+     },
+     "bukti": {
+      "id": "JICA mencatat transmisi Sumatra mundur karena sekitar seribu pemilik lahan harus dinilai satu per satu dan sebagian desa menolak menjual.",
+      "en": "JICA found the Sumatra line slipped because about a thousand landowners needed individual appraisal and some villages refused to sell."
+     },
+     "contoh_indonesia": {
+      "id": "SUTT 150 kV menuju Jampang Kulon, Sukabumi, tertahan lebih dari setahun di dua tapak tower dari 88.",
+      "en": "The 150 kV line to Jampang Kulon, Sukabumi, stalled for over a year at two of 88 tower sites."
+     },
+     "mitigasi": {
+      "id": "Bebaskan lahan sebelum kontrak konstruksi, survei sosial sejak penetapan trase, siapkan trase cadangan dan konsinyasi.",
+      "en": "Acquire land before awarding construction, survey social conditions when routing, keep alternative routes and court deposit procedures ready."
+     },
+     "penanggung": {
+      "id": "PLN, pemerintah daerah, kantor pertanahan",
+      "en": "PLN, local government, land office"
+     },
+     "sumber": [
+      "jaringan-desa-jica-sumatra",
+      "jaringan-desa-jica-jawabali",
+      "jaringan-desa-jampang",
+      "jaringan-desa-kontan-37"
+     ]
+    },
+    {
+     "id": "tolak-warga",
+     "nama": {
+      "id": "Penolakan warga atau tokoh adat dan agama terhadap trase",
+      "en": "Community or religious opposition to the route"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Tidak di setiap proyek, tetapi bisa membatalkan proyek besar.",
+      "en": "Not in every project, but it can kill a large one."
+     },
+     "bukti": {
+      "id": "Rencana SUTET Jawa ke Bali ditentang antara lain karena menara dekat Pura Segara Rupek; laporan 2018 menyebut penolakan agama dan budaya yang besar.",
+      "en": "The planned Java to Bali line drew opposition partly because a tower would stand near a sacred temple; 2018 reporting noted strong religious and cultural resistance."
+     },
+     "contoh_indonesia": {
+      "id": "Penyeberangan SUTET 500 kV Jawa ke Bali.",
+      "en": "The 500 kV Java to Bali overhead crossing."
+     },
+     "mitigasi": {
+      "id": "Konsultasi sebelum desain dikunci, hindari kawasan suci, pertimbangkan kabel laut.",
+      "en": "Consult before fixing the design, avoid sacred areas, consider a submarine cable."
+     },
+     "penanggung": {
+      "id": "PLN, pemerintah provinsi",
+      "en": "PLN, provincial government"
+     },
+     "sumber": [
+      "jaringan-desa-jp-sutet",
+      "jaringan-desa-wiki-jawabali"
+     ]
+    },
+    {
+     "id": "izin-hutan",
+     "nama": {
+      "id": "Izin lintas kawasan hutan dan izin berlapis",
+      "en": "Forest-area permits and layered licensing"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Jalur panjang hampir pasti memotong kawasan berizin khusus; biasanya menunda, jarang membatalkan.",
+      "en": "Long lines almost always cross restricted land; it usually delays rather than cancels."
+     },
+     "bukti": {
+      "id": "Kementerian ESDM menyebut izin, termasuk pinjam pakai kawasan hutan, sebagai kendala; pada proyek infrastruktur energi prioritas Uni Eropa, pemberian izin rata-rata 4,3 tahun.",
+      "en": "The energy ministry names permits, including forest-use approval, as an obstacle; on EU priority energy infrastructure projects permit granting averages 4.3 years."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Petakan status kawasan saat perencanaan RUPTL dan ajukan izin paralel.",
+      "en": "Map land status at planning stage and file permits in parallel."
+     },
+     "penanggung": {
+      "id": "PLN, Kementerian Kehutanan, Kementerian ESDM",
+      "en": "PLN, forestry ministry, energy ministry"
+     },
+     "sumber": [
+      "jaringan-desa-kontan-37",
+      "jaringan-desa-acer"
+     ]
+    },
+    {
+     "id": "pendanaan",
+     "nama": {
+      "id": "Modal tidak cukup atau proyek dicoret dari rencana",
+      "en": "Capital shortfall or removal from the plan"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Jaringan bergantung pada kemampuan modal PLN dan skema pembiayaan.",
+      "en": "The grid depends on PLN's capital capacity and financing schemes."
+     },
+     "bukti": {
+      "id": "Anggota Dewan Energi Nasional menyebut keterbatasan modal sebagai penghambat transmisi.",
+      "en": "A National Energy Council member names limited capital as a barrier to transmission."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Skema pembiayaan campuran atau sewa jaringan, urutan prioritas yang tetap antarrevisi rencana.",
+      "en": "Blended finance or wheeling fees, and priorities that stay stable across plan revisions."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, PLN, Kementerian Keuangan",
+      "en": "Energy ministry, PLN, finance ministry"
+     },
+     "sumber": [
+      "jaringan-desa-kontan-37"
+     ]
+    },
+    {
+     "id": "tidak-sinkron",
+     "nama": {
+      "id": "Pembangkit dan jaringan tidak selesai bersamaan",
+      "en": "Generation and grid are not finished together"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Target tahunan transmisi sering jauh meleset sehingga daya baru tidak tersalur.",
+      "en": "Annual line targets are often badly missed, leaving new power stranded."
+     },
+     "bukti": {
+      "id": "Transmisi 2025 sekitar 3.241 kms dari target hampir 9.000 kms.",
+      "en": "About 3,241 circuit km were delivered in 2025 against a target near 9,000."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Satukan jadwal lelang pembangkit dan evakuasi daya.",
+      "en": "Tender generation and evacuation lines on one schedule."
+     },
+     "penanggung": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "sumber": [
+      "jaringan-desa-kontan-37"
+     ]
+    },
+    {
+     "id": "pengadaan",
+     "nama": {
+      "id": "Lelang lambat, diulang, atau kontraktor lemah",
+      "en": "Slow or repeated tendering and weak contractors"
+     },
+     "jenis": "konstruksi",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Menambah bertahun-tahun pada jadwal tetapi proyek biasanya tetap selesai.",
+      "en": "It can add years, though projects usually still finish."
+     },
+     "bukti": {
+      "id": "Proyek SUTET Jawa-Bali terlambat di pengadaan akibat evaluasi lelang pada krisis 1990-an, perubahan lingkup, dan lelang ulang.",
+      "en": "The Java-Bali 500 kV project lost years in procurement to tender evaluation during the 1990s crisis, scope changes and re-tendering."
+     },
+     "contoh_indonesia": {
+      "id": "Transmisi 500 kV Jawa-Bali tahap I sampai III.",
+      "en": "Java-Bali 500 kV transmission phases I to III."
+     },
+     "mitigasi": {
+      "id": "Kunci lingkup sebelum lelang, klausul penyesuaian harga, prakualifikasi kontraktor.",
+      "en": "Fix scope before tendering, include price adjustment clauses, prequalify contractors."
+     },
+     "penanggung": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "sumber": [
+      "jaringan-desa-jica-jawabali"
+     ]
+    },
+    {
+     "id": "kaskade",
+     "nama": {
+      "id": "Gangguan satu ruas menjadi padam massal",
+      "en": "One line fault cascades into a mass blackout"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Jarang, tetapi dampaknya pemadaman luas lintas daerah.",
+      "en": "Rare, but the impact is a wide blackout across regions."
+     },
+     "bukti": {
+      "id": "Gangguan 500 kV Ungaran-Pemalang memadamkan Jakarta dan sekitarnya pada 2019; gangguan 275 kV memicu padam luas di Sumatra pada 2026.",
+      "en": "A 500 kV fault blacked out greater Jakarta in 2019; a 275 kV fault triggered a wide Sumatra blackout in 2026."
+     },
+     "contoh_indonesia": {
+      "id": "Padam Sumatra 22 Mei 2026.",
+      "en": "Sumatra blackout of 22 May 2026."
+     },
+     "mitigasi": {
+      "id": "Jalur cadangan, proteksi dan kontrol sistem yang diperbarui, hasil investigasi dibuka.",
+      "en": "Redundant paths, updated protection and control, published investigation results."
+     },
+     "penanggung": {
+      "id": "PLN, Kementerian ESDM",
+      "en": "PLN, energy ministry"
+     },
+     "sumber": [
+      "jaringan-desa-liputan-2019",
+      "jaringan-desa-metro-2026",
+      "jaringan-desa-iesr-blackout"
+     ]
+    },
+    {
+     "id": "bencana",
+     "nama": {
+      "id": "Tower roboh akibat banjir, longsor, atau angin",
+      "en": "Towers brought down by floods, landslides or wind"
+     },
+     "jenis": "cuaca-bencana",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Berulang di daerah rawan; pemulihan memakai tower darurat.",
+      "en": "Recurs in exposed areas; recovery relies on emergency towers."
+     },
+     "bukti": {
+      "id": "Banjir bandang di Bireuen 2025 merusak lima tower 150 kV, empat roboh; proyek Sumatra juga harus membangun ulang beberapa tower akibat bencana.",
+      "en": "A 2025 flash flood in Bireuen damaged five 150 kV towers, four collapsing; the Sumatra interconnector also had to rebuild towers after a disaster."
+     },
+     "contoh_indonesia": {
+      "id": "Lima tower terdampak di Bireuen, Aceh, pada 2025 yang mengganggu pasokan di banyak wilayah Aceh.",
+      "en": "Five towers hit in Bireuen, Aceh, in 2025, disrupting supply across much of Aceh."
+     },
+     "mitigasi": {
+      "id": "Kajian bahaya pada tiap tapak, perkuatan fondasi, stok tower darurat.",
+      "en": "Hazard study per tower site, stronger foundations, stock of emergency towers."
+     },
+     "penanggung": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "sumber": [
+      "jaringan-desa-aceh-tower",
+      "jaringan-desa-jica-sumatra"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "rencana-2025",
+     "ukuran": {
+      "id": "Panjang transmisi yang terlaksana dibanding target RUPTL setahun",
+      "en": "Circuit length delivered against the one-year plan target"
+     },
+     "wilayah": "Indonesia",
+     "n": null,
+     "dari": null,
+     "persen": 37,
+     "tahun": "2025",
+     "batas": {
+      "id": "Target disebut hampir 9.000 kms sehingga angka bulat. PLN melaporkan 3.694 kms terlaksana untuk 2025 sampai Juni 2026 dan memperkirakan 4.138 kms pada akhir 2026, di atas target kumulatif 4.051 kms; ukuran dan targetnya berbeda.",
+      "en": "The target is quoted as nearly 9,000 circuit km, so it is rounded. PLN reports 3,694 circuit km built from 2025 to June 2026 and expects 4,138 by end 2026, above its 4,051 cumulative target; a different measure and target."
+     },
+     "bukti": "media",
+     "sumber": [
+      "jaringan-desa-kontan-37"
+     ]
+    },
+    {
+     "id": "rencana-5th",
+     "ukuran": {
+      "id": "Rata-rata realisasi penambahan transmisi terhadap RUPTL",
+      "en": "Average transmission additions against the plan"
+     },
+     "wilayah": "Indonesia",
+     "n": null,
+     "dari": null,
+     "persen": 42.3,
+     "tahun": "2021-2025",
+     "batas": {
+      "id": "Disampaikan anggota Dewan Energi Nasional kepada media; cara hitung tidak dirinci.",
+      "en": "Stated by a National Energy Council member to media; method not given."
+     },
+     "bukti": "media",
+     "sumber": [
+      "jaringan-desa-kontan-37"
+     ]
+    },
+    {
+     "id": "tepat-jica",
+     "ukuran": {
+      "id": "Proyek transmisi yang selesai sesuai jadwal dalam dua evaluasi JICA",
+      "en": "Transmission projects finished on schedule in two JICA evaluations"
+     },
+     "wilayah": "Indonesia",
+     "n": 0,
+     "dari": 2,
+     "persen": 0,
+     "tahun": "1995-2019",
+     "batas": {
+      "id": "Hanya dua proyek berpinjaman JICA yang dibaca; bukan sampel acak.",
+      "en": "Only two JICA-funded projects were reviewed; not a random sample."
+     },
+     "bukti": "resmi",
+     "sumber": [
+      "jaringan-desa-jica-jawabali",
+      "jaringan-desa-jica-sumatra"
+     ]
+    },
+    {
+     "id": "acer-tepat",
+     "ukuran": {
+      "id": "Proyek listrik prioritas Uni Eropa yang tidak tertunda atau dijadwal ulang",
+      "en": "EU priority electricity projects not delayed or rescheduled"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 67,
+     "tahun": "2025",
+     "batas": {
+      "id": "Dihitung dari pernyataan bahwa sepertiga tertunda atau dijadwal ulang; hanya Uni Eropa, bukan Indonesia.",
+      "en": "Derived from the statement that one third were delayed or rescheduled; European Union only, not Indonesia."
+     },
+     "bukti": "resmi",
+     "sumber": [
+      "jaringan-desa-acer"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Keterlambatan transmisi 500 kV Jawa-Bali (rencana 57 bulan, jadi 132 bulan)",
+      "en": "Delay of the Java-Bali 500 kV lines (57 months planned, 132 actual)"
+     },
+     "nilai": 75,
+     "satuan": {
+      "id": "bulan",
+      "en": "months"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "1995-2006",
+     "sumber": [
+      "jaringan-desa-jica-jawabali"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Keterlambatan interkoneksi Sumatra Utara-Barat (rencana 62 bulan, jadi 144 bulan)",
+      "en": "Delay of the North-West Sumatra interconnector (62 months planned, 144 actual)"
+     },
+     "nilai": 82,
+     "satuan": {
+      "id": "bulan",
+      "en": "months"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2019",
+     "sumber": [
+      "jaringan-desa-jica-sumatra"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Biaya akhir interkoneksi Sumatra terhadap rencana",
+      "en": "Sumatra interconnector final cost against plan"
+     },
+     "nilai": 101,
+     "satuan": {
+      "id": "persen dari rencana",
+      "en": "percent of plan"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2019",
+     "sumber": [
+      "jaringan-desa-jica-sumatra"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Biaya akhir transmisi Jawa-Bali terhadap rencana, setelah gardu yang dibatalkan dikeluarkan dari hitungan",
+      "en": "Final cost of the Java-Bali transmission against plan, with the cancelled substation removed from the comparison"
+     },
+     "nilai": 86,
+     "satuan": {
+      "id": "persen dari rencana",
+      "en": "percent of plan"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2006",
+     "sumber": [
+      "jaringan-desa-jica-jawabali"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Rata-rata lama pemberian izin proyek infrastruktur energi prioritas Uni Eropa",
+      "en": "Average permit granting time on EU priority energy infrastructure projects"
+     },
+     "nilai": 4.3,
+     "satuan": {
+      "id": "tahun",
+      "en": "years"
+     },
+     "wilayah": "Uni Eropa",
+     "tahun": "2025",
+     "sumber": [
+      "jaringan-desa-acer"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "SUTET penyeberangan Jawa ke Bali",
+      "en": "Java to Bali overhead crossing"
+     },
+     "tempat": {
+      "id": "Banyuwangi dan Buleleng",
+      "en": "Banyuwangi and Buleleng"
+     },
+     "tahun": "2011-2018",
+     "sebab": {
+      "id": "Penolakan dengan alasan agama dan budaya; pada 2018 ada tanda proyek tidak akan terwujud.",
+      "en": "Religious and cultural opposition; by 2018 there were signs it might never be built."
+     },
+     "pelajaran": {
+      "id": "Uji penerimaan trase sebelum pengadaan.",
+      "en": "Test route acceptance before procurement."
+     },
+     "sumber": [
+      "jaringan-desa-jp-sutet",
+      "jaringan-desa-wiki-jawabali"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Transmisi HVDC Sumatra ke Jawa",
+      "en": "Sumatra to Java HVDC link"
+     },
+     "tempat": {
+      "id": "Sumatra dan Jawa",
+      "en": "Sumatra and Java"
+     },
+     "tahun": "2016",
+     "sebab": {
+      "id": "Dicoret dari RUPTL karena Sumatra sendiri masih kekurangan daya.",
+      "en": "Removed from the plan because Sumatra itself was short of power."
+     },
+     "pelajaran": {
+      "id": "Interkoneksi bergantung pada neraca daya daerah pengirim.",
+      "en": "An interconnector depends on the sending region having surplus."
+     },
+     "sumber": [
+      "jaringan-desa-hvdc"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Padam Jawa 4 Agustus 2019",
+      "en": "Java blackout of 4 August 2019"
+     },
+     "tempat": {
+      "id": "Jakarta, Jawa Barat",
+      "en": "Jakarta, West Java"
+     },
+     "tahun": "2019",
+     "sebab": {
+      "id": "Gangguan transmisi 500 kV Ungaran-Pemalang.",
+      "en": "Fault on the Ungaran-Pemalang 500 kV line."
+     },
+     "pelajaran": {
+      "id": "Jalur utama butuh cadangan yang teruji.",
+      "en": "Backbone lines need tested redundancy."
+     },
+     "sumber": [
+      "jaringan-desa-liputan-2019"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Padam massal Sumatra 22 Mei 2026",
+      "en": "Sumatra mass blackout of 22 May 2026"
+     },
+     "tempat": {
+      "id": "Sumatra",
+      "en": "Sumatra"
+     },
+     "tahun": "2026",
+     "sebab": {
+      "id": "Menurut PLN, gangguan transmisi 275 kV saat cuaca buruk; IESR menilai akarnya lebih dalam pada cadangan jaringan dan proteksi.",
+      "en": "PLN cites a 275 kV fault in bad weather; IESR argues deeper redundancy and protection weaknesses."
+     },
+     "pelajaran": {
+      "id": "Satu gangguan seharusnya tidak meluas; buka hasil investigasi.",
+      "en": "A single fault should not spread; publish investigations."
+     },
+     "sumber": [
+      "jaringan-desa-metro-2026",
+      "jaringan-desa-iesr-blackout"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "Interkoneksi Sumatra Utara-Barat",
+      "en": "North-West Sumatra interconnector"
+     },
+     "tempat": {
+      "id": "Sumatra Utara dan Sumatra Barat",
+      "en": "North and West Sumatra"
+     },
+     "tahun": "2019",
+     "kunci": {
+      "id": "Sangat terlambat tetapi manfaatnya tercapai dan keberlanjutan dinilai tinggi; patroli tower melibatkan warga setempat.",
+      "en": "Very late, yet effectiveness and sustainability rated high; local residents patrol the towers."
+     },
+     "sumber": [
+      "jaringan-desa-jica-sumatra"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penguatan transmisi 500 kV Jawa-Bali",
+      "en": "Java-Bali 500 kV reinforcement"
+     },
+     "tempat": {
+      "id": "Jalur selatan Jawa",
+      "en": "Southern Java corridor"
+     },
+     "tahun": "2006",
+     "kunci": {
+      "id": "Selesai dengan biaya di bawah rencana walau terlambat; sebagian peralatan dibeli di dalam negeri, dan pelemahan rupiah serta pembatalan satu gardu ikut menurunkan biaya.",
+      "en": "Finished under budget despite delays; some equipment was sourced domestically, and rupiah depreciation and a cancelled substation also lowered the cost."
+     },
+     "sumber": [
+      "jaringan-desa-jica-jawabali"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "0 dari 2 proyek transmisi di Indonesia dalam evaluasi JICA yang dibaca (1995 sampai 2019) selesai tepat waktu; keduanya makan waktu 232 persen dari rencana.",
+      "en": "0 of 2 Indonesian transmission projects in the JICA evaluations reviewed (1995 to 2019) finished on time; both took 232 percent of the planned period."
+     },
+     "n": 0,
+     "dari": 2,
+     "sumber": [
+      "jaringan-desa-jica-jawabali",
+      "jaringan-desa-jica-sumatra"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Indonesia, hanya sekitar 37 dari tiap 100 kilometer sirkuit transmisi yang ditargetkan RUPTL untuk 2025 terlaksana.",
+      "en": "In Indonesia, only about 37 of every 100 circuit km of transmission targeted in the 2025 PLN plan were built."
+     },
+     "n": 37,
+     "dari": 100,
+     "sumber": [
+      "jaringan-desa-kontan-37"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "1 dari 3 proyek listrik prioritas Uni Eropa tertunda atau dijadwal ulang (pemantauan ACER, 2025).",
+      "en": "1 in 3 EU priority electricity projects was delayed or rescheduled (ACER monitoring, 2025)."
+     },
+     "n": 1,
+     "dari": 3,
+     "sumber": [
+      "jaringan-desa-acer"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di proyek SUTT menuju Jampang Kulon, Sukabumi (2025), 2 dari 88 tapak tower tertahan lebih dari setahun sehingga jalur belum tersambung.",
+      "en": "On the line to Jampang Kulon, Sukabumi (2025), 2 of 88 tower sites were stuck for over a year, leaving the line unfinished."
+     },
+     "n": 2,
+     "dari": 88,
+     "sumber": [
+      "jaringan-desa-jampang"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Banjir Bireuen, Aceh, 2025: 4 dari 5 tower yang terdampak roboh.",
+      "en": "Bireuen flood, Aceh, 2025: 4 of the 5 towers hit collapsed."
+     },
+     "n": 4,
+     "dari": 5,
+     "sumber": [
+      "jaringan-desa-aceh-tower"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "listrik-desa",
+   "nama": {
+    "id": "Listrik desa dan pembangkit terpencil",
+    "en": "Village electrification and remote generation"
+   },
+   "risiko": [
+    {
+     "id": "tanpa-perawatan",
+     "nama": {
+      "id": "Tidak ada dana dan pengelola untuk merawat",
+      "en": "No money or manager for maintenance"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 5,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Disebut berulang oleh ESDM, survei GIZ, dan evaluasi MCC.",
+      "en": "Named repeatedly by the ministry, the GIZ survey and the MCC evaluation."
+     },
+     "bukti": {
+      "id": "Tarif desa belum menutup honor pengelola dan perbaikan.",
+      "en": "Village tariffs do not cover operator pay and repairs."
+     },
+     "contoh_indonesia": {
+      "id": "Di Loko Kalada, Sumba Barat Daya, iuran macet sehingga kas BUMDes tidak punya anggaran perawatan PLTS.",
+      "en": "In Loko Kalada, Southwest Sumba, fees stopped and the village enterprise had no maintenance budget."
+     },
+     "mitigasi": {
+      "id": "Tarif yang disepakati, dana cadangan penggantian baterai, pendamping tingkat kabupaten.",
+      "en": "Agreed tariffs, a battery replacement reserve, district-level support."
+     },
+     "penanggung": {
+      "id": "Pemerintah desa dan kabupaten, Kementerian ESDM",
+      "en": "Village and district governments, energy ministry"
+     },
+     "sumber": [
+      "jaringan-desa-endev",
+      "jaringan-desa-kompas-sumba",
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "id": "teknisi",
+     "nama": {
+      "id": "Teknisi dan suku cadang jauh dari lokasi",
+      "en": "Technicians and spares are far away"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Lokasi terpencil membuat kerusakan kecil menjadi lama padam.",
+      "en": "Remoteness turns small faults into long outages."
+     },
+     "bukti": {
+      "id": "Survei GIZ menemukan teknisi PLTS sangat terbatas; evaluasi MCC menemukan sebab tersering unit mati adalah perbaikan besar yang tidak dilakukan.",
+      "en": "GIZ found very few PV technicians; MCC found the most common cause of dead systems was major repairs never done."
+     },
+     "contoh_indonesia": {
+      "id": "Operator PLTS Loko Kalada bukan warga desa sehingga tidak sigap saat ada kendala.",
+      "en": "The Loko Kalada operator was not a local, so faults waited."
+     },
+     "mitigasi": {
+      "id": "Latih operator warga setempat, bengkel kabupaten, kontrak layanan beberapa tahun dengan pemasang.",
+      "en": "Train local operators, district workshops, multi-year service contracts with installers."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, pemerintah kabupaten, kontraktor",
+      "en": "Energy ministry, district government, contractors"
+     },
+     "sumber": [
+      "jaringan-desa-endev",
+      "jaringan-desa-duke",
+      "jaringan-desa-kompas-sumba"
+     ]
+    },
+    {
+     "id": "serah-terima",
+     "nama": {
+      "id": "Serah terima aset ke daerah macet",
+      "en": "Asset handover to local government stalls"
+     },
+     "jenis": "aturan",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Terjadi pada ratusan miliar rupiah aset; unit tanpa pemilik tidak diperbaiki.",
+      "en": "Affected hundreds of billions of rupiah of assets; unowned units go unrepaired."
+     },
+     "bukti": {
+      "id": "Pada 2017, 126 dari 686 unit ESDM belum diserahterimakan; BPK menyebut proses hibah dan pergantian kepala daerah sebagai penghambat.",
+      "en": "In 2017, 126 of 686 ministry units had not been handed over; the audit board cited slow grant transfer and changes of regional heads."
+     },
+     "contoh_indonesia": {
+      "id": "126 kegiatan senilai Rp1,044 triliun.",
+      "en": "126 activities worth Rp1.044 trillion."
+     },
+     "mitigasi": {
+      "id": "Penerima aset dan anggaran perawatan disepakati sebelum dibangun.",
+      "en": "Agree the asset owner and maintenance budget before construction."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, Kementerian Keuangan, pemerintah daerah",
+      "en": "Energy and finance ministries, local governments"
+     },
+     "sumber": [
+      "jaringan-desa-esdm-2017",
+      "jaringan-desa-bpk-detik",
+      "jaringan-desa-sdm-2016"
+     ]
+    },
+    {
+     "id": "baterai-mutu",
+     "nama": {
+      "id": "Baterai dan peralatan cepat rusak",
+      "en": "Batteries and equipment fail early"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Kerusakan muncul dalam beberapa tahun, sebelum kas desa terbentuk.",
+      "en": "Failures appear within years, before village finances are in place."
+     },
+     "bukti": {
+      "id": "Evaluasi MCC menemukan sedikitnya 4 hibah dengan mutu peralatan buruk, terutama yang memakai baterai surya.",
+      "en": "MCC found at least 4 grants with major quality defects, especially solar-charged batteries."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Standar mutu wajib, uji terima, garansi baterai, pemantauan jarak jauh.",
+      "en": "Mandatory quality standards, acceptance testing, battery warranty, remote monitoring."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, pemasang",
+      "en": "Energy ministry, installers"
+     },
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "id": "permintaan",
+     "nama": {
+      "id": "Pemakaian listrik lebih rendah dari perkiraan",
+      "en": "Demand falls short of forecasts"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Pendapatan rendah menggerus dana perawatan.",
+      "en": "Low revenue starves maintenance."
+     },
+     "bukti": {
+      "id": "Evaluasi MCC: sebagian besar mini grid menaksir permintaan terlalu tinggi; hanya sepertiga rumah produksi masih aktif.",
+      "en": "MCC: most mini-grids overestimated demand; only a third of production houses were still active."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Survei kemampuan bayar, rancang bersama usaha produktif yang punya pasar, kapasitas bertahap.",
+      "en": "Survey ability to pay, pair with productive uses that have a market, build in stages."
+     },
+     "penanggung": {
+      "id": "Pengembang, pemerintah desa",
+      "en": "Developers, village government"
+     },
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "id": "cuaca",
+     "nama": {
+      "id": "Rusak karena petir, banjir, longsor, atau badai",
+      "en": "Damage from lightning, floods, landslides or storms"
+     },
+     "jenis": "cuaca-bencana",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Cukup sering, tetapi bisa dikurangi dengan proteksi.",
+      "en": "Fairly common but reducible with protection."
+     },
+     "bukti": {
+      "id": "9 dari 23 hibah MCC melaporkan kerusakan besar akibat cuaca.",
+      "en": "9 of 23 MCC grants reported major weather damage."
+     },
+     "contoh_indonesia": {
+      "id": "Pada 2017 direktur jenderal di Kementerian ESDM menyebut banjir, longsor, dan petir sebagai penyebab sebagian dari 13 unit rusak berat.",
+      "en": "In 2017 an energy ministry director general cited floods, landslides and lightning among the causes for 13 heavily damaged units."
+     },
+     "mitigasi": {
+      "id": "Proteksi petir, pilih lokasi di luar jalur banjir, dana perbaikan darurat.",
+      "en": "Lightning protection, sites outside flood paths, emergency repair fund."
+     },
+     "penanggung": {
+      "id": "Pengembang, pengelola desa",
+      "en": "Developers, village operators"
+     },
+     "sumber": [
+      "jaringan-desa-duke",
+      "jaringan-desa-esdm-2017"
+     ]
+    },
+    {
+     "id": "jaringan-pln",
+     "nama": {
+      "id": "Jaringan PLN masuk dan pembangkit desa ditinggalkan",
+      "en": "Grid arrival strands the village system"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Target 100 persen desa berlistrik membuat ini makin mungkin; dampak tergantung ada tidaknya skema jual ke PLN.",
+      "en": "The universal electrification target makes this likelier; impact depends on whether sales to PLN are possible."
+     },
+     "bukti": {
+      "id": "Koperasi Kamanggih mendapat sekitar Rp50 juta setahun dari menjual listrik PLTMH ke PLN.",
+      "en": "The Kamanggih cooperative earns about Rp50 million a year selling micro hydro power to PLN."
+     },
+     "contoh_indonesia": {
+      "id": "PLTMH Kamanggih, Sumba Timur.",
+      "en": "Kamanggih micro-hydro, East Sumba."
+     },
+     "mitigasi": {
+      "id": "Sepakati sejak awal skema interkoneksi atau pembelian oleh PLN.",
+      "en": "Agree interconnection or PLN purchase terms from the start."
+     },
+     "penanggung": {
+      "id": "PLN, koperasi desa",
+      "en": "PLN, village cooperative"
+     },
+     "sumber": [
+      "jaringan-desa-kamanggih",
+      "jaringan-desa-lisdes"
+     ]
+    },
+    {
+     "id": "perbaikan-macet",
+     "nama": {
+      "id": "Anggaran perbaikan gagal terserap",
+      "en": "Repair budgets fail to be spent"
+     },
+     "jenis": "pendanaan",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Pernah terjadi: paket kecil dan jauh tidak menarik rekanan.",
+      "en": "It has happened: small remote packages attract no bidders."
+     },
+     "bukti": {
+      "id": "Anggaran perbaikan 2017 sebesar Rp8,9 miliar gagal lelang karena tidak ada rekanan berminat.",
+      "en": "The Rp8.9 billion 2017 repair budget failed tender with no bidders."
+     },
+     "contoh_indonesia": {
+      "id": "Perbaikan unit energi terbarukan milik Kementerian ESDM pada 2017.",
+      "en": "Repair of the energy ministry's renewable units in 2017."
+     },
+     "mitigasi": {
+      "id": "Swakelola, kontrak layanan gabungan per wilayah.",
+      "en": "Self-managed works, bundled regional service contracts."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM",
+      "en": "Energy ministry"
+     },
+     "sumber": [
+      "jaringan-desa-esdm-2017"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "endev-plts",
+     "ukuran": {
+      "id": "PLTS komunal dukungan EnDev yang beroperasi di antara lokasi yang berhasil dihubungi",
+      "en": "EnDev-supported solar mini grids operating among sites that could be reached"
+     },
+     "wilayah": "Indonesia",
+     "n": null,
+     "dari": null,
+     "persen": 84,
+     "tahun": "2016",
+     "batas": {
+      "id": "Hanya 117 lokasi (38 persen PLTS dukungan EnDev) terjangkau; yang tidak terjangkau mungkin lebih buruk.",
+      "en": "Only 117 sites (38 percent of EnDev-supported PV) were reached; unreached ones may be worse."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-endev"
+     ]
+    },
+    {
+     "id": "endev-pltmh",
+     "ukuran": {
+      "id": "PLTMH dukungan EnDev yang beroperasi di antara lokasi yang berhasil dihubungi",
+      "en": "EnDev-supported micro hydro plants operating among sites that could be reached"
+     },
+     "wilayah": "Indonesia",
+     "n": null,
+     "dari": null,
+     "persen": 77,
+     "tahun": "2016",
+     "batas": {
+      "id": "Hanya 23 persen dari 309 lokasi terjangkau lewat survei telepon.",
+      "en": "Only 23 percent of 309 sites were reached by phone."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-endev"
+     ]
+    },
+    {
+     "id": "esdm-tak-bermasalah",
+     "ukuran": {
+      "id": "Unit pembangkit energi terbarukan ESDM yang tidak tercatat bermasalah",
+      "en": "Ministry renewable units not recorded as troubled"
+     },
+     "wilayah": "Indonesia",
+     "n": 669,
+     "dari": 737,
+     "persen": 90.8,
+     "tahun": "2011-2017",
+     "batas": {
+      "id": "Dihitung dari 68 unit bermasalah dari 737 dibangun; mencakup juga jenis non-desa seperti PLTS bandara dan sampah, serta tidak membuktikan unit lain berfungsi.",
+      "en": "Derived from 68 troubled units of 737 built; includes non-village types and does not prove the others work."
+     },
+     "bukti": "resmi",
+     "sumber": [
+      "jaringan-desa-esdm-2018"
+     ]
+    },
+    {
+     "id": "belum-serah",
+     "ukuran": {
+      "id": "Unit belum diserahterimakan yang tidak rusak",
+      "en": "Not-yet-handed-over units without damage"
+     },
+     "wilayah": "Indonesia",
+     "n": 58,
+     "dari": 126,
+     "persen": 46,
+     "tahun": "2017",
+     "batas": {
+      "id": "Dihitung dari 68 rusak di antara 126 unit, bukan seluruh 686 unit; 55 rusak ringan dan masih beroperasi, 13 rusak berat. Temuan BPK menyebut angka berbeda (112 proyek rusak).",
+      "en": "Derived from 68 damaged among 126 units, not all 686; 55 had light damage and still ran, 13 heavy damage. The audit board reported a different count (112 damaged projects)."
+     },
+     "bukti": "resmi",
+     "sumber": [
+      "jaringan-desa-esdm-2017",
+      "jaringan-desa-bpk-detik"
+     ]
+    },
+    {
+     "id": "mcc-sesuai",
+     "ukuran": {
+      "id": "Hibah energi terbarukan off-grid yang berfungsi sesuai harapan setelah empat tahun",
+      "en": "Off-grid renewable grants performing as expected after four years"
+     },
+     "wilayah": "Indonesia",
+     "n": 4,
+     "dari": 23,
+     "persen": 17,
+     "tahun": "2023",
+     "batas": {
+      "id": "Portofolio hibah MCC, termasuk pompa dan biogas, bukan hanya listrik desa.",
+      "en": "MCC grant portfolio including pumps and biogas, not only village electricity."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "id": "mcc-hidup",
+     "ukuran": {
+      "id": "Hibah yang tidak sepenuhnya mati",
+      "en": "Grants not completely non-operational"
+     },
+     "wilayah": "Indonesia",
+     "n": 17,
+     "dari": 23,
+     "persen": 74,
+     "tahun": "2023",
+     "batas": {
+      "id": "Termasuk 13 hibah yang jauh di bawah harapan.",
+      "en": "Includes 13 grants performing well below expectations."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Porsi investasi energi terbarukan MCC pada hibah yang mati total",
+      "en": "Share of MCC renewable investment in completely dead grants"
+     },
+     "nilai": 50,
+     "satuan": {
+      "id": "persen investasi",
+      "en": "percent of investment"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2023",
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Anggaran perbaikan 68 unit rusak pada 2018",
+      "en": "2018 repair budget for 68 damaged units"
+     },
+     "nilai": 17.68,
+     "satuan": {
+      "id": "miliar rupiah",
+      "en": "billion rupiah"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2018",
+     "sumber": [
+      "jaringan-desa-esdm-2017"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "Temuan BPK 2017: 142 proyek energi terbarukan belum diserahterimakan, 112 proyek rusak",
+      "en": "2017 audit: 142 renewable projects not handed over, 112 projects damaged"
+     },
+     "tempat": {
+      "id": "Daerah terpencil Indonesia",
+      "en": "Remote Indonesia"
+     },
+     "tahun": "2017",
+     "sebab": {
+      "id": "Kerusakan sebelum atau sesudah serah terima, hibah berlarut, pergantian kepala daerah.",
+      "en": "Damage around handover, slow grants, changes of regional heads."
+     },
+     "pelajaran": {
+      "id": "Aset tanpa pemilik jelas tidak terawat.",
+      "en": "Assets without a clear owner decay."
+     },
+     "sumber": [
+      "jaringan-desa-bpk-detik",
+      "jaringan-desa-esdm-2017"
+     ]
+    },
+    {
+     "nama": {
+      "id": "68 unit energi terbarukan bermasalah, termasuk 52 PLTS terpusat",
+      "en": "68 troubled renewable units, including 52 central solar plants"
+     },
+     "tempat": {
+      "id": "Berbagai provinsi",
+      "en": "Several provinces"
+     },
+     "tahun": "2018",
+     "sebab": {
+      "id": "Rusak saat pengoperasian.",
+      "en": "Broke down in operation."
+     },
+     "pelajaran": {
+      "id": "Biayai operasi, bukan hanya pembangunan.",
+      "en": "Fund operation, not only construction."
+     },
+     "sumber": [
+      "jaringan-desa-esdm-2018"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS 30 kWp Loko Kalada",
+      "en": "Loko Kalada 30 kWp solar plant"
+     },
+     "tempat": {
+      "id": "Sumba Barat Daya, NTT",
+      "en": "Southwest Sumba, East Nusa Tenggara"
+     },
+     "tahun": "2025",
+     "sebab": {
+      "id": "Sekitar dua tahun setelah diresmikan listrik tidak bisa diandalkan; iuran macet dan operator dari luar desa.",
+      "en": "About two years after inauguration power was unreliable; fees lapsed and the operator was not local."
+     },
+     "pelajaran": {
+      "id": "Iuran dan operator lokal harus disiapkan bersama alatnya.",
+      "en": "Fees and a local operator must come with the hardware."
+     },
+     "sumber": [
+      "jaringan-desa-kompas-sumba"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Portofolio off-grid MCC Green Prosperity",
+      "en": "MCC Green Prosperity off-grid portfolio"
+     },
+     "tempat": {
+      "id": "Indonesia",
+      "en": "Indonesia"
+     },
+     "tahun": "2023",
+     "sebab": {
+      "id": "Perbaikan besar tidak dilakukan, biaya tinggi, pendapatan rendah.",
+      "en": "Major repairs not done, high costs, low revenue."
+     },
+     "pelajaran": {
+      "id": "Proyek sederhana di satu lokasi dengan satu teknologi lebih bertahan.",
+      "en": "Simple single-site, single-technology projects lasted better."
+     },
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTMH Kamanggih",
+      "en": "Kamanggih micro-hydro"
+     },
+     "tempat": {
+      "id": "Sumba Timur, NTT",
+      "en": "East Sumba, East Nusa Tenggara"
+     },
+     "tahun": "2011-2017",
+     "kunci": {
+      "id": "Dibangun bergotong royong dengan hibah Hivos dan pendampingan IBEKA, dikelola koperasi, listrik dijual ke PLN sekitar Rp50 juta setahun.",
+      "en": "Built by villagers with a Hivos grant and IBEKA support, run by a cooperative, selling power to PLN for about Rp50 million a year."
+     },
+     "sumber": [
+      "jaringan-desa-kamanggih"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik Desa dan Bantuan Pasang Baru Listrik",
+      "en": "Village Electricity and new-connection aid programmes"
+     },
+     "tempat": {
+      "id": "Nasional",
+      "en": "Nationwide"
+     },
+     "tahun": "2024-2025",
+     "kunci": {
+      "id": "Program pemerintah berupa listrik desa dan bantuan pasang baru; bantuan pasang baru 2024 diterima 155.429 rumah tangga.",
+      "en": "Government village electrification and free connection programmes; the 2024 connection aid reached 155,429 households."
+     },
+     "sumber": [
+      "jaringan-desa-lisdes"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Sekitar 1 dari 4 hibah energi terbarukan off-grid MCC di Indonesia mati total empat tahun setelah dibangun (evaluasi 2023).",
+      "en": "About 1 in 4 MCC off-grid renewable grants in Indonesia was completely dead four years after commissioning (2023 evaluation)."
+     },
+     "n": 6,
+     "dari": 23,
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Hanya 4 dari 23 hibah off-grid MCC di Indonesia berfungsi sesuai harapan (evaluasi 2023).",
+      "en": "Only 4 of 23 MCC off-grid grants in Indonesia worked as expected (2023 evaluation)."
+     },
+     "n": 4,
+     "dari": 23,
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Kira-kira 1 dari 11 pembangkit energi terbarukan yang dibangun ESDM 2011-2017 tercatat bermasalah.",
+      "en": "Roughly 1 in 11 renewable units the ministry built in 2011-2017 was recorded as troubled."
+     },
+     "n": 68,
+     "dari": 737,
+     "sumber": [
+      "jaringan-desa-esdm-2018"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Pada 2017, lebih dari 1 dari 2 unit ESDM yang belum diserahterimakan ke daerah di Indonesia rusak, sebagian besar rusak ringan dan masih beroperasi.",
+      "en": "In 2017, more than 1 in 2 ministry units not yet handed to Indonesian regions were damaged, mostly lightly and still running."
+     },
+     "n": 68,
+     "dari": 126,
+     "sumber": [
+      "jaringan-desa-esdm-2017"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "3 dari 4 unit energi terbarukan ESDM yang bermasalah pada 2018 di Indonesia adalah PLTS terpusat.",
+      "en": "3 in 4 troubled energy ministry renewable units in Indonesia in 2018 were central solar plants."
+     },
+     "n": 52,
+     "dari": 68,
+     "sumber": [
+      "jaringan-desa-esdm-2018"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "9 dari 23 hibah off-grid MCC di Indonesia melaporkan kerusakan besar akibat cuaca (evaluasi 2023).",
+      "en": "9 of 23 MCC off-grid grants in Indonesia reported major weather damage (2023 evaluation)."
+     },
+     "n": 9,
+     "dari": 23,
+     "sumber": [
+      "jaringan-desa-duke"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "transisi-pltu",
+   "nama": {
+    "id": "Pensiun dini PLTU",
+    "en": "Early coal plant retirement"
+   },
+   "risiko": [
+    {
+     "id": "kontrak-ppa",
+     "nama": {
+      "id": "Kontrak take or pay membuat penutupan mahal",
+      "en": "Take-or-pay contracts make closure costly"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 5,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Kontrak jangka panjang berlaku pada pembangkit swasta dan menjadi salah satu alasan utama batalnya Cirebon-1.",
+      "en": "Long-term contracts bind private plants and were one main reason Cirebon-1 was dropped."
+     },
+     "bukti": {
+      "id": "PLN menghitung sisa pembayaran kontrak Cirebon-1 Rp60 triliun.",
+      "en": "PLN put remaining Cirebon-1 contract payments at Rp60 trillion."
+     },
+     "contoh_indonesia": {
+      "id": "PLTU Cirebon-1, 660 MW, kontrak sampai 2042.",
+      "en": "Cirebon-1, 660 MW, contract to 2042."
+     },
+     "mitigasi": {
+      "id": "Negosiasi ulang kontrak, pembiayaan ulang murah, pilih unit dengan sisa kontrak pendek.",
+      "en": "Renegotiate, refinance cheaply, pick units with short remaining contracts."
+     },
+     "penanggung": {
+      "id": "PLN, pemilik pembangkit swasta, pemberi pinjaman",
+      "en": "PLN, plant owner, lenders"
+     },
+     "sumber": [
+      "jaringan-desa-jp-cirebon",
+      "jaringan-desa-gem-id"
+     ]
+    },
+    {
+     "id": "pendanaan-murah",
+     "nama": {
+      "id": "Dana konsesional tidak cukup atau tidak cair",
+      "en": "Concessional money is too small or does not arrive"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 5,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Kedua proyek percontohan tertahan soal ini.",
+      "en": "Both pilots snagged on it."
+     },
+     "bukti": {
+      "id": "IESR memperkirakan biaya pensiun dini US$4,6 miliar sampai 2030 dan US$27,5 miliar sampai 2050.",
+      "en": "IESR estimates early retirement costs of US$4.6 billion to 2030 and US$27.5 billion to 2050."
+     },
+     "contoh_indonesia": {
+      "id": "PTBA menahan akuisisi PLTU Pelabuhan Ratu sampai mendapat pembiayaan murah.",
+      "en": "PTBA put the Pelabuhan Ratu acquisition on hold until cheap finance is found."
+     },
+     "mitigasi": {
+      "id": "Kunci komitmen dana sebelum pengumuman; gabungkan hibah, pinjaman lunak, dan APBN.",
+      "en": "Secure funding before announcing; blend grants, soft loans and budget."
+     },
+     "penanggung": {
+      "id": "Kementerian Keuangan, mitra JETP, PLN",
+      "en": "Finance ministry, JETP partners, PLN"
+     },
+     "sumber": [
+      "jaringan-desa-iesr-biaya",
+      "jaringan-desa-ptba",
+      "jaringan-desa-gem-id"
+     ]
+    },
+    {
+     "id": "pengganti",
+     "nama": {
+      "id": "Pembangkit pengganti belum siap",
+      "en": "Replacement capacity is not ready"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Menutup unit tanpa pengganti mengancam pasokan, dan pengganti butuh kapasitas jauh lebih besar.",
+      "en": "Closing without replacement threatens supply, and replacement needs far more capacity."
+     },
+     "bukti": {
+      "id": "PLN menghitung pengganti 600 MW Cirebon-1 perlu sekitar 3.600 MW surya dan baterai besar, senilai Rp70 triliun.",
+      "en": "PLN estimated replacing Cirebon-1's 600 MW needs about 3,600 MW of solar plus large batteries, costing Rp70 trillion."
+     },
+     "contoh_indonesia": {
+      "id": "Cirebon-1.",
+      "en": "Cirebon-1."
+     },
+     "mitigasi": {
+      "id": "Bangun pengganti dan jaringan sebelum tanggal tutup.",
+      "en": "Build replacement and grid before the closure date."
+     },
+     "penanggung": {
+      "id": "PLN, Kementerian ESDM",
+      "en": "PLN, energy ministry"
+     },
+     "sumber": [
+      "jaringan-desa-jp-cirebon"
+     ]
+    },
+    {
+     "id": "keandalan",
+     "nama": {
+      "id": "Keandalan sistem jadi alasan menunda",
+      "en": "Reliability concerns defer closure"
+     },
+     "jenis": "operasi",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Di Amerika Serikat dan Uni Eropa banyak jadwal pensiun 2025 mundur, antara lain karena kekhawatiran pasokan.",
+      "en": "In the US and EU many 2025 retirement dates slipped, partly over supply concerns."
+     },
+     "bukti": {
+      "id": "Hampir 70 persen unit yang dijadwalkan pensiun pada 2025 tidak ditutup.",
+      "en": "Nearly 70 percent of units due to retire in 2025 did not."
+     },
+     "contoh_indonesia": {
+      "id": "Cirebon-1 dinilai pemerintah masih layak karena usia teknisnya panjang.",
+      "en": "The government judged Cirebon-1 still fit given its long technical life."
+     },
+     "mitigasi": {
+      "id": "Kajian keandalan terbuka per unit dengan kriteria tetap.",
+      "en": "Public unit-by-unit reliability studies with fixed criteria."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, PLN",
+      "en": "Energy ministry, PLN"
+     },
+     "sumber": [
+      "jaringan-desa-gem",
+      "jaringan-desa-gem-id",
+      "jaringan-desa-jp-cirebon"
+     ]
+    },
+    {
+     "id": "kebijakan",
+     "nama": {
+      "id": "Komitmen pemerintah berubah",
+      "en": "Government commitment reverses"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Sudah terjadi pada proyek unggulan.",
+      "en": "It already happened to the flagship project."
+     },
+     "bukti": {
+      "id": "Rencana pensiun Cirebon-1 pada 2035 diumumkan Februari 2025 dan dilaporkan praktis batal pada Desember 2025; di AS, perintah darurat menahan lima PLTU tetap beroperasi.",
+      "en": "Cirebon-1's 2035 retirement was announced in February 2025 and reported essentially dropped in December 2025; in the US emergency orders kept five coal plants running."
+     },
+     "contoh_indonesia": {
+      "id": "Pembatalan Cirebon-1 dilaporkan pada Desember 2025 dan menurut GEM diumumkan pada awal 2026.",
+      "en": "Cirebon-1's cancellation was reported in December 2025 and, per GEM, announced in early 2026."
+     },
+     "mitigasi": {
+      "id": "Tanggal pensiun per unit ditetapkan dalam aturan dan kontrak.",
+      "en": "Write unit retirement dates into regulation and contracts."
+     },
+     "penanggung": {
+      "id": "Pemerintah pusat, DPR",
+      "en": "Central government, parliament"
+     },
+     "sumber": [
+      "jaringan-desa-jp-cirebon",
+      "jaringan-desa-crea",
+      "jaringan-desa-gem"
+     ]
+    },
+    {
+     "id": "pekerja",
+     "nama": {
+      "id": "Pekerja dan ekonomi lokal tidak disiapkan",
+      "en": "Workers and local economy are not prepared"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "akhir",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Belum teruji di Indonesia; kasus Afrika Selatan menunjukkan dampak berat.",
+      "en": "Untested in Indonesia; South Africa shows the harm can be severe."
+     },
+     "bukti": {
+      "id": "Di Komati pekerjaan hilang sebelum pekerjaan baru ada, dan pembangunan surya serta angin belum mulai dua tahun kemudian.",
+      "en": "At Komati jobs ended before new ones existed, and solar and wind construction had not begun two years on."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Mulai proyek pengganti dan pelatihan sebelum unit ditutup, libatkan warga sejak awal.",
+      "en": "Start replacement projects and training before closure; involve residents early."
+     },
+     "penanggung": {
+      "id": "Pemilik pembangkit, pemerintah daerah",
+      "en": "Plant owner, local government"
+     },
+     "sumber": [
+      "jaringan-desa-ewn-komati",
+      "jaringan-desa-wb-komati"
+     ]
+    },
+    {
+     "id": "armada-muda",
+     "nama": {
+      "id": "Armada PLTU masih muda",
+      "en": "The coal fleet is young"
+     },
+     "jenis": "biaya",
+     "tahap": "persiapan",
+     "peluang": 5,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Makin muda unit, makin besar sisa utang dan pendapatan yang harus diganti.",
+      "en": "The younger the unit, the more debt and revenue to compensate."
+     },
+     "bukti": {
+      "id": "Usia rata-rata armada PLTU Indonesia sekitar 10 tahun.",
+      "en": "Indonesia's coal fleet averages about 10 years old."
+     },
+     "contoh_indonesia": {
+      "id": "Suralaya unit 9 dan 10 (2 GW) baru masuk komisioning sampai akhir 2025.",
+      "en": "Suralaya units 9 and 10 (2 GW) were still being commissioned in late 2025."
+     },
+     "mitigasi": {
+      "id": "Dahulukan unit tua dan tidak efisien; pakai pengurangan operasi bertahap.",
+      "en": "Start with old, inefficient units; use phased output reduction."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM, PLN",
+      "en": "Energy ministry, PLN"
+     },
+     "sumber": [
+      "jaringan-desa-gem-id"
+     ]
+    },
+    {
+     "id": "transaksi",
+     "nama": {
+      "id": "Pengalihan aset tidak rampung",
+      "en": "Asset transfer deal does not close"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Uji tuntas dan pencarian pendanaan bisa lama sesudah kesepakatan awal.",
+      "en": "Due diligence and fundraising can drag on after an initial agreement."
+     },
+     "bukti": {
+      "id": "PLN dan PTBA sudah meneken perjanjian kerangka Pelabuhan Ratu dan memulai uji tuntas, tetapi pada September 2025 akuisisinya masih ditahan.",
+      "en": "PLN and PTBA signed a framework agreement for Pelabuhan Ratu and began due diligence, but in September 2025 the acquisition was still on hold."
+     },
+     "contoh_indonesia": {
+      "id": "PLTU Pelabuhan Ratu 3 x 350 MW.",
+      "en": "Pelabuhan Ratu, 3 x 350 MW."
+     },
+     "mitigasi": {
+      "id": "Syarat dan tenggat pembiayaan yang jelas dalam perjanjian awal.",
+      "en": "Clear financing conditions and deadlines in the framework agreement."
+     },
+     "penanggung": {
+      "id": "PLN, PTBA",
+      "en": "PLN, PTBA"
+     },
+     "sumber": [
+      "jaringan-desa-ptba"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "pilot-id",
+     "ukuran": {
+      "id": "Proyek percontohan pensiun dini PLTU JETP yang terlaksana",
+      "en": "JETP early-retirement pilots carried out"
+     },
+     "wilayah": "Indonesia",
+     "n": 0,
+     "dari": 2,
+     "persen": 0,
+     "tahun": "2025-2026",
+     "batas": {
+      "id": "Cirebon-1 dilaporkan batal (Desember 2025, awal 2026); Pelabuhan Ratu ditahan, belum batal resmi. Status sesudah September 2025 untuk Pelabuhan Ratu tidak ditemukan.",
+      "en": "Cirebon-1 was reported cancelled (December 2025, early 2026); Pelabuhan Ratu is on hold, not formally cancelled. No status after September 2025 was found for it."
+     },
+     "bukti": "media",
+     "sumber": [
+      "jaringan-desa-jp-cirebon",
+      "jaringan-desa-ptba"
+     ]
+    },
+    {
+     "id": "jadwal-dunia",
+     "ukuran": {
+      "id": "Unit PLTU yang benar pensiun pada tahun yang dijadwalkan",
+      "en": "Coal units that retired in their scheduled year"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 30,
+     "tahun": "2025",
+     "batas": {
+      "id": "Dibulatkan dari pernyataan hampir 70 persen tidak pensiun; mencakup pensiun biasa, bukan hanya pensiun dini berbiaya.",
+      "en": "Rounded from nearly 70 percent not retiring; covers ordinary retirements, not only financed early ones."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-gem"
+     ]
+    },
+    {
+     "id": "jadwal-ue",
+     "ukuran": {
+      "id": "Jadwal pensiun PLTU 2025 yang terlaksana di Uni Eropa",
+      "en": "Scheduled 2025 coal retirements carried out in the EU"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 31,
+     "tahun": "2025",
+     "batas": {
+      "id": "Dihitung dari 69 persen yang tidak terlaksana.",
+      "en": "Derived from the 69 percent that did not."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-gem"
+     ]
+    },
+    {
+     "id": "jadwal-as",
+     "ukuran": {
+      "id": "Jadwal pensiun PLTU 2025 yang terlaksana di Amerika Serikat",
+      "en": "Scheduled 2025 coal retirements carried out in the United States"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 41,
+     "tahun": "2025",
+     "batas": {
+      "id": "Dihitung dari 59 persen yang tidak terlaksana.",
+      "en": "Derived from the 59 percent that did not."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "jaringan-desa-gem"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Perkiraan PLN atas biaya memensiunkan Cirebon-1 lima tahun lebih awal, termasuk pengganti",
+      "en": "PLN estimate of retiring Cirebon-1 five years early, including replacement"
+     },
+     "nilai": 130,
+     "satuan": {
+      "id": "triliun rupiah",
+      "en": "trillion rupiah"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2025",
+     "sumber": [
+      "jaringan-desa-jp-cirebon"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Perkiraan IESR atas biaya pensiun dini PLTU sampai 2050",
+      "en": "IESR estimate of early retirement costs to 2050"
+     },
+     "nilai": 27.5,
+     "satuan": {
+      "id": "miliar dolar AS",
+      "en": "billion US dollars"
+     },
+     "wilayah": "Indonesia",
+     "tahun": "2025",
+     "sumber": [
+      "jaringan-desa-iesr-biaya"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "Pensiun dini PLTU Cirebon-1",
+      "en": "Cirebon-1 early retirement"
+     },
+     "tempat": {
+      "id": "Cirebon, Jawa Barat",
+      "en": "Cirebon, West Java"
+     },
+     "tahun": "2025-2026",
+     "sebab": {
+      "id": "Sisa kontrak dan biaya pengganti dinilai terlalu mahal.",
+      "en": "Remaining contract and replacement costs judged too high."
+     },
+     "pelajaran": {
+      "id": "Sepakati kontrak dan dana sebelum mengumumkan.",
+      "en": "Settle contract and money before announcing."
+     },
+     "sumber": [
+      "jaringan-desa-jp-cirebon",
+      "jaringan-desa-gem-id"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pensiun dini PLTU Pelabuhan Ratu (tertunda)",
+      "en": "Pelabuhan Ratu early retirement (stalled)"
+     },
+     "tempat": {
+      "id": "Sukabumi, Jawa Barat",
+      "en": "Sukabumi, West Java"
+     },
+     "tahun": "2025",
+     "sebab": {
+      "id": "Pembiayaan murah belum didapat.",
+      "en": "Cheap finance not yet found."
+     },
+     "pelajaran": {
+      "id": "Perjanjian awal belum berarti dana tersedia.",
+      "en": "A framework agreement is not funding."
+     },
+     "sumber": [
+      "jaringan-desa-ptba"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penutupan PLTU Komati",
+      "en": "Komati closure"
+     },
+     "tempat": {
+      "id": "Mpumalanga, Afrika Selatan",
+      "en": "Mpumalanga, South Africa"
+     },
+     "tahun": "2022",
+     "sebab": {
+      "id": "Unit ditutup sebelum pekerjaan dan proyek pengganti siap; bukan gagal tutup, melainkan gagal transisi.",
+      "en": "Closed before replacement jobs and projects were ready; a transition failure rather than a failure to close."
+     },
+     "pelajaran": {
+      "id": "Siapkan pengganti dan pelatihan lebih dulu.",
+      "en": "Prepare replacements and training first."
+     },
+     "sumber": [
+      "jaringan-desa-ewn-komati",
+      "jaringan-desa-wb-komati"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTU SLTEC lewat mekanisme transisi energi",
+      "en": "SLTEC coal plant under an energy transition mechanism"
+     },
+     "tempat": {
+      "id": "Batangas, Filipina",
+      "en": "Batangas, Philippines"
+     },
+     "tahun": "2022",
+     "kunci": {
+      "id": "Transaksi 2022 mengalihkan pembangkit ke kendaraan khusus dengan utang dan modal; umur operasi dari sampai 50 tahun dipangkas separuh, wajib tutup paling lambat 2040 (belum tutup).",
+      "en": "A 2022 deal moved the plant into a special vehicle funded with debt and equity; a life of up to 50 years is halved, with retirement due by 2040 (not yet closed)."
+     },
+     "sumber": [
+      "jaringan-desa-acen"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penutupan PLTU batu bara terakhir Inggris",
+      "en": "Closure of Britain's last coal plant"
+     },
+     "tempat": {
+      "id": "Ratcliffe-on-Soar, Inggris",
+      "en": "Ratcliffe-on-Soar, England"
+     },
+     "tahun": "2024",
+     "kunci": {
+      "id": "Pengganti tumbuh lebih dulu: porsi batu bara turun dari 39 persen (2012) ke 1 persen (2023).",
+      "en": "Replacement came first: coal fell from 39 percent of power in 2012 to 1 percent in 2023."
+     },
+     "sumber": [
+      "jaringan-desa-uk"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Sampai 2025, 0 dari 2 proyek percontohan pensiun dini PLTU JETP di Indonesia terlaksana.",
+      "en": "By 2025, 0 of 2 JETP early coal retirement pilots in Indonesia had happened."
+     },
+     "n": 0,
+     "dari": 2,
+     "sumber": [
+      "jaringan-desa-jp-cirebon",
+      "jaringan-desa-ptba"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 7 dari 10 unit PLTU di dunia yang dijadwalkan pensiun pada 2025 ternyata tetap beroperasi.",
+      "en": "About 7 in 10 coal units due to retire worldwide in 2025 kept running."
+     },
+     "n": 7,
+     "dari": 10,
+     "sumber": [
+      "jaringan-desa-gem"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Amerika Serikat, hampir 6 dari 10 jadwal pensiun PLTU 2025 tidak terlaksana.",
+      "en": "In the United States, nearly 6 in 10 scheduled 2025 coal retirements did not happen."
+     },
+     "n": 6,
+     "dari": 10,
+     "sumber": [
+      "jaringan-desa-gem"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Untuk mengganti 1 MW keluaran PLTU Cirebon-1, PLN pada 2025 menghitung perlu sekitar 6 MW panel surya ditambah baterai.",
+      "en": "To replace 1 MW of Cirebon-1 output, PLN estimated in 2025 about 6 MW of solar plus batteries."
+     },
+     "n": null,
+     "dari": null,
+     "sumber": [
+      "jaringan-desa-jp-cirebon"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Sekitar 2 dari 3 rupiah perkiraan biaya pensiun dini PLTU Indonesia sampai 2050 (IESR, 2025) berasal dari PLTU swasta.",
+      "en": "About 2 of every 3 dollars in IESR's 2025 estimate of Indonesia's early coal retirement cost to 2050 relate to private plants."
+     },
+     "n": 2,
+     "dari": 3,
+     "sumber": [
+      "jaringan-desa-iesr-biaya"
+     ]
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Tidak ada angka nasional terbaru tentang porsi PLTS atau PLTMH komunal yang masih berfungsi; data terbaik yang dibaca berasal dari 2016 sampai 2018 dan satu portofolio hibah 2023.",
+   "en": "No recent national figure on the share of community solar or micro-hydro still working; the best data read dates from 2016-2018 plus one 2023 grant portfolio."
+  },
+  {
+   "id": "Laporan asli BPK tidak dibuka; angka temuan 2017 memakai berita dan penjelasan ESDM yang saling berbeda.",
+   "en": "The original audit report was not opened; 2017 figures rely on press and ministry statements that disagree."
+  },
+  {
+   "id": "Rata-rata pembengkakan biaya dan keterlambatan proyek listrik desa tidak ditemukan.",
+   "en": "No average cost overrun or delay found for village electrification."
+  },
+  {
+   "id": "Rasio ketepatan jadwal gardu induk Indonesia tidak ditemukan; data transmisi hanya persen dari target.",
+   "en": "No on-time ratio for Indonesian substations; line data is only percent of target."
+  },
+  {
+   "id": "Hasil akhir investigasi padam Sumatra 2026 tidak ditemukan.",
+   "en": "No final investigation result for the 2026 Sumatra blackout."
+  },
+  {
+   "id": "Status Pelabuhan Ratu sesudah September 2025 tidak ditemukan.",
+   "en": "No status for Pelabuhan Ratu after September 2025."
+  },
+  {
+   "id": "Belum ada rasio keberhasilan dunia khusus untuk pensiun dini yang dibiayai; angka 30 persen mencakup semua pensiun terjadwal.",
+   "en": "No global success ratio for financed early retirements specifically; the 30 percent covers all scheduled retirements."
+  },
+  {
+   "id": "Mongabay, sebagian laman Bisnis dan Carbon Brief menolak akses sehingga tidak dipakai.",
+   "en": "Mongabay, some Bisnis pages and Carbon Brief refused access and were not used."
+  }
+ ],
+ "sumber": {
+  "jaringan-desa-jica-sumatra": {
+   "judul": "Ex-post evaluation: North-West Sumatra Inter-connector Transmission Line Construction Project",
+   "penerbit": "JICA",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://www2.jica.go.jp/en/evaluation/pdf/2019_IP-539_4_f.pdf"
+  },
+  "jaringan-desa-jica-jawabali": {
+   "judul": "Ex-post evaluation: Transmission Line Construction Project in Java-Bali (I), (II), (III)",
+   "penerbit": "JICA",
+   "tahun": 2009,
+   "tanggal": null,
+   "url": "https://www2.jica.go.jp/en/evaluation/pdf/2008_IP-442_4_f.pdf"
+  },
+  "jaringan-desa-kontan-37": {
+   "judul": "Realisasi penambahan jaringan transmisi listrik 2025 hanya 37% dari target RUPTL",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-07-07",
+   "url": "https://industri.kontan.co.id/news/realisasi-penambahan-jaringan-transmisi-listrik-2025-hanya-37-dari-target-ruptl"
+  },
+  "jaringan-desa-acer": {
+   "judul": "ACER monitoring shows most infrastructure projects on time yet commissioning timelines are ambitious",
+   "penerbit": "ACER",
+   "tahun": 2025,
+   "tanggal": "2025-05-16",
+   "url": "https://www.acer.europa.eu/news/acer-monitoring-shows-most-infrastructure-projects-time-yet-commissioning-timelines-are-ambitious"
+  },
+  "jaringan-desa-liputan-2019": {
+   "judul": "Tegur direksi PLN soal pemadaman 4 Agustus 2019",
+   "penerbit": "Liputan6",
+   "tahun": 2019,
+   "tanggal": "2019-08-05",
+   "url": "https://www.liputan6.com/news/read/4029831/tegur-direksi-pln-jokowi-kalian-kan-pinter-pinter"
+  },
+  "jaringan-desa-metro-2026": {
+   "judul": "PLN ungkap penyebab mati listrik massal di Sumatra",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-05-25",
+   "url": "https://www.metrotvnews.com/read/b3JC5J4V-pln-ungkap-penyebab-mati-listrik-massal-di-sumatra"
+  },
+  "jaringan-desa-iesr-blackout": {
+   "judul": "Blackout massal di Sumatera, IESR desak investigasi akar masalahnya",
+   "penerbit": "Kompas",
+   "tahun": 2026,
+   "tanggal": "2026-05-25",
+   "url": "https://lestari.kompas.com/read/2026/05/25/090806886/blackout-massal-di-sumatera-iesr-desak-investigasi-akar-masalahnya"
+  },
+  "jaringan-desa-aceh-tower": {
+   "judul": "5 tower SUTT roboh diterjang banjir di Aceh",
+   "penerbit": "Liputan6",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.liputan6.com/bisnis/read/6222231/5-tower-sutt-roboh-diterjang-banjir-di-aceh-pln-kirim-tim-bangun-tower-darurat"
+  },
+  "jaringan-desa-jampang": {
+   "judul": "Setahun tertahan, ini penyebab PLN belum pasok listrik ke Jampang Kulon",
+   "penerbit": "detikJabar",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.detik.com/jabar/berita/d-8049686/setahun-tertahan-ini-penyebab-pln-belum-pasok-listrik-ke-jampang-kulon"
+  },
+  "jaringan-desa-jp-sutet": {
+   "judul": "Aerial transmission to connect Bali, Java",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2011,
+   "tanggal": "2011-04-20",
+   "url": "https://www.thejakartapost.com/news/2011/04/20/aerial-transmission-connect-bali-java.html"
+  },
+  "jaringan-desa-wiki-jawabali": {
+   "judul": "Bali-Java Powerline",
+   "penerbit": "Wikipedia",
+   "tahun": 2018,
+   "tanggal": null,
+   "url": "https://en.wikipedia.org/wiki/Bali%E2%80%93Java_Powerline"
+  },
+  "jaringan-desa-hvdc": {
+   "judul": "PLN cancels HVDC transmission project",
+   "penerbit": "Petromindo",
+   "tahun": 2016,
+   "tanggal": "2016-11-03",
+   "url": "https://www.petromindo.com/news/article/pln-cancels-hvdc-transmission-project"
+  },
+  "jaringan-desa-endev": {
+   "judul": "Indonesia: Operational Status of Rural MHP and PV Mini-grids",
+   "penerbit": "GIZ EnDev, Energypedia",
+   "tahun": 2016,
+   "tanggal": null,
+   "url": "https://energypedia.info/wiki/Indonesia:_Operational_Status_of_Rural_MHP_and_PV_Mini-grids"
+  },
+  "jaringan-desa-duke": {
+   "judul": "The elusive quest for sustainable off-grid electrification: new evidence from Indonesia",
+   "penerbit": "Duke Energy Access Project",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://energyaccess.duke.edu/the-elusive-quest-for-sustainable-off-grid-electrification-new-evidence-from-indonesia"
+  },
+  "jaringan-desa-esdm-2018": {
+   "judul": "Menteri ESDM: pembangkit listrik EBT bermasalah akan segera diperbaiki",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2018,
+   "tanggal": "2018-05-31",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-pembangkit-listrik-ebt-bermasalah-akan-segera-diperbaiki"
+  },
+  "jaringan-desa-esdm-2017": {
+   "judul": "Penjelasan Dirjen EBTKE mengenai isu pembangunan pembangkit energi terbarukan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2017,
+   "tanggal": "2017-12-18",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/penjelasan-dirjen-ebtke-mengenai-isu-pembangunan-pembangkit-energi-terbarukan"
+  },
+  "jaringan-desa-bpk-detik": {
+   "judul": "BPK temukan pembangkit EBT Rp 467 M kondisinya rusak",
+   "penerbit": "detikFinance",
+   "tahun": 2017,
+   "tanggal": "2017-12-12",
+   "url": "https://finance.detik.com/energi/d-3766759/bpk-temukan-pembangkit-ebt-rp-467-m-kondisinya-rusak"
+  },
+  "jaringan-desa-sdm-2016": {
+   "judul": "Banyak PLTS rusak, ESDM: SDM untuk mengelola kurang siap",
+   "penerbit": "detikFinance",
+   "tahun": 2016,
+   "tanggal": "2016-02-03",
+   "url": "https://finance.detik.com/energi/d-3134143/banyak-plts-rusak-esdm-sdm-untuk-mengelola-kurang-siap"
+  },
+  "jaringan-desa-kompas-sumba": {
+   "judul": "Membangun PLTS bukan sekadar dipasang lalu ditinggal",
+   "penerbit": "Kompas",
+   "tahun": 2025,
+   "tanggal": "2025-05-18",
+   "url": "https://lestari.kompas.com/read/2025/05/18/100000486/membangun-plts-bukan-sekadar-dipasang-lalu-ditinggal"
+  },
+  "jaringan-desa-kamanggih": {
+   "judul": "14 hari membelah bukit untuk menerangi desa",
+   "penerbit": "Republika",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://news.republika.co.id/berita/okyh7c282/14-hari-membelah-bukit-untuk-menerangi-desa"
+  },
+  "jaringan-desa-lisdes": {
+   "judul": "Setahun berdampak: akses energi merata, listrik terangi hingga pelosok desa",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-10-21",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/setahun-berdampak-akses-energi-merata-listrik-terangi-hingga-pelosok-desa"
+  },
+  "jaringan-desa-jp-cirebon": {
+   "judul": "Govt backtracks on early retirement of Cirebon-1 coal plant",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2025,
+   "tanggal": "2025-12-05",
+   "url": "https://www.thejakartapost.com/business/2025/12/05/govt-backtracks-on-early-retirement-of-cirebon-1-coal-plant"
+  },
+  "jaringan-desa-gem": {
+   "judul": "Boom and Bust Coal 2026",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": "2026-05",
+   "url": "https://canalsolar.com.br/wp-content/uploads/2026/05/GEM-Boom-and-Bust-Coal-2026.pdf"
+  },
+  "jaringan-desa-gem-id": {
+   "judul": "Boom and Bust Coal 2026 (versi Indonesia)",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": "2026-05",
+   "url": "https://globalenergymonitor.org/sites/default/files/2026-05/Boom%20and%20Bust%202026_Indonesian%20layout.pdf"
+  },
+  "jaringan-desa-ptba": {
+   "judul": "PTBA tunda akuisisi PLTU Pelabuhan Ratu, ini alasannya",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-09-11",
+   "url": "https://www.cnbcindonesia.com/news/20250911204337-4-666322/ptba-tunda-akuisisi-pltu-pelabuhan-ratu-ini-alasannya"
+  },
+  "jaringan-desa-iesr-biaya": {
+   "judul": "IESR perkirakan biaya pensiun dini PLTU hingga 2050 capai US$ 27,5 miliar",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-04-23",
+   "url": "https://industri.kontan.co.id/news/iesr-perkirakan-biaya-pensiun-dini-pltu-hingga-2050-capai-us-275-miliar"
+  },
+  "jaringan-desa-acen": {
+   "judul": "ACEN completes the world's first Energy Transition Mechanism transaction",
+   "penerbit": "ACEN, AAP",
+   "tahun": 2022,
+   "tanggal": "2022-11-08",
+   "url": "https://www.aap.com.au/aapreleases/cision20221107ae27404"
+  },
+  "jaringan-desa-uk": {
+   "judul": "Britain's last coal-fired electricity plant closes",
+   "penerbit": "PBS NewsHour, AP",
+   "tahun": 2024,
+   "tanggal": "2024-09-30",
+   "url": "https://www.pbs.org/newshour/world/britains-last-coal-fired-electricity-plant-closes-ending-142-years-of-coal-power-in-the-uk"
+  },
+  "jaringan-desa-wb-komati": {
+   "judul": "Factsheet: Eskom Just Energy Transition Project",
+   "penerbit": "World Bank",
+   "tahun": 2023,
+   "tanggal": "2023-06-05",
+   "url": "https://www.worldbank.org/en/news/factsheet/2023/06/05/factsheet-eskom-just-energy-transition-project-in-afe-south-africa"
+  },
+  "jaringan-desa-ewn-komati": {
+   "judul": "How not to shut down a coal mine: lessons from Komati power plant",
+   "penerbit": "EWN, AFP",
+   "tahun": 2024,
+   "tanggal": "2024-10-11",
+   "url": "https://ewn.co.za/2024/10/11/how-not-to-shut-down-a-coal-mine-lessons-from-komati-power-plant"
+  },
+  "jaringan-desa-crea": {
+   "judul": "Cirebon-1, Indonesia's first coal-to-renewables milestone",
+   "penerbit": "CREA",
+   "tahun": 2025,
+   "tanggal": "2025-03-04",
+   "url": "https://energyandcleanair.org/publication/cirebon-1-indonesias-first-coal-to-renewables-milestone/"
+  }
+ }
+}

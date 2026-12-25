@@ -1,0 +1,493 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "sk_bpdlh",
+   "isi": {
+    "tahun": 2019,
+    "pelaksana": [
+     "Badan Pengelola Dana Lingkungan Hidup"
+    ]
+   },
+   "sumber": {
+    "tahun": "https://setkab.go.id/pemerintah-resmi-bentuk-badan-pengelola-dana-lingkungan-hidup",
+    "pelaksana": "https://setkab.go.id/pemerintah-resmi-bentuk-badan-pengelola-dana-lingkungan-hidup"
+   }
+  },
+  {
+   "id": "sk_adb_etm",
+   "isi": {
+    "tahun": 2021
+   },
+   "sumber": {
+    "tahun": "https://www.adb.org/news/adb-indonesia-philippines-launch-partnership-set-energy-transition-mechanism"
+   }
+  },
+  {
+   "id": "sk_idxcarbon",
+   "isi": {
+    "tahun": 2023,
+    "pelaksana": [
+     "PT Bursa Efek Indonesia"
+    ]
+   },
+   "sumber": {
+    "tahun": "https://finance.detik.com/bursa-dan-valas/d-6968706/cara-kerja-bursa-karbon-yang-baru-diluncurkan-bei",
+    "pelaksana": "https://finance.detik.com/bursa-dan-valas/d-6968706/cara-kerja-bursa-karbon-yang-baru-diluncurkan-bei"
+   }
+  },
+  {
+   "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+   "isi": {
+    "prov": [
+     "Jawa Tengah"
+    ],
+    "pelaksana": [
+     "PT PLN Indonesia Power Renewables",
+     "GCL Intelligent Energy (Suzhou) Co., Ltd"
+    ],
+    "tahun": 2026
+   },
+   "sumber": {
+    "prov": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "pelaksana": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+    "tahun": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
+   }
+  },
+  {
+   "id": "pd_gs_4163",
+   "isi": {
+    "prov": [
+     "Sumatera Barat"
+    ]
+   },
+   "sumber": {
+    "prov": "https://public-api.goldstandard.org/projects/4163"
+   }
+  },
+  {
+   "id": "pd_ob_star_salak_darajat_t2_2020",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.acenrenewables.com/project/salak-darajat-geothermal-plants/"
+   }
+  },
+  {
+   "id": "pd_wb_P003910",
+   "isi": {
+    "prov": [
+     "Lampung",
+     "Kalimantan Selatan"
+    ],
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (PLN)"
+    ]
+   },
+   "sumber": {
+    "prov": "http://documents.worldbank.org/curated/en/965961468774884095/text/multi0page.txt",
+    "pelaksana": "http://documents.worldbank.org/curated/en/965961468774884095/text/multi0page.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P035544",
+   "isi": {
+    "prov": [
+     "Jawa Barat",
+     "Sulawesi Selatan",
+     "Lampung"
+    ],
+    "pelaksana": [
+     "Government of Indonesia/DGEED",
+     "Government of Indonesia/BPPT"
+    ]
+   },
+   "sumber": {
+    "prov": "http://documents.worldbank.org/curated/en/857361468774892019/text/multi-page.txt",
+    "pelaksana": "http://documents.worldbank.org/curated/en/979121468051236873/text/multi0page.txt"
+   }
+  },
+  {
+   "id": "pd_wb_P117323",
+   "isi": {
+    "prov": [
+     "Bali",
+     "Banten",
+     "Jawa Tengah",
+     "Jawa Timur",
+     "DKI Jakarta",
+     "Jawa Barat",
+     "DI Yogyakarta",
+     "Bengkulu",
+     "Jambi",
+     "Lampung",
+     "Riau",
+     "Sumatera Selatan",
+     "Sumatera Barat"
+    ]
+   },
+   "sumber": {
+    "prov": "http://documents.worldbank.org/curated/en/794621468282932059/text/LA00Conformed079400.txt"
+   }
+  },
+  {
+   "id": "pi_CA_3_P013609001",
+   "isi": {
+    "pelaksana": [
+     "IISD - International Institute for Sustainable Development"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://w05.international.gc.ca/projectbrowser-banqueprojets/iita-iati/dfatd-maecd_activit_status_2.xml",
+    "jenis": "https://w05.international.gc.ca/projectbrowser-banqueprojets/iita-iati/dfatd-maecd_activit_status_2.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_201521202",
+   "isi": {
+    "pelaksana": [
+     "Directorate General for New and Renewables Energy and Energy Conservation"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_202121689",
+   "isi": {
+    "pelaksana": [
+     "Ministerium für Energie und Bodenschätze (ESDM), Direktorat Erneu. Energien u. Energieeinsparung"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_202370310",
+   "isi": {
+    "pelaksana": [
+     "PT SARANA MULTI INFRASTRUKTUR (PERSERO)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_FI_3_2016_2016160190",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "http://formin.finland.fi/opendata/IATI/Finland_total_2016.xml"
+   }
+  },
+  {
+   "id": "pi_FI_3_2022_2022220137",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://s3.eu-north-1.amazonaws.com/www.aiddata.eu/xml/stg/Finland_total_2022.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_400125_401",
+   "isi": {
+    "pelaksana": [
+     "PRICEWATERHOUSECOOPERS LLP"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-20.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_26_ISPF_IUK_2BC54TT_4PCSDLJ_WJ4K8UB",
+   "isi": {
+    "pelaksana": [
+     "INGINE WAVE ENERGY SYSTEMS LTD"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+Innovate+UK+International+Science+Partnerships+Fund+Activity+File.xml",
+    "jenis": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+Innovate+UK+International+Science+Partnerships+Fund+Activity+File.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PF_INJ_911002",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "http://iati.fcdo.gov.uk/iati_files/converted_files/prosperity-fund-oda-data.xml"
+   }
+  },
+  {
+   "id": "pi_KR_GOV_010_KR_GOV_051_2026040101564000",
+   "isi": {
+    "pelaksana": [
+     "KOICA"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-051.xml",
+    "jenis": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-051.xml"
+   }
+  },
+  {
+   "id": "pi_NL_1_PPR_18269",
+   "isi": {
+    "pelaksana": [
+     "CREM"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20082009.xml",
+    "jenis": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20082009.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF23NL1O",
+   "isi": {
+    "pelaksana": [
+     "Hura Capital"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF25ID1I",
+   "isi": {
+    "pelaksana": [
+     "Rijksdienst voor Ondernemend Nederland"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_DHIF21H085",
+   "isi": {
+    "pelaksana": [
+     "Torrgas Engineering B.V."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NO_BRC_971277882_INS_19_0001",
+   "isi": {
+    "pelaksana": [
+     "Scatec Solar AS"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.norad.no/contentassets/a306dd584ade42779f4bc0122acb1cd0/norway_activity_file_june_2026.xml",
+    "jenis": "https://www.norad.no/contentassets/a306dd584ade42779f4bc0122acb1cd0/norway_activity_file_june_2026.xml"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_22_315612_1",
+   "isi": {
+    "pelaksana": [
+     "Xurya"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://iati.openaid.se/xml/IATI_SE_OA_File_201.xml"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_6_55040156_5504015601",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://iati.openaid.se/xml/IATI_SE_BISI_File_116.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_497_A_12_00003",
+   "isi": {
+    "pelaksana": [
+     "University of Southern California"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://s3.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Indonesia.xml",
+    "jenis": "https://s3.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_12_1131PL20FIQ31240_131167",
+   "isi": {
+    "pelaksana": [
+     "Gas Technology Institute"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml",
+    "jenis": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_XI_IATI_EC_INTPA_2020_PCC_408831",
+   "isi": {
+    "pelaksana": [
+     "AGENCE FRANCAISE DE DEVELOPPEMENT"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_INTPA_C_ID.xml",
+    "jenis": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_INTPA_C_ID.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP083",
+   "isi": {
+    "pelaksana": [
+     "International Bank for Reconstruction and Development and International Development Association"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://static.greenclimate.fund/public/iati-data.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP196",
+   "isi": {
+    "pelaksana": [
+     "Korea Development Bank"
+    ],
+    "jenis": "blended"
+   },
+   "sumber": {
+    "pelaksana": "https://static.greenclimate.fund/public/iati-data.xml",
+    "jenis": "https://static.greenclimate.fund/public/iati-data.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_40061_013_LN2619",
+   "isi": {
+    "pelaksana": [
+     "P.T. Perusahaan Listrik Negara"
+    ],
+    "prov": [
+     "Bali",
+     "Banten",
+     "Jawa Tengah",
+     "DKI Jakarta",
+     "Jawa Timur",
+     "Jawa Barat",
+     "DI Yogyakarta"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_45064_001_LN2805",
+   "isi": {
+    "pelaksana": [
+     "National Development Planning Agency (BAPPENAS)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50156_001_LN3487",
+   "isi": {
+    "pelaksana": [
+     "PT Supreme Energy Muara Laboh"
+    ],
+    "status": "berjalan",
+    "prov": [
+     "Sumatera Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "status": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51209_002_LN3655",
+   "isi": {
+    "pelaksana": [
+     "PT Infrastruktur Terbarukan Adhiguna"
+    ],
+    "status": "berjalan",
+    "prov": [
+     "Sulawesi Utara",
+     "Nusa Tenggara Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "status": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_56140_001_LN4687",
+   "isi": {
+    "pelaksana": [
+     "P.T. Perusahaan Listrik Negara"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pw_P178779",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "prov": "http://documents.worldbank.org/curated/en/099041503162318724/text/P1787790ca9bfb0608eef0021d76a07b23.txt",
+    "jenis": "https://search.worldbank.org/api/v2/projects?format=json&id=P178779&fl=*"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1723 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Brasil",
+    "en": "Brazil"
+   },
+   "iso2": "br",
+   "program": {
+    "id": "Proalcool, mandat etanol anhidrat (kini E32), kendaraan fleksibel, dan RenovaBio",
+    "en": "Proalcool, anhydrous ethanol mandate (now E32), flex-fuel vehicles and RenovaBio"
+   },
+   "mulai": {
+    "id": "Proalcool diluncurkan 1975; campuran wajib sejak 1976",
+    "en": "Proalcool launched in 1975; mandatory blending since 1976"
+   },
+   "hasil": {
+    "id": "Bensin murni tidak lagi dijual. Campuran wajib naik ke E30 pada Agustus 2025 lalu E32 pada 1 Agustus 2026 untuk 180 hari (dapat diperpanjang sekali). Produksi etanol 2026/27 diperkirakan 41,43 miliar liter, 12,88 miliar di antaranya dari jagung.",
+    "en": "Pure gasoline is no longer sold. The mandate rose to E30 in August 2025 and E32 on 1 August 2026 for 180 days (renewable once). 2026/27 ethanol output is forecast at 41.43 billion litres, 12.88 billion of it from corn."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Prakiraan produksi etanol 2026/27",
+      "en": "Forecast ethanol output 2026/27"
+     },
+     "nilai": 41.43,
+     "satuan": {
+      "id": "miliar liter",
+      "en": "billion litres"
+     },
+     "tahun": 2026,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Prakiraan etanol jagung 2026/27",
+      "en": "Forecast corn ethanol 2026/27"
+     },
+     "nilai": 12.88,
+     "satuan": {
+      "id": "miliar liter",
+      "en": "billion litres"
+     },
+     "tahun": 2026,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Pengurangan impor bensin dari E32 menurut pemerintah",
+      "en": "Gasoline imports avoided by E32, government estimate"
+     },
+     "nilai": 900,
+     "satuan": {
+      "id": "juta liter per tahun",
+      "en": "million litres per year"
+     },
+     "tahun": 2026,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Produktivitas etanol tebu",
+      "en": "Cane ethanol productivity"
+     },
+     "nilai": 5917,
+     "satuan": {
+      "id": "liter per hektare",
+      "en": "litres per hectare"
+     },
+     "tahun": 2004,
+     "sumber": "b4"
+    },
+    {
+     "label": {
+      "id": "Target nasional kredit karbon CBIO",
+      "en": "National CBIO decarbonisation credit target"
+     },
+     "nilai": 48.09,
+     "satuan": {
+      "id": "juta CBIO",
+      "en": "million CBIOs"
+     },
+     "tahun": 2026,
+     "sumber": "b5"
+    }
+   ],
+   "deret": [
+    [
+     1976,
+     11
+    ],
+    [
+     1992,
+     13
+    ],
+    [
+     1993,
+     22
+    ],
+    [
+     2007,
+     25
+    ],
+    [
+     2015,
+     27
+    ],
+    [
+     2025,
+     30
+    ],
+    [
+     2026,
+     32
+    ]
+   ],
+   "deret_satuan": {
+    "id": "persen etanol dalam bensin (titik perubahan mandat)",
+    "en": "percent ethanol in gasoline (mandate change points)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Mandat campuran diatur pemerintah dalam rentang hukum dan bisa diturunkan saat pasokan seret",
+     "en": "A blend mandate set within legal bounds that can be lowered when supply is tight"
+    },
+    {
+     "id": "Awal program: pembelian terjamin oleh Petrobras, kredit murah, harga pompa ditetapkan",
+     "en": "Early programme: guaranteed offtake by Petrobras, cheap credit, fixed pump prices"
+    },
+    {
+     "id": "RenovaBio: distributor wajib membeli CBIO, satu CBIO setara satu ton emisi yang dihindari",
+     "en": "RenovaBio: distributors must buy CBIOs, one CBIO equals one tonne of avoided emissions"
+    },
+    {
+     "id": "Riset publik dan swasta untuk varietas tebu dan proses pabrik",
+     "en": "Public and private research on cane varieties and mill processes"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Produktivitas naik dari 2.024 liter per hektare (1975) ke 5.917 (2004). Kendaraan fleksibel membuat konsumen bisa berpindah antara etanol dan bensin.",
+    "en": "Productivity rose from 2,024 litres per hectare (1975) to 5,917 (2004). Flex-fuel vehicles let drivers switch between ethanol and gasoline."
+   },
+   "yang_gagal": {
+    "id": "Pada 1989 pasokan etanol putus dan penjualan mobil khusus etanol runtuh; etanol diimpor mulai 1991. Pada 2011 campuran minimum diturunkan karena pasokan kurang. Pada 2026 kejaksaan federal menggugat E32 karena menilai kajian keamanan kendaraan belum cukup.",
+    "en": "In 1989 ethanol supply failed and sales of ethanol-only cars collapsed; imports began in 1991. In 2011 the minimum blend was cut due to shortages. In 2026 federal prosecutors sued over E32, arguing vehicle safety evidence was insufficient."
+   },
+   "pelajaran": {
+    "id": "Kunci konsumen pada satu bahan bakar berbahaya bila pasokan belum pasti. Siapkan klausul penurunan kadar, cadangan stok, dan izin impor bersyarat sejak awal.",
+    "en": "Locking consumers into one fuel is risky when supply is uncertain. Build in blend step-down clauses, buffer stock and conditional imports from the start."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Amerika Serikat",
+    "en": "United States"
+   },
+   "iso2": "us",
+   "program": {
+    "id": "Renewable Fuel Standard dan pasar RIN, E10 nasional, perluasan E15",
+    "en": "Renewable Fuel Standard and RIN market, nationwide E10, E15 expansion"
+   },
+   "mulai": {
+    "id": "RFS berlaku sejak pertengahan 2000-an (tahun pasti tidak diperiksa)",
+    "en": "RFS in place since the mid 2000s (exact year not verified)"
+   },
+   "hasil": {
+    "id": "Produsen terbesar: rekor 16,49 miliar galon pada 2025, kadar rata-rata 10,51 persen. EPA menetapkan volume 2026 dan 2027 pada 27 Maret 2026.",
+    "en": "Largest producer: record 16.49 billion gallons in 2025, average blend 10.51 percent. EPA set 2026 and 2027 volumes on 27 March 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Produksi etanol",
+      "en": "Ethanol production"
+     },
+     "nilai": 16.49,
+     "satuan": {
+      "id": "miliar galon",
+      "en": "billion gallons"
+     },
+     "tahun": 2025,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Kadar etanol rata-rata dalam bensin",
+      "en": "Average ethanol share of gasoline"
+     },
+     "nilai": 10.51,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Ekspor etanol",
+      "en": "Ethanol exports"
+     },
+     "nilai": 2.18,
+     "satuan": {
+      "id": "miliar galon",
+      "en": "billion gallons"
+     },
+     "tahun": 2025,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Total kewajiban bahan bakar terbarukan 2026 setelah realokasi",
+      "en": "Total 2026 renewable fuel requirement after reallocation"
+     },
+     "nilai": 26.81,
+     "satuan": {
+      "id": "miliar RIN",
+      "en": "billion RINs"
+     },
+     "tahun": 2026,
+     "sumber": "b12"
+    }
+   ],
+   "deret": [
+    [
+     2005,
+     3904
+    ],
+    [
+     2008,
+     9309
+    ],
+    [
+     2010,
+     13298
+    ],
+    [
+     2012,
+     13218
+    ],
+    [
+     2015,
+     14806
+    ],
+    [
+     2018,
+     16061
+    ],
+    [
+     2020,
+     13926
+    ],
+    [
+     2022,
+     15361
+    ],
+    [
+     2023,
+     15580
+    ],
+    [
+     2024,
+     16225
+    ],
+    [
+     2025,
+     16490
+    ]
+   ],
+   "deret_satuan": {
+    "id": "juta galon produksi etanol",
+    "en": "million gallons of ethanol produced"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Volume wajib tahunan dalam undang-undang, dipenuhi lewat kredit RIN yang dapat diperdagangkan",
+     "en": "Annual statutory volumes met with tradable RIN credits"
+    },
+    {
+     "id": "EPA berwenang memberi keringanan, termasuk untuk kilang kecil",
+     "en": "EPA may grant waivers, including for small refineries"
+    },
+    {
+     "id": "Insentif pajak untuk penangkapan karbon di pabrik etanol",
+     "en": "Tax credits for carbon capture at ethanol plants"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Pasar kredit menyalurkan kewajiban tanpa menentukan lokasi campur. E15 mendorong kadar rata-rata melewati 10 persen.",
+    "en": "Credit trading allocates the obligation without dictating where blending happens. E15 pushed the average blend past 10 percent."
+   },
+   "yang_gagal": {
+    "id": "Target selulosa dipangkas, termasuk keringanan sebagian volume 2025 karena produksi kurang. Keringanan kilang kecil pada 2018-2019 menurunkan kadar campuran menurut asosiasi produsen. E15 sepanjang tahun masih dibatasi di sebagian wilayah.",
+    "en": "Cellulosic targets have been cut, including a partial 2025 waiver for shortfall. Small refinery exemptions in 2018-2019 lowered blend rates according to the producer association. Year-round E15 is still restricted in places."
+   },
+   "pelajaran": {
+    "id": "Kredit yang dapat diperdagangkan berguna bila ada banyak pemasok. Jangan menetapkan volume untuk teknologi yang belum terbukti.",
+    "en": "Tradable credits work when there are many suppliers. Do not set volumes for technology that is not yet proven."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b10",
+    "b11",
+    "b12",
+    "b9",
+    "b13"
+   ]
+  },
+  {
+   "negara": {
+    "id": "India",
+    "en": "India"
+   },
+   "iso2": "in",
+   "program": {
+    "id": "Ethanol Blended Petrol Programme menuju E20",
+    "en": "Ethanol Blended Petrol Programme to E20"
+   },
+   "mulai": {
+    "id": "Uji coba 2001, E5 diumumkan 2004, peta jalan E20 2021",
+    "en": "Pilot in 2001, E5 formalised in 2004, E20 roadmap in 2021"
+   },
+   "hasil": {
+    "id": "Campuran naik dari di bawah 1,5 persen (2013-14) menjadi 20 persen, tercapai Desember 2025, lima tahun lebih cepat. Sekitar 75 persen pasokan 2025-26 dari biji-bijian.",
+    "en": "Blending rose from under 1.5 percent (2013-14) to 20 percent, reached in December 2025, five years early. About 75 percent of 2025-26 supply came from grain."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas produksi etanol",
+      "en": "Ethanol production capacity"
+     },
+     "nilai": 2000,
+     "satuan": {
+      "id": "crore liter (20 miliar liter)",
+      "en": "crore litres (20 billion litres)"
+     },
+     "tahun": 2026,
+     "sumber": "b14"
+    },
+    {
+     "label": {
+      "id": "Etanol diterima perusahaan minyak negara, tahun pasok 2025-26",
+      "en": "Ethanol received by state oil firms, supply year 2025-26"
+     },
+     "nilai": 1165,
+     "satuan": {
+      "id": "crore liter",
+      "en": "crore litres"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Penghematan devisa kumulatif sejak 2014-15 sampai November 2026",
+      "en": "Cumulative foreign exchange saved 2014-15 to November 2026"
+     },
+     "nilai": 232000,
+     "satuan": {
+      "id": "crore rupee",
+      "en": "crore rupees"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Harga beli etanol jagung",
+      "en": "Maize ethanol procurement price"
+     },
+     "nilai": 71.86,
+     "satuan": {
+      "id": "rupee per liter",
+      "en": "rupees per litre"
+     },
+     "tahun": 2026,
+     "sumber": "b15"
+    }
+   ],
+   "deret": [
+    [
+     2021,
+     8.1
+    ],
+    [
+     2022,
+     10.0
+    ],
+    [
+     2023,
+     12.1
+    ],
+    [
+     2024,
+     14.6
+    ],
+    [
+     2025,
+     19.2
+    ],
+    [
+     2026,
+     20.0
+    ]
+   ],
+   "deret_satuan": {
+    "id": "persen campuran per tahun pasok (tahun berakhir)",
+    "en": "blend percent per supply year (end year)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Harga beli ditetapkan per bahan baku: tetes, nira, beras, biji rusak, jagung",
+     "en": "Administered purchase price per feedstock: molasses, juice, rice, damaged grain, maize"
+    },
+    {
+     "id": "Subsidi bunga 6 persen atau separuh bunga bank selama lima tahun, syarat minimal 75 persen pasokan untuk campuran",
+     "en": "Interest subvention of 6 percent or half the bank rate for five years, requiring at least 75 percent supply to blending"
+    },
+    {
+     "id": "Tender tahunan oleh tiga perusahaan minyak negara; kontrak jangka panjang untuk pabrik khusus",
+     "en": "Annual tenders by three state oil firms; long-term offtake for dedicated plants"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Jaminan serapan dan harga memicu investasi: kapasitas naik hampir lima kali sejak 2014. Tender 2026-27 diikuti 409 pemasok.",
+    "en": "Assured offtake and price drove investment: capacity rose nearly fivefold since 2014. The 2026-27 tender drew 409 suppliers."
+   },
+   "yang_gagal": {
+    "id": "Harga beli etanol kini di atas biaya bensin olahan menurut pemerintah sendiri. Konsumsi bahan bakar sebagian kendaraan bisa naik 3 sampai 5 persen, dan keluhan publik meluas pada 2026. Pabrik 2G Panipat belum lolos uji kinerja.",
+    "en": "The government itself says procurement costs now exceed refined petrol. Some vehicles may lose 3 to 5 percent fuel economy and public complaints spread in 2026. The Panipat 2G plant has not passed its performance test."
+   },
+   "pelajaran": {
+    "id": "Harga beli per bahan baku dan kredit berbunga rendah bersyarat adalah alat tercepat membangun pasokan. Siapkan komunikasi konsumsi dan garansi kendaraan sebelum menaikkan kadar, dan hitung beban biayanya.",
+    "en": "Feedstock-specific prices and conditional cheap credit are the fastest way to build supply. Prepare fuel economy and warranty communication before raising blends, and budget the cost."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b14",
+    "b15",
+    "b16",
+    "b17",
+    "b18",
+    "b19"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Thailand",
+    "en": "Thailand"
+   },
+   "iso2": "th",
+   "program": {
+    "id": "Gasohol E10, E20, E85 dari tetes dan singkong",
+    "en": "Gasohol E10, E20, E85 from molasses and cassava"
+   },
+   "mulai": {
+    "id": "Kebijakan etanol disetujui kabinet 19 September 2000",
+    "en": "Cabinet approved ethanol policy on 19 September 2000"
+   },
+   "hasil": {
+    "id": "28 pabrik dengan kapasitas sekitar 2,4 sampai 2,5 miliar liter per tahun, tetapi konsumsi hanya sekitar 1,26 miliar liter pada 2025. OR, pengecer terbesar, menghentikan E85 per 1 Februari 2026.",
+    "en": "28 plants with about 2.4 to 2.5 billion litres of annual capacity, but demand was only about 1.26 billion litres in 2025. OR, the largest retailer, stopped selling E85 from 1 February 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Konsumsi etanol bahan bakar",
+      "en": "Fuel ethanol consumption"
+     },
+     "nilai": 1262.42,
+     "satuan": {
+      "id": "juta liter",
+      "en": "million litres"
+     },
+     "tahun": 2025,
+     "sumber": "b21"
+    },
+    {
+     "label": {
+      "id": "Konsumsi etanol harian",
+      "en": "Daily ethanol consumption"
+     },
+     "nilai": 3.46,
+     "satuan": {
+      "id": "juta liter per hari",
+      "en": "million litres per day"
+     },
+     "tahun": 2025,
+     "sumber": "b21"
+    },
+    {
+     "label": {
+      "id": "Jumlah pabrik etanol",
+      "en": "Number of ethanol plants"
+     },
+     "nilai": 28,
+     "satuan": {
+      "id": "pabrik",
+      "en": "plants"
+     },
+     "tahun": 2026,
+     "sumber": "b20"
+    }
+   ],
+   "deret": [
+    [
+     2020,
+     1519.98
+    ],
+    [
+     2021,
+     1353.85
+    ],
+    [
+     2022,
+     1393.6
+    ],
+    [
+     2023,
+     1288.45
+    ],
+    [
+     2024,
+     1251.95
+    ],
+    [
+     2025,
+     1262.42
+    ]
+   ],
+   "deret_satuan": {
+    "id": "juta liter konsumsi etanol",
+    "en": "million litres of ethanol consumed"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Dua bahan baku sejak awal: tetes tebu dan singkong",
+     "en": "Two feedstocks from the start: molasses and cassava"
+    },
+    {
+     "id": "Harga acuan etanol dan dana stabilisasi minyak yang menyubsidi atau memungut per jenis bahan bakar",
+     "en": "Reference ethanol price and an oil fund that subsidises or levies each fuel grade"
+    },
+    {
+     "id": "Etanol bahan bakar didenaturasi 0,5 persen sebelum dijual ke perusahaan minyak",
+     "en": "Fuel ethanol denatured with 0.5 percent gasoline before sale to oil firms"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Industri dua bahan baku terbangun dan gasohol tersedia luas.",
+    "en": "A two-feedstock industry was built and gasohol is widely available."
+   },
+   "yang_gagal": {
+    "id": "Permintaan turun dari 1,52 miliar liter (2020) ke 1,26 miliar (2025), separuh kapasitas menganggur. Ketika dana minyak berubah dari subsidi ke pungutan, E85 lebih mahal dari E20 dan ditinggalkan. Arah E20 sebagai bensin dasar lama tidak jelas.",
+    "en": "Demand fell from 1.52 billion litres (2020) to 1.26 billion (2025), leaving half the capacity idle. When the oil fund moved from subsidy to levy, E85 became dearer than E20 and was abandoned. The plan to make E20 the base fuel was long unclear."
+   },
+   "pelajaran": {
+    "id": "Permintaan yang hanya ditopang selisih harga bersubsidi rapuh. Tentukan sumber dana dan tanggal akhir subsidi, serta jangan membangun kapasitas melebihi jalur mandat.",
+    "en": "Demand held up only by subsidised price gaps is fragile. Set the funding source and subsidy end date, and do not build capacity beyond the mandate path."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b20",
+    "b21",
+    "b22",
+    "b23"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Filipina",
+    "en": "Philippines"
+   },
+   "iso2": "ph",
+   "program": {
+    "id": "Biofuels Act: E10 wajib, E20 sukarela, impor mengisi kekurangan",
+    "en": "Biofuels Act: mandatory E10, voluntary E20, imports fill the gap"
+   },
+   "mulai": {
+    "id": "Undang-undang disahkan 12 Januari 2007: E5 dalam dua tahun, E10 sesudah rekomendasi dewan",
+    "en": "Act approved 12 January 2007: E5 within two years, E10 after board recommendation"
+   },
+   "hasil": {
+    "id": "Konsumsi etanol 2026 diperkirakan 875 juta liter, produksi domestik 385 juta liter; impor 490 juta liter (56 persen pasokan), terbesar dari Amerika Serikat.",
+    "en": "2026 ethanol demand is forecast at 875 million litres against 385 million of local output; imports of 490 million litres (56 percent of supply), mostly from the United States."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Prakiraan konsumsi etanol bahan bakar",
+      "en": "Forecast fuel ethanol consumption"
+     },
+     "nilai": 875,
+     "satuan": {
+      "id": "juta liter",
+      "en": "million litres"
+     },
+     "tahun": 2026,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "Prakiraan impor etanol",
+      "en": "Forecast ethanol imports"
+     },
+     "nilai": 490,
+     "satuan": {
+      "id": "juta liter",
+      "en": "million litres"
+     },
+     "tahun": 2026,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "Kapasitas terpasang 13 produsen",
+      "en": "Installed capacity of 13 producers"
+     },
+     "nilai": 468,
+     "satuan": {
+      "id": "juta liter per tahun",
+      "en": "million litres per year"
+     },
+     "tahun": 2026,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "SPBU yang menjual E20",
+      "en": "Stations selling E20"
+     },
+     "nilai": 9,
+     "satuan": {
+      "id": "SPBU",
+      "en": "stations"
+     },
+     "tahun": 2026,
+     "sumber": "b25"
+    }
+   ],
+   "deret": [
+    [
+     2025,
+     860
+    ],
+    [
+     2026,
+     875
+    ]
+   ],
+   "deret_satuan": {
+    "id": "juta liter konsumsi etanol (2026 perkiraan)",
+    "en": "million litres of ethanol consumed (2026 forecast)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Kadar minimum wajib dengan prioritas etanol lokal",
+     "en": "Mandatory minimum blend with priority for local ethanol"
+    },
+    {
+     "id": "Impor diizinkan untuk menutup kekurangan",
+     "en": "Imports allowed to cover the shortfall"
+    },
+    {
+     "id": "Harga acuan etanol lokal",
+     "en": "Reference price for local ethanol"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "E10 jalan di seluruh pasar karena impor tidak dibatasi.",
+    "en": "E10 runs across the market because imports are allowed."
+   },
+   "yang_gagal": {
+    "id": "Produksi lokal tidak mengejar mandat; bergantung pada tetes tebu dan lahan tebu terancam beralih. E20 sukarela nyaris tidak bergerak karena keraguan kompatibilitas kendaraan.",
+    "en": "Local output never caught up with the mandate; it depends on molasses and cane land may be converted. Voluntary E20 barely moved because of vehicle compatibility doubts."
+   },
+   "pelajaran": {
+    "id": "Cermin paling dekat bagi Indonesia: mandat tanpa pasokan berarti impor permanen. Tetapkan porsi impor, batas waktunya, dan syarat investasi lokal secara terbuka.",
+    "en": "The closest mirror for Indonesia: a mandate without supply means permanent imports. Publish the import share, its end date and local investment conditions."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b24",
+    "b25",
+    "b26"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Tiongkok",
+    "en": "China"
+   },
+   "iso2": "cn",
+   "program": {
+    "id": "Target E10 nasional 2020 yang ditangguhkan",
+    "en": "Nationwide E10 by 2020 target, suspended"
+   },
+   "mulai": {
+    "id": "Diumumkan September 2017",
+    "en": "Announced in September 2017"
+   },
+   "hasil": {
+    "id": "Rencana E10 nasional ditangguhkan awal Januari 2020; mandat tetap terbatas di sebagian provinsi.",
+    "en": "The nationwide E10 plan was suspended in early January 2020; mandates stayed limited to some provinces."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Puncak stok jagung yang mendorong kebijakan",
+      "en": "Peak corn stocks that motivated the policy"
+     },
+     "nilai": 4,
+     "satuan": {
+      "id": "miliar bushel (lebih dari)",
+      "en": "billion bushels (more than)"
+     },
+     "tahun": 2016,
+     "sumber": "b27"
+    },
+    {
+     "label": {
+      "id": "Produksi etanol",
+      "en": "Ethanol production"
+     },
+     "nilai": 1,
+     "satuan": {
+      "id": "miliar galon (lebih dari)",
+      "en": "billion gallons (more than)"
+     },
+     "tahun": 2016,
+     "sumber": "b27"
+    },
+    {
+     "label": {
+      "id": "Pertumbuhan produksi rata-rata 2004-2016",
+      "en": "Average production growth 2004-2016"
+     },
+     "nilai": 17,
+     "satuan": {
+      "id": "persen per tahun",
+      "en": "percent per year"
+     },
+     "tahun": 2016,
+     "sumber": "b27"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Mandat E10 per provinsi untuk menghabiskan stok jagung lama",
+     "en": "Provincial E10 mandates to use up old corn stocks"
+    },
+    {
+     "id": "Target nasional 2020 tanpa kapasitas pabrik yang cukup",
+     "en": "A 2020 national target without enough plant capacity"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Mandat provinsi sempat menyerap stok jagung berlebih.",
+    "en": "Provincial mandates did absorb surplus corn."
+   },
+   "yang_gagal": {
+    "id": "Stok jagung turun tajam dan kapasitas pabrik kurang, sehingga target nasional dibatalkan diam-diam.",
+    "en": "Corn stocks fell sharply and plant capacity was short, so the national target was quietly dropped."
+   },
+   "pelajaran": {
+    "id": "Program yang dibangun di atas surplus sementara akan berhenti saat surplus habis. Uji neraca bahan baku untuk lima sampai sepuluh tahun sebelum mengumumkan mandat.",
+    "en": "A programme built on a temporary surplus stops when the surplus ends. Test a five to ten year feedstock balance before announcing a mandate."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b27"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Uni Eropa",
+    "en": "European Union"
+   },
+   "iso2": "eu",
+   "program": {
+    "id": "RED dengan sasaran transportasi, batas bahan baku pangan, dan label E5/E10",
+    "en": "RED with transport targets, a food crop cap and E5/E10 labelling"
+   },
+   "mulai": {
+    "id": "E10 diluncurkan bertahap; Jerman pada 2011",
+    "en": "E10 phased in; Germany in 2011"
+   },
+   "hasil": {
+    "id": "Etanol bersertifikat menurunkan emisi rata-rata hampir 82 persen pada 2025. Di Jerman pangsa Super E10 baru 28,6 persen setelah 15 tahun. Sasaran 2030: 29 persen energi terbarukan di transportasi atau penurunan intensitas emisi 14,5 persen.",
+    "en": "Certified ethanol cut emissions by nearly 82 percent on average in 2025. Germany's Super E10 share is only 28.6 percent after 15 years. The 2030 target is 29 percent renewables in transport or a 14.5 percent intensity cut."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Produksi etanol terbarukan produsen yang diaudit",
+      "en": "Renewable ethanol output of audited producers"
+     },
+     "nilai": 5.4,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2024,
+     "sumber": "b28"
+    },
+    {
+     "label": {
+      "id": "Penurunan emisi rata-rata terhadap bensin",
+      "en": "Average emission saving against gasoline"
+     },
+     "nilai": 82,
+     "satuan": {
+      "id": "persen (hampir)",
+      "en": "percent (nearly)"
+     },
+     "tahun": 2025,
+     "sumber": "b29"
+    },
+    {
+     "label": {
+      "id": "Pangsa Super E10 di Jerman",
+      "en": "Super E10 share in Germany"
+     },
+     "nilai": 28.6,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b32"
+    },
+    {
+     "label": {
+      "id": "Batas bahan bakar nabati dari tanaman pangan",
+      "en": "Cap on food crop biofuels"
+     },
+     "nilai": 7,
+     "satuan": {
+      "id": "persen energi transportasi darat dan rel",
+      "en": "percent of road and rail energy"
+     },
+     "tahun": 2030,
+     "sumber": "b30"
+    }
+   ],
+   "deret": [
+    [
+     2024,
+     27.5
+    ],
+    [
+     2025,
+     28.6
+    ]
+   ],
+   "deret_satuan": {
+    "id": "persen pangsa Super E10 di Jerman",
+    "en": "percent Super E10 share in Germany"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Kriteria keberlanjutan dan penghematan emisi sebagai syarat dihitung",
+     "en": "Sustainability and emission saving criteria as a condition to count"
+    },
+    {
+     "id": "Batas maksimum 7 persen untuk bahan bakar dari tanaman pangan dan penghapusan bertahap bahan baku berisiko ubah lahan tinggi",
+     "en": "A 7 percent ceiling on food crop fuels and phase-out of high land use change risk feedstocks"
+    },
+    {
+     "id": "Sasaran khusus biofuel generasi lanjut",
+     "en": "A dedicated advanced biofuel sub-target"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Mutu emisi etanol tinggi dan pabrik juga menghasilkan 6,6 juta ton pangan dan pakan serta 1,2 juta ton CO2 biogenik (2025).",
+    "en": "Ethanol has high emission performance and plants also yield 6.6 million tonnes of food and feed and 1.2 million tonnes of biogenic CO2 (2025)."
+   },
+   "yang_gagal": {
+    "id": "Peluncuran E10 di Jerman 2011 diboikot: pengendara takut mesin rusak, antrean dan kekurangan bensin biasa terjadi, pemerintah menggelar pertemuan darurat.",
+    "en": "Germany's 2011 E10 launch was shunned: drivers feared engine damage, standard petrol ran short and the government called an emergency summit."
+   },
+   "pelajaran": {
+    "id": "Sebelum E10 dijual, terbitkan daftar kendaraan yang cocok per merek dan tahun serta sediakan pilihan lama sementara. Pasang syarat lahan dan emisi sejak awal.",
+    "en": "Before selling E10, publish a vehicle compatibility list by make and year and keep a fallback grade for a while. Set land and emission conditions from the start."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b28",
+    "b29",
+    "b30",
+    "b31",
+    "b32",
+    "b33"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Harga beli terpisah per bahan baku",
+    "en": "Separate purchase price per feedstock"
+   },
+   "isi": {
+    "id": "Pemerintah menetapkan harga etanol menurut asal bahan baku agar setiap jalur layak diusahakan, ditinjau tiap tahun pasok.",
+    "en": "Government sets ethanol prices by feedstock so each route is viable, reviewed every supply year."
+   },
+   "bukti_hasil": {
+    "id": "India: jagung 71,86 rupee per liter, tetes C 57,97; campuran mencapai 20 persen.",
+    "en": "India: maize 71.86 rupees per litre, C molasses 57.97; blending reached 20 percent."
+   },
+   "syarat_di_indonesia": {
+    "id": "Formula HIP untuk tetes, jagung, dan singkong dituntaskan (ditargetkan Desember 2026) dengan aturan penutup selisih terhadap harga bensin.",
+    "en": "Finalise HIP formulas for molasses, maize and cassava (targeted December 2026) with a rule for covering the gap to gasoline prices."
+   },
+   "negara": [
+    "in"
+   ],
+   "sumber": [
+    "b15",
+    "b34"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kredit berbunga rendah yang diikat kewajiban pasok",
+    "en": "Cheap credit tied to supply obligation"
+   },
+   "isi": {
+    "id": "Subsidi bunga lima tahun hanya untuk pabrik yang memasok sebagian besar tambahan kapasitas ke pencampuran.",
+    "en": "Five years of interest support only for plants selling most of the added capacity to blending."
+   },
+   "bukti_hasil": {
+    "id": "India: subsidi 6 persen atau separuh bunga, syarat 75 persen; kapasitas naik hampir lima kali sejak 2014.",
+    "en": "India: 6 percent or half-rate support with a 75 percent condition; capacity up nearly fivefold since 2014."
+   },
+   "syarat_di_indonesia": {
+    "id": "Alokasi serapan Pertamina multi tahun yang bisa diagunkan, lewat bank BUMN atau lembaga pembiayaan negara.",
+    "en": "Multi-year bankable Pertamina offtake, financed through state banks or agencies."
+   },
+   "negara": [
+    "in"
+   ],
+   "sumber": [
+    "b17",
+    "b14"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Alokasi serapan dan jadwal kadar yang diumumkan jauh hari",
+    "en": "Offtake allocation and blend schedule announced early"
+   },
+   "isi": {
+    "id": "Volume per produsen dan tahap wilayah ditetapkan sebelum tahun berjalan, mulai dari bensin nonsubsidi.",
+    "en": "Volumes per producer and regional phases fixed before the year starts, beginning with non-subsidised gasoline."
+   },
+   "bukti_hasil": {
+    "id": "India memakai tender tahunan; 409 pemasok ikut tender 2026-27.",
+    "en": "India tenders annually; 409 suppliers bid for 2026-27."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kepmen alokasi seperti biodiesel, dengan kadar mengikuti pasokan nyata. Awal E10 hanya mungkin di sebagian wilayah karena pasokan sekitar 70.000 kl.",
+    "en": "A biodiesel-style allocation decree with blend volume tied to real supply. Early E10 can only cover some regions since supply is about 70,000 kl."
+   },
+   "negara": [
+    "in"
+   ],
+   "sumber": [
+    "b16",
+    "b34"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Klausul turun kadar dan impor bersyarat",
+    "en": "Step-down clause and conditional imports"
+   },
+   "isi": {
+    "id": "Aturan tertulis kapan kadar diturunkan, cadangan stok, dan porsi impor dengan tanggal akhir.",
+    "en": "Written triggers for lowering the blend, buffer stocks and an import share with an end date."
+   },
+   "bukti_hasil": {
+    "id": "Brasil menurunkan kadar minimum pada 2011 saat pasokan seret; Filipina menjaga E10 dengan impor 56 persen.",
+    "en": "Brazil lowered the minimum blend in 2011 during shortages; the Philippines sustains E10 with 56 percent imports."
+   },
+   "syarat_di_indonesia": {
+    "id": "Tautkan kuota impor (termasuk etanol Amerika bertarif 0 persen) pada kekurangan produksi dan komitmen investasi lokal.",
+    "en": "Tie import quotas (including zero-tariff US ethanol) to the domestic shortfall and local investment commitments."
+   },
+   "negara": [
+    "br",
+    "ph"
+   ],
+   "sumber": [
+    "b4",
+    "b25"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Uji kendaraan terbuka dan daftar kecocokan",
+    "en": "Open vehicle testing and compatibility list"
+   },
+   "isi": {
+    "id": "Uji campuran pada mobil dan motor, terbitkan hasil, daftar model cocok, dan jaminan garansi.",
+    "en": "Test blends on cars and motorcycles, publish results, list compatible models and confirm warranty."
+   },
+   "bukti_hasil": {
+    "id": "Brasil menguji 16 mobil dan 13 motor untuk E32; India tetap digugat opini publik; Jerman 2011 diboikot karena informasi terlambat.",
+    "en": "Brazil tested 16 cars and 13 motorcycles for E32; India still faced public backlash; Germany 2011 was shunned due to late information."
+   },
+   "syarat_di_indonesia": {
+    "id": "Daftar per merek dan tahun dari Gaikindo dan asosiasi motor, perhatian khusus motor karburator tua.",
+    "en": "A make and year list from Gaikindo and motorcycle makers, with special care for old carburettor bikes."
+   },
+   "negara": [
+    "br",
+    "in",
+    "eu"
+   ],
+   "sumber": [
+    "b2",
+    "b14",
+    "b33",
+    "b40"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kredit karbon berbasis kinerja emisi",
+    "en": "Performance-based carbon credits"
+   },
+   "isi": {
+    "id": "Produsen bersertifikat menerbitkan kredit menurut intensitas emisinya; distributor wajib membeli.",
+    "en": "Certified producers issue credits by emission intensity; distributors must buy them."
+   },
+   "bukti_hasil": {
+    "id": "Brasil: sasaran 48,09 juta CBIO pada 2026; FS menerbitkan 2,56 juta CBIO pada musim 2024/25.",
+    "en": "Brazil: 48.09 million CBIO target for 2026; FS issued 2.56 million CBIOs in 2024/25."
+   },
+   "syarat_di_indonesia": {
+    "id": "Metode penghitungan emisi daur hidup nasional dan sambungan ke bursa karbon; baru layak setelah banyak produsen.",
+    "en": "A national life-cycle method and link to the carbon exchange; worthwhile only once there are many producers."
+   },
+   "negara": [
+    "br"
+   ],
+   "sumber": [
+    "b5",
+    "b6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pagar pangan dan lahan",
+    "en": "Food and land safeguards"
+   },
+   "isi": {
+    "id": "Batasi porsi dari tanaman pangan, pakai hanya surplus, dan keluarkan bahan baku yang membuka lahan berkarbon tinggi.",
+    "en": "Cap food crop share, use only surpluses and exclude feedstocks that open high-carbon land."
+   },
+   "bukti_hasil": {
+    "id": "Uni Eropa membatasi 7 persen; India hanya mengizinkan beras surplus, meski besarnya alokasi tetap diperdebatkan.",
+    "en": "The EU caps at 7 percent; India permits only surplus rice, though the scale is still debated."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kriteria keberlanjutan untuk 700.000 hektare tebu baru dalam Perpres 40/2023 termasuk hak masyarakat adat.",
+    "en": "Sustainability criteria, including Indigenous rights, for the 700,000 hectares of new cane in Perpres 40/2023."
+   },
+   "negara": [
+    "eu",
+    "in"
+   ],
+   "sumber": [
+    "b30",
+    "b14",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Diversifikasi bahan baku",
+    "en": "Feedstock diversification"
+   },
+   "isi": {
+    "id": "Lebih dari satu tanaman agar satu panen gagal atau satu harga naik tidak menghentikan mandat.",
+    "en": "More than one crop so a single failed harvest or price spike does not stop the mandate."
+   },
+   "bukti_hasil": {
+    "id": "Brasil: jagung 12,88 dari 41,43 miliar liter; India: sekitar 75 persen dari biji-bijian.",
+    "en": "Brazil: corn 12.88 of 41.43 billion litres; India: about 75 percent from grain."
+   },
+   "syarat_di_indonesia": {
+    "id": "Tetes dulu, lalu singkong, jagung, sorgum manis, dan aren dengan uji hasil di lapangan sebelum pabrik besar.",
+    "en": "Molasses first, then cassava, maize, sweet sorghum and sugar palm, field-proven before large plants."
+   },
+   "negara": [
+    "br",
+    "in",
+    "th"
+   ],
+   "sumber": [
+    "b3",
+    "b16",
+    "b39"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Varietas dan budidaya tebu produktivitas tinggi",
+    "en": "High-yield cane varieties and agronomy"
+   },
+   "isi": {
+    "id": "Pembibitan, penanaman, pemeliharaan, dan tebang angkut yang lebih baik untuk menaikkan tebu dan gula per hektare.",
+    "en": "Better seed, planting, care and harvest logistics to raise cane and sugar per hectare."
+   },
+   "terbaik": {
+    "id": "Brasil: etanol 5.917 liter per hektare pada 2004, naik dari 2.024 pada 1975.",
+    "en": "Brazil: 5,917 litres of ethanol per hectare in 2004, up from 2,024 in 1975."
+   },
+   "lazim_indonesia": {
+    "id": "69,35 ton tebu per hektare (2025); sasaran Perpres 93 ton dan rendemen 11,2 persen.",
+    "en": "69.35 tonnes of cane per hectare (2025); decree target 93 tonnes and 11.2 percent sugar recovery."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang; hasil bertahap 2027-2030",
+    "en": "Now; gains accrue 2027-2030"
+   },
+   "sumber": [
+    "b4",
+    "b37",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Fermentasi tetes dengan rantai pasok terhubung pabrik gula",
+    "en": "Molasses fermentation integrated with sugar mills"
+   },
+   "isi": {
+    "id": "Jalur paling siap: tetes sisa gula diolah di pabrik etanol dekat pabrik gula.",
+    "en": "The most ready route: residual molasses processed at distilleries near sugar mills."
+   },
+   "terbaik": {
+    "id": "Acuan India: tetes C 225 liter per ton, tetes B 300, tebu langsung 70 liter per ton batang.",
+    "en": "Indian benchmark: C molasses 225 litres per tonne, B molasses 300, direct cane 70 litres per tonne of cane."
+   },
+   "lazim_indonesia": {
+    "id": "Produksi tetes sekitar 1,9 juta ton, surplus sekitar 1 juta ton yang cukup untuk sampai 250.000 kl etanol (perkiraan asosiasi, 2025).",
+    "en": "About 1.9 million tonnes of molasses, a surplus near 1 million tonnes enough for up to 250,000 kl of ethanol (association estimate, 2025)."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang, 2027",
+    "en": "Now, 2027"
+   },
+   "sumber": [
+    "b18",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penggilingan kering jagung dan biji-bijian dengan konversi serat",
+    "en": "Dry-grind grain ethanol with fibre conversion"
+   },
+   "isi": {
+    "id": "Pati difermentasi, ampas jadi pakan; enzim selulase menambah hasil dari serat biji.",
+    "en": "Starch is fermented and residue becomes feed; cellulase enzymes add yield from kernel fibre."
+   },
+   "terbaik": {
+    "id": "Acuan India 380 liter per ton jagung; uji laboratorium konversi serat menambah hasil 4,6 persen.",
+    "en": "Indian benchmark of 380 litres per tonne of maize; lab fibre conversion added 4.6 percent."
+   },
+   "lazim_indonesia": {
+    "id": "Baru satu produsen fuel grade tercatat memakai singkong dan jagung (Lampung, 20.000 kl).",
+    "en": "Only one listed fuel-grade producer uses cassava and maize (Lampung, 20,000 kl)."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "2028-2030 bila pasokan jagung melebihi kebutuhan pakan",
+    "en": "2028-2030 if maize supply exceeds feed demand"
+   },
+   "sumber": [
+    "b18",
+    "b41",
+    "b35"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Sorgum manis: nira dan ampas dalam satu pabrik",
+    "en": "Sweet sorghum: juice and bagasse in one plant"
+   },
+   "isi": {
+    "id": "Nira difermentasi langsung (generasi pertama), ampas diolah lewat hidrolisis (generasi kedua).",
+    "en": "Juice is fermented directly (first generation) and bagasse hydrolysed (second generation)."
+   },
+   "terbaik": {
+    "id": "Proyeksi 2,5 kl per hektare dari nira dan sekitar 4,7 kl dari biomassa sisa; bisa tiga panen setahun.",
+    "en": "Projected 2.5 kl per hectare from juice and about 4.7 kl from residue; up to three harvests a year."
+   },
+   "lazim_indonesia": {
+    "id": "Pusat pengembangan Pertamina NRE di Lampung, 60 kl per tahun, dibuka 14 September 2026.",
+    "en": "Pertamina NRE development centre in Lampung, 60 kl a year, opened 14 September 2026."
+   },
+   "kesiapan_trl": 6,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Skala komersial paling cepat 2028",
+    "en": "Commercial scale 2028 at the earliest"
+   },
+   "sumber": [
+    "b39"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Etanol generasi kedua dari jerami, bambu, atau ampas",
+    "en": "Second-generation ethanol from straw, bamboo or bagasse"
+   },
+   "isi": {
+    "id": "Pretreatment dan hidrolisis enzim mengubah lignoselulosa menjadi gula.",
+    "en": "Pretreatment and enzymatic hydrolysis turn lignocellulose into sugars."
+   },
+   "terbaik": {
+    "id": "Panipat India: 100 kiloliter per hari, komersial sejak November 2023, tetapi mencapai 62 persen kapasitas pada Desember 2025 dan belum lolos uji kinerja.",
+    "en": "India's Panipat plant: 100 kl a day, commercial since November 2023, at 62 percent of capacity in December 2025 and not yet passing its performance test."
+   },
+   "lazim_indonesia": {
+    "id": "Belum komersial; rencana pabrik multi bahan baku Pertamina NRE dan Toyota di Lampung.",
+    "en": "Not commercial; Pertamina NRE and Toyota plan a multi-feedstock plant in Lampung."
+   },
+   "kesiapan_trl": 7,
+   "biaya": {
+    "id": "Panipat: Rs 984 crore (9,84 miliar rupee) untuk 100 kiloliter per hari.",
+    "en": "Panipat: Rs 984 crore (9.84 billion rupees) for 100 kl a day."
+   },
+   "kapan_masuk": {
+    "id": "Setelah 2030",
+    "en": "After 2030"
+   },
+   "sumber": [
+    "b19",
+    "b39"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pengeringan etanol hemat energi (membran)",
+    "en": "Energy-saving ethanol dehydration (membranes)"
+   },
+   "isi": {
+    "id": "Membran zeolit atau polimer menggantikan distilasi azeotrop, dan dapat digabung dengan distilasi biasa.",
+    "en": "Zeolite or polymer membranes replace azeotropic distillation and can be combined with ordinary distillation."
+   },
+   "terbaik": {
+    "id": "Simulasi untuk 80 ke 99,5 persen: 287 watt per kg etanol dengan membran lawan 2.339 dengan distilasi azeotrop.",
+    "en": "Simulation for 80 to 99.5 percent: 287 W per kg ethanol with membranes against 2,339 with azeotropic distillation."
+   },
+   "lazim_indonesia": {
+    "id": "Teknologi pengeringan di pabrik Indonesia tidak diperiksa. Acuan lazim di Thailand: saringan molekuler zeolit sampai 99,5 persen.",
+    "en": "Dehydration technology in Indonesian plants was not verified. Common practice in Thailand: zeolite molecular sieves to 99.5 percent."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Syaratkan dalam desain pabrik baru mulai 2027",
+    "en": "Require it in new plant designs from 2027"
+   },
+   "sumber": [
+    "b42",
+    "b21"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Biogas dan biometana dari vinasse",
+    "en": "Biogas and biomethane from vinasse"
+   },
+   "isi": {
+    "id": "Limbah cair distilasi difermentasi tanpa udara menjadi gas; sisa padat tetap jadi pupuk.",
+    "en": "Distillery effluent is digested into gas; solids still serve as fertiliser."
+   },
+   "terbaik": {
+    "id": "Pabrik bp bioenergy di Goiás: 67 ribu meter kubik biometana per hari, selesai 2027.",
+    "en": "bp bioenergy's Goiás plant: 67,000 cubic metres of biomethane a day, due 2027."
+   },
+   "lazim_indonesia": {
+    "id": "Penerapan di pabrik etanol Indonesia tidak diperiksa.",
+    "en": "Use at Indonesian ethanol plants was not verified."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "R$275,8 juta total investasi (Goiás).",
+    "en": "R$275.8 million total investment (Goiás)."
+   },
+   "kapan_masuk": {
+    "id": "Wajib di pabrik baru berbasis tetes, 2027-2029",
+    "en": "Require at new molasses plants, 2027-2029"
+   },
+   "sumber": [
+    "b8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penangkapan dan penyimpanan CO2 fermentasi",
+    "en": "Capture and storage of fermentation CO2"
+   },
+   "isi": {
+    "id": "CO2 fermentasi relatif murni, dimampatkan lalu disimpan di formasi batuan, atau dipakai industri.",
+    "en": "Fermentation CO2 is fairly pure; compress and store it underground or sell it to industry."
+   },
+   "terbaik": {
+    "id": "Pipa Tallgrass di Amerika sudah mengangkut CO2 dari 11 pabrik Nebraska dan satu di Iowa; FS Brasil menyiapkan 423 ribu ton per tahun.",
+    "en": "The US Tallgrass pipeline carries CO2 from 11 Nebraska plants and one in Iowa; FS in Brazil is preparing 423,000 tonnes a year."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada yang diketahui di pabrik etanol Indonesia.",
+    "en": "None known at Indonesian ethanol plants."
+   },
+   "kesiapan_trl": 8,
+   "biaya": {
+    "id": "FS: pembiayaan BNDES R$384,3 juta (sekitar US$71 juta, kira-kira Rp1,3 triliun pada kurs Rp18.429).",
+    "en": "FS: BNDES loan of R$384.3 million (about US$71 million, roughly Rp1.3 trillion at Rp18,429)."
+   },
+   "kapan_masuk": {
+    "id": "Setelah 2030, hanya untuk klaster besar dekat reservoir",
+    "en": "After 2030, only for large clusters near storage"
+   },
+   "sumber": [
+    "b13",
+    "b6",
+    "b7"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kendaraan bahan bakar fleksibel",
+    "en": "Flex-fuel vehicles"
+   },
+   "isi": {
+    "id": "Mesin menyesuaikan sendiri dengan campuran dari bensin berkadar etanol sampai etanol hidrat.",
+    "en": "Engines adjust automatically from ethanol-blended gasoline to hydrous ethanol."
+   },
+   "terbaik": {
+    "id": "Brasil: lebih dari 80 persen mobil baru adalah fleksibel (dikutip pemerintah India).",
+    "en": "Brazil: over 80 percent of new cars are flex-fuel (as cited by India's government)."
+   },
+   "lazim_indonesia": {
+    "id": "Kendaraan Jepang umumnya siap E10 menurut Gaikindo; motor karburator lama perlu diperiksa.",
+    "en": "Most Japanese vehicles are E10 ready per Gaikindo; old carburettor motorcycles need checking."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Perlu bila kadar melewati E20, setelah 2030",
+    "en": "Needed beyond E20, after 2030"
+   },
+   "sumber": [
+    "b14",
+    "b40"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Laporan tahunan bahan bakar nabati USDA FAS tidak terbuka saat kajian disusun. Deret kadar dan kapasitas resmi per negara karena itu tidak lengkap.",
+   "en": "USDA FAS biofuel annuals were not accessible when this study was prepared, so official blend and capacity series are incomplete."
+  },
+  {
+   "id": "Tiongkok: kadar campuran dan produksi setelah 2020 tidak dapat diverifikasi dari laman yang terbuka; deret dikosongkan.",
+   "en": "China: blend rate and output after 2020 could not be verified from an opened page; no series given."
+  },
+  {
+   "id": "Uni Eropa: deret kadar rata-rata dan kapasitas seluruh Uni Eropa tidak ditemukan; deret hanya pangsa E10 Jerman.",
+   "en": "EU: no union-wide blend or capacity series found; the series covers only Germany's E10 share."
+  },
+  {
+   "id": "Sumber kedua (media atau asosiasi) dipakai untuk angka Conab, DPR India, impor Filipina, E85 Thailand, dan produksi tebu Indonesia; perlu dicek ke dokumen resmi.",
+   "en": "Secondary sources were used for Conab, Indian parliamentary replies, Philippine imports, Thai E85 and Indonesian cane output; check against official documents."
+  },
+  {
+   "id": "Angka etanol India tidak sama antar rilis: di atas 1.200 crore liter (proyeksi, Juli 2026) lawan sekitar 1.165 crore liter diterima (Desember 2026). Devisa: 1,90 lakh crore (sampai Mei 2026), 1,97 (rilis Juli), 2,32 (sampai November 2026).",
+   "en": "India's figures differ between releases: over 1,200 crore litres (projection, July 2026) against about 1,165 received (December 2026). Forex saved: 1.90 lakh crore (to May 2026), 1.97 (July release), 2.32 (to November 2026)."
+  },
+  {
+   "id": "Bukti sasaran E10 Indonesia: pernyataan 10 Desember 2026 menyebut 2027, belum ada tanggal dan keputusan alokasi; liputan lain masih menyebut 2028. HIP bioetanol ditargetkan selesai Desember 2026 dan belum ditemukan terbit.",
+   "en": "Indonesia's E10 timing: a 10 December 2026 statement says 2027 with no date or allocation decree; other coverage still says 2028. The bioethanol HIP was targeted for December 2026 and no publication was found."
+  },
+  {
+   "id": "Kapasitas bioetanol Indonesia bertentangan: sekitar 70.000 kl (ESDM) untuk kemampuan produksi, sedangkan daftar Katadata menjumlah 337,5 ribu kl semua grade dan 63 ribu fuel grade.",
+   "en": "Indonesian capacity figures conflict: about 70,000 kl (ministry) against a Katadata list summing to 337,500 kl all grades and 63,000 fuel grade."
+  },
+  {
+   "id": "Biaya modal per liter pabrik etanol generasi pertama, biaya daur hidup, dan cukai etanol bahan bakar di Indonesia tidak ditemukan.",
+   "en": "First-generation plant capex per litre, life-cycle cost and Indonesian fuel ethanol excise were not found."
+  },
+  {
+   "id": "Teknologi fermentasi kadar sangat tinggi, campuran di terminal, pengendalian air di tangki, dan produktivitas singkong untuk etanol belum diperiksa.",
+   "en": "Very high gravity fermentation, terminal blending, tank water control and cassava productivity for ethanol were not examined."
+  },
+  {
+   "id": "Kondisi 2026 kebijakan subsidi bunga India (ada catatan pencabutan Januari 2026 di basis data pihak ketiga) tidak diverifikasi.",
+   "en": "The 2026 status of India's interest subvention (a third-party database notes a January 2026 revocation) was not verified."
+  }
+ ],
+ "sumber": {
+  "b1": {
+   "judul": "E32: gasolina com 32% de etanol passa a valer a partir de 1/8",
+   "penerbit": "ANP Brasil",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/e32-gasolina-com-32-de-etanol-passa-a-valer-temporariamente-a-partir-de-amanha-1-8"
+  },
+  "b2": {
+   "judul": "Gasolina com 32% de etanol está em vigor no país desde 1º de agosto",
+   "penerbit": "Mixvale",
+   "tahun": 2026,
+   "tanggal": "2026-12-04",
+   "url": "https://www.mixvale.com.br/2026/12/04/gasolina-com-32-de-etanol-esta-em-vigor-no-pais-desde-1o-de-agosto/"
+  },
+  "b3": {
+   "judul": "Brazil cuts 2026-27 sugarcane and sugar production forecast, raises corn-based ethanol estimate",
+   "penerbit": "ChiniMandi (mengutip Reuters dan Conab)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.chinimandi.com/brazil-cuts-2026-27-sugarcane-and-sugar-production-forecast-raises-corn-based-ethanol-estimate/"
+  },
+  "b4": {
+   "judul": "Ethanol fuel in Brazil",
+   "penerbit": "Wikipedia",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://en.wikipedia.org/wiki/Ethanol_fuel_in_Brazil"
+  },
+  "b5": {
+   "judul": "RenovaBio: ANP divulga metas definitivas para as distribuidoras em 2026",
+   "penerbit": "ANP Brasil",
+   "tahun": 2026,
+   "tanggal": "2026-03-31",
+   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/renovabio-anp-divulga-metas-definitivas-para-as-distribuidoras-em-2026"
+  },
+  "b6": {
+   "judul": "2030 Goals",
+   "penerbit": "FS Bioenergia",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.fs.agr.br/en/sustentainability/2030-goals/"
+  },
+  "b7": {
+   "judul": "Brazil's BNDES to invest $71M in first industrial BECCS project",
+   "penerbit": "Carbon Herald",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://carbonherald.com/brazils-bndes-to-invest-71m-in-first-industrial-beccs-project/"
+  },
+  "b8": {
+   "judul": "BNDES approves R$ 244.9 million for bp bioenergy biogas plant in Goiás",
+   "penerbit": "CPG Click Oil and Gas",
+   "tahun": 2026,
+   "tanggal": "2026-04-17",
+   "url": "https://en.clickpetroleoegas.com.br/bndes-approves-r-2449-million-for-bp-bioenergy-to-build-a-biogas-plant-in-goias-that-will-transform-ethanol-vinasse-into-renewable-fuel-btl96/"
+  },
+  "b9": {
+   "judul": "Maps and Data: U.S. Production, Consumption, and Trade of Ethanol",
+   "penerbit": "US DOE Alternative Fuels Data Center",
+   "tahun": 2026,
+   "tanggal": "2026-01",
+   "url": "https://afdc.energy.gov/data/10323"
+  },
+  "b10": {
+   "judul": "U.S. Ethanol Production Set a Record in 2025, New Data Show",
+   "penerbit": "Renewable Fuels Association",
+   "tahun": 2026,
+   "tanggal": "2026-03",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/03/u-s-ethanol-production-set-a-record-in-2025-new-data-show"
+  },
+  "b11": {
+   "judul": "U.S. Ethanol Blend Rate Tops 11% in October, as E15 Expansion Continues",
+   "penerbit": "Renewable Fuels Association",
+   "tahun": 2026,
+   "tanggal": "2026-01",
+   "url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/01/u-s-ethanol-blend-rate-tops-11-in-october-as-e15-expansion-continues"
+  },
+  "b12": {
+   "judul": "Final Renewable Fuel Standards for 2026 and 2027",
+   "penerbit": "US EPA",
+   "tahun": 2026,
+   "tanggal": "2026-03-27",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027"
+  },
+  "b13": {
+   "judul": "After years of challenges, a Midwest carbon capture pipeline succeeds",
+   "penerbit": "NBC New York",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.nbcnewyork.com/news/national-international/carbon-capture-pipelines-project-nebraska-success/6412544/"
+  },
+  "b14": {
+   "judul": "Ethanol Blending in India (Factsheet 150699)",
+   "penerbit": "Press Information Bureau India",
+   "tahun": 2026,
+   "tanggal": "2026-07-05",
+   "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150699&NoteId=150699&ModuleId=16&reg=3&lang=1"
+  },
+  "b15": {
+   "judul": "Ethanol Blended Petrol Programme: Q and A",
+   "penerbit": "PIB India, salinan AIDA",
+   "tahun": 2026,
+   "tanggal": "2026-07-10",
+   "url": "https://www.aidaindia.org/uploads/2026/07/AIDA_20260728075658_59259b0755.pdf"
+  },
+  "b16": {
+   "judul": "Grain-based feedstocks account for 75% of ethanol received by OMCs in ESY 2025-26",
+   "penerbit": "ChiniMandi",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://www.chinimandi.com/grain-based-feedstocks-account-for-75-of-ethanol-received-by-omcs-in-esy-2025-26-suresh-gopi/"
+  },
+  "b17": {
+   "judul": "Scheme for extending financial assistance to project proponents for ethanol capacity (S.O. 148(E))",
+   "penerbit": "DFPD India, Lembaran Negara",
+   "tahun": 2021,
+   "tanggal": "2021-01-14",
+   "url": "https://dfpd.gov.in/WriteReadData/Other/Scheme-for-extending-sug-5.pdf"
+  },
+  "b18": {
+   "judul": "Roadmap for Ethanol Blending in India 2020-25",
+   "penerbit": "NITI Aayog dan MoPNG",
+   "tahun": 2021,
+   "tanggal": "2021-06",
+   "url": "https://www.niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf"
+  },
+  "b19": {
+   "judul": "India's first 2G ethanol plant at Panipat costs Rs 984 crore",
+   "penerbit": "ChiniMandi (jawaban di Lok Sabha)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.chinimandi.com/indias-first-2g-ethanol-plant-at-panipat-costs-%E2%82%B9984-crore-government-tells-lok-sabha/"
+  },
+  "b20": {
+   "judul": "Royal vision behind Thailand's rise as world's No 7 ethanol producer",
+   "penerbit": "The Nation Thailand",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://www.nationthailand.com/business/economy/40074326"
+  },
+  "b21": {
+   "judul": "Ethanol Business: demand for fuel ethanol",
+   "penerbit": "Lanna Resources (induk Thai Agro Energy)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.lannar.com/en/ethanol-business/"
+  },
+  "b22": {
+   "judul": "OR to stop selling Gasohol E85 from Feb 1",
+   "penerbit": "The Nation Thailand",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.nationthailand.com/business/corporate/40061578"
+  },
+  "b23": {
+   "judul": "Energy Ministry weighs exit strategy to cut fuel subsidies as oil fund deficit exceeds 100bn baht",
+   "penerbit": "The Nation Thailand",
+   "tahun": 2026,
+   "tanggal": "2026-10",
+   "url": "https://www.nationthailand.com/business/economy/40071947"
+  },
+  "b24": {
+   "judul": "PHL fuel ethanol imports seen rising 1% in 2026",
+   "penerbit": "BusinessWorld",
+   "tahun": 2026,
+   "tanggal": "2026-07-27",
+   "url": "https://bworldonline.com/economy/2026/07/27/766240/phl-fuel-ethanol-imports-seen-rising-1-in-2026/"
+  },
+  "b25": {
+   "judul": "Philippines biofuel growth hits brakes as high pump prices squeeze demand",
+   "penerbit": "AgriInsite",
+   "tahun": 2026,
+   "tanggal": "2026-07",
+   "url": "https://agriinsite.com/philippines-biofuel-growth-hits-brakes-as-high-pump-prices-squeeze-demand/"
+  },
+  "b26": {
+   "judul": "Republic Act No. 9367, Biofuels Act of 2006",
+   "penerbit": "LawPhil",
+   "tahun": 2007,
+   "tanggal": "2007-01-12",
+   "url": "https://lawphil.net/statutes/repacts/ra2007/ra_9367_2007.html"
+  },
+  "b27": {
+   "judul": "China puts hold on planned E10 mandate as corn stocks drop",
+   "penerbit": "DTN Progressive Farmer",
+   "tahun": 2020,
+   "tanggal": "2020-01-08",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/blogs/ethanol-blog/blog-post/2020/01/08/china-puts-hold-planned-e10-mandate"
+  },
+  "b28": {
+   "judul": "New audit confirms EU renewable ethanol industry's production of food, feed and biogenic CO2",
+   "penerbit": "ePURE",
+   "tahun": 2025,
+   "tanggal": "2025-09-09",
+   "url": "https://www.epure.org/press-release/new-audit-confirms-eu-renewable-ethanol-industrys-significant-production-of-food-feed-and-biogenic-co2/"
+  },
+  "b29": {
+   "judul": "EU renewable ethanol sets new greenhouse-gas reduction record",
+   "penerbit": "Renewable Energy Magazine",
+   "tahun": 2026,
+   "tanggal": "2026-06-05",
+   "url": "https://www.renewableenergymagazine.com/biofuels/eu-renewable-ethanol-sets-new-greenhousegas-reduction-20260605"
+  },
+  "b30": {
+   "judul": "Renewable Energy Recast to 2030 (RED II)",
+   "penerbit": "Komisi Eropa, Joint Research Centre",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://joint-research-centre.ec.europa.eu/welcome-jec-website/reference-regulatory-framework/renewable-energy-recast-2030-red-ii_en"
+  },
+  "b31": {
+   "judul": "Biofuels",
+   "penerbit": "Komisi Eropa, DG Energy",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://energy.ec.europa.eu/topics/renewable-energy/bioenergy/biofuels_en"
+  },
+  "b32": {
+   "judul": "Marktdaten Bioethanol 2025",
+   "penerbit": "BDBe Jerman",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.bdbe.de/pdf/527"
+  },
+  "b33": {
+   "judul": "Biofuel scepticism prompts German summit",
+   "penerbit": "Mail & Guardian",
+   "tahun": 2011,
+   "tanggal": "2011-03-11",
+   "url": "https://mg.co.za/article/2011-03-11-biofuel-scepticism-prompts-german-summit/"
+  },
+  "b34": {
+   "judul": "BBM dari tebu-jagung 10% (E10) bakal beredar di RI awal tahun 2027",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://www.cnbcindonesia.com/news/20261210153049-4-792972/bbm-dari-tebu-jagung-10--e10--bakal-beredar-di-ri-awal-tahun-2027"
+  },
+  "b35": {
+   "judul": "Mandatori bensin E5, siapa pemasok bioetanol dan berapa gap pasokannya?",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-06",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a3a2e61c7570/mandatori-bensin-e5-siapa-pemasok-bioetanol-dan-berapa-gap-pasokannya"
+  },
+  "b36": {
+   "judul": "Perpres 40/2023 Percepatan Swasembada Gula Nasional dan Penyediaan Bioetanol",
+   "penerbit": "JDIH BPK",
+   "tahun": 2023,
+   "tanggal": "2023-06",
+   "url": "https://peraturan.bpk.go.id/Download/308583/Perpres%20Nomor%2040%20Tahun%202023.pdf"
+  },
+  "b37": {
+   "judul": "Kementerian Pertanian catat produksi tebu 39 juta ton",
+   "penerbit": "Radar Papua (Jawa Pos)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://radarpapua.jawapos.com/berita-utama/327168134/kementerian-pertanian-catat-lonjakan-produksi-tebu-39-juta-ton-dorong-target-swasembada-gula-2027"
+  },
+  "b38": {
+   "judul": "RI diramal surplus 1 juta ton molase, serapan ke bioetanol minim",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2025,
+   "tanggal": "2025-11-20",
+   "url": "https://www.bloombergtechnoz.com/detail-news/91073/ri-diramal-surplus-1-juta-ton-molase-serapan-ke-bioetanol-minim"
+  },
+  "b39": {
+   "judul": "Lampung gains a working bioethanol laboratory",
+   "penerbit": "Sirkularium",
+   "tahun": 2026,
+   "tanggal": "2026-09",
+   "url": "https://sirkularium.com/en/insight/pertamina-bioethanol-development-center-lampung"
+  },
+  "b40": {
+   "judul": "GAIKINDO: ethanol-blended fuel poses no problem for vehicles in Indonesia",
+   "penerbit": "GAIKINDO",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.gaikindo.or.id/en/gaikindo-ethanol-blended-fuel-poses-no-problem-for-vehicles-in-indonesia/"
+  },
+  "b41": {
+   "judul": "Increasing ethanol yield through fiber conversion in corn dry grind process",
+   "penerbit": "OSTI, US DOE",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.osti.gov/pages/servlets/purl/1478367"
+  },
+  "b42": {
+   "judul": "Process intensification in bio-ethanol production: recent developments in membrane separation",
+   "penerbit": "MDPI Processes 9(6) 1028",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://www.mdpi.com/2227-9717/9/6/1028"
+  }
+ }
+}

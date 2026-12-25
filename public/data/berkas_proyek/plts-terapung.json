@@ -1,0 +1,756 @@
+{
+ "id": "plts-terapung",
+ "nama": {
+  "id": "PLTS terapung di waduk",
+  "en": "Floating solar on a reservoir",
+  "zh": "水库漂浮光伏"
+ },
+ "ringkas": {
+  "id": "Panel surya di atas sebagian muka waduk, listriknya masuk ke jaringan. Tidak perlu membebaskan lahan darat, tetapi harus aman bagi bendungan, mutu air, dan orang yang hidup dari waduk.",
+  "en": "Solar panels on part of a reservoir feeding the grid. No land acquisition onshore, but the dam, water quality and people who live off the reservoir must be protected.",
+  "zh": "在水库部分水面铺设光伏板并接入电网。无需征用陆地，但必须保障大坝、水质和靠水库生活的人。"
+ },
+ "ikon": "tek-surya",
+ "teknologi": [
+  "surya"
+ ],
+ "alat": "plts-terapung",
+ "isian": {
+  "prov": "32",
+  "luas": 1000,
+  "genangan": 5,
+  "kedalaman": 35
+ },
+ "kata": [
+  "plts terapung",
+  "floating solar",
+  "waduk",
+  "reservoir",
+  "bendungan",
+  "photovoltaic",
+  "cirata",
+  "mooring"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Rencana listrik nasional menambah surya dalam jumlah besar",
+    "en": "The national power plan adds a lot of solar",
+    "zh": "国家电力规划大幅增加光伏"
+   },
+   "isi": {
+    "id": "RUPTL PLN 2025-2034 merencanakan tambahan 17,1 GW PLTS dari total 69,5 GW pembangkit baru dan penyimpanan. Lokasi PLTS terapung perlu disiapkan lebih awal karena kajian waduk dan izin makan waktu sebelum lelang bisa berjalan.",
+    "en": "PLN's 2025-2034 plan (RUPTL) adds 17.1 GW of solar out of 69.5 GW of new generation and storage. Floating sites need early preparation because reservoir studies and permits take time before a tender can run.",
+    "zh": "PLN 2025-2034年电力规划（RUPTL）在69.5 GW新增发电与储能中安排17.1 GW光伏。漂浮电站选址需提前准备，因为水库研究和许可在招标前需要时间。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: pengumuman RUPTL PLN 2025-2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Sudah terbukti beroperasi di Indonesia",
+    "en": "Already operating in Indonesia",
+    "zh": "已在印度尼西亚运行"
+   },
+   "isi": {
+    "id": "PLTS terapung Cirata berkapasitas 145 MWac atau 192 MWp diresmikan pada November 2023. Proyek baru bisa memakai pengalaman pelampung, tambatan, dan sambungan jaringan dari sana, lalu memeriksa apa yang berbeda di waduknya sendiri.",
+    "en": "The Cirata floating plant, 145 MWac or 192 MWp, was inaugurated in November 2023. A new project can draw on its experience with floats, moorings and grid connection, then check what differs at its own reservoir.",
+    "zh": "Cirata漂浮电站（145 MWac，即192 MWp）于2023年11月启用。新项目可借鉴其浮体、锚固和并网经验，再核查自身水库的不同之处。"
+   },
+   "sumber": [
+    {
+     "nama": "PV Tech: peresmian PLTS terapung Cirata",
+     "url": "https://www.pv-tech.org/masdar-and-pln-inaugurate-192mwp-largest-floating-pv-site-in-southeast-asia",
+     "tanggal": "2023-11-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Memakai muka air, bisa berpasangan dengan PLTA",
+    "en": "Uses water surface and can pair with hydropower",
+    "zh": "利用水面，可与水电配合"
+   },
+   "isi": {
+    "id": "Kajian World Bank mencatat PLTS terapung menghindari pembebasan dan penyiapan lahan, produksinya terbantu pendinginan air, dan di waduk PLTA listrik surya bisa dipakai lebih dulu sementara air disimpan untuk malam atau beban puncak.",
+    "en": "A World Bank study notes that floating solar avoids land acquisition and site preparation, benefits from water cooling, and at hydro reservoirs solar can be used first while water is saved for night or peak demand.",
+    "zh": "世界银行研究指出，漂浮光伏免去征地和场地平整，水体降温提高发电量；在水电水库上可优先使用光伏，把水留到夜间或高峰。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank: Where Sun Meets Water",
+     "url": "https://www.worldbank.org/en/topic/energy/publication/where-sun-meets-water",
+     "tanggal": "2018-10-30"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Pelampung modular dengan tambatan dan jangkar",
+    "en": "Modular floats with mooring and anchoring",
+    "zh": "模块化浮体与锚固系泊"
+   },
+   "isi": {
+    "id": "Panel dipasang di pelampung yang ditahan tali tambat ke jangkar di dasar atau tepi waduk. Desainnya mengikuti naik turun muka air, arus, gelombang, dan kemungkinan pelampung kandas saat waduk surut.",
+    "en": "Panels sit on floats held by mooring lines to anchors on the bed or bank. Design follows water level swings, currents, waves and floats grounding when the reservoir draws down.",
+    "zh": "组件安装在浮体上，以系泊缆连接库底或库岸锚点。设计需考虑水位涨落、水流、波浪以及低水位时浮体搁浅。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Waduk dengan kedalaman dan fluktuasi yang sudah diukur",
+    "en": "Reservoirs with measured depth and level swings",
+    "zh": "水深和水位变幅已实测的水库"
+   },
+   "sumber": [
+    {
+     "nama": "Permen PUPR 7/2023 tentang perubahan kedua Permen Bendungan",
+     "url": "https://peraturan.bpk.go.id/Download/314090/2023pmpupr7.pdf",
+     "tanggal": "2023-07-12"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Berbagi sambungan dengan PLTA di waduk yang sama",
+    "en": "Sharing the grid connection with hydropower",
+    "zh": "与同一水库的水电共用并网"
+   },
+   "isi": {
+    "id": "Kajian World Bank mencatat PLTS terapung melengkapi PLTA dan gabungan keduanya meredam naik turunnya produksi surya. Pemakaian gardu dan jalur PLTA yang sudah ada masih dugaan untuk waduk ini sampai studi sambungan memeriksanya. Jadwal air irigasi dan pengendalian banjir tidak boleh terganggu.",
+    "en": "A World Bank study notes that floating solar complements hydropower and that combining them smooths swings in solar output. Using the existing hydro substation and line is still a hypothesis for a given reservoir until the connection study checks it. Irrigation releases and flood control must not be disturbed.",
+    "zh": "世界银行研究指出，漂浮光伏可与水电互补，两者结合能平抑光伏出力波动。能否利用现有水电变电站和线路，在接入研究核查前仍属假设。不得干扰灌溉放水和防洪。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Waduk PLTA dengan ruang kapasitas di gardu",
+    "en": "Hydro reservoirs with spare substation capacity",
+    "zh": "变电站尚有余量的水电水库"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank: Where Sun Meets Water",
+     "url": "https://www.worldbank.org/en/topic/energy/publication/where-sun-meets-water",
+     "tanggal": "2018-10-30"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Penyimpanan baterai di darat",
+    "en": "Onshore battery storage",
+    "zh": "岸上电池储能"
+   },
+   "isi": {
+    "id": "Baterai di darat meratakan produksi saat awan lewat dan menggeser sebagian listrik siang ke petang. Ukurannya ditentukan dari syarat jaringan setempat dan harga yang disepakati, lalu dihitung terpisah dari PLTS.",
+    "en": "Onshore batteries smooth cloud passages and shift some daytime power to the evening. Size follows local grid requirements and the agreed price, costed separately from the solar plant.",
+    "zh": "岸上电池平滑云层影响，并将部分日间电量移至傍晚。容量取决于当地电网要求和约定电价，费用与光伏分开核算。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Sistem yang membatasi listrik surya pada siang hari",
+    "en": "Grids that limit daytime solar",
+    "zh": "白天限制光伏出力的电网"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Panel dipadukan dengan budi daya ikan",
+    "en": "Panels combined with fish farming",
+    "zh": "光伏与养殖结合"
+   },
+   "isi": {
+    "id": "Tata letak disusun bersama pembudidaya supaya keramba, jalur perahu, dan panel tidak saling mengganggu. Belum boleh dianggap aman: pengaruh naungan pada ikan di waduk yang bersangkutan harus diuji dulu di petak kecil.",
+    "en": "The layout is drawn up with fish farmers so cages, boat lanes and panels do not clash. Do not assume it is safe: shading effects on fish in that reservoir must first be trialled on a small plot.",
+    "zh": "与养殖户共同布局，使网箱、航道和组件互不干扰。不可默认安全：须先在小区块试验遮阴对该水库鱼类的影响。"
+   },
+   "matang": "riset",
+   "cocok": {
+    "id": "Waduk dengan keramba atau perikanan tangkap",
+    "en": "Reservoirs with cages or capture fisheries",
+    "zh": "有网箱或捕捞业的水库"
+   },
+   "sumber": []
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Bagaimana naungan panel mengubah oksigen, suhu, dan alga di waduk tropis?",
+    "en": "How does panel shading change oxygen, temperature and algae in a tropical reservoir?",
+    "zh": "组件遮阴如何改变热带水库的溶解氧、水温和藻类？"
+   },
+   "isi": {
+    "id": "Studi lapangan di kolam di Amerika Serikat menemukan beda yang kecil, tetapi tidak bisa langsung dipakai untuk waduk dalam tropis. Uji dengan pengukuran sebelum dan sesudah, di bawah panel dan di air terbuka, minimal satu tahun penuh.",
+    "en": "A field study on US ponds found small differences, which cannot be carried straight to deep tropical reservoirs. Measure before and after, under panels and in open water, for at least a full year.",
+    "zh": "美国池塘实地研究发现差异很小，但不能直接套用于热带深水库。应在安装前后、板下与开阔水面至少实测一整年。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa pendapatan nelayan dan pembudidaya yang benar-benar berubah?",
+    "en": "How much do fisher and farmer incomes really change?",
+    "zh": "渔民和养殖户收入实际变化多少？"
+   },
+   "isi": {
+    "id": "Tanpa data awal, ganti rugi dan janji kerja tidak bisa dinilai. Data tangkapan, produksi keramba, dan pendapatan rumah tangga dicatat sebelum pelampung dipasang, lalu diulang tiap tahun bersama kelompok pembanding di waduk yang sama.",
+    "en": "Without baseline data, compensation and job promises cannot be judged. Record catch, cage output and household income before floats go in, then repeat yearly with a comparison group on the same reservoir.",
+    "zh": "没有基线数据就无法评估补偿和就业承诺。安装前记录渔获、网箱产量和家庭收入，之后每年与同一水库的对照组一起复测。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa rugi produksi akibat kotoran burung, lumut, dan kelembapan?",
+    "en": "How much output is lost to bird droppings, growth and humidity?",
+    "zh": "鸟粪、藻苔和潮湿造成多少发电损失？"
+   },
+   "isi": {
+    "id": "Angka rugi di alat hitung masih asumsi. Pasang untai panel pembanding yang dibersihkan dengan jadwal berbeda dan catat produksinya per bulan, sehingga jadwal pembersihan dan perkiraan pendapatan bisa dikoreksi.",
+    "en": "The loss figures in the calculator are still assumptions. Run comparison strings cleaned on different schedules and log monthly output, so cleaning schedules and revenue estimates can be corrected.",
+    "zh": "计算器中的损失值仍是假设。设置不同清洗周期的对照组串并按月记录发电量，据此修正清洗计划和收入预测。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah tambatan tetap aman saat muka air turun jauh?",
+    "en": "Do the moorings stay safe when the water drops far?",
+    "zh": "水位大幅下降时系泊是否仍然安全？"
+   },
+   "isi": {
+    "id": "Waduk irigasi dan PLTA bisa surut jauh. Uji dengan data muka air historis, pemodelan gaya tambatan, dan pemeriksaan jangkar berkala oleh penyelam bersertifikat.",
+    "en": "Irrigation and hydro reservoirs can drop many metres. Test with historical level data, mooring load modelling and periodic anchor checks by certified divers.",
+    "zh": "灌溉和水电水库水位可能大幅下降。用历史水位数据、系泊受力模拟和持证潜水员定期检查锚点来验证。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Kajian teknis dan izin pemanfaatan genangan waduk",
+    "en": "Technical study and permit to use the reservoir",
+    "zh": "水库水面利用的技术研究与许可"
+   },
+   "isi": {
+    "id": "Permen PUPR 7/2023 mensyaratkan kajian teknis oleh pemohon: fungsi waduk, keamanan bendungan, lingkungan, sosial, dan ekonomi. Bila panel menutup lebih dari 20% luas genangan pada muka air normal, perlu rekomendasi Komisi Keamanan Bendungan.",
+    "en": "Public Works Ministerial Regulation 7/2023 requires the applicant to study reservoir functions, dam safety, environment, society and economy. Covering more than 20% of the surface at normal water level needs a Dam Safety Commission recommendation.",
+    "zh": "公共工程部2023年第7号条例要求申请方研究水库功能、大坝安全、环境、社会与经济。覆盖超过正常蓄水位水面20%时，需大坝安全委员会推荐。"
+   },
+   "sumber": [
+    {
+     "nama": "Permen PUPR 7/2023 tentang perubahan kedua Permen Bendungan",
+     "url": "https://peraturan.bpk.go.id/Download/314090/2023pmpupr7.pdf",
+     "tanggal": "2023-07-12"
+    }
+   ],
+   "href": "/perizinan"
+  },
+  {
+   "judul": {
+    "id": "Pembelian listrik oleh PLN",
+    "en": "Power purchase by PLN",
+    "zh": "PLN购电"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 menyatakan pembelian listrik surya fotovoltaik oleh PLN mencakup surya terapung dan harus mengacu pada RUPTL. Lokasi yang belum ada di rencana perlu diusulkan lebih dulu.",
+    "en": "Presidential Regulation 112/2022 states PLN's purchase of solar PV power includes floating solar and must follow the RUPTL. A site not yet in the plan has to be proposed first.",
+    "zh": "总统条例112/2022规定PLN的光伏购电包括漂浮光伏，且须依据RUPTL。规划外的选址需先提出纳入。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 tentang energi terbarukan untuk penyediaan listrik",
+     "url": "https://jdih.kemenkeu.go.id/api/download/7332a343-0623-4d26-80f2-9d8f62a5c2ba/2022perpres112.pdf",
+     "tanggal": "2022-09-13"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "judul": {
+    "id": "Sambungan ke gardu dan operasi sistem",
+    "en": "Substation connection and system operation",
+    "zh": "接入变电站与系统运行"
+   },
+   "isi": {
+    "id": "Sebelum ukuran ditetapkan, pengembang dan PLN memeriksa sisa kapasitas gardu, studi sambungan, dan batas listrik surya yang bisa diterima sistem pada siang hari.",
+    "en": "Before sizing, developer and PLN check spare substation capacity, connection studies and how much daytime solar the system can take.",
+    "zh": "确定规模前，开发商与PLN核查变电站余量、接入研究及系统白天可消纳的光伏量。"
+   },
+   "sumber": [],
+   "href": "/jaringan"
+  },
+  {
+   "judul": {
+    "id": "Irigasi, air baku, dan pengendalian banjir",
+    "en": "Irrigation, raw water and flood control",
+    "zh": "灌溉、原水与防洪"
+   },
+   "isi": {
+    "id": "Permen PUPR 7/2023 meminta kajian teknis menilai fungsi waduk pada muka air normal, terendah, dan banjir, serta menyediakan jalur batimetri, operasi, dan pemeliharaan. Disarankan pintu air dan pelimpah juga bebas pelampung dan ada prosedur darurat banjir.",
+    "en": "Regulation 7/2023 asks the technical study to assess reservoir functions at normal, lowest and flood water levels and to provide bathymetry, operation and maintenance lanes. We also advise keeping gates and spillway clear of floats and having a flood emergency procedure.",
+    "zh": "公共工程部2023年第7号条例要求技术研究评估正常、最低和洪水水位下的水库功能，并预留测深和运行维护航道。另建议闸门和溢洪道不布浮体，并制定洪水应急程序。"
+   },
+   "sumber": [
+    {
+     "nama": "Permen PUPR 7/2023 tentang perubahan kedua Permen Bendungan",
+     "url": "https://peraturan.bpk.go.id/Download/314090/2023pmpupr7.pdf",
+     "tanggal": "2023-07-12"
+    }
+   ],
+   "href": null
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Nelayan dan pembudidaya keramba",
+    "en": "Fishers and cage farmers",
+    "zh": "渔民和网箱养殖户"
+   },
+   "bayar": {
+    "id": "Lokasi tangkap dan petak keramba bisa hilang; di Cirata ada nelayan yang kehilangan tempat mencari ikan.",
+    "en": "Fishing spots and cage plots can be lost; at Cirata some fishers lost their fishing sites.",
+    "zh": "捕捞点和网箱位可能丧失；Cirata有渔民失去了渔场。"
+   },
+   "dapat": {
+    "id": "Pelatihan, kerja pemasangan dan perawatan, listrik untuk usaha.",
+    "en": "Training, installation and maintenance work, power for businesses.",
+    "zh": "培训、安装运维工作和经营用电。"
+   },
+   "jaga": {
+    "id": "Data awal, persetujuan sebelum desain final, ganti rugi tertulis, dan jalur pengaduan.",
+    "en": "Baseline data, consent before final design, written compensation and a grievance channel.",
+    "zh": "基线数据、定案前征得同意、书面补偿和申诉渠道。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Warga tepi waduk",
+    "en": "Lakeside residents",
+    "zh": "库周居民"
+   },
+   "bayar": {
+    "id": "Akses perahu dan tepian berubah, lalu lintas konstruksi.",
+    "en": "Boat and shore access change, construction traffic.",
+    "zh": "船只和岸线通行改变，施工车流。"
+   },
+   "dapat": {
+    "id": "Pekerjaan lokal dan program yang mereka pilih sendiri.",
+    "en": "Local jobs and programmes they choose themselves.",
+    "zh": "本地就业和居民自选项目。"
+   },
+   "jaga": {
+    "id": "Jalur perahu dipertahankan dan rapat warga diulang tiap tahap.",
+    "en": "Keep boat lanes and hold residents' meetings at each stage.",
+    "zh": "保留航道，各阶段召开居民会议。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Petani pemakai air irigasi",
+    "en": "Irrigation water users",
+    "zh": "灌溉用水农户"
+   },
+   "bayar": {
+    "id": "Risiko bila operasi waduk terganggu.",
+    "en": "Risk if reservoir operation is disrupted.",
+    "zh": "水库调度受扰的风险。"
+   },
+   "dapat": {
+    "id": "Penguapan waduk bisa sedikit berkurang di bawah panel.",
+    "en": "Evaporation may fall a little under the panels.",
+    "zh": "板下蒸发可能略减。"
+   },
+   "jaga": {
+    "id": "Jadwal air tidak diubah demi listrik; dilaporkan terbuka.",
+    "en": "Water schedules are not changed for power; report openly.",
+    "zh": "不为发电改变配水计划，公开报告。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pelanggan listrik",
+    "en": "PLN and electricity customers",
+    "zh": "PLN与电力用户"
+   },
+   "bayar": {
+    "id": "Biaya sambungan dan mengatur produksi yang naik turun.",
+    "en": "Connection costs and managing variable output.",
+    "zh": "接入费用和波动出力的调节成本。"
+   },
+   "dapat": {
+    "id": "Listrik tanpa bahan bakar di siang hari.",
+    "en": "Daytime power without fuel.",
+    "zh": "白天无燃料电力。"
+   },
+   "jaga": {
+    "id": "Studi sambungan dan harga yang diumumkan.",
+    "en": "Connection study and published price.",
+    "zh": "开展接入研究并公布电价。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengelola bendungan",
+    "en": "Dam operator",
+    "zh": "大坝管理单位"
+   },
+   "bayar": {
+    "id": "Inspeksi lebih rumit dan tanggung jawab keamanan.",
+    "en": "Harder inspections and safety responsibility.",
+    "zh": "巡检更复杂，安全责任加重。"
+   },
+   "dapat": {
+    "id": "Pendapatan pemanfaatan ruang sesuai izin.",
+    "en": "Revenue from use of the area under the permit.",
+    "zh": "按许可取得水面利用收益。"
+   },
+   "jaga": {
+    "id": "Kewajiban pembongkaran dan jaminannya ditulis di perjanjian.",
+    "en": "Write decommissioning duties and their guarantee into the agreement.",
+    "zh": "在协议中写明拆除义务及担保。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengembang dan pemberi pinjaman",
+    "en": "Developer and lenders",
+    "zh": "开发商和贷款方"
+   },
+   "bayar": {
+    "id": "Modal besar dan risiko bila harga jual tidak menutup biaya.",
+    "en": "Large capital and risk if the tariff does not cover costs.",
+    "zh": "投资大，电价覆盖不了成本的风险。"
+   },
+   "dapat": {
+    "id": "Pendapatan jangka panjang dari penjualan listrik.",
+    "en": "Long-term income from power sales.",
+    "zh": "长期售电收入。"
+   },
+   "jaga": {
+    "id": "Uji kelayakan memakai data waduk sendiri, bukan angka waduk lain.",
+    "en": "Test viability with this reservoir's own data, not another's.",
+    "zh": "用本水库数据做可行性验证，不套用别处数字。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Pengembang, PLN, dan pengelola bendungan",
+    "en": "Developer, PLN and dam operator",
+    "zh": "开发商、PLN与大坝管理方"
+   },
+   "isi": {
+    "id": "Tiga pihak menyepakati lokasi, batas luas panel, sambungan, dan aturan operasi saat banjir atau kemarau sebelum dana besar keluar.",
+    "en": "The three agree the site, panel area limit, connection and flood or drought operating rules before major spending.",
+    "zh": "三方在大额投入前商定选址、铺设上限、接入方案和洪旱运行规则。"
+   },
+   "peran": {
+    "id": "Pengembang membiayai dan membangun, PLN membeli listrik, pengelola bendungan menjaga fungsi waduk.",
+    "en": "Developer finances and builds, PLN buys power, dam operator protects reservoir functions.",
+    "zh": "开发商出资建设，PLN购电，大坝管理方守护水库功能。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Koperasi nelayan untuk perawatan dan pemantauan",
+    "en": "Fisher cooperative for upkeep and monitoring",
+    "zh": "渔民合作社参与运维和监测"
+   },
+   "isi": {
+    "id": "Koperasi mengerjakan patroli perahu, pembersihan sampah mengapung, dan pengambilan contoh air dengan upah tertulis. Pekerjaan listrik tetap oleh teknisi bersertifikat. Sebuah tesis magister 2025 tentang Cirata mengutip laporan bahwa banyak nelayan kehilangan mata pencaharian tanpa mendapat kerja yang dijanjikan.",
+    "en": "The cooperative does boat patrols, floating debris removal and water sampling under written pay. Electrical work stays with certified technicians. A 2025 master's thesis on Cirata cites reporting that many fishers lost their livelihoods without getting the promised jobs.",
+    "zh": "合作社按书面报酬承担巡船、漂浮垃圾清理和水样采集。电气作业仍由持证技术人员完成。一篇2025年关于Cirata的硕士论文引述报道称，许多渔民失去生计却没有得到承诺的工作。"
+   },
+   "peran": {
+    "id": "Koperasi menyediakan tenaga, pengembang melatih dan membayar, dinas perikanan mendampingi.",
+    "en": "Cooperative provides workers, developer trains and pays, fisheries agency advises.",
+    "zh": "合作社出人，开发商培训付酬，渔业部门指导。"
+   },
+   "sumber": [
+    {
+     "nama": "Erasmus University: riset tentang nelayan Cirata",
+     "url": "https://thesis.eur.nl/pub/76291/",
+     "tanggal": "2025"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kampus untuk pemantauan mutu air",
+    "en": "University water quality monitoring",
+    "zh": "高校水质监测"
+   },
+   "isi": {
+    "id": "Peneliti merancang titik ukur di bawah panel dan di air terbuka, mengumumkan hasilnya, dan memberi saran bila oksigen atau alga berubah. Studi empat kolam buatan di Amerika Serikat secara umum menemukan beda yang kecil, walau sebagian lokasi mencatat oksigen atau klorofil yang berbeda, dan waduk tropis perlu diukur sendiri.",
+    "en": "Researchers set sampling points under panels and in open water, publish results and advise if oxygen or algae change. A study of four human-made ponds in the US found mostly small differences, with oxygen or chlorophyll differing at some sites, and tropical reservoirs need their own measurements.",
+    "zh": "研究人员在板下和开阔水面布点，公布结果，并在溶解氧或藻类变化时提出建议。美国四个人工池塘的研究发现差异总体很小，部分地点的溶解氧或叶绿素有所不同，热带水库需自行实测。"
+   },
+   "peran": {
+    "id": "Kampus mengukur dan menganalisis, pengembang mendanai, instansi lingkungan hidup menerima laporan.",
+    "en": "University measures and analyses, developer funds, environment agency receives reports.",
+    "zh": "高校测量分析，开发商出资，环保部门接收报告。"
+   },
+   "sumber": [
+    {
+     "nama": "Frontiers in Water: mutu air di bawah panel surya terapung",
+     "url": "https://www.frontiersin.org/articles/10.3389/frwa.2025.1614008/full",
+     "tanggal": "2025-10-07"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Saring waduk",
+    "en": "Screen reservoirs",
+    "zh": "筛选水库"
+   },
+   "isi": {
+    "id": "Kumpulkan data muka air, kedalaman, pemakai waduk, dan jarak ke gardu.",
+    "en": "Collect level data, depth, reservoir users and distance to a substation.",
+    "zh": "收集水位、水深、用水者和到变电站距离。"
+   },
+   "syarat": {
+    "id": "Pengelola bendungan bersedia dan ada ruang di rencana listrik.",
+    "en": "Dam operator willing and room in the power plan.",
+    "zh": "大坝管理方同意且电力规划有空间。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kajian dan persetujuan",
+    "en": "Studies and approvals",
+    "zh": "研究与审批"
+   },
+   "isi": {
+    "id": "Kajian teknis, lingkungan, sosial, dan studi sambungan; musyawarah dengan nelayan.",
+    "en": "Technical, environmental, social and connection studies; consultation with fishers.",
+    "zh": "技术、环境、社会和接入研究；与渔民协商。"
+   },
+   "syarat": {
+    "id": "Saran teknis bendungan, persetujuan lingkungan, dan kesepakatan ganti rugi.",
+    "en": "Dam technical advice, environmental approval and agreed compensation.",
+    "zh": "取得大坝技术意见、环评批准和补偿协议。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bangun bertahap",
+    "en": "Build in stages",
+    "zh": "分期建设"
+   },
+   "isi": {
+    "id": "Pasang satu blok lebih dulu, ukur air dan produksi, baru tambah blok.",
+    "en": "Install one block first, measure water and output, then add blocks.",
+    "zh": "先装一个区块，监测水质与发电后再扩建。"
+   },
+   "syarat": {
+    "id": "Satu tahun pemantauan tanpa gangguan mutu air atau tambatan yang berarti.",
+    "en": "One year of monitoring with no serious water quality or mooring problem.",
+    "zh": "一年监测无严重水质或系泊问题。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi dan akhir umur",
+    "en": "Operation and end of life",
+    "zh": "运营与退役"
+   },
+   "isi": {
+    "id": "Rawat tambatan, laporkan hasil tahunan, siapkan pengangkatan dan daur ulang.",
+    "en": "Maintain moorings, report yearly, prepare removal and recycling.",
+    "zh": "维护系泊，年度报告，准备拆除回收。"
+   },
+   "syarat": {
+    "id": "Dana pembongkaran tersedia sebelum kontrak berakhir.",
+    "en": "Decommissioning funds set aside before the contract ends.",
+    "zh": "合同结束前备足拆除资金。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Harga jual tidak menutup biaya",
+    "en": "The tariff does not cover costs",
+    "zh": "电价无法覆盖成本"
+   },
+   "isi": {
+    "id": "Dengan isian contoh, hitungan menunjukkan arus kas lemah dan cicilan tidak tertutup. Cari biaya alat lebih rendah, pinjaman lebih murah, atau sambungan PLTA yang sudah ada, dan jangan lanjut bila tetap rugi.",
+    "en": "With the example inputs the calculation shows weak cash flow that does not cover debt service. Seek lower equipment cost, cheaper loans or an existing hydro connection, and stop if it still loses.",
+    "zh": "按示例参数测算现金流偏弱，不足以偿还贷款。应争取更低设备成本、更优贷款或利用现有水电接入；仍亏损则不推进。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Konflik dengan pemakai waduk",
+    "en": "Conflict with reservoir users",
+    "zh": "与用水者冲突"
+   },
+   "isi": {
+    "id": "Libatkan nelayan sejak penyaringan lokasi, sisakan wilayah tangkap, dan tulis ganti rugi serta kerja yang dijanjikan berikut tenggatnya.",
+    "en": "Involve fishers from site screening, keep fishing grounds and put compensation and promised jobs in writing with deadlines.",
+    "zh": "从选址起让渔民参与，保留渔场，书面写明补偿和承诺岗位及期限。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Tambatan putus atau pelampung rusak",
+    "en": "Mooring failure or float damage",
+    "zh": "系泊断裂或浮体损坏"
+   },
+   "isi": {
+    "id": "Rancang dengan data angin, arus, dan muka air setempat; periksa setelah badai dan banjir oleh orang bersertifikat.",
+    "en": "Design from local wind, current and level data; inspect after storms and floods using certified people.",
+    "zh": "按当地风、流和水位数据设计；风暴洪水后由持证人员检查。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sengatan listrik di atas air",
+    "en": "Electric shock over water",
+    "zh": "水上触电"
+   },
+   "isi": {
+    "id": "Pekerjaan bertegangan hanya oleh teknisi bersertifikat, dengan proteksi arus bocor, pemutus darurat, pelampung pribadi, dan larangan perahu umum mendekat.",
+    "en": "Live work only by certified technicians, with leakage protection, emergency disconnects, life vests and no public boats nearby.",
+    "zh": "带电作业仅限持证技术人员，配漏电保护、紧急断开、救生衣，并禁止公众船只靠近。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Listrik yang disalurkan",
+    "en": "Electricity delivered",
+    "zh": "上网电量"
+   },
+   "satuan": {
+    "id": "MWh per bulan",
+    "en": "MWh per month",
+    "zh": "MWh/月"
+   },
+   "cara": {
+    "id": "Meter di titik sambung, dibaca bulanan.",
+    "en": "Meter at the connection point, read monthly.",
+    "zh": "并网点电表，按月抄读。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Luas genangan yang tertutup",
+    "en": "Reservoir area covered",
+    "zh": "水面覆盖比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "cara": {
+    "id": "Ukur dari citra atau survei tiap tahun pada muka air normal.",
+    "en": "Measure from imagery or survey yearly at normal water level.",
+    "zh": "每年按正常蓄水位用影像或测量核定。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Oksigen terlarut",
+    "en": "Dissolved oxygen",
+    "zh": "溶解氧"
+   },
+   "satuan": {
+    "id": "mg per liter",
+    "en": "mg per litre",
+    "zh": "mg/L"
+   },
+   "cara": {
+    "id": "Titik tetap di bawah panel dan air terbuka, tiap bulan.",
+    "en": "Fixed points under panels and in open water, monthly.",
+    "zh": "板下与开阔水面固定点，每月测。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pendapatan nelayan dan pembudidaya",
+    "en": "Fisher and farmer income",
+    "zh": "渔民与养殖户收入"
+   },
+   "satuan": {
+    "id": "Rp per rumah tangga per tahun",
+    "en": "Rp per household per year",
+    "zh": "印尼盾/户/年"
+   },
+   "cara": {
+    "id": "Survei awal lalu tahunan, dengan kelompok pembanding.",
+    "en": "Baseline then yearly survey with a comparison group.",
+    "zh": "基线后每年调查，设对照组。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengaduan yang selesai",
+    "en": "Grievances resolved",
+    "zh": "申诉办结"
+   },
+   "satuan": {
+    "id": "kasus",
+    "en": "cases",
+    "zh": "件"
+   },
+   "cara": {
+    "id": "Buku pengaduan diringkas tiap tiga bulan.",
+    "en": "Grievance log summarised quarterly.",
+    "zh": "申诉台账按季汇总。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Tambatan yang perlu diperbaiki",
+    "en": "Moorings needing repair",
+    "zh": "需维修的系泊点"
+   },
+   "satuan": {
+    "id": "titik",
+    "en": "points",
+    "zh": "个"
+   },
+   "cara": {
+    "id": "Pemeriksaan berkala dan setelah banjir.",
+    "en": "Periodic checks and after floods.",
+    "zh": "定期及洪水后检查。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 0,
+  "kerja": 30,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 93591,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 1204130481928,
+  "opex": 8326355422,
+  "ganti": 96330438554,
+  "ganti_tahun": 12,
+  "umur": 27
+ },
+ "sroi_ket": {
+  "id": "Contoh: waduk 1.000 ha di Jawa Barat, 5% tertutup panel. Emisi, biaya bangun, dan biaya operasi dari alat hitung PLTS terapung dengan isian yang sama. Penggantian inverter memakai contoh 8% biaya bangun tiap 12 tahun (tahun ke-12 dan ke-24). Kerja 30 orang setahun penuh adalah contoh, ganti dengan daftar tenaga nyata. Rumah penerima, BBM, usaha, waktu, sakit, sampah, dan lahan diisi nol karena listrik masuk ke jaringan. Kerugian nelayan tidak terhitung di sini dan harus diukur sendiri.",
+  "en": "Example: a 1,000 ha reservoir in West Java with 5% covered by panels. Emissions, build cost and operating cost come from the floating solar calculator with the same inputs. Inverter replacement uses an example 8% of build cost every 12 years (years 12 and 24). The 30 full-time-year jobs are an example; replace with the real workforce list. Households, fuel, businesses, time, illness, waste and land are zero because power goes to the grid. Fisher losses are not counted here and must be measured separately.",
+  "zh": "示例：西爪哇1000公顷水库，5%铺设组件。排放、建设和运营费用来自漂浮光伏计算器的同一组参数。逆变器更换按每12年（第12年和第24年）建设费的8%举例。30个全年岗位为示例，应换成实际用工清单。因电力并入电网，受益户、燃油、企业、时间、疾病、垃圾和土地均填零。渔民损失未计入，须另行测量。"
+ }
+}

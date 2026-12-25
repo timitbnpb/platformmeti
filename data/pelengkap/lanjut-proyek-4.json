@@ -1,0 +1,178 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0185",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=673"
+   }
+  },
+  {
+   "id": "pj_0148",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121"
+   }
+  },
+  {
+   "id": "pj_0283",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=851"
+   }
+  },
+  {
+   "id": "pj_0276",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831"
+   }
+  },
+  {
+   "id": "pj_0280",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1122"
+   }
+  },
+  {
+   "id": "pj_0065",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Citra Hydro Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.tinfos.no/?p=6975"
+   }
+  },
+  {
+   "id": "pj_0132",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Sumber Daya Investasi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/menteri-jonan-saksikan-penandatanganan-9-ppa-pembangkit-energi-terbarukan"
+   }
+  },
+  {
+   "id": "pj_0309",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Kencana Energi Lestari Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/18602/inilah-pemenang-tender-plts-10-mw-tobelo"
+   }
+  },
+  {
+   "id": "gem-wind-L100000916677",
+   "isi": {
+    "pemilik": {
+     "nama": "PT UPC Yogyakarta Bayu Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.petromindo.com/news/article/yogyakarta-wind-power-project-cancelled"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066579",
+   "isi": {
+    "pemilik": {
+     "nama": "PDPDE Sumatera Selatan",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/energi-terbarukan-warnai-asian-games-2018-dengan-hadirnya-plts-jakabaring"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066564",
+   "isi": {
+    "prov": "Banten"
+   },
+   "sumber": {
+    "prov": "https://id.wikipedia.org/wiki/Kabupaten_Serang"
+   }
+  },
+  {
+   "id": "pj_0141",
+   "isi": {
+    "mw": 120
+   },
+   "sumber": {
+    "mw": "https://economy.okezone.com/read/2016/04/11/320/1359604/plta-poso-i-ditargetkan-beroperasi-2018?page=all"
+   }
+  },
+  {
+   "id": "pj_0039",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Oligo",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.medcom.id/nasional/daerah/dN6wvvGb-pengolahan-sampah-jadi-energi-listrik-di-tangerang-sedang-tahap-konstruksi"
+   }
+  }
+ ]
+}

@@ -265,9 +265,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 656,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 36,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -286,6 +286,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -299,7 +303,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 838,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.28,
    "lokasi_belum_2026": null,
    "spklu_2025": 114,
    "edge_bangunan": null,
@@ -320,6 +324,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -333,7 +340,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 668,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
    "spklu_2025": 95,
    "edge_bangunan": null,
@@ -354,6 +361,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -367,9 +377,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 49,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -388,6 +398,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -401,9 +415,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.761,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 5,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -422,6 +436,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -435,9 +453,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.874,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 25,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -456,6 +474,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -469,9 +491,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 13,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -490,6 +512,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -503,9 +529,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 1026,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 33,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -524,6 +550,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -537,9 +567,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.356,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 64,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -558,6 +588,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -571,7 +605,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 629,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.774,
    "lokasi_belum_2026": null,
    "spklu_2025": 72,
    "edge_bangunan": null,
@@ -592,6 +626,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -605,7 +642,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 2257,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.936,
    "lokasi_belum_2026": null,
    "spklu_2025": 473,
    "edge_bangunan": 26,
@@ -626,6 +663,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -639,7 +679,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 1210,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
    "spklu_2025": 827,
    "edge_bangunan": 45,
@@ -660,6 +700,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -673,7 +716,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 3562,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
    "spklu_2025": 1438,
    "edge_bangunan": 171,
@@ -694,6 +737,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -707,7 +753,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
    "spklu_2025": 335,
    "edge_bangunan": 16,
@@ -728,6 +774,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -741,9 +790,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 48,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -762,6 +811,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -775,7 +828,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 1052,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.965,
    "lokasi_belum_2026": null,
    "spklu_2025": 446,
    "edge_bangunan": 26,
@@ -796,6 +849,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -809,7 +865,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 1636,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 100,
    "lokasi_belum_2026": null,
    "spklu_2025": 197,
    "edge_bangunan": null,
@@ -830,6 +886,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -843,9 +902,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 497,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.571,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 41,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -864,6 +923,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -877,9 +940,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 253,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 96.804,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 38,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -898,6 +961,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -911,9 +978,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": 617,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 85.874,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 55,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -932,6 +999,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -945,9 +1016,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 83.832,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 25,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -966,6 +1037,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -979,9 +1054,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.454,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 53,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1000,6 +1075,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1013,7 +1092,7 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 92.967,
    "lokasi_belum_2026": null,
    "spklu_2025": 80,
    "edge_bangunan": null,
@@ -1034,6 +1113,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf"
    }
   },
   {
@@ -1047,9 +1129,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 81.95,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 7,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1068,6 +1150,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1081,9 +1167,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.565,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 32,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1102,6 +1188,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1115,9 +1205,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 99.863,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 8,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1136,6 +1226,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1149,9 +1243,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 95.935,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 21,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1170,6 +1264,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1183,9 +1281,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 97.899,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 13,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1204,6 +1302,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1217,9 +1319,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 97.222,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 8,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1238,6 +1340,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1251,9 +1357,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 98.987,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 71,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1272,6 +1378,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1285,9 +1395,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 90.688,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 15,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1306,6 +1416,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1319,9 +1433,9 @@
    "desa_belum_2024": 0,
    "persen_desa_berlistrik_2024": 100,
    "konsumsi_kwh_kapita_est": null,
-   "rd_pln_2026q1": null,
+   "rd_pln_2026q1": 94.262,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 9,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1340,6 +1454,10 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "rd_pln_2026q1": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/2d4cd-peta-sebaran-rasio-desa-berlistrik-triwulan-i-2026.pdf",
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1355,7 +1473,7 @@
    "konsumsi_kwh_kapita_est": null,
    "rd_pln_2026q1": 70.51,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 9,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1374,6 +1492,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {
@@ -1423,7 +1544,7 @@
    "konsumsi_kwh_kapita_est": null,
    "rd_pln_2026q1": 82.883,
    "lokasi_belum_2026": null,
-   "spklu_2025": null,
+   "spklu_2025": 23,
    "edge_bangunan": null,
    "sumber_id": {
     "re": "gatrik-2024",
@@ -1442,6 +1563,9 @@
     "lokasi": "media",
     "spklu": "media",
     "edge": "media"
+   },
+   "sumber_isian": {
+    "spklu_2025": "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b1677c4dbb62/ada-47-ribu-spklu-di-indonesia-pada-2025-ini-sebarannya"
    }
   },
   {

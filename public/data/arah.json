@@ -108,8 +108,8 @@
   },
   "jetp": {
    "judul": "JETP CIPP 2023, ringkasan eksekutif",
-   "url": "https://jetp-id.org/storage/executive-summary-jetp-cipp-2023",
-   "tanggal_periksa": "2026-11-07"
+   "url": "https://jetp-id.org/storage/official-jetp-cipp-2023-vshare_f_en-1700532655.pdf",
+   "tanggal_periksa": "2026-12-25"
   },
   "vn": {
    "judul": "Norton Rose Fulbright: Decree 57/2025 Vietnam",
@@ -164,6 +164,91 @@
   "in3": {
    "judul": "Outlook Business, 27 Januari 2026: India menghentikan target lelang tahunan",
    "url": "https://www.outlookbusiness.com/planet/industry/india-halts-annual-clean-energy-tender-targets-project-backlog",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "lakin25": {
+   "judul": "Kementerian ESDM, Laporan Kinerja Ditjen EBTKE 2025",
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "listrik25": {
+   "judul": "Kementerian ESDM, 9 Januari 2026: bauran EBT di sektor listrik lampaui target RUKN",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/bauran-ebt-di-sektor-listrik-lampaui-target-rukn",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "stat24": {
+   "judul": "Kementerian ESDM, Statistik Ketenagalistrikan 2024",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "stat20": {
+   "judul": "Kementerian ESDM, Statistik Ketenagalistrikan 2020, Tabel 3 (kapasitas 2015)",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/ccf8b-8f7e7-20211110-statistik-2020-rev03.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "lakinesdm": {
+   "judul": "Kementerian ESDM, Laporan Kinerja 2025, Tabel 47: realisasi investasi",
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2025.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "cipp": {
+   "judul": "Sekretariat JETP Indonesia, Comprehensive Investment and Policy Plan 2023, Tabel 7.2-1",
+   "url": "https://jetp-id.org/storage/official-jetp-cipp-2023-vshare_f_en-1700532655.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "ieanze": {
+   "judul": "IEA, An Energy Sector Roadmap to Net Zero Emissions in Indonesia (2022), ringkasan eksekutif",
+   "url": "https://www.iea.org/reports/an-energy-sector-roadmap-to-net-zero-emissions-in-indonesia/executive-summary",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "iesrdd": {
+   "judul": "IESR, Agora Energiewende, LUT: Deep Decarbonization of Indonesia's Energy System (2021)",
+   "url": "https://www.agora-energiewende.org/fileadmin/Partnerpublikationen/2021/IESR_Deep_Decarbonization_Indonesia.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "permen1": {
+   "judul": "Permen ESDM 1/2026, Usaha Jasa Konservasi Energi",
+   "url": "https://peraturan.bpk.go.id/Details/350156",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "permen3": {
+   "judul": "Permen ESDM 3/2025, Konservasi Energi oleh Pemerintah dan Pemerintah Daerah",
+   "url": "https://peraturan.bpk.go.id/Details/317655",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "ieaesco": {
+   "judul": "IEA, 13 Maret 2026: why the growth of energy service companies is uneven globally",
+   "url": "https://www.iea.org/commentaries/why-the-growth-of-energy-service-companies-is-uneven-globally",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "lbnl": {
+   "judul": "Lawrence Berkeley National Laboratory, Distributed Solar and Storage, 2026 Data Update",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-08/distributed_solar_storage-2026_data_update_final.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "bnef": {
+   "judul": "BloombergNEF, 19 Februari 2026: pembelian listrik bersih korporat 2025",
+   "url": "https://about.bnef.com/insights/clean-energy/corporate-clean-energy-buying-fell-in-2025-after-nearly-a-decade-of-growth/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "arena": {
+   "judul": "ARENA, AEMO Virtual Power Plant Demonstrations (2019-2022)",
+   "url": "https://arena.gov.au/projects/aemo-virtual-power-plant-demonstrations",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "bain": {
+   "judul": "Bain & Company dan Standard Chartered, Southeast Asia's Green Economy Report 2026",
+   "url": "https://www.sc.com/en/uploads/sites/66/content/docs/bain-report-southeast-asia-green-economy-2026.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "ieto26": {
+   "judul": "IESR, Indonesia Energy Transition Outlook 2026",
+   "url": "https://iesr.or.id/wp-content/uploads/2025/11/Indonesia-Energy-Transition-Outlook-IETO-2026-IESR.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "sei": {
+   "judul": "SEI dan IESR (2024), transisi energi berkeadilan dan batu bara di Indonesia: rekomendasi kebijakan",
+   "url": "https://www.sei.org/wp-content/uploads/2024/12/transisi-energi-berkeadilan-batu-bara-indonesia-rekomendasi-kebijakan-2.pdf",
    "tanggal_periksa": "2026-12-25"
   }
  },
@@ -354,7 +439,21 @@
      "rukn60"
     ]
    },
-   "kendala": null
+   "kendala": null,
+   "alasan": {
+    "pasang": {
+     "id": "IRENASTAT yang diperiksa tidak memuat kapasitas energi laut untuk Indonesia.",
+     "en": "The IRENASTAT series checked lists no marine energy capacity for Indonesia."
+    },
+    "r2034": {
+     "id": "Siaran RUPTL 2025-2034 merinci surya, bayu, panas bumi, air, bioenergi, dan nuklir; energi laut tidak disebut.",
+     "en": "The RUPTL 2025-2034 release itemises solar, wind, geothermal, hydro, bioenergy and nuclear; marine energy is not listed."
+    },
+    "kendala": {
+     "id": "Kendala khusus energi laut belum ditemukan pada sumber yang diperiksa.",
+     "en": "No marine-specific constraint was found in the sources checked."
+    }
+   }
   },
   {
    "tek": "nuklir",
@@ -378,6 +477,16 @@
     "s": [
      "nepio"
     ]
+   },
+   "alasan": {
+    "potensi": {
+     "id": "Daftar potensi yang dipakai hanya memuat energi terbarukan; nuklir bukan bagiannya.",
+     "en": "The potential list used covers renewables only; nuclear is not part of it."
+    },
+    "pasang": {
+     "id": "Belum ada PLTN komersial; RUPTL baru merencanakan dua reaktor kecil 250 MW.",
+     "en": "There is no commercial nuclear plant yet; RUPTL only plans two 250 MW small reactors."
+    }
    }
   }
  ],
@@ -406,8 +515,8 @@
     "ken"
    ],
    "catatan": {
-    "id": "Bauran energi baru dan terbarukan, termasuk nuklir.",
-    "en": "New and renewable energy share, nuclear included."
+    "id": "Bauran energi baru dan terbarukan, termasuk nuklir. Ukurannya energi primer, bukan listrik.",
+    "en": "New and renewable share, nuclear included. Measured on primary energy, not power."
    }
   },
   {
@@ -418,8 +527,8 @@
    },
    "jenis": "listrik",
    "label": {
-    "id": "Porsi di produksi listrik",
-    "en": "Share of power generation"
+    "id": "Porsi di produksi listrik (energi baru dan terbarukan)",
+    "en": "Share of power generation (new and renewable)"
    },
    "nilai": {
     "2030": "21%",
@@ -432,8 +541,8 @@
     "rukn"
    ],
    "catatan": {
-    "id": "Rencana ketenagalistrikan nasional.",
-    "en": "National electricity plan."
+    "id": "Rencana ketenagalistrikan nasional. Angkanya termasuk nuklir.",
+    "en": "National electricity plan. The figure includes nuclear."
    }
   },
   {
@@ -444,8 +553,8 @@
    },
    "jenis": "listrik",
    "label": {
-    "id": "Porsi di pembangkitan",
-    "en": "Share of generation"
+    "id": "Porsi di pembangkitan (energi baru dan terbarukan)",
+    "en": "Share of generation (new and renewable)"
    },
    "nilai": {
     "2034": {
@@ -457,8 +566,8 @@
     "ruptlp"
    ],
    "catatan": {
-    "id": "Rencana pengadaan PLN; sedang direvisi.",
-    "en": "PLN procurement plan; under revision."
+    "id": "Rencana pengadaan PLN; sedang direvisi. Angkanya termasuk nuklir.",
+    "en": "PLN procurement plan; under revision. The figure includes nuclear."
    }
   },
   {
@@ -507,18 +616,78 @@
     "id": "Seluruh sektor, bukan hanya energi: sendiri sampai dengan dukungan luar.",
     "en": "All sectors, not energy alone: unconditional to conditional."
    }
+  },
+  {
+   "id": "iea",
+   "nama": {
+    "id": "IEA, skenario janji iklim (APS)",
+    "en": "IEA Announced Pledges Scenario"
+   },
+   "jenis": "luar",
+   "label": {
+    "id": "Kajian luar: surya dan angin terpasang",
+    "en": "Outside study: solar and wind installed"
+   },
+   "nilai": {
+    "2030": {
+     "id": "lebih dari 25 GW",
+     "en": "over 25 GW"
+    },
+    "2060": {
+     "id": "nol bersih",
+     "en": "net zero"
+    }
+   },
+   "s": [
+    "ieanze"
+   ],
+   "catatan": {
+    "id": "Asumsi: janji iklim dipenuhi, emisi nol bersih seluruh ekonomi 2060, reformasi kontrak, subsidi, dan lelang berjalan. Terbit 2022, sebelum RUPTL 2025.",
+    "en": "Assumes pledges are met, economy-wide net zero in 2060 and reform of contracts, subsidies and auctions. Published 2022, before RUPTL 2025."
+   }
+  },
+  {
+   "id": "iesr",
+   "nama": {
+    "id": "IESR, Agora, LUT: kebijakan terbaik (BPS)",
+    "en": "IESR, Agora, LUT Best Policy Scenario"
+   },
+   "jenis": "luar",
+   "label": {
+    "id": "Kajian luar: porsi terbarukan",
+    "en": "Outside study: renewable share"
+   },
+   "nilai": {
+    "2030": {
+     "id": "sekitar 50% listrik",
+     "en": "about 50% of power"
+    },
+    "2040": {
+     "id": "sekitar 80% energi primer",
+     "en": "about 80% of primary energy"
+    }
+   },
+   "s": [
+    "iesrdd"
+   ],
+   "catatan": {
+    "id": "Asumsi: seluruh sistem energi tanpa emisi pada 2050 dengan 100% terbarukan (listrik sudah 100% pada 2045); surya sekitar 1.492 GW dan 88% listrik pada 2050, biaya baterai dan elektroliser turun. Terbit 2021; jauh lebih cepat daripada KEN.",
+    "en": "Assumes a zero-emission energy system by 2050 on 100% renewables (power already 100% in 2045); about 1,492 GW of solar and 88% of power in 2050, with cheaper batteries and electrolysers. Published 2021; far faster than KEN."
+   }
   }
  ],
  "penggeser": {
-  "awal_gw": 15.18,
+  "awal_gw": 15.16,
   "awal_tahun": 2025,
   "akhir_tahun": 2034,
-  "sasaran_gw": 56.42,
-  "historis": 0.66,
-  "butuh": 4.58,
+  "sasaran_gw": 55.96,
+  "historis": 0.59,
+  "butuh": 4.53,
   "s": [
-   "irena",
-   "ruptlp"
+   "lakin25",
+   "ruptlp",
+   "ruptl",
+   "stat24"
   ]
  },
  "praktik": [
@@ -811,6 +980,205 @@
    "s": [
     "de"
    ]
+  },
+  {
+   "id": "esco",
+   "negara": {
+    "id": "Tiongkok",
+    "en": "China"
+   },
+   "nama": {
+    "id": "Perusahaan jasa energi (ESCO) dibayar dari penghematan",
+    "en": "Energy service companies paid from savings"
+   },
+   "isi": {
+    "id": "ESCO mengembangkan proyek efisiensi, membiayainya, menjamin kinerjanya, lalu dibayar dari penghematan yang terverifikasi.",
+    "en": "An ESCO develops an efficiency project, finances it, guarantees performance and is repaid from verified savings."
+   },
+   "hasil": {
+    "id": "IEA: investasi ESCO dunia US$42 miliar pada 2024 (naik 10%); nilai proyek di Tiongkok lebih dari US$22 miliar.",
+    "en": "IEA: global ESCO investment US$42 billion in 2024 (up 10%); project value in China over US$22 billion."
+   },
+   "butuh": {
+    "id": "Cara ukur penghematan yang disepakati, kontrak jangka panjang, dan bank yang mau membiayai arus kas penghematan.",
+    "en": "Agreed measurement of savings, long contracts and lenders willing to finance savings cash flows."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Efisiensi dibiayai tanpa modal awal pemilik gedung.",
+     "en": "Efficiency financed without the owner's upfront capital."
+    },
+    "sosial": {
+     "id": "Tenaga audit dan pemasang bertambah.",
+     "en": "More auditors and installers."
+    },
+    "lingkungan": {
+     "id": "Pemakaian listrik turun.",
+     "en": "Lower electricity use."
+    }
+   },
+   "risiko": {
+    "id": "Sengketa hitungan penghematan; klien kecil kurang menarik.",
+    "en": "Disputes over savings; small clients are unattractive."
+   },
+   "status_id": {
+    "id": "Sudah diatur lewat Permen ESDM 1/2026 (usaha jasa konservasi energi); volume kontrak belum ada data.",
+    "en": "Regulated by ESDM Regulation 1/2026 (energy conservation services); no data on contract volume."
+   },
+   "s": [
+    "ieaesco",
+    "permen1"
+   ],
+   "jenis": "bisnis"
+  },
+  {
+   "id": "sewa-atap",
+   "negara": {
+    "id": "Amerika Serikat",
+    "en": "United States"
+   },
+   "nama": {
+    "id": "Sewa atau beli listrik PLTS atap milik pihak ketiga",
+    "en": "Third-party owned rooftop solar (lease or PPA)"
+   },
+   "isi": {
+    "id": "Perusahaan memiliki dan merawat panel di atap pelanggan; pelanggan membayar sewa atau listriknya.",
+    "en": "A company owns and maintains panels on the customer's roof; the customer pays rent or buys the power."
+   },
+   "hasil": {
+    "id": "Berkeley Lab: porsi kepemilikan pihak ketiga pada rumah tangga melonjak pada 2024 dan naik sedikit lagi pada 2025.",
+    "en": "Berkeley Lab: the third-party share of residential installs jumped in 2024 and rose slightly in 2025."
+   },
+   "butuh": {
+    "id": "Nilai kelebihan daya yang jelas, kontrak sewa baku, dan kuota PLTS atap yang tersedia.",
+    "en": "Clear value for surplus power, standard lease contracts and available rooftop quota."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Rumah dan usaha kecil ikut tanpa modal awal.",
+     "en": "Households and small firms join without upfront capital."
+    },
+    "sosial": {
+     "id": "Akses lebih luas bagi pendapatan menengah.",
+     "en": "Wider access for middle incomes."
+    },
+    "lingkungan": {
+     "id": "Surya tersebar bertambah.",
+     "en": "More distributed solar."
+    }
+   },
+   "risiko": {
+    "id": "Kontrak panjang mengikat penghuni; tanpa kredit ekspor nilainya turun.",
+    "en": "Long contracts bind occupants; without export credit value drops."
+   },
+   "status_id": {
+    "id": "Permen ESDM 2/2024 menghapus ekspor-impor listrik dan memakai kuota; porsi sewa belum ada data.",
+    "en": "ESDM Regulation 2/2024 removed export-import crediting and uses quotas; no data on leasing share."
+   },
+   "s": [
+    "lbnl",
+    "pm2"
+   ],
+   "jenis": "bisnis"
+  },
+  {
+   "id": "ppa",
+   "negara": {
+    "id": "Dunia, terbesar Amerika Serikat",
+    "en": "Global, largest in the United States"
+   },
+   "nama": {
+    "id": "Kontrak beli listrik bersih jangka panjang oleh perusahaan (PPA korporat)",
+    "en": "Corporate clean power purchase agreements"
+   },
+   "isi": {
+    "id": "Perusahaan mengikat kontrak jangka panjang dengan pembangkit terbarukan, sehingga pembangkit punya pendapatan untuk dibiayai.",
+    "en": "A company signs a long contract with a renewable plant, giving it bankable revenue."
+   },
+   "hasil": {
+    "id": "BNEF: 55,9 GW dikontrak pada 2025 (turun 10% dari rekor 2024); Amerika Serikat 29,5 GW.",
+    "en": "BNEF: 55.9 GW contracted in 2025 (down 10% from the 2024 record); United States 29.5 GW."
+   },
+   "butuh": {
+    "id": "Jalur jual langsung atau sewa jaringan dengan biaya akses terbuka.",
+    "en": "A direct sale route or grid wheeling with a published charge."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Pembangkit baru dibiayai tanpa menambah pembelian PLN.",
+     "en": "New plants financed without extra PLN purchases."
+    },
+    "sosial": {
+     "id": "Industri ekspor memenuhi syarat pembeli.",
+     "en": "Export industries meet buyer requirements."
+    },
+    "lingkungan": {
+     "id": "Emisi turun bila pembangkitnya tambahan.",
+     "en": "Emissions fall if plants are additional."
+    }
+   },
+   "risiko": {
+    "id": "Hanya perusahaan besar yang mampu kontrak panjang.",
+    "en": "Only large firms can sign long contracts."
+   },
+   "status_id": {
+    "id": "Bain 2026: PPA langsung dan virtual belum tersedia di Indonesia.",
+    "en": "Bain 2026: neither direct nor virtual PPAs are available in Indonesia."
+   },
+   "s": [
+    "bnef",
+    "bain"
+   ],
+   "jenis": "bisnis"
+  },
+  {
+   "id": "agregator",
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "nama": {
+    "id": "Agregator: pembangkit listrik virtual dari baterai dan atap",
+    "en": "Aggregators: virtual power plants from batteries and rooftops"
+   },
+   "isi": {
+    "id": "Agregator menggabungkan PLTS atap, baterai, dan beban terkendali lalu menjual layanan ke pasar listrik.",
+    "en": "An aggregator pools rooftop solar, batteries and controllable load and sells services to the power market."
+   },
+   "hasil": {
+    "id": "Uji coba AEMO 2019-2022: VPP mampu memberi layanan pengendali frekuensi dan merespons harga.",
+    "en": "AEMO trials 2019-2022: VPPs delivered frequency services and responded to prices."
+   },
+   "butuh": {
+    "id": "Meter pintar, aturan agregator, dan imbalan untuk layanan jaringan.",
+    "en": "Smart meters, aggregator rules and payment for grid services."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Penghasilan tambahan bagi pemilik atap dan baterai.",
+     "en": "Extra income for rooftop and battery owners."
+    },
+    "sosial": {
+     "id": "Perlu penjelasan yang baik kepada pelanggan.",
+     "en": "Customers need clear information."
+    },
+    "lingkungan": {
+     "id": "Lebih banyak surya dapat diserap jaringan.",
+     "en": "The grid can absorb more solar."
+    }
+   },
+   "risiko": {
+    "id": "Risiko siber dan data pelanggan.",
+    "en": "Cyber and customer data risks."
+   },
+   "status_id": {
+    "id": "Aturan agregator belum ditemukan pada sumber yang diperiksa.",
+    "en": "No aggregator rule was found in the sources checked."
+   },
+   "s": [
+    "arena"
+   ],
+   "jenis": "bisnis"
   }
  ],
  "langkah": [
@@ -827,10 +1195,17 @@
     "id": "Bauran primer, intensitas emisi, target penurunan emisi.",
     "en": "Primary mix, emission intensity, emission cut target."
    },
-   "prasyarat": null,
+   "prasyarat": {
+    "id": "Data energi dan emisi yang disepakati antarkementerian.",
+    "en": "Energy and emission data agreed across ministries."
+   },
    "s": [
     "ken"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Ringkasan aturan tidak memuat tanggal akhir; kewajiban berjalan.",
+    "en": "The rule summary gives no end date; the duty is ongoing."
+   }
   },
   {
    "id": "pusat-pltu",
@@ -845,10 +1220,17 @@
     "id": "Jumlah evaluasi terbit per tahun.",
     "en": "Reviews published per year."
    },
-   "prasyarat": null,
+   "prasyarat": {
+    "id": "Data operasi PLTU yang lengkap.",
+    "en": "Complete coal fleet operating data."
+   },
    "s": [
     "pm10"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Berulang tiap 6 bulan.",
+    "en": "Repeats every 6 months."
+   }
   },
   {
    "id": "pusat-lelang",
@@ -929,10 +1311,17 @@
     "id": "Provinsi dengan RUED yang memuat target PP 40/2025.",
     "en": "Provinces whose plan carries the PP 40/2025 targets."
    },
-   "prasyarat": null,
+   "prasyarat": {
+    "id": "Data energi daerah dan anggaran penyusunan.",
+    "en": "Regional energy data and drafting budget."
+   },
    "s": [
     "ken"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Mengikuti siklus pemutakhiran RUED; tanggal akhir tidak tercatat.",
+    "en": "Follows the regional plan update cycle; no end date recorded."
+   }
   },
   {
    "id": "daerah-hemat",
@@ -953,7 +1342,11 @@
    },
    "s": [
     "pp33"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Kewajiban berjalan.",
+    "en": "Ongoing duty."
+   }
   },
   {
    "id": "pln-beli",
@@ -968,10 +1361,17 @@
     "id": "MW EBT terkontrak terhadap rencana RUPTL per tahun.",
     "en": "Contracted renewable MW against the yearly RUPTL plan."
    },
-   "prasyarat": null,
+   "prasyarat": {
+    "id": "Kapasitas sambung dan kontrak yang bisa dibiayai.",
+    "en": "Grid connection capacity and bankable contracts."
+   },
    "s": [
     "p112"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Berlaku selama RUPTL dilaksanakan.",
+    "en": "Applies while RUPTL is carried out."
+   }
   },
   {
    "id": "pln-sambung",
@@ -1010,7 +1410,11 @@
    },
    "s": [
     "pp33"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Kewajiban berjalan selama pemakaian di atas ambang.",
+    "en": "Ongoing while consumption stays above the threshold."
+   }
   },
   {
    "id": "keuangan-tkbi",
@@ -1074,7 +1478,11 @@
    },
    "s": [
     "emberdata"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Usulan berulang tiap tahun.",
+    "en": "A yearly recurring proposal."
+   }
   },
   {
    "id": "rumah-hemat",
@@ -1089,10 +1497,17 @@
     "id": "Peralatan berlabel hemat energi yang dipakai.",
     "en": "Energy-labelled appliances in use."
    },
-   "prasyarat": null,
+   "prasyarat": {
+    "id": "Label efisiensi pada peralatan.",
+    "en": "Efficiency labels on appliances."
+   },
    "s": [
     "pp33"
-   ]
+   ],
+   "alasan_tenggat": {
+    "id": "Tindakan saat membeli peralatan, bukan bertanggal.",
+    "en": "An action at the time of purchase, not dated."
+   }
   },
   {
    "id": "rumah-atap",
@@ -1114,47 +1529,227 @@
    "s": [
     "pm2",
     "ember"
+   ],
+   "alasan_tenggat": {
+    "id": "Berlaku saat memutuskan memasang, bukan bertanggal.",
+    "en": "Applies when deciding to install, not dated."
+   }
+  },
+  {
+   "id": "swasta-esco",
+   "pihak": "swasta",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Ikat kontrak efisiensi berbasis kinerja dengan usaha jasa konservasi energi berizin.",
+    "en": "Sign performance contracts with licensed energy conservation service firms."
+   },
+   "ukuran": {
+    "id": "Jumlah kontrak dan MWh hemat per tahun.",
+    "en": "Contracts signed and MWh saved per year."
+   },
+   "prasyarat": {
+    "id": "Audit energi awal dan cara ukur penghematan yang disepakati.",
+    "en": "A baseline energy audit and an agreed savings measurement."
+   },
+   "s": [
+    "permen1",
+    "ieaesco"
    ]
+  },
+  {
+   "id": "swasta-ppa",
+   "pihak": "swasta",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Pembeli besar menyampaikan bersama kebutuhan listrik terbarukan per kawasan sebagai dasar pengadaan.",
+    "en": "Large buyers jointly publish renewable power demand by industrial area as a basis for procurement."
+   },
+   "ukuran": {
+    "id": "GWh per tahun yang diminta dan yang terkontrak.",
+    "en": "GWh a year requested and contracted."
+   },
+   "prasyarat": {
+    "id": "Jalur beli yang tersedia dan data beban kawasan.",
+    "en": "An available purchase route and area load data."
+   },
+   "s": [
+    "bain",
+    "ember"
+   ]
+  },
+  {
+   "id": "keuangan-esco",
+   "pihak": "keuangan",
+   "tahun": 2028,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Sediakan kredit yang dibayar dari arus kas penghematan atau sewa PLTS atap.",
+    "en": "Offer loans repaid from savings or rooftop lease cash flows."
+   },
+   "ukuran": {
+    "id": "Rupiah tersalur dan jumlah peminjam per tahun.",
+    "en": "Rupiah disbursed and borrowers per year."
+   },
+   "prasyarat": {
+    "id": "Kontrak baku dan data kinerja proyek.",
+    "en": "Standard contracts and project performance data."
+   },
+   "s": [
+    "permen1",
+    "tkbi"
+   ]
+  },
+  {
+   "id": "keuangan-eksplorasi",
+   "pihak": "keuangan",
+   "tahun": 2028,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Siapkan skema berbagi risiko untuk sumur eksplorasi panas bumi.",
+    "en": "Set up risk sharing for geothermal exploration wells."
+   },
+   "ukuran": {
+    "id": "Sumur dibiayai dan MW terkonfirmasi.",
+    "en": "Wells financed and MW proven."
+   },
+   "prasyarat": {
+    "id": "Data wilayah kerja yang terbuka bagi penilai.",
+    "en": "Working area data open to appraisers."
+   },
+   "s": [
+    "esmap"
+   ]
+  },
+  {
+   "id": "kampus-tenaga",
+   "pihak": "kampus",
+   "tahun": 2028,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Buka jalur pelatihan auditor energi, pemasang PLTS, dan operator jaringan bersama industri.",
+    "en": "Open training tracks for energy auditors, solar installers and grid operators with industry."
+   },
+   "ukuran": {
+    "id": "Lulusan bersertifikat per tahun.",
+    "en": "Certified graduates per year."
+   },
+   "prasyarat": {
+    "id": "Standar kompetensi dan tempat magang di perusahaan.",
+    "en": "Competency standards and company internships."
+   },
+   "s": [
+    "ruptl",
+    "permen1"
+   ]
+  },
+  {
+   "id": "sipil-warga",
+   "pihak": "sipil",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Dampingi warga dan pekerja di daerah batu bara dalam menyusun rencana peralihan dan jalur keluhan.",
+    "en": "Support communities and workers in coal regions to plan the shift and file complaints."
+   },
+   "ukuran": {
+    "id": "Daerah didampingi dan keluhan yang diselesaikan.",
+    "en": "Regions supported and complaints resolved."
+   },
+   "prasyarat": {
+    "id": "Persetujuan warga, pendanaan, dan data lapangan kerja daerah.",
+    "en": "Community consent, funding and local job data."
+   },
+   "s": [
+    "sei"
+   ]
+  },
+  {
+   "id": "daerah-anggaran",
+   "pihak": "daerah",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Tandai anggaran energi terbarukan dalam APBD tiap tahun dan terbitkan realisasinya.",
+    "en": "Tag renewable energy spending in the regional budget every year and publish actuals."
+   },
+   "ukuran": {
+    "id": "Rupiah ditandai dan terealisasi.",
+    "en": "Rupiah tagged and spent."
+   },
+   "prasyarat": {
+    "id": "Kode penandaan yang sama antarprovinsi.",
+    "en": "The same tagging codes across provinces."
+   },
+   "s": [
+    "ieto26"
+   ]
+  },
+  {
+   "id": "daerah-pemda",
+   "pihak": "daerah",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Jalankan konservasi energi di kantor dan fasilitas pemerintah daerah (Permen ESDM 3/2025).",
+    "en": "Carry out energy conservation in regional government buildings and facilities (ESDM Regulation 3/2025)."
+   },
+   "ukuran": {
+    "id": "Penghematan energi terlapor per tahun.",
+    "en": "Reported energy savings per year."
+   },
+   "prasyarat": {
+    "id": "Data pemakaian energi per gedung.",
+    "en": "Energy use data per building."
+   },
+   "s": [
+    "permen3"
+   ],
+   "alasan_tenggat": {
+    "id": "Kewajiban berjalan.",
+    "en": "Ongoing duty."
+   }
   }
  ],
  "celah": [
   {
    "id": "bauran-rukn",
    "nama": {
-    "id": "Porsi listrik terbarukan terhadap RUKN 2034",
-    "en": "Renewable power share against RUKN 2034"
+    "id": "Porsi listrik energi baru dan terbarukan terhadap RUKN 2034",
+    "en": "New and renewable power share against RUKN 2034"
    },
-   "kini": 15.81,
+   "kini": 16.3,
    "kini_tahun": 2025,
    "target": 29.4,
    "tahun": 2034,
    "satuan": "%",
    "butuh": {
-    "id": "1,51 poin persen per tahun; laju 2015-2025 turun 0,24 poin per tahun (EST, regresi situs).",
-    "en": "1.51 points a year; the 2015-2025 trend was minus 0.24 points a year (EST, site regression)."
+    "id": "1,46 poin persen per tahun (EST: selisih dibagi 9 tahun). Sasaran ini memasukkan nuklir; posisi kini hanya terbarukan.",
+    "en": "1.46 points a year (EST: gap over 9 years). This target includes nuclear; the current figure is renewables only."
    },
    "s": [
-    "emberdata",
+    "listrik25",
     "rukn"
    ]
   },
   {
    "id": "bauran-ruptl",
    "nama": {
-    "id": "Porsi listrik terbarukan terhadap RUPTL 2034",
-    "en": "Renewable power share against RUPTL 2034"
+    "id": "Porsi listrik energi baru dan terbarukan terhadap RUPTL 2034",
+    "en": "New and renewable power share against RUPTL 2034"
    },
-   "kini": 15.81,
+   "kini": 16.3,
    "kini_tahun": 2025,
    "target": 34.3,
    "tahun": 2034,
    "satuan": "%",
    "butuh": {
-    "id": "2,05 poin persen per tahun (EST: selisih dibagi 9 tahun).",
-    "en": "2.05 points a year (EST: gap over 9 years)."
+    "id": "2,00 poin persen per tahun (EST: selisih dibagi 9 tahun). Sasaran ini memasukkan nuklir; posisi kini hanya terbarukan.",
+    "en": "2.00 points a year (EST: gap over 9 years). This target includes nuclear; the current figure is renewables only."
    },
    "s": [
-    "emberdata",
+    "listrik25",
     "ruptlp"
    ]
   },
@@ -1164,18 +1759,189 @@
     "id": "Kapasitas terbarukan terhadap RUPTL 2034",
     "en": "Renewable capacity against RUPTL 2034"
    },
-   "kini": 15.18,
+   "kini": 15.162,
    "kini_tahun": 2025,
-   "target": 56.42,
+   "target": 55.96,
    "tahun": 2034,
    "satuan": "GW",
    "butuh": {
-    "id": "4,58 GW per tahun; rata-rata 2015-2025 sekitar 0,66 GW (EST). Sasaran = 13,86 GW (2024) ditambah 42,57 GW.",
-    "en": "4.58 GW a year; the 2015-2025 average was about 0.66 GW (EST). Target = 13.86 GW (2024) plus 42.57 GW."
+    "id": "4,53 GW per tahun; rata-rata 2015-2024 sekitar 0,59 GW (EST). Sasaran = 13,86 GW (2024) ditambah 42,1 GW terbarukan RUPTL; nuklir 0,5 GW tidak dihitung.",
+    "en": "4.53 GW a year; the 2015-2024 average was about 0.59 GW (EST). Target = 13.86 GW (2024) plus 42.1 GW of RUPTL renewables; 0.5 GW of nuclear is not counted."
    },
    "s": [
-    "irena",
-    "ruptlp"
+    "lakin25",
+    "ruptlp",
+    "ruptl",
+    "stat24",
+    "stat20"
+   ]
+  },
+  {
+   "id": "surya",
+   "nama": {
+    "id": "Surya terhadap RUPTL 2034",
+    "en": "Solar against RUPTL 2034"
+   },
+   "kini": 1.494,
+   "kini_tahun": 2025,
+   "target": 18.01,
+   "tahun": 2034,
+   "satuan": "GW",
+   "butuh": {
+    "id": "1,83 GW per tahun; rata-rata 2015-2024 0,10 GW (EST). Sasaran = terpasang 2024 ditambah 17,1 GW tambahan RUPTL.",
+    "en": "1.83 GW a year; the 2015-2024 average was 0.10 GW (EST). Target = 2024 installed plus 17.1 GW of RUPTL additions."
+   },
+   "s": [
+    "lakin25",
+    "stat24",
+    "ruptl",
+    "stat20"
+   ]
+  },
+  {
+   "id": "angin",
+   "nama": {
+    "id": "Angin terhadap RUPTL 2034",
+    "en": "Wind against RUPTL 2034"
+   },
+   "kini": 0.152,
+   "kini_tahun": 2025,
+   "target": 7.35,
+   "tahun": 2034,
+   "satuan": "GW",
+   "butuh": {
+    "id": "0,80 GW per tahun; rata-rata 2015-2024 0,02 GW (EST). Sasaran = terpasang 2024 ditambah 7,2 GW tambahan RUPTL.",
+    "en": "0.80 GW a year; the 2015-2024 average was 0.02 GW (EST). Target = 2024 installed plus 7.2 GW of RUPTL additions."
+   },
+   "s": [
+    "lakin25",
+    "stat24",
+    "ruptl",
+    "stat20"
+   ]
+  },
+  {
+   "id": "hidro",
+   "nama": {
+    "id": "Air terhadap RUPTL 2034",
+    "en": "Hydro against RUPTL 2034"
+   },
+   "kini": 7.587,
+   "kini_tahun": 2025,
+   "target": 18.76,
+   "tahun": 2034,
+   "satuan": "GW",
+   "butuh": {
+    "id": "1,24 GW per tahun; rata-rata 2015-2024 0,19 GW (EST). Sasaran = terpasang 2024 ditambah 11,7 GW tambahan RUPTL.",
+    "en": "1.24 GW a year; the 2015-2024 average was 0.19 GW (EST). Target = 2024 installed plus 11.7 GW of RUPTL additions."
+   },
+   "s": [
+    "lakin25",
+    "stat24",
+    "ruptl",
+    "stat20"
+   ]
+  },
+  {
+   "id": "panas-bumi",
+   "nama": {
+    "id": "Panas bumi terhadap RUPTL 2034",
+    "en": "Geothermal against RUPTL 2034"
+   },
+   "kini": 2.744,
+   "kini_tahun": 2025,
+   "target": 7.84,
+   "tahun": 2034,
+   "satuan": "GW",
+   "butuh": {
+    "id": "0,57 GW per tahun; rata-rata 2015-2024 0,13 GW (EST). Sasaran = terpasang 2024 ditambah 5,2 GW tambahan RUPTL.",
+    "en": "0.57 GW a year; the 2015-2024 average was 0.13 GW (EST). Target = 2024 installed plus 5.2 GW of RUPTL additions."
+   },
+   "s": [
+    "lakin25",
+    "stat24",
+    "ruptl",
+    "stat20"
+   ]
+  },
+  {
+   "id": "bioenergi",
+   "nama": {
+    "id": "Bioenergi terhadap RUPTL 2034",
+    "en": "Bioenergy against RUPTL 2034"
+   },
+   "kini": 3.185,
+   "kini_tahun": 2025,
+   "target": 4.0,
+   "tahun": 2034,
+   "satuan": "GW",
+   "butuh": {
+    "id": "0,09 GW per tahun; rata-rata 2015-2024 0,15 GW (EST). Sasaran = terpasang 2024 ditambah 0,9 GW tambahan RUPTL.",
+    "en": "0.09 GW a year; the 2015-2024 average was 0.15 GW (EST). Target = 2024 installed plus 0.9 GW of RUPTL additions."
+   },
+   "s": [
+    "lakin25",
+    "stat24",
+    "ruptl",
+    "stat20"
+   ]
+  },
+  {
+   "id": "penyimpanan",
+   "nama": {
+    "id": "Penyimpanan energi (baterai dan pompa air)",
+    "en": "Energy storage (batteries and pumped hydro)"
+   },
+   "kini": null,
+   "kini_tahun": 2025,
+   "target": 3,
+   "tahun": 2029,
+   "satuan": "GW",
+   "butuh": {
+    "id": "Posisi kini belum ada data, jadi laju tidak dihitung. Sasaran 3 GW adalah penyimpanan lima tahun pertama RUPTL.",
+    "en": "No current figure, so no pace is computed. The 3 GW target is storage in the first five years of RUPTL."
+   },
+   "s": [
+    "ruptl"
+   ]
+  },
+  {
+   "id": "investasi",
+   "nama": {
+    "id": "Investasi pembangkit terbarukan per tahun (hipotesis)",
+    "en": "Yearly renewable generation investment (hypothesis)"
+   },
+   "kini": 2.31,
+   "kini_tahun": 2025,
+   "target": 9.4,
+   "tahun": 2030,
+   "satuan": "miliar USD",
+   "butuh": {
+    "id": "Sekitar 4 kali realisasi 2025. Hipotesis: sasaran = pos terbarukan CIPP 2023-2030 (US$74,9 miliar) dibagi 8 tahun; realisasi ESDM memakai cakupan berbeda (termasuk konservasi energi).",
+    "en": "About 4 times the 2025 figure. Hypothesis: target = CIPP 2023-2030 renewable lines (US$74.9 billion) divided by 8 years; the ESDM actual has a different scope (includes energy efficiency)."
+   },
+   "s": [
+    "lakinesdm",
+    "cipp"
+   ]
+  },
+  {
+   "id": "jaringan",
+   "nama": {
+    "id": "Transmisi baru menurut RUPTL",
+    "en": "New transmission under RUPTL"
+   },
+   "kini": null,
+   "kini_tahun": 2025,
+   "target": 48000,
+   "tahun": 2034,
+   "satuan": "kms",
+   "butuh": {
+    "id": "Panjang yang sudah terbangun dari rencana ini belum ada data. EST: rata-rata sekitar 4.800 kms per tahun selama 10 tahun.",
+    "en": "No data on how much of this plan is built. EST: about 4,800 circuit km a year over 10 years."
+   },
+   "s": [
+    "ruptl"
    ]
   }
  ],
@@ -1210,7 +1976,205 @@
   }
  ],
  "rekon": {
-  "id": "Bauran listrik 2024 tertulis 18,1 persen di data Our World in Data dan 14,8 persen di data Ember yang dipakai halaman ini; 2025 tertulis 15,8 persen di Ember. Selisih itu antardata, bukan penurunan. Grafik memakai satu deret: Ember. Penyebab selisih belum ditelusuri.",
-  "en": "The 2024 power mix reads 18.1 percent in Our World in Data and 14.8 percent in the Ember series used here; Ember gives 15.8 percent for 2025. That is a difference between datasets, not a fall. The chart uses one series, Ember. The cause of the difference has not been traced."
+  "id": "Posisi kini memakai angka Kementerian ESDM 2025. Ember dan Our World in Data mencatat porsi listrik terbarukan berbeda (15,8 persen Ember 2025; 18,1 persen OWID 2024) karena cakupan datanya lain. Laju kapasitas memakai selisih 2015-2024 dari Statistik Ketenagalistrikan 2020 dan 2024.",
+  "en": "Current positions use Energy Ministry figures for 2025. Ember and Our World in Data report different renewable power shares (15.8 percent Ember 2025; 18.1 percent OWID 2024) because their coverage differs. Capacity pace uses the 2015-2024 difference from the 2020 and 2024 electricity statistics."
+ },
+ "kolaborasi": {
+  "status": "ajuan",
+  "fase": [
+   [
+    "2026-2030",
+    {
+     "id": "Membuka jalur",
+     "en": "Opening the way"
+    }
+   ],
+   [
+    "2030-2040",
+    {
+     "id": "Membangun besar-besaran",
+     "en": "Building at scale"
+    }
+   ],
+   [
+    "2040-2060",
+    {
+     "id": "Menuntaskan transisi",
+     "en": "Completing the transition"
+    }
+   ]
+  ],
+  "butir": [
+   {
+    "id": "lelang",
+    "fase": "2026-2030",
+    "pihak": [
+     "pusat",
+     "pln",
+     "swasta"
+    ],
+    "apa": {
+     "id": "Kalender lelang, peta kapasitas sambung, dan kontrak yang bisa dibiayai",
+     "en": "Auction calendar, connection capacity maps and bankable contracts"
+    },
+    "untuk": {
+     "id": "Menuju 21% listrik energi baru dan terbarukan (RUKN 2030)",
+     "en": "Towards 21% new and renewable power (RUKN 2030)"
+    },
+    "s": [
+     "rukn",
+     "ember"
+    ]
+   },
+   {
+    "id": "jaringan",
+    "fase": "2026-2030",
+    "pihak": [
+     "pln",
+     "keuangan",
+     "daerah"
+    ],
+    "apa": {
+     "id": "Membiayai transmisi dan menyiapkan lahan jalur",
+     "en": "Finance transmission and prepare rights of way"
+    },
+    "untuk": {
+     "id": "Sekitar 48.000 kms transmisi dalam RUPTL",
+     "en": "About 48,000 circuit km of transmission in RUPTL"
+    },
+    "s": [
+     "ruptl"
+    ]
+   },
+   {
+    "id": "orang",
+    "fase": "2026-2030",
+    "pihak": [
+     "kampus",
+     "swasta",
+     "sipil"
+    ],
+    "apa": {
+     "id": "Pelatihan tenaga dan pendampingan warga terdampak",
+     "en": "Workforce training and support for affected communities"
+    },
+    "untuk": {
+     "id": "Menyiapkan tenaga kerja yang dibutuhkan RUPTL",
+     "en": "Prepare the workforce RUPTL needs"
+    },
+    "s": [
+     "ruptl",
+     "sei"
+    ]
+   },
+   {
+    "id": "penyimpanan",
+    "fase": "2030-2040",
+    "pihak": [
+     "pln",
+     "swasta",
+     "keuangan"
+    ],
+    "apa": {
+     "id": "Penyimpanan, pompa air, dan interkoneksi antarpulau",
+     "en": "Storage, pumped hydro and inter-island links"
+    },
+    "untuk": {
+     "id": "Bauran energi primer 36-40% pada 2040 (KEN)",
+     "en": "36-40% of primary energy in 2040 (KEN)"
+    },
+    "s": [
+     "ken",
+     "ruptl"
+    ]
+   },
+   {
+    "id": "industri",
+    "fase": "2030-2040",
+    "pihak": [
+     "swasta",
+     "pusat",
+     "daerah"
+    ],
+    "apa": {
+     "id": "Listrik bersih langsung untuk kawasan industri",
+     "en": "Clean power supplied to industrial areas"
+    },
+    "untuk": {
+     "id": "Menekan emisi industri dan menjaga pasar ekspor",
+     "en": "Cut industrial emissions and keep export markets"
+    },
+    "s": [
+     "ken",
+     "bain"
+    ]
+   },
+   {
+    "id": "riset",
+    "fase": "2030-2040",
+    "pihak": [
+     "kampus",
+     "pusat",
+     "swasta"
+    ],
+    "apa": {
+     "id": "Riset dan uji coba panas bumi lanjut, energi laut, dan hidrogen",
+     "en": "Research and pilots on advanced geothermal, marine energy and hydrogen"
+    },
+    "untuk": {
+     "id": "Membuka sumber yang belum masuk rencana 2034",
+     "en": "Open resources not yet in the 2034 plan"
+    },
+    "s": [
+     "ken",
+     "rukn"
+    ]
+   },
+   {
+    "id": "batubara",
+    "fase": "2040-2060",
+    "pihak": [
+     "pusat",
+     "pln",
+     "keuangan",
+     "daerah",
+     "sipil"
+    ],
+    "apa": {
+     "id": "Pensiun bertahap PLTU dengan rencana bagi daerah dan pekerja",
+     "en": "Phased coal retirement with plans for regions and workers"
+    },
+    "untuk": {
+     "id": "Bauran 70-72% pada 2060 (KEN) dan emisi nol bersih",
+     "en": "70-72% mix by 2060 (KEN) and net zero"
+    },
+    "s": [
+     "ken",
+     "pm10",
+     "sei"
+    ]
+   },
+   {
+    "id": "kapasitas",
+    "fase": "2040-2060",
+    "pihak": [
+     "pln",
+     "swasta",
+     "keuangan",
+     "rumah"
+    ],
+    "apa": {
+     "id": "Surya, angin, dan air skala besar plus atap rumah",
+     "en": "Large solar, wind and hydro plus household rooftops"
+    },
+    "untuk": {
+     "id": "Kapasitas 2060 menurut peta jalan Permen ESDM 10/2025",
+     "en": "2060 capacity under the ESDM Regulation 10/2025 roadmap"
+    },
+    "s": [
+     "rukn60"
+    ]
+   }
+  ]
  }
 }

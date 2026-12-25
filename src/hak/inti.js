@@ -1,5 +1,6 @@
 // src/hak/inti.js: inti RLS tiruan: jejak, MATRIKS, KLAUSA, boleh, daftar putih tabel/kolom, baca, tulis, gerbang peran, tanpaTabel, sistem (sesi, laju, aktivasi, sapu). Tak mengimpor modul domain. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
 import { Galat } from "../util.js";
+import { lewatPutus } from "../tahan.js";
 export { Galat };
 export const mk = (kode, status, alasan) => Object.assign(new Galat(kode, status), { alasan }); // alasan = untuk uji/log, bukan klien
 export const tolak = (pesan) => mk("dilarang", 403, pesan);
@@ -631,6 +632,8 @@ async function sentuhSesi(env, idHash) {
   SENTUH.set(idHash, k);
   try { await env.DB.prepare("INSERT INTO sesi_aktif (id_hash, terakhir) VALUES (?, ?) ON CONFLICT (id_hash) DO UPDATE SET terakhir = excluded.terakhir").bind(idHash, kini()).run(); } catch { /* abaikan */ }
 }
+/** bacaSesi dengan batas waktu dan pemutus arus (src/tahan.js): D1 mati tidak menahan semua permintaan. */
+export const bacaSesiTahan = (env, idHash) => lewatPutus(env.DB, () => bacaSesi(env, idHash));
 export async function bacaSesi(env, idHash) {
   if (typeof idHash !== "string" || idHash.length !== 64) return null;
   const r = (await env.DB.prepare(

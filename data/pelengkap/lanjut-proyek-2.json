@@ -1,0 +1,131 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0303",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=720"
+   }
+  },
+  {
+   "id": "pj_0118",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=782"
+   }
+  },
+  {
+   "id": "pj_0262",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=963"
+   }
+  },
+  {
+   "id": "pj_0145",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1122"
+   }
+  },
+  {
+   "id": "pj_0315",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1176"
+   }
+  },
+  {
+   "id": "pj_0122",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=803"
+   }
+  },
+  {
+   "id": "pj_0246_sisa",
+   "isi": {
+    "cod_rencana": 2027
+   },
+   "sumber": {
+    "cod_rencana": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=914"
+   }
+  },
+  {
+   "id": "pj_0090",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Akasu Energi Utama",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://proceeding.unikal.ac.id/index.php/adr/article/download/2699/1872/"
+   }
+  },
+  {
+   "id": "pj_0378",
+   "isi": {
+    "cod_terbaru": 2026
+   },
+   "sumber": {
+    "cod_terbaru": "https://listrikindonesia.com/detail/20988/pln-resmikan-energi-hijau-pulau-rengit-listrik-kini-nyala-24-jam"
+   }
+  },
+  {
+   "id": "pj_0098",
+   "isi": {
+    "mw": 20.48
+   },
+   "sumber": {
+    "mw": "https://etd.repository.ugm.ac.id/penelitian/detail/91200"
+   }
+  }
+ ]
+}

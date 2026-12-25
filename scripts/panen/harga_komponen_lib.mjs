@@ -29,7 +29,7 @@ export function bangun() {
   const B = JSON.parse(fs.readFileSync(AKAR + 'public/data/biaya_listrik.json', 'utf8'));
   const modul = B.modul.map((r) => ({ x: r.tahun, y: r.usd_per_w, sumber_id: 's-irena-modul', tingkat_bukti: r.tingkat_bukti, tanggal: r.tanggal }));
   const deret = [
-    { id: 'modul', komponen: 'surya', satuan: 'USD/W', basis: 'USD nominal tahun berjalan (tolok Eropa pvXchange sejak 2010)', titik: modul },
+    { id: 'modul', komponen: 'surya', satuan: 'USD/W', basis: 'USD konstan 2025 (tolok Eropa pvXchange sejak 2010)', titik: modul },
     { id: 'tic-surya', komponen: 'surya', satuan: 'USD/kW', basis: 'USD 2024 riil, biaya terpasang PLTS skala utilitas (per kW DC)', titik: T(lari(2010, 2024, [5283, 4659, 3537, 3107, 2849, 2140, 1958, 1683, 1438, 1188, 1044, 973, 930, 776, 691]), 's-irena-2024') },
     { id: 'modul-eropa-2024', komponen: 'surya', satuan: 'USD/W', basis: 'USD 2024, modul mainstream dijual di Eropa, Desember 2024 (pvXchange via IRENA)', titik: T([[2024, 0.11]], 's-irena-2024') },
     { id: 'pack', komponen: 'baterai', satuan: 'USD/kWh', basis: 'Rata-rata berbobot volume paket Li-ion semua segmen, dolar riil tahun survei masing-masing, kecuali 2025 dan 2026 dalam dolar 2026 (BNEF)', titik: [...T([[2018, 180, 'disesuaikan inflasi']], 's-bnef-2019', 'media'), ...T([[2019, 156]], 's-bnef-2019', 'media'), ...T([[2020, 140], [2021, 132]], 's-bnef-2021'), ...T([[2023, 139]], 's-bnef-2023', 'media'), ...T([[2024, 115]], 's-bnef-2024', 'media'), ...T([[2025, 111, 'dolar 2026, dihitung dari 117 dibagi 1,05; survei 2025 menyebut US$108 dalam dolar 2025']], 's-bnef-2026', 'resmi', '2026-12-25'), ...T([[2026, 117]], 's-bnef-2026', 'resmi', '2026-12-25')] },

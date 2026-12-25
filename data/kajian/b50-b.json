@@ -1,0 +1,1669 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Brasil",
+    "en": "Brazil"
+   },
+   "iso2": "BR",
+   "program": {
+    "id": "Mandatori biodiesel (B15) dengan tangga menuju B20",
+    "en": "Biodiesel mandate (B15) with a ladder to B20"
+   },
+   "mulai": {
+    "id": "Dicampur sejak 2004; B15 sejak 1 Agustus 2025",
+    "en": "Blended since 2004; B15 since 1 August 2025"
+   },
+   "hasil": {
+    "id": "Produksi 9,8 juta kl pada 2025, naik 8,7 persen, dengan kapasitas 15,6 juta kl. B16 yang dijadwalkan undang-undang untuk Maret 2026 belum berlaku per Desember 2026.",
+    "en": "Output reached 9.8 million kl in 2025, up 8.7 percent, against 15.6 million kl capacity. The B16 step scheduled by law for March 2026 was still not in force in December 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Produksi biodiesel",
+      "en": "Biodiesel output"
+     },
+     "nilai": 9.84,
+     "satuan": {
+      "id": "juta kl",
+      "en": "million kl"
+     },
+     "tahun": 2025,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Kapasitas terpasang",
+      "en": "Nameplate capacity"
+     },
+     "nilai": 15.6,
+     "satuan": {
+      "id": "juta kl",
+      "en": "million kl"
+     },
+     "tahun": 2025,
+     "sumber": "b1"
+    },
+    {
+     "label": {
+      "id": "Pemakaian kapasitas",
+      "en": "Capacity utilisation"
+     },
+     "nilai": 63.2,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b1"
+    },
+    {
+     "label": {
+      "id": "Produksi Januari sampai November",
+      "en": "January to November output"
+     },
+     "nilai": 9.54,
+     "satuan": {
+      "id": "juta kl",
+      "en": "million kl"
+     },
+     "tahun": 2026,
+     "sumber": "b3"
+    },
+    {
+     "label": {
+      "id": "Target Kredit dekarbonisasi (CBIO) yang dipenuhi",
+      "en": "Decarbonisation credit (CBIO) targets met"
+     },
+     "nilai": 88.2,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b7"
+    }
+   ],
+   "deret": [
+    [
+     2016,
+     3.8
+    ],
+    [
+     2017,
+     4.29
+    ],
+    [
+     2018,
+     5.34
+    ],
+    [
+     2019,
+     5.9
+    ],
+    [
+     2020,
+     6.45
+    ],
+    [
+     2021,
+     6.77
+    ],
+    [
+     2022,
+     6.25
+    ],
+    [
+     2023,
+     7.53
+    ],
+    [
+     2024,
+     9.05
+    ],
+    [
+     2025,
+     9.84
+    ]
+   ],
+   "deret_satuan": {
+    "id": "produksi, juta kiloliter",
+    "en": "output, million kilolitres"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Lei 14.993/2024: target naik 1 poin per tahun sampai B20 pada 2030; dewan energi (CNPE) menetapkan kadar dalam rentang 13 sampai 25 persen",
+     "en": "Law 14.993/2024: targets rise 1 point a year to B20 in 2030; the energy council (CNPE) sets the blend within 13 to 25 percent"
+    },
+    {
+     "id": "Di atas B15 wajib ada bukti kelayakan teknis lewat uji",
+     "en": "Above B15, technical feasibility must be proven by testing"
+    },
+    {
+     "id": "Minimal 80 persen volume campuran dari produsen berlabel sosial (membeli dari petani keluarga); impor tidak dihitung untuk mandatori",
+     "en": "At least 80 percent of blend volume from producers holding the social seal (buying from family farmers); imports do not count toward the mandate"
+    },
+    {
+     "id": "Campuran di atas mandatori dibolehkan sukarela untuk armada tertutup, tambang, kereta, kapal sungai, dan pembangkit",
+     "en": "Voluntary higher blends allowed for captive fleets, mining, rail, inland shipping and power"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Produksi lebih dari dua kali lipat dalam sembilan tahun; kepastian kadar berbasis undang-undang dan uji teknis.",
+    "en": "Output more than doubled in nine years; blend path anchored in law and technical testing."
+   },
+   "yang_gagal": {
+    "id": "Jadwal B16 terlewat karena uji belum selesai dan ada kekhawatiran harga pangan; hampir 37 persen kapasitas menganggur; sebagian distributor gagal memenuhi kewajiban kredit karbon.",
+    "en": "The B16 date was missed because tests were unfinished and food-price concerns arose; nearly 37 percent of capacity sat idle; some distributors missed carbon-credit obligations."
+   },
+   "pelajaran": {
+    "id": "Kunci kenaikan kadar pada hasil uji yang diumumkan, bukan pada tanggal; pakai mandatori untuk menarik petani kecil ke rantai pasok; buka jalur sukarela untuk armada tertutup sebelum mandatori nasional.",
+    "en": "Tie each step to published test results rather than a date; use the mandate to pull smallholders into the supply chain; open voluntary routes for captive fleets before a national mandate."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Malaysia",
+    "en": "Malaysia"
+   },
+   "iso2": "MY",
+   "program": {
+    "id": "Mandatori biodiesel sawit B10 menuju B15 dan B20",
+    "en": "Palm biodiesel mandate from B10 toward B15 and B20"
+   },
+   "mulai": {
+    "id": "B5 pada 2011; B10 dan B20 terbatas 2019-2020; B15 bertahap mulai 1 Juni 2026",
+    "en": "B5 in 2011; B10 and limited B20 in 2019-2020; phased B15 from 1 June 2026"
+   },
+   "hasil": {
+    "id": "B15 digulirkan bertahap pada 2026. B20 hanya di Sarawak (kecuali Bintulu), Labuan, dan Langkawi. Produksi 2025 hanya 41 persen dari kapasitas.",
+    "en": "B15 is being rolled out in phases in 2026. B20 is only in Sarawak (excluding Bintulu), Labuan and Langkawi. 2025 output used only 41 percent of capacity."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Produksi biodiesel",
+      "en": "Biodiesel output"
+     },
+     "nilai": 0.975,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2025,
+     "sumber": "b8"
+    },
+    {
+     "label": {
+      "id": "Kapasitas produksi",
+      "en": "Production capacity"
+     },
+     "nilai": 2.36,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2025,
+     "sumber": "b8"
+    },
+    {
+     "label": {
+      "id": "Kebutuhan CPO untuk B15",
+      "en": "CPO demand under B15"
+     },
+     "nilai": 0.801,
+     "satuan": {
+      "id": "juta ton per tahun",
+      "en": "million tonnes a year"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    },
+    {
+     "label": {
+      "id": "Kebutuhan CPO bila B20 nasional",
+      "en": "CPO demand under nationwide B20"
+     },
+     "nilai": 1.068,
+     "satuan": {
+      "id": "juta ton per tahun",
+      "en": "million tonnes a year"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Kenaikan bertahap dengan laju mengikuti selisih harga sawit dan minyak bumi",
+     "en": "Phased rise paced by the palm-to-crude price spread"
+    },
+    {
+     "id": "Dana peningkatan depot pencampuran disetujui bertahap sesuai ruang fiskal",
+     "en": "Blending-depot upgrades funded in phases according to fiscal room"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Krisis pasokan minyak 2026 dipakai untuk menaikkan kadar dengan tambahan kebutuhan CPO yang kecil terhadap surplus domestik.",
+    "en": "The 2026 oil supply crisis was used to raise the blend with a small extra CPO need relative to domestic surplus."
+   },
+   "yang_gagal": {
+    "id": "B20 nasional tertunda bertahun-tahun karena biaya depot dan harga sawit yang lebih mahal daripada solar.",
+    "en": "Nationwide B20 slipped for years because of depot costs and palm oil being dearer than diesel."
+   },
+   "pelajaran": {
+    "id": "Hitung biaya depot dan infrastruktur sejak awal, dan tetapkan aturan terbuka tentang apa yang terjadi saat selisih harga melebar.",
+    "en": "Cost the depots and infrastructure up front, and publish in advance what happens when the price spread widens."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b8",
+    "b9",
+    "b10",
+    "b11"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Thailand",
+    "en": "Thailand"
+   },
+   "iso2": "TH",
+   "program": {
+    "id": "Kadar biodiesel yang digeser mengikuti harga sawit dan minyak, ditambah B20 bersubsidi",
+    "en": "Biodiesel blend shifted with palm and oil prices, plus subsidised B20"
+   },
+   "mulai": {
+    "id": "B10 dan B20 pernah dijual; B10 dihentikan Mei 2024",
+    "en": "B10 and B20 sold earlier; B10 dropped in May 2024"
+   },
+   "hasil": {
+    "id": "Kadar standar diturunkan B7 ke B5 pada November 2024, dinaikkan lagi ke B7 pada 14 Maret 2026. B20 mencapai 9,77 persen penjualan solar pada Agustus sampai Oktober 2026; rancangan rencana minyak menargetkan 20 persen pada 2032.",
+    "en": "The standard blend was cut from B7 to B5 in November 2024 and restored to B7 on 14 March 2026. B20 was 9.77 percent of diesel sales in August to October 2026; a draft oil plan targets 20 percent by 2032."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Konsumsi biodiesel",
+      "en": "Biodiesel consumption"
+     },
+     "nilai": 3.33,
+     "satuan": {
+      "id": "juta liter per hari",
+      "en": "million litres a day"
+     },
+     "tahun": 2025,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Konsumsi biodiesel Januari sampai Juni",
+      "en": "Biodiesel consumption, January to June"
+     },
+     "nilai": 4.23,
+     "satuan": {
+      "id": "juta liter per hari",
+      "en": "million litres a day"
+     },
+     "tahun": 2026,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Pangsa B20 dalam penjualan solar",
+      "en": "B20 share of diesel sales"
+     },
+     "nilai": 9.77,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2026,
+     "sumber": "b13"
+    },
+    {
+     "label": {
+      "id": "Posisi bersih dana stabilisasi minyak (termasuk elpiji), 6 Desember",
+      "en": "Oil fund net position (including LPG), 6 December"
+     },
+     "nilai": -109670,
+     "satuan": {
+      "id": "juta baht",
+      "en": "million baht"
+     },
+     "tahun": 2026,
+     "sumber": "b14"
+    }
+   ],
+   "deret": [
+    [
+     2024,
+     4.39
+    ],
+    [
+     2025,
+     3.33
+    ]
+   ],
+   "deret_satuan": {
+    "id": "konsumsi, juta liter per hari",
+    "en": "consumption, million litres a day"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Kadar ditetapkan berkala oleh komite energi sesuai pasokan dan harga",
+     "en": "An energy committee resets the blend periodically by supply and price"
+    },
+    {
+     "id": "Selisih harga B20 dijaga lewat dana minyak dan potongan cukai sementara (28 Oktober 2026 sampai 27 Januari 2027)",
+     "en": "The B20 price gap is held by the oil fund and a temporary excise cut (28 October 2026 to 27 January 2027)"
+    },
+    {
+     "id": "Ekspor CPO wajib izin sejak April 2026",
+     "en": "CPO exports require approval from April 2026"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Konsumsi pulih cepat saat kadar dinaikkan; B20 naik dari sekitar 5 sampai 6 juta menjadi 9 juta liter campuran per hari setelah potongan cukai.",
+    "en": "Consumption rebounded quickly when the blend rose; B20 went from about 5-6 to 9 million litres of blend a day after the excise cut."
+   },
+   "yang_gagal": {
+    "id": "Permintaan naik turun mengikuti keputusan jangka pendek; subsidi membebani dana minyak; B10 sebagai pilihan antara tidak bertahan.",
+    "en": "Demand swings with short-term decisions; subsidies weigh on the oil fund; the B10 middle grade did not survive."
+   },
+   "pelajaran": {
+    "id": "Kelenturan kadar meredam guncangan harga, tetapi aturannya perlu formula terbuka agar investor bisa menghitung.",
+    "en": "A flexible blend cushions price shocks, but it needs a published formula so investors can plan."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b12",
+    "b13",
+    "b14",
+    "b15"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Uni Eropa",
+    "en": "European Union"
+   },
+   "iso2": "EU",
+   "program": {
+    "id": "RED III, pembatasan bahan baku berisiko alih lahan, dan ReFuelEU Aviation",
+    "en": "RED III, limits on high land-use-change feedstocks, and ReFuelEU Aviation"
+   },
+   "mulai": {
+    "id": "RED III terbit 2023; ReFuelEU berlaku sejak 2025",
+    "en": "RED III adopted 2023; ReFuelEU applies from 2025"
+   },
+   "hasil": {
+    "id": "Target transportasi 2030 berupa 29 persen energi terbarukan atau penurunan intensitas emisi 14,5 persen. Biofuel sawit dikeluarkan bertahap sampai 2030 kecuali bersertifikat risiko rendah. WTO memenangkan sebagian gugatan Indonesia; sengketa kepatuhan belum selesai.",
+    "en": "The 2030 transport target is 29 percent renewables or a 14.5 percent cut in emission intensity. Palm biofuel is phased out to 2030 unless certified low-risk. The WTO upheld part of Indonesia's complaint; compliance remains disputed."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Target porsi energi terbarukan di transportasi",
+      "en": "Renewables target in transport"
+     },
+     "nilai": 29,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2030,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Batas minyak jelantah dan lemak hewan yang dihitung",
+      "en": "Cap on used cooking oil and animal fat that counts"
+     },
+     "nilai": 1.7,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2030,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Kewajiban campuran SAF",
+      "en": "SAF blending obligation"
+     },
+     "nilai": 2,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b17"
+    },
+    {
+     "label": {
+      "id": "Porsi impor minyak jelantah yang dipakai untuk bahan bakar",
+      "en": "Imported share of used cooking oil used for fuel"
+     },
+     "nilai": 80,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2022,
+     "sumber": "b20"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Sub-target gabungan biofuel lanjut dan bahan bakar sintetis 5,5 persen",
+     "en": "Combined 5.5 percent sub-target for advanced biofuels and synthetic fuels"
+    },
+    {
+     "id": "Penilaian emisi siklus hidup dan risiko alih lahan menentukan bahan baku yang dihitung",
+     "en": "Life-cycle emissions and land-use-change risk decide which feedstocks count"
+    },
+    {
+     "id": "Kewajiban SAF naik sampai 70 persen pada 2050",
+     "en": "SAF obligation rises to 70 percent in 2050"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Mandatori berbasis emisi dan kewajiban SAF memberi sinyal permintaan jangka panjang.",
+    "en": "Emission-based mandates and the SAF obligation give long-term demand signals."
+   },
+   "yang_gagal": {
+    "id": "Impor minyak jelantah membengkak dan dicurigai bercampur minyak baru; audit sertifikasi terbukti lemah walau penipuan tidak terkonfirmasi; Parlemen menolak rancangan aturan kedelai pada Juli 2026; aturan sawit kalah sebagian di WTO.",
+    "en": "Used cooking oil imports ballooned with suspicions of virgin oil blending; certification audits proved weak although fraud was not confirmed; Parliament rejected the soy act in July 2026; the palm rules partly lost at the WTO."
+   },
+   "pelajaran": {
+    "id": "Ketertelusuran dan angka emisi menentukan akses pasar. Penangkapan metana di pabrik sawit menaikkan penghematan emisi baku biodiesel sawit dari 20 menjadi 45 persen.",
+    "en": "Traceability and emission figures decide market access. Methane capture at the mill raises the default emission saving of palm biodiesel from 20 to 45 percent."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b16",
+    "b17",
+    "b18",
+    "b19",
+    "b20",
+    "b21",
+    "b22"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Amerika Serikat",
+    "en": "United States"
+   },
+   "iso2": "US",
+   "program": {
+    "id": "Renewable Fuel Standard (RFS), diesel terbarukan, dan kredit pajak bahan bakar bersih 45Z",
+    "en": "Renewable Fuel Standard (RFS), renewable diesel and the 45Z clean fuel credit"
+   },
+   "mulai": {
+    "id": "RFS dengan kategori diesel berbasis biomassa berjalan sejak sekitar 2010",
+    "en": "RFS with a biomass-based diesel category since about 2010"
+   },
+   "hasil": {
+    "id": "Kewajiban diesel berbasis biomassa naik dari 1,90 miliar galon (2016) ke 3,35 miliar (2025), lalu rekor 9,07 dan 9,20 miliar kredit RIN untuk 2026 dan 2027 (satuan berbeda). Impor anjlok setelah insentif hanya untuk produksi dalam negeri.",
+    "en": "The biomass-based diesel requirement rose from 1.90 billion gallons (2016) to 3.35 billion (2025), then a record 9.07 and 9.20 billion RINs for 2026 and 2027 (a different unit). Imports collapsed once incentives favoured domestic output."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kewajiban diesel berbasis biomassa",
+      "en": "Biomass-based diesel requirement"
+     },
+     "nilai": 3.35,
+     "satuan": {
+      "id": "miliar galon",
+      "en": "billion gallons"
+     },
+     "tahun": 2025,
+     "sumber": "b23"
+    },
+    {
+     "label": {
+      "id": "Kewajiban diesel berbasis biomassa",
+      "en": "Biomass-based diesel requirement"
+     },
+     "nilai": 9.07,
+     "satuan": {
+      "id": "miliar RIN",
+      "en": "billion RINs"
+     },
+     "tahun": 2026,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "Impor biodiesel semester pertama",
+      "en": "First-half biodiesel imports"
+     },
+     "nilai": 2000,
+     "satuan": {
+      "id": "barel per hari",
+      "en": "barrels per day"
+     },
+     "tahun": 2025,
+     "sumber": "b25"
+    },
+    {
+     "label": {
+      "id": "Impor biodiesel semester pertama",
+      "en": "First-half biodiesel imports"
+     },
+     "nilai": 35000,
+     "satuan": {
+      "id": "barel per hari",
+      "en": "barrels per day"
+     },
+     "tahun": 2024,
+     "sumber": "b25"
+    }
+   ],
+   "deret": [
+    [
+     2016,
+     1.9
+    ],
+    [
+     2017,
+     2.0
+    ],
+    [
+     2018,
+     2.1
+    ],
+    [
+     2019,
+     2.1
+    ],
+    [
+     2020,
+     2.43
+    ],
+    [
+     2021,
+     2.43
+    ],
+    [
+     2022,
+     2.76
+    ],
+    [
+     2023,
+     2.82
+    ],
+    [
+     2024,
+     3.04
+    ],
+    [
+     2025,
+     3.35
+    ]
+   ],
+   "deret_satuan": {
+    "id": "kewajiban volume, miliar galon",
+    "en": "volume requirement, billion gallons"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Kewajiban volume tahunan ditetapkan regulator, diperdagangkan sebagai kredit RIN",
+     "en": "Annual volumes set by the regulator and traded as RIN credits"
+    },
+    {
+     "id": "Kredit 45Z mengikuti intensitas karbon dan hanya untuk produksi domestik",
+     "en": "The 45Z credit scales with carbon intensity and applies only to domestic production"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Kredit yang bisa diperdagangkan membiayai diesel terbarukan tanpa mewajibkan satu kadar di pompa.",
+    "en": "Tradable credits financed renewable diesel without mandating a single pump blend."
+   },
+   "yang_gagal": {
+    "id": "Ketidakpastian kewajiban dan margin negatif membuat konsumsi biodiesel semester I 2025 turun sekitar 40 persen dan diesel terbarukan sekitar 30 persen.",
+    "en": "Uncertain obligations and negative margins cut first-half 2025 biodiesel use by about 40 percent and renewable diesel by about 30 percent."
+   },
+   "pelajaran": {
+    "id": "Umumkan kewajiban dan insentif jauh sebelum berlaku; bayar menurut penurunan emisi yang terukur.",
+    "en": "Announce obligations and incentives well ahead; pay according to measured emission reductions."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b23",
+    "b24",
+    "b25",
+    "b26"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Argentina",
+    "en": "Argentina"
+   },
+   "iso2": "AR",
+   "program": {
+    "id": "Mandatori biodiesel kedelai B7,5 dengan kuota pabrik",
+    "en": "Soybean biodiesel mandate B7.5 with plant quotas"
+   },
+   "mulai": {
+    "id": "Mandatori sejak UU 2006; UU 27.640 sejak 2021; B7,5 sejak Juni 2022",
+    "en": "Mandated since the 2006 law; Law 27.640 from 2021; B7.5 since June 2022"
+   },
+   "hasil": {
+    "id": "Produksi turun dari puncak 2,8 juta ton (2017) menjadi 0,97 juta ton (2025); realisasi campuran di bawah mandatori. Senat meloloskan rancangan yang menaikkan ke 10 persen; belum menjadi undang-undang menurut sumber yang dibaca.",
+    "en": "Output fell from a 2.8 million tonne peak (2017) to 0.97 million (2025); the achieved blend is below the mandate. The Senate passed a bill raising it to 10 percent; per the sources read it is not yet law."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Produksi (perkiraan)",
+      "en": "Output (forecast)"
+     },
+     "nilai": 1225,
+     "satuan": {
+      "id": "juta liter",
+      "en": "million litres"
+     },
+     "tahun": 2025,
+     "sumber": "b27"
+    },
+    {
+     "label": {
+      "id": "Pemakaian kapasitas (perkiraan)",
+      "en": "Capacity use (forecast)"
+     },
+     "nilai": 27.8,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b27"
+    },
+    {
+     "label": {
+      "id": "Kadar campuran tercapai (perkiraan)",
+      "en": "Achieved blend (forecast)"
+     },
+     "nilai": 6.6,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b27"
+    },
+    {
+     "label": {
+      "id": "Ekspor",
+      "en": "Exports"
+     },
+     "nilai": 273386,
+     "satuan": {
+      "id": "ton",
+      "en": "tonnes"
+     },
+     "tahun": 2025,
+     "sumber": "b28"
+    }
+   ],
+   "deret": [
+    [
+     2016,
+     3020
+    ],
+    [
+     2017,
+     3260
+    ],
+    [
+     2018,
+     2760
+    ],
+    [
+     2019,
+     2440
+    ],
+    [
+     2020,
+     1315
+    ],
+    [
+     2021,
+     1962
+    ],
+    [
+     2022,
+     2170
+    ],
+    [
+     2023,
+     944
+    ],
+    [
+     2024,
+     1320
+    ],
+    [
+     2025,
+     1225
+    ]
+   ],
+   "deret_satuan": {
+    "id": "produksi, juta liter; 2025 perkiraan",
+    "en": "output, million litres; 2025 forecast"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Volume mandatori dibagi lewat kuota dan harga diatur pemerintah; pasokan harus dari bahan baku domestik",
+     "en": "Mandate volume allocated by quota at government prices; domestic feedstock required"
+    },
+    {
+     "id": "Rancangan baru memberi masa transisi bagi pabrik kecil",
+     "en": "The new bill gives small plants a transition period"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Sebelum 2018 industri berkapasitas besar tumbuh lewat ekspor.",
+    "en": "Before 2018 a large industry grew on exports."
+   },
+   "yang_gagal": {
+    "id": "Pasar ekspor menutup, mandatori tidak dipenuhi, dan kapasitas 4,4 miliar liter sebagian besar menganggur.",
+    "en": "Export markets closed, the mandate went unmet, and most of the 4.4 billion litre capacity sat idle."
+   },
+   "pelajaran": {
+    "id": "Jangan bangun kapasitas dengan andalan ekspor yang rapuh, dan jaga formula harga dapat dipercaya agar mandatori dipatuhi.",
+    "en": "Do not build capacity on fragile exports, and keep the price formula credible so the mandate is met."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b27",
+    "b28",
+    "b29"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Singapura",
+    "en": "Singapore"
+   },
+   "iso2": "SG",
+   "program": {
+    "id": "Kilang HVO dan SAF skala besar, ditambah pungutan SAF pada tiket",
+    "en": "Large HVO and SAF refinery plus a SAF levy on tickets"
+   },
+   "mulai": {
+    "id": "Perluasan Neste diresmikan Mei 2023; pungutan untuk keberangkatan mulai 1 Januari 2027",
+    "en": "Neste expansion opened May 2023; levy for departures from 1 January 2027"
+   },
+   "hasil": {
+    "id": "Kapasitas Neste 2,6 juta ton per tahun, sampai 1 juta ton di antaranya SAF, sebagian besar diekspor. Pungutan penumpang dijual sejak 1 Oktober 2026; pungutan kargo ditunda ke keberangkatan 2028.",
+    "en": "Neste capacity is 2.6 million tonnes a year, up to 1 million of it SAF, mostly exported. Passenger levy applies to sales from 1 October 2026; the cargo levy moved to 2028 departures."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas produk terbarukan Neste",
+      "en": "Neste renewable capacity"
+     },
+     "nilai": 2.6,
+     "satuan": {
+      "id": "juta ton per tahun",
+      "en": "million tonnes a year"
+     },
+     "tahun": 2023,
+     "sumber": "b30"
+    },
+    {
+     "label": {
+      "id": "Investasi perluasan",
+      "en": "Expansion investment"
+     },
+     "nilai": 1.6,
+     "satuan": {
+      "id": "miliar euro",
+      "en": "billion euros"
+     },
+     "tahun": 2023,
+     "sumber": "b30"
+    },
+    {
+     "label": {
+      "id": "Produksi SAF dunia (pembanding)",
+      "en": "World SAF output (for scale)"
+     },
+     "nilai": 2.4,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2026,
+     "sumber": "b32"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Lembaga nirlaba milik otoritas penerbangan (SAFCo) memungut dan membeli SAF secara terpusat",
+     "en": "A non-profit owned by the aviation authority (SAFCo) collects the levy and buys SAF centrally"
+    },
+    {
+     "id": "Pungutan tampil sebagai baris terpisah pada harga tiket",
+     "en": "The levy appears as a separate fare line"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Menarik investasi kilang besar tanpa bahan baku sendiri; permintaan dihimpun lewat satu pembeli.",
+    "en": "Attracted a large refinery without home feedstock; demand is pooled through one buyer."
+   },
+   "yang_gagal": {
+    "id": "Pungutan kargo diundur satu tahun, ke keberangkatan 2028, karena pelaku kargo beragam dan mekanisme pungutnya belum siap.",
+    "en": "The cargo levy was deferred a year, to 2028 departures, because the cargo sector is varied and the collection mechanism needed more work."
+   },
+   "pelajaran": {
+    "id": "Pembelian terpusat dengan pungutan transparan bisa dipakai untuk mandatori SAF 2027 di Indonesia.",
+    "en": "Central procurement funded by a visible levy could serve Indonesia's 2027 SAF mandate."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b30",
+    "b31",
+    "b32"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Kenaikan kadar hanya setelah uji terbuka",
+    "en": "Raise the blend only after public testing"
+   },
+   "isi": {
+    "id": "Jadwal uji, kriteria, dan hasil diumumkan; kadar baru ditetapkan sesudah lulus.",
+    "en": "Publish test schedule, criteria and results; set the new blend only after a pass."
+   },
+   "bukti_hasil": {
+    "id": "Brasil menahan B16 sampai uji B16 sampai B20 selesai (ditargetkan Maret 2027).",
+    "en": "Brazil is holding B16 until B16-B20 tests finish (targeted March 2027)."
+   },
+   "syarat_di_indonesia": {
+    "id": "B50 sudah diuji di enam sektor; laporan akhir dan pemantauan lapangan setahun perlu dibuka sebelum B60.",
+    "en": "B50 was tested in six sectors; final reports and a year of field monitoring should be open before B60."
+   },
+   "negara": [
+    "br"
+   ],
+   "sumber": [
+    "b4",
+    "b34",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kadar lentur dengan aturan yang diumumkan",
+    "en": "Flexible blend with a published rule"
+   },
+   "isi": {
+    "id": "Kadar digeser saat selisih harga atau pasokan melewati ambang.",
+    "en": "Shift the blend when the price spread or supply crosses a threshold."
+   },
+   "bukti_hasil": {
+    "id": "Thailand menurunkan ke B5 saat sawit mahal dan kembali ke B7 saat minyak bergejolak; tanpa formula, permintaan jadi naik turun.",
+    "en": "Thailand cut to B5 when palm was dear and returned to B7 during the oil shock; without a formula demand swings."
+   },
+   "syarat_di_indonesia": {
+    "id": "Formula pemicu yang mengikat selisih HIP biodiesel dan solar serta stok minyak goreng.",
+    "en": "A trigger formula on the biodiesel-diesel price gap and cooking oil stocks."
+   },
+   "negara": [
+    "th",
+    "my"
+   ],
+   "sumber": [
+    "b10",
+    "b12",
+    "b15"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kredit karbon berbasis intensitas emisi",
+    "en": "Carbon-intensity credits"
+   },
+   "isi": {
+    "id": "Insentif dibayar menurut penurunan emisi terverifikasi, bukan hanya volume.",
+    "en": "Pay incentives by verified emission reduction, not only volume."
+   },
+   "bukti_hasil": {
+    "id": "RenovaBio: 39,93 juta CBIO dipensiunkan pada 2025 (88,2 persen target); ada masalah kepatuhan. Kredit 45Z di AS mengikuti intensitas karbon.",
+    "en": "RenovaBio retired 39.93 million CBIOs in 2025 (88.2 percent of target), with compliance problems. The US 45Z credit scales with carbon intensity."
+   },
+   "syarat_di_indonesia": {
+    "id": "Perlu registri emisi per pabrik yang tersambung ke bursa karbon dan sanksi yang ditegakkan.",
+    "en": "Needs a plant-level emission registry linked to the carbon exchange and enforced penalties."
+   },
+   "negara": [
+    "br",
+    "us"
+   ],
+   "sumber": [
+    "b7",
+    "b26"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Reservasi pasokan bagi produsen yang bermitra dengan petani kecil",
+    "en": "Reserve supply for producers partnering smallholders"
+   },
+   "isi": {
+    "id": "Sebagian besar volume mandatori hanya untuk pabrik bersertifikat sosial.",
+    "en": "Most mandate volume goes only to plants holding a social seal."
+   },
+   "bukti_hasil": {
+    "id": "Brasil mempertahankan syarat minimal 80 persen dari pemegang Selo.",
+    "en": "Brazil keeps a minimum 80 percent from seal holders."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kaitkan alokasi FAME dengan kemitraan PSR dan sertifikat ISPO kebun rakyat.",
+    "en": "Link FAME allocation to replanting partnerships and ISPO certification of smallholders."
+   },
+   "negara": [
+    "br"
+   ],
+   "sumber": [
+    "b4",
+    "b5",
+    "b45"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jalur sukarela campuran tinggi untuk armada tertutup",
+    "en": "Voluntary high blends for captive fleets"
+   },
+   "isi": {
+    "id": "Armada dengan bengkel dan tangki sendiri boleh memakai kadar di atas mandatori.",
+    "en": "Fleets with their own workshops and tanks may run above the mandate."
+   },
+   "bukti_hasil": {
+    "id": "Brasil cukup mewajibkan pelaporan; hasil volume belum diketahui.",
+    "en": "Brazil now only requires reporting; volume results are not yet known."
+   },
+   "syarat_di_indonesia": {
+    "id": "Cocok sebagai tahap B60 di tambang dan pembangkit dengan garansi pabrikan.",
+    "en": "Suits a B60 stage in mining and power with maker warranties."
+   },
+   "negara": [
+    "br"
+   ],
+   "sumber": [
+    "b5",
+    "b6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pembelian SAF terpusat dibiayai pungutan tiket",
+    "en": "Central SAF procurement funded by a ticket levy"
+   },
+   "isi": {
+    "id": "Satu lembaga memungut, membeli, dan membagi atribut lingkungan.",
+    "en": "One body collects, buys and allocates environmental attributes."
+   },
+   "bukti_hasil": {
+    "id": "Skema Singapura mulai berjalan 2027; hasilnya belum ada.",
+    "en": "Singapore's scheme starts in 2027; no outcome yet."
+   },
+   "syarat_di_indonesia": {
+    "id": "Dasar hukum pungutan, operator pembeli, dan sertifikasi bahan baku yang diterima CORSIA.",
+    "en": "A legal basis for the levy, a buying entity and CORSIA-eligible feedstock certification."
+   },
+   "negara": [
+    "sg"
+   ],
+   "sumber": [
+    "b31",
+    "b39"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penghargaan untuk penangkapan metana pabrik sawit",
+    "en": "Reward methane capture at palm mills"
+   },
+   "isi": {
+    "id": "Alokasi atau insentif lebih besar untuk minyak dari pabrik yang menangkap metana POME.",
+    "en": "Larger allocation or incentive for oil from mills capturing POME methane."
+   },
+   "bukti_hasil": {
+    "id": "Nilai baku RED: penghematan emisi biodiesel sawit 45 persen dengan penangkapan, 20 persen dengan kolam terbuka.",
+    "en": "RED default values: palm biodiesel saves 45 percent with capture and 20 percent with open ponds."
+   },
+   "syarat_di_indonesia": {
+    "id": "Harga beli listrik atau biometana yang menarik; sebagian besar pabrik masih memakai kolam terbuka.",
+    "en": "A workable offtake price for power or biomethane; most mills still use open ponds."
+   },
+   "negara": [
+    "eu"
+   ],
+   "sumber": [
+    "b22",
+    "b42"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ketertelusuran digital dan audit lapangan",
+    "en": "Digital traceability with field audits"
+   },
+   "isi": {
+    "id": "Basis data rantai pasok dipadukan audit fisik, terutama untuk limbah dan minyak jelantah.",
+    "en": "A supply-chain database combined with physical audits, especially for wastes and used oil."
+   },
+   "bukti_hasil": {
+    "id": "Uni Eropa menemukan kelemahan audit sertifikasi dan menyiapkan penguatan serta basis data wajib.",
+    "en": "The EU found weak certification audits and is preparing stronger rules and a mandatory database."
+   },
+   "syarat_di_indonesia": {
+    "id": "Sambungkan data kebun, pabrik, kilang, dan titik campur; uji acak bahan baku.",
+    "en": "Link plantation, mill, refinery and blending data; test feedstock at random."
+   },
+   "negara": [
+    "eu"
+   ],
+   "sumber": [
+    "b20",
+    "b21"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Bibit unggul, peremajaan, dan praktik kebun",
+    "en": "Better seed, replanting and agronomy"
+   },
+   "isi": {
+    "id": "Menambah minyak per hektare agar tambahan permintaan tidak dipenuhi dari lahan baru.",
+    "en": "More oil per hectare so extra demand is not met from new land."
+   },
+   "terbaik": {
+    "id": "Rata-rata nasional Malaysia 4,02 t CPO/ha (2025); potensi bibit terbaik tidak terverifikasi.",
+    "en": "Malaysia's national average 4.02 t CPO/ha (2025); best-seed potential not verified."
+   },
+   "lazim_indonesia": {
+    "id": "Indonesia 3,61 t/ha (2025); kebun rakyat 2,5 t/ha (2024). PSR Januari sampai Agustus 2026: 40.484 ha.",
+    "en": "Indonesia 3.61 t/ha (2025); smallholders 2.5 t/ha (2024). Replanting January to August 2026: 40,484 ha."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Dana PSR Rp60 juta per hektare",
+    "en": "Replanting grant Rp60 million per hectare"
+   },
+   "kapan_masuk": {
+    "id": "Sekarang; hasil penuh baru beberapa tahun setelah tanam",
+    "en": "Now; full yield some years after planting"
+   },
+   "sumber": [
+    "b44",
+    "b45"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Biogas dan biometana dari POME",
+    "en": "Biogas and biomethane from POME"
+   },
+   "isi": {
+    "id": "Kolam tertutup atau reaktor menangkap metana limbah cair pabrik untuk listrik, panas, atau gas.",
+    "en": "Covered lagoons or digesters capture mill effluent methane for power, heat or gas."
+   },
+   "terbaik": {
+    "id": "Penghematan emisi baku biodiesel 45 persen dibanding 20 persen tanpa penangkapan; sekitar 28 m3 biogas per m3 POME.",
+    "en": "Default biodiesel emission saving 45 percent versus 20 without capture; about 28 m3 biogas per m3 of POME."
+   },
+   "lazim_indonesia": {
+    "id": "Sebagian besar pabrik masih kolam terbuka; sekitar 15 persen potensi POME menjadi biogas.",
+    "en": "Most mills still use open ponds; about 15 percent of POME potential becomes biogas."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang, 2027 sampai 2030",
+    "en": "Now, 2027 to 2030"
+   },
+   "sumber": [
+    "b22",
+    "b42",
+    "b43"
+   ]
+  },
+  {
+   "nama": {
+    "id": "FAME bermutu tinggi: air, monogliserida, dan stabilitas",
+    "en": "High-grade FAME: water, monoglycerides and stability"
+   },
+   "isi": {
+    "id": "Pengeringan, pemurnian lanjut, dan aditif antioksidan agar campuran tinggi aman disimpan dan disaring.",
+    "en": "Drying, extra purification and antioxidants so high blends store and filter safely."
+   },
+   "terbaik": {
+    "id": "Spesifikasi B100 untuk B50: air maksimum 300 ppm, monogliserida 0,47 persen massa, stabilitas oksidasi 900 menit; contoh uji 208,81 ppm air.",
+    "en": "B100 specification for B50: water max 300 ppm, monoglycerides 0.47 percent mass, oxidation stability 900 minutes; a test sample had 208.81 ppm water."
+   },
+   "lazim_indonesia": {
+    "id": "Spesifikasi ini sudah berlaku untuk B50; kepatuhan rutin di titik serah belum terbit.",
+    "en": "This specification applies to B50; routine compliance data at delivery points is unpublished."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sudah berjalan sejak Juli 2026",
+    "en": "Running since July 2026"
+   },
+   "sumber": [
+    "b33",
+    "b34"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ko-pemrosesan minyak nabati di kilang",
+    "en": "Co-processing vegetable oil in refineries"
+   },
+   "isi": {
+    "id": "Minyak nabati dicampur ke unit hidrogenasi kilang menghasilkan komponen diesel dan avtur yang setara fosil.",
+    "en": "Vegetable oil fed into refinery hydrotreaters yields drop-in diesel and jet components."
+   },
+   "terbaik": {
+    "id": "ASTM membolehkan sampai 5 persen volume SAF ko-pemrosesan dalam avtur; porsi 10 sampai 20 persen pasokan SAF dunia pada 2026 (perkiraan pemasok katalis).",
+    "en": "ASTM allows up to 5 vol% co-processed SAF in jet fuel; perhaps 10-20 percent of world SAF supply in 2026 (catalyst vendor estimate)."
+   },
+   "lazim_indonesia": {
+    "id": "Pertamina Cilacap sudah mengolah minyak jelantah menjadi SAF dengan kapasitas 27 kl per hari; target 2029 sekitar 860 sampai 887 kl (dua angka dalam berita yang sama).",
+    "en": "Pertamina Cilacap already turns used cooking oil into SAF at 27 kl a day; the 2029 target is about 860 to 887 kl (the same report gives both)."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Investasi rendah karena memakai unit yang ada; perlu hidrogen tambahan",
+    "en": "Low capital since existing units are used; needs extra hydrogen"
+   },
+   "kapan_masuk": {
+    "id": "Sekarang",
+    "en": "Now"
+   },
+   "sumber": [
+    "b38",
+    "b40",
+    "b41"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kilang khusus HVO dan SAF (HEFA)",
+    "en": "Dedicated HVO and SAF (HEFA) refinery"
+   },
+   "isi": {
+    "id": "Hidrogenasi penuh menghasilkan hidrokarbon yang bisa dipakai tanpa mengubah mesin.",
+    "en": "Full hydrotreating gives hydrocarbons usable without engine changes."
+   },
+   "terbaik": {
+    "id": "Neste Singapura 2,6 juta ton per tahun, sampai 1 juta ton SAF.",
+    "en": "Neste Singapore 2.6 million tonnes a year, up to 1 million SAF."
+   },
+   "lazim_indonesia": {
+    "id": "Cilacap dirancang sekitar 860 kl SAF atau 870 kl HVO per hari, target operasi 2029.",
+    "en": "Cilacap is designed for about 860 kl SAF or 870 kl HVO a day, targeted for 2029."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Cilacap sekitar US$1,1 miliar; perluasan Neste 1,6 miliar euro",
+    "en": "Cilacap about US$1.1 billion; Neste expansion EUR 1.6 billion"
+   },
+   "kapan_masuk": {
+    "id": "2029",
+    "en": "2029"
+   },
+   "sumber": [
+    "b30",
+    "b36",
+    "b38"
+   ]
+  },
+  {
+   "nama": {
+    "id": "SAF dari alkohol (ATJ) dan bahan bakar sintetis (e-SAF)",
+    "en": "Alcohol-to-jet and synthetic e-SAF"
+   },
+   "isi": {
+    "id": "Jalur di luar minyak lemak: etanol atau hidrogen hijau dan CO2 menjadi avtur.",
+    "en": "Non-oil routes: ethanol, or green hydrogen plus CO2, to jet fuel."
+   },
+   "terbaik": {
+    "id": "e-SAF beroperasi global 0,002 juta ton; tiga fasilitas komersial sudah keputusan investasi, total 0,1 juta ton. HEFA dan ko-pemrosesan masih sekitar 97 persen kapasitas SAF 2030.",
+    "en": "Global operating e-SAF 0.002 Mt; three commercial plants at FID totalling 0.1 Mt. HEFA and co-processing still about 97 percent of 2030 SAF capacity."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada produksi yang ditemukan.",
+    "en": "No production found."
+   },
+   "kesiapan_trl": 6,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Setelah 2030",
+    "en": "After 2030"
+   },
+   "sumber": [
+    "b32",
+    "b41"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ketertelusuran dan pemantauan campuran",
+    "en": "Traceability and blend monitoring"
+   },
+   "isi": {
+    "id": "Basis data asal bahan baku dan uji kadar di titik campur serta SPBU.",
+    "en": "Feedstock-origin database and blend testing at terminals and stations."
+   },
+   "terbaik": {
+    "id": "Basis data Uni Eropa sudah berfungsi dan sedang menuju wajib.",
+    "en": "The EU Union Database is functional and moving toward mandatory use."
+   },
+   "lazim_indonesia": {
+    "id": "Distribusi B50 mencapai 6.050 titik (90 persen SPBU) per September 2026; data uji mutu publik tidak ditemukan.",
+    "en": "B50 reached 6,050 outlets (90 percent of stations) by September 2026; no public quality-test data found."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "2027 sampai 2028",
+    "en": "2027 to 2028"
+   },
+   "sumber": [
+    "b21",
+    "b35"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Transesterifikasi enzimatik untuk minyak asam tinggi tidak dimasukkan: laman pemasok yang terbaca tidak memuat angka kinerja.",
+   "en": "Enzymatic transesterification for high-acid oils was left out: the vendor page read carried no performance figures."
+  },
+  {
+   "id": "Deret tahunan konsumsi atau kapasitas untuk Malaysia, Uni Eropa, dan Singapura tidak diperoleh dari laman yang bisa dibuka; Thailand hanya dua tahun.",
+   "en": "Annual consumption or capacity series for Malaysia, the EU and Singapore were not obtained from pages that opened; Thailand has only two years."
+  },
+  {
+   "id": "Laman EIA, sebagian USDA FAS, S&P Global, dan APEC menolak akses dan tidak dipakai; angka konsumsi riil diesel terbarukan AS tidak ada di sini.",
+   "en": "EIA, some USDA FAS, S&P Global and APEC pages refused access and were not used; actual US renewable diesel consumption is missing."
+  },
+  {
+   "id": "Status kadar solar Thailand sesudah 13 Desember 2026 hanya disimpulkan dari berita harga 12 Desember yang masih menyebut B7; pengumuman resmi perpanjangan belum ditemukan.",
+   "en": "Thailand's diesel blend after 13 December 2026 rests on a 12 December price report still naming B7; no official extension notice found."
+  },
+  {
+   "id": "Status akhir aturan kedelai Uni Eropa setelah penolakan Parlemen (terbit, ditarik, atau diganti) belum ditemukan.",
+   "en": "The final status of the EU soy act after Parliament's objection was not found."
+  },
+  {
+   "id": "Nilai baku emisi diambil dari teks RED II (salinan legislation.gov.uk); perubahan di RED III belum diperiksa. Nilai ini tidak memuat emisi alih lahan.",
+   "en": "Default emission values come from the RED II text (legislation.gov.uk copy); RED III changes were not checked. They exclude land-use-change emissions."
+  },
+  {
+   "id": "Tidak ditemukan data independen tentang penyumbatan filter, pertumbuhan mikroba, atau keausan pada B50 sesudah berlaku; yang ada hasil uji pemerintah.",
+   "en": "No independent data on filter plugging, microbial growth or wear under B50 after rollout; only government test results."
+  },
+  {
+   "id": "Biaya per liter HVO, SAF, penangkapan metana, dan pemurnian FAME terkini tidak ditemukan dari sumber yang dibuka.",
+   "en": "Current per-litre costs for HVO, SAF, methane capture and FAME purification were not found in opened sources."
+  },
+  {
+   "id": "Jadwal wajib SAF Indonesia 2027 diambil dari berita Januari 2026; peraturan resminya belum ditemukan.",
+   "en": "Indonesia's 2027 SAF mandate comes from January 2026 news; the formal regulation was not found."
+  },
+  {
+   "id": "Deforestasi akibat sawit: Trase mengaitkan 67 persen dengan konsumsi domestik 2024 memakai metode atribusi; bukan khusus akibat biodiesel.",
+   "en": "Palm deforestation: Trase attributes 67 percent to domestic consumption in 2024 by an attribution method; it is not specific to biodiesel."
+  },
+  {
+   "id": "Argentina: angka 2025 dari laporan USDA adalah perkiraan (produksi 1,23 miliar liter) dan berbeda basis dari Bolsa Rosario (0,97 juta ton); status rancangan di Dewan Perwakilan belum diketahui.",
+   "en": "Argentina: USDA 2025 figures are forecasts (1.23 billion litres) on a different basis from Bolsa de Rosario (0.97 Mt); the bill's status in the lower house is unknown."
+  }
+ ],
+ "sumber": {
+  "b1": {
+   "judul": "Anuário Estatístico 2026, seção 4: biocombustíveis",
+   "penerbit": "ANP Brasil",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/publicacoes/anuario-estatistico/arquivos-anuario-estatistico-2026/secao-4/secao-4_2025.docx"
+  },
+  "b2": {
+   "judul": "Tabela 4.11: produção de biodiesel 2016-2025",
+   "penerbit": "ANP Brasil",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/publicacoes/anuario-estatistico/arquivos-anuario-estatistico-2026/secao-4/t4-11.xls"
+  },
+  "b3": {
+   "judul": "Produção de biodiesel em m3 (data terbuka)",
+   "penerbit": "ANP Brasil",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/arquivos-producao-de-biocombustiveis/producao-biodiesel-m3-2024-2026.csv"
+  },
+  "b4": {
+   "judul": "O B16 não saiu: meta da Lei do Combustível do Futuro",
+   "penerbit": "JusRural",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://jusrural.com.br/artigos/b16-biodiesel-atraso-cronograma-lei-14993-cnpe-selo-biocombustivel-social-soja/"
+  },
+  "b5": {
+   "judul": "Brazil biofuels: import ban and voluntary higher blends",
+   "penerbit": "DieselNet",
+   "tahun": 2026,
+   "tanggal": "2026-07",
+   "url": "https://dieselnet.com/news/2026/07br-biofuels.php"
+  },
+  "b6": {
+   "judul": "Lei que incentiva combustíveis do futuro é sancionada com vetos",
+   "penerbit": "Senado Federal Brasil",
+   "tahun": 2024,
+   "tanggal": "2024-10-10",
+   "url": "https://www12.senado.leg.br/noticias/materias/2024/10/10/lei-que-incentiva-combustiveis-do-futuro-e-sancionada-com-vetos"
+  },
+  "b7": {
+   "judul": "RenovaBio: 88,2% das metas de distribuidoras foram cumpridas",
+   "penerbit": "Agência iNFRA",
+   "tahun": 2026,
+   "tanggal": "2026-01-30",
+   "url": "https://agenciainfra.com/blog/renovabio-882-das-metas-de-distribuidoras-foram-cumpridas/"
+  },
+  "b8": {
+   "judul": "Increasing biodiesel output",
+   "penerbit": "The Star Malaysia",
+   "tahun": 2026,
+   "tanggal": "2026-04-16",
+   "url": "https://www.thestar.com.my/news/nation/2026/04/16/increasing-biodiesel-output"
+  },
+  "b9": {
+   "judul": "B15 biodiesel rollout will not disrupt palm oil exports",
+   "penerbit": "The Vibes",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.thevibes.com/articles/news/123334/b15-biodiesel-rollout-will-not-disrupt-palm-oil-exports-minister"
+  },
+  "b10": {
+   "judul": "Malaysia outlines phased expansion of national B20 rollout",
+   "penerbit": "Biofuels International",
+   "tahun": 2026,
+   "tanggal": "2026-04-09",
+   "url": "https://biofuels-news.com/news/malaysia-outlines-phased-expansion-of-national-b20-biodiesel-rollout/"
+  },
+  "b11": {
+   "judul": "Malaysia expands B15 and advances several regions to B20",
+   "penerbit": "UkrAgroConsult (sumber OFI)",
+   "tahun": 2026,
+   "tanggal": "2026-06-17",
+   "url": "https://ukragroconsult.com/en/news/malaysia-expands-b15-biodiesel-programme-and-advances-several-regions-to-b20-blend/"
+  },
+  "b12": {
+   "judul": "Thailand's B20 consumption surges",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-11-11",
+   "url": "https://gapki.id/en/news/2026/11/11/thailand-b20-consumption-surges-impact-indonesian-palm-oil-exports/"
+  },
+  "b13": {
+   "judul": "Thailand's proposed fuel overhaul",
+   "penerbit": "Global Fleet",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://www.globalfleet.com/en/safety-environment/global/features/thailands-proposed-fuel-overhaul-would-affect-millions-vehicles"
+  },
+  "b14": {
+   "judul": "Thai Oil Fund cuts diesel 70 satang Dec 12",
+   "penerbit": "Thai.news",
+   "tahun": 2026,
+   "tanggal": "2026-12-12",
+   "url": "https://thai.news/news/economy/thailand-oil-fund-cuts-diesel-70-satang-dec-12"
+  },
+  "b15": {
+   "judul": "Thailand cuts palm oil content in biodiesel",
+   "penerbit": "Nation Thailand",
+   "tahun": 2024,
+   "tanggal": "2024-11-08",
+   "url": "https://nationthailand.com/news/policy/40043103"
+  },
+  "b16": {
+   "judul": "RED III fact sheet on transport targets",
+   "penerbit": "Transport & Environment",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://transportenvironment.org/uploads/files/RED-III-Fact-sheet-on-RED-targets.pdf"
+  },
+  "b17": {
+   "judul": "ReFuelEU Aviation",
+   "penerbit": "Komisi Eropa",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en"
+  },
+  "b18": {
+   "judul": "DS593: EU palm oil, riwayat sengketa",
+   "penerbit": "WTO",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds593_e.htm"
+  },
+  "b19": {
+   "judul": "Objection to delegated act on high ILUC-risk biofuels, P10_TA(2026)0252",
+   "penerbit": "Parlemen Eropa",
+   "tahun": 2026,
+   "tanggal": "2026-07-08",
+   "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0252_en.pdf"
+  },
+  "b20": {
+   "judul": "80% of Europe's used cooking oil now imported",
+   "penerbit": "Transport & Environment",
+   "tahun": 2023,
+   "tanggal": "2023-12-14",
+   "url": "https://www.transportenvironment.org/articles/80-of-europes-used-cooking-oil-now-imported-raising-concerns-over-fraud-study"
+  },
+  "b21": {
+   "judul": "Commission concludes examination of potential Chinese biofuel imports fraud",
+   "penerbit": "Komisi Eropa",
+   "tahun": 2025,
+   "tanggal": "2025-07-18",
+   "url": "https://energy.ec.europa.eu/news/commission-concludes-examination-potential-chinese-biofuel-imports-fraud-2025-07-18_en"
+  },
+  "b22": {
+   "judul": "Directive (EU) 2018/2001, Annex V (teks RED II, salinan UK)",
+   "penerbit": "legislation.gov.uk",
+   "tahun": 2018,
+   "tanggal": null,
+   "url": "https://www.legislation.gov.uk/eudr/2018/2001/annex/V"
+  },
+  "b23": {
+   "judul": "Renewable Fuel Standard annual standards",
+   "penerbit": "US EPA",
+   "tahun": 2026,
+   "tanggal": "2026-11-18",
+   "url": "https://www.epa.gov/renewable-fuel-standard/renewable-fuel-annual-standards"
+  },
+  "b24": {
+   "judul": "Final Renewable Fuel Standards for 2026 and 2027",
+   "penerbit": "US EPA",
+   "tahun": 2026,
+   "tanggal": "2026-03",
+   "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027"
+  },
+  "b25": {
+   "judul": "US imports of biodiesel, renewable diesel decline sharply in first-half 2025",
+   "penerbit": "Oil & Gas Journal (data EIA)",
+   "tahun": 2025,
+   "tanggal": "2025-09-04",
+   "url": "https://ogj.com/general-interest/economics-markets/news/55314319/us-imports-of-biodiesel-renewable-diesel-decline-sharply-in-first-half-2025"
+  },
+  "b26": {
+   "judul": "Viewpoint: US biodiesel supply to lean domestic in 2026",
+   "penerbit": "Argus Media",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2770266-viewpoint-us-biodiesel-supply-to-lean-domestic-in-2026"
+  },
+  "b27": {
+   "judul": "Argentina Biofuels Annual AR2025-0013 (salinan)",
+   "penerbit": "USDA FAS, dimuat Bioplastics News",
+   "tahun": 2025,
+   "tanggal": "2025-09-02",
+   "url": "https://bioplasticsnews.com/wp-content/uploads/2025/09/Biofuels-Annual_Buenos-Aires_Argentina_AR2025-0013.pdf"
+  },
+  "b28": {
+   "judul": "La industria de biodiesel continúa en jaque",
+   "penerbit": "Bolsa de Comercio de Rosario",
+   "tahun": 2026,
+   "tanggal": "2026-06-05",
+   "url": "https://www.bcr.com.ar/es/print/pdf/node/116038"
+  },
+  "b29": {
+   "judul": "Senado dio media sanción a la ley de biocombustibles",
+   "penerbit": "Palabras del Derecho",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.palabrasdelderecho.com.ar/articulo/7000/Biocombustibles-el-Senado-dio-media-sancion-a-la-ley-que-aumenta-los-cortes-obligatorios-y-desregula-el-mercado"
+  },
+  "b30": {
+   "judul": "Neste celebrates opening of the Singapore expansion",
+   "penerbit": "Neste",
+   "tahun": 2023,
+   "tanggal": "2023-05-17",
+   "url": "https://www.neste.com/releases-and-news/renewable-solutions/neste-celebrates-opening-singapore-expansion-and-establishes-sustainable-aviation-fuel-saf-supply"
+  },
+  "b31": {
+   "judul": "CAAS to start SAF levy from 1 October 2026",
+   "penerbit": "CAAS Singapura",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/"
+  },
+  "b32": {
+   "judul": "SAF production to grow, below potential in 2027",
+   "penerbit": "IATA",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://www.iata.org/en/pressroom/2026-releases/12-08-saf-production-grow-below-potential-in-2027/"
+  },
+  "b33": {
+   "judul": "BBM baru B50 diluncurkan, performa ke mesin",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-07-08",
+   "url": "https://www.cnbcindonesia.com/news/20260708101914-4-749067/bbm-baru-b50-resmi-diluncurkan-besok-begini-performanya-ke-mesin"
+  },
+  "b34": {
+   "judul": "Uji jalan B50 sektor otomotif tunjukkan hasil aman",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/uji-jalan-b50-sektor-otomotif-tunjukkan-hasil-aman"
+  },
+  "b35": {
+   "judul": "Penyaluran B50 dan target 16,8-18 juta kl",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-08",
+   "url": "https://www.cnbcindonesia.com/news/20260908174315-4-766306/pemerintah-targetkan-bisa-salurkan-168-juta-kl-biodiesel-b50-di-2026"
+  },
+  "b36": {
+   "judul": "Indonesia to continue 50pc biodiesel blend in 2027",
+   "penerbit": "Argus Media",
+   "tahun": 2026,
+   "tanggal": "2026-09-17",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2879091-indonesia-to-continue-50pc-biodiesel-blend-in-2027"
+  },
+  "b38": {
+   "judul": "Proyek Biorefinery Cilacap ditargetkan beroperasi 2029",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-11",
+   "url": "https://katadata.co.id/berita/energi/6aa338c250f04/pertamina-targetkan-proyek-biorefinery-cilacap-rp19-triliun-beroperasi-2029"
+  },
+  "b39": {
+   "judul": "Indonesia to mandate SAF from 2027",
+   "penerbit": "Indonesia Business Post",
+   "tahun": 2026,
+   "tanggal": "2026-01-07",
+   "url": "https://indonesiabusinesspost.com/6802/energy-and-resources/indonesia-to-mandate-sustainable-aviation-fuel-from-2027"
+  },
+  "b40": {
+   "judul": "HVO and SAF co-processing",
+   "penerbit": "Greenea",
+   "tahun": 2026,
+   "tanggal": "2026-05",
+   "url": "https://greenea.com/articles/Article-GREENEA_HVO-and-SAF-Coprocessing-May-2026.pdf"
+  },
+  "b41": {
+   "judul": "Biofuels in 2026: compliance, SAF hype versus reality",
+   "penerbit": "Topsoe",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.topsoe.com/blog/biofuels-in-2026-compliance-saf-hype-versus-reality-and-what-lies-ahead"
+  },
+  "b42": {
+   "judul": "Policy brief: pemanfaatan POME",
+   "penerbit": "Wageningen University & Research",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://edepot.wur.nl/699964"
+  },
+  "b43": {
+   "judul": "Indonesia has potential to use POME as clean energy source",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-08-18",
+   "url": "https://rri.co.id/en/technology/2661068/indonesia-has-potential-to-use-pome-as-clean-energy-source"
+  },
+  "b44": {
+   "judul": "Produktivitas kelapa sawit Indonesia kalah dari Malaysia",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2026,
+   "tanggal": "2026-02-11",
+   "url": "https://lestari.kompas.com/read/2026/02/11/140814586/produktivitas-kelapa-sawit-indonesia-kalah-dari-malaysia-mengapa?page=all"
+  },
+  "b45": {
+   "judul": "Akselerasi PSR sebagai strategi transformasi kebun rakyat",
+   "penerbit": "Kemenko Perekonomian",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.ekon.go.id/publikasi/detail/7060/tingkatkan-produktivitas-industri-sawit-nasional-menko-airlangga-tegaskan-akselerasi-psr-sebagai-strategi-transformasi-kebun-rakyat"
+  }
+ }
+}

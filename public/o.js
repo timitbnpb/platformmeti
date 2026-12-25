@@ -12,9 +12,10 @@ import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
 import { bagKeberlanjutan } from "/o_keberlanjutan.js";
 import { bagianOrg } from "/tertaut.js";
-import { garisWaktu, pasangWaktu, pasangRapor, tanamAnalisis } from "/inti/terpadu.js";
+import { garisWaktu, pasangWaktu, tanamAnalisis } from "/inti/terpadu.js";
+import { tertautOrg, medanP19, persenLengkap } from "/o_rapor.js";
 import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagLinimasa, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
-import { t, angka, esc, muat, norm, hlHtml, idJalur, barisProyek, seksi, tabelRegulasi, kartuProgram, petaTitik, galatHtml, pasangLogoCadangan, ringkasTgl } from "/profil.js";
+import { t, angka, esc, muat, norm, hlHtml, idJalur, barisProyek, seksi, tabel, td, urlAman, pilStatus, tabelRegulasi, kartuProgram, petaTitik, galatHtml, pasangLogoCadangan, ringkasTgl } from "/profil.js";
 
 const akar = document.getElementById("profil");
 
@@ -39,6 +40,23 @@ function tabelProgram(prog, rows) {
   for (const r of rows) for (const g of r.program) { const a = ag.get(g) || { n: 0, kap: 0 }; a.n++; a.kap += r.kap ?? 0; ag.set(g, a); }
   const daftar = prog.filter((g) => ag.has(g.id));
   return { n: daftar.length, html: kartuProgram(daftar.map((g) => ({ g, stat: [t("pf.prog.proyek", { n: angka(ag.get(g.id).n) }), ag.get(g.id).kap ? angka(ag.get(g.id).kap) + " MW" : ""].filter(Boolean).join(", ") }))) };
+}
+
+/* produk TKDN, merek, dan proyek terpadu yang belum tampil di daftar proyek di atas */
+function tercatatHtml(x, { tkdn, terpadu, adaProyek }) {
+  const lain = x.proyek.filter((p) => !adaProyek.has(p.id)).sort((a, b) => (b.mw || 0) - (a.mw || 0));
+  const prod = x.sert.length ? tabel([["p19.c.produk"], ["p19.c.merek"], ["p19.c.tkdn", "jm-num"], ["p19.c.berlaku"]], x.sert.slice(0, 15).map((b) => `<tr>${td("p19.c.produk", `<a href="${esc(urlAman(b.sumber_url))}" target="_blank" rel="noopener noreferrer">${esc(b.produk)}</a>`)}${td("p19.c.merek", esc(b.merk || "-"))}${td("p19.c.tkdn", Number.isFinite(b.tkdn_persen) ? angka(b.tkdn_persen) + "%" : "-", "jm-num")}${td("p19.c.berlaku", b.berlaku_sampai ? esc(ringkasTgl(b.berlaku_sampai)) : "-")}</tr>`).join("")) : "";
+  const merek = x.merek.length ? `<p><b>${esc(t("p19.merek"))}</b> ${esc(x.merek.join(", "))}</p>` : "";
+  const pr = lain.length ? `<p><b>${esc(t("p19.proyek_lain", { n: angka(lain.length), mw: angka(Math.round(lain.reduce((s, p) => s + (p.mw || 0), 0))) }))}</b></p>` + tabel([["pj.c.nama"], ["pj.c.kap", "jm-num"], ["pj.c.status"]], lain.slice(0, 15).map((p) => `<tr>${td("pj.c.nama", p.url ? `<a href="${esc(urlAman(p.url))}" target="_blank" rel="noopener noreferrer">${esc(p.nama)}</a>` : esc(p.nama))}${td("pj.c.kap", p.mw ? angka(p.mw) + " MW" : "-", "jm-num")}${td("pj.c.status", pilStatus(esc(p.status)))}</tr>`).join("")) : "";
+  const tgl = [x.sert.length && tkdn?.dibangun_pada, lain.length && terpadu?.dibangun_pada].filter(Boolean).sort()[0];
+  return seksi({ id: "tercatat", ik: "daftar2", topik: t("p19.ey"), judulHtml: esc(t("p19.j", { sert: angka(x.sert.length), proyek: angka(lain.length) })), isiHtml: prod + merek + pr, sumber: tgl ? esc(t("pf.sumber_data", { tanggal: ringkasTgl(tgl) })) : "" });
+}
+
+/* rapor kelengkapan medan P19 */
+function raporHtml(o, butir) {
+  const nama = (ada) => butir.filter((b) => b.ada === ada).map((b) => t("p19.m." + b.k)).join(", ");
+  return seksi({ id: "rapor", ik: "daftar", topik: t("tp.rapor.ey"), judulHtml: esc(t("p19.rapor.j", { persen: persenLengkap(butir), ada: butir.filter((b) => b.ada).length, total: butir.length })),
+    isiHtml: `<dl class="pf-satu"><div><dt>${esc(t("tp.ada"))}</dt><dd>${esc(nama(true) || "-")}</dd></div><div><dt>${esc(t("p19.kosong"))}</dt><dd>${esc(nama(false) || "-")}</dd></div></dl><p>` + tombolKoreksi({ entitas: "organisasi", id: o.id, nama: o.nama }) + "</p>" });
 }
 
 async function mulai() {
@@ -86,11 +104,14 @@ async function mulai() {
   const ris = bagRiset({ k: kamp, paten: (pat?.baris || []).filter((p) => (p.organisasi_id || []).includes(id)), sumber: esc(t("rp.sumber", { nama: kamp?.nama || o.nama })) });
   const dataBaru = await bagianOrg(id, { proyekAda: new Set(proyek.baris.map((p) => p.id)) }).catch(() => "");
   const terkait = await terkaitHtml("org", id, { kecuali: ["proyek", "berita", "regulasi", "orang", "program"] });
+  const [tkdn, penyedia, terpadu] = await Promise.all(["tkdn_produk", "penyedia_teknologi", "proyek_terpadu"].map((n) => muat(n).catch(() => null)));
+  const x = tertautOrg(o, { tkdn, penyedia, terpadu });
+  const butir = medanP19(o, x, { nProyek: rows.length, mw: kapMw, nPengurus: pengurus.length, nBerita: beritas.length, nMitra: rel.length + (o.relasi?.length || 0) + (S.rantai?.tautan || []).filter((y) => y.pemasok_id === id || y.pelanggan_id === id).length });
   akar.innerHTML = `<div class="oj">${ringkasHtml({ ...o, meti: anggotaMeti }, S, { tombolIkuti, tombolKoreksi })}</div>`
     + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
-    + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
+    + tercatatHtml(x, { tkdn, terpadu, adaProyek: idProyek }) + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + raporHtml(o, butir)
     + `</div>`;
   pasangRingkas(akar, o);
   judulIkon(akar.querySelector(".oj-aksi"));
@@ -115,9 +136,6 @@ async function mulai() {
     pasangWaktu(el("Waktu"), () => garisWaktu({ berita: beritas, regulasi: regs, agenda: (kal?.baris || []).filter((x) => x.mitra && nama.has(norm(x.mitra))),
       tahap: (per?.baris || []).filter((x) => idProyek.has(x.proyek_id)).map((x) => ({ tgl: x.tanggal, judul: x.judul, url: x.sumber_url })) }));
   });
-  pasangRapor(el("Rapor"), [
-    ["kategori", o.kategori?.label], ["situs", o.situs], ["logo", o.logo], ["provinsi", o.lokasi?.provinsi], ["kota", o.lokasi?.kota], ["ringkasan", o.profil?.ringkasan], ["pengurus", pengurus.length],
-  ].map(([k, v]) => ({ k, ada: !!v })), (k) => tombolKoreksi({ entitas: "organisasi", id, nama: o.nama, kolom: k }));
   petaTitik(document.getElementById("pfPeta"), tampilProyek, {});
   saringTerkait(akar, new Set(rel.map((r) => r.x?.id).filter(Boolean)));
   navLoncat(akar);

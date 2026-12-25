@@ -1,0 +1,2148 @@
+{
+ "karya": [
+  {
+   "judul": "A Proposal for Enabling and Operating Power Systems with High Shares of Renewable Energy",
+   "penulis": [
+    "Sebastian Fleitas",
+    "Igal E. Hendel",
+    "Ramon Mendez Galain"
+   ],
+   "jurnal_atau_penerbit": "CEPR Discussion Paper DP21952 (makalah diskusi, bukan jurnal bermitra bebestari)",
+   "tahun": 2026,
+   "doi": null,
+   "akses": "abstrak",
+   "inti": {
+    "id": "Makalah terbaru Méndez dan rekan. Porsi tinggi energi terbarukan listrik terutama soal rancangan regulasi dan pasar. Usulannya: model ekspansi sistem sumber terbuka, lelang berkala kontrak panjang per teknologi, dan pembayaran menurut sumbangan tiap teknologi.",
+    "en": "The latest paper by Méndez and colleagues. High renewable shares in power are mainly a matter of regulation and market design. It proposes an open-source system expansion model, periodic technology-specific auctions for long-term contracts, and payment according to each technology's system value."
+   },
+   "temuan": [
+    {
+     "isi": {
+      "id": "Uruguay mencapai 99,1% listrik terbarukan dalam satu dasawarsa dan memangkas biaya pembangkitan sekitar separuh, terutama lewat kontrak jangka panjang (klaim penulis).",
+      "en": "Uruguay reached 99.1% renewable electricity within a decade and roughly halved generation cost, mainly through long-term contracts (authors' claim)."
+     },
+     "halaman_atau_bagian": "Abstrak"
+    },
+    {
+     "isi": {
+      "id": "Surya dan bayu variabel dibayar per satuan energi yang diserahkan, dengan kontrak ambil atau bayar.",
+      "en": "Variable wind and solar are paid per unit delivered under pay-as-produced, take-or-pay contracts."
+     },
+     "halaman_atau_bagian": "Abstrak"
+    },
+    {
+     "isi": {
+      "id": "Ketika porsi surya dan bayu naik, pasar spot kehilangan peran alokasinya, mekanisme kapasitas makin penting, dan risiko investor makin sulit diperkirakan.",
+      "en": "As wind and solar shares rise, spot markets lose their allocative role, capacity mechanisms matter more and investor risk becomes harder to predict."
+     },
+     "halaman_atau_bagian": "Abstrak"
+    },
+    {
+     "isi": {
+      "id": "Pasar tetap ada, tetapi investor bersaing untuk masuk pasar lewat lelang, bukan bersaing harian di dalam pasar.",
+      "en": "Markets remain, but investors compete for the market through auctions rather than in it day to day."
+     },
+     "halaman_atau_bagian": "Abstrak"
+    }
+   ],
+   "sumber": [
+    "u1"
+   ]
+  },
+  {
+   "judul": "Estrategia para una América Latina y el Caribe más renovable",
+   "penulis": [
+    "Ramón Méndez",
+    "Cecilia San Román (kolaborator Bagian I)"
+   ],
+   "jurnal_atau_penerbit": "OLADE bersama Asociación Ivy",
+   "tahun": 2023,
+   "doi": null,
+   "akses": "terbuka",
+   "inti": {
+    "id": "Peta jalan transisi listrik untuk Amerika Latin, ditulis Méndez dengan pengalaman Uruguay sebagai salah satu dasar. Hanya membahas sektor listrik.",
+    "en": "A roadmap for Latin America's power transition, written by Méndez drawing partly on Uruguay. It covers the electricity sector only."
+   },
+   "temuan": [
+    {
+     "isi": {
+      "id": "Uruguay mengoperasikan lebih dari 85% listrik terbarukan selama lebih dari lima tahun, lebih dari 40% dari bayu dan surya, tanpa penyimpanan tambahan.",
+      "en": "Uruguay ran above 85% renewable power for more than five years, over 40% from wind and solar, without added storage."
+     },
+     "halaman_atau_bagian": "halaman PDF 31"
+    },
+    {
+     "isi": {
+      "id": "Sekitar 1.800 MW bayu dan surya diimbangi 600 MW hidro berwaduk enam bulan dan 950 MW berwaduk 15 hari.",
+      "en": "About 1,800 MW of wind and solar is balanced by 600 MW of hydro with six-month storage and 950 MW with 15-day storage."
+     },
+     "halaman_atau_bagian": "halaman PDF 31"
+    },
+    {
+     "isi": {
+      "id": "Biaya rata-rata memasok permintaan turun lebih dari 40% dan sekitar 50.000 pekerjaan tercipta (angka penulis).",
+      "en": "Average cost of supplying demand fell more than 40% and about 50,000 jobs were created (author's figures)."
+     },
+     "halaman_atau_bagian": "halaman PDF 31"
+    },
+    {
+     "isi": {
+      "id": "Proyek terbarukan pada dasarnya proyek keuangan: biayanya hampir seluruhnya pengembalian investasi awal.",
+      "en": "A renewable project is essentially a financial project: its cost is almost entirely repayment of the upfront investment."
+     },
+     "halaman_atau_bagian": "halaman PDF 126"
+    },
+    {
+     "isi": {
+      "id": "Di Uruguay dua fase persiapan berlangsung sekitar tiga tahun, lalu fase lelang besar rampung dalam sekitar satu tahun.",
+      "en": "In Uruguay the two preparatory phases took about three years, after which the large auction phase was completed in about a year."
+     },
+     "halaman_atau_bagian": "halaman PDF 154"
+    }
+   ],
+   "sumber": [
+    "u2"
+   ]
+  },
+  {
+   "judul": "Renewable Energy Policy Brief: Uruguay",
+   "penulis": [
+    "Miquel Muñoz Cabré",
+    "Alvaro Lopez-Peña",
+    "Ghislaine Kieffer",
+    "Arslan Khalid",
+    "Rabia Ferroukhi"
+   ],
+   "jurnal_atau_penerbit": "IRENA",
+   "tahun": 2015,
+   "doi": null,
+   "akses": "terbuka",
+   "inti": {
+    "id": "Uraian independen tentang aturan dan lelang Uruguay sampai 2015.",
+    "en": "An independent account of Uruguay's rules and auctions up to 2015."
+   },
+   "temuan": [
+    {
+     "isi": {
+      "id": "Lelang adalah alat utama; UTE membeli listrik pemenang lewat kontrak sampai 20 tahun.",
+      "en": "Auctions were the main instrument; UTE bought winners' power under contracts of up to 20 years."
+     },
+     "halaman_atau_bagian": "halaman PDF 3"
+    },
+    {
+     "isi": {
+      "id": "Lelang bayu 2011 menghasilkan harga rata-rata USD 63,5 per MWh, lalu pemerintah mempercepat pengembangan bayu.",
+      "en": "The 2011 wind auction averaged USD 63.5 per MWh, after which the government accelerated wind."
+     },
+     "halaman_atau_bagian": "halaman PDF 3"
+    },
+    {
+     "isi": {
+      "id": "Lelang bayu mensyaratkan kandungan lokal minimal 20% dan 80% pekerja pemeliharaan lokal setelah tahun pertama.",
+      "en": "Wind auctions required at least 20% local content and 80% local maintenance staff after the first year."
+     },
+     "halaman_atau_bagian": "halaman PDF 3"
+    },
+    {
+     "isi": {
+      "id": "Tarif khusus biomassa tahun 2010 mula-mula hampir tidak menghasilkan pembangkit terpasang, sehingga aturannya disiapkan ulang.",
+      "en": "The 2010 biomass feed-in tariff initially produced almost no installed capacity, so new rules were prepared."
+     },
+     "halaman_atau_bagian": "halaman PDF 4"
+    }
+   ],
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "judul": "Uruguay power system flexibility assessment: IRENA FlexTool case study",
+   "penulis": [
+    "IRENA"
+   ],
+   "jurnal_atau_penerbit": "IRENA",
+   "tahun": 2018,
+   "doi": null,
+   "akses": "terbuka",
+   "inti": {
+    "id": "Uji kelenturan sistem listrik Uruguay sampai 2030.",
+    "en": "A flexibility test of Uruguay's power system to 2030."
+   },
+   "temuan": [
+    {
+     "isi": {
+      "id": "Interkoneksi besar: sekitar 2.000 MW ke Argentina dan 570 MW ke Brasil.",
+      "en": "Large interconnection: about 2,000 MW to Argentina and 570 MW to Brazil."
+     },
+     "halaman_atau_bagian": "bagian System flexibility"
+    },
+    {
+     "isi": {
+      "id": "Sistem tetap mengalami pembatasan produksi surya dan bayu, terutama malam hari saat produksi bayu melebihi permintaan.",
+      "en": "The system still saw wind and solar curtailment, mostly at night when wind exceeded demand."
+     },
+     "halaman_atau_bagian": "bagian System flexibility"
+    },
+    {
+     "isi": {
+      "id": "Skenario 2030 normal dan tahun kering tidak menunjukkan masalah kelenturan, dengan catatan kelebihan produksi dianggap bisa diekspor, yang pada kenyataannya butuh kesepakatan tetangga.",
+      "en": "The 2030 reference and dry-year cases showed no flexibility problem, assuming surplus can be exported, which in reality needs neighbours' agreement."
+     },
+     "halaman_atau_bagian": "Tabel 2 dan catatan kaki"
+    }
+   ],
+   "sumber": [
+    "u5"
+   ]
+  },
+  {
+   "judul": "From crisis to energy security: how Uruguay built national backing for its renewable energy revolution",
+   "penulis": [
+    "SOAS Development Leadership Dialogue"
+   ],
+   "jurnal_atau_penerbit": "SOAS University of London",
+   "tahun": 2025,
+   "doi": null,
+   "akses": "terbuka",
+   "inti": {
+    "id": "Studi kasus ekonomi politik: cara dukungan nasional dibangun.",
+    "en": "A political economy case study on how national backing was built."
+   },
+   "temuan": [
+    {
+     "isi": {
+      "id": "Faktor utama: krisis sebagai pemicu, narasi kedaulatan energi, kesepakatan nasional, peran negara, dan kerja sama dengan universitas.",
+      "en": "Main factors: crisis as trigger, an energy sovereignty narrative, national consensus, the role of the state and university collaboration."
+     },
+     "halaman_atau_bagian": "halaman 2 sampai 4"
+    },
+    {
+     "isi": {
+      "id": "Dampak pada serikat pekerja ditekan lewat gabungan pensiun dini dan pelatihan ulang; peternak bisa menyewakan lahan untuk turbin sambil tetap beternak.",
+      "en": "Union impacts were eased with early retirement and retraining; cattle farmers could host turbines while keeping their herds."
+     },
+     "halaman_atau_bagian": "halaman 3"
+    },
+    {
+     "isi": {
+      "id": "Sisi buruknya: UTE terkunci pada kontrak berharga lebih tinggi daripada harga teknologi sekarang, dan penghematan tidak seluruhnya sampai ke tagihan konsumen.",
+      "en": "The downside: UTE is locked into contracts priced above current technology costs, and savings were not fully passed to consumer bills."
+     },
+     "halaman_atau_bagian": "halaman 2"
+    }
+   ],
+   "sumber": [
+    "u6"
+   ]
+  },
+  {
+   "judul": "Energy transition in Uruguay: market dominance or public-social power?",
+   "penulis": [
+    "Bruno Fornillo"
+   ],
+   "jurnal_atau_penerbit": "Ambiente & Sociedade",
+   "tahun": 2021,
+   "doi": "10.1590/1809-4422asoc20190229r1vu2021L1DE",
+   "akses": "terbuka",
+   "inti": {
+    "id": "Tinjauan kritis: transisi berhasil mengganti sumber listrik, tetapi banyak pendapatan pembangkitan berpindah ke swasta.",
+    "en": "A critical review: the transition changed the sources of power, but much generation income moved to private firms."
+   },
+   "temuan": [
+    {
+     "isi": {
+      "id": "Keberatan yang dicatat: harga bayu rata-rata USD 65 per MWh dibanding USD 41 di lelang Argentina 2017, dan UTE wajib membeli seluruh produksi.",
+      "en": "Recorded objections: average wind price of USD 65 per MWh against USD 41 in Argentina's 2017 bids, and UTE must buy all output."
+     },
+     "halaman_atau_bagian": "bagian tentang kepemilikan publik dan swasta"
+    },
+    {
+     "isi": {
+      "id": "Kewajiban UTE dari kontrak beli energi hampir USD 7 miliar menurut laporan keuangan 2015, sekitar 4,5 miliar untuk bayu.",
+      "en": "UTE's energy purchase contract obligations were almost USD 7 billion in its 2015 accounts, about 4.5 billion for wind."
+     },
+     "halaman_atau_bagian": "bagian tentang kepemilikan publik dan swasta"
+    },
+    {
+     "isi": {
+      "id": "Pembebasan pajak investasi menjadi insentif besar bagi pengembang swasta.",
+      "en": "Investment tax exemptions were a large incentive for private developers."
+     },
+     "halaman_atau_bagian": "bagian tentang kepemilikan publik dan swasta"
+    }
+   ],
+   "sumber": [
+    "u7"
+   ]
+  }
+ ],
+ "ringkas": {
+  "id": "Dari sekitar 2008, Uruguay mengubah pembangkitan listriknya, bukan seluruh energinya. Bayu dari nol menjadi sumber besar, biomassa dari limbah industri hutan naik, hidro dipakai sebagai penyeimbang, dan pada 2025 sekitar 98% listrik berasal dari energi terbarukan. Caranya: kebijakan jangka panjang yang didukung semua partai parlemen, lelang dengan kontrak beli 20 tahun oleh perusahaan listrik negara, dan modal swasta. Di luar listrik, transportasi masih hampir seluruhnya memakai minyak dan turunannya, dan tarif rumah tangga masih diperdebatkan.",
+  "en": "From about 2008 Uruguay transformed its electricity generation, not all of its energy. Wind went from nothing to a major source, biomass from forest industry residues grew, hydro became the balancer, and in 2025 about 98% of electricity was renewable. The method: a long-term policy backed by every party in parliament, auctions with 20-year purchase contracts from the state utility, and private capital. Outside electricity, transport still runs almost entirely on oil products, and household tariffs remain disputed."
+ },
+ "sebelum": {
+  "isi": {
+   "id": "Sampai 2008 listrik bergantung pada hidro yang naik turun menurut hujan, dengan minyak impor dan listrik impor sebagai penutup. Tahun kering berarti biaya melonjak dan pasokan terancam. Pembangkit nuklir sempat dipertimbangkan.",
+   "en": "Up to 2008 power relied on rainfall-dependent hydro, backed by imported oil and imported electricity. Dry years meant cost spikes and supply risk. Nuclear power was under consideration."
+  },
+  "angka": [
+   {
+    "label": {
+     "id": "Porsi fosil dalam pembangkitan listrik",
+     "en": "Fossil share of electricity generation"
+    },
+    "nilai": 38.6,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2008,
+    "sumber": [
+     "u9"
+    ]
+   },
+   {
+    "label": {
+     "id": "Porsi hidro dalam pembangkitan listrik",
+     "en": "Hydro share of electricity generation"
+    },
+    "nilai": 51.3,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2008,
+    "sumber": [
+     "u9"
+    ]
+   },
+   {
+    "label": {
+     "id": "Porsi bayu dalam pembangkitan listrik",
+     "en": "Wind share of electricity generation"
+    },
+    "nilai": 0.1,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2008,
+    "sumber": [
+     "u9"
+    ]
+   },
+   {
+    "label": {
+     "id": "Listrik impor",
+     "en": "Imported electricity"
+    },
+    "nilai": 963,
+    "satuan": {
+     "id": "GWh",
+     "en": "GWh"
+    },
+    "tahun": 2008,
+    "sumber": [
+     "u11"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kapasitas bayu",
+     "en": "Wind capacity"
+    },
+    "nilai": 14.6,
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2008,
+    "sumber": [
+     "u10"
+    ]
+   },
+   {
+    "label": {
+     "id": "Biaya impor energi pada tahun buruk, sampai",
+     "en": "Energy import bill in bad years, up to"
+    },
+    "nilai": 2,
+    "satuan": {
+     "id": "persen PDB",
+     "en": "percent of GDP"
+    },
+    "tahun": "sebelum 2008",
+    "sumber": [
+     "u8",
+     "u6"
+    ]
+   },
+   {
+    "label": {
+     "id": "Biaya memasok permintaan listrik pada tahun kering (rencana 953 juta)",
+     "en": "Cost of supplying power demand in the dry year (953 million planned)"
+    },
+    "nilai": 1400,
+    "satuan": {
+     "id": "juta USD",
+     "en": "million USD"
+    },
+    "tahun": 2012,
+    "sumber": [
+     "u19"
+    ]
+   }
+  ]
+ },
+ "sesudah": {
+  "isi": {
+   "id": "Listrik hampir seluruhnya terbarukan dan dalam banyak tahun bisa diekspor. Energi secara keseluruhan belum: pada 2025 pasokan primer 64% terbarukan menurut MIEM, listrik hanya sekitar seperlima konsumsi akhir, dan transportasi hampir seluruhnya berbahan bakar minyak.",
+   "en": "Electricity is almost fully renewable and exportable in many years. Total energy is not: in 2025 primary supply was 64% renewable according to MIEM, electricity was only about a fifth of final consumption, and transport ran almost entirely on oil products."
+  },
+  "angka": [
+   {
+    "label": {
+     "id": "Porsi terbarukan dalam pembangkitan listrik",
+     "en": "Renewable share of electricity generation"
+    },
+    "nilai": 98.2,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u9",
+     "u14"
+    ]
+   },
+   {
+    "label": {
+     "id": "Pembangkitan bayu",
+     "en": "Wind generation"
+    },
+    "nilai": 4457,
+    "satuan": {
+     "id": "GWh",
+     "en": "GWh"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u9",
+     "u14"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kapasitas bayu",
+     "en": "Wind capacity"
+    },
+    "nilai": 1516,
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u10"
+    ]
+   },
+   {
+    "label": {
+     "id": "Ekspor listrik",
+     "en": "Electricity exports"
+    },
+    "nilai": 1022,
+    "satuan": {
+     "id": "GWh",
+     "en": "GWh"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u14"
+    ]
+   },
+   {
+    "label": {
+     "id": "Impor listrik",
+     "en": "Electricity imports"
+    },
+    "nilai": 633,
+    "satuan": {
+     "id": "GWh",
+     "en": "GWh"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u14"
+    ]
+   },
+   {
+    "label": {
+     "id": "Porsi terbarukan dalam pasokan energi primer (seluruh energi, preliminer)",
+     "en": "Renewable share of primary energy supply (all energy, preliminary)"
+    },
+    "nilai": 64,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u14"
+    ]
+   },
+   {
+    "label": {
+     "id": "Porsi listrik dalam konsumsi energi akhir",
+     "en": "Electricity share of final energy consumption"
+    },
+    "nilai": 18.5,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u12"
+    ]
+   },
+   {
+    "label": {
+     "id": "Porsi bensin, solar, dan bahan bakar fosil lain dalam energi transportasi",
+     "en": "Fossil fuel share of transport energy"
+    },
+    "nilai": 96.5,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u13"
+    ]
+   },
+   {
+    "label": {
+     "id": "Porsi listrik dalam energi transportasi",
+     "en": "Electricity share of transport energy"
+    },
+    "nilai": 0.4,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u13"
+    ]
+   },
+   {
+    "label": {
+     "id": "Faktor emisi jaringan listrik",
+     "en": "Grid emission factor"
+    },
+    "nilai": 12,
+    "satuan": {
+     "id": "ton CO2 per GWh",
+     "en": "tonnes CO2 per GWh"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "u14"
+    ]
+   }
+  ]
+ },
+ "bauran": [
+  {
+   "tahun": 2000,
+   "hidro": 92.9,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.6,
+   "fosil": 6.5,
+   "impor": 17.5
+  },
+  {
+   "tahun": 2001,
+   "hidro": 99.4,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.4,
+   "fosil": 0.2,
+   "impor": 1.3
+  },
+  {
+   "tahun": 2002,
+   "hidro": 99.3,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.5,
+   "fosil": 0.3,
+   "impor": 5.8
+  },
+  {
+   "tahun": 2003,
+   "hidro": 99.4,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.5,
+   "fosil": 0.1,
+   "impor": 5.1
+  },
+  {
+   "tahun": 2004,
+   "hidro": 81.2,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.5,
+   "fosil": 18.3,
+   "impor": 39.9
+  },
+  {
+   "tahun": 2005,
+   "hidro": 87.2,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.3,
+   "fosil": 12.5,
+   "impor": 20.7
+  },
+  {
+   "tahun": 2006,
+   "hidro": 63.8,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 0.7,
+   "fosil": 35.5,
+   "impor": 52.0
+  },
+  {
+   "tahun": 2007,
+   "hidro": 85.5,
+   "bayu": 0.0,
+   "surya": 0.0,
+   "biomassa": 1.4,
+   "fosil": 13.1,
+   "impor": 8.4
+  },
+  {
+   "tahun": 2008,
+   "hidro": 51.3,
+   "bayu": 0.1,
+   "surya": 0.0,
+   "biomassa": 9.9,
+   "fosil": 38.6,
+   "impor": 11.0
+  },
+  {
+   "tahun": 2009,
+   "hidro": 58.4,
+   "bayu": 0.5,
+   "surya": 0.0,
+   "biomassa": 10.7,
+   "fosil": 30.4,
+   "impor": 17.0
+  },
+  {
+   "tahun": 2010,
+   "hidro": 78.3,
+   "bayu": 0.7,
+   "surya": 0.0,
+   "biomassa": 10.2,
+   "fosil": 10.9,
+   "impor": 3.6
+  },
+  {
+   "tahun": 2011,
+   "hidro": 62.6,
+   "bayu": 1.1,
+   "surya": 0.0,
+   "biomassa": 10.9,
+   "fosil": 25.4,
+   "impor": 4.6
+  },
+  {
+   "tahun": 2012,
+   "hidro": 51.2,
+   "bayu": 1.1,
+   "surya": 0.0,
+   "biomassa": 12.4,
+   "fosil": 35.4,
+   "impor": 7.0
+  },
+  {
+   "tahun": 2013,
+   "hidro": 70.4,
+   "bayu": 1.2,
+   "surya": 0.0,
+   "biomassa": 12.4,
+   "fosil": 16.0,
+   "impor": 0.0
+  },
+  {
+   "tahun": 2014,
+   "hidro": 74.2,
+   "bayu": 5.6,
+   "surya": 0.0,
+   "biomassa": 14.6,
+   "fosil": 5.6,
+   "impor": 0.0
+  },
+  {
+   "tahun": 2015,
+   "hidro": 60.2,
+   "bayu": 15.0,
+   "surya": 0.4,
+   "biomassa": 17.4,
+   "fosil": 7.0,
+   "impor": 0.0
+  },
+  {
+   "tahun": 2016,
+   "hidro": 56.5,
+   "bayu": 21.6,
+   "surya": 1.1,
+   "biomassa": 17.5,
+   "fosil": 3.3,
+   "impor": 0.2
+  },
+  {
+   "tahun": 2017,
+   "hidro": 52.3,
+   "bayu": 26.3,
+   "surya": 1.9,
+   "biomassa": 17.8,
+   "fosil": 1.7,
+   "impor": 0.0
+  },
+  {
+   "tahun": 2018,
+   "hidro": 44.8,
+   "bayu": 32.4,
+   "surya": 2.8,
+   "biomassa": 17.3,
+   "fosil": 2.7,
+   "impor": 0.1
+  },
+  {
+   "tahun": 2019,
+   "hidro": 50.4,
+   "bayu": 29.5,
+   "surya": 2.6,
+   "biomassa": 15.5,
+   "fosil": 2.0,
+   "impor": 0.0
+  },
+  {
+   "tahun": 2020,
+   "hidro": 30.2,
+   "bayu": 40.4,
+   "surya": 3.4,
+   "biomassa": 19.9,
+   "fosil": 6.1,
+   "impor": 3.8
+  },
+  {
+   "tahun": 2021,
+   "hidro": 33.1,
+   "bayu": 31.3,
+   "surya": 3.0,
+   "biomassa": 17.2,
+   "fosil": 15.5,
+   "impor": 0.3
+  },
+  {
+   "tahun": 2022,
+   "hidro": 38.5,
+   "bayu": 32.4,
+   "surya": 3.4,
+   "biomassa": 16.5,
+   "fosil": 9.1,
+   "impor": 0.6
+  },
+  {
+   "tahun": 2023,
+   "hidro": 27.3,
+   "bayu": 37.0,
+   "surya": 3.8,
+   "biomassa": 23.9,
+   "fosil": 7.9,
+   "impor": 10.9
+  },
+  {
+   "tahun": 2024,
+   "hidro": 42.6,
+   "bayu": 27.6,
+   "surya": 3.0,
+   "biomassa": 25.7,
+   "fosil": 1.1,
+   "impor": 0.0
+  },
+  {
+   "tahun": 2025,
+   "hidro": 38.5,
+   "bayu": 28.1,
+   "surya": 3.7,
+   "biomassa": 27.8,
+   "fosil": 1.8,
+   "impor": 4.0
+  }
+ ],
+ "kapasitas": [
+  {
+   "tahun": 2000,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 15.2,
+   "fosil_mw": 550.7
+  },
+  {
+   "tahun": 2001,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 15.2,
+   "fosil_mw": 518.3
+  },
+  {
+   "tahun": 2002,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 13.7,
+   "fosil_mw": 518.0
+  },
+  {
+   "tahun": 2003,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 13.4,
+   "fosil_mw": 517.0
+  },
+  {
+   "tahun": 2004,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 13.4,
+   "fosil_mw": 497.8
+  },
+  {
+   "tahun": 2005,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 14.4,
+   "fosil_mw": 496.2
+  },
+  {
+   "tahun": 2006,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 14.4,
+   "fosil_mw": 696.5
+  },
+  {
+   "tahun": 2007,
+   "bayu_mw": 0.1,
+   "surya_mw": 0.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 172.6,
+   "fosil_mw": 694.8
+  },
+  {
+   "tahun": 2008,
+   "bayu_mw": 14.6,
+   "surya_mw": 0.1,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 172.6,
+   "fosil_mw": 800.5
+  },
+  {
+   "tahun": 2009,
+   "bayu_mw": 30.6,
+   "surya_mw": 0.1,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 172.6,
+   "fosil_mw": 878.2
+  },
+  {
+   "tahun": 2010,
+   "bayu_mw": 30.6,
+   "surya_mw": 0.1,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 235.5,
+   "fosil_mw": 875.7
+  },
+  {
+   "tahun": 2011,
+   "bayu_mw": 43.6,
+   "surya_mw": 0.4,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 243.0,
+   "fosil_mw": 875.7
+  },
+  {
+   "tahun": 2012,
+   "bayu_mw": 52.6,
+   "surya_mw": 0.5,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 247.0,
+   "fosil_mw": 1075.7
+  },
+  {
+   "tahun": 2013,
+   "bayu_mw": 59.4,
+   "surya_mw": 1.6,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 417.0,
+   "fosil_mw": 1274.9
+  },
+  {
+   "tahun": 2014,
+   "bayu_mw": 481.3,
+   "surya_mw": 3.7,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 417.6,
+   "fosil_mw": 1274.9
+  },
+  {
+   "tahun": 2015,
+   "bayu_mw": 856.8,
+   "surya_mw": 64.5,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 427.6,
+   "fosil_mw": 1101.7
+  },
+  {
+   "tahun": 2016,
+   "bayu_mw": 1211.5,
+   "surya_mw": 89.0,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 427.6,
+   "fosil_mw": 646.7
+  },
+  {
+   "tahun": 2017,
+   "bayu_mw": 1513.2,
+   "surya_mw": 242.7,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 416.1,
+   "fosil_mw": 826.7
+  },
+  {
+   "tahun": 2018,
+   "bayu_mw": 1513.2,
+   "surya_mw": 248.4,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 416.1,
+   "fosil_mw": 1186.7
+  },
+  {
+   "tahun": 2019,
+   "bayu_mw": 1516.5,
+   "surya_mw": 253.6,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 416.2,
+   "fosil_mw": 1176.7
+  },
+  {
+   "tahun": 2020,
+   "bayu_mw": 1516.3,
+   "surya_mw": 257.9,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 416.2,
+   "fosil_mw": 1176.7
+  },
+  {
+   "tahun": 2021,
+   "bayu_mw": 1516.3,
+   "surya_mw": 266.5,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 416.3,
+   "fosil_mw": 1176.7
+  },
+  {
+   "tahun": 2022,
+   "bayu_mw": 1516.3,
+   "surya_mw": 280.5,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 417.1,
+   "fosil_mw": 1176.7
+  },
+  {
+   "tahun": 2023,
+   "bayu_mw": 1516.3,
+   "surya_mw": 300.7,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 731.1,
+   "fosil_mw": 1176.7
+  },
+  {
+   "tahun": 2024,
+   "bayu_mw": 1516.3,
+   "surya_mw": 336.3,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 731.1,
+   "fosil_mw": 1176.7
+  },
+  {
+   "tahun": 2025,
+   "bayu_mw": 1516.3,
+   "surya_mw": 344.5,
+   "hidro_mw": 1538.0,
+   "biomassa_mw": 731.1,
+   "fosil_mw": 1176.7
+  }
+ ],
+ "linimasa": [
+  {
+   "tahun": 2005,
+   "isi": {
+    "id": "Penyusunan kebijakan energi jangka panjang 2005 sampai 2030 dimulai di bawah pemerintahan baru.",
+    "en": "Work on the 2005 to 2030 long-term energy policy begins under a new government."
+   },
+   "jenis": "politik",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2006,
+   "isi": {
+    "id": "Keputusan 77/006 membuka lelang pertama: masing-masing 20 MW bayu, biomassa, dan hidro mini.",
+    "en": "Decree 77/006 opens the first auction: 20 MW each of wind, biomass and mini-hydro."
+   },
+   "jenis": "lelang",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2008,
+   "isi": {
+    "id": "Kekeringan dan krisis pasokan. Méndez diangkat memimpin urusan energi.",
+    "en": "Drought and supply crisis. Méndez is appointed to lead energy."
+   },
+   "jenis": "politik",
+   "sumber": [
+    "u6"
+   ]
+  },
+  {
+   "tahun": 2008,
+   "isi": {
+    "id": "Pemerintah menyetujui Kebijakan Energi 2005 sampai 2030.",
+    "en": "The government approves the 2005 to 2030 Energy Policy."
+   },
+   "jenis": "aturan",
+   "sumber": [
+    "u17",
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2009,
+   "isi": {
+    "id": "Keputusan 403/009 melelang 150 MW bayu dengan kandungan lokal minimal 20%.",
+    "en": "Decree 403/009 auctions 150 MW of wind with at least 20% local content."
+   },
+   "jenis": "lelang",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2009,
+   "isi": {
+    "id": "Undang-undang panas surya 18585 disahkan.",
+    "en": "Solar thermal law 18585 is passed."
+   },
+   "jenis": "aturan",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2010,
+   "isi": {
+    "id": "Komisi semua partai di parlemen menyetujui kebijakan energi.",
+    "en": "A commission of all parliamentary parties endorses the energy policy."
+   },
+   "jenis": "politik",
+   "sumber": [
+    "u17"
+   ]
+  },
+  {
+   "tahun": 2010,
+   "isi": {
+    "id": "Aturan pembangkit mikro dengan meter neto dan tarif khusus biomassa terbit.",
+    "en": "Net-metered microgeneration and a biomass feed-in tariff are enacted."
+   },
+   "jenis": "aturan",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2011,
+   "isi": {
+    "id": "Lelang bayu kedua dan keputusan lanjutan: kontrak pada harga USD 63,5 per MWh diperluas ke peserta lain.",
+    "en": "The second wind auction and a follow-up decree extend USD 63.5 per MWh contracts to more bidders."
+   },
+   "jenis": "lelang",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2012,
+   "isi": {
+    "id": "Tahun kering: biaya memasok listrik mencapai rekor sekitar USD 1,4 miliar.",
+    "en": "Dry year: the cost of supplying power hits a record of about USD 1.4 billion."
+   },
+   "jenis": "hasil",
+   "sumber": [
+    "u19"
+   ]
+  },
+  {
+   "tahun": 2013,
+   "isi": {
+    "id": "Lelang surya fotovoltaik lewat Keputusan 133/013.",
+    "en": "Solar PV auction under Decree 133/013."
+   },
+   "jenis": "lelang",
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "tahun": 2013,
+   "isi": {
+    "id": "UTE membeli asuransi cuaca dan harga minyak USD 450 juta melalui World Bank.",
+    "en": "UTE buys a USD 450 million weather and oil price insurance through the World Bank."
+   },
+   "jenis": "pendanaan",
+   "sumber": [
+    "u19"
+   ]
+  },
+  {
+   "tahun": 2015,
+   "isi": {
+    "id": "Penawaran umum sertifikat perwalian taman bayu Pampa: warga dan investor lembaga ikut mendanai, permintaan lebih dari enam kali penawaran.",
+    "en": "Public offering for the Pampa wind farm: households and institutions invest, demand more than six times supply."
+   },
+   "jenis": "pendanaan",
+   "sumber": [
+    "u27"
+   ]
+  },
+  {
+   "tahun": 2017,
+   "isi": {
+    "id": "Bayu memasok 26,3% listrik dan porsi terbarukan 98,3%.",
+    "en": "Wind supplies 26.3% of power and the renewable share is 98.3%."
+   },
+   "jenis": "hasil",
+   "sumber": [
+    "u9"
+   ]
+  },
+  {
+   "tahun": 2019,
+   "isi": {
+    "id": "Ekspor listrik melampaui 3.000 GWh, terutama ke Argentina.",
+    "en": "Electricity exports exceed 3,000 GWh, mostly to Argentina."
+   },
+   "jenis": "jaringan",
+   "sumber": [
+    "u21"
+   ]
+  },
+  {
+   "tahun": 2023,
+   "isi": {
+    "id": "Kekeringan berat: impor listrik 1.398 GWh, laba UTE turun.",
+    "en": "Severe drought: 1,398 GWh of power imports and lower UTE profit."
+   },
+   "jenis": "hasil",
+   "sumber": [
+    "u18"
+   ]
+  },
+  {
+   "tahun": 2024,
+   "isi": {
+    "id": "Listrik terbarukan 99%; residu biomassa melampaui minyak dalam konsumsi energi akhir.",
+    "en": "Electricity is 99% renewable; biomass residues overtake oil products in final consumption."
+   },
+   "jenis": "hasil",
+   "sumber": [
+    "u16"
+   ]
+  },
+  {
+   "tahun": 2025,
+   "isi": {
+    "id": "Konsumsi listrik transportasi naik tiga kali lipat, tetapi masih kurang dari 1% listrik jaringan.",
+    "en": "Transport electricity use triples but remains under 1% of grid power."
+   },
+   "jenis": "hasil",
+   "sumber": [
+    "u14",
+    "u15"
+   ]
+  }
+ ],
+ "kunci": [
+  {
+   "nama": {
+    "id": "Kesepakatan lintas partai",
+    "en": "Cross-party agreement"
+   },
+   "isi": {
+    "id": "Kebijakan dijadikan kebijakan negara sehingga tidak berubah saat pemerintah berganti.",
+    "en": "The policy became state policy so it survived changes of government."
+   },
+   "bukti": {
+    "id": "Komisi semua partai parlemen menyetujuinya pada 2010.",
+    "en": "A commission of all parliamentary parties endorsed it in 2010."
+   },
+   "sumber": [
+    "u17",
+    "u8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perencanaan jangka panjang",
+    "en": "Long-term planning"
+   },
+   "isi": {
+    "id": "Sasaran pendek, menengah, dan panjang sampai 2030, lalu ekspansi dihitung dengan model yang juga mensimulasikan operasi.",
+    "en": "Short, medium and long-term targets to 2030, with expansion computed by a model that also simulates operation."
+   },
+   "bukti": {
+    "id": "Sasaran 2015, 2020, 2030 dalam kebijakan resmi; Méndez menjelaskan model stokastiknya.",
+    "en": "Targets for 2015, 2020 and 2030 in official policy; Méndez describes the stochastic model."
+   },
+   "sumber": [
+    "u17",
+    "u3"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perusahaan listrik negara sebagai pembeli dan pemilik jaringan",
+    "en": "State utility as buyer and grid owner"
+   },
+   "isi": {
+    "id": "UTE melelang, membeli, dan memegang transmisi, sambil ikut membangun beberapa taman bayu sendiri.",
+    "en": "UTE ran auctions, bought the power, held transmission and built some wind farms itself."
+   },
+   "bukti": {
+    "id": "IRENA mencatat UTE sebagai pemberi kontrak dan penyedia akses jaringan.",
+    "en": "IRENA records UTE as contract offtaker and grid access provider."
+   },
+   "sumber": [
+    "u4",
+    "u6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lelang kompetitif dengan kontrak 20 tahun",
+    "en": "Competitive auctions with 20-year contracts"
+   },
+   "isi": {
+    "id": "Investor bersaing sekali untuk kontrak panjang berdolar, sehingga risiko dan biaya modal turun.",
+    "en": "Investors compete once for long dollar contracts, lowering risk and the cost of capital."
+   },
+   "bukti": {
+    "id": "Harga bayu rata-rata USD 63,5 per MWh pada 2011; minat jauh melebihi target.",
+    "en": "Wind averaged USD 63.5 per MWh in 2011; interest far exceeded the target."
+   },
+   "sumber": [
+    "u4",
+    "u3",
+    "u6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kapasitas cadangan tetap dibayar",
+    "en": "Backup capacity kept and paid for"
+   },
+   "isi": {
+    "id": "Pembangkit termal dipertahankan siaga sebagai asuransi tahun kering, bukan untuk dipakai rutin.",
+    "en": "Thermal plants stay on standby as dry-year insurance rather than for routine use."
+   },
+   "bukti": {
+    "id": "Méndez menyamakannya dengan asuransi; kapasitas fosil 2025 masih 1177 MW.",
+    "en": "Méndez likens it to insurance; fossil capacity was still 1177 MW in 2025."
+   },
+   "sumber": [
+    "u3",
+    "u10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Tenaga air sebagai penyeimbang",
+    "en": "Hydro as balancer"
+   },
+   "isi": {
+    "id": "Waduk menahan air saat angin dan matahari cukup, lalu mengisi celahnya.",
+    "en": "Reservoirs hold water when wind and sun are enough, then fill the gaps."
+   },
+   "bukti": {
+    "id": "1.538 MW hidro mengimbangi sekitar 1.800 MW bayu dan surya.",
+    "en": "1,538 MW of hydro balances about 1,800 MW of wind and solar."
+   },
+   "sumber": [
+    "u2",
+    "u10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Interkoneksi dengan tetangga",
+    "en": "Interconnection with neighbours"
+   },
+   "isi": {
+    "id": "Kelebihan listrik bisa dijual dan kekurangan bisa dibeli dari Argentina dan Brasil.",
+    "en": "Surplus can be sold and shortfalls bought from Argentina and Brazil."
+   },
+   "bukti": {
+    "id": "Sekitar 2.000 MW ke Argentina dan 570 MW ke Brasil.",
+    "en": "About 2,000 MW to Argentina and 570 MW to Brazil."
+   },
+   "sumber": [
+    "u5"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Narasi manfaat dan kedaulatan",
+    "en": "A narrative of benefit and sovereignty"
+   },
+   "isi": {
+    "id": "Alasan yang dikedepankan adalah listrik murah, stabil, dari sumber sendiri, dan lapangan kerja, bukan hanya iklim.",
+    "en": "The case rested on cheap, stable, domestic power and jobs, not climate alone."
+   },
+   "bukti": {
+    "id": "SOAS menilai narasi ini memungkinkan dukungan luas.",
+    "en": "SOAS finds this narrative enabled broad support."
+   },
+   "sumber": [
+    "u6",
+    "u3"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kerja sama universitas",
+    "en": "University collaboration"
+   },
+   "isi": {
+    "id": "Peta angin, model operasi, dan proyek percontohan dikerjakan bersama Universidad de la República.",
+    "en": "Wind mapping, operating models and pilots were done with Universidad de la República."
+   },
+   "bukti": {
+    "id": "Peta angin nasional disusun MIEM dan Fakultas Teknik pada 2009.",
+    "en": "The national wind map was built by MIEM and the Engineering Faculty in 2009."
+   },
+   "sumber": [
+    "u21",
+    "u6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Keterlibatan pekerja, petani, dan industri lokal",
+    "en": "Workers, farmers and local industry brought in"
+   },
+   "isi": {
+    "id": "Serikat pekerja diajak berunding, peternak mendapat sewa lahan, lelang mensyaratkan kandungan dan tenaga lokal.",
+    "en": "Unions were consulted, farmers earned land rent and auctions required local content and staff."
+   },
+   "bukti": {
+    "id": "Pensiun dini dan pelatihan ulang; kandungan lokal minimal 20%.",
+    "en": "Early retirement and retraining; at least 20% local content."
+   },
+   "sumber": [
+    "u6",
+    "u4"
+   ]
+  }
+ ],
+ "biaya": [
+  {
+   "label": {
+    "id": "Investasi dalam sekitar empat tahun (angka Méndez)",
+    "en": "Investment in about four years (Méndez's figure)"
+   },
+   "nilai": 6,
+   "satuan": {
+    "id": "miliar USD",
+    "en": "billion USD"
+   },
+   "tahun": "awal 2010-an",
+   "sumber": [
+    "u3"
+   ]
+  },
+  {
+   "label": {
+    "id": "Investasi itu sebagai porsi PDB (angka Méndez)",
+    "en": "That investment as a share of GDP (Méndez's figure)"
+   },
+   "nilai": 12,
+   "satuan": {
+    "id": "persen PDB, kumulatif",
+    "en": "percent of GDP, cumulative"
+   },
+   "tahun": "awal 2010-an",
+   "sumber": [
+    "u3"
+   ]
+  },
+  {
+   "label": {
+    "id": "Investasi publik dan swasta sejak 2010, lebih dari (angka badan promosi investasi)",
+    "en": "Public and private investment since 2010, more than (investment promotion agency)"
+   },
+   "nilai": 8,
+   "satuan": {
+    "id": "miliar USD",
+    "en": "billion USD"
+   },
+   "tahun": "2010 sampai 2023",
+   "sumber": [
+    "u20",
+    "u21"
+   ]
+  },
+  {
+   "label": {
+    "id": "Penurunan biaya pembangkitan, sekitar (klaim Méndez dan rekan)",
+    "en": "Fall in generation cost, about (claim by Méndez and colleagues)"
+   },
+   "nilai": 50,
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "tahun": "sesudah transisi",
+   "sumber": [
+    "u1",
+    "u3"
+   ]
+  },
+  {
+   "label": {
+    "id": "Biaya produksi rata-rata listrik sekarang (klaim Méndez)",
+    "en": "Average production cost of power today (Méndez's claim)"
+   },
+   "nilai": 50,
+   "satuan": {
+    "id": "USD per MWh",
+    "en": "USD per MWh"
+   },
+   "tahun": 2026,
+   "sumber": [
+    "u3"
+   ]
+  },
+  {
+   "label": {
+    "id": "Biaya memasok permintaan pada tahun kering sebelum transisi selesai",
+    "en": "Cost of supplying demand in a dry year before the transition was complete"
+   },
+   "nilai": 1400,
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD"
+   },
+   "tahun": 2012,
+   "sumber": [
+    "u19"
+   ]
+  },
+  {
+   "label": {
+    "id": "Penghematan biaya UTE per tahun berkat kontrak beli (klaim Méndez, dibantah pengkritik)",
+    "en": "UTE annual cost saving from the purchase contracts (Méndez's claim, disputed)"
+   },
+   "nilai": 500,
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD"
+   },
+   "tahun": 2024,
+   "sumber": [
+    "u23"
+   ],
+   "id": "hemat_pendukung"
+  },
+  {
+   "label": {
+    "id": "Harga rata-rata lelang bayu",
+    "en": "Average wind auction price"
+   },
+   "nilai": 63.5,
+   "satuan": {
+    "id": "USD per MWh",
+    "en": "USD per MWh"
+   },
+   "tahun": 2011,
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga kontrak surya kelompok besar, batas atas",
+    "en": "Large-tranche solar contract price, upper value"
+   },
+   "nilai": 91.5,
+   "satuan": {
+    "id": "USD per MWh",
+    "en": "USD per MWh"
+   },
+   "tahun": 2013,
+   "sumber": [
+    "u4"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga rata-rata yang dibayar ke pembangkit bayu swasta",
+    "en": "Average paid to private wind generators"
+   },
+   "nilai": 67,
+   "satuan": {
+    "id": "USD per MWh",
+    "en": "USD per MWh"
+   },
+   "tahun": 2021,
+   "sumber": [
+    "u23"
+   ]
+  },
+  {
+   "label": {
+    "id": "Investasi taman bayu Pampa (140 MW)",
+    "en": "Pampa wind farm investment (140 MW)"
+   },
+   "nilai": 320,
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD"
+   },
+   "tahun": 2016,
+   "sumber": [
+    "u27"
+   ]
+  },
+  {
+   "label": {
+    "id": "Kerugian dari kontrak menurut pengkritik, per tahun",
+    "en": "Annual loss from the contracts according to a critic"
+   },
+   "nilai": 237,
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD"
+   },
+   "tahun": 2024,
+   "sumber": [
+    "u23"
+   ],
+   "id": "hemat_pengkritik"
+  }
+ ],
+ "kerja": [
+  {
+   "label": {
+    "id": "Pekerjaan tercipta selama transisi (angka yang dikutip Méndez dan banyak ulasan, metode tidak ditemukan)",
+    "en": "Jobs created during the transition (cited by Méndez and many reviews, method not found)"
+   },
+   "nilai": 50000,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": "kumulatif",
+   "sumber": [
+    "u2",
+    "u8"
+   ],
+   "id": "kerja_pendukung"
+  },
+  {
+   "label": {
+    "id": "Pekerjaan di sektor energi terbarukan termasuk bahan bakar nabati (estimasi resmi, jauh lebih kecil)",
+    "en": "Jobs in renewable energy including biofuels (official estimate, far smaller)"
+   },
+   "nilai": 4231,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": 2020,
+   "sumber": [
+    "u26"
+   ],
+   "id": "kerja_pengkritik"
+  },
+  {
+   "label": {
+    "id": "Satu taman bayu 25 sampai 30 turbin: pekerjaan konstruksi selama 9 bulan",
+    "en": "One 25 to 30 turbine wind farm: construction jobs over 9 months"
+   },
+   "nilai": 85,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": null,
+   "sumber": [
+    "u26"
+   ]
+  },
+  {
+   "label": {
+    "id": "Satu taman bayu 25 sampai 30 turbin: pekerjaan tetap",
+    "en": "One 25 to 30 turbine wind farm: permanent jobs"
+   },
+   "nilai": 13,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": null,
+   "sumber": [
+    "u26"
+   ]
+  },
+  {
+   "label": {
+    "id": "Taman surya 50 MW: pekerjaan konstruksi selama 5,5 bulan",
+    "en": "50 MW solar park: construction jobs over 5.5 months"
+   },
+   "nilai": 85,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": null,
+   "sumber": [
+    "u26"
+   ]
+  },
+  {
+   "label": {
+    "id": "Taman surya 50 MW: pekerjaan tetap",
+    "en": "50 MW solar park: permanent jobs"
+   },
+   "nilai": 13,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": null,
+   "sumber": [
+    "u26"
+   ]
+  },
+  {
+   "label": {
+    "id": "Pembangkit biomassa 10 MW: pekerjaan tetap",
+    "en": "10 MW biomass plant: permanent jobs"
+   },
+   "nilai": 35,
+   "satuan": {
+    "id": "pekerjaan",
+    "en": "jobs"
+   },
+   "tahun": null,
+   "sumber": [
+    "u26"
+   ]
+  }
+ ],
+ "pendanaan": [
+  {
+   "sumber_dana": {
+    "id": "Pengembang swasta, lokal dan asing",
+    "en": "Private developers, local and foreign"
+   },
+   "porsi": {
+    "id": "Sekitar USD 4 miliar dari sekitar USD 7 miliar (menurut mantan manajer UTE); pada kapasitas bayu UTE ikut memiliki 35%",
+    "en": "About USD 4 billion of about USD 7 billion (per a former UTE manager); UTE holds a 35% share of wind"
+   },
+   "cara": {
+    "id": "Membangun dan membiayai sendiri, dibayar lewat kontrak beli sampai 20 tahun dalam dolar.",
+    "en": "Build and finance, paid through purchase contracts of up to 20 years in dollars."
+   },
+   "sumber": [
+    "u23",
+    "u7",
+    "u4"
+   ]
+  },
+  {
+   "sumber_dana": {
+    "id": "UTE (perusahaan listrik negara)",
+    "en": "UTE (state utility)"
+   },
+   "porsi": {
+    "id": "Sekitar 35% kepemilikan bayu lewat berbagai skema",
+    "en": "About 35% of wind through various schemes"
+   },
+   "cara": {
+    "id": "Investasi sendiri, perwalian, sewa guna, dan usaha patungan; juga transmisi dan distribusi.",
+    "en": "Own investment, trusts, leasing and joint companies; also transmission and distribution."
+   },
+   "sumber": [
+    "u7",
+    "u21"
+   ]
+  },
+  {
+   "sumber_dana": {
+    "id": "Penabung kecil, investor lembaga, dan bursa",
+    "en": "Small savers, institutions and the stock exchange"
+   },
+   "porsi": {
+    "id": "Porsi nasional tidak ditemukan; pada Pampa dibuka USD 15 juta untuk penabung kecil",
+    "en": "National share not found; Pampa opened USD 15 million to small savers"
+   },
+   "cara": {
+    "id": "Sertifikat perwalian taman bayu UTE dijual ke publik.",
+    "en": "Trust certificates in UTE wind farms sold to the public."
+   },
+   "sumber": [
+    "u27"
+   ]
+  },
+  {
+   "sumber_dana": {
+    "id": "Bank pembangunan multilateral",
+    "en": "Multilateral development banks"
+   },
+   "porsi": {
+    "id": "Porsi tidak ditemukan",
+    "en": "Share not found"
+   },
+   "cara": {
+    "id": "Pembiayaan proyek dari IDB, CAF, dan World Bank.",
+    "en": "Project finance from IDB, CAF and the World Bank."
+   },
+   "sumber": [
+    "u21"
+   ]
+  },
+  {
+   "sumber_dana": {
+    "id": "Insentif pajak negara",
+    "en": "State tax incentives"
+   },
+   "porsi": {
+    "id": "Keringanan pajak penghasilan usaha USD 633 juta atas investasi taman bayu USD 1.175 juta, rata-rata selama 12 tahun",
+    "en": "USD 633 million in business income tax relief on USD 1,175 million of wind farm investment, over an average of 12 years"
+   },
+   "cara": {
+    "id": "Pembebasan pajak penghasilan usaha, pajak kekayaan, bea impor, dan pajak pertambahan nilai lewat undang-undang promosi investasi.",
+    "en": "Exemption from business income tax, wealth tax, import duties and VAT under the investment promotion law."
+   },
+   "sumber": [
+    "u7"
+   ]
+  },
+  {
+   "sumber_dana": {
+    "id": "Pengelolaan risiko",
+    "en": "Risk management"
+   },
+   "porsi": {
+    "id": "USD 450 juta pertanggungan, 18 bulan",
+    "en": "USD 450 million cover, 18 months"
+   },
+   "cara": {
+    "id": "Asuransi cuaca dan harga minyak, dana stabilisasi USD 150 juta, dan kredit siaga.",
+    "en": "Weather and oil price insurance, a USD 150 million stabilisation fund and contingent credit."
+   },
+   "sumber": [
+    "u19"
+   ]
+  }
+ ],
+ "sosial": [
+  {
+   "isi": {
+    "id": "Serikat pekerja dan pusat serikat nasional dilibatkan; pekerja terdampak ditangani dengan pensiun dini dan pelatihan ulang.",
+    "en": "The energy union and national trade union centre were involved; affected workers got early retirement and retraining."
+   },
+   "sumber": [
+    "u6"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Peternak tetap memakai lahan untuk ternak sambil mendapat pendapatan dari turbin.",
+    "en": "Farmers kept grazing their land while earning from turbines."
+   },
+   "sumber": [
+    "u6"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Serikat pekerja UTE menolak peran swasta yang besar dan menilai tarif rumah tangga tidak adil dibanding tarif usaha.",
+    "en": "UTE's union opposed the large private role and called household tariffs unfair compared with business tariffs."
+   },
+   "sumber": [
+    "u22",
+    "u7"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Akses listrik hampir universal, 99,8% rumah tangga.",
+    "en": "Electricity access is near universal at 99.8% of households."
+   },
+   "sumber": [
+    "u21"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Tersedia pendidikan energi terbarukan dari sekolah teknik sampai doktor, tetapi peminat beberapa program sedikit.",
+    "en": "Renewable energy training exists from technical school to doctorate, though some programmes draw few students."
+   },
+   "sumber": [
+    "u26"
+   ]
+  }
+ ],
+ "masalah": [
+  {
+   "isi": {
+    "id": "Tagihan rumah tangga masih dikeluhkan mahal. Penghematan biaya pembangkitan tidak seluruhnya diteruskan; sebagian dipakai negara sebagai pendapatan.",
+    "en": "Household bills are still seen as expensive. Generation savings were not fully passed on; the state keeps part as revenue."
+   },
+   "sumber": [
+    "u22",
+    "u28",
+    "u3",
+    "u7"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Kontrak 20 tahun mengunci harga yang kini di atas harga teknologi baru. Pengkritik menghitung kerugian sekitar USD 237 juta per tahun; pembela menyebut hitungan itu mengabaikan biaya termal yang dihindari.",
+    "en": "20-year contracts lock in prices now above new technology costs. A critic puts the loss at about USD 237 million a year; defenders say this ignores avoided thermal costs."
+   },
+   "sumber": [
+    "u23",
+    "u24",
+    "u6"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Kelebihan pasokan: UTE wajib membayar produksi walau tidak diperlukan, dan ADME memperkirakan 233 GWh terbuang pada November 2025 sampai April 2026.",
+    "en": "Surplus: UTE must pay for output even when not needed, and ADME projected 233 GWh spilled from November 2025 to April 2026."
+   },
+   "sumber": [
+    "u25",
+    "u23",
+    "u5"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Kekeringan masih terasa. Pada 2023 impor naik menjadi 1.398 GWh dan laba UTE turun dari USD 162 juta menjadi USD 108 juta.",
+    "en": "Drought still bites. In 2023 imports rose to 1,398 GWh and UTE profit fell from USD 162 million to USD 108 million."
+   },
+   "sumber": [
+    "u18"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Transportasi hampir seluruhnya masih memakai bahan bakar fosil, dan listrik hanya sekitar seperlima konsumsi energi akhir.",
+    "en": "Transport still runs almost entirely on fossil fuels, and electricity is only about a fifth of final energy use."
+   },
+   "sumber": [
+    "u13",
+    "u12"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Pekerjaan tetap di pembangkit bayu dan surya sedikit; lonjakan hanya saat konstruksi.",
+    "en": "Permanent jobs in wind and solar are few; the surge is only during construction."
+   },
+   "sumber": [
+    "u26"
+   ]
+  },
+  {
+   "isi": {
+    "id": "Tahap kedua (transportasi, industri, hidrogen hijau) masih banyak berupa rencana dan menghadapi hambatan pembiayaan serta aturan.",
+    "en": "The second transition (transport, industry, green hydrogen) is still largely planned and faces finance and regulatory barriers."
+   },
+   "sumber": [
+    "u26",
+    "u15"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Teks penuh CEPR DP21952 tidak dibaca: laman penerbit menolak akses otomatis. Yang dipakai hanya abstrak di EconPapers.",
+   "en": "Full text of CEPR DP21952 was not read: the publisher page blocked automated access. Only the EconPapers abstract was used."
+  },
+  {
+   "id": "Artikel Corrêa, Uriona Maldonado, dan Vaz di Energy Policy 161 (2022), DOI 10.1016/j.enpol.2021.112758, berbayar dan abstraknya tidak diperoleh. Bukan karya Méndez.",
+   "en": "The Corrêa, Uriona Maldonado and Vaz article in Energy Policy 161 (2022) is paywalled and no abstract was retrieved. It is not by Méndez."
+  },
+  {
+   "id": "Tidak ditemukan artikel jurnal bermitra bebestari karya Méndez tentang Uruguay. Laporan Méndez 2008 di ANII tidak dapat dibuka.",
+   "en": "No peer-reviewed journal article by Méndez on Uruguay was found. His 2008 report at ANII could not be opened."
+  },
+  {
+   "id": "Angka 50.000 pekerjaan tidak ditemukan metodenya dan jauh berbeda dari estimasi resmi 4.231 (cakupan berbeda: kumulatif termasuk tidak langsung atau bukan, tidak jelas).",
+   "en": "No method was found for the 50,000 jobs figure, which differs widely from the official 4,231; the scopes are unclear."
+  },
+  {
+   "id": "Angka investasi berbeda antarsumber: 6, 7, dan lebih dari 8 miliar USD, dengan periode dan cakupan berbeda. Porsi resmi tiap sumber dana tidak ditemukan.",
+   "en": "Investment figures differ across sources (6, 7 and over 8 billion USD) with different periods and scope. No official split by funding source was found."
+  },
+  {
+   "id": "Deret resmi biaya pembangkitan tahunan sebelum dan sesudah tidak diperoleh; penurunan separuh adalah klaim penulis, OLADE menyebut lebih dari 40%.",
+   "en": "No official annual series of generation cost before and after was obtained; the halving is the authors' claim, OLADE says over 40%."
+  },
+  {
+   "id": "Bauran dan kapasitas memakai data MIEM, bukan Ember. Impor adalah impor bruto (bukan neto) dibagi pembangkitan, dikonversi dari ktoe (1 ktoe = 11,63 GWh), sehingga tidak termasuk dalam jumlah 100%. Ember berbeda cukup jauh untuk hidro 2023 sampai 2025.",
+   "en": "Mix and capacity use MIEM data, not Ember. Imports are gross imports divided by generation, converted from ktoe (1 ktoe = 11.63 GWh), so they sit outside the 100% total. Ember differs considerably for hydro in 2023 to 2025."
+  },
+  {
+   "id": "Angka 2025 dapat direvisi; rilis Maret 2026 bersifat preliminer.",
+   "en": "2025 figures may be revised; the March 2026 release is preliminary."
+  },
+  {
+   "id": "Teks asli Kesepakatan Multipartai 2010 tidak dibaca; hanya ringkasan di laman MIEM. Perbandingan tarif rumah tangga resmi dengan negara tetangga tidak diperoleh.",
+   "en": "The 2010 multiparty agreement text was not read, only MIEM's summary. No official household tariff comparison with neighbours was obtained."
+  }
+ ],
+ "sumber": {
+  "u1": {
+   "judul": "A Proposal for Enabling and Operating Power Systems with High Shares of Renewable Energy (abstrak, CEPR DP21952)",
+   "penerbit": "CEPR, dibaca lewat EconPapers",
+   "tahun": 2026,
+   "tanggal": "2026-09",
+   "url": "https://econpapers.repec.org/paper/cprceprdp/21952.htm"
+  },
+  "u2": {
+   "judul": "Estrategia para una América Latina y el Caribe más renovable",
+   "penerbit": "OLADE dengan Asociación Ivy",
+   "tahun": 2023,
+   "tanggal": "2023-02",
+   "url": "https://www.olacde.org/wp-content/uploads/2023/03/Estrategia-para-una-America-Latina-y-el-Caibe-mas-renovable_VF.pdf"
+  },
+  "u3": {
+   "judul": "Volts: wawancara dengan Ramón Méndez Galain (transkrip)",
+   "penerbit": "Volts",
+   "tahun": 2026,
+   "tanggal": "2026-08-19",
+   "url": "https://www.volts.wtf/p/he-helped-uruguay-decarbonize-can"
+  },
+  "u4": {
+   "judul": "Renewable Energy Policy Brief: Uruguay",
+   "penerbit": "IRENA",
+   "tahun": 2015,
+   "tanggal": "2015-06",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2015/IRENA_RE_Latin_America_Policies/IRENA_RE_Latin_America_Policies_2015_Country_Uruguay.pdf"
+  },
+  "u5": {
+   "judul": "Uruguay power system flexibility assessment: IRENA FlexTool case study",
+   "penerbit": "IRENA",
+   "tahun": 2018,
+   "tanggal": "2018-11",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2018/Nov/IRENA_Flextool_Uruguay_2018.pdf"
+  },
+  "u6": {
+   "judul": "From crisis to energy security: how Uruguay built national backing for its renewable energy revolution",
+   "penerbit": "SOAS University of London",
+   "tahun": 2025,
+   "tanggal": "2025-07",
+   "url": "https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20case%20study%20Uruguay%20renewables.pdf"
+  },
+  "u7": {
+   "judul": "Energy transition in Uruguay: market dominance or public-social power?",
+   "penerbit": "Ambiente & Sociedade (SciELO)",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://www.scielo.br/j/asoc/a/gWFhM8MKKfStnC57zkLtSGd/?lang=en"
+  },
+  "u8": {
+   "judul": "Uruguay's Transition to Renewable Electricity",
+   "penerbit": "Energy and Climate Partnership of the Americas",
+   "tahun": 2023,
+   "tanggal": "2023-11-22",
+   "url": "https://ecpamericas.org/newsletters/uruguays-transition-to-renewable-electricity/"
+  },
+  "u9": {
+   "judul": "BEN: Generación de electricidad por fuente",
+   "penerbit": "MIEM Uruguay (Catálogo de Datos Abiertos)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://catalogodatos.gub.uy/dataset/miem-generacion-de-electricidad-por-fuente"
+  },
+  "u10": {
+   "judul": "BEN: Potencia instalada por fuente",
+   "penerbit": "MIEM Uruguay (Catálogo de Datos Abiertos)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://catalogodatos.gub.uy/dataset/miem-potencia-instalada-por-fuente"
+  },
+  "u11": {
+   "judul": "BEN: Abastecimiento de energía por fuente",
+   "penerbit": "MIEM Uruguay (Catálogo de Datos Abiertos)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://catalogodatos.gub.uy/dataset/miem-abastecimiento-de-energia-por-fuente"
+  },
+  "u12": {
+   "judul": "BEN: Consumo final energético por fuente",
+   "penerbit": "MIEM Uruguay (Catálogo de Datos Abiertos)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://catalogodatos.gub.uy/dataset/miem-consumo-final-energetico-por-fuente"
+  },
+  "u13": {
+   "judul": "BEN: Consumo sector transporte por fuente",
+   "penerbit": "MIEM Uruguay (Catálogo de Datos Abiertos)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://catalogodatos.gub.uy/dataset/miem-ben-consumo-sector-transporte-por-fuente"
+  },
+  "u14": {
+   "judul": "Uruguay continúa reduciendo la participación de fuentes fósiles en la matriz primaria (Balance Preliminar 2025)",
+   "penerbit": "MIEM Uruguay",
+   "tahun": 2026,
+   "tanggal": "2026-03-27",
+   "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/uruguay-continua-reduciendo-participacion-fuentes-fosiles-matriz-primaria"
+  },
+  "u15": {
+   "judul": "El consumo de electricidad en el transporte superó por primera vez al del conjunto de las industrias del cuero y textil",
+   "penerbit": "MIEM Uruguay",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/consumo-electricidad-transporte-supero-primera-vez-del-conjunto-industrias"
+  },
+  "u16": {
+   "judul": "Industria presentó Balance Energético Nacional 2024",
+   "penerbit": "Presidencia de Uruguay",
+   "tahun": 2025,
+   "tanggal": "2025-08-22",
+   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/industria-presento-balance-energetico-nacional-2024"
+  },
+  "u17": {
+   "judul": "Política energética",
+   "penerbit": "MIEM Uruguay",
+   "tahun": 2025,
+   "tanggal": "2025-06-06",
+   "url": "https://www.gub.uy/ministerio-industria-energia-mineria/politicas-y-gestion/politica-energetica"
+  },
+  "u18": {
+   "judul": "Memoria anual 2023",
+   "penerbit": "UTE",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.ute.com.uy/sites/default/files/memorias/Memoria%20anual%202023.pdf"
+  },
+  "u19": {
+   "judul": "Uruguay weather derivative (ringkasan transaksi asuransi cuaca dan harga minyak UTE)",
+   "penerbit": "World Bank",
+   "tahun": 2015,
+   "tanggal": null,
+   "url": "https://documents1.worldbank.org/curated/en/510901468142790487/pdf/93908-Uruguay-Weather-Derivative-2015.pdf"
+  },
+  "u20": {
+   "judul": "Renewable Energies in Uruguay",
+   "penerbit": "Uruguay XXI",
+   "tahun": 2023,
+   "tanggal": "2023-11",
+   "url": "https://kcciglobalsquare.net/api/download/8387"
+  },
+  "u21": {
+   "judul": "Renewable Energies in Uruguay (edisi data 2019)",
+   "penerbit": "Uruguay XXI",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://www.uruguayxxi.gub.uy/uploads/informacion/29a569e6547662d108368a8ec0e57eae2dd1bbb1.pdf"
+  },
+  "u22": {
+   "judul": "Going for Green: Uruguay's Renewable Energy Revolution",
+   "penerbit": "The Nation",
+   "tahun": 2025,
+   "tanggal": "2025-03-13",
+   "url": "https://www.thenation.com/article/world/uruguay-renewable-energy-revolution/"
+  },
+  "u23": {
+   "judul": "El modelo de generación eólica: ¿buen o mal negocio?",
+   "penerbit": "la diaria (Verifica)",
+   "tahun": 2024,
+   "tanggal": "2024-07-09",
+   "url": "https://ladiaria.com.uy/verifica/articulo/2024/7/el-modelo-de-generacion-eolica-buen-o-mal-negocio/"
+  },
+  "u24": {
+   "judul": "Usuarios de UTE pagarán US$ 5000 millones en sobrecostos y excedentes por contratos con privados",
+   "penerbit": "La Mañana",
+   "tahun": 2023,
+   "tanggal": "2023-05-10",
+   "url": "https://www.xn--lamaana-7za.uy/politica/usuarios-de-ute-pagaran-us-5-mil-millones-en-sobrecostos-y-excedentes-por-contratos-con-privados/"
+  },
+  "u25": {
+   "judul": "Programación Estacional Noviembre 2025 a Abril 2026",
+   "penerbit": "ADME",
+   "tahun": 2025,
+   "tanggal": "2025-11-14",
+   "url": "https://adme.com.uy/db-docs/Docs_secciones/nid_1647/PES_Noviembre25.pdf"
+  },
+  "u26": {
+   "judul": "Informe sobre empleo y formación en energías renovables (memuat estimasi Parrilla 2022)",
+   "penerbit": "Ministerio de Trabajo y Seguridad Social Uruguay",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/sites/ministerio-trabajo-seguridad-social/files/documentos/publicaciones/Informe%20final%20Energ%C3%ADas%20renovables%20(web).pdf"
+  },
+  "u27": {
+   "judul": "Parque eólico de Valentines cotizará en la bolsa de valores",
+   "penerbit": "Presidencia de Uruguay",
+   "tahun": 2016,
+   "tanggal": "2016-09-23",
+   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/parque-eolico-valentines-cotizara-bolsa-valores"
+  },
+  "u28": {
+   "judul": "Long before the Strait of Hormuz closed, this Latin American nation went green",
+   "penerbit": "The Christian Science Monitor",
+   "tahun": 2026,
+   "tanggal": "2026-06-21",
+   "url": "https://www.csmonitor.com/World/Americas/2026/0621/uruguay-green-energy-crisis-hormuz"
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "berkas": "global/pelaku_global.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_346f788186",
+   "isi": {
+    "fakta": [
+     {
+      "medan": "deskripsi_situs",
+      "nilai": "We are a global professional services company delivering engineering, design, consulting and infrastructure solutions that solve complex challenges and create lasting impact. Discover Jacobs.",
+      "sumber_url": "https://www.jacobs.com/",
+      "tanggal_periksa": "2026-11-08",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "sumber": [
+     {
+      "url": "https://www.jacobs.com/",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "beranda resmi"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "Wikipedia (CC BY-SA)"
+     }
+    ]
+   },
+   "sumber": {
+    "fakta": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+    "sumber": "https://en.wikipedia.org/wiki/Jacobs_Solutions"
+   },
+   "ganti": [
+    "fakta",
+    "sumber"
+   ]
+  },
+  {
+   "id": "en_bd9d01584c",
+   "isi": {
+    "fakta": [
+     {
+      "medan": "deskripsi_situs",
+      "nilai": "Pulau Obi memiliki sumber daya alam nikel yang besar di Indonesia, selain di wilayah Sulawesi. Trimegah Bangun Persada (TBP) mendapat mandat untuk melaksanakan...",
+      "sumber_url": "https://www.haritanickel.com/",
+      "tanggal_periksa": "2026-11-08",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "sumber": [
+     {
+      "url": "https://www.haritanickel.com/",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "beranda resmi"
+     },
+     {
+      "url": "https://tbpnickel.com/en/about-us",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "laman tentang perusahaan"
+     }
+    ]
+   },
+   "sumber": {
+    "fakta": "https://tbpnickel.com/en/about-us",
+    "sumber": "https://tbpnickel.com/en/about-us"
+   },
+   "ganti": [
+    "fakta",
+    "sumber"
+   ]
+  },
+  {
+   "id": "en_7bdbd04e39",
+   "isi": {
+    "sumber": [
+     {
+      "url": "https://www.equis.com/about-us-2/",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "situs itu kini milik Equis Development, hasil restrukturisasi 2019"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://www.equis.com/about-us-2/",
+    "situs": "https://www.equis.com/about-us-2/"
+   },
+   "ganti": [
+    "sumber"
+   ],
+   "hapus": [
+    "situs"
+   ]
+  },
+  {
+   "id": "en_9699f6cf4b",
+   "isi": {
+    "sumber": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Total_Eren",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "Wikipedia bahasa Prancis (CC BY-SA)"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://fr.wikipedia.org/wiki/Total_Eren",
+    "situs": "https://total-eren.com/",
+    "logo": "https://total-eren.com/",
+    "fakta": "https://total-eren.com/"
+   },
+   "ganti": [
+    "sumber"
+   ],
+   "hapus": [
+    "situs",
+    "logo",
+    "fakta"
+   ]
+  },
+  {
+   "id": "en_c47cc7c2a2",
+   "isi": {
+    "situs": "https://retc-ca.com/",
+    "sumber": [
+     {
+      "url": "https://retc-ca.com/",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25",
+      "keterangan": "beranda resmi"
+     }
+    ]
+   },
+   "sumber": {
+    "situs": "https://retc-ca.com/",
+    "sumber": "https://retc-ca.com/",
+    "fakta": "https://retc-ca.com/"
+   },
+   "ganti": [
+    "situs",
+    "sumber"
+   ],
+   "hapus": [
+    "fakta"
+   ]
+  }
+ ]
+}

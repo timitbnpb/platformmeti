@@ -1,0 +1,725 @@
+{
+ "id": "pltb",
+ "nama": {
+  "id": "PLTB darat",
+  "en": "Onshore wind farm",
+  "zh": "陆上风电场"
+ },
+ "ringkas": {
+  "id": "Deretan turbin angin di darat yang menjual listrik ke jaringan. Kelayakannya ditentukan pengukuran angin di tapak, kemampuan jaringan, dan persetujuan warga serta kajian satwa.",
+  "en": "Onshore wind turbines selling power to the grid. Viability depends on on-site wind measurement, grid capacity, community consent and wildlife studies.",
+  "zh": "向电网售电的陆上风机群。可行性取决于场址测风、电网能力、居民同意和野生动物研究。"
+ },
+ "ikon": "angin",
+ "teknologi": [
+  "bayu"
+ ],
+ "alat": "pltb",
+ "isian": {
+  "prov": "73",
+  "kapasitas": 70,
+  "lahan": 2000,
+  "angin": 6.5
+ },
+ "kata": [
+  "pltb",
+  "tenaga bayu",
+  "angin",
+  "wind farm",
+  "onshore wind",
+  "turbin angin",
+  "sidrap",
+  "jeneponto"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Potensi besar, yang terpasang masih sangat kecil",
+    "en": "Large potential, very little installed",
+    "zh": "潜力大而装机很少"
+   },
+   "isi": {
+    "id": "Kementerian ESDM memperkirakan potensi angin 154,6 GW, terdiri atas 60,4 GW di darat dan 94,2 GW lepas pantai, sedangkan PLTB terpasang pada 2024 baru 152,3 MW. Angka potensi belum berarti setiap lokasi layak.",
+    "en": "The energy ministry puts wind potential at 154.6 GW, 60.4 GW onshore and 94.2 GW offshore, against only 152.3 MW installed in 2024. Potential does not mean every site is viable.",
+    "zh": "能矿部估计风电潜力154.6 GW（陆上60.4 GW，海上94.2 GW），而2024年装机仅152.3 MW。潜力并不代表每个场址都可行。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: target tambahan PLTB 2030",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/hingga-2030-pemerintah-bidik-tambahan-kapasitas-terpasang-pltb-5-gw-",
+     "tanggal": "2024-09-27"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Rencana listrik nasional memberi ruang untuk angin",
+    "en": "The national plan makes room for wind",
+    "zh": "国家规划为风电留出空间"
+   },
+   "isi": {
+    "id": "RUPTL PLN 2025-2034 merencanakan tambahan 7,2 GW PLTB. Proyek yang sudah punya data angin setahun atau lebih akan lebih siap ketika lelang dibuka.",
+    "en": "PLN's 2025-2034 plan (RUPTL) adds 7.2 GW of wind. Projects that already hold a year or more of wind data will be better prepared when tenders open.",
+    "zh": "PLN 2025-2034年规划新增7.2 GW风电。已有一年以上测风数据的项目在招标开启时更有准备。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: pengumuman RUPTL PLN 2025-2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Sudah ada ladang angin komersial di Sulawesi Selatan",
+    "en": "Commercial wind farms already run in South Sulawesi",
+    "zh": "南苏拉威西已有商业风电场"
+   },
+   "isi": {
+    "id": "PLTB Sidrap 75 MW diresmikan pada 2 Juli 2018 sebagai pembangkit angin komersial pertama di Indonesia. Pengalaman angkutan bilah, fondasi, dan sambungan di sana bisa dipelajari sebelum membangun di tempat lain.",
+    "en": "The 75 MW Sidrap wind farm was inaugurated on 2 July 2018 as Indonesia's first commercial wind plant. Its experience with blade transport, foundations and grid connection can be studied before building elsewhere.",
+    "zh": "75 MW的Sidrap风电场于2018年7月2日启用，是印尼首个商业风电场。在他处建设前可研究其叶片运输、基础和并网经验。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: peresmian PLTB Sidrap",
+     "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/presiden-resmikan-pembangkit-listrik-tenaga-angin-komersial-pertama-di-sidrap",
+     "tanggal": "2018-07-03"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Turbin besar untuk angin rendah sampai sedang",
+    "en": "Large-rotor turbines for low to medium wind",
+    "zh": "适合中低风速的大叶轮机组"
+   },
+   "isi": {
+    "id": "Rotor lebar dan menara tinggi menangkap lebih banyak energi pada angin sedang. Ukuran dibatasi jalan angkut bilah, derek, dan pelabuhan terdekat, jadi survei jalur dilakukan sebelum memilih tipe.",
+    "en": "Wide rotors and tall towers capture more energy at moderate wind. Size is limited by blade transport roads, cranes and the nearest port, so survey the route before choosing a model.",
+    "zh": "大叶轮与高塔筒在中等风速下捕获更多能量。规格受叶片运输道路、吊车和港口限制，应先勘路再选型。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Perbukitan dan pesisir yang jalannya bisa dilalui",
+    "en": "Hills and coasts with passable roads",
+    "zh": "道路可通行的丘陵和沿海"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Turbin kelas menengah bila akses sempit",
+    "en": "Medium turbines where access is tight",
+    "zh": "通道狭窄时用中型机组"
+   },
+   "isi": {
+    "id": "Turbin lebih kecil berarti lebih banyak titik, fondasi, dan jalan untuk kapasitas yang sama, tetapi bisa diangkut ke pulau atau bukit yang tidak bisa dilalui bilah panjang.",
+    "en": "Smaller turbines mean more positions, foundations and roads for the same capacity, but can reach islands or hills long blades cannot.",
+    "zh": "小机组达到同等容量需要更多机位、基础和道路，但能运到长叶片无法到达的海岛或山地。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pulau kecil dan sistem terisolasi",
+    "en": "Small islands and isolated grids",
+    "zh": "小岛和孤立电网"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Baterai dan prakiraan angin",
+    "en": "Batteries and wind forecasting",
+    "zh": "电池与风功率预测"
+   },
+   "isi": {
+    "id": "Prakiraan beberapa jam ke depan membantu operator menyiapkan cadangan. Baterai meredam perubahan cepat bila studi jaringan menunjukkan perlu; biayanya dihitung terpisah.",
+    "en": "Forecasts hours ahead help the operator prepare reserves. Batteries damp fast swings where the grid study shows a need; cost them separately.",
+    "zh": "数小时前的预测帮助调度备好备用。接入研究认为需要时用电池平抑波动，费用另计。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Sistem kecil atau porsi angin yang tinggi",
+    "en": "Small grids or high wind share",
+    "zh": "小型电网或风电占比高"
+   },
+   "sumber": []
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Seberapa jauh angin terukur di tapak berbeda dari peta?",
+    "en": "How far does measured wind differ from the maps?",
+    "zh": "场址实测风与图谱相差多少？"
+   },
+   "isi": {
+    "id": "Produksi sangat peka terhadap kecepatan angin. Pasang menara ukur atau lidar minimal 12 bulan pada ketinggian dekat poros turbin, lalu bandingkan dengan data peta dan stasiun terdekat.",
+    "en": "Output is very sensitive to wind speed. Run a mast or lidar for at least 12 months near hub height, then compare with map data and nearby stations.",
+    "zh": "发电量对风速非常敏感。在接近轮毂高度处用测风塔或激光雷达连续测量至少12个月，再与图谱和邻近站点对比。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Burung dan kelelawar apa yang melintas, dan kapan?",
+    "en": "Which birds and bats pass, and when?",
+    "zh": "哪些鸟类和蝙蝠经过，何时经过？"
+   },
+   "isi": {
+    "id": "Lokasi turbin paling murah dicegah salahnya sebelum dibangun. Amati lintasan selama semua musim, rekam suara kelelawar, lalu pantau bangkai sesudah beroperasi dengan koreksi efisiensi pencarian.",
+    "en": "Siting mistakes are cheapest to prevent before construction. Survey flight paths across all seasons, record bat calls, then monitor carcasses in operation with searcher efficiency correction.",
+    "zh": "选址错误在建设前最容易避免。跨季节观察飞行路线、记录蝙蝠声波，运行后监测尸体并做搜寻效率校正。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa porsi angin yang bisa diterima sistem tanpa mengganggu keandalan?",
+    "en": "How much wind can the system take without hurting reliability?",
+    "zh": "系统能接纳多少风电而不影响可靠性？"
+   },
+   "isi": {
+    "id": "Jawabannya menentukan ukuran proyek dan kebutuhan cadangan. Uji dengan data angin per jam, data beban, dan simulasi operasi bersama PLN, termasuk kejadian angin turun mendadak.",
+    "en": "The answer sets project size and reserve needs. Test with hourly wind and load data and operation simulation with PLN, including sudden wind drops.",
+    "zh": "结论决定项目规模和备用需求。用逐时风况、负荷数据并与PLN做运行模拟，包括风速骤降情景。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah bising dan bayangan berputar mengganggu rumah terdekat?",
+    "en": "Do noise and shadow flicker disturb the nearest homes?",
+    "zh": "噪声和光影闪烁是否影响最近的住户？"
+   },
+   "isi": {
+    "id": "Gangguan muncul setelah turbin berdiri dan sulit diperbaiki. Modelkan sebelum menentukan titik, ukur bising latar, lalu ukur ulang saat beroperasi dan tanyakan warga tiap musim.",
+    "en": "Disturbance appears after turbines stand and is hard to fix. Model before fixing positions, measure background noise, then re-measure in operation and ask residents each season.",
+    "zh": "影响在风机建成后才显现且难以补救。定位前建模、测本底噪声，运行后复测并按季询问居民。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Pembelian listrik dan rencana PLN",
+    "en": "Power purchase and the PLN plan",
+    "zh": "购电与PLN规划"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 mengatur pembelian listrik PLTB oleh PLN dan mewajibkannya mengacu pada RUPTL. Lokasi di luar rencana perlu diusulkan lebih dulu.",
+    "en": "Presidential Regulation 112/2022 governs PLN's purchase of wind power and requires it to follow the RUPTL. Sites outside the plan must be proposed first.",
+    "zh": "总统条例112/2022规范PLN购买风电并要求依据RUPTL。规划外场址需先提出纳入。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 tentang energi terbarukan untuk penyediaan listrik",
+     "url": "https://jdih.kemenkeu.go.id/api/download/7332a343-0623-4d26-80f2-9d8f62a5c2ba/2022perpres112.pdf",
+     "tanggal": "2022-09-13"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "judul": {
+    "id": "Sambungan ke jaringan",
+    "en": "Grid connection",
+    "zh": "电网接入"
+   },
+   "isi": {
+    "id": "Studi sambungan memeriksa sisa kapasitas gardu, panjang jalur baru, dan kemampuan sistem menampung naik turun daya. Jalur transmisi bisa memakan waktu lebih lama daripada turbin.",
+    "en": "The connection study checks spare substation capacity, new line length and the system's ability to absorb swings. The line can take longer than the turbines.",
+    "zh": "接入研究核查变电站余量、新建线路长度和系统承受波动的能力。线路工期可能长于风机。"
+   },
+   "sumber": [],
+   "href": "/jaringan"
+  },
+  {
+   "judul": {
+    "id": "Kajian lingkungan menurut praktik baik IFC",
+    "en": "Environmental study to IFC good practice",
+    "zh": "按IFC良好实践开展环评"
+   },
+   "isi": {
+    "id": "Pedoman IFC membahas bising, bayangan berputar, burung, kelelawar, dan keselamatan warga. Untuk bayangan di rumah terdekat, anjurannya paling lama 30 jam setahun dan 30 menit sehari pada skenario terburuk.",
+    "en": "IFC guidance covers noise, shadow flicker, birds, bats and community safety. For shadow at nearby homes it recommends at most 30 hours a year and 30 minutes a day, worst case.",
+    "zh": "IFC指南涵盖噪声、光影闪烁、鸟类、蝙蝠和社区安全。对邻近住户的光影影响，建议最不利情况下每年不超过30小时、每天不超过30分钟。"
+   },
+   "sumber": [
+    {
+     "nama": "IFC: EHS Guidelines for Wind Energy",
+     "url": "https://www.ifc.org/content/dam/ifc/doc/2010/2015-wind-energy-ehs-guidelines-en.pdf",
+     "tanggal": "2015-08"
+    }
+   ],
+   "href": "/perizinan"
+  },
+  {
+   "judul": {
+    "id": "Lahan yang tetap bisa digarap",
+    "en": "Land that can still be farmed",
+    "zh": "仍可耕作的土地"
+   },
+   "isi": {
+    "id": "Di PLTB Tolo, Jeneponto, warga dilaporkan tetap bisa menggarap sawah dekat lokasi dan jalan proyek membantu angkut panen. Laporan yang sama mengutip peneliti Universitas Hasanuddin bahwa aturan tata ruang tidak memungkinkan permukiman di antara turbin.",
+    "en": "At the Tolo wind farm in Jeneponto, residents reportedly still farm near the site and project roads help haul harvests. The same report quotes a Hasanuddin University researcher saying spatial planning rules do not allow settlements between turbines.",
+    "zh": "据报道，Jeneponto的Tolo风电场附近居民仍可耕田，项目道路便于运粮。同一报道引述哈桑丁大学研究人员称，空间规划规定不允许在风机之间建居民点。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia: PLTB Tolo di Jeneponto",
+     "url": "https://mongabay.co.id/2020/09/30/maksimalkan-angin-jeneponto-terang-dengan-listrik-tenaga-bayu/",
+     "tanggal": "2020-09-30"
+    }
+   ],
+   "href": null
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Warga dekat turbin",
+    "en": "Residents near turbines",
+    "zh": "风机附近居民"
+   },
+   "bayar": {
+    "id": "Bising, bayangan berputar, perubahan pemandangan, dan truk saat konstruksi.",
+    "en": "Noise, shadow flicker, changed views and construction trucks.",
+    "zh": "噪声、光影、景观改变和施工卡车。"
+   },
+   "dapat": {
+    "id": "Jalan, pekerjaan, dan program yang disepakati.",
+    "en": "Roads, work and agreed programmes.",
+    "zh": "道路、就业和商定项目。"
+   },
+   "jaga": {
+    "id": "Jarak aman dari rumah, pengukuran terbuka, dan hak minta turbin diatur.",
+    "en": "Safe distance from homes, open measurement and the right to ask for curtailment.",
+    "zh": "与住宅保持安全距离，公开监测，可要求限机。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemilik dan penggarap lahan",
+    "en": "Landowners and tenant farmers",
+    "zh": "土地所有者和佃农"
+   },
+   "bayar": {
+    "id": "Lahan untuk fondasi, jalan, dan gardu.",
+    "en": "Land for foundations, roads and substation.",
+    "zh": "基础、道路和变电站占地。"
+   },
+   "dapat": {
+    "id": "Sewa atau ganti rugi dan akses kebun yang lebih baik.",
+    "en": "Rent or compensation and better farm access.",
+    "zh": "租金或补偿及更好的田间通道。"
+   },
+   "jaga": {
+    "id": "Penggarap tanpa surat tanah ikut didata dan dibayar.",
+    "en": "List and pay tenant farmers who hold no title.",
+    "zh": "无地契的佃农同样登记并补偿。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Masyarakat adat dan pemakai ruang",
+    "en": "Indigenous and other land users",
+    "zh": "原住民和其他用地者"
+   },
+   "bayar": {
+    "id": "Tempat penting atau jalur penggembalaan bisa terpotong.",
+    "en": "Important places or grazing routes can be cut.",
+    "zh": "重要场所或放牧路线可能被切断。"
+   },
+   "dapat": {
+    "id": "Perlindungan tempat itu dan manfaat yang mereka pilih.",
+    "en": "Protection of those places and benefits they choose.",
+    "zh": "场所保护和自选惠益。"
+   },
+   "jaga": {
+    "id": "Persetujuan diminta sebelum titik turbin ditetapkan.",
+    "en": "Seek consent before turbine positions are fixed.",
+    "zh": "机位确定前征得同意。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pelanggan",
+    "en": "PLN and customers",
+    "zh": "PLN与用户"
+   },
+   "bayar": {
+    "id": "Biaya jalur, cadangan, dan pengaturan daya yang naik turun.",
+    "en": "Line, reserve and balancing costs.",
+    "zh": "线路、备用和平衡成本。"
+   },
+   "dapat": {
+    "id": "Listrik tanpa bahan bakar, termasuk pada malam hari saat angin ada.",
+    "en": "Fuel-free power, including at night when wind blows.",
+    "zh": "无燃料电力，夜间有风时亦可发电。"
+   },
+   "jaga": {
+    "id": "Studi sambungan dan aturan pembatasan daya ditulis di kontrak.",
+    "en": "Connection study and curtailment rules in the contract.",
+    "zh": "接入研究和限发规则写入合同。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemerintah daerah",
+    "en": "Local government",
+    "zh": "地方政府"
+   },
+   "bayar": {
+    "id": "Pemeliharaan jalan dan pengawasan.",
+    "en": "Road upkeep and oversight.",
+    "zh": "道路养护和监管。"
+   },
+   "dapat": {
+    "id": "Pendapatan daerah, pekerjaan, dan keterampilan baru.",
+    "en": "Local revenue, jobs and new skills.",
+    "zh": "地方收入、就业和新技能。"
+   },
+   "jaga": {
+    "id": "Tata ruang mengunci jarak aman sesudah proyek berdiri.",
+    "en": "Spatial plan keeps the safety distance after construction.",
+    "zh": "空间规划在建成后锁定安全距离。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Burung dan kelelawar beserta habitatnya",
+    "en": "Birds, bats and their habitat",
+    "zh": "鸟类、蝙蝠及其栖息地"
+   },
+   "bayar": {
+    "id": "Tabrakan bilah dan habitat terbuka oleh jalan.",
+    "en": "Blade collisions and habitat opened by roads.",
+    "zh": "叶片碰撞和道路造成的生境破坏。"
+   },
+   "dapat": {
+    "id": "Perlindungan habitat pengganti bila dampak tersisa.",
+    "en": "Offset habitat protection where impact remains.",
+    "zh": "对剩余影响实施生境补偿保护。"
+   },
+   "jaga": {
+    "id": "Hindari jalur lintas, pantau bangkai, hentikan turbin saat migrasi puncak bila perlu.",
+    "en": "Avoid flyways, monitor carcasses, stop turbines at peak migration if needed.",
+    "zh": "避开迁徙通道，监测尸体，必要时高峰期停机。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Pengukuran angin bersama",
+    "en": "Joint wind measurement",
+    "zh": "联合测风"
+   },
+   "isi": {
+    "id": "Pengembang, kampus, dan pemerintah daerah berbagi biaya menara ukur dan menyepakati data mana yang dibuka, supaya lokasi berikutnya tidak mulai dari nol.",
+    "en": "Developer, university and local government share mast costs and agree which data is opened, so the next site does not start from zero.",
+    "zh": "开发商、高校和地方政府分担测风塔费用并约定开放哪些数据，使后续场址无需从零开始。"
+   },
+   "peran": {
+    "id": "Pengembang mendanai, kampus menganalisis, pemda membantu akses lahan.",
+    "en": "Developer funds, university analyses, local government eases land access.",
+    "zh": "开发商出资，高校分析，政府协调用地。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "SMK dan politeknik untuk teknisi turbin",
+    "en": "Vocational schools for turbine technicians",
+    "zh": "职业院校培养风机技师"
+   },
+   "isi": {
+    "id": "Warga muda dilatih kelistrikan dan kerja di ketinggian, lalu disertifikasi sebelum ikut merawat turbin. Jumlah kursi disesuaikan dengan lowongan nyata.",
+    "en": "Young residents train in electrical work and work at height and are certified before maintaining turbines. Places match real vacancies.",
+    "zh": "当地青年接受电气和高空作业培训，取证后参与运维。名额按实际岗位确定。"
+   },
+   "peran": {
+    "id": "Sekolah melatih, pabrikan memberi materi, operator menyediakan magang.",
+    "en": "Schools train, manufacturer supplies material, operator offers internships.",
+    "zh": "学校培训，厂商提供教材，运营方提供实习。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Forum warga dan operator",
+    "en": "Residents and operator forum",
+    "zh": "居民与运营方联席会"
+   },
+   "isi": {
+    "id": "Pertemuan berkala membahas bising, bayangan, jalan, dan program manfaat, dengan catatan terbuka dan tenggat penyelesaian.",
+    "en": "Regular meetings on noise, shadow, roads and benefit programmes, with open minutes and deadlines.",
+    "zh": "定期会议讨论噪声、光影、道路和惠益项目，公开纪要并设解决期限。"
+   },
+   "peran": {
+    "id": "Warga menyampaikan, operator menjawab dan membiayai, pemda menengahi.",
+    "en": "Residents raise issues, operator answers and pays, local government mediates.",
+    "zh": "居民提出，运营方回应并出资，政府调解。"
+   },
+   "sumber": []
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Saring tapak",
+    "en": "Screen sites",
+    "zh": "筛选场址"
+   },
+   "isi": {
+    "id": "Periksa peta angin, jalan angkut, gardu, kawasan lindung, dan pemakai lahan.",
+    "en": "Check wind maps, haul roads, substations, protected areas and land users.",
+    "zh": "核查风图、运输道路、变电站、保护区和用地者。"
+   },
+   "syarat": {
+    "id": "Tidak ada larangan ruang dan warga bersedia tapak diukur.",
+    "en": "No spatial ban and residents accept measurement.",
+    "zh": "无空间禁限且居民同意测风。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Ukur dan kaji",
+    "en": "Measure and study",
+    "zh": "测风与研究"
+   },
+   "isi": {
+    "id": "Ukur angin dan satwa minimal setahun; studi sambungan, lingkungan, dan sosial.",
+    "en": "Measure wind and wildlife for at least a year; connection, environmental and social studies.",
+    "zh": "测风和野生动物调查至少一年；接入、环境和社会研究。"
+   },
+   "syarat": {
+    "id": "Data angin mendukung arus kas dan persetujuan lingkungan terbit.",
+    "en": "Wind data supports cash flow and environmental approval is issued.",
+    "zh": "测风数据支撑现金流且环评获批。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kontrak dan bangun",
+    "en": "Contract and build",
+    "zh": "签约与建设"
+   },
+   "isi": {
+    "id": "Sepakati harga, pembatasan daya, dan jalur; angkut dan dirikan turbin dengan pekerja bersertifikat.",
+    "en": "Agree price, curtailment and line; transport and erect turbines with certified crews.",
+    "zh": "商定电价、限发和线路；由持证人员运输吊装。"
+   },
+   "syarat": {
+    "id": "Pendanaan tertutup dan jalur transmisi punya jadwal pasti.",
+    "en": "Financing closed and the line has a firm schedule.",
+    "zh": "融资关闭且线路工期明确。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi dan pantau",
+    "en": "Operate and monitor",
+    "zh": "运行与监测"
+   },
+   "isi": {
+    "id": "Laporkan produksi, pengaduan, dan temuan satwa; atur turbin bila dampaknya nyata.",
+    "en": "Report output, grievances and wildlife findings; curtail where impact is real.",
+    "zh": "报告发电、申诉和野生动物发现；影响属实时限机。"
+   },
+   "syarat": {
+    "id": "Perluasan hanya bila hasil dua tahun pertama sesuai rencana.",
+    "en": "Expand only if the first two years match the plan.",
+    "zh": "头两年结果符合规划方可扩建。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Angin di bawah perkiraan",
+    "en": "Wind below estimate",
+    "zh": "风速低于预期"
+   },
+   "isi": {
+    "id": "Ukur di tapak, pakai skenario angin rendah saat mengajukan pinjaman, dan jangan mengandalkan peta saja.",
+    "en": "Measure on site, use a low-wind scenario for lending and do not rely on maps alone.",
+    "zh": "现场实测，融资采用低风情景，不单靠图谱。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Listrik dibatasi karena jaringan belum siap",
+    "en": "Curtailment because the grid is not ready",
+    "zh": "电网未就绪导致限发"
+   },
+   "isi": {
+    "id": "Selesaikan studi sambungan sebelum membeli turbin dan tulis pembagian risiko pembatasan di kontrak.",
+    "en": "Finish the connection study before buying turbines and allocate curtailment risk in the contract.",
+    "zh": "购机前完成接入研究，并在合同中分担限发风险。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Warga menolak karena gangguan atau lahan",
+    "en": "Opposition over nuisance or land",
+    "zh": "因扰民或用地遭反对"
+   },
+   "isi": {
+    "id": "Buka hasil pemodelan bising dan bayangan sejak awal, bayar penggarap yang terdampak, dan sediakan jalur pengaduan.",
+    "en": "Share noise and shadow modelling early, pay affected farmers and provide a grievance channel.",
+    "zh": "尽早公开噪声光影模拟，补偿受影响耕作者，设申诉渠道。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Burung dan kelelawar mati tertabrak",
+    "en": "Bird and bat collisions",
+    "zh": "鸟类和蝙蝠撞击"
+   },
+   "isi": {
+    "id": "Geser titik turbin dari jalur lintas, naikkan kecepatan mulai berputar pada malam rawan, dan uji hasilnya dengan pemantauan.",
+    "en": "Move turbines off flyways, raise cut-in speed on high-risk nights and verify by monitoring.",
+    "zh": "机位避开通道，高风险夜间提高切入风速，并以监测验证。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kecelakaan di ketinggian dan listrik",
+    "en": "Falls and electrical accidents",
+    "zh": "高空和电气事故"
+   },
+   "isi": {
+    "id": "Hanya teknisi bersertifikat yang memanjat atau bekerja bertegangan, dengan rencana penyelamatan dan pemutusan daya.",
+    "en": "Only certified technicians climb or work live, with rescue and isolation plans.",
+    "zh": "仅持证技术人员登塔或带电作业，并有救援和断电预案。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Listrik yang disalurkan",
+    "en": "Electricity delivered",
+    "zh": "上网电量"
+   },
+   "satuan": {
+    "id": "MWh per bulan",
+    "en": "MWh per month",
+    "zh": "MWh/月"
+   },
+   "cara": {
+    "id": "Meter di titik sambung, dibandingkan dengan perkiraan.",
+    "en": "Connection point meter compared with the estimate.",
+    "zh": "并网点电表，与预测对比。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Faktor kapasitas",
+    "en": "Capacity factor",
+    "zh": "容量系数"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "cara": {
+    "id": "Produksi setahun dibagi daya terpasang kali 8.760 jam.",
+    "en": "Annual output divided by installed power times 8,760 hours.",
+    "zh": "年发电量除以装机乘8760小时。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Waktu turbin siap",
+    "en": "Turbine availability",
+    "zh": "机组可利用率"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "cara": {
+    "id": "Catatan sistem kendali, tiap bulan.",
+    "en": "Control system logs, monthly.",
+    "zh": "控制系统记录，按月。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Energi yang dibatasi",
+    "en": "Curtailed energy",
+    "zh": "限发电量"
+   },
+   "satuan": {
+    "id": "MWh per tahun",
+    "en": "MWh per year",
+    "zh": "MWh/年"
+   },
+   "cara": {
+    "id": "Selisih daya yang tersedia dan yang diterima jaringan.",
+    "en": "Gap between available power and grid offtake.",
+    "zh": "可发与电网实际接收之差。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bangkai burung dan kelelawar",
+    "en": "Bird and bat carcasses",
+    "zh": "鸟类蝙蝠尸体数"
+   },
+   "satuan": {
+    "id": "ekor per turbin per tahun",
+    "en": "per turbine per year",
+    "zh": "只/台/年"
+   },
+   "cara": {
+    "id": "Pencarian terjadwal dengan koreksi efisiensi.",
+    "en": "Scheduled searches with efficiency correction.",
+    "zh": "定期搜寻并做效率校正。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengaduan warga yang selesai",
+    "en": "Resident grievances resolved",
+    "zh": "居民申诉办结"
+   },
+   "satuan": {
+    "id": "kasus",
+    "en": "cases",
+    "zh": "件"
+   },
+   "cara": {
+    "id": "Buku pengaduan diringkas tiap tiga bulan.",
+    "en": "Grievance log summarised quarterly.",
+    "zh": "申诉台账按季汇总。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 0,
+  "kerja": 30,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 181582,
+  "sampah": 0,
+  "lahan": 20,
+  "capex": 2278549500000,
+  "opex": 51601200000,
+  "ganti": 0,
+  "ganti_tahun": 0,
+  "umur": 27
+ },
+ "sroi_ket": {
+  "id": "Contoh: 70 MW di Sulawesi Selatan dengan angin rata-rata 6,5 m/s pada ketinggian ukur 50 m. Emisi, biaya bangun, dan biaya operasi dari alat hitung PLTB dengan isian yang sama. Lahan produktif hilang 20 ha dan kerja 30 orang setahun penuh adalah contoh, ganti dengan hasil survei. Rumah penerima, BBM, usaha, waktu, sakit, dan sampah diisi nol karena listrik masuk ke jaringan. Dampak bising dan satwa tidak terhitung di sini dan harus diukur sendiri.",
+  "en": "Example: 70 MW in South Sulawesi with 6.5 m/s average wind at a 50 m measurement height. Emissions, build cost and operating cost come from the wind calculator with the same inputs. The 20 ha of productive land lost and 30 full-time-year jobs are examples; replace with survey results. Households, fuel, businesses, time, illness and waste are zero because power goes to the grid. Noise and wildlife effects are not counted here and must be measured separately.",
+  "zh": "示例：南苏拉威西70 MW，测量高度50米处年均风速6.5 m/s。排放、建设和运营费用来自风电计算器的同一组参数。损失生产性土地20公顷和30个全年岗位为示例，应换成调查结果。因电力并入电网，受益户、燃油、企业、时间、疾病和垃圾填零。噪声和野生动物影响未计入，须另行测量。"
+ }
+}

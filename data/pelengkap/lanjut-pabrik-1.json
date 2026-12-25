@@ -1,0 +1,21 @@
+{
+ "berkas": "global/pabrik_dunia.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pd-firstsolar-dongnam",
+   "isi": {
+    "tahun": 2018,
+    "koordinat": {
+     "lat": 10.7756,
+     "lon": 106.7019,
+     "tingkat": "pusat-kota"
+    }
+   },
+   "sumber": {
+    "tahun": "https://en.wikipedia.org/wiki/First_Solar",
+    "koordinat": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+   }
+  }
+ ]
+}

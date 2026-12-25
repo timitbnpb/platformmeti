@@ -1,0 +1,79 @@
+{
+ "berkas": "jetp_cipp.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "jetp_33",
+   "isi": {
+    "pengembang": "PT Supreme Energy Muara Laboh",
+    "pendana": {
+     "pembiayaan_usd": 138000000,
+     "jumlah_mata_uang_asal": "USD 138,000,000",
+     "anggota_ipg": "Japan",
+     "pelaksana": "JBIC",
+     "jenis": "Project Finance"
+    }
+   },
+   "sumber": {
+    "pengembang": "https://www.jbic.go.jp/en/information/press/press-2024/press_00118.html",
+    "pendana": "https://www.jbic.go.jp/en/information/press/press-2024/press_00118.html"
+   }
+  },
+  {
+   "id": "jetp_36",
+   "isi": {
+    "pengembang": "PT Mass Rapid Transit Jakarta (Perseroda)",
+    "pendana": {
+     "pembiayaan_jetp_usd": 764500000,
+     "jenis": "Concessional Loan",
+     "sumber_dana": "JICA"
+    }
+   },
+   "sumber": {
+    "pengembang": "https://en.wikipedia.org/wiki/Jakarta_MRT",
+    "pendana": "https://jetp-id.org/portfolio-sub/index"
+   }
+  },
+  {
+   "id": "jetp_37",
+   "isi": {
+    "pengembang": "PT Mass Rapid Transit Jakarta (Perseroda)",
+    "pendana": {
+     "pembiayaan_jetp_usd": 1027000000,
+     "jenis": "Concessional Loan",
+     "sumber_dana": "JICA"
+    }
+   },
+   "sumber": {
+    "pengembang": "https://en.wikipedia.org/wiki/Jakarta_MRT",
+    "pendana": "https://jetp-id.org/portfolio-sub/index"
+   }
+  },
+  {
+   "id": "jetp_prog_grant-for-patuha-unit-2-geothermal-power",
+   "isi": {
+    "pengembang": "PT Geo Dipa Energi (Persero)",
+    "kapasitas_mw": 55
+   },
+   "sumber": {
+    "pengembang": "https://www.geodipa.co.id/berita/tajak-sumur-pertama-patuha-unit-2-geodipa-tambah-penurunan-co2-sebanyak-350ribu-tontahun/",
+    "kapasitas_mw": "https://www.geodipa.co.id/berita/tajak-sumur-pertama-patuha-unit-2-geodipa-tambah-penurunan-co2-sebanyak-350ribu-tontahun/"
+   }
+  },
+  {
+   "id": "jetp_prog_results-based-loan-accelerating-indonesi",
+   "isi": {
+    "pengembang": "PT PLN (Persero)",
+    "pendana": {
+     "anggota_ipg": "France, Germany",
+     "pelaksana": "AFD, ADB, KfW",
+     "jenis": "Concessional Loan"
+    }
+   },
+   "sumber": {
+    "pengembang": "https://jetp-id.org/storage/official-jetp-cipp-2023-vshare_f_en-1700532655.pdf",
+    "pendana": "https://jetp-id.org/storage/official-jetp-cipp-2023-vshare_f_en-1700532655.pdf"
+   }
+  }
+ ]
+}

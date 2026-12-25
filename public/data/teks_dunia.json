@@ -19,7 +19,7 @@
 "dn.direktori": "Direktori pemain dunia",
 "dn.judul": "{a} perusahaan, {b} startup, dan {c} organisasi energi bersih, masing-masing dengan sumber",
 "dn.sub": "Bukan peringkat resmi; dipilih per segmen",
-"dn.cara": "Peringkat hanya dihitung antarperusahaan dengan ukuran, satuan, dan tahun yang sama. Kolom tanpa angka berarti angkanya belum ada datanya di sumber yang dibuka. Diperiksa {t}.",
+"dn.cara": "Peringkat hanya dihitung antarperusahaan dengan ukuran, satuan, dan tahun yang sama. Kolom tanpa angka berarti angkanya belum ada datanya di sumber yang dibuka. Padanan di Indonesia (EST) diturunkan dari kepakaran dan peran rantai di direktori, tidak menyatakan setara ukuran atau mutu. Bila lebih dari 10 pelaku cocok, tidak ada yang ditampilkan sebagai padanan. Diperiksa {t}.",
 "dn.tab.perusahaan": "Perusahaan",
 "dn.tab.startup": "Startup",
 "dn.tab.organisasi": "Organisasi",
@@ -195,7 +195,17 @@
 "dn.frek.dua_tahunan": "Dua tahunan",
 "dn.frek.tiga_tahunan": "Tiga tahunan",
 "dn.frek.beberapa": "Beberapa kali setahun",
-"dn.frek.tidak_tetap": "Tidak tetap"
+"dn.frek.tidak_tetap": "Tidak tetap",
+"dn.k.padanan": "Padanan di Indonesia",
+"dn.padanan_luas": "belum ada padanan yang jelas",
+"dn.k.pemilik": "Pemilik",
+"dn.k.operasi": "Negara operasi",
+"dn.operasi_n": "{n} negara (klaim perusahaan)",
+"dn.operasi_lebih": "lebih dari {n} negara (klaim perusahaan)",
+"dn.operasi_karyawan": "dihitung dari lokasi karyawan",
+"dn.operasi_kantor": "dihitung dari lokasi kantor",
+"dn.operasi_pabrik": "dihitung dari lokasi pabrik",
+"dn.uk.tanpa_angka": "belum ada angka pada ukuran sebanding"
 },
 "en": {
 "tabel.no": "No",
@@ -217,7 +227,7 @@
 "dn.direktori": "World players directory",
 "dn.judul": "{a} companies, {b} startups and {c} clean energy organisations, each with a source",
 "dn.sub": "Not an official ranking; picked by segment",
-"dn.cara": "Ranks are computed only among companies with the same measure, unit and year. A blank figure means there is no data in the source opened. Checked {t}.",
+"dn.cara": "Ranks are computed only among companies with the same measure, unit and year. A blank figure means there is no data in the source opened. Counterparts in Indonesia (EST) are derived from expertise and chain roles in the directory and say nothing about size or quality. When more than 10 match, none is shown as a counterpart. Checked {t}.",
 "dn.tab.perusahaan": "Companies",
 "dn.tab.startup": "Startups",
 "dn.tab.organisasi": "Organisations",
@@ -393,6 +403,16 @@
 "dn.frek.dua_tahunan": "Every two years",
 "dn.frek.tiga_tahunan": "Every three years",
 "dn.frek.beberapa": "Several times a year",
-"dn.frek.tidak_tetap": "Irregular"
+"dn.frek.tidak_tetap": "Irregular",
+"dn.k.padanan": "Counterparts in Indonesia",
+"dn.padanan_luas": "no clear counterpart yet",
+"dn.k.pemilik": "Owner",
+"dn.k.operasi": "Countries of operation",
+"dn.operasi_n": "{n} countries (company claim)",
+"dn.operasi_lebih": "more than {n} countries (company claim)",
+"dn.operasi_karyawan": "counted by employee locations",
+"dn.operasi_kantor": "counted by office locations",
+"dn.operasi_pabrik": "counted by factory locations",
+"dn.uk.tanpa_angka": "no comparable figure yet"
 }
 }

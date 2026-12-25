@@ -219,7 +219,7 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 2009,
    "kantor_pusat": null,
    "situs": "https://www.aikosolar.com/",
    "logo": {
@@ -326,7 +326,10 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.aikosolar.com/cn/about-us/"
+   }
   },
   {
    "id": "en_d6dc34ecc6",
@@ -456,7 +459,7 @@
     "tracker-mounting"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 2009,
    "kantor_pusat": null,
    "situs": "https://www.arctechsolar.com/",
    "logo": null,
@@ -499,7 +502,10 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.arctechsolar.com/about"
+   }
   },
   {
    "id": "en_a7a5c8060a",
@@ -790,13 +796,8 @@
    "segmen_belum_terbukti": [],
    "tahun_berdiri": null,
    "kantor_pusat": null,
-   "situs": "https://www.bovietsolar.com/",
-   "logo": {
-    "url": "/img/logo/org/en_7ae7ce1fa9.png",
-    "sumber_url": "https://inoxsolar.us/wp-content/uploads/cropped-Inox-Solar-Americas-Icon_with-Clear-Background-180x180.png",
-    "tanggal_periksa": "2026-11-08",
-    "tingkat_bukti": "situs-sendiri"
-   },
+   "situs": null,
+   "logo": null,
    "kapasitas": [
     {
      "kutipan": "Siaran pers perusahaan: kapasitas tahunan sel dan modul 3,0 GW per Januari 2024; fasilitas di Vietnam dan Amerika Serikat (tidak dirinci per lokasi atau per segmen).",
@@ -1184,7 +1185,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2001,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Kitchener",
+    "negara_iso2": "CA"
+   },
    "situs": "https://www.canadian-solar.com",
    "logo": {
     "url": "/img/logo/org/en_0c1bf31853.png",
@@ -1391,7 +1395,8 @@
    ],
    "catatan_negara": "Wikidata menyebut US; kurasi CA",
    "sumber_isian": {
-    "pabrik_indonesia": "https://en.wikipedia.org/wiki/Canadian_Solar"
+    "pabrik_indonesia": "https://en.wikipedia.org/wiki/Canadian_Solar",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Canadian_Solar"
    }
   },
   {
@@ -1493,7 +1498,21 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "mitra_indonesia": [],
+   "mitra_indonesia": [
+    {
+     "kutipan": "PT Aneka Tambang (Antam) disebut berencana bermitra dengan CATL dan LG Energy Solution dalam dua proyek baterai.",
+     "badan_usaha": [
+      "PT Aneka Tambang Tbk"
+     ],
+     "peran": "rencana mitra proyek baterai",
+     "sumber_url": "https://en.wikipedia.org/wiki/Aneka_Tambang",
+     "sumber_judul": "Aneka Tambang",
+     "sumber_penerbit": "Wikipedia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "asal": "pengayaan"
+    }
+   ],
    "kantor_indonesia": [],
    "tkdn": null,
    "proyek_indonesia": [],
@@ -1544,7 +1563,8 @@
     }
    ],
    "sumber_isian": {
-    "pabrik_asean": "https://en.wikipedia.org/wiki/CATL"
+    "pabrik_asean": "https://en.wikipedia.org/wiki/CATL",
+    "mitra_indonesia": "https://en.wikipedia.org/wiki/Aneka_Tambang"
    }
   },
   {
@@ -1702,8 +1722,11 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2018,
+   "kantor_pusat": {
+    "kota": "Quzhou",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.das-solar.com/",
    "logo": null,
    "kapasitas": [
@@ -1811,7 +1834,11 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.das-solar.com/site/about",
+    "kantor_pusat": "https://www.das-solar.com/site/contactus"
+   }
   },
   {
    "id": "en_64eed2dd22",
@@ -2050,7 +2077,42 @@
     "tanggal_periksa": "2026-11-08",
     "tingkat_bukti": "situs-sendiri"
    },
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas terpasang modul 10,3 GW per 31 Maret 2026 menurut Wikipedia.",
+     "segmen": [
+      "modul"
+     ],
+     "nilai": 10.3,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "31 Maret 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://en.wikipedia.org/wiki/Emmvee_Group",
+     "sumber_judul": "Emmvee Group",
+     "sumber_penerbit": "Wikipedia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "asal": "pengayaan"
+    },
+    {
+     "kutipan": "Kapasitas terpasang sel 2,94 GW per 31 Maret 2026 menurut Wikipedia.",
+     "segmen": [
+      "sel"
+     ],
+     "nilai": 2.94,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "31 Maret 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://en.wikipedia.org/wiki/Emmvee_Group",
+     "sumber_judul": "Emmvee Group",
+     "sumber_penerbit": "Wikipedia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -2082,7 +2144,8 @@
    "sumber_isian": {
     "tahun_berdiri": "https://en.wikipedia.org/wiki/Emmvee_Group",
     "kantor_pusat": "https://en.wikipedia.org/wiki/Emmvee_Group",
-    "wikipedia": "https://en.wikipedia.org/wiki/Emmvee_Group"
+    "wikipedia": "https://en.wikipedia.org/wiki/Emmvee_Group",
+    "kapasitas": "https://en.wikipedia.org/wiki/Emmvee_Group"
    }
   },
   {
@@ -2242,7 +2305,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2004,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Deventer",
+    "negara_iso2": "NL"
+   },
    "situs": "https://www.esdec.com/",
    "logo": {
     "url": "/img/logo/org/en_499906219d.png",
@@ -2280,7 +2346,8 @@
    ],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "tahun_berdiri": "https://www.esdec.com/en/about-esdec/"
+    "tahun_berdiri": "https://www.esdec.com/en/about-esdec/",
+    "kantor_pusat": "https://www.esdec.com/contact/"
    }
   },
   {
@@ -2407,7 +2474,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Vimercate",
+    "negara_iso2": "IT"
+   },
    "situs": "https://www.fimer.com/",
    "logo": {
     "url": "/img/logo/org/en_89d09b1c44.png",
@@ -2443,7 +2513,10 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "kantor_pusat": "https://www.fimer.com/corporate/history"
+   }
   },
   {
    "id": "en_2adae77ad6",
@@ -2686,7 +2759,7 @@
     "kaca"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 1998,
    "kantor_pusat": {
     "kota": "People's Republic of China",
     "negara_iso2": "CN"
@@ -2698,7 +2771,25 @@
     "tanggal_periksa": "2026-11-08",
     "tingkat_bukti": "via-pihak-ketiga"
    },
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Pada 2019 kapasitas harian 5.400 ton.",
+     "segmen": [
+      "kaca"
+     ],
+     "nilai": 5400,
+     "satuan": "t/hari",
+     "jenis": "kapasitas-produksi",
+     "periode": "2019",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://en.wikipedia.org/wiki/Flat_Glass_Group",
+     "sumber_judul": "Flat Glass Group",
+     "sumber_penerbit": "Wikipedia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [
     {
      "kutipan": "It is the world's second largest producers of photovoltaic (PV) glass used in solar power.",
@@ -2760,7 +2851,11 @@
      "nilai": "https://www.flatgroup.com.cn",
      "catatan": "http diubah ke https"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Flat_Glass_Group",
+    "kapasitas": "https://en.wikipedia.org/wiki/Flat_Glass_Group"
+   }
   },
   {
    "id": "en_0bd63971c5",
@@ -2913,8 +3008,11 @@
     "tracker-mounting"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2012,
+   "kantor_pusat": {
+    "kota": "Norwalk",
+    "negara_iso2": "US"
+   },
    "situs": "https://gamechangesolar.com/",
    "logo": null,
    "kapasitas": [],
@@ -2956,7 +3054,11 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.gamechangeenergy.com/about",
+    "kantor_pusat": "https://www.gamechangeenergy.com/about"
+   }
   },
   {
    "id": "en_82d21f5a44",
@@ -3033,11 +3135,32 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": 1996,
-   "kantor_pusat": null,
-   "situs": null,
+   "tahun_berdiri": 2006,
+   "kantor_pusat": {
+    "kota": "Hong Kong",
+    "negara_iso2": "CN"
+   },
+   "situs": "https://www.gcltech.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Produksi polisilikon granular 269.200 ton pada 2024, naik 32 persen (situs GCL Technology).",
+     "segmen": [
+      "polisilikon"
+     ],
+     "nilai": 269200,
+     "satuan": "ton",
+     "jenis": "produksi",
+     "periode": "2024",
+     "cakupan": "polisilikon granular",
+     "sumber_url": "https://www.gcltech.com/about.html",
+     "sumber_judul": "企业概况 (profil perusahaan)",
+     "sumber_penerbit": "GCL Technology (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -3072,7 +3195,10 @@
    "fakta": [],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "tahun_berdiri": "https://en.wikipedia.org/wiki/GCL-Poly"
+    "tahun_berdiri": "https://www.gcltech.com/about.html",
+    "kantor_pusat": "https://www.gcltech.com/about.html",
+    "situs": "https://www.gcltech.com/about.html",
+    "kapasitas": "https://www.gcltech.com/about.html"
    }
   },
   {
@@ -3089,8 +3215,11 @@
     "inverter-string"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2005,
+   "kantor_pusat": {
+    "kota": "Ningbo",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.ginlong.com/",
    "logo": {
     "url": "/img/logo/org/en_34d6683e4e.png",
@@ -3137,7 +3266,11 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.solisinverters.com/global/companyprofile.html",
+    "kantor_pusat": "https://www.solisinverters.com/global/contactus.html"
+   }
   },
   {
    "id": "en_2f459b31a8",
@@ -3166,7 +3299,22 @@
    "status_tier1": [],
    "pabrik_indonesia": [],
    "pabrik_asean": [],
-   "mitra_indonesia": [],
+   "mitra_indonesia": [
+    {
+     "kutipan": "With the support from local distributor 7 Energi, who are highly recognized in Indonesia",
+     "badan_usaha": [
+      "7 Energi"
+     ],
+     "peran": "distributor lokal",
+     "sumber_url": "https://en.goodwe.com/win-win-lndonesian-photovoltaic-market-with-goodwe",
+     "sumber_judul": "Win-win Indonesian Photovoltaic market with GoodWe",
+     "sumber_penerbit": "GoodWe (situs resmi)",
+     "tanggal_terbit": "2022-03-25",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "kantor_indonesia": [],
    "tkdn": null,
    "proyek_indonesia": [],
@@ -3192,7 +3340,8 @@
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
     "tahun_berdiri": "https://en.goodwe.com/company-profile",
-    "kantor_pusat": "https://en.goodwe.com/company-profile"
+    "kantor_pusat": "https://en.goodwe.com/company-profile",
+    "mitra_indonesia": "https://en.goodwe.com/win-win-lndonesian-photovoltaic-market-with-goodwe"
    }
   },
   {
@@ -3444,11 +3593,46 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 2019,
    "kantor_pusat": null,
-   "situs": null,
+   "situs": "https://www.gstarsolar.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas sel 3 GW di Filipina menurut situs Gstar.",
+     "segmen": [
+      "sel"
+     ],
+     "nilai": 3,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diperiksa Desember 2026",
+     "cakupan": "Filipina",
+     "sumber_url": "https://www.gstarsolar.com/AboutUs.html",
+     "sumber_judul": "About Us",
+     "sumber_penerbit": "G-Star Pte.Ltd. (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    },
+    {
+     "kutipan": "Kapasitas modul 2 GW di Filipina menurut situs Gstar.",
+     "segmen": [
+      "modul"
+     ],
+     "nilai": 2,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diperiksa Desember 2026",
+     "cakupan": "Filipina",
+     "sumber_url": "https://www.gstarsolar.com/AboutUs.html",
+     "sumber_judul": "About Us",
+     "sumber_penerbit": "G-Star Pte.Ltd. (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -3481,7 +3665,12 @@
     }
    ],
    "fakta": [],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.gstarsolar.com/",
+    "situs": "https://www.gstarsolar.com/",
+    "kapasitas": "https://www.gstarsolar.com/AboutUs.html"
+   }
   },
   {
    "id": "en_727f78b7f5",
@@ -3558,7 +3747,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2012,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Seoul",
+    "negara_iso2": "KR"
+   },
    "situs": "https://qcells.com/",
    "logo": {
     "url": "/img/logo/org/en_a71319ce22.png",
@@ -3702,7 +3894,10 @@
     }
    ],
    "catatan_negara": "Wikidata menyebut DE; kurasi KR",
-   "catatan_koreksi": "Wikidata P159 menyebut lokasi pabrik Jerman, bukan kantor pusat grup; dibuang"
+   "catatan_koreksi": "Wikidata P159 menyebut lokasi pabrik Jerman, bukan kantor pusat grup; dibuang",
+   "sumber_isian": {
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Qcells"
+   }
   },
   {
    "id": "en_7669e47acc",
@@ -3722,7 +3917,7 @@
     "kota": "Michigan",
     "negara_iso2": "US"
    },
-   "situs": null,
+   "situs": "https://www.hscpoly.com/",
    "logo": null,
    "kapasitas": [],
    "pangsa_pasar": [
@@ -3790,7 +3985,10 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "Michigan"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "situs": "https://en.wikipedia.org/wiki/Hemlock_Semiconductor"
+   }
   },
   {
    "id": "en_623de51d6c",
@@ -3806,10 +4004,31 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2019,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Xiamen",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.hithium.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Pabrik perakitan modul dan sistem penyimpanan baterai di Mesquite, Texas, berkapasitas 10 GWh per tahun.",
+     "segmen": [
+      "bess"
+     ],
+     "nilai": 10,
+     "satuan": "GWh/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "pabrik Mesquite, Texas",
+     "sumber_url": "https://www.hithium.com/about/plants.html",
+     "sumber_judul": "Manufacturing Bases",
+     "sumber_penerbit": "HiTHIUM (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [
     {
      "kutipan": "Peringkat 4 sisi DC (sel) integrator BESS 2024 versi InfoLink.",
@@ -3860,7 +4079,9 @@
    ],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "tahun_berdiri": "https://en.hithium.com/about/plants.html"
+    "tahun_berdiri": "https://en.hithium.com/about/plants.html",
+    "kantor_pusat": "https://www.hithium.com/about/plants.html",
+    "kapasitas": "https://www.hithium.com/about/plants.html"
    }
   },
   {
@@ -3880,7 +4101,25 @@
    "kantor_pusat": null,
    "situs": "https://www.hounensolar.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Basis produksi Orangeburg berkapasitas 1 GW.",
+     "segmen": [
+      "modul"
+     ],
+     "nilai": 1,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "per 25 Des 2026",
+     "cakupan": "pabrik Orangeburg, Amerika Serikat",
+     "sumber_url": "https://www.hounensolar.com/",
+     "sumber_judul": "Hounen Solar, Manufacturing in the USA",
+     "sumber_penerbit": "Hounen Solar (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -3935,7 +4174,10 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "kapasitas": "https://www.hounensolar.com/"
+   }
   },
   {
    "id": "en_6bcb3f34b1",
@@ -4188,7 +4430,17 @@
      "asal": "pengayaan"
     }
    ],
-   "kantor_indonesia": [],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT Huawei Tech Investment",
+     "lokasi": "Kota Jakarta Selatan",
+     "provinsi": "DKI Jakarta",
+     "kategori": "telepon pintar",
+     "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=Huawei&page=2",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [
     {
@@ -4269,7 +4521,10 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://www.huawei.com/"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=Huawei&page=2"
+   }
   },
   {
    "id": "en_c8b4cfb7e6",
@@ -4357,7 +4612,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 1982,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Xianyang",
+    "negara_iso2": "CN"
+   },
    "situs": null,
    "logo": null,
    "kapasitas": [],
@@ -4388,7 +4646,10 @@
      "nilai": 1982
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "kantor_pusat": "http://www.irico.com.cn/"
+   }
   },
   {
    "id": "en_8ce6cc9a41",
@@ -4982,11 +5243,32 @@
     "sel"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2008,
+   "kantor_pusat": {
+    "kota": "Changshu",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.jolywood.cn/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Jolywood menyatakan memiliki pabrik sel TOPCon 16 GW.",
+     "segmen": [
+      "sel"
+     ],
+     "nilai": 16,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "per 25 Des 2026",
+     "cakupan": "pabrik sel TOPCon",
+     "sumber_url": "https://www.jolywood.com/cn/aboutus.html",
+     "sumber_judul": "中来简介",
+     "sumber_penerbit": "Jolywood (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -5027,7 +5309,12 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.jolywood.com/cn/history.html",
+    "kantor_pusat": "https://www.jolywood.com/cn/contact.html",
+    "kapasitas": "https://www.jolywood.com/cn/aboutus.html"
+   }
   },
   {
    "id": "en_b8a6b955e2",
@@ -5169,7 +5456,7 @@
     "bess"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 1988,
    "kantor_pusat": null,
    "situs": "https://www.kehua.com/",
    "logo": null,
@@ -5201,7 +5488,10 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.kehua.com/about-us.html"
+   }
   },
   {
    "id": "en_b20a2fe35d",
@@ -5439,7 +5729,7 @@
     "bess"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 2020,
    "kantor_pusat": {
     "kota": "Seoul",
     "negara_iso2": "KR"
@@ -5487,8 +5777,33 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "mitra_indonesia": [],
-   "kantor_indonesia": [],
+   "mitra_indonesia": [
+    {
+     "kutipan": "Pabrik sel baterai PT HLI Green Power di Karawang dibangun oleh konsorsium Hyundai dan LG.",
+     "badan_usaha": [
+      "PT HLI Green Power"
+     ],
+     "peran": "usaha patungan sel baterai bersama Hyundai",
+     "sumber_url": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+     "sumber_judul": "Meski LG Mundur dari Proyek RI, Pabrik Hyundai Tetap Produksi Baterai EV",
+     "sumber_penerbit": "Katadata",
+     "tanggal_terbit": "2025-04-24",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "asal": "pengayaan"
+    }
+   ],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT HLI Green Power",
+     "lokasi": "Karawang",
+     "provinsi": "Jawa Barat",
+     "kategori": "baterai",
+     "sumber_url": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [],
    "isu_dagang": [],
@@ -5524,7 +5839,10 @@
     }
    ],
    "sumber_isian": {
-    "pabrik_asean": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev"
+    "pabrik_asean": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/LG_Energy_Solution",
+    "kantor_indonesia": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+    "mitra_indonesia": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev"
    }
   },
   {
@@ -5549,7 +5867,25 @@
    },
    "situs": "https://www.lishen.com.cn",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas produksi baterai litium ion 31 GWh per tahun menurut situs perusahaan.",
+     "segmen": [
+      "bess"
+     ],
+     "nilai": 31,
+     "satuan": "GWh/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "diakses Desember 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://en.lishen.com.cn/",
+     "sumber_judul": "Lishen Battery",
+     "sumber_penerbit": "Lishen (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -5591,7 +5927,10 @@
      "nilai": "https://www.lishen.com.cn"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "kapasitas": "https://en.lishen.com.cn/"
+   }
   },
   {
    "id": "en_5812c37694",
@@ -5613,7 +5952,10 @@
     "polisilikon"
    ],
    "tahun_berdiri": 2006,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Xi'an",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.longi.com/",
    "logo": {
     "url": "/img/logo/org/en_5812c37694.png",
@@ -5874,7 +6216,10 @@
      "catatan": "http diubah ke https"
     }
    ],
-   "catatan_koreksi": "Wikidata P159 menyebut San Francisco; tidak cocok dengan situs perusahaan, dibuang"
+   "catatan_koreksi": "Wikidata P159 menyebut San Francisco; tidak cocok dengan situs perusahaan, dibuang",
+   "sumber_isian": {
+    "kantor_pusat": "https://www.longi.com/en/contact-us/"
+   }
   },
   {
    "id": "en_1537eaf78d",
@@ -5892,8 +6237,11 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2020,
+   "kantor_pusat": {
+    "kota": "Singapore",
+    "negara_iso2": "SG"
+   },
    "situs": "https://maxeon.com/",
    "logo": null,
    "kapasitas": [],
@@ -5944,7 +6292,11 @@
      "nilai": "https://maxeon.com/",
      "catatan": "http diubah ke https"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Maxeon_Solar_Technologies",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Maxeon_Solar_Technologies"
+   }
   },
   {
    "id": "en_78058d49da",
@@ -5965,7 +6317,7 @@
     "kota": "Thun",
     "negara_iso2": "CH"
    },
-   "situs": null,
+   "situs": "https://www.meyerburger.com/en/",
    "logo": {
     "url": "/img/logo/org/en_78058d49da.png",
     "sumber_url": "https://commons.wikimedia.org/wiki/File:Meyer_Burger.svg",
@@ -6012,7 +6364,10 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "Thun"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "situs": "https://en.wikipedia.org/wiki/Meyer_Burger"
+   }
   },
   {
    "id": "en_7bc9a7dec6",
@@ -6083,8 +6438,11 @@
     "tracker-mounting"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2013,
+   "kantor_pusat": {
+    "kota": "Fremont",
+    "negara_iso2": "US"
+   },
    "situs": "https://www.nextracker.com/",
    "logo": null,
    "kapasitas": [
@@ -6175,7 +6533,11 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://www.nextracker.com/"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Nextpower",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Nextpower"
+   }
   },
   {
    "id": "en_0ed28ca920",
@@ -6204,7 +6566,25 @@
     "tanggal_periksa": "2026-11-08",
     "tingkat_bukti": "via-pihak-ketiga"
    },
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "OCI membenahi pabrik polisilikon Malaysia menjadi berkapasitas 30.000 ton dalam tiga tahun sesudah dibeli pada 2017.",
+     "segmen": [
+      "polisilikon"
+     ],
+     "nilai": 30000,
+     "satuan": "t/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "sekitar 2020",
+     "cakupan": "pabrik Malaysia",
+     "sumber_url": "https://www.bernreuter.com/polysilicon/manufacturers/",
+     "sumber_judul": "Polysilicon Manufacturers",
+     "sumber_penerbit": "Bernreuter Research",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -6252,7 +6632,10 @@
      "nilai": "https://www.oci.co.kr",
      "catatan": "http diubah ke https"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kapasitas": "https://www.bernreuter.com/polysilicon/manufacturers/"
+   }
   },
   {
    "id": "en_dd3027b0b1",
@@ -6327,7 +6710,17 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kantor_indonesia": [],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT Panasonic Manufacturing Indonesia",
+     "lokasi": "Kota Jakarta Timur",
+     "provinsi": "DKI Jakarta",
+     "kategori": "pendingin ruangan",
+     "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=inverter",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [],
    "isu_dagang": [],
@@ -6368,7 +6761,10 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://www.panasonic.com/"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=inverter"
+   }
   },
   {
    "id": "en_41f0bcddf8",
@@ -6383,8 +6779,11 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2007,
+   "kantor_pusat": {
+    "kota": "Nanjing",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.phonosolar.com/",
    "logo": null,
    "kapasitas": [
@@ -6461,7 +6860,11 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.phonosolar.com/?Company-Introduction/",
+    "kantor_pusat": "https://www.phonosolar.com/?Contact-Us/"
+   }
   },
   {
    "id": "en_ccdb90d43c",
@@ -6479,8 +6882,11 @@
     "bess"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 1987,
+   "kantor_pusat": {
+    "kota": "Llíria",
+    "negara_iso2": "ES"
+   },
    "situs": "https://www.power-electronics.com/",
    "logo": {
     "url": "/img/logo/org/en_ccdb90d43c.png",
@@ -6516,7 +6922,11 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://power-electronics.com/about",
+    "kantor_pusat": "https://power-electronics.com/contact"
+   }
   },
   {
    "id": "en_d63cce32e4",
@@ -6532,11 +6942,49 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
-   "situs": null,
+   "tahun_berdiri": 1995,
+   "kantor_pusat": {
+    "kota": "Hyderabad",
+    "negara_iso2": "IN"
+   },
+   "situs": "https://premierenergies.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Kapasitas produksi modul surya 11,1 GW menurut situs perusahaan.",
+     "segmen": [
+      "modul"
+     ],
+     "nilai": 11.1,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "per 25 Des 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://premierenergies.com/",
+     "sumber_judul": "Premier Energies | Integrated Solar & Clean Tech Manufacturing",
+     "sumber_penerbit": "Premier Energies (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    },
+    {
+     "kutipan": "Kapasitas produksi sel surya 10,6 GW menurut situs perusahaan.",
+     "segmen": [
+      "sel"
+     ],
+     "nilai": 10.6,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "per 25 Des 2026",
+     "cakupan": "total perusahaan",
+     "sumber_url": "https://premierenergies.com/",
+     "sumber_judul": "Premier Energies | Integrated Solar & Clean Tech Manufacturing",
+     "sumber_penerbit": "Premier Energies (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -6571,7 +7019,13 @@
     }
    ],
    "fakta": [],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.premierenergies.com/about-premier",
+    "kantor_pusat": "https://premierenergies.com/",
+    "situs": "https://premierenergies.com/",
+    "kapasitas": "https://premierenergies.com/"
+   }
   },
   {
    "id": "en_9e0a280ba6",
@@ -6587,8 +7041,11 @@
     "tracker-mounting"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2010,
+   "kantor_pusat": {
+    "kota": "Alcobendas",
+    "negara_iso2": "ES"
+   },
    "situs": "https://www.pvhardware.com/",
    "logo": {
     "url": "/img/logo/org/en_9e0a280ba6.png",
@@ -6656,7 +7113,9 @@
    ],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "kapasitas": "https://pvhardware.com/en/about-us/our-story/"
+    "kapasitas": "https://pvhardware.com/en/about-us/our-story/",
+    "tahun_berdiri": "https://pvhardware.com/en/about-us/our-story/",
+    "kantor_pusat": "https://pvhardware.com/en/legal-note/"
    }
   },
   {
@@ -7081,7 +7540,7 @@
     "kota": "Ningbo",
     "negara_iso2": "CN"
    },
-   "situs": null,
+   "situs": "https://en.risen.com/",
    "logo": null,
    "kapasitas": [
     {
@@ -7208,7 +7667,10 @@
      "nilai": "Ningbo"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "situs": "https://en.risen.com/"
+   }
   },
   {
    "id": "en_6c53907a61",
@@ -7772,7 +8234,25 @@
    "status_tier1": [],
    "pabrik_indonesia": [],
    "pabrik_asean": [],
-   "mitra_indonesia": [],
+   "mitra_indonesia": [
+    {
+     "kutipan": "The Term Sheet was signed in collaboration with prominent entities, including PT Adaro Clean Energy Indonesia, Pacific Medco Solar Energy Pte. Ltd., and PT Energi Baru TBS.",
+     "badan_usaha": [
+      "PT Adaro Clean Energy Indonesia",
+      "Pacific Medco Solar Energy Pte. Ltd.",
+      "PT Energi Baru TBS"
+     ],
+     "peran": "mitra term sheet pasokan modul surya kandungan lokal (OEM)",
+     "sejak": "2024",
+     "sumber_url": "https://www.seraphim-energy.com/news/262",
+     "sumber_judul": "Supply Local Content PV Modules for Indonesia-Singapore Green Corridor Project",
+     "sumber_penerbit": "Seraphim (situs resmi)",
+     "tanggal_terbit": "2024-09-06",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "kantor_indonesia": [],
    "tkdn": null,
    "proyek_indonesia": [],
@@ -7811,7 +8291,8 @@
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
     "tahun_berdiri": "https://www.seraphim-energy.com/about-seraphim",
-    "kapasitas": "https://www.seraphim-energy.com/"
+    "kapasitas": "https://www.seraphim-energy.com/",
+    "mitra_indonesia": "https://www.seraphim-energy.com/news/262"
    }
   },
   {
@@ -7859,14 +8340,7 @@
     }
    ],
    "status_tier1": [],
-   "pabrik_indonesia": [
-    {
-     "kutipan": "In 2017 Sharp acquired a majority (56.7%) shareholding in Skytec UMC, which included the UMC Poland factory. === Factories === Poland : Sharp Manufacturing Poland Sp. z o.o., in Toruń, Poland (Europe) Indonesia : Sharp also has a refrigerator manufacturing facility in Karawang, Indonesia, established 2014.",
-     "sumber_url": "https://en.wikipedia.org/wiki/Sharp_Corporation",
-     "tanggal_periksa": "2026-11-08",
-     "tingkat_bukti": "via-pihak-ketiga"
-    }
-   ],
+   "pabrik_indonesia": [],
    "pabrik_asean": [
     {
      "kutipan": "Vestel will sell Sharp-branded white goods (except air conditioners), such as refrigerators and microwave ovens manufactured by Sharp in Thailand and China.",
@@ -7888,7 +8362,17 @@
     }
    ],
    "mitra_indonesia": [],
-   "kantor_indonesia": [],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT Sharp Electronics Indonesia",
+     "lokasi": "Kabupaten Karawang",
+     "provinsi": "Jawa Barat",
+     "kategori": "elektronika",
+     "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=sharp",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [],
    "isu_dagang": [],
@@ -7942,7 +8426,10 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://global.sharp"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=sharp"
+   }
   },
   {
    "id": "en_b5f47719ed",
@@ -7958,10 +8445,31 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Jiangyin",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.shuangliang.com/",
    "logo": null,
-   "kapasitas": [],
+   "kapasitas": [
+    {
+     "kutipan": "Proyek silikon monokristalin 40 GW milik Shuangliang Silicon Materials (Baotou) mulai melepas kapasitas pada 2022.",
+     "segmen": [
+      "wafer"
+     ],
+     "nilai": 40,
+     "satuan": "GW/tahun",
+     "jenis": "kapasitas-produksi",
+     "periode": "2022",
+     "cakupan": "proyek Baotou",
+     "sumber_url": "https://www.shuangliang.com/cn/about/aboutus/",
+     "sumber_judul": "公司简介",
+     "sumber_penerbit": "Shuangliang Eco-Energy (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
    "pangsa_pasar": [],
    "status_tier1": [],
    "pabrik_indonesia": [],
@@ -8002,7 +8510,11 @@
      "tingkat_bukti": "situs-sendiri"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "kantor_pusat": "https://www.shuangliangglobal.com/",
+    "kapasitas": "https://www.shuangliang.com/cn/about/aboutus/"
+   }
   },
   {
    "id": "en_ee9533b44d",
@@ -8097,7 +8609,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2013,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Shenzhen",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.sofarsolar.com/",
    "logo": {
     "url": "/img/logo/org/en_c116cdd8b2.png",
@@ -8135,7 +8650,8 @@
    ],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "tahun_berdiri": "https://www.sofarsolar.com/AboutSOFAR.html"
+    "tahun_berdiri": "https://www.sofarsolar.com/AboutSOFAR.html",
+    "kantor_pusat": "https://www.sofarsolar.com/contact.html"
    }
   },
   {
@@ -8346,7 +8862,7 @@
     "tracker-mounting"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 2004,
    "kantor_pusat": {
     "kota": "Molina de Segura",
     "negara_iso2": "ES"
@@ -8393,7 +8909,10 @@
      "nilai": "https://soltec.com/"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://soltec.com/"
+   }
   },
   {
    "id": "en_e7d96993c7",
@@ -8411,8 +8930,11 @@
     "bess"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 1997,
+   "kantor_pusat": {
+    "kota": "Hefei",
+    "negara_iso2": "CN"
+   },
    "situs": "https://sungrowpower.com",
    "logo": {
     "url": "/img/logo/org/en_e7d96993c7.png",
@@ -8655,7 +9177,11 @@
      "nilai": "https://sungrowpower.com",
      "catatan": "http diubah ke https"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Sungrow",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Sungrow"
+   }
   },
   {
    "id": "en_0587ef8e42",
@@ -8670,9 +9196,12 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
-   "situs": null,
+   "tahun_berdiri": 2012,
+   "kantor_pusat": {
+    "kota": "Wuxi",
+    "negara_iso2": "CN"
+   },
+   "situs": "https://www.sunportpower.com/",
    "logo": null,
    "kapasitas": [],
    "pangsa_pasar": [],
@@ -8707,7 +9236,12 @@
     }
    ],
    "fakta": [],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.sunportpower.com/",
+    "kantor_pusat": "https://www.sunportpower.com/",
+    "situs": "https://www.sunportpower.com/"
+   }
   },
   {
    "id": "en_9cfe6c67d0",
@@ -8939,7 +9473,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2009,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Changshu",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.talesun.com/",
    "logo": null,
    "kapasitas": [
@@ -9018,7 +9555,8 @@
    ],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "tahun_berdiri": "https://www.talesun.com/about.html"
+    "tahun_berdiri": "https://www.talesun.com/about.html",
+    "kantor_pusat": "https://www.talesun.com/contact.html"
    }
   },
   {
@@ -9036,7 +9574,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 1989,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Noida",
+    "negara_iso2": "IN"
+   },
    "situs": "https://www.tatapowersolar.com/",
    "logo": {
     "url": "/img/logo/org/en_f0ad6b60d7.png",
@@ -9108,7 +9649,8 @@
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
     "tahun_berdiri": "https://en.wikipedia.org/wiki/Tata_Power_Solar",
-    "wikipedia": "https://en.wikipedia.org/wiki/Tata_Power_Solar"
+    "wikipedia": "https://en.wikipedia.org/wiki/Tata_Power_Solar",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Tata_Power_Solar"
    }
   },
   {
@@ -9238,9 +9780,9 @@
     "modul"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 1958,
    "kantor_pusat": null,
-   "situs": null,
+   "situs": "https://www.tzeco.com/",
    "logo": null,
    "kapasitas": [
     {
@@ -9350,7 +9892,11 @@
     }
    ],
    "fakta": [],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.tzeco.com/about-us/company-profile/",
+    "situs": "https://www.tzeco.com/"
+   }
   },
   {
    "id": "en_a23a859808",
@@ -9420,7 +9966,7 @@
     "inverter-string"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
+   "tahun_berdiri": 2015,
    "kantor_pusat": {
     "kota": "Fremont",
     "negara_iso2": "US"
@@ -9496,7 +10042,10 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://www.tesla.com/de_de/energy"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Tesla_Energy"
+   }
   },
   {
    "id": "en_155549601e",
@@ -9938,7 +10487,17 @@
      "asal": "pengayaan"
     }
    ],
-   "kantor_indonesia": [],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT Trina Mas Agra Indonesia",
+     "lokasi": "Kabupaten Kendal",
+     "provinsi": "Jawa Tengah",
+     "kategori": "modul",
+     "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=trina",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [],
    "isu_dagang": [
@@ -10030,7 +10589,10 @@
      "catatan": "http diubah ke https"
     }
    ],
-   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi"
+   "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
+   "sumber_isian": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=trina"
+   }
   },
   {
    "id": "en_d83f5c739f",
@@ -10393,8 +10955,33 @@
    "status_tier1": [],
    "pabrik_indonesia": [],
    "pabrik_asean": [],
-   "mitra_indonesia": [],
-   "kantor_indonesia": [],
+   "mitra_indonesia": [
+    {
+     "kutipan": "Wärtsilä memulai operasi di Indonesia pada 1978 dengan diwakili PT Stowindo Power.",
+     "badan_usaha": [
+      "PT Stowindo Power"
+     ],
+     "peran": "perwakilan awal di Indonesia",
+     "sejak": "1978",
+     "sumber_url": "https://www.wartsila.com/idn",
+     "sumber_judul": "Wärtsilä di Indonesia",
+     "sumber_penerbit": "Wärtsilä (situs resmi)",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri",
+     "asal": "pengayaan"
+    }
+   ],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT Wärtsilä Indonesia",
+     "lokasi": "Kebayoran Lama, Jakarta",
+     "provinsi": "DKI Jakarta",
+     "kategori": "baterai",
+     "sumber_url": "https://www.wartsila.com/idn",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [],
    "isu_dagang": [],
@@ -10448,7 +11035,11 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://www.wartsila.com/"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kantor_indonesia": "https://www.wartsila.com/idn",
+    "mitra_indonesia": "https://www.wartsila.com/idn"
+   }
   },
   {
    "id": "en_5eb47d9ea3",
@@ -10517,8 +11108,11 @@
     "kaca"
    ],
    "segmen_belum_terbukti": [],
-   "tahun_berdiri": null,
-   "kantor_pusat": null,
+   "tahun_berdiri": 2008,
+   "kantor_pusat": {
+    "kota": "Wuhu",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.xinyisolar.com/",
    "logo": {
     "url": "/img/logo/org/en_d62cfd2865.png",
@@ -10555,7 +11149,14 @@
     }
    ],
    "status_tier1": [],
-   "pabrik_indonesia": [],
+   "pabrik_indonesia": [
+    {
+     "kutipan": "On October 20, 2026, the ignition ceremony for the second solar glass furnace of Xinyi Solar’s Indonesia project was successfully held in the Java Integrated Industrial and Port Estate (“JIIPE”), Indonesia.",
+     "sumber_url": "https://www.xinyisolar.com/en/NewsCenter/info.aspx?itemid=955&parent",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "pabrik_asean": [
     {
      "kutipan": "Enam fasilitas kaca surya Xinyi berada di Tiongkok dan Malaysia (hasil FY2024); lokasi dan kapasitas Malaysia tidak dirinci di sumber ini.",
@@ -10576,7 +11177,17 @@
     }
    ],
    "mitra_indonesia": [],
-   "kantor_indonesia": [],
+   "kantor_indonesia": [
+    {
+     "pabrikan": "PT Xinyi Solar Indonesia",
+     "lokasi": "Kabupaten Gresik",
+     "provinsi": "Jawa Timur",
+     "kategori": "kaca",
+     "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=xinyi",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   ],
    "tkdn": null,
    "proyek_indonesia": [],
    "isu_dagang": [],
@@ -10610,7 +11221,13 @@
      "tingkat_bukti": "via-pihak-ketiga",
      "nilai": "https://www.xinyisolar.com/"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Xinyi_Solar",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Xinyi_Solar",
+    "pabrik_indonesia": "https://www.xinyisolar.com/en/NewsCenter/info.aspx?itemid=955&parent",
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=xinyi"
+   }
   },
   {
    "id": "en_f885d28578",
@@ -10800,7 +11417,10 @@
    ],
    "segmen_belum_terbukti": [],
    "tahun_berdiri": 2006,
-   "kantor_pusat": null,
+   "kantor_pusat": {
+    "kota": "Suqian",
+    "negara_iso2": "CN"
+   },
    "situs": "https://www.znshinesolar.com/",
    "logo": null,
    "kapasitas": [
@@ -10839,7 +11459,14 @@
      "asal": "pengayaan"
     }
    ],
-   "pabrik_indonesia": [],
+   "pabrik_indonesia": [
+    {
+     "kutipan": "New production sites in China and Indonesia are planned to expand our capacity.",
+     "sumber_url": "https://www.znshinesolar.com/aboutus.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "pabrik_asean": [],
    "mitra_indonesia": [],
    "kantor_indonesia": [],
@@ -10879,7 +11506,9 @@
    ],
    "segmen_catatan": "segmen kurasi tim; tanpa teks sumber untuk diverifikasi",
    "sumber_isian": {
-    "tahun_berdiri": "https://www.znshinesolar.com/aboutus.html"
+    "tahun_berdiri": "https://www.znshinesolar.com/aboutus.html",
+    "kantor_pusat": "https://www.znshinesolar.com/contact-us.html",
+    "pabrik_indonesia": "https://www.znshinesolar.com/aboutus.html"
    }
   }
  ]

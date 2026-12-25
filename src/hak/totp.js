@@ -35,7 +35,7 @@ export async function totpSiapkan(env, akun, rahasiaEnc) {
   gDaftar(akun, "akun_totp", "tambah");
   if (typeof rahasiaEnc !== "string" || rahasiaEnc.length < 40 || rahasiaEnc.length > 200) throw salah("rahasia tidak sah");
   return tanpaTabel(async () => {
-    const r = await env.DB.prepare("INSERT INTO akun_totp (akun_id, rahasia_enc) VALUES (?, ?) ON CONFLICT (akun_id) DO UPDATE SET rahasia_enc = excluded.rahasia_enc, langkah_terakhir = 0, dibuat = unixepoch() WHERE akun_totp.aktif = 0")
+    const r = await env.DB.prepare("INSERT INTO akun_totp (akun_id, rahasia_enc) SELECT ?1, ?2 WHERE NOT EXISTS (SELECT 1 FROM akun_totp WHERE akun_id = ?1 AND aktif = 1) ON CONFLICT (akun_id) DO UPDATE SET rahasia_enc = excluded.rahasia_enc, langkah_terakhir = 0, dibuat = unixepoch() WHERE akun_totp.aktif = 0")
       .bind(akun.id, rahasiaEnc).run();
     return r.meta.changes === 1 ? { ok: true } : { sudah: true };
   });

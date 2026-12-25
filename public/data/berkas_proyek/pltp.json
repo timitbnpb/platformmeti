@@ -1,0 +1,803 @@
+{
+ "id": "pltp",
+ "nama": {
+  "id": "PLTP (panas bumi)",
+  "en": "Geothermal power plant",
+  "zh": "地热电站"
+ },
+ "ringkas": {
+  "id": "Pembangkit panas bumi yang memasok listrik sepanjang hari ke jaringan. Risiko terbesarnya ada pada pengeboran awal, harga jual, gas beracun, dan persetujuan warga serta kehutanan.",
+  "en": "A geothermal plant supplying the grid around the clock. The main risks are early drilling, the power price, toxic gas, and community and forestry consent.",
+  "zh": "全天向电网供电的地热电站。主要风险在于早期钻井、电价、有毒气体以及居民和林业许可。"
+ },
+ "ikon": "panas-bumi",
+ "teknologi": [
+  "panas-bumi"
+ ],
+ "alat": "pltp",
+ "isian": {
+  "prov": "32",
+  "kapasitas": 55
+ },
+ "kata": [
+  "panas bumi",
+  "geothermal",
+  "pltp",
+  "eksplorasi",
+  "drilling",
+  "uap",
+  "binary",
+  "wkp"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Sebagian besar potensi belum dipakai",
+    "en": "Most of the potential is unused",
+    "zh": "大部分潜力尚未开发"
+   },
+   "isi": {
+    "id": "Kementerian ESDM mencatat potensi panas bumi 23.202,77 MW dengan kapasitas terpasang 2.776,39 MW pada 2026. Potensi itu gabungan sumber daya dan cadangan, sehingga tiap lapangan tetap harus dibuktikan dengan pengeboran.",
+    "en": "The energy ministry records 23,202.77 MW of geothermal potential against 2,776.39 MW installed in 2026. The potential mixes resources and reserves, so each field still has to be proven by drilling.",
+    "zh": "能矿部2026年记载地热潜力23202.77 MW，装机2776.39 MW。潜力含资源量和储量，每个地热田仍须钻井证实。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: potensi dan kapasitas panas bumi (IIGCE 2026)",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/kejar-potensi-panas-bumi-nomor-satu-dunia-bahlil-minta-pengembang-tak-tahan-konsesi",
+     "tanggal": "2026-08-19"
+    },
+    {
+     "nama": "Ditjen EBTKE: Laporan Kinerja 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Rencana listrik nasional menambah 5,2 GW",
+    "en": "The national plan adds 5.2 GW",
+    "zh": "国家规划新增5.2 GW"
+   },
+   "isi": {
+    "id": "RUPTL PLN 2025-2034 merencanakan tambahan 5,2 GW panas bumi. Lapangan butuh bertahun-tahun dari survei sampai beroperasi, jadi pekerjaan awal harus dimulai jauh sebelum listriknya diperlukan.",
+    "en": "PLN's 2025-2034 plan adds 5.2 GW of geothermal. A field takes years from survey to operation, so early work must start long before the power is needed.",
+    "zh": "PLN 2025-2034年规划新增5.2 GW地热。地热田从勘查到投产需要多年，前期工作须远早于用电需求启动。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: pengumuman RUPTL PLN 2025-2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Unit baru masih bertambah",
+    "en": "New units are still being added",
+    "zh": "新机组仍在增加"
+   },
+   "isi": {
+    "id": "Pada 2025 Ijen Unit 1 (34 MW), Salak Binary (16,15 MW), dan Lumut Balai Unit 2 (55 MW) mendapat sertifikat laik operasi. Laporan yang sama mencatat kendala kabel, jadwal siaga libur akhir tahun, dan pasokan uap, pelajaran yang berguna untuk proyek berikutnya.",
+    "en": "In 2025 Ijen Unit 1 (34 MW), Salak Binary (16.15 MW) and Lumut Balai Unit 2 (55 MW) received operating certificates. The same report records cable, year-end holiday standby and steam supply problems that later projects can learn from.",
+    "zh": "2025年Ijen一号机组（34 MW）、Salak双工质机组（16.15 MW）和Lumut Balai二号机组（55 MW）取得运行合格证。同一报告记录了电缆、年末节假日戒备期和蒸汽供应问题，可供后续项目借鉴。"
+   },
+   "sumber": [
+    {
+     "nama": "Ditjen EBTKE: Laporan Kinerja 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Uap kering",
+    "en": "Dry steam",
+    "zh": "干蒸汽"
+   },
+   "isi": {
+    "id": "Uap dari sumur langsung memutar turbin. Hanya berlaku di reservoir yang menghasilkan uap; Kamojang adalah lapangan PLTP pertama di Indonesia.",
+    "en": "Steam from the wells drives the turbine directly. It works only in vapour reservoirs; Kamojang was Indonesia's first geothermal power field.",
+    "zh": "井口蒸汽直接驱动汽轮机，仅适用于蒸汽型储层。Kamojang是印尼首个地热发电田。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Reservoir dominan uap",
+    "en": "Vapour-dominated reservoirs",
+    "zh": "蒸汽主导储层"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: Lapangan Kamojang, PLTP pertama di Indonesia",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/lapangan-kamojang-pltp-pertama-di-indonesia",
+     "tanggal": "2010-07-11"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Flash: air panas dipisahkan menjadi uap",
+    "en": "Flash steam from hot water",
+    "zh": "热水闪蒸"
+   },
+   "isi": {
+    "id": "Fluida bersuhu tinggi diturunkan tekanannya sehingga sebagian menjadi uap, sisanya disuntikkan kembali. Perlu pemisah, pipa, dan sumur injeksi.",
+    "en": "High-temperature fluid is depressurised so part flashes to steam and the rest is reinjected. It needs separators, pipes and injection wells.",
+    "zh": "高温流体降压后部分闪蒸为蒸汽，其余回灌。需要分离器、管线和回灌井。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Reservoir dominan air bersuhu tinggi",
+    "en": "High-temperature liquid reservoirs",
+    "zh": "高温液态主导储层"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Siklus biner",
+    "en": "Binary cycle",
+    "zh": "双工质循环"
+   },
+   "isi": {
+    "id": "Panas fluida dipindahkan ke cairan kerja bertitik didih rendah, sehingga air buangan pembangkit lama juga bisa dimanfaatkan. Salak Binary 16,15 MW beroperasi sejak 2025.",
+    "en": "Heat is passed to a low-boiling working fluid, so brine from an existing plant can also be used. The 16.15 MW Salak Binary unit has operated since 2025.",
+    "zh": "热量传给低沸点工质，现有电站的尾水也能利用。16.15 MW的Salak双工质机组于2025年投运。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Suhu sedang atau tambahan di lapangan yang sudah berjalan",
+    "en": "Medium temperature or add-ons to running fields",
+    "zh": "中温资源或在运地热田增容"
+   },
+   "sumber": [
+    {
+     "nama": "Ditjen EBTKE: Laporan Kinerja 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Panas bumi yang direkayasa",
+    "en": "Engineered geothermal systems",
+    "zh": "增强型地热系统"
+   },
+   "isi": {
+    "id": "Batuan panas yang kurang air direkahkan agar fluida bisa mengalir. Risiko gempa kecil, biaya, dan hasil jangka panjang harus diuji dulu.",
+    "en": "Hot rock with little water is fractured so fluid can flow. Induced seismicity, cost and long-term output must be tested first.",
+    "zh": "对缺水热岩进行压裂使流体循环。诱发地震、成本和长期产量须先验证。"
+   },
+   "matang": "riset",
+   "cocok": {
+    "id": "Penelitian, belum untuk rencana pasokan",
+    "en": "Research, not yet for supply planning",
+    "zh": "适合研究，暂不纳入供电规划"
+   },
+   "sumber": []
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Survei permukaan mana yang paling menaikkan peluang sumur pertama berhasil",
+    "en": "Which surface surveys most improve first-well success",
+    "zh": "哪些地表勘查最能提高首井成功率"
+   },
+   "isi": {
+    "id": "Sumur gagal adalah biaya terbesar di awal. Bandingkan ramalan geologi, geokimia, dan geofisika dengan hasil bor di lapangan yang datanya tersedia.",
+    "en": "Failed wells are the biggest early cost. Compare geology, geochemistry and geophysics forecasts with drilling results where data exist.",
+    "zh": "失败井是早期最大成本。在有数据的地热田比较地质、地化和物探预测与钻探结果。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa injeksi yang menjaga tekanan reservoir",
+    "en": "How much reinjection holds reservoir pressure",
+    "zh": "回灌多少才能保持储层压力"
+   },
+   "isi": {
+    "id": "Penurunan produksi menggerus pendapatan. Uji dengan pemantauan tekanan, pelacak, dan model reservoir yang diperbarui tiap tahun.",
+    "en": "Output decline erodes revenue. Test with pressure monitoring, tracers and a reservoir model updated yearly.",
+    "zh": "产量衰减侵蚀收入。用压力监测、示踪剂和逐年更新的储层模型检验。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bagaimana gas H2S menyebar di permukiman sekitar sumur",
+    "en": "How H2S disperses into homes near wells",
+    "zh": "硫化氢如何向井场周边居民区扩散"
+   },
+   "isi": {
+    "id": "Jarak aman bergantung pada angin dan bentuk lahan. Pasang sensor di titik warga dan bandingkan dengan model sebaran sebelum uji sumur.",
+    "en": "Safe distance depends on wind and terrain. Place sensors at homes and compare with dispersion models before well tests.",
+    "zh": "安全距离取决于风向和地形。在居民点布设传感器，试井前与扩散模型比对。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah panas sisa bisa dipakai warga",
+    "en": "Can residents use leftover heat",
+    "zh": "余热能否供居民利用"
+   },
+   "isi": {
+    "id": "Pengeringan hasil kebun atau kolam air panas memberi manfaat lokal. Uji permintaan dan biaya pipa lewat satu percontohan.",
+    "en": "Crop drying or hot pools give local benefit. Test demand and piping cost with one pilot.",
+    "zh": "烘干农产品或温泉可带来本地收益。通过一个试点检验需求和管道成本。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Pembelian listrik dan dukungan eksplorasi",
+    "en": "Power purchase and exploration support",
+    "zh": "购电与勘探支持"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 mengatur harga pembelian listrik PLTP dan membuka dukungan pemerintah berupa data, penugasan eksplorasi, penanggungan risiko, dan fasilitas pembiayaan.",
+    "en": "Presidential Regulation 112/2022 sets the pricing of geothermal power and allows government support through data, assigned exploration, risk cover and financing facilities.",
+    "zh": "总统条例112/2022规范地热购电价格，并允许政府提供数据、指派勘探、风险分担和融资支持。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 tentang energi terbarukan untuk penyediaan listrik",
+     "url": "https://jdih.kemenkeu.go.id/api/download/7332a343-0623-4d26-80f2-9d8f62a5c2ba/2022perpres112.pdf",
+     "tanggal": "2022-09-13"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "judul": {
+    "id": "Fasilitas mitigasi risiko eksplorasi",
+    "en": "Exploration risk mitigation facility",
+    "zh": "勘探风险缓释机制"
+   },
+   "isi": {
+    "id": "Fasilitas GREM yang dikelola PT SMI membiayai eksplorasi. Laporan 2026 mencatat persetujuannya berjalan lebih lambat daripada rencana, jadi jadwal proyek perlu memberi ruang. Dananya juga diperkecil lewat restrukturisasi 2025, jadi pastikan ruang pembiayaan masih ada.",
+    "en": "The GREM facility run by PT SMI finances exploration. A 2026 report says approvals run behind plan, so the project schedule needs slack. Its funding was also reduced in a 2025 restructuring, so confirm that room is still available.",
+    "zh": "由PT SMI管理的GREM机制为勘探融资。2026年的报告称审批慢于计划，项目进度须留余量。 2025年重组还缩减了其资金，须确认仍有融资额度。"
+   },
+   "sumber": [
+    {
+     "nama": "Green Climate Fund: laporan kinerja tahunan FP083, mitigasi risiko sumber daya panas bumi",
+     "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-10/gcf-fp083-apr-2025-v1.pdf",
+     "tanggal": "2026-04-16"
+    }
+   ],
+   "href": "/investasi"
+  },
+  {
+   "judul": {
+    "id": "Kawasan hutan dan konservasi",
+    "en": "Forest and conservation areas",
+    "zh": "林区与保护区"
+   },
+   "isi": {
+    "id": "Panas bumi di kawasan hutan butuh izin atau persetujuan kehutanan (UU 21/2014, telah diubah UU 6/2023). Di kawasan pelestarian alam berlaku Permenhut 27/2025 yang diubah Permenhut 7/2026. Periksa status lahan sebelum menetapkan titik bor dan jalur pipa.",
+    "en": "Geothermal work in forest areas needs forestry permits or approval (Law 21/2014, since amended by Law 6/2023). In nature conservation areas, Forestry Minister Regulation 27/2025, amended by Regulation 7/2026, applies. Check land status before fixing well pads and pipe routes.",
+    "zh": "林区地热活动须取得林业许可或批准（2014年第21号法律，后经2023年第6号法律修订）。自然保护区域适用经2026年第7号条例修订的林业部长2025年第27号条例。确定井场和管线前先核查土地属性。"
+   },
+   "sumber": [
+    {
+     "nama": "UU 21/2014 tentang Panas Bumi",
+     "url": "https://peraturan.bpk.go.id/Download/28012/UU%20Nomor%2021%20Tahun%202014.pdf",
+     "tanggal": "2014"
+    },
+    {
+     "nama": "Permenhut 27/2025, pemanfaatan jasa lingkungan di kawasan suaka alam, pelestarian alam, dan taman buru (diubah Permenhut 7/2026)",
+     "url": "https://peraturan.bpk.go.id/Details/337019/permenhut-no-27-tahun-2025",
+     "tanggal": "2025-12-11"
+    }
+   ],
+   "href": "/perizinan"
+  },
+  {
+   "judul": {
+    "id": "Bonus produksi untuk daerah",
+    "en": "Production bonus to the region",
+    "zh": "地区生产奖金"
+   },
+   "isi": {
+    "id": "Pengembang membayar bonus produksi kepada daerah penghasil: 1% pendapatan kotor untuk penjualan uap dan 0,5% untuk penjualan listrik.",
+    "en": "Developers pay producing regions a production bonus of 1% of gross revenue on steam sales and 0.5% on power sales.",
+    "zh": "开发商向产地支付生产奖金：售汽按总收入1%，售电按0.5%。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: bonus produksi panas bumi",
+     "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/bonus-produksi-panas-bumi-untuk-meningkatkan-taraf-hidup-masyarakat-lokal",
+     "tanggal": "2018-01-08"
+    }
+   ],
+   "href": "/wilayah"
+  },
+  {
+   "judul": {
+    "id": "Jaringan dan rencana PLN",
+    "en": "Grid and PLN plan",
+    "zh": "电网与PLN规划"
+   },
+   "isi": {
+    "id": "Lapangan panas bumi sering jauh dari beban. Jalur transmisi, gardu, dan tahun masuk menurut RUPTL dipastikan sebelum sumur produksi dibor.",
+    "en": "Geothermal fields are often far from demand. Line, substation and entry year under the RUPTL are fixed before production drilling.",
+    "zh": "地热田常远离负荷。钻生产井前须确定输电线路、变电站和RUPTL列明的投产年份。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: pengumuman RUPTL PLN 2025-2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "href": "/jaringan"
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Warga sekitar dan masyarakat adat",
+    "en": "Nearby residents and Indigenous communities",
+    "zh": "周边居民与原住民社区"
+   },
+   "bayar": {
+    "id": "Risiko gas, bising, lahan, air, dan perubahan ruang hidup.",
+    "en": "Gas, noise, land, water and changes to living space.",
+    "zh": "气体、噪声、土地、水源和生活空间变化的风险。"
+   },
+   "dapat": {
+    "id": "Jalan, pekerjaan, dan manfaat dari bonus produksi daerah.",
+    "en": "Roads, jobs and benefit from the regional production bonus.",
+    "zh": "道路、就业和地区生产奖金带来的收益。"
+   },
+   "jaga": {
+    "id": "Persetujuan sejak sebelum survei, hak menolak, ganti rugi, dan pengaduan yang dijawab.",
+    "en": "Consent sought before surveys, a right to refuse, compensation and answered complaints.",
+    "zh": "勘查前征求同意、保障拒绝权、补偿并回应投诉。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengembang",
+    "en": "Developer",
+    "zh": "开发商"
+   },
+   "bayar": {
+    "id": "Sumur gagal dan modal yang tertahan bertahun-tahun.",
+    "en": "Failed wells and capital locked up for years.",
+    "zh": "失败井和多年占用的资金。"
+   },
+   "dapat": {
+    "id": "Penjualan listrik jangka panjang.",
+    "en": "Long-term power sales.",
+    "zh": "长期售电收入。"
+   },
+   "jaga": {
+    "id": "Pengeboran bertahap dengan titik keputusan yang jelas.",
+    "en": "Staged drilling with clear decision points.",
+    "zh": "分阶段钻探并设明确决策点。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pekerja pengeboran dan operasi",
+    "en": "Drilling and operations crews",
+    "zh": "钻井与运行人员"
+   },
+   "bayar": {
+    "id": "Gas beracun, tekanan tinggi, dan suhu tinggi.",
+    "en": "Toxic gas, high pressure and heat.",
+    "zh": "有毒气体、高压和高温。"
+   },
+   "dapat": {
+    "id": "Upah dan keahlian.",
+    "en": "Wages and skills.",
+    "zh": "工资和技能。"
+   },
+   "jaga": {
+    "id": "Petugas bersertifikat, detektor H2S, latihan darurat, dan pelaporan kejadian.",
+    "en": "Certified crews, H2S detectors, emergency drills and incident reporting.",
+    "zh": "持证人员、硫化氢检测仪、应急演练和事故报告。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pelanggan",
+    "en": "PLN and customers",
+    "zh": "PLN与用户"
+   },
+   "bayar": {
+    "id": "Harga beli dan biaya jaringan.",
+    "en": "Purchase price and grid cost.",
+    "zh": "购电价和电网费用。"
+   },
+   "dapat": {
+    "id": "Daya yang stabil siang dan malam.",
+    "en": "Steady power day and night.",
+    "zh": "昼夜稳定供电。"
+   },
+   "jaga": {
+    "id": "Harga sesuai aturan dan jaminan kinerja.",
+    "en": "Price within rules and performance guarantees.",
+    "zh": "价格合规并设性能保证。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Negara dan daerah",
+    "en": "State and region",
+    "zh": "国家与地区"
+   },
+   "bayar": {
+    "id": "Dukungan eksplorasi dan penanggungan risiko.",
+    "en": "Exploration support and risk cover.",
+    "zh": "勘探支持和风险分担。"
+   },
+   "dapat": {
+    "id": "Pendapatan, bonus produksi, dan emisi lebih rendah.",
+    "en": "Revenue, production bonus and lower emissions.",
+    "zh": "财政收入、生产奖金和减排。"
+   },
+   "jaga": {
+    "id": "Data hasil bor dibuka dan penggunaan bonus diumumkan.",
+    "en": "Publish drilling data and bonus spending.",
+    "zh": "公开钻探数据和奖金用途。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengguna air dan hutan",
+    "en": "Water and forest users",
+    "zh": "用水与用林者"
+   },
+   "bayar": {
+    "id": "Kemungkinan terganggunya mata air, kebun, dan habitat.",
+    "en": "Possible disruption of springs, gardens and habitat.",
+    "zh": "泉水、园地和栖息地可能受扰。"
+   },
+   "dapat": {
+    "id": "Pemantauan lingkungan yang bisa diakses.",
+    "en": "Accessible environmental monitoring.",
+    "zh": "可查阅的环境监测。"
+   },
+   "jaga": {
+    "id": "Data dasar sebelum bor, pantauan berkala, dan pemulihan lahan.",
+    "en": "Baseline before drilling, periodic monitoring and land restoration.",
+    "zh": "钻探前建立基线、定期监测并复垦。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Berbagi risiko eksplorasi",
+    "en": "Sharing exploration risk",
+    "zh": "分担勘探风险"
+   },
+   "isi": {
+    "id": "Penelitian IFC atas 2.613 sumur menemukan keberhasilan rata-rata 59% pada lima sumur pertama. Tahap ini layak dibagi dengan dana publik atau mitra berpengalaman.",
+    "en": "An IFC study of 2,613 wells found average success of 59% for the first five wells. This stage merits sharing with public funds or experienced partners.",
+    "zh": "IFC对2613口井的研究发现，前五口井平均成功率为59%。这一阶段宜与公共资金或有经验的伙伴分担。"
+   },
+   "peran": {
+    "id": "Pemerintah dan PT SMI menanggung sebagian risiko; pengembang mengebor.",
+    "en": "Government and PT SMI carry part of the risk; the developer drills.",
+    "zh": "政府和PT SMI分担部分风险，开发商负责钻井。"
+   },
+   "sumber": [
+    {
+     "nama": "IFC: Success of Geothermal Wells, A Global Study",
+     "url": "https://documents1.worldbank.org/curated/en/305681468168834775/pdf/782300WP0Succe00Box0377330B0PUBLIC0.pdf",
+     "tanggal": "2013"
+    },
+    {
+     "nama": "Green Climate Fund: laporan kinerja tahunan FP083, mitigasi risiko sumber daya panas bumi",
+     "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-10/gcf-fp083-apr-2025-v1.pdf",
+     "tanggal": "2026-04-16"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pembiayaan konstruksi bersama",
+    "en": "Co-financing construction",
+    "zh": "联合建设融资"
+   },
+   "isi": {
+    "id": "ADB menyepakati pembiayaan US$92,6 juta untuk perluasan PLTP Muara Laboh 83 MW, contoh pinjaman pembangunan yang mendampingi modal pengembang.",
+    "en": "ADB agreed US$92.6 million for the 83 MW Muara Laboh expansion, an example of development lending alongside developer equity.",
+    "zh": "亚开行为83 MW的Muara Laboh扩建提供9260万美元融资，是开发性贷款与开发商股本配合的实例。"
+   },
+   "peran": {
+    "id": "Pemberi pinjaman menguji kajian sosial lingkungan; pengembang menyediakan modal.",
+    "en": "Lenders test environmental and social studies; the developer provides equity.",
+    "zh": "贷款方审查环境与社会评估，开发商提供股本。"
+   },
+   "sumber": [
+    {
+     "nama": "ADB: pembiayaan perluasan PLTP Muara Laboh",
+     "url": "https://www.adb.org/id/news/adb-supports-indonesia-green-energy-transition-geothermal-expansion-project",
+     "tanggal": "2025-01-14"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kesepakatan dengan desa sebelum survei",
+    "en": "Agreement with villages before surveys",
+    "zh": "勘查前与村庄达成协议"
+   },
+   "isi": {
+    "id": "Di Poco Leok, Flores, KfW menyarankan perbaikan proses informasi dan persetujuan setelah ada pengaduan warga. Bangun proses itu sejak awal, dengan pendamping independen. KfW juga menangguhkan pembiayaan infrastruktur proyek itu sejak akhir 2024.",
+    "en": "At Poco Leok, Flores, KfW recommended better information and consent processes after a community complaint. Build that process from the start, with independent facilitators. KfW has also suspended financing for the project's planned infrastructure since the end of 2024.",
+    "zh": "在弗洛勒斯的Poco Leok，居民投诉后KfW建议改进信息告知和同意程序。应从一开始就建立该程序并请独立协调人。 KfW还自2024年底起暂停对该项目拟建基础设施的融资。"
+   },
+   "peran": {
+    "id": "Desa dan lembaga adat memutuskan; pengembang membuka data; pendamping mencatat.",
+    "en": "Villages and customary bodies decide; the developer opens its data; facilitators record.",
+    "zh": "村庄和习惯法机构决定，开发商公开数据，协调人记录。"
+   },
+   "sumber": [
+    {
+     "nama": "KfW: tanggapan tentang proyek Ulumbu (Poco Leok)",
+     "url": "https://media.business-humanrights.org/media/documents/KfW_response_to_Business__Human_Rights_Centre_Poco_Leok_Ulumbu_December_2025.pdf",
+     "tanggal": "2025-12"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Survei dan persetujuan awal",
+    "en": "Survey and early consent",
+    "zh": "勘查与前期同意"
+   },
+   "isi": {
+    "id": "Survei geologi, geokimia, dan geofisika, pemeriksaan status hutan, dan musyawarah dengan warga.",
+    "en": "Geological, geochemical and geophysical surveys, forest status checks and community deliberation.",
+    "zh": "地质、地化和物探勘查，核查林地属性并与居民协商。"
+   },
+   "syarat": {
+    "id": "Ada persetujuan warga yang terdokumentasi dan sasaran bor yang masuk akal.",
+    "en": "Documented community consent and a credible drilling target.",
+    "zh": "有书面记录的居民同意和可信的钻探目标。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengeboran eksplorasi",
+    "en": "Exploration drilling",
+    "zh": "勘探钻井"
+   },
+   "isi": {
+    "id": "Beberapa sumur, uji alir, dan model reservoir awal, dengan pengawasan gas di sekitar lokasi.",
+    "en": "A few wells, flow tests and a first reservoir model, with gas monitoring around the site.",
+    "zh": "钻数口井、放喷测试并建立初步储层模型，同时监测周边气体。"
+   },
+   "syarat": {
+    "id": "Cadangan terbukti cukup untuk masa perjanjian jual beli.",
+    "en": "Proven reserves cover the power purchase term.",
+    "zh": "探明储量足以覆盖购电协议期。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sumur produksi dan pembangkit",
+    "en": "Production wells and plant",
+    "zh": "生产井与电站"
+   },
+   "isi": {
+    "id": "Sumur produksi dan injeksi, pipa uap, pembangkit, serta transmisi dibangun dengan jadwal yang saling mengunci.",
+    "en": "Production and injection wells, steam pipes, plant and transmission built on an interlocked schedule.",
+    "zh": "按联动进度建设生产井、回灌井、蒸汽管线、电站和输电线路。"
+   },
+   "syarat": {
+    "id": "Lulus uji laik operasi dan uji keselamatan gas.",
+    "en": "Operating certificate and gas safety tests passed.",
+    "zh": "通过运行合格认证和气体安全测试。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi dan perawatan lapangan",
+    "en": "Operation and field upkeep",
+    "zh": "运行与地热田维护"
+   },
+   "isi": {
+    "id": "Pantau tekanan dan suhu, bor sumur pengganti bila perlu, dan laporkan lingkungan serta keluhan.",
+    "en": "Monitor pressure and temperature, drill make-up wells when needed and report environment and complaints.",
+    "zh": "监测压力和温度，必要时钻补充井，并报告环境与投诉。"
+   },
+   "syarat": {
+    "id": "Penambahan unit hanya bila data reservoir beberapa tahun menunjukkan cadangan masih kuat.",
+    "en": "Add units only when several years of reservoir data show reserves hold.",
+    "zh": "只有多年储层数据显示储量稳定时才扩建。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Sumur eksplorasi gagal",
+    "en": "Exploration wells fail",
+    "zh": "勘探井失败"
+   },
+   "isi": {
+    "id": "Survei lebih rinci, pengeboran bertahap, penanggungan risiko, dan anggaran yang siap rugi di tahap awal.",
+    "en": "Better surveys, staged drilling, risk cover and an early-stage budget that can absorb loss.",
+    "zh": "加强勘查、分阶段钻探、风险分担并准备可承受损失的前期预算。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Paparan gas H2S",
+    "en": "H2S exposure",
+    "zh": "硫化氢暴露"
+   },
+   "isi": {
+    "id": "Paparan diduga H2S di Sorik Marapi pada Januari 2021 menewaskan 5 orang. Tetapkan zona aman, sensor, sirene, dan pengosongan sawah sebelum sumur dibuka; hanya petugas bersertifikat yang bekerja.",
+    "en": "A suspected H2S exposure at Sorik Marapi in January 2021 killed 5 people. Set safety zones, sensors and sirens and clear fields before opening a well; only certified crews work.",
+    "zh": "2021年1月Sorik Marapi疑似硫化氢暴露造成5人死亡。开井前划定安全区、布设传感器和警报并清空田地，仅持证人员作业。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: hasil investigasi lapangan paparan gas H2S di PLTP Sorik Marapi",
+     "url": "https://www.esdm.go.id/en/berita-unit/directorate-general-ebtke/hasil-investigasi-lapangan-terkait-kejadian-diduga-paparan-gas-h2s-pada-pltp-sorik-marapi",
+     "tanggal": "2021"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Penolakan warga",
+    "en": "Community opposition",
+    "zh": "居民反对"
+   },
+   "isi": {
+    "id": "Terbuka sejak survei, terima kemungkinan pindah lokasi atau batal, dan jangan mengandalkan pengawalan aparat.",
+    "en": "Be open from the survey stage, accept relocating or cancelling, and do not rely on security escorts.",
+    "zh": "从勘查阶段公开信息，接受改址或取消，不依赖安保护送。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Produksi uap turun",
+    "en": "Steam output declines",
+    "zh": "蒸汽产量衰减"
+   },
+   "isi": {
+    "id": "Injeksi kembali, pemantauan reservoir, dan cadangan biaya sumur pengganti.",
+    "en": "Reinjection, reservoir monitoring and a reserve for make-up wells.",
+    "zh": "回灌、储层监测并预留补充井费用。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Harga jual tidak menutup biaya",
+    "en": "Power price does not cover cost",
+    "zh": "电价不足以覆盖成本"
+   },
+   "isi": {
+    "id": "Sepakati harga sebelum sumur produksi dibor dan uji kelayakan dengan capex serta suku bunga lebih tinggi.",
+    "en": "Agree the price before production drilling and stress test higher capex and interest rates.",
+    "zh": "钻生产井前议定电价，并按更高投资和利率做压力测试。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Listrik terkirim",
+    "en": "Power delivered",
+    "zh": "上网电量"
+   },
+   "satuan": {
+    "id": "GWh per bulan",
+    "en": "GWh per month",
+    "zh": "每月GWh"
+   },
+   "cara": {
+    "id": "Meter transaksi dengan PLN, dibaca bulanan.",
+    "en": "Revenue meter with PLN, read monthly.",
+    "zh": "与PLN结算电表，按月抄读。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Tekanan dan hasil sumur",
+    "en": "Well pressure and output",
+    "zh": "井压与产量"
+   },
+   "satuan": {
+    "id": "bar dan ton uap per jam",
+    "en": "bar and tonnes of steam per hour",
+    "zh": "bar与每小时蒸汽吨数"
+   },
+   "cara": {
+    "id": "Pencatatan terus di kepala sumur, ditinjau bulanan.",
+    "en": "Continuous wellhead logging, reviewed monthly.",
+    "zh": "井口连续记录，按月评审。"
+   }
+  },
+  {
+   "judul": {
+    "id": "H2S di titik warga",
+    "en": "H2S at community points",
+    "zh": "居民点硫化氢"
+   },
+   "satuan": {
+    "id": "ppm",
+    "en": "ppm",
+    "zh": "ppm"
+   },
+   "cara": {
+    "id": "Sensor tetap dengan alarm, data diumumkan tiap bulan.",
+    "en": "Fixed sensors with alarms, data published monthly.",
+    "zh": "固定传感器带报警，每月公布数据。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Mutu air sekitar",
+    "en": "Nearby water quality",
+    "zh": "周边水质"
+   },
+   "satuan": {
+    "id": "hasil uji per titik",
+    "en": "test results per point",
+    "zh": "各点检测结果"
+   },
+   "cara": {
+    "id": "Uji laboratorium sebelum bor lalu tiap tiga bulan.",
+    "en": "Laboratory tests before drilling, then quarterly.",
+    "zh": "钻探前检测，之后每季度一次。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Keluhan warga",
+    "en": "Community complaints",
+    "zh": "居民投诉"
+   },
+   "satuan": {
+    "id": "jumlah dan hari sampai selesai",
+    "en": "count and days to close",
+    "zh": "数量与办结天数"
+   },
+   "cara": {
+    "id": "Register terbuka, direkap bulanan bersama wakil desa.",
+    "en": "Open register, reviewed monthly with village representatives.",
+    "zh": "公开登记，每月与村代表复核。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 5,
+  "kerja": 60,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 330000,
+  "sampah": 0,
+  "lahan": 30,
+  "capex": 5480746712369,
+  "opex": 113413333915,
+  "ganti": 88813253012,
+  "ganti_tahun": 4,
+  "umur": 30
+ },
+ "sroi_ket": {
+  "id": "Contoh: 55 MW di Jawa Barat. Biaya bangun, termasuk bunga selama konstruksi, dan biaya operasi dari alat hitung PLTP dengan isian yang sama. Emisi diambil di bawah hasil alat karena gas dari reservoir belum dikurangkan. 5 usaha, 60 orang kerja setahun penuh, dan 30 ha lahan adalah contoh, ganti dengan hasil kajian lapangan. Sumur pengganti diisi sebagai penggantian Rp88,8 miliar tiap 4 tahun, setara 7 sumur dalam 30 tahun menurut alat. Alat yang sama menunjukkan contoh ini belum layak secara keuangan pada nilai bawaan (nilai kini bersih negatif). Rumah penerima, BBM, waktu, sakit, dan sampah diisi nol karena listrik masuk jaringan. Risiko gas, air, dan konflik sosial tidak terhitung dan harus diukur sendiri.",
+  "en": "Example: 55 MW in West Java. Build cost, including interest during construction, and operating cost come from the geothermal calculator with the same inputs. Emissions are set below the calculator result because reservoir gases are not deducted. 5 businesses, 60 full-year jobs and 30 ha of land are examples; replace with field study results. Make-up wells are entered as a Rp88.8 billion replacement every 4 years, matching the calculator's 7 wells over 30 years. The same calculator shows this example is not yet financially viable at default values (negative net present value). Households, fuel, time, illness and waste are zero because power goes to the grid. Gas, water and social conflict risks are not counted and must be measured separately.",
+  "zh": "示例：西爪哇55 MW。建设费用（含建设期利息）和运营费用来自地热计算器的同一组参数。排放取值低于计算器结果，因为未扣除储层气体。5家企业、60个全年岗位和30公顷土地为示例，应换成实地研究结果。补充井按每4年888亿印尼盾的更换费用填入，对应计算器中30年7口井。同一计算器显示，按默认参数该示例在财务上尚不可行（净现值为负）。因电力并网，受益户、燃油、时间、疾病和垃圾填零。气体、水和社会冲突风险未计入，须另行测量。"
+ }
+}

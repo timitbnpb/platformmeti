@@ -1,0 +1,339 @@
+{
+ "id": "pemisah-uap",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Pemisah uap panas bumi",
+  "en": "Geothermal steam separator"
+ },
+ "apa": {
+  "id": "Bejana siklon yang menerima campuran uap dan air dari sumur, lalu mengirim uap ke turbin dan air ke sumur injeksi.",
+  "en": "A cyclone vessel that takes the two phase flow from the wells, sends steam to the turbine and brine to reinjection."
+ },
+ "guna": {
+  "id": "Berada di antara kepala sumur dan turbin uap pada PLTP lapangan dominasi air.",
+  "en": "Sits between the wellhead and steam turbine at liquid dominated geothermal plants."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Campuran uap dan air masuk menyinggung dinding.",
+    "en": "The two phase mixture enters along the wall."
+   },
+   "sorot": [
+    "pipa_masuk"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pusaran melempar air yang lebih berat ke dinding.",
+    "en": "The swirl throws the heavier water to the wall."
+   },
+   "sorot": [
+    "pusaran",
+    "bejana"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Air turun ke dasar dan dialirkan ke tangki air lalu ke sumur injeksi.",
+    "en": "Brine drains down to the water vessel and on to reinjection."
+   },
+   "sorot": [
+    "genangan",
+    "pipa_air",
+    "tangki_air"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Uap masuk pipa tengah dari atas dan keluar di bawah menuju turbin.",
+    "en": "Steam enters the central pipe at the top and leaves at the bottom for the turbine."
+   },
+   "sorot": [
+    "pipa_uap"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Katup pelepas melindungi bejana dari tekanan berlebih.",
+    "en": "The relief valve protects against overpressure."
+   },
+   "sorot": [
+    "katup_pelepas"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "fondasi",
+   "nama": {
+    "id": "Fondasi",
+    "en": "Foundation"
+   },
+   "ket": {
+    "id": "Pelat beton.",
+    "en": "Concrete pad."
+   }
+  },
+  {
+   "kunci": "kaki",
+   "nama": {
+    "id": "Selubung kaki",
+    "en": "Skirt"
+   },
+   "ket": {
+    "id": "Menahan bejana.",
+    "en": "Supports the vessel."
+   }
+  },
+  {
+   "kunci": "bejana",
+   "nama": {
+    "id": "Bejana",
+    "en": "Vessel shell"
+   },
+   "ket": {
+    "id": "Tabung baja bertekanan, dibelah di model.",
+    "en": "Pressure shell, cut open here."
+   }
+  },
+  {
+   "kunci": "kepala_atas",
+   "nama": {
+    "id": "Kepala atas",
+    "en": "Top head"
+   },
+   "ket": {
+    "id": "Tutup cembung.",
+    "en": "Domed end."
+   }
+  },
+  {
+   "kunci": "pipa_masuk",
+   "nama": {
+    "id": "Pipa masuk",
+    "en": "Inlet pipe"
+   },
+   "ket": {
+    "id": "Dari kepala sumur.",
+    "en": "From the wellhead."
+   }
+  },
+  {
+   "kunci": "pipa_uap",
+   "nama": {
+    "id": "Pipa uap tengah",
+    "en": "Central steam pipe"
+   },
+   "ket": {
+    "id": "Membawa uap bersih keluar.",
+    "en": "Takes clean steam out."
+   }
+  },
+  {
+   "kunci": "pusaran",
+   "nama": {
+    "id": "Pusaran",
+    "en": "Swirl"
+   },
+   "ket": {
+    "id": "Jejak air di dinding dan uap di tengah.",
+    "en": "Path of water on the wall and steam in the middle."
+   }
+  },
+  {
+   "kunci": "genangan",
+   "nama": {
+    "id": "Genangan air",
+    "en": "Brine pool"
+   },
+   "ket": {
+    "id": "Air yang terkumpul.",
+    "en": "Collected water."
+   }
+  },
+  {
+   "kunci": "pipa_air",
+   "nama": {
+    "id": "Pipa air",
+    "en": "Brine pipe"
+   },
+   "ket": {
+    "id": "Ke tangki air.",
+    "en": "To the water vessel."
+   }
+  },
+  {
+   "kunci": "tangki_air",
+   "nama": {
+    "id": "Tangki air",
+    "en": "Water vessel"
+   },
+   "ket": {
+    "id": "Penampung sebelum injeksi.",
+    "en": "Holds brine before reinjection."
+   }
+  },
+  {
+   "kunci": "katup_pelepas",
+   "nama": {
+    "id": "Katup pelepas",
+    "en": "Relief valve"
+   },
+   "ket": {
+    "id": "Pengaman tekanan.",
+    "en": "Pressure safety."
+   }
+  },
+  {
+   "kunci": "pengukur_level",
+   "nama": {
+    "id": "Pengukur level",
+    "en": "Level gauge"
+   },
+   "ket": {
+    "id": "Tinggi air di bejana.",
+    "en": "Water height in the vessel."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Siklon tegak",
+    "en": "Vertical cyclone"
+   },
+   "kelebihan": {
+    "id": "Tanpa bagian bergerak dan efisiensinya tinggi.",
+    "en": "No moving parts and high efficiency."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "Efisiensi rata-rata bisa 99%",
+    "en": "Average efficiency can reach 99%"
+   },
+   "sumber": [
+    "lahendong"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Sumur mengeluarkan uap bercampur air",
+    "en": "Wells deliver steam mixed with water"
+   },
+   "jenis": {
+    "id": "Pemisah siklon",
+    "en": "Cyclone separator"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Sumur mengeluarkan uap kering",
+    "en": "Wells deliver dry steam"
+   },
+   "jenis": {
+    "id": "Cukup penyaring titik air",
+    "en": "A droplet scrubber is enough"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Kepala sumur panas bumi",
+    "en": "Geothermal wellhead"
+   },
+   "id": "kepala-sumur-panas-bumi"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Turbin uap",
+    "en": "Steam turbine"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Unit biner (air sisa)",
+    "en": "Binary unit (spent brine)"
+   },
+   "id": "unit-biner-orc"
+  }
+ ],
+ "pembuat": [],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Efisiensi pemisahan",
+    "en": "Separation efficiency"
+   },
+   "nilai": {
+    "id": "Rata-rata bisa 99% (rancangan Lazalde-Crabtree, Lahendong)",
+    "en": "Can average 99% (Lazalde-Crabtree design, Lahendong)"
+   },
+   "sumber": [
+    "lahendong"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga",
+    "en": "Price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "lahendong": {
+   "judul": "Stanford Geothermal Workshop, separator efficiency at Lahendong (Sihombing)",
+   "url": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2018/Sihombing.pdf",
+   "tanggal": "2018",
+   "diakses": "2026-12-25"
+  }
+ }
+}

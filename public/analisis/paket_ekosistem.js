@@ -212,7 +212,7 @@ export const hitung = {
     const laju = (a) => (a.at(-1) - a[0]) / rentang;
     const baris = [{ label: n(`Tercatat ${th0} sampai ${th1}`, `Recorded ${th0} to ${th1}`, `${th0} 至 ${th1} 年实绩`), v: nyata },
       { label: n("Jalur laju historis", "Historical pace path", "历史速度路径"), v: laju(R.historis) },
-      { label: n("Jalur RUPTL", "RUPTL path", "RUPTL 路径"), v: laju(R.ruptl) },
+      { label: n("Jalur RUPTL", "RUPTL path", "RUPTL 路径"), v: R.ruptl_sampai ? (R.ruptl[R.tahun.indexOf(R.ruptl_sampai)] - R.ruptl[0]) / (R.ruptl_sampai - R.tahun[0]) : laju(R.ruptl) },
       { label: n("Jalur ambisi roadmap", "Roadmap ambition path", "路线图目标路径"), v: laju(R.ambisi) }];
     return { baris, ringkas: { nilai: bagi(laju(R.ambisi), nyata), nama: n(`sampai ${R.tahun.at(-1)}`, `to ${R.tahun.at(-1)}`, `至 ${R.tahun.at(-1)} 年`) } };
   },

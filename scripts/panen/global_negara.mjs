@@ -18,7 +18,7 @@ const URL_ELEC = PX + 'Power%20Capacity%20and%20Generation/Country_ELECSTAT_2026
 const URL_PUB = PX + 'Finance/PUBFIN_2026_H2_PX.px';
 const URL_OWID = 'https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv';
 const ISO3 = NEGARA.map((n) => n.iso3);
-const LABEL_IRENA = { 'Viet Nam': 'VNM', Philippines: 'PHL', Thailand: 'THA', Malaysia: 'MYS', India: 'IND', China: 'CHN', Australia: 'AUS', Brazil: 'BRA', 'South Africa': 'ZAF', Chile: 'CHL', 'Saudi Arabia': 'SAU', Indonesia: 'IDN' };
+const LABEL_IRENA = { 'Viet Nam': 'VNM', Philippines: 'PHL', Thailand: 'THA', Malaysia: 'MYS', India: 'IND', China: 'CHN', Australia: 'AUS', Brazil: 'BRA', 'South Africa': 'ZAF', Chile: 'CHL', 'Saudi Arabia': 'SAU', Indonesia: 'IDN', Japan: 'JPN', 'Korea Rep': 'KOR', USA: 'USA', Germany: 'DEU' };
 export const TEK = { 'Solar photovoltaic': 'surya', 'Solar thermal energy': 'surya_termal', 'Onshore wind energy': 'bayu_darat', 'Offshore wind energy': 'bayu_lepas_pantai', 'Renewable hydropower': 'air', 'Mechanical storage (Pumped hydro)': 'pumped_storage', 'Geothermal energy': 'panas_bumi', 'Solid biofuels': 'bioenergi_padat', 'Gas biofuels': 'biogas', 'Liquid biofuels': 'biofuel_cair', 'Renewable waste': 'sampah_terbarukan', 'Marine energy': 'laut', 'Total Renewable': 'total_ebt', 'Total Non-Renewable': 'total_non_ebt' };
 const NON_EBT_PUB = new Set(['Other fossil fuels', 'Nuclear energy', 'Natural gas', 'Oil', 'Coal', 'Non-renewable waste']);
 const T0 = 2010;

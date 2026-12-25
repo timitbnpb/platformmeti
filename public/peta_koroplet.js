@@ -26,7 +26,7 @@ export async function petaKoroplet({ data, nama, label, legenda = [] }) {
     return `<path class="inf-pv ${kelas}" d="${d}" data-kode="${esc(kode)}" data-tip="${esc(tip)}" tabindex="0" role="button" aria-label="${esc(tip)}"/>${lamb}`;
   }).join("");
   const lg = legenda.map((l) => `<span class="inf-lg"><i class="${l.kelas}"></i>${esc(l.teks)}</span>`).join("");
-  return `<div class="inf-peta jm-gf"><svg viewBox="0 0 ${LEBAR} ${TINGGI}" role="group" aria-label="${esc(label)}" focusable="false">${isi}</svg><div class="inf-legenda">${lg}</div></div>`;
+  return `<div class="inf-peta jm-gf"><svg viewBox="0 0 ${LEBAR} ${TINGGI}" role="group" aria-label="${esc(label)}" focusable="false"><defs><pattern id="infArsir" class="inf-arsir" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5"/><path d="M0 0V5"/></pattern></defs>${isi}</svg><div class="inf-legenda">${lg}</div></div>`;
 }
 /** Klik atau Enter/Spasi pada provinsi memanggil onPilih(kode). */
 export function pasangPeta(akar, onPilih) {

@@ -1,0 +1,1771 @@
+{
+ "ringkas": {
+  "id": "Surya dan angin baru kini sering menjadi listrik termurah: di dunia, dan dalam banyak hitungan di Indonesia untuk siang hari serta pengganti diesel di pulau. Terbarukan belum menang di semua hal. Ia masih kalah dibanding tarif bersubsidi, dibanding batubara berharga dibatasi pada malam hari, dan untuk sebagian teknologi seperti panas bumi serta angin lepas pantai. Angka biaya sepanjang umur belum memuat jaringan dan cadangan.",
+  "en": "New solar and wind are now often the cheapest power: worldwide, and in many Indonesian estimates for daytime supply and replacing diesel on islands. Renewables do not win everywhere. They still lose against subsidised tariffs, against price-capped coal at night, and for some technologies such as geothermal and offshore wind. Lifetime cost figures leave out grid and backup.",
+  "zh": "新建光伏和风电如今常是最便宜的电力：全球如此，印度尼西亚的许多测算在日间供电和岛屿替代柴油方面也是如此。但可再生能源并非处处占优：面对补贴电价、夜间的限价煤电，以及地热、海上风电等部分技术，它仍更贵。全寿命成本数字未计电网和备用。"
+ },
+ "banding": [
+  {
+   "k": "surya-bayu-dunia-vs-gas",
+   "energi": {
+    "id": "PLTS dan PLTB darat skala besar, dunia",
+    "en": "Utility-scale solar and onshore wind, world",
+    "zh": "全球大型光伏与陆上风电"
+   },
+   "lawan": {
+    "id": "Pembangkit gas baru",
+    "en": "New gas-fired plants",
+    "zh": "新建燃气电厂"
+   },
+   "hasil": "lebih-murah",
+   "sejak": {
+    "id": "Sepanjang 2010 sampai 2025 biaya surya turun 89% dan bayu darat 71%",
+    "en": "Over 2010 to 2025 solar costs fell 89% and onshore wind 71%",
+    "zh": "2010至2025年光伏成本下降89%，陆上风电下降71%"
+   },
+   "tempat": {
+    "id": "Sebagian besar pasar listrik dunia",
+    "en": "Most power markets worldwide",
+    "zh": "全球多数电力市场"
+   },
+   "syarat": {
+    "id": "Rata-rata dunia untuk proyek yang mulai beroperasi pada 2025. Belum termasuk biaya menjaga pasokan saat tidak ada matahari atau angin.",
+    "en": "Global averages for projects commissioned in 2025. The cost of covering sunless or windless hours is not included.",
+    "zh": "为2025年投产项目的全球平均值，未计入无日照或无风时段的保供成本。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "Surya dan bayu darat, rata-rata dunia 2025",
+      "en": "Solar and onshore wind, global average 2025",
+      "zh": "2025年光伏与陆上风电全球平均"
+     },
+     "rendah": 3.3,
+     "tinggi": 4.4,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Gas baru, pasar gas murah sampai mahal",
+      "en": "New gas, cheap to costly gas markets",
+      "zh": "新建燃气，低价至高价气市场"
+     },
+     "rendah": 5,
+     "tinggi": 10,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IRENA mencatat lebih dari 90% kapasitas terbarukan skala besar yang mulai beroperasi pada 2025 lebih murah daripada pembangkit fosil baru termurah di pasarnya. Gas baru berkisar 5 sampai 6 sen di pasar bergas murah dan mendekati 10 sen di Italia, Jerman, dan Jepang. Angka ini untuk energi yang dihasilkan, belum untuk pasokan yang bisa dipanggil kapan saja.",
+    "en": "IRENA reports that more than 90% of utility-scale renewable capacity commissioned in 2025 was cheaper than the lowest-cost new fossil plant in its market. New gas runs at 5 to 6 cents where gas is cheap and near 10 cents in Italy, Germany and Japan. These figures price energy produced, not supply on demand.",
+    "zh": "IRENA指出，2025年投产的大型可再生能源装机中，超过90%比当地最便宜的新建化石电厂更便宜。气价低的市场新建燃气发电为5至6美分，意大利、德国和日本接近10美分。这些数字衡量的是发电量成本，不代表可随时调用的供电。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ]
+  },
+  {
+   "k": "plts-besar-vs-pltu-baru",
+   "energi": {
+    "id": "PLTS skala besar di Indonesia",
+    "en": "Utility-scale solar in Indonesia",
+    "zh": "印度尼西亚大型光伏"
+   },
+   "lawan": {
+    "id": "PLTU batubara baru",
+    "en": "A new coal plant",
+    "zh": "新建燃煤电厂"
+   },
+   "hasil": "lebih-murah",
+   "sejak": {
+    "id": "Terlihat dalam hitungan IEEFA 2026; tahun persis mulainya tidak disebut",
+    "en": "Shown in IEEFA's 2026 estimate; no exact starting year is given",
+    "zh": "见于IEEFA 2026年测算，未给出起始年份"
+   },
+   "tempat": {
+    "id": "Jaringan Indonesia, untuk listrik siang hari",
+    "en": "Indonesian grids, for daytime power",
+    "zh": "印度尼西亚电网的日间电力"
+   },
+   "syarat": {
+    "id": "Ini hitungan biaya sepanjang umur dari kajian, belum harga kontrak. Perlu lahan, sambungan jaringan, dan pembeli yang menyerap listrik siang.",
+    "en": "This is a modelled lifetime cost, not a contract price. It needs land, a grid connection and a buyer for daytime power.",
+    "zh": "这是研究测算的全寿命成本，并非合同电价。需要土地、并网条件和消纳日间电力的买方。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS skala besar",
+      "en": "Utility-scale solar",
+      "zh": "大型光伏电站"
+     },
+     "rendah": 5.6,
+     "tinggi": 8.4,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "PLTU batubara baru",
+      "en": "New coal plant",
+      "zh": "新建燃煤电厂"
+     },
+     "rendah": 10.0,
+     "tinggi": 15.1,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IEEFA menaksir PLTS skala besar di Indonesia 5,6 sampai 8,4 sen per kWh dan batubara 10,0 sampai 15,1 sen. Batas atas surya masih di bawah batas bawah batubara. Kedua angka adalah biaya rata-rata sepanjang umur pembangkit. PLTS tidak menghasilkan listrik pada malam hari, jadi ia tidak menggantikan seluruh peran PLTU.",
+    "en": "IEEFA puts utility-scale solar in Indonesia at 5.6 to 8.4 cents per kWh and coal at 10.0 to 15.1 cents. The top of the solar range is still below the bottom of the coal range. Both are average costs over a plant's lifetime. Solar makes no power at night, so it does not replace everything a coal plant does.",
+    "zh": "IEEFA估计印度尼西亚大型光伏为每千瓦时5.6至8.4美分，燃煤为10.0至15.1美分。光伏区间上限仍低于燃煤区间下限。两者都是电厂全寿命平均成本。光伏夜间不发电，因此无法取代燃煤电厂的全部功能。"
+   },
+   "sumber": [
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    },
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "plts-besar-vs-pltu-lama",
+   "energi": {
+    "id": "PLTS baru skala besar",
+    "en": "New utility-scale solar",
+    "zh": "新建大型光伏"
+   },
+   "lawan": {
+    "id": "PLTU yang sudah berdiri, dengan batubara berharga dibatasi",
+    "en": "Existing coal plants burning price-capped coal",
+    "zh": "使用限价煤的现有燃煤电厂"
+   },
+   "hasil": "tergantung",
+   "sejak": {
+    "id": "Belum ada titik lewat yang pasti",
+    "en": "No clear crossover yet",
+    "zh": "尚无明确的成本交叉点"
+   },
+   "tempat": {
+    "id": "Sistem besar Jawa dan Sumatra",
+    "en": "The large Java and Sumatra systems",
+    "zh": "爪哇和苏门答腊的大型电网"
+   },
+   "syarat": {
+    "id": "Harga batubara untuk listrik dibatasi USD 70 per ton. Tanpa pembatasan, biaya batubara 2025 ditaksir Rp1.455 per kWh, jauh di atas Rp930.",
+    "en": "Coal for power is capped at USD 70 per tonne. Without the cap, the 2025 coal cost is estimated at Rp1,455 per kWh, far above Rp930.",
+    "zh": "发电用煤价格上限为每吨70美元。若无限价，2025年燃煤发电成本估计为每千瓦时1455印尼盾，远高于930印尼盾。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS baru, biaya sepanjang umur",
+      "en": "New solar, lifetime cost",
+      "zh": "新建光伏全寿命成本"
+     },
+     "rendah": 5.6,
+     "tinggi": 8.4,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Biaya pembangkitan PLTU 2025 dan taksiran 2026",
+      "en": "Coal generation cost, 2025 and 2026 estimate",
+      "zh": "燃煤发电成本，2025年及2026年预测"
+     },
+     "rendah": 5.2,
+     "tinggi": 6.0,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "PLTU yang sudah dibangun membangkitkan listrik sekitar Rp930 per kWh (5,2 sen) pada 2025 dan ditaksir Rp1.060 (6 sen) pada 2026. Kisaran itu bertumpang tindih dengan PLTS baru. Mengganti PLTU yang murah dan masih muda belum tentu menghemat; unit tua dan mahal lebih dulu layak diganti. Perbandingan ini tidak persis setara karena metodenya berbeda.",
+    "en": "Existing coal plants generated at about Rp930 per kWh (5.2 cents) in 2025, estimated at Rp1,060 (6 cents) for 2026. That overlaps the range for new solar. Replacing a cheap, young coal plant may not save money; old and costly units are the better first targets. The two figures are calculated differently, so the comparison is approximate.",
+    "zh": "现有燃煤电厂2025年发电成本约为每千瓦时930印尼盾（5.2美分），2026年预计1060印尼盾（6美分），与新建光伏区间重叠。替换成本低且较新的燃煤机组未必省钱，应先替换老旧高成本机组。两个数字算法不同，比较只是近似。"
+   },
+   "sumber": [
+    {
+     "nama": "Eco-Business, Indonesia urged to integrate 100 GW solar plan into national electricity scheme (laporan IEEFA)",
+     "url": "https://www.eco-business.com/news/indonesia-urged-to-integrate-100-gw-solar-plan-into-national-electricity-scheme/",
+     "tanggal": "2026-09-01"
+    },
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    },
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Asia News Network (The Jakarta Post), Coal price cap must be revoked for energy transition",
+     "url": "https://asianews.network/?p=123966",
+     "tanggal": "2023-11-27"
+    }
+   ]
+  },
+  {
+   "k": "bayu-darat-vs-pltu",
+   "energi": {
+    "id": "PLTB darat di Indonesia",
+    "en": "Onshore wind in Indonesia",
+    "zh": "印度尼西亚陆上风电"
+   },
+   "lawan": {
+    "id": "PLTU batubara baru",
+    "en": "A new coal plant",
+    "zh": "新建燃煤电厂"
+   },
+   "hasil": "tergantung",
+   "sejak": {
+    "id": "Menurut hitungan IEEFA 2026; tahun persis mulainya tidak disebut",
+    "en": "Per IEEFA's 2026 estimate; no exact starting year is given",
+    "zh": "据IEEFA 2026年测算，未给出起始年份"
+   },
+   "tempat": {
+    "id": "Lokasi dengan angin kencang dan dekat jaringan",
+    "en": "Sites with strong wind near a grid",
+    "zh": "风力强且靠近电网的地点"
+   },
+   "syarat": {
+    "id": "Angin di Indonesia sangat berbeda antar tempat. Perlu pengukuran angin di lokasi sebelum angka mana pun dipakai.",
+    "en": "Wind varies sharply from place to place in Indonesia. Measure it on site before using any figure.",
+    "zh": "印度尼西亚各地风况差异很大，使用任何数字前都需实地测风。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTB darat",
+      "en": "Onshore wind",
+      "zh": "陆上风电"
+     },
+     "rendah": 6.8,
+     "tinggi": 10.3,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "PLTU batubara baru",
+      "en": "New coal plant",
+      "zh": "新建燃煤电厂"
+     },
+     "rendah": 10.0,
+     "tinggi": 15.1,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IEEFA menaksir PLTB darat 6,8 sampai 10,3 sen per kWh, sekitar 32% di bawah batubara bila batas bawah keduanya dibandingkan. Batas atasnya sedikit melewati batas bawah batubara. Data IRENA untuk bayu darat Indonesia juga turun dari 13,98 sen (2017) ke 8,75 sen (2020), dengan naik turun di antaranya karena proyeknya sedikit.",
+    "en": "IEEFA puts onshore wind at 6.8 to 10.3 cents per kWh, about 32% below coal when the low ends are compared. Its top end slightly overlaps the bottom of the coal range. IRENA data for Indonesian onshore wind also fell from 13.98 cents (2017) to 8.75 cents (2020), swinging in between because there are few projects.",
+    "zh": "IEEFA估计陆上风电为每千瓦时6.8至10.3美分，按区间下限比较约比燃煤低32%。其上限略高于燃煤区间下限。IRENA数据显示印度尼西亚陆上风电成本从2017年的13.98美分降至2020年的8.75美分，期间因项目少而起伏。"
+   },
+   "sumber": [
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    },
+    {
+     "nama": "Our World in Data, Levelized cost of energy (data IRENA, CC BY 4.0)",
+     "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "plts-vs-gas-indonesia",
+   "energi": {
+    "id": "PLTS skala besar di Indonesia",
+    "en": "Utility-scale solar in Indonesia",
+    "zh": "印度尼西亚大型光伏"
+   },
+   "lawan": {
+    "id": "Pembangkit gas",
+    "en": "Gas-fired power",
+    "zh": "燃气发电"
+   },
+   "hasil": "lebih-murah",
+   "sejak": {
+    "id": "Menurut hitungan IEEFA 2026",
+    "en": "Per IEEFA's 2026 estimate",
+    "zh": "据IEEFA 2026年测算"
+   },
+   "tempat": {
+    "id": "Siang hari, di sistem yang membakar gas",
+    "en": "Daytime, on systems that burn gas",
+    "zh": "燃气系统的日间时段"
+   },
+   "syarat": {
+    "id": "Gas tetap diperlukan untuk menutup beban malam dan perubahan cepat sampai ada baterai atau sumber lain yang cukup.",
+    "en": "Gas is still needed for night demand and fast changes until batteries or other sources are sufficient.",
+    "zh": "在电池或其他电源足够之前，夜间负荷和快速调节仍需要燃气。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS skala besar",
+      "en": "Utility-scale solar",
+      "zh": "大型光伏电站"
+     },
+     "rendah": 5.6,
+     "tinggi": 8.4,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Pembangkit gas",
+      "en": "Gas-fired power",
+      "zh": "燃气发电"
+     },
+     "rendah": 14,
+     "tinggi": 21,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IEEFA menaksir listrik gas 14 sampai 21 sen per kWh, kisaran termahal dalam perbandingannya, sedangkan surya skala besar 5,6 sampai 8,4 sen. Setiap kWh siang yang dipindahkan dari gas ke surya menghemat bahan bakar. Selisih ini tidak berarti surya bisa mengerjakan tugas pembangkit puncak.",
+    "en": "IEEFA puts gas power at 14 to 21 cents per kWh, the costliest range in its comparison, against 5.6 to 8.4 cents for utility-scale solar. Each daytime kWh shifted from gas to solar saves fuel. The gap does not mean solar can do the job of a peaking plant.",
+    "zh": "IEEFA估计燃气发电为每千瓦时14至21美分，是其比较中最贵的区间，而大型光伏为5.6至8.4美分。日间每千瓦时从燃气转向光伏都能节省燃料。但价差并不意味着光伏能承担调峰电厂的任务。"
+   },
+   "sumber": [
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    }
+   ]
+  },
+  {
+   "k": "plts-baterai-vs-pltd",
+   "energi": {
+    "id": "PLTS dengan baterai",
+    "en": "Solar with batteries",
+    "zh": "光伏加电池"
+   },
+   "lawan": {
+    "id": "PLTD (diesel) di pulau dan sistem kecil",
+    "en": "Diesel plants on islands and small grids",
+    "zh": "岛屿和小电网的柴油电厂"
+   },
+   "hasil": "lebih-murah",
+   "sejak": {
+    "id": "Sudah lebih murah menurut IEEFA 2026; biaya diesel 2020 sudah sekitar 37 sen",
+    "en": "Already cheaper per IEEFA in 2026; diesel cost about 37 cents back in 2020",
+    "zh": "IEEFA 2026年认为已更便宜；2020年柴油发电成本已约37美分"
+   },
+   "tempat": {
+    "id": "Daerah terpencil dan kepulauan, terutama Indonesia timur",
+    "en": "Remote areas and islands, mostly eastern Indonesia",
+    "zh": "偏远地区和群岛，尤以印度尼西亚东部为主"
+   },
+   "syarat": {
+    "id": "Harus dirancang per lokasi, ada teknisi setempat dan suku cadang, dan biasanya diesel tetap disimpan sebagai cadangan. Tarif patokan saat ini sering di bawah biaya proyek.",
+    "en": "Each site needs its own design, local technicians and spare parts, and diesel is usually kept as backup. Current price ceilings are often below project cost.",
+    "zh": "须逐站设计，配备本地技术员和备件，通常保留柴油机作备用。现行限价常低于项目成本。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS dengan baterai",
+      "en": "Solar with batteries",
+      "zh": "光伏加电池"
+     },
+     "rendah": 8,
+     "tinggi": 20,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "PLTD",
+      "en": "Diesel",
+      "zh": "柴油发电"
+     },
+     "rendah": 29,
+     "tinggi": 65,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IEEFA menaksir PLTS dengan baterai 8 sampai 20 sen per kWh, dibanding diesel 29 sampai 65 sen. Biaya PLTD PLN naik dari Rp4.746 per kWh pada 2020 ke Rp8.748 pada 2023. Namun IESR, yang memodelkan enam sistem di Papua Barat Daya dan Nusa Tenggara Timur, mendapat biaya hibrida 17,9 sampai 26,6 sen. Hasilnya tetap di bawah kisaran diesel, tetapi jauh di atas angka terendah.",
+    "en": "IEEFA puts solar with batteries at 8 to 20 cents per kWh against 29 to 65 cents for diesel. PLN's diesel cost rose from Rp4,746 per kWh in 2020 to Rp8,748 in 2023. IESR, modelling six systems in Southwest Papua and East Nusa Tenggara, got 17.9 to 26.6 cents for hybrids: still below the diesel range, but well above the lowest figure.",
+    "zh": "IEEFA估计光伏加电池为每千瓦时8至20美分，柴油为29至65美分。PLN柴油发电成本从2020年的每千瓦时4746印尼盾升至2023年的8748印尼盾。IESR对西南巴布亚和东努沙登加拉六个系统建模，混合系统为17.9至26.6美分，仍低于柴油区间，但远高于最低值。"
+   },
+   "sumber": [
+    {
+     "nama": "Petromindo, IEEFA: Advancing Indonesia's 100GW solar program through de-dieselization",
+     "url": "https://www.petromindo.com/news/article/ieefa-advancing-indonesia-s-100gw-solar-program-through-de-dieselization-for-energy-security",
+     "tanggal": "2026-04-02"
+    },
+    {
+     "nama": "Gridwatch, Indonesia's 100 GW solar and BESS plan advances (biaya PLTD menurut IEEFA)",
+     "url": "https://gridwatch.ph/indonesias-100-gw-solar-and-bess-plan-advances-as-middle-east-crisis-exposes-diesel-dependency/",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "plts-atap-vs-tarif-mampu",
+   "energi": {
+    "id": "PLTS atap rumah",
+    "en": "Home rooftop solar",
+    "zh": "家庭屋顶光伏"
+   },
+   "lawan": {
+    "id": "Tarif PLN rumah nonsubsidi",
+    "en": "PLN non-subsidised household tariff",
+    "zh": "PLN非补贴居民电价"
+   },
+   "hasil": "tergantung",
+   "sejak": {
+    "id": "Kajian 2024 sudah menemukan biaya di bawah tarif; untungnya bergantung ukuran sistem",
+    "en": "A 2024 study already found cost below tariff; profit depends on system size",
+    "zh": "2024年研究已发现成本低于电价，是否划算取决于系统规模"
+   },
+   "tempat": {
+    "id": "Rumah dengan atap luas, pemakaian siang tinggi, daya 3.500 VA ke atas",
+    "en": "Homes with large roofs, high daytime use, 3,500 VA and above",
+    "zh": "屋顶大、日间用电多、容量3500伏安及以上的住户"
+   },
+   "syarat": {
+    "id": "Sejak Permen ESDM 2/2024 kelebihan listrik tidak lagi mengurangi tagihan dan pemasangan dibatasi kuota. Hanya listrik yang dipakai sendiri yang menghemat.",
+    "en": "Since MEMR Regulation 2/2024, surplus power no longer offsets the bill and installations are capped by quota. Only self-consumed power saves money.",
+    "zh": "自能矿部2/2024号条例起，余电不再抵扣电费，安装受配额限制。只有自用电量能省钱。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS atap, biaya sepanjang umur",
+      "en": "Rooftop solar, lifetime cost",
+      "zh": "屋顶光伏全寿命成本"
+     },
+     "rendah": 1082,
+     "tinggi": 1205,
+     "satuan": "Rp/kWh"
+    },
+    {
+     "nama": {
+      "id": "Tarif R-1 900 VA mampu sampai R-3",
+      "en": "Tariff, R-1 900 VA non-subsidised to R-3",
+      "zh": "电价：R-1 900伏安非补贴至R-3"
+     },
+     "rendah": 1352,
+     "tinggi": 1699.53,
+     "satuan": "Rp/kWh"
+    }
+   ],
+   "isi": {
+    "id": "Simulasi atas tujuh tipe rumah di Jakarta memberi biaya PLTS atap Rp1.082 sampai Rp1.205 per kWh, di bawah tarif Rp1.352 sampai Rp1.699,53. Tetapi sistem 2,75 kWp rugi (nilai kini bersih minus Rp9,71 juta, balik modal 12,4 tahun). Hasilnya baru positif mulai 7,7 kWp. Simulasi menganggap seluruh produksi panel mengurangi tagihan, jadi rumah yang kosong pada siang hari akan mendapat hasil lebih buruk. Penelitian terdahulu yang dikutip kajian itu mendapat biaya di atas tarif.",
+    "en": "A simulation of seven Jakarta house types gave rooftop solar costs of Rp1,082 to Rp1,205 per kWh, below tariffs of Rp1,352 to Rp1,699.53. Yet the 2.75 kWp system lost money (net present value minus Rp9.71 million, 12.4-year payback). The result turned positive only from 7.7 kWp. The simulation assumes all panel output cuts the bill, so a home that is empty by day would do worse. Earlier research cited by the study found costs above tariffs.",
+    "zh": "对雅加达七类住宅的模拟显示，屋顶光伏成本为每千瓦时1082至1205印尼盾，低于1352至1699.53印尼盾的电价。但2.75千瓦峰系统亏损（净现值为负971万印尼盾，回收期12.4年）。从7.7千瓦峰起才转正。模拟假设全部发电量都用于抵减电费，因此白天无人的住户结果会更差。该研究引用的早期研究则得出成本高于电价。"
+   },
+   "sumber": [
+    {
+     "nama": "Putri dkk., Techno-Economic of Rooftop Solar Power Plants for Residential Customer in Indonesia, Jurnal Teknik Elektro 16(2)",
+     "url": "https://journal.unnes.ac.id/journals/jte/article/download/14514/5332",
+     "tanggal": "2024"
+    },
+    {
+     "nama": "Kompas.com, Tarif listrik PLN November 2026 semua golongan",
+     "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
+     "tanggal": "2026-11-02"
+    },
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "plts-atap-vs-tarif-subsidi",
+   "energi": {
+    "id": "PLTS atap rumah",
+    "en": "Home rooftop solar",
+    "zh": "家庭屋顶光伏"
+   },
+   "lawan": {
+    "id": "Tarif bersubsidi 450 VA dan 900 VA",
+    "en": "Subsidised 450 VA and 900 VA tariffs",
+    "zh": "450和900伏安补贴电价"
+   },
+   "hasil": "lebih-mahal",
+   "sejak": {
+    "id": "Belum, pada tarif sekarang",
+    "en": "Not yet, at current tariffs",
+    "zh": "按现行电价尚未"
+   },
+   "tempat": {
+    "id": "Rumah tangga penerima subsidi",
+    "en": "Households receiving the subsidy",
+    "zh": "享受补贴的住户"
+   },
+   "syarat": {
+    "id": "Perbandingan ini dari sisi pemilik rumah. Bagi negara, hitungannya lain karena selisih tarif ditanggung APBN.",
+    "en": "This is the household's view. For the state the sum differs, because the budget covers the tariff gap.",
+    "zh": "这是住户角度的比较。从国家角度看结果不同，因为电价差额由财政承担。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS atap, biaya sepanjang umur",
+      "en": "Rooftop solar, lifetime cost",
+      "zh": "屋顶光伏全寿命成本"
+     },
+     "rendah": 1082,
+     "tinggi": 1205,
+     "satuan": "Rp/kWh"
+    },
+    {
+     "nama": {
+      "id": "Tarif subsidi 450 dan 900 VA",
+      "en": "Subsidised tariff, 450 and 900 VA",
+      "zh": "450和900伏安补贴电价"
+     },
+     "rendah": 415,
+     "tinggi": 605,
+     "satuan": "Rp/kWh"
+    }
+   ],
+   "isi": {
+    "id": "Pelanggan 450 VA membayar Rp415 per kWh dan 900 VA bersubsidi Rp605, sekitar separuh atau kurang dari biaya PLTS atap dalam simulasi. Rumah seperti ini tidak akan hemat dengan membeli panel sendiri, apalagi modal awalnya besar. Program surya untuk kelompok ini perlu dibiayai pihak lain atau dihitung dari subsidi yang dihemat negara.",
+    "en": "450 VA customers pay Rp415 per kWh and subsidised 900 VA customers Rp605, about half the simulated rooftop cost or less. Such households save nothing by buying panels, and the upfront cost is large. Solar for this group needs outside funding or a case built on the subsidy the state would save.",
+    "zh": "450伏安用户每千瓦时付415印尼盾，900伏安补贴用户付605印尼盾，约为模拟屋顶光伏成本的一半或更低。这类住户自购光伏板省不了钱，且初始投资大。面向这一群体的光伏需要外部出资，或以国家节省的补贴来论证。"
+   },
+   "sumber": [
+    {
+     "nama": "Kompas.com, Tarif listrik PLN November 2026 semua golongan",
+     "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
+     "tanggal": "2026-11-02"
+    },
+    {
+     "nama": "Putri dkk., Techno-Economic of Rooftop Solar Power Plants for Residential Customer in Indonesia, Jurnal Teknik Elektro 16(2)",
+     "url": "https://journal.unnes.ac.id/journals/jte/article/download/14514/5332",
+     "tanggal": "2024"
+    }
+   ]
+  },
+  {
+   "k": "plts-baterai-vs-pltu-malam",
+   "energi": {
+    "id": "PLTS dengan baterai 3 jam",
+    "en": "Solar with 3 hours of batteries",
+    "zh": "带3小时电池的光伏"
+   },
+   "lawan": {
+    "id": "PLTU yang sudah berdiri",
+    "en": "Existing coal plants",
+    "zh": "现有燃煤电厂"
+   },
+   "hasil": "lebih-mahal",
+   "sejak": {
+    "id": "Belum",
+    "en": "Not yet",
+    "zh": "尚未"
+   },
+   "tempat": {
+    "id": "Sistem besar yang pasokan malamnya sudah cukup",
+    "en": "Large systems that already have enough night supply",
+    "zh": "夜间供电已充足的大型系统"
+   },
+   "syarat": {
+    "id": "Angka surya dan baterai dihitung untuk daerah terpencil dan jaringan lemah, jadi lebih tinggi daripada proyek besar di Jawa. Selisihnya bisa menyempit bila baterai terus murah.",
+    "en": "The solar and battery figure is for off-grid and weak-grid areas, so it is higher than a large Java project would be. The gap may narrow as batteries get cheaper.",
+    "zh": "光伏加电池数字针对离网和弱电网地区，高于爪哇大型项目。随着电池降价，差距可能缩小。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS dengan baterai 3 jam",
+      "en": "Solar with 3-hour storage",
+      "zh": "带3小时储能的光伏"
+     },
+     "rendah": 2800,
+     "tinggi": 3300,
+     "satuan": "Rp/kWh"
+    },
+    {
+     "nama": {
+      "id": "Biaya pembangkitan PLTU 2025 dan taksiran 2026",
+      "en": "Coal generation cost, 2025 and 2026 estimate",
+      "zh": "燃煤发电成本，2025年及2026年预测"
+     },
+     "rendah": 930,
+     "tinggi": 1060,
+     "satuan": "Rp/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IESR menaksir PLTS dengan penyimpanan 3 jam Rp2.800 sampai Rp3.300 per kWh di daerah terpencil dan jaringan lemah. Biaya pembangkitan PLTU yang sudah ada Rp930 sampai Rp1.060. Untuk menggantikan batubara pada malam hari di sistem besar, baterai masih mahal. Angka ini juga jauh di atas tarif rumah nonsubsidi.",
+    "en": "IESR puts solar with 3 hours of storage at Rp2,800 to Rp3,300 per kWh in remote and weak-grid areas. Existing coal generates at Rp930 to Rp1,060. Batteries are still costly as a night-time substitute for coal on large systems. The figure is also well above the non-subsidised household tariff.",
+    "zh": "IESR估计偏远和弱电网地区带3小时储能的光伏为每千瓦时2800至3300印尼盾，现有燃煤发电为930至1060印尼盾。在大型系统中用电池替代夜间燃煤仍然昂贵，该数字也远高于非补贴居民电价。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Eco-Business, Indonesia urged to integrate 100 GW solar plan into national electricity scheme (laporan IEEFA)",
+     "url": "https://www.eco-business.com/news/indonesia-urged-to-integrate-100-gw-solar-plan-into-national-electricity-scheme/",
+     "tanggal": "2026-09-01"
+    }
+   ]
+  },
+  {
+   "k": "firm-surya-baterai-vs-gas",
+   "energi": {
+    "id": "PLTS dengan baterai andal 95%, lokasi terbaik dunia",
+    "en": "95%-reliable solar plus battery, best sites worldwide",
+    "zh": "可靠率95%的光储系统，全球最佳地点"
+   },
+   "lawan": {
+    "id": "Pembangkit gas baru",
+    "en": "New gas-fired plants",
+    "zh": "新建燃气电厂"
+   },
+   "hasil": "tergantung",
+   "sejak": {
+    "id": "2025 untuk pasar bergas mahal",
+    "en": "2025, in high-gas-price markets",
+    "zh": "2025年起在高气价市场"
+   },
+   "tempat": {
+    "id": "Daerah bersinar matahari sangat baik",
+    "en": "Places with excellent sunshine",
+    "zh": "光照条件极好的地区"
+   },
+   "syarat": {
+    "id": "Tergantung harga gas setempat dan bunga pinjaman. Angka surya adalah batas atas di lokasi terbaik, bukan rata-rata, dan tidak khusus Indonesia.",
+    "en": "It depends on local gas prices and interest rates. The solar figure is a ceiling at the best sites, not an average, and is not specific to Indonesia.",
+    "zh": "取决于当地气价和利率。光储数字是最佳地点的上限而非平均值，也并非针对印度尼西亚。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTS dengan baterai, lokasi terbaik (di bawah)",
+      "en": "Solar plus battery, best sites (below)",
+      "zh": "最佳地点光储（低于）"
+     },
+     "rendah": 8.5,
+     "tinggi": 8.5,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Gas baru di pasar gas murah",
+      "en": "New gas where gas is cheap",
+      "zh": "低气价市场新建燃气"
+     },
+     "rendah": 5,
+     "tinggi": 6,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Gas baru di Italia, Jerman, Jepang",
+      "en": "New gas in Italy, Germany, Japan",
+      "zh": "意大利、德国、日本新建燃气"
+     },
+     "rendah": 10,
+     "tinggi": 10,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "Menurut IRENA, biaya listrik surya dan baterai yang tersedia 95% waktu turun dari lebih dari 10 sen per kWh pada 2020 ke bawah 8,5 sen pada 2025 di lokasi bermutu tinggi. Itu lebih murah daripada gas di Italia, Jerman, dan Jepang yang mendekati 10 sen, tetapi lebih mahal daripada gas di pasar bergas murah, 5 sampai 6 sen.",
+    "en": "IRENA says the cost of solar-plus-battery power available 95% of the time fell from over 10 cents per kWh in 2020 to below 8.5 cents in 2025 at high-quality sites. That beats gas at near 10 cents in Italy, Germany and Japan, but not gas at 5 to 6 cents where fuel is cheap.",
+    "zh": "IRENA称，在优质地点，可用率95%的光储电力成本从2020年的每千瓦时10美分以上降至2025年的8.5美分以下。这低于意大利、德国和日本接近10美分的燃气发电，但高于低气价市场5至6美分的燃气发电。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ]
+  },
+  {
+   "k": "bayu-laut-vs-gas-murah",
+   "energi": {
+    "id": "PLTB lepas pantai",
+    "en": "Offshore wind",
+    "zh": "海上风电"
+   },
+   "lawan": {
+    "id": "Pembangkit gas baru di pasar bergas murah",
+    "en": "New gas plants where gas is cheap",
+    "zh": "低气价市场的新建燃气电厂"
+   },
+   "hasil": "lebih-mahal",
+   "sejak": {
+    "id": "Belum, kecuali di Tiongkok",
+    "en": "Not yet, except in China",
+    "zh": "尚未，中国除外"
+   },
+   "tempat": {
+    "id": "Rata-rata dunia sampai Amerika Serikat",
+    "en": "World average up to the United States",
+    "zh": "全球平均至美国水平"
+   },
+   "syarat": {
+    "id": "Di Tiongkok biayanya 4,9 sen, sudah di bawah gas murah. Hasilnya sangat bergantung pada rantai pasok, pelabuhan, dan bunga pinjaman.",
+    "en": "In China the cost is 4.9 cents, already below cheap gas. The outcome depends heavily on supply chains, ports and interest rates.",
+    "zh": "中国成本为4.9美分，已低于低价燃气。结果很大程度取决于供应链、港口和利率。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTB lepas pantai, rata-rata dunia sampai AS",
+      "en": "Offshore wind, world average to US",
+      "zh": "海上风电，全球平均至美国"
+     },
+     "rendah": 7.8,
+     "tinggi": 14.1,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Gas baru di pasar gas murah",
+      "en": "New gas where gas is cheap",
+      "zh": "低气价市场新建燃气"
+     },
+     "rendah": 5,
+     "tinggi": 6,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "IRENA mencatat rata-rata dunia PLTB lepas pantai 7,8 sen per kWh pada 2025 dan 14,1 sen di Amerika Serikat. Keduanya di atas gas baru 5 sampai 6 sen di pasar bergas murah. Biayanya sudah turun 63% sejak 2010, jadi jaraknya menyempit, tetapi belum hilang di sebagian besar pasar. Di pasar bergas mahal, yang mendekati 10 sen, rata-rata dunianya sudah lebih rendah.",
+    "en": "IRENA records a 2025 global average of 7.8 cents per kWh for offshore wind and 14.1 cents in the United States. Both are above new gas at 5 to 6 cents where gas is cheap. Costs have fallen 63% since 2010, so the gap has narrowed but not closed in most markets. In high-gas-price markets, near 10 cents, the global average is already lower.",
+    "zh": "IRENA记录2025年海上风电全球平均为每千瓦时7.8美分，美国为14.1美分，均高于低气价市场5至6美分的新建燃气。2010年以来成本下降63%，差距缩小，但多数市场尚未消除。在接近10美分的高气价市场，其全球平均值已更低。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ]
+  },
+  {
+   "k": "panas-bumi-vs-pltu-lama",
+   "energi": {
+    "id": "PLTP (panas bumi) baru",
+    "en": "New geothermal plants",
+    "zh": "新建地热电厂"
+   },
+   "lawan": {
+    "id": "PLTU yang sudah berdiri",
+    "en": "Existing coal plants",
+    "zh": "现有燃煤电厂"
+   },
+   "hasil": "lebih-mahal",
+   "sejak": {
+    "id": "Belum",
+    "en": "Not yet",
+    "zh": "尚未"
+   },
+   "tempat": {
+    "id": "Indonesia, sepuluh tahun pertama kontrak",
+    "en": "Indonesia, first ten contract years",
+    "zh": "印度尼西亚，合同前十年"
+   },
+   "syarat": {
+    "id": "Angka panas bumi adalah harga beli tertinggi menurut aturan sebelum faktor lokasi, bukan biaya proyek. Panas bumi menyala siang dan malam, sehingga lebih setara dengan PLTU daripada surya.",
+    "en": "The geothermal figure is the regulated maximum purchase price before the location factor, not project cost. Geothermal runs day and night, so it compares with coal more directly than solar does.",
+    "zh": "地热数字是法规规定的最高收购价（未乘地区系数），并非项目成本。地热昼夜运行，比光伏更能与燃煤直接对比。"
+   },
+   "angka": [
+    {
+     "nama": {
+      "id": "PLTP, patokan tertinggi tahun 1 sampai 10",
+      "en": "Geothermal ceiling, years 1 to 10",
+      "zh": "地热限价（第1至10年）"
+     },
+     "rendah": 7.65,
+     "tinggi": 9.76,
+     "satuan": "sen USD/kWh"
+    },
+    {
+     "nama": {
+      "id": "Biaya pembangkitan PLTU 2025 dan taksiran 2026",
+      "en": "Coal generation cost, 2025 and 2026 estimate",
+      "zh": "燃煤发电成本，2025年及2026年预测"
+     },
+     "rendah": 5.2,
+     "tinggi": 6.0,
+     "satuan": "sen USD/kWh"
+    }
+   ],
+   "isi": {
+    "id": "Perpres 112/2022 membatasi harga listrik panas bumi 7,65 sen (di atas 100 MW) sampai 9,76 sen (sampai 10 MW) per kWh pada sepuluh tahun pertama, dikalikan faktor lokasi. Itu di atas biaya pembangkitan PLTU lama 5,2 sampai 6 sen. Rata-rata dunia panas bumi menurut IRENA 8,9 sen pada 2025. Mulai tahun ke-11 batasnya turun ke 6,5 sampai 8,3 sen, dan dibanding PLTU baru (10,0 sampai 15,1 sen menurut IEEFA) panas bumi justru di bawahnya.",
+    "en": "Presidential Regulation 112/2022 caps geothermal power at 7.65 cents (over 100 MW) to 9.76 cents (up to 10 MW) per kWh for the first ten years, times a location factor. That is above the 5.2 to 6 cents of existing coal. IRENA's 2025 global average for geothermal is 8.9 cents. From year 11 the cap drops to 6.5 to 8.3 cents, and against new coal (10.0 to 15.1 cents per IEEFA) geothermal comes in lower.",
+    "zh": "总统条例2022年第112号规定地热电价前十年上限为每千瓦时7.65美分（超过100兆瓦）至9.76美分（10兆瓦以下），再乘地区系数，高于现有燃煤的5.2至6美分。IRENA统计2025年地热全球平均为8.9美分。第11年起上限降至6.5至8.3美分；与新建燃煤（IEEFA估计10.0至15.1美分）相比，地热反而更低。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112 Tahun 2022, lampiran harga patokan tertinggi (BPK)",
+     "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+     "tanggal": "2022"
+    },
+    {
+     "nama": "Eco-Business, Indonesia urged to integrate 100 GW solar plan into national electricity scheme (laporan IEEFA)",
+     "url": "https://www.eco-business.com/news/indonesia-urged-to-integrate-100-gw-solar-plan-into-national-electricity-scheme/",
+     "tanggal": "2026-09-01"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    }
+   ]
+  }
+ ],
+ "sebab": [
+  {
+   "k": "pabrik-makin-banyak",
+   "judul": {
+    "id": "Makin banyak dibuat, makin murah",
+    "en": "The more that is built, the cheaper it gets",
+    "zh": "造得越多就越便宜"
+   },
+   "isi": {
+    "id": "Harga modul surya turun sekitar 20% setiap kali total kapasitas terpasang dunia berlipat dua. Bayu darat punya pola serupa, sekitar 23%. Panel dan turbin adalah barang pabrik yang terus diperbaiki, sedangkan listrik batubara sekitar 40% biayanya adalah bahan bakar yang tidak ikut turun. Menurut Our World in Data, biaya batubara baru hampir tidak berubah antara 2010 dan 2019, dari 11,1 ke 10,9 sen per kWh.",
+    "en": "Solar module prices fall by about 20% each time the world's installed capacity doubles. Onshore wind follows a similar pattern, about 23%. Panels and turbines are factory goods that keep improving, while about 40% of coal power cost is fuel, which does not follow that curve. Our World in Data shows new coal barely moving between 2010 and 2019, from 11.1 to 10.9 cents per kWh.",
+    "zh": "全球累计装机每翻一番，光伏组件价格下降约20%。陆上风电规律类似，约23%。组件和风机是不断改进的工业品，而燃煤发电成本约40%是燃料，不随这一曲线下降。Our World in Data数据显示，2010至2019年新建燃煤成本几乎未变，从每千瓦时11.1美分降至10.9美分。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Why did renewables become so cheap so fast?",
+     "url": "https://ourworldindata.org/cheap-renewables-growth",
+     "tanggal": "2020-12-01"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "bunga-pinjaman",
+   "judul": {
+    "id": "Bunga pinjaman menentukan separuh cerita",
+    "en": "Interest rates decide much of the story",
+    "zh": "利率在很大程度上决定成本"
+   },
+   "isi": {
+    "id": "Surya dan angin membayar hampir semua biayanya di depan, sehingga bunga pinjaman sangat berpengaruh. IRENA mencatat biaya terpasang surya turun sekitar 6% pada 2025, tetapi biaya listriknya tidak turun karena modal lebih mahal. Kondisi makro negara, seperti risiko, suku bunga, dan inflasi, menjelaskan sekitar 56% perbedaan biaya pendanaan. Teknologi yang sama bisa jauh lebih mahal dibiayai di negara berisiko tinggi.",
+    "en": "Solar and wind pay almost all their costs up front, so interest rates matter a great deal. IRENA notes solar installed costs fell about 6% in 2025, yet the cost of its power did not, because capital got dearer. Country conditions such as sovereign risk, interest rates and inflation explain about 56% of the differences in financing cost. The same technology can cost far more to finance in a higher-risk economy.",
+    "zh": "光伏和风电的成本几乎全部在前期支付，因此利率影响很大。IRENA指出2025年光伏安装成本下降约6%，但度电成本未降，因为资金更贵。主权风险、利率和通胀等国家宏观条件解释了约56%的融资成本差异。同一技术在高风险经济体的融资成本可能高得多。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "batubara-dibatasi-harganya",
+   "judul": {
+    "id": "Batubara di Indonesia terlihat murah karena harganya dibatasi",
+    "en": "Coal looks cheap in Indonesia because its price is capped",
+    "zh": "印度尼西亚的煤炭因限价而显得便宜"
+   },
+   "isi": {
+    "id": "Pemasok wajib menjual sebagian batubara ke pasar dalam negeri, dan harga untuk pembangkit listrik dibatasi. IEEFA menaksir biaya pembangkitan batubara 2025 sebesar Rp930 per kWh dengan pembatasan harga, dan Rp1.455 tanpa pembatasan, sekitar 56% lebih tinggi. Selisih itu tidak muncul di biaya PLN, sehingga surya dan angin dibandingkan dengan harga yang lebih rendah daripada harga pasar batubara.",
+    "en": "Producers must sell part of their coal at home, and the price for power plants is capped. IEEFA estimates the 2025 coal generation cost at Rp930 per kWh with the cap and Rp1,455 without it, about 56% higher. The difference never shows in PLN's cost, so solar and wind are compared with a price below what coal fetches on the market.",
+    "zh": "煤炭企业必须将部分产量在国内销售，发电用煤价格设有上限。IEEFA估计2025年燃煤发电成本在限价下为每千瓦时930印尼盾，无限价则为1455印尼盾，高约56%。这一差额不体现在PLN成本中，因此光伏和风电是在与低于市场煤价的价格相比。"
+   },
+   "sumber": [
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    },
+    {
+     "nama": "Eco-Business, Indonesia urged to integrate 100 GW solar plan into national electricity scheme (laporan IEEFA)",
+     "url": "https://www.eco-business.com/news/indonesia-urged-to-integrate-100-gw-solar-plan-into-national-electricity-scheme/",
+     "tanggal": "2026-09-01"
+    }
+   ],
+   "href": "/pasar"
+  },
+  {
+   "k": "subsidi-dan-kompensasi",
+   "judul": {
+    "id": "Tarif tidak mencerminkan seluruh biaya",
+    "en": "Tariffs do not show the whole cost",
+    "zh": "电价未反映全部成本"
+   },
+   "isi": {
+    "id": "IEEFA mencatat tarif rata-rata yang dibayar pelanggan pada 2025 sekitar Rp1.112,69 per kWh, sedangkan biaya pokok penyediaan PLN ditambah margin sekitar Rp1.785,64. Sebagian selisih ditutup subsidi dan kompensasi, yang naik dari sekitar Rp65,9 triliun pada 2020 menjadi Rp200 triliun pada 2025. Akibatnya pelanggan bersubsidi tidak melihat alasan memasang surya, walau biaya bagi negara lebih tinggi daripada tarifnya.",
+    "en": "IEEFA puts the average tariff paid in 2025 at about Rp1,112.69 per kWh, against PLN's supply cost plus margin of about Rp1,785.64. Part of the gap is covered by subsidy and compensation, which rose from about Rp65.9 trillion in 2020 to Rp200 trillion in 2025. Subsidised customers therefore see no reason to install solar, even though the cost to the state exceeds their tariff.",
+    "zh": "IEEFA估计2025年用户平均电价约为每千瓦时1112.69印尼盾，而PLN供电成本加利润约为1785.64印尼盾。部分差额由补贴和补偿弥补，其规模从2020年约65.9万亿印尼盾增至2025年200万亿印尼盾。因此补贴用户没有安装光伏的动力，尽管国家承担的成本高于其电价。"
+   },
+   "sumber": [
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "pengadaan-dan-lahan",
+   "judul": {
+    "id": "Lelang yang lambat dan lahan yang sulit",
+    "en": "Slow procurement and difficult land",
+    "zh": "招标缓慢与用地困难"
+   },
+   "isi": {
+    "id": "Menurut IESR, PLN mengadakan surya proyek demi proyek lewat pemilihan langsung tanpa kalender lelang beberapa tahun. Proyek surya dan angin biasanya butuh empat sampai enam tahun dari lelang sampai beroperasi, padahal masa bangun PLTS turun dari sekitar 500 hari pada 2017 menjadi 120 hari pada 2023. Lahan harus dibeli satu per satu dari banyak pemilik. Penundaan dan ketidakpastian ikut menaikkan harga tawar.",
+    "en": "According to IESR, PLN procures solar project by project through direct selection, with no multi-year tender calendar. Solar and wind projects typically take four to six years from tender to operation, although solar construction time fell from about 500 days in 2017 to 120 days in 2023. Land often has to be bought plot by plot from many owners. Delay and uncertainty push up bid prices.",
+    "zh": "IESR指出，PLN通过直接遴选逐个项目采购光伏，没有多年招标日程。光伏和风电项目从招标到投运通常需要四到六年，而光伏施工期已从2017年约500天缩短到2023年120天。土地常须从众多业主手中逐块购买。延误和不确定性推高报价。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "k": "harga-patokan",
+   "judul": {
+    "id": "Harga patokan bisa di bawah biaya proyek",
+    "en": "Price ceilings can sit below project cost",
+    "zh": "限价可能低于项目成本"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 menetapkan harga beli tertinggi untuk listrik terbarukan. Untuk mengganti diesel, IESR memodelkan enam sistem hibrida surya dan baterai dengan biaya 17,9 sampai 26,6 sen per kWh, sedangkan plafon yang berlaku 11,0 sampai 17,2 sen. Lelang dedieselisasi 2022 gagal karena tidak ada peserta, dan penunjukan 2023 terhenti karena tawaran melewati plafon. Teknologinya tersedia, tetapi tarifnya belum cocok.",
+    "en": "Presidential Regulation 112/2022 sets maximum purchase prices for renewable power. For diesel replacement, IESR modelled six solar and battery hybrids at 17.9 to 26.6 cents per kWh, while the applicable ceilings were 11.0 to 17.2 cents. The 2022 de-dieselisation tenders failed for lack of bidders, and the 2023 appointments stalled because offers exceeded the ceiling. The technology exists, but the tariff does not fit.",
+    "zh": "总统条例2022年第112号为可再生电力设定最高收购价。在替代柴油方面，IESR模拟的六个光储混合系统成本为每千瓦时17.9至26.6美分，而适用上限为11.0至17.2美分。2022年去柴油化招标因无人投标而流标，2023年直接指定因报价超限而停滞。技术已有，电价机制尚不匹配。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Perpres 112 Tahun 2022, lampiran harga patokan tertinggi (BPK)",
+     "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+     "tanggal": "2022"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "k": "kandungan-lokal",
+   "judul": {
+    "id": "Aturan kandungan lokal punya ongkos",
+    "en": "Local content rules carry a cost",
+    "zh": "本地含量要求有代价"
+   },
+   "isi": {
+    "id": "Aturan tingkat komponen dalam negeri (TKDN) bertujuan menumbuhkan pabrik panel di Indonesia. IESR mencatat sebagian komponen, seperti kotak sambung dan rangka aluminium, sudah dibuat di dalam negeri dengan harga bersaing, sebagian lain belum. Mewajibkan modul lokal yang lebih mahal berisiko menaikkan tarif atau menunda proyek. IESR menyarankan perlindungan yang sementara, bertahap, dan diselaraskan dengan plafon harga.",
+    "en": "Local content rules (TKDN) aim to grow panel manufacturing in Indonesia. IESR notes that some components, such as junction boxes and aluminium frames, are already made locally at competitive prices while others are not. Requiring costlier local modules risks higher tariffs or delayed projects. IESR advises protection that is temporary, phased and aligned with the price ceiling.",
+    "zh": "本地含量要求（TKDN）旨在培育印度尼西亚的组件制造业。IESR指出接线盒、铝边框等部分部件已能在国内以有竞争力的价格生产，另一些则不能。强制使用更贵的国产组件可能推高电价或拖延项目。IESR建议保护措施应是临时、分阶段并与限价相协调的。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "biaya-kesehatan-tersembunyi",
+   "judul": {
+    "id": "Ongkos kesehatan batubara tidak ada di tagihan",
+    "en": "Coal's health cost is not on the bill",
+    "zh": "煤电的健康代价不在账单上"
+   },
+   "isi": {
+    "id": "CREA dan IESR memperkirakan polusi udara dari PLTU terkait dengan 10.500 kematian di Indonesia pada 2022 (rentang 6.500 sampai 16.400) dan biaya kesehatan USD 7,4 miliar. Ini hasil pemodelan dengan ketidakpastian lebar, bukan hitungan korban satu per satu. Biaya itu dibayar warga dan sistem kesehatan, tidak masuk biaya listrik yang dipakai membandingkan pembangkit, sehingga batubara tampak lebih murah daripada biaya sosialnya.",
+    "en": "CREA and IESR estimate that air pollution from coal plants was linked to 10,500 deaths in Indonesia in 2022 (range 6,500 to 16,400) and USD 7.4 billion in health costs. This is a model result with wide uncertainty, not a count of individual cases. Residents and the health system pay it; it is absent from the power costs used to compare plants, so coal looks cheaper than its social cost.",
+    "zh": "CREA与IESR估计，2022年印度尼西亚燃煤电厂空气污染与10500例死亡相关（区间6500至16400），健康成本74亿美元。这是不确定性较大的模型结果，并非逐例统计。这笔代价由居民和卫生系统承担，未计入比较电源所用的发电成本，因此煤电看上去比其社会成本便宜。"
+   },
+   "sumber": [
+    {
+     "nama": "CREA dan IESR, Health Benefits of Just Energy Transition and Coal Phase-out in Indonesia",
+     "url": "https://energyandcleanair.org/wp/wp-content/uploads/2023/07/CREA_IESR_Health-Benefits-of-Just-Energy-Transition-and-Coal-Phase-out-in-Indonesia_EN_07.2023.pdf",
+     "tanggal": "2023-07"
+    }
+   ],
+   "href": "/transisi-pltu"
+  }
+ ],
+ "kapan": [
+  {
+   "k": "siang-murah-malam-mahal",
+   "judul": {
+    "id": "Surya murah di siang hari, belum di malam hari",
+    "en": "Solar is cheap by day, not yet by night",
+    "zh": "光伏白天便宜，夜间尚未"
+   },
+   "isi": {
+    "id": "Aturan praktisnya: nilai listrik surya paling tinggi bila dipakai saat matahari bersinar. Pabrik, kantor, sekolah, dan pompa air siang hari cocok. Untuk memindahkannya ke malam perlu baterai, yang menambah biaya: IESR menaksir surya dengan penyimpanan 3 jam Rp2.800 sampai Rp3.300 per kWh di daerah jaringan lemah. Bandingkan dengan sumber yang benar-benar digantikan pada jam itu, bukan dengan rata-rata setahun.",
+    "en": "Rule of thumb: solar power is worth most when used while the sun shines. Daytime factories, offices, schools and water pumps fit well. Moving it to the night takes batteries, which add cost: IESR puts solar with 3 hours of storage at Rp2,800 to Rp3,300 per kWh in weak-grid areas. Compare with the source actually displaced in that hour, not with a yearly average.",
+    "zh": "经验法则：在有日照时使用，光伏电价值最高。白天运转的工厂、办公室、学校和水泵很适合。要挪到夜间需要电池，会增加成本：IESR估计弱电网地区带3小时储能的光伏为每千瓦时2800至3300印尼盾。应与该时段实际被替代的电源比较，而不是与全年平均值比较。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/hitung"
+  },
+  {
+   "k": "diesel-lebih-dulu",
+   "judul": {
+    "id": "Mulai dari tempat yang membakar solar",
+    "en": "Start where diesel is burned",
+    "zh": "从烧柴油的地方做起"
+   },
+   "isi": {
+    "id": "Di pulau dan sistem kecil yang memakai PLTD, hitungan paling sering berpihak pada surya dan baterai. IESR mencatat PLN bisa mengeluarkan sampai sekitar Rp58 triliun setahun untuk membangkitkan 7,8 TWh dari diesel, dengan harga solar di lokasi Rp11.000 sampai Rp30.000 per liter. Di luar Jawa, biaya pokok penyediaan listrik jauh lebih tinggi, sampai Rp1.800 per kWh di atas Jawa di Papua.",
+    "en": "On islands and small grids running diesel, the sums most often favour solar and batteries. IESR notes PLN may spend up to about Rp58 trillion a year to generate 7.8 TWh from diesel, with delivered fuel at Rp11,000 to Rp30,000 per litre. Outside Java the basic cost of supply is far higher, up to Rp1,800 per kWh above Java's in Papua.",
+    "zh": "在使用柴油机组的岛屿和小电网，测算结果多数有利于光伏加电池。IESR指出PLN为用柴油发电7.8太瓦时每年支出可达约58万亿印尼盾，当地柴油价格为每升11000至30000印尼盾。爪哇以外的供电成本高得多，巴布亚比爪哇每千瓦时高出多达1800印尼盾。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/akses-energi"
+  },
+  {
+   "k": "skala-menurunkan-biaya",
+   "judul": {
+    "id": "Makin besar proyeknya, makin murah per kWh",
+    "en": "Bigger projects cost less per kWh",
+    "zh": "项目越大，度电成本越低"
+   },
+   "isi": {
+    "id": "Skala menurunkan biaya tetap per kWh. Perpres 112/2022 mencerminkannya: plafon PLTS pada sepuluh tahun pertama turun dari 11,47 sen (sampai 1 MW) menjadi 6,95 sen (di atas 20 MW), sebelum faktor lokasi. Di rumah pun sama: dalam simulasi Jakarta, sistem 2,75 kWp rugi sedangkan sistem 7,7 kWp ke atas untung. Proyek kecil yang tersebar bisa dipaketkan agar biaya persiapan dan pendanaannya turun.",
+    "en": "Scale spreads fixed costs over more kWh. Presidential Regulation 112/2022 reflects it: the solar ceiling for the first ten years drops from 11.47 cents (up to 1 MW) to 6.95 cents (over 20 MW), before the location factor. Homes are the same: in the Jakarta simulation a 2.75 kWp system lost money while systems of 7.7 kWp and up made money. Small scattered projects can be bundled to cut preparation and financing costs.",
+    "zh": "规模把固定成本分摊到更多电量上。总统条例2022年第112号也体现了这一点：光伏前十年限价从11.47美分（1兆瓦以下）降至6.95美分（超过20兆瓦），均未乘地区系数。家庭也一样：雅加达模拟中2.75千瓦峰系统亏损，7.7千瓦峰及以上盈利。分散的小项目可打包以降低前期和融资成本。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112 Tahun 2022, lampiran harga patokan tertinggi (BPK)",
+     "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+     "tanggal": "2022"
+    },
+    {
+     "nama": "Putri dkk., Techno-Economic of Rooftop Solar Power Plants for Residential Customer in Indonesia, Jurnal Teknik Elektro 16(2)",
+     "url": "https://journal.unnes.ac.id/journals/jte/article/download/14514/5332",
+     "tanggal": "2024"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "bunga-rendah",
+   "judul": {
+    "id": "Bunga rendah membuat surya dan angin lebih murah",
+    "en": "Low interest makes solar and wind cheaper",
+    "zh": "低利率让风光更便宜"
+   },
+   "isi": {
+    "id": "Karena tidak membeli bahan bakar, biaya surya dan angin terutama adalah pengembalian modal. Pinjaman yang murah dan berjangka panjang menurunkan harga per kWh; bunga tinggi menaikkannya, sampai bisa menghapus penghematan dari peralatan yang lebih murah, seperti pada surya dunia 2025. IRENA menyebut biaya modal, bukan biaya teknologi, sebagai kendala yang mengikat di negara berkembang. Jaminan pembayaran dan kontrak yang jelas ikut menurunkan bunga yang diminta pemberi pinjaman.",
+    "en": "With no fuel to buy, the cost of solar and wind is mostly the return on capital. Cheap long-term loans lower the price per kWh; high rates raise it and can wipe out the gain from cheaper equipment, as happened to solar worldwide in 2025. IRENA names the cost of capital, not technology, as the binding constraint in developing economies. Payment guarantees and clear contracts help lower the rate lenders ask.",
+    "zh": "风光无需购买燃料，成本主要是资本回报。低息长期贷款降低度电价格，高利率则抬高价格，甚至抵消设备降价的收益，2025年全球光伏即如此。IRENA认为发展中经济体的约束在于资本成本而非技术成本。付款担保和清晰的合同有助于降低贷款方要求的利率。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    },
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "harga-bahan-bakar-naik",
+   "judul": {
+    "id": "Saat harga minyak dan batubara melonjak",
+    "en": "When oil and coal prices spike",
+    "zh": "油价和煤价飙升时"
+   },
+   "isi": {
+    "id": "Biaya surya dan angin hampir tetap setelah dibangun, sedangkan diesel dan gas mengikuti pasar dunia, begitu pula batubara di luar harga yang dibatasi. Pada April 2026 harga minyak mentah Indonesia mencapai USD 117 per barel, padahal anggaran memakai USD 70. IESR menaksir selisih sebesar itu, bila bertahan setahun, menambah subsidi dan kompensasi energi Rp320 sampai Rp470 triliun. Terbarukan memberi perlindungan harga, walau pada tahun bahan bakar murah keunggulannya mengecil.",
+    "en": "Once built, solar and wind costs are nearly fixed, while diesel and gas follow world markets, as does coal outside the capped price. In April 2026 Indonesian crude reached USD 117 a barrel against a budget assumption of USD 70. IESR estimates that such a gap, sustained for a year, would add Rp320 to 470 trillion to energy subsidy and compensation. Renewables offer a price hedge, though their edge shrinks in years of cheap fuel.",
+    "zh": "风光建成后成本几乎固定，柴油和天然气随国际市场波动，限价以外的煤炭也是如此。2026年4月印度尼西亚原油价格达每桶117美元，而预算假设为70美元。IESR估计这一价差若持续一年，将使能源补贴和补偿增加320万亿至470万亿印尼盾。可再生能源可对冲价格风险，但燃料便宜的年份优势会缩小。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Solar Energy Outlook 2027",
+     "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": null
+  }
+ ],
+ "sistem": [
+  {
+   "k": "fleksibilitas",
+   "judul": {
+    "id": "Pembangkit lain harus bisa naik turun",
+    "en": "Other plants must ramp up and down",
+    "zh": "其他电厂必须能灵活调节"
+   },
+   "isi": {
+    "id": "IEA menempatkan Indonesia pada tahap 1 sampai 2 dari enam tahap integrasi surya dan angin, artinya dampaknya ke sistem masih kecil sampai sedang dan diperkirakan begitu sampai 2030. Sekitar 80% kelenturan sistem Indonesia datang dari batubara dan gas. Kontrak listrik dan bahan bakar jangka panjang dengan kewajiban bayar walau tidak dipakai membatasi pembangkit itu untuk turun saat matahari melimpah.",
+    "en": "The IEA places Indonesia in phases 1 to 2 of its six-phase scale for integrating solar and wind, meaning a minor to moderate effect on the system, expected to stay so through 2030. About 80% of Indonesia's flexibility comes from coal and gas. Long-term power and fuel contracts with take-or-pay terms limit how far those plants can turn down when sunshine is plentiful.",
+    "zh": "IEA将印度尼西亚列为风光并网六个阶段中的第1至2阶段，即对系统影响较小至中等，预计到2030年仍是如此。印度尼西亚约80%的系统灵活性来自煤电和气电。带照付不议条款的长期购电和燃料合同限制了这些电厂在日照充足时下调出力。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA, Integrating Solar and Wind in Southeast Asia, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/integrating-solar-and-wind-in-southeast-asia/executive-summary",
+     "tanggal": "2025"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "baterai",
+   "judul": {
+    "id": "Baterai makin murah, tetap menambah biaya",
+    "en": "Batteries are cheaper but still add cost",
+    "zh": "电池更便宜但仍增加成本"
+   },
+   "isi": {
+    "id": "Biaya terpasang baterai skala besar berdurasi empat jam turun hampir 30% pada 2025 menjadi sekitar USD 140 per kWh, sekitar 95% lebih rendah daripada 2010, dan di bawah USD 70 di Tiongkok. Sekitar seperempat kapasitas surya besar baru pada 2025 dipasangkan dengan baterai. Baterai empat jam memindahkan listrik siang ke malam, tetapi tidak menutup berhari-hari mendung atau perbedaan musim.",
+    "en": "The installed cost of four-hour utility-scale batteries fell close to 30% in 2025 to about USD 140 per kWh, around 95% below 2010, and under USD 70 in China. About a quarter of new utility-scale solar in 2025 was paired with batteries. A four-hour battery shifts daytime power into the evening but does not cover several cloudy days or seasonal gaps.",
+    "zh": "2025年四小时大型电池安装成本下降近30%，约为每千瓦时140美元，比2010年低约95%，中国低于70美元。2025年新增大型光伏约四分之一配了电池。四小时电池能把日间电力移到晚间，但无法覆盖连续多日阴天或季节性缺口。"
+   },
+   "sumber": [
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "jaringan",
+   "judul": {
+    "id": "Jaringan listrik perlu diperkuat",
+    "en": "The grid needs strengthening",
+    "zh": "电网需要加强"
+   },
+   "isi": {
+    "id": "Sumber terbarukan sering jauh dari pusat pemakaian. IEA menaksir investasi jaringan di Asia Tenggara perlu kira-kira berlipat dua pada 2035 bila negara memenuhi janjinya, dan penguatan yang terlambat menyebabkan proyek tertunda sambung atau listriknya terpaksa dibuang. Biaya jaringan yang naik bisa menekan harga listrik, sehingga pembagiannya perlu diatur. Biaya ini tidak terlihat dalam angka biaya per pembangkit.",
+    "en": "Renewable resources are often far from where power is used. The IEA estimates that grid investment in Southeast Asia would need to roughly double by 2035 if countries meet their pledges, and late reinforcement causes connection delays and curtailment. Rising grid costs can push up electricity prices, so their allocation needs care. None of this shows in a per-plant cost figure.",
+    "zh": "可再生资源常远离用电中心。IEA估计若各国兑现承诺，东南亚电网投资到2035年需大约翻一番；加固滞后会导致并网延误和弃电。电网成本上升可能推高电价，需要合理分摊。这些都不会体现在单个电厂的成本数字里。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA, Integrating Solar and Wind in Southeast Asia, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/integrating-solar-and-wind-in-southeast-asia/executive-summary",
+     "tanggal": "2025"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "cadangan",
+   "judul": {
+    "id": "Cadangan pasokan tetap harus ada",
+    "en": "Spare capacity is still required",
+    "zh": "备用容量仍不可少"
+   },
+   "isi": {
+    "id": "Sistem listrik harus punya kapasitas lebih untuk menghadapi gangguan. PLN memakai cadangan minimum 35% untuk Jawa, Madura, dan Bali dan 40% untuk wilayah lain. Di masa lalu kapasitas jauh berlebih, sampai 102% pada 2022, sehingga menambah pembangkit apa pun terasa mahal. IESR mencatat cadangan Jawa Bali sudah turun di bawah 30% dan sebagian luar Jawa kekurangan, sehingga alasan kelebihan pasokan melemah.",
+    "en": "A power system needs spare capacity to ride through outages. PLN applies a minimum reserve margin of 35% for Java, Madura and Bali and 40% elsewhere. Capacity once far exceeded this, reaching 102% in 2022, which made any new plant look costly. IESR notes the Java-Bali margin has since fallen below 30% and some outer regions are short, weakening the oversupply argument.",
+    "zh": "电力系统需要备用容量以应对故障。PLN对爪哇、马都拉和巴厘采用35%的最低备用率，其他地区为40%。过去容量远超此值，2022年达102%，使任何新电厂都显得昂贵。IESR指出爪哇巴厘备用率已降至30%以下，部分外岛供应不足，产能过剩的理由减弱。"
+   },
+   "sumber": [
+    {
+     "nama": "IESR, Indonesia Energy Transition Outlook 2026",
+     "url": "https://iesr.or.id/wp-content/uploads/2025/11/Indonesia-Energy-Transition-Outlook-IETO-2026-IESR-1.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "href": null
+  }
+ ],
+ "deret": [
+  {
+   "k": "lcoe-dunia-surya-angin",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Biaya listrik surya turun dari 40,8 ke 4,4 sen, rata-rata dunia 2010 sampai 2025",
+    "en": "Solar power cost fell from 40.8 to 4.4 cents, global average 2010 to 2025",
+    "zh": "光伏度电成本从40.8美分降至4.4美分，全球平均2010至2025年"
+   },
+   "satuan": {
+    "id": "sen USD/kWh (harga 2025)",
+    "en": "US cents/kWh (2025 prices)",
+    "zh": "美分/千瓦时（2025年价格）"
+   },
+   "x": [
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Surya",
+      "en": "Solar",
+      "zh": "光伏"
+     },
+     "y": [
+      40.77,
+      34.38,
+      25.98,
+      20.26,
+      18.08,
+      13.37,
+      11.74,
+      9.36,
+      7.92,
+      6.85,
+      6.08,
+      5.43,
+      5.05,
+      4.26,
+      4.3,
+      4.35
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bayu darat",
+      "en": "Onshore wind",
+      "zh": "陆上风电"
+     },
+     "y": [
+      11.36,
+      10.77,
+      9.88,
+      9.9,
+      8.76,
+      7.6,
+      6.98,
+      6.48,
+      5.56,
+      4.93,
+      4.09,
+      3.61,
+      3.4,
+      3.31,
+      3.43,
+      3.29
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bayu lepas pantai",
+      "en": "Offshore wind",
+      "zh": "海上风电"
+     },
+     "y": [
+      20.84,
+      22.12,
+      18.88,
+      15.53,
+      19.67,
+      15.73,
+      12.99,
+      11.86,
+      11.5,
+      9.43,
+      9.22,
+      8.16,
+      8.07,
+      7.67,
+      8.07,
+      7.79
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Penurunan tajam terjadi sebelum 2020; sejak 2023 garis surya mendatar.",
+    "en": "The steep fall came before 2020; since 2023 the solar line has been flat.",
+    "zh": "急剧下降发生在2020年以前，2023年以来光伏曲线走平。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Levelized cost of energy (data IRENA, CC BY 4.0)",
+     "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ]
+  },
+  {
+   "k": "lcoe-dunia-air-panas-bumi",
+   "bentuk": "garis",
+   "judul": {
+    "id": "PLTA dan panas bumi tidak ikut turun, rata-rata dunia 2010 sampai 2025",
+    "en": "Hydro and geothermal did not get cheaper, global average 2010 to 2025",
+    "zh": "水电和地热没有变便宜，全球平均2010至2025年"
+   },
+   "satuan": {
+    "id": "sen USD/kWh (harga 2025)",
+    "en": "US cents/kWh (2025 prices)",
+    "zh": "美分/千瓦时（2025年价格）"
+   },
+   "x": [
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Air",
+      "en": "Hydro",
+      "zh": "水电"
+     },
+     "y": [
+      4.37,
+      4.13,
+      4.14,
+      4.7,
+      3.73,
+      4.14,
+      5.44,
+      5.61,
+      4.63,
+      4.8,
+      5.15,
+      5.65,
+      6.78,
+      5.79,
+      5.65,
+      6.17
+     ]
+    },
+    {
+     "nama": {
+      "id": "Panas bumi",
+      "en": "Geothermal",
+      "zh": "地热"
+     },
+     "y": [
+      5.78,
+      null,
+      9.97,
+      7.34,
+      7.41,
+      6.84,
+      7.73,
+      8.13,
+      7.88,
+      7.83,
+      6.67,
+      7.74,
+      6.21,
+      7.64,
+      5.78,
+      8.87
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bioenergi",
+      "en": "Bioenergy",
+      "zh": "生物质"
+     },
+     "y": [
+      8.85,
+      8.54,
+      7.14,
+      9.46,
+      9.17,
+      8.31,
+      7.94,
+      7.87,
+      6.1,
+      7.21,
+      8.07,
+      7.49,
+      6.52,
+      7.4,
+      8.68,
+      8.55
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Tidak semua energi terbarukan makin murah: air naik 41% dan panas bumi 53% sejak 2010. IRENA mengaitkan kenaikan 2025 dengan produksi yang lebih rendah.",
+    "en": "Not every renewable got cheaper: hydro rose 41% and geothermal 53% since 2010. IRENA attributes the 2025 rise to lower output.",
+    "zh": "并非所有可再生能源都变便宜：2010年以来水电上涨41%，地热上涨53%。IRENA认为2025年上涨源于发电量偏低。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Levelized cost of energy (data IRENA, CC BY 4.0)",
+     "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IRENA, Renewable Power Generation Costs in 2025, ringkasan eksekutif",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf",
+     "tanggal": "2026-07"
+    }
+   ]
+  },
+  {
+   "k": "lcoe-surya-per-negara",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Teknologi sama, biaya beda: surya Thailand 7,5 sen dan India 3,5 sen pada 2025",
+    "en": "Same technology, different cost: 2025 solar at 7.5 cents in Thailand and 3.5 in India",
+    "zh": "同样技术成本不同：2025年光伏泰国7.5美分，印度3.5美分"
+   },
+   "satuan": {
+    "id": "sen USD/kWh (harga 2025)",
+    "en": "US cents/kWh (2025 prices)",
+    "zh": "美分/千瓦时（2025年价格）"
+   },
+   "x": [
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Dunia",
+      "en": "World",
+      "zh": "全球"
+     },
+     "y": [
+      40.77,
+      34.38,
+      25.98,
+      20.26,
+      18.08,
+      13.37,
+      11.74,
+      9.36,
+      7.92,
+      6.85,
+      6.08,
+      5.43,
+      5.05,
+      4.26,
+      4.3,
+      4.35
+     ]
+    },
+    {
+     "nama": {
+      "id": "India",
+      "en": "India",
+      "zh": "印度"
+     },
+     "y": [
+      40.57,
+      25.36,
+      21.88,
+      21.56,
+      14.37,
+      9.35,
+      8.75,
+      8.1,
+      5.79,
+      4.56,
+      4.31,
+      4.02,
+      3.97,
+      4.28,
+      3.83,
+      3.52
+     ]
+    },
+    {
+     "nama": {
+      "id": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     },
+     "y": [
+      41.62,
+      42.48,
+      38.95,
+      25.65,
+      26.38,
+      22.74,
+      22.16,
+      16.94,
+      7.77,
+      9.0,
+      9.9,
+      6.63,
+      5.19,
+      null,
+      null,
+      7.46
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Selisih antar negara bertahan lama. Data ini tidak memuat surya Indonesia.",
+    "en": "Gaps between countries persist. This data set has no Indonesian solar series.",
+    "zh": "国家间差距长期存在。该数据集没有印度尼西亚光伏数据。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Levelized cost of energy (data IRENA, CC BY 4.0)",
+     "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "harga-modul-surya",
+   "bentuk": "kolom",
+   "judul": {
+    "id": "Harga modul surya dari USD 132 (1975) ke USD 0,12 per watt (2025)",
+    "en": "Solar module price from USD 132 (1975) to USD 0.12 per watt (2025)",
+    "zh": "光伏组件价格从每瓦132美元（1975年）降至0.12美元（2025年）"
+   },
+   "satuan": {
+    "id": "USD per watt (harga 2025)",
+    "en": "USD per watt (2025 prices)",
+    "zh": "美元/瓦（2025年价格）"
+   },
+   "x": [
+    "1975",
+    "1980",
+    "1990",
+    "2000",
+    "2010",
+    "2015",
+    "2020",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Harga modul",
+      "en": "Module price",
+      "zh": "组件价格"
+     },
+     "y": [
+      132.38,
+      36.6,
+      12.09,
+      6.5,
+      2.51,
+      0.74,
+      0.32,
+      0.12
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Modul hanya sebagian dari biaya PLTS; lahan, pemasangan, jaringan, dan bunga tidak turun secepat ini.",
+    "en": "Modules are only part of a solar plant's cost; land, installation, grid and interest have not fallen as fast.",
+    "zh": "组件只是光伏电站成本的一部分，土地、安装、电网和利息没有降得这么快。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Solar PV module prices (data IRENA, CC BY 4.0)",
+     "url": "https://ourworldindata.org/grapher/solar-pv-prices",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "k": "biaya-pltu-indonesia",
+   "bentuk": "kolom",
+   "judul": {
+    "id": "Biaya pembangkitan PLTU Indonesia naik dari Rp637 ke Rp930 per kWh",
+    "en": "Indonesia's coal generation cost rose from Rp637 to Rp930 per kWh",
+    "zh": "印度尼西亚燃煤发电成本从每千瓦时637印尼盾升至930印尼盾"
+   },
+   "satuan": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   },
+   "x": [
+    "2020",
+    "2025",
+    {
+     "id": "2026 (taksiran)",
+     "en": "2026 (estimate)",
+     "zh": "2026年（预测）"
+    }
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "PLTU, dengan batubara berharga dibatasi",
+      "en": "Coal, with capped fuel price",
+      "zh": "燃煤（限价煤）"
+     },
+     "y": [
+      637,
+      930,
+      1060
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Batubara pun tidak selalu murah: naik 46% dalam lima tahun walau harganya dibatasi.",
+    "en": "Coal is not always cheap either: up 46% in five years even with a capped price.",
+    "zh": "煤电也并非一直便宜：即使限价，五年内仍上涨46%。"
+   },
+   "sumber": [
+    {
+     "nama": "DML, Energi Surya Kini Bisa Lebih Murah dari Batu Bara di Indonesia (merangkum laporan IEEFA, Agustus 2026)",
+     "url": "https://dml.or.id/energi-surya-kini-bisa-lebih-murah-dari-batu-bara-di-indonesia/",
+     "tanggal": "2026-09-15"
+    },
+    {
+     "nama": "Eco-Business, Indonesia urged to integrate 100 GW solar plan into national electricity scheme (laporan IEEFA)",
+     "url": "https://www.eco-business.com/news/indonesia-urged-to-integrate-100-gw-solar-plan-into-national-electricity-scheme/",
+     "tanggal": "2026-09-01"
+    }
+   ]
+  },
+  {
+   "k": "plafon-plts-perpres",
+   "bentuk": "kolom",
+   "judul": {
+    "id": "Plafon harga PLTS turun mengikuti ukuran proyek (Perpres 112/2022)",
+    "en": "The solar price ceiling falls with project size (Perpres 112/2022)",
+    "zh": "光伏限价随项目规模下降（总统条例2022年第112号）"
+   },
+   "satuan": {
+    "id": "sen USD/kWh, tahun 1 sampai 10, sebelum faktor lokasi",
+    "en": "US cents/kWh, years 1 to 10, before location factor",
+    "zh": "美分/千瓦时，第1至10年，未乘地区系数"
+   },
+   "x": [
+    {
+     "id": "sampai 1 MW",
+     "en": "up to 1 MW",
+     "zh": "1兆瓦以下"
+    },
+    "1-3 MW",
+    "3-5 MW",
+    "5-10 MW",
+    "10-20 MW",
+    {
+     "id": "di atas 20 MW",
+     "en": "over 20 MW",
+     "zh": "20兆瓦以上"
+    }
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Harga patokan tertinggi",
+      "en": "Price ceiling",
+      "zh": "最高限价"
+     },
+     "y": [
+      11.47,
+      9.94,
+      8.77,
+      8.26,
+      7.94,
+      6.95
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Proyek di atas 20 MW hanya boleh dibeli sekitar 40% lebih murah per kWh daripada proyek di bawah 1 MW.",
+    "en": "Projects over 20 MW are capped about 40% lower per kWh than those under 1 MW.",
+    "zh": "20兆瓦以上项目的每千瓦时限价比1兆瓦以下项目低约40%。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112 Tahun 2022, lampiran harga patokan tertinggi (BPK)",
+     "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+     "tanggal": "2022"
+    }
+   ]
+  }
+ ]
+}

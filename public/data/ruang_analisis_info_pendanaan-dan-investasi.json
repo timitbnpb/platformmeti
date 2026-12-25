@@ -1,0 +1,1834 @@
+{
+ "baris": [
+  {
+   "id": "in-dn-gcf-pendamping",
+   "grup": "pelaku",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Dana pendamping proyek iklim yang menyangkut Indonesia",
+    "en": "Co-financing on climate projects that include Indonesia",
+    "zh": "涉及印尼的气候项目配套资金"
+   },
+   "tanya": {
+    "id": "Berapa dana pendamping untuk tiap dolar Green Climate Fund di proyek energi yang menyangkut Indonesia?",
+    "en": "How much co-financing comes with each Green Climate Fund dollar in energy projects that include Indonesia?",
+    "zh": "涉及印尼的能源项目中，绿色气候基金每一美元带来多少配套资金？"
+   },
+   "inti": {
+    "id": "dana pendamping untuk tiap dolar GCF, nilai tengah antarproyek",
+    "en": "of co-financing per GCF dollar, median across projects",
+    "zh": "每一美元基金资金对应的配套资金(项目中位数)"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rasio seluruh dana pendamping terhadap dana GCF per proyek. Banyak proyek mencakup banyak negara, jadi angkanya bukan khusus porsi Indonesia. Proyek energi = porsi hasil pembangkitan dan akses energi di atas nol; nilai dananya dikalikan porsi itu. ",
+    "en": "Total co-financing divided by GCF funding per project. Many projects span several countries, so ratios are not Indonesia-only. Energy projects have a non-zero energy generation and access share; amounts are multiplied by that share. "
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-instrumen",
+   "grup": "pelaku",
+   "bentuk": "wafel",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Bentuk uang Green Climate Fund untuk energi",
+    "en": "What form Green Climate Fund energy money takes",
+    "zh": "绿色气候基金能源资金的形式"
+   },
+   "tanya": {
+    "id": "Apakah dana energi Green Climate Fund berupa hibah, pinjaman, ekuitas, atau jaminan?",
+    "en": "Is Green Climate Fund energy money given as grants, loans, equity or guarantees?",
+    "zh": "绿色气候基金的能源资金是赠款、贷款、股权还是担保？"
+   },
+   "inti": {
+    "id": "porsi instrumen terbesar, semua negara",
+    "en": "share of the largest instrument, all countries",
+    "zh": "占比最大工具的份额(全部国家)"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek energi = porsi hasil pembangkitan dan akses energi di atas nol; nilai dananya dikalikan porsi itu. Hanya uang GCF, bukan dana pendamping.",
+    "en": "Energy projects have a non-zero energy generation and access share; amounts are multiplied by that share. GCF money only, not co-financing."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-cair",
+   "grup": "pelaku",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Disetujui belum tentu sudah cair",
+    "en": "Approved does not mean disbursed",
+    "zh": "获批不等于已到账"
+   },
+   "tanya": {
+    "id": "Berapa bagian dana Green Climate Fund untuk proyek khusus Indonesia yang sudah cair?",
+    "en": "How much of Green Climate Fund money for Indonesia-only projects has been paid out?",
+    "zh": "仅面向印尼的项目中，已拨付的资金占多少？"
+   },
+   "inti": {
+    "id": "dana yang sudah cair dari yang disetujui, semua proyek khusus Indonesia termasuk yang bukan energi",
+    "en": "paid out of approved funding, all Indonesia-only projects including non-energy ones",
+    "zh": "已拨付占获批比例(仅印尼项目，含非能源项目)"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya proyek yang negaranya Indonesia saja; pencairan proyek multinegara tidak dipecah per negara. Proyek yang baru disetujui wajar belum cair.",
+    "en": "Only projects whose sole country is Indonesia; multi-country disbursements are not split by country. Recently approved projects are naturally unpaid."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ],
+   "satuanNilai": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-dn-gcf-mulai",
+   "grup": "pelaku",
+   "bentuk": "rentang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Menunggu dari persetujuan sampai pelaksanaan",
+    "en": "Waiting from approval to implementation",
+    "zh": "从批准到开工的等待"
+   },
+   "tanya": {
+    "id": "Berapa lama dari persetujuan dewan sampai proyek Green Climate Fund mulai dilaksanakan?",
+    "en": "How long from board approval until a Green Climate Fund project starts?",
+    "zh": "绿色气候基金项目从董事会批准到实施要多久？"
+   },
+   "inti": {
+    "id": "nilai tengah dari persetujuan sampai mulai, semua tema",
+    "en": "median from approval to start, all themes",
+    "zh": "从批准到启动的中位时间(全部主题)"
+   },
+   "satuan": {
+    "id": "bulan",
+    "en": "months",
+    "zh": "个月"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih tanggal persetujuan dan tanggal mulai pelaksanaan; batang dari kuartil bawah ke kuartil atas. Proyek yang belum mulai tidak dihitung, jadi tunggu yang sebenarnya bisa lebih lama. Semua tema, bukan hanya energi. Tanggal mulai yang sama persis dengan tanggal persetujuan dianggap isian kosong dan dikeluarkan.",
+    "en": "Days between approval and implementation start; bars run from lower to upper quartile. Projects not yet started are excluded, so real waits may be longer. All themes, not only energy. Start dates identical to the approval date are treated as placeholders and excluded."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-uang-pertama",
+   "grup": "pelaku",
+   "bentuk": "rentang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Uang pertama datang setelah pelaksanaan dimulai",
+    "en": "The first money arrives after implementation starts",
+    "zh": "首笔资金在实施开始后才到"
+   },
+   "tanya": {
+    "id": "Berapa lama dari mulai pelaksanaan sampai pencairan pertama Green Climate Fund?",
+    "en": "How long from implementation start to the first Green Climate Fund payment?",
+    "zh": "从开始实施到绿色气候基金首次拨款要多久？"
+   },
+   "inti": {
+    "id": "nilai tengah sampai pencairan pertama, semua tema",
+    "en": "median to the first payment, all themes",
+    "zh": "首次拨款的中位时间(全部主题)"
+   },
+   "satuan": {
+    "id": "bulan",
+    "en": "months",
+    "zh": "个月"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih tanggal mulai dan tanggal efektif pencairan pertama. Proyek tanpa pencairan tidak dihitung; pencairan sebelum mulai dikeluarkan. Semua tema.",
+    "en": "Days between start and the first payment date. Projects with no payment are excluded, as are payments dated before start. All themes."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-perantara",
+   "grup": "pelaku",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Lembaga yang membawa dana energi Green Climate Fund",
+    "en": "Who channels Green Climate Fund energy money",
+    "zh": "谁在承接绿色气候基金能源资金"
+   },
+   "tanya": {
+    "id": "Lembaga terakreditasi mana yang paling banyak membawa dana energi Green Climate Fund?",
+    "en": "Which accredited entity channels the most Green Climate Fund energy money?",
+    "zh": "哪个认证机构承接的绿色气候基金能源资金最多？"
+   },
+   "inti": {
+    "id": "dana yang dibawa lembaga terbesar, semua negara",
+    "en": "channelled by the largest entity, all countries",
+    "zh": "最大承接机构的金额(全部国家)"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek energi = porsi hasil pembangkitan dan akses energi di atas nol; nilai dananya dikalikan porsi itu. Sepuluh lembaga teratas; singkatan sesuai daftar GCF.",
+    "en": "Energy projects have a non-zero energy generation and access share; amounts are multiplied by that share. Top ten entities; acronyms as listed by GCF."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-akses",
+   "grup": "pelaku",
+   "bentuk": "wafel",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Dana iklim kebanyakan lewat lembaga internasional",
+    "en": "Most climate money goes through international bodies",
+    "zh": "气候资金多经国际机构"
+   },
+   "tanya": {
+    "id": "Berapa bagian dana Green Climate Fund yang lewat lembaga nasional dibanding lembaga internasional?",
+    "en": "What share of Green Climate Fund money goes through national bodies rather than international ones?",
+    "zh": "绿色气候基金资金有多少经国家机构而非国际机构？"
+   },
+   "inti": {
+    "id": "porsi yang lewat lembaga nasional, semua proyek",
+    "en": "share channelled through national bodies, all projects",
+    "zh": "经国家机构的份额(全部项目)"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Menurut jenis akses lembaga terakreditasi: internasional, regional, atau nasional. Semua tema dan negara.",
+    "en": "By accredited entity access type: international, regional or national. All themes and countries."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-ukuran",
+   "grup": "pelaku",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Ukuran proyek energi Green Climate Fund",
+    "en": "How big Green Climate Fund energy projects are",
+    "zh": "绿色气候基金能源项目的规模"
+   },
+   "tanya": {
+    "id": "Proyek energi Green Climate Fund paling banyak berukuran apa?",
+    "en": "Which size class is most common among Green Climate Fund energy projects?",
+    "zh": "绿色气候基金能源项目最常见的规模是哪一档？"
+   },
+   "inti": {
+    "id": "proyek di kelas ukuran terbanyak",
+    "en": "projects in the most common size class",
+    "zh": "最常见规模档的项目数"
+   },
+   "satuan": {
+    "id": "proyek",
+    "en": "projects",
+    "zh": "个项目"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Kelas ukuran sesuai GCF; proyek dengan porsi hasil energi di atas nol, semua negara.",
+    "en": "Size class as published by GCF; projects with a non-zero energy share, all countries."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-sektor",
+   "grup": "pelaku",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Proyek swasta menarik lebih banyak dana pendamping",
+    "en": "Private-sector projects draw more co-financing",
+    "zh": "私营部门项目撬动更多配套资金"
+   },
+   "tanya": {
+    "id": "Sektor dan tema mana yang menarik dana pendamping paling banyak per dolar Green Climate Fund?",
+    "en": "Which sector and theme draw the most co-financing per Green Climate Fund dollar?",
+    "zh": "哪类部门和主题每一美元撬动的配套资金最多？"
+   },
+   "inti": {
+    "id": "dana pendamping untuk tiap dolar GCF pada proyek sektor swasta",
+    "en": "of co-financing per GCF dollar in private-sector projects",
+    "zh": "私营部门项目每一美元基金的配套资金"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Jumlah dana pendamping dibagi jumlah dana GCF tiap kelompok, semua negara dan proyek.",
+    "en": "Total co-financing divided by total GCF funding in each group, all projects."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-co2",
+   "grup": "pelaku",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Dana iklim per ton emisi yang diperkirakan dihindari",
+    "en": "Climate money per tonne of emissions expected to be avoided",
+    "zh": "每吨预计减排的气候资金"
+   },
+   "tanya": {
+    "id": "Berapa dana Green Climate Fund per ton CO2e yang diperkirakan dihindari proyek energi?",
+    "en": "How much Green Climate Fund money per tonne of CO2e do energy projects expect to avoid?",
+    "zh": "能源项目每吨预计减排二氧化碳当量对应多少基金资金？"
+   },
+   "inti": {
+    "id": "nilai tengah antarproyek, angka perkiraan sebelum proyek jalan",
+    "en": "median across projects, estimated before delivery",
+    "zh": "项目中位数(事前估计值)"
+   },
+   "satuan": {
+    "id": "USD per tCO2e",
+    "en": "USD per tCO2e",
+    "zh": "美元每吨二氧化碳当量"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Dana GCF dibagi emisi seumur proyek yang diperkirakan pengusul, hanya proyek dengan porsi energi minimal separuh. Bukan hasil terukur. Tumpuk menurut kelas USD per ton.",
+    "en": "GCF funding divided by lifetime emissions estimated by proponents, only projects with at least half energy share. Not measured results. Columns are USD per tonne classes."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ],
+   "satuanNilai": {
+    "id": "proyek",
+    "en": "projects",
+    "zh": "个项目"
+   }
+  },
+  {
+   "id": "in-dn-gcf-tahunan",
+   "grup": "pelaku",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Persetujuan dana energi Green Climate Fund per tahun",
+    "en": "Green Climate Fund energy approvals by year",
+    "zh": "绿色气候基金历年能源批准额"
+   },
+   "tanya": {
+    "id": "Apakah persetujuan dana energi Green Climate Fund naik dari tahun ke tahun?",
+    "en": "Are Green Climate Fund energy approvals rising year by year?",
+    "zh": "绿色气候基金能源批准额是否逐年上升？"
+   },
+   "inti": {
+    "id": "disetujui pada tahun terakhir data",
+    "en": "approved in the latest year of data",
+    "zh": "数据最新年份的批准额"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek energi = porsi hasil pembangkitan dan akses energi di atas nol; nilai dananya dikalikan porsi itu. Menurut tahun persetujuan dewan. Tahun terakhir bisa belum lengkap sampai rapat dewan berikutnya.",
+    "en": "Energy projects have a non-zero energy generation and access share; amounts are multiplied by that share. By board approval year. The latest year may be incomplete until the next board meeting."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-asean",
+   "grup": "pelaku",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Porsi ASEAN dari dana energi Green Climate Fund",
+    "en": "ASEAN shares of Green Climate Fund energy money",
+    "zh": "东盟各国分得的绿色气候基金能源资金"
+   },
+   "tanya": {
+    "id": "Negara ASEAN mana yang paling banyak menerima alokasi energi Green Climate Fund?",
+    "en": "Which ASEAN country is allocated the most Green Climate Fund energy money?",
+    "zh": "哪个东盟国家获得的绿色气候基金能源拨款最多？"
+   },
+   "inti": {
+    "id": "alokasi untuk Indonesia",
+    "en": "allocated to Indonesia",
+    "zh": "分配给印尼的金额"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek energi = porsi hasil pembangkitan dan akses energi di atas nol; nilai dananya dikalikan porsi itu. Hanya alokasi per negara yang dicantumkan GCF, termasuk dari proyek multinegara; alokasi bukan pencairan.",
+    "en": "Energy projects have a non-zero energy generation and access share; amounts are multiplied by that share. Country allocations as listed by GCF, including from multi-country projects; allocation is not disbursement."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-gcf-durasi",
+   "grup": "pelaku",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-gcf.json"
+   ],
+   "judul": {
+    "id": "Umur proyek Green Climate Fund menurut tema",
+    "en": "How long Green Climate Fund projects run, by theme",
+    "zh": "绿色气候基金项目按主题的周期"
+   },
+   "tanya": {
+    "id": "Berapa lama proyek energi Green Climate Fund dibanding proyek adaptasi?",
+    "en": "How long do Green Climate Fund energy projects run compared with adaptation ones?",
+    "zh": "绿色气候基金能源项目与适应项目相比周期多长？"
+   },
+   "inti": {
+    "id": "umur tengah proyek energi",
+    "en": "median duration of energy projects",
+    "zh": "能源项目的中位周期"
+   },
+   "satuan": {
+    "id": "bulan",
+    "en": "months",
+    "zh": "个月"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Lama rencana proyek menurut GCF, nilai tengah. Proyek energi = porsi energi minimal separuh; kelompok ini tumpang tindih dengan tema.",
+    "en": "Planned duration as published by GCF, median. Energy projects have at least half energy share; this group overlaps the themes."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Green Climate Fund, Open Data Library",
+     "url": "https://data.greenclimate.fund",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi pemakaian ulang tidak tercantum; angka ringkas beratribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-asean",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Dana publik terbarukan untuk ASEAN",
+    "en": "Public renewable finance to ASEAN",
+    "zh": "流向东盟的可再生能源公共资金"
+   },
+   "tanya": {
+    "id": "Negara ASEAN mana yang paling banyak menerima dana publik energi terbarukan selama 2015-2024?",
+    "en": "Which ASEAN country received the most public renewable energy finance in 2015-2024?",
+    "zh": "2015-2024年哪个东盟国家获得的可再生能源公共资金最多？"
+   },
+   "inti": {
+    "id": "komitmen untuk Indonesia selama 2015-2024, dolar tetap 2023",
+    "en": "committed to Indonesia over 2015-2024, constant 2023 dollars",
+    "zh": "2015-2024年对印尼的承诺额(2023年不变价)"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Komitmen keuangan publik menurut IRENA dan OECD, dolar tetap 2023. Negara tanpa catatan tidak ditampilkan.",
+    "en": "Public finance commitments per IRENA and OECD, constant 2023 dollars. Countries with no record are omitted."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-surya",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Ke mana dana publik surya mengalir",
+    "en": "Where public solar finance goes",
+    "zh": "太阳能公共资金流向何处"
+   },
+   "tanya": {
+    "id": "Di urutan berapa Indonesia menerima dana publik surya, 2015-2024?",
+    "en": "Where does Indonesia rank for public solar finance received in 2015-2024?",
+    "zh": "2015-2024年印尼获得的太阳能公共资金排第几？"
+   },
+   "inti": {
+    "id": "diterima Indonesia selama 2015-2024,",
+    "en": "received by Indonesia over 2015-2024,",
+    "zh": "2015-2024年印尼所获，"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Surya fotovoltaik saja. Dua belas penerima teratas ditambah Indonesia. Angka batang dalam juta dolar tetap 2023.",
+    "en": "Solar PV only. Top twelve recipients plus Indonesia. Bars in million constant 2023 dollars."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-bayu",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Dana publik angin di lima negara Asia",
+    "en": "Public wind finance in five Asian countries",
+    "zh": "五个亚洲国家的风电公共资金"
+   },
+   "tanya": {
+    "id": "Berapa dana publik angin yang masuk Indonesia dibanding Vietnam, Filipina, India, dan Thailand pada 2015-2024?",
+    "en": "How much public wind finance reached Indonesia versus Vietnam, the Philippines, India and Thailand in 2015-2024?",
+    "zh": "2015-2024年印尼与越南、菲律宾、印度、泰国获得的风电公共资金相比如何？"
+   },
+   "inti": {
+    "id": "untuk Indonesia selama 2015-2024",
+    "en": "to Indonesia over 2015-2024",
+    "zh": "2015-2024年印尼所获"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Angin darat, lepas pantai, dan yang tidak dirinci. Dolar tetap 2023. Hanya keuangan publik; investasi swasta tidak termasuk.",
+    "en": "Onshore, offshore and unspecified wind. Constant 2023 dollars. Public finance only."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-panas",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Indonesia dan dana publik panas bumi",
+    "en": "Indonesia and public geothermal finance",
+    "zh": "印尼与地热公共资金"
+   },
+   "tanya": {
+    "id": "Negara mana penerima dana publik panas bumi terbesar sejak 2000?",
+    "en": "Which countries have received the most public geothermal finance since 2000?",
+    "zh": "2000年以来哪些国家获得的地热公共资金最多？"
+   },
+   "inti": {
+    "id": "komitmen untuk Indonesia, 2000-2024",
+    "en": "committed to Indonesia, 2000-2024",
+    "zh": "2000-2024年对印尼的承诺额"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Komitmen keuangan publik panas bumi, dolar tetap 2023, sepuluh penerima teratas.",
+    "en": "Public geothermal finance commitments, constant 2023 dollars, top ten recipients."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-hidro",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Dana publik tenaga air di Asia Tenggara antar dekade",
+    "en": "Public hydropower finance in Southeast Asia, decade to decade",
+    "zh": "东南亚水电公共资金的十年对比"
+   },
+   "tanya": {
+    "id": "Apakah dana publik tenaga air di Asia Tenggara turun atau naik dari satu dekade ke dekade berikutnya?",
+    "en": "Did public hydropower finance in Southeast Asia fall or rise from one decade to the next?",
+    "zh": "东南亚水电公共资金在两个十年间是增是减？"
+   },
+   "inti": {
+    "id": "perubahan jumlah seluruh ASEAN, dekade kedua terhadap dekade pertama",
+    "en": "change in the ASEAN total, second decade against first",
+    "zh": "东盟总额变化(后十年对前十年)"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tenaga air terbarukan saja, juta dolar tetap 2023. Komitmen besar sangat menentukan tiap dekade.",
+    "en": "Renewable hydropower only, million constant 2023 dollars. A few large commitments drive each decade."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ],
+   "satuanNilai": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-dn-irena-bio",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Bioenergi dan dana publik",
+    "en": "Bioenergy and public finance",
+    "zh": "生物能源与公共资金"
+   },
+   "tanya": {
+    "id": "Di urutan berapa Indonesia menerima dana publik bioenergi, 2015-2024?",
+    "en": "Where does Indonesia rank for public bioenergy finance in 2015-2024?",
+    "zh": "2015-2024年印尼获得的生物能源公共资金排第几？"
+   },
+   "inti": {
+    "id": "diterima Indonesia selama 2015-2024,",
+    "en": "received by Indonesia over 2015-2024,",
+    "zh": "2015-2024年印尼所获，"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Biomassa padat, biofuel cair, dan biogas. Sepuluh teratas ditambah Indonesia; batang dalam juta dolar tetap 2023.",
+    "en": "Solid biofuels, liquid biofuels and biogas. Top ten plus Indonesia; bars in million constant 2023 dollars."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-pusat",
+   "grup": "data",
+   "bentuk": "garis",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Porsi sepuluh penerima teratas dana publik terbarukan turun",
+    "en": "The top ten share of public renewable finance has fallen",
+    "zh": "公共可再生能源资金前十大接收国份额下降"
+   },
+   "tanya": {
+    "id": "Berapa bagian dana publik terbarukan dunia yang jatuh ke sepuluh negara penerima teratas?",
+    "en": "What share of world public renewable finance goes to the top ten recipients?",
+    "zh": "全球可再生能源公共资金有多少流向前十大接收国？"
+   },
+   "inti": {
+    "id": "porsi sepuluh teratas pada tahun terakhir data",
+    "en": "top ten share in the latest year of data",
+    "zh": "最新年份前十的份额"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tiap tahun, sepuluh negara terbesar dibagi seluruh dana yang bisa dipetakan ke satu negara. Catatan regional dan multilateral dikeluarkan. Angka tahun terakhir masih bisa direvisi sumbernya.",
+    "en": "Each year, the ten largest countries over all finance attributable to a single country. Regional and multilateral records excluded. The latest year may still be revised by the source."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-porsi-ri",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Porsi Indonesia dari dana publik terbarukan ASEAN",
+    "en": "Indonesia share of ASEAN public renewable finance",
+    "zh": "印尼在东盟可再生公共资金中的份额"
+   },
+   "tanya": {
+    "id": "Apakah porsi Indonesia dari dana publik terbarukan ASEAN membesar?",
+    "en": "Is Indonesia taking a bigger share of ASEAN public renewable finance?",
+    "zh": "印尼在东盟可再生公共资金中的份额是否扩大？"
+   },
+   "inti": {
+    "id": "porsi Indonesia pada periode lima tahun terakhir",
+    "en": "Indonesia share in the latest five-year period",
+    "zh": "最近五年的印尼份额"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Jumlah lima tahunan supaya satu pinjaman besar tidak menipu; pembagi = sepuluh negara ASEAN.",
+    "en": "Five-year sums so one large loan does not mislead; the denominator is the ten ASEAN states."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-irena-tekno",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-irena.json"
+   ],
+   "judul": {
+    "id": "Teknologi yang porsinya berubah dalam dana publik dunia",
+    "en": "Which technologies gained share of public finance",
+    "zh": "公共资金中各技术份额的变化"
+   },
+   "tanya": {
+    "id": "Teknologi terbarukan mana yang porsinya dalam dana publik dunia naik paling banyak?",
+    "en": "Which renewable technology gained the most share of world public finance?",
+    "zh": "哪种可再生技术在全球公共资金中的份额上升最多？"
+   },
+   "inti": {
+    "id": "poin persen kenaikan teknologi terdepan",
+    "en": "percentage point gain of the leading technology",
+    "zh": "领先技术上升的百分点"
+   },
+   "satuan": {
+    "id": "poin",
+    "en": "points",
+    "zh": "个百分点"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Porsi tiap kelompok dari seluruh dana terbarukan yang bisa dipetakan ke satu negara; dua periode sepuluh tahun. Gabungan = catatan yang mencakup beberapa teknologi sekaligus.",
+    "en": "Each group's share of renewable finance attributable to a country, two ten-year periods. Multiple = records covering several technologies."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IRENA Public Finance Database dan OECD DAC (IRENASTAT)",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
+     "tanggal": "2026-12-25",
+     "lisensi": "IRENA: nonkomersial dengan atribusi"
+    }
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "in-dn-wb-bunga",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Mahalnya pinjaman bank di Indonesia",
+    "en": "How expensive bank loans are in Indonesia",
+    "zh": "印尼银行贷款有多贵"
+   },
+   "tanya": {
+    "id": "Berapa bunga pinjaman bank Indonesia dibanding negara pesaing investasi, sebelum dan sesudah inflasi?",
+    "en": "How do Indonesian bank lending rates compare with rival investment destinations, before and after inflation?",
+    "zh": "印尼银行贷款利率与竞争对手相比如何(扣通胀前后)？"
+   },
+   "inti": {
+    "id": "bunga pinjaman rata-rata Indonesia",
+    "en": "average Indonesian lending rate",
+    "zh": "印尼平均贷款利率"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Bunga pinjaman dan bunga riil menurut Bank Dunia; tahun terakhir tiap negara disebut di label. Definisi bunga antarnegara tidak persis sama. Filipina tidak ditampilkan karena datanya berhenti pada 2019.",
+    "en": "World Bank lending and real interest rates; the latest year per country is in the label. Definitions differ across countries. The Philippines is omitted as its series ends in 2019."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/FR.INR.LEND",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    },
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/FR.INR.RINR",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-wb-selisih",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Jarak bunga pinjaman dan bunga simpanan",
+    "en": "The gap between lending and deposit rates",
+    "zh": "存贷利差"
+   },
+   "tanya": {
+    "id": "Seberapa lebar selisih bunga pinjaman dan bunga deposito bank?",
+    "en": "How wide is the gap between bank lending and deposit rates?",
+    "zh": "银行贷款利率与存款利率差距有多大？"
+   },
+   "inti": {
+    "id": "selisih bunga di Indonesia",
+    "en": "Indonesian interest spread",
+    "zh": "印尼利差"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 1,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Selisih bunga pinjaman dan bunga deposito menurut Bank Dunia, hanya negara dengan data 2023 atau lebih baru.",
+    "en": "World Bank lending minus deposit rate, only countries with 2023 or newer data."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/FR.INR.LNDP",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-wb-kurs",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Rupiah dan beban utang dolar",
+    "en": "The rupiah and the burden of dollar debt",
+    "zh": "卢比与美元债务负担"
+   },
+   "tanya": {
+    "id": "Berapa rata-rata pelemahan rupiah per tahun, yang menambah beban utang dolar proyek?",
+    "en": "How fast has the rupiah weakened each year, adding to the burden of dollar project debt?",
+    "zh": "卢比年均贬值多少(加重项目美元债务)？"
+   },
+   "inti": {
+    "id": "rata-rata kenaikan kurs rupiah per dolar tiap tahun sejak 2000",
+    "en": "average yearly rise in rupiah per dollar since 2000",
+    "zh": "2000年以来每年卢比兑美元汇价平均上升"
+   },
+   "satuan": {
+    "id": "% per tahun",
+    "en": "% per year",
+    "zh": "%/年"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rata-rata majemuk dari kurs resmi tahunan pertama ke terakhir. Batang: rupiah per dolar. Rata-rata panjang tidak menggambarkan guncangan satu tahun.",
+    "en": "Compound average between the first and last annual official rate. Bars: rupiah per dollar. A long average hides single-year shocks."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ],
+   "satuanNilai": {
+    "id": "Rp per USD",
+    "en": "IDR per USD",
+    "zh": "卢比/美元"
+   }
+  },
+  {
+   "id": "in-dn-wb-kredit",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Kredit bank ke swasta masih dangkal",
+    "en": "Bank credit to the private sector is still shallow",
+    "zh": "对私营部门的信贷仍偏浅"
+   },
+   "tanya": {
+    "id": "Seberapa dalam kredit swasta Indonesia dibanding negara lain?",
+    "en": "How deep is private credit in Indonesia compared with others?",
+    "zh": "印尼私营部门信贷与他国相比有多深？"
+   },
+   "inti": {
+    "id": "kredit ke swasta di Indonesia terhadap PDB",
+    "en": "private credit to GDP in Indonesia",
+    "zh": "印尼私营部门信贷占GDP比重"
+   },
+   "satuan": {
+    "id": "% PDB",
+    "en": "% of GDP",
+    "zh": "占GDP百分比"
+   },
+   "desimal": 1,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Kredit domestik ke sektor swasta terhadap PDB menurut Bank Dunia; tahun terakhir tiap negara disebut di label.",
+    "en": "World Bank domestic credit to the private sector over GDP; latest year per country is in the label."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-wb-fdi",
+   "grup": "data",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Investasi asing langsung dibanding ekonomi",
+    "en": "Foreign direct investment relative to the economy",
+    "zh": "外国直接投资占经济比重"
+   },
+   "tanya": {
+    "id": "Apakah investasi asing langsung ke Indonesia membesar dibanding ekonomi, dibanding tetangga?",
+    "en": "Is foreign direct investment into Indonesia growing relative to the economy, compared with neighbours?",
+    "zh": "与邻国相比，印尼外国直接投资占经济比重是否扩大？"
+   },
+   "inti": {
+    "id": "rata-rata Indonesia sejak 2015, persen PDB",
+    "en": "Indonesia average since 2015, share of GDP",
+    "zh": "2015年以来印尼均值(占GDP)"
+   },
+   "satuan": {
+    "id": "% PDB",
+    "en": "% of GDP",
+    "zh": "占GDP百分比"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rata-rata tahunan arus masuk neto terhadap PDB menurut Bank Dunia untuk dua periode. Semua sektor, bukan hanya energi.",
+    "en": "Average yearly net inflows over GDP for two periods, World Bank. All sectors, not only energy."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-wb-ppi-orang",
+   "grup": "data",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "informasi/pendanaan-dan-investasi-bankdunia.json"
+   ],
+   "judul": {
+    "id": "Investasi energi swasta dibagi jumlah penduduk",
+    "en": "Private energy investment per resident",
+    "zh": "按人口平均的私营能源投资"
+   },
+   "tanya": {
+    "id": "Berapa investasi energi berpartisipasi swasta per orang di negara ASEAN, 2015-2024?",
+    "en": "How much private-participation energy investment per person did ASEAN states record in 2015-2024?",
+    "zh": "2015-2024年东盟各国人均私营参与能源投资多少？"
+   },
+   "inti": {
+    "id": "per orang di Indonesia, jumlah 2015-2024",
+    "en": "per person in Indonesia, summed over 2015-2024",
+    "zh": "印尼人均(2015-2024合计)"
+   },
+   "satuan": {
+    "id": "USD per orang",
+    "en": "USD per person",
+    "zh": "美元每人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Jumlah tahun yang tercatat dibagi penduduk 2024, dolar berjalan. Tahun tanpa catatan tidak dihitung, jadi negara yang jarang punya proyek tercatat tampak kecil. Singapura dan Brunei tidak punya seri.",
+    "en": "Recorded years summed and divided by 2024 population, current dollars. Years with no record are not counted. Singapore and Brunei have no series."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/IE.PPI.ENGY.CD",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    },
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-ppi-utang",
+   "grup": "proyek",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "global/pembiayaan_luar.json"
+   ],
+   "judul": {
+    "id": "Utang dan modal di proyek listrik swasta",
+    "en": "Debt and equity in private power projects",
+    "zh": "私营电力项目的债与股"
+   },
+   "tanya": {
+    "id": "Berapa porsi utang dan ekuitas pada proyek listrik swasta Indonesia?",
+    "en": "What is the debt and equity split of private power projects in Indonesia?",
+    "zh": "印尼私营电力项目的债务与股本比例如何？"
+   },
+   "inti": {
+    "id": "porsi utang pada proyek yang mencantumkan keduanya",
+    "en": "debt share among projects reporting both",
+    "zh": "同时披露两项的项目中债务占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya proyek PPI yang mengisi utang dan ekuitas, bagian kecil dari seluruh proyek; ditimbang nilai.",
+    "en": "Only PPI projects reporting both debt and equity, a small part of all projects; value weighted."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "World Bank, Private Participation in Infrastructure Database",
+     "url": "https://ppi.worldbank.org/en/ppidata",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-ppi-pemberi-utang",
+   "grup": "pelaku",
+   "bentuk": "wafel",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "global/pembiayaan_luar.json"
+   ],
+   "judul": {
+    "id": "Siapa memberi utang proyek listrik swasta",
+    "en": "Who lends to private power projects",
+    "zh": "谁向私营电力项目放贷"
+   },
+   "tanya": {
+    "id": "Berapa bagian utang proyek listrik swasta berasal dari bank komersial, lembaga bilateral, atau multilateral?",
+    "en": "What share of private power project debt comes from commercial, bilateral or multilateral lenders?",
+    "zh": "私营电力项目债务中商业、双边和多边贷款各占多少？"
+   },
+   "inti": {
+    "id": "porsi pemberi terbesar pada proyek yang merinci pemberi utang",
+    "en": "largest lender share among projects that itemise lenders",
+    "zh": "细分贷款方的项目中最大来源份额"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya proyek yang merinci setidaknya satu jenis pemberi utang; sisa utang total ditulis tak dirinci. Nilai dolar berjalan.",
+    "en": "Only projects itemising at least one lender type; the rest of total debt is shown as not itemised. Current dollars."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "World Bank, Private Participation in Infrastructure Database",
+     "url": "https://ppi.worldbank.org/en/ppidata",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-ppi-ebt-fosil",
+   "grup": "proyek",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "global/pembiayaan_luar.json"
+   ],
+   "judul": {
+    "id": "Investasi listrik swasta: terbarukan dan fosil",
+    "en": "Private power investment: renewable and fossil",
+    "zh": "私营电力投资：可再生与化石"
+   },
+   "tanya": {
+    "id": "Bagaimana investasi listrik swasta yang menutup pembiayaan terbagi antara terbarukan dan fosil?",
+    "en": "How does private power investment reaching financial close split between renewable and fossil?",
+    "zh": "达成融资关闭的私营电力投资在可再生与化石之间如何分配？"
+   },
+   "inti": {
+    "id": "porsi terbarukan dari nilai sepanjang periode data",
+    "en": "renewable share of value over the whole data period",
+    "zh": "全部数据期可再生占投资额比例"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek PPI Indonesia menurut periode lima tahun penutupan keuangan, juta dolar berjalan; proyek tanpa nilai tidak dihitung.",
+    "en": "Indonesian PPI projects by five-year financial close period, million current dollars; projects without a value are excluded."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "World Bank, Private Participation in Infrastructure Database",
+     "url": "https://ppi.worldbank.org/en/ppidata",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ],
+   "satuanNilai": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   }
+  },
+  {
+   "id": "in-dn-tiongkok-jenis",
+   "grup": "pelaku",
+   "bentuk": "wafel",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "global/pembiayaan_luar.json"
+   ],
+   "judul": {
+    "id": "Sifat pembiayaan Tiongkok untuk listrik",
+    "en": "The character of Chinese power finance",
+    "zh": "中国电力融资的性质"
+   },
+   "tanya": {
+    "id": "Apakah pembiayaan Tiongkok untuk listrik Indonesia bersifat lunak atau mendekati komersial?",
+    "en": "Is Chinese finance for Indonesian power concessional or near-commercial?",
+    "zh": "中国对印尼电力融资是优惠性还是接近商业条件？"
+   },
+   "inti": {
+    "id": "porsi nilai dengan sifat terbesar, 2000-2021",
+    "en": "value share of the dominant type, 2000-2021",
+    "zh": "2000-2021年占比最大类型的金额份额"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kelas aliran menurut AidData, ditimbang nilai; termasuk partisipasi dalam pinjaman sindikasi. Hanya sektor listrik. Catatan berstatus janji atau rencana (Pipeline) dipisahkan sebagai golongan sendiri karena belum menjadi pinjaman.",
+    "en": "AidData flow class, value weighted; includes participation in syndicated loans. Power sector only. Records still at pledge or pipeline status are shown as their own group because no loan exists yet."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "AidData, Global Chinese Development Finance Dataset 3.0",
+     "url": "https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-3-0",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-tiongkok-provinsi",
+   "grup": "wilayah",
+   "bentuk": "peta",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "global/pembiayaan_luar.json"
+   ],
+   "judul": {
+    "id": "Di mana pembiayaan Tiongkok untuk listrik berada",
+    "en": "Where Chinese power finance is located",
+    "zh": "中国电力融资分布在哪里"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang menerima pembiayaan Tiongkok terbesar untuk listrik?",
+    "en": "Which province received the most Chinese power finance?",
+    "zh": "哪个省获得的中国电力融资最多？"
+   },
+   "inti": {
+    "id": "di provinsi terbesar, 2000-2021",
+    "en": "in the largest province, 2000-2021",
+    "zh": "最多省份(2000-2021年)"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya baris AidData yang mencantumkan provinsi; sisanya tidak digambar. Dolar nominal.",
+    "en": "Only AidData records that name a province; the rest are not drawn. Nominal dollars."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "AidData, Global Chinese Development Finance Dataset 3.0",
+     "url": "https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-3-0",
+     "tanggal": "2026-12-25",
+     "lisensi": "CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-bantuan-lama",
+   "grup": "pelaku",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "pendanaan_internasional.json"
+   ],
+   "judul": {
+    "id": "Berapa lama bantuan energi internasional berjalan",
+    "en": "How long international energy aid runs",
+    "zh": "国际能源援助的周期"
+   },
+   "tanya": {
+    "id": "Berapa lama biasanya aktivitas bantuan energi berjalan, menurut pemberi?",
+    "en": "How long do energy aid activities usually run, by donor?",
+    "zh": "按捐助方看，能源援助活动一般持续多久？"
+   },
+   "inti": {
+    "id": "lama tengah semua aktivitas yang punya tanggal",
+    "en": "median duration of all dated activities",
+    "zh": "所有有日期活动的中位周期"
+   },
+   "satuan": {
+    "id": "tahun",
+    "en": "years",
+    "zh": "年"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Selisih tanggal mulai dan selesai yang dilaporkan ke IATI, nilai tengah; hanya pemberi dengan lima aktivitas atau lebih. Ejaan berbeda dari pemberi yang sama disatukan menurut kode pelapor IATI.",
+    "en": "Median gap between reported IATI start and end dates; only donors with at least five activities. Different spellings of one donor are merged by its IATI reference."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IATI, lewat d-portal",
+     "url": "https://d-portal.org/ctrack.html#view=search",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi ditetapkan tiap pelapor; umumnya CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-bantuan-berakhir",
+   "grup": "pelaku",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "pendanaan_internasional.json"
+   ],
+   "judul": {
+    "id": "Program bantuan energi yang akan selesai",
+    "en": "Energy aid programmes reaching their end",
+    "zh": "即将结束的能源援助项目"
+   },
+   "tanya": {
+    "id": "Berapa nilai komitmen bantuan energi yang jadwal selesainya di tahun-tahun mendatang?",
+    "en": "How much energy aid commitment is scheduled to end in coming years?",
+    "zh": "未来几年到期的能源援助承诺金额是多少？"
+   },
+   "inti": {
+    "id": "total komitmen aktivitas yang belum selesai, tanpa program regional",
+    "en": "total commitments of unfinished activities, regional programmes excluded",
+    "zh": "未结束活动承诺总额(不含区域项目)"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai komitmen penuh menurut tahun selesai, bukan sisa uang. Program regional dan global dikeluarkan berdasarkan nama (perkiraan). Tahun terakhir menampung seluruh tahun sesudahnya.",
+    "en": "Full commitment by end year, not remaining money. Regional and global programmes removed by name (an estimate). The final column holds all later years."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "IATI, lewat d-portal",
+     "url": "https://d-portal.org/ctrack.html#view=search",
+     "tanggal": "2026-12-25",
+     "lisensi": "lisensi ditetapkan tiap pelapor; umumnya CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-transaksi-nilai",
+   "grup": "proyek",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "transaksi.json"
+   ],
+   "judul": {
+    "id": "Banyak transaksi tidak menyebut nilai",
+    "en": "Many deals do not state a value",
+    "zh": "很多交易未披露金额"
+   },
+   "tanya": {
+    "id": "Berapa bagian transaksi energi yang menyebut nilai uangnya, menurut teknologi?",
+    "en": "How many energy deals state their value, by technology?",
+    "zh": "按技术看，多少能源交易披露了金额？"
+   },
+   "inti": {
+    "id": "transaksi tercatat yang tidak menyebut nilai",
+    "en": "of recorded deals state no value",
+    "zh": "记录交易中未披露金额的比例"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Dari transaksi yang dicatat platform ini, bukan semua transaksi di pasar. Sumber tiap transaksi tercantum di halaman transaksi.",
+    "en": "From deals recorded by this platform, not every deal in the market. The source of each deal is listed on the deals page."
+   },
+   "tautan": [
+    "/transaksi"
+   ],
+   "satuanNilai": {
+    "id": "transaksi",
+    "en": "deals",
+    "zh": "笔"
+   }
+  },
+  {
+   "id": "in-dn-obligasi-kupon",
+   "grup": "data",
+   "bentuk": "sebar",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "obligasi_hijau.json"
+   ],
+   "judul": {
+    "id": "Tenor dan kupon surat utang hijau rupiah",
+    "en": "Tenor and coupon of rupiah green debt",
+    "zh": "卢比绿色债券的期限与票息"
+   },
+   "tanya": {
+    "id": "Berapa kupon surat utang hijau rupiah pada tiap tenor?",
+    "en": "What coupon do rupiah green bonds pay at each tenor?",
+    "zh": "各期限的卢比绿色债券票息是多少？"
+   },
+   "inti": {
+    "id": "kupon tengah instrumen rupiah",
+    "en": "median coupon of rupiah instruments",
+    "zh": "卢比工具的中位票息"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Hanya instrumen rupiah yang mencantumkan tenor dan kupon. Tahun terbit berbeda, jadi suku bunga saat itu ikut berpengaruh.",
+    "en": "Only rupiah instruments with tenor and coupon. Issue years differ, so prevailing rates also matter."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "DJPPR Kementerian Keuangan dan sumber per baris",
+     "url": "https://djppr.kemenkeu.go.id",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-obligasi-tempo",
+   "grup": "data",
+   "bentuk": "kolom",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "obligasi_hijau.json"
+   ],
+   "judul": {
+    "id": "Kapan surat utang hijau jatuh tempo",
+    "en": "When green debt matures",
+    "zh": "绿色债券何时到期"
+   },
+   "tanya": {
+    "id": "Berapa nilai surat utang hijau yang jatuh tempo tiap tahun ke depan?",
+    "en": "How much green debt matures in each coming year?",
+    "zh": "未来每年有多少绿色债券到期？"
+   },
+   "inti": {
+    "id": "jumlah yang jatuh tempo mulai tahun ini, instrumen yang dirinci",
+    "en": "maturing from this year on, itemised instruments only",
+    "zh": "今年起到期金额(仅明细工具)"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "million USD",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tahun terbit ditambah tenor. Rupiah dikonversi dengan kurs platform (perkiraan). Baris agregat dikeluarkan agar tidak terhitung ganda, sehingga total ini bukan seluruh pasar.",
+    "en": "Issue year plus tenor. Rupiah converted at the platform rate (an estimate). Aggregate rows removed to avoid double counting, so this is not the whole market."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "DJPPR Kementerian Keuangan dan sumber per baris",
+     "url": "https://djppr.kemenkeu.go.id",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-dn-psn-besar",
+   "grup": "proyek",
+   "bentuk": "batang",
+   "modul": "paket_info_pendanaan-dan-investasi",
+   "sumber": [
+    "psn.json"
+   ],
+   "judul": {
+    "id": "Angka investasi terbesar di daftar strategis energi",
+    "en": "Largest investment figures on the energy strategic list",
+    "zh": "能源战略清单中最大的投资额"
+   },
+   "tanya": {
+    "id": "Proyek atau program strategis nasional energi mana yang nilai investasinya paling besar?",
+    "en": "Which energy national strategic project or programme has the largest investment figure?",
+    "zh": "哪个能源类国家战略项目或计划投资额最大？"
+   },
+   "inti": {
+    "id": "nilai entri terbesar",
+    "en": "of the largest entry",
+    "zh": "最大条目的金额"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "billion USD",
+    "zh": "十亿美元"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Entri sektor energi inti yang punya angka investasi. Angka berasal dari sumber berbeda dan definisinya tidak seragam (program bisa menghitung seluruh rencana nasional). Rupiah dikonversi dengan kurs platform (perkiraan). PLTS Atap Nasional tidak diikutkan: angka yang tercatat padanya adalah perkiraan seluruh program PLTS 100 GWp, dan kaitannya dengan butir proyek strategis belum dipastikan.",
+    "en": "Core energy entries with an investment figure. Figures come from different sources with uneven definitions (programmes may count the whole national plan). Rupiah converted at the platform rate (estimate). National rooftop solar is left out: the figure recorded against it is an estimate for the whole 100 GWp solar programme, and its link to the strategic list entry is unconfirmed."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Permenko Perekonomian 16/2025 dan sumber investasi per baris",
+     "url": "https://peraturan.bpk.go.id/Details/330372/permenko-perekonomian-no-16-tahun-2025",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

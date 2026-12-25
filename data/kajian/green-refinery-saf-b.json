@@ -1,0 +1,1603 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Singapura",
+    "en": "Singapore"
+   },
+   "iso2": "sg",
+   "program": {
+    "id": "Pungutan SAF pada tiket dan pembelian terpusat lewat SAFCo",
+    "en": "SAF levy on tickets and central procurement through SAFCo"
+   },
+   "mulai": {
+    "id": "Disahkan lewat amandemen undang-undang otoritas penerbangan, 14 Oktober 2025",
+    "en": "Enabled by an amendment to the aviation authority act, 14 October 2025"
+   },
+   "hasil": {
+    "id": "Sasaran 1 persen pada 2026 dan 3 sampai 5 persen pada 2030. Pungutan dijual mulai 1 Oktober 2026 untuk penerbangan mulai 1 Januari 2027; pengiriman SAF pertama dari dana pungutan diperkirakan pertengahan 2027.",
+    "en": "Target of 1 percent in 2026 and 3 to 5 percent by 2030. The levy applies to sales from 1 October 2026 for departures from 1 January 2027; the first levy-funded SAF is expected mid-2027."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Sasaran porsi SAF",
+      "en": "SAF uplift target"
+     },
+     "nilai": 1,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "id": "Pungutan tertinggi per tiket kabin premium, jarak terjauh (rencana awal)",
+      "en": "Highest levy per premium-cabin ticket, longest haul (original plan)"
+     },
+     "nilai": 41.6,
+     "satuan": {
+      "id": "dolar Singapura",
+      "en": "Singapore dollars"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "id": "Perusahaan peserta uji coba pembelian sukarela",
+      "en": "Companies in the voluntary procurement trial"
+     },
+     "nilai": 9,
+     "satuan": {
+      "id": "perusahaan",
+      "en": "companies"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b1"
+     ]
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Seluruh pungutan masuk dana SAF dan hanya dipakai membeli SAF, atributnya, serta biaya administrasi",
+     "en": "All levy proceeds go to a SAF fund used only to buy SAF, its attributes and administration"
+    },
+    {
+     "id": "Atribut lingkungan dikelola terpisah dari bahan bakar fisik dan dialokasikan secara tertelusur sesuai CORSIA",
+     "en": "Environmental attributes are managed separately from physical fuel and allocated traceably under CORSIA"
+    },
+    {
+     "id": "Besaran pungutan menurut jarak dan kelas; penumpang transit dibebaskan",
+     "en": "Levy varies by distance and class; transit passengers are exempt"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Biaya bagi penumpang diketahui di depan, satu pembeli menghimpun permintaan wajib dan sukarela, dan uji coba pembelian selesai Agustus 2026.",
+    "en": "Passenger cost is known upfront, one buyer pools mandatory and voluntary demand, and a procurement trial was completed in August 2026."
+   },
+   "yang_gagal": {
+    "id": "Jadwal mundur: rencana awal menjual tiket berpungutan mulai April 2026 bergeser ke Oktober 2026, dan kargo ditunda lagi ke penjualan Oktober 2027. Ekspor SAF Singapura juga kena penyelidikan antidumping Uni Eropa sejak November 2026.",
+    "en": "The schedule slipped: levy sales planned for April 2026 moved to October 2026, and cargo was deferred again to sales from October 2027. Singapore SAF exports also face an EU anti-dumping probe since November 2026."
+   },
+   "pelajaran": {
+    "id": "Mandat 1 persen Indonesia butuh sumber bayar yang jelas. Pungutan bernilai tetap dengan pembeli terpusat lebih mudah diterima daripada membebankan selisih harga langsung ke maskapai.",
+    "en": "Indonesia's 1 percent mandate needs a clear payer. A fixed-cost levy with a central buyer is easier to accept than passing the price gap straight to airlines."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b1",
+    "b2",
+    "b3",
+    "b28"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Uni Eropa",
+    "en": "European Union"
+   },
+   "iso2": "eu",
+   "program": {
+    "id": "ReFuelEU Aviation: porsi SAF wajib bagi pemasok bahan bakar di bandara Uni Eropa",
+    "en": "ReFuelEU Aviation: binding SAF share for fuel suppliers at EU airports"
+   },
+   "mulai": {
+    "id": "Kewajiban utama berlaku 2025",
+    "en": "Main obligations applied from 2025"
+   },
+   "hasil": {
+    "id": "Tahun pertama terlampaui: 1,1 juta ton SAF atau 2,79 persen dari 39,3 juta ton bahan bakar penerbangan, di atas kewajiban 2 persen.",
+    "en": "The first year was exceeded: 1.1 million tonnes of SAF, 2.79 percent of 39.3 million tonnes of aviation fuel, above the 2 percent obligation."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Porsi SAF dipasok",
+      "en": "SAF share supplied"
+     },
+     "nilai": 2.79,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "id": "Harga acuan rata-rata SAF",
+      "en": "Average SAF reference price"
+     },
+     "nilai": 1925,
+     "satuan": {
+      "id": "euro per ton",
+      "en": "euros per tonne"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "id": "Harga acuan rata-rata avtur fosil",
+      "en": "Average conventional jet fuel reference price"
+     },
+     "nilai": 640,
+     "satuan": {
+      "id": "euro per ton",
+      "en": "euros per tonne"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "id": "Bahan baku SAF yang diimpor",
+      "en": "Imported share of SAF feedstock"
+     },
+     "nilai": 85,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b4"
+     ]
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Kewajiban naik bertahap: 2 persen 2025, 6 persen 2030, 20 persen 2035, 70 persen 2050, dengan bagian khusus bahan bakar sintetis mulai 2030",
+     "en": "Stepped obligation: 2 percent 2025, 6 percent 2030, 20 percent 2035, 70 percent 2050, with a synthetic sub-target from 2030"
+    },
+    {
+     "id": "Pemasok dan operator wajib melapor; regulator menerbitkan laporan tahunan dan harga acuan untuk dasar sanksi",
+     "en": "Suppliers and operators must report; the regulator publishes an annual report and reference prices used for penalties"
+    },
+    {
+     "id": "SAF hayati tidak boleh dari tanaman pangan dan pakan",
+     "en": "Aviation biofuels exclude food and feed crops"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Kepastian permintaan jangka panjang dan data terbuka; SAF dipasok di 121 bandara di 27 negara anggota dengan pengurangan emisi rata-rata sekitar 89 persen.",
+    "en": "Long-term demand certainty and open data; SAF was supplied at 121 airports in all 27 member states with about 89 percent average emission savings."
+   },
+   "yang_gagal": {
+    "id": "Ketergantungan impor: 85 persen bahan baku dari luar (Tiongkok 61 persen, Malaysia 8, Indonesia 5). Belum ada pabrik bahan bakar sintetis besar yang mencapai keputusan investasi. Impor SAF murah memicu penyelidikan antidumping pada 27 November 2026.",
+    "en": "Import dependence: 85 percent of feedstock came from outside (China 61 percent, Malaysia 8, Indonesia 5). No large synthetic fuel plant has reached final investment decision. Cheap SAF imports triggered an anti-dumping probe on 27 November 2026."
+   },
+   "pelajaran": {
+    "id": "Pasar Eropa membayar minyak jelantah dan SAF Asia, tetapi hanya yang memenuhi syarat keberlanjutan. Indonesia perlu memutuskan berapa bahan baku yang disimpan untuk mandat sendiri dan menyiapkan ketertelusuran setara.",
+    "en": "Europe pays for Asian waste oil and SAF only when sustainability rules are met. Indonesia needs to decide how much feedstock to keep for its own mandate and build equivalent traceability."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b4",
+    "b7",
+    "b28",
+    "b35"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Inggris",
+    "en": "United Kingdom"
+   },
+   "iso2": "gb",
+   "program": {
+    "id": "SAF Mandate dan mekanisme kepastian pendapatan produsen",
+    "en": "SAF Mandate and a producer revenue certainty mechanism"
+   },
+   "mulai": {
+    "id": "Mandat 1 Januari 2025; undang-undang kepastian pendapatan disahkan 2026",
+    "en": "Mandate from 1 January 2025; revenue certainty act passed in 2026"
+   },
+   "hasil": {
+    "id": "320 juta liter SAF bersertifikat pada 2025, setara 2,2 persen pasokan bahan bakar penerbangan; semua pemasok yang mampu bayar memenuhi kewajiban tanpa membayar tebusan.",
+    "en": "320 million litres of certified SAF in 2025, 2.2 percent of aviation fuel supply; all solvent suppliers met the obligation without paying the buy-out."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "SAF bersertifikat",
+      "en": "Certified SAF"
+     },
+     "nilai": 320,
+     "satuan": {
+      "id": "juta liter",
+      "en": "million litres"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "id": "Porsi dari pasokan avtur",
+      "en": "Share of aviation fuel supply"
+     },
+     "nilai": 2.2,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "id": "Bahan baku dari minyak jelantah",
+      "en": "Share made from used cooking oil"
+     },
+     "nilai": 99,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "id": "Bahan baku asal Tiongkok",
+      "en": "Feedstock originating in China"
+     },
+     "nilai": 68,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b5"
+     ]
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Sertifikat diberikan menurut besar penghematan emisi; dapat disimpan, diperdagangkan, atau diganti tebusan",
+     "en": "Certificates scale with emission savings; they can be banked, traded or replaced by a buy-out"
+    },
+    {
+     "id": "Kewajiban 2 persen 2025, 10 persen 2030, 22 persen 2040; porsi HEFA yang diakui menurun",
+     "en": "Obligation of 2 percent 2025, 10 percent 2030, 22 percent 2040; the eligible HEFA share declines"
+    },
+    {
+     "id": "Kontrak harga patokan (selisih harga dibayar dua arah) didanai pungutan pada pemasok avtur, hasil lelang",
+     "en": "Auctioned strike-price contracts with two-way difference payments, funded by a levy on jet fuel suppliers"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Target tahun pertama tercapai, dengan 67 juta sertifikat sisa yang bisa dibawa ke 2026 dan penghematan emisi rata-rata 78 persen.",
+    "en": "The first-year target was met, with 67 million surplus certificates for 2026 and 78 percent average emission savings."
+   },
+   "yang_gagal": {
+    "id": "Mandat saja belum menarik investasi pabrik; pasokan hampir seluruhnya HEFA dari bahan impor (dalam negeri hanya 3 persen). Aturan turunan kontrak harga masih belum rinci pada pertengahan 2026.",
+    "en": "A mandate alone did not draw plant investment; supply was almost all HEFA from imported feedstock (only 3 percent domestic). Secondary rules for the price contracts were still missing in mid-2026."
+   },
+   "pelajaran": {
+    "id": "Pasangkan mandat dengan jaminan harga bagi produsen pertama. Sistem sertifikat berbasis emisi mendorong bahan baku limbah yang lebih bersih.",
+    "en": "Pair the mandate with price certainty for first producers. Emission-based certificates push cleaner waste feedstocks."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b5",
+    "b6",
+    "b7",
+    "b39"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Jepang",
+    "en": "Japan"
+   },
+   "iso2": "jp",
+   "program": {
+    "id": "Hibah pabrik SAF, potongan pajak per liter, dan rencana kewajiban pasok",
+    "en": "SAF plant grants, a per-litre tax credit and a planned supply obligation"
+   },
+   "mulai": {
+    "id": "Dukungan dana hibah 2024 sampai 2028; empat perusahaan minyak dipilih Februari 2025",
+    "en": "Grant support 2024 to 2028; four oil companies selected February 2025"
+   },
+   "hasil": {
+    "id": "Sasaran SAF 10 persen pada 2030. Pabrik minyak jelantah pertama berskala sekitar 30 ribu kiloliter per tahun sudah berjalan; ENEOS memutuskan investasi pabrik 400 ribu kiloliter pada Desember 2026.",
+    "en": "Target of 10 percent SAF in 2030. A first used cooking oil plant of about 30,000 kilolitres a year is running; ENEOS took a final investment decision on a 400,000 kilolitre plant in December 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Anggaran hibah pabrik SAF",
+      "en": "SAF plant grant budget"
+     },
+     "nilai": 336.8,
+     "satuan": {
+      "id": "miliar yen",
+      "en": "billion yen"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "id": "Potongan pajak per liter SAF",
+      "en": "Tax credit per litre of SAF"
+     },
+     "nilai": 30,
+     "satuan": {
+      "id": "yen per liter",
+      "en": "yen per litre"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "id": "Kapasitas proyek ENEOS Wakayama",
+      "en": "ENEOS Wakayama project capacity"
+     },
+     "nilai": 400000,
+     "satuan": {
+      "id": "kiloliter per tahun",
+      "en": "kilolitres per year"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b8",
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "id": "Sasaran porsi SAF",
+      "en": "SAF share target"
+     },
+     "nilai": 10,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2030,
+     "sumber": [
+      "b10"
+     ]
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Hibah modal sepertiga untuk HEFA dan setengah untuk alkohol ke avtur",
+     "en": "Capital grants of one third for HEFA and one half for alcohol-to-jet"
+    },
+    {
+     "id": "Kewajiban pasok bagi pemasok bahan bakar disiapkan dalam undang-undang pemanfaatan energi, beserta skema pembebanan biaya ke pengguna",
+     "en": "A supply obligation on fuel suppliers is being prepared under the energy supply structure law, with a user cost-sharing scheme"
+    },
+    {
+     "id": "Uji coba pemindahan atribut lingkungan (book and claim)",
+     "en": "Book-and-claim pilot for environmental attributes"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Hibah modal dan pemakaian aset kilang lama membawa proyek terbesar sampai keputusan investasi.",
+    "en": "Capital grants and reuse of existing refinery assets carried the largest project to a final investment decision."
+   },
+   "yang_gagal": {
+    "id": "Keputusan investasi yang diperkirakan pada 2025 baru datang pada akhir 2026 untuk ENEOS; proyek lain belum terbukti memutuskan. Kewajiban pasok masih rancangan, dan produsen menyebut kepastian pembeli dan inflasi biaya sebagai hambatan.",
+    "en": "The investment decision expected around 2025 only came in late 2026 for ENEOS; none is confirmed for other projects. The supply obligation is still a draft, and producers cite offtake certainty and cost inflation as barriers."
+   },
+   "pelajaran": {
+    "id": "Kaitkan dukungan modal dengan jadwal keputusan investasi dan pastikan minat beli sebelum membangun.",
+    "en": "Tie capital support to an investment decision schedule and secure offtake before building."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b7",
+    "b8",
+    "b9",
+    "b10",
+    "b11"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Amerika Serikat",
+    "en": "United States"
+   },
+   "iso2": "us",
+   "program": {
+    "id": "Kredit pajak bahan bakar bersih 45Z, kuota bahan bakar terbarukan, dan insentif negara bagian",
+    "en": "45Z clean fuel tax credit, renewable fuel standard and state incentives"
+   },
+   "mulai": {
+    "id": "Kredit SAF khusus 2023 sampai 2024; dilebur ke 45Z mulai 2025",
+    "en": "A dedicated SAF credit in 2023 to 2024, folded into 45Z from 2025"
+   },
+   "hasil": {
+    "id": "Kapasitas HEFA naik dari sekitar 2 ribu barel per hari awal 2024 ke sekitar 30 ribu pada 2025 dan produksi melonjak, lalu kredit maksimum SAF dipangkas.",
+    "en": "HEFA capacity rose from about 2,000 barrels a day in early 2024 to about 30,000 in 2025 and output jumped, then the maximum SAF credit was cut."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas produksi SAF (perkiraan)",
+      "en": "SAF production capacity (estimate)"
+     },
+     "nilai": 30,
+     "satuan": {
+      "id": "ribu barel per hari",
+      "en": "thousand barrels per day"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b40"
+     ]
+    },
+    {
+     "label": {
+      "id": "Produksi SAF Januari sampai November",
+      "en": "SAF output January to November"
+     },
+     "nilai": 196,
+     "satuan": {
+      "id": "juta galon",
+      "en": "million gallons"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "id": "Kredit maksimum SAF sesudah H.R. 1",
+      "en": "Maximum SAF credit after H.R. 1"
+     },
+     "nilai": 1.0,
+     "satuan": {
+      "id": "dolar AS per galon (semula 1,75)",
+      "en": "US dollars per gallon (was 1.75)"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b41",
+      "b42"
+     ]
+    }
+   ],
+   "deret": [
+    [
+     2024,
+     39
+    ],
+    [
+     2025,
+     196
+    ]
+   ],
+   "deret_satuan": {
+    "id": "juta galon SAF; 2025 hanya sampai November (data EPA)",
+    "en": "million gallons of SAF; 2025 through November only (EPA data)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Kredit pajak per galon menurut intensitas karbon",
+     "en": "Per-gallon tax credit based on carbon intensity"
+    },
+    {
+     "id": "Tanpa mandat SAF; permintaan bergantung pada kredit, kredit kuota terbarukan, dan komitmen sukarela maskapai",
+     "en": "No SAF mandate; demand rests on credits, renewable fuel credits and voluntary airline pledges"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Insentif besar cepat mengubah kilang dan menambah kapasitas; pabrik alkohol ke avtur komersial pertama menghasilkan bahan bakar sesuai spesifikasi pada akhir 2025.",
+    "en": "Large incentives quickly converted refineries and added capacity; the first commercial alcohol-to-jet plant made on-spec fuel at the end of 2025."
+   },
+   "yang_gagal": {
+    "id": "Kebijakan berubah-ubah. Pabrik World Energy di California berhenti pada 2025, proyek sampah ke avtur Fulcrum di Nevada tutup pada 2024 setelah gagal bayar, dan sebagian pabrik beralih ke diesel terbarukan. Reuters menghitung hanya 36 dari 165 proyek SAF maskapai yang terwujud.",
+    "en": "Policy kept shifting. World Energy's California plant stopped in 2025, Fulcrum's waste-to-jet plant in Nevada closed in 2024 after default, and some plants switched to renewable diesel. Reuters counted only 36 of 165 airline SAF projects as materialised."
+   },
+   "pelajaran": {
+    "id": "Insentif tanpa mandat dan tanpa masa berlaku panjang membuat pasokan rapuh. Jangan menghitung pengumuman proyek sebagai pasokan.",
+    "en": "Incentives without a mandate or long duration make supply fragile. Do not count project announcements as supply."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b40",
+    "b13",
+    "b41",
+    "b42",
+    "b15",
+    "b16",
+    "b17"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Finlandia dan Belanda (Neste)",
+    "en": "Finland and the Netherlands (Neste)"
+   },
+   "iso2": "fi",
+   "program": {
+    "id": "Perusahaan minyak Finlandia yang menjadi produsen bahan bakar terbarukan global, dengan kilang besar di Rotterdam",
+    "en": "A Finnish oil company turned global renewable fuels producer, with a large Rotterdam refinery"
+   },
+   "mulai": {
+    "id": "Rotterdam mulai memproduksi hingga 500 ribu ton SAF per tahun pada April 2025",
+    "en": "Rotterdam began up to 500,000 tonnes a year of SAF in April 2025"
+   },
+   "hasil": {
+    "id": "Penjualan SAF 867 ribu ton pada 2025, lebih dari dua kali 2024. Total bahan bakar terbarukan 4,1 juta ton.",
+    "en": "SAF sales of 867,000 tonnes in 2025, more than double 2024. Total renewable products 4.1 million tonnes."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Penjualan SAF",
+      "en": "SAF sales"
+     },
+     "nilai": 867,
+     "satuan": {
+      "id": "ribu ton",
+      "en": "thousand tonnes"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "id": "Marjin penjualan pembanding produk terbarukan",
+      "en": "Comparable sales margin, renewable products"
+     },
+     "nilai": 411,
+     "satuan": {
+      "id": "dolar AS per ton",
+      "en": "US dollars per tonne"
+     },
+     "tahun": 2025,
+     "sumber": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "id": "Perkiraan biaya perluasan Rotterdam (semula 2,5)",
+      "en": "Estimated Rotterdam expansion cost (was 2.5)"
+     },
+     "nilai": 3.0,
+     "satuan": {
+      "id": "miliar euro",
+      "en": "billion euros"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b19"
+     ]
+    }
+   ],
+   "deret": [
+    [
+     2024,
+     412
+    ],
+    [
+     2025,
+     867
+    ]
+   ],
+   "deret_satuan": {
+    "id": "ribu ton SAF terjual",
+    "en": "thousand tonnes of SAF sold"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Satu teknologi hidrogenasi untuk diesel terbarukan dan SAF, sehingga porsi produk bisa digeser mengikuti pasar",
+     "en": "One hydrotreating platform for renewable diesel and SAF, so the product slate can shift with the market"
+    },
+    {
+     "id": "Pasar tujuan dibentuk mandat Uni Eropa; Belanda menerima porsi SAF terbesar, 320 ribu ton pada 2025",
+     "en": "Demand shaped by EU mandates; the Netherlands received the most SAF, 320,000 tonnes in 2025"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Skala besar dan pengolahan awal bahan limbah membuat volume tumbuh cepat.",
+    "en": "Scale and waste feedstock pre-treatment let volumes grow fast."
+   },
+   "yang_gagal": {
+    "id": "Perluasan Rotterdam kena masalah produktivitas konstruksi dan biaya membengkak, target mulai akhir 2027; utilisasi produksi 2025 hanya 73 persen. Di kota yang sama Shell membatalkan pabrik 820 ribu ton pada September 2025 karena tidak kompetitif.",
+    "en": "The Rotterdam expansion hit construction productivity and cost overruns, now due by end 2027; 2025 production utilisation was only 73 percent. In the same city Shell cancelled an 820,000 tonne plant in September 2025 as uncompetitive."
+   },
+   "pelajaran": {
+    "id": "Bahkan pemimpin pasar menghadapi marjin tipis dan proyek molor. Kilang hijau Cilacap perlu fleksibel antara HVO dan SAF serta punya cadangan biaya.",
+    "en": "Even the market leader faces thin margins and delays. Cilacap's green refinery needs HVO and SAF flexibility and cost contingency."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b4",
+    "b18",
+    "b19",
+    "b20"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Malaysia",
+    "en": "Malaysia"
+   },
+   "iso2": "my",
+   "program": {
+    "id": "Pusat produksi SAF dengan rencana mandat 1 persen di Kuala Lumpur",
+    "en": "SAF production hub with a planned 1 percent mandate at Kuala Lumpur"
+   },
+   "mulai": {
+    "id": "Produksi komersial EcoCeres di Johor sejak Oktober 2025",
+    "en": "EcoCeres commercial production in Johor since October 2025"
+   },
+   "hasil": {
+    "id": "Produksi sudah jalan dan diekspor, tetapi mandat 1 persen yang dijadwalkan Januari 2027 diundur ke 2030 pada November 2026.",
+    "en": "Output is running and exported, but the 1 percent mandate due January 2027 was moved to 2030 in November 2026."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas berizin EcoCeres Johor",
+      "en": "EcoCeres Johor licensed capacity"
+     },
+     "nilai": 420000,
+     "satuan": {
+      "id": "ton per tahun",
+      "en": "tonnes per year"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b22"
+     ]
+    },
+    {
+     "label": {
+      "id": "Kapasitas biorefineri Pengerang (mulai paruh kedua 2028)",
+      "en": "Pengerang biorefinery capacity (from second half 2028)"
+     },
+     "nilai": 650000,
+     "satuan": {
+      "id": "ton per tahun",
+      "en": "tonnes per year"
+     },
+     "tahun": 2028,
+     "sumber": [
+      "b22"
+     ]
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Peta jalan jangka panjang menyasar campuran SAF 47 persen pada 2050",
+     "en": "Long-term roadmap targets a 47 percent SAF blend by 2050"
+    },
+    {
+     "id": "Modal asing dan usaha patungan perusahaan minyak negara dengan mitra Italia dan Jepang",
+     "en": "Foreign capital and a national oil company joint venture with Italian and Japanese partners"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Menarik produsen besar lebih dulu dengan bahan baku limbah sawit dan minyak jelantah.",
+    "en": "It attracted large producers early using palm waste and used cooking oil."
+   },
+   "yang_gagal": {
+    "id": "Mandat ditunda karena harga avtur tinggi dan kerangka regulasi belum siap. Angka kapasitas EcoCeres berbeda antar sumber (350 ribu ton menurut badan dagang AS).",
+    "en": "The mandate was postponed on high jet fuel prices and an unready regulatory framework. EcoCeres capacity differs by source (350,000 tonnes according to the US trade agency)."
+   },
+   "pelajaran": {
+    "id": "Kapasitas produksi tidak otomatis menjadi pemakaian domestik. Mandat Indonesia 2027 perlu mekanisme biaya dan klausul penyesuaian harga agar tidak bernasib sama.",
+    "en": "Production capacity does not become domestic use by itself. Indonesia's 2027 mandate needs a cost mechanism and price adjustment clause to avoid the same fate."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b21",
+    "b22",
+    "b23"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Tiongkok",
+    "en": "China"
+   },
+   "iso2": "cn",
+   "program": {
+    "id": "Uji coba pemakaian SAF bertahap dan sertifikasi kelaikan produksi",
+    "en": "Phased SAF application pilot and airworthiness certification"
+   },
+   "mulai": {
+    "id": "Program uji coba resmi 19 September 2024",
+    "en": "Official pilot programme launched 19 September 2024"
+   },
+   "hasil": {
+    "id": "Kapasitas bersertifikat nasional 1,2 sampai 1,4 juta ton per tahun, tetapi arus utama ke ekspor Eropa.",
+    "en": "Nationally certified capacity of 1.2 to 1.4 million tonnes a year, but output mostly goes to Europe."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas bersertifikat, batas bawah",
+      "en": "Certified capacity, lower bound"
+     },
+     "nilai": 1.2,
+     "satuan": {
+      "id": "juta ton per tahun",
+      "en": "million tonnes per year"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "id": "Ekspor SAF pada Agustus (rekor bulanan)",
+      "en": "SAF exports in August (monthly record)"
+     },
+     "nilai": 131000,
+     "satuan": {
+      "id": "ton",
+      "en": "tonnes"
+     },
+     "tahun": 2026,
+     "sumber": [
+      "b26"
+     ]
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Tahap 1: 12 penerbangan di empat bandara; tahap 2 sejak Maret 2025 memperluas ke penerbangan domestik bandara terpilih",
+     "en": "Phase 1: 12 flights at four airports; phase 2 from March 2025 extended to domestic flights at selected airports"
+    },
+    {
+     "id": "Sertifikat kelaikan produksi dari otoritas penerbangan sipil",
+     "en": "Production airworthiness certificates from the civil aviation authority"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Kapasitas HEFA dibangun cepat dan lolos sertifikasi.",
+    "en": "HEFA capacity was built and certified quickly."
+   },
+   "yang_gagal": {
+    "id": "Permintaan dalam negeri kecil sehingga bergantung pada Eropa. Ekspor Oktober 2026 turun sekitar 80 persen ke Eropa dibanding September, lalu penyelidikan antidumping dibuka 27 November 2026.",
+    "en": "Weak domestic demand left it dependent on Europe. Exports to Europe fell about 80 percent in October 2026 from September, then an anti-dumping probe opened on 27 November 2026."
+   },
+   "pelajaran": {
+    "id": "Industri yang hanya mengandalkan ekspor rentan hambatan dagang. Indonesia sebaiknya mengunci permintaan domestik dulu, lalu ekspor.",
+    "en": "An export-only industry is exposed to trade barriers. Indonesia should lock in domestic demand first, then export."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b24",
+    "b26",
+    "b27",
+    "b28"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Mandat bertahap dengan sertifikat dan tebusan",
+    "en": "Stepped mandate with certificates and buy-out"
+   },
+   "isi": {
+    "id": "Porsi wajib naik bertahap dan diumumkan jauh hari; pemasok boleh menyimpan, memperdagangkan sertifikat, atau membayar tebusan sebagai batas biaya.",
+    "en": "A rising obligation announced years ahead; suppliers can bank or trade certificates or pay a buy-out as a cost ceiling."
+   },
+   "bukti_hasil": {
+    "id": "Tahun 2025 Inggris mencapai 2,2 persen dan Uni Eropa 2,79 persen terhadap kewajiban 2 persen.",
+    "en": "In 2025 the UK reached 2.2 percent and the EU 2.79 percent against a 2 percent obligation."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kepmen mandat bertahap Maret 2026 (1 persen mulai 2027 di Soekarno-Hatta dan Ngurah Rai) perlu dilengkapi aturan sertifikat, sanksi, dan batas biaya.",
+    "en": "The March 2026 phased decree (1 percent from 2027 at Jakarta and Bali) needs certificate rules, penalties and a cost cap."
+   },
+   "negara": [
+    "gb",
+    "eu"
+   ],
+   "sumber": [
+    "b4",
+    "b5",
+    "b30"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pungutan tiket berbiaya tetap dan pembeli terpusat",
+    "en": "Fixed-cost ticket levy with a central buyer"
+   },
+   "isi": {
+    "id": "Dana dari penumpang dipakai satu badan nirlaba untuk membeli SAF lewat tender terbuka dan membagikan atributnya.",
+    "en": "Passenger funds let one non-profit buy SAF by open tender and allocate its attributes."
+   },
+   "bukti_hasil": {
+    "id": "Singapura sudah membentuk SAFCo dan menyelesaikan uji coba dengan 9 perusahaan; dampak volume baru terlihat 2027.",
+    "en": "Singapore set up SAFCo and completed a trial with 9 companies; volume impact shows only from 2027."
+   },
+   "syarat_di_indonesia": {
+    "id": "Dasar hukum pungutan dan rekening khusus, serta pengelola yang diaudit; dibatasi pada penerbangan internasional dua bandara lebih dulu.",
+    "en": "A legal basis and ring-fenced account with an audited operator, limited first to international flights at two airports."
+   },
+   "negara": [
+    "sg",
+    "jp"
+   ],
+   "sumber": [
+    "b1",
+    "b2",
+    "b7"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kontrak kepastian harga untuk pabrik pertama",
+    "en": "Price certainty contracts for first plants"
+   },
+   "isi": {
+    "id": "Produsen melelang harga patokan; selisih terhadap harga pasar dibayar dua arah dan didanai pungutan pada pemasok avtur.",
+    "en": "Producers bid a strike price; differences from market price are paid both ways, funded by a levy on jet fuel suppliers."
+   },
+   "bukti_hasil": {
+    "id": "Undang-undang Inggris sudah berlaku 2026, hasil lelang belum ada.",
+    "en": "The UK act is in force since 2026; no auction result yet."
+   },
+   "syarat_di_indonesia": {
+    "id": "Badan penyalur yang kuat keuangannya dan harga acuan SAF yang terbit berkala.",
+    "en": "A creditworthy counterparty and a regularly published SAF reference price."
+   },
+   "negara": [
+    "gb"
+   ],
+   "sumber": [
+    "b6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Laporan tahunan terbuka dan harga acuan",
+    "en": "Open annual report and reference prices"
+   },
+   "isi": {
+    "id": "Semua pemasok melaporkan volume, bahan baku, asal, dan emisi; regulator menerbitkan ringkasannya.",
+    "en": "All suppliers report volumes, feedstocks, origin and emissions; the regulator publishes a summary."
+   },
+   "bukti_hasil": {
+    "id": "Laporan Uni Eropa (90 persen pemasok melapor) dan Inggris menunjukkan ketergantungan bahan impor sehingga kebijakan bisa dikoreksi.",
+    "en": "EU (90 percent supplier response) and UK reports exposed import dependence so policy can be corrected."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kewajiban lapor di Kementerian ESDM dan Perhubungan dengan satu format dan pangkalan data.",
+    "en": "Mandatory reporting to the energy and transport ministries with one format and database."
+   },
+   "negara": [
+    "eu",
+    "gb"
+   ],
+   "sumber": [
+    "b4",
+    "b5"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Hibah modal dan insentif per liter",
+    "en": "Capital grants and per-litre incentives"
+   },
+   "isi": {
+    "id": "Negara menanggung sebagian modal pabrik dan memberi potongan pajak per liter.",
+    "en": "The state covers part of plant capital and grants a per-litre tax deduction."
+   },
+   "bukti_hasil": {
+    "id": "ENEOS memutuskan investasi 400 ribu kiloliter pada Desember 2026.",
+    "en": "ENEOS took a final investment decision on 400,000 kilolitres in December 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Ruang fiskal atau porsi penyertaan Danantara dan syarat mitra serta pembeli sebelum dana cair.",
+    "en": "Fiscal room or Danantara equity, with partner and offtaker conditions before disbursement."
+   },
+   "negara": [
+    "jp"
+   ],
+   "sumber": [
+    "b7",
+    "b11"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ko-prosesing di kilang yang ada sebagai jembatan",
+    "en": "Co-processing in existing refineries as a bridge"
+   },
+   "isi": {
+    "id": "Sebagian kecil minyak jelantah diolah bersama minyak bumi di unit hidrotreating yang sudah ada, sambil menunggu kilang khusus.",
+    "en": "A small share of used cooking oil is co-processed in existing hydrotreaters while dedicated plants are built."
+   },
+   "bukti_hasil": {
+    "id": "Pertamina Cilacap memproduksi sekitar 11 juta liter avtur campuran hasil ko-prosesing pada Oktober 2026 dengan porsi jelantah maksimum 5 persen; Thailand menetapkan spesifikasi ko-prosesing sejak 2026.",
+    "en": "Pertamina Cilacap reported about 11 million litres of co-processed blended jet fuel in October 2026 with at most 5 percent cooking oil; Thailand set a co-processing specification from 2026."
+   },
+   "syarat_di_indonesia": {
+    "id": "Spesifikasi avtur nasional, sertifikasi CORSIA tiap unit, dan pasokan jelantah yang tercatat.",
+    "en": "A national jet specification, CORSIA certification per unit and recorded cooking oil supply."
+   },
+   "negara": [
+    "id",
+    "th"
+   ],
+   "sumber": [
+    "b32",
+    "b38",
+    "b34"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ketertelusuran bahan limbah dengan pemeriksaan fisik",
+    "en": "Waste feedstock traceability with physical checks"
+   },
+   "isi": {
+    "id": "Verifikasi asal sampai titik pengumpulan, neraca massa, dan uji silang volume ekspor dengan potensi nyata limbah.",
+    "en": "Verify origin down to collection points, mass balance, and cross-check export volumes against real waste potential."
+   },
+   "bukti_hasil": {
+    "id": "Kegagalannya nyata: di Indonesia ada tersangka yang diduga mengekspor minyak sawit mentah sebagai limbah pabrik sawit, sehingga kepercayaan pada bahan limbah turun.",
+    "en": "The failure is real: Indonesian suspects allegedly exported crude palm oil as palm mill effluent oil, damaging trust in waste feedstock."
+   },
+   "syarat_di_indonesia": {
+    "id": "Kode barang terpisah, registri pengumpul, audit pabrik sawit, dan data bea cukai yang tersambung ke sertifikasi.",
+    "en": "Separate tariff codes, a collector registry, mill audits and customs data linked to certification."
+   },
+   "negara": [
+    "eu",
+    "id"
+   ],
+   "sumber": [
+    "b37",
+    "b4"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pemisahan atribut emisi dari bahan bakar fisik (book and claim)",
+    "en": "Book and claim: separating emission attributes from physical fuel"
+   },
+   "isi": {
+    "id": "SAF dipakai di bandara terdekat pabrik, klaim penurunan emisinya dijual ke maskapai atau perusahaan lain lewat registri tanpa hitung ganda.",
+    "en": "SAF is used near the plant while its emission claim is sold to other airlines or firms through a registry without double counting."
+   },
+   "bukti_hasil": {
+    "id": "Singapura dan uji coba Jepang memakainya; IATA menganjurkan perluasannya.",
+    "en": "Singapore and a Japanese pilot use it; IATA recommends wider use."
+   },
+   "syarat_di_indonesia": {
+    "id": "Registri nasional yang diakui CORSIA dan aturan hak klaim antara negara, maskapai, dan pembeli.",
+    "en": "A CORSIA-recognised national registry and clear claim rights among state, airlines and buyers."
+   },
+   "negara": [
+    "sg",
+    "jp"
+   ],
+   "sumber": [
+    "b1",
+    "b9",
+    "b29"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Pengumpulan dan pengolahan awal minyak limbah",
+    "en": "Waste oil collection and pre-treatment"
+   },
+   "isi": {
+    "id": "Membuang air, logam, klorin, dan kotoran dari jelantah, lemak, dan minyak limbah sawit agar katalis tahan lama.",
+    "en": "Removes water, metals, chlorides and solids from cooking oil, fats and palm waste oils to protect catalysts."
+   },
+   "terbaik": {
+    "id": "ENEOS akan memakai teknologi pengolahan awal HCU Pretreat, penerapan komersial pertama di Asia.",
+    "en": "ENEOS will use HCU Pretreat, its first commercial use in Asia."
+   },
+   "lazim_indonesia": {
+    "id": "Pengumpulan jelantah lewat bank sampah; tiga bank sampah binaan Cilacap menghimpun sekitar 4 ribu liter setahun.",
+    "en": "Cooking oil collected through waste banks; three banks supported by Cilacap collect about 4,000 litres a year."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang, sebagai syarat kilang khusus 2029",
+    "en": "Now, as a condition for the 2029 dedicated plant"
+   },
+   "sumber": [
+    "b11",
+    "b32"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ko-prosesing hayati di hidrotreater kilang",
+    "en": "Biogenic co-processing in refinery hydrotreaters"
+   },
+   "isi": {
+    "id": "Bahan hayati dicampur kecil ke umpan hidrotreating kilang minyak.",
+    "en": "A small share of biogenic feed is added to refinery hydrotreaters."
+   },
+   "terbaik": {
+    "id": "Batas ko-prosesing ester dan asam lemak 5 persen, dan ICAO mencatat jalur ko-prosesing HEFA 10 persen; EASA menyebut jalur terkualifikasi sampai 24 persen dan komite standar mengupayakan 30 persen.",
+    "en": "The co-processing limit for esters and fatty acids is 5 percent, and ICAO lists a HEFA co-processing route at 10 percent; EASA cites qualified routes up to 24 percent and standards committees are working toward 30 percent."
+   },
+   "lazim_indonesia": {
+    "id": "Unit TDHT Cilacap dengan jelantah maksimum 5 persen.",
+    "en": "Cilacap TDHT unit with at most 5 percent cooking oil."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Modal kecil karena memakai unit lama; angka biaya tidak ditemukan",
+    "en": "Low capital as it reuses units; no cost figure found"
+   },
+   "kapan_masuk": {
+    "id": "Sudah berjalan 2026",
+    "en": "Already running in 2026"
+   },
+   "sumber": [
+    "b32",
+    "b34",
+    "b35"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Hidrogenasi ester dan asam lemak (HEFA/HVO) kilang khusus",
+    "en": "Dedicated hydrotreating (HEFA/HVO)"
+   },
+   "isi": {
+    "id": "Minyak dan lemak dihidrogenasi dan diisomerisasi menjadi diesel terbarukan dan avtur sintetis, dicampur sampai 50 persen.",
+    "en": "Oils and fats are hydrotreated and isomerised into renewable diesel and synthetic jet, blended up to 50 percent."
+   },
+   "terbaik": {
+    "id": "Jalur paling matang dan dominan; biaya gerbang pabrik 1,16 sampai 1,61 dolar AS per kg; hidrogen sekitar 55 sampai 60 kg per ton bila dimaksimalkan ke avtur.",
+    "en": "The most mature and dominant route; factory-gate cost 1.16 to 1.61 US dollars per kg; about 55 to 60 kg hydrogen per tonne in jet-maximising mode."
+   },
+   "lazim_indonesia": {
+    "id": "Biorefineri Cilacap tahap 2: sekitar 860 kiloliter SAF atau 870 kiloliter HVO per hari, sekitar 311 ribu ton bahan baku per tahun; Tripatra menyiapkan 60 ribu ton per tahun di Sei Mangkei.",
+    "en": "Cilacap phase 2: about 860 kilolitres of SAF or 870 of HVO per day, about 311,000 tonnes of feedstock a year; Tripatra is developing 60,000 tonnes a year at Sei Mangkei."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Cilacap sekitar 1,1 miliar dolar AS",
+    "en": "Cilacap about 1.1 billion US dollars"
+   },
+   "kapan_masuk": {
+    "id": "Target operasi Cilacap 2029",
+    "en": "Cilacap targeted for 2029"
+   },
+   "sumber": [
+    "b30",
+    "b31",
+    "b34",
+    "b35",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Alkohol ke avtur (ATJ)",
+    "en": "Alcohol-to-jet (ATJ)"
+   },
+   "isi": {
+    "id": "Etanol atau isobutanol didehidrasi, digabung rantainya, lalu dihidrogenasi menjadi avtur.",
+    "en": "Ethanol or isobutanol is dehydrated, oligomerised and hydrogenated into jet fuel."
+   },
+   "terbaik": {
+    "id": "Pabrik komersial pertama (LanzaJet, Georgia) menghasilkan avtur sesuai spesifikasi pada akhir 2025; biaya 1,58 sampai 2,11 dolar AS per kg.",
+    "en": "The first commercial plant (LanzaJet, Georgia) made on-spec jet at end 2025; cost 1.58 to 2.11 US dollars per kg."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada pabrik; etanol terserap program bensin campuran.",
+    "en": "No plant yet; ethanol is claimed by the gasoline blending programme."
+   },
+   "kesiapan_trl": 7,
+   "biaya": {
+    "id": "1,58 sampai 2,11 dolar AS per kg (biaya gerbang pabrik)",
+    "en": "1.58 to 2.11 US dollars per kg (factory gate)"
+   },
+   "kapan_masuk": {
+    "id": "Sesudah 2030, bila pasokan etanol cukup",
+    "en": "After 2030, if ethanol supply allows"
+   },
+   "sumber": [
+    "b17",
+    "b35",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Gasifikasi dan Fischer-Tropsch dari biomassa dan sampah",
+    "en": "Gasification and Fischer-Tropsch from biomass and waste"
+   },
+   "isi": {
+    "id": "Residu pertanian, kayu, atau sampah kota dijadikan gas sintesis lalu hidrokarbon cair.",
+    "en": "Farm and wood residues or municipal waste become syngas and then liquid hydrocarbons."
+   },
+   "terbaik": {
+    "id": "Biaya model 1,38 sampai 1,62 dolar AS per kg, tetapi proyek komersial sampah Fulcrum gagal.",
+    "en": "Modelled cost 1.38 to 1.62 US dollars per kg, but Fulcrum's commercial waste project failed."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada proyek komersial yang ditemukan.",
+    "en": "No commercial project found."
+   },
+   "kesiapan_trl": 6,
+   "biaya": {
+    "id": "1,38 sampai 1,62 dolar AS per kg (model, bukan realisasi)",
+    "en": "1.38 to 1.62 US dollars per kg (modelled, not realised)"
+   },
+   "kapan_masuk": {
+    "id": "Sesudah 2030, mulai dari uji coba",
+    "en": "After 2030, starting with pilots"
+   },
+   "sumber": [
+    "b15",
+    "b35",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bahan bakar sintetis dari listrik (PtL atau e-SAF)",
+    "en": "Power-to-liquid synthetic fuel (e-SAF)"
+   },
+   "isi": {
+    "id": "Hidrogen elektrolisis dan karbon dioksida tangkapan disintesis menjadi avtur.",
+    "en": "Electrolytic hydrogen and captured CO2 are synthesised into jet fuel."
+   },
+   "terbaik": {
+    "id": "Kapasitas operasi dunia baru 0,002 juta ton; tiga fasilitas komersial berkeputusan investasi total 0,1 juta ton.",
+    "en": "Only 0.002 million tonnes operating worldwide; three commercial plants at final decision total 0.1 million tonnes."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada.",
+    "en": "None."
+   },
+   "kesiapan_trl": 6,
+   "biaya": {
+    "id": "Sekitar 5,04 sampai 5,27 dolar AS per kg; butuh sekitar 0,435 kg hidrogen per kg bahan bakar",
+    "en": "About 5.04 to 5.27 US dollars per kg; about 0.435 kg hydrogen per kg of fuel"
+   },
+   "kapan_masuk": {
+    "id": "Sesudah 2035, menunggu listrik terbarukan murah",
+    "en": "After 2035, once cheap renewable power exists"
+   },
+   "sumber": [
+    "b29",
+    "b35",
+    "b36"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penghitungan emisi daur hidup dan sertifikasi bahan baku",
+    "en": "Life-cycle accounting and feedstock certification"
+   },
+   "isi": {
+    "id": "Nilai emisi CORSIA menentukan manfaat tiap bahan baku; metana dari kolam limbah sawit dan alih lahan sangat memengaruhi hasil.",
+    "en": "CORSIA values decide each feedstock's benefit; palm pond methane and land use change strongly affect results."
+   },
+   "terbaik": {
+    "id": "Nilai inti HEFA bawaan (gram CO2e per MJ): jelantah 13,9; limbah cair pabrik sawit 18,1; distilat asam lemak sawit 20,7; tandan sawit dengan metana ditangkap 37,4 dan tanpa itu 60,0, belum termasuk alih lahan.",
+    "en": "Default HEFA core values (g CO2e per MJ): cooking oil 13.9; palm mill effluent oil 18.1; palm fatty acid distillate 20.7; palm fruit 37.4 with methane capture and 60.0 without, before land use change."
+   },
+   "lazim_indonesia": {
+    "id": "Pasokan komersial pertama bahan bakar layak CORSIA terjadi Agustus 2025; kajian daur hidup bahan baku lain belum lengkap.",
+    "en": "The first commercial CORSIA-eligible supply was in August 2025; life-cycle studies for other feedstocks are incomplete."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sekarang",
+    "en": "Now"
+   },
+   "sumber": [
+    "b30",
+    "b33"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Keputusan resmi COP31 tentang SAF tidak ditemukan dan pakta iklim Antalya tidak disepakati. Laporan IEA tentang ikrar Belem 4x diluncurkan di COP31; itu bukan keputusan COP, sehingga dorongan SAF di peta jalan tidak boleh ditulis sebagai keputusan COP.",
+   "en": "No formal COP31 decision on SAF was found and the Antalya climate pact was not agreed. The IEA report on the Belem 4x pledge was launched at COP31; it is not a COP decision, so the roadmap's SAF push must not be presented as one."
+  },
+  {
+   "id": "Indonesia tercantum dalam daftar resmi IEA sebagai pendukung Belem 4x per 28 September 2026, bersama 31 negara lain.",
+   "en": "Indonesia appears in the IEA's list of Belem 4x endorsers as of 28 September 2026, along with 31 other countries."
+  },
+  {
+   "id": "Angka kewajiban pasok SAF Jepang 2030 sampai 2034 (dilaporkan 1 sampai 5 persen) tidak dipakai karena laman sumbernya menolak diakses.",
+   "en": "Japan's 2030 to 2034 supply obligation figure (reported as 1 to 5 percent) is not used because the source page refused access."
+  },
+  {
+   "id": "Deret tahunan porsi SAF untuk Uni Eropa, Inggris, Jepang, Malaysia, Singapura, dan Tiongkok belum tersedia dari laman yang terbaca; hanya Neste dan Amerika Serikat punya dua titik.",
+   "en": "Annual SAF share series for the EU, UK, Japan, Malaysia, Singapore and China were not available from pages read; only Neste and the US have two points."
+  },
+  {
+   "id": "Teks Kepmen ESDM Maret 2026 tidak dibaca langsung; isinya diambil dari makalah Indonesia di ICAO.",
+   "en": "The March 2026 energy ministry decree was not read directly; content comes from Indonesia's ICAO paper."
+  },
+  {
+   "id": "Status Kilang Cilacap tahap 2: groundbreaking Februari 2026, September 2026 masih tahap keputusan investasi akhir dan mencari mitra, sedangkan paparan di COP31 menyebut tahap konstruksi. Angka 11 juta liter Oktober 2026 adalah avtur campuran, bukan SAF bersih.",
+   "en": "Cilacap phase 2 status: groundbreaking February 2026, still at final investment decision and partner search in September 2026, while a COP31 presentation said construction. The 11 million litres in October 2026 is blended fuel, not neat SAF."
+  },
+  {
+   "id": "Thailand tidak dimasukkan sebagai baris pembanding (batas 8); sumber yang menyatakan mandat 1 persen 2026 berbeda dengan laporan bahwa pemakaian masih sukarela, dan laman otoritasnya menolak diakses.",
+   "en": "Thailand is not a separate row (limit of 8); sources disagree on a 2026 1 percent mandate versus voluntary use, and the authority's page refused access."
+  },
+  {
+   "id": "Harga acuan pembanding memakai EASA 2025; asumsi IATA Desember 2026 sebesar 3.090 USD per ton untuk 2026 ada di kajian posisi Indonesia.",
+   "en": "Comparator benchmark prices use EASA 2025; the IATA December 2026 assumption of USD 3,090 per tonne for 2026 appears in the Indonesia position study."
+  },
+  {
+   "id": "Biaya teknologi berasal dari satu studi model (Oxford, Desember 2025), bukan harga transaksi Indonesia.",
+   "en": "Technology costs come from one modelling study (Oxford, December 2025), not Indonesian transaction prices."
+  },
+  {
+   "id": "Kesiapan teknologi mengikuti rentang EASA (HEFA 8 sampai 9, ATJ 7 sampai 8, Fischer-Tropsch 6 sampai 8, PtL 5 sampai 8); satu angka yang ditulis dan TRL ko-prosesing, pengolahan awal, serta sertifikasi adalah penilaian peneliti.",
+   "en": "Readiness follows EASA ranges (HEFA 8 to 9, ATJ 7 to 8, Fischer-Tropsch 6 to 8, PtL 5 to 8); the single values and the levels for co-processing, pre-treatment and certification are the researcher's judgement."
+  },
+  {
+   "id": "Laman EIA dan Clean Air Task Force menolak akses; kapasitas SAF Amerika diambil dari muat ulang analisis EIA di Biodiesel Magazine dan kredit 45Z dari EY serta RSM.",
+   "en": "EIA and Clean Air Task Force pages refused access; US SAF capacity is taken from Biodiesel Magazine's reprint of the EIA analysis and the 45Z credit from EY and RSM."
+  },
+  {
+   "id": "Sasaran kapasitas SAF bersertifikat Tiongkok (2,4 juta ton) tidak dipakai: laman yang terbaca hanya memuat judul tanpa tahun sasaran, dan laman yang menyebut 2030 menolak diakses.",
+   "en": "China's certified SAF capacity target (2.4 million tonnes) is not used: the readable page only carries a headline without a target year, and the page naming 2030 refused access."
+  }
+ ],
+ "sumber": {
+  "b1": {
+   "judul": "CAAS to Start SAF Levy from 1 October 2026 for Flights Departing from 1 January 2027",
+   "penerbit": "Civil Aviation Authority of Singapore",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/"
+  },
+  "b2": {
+   "judul": "CAAS Sets Up Singapore Sustainable Aviation Fuel Company to Centrally Procure SAF",
+   "penerbit": "Civil Aviation Authority of Singapore",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-sets-up-singapore-sustainable-aviation-fuel-company-ltd-safco-to-centrally-/"
+  },
+  "b3": {
+   "judul": "From 2026, travellers leaving Singapore by air to pay SAF levy",
+   "penerbit": "Malay Mail",
+   "tahun": 2025,
+   "tanggal": "2025-11-10",
+   "url": "https://malaymail.com/news/singapore/2025/11/10/from-2026-travellers-leaving-singapore-by-air-to-pay-extra-s1-to-s4160-for-greener-jet-fuel-says-aviation-authority/197881"
+  },
+  "b4": {
+   "judul": "ReFuelEU Aviation Annual Technical Report 2026, 2025 in review",
+   "penerbit": "EASA",
+   "tahun": 2026,
+   "tanggal": "2026-09-17",
+   "url": "https://www.easa.europa.eu/en/document-library/general-publications/refueleu-aviation-annual-technical-report-2026"
+  },
+  "b5": {
+   "judul": "SAF Mandate statistics 2025: final report",
+   "penerbit": "UK Department for Transport",
+   "tahun": 2026,
+   "tanggal": "2026-11-19",
+   "url": "https://www.gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report"
+  },
+  "b6": {
+   "judul": "The UK Sustainable Aviation Fuel Act 2026",
+   "penerbit": "Watson Farley & Williams",
+   "tahun": 2026,
+   "tanggal": "2026-06-18",
+   "url": "https://www.wfw.com/articles/the-uk-sustainable-aviation-fuel-act-2026-enhancing-revenue-certainty-for-clean-aviation-investment/"
+  },
+  "b7": {
+   "judul": "Materials of the 9th study group on reducing aviation CO2 (SAF)",
+   "penerbit": "Japan MLIT",
+   "tahun": 2026,
+   "tanggal": "2026-03-05",
+   "url": "https://www.mlit.go.jp/koku/content/001995305.pdf"
+  },
+  "b8": {
+   "judul": "Materials of the 9th SAF public-private council",
+   "penerbit": "Japan MLIT",
+   "tahun": 2026,
+   "tanggal": "2026-07",
+   "url": "https://www.mlit.go.jp/koku/content/002013302.pdf"
+  },
+  "b9": {
+   "judul": "SAF supply chain progress (ENEOS material)",
+   "penerbit": "ENEOS / Japan MLIT",
+   "tahun": 2026,
+   "tanggal": "2026-08-28",
+   "url": "https://www.mlit.go.jp/koku/content/002019296.pdf"
+  },
+  "b10": {
+   "judul": "Toward SAF introduction (Japan SAF roadmap material)",
+   "penerbit": "Japan MLIT",
+   "tahun": 2025,
+   "tanggal": "2025-06-25",
+   "url": "https://www.mlit.go.jp/koku/content/001897386.pdf"
+  },
+  "b11": {
+   "judul": "ENEOS takes final investment decision on 400,000 KL SAF plant",
+   "penerbit": "Indian Chemical News",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.indianchemicalnews.com/energy/eneos-takes-final-investment-decision-on-400000-kl-saf-plant-in-japan-33021"
+  },
+  "b13": {
+   "judul": "Viewpoint: Policy delays refocus US SAF industry",
+   "penerbit": "Argus Media",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2769253-viewpoint-policy-delays-refocus-us-saf-industry"
+  },
+  "b15": {
+   "judul": "Fulcrum BioEnergy shutters Nevada waste-to-SAF facility",
+   "penerbit": "Waste Dive",
+   "tahun": 2024,
+   "tanggal": "2024-06-05",
+   "url": "https://www.wastedive.com/news/fulcrum-bioenergy-sierra-biofuels-reno-nevada-shutdown-eric-pryor/717916"
+  },
+  "b16": {
+   "judul": "Insight: the airline industry's dirty secret, clean jet fuel failures",
+   "penerbit": "Reuters via Hydrocarbon Processing",
+   "tahun": 2025,
+   "tanggal": "2025-08",
+   "url": "https://www.hydrocarbonprocessing.com/news/2025/08/insight-the-airline-industrys-dirty-secret-clean-jet-fuel-failures/"
+  },
+  "b17": {
+   "judul": "LanzaJet announces new capital and first close of equity round",
+   "penerbit": "LanzaJet release via AAP",
+   "tahun": 2026,
+   "tanggal": "2026-02-19",
+   "url": "https://www.aap.com.au/aapreleases/cision20260219ae91424"
+  },
+  "b18": {
+   "judul": "Financial Statements Release 2025",
+   "penerbit": "Neste",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://neste.com/files/pdf/7218DC4287D4BDD7-Neste%20Financial%20Statements%20Release%202025.pdf"
+  },
+  "b19": {
+   "judul": "Neste's Rotterdam refinery expansion on schedule for 2027 startup",
+   "penerbit": "Oil & Gas Journal",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.ogj.com/energy-transition/news/55425293/nestes-rotterdam-refinery-expansion-on-schedule-for-2027-startup"
+  },
+  "b20": {
+   "judul": "Shell scraps Rotterdam biofuels project after review",
+   "penerbit": "Oil & Gas Journal",
+   "tahun": 2025,
+   "tanggal": "2025-09",
+   "url": "https://www.ogj.com/energy-transition/news/55314342/shell-scraps-rotterdam-biofuels-project-after-review"
+  },
+  "b21": {
+   "judul": "Malaysia's 1% SAF mandate rescheduled to 2030",
+   "penerbit": "Hydrocarbon Processing",
+   "tahun": 2026,
+   "tanggal": "2026-11",
+   "url": "https://www.hydrocarbonprocessing.com/news/2026/11/malaysias-implementation-of-1-saf-mandate-rescheduled-to-2030/"
+  },
+  "b22": {
+   "judul": "Govt reviewing 1% SAF blending mandate, minister says",
+   "penerbit": "The Edge Malaysia",
+   "tahun": 2026,
+   "tanggal": "2026-11-04",
+   "url": "https://theedgemalaysia.com/node/824627"
+  },
+  "b23": {
+   "judul": "Malaysia energy: sustainable aviation fuel",
+   "penerbit": "U.S. International Trade Administration",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.trade.gov/market-intelligence/malaysia-energy-sustainable-aviation-fuel"
+  },
+  "b24": {
+   "judul": "ATConf/7 working paper on SAF, presented by China",
+   "penerbit": "ICAO",
+   "tahun": 2026,
+   "tanggal": "2026-08",
+   "url": "https://www.icao.int/sites/default/files/Meetings/2026/ATconf7/WPs/ATCONF7.2026.WP.49.EN.pdf"
+  },
+  "b26": {
+   "judul": "China's SAF exports reach record high as Europe's demand accelerates",
+   "penerbit": "ResourceWise",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.resourcewise.com/blog/chinas-saf-exports-reach-record-high-as-europes-demand-accelerates"
+  },
+  "b27": {
+   "judul": "China cuts SAF exports to Europe by 80%",
+   "penerbit": "UkrAgroConsult citing ResourceWise",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://ukragroconsult.com/en/news/china-cuts-sustainable-aviation-fuel-exports-to-europe-by-80/"
+  },
+  "b28": {
+   "judul": "EU launches SAF anti-dumping investigation",
+   "penerbit": "Air Cargo Week",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://aircargoweek.com/eu-launches-saf-anti-dumping-investigation/"
+  },
+  "b29": {
+   "judul": "SAF production to grow but remain below potential in 2027",
+   "penerbit": "IATA",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://www.iata.org/en/pressroom/2026-releases/12-08-saf-production-grow-below-potential-in-2027/"
+  },
+  "b30": {
+   "judul": "Advancing SAF deployment in the Asia and Pacific region (DGCA 61 discussion paper, Indonesia)",
+   "penerbit": "ICAO / DGCA Indonesia",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2026/2026%20DGCA61/Agenda%20Item07-Aviation%20and%20Environment/61-DP-07-02-IDN-ADVANCING-SAF-DEPLOYMENT-IN-THE-ASIA-AND-PACIFIC-REGION.pdf"
+  },
+  "b31": {
+   "judul": "Pertamina targetkan biorefinery Cilacap beroperasi 2029",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09",
+   "url": "https://katadata.co.id/berita/energi/6aa338c250f04/pertamina-targetkan-proyek-biorefinery-cilacap-rp19-triliun-beroperasi-2029"
+  },
+  "b32": {
+   "judul": "Pertamina terus perkuat ekosistem SAF",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-10-27",
+   "url": "https://katadata.co.id/finansial/korporasi/6ae01b70d2b97/pertamina-terus-perkuat-ekosistem-saf-untuk-sulap-minyak-jelantah-jadi-bioavtur"
+  },
+  "b33": {
+   "judul": "CORSIA Default Life Cycle Emissions Values for CORSIA Eligible Fuels, 9th edition",
+   "penerbit": "ICAO",
+   "tahun": 2026,
+   "tanggal": "2026-11-04",
+   "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Fuels/ICAO-document-06-Default-Life-Cycle-Emissions-November-2026.pdf"
+  },
+  "b34": {
+   "judul": "SAF conversion processes",
+   "penerbit": "ICAO",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.icao.int/saf-conversion-processes"
+  },
+  "b35": {
+   "judul": "What are Sustainable Aviation Fuels?",
+   "penerbit": "EASA",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://easa.europa.eu/en/domains/environment/eaer/sustainable-aviation-fuels/what-are-sustainable-aviation-fuels"
+  },
+  "b36": {
+   "judul": "Drop-in decarbonization (ET51)",
+   "penerbit": "Oxford Institute for Energy Studies",
+   "tahun": 2025,
+   "tanggal": "2025-12",
+   "url": "https://oxfordenergy.org/wpcms/wp-content/uploads/2025/12/ET-51-Drop-In-Decarbonization.pdf"
+  },
+  "b37": {
+   "judul": "Arrests linked to palm oil fraud raise concerns over verifying waste biofuel supplies",
+   "penerbit": "Transport & Environment",
+   "tahun": 2026,
+   "tanggal": "2026-03",
+   "url": "https://www.transportenvironment.org/articles/what-does-a-mass-arrest-in-indonesia-mean-for-europes-biofuels-policy"
+  },
+  "b38": {
+   "judul": "Thailand sets SAF standards and 1% blend from 2026",
+   "penerbit": "Nation Thailand",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.nationthailand.com/sustaination/40060773"
+  },
+  "b39": {
+   "judul": "About the SAF Mandate",
+   "penerbit": "UK Department for Transport",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.gov.uk/government/publications/about-the-saf-mandate/about-the-saf-mandate"
+  },
+  "b40": {
+   "judul": "US SAF production takes off as new capacity comes online (memuat ulang analisis EIA)",
+   "penerbit": "Biodiesel Magazine",
+   "tahun": 2025,
+   "tanggal": "2025-05-07",
+   "url": "https://biodieselmagazine.com/articles/eia-us-saf-production-takes-off-as-new-capacity-comes-online"
+  },
+  "b41": {
+   "judul": "Comprehensive proposed regulations on IRC section 45Z clean fuel production credit",
+   "penerbit": "EY Tax News",
+   "tahun": 2026,
+   "tanggal": "2026-02",
+   "url": "https://taxnews.ey.com/news/2026-0411"
+  },
+  "b42": {
+   "judul": "OBBBA and clean fuel producers",
+   "penerbit": "RSM US",
+   "tahun": 2025,
+   "tanggal": "2025-07-11",
+   "url": "https://rsmus.com/insights/services/business-tax/obbba-tax-clean-fuels.html"
+  },
+  "b43": {
+   "judul": "COP30 Belém Sustainable Fuels Pledge: tracking report",
+   "penerbit": "International Energy Agency",
+   "tahun": 2026,
+   "tanggal": "2026-11",
+   "url": "https://www.iea.org/files/e0485e00-dc39-49d9-b072-e3657dde83b2/COP30BelemSustainableFuelsPledge_TrackingReport.pdf"
+  }
+ }
+}

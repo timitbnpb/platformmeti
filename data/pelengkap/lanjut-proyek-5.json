@@ -1,0 +1,112 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0290",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": "su_ed074ff5",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=882"
+   }
+  },
+  {
+   "id": "pj_0230",
+   "isi": {
+    "cod_terbaru": 1994
+   },
+   "sumber": {
+    "cod_terbaru": "https://www.power-technology.com/marketdata/power-plant-profile-gunung-salak-geothermal-power-plant-indonesia/"
+   }
+  },
+  {
+   "id": "kor_muara_laboh_3",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Supreme Energy Muara Laboh",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.thinkgeoenergy.com/pt-supreme-energy-signs-ppa-amendment-for-muara-laboh-geothermal-expansion/"
+   }
+  },
+  {
+   "id": "pj_0126",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Graha Hidro Nusantara",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/9835/dua-pltm-di-lampung-mulai-beroperasi"
+   }
+  },
+  {
+   "id": "pj_0387",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/en/media-center/news-archives/menengok-ladang-panel-surya-terbesar-di-indonesia"
+   }
+  },
+  {
+   "id": "pj_0051",
+   "isi": {
+    "cod_terbaru": 2015
+   },
+   "sumber": {
+    "cod_terbaru": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100001063268",
+   "isi": {
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "cod_rencana": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1071"
+   }
+  },
+  {
+   "id": "pjb_006",
+   "isi": {
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "cod_rencana": "https://www.bloombergtechnoz.com/detail-news/125054/denera-klaim-pembiayaan-8-proyek-psel-3-6-kali-oversubscribed/2"
+   }
+  },
+  {
+   "id": "pj_0052",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Sarana Utama Sinergy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 1
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.detik.com/sulsel/makassar/d-8606156/psel-makassar-tak-tender-ulang-kontrak-dialihkan-ke-danantara/amp"
+   }
+  }
+ ]
+}

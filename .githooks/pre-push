@@ -1,0 +1,47 @@
+#!/bin/sh
+# Gerbang sebelum push, dibawa dari Sistem Pabrik (pemilik 25 Des 2026: "biar dia bisa push deploy cepat"). Dipasang otomatis oleh `npm install` lewat skrip prepare (git config core.hooksPath .githooks).
+# Yang diuji hanya uji yang tersentuh perubahan, dipilih scripts/agents/uji-pilih.mjs
+# dari catatan berkas yang benar-benar dibaca tiap uji. Ragu = uji penuh. Paksa penuh: UJI_PENUH=1 git push.
+sh "$(dirname "$0")/pindai-rahasia" || exit 1
+# git mengekspor GIT_DIR ke hook; tanpa unset, uji yang membuat repo sementara menulis ke repo ini
+unset GIT_DIR GIT_INDEX_FILE GIT_WORK_TREE GIT_PREFIX
+akar=$(git rev-parse --show-toplevel) || exit 1
+umum=$(cd "$akar" && cd "$(git rev-parse --git-common-dir)" && pwd) || exit 1
+sha=$(git rev-parse HEAD)
+# Isi yang persis sama dan sudah lolos tidak diuji dua kali (push ulang sesudah jaringan putus)
+pohon=$(git rev-parse 'HEAD^{tree}')
+lolos="$umum/uji-lolos"
+if grep -qx "$pohon" "$lolos" 2>/dev/null; then echo "Isi commit ini sudah lolos uji, langsung didorong." >&2; exit 0; fi
+# Satu uji push sekaligus per repo (17 Des 2026: dua sesi menguji commit yang sama bersamaan, 34 proses node, laptop 16 GB macet).
+# Yang datang kedua menunggu, lalu biasanya cukup membaca uji-lolos. Kunci lebih tua dari 30 menit dianggap sisa yang mati.
+kunci="$umum/uji-push.kunci"
+until mkdir "$kunci" 2>/dev/null; do
+  lahir=$(cat "$kunci/waktu" 2>/dev/null); [ -n "$lahir" ] || lahir=$(date +%s)
+  if [ $(( $(date +%s) - lahir )) -gt 1800 ]; then rm -rf "$kunci"; continue; fi
+  [ -n "$tunggu" ] || { echo "Uji push lain sedang jalan di repo ini, menunggu giliran..." >&2; tunggu=1; }
+  # git bawaan GitHub Desktop di Windows tidak membawa sleep; tanpa jeda, putaran ini memakan CPU selama menunggu (17 Des 2026)
+  sleep 5 2>/dev/null || node -e 'setTimeout(() => {}, 5000)'
+done
+date +%s > "$kunci/waktu"
+trap 'rm -rf "$kunci"' EXIT
+if grep -qx "$pohon" "$lolos" 2>/dev/null; then echo "Isi commit ini sudah lolos uji, langsung didorong." >&2; exit 0; fi
+dasar=$(git merge-base origin/main HEAD 2>/dev/null)
+# Uji jalan atas commit yang didorong di salinan bersih , bukan folder kerja yang bisa berisi kerja setengah jadi
+# sesi lain. Salinan di folder sementara, di luar Documents: di dalamnya iCloud ikut mengunggah tiap salinan dan Mac penuh (14 Des 2026).
+# autocrlf dimatikan: git bawaan GitHub Desktop di Windows mengubah akhir baris salinan dan menggagalkan uji yang membaca berkas.
+# Dibuat dengan clone, jadi tidak muncul sebagai worktree. node_modules ditautkan lewat node: git bawaan GitHub Desktop tidak punya ln.
+d=$(mktemp -d "${TMPDIR:-/tmp}/uji-push.XXXXXX") || exit 1
+trap 'rm -rf "$d" "$d.log" "$kunci"' EXIT
+trap 'exit 130' INT TERM HUP
+git clone -q --shared --no-checkout -c core.autocrlf=false "$akar" "$d" && git -C "$d" checkout -q --detach "$sha" && node -e 'require("fs").symlinkSync(process.argv[1], process.argv[2], "junction")' "$akar/node_modules" "$d/node_modules" && echo node_modules >> "$d/.git/info/exclude" || { echo "Push dibatalkan: gagal menyiapkan salinan HEAD untuk uji." >&2; exit 1; }
+cd "$d" || exit 1
+if [ -f scripts/agents/uji-pilih.mjs ]; then
+  node scripts/agents/uji-pilih.mjs uji ${dasar:+--dasar "$dasar"} --sampai "$sha" --peta "$umum/uji-peta.json" >"$d.log" 2>&1
+else
+  npm run -s uji >"$d.log" 2>&1
+fi
+hasil=$?
+grep -E '^(uji-pilih|✖|ℹ (pass|fail)|not ok|# (pass|fail))' "$d.log" | head -n 20 >&2
+[ "$hasil" = 0 ] || { echo "Push dibatalkan: uji gagal pada commit yang didorong. Perbaiki dulu, jangan lewati gerbang." >&2; exit 1; }
+echo "$pohon" >> "$lolos"
+exit 0

@@ -477,4 +477,4 @@ function pasang() {
 })();
 
 /* tugas tiap pihak (P8): modul terpisah, data baru diunduh saat mendekati layar */
-import("/arah.js").then((x) => x.saatDekat($("rmPeran"), x.pasangPeran, ["peran"])).catch((e) => console.error(e));
+import("/arah.js").then((x) => x.saatDekat($("rmPeran"), x.pasangPeran, ["peran", "kolaborasi"])).catch((e) => console.error(e));

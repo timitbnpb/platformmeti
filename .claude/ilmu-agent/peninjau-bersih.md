@@ -51,3 +51,7 @@ Perintah bukti per tiket ada di RU §7.3 (mis. JM-A01: `node --test tests/gerban
 ## Kasus
 
 Belum ada kasus. Tambahkan lewat ilmu.mjs kasus.
+- 2026-12-25 · Tangkapan elemen grafik Playwright bisa tampak kosong karena animasi masuk (gk-pudar) dan panel tab; sebabnya waktu tangkap, bukan bug. Cara tahu: gulir ke elemen, tunggu 1,5 dtk, tangkap viewport.
+- 2026-12-25 · Catatan atribusi ditulis di kamus untuk seluruh daftar angka (mis. 'semua dari asosiasi X') sering salah; cara tahu: cocokkan id sumber tiap butir di JSON dengan penerbitnya.
+- 2026-12-25 · Koroplet: bandingkan warna terhitung .inf-kx dengan .inf-k0/k1 di terang dan gelap; var(--line) jatuh di antara dua kelas terendah sehingga tanpa-data terbaca sebagai nilai kecil.
+- 2026-12-25 · Tautan jangkar ke bagian yang dimuat malas harus diuji di 375 dengan menunggu beberapa detik lalu ukur getBoundingClientRect sasaran; isi di atas yang tumbuh sesudah scrollIntoView membuatnya meleset, sementara di 1440 tampak benar.

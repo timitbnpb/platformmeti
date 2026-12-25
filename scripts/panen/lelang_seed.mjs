@@ -28,6 +28,8 @@ export const SUMBER = [
   { id: "s-bisnis-tanah", judul: "PLN buka seleksi penyedia tanah untuk PLTS dan BESS", penerbit: "Bisnis.com", url: "https://ekonomi.bisnis.com/read/20261008/44/2010962/pln-buka-seleksi-penyedia-tanah-untuk-plts-dan-bess", terbit: "2026-10-08" },
   { id: "s-cnbc-lelang-2025", judul: "Bahlil lelang 10 wilayah panas bumi RI tahun 2025, ini daftarnya", penerbit: "CNBC Indonesia", url: "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya", terbit: "2025-09-17" },
   { id: "s-kontan-telaga", judul: "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera", terbit: "2026-02-18" },
+  { id: "s-petro-cubadak", judul: "PGE wins Cubadak Panti geothermal PSPE mandate in West Sumatra", penerbit: "Petromindo", url: "https://www.petromindo.com/news/article/pge-wins-cubadak-panti-geothermal-pspe-mandate-in-west-sumatra", terbit: null, tanggal_ambil: "2026-12-25" },
+  { id: "s-rmol-sulsel", judul: "PLN teken PPA dua proyek PLTB berkapasitas 130 MW di Sulsel", penerbit: "RMOL", url: "https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel", terbit: "2026-12-06", tanggal_ambil: "2026-12-25" },
   { id: "s-rmol-ranau", judul: "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang", penerbit: "RMOL", url: "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang", terbit: "2026-12-22", tanggal_ambil: "2026-12-25" },
 ];
 
@@ -50,12 +52,18 @@ export const HASIL_TENDER = {
 };
 
 export const PUTARAN = [
-  { id: "lel_tdw_wkp_telaga_ranau", nama: "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu)", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Halmahera Barat, Maluku Utara", ["82"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
+  { id: "lel_tdw_wkp_telaga_ranau", nama: "Lelang WKP panas bumi Telaga Ranu", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Halmahera Barat, Maluku Utara", ["82"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
     riwayat: [
       { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
       { tahap: "pemenang", tanggal: "2026-01-08", presisi: "hari", catatan: "Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.", sumber_id: "s-kontan-telaga" },
     ],
     peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Ormat Geothermal Indonesia", org_id: null }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-kontan-telaga", tingkat_bukti: "media", catatan: "CNBC menulis 40 MW; Kontan menulis potensi setara sekitar 85 MW." },
+  { id: "lel_tdw_pspe_cubudak_panti", nama: "Lelang PSPE panas bumi Cubadak Panti", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Sumatera Barat", ["13"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
+    riwayat: [
+      { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
+      { tahap: "pemenang", tanggal: "2026-01", presisi: "bulan", catatan: "PT Pertamina Geothermal Energy Tbk diumumkan sebagai calon pelaksana PSPE.", sumber_id: "s-petro-cubadak" },
+    ],
+    peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Pertamina Geothermal Energy Tbk", org_id: "p_dda1e51dae" }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-petro-cubadak", tingkat_bukti: "media", catatan: "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi." },
   { id: "lel_tdw_wkp_danau_ranau", nama: "Lelang WKP panas bumi Danau Ranau", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Lampung", ["18"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2026,
     riwayat: [
       { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
@@ -98,10 +106,10 @@ export const PUTARAN = [
     ],
     peserta_jumlah: 33, peserta: [], pemenang: [{ ...MASDAR, catatan: "tarif terendah (tanpa angka)" }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: ["plts-100gw"], regulasi_id: [],
     sumber_id: "s-solarq-hijaunesia", tingkat_bukti: "media", catatan: "Total 1.055 MW terdiri atas 12 PLTS dan 1 PLTB (sumber Dunia Energi). PLN IP bermaksud menguasai saham mayoritas tiap proyek; penasihat: KPMG Siddharta Advisory, GHP, AFRY, PLN Enjiniring." },
-  { id: "lel_hijaunesia_500", nama: "Hijaunesia: paket PLTS 500 MW (lima lokasi)", kategori: "anak_usaha", penyelenggara: PLNIP, teknologi: "surya", kapasitas_mw: 500, kapasitas_satuan: "MW", lokasi: L("Lima lokasi (tidak disebut)", []), skema: "kerja_sama_anak_usaha", tahap: "penawaran", tahun: 2024,
+  { id: "lel_hijaunesia_500", nama: "Hijaunesia: paket PLTS 500 MW (lima lokasi)", kategori: "anak_usaha", penyelenggara: PLNIP, teknologi: "surya", kapasitas_mw: 500, kapasitas_satuan: "MW", lokasi: L("Banyuwangi, Pasuruan, Gajah Mungkur, Kedung Ombo, dan Jatigede", ["32", "33", "35"]), skema: "kerja_sama_anak_usaha", tahap: "penawaran", tahun: 2024,
     riwayat: [{ tahap: "penawaran", tanggal: "2024-04-06", presisi: "hari", catatan: "33 peserta lulus RFQ (mitra dan kontraktor EPC dari Indonesia sampai Eropa); evaluasi sampul 1 berjalan.", sumber_id: "s-dunia-hijaunesia" }],
     peserta_jumlah: 33, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: ["plts-100gw"], regulasi_id: [],
-    sumber_id: "s-dunia-hijaunesia", tingkat_bukti: "media", catatan: "Hasil akhir paket ini belum ditemukan diumumkan sampai 25 Desember 2026." },
+    sumber_id: "s-dunia-hijaunesia", tingkat_bukti: "media", catatan: "Lima lokasi masing-masing 100 MW, tiga di antaranya terapung. Hasil akhir paket ini tidak ditemukan pada sumber terbuka yang dibaca." },
   { id: "lel_hijaunesia_adb300", nama: "Hijaunesia: tiga PLTS 300 MW berpendanaan ADB", kategori: "anak_usaha", penyelenggara: PLNIP, teknologi: "surya", kapasitas_mw: 300, kapasitas_satuan: "MW", lokasi: L("Tidak disebut (dua darat, satu terapung)", []), skema: "kerja_sama_anak_usaha", tahap: "pemenang", tahun: 2025,
     riwayat: [{ tahap: "pemenang", tanggal: "2025-11-04", presisi: "hari", catatan: "PLN IP 51 persen, mitra asing 49 persen; ADB berkomitmen membiayai (30 persen ekuitas, 70 persen pinjaman); investasi tiap proyek US$80-100 juta.", sumber_id: "s-cnbc-adb300" }],
     peserta_jumlah: 4, peserta: [], pemenang: [{ nama: "GCL (China)", org_id: null, negara: "cn" }, { nama: "Vena Energy", org_id: "p_ef20787d46", negara: "sg" }, { ...MASDAR, catatan: "sumber menulis Arab Saudi; Masdar umumnya berbasis Uni Emirat Arab" }, { nama: "ACWA Power", org_id: "p_0e6d34a26d", negara: "sa" }],
@@ -160,11 +168,12 @@ export const PUTARAN = [
   { id: "lel_hidro_sulawesi_2024", nama: "PLTA Sulawesi 200 MW (rencana tender PLN)", kategori: "pln", penyelenggara: PLN, teknologi: "hidro", kapasitas_mw: 200, kapasitas_satuan: "MW", lokasi: L("Sulawesi", []), skema: "tidak_dinyatakan", tahap: "rencana", tahun: 2024,
     riwayat: [{ tahap: "rencana", tanggal: "2024-06-15", presisi: "hari", catatan: "Hanya judul dan teaser yang terbaca (artikel berbayar): PLN akan meluncurkan tender.", sumber_id: "s-petro-sulawesi" }],
     peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-petro-sulawesi", tingkat_bukti: "media", catatan: "Jumlah pembangkit dan jadwal tidak terbaca." },
-  { id: "lel_pltb_sulbagsel_2025", nama: "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW (rencana)", kategori: "pln", penyelenggara: PLN, teknologi: "bayu", kapasitas_mw: 130, kapasitas_satuan: "MW", lokasi: L("Sulawesi Selatan", ["73"]), skema: "tidak_dinyatakan", tahap: "rencana", tahun: 2025,
-    riwayat: [{ tahap: "rencana", tanggal: "2025-02-21", presisi: "hari", catatan: "Bisnis.com: PLN akan segera melelang dua PLTB (60 MW dan 70 MW), dekat PLTB Sidrap I dan II milik BREN.", sumber_id: "s-bisnis-bren" }],
-    peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [],
+  { id: "lel_pltb_sulbagsel_2025", nama: "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW", kategori: "pln", penyelenggara: PLN, teknologi: "bayu", kapasitas_mw: 130, kapasitas_satuan: "MW", lokasi: L("Jeneponto, Sulawesi Selatan", ["73"]), skema: "tidak_dinyatakan", tahap: "ppa", tahun: 2025,
+    riwayat: [{ tahap: "rencana", tanggal: "2025-02-21", presisi: "hari", catatan: "Bisnis.com: PLN akan segera melelang dua PLTB (60 MW dan 70 MW), dekat PLTB Sidrap I dan II milik BREN.", sumber_id: "s-bisnis-bren" },
+      { tahap: "ppa", tanggal: "2026-12-06", presisi: "hari", catatan: "Perjanjian jual beli listrik dua proyek diteken; tanggal mengikuti pemberitaan.", sumber_id: "s-rmol-sulsel" }],
+    peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Nusantara Bayu Jeneponto (Vena Energy dan PLN Nusantara Renewables), 70 MW", org_id: null }, { nama: "PT Indonesia Bayu Jeneponto (Vena Energy dan PLN Indonesia Power Renewables), 60 MW", org_id: null }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [],
     paket: [{ wilayah: "Paket 1", mw: 60 }, { wilayah: "Paket 2", mw: 70 }],
-    sumber_id: "s-bisnis-bren", tingkat_bukti: "media", catatan: "Halaman sumber tidak dapat dibaca langsung; fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi." },
+    sumber_id: "s-rmol-sulsel", tingkat_bukti: "media", catatan: "Dua proyek di Jeneponto dikembangkan bersama Vena Energy. Proses lelang resmi tidak terkonfirmasi." },
 
   { id: "lel_plts7_pemerintah_2026", nama: "Tujuh PLTS pemerintah ditawarkan ke IPP (Purwakarta, Jatiluhur, Cirata, Jatigede, Madura, Gilimanuk, Buleleng)", kategori: "pemerintah", penyelenggara: { nama: "Pemerintah (Kementerian ESDM)", org_id: null }, teknologi: "surya", kapasitas_mw: 4666, kapasitas_satuan: "MWp", lokasi: L("Jawa Barat, Jawa Timur, Bali", ["32", "35", "51"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2026,
     riwayat: [{ tahap: "pengumuman", tanggal: "2026-08-26", presisi: "hari", catatan: "Bila penawaran tidak kompetitif atau swasta tidak berminat, pemerintah membangun lewat Danantara. Tarif, jadwal, dan biaya proyek tidak disebut.", sumber_id: "s-listrik-7plts" }],

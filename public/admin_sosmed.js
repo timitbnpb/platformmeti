@@ -1,6 +1,7 @@
 /* /admin: tab Media sosial. Admin menempel URL kiriman LinkedIn METI (LinkedIn tidak membuka API feed tanpa persetujuan); tampil di /galeri#sosmed. */
 import { t, tanggal } from "/i18n.js";
 import { esc, api, ikon, pesanHtml, galatTeks, hantuHtml, kosongHtml, GalatApi } from "/inti/umum.js";
+import { yakin } from "/admin_umum.js";
 
 export function panelSosmed(el) {
   el.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("tautan", 20)}<h3>${esc(t("adm.so.form"))}</h3></header><div class="jm-adm-isi"><form id="soForm" class="jm-form jm-adm-soform" novalidate>
@@ -24,7 +25,7 @@ export function panelSosmed(el) {
     catch (x) { kabar("galat", x instanceof GalatApi && x.status === 422 ? t("adm.so.salah") : galatTeks(x instanceof GalatApi ? x.kode : "layanan")); }
   });
   el.addEventListener("click", async (e) => {
-    const b = e.target.closest("[data-hapus]"); if (!b) return;
+    const b = e.target.closest("[data-hapus]"); if (!b || !yakin(b)) return;
     try { await api("/api/admin/sosmed-linkedin-hapus", { metode: "POST", badan: { uid: b.dataset.hapus } }); muat(); } catch { kabar("galat", t("adm.so.gagal")); }
   });
   muat();

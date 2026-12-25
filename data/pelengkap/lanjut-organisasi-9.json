@@ -1,0 +1,177 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_0efa719627",
+   "isi": {
+    "situs": "https://en.risen.com/"
+   },
+   "sumber": {
+    "situs": "https://en.risen.com/"
+   }
+  },
+  {
+   "id": "en_5455f1bbf9",
+   "isi": {
+    "tahun_berdiri": 1959
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Pupuk_Indonesia"
+   }
+  },
+  {
+   "id": "en_6352f2452e",
+   "isi": {
+    "situs": "https://www.aesc-group.com"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation"
+   }
+  },
+  {
+   "id": "en_7f548f73fd",
+   "isi": {
+    "tahun_berdiri": 2007
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Bursa_Efek_Indonesia"
+   }
+  },
+  {
+   "id": "en_86c9563cd8",
+   "isi": {
+    "tahun_berdiri": 2022,
+    "lokasi": {
+     "kota": "Kabupaten Tangerang",
+     "provinsi": "Banten"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://katadata.co.id/amp/digital/startup/6311db3d63db7/startup-kendaraan-listrik-indonesia-meraih-pendanaan-rp-67-m",
+    "lokasi": "https://oto.detik.com/motor/d-6444981/target-motor-listrik-made-in-cikupa-bisa-jual-dan-produksi-10-juta-unit"
+   }
+  },
+  {
+   "id": "en_a46cb9a990",
+   "isi": {
+    "lokasi": {
+     "kota": "Olgiate Olona (Italia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://exergyint.com/contact/"
+   }
+  },
+  {
+   "id": "en_e52b2c7f68",
+   "isi": {
+    "tahun_berdiri": 2020
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.hitachienergy.com/company/company-profile/our-story"
+   }
+  },
+  {
+   "id": "en_fc2382eb45",
+   "isi": {
+    "tahun_berdiri": 2021
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.koreaherald.com/article/3428448"
+   }
+  },
+  {
+   "id": "in_163f0208f6",
+   "isi": {
+    "tahun_berdiri": 2017
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Mubadala_Investment_Company"
+   }
+  },
+  {
+   "id": "in_3f774c96af",
+   "isi": {
+    "situs": "https://www.cnooc.com.cn/"
+   },
+   "sumber": {
+    "situs": "https://www.wikidata.org/wiki/Q795354"
+   }
+  },
+  {
+   "id": "in_89f1a09a87",
+   "isi": {
+    "tahun_berdiri": 2011
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.eco-business.com/ms/news/homegrown-solar-firm-sunseap-rides-on-global-energy-revolution/"
+   }
+  },
+  {
+   "id": "p_35f4edb8cc",
+   "isi": {
+    "deskripsi": "Pengembang anggota Asosiasi Energi Surya Indonesia yang tampil dengan nama Leader Energy, kelompok pengembang surya, air, angin, dan baterai di Asia.",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://www.leaderenergy.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-alfa-service-solusi/",
+    "lokasi": "https://aesi.or.id/anggota/pt-alfa-service-solusi/",
+    "situs": "https://aesi.or.id/anggota/pt-alfa-service-solusi/"
+   }
+  },
+  {
+   "id": "p_4fe659b3c7",
+   "isi": {
+    "deskripsi": "Kontraktor rekayasa, pengadaan, dan konstruksi bermerek Shams Energy yang menyediakan pembangkit listrik tenaga surya untuk rumah tangga, industri, dan usaha komersial.",
+    "tahun_berdiri": 2018,
+    "lokasi": {
+     "kota": "Kota Semarang",
+     "provinsi": "Jawa Tengah"
+    },
+    "situs": "https://www.shams.id/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-kusuma-energi-mentari/",
+    "tahun_berdiri": "https://aesi.or.id/anggota/pt-kusuma-energi-mentari/",
+    "lokasi": "https://aesi.or.id/anggota/pt-kusuma-energi-mentari/",
+    "situs": "https://aesi.or.id/anggota/pt-kusuma-energi-mentari/"
+   }
+  },
+  {
+   "id": "p_8d4f51ae1f",
+   "isi": {
+    "deskripsi": "Kontraktor rekayasa, pengadaan, dan konstruksi di Pekanbaru yang lewat unit Prima Solar merancang, membangun, mengurus izin, dan memelihara pembangkit listrik tenaga surya.",
+    "tahun_berdiri": 2019,
+    "lokasi": {
+     "kota": "Pekanbaru",
+     "provinsi": "Riau"
+    },
+    "situs": "https://primasinergi.co.id/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-prima-khatulistiwa-sinergi/",
+    "tahun_berdiri": "https://primasinergi.co.id/",
+    "lokasi": "https://aesi.or.id/anggota/pt-prima-khatulistiwa-sinergi/",
+    "situs": "https://aesi.or.id/anggota/pt-prima-khatulistiwa-sinergi/"
+   }
+  },
+  {
+   "id": "tk_841f573b",
+   "isi": {
+    "deskripsi": "Perusahaan pencahayaan di Jakarta yang merancang, memproduksi, dan memasok kebutuhan lampu proyek, termasuk lampu jalan LED.",
+    "tahun_berdiri": 2018,
+    "situs": "https://ublix.co.id/"
+   },
+   "sumber": {
+    "deskripsi": "https://ublix.co.id/about-us/company-profile/",
+    "tahun_berdiri": "https://ublix.co.id/about-us/company-profile/",
+    "situs": "https://ublix.co.id/about-us/company-profile/"
+   }
+  }
+ ]
+}

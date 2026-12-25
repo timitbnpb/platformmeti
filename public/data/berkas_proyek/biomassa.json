@@ -1,0 +1,743 @@
+{
+ "id": "biomassa",
+ "nama": {
+  "id": "Listrik dari limbah pertanian",
+  "en": "Power from farm residues",
+  "zh": "农业废弃物发电"
+ },
+ "ringkas": {
+  "id": "Pembangkit biomassa kecil berbahan sekam dan sisa panen yang menjual listrik ke jaringan. Kelayakannya ditentukan pasokan bahan yang pasti, harga di tingkat pemasok, jarak angkut, dan pengelolaan abu serta asap.",
+  "en": "A small biomass plant burning rice husk and crop residues and selling power to the grid. Viability depends on firm feedstock supply, supplier prices, haul distance and control of ash and smoke.",
+  "zh": "以稻壳和作物残余为燃料并向电网售电的小型生物质电站。可行性取决于原料供应是否稳定、供应价格、运距以及灰渣和烟气管理。"
+ },
+ "ikon": "bioenergi",
+ "teknologi": [
+  "bioenergi"
+ ],
+ "alat": "biomassa",
+ "isian": {
+  "prov": "73",
+  "bahan": "sekam_padi",
+  "pasokan": 40000,
+  "jarak": 40,
+  "daya_mw": 3
+ },
+ "kata": [
+  "biomassa",
+  "biomass",
+  "sekam padi",
+  "rice husk",
+  "limbah pertanian",
+  "crop residue",
+  "pltbm",
+  "cofiring"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Sisa panen yang dibakar di lahan",
+    "en": "Crop residue burned in the field",
+    "zh": "田间焚烧的作物残余"
+   },
+   "isi": {
+    "id": "Satu kajian memperkirakan 45 juta ton sisa tanaman dibakar terbuka di Indonesia setiap tahun, melepas gas rumah kaca dan polutan beracun. Sebagian bahan itu bisa dikumpulkan sebagai bahan bakar bila ada pembeli tetap dan angkutannya terjangkau.",
+    "en": "One study estimates that 45 million tonnes of crop residue are burned in the open in Indonesia each year, releasing greenhouse gases and toxic pollutants. Part of it could be collected as fuel if there is a steady buyer and haulage is affordable.",
+    "zh": "一项研究估计印尼每年露天焚烧作物残余4500万吨，释放温室气体和有毒污染物。若有稳定买家且运费可承受，其中一部分可收集作燃料。"
+   },
+   "sumber": [
+    {
+     "nama": "FAO AGRIS: Andini dkk., pembakaran terbuka sisa panen di Indonesia",
+     "url": "https://agris.fao.org/search/en/records/64745bbe542a3f9f03b4e4dd",
+     "tanggal": "2018"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Potensi bioenergi besar, pemakaiannya masih kecil",
+    "en": "Large bioenergy potential, small use",
+    "zh": "生物质潜力大而利用少"
+   },
+   "isi": {
+    "id": "Kementerian ESDM menyebut potensi biomassa Indonesia setara 56,97 GW listrik, sedangkan kapasitas pembangkit bioenergi pada akhir 2025 tercatat 3.184,6 MW. Potensi itu angka teoretis; tiap lokasi tetap harus menghitung sisa bahan yang belum dipakai.",
+    "en": "The energy ministry puts Indonesia's biomass potential at the equivalent of 56.97 GW of power, while bioenergy plant capacity stood at 3,184.6 MW at the end of 2025. The potential is theoretical; each site still has to count what is left unused.",
+    "zh": "能矿部称印尼生物质潜力相当于56.97 GW电力，而2025年底生物质发电装机为3184.6 MW。潜力是理论值，每个场址仍须核算尚未利用的原料。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: potensi biomassa setara 56,97 GW",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/potensi-biomassa-menjanjikan-indonesia-prediksi-hasilkan-listrik-setara-5697-gw",
+     "tanggal": "2023-10-05"
+    },
+    {
+     "nama": "Ditjen EBTKE: Laporan Kinerja 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Residu yang benar-benar tersisa terbatas",
+    "en": "The truly spare residue is limited",
+    "zh": "真正富余的残余有限"
+   },
+   "isi": {
+    "id": "Kajian University of Maryland menemukan kurang dari sepertiga residu biomassa masih tersedia setelah dikurangi pemakaian lain seperti pupuk dan bahan bakar pabrik. Proyek kecil yang mengikat pemasok sekitar lebih aman daripada rencana yang mengandaikan seluruh sisa panen bisa dibeli.",
+    "en": "A University of Maryland study found that less than a third of biomass residue remains available once other uses such as fertiliser and mill fuel are counted. A small plant tied to nearby suppliers is safer than a plan that assumes all residue can be bought.",
+    "zh": "马里兰大学研究发现，扣除肥料和工厂燃料等用途后，可用的生物质残余不到三分之一。绑定周边供应商的小项目比假定能买到全部残余的计划更稳妥。"
+   },
+   "sumber": [
+    {
+     "nama": "Center for Global Sustainability, University of Maryland: co-firing biomassa di Indonesia",
+     "url": "https://cgs.umd.edu/sites/default/files/2024-02/CGS-PB2024-CofiringWEBREADY_021624.pdf",
+     "tanggal": "2024-02"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Boiler dan turbin uap",
+    "en": "Boiler and steam turbine",
+    "zh": "锅炉加汽轮机"
+   },
+   "isi": {
+    "id": "Sisa panen dibakar di boiler dan uapnya memutar turbin. Sekam banyak abunya, jadi jenis tungku, penangkap debu, dan tempat abu dipilih dari hasil uji contoh bahan.",
+    "en": "Residue is burned in a boiler and the steam drives a turbine. Husk is ash-rich, so furnace type, dust capture and ash storage are chosen from tests on fuel samples.",
+    "zh": "残余在锅炉中燃烧，蒸汽驱动汽轮机。稻壳灰分高，炉型、除尘和灰库应依据燃料样品测试选定。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Sentra penggilingan yang pasokannya terkumpul",
+    "en": "Milling centres where supply is already gathered",
+    "zh": "原料已集中的碾米产区"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Campur biomassa di PLTU yang sudah ada",
+    "en": "Co-firing at existing coal plants",
+    "zh": "在现有煤电厂掺烧"
+   },
+   "isi": {
+    "id": "Biomassa menggantikan sebagian batubara tanpa membangun pembangkit baru, diatur Permen ESDM 12/2023. CREA menilai menaikkan porsinya terhambat pasokan dan operasi, dan hampir tidak mengurangi polutan udara.",
+    "en": "Biomass replaces some coal without building a new plant, under MEMR Regulation 12/2023. CREA finds that raising the share is held back by supply and operations and barely reduces air pollutants.",
+    "zh": "生物质替代部分煤炭而无须新建电厂，由能矿部2023年第12号条例规范。CREA认为提高掺烧比例受供应和运行制约，且几乎不减少空气污染物。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pemasok residu dekat PLTU",
+    "en": "Residue suppliers near a coal plant",
+    "zh": "靠近煤电厂的残余供应商"
+   },
+   "sumber": [
+    {
+     "nama": "Permen ESDM 12/2023 tentang biomassa sebagai campuran bahan bakar PLTU",
+     "url": "https://peraturan.bpk.go.id/Details/291410/permen-esdm-no-12-tahun-2023",
+     "tanggal": "2023-11-27"
+    },
+    {
+     "nama": "CREA: Biomass co-firing in Indonesia",
+     "url": "https://energyandcleanair.org/wp/wp-content/uploads/2025/05/EN-IDN-Biomass-co-firing-in-Indonesia.pdf",
+     "tanggal": "2025-05"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Gasifikasi skala desa",
+    "en": "Village-scale gasification",
+    "zh": "村级气化"
+   },
+   "isi": {
+    "id": "Sekam diubah menjadi gas untuk menggerakkan mesin. Tar yang lolos dari pembersih gas dapat mengotori mesin, jadi perlu uji jalan panjang dan teknisi setempat sebelum diperbanyak.",
+    "en": "Husk is turned into gas that runs an engine. Tar that passes the cleaning system can foul the engine, so long test runs and local technicians are needed before scaling.",
+    "zh": "稻壳转化为燃气驱动发动机。通过净化系统的焦油会污染发动机，推广前需长时间试运行和本地技师。"
+   },
+   "matang": "demonstrasi",
+   "cocok": {
+    "id": "Penggilingan kecil yang jauh dari jaringan kuat",
+    "en": "Small mills far from a strong grid",
+    "zh": "远离坚强电网的小型碾米厂"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Pelet dan briket residu",
+    "en": "Residue pellets and briquettes",
+    "zh": "残余制粒与压块"
+   },
+   "isi": {
+    "id": "Pemadatan membuat bahan lebih ringkas untuk disimpan dan diangkut, dengan tambahan listrik dan biaya pengolahan. Hitung selisihnya terhadap membakar bahan mentah di dekat sumber.",
+    "en": "Densifying makes fuel easier to store and haul, at the cost of extra power and processing. Compare that with burning raw residue close to its source.",
+    "zh": "压实后便于储运，但增加电耗和加工费用。应与在产地附近直接燃烧原料作比较。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pemasok tersebar atau pemakai panas industri",
+    "en": "Scattered suppliers or industrial heat users",
+    "zh": "分散供应或工业用热户"
+   },
+   "sumber": []
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa sekam dan jerami yang benar-benar tersisa tiap bulan di radius angkut",
+    "en": "How much husk and straw is truly spare each month within hauling range",
+    "zh": "运距内每月实际富余多少稻壳和秸秆"
+   },
+   "isi": {
+    "id": "Pasokan musiman menentukan ukuran pembangkit. Uji dengan mencatat penimbangan di penggilingan dan petani selama satu tahun penuh.",
+    "en": "Seasonal supply sets the plant size. Test with weighing records at mills and farms over a full year.",
+    "zh": "季节性供应决定电站规模。用碾米厂和农户全年过磅记录检验。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah pengambilan jerami menurunkan hara tanah",
+    "en": "Does removing straw deplete soil nutrients",
+    "zh": "移走秸秆是否降低土壤养分"
+   },
+   "isi": {
+    "id": "Jerami yang diangkut tidak lagi kembali ke sawah. Bandingkan petak dengan beberapa porsi pengambilan, ukur hara dan hasil panen beberapa musim.",
+    "en": "Straw hauled away no longer returns to the field. Compare plots with different removal shares and measure nutrients and yield over several seasons.",
+    "zh": "运走的秸秆不再还田。比较不同移除比例的田块，连续多季测量养分和产量。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bisakah abu sekam dipakai sebagai bahan bangunan atau pembenah tanah",
+    "en": "Can husk ash be used in building materials or soil amendment",
+    "zh": "稻壳灰能否用于建材或土壤改良"
+   },
+   "isi": {
+    "id": "Abu yang laku mengurangi biaya buang. Uji mutu dan kandungan abu di laboratorium, lalu cari pembeli sebelum memasukkannya ke pendapatan.",
+    "en": "Saleable ash cuts disposal cost. Test ash quality and content in a laboratory and find a buyer before counting it as revenue.",
+    "zh": "能卖出的灰可降低处置成本。先做实验室成分检测并找到买家，再计入收入。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pola kontrak apa yang membuat pemasok tetap mengirim saat harga pasar naik",
+    "en": "Which contract keeps suppliers delivering when market prices rise",
+    "zh": "何种合同能在市价上涨时保证供货"
+   },
+   "isi": {
+    "id": "Pembangkit berhenti bila bahan dijual ke pihak lain. Bandingkan kontrak harga tetap, harga berindeks, dan kepemilikan bersama koperasi pada beberapa kelompok pemasok.",
+    "en": "The plant stops if fuel is sold elsewhere. Compare fixed-price, indexed and cooperative co-ownership contracts across supplier groups.",
+    "zh": "原料转售他处电站就停机。在不同供应群体中比较固定价、指数价和合作社共有合同。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Pembelian listrik oleh PLN",
+    "en": "Power purchase by PLN",
+    "zh": "PLN购电"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 menetapkan harga patokan tertinggi atau harga kesepakatan untuk PLTBm dan dalam pengadaannya mensyaratkan pengembang punya pasokan bahan bakar yang cukup selama masa perjanjian jual beli listrik.",
+    "en": "Presidential Regulation 112/2022 sets a ceiling or negotiated price for biomass plants and in procurement requires the developer to hold enough fuel supply for the whole power purchase agreement.",
+    "zh": "总统条例112/2022为生物质电站规定最高基准价或协议价，并在采购中要求开发商在整个购电协议期内有足够燃料供应。"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 tentang energi terbarukan untuk penyediaan listrik",
+     "url": "https://jdih.kemenkeu.go.id/api/download/7332a343-0623-4d26-80f2-9d8f62a5c2ba/2022perpres112.pdf",
+     "tanggal": "2022-09-13"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "judul": {
+    "id": "Rencana listrik PLN",
+    "en": "PLN's electricity plan",
+    "zh": "PLN电力规划"
+   },
+   "isi": {
+    "id": "RUPTL 2025-2034 memuat tambahan 0,9 GW bioenergi. Lokasi dan kapasitas dicocokkan dengan rencana itu sebelum membayar studi rinci.",
+    "en": "The 2025-2034 RUPTL adds 0.9 GW of bioenergy. Check site and capacity against it before paying for detailed studies.",
+    "zh": "2025-2034年RUPTL新增生物质能0.9 GW。支付详细研究费用前先对照场址和容量。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: pengumuman RUPTL PLN 2025-2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "href": "/kebijakan"
+  },
+  {
+   "judul": {
+    "id": "Sambungan ke jaringan distribusi",
+    "en": "Distribution grid connection",
+    "zh": "配电网接入"
+   },
+   "isi": {
+    "id": "Studi sambungan memeriksa sisa kapasitas penyulang dan gardu serta proteksi. Pekerjaan bertegangan dikerjakan orang bersertifikat.",
+    "en": "The connection study checks spare feeder and substation capacity and protection. Live electrical work is done by certified people.",
+    "zh": "接入研究核查馈线和变电站余量及保护配置。带电作业由持证人员完成。"
+   },
+   "sumber": [],
+   "href": "/jaringan"
+  },
+  {
+   "judul": {
+    "id": "Kandungan lokal",
+    "en": "Local content",
+    "zh": "本地成分"
+   },
+   "isi": {
+    "id": "Laporan kinerja Ditjen EBTKE mencatat batas minimum gabungan TKDN barang dan jasa PLTBm sebesar 21% menurut Kepmen ESDM 191/2024. Masukkan syarat ini ke dokumen pengadaan.",
+    "en": "The directorate's performance report records a combined minimum local content of 21% for biomass plants under MEMR Decree 191/2024. Put it into procurement documents.",
+    "zh": "该司绩效报告记载，按能矿部2024年第191号决定，生物质电站货物与服务综合本地成分下限为21%。应写入采购文件。"
+   },
+   "sumber": [
+    {
+     "nama": "Ditjen EBTKE: Laporan Kinerja 2025",
+     "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/regulasi"
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Petani dan penggilingan padi",
+    "en": "Farmers and rice mills",
+    "zh": "农户与碾米厂"
+   },
+   "bayar": {
+    "id": "Tenaga memilah dan menyimpan, serta hilangnya sekam atau jerami yang tadinya dipakai sendiri.",
+    "en": "Labour to sort and store, and loss of husk or straw they used themselves.",
+    "zh": "分拣储存的劳力，以及原本自用稻壳或秸秆的损失。"
+   },
+   "dapat": {
+    "id": "Penghasilan dari bahan yang sebelumnya dibuang atau dibakar.",
+    "en": "Income from material previously dumped or burned.",
+    "zh": "原先丢弃或焚烧的物料带来收入。"
+   },
+   "jaga": {
+    "id": "Kontrak tertulis, timbangan yang bisa diperiksa, dan pembayaran tepat waktu.",
+    "en": "Written contracts, checkable scales and on-time payment.",
+    "zh": "书面合同、可核查的磅秤和按时付款。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemakai residu saat ini",
+    "en": "Current users of residue",
+    "zh": "现有残余使用者"
+   },
+   "bayar": {
+    "id": "Peternak, pembuat bata, dan industri kecil bisa membayar lebih mahal.",
+    "en": "Livestock keepers, brickmakers and small industry may pay more.",
+    "zh": "养殖户、砖窑和小企业可能付更高价格。"
+   },
+   "dapat": {
+    "id": "Tidak ada manfaat langsung.",
+    "en": "No direct benefit.",
+    "zh": "没有直接收益。"
+   },
+   "jaga": {
+    "id": "Data pemakaian lama sebelum membeli dan batas volume pembelian.",
+    "en": "Record existing uses before buying and cap purchase volume.",
+    "zh": "采购前记录既有用途并限定收购量。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Warga sekitar pembangkit",
+    "en": "Residents near the plant",
+    "zh": "电站周边居民"
+   },
+   "bayar": {
+    "id": "Asap, debu abu, bising, dan lalu lintas truk.",
+    "en": "Smoke, ash dust, noise and truck traffic.",
+    "zh": "烟气、灰尘、噪声和卡车交通。"
+   },
+   "dapat": {
+    "id": "Lapangan kerja dan berkurangnya pembakaran lahan.",
+    "en": "Jobs and less field burning.",
+    "zh": "就业机会和更少的田间焚烧。"
+   },
+   "jaga": {
+    "id": "Penangkap debu, pengukuran emisi yang diumumkan, jam angkut, dan saluran pengaduan.",
+    "en": "Dust capture, published emission readings, haul hours and a complaints channel.",
+    "zh": "除尘装置、公开排放监测、限定运输时段和投诉渠道。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pekerja pengumpul dan operator",
+    "en": "Collectors and operators",
+    "zh": "收集工与操作员"
+   },
+   "bayar": {
+    "id": "Risiko kebakaran tumpukan bahan, debu, boiler bertekanan.",
+    "en": "Risk of fuel pile fire, dust and pressurised boilers.",
+    "zh": "料堆起火、粉尘和承压锅炉的风险。"
+   },
+   "dapat": {
+    "id": "Upah dan pelatihan.",
+    "en": "Wages and training.",
+    "zh": "工资和培训。"
+   },
+   "jaga": {
+    "id": "Operator boiler bersertifikat, alat pelindung, dan jaminan sosial.",
+    "en": "Certified boiler operators, protective gear and social insurance.",
+    "zh": "持证锅炉工、防护用品和社会保险。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pelanggan",
+    "en": "PLN and customers",
+    "zh": "PLN与用户"
+   },
+   "bayar": {
+    "id": "Harga beli listrik dan biaya sambungan.",
+    "en": "The power price and connection cost.",
+    "zh": "购电价格和接入费用。"
+   },
+   "dapat": {
+    "id": "Daya yang bisa diatur dan dekat beban desa.",
+    "en": "Dispatchable power close to rural load.",
+    "zh": "靠近农村负荷的可调电力。"
+   },
+   "jaga": {
+    "id": "Harga mengacu aturan dan keandalan dipantau.",
+    "en": "Price follows the rules and reliability is monitored.",
+    "zh": "价格依规，可靠性受监测。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemerintah daerah",
+    "en": "Local government",
+    "zh": "地方政府"
+   },
+   "bayar": {
+    "id": "Jalan angkut dan pengawasan lingkungan.",
+    "en": "Haul roads and environmental oversight.",
+    "zh": "运输道路和环境监管。"
+   },
+   "dapat": {
+    "id": "Kegiatan ekonomi desa dan bauran energi daerah.",
+    "en": "Rural economic activity and a greener regional mix.",
+    "zh": "农村经济活动和更清洁的地区能源结构。"
+   },
+   "jaga": {
+    "id": "Izin lingkungan yang terbuka dan hasil pantauan diumumkan.",
+    "en": "Open environmental permits and published monitoring.",
+    "zh": "公开环评许可并公布监测结果。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Koperasi pemasok dan pengelola pembangkit",
+    "en": "Supplier cooperative with the plant operator",
+    "zh": "供应合作社与电站运营方"
+   },
+   "isi": {
+    "id": "Pemasok dihimpun dalam satu koperasi agar volume, mutu, dan harga disepakati bersama dan petani kecil punya daya tawar.",
+    "en": "Suppliers join one cooperative so volume, quality and price are agreed together and smallholders gain bargaining power.",
+    "zh": "供应商组成合作社，共同议定数量、质量和价格，使小农有议价能力。"
+   },
+   "peran": {
+    "id": "Koperasi mengumpulkan; operator menimbang, membayar, dan membangkitkan.",
+    "en": "The cooperative collects; the operator weighs, pays and generates.",
+    "zh": "合作社负责收集，运营方负责过磅、付款和发电。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Pasokan ke PLTU terdekat sebagai pasar awal",
+    "en": "Supplying a nearby coal plant as a first market",
+    "zh": "先向附近煤电厂供料"
+   },
+   "isi": {
+    "id": "Sebelum membangun pembangkit sendiri, jaringan pemasok bisa diuji lewat pasokan cofiring. Harga batubara untuk PLN dibatasi USD 70 per ton, sehingga biomassa mahal sulit masuk.",
+    "en": "Before building its own plant, the supply network can be tested through co-firing supply. Coal for PLN is capped at USD 70 a tonne, so costly biomass struggles to compete.",
+    "zh": "自建电站前可通过掺烧供料检验供应网络。PLN用煤价格上限为每吨70美元，高价生物质难以进入。"
+   },
+   "peran": {
+    "id": "Koperasi atau badan usaha desa memasok; PLN menetapkan mutu dan kontrak.",
+    "en": "A cooperative or village enterprise supplies; PLN sets quality and contracts.",
+    "zh": "合作社或村企供料，PLN规定质量与合同。"
+   },
+   "sumber": [
+    {
+     "nama": "Permen ESDM 12/2023 tentang biomassa sebagai campuran bahan bakar PLTU",
+     "url": "https://peraturan.bpk.go.id/Details/291410/permen-esdm-no-12-tahun-2023",
+     "tanggal": "2023-11-27"
+    },
+    {
+     "nama": "CREA: Biomass co-firing in Indonesia",
+     "url": "https://energyandcleanair.org/wp/wp-content/uploads/2025/05/EN-IDN-Biomass-co-firing-in-Indonesia.pdf",
+     "tanggal": "2025-05"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kampus untuk uji bahan dan abu",
+    "en": "University testing of fuel and ash",
+    "zh": "高校检测燃料与灰渣"
+   },
+   "isi": {
+    "id": "Nilai kalor, kadar air, dan sifat abu diuji sebelum boiler dipesan, lalu dipantau tiap musim.",
+    "en": "Heating value, moisture and ash behaviour are tested before the boiler is ordered and monitored each season.",
+    "zh": "订购锅炉前检测热值、水分和灰特性，并逐季监测。"
+   },
+   "peran": {
+    "id": "Kampus menguji; pengembang memberi contoh dan membuka data.",
+    "en": "The university tests; the developer provides samples and shares data.",
+    "zh": "高校检测，开发商提供样品并公开数据。"
+   },
+   "sumber": []
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Survei pasokan",
+    "en": "Supply survey",
+    "zh": "原料调查"
+   },
+   "isi": {
+    "id": "Timbang residu, catat pemakaian lain, dan petakan jalan angkut selama satu musim tanam penuh atau lebih.",
+    "en": "Weigh residue, record other uses and map haul roads over at least one full crop season.",
+    "zh": "称量残余、记录其他用途并绘制运输路线，至少覆盖一个完整作物季。"
+   },
+   "syarat": {
+    "id": "Pasokan terikat cukup untuk ukuran pembangkit, dengan cadangan untuk musim paceklik.",
+    "en": "Committed supply covers the plant size with a margin for the lean season.",
+    "zh": "签约供应满足装机并为淡季留有余量。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Studi kelayakan dan izin",
+    "en": "Feasibility study and permits",
+    "zh": "可行性研究与许可"
+   },
+   "isi": {
+    "id": "Uji bahan bakar, studi sambungan, persetujuan lingkungan, dan pembicaraan harga dengan PLN.",
+    "en": "Fuel tests, grid study, environmental approval and price talks with PLN.",
+    "zh": "燃料测试、接入研究、环评审批以及与PLN议价。"
+   },
+   "syarat": {
+    "id": "Harga listrik menutup biaya dengan harga bahan di skenario mahal.",
+    "en": "The power price covers cost even with expensive fuel.",
+    "zh": "即使按高燃料价，电价仍能覆盖成本。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bangun dan uji operasi",
+    "en": "Build and commission",
+    "zh": "建设与调试"
+   },
+   "isi": {
+    "id": "Konstruksi, pelatihan operator bersertifikat, dan uji jalan dengan bahan musim hujan dan kemarau.",
+    "en": "Construction, training of certified operators and trial runs on wet and dry season fuel.",
+    "zh": "建设、培训持证操作员，并用雨季和旱季燃料试运行。"
+   },
+   "syarat": {
+    "id": "Emisi memenuhi baku mutu dan jam operasi mendekati rencana.",
+    "en": "Emissions meet standards and running hours approach plan.",
+    "zh": "排放达标且运行小时接近计划。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi dan perluasan",
+    "en": "Operation and expansion",
+    "zh": "运行与扩建"
+   },
+   "isi": {
+    "id": "Laporkan produksi, pasokan, dan keluhan; tambah kapasitas hanya bila residu memang masih tersisa.",
+    "en": "Report output, supply and complaints; expand only if spare residue really exists.",
+    "zh": "报告发电量、供料和投诉，只有确有富余残余时才扩建。"
+   },
+   "syarat": {
+    "id": "Satu tahun operasi dengan data pasokan yang diperiksa pihak lain.",
+    "en": "One year of operation with independently checked supply data.",
+    "zh": "运行满一年且供应数据经第三方核查。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Pasokan putus atau harga bahan naik",
+    "en": "Supply breaks or fuel price rises",
+    "zh": "断供或原料涨价"
+   },
+   "isi": {
+    "id": "Kontrak beberapa pemasok, gudang cadangan, dan boiler yang menerima lebih dari satu jenis residu.",
+    "en": "Contract several suppliers, keep a reserve store and specify a boiler that accepts more than one residue.",
+    "zh": "与多家供应商签约、设储备仓，并选用可烧多种残余的锅炉。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kebakaran tumpukan bahan dan abu panas",
+    "en": "Fires in fuel piles and hot ash",
+    "zh": "料堆和热灰起火"
+   },
+   "isi": {
+    "id": "Batasi tinggi dan lama simpan, pantau suhu tumpukan, sediakan air pemadam, dan latih petugas.",
+    "en": "Limit pile height and storage time, monitor pile temperature, keep fire water and train staff.",
+    "zh": "限制堆高和存放时间、监测温度、配备消防水并培训人员。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Permintaan bahan mendorong pembukaan lahan",
+    "en": "Fuel demand drives land clearing",
+    "zh": "燃料需求推动毁林开垦"
+   },
+   "isi": {
+    "id": "Batasi bahan pada residu yang asalnya tercatat; tolak kayu dari pembukaan hutan.",
+    "en": "Limit fuel to residue of recorded origin and refuse wood from forest clearing.",
+    "zh": "仅用来源可查的残余，拒收毁林木材。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kerak dan korosi boiler",
+    "en": "Boiler slagging and corrosion",
+    "zh": "锅炉结渣与腐蚀"
+   },
+   "isi": {
+    "id": "Uji abu sebelum memilih tungku, jadwalkan pembersihan, dan sisihkan anggaran perawatan.",
+    "en": "Test ash before choosing the furnace, schedule cleaning and budget maintenance.",
+    "zh": "选炉前测灰、安排清灰并预留维护资金。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Listrik terkirim",
+    "en": "Power delivered",
+    "zh": "上网电量"
+   },
+   "satuan": {
+    "id": "MWh per bulan",
+    "en": "MWh per month",
+    "zh": "每月MWh"
+   },
+   "cara": {
+    "id": "Meter transaksi dengan PLN, dibaca bulanan.",
+    "en": "Revenue meter with PLN, read monthly.",
+    "zh": "与PLN结算电表，按月抄读。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Residu dipakai menurut asal",
+    "en": "Residue used by origin",
+    "zh": "按来源的残余用量"
+   },
+   "satuan": {
+    "id": "ton per bulan",
+    "en": "tonnes per month",
+    "zh": "每月吨"
+   },
+   "cara": {
+    "id": "Timbangan masuk dengan nama pemasok dan kadar air tiap kiriman.",
+    "en": "Gate weighbridge with supplier name and moisture per load.",
+    "zh": "进厂过磅，逐车记录供应商和水分。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Uang yang dibayar ke pemasok",
+    "en": "Money paid to suppliers",
+    "zh": "付给供应商的金额"
+   },
+   "satuan": {
+    "id": "Rp per bulan",
+    "en": "Rp per month",
+    "zh": "每月印尼盾"
+   },
+   "cara": {
+    "id": "Bukti bayar direkap bulanan dan bisa diperiksa koperasi.",
+    "en": "Payment records summarised monthly and open to the cooperative.",
+    "zh": "按月汇总付款凭证，合作社可查。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Debu dan gas buang",
+    "en": "Dust and flue gas",
+    "zh": "烟尘与废气"
+   },
+   "satuan": {
+    "id": "mg/Nm3",
+    "en": "mg/Nm3",
+    "zh": "mg/Nm3"
+   },
+   "cara": {
+    "id": "Uji cerobong berkala oleh laboratorium terakreditasi, hasilnya diumumkan.",
+    "en": "Periodic stack tests by an accredited laboratory, results published.",
+    "zh": "由认可实验室定期做烟道检测并公布结果。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Jam operasi",
+    "en": "Running hours",
+    "zh": "运行小时"
+   },
+   "satuan": {
+    "id": "jam per tahun",
+    "en": "hours per year",
+    "zh": "每年小时"
+   },
+   "cara": {
+    "id": "Catatan operator dengan sebab setiap henti, direkap bulanan.",
+    "en": "Operator log with the cause of each stop, summarised monthly.",
+    "zh": "操作日志记录每次停机原因，按月汇总。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 5,
+  "kerja": 20,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 17000,
+  "sampah": 0,
+  "lahan": 3,
+  "capex": 142176657042,
+  "opex": 11263278162,
+  "ganti": 0,
+  "ganti_tahun": 0,
+  "umur": 25
+ },
+ "sroi_ket": {
+  "id": "Contoh: 3 MW berbahan sekam padi di Sulawesi Selatan, pasokan 40.000 ton setahun dalam 40 km; menurut alat yang terpakai sekitar 17.600 ton. Biaya bangun dan operasi dari alat hitung biomassa dengan isian yang sama. Emisi diambil di bawah hasil alat karena angkutan truk belum dikurangkan. 5 usaha pengumpul, 20 orang kerja setahun penuh, dan 3 ha lahan adalah contoh, ganti dengan hasil survei. Rumah penerima, BBM, waktu, sakit, dan sampah diisi nol karena listrik masuk jaringan dan manfaat kesehatan belum terukur.",
+  "en": "Example: 3 MW on rice husk in South Sulawesi with 40,000 tonnes a year within 40 km, of which the calculator uses about 17,600 tonnes. Build and operating costs come from the biomass calculator with the same inputs. Emissions are set below the calculator result because truck haulage is not deducted. 5 collector businesses, 20 full-year jobs and 3 ha of land are examples; replace with survey results. Households, fuel, time, illness and waste are zero because power goes to the grid and health gains are unmeasured.",
+  "zh": "示例：南苏拉威西3 MW稻壳电站，40公里内年供料4万吨，计算器显示实际用量约1.76万吨。建设和运营费用来自生物质计算器的同一组参数。排放取值低于计算器结果，因为未扣除卡车运输。5家收集企业、20个全年岗位和3公顷土地均为示例，应换成调查结果。因电力并网且健康效益未测量，受益户、燃油、时间、疾病和垃圾填零。"
+ }
+}

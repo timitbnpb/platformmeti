@@ -1,0 +1,1777 @@
+{
+ "pembanding": [
+  {
+   "negara": {
+    "id": "Tiongkok",
+    "en": "China"
+   },
+   "iso2": "cn",
+   "program": {
+    "id": "Insinerasi sampah kota skala besar",
+    "en": "Large-scale municipal waste incineration"
+   },
+   "mulai": {
+    "id": "Pabrik pertama di Shenzhen 1988; meluas sejak 2001, dipercepat 2011 sampai 2020.",
+    "en": "First plant in Shenzhen in 1988; expansion from 2001, accelerated 2011 to 2020."
+   },
+   "hasil": {
+    "id": "Akhir 2025 ada 1.146 pabrik beroperasi. Kapasitas 1,158 juta ton per hari pada 2024, jauh di atas target 800 ribu ton untuk 2025.",
+    "en": "At end-2025 there were 1,146 operating plants. Capacity was 1.158 million tonnes per day in 2024, far above the 800,000 tonne target for 2025."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas insinerasi",
+      "en": "Incineration capacity"
+     },
+     "nilai": 1158000,
+     "satuan": {
+      "id": "ton per hari",
+      "en": "tonnes per day"
+     },
+     "tahun": 2024,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Kapasitas pembangkit dari sampah",
+      "en": "Waste-to-power installed capacity"
+     },
+     "nilai": 27.38,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "tahun": 2024,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Listrik dari sampah",
+      "en": "Electricity from waste"
+     },
+     "nilai": 145.3,
+     "satuan": {
+      "id": "TWh",
+      "en": "TWh"
+     },
+     "tahun": 2024,
+     "sumber": "b2"
+    },
+    {
+     "label": {
+      "id": "Tungku insinerator menganggur lebih dari enam bulan (sekitar 5 persen dari 2.138)",
+      "en": "Incinerators idle for more than six months (about 5 percent of 2,138)"
+     },
+     "nilai": 107,
+     "satuan": {
+      "id": "tungku insinerator",
+      "en": "incinerators"
+     },
+     "tahun": 2024,
+     "sumber": "b4"
+    }
+   ],
+   "deret": [
+    [
+     2020,
+     619
+    ],
+    [
+     2021,
+     840
+    ],
+    [
+     2022,
+     961
+    ],
+    [
+     2023,
+     1045
+    ],
+    [
+     2024,
+     1129
+    ],
+    [
+     2025,
+     1146
+    ]
+   ],
+   "deret_satuan": {
+    "id": "pabrik insinerasi (kota dan kabupaten)",
+    "en": "incineration plants (cities and counties)"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Listrik sampah digolongkan sebagai biomassa sehingga mendapat subsidi tarif",
+     "en": "Waste power classed as biomass, making it eligible for tariff subsidy"
+    },
+    {
+     "id": "Sejak 2020 wajib membuka data emisi; subsidi dipotong bila melanggar",
+     "en": "Since 2020 emission data must be disclosed; subsidy is cut for violations"
+    },
+    {
+     "id": "Subsidi pusat dikurangi bertahap dan pada 2021 sebagian dialihkan lewat lelang; pabrik tersambung sejak 2023 tidak lagi mendapat subsidi pusat",
+     "en": "Central subsidy phased down, partly auctioned from 2021; plants connected from 2023 receive none"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Industri dan peralatan dalam negeri terbentuk; porsi sampah kota yang dibakar naik dari 45 persen (2018) ke 79 persen (2024).",
+    "en": "A domestic industry and equipment base formed; the share of urban waste incinerated rose from 45 percent (2018) to 79 percent (2024)."
+   },
+   "yang_gagal": {
+    "id": "Kapasitas berlebih di kota dan kurang di kabupaten; sebagian pabrik kekurangan sampah dan menggali sampah lama; pendapatan tertekan karena subsidi dan bayaran daerah tersendat.",
+    "en": "Surplus capacity in cities and shortage in counties; some plants lack waste and mine old landfill; revenue is squeezed by ending subsidies and late local payments."
+   },
+   "pelajaran": {
+    "id": "Ukur sampah yang benar-benar terkumpul sebelum menetapkan kapasitas, dan kaitkan pembayaran listrik dengan kepatuhan emisi yang datanya terbuka.",
+    "en": "Measure waste actually collected before sizing plants, and tie power payments to disclosed emission compliance."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Jepang",
+    "en": "Japan"
+   },
+   "iso2": "jp",
+   "program": {
+    "id": "Insinerasi kota sebagai cara utama pengurangan volume",
+    "en": "Municipal incineration as the main volume reduction route"
+   },
+   "mulai": {
+    "id": "Insinerasi telah lama menjadi tulang punggung; data di sini tahun fiskal 2015 sampai 2024.",
+    "en": "Incineration has long been the backbone; data here cover fiscal 2015 to 2024."
+   },
+   "hasil": {
+    "id": "Tahun fiskal 2024: 991 fasilitas bakar, hanya 415 yang menghasilkan listrik, efisiensi listrik rata-rata 14,62 persen. Jumlah fasilitas turun.",
+    "en": "Fiscal 2024: 991 incinerators, only 415 generating power, average electrical efficiency 14.62 percent. The number of facilities is falling."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Fasilitas insinerasi",
+      "en": "Incineration facilities"
+     },
+     "nilai": 991,
+     "satuan": {
+      "id": "fasilitas",
+      "en": "facilities"
+     },
+     "tahun": 2024,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Listrik yang dibangkitkan",
+      "en": "Electricity generated"
+     },
+     "nilai": 10448,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "tahun": 2024,
+     "sumber": "b7"
+    },
+    {
+     "label": {
+      "id": "Efisiensi listrik rata-rata",
+      "en": "Average electrical efficiency"
+     },
+     "nilai": 14.62,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2024,
+     "sumber": "b8"
+    },
+    {
+     "label": {
+      "id": "Penimbunan langsung",
+      "en": "Direct landfilling"
+     },
+     "nilai": 0.8,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2024,
+     "sumber": "b7"
+    }
+   ],
+   "deret": [
+    [
+     2015,
+     241
+    ],
+    [
+     2016,
+     260
+    ],
+    [
+     2017,
+     273
+    ],
+    [
+     2018,
+     284
+    ],
+    [
+     2019,
+     292
+    ],
+    [
+     2020,
+     307
+    ],
+    [
+     2021,
+     320
+    ],
+    [
+     2022,
+     319
+    ],
+    [
+     2023,
+     326
+    ],
+    [
+     2024,
+     340
+    ]
+   ],
+   "deret_satuan": {
+    "id": "kWh per ton sampah yang dibakar",
+    "en": "kWh per tonne of waste incinerated"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Pemilahan dan daur ulang di daerah sebelum pembakaran",
+     "en": "Municipal sorting and recycling ahead of incineration"
+    },
+    {
+     "id": "Survei nasional tahunan atas tiap fasilitas",
+     "en": "Annual national survey of every facility"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Penimbunan langsung tinggal 0,8 persen dan listrik per ton naik bertahap; umur sisa tempat pembuangan akhir 24,9 tahun.",
+    "en": "Direct landfilling is down to 0.8 percent and power per tonne has risen steadily; remaining landfill life is 24.9 years."
+   },
+   "yang_gagal": {
+    "id": "Banyak fasilitas kecil (rata-rata 175 ton per hari) tidak membangkitkan listrik; hanya 67 pabrik mencapai efisiensi 20 persen atau lebih.",
+    "en": "Many small plants (175 tonnes per day on average) generate no power; only 67 reach 20 percent efficiency or more."
+   },
+   "pelajaran": {
+    "id": "Pabrik bakar tidak otomatis efisien sebagai pembangkit. Skala, suhu uap, dan kadar air menentukan; laporkan kWh per ton tiap pabrik.",
+    "en": "An incinerator is not automatically an efficient power plant. Scale, steam conditions and moisture matter; publish kWh per tonne for each plant."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b7",
+    "b8"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Singapura",
+    "en": "Singapore"
+   },
+   "iso2": "sg",
+   "program": {
+    "id": "Pabrik sampah jadi energi dan TPA lepas pantai Semakau",
+    "en": "Waste-to-energy plants and the offshore Semakau landfill"
+   },
+   "mulai": {
+    "id": "Pabrik Tuas South beroperasi sejak 2000.",
+    "en": "The Tuas South plant has operated since 2000."
+   },
+   "hasil": {
+    "id": "Pada 2025 dibuang 3,36 juta ton dengan tingkat daur ulang 52 persen. Semakau diperkirakan penuh sekitar 2035.",
+    "en": "In 2025, 3.36 million tonnes were disposed of with a 52 percent recycling rate. Semakau is expected to be full around 2035."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Sampah dibuang",
+      "en": "Waste disposed"
+     },
+     "nilai": 3.36,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2025,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Tingkat daur ulang",
+      "en": "Recycling rate"
+     },
+     "nilai": 52,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b10"
+    },
+    {
+     "label": {
+      "id": "Kapasitas pabrik Tuas South",
+      "en": "Tuas South plant capacity"
+     },
+     "nilai": 3000,
+     "satuan": {
+      "id": "ton per hari",
+      "en": "tonnes per day"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    },
+    {
+     "label": {
+      "id": "Listrik pabrik yang diekspor ke jaringan",
+      "en": "Share of plant electricity exported"
+     },
+     "nilai": 70,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2026,
+     "sumber": "b9"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Pembakaran sebelum penimbunan abu",
+     "en": "Incineration before ash landfilling"
+    },
+    {
+     "id": "Peremajaan ketel agar pabrik lama dipakai sampai 2035",
+     "en": "Boiler retrofit to run an older plant until 2035"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Lahan TPA dihemat; pabrik lama diperpanjang lewat penggantian pipa ketel.",
+    "en": "Landfill space is conserved; an old plant is extended by boiler tube replacement."
+   },
+   "yang_gagal": {
+    "id": "Bakar saja tidak cukup: TPA tetap akan penuh dan target daur ulang 70 persen pada 2030 belum didekati.",
+    "en": "Burning alone is not enough: the landfill will still fill and the 70 percent recycling target for 2030 is far off."
+   },
+   "pelajaran": {
+    "id": "Rencanakan sejak awal ke mana abu dibawa dan siapa memakainya; rawat pabrik untuk umur panjang.",
+    "en": "Plan from the start where ash goes and who uses it; maintain plants for long life."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b9",
+    "b10",
+    "b11"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Swedia dan Denmark",
+    "en": "Sweden and Denmark"
+   },
+   "iso2": "se",
+   "program": {
+    "id": "Sampah jadi panas distrik dan listrik",
+    "en": "Waste to district heat and power"
+   },
+   "mulai": {
+    "id": "Sudah mapan puluhan tahun; rencana pengurangan kapasitas Denmark terbit 2020.",
+    "en": "Established for decades; Denmark's capacity reduction plan was published in 2020."
+   },
+   "hasil": {
+    "id": "Swedia memulihkan 20 TWh pada 2024, 17,6 TWh di antaranya panas. Kapasitasnya melebihi sampah domestik sehingga mengimpor. Asosiasi kota Denmark mengusulkan memangkas kapasitas 30 persen pada 2030.",
+    "en": "Sweden recovered 20 TWh in 2024, 17.6 TWh of it as heat. Capacity exceeds domestic waste, so it imports. Denmark's municipal association proposed cutting capacity 30 percent by 2030."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Energi dipulihkan di Swedia",
+      "en": "Energy recovered in Sweden"
+     },
+     "nilai": 20,
+     "satuan": {
+      "id": "TWh",
+      "en": "TWh"
+     },
+     "tahun": 2024,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Listrik dari total itu",
+      "en": "Of which electricity"
+     },
+     "nilai": 2.4,
+     "satuan": {
+      "id": "TWh",
+      "en": "TWh"
+     },
+     "tahun": 2024,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Sampah diterima pabrik Swedia",
+      "en": "Waste received by Swedish plants"
+     },
+     "nilai": 6.6,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2024,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Di antaranya impor dari Eropa",
+      "en": "Of which imported from Europe"
+     },
+     "nilai": 2.5,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2024,
+     "sumber": "b12"
+    },
+    {
+     "label": {
+      "id": "Rencana kapasitas Denmark 2030 (dari 3,95 juta ton)",
+      "en": "Denmark planned capacity 2030 (from 3.95 million tonnes)"
+     },
+     "nilai": 2.77,
+     "satuan": {
+      "id": "juta ton",
+      "en": "million tonnes"
+     },
+     "tahun": 2020,
+     "sumber": "b13"
+    }
+   ],
+   "deret": [
+    [
+     2020,
+     2782720
+    ],
+    [
+     2021,
+     2763640
+    ],
+    [
+     2022,
+     2616450
+    ],
+    [
+     2023,
+     2548260
+    ],
+    [
+     2024,
+     2473850
+    ]
+   ],
+   "deret_satuan": {
+    "id": "ton sampah rumah tangga Swedia ke pemulihan energi",
+    "en": "tonnes of Swedish household waste to energy recovery"
+   },
+   "kebijakan_kunci": [
+    {
+     "id": "Jaringan pemanas distrik sebagai pembeli panas",
+     "en": "District heating networks as heat buyers"
+    },
+    {
+     "id": "Pembatasan penimbunan",
+     "en": "Restrictions on landfilling"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Sekitar 3 MWh energi dipulihkan per ton sampah karena panasnya terpakai; TPA hampir tidak menerima sampah rumah tangga.",
+    "en": "About 3 MWh of energy is recovered per tonne because heat is used; landfill takes almost no household waste."
+   },
+   "yang_gagal": {
+    "id": "Kapasitas berlebih membuat pabrik bergantung pada sampah impor yang menambah emisi fosil; daftar penutupan pabrik Denmark ditolak pemerintah.",
+    "en": "Overcapacity leaves plants dependent on imports that add fossil emissions; Denmark's list of plant closures was rejected by government."
+   },
+   "pelajaran": {
+    "id": "Angka efisiensi Nordik bergantung pada pembeli panas yang tidak ada di kota tropis. Jangan memakainya untuk menghitung kelayakan di Indonesia.",
+    "en": "Nordic efficiency depends on heat buyers that tropical cities lack. Do not use it to assess feasibility in Indonesia."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b12",
+    "b13",
+    "b14"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Korea Selatan",
+    "en": "South Korea"
+   },
+   "iso2": "kr",
+   "program": {
+    "id": "Retribusi sampah berdasarkan volume, pemilahan sisa makanan, dan larangan timbun langsung",
+    "en": "Volume-based fees, food waste separation and a direct landfill ban"
+   },
+   "mulai": {
+    "id": "Retribusi volume sejak 1990-an; larangan timbun langsung di wilayah ibu kota berlaku Januari 2026.",
+    "en": "Volume-based fees from the 1990s; capital region direct landfill ban from January 2026."
+   },
+   "hasil": {
+    "id": "Daur ulang sisa makanan di atas 95 persen. Larangan timbun membuat daerah tanpa insinerator mengirim sampah jauh ke fasilitas swasta yang lebih mahal.",
+    "en": "Food waste recycling is above 95 percent. The landfill ban forced districts without incinerators to haul waste far to costlier private plants."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Sisa makanan yang didaur ulang",
+      "en": "Food waste recycled"
+     },
+     "nilai": 96.2,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2019,
+     "sumber": "b17"
+    },
+    {
+     "label": {
+      "id": "Sampah wilayah ibu kota dalam kantong berbayar",
+      "en": "Capital region bagged household waste"
+     },
+     "nilai": 3.7,
+     "satuan": {
+      "id": "juta ton per tahun",
+      "en": "million tonnes a year"
+     },
+     "tahun": 2026,
+     "sumber": "b16"
+    },
+    {
+     "label": {
+      "id": "Biaya insinerasi publik",
+      "en": "Public incineration cost"
+     },
+     "nilai": 145564,
+     "satuan": {
+      "id": "won per ton",
+      "en": "won per tonne"
+     },
+     "tahun": 2026,
+     "sumber": "b15"
+    },
+    {
+     "label": {
+      "id": "Biaya kontraktor swasta",
+      "en": "Private contractor cost"
+     },
+     "nilai": 192196,
+     "satuan": {
+      "id": "won per ton",
+      "en": "won per tonne"
+     },
+     "tahun": 2026,
+     "sumber": "b15"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Retribusi menurut volume atau berat (RFID untuk sisa makanan)",
+     "en": "Fees by volume or weight (RFID for food waste)"
+    },
+    {
+     "id": "Larangan timbun langsung dengan masa tenggang lima tahun",
+     "en": "Direct landfill ban with a five-year grace period"
+    },
+    {
+     "id": "Proyek pembangkit SRF dan bobot sertifikat energi limbah dikurangi",
+     "en": "Support for waste-derived fuel power was scaled back"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Sisa makanan keluar dari arus sampah campuran sehingga sisa yang dibakar lebih sedikit dan lebih kering.",
+    "en": "Food waste leaves the mixed stream, so less and drier waste is left to burn."
+   },
+   "yang_gagal": {
+    "id": "Daerah tidak membangun insinerator selama masa tenggang; penolakan warga menahan proyek, termasuk sekitar 10 proyek SRF yang konstruksinya terhenti (data 2020).",
+    "en": "Districts did not build incinerators during the grace period; resident opposition stalls projects, including about 10 SRF projects halted (2020 data)."
+   },
+   "pelajaran": {
+    "id": "Retribusi berbasis timbulan dan pemilahan basah bisa ditiru bertahap. Tenggat larangan tanpa pantauan pembangunan hanya memindahkan masalah.",
+    "en": "Pay-as-you-throw and wet separation can be phased in. A ban deadline without tracking construction just moves the problem."
+   },
+   "bisa_ditiru": 3,
+   "sumber": [
+    "b15",
+    "b16",
+    "b17",
+    "b18"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Vietnam",
+    "en": "Vietnam"
+   },
+   "iso2": "vn",
+   "program": {
+    "id": "Pabrik insinerasi KPBU dengan tarif listrik khusus",
+    "en": "PPP incineration plants with a preferential power tariff"
+   },
+   "mulai": {
+    "id": "Tarif khusus 10,05 sen dolar per kWh sejak 2014.",
+    "en": "Preferential tariff of 10.05 US cents per kWh since 2014."
+   },
+   "hasil": {
+    "id": "Soc Son di Hanoi beroperasi (5.000 ton per hari, 90 MW), tetapi per April 2025 hanya delapan proyek yang mencapai operasi komersial; proyek lain memakan 5 sampai 8 tahun atau mangkrak.",
+    "en": "Soc Son in Hanoi operates (5,000 tonnes per day, 90 MW), but as of April 2025 only eight projects had reached commercial operation; others take 5 to 8 years or stall."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas olah Soc Son",
+      "en": "Soc Son treatment capacity"
+     },
+     "nilai": 5000,
+     "satuan": {
+      "id": "ton per hari",
+      "en": "tonnes per day"
+     },
+     "tahun": 2025,
+     "sumber": "b19"
+    },
+    {
+     "label": {
+      "id": "Daya Soc Son",
+      "en": "Soc Son power capacity"
+     },
+     "nilai": 90,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2025,
+     "sumber": "b19"
+    },
+    {
+     "label": {
+      "id": "Investasi Soc Son (lebih dari)",
+      "en": "Soc Son investment (over)"
+     },
+     "nilai": 320,
+     "satuan": {
+      "id": "juta dolar AS",
+      "en": "million US dollars"
+     },
+     "tahun": 2025,
+     "sumber": "b19"
+    },
+    {
+     "label": {
+      "id": "Proyek yang sudah komersial",
+      "en": "Projects in commercial operation"
+     },
+     "nilai": 8,
+     "satuan": {
+      "id": "proyek",
+      "en": "projects"
+     },
+     "tahun": 2025,
+     "sumber": "b20"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Tarif beli listrik sampah",
+     "en": "Feed-in tariff for waste power"
+    },
+    {
+     "id": "Proyek harus masuk rencana ketenagalistrikan nasional",
+     "en": "Projects must be in the national power plan"
+    },
+    {
+     "id": "Pemerintah daerah sebagai pemasok sampah sekaligus pembayar jasa",
+     "en": "Local government is both waste supplier and fee payer"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Satu pabrik besar dengan teknologi tungku kisi beroperasi di ibu kota.",
+    "en": "A large grate-furnace plant runs in the capital."
+   },
+   "yang_gagal": {
+    "id": "Izin berlapis, tata ruang, dan sambungan jaringan menunda bertahun-tahun; tanpa jaminan pasokan sampah, investor enggan.",
+    "en": "Layered permits, zoning and grid connection delay projects for years; without guaranteed waste supply investors hold back."
+   },
+   "pelajaran": {
+    "id": "Selesaikan lahan, sambungan jaringan, dan kontrak pasokan sebelum peletakan batu pertama.",
+    "en": "Settle land, grid connection and waste supply contracts before groundbreaking."
+   },
+   "bisa_ditiru": 2,
+   "sumber": [
+    "b19",
+    "b20",
+    "b21"
+   ]
+  },
+  {
+   "negara": {
+    "id": "India",
+    "en": "India"
+   },
+   "iso2": "in",
+   "program": {
+    "id": "Pembangkit sampah dengan subsidi modal",
+    "en": "Waste power plants with capital subsidy"
+   },
+   "mulai": {
+    "id": "Pabrik pertama di Delhi 1987, segera ditutup.",
+    "en": "First plant in Delhi in 1987, soon shut down."
+   },
+   "hasil": {
+    "id": "Menurut CSE (2019), dari 14 pabrik sesudahnya 7 tutup. Akhir 2025 kapasitas energi dari limbah 856,62 MWeq, hanya 309,34 MW listrik tersambung jaringan.",
+    "en": "According to CSE (2019), 7 of the next 14 plants had closed. At end-2025 waste-to-energy capacity was 856.62 MWeq, of which only 309.34 MW grid-connected power."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Pabrik tutup dari 14",
+      "en": "Plants closed out of 14"
+     },
+     "nilai": 7,
+     "satuan": {
+      "id": "pabrik",
+      "en": "plants"
+     },
+     "tahun": 2019,
+     "sumber": "b22"
+    },
+    {
+     "label": {
+      "id": "Nilai kalor sampah (batas bawah, rentang sampai 2.150)",
+      "en": "Waste calorific value (low end, range to 2,150)"
+     },
+     "nilai": 1411,
+     "satuan": {
+      "id": "kkal per kg",
+      "en": "kcal per kg"
+     },
+     "tahun": 2019,
+     "sumber": "b22"
+    },
+    {
+     "label": {
+      "id": "Kapasitas energi dari limbah",
+      "en": "Waste-to-energy capacity"
+     },
+     "nilai": 856.62,
+     "satuan": {
+      "id": "MWeq",
+      "en": "MWeq"
+     },
+     "tahun": 2025,
+     "sumber": "b23"
+    },
+    {
+     "label": {
+      "id": "Listrik tersambung jaringan",
+      "en": "Grid-connected waste power"
+     },
+     "nilai": 309.34,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "tahun": 2025,
+     "sumber": "b23"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Bantuan modal dari pemerintah pusat",
+     "en": "Central financial assistance"
+    },
+    {
+     "id": "Aturan 2016: hanya sisa tak terdaur ulang berkalori tinggi yang boleh dibakar",
+     "en": "2016 rules: only non-recyclable high-calorie residue may be burned"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Sebagian pabrik tetap beroperasi dan program bantuan diperbarui pada 2025.",
+    "en": "Some plants keep running and the support programme was revised in 2025."
+   },
+   "yang_gagal": {
+    "id": "Sampah campuran basah dan banyak inert butuh bahan bakar tambahan; listriknya sekitar Rs7 per kWh sehingga pembeli enggan; ada penolakan warga atas pencemaran.",
+    "en": "Wet mixed waste with much inert matter needs auxiliary fuel; power at about Rs7 per kWh is unattractive to buyers; residents object to pollution."
+   },
+   "pelajaran": {
+    "id": "Uji komposisi dan nilai kalor per kota sepanjang musim hujan dan kemarau sebelum memilih teknologi.",
+    "en": "Test composition and calorific value per city through wet and dry seasons before choosing technology."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b22",
+    "b23"
+   ]
+  },
+  {
+   "negara": {
+    "id": "Ethiopia",
+    "en": "Ethiopia"
+   },
+   "iso2": "et",
+   "program": {
+    "id": "Pabrik Reppie, Addis Ababa",
+    "en": "Reppie plant, Addis Ababa"
+   },
+   "mulai": {
+    "id": "Beroperasi sejak September 2018.",
+    "en": "Operating since September 2018."
+   },
+   "hasil": {
+    "id": "Dirancang 1.400 ton per hari, tetapi pada Maret 2025 berjalan sekitar separuh kapasitas.",
+    "en": "Designed for 1,400 tonnes a day but running at about half capacity in March 2025."
+   },
+   "angka": [
+    {
+     "label": {
+      "id": "Kapasitas terpakai",
+      "en": "Capacity in use"
+     },
+     "nilai": 50,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "tahun": 2025,
+     "sumber": "b25"
+    },
+    {
+     "label": {
+      "id": "Listrik aktual (rencana 185,6)",
+      "en": "Actual generation (planned 185.6)"
+     },
+     "nilai": 92.8,
+     "satuan": {
+      "id": "GWh per tahun",
+      "en": "GWh a year"
+     },
+     "tahun": 2025,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "Biaya bangun",
+      "en": "Construction cost"
+     },
+     "nilai": 120,
+     "satuan": {
+      "id": "juta dolar AS",
+      "en": "million US dollars"
+     },
+     "tahun": 2025,
+     "sumber": "b24"
+    },
+    {
+     "label": {
+      "id": "Ganti rugi tahunan ke perusahaan listrik (lebih dari)",
+      "en": "Annual compensation to the utility (over)"
+     },
+     "nilai": 240,
+     "satuan": {
+      "id": "juta birr",
+      "en": "million birr"
+     },
+     "tahun": 2025,
+     "sumber": "b25"
+    }
+   ],
+   "deret": null,
+   "deret_satuan": null,
+   "kebijakan_kunci": [
+    {
+     "id": "Kuota pasokan listrik kepada perusahaan listrik negara dengan ganti rugi dari kota",
+     "en": "Power quota to the state utility with city compensation"
+    }
+   ],
+   "yang_berhasil": {
+    "id": "Sebagian sampah kota tidak lagi ditimbun dan limbah dari fasilitas kesehatan ditangani.",
+    "en": "Some city waste is diverted from dumping and health facility waste is handled."
+   },
+   "yang_gagal": {
+    "id": "Turbin dan generator rusak (2022), suku cadang kurang, sampah basah, sengketa kontraktor, dan keahlian operator terbatas.",
+    "en": "Turbine and generator failure (2022), missing spare parts, wet waste, contractor disputes and limited operator skills."
+   },
+   "pelajaran": {
+    "id": "Kontrak harus memuat perawatan, suku cadang, alih keahlian, dan pembagian risiko bila sampah atau mesin tidak sesuai.",
+    "en": "Contracts must cover maintenance, spares, skills transfer and risk sharing if waste or equipment falls short."
+   },
+   "bisa_ditiru": 1,
+   "sumber": [
+    "b24",
+    "b25"
+   ]
+  }
+ ],
+ "praktik": [
+  {
+   "nama": {
+    "id": "Uji sampah setahun penuh sebelum memilih teknologi",
+    "en": "Full-year waste testing before choosing technology"
+   },
+   "isi": {
+    "id": "Ambil contoh komposisi, kadar air, dan nilai kalor di semua musim; pastikan jumlah tahunan cukup.",
+    "en": "Sample composition, moisture and calorific value in all seasons; confirm annual tonnage."
+   },
+   "bukti_hasil": {
+    "id": "Bank Dunia mensyaratkan nilai kalor minimum 6 MJ per kg di semua musim, rata-rata tahunan minimal 7 MJ per kg, dan minimal 50.000 ton per tahun. Di India 7 dari 14 pabrik tutup dan kalori sampahnya dinilai terlalu rendah.",
+    "en": "The World Bank requires a minimum calorific value of 6 MJ per kg in all seasons, an annual average of at least 7 MJ per kg and at least 50,000 tonnes a year. In India 7 of 14 plants closed and the waste was judged too low in calorific value."
+   },
+   "syarat_di_indonesia": {
+    "id": "Sisa makanan 40,76 persen dari timbulan 2025, jadi data tiap kota wajib ada di studi kelayakan PSEL dan dibuka ke publik.",
+    "en": "Food waste was 40.76 percent of 2025 generation, so city-level data belong in every PSEL feasibility study and should be public."
+   },
+   "negara": [
+    "in"
+   ],
+   "sumber": [
+    "b29",
+    "b22",
+    "b31"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Retribusi menurut timbulan dan pemilahan sisa makanan",
+    "en": "Pay-as-you-throw and food waste separation"
+   },
+   "isi": {
+    "id": "Warga membayar menurut volume atau berat; sisa makanan diangkut terpisah.",
+    "en": "Residents pay by volume or weight; food waste is collected separately."
+   },
+   "bukti_hasil": {
+    "id": "Korea mendaur ulang 96,2 persen sisa makanan pada 2019.",
+    "en": "Korea recycled 96.2 percent of food waste in 2019."
+   },
+   "syarat_di_indonesia": {
+    "id": "Mulai dari sumber besar (pasar, restoran, kawasan); Perpres 109/2025 sudah mensyaratkan komitmen perda retribusi.",
+    "en": "Start with large generators (markets, restaurants, estates); Perpres 109/2025 already requires a commitment to a fee bylaw."
+   },
+   "negara": [
+    "kr"
+   ],
+   "sumber": [
+    "b17",
+    "b26"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Anggaran dan jaminan pengangkutan sebelum pabrik",
+    "en": "Collection budget and supply guarantee before the plant"
+   },
+   "isi": {
+    "id": "Daerah mengikat pasokan minimum, membiayai angkut, menyediakan lahan; kontrak mengatur kompensasi bila pasokan kurang.",
+    "en": "Local government commits minimum supply, funds haulage and provides land; contracts set compensation for shortfalls."
+   },
+   "bukti_hasil": {
+    "id": "Perpres 109/2025 mensyaratkan minimal 1.000 ton per hari. Di Solo pasokan 400 ton terhadap kebutuhan 530 ton dan hanya satu mesin jalan (Januari 2026).",
+    "en": "Perpres 109/2025 requires at least 1,000 tonnes a day. In Solo supply was 400 tonnes against 530 needed, with only one engine running (January 2026)."
+   },
+   "syarat_di_indonesia": {
+    "id": "Audit timbangan TPA dan armada sebelum tanda tangan; hitung beban APBD atas angkut dan denda selama 30 tahun.",
+    "en": "Audit weighbridge and fleet data before signing; cost the 30-year haulage and penalty burden on local budgets."
+   },
+   "negara": [
+    "vn",
+    "et"
+   ],
+   "sumber": [
+    "b26",
+    "b33",
+    "b20",
+    "b35"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Data emisi terbuka waktu nyata dan sanksi pada pendapatan",
+    "en": "Live public emission data with revenue sanctions"
+   },
+   "isi": {
+    "id": "Pemantauan menerus dipublikasikan; pelanggaran memotong pembayaran.",
+    "en": "Continuous monitoring is published; violations cut payments."
+   },
+   "bukti_hasil": {
+    "id": "Tiongkok sejak 2020 memotong atau menghentikan subsidi pabrik yang menyembunyikan, memalsukan, atau melampaui data emisi.",
+    "en": "Since 2020 China cuts or suspends subsidy for plants that hide, fake or exceed emission data."
+   },
+   "syarat_di_indonesia": {
+    "id": "Tambahkan klausul potongan tarif di PJBL dan perketat P.70/2016, yang mengukur dioksin hanya sekali per lima tahun.",
+    "en": "Add tariff deduction clauses to power purchase agreements and tighten P.70/2016, which measures dioxin only once every five years."
+   },
+   "negara": [
+    "cn"
+   ],
+   "sumber": [
+    "b5",
+    "b3",
+    "b27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Standar emisi setara praktik terbaik",
+    "en": "Emission limits matching best available techniques"
+   },
+   "isi": {
+    "id": "Izin memakai batas emisi dan efisiensi energi yang terukur.",
+    "en": "Permits use measured emission limits and energy efficiency levels."
+   },
+   "bukti_hasil": {
+    "id": "Batas BAT Uni Eropa: debu di bawah 2 sampai 5 mg, NOx 50 sampai 120 mg (pabrik baru). P.70/2016 mengizinkan partikulat 120 mg dan NOx 470 mg (kondisi acuan berbeda sedikit).",
+    "en": "EU BAT limits: dust below 2 to 5 mg, NOx 50 to 120 mg (new plants). P.70/2016 allows 120 mg particulates and 470 mg NOx (reference conditions differ slightly)."
+   },
+   "syarat_di_indonesia": {
+    "id": "Minta batas setara BAT dalam kontrak pabrik baru tanpa menunggu revisi peraturan.",
+    "en": "Require BAT-level limits in new plant contracts without waiting for regulation changes."
+   },
+   "negara": [
+    "se",
+    "dk"
+   ],
+   "sumber": [
+    "b28",
+    "b27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Rencana abu sejak desain",
+    "en": "Ash plan from design stage"
+   },
+   "isi": {
+    "id": "Pisahkan abu dasar dan abu terbang; pulihkan logam; pakai fraksi mineral bila lolos uji.",
+    "en": "Separate bottom and fly ash; recover metals; use the mineral fraction if it passes tests."
+   },
+   "bukti_hasil": {
+    "id": "Pabrik Hinwil di Swiss mengolah abu dasar kering; abu dasar mengandung 10 sampai 12 persen logam besi dan 2 sampai 5 persen logam nonbesi.",
+    "en": "The Hinwil plant in Switzerland treats dry bottom ash; bottom ash holds 10 to 12 percent ferrous and 2 to 5 percent non-ferrous metals."
+   },
+   "syarat_di_indonesia": {
+    "id": "Tetapkan sel penimbunan limbah B3 untuk abu terbang dan standar pemakaian abu dasar sebelum operasi.",
+    "en": "Secure hazardous waste cells for fly ash and a bottom ash use standard before operation."
+   },
+   "negara": [
+    "ch"
+   ],
+   "sumber": [
+    "b46"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Batasi kapasitas agar tidak menyandera pengurangan sampah",
+    "en": "Cap capacity so it does not lock out waste reduction"
+   },
+   "isi": {
+    "id": "Kapasitas bakar dirancang untuk sisa setelah pengurangan dan daur ulang, dengan proyeksi turun.",
+    "en": "Size incineration for residue after reduction and recycling, with declining projections."
+   },
+   "bukti_hasil": {
+    "id": "Tiongkok, Swedia, dan Denmark mengalami kelebihan kapasitas.",
+    "en": "China, Sweden and Denmark ran into overcapacity."
+   },
+   "syarat_di_indonesia": {
+    "id": "Uji tiap proyek terhadap skenario pemilahan berhasil, terutama karena kontrak listrik berjalan 30 tahun.",
+    "en": "Stress test each project against successful source separation, given 30-year power contracts."
+   },
+   "negara": [
+    "cn",
+    "se",
+    "dk"
+   ],
+   "sumber": [
+    "b3",
+    "b12",
+    "b13",
+    "b26"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Teknologi terbukti pada sampah serupa, dengan perawatan terikat",
+    "en": "Proven technology on similar waste with bound maintenance"
+   },
+   "isi": {
+    "id": "Utamakan tungku yang sudah jalan pada sampah basah; kontrak memuat ketersediaan jam operasi, suku cadang, dan pelatihan.",
+    "en": "Prefer furnaces proven on wet waste; contracts set availability, spares and training."
+   },
+   "bukti_hasil": {
+    "id": "Gasifikasi plasma Tees Valley dihentikan sebelum jalan; Reppie berjalan separuh kapasitas karena kerusakan dan perawatan.",
+    "en": "The Tees Valley plasma gasification project was abandoned before operating; Reppie runs at half capacity due to breakdowns and maintenance."
+   },
+   "syarat_di_indonesia": {
+    "id": "Minta referensi operasi komersial pada nilai kalor setara dan jaminan kinerja, bukan uji pabrikan.",
+    "en": "Require commercial references at comparable calorific value and performance guarantees, not vendor tests."
+   },
+   "negara": [
+    "gb",
+    "et"
+   ],
+   "sumber": [
+    "b43",
+    "b25"
+   ]
+  }
+ ],
+ "teknologi": [
+  {
+   "nama": {
+    "id": "Pemilahan di sumber dan retribusi elektronik",
+    "en": "Source separation with electronic fee metering"
+   },
+   "isi": {
+    "id": "Wadah dan truk terpisah untuk basah dan kering; timbangan RFID untuk sisa makanan.",
+    "en": "Separate wet and dry bins and trucks; RFID weighing for food waste."
+   },
+   "terbaik": {
+    "id": "Daur ulang sisa makanan di atas 95 persen di Korea; RFID dipakai di 166 daerah.",
+    "en": "Food waste recycling above 95 percent in Korea; RFID used in 166 municipalities."
+   },
+   "lazim_indonesia": {
+    "id": "Sampah umumnya masih campur; 63,76 persen sampah di TPA masih ditimbun terbuka.",
+    "en": "Waste is mostly mixed; 63.76 percent of landfilled waste still goes to open dumps."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "2027 sampai 2030 untuk sumber besar di kota PSEL.",
+    "en": "2027 to 2030 for large generators in PSEL cities."
+   },
+   "sumber": [
+    "b17",
+    "b32",
+    "b33"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pengolahan hayati sisa organik (biodigester, kompos, larva lalat tentara hitam)",
+    "en": "Biological treatment of organics (digestion, composting, black soldier fly)"
+   },
+   "isi": {
+    "id": "Sisa organik terpilah jadi biogas, kompos, atau pakan, mengurangi air yang masuk tungku.",
+    "en": "Separated organics become biogas, compost or feed, keeping water out of the furnace."
+   },
+   "terbaik": {
+    "id": "Biodigester menghasilkan 165 sampai 245 kWh per ton.",
+    "en": "Anaerobic digestion yields 165 to 245 kWh per tonne."
+   },
+   "lazim_indonesia": {
+    "id": "Masih skala komunal atau percontohan.",
+    "en": "Mostly communal or pilot scale."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Modal 220 sampai 660 dolar AS per ton kapasitas tahunan untuk biodigester.",
+    "en": "Capital of US$220 to 660 per annual tonne for digestion."
+   },
+   "kapan_masuk": {
+    "id": "Bisa sekarang, sejajar dengan PSEL.",
+    "en": "Possible now, alongside PSEL."
+   },
+   "sumber": [
+    "b30"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bahan bakar dari sampah (RDF) untuk tanur semen",
+    "en": "Refuse-derived fuel for cement kilns"
+   },
+   "isi": {
+    "id": "Sampah dicacah, dikeringkan, dipilah menjadi pengganti batu bara.",
+    "en": "Waste is shredded, dried and sorted into a coal substitute."
+   },
+   "terbaik": {
+    "id": "Rorotan dirancang 2.200 sampai 2.400 ton sampah per hari, salah satu skala besar di dalam negeri.",
+    "en": "Rorotan is designed for 2,200 to 2,400 tonnes of waste a day, a large domestic scale."
+   },
+   "lazim_indonesia": {
+    "id": "Rorotan baru satu lini 800 ton per hari (Agustus 2026) setelah sempat dihentikan akibat bau pada Februari 2026.",
+    "en": "Rorotan had one 800 tonne per day line (August 2026) after an odour-related halt in February 2026."
+   },
+   "kesiapan_trl": 8,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sudah masuk; meluas di kota dekat pabrik semen.",
+    "en": "Already in; to expand in cities near cement plants."
+   },
+   "sumber": [
+    "b41",
+    "b42"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Insinerator tungku kisi bergerak dengan turbin uap",
+    "en": "Moving grate incineration with steam turbine"
+   },
+   "isi": {
+    "id": "Teknologi arus utama untuk sampah campuran; syarat nilai kalor dan pasokan stabil.",
+    "en": "The mainstream route for mixed waste; needs stable calorific value and supply."
+   },
+   "terbaik": {
+    "id": "Efisiensi listrik bruto pabrik baru 25 sampai 35 persen menurut BAT Uni Eropa; rata-rata Jepang 14,62 persen.",
+    "en": "Gross electrical efficiency of new plants is 25 to 35 percent under EU BAT; Japan's average is 14.62 percent."
+   },
+   "lazim_indonesia": {
+    "id": "Proyek Bali: 1.500 ton per hari, 30 MW, 162 juta dolar AS, target akhir 2027 atau awal 2028. Palembang diresmikan 7 Desember 2026 dengan 1.000 ton per hari.",
+    "en": "Bali project: 1,500 tonnes a day, 30 MW, US$162 million, due late 2027 or early 2028. Palembang was inaugurated on 7 December 2026 at 1,000 tonnes a day."
+   },
+   "kesiapan_trl": 9,
+   "biaya": {
+    "id": "Modal 190 sampai 1.000 dolar AS per ton kapasitas tahunan (Bank Dunia).",
+    "en": "Capital of US$190 to 1,000 per annual tonne (World Bank)."
+   },
+   "kapan_masuk": {
+    "id": "Sudah masuk; delapan proyek tahap II dijadwalkan mulai awal 2027.",
+    "en": "Already in; eight phase II projects scheduled to start early 2027."
+   },
+   "sumber": [
+    "b28",
+    "b8",
+    "b30",
+    "b36",
+    "b37",
+    "b38",
+    "b39",
+    "b40"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Gasifikasi dan plasma",
+    "en": "Gasification and plasma"
+   },
+   "isi": {
+    "id": "Sampah diubah menjadi gas sintesis, bukan dibakar langsung.",
+    "en": "Waste is converted to syngas rather than burned directly."
+   },
+   "terbaik": {
+    "id": "Belum ada angka kinerja unggul yang terverifikasi untuk sampah kota campuran; Bank Dunia menilai belum terbukti pada skala besar.",
+    "en": "No verified superior performance on mixed municipal waste; the World Bank rates it unproven at large scale."
+   },
+   "lazim_indonesia": {
+    "id": "Benowo (9 MW) dan Putri Cempo memakai gasifikasi; Putri Cempo jauh di bawah target olah.",
+    "en": "Benowo (9 MW) and Putri Cempo use gasification; Putri Cempo is far below its throughput target."
+   },
+   "kesiapan_trl": 7,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Hanya untuk percontohan sampai ada rekam jejak operasi.",
+    "en": "Pilots only until an operating record exists."
+   },
+   "sumber": [
+    "b30",
+    "b34",
+    "b33",
+    "b43"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pembersihan gas buang berlapis dan pemantauan menerus",
+    "en": "Multi-stage flue gas cleaning with continuous monitoring"
+   },
+   "isi": {
+    "id": "Pereduksi NOx, penyerap asam, karbon aktif, saringan kantong, dan alat pantau daring.",
+    "en": "NOx reduction, acid gas scrubbing, activated carbon, bag filters and online monitors."
+   },
+   "terbaik": {
+    "id": "Dioksin di bawah 0,01 sampai 0,04 ng per Nm3 pada pabrik baru (BAT Uni Eropa).",
+    "en": "Dioxins below 0.01 to 0.04 ng/Nm3 for new plants (EU BAT)."
+   },
+   "lazim_indonesia": {
+    "id": "Baku mutu dioksin 0,1 ng per Nm3, diukur sekali per lima tahun.",
+    "en": "Dioxin limit of 0.1 ng/Nm3, measured once every five years."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Harus ada sejak desain pabrik tahap II.",
+    "en": "Must be in phase II plant design."
+   },
+   "sumber": [
+    "b28",
+    "b27"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pemulihan logam dan pemakaian abu dasar kering",
+    "en": "Dry bottom ash handling with metal recovery"
+   },
+   "isi": {
+    "id": "Abu dasar dikeluarkan kering agar logam halus bisa dipisahkan.",
+    "en": "Ash is discharged dry so fine metals can be separated."
+   },
+   "terbaik": {
+    "id": "Fraksi mineral 80 sampai 85 persen abu bisa dipakai sebagai lapis bawah jalan.",
+    "en": "The mineral fraction, 80 to 85 percent of ash, can serve as road sub-base."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ditemukan data praktik di PSEL.",
+    "en": "No PSEL practice data found."
+   },
+   "kesiapan_trl": 9,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sesudah pabrik pertama beroperasi stabil, sekitar 2028 ke atas.",
+    "en": "After first plants run steadily, around 2028 onwards."
+   },
+   "sumber": [
+    "b46"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penangkapan karbon pada pabrik sampah",
+    "en": "Carbon capture on waste-to-energy"
+   },
+   "isi": {
+    "id": "Pemisahan CO2 dari gas buang untuk disimpan.",
+    "en": "CO2 is separated from flue gas for storage."
+   },
+   "terbaik": {
+    "id": "Klemetsrud (Oslo) akan menangkap sekitar 350.000 ton CO2 per tahun, sekitar 90 persen, mulai 2029.",
+    "en": "Klemetsrud (Oslo) is to capture about 350,000 tonnes of CO2 a year, about 90 percent, from 2029."
+   },
+   "lazim_indonesia": {
+    "id": "Belum ada.",
+    "en": "None."
+   },
+   "kesiapan_trl": 7,
+   "biaya": null,
+   "kapan_masuk": {
+    "id": "Sesudah 2035; cukup sisakan lahan di tapak.",
+    "en": "After 2035; just reserve site space."
+   },
+   "sumber": [
+    "b44",
+    "b45"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Angka 33 lokasi ada dalam paparan Kemenko Pangan Maret 2026, tetapi angka resmi terbaru (7 Desember 2026) adalah 21 PSEL untuk 44 kabupaten dan kota dengan lebih dari 30.000 ton per hari. 'Tuntas 2027' tidak sejalan dengan jadwal tahap kedua.",
+   "en": "The figure of 33 sites appears in a March 2026 Coordinating Ministry for Food briefing, but the latest official figure (7 December 2026) is 21 plants for 44 regencies and cities handling more than 30,000 tonnes a day. 'Complete in 2027' does not match the phase-two schedule."
+  },
+  {
+   "id": "COP31: tidak ada teks keputusan resmi UNFCCC tentang sampah yang berhasil dibaca. Yang terbukti: isu sampah ditonjolkan tuan rumah, sasaran memangkas separuh pertumbuhan sampah pada 2035 adalah target politik sukarela presidensi, dan Indonesia mengesahkan Deklarasi Menteri Ikrar Metana Global yang menyebut penghentian organik ke TPA.",
+   "en": "COP31: no official UNFCCC decision text on waste could be read. What is established: the host highlighted waste, halving waste growth by 2035 is a voluntary political target of the presidency, and Indonesia endorsed the Global Methane Pledge Ministerial Declaration, which mentions stopping organics going to landfill."
+  },
+  {
+   "id": "Kapasitas PSEL Denpasar berbeda: data platform mencatat 1.200 ton per hari, Katadata 3 Desember 2026 menulis 1.500 dan CNN Indonesia 1 Desember menulis 1.400 ton per hari; semuanya 30 MW. Investasi Palembang juga berbeda antarsumber (US$120 juta di Katadata, sekitar US$160 juta di CNN Indonesia).",
+   "en": "Sources differ on Denpasar plant capacity (platform data 1,200, CNN Indonesia 1,400, Katadata 1,500 tonnes a day; all 30 MW) and on Palembang investment (USD 120 million in Katadata, about USD 160 million in CNN Indonesia)."
+  },
+  {
+   "id": "Nilai kalor dan kadar air sampah per kota PSEL dari sumber resmi tidak ditemukan.",
+   "en": "No official calorific value or moisture data for PSEL cities were found."
+  },
+  {
+   "id": "Biaya total per kWh dan selisih tarif 20 sen terhadap biaya pokok PLN, serta beban kompensasi APBN 30 tahun, tidak dihitung karena tidak ada sumber yang dibuka.",
+   "en": "Levelised cost, the gap between the 20 cent tariff and PLN's cost of supply, and 30-year state compensation were not calculated; no source was opened."
+  },
+  {
+   "id": "Angka biaya modal dari Bank Dunia (2018) dan syarat teknis (1999) sudah lama; harga proyek terkini perlu diambil dari dokumen tender.",
+   "en": "World Bank capital costs (2018) and technical criteria (1999) are dated; current project prices should come from tender documents."
+  },
+  {
+   "id": "Thailand diperiksa tetapi tidak dimasukkan: data resmi kapasitas yang beroperasi tidak ditemukan.",
+   "en": "Thailand was checked but left out: no official operating capacity data was found."
+  },
+  {
+   "id": "Deret tahunan resmi Tiongkok untuk kapasitas (bukan jumlah pabrik) tidak berhasil dibuka; jumlah pabrik diambil dari WtERT yang merujuk buku statistik MOHURD. Singapura, Korea, Vietnam, India, Ethiopia tanpa deret.",
+   "en": "The official Chinese annual capacity series could not be opened; plant counts come from WtERT citing MOHURD yearbooks. No series for Singapore, Korea, Vietnam, India or Ethiopia."
+  },
+  {
+   "id": "Angka Reppie 92,8 GWh berasal dari laporan GAIA, organisasi penentang insinerasi; data resmi operator tidak ditemukan. Data India tentang pabrik tutup berasal dari 2019.",
+   "en": "The Reppie 92.8 GWh figure comes from GAIA, which opposes incineration; no official operator data were found. India's closure data date from 2019."
+  },
+  {
+   "id": "Data kinerja terkini Benowo tidak ditemukan; sumber berbeda soal kapasitas rancang Putri Cempo (450 sampai 545 ton per hari).",
+   "en": "No current Benowo performance data; sources differ on Putri Cempo's design throughput (450 to 545 tonnes a day)."
+  }
+ ],
+ "sumber": {
+  "b1": {
+   "judul": "Global Waste-to-Energy Atlas: China",
+   "penerbit": "WtERT",
+   "tahun": 2026,
+   "tanggal": "2026-10-22",
+   "url": "https://wtert.org/global-waste-to-energy-atlas/wte-china"
+  },
+  "b2": {
+   "judul": "China's waste incinerators quietly power cities as landfill rate falls",
+   "penerbit": "CGTN",
+   "tahun": 2026,
+   "tanggal": "2026-01-28",
+   "url": "https://news.cgtn.com/news/2026-01-28/China-s-waste-incinerators-quietly-power-cities-as-landfill-rate-falls-1KimVPk1vyM/p.html"
+  },
+  "b3": {
+   "judul": "What's behind China's waste incineration overcapacity?",
+   "penerbit": "Eco-Business (asal Dialogue Earth)",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.eco-business.com/news/whats-behind-chinas-waste-incineration-overcapacity/"
+  },
+  "b4": {
+   "judul": "Do China's Waste Incinerators Have Enough to Burn?",
+   "penerbit": "Sixth Tone",
+   "tahun": 2025,
+   "tanggal": "2025-07-08",
+   "url": "https://www.sixthtone.com/news/1017314"
+  },
+  "b5": {
+   "judul": "China to cut or suspend subsidy for substandard waste-to-energy power plants",
+   "penerbit": "Reuters lewat Yahoo Finance",
+   "tahun": 2020,
+   "tanggal": "2020-07-01",
+   "url": "https://uk.finance.yahoo.com/news/china-cut-suspend-subsidy-substandard-061147250.html"
+  },
+  "b6": {
+   "judul": "Penjelasan rencana proyek pembangkit biomassa 2021 (bahasa Tionghoa)",
+   "penerbit": "NDRC Tiongkok",
+   "tahun": 2021,
+   "tanggal": "2021-08-19",
+   "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202108/t20210819_1294041.html"
+  },
+  "b7": {
+   "judul": "Status pengolahan sampah umum tahun fiskal 2024 (siaran pers, bahasa Jepang)",
+   "penerbit": "Kementerian Lingkungan Hidup Jepang",
+   "tahun": 2026,
+   "tanggal": "2026-03-27",
+   "url": "https://www.env.go.jp/press/press_03502.html"
+  },
+  "b8": {
+   "judul": "Hasil survei pengolahan sampah umum tahun fiskal 2024 (bahasa Jepang)",
+   "penerbit": "Kementerian Lingkungan Hidup Jepang",
+   "tahun": 2026,
+   "tanggal": "2026-03-27",
+   "url": "https://www.env.go.jp/content/000387426.pdf"
+  },
+  "b9": {
+   "judul": "NEA extends Tuas South Waste-to-Energy Plant operations to 2035",
+   "penerbit": "NEA Singapura",
+   "tahun": 2026,
+   "tanggal": "2026-03-19",
+   "url": "https://www.nea.gov.sg/media/news/news/index/nea-extends-tuas-south-waste-to-energy-plant-operations-to-2035"
+  },
+  "b10": {
+   "judul": "Oral reply on waste statistics and review of Zero Waste Masterplan",
+   "penerbit": "MSE Singapura",
+   "tahun": 2026,
+   "tanggal": "2026-07-07",
+   "url": "https://www.mse.gov.sg/latest-news/oral-reply-to-parliamentary-question-on-waste-stats-and-review-of-zero-waste-masterplan/"
+  },
+  "b11": {
+   "judul": "Written reply on projected lifespan of Semakau Landfill",
+   "penerbit": "MSE Singapura",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-projected-lifespan-of-semakau-landfill/"
+  },
+  "b12": {
+   "judul": "Swedish Waste Management 2024",
+   "penerbit": "Avfall Sverige",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.avfallsverige.se/media/ca2fijue/swedish-waste-management-2024.pdf"
+  },
+  "b13": {
+   "judul": "Plan for adjustment of the waste incineration capacity in Denmark",
+   "penerbit": "Ea Energianalyse",
+   "tahun": 2020,
+   "tanggal": null,
+   "url": "https://www.ea-energianalyse.dk/en/cases/plan-for-adjustment-of-the-waste-incineration-capacity-in-denmark/"
+  },
+  "b14": {
+   "judul": "Exporting Circularity, Importing Waste?",
+   "penerbit": "Circular Innovation Lab",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.circularinnovationlab.com/post/exporting-circularity-importing-waste"
+  },
+  "b15": {
+   "judul": "South Korea landfill ban drives shift toward incineration, report finds",
+   "penerbit": "Eco-Business",
+   "tahun": 2026,
+   "tanggal": "2026-04-13",
+   "url": "https://www.eco-business.com/news/south-korea-landfill-ban-drives-shift-toward-incineration-report-finds/"
+  },
+  "b16": {
+   "judul": "Seoul's trash travels 130 kilometers as local governments push back",
+   "penerbit": "Seoul Economic Daily",
+   "tahun": 2026,
+   "tanggal": "2026-10-19",
+   "url": "https://en.sedaily.com/society/2026/10/19/seouls-trash-travels-130-kilometers-as-local-governments"
+  },
+  "b17": {
+   "judul": "How South Korea won the battle against food waste",
+   "penerbit": "Anadolu Agency",
+   "tahun": 2024,
+   "tanggal": "2024-05-20",
+   "url": "https://aa.com.tr/en/asia-pacific/how-south-korea-won-the-battle-against-food-waste/3225193"
+  },
+  "b18": {
+   "judul": "Resident opposition leads to contraction of SRF power plants",
+   "penerbit": "Asia Business Daily",
+   "tahun": 2020,
+   "tanggal": "2020-08-15",
+   "url": "https://www.asiae.co.kr/en/article/2020081502294095794"
+  },
+  "b19": {
+   "judul": "Hanoi inaugurates 90 MW waste-to-energy plant",
+   "penerbit": "VietnamPlus",
+   "tahun": 2025,
+   "tanggal": "2025-10-13",
+   "url": "https://en.vietnamplus.vn/hanoi-inaugurates-90-mw-waste-to-energy-plant-post330358.vnp"
+  },
+  "b20": {
+   "judul": "Vietnam's waste-to-energy ambitions stalled by red tape and policy gaps",
+   "penerbit": "VietNamNet",
+   "tahun": 2025,
+   "tanggal": "2025-04-10",
+   "url": "https://vietnamnet.vn/en/vietnam-s-waste-to-energy-ambitions-stalled-by-red-tape-and-policy-gaps-2387120.html"
+  },
+  "b21": {
+   "judul": "$77 million waste-to-energy plant remains unfinished after two decades",
+   "penerbit": "VietNamNet",
+   "tahun": 2026,
+   "tanggal": "2026-11-27",
+   "url": "https://vietnamnet.vn/en/77-million-waste-to-energy-plant-remains-unfinished-after-two-decades-2578334.html"
+  },
+  "b22": {
+   "judul": "Feasibility of Waste to Energy plants in India",
+   "penerbit": "Centre for Science and Environment",
+   "tahun": 2019,
+   "tanggal": null,
+   "url": "https://cdn.cseindia.org/docs/aad2019/swati-AAD.pdf"
+  },
+  "b23": {
+   "judul": "Annual Report 2025-26",
+   "penerbit": "Ministry of New and Renewable Energy India",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://mnre.gov.in/static/uploads/2026/10/dddd221c6d2f2bb411584c5624c71c4e.pdf"
+  },
+  "b24": {
+   "judul": "Reppie Waste Incinerator: a case study",
+   "penerbit": "GAIA",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.no-burn.org/wp-content/uploads/2025/11/REPPIE_WASTE_INCINERATOR.pdf"
+  },
+  "b25": {
+   "judul": "Operational hurdles at Reppi Waste-to-Energy plant cost City Admin",
+   "penerbit": "The Reporter Ethiopia",
+   "tahun": 2025,
+   "tanggal": "2025-03-08",
+   "url": "https://www.thereporterethiopia.com/44134/"
+  },
+  "b26": {
+   "judul": "Peraturan Presiden Nomor 109 Tahun 2025",
+   "penerbit": "BPK (JDIH)",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Download/397285/Perpres%20Nomor%20109%20Tahun%202025.pdf"
+  },
+  "b27": {
+   "judul": "PermenLHK P.70/2016 tentang Baku Mutu Emisi Pengolahan Sampah secara Termal",
+   "penerbit": "peraturan.go.id",
+   "tahun": 2016,
+   "tanggal": "2016-09-01",
+   "url": "https://peraturan.go.id/files/bn1311-2016.pdf"
+  },
+  "b28": {
+   "judul": "Commission Implementing Decision (EU) 2019/2010: BAT conclusions for waste incineration",
+   "penerbit": "legislation.gov.uk",
+   "tahun": 2019,
+   "tanggal": "2019-11-12",
+   "url": "https://www.legislation.gov.uk/eudn/2019/2010/data.html"
+  },
+  "b29": {
+   "judul": "Municipal Solid Waste Incineration: Technical Guidance Report",
+   "penerbit": "World Bank",
+   "tahun": 1999,
+   "tanggal": null,
+   "url": "https://sswm.info/sites/default/files/reference_attachments/WORLDBANK%201999%20Municipal%20Solid%20Waste%20Incineration.pdf"
+  },
+  "b30": {
+   "judul": "Decision Maker's Guides for Solid Waste Management Technologies",
+   "penerbit": "World Bank",
+   "tahun": 2018,
+   "tanggal": null,
+   "url": "https://documents1.worldbank.org/curated/en/125061538762440170/pdf/Decision-maker-s-guides-for-solid-waste-management-technologies.pdf"
+  },
+  "b31": {
+   "judul": "Sampah Indonesia didominasi sisa makanan pada 2025",
+   "penerbit": "GoodStats (mengutip SIPSN)",
+   "tahun": 2026,
+   "tanggal": "2026-03-08",
+   "url": "https://goodstats.id/article/sampah-indonesia-didominasi-sisa-makanan-pada-2025-Yttj3"
+  },
+  "b32": {
+   "judul": "Perlu strategi terpadu atasi 65 persen sampah nasional yang belum terkelola",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-02-26",
+   "url": "https://lestari.kompas.com/read/2026/02/26/150034186/perlu-strategi-terpadu-atasi-65-persen-sampah-nasional-yang-belum-terkelola"
+  },
+  "b33": {
+   "judul": "Tinjau TPA Solo, Wamen LH dapati kendala operasional PLTSa",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-01-15",
+   "url": "https://rri.co.id/surakarta/regional/2108881/tinjau-tpa-solo-wamen-lh-dapati-kendala-operasional-pltsa"
+  },
+  "b34": {
+   "judul": "Rekam jejak PLTSa Benowo dan Putri Cempo",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-01-27",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6978a8ebe23a4/rekam-jejak-pltsa-benowo-dan-putri-cempo-generasi-awal-waste-to-energy-nasional/"
+  },
+  "b35": {
+   "judul": "KPK: proyek PLTSa di 12 daerah bakal bebani anggaran pemda dan PLN",
+   "penerbit": "Kontan",
+   "tahun": 2020,
+   "tanggal": "2020-11-04",
+   "url": "https://industri.kontan.co.id/news/kpk-proyek-pltsa-di-12-daerah-bakal-bebani-anggaran-pemda-dan-pln-selama-25-tahun"
+  },
+  "b36": {
+   "judul": "Danantara targetkan proyek pembangkit sampah Bali rampung akhir 2027",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-03",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6b10032005dcc/danantara-targetkan-proyek-pembangkit-sampah-bali-rampung-akhir-2027"
+  },
+  "b37": {
+   "judul": "Prabowo resmikan PSEL Palembang",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://katadata.co.id/finansial/makro/6b1680ffbc940/prabowo-resmikan-psel-palembang-mampu-olah-1000-ton-sampah-per-hari"
+  },
+  "b38": {
+   "judul": "Anak usaha Danantara: investasi PSEL tahap II capai Rp25 triliun",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://investortrust.id/business/124219/anak-usaha-danantara-investasi-psel-tahap-ii-capai-rp-25-triliun-70-pendanaan-dari-bank-asing"
+  },
+  "b39": {
+   "judul": "Danantara tunjuk 8 konsorsium pengembang PSEL tahap II",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-07-21",
+   "url": "https://investortrust.id/business/110165/danantara-tunjuk-8-konsorsium-pengembang-psel-tahap-ii"
+  },
+  "b40": {
+   "judul": "Prabowo mau bersih-bersih, sampah disulap jadi listrik dan BBM",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://cnbcindonesia.com/news/20261221102905-4-795904/prabowo-mau-bersih-bersih-sampah-disulap-jadi-listrik-bbm"
+  },
+  "b41": {
+   "judul": "Gubernur Pramono: RDF Rorotan sudah tak diprotes warga",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-08-27",
+   "url": "https://lestari.kompas.com/read/2026/08/27/113346486/gubernur-pramono-rdf-rorotan-sudah-tak-diprotes-warga"
+  },
+  "b42": {
+   "judul": "Satgas RDF Rorotan dibentuk",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-02-16",
+   "url": "https://lestari.kompas.com/read/2026/02/16/101800086/satgas-rdf-rorotan-dibentuk-warga-dan-pemprov-jakarta-sepakat-cari-sumber"
+  },
+  "b43": {
+   "judul": "Air Products to halt Tees Valley gasification project",
+   "penerbit": "letsrecycle.com",
+   "tahun": 2016,
+   "tanggal": "2016-04-04",
+   "url": "https://www.letsrecycle.com/news/air-products-to-halt-tees-valley-gasification-project/"
+  },
+  "b44": {
+   "judul": "Oslo's carbon capture facility is taking shape",
+   "penerbit": "Hafslund",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.hafslund.no/en/products-and-services/carbon-capture-and-storage/oslo-s-carbon-capture-facility-is-taking-shape"
+  },
+  "b45": {
+   "judul": "European Commission proposes extension of the EU ETS to waste incineration",
+   "penerbit": "Loyens & Loeff",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.loyensloeff.com/insights/news--events/news/european-commission-proposal-extension-of-the-eu-ets-to-waste-incineration/"
+  },
+  "b46": {
+   "judul": "Giving Ash a New Life: Waste-to-Energy and Material Recovery",
+   "penerbit": "ESWET",
+   "tahun": 2022,
+   "tanggal": "2022-05-12",
+   "url": "https://eswet.eu/giving-ash-a-new-life-waste-to-energy-and-material-recovery/"
+  },
+  "b47": {
+   "judul": "Global Methane Pledge Ministerial Declaration 2026",
+   "penerbit": "Climate and Clean Air Coalition",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.ccacoalition.org/news/global-methane-pledge-ministerial-declaration-2026"
+  },
+  "b49": {
+   "judul": "Waste draws attention at COP31 amid $480M methane commitment",
+   "penerbit": "Waste Dive",
+   "tahun": 2026,
+   "tanggal": "2026-11-23",
+   "url": "https://www.wastedive.com/news/cop31-methane-reduction-zero-waste-pledge/875478/"
+  }
+ }
+}

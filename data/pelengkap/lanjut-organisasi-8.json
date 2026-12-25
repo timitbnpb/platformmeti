@@ -1,0 +1,177 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_0bab89da0f",
+   "isi": {
+    "situs": "http://www.kenertec.co.id"
+   },
+   "sumber": {
+    "situs": "http://www.kenertec.co.id/about"
+   }
+  },
+  {
+   "id": "en_297dd3c8ec",
+   "isi": {
+    "lokasi": {
+     "kota": "Hefei (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.sungrowpower.com/en/hydrogen"
+   }
+  },
+  {
+   "id": "en_621bfcce14",
+   "isi": {
+    "tahun_berdiri": 2009,
+    "lokasi": {
+     "kota": "Foshan (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://preqin.com/data/profile/asset/guangdong-aiko-solar-energy-technology-co-ltd-/297809",
+    "lokasi": "https://preqin.com/data/profile/asset/guangdong-aiko-solar-energy-technology-co-ltd-/297809"
+   }
+  },
+  {
+   "id": "en_7401544e6d",
+   "isi": {
+    "tahun_berdiri": 2011
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.krakatauposcoenergy.com/company-overview.php"
+   }
+  },
+  {
+   "id": "en_7f04db4544",
+   "isi": {
+    "tahun_berdiri": 2016,
+    "lokasi": {
+     "kota": "Mundra (India)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://adanienterprises.com/businesses/solar-manufacturing",
+    "lokasi": "https://www.adani.com/businesses/energy-utilities/solar-manufacturing"
+   }
+  },
+  {
+   "id": "en_bce3927f4a",
+   "isi": {
+    "situs": "https://www.upcrenewables.com"
+   },
+   "sumber": {
+    "situs": "https://www.upcrenewables.com"
+   }
+  },
+  {
+   "id": "en_ccdb90d43c",
+   "isi": {
+    "tahun_berdiri": 1987,
+    "lokasi": {
+     "kota": "Llíria (Spanyol)"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://ippjournal.com/company/power-electronics",
+    "lokasi": "https://power-electronics.com/en/about"
+   }
+  },
+  {
+   "id": "en_e4b898a277",
+   "isi": {
+    "lokasi": {
+     "kota": "München (Jerman)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.wikidata.org/wiki/Special:EntityData/Q880718.json"
+   }
+  },
+  {
+   "id": "in_3b887e9870",
+   "isi": {
+    "tahun_berdiri": 1970
+   },
+   "sumber": {
+    "tahun_berdiri": "https://zh.wikipedia.org/zh-cn/%E4%B8%AD%E5%9B%BD%E8%91%9B%E6%B4%B2%E5%9D%9D%E9%9B%86%E5%9B%A2"
+   }
+  },
+  {
+   "id": "in_7a623ee146",
+   "isi": {
+    "situs": "https://www.state.gov/"
+   },
+   "sumber": {
+    "situs": "https://www.wikidata.org/wiki/Special:EntityData/Q789915.json"
+   }
+  },
+  {
+   "id": "in_b4b538a044",
+   "isi": {
+    "tahun_berdiri": 1983,
+    "situs": "http://www.jinjiang-group.com"
+   },
+   "sumber": {
+    "tahun_berdiri": "http://www.jinjiang-group.com/news/list.php?catid=8",
+    "situs": "http://www.jinjiang-group.com"
+   }
+  },
+  {
+   "id": "in_f4ee3c074a",
+   "isi": {
+    "lokasi": {
+     "kota": "Washington, D.C. (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.cif.org/sites/cif_enc/files/knowledge-documents/cif_annual_report_2019_3.pdf"
+   }
+  },
+  {
+   "id": "l_18a9ec31f4",
+   "isi": {
+    "tahun_berdiri": 1968
+   },
+   "sumber": {
+    "tahun_berdiri": "https://history.state.gov/historicaldocuments/frus1969-76v20/d267"
+   }
+  },
+  {
+   "id": "om_4a60a6796e",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Society_of_Renewable_Energy"
+   }
+  },
+  {
+   "id": "p_87d9e75a06",
+   "isi": {
+    "tahun_berdiri": 1986,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://jj-lapp.com"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.cn/php/company-profile/ID/PT_Jj-Lapp_Cable_Indonesia_en_14836778.html",
+    "lokasi": "https://www.emis.cn/php/company-profile/ID/PT_Jj-Lapp_Cable_Indonesia_en_14836778.html",
+    "situs": "https://www.emis.cn/php/company-profile/ID/PT_Jj-Lapp_Cable_Indonesia_en_14836778.html"
+   }
+  },
+  {
+   "id": "pm_98da7xe7dc6",
+   "isi": {
+    "tahun_berdiri": 2024
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.petromindo.com/news/article/pln-nr-bts-set-up-jv-company-to-develop-batam-floating-solar-pv-project"
+   }
+  }
+ ]
+}

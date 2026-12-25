@@ -1,0 +1,735 @@
+{
+ "id": "plts-atap-publik",
+ "nama": {
+  "id": "PLTS atap sekolah dan puskesmas",
+  "en": "Rooftop solar for schools and clinics",
+  "zh": "学校与卫生院屋顶光伏"
+ },
+ "ringkas": {
+  "id": "Panel di atap sekolah dan puskesmas mengurangi tagihan siang hari. Sisa listrik tidak dibayar PLN, jadi ukurannya mengikuti pemakaian sendiri.",
+  "en": "Panels on school and clinic roofs cut daytime bills. PLN pays nothing for surplus, so the size follows own use.",
+  "zh": "学校和卫生院屋顶光伏可减少白天电费。余电上网不抵扣电费,因此装机按自用量确定。"
+ },
+ "ikon": "tek-surya",
+ "teknologi": [
+  "surya"
+ ],
+ "alat": "plts-usaha",
+ "isian": {
+  "prov": "32",
+  "golongan": "b2",
+  "tarif": 925,
+  "pakai_bulan": 25000,
+  "daya": 230,
+  "siang": 75,
+  "hari": 6,
+  "libur": 30,
+  "luas": 1500,
+  "inverter_kw": 125
+ },
+ "kata": [
+  "plts atap",
+  "rooftop solar",
+  "sekolah",
+  "puskesmas",
+  "gedung publik",
+  "fasilitas kesehatan",
+  "school solar",
+  "net metering"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Listrik yang tidak stabil menghambat layanan puskesmas",
+    "en": "Unstable power holds back clinic services",
+    "zh": "供电不稳妨碍卫生院服务"
+   },
+   "isi": {
+    "id": "Menteri Kesehatan pada Mei 2025 menemukan listrik di Puskesmas Ngambut, Pesisir Barat, Lampung, sering padam sehingga USG dan alat lain sulit dipakai. WHO mencatat hampir 1 miliar orang di negara berpendapatan rendah dan menengah bawah dilayani fasilitas kesehatan tanpa listrik andal. PLTS atap tanpa baterai tidak mengatasi padam, jadi puskesmas seperti ini perlu cadangan.",
+    "en": "In May 2025 the health minister found frequent outages at Ngambut health centre in Pesisir Barat, Lampung, hampering ultrasound and other equipment. WHO counts close to 1 billion people in low and lower middle income countries served by facilities without reliable power. Rooftop solar without a battery does not work through outages, so such clinics need backup.",
+    "zh": "2025年5月卫生部长发现楠榜省Pesisir Barat的Ngambut卫生院经常停电,超声等设备难以使用。世卫组织指出,中低收入国家近10亿人所依赖的卫生机构没有可靠电力。不带电池的屋顶光伏停电时无法供电,此类卫生院需要备用电源。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian Kesehatan, puskesmas dengan listrik tidak stabil",
+     "url": "https://www.kemkes.go.id/id/puskesmas-tak-stabil-listrik-menkes-budi-janji-koordinasi-dengan-pln",
+     "tanggal": "2025-05-09"
+    },
+    {
+     "nama": "WHO, Electricity in health-care facilities",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
+     "tanggal": "2026-10-15"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Sekolah tanpa jaringan sedang diprogramkan",
+    "en": "Off grid schools are being programmed",
+    "zh": "无电网学校已列入计划"
+   },
+   "isi": {
+    "id": "Kemendikdasmen menyatakan pada Juli 2026 akan membangun PLTS di sekolah daerah 3T yang belum punya jaringan listrik, bekerja sama dengan PLN, untuk mendukung pembelajaran jarak jauh dan akses internet. Sekolah seperti itu perlu baterai, berbeda dengan sekolah berjaringan yang cukup dengan panel atap.",
+    "en": "In July 2026 the education ministry said it would build solar at schools in remote regions without grid power, with PLN, to support distance learning and internet access. Those schools need batteries, unlike grid connected schools where rooftop panels are enough.",
+    "zh": "教育部于2026年7月表示,将与PLN合作为无电网的边远地区学校建光伏,支持远程学习和上网。这类学校需要电池,而已通电学校装屋顶组件即可。"
+   },
+   "sumber": [
+    {
+     "nama": "Metro TV, PLTS di sekolah kawasan 3T",
+     "url": "https://www.metrotvnews.com/read/N0BC1wjv-kemendikdasmen-bangun-plts-di-sekolah-kawasan-3t",
+     "tanggal": "2026-07-02"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Aturan atap sekarang menuntut ukuran yang pas",
+    "en": "Current rooftop rules demand right sizing",
+    "zh": "现行屋顶规定要求合理定容"
+   },
+   "isi": {
+    "id": "Permen ESDM 2/2024 menghapus skema ekspor impor: kelebihan listrik ke jaringan tidak mengurangi tagihan, biaya kapasitas dihapus, dan pemasangan mengikuti kuota PLN per wilayah. Gedung yang kosong saat libur perlu sistem yang lebih kecil daripada luas atapnya memungkinkan.",
+    "en": "Permen ESDM 2/2024 ended export credit: surplus sent to the grid does not reduce the bill, capacity charges were removed, and installations follow PLN quotas by area. Buildings empty on holidays need smaller systems than the roof would allow.",
+    "zh": "能源与矿产资源部2024年第2号条例取消了上网抵扣:余电不冲减电费,容量费取消,装机受PLN按区域配额限制。假期空置的建筑,装机应小于屋顶可容纳量。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, aturan PLTS atap Permen ESDM 2/2024",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/aturan-terbaru-plts-atap-terbit-kini-kapasitas-pemasangan-tidak-dibatasi",
+     "tanggal": "2024-03-05"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Jakarta sudah memasang di fasilitas publik",
+    "en": "Jakarta has fitted public buildings",
+    "zh": "雅加达已在公共建筑安装"
+   },
+   "isi": {
+    "id": "Pemprov DKI memasang PLTS atap di 20 lokasi pada 2023, termasuk puskesmas. Pada Agustus 2025 pemasangan berlanjut di 22 lokasi baru, antara lain sekolah, sebagian masih dikerjakan. Unit 30 kWp diperkirakan menghemat sekitar Rp58,5 juta setahun pada tarif Rp1.444,7 per kWh. Pada tarif sosial yang lebih rendah, hematnya lebih kecil.",
+    "en": "Jakarta fitted rooftop solar at 20 sites in 2023, including health centres. In August 2025 work continued at 22 new sites, schools among them, some still being installed. A 30 kWp unit is estimated to save about Rp58.5 million a year at Rp1,444.7 per kWh. At the lower social tariff the saving is smaller.",
+    "zh": "雅加达2023年在20处安装屋顶光伏,包括卫生院。2025年8月又在22个新地点推进,其中有学校,部分仍在施工。30千瓦峰值系统按每千瓦时1444.7印尼盾估计每年节省约5850万。按较低的社会电价,节省更少。"
+   },
+   "sumber": [
+    {
+     "nama": "kumparan, PLTS atap fasilitas publik Jakarta",
+     "url": "https://kumparan.com/kumparannews/pemprov-dki-pasang-plts-atap-di-fasilitas-publik-hemat-listrik-rp-58-juta-tahun-25gczHE0uM7",
+     "tanggal": "2025-08-19"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "PLTS atap tersambung jaringan tanpa baterai",
+    "en": "Grid tied rooftop solar without battery",
+    "zh": "不带电池的并网屋顶光伏"
+   },
+   "isi": {
+    "id": "Panel dan inverter memasok beban siang. Paling murah, tetapi mati saat jaringan padam.",
+    "en": "Panels and inverter feed daytime load. Cheapest, but it switches off during grid outages.",
+    "zh": "组件和逆变器供应白天负荷。成本最低,但电网停电时停机。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Gedung berjaringan andal dengan pemakaian siang",
+    "en": "Buildings with reliable grid and daytime use",
+    "zh": "电网可靠、白天用电的建筑"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, aturan PLTS atap Permen ESDM 2/2024",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/aturan-terbaru-plts-atap-terbit-kini-kapasitas-pemasangan-tidak-dibatasi",
+     "tanggal": "2024-03-05"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Atap surya dengan baterai untuk beban kritis",
+    "en": "Solar with battery for critical loads",
+    "zh": "带电池保障关键负荷的光伏"
+   },
+   "isi": {
+    "id": "Baterai menjaga kulkas vaksin, ruang bersalin, dan penerangan saat padam. Beban biasa tetap dari jaringan.",
+    "en": "A battery keeps vaccine fridges, delivery room and lights on in outages. Other loads stay on the grid.",
+    "zh": "停电时电池保障疫苗冰箱、产房和照明,其他负荷仍由电网供电。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Puskesmas dengan listrik sering padam",
+    "en": "Clinics with frequent outages",
+    "zh": "经常停电的卫生院"
+   },
+   "sumber": [
+    {
+     "nama": "WHO, Electricity in health-care facilities",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
+     "tanggal": "2026-10-15"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Sistem lepas jaringan",
+    "en": "Off grid system",
+    "zh": "离网系统"
+   },
+   "isi": {
+    "id": "Panel dan baterai melayani seluruh beban, dengan genset sebagai cadangan.",
+    "en": "Panels and batteries serve the whole load with a genset as backup.",
+    "zh": "组件和电池供应全部负荷,柴油机备用。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Sekolah dan puskesmas pembantu tanpa jaringan",
+    "en": "Off grid schools and sub clinics",
+    "zh": "无电网的学校和分院"
+   },
+   "sumber": [
+    {
+     "nama": "Metro TV, PLTS di sekolah kawasan 3T",
+     "url": "https://www.metrotvnews.com/read/N0BC1wjv-kemendikdasmen-bangun-plts-di-sekolah-kawasan-3t",
+     "tanggal": "2026-07-02"
+    },
+    {
+     "nama": "WHO, Electricity in health-care facilities",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
+     "tanggal": "2026-10-15"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pengadaan paket banyak gedung dengan pemantauan",
+    "en": "Bundled procurement with monitoring",
+    "zh": "多建筑打包采购并监测"
+   },
+   "isi": {
+    "id": "Satu kontrak untuk sepuluh gedung atau lebih, dengan data produksi terbaca dari dinas.",
+    "en": "One contract for ten or more buildings, with output readable by the agency.",
+    "zh": "十栋以上建筑签一份合同,主管部门可读取发电数据。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Dinas pendidikan dan kesehatan kabupaten",
+    "en": "District education and health offices",
+    "zh": "县级教育和卫生部门"
+   },
+   "sumber": []
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa porsi listrik surya yang terpakai saat libur sekolah?",
+    "en": "How much solar is used during school holidays?",
+    "zh": "学校放假期间光伏自用比例是多少?"
+   },
+   "isi": {
+    "id": "Surplus tidak dibayar, jadi libur panjang memangkas hemat. Rekam beban per 15 menit selama setahun sebelum menentukan ukuran.",
+    "en": "Surplus earns nothing, so long holidays cut savings. Log load every 15 minutes for a year before sizing.",
+    "zh": "余电无收益,长假会削减节省额。定容前应记录一年15分钟负荷数据。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Skema pembayaran apa yang bisa dipakai instansi dengan anggaran tahunan?",
+    "en": "Which payment scheme fits yearly public budgets?",
+    "zh": "年度预算单位适合哪种付款方式?"
+   },
+   "isi": {
+    "id": "Sewa atau kontrak jual beli dengan pihak ketiga melewati tahun anggaran. Bandingkan beli tunai dan kontrak jasa lewat kajian aturan pengadaan daerah.",
+    "en": "Third party leases or power contracts span budget years. Compare outright purchase with service contracts against local procurement rules.",
+    "zh": "第三方租赁或购电合同跨越预算年度。应结合地方采购规定比较直接购买与服务合同。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Seberapa sering atap dan struktur perlu diperkuat?",
+    "en": "How often do roofs need strengthening?",
+    "zh": "屋顶有多大比例需要加固?"
+   },
+   "isi": {
+    "id": "Atap tua menambah biaya yang tidak ada di harga per kWp. Survei struktur pada sampel gedung sebelum tender.",
+    "en": "Old roofs add costs not in the price per kWp. Survey structures on a sample before tender.",
+    "zh": "老旧屋顶会带来单价之外的费用。招标前抽样做结构检测。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah cadangan baterai di puskesmas mengurangi layanan yang tertunda?",
+    "en": "Does battery backup cut delayed services?",
+    "zh": "电池备用能否减少服务延误?"
+   },
+   "isi": {
+    "id": "Catat jam padam, vaksin rusak, dan tindakan tertunda sebelum dan sesudah, dengan puskesmas pembanding.",
+    "en": "Log outage hours, spoiled vaccine and delayed procedures before and after, with comparison clinics.",
+    "zh": "记录前后停电时数、疫苗损耗和延误诊疗,并设对照卫生院。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Ajukan lewat kuota PLTS atap PLN",
+    "en": "Apply within the PLN rooftop quota",
+    "zh": "在PLN屋顶配额内申请"
+   },
+   "isi": {
+    "id": "Permohonan diproses berdasarkan urutan masuk lewat aplikasi PLN sesuai kuota wilayah. Periksa sisa kuota sebelum menyusun anggaran.",
+    "en": "Applications are served first come first served through the PLN app within area quotas. Check remaining quota before budgeting.",
+    "zh": "申请通过PLN应用按先到先得并受区域配额限制。编预算前应查剩余配额。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, aturan PLTS atap Permen ESDM 2/2024",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/aturan-terbaru-plts-atap-terbit-kini-kapasitas-pemasangan-tidak-dibatasi",
+     "tanggal": "2024-03-05"
+    }
+   ],
+   "href": "/perizinan"
+  },
+  {
+   "judul": {
+    "id": "Ikuti usulan penagihan bersih",
+    "en": "Follow the net billing proposal",
+    "zh": "关注净计费提案"
+   },
+   "isi": {
+    "id": "Ember mengusulkan kelebihan listrik dikreditkan kembali. Itu masih usulan, jadi perhitungan proyek tetap tanpa kredit ekspor.",
+    "en": "Ember proposes crediting surplus again. It is only a proposal, so keep project sums without export credit.",
+    "zh": "Ember建议恢复余电抵扣。目前仅为提案,项目测算仍不计上网收益。"
+   },
+   "sumber": [
+    {
+     "nama": "Ember, tata kelola target surya 100 GWp",
+     "url": "https://ember-energy.org/latest-insights/governance-reforms-can-accelerate-the-deployment-of-indonesias-100-gwp-solar-target/",
+     "tanggal": "2026-11-25"
+    }
+   ],
+   "href": "/kebijakan"
+  },
+  {
+   "judul": {
+    "id": "Selaraskan dengan program PLTS 100 GWp",
+    "en": "Align with the 100 GWp programme",
+    "zh": "衔接100吉瓦计划"
+   },
+   "isi": {
+    "id": "Program yang diluncurkan Agustus 2026 mencakup PLTS atap. Cek apakah gedung publik daerah masuk daftar tahap berjalan.",
+    "en": "The programme launched in August 2026 includes rooftop solar. Check whether local public buildings are on the current phase list.",
+    "zh": "2026年8月启动的计划包含屋顶光伏。应确认当地公共建筑是否列入当期清单。"
+   },
+   "sumber": [
+    {
+     "nama": "Sekretariat Kabinet, peluncuran program PLTS 100 GWp",
+     "url": "https://setkab.go.id/kclh",
+     "tanggal": "2026-08-25"
+    }
+   ],
+   "href": "/program"
+  },
+  {
+   "judul": {
+    "id": "Padukan dengan pelajaran dan pemeliharaan",
+    "en": "Use the plant in lessons and upkeep",
+    "zh": "融入教学与维护"
+   },
+   "isi": {
+    "id": "Data produksi dipakai siswa, dan SMK setempat dilibatkan untuk pemeriksaan di bawah teknisi bersertifikat.",
+    "en": "Pupils use the output data and local vocational schools join checks under certified technicians.",
+    "zh": "学生使用发电数据,当地职校在持证技师指导下参与检查。"
+   },
+   "sumber": [],
+   "href": "/sertifikasi"
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Dinas pendidikan dan kesehatan",
+    "en": "Education and health offices",
+    "zh": "教育和卫生部门"
+   },
+   "bayar": {
+    "id": "Modal dan biaya rawat dari anggaran",
+    "en": "Capital and upkeep from the budget",
+    "zh": "预算中的投资和维护费"
+   },
+   "dapat": {
+    "id": "Tagihan listrik lebih kecil",
+    "en": "Lower power bills",
+    "zh": "电费减少"
+   },
+   "jaga": {
+    "id": "Anggarkan rawat dan ganti inverter sejak awal",
+    "en": "Budget upkeep and inverter replacement from the start",
+    "zh": "事先列支维护和逆变器更换费"
+   }
+  },
+  {
+   "judul": {
+    "id": "Guru, murid, tenaga kesehatan, dan pasien",
+    "en": "Teachers, pupils, health staff and patients",
+    "zh": "师生、医护和患者"
+   },
+   "bayar": {
+    "id": "Gangguan selama pemasangan",
+    "en": "Disruption during installation",
+    "zh": "安装期间的干扰"
+   },
+   "dapat": {
+    "id": "Layanan lebih terjaga bila ada baterai cadangan",
+    "en": "Steadier services where there is battery backup",
+    "zh": "配备备用电池时服务更稳定"
+   },
+   "jaga": {
+    "id": "Pasang di luar jam layanan dan lindungi area kerja",
+    "en": "Install outside service hours and fence the work area",
+    "zh": "避开服务时间安装并隔离作业区"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemasang dan teknisi lokal",
+    "en": "Installers and local technicians",
+    "zh": "安装商和本地技师"
+   },
+   "bayar": {
+    "id": "Risiko kerja di ketinggian dan listrik",
+    "en": "Height and electrical risks",
+    "zh": "高处和电气作业风险"
+   },
+   "dapat": {
+    "id": "Pekerjaan pasang dan rawat",
+    "en": "Installation and upkeep work",
+    "zh": "安装和维护业务"
+   },
+   "jaga": {
+    "id": "Wajibkan sertifikat dan alat pelindung",
+    "en": "Require certificates and protective gear",
+    "zh": "要求持证并配备防护用品"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN",
+    "en": "PLN",
+    "zh": "PLN"
+   },
+   "bayar": {
+    "id": "Penjualan siang berkurang",
+    "en": "Lower daytime sales",
+    "zh": "白天售电减少"
+   },
+   "dapat": {
+    "id": "Beban siang berkurang",
+    "en": "Less daytime load",
+    "zh": "白天负荷减轻"
+   },
+   "jaga": {
+    "id": "Kuota dan data daya tampung jaringan dibuka",
+    "en": "Publish quotas and grid hosting data",
+    "zh": "公开配额和电网承载数据"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pembayar pajak daerah",
+    "en": "Local taxpayers",
+    "zh": "地方纳税人"
+   },
+   "bayar": {
+    "id": "Dana yang tidak dipakai untuk kebutuhan lain",
+    "en": "Funds not spent on other needs",
+    "zh": "资金的机会成本"
+   },
+   "dapat": {
+    "id": "Belanja listrik turun dalam jangka panjang",
+    "en": "Lower power spending over time",
+    "zh": "长期电费支出下降"
+   },
+   "jaga": {
+    "id": "Terbitkan produksi dan biaya tiap gedung",
+    "en": "Publish output and cost per building",
+    "zh": "公布各建筑的发电量和费用"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Paket pemda dengan pemasang",
+    "en": "District bundle with an installer",
+    "zh": "地方政府与安装商打包合作"
+   },
+   "isi": {
+    "id": "Satu pengadaan untuk banyak gedung dengan jaminan produksi tahunan.",
+    "en": "One procurement for many buildings with a yearly output guarantee.",
+    "zh": "多栋建筑一次采购,并约定年发电量保证。"
+   },
+   "peran": {
+    "id": "Pemda: data gedung dan anggaran. Pemasang: desain, pasang, dan rawat.",
+    "en": "District: building data and budget. Installer: design, install, maintain.",
+    "zh": "政府提供建筑数据和预算;安装商负责设计、安装和维护。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "CSR perusahaan untuk gedung prioritas",
+    "en": "Company social funds for priority sites",
+    "zh": "企业公益资金支持重点单位"
+   },
+   "isi": {
+    "id": "Dana perusahaan membiayai baterai puskesmas atau sekolah yang sering padam, dengan biaya rawat disepakati.",
+    "en": "Company funds pay batteries for clinics or schools with frequent outages, with upkeep agreed.",
+    "zh": "企业资金为常停电的卫生院或学校购置电池,并约定维护费。"
+   },
+   "peran": {
+    "id": "Perusahaan: modal. Dinas: rawat. Perguruan tinggi: ukur hasil.",
+    "en": "Company: capital. Office: upkeep. University: measurement.",
+    "zh": "企业出资;部门负责维护;高校做效果评估。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian Kesehatan, puskesmas dengan listrik tidak stabil",
+     "url": "https://www.kemkes.go.id/id/puskesmas-tak-stabil-listrik-menkes-budi-janji-koordinasi-dengan-pln",
+     "tanggal": "2025-05-09"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Sekolah kejuruan untuk pemeliharaan",
+    "en": "Vocational schools for upkeep",
+    "zh": "职业学校参与维护"
+   },
+   "isi": {
+    "id": "Siswa belajar pembersihan dan pencatatan di bawah teknisi bersertifikat.",
+    "en": "Students learn cleaning and logging under certified technicians.",
+    "zh": "学生在持证技师指导下学习清洁和记录。"
+   },
+   "peran": {
+    "id": "SMK: tenaga magang. Pemasang: pelatihan. Dinas: izin akses.",
+    "en": "School: trainees. Installer: training. Office: access.",
+    "zh": "职校派实习生;安装商培训;部门提供进场许可。"
+   },
+   "sumber": []
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Audit gedung",
+    "en": "Building audit",
+    "zh": "建筑评估"
+   },
+   "isi": {
+    "id": "Data tagihan, profil beban, kondisi atap, jam padam, dan sisa kuota.",
+    "en": "Bills, load profile, roof condition, outage hours and remaining quota.",
+    "zh": "收集电费、负荷曲线、屋顶状况、停电时数和剩余配额。"
+   },
+   "syarat": {
+    "id": "Atap kuat, beban siang cukup, kuota tersedia",
+    "en": "Sound roof, enough daytime load, quota available",
+    "zh": "屋顶结构合格、白天负荷充足、有配额"
+   }
+  },
+  {
+   "judul": {
+    "id": "Percontohan beberapa gedung",
+    "en": "Pilot on a few buildings",
+    "zh": "少量建筑试点"
+   },
+   "isi": {
+    "id": "Pasang, uji laik operasi, dan rekam produksi setahun.",
+    "en": "Install, test and record a year of output.",
+    "zh": "安装、验收并记录一年发电量。"
+   },
+   "syarat": {
+    "id": "Produksi mendekati rencana dan penanggung jawab rawat jelas",
+    "en": "Output near plan and upkeep owner clear",
+    "zh": "发电接近预期且维护责任明确"
+   }
+  },
+  {
+   "judul": {
+    "id": "Paket sekabupaten",
+    "en": "District rollout",
+    "zh": "全县推广"
+   },
+   "isi": {
+    "id": "Pengadaan bersama dengan pemantauan terpusat.",
+    "en": "Joint procurement with central monitoring.",
+    "zh": "集中采购并统一监测。"
+   },
+   "syarat": {
+    "id": "Anggaran rawat tahunan disahkan",
+    "en": "Yearly upkeep budget approved",
+    "zh": "年度维护预算获批"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Hemat lebih kecil dari rencana",
+    "en": "Savings below plan",
+    "zh": "节省低于预期"
+   },
+   "isi": {
+    "id": "Ukur beban dulu, kecilkan sistem bila banyak libur, dan minta jaminan produksi.",
+    "en": "Measure load first, size down for long holidays and ask for an output guarantee.",
+    "zh": "先实测负荷,假期多则缩小装机,并要求发电量保证。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Atap bocor atau roboh",
+    "en": "Roof leaks or fails",
+    "zh": "屋顶渗漏或垮塌"
+   },
+   "isi": {
+    "id": "Periksa struktur dan lapisan atap, pemasangan di ketinggian oleh orang bersertifikat.",
+    "en": "Check structure and waterproofing; work at height by certified people.",
+    "zh": "检查结构和防水层,高处安装由持证人员完成。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kebakaran atau sengatan",
+    "en": "Fire or shock",
+    "zh": "火灾或触电"
+   },
+   "isi": {
+    "id": "Sakelar pemutus, pembumian, sertifikat laik operasi, dan pemeriksaan berkala.",
+    "en": "Isolators, earthing, operating certificate and periodic inspection.",
+    "zh": "设隔离开关和接地,取得运行合格证书并定期检查。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Rusak tanpa ada yang tahu",
+    "en": "Silent failure",
+    "zh": "故障无人发现"
+   },
+   "isi": {
+    "id": "Pantau produksi tiap bulan dan tetapkan nama penanggung jawab di tiap gedung.",
+    "en": "Check output monthly and name a responsible person per building.",
+    "zh": "每月查看发电量,每栋建筑指定负责人。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Listrik surya yang dihasilkan",
+    "en": "Solar output",
+    "zh": "光伏发电量"
+   },
+   "satuan": {
+    "id": "kWh per bulan",
+    "en": "kWh per month",
+    "zh": "千瓦时/月"
+   },
+   "cara": {
+    "id": "Baca inverter atau pemantauan tiap bulan",
+    "en": "Read inverter or monitoring monthly",
+    "zh": "每月读取逆变器或监测数据"
+   }
+  },
+  {
+   "judul": {
+    "id": "Tagihan PLN",
+    "en": "PLN bill",
+    "zh": "电费账单"
+   },
+   "satuan": {
+    "id": "Rp per bulan",
+    "en": "Rp per month",
+    "zh": "印尼盾/月"
+   },
+   "cara": {
+    "id": "Bandingkan dengan bulan yang sama sebelum pemasangan",
+    "en": "Compare with the same month before installation",
+    "zh": "与安装前同月比较"
+   }
+  },
+  {
+   "judul": {
+    "id": "Porsi terpakai sendiri",
+    "en": "Self consumption",
+    "zh": "自用比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "cara": {
+    "id": "Data meter dua arah dan inverter tiap bulan",
+    "en": "Meter and inverter data monthly",
+    "zh": "每月比对电表与逆变器数据"
+   }
+  },
+  {
+   "judul": {
+    "id": "Jam padam layanan kritis",
+    "en": "Critical load outage hours",
+    "zh": "关键负荷停电时数"
+   },
+   "satuan": {
+    "id": "jam per bulan",
+    "en": "hours per month",
+    "zh": "小时/月"
+   },
+   "cara": {
+    "id": "Catatan petugas puskesmas atau sekolah",
+    "en": "Log kept by clinic or school staff",
+    "zh": "由卫生院或学校人员记录"
+   }
+  },
+  {
+   "judul": {
+    "id": "Waktu perbaikan",
+    "en": "Repair time",
+    "zh": "修复时间"
+   },
+   "satuan": {
+    "id": "hari per gangguan",
+    "en": "days per fault",
+    "zh": "天/次"
+   },
+   "cara": {
+    "id": "Catat tanggal lapor dan tanggal pulih",
+    "en": "Record report and recovery dates",
+    "zh": "记录报修和恢复日期"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 0,
+  "kerja": 0,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 179,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 1579050000,
+  "opex": 15790500,
+  "ganti": 126324000,
+  "ganti_tahun": 12,
+  "umur": 27
+ },
+ "sroi_ket": {
+  "id": "Contoh paket sekitar 10 gedung di Jawa Barat dengan total 143,55 kWp, pemakaian 25.000 kWh per bulan, tarif sosial Rp925 per kWh. Modal, biaya tahunan, dan emisi dari alat hitung PLTS atap dengan isian yang sama; biaya ganti adalah inverter 8 persen modal tiap 12 tahun (tahun ke-12 dan ke-24). Penghematan tagihan tidak masuk daftar dampak SROI, sehingga hasilnya hanya memuat manfaat emisi dan jauh di bawah 1. Alat hitung PLTS memperkirakan modal kembali sekitar 11 tahun dari tagihan. Jam belajar atau kasus sakit baru boleh diisi bila sudah diukur.",
+  "en": "An example bundle of about 10 buildings in West Java, 143.55 kWp in total, using 25,000 kWh a month at the social tariff of Rp925 per kWh. Capital, yearly cost and emissions come from the rooftop calculator with the same inputs; replacement is an inverter at 8 percent of capital every 12 years (years 12 and 24). Bill savings are not among the SROI impacts, so the ratio holds only the emission benefit and sits well below 1. The rooftop calculator puts payback from bills at about 11 years. Fill study hours or illness cases only once measured.",
+  "zh": "示例为西爪哇约10栋建筑打包,合计143.55千瓦峰值,月用电25000千瓦时,社会电价每千瓦时925印尼盾。投资、年费用和排放来自同样输入的屋顶光伏计算器;更换费为逆变器,每12年一次(第12年和第24年),按投资8%计。电费节省不在SROI影响项内,因此比值只含减排效益,远低于1。计算器估计靠节省电费约11年回本。学习时间或病例数须实测后才可填写。"
+ }
+}

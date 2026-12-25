@@ -1,0 +1,2060 @@
+{
+ "berkas": "riset.json",
+ "tanggal": "2026-12-25",
+ "tanpa_jejak": true,
+ "baris": [
+  {
+   "id": "garuda-5986158",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Udayana University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7125241649",
+    "kampus": "https://openalex.org/W7125241649"
+   }
+  },
+  {
+   "id": "garuda-5996972",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7130953025"
+   }
+  },
+  {
+   "id": "garuda-6007213",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7222543095"
+   }
+  },
+  {
+   "id": "garuda-6059749",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "State University of Jakarta"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7161154240",
+    "kampus": "https://openalex.org/W7161154240"
+   }
+  },
+  {
+   "id": "garuda-6203540",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Sekolah Tinggi Teknologi Kedirgantaraan"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7160114992",
+    "kampus": "https://openalex.org/W7160114992"
+   }
+  },
+  {
+   "id": "garuda-6256414",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Universitas Satya Terra Bhinneka"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7160902503",
+    "kampus": "https://openalex.org/W7160902503"
+   }
+  },
+  {
+   "id": "garuda-6268044",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Al-Azhar University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7162297848",
+    "kampus": "https://openalex.org/W7162297848"
+   }
+  },
+  {
+   "id": "garuda-6329116",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Kementerian Energi dan Sumber Daya Mineral"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7163382908",
+    "kampus": "https://openalex.org/W7163382908"
+   }
+  },
+  {
+   "id": "garuda-6662906",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Sekolah Tinggi Manajemen Informatika dan Komputer DCI"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7223365687",
+    "kampus": "https://openalex.org/W7223365687"
+   }
+  },
+  {
+   "id": "garuda-6791654",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Sekolah Tinggi Teknologi Wastukancana"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7204702681",
+    "kampus": "https://openalex.org/W7204702681"
+   }
+  },
+  {
+   "id": "garuda-4961685",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Politeknik Negeri Sriwijaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409018349",
+    "kampus": "https://openalex.org/W4409018349"
+   }
+  },
+  {
+   "id": "garuda-4991093",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Politeknik Negeri Sriwijaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409018349",
+    "kampus": "https://openalex.org/W4409018349"
+   }
+  },
+  {
+   "id": "garuda-5009892",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "State University of Gorontalo"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409765700",
+    "kampus": "https://openalex.org/W4409765700"
+   }
+  },
+  {
+   "id": "garuda-5362638",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4413417165"
+   }
+  },
+  {
+   "id": "garuda-5631965",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4413417165"
+   }
+  },
+  {
+   "id": "garuda-5790937",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Indonesia Open University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4417178966",
+    "kampus": "https://openalex.org/W4417178966"
+   }
+  },
+  {
+   "id": "garuda-5881848",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Politeknik Penerbangan Indonesia Curug"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7220395470",
+    "kampus": "https://openalex.org/W7220395470"
+   }
+  },
+  {
+   "id": "garuda-5892708",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "University of Nusa Cendana"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7221688161",
+    "kampus": "https://openalex.org/W7221688161"
+   }
+  },
+  {
+   "id": "garuda-5943632",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Mayasari Bakti"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7203858305",
+    "kampus": "https://openalex.org/W7203858305"
+   }
+  },
+  {
+   "id": "garuda-6194080",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Gajayana Malang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7160195697",
+    "kampus": "https://openalex.org/W7160195697"
+   }
+  },
+  {
+   "id": "garuda-4004576",
+   "isi": {
+    "sitasi": 14,
+    "kampus": "University of Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4389523254",
+    "kampus": "https://openalex.org/W4389523254"
+   }
+  },
+  {
+   "id": "garuda-4127806",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Universitas Teknologi Sumbawa"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4400431772",
+    "kampus": "https://openalex.org/W4400431772"
+   }
+  },
+  {
+   "id": "garuda-4327816",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Sultan Ageng Tirtayasa University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7218394625",
+    "kampus": "https://openalex.org/W7218394625"
+   }
+  },
+  {
+   "id": "garuda-4452805",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "University of Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7221453329",
+    "kampus": "https://openalex.org/W7221453329"
+   }
+  },
+  {
+   "id": "garuda-4474378",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Pusat Pengembangan Sumber Daya Manusia Minyak dan Gas Bumi"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4400510687",
+    "kampus": "https://openalex.org/W4400510687"
+   }
+  },
+  {
+   "id": "garuda-4497042",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "State University of Malang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4400153833",
+    "kampus": "https://openalex.org/W4400153833"
+   }
+  },
+  {
+   "id": "garuda-4602348",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Institut Teknologi PLN"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4404719778",
+    "kampus": "https://openalex.org/W4404719778"
+   }
+  },
+  {
+   "id": "garuda-4674472",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Politeknik Negeri Sriwijaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4404708855",
+    "kampus": "https://openalex.org/W4404708855"
+   }
+  },
+  {
+   "id": "garuda-4685359",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Mercu Buana University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4412418948",
+    "kampus": "https://openalex.org/W4412418948"
+   }
+  },
+  {
+   "id": "garuda-4714626",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Pendidikan Ganesha"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4415154977",
+    "kampus": "https://openalex.org/W4415154977"
+   }
+  },
+  {
+   "id": "garuda-4721410",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Riau University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409440657",
+    "kampus": "https://openalex.org/W4409440657"
+   }
+  },
+  {
+   "id": "garuda-4758173",
+   "isi": {
+    "sitasi": 12,
+    "kampus": "University of Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4411402712",
+    "kampus": "https://openalex.org/W4411402712"
+   }
+  },
+  {
+   "id": "garuda-4790929",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Universitas Pembangunan Panca Budi Medan"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7124315652",
+    "kampus": "https://openalex.org/W7124315652"
+   }
+  },
+  {
+   "id": "garuda-4810639",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Politeknik Negeri Medan"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409844986",
+    "kampus": "https://openalex.org/W4409844986"
+   }
+  },
+  {
+   "id": "garuda-4848790",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Pendidikan Ganesha"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409824464",
+    "kampus": "https://openalex.org/W4409824464"
+   }
+  },
+  {
+   "id": "garuda-5059033",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas PGRI Semarang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409772520",
+    "kampus": "https://openalex.org/W4409772520"
+   }
+  },
+  {
+   "id": "garuda-5577857",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Riau University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4409440657",
+    "kampus": "https://openalex.org/W4409440657"
+   }
+  },
+  {
+   "id": "garuda-5666254",
+   "isi": {
+    "sitasi": 12,
+    "kampus": "University of Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4411402712",
+    "kampus": "https://openalex.org/W4411402712"
+   }
+  },
+  {
+   "id": "garuda-5667444",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Universitas Teknologi Sumbawa"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4400431772",
+    "kampus": "https://openalex.org/W4400431772"
+   }
+  },
+  {
+   "id": "garuda-5807441",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Jenderal Achmad Yani"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7114768398",
+    "kampus": "https://openalex.org/W7114768398"
+   }
+  },
+  {
+   "id": "garuda-6442183",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "State University of Malang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W7168369943",
+    "kampus": "https://openalex.org/W7168369943"
+   }
+  },
+  {
+   "id": "garuda-3268295",
+   "isi": {
+    "sitasi": 10,
+    "kampus": "Institut Teknologi Nasional Malang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4319831194",
+    "kampus": "https://openalex.org/W4319831194"
+   }
+  },
+  {
+   "id": "garuda-3341750",
+   "isi": {
+    "sitasi": 9,
+    "kampus": "University of Singaperbangsa Karawang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4322767541",
+    "kampus": "https://openalex.org/W4322767541"
+   }
+  },
+  {
+   "id": "garuda-3341752",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "University of Singaperbangsa Karawang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4322767630",
+    "kampus": "https://openalex.org/W4322767630"
+   }
+  },
+  {
+   "id": "garuda-3382659",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Universitas Sumatera Utara"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4360602236",
+    "kampus": "https://openalex.org/W4360602236"
+   }
+  },
+  {
+   "id": "garuda-3547846",
+   "isi": {
+    "sitasi": 11,
+    "kampus": "Universitas Pendidikan Ganesha"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4415155121",
+    "kampus": "https://openalex.org/W4415155121"
+   }
+  },
+  {
+   "id": "garuda-3625506",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Institut Teknologi Padang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4383098843",
+    "kampus": "https://openalex.org/W4383098843"
+   }
+  },
+  {
+   "id": "garuda-3749015",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Politeknik Elektronika Negeri Surabaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4387168238",
+    "kampus": "https://openalex.org/W4387168238"
+   }
+  },
+  {
+   "id": "garuda-3792045",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "University of Singaperbangsa Karawang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4386641659",
+    "kampus": "https://openalex.org/W4386641659"
+   }
+  },
+  {
+   "id": "garuda-3827908",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Universitas PGRI Palembang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4388916813",
+    "kampus": "https://openalex.org/W4388916813"
+   }
+  },
+  {
+   "id": "garuda-3850848",
+   "isi": {
+    "sitasi": 9
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4380790146"
+   }
+  },
+  {
+   "id": "garuda-4208468",
+   "isi": {
+    "sitasi": 6,
+    "kampus": "Universitas Muhammadiyah Prof Dr Hamka"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4391966696",
+    "kampus": "https://openalex.org/W4391966696"
+   }
+  },
+  {
+   "id": "garuda-4314129",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Universitas Sumatera Utara"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4360602236",
+    "kampus": "https://openalex.org/W4360602236"
+   }
+  },
+  {
+   "id": "garuda-4856020",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Institut Teknologi Padang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4383098843",
+    "kampus": "https://openalex.org/W4383098843"
+   }
+  },
+  {
+   "id": "garuda-5094892",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Politeknik Perkapalan Negeri Surabaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4411247721",
+    "kampus": "https://openalex.org/W4411247721"
+   }
+  },
+  {
+   "id": "garuda-5483395",
+   "isi": {
+    "sitasi": 10,
+    "kampus": "Politeknik Negeri Malang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4378806459",
+    "kampus": "https://openalex.org/W4378806459"
+   }
+  },
+  {
+   "id": "garuda-2595017",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Politeknik Manufaktur Ceper"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4221032475",
+    "kampus": "https://openalex.org/W4221032475"
+   }
+  },
+  {
+   "id": "garuda-2608525",
+   "isi": {
+    "sitasi": 25,
+    "kampus": "Diponegoro University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4229013822",
+    "kampus": "https://openalex.org/W4229013822"
+   }
+  },
+  {
+   "id": "garuda-2858484",
+   "isi": {
+    "sitasi": 21,
+    "kampus": "Universitas Riau Kepulauan"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4283738811",
+    "kampus": "https://openalex.org/W4283738811"
+   }
+  },
+  {
+   "id": "garuda-2872883",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Universitas Jember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4282921286",
+    "kampus": "https://openalex.org/W4282921286"
+   }
+  },
+  {
+   "id": "garuda-2977439",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "University of Bangka Belitung"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4327666873",
+    "kampus": "https://openalex.org/W4327666873"
+   }
+  },
+  {
+   "id": "garuda-3033002",
+   "isi": {
+    "sitasi": 43,
+    "kampus": "Universitas Serambi Mekkah"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4308081109",
+    "kampus": "https://openalex.org/W4308081109"
+   }
+  },
+  {
+   "id": "garuda-3073238",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "University of Singaperbangsa Karawang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4393243552",
+    "kampus": "https://openalex.org/W4393243552"
+   }
+  },
+  {
+   "id": "garuda-3073245",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "University of Singaperbangsa Karawang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4393243546",
+    "kampus": "https://openalex.org/W4393243546"
+   }
+  },
+  {
+   "id": "garuda-3112323",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Politeknik Negeri Cilacap"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4312673414",
+    "kampus": "https://openalex.org/W4312673414"
+   }
+  },
+  {
+   "id": "garuda-3173302",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Muhammadiyah Sumatera Utara"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4382120444",
+    "kampus": "https://openalex.org/W4382120444"
+   }
+  },
+  {
+   "id": "garuda-3306851",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Universitas Pembangunan Nasional Veteran Yogyakarta"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4410921216",
+    "kampus": "https://openalex.org/W4410921216"
+   }
+  },
+  {
+   "id": "garuda-3430672",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Khairun University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4385605906",
+    "kampus": "https://openalex.org/W4385605906"
+   }
+  },
+  {
+   "id": "garuda-5563493",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Politeknik Manufaktur Ceper"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4221032475",
+    "kampus": "https://openalex.org/W4221032475"
+   }
+  },
+  {
+   "id": "garuda-5584273",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Politeknik Negeri Cilacap"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4312673414",
+    "kampus": "https://openalex.org/W4312673414"
+   }
+  },
+  {
+   "id": "garuda-5683172",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "University of Bangka Belitung"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4327666873",
+    "kampus": "https://openalex.org/W4327666873"
+   }
+  },
+  {
+   "id": "garuda-2019427",
+   "isi": {
+    "sitasi": 12,
+    "kampus": "Universitas Muhammadiyah Sumatera Utara"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3131084478",
+    "kampus": "https://openalex.org/W3131084478"
+   }
+  },
+  {
+   "id": "garuda-2075600",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Katolik Widya Mandala Surabaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3170919121",
+    "kampus": "https://openalex.org/W3170919121"
+   }
+  },
+  {
+   "id": "garuda-2232300",
+   "isi": {
+    "sitasi": 8
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4319782708"
+   }
+  },
+  {
+   "id": "garuda-2239954",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Walisongo State Islamic University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3189348091",
+    "kampus": "https://openalex.org/W3189348091"
+   }
+  },
+  {
+   "id": "garuda-2243408",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Universitas Muhammadiyah Metro"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3182465617",
+    "kampus": "https://openalex.org/W3182465617"
+   }
+  },
+  {
+   "id": "garuda-2343209",
+   "isi": {
+    "sitasi": 24,
+    "kampus": "Diponegoro University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3216075321",
+    "kampus": "https://openalex.org/W3216075321"
+   }
+  },
+  {
+   "id": "garuda-2402577",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Universitas Muhammadiyah Metro"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4205333120",
+    "kampus": "https://openalex.org/W4205333120"
+   }
+  },
+  {
+   "id": "garuda-2473249",
+   "isi": {
+    "sitasi": 12
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4312532144"
+   }
+  },
+  {
+   "id": "garuda-2473269",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Institut Teknologi PLN"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3214135180",
+    "kampus": "https://openalex.org/W3214135180"
+   }
+  },
+  {
+   "id": "garuda-2996415",
+   "isi": {
+    "sitasi": 8,
+    "kampus": "Politeknik Keuangan Negara STAN"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4205351475",
+    "kampus": "https://openalex.org/W4205351475"
+   }
+  },
+  {
+   "id": "garuda-3845623",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Manado State University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3167862120",
+    "kampus": "https://openalex.org/W3167862120"
+   }
+  },
+  {
+   "id": "garuda-1737234",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Politeknik Kota Bharu"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3094248614",
+    "kampus": "https://openalex.org/W3094248614"
+   }
+  },
+  {
+   "id": "garuda-1748242",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Diponegoro University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3041362532",
+    "kampus": "https://openalex.org/W3041362532"
+   }
+  },
+  {
+   "id": "garuda-1767043",
+   "isi": {
+    "sitasi": 30,
+    "kampus": "Sumatera Institute of Technology"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3070815357",
+    "kampus": "https://openalex.org/W3070815357"
+   }
+  },
+  {
+   "id": "garuda-1821894",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "State University of Semarang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3046246312",
+    "kampus": "https://openalex.org/W3046246312"
+   }
+  },
+  {
+   "id": "garuda-1992888",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3129894629",
+    "kampus": "https://openalex.org/W3129894629"
+   }
+  },
+  {
+   "id": "garuda-1992889",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3130106162",
+    "kampus": "https://openalex.org/W3130106162"
+   }
+  },
+  {
+   "id": "garuda-1992890",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4285508766",
+    "kampus": "https://openalex.org/W4285508766"
+   }
+  },
+  {
+   "id": "garuda-1992893",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4285508726",
+    "kampus": "https://openalex.org/W4285508726"
+   }
+  },
+  {
+   "id": "garuda-1992894",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3129924902",
+    "kampus": "https://openalex.org/W3129924902"
+   }
+  },
+  {
+   "id": "garuda-2012514",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Udayana University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3198587775",
+    "kampus": "https://openalex.org/W3198587775"
+   }
+  },
+  {
+   "id": "garuda-2054438",
+   "isi": {
+    "sitasi": 76,
+    "kampus": "President University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3122809430",
+    "kampus": "https://openalex.org/W3122809430"
+   }
+  },
+  {
+   "id": "garuda-2114628",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Pamulang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3094240374",
+    "kampus": "https://openalex.org/W3094240374"
+   }
+  },
+  {
+   "id": "garuda-2163101",
+   "isi": {
+    "sitasi": 6,
+    "kampus": "Institut Teknologi Nasional Malang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3090486220",
+    "kampus": "https://openalex.org/W3090486220"
+   }
+  },
+  {
+   "id": "garuda-2245430",
+   "isi": {
+    "sitasi": 17,
+    "kampus": "Institut Teknologi PLN"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3198134431",
+    "kampus": "https://openalex.org/W3198134431"
+   }
+  },
+  {
+   "id": "garuda-2343218",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Diponegoro University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3214596701",
+    "kampus": "https://openalex.org/W3214596701"
+   }
+  },
+  {
+   "id": "garuda-2928429",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "State University of Jakarta"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3135788572",
+    "kampus": "https://openalex.org/W3135788572"
+   }
+  },
+  {
+   "id": "garuda-2930382",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Indonesia Open University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3125809419",
+    "kampus": "https://openalex.org/W3125809419"
+   }
+  },
+  {
+   "id": "garuda-3048926",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3216681240"
+   }
+  },
+  {
+   "id": "garuda-5074898",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Politeknik Kota Bharu"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3094248614",
+    "kampus": "https://openalex.org/W3094248614"
+   }
+  },
+  {
+   "id": "garuda-1051248",
+   "isi": {
+    "sitasi": 15,
+    "kampus": "Universitas Jayabaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2969694817",
+    "kampus": "https://openalex.org/W2969694817"
+   }
+  },
+  {
+   "id": "garuda-1100293",
+   "isi": {
+    "sitasi": 6
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3047419743"
+   }
+  },
+  {
+   "id": "garuda-1467665",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Udayana University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3197855597",
+    "kampus": "https://openalex.org/W3197855597"
+   }
+  },
+  {
+   "id": "garuda-1508176",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Yogyakarta State University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2969485928",
+    "kampus": "https://openalex.org/W2969485928"
+   }
+  },
+  {
+   "id": "garuda-1590848",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "University of Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3005844267",
+    "kampus": "https://openalex.org/W3005844267"
+   }
+  },
+  {
+   "id": "garuda-1636835",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Badan Pengkajian dan Penerapan Teknologi"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3004625086",
+    "kampus": "https://openalex.org/W3004625086"
+   }
+  },
+  {
+   "id": "garuda-1686799",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Universitas Widya Mataram Yogyakarta"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3036334903",
+    "kampus": "https://openalex.org/W3036334903"
+   }
+  },
+  {
+   "id": "garuda-1722934",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Negeri Padang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3194746115",
+    "kampus": "https://openalex.org/W3194746115"
+   }
+  },
+  {
+   "id": "garuda-2988125",
+   "isi": {
+    "sitasi": 3
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2967668003"
+   }
+  },
+  {
+   "id": "garuda-865061",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "University of Mataram"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2906168938",
+    "kampus": "https://openalex.org/W2906168938"
+   }
+  },
+  {
+   "id": "garuda-993404",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Jenderal Soedirman University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2942784824",
+    "kampus": "https://openalex.org/W2942784824"
+   }
+  },
+  {
+   "id": "garuda-993414",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2942774092",
+    "kampus": "https://openalex.org/W2942774092"
+   }
+  },
+  {
+   "id": "garuda-1014766",
+   "isi": {
+    "sitasi": 22,
+    "kampus": "Universitas Gadjah Mada"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2946036162",
+    "kampus": "https://openalex.org/W2946036162"
+   }
+  },
+  {
+   "id": "garuda-1111716",
+   "isi": {
+    "sitasi": 3
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2914357147"
+   }
+  },
+  {
+   "id": "garuda-1484511",
+   "isi": {
+    "sitasi": 9,
+    "kampus": "Indonesian Institute of Sciences"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2804971268",
+    "kampus": "https://openalex.org/W2804971268"
+   }
+  },
+  {
+   "id": "garuda-1485444",
+   "isi": {
+    "sitasi": 22,
+    "kampus": "Diponegoro University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2907526297",
+    "kampus": "https://openalex.org/W2907526297"
+   }
+  },
+  {
+   "id": "garuda-2289142",
+   "isi": {
+    "sitasi": 1
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3002045524"
+   }
+  },
+  {
+   "id": "garuda-3635981",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Universitas Kristen Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4385722583",
+    "kampus": "https://openalex.org/W4385722583"
+   }
+  },
+  {
+   "id": "garuda-604699",
+   "isi": {
+    "sitasi": 14,
+    "kampus": "Universitas Budi Luhur"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4245161224",
+    "kampus": "https://openalex.org/W4245161224"
+   }
+  },
+  {
+   "id": "garuda-625615",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "University of Brawijaya"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2807519812",
+    "kampus": "https://openalex.org/W2807519812"
+   }
+  },
+  {
+   "id": "garuda-700215",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Universitas Kristen Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2922526365",
+    "kampus": "https://openalex.org/W2922526365"
+   }
+  },
+  {
+   "id": "garuda-704698",
+   "isi": {
+    "sitasi": 23,
+    "kampus": "Universitas Darma Persada"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2891800276",
+    "kampus": "https://openalex.org/W2891800276"
+   }
+  },
+  {
+   "id": "garuda-802691",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Andalas University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2897513151",
+    "kampus": "https://openalex.org/W2897513151"
+   }
+  },
+  {
+   "id": "garuda-850722",
+   "isi": {
+    "sitasi": 191,
+    "kampus": "Diponegoro University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2911123202",
+    "kampus": "https://openalex.org/W2911123202"
+   }
+  },
+  {
+   "id": "garuda-1037982",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Insan Budi Utomo"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2921911904",
+    "kampus": "https://openalex.org/W2921911904"
+   }
+  },
+  {
+   "id": "garuda-1088083",
+   "isi": {
+    "sitasi": 18,
+    "kampus": "Universitas Ahmad Dahlan"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2771254961",
+    "kampus": "https://openalex.org/W2771254961"
+   }
+  },
+  {
+   "id": "garuda-1441948",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2773710278",
+    "kampus": "https://openalex.org/W2773710278"
+   }
+  },
+  {
+   "id": "garuda-1703798",
+   "isi": {
+    "sitasi": 16,
+    "kampus": "Universitas Negeri Padang"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2797784027",
+    "kampus": "https://openalex.org/W2797784027"
+   }
+  },
+  {
+   "id": "garuda-2973459",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3008402106"
+   }
+  },
+  {
+   "id": "garuda-2988122",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "University of Petroleum"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2982211418",
+    "kampus": "https://openalex.org/W2982211418"
+   }
+  },
+  {
+   "id": "garuda-523406",
+   "isi": {
+    "sitasi": 13,
+    "kampus": "Jenderal Soedirman University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2625293550",
+    "kampus": "https://openalex.org/W2625293550"
+   }
+  },
+  {
+   "id": "garuda-533162",
+   "isi": {
+    "sitasi": 9,
+    "kampus": "Universitas Syiah Kuala"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2618605179",
+    "kampus": "https://openalex.org/W2618605179"
+   }
+  },
+  {
+   "id": "garuda-542421",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Andalas University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2590632177",
+    "kampus": "https://openalex.org/W2590632177"
+   }
+  },
+  {
+   "id": "garuda-555233",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Sultan Agung Islamic University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2907862603",
+    "kampus": "https://openalex.org/W2907862603"
+   }
+  },
+  {
+   "id": "garuda-565714",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2782079964",
+    "kampus": "https://openalex.org/W2782079964"
+   }
+  },
+  {
+   "id": "garuda-657673",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Sriwijaya University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2784788163",
+    "kampus": "https://openalex.org/W2784788163"
+   }
+  },
+  {
+   "id": "garuda-748064",
+   "isi": {
+    "sitasi": 26
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2790678161"
+   }
+  },
+  {
+   "id": "garuda-752592",
+   "isi": {
+    "sitasi": 2
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2772930839"
+   }
+  },
+  {
+   "id": "garuda-853307",
+   "isi": {
+    "sitasi": 59
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2948849675"
+   }
+  },
+  {
+   "id": "garuda-907649",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Insan Budi Utomo"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2921911904",
+    "kampus": "https://openalex.org/W2921911904"
+   }
+  },
+  {
+   "id": "garuda-1441836",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2597764836",
+    "kampus": "https://openalex.org/W2597764836"
+   }
+  },
+  {
+   "id": "garuda-1441842",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2596946210",
+    "kampus": "https://openalex.org/W2596946210"
+   }
+  },
+  {
+   "id": "garuda-1513822",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Tanjungpura University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2603676147",
+    "kampus": "https://openalex.org/W2603676147"
+   }
+  },
+  {
+   "id": "garuda-1645949",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2594972881",
+    "kampus": "https://openalex.org/W2594972881"
+   }
+  },
+  {
+   "id": "garuda-1773143",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Universitas Islam Indonesia"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2762465335",
+    "kampus": "https://openalex.org/W2762465335"
+   }
+  },
+  {
+   "id": "garuda-1965883",
+   "isi": {
+    "sitasi": 2,
+    "kampus": "Sekolah Tingi Pertanian Kutai Timur"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2891316512",
+    "kampus": "https://openalex.org/W2891316512"
+   }
+  },
+  {
+   "id": "garuda-920716",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Padjadjaran University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2605324884",
+    "kampus": "https://openalex.org/W2605324884"
+   }
+  },
+  {
+   "id": "garuda-963238",
+   "isi": {
+    "sitasi": 7,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2594972881",
+    "kampus": "https://openalex.org/W2594972881"
+   }
+  },
+  {
+   "id": "garuda-760313",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2901843958",
+    "kampus": "https://openalex.org/W2901843958"
+   }
+  },
+  {
+   "id": "garuda-760322",
+   "isi": {
+    "sitasi": 24,
+    "kampus": "Institut Teknologi Sepuluh Nopember"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2893779272",
+    "kampus": "https://openalex.org/W2893779272"
+   }
+  },
+  {
+   "id": "garuda-526427",
+   "isi": {
+    "sitasi": 23,
+    "kampus": "Universitas Muhammadiyah Metro"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2778886269",
+    "kampus": "https://openalex.org/W2778886269"
+   }
+  },
+  {
+   "id": "garuda-526449",
+   "isi": {
+    "sitasi": 24,
+    "kampus": "Universitas Muhammadiyah Metro"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2778633974",
+    "kampus": "https://openalex.org/W2778633974"
+   }
+  },
+  {
+   "id": "garuda-1568506",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Badan Pengkajian dan Penerapan Teknologi"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2619423432",
+    "kampus": "https://openalex.org/W2619423432"
+   }
+  },
+  {
+   "id": "garuda-329968",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Lampung University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W1519177869",
+    "kampus": "https://openalex.org/W1519177869"
+   }
+  },
+  {
+   "id": "garuda-773571",
+   "isi": {
+    "sitasi": 7
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W1551217830"
+   }
+  },
+  {
+   "id": "garuda-1624409",
+   "isi": {
+    "sitasi": 6
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2902671202"
+   }
+  },
+  {
+   "id": "garuda-4787422",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Pancasila University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W1595493333",
+    "kampus": "https://openalex.org/W1595493333"
+   }
+  },
+  {
+   "id": "garuda-5524863",
+   "isi": {
+    "sitasi": 6
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2902671202"
+   }
+  },
+  {
+   "id": "garuda-1300262",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Mulawarman University"
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2747681661",
+    "kampus": "https://openalex.org/W2747681661"
+   }
+  },
+  {
+   "id": "garuda-773386",
+   "isi": {
+    "sitasi": 7
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4242138883"
+   }
+  },
+  {
+   "id": "garuda-933239",
+   "isi": {
+    "sitasi": 41
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2564548424"
+   }
+  },
+  {
+   "id": "garuda-1624500",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2905669581"
+   }
+  },
+  {
+   "id": "garuda-5524954",
+   "isi": {
+    "sitasi": 0
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2905669581"
+   }
+  },
+  {
+   "id": "garuda-1494381",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Indian Institute of Technology Kanpur",
+    "tahun": 2020
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3032371766",
+    "kampus": "https://openalex.org/W3032371766",
+    "tahun": "https://openalex.org/W3032371766"
+   }
+  },
+  {
+   "id": "garuda-1567452",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "National Nuclear Energy Agency of Indonesia",
+    "tahun": 2012
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2625823933",
+    "kampus": "https://openalex.org/W2625823933",
+    "tahun": "https://openalex.org/W2625823933"
+   }
+  },
+  {
+   "id": "garuda-1835524",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Teknologi Yogyakarta",
+    "tahun": 2018
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4411111065",
+    "kampus": "https://openalex.org/W4411111065",
+    "tahun": "https://openalex.org/W4411111065"
+   }
+  },
+  {
+   "id": "garuda-2235868",
+   "isi": {
+    "sitasi": 4,
+    "kampus": "Diponegoro University",
+    "tahun": 2021
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W3183499116",
+    "kampus": "https://openalex.org/W3183499116",
+    "tahun": "https://openalex.org/W3183499116"
+   }
+  },
+  {
+   "id": "garuda-277559",
+   "isi": {
+    "sitasi": 35,
+    "kampus": "Universitas Islam Negeri Maulana Malik Ibrahim",
+    "tahun": 2014
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W1480125609",
+    "kampus": "https://openalex.org/W1480125609",
+    "tahun": "https://openalex.org/W1480125609"
+   }
+  },
+  {
+   "id": "garuda-2862247",
+   "isi": {
+    "sitasi": 3,
+    "kampus": "Universitas Islam Indonesia",
+    "tahun": 2014
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2521920236",
+    "kampus": "https://openalex.org/W2521920236",
+    "tahun": "https://openalex.org/W2521920236"
+   }
+  },
+  {
+   "id": "garuda-3872820",
+   "isi": {
+    "sitasi": 5,
+    "kampus": "Universitas Teknologi Sumbawa",
+    "tahun": 2023
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4389600114",
+    "kampus": "https://openalex.org/W4389600114",
+    "tahun": "https://openalex.org/W4389600114"
+   }
+  },
+  {
+   "id": "garuda-4763787",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Universitas Negeri Surabaya",
+    "tahun": 2024
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4404800527",
+    "kampus": "https://openalex.org/W4404800527",
+    "tahun": "https://openalex.org/W4404800527"
+   }
+  },
+  {
+   "id": "garuda-5437266",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Politeknik Negeri Ujung Pandang",
+    "tahun": 2025
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4415139984",
+    "kampus": "https://openalex.org/W4415139984",
+    "tahun": "https://openalex.org/W4415139984"
+   }
+  },
+  {
+   "id": "garuda-565652",
+   "isi": {
+    "sitasi": 0,
+    "kampus": "Muhammadiyah University of Surakarta",
+    "tahun": 2015
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2565783251",
+    "kampus": "https://openalex.org/W2565783251",
+    "tahun": "https://openalex.org/W2565783251"
+   }
+  },
+  {
+   "id": "garuda-757609",
+   "isi": {
+    "sitasi": 4,
+    "tahun": 2018
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2942496567",
+    "tahun": "https://openalex.org/W2942496567"
+   }
+  },
+  {
+   "id": "garuda-903985",
+   "isi": {
+    "sitasi": 1,
+    "kampus": "Universitas Teknologi Yogyakarta",
+    "tahun": 2018
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W4411111065",
+    "kampus": "https://openalex.org/W4411111065",
+    "tahun": "https://openalex.org/W4411111065"
+   }
+  },
+  {
+   "id": "garuda-945250",
+   "isi": {
+    "sitasi": 9,
+    "tahun": 2016
+   },
+   "sumber": {
+    "sitasi": "https://openalex.org/W2600585238",
+    "tahun": "https://openalex.org/W2600585238"
+   }
+  },
+  {
+   "id": "garuda-3130734",
+   "isi": {
+    "doi": "10.58522/ppsdm22.v6i1.34"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.58522/ppsdm22.v6i1.34"
+   }
+  },
+  {
+   "id": "garuda-3181277",
+   "isi": {
+    "doi": "10.57084/andasih.v1i1.374"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.57084/andasih.v1i1.374"
+   }
+  },
+  {
+   "id": "garuda-5307755",
+   "isi": {
+    "doi": "10.12962/j25023659.v5i1.5062"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.12962/j25023659.v5i1.5062"
+   }
+  },
+  {
+   "id": "garuda-829195",
+   "isi": {
+    "doi": "10.22373/crc.v1i1.1381"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.22373/crc.v1i1.1381"
+   }
+  },
+  {
+   "id": "garuda-833286",
+   "isi": {
+    "doi": "10.34151/technoscientia.v11i1.113"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.34151/technoscientia.v11i1.113"
+   }
+  },
+  {
+   "id": "garuda-477103",
+   "isi": {
+    "doi": "10.24198/dharmakarya.v4i1.9031"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.24198/dharmakarya.v4i1.9031"
+   }
+  },
+  {
+   "id": "garuda-357304",
+   "isi": {
+    "kampus": "Sekolah Tinggi Teknologi Industri (STTIND) Padang",
+    "doi": "10.21063/jtm.2014.v4.i2.49-58"
+   },
+   "sumber": {
+    "kampus": "https://doi.org/10.21063/jtm.2014.v4.i2.49-58",
+    "doi": "https://doi.org/10.21063/jtm.2014.v4.i2.49-58"
+   }
+  },
+  {
+   "id": "garuda-498500",
+   "isi": {
+    "doi": "10.29303/d.v3i1.88"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.29303/d.v3i1.88"
+   }
+  },
+  {
+   "id": "garuda-417937",
+   "isi": {
+    "doi": "10.18196/st.v15i1.440"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.18196/st.v15i1.440"
+   }
+  },
+  {
+   "id": "garuda-498287",
+   "isi": {
+    "doi": "10.29303/d.v2i2.103"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.29303/d.v2i2.103"
+   }
+  },
+  {
+   "id": "garuda-746985",
+   "isi": {
+    "doi": "10.47599/bsdg.v7i3.110"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.47599/bsdg.v7i3.110"
+   }
+  },
+  {
+   "id": "garuda-816020",
+   "isi": {
+    "doi": "10.37859/jp.v3i1.151"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.37859/jp.v3i1.151"
+   }
+  },
+  {
+   "id": "garuda-746989",
+   "isi": {
+    "doi": "10.47599/bsdg.v2i1.202"
+   },
+   "sumber": {
+    "doi": "https://doi.org/10.47599/bsdg.v2i1.202"
+   }
+  },
+  {
+   "id": "garuda-449876",
+   "isi": {
+    "tahun": 2015,
+    "doi": "10.23917/emitor.v15i1.1756"
+   },
+   "sumber": {
+    "tahun": "https://doi.org/10.23917/emitor.v15i1.1756",
+    "doi": "https://doi.org/10.23917/emitor.v15i1.1756"
+   }
+  }
+ ]
+}

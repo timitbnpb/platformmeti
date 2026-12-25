@@ -1,0 +1,386 @@
+{
+ "lapis": "publik",
+ "diperiksa": "2026-12-25",
+ "sumber": {
+  "irena-lcoe": {
+   "judul": "IRENA, Renewable Power Generation Costs (LCOE dunia, USD 2025), lewat Our World in Data",
+   "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "irena-2024": {
+   "judul": "IRENA, Renewable Power Generation Costs in 2024 (Juli 2025)",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "irena-id": {
+   "judul": "IRENA, Socio-economic Footprint of the Energy Transition: Indonesia (2023), LCOE 2019 kutipan IESR dan Agora",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jan/IRENA_Socioeconomic_footprint_Indonesia_2023.pdf",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "bnef": {
+   "judul": "BloombergNEF, 1 Desember 2026: harga paket baterai",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "iea-h2": {
+   "judul": "IEA, Global Hydrogen Review 2025, ringkasan eksekutif",
+   "url": "https://www.iea.org/reports/global-hydrogen-review-2025/executive-summary",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "longi": {
+   "judul": "LONGi, 15 Juli 2026: tandem perovskit-silikon 35,5%, disertifikasi ESTI",
+   "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+   "tanggal_periksa": "2026-12-25"
+  }
+ },
+ "baris": [
+  {
+   "id": "surya-lcoe",
+   "tek": "surya",
+   "ukuran": {
+    "id": "Biaya listrik (LCOE)",
+    "en": "Cost of power (LCOE)"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 4.35,
+    "tahun": 2025,
+    "s": [
+     "irena-lcoe"
+    ],
+    "siapa": {
+     "id": "rata-rata dunia",
+     "en": "world average"
+    }
+   },
+   "indonesia": {
+    "nilai": 5.84,
+    "tahun": 2019,
+    "s": [
+     "irena-id"
+    ],
+    "siapa": {
+     "id": "Indonesia, batas bawah rentang",
+     "en": "Indonesia, low end of range"
+    },
+    "atas": 10.28
+   }
+  },
+  {
+   "id": "surya-capex",
+   "tek": "surya",
+   "ukuran": {
+    "id": "Biaya pasang PLTS skala besar",
+    "en": "Utility solar installed cost"
+   },
+   "satuan": {
+    "id": "USD/kW",
+    "en": "USD/kW"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 525,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "India",
+     "en": "India"
+    }
+   },
+   "indonesia": {
+    "nilai": 1133,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Asia lain, termasuk Indonesia",
+     "en": "Other Asia, including Indonesia"
+    }
+   }
+  },
+  {
+   "id": "surya-sel",
+   "tek": "surya",
+   "ukuran": {
+    "id": "Rekor efisiensi sel (laboratorium)",
+    "en": "Record cell efficiency (lab)"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%"
+   },
+   "arah": "tinggi",
+   "dunia": {
+    "nilai": 35.5,
+    "tahun": 2026,
+    "s": [
+     "longi"
+    ],
+    "siapa": {
+     "id": "LONGi, tandem perovskit di atas silikon",
+     "en": "LONGi, perovskite on silicon tandem"
+    }
+   },
+   "indonesia": null
+  },
+  {
+   "id": "angin-lcoe",
+   "tek": "angin",
+   "ukuran": {
+    "id": "Biaya listrik (LCOE)",
+    "en": "Cost of power (LCOE)"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 3.29,
+    "tahun": 2025,
+    "s": [
+     "irena-lcoe"
+    ],
+    "siapa": {
+     "id": "rata-rata dunia",
+     "en": "world average"
+    }
+   },
+   "indonesia": {
+    "nilai": 8.75,
+    "tahun": 2020,
+    "s": [
+     "irena-lcoe"
+    ],
+    "siapa": {
+     "id": "Indonesia",
+     "en": "Indonesia"
+    }
+   }
+  },
+  {
+   "id": "air-lcoe",
+   "tek": "air",
+   "ukuran": {
+    "id": "Biaya listrik (LCOE)",
+    "en": "Cost of power (LCOE)"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 6.17,
+    "tahun": 2025,
+    "s": [
+     "irena-lcoe"
+    ],
+    "siapa": {
+     "id": "rata-rata dunia",
+     "en": "world average"
+    }
+   },
+   "indonesia": null
+  },
+  {
+   "id": "pb-lcoe",
+   "tek": "panas-bumi",
+   "ukuran": {
+    "id": "Biaya listrik (LCOE)",
+    "en": "Cost of power (LCOE)"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 3.3,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Turki",
+     "en": "Türkiye"
+    }
+   },
+   "indonesia": {
+    "nilai": 9.0,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Indonesia",
+     "en": "Indonesia"
+    }
+   }
+  },
+  {
+   "id": "pb-capex",
+   "tek": "panas-bumi",
+   "ukuran": {
+    "id": "Biaya pasang",
+    "en": "Installed cost"
+   },
+   "satuan": {
+    "id": "USD/kW",
+    "en": "USD/kW"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 1217,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Turki",
+     "en": "Türkiye"
+    }
+   },
+   "indonesia": {
+    "nilai": 6042,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Indonesia",
+     "en": "Indonesia"
+    }
+   }
+  },
+  {
+   "id": "pb-fk",
+   "tek": "panas-bumi",
+   "ukuran": {
+    "id": "Faktor kapasitas",
+    "en": "Capacity factor"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%"
+   },
+   "arah": "tinggi",
+   "dunia": {
+    "nilai": 91,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Selandia Baru dan Turki",
+     "en": "New Zealand and Türkiye"
+    }
+   },
+   "indonesia": {
+    "nilai": 85,
+    "tahun": 2024,
+    "s": [
+     "irena-2024"
+    ],
+    "siapa": {
+     "id": "Indonesia",
+     "en": "Indonesia"
+    }
+   }
+  },
+  {
+   "id": "bio-lcoe",
+   "tek": "bioenergi",
+   "ukuran": {
+    "id": "Biaya listrik (LCOE)",
+    "en": "Cost of power (LCOE)"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 8.55,
+    "tahun": 2025,
+    "s": [
+     "irena-lcoe"
+    ],
+    "siapa": {
+     "id": "rata-rata dunia",
+     "en": "world average"
+    }
+   },
+   "indonesia": {
+    "nilai": 4.68,
+    "tahun": 2019,
+    "s": [
+     "irena-id"
+    ],
+    "siapa": {
+     "id": "Indonesia, batas bawah rentang",
+     "en": "Indonesia, low end of range"
+    },
+    "atas": 11.4
+   }
+  },
+  {
+   "id": "simpan-pack",
+   "tek": "penyimpanan",
+   "ukuran": {
+    "id": "Harga paket baterai litium",
+    "en": "Lithium battery pack price"
+   },
+   "satuan": {
+    "id": "USD/kWh",
+    "en": "USD/kWh"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 117,
+    "tahun": 2026,
+    "s": [
+     "bnef"
+    ],
+    "siapa": {
+     "id": "rata-rata dunia",
+     "en": "world average"
+    }
+   },
+   "indonesia": null
+  },
+  {
+   "id": "h2-elektroliser",
+   "tek": "hidrogen",
+   "ukuran": {
+    "id": "Biaya elektroliser",
+    "en": "Electrolyser cost"
+   },
+   "satuan": {
+    "id": "USD/kW",
+    "en": "USD/kW"
+   },
+   "arah": "rendah",
+   "dunia": {
+    "nilai": 600,
+    "tahun": 2025,
+    "s": [
+     "iea-h2"
+    ],
+    "siapa": {
+     "id": "Buatan Tiongkok di Tiongkok",
+     "en": "Chinese units in China"
+    },
+    "atas": 1200
+   },
+   "indonesia": null
+  }
+ ]
+}

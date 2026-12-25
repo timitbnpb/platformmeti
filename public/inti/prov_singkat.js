@@ -17,3 +17,5 @@ export function kodeProv(teks) {
   for (const [k, [nama, singkat]] of Object.entries(PROV)) if (t === nama.toLowerCase() || t === singkat.toLowerCase()) return k;
   return t === "yogyakarta" ? "34" : t === "jakarta" ? "31" : "";
 }
+/** Papua (91) dan Papua Barat (92) dimekarkan pada 2022: angka sebelum itu mencakup provinsi pecahannya dan tidak boleh dibaca sebagai angka provinsi sekarang. */
+export const praPemekaran = (kode, tahun) => (kode === "91" || kode === "92") && Number(tahun) < 2022;

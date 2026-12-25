@@ -1,0 +1,541 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "sk_sukuk_hijau",
+   "isi": {
+    "tahun": 2018,
+    "pelaksana": [
+     "Pemerintah Indonesia"
+    ]
+   },
+   "sumber": {
+    "tahun": "https://en.wikipedia.org/wiki/Climate_finance_in_Indonesia",
+    "pelaksana": "https://en.wikipedia.org/wiki/Climate_finance_in_Indonesia"
+   }
+  },
+  {
+   "id": "pd_aiib_pln-east-java-bali-power-distribution-strengthening-project",
+   "isi": {
+    "prov": [
+     "Jawa Timur",
+     "Bali"
+    ],
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.aiib.org/en/projects/details/2021/approved/Indonesia-PLN-East-Java-Bali-Power-Distribution-Strengthening-Project.html",
+    "pelaksana": "https://www.aiib.org/en/projects/details/2021/approved/Indonesia-PLN-East-Java-Bali-Power-Distribution-Strengthening-Project.html"
+   }
+  },
+  {
+   "id": "pd_gs_1618",
+   "isi": {
+    "prov": [
+     "Sulawesi Selatan"
+    ]
+   },
+   "sumber": {
+    "prov": "https://public-api.goldstandard.org/projects/1618"
+   }
+  },
+  {
+   "id": "pd_gs_316",
+   "isi": {
+    "prov": [
+     "Sumatera Selatan"
+    ]
+   },
+   "sumber": {
+    "prov": "https://en.wikipedia.org/wiki/Geothermal_power_in_Indonesia"
+   }
+  },
+  {
+   "id": "pd_jetp_prog_grant-for-patuha-unit-2-geothermal-power",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ],
+    "pelaksana": [
+     "PT Geo Dipa Energi"
+    ]
+   },
+   "sumber": {
+    "prov": "https://gec.jp/jcm/projects/23jfjcm_idn_01/",
+    "pelaksana": "https://gec.jp/jcm/projects/23jfjcm_idn_01/"
+   }
+  },
+  {
+   "id": "pd_wb_P003835",
+   "isi": {
+    "prov": [
+     "Jawa Barat",
+     "Jawa Timur",
+     "Jawa Tengah"
+    ],
+    "pelaksana": [
+     "Perusahaan Listrik Negara (PLN)"
+    ]
+   },
+   "sumber": {
+    "prov": "https://search.worldbank.org/api/v2/projects?format=json&id=P003835&fl=*",
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&id=P003835&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P004007",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ],
+    "pelaksana": [
+     "Perusahaan Listrik Negara (PLN)"
+    ]
+   },
+   "sumber": {
+    "prov": "https://search.worldbank.org/api/v2/projects?format=json&id=P004007&fl=*",
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&id=P004007&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P112158",
+   "isi": {
+    "prov": [
+     "Jawa Barat",
+     "Jawa Tengah"
+    ]
+   },
+   "sumber": {
+    "prov": "https://search.worldbank.org/api/v2/projects?format=json&id=P112158&fl=*"
+   }
+  },
+  {
+   "id": "pi_AU_5_INK144_ID",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://d-portal.org/q.json?aid=AU-5-INK144-ID"
+   }
+  },
+  {
+   "id": "pi_AU_5_INO141",
+   "isi": {
+    "pelaksana": [
+     "Department of Foreign Affairs and Trade Australia"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=AU-5-INO141",
+    "jenis": "https://d-portal.org/q.json?aid=AU-5-INO141"
+   }
+  },
+  {
+   "id": "pi_CA_3_P010807001",
+   "isi": {
+    "pelaksana": [
+     "IBRD Trust Funds, World Bank"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=CA-3-P010807001"
+   }
+  },
+  {
+   "id": "pi_DE_1_201521186",
+   "isi": {
+    "pelaksana": [
+     "Badan Geologi, Kementerian ESDM",
+     "Bundesanstalt für Geowissenschaften und Rohstoffe (BGR)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=DE-1-201521186",
+    "jenis": "https://d-portal.org/q.json?aid=DE-1-201521186"
+   }
+  },
+  {
+   "id": "pi_DE_1_202022788",
+   "isi": {
+    "pelaksana": [
+     "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
+     "Direktorat Jenderal EBTKE, Kementerian ESDM"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=DE-1-202022788",
+    "jenis": "https://d-portal.org/q.json?aid=DE-1-202022788"
+   }
+  },
+  {
+   "id": "pi_DE_1_202268530",
+   "isi": {
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (Persero)",
+     "KfW"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=DE-1-202268530",
+    "jenis": "https://d-portal.org/q.json?aid=DE-1-202268530"
+   }
+  },
+  {
+   "id": "pi_FI_3_2013_2009091324",
+   "isi": {
+    "prov": [
+     "Riau",
+     "Kalimantan Tengah"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=FI-3-2013-2009091324",
+    "jenis": "https://d-portal.org/q.json?aid=FI-3-2013-2009091324"
+   }
+  },
+  {
+   "id": "pi_FI_3_2019_2019190411",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://d-portal.org/q.json?aid=FI-3-2019-2019190411"
+   }
+  },
+  {
+   "id": "pi_GB_1_204867_414",
+   "isi": {
+    "prov": [
+     "Jawa Timur"
+    ]
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=GB-1-204867-414"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_400400_402",
+   "isi": {
+    "pelaksana": [
+     "Institute for Essential Services Reform (IESR)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=GB-GOV-1-400400-402"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_26_ISPF_UKRI_3Z7RWMZ_MQ2BLFY_UVEHHJQ",
+   "isi": {
+    "prov": [
+     "Sulawesi Selatan"
+    ],
+    "pelaksana": [
+     "University of Manchester"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "prov": "https://ugm.ac.id/en/news/ugm-anthropologist-joins-international-research-on-floating-solar-panels-in-tanakeke-island/",
+    "pelaksana": "https://d-portal.org/q.json?aid=GB-GOV-26-ISPF-UKRI-3Z7RWMZ-MQ2BLFY-UVEHHJQ",
+    "jenis": "https://d-portal.org/q.json?aid=GB-GOV-26-ISPF-UKRI-3Z7RWMZ-MQ2BLFY-UVEHHJQ"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PPF_IDJ_000050",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://d-portal.org/q.json?aid=GB-GOV-3-PPF-IDJ-000050"
+   }
+  },
+  {
+   "id": "pi_KR_GOV_530_1421000_2024_005",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=KR-GOV-530-1421000_2024_005",
+    "jenis": "https://d-portal.org/q.json?aid=KR-GOV-530-1421000_2024_005"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF22NL1O",
+   "isi": {
+    "pelaksana": [
+     "Worldmeetings International B.V."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=NL-KVK-27378529-CERF22NL1O",
+    "jenis": "https://d-portal.org/q.json?aid=NL-KVK-27378529-CERF22NL1O"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF24ID4I",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ],
+    "pelaksana": [
+     "Kedutaan Besar Belanda di Jakarta"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=NL-KVK-27378529-CERF24ID4I",
+    "pelaksana": "https://d-portal.org/q.json?aid=NL-KVK-27378529-CERF24ID4I",
+    "jenis": "https://d-portal.org/q.json?aid=NL-KVK-27378529-CERF24ID4I"
+   }
+  },
+  {
+   "id": "pi_NZ_1_ACT_0103282",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "https://esdm.go.id/en/media-center/news-archives/indonesia-dan-selandia-baru-sepakat-teruskan-kerja-sama-pengembangan-panas-bumi"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_6_17981_17981A0101",
+   "isi": {
+    "pelaksana": [
+     "Näringslivets Internationella Råd (NIR)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=SE-0-SE-6-17981-17981A0101",
+    "jenis": "https://d-portal.org/q.json?aid=SE-0-SE-6-17981-17981A0101"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_720DD122T00002",
+   "isi": {
+    "pelaksana": [
+     "National Renewable Energy Laboratory (NREL), U.S. Department of Energy"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=US-GOV-1-720DD122T00002",
+    "jenis": "https://d-portal.org/q.json?aid=US-GOV-1-720DD122T00002"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_OAA_TO_14_00006",
+   "isi": {
+    "pelaksana": [
+     "Deloitte"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=US-GOV-1-AID-OAA-TO-14-00006",
+    "jenis": "https://d-portal.org/q.json?aid=US-GOV-1-AID-OAA-TO-14-00006"
+   }
+  },
+  {
+   "id": "pi_US_GOV_18_IDN_2750BXCOMD_GRN_PRSPTY_0377",
+   "isi": {
+    "pelaksana": [
+     "Millennium Challenge Account (MCA) Indonesia"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=US-GOV-18-IDN-2750BXCOMD-GRN_PRSPTY-0377"
+   }
+  },
+  {
+   "id": "pi_XI_IATI_EC_INTPA_2019_PCC_408629",
+   "isi": {
+    "pelaksana": [
+     "KfW"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XI-IATI-EC_INTPA-2019-PCC-408629",
+    "jenis": "https://d-portal.org/q.json?aid=XI-IATI-EC_INTPA-2019-PCC-408629"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_3_1_286019_34529",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Luar Negeri Denmark (Danida)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-3-1-286019-34529",
+    "jenis": "https://d-portal.org/q.json?aid=XM-DAC-3-1-286019-34529"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41114_OUTPUT_01003970",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Energi dan Sumber Daya Mineral"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-41114-OUTPUT-01003970",
+    "jenis": "https://d-portal.org/q.json?aid=XM-DAC-41114-OUTPUT-01003970"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP190",
+   "isi": {
+    "pelaksana": [
+     "Nederlandse Financierings-Maatschappij voor Ontwikkelingslanden (FMO)",
+     "Climate Fund Managers"
+    ],
+    "jenis": "blended"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-41317-FP190",
+    "jenis": "https://d-portal.org/q.json?aid=XM-DAC-41317-FP190"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_40009_013_LN2264",
+   "isi": {
+    "pelaksana": [
+     "Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko, Kementerian Keuangan",
+     "Bappenas"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-46004-40009-013-LN2264"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_42916_014_LN8277",
+   "isi": {
+    "prov": [
+     "Sumatera Utara"
+    ],
+    "pelaksana": [
+     "Sarulla Operations Limited"
+    ],
+    "status": "berjalan"
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=XM-DAC-46004-42916-014-LN8277",
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-46004-42916-014-LN8277",
+    "status": "https://d-portal.org/q.json?aid=XM-DAC-46004-42916-014-LN8277"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49080_001_LN3339",
+   "isi": {
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-46004-49080-001-LN3339"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51209_002_LN3653",
+   "isi": {
+    "prov": [
+     "Sulawesi Utara",
+     "Nusa Tenggara Barat"
+    ],
+    "pelaksana": [
+     "PT Infrastruktur Terbarukan Adhiguna",
+     "PT Infrastruktur Terbarukan Buana",
+     "PT Infrastruktur Terbarukan Cemerlang",
+     "PT Infrastruktur Terbarukan Lestari"
+    ],
+    "status": "berjalan"
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=XM-DAC-46004-51209-002-LN3653",
+    "pelaksana": "https://ewsdata.rightsindevelopment.org/projects/ADB-51209-002/",
+    "status": "https://d-portal.org/q.json?aid=XM-DAC-46004-51209-002-LN3653"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_53220_001_LN4164",
+   "isi": {
+    "prov": [
+     "Banten",
+     "Jawa Tengah",
+     "DKI Jakarta",
+     "Jawa Barat",
+     "DI Yogyakarta"
+    ],
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (Persero)"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.adb.org/news/600-million-adb-loan-boost-sustainable-and-reliable-electricity-services-western-and-central",
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-46004-53220-001-LN4164"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_57229_001_TA10264_GEATTF",
+   "isi": {
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (Persero)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-46004-57229-001-TA10264-GEATTF",
+    "jenis": "https://d-portal.org/q.json?aid=XM-DAC-46004-57229-001-TA10264-GEATTF"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_47086_816_InfraCo_Asia",
+   "isi": {
+    "pelaksana": [
+     "InfraCo Asia Development Pte. Ltd.",
+     "PT Indika Energy Tbk."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://pidg.org/wp-content/uploads/Announcement-letter-for-Tax-Advisory-for-DED.pdf",
+    "jenis": "https://d-portal.org/q.json?aid=XM-DAC-47086-816-InfraCo%20Asia"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_701_8_202004819",
+   "isi": {
+    "prov": [
+     "Aceh"
+    ],
+    "pelaksana": [
+     "PT Perusahaan Listrik Negara (Persero)"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "prov": "https://d-portal.org/q.json?aid=XM-DAC-701-8-202004819",
+    "pelaksana": "https://d-portal.org/q.json?aid=XM-DAC-701-8-202004819",
+    "jenis": "https://www.jica.go.jp/oda/project/IP-584/index.html"
+   }
+  }
+ ]
+}

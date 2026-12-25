@@ -2,6 +2,7 @@
 import { t } from "/i18n.js";
 import { api, esc, ikon, nanti, galatTeks, pesanHtml, rupiah } from "/inti/umum.js";
 import { pasangTabel } from "/admin_tabel.js";
+import { yakin } from "/admin_umum.js";
 import { jendelaBorang, medanHtml, kirimBorang } from "/inti/borang.js";
 
 const jalur = (slug) => "/api/acara/" + encodeURIComponent(slug);
@@ -51,10 +52,10 @@ export async function dialogAcara(acara) {
   });
   d.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-acm=hapus]");
-    if (!b) return;
+    if (!b || !yakin(b)) return;
     b.disabled = true;
-    await api("/api/acara/materi/" + Number(b.dataset.id), { metode: "DELETE" }).catch(() => {});
-    muat();
+    try { await api("/api/acara/materi/" + Number(b.dataset.id), { metode: "DELETE" }); muat(); }
+    catch (x) { b.disabled = false; b.closest("li").insertAdjacentHTML("beforeend", pesanHtml("galat", galatTeks(x.kode || "umum"))); }
   });
   muat();
 }

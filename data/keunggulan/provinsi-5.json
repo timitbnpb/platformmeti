@@ -1,0 +1,1619 @@
+{
+ "provinsi": [
+  {
+   "kode": "73",
+   "nama": "Sulawesi Selatan",
+   "ringkas": {
+    "id": "Air adalah tumpuan utama dengan 830 MW terpasang pada 2025, disusul angin 151 MW dan potensi surya 7.588 MW (data 2015). Hambatan utamanya ketergantungan pada debit air: kemarau 2026 memangkas daya mampu pembangkit air sistem Sulawesi bagian selatan sekitar 600 MW.",
+    "en": "Hydro is the mainstay with 830 MW installed in 2025, followed by 151 MW of wind and 7,588 MW of solar potential (2015 data). The main constraint is dependence on river flow: the 2026 dry season cut hydro capability on the southern Sulawesi system by about 600 MW."
+   },
+   "unggulan": [
+    "hidro",
+    "bayu",
+    "surya",
+    "pasar-listrik"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "PLTA terpasang 830 MW (2025). Vale mengoperasikan PLTA Larona, Balambano, dan Karebbe di Luwu Timur untuk peleburan nikel Sorowako. Direktori proyek masih memuat rencana PLTA Bakaru 2 (140 MW, 2028), Pokko (124,5 MW, 2030), dan Buttu Batu (200 MW, 2033).",
+      "en": "Installed hydro is 830 MW (2025). Vale runs the Larona, Balambano and Karebbe plants in East Luwu for its Sorowako nickel smelting. The project directory still lists Bakaru 2 (140 MW, 2028), Pokko (124.5 MW, 2030) and Buttu Batu (200 MW, 2033)."
+     },
+     "kabkota": [
+      "7325"
+     ],
+     "sumber": [
+      "pe1",
+      "pe10",
+      "pe4"
+     ],
+     "catatan": {
+      "id": "Vale menyebut produksi 365 MW, sedangkan jumlah kapasitas unit yang tercantum di sumber yang sama sekitar 471 MW.",
+      "en": "Vale cites 365 MW of output, while the unit ratings listed in the same source add to about 471 MW."
+     }
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Terpasang 151 MW (2025) dari potensi 4.193 MW (data 2015), berupa PLTB Sidrap dan Jeneponto. Pada Desember 2026 PLN meneken dua PPA tambahan di Sulawesi Selatan: 70 MW dengan baterai 30 MWh dan 60 MW dengan baterai 13 MWh.",
+      "en": "Installed wind is 151 MW (2025) against 4,193 MW potential (2015 data), at Sidrap and Jeneponto. In December 2026 PLN signed two more South Sulawesi PPAs: 70 MW with a 30 MWh battery and 60 MW with a 13 MWh battery."
+     },
+     "kabkota": [
+      "7314",
+      "7304"
+     ],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe9",
+      "pe11"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 7.588 MW (data 2015), tetapi terpasang baru 14,9 MW (2025). Produksi spesifik di titik Makassar sekitar 1.508 kWh per kWp per tahun. Setelah kemarau 2026, PLN menyatakan akan memperkuat sistem Sulawesi bagian selatan dengan sekitar 5,2 GWp surya dan 8,2 GWh baterai; ini rencana untuk seluruh sistem, bukan hanya provinsi ini.",
+      "en": "Potential is 7,588 MW (2015 data) but only 14.9 MW was installed (2025). Specific yield at the Makassar point is about 1,508 kWh per kWp a year. After the 2026 dry season, PLN said it will reinforce the southern Sulawesi system with about 5.2 GWp of solar and 8.2 GWh of batteries; the plan covers the whole system, not only this province."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe3",
+      "pe6"
+     ]
+    },
+    {
+     "sumber_daya": "singkong",
+     "isi": {
+      "id": "Bone masuk rencana pabrik bioetanol berbahan ubi kayu dan jagung hasil kerja sama PTPN, Pertamina, dan Medco (nota kesepahaman April 2026). Rencana ini belum berupa pabrik yang beroperasi.",
+      "en": "Bone is named for a cassava and maize bioethanol plant under a PTPN, Pertamina and Medco memorandum (April 2026). It is a plan, not an operating plant."
+     },
+     "kabkota": [
+      "7311"
+     ],
+     "sumber": [
+      "pe12"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kemarau akibat El Nino menurunkan daya mampu pembangkit air Sulawesi bagian selatan dari sekitar 850 MW menjadi 250 MW (September 2026), sehingga pasokan listrik sistem terganggu.",
+      "en": "A dry season driven by El Nino cut hydro capability on the southern Sulawesi system from about 850 MW to 250 MW (September 2026), disrupting power supply."
+     },
+     "sumber": [
+      "pe6",
+      "pe7"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Penutup jangka pendek masih bertumpu pada pembangkit termal: PLN memasang PLTD di Punagaya (Jeneponto) dan membantu perbaikan PLTU Jeneponto 2x100 MW, sementara pembangkit 50 MW di Bulukumba mulai beroperasi (Desember 2026). PLN menargetkan tambahan sekitar 700 MW di Sulawesi mulai awal 2027.",
+      "en": "The short-term fix still leans on thermal plants: PLN is installing diesel units at Punagaya (Jeneponto) and helping repair the 2x100 MW Jeneponto coal plant, while a 50 MW plant at Bulukumba started operating (December 2026). PLN targets about 700 MW of additional capacity in Sulawesi from early 2027."
+     },
+     "sumber": [
+      "pe6",
+      "pe7",
+      "pe8"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTB Tolo 2 dan Tolo 3 dengan baterai",
+      "en": "Tolo 2 and Tolo 3 wind with batteries"
+     },
+     "skala": {
+      "id": "130 MW angin dan 43 MWh baterai",
+      "en": "130 MW wind and 43 MWh storage"
+     },
+     "kabkota": [
+      "7304"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sulawesi bagian selatan",
+      "en": "PLN, southern Sulawesi system"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Surya dengan baterai sebagai penyangga kemarau",
+      "en": "Solar with storage as a dry season buffer"
+     },
+     "skala": {
+      "id": "Rencana PLN sekitar 5,2 GWp surya dan 8,2 GWh baterai untuk sistem Sulawesi bagian selatan (September 2026)",
+      "en": "PLN plans about 5.2 GWp of solar and 8.2 GWh of batteries for the southern Sulawesi system (September 2026)"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN dan pelanggan industri",
+      "en": "PLN and industrial customers"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe6",
+      "pe2",
+      "pe1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA tahap berikutnya (Bakaru 2, Pokko, Buttu Batu)",
+      "en": "Next hydro plants (Bakaru 2, Pokko, Buttu Batu)"
+     },
+     "skala": {
+      "id": "Sekitar 465 MW dalam rencana 2028 sampai 2033",
+      "en": "About 465 MW planned for 2028 to 2033"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pe4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bioetanol multibahan baku Bone",
+      "en": "Bone multi-feedstock bioethanol"
+     },
+     "skala": {
+      "id": "Kapasitas belum diumumkan",
+      "en": "Capacity not announced"
+     },
+     "kabkota": [
+      "7311"
+     ],
+     "pemakai": {
+      "id": "Pencampuran bensin Pertamina",
+      "en": "Pertamina gasoline blending"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe12"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang angin dan surya: tawarkan proyek berbaterai di dekat gardu Sulawesi bagian selatan dan hitung nilai pasokan saat kemarau.",
+     "en": "Wind and solar developers: bid battery-backed projects near southern Sulawesi substations and price dry season supply."
+    },
+    {
+     "id": "Industri besar di Makassar dan sekitarnya: pasang PLTS atap dan baterai untuk mengurangi risiko pemadaman.",
+     "en": "Large industry around Makassar: add rooftop solar and batteries to cut blackout risk."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "ESDM dan PLN: masukkan skenario kemarau ekstrem dalam perencanaan cadangan daya Sulawesi agar PLTA tidak dianggap selalu penuh.",
+     "en": "ESDM and PLN: plan Sulawesi reserve margins for extreme drought instead of assuming full hydro."
+    },
+    {
+     "id": "Percepat transmisi yang menghubungkan Sulawesi bagian utara yang surplus dengan bagian selatan.",
+     "en": "Speed up transmission linking surplus northern Sulawesi to the south."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Pemprov: lindungi daerah tangkapan air PLTA dan publikasikan data debit.",
+     "en": "Province: protect hydro catchments and publish flow data."
+    },
+    {
+     "id": "Siapkan lahan dan perizinan yang jelas untuk surya, angin, dan baterai di Jeneponto dan Sidrap.",
+     "en": "Prepare clear land and permits for solar, wind and storage in Jeneponto and Sidrap."
+    }
+   ]
+  },
+  {
+   "kode": "74",
+   "nama": "Sulawesi Tenggara",
+   "ringkas": {
+    "id": "Kekuatan utamanya pasar energi dari industri nikel: cadangan bijih sekitar 1,69 miliar ton (data ESDM November 2024) dan proyek HPAL Pomalaa berkapasitas 120 ribu ton nikel per tahun. Hambatannya listrik industri bertumpu pada PLTU captive 2,43 GW (Juli 2025), sementara energi terbarukan terpasang hanya 9,7 MW.",
+    "en": "Its main strength is energy demand from the nickel industry: ore reserves of about 1.69 billion tonnes (energy ministry data, November 2024) and the Pomalaa HPAL project sized at 120,000 tonnes of nickel a year. The constraint is that industry runs on 2.43 GW of captive coal (July 2025), while installed renewables are only 9.7 MW."
+   },
+   "unggulan": [
+    "nikel",
+    "industri",
+    "surya",
+    "hidro"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "nikel",
+     "isi": {
+      "id": "Cadangan bijih nikel sekitar 1,69 miliar ton dan sumber daya sekitar 6,27 miliar ton (paparan ESDM, November 2024). Antam mengolah feronikel di Pomalaa, Kolaka, dan smelter HPAL Vale di sana ditargetkan produksi penuh pada 2027 dengan 120 ribu ton nikel serta sekitar 15 ribu ton kobalt dalam MHP per tahun.",
+      "en": "Nickel ore reserves are about 1.69 billion tonnes and resources about 6.27 billion. Antam makes ferronickel at Pomalaa, Kolaka, and Vale's HPAL plant there targets full output in 2027, with 120,000 t of nickel and about 15,000 t of cobalt a year in MHP. Reserve and resource figures are from an energy ministry presentation of November 2024."
+     },
+     "kabkota": [
+      "7404"
+     ],
+     "sumber": [
+      "pe14",
+      "pe16",
+      "pe17"
+     ],
+     "catatan": {
+      "id": "Angka cadangan berasal dari media, bukan tabel neraca Badan Geologi yang dibaca langsung.",
+      "en": "Reserve figures come from a media report, not the Geological Agency balance read directly."
+     }
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "PLTU captive di provinsi ini 2,43 GW dan tidak bertambah antara Juli 2023 dan Juli 2025. PLN memasok Antam di Kolaka 150 MVA yang disertai sertifikat energi terbarukan (2024).",
+      "en": "Captive coal in the province is 2.43 GW and did not grow between July 2023 and July 2025. PLN supplies 150 MVA to Antam in Kolaka with renewable energy certificates (2024)."
+     },
+     "kabkota": [
+      "7404"
+     ],
+     "sumber": [
+      "pe15",
+      "pe17"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 3.917 MW (data 2015), terpasang 4 MW (2025); produksi spesifik di titik Kendari sekitar 1.438 kWh per kWp per tahun.",
+      "en": "Potential 3,917 MW (2015 data), 4 MW installed (2025); specific yield at Kendari about 1,438 kWh per kWp a year."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe3"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "PLTA terpasang baru 5,7 MW (2025). Rencana tercatat: PLTA Watunohu 22 MW (2028), PLTA Pelosika 21 MW (2032), dan beberapa minihidro Lapai dan Riorita.",
+      "en": "Only 5.7 MW of hydro is installed (2025). Listed plans are Watunohu 22 MW (2028), Pelosika 21 MW (2032) and small Lapai and Riorita plants."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1",
+      "pe4"
+     ]
+    },
+    {
+     "sumber_daya": "tebu",
+     "isi": {
+      "id": "Pabrik gula terintegrasi di Bombana diresmikan pada 2020 dengan kapasitas 8.000 ton tebu per hari, dapat ditingkatkan ke 12.000. Belum ditemukan rencana bioetanol dari pabrik ini.",
+      "en": "An integrated sugar mill in Bombana was inaugurated in 2020 with capacity of 8,000 tonnes of cane a day, expandable to 12,000. No bioethanol plan for the mill was found."
+     },
+     "kabkota": [
+      "7406"
+     ],
+     "sumber": [
+      "pe18"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Listrik smelter sangat bergantung pada batu bara captive, sehingga produk nikel membawa jejak karbon tinggi.",
+      "en": "Smelter power depends heavily on captive coal, so nickel products carry a high carbon footprint."
+     },
+     "sumber": [
+      "pe15"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Sistem Sulawesi bagian tengah dan selatan masih kekurangan daya (Juli 2026), sehingga pasokan hijau dari jaringan untuk industri baru terbatas.",
+      "en": "Central and southern Sulawesi were still short of power (July 2026), limiting green grid supply for new industry."
+     },
+     "sumber": [
+      "pe25"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Surya dan baterai untuk mengurangi beban PLTU captive",
+      "en": "Solar and storage to displace captive coal"
+     },
+     "skala": {
+      "id": "Potensi surya 3.917 MW (2015)",
+      "en": "3,917 MW solar potential (2015)"
+     },
+     "kabkota": [
+      "7404",
+      "7403"
+     ],
+     "pemakai": {
+      "id": "Smelter di Kolaka dan Konawe",
+      "en": "Smelters in Kolaka and Konawe"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe2",
+      "pe15"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik bersertifikat terbarukan untuk smelter",
+      "en": "Certified renewable power for smelters"
+     },
+     "skala": {
+      "id": "Contoh berjalan 150 MVA untuk Antam",
+      "en": "Existing case: 150 MVA for Antam"
+     },
+     "kabkota": [
+      "7404"
+     ],
+     "pemakai": {
+      "id": "Antam dan pabrik HPAL",
+      "en": "Antam and HPAL plants"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe17",
+      "pe16"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penyimpanan baterai jaringan",
+      "en": "Grid battery storage"
+     },
+     "skala": {
+      "id": "Sekitar 95 MW dalam rencana 2028 sampai 2032",
+      "en": "About 95 MW planned for 2028 to 2032"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Etanol dari molase pabrik gula",
+      "en": "Ethanol from sugar mill molasses"
+     },
+     "skala": {
+      "id": "Belum dikaji; kapasitas giling 8.000 ton per hari",
+      "en": "Not studied; 8,000 t a day crushing"
+     },
+     "kabkota": [
+      "7406"
+     ],
+     "pemakai": {
+      "id": "Pencampuran bensin",
+      "en": "Gasoline blending"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pe18"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan smelter: buat jadwal tertulis pengurangan PLTU captive dengan surya, baterai, dan pasokan jaringan.",
+     "en": "Smelter firms: publish a dated plan to cut captive coal using solar, storage and grid supply."
+    },
+    {
+     "id": "Pengembang: tawarkan PLTS di lahan bekas tambang dengan kontrak jangka panjang bersama pemegang izin.",
+     "en": "Developers: offer solar on mined-out land under long contracts with licence holders."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "ESDM: minta pelaporan emisi dan bauran listrik tiap kawasan captive secara terbuka.",
+     "en": "ESDM: require public reporting of each captive site's emissions and power mix."
+    },
+    {
+     "id": "PLN: rencanakan transmisi dan pembangkit terbarukan untuk beban industri Kolaka dan Konawe.",
+     "en": "PLN: plan transmission and renewables for Kolaka and Konawe industrial load."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Pemprov: petakan lahan bekas tambang yang layak untuk PLTS.",
+     "en": "Province: map mined-out land suitable for solar."
+    },
+    {
+     "id": "Pemkab: awasi dampak debu dan air di sekitar PLTU dan smelter.",
+     "en": "Regencies: monitor dust and water impacts around coal plants and smelters."
+    }
+   ]
+  },
+  {
+   "kode": "75",
+   "nama": "Gorontalo",
+   "ringkas": {
+    "id": "Kekuatan utamanya bahan baku hayati dan matahari: produksi jagung 1,2 juta ton (2025) dan hasil surya sekitar 1.542 kWh per kWp per tahun di titik Kota Gorontalo. Hambatannya energi terbarukan terpasang baru 31,7 MW (2025), sedangkan listrik masih bertumpu pada PLTU dan PLTG.",
+    "en": "Its main strengths are biomass feedstock and sun: 1.2 million tonnes of maize (2025) and a solar yield of about 1,542 kWh per kWp a year at the Gorontalo City point. The constraint is that installed renewables are only 31.7 MW (2025), while power still rests on coal and gas turbines."
+   },
+   "unggulan": [
+    "surya",
+    "bioenergi",
+    "jagung",
+    "hidro"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 1.218 MW (data 2015), terpasang 13,2 MW (2025). Pemprov menjajaki PLTS 100 MW di genangan Waduk Bulango Ulu dan lahan PLTS 6 MW di Botupingge; keduanya belum pasti.",
+      "en": "Potential 1,218 MW (2015 data), 13.2 MW installed (2025). The province is exploring a 100 MW floating plant on Bulango Ulu reservoir and land for a 6 MW plant at Botupingge; neither is confirmed."
+     },
+     "kabkota": [
+      "7504"
+     ],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe3",
+      "pe23"
+     ]
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "BJA Group di Pohuwato memproduksi pelet kayu untuk ekspor; sampai 18 November 2025 perusahaan menyebut ekspor 530.461 ton senilai US$74,17 juta. Ini produksi untuk ekspor, bukan listrik di Gorontalo.",
+      "en": "BJA Group in Pohuwato makes wood pellets for export; it reports 530,461 tonnes worth US$74.17 million exported up to 18 November 2025. This is export output, not Gorontalo power."
+     },
+     "kabkota": [
+      "7503"
+     ],
+     "sumber": [
+      "pe19"
+     ]
+    },
+    {
+     "sumber_daya": "jagung",
+     "isi": {
+      "id": "Produksi 1,2 juta ton dari 259.490 hektare, dengan target 1,5 juta ton pada 2026. PLN EPI menjajaki sorgum untuk biomassa PLTU Anggrek, dimulai 218 hektare. Pemanfaatan tongkol jagung untuk energi belum ditemukan datanya.",
+      "en": "Output was 1.2 million tonnes from 259,490 hectares, with a 1.5 million tonne target for 2026. PLN EPI is exploring sorghum as biomass for the Anggrek coal plant, starting with 218 hectares. No data on energy use of maize cobs was found."
+     },
+     "kabkota": [
+      "7505"
+     ],
+     "sumber": [
+      "pe21",
+      "pe22"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "PLTA dan minihidro terpasang 16,6 MW (2025). PLTM Bone Bolango 9,9 MW dan PLTM Iya 2 MW tercatat dalam konstruksi.",
+      "en": "Hydro and mini hydro installed is 16.6 MW (2025). Bone Bolango (9.9 MW) and Iya (2 MW) mini hydro are listed as under construction."
+     },
+     "kabkota": [
+      "7504"
+     ],
+     "sumber": [
+      "pe1",
+      "pe4"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kapasitas pembangkit 321 MW (2024) didominasi PLTU 176 MW dan PLTG 100 MW.",
+      "en": "Of 321 MW capacity (2024), coal (176 MW) and gas (100 MW) dominate."
+     },
+     "sumber": [
+      "pe5"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Hutan energi untuk pelet kayu diperdebatkan: kelompok masyarakat sipil meminta Jepang menghentikan impor, sedangkan perusahaan menyatakan operasinya legal dan tanpa deforestasi.",
+      "en": "Energy plantations for pellets are contested: civil society groups ask Japan to stop imports, while the company says its operation is legal and deforestation-free."
+     },
+     "sumber": [
+      "pe20",
+      "pe19"
+     ]
+    },
+    {
+     "isi": {
+      "id": "PLTS belum mampu memenuhi seluruh kebutuhan industri baru; kawasan industri yang dijajaki membutuhkan sekitar 100 MWp dan tambang Bone Bolango 65 MW.",
+      "en": "Solar cannot yet cover all new industrial demand; a proposed estate needs about 100 MWp and the Bone Bolango mine 65 MW."
+     },
+     "sumber": [
+      "pe24"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS terapung Bulango Ulu",
+      "en": "Bulango Ulu floating solar"
+     },
+     "skala": {
+      "id": "100 MW, tahap penjajakan",
+      "en": "100 MW, exploratory"
+     },
+     "kabkota": [
+      "7504"
+     ],
+     "pemakai": {
+      "id": "PLN dan industri baru",
+      "en": "PLN and new industry"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Surya untuk tambang Bone Bolango dan kawasan industri yang dijajaki",
+      "en": "Solar for the Bone Bolango mine and a prospective industrial estate"
+     },
+     "skala": {
+      "id": "Kebutuhan tambang 65 MW; atap 30 sampai 40 persen kebutuhan kawasan",
+      "en": "Mine needs 65 MW; rooftop 30 to 40 percent of estate demand"
+     },
+     "kabkota": [
+      "7504"
+     ],
+     "pemakai": {
+      "id": "PT Gorontalo Mineral dan penghuni kawasan",
+      "en": "Gorontalo Mineral and estate tenants"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe24"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biomassa jagung dan sorgum untuk campuran bahan bakar PLTU",
+      "en": "Maize and sorghum biomass for coal co-firing"
+     },
+     "skala": {
+      "id": "Awal 218 hektare sorgum",
+      "en": "Initial 218 hectares of sorghum"
+     },
+     "kabkota": [
+      "7505"
+     ],
+     "pemakai": {
+      "id": "PLTU Anggrek",
+      "en": "Anggrek coal plant"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe22",
+      "pe21"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang surya: tawarkan sistem hibrida kepada tambang dan kawasan industri yang sudah menyebut kebutuhannya.",
+     "en": "Solar developers: offer hybrid systems to the mine and estate that have stated their demand."
+    },
+    {
+     "id": "Produsen pelet: buka peta konsesi dan data tanam kembali untuk diverifikasi pihak ketiga.",
+     "en": "Pellet producers: publish concession maps and replanting data for third-party checks."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Kementerian Kehutanan: awasi asal kayu pelet dan umumkan hasilnya.",
+     "en": "Forestry ministry: audit pellet wood sources and publish results."
+    },
+    {
+     "id": "PLN: selesaikan transmisi interkoneksi yang sudah masuk rencana.",
+     "en": "PLN: finish the planned interconnection lines."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Pemprov: kaji kelayakan Bulango Ulu dan Botupingge bersama PLN sebelum menawarkannya.",
+     "en": "Province: study Bulango Ulu and Botupingge with PLN before marketing them."
+    },
+    {
+     "id": "Pemkab: arahkan limbah pertanian ke energi tanpa mengurangi pakan.",
+     "en": "Regencies: steer farm residue to energy without cutting feed supply."
+    }
+   ]
+  },
+  {
+   "kode": "76",
+   "nama": "Sulawesi Barat",
+   "ringkas": {
+    "id": "Kekuatan utamanya sungai dan sawit: PLTA Karama 190 MW masih direncanakan dan kebun sawit menjadi sumber biomassa. Hambatannya pembangkit setempat kecil, 16 MW pada 2024, dan PLTA besar belum bergerak dari tahap rencana.",
+    "en": "Its main strengths are rivers and oil palm: the 190 MW Karama hydro plant is still planned and plantations supply biomass. The constraint is a small local fleet, 16 MW in 2024, and a large hydro project that has not moved beyond planning."
+   },
+   "unggulan": [
+    "hidro",
+    "sawit",
+    "surya",
+    "panas-bumi"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "PLTA terpasang 8,3 MW (2025). PLTA Karama 190 MW tercatat sebagai rencana dan PLTM Bonehau 4 MW dalam konstruksi. PLN memaparkan paket Hydro Sulawesi 3.200 MW yang belum diluncurkan (Desember 2026); lokasinya tidak disebut.",
+      "en": "Installed hydro is 8.3 MW (2025). The 190 MW Karama plant is listed as planned and the 4 MW Bonehau mini hydro as under construction. PLN presented a 3,200 MW Hydro Sulawesi package not yet launched (December 2026); no sites were named."
+     },
+     "kabkota": [
+      "7604"
+     ],
+     "sumber": [
+      "pe1",
+      "pe4",
+      "pe13"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Sawit disebut komoditas utama provinsi; peremajaan sawit rakyat dan produk turunan sedang didorong. Bioenergi terpasang 20,2 MW (2025). Data produksi sawit dan limbah per kabupaten belum ditemukan.",
+      "en": "Palm oil is described as the province's lead crop, with smallholder replanting and downstream products being promoted. Installed bioenergy is 20.2 MW (2025). No district data on output or residue was found."
+     },
+     "kabkota": [
+      "7604"
+     ],
+     "sumber": [
+      "pe1",
+      "pe26",
+      "pe27"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 1.677 MW (data 2015), terpasang 1,4 MW (2025); produksi spesifik di titik Mamuju sekitar 1.465 kWh per kWp per tahun.",
+      "en": "Potential 1,677 MW (2015 data), 1.4 MW installed (2025); yield at Mamuju about 1,465 kWh per kWp a year."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe3"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 378 MW, belum ada pembangkit (2025).",
+      "en": "Resources plus reserves are 378 MW with no plant yet (2025)."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kapasitas pembangkit di provinsi hanya 16 MW (2024), sehingga provinsi ini bergantung pada sistem Sulawesi bagian selatan yang tertekan kemarau 2026.",
+      "en": "Generating capacity in the province is only 16 MW (2024), so it relies on the southern Sulawesi system, which was strained by the 2026 dry season."
+     },
+     "sumber": [
+      "pe5",
+      "pe6"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Proyek hidro besar bergerak lambat: Karama masih berstatus rencana.",
+      "en": "Large hydro moves slowly: Karama is still only planned."
+     },
+     "sumber": [
+      "pe4"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTA Karama",
+      "en": "Karama hydro plant"
+     },
+     "skala": {
+      "id": "190 MW, rencana",
+      "en": "190 MW, planned"
+     },
+     "kabkota": [
+      "7604"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sulawesi bagian selatan",
+      "en": "PLN, southern Sulawesi system"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pe4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas dan cangkang dari pabrik sawit",
+      "en": "Biogas and shells from palm mills"
+     },
+     "skala": {
+      "id": "Belum ada data kapasitas provinsi",
+      "en": "No provincial capacity data"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "Pabrik sawit dan PLN",
+      "en": "Palm mills and PLN"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe27",
+      "pe26"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS dengan baterai di daerah terpencil",
+      "en": "Solar with storage in remote areas"
+     },
+     "skala": {
+      "id": "Skala desa; potensi 1.677 MW (2015)",
+      "en": "Village scale; 1,677 MW potential (2015)"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "Rumah tangga dan usaha desa",
+      "en": "Village households and businesses"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe2"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan sawit: tangkap biogas limbah cair dan jual kelebihan listrik.",
+     "en": "Palm firms: capture effluent biogas and sell surplus power."
+    },
+    {
+     "id": "Pengembang hidro: selesaikan kajian sosial dan lingkungan Karama sebelum menagih jadwal.",
+     "en": "Hydro developers: complete Karama social and environmental studies before fixing dates."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "PLN: jelaskan apakah lokasi di Sulawesi Barat masuk paket tender hidro.",
+     "en": "PLN: state whether West Sulawesi sites are in the hydro tender."
+    },
+    {
+     "id": "ESDM: lakukan survei panas bumi lanjutan sebelum wilayah kerja dilelang.",
+     "en": "ESDM: finish geothermal surveys before tendering areas."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Pemprov: kumpulkan data pabrik sawit dan volume limbah per kabupaten.",
+     "en": "Province: collect palm mill and residue volumes by regency."
+    },
+    {
+     "id": "Pemkab Mamuju: pastikan warga terdampak bendungan ikut dalam konsultasi.",
+     "en": "Mamuju regency: include affected residents in dam consultations."
+    }
+   ]
+  },
+  {
+   "kode": "81",
+   "nama": "Maluku",
+   "ringkas": {
+    "id": "Kekuatan utamanya surya, angin, dan panas bumi yang hampir belum dipakai: potensi angin 3.188 MW (data 2015) dan panas bumi 564 MW. Hambatannya jaringan pulau kecil yang terpisah: energi terbarukan terpasang hanya 3,1 MW (2025) dan diesel masih dominan.",
+    "en": "Its main strengths are barely used solar, wind and geothermal: 3,188 MW of wind potential (2015 data) and 564 MW of geothermal. The constraint is a scatter of small island grids: only 3.1 MW of renewables was installed (2025) and diesel dominates."
+   },
+   "unggulan": [
+    "surya",
+    "panas-bumi",
+    "bayu",
+    "penyimpanan-karbon"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 564 MW, belum ada pembangkit. PLTP Wapsalit 20 MW di Buru ditargetkan 2028 dan PLTP Tulehu 2x10 MW di Pulau Ambon 2031; Banda Baru di Seram berpotensi 25 MW.",
+      "en": "Resources plus reserves are 564 MW with no plant yet. Wapsalit (20 MW, Buru) targets 2028 and Tulehu (2x10 MW, Ambon Island) 2031; Banda Baru on Seram could host 25 MW."
+     },
+     "kabkota": [
+      "8104",
+      "8103"
+     ],
+     "sumber": [
+      "pe1",
+      "pe28"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 2.020 MW (data 2015), terpasang 3 MW (2025). Program NZMATES bersama Selandia Baru memasuki fase kedua untuk energi terbarukan pulau-pulau kecil.",
+      "en": "Potential 2,020 MW (2015 data), 3 MW installed (2025). The NZMATES programme with New Zealand has entered a second phase for small-island renewables."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe30"
+     ]
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Potensi 3.188 MW (data 2015), belum ada terpasang. Pengukuran angin lapangan yang terbaru tidak ditemukan.",
+      "en": "Potential 3,188 MW (2015 data), nothing installed. No recent wind measurement campaign was found."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe1",
+      "pe2"
+     ]
+    },
+    {
+     "sumber_daya": "penyimpanan-karbon",
+     "isi": {
+      "id": "Proyek Abadi LNG di Blok Masela akan menyertakan penangkapan dan penyimpanan karbon; desain rekayasa awal selesai Oktober 2026 dan keputusan investasi akhir belum diambil. Ini proyek gas, bukan energi terbarukan.",
+      "en": "The Abadi LNG project in the Masela block will include carbon capture and storage; front-end engineering finished in October 2026 and final investment decision is pending. It is a gas project, not renewable energy."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe31"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Dari 409 MW pembangkit (2024), sekitar 406 MW berbahan fosil, termasuk PLTD 249 MW.",
+      "en": "Of 409 MW capacity (2024), about 406 MW is fossil, including 249 MW of diesel."
+     },
+     "sumber": [
+      "pe28"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Sistem Maluku dan Maluku Utara terbagi ke 168 sistem terpisah, sehingga proyek besar sulit diserap satu titik.",
+      "en": "Maluku and North Maluku run 168 separate systems, so no single point can absorb large projects."
+     },
+     "sumber": [
+      "pe29"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Tingkat elektrifikasi 99,08 persen (2024), masih di bawah provinsi Sulawesi.",
+      "en": "The electrification ratio was 99.08 percent (2024), still below the Sulawesi provinces."
+     },
+     "sumber": [
+      "pe5"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Ganti diesel dengan surya dan baterai per pulau",
+      "en": "Replace diesel with solar and storage island by island"
+     },
+     "skala": {
+      "id": "BESS rencana: Bula 8 MW, Namlea 5 MW, Saparua 5 MW",
+      "en": "Planned storage: Bula 8 MW, Namlea 5 MW, Saparua 5 MW"
+     },
+     "kabkota": [
+      "8107",
+      "8104",
+      "8103"
+     ],
+     "pemakai": {
+      "id": "PLN dan desa",
+      "en": "PLN and villages"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe4",
+      "pe29"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTP Wapsalit dan Tulehu",
+      "en": "Wapsalit and Tulehu geothermal"
+     },
+     "skala": {
+      "id": "40 MW",
+      "en": "40 MW"
+     },
+     "kabkota": [
+      "8104",
+      "8103"
+     ],
+     "pemakai": {
+      "id": "Sistem Buru dan Ambon",
+      "en": "Buru and Ambon grids"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA Wai Tala dan Wai Tina",
+      "en": "Wai Tala and Wai Tina hydro"
+     },
+     "skala": {
+      "id": "54 MW dan 12 MW, rencana",
+      "en": "54 MW and 12 MW, planned"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pe4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS Mentari Nusantara I bagian Maluku dan Papua",
+      "en": "Mentari Nusantara I solar, Maluku and Papua share"
+     },
+     "skala": {
+      "id": "Tender 1,225 GW dibuka April 2026; 120 MW untuk Maluku dan Papua bersama, bagian Maluku belum dirinci",
+      "en": "A 1.225 GW tender opened in April 2026; 120 MW for Maluku and Papua combined, the Maluku share not stated"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe32"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang: bidik paket hibrida per pulau dengan layanan operasi dan suku cadang lokal.",
+     "en": "Developers: bid island hybrid packages with local operations and spares."
+    },
+    {
+     "id": "Pelaku perikanan: gabungkan PLTS dengan gudang pendingin agar ada beban siang.",
+     "en": "Fisheries firms: pair solar with cold storage to create daytime demand."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "ESDM dan PLN: gabungkan banyak pulau kecil dalam satu pengadaan agar layak secara biaya.",
+     "en": "ESDM and PLN: bundle many islands into one procurement to make them viable."
+    },
+    {
+     "id": "Sediakan dukungan risiko eksplorasi untuk panas bumi Buru, Ambon, dan Seram.",
+     "en": "Provide exploration risk support for Buru, Ambon and Seram geothermal."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Pemprov: susun daftar PLTD per pulau beserta biaya bahan bakarnya.",
+     "en": "Province: list diesel plants per island with fuel costs."
+    },
+    {
+     "id": "Pemkab: latih pengelola lokal agar PLTS terpusat tidak mangkrak.",
+     "en": "Regencies: train local operators so village solar does not fall idle."
+    }
+   ]
+  },
+  {
+   "kode": "82",
+   "nama": "Maluku Utara",
+   "ringkas": {
+    "id": "Kekuatan utamanya nikel dan kebutuhan listriknya: cadangan bijih sekitar 1,87 miliar ton (data ESDM November 2024) dan panas bumi 706 MW. Hambatannya industri bertumpu pada PLTU captive 6,37 GW (Juli 2025), sementara energi terbarukan terpasang hanya 6,2 MW.",
+    "en": "Its main strengths are nickel and the power demand it creates: ore reserves of about 1.87 billion tonnes (energy ministry data, November 2024) and 706 MW of geothermal. The constraint is that industry runs on 6.37 GW of captive coal (July 2025), while installed renewables are only 6.2 MW."
+   },
+   "unggulan": [
+    "nikel",
+    "industri",
+    "panas-bumi",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "nikel",
+     "isi": {
+      "id": "Cadangan bijih sekitar 1,87 miliar ton dan sumber daya 5,72 miliar ton (paparan ESDM, November 2024). Penambangan antara lain di Maba dan Wasile (Halmahera Timur); smelter berada di Weda Bay (Halmahera Tengah) dan Pulau Obi (Halmahera Selatan).",
+      "en": "Ore reserves are about 1.87 billion tonnes and resources 5.72 billion. Mining includes Maba and Wasile (East Halmahera); smelters are at Weda Bay (Central Halmahera) and Obi Island (South Halmahera). Reserve and resource figures are from an energy ministry presentation of November 2024."
+     },
+     "kabkota": [
+      "8206",
+      "8202",
+      "8204"
+     ],
+     "sumber": [
+      "pe14",
+      "pe34"
+     ],
+     "catatan": {
+      "id": "Angka cadangan berasal dari media, bukan tabel neraca Badan Geologi yang dibaca langsung.",
+      "en": "Reserve figures come from a media report, not the Geological Agency balance read directly."
+     }
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "PLTU captive naik dari 1,87 GW menjadi 6,37 GW antara Juli 2023 dan Juli 2025. IWIP mengumumkan PLTS 2 GW dan PLTB 500 MW senilai US$2 miliar; belum ada bukti terbangun. Harita memasang PLTS atap 38 MWp di Obi, hampir rampung pada Agustus 2026.",
+      "en": "Captive coal rose from 1.87 GW to 6.37 GW between July 2023 and July 2025. IWIP announced 2 GW of solar and 500 MW of wind worth US$2 billion; no construction evidence was found. Harita is installing 38 MWp of rooftop solar on Obi, nearly complete in August 2026."
+     },
+     "kabkota": [
+      "8202",
+      "8204"
+     ],
+     "sumber": [
+      "pe15",
+      "pe33",
+      "pe34",
+      "pe35"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 706 MW, belum ada pembangkit. Geo Dipa merencanakan dua sumur eksplorasi Jailolo pada 2026, dan Ormat mendapat wilayah Telaga Ranu berpotensi sampai 40 MW.",
+      "en": "Resources plus reserves are 706 MW with no plant yet. Geo Dipa planned two Jailolo exploration wells in 2026, and Ormat won the Telaga Ranu area with up to 40 MW potential."
+     },
+     "kabkota": [
+      "8201"
+     ],
+     "sumber": [
+      "pe1",
+      "pe36",
+      "pe37"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 3.036 MW (data 2015), terpasang 6,2 MW (2025). PLN meneken kontrak PLTS Tobelo 10 MW dengan baterai 8,4 MWh pada Januari 2026.",
+      "en": "Potential 3,036 MW (2015 data), 6.2 MW installed (2025). PLN signed for the 10 MW Tobelo plant with an 8.4 MWh battery in January 2026."
+     },
+     "kabkota": [
+      "8205"
+     ],
+     "sumber": [
+      "pe1",
+      "pe2",
+      "pe38"
+     ]
+    },
+    {
+     "sumber_daya": "kelapa",
+     "isi": {
+      "id": "Kelapa sedang dihilirkan: satu pabrik sudah berproduksi dan dua lagi diharapkan pada 2026. Pemanfaatan tempurung dan sabut untuk energi belum ditemukan datanya.",
+      "en": "Coconut processing is expanding: one plant is producing and two more were expected in 2026. No data on energy use of shell and husk was found."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pe39"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Listrik kawasan nikel hampir seluruhnya batu bara; target terbarukan perusahaan belum sebanding dengan beban captive 6,37 GW.",
+      "en": "Nickel estate power is almost all coal; company renewable targets are small against 6.37 GW of captive load."
+     },
+     "sumber": [
+      "pe15",
+      "pe35",
+      "pe33"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Di luar kawasan industri, sistem kecil terpisah membuat pasokan bergantung pada diesel.",
+      "en": "Outside the estates, small isolated systems leave supply dependent on diesel."
+     },
+     "sumber": [
+      "pe29",
+      "pe36"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan angin kawasan Weda Bay",
+      "en": "Weda Bay solar and wind"
+     },
+     "skala": {
+      "id": "2 GW surya dan 500 MW angin, diumumkan",
+      "en": "2 GW solar and 500 MW wind, announced"
+     },
+     "kabkota": [
+      "8202"
+     ],
+     "pemakai": {
+      "id": "Penyewa kawasan IWIP",
+      "en": "IWIP estate tenants"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe33"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perluasan surya Obi",
+      "en": "Obi solar expansion"
+     },
+     "skala": {
+      "id": "Dari 38 MWp menuju rencana 300 MWp",
+      "en": "From 38 MWp toward a planned 300 MWp"
+     },
+     "kabkota": [
+      "8204"
+     ],
+     "pemakai": {
+      "id": "Smelter Harita",
+      "en": "Harita smelters"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pe35"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Panas bumi Jailolo dan Telaga Ranu",
+      "en": "Jailolo and Telaga Ranu geothermal"
+     },
+     "skala": {
+      "id": "Telaga Ranu sampai 40 MW; Jailolo menunggu hasil pengeboran",
+      "en": "Telaga Ranu up to 40 MW; Jailolo awaits drilling"
+     },
+     "kabkota": [
+      "8201"
+     ],
+     "pemakai": {
+      "id": "PLN, pengganti diesel",
+      "en": "PLN, diesel replacement"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pe36",
+      "pe37"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS Tobelo berbaterai",
+      "en": "Tobelo solar with storage"
+     },
+     "skala": {
+      "id": "10 MW dan 8,4 MWh; target operasi triwulan I 2027",
+      "en": "10 MW and 8.4 MWh; commercial operation targeted for the first quarter of 2027"
+     },
+     "kabkota": [
+      "8205"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pe38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Arus laut Taliabu dan Mangole",
+      "en": "Taliabu and Mangole tidal current"
+     },
+     "skala": {
+      "id": "Kecepatan arus sampai 5 meter per detik selama dua sampai tiga jam per hari menurut tulisan opini RRI (2026); kapasitas belum dikaji",
+      "en": "Current speed up to 5 metres per second for two to three hours a day, according to an RRI opinion piece (2026); capacity not assessed"
+     },
+     "kabkota": [
+      "8208",
+      "8203"
+     ],
+     "pemakai": {
+      "id": "Pulau sekitar",
+      "en": "Nearby islands"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pe11"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pemilik smelter: ubah pengumuman surya dan angin menjadi jadwal konstruksi yang dipublikasikan.",
+     "en": "Smelter owners: turn solar and wind announcements into a published build schedule."
+    },
+    {
+     "id": "Pengembang: tawarkan surya dan baterai kepada PLN untuk sistem Halmahera yang masih diesel.",
+     "en": "Developers: offer solar and storage to PLN for diesel-run Halmahera systems."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "ESDM: tetapkan batas waktu dan pelaporan terbuka untuk pengurangan PLTU captive.",
+     "en": "ESDM: set deadlines and public reporting for captive coal reduction."
+    },
+    {
+     "id": "Dorong kajian arus laut di Kepulauan Sula dan Taliabu dengan pengukuran lapangan.",
+     "en": "Fund field measurements of tidal current in the Sula and Taliabu islands."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Pemprov: susun Rencana Umum Energi Daerah; Perda RUED belum tercatat di data platform.",
+     "en": "Province: adopt a regional energy plan; no RUED bylaw is recorded in platform data."
+    },
+    {
+     "id": "Pemkab: minta data kualitas udara dan air di sekitar kawasan nikel dibuka.",
+     "en": "Regencies: require open air and water quality data around nickel estates."
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Potensi surya, angin, bioenergi, dan mikrohidro per provinsi memakai RUEN data 2015; belum ada angka resmi per provinsi yang lebih baru yang dibaca. Potensi hidro Sulawesi Selatan dan Tenggara hanya tersedia gabungan (6.340 MW), dan Gorontalo, Sulawesi Barat, serta Maluku Utara tidak tercantum.",
+   "en": "Provincial solar, wind, bioenergy and micro hydro potential is from 2015 data; no newer official provincial figure was read. Hydro potential for South and Southeast Sulawesi is only pooled (6,340 MW), and Gorontalo, West Sulawesi and North Maluku are not listed."
+  },
+  {
+   "id": "Cadangan nikel per provinsi dari tabel Neraca Badan Geologi tidak berhasil dibaca; angka memakai laporan media. Cadangan nikel Sulawesi Selatan tidak ditemukan.",
+   "en": "Provincial nickel reserves could not be read from the Geological Agency balance; a media report is used. South Sulawesi nickel reserves were not found."
+  },
+  {
+   "id": "Status pasokan listrik Sulawesi bagian selatan per 25 Desember 2026 belum terkonfirmasi.",
+   "en": "The state of power supply in southern Sulawesi as of 25 December 2026 is not confirmed."
+  },
+  {
+   "id": "Data produksi sawit, limbah pabrik, dan jumlah pabrik Sulawesi Barat per kabupaten tidak ditemukan.",
+   "en": "West Sulawesi palm output, mill residue and mill counts by regency were not found."
+  },
+  {
+   "id": "Status PLTA Karama dan Tumbuan terkini tidak terkonfirmasi; Tumbuan tidak dimasukkan karena sumber bertentangan.",
+   "en": "Current status of Karama and Tumbuan hydro is unconfirmed; Tumbuan is left out because sources conflict."
+  },
+  {
+   "id": "Data platform memuat PLTM Riorita 601,3 MW di Sulawesi Tenggara berdampingan dengan baris 2,67 MW; angka besar tampak keliru, tidak dipakai, dan perlu dikoreksi.",
+   "en": "Platform data lists Riorita mini hydro at 601.3 MW in Southeast Sulawesi next to a 2.67 MW row; the large figure looks wrong, was not used and should be checked."
+  },
+  {
+   "id": "Kabupaten proyek Abadi LNG dan bagian Maluku dalam 120 MW surya Mentari Nusantara I tidak diperoleh dari laman yang dibaca.",
+   "en": "The Abadi LNG regency and Maluku's share of the 120 MW Mentari Nusantara I solar were not found in pages read."
+  },
+  {
+   "id": "Target persentase energi terbarukan RUED tiap provinsi belum ditinjau sehingga tidak dikutip.",
+   "en": "Provincial RUED renewable targets have not been reviewed and are not quoted."
+  },
+  {
+   "id": "Beberapa laman (Mongabay, Bisnis, Global Energy Monitor) menolak akses otomatis dan tidak dipakai, termasuk laporan lapangan tentang dampak pelet kayu.",
+   "en": "Some sites (Mongabay, Bisnis, Global Energy Monitor) refused automated access and were not used, including field reporting on wood pellet impacts."
+  },
+  {
+   "id": "Sulawesi Barat: statistik 2024 mencatat PLTBio 4 MW, sedangkan HEESI 2025 mencatat bioenergi 20,2 MW; keduanya beda cakupan atau tahun dan belum direkonsiliasi.",
+   "en": "West Sulawesi: 2024 statistics list 4 MW of bio power while HEESI 2025 lists 20.2 MW of bioenergy; scope or year differ and are not reconciled."
+  },
+  {
+   "id": "Sebaran kebun sawit Pasangkayu dan Mamuju Tengah belum bersumber, sehingga hanya Mamuju yang ditandai.",
+   "en": "Oil palm distribution in Pasangkayu and Mamuju Tengah is not sourced, so only Mamuju is tagged."
+  },
+  {
+   "id": "HPAL Pomalaa: sumber yang sama menyebut 120 ribu ton MHP dan juga 120 ribu ton nikel dalam MHP; dipakai angka nikel sebagai kapasitas resmi proyek.",
+   "en": "Pomalaa HPAL: the same source says both 120,000 tonnes of MHP and 120,000 tonnes of nickel in MHP; the nickel figure is used as project capacity."
+  }
+ ],
+ "sumber": {
+  "pe1": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025, Tabel 6.4.9 dan 6.5.1 (dibaca lewat data platform)",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  },
+  "pe2": {
+   "judul": "Perpres 22/2017 Rencana Umum Energi Nasional, tabel potensi per provinsi, data 2015 (dibaca lewat data platform)",
+   "penerbit": "Pemerintah RI",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/68772"
+  },
+  "pe3": {
+   "judul": "Global Solar Atlas, titik ibu kota provinsi (dibaca lewat data platform)",
+   "penerbit": "World Bank dan Solargis",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://globalsolaratlas.info/"
+  },
+  "pe4": {
+   "judul": "Direktori proyek METI, status dan rencana proyek per provinsi",
+   "penerbit": "Jaringan METI",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://direktori.metiires.or.id/data/proyek.json"
+  },
+  "pe5": {
+   "judul": "Statistik Ketenagalistrikan 2024 (dibaca lewat data platform)",
+   "penerbit": "Ditjen Gatrik ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  "pe6": {
+   "judul": "Daya mampu PLTA Sulawesi bagian selatan anjlok 600 MW",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-15",
+   "url": "https://katadata.co.id/berita/energi/6aa8d15145207/pasokan-listrik-tertekan-daya-mampu-plta-sulawesi-bagian-selatan-anjlok-600-mw"
+  },
+  "pe7": {
+   "judul": "PLN siap tambah kapasitas pembangkit 700 MW di Sulawesi",
+   "penerbit": "InfoPublik",
+   "tahun": 2026,
+   "tanggal": "2026-11-25",
+   "url": "https://infopublik.id/kategori/nasional-ekonomi-bisnis/998921/pln-siap-tambah-kapasitas-pembangkit-700-mw-di-sulawesi"
+  },
+  "pe8": {
+   "judul": "Pembangkit Bulukumba 50 MW beroperasi, Sungguminasa segera menyusul",
+   "penerbit": "RCTI+",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://www.rctiplus.com/news/detail/okezone/5542022/pembangkit-bulukumba-50-mw-beroperasi--sungguminasa-segera-menyusul"
+  },
+  "pe9": {
+   "judul": "Vena Energy and PLN sign PPAs for wind and BESS projects",
+   "penerbit": "Energy Global",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://www.energyglobal.com/wind/09122026/vena-energy-and-pln-sign-ppas-for-landmark-wind-and-bess-projects-in-indonesia/"
+  },
+  "pe10": {
+   "judul": "Perusahaan tambang RI ini sukses produksi nikel dari energi bersih",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-06-20",
+   "url": "https://www.cnbcindonesia.com/market/20250620134304-17-642584/perusahaan-tambang-ri-ini-sukses-produksi-nikel-dari-energi-bersih"
+  },
+  "pe11": {
+   "judul": "PLTB Sidrap dan Jeneponto, potensi arus laut: Kapan panen listrik dari laut",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-08-24",
+   "url": "https://rri.co.id/sudut-pandang/2675722/kapan-panen-listrik-dari-laut"
+  },
+  "pe12": {
+   "judul": "PTPN gandeng Pertamina dan Medco kembangkan bioetanol",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-04-27",
+   "url": "https://www.metrotvnews.com/read/NLMC8DQz-dukung-e20-ptpn-gandeng-pertamina-hingga-medco-kembangkan-bioetanol"
+  },
+  "pe13": {
+   "judul": "PLN siapkan enam paket proyek energi terbarukan",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://wartaekonomi.co.id/read656607/pln-siapkan-6-paket-proyek-ebt-1023-gw-kontrak-ramai-awal-2027"
+  },
+  "pe14": {
+   "judul": "Tujuh daerah penghasil nikel terbesar di Indonesia",
+   "penerbit": "Okezone",
+   "tahun": 2026,
+   "tanggal": "2026-11-07",
+   "url": "https://economy.okezone.com/read/2026/11/06/622/3252415/7-daerah-penghasil-nikel-terbesar-di-indonesia"
+  },
+  "pe15": {
+   "judul": "Pembangkit batubara captive Indonesia 2025",
+   "penerbit": "CREA dan Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://energyandcleanair.org/wp/wp-content/uploads/2026/02/ID-CREA_GEM_Indonesia-captive-coal-in-2025_REV.pdf"
+  },
+  "pe16": {
+   "judul": "Vale percepat smelter HPAL Pomalaa, produksi penuh ditargetkan 2027",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-10",
+   "url": "https://katadata.co.id/berita/energi/6aa2607cc2f1e/vale-percepat-smelter-hpal-pomalaa-produksi-penuh-ditargetkan-2027"
+  },
+  "pe17": {
+   "judul": "PLN siapkan listrik bersih untuk smelter Antam di Sulawesi Tenggara",
+   "penerbit": "detikFinance",
+   "tahun": 2024,
+   "tanggal": "2024-10-31",
+   "url": "https://finance.detik.com/energi/d-7615515/pln-siapkan-listrik-bersih-untuk-hilirisasi-mineral-smelter-antam-di-sultra"
+  },
+  "pe18": {
+   "judul": "Presiden resmikan pabrik gula di Bombana",
+   "penerbit": "Sekretariat Kabinet",
+   "tahun": 2020,
+   "tanggal": "2020-10-22",
+   "url": "https://setkab.go.id/diresmikan-presiden-pabrik-gula-di-bombana-siap-serap-15-000-tenaga-kerja/"
+  },
+  "pe19": {
+   "judul": "BJA Group dorong kesejahteraan dengan praktik bebas deforestasi",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-11-23",
+   "url": "https://industri.kontan.co.id/news/bja-group-dorong-kesejahteraan-dengan-mengedepankan-praktik-bebas-deforestasi"
+  },
+  "pe20": {
+   "judul": "Industri biomassa Gorontalo bebas deforestasi, BJA Group serap ribuan pekerja",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-11-11",
+   "url": "https://industri.kontan.co.id/news/industri-biomassa-gorontalo-bebas-deforestasi-bja-group-serap-ribuan-pekerja"
+  },
+  "pe21": {
+   "judul": "Gorontalo targets 1.5 million tons of corn production for 2026",
+   "penerbit": "Pemerintah Provinsi Gorontalo",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://berita.gorontaloprov.go.id/?p=67986"
+  },
+  "pe22": {
+   "judul": "Kembangkan bioenergi sorgum di Gorontalo, PLN EPI gandeng Sorbu Agro Energi",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-05-20",
+   "url": "https://www.metrotvnews.com/read/NLMC8mRL-kembangkan-bioenergi-sorgum-di-gorontalo-pln-epi-gandeng-sorbu-agro-energi"
+  },
+  "pe23": {
+   "judul": "Pemprov Gorontalo dan PLN perkuat infrastruktur listrik",
+   "penerbit": "InfoPublik",
+   "tahun": 2026,
+   "tanggal": "2026-09-03",
+   "url": "https://infopublik.id/kategori/nusantara/987203/pemprov-gorontalo-pln-perkuat-infrastruktur-listrik"
+  },
+  "pe24": {
+   "judul": "Bappeda Gorontalo fasilitasi kemitraan pengembangan energi terbarukan",
+   "penerbit": "InfoPublik",
+   "tahun": 2026,
+   "tanggal": "2026-11-12",
+   "url": "https://infopublik.id/kategori/nusantara/997137/bappeda-gorontalo-fasilitasi-kemitraan-pengembangan-energi-terbarukan"
+  },
+  "pe25": {
+   "judul": "Kementerian ESDM: PLTS Morowali berpotensi perkuat pasokan listrik industri Sulawesi",
+   "penerbit": "Akurat",
+   "tahun": 2026,
+   "tanggal": "2026-07-07",
+   "url": "https://akurat.co/riil/871672/kementerian-esdm-plts-morowali-berpotensi-perkuat-pasokan-listrik-industri-sulawesi"
+  },
+  "pe26": {
+   "judul": "SPKS dan BPDP dorong hilirisasi sawit rakyat di Mamuju",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "tanggal": "2026-04-25",
+   "url": "https://news.republika.co.id/berita/te2t88451/spks-dan-bpdp-dorong-hilirisasi-sawit-rakyat-di-mamuju-petani-kembangkan-produk-turunan-melalui-kop"
+  },
+  "pe27": {
+   "judul": "Djpb Sulbar perkuat stabilitas fiskal melalui produktivitas perkebunan sawit",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-04-08",
+   "url": "https://rri.co.id/mamuju/keuangan/2319569/djpb-sulbar-perkuat-stabilitas-fiskal-melalui-produktivitas-perkebunan-sawit"
+  },
+  "pe28": {
+   "judul": "Maluku butuh energi bersih, Menteri Bahlil perintahkan PLN bangun panas bumi 40 MW",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-04-07",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-bahlil-minta-pln-bangun-pembangkit-geotermal-40-mw-di-maluku"
+  },
+  "pe29": {
+   "judul": "Wamen ESDM dorong listrik andal di Maluku dan Maluku Utara",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-04-28",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/wamen-esdm-dorong-listrik-andal-untuk-dukung-harapan-baru-di-maluku-dan-maluku-utara"
+  },
+  "pe30": {
+   "judul": "ESDM perkuat NZMATES untuk energi terbarukan di Maluku",
+   "penerbit": "BCA Sekuritas (IQPlus)",
+   "tahun": 2026,
+   "tanggal": "2026-09-14",
+   "url": "https://bcasekuritas.co.id/latest-news/news/esdm-perkuat-nzmates-untuk-energi-terbarukan-di-maluku"
+  },
+  "pe31": {
+   "judul": "Abadi LNG Project",
+   "penerbit": "INPEX",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.inpex.com/english/business/project/abadi.html"
+  },
+  "pe32": {
+   "judul": "Indonesia launches 5.3 GW solar projects, eyes 100 GW in three years",
+   "penerbit": "Mercom India",
+   "tahun": 2026,
+   "tanggal": "2026-08-27",
+   "url": "https://mercomindia.com/indonesia-launches-5-3-gw-solar-projects-eyes-100-gw-in-three-years"
+  },
+  "pe33": {
+   "judul": "IWIP percepat transisi energi lewat proyek PLTS dan PLTB di Weda Bay",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2025,
+   "tanggal": "2025-11-16",
+   "url": "https://lestari.kompas.com/read/2025/11/16/165924186/iwip-percepat-transisi-energi-lewat-proyek-plts-dan-pltb-di-weda-bay"
+  },
+  "pe34": {
+   "judul": "Harita Nickel targetkan pasang PLTS atap 38 MWp rampung April 2026",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2026,
+   "tanggal": "2026-03-15",
+   "url": "https://lestari.kompas.com/read/2026/03/15/081600686/harita-nickel-targetkan-pasang-plts-atap-38-mwp-rampung-april-2026"
+  },
+  "pe35": {
+   "judul": "Nickel downstreaming on Obi Island: progress and what remains",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "tanggal": "2026-11-17",
+   "url": "https://www.thejakartapost.com/business/2026/11/17/nickel-downstreaming-on-obi-island-progress-and-what-remains"
+  },
+  "pe36": {
+   "judul": "Ormat awarded Telaga Ranu geothermal concession",
+   "penerbit": "Energy Global",
+   "tahun": 2026,
+   "tanggal": "2026-01-16",
+   "url": "https://www.energyglobal.com/other-renewables/16012026/ormat-technologies-awarded-telaga-ranu-geothermal-concession-in-indonesia/"
+  },
+  "pe37": {
+   "judul": "Geo Dipa targets mid-2026 drilling at Jailolo geothermal project",
+   "penerbit": "Petromindo",
+   "tahun": 2026,
+   "tanggal": "2026-03-18",
+   "url": "https://www.petromindo.com/news/article/geo-dipa-targets-mid-2026-drilling-at-jailolo-geothermal-project"
+  },
+  "pe38": {
+   "judul": "Kencana Energi teken kontrak dengan PLN untuk PLTS Tobelo",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-01-20",
+   "url": "https://investasi.kontan.co.id/news/kencana-energi-lestari-keen-teken-kontrak-dengan-pln-untuk-proyek-plts-tobelo"
+  },
+  "pe39": {
+   "judul": "RI genjot hilirisasi kelapa, dimulai dari Maluku Utara dan Morowali",
+   "penerbit": "detikFinance",
+   "tahun": 2025,
+   "tanggal": "2025-12-15",
+   "url": "https://finance.detik.com/industri/d-8261634/ri-genjot-hilirisasi-kelapa-dimulai-dari-maluku-utara-dan-morowali"
+  }
+ }
+}

@@ -1,0 +1,1426 @@
+{
+ "biaya": [
+  {
+   "jenis": "gelombang",
+   "capex_usd_kw": [
+    2700,
+    18100
+   ],
+   "opex_persen": 3.8,
+   "lcoe_usd_kwh": [
+    0.3,
+    0.55
+   ],
+   "tahun": 2020,
+   "proyeksi": [
+    {
+     "tahun": 2030,
+     "lcoe_usd_kwh": 0.165
+    },
+    {
+     "tahun": 2035,
+     "lcoe_usd_kwh": 0.11
+    }
+   ],
+   "sumber_ids": [
+    "ep-oes15",
+    "ep-irena20",
+    "ep-brin"
+   ],
+   "tingkat_bukti": "kajian",
+   "catatan": {
+    "id": "LCOE saat ini dari IRENA 2020. Belanja modal dari survei pengembang OES 2015: deret awal 4.000 sampai 18.100 USD per kW, komersial pertama 2.700 sampai 9.100. Persen operasi adalah hitungan dari titik tengah kasus komersial (225 USD per kW per tahun dibagi 5.900). Angka 2030 dan 2035 adalah sasaran Komisi Eropa, bukan prakiraan untuk Indonesia; angka 2035 dikonversi kasar dari 10 sen euro.",
+    "en": "Current LCOE is from IRENA 2020. Capital cost is from the OES 2015 developer survey: first arrays USD 4,000 to 18,100 per kW, first commercial 2,700 to 9,100. The operating share is computed from commercial-case midpoints (USD 225 per kW a year over 5,900). The 2030 and 2035 figures are European Commission targets, not forecasts for Indonesia; the 2035 figure is a rough conversion of 10 euro cents."
+   }
+  },
+  {
+   "jenis": "arus",
+   "capex_usd_kw": [
+    3000,
+    14600
+   ],
+   "opex_persen": 5.3,
+   "lcoe_usd_kwh": [
+    0.2,
+    0.45
+   ],
+   "tahun": 2020,
+   "proyeksi": [
+    {
+     "tahun": 2030,
+     "lcoe_usd_kwh": 0.11
+    }
+   ],
+   "sumber_ids": [
+    "ep-oes15",
+    "ep-irena20",
+    "ep-iesr23"
+   ],
+   "tingkat_bukti": "kajian",
+   "catatan": {
+    "id": "IESR 2023 untuk Indonesia: belanja modal 3.000 sampai 7.100 USD per kW, LCOE 0,129 sampai 0,443. Persen operasi: 283 dibagi 5.300 (nilai anjuran IESR). Angka 2030 adalah sasaran, bukan hasil.",
+    "en": "IESR 2023 for Indonesia: capital cost USD 3,000 to 7,100 per kW, LCOE 0.129 to 0.443. Operating share: 283 over 5,300 (IESR recommended values). The 2030 figure is a target, not a result."
+   }
+  },
+  {
+   "jenis": "pasang-surut",
+   "capex_usd_kw": [
+    2900,
+    7500
+   ],
+   "opex_persen": 1.3,
+   "lcoe_usd_kwh": [
+    0.089,
+    0.283
+   ],
+   "tahun": 2023,
+   "proyeksi": [],
+   "sumber_ids": [
+    "ep-iesr23"
+   ],
+   "tingkat_bukti": "kajian",
+   "catatan": {
+    "id": "Bendung pasang surut (beda tinggi muka air), bukan turbin arus. Persen operasi: 70,8 dibagi 5.500.",
+    "en": "Tidal range barrage (head difference), not stream turbines. Operating share: 70.8 over 5,500."
+   }
+  },
+  {
+   "jenis": "otec",
+   "capex_usd_kw": [
+    7000,
+    45000
+   ],
+   "opex_persen": 4,
+   "lcoe_usd_kwh": [
+    0.15,
+    0.65
+   ],
+   "tahun": 2015,
+   "proyeksi": [
+    {
+     "tahun": 2050,
+     "lcoe_usd_kwh": 0.08
+    }
+   ],
+   "sumber_ids": [
+    "ep-oes15",
+    "ep-otec-ende",
+    "ep-otec-up"
+   ],
+   "tingkat_bukti": "kajian",
+   "catatan": {
+    "id": "Panas laut. Model Langer untuk 136 MW di Ende: 0,151 USD per kWh. Skenario peningkatan skala Langer: pembangkit perintis 0,339 sampai 0,507, lalu 0,062 sampai 0,099 pada 2050 (angka 2050 di sini titik tengah). Operasi 3 sampai 5 persen belanja modal per tahun. Semua hasil model, belum ada pembangkit komersial.",
+    "en": "Ocean thermal. Langer's model for 136 MW at Ende: USD 0.151 per kWh. Langer's upscaling scenarios: pioneer plant 0.339 to 0.507, then 0.062 to 0.099 by 2050 (the 2050 value here is the midpoint). Operation 3 to 5 percent of capital a year. All model results, no commercial plant yet."
+   }
+  }
+ ],
+ "pembanding": [
+  {
+   "nama": {
+    "id": "PLTD diesel di Indonesia (LCOE hitungan IESR)",
+    "en": "Diesel generation in Indonesia (IESR LCOE)"
+   },
+   "lcoe_usd_kwh": [
+    0.125,
+    0.371
+   ],
+   "tahun": 2023,
+   "sumber_ids": [
+    "ep-iesr23"
+   ],
+   "catatan": {
+    "id": "Nilai anjuran 0,132 belum memuat ongkos angkut penuh; IESR mengutip rata-rata sekitar 0,24 di 200 lokasi (PLN 2020).",
+    "en": "The recommended 0.132 does not fully include transport; IESR cites an average of about 0.24 at 200 sites (PLN 2020)."
+   }
+  },
+  {
+   "nama": {
+    "id": "Pulau sangat kecil: biaya pokok Pulau Rengit sebelum dan sesudah pembangkit campuran (klaim PLN)",
+    "en": "Very small island: Rengit Island supply cost before and after the hybrid system (PLN claim)"
+   },
+   "lcoe_usd_kwh": [
+    0.67,
+    0.91
+   ],
+   "tahun": 2026,
+   "sumber_ids": [
+    "ep-rengit",
+    "ep-kurs"
+   ],
+   "catatan": {
+    "id": "Rp12.300 sampai Rp16.700 per kWh pada kurs 18.429. Ini biaya pokok, bukan LCOE, untuk 44 keluarga.",
+    "en": "IDR 12,300 to 16,700 per kWh at 18,429 per USD. This is supply cost, not LCOE, for 44 households."
+   }
+  },
+  {
+   "nama": {
+    "id": "Surya dengan baterai 3 jam (pengganti diesel)",
+    "en": "Solar with 3 hours of storage (diesel replacement)"
+   },
+   "lcoe_usd_kwh": [
+    0.152,
+    0.179
+   ],
+   "tahun": 2026,
+   "sumber_ids": [
+    "ep-iesr-seo",
+    "ep-kurs"
+   ],
+   "catatan": {
+    "id": "Rp2.800 sampai Rp3.300 per kWh.",
+    "en": "IDR 2,800 to 3,300 per kWh."
+   }
+  },
+  {
+   "nama": {
+    "id": "Sistem diesel, surya, dan baterai di enam lokasi Papua Barat Daya dan NTT",
+    "en": "Diesel, solar and battery systems at six sites in Southwest Papua and East Nusa Tenggara"
+   },
+   "lcoe_usd_kwh": [
+    0.179,
+    0.266
+   ],
+   "tahun": 2026,
+   "sumber_ids": [
+    "ep-iesr-seo"
+   ],
+   "catatan": {
+    "id": "Di atas harga patokan tertinggi setempat 0,11 sampai 0,172.",
+    "en": "Above the local ceiling tariffs of 0.11 to 0.172."
+   }
+  },
+  {
+   "nama": {
+    "id": "Surya skala utilitas tanpa baterai",
+    "en": "Utility-scale solar without storage"
+   },
+   "lcoe_usd_kwh": [
+    0.056,
+    0.084
+   ],
+   "tahun": 2026,
+   "sumber_ids": [
+    "ep-iesr-seo"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bayu darat",
+    "en": "Onshore wind"
+   },
+   "lcoe_usd_kwh": [
+    0.039,
+    0.188
+   ],
+   "tahun": 2023,
+   "sumber_ids": [
+    "ep-iesr23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bayu lepas pantai",
+    "en": "Offshore wind"
+   },
+   "lcoe_usd_kwh": [
+    0.074,
+    0.298
+   ],
+   "tahun": 2023,
+   "sumber_ids": [
+    "ep-iesr23"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Harga patokan tertinggi PLTS sampai 1 MW, tahun ke-1 sampai 10, sebelum faktor lokasi (energi laut tidak punya patokan; harganya kesepakatan)",
+    "en": "Ceiling tariff for solar up to 1 MW, years 1 to 10, before location factor (ocean energy has no ceiling; its price is negotiated)"
+   },
+   "lcoe_usd_kwh": [
+    0.0688,
+    0.1147
+   ],
+   "tahun": 2022,
+   "sumber_ids": [
+    "ep-p112"
+   ],
+   "catatan": {
+    "id": "0,1147 untuk tahun 1 sampai 10, 0,0688 sesudahnya. Ini tarif beli, bukan LCOE. Fasilitas baterai dipatok paling tinggi 60 persen dari harga listriknya.",
+    "en": "0.1147 for years 1 to 10, 0.0688 afterwards. This is a purchase tariff, not LCOE. Storage is capped at 60 percent of the power price."
+   }
+  }
+ ],
+ "pemakaian": [
+  {
+   "id": "pulau-kecil",
+   "nama": {
+    "id": "Listrik pulau kecil dan desa pesisir pengganti diesel",
+    "en": "Power for small islands and coastal villages replacing diesel"
+   },
+   "mengapa_cocok": {
+    "id": "Diesel mahal karena angkutan BBM, dan ombak masih ada pada malam hari. IRENA menilai di negara pulau kecil yang bergantung pada diesel, energi laut bisa lebih dulu setara biayanya.",
+    "en": "Diesel is costly because fuel must be shipped, and waves continue at night. IRENA judges that in small island states that depend on diesel, ocean energy could reach cost parity first."
+   },
+   "skala_kw": [
+    125,
+    1500
+   ],
+   "pembeli": {
+    "id": "PLN, pemerintah daerah, atau koperasi pengelola jaringan pulau",
+    "en": "PLN, local government or an island grid cooperative"
+   },
+   "syarat": {
+    "id": "Data ombak terukur satu tahun, pantai yang terbuka ke Samudra Hindia, diesel tetap sebagai cadangan, harga beli yang disepakati",
+    "en": "A year of measured wave data, a coast open to the Indian Ocean, diesel kept as backup, an agreed purchase price"
+   },
+   "kesiapan": 1,
+   "sumber_ids": [
+    "ep-irena20",
+    "ep-ingine-acef",
+    "ep-ingine-petro",
+    "ep-ingine-ec"
+   ],
+   "catatan": {
+    "id": "Ingine bersama PLN Indonesia Power merencanakan uji 125 kW di Desa Tatar, Sumbawa Barat, dan menargetkan beroperasi akhir 2025 serta 1,5 MW pada 2027. Sampai bahan Juni 2026, tidak ditemukan bukti pembangkit sudah beroperasi.",
+    "en": "Ingine with PLN Indonesia Power planned a 125 kW pilot at Tatar village, West Sumbawa, targeting operation by end-2025 and 1.5 MW by 2027. As of June 2026 material, no evidence was found that it is operating."
+   }
+  },
+  {
+   "id": "desalinasi",
+   "nama": {
+    "id": "Air tawar dari desalinasi bertenaga ombak",
+    "en": "Fresh water from wave-powered desalination"
+   },
+   "mengapa_cocok": {
+    "id": "Pelampung dapat memompa air laut melewati membran langsung, tanpa listrik dan baterai; produknya bisa disimpan di tangki.",
+    "en": "A buoy can push seawater through membranes directly, without power or batteries; the product can be stored in tanks."
+   },
+   "skala_kw": [
+    null,
+    null
+   ],
+   "pembeli": {
+    "id": "Desa pulau kekurangan air, resor, pelabuhan perikanan",
+    "en": "Water-short island villages, resorts, fishing ports"
+   },
+   "syarat": {
+    "id": "Ombak cukup sepanjang tahun, pipa ke darat, pembuangan air garam yang terkelola, pemantauan mutu air",
+    "en": "Enough waves all year, a pipe to shore, managed brine discharge, water quality monitoring"
+   },
+   "kesiapan": 2,
+   "sumber_ids": [
+    "ep-oneka",
+    "ep-oneka-status",
+    "ep-lttd"
+   ],
+   "catatan": {
+    "id": "Uji Oneka di Fort Bragg, AS, beroperasi sejak September 2026 dengan rencana masa uji 12 bulan, didanai negara bagian sekitar USD 1,49 juta. Rancangan awal sekitar 13.200 galon (kira-kira 50 m3) per hari; basis data PRIMRE menyebut sampai November 2026 produksinya rata-rata 20 persen di atas perkiraan. Desalinasi beda suhu laut (LTTD) sudah beroperasi di delapan pulau Lakshadweep, India, tetapi itu panas laut, bukan ombak.",
+    "en": "Oneka's trial at Fort Bragg, US, has operated since September 2026 with a planned 12-month test period, funded with about USD 1.49 million of state money. The initial design figure was about 13,200 gallons (roughly 50 m3) a day; the PRIMRE database says output up to November 2026 averaged 20 percent above projection. Low temperature thermal desalination (LTTD) already runs on eight Lakshadweep islands, India, but that uses ocean heat, not waves."
+   }
+  },
+  {
+   "id": "pemecah-gelombang",
+   "nama": {
+    "id": "Pembangkit menyatu dengan pemecah gelombang pelabuhan",
+    "en": "Plant built into a harbour breakwater"
+   },
+   "mengapa_cocok": {
+    "id": "Struktur, akses, dan sambungan listrik sudah dibutuhkan pelabuhan, sehingga biaya dan perawatan dapat dibagi.",
+    "en": "The port already needs the structure, access and grid link, so cost and upkeep can be shared."
+   },
+   "skala_kw": [
+    100,
+    1000
+   ],
+   "pembeli": {
+    "id": "Pengelola pelabuhan dan pelabuhan perikanan",
+    "en": "Port and fishing harbour operators"
+   },
+   "syarat": {
+    "id": "Dirancang bersamaan dengan pembangunan atau perbaikan pemecah gelombang, lokasi berombak",
+    "en": "Designed together with a new or repaired breakwater, at a wavy site"
+   },
+   "kesiapan": 3,
+   "sumber_ids": [
+    "ep-mutriku",
+    "ep-mutriku-wiki",
+    "ep-irena20"
+   ],
+   "catatan": {
+    "id": "Mutriku, Spanyol: 296 kW, beroperasi sejak 2011, biaya konstruksi tercatat EUR 6,4 juta, keluaran sekitar 246 MWh per tahun dan faktor kapasitas sekitar 0,11 pada 2014 sampai 2016. Rentang skala adalah asumsi.",
+    "en": "Mutriku, Spain: 296 kW, operating since 2011, recorded construction cost EUR 6.4 million, output about 246 MWh a year and capacity factor about 0.11 in 2014 to 2016. The size range is an assumption."
+   }
+  },
+  {
+   "id": "budidaya-laut",
+   "nama": {
+    "id": "Listrik keramba dan budidaya laut lepas pantai",
+    "en": "Power for offshore fish farms"
+   },
+   "mengapa_cocok": {
+    "id": "Kebutuhan listrik ada di tempat ombaknya, dan anjungan dapat ikut meredam gelombang.",
+    "en": "Demand sits where the waves are, and the platform can also shelter the cages."
+   },
+   "skala_kw": [
+    60,
+    120
+   ],
+   "pembeli": {
+    "id": "Perusahaan budidaya laut",
+    "en": "Marine aquaculture companies"
+   },
+   "syarat": {
+    "id": "Perairan cukup berombak tetapi aman bagi ikan, tambatan tahan badai, biasanya digabung surya dan baterai",
+    "en": "Wavy yet fish-safe water, storm-proof moorings, usually combined with solar and batteries"
+   },
+   "kesiapan": 3,
+   "sumber_ids": [
+    "ep-penghu",
+    "ep-penghu-alat"
+   ],
+   "catatan": {
+    "id": "Penghu, Tiongkok: 60 kW gelombang, ditambah surya 60 kW dan baterai 500 kWh, di laut sejak Juni 2019 dan bertahan saat topan Sura 2023. Halaman proyek PRIMRE mencatat masa operasi 2019 sampai 2023 dan menandai proyeknya tidak aktif. Rentang 120 kW adalah asumsi untuk unit ganda.",
+    "en": "Penghu, China: 60 kW of wave plus 60 kW of solar and a 500 kWh battery, at sea since June 2019 and survived Typhoon Sura in 2023. The PRIMRE project page records operation from 2019 to 2023 and marks the project inactive. The 120 kW upper figure is an assumption for a double unit."
+   }
+  },
+  {
+   "id": "pelampung",
+   "nama": {
+    "id": "Daya untuk pelampung pengamatan dan pengawasan laut",
+    "en": "Power for ocean observation and surveillance buoys"
+   },
+   "mengapa_cocok": {
+    "id": "Daya kecil, pengganti baterai yang harus diganti dengan kapal, dan harga listrik bukan penentu.",
+    "en": "Small loads, replaces battery swaps by boat, and the price per kWh is not decisive."
+   },
+   "skala_kw": [
+    0.3,
+    3
+   ],
+   "pembeli": {
+    "id": "Badan cuaca, lembaga riset, pengawas perikanan dan keamanan laut, migas lepas pantai",
+    "en": "Weather agency, research bodies, fisheries and maritime security, offshore oil and gas"
+   },
+   "syarat": {
+    "id": "Tambatan andal, komunikasi satelit, layanan perawatan",
+    "en": "Reliable mooring, satellite link, maintenance service"
+   },
+   "kesiapan": 3,
+   "sumber_ids": [
+    "ep-irena20"
+   ],
+   "catatan": {
+    "id": "IRENA 2020 mencatat pelampung gelombang PowerBuoy 3 kW puncak (8,4 kWh per hari, baterai 50 kWh) yang saat itu diuji untuk memberi daya sistem pengawasan di lapangan migas terbengkalai di Laut Utara. Batas bawah skala adalah asumsi.",
+    "en": "IRENA 2020 records a 3 kW peak PowerBuoy wave buoy (8.4 kWh a day, 50 kWh battery) then on trial powering a surveillance system at an abandoned North Sea oil field. The lower size bound is an assumption."
+   }
+  },
+  {
+   "id": "wisata",
+   "nama": {
+    "id": "Resor dan destinasi wisata bahari",
+    "en": "Resorts and marine tourism destinations"
+   },
+   "mengapa_cocok": {
+    "id": "Resor pulau membayar listrik diesel mahal dan menghargai pembangkit yang tidak bising. Ini dugaan; satu-satunya contoh yang ditemukan adalah anjungan budidaya Penghu yang juga dipakai untuk percobaan wisata dan memancing.",
+    "en": "Island resorts pay for costly diesel power and value quiet generation. This is a supposition; the only example found is the Penghu aquaculture platform, which also hosted tourism and fishing trials."
+   },
+   "skala_kw": [
+    50,
+    500
+   ],
+   "pembeli": {
+    "id": "Pengelola resor dan kawasan wisata",
+    "en": "Resort and tourism area operators"
+   },
+   "syarat": {
+    "id": "Tidak mengganggu pemandangan, lokasi selam, atau selancar; lebih layak sesudah teknologinya terbukti di tempat lain",
+    "en": "No harm to views, dive or surf sites; more realistic once the technology is proven elsewhere"
+   },
+   "kesiapan": 1,
+   "sumber_ids": [
+    "ep-penghu-alat"
+   ],
+   "catatan": {
+    "id": "Skala dan kecocokan untuk resor adalah asumsi METI.",
+    "en": "Size and fit for resorts are METI assumptions."
+   }
+  },
+  {
+   "id": "gabungan",
+   "nama": {
+    "id": "Gabungan dengan surya atau bayu lepas pantai, atau pemasok hidrogen",
+    "en": "Combined with solar or offshore wind, or feeding hydrogen"
+   },
+   "mengapa_cocok": {
+    "id": "Berbagi anjungan, kabel, dan kapal perawatan; keluaran gabungan lebih rata. Hidrogen menjadi jalan bila tidak ada jaringan, tetapi menambah rugi energi dan biaya.",
+    "en": "Shared platform, cable and service vessels; smoother combined output. Hydrogen is an option without a grid but adds losses and cost."
+   },
+   "skala_kw": [
+    1000,
+    30000
+   ],
+   "pembeli": {
+    "id": "PLN, pengembang lepas pantai, industri pesisir",
+    "en": "PLN, offshore developers, coastal industry"
+   },
+   "syarat": {
+    "id": "Ombak dan angin atau surya sudah diukur di lokasi yang sama; untuk hidrogen, listrik ombak harus jauh lebih murah dari sekarang",
+    "en": "Waves and wind or sun measured at the same site; for hydrogen, wave power must become far cheaper"
+   },
+   "kesiapan": 1,
+   "sumber_ids": [
+    "ep-irena20",
+    "ep-ingine-acef"
+   ],
+   "catatan": {
+    "id": "Rancangan uji Ingine di Sumbawa juga memuat surya atap di anjungan yang sama. Rentang skala adalah asumsi.",
+    "en": "Ingine's Sumbawa design also carries rooftop solar on the same platform. The scale range is an assumption."
+   }
+  }
+ ],
+ "unit": {
+  "nama": {
+   "id": "Deret perintis ombak 1 MW pengganti diesel di pulau atau pesisir selatan",
+   "en": "1 MW pioneer wave array replacing diesel on an island or the southern coast"
+  },
+  "param": {
+   "capex_usd": {
+    "nilai": 9000000,
+    "min": 4000000,
+    "maks": 18100000,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "dasar": {
+     "id": "1 MW dikali 9.000 USD per kW (asumsi di antara deret awal); rentang deret awal OES 4.000 sampai 18.100. Ingine mengklaim 4.000 pada 20 MW.",
+     "en": "1 MW times USD 9,000 per kW (assumed within first-array costs); OES first-array range 4,000 to 18,100. Ingine claims 4,000 at 20 MW."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-oes15",
+     "ep-ingine-acef"
+    ]
+   },
+   "kapasitas_kw": {
+    "nilai": 1000,
+    "min": 500,
+    "maks": 1500,
+    "satuan": {
+     "id": "kW",
+     "en": "kW"
+    },
+    "dasar": {
+     "id": "Deret perintis; Ingine menyebut sasaran 1,5 MW, studi Yamdena memakai 1 MW.",
+     "en": "Pioneer array; Ingine targets 1.5 MW, the Yamdena study used 1 MW."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-ingine-petro",
+     "ep-brin"
+    ]
+   },
+   "faktor_kapasitas": {
+    "nilai": 0.22,
+    "min": 0.11,
+    "maks": 0.32,
+    "satuan": {
+     "id": "rasio",
+     "en": "ratio"
+    },
+    "dasar": {
+     "id": "Batas bawah terukur di Mutriku; OES menganggap 0,30 sampai 0,35 untuk deret kedua. Nilai tengah dipilih rendah karena ombak Indonesia umumnya lebih kecil daripada Atlantik (asumsi); batas atas adalah asumsi mendekati angka OES.",
+     "en": "Lower bound measured at Mutriku; OES assumes 0.30 to 0.35 for second arrays. The central value is set low because Indonesian waves are generally smaller than Atlantic ones (assumption); the upper bound is an assumption near OES figures."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-mutriku",
+     "ep-oes15"
+    ]
+   },
+   "opex_usd_tahun": {
+    "nilai": 360000,
+    "min": 140000,
+    "maks": 1500000,
+    "satuan": {
+     "id": "USD per tahun",
+     "en": "USD a year"
+    },
+    "dasar": {
+     "id": "4 persen belanja modal; rentang OES deret awal 140 sampai 1.500 USD per kW per tahun.",
+     "en": "4 percent of capital; OES first-array range USD 140 to 1,500 per kW a year."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-oes15"
+    ]
+   },
+   "umur_tahun": {
+    "nilai": 20,
+    "min": 15,
+    "maks": 25,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "dasar": {
+     "id": "Penghu dirancang 20 tahun.",
+     "en": "Penghu has a 20-year design life."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-penghu"
+    ]
+   },
+   "bangun_tahun": {
+    "nilai": 2,
+    "min": 1,
+    "maks": 3,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "dasar": {
+     "id": "Faktor tenaga kerja ETP memakai lama bangun 2 tahun untuk energi laut.",
+     "en": "ETP employment factors use a 2-year build time for ocean energy."
+    },
+    "bukti": "kajian",
+    "sumber_ids": [
+     "ep-etp"
+    ]
+   },
+   "harga_jual_usd_kwh": {
+    "nilai": 0.2,
+    "min": 0.11,
+    "maks": 0.266,
+    "satuan": {
+     "id": "USD per kWh",
+     "en": "USD per kWh"
+    },
+    "dasar": {
+     "id": "Harga energi laut hasil kesepakatan. Asumsi sedikit di bawah biaya diesel; rentang dari patokan setempat 0,11 sampai LCOE hibrida 0,266.",
+     "en": "Ocean energy price is negotiated. Assumed slightly below diesel cost; range from the local ceiling 0.11 to the hybrid LCOE 0.266."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-p112",
+     "ep-iesr-seo"
+    ]
+   },
+   "porsi_utang": {
+    "nilai": 0.5,
+    "min": 0,
+    "maks": 0.7,
+    "satuan": {
+     "id": "rasio",
+     "en": "ratio"
+    },
+    "dasar": {
+     "id": "Asumsi; proyek perintis biasanya perlu hibah atau pinjaman lunak.",
+     "en": "Assumption; pioneer projects usually need grants or soft loans."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": []
+   },
+   "bunga": {
+    "nilai": 0.09,
+    "min": 0.06,
+    "maks": 0.12,
+    "satuan": {
+     "id": "rasio per tahun",
+     "en": "ratio a year"
+    },
+    "dasar": {
+     "id": "Asumsi pinjaman USD untuk proyek berisiko teknologi.",
+     "en": "Assumed USD lending rate for a technology-risk project."
+    },
+    "bukti": "asumsi",
+    "sumber_ids": []
+   },
+   "diskonto": {
+    "nilai": 0.1,
+    "min": 0.08,
+    "maks": 0.12,
+    "satuan": {
+     "id": "rasio",
+     "en": "ratio"
+    },
+    "dasar": {
+     "id": "Langer memakai 10 persen untuk OTEC di Indonesia.",
+     "en": "Langer uses 10 percent for OTEC in Indonesia."
+    },
+    "bukti": "kajian",
+    "sumber_ids": [
+     "ep-otec-ende"
+    ]
+   },
+   "diesel_diganti_usd_kwh": {
+    "nilai": 0.24,
+    "min": 0.125,
+    "maks": 0.371,
+    "satuan": {
+     "id": "USD per kWh",
+     "en": "USD per kWh"
+    },
+    "dasar": {
+     "id": "Rata-rata 200 lokasi diesel sekitar 0,24; rentang IESR.",
+     "en": "Average of about 0.24 at 200 diesel sites; IESR range."
+    },
+    "bukti": "kajian",
+    "sumber_ids": [
+     "ep-iesr23"
+    ]
+   }
+  },
+  "sroi_hasil": [
+   {
+    "id": "emisi",
+    "hasil": {
+     "id": "Emisi CO2 diesel yang terhindarkan",
+     "en": "Avoided diesel CO2 emissions"
+    },
+    "penerima": {
+     "id": "Masyarakat luas",
+     "en": "Wider society"
+    },
+    "jumlah_tahun": 1027,
+    "satuan": {
+     "id": "ton CO2",
+     "en": "tonnes CO2"
+    },
+    "nilai_satuan_usd": 0.68,
+    "min_usd": 0.54,
+    "maks_usd": 15,
+    "dasar": {
+     "id": "1.927 MWh dikali 0,533 ton per MWh (faktor diesel IESR; diesel kecil di pulau kemungkinan lebih boros). Nilai: harga bursa karbon Rp10.000 sampai 15.000 per ton; batas atas usulan USD 15.",
+     "en": "1,927 MWh times 0.533 t per MWh (IESR diesel factor; small island sets are likely less efficient). Value: carbon exchange price of IDR 10,000 to 15,000 per tonne; upper bound is the proposed USD 15."
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 1.0,
+    "tergeser": 0,
+    "susut": 0.02,
+    "durasi_tahun": 20,
+    "cara_nilai": "harga pasar karbon",
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-iesr23",
+     "ep-icres",
+     "ep-kurs"
+    ]
+   },
+   {
+    "id": "penghematan-pln",
+    "hasil": {
+     "id": "Selisih biaya diesel dengan harga beli listrik ombak",
+     "en": "Gap between diesel cost and the wave power price"
+    },
+    "penerima": {
+     "id": "PLN dan anggaran negara",
+     "en": "PLN and the state budget"
+    },
+    "jumlah_tahun": 1927200,
+    "satuan": {
+     "id": "kWh",
+     "en": "kWh"
+    },
+    "nilai_satuan_usd": 0.04,
+    "min_usd": 0,
+    "maks_usd": 0.171,
+    "dasar": {
+     "id": "Biaya diesel 0,24 dikurangi harga jual 0,20. Pendapatan proyek sudah dihitung pada harga jual, jadi hanya selisihnya yang dicatat di sini.",
+     "en": "Diesel cost 0.24 minus the 0.20 sale price. Project revenue already counts the sale price, so only the gap is recorded."
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 1.0,
+    "tergeser": 0,
+    "susut": 0.02,
+    "durasi_tahun": 20,
+    "cara_nilai": "biaya yang dihindari",
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-iesr23"
+    ]
+   },
+   {
+    "id": "kerja-operasi",
+    "hasil": {
+     "id": "Pekerjaan operasi dan perawatan",
+     "en": "Operation and maintenance jobs"
+    },
+    "penerima": {
+     "id": "Warga dan teknisi setempat",
+     "en": "Local residents and technicians"
+    },
+    "jumlah_tahun": 0.6,
+    "satuan": {
+     "id": "orang-tahun",
+     "en": "job-years"
+    },
+    "nilai_satuan_usd": 3000,
+    "min_usd": 1500,
+    "maks_usd": 6000,
+    "dasar": {
+     "id": "0,6 pekerjaan per MW. Nilai tambahan pendapatan bersih per orang-tahun adalah asumsi.",
+     "en": "0.6 jobs per MW. The net extra income per job-year is an assumption."
+    },
+    "tanpa_program": 0.2,
+    "kontribusi": 1.0,
+    "tergeser": 0.2,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "cara_nilai": "tambahan pendapatan",
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-etp"
+    ]
+   },
+   {
+    "id": "kerja-bangun",
+    "hasil": {
+     "id": "Pekerjaan konstruksi dan pemasangan",
+     "en": "Construction and installation jobs"
+    },
+    "penerima": {
+     "id": "Tenaga kerja dan galangan",
+     "en": "Workers and shipyards"
+    },
+    "jumlah_tahun": 10.2,
+    "satuan": {
+     "id": "orang-tahun",
+     "en": "job-years"
+    },
+    "nilai_satuan_usd": 3000,
+    "min_usd": 1500,
+    "maks_usd": 6000,
+    "dasar": {
+     "id": "10,2 orang-tahun per MW, dihitung sekali. Nilai per orang-tahun adalah asumsi.",
+     "en": "10.2 job-years per MW, counted once. The value per job-year is an assumption."
+    },
+    "tanpa_program": 0.4,
+    "kontribusi": 0.7,
+    "tergeser": 0.3,
+    "susut": 0,
+    "durasi_tahun": 1,
+    "cara_nilai": "tambahan pendapatan",
+    "bukti": "asumsi",
+    "sumber_ids": [
+     "ep-etp"
+    ]
+   }
+  ],
+  "tidak_dinilai": [
+   {
+    "id": "Kesehatan warga karena asap dan bising diesel berkurang",
+    "en": "Health gains from less diesel smoke and noise"
+   },
+   {
+    "id": "Ketahanan pasokan saat kapal BBM terlambat",
+    "en": "Supply security when fuel boats are late"
+   },
+   {
+    "id": "Pengetahuan, rantai pasok, dan kemampuan dalam negeri",
+    "en": "Know-how, supply chain and domestic capability"
+   },
+   {
+    "id": "Perlindungan pantai bila menyatu dengan pemecah gelombang",
+    "en": "Coastal protection when built into a breakwater"
+   },
+   {
+    "id": "Kerugian yang mungkin: ruang tangkap nelayan, alur kapal, lokasi selancar, habitat dasar laut",
+    "en": "Possible harm: fishing grounds, shipping lanes, surf sites, seabed habitat"
+   },
+   {
+    "id": "Risiko kehilangan perangkat karena badai atau korosi",
+    "en": "Risk of losing the device to storms or corrosion"
+   }
+  ]
+ },
+ "pendanaan": [
+  {
+   "nama": {
+    "id": "Riset BRIN dan LPDP (RIIM Kolaborasi, contoh skema bersama JSPS Jepang)",
+    "en": "BRIN and LPDP research (RIIM Collaboration, example scheme with Japan's JSPS)"
+   },
+   "jenis": {
+    "id": "Hibah riset",
+    "en": "Research grant"
+   },
+   "ukuran": {
+    "id": "Dana BRIN sampai Rp1 miliar per proyek per tahun, paling lama dua tahun",
+    "en": "BRIN funding up to IDR 1 billion per project a year, for at most two years"
+   },
+   "cocok": {
+    "id": "Pengukuran ombak, prototipe, uji laut kecil",
+    "en": "Wave measurement, prototypes, small sea trials"
+   },
+   "cara_masuk": {
+    "id": "Peneliti Indonesia dan mitra Jepang mengajukan proposal yang berpasangan saat panggilan dibuka",
+    "en": "Indonesian and Japanese partners submit matching proposals when the call opens"
+   },
+   "sumber_ids": [
+    "ep-riim"
+   ],
+   "org_id": "l_973f60de15"
+  },
+  {
+   "nama": {
+    "id": "Energy Catalyst (Pemerintah Inggris)",
+    "en": "Energy Catalyst (UK government)"
+   },
+   "jenis": {
+    "id": "Hibah inovasi",
+    "en": "Innovation grant"
+   },
+   "ukuran": {
+    "id": "Proyek Ingine menerima hibah pada 2023 dan 2024; nilainya tidak ditemukan",
+    "en": "The Ingine project received grants in 2023 and 2024; amounts not found"
+   },
+   "cocok": {
+    "id": "Studi kelayakan dan pilot bersama mitra Inggris",
+    "en": "Feasibility studies and pilots with UK partners"
+   },
+   "cara_masuk": {
+    "id": "Konsorsium dipimpin organisasi yang memenuhi syarat mengikuti putaran panggilan",
+    "en": "An eligible lead organisation applies in a call round"
+   },
+   "sumber_ids": [
+    "ep-ingine-ec",
+    "ep-ingine-petro"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Bank Pembangunan Asia dan bank pembangunan lain",
+    "en": "Asian Development Bank and other development banks"
+   },
+   "jenis": {
+    "id": "Pinjaman lunak atau pembiayaan campuran",
+    "en": "Concessional loans or blended finance"
+   },
+   "ukuran": {
+    "id": "Ingine menilai 20 MW pertama sekitar USD 80 juta cocok dengan ukuran tiket mereka; belum ada komitmen",
+    "en": "Ingine says a first 20 MW of about USD 80 million fits their ticket size; no commitment exists"
+   },
+   "cocok": {
+    "id": "Tahap sesudah pilot terbukti",
+    "en": "The stage after a proven pilot"
+   },
+   "cara_masuk": {
+    "id": "Lewat PLN atau pemerintah, dengan data kinerja pilot",
+    "en": "Through PLN or government, with pilot performance data"
+   },
+   "sumber_ids": [
+    "ep-ingine-acef"
+   ],
+   "org_id": "in_9a375db244"
+  },
+  {
+   "nama": {
+    "id": "Anggaran negara khusus energi laut",
+    "en": "Dedicated state budget for ocean energy"
+   },
+   "jenis": {
+    "id": "Usulan, belum ada",
+    "en": "Proposal, not yet in place"
+   },
+   "ukuran": {
+    "id": "Belum ditetapkan",
+    "en": "Not set"
+   },
+   "cocok": {
+    "id": "Pengumpulan data dan pilot",
+    "en": "Data collection and pilots"
+   },
+   "cara_masuk": {
+    "id": "Mendorong lewat ESDM, BRIN, dan DPR",
+    "en": "Advocacy through the energy ministry, BRIN and parliament"
+   },
+   "sumber_ids": [
+    "ep-ibp"
+   ],
+   "org_id": "l_7278e0528a"
+  },
+  {
+   "nama": {
+    "id": "Horizon Europe, pengadaan pra-komersial gelombang (PROSPER)",
+    "en": "Horizon Europe wave pre-commercial procurement (PROSPER)"
+   },
+   "jenis": {
+    "id": "Pengadaan riset",
+    "en": "Research procurement"
+   },
+   "ukuran": {
+    "id": "Panggilan ditutup 17 Februari 2026; proyek PROSPER bernilai EUR 20 juta (kontribusi Uni Eropa EUR 10 juta), berjalan 2027 sampai 2031",
+    "en": "The call closed on 17 February 2026; the PROSPER project is worth EUR 20 million (EU contribution EUR 10 million), running 2027 to 2031"
+   },
+   "cocok": {
+    "id": "Pembanding rancangan program; peluang hanya lewat mitra Eropa",
+    "en": "A programme design reference; access only through European partners"
+   },
+   "cara_masuk": {
+    "id": "Pantau pengadaan bagi pemasok teknologi di bawah PROSPER; syarat peserta belum diperiksa, peluang paling mungkin lewat mitra Eropa",
+    "en": "Watch PROSPER's procurement for technology suppliers; eligibility was not checked, the likeliest route is through European partners"
+   },
+   "sumber_ids": [
+    "ep-prosper",
+    "ep-prosper-call"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kontrak selisih (CfD) Inggris, contoh kebijakan",
+    "en": "UK Contracts for Difference, policy example"
+   },
+   "jenis": {
+    "id": "Jaminan harga, bukan dana untuk Indonesia",
+    "en": "Price guarantee, not funding for Indonesia"
+   },
+   "ukuran": {
+    "id": "AR7a: arus pasang surut GBP 265 per MWh (harga 2024); harga acuan gelombang GBP 386, belum ada proyek gelombang yang menang",
+    "en": "AR7a: tidal stream GBP 265 per MWh (2024 prices); wave administrative price GBP 386, no wave project has won yet"
+   },
+   "cocok": {
+    "id": "Menunjukkan harga yang dibutuhkan teknologi laut tahap awal",
+    "en": "Shows the price early marine technology needs"
+   },
+   "cara_masuk": {
+    "id": "Bahan usulan tarif, bukan sumber dana",
+    "en": "Input for a tariff proposal, not a fund"
+   },
+   "sumber_ids": [
+    "ep-ar7a",
+    "ep-ar7pot"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penjualan unit karbon",
+    "en": "Carbon unit sales"
+   },
+   "jenis": {
+    "id": "Pendapatan tambahan",
+    "en": "Extra revenue"
+   },
+   "ukuran": {
+    "id": "Sekitar USD 700 per tahun untuk 1 MW pada Rp12.500 per ton (hitungan)",
+    "en": "About USD 700 a year for 1 MW at IDR 12,500 a tonne (computed)"
+   },
+   "cocok": {
+    "id": "Terlalu kecil untuk menentukan kelayakan",
+    "en": "Too small to decide viability"
+   },
+   "cara_masuk": {
+    "id": "Registrasi SPE-GRK lalu jual di bursa karbon",
+    "en": "Register certified reductions, then sell on the carbon exchange"
+   },
+   "sumber_ids": [
+    "ep-icres",
+    "ep-kurs"
+   ]
+  }
+ ],
+ "skenario": [
+  {
+   "id": "tren",
+   "nama": {
+    "id": "Tren: hanya uji coba",
+    "en": "Trend: pilots only"
+   },
+   "mw_2030": 0.1,
+   "mw_2040": 1,
+   "mw_2050": 5,
+   "anggapan": {
+    "id": "Khusus ombak. Satu atau dua unit uji, tarif tetap hasil kesepakatan kasus per kasus, jadwal mundur seperti proyek sebelumnya.",
+    "en": "Waves only. One or two test units, tariffs negotiated case by case, schedules slipping as before."
+   },
+   "bukti": "asumsi",
+   "sumber_ids": []
+  },
+  {
+   "id": "dasar",
+   "nama": {
+    "id": "Dasar: ceruk pulau dan pelabuhan",
+    "en": "Base: island and port niches"
+   },
+   "mw_2030": 1.5,
+   "mw_2040": 30,
+   "mw_2050": 150,
+   "anggapan": {
+    "id": "Khusus ombak. Pilot beroperasi sebelum 2030 (sasaran Ingine 1,5 MW semula 2027), lalu penggantian diesel terpilih dan pemecah gelombang baru.",
+    "en": "Waves only. A pilot runs before 2030 (Ingine's 1.5 MW was targeted for 2027), then selected diesel replacement and new breakwaters."
+   },
+   "bukti": "asumsi",
+   "sumber_ids": [
+    "ep-ingine-petro"
+   ]
+  },
+  {
+   "id": "cepat",
+   "nama": {
+    "id": "Cepat: biaya dunia turun dan ada program",
+    "en": "Fast: global costs fall and a programme exists"
+   },
+   "mw_2030": 20,
+   "mw_2040": 200,
+   "mw_2050": 700,
+   "anggapan": {
+    "id": "Khusus ombak. Proyek 20 MW terwujud sekitar 2030, biaya dunia turun mendekati peta jalan OES (180 GW gelombang pada 2050), tarif dan data tersedia. 700 MW sekitar sepertiga potensi praktis 1,99 GW yang tercatat di platform.",
+    "en": "Waves only. A 20 MW project by about 2030, global costs follow the OES roadmap (180 GW of wave by 2050), tariffs and data are available. 700 MW is about a third of the 1.99 GW practical potential recorded on the platform."
+   },
+   "bukti": "asumsi",
+   "sumber_ids": [
+    "ep-roadmap",
+    "ep-ingine-acef"
+   ]
+  }
+ ],
+ "penilaian_jujur": {
+  "id": "Untuk listrik di jaringan atau pulau saat ini, surya dengan baterai hampir selalu pilihan yang lebih baik: sekitar 0,15 sampai 0,18 USD per kWh, teknologinya matang, dan pemasoknya banyak. Ombak saat ini 0,30 sampai 0,55 menurut IRENA. Hitungan unit 1 MW di halaman ini (diskonto 10 persen, 20 tahun) menghasilkan sekitar 0,74 USD per kWh pada nilai tengah dan 0,22 pada kasus terbaik (modal 4.000 USD per kW, faktor kapasitas 0,32, operasi 140.000 USD), jadi pada nilai tengah proyek rugi walau mengganti diesel 0,24. Ombak mulai masuk akal bila lahan darat sangat sempit, ada pemecah gelombang yang memang harus dibangun, pemakainya berada di laut (pelampung, keramba), atau yang dijual air tawar, bukan listrik. Untuk Indonesia, alasan utama membangun pilot adalah mengumpulkan data dan pengalaman, bukan listrik murah. Klaim pengembang di bawah 0,20 pada 20 MW belum terbukti.",
+  "en": "For grid or island power today, solar with batteries is almost always the better choice: about USD 0.15 to 0.18 per kWh, mature, with many suppliers. Wave power is 0.30 to 0.55 today according to IRENA. The 1 MW unit here (10 percent discount rate, 20 years) gives about USD 0.74 per kWh at central values and 0.22 in the best case (capital USD 4,000 per kW, capacity factor 0.32, operation USD 140,000), so at central values it loses money even against diesel at 0.24. Waves start to make sense where land is very scarce, a breakwater has to be built anyway, the user is at sea (buoys, cages), or the product sold is fresh water rather than power. For Indonesia the main reason to build a pilot is data and experience, not cheap power. The developer claim of under 0.20 at 20 MW is unproven."
+ },
+ "celah": [
+  {
+   "id": "Belum ada LCOE gelombang dari proyek yang beroperasi di Indonesia. Semua angka lokal berasal dari model atau klaim pengembang.",
+   "en": "No wave LCOE from an operating Indonesian project. All local figures are models or developer claims."
+  },
+  {
+   "id": "Studi selatan Jawa (jurnal Kapal) melaporkan 91 USD per MWh, tetapi tabelnya menghitung energi seolah 130 kW bekerja penuh sepanjang 20 tahun (faktor kapasitas 100 persen). Angka itu tidak dipakai.",
+   "en": "The southern Java study (Kapal journal) reports USD 91 per MWh, but its table computes energy as if 130 kW ran at full output for 20 years (100 percent capacity factor). The figure is not used.",
+   "sumber_ids": [
+    "ep-kapal"
+   ]
+  },
+  {
+   "id": "Studi Yamdena (PJB dan UGM 2022: 38,1 sen per kWh pada 1 MW, 16,25 di atas 11 MW) hanya dibaca lewat ringkasan bab buku BRIN.",
+   "en": "The Yamdena study (PJB and UGM 2022: 38.1 cents per kWh at 1 MW, 16.25 above 11 MW) was read only through a BRIN book chapter summary.",
+   "sumber_ids": [
+    "ep-brin"
+   ]
+  },
+  {
+   "id": "Status pilot Ingine di Sumbawa Barat sesudah pertengahan 2026 tidak ditemukan.",
+   "en": "The status of the Ingine pilot in West Sumbawa after mid-2026 was not found."
+  },
+  {
+   "id": "Target resmi per teknologi di RUKN 2025 sampai 2060 tidak terbaca. Angka 2 GW energi laut pada 2060 adalah pernyataan pejabat September 2024.",
+   "en": "Official per-technology targets in RUKN 2025 to 2060 could not be read. The 2 GW ocean figure for 2060 is an official's statement from September 2024.",
+   "sumber_ids": [
+    "ep-detik-rukn"
+   ]
+  },
+  {
+   "id": "Laporan status energi laut JRC 2025 tidak dapat diunduh (layanan sedang tidak tersedia), sehingga proyeksi biaya terbaru Uni Eropa tidak dipakai.",
+   "en": "The JRC 2025 ocean energy status report could not be downloaded (service unavailable), so the newest EU cost projections are not used."
+  },
+  {
+   "id": "Harga, biaya, dan kapasitas air untuk desalinasi ombak skala komersial tidak ditemukan.",
+   "en": "No commercial price, cost or water output data for wave desalination."
+  },
+  {
+   "id": "Tidak ditemukan sumber proyek ombak untuk wisata, dan tidak ditemukan skema khusus energi laut dari SMI, BPDLH, GCF, atau KOICA.",
+   "en": "No wave-for-tourism project source, and no ocean-specific scheme from SMI, BPDLH, GCF or KOICA was found."
+  },
+  {
+   "id": "Faktor kapasitas untuk lokasi Indonesia belum ada dari pengukuran; pemodelan Bali 2026 tidak dapat dibuka.",
+   "en": "No measured capacity factor for Indonesian sites; the 2026 Bali modelling paper could not be opened."
+  }
+ ],
+ "beda_dengan_platform": [
+  {
+   "id": "Platform menyatakan kurva belajar biaya energi laut tidak ada di sumber. Sasaran dan proyeksi kini tersedia (IRENA 2020, peta jalan OES, Langer untuk OTEC).",
+   "en": "The platform says no cost learning curve was found. Targets and projections are now available (IRENA 2020, the OES roadmap, Langer for OTEC)."
+  },
+  {
+   "id": "Platform mencatat proyeksi resmi energi laut 2045 dan 2060 tidak ditemukan. Ada pernyataan ESDM (2024) tentang 2 GW energi laut pada 2060 dalam skenario net zero.",
+   "en": "The platform says no official ocean energy projection for 2045 and 2060 was found. A 2024 ministry statement gives 2 GW of ocean energy in 2060 under the net zero scenario.",
+   "sumber_ids": [
+    "ep-detik-rukn"
+   ]
+  },
+  {
+   "id": "Platform belum mencatat rencana pilot gelombang Ingine 125 kW di Sumbawa Barat.",
+   "en": "The platform does not record the planned 125 kW Ingine wave pilot in West Sumbawa."
+  }
+ ],
+ "sumber": [
+  {
+   "id": "ep-oes15",
+   "judul": "International Levelised Cost of Energy for Ocean Energy Technologies",
+   "penerbit": "IEA Ocean Energy Systems",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/oes.pdf",
+   "tahun": 2015,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-irena20",
+   "judul": "Innovation Outlook: Ocean Energy Technologies",
+   "penerbit": "IRENA",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/IRENA_Innovation_Outlook_Ocean_Energy_2020.pdf",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-roadmap",
+   "judul": "Ocean Energy and Net Zero: An International Roadmap to Develop 300GW of Ocean Energy by 2050",
+   "penerbit": "IEA Ocean Energy Systems",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/oes-international-vision-2023.pdf",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-iesr23",
+   "judul": "Making Energy Transition Succeed: A 2023's Update on the Levelized Cost of Electricity and Storage in Indonesia",
+   "penerbit": "IESR",
+   "url": "https://iesr.or.id/wp-content/uploads/2023/03/IESR-2023-Making-Energy-Transition-Succeed-A-2023s-Update-on-The-Levelized-Cost-of-Electricity-and-Storage-LCOE-LCOS-1.pdf",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-iesr-seo",
+   "judul": "Indonesia Solar Energy Outlook 2027",
+   "penerbit": "IESR",
+   "url": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-p112",
+   "judul": "Peraturan Presiden 112 Tahun 2022 (salinan)",
+   "penerbit": "Pemerintah Republik Indonesia",
+   "url": "https://peraturan.go.id/files/Salinan+Perpres+Nomor+112+Tahun+2022.pdf",
+   "tahun": 2022,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-rengit",
+   "judul": "PLTS PLN Bawa Harapan Baru ke Pulau Rengit Belitung",
+   "penerbit": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/news/20260901134549-4-764001/plts-pln-bawa-harapan-baru-ke-pulau-rengit-belitung",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-kurs",
+   "judul": "Kurs USD ke IDR per 25 Desember 2026",
+   "penerbit": "ExchangeRate-API",
+   "url": "https://open.er-api.com/v6/latest/USD",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-brin",
+   "judul": "Ocean Renewable Energy in Indonesia (bab 2, memuat ringkasan studi PJB dan UGM 2022 untuk Yamdena)",
+   "penerbit": "Penerbit BRIN",
+   "url": "https://penerbit.brin.go.id/press/catalog/download/900/798/19076?inline=1",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-kapal",
+   "judul": "Studi potensi dan LCOE konverter gelombang di selatan Jawa, jurnal Kapal 20(3)",
+   "penerbit": "Universitas Diponegoro",
+   "url": "https://ejournal.undip.ac.id/index.php/kapal/article/download/60005/25286",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-ingine-acef",
+   "judul": "Wave Energy for Coastal and Island Communities: INGINE's Technology and the Indonesia Pilot (ACEF)",
+   "penerbit": "Ingine, dimuat ADB",
+   "url": "https://events.development.asia/system/files/materials/2026/06/session-6-yongjun-sung-wave-energy.pdf",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-ingine-petro",
+   "judul": "Ingine to launch wave energy pilot in Indonesia by end-2025",
+   "penerbit": "Petromindo",
+   "url": "https://www.petromindo.com/news/article/ingine-to-launch-wave-energy-pilot-in-indonesia-by-end-2025",
+   "tahun": 2025,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-ingine-ec",
+   "judul": "Ingine Wave Energy Systems, profil proyek",
+   "penerbit": "UKRI Energy Catalyst",
+   "url": "https://energycatalyst.ukri.org/indonesia/ingine-wave-energy-systems-ltd/",
+   "tahun": null,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-mutriku",
+   "judul": "Electricity production, capacity factor, and plant efficiency index at the Mutriku wave farm (2014-2016)",
+   "penerbit": "Ibarra-Berastegi dkk., ringkasan di Tethys Engineering",
+   "url": "https://tethys-engineering.pnnl.gov/publications/electricity-production-capacity-factor-plant-efficiency-index-mutriku-wave-farm-2014",
+   "tahun": 2018,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-mutriku-wiki",
+   "judul": "Mutriku Breakwater Wave Plant",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mutriku_Breakwater_Wave_Plant",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-penghu",
+   "judul": "Penghu Aquaculture Platform at Zhuhai",
+   "penerbit": "PRIMRE (OpenEI)",
+   "url": "https://openei.org/wiki/PRIMRE/Databases/Projects_Database/Projects/Penghu_Aquaculture_Platform_at_Zhuhai",
+   "tahun": 2025,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-oneka",
+   "judul": "Fort Bragg to test the state's first wave-powered desalination system",
+   "penerbit": "The Mendocino Voice",
+   "url": "https://mendovoice.com/2025/11/fort-bragg-to-test-the-states-first-wave-powered-desalination-system/",
+   "tahun": 2025,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-lttd",
+   "judul": "Review of Low Temperature Thermal Desalination plant in Lakshadweep",
+   "penerbit": "Press Information Bureau India",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2236133",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-otec-ende",
+   "judul": "Is bigger always better? (desain OTEC 136 MW di Ende)",
+   "penerbit": "Langer dkk., Applied Energy",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Langer-et-al-2022-Is-bigger-always-better.pdf",
+   "tahun": 2022,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-otec-up",
+   "judul": "Upscaling scenarios for ocean thermal energy conversion with technological learning in Indonesia",
+   "penerbit": "Langer, Quist, Blok, RSER",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Langer-et-al-2022.pdf",
+   "tahun": 2022,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-etp",
+   "judul": "Laporan peta jalan tenaga kerja transisi energi Indonesia (SWIFT), lampiran faktor tenaga kerja",
+   "penerbit": "Energy Transition Partnership (UNOPS)",
+   "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/SWIFT_National-roadmap_v5_EN_clean_removed.pdf",
+   "tahun": 2025,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-icres",
+   "judul": "Harga Karbon RI Terlalu Murah, ICRES Dorong Kenaikan",
+   "penerbit": "Kontan",
+   "url": "https://industri.kontan.co.id/news/harga-karbon-ri-terlalu-murah-icres-dorong-kenaikan-hingga-rp-240000-per-ton",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-detik-rukn",
+   "judul": "RI Bakal Bangun Pembangkit Listrik Energi Laut, Target 2 GW di 2060",
+   "penerbit": "detikFinance (pernyataan Dirjen EBTKE, 24 September 2024)",
+   "url": "https://finance.detik.com/ekonomi-hijau/d-7556456/ri-bakal-bangun-pembangkit-listrik-energi-laut-target-2-gw-di-2060",
+   "tahun": 2024,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-ar7a",
+   "judul": "Allocation Round 7a (AR7a) tidal stream results analysis",
+   "penerbit": "ORE Catapult",
+   "url": "https://ore.catapult.org.uk/resource-hub/blog/allocation-round-7a-ar7a-tidal-stream-results-analysis",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-ar7pot",
+   "judul": "CfD Allocation Round 7 pot and price notice",
+   "penerbit": "UK DESNZ",
+   "url": "https://assets.publishing.service.gov.uk/media/6880d98e3f77077624120518/cfd-ar7-pot-and-price-notice.pdf",
+   "tahun": 2025,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-prosper",
+   "judul": "PROSPER: Procurement-based de-Risking Of wave energy Scale-up for Public fundERs",
+   "penerbit": "CORDIS, Komisi Eropa",
+   "url": "https://cordis.europa.eu/project/id/101326168",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-riim",
+   "judul": "Panduan kerja sama riset BRIN dan JSPS (RIIM Kolaborasi) 2026",
+   "penerbit": "BRIN, dimuat DRPM ITS",
+   "url": "https://www.its.ac.id/drpm/wp-content/uploads/sites/71/2026/08/Panduan-RIIM-Kolaborasi-JSPS-2026.pdf",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-ibp",
+   "judul": "Indonesia urged to accelerate development of ocean current power plants",
+   "penerbit": "Indonesia Business Post",
+   "url": "https://indonesiabusinesspost.com/5936/corporate-affairs/indonesia-urged-to-accelerate-development-of-ocean-current-power-plants",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-penghu-alat",
+   "judul": "Penghu Sharp Eagle WEC",
+   "penerbit": "PRIMRE (OpenEI)",
+   "url": "https://openei.org/wiki/PRIMRE/Databases/Projects_Database/Devices/Penghu_Sharp_Eagle_WEC",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-oneka-status",
+   "judul": "Oneka City of Fort Bragg Desalination",
+   "penerbit": "PRIMRE (OpenEI)",
+   "url": "https://openei.org/wiki/PRIMRE/Databases/Projects_Database/Projects/Oneka_City_of_Fort_Bragg_Desalination",
+   "tahun": 2026,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "ep-prosper-call",
+   "judul": "De-risking wave energy technology development through transnational pre-commercial procurement",
+   "penerbit": "EU Blue Economy Observatory",
+   "url": "https://blue-economy-observatory.ec.europa.eu/calls-proposals/de-risking-wave-energy-technology-development-through-transnational-pre-commercial-procurement-wave_en",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "berkas": "kelistrikan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "14",
+   "isi": {
+    "penjualan_pln_gwh": 8815.68,
+    "pelanggan_pln": 2283877
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "21",
+   "isi": {
+    "penjualan_pln_gwh": 4664.31,
+    "pelanggan_pln": 732926
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "15",
+   "isi": {
+    "penjualan_pln_gwh": 2522.44,
+    "pelanggan_pln": 1208612
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "17",
+   "isi": {
+    "penjualan_pln_gwh": 1230.11,
+    "pelanggan_pln": 684557
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "16",
+   "isi": {
+    "penjualan_pln_gwh": 6513.57,
+    "pelanggan_pln": 2605094
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "33",
+   "isi": {
+    "penjualan_pln_gwh": 30391.43,
+    "pelanggan_pln": 12227038
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "34",
+   "isi": {
+    "penjualan_pln_gwh": 3891.18,
+    "pelanggan_pln": 1544194
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "62",
+   "isi": {
+    "penjualan_pln_gwh": 1978.76,
+    "pelanggan_pln": 876780
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "63",
+   "isi": {
+    "penjualan_pln_gwh": 3972.16,
+    "pelanggan_pln": 1537723
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "64",
+   "isi": {
+    "pelanggan_pln": 1365611
+   },
+   "sumber": {
+    "pelanggan_pln": "https://kaltim.bps.go.id/en/publication/2025/02/28/2fd1ffbcf042aa223f3b9b25/kalimantan-timur-province-in-figures-2025.html"
+   }
+  },
+  {
+   "id": "71",
+   "isi": {
+    "penjualan_pln_gwh": 2164.19,
+    "pelanggan_pln": 843912
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "75",
+   "isi": {
+    "penjualan_pln_gwh": 770.93,
+    "pelanggan_pln": 367419
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "72",
+   "isi": {
+    "penjualan_pln_gwh": 1804.62,
+    "pelanggan_pln": 1003976
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "74",
+   "isi": {
+    "penjualan_pln_gwh": 1614.48,
+    "pelanggan_pln": 838456
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "76",
+   "isi": {
+    "penjualan_pln_gwh": 570.49,
+    "pelanggan_pln": 378035
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "73",
+   "isi": {
+    "penjualan_pln_gwh": 8732.55,
+    "pelanggan_pln": 2883027
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://www.bps.go.id/id/statistics-table/2/ODU5IzI=/listrik-yang-didistribusikan-menurut-provinsi--gwh-.html",
+    "pelanggan_pln": "https://www.bps.go.id/id/publication/2025/12/31/c4f7aade5d4801236ec79b81/electric-statistics-2020-2024.html"
+   }
+  },
+  {
+   "id": "81",
+   "isi": {
+    "pelanggan_pln": 473024
+   },
+   "sumber": {
+    "pelanggan_pln": "https://maluku.bps.go.id/en/publication/2025/02/28/9af48f1a315478ca53a81ff3/provinsi-maluku-dalam-angka-2025.html"
+   }
+  },
+  {
+   "id": "82",
+   "isi": {
+    "pelanggan_pln": 368266
+   },
+   "sumber": {
+    "pelanggan_pln": "https://malut.bps.go.id/en/publication/2025/02/28/2270cba7229eb64b05af5ee5/provinsi-maluku-utara-dalam-angka-2025.html"
+   }
+  },
+  {
+   "id": "92",
+   "isi": {
+    "penjualan_pln_gwh": 339.962
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://papuabarat.bps.go.id/en/publication/2025/02/28/b7ad979e31c04d8912742030/provinsi-papua-barat-dalam-angka-2025.html"
+   }
+  },
+  {
+   "id": "96",
+   "isi": {
+    "penjualan_pln_gwh": 378.948,
+    "pelanggan_pln": 153425
+   },
+   "sumber": {
+    "penjualan_pln_gwh": "https://papuabarat.bps.go.id/en/publication/2025/02/28/6f4772a4052415ba2c3c5ae3/provinsi-papua-barat-daya-dalam-angka-2025.html",
+    "pelanggan_pln": "https://papuabarat.bps.go.id/en/publication/2025/02/28/6f4772a4052415ba2c3c5ae3/provinsi-papua-barat-daya-dalam-angka-2025.html"
+   }
+  }
+ ]
+}

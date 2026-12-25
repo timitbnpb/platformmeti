@@ -1,0 +1,15 @@
+{
+ "berkas": "tender.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "tdw_pspe_cubudak_panti",
+   "isi": {
+    "pemenang": "PT Pertamina Geothermal Energy Tbk"
+   },
+   "sumber": {
+    "pemenang": "https://www.fortuneidn.com/market/ekspansi-ebt-pgeo-bidik-potensi-panas-bumi-77-mwe-di-cubadak-panti-00-my5jv-71s6fg"
+   }
+  }
+ ]
+}

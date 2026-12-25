@@ -1,0 +1,281 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_03251d5001",
+   "isi": {
+    "tahun_berdiri": 1811
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Rothschild_%26_Co"
+   }
+  },
+  {
+   "id": "en_1410e8ef6b",
+   "isi": {
+    "tahun_berdiri": 1973,
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://panasiagroup.co.id/static/js/main.3c4677a5.chunk.js",
+    "lokasi": "https://panasiagroup.co.id/static/js/main.3c4677a5.chunk.js"
+   }
+  },
+  {
+   "id": "en_2e33917566",
+   "isi": {
+    "tahun_berdiri": 2016
+   },
+   "sumber": {
+    "tahun_berdiri": "https://peraturan.go.id/files/Perda_1_2017.pdf"
+   }
+  },
+  {
+   "id": "en_5be2e42beb",
+   "isi": {
+    "tahun_berdiri": 1959
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Jenbacher"
+   }
+  },
+  {
+   "id": "en_6953e5c7f3",
+   "isi": {
+    "deskripsi": "Perusahaan teknologi pertanian berbasis di Singapura yang berupaya menurunkan emisi budi daya padi di Asia.",
+    "lokasi": {
+     "kota": "Singapura"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.allenandgledhill.com/sg/perspectives/articles/33342/series-b-fundraising-in-rize-pte-ltd-led-by-bnp-paribas-asset-management-alts",
+    "lokasi": "https://www.allenandgledhill.com/sg/perspectives/articles/33342/series-b-fundraising-in-rize-pte-ltd-led-by-bnp-paribas-asset-management-alts"
+   }
+  },
+  {
+   "id": "en_78750x5260",
+   "isi": {
+    "tahun_berdiri": 1979
+   },
+   "sumber": {
+    "tahun_berdiri": "https://links.sgx.com/1.0.0/corporate-information/2989"
+   }
+  },
+  {
+   "id": "en_8a41127c54",
+   "isi": {
+    "tahun_berdiri": 2008
+   },
+   "sumber": {
+    "tahun_berdiri": "https://m.thepaper.cn/newsDetail_forward_27693412"
+   }
+  },
+  {
+   "id": "en_a0077aa46d",
+   "isi": {
+    "tahun_berdiri": 2017
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.reptbattero.com/about-us"
+   }
+  },
+  {
+   "id": "en_a8c9cd2ca3",
+   "isi": {
+    "tahun_berdiri": 2012
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.cn/php/company-profile/IN/Kosher_Climate_India_Private_Limited_en_6272978.html"
+   }
+  },
+  {
+   "id": "en_c7671b3a38",
+   "isi": {
+    "deskripsi": "Perusahaan asal Jepang yang merancang, membangun, mengoperasikan, dan memelihara instalasi pengolahan limbah.",
+    "lokasi": {
+     "kota": "Tokyo (Jepang)"
+    },
+    "situs": "http://www.eep.ebara.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://www.env.go.jp/recycle/circul/venous_industry/en/name_pdf/c007.pdf",
+    "lokasi": "https://www.env.go.jp/recycle/circul/venous_industry/en/name_pdf/c007.pdf",
+    "situs": "https://www.env.go.jp/recycle/circul/venous_industry/en/name_pdf/c007.pdf"
+   }
+  },
+  {
+   "id": "en_d62cfd2865",
+   "isi": {
+    "lokasi": {
+     "kota": "Wuhu (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Xinyi_Solar"
+   }
+  },
+  {
+   "id": "en_eb6541b467",
+   "isi": {
+    "lokasi": {
+     "kota": "Hangzhou (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://szse.io/companies/300772-windey-energy-technology-group-coltd"
+   }
+  },
+  {
+   "id": "in_04729906cc",
+   "isi": {
+    "situs": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+   },
+   "sumber": {
+    "situs": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
+   }
+  },
+  {
+   "id": "in_224328b891",
+   "isi": {
+    "lokasi": {
+     "kota": "Helsinki (Finlandia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.finnfund.fi/en/contact-us/"
+   }
+  },
+  {
+   "id": "in_4534c37022",
+   "isi": {
+    "tahun_berdiri": 2013
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Office_for_Government_Policy_Coordination"
+   }
+  },
+  {
+   "id": "in_9a7fdc6930",
+   "isi": {
+    "situs": "https://www.kepco.co.jp/english/"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Kansai_Electric_Power_Company"
+   }
+  },
+  {
+   "id": "in_db9052087b",
+   "isi": {
+    "tahun_berdiri": 1993
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.wikipedia.com/wiki/Everbright_Environment"
+   }
+  },
+  {
+   "id": "l_7278e0528a",
+   "isi": {
+    "tahun_berdiri": 1959
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Kementerian_Energi_dan_Sumber_Daya_Mineral_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "p_790960a282",
+   "isi": {
+    "deskripsi": "Perusahaan di Jakarta Barat pemegang sertifikat tingkat komponen dalam negeri bermerek MAGIC, antara lain untuk mesin absensi, videowall, dan modul surya."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=HIT+INTERNATIONAL"
+   }
+  },
+  {
+   "id": "tk_567e97a6",
+   "isi": {
+    "deskripsi": "Perusahaan di Kabupaten Kebumen pemegang sertifikat tingkat komponen dalam negeri untuk lampu jalan, termasuk lampu jalan tenaga surya bermerek SoleiLight."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=DUA+CIPTA+KARYA"
+   }
+  },
+  {
+   "id": "tk_e1ec9cb8",
+   "isi": {
+    "deskripsi": "Perusahaan di Surabaya pemegang sertifikat tingkat komponen dalam negeri untuk pompa turbin aliran aksial serta panel kontrol pompa."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=SUMBER+TIGA+JAYA"
+   }
+  },
+  {
+   "id": "p_54c31c66e1",
+   "isi": {
+    "situs": "https://preformed.com/au/international-operations-overview/asia-pacific/plp-indonesia"
+   },
+   "sumber": {
+    "situs": "https://preformed.com/au/international-operations-overview/asia-pacific/plp-indonesia"
+   }
+  },
+  {
+   "id": "p_aeb31a65a8",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.arkhadaya.co.id/contact/"
+   }
+  },
+  {
+   "id": "p_c1cec8a54e",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Utara",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://ajenergy.co.id/static/js/main.49539b71.js"
+   }
+  },
+  {
+   "id": "pm_5b673x00ec8",
+   "isi": {
+    "tahun_berdiri": 2008,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.cn/php/company-profile/ID/Pt_Binsar_Natorang_Energi_en_4900162.html",
+    "lokasi": "https://www.emis.cn/php/company-profile/ID/Pt_Binsar_Natorang_Energi_en_4900162.html"
+   }
+  },
+  {
+   "id": "su_a8dd3976",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.cbinsights.com/company/waterhub"
+   }
+  },
+  {
+   "id": "tk_ac531297",
+   "isi": {
+    "situs": "https://birubatt.id/"
+   },
+   "sumber": {
+    "situs": "https://birubatt.id/"
+   }
+  }
+ ]
+}

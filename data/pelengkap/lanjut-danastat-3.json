@@ -1,0 +1,530 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pi_CA_3_D001628001",
+   "isi": {
+    "pelaksana": [
+     "IBRD Trust Funds - World Bank"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://w05.international.gc.ca/projectbrowser-banqueprojets/iita-iati/dfatd-maecd_activit_status_4a.xml",
+    "jenis": "https://w05.international.gc.ca/projectbrowser-banqueprojets/iita-iati/dfatd-maecd_activit_status_4a.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_200966358",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_201568252",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_202221380",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Keuangan"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml",
+    "jenis": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_DE_1_202467991",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://teamwork.bmz.de/pub/bscw.cgi/2018133/DE-1-BMZ-ID.xml"
+   }
+  },
+  {
+   "id": "pi_FR_3_CID114601",
+   "isi": {
+    "pelaksana": [
+     "Agence Francaise de Developpement"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.data.gouv.fr/api/1/datasets/r/92993872-4df0-4546-b096-bb347d4cd6f3",
+    "jenis": "https://www.data.gouv.fr/api/1/datasets/r/92993872-4df0-4546-b096-bb347d4cd6f3"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_400399_405",
+   "isi": {
+    "pelaksana": [
+     "Institute for Essential Services Reform (IESR)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-20.xml",
+    "jenis": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-20.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_26_ISPF_IUK_2BC54TT_4PCSDLJ_YEKAKXV",
+   "isi": {
+    "pelaksana": [
+     "Carnot Ltd"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+Innovate+UK+International+Science+Partnerships+Fund+Activity+File.xml",
+    "jenis": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+Innovate+UK+International+Science+Partnerships+Fund+Activity+File.xml"
+   }
+  },
+  {
+   "id": "pi_NL_1_PPR_19565",
+   "isi": {
+    "pelaksana": [
+     "HIVOS"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20082009.xml",
+    "jenis": "https://static.rijksoverheid.nl/bz/IATIACTIVITIES20082009.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF24ID2I",
+   "isi": {
+    "pelaksana": [
+     "Netherlands embassy in Jakarta"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF25ID2O",
+   "isi": {
+    "pelaksana": [
+     "HaskoningDHV Nederland B.V."
+    ],
+    "jenis": "hibah",
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml",
+    "prov": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_END5S2401",
+   "isi": {
+    "pelaksana": [
+     "FairClimateFund B.V."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NO_BRC_971277882_INS_23_0002",
+   "isi": {
+    "pelaksana": [
+     "Tinfos AS"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.norad.no/contentassets/a306dd584ade42779f4bc0122acb1cd0/norway_activity_file_june_2026.xml",
+    "jenis": "https://www.norad.no/contentassets/a306dd584ade42779f4bc0122acb1cd0/norway_activity_file_june_2026.xml"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_22_68042_1",
+   "isi": {
+    "pelaksana": [
+     "Ministry of Public Works, Indonesia"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://iati.openaid.se/xml/IATI_SE_OA_File_201.xml",
+    "jenis": "https://iati.openaid.se/xml/IATI_SE_OA_File_201.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_12_1131PL24GH31040_134342",
+   "isi": {
+    "pelaksana": [
+     "tQAutomation"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml",
+    "jenis": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_XI_BRIDGE_6385676864_10459",
+   "isi": {
+    "pelaksana": [
+     "Mining Industry Indonesia (MIND ID)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d2mxkr7359ifh6.cloudfront.net/GEF/ID.xml",
+    "jenis": "https://d2mxkr7359ifh6.cloudfront.net/GEF/ID.xml"
+   }
+  },
+  {
+   "id": "pi_XI_IATI_WBTF_TF071811",
+   "isi": {
+    "pelaksana": [
+     "World Bank Trust Funds"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d2mxkr7359ifh6.cloudfront.net/TF071811.xml",
+    "jenis": "https://d2mxkr7359ifh6.cloudfront.net/TF071811.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41114_OUTPUT_00101814",
+   "isi": {
+    "pelaksana": [
+     "Kementerian ESDM"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml",
+    "jenis": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP151",
+   "isi": {
+    "pelaksana": [
+     "International Union for Conservation of Nature"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://static.greenclimate.fund/public/iati-data.xml",
+    "jenis": "https://static.greenclimate.fund/public/iati-data.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP204",
+   "isi": {
+    "pelaksana": [
+     "International Bank for Reconstruction and Development and International Development Association"
+    ],
+    "jenis": "blended"
+   },
+   "sumber": {
+    "pelaksana": "https://static.greenclimate.fund/public/iati-data.xml",
+    "jenis": "https://static.greenclimate.fund/public/iati-data.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_41074_013_LN3015",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "prov": [
+     "Kalimantan Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49043_001_LN3303",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Koordinator Bidang Perekonomian"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_50330_001_LN3647",
+   "isi": {
+    "pelaksana": [
+     "PT Supreme Energy Rantau Dedap"
+    ],
+    "jenis": "pinjaman lunak",
+    "status": "berjalan",
+    "prov": [
+     "Sumatera Selatan"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "jenis": "http://www.adb.org/iati/iati-activities-id.xml",
+    "status": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_52282_001_LN3928",
+   "isi": {
+    "pelaksana": [
+     "PT Geo Dipa Energi (Persero)"
+    ],
+    "prov": [
+     "Jawa Tengah",
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_56140_001_LN8520",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "jenis": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PF_INJ_913001",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "http://iati.fcdo.gov.uk/iati_files/converted_files/prosperity-fund-oda-data.xml"
+   }
+  },
+  {
+   "id": "pi_KR_GOV_100_1450000_2022_007",
+   "isi": {
+    "prov": [
+     "DKI Jakarta"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-100.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46025_IDN1007",
+   "isi": {
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "jenis": "https://www.isdb.org/sites/default/files/isdb-files/IATI_IsDB_2026_Q3_B.xml"
+   }
+  },
+  {
+   "id": "pi_FI_3_2018_2018180429",
+   "isi": {
+    "pelaksana": [
+     "Finnfund"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://finnpartnership.fi/en/finnpartnership/",
+    "jenis": "https://finnpartnership.fi/en/finnpartnership/"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_EPP_A_00_07_00008",
+   "isi": {
+    "pelaksana": [
+     "United States Energy Association (USEA)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://usea.org/node/180",
+    "jenis": "https://usea.org/node/180"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_5_7_6618680",
+   "isi": {
+    "pelaksana": [
+     "Asian Development Bank"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://www.international-climate-initiative.com/en/iki-media/news/germany-commits-eur25-million-to-adbs-energy-transition-mechanism/"
+   }
+  },
+  {
+   "id": "pi_AU_5_INM618_ID",
+   "isi": {
+    "pelaksana": [
+     "Kementerian PPN/Bappenas"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://ewsdata.rightsindevelopment.org/projects/ADB-52152-001/"
+   }
+  },
+  {
+   "id": "pd_wb_P003803",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&id=P003803&fl=*",
+    "prov": "https://id.wikipedia.org/wiki/Waduk_Saguling"
+   }
+  },
+  {
+   "id": "pd_wb_P003920",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&id=P003920&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P040524",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://documents.worldbank.org/curated/en/250391468774968847/pdf/multi0page.pdf"
+   }
+  },
+  {
+   "id": "pd_wb_P154291",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Keuangan",
+     "Kementerian Koordinator Bidang Perekonomian",
+     "Kementerian ESDM"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&id=P154291&fl=*"
+   }
+  },
+  {
+   "id": "pd_wb_P174350",
+   "isi": {
+    "prov": [
+     "Nusa Tenggara Barat",
+     "Nusa Tenggara Timur",
+     "Maluku",
+     "Maluku Utara"
+    ]
+   },
+   "sumber": {
+    "prov": "https://documents1.worldbank.org/curated/en/099060223111034380/pdf/P1743500d92d28050b90b0e4ff4b6ea41d.pdf"
+   }
+  },
+  {
+   "id": "pd_gs_98",
+   "isi": {
+    "prov": [
+     "Banten"
+    ]
+   },
+   "sumber": {
+    "prov": "https://public-api.goldstandard.org/projects/98"
+   }
+  },
+  {
+   "id": "pd_gs_2055",
+   "isi": {
+    "prov": [
+     "Nusa Tenggara Barat",
+     "Sulawesi Utara"
+    ]
+   },
+   "sumber": {
+    "prov": "https://setkab.go.id/plts-likupang-panel-surya-terbesar-di-indonesia-salurkan-listrik-15-mw-per-hari/"
+   }
+  },
+  {
+   "id": "pd_media_yekpltsdiasmat",
+   "isi": {
+    "prov": [
+     "Papua Selatan"
+    ]
+   },
+   "sumber": {
+    "prov": "https://keuangan.kontan.co.id/news/danamart-bidik-pendanaan-rp-10-miliar-untuk-proyek-plts-di-asmat"
+   }
+  },
+  {
+   "id": "pd_aiib_strengthening-sumatra-power-distribution-results-based-project",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "tahun": 2024
+   },
+   "sumber": {
+    "pelaksana": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html",
+    "tahun": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html"
+   }
+  }
+ ]
+}

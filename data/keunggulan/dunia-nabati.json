@@ -1,0 +1,2920 @@
+{
+ "sumber_daya": [
+  {
+   "id": "minyak-sawit",
+   "kelompok": "nabati",
+   "nama": {
+    "id": "Minyak sawit",
+    "en": "Palm oil"
+   },
+   "ringkas": {
+    "id": "59 persen minyak sawit dunia berasal dari Indonesia (47,1 juta ton CPO pada 2023 menurut data FAO), sehingga gangguan produksinya langsung terasa di pasar minyak nabati dunia.",
+    "en": "Indonesia produced 59 percent of the world's palm oil (47.1 million tonnes of crude palm oil in 2023, FAO data), so any disruption is felt across world vegetable oil markets."
+   },
+   "ukuran": [
+    {
+     "jenis": "produksi",
+     "nilai": 47.08,
+     "satuan": {
+      "id": "juta ton CPO",
+      "en": "million tonnes CPO"
+     },
+     "pangsa_dunia_persen": 59.2,
+     "peringkat_dunia": 1,
+     "tahun": 2023,
+     "sumber": [
+      "n4"
+     ],
+     "catatan": {
+      "id": "Pangsa dihitung dari angka dunia 79,57 juta ton pada berkas yang sama.",
+      "en": "Share computed from the 79.57 million tonne world total in the same file."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 51.66,
+     "satuan": {
+      "id": "juta ton CPO",
+      "en": "million tonnes CPO"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n1"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 61.8,
+     "satuan": {
+      "id": "juta ton CPO dan PKO (perkiraan)",
+      "en": "million tonnes CPO plus PKO (estimate)"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n1"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 45.2,
+     "satuan": {
+      "id": "juta ton minyak sawit (proyeksi USDA, tahun pasar 2026/27)",
+      "en": "million tonnes palm oil (USDA forecast, marketing year 2026/27)"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n3"
+     ],
+     "catatan": {
+      "id": "Definisi dan tahun pasar berbeda dengan angka GAPKI, tidak untuk disandingkan.",
+      "en": "Different definition and marketing year from the GAPKI figures, not to be compared directly."
+     }
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 32.3,
+     "satuan": {
+      "id": "juta ton produk sawit",
+      "en": "million tonnes palm products"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n1"
+     ],
+     "catatan": {
+      "id": "GAPKI menulis 32,3 juta ton untuk 2025; USDA memproyeksikan 20 juta ton minyak sawit untuk 2026/27.",
+      "en": "GAPKI reports 32.3 million tonnes for 2025; USDA forecasts 20 million tonnes of palm oil for 2026/27."
+     }
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 35.87,
+     "satuan": {
+      "id": "miliar dolar AS",
+      "en": "billion US dollars"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n1"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "produksi minyak sawit",
+    "satuan": {
+     "id": "juta ton",
+     "en": "million tonnes"
+    },
+    "tahun": 2023,
+    "baris": [
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 47.08
+     },
+     {
+      "iso2": "MY",
+      "nama": {
+       "id": "Malaysia",
+       "en": "Malaysia"
+      },
+      "nilai": 18.55
+     },
+     {
+      "iso2": "TH",
+      "nama": {
+       "id": "Thailand",
+       "en": "Thailand"
+      },
+      "nilai": 3.32
+     },
+     {
+      "iso2": "CO",
+      "nama": {
+       "id": "Kolombia",
+       "en": "Colombia"
+      },
+      "nilai": 1.84
+     },
+     {
+      "iso2": "NG",
+      "nama": {
+       "id": "Nigeria",
+       "en": "Nigeria"
+      },
+      "nilai": 1.46
+     },
+     {
+      "iso2": "GT",
+      "nama": {
+       "id": "Guatemala",
+       "en": "Guatemala"
+      },
+      "nilai": 0.93
+     },
+     {
+      "iso2": "PG",
+      "nama": {
+       "id": "Papua Nugini",
+       "en": "Papua New Guinea"
+      },
+      "nilai": 0.77
+     },
+     {
+      "iso2": "HN",
+      "nama": {
+       "id": "Honduras",
+       "en": "Honduras"
+      },
+      "nilai": 0.66
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 0.64
+     },
+     {
+      "iso2": "CI",
+      "nama": {
+       "id": "Pantai Gading",
+       "en": "Ivory Coast"
+      },
+      "nilai": 0.56
+     }
+    ],
+    "sumber": [
+     "n4"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia adalah produsen sawit terbesar di dunia.",
+      "en": "Indonesia is the world's largest palm oil producer."
+     },
+     "nilai": "benar",
+     "penjelasan": {
+      "id": "Data FAO 2023 menempatkan Indonesia di 47,1 juta ton, sekitar 2,5 kali Malaysia.",
+      "en": "FAO data for 2023 put Indonesia at 47.1 million tonnes, about 2.5 times Malaysia."
+     },
+     "sumber": [
+      "n4"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Produksi sawit akan terus naik cepat.",
+      "en": "Palm output will keep rising fast."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "GAPKI memperkirakan produksi 2027 turun sekitar 2 juta ton akibat El Nino dan menyebut pertumbuhan jangka panjang lambat karena peremajaan kebun rakyat tertinggal. USDA juga memproyeksikan 2026/27 turun 3 persen.",
+      "en": "GAPKI expects 2027 output about 2 million tonnes lower because of El Nino and calls long-run growth slow because smallholder replanting lags. USDA also forecasts 2026/27 down 3 percent."
+     },
+     "sumber": [
+      "n1",
+      "n3"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Uni Eropa sudah mengakhiri sengketa biodiesel sawit dengan Indonesia.",
+      "en": "The EU has settled the palm biofuel dispute with Indonesia."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Batas waktu pelaksanaan putusan WTO lewat pada 24 Februari 2026; Indonesia meminta izin penangguhan konsesi pada 6 Maret 2026, dan arbitrase dihentikan sementara sejak Juni 2026 menunggu proses kepatuhan.",
+      "en": "The WTO compliance period expired on 24 February 2026; Indonesia requested authorisation to suspend concessions on 6 March 2026, and arbitration has been suspended since June 2026 pending compliance proceedings."
+     },
+     "sumber": [
+      "n31"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Skala terbesar di dunia: 16,83 juta hektare kebun dan sekitar 59 persen produksi dunia.",
+     "en": "Largest scale in the world: 16.83 million hectares and about 59 percent of world output."
+    },
+    {
+     "id": "Pasar dalam negeri besar lewat mandatori biodiesel B50 yang memberi penyerap tetap.",
+     "en": "A large home market through the B50 biodiesel mandate gives a steady offtake."
+    },
+    {
+     "id": "Devisa dan lapangan kerja: ekspor 35,87 miliar dolar AS pada 2025 dan sekitar 16 juta pekerja langsung dan tidak langsung menurut GAPKI.",
+     "en": "Foreign exchange and jobs: US$35.87 billion of exports in 2025 and about 16 million direct and indirect workers according to GAPKI."
+    },
+    {
+     "id": "Dana pungutan ekspor yang dikelola BPDP membiayai insentif biodiesel dan peremajaan.",
+     "en": "Export levy funds managed by the plantation fund agency pay for biodiesel incentives and replanting."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Produktivitas kebun rendah dan peremajaan lambat",
+      "en": "Low yields and slow replanting"
+     },
+     "isi": {
+      "id": "Kebun rakyat mencakup 41 persen luas. Peremajaan Januari sampai Agustus 2026 baru 40.484 hektare.",
+      "en": "Smallholders hold 41 percent of the area. Replanting from January to August 2026 reached only 40,484 hectares."
+     },
+     "besar": {
+      "id": "3,6 ton CPO per hektare per tahun (rata-rata nasional 2025)",
+      "en": "3.6 tonnes of CPO per hectare per year (2025 national average)"
+     },
+     "sumber": [
+      "n2",
+      "n33",
+      "n1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perebutan bahan baku antara pangan, energi, dan ekspor",
+      "en": "Food, energy and export compete for supply"
+     },
+     "isi": {
+      "id": "Pada 2027 GAPKI memperkirakan produksi turun sekitar 2 juta ton sementara konsumsi naik sekitar 3 juta ton, sehingga ekspor turun sekitar 4 juta ton.",
+      "en": "For 2027 GAPKI expects output about 2 million tonnes lower and use about 3 million tonnes higher, cutting exports by about 4 million tonnes."
+     },
+     "besar": {
+      "id": "Ekspor turun sekitar 4 juta ton",
+      "en": "Exports down about 4 million tonnes"
+     },
+     "sumber": [
+      "n1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hambatan pasar Uni Eropa",
+      "en": "EU market barriers"
+     },
+     "isi": {
+      "id": "Aturan bebas deforestasi berlaku 30 Desember 2026 untuk pelaku besar dan menengah serta 30 Juni 2027 untuk usaha mikro dan kecil; kebun rakyat paling sulit memenuhi ketertelusuran.",
+      "en": "The deforestation regulation applies from 30 December 2026 for large and medium firms and 30 June 2027 for micro and small ones; smallholders will find traceability hardest."
+     },
+     "besar": null,
+     "sumber": [
+      "n30",
+      "n31"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Deforestasi",
+      "en": "Deforestation"
+     },
+     "isi": {
+      "id": "Auriga mencatat kehilangan hutan seluruh sebab 433.751 hektare pada 2025, naik 66 persen. Angka ini bukan khusus sawit.",
+      "en": "Auriga recorded 433,751 hectares of forest loss from all causes in 2025, up 66 percent. This is not palm oil alone."
+     },
+     "besar": {
+      "id": "433.751 hektare (semua sebab)",
+      "en": "433,751 hectares (all causes)"
+     },
+     "sumber": [
+      "n32"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perubahan tata niaga ekspor",
+      "en": "Export system change"
+     },
+     "isi": {
+      "id": "Mulai 1 Januari 2027 eksportir wajib lewat verifikasi Danantara Sumberdaya Indonesia dengan biaya jasa tambahan, di atas pungutan CPO 12,5 persen sejak Maret 2026.",
+      "en": "From 1 January 2027 exporters must pass through Danantara Sumberdaya Indonesia verification with an added service fee, on top of the 12.5 percent CPO levy in force since March 2026."
+     },
+     "besar": {
+      "id": "Pungutan CPO 12,5 persen",
+      "en": "CPO levy 12.5 percent"
+     },
+     "sumber": [
+      "n3",
+      "n35"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Benih dan kebun",
+      "en": "Seed and plantation"
+     },
+     "posisi_indonesia": {
+      "id": "Luas terbesar di dunia tetapi produktivitas masih rendah.",
+      "en": "World's largest area but yields are still low."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "n2"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pabrik kelapa sawit",
+      "en": "Palm oil mills"
+     },
+     "posisi_indonesia": {
+      "id": "Penghasil CPO terbesar; limbahnya (POME, tandan kosong, cangkang) menjadi bahan energi terbarukan.",
+      "en": "Largest CPO producer; mill residues (effluent, empty bunches, shells) are renewable energy feedstock."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "n4",
+      "n21"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pemurnian dan produk hilir",
+      "en": "Refining and downstream products"
+     },
+     "posisi_indonesia": {
+      "id": "Ekspor didominasi produk olahan, bukan CPO mentah.",
+      "en": "Exports are mostly processed products rather than crude oil."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "n39"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Bahan bakar nabati",
+      "en": "Biofuel"
+     },
+     "posisi_indonesia": {
+      "id": "Biodiesel B50 sudah jalan; avtur nabati masih tahap awal.",
+      "en": "B50 biodiesel is running; bio jet fuel is at an early stage."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "n8",
+      "n27"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Akses pasar dan ketertelusuran",
+      "en": "Market access and traceability"
+     },
+     "posisi_indonesia": {
+      "id": "Hampir 90 persen anggota GAPKI bersertifikat ISPO, tetapi pengakuan di pasar ketat belum pasti.",
+      "en": "Almost 90 percent of GAPKI members hold ISPO certification, but recognition in strict markets is not assured."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n1",
+      "n30"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Peremajaan dan intensifikasi kebun rakyat",
+      "en": "Smallholder replanting and intensification"
+     },
+     "isi": {
+      "id": "Menaikkan hasil tanpa membuka hutan. Dukungan dana Rp60 juta per hektare, paling banyak 4 hektare per orang.",
+      "en": "Raises output without clearing forest. Support is Rp60 million per hectare, up to 4 hectares per person."
+     },
+     "ukuran": {
+      "id": "Selisih terhadap hasil kebun terbaik belum dihitung di sini",
+      "en": "Gap to best estates not computed here"
+     },
+     "sumber": [
+      "n2",
+      "n33"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik dan gas dari limbah pabrik",
+      "en": "Power and gas from mill waste"
+     },
+     "isi": {
+      "id": "BRIN memperkirakan biogas limbah sawit setara 3,9 GW. Ini potensi, bukan kapasitas terpasang.",
+      "en": "BRIN estimates palm waste biogas at the equivalent of 3.9 GW. This is potential, not installed capacity."
+     },
+     "ukuran": {
+      "id": "3,9 GW potensi",
+      "en": "3.9 GW potential"
+     },
+     "sumber": [
+      "n21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Ketertelusuran untuk pasar premium",
+      "en": "Traceability for premium markets"
+     },
+     "isi": {
+      "id": "Data kebun sampai poligon dan sertifikasi ISPO membuka jalan memenuhi aturan Uni Eropa.",
+      "en": "Plot-level data and ISPO certification help meet EU rules."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n30",
+      "n1"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan membina kemitraan peremajaan dengan petani plasma dan swadaya, termasuk benih unggul dan pendampingan.",
+     "en": "Companies should run replanting partnerships with plasma and independent farmers, including certified seed and coaching."
+    },
+    {
+     "id": "Pasang penangkap metana di pabrik kelapa sawit dan jual listrik atau biometana.",
+     "en": "Fit methane capture at mills and sell power or biomethane."
+    },
+    {
+     "id": "Petakan pemasok sampai petak kebun dan lengkapi sertifikasi ISPO.",
+     "en": "Map suppliers to plot level and complete ISPO certification."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Selesaikan legalitas lahan kebun rakyat, terutama yang tumpang tindih dengan kawasan hutan, karena menjadi syarat peremajaan.",
+     "en": "Resolve land legality for smallholder plots, especially overlaps with forest areas, since it is a replanting condition."
+    },
+    {
+     "id": "Sederhanakan alur dana peremajaan dan ukur hasil per hektare, bukan hanya luas.",
+     "en": "Simplify the replanting fund process and track yield per hectare, not only area."
+    },
+    {
+     "id": "Larang perluasan ke hutan alam dan gambut dan buka data konsesi.",
+     "en": "Bar expansion into natural forest and peat and publish concession data."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Perluasan kebun baru berisiko membuka hutan dan gambut; limbah cair yang tidak ditangkap melepas metana.",
+    "en": "New expansion risks clearing forest and peat; uncaptured mill effluent releases methane."
+   }
+  },
+  {
+   "id": "biodiesel",
+   "kelompok": "nabati",
+   "nama": {
+    "id": "Biodiesel sawit",
+    "en": "Palm biodiesel"
+   },
+   "ringkas": {
+    "id": "Indonesia memakai 14,2 juta kiloliter biodiesel pada 2025 dan memberlakukan campuran 50 persen (B50) sejak Juli 2026, mandatori yang sangat tinggi untuk solar.",
+    "en": "Indonesia used 14.2 million kilolitres of biodiesel in 2025 and moved to a 50 percent blend (B50) in July 2026, a very high diesel mandate."
+   },
+   "ukuran": [
+    {
+     "jenis": "produksi",
+     "nilai": 12.12,
+     "satuan": {
+      "id": "juta ton biodiesel",
+      "en": "million tonnes biodiesel"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": 2,
+     "tahun": 2024,
+     "sumber": [
+      "n6"
+     ],
+     "catatan": {
+      "id": "Peringkat di antara negara: di bawah Amerika Serikat 16,02 juta ton (termasuk HVO); Uni Eropa 15,52 juta ton tidak dihitung sebagai satu negara.",
+      "en": "Rank among countries: below the United States at 16.02 million tonnes (including HVO); the EU at 15.52 million tonnes is not counted as one country."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 14.2,
+     "satuan": {
+      "id": "juta kiloliter pemanfaatan domestik",
+      "en": "million kilolitres domestic use"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n7"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 13.84,
+     "satuan": {
+      "id": "juta kiloliter disalurkan sampai November dari alokasi 16,75",
+      "en": "million kilolitres delivered to November out of a 16.75 allocation"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n9"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "produksi seluruh bahan bakar nabati (biodiesel dan bioetanol, setara energi)",
+    "satuan": {
+     "id": "TWh",
+     "en": "TWh"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 518.6
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 314.3
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 143.1
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 69.0
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 51.6
+     },
+     {
+      "iso2": "DE",
+      "nama": {
+       "id": "Jerman",
+       "en": "Germany"
+      },
+      "nilai": 38.2
+     },
+     {
+      "iso2": "NL",
+      "nama": {
+       "id": "Belanda",
+       "en": "Netherlands"
+      },
+      "nilai": 38.1
+     },
+     {
+      "iso2": "ES",
+      "nama": {
+       "id": "Spanyol",
+       "en": "Spain"
+      },
+      "nilai": 20.3
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 20.3
+     },
+     {
+      "iso2": "TH",
+      "nama": {
+       "id": "Thailand",
+       "en": "Thailand"
+      },
+      "nilai": 19.9
+     }
+    ],
+    "sumber": [
+     "n5"
+    ],
+    "catatan": {
+     "id": "Daftar negara khusus biodiesel yang lengkap tidak ditemukan; Indonesia 10,1 persen dari 1.422 TWh dunia.",
+     "en": "A full biodiesel-only country list was not found; Indonesia is 10.1 percent of the 1,422 TWh world total."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia produsen bahan bakar nabati terbesar ketiga di dunia.",
+      "en": "Indonesia is the world's third largest biofuel producer."
+     },
+     "nilai": "benar",
+     "penjelasan": {
+      "id": "Menurut data Energy Institute 2025, Indonesia 143 TWh, di bawah Amerika Serikat dan Brasil.",
+      "en": "Energy Institute data for 2025 show Indonesia at 143 TWh, behind the United States and Brazil."
+     },
+     "sumber": [
+      "n5"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "B50 sudah pasti berlanjut pada 2027.",
+      "en": "B50 is certain to continue in 2027."
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Per November 2026 ESDM masih mengevaluasi kadar 2027 dari sisi bahan baku, teknis, dan dana. Pada 24 Desember 2026 BPDP menyebut alokasi bisa mencapai 20 juta kiloliter, di atas perkiraan awal ESDM 16,8 juta. Pada 23 Desember 2026 GAPKI memuat kabar bahwa Presiden memerintahkan B70 masuk mandatori pada 2028; aturan pelaksananya belum dibaca.",
+      "en": "As of November 2026 the energy ministry was still reviewing the 2027 blend for feedstock, technical and funding reasons. On 24 December 2026 the fund agency said allocation could reach 20 million kilolitres, above the ministry's earlier 16.8 million. On 23 December 2026 GAPKI published a report that the President ordered B70 to be mandated in 2028; implementing rules have not been seen."
+     },
+     "sumber": [
+      "n9",
+      "n10",
+      "n38"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Biodiesel menghemat devisa impor solar.",
+      "en": "Biodiesel saves foreign exchange on diesel imports."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "ESDM menghitung hemat Rp130,21 triliun pada 2025 dan GAPKI menyebut Rp147,5 triliun. Angka bruto ini belum dikurangi nilai ekspor sawit yang hilang, dan selisihnya menyempit bila harga minyak turun.",
+      "en": "The ministry counts Rp130.21 trillion saved in 2025 and GAPKI cites Rp147.5 trillion. These gross figures do not net off forgone palm exports, and the gain narrows when oil prices fall."
+     },
+     "sumber": [
+      "n7",
+      "n1",
+      "n13"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "B50 bisa dipenuhi tanpa risiko lahan.",
+      "en": "B50 can be met without land risk."
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Pemerintah menyatakan pasokan cukup, sedangkan Satya Bumi, dalam siaran pers koalisi yang dimuat Greenpeace, memperkirakan B50 memerlukan tambahan sekitar 5,36 juta hektare lahan hingga 2039.",
+      "en": "The government says supply is sufficient, while Satya Bumi, in a coalition press release published by Greenpeace, estimates B50 would need about 5.36 million additional hectares of land by 2039."
+     },
+     "sumber": [
+      "n34",
+      "n9"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Bahan baku dan kilang biodiesel ada di dalam negeri.",
+     "en": "Feedstock and biodiesel plants are domestic."
+    },
+    {
+     "id": "Pengalaman bertahap dari B30 sampai B50 dengan uji teknis.",
+     "en": "Stepwise experience from B30 to B50 with technical trials."
+    },
+    {
+     "id": "Jaringan distribusi nasional Pertamina sudah mencampur di ribuan SPBU: 6.050 dari 6.412 SPBU biosolar menyalurkan B50 pada September 2026.",
+     "en": "A national distribution network already blends: 6,050 of 6,412 biodiesel-diesel stations sold B50 in September 2026."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Bergantung pada dana pungutan ekspor",
+      "en": "Depends on export levy funds"
+     },
+     "isi": {
+      "id": "Insentif hanya untuk sektor bersubsidi. BPDP memperkirakan subsidi 2026 sekitar Rp25,4 triliun, sementara ekspor yang membiayainya turun.",
+      "en": "Incentives cover only the subsidised segment. The fund agency puts 2026 subsidy near Rp25.4 trillion while the exports that pay for it fall."
+     },
+     "besar": {
+      "id": "Rp25,4 triliun (2026)",
+      "en": "Rp25.4 trillion (2026)"
+     },
+     "sumber": [
+      "n10",
+      "n9",
+      "n1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bahan baku bersaing dengan pangan dan ekspor",
+      "en": "Feedstock competes with food and exports"
+     },
+     "isi": {
+      "id": "Kenaikan campuran menambah kebutuhan sawit saat produksi 2027 diperkirakan turun.",
+      "en": "A higher blend raises palm demand just as 2027 output is expected to fall."
+     },
+     "besar": null,
+     "sumber": [
+      "n1",
+      "n9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Logistik penyaluran",
+      "en": "Distribution logistics"
+     },
+     "isi": {
+      "id": "Titik serah FAME sering jauh dari terminal BBM sehingga biaya angkut tinggi; pada awal September 2026 baru 76 dari 104 titik serah memakai B50.",
+      "en": "FAME delivery points are often far from fuel terminals, raising transport cost; by early September 2026 only 76 of 104 points had switched to B50."
+     },
+     "besar": {
+      "id": "76 dari 104 titik serah",
+      "en": "76 of 104 delivery points"
+     },
+     "sumber": [
+      "n13",
+      "n8"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perdagangan ke Uni Eropa",
+      "en": "Trade with the EU"
+     },
+     "isi": {
+      "id": "Sengketa biodiesel berbasis sawit di WTO belum selesai.",
+      "en": "The WTO dispute over palm-based biofuel is not closed."
+     },
+     "besar": null,
+     "sumber": [
+      "n31"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Bahan baku CPO",
+      "en": "CPO feedstock"
+     },
+     "posisi_indonesia": {
+      "id": "Pasokan domestik terbesar dunia.",
+      "en": "World's largest domestic supply."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "n4"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Produksi FAME",
+      "en": "FAME production"
+     },
+     "posisi_indonesia": {
+      "id": "Kapasitas besar; alokasi 2027 bisa naik bila fasilitas baru masuk.",
+      "en": "Large capacity; 2027 allocation may rise as new plants start."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "n10"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pencampuran dan distribusi",
+      "en": "Blending and distribution"
+     },
+     "posisi_indonesia": {
+      "id": "B50 meluas tetapi masih ada kendala logistik.",
+      "en": "B50 is widespread but logistics gaps remain."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "n8",
+      "n13"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pendanaan",
+      "en": "Financing"
+     },
+     "posisi_indonesia": {
+      "id": "Pungutan ekspor menutup selisih harga; rentan terhadap harga minyak dan volume ekspor.",
+      "en": "The export levy covers the price gap; exposed to oil prices and export volume."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n10",
+      "n13"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Ekspor biodiesel",
+      "en": "Biodiesel exports"
+     },
+     "posisi_indonesia": {
+      "id": "Hampir seluruh produksi terserap dalam negeri dan akses Uni Eropa bersengketa.",
+      "en": "Nearly all output is used at home and EU access is in dispute."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n7",
+      "n31"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Kadar campuran yang menyesuaikan harga",
+      "en": "Price-responsive blend level"
+     },
+     "isi": {
+      "id": "Kadar diatur mengikuti harga minyak dan CPO agar dana dan ekspor terjaga.",
+      "en": "Set the blend against oil and CPO prices to protect funds and exports."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n13"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pelanggan non subsidi dan industri",
+      "en": "Non-subsidised and industrial users"
+     },
+     "isi": {
+      "id": "Permintaan non PSO meningkat dan dapat dilayani tanpa insentif bila harga bersaing.",
+      "en": "Non-PSO demand is rising and can be served without incentive when price competes."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Diesel nabati terhidrogenasi dan avtur",
+      "en": "Hydrogenated renewable diesel and jet fuel"
+     },
+     "isi": {
+      "id": "Kilang hayati Cilacap dirancang untuk SAF atau HVO.",
+      "en": "The Cilacap biorefinery is designed for jet fuel or HVO."
+     },
+     "ukuran": {
+      "id": "860 kiloliter SAF atau 870 kiloliter HVO per hari, 2029",
+      "en": "860 kilolitres SAF or 870 kilolitres HVO per day, 2029"
+     },
+     "sumber": [
+      "n27"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Produsen FAME berkontrak pasokan dengan kebun dan petani yang tertelusur.",
+     "en": "FAME producers should contract traceable estate and farmer supply."
+    },
+    {
+     "id": "Bangun penyimpanan dan angkutan FAME dekat terminal luar Jawa.",
+     "en": "Build FAME storage and transport near terminals outside Java."
+    },
+    {
+     "id": "Pengguna alat berat menyiapkan perawatan filter dan tangki untuk campuran tinggi.",
+     "en": "Heavy equipment users should prepare filter and tank maintenance for high blends."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Tetapkan kadar 2027 dengan neraca bahan baku dan dana yang dibuka ke publik.",
+     "en": "Set the 2027 blend with a published feedstock and funding balance."
+    },
+    {
+     "id": "Ikat kenaikan campuran pada capaian peremajaan, bukan pembukaan lahan baru.",
+     "en": "Tie blend increases to replanting results, not new land clearing."
+    },
+    {
+     "id": "Hitung dan laporkan hemat devisa secara neto.",
+     "en": "Calculate and report net foreign exchange savings."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Organisasi lingkungan memperkirakan B50 dari sawit baru dapat memerlukan jutaan hektare tambahan hingga 2039; ini perkiraan pihak, bukan hasil kajian perubahan lahan tidak langsung yang baku.",
+    "en": "Environmental groups estimate that meeting B50 from new plantations could need millions of extra hectares by 2039; this is a stakeholder estimate, not a standard indirect land use change study."
+   }
+  },
+  {
+   "id": "bioetanol",
+   "kelompok": "nabati",
+   "nama": {
+    "id": "Bioetanol (tebu, singkong, jagung, sorgum, aren)",
+    "en": "Bioethanol (cane, cassava, maize, sorghum, sugar palm)"
+   },
+   "ringkas": {
+    "id": "Kapasitas etanol bahan bakar Indonesia sekitar 70 ribu kiloliter, sedangkan campuran 10 persen yang ditargetkan 2027 memerlukan sekitar 1,2 juta kiloliter atau lebih.",
+    "en": "Indonesia has about 70 thousand kilolitres of fuel ethanol capacity, while the 10 percent blend targeted for 2027 needs about 1.2 million kilolitres or more."
+   },
+   "ukuran": [
+    {
+     "jenis": "terpasang",
+     "nilai": 70500,
+     "satuan": {
+      "id": "kiloliter per tahun (etanol bahan bakar)",
+      "en": "kilolitres per year (fuel ethanol)"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n13",
+      "n12"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 32.0,
+     "satuan": {
+      "id": "juta ton tebu",
+      "en": "million tonnes sugar cane"
+     },
+     "pangsa_dunia_persen": 1.6,
+     "peringkat_dunia": 7,
+     "tahun": 2024,
+     "sumber": [
+      "n16"
+     ],
+     "catatan": {
+      "id": "Angka bulat pada salinan FAOSTAT, kemungkinan taksiran.",
+      "en": "A round figure in the FAOSTAT copy, likely an estimate."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 15.62,
+     "satuan": {
+      "id": "juta ton singkong segar",
+      "en": "million tonnes fresh cassava"
+     },
+     "pangsa_dunia_persen": 4.6,
+     "peringkat_dunia": 6,
+     "tahun": 2024,
+     "sumber": [
+      "n17"
+     ],
+     "catatan": {
+      "id": "Angka FAOSTAT dari salinan pihak ketiga. Data platform (Kementan) mencatat 16,71 juta ton untuk 2024.",
+      "en": "FAOSTAT figure from a third-party copy. Platform data (Ministry of Agriculture) records 16.71 million tonnes for 2024."
+     }
+    }
+   ],
+   "negara": {
+    "jenis": "produksi etanol bahan bakar",
+    "satuan": {
+     "id": "miliar liter",
+     "en": "billion litres"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 62.44
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 32.74
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 9.84
+     },
+     {
+      "iso2": "EU",
+      "nama": {
+       "id": "Uni Eropa",
+       "en": "European Union"
+      },
+      "nilai": 5.68
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 3.9
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 1.79
+     },
+     {
+      "iso2": "TH",
+      "nama": {
+       "id": "Thailand",
+       "en": "Thailand"
+      },
+      "nilai": 1.48
+     },
+     {
+      "iso2": "AR",
+      "nama": {
+       "id": "Argentina",
+       "en": "Argentina"
+      },
+      "nilai": 1.25
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": null
+     }
+    ],
+    "sumber": [
+     "n11"
+    ],
+    "catatan": {
+     "id": "Dikonversi dari juta galon AS (1 galon = 3,785 liter). RFA tidak memuat Indonesia sehingga nilainya kosong, bukan nol.",
+     "en": "Converted from million US gallons (1 gallon = 3.785 litres). RFA does not list Indonesia, so the value is empty, not zero."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia bisa langsung E10 karena tebunya melimpah.",
+      "en": "Indonesia can go straight to E10 because it has plenty of cane."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Kapasitas etanol bahan bakar hanya sekitar 5,9 persen kebutuhan E10 dan impor gula masih 3,9 juta ton pada 2025.",
+      "en": "Fuel ethanol capacity is only about 5.9 percent of E10 demand and sugar imports were still 3.9 million tonnes in 2025."
+     },
+     "sumber": [
+      "n13",
+      "n12"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Campuran etanol sudah dijual di Indonesia.",
+      "en": "Ethanol-blended petrol is already sold in Indonesia."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Pertamax Green 95 berkadar 5 persen tersedia di sekitar 190 titik, bukan mandatori nasional.",
+      "en": "Pertamax Green 95 with 5 percent ethanol is sold at about 190 outlets, not as a national mandate."
+     },
+     "sumber": [
+      "n12"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Aren dan sorgum sudah siap menjadi pemasok besar.",
+      "en": "Sugar palm and sorghum are ready as major suppliers."
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Belum ada data resmi luas dan hasil yang ditemukan; yang ada rencana dan penjajakan. Kajian yang dibaca masih menekankan perlunya pembuktian lahan dan keekonomian.",
+      "en": "No official area and yield data were found; only plans and exploratory work. The sources stress that land suitability and economics still need proof."
+     },
+     "sumber": [
+      "n14"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Basis bahan baku beragam: tebu (peringkat 7 dunia), singkong (peringkat 6), jagung 15,14 juta ton, serta aren dan sorgum yang belum tergarap.",
+     "en": "Varied feedstock base: sugar cane (7th in the world), cassava (6th), 15.14 million tonnes of maize, plus untapped sugar palm and sorghum."
+    },
+    {
+     "id": "Pasar bensin dalam negeri besar sehingga permintaan terjamin bila mandatori jalan.",
+     "en": "A large petrol market assures demand if the mandate proceeds."
+    },
+    {
+     "id": "Infrastruktur pencampuran biofuel dan jaringan Pertamax Green sudah ada.",
+     "en": "Blending infrastructure and the Pertamax Green network exist."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Kapasitas jauh di bawah target",
+      "en": "Capacity far below target"
+     },
+     "isi": {
+      "id": "Sekitar 70 ribu kiloliter lawan kebutuhan 1,2 juta kiloliter untuk E10.",
+      "en": "About 70 thousand kilolitres against a 1.2 million kilolitre E10 need."
+     },
+     "besar": {
+      "id": "Sekitar 5,9 persen kebutuhan",
+      "en": "About 5.9 percent of need"
+     },
+     "sumber": [
+      "n13",
+      "n12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bersaing dengan pangan",
+      "en": "Competes with food"
+     },
+     "isi": {
+      "id": "Tebu, tetes, singkong, dan jagung juga dipakai industri pangan dan pakan; gula masih diimpor.",
+      "en": "Cane, molasses, cassava and maize also feed food and feed industries; sugar is still imported."
+     },
+     "besar": {
+      "id": "Impor gula 3,9 juta ton (2025)",
+      "en": "Sugar imports 3.9 million tonnes (2025)"
+     },
+     "sumber": [
+      "n13"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Harga patokan belum lengkap",
+      "en": "Reference price incomplete"
+     },
+     "isi": {
+      "id": "ESDM baru menyelesaikan harga indeks pasar untuk tetes, jagung, dan singkong per Desember 2026.",
+      "en": "The ministry was still finishing market index prices for molasses, maize and cassava in December 2026."
+     },
+     "besar": null,
+     "sumber": [
+      "n12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Risiko impor etanol",
+      "en": "Ethanol import risk"
+     },
+     "isi": {
+      "id": "Bila pabrik dan kebun tidak dipercepat, E10 berpotensi dipenuhi dari impor.",
+      "en": "Without faster plants and plantations, E10 may be met by imports."
+     },
+     "besar": null,
+     "sumber": [
+      "n13"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Konflik lahan di Merauke",
+      "en": "Land conflict in Merauke"
+     },
+     "isi": {
+      "id": "Pelepasan kawasan hutan untuk proyek strategis di Merauke (tebu, sawah, dan sawit) memicu kritik soal deforestasi dan hak masyarakat adat.",
+      "en": "Releasing forest estate for the strategic project in Merauke (sugar cane, rice fields and oil palm) has drawn criticism over deforestation and indigenous rights."
+     },
+     "besar": {
+      "id": "486.939 hektare kawasan hutan dilepas",
+      "en": "486,939 hectares of forest estate released"
+     },
+     "sumber": [
+      "n15"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Bahan baku",
+      "en": "Feedstock"
+     },
+     "posisi_indonesia": {
+      "id": "Tersedia tetapi diperebutkan pangan; tetes tebu bahan utama.",
+      "en": "Available but contested by food; molasses is the main input."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n13",
+      "n12"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kebun energi baru",
+      "en": "New energy crops"
+     },
+     "posisi_indonesia": {
+      "id": "Baru rencana: Agrinas Palma menargetkan hingga 1 juta hektare dan 5 juta kiloliter pada 2029.",
+      "en": "Plans only: Agrinas Palma targets up to 1 million hectares and 5 million kilolitres by 2029."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n14"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pabrik etanol",
+      "en": "Ethanol plants"
+     },
+     "posisi_indonesia": {
+      "id": "Kapasitas sangat kecil.",
+      "en": "Very small capacity."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n12"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pencampuran dan penjualan",
+      "en": "Blending and retail"
+     },
+     "posisi_indonesia": {
+      "id": "Sekitar 190 titik menjual campuran 5 persen.",
+      "en": "About 190 outlets sell a 5 percent blend."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n12"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kebijakan",
+      "en": "Policy"
+     },
+     "posisi_indonesia": {
+      "id": "Mandatori E10 diarahkan 2027, awalnya hanya bensin non subsidi.",
+      "en": "The E10 mandate is aimed at 2027, initially for non-subsidised petrol only."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n12"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Pabrik etanol di sentra tebu dan singkong",
+      "en": "Ethanol plants in cane and cassava regions"
+     },
+     "isi": {
+      "id": "Kontrak serapan Pertamina yang sedang disusun memberi kepastian pembeli.",
+      "en": "The Pertamina offtake arrangement being prepared gives a buyer."
+     },
+     "ukuran": {
+      "id": "Kekurangan sekitar 1,1 juta kiloliter untuk E10",
+      "en": "Shortfall of about 1.1 million kilolitres for E10"
+     },
+     "sumber": [
+      "n12",
+      "n13"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Multi bahan baku termasuk sorgum dan aren",
+      "en": "Multiple feedstocks including sorghum and sugar palm"
+     },
+     "isi": {
+      "id": "Uji lapangan sorgum dan aren di lahan yang tidak bersaing dengan pangan.",
+      "en": "Field trials of sorghum and sugar palm on land that does not displace food."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n14"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Integrasi dengan pakan ternak",
+      "en": "Integration with livestock feed"
+     },
+     "isi": {
+      "id": "Skema yang dibahas Agrinas Palma dan IPB membuka kemungkinan integrasi dengan peternakan dan penyediaan hijauan pakan.",
+      "en": "The scheme discussed by Agrinas Palma and IPB leaves room for integration with livestock and forage supply."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n14"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pabrik gula memasang unit penyulingan tetes untuk etanol bahan bakar.",
+     "en": "Sugar mills should add molasses distilleries for fuel ethanol."
+    },
+    {
+     "id": "Bangun kemitraan singkong dan sorgum dengan harga beli pasti kepada petani.",
+     "en": "Build cassava and sorghum partnerships with guaranteed farm purchase prices."
+    },
+    {
+     "id": "Mulai dengan proyek percontohan berukur hasil sebelum membuka lahan luas.",
+     "en": "Start with measured pilot projects before opening large areas."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Tetapkan harga indeks pasar dan aturan cukai etanol bahan bakar sebelum mandatori.",
+     "en": "Set market index prices and fuel ethanol excise rules before the mandate."
+    },
+    {
+     "id": "Jalankan E5 secara konsisten dulu, naikkan kadar setelah pasokan terbukti.",
+     "en": "Run E5 consistently first and raise the blend once supply is proven."
+    },
+    {
+     "id": "Utamakan lahan terlantar dan minta persetujuan masyarakat adat; hentikan pembukaan hutan alam.",
+     "en": "Prioritise idle land, obtain indigenous consent and stop clearing natural forest."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Kebun tebu baru yang menggantikan hutan dan rawa di Papua dapat melepas karbon besar dan menghilangkan sumber hidup masyarakat.",
+    "en": "New cane estates replacing Papuan forest and wetland can release large amounts of carbon and remove local livelihoods."
+   }
+  },
+  {
+   "id": "limbah-biomassa",
+   "kelompok": "nabati",
+   "nama": {
+    "id": "Limbah sawit dan biomassa hutan",
+    "en": "Palm residues and forest biomass"
+   },
+   "ringkas": {
+    "id": "Limbah sawit diperkirakan BRIN setara 3,9 GW listrik bila diolah menjadi biogas, sedangkan seluruh pembangkit bioenergi terpasang baru sekitar 3,2 GW.",
+    "en": "BRIN estimates palm residues at 3.9 GW of electricity equivalent through biogas, while all installed bioenergy capacity is only about 3.2 GW."
+   },
+   "ukuran": [
+    {
+     "jenis": "potensi",
+     "nilai": 3.9,
+     "satuan": {
+      "id": "GW setara listrik dari limbah sawit",
+      "en": "GW electricity equivalent from palm waste"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n21"
+     ]
+    },
+    {
+     "jenis": "potensi",
+     "nilai": 57,
+     "satuan": {
+      "id": "GW potensi bioenergi seluruhnya",
+      "en": "GW total bioenergy potential"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n25"
+     ]
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": 3185,
+     "satuan": {
+      "id": "MW bioenergi",
+      "en": "MW bioenergy"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n24"
+     ],
+     "catatan": {
+      "id": "IRENA mencatat biomassa padat 3.027 MW dan biogas 157 MW pada 2025.",
+      "en": "IRENA records 3,027 MW solid biomass and 157 MW biogas in 2025."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 2.2,
+     "satuan": {
+      "id": "juta ton biomassa untuk campuran PLTU",
+      "en": "million tonnes biomass co-fired in coal plants"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n22"
+     ],
+     "catatan": {
+      "id": "Ditulis sebagai potensi pemanfaatan dari 49 PLTU pada akhir Desember 2025.",
+      "en": "Reported as potential use across 49 coal plants in late December 2025."
+     }
+    }
+   ],
+   "negara": {
+    "jenis": "kapasitas terpasang biomassa padat",
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 17796
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 17400
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 10942
+     },
+     {
+      "iso2": "TH",
+      "nama": {
+       "id": "Thailand",
+       "en": "Thailand"
+      },
+      "nilai": 3750
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 3027
+     },
+     {
+      "iso2": "MY",
+      "nama": {
+       "id": "Malaysia",
+       "en": "Malaysia"
+      },
+      "nilai": 774
+     },
+     {
+      "iso2": "PH",
+      "nama": {
+       "id": "Filipina",
+       "en": "Philippines"
+      },
+      "nilai": 766
+     },
+     {
+      "iso2": "CL",
+      "nama": {
+       "id": "Chile",
+       "en": "Chile"
+      },
+      "nilai": 706
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 651
+     }
+    ],
+    "sumber": [
+     "n23"
+    ],
+    "catatan": {
+     "id": "Hanya negara pembanding yang ada di platform, bukan peringkat dunia.",
+     "en": "Only the platform's comparator countries, not a world ranking."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Limbah sawit 3,9 GW sudah tersedia sebagai listrik.",
+      "en": "The 3.9 GW from palm waste is already available as power."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Itu perkiraan potensi dengan syarat teknologi, investasi, dan pasokan, bukan kapasitas beroperasi.",
+      "en": "It is a potential estimate that depends on technology, investment and supply, not operating capacity."
+     },
+     "sumber": [
+      "n21"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Biomassa campuran PLTU berasal dari limbah, bukan hutan yang ditebang.",
+      "en": "Co-fired biomass comes from waste, not felled forest."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "PLN EPI menyatakan sebagian besar berasal dari limbah, tetapi tanaman energi akan didorong dan ekspor pelet kayu dikaitkan pihak lain dengan deforestasi.",
+      "en": "PLN EPI says most is waste, but energy crops are to be promoted and others link wood pellet exports to deforestation."
+     },
+     "sumber": [
+      "n22",
+      "n37"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Campuran biomassa membuat PLTU batu bara menjadi energi terbarukan.",
+      "en": "Co-firing turns a coal plant into renewable energy."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Hanya porsi biomassanya yang terbarukan; PLTU tetap membakar batu bara. PLN EPI sendiri menghitung 2,2 juta ton CO2e pengurangan pada 2025.",
+      "en": "Only the biomass share is renewable; the plant still burns coal. PLN EPI itself counts a 2.2 million tonne CO2e reduction in 2025."
+     },
+     "sumber": [
+      "n22"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Bahan baku sudah terkumpul di pabrik sawit sehingga tidak perlu kebun baru.",
+     "en": "Feedstock is already gathered at palm mills, so no new plantation is needed."
+    },
+    {
+     "id": "PLTU yang ada menjadi pembeli biomassa tanpa membangun pembangkit baru.",
+     "en": "Existing coal plants can buy biomass without new plants."
+    },
+    {
+     "id": "Biogas dan cangkang dapat menggantikan solar dan LPG di daerah penghasil.",
+     "en": "Biogas and shells can replace diesel and LPG in producing regions."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Limbah belum ditangkap",
+      "en": "Waste not captured"
+     },
+     "isi": {
+      "id": "Teknologi biogas masih perlu dikembangkan agar dipakai di seluruh industri sawit.",
+      "en": "Biogas technology still needs development before industry-wide use."
+     },
+     "besar": {
+      "id": "Potensi 3,9 GW belum termanfaatkan penuh",
+      "en": "3.9 GW potential largely unused"
+     },
+     "sumber": [
+      "n21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pasokan co-firing",
+      "en": "Co-firing supply"
+     },
+     "isi": {
+      "id": "Volume masih terbatas; rantai pasok dan legalitas sumber menjadi syarat.",
+      "en": "Volumes are still limited; supply chains and legal sourcing are prerequisites."
+     },
+     "besar": {
+      "id": "2,2 juta ton pada 2025",
+      "en": "2.2 million tonnes in 2025"
+     },
+     "sumber": [
+      "n22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Residu sudah punya pemakai",
+      "en": "Residues already have uses"
+     },
+     "isi": {
+      "id": "Serat dan cangkang menjadi bahan bakar pabrik dan tandan kosong sering dikembalikan ke kebun, sehingga tidak seluruh residu tersedia.",
+      "en": "Fibre and shells fuel the mills and empty bunches often return to fields, so not all residue is free."
+     },
+     "besar": null,
+     "sumber": [
+      "n36"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Risiko deforestasi dari pelet kayu",
+      "en": "Pellet deforestation risk"
+     },
+     "isi": {
+      "id": "Ekspor pelet ke Jepang dan Korea Selatan dikaitkan dengan pembukaan hutan alam; pelaku usaha membantah.",
+      "en": "Pellet exports to Japan and South Korea are linked to natural forest clearing; firms dispute it."
+     },
+     "besar": null,
+     "sumber": [
+      "n37"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Pengumpulan residu",
+      "en": "Residue collection"
+     },
+     "posisi_indonesia": {
+      "id": "Tersebar di 26 provinsi sawit, terbesar di Sumatera dan Kalimantan.",
+      "en": "Spread over 26 palm provinces, largest in Sumatra and Kalimantan."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "n36"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pengolahan (pelet, cangkang, biogas)",
+      "en": "Processing (pellets, shells, biogas)"
+     },
+     "posisi_indonesia": {
+      "id": "Cangkang dan pelet sudah diperdagangkan; biogas masih sedikit.",
+      "en": "Shells and pellets are traded; biogas is small."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n37",
+      "n21"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pembangkitan",
+      "en": "Power generation"
+     },
+     "posisi_indonesia": {
+      "id": "3.185 MW bioenergi terpasang, banyak untuk pakai sendiri pabrik.",
+      "en": "3,185 MW of bioenergy installed, much of it for mills' own use."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n24"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Co-firing PLTU",
+      "en": "Coal plant co-firing"
+     },
+     "posisi_indonesia": {
+      "id": "49 PLTU sudah melakukan, volume masih terbatas.",
+      "en": "49 coal plants co-fire, volumes still limited."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n22"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Biogas dan biometana dari POME",
+      "en": "Biogas and biomethane from mill effluent"
+     },
+     "isi": {
+      "id": "Menekan metana sekaligus menyediakan gas pengganti LPG atau solar.",
+      "en": "Cuts methane and supplies gas to replace LPG or diesel."
+     },
+     "ukuran": {
+      "id": "Bagian dari potensi 3,9 GW",
+      "en": "Part of the 3.9 GW potential"
+     },
+     "sumber": [
+      "n21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pasok biomassa untuk PLN",
+      "en": "Biomass supply to PLN"
+     },
+     "isi": {
+      "id": "PLN EPI menggandeng perusahaan swasta lewat perjanjian pasok.",
+      "en": "PLN EPI contracts private firms."
+     },
+     "ukuran": {
+      "id": "49 PLTU",
+      "en": "49 coal plants"
+     },
+     "sumber": [
+      "n22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik desa dan kawasan terpencil",
+      "en": "Village and remote power"
+     },
+     "isi": {
+      "id": "Residu setempat mengurangi pemakaian diesel.",
+      "en": "Local residue reduces diesel use."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n25",
+      "n36"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pabrik sawit memasang penangkap biogas dan menawarkan kelebihan daya.",
+     "en": "Mills should capture biogas and offer surplus power."
+    },
+    {
+     "id": "Koperasi dan usaha daerah membangun pengolahan residu pertanian dengan bukti asal bahan.",
+     "en": "Cooperatives and local firms should process farm residues with proof of origin."
+    },
+    {
+     "id": "Pemasok pelet membuka data konsesi dan asal kayu.",
+     "en": "Pellet suppliers should disclose concession and wood origin data."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Beri tarif beli dan sambungan jaringan yang jelas untuk biogas pabrik sawit.",
+     "en": "Give a clear tariff and grid access for mill biogas."
+    },
+    {
+     "id": "Wajibkan ketertelusuran biomassa co-firing dan larang kayu dari hutan alam.",
+     "en": "Require traceability for co-fired biomass and ban natural forest wood."
+    },
+    {
+     "id": "Terbitkan data residu per kabupaten.",
+     "en": "Publish residue data by district."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Hutan tanaman energi yang menggantikan hutan alam melepas karbon; mengangkut semua residu dari kebun mengurangi hara tanah.",
+    "en": "Energy plantations replacing natural forest release carbon; removing all residues depletes soil nutrients."
+   }
+  },
+  {
+   "id": "kelapa",
+   "kelompok": "nabati",
+   "nama": {
+    "id": "Kelapa",
+    "en": "Coconut"
+   },
+   "ringkas": {
+    "id": "Indonesia produsen kelapa nomor satu dunia dengan 18 juta ton butir bertempurung pada 2024 (27 persen dunia), tetapi banyak diekspor tanpa diolah.",
+    "en": "Indonesia is the world's top coconut producer with 18 million tonnes in shell in 2024 (27 percent of the world), yet much is exported unprocessed."
+   },
+   "ukuran": [
+    {
+     "jenis": "produksi",
+     "nilai": 17.99,
+     "satuan": {
+      "id": "juta ton kelapa bertempurung",
+      "en": "million tonnes coconuts in shell"
+     },
+     "pangsa_dunia_persen": 27.4,
+     "peringkat_dunia": 1,
+     "tahun": 2024,
+     "sumber": [
+      "n18"
+     ]
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 208.2,
+     "satuan": {
+      "id": "juta dolar AS kelapa bulat, Januari sampai Oktober",
+      "en": "million US dollars whole coconut, January to October"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "n19"
+     ]
+    },
+    {
+     "jenis": "ekspor",
+     "nilai": 333,
+     "satuan": {
+      "id": "ribu ton minyak kelapa mentah",
+      "en": "thousand tonnes crude coconut oil"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "n20"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "produksi kelapa bertempurung",
+    "satuan": {
+     "id": "juta ton",
+     "en": "million tonnes"
+    },
+    "tahun": 2024,
+    "baris": [
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 17.99
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 14.71
+     },
+     {
+      "iso2": "PH",
+      "nama": {
+       "id": "Filipina",
+       "en": "Philippines"
+      },
+      "nilai": 14.5
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 3.16
+     },
+     {
+      "iso2": "VN",
+      "nama": {
+       "id": "Vietnam",
+       "en": "Vietnam"
+      },
+      "nilai": 2.28
+     },
+     {
+      "iso2": "LK",
+      "nama": {
+       "id": "Sri Lanka",
+       "en": "Sri Lanka"
+      },
+      "nilai": 1.81
+     },
+     {
+      "iso2": "MM",
+      "nama": {
+       "id": "Myanmar",
+       "en": "Myanmar"
+      },
+      "nilai": 1.33
+     },
+     {
+      "iso2": "PG",
+      "nama": {
+       "id": "Papua Nugini",
+       "en": "Papua New Guinea"
+      },
+      "nilai": 1.25
+     },
+     {
+      "iso2": "MX",
+      "nama": {
+       "id": "Meksiko",
+       "en": "Mexico"
+      },
+      "nilai": 1.13
+     },
+     {
+      "iso2": "TH",
+      "nama": {
+       "id": "Thailand",
+       "en": "Thailand"
+      },
+      "nilai": 0.98
+     }
+    ],
+    "sumber": [
+     "n18"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia penghasil kelapa terbesar di dunia.",
+      "en": "Indonesia is the largest coconut producer."
+     },
+     "nilai": "benar",
+     "penjelasan": {
+      "id": "FAOSTAT 2024: Indonesia 17,99 juta ton, India 14,71, Filipina 14,50.",
+      "en": "FAOSTAT 2024: Indonesia 17.99 million tonnes, India 14.71, Philippines 14.50."
+     },
+     "sumber": [
+      "n18"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Indonesia juga terdepan dalam hilirisasi kelapa.",
+      "en": "Indonesia also leads in coconut processing."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Ekspor minyak kelapa mentah 2024 sekitar 333 ribu ton, sepertiga Filipina (986 ribu ton), dan ekspor kelapa bulat melonjak 144 persen pada 2025.",
+      "en": "Crude coconut oil exports were about 333 thousand tonnes in 2024, a third of the Philippines (986 thousand), and whole coconut exports jumped 144 percent in 2025."
+     },
+     "sumber": [
+      "n20",
+      "n19"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Kelapa sudah menjadi sumber bahan bakar nabati penting.",
+      "en": "Coconut is already an important biofuel source."
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Tidak ditemukan data produksi bahan bakar dari kelapa di Indonesia pada sumber yang dibaca.",
+      "en": "No data on coconut-based fuel output in Indonesia were found in the sources read."
+     },
+     "sumber": [
+      "n20"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Produksi terbesar dunia dan tersebar di kepulauan, termasuk Indonesia timur.",
+     "en": "World's largest output, spread across the archipelago including the east."
+    },
+    {
+     "id": "Seluruh bagian terpakai: daging, air, sabut, tempurung.",
+     "en": "Every part is usable: meat, water, husk, shell."
+    },
+    {
+     "id": "Tempurung dan sabut menjadi arang dan bahan bakar biomassa.",
+     "en": "Shells and husks become charcoal and biomass fuel."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Ekspor mentah",
+      "en": "Raw exports"
+     },
+     "isi": {
+      "id": "Kelapa bulat diekspor terutama ke Tiongkok sehingga industri dalam negeri berebut bahan.",
+      "en": "Whole coconuts go mainly to China, so domestic processors compete for supply."
+     },
+     "besar": {
+      "id": "208,2 juta dolar AS, Januari sampai Oktober 2025",
+      "en": "US$208.2 million, January to October 2025"
+     },
+     "sumber": [
+      "n19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hilirisasi tertinggal",
+      "en": "Processing lags"
+     },
+     "isi": {
+      "id": "Indonesia tertinggal dari Filipina dan Malaysia pada produk turunan.",
+      "en": "Indonesia trails the Philippines and Malaysia in derived products."
+     },
+     "besar": {
+      "id": "Minyak kelapa 333 ribu lawan 986 ribu ton (2024)",
+      "en": "Coconut oil 333 thousand versus 986 thousand tonnes (2024)"
+     },
+     "sumber": [
+      "n20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Teknologi dan pembiayaan",
+      "en": "Technology and finance"
+     },
+     "isi": {
+      "id": "Hilirisasi dinilai perlu dukungan teknologi, pembiayaan, dan kepastian pasar; peneliti CORE menekankan perbaikan tata niaga agar bahan baku industri dalam negeri terpenuhi.",
+      "en": "Downstreaming is seen as needing technology, finance and market certainty; a CORE researcher stresses better trade management so domestic industry gets enough raw material."
+     },
+     "besar": null,
+     "sumber": [
+      "n20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Manfaat energi belum terukur",
+      "en": "Energy value unmeasured"
+     },
+     "isi": {
+      "id": "Belum ada angka potensi energi kelapa yang dapat dipertanggungjawabkan.",
+      "en": "No defensible figure for coconut energy potential."
+     },
+     "besar": null,
+     "sumber": [
+      "n20"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Kebun rakyat",
+      "en": "Smallholder groves"
+     },
+     "posisi_indonesia": {
+      "id": "Produksi terbesar dunia.",
+      "en": "Largest output in the world."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "n18"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Perdagangan kelapa bulat",
+      "en": "Whole nut trade"
+     },
+     "posisi_indonesia": {
+      "id": "Banyak keluar tanpa nilai tambah.",
+      "en": "Much leaves without added value."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n19"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Minyak dan turunan",
+      "en": "Oil and derivatives"
+     },
+     "posisi_indonesia": {
+      "id": "Di bawah Filipina.",
+      "en": "Behind the Philippines."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n20"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Energi (tempurung, sabut, minyak)",
+      "en": "Energy (shell, husk, oil)"
+     },
+     "posisi_indonesia": {
+      "id": "Peluang belum dipetakan sebagai energi terbarukan.",
+      "en": "Not yet mapped as renewable energy."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n20"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Pabrik pengolahan terpadu di sentra",
+      "en": "Integrated processing in producing regions"
+     },
+     "isi": {
+      "id": "Santan, minyak murni, arang aktif, dan serat di satu lokasi.",
+      "en": "Coconut milk, virgin oil, activated carbon and fibre at one site."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Arang dan briket tempurung",
+      "en": "Shell charcoal and briquettes"
+     },
+     "isi": {
+      "id": "Bahan bakar biomassa untuk industri kecil dan ekspor.",
+      "en": "Biomass fuel for small industry and export."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kajian minyak kelapa bermutu rendah untuk avtur",
+      "en": "Study of off-grade coconut oil for jet fuel"
+     },
+     "isi": {
+      "id": "Perlu uji pasokan dan sertifikasi keberlanjutan; belum ada angka.",
+      "en": "Needs supply tests and sustainability certification; no figures yet."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n26"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Investasi pengolahan dekat kebun dengan kontrak harga ke petani.",
+     "en": "Invest in processing near groves with price contracts for farmers."
+    },
+    {
+     "id": "Manfaatkan sabut dan tempurung sebagai bahan bakar pabrik sendiri.",
+     "en": "Use husk and shell as the plant's own fuel."
+    },
+    {
+     "id": "Biayai peremajaan pohon bersama koperasi.",
+     "en": "Co-finance replanting with cooperatives."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Jalankan peta jalan hilirisasi kelapa dengan target terukur yang dilaporkan tiap tahun.",
+     "en": "Carry out a coconut processing roadmap with measurable targets reported yearly."
+    },
+    {
+     "id": "Seimbangkan harga petani dan pasokan industri sebelum membatasi ekspor kelapa bulat.",
+     "en": "Balance farm prices and industry supply before limiting whole nut exports."
+    },
+    {
+     "id": "Data produksi dan potensi energi kelapa per daerah diterbitkan.",
+     "en": "Publish coconut output and energy potential by region."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Risiko lingkungan relatif kecil pada kebun yang sudah ada; perluasan baru tetap perlu menghindari hutan dan pesisir lindung.",
+    "en": "Environmental risk is relatively low on existing groves; new expansion must still avoid forest and protected coast."
+   }
+  },
+  {
+   "id": "jelantah-avtur",
+   "kelompok": "nabati",
+   "nama": {
+    "id": "Minyak jelantah untuk avtur",
+    "en": "Used cooking oil for jet fuel"
+   },
+   "ringkas": {
+    "id": "Indonesia akan mewajibkan campuran 1 persen avtur berkelanjutan pada penerbangan internasional dari Jakarta dan Bali mulai 2027, dengan jelantah sebagai kandidat utama bahan baku dalam negeri.",
+    "en": "From 2027 Indonesia will require a 1 percent sustainable aviation fuel blend on international flights from Jakarta and Bali, with used cooking oil as the leading domestic feedstock candidate."
+   },
+   "ukuran": [
+    {
+     "jenis": "potensi",
+     "nilai": 3.9,
+     "satuan": {
+      "id": "juta ton jelantah per tahun",
+      "en": "million tonnes of used cooking oil per year"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2023,
+     "sumber": [
+      "n26"
+     ],
+     "catatan": {
+      "id": "Perkiraan industri untuk bahan baku yang dihasilkan, bukan yang terkumpul.",
+      "en": "Industry estimate of oil generated, not collected."
+     }
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": 27,
+     "satuan": {
+      "id": "kiloliter SAF per hari (co-processing Cilacap)",
+      "en": "kilolitres of SAF per day (Cilacap co-processing)"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n27"
+     ]
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 11,
+     "satuan": {
+      "id": "juta liter avtur campuran (co-processed), Oktober",
+      "en": "million litres co-processed jet fuel, October"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "n28"
+     ],
+     "catatan": {
+      "id": "Volume bahan bakar hasil co-processing, rasio jelantah paling tinggi sekitar 5 persen; bukan 11 juta liter murni dari jelantah.",
+      "en": "Volume of co-processed fuel with at most about 5 percent used oil; not 11 million litres made purely from used oil."
+     }
+    }
+   ],
+   "negara": null,
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Pertamina sudah memproduksi avtur dari jelantah.",
+      "en": "Pertamina already makes jet fuel from used cooking oil."
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Benar lewat co-processing di Cilacap dengan rasio jelantah paling tinggi sekitar 5 persen; kilang khusus baru ditargetkan 2029.",
+      "en": "Yes, through co-processing at Cilacap with at most about 5 percent used oil; a dedicated plant is targeted for 2029."
+     },
+     "sumber": [
+      "n28",
+      "n27"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Semua 3,9 juta ton jelantah bisa dipakai.",
+      "en": "All 3.9 million tonnes of used oil can be used."
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Itu perkiraan yang dihasilkan. Pengumpulan masih kecil: tiga bank sampah binaan Cilacap hanya sekitar 4 ribu liter per tahun.",
+      "en": "That is generated volume. Collection is small: the three Cilacap partner waste banks gather only about 4 thousand litres a year."
+     },
+     "sumber": [
+      "n26",
+      "n28"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Jelantah mentah masih boleh diekspor bebas.",
+      "en": "Crude used cooking oil can still be exported freely."
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Ekspor jelantah dan POME mentah dilarang sejak Januari 2025 dan dipertahankan pada 2026; produk olahan masih bisa diekspor.",
+      "en": "Exports of crude used oil and mill effluent oil were banned from January 2025 and kept in 2026; refined products can still be exported."
+     },
+     "sumber": [
+      "n29"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Konsumsi minyak goreng besar menghasilkan bahan baku dari limbah, tanpa lahan baru.",
+     "en": "Large cooking oil use yields a waste feedstock with no new land."
+    },
+    {
+     "id": "Kilang Cilacap sudah berproduksi komersial dan uji terbang telah dilakukan.",
+     "en": "The Cilacap refinery is in commercial production and test flights are done."
+    },
+    {
+     "id": "Larangan ekspor menahan bahan baku di dalam negeri.",
+     "en": "The export ban keeps feedstock at home."
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Pengumpulan tersebar",
+      "en": "Scattered collection"
+     },
+     "isi": {
+      "id": "Sumbernya rumah tangga dan usaha makanan sehingga perlu jaringan pengumpul dan bukti asal.",
+      "en": "Sources are households and food businesses, needing collection networks and proof of origin."
+     },
+     "besar": {
+      "id": "Sekitar 4 ribu liter per tahun dari tiga bank sampah",
+      "en": "About 4 thousand litres a year from three waste banks"
+     },
+     "sumber": [
+      "n28",
+      "n26"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kapasitas kilang kecil",
+      "en": "Small refinery capacity"
+     },
+     "isi": {
+      "id": "27 kiloliter per hari sekarang; peningkatan menunggu kilang baru.",
+      "en": "27 kilolitres a day now; growth waits for the new plant."
+     },
+     "besar": {
+      "id": "27 lawan 860 kiloliter per hari (2029)",
+      "en": "27 versus 860 kilolitres a day (2029)"
+     },
+     "sumber": [
+      "n27"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Harga lebih mahal dari avtur fosil",
+      "en": "Costlier than fossil jet fuel"
+     },
+     "isi": {
+      "id": "Perlu kerangka harga dan serapan agar harga tiket terkendali.",
+      "en": "A price and offtake framework is needed to keep fares in check."
+     },
+     "besar": null,
+     "sumber": [
+      "n26"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pembeli masih sempit",
+      "en": "Narrow demand"
+     },
+     "isi": {
+      "id": "Wajib awal hanya penerbangan internasional dari dua bandara.",
+      "en": "The first obligation covers only international flights from two airports."
+     },
+     "besar": {
+      "id": "1 persen pada 2027",
+      "en": "1 percent in 2027"
+     },
+     "sumber": [
+      "n26"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Pengumpulan jelantah",
+      "en": "Used oil collection"
+     },
+     "posisi_indonesia": {
+      "id": "Masih rintisan lewat bank sampah.",
+      "en": "Early stage through waste banks."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n28"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Praolah dan co-processing",
+      "en": "Pretreatment and co-processing"
+     },
+     "posisi_indonesia": {
+      "id": "Berjalan di Cilacap; uji di Dumai dan Balongan.",
+      "en": "Running at Cilacap; trials at Dumai and Balongan."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n26",
+      "n28"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Kilang hayati khusus",
+      "en": "Dedicated biorefinery"
+     },
+     "posisi_indonesia": {
+      "id": "Dalam perencanaan teknik, operasi 2029.",
+      "en": "In engineering, on stream 2029."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "n27"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pemakaian penerbangan",
+      "en": "Aviation use"
+     },
+     "posisi_indonesia": {
+      "id": "Sudah dipasarkan ke beberapa maskapai; ada kontrak pasok untuk penerbangan dari Soekarno-Hatta dan Bali.",
+      "en": "Already sold to several airlines; a supply contract covers flights from Soekarno-Hatta and Bali."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "n26",
+      "n28"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Jaringan pengumpulan kota",
+      "en": "City collection networks"
+     },
+     "isi": {
+      "id": "Bank sampah, restoran, dan dapur program makan menjadi pemasok tertelusur.",
+      "en": "Waste banks, restaurants and meal programme kitchens become traceable suppliers."
+     },
+     "ukuran": {
+      "id": "Potensi dihasilkan 3,9 juta ton per tahun",
+      "en": "3.9 million tonnes generated per year"
+     },
+     "sumber": [
+      "n26",
+      "n28"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pemasok regional SAF",
+      "en": "Regional SAF supplier"
+     },
+     "isi": {
+      "id": "Peta jalan menaikkan campuran menjadi 2,5 persen pada 2030 dan 50 persen pada 2060.",
+      "en": "The roadmap raises the blend to 2.5 percent by 2030 and 50 percent by 2060."
+     },
+     "ukuran": {
+      "id": "2,5 persen pada 2030",
+      "en": "2.5 percent by 2030"
+     },
+     "sumber": [
+      "n26"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Residu sawit sebagai bahan tambahan",
+      "en": "Palm residues as extra feedstock"
+     },
+     "isi": {
+      "id": "Minyak limbah pabrik sawit melengkapi jelantah.",
+      "en": "Mill effluent oil complements used cooking oil."
+     },
+     "ukuran": null,
+     "sumber": [
+      "n29"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Usaha makanan besar menjual jelantah lewat kanal tercatat.",
+     "en": "Large food businesses should sell used oil through recorded channels."
+    },
+    {
+     "id": "Pengumpul membangun ketertelusuran yang diakui skema penerbangan internasional.",
+     "en": "Collectors should build traceability accepted by international aviation schemes."
+    },
+    {
+     "id": "Maskapai menandatangani kontrak serapan jangka panjang.",
+     "en": "Airlines should sign long-term offtake contracts."
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Terbitkan aturan mandatori 2027 beserta harga dan cara menanggung selisihnya.",
+     "en": "Issue the 2027 mandate rule with pricing and who bears the premium."
+    },
+    {
+     "id": "Atur tata niaga pengumpulan jelantah dan cegah pemakaian ulang sebagai minyak goreng.",
+     "en": "Regulate used oil collection and stop its reuse as cooking oil."
+    },
+    {
+     "id": "Publikasikan data volume terkumpul tiap tahun.",
+     "en": "Publish collected volumes every year."
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Manfaat iklim hanya nyata bila bahan baku benar-benar limbah; pencampuran minyak sawit baru yang diaku jelantah menghapus manfaatnya.",
+    "en": "Climate benefit holds only if the feedstock is truly waste; fresh palm oil passed off as used oil erases it."
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Laman USDA FAS menolak permintaan, jadi angka USDA dikutip lewat OFI Magazine; laporan tahunan bahan bakar nabati USDA 2026 tidak dibaca.",
+   "en": "USDA FAS pages refused requests, so USDA figures are cited through OFI Magazine; the 2026 USDA biofuels annual was not read."
+  },
+  {
+   "id": "Daftar lengkap produksi biodiesel menurut negara tidak ditemukan; perbandingan memakai seluruh bahan bakar nabati dari Energy Institute.",
+   "en": "No full biodiesel-by-country list was found; the comparison uses all biofuels from the Energy Institute."
+  },
+  {
+   "id": "Produksi etanol bahan bakar Indonesia tidak ada di tabel RFA; realisasi 2025 atau 2026 tidak ditemukan pada laman yang terbaca.",
+   "en": "Indonesian fuel ethanol output is not in the RFA table; 2025 or 2026 actuals were not found on any page read."
+  },
+  {
+   "id": "Luas dan hasil sorgum serta aren dari sumber resmi tidak ditemukan.",
+   "en": "Official sorghum and sugar palm area and yield were not found."
+  },
+  {
+   "id": "Data jagung memakai BPS 2024 pada data platform (15,14 juta ton); peringkat dunianya tidak diperiksa.",
+   "en": "Maize uses BPS 2024 from platform data (15.14 million tonnes); its world rank was not checked."
+  },
+  {
+   "id": "Data energi dari kelapa dan perbandingan jelantah antarnegara tidak ditemukan; kolom negara jelantah dikosongkan.",
+   "en": "No coconut energy data or cross-country used oil comparison was found; the used oil country table is left empty."
+  },
+  {
+   "id": "Angka pengumpulan jelantah nasional dan ekspornya tidak diperoleh (laman ICCT dan S&P menolak).",
+   "en": "National used oil collection and export figures were not obtained (ICCT and S&P pages refused)."
+  },
+  {
+   "id": "Deforestasi khusus sawit 2025 tidak diperoleh dari laman yang terbaca; hanya angka semua sebab.",
+   "en": "Palm-specific 2025 deforestation was not obtained from a readable page; only the all-cause figure."
+  },
+  {
+   "id": "Peringkat dunia potensi biomassa tidak ada; perbandingan kapasitas hanya negara pembanding platform.",
+   "en": "No world ranking of biomass potential; the capacity comparison covers only platform comparator countries."
+  },
+  {
+   "id": "Data tebu, singkong, dan kelapa dibaca dari salinan FAOSTAT pihak ketiga, bukan basis data FAO langsung.",
+   "en": "Cane, cassava and coconut data were read from a third-party FAOSTAT copy, not the FAO database itself."
+  },
+  {
+   "id": "Kadar biodiesel dan alokasi 2027 belum ditetapkan per 25 Desember 2026.",
+   "en": "The 2027 biodiesel blend and allocation were not yet decided as of 25 December 2026."
+  },
+  {
+   "id": "Laman Mongabay menolak permintaan, jadi keterkaitan pelet kayu dengan deforestasi bersandar pada ringkasan di data platform.",
+   "en": "Mongabay refused the request, so the link between wood pellets and deforestation relies on the summary in platform data."
+  }
+ ],
+ "sumber": {
+  "n1": {
+   "judul": "IPORICE 2026: GAPKI dorong keseimbangan biodiesel dan ekspor di tengah proyeksi penurunan produksi",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-12-13",
+   "url": "https://gapki.id/news/2026/12/13/iporice-2026-gapki-keseimbangan-biodiesel-ekspor/"
+  },
+  "n2": {
+   "judul": "Peremajaan Sawit Rakyat (PSR), WikiSawit",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-11-04",
+   "url": "https://gapki.id/id/wikisawit/knowledge-base/peremajaan-sawit-rakyat-psr/"
+  },
+  "n3": {
+   "judul": "Indonesia palm oil exports expected to drop 20% in 2026/27 (mengutip USDA Oilseeds and Products Update 3 Desember 2026)",
+   "penerbit": "OFI Magazine",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://www.ofimagazine.com/news/lower-production-and-higher-domestic-use-expected-to-reduce-indonesia-palm-oil-exports-by-20-to-20m-tonnes-in-2026-27"
+  },
+  "n4": {
+   "judul": "Palm oil production, 1961-2023 (data FAO)",
+   "penerbit": "Our World in Data",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://ourworldindata.org/grapher/palm-oil-production"
+  },
+  "n5": {
+   "judul": "Biofuel energy production (Energy Institute, Statistical Review of World Energy 2026)",
+   "penerbit": "Our World in Data",
+   "tahun": 2026,
+   "tanggal": "2026-06-30",
+   "url": "https://ourworldindata.org/grapher/biofuel-production"
+  },
+  "n6": {
+   "judul": "Supply report 2025/2026, bab 2.1 negara produsen bahan bakar nabati",
+   "penerbit": "UFOP",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://sr26.ufop.de/en/supply-report-2026/2-biofuels/1-countries"
+  },
+  "n7": {
+   "judul": "Realisasi mandatori B40 berhasil tekan impor solar",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-01-08",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/realisasi-mandatori-b40-berhasil-tekan-impor-solar-indonesia-targetkan-bebas-impor-di-tahun-2026"
+  },
+  "n8": {
+   "judul": "ESDM catat distribusi biodiesel 10,69 juta KL, B50 capai 3,4 juta KL",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-09-09",
+   "url": "https://wartaekonomi.co.id/read633540/esdm-catat-distribusi-biodiesel-1069-juta-kl-b50-capai-34-juta-kl"
+  },
+  "n9": {
+   "judul": "Pemerintah kaji kecukupan bahan baku B50 untuk mandatori 2027",
+   "penerbit": "BeritaSatu",
+   "tahun": 2026,
+   "tanggal": "2026-11-13",
+   "url": "https://www.beritasatu.com/ekonomi/3040764/pemerintah-kaji-kecukupan-bahan-baku-b50-untuk-mandatori-2027"
+  },
+  "n10": {
+   "judul": "Indonesia may increase biodiesel allocation to 20 billion liters in 2027",
+   "penerbit": "UkrAgroConsult (mengutip Reuters)",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://ukragroconsult.com/en/news/indonesia-may-increase-biodiesel-allocation-to-20-billion-liters-in-2027/"
+  },
+  "n11": {
+   "judul": "Annual World Fuel Ethanol Production",
+   "penerbit": "Renewable Fuels Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://ethanolrfa.org/markets-and-statistics/annual-ethanol-production"
+  },
+  "n12": {
+   "judul": "Target E10 2027 di depan mata, tapi produksi etanol RI baru 70.000 kL",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://wartaekonomi.co.id/read653892/target-e10-2027-di-depan-mata-tapi-produksi-etanol-ri-baru-70000-kl"
+  },
+  "n13": {
+   "judul": "Menjaga keberlanjutan B50 dan E10, ini empat agenda pembenahan",
+   "penerbit": "OG Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-30",
+   "url": "http://www.ogindonesia.com/2026/11/menjaga-keberlanjutan-b50-dan-e10-ini.html"
+  },
+  "n14": {
+   "judul": "Agrinas Palma dan IPB kembangkan bioetanol singkong, sorgum, dan jagung",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-10-05",
+   "url": "https://lestari.kompas.com/read/2026/10/05/171800486/agrinas-palma-ipb-university-kembangkan-bioetanol-singkong-sorgum-dan-jagung?page=all"
+  },
+  "n15": {
+   "judul": "PSN tebu untuk etanol di Merauke dinilai tak jawab transisi energi bersih",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "tanggal": "2025-11-01",
+   "url": "https://lestari.kompas.com/read/2025/11/01/120300486/psn-tebu-untuk-etanol-di-merauke-dinilai-tak-jawab-transisi-energi-bersih"
+  },
+  "n16": {
+   "judul": "Sugar cane production (FAOSTAT)",
+   "penerbit": "Statistics of the World (salinan FAO)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://statisticsoftheworld.com/series/FAO.L.PROD.SUGARCANE.A"
+  },
+  "n17": {
+   "judul": "Cassava production, fresh roots (FAOSTAT)",
+   "penerbit": "Statistics of the World (salinan FAO)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://statisticsoftheworld.com/series/FAO.L.PROD.CASSAVA.A"
+  },
+  "n18": {
+   "judul": "Coconut production, in shell (FAOSTAT)",
+   "penerbit": "Statistics of the World (salinan FAO)",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://statisticsoftheworld.com/series/FAO.L.PROD.COCONUTS.A"
+  },
+  "n19": {
+   "judul": "Ekspor kelapa bulat melesat 143,90 persen",
+   "penerbit": "Kompas.com (data BPS)",
+   "tahun": 2025,
+   "tanggal": "2025-12-01",
+   "url": "https://money.kompas.com/read/2025/12/01/151000026/ekspor-kelapa-bulat-melesat-14390-persen-paling-banyak-ke-china-dan-vietnam"
+  },
+  "n20": {
+   "judul": "Nilai tambah terbuang, CORE dorong revolusi hilirisasi kelapa",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-06-22",
+   "url": "https://koran-jakarta.com/2026-06-22/nilai-tambah-terbuang-core-dorong-revolusi-hilirisasi-kelapa"
+  },
+  "n21": {
+   "judul": "Biogas limbah sawit berpotensi hasilkan listrik setara 3,9 GW, ini kata BRIN",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-10-28",
+   "url": "https://gapki.id/news/2026/10/28/biogas-limbah-sawit-berpotensi-hasilkan-listrik-setara-39-gw-ini-kata-brin/"
+  },
+  "n22": {
+   "judul": "Gandeng 5 mitra, PLN EPI perkuat pasokan dan ekosistem biomassa",
+   "penerbit": "Metro TV News",
+   "tahun": 2025,
+   "tanggal": "2025-12-28",
+   "url": "https://www.metrotvnews.com/read/NP6CLwG2-gandeng-5-mitra-pln-epi-perkuat-pasokan-dan-ekosistem-biomassa"
+  },
+  "n23": {
+   "judul": "IRENASTAT Renewable Energy Statistics 2026 (H2), dibaca lewat data platform",
+   "penerbit": "IRENA",
+   "tahun": 2026,
+   "tanggal": "2026-11-08",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/"
+  },
+  "n24": {
+   "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025, dibaca lewat data platform",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf"
+  },
+  "n25": {
+   "judul": "Potensi energi terbarukan 3.687 GW, dibaca lewat data platform",
+   "penerbit": "CNBC Indonesia (mengutip Dirjen EBTKE)",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04"
+  },
+  "n26": {
+   "judul": "Indonesia confirms 2027 start for mandatory sustainable aviation fuel",
+   "penerbit": "Sirkularium",
+   "tahun": 2026,
+   "tanggal": "2026-07-24",
+   "url": "https://sirkularium.com/en/insight/indonesia-saf-mandate-2027"
+  },
+  "n27": {
+   "judul": "Pertamina targetkan proyek biorefinery Cilacap Rp19 triliun beroperasi 2029",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-11",
+   "url": "https://katadata.co.id/berita/energi/6aa338c250f04/pertamina-targetkan-proyek-biorefinery-cilacap-rp19-triliun-beroperasi-2029"
+  },
+  "n28": {
+   "judul": "Minyak jelantah disulap jadi 11 juta liter SAF",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-10-26",
+   "url": "https://finance.detik.com/energi/d-8725402/minyak-jelantah-disulap-jadi-11-juta-liter-saf"
+  },
+  "n29": {
+   "judul": "Indonesia maintains ban on crude palm oil waste and used cooking oil exports",
+   "penerbit": "UkrAgroConsult (mengutip Fastmarkets)",
+   "tahun": 2026,
+   "tanggal": "2026-02-24",
+   "url": "https://ukragroconsult.com/en/news/indonesia-maintains-ban-on-crude-palm-oil-waste-and-used-cooking-oil-exports/"
+  },
+  "n30": {
+   "judul": "Regulation on deforestation-free products, application dates",
+   "penerbit": "European Commission",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"
+  },
+  "n31": {
+   "judul": "DS593: European Union, certain measures concerning palm oil and oil palm crop-based biofuels",
+   "penerbit": "WTO",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds593_e.htm"
+  },
+  "n32": {
+   "judul": "Auriga: deforestasi Indonesia naik 66 persen pada 2025",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-04-01",
+   "url": "https://lestari.kompas.com/read/2026/04/01/111400386/auriga-ungkap-deforestasi-indonesia-naik-66-persen-terluas-di-kalimantan?page=all"
+  },
+  "n33": {
+   "judul": "Realisasi PSR 2026 capai 40.484 hektare dengan dana Rp2,42 triliun",
+   "penerbit": "HaiSawit (mengutip Kemenko Perekonomian)",
+   "tahun": 2026,
+   "tanggal": "2026-08-20",
+   "url": "https://haisawit.co.id/news/detail/realisasi-psr-2026-capai-40484-hektare-dengan-dana-rp242-triliun"
+  },
+  "n34": {
+   "judul": "Kebijakan B50 berpotensi memicu deforestasi dan kenaikan harga pangan (siaran pers Koalisi Transisi Bersih, 16 April 2026)",
+   "penerbit": "Greenpeace Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-04-16",
+   "url": "https://www.greenpeace.org/indonesia/siaran-pers/66050/kebijakan-b50-berpotensi-memicu-deforestasi-dan-kenaikan-harga-pangan-nasional/"
+  },
+  "n35": {
+   "judul": "Tarif ekspor sawit mulai 2 Maret 2026, CPO 12,5 persen, dibaca lewat data platform",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://nasional.kontan.co.id/news/inilah-tarif-ekspor-sawit-terbaru-mulai-2-maret-2026-cpo-jadi-125"
+  },
+  "n36": {
+   "judul": "Statistik Kelapa Sawit Indonesia 2023 dan faktor residu IEA Bioenergy, dibaca lewat data platform",
+   "penerbit": "BPS dan IEA Bioenergy",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.bps.go.id/id/publication/2024/11/29/d5dcb42ab730df1be4339c34/statistik-kelapa-sawit-indonesia-2023"
+  },
+  "n37": {
+   "judul": "Hutan Indonesia di tengah ambisi biomassa Jepang dan Korsel, dibaca lewat data platform",
+   "penerbit": "Mongabay Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-03-16",
+   "url": "https://mongabay.co.id/2025/03/16/hutan-indonesia-di-tengah-ambisi-biomassa-jepang-dan-korsel/"
+  },
+  "n38": {
+   "judul": "RI naikkan campuran biodiesel wajib B50 ke B60 dan B70 pada 2028 (diolah dari UkrAgroConsult)",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-12-23",
+   "url": "https://gapki.id/news/2026/12/23/ri-naikkan-campuran-biodiesel-b50-ke-b60-dan-b70-2028/"
+  },
+  "n39": {
+   "judul": "Ekspor sawit Oktober 2026 turun 34,8 persen, stok meningkat",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-12-21",
+   "url": "https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/"
+  }
+ }
+}

@@ -320,6 +320,7 @@ function bangun(tanggal) {
   const grup = {}; for (const k of Object.keys(RUMPUN)) { const f = path.join(MENTAH, 'hibah', k + '.json'); if (fs.existsSync(f)) grup[k] = baca(f); }
   tulis('pakar_riset.json', lampirKarya(bangunPakar(r.kampus, riset, r.orang, r.kampusProv, tanggal), riset)); tulis('hibah_riset.json', bangunHibah(grup, tanggal));
   tulis('dataset_riset.json', dataset(baca(path.join(ROOT, 'data/riset/seed_dataset.json')), verif, tanggal));
+  for (const k of riset) if (!k.pakar?.length) delete k.pakar;   // kolom kosong tidak diunduh peramban
   tulis('riset.json', riset); tulis('pusat_studi.json', pusat); tulis('aset_riset.json', aset); tulis('topik_riset.json', topik);
   console.log(JSON.stringify(meta('ringkas', 0)), { riset: riset.length, pusat: pusat.length, aset: aset.length, topik: topik.kejadian.length });
 }

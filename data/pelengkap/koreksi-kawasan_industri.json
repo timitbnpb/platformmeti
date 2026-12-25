@@ -1,0 +1,134 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "ki_podomoro_ptbuanam",
+   "isi": {
+    "luas_ha": 542
+   },
+   "sumber": {
+    "luas_ha": "https://www.agungpodomoro.com/group/en/project/podomoro-industrial-park"
+   },
+   "ganti": [
+    "luas_ha"
+   ]
+  },
+  {
+   "id": "ki_tamanindustribsb_ptkaryad",
+   "sumber": {
+    "luas_ha": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "lat": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "lng": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf"
+   },
+   "hapus": [
+    "luas_ha",
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_terboyo_ptmerdek",
+   "sumber": {
+    "lat": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "lng": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf"
+   },
+   "hapus": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_candi_ptindope",
+   "sumber": {
+    "lat": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf",
+    "lng": "https://eprints2.undip.ac.id/34859/8/13.%20BAB%20III%20Data.pdf"
+   },
+   "hapus": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_bukitindah_ptindota",
+   "sumber": {
+    "lat": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_10-1.pdf",
+    "lng": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_10-1.pdf"
+   },
+   "hapus": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_greenlandinternationalin_ptpurade",
+   "sumber": {
+    "lat": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-1.pdf",
+    "lng": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_02-1.pdf"
+   },
+   "hapus": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_mm2100_ptbekasi",
+   "sumber": {
+    "lat": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf",
+    "lng": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf"
+   },
+   "hapus": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_mm2100_ptmegalo",
+   "sumber": {
+    "lat": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf",
+    "lng": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_04-1.pdf"
+   },
+   "hapus": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_lion_ptsingap",
+   "isi": {
+    "lat": -6.49794,
+    "lng": 107.50919
+   },
+   "sumber": {
+    "lat": "https://kawasanlion.com/about-us/",
+    "lng": "https://kawasanlion.com/about-us/"
+   },
+   "ganti": [
+    "lat",
+    "lng"
+   ]
+  },
+  {
+   "id": "ki_indonesiakonawe_dir",
+   "isi": {
+    "kejelasan": "tidak-diketahui"
+   },
+   "sumber": {
+    "kejelasan": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf",
+    "kebutuhan_mw_captive": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf",
+    "listrik_kini": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf",
+    "captive": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf",
+    "ebt_operasi_mw": "https://sultra.bpk.go.id/wp-content/uploads/2024/11/6.55.-Pembangunan-Kawasan-Indonesia-Konawe-Industrial-Park-IKIP-di-Routa-Akan-Menyerap-20-Ribu-Tenaga-Kerja-Lokal.pdf"
+   },
+   "ganti": [
+    "kejelasan"
+   ],
+   "hapus": [
+    "kebutuhan_mw_captive",
+    "listrik_kini",
+    "captive",
+    "ebt_operasi_mw"
+   ]
+  }
+ ]
+}

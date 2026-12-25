@@ -1,0 +1,123 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0231",
+   "isi": {
+    "cod_terbaru": 1997
+   },
+   "sumber": {
+    "cod_terbaru": "https://www.petromindo.com/news/article/first-sale-of-greenhouse-emission-credits-from-indonesia-offsets-impact-of-wef-meeting-in-new-york"
+   }
+  },
+  {
+   "id": "pj_0181",
+   "isi": {
+    "cod_terbaru": 1988
+   },
+   "sumber": {
+    "cod_terbaru": "https://openjicareport.jica.go.jp/pdf/12005583_03.pdf"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100000700211",
+   "isi": {
+    "cod_terbaru": 2022
+   },
+   "sumber": {
+    "cod_terbaru": "https://www.thinkgeoenergy.com/sokoria-geothermal-power-plant-starts-commercial-operations/"
+   }
+  },
+  {
+   "id": "gem-geothermal-L100001025883",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Toka Tindung Geothermal",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Sulawesi Utara",
+    "cod_rencana": 2029
+   },
+   "sumber": {
+    "pemilik": "https://www.yahoo.com/now/archi-ormat-develop-exploration-drilling-100000256.html",
+    "prov": "https://www.yahoo.com/now/archi-ormat-develop-exploration-drilling-100000256.html",
+    "cod_rencana": "https://www.thinkgeoenergy.com/toka-tindung-geothermal-project-in-sulawesi-indonesia-targeting-2029-cod/"
+   }
+  },
+  {
+   "id": "pj_0073",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Bone Bolango Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/id/media-center/arsip-berita/kontrak-pembangkit-listrik-ebt-tahun-ini-bertambah-lagi-9"
+   }
+  },
+  {
+   "id": "pj_0018",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Pundi Global Investama",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.petromindo.com/news/article/pln-signs-cod-for-biomass-power-plant-in-west-kalimantan"
+   }
+  },
+  {
+   "id": "pj_0152",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Pegunungan"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1122",
+    "prov": "https://economy.okezone.com/read/2026/12/15/320/3260096/sambut-natal-pln-pastikan-pemulihan-listrik-wamena-dikebut"
+   }
+  },
+  {
+   "id": "pj_0131",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1077"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024235",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Brantas Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/15371/plts-sumalata-karya-brantas-energi-bikin-gorontalo-semakin-menyala"
+   }
+  }
+ ]
+}

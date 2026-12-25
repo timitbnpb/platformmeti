@@ -1,0 +1,734 @@
+{
+ "id": "hidrogen",
+ "nama": {
+  "id": "Hidrogen hijau untuk industri",
+  "en": "Green hydrogen for industry",
+  "zh": "工业用绿色氢气"
+ },
+ "ringkas": {
+  "id": "Elektroliser berlistrik terbarukan menggantikan sebagian hidrogen dari gas di pabrik. Contoh 1 ton per hari; biayanya kini jauh di atas hidrogen gas.",
+  "en": "Renewable-powered electrolysers replace part of a plant's gas-based hydrogen. Example of 1 tonne a day; today it costs far more than gas hydrogen.",
+  "zh": "用可再生电力电解，替代工厂部分天然气制氢。示例日产1吨，目前成本远高于天然气制氢。"
+ },
+ "ikon": "hidrogen",
+ "teknologi": [
+  "hidrogen"
+ ],
+ "alat": "hidrogen",
+ "isian": {
+  "target": 1000,
+  "sumber": "kontrak"
+ },
+ "kata": [
+  "hidrogen",
+  "hydrogen",
+  "elektroliser",
+  "electrolyzer",
+  "amonia",
+  "ammonia",
+  "pupuk",
+  "baja"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Pabrik sudah memakai hidrogen dalam jumlah besar",
+    "en": "Industry already uses a lot of hydrogen",
+    "zh": "工业已大量使用氢气"
+   },
+   "isi": {
+    "id": "Konsumsi hidrogen Indonesia sekitar 1,75 juta ton setahun, 88% untuk urea, 4% amonia, dan 2% kilang, menurut Wakil Menteri ESDM pada Februari 2026. Pembeli sudah ada di lokasi pabrik.",
+    "en": "Indonesia uses about 1.75 million tonnes of hydrogen a year, 88% for urea, 4% for ammonia and 2% in refineries, the Deputy Energy Minister said in February 2026. Buyers already sit at the plants.",
+    "zh": "能源与矿产资源部副部长2026年2月称，印尼每年消费氢气约175万吨，88%用于尿素，4%用于合成氨，2%用于炼油。用户就在现有工厂。"
+   },
+   "sumber": [
+    {
+     "nama": "IDXChannel: konsumsi hidrogen RI 1,75 juta ton per tahun",
+     "url": "https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi",
+     "tanggal": "2026-02-11"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Proyek rendah emisi masih jarang sampai keputusan investasi",
+    "en": "Few low-emissions projects reach investment decision",
+    "zh": "低排放项目鲜少走到投资决定"
+   },
+   "isi": {
+    "id": "IEA mencatat rencana hidrogen rendah emisi di Asia Tenggara hampir 480 ribu ton per tahun pada 2030, lebih dari 90% di Indonesia dan Malaysia, tetapi baru sekitar 6% mencapai keputusan investasi akhir.",
+    "en": "The IEA counts almost 480 thousand tonnes a year of planned low-emissions hydrogen in Southeast Asia by 2030, over 90% in Indonesia and Malaysia, yet only about 6% has reached final investment decision.",
+    "zh": "IEA统计，东南亚到2030年规划的低排放氢产能近48万吨/年，九成以上在印尼和马来西亚，但仅约6%作出最终投资决定。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA Global Hydrogen Review 2025: Southeast Asia",
+     "url": "https://www.iea.org/reports/global-hydrogen-review-2025/southeast-asia",
+     "tanggal": "2025"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Selisih biaya masih besar",
+    "en": "The cost gap is still wide",
+    "zh": "成本差距仍然很大"
+   },
+   "isi": {
+    "id": "Kajian DPR menyebut biaya hidrogen dari PLTS di Indonesia USD 4,3 sampai 8,3 per kg. IEA menilai hidrogen rendah emisi tetap lebih mahal daripada hidrogen fosil di sebagian besar wilayah, sehingga perlu dukungan kebijakan dan pembeli berkontrak.",
+    "en": "A parliamentary research brief puts solar hydrogen in Indonesia at USD 4.3 to 8.3 per kg. The IEA says low-emissions hydrogen will stay dearer than fossil hydrogen in most regions, so it needs policy support and contracted buyers.",
+    "zh": "议会研究简报称，印尼光伏制氢成本为每公斤4.3至8.3美元。IEA认为多数地区低排放氢仍将贵于化石氢，需要政策支持和签约买家。"
+   },
+   "sumber": [
+    {
+     "nama": "DPR RI, Info Singkat: Membangun ekosistem hidrogen hijau di Indonesia",
+     "url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-19-I-P3DI-Oktober-2025-245.pdf",
+     "tanggal": "2025-10"
+    },
+    {
+     "nama": "IEA Global Hydrogen Review 2026: Executive summary",
+     "url": "https://www.iea.org/reports/global-hydrogen-review-2026/executive-summary",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pasar ekspor mulai menghitung emisi",
+    "en": "Export markets now count emissions",
+    "zh": "出口市场开始计算碳排放"
+   },
+   "isi": {
+    "id": "Mekanisme penyesuaian karbon di perbatasan Uni Eropa berlaku penuh sejak 1 Januari 2026 dan mencakup hidrogen, pupuk, serta besi dan baja. Pabrik yang mengekspor ke sana perlu data emisi produknya.",
+    "en": "The EU Carbon Border Adjustment Mechanism has applied in its definitive form since 1 January 2026 and covers hydrogen, fertilisers, and iron and steel. Plants exporting there need product emissions data.",
+    "zh": "欧盟碳边境调节机制自2026年1月1日起正式实施，涵盖氢、化肥和钢铁。向欧盟出口的工厂需要产品排放数据。"
+   },
+   "sumber": [
+    {
+     "nama": "Komisi Eropa: Carbon Border Adjustment Mechanism",
+     "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+     "tanggal": "2026"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Elektroliser alkali",
+    "en": "Alkaline electrolyser",
+    "zh": "碱性电解槽"
+   },
+   "isi": {
+    "id": "Teknologi paling lama dipakai untuk elektrolisis air. Cocok bila listrik stabil hampir sepanjang tahun.",
+    "en": "The longest-used route for water electrolysis. Suits steady power most of the year.",
+    "zh": "应用历史最长的水电解路线，适合全年大部分时间供电稳定的场合。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pabrik dengan pasokan listrik kontrak dan beban hidrogen rata.",
+    "en": "Plants with contracted power and flat hydrogen demand.",
+    "zh": "签约供电且用氢平稳的工厂。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Elektroliser membran PEM",
+    "en": "PEM electrolyser",
+    "zh": "质子交换膜电解槽"
+   },
+   "isi": {
+    "id": "Lebih ringkas dan lebih cepat mengikuti perubahan daya dibanding alkali pada umumnya. Minta data efisiensi dan umur tumpukan sel dari pemasok untuk beban yang sebenarnya.",
+    "en": "More compact and generally quicker to follow changing power than alkaline units. Ask vendors for efficiency and stack life data at the real load profile.",
+    "zh": "结构更紧凑，功率跟随通常快于碱性电解槽。应要求供应商提供实际负荷工况下的效率和电堆寿命数据。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Lokasi sempit atau pasokan yang naik turun.",
+    "en": "Tight sites or variable supply.",
+    "zh": "场地紧张或供电波动的场合。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Membran penukar anion",
+    "en": "Anion exchange membrane",
+    "zh": "阴离子交换膜电解"
+   },
+   "isi": {
+    "id": "Dipakai pada pilot di PLTP Ulubelu, Lampung, yang peletakan batu pertamanya pada September 2025. Belum ada data operasi panjang.",
+    "en": "Used in a pilot at the Ulubelu geothermal plant in Lampung, where ground was broken in September 2025. Long-run operating data are not yet available.",
+    "zh": "用于楠榜省Ulubelu地热电站的试点项目，该项目于2025年9月奠基。尚无长期运行数据。"
+   },
+   "matang": "demonstrasi",
+   "cocok": {
+    "id": "Pilot di dekat pembangkit panas bumi atau air.",
+    "en": "Pilots beside geothermal or hydro plants.",
+    "zh": "地热或水电站旁的试点。"
+   },
+   "sumber": [
+    {
+     "nama": "DPR RI, Info Singkat: Membangun ekosistem hidrogen hijau di Indonesia",
+     "url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-19-I-P3DI-Oktober-2025-245.pdf",
+     "tanggal": "2025-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Amonia hibrida di pabrik pupuk",
+    "en": "Hybrid ammonia at fertiliser plants",
+    "zh": "化肥厂混合制氨"
+   },
+   "isi": {
+    "id": "Hidrogen elektrolisis masuk ke pabrik amonia yang sudah ada, berdampingan dengan hidrogen gas. Pupuk Indonesia, ITOCHU, dan TOYO merancang ini di Aceh dengan target operasi 2027; status terbaru perlu dicek.",
+    "en": "Electrolytic hydrogen feeds an existing ammonia plant alongside gas-based hydrogen. Pupuk Indonesia, ITOCHU and TOYO planned this in Aceh with operation targeted for 2027; current status needs checking.",
+    "zh": "电解氢与天然气制氢并行送入现有合成氨装置。Pupuk Indonesia、伊藤忠和TOYO在亚齐的方案目标2027年投产，最新进展需核实。"
+   },
+   "matang": "demonstrasi",
+   "cocok": {
+    "id": "Pabrik amonia dengan akses listrik terbarukan.",
+    "en": "Ammonia plants with access to renewable power.",
+    "zh": "可获得可再生电力的合成氨厂。"
+   },
+   "sumber": [
+    {
+     "nama": "Pupuk Indonesia: proyek amonia hijau GAIA di Aceh",
+     "url": "https://pupuk-indonesia.com/media-info/571/detail",
+     "tanggal": "2024-08"
+    }
+   ]
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Listrik terbarukan mana yang memberi biaya hidrogen terendah di lokasi ini?",
+    "en": "Which renewable supply gives the lowest hydrogen cost here?",
+    "zh": "本地哪种可再生电源制氢成本最低？"
+   },
+   "isi": {
+    "id": "Listrik mengisi bagian terbesar biaya tahunan dalam contoh ini. Bandingkan kontrak panas bumi atau air dengan PLTS khusus memakai data per jam setahun.",
+    "en": "Power is the largest annual cost in this example. Compare geothermal or hydro contracts with dedicated solar using a year of hourly data.",
+    "zh": "示例中电费是最大的年度支出。用全年小时数据比较地热或水电合同与专用光伏。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa lama tumpukan sel bertahan bila beban naik turun?",
+    "en": "How long do stacks last under variable load?",
+    "zh": "波动负荷下电堆能用多久？"
+   },
+   "isi": {
+    "id": "Penggantian tumpukan sel adalah biaya besar. Uji degradasi tegangan pada profil beban yang ditiru dari pasokan PLTS.",
+    "en": "Stack replacement is a large cost. Test voltage degradation on load profiles copied from solar supply.",
+    "zh": "更换电堆费用高。按光伏出力曲线做工况试验，测电压衰减。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Berapa porsi hidrogen elektrolisis yang bisa masuk pabrik tanpa mengubah proses?",
+    "en": "How much electrolytic hydrogen can a plant take without process changes?",
+    "zh": "不改工艺时可掺入多少电解氢？"
+   },
+   "isi": {
+    "id": "Menentukan ukuran tahap pertama. Lakukan neraca massa dan panas bersama pabrik, lalu uji bertahap dengan pemantauan mutu.",
+    "en": "It sets the size of the first stage. Run mass and heat balances with the plant, then ramp in with quality monitoring.",
+    "zh": "这决定首期规模。与工厂做物料和热量衡算，再分步投料并监测品质。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bagaimana membuktikan asal listrik dan emisi per kg?",
+    "en": "How to prove power origin and emissions per kg?",
+    "zh": "如何证明电力来源和每公斤排放？"
+   },
+   "isi": {
+    "id": "Belum ada sertifikasi baku hidrogen hijau di Indonesia menurut kajian DPR 2025. Uji pencocokan meter per jam dengan syarat pembeli.",
+    "en": "A 2025 parliamentary brief notes there is no standard green hydrogen certification in Indonesia. Test hourly meter matching against buyer requirements.",
+    "zh": "2025年议会简报指出印尼尚无绿氢认证标准。按买家要求试行小时级电量匹配。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Peta jalan hidrogen dan amonia nasional",
+    "en": "National hydrogen and ammonia roadmap",
+    "zh": "国家氢氨路线图"
+   },
+   "isi": {
+    "id": "Peta jalan ESDM menaruh 2025 sampai 2034 sebagai tahap inisiasi berisi pilot, regulasi, standar, dan komersialisasi awal. Permintaan 2060 diproyeksikan 11,7 juta ton, 6,5 juta di industri.",
+    "en": "The energy ministry roadmap makes 2025 to 2034 the initiation stage for pilots, rules, standards and early commercial use. It projects 11.7 million tonnes of demand in 2060, 6.5 million in industry.",
+    "zh": "能矿部路线图把2025至2034年定为起步阶段，开展试点、法规、标准和初步商业化。预计2060年需求1170万吨，其中工业650万吨。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, paparan peta jalan hidrogen dan amonia (dimuat IESR)",
+     "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+     "tanggal": "2025-09-12"
+    }
+   ],
+   "href": "/hidrogen"
+  },
+  {
+   "judul": {
+    "id": "Aturan tata kelola yang masih disusun",
+    "en": "Governance rules still in drafting",
+    "zh": "治理法规仍在起草"
+   },
+   "isi": {
+    "id": "Per September 2025 belum ada aturan khusus hidrogen; rancangan peraturan pemerintah tata kelola disiapkan, termasuk sertifikasi dan insentif. Pantau sebelum keputusan investasi.",
+    "en": "As of September 2025 there was no dedicated hydrogen law; a government regulation on governance, including certification and incentives, was being prepared. Track it before investing.",
+    "zh": "截至2025年9月尚无氢能专门法规，涵盖认证和激励的治理条例正在起草。投资前应跟踪。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, paparan peta jalan hidrogen dan amonia (dimuat IESR)",
+     "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+     "tanggal": "2025-09-12"
+    }
+   ],
+   "href": "/regulasi"
+  },
+  {
+   "judul": {
+    "id": "Standar keselamatan dan mutu",
+    "en": "Safety and quality standards",
+    "zh": "安全与质量标准"
+   },
+   "isi": {
+    "id": "Komite teknis hidrogen sudah terbentuk dan SNI ISO 14687 untuk mutu serta SNI ISO/TR 15916 untuk keselamatan sistem hidrogen terbit pada 2024. Pekerjaan bertekanan dilakukan orang bersertifikat.",
+    "en": "A hydrogen technical committee exists, and SNI ISO 14687 on fuel quality and SNI ISO/TR 15916 on hydrogen system safety were issued in 2024. Pressure work is done by certified people.",
+    "zh": "氢能技术委员会已成立，2024年发布了氢品质标准SNI ISO 14687和氢系统安全标准SNI ISO/TR 15916。承压作业由持证人员进行。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, paparan peta jalan hidrogen dan amonia (dimuat IESR)",
+     "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+     "tanggal": "2025-09-12"
+    }
+   ],
+   "href": "/sertifikasi"
+  },
+  {
+   "judul": {
+    "id": "Jalur dagang dan emisi produk",
+    "en": "Trade and product emissions",
+    "zh": "贸易与产品排放"
+   },
+   "isi": {
+    "id": "Data emisi per ton produk dipakai untuk pelaporan penyesuaian karbon Uni Eropa bagi hidrogen, pupuk, dan baja.",
+    "en": "Emissions per tonne of product feed EU carbon border reporting for hydrogen, fertilisers and steel.",
+    "zh": "单位产品排放数据用于欧盟氢、化肥和钢铁的碳边境申报。"
+   },
+   "sumber": [
+    {
+     "nama": "Komisi Eropa: Carbon Border Adjustment Mechanism",
+     "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+     "tanggal": "2026"
+    }
+   ],
+   "href": "/karbon"
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Pabrik pemakai",
+    "en": "Offtaking plant",
+    "zh": "用氢工厂"
+   },
+   "bayar": {
+    "id": "Harga hidrogen lebih tinggi, penyesuaian proses, dan risiko pasokan baru.",
+    "en": "A higher hydrogen price, process changes and new supply risk.",
+    "zh": "更高的氢价、工艺调整和新的供应风险。"
+   },
+   "dapat": {
+    "id": "Emisi lebih rendah, pengalaman operasi, dan data untuk pembeli ekspor.",
+    "en": "Lower emissions, operating know-how and data for export buyers.",
+    "zh": "更低排放、运行经验和出口所需数据。"
+   },
+   "jaga": {
+    "id": "Mulai porsi kecil, pasokan lama tetap tersedia, selisih harga dibagi lewat kontrak.",
+    "en": "Start with a small share, keep the old supply and split the price gap by contract.",
+    "zh": "小比例起步，保留原供应，价差由合同分担。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Penyedia listrik terbarukan",
+    "en": "Renewable power supplier",
+    "zh": "可再生电力供应方"
+   },
+   "bayar": {
+    "id": "Modal pembangkit dan jaringan.",
+    "en": "Capital for generation and grid.",
+    "zh": "发电和电网投资。"
+   },
+   "dapat": {
+    "id": "Pembeli besar berkontrak panjang.",
+    "en": "A large long-term buyer.",
+    "zh": "长期大客户。"
+   },
+   "jaga": {
+    "id": "Pasokan baru, agar listrik warga tidak dialihkan.",
+    "en": "Use new supply so public power is not diverted.",
+    "zh": "使用新增电源，避免挤占居民用电。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Warga sekitar",
+    "en": "Nearby communities",
+    "zh": "周边居民"
+   },
+   "bayar": {
+    "id": "Pemakaian air, lalu lintas, dan risiko gas mudah terbakar.",
+    "en": "Water use, traffic and flammable gas risk.",
+    "zh": "用水、交通和可燃气体风险。"
+   },
+   "dapat": {
+    "id": "Pekerjaan konstruksi dan operasi.",
+    "en": "Construction and operating jobs.",
+    "zh": "建设和运行岗位。"
+   },
+   "jaga": {
+    "id": "Buka neraca air dan rencana darurat; jalur aduan.",
+    "en": "Publish the water balance and emergency plan; open a complaint channel.",
+    "zh": "公开水平衡和应急预案，设投诉渠道。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pekerja pabrik",
+    "en": "Plant workers",
+    "zh": "工厂员工"
+   },
+   "bayar": {
+    "id": "Harus belajar prosedur baru dan menghadapi bahaya tekanan tinggi.",
+    "en": "New procedures and high-pressure hazards.",
+    "zh": "学习新规程并面对高压危险。"
+   },
+   "dapat": {
+    "id": "Keterampilan elektrolisis dan sertifikat kompetensi.",
+    "en": "Electrolysis skills and competency certificates.",
+    "zh": "电解技能和资格证书。"
+   },
+   "jaga": {
+    "id": "Pelatihan sebelum komisioning, detektor kebocoran, dan hak menghentikan pekerjaan.",
+    "en": "Training before commissioning, leak detectors and stop-work rights.",
+    "zh": "投运前培训、泄漏探测和停工权。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemerintah dan pembayar pajak",
+    "en": "Government and taxpayers",
+    "zh": "政府与纳税人"
+   },
+   "bayar": {
+    "id": "Insentif atau dukungan selisih biaya.",
+    "en": "Incentives or support for the cost gap.",
+    "zh": "激励或价差支持。"
+   },
+   "dapat": {
+    "id": "Data biaya nyata untuk menyusun aturan.",
+    "en": "Real cost data for rulemaking.",
+    "zh": "用于立法的实际成本数据。"
+   },
+   "jaga": {
+    "id": "Dukungan berbatas waktu dengan syarat membuka data kinerja.",
+    "en": "Time-limited support conditional on publishing performance data.",
+    "zh": "限期支持，条件是公开运行数据。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Kontrak pembelian hidrogen jangka panjang",
+    "en": "Long-term hydrogen offtake contract",
+    "zh": "长期购氢合同"
+   },
+   "isi": {
+    "id": "IEA mencatat perjanjian pembelian baru sekitar 1,7 juta ton pada 2025, tetapi hanya sekitar 20% berkontrak mengikat. Kunci volume dan harga sebelum membangun.",
+    "en": "The IEA records about 1.7 million tonnes of new offtake agreements in 2025, with only around 20% firm. Fix volume and price before building.",
+    "zh": "IEA记录2025年新签购销协议约170万吨，仅约20%具约束力。建设前应锁定数量和价格。"
+   },
+   "peran": {
+    "id": "Pabrik: pembeli. Pengembang: bangun dan operasikan. Bank: pembiayaan atas kontrak.",
+    "en": "Plant: buyer. Developer: build and operate. Bank: lends against the contract.",
+    "zh": "工厂：买方。开发商：建设运营。银行：凭合同放款。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA Global Hydrogen Review 2026: Executive summary",
+     "url": "https://www.iea.org/reports/global-hydrogen-review-2026/executive-summary",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pasokan listrik terbarukan berkontrak",
+    "en": "Contracted renewable power",
+    "zh": "可再生电力签约供应"
+   },
+   "isi": {
+    "id": "Unit Muara Karang memakai PLTS setempat dan sertifikat energi terbarukan dari PLTP Kamojang. Pola ini bisa dipakai untuk pasokan tahap awal.",
+    "en": "The Muara Karang unit uses on-site solar and renewable energy certificates from the Kamojang geothermal plant. The same arrangement can supply the first stage.",
+    "zh": "Muara Karang装置使用厂内光伏和Kamojang地热电站的可再生能源证书。这一模式可用于初期供电。"
+   },
+   "peran": {
+    "id": "PLN: pasokan dan sertifikat. Pabrik: pencocokan meter. Auditor: verifikasi asal.",
+    "en": "PLN: supply and certificates. Plant: meter matching. Auditor: origin checks.",
+    "zh": "PLN：供电和证书。工厂：电量匹配。审核方：来源核查。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: green hydrogen plant Muara Karang",
+     "url": "https://esdm.go.id/en/media-center/news-archives/green-hydrogen-plant-pertama-di-indonesia-resmi-beroperasi",
+     "tanggal": "2023-10-11"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Mitra teknologi dan pembeli luar negeri",
+    "en": "Technology partners and overseas buyers",
+    "zh": "技术伙伴与海外买家"
+   },
+   "isi": {
+    "id": "Proyek GAIA di Aceh menggandeng ITOCHU sebagai pembeli amonia untuk bahan bakar kapal dan TOYO di sisi rekayasa, dengan subsidi studi dari Jepang.",
+    "en": "The GAIA project in Aceh brings in ITOCHU as buyer of ammonia for ship fuel and TOYO for engineering, with study support from Japan.",
+    "zh": "亚齐GAIA项目由伊藤忠收购船用燃料氨、TOYO负责工程，并获日本研究补助。"
+   },
+   "peran": {
+    "id": "Pupuk: lokasi. Mitra: rekayasa dan pasar. Pemerintah: izin kawasan.",
+    "en": "Fertiliser firm: site. Partners: engineering and market. Government: zone permits.",
+    "zh": "化肥企业：场地。伙伴：工程与市场。政府：园区许可。"
+   },
+   "sumber": [
+    {
+     "nama": "Pupuk Indonesia: proyek amonia hijau GAIA di Aceh",
+     "url": "https://pupuk-indonesia.com/media-info/571/detail",
+     "tanggal": "2024-08"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Studi neraca dan pembeli",
+    "en": "Balance and buyer study",
+    "zh": "衡算与买家研究"
+   },
+   "isi": {
+    "id": "Hitung pemakaian hidrogen per jam, air, listrik, lahan, dan jarak aman di pabrik.",
+    "en": "Measure hourly hydrogen use, water, power, land and safety distances at the plant.",
+    "zh": "核算工厂逐时用氢、用水、用电、用地和安全距离。"
+   },
+   "syarat": {
+    "id": "Surat minat pembeli dan sumber listrik yang teridentifikasi.",
+    "en": "Buyer letter of interest and an identified power source.",
+    "zh": "买家意向书和明确的电源。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Unit percontohan",
+    "en": "Pilot unit",
+    "zh": "示范装置"
+   },
+   "isi": {
+    "id": "Satu elektroliser kecil yang memasok sebagian hidrogen, dengan pencatatan listrik dan emisi per kg.",
+    "en": "A small electrolyser supplying part of demand, recording power and emissions per kg.",
+    "zh": "小型电解槽供应部分用氢，记录每公斤电耗和排放。"
+   },
+   "syarat": {
+    "id": "Konsumsi listrik per kg dan jam operasi mendekati jaminan pemasok selama setahun.",
+    "en": "Power per kg and running hours near vendor guarantees for a year.",
+    "zh": "一年内单位电耗和运行小时接近供应商保证值。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Skala pabrik",
+    "en": "Plant scale",
+    "zh": "工厂级规模"
+   },
+   "isi": {
+    "id": "Tambah modul setelah kontrak pembelian dan pasokan listrik mengikat.",
+    "en": "Add modules once offtake and power contracts are firm.",
+    "zh": "购氢和供电合同落实后增加模块。"
+   },
+   "syarat": {
+    "id": "Pendanaan tertutup dan selisih terhadap hidrogen gas ditanggung kontrak atau insentif.",
+    "en": "Financial close, with the gap to gas hydrogen covered by contract or incentive.",
+    "zh": "完成融资关闭，与天然气氢的价差由合同或激励覆盖。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Biaya per kg jauh di atas hidrogen gas",
+    "en": "Cost per kg far above gas hydrogen",
+    "zh": "单位成本远高于天然气氢"
+   },
+   "isi": {
+    "id": "Jangan bangun tanpa kontrak harga; uji kepekaan pada harga listrik, jam operasi, dan harga elektroliser.",
+    "en": "Do not build without a price contract; stress-test power price, running hours and electrolyser cost.",
+    "zh": "没有价格合同不开工；对电价、运行小时和电解槽价格做敏感性分析。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kebocoran, kebakaran, dan tekanan tinggi",
+    "en": "Leaks, fire and high pressure",
+    "zh": "泄漏、起火和高压"
+   },
+   "isi": {
+    "id": "Kajian bahaya sebelum desain akhir, detektor, ventilasi, jarak aman, dan teknisi bersertifikat.",
+    "en": "Hazard study before final design, detectors, ventilation, safe distances and certified technicians.",
+    "zh": "定型设计前做危害分析，配探测器和通风，保持安全距离，由持证技术员作业。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Listrik yang dipakai ternyata dari fosil",
+    "en": "Power turns out to be fossil",
+    "zh": "所用电力实为化石能源"
+   },
+   "isi": {
+    "id": "Cocokkan meter per jam dengan pembangkit terbarukan baru dan audit tiap tahun.",
+    "en": "Match hourly meters to new renewable plants and audit yearly.",
+    "zh": "按小时与新增可再生电源匹配并每年审核。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Air baku terbatas",
+    "en": "Limited raw water",
+    "zh": "原水有限"
+   },
+   "isi": {
+    "id": "Periksa izin dan neraca air di musim kemarau; hitung daur ulang atau desalinasi.",
+    "en": "Check permits and the dry-season water balance; assess recycling or desalination.",
+    "zh": "核查取水许可和旱季水平衡，评估回用或海水淡化。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Hidrogen diproduksi",
+    "en": "Hydrogen produced",
+    "zh": "氢产量"
+   },
+   "satuan": {
+    "id": "kg/bulan",
+    "en": "kg/month",
+    "zh": "公斤/月"
+   },
+   "cara": {
+    "id": "Meter massa di keluaran elektroliser, rekap bulanan.",
+    "en": "Mass meter at electrolyser outlet, monthly total.",
+    "zh": "电解槽出口质量流量计，按月汇总。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Listrik per kg",
+    "en": "Power per kg",
+    "zh": "单位电耗"
+   },
+   "satuan": {
+    "id": "kWh/kg",
+    "en": "kWh/kg",
+    "zh": "kWh/kg"
+   },
+   "cara": {
+    "id": "Meter listrik unit dibagi produksi, mingguan.",
+    "en": "Unit power meter divided by output, weekly.",
+    "zh": "装置电表读数除以产量，每周计算。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Emisi per kg",
+    "en": "Emissions per kg",
+    "zh": "单位排放"
+   },
+   "satuan": {
+    "id": "kg CO2/kg H2",
+    "en": "kg CO2/kg H2",
+    "zh": "kg CO2/kg H2"
+   },
+   "cara": {
+    "id": "Pencocokan listrik per jam dengan sumbernya, diverifikasi tahunan.",
+    "en": "Hourly power-to-source matching, verified yearly.",
+    "zh": "按小时匹配电力来源，每年核查。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Biaya per kg",
+    "en": "Cost per kg",
+    "zh": "单位成本"
+   },
+   "satuan": {
+    "id": "Rp/kg",
+    "en": "Rp/kg",
+    "zh": "Rp/kg"
+   },
+   "cara": {
+    "id": "Biaya modal dan operasi nyata dibagi produksi, tahunan.",
+    "en": "Actual capital and operating cost over output, yearly.",
+    "zh": "实际投资和运营成本除以产量，按年计算。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kejadian keselamatan",
+    "en": "Safety events",
+    "zh": "安全事件"
+   },
+   "satuan": {
+    "id": "kejadian",
+    "en": "events",
+    "zh": "次"
+   },
+   "cara": {
+    "id": "Catat kebocoran dan nyaris celaka saat terjadi, tinjau bulanan.",
+    "en": "Log leaks and near misses as they happen, review monthly.",
+    "zh": "泄漏和未遂事件即时记录，每月复盘。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 0,
+  "kerja": 10,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 2898,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 140514000000,
+  "opex": 24001000000,
+  "ganti": 36489000000,
+  "ganti_tahun": 8,
+  "umur": 20
+ },
+ "sroi_ket": {
+  "id": "Contoh unit 1 ton per hari dengan tiga modul 1 MW dengan listrik terbarukan berkontrak. Modal, biaya tahunan, dan emisi yang dihindari dibanding hidrogen gas diambil dari alat hidrogen. Ganti adalah tumpukan sel tiap 8 tahun. 10 orang kerja adalah angka contoh. Penjualan hidrogen tidak ikut dihitung sebagai dampak, dan isian lain nol.",
+  "en": "Example of a 1 tonne a day unit with three 1 MW modules on contracted renewable power. Capital, annual cost and emissions avoided against gas hydrogen come from the hydrogen tool. Replacement is the cell stack every 8 years. 10 jobs is illustrative. Hydrogen sales are not counted as impact, and other inputs are zero.",
+  "zh": "示例为日产1吨、三个1 MW模块、签约可再生电力的装置。投资、年费用和相对天然气氢的减排量取自氢能工具。更换项为每8年换电堆。10个岗位为示例值。售氢收入不计为影响，其余项为零。"
+ }
+}

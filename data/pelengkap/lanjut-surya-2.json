@@ -1,0 +1,341 @@
+{
+ "berkas": "global/pemasok_surya.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_621bfcce14",
+   "isi": {
+    "tahun_berdiri": 2009
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.aikosolar.com/cn/about-us/"
+   }
+  },
+  {
+   "id": "en_321b14fadf",
+   "isi": {
+    "tahun_berdiri": 2009
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.arctechsolar.com/about"
+   }
+  },
+  {
+   "id": "en_a71319ce22",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Seoul",
+     "negara_iso2": "KR"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Qcells"
+   }
+  },
+  {
+   "id": "en_5812c37694",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Xi'an",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.longi.com/en/contact-us/"
+   }
+  },
+  {
+   "id": "en_89d09b1c44",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Vimercate",
+     "negara_iso2": "IT"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.fimer.com/corporate/history"
+   }
+  },
+  {
+   "id": "en_2f459b31a8",
+   "isi": {
+    "mitra_indonesia": [
+     {
+      "kutipan": "With the support from local distributor 7 Energi, who are highly recognized in Indonesia",
+      "badan_usaha": [
+       "7 Energi"
+      ],
+      "peran": "distributor lokal",
+      "sumber_url": "https://en.goodwe.com/win-win-lndonesian-photovoltaic-market-with-goodwe",
+      "sumber_judul": "Win-win Indonesian Photovoltaic market with GoodWe",
+      "sumber_penerbit": "GoodWe (situs resmi)",
+      "tanggal_terbit": "2022-03-25",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "mitra_indonesia": "https://en.goodwe.com/win-win-lndonesian-photovoltaic-market-with-goodwe"
+   }
+  },
+  {
+   "id": "en_25e3aa9b9d",
+   "isi": {
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT Huawei Tech Investment",
+      "lokasi": "Kota Jakarta Selatan",
+      "provinsi": "DKI Jakarta",
+      "kategori": "telepon pintar",
+      "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=Huawei&page=2",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "resmi"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=Huawei&page=2"
+   }
+  },
+  {
+   "id": "en_dd3027b0b1",
+   "isi": {
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT Panasonic Manufacturing Indonesia",
+      "lokasi": "Kota Jakarta Timur",
+      "provinsi": "DKI Jakarta",
+      "kategori": "pendingin ruangan",
+      "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=inverter",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "resmi"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=inverter"
+   }
+  },
+  {
+   "id": "en_d529dc5c3b",
+   "isi": {
+    "tahun_berdiri": 2008,
+    "kantor_pusat": {
+     "kota": "Changshu",
+     "negara_iso2": "CN"
+    },
+    "kapasitas": [
+     {
+      "kutipan": "Jolywood menyatakan memiliki pabrik sel TOPCon 16 GW.",
+      "segmen": [
+       "sel"
+      ],
+      "nilai": 16,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "per 25 Des 2026",
+      "cakupan": "pabrik sel TOPCon",
+      "sumber_url": "https://www.jolywood.com/cn/aboutus.html",
+      "sumber_judul": "中来简介",
+      "sumber_penerbit": "Jolywood (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.jolywood.com/cn/history.html",
+    "kantor_pusat": "https://www.jolywood.com/cn/contact.html",
+    "kapasitas": "https://www.jolywood.com/cn/aboutus.html"
+   }
+  },
+  {
+   "id": "en_99f5618b71",
+   "isi": {
+    "tahun_berdiri": 1988
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.kehua.com/about-us.html"
+   }
+  },
+  {
+   "id": "en_20a770fd2c",
+   "isi": {
+    "tahun_berdiri": 1958,
+    "situs": "https://www.tzeco.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.tzeco.com/about-us/company-profile/",
+    "situs": "https://www.tzeco.com/"
+   }
+  },
+  {
+   "id": "en_0587ef8e42",
+   "isi": {
+    "tahun_berdiri": 2012,
+    "kantor_pusat": {
+     "kota": "Wuxi",
+     "negara_iso2": "CN"
+    },
+    "situs": "https://www.sunportpower.com/"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.sunportpower.com/",
+    "kantor_pusat": "https://www.sunportpower.com/",
+    "situs": "https://www.sunportpower.com/"
+   }
+  },
+  {
+   "id": "en_a2e9a0f561",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Changshu",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.talesun.com/contact.html"
+   }
+  },
+  {
+   "id": "en_d63cce32e4",
+   "isi": {
+    "tahun_berdiri": 1995,
+    "kantor_pusat": {
+     "kota": "Hyderabad",
+     "negara_iso2": "IN"
+    },
+    "situs": "https://premierenergies.com/",
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas produksi modul surya 11,1 GW menurut situs perusahaan.",
+      "segmen": [
+       "modul"
+      ],
+      "nilai": 11.1,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "per 25 Des 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://premierenergies.com/",
+      "sumber_judul": "Premier Energies | Integrated Solar & Clean Tech Manufacturing",
+      "sumber_penerbit": "Premier Energies (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     },
+     {
+      "kutipan": "Kapasitas produksi sel surya 10,6 GW menurut situs perusahaan.",
+      "segmen": [
+       "sel"
+      ],
+      "nilai": 10.6,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "per 25 Des 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://premierenergies.com/",
+      "sumber_judul": "Premier Energies | Integrated Solar & Clean Tech Manufacturing",
+      "sumber_penerbit": "Premier Energies (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.premierenergies.com/about-premier",
+    "kantor_pusat": "https://premierenergies.com/",
+    "situs": "https://premierenergies.com/",
+    "kapasitas": "https://premierenergies.com/"
+   }
+  },
+  {
+   "id": "en_367481c74e",
+   "isi": {
+    "kapasitas": [
+     {
+      "kutipan": "Basis produksi Orangeburg berkapasitas 1 GW.",
+      "segmen": [
+       "modul"
+      ],
+      "nilai": 1,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "per 25 Des 2026",
+      "cakupan": "pabrik Orangeburg, Amerika Serikat",
+      "sumber_url": "https://www.hounensolar.com/",
+      "sumber_judul": "Hounen Solar, Manufacturing in the USA",
+      "sumber_penerbit": "Hounen Solar (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://www.hounensolar.com/"
+   }
+  },
+  {
+   "id": "en_0efa719627",
+   "isi": {
+    "situs": "https://en.risen.com/"
+   },
+   "sumber": {
+    "situs": "https://en.risen.com/"
+   }
+  },
+  {
+   "id": "en_d260771935",
+   "isi": {
+    "mitra_indonesia": [
+     {
+      "kutipan": "The Term Sheet was signed in collaboration with prominent entities, including PT Adaro Clean Energy Indonesia, Pacific Medco Solar Energy Pte. Ltd., and PT Energi Baru TBS.",
+      "badan_usaha": [
+       "PT Adaro Clean Energy Indonesia",
+       "Pacific Medco Solar Energy Pte. Ltd.",
+       "PT Energi Baru TBS"
+      ],
+      "peran": "mitra term sheet pasokan modul surya kandungan lokal (OEM)",
+      "sejak": "2024",
+      "sumber_url": "https://www.seraphim-energy.com/news/262",
+      "sumber_judul": "Supply Local Content PV Modules for Indonesia-Singapore Green Corridor Project",
+      "sumber_penerbit": "Seraphim (situs resmi)",
+      "tanggal_terbit": "2024-09-06",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "mitra_indonesia": "https://www.seraphim-energy.com/news/262"
+   }
+  },
+  {
+   "id": "en_4724b6068e",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Suqian",
+     "negara_iso2": "CN"
+    },
+    "pabrik_indonesia": [
+     {
+      "kutipan": "New production sites in China and Indonesia are planned to expand our capacity.",
+      "sumber_url": "https://www.znshinesolar.com/aboutus.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.znshinesolar.com/contact-us.html",
+    "pabrik_indonesia": "https://www.znshinesolar.com/aboutus.html"
+   }
+  }
+ ]
+}

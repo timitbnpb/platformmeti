@@ -27,6 +27,16 @@ export const ubinKepala = (panel, items) => {
   if (kh) khSisi(kh, { ubin: items.map((u) => ({ ...u, nilai: typeof u.nilai === "number" ? angka(u.nilai) : u.nilai })) });
 };
 
+/** Aksi merusak satu tombol: klik pertama mengganti isinya jadi "Yakin?", klik kedua dalam 4 detik baru true. */
+export function yakin(b) {
+  if (b.dataset.yakin) return true;
+  const isi = [...b.childNodes];
+  b.dataset.yakin = "1";
+  b.textContent = t("kam.yakin");
+  setTimeout(() => { if (b.isConnected) { delete b.dataset.yakin; b.replaceChildren(...isi); } }, 4000);
+  return false;
+}
+
 /** Galat 503 fitur_belum_aktif tampil sebagai keadaan rapi, bukan alarm. */
 export const keadaan = (kode) => (kode === "fitur_belum_aktif"
   ? `<div class="jm-kosong" role="status">${ikon("kunci", 32)}<p><strong>${esc(t("adm.belum_aktif"))}</strong></p><p class="jm-bantu">${esc(t("adm.belum_aktif.d"))}</p></div>`

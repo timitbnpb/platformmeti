@@ -1,0 +1,1418 @@
+{
+ "id": "perkebunan-kehutanan",
+ "nama": {
+  "id": "Perkebunan dan kehutanan",
+  "en": "Plantations and forestry"
+ },
+ "lead": {
+  "id": "Kebun dan pabrik olahannya butuh uap, listrik, dan panas pengering, sekaligus menghasilkan limbah cair, cangkang, tandan kosong, ampas tebu, dan kayu. Limbah itu dan sinar matahari bisa memenuhi sebagian kebutuhan tersebut, asalkan tidak dengan membuka hutan alam.",
+  "en": "Estates and their mills need steam, power and drying heat, while producing effluent, shells, empty bunches, bagasse and wood. These residues and sunlight can meet part of that demand, provided natural forest is not cleared."
+ },
+ "angka": [
+  {
+   "label": {
+    "id": "Luas kebun kelapa sawit",
+    "en": "Oil palm planted area"
+   },
+   "nilai": 16.83,
+   "satuan": {
+    "id": "juta hektare",
+    "en": "million hectares"
+   },
+   "tahun": 2022,
+   "lingkup": "Indonesia",
+   "sumber": "s1"
+  },
+  {
+   "label": {
+    "id": "Kapasitas listrik terpasang dari limbah padat sawit",
+    "en": "Installed power capacity from solid palm waste"
+   },
+   "nilai": 976.6,
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s2"
+  },
+  {
+   "label": {
+    "id": "Kapasitas listrik terpasang dari ampas tebu",
+    "en": "Installed power capacity from sugarcane bagasse"
+   },
+   "nilai": 221,
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s2"
+  },
+  {
+   "label": {
+    "id": "Kapasitas listrik terpasang dari limbah cair sawit",
+    "en": "Installed power capacity from palm mill effluent"
+   },
+   "nilai": 97.8,
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s2"
+  },
+  {
+   "label": {
+    "id": "Biomassa untuk campuran bahan bakar PLTU",
+    "en": "Biomass co-fired in coal plants"
+   },
+   "nilai": 1.62,
+   "satuan": {
+    "id": "juta ton",
+    "en": "million tonnes"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s3"
+  },
+  {
+   "label": {
+    "id": "Target biomassa campuran PLTU pada tahun yang sama",
+    "en": "Co-firing biomass target for the same year"
+   },
+   "nilai": 2.83,
+   "satuan": {
+    "id": "juta ton",
+    "en": "million tonnes"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s3"
+  },
+  {
+   "label": {
+    "id": "Ampas tebu yang dihasilkan PT Sinergi Gula Nusantara",
+    "en": "Bagasse produced by PT Sinergi Gula Nusantara"
+   },
+   "nilai": 2445340,
+   "satuan": {
+    "id": "ton",
+    "en": "tonnes"
+   },
+   "tahun": 2024,
+   "lingkup": "Indonesia",
+   "sumber": "s4"
+  }
+ ],
+ "rantai": [
+  {
+   "tahap": "kebutuhan",
+   "isi": {
+    "id": "Pabrik sawit dan gula butuh uap dan listrik; kakao, kopi, teh, dan kopra butuh panas pengering; pabrik terpencil sering memakai solar.",
+    "en": "Palm and sugar mills need steam and power; cocoa, coffee, tea and copra need drying heat; remote mills often burn diesel."
+   },
+   "pelaku": {
+    "id": "Pabrik, kelompok tani",
+    "en": "Mills, farmer groups"
+   },
+   "sumber": [
+    "s8",
+    "s14"
+   ]
+  },
+  {
+   "tahap": "sumber_daya",
+   "isi": {
+    "id": "Limbah cair dan padat sawit, ampas tebu, serbuk dan serpih kayu, tempurung kelapa, tanaman energi, dan sinar matahari.",
+    "en": "Palm effluent and solids, bagasse, sawdust and wood chips, coconut shell, energy crops and sunlight."
+   },
+   "pelaku": {
+    "id": "Perkebunan, petani, pemegang izin hutan",
+    "en": "Estates, smallholders, forest concession holders"
+   },
+   "sumber": [
+    "s6",
+    "s16"
+   ]
+  },
+  {
+   "tahap": "teknologi",
+   "isi": {
+    "id": "Kolam tertutup atau tangki digester, mesin gas, ketel biomassa, pembakar pelet, dan rumah pengering surya.",
+    "en": "Covered lagoons or tank digesters, gas engines, biomass boilers, pellet burners and solar dryer houses."
+   },
+   "pelaku": {
+    "id": "Pabrikan alat, perguruan tinggi, lembaga riset",
+    "en": "Equipment makers, universities, research bodies"
+   },
+   "sumber": [
+    "s5",
+    "s11",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "tahap": "pemasok",
+   "isi": {
+    "id": "Pengembang pembangkit, pengumpul biomassa, pembuat pelet, dan bengkel pembuat pengering.",
+    "en": "Power developers, biomass aggregators, pellet makers and dryer workshops."
+   },
+   "pelaku": {
+    "id": "Pengembang swasta, PLN EPI, produsen biomassa",
+    "en": "Private developers, PLN EPI, biomass producers"
+   },
+   "sumber": [
+    "s3",
+    "s18"
+   ]
+  },
+  {
+   "tahap": "pembiayaan",
+   "isi": {
+    "id": "Modal perusahaan, kontrak jual listrik jangka panjang, hibah untuk kelompok, dan nilai karbon.",
+    "en": "Company capital, long-term power contracts, grants for groups and carbon value."
+   },
+   "pelaku": {
+    "id": "Perusahaan, PLN, donor, pemerintah",
+    "en": "Companies, PLN, donors, government"
+   },
+   "sumber": [
+    "s8",
+    "s14"
+   ]
+  },
+  {
+   "tahap": "pemasangan",
+   "isi": {
+    "id": "Analisis limbah cair, desain dan pembangunan digester, mesin, dan sambungan; untuk kelompok tani, rangka kayu atau baja ringan dibuat di tempat.",
+    "en": "Effluent analysis, design and build of digester, engine and grid link; for farmer groups, timber or light steel frames built on site."
+   },
+   "pelaku": {
+    "id": "Kontraktor, tukang setempat",
+    "en": "Contractors, local builders"
+   },
+   "sumber": [
+    "s5",
+    "s11"
+   ]
+  },
+  {
+   "tahap": "operasi",
+   "isi": {
+    "id": "Pasokan bahan bakar harus tetap, gas dibersihkan sebelum masuk mesin, dan alat dirawat. Pembangkit bambu di Mentawai berhenti saat pasokan dan mesin bermasalah.",
+    "en": "Fuel supply must be steady, gas cleaned before the engine and equipment maintained. The Mentawai bamboo plants stopped when supply and machines failed."
+   },
+   "pelaku": {
+    "id": "Operator pabrik, BUMDes, kelompok",
+    "en": "Mill operators, village enterprises, groups"
+   },
+   "sumber": [
+    "s9",
+    "s19"
+   ]
+  },
+  {
+   "tahap": "hasil",
+   "isi": {
+    "id": "Listrik dan uap, biometana, pupuk dari ampas digester, komoditas kering bermutu, dan emisi metana yang berkurang.",
+    "en": "Power and steam, biomethane, digestate fertiliser, well-dried commodities and lower methane emissions."
+   },
+   "pelaku": {
+    "id": "Pabrik, petani",
+    "en": "Mills, farmers"
+   },
+   "sumber": [
+    "s9",
+    "s11"
+   ]
+  },
+  {
+   "tahap": "akhir_pakai",
+   "isi": {
+    "id": "Pabrik sendiri, rumah warga lewat PLN, PLTU yang mencampur biomassa, pembeli ekspor, dan pembeli kopi atau kakao.",
+    "en": "The mill itself, households via PLN, co-firing coal plants, export buyers and coffee or cocoa buyers."
+   },
+   "pelaku": {
+    "id": "PLN, industri, pembeli komoditas",
+    "en": "PLN, industry, commodity buyers"
+   },
+   "sumber": [
+    "s8",
+    "s18",
+    "s11"
+   ]
+  }
+ ],
+ "penerapan": [
+  {
+   "id": "pome-pltbg",
+   "nama": {
+    "id": "Listrik dari biogas limbah cair sawit",
+    "en": "Power from palm oil mill effluent biogas"
+   },
+   "kegiatan": {
+    "id": "Pabrik kelapa sawit",
+    "en": "Palm oil mills"
+   },
+   "teknologi": [
+    "bioenergi"
+   ],
+   "cara_kerja": {
+    "id": "Limbah cair masuk kolam tertutup atau tangki; metana ditangkap, dibersihkan, lalu menggerakkan mesin gas.",
+    "en": "Effluent goes into a covered lagoon or tank; methane is captured, cleaned and drives a gas engine."
+   },
+   "skala": {
+    "id": "Pabrik 45 ton tandan segar per jam berpotensi sekitar 1,6 MW.",
+    "en": "A 45 tonne per hour mill has about 1.6 MW of potential."
+   },
+   "biaya": {
+    "id": "Kolam tertutup sekitar USD1,5 sampai 3 juta per MW; tangki USD2,5 sampai 3,5 juta per MW.",
+    "en": "Covered lagoons about USD 1.5 to 3 million per MW; tanks USD 2.5 to 3.5 million per MW."
+   },
+   "manfaat": {
+    "id": "Mengganti solar, bisa dijual ke PLN, dan menekan metana kolam terbuka.",
+    "en": "Replaces diesel, can be sold to PLN and cuts open-pond methane."
+   },
+   "cocok_bila": {
+    "id": "Pabrik beroperasi stabil dan ada pemakai atau pembeli listrik.",
+    "en": "The mill runs steadily and there is a user or buyer for power."
+   },
+   "hindari_bila": {
+    "id": "Pasokan tandan buah tidak menentu atau tidak ada pemakai listrik.",
+    "en": "Fruit supply is erratic or there is no power offtaker."
+   },
+   "perawatan": {
+    "id": "Pantau mutu limbah, buang lumpur, rawat penyaring H2S dan mesin gas, bakar gas berlebih di suar. Metana mudah meledak dan H2S mematikan: pasang detektor gas dan jangan masuk ruang tertutup tanpa prosedur.",
+    "en": "Monitor effluent quality, remove sludge, service the H2S scrubber and gas engine and flare surplus gas. Methane is explosive and H2S is deadly: fit gas detectors and never enter confined spaces without a procedure."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s5",
+    "s9"
+   ]
+  },
+  {
+   "id": "pome-biocng",
+   "nama": {
+    "id": "Biometana tabung dari limbah cair sawit",
+    "en": "Bottled biomethane from mill effluent"
+   },
+   "kegiatan": {
+    "id": "Pabrik sawit yang jauh dari jaringan listrik",
+    "en": "Palm mills far from the grid"
+   },
+   "teknologi": [
+    "bioenergi"
+   ],
+   "cara_kerja": {
+    "id": "Biogas dimurnikan dan dimampatkan lalu diangkut ke industri pemakai.",
+    "en": "Biogas is upgraded, compressed and trucked to industrial users."
+   },
+   "skala": {
+    "id": "Skala industri. Pabrik komersial di Langkat, Sumatera Utara (2024) menghasilkan sekitar 15.500 meter kubik biometana per hari.",
+    "en": "Industrial scale. A commercial plant in Langkat, North Sumatra (2024) produces about 15,500 cubic metres of biomethane a day."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Memberi nilai pada gas saat listrik tidak bisa disalurkan.",
+    "en": "Gives the gas value where power cannot be exported."
+   },
+   "cocok_bila": {
+    "id": "Ada pembeli gas dalam jarak angkut yang wajar.",
+    "en": "There is a gas buyer within sensible haul distance."
+   },
+   "hindari_bila": {
+    "id": "Tidak ada pembeli tetap atau jalan angkut buruk.",
+    "en": "No firm buyer or poor roads."
+   },
+   "perawatan": {
+    "id": "Butuh operator terlatih untuk pemurnian dan tabung bertekanan.",
+    "en": "Needs trained operators for upgrading and pressure vessels."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s6"
+   ]
+  },
+  {
+   "id": "sawit-padat-boiler",
+   "nama": {
+    "id": "Cangkang dan serat sawit untuk uap dan listrik pabrik",
+    "en": "Shell and fibre for mill steam and power"
+   },
+   "kegiatan": {
+    "id": "Pabrik kelapa sawit",
+    "en": "Palm oil mills"
+   },
+   "teknologi": [
+    "biomassa-sampah",
+    "bioenergi"
+   ],
+   "cara_kerja": {
+    "id": "Cangkang dan serat dibakar di ketel; uapnya untuk proses dan turbin listrik.",
+    "en": "Shell and fibre are burned in a boiler for process steam and a turbine."
+   },
+   "skala": {
+    "id": "Seukuran pabrik; total nasional dari limbah padat sawit 976,6 MW.",
+    "en": "Sized to the mill; national solid palm residue capacity is 976.6 MW."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Pabrik memenuhi energinya dari limbah sendiri.",
+    "en": "The mill meets its energy from its own residue."
+   },
+   "cocok_bila": {
+    "id": "Pabrik baru atau peremajaan ketel.",
+    "en": "New mills or boiler replacement."
+   },
+   "hindari_bila": {
+    "id": "Ketel tua boros dan emisi asap tidak terkendali.",
+    "en": "Old boilers are wasteful and smoke is uncontrolled."
+   },
+   "perawatan": {
+    "id": "Bersihkan abu, periksa tekanan, katup pengaman, dan pipa ketel oleh operator bersertifikat, kendalikan debu.",
+    "en": "Clear ash, have certified operators check pressure, safety valves and boiler tubes, and control dust."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s2",
+    "s18"
+   ]
+  },
+  {
+   "id": "cofiring",
+   "nama": {
+    "id": "Pasokan biomassa untuk campuran bahan bakar PLTU",
+    "en": "Biomass supply for coal plant co-firing"
+   },
+   "kegiatan": {
+    "id": "Pemasok cangkang, serbuk, dan serpih kayu",
+    "en": "Suppliers of shell, sawdust and chips"
+   },
+   "teknologi": [
+    "biomassa-sampah"
+   ],
+   "cara_kerja": {
+    "id": "Biomassa dikumpulkan, dikeringkan, dicacah, lalu dicampur dengan batu bara di PLTU.",
+    "en": "Biomass is collected, dried, chipped and blended with coal."
+   },
+   "skala": {
+    "id": "Sekitar 2,2 juta ton pada 2025 di PLTU kelompok PLN.",
+    "en": "About 2.2 million tonnes in 2025 at PLN group plants."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Membuka pasar limbah kayu dan kebun tanpa membangun pembangkit baru.",
+    "en": "Creates a market for wood and estate residue without new plants."
+   },
+   "cocok_bila": {
+    "id": "Sumber limbah nyata, tertelusur, dan dekat PLTU.",
+    "en": "There is real, traceable residue close to the plant."
+   },
+   "hindari_bila": {
+    "id": "Pasokannya dari pembukaan hutan, atau harga beli di bawah biaya produksi.",
+    "en": "Supply would come from forest clearing, or the price is below production cost."
+   },
+   "perawatan": {
+    "id": "Jaga kadar air dan ukuran, catat asal bahan. Kendalikan debu dan suhu tumpukan agar tidak terbakar atau meledak.",
+    "en": "Control moisture and particle size and record origin. Manage dust and pile temperature to avoid fire or explosion."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s3",
+    "s18",
+    "s16"
+   ]
+  },
+  {
+   "id": "tankos",
+   "nama": {
+    "id": "Tandan kosong sebagai bahan bakar atau pelet",
+    "en": "Empty fruit bunches as fuel or pellets"
+   },
+   "kegiatan": {
+    "id": "Pabrik sawit dan PLTU terdekat",
+    "en": "Palm mills and nearby coal plants"
+   },
+   "teknologi": [
+    "biomassa-sampah"
+   ],
+   "cara_kerja": {
+    "id": "Tandan kosong dicacah dan dikeringkan, lalu dipakai langsung atau dijadikan pelet.",
+    "en": "Bunches are shredded and dried, used directly or pelletised."
+   },
+   "skala": {
+    "id": "PLN EPI memakai tandan kosong untuk campuran bahan bakar di PLTU Sintang, Kalimantan Barat.",
+    "en": "PLN EPI uses empty bunches for co-firing at the Sintang coal plant in West Kalimantan."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Memanfaatkan sisa yang menumpuk di pabrik.",
+    "en": "Uses a residue that piles up at mills."
+   },
+   "cocok_bila": {
+    "id": "Ada pembeli dan pengolahan awal untuk menurunkan air dan garam.",
+    "en": "A buyer exists and pretreatment reduces water and salts."
+   },
+   "hindari_bila": {
+    "id": "Tandan dibutuhkan untuk mengembalikan hara ke kebun.",
+    "en": "Bunches are needed to return nutrients to the estate."
+   },
+   "perawatan": {
+    "id": "Rawat mesin pencacah dan pengering, hindari tumpukan basah.",
+    "en": "Maintain shredder and dryer, avoid wet stockpiles."
+   },
+   "kesiapan": "uji-coba",
+   "tepat_guna": false,
+   "sumber": [
+    "s3"
+   ]
+  },
+  {
+   "id": "bagas-kogenerasi",
+   "nama": {
+    "id": "Kogenerasi ampas tebu",
+    "en": "Bagasse cogeneration"
+   },
+   "kegiatan": {
+    "id": "Pabrik gula",
+    "en": "Sugar mills"
+   },
+   "teknologi": [
+    "bioenergi",
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Ampas dibakar untuk uap dan listrik pabrik; ketel dan mesin yang hemat memberi sisa listrik untuk dijual.",
+    "en": "Bagasse makes mill steam and power; efficient boilers and drives leave surplus power to sell."
+   },
+   "skala": {
+    "id": "Kapasitas nasional 221 MW.",
+    "en": "National capacity 221 MW."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Mengurangi listrik PLN dan solar pada musim giling.",
+    "en": "Cuts grid and diesel use in the crushing season."
+   },
+   "cocok_bila": {
+    "id": "Pabrik bersedia merombak ketel dan ada kontrak jual listrik.",
+    "en": "The mill will upgrade boilers and has a power sales contract."
+   },
+   "hindari_bila": {
+    "id": "Perlu listrik sepanjang tahun tanpa bahan bakar cadangan.",
+    "en": "Year-round power is needed without a backup fuel."
+   },
+   "perawatan": {
+    "id": "Simpan ampas kering agar tidak rusak atau terbakar; rawat ketel di luar musim giling.",
+    "en": "Store bagasse dry to avoid decay or fire; service boilers off-season."
+   },
+   "kesiapan": "lazim",
+   "tepat_guna": false,
+   "sumber": [
+    "s2",
+    "s4",
+    "s15"
+   ]
+  },
+  {
+   "id": "hutan-energi",
+   "nama": {
+    "id": "Hutan tanaman energi dengan syarat ketat",
+    "en": "Energy plantations under strict safeguards"
+   },
+   "kegiatan": {
+    "id": "Kehutanan",
+    "en": "Forestry"
+   },
+   "teknologi": [
+    "biomassa-sampah"
+   ],
+   "cara_kerja": {
+    "id": "Pohon cepat tumbuh ditanam dan dipanen bergilir untuk serpih atau pelet.",
+    "en": "Fast-growing trees are planted and harvested in rotation for chips or pellets."
+   },
+   "skala": {
+    "id": "Peta jalan memperkirakan 1,2 juta hektare memasok sekitar 35 persen kebutuhan campuran PLTU.",
+    "en": "The roadmap expects 1.2 million hectares to supply about 35 percent of co-firing demand."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Pasokan kayu terencana bila di lahan yang sudah terbuka.",
+    "en": "Planned wood supply if grown on already cleared land."
+   },
+   "cocok_bila": {
+    "id": "Lahan terdegradasi tanpa sengketa, asal kayu tertelusur, dan warga setuju.",
+    "en": "Degraded land without disputes, traceable wood and community consent."
+   },
+   "hindari_bila": {
+    "id": "Akan menggantikan hutan alam atau kebun warga.",
+    "en": "It would replace natural forest or community gardens."
+   },
+   "perawatan": {
+    "id": "Pemantauan tutupan lahan, rotasi panen, dan kesuburan tanah.",
+    "en": "Monitor land cover, harvest rotation and soil fertility."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s16"
+   ]
+  },
+  {
+   "id": "pltbm-bambu",
+   "nama": {
+    "id": "Pembangkit biomassa desa berbahan bambu",
+    "en": "Village bamboo biomass power plant"
+   },
+   "kegiatan": {
+    "id": "Listrik desa kepulauan",
+    "en": "Island village power"
+   },
+   "teknologi": [
+    "biomassa-sampah"
+   ],
+   "cara_kerja": {
+    "id": "Bambu dari kebun warga dibeli, dicacah, digas, lalu menggerakkan generator.",
+    "en": "Bamboo bought from residents is chipped, gasified and drives a generator."
+   },
+   "skala": {
+    "id": "Tiga unit di Siberut, total 700 kW.",
+    "en": "Three units on Siberut, 700 kW in total."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Di atas kertas mengganti diesel dan memberi pendapatan warga.",
+    "en": "On paper it replaces diesel and pays residents."
+   },
+   "cocok_bila": {
+    "id": "Kebun bahan bakar sudah berproduksi, operator dan suku cadang tersedia.",
+    "en": "Fuel gardens already produce and operators and spares exist."
+   },
+   "hindari_bila": {
+    "id": "Tanaman baru ditanam, lokasi terpencil tanpa teknisi.",
+    "en": "Crops are newly planted and the site is remote with no technician."
+   },
+   "perawatan": {
+    "id": "Butuh pasokan harian, pembersihan gas, dan perawatan mesin rutin. Gas hasil gasifikasi mengandung karbon monoksida beracun, jadi ruang mesin harus berventilasi.",
+    "en": "Needs daily feedstock, gas cleaning and routine engine service. Gasifier gas contains toxic carbon monoxide, so the engine room must be ventilated."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": false,
+   "sumber": [
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "rumah-pengering",
+   "nama": {
+    "id": "Rumah pengering surya kakao dan kopi",
+    "en": "Solar dryer house for cocoa and coffee"
+   },
+   "kegiatan": {
+    "id": "Pascapanen kakao dan kopi",
+    "en": "Cocoa and coffee post-harvest"
+   },
+   "teknologi": [
+    "surya"
+   ],
+   "cara_kerja": {
+    "id": "Rumah kaca sederhana menahan panas; kipas kecil dan lubang udara membuang uap air; biji dijemur di rak.",
+    "en": "A simple greenhouse traps heat; small fans and vents remove moisture; beans dry on racks."
+   },
+   "skala": {
+    "id": "Uji di Tabanan: kapasitas sekitar 300 kg.",
+    "en": "Tabanan trial: about 300 kg capacity."
+   },
+   "biaya": {
+    "id": "Sekitar Rp17 juta per unit.",
+    "en": "About IDR 17 million per unit."
+   },
+   "manfaat": {
+    "id": "Pada uji kecil (dua petani), kakao kering dalam 3 sampai 5 hari dan tenaga petani berkurang 75 persen; biji terlindung dari hujan.",
+    "en": "In a small trial (two farmers), cacao dried in 3 to 5 days and farmer effort fell 75 percent; beans were protected from rain."
+   },
+   "cocok_bila": {
+    "id": "Panen di musim hujan dan kelompok mau berbagi alat.",
+    "en": "Harvest falls in the rainy season and a group will share the unit."
+   },
+   "hindari_bila": {
+    "id": "Pembeli tidak membayar lebih untuk mutu dan lantai jemur sudah cukup.",
+    "en": "Buyers pay no quality premium and floor drying already suffices."
+   },
+   "perawatan": {
+    "id": "Ganti plastik atau atap yang kusam, bersihkan rak, periksa kipas.",
+    "en": "Replace clouded cover, clean racks, check fans."
+   },
+   "kesiapan": "ada-di-indonesia",
+   "tepat_guna": true,
+   "sumber": [
+    "s11"
+   ]
+  },
+  {
+   "id": "pengering-hibrida",
+   "nama": {
+    "id": "Pengering surya dengan tungku biomassa",
+    "en": "Solar dryer with biomass furnace"
+   },
+   "kegiatan": {
+    "id": "Kopi di daerah basah",
+    "en": "Coffee in wet areas"
+   },
+   "teknologi": [
+    "surya",
+    "biomassa-sampah"
+   ],
+   "cara_kerja": {
+    "id": "Panas matahari dibantu tungku saat hujan; panel surya menghidupkan kipas.",
+    "en": "Sun heat is backed by a furnace in rain; solar panels run fans."
+   },
+   "skala": {
+    "id": "Contoh Filipina: kapasitas 180 kg, ukuran 7,2 x 5,1 meter.",
+    "en": "Philippine example: 180 kg capacity, 7.2 by 5.1 metres."
+   },
+   "biaya": null,
+   "manfaat": {
+    "id": "Buah kopi kering 8 hari dibanding 14, kopi kupas 4 dibanding 7; pengembang melaporkan harga 15 sampai 40 persen lebih tinggi.",
+    "en": "Cherries dry in 8 days instead of 14 and pulped coffee in 4 instead of 7; developers report 15 to 40 percent higher price."
+   },
+   "cocok_bila": {
+    "id": "Sering hujan, tanpa jaringan listrik, ada bahan bakar limbah.",
+    "en": "Frequent rain, no grid and waste fuel on hand."
+   },
+   "hindari_bila": {
+    "id": "Kayu bakar harus diambil dari hutan.",
+    "en": "Firewood would have to come from forest."
+   },
+   "perawatan": {
+    "id": "Bersihkan tungku dan cerobong, cegah asap mengenai biji.",
+    "en": "Clean furnace and flue, keep smoke off the beans."
+   },
+   "kesiapan": "baru-di-luar",
+   "tepat_guna": true,
+   "sumber": [
+    "s12"
+   ]
+  },
+  {
+   "id": "pelet-teh",
+   "nama": {
+    "id": "Pembakar pelet kayu untuk pengering teh",
+    "en": "Wood pellet burner for tea drying"
+   },
+   "kegiatan": {
+    "id": "Pabrik teh",
+    "en": "Tea factories"
+   },
+   "teknologi": [
+    "biomassa-sampah",
+    "efisiensi"
+   ],
+   "cara_kerja": {
+    "id": "Pembakar pelet memasok udara panas ke mesin pengering, menggantikan pembakar elpiji.",
+    "en": "A pellet burner feeds hot air to the dryer, replacing an LPG burner."
+   },
+   "skala": {
+    "id": "Uji di Gambung pada pengering ball tea.",
+    "en": "Trial at Gambung on a ball tea dryer."
+   },
+   "biaya": {
+    "id": "Biaya pengeringan sekitar Rp2.860 per kg teh kering; kajian memperkirakan balik modal 2,39 tahun.",
+    "en": "Drying cost about IDR 2,860 per kg of dried tea; study estimates 2.39 year payback."
+   },
+   "manfaat": {
+    "id": "Sekitar 26 persen lebih murah daripada elpiji.",
+    "en": "About 26 percent cheaper than LPG."
+   },
+   "cocok_bila": {
+    "id": "Pabrik punya pemasok pelet tetap.",
+    "en": "The factory has a steady pellet supplier."
+   },
+   "hindari_bila": {
+    "id": "Harga pelet melonjak atau pasokan jauh.",
+    "en": "Pellet prices spike or supply is distant."
+   },
+   "perawatan": {
+    "id": "Buang abu, simpan pelet kering, setel udara dan laju umpan.",
+    "en": "Remove ash, keep pellets dry, tune air and feed rate."
+   },
+   "kesiapan": "uji-coba",
+   "tepat_guna": false,
+   "sumber": [
+    "s13"
+   ]
+  }
+ ],
+ "kasus": [
+  {
+   "id": "sukadamai",
+   "nama": {
+    "id": "PLTBg Sukadamai",
+    "en": "Sukadamai biogas plant"
+   },
+   "lokasi": {
+    "id": "Kalimantan Selatan",
+    "en": "South Kalimantan"
+   },
+   "provinsi": "Kalimantan Selatan",
+   "negara": "id",
+   "tahun": 2020,
+   "kapasitas": {
+    "id": "2,4 MW",
+    "en": "2.4 MW"
+   },
+   "hasil": {
+    "id": "Seluruh listrik dijual ke PLN dengan kontrak 30 tahun; produksi sekitar 84 persen kapasitas mengikuti permintaan.",
+    "en": "All power is sold to PLN under a 30 year contract; output about 84 percent of capacity, following demand."
+   },
+   "pelajaran": {
+    "id": "Pembeli listrik menentukan seberapa penuh pembangkit dipakai.",
+    "en": "The offtaker determines how fully the plant is used."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s8"
+   ]
+  },
+  {
+   "id": "skm",
+   "nama": {
+    "id": "Biogas limbah cair PT Sukses Karya Mandiri",
+    "en": "Mill effluent biogas at PT Sukses Karya Mandiri"
+   },
+   "lokasi": {
+    "id": "Kalimantan Tengah",
+    "en": "Central Kalimantan"
+   },
+   "provinsi": "Kalimantan Tengah",
+   "negara": "id",
+   "tahun": 2025,
+   "kapasitas": {
+    "id": "2 MW, terpakai sekitar 1,6 MW",
+    "en": "2 MW, about 1.6 MW used"
+   },
+   "hasil": {
+    "id": "Listrik memasok pabrik inti sawit, setara 160 liter solar per jam; air olahan dipakai sebagai pupuk di kebun.",
+    "en": "Power supplies the kernel plant, equal to 160 litres of diesel an hour; treated effluent fertilises the estate."
+   },
+   "pelajaran": {
+    "id": "Pemakaian sendiri memberi penghematan tanpa menunggu pembeli luar.",
+    "en": "Own use saves money without waiting for an outside buyer."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s9"
+   ]
+  },
+  {
+   "id": "sgn",
+   "nama": {
+    "id": "Ampas tebu pabrik gula PT Sinergi Gula Nusantara",
+    "en": "Bagasse use at PT Sinergi Gula Nusantara mills"
+   },
+   "lokasi": {
+    "id": "Beberapa pabrik gula",
+    "en": "Several sugar mills"
+   },
+   "provinsi": null,
+   "negara": "id",
+   "tahun": 2024,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Listrik dari biomassa 986.828 GJ dari total 1.200.885 GJ pemakaian energi yang dilaporkan.",
+    "en": "Biomass power 986,828 GJ out of 1,200,885 GJ reported energy use."
+   },
+   "pelajaran": {
+    "id": "Ukur energi per pabrik; konsumsi ampas bisa dihemat lewat efisiensi.",
+    "en": "Meter energy per mill; efficiency can reduce bagasse burned."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s4"
+   ]
+  },
+  {
+   "id": "gambung",
+   "nama": {
+    "id": "Pembakar pelet pengering teh di PPTK Gambung",
+    "en": "Pellet burner for tea drying at the Gambung tea research centre"
+   },
+   "lokasi": {
+    "id": "Gambung, Jawa Barat",
+    "en": "Gambung, West Java"
+   },
+   "provinsi": "Jawa Barat",
+   "negara": "id",
+   "tahun": 2024,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Biaya pengeringan sekitar 26 persen lebih murah daripada elpiji dalam kajian.",
+    "en": "Drying cost about 26 percent below LPG in the study."
+   },
+   "pelajaran": {
+    "id": "Hitung dengan harga pelet setempat; sisi ekonominya bergantung volume teh.",
+    "en": "Recalculate with local pellet prices; economics depend on tea volume."
+   },
+   "status": "selesai-uji",
+   "proyek_id": null,
+   "sumber": [
+    "s13"
+   ]
+  },
+  {
+   "id": "tabanan",
+   "nama": {
+    "id": "Uji rumah pengering surya kakao dan kopi",
+    "en": "Solar dryer house trial for cocoa and coffee"
+   },
+   "lokasi": {
+    "id": "Desa Sanda, Tabanan",
+    "en": "Sanda village, Tabanan"
+   },
+   "provinsi": "Bali",
+   "negara": "id",
+   "tahun": 2020,
+   "kapasitas": {
+    "id": "Sekitar 300 kg",
+    "en": "About 300 kg"
+   },
+   "hasil": {
+    "id": "Kakao lebih cepat kering; untuk kopi proses alami lamanya sama dengan jemur lantai, sedangkan proses madu 8 hari.",
+    "en": "Cocoa dried faster; natural-process coffee took as long as floor drying, honey process took 8 days."
+   },
+   "pelajaran": {
+    "id": "Manfaat bergantung komoditas dan cara olah; uji dulu sebelum memperbanyak.",
+    "en": "Gains depend on crop and processing method; test before scaling."
+   },
+   "status": "selesai-uji",
+   "proyek_id": null,
+   "sumber": [
+    "s11"
+   ]
+  },
+  {
+   "id": "mentawai",
+   "nama": {
+    "id": "PLTBm bambu Siberut",
+    "en": "Siberut bamboo biomass plants"
+   },
+   "lokasi": {
+    "id": "Siberut, Kepulauan Mentawai",
+    "en": "Siberut, Mentawai Islands"
+   },
+   "provinsi": "Sumatera Barat",
+   "negara": "id",
+   "tahun": 2019,
+   "kapasitas": {
+    "id": "3 unit, 700 kW",
+    "en": "3 units, 700 kW"
+   },
+   "hasil": {
+    "id": "Hanya beroperasi sekitar enam bulan, lalu terbengkalai karena pasokan kurang dan mesin rusak.",
+    "en": "Ran about six months, then abandoned due to fuel shortage and engine failures."
+   },
+   "pelajaran": {
+    "id": "Kebun bahan bakar, operator, dan suku cadang harus siap sebelum pembangkit diresmikan.",
+    "en": "Fuel supply, operators and spares must be ready before commissioning."
+   },
+   "status": "berhenti",
+   "proyek_id": null,
+   "sumber": [
+    "s19",
+    "s20"
+   ]
+  },
+  {
+   "id": "mauritius",
+   "nama": {
+    "id": "Listrik ampas tebu Mauritius",
+    "en": "Bagasse power in Mauritius"
+   },
+   "lokasi": {
+    "id": "Mauritius",
+    "en": "Mauritius"
+   },
+   "provinsi": null,
+   "negara": "mu",
+   "tahun": 2024,
+   "kapasitas": null,
+   "hasil": {
+    "id": "Produsen swasta dari industri tebu memakai ampas pada musim giling Juni sampai November dan batu bara impor di luar musim.",
+    "en": "Private sugar-industry producers burn bagasse in the June to November season and imported coal outside it."
+   },
+   "pelajaran": {
+    "id": "Rencanakan bahan bakar pengganti terbarukan untuk luar musim.",
+    "en": "Plan a renewable off-season fuel."
+   },
+   "status": "berjalan",
+   "proyek_id": null,
+   "sumber": [
+    "s15"
+   ]
+  },
+  {
+   "id": "filipina",
+   "nama": {
+    "id": "Pengering surya dan tungku biomassa untuk petani kopi",
+    "en": "Solar and biomass dryers for coffee farmers"
+   },
+   "lokasi": {
+    "id": "Filipina",
+    "en": "Philippines"
+   },
+   "provinsi": null,
+   "negara": "ph",
+   "tahun": 2019,
+   "kapasitas": {
+    "id": "180 kg per unit",
+    "en": "180 kg per unit"
+   },
+   "hasil": {
+    "id": "Tiga unit dikelola koperasi di komunitas kopi.",
+    "en": "Three units run by cooperatives in coffee communities."
+   },
+   "pelajaran": {
+    "id": "Pengelolaan koperasi membagi biaya dan perawatan.",
+    "en": "Cooperative management shares cost and upkeep."
+   },
+   "status": "tidak-diketahui",
+   "proyek_id": null,
+   "sumber": [
+    "s12"
+   ]
+  }
+ ],
+ "potensi": [
+  {
+   "nama": {
+    "id": "Potensi listrik dari limbah cair sawit",
+    "en": "Power potential from mill effluent"
+   },
+   "nilai": 1280,
+   "satuan": {
+    "id": "MW",
+    "en": "MW"
+   },
+   "dasar": {
+    "id": "Buku panduan: kapasitas pabrik 34.280 ton tandan segar per jam, 0,7 meter kubik limbah per ton, 20 jam per hari, kadar COD 55.000 mg per liter. Data kapasitas pabrik sudah lama.",
+    "en": "Handbook: 34,280 tonnes of fruit per hour of mill capacity, 0.7 cubic metres of effluent per tonne, 20 hours a day, COD 55,000 mg per litre. Mill capacity data is dated."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "s5"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ketersediaan cangkang sawit",
+    "en": "Palm kernel shell availability"
+   },
+   "nilai": 14,
+   "satuan": {
+    "id": "juta ton per tahun",
+    "en": "million tonnes a year"
+   },
+   "dasar": {
+    "id": "Perkiraan asosiasi produsen; sebagian sudah diekspor atau dipakai pabrik sehingga tidak semuanya bebas.",
+    "en": "Producer association estimate; part is already exported or used by mills."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "s18"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Target biomassa campuran PLTU 2030",
+    "en": "Co-firing biomass target for 2030"
+   },
+   "nilai": 8.91,
+   "satuan": {
+    "id": "juta ton per tahun",
+    "en": "million tonnes a year"
+   },
+   "dasar": {
+    "id": "Target nasional yang dirangkum dalam kajian; capaian 2024 baru 1,62 juta ton.",
+    "en": "National target as compiled in a study; 2024 achievement was 1.62 million tonnes."
+   },
+   "bukti": "kajian",
+   "sumber": [
+    "s16",
+    "s3"
+   ]
+  }
+ ],
+ "model_usaha": [
+  {
+   "nama": {
+    "id": "Jual listrik biogas ke PLN",
+    "en": "Sell biogas power to PLN"
+   },
+   "isi": {
+    "id": "Pengembang membangun PLTBg di pabrik dan menjual listrik lewat kontrak jangka panjang.",
+    "en": "A developer builds at the mill and sells power on a long contract."
+   },
+   "contoh": {
+    "id": "PLTBg Sukadamai.",
+    "en": "Sukadamai plant."
+   },
+   "sumber": [
+    "s8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pakai sendiri pengganti solar",
+    "en": "Own use to replace diesel"
+   },
+   "isi": {
+    "id": "Pabrik memakai listrik biogas untuk unit olahannya sendiri.",
+    "en": "The mill uses biogas power in its own units."
+   },
+   "contoh": {
+    "id": "PT Sukses Karya Mandiri.",
+    "en": "PT Sukses Karya Mandiri."
+   },
+   "sumber": [
+    "s9"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pemasok biomassa",
+    "en": "Biomass supplier"
+   },
+   "isi": {
+    "id": "Kumpulkan dan olah cangkang, serbuk, atau serpih lalu jual ke PLTU, industri, atau ekspor. Untuk pelet kayu, sebagian besar penjualan saat ini lewat ekspor.",
+    "en": "Collect and process shells, sawdust or chips and sell to coal plants, industry or export. For wood pellets, most sales currently go to export."
+   },
+   "contoh": null,
+   "sumber": [
+    "s18"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pengering milik koperasi",
+    "en": "Cooperative dryer"
+   },
+   "isi": {
+    "id": "Koperasi memiliki pengering dan anggota membayar jasa atau menjual biji lewat koperasi.",
+    "en": "The cooperative owns the dryer and members pay a fee or sell through it."
+   },
+   "contoh": {
+    "id": "Komunitas kopi di Filipina.",
+    "en": "Coffee communities in the Philippines."
+   },
+   "sumber": [
+    "s12"
+   ]
+  }
+ ],
+ "regulasi": [
+  {
+   "id": "permen-esdm-3-2026",
+   "guna": {
+    "id": "Sertifikasi ISPO untuk usaha bioenergi sawit, termasuk penelusuran asal bahan baku.",
+    "en": "ISPO certification for palm bioenergy businesses, including feedstock traceability."
+   }
+  },
+  {
+   "id": "permen-esdm-12-2023",
+   "guna": {
+    "id": "Aturan pemakaian biomassa sebagai campuran batu bara di PLTU.",
+    "en": "Rules for biomass co-firing in coal plants."
+   }
+  },
+  {
+   "id": "permen-esdm-5-2025",
+   "guna": {
+    "id": "Pedoman kontrak jual listrik energi terbarukan ke PLN.",
+    "en": "Guidance for renewable power purchase agreements with PLN."
+   }
+  },
+  {
+   "id": "perpres-112-2022",
+   "guna": {
+    "id": "Kerangka percepatan pembangkit listrik energi terbarukan.",
+    "en": "Framework for accelerating renewable power."
+   }
+  },
+  {
+   "id": "perpres-40-2023",
+   "guna": {
+    "id": "Swasembada gula dan bioetanol tebu, terkait perluasan dan pemanfaatan industri tebu.",
+    "en": "Sugar self-sufficiency and cane bioethanol."
+   }
+  },
+  {
+   "id": "permen-klhk-6-2026",
+   "guna": {
+    "id": "Offset karbon kehutanan bagi pemegang izin, perhutanan sosial, dan masyarakat adat.",
+    "en": "Forestry carbon offsets for permit holders, social forestry and customary communities."
+   }
+  },
+  {
+   "id": "perpres-110-2025",
+   "guna": {
+    "id": "Kerangka nilai ekonomi karbon untuk proyek penangkapan metana.",
+    "en": "Carbon pricing framework for methane capture projects."
+   }
+  },
+  {
+   "id": "perda-b58669-76-2017",
+   "guna": {
+    "id": "Contoh daerah (Tanah Laut) yang menugasi perusahaan daerah mengelola PLTBg limbah cair sawit.",
+    "en": "A local example (Tanah Laut) assigning a regional company to run a mill effluent biogas plant."
+   }
+  }
+ ],
+ "hambatan": [
+  {
+   "masalah": {
+    "id": "Harga beli biomassa untuk PLTU dinilai di bawah biaya produksi.",
+    "en": "The biomass price paid for co-firing is seen as below production cost."
+   },
+   "jalan_keluar": {
+    "id": "Kontrak harga yang mencerminkan biaya angkut dan olah, mulai dari pemasok dekat.",
+    "en": "Contract prices that reflect haul and processing cost, starting with nearby suppliers."
+   },
+   "sumber": [
+    "s18"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Modal awal dan keahlian teknis penangkapan metana tinggi.",
+    "en": "Methane capture needs high capital and technical skill."
+   },
+   "jalan_keluar": {
+    "id": "Pengembang pihak ketiga, pelatihan operator, pendapatan karbon.",
+    "en": "Third-party developers, operator training and carbon revenue."
+   },
+   "sumber": [
+    "s6",
+    "s5"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Perluasan hutan tanaman energi berisiko menggunduli hutan alam.",
+    "en": "Energy plantation expansion risks clearing natural forest."
+   },
+   "jalan_keluar": {
+    "id": "Utamakan limbah, larang konversi hutan alam, buka peta konsesi dan asal kayu, minta persetujuan warga.",
+    "en": "Prioritise residues, bar natural forest conversion, publish concessions and wood origin, and seek consent."
+   },
+   "sumber": [
+    "s16"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Pembangkit desa berhenti karena bahan bakar dan mesin.",
+    "en": "Village plants stop over fuel and machines."
+   },
+   "jalan_keluar": {
+    "id": "Buktikan pasokan setahun lebih dulu dan siapkan dana perawatan.",
+    "en": "Prove a year of supply first and set aside maintenance money."
+   },
+   "sumber": [
+    "s19"
+   ]
+  },
+  {
+   "masalah": {
+    "id": "Bahan bakar limbah tebu hanya ada saat musim giling.",
+    "en": "Bagasse is only available in the crushing season."
+   },
+   "jalan_keluar": {
+    "id": "Simpan ampas, naikkan efisiensi, dan siapkan biomassa pengganti.",
+    "en": "Store bagasse, raise efficiency and line up substitute biomass."
+   },
+   "sumber": [
+    "s15"
+   ]
+  }
+ ],
+ "langkah": [
+  {
+   "siapa": {
+    "id": "Pabrik atau kelompok tani",
+    "en": "Mill or farmer group"
+   },
+   "isi": {
+    "id": "Ukur limbah, kebutuhan panas dan listrik per bulan, dan biaya bahan bakar sekarang.",
+    "en": "Measure residue, monthly heat and power demand and current fuel cost."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pemilik usaha",
+    "en": "Business owner"
+   },
+   "isi": {
+    "id": "Dahulukan pemakaian sendiri dan efisiensi sebelum menjual listrik atau bahan bakar.",
+    "en": "Put own use and efficiency ahead of selling power or fuel."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Koperasi dan dinas perkebunan",
+    "en": "Cooperative and estate office"
+   },
+   "isi": {
+    "id": "Uji satu unit pengering selama satu musim, catat mutu dan harga jual, baru perbanyak.",
+    "en": "Trial one dryer for a season, record quality and price, then scale."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pengembang",
+    "en": "Developer"
+   },
+   "isi": {
+    "id": "Amankan pembeli listrik atau gas dan izin sambungan sebelum memesan mesin.",
+    "en": "Secure an offtaker and grid permit before ordering engines."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pemerintah daerah",
+    "en": "Local government"
+   },
+   "isi": {
+    "id": "Pastikan asal biomassa tertelusur dan tidak dari pembukaan hutan alam.",
+    "en": "Ensure biomass origin is traceable and not from natural forest clearing."
+   }
+  },
+  {
+   "siapa": {
+    "id": "Pengelola",
+    "en": "Operator"
+   },
+   "isi": {
+    "id": "Siapkan operator, suku cadang, dan tabungan perawatan sejak awal.",
+    "en": "Arrange operators, spares and a maintenance fund from day one."
+   }
+  }
+ ],
+ "sumber": {
+  "s1": {
+   "judul": "Outlook Komoditas Perkebunan Kelapa Sawit 2024",
+   "penerbit": "Kementerian Pertanian",
+   "tahun": 2024,
+   "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/OUTLOOK_KELAPA_SAWIT_2024_FINAL.pdf"
+  },
+  "s2": {
+   "judul": "94% Pembangkit Listrik Bioenergi Berada di Luar Jaringan",
+   "penerbit": "Katadata",
+   "tahun": 2024,
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/67580922e08da/94-pembangkit-listrik-bioenergi-berada-di-luar-jaringan/"
+  },
+  "s3": {
+   "judul": "PLN Akui Realisasi Pemanfaatan Biomassa Masih di Bawah Target",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "url": "https://ekonomi.republika.co.id/berita/t8wbqq416/pln-akui-realisasi-pemanfaatan-biomassa-masih-di-bawah-target"
+  },
+  "s4": {
+   "judul": "Laporan Keberlanjutan 2024",
+   "penerbit": "PT Sinergi Gula Nusantara",
+   "tahun": 2024,
+   "url": "https://sinergigula.com/images/publikasi/sustainability/sr-sgn-2024.pdf"
+  },
+  "s5": {
+   "judul": "Buku Panduan Konversi POME Menjadi Biogas",
+   "penerbit": "Winrock International, proyek CIRCLE",
+   "tahun": null,
+   "url": "https://winrock.org/wp-content/uploads/2016/05/CIRCLE-Handbook-INDO-compressed.pdf"
+  },
+  "s6": {
+   "judul": "Policy Brief: Development of Biogas from Palm Oil Mill Effluent",
+   "penerbit": "Wageningen University Research (edepot)",
+   "tahun": null,
+   "url": "https://edepot.wur.nl/699964"
+  },
+  "s8": {
+   "judul": "Dukung keberlanjutan, pembangkit listrik biogas BWPT",
+   "penerbit": "Kontan",
+   "tahun": 2024,
+   "url": "https://industri.kontan.co.id/news/dukung-keberlanjutan-pembangkit-listrik-biogas-bwpt-bikin-langit-kalsel-makin-biru"
+  },
+  "s9": {
+   "judul": "Tekan Emisi, Anak Usaha TAPG Olah Limbah Cair Sawit Jadi Listrik dan Pupuk Organik",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "url": "https://lestari.kompas.com/read/2025/12/12/113500286/tekan-emisi-anak-usaha-tapg-olah-limbah-cair-sawit-jadi-listrik-dan-pupuk"
+  },
+  "s11": {
+   "judul": "Solar dryer for cacao and coffee in Tabanan, Bali",
+   "penerbit": "Kopernik",
+   "tahun": null,
+   "url": "https://api.kopernik.info/documents/publication/1610930353393_127.pdf"
+  },
+  "s12": {
+   "judul": "Greenhouse Solar Dryer with Biomass Furnace for Coffee Farmer Communities",
+   "penerbit": "PHilMech, Tropentag",
+   "tahun": 2019,
+   "url": "https://www.tropentag.de/2019/abstracts/posters/691.pdf"
+  },
+  "s13": {
+   "judul": "Economic performance analysis of biomass burner for tea drying",
+   "penerbit": "Repositori UGM, prosiding IOP",
+   "tahun": 2024,
+   "url": "https://ir.lib.ugm.ac.id/id/eprint/20407/"
+  },
+  "s14": {
+   "judul": "IbM penerapan oven pengering kopra putih sistem blower",
+   "penerbit": "Prosiding SNP2M, Politeknik Negeri Ujung Pandang",
+   "tahun": 2017,
+   "url": "https://jurnal.poliupg.ac.id/index.php/snp2m/article/download/1308/1206"
+  },
+  "s15": {
+   "judul": "Mauritius Country Commercial Guide: Energy",
+   "penerbit": "US International Trade Administration",
+   "tahun": 2025,
+   "url": "https://www.trade.gov/country-commercial-guides/mauritius-energy"
+  },
+  "s16": {
+   "judul": "Pembakaran bersama biomassa di Indonesia",
+   "penerbit": "Centre for Research on Energy and Clean Air",
+   "tahun": 2025,
+   "url": "https://energyandcleanair.org/wp/wp-content/uploads/2025/05/ID-IDN-Biomass-co-firing-in-Indonesia.pdf"
+  },
+  "s18": {
+   "judul": "Harga Jadi Kendala, Produsen Biomassa Nilai Program Co-firing PLN Belum Menarik",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "url": "https://industri.kontan.co.id/news/harga-jadi-kendala-produsen-biomassa-nilai-program-co-firing-pln-belum-menarik"
+  },
+  "s19": {
+   "judul": "Aduh Sayang Banget! Pembangkit Listrik Biomassa di Sumbar Mangkrak",
+   "penerbit": "detikFinance",
+   "tahun": 2024,
+   "url": "https://finance.detik.com/foto-bisnis/d-7185783/aduh-sayang-banget-pembangkit-listrik-biomassa-di-sumbar-mangkrak"
+  },
+  "s20": {
+   "judul": "PLTBm Bambu Siberut Terangi 3 Desa",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2019,
+   "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltbm-bambu-siberut-terangi-3-desa-hemat-biaya-penyediaan-listrik-hingga-14-miliar"
+  }
+ }
+}

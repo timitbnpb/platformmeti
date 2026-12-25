@@ -1,0 +1,2106 @@
+{
+ "posisi": {
+  "ringkas": {
+   "id": "Indonesia sudah memasok bioavtur dari minyak jelantah lewat pengolahan bersama di kilang lama, tetapi volumenya masih kecil. Kewajiban 1 persen dijadwalkan mulai 2027 di bandara Soekarno-Hatta dan Ngurah Rai, naik ke 5 persen pada 2029 sampai 2030. Kilang hijau khusus di Cilacap ditargetkan beroperasi September 2029 dan keputusan investasinya belum diumumkan.",
+   "en": "Indonesia already supplies bio-jet made from used cooking oil by co-processing in an existing refinery, but volumes are still small. A 1 percent obligation is scheduled from 2027 at Soekarno-Hatta and Ngurah Rai airports, rising to 5 percent in 2029 to 2030. A dedicated green refinery at Cilacap targets September 2029 and no final investment decision has been announced."
+  },
+  "tanggal": "2026-12-25",
+  "angka": [
+   {
+    "label": {
+     "id": "Penjualan avtur nasional",
+     "en": "National jet fuel sales"
+    },
+    "nilai": 4648137,
+    "satuan": {
+     "id": "kiloliter",
+     "en": "kilolitres"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "a1"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kewajiban bioavtur 2027 sampai 2028 (Soekarno-Hatta dan Ngurah Rai)",
+     "en": "Bio-jet obligation 2027 to 2028 (Soekarno-Hatta and Ngurah Rai)"
+    },
+    "nilai": 1,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2027,
+    "sumber": [
+     "a2",
+     "a3"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kewajiban bioavtur 2029 sampai 2030",
+     "en": "Bio-jet obligation 2029 to 2030"
+    },
+    "nilai": 5,
+    "satuan": {
+     "id": "persen",
+     "en": "percent"
+    },
+    "tahun": 2029,
+    "sumber": [
+     "a2",
+     "a3"
+    ]
+   },
+   {
+    "label": {
+     "id": "Perkiraan produksi bersih SAF unit pengolahan bersama Cilacap",
+     "en": "Estimated net SAF output of the Cilacap co-processing unit"
+    },
+    "nilai": 5075,
+    "satuan": {
+     "id": "kiloliter per tahun",
+     "en": "kilolitres per year"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a5"
+    ]
+   },
+   {
+    "label": {
+     "id": "Produksi avtur campuran hasil pengolahan bersama, Oktober",
+     "en": "Co-processed jet fuel output, October"
+    },
+    "nilai": 11,
+    "satuan": {
+     "id": "juta liter",
+     "en": "million litres"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a6"
+    ]
+   },
+   {
+    "label": {
+     "id": "Kapasitas rancangan kilang hijau Cilacap bila penuh untuk SAF",
+     "en": "Design capacity of the Cilacap green refinery in SAF mode"
+    },
+    "nilai": 860,
+    "satuan": {
+     "id": "kiloliter per hari",
+     "en": "kilolitres per day"
+    },
+    "tahun": 2029,
+    "sumber": [
+     "a7"
+    ]
+   },
+   {
+    "label": {
+     "id": "Perkiraan investasi kilang hijau Cilacap",
+     "en": "Estimated investment in the Cilacap green refinery"
+    },
+    "nilai": 1.1,
+    "satuan": {
+     "id": "miliar USD",
+     "en": "USD billion"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a7",
+     "a8"
+    ]
+   },
+   {
+    "label": {
+     "id": "Minyak jelantah yang dapat dikumpulkan (kajian)",
+     "en": "Collectable used cooking oil (study)"
+    },
+    "nilai": 715000,
+    "satuan": {
+     "id": "ton per tahun",
+     "en": "tonnes per year"
+    },
+    "tahun": 2025,
+    "sumber": [
+     "a12"
+    ]
+   },
+   {
+    "label": {
+     "id": "Target uji coba pengumpulan jelantah lewat koperasi desa di Banyumas (empat bulan)",
+     "en": "Village cooperative collection pilot target in Banyumas (four months)"
+    },
+    "nilai": 500000,
+    "satuan": {
+     "id": "liter",
+     "en": "litres"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a22"
+    ]
+   },
+   {
+    "label": {
+     "id": "Rata-rata harga SAF dunia yang diasumsikan IATA",
+     "en": "Average global SAF price assumed by IATA"
+    },
+    "nilai": 3090,
+    "satuan": {
+     "id": "USD per ton",
+     "en": "USD per tonne"
+    },
+    "tahun": 2026,
+    "sumber": [
+     "a16"
+    ]
+   }
+  ],
+  "status_hukum": {
+   "id": "Dasar kewajiban: Kepmen ESDM 113.K/EK.05/MEM.E/2026 tanggal 3 Maret 2026 (badan usaha BBM wajib mencampur; bioavtur di avtur nonsubsidi pada dua bandara). Pemberitaan berbeda tentang tahun awal (sebagian menulis 2026 sampai 2028); dokumen Indonesia di ICAO dan pejabat menyebut 2027. Pelaksanaan mempertimbangkan ketersediaan bahan baku, pembiayaan, dan infrastruktur. Harga acuan dan pembagian biaya bioavtur belum ditemukan.",
+   "en": "Legal basis of the obligation: MEMR Decree 113.K/EK.05/MEM.E/2026 of 3 March 2026 (fuel suppliers must blend; bio-jet in non-subsidised jet fuel at two airports). Reports differ on the start year (some write 2026 to 2028); Indonesia's ICAO paper and officials say 2027. Implementation takes into account feedstock, financing and infrastructure readiness. No reference price or cost-sharing rule for bio-jet was found."
+  },
+  "tonggak": [
+   {
+    "tanggal": "2024-09-18",
+    "isi": {
+     "id": "Pasokan SAF pertama ke maskapai asing (Virgin Australia, sekitar 160 kiloliter) dari Ngurah Rai.",
+     "en": "First SAF supply to a foreign airline (Virgin Australia, about 160 kilolitres) from Ngurah Rai."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a26"
+    ]
+   },
+   {
+    "tanggal": "2024-09",
+    "isi": {
+     "id": "Peta jalan SAF nasional diluncurkan.",
+     "en": "National SAF roadmap launched."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a4"
+    ]
+   },
+   {
+    "tanggal": "2025-01-08",
+    "isi": {
+     "id": "Ekspor minyak jelantah dan residu sawit diperketat (Permendag 2/2025).",
+     "en": "Exports of used cooking oil and palm residues tightened (Trade Regulation 2/2025)."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a21"
+    ]
+   },
+   {
+    "tanggal": "2025-08",
+    "isi": {
+     "id": "Pasokan komersial pertama bahan bakar bersertifikat CORSIA produksi dalam negeri.",
+     "en": "First commercial supply of domestically produced CORSIA eligible fuel."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a4"
+    ]
+   },
+   {
+    "tanggal": "2025-11",
+    "isi": {
+     "id": "Tim nasional percepatan industri SAF dibentuk.",
+     "en": "National team to accelerate the SAF industry established."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a4"
+    ]
+   },
+   {
+    "tanggal": "2026-02",
+    "isi": {
+     "id": "Peletakan batu pertama kilang hijau Cilacap tahap 2.",
+     "en": "Groundbreaking of Cilacap green refinery phase 2."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a7"
+    ]
+   },
+   {
+    "tanggal": "2026-02-27",
+    "isi": {
+     "id": "Kilang Dumai dan Balongan memperoleh sertifikat ISCC EU dan CORSIA.",
+     "en": "Dumai and Balongan refineries obtain ISCC EU and CORSIA certificates."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a11"
+    ]
+   },
+   {
+    "tanggal": "2026-03-03",
+    "isi": {
+     "id": "Kepmen penahapan bahan bakar nabati, termasuk bioavtur, ditetapkan.",
+     "en": "Ministerial decree phasing biofuels, including bio-jet, signed."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a2"
+    ]
+   },
+   {
+    "tanggal": "2026-10",
+    "isi": {
+     "id": "Pertamina melaporkan sekitar 11 juta liter avtur hasil pengolahan bersama di Cilacap.",
+     "en": "Pertamina reports about 11 million litres of co-processed jet fuel at Cilacap."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a6"
+    ]
+   },
+   {
+    "tanggal": "2026-10-29",
+    "isi": {
+     "id": "Uji coba pengumpulan jelantah lewat koperasi desa dimulai di Banyumas.",
+     "en": "Village cooperative used cooking oil collection pilot starts in Banyumas."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a22"
+    ]
+   },
+   {
+    "tanggal": "2026-11",
+    "isi": {
+     "id": "Laporan IEA tentang ikrar Belem 4x diluncurkan di COP31 dan mencatat Indonesia sebagai salah satu pendukung.",
+     "en": "The IEA report on the Belem 4x pledge is launched at COP31 and lists Indonesia among the endorsers."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a34"
+    ]
+   },
+   {
+    "tanggal": "2026-11-22",
+    "isi": {
+     "id": "COP31 di Antalya ditutup tanpa keputusan payung; tidak ditemukan keputusan baru tentang bahan bakar penerbangan.",
+     "en": "COP31 in Antalya closes without a cover decision; no new aviation fuel decision found."
+    },
+    "jenis": "terjadi",
+    "sumber": [
+     "a27"
+    ]
+   },
+   {
+    "tanggal": "2027",
+    "isi": {
+     "id": "Kewajiban bioavtur 1 persen mulai untuk penerbangan internasional dari Soekarno-Hatta dan Ngurah Rai.",
+     "en": "1 percent bio-jet obligation starts for international flights from Soekarno-Hatta and Ngurah Rai."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a25",
+     "a2"
+    ]
+   },
+   {
+    "tanggal": "2029-09",
+    "isi": {
+     "id": "Kilang hijau Cilacap ditargetkan beroperasi.",
+     "en": "Cilacap green refinery targeted to start operating."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a7"
+    ]
+   },
+   {
+    "tanggal": "2029",
+    "isi": {
+     "id": "Kewajiban bioavtur naik ke 5 persen.",
+     "en": "Bio-jet obligation rises to 5 percent."
+    },
+    "jenis": "rencana",
+    "sumber": [
+     "a2"
+    ]
+   }
+  ]
+ },
+ "rantai": [
+  {
+   "tahap": {
+    "id": "Potensi minyak jelantah",
+    "en": "Used cooking oil resource"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 318 ribu ton per tahun untuk kilang hijau Cilacap saat penuh.",
+    "en": "About 318 thousand tonnes a year for the Cilacap green refinery at full load."
+   },
+   "sekarang": {
+    "id": "Potensi terkumpul 715 ribu ton (kajian); timbulan 2 sampai 3 juta ton dengan sekitar 12 persen terkumpul.",
+    "en": "Collectable potential 715 thousand tonnes (study); 2 to 3 million tonnes generated with about 12 percent collected."
+   },
+   "nilai_butuh": 318000,
+   "nilai_kini": 715000,
+   "satuan": {
+    "id": "ton per tahun",
+    "en": "tonnes per year"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Potensi cukup di atas kertas, tetapi sebagian besar tersebar di rumah tangga.",
+    "en": "Enough on paper, but mostly scattered across households."
+   },
+   "sumber": [
+    "a8",
+    "a12",
+    "a23"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pengumpulan dan ketertelusuran jelantah",
+    "en": "Used cooking oil collection and traceability"
+   },
+   "kebutuhan": {
+    "id": "Jaringan yang memasok ratusan ribu ton per tahun dengan asal yang dapat diaudit.",
+    "en": "A network delivering hundreds of thousands of tonnes a year with auditable origin."
+   },
+   "sekarang": {
+    "id": "Uji coba koperasi 500 ribu liter per empat bulan (kira-kira 1.400 ton per tahun) ditambah titik kumpul di SPBU.",
+    "en": "Cooperative pilot of 500 thousand litres per four months (roughly 1,400 tonnes a year) plus collection points at fuel stations."
+   },
+   "nilai_butuh": 318000,
+   "nilai_kini": 1400,
+   "satuan": {
+    "id": "ton per tahun",
+    "en": "tonnes per year"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Belum ada aturan pengumpulan nasional; skala uji coba jauh di bawah kebutuhan. Konversi ton memakai massa jenis sekitar 0,92 (asumsi).",
+    "en": "No national collection rule; the pilot is far below need. Tonne conversion assumes a density of about 0.92."
+   },
+   "sumber": [
+    "a22",
+    "a12",
+    "a8"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Residu sawit (PFAD dan minyak POME)",
+    "en": "Palm residues (PFAD and POME oil)"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 60 ribu ton per tahun bila residu memasok 20 persen bahan baku pada 5 persen campuran (hitungan model).",
+    "en": "About 60 thousand tonnes a year if residues supply 20 percent of feed at a 5 percent blend (model estimate)."
+   },
+   "sekarang": {
+    "id": "Sekitar 2 juta ton minyak POME per tahun menurut kajian; ekspor residu dibatasi.",
+    "en": "About 2 million tonnes of POME oil a year according to a study; residue exports are restricted."
+   },
+   "nilai_butuh": 61000,
+   "nilai_kini": 2000000,
+   "satuan": {
+    "id": "ton per tahun",
+    "en": "tonnes per year"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Nilai emisi default POME sudah diakui ICAO, tetapi ketertelusuran masih lemah dan UE tidak menerima semua turunan sawit.",
+    "en": "ICAO has a default emission value for POME, but traceability is weak and the EU does not accept all palm derivatives."
+   },
+   "sumber": [
+    "a13",
+    "a14",
+    "a4",
+    "a19"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Kapasitas pengolahan SAF",
+    "en": "SAF processing capacity"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 325 ribu kiloliter per tahun untuk 5 persen pada 2030 (utilisasi 85 persen, hitungan model).",
+    "en": "About 325 thousand kilolitres a year for 5 percent in 2030 (85 percent utilisation, model estimate)."
+   },
+   "sekarang": {
+    "id": "Sekitar 5 ribu kiloliter SAF bersih per tahun dari pengolahan bersama di Cilacap.",
+    "en": "About 5 thousand kilolitres of net SAF a year from co-processing at Cilacap."
+   },
+   "nilai_butuh": 325000,
+   "nilai_kini": 5075,
+   "satuan": {
+    "id": "kiloliter",
+    "en": "kilolitres"
+   },
+   "kesiapan": 2,
+   "alasan": {
+    "id": "Desain rinci dikerjakan sejak 2025, keputusan investasi dan mitra teknologi belum diumumkan per September; pada Desember masih disiapkan tim pengembangan.",
+    "en": "Front-end design since 2025, no announced investment decision or technology partner as of September; still with the development team in December."
+   },
+   "sumber": [
+    "a5",
+    "a7",
+    "a9"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Diesel biohidrokarbon (HVO)",
+    "en": "Hydrotreated vegetable oil (HVO)"
+   },
+   "kebutuhan": {
+    "id": "5 persen solar CN51 nonsubsidi pada 2027 sampai 2028, kira-kira 55 ribu kiloliter bila volume CN51 sama dengan 2025 (hitungan).",
+    "en": "5 percent of non-subsidised CN51 diesel in 2027 to 2028, roughly 55 thousand kilolitres if CN51 volume equals 2025 (estimate)."
+   },
+   "sekarang": {
+    "id": "Produksi HVO tahunan tidak ditemukan; unit Cilacap berkapasitas biofuel sekitar 27 kiloliter per hari, dipakai bergantian dengan SAF.",
+    "en": "No annual HVO output found; the Cilacap unit has about 27 kilolitres a day of biofuel capacity shared with SAF."
+   },
+   "nilai_butuh": 55000,
+   "nilai_kini": null,
+   "satuan": {
+    "id": "kiloliter",
+    "en": "kilolitres"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "Kapasitas yang ada jauh di bawah kewajiban dan bersaing dengan SAF untuk bahan baku yang sama.",
+    "en": "Existing capacity is far below the obligation and competes with SAF for the same feedstock."
+   },
+   "sumber": [
+    "a2",
+    "a1",
+    "a8"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Sertifikasi keberlanjutan",
+    "en": "Sustainability certification"
+   },
+   "kebutuhan": {
+    "id": "Kilang, pengumpul, dan penyalur bersertifikat ISCC CORSIA.",
+    "en": "Refineries, collectors and distributors certified to ISCC CORSIA."
+   },
+   "sekarang": {
+    "id": "Cilacap, Dumai, dan Balongan sudah bersertifikat.",
+    "en": "Cilacap, Dumai and Balongan are certified."
+   },
+   "nilai_butuh": 3,
+   "nilai_kini": 3,
+   "satuan": {
+    "id": "kilang",
+    "en": "refineries"
+   },
+   "kesiapan": 3,
+   "alasan": {
+    "id": "Kilang siap; yang lemah adalah ketertelusuran di hulu bahan baku.",
+    "en": "Refineries are ready; upstream feedstock traceability is the weak point."
+   },
+   "sumber": [
+    "a11",
+    "a4",
+    "a9"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Penyaluran di bandara",
+    "en": "Airport distribution"
+   },
+   "kebutuhan": {
+    "id": "Pasokan campuran di Soekarno-Hatta dan Ngurah Rai.",
+    "en": "Blended supply at Soekarno-Hatta and Ngurah Rai."
+   },
+   "sekarang": {
+    "id": "SAF sudah disalurkan lewat kedua bandara dengan pencatatan neraca massa.",
+    "en": "SAF already supplied through both airports with mass-balance accounting."
+   },
+   "nilai_butuh": 2,
+   "nilai_kini": 2,
+   "satuan": {
+    "id": "bandara",
+    "en": "airports"
+   },
+   "kesiapan": 3,
+   "alasan": {
+    "id": "Infrastruktur pencampuran dan neraca massa sudah dipakai.",
+    "en": "Blending infrastructure and mass balance are in use."
+   },
+   "sumber": [
+    "a26",
+    "a5",
+    "a7",
+    "a32"
+   ]
+  },
+  {
+   "tahap": {
+    "id": "Pembeli, harga, dan pembiayaan premi",
+    "en": "Offtake, price and premium financing"
+   },
+   "kebutuhan": {
+    "id": "Sekitar 50 ribu kiloliter pada 2027 bila 1 persen dihitung atas seluruh avtur nasional (batas atas), dengan pembagian biaya premi.",
+    "en": "About 50 thousand kilolitres in 2027 if 1 percent is applied to all national jet fuel (upper bound), with premium cost sharing."
+   },
+   "sekarang": {
+    "id": "Satu kontrak SAF dengan maskapai internasional dilaporkan; mekanisme premi belum ada.",
+    "en": "One SAF sales contract with an international airline reported; no premium mechanism."
+   },
+   "nilai_butuh": 50000,
+   "nilai_kini": 5075,
+   "satuan": {
+    "id": "kiloliter",
+    "en": "kilolitres"
+   },
+   "kesiapan": 1,
+   "alasan": {
+    "id": "SAF beberapa kali lebih mahal dari avtur dan belum ada aturan siapa menanggung selisih.",
+    "en": "SAF costs a multiple of jet fuel and no rule says who pays the gap."
+   },
+   "sumber": [
+    "a1",
+    "a24",
+    "a16",
+    "a33"
+   ]
+  }
+ ],
+ "ideal": {
+  "isi": [
+   {
+    "id": "Pada 2030, 5 persen bioavtur tersedia di Soekarno-Hatta dan Ngurah Rai dari kapasitas dalam negeri yang beroperasi penuh.",
+    "en": "By 2030, a 5 percent bio-jet blend is available at Soekarno-Hatta and Ngurah Rai from domestic capacity running fully."
+   },
+   {
+    "id": "Bahan baku utama limbah (jelantah dan residu sawit) dengan asal tertelusur sampai pengumpul, tanpa membuka lahan baru.",
+    "en": "Feedstock is mainly waste (used cooking oil and palm residues), traceable to the collector, with no new land clearing."
+   },
+   {
+    "id": "Setiap liter yang diklaim bersertifikat CORSIA dan emisi siklus hidupnya turun sekitar 80 persen terhadap avtur fosil.",
+    "en": "Every claimed litre is CORSIA certified with about 80 percent lower life cycle emissions than fossil jet fuel."
+   },
+   {
+    "id": "Premi harga punya pembagi biaya yang jelas dan dapat diprediksi, dengan kontrak jangka panjang antara produsen dan maskapai.",
+    "en": "The price premium has a clear, predictable cost-sharing rule with long-term producer and airline contracts."
+   },
+   {
+    "id": "Kilang dapat menggeser porsi SAF dan HVO mengikuti permintaan, dan surplus dapat diekspor setelah kebutuhan wajib terpenuhi.",
+    "en": "Refineries can shift between SAF and HVO with demand, exporting surplus once obligations are met."
+   }
+  ],
+  "sumber": [
+   "a2",
+   "a4",
+   "a7",
+   "a14",
+   "a24",
+   "a29"
+  ]
+ },
+ "kesenjangan": [
+  {
+   "nama": {
+    "id": "Kapasitas kilang khusus",
+    "en": "Dedicated refinery capacity"
+   },
+   "besar": {
+    "id": "Sekitar 5 ribu kiloliter SAF bersih per tahun dibanding sekitar 325 ribu kiloliter kapasitas yang dibutuhkan pada 2030.",
+    "en": "About 5 thousand kilolitres of net SAF a year against about 325 thousand of capacity needed in 2030."
+   },
+   "akar": {
+    "id": "Kilang hijau belum diputuskan investasinya dan baru ditargetkan September 2029.",
+    "en": "The green refinery has no investment decision and only targets September 2029."
+   },
+   "penutup": {
+    "id": "Selesaikan keputusan investasi dan mitra teknologi Cilacap pada paruh pertama 2027 dengan jadwal konstruksi terbuka.",
+    "en": "Close the Cilacap investment decision and technology partner in the first half of 2027 with a published construction schedule."
+   },
+   "penanggung": {
+    "id": "Pertamina dan Danantara",
+    "en": "Pertamina and Danantara"
+   },
+   "tenggat": {
+    "id": "Pertengahan 2027",
+    "en": "Mid 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a5",
+    "a7",
+    "a9"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pasokan 2027 sebelum kilang baru",
+    "en": "2027 supply before the new refinery"
+   },
+   "besar": {
+    "id": "1 persen atas seluruh avtur setara sekitar 50 ribu kiloliter; cakupan wajib hanya dua bandara sehingga kebutuhan sebenarnya lebih kecil dan belum diumumkan.",
+    "en": "1 percent of all jet fuel is about 50 thousand kilolitres; the obligation covers two airports so real need is smaller and unpublished."
+   },
+   "akar": {
+    "id": "Pengolahan bersama dibatasi porsi bahan nabati yang kecil.",
+    "en": "Co-processing allows only a small renewable share."
+   },
+   "penutup": {
+    "id": "Jalankan pengolahan bersama di Dumai dan Balongan secara komersial dan umumkan volume wajib per bandara.",
+    "en": "Run commercial co-processing at Dumai and Balongan and publish the obligated volume per airport."
+   },
+   "penanggung": {
+    "id": "Pertamina Patra Niaga dan Kementerian ESDM",
+    "en": "Pertamina Patra Niaga and MEMR"
+   },
+   "tenggat": {
+    "id": "Sebelum 2027 berjalan penuh",
+    "en": "Early 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a1",
+    "a9",
+    "a11",
+    "a6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pengumpulan jelantah",
+    "en": "Used cooking oil collection"
+   },
+   "besar": {
+    "id": "Uji coba kira-kira 1.400 ton per tahun dibanding kebutuhan kilang sekitar 318 ribu ton.",
+    "en": "A pilot of roughly 1,400 tonnes a year against about 318 thousand tonnes needed."
+   },
+   "akar": {
+    "id": "Tidak ada aturan atau insentif pengumpulan nasional; minyak bekas tersebar.",
+    "en": "No national collection rule or incentive; oil is scattered."
+   },
+   "penutup": {
+    "id": "Aturan pengumpulan dengan kewajiban setor bagi usaha makanan besar, harga beli acuan, dan titik kumpul koperasi serta SPBU.",
+    "en": "A collection rule with mandatory hand-in for large food businesses, a reference buying price, and cooperative and station drop points."
+   },
+   "penanggung": {
+    "id": "Kementerian ESDM, Kemenkop, pemerintah daerah",
+    "en": "MEMR, Ministry of Cooperatives, local governments"
+   },
+   "tenggat": {
+    "id": "2028, sebelum kilang beroperasi",
+    "en": "2028, before the refinery starts"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a12",
+    "a22",
+    "a8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Premi harga tanpa pembagi biaya",
+    "en": "Price premium without cost sharing"
+   },
+   "besar": {
+    "id": "SAF sekitar 2,34 USD per liter dibanding avtur sekitar 1,02 USD; pada 5 persen 2030 selisihnya kira-kira USD 360 juta per tahun bila dihitung atas seluruh avtur (hitungan model).",
+    "en": "SAF about USD 2.34 per litre against jet fuel about USD 1.02; at 5 percent in 2030 the gap is about USD 360 million a year on all jet fuel (model estimate)."
+   },
+   "akar": {
+    "id": "Kepmen menimbang pembiayaan tetapi mekanismenya belum ditemukan.",
+    "en": "The decree mentions financing but no mechanism was found."
+   },
+   "penutup": {
+    "id": "Tetapkan harga acuan bioavtur dan sumber penutup selisih (biaya lingkungan pada tiket internasional atau dana khusus), dievaluasi tiap tahun.",
+    "en": "Set a bio-jet reference price and a gap funding source (environmental fee on international tickets or a dedicated fund), reviewed yearly."
+   },
+   "penanggung": {
+    "id": "Kementerian ESDM, Kementerian Perhubungan, Kementerian Keuangan",
+    "en": "MEMR, Ministry of Transportation, Ministry of Finance"
+   },
+   "tenggat": {
+    "id": "Kuartal pertama 2027",
+    "en": "First quarter 2027"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "tinggi",
+   "sumber": [
+    "a16",
+    "a24",
+    "a12",
+    "a2"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Ketertelusuran residu sawit dan jelantah",
+    "en": "Traceability of palm residues and used oil"
+   },
+   "besar": {
+    "id": "Pembatasan ekspor dipicu lonjakan yang dibarengi dugaan kecurangan; belum ada sistem telusur nasional.",
+    "en": "Export curbs followed suspicious surges; no national traceability system yet."
+   },
+   "akar": {
+    "id": "Residu mudah dicampur minyak sawit mentah di rantai pasok.",
+    "en": "Residues are easily mixed with crude palm oil along the chain."
+   },
+   "penutup": {
+    "id": "Sistem telusur digital dari pabrik sawit dan pengumpul sampai kilang, diaudit pihak ketiga.",
+    "en": "A digital chain-of-custody from mills and collectors to refinery with third-party audit."
+   },
+   "penanggung": {
+    "id": "Kementerian Perdagangan, Kementan, lembaga sertifikasi, GAPKI",
+    "en": "Ministry of Trade, Ministry of Agriculture, certifiers, GAPKI"
+   },
+   "tenggat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "dampak": "tinggi",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a4",
+    "a21",
+    "a20"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Akses pasar untuk bahan baku sawit",
+    "en": "Market access for palm-based feedstock"
+   },
+   "besar": {
+    "id": "Uni Eropa membatasi bahan bakar berbasis sawit; SAF dari minyak sawit mentah hampir tidak menurunkan emisi default.",
+    "en": "The EU restricts palm-based fuels; SAF from crude palm oil barely cuts default emissions."
+   },
+   "akar": {
+    "id": "Nilai perubahan guna lahan sawit tinggi.",
+    "en": "Palm has a high land use change value."
+   },
+   "penutup": {
+    "id": "Batasi klaim SAF pada jelantah dan residu; lengkapi kajian siklus hidup untuk bahan baku tambahan di ICAO.",
+    "en": "Limit SAF claims to used oil and residues; complete ICAO life cycle studies for more feedstocks."
+   },
+   "penanggung": {
+    "id": "Kementerian Perhubungan, BRIN, industri",
+    "en": "Ministry of Transportation, BRIN, industry"
+   },
+   "tenggat": {
+    "id": "2028",
+    "en": "2028"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a14",
+    "a19",
+    "a4"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Persaingan bahan baku antara HVO, SAF, dan ekspor",
+    "en": "Feedstock competition between HVO, SAF and exports"
+   },
+   "besar": {
+    "id": "Kewajiban diesel biohidrokarbon 5 persen (kira-kira 55 ribu kiloliter) berjalan bersamaan dengan SAF di unit yang sama.",
+    "en": "A 5 percent HVO obligation (roughly 55 thousand kilolitres) runs alongside SAF on the same unit."
+   },
+   "akar": {
+    "id": "Satu unit kecil dan satu jenis bahan baku unggulan.",
+    "en": "One small unit and one preferred feedstock."
+   },
+   "penutup": {
+    "id": "Tetapkan urutan prioritas dan neraca bahan baku tahunan untuk HVO, SAF, dan biodiesel.",
+    "en": "Set a priority order and an annual feedstock balance for HVO, SAF and biodiesel."
+   },
+   "penanggung": {
+    "id": "Kementerian ESDM",
+    "en": "MEMR"
+   },
+   "tenggat": {
+    "id": "Alokasi 2028",
+    "en": "2028 allocation"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a2",
+    "a1",
+    "a8"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kepastian pembeli jangka panjang",
+    "en": "Long-term offtake certainty"
+   },
+   "besar": {
+    "id": "Hanya satu kontrak maskapai internasional yang dilaporkan; maskapai meminta transparansi harga dan volume.",
+    "en": "Only one international airline contract reported; airlines ask for price and volume transparency."
+   },
+   "akar": {
+    "id": "Harga tinggi dan jadwal kewajiban setelah 2030 belum pasti di aturan.",
+    "en": "High price and no obligation schedule beyond 2030 in the decree."
+   },
+   "penutup": {
+    "id": "Kontrak pembelian jangka panjang dan jalur sertifikat terpisah (book and claim) untuk pembeli korporat.",
+    "en": "Long-term offtake and a book-and-claim certificate route for corporate buyers."
+   },
+   "penanggung": {
+    "id": "Maskapai, Pertamina, Kementerian Perhubungan",
+    "en": "Airlines, Pertamina, Ministry of Transportation"
+   },
+   "tenggat": {
+    "id": "2027 sampai 2028",
+    "en": "2027 to 2028"
+   },
+   "dampak": "sedang",
+   "kesulitan": "sedang",
+   "sumber": [
+    "a4",
+    "a24",
+    "a2",
+    "a29"
+   ]
+  }
+ ],
+ "peran": [
+  {
+   "pihak": "pemerintah-pusat",
+   "tugas": [
+    {
+     "id": "Terbitkan aturan pelaksanaan bioavtur: volume wajib per bandara, harga acuan, sanksi.",
+     "en": "Issue bio-jet implementing rules: obligated volume per airport, reference price, penalties."
+    },
+    {
+     "id": "Putuskan pembagi biaya premi SAF.",
+     "en": "Decide the SAF premium cost-sharing rule."
+    },
+    {
+     "id": "Atur pengumpulan jelantah nasional dan ketertelusuran residu.",
+     "en": "Regulate national used oil collection and residue traceability."
+    },
+    {
+     "id": "Umumkan peta jalan campuran setelah 2030 yang selaras antarkementerian.",
+     "en": "Publish an aligned cross-ministry blending path beyond 2030."
+    }
+   ],
+   "ukuran": {
+    "id": "Volume SAF tercampur per tahun terhadap kewajiban dipublikasikan.",
+    "en": "Published annual blended SAF volume against obligation."
+   },
+   "sumber": [
+    "a2",
+    "a4"
+   ]
+  },
+  {
+   "pihak": "pemda",
+   "tugas": [
+    {
+     "id": "Buat aturan daerah penampungan jelantah untuk hotel, restoran, dan katering, mulai Bali dan Jabodetabek.",
+     "en": "Adopt local used oil hand-in rules for hotels, restaurants and caterers, starting in Bali and Greater Jakarta."
+    },
+    {
+     "id": "Sambungkan bank sampah dan koperasi ke pengumpul resmi.",
+     "en": "Connect waste banks and cooperatives to licensed collectors."
+    },
+    {
+     "id": "Awasi penjualan kembali minyak bekas untuk konsumsi.",
+     "en": "Police resale of used oil for consumption."
+    }
+   ],
+   "ukuran": {
+    "id": "Ton jelantah terkumpul per kabupaten atau kota per tahun.",
+    "en": "Tonnes of used oil collected per district per year."
+   },
+   "sumber": [
+    "a12",
+    "a5"
+   ]
+  },
+  {
+   "pihak": "bumn",
+   "tugas": [
+    {
+     "id": "Pertamina: ambil keputusan investasi Cilacap dan jaga jadwal operasi September 2029.",
+     "en": "Pertamina: take the Cilacap investment decision and hold the September 2029 start."
+    },
+    {
+     "id": "Jalankan pengolahan bersama di Cilacap, Dumai, dan Balongan sebagai jembatan.",
+     "en": "Run co-processing at Cilacap, Dumai and Balongan as a bridge."
+    },
+    {
+     "id": "Susun rencana Plaju setelah permintaan dan bahan baku jelas.",
+     "en": "Plan Plaju once demand and feedstock are clear."
+    },
+    {
+     "id": "Danantara: biayai dengan syarat tonggak yang terukur.",
+     "en": "Danantara: finance against measurable milestones."
+    },
+    {
+     "id": "PTPN: pasok minyak POME tertelusur.",
+     "en": "PTPN: supply traceable POME oil."
+    }
+   ],
+   "ukuran": {
+    "id": "Kiloliter SAF bersih per tahun dan persen kemajuan konstruksi.",
+    "en": "Net SAF kilolitres per year and construction progress."
+   },
+   "sumber": [
+    "a7",
+    "a9",
+    "a10",
+    "a8"
+   ]
+  },
+  {
+   "pihak": "swasta",
+   "tugas": [
+    {
+     "id": "Bangun pengumpulan dan pra-olah jelantah serta residu bersertifikat.",
+     "en": "Build certified collection and pre-treatment of used oil and residues."
+    },
+    {
+     "id": "Kembangkan pabrik SAF dan HVO tambahan, misalnya proyek Tripatra 60 ribu ton di Sei Mangkei.",
+     "en": "Develop additional SAF and HVO plants, such as the 60 thousand tonne Tripatra project at Sei Mangkei."
+    },
+    {
+     "id": "Maskapai: teken kontrak pembelian jangka panjang dan laporkan CORSIA.",
+     "en": "Airlines: sign long-term offtake and report under CORSIA."
+    },
+    {
+     "id": "Ubah MoU investasi asing menjadi studi kelayakan dengan pasokan bahan baku yang jelas.",
+     "en": "Turn foreign investment MoUs into feasibility studies with secured feedstock."
+    }
+   ],
+   "ukuran": {
+    "id": "Kapasitas swasta yang mencapai keputusan investasi.",
+    "en": "Private capacity reaching investment decision."
+   },
+   "sumber": [
+    "a4",
+    "a24",
+    "a30"
+   ]
+  },
+  {
+   "pihak": "lembaga-keuangan",
+   "tugas": [
+    {
+     "id": "Siapkan pembiayaan kilang dengan penjaminan kontrak pembelian.",
+     "en": "Provide refinery finance backed by offtake contracts."
+    },
+    {
+     "id": "Biayai modal kerja pengumpul dan koperasi jelantah.",
+     "en": "Finance working capital for collectors and cooperatives."
+    },
+    {
+     "id": "Kaitkan bunga dengan sertifikasi dan ketertelusuran.",
+     "en": "Link loan pricing to certification and traceability."
+    }
+   ],
+   "ukuran": {
+    "id": "Nilai pinjaman yang tersalur untuk rantai SAF.",
+    "en": "Lending disbursed to the SAF chain."
+   },
+   "sumber": [
+    "a17",
+    "a22"
+   ]
+  },
+  {
+   "pihak": "petani-koperasi-masyarakat",
+   "tugas": [
+    {
+     "id": "Rumah tangga menyetor jelantah, tidak membuang atau memakai ulang.",
+     "en": "Households hand in used oil instead of dumping or reusing it."
+    },
+    {
+     "id": "Koperasi desa dan bank sampah menimbang, menyimpan, dan mencatat asal.",
+     "en": "Village cooperatives and waste banks weigh, store and record origin."
+    },
+    {
+     "id": "Pabrik dan pekebun sawit mencatat pemisahan residu.",
+     "en": "Palm mills and growers record residue segregation."
+    }
+   ],
+   "ukuran": {
+    "id": "Liter terkumpul dan pendapatan yang diterima pengumpul.",
+    "en": "Litres collected and income paid to collectors."
+   },
+   "sumber": [
+    "a22",
+    "a5",
+    "a23"
+   ]
+  },
+  {
+   "pihak": "perguruan-tinggi",
+   "tugas": [
+    {
+     "id": "Riset katalis dan pengolahan residu bermutu rendah.",
+     "en": "Research catalysts and low-grade residue processing."
+    },
+    {
+     "id": "Susun data siklus hidup bahan baku untuk diajukan ke ICAO.",
+     "en": "Build life cycle data on feedstocks for ICAO submissions."
+    },
+    {
+     "id": "Kaji jalur lanjutan (alkohol ke jet, sintetis dari listrik) dan latih auditor.",
+     "en": "Study next pathways (alcohol-to-jet, power-to-liquid) and train auditors."
+    }
+   ],
+   "ukuran": {
+    "id": "Jumlah bahan baku dengan nilai siklus hidup diakui.",
+    "en": "Number of feedstocks with recognised life cycle values."
+   },
+   "sumber": [
+    "a4",
+    "a19"
+   ]
+  },
+  {
+   "pihak": "asosiasi-meti",
+   "tugas": [
+    {
+     "id": "2027: gelar forum industri SAF bersama anggota (produsen, maskapai, pengumpul, pemodal).",
+     "en": "2027: host a SAF industry forum with members (producers, airlines, collectors, financiers)."
+    },
+    {
+     "id": "2027: mulai kerja sama sertifikasi keberlanjutan dan ketertelusuran.",
+     "en": "2027: start sustainability certification and traceability cooperation."
+    },
+    {
+     "id": "2027: susun usulan bersama tentang pembagi biaya premi dan neraca bahan baku.",
+     "en": "2027: draft a joint proposal on premium cost sharing and a feedstock balance."
+    },
+    {
+     "id": "2028: lanjutkan forum dan sertifikasi, terbitkan laporan kemajuan terhadap 1 persen dan 5 persen.",
+     "en": "2028: continue forum and certification, publish progress against the 1 and 5 percent targets."
+    }
+   ],
+   "ukuran": {
+    "id": "Usulan diserahkan 2027, jumlah anggota bersertifikat, dan laporan kemajuan 2028.",
+    "en": "Proposal filed in 2027, certified members, and a 2028 progress report."
+   },
+   "sumber": [
+    "a2",
+    "a4",
+    "a24"
+   ]
+  },
+  {
+   "pihak": "mitra-luar",
+   "tugas": [
+    {
+     "id": "ICAO: bantu kapasitas dan pengakuan bahan baku baru.",
+     "en": "ICAO: capacity building and recognition of new feedstocks."
+    },
+    {
+     "id": "Pemasok teknologi: lisensi HEFA dan jaminan kinerja.",
+     "en": "Technology licensors: HEFA licences and performance guarantees."
+    },
+    {
+     "id": "Boeing dan mitra penerbangan: kajian pasar, pelatihan, pemetaan bahan baku.",
+     "en": "Boeing and aviation partners: market study, training, feedstock mapping."
+    },
+    {
+     "id": "Negara ASEAN: selaraskan sertifikasi dan pencatatan sertifikat lintas batas.",
+     "en": "ASEAN states: align certification and cross-border certificate accounting."
+    }
+   ],
+   "ukuran": {
+    "id": "Kesepakatan yang menjadi proyek atau standar nyata.",
+    "en": "Agreements that become real projects or standards."
+   },
+   "sumber": [
+    "a4",
+    "a29",
+    "a33"
+   ]
+  }
+ ],
+ "peta_jalan": [
+  {
+   "fase": {
+    "id": "Fondasi dan jembatan",
+    "en": "Foundation and bridge"
+   },
+   "mulai": 2027,
+   "akhir": 2027,
+   "fokus": {
+    "id": "Mulai kewajiban 1 persen dengan pengolahan bersama, lengkapi aturan, dan putuskan investasi Cilacap.",
+    "en": "Start the 1 percent obligation on co-processing, complete rules and take the Cilacap investment decision."
+   },
+   "hasil": [
+    {
+     "id": "Volume wajib dan harga acuan diumumkan.",
+     "en": "Obligated volume and reference price published."
+    },
+    {
+     "id": "Keputusan investasi dan mitra teknologi Cilacap.",
+     "en": "Cilacap investment decision and technology partner."
+    },
+    {
+     "id": "METI: forum industri SAF dan kerja sama sertifikasi.",
+     "en": "METI: SAF industry forum and certification cooperation."
+    }
+   ],
+   "gerbang": {
+    "id": "Keputusan investasi diteken dan pasokan 1 persen di dua bandara terpenuhi.",
+    "en": "Investment decision signed and 1 percent supply met at both airports."
+   }
+  },
+  {
+   "fase": {
+    "id": "Rantai bahan baku",
+    "en": "Feedstock chain"
+   },
+   "mulai": 2028,
+   "akhir": 2028,
+   "fokus": {
+    "id": "Perbesar pengumpulan dan ketertelusuran sambil membangun kilang.",
+    "en": "Scale collection and traceability while the refinery is built."
+   },
+   "hasil": [
+    {
+     "id": "Pengumpulan jelantah ratusan ribu ton dengan kontrak pasok.",
+     "en": "Contracted used oil collection in the hundreds of thousands of tonnes."
+    },
+    {
+     "id": "Sistem telusur residu berjalan.",
+     "en": "Residue traceability running."
+    },
+    {
+     "id": "METI: lanjutan forum dan sertifikasi serta laporan kemajuan.",
+     "en": "METI: continued forum and certification plus a progress report."
+    }
+   ],
+   "gerbang": {
+    "id": "Sekurangnya 70 persen bahan baku tahun pertama kilang terikat kontrak.",
+    "en": "At least 70 percent of first-year refinery feed under contract."
+   }
+  },
+  {
+   "fase": {
+    "id": "Operasi skala penuh",
+    "en": "Full-scale operation"
+   },
+   "mulai": 2029,
+   "akhir": 2030,
+   "fokus": {
+    "id": "Operasikan kilang hijau Cilacap dan naikkan campuran ke 5 persen secara bertahap.",
+    "en": "Commission the Cilacap green refinery and step up to a 5 percent blend."
+   },
+   "hasil": [
+    {
+     "id": "Kilang beroperasi mulai September 2029.",
+     "en": "Refinery operating from September 2029."
+    },
+    {
+     "id": "Campuran 5 persen tercapai pada 2030.",
+     "en": "5 percent blend reached in 2030."
+    }
+   ],
+   "gerbang": {
+    "id": "Utilisasi kilang di atas 70 persen dan premi biaya tertutup tanpa tunggakan.",
+    "en": "Refinery utilisation above 70 percent and premium funded without arrears."
+   }
+  },
+  {
+   "fase": {
+    "id": "Perluasan",
+    "en": "Expansion"
+   },
+   "mulai": 2031,
+   "akhir": 2035,
+   "fokus": {
+    "id": "Perluas ke bandara lain, kapasitas kedua, dan jalur selain HEFA; buka ekspor.",
+    "en": "Extend to more airports, a second plant, non-HEFA pathways and exports."
+   },
+   "hasil": [
+    {
+     "id": "Keputusan atas Plaju atau pabrik swasta kedua.",
+     "en": "Decision on Plaju or a second private plant."
+    },
+    {
+     "id": "Jalur alkohol ke jet diuji skala demonstrasi.",
+     "en": "Alcohol-to-jet tested at demonstration scale."
+    }
+   ],
+   "gerbang": {
+    "id": "Neraca bahan baku menunjukkan pasokan limbah cukup tanpa minyak sawit mentah.",
+    "en": "The feedstock balance shows enough waste supply without crude palm oil."
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "nama": {
+    "id": "Kilang hijau mundur dari 2029",
+    "en": "Green refinery slips beyond 2029"
+   },
+   "peluang": 4,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Tonggak terbuka untuk keputusan investasi dan konstruksi; perbesar pengolahan bersama; siapkan opsi impor SAF.",
+    "en": "Public milestones for investment and construction; expand co-processing; keep a SAF import option."
+   },
+   "sumber": [
+    "a7",
+    "a9",
+    "a10"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Premi tinggi menunda atau melonggarkan kewajiban",
+    "en": "High premium delays or waters down the obligation"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Pembagi biaya diputuskan lebih dulu; batasi pada penerbangan internasional di awal.",
+    "en": "Decide cost sharing first; keep initial scope to international flights."
+   },
+   "sumber": [
+    "a24",
+    "a16",
+    "a2"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jelantah tidak terkumpul cukup",
+    "en": "Not enough used oil collected"
+   },
+   "peluang": 4,
+   "dampak": 4,
+   "mitigasi": {
+    "id": "Aturan pengumpulan, harga beli acuan, dan kontrak dengan usaha makanan besar; residu sebagai cadangan.",
+    "en": "Collection rule, reference buying price and contracts with large food businesses; residues as backup."
+   },
+   "sumber": [
+    "a12",
+    "a23",
+    "a22"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kecurangan asal bahan baku (minyak baru diklaim limbah)",
+    "en": "Feedstock fraud (virgin oil claimed as waste)"
+   },
+   "peluang": 3,
+   "dampak": 5,
+   "mitigasi": {
+    "id": "Telusur digital, audit mendadak, sanksi pencabutan sertifikat.",
+    "en": "Digital traceability, spot audits, certificate withdrawal."
+   },
+   "sumber": [
+    "a4",
+    "a21"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pasar luar menolak bahan baku sawit atau kelebihan pasok SAF menekan harga",
+    "en": "Export markets reject palm feedstock or SAF oversupply depresses price"
+   },
+   "peluang": 3,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Utamakan jelantah, ikat pembeli domestik, rancang kilang lentur antara SAF dan HVO.",
+    "en": "Favour used oil, secure domestic buyers, design flexibility between SAF and HVO."
+   },
+   "sumber": [
+    "a19",
+    "a29"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Perubahan tata kelola ekspor satu pintu mengganggu pasokan residu dan jelantah",
+    "en": "Single-window export reform disrupts residue and used oil supply"
+   },
+   "peluang": 3,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Petunjuk jelas soal alokasi domestik untuk kilang sebelum kewajiban 2027 berjalan.",
+    "en": "Clear guidance on domestic allocation to refineries before the 2027 obligation takes effect."
+   },
+   "sumber": [
+    "a20",
+    "a21"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Gejolak harga minyak dan avtur",
+    "en": "Oil and jet fuel price volatility"
+   },
+   "peluang": 4,
+   "dampak": 3,
+   "mitigasi": {
+    "id": "Formula harga yang mengikuti pasar dengan batas atas dan bawah.",
+    "en": "Market-linked price formula with cap and floor."
+   },
+   "sumber": [
+    "a16"
+   ]
+  }
+ ],
+ "model": {
+  "param": {
+   "permintaan_avtur_kl": {
+    "nilai": 4648137,
+    "min": 1500000,
+    "maks": 5700000,
+    "satuan": {
+     "id": "kiloliter",
+     "en": "kilolitres"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Penjualan avtur nasional 2025. Kewajiban hanya dua bandara, jadi ini batas atas; nilai minimum adalah asumsi cakupan sempit, maksimum setara puncak 2018.",
+     "en": "National jet fuel sales 2025. The obligation covers two airports, so this is an upper bound; the minimum assumes a narrow scope, the maximum equals the 2018 peak."
+    },
+    "sumber": [
+     "a1",
+     "a2",
+     "a32"
+    ]
+   },
+   "pertumbuhan_avtur": {
+    "nilai": 0.035,
+    "min": 0.015,
+    "maks": 0.065,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kenaikan 2024 ke 2025 sekitar 1,6 persen dan 2023 ke 2025 rata-rata 3,6 persen per tahun.",
+     "en": "Growth was about 1.6 percent 2024 to 2025 and 3.6 percent a year 2023 to 2025."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "kadar_awal": {
+    "nilai": 0.001,
+    "min": 0,
+    "maks": 0.003,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "5.075 kiloliter SAF bersih dibagi 4,65 juta kiloliter avtur (hitungan).",
+     "en": "5,075 kilolitres of net SAF over 4.65 million of jet fuel (calculated)."
+    },
+    "sumber": [
+     "a5",
+     "a1"
+    ]
+   },
+   "kadar_target": {
+    "nilai": 0.05,
+    "min": 0.01,
+    "maks": 0.05,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Kewajiban 5 persen pada 2029 sampai 2030.",
+     "en": "5 percent obligation for 2029 to 2030."
+    },
+    "sumber": [
+     "a2"
+    ]
+   },
+   "tahun_awal": {
+    "nilai": 2025,
+    "min": 2025,
+    "maks": 2027,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Tahun data avtur terakhir.",
+     "en": "Latest jet fuel data year."
+    },
+    "sumber": [
+     "a1"
+    ]
+   },
+   "tahun_target": {
+    "nilai": 2030,
+    "min": 2029,
+    "maks": 2030,
+    "satuan": {
+     "id": "tahun",
+     "en": "year"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Akhir periode 5 persen dalam Kepmen.",
+     "en": "End of the 5 percent period in the decree."
+    },
+    "sumber": [
+     "a2"
+    ]
+   },
+   "kapasitas_saf_kl": {
+    "nilai": 5075,
+    "min": 5000,
+    "maks": 20000,
+    "satuan": {
+     "id": "kiloliter per tahun",
+     "en": "kilolitres per year"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Perkiraan produksi bersih SAF unit Cilacap. Volume Dumai dan Balongan belum dilaporkan.",
+     "en": "Estimated net SAF output of the Cilacap unit. Dumai and Balongan volumes not reported."
+    },
+    "sumber": [
+     "a5",
+     "a8"
+    ]
+   },
+   "tambah_kapasitas_kl_tahun": {
+    "nilai": 57000,
+    "min": 0,
+    "maks": 150000,
+    "satuan": {
+     "id": "kiloliter per tahun per tahun",
+     "en": "kilolitres per year each year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kilang Cilacap sekitar 284 ribu kiloliter per tahun (860 per hari, 330 hari) mulai akhir 2029, diratakan selama lima tahun.",
+     "en": "Cilacap about 284 thousand kilolitres a year (860 a day, 330 days) from late 2029, averaged over five years."
+    },
+    "sumber": [
+     "a7"
+    ]
+   },
+   "utilisasi_maks": {
+    "nilai": 0.85,
+    "min": 0.7,
+    "maks": 0.95,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kajian World Economic Forum memakai utilisasi 80 persen; kilang baru yang mapan diasumsikan sedikit lebih tinggi.",
+     "en": "A World Economic Forum study uses 80 percent utilisation; a mature new plant is assumed slightly higher."
+    },
+    "sumber": [
+     "a17"
+    ]
+   },
+   "jelantah_tersedia_t": {
+    "nilai": 715000,
+    "min": 216000,
+    "maks": 1000000,
+    "satuan": {
+     "id": "ton per tahun",
+     "en": "tonnes per year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Potensi terkumpul menurut ICCT; batas bawah dari angka sekitar 18 ribu ton per bulan. Batas atas 1 juta ton adalah asumsi.",
+     "en": "ICCT collectable potential; lower bound from about 18 thousand tonnes a month. The 1 million tonne upper bound is an assumption."
+    },
+    "sumber": [
+     "a12",
+     "a13",
+     "a23"
+    ]
+   },
+   "residu_sawit_tersedia_t": {
+    "nilai": 2000000,
+    "min": 500000,
+    "maks": 4000000,
+    "satuan": {
+     "id": "ton per tahun",
+     "en": "tonnes per year"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Minyak POME sekitar 168 ribu ton per bulan; ekspor 2024 sekitar 4 juta ton dipakai sebagai batas atas, batas bawah asumsi yang tertelusur.",
+     "en": "POME oil about 168 thousand tonnes a month; 2024 exports of about 4 million tonnes as upper bound, lower bound assumes the traceable share."
+    },
+    "sumber": [
+     "a13"
+    ]
+   },
+   "porsi_jelantah": {
+    "nilai": 0.8,
+    "min": 0.3,
+    "maks": 1,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kilang Cilacap dirancang terutama untuk jelantah; residu dan CPO juga tercantum.",
+     "en": "Cilacap is designed mainly for used oil; residues and CPO are also listed."
+    },
+    "sumber": [
+     "a7",
+     "a3"
+    ]
+   },
+   "porsi_residu_sawit": {
+    "nilai": 0.2,
+    "min": 0,
+    "maks": 0.7,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "PFAD dan POME disebut sebagai bahan baku tambahan.",
+     "en": "PFAD and POME are named as additional feedstocks."
+    },
+    "sumber": [
+     "a3",
+     "a4"
+    ]
+   },
+   "porsi_cpo": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.3,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Dianggap nol karena nilai emisi default sawit segar hampir tidak memberi penurunan.",
+     "en": "Set to zero because the default value for fresh palm fruit gives little reduction."
+    },
+    "sumber": [
+     "a14",
+     "a7"
+    ]
+   },
+   "l_saf_per_t_bahan": {
+    "nilai": 900,
+    "min": 780,
+    "maks": 1040,
+    "satuan": {
+     "id": "liter SAF per ton bahan",
+     "en": "litres of SAF per tonne of feed"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Cilacap: 860 kiloliter per hari dari sekitar 311 ribu ton per tahun (sekitar 910, 330 hari). Bawah: rasio 0,59 massa dengan densitas 0,7571. Atas: 1.250 liter dikali 83 persen.",
+     "en": "Cilacap: 860 kilolitres a day from about 311 thousand tonnes a year (about 910, 330 days). Low: 0.59 mass ratio at density 0.7571. High: 1,250 litres times 83 percent."
+    },
+    "sumber": [
+     "a7",
+     "a12",
+     "a18"
+    ]
+   },
+   "harga_saf_usd_l": {
+    "nilai": 2.34,
+    "min": 1.9,
+    "maks": 3.07,
+    "satuan": {
+     "id": "USD per liter",
+     "en": "USD per litre"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "3.090 USD per ton (asumsi IATA 2026, termasuk dampak kewajiban UE dan Inggris) dikonversi dengan densitas 0,7571. Rentang 1,9 sampai 3,07 adalah asumsi.",
+     "en": "USD 3,090 per tonne (IATA 2026 assumption, including EU and UK mandate effects) converted at density 0.7571. The 1.9 to 3.07 range is an assumption."
+    },
+    "sumber": [
+     "a16",
+     "a12"
+    ]
+   },
+   "harga_avtur_usd_l": {
+    "nilai": 1.02,
+    "min": 0.7,
+    "maks": 1.45,
+    "satuan": {
+     "id": "USD per liter",
+     "en": "USD per litre"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Proyeksi IATA 2027 sebesar 162 USD per barel dibagi 159 liter. Rentang adalah asumsi.",
+     "en": "IATA 2027 projection of USD 162 per barrel divided by 159 litres. The range is an assumption."
+    },
+    "sumber": [
+     "a16"
+    ]
+   },
+   "emisi_avtur_kg_l": {
+    "nilai": 3.07,
+    "min": 2.53,
+    "maks": 3.2,
+    "satuan": {
+     "id": "kg CO2e per liter",
+     "en": "kg CO2e per litre"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Garis dasar CORSIA 89 g CO2e per MJ dikali nilai kalor 43,15 MJ per kg dan densitas 0,80 (dua angka konversi ini asumsi). Batas bawah hanya pembakaran.",
+     "en": "CORSIA baseline 89 g CO2e per MJ times 43.15 MJ per kg and density 0.80 (both conversion values are assumptions). Lower bound is combustion only."
+    },
+    "sumber": [
+     "a15"
+    ]
+   },
+   "penurunan_emisi": {
+    "nilai": 0.83,
+    "min": 0.6,
+    "maks": 0.85,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Nilai default: jelantah 13,9, PFAD 20,7, POME 18,1 terhadap 89, sehingga 77 sampai 84 persen; campuran 80 banding 20.",
+     "en": "Default values: used oil 13.9, PFAD 20.7, POME 18.1 against 89, giving 77 to 84 percent; 80 to 20 mix."
+    },
+    "sumber": [
+     "a14",
+     "a15"
+    ]
+   },
+   "capex_usd_per_l_tahun": {
+    "nilai": 3.9,
+    "min": 1.14,
+    "maks": 4.0,
+    "satuan": {
+     "id": "USD per liter kapasitas tahunan",
+     "en": "USD per litre of annual capacity"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Cilacap USD 1,1 miliar atas sekitar 284 juta liter per tahun. Bawah: 1.500 USD per ton kapasitas pabrik total (WEF).",
+     "en": "Cilacap USD 1.1 billion over about 284 million litres a year. Low: USD 1,500 per tonne of total plant capacity (WEF)."
+    },
+    "sumber": [
+     "a7",
+     "a17"
+    ]
+   },
+   "kurs_rp_usd": {
+    "nilai": 18429,
+    "min": 17000,
+    "maks": 19500,
+    "satuan": {
+     "id": "rupiah per USD",
+     "en": "rupiah per USD"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Kurs acuan 24 Desember 2026; rentang adalah asumsi.",
+     "en": "Reference rate of 24 December 2026; the range is an assumption."
+    },
+    "sumber": [
+     "a31"
+    ]
+   }
+  },
+  "skenario": [
+   {
+    "id": "tren",
+    "nama": {
+     "id": "Tren berlanjut",
+     "en": "Current trend"
+    },
+    "cerita": {
+     "id": "Hanya pengolahan bersama yang bertambah pelan; kilang hijau tidak beroperasi sebelum 2030 dan pengumpulan jelantah tetap rendah. Kewajiban 5 persen jauh meleset.",
+     "en": "Only co-processing grows slowly; the green refinery does not operate before 2030 and used oil collection stays low. The 5 percent obligation is missed by a wide margin."
+    },
+    "ubah": {
+     "tambah_kapasitas_kl_tahun": 2000,
+     "jelantah_tersedia_t": 250000
+    }
+   },
+   {
+    "id": "dasar",
+    "nama": {
+     "id": "Cilacap sesuai jadwal",
+     "en": "Cilacap on schedule"
+    },
+    "cerita": {
+     "id": "Keputusan investasi 2027, kilang beroperasi akhir 2029, pengumpulan jelantah tumbuh ke sekitar setengah juta ton. Kapasitas mendekati 5 persen tetapi tanpa cadangan.",
+     "en": "Investment decision in 2027, refinery operating late 2029, used oil collection grows to about half a million tonnes. Capacity approaches 5 percent with no margin."
+    },
+    "ubah": {
+     "tambah_kapasitas_kl_tahun": 57000,
+     "jelantah_tersedia_t": 500000
+    }
+   },
+   {
+    "id": "cepat",
+    "nama": {
+     "id": "Percepatan bersama swasta",
+     "en": "Accelerated with private plants"
+    },
+    "cerita": {
+     "id": "Selain Cilacap tepat waktu, satu pabrik swasta seperti Sei Mangkei dan pengolahan bersama Dumai serta Balongan beroperasi; residu tertelusur masuk lebih besar. Surplus dapat diekspor.",
+     "en": "Besides Cilacap on time, a private plant such as Sei Mangkei and co-processing at Dumai and Balongan operate; more traceable residue enters. Surplus can be exported."
+    },
+    "ubah": {
+     "tambah_kapasitas_kl_tahun": 100000,
+     "utilisasi_maks": 0.9,
+     "porsi_jelantah": 0.7,
+     "porsi_residu_sawit": 0.3,
+     "porsi_cpo": 0,
+     "residu_sawit_tersedia_t": 3000000
+    }
+   },
+   {
+    "id": "target",
+    "nama": {
+     "id": "Target resmi tercapai",
+     "en": "Official target met"
+    },
+    "cerita": {
+     "id": "Kilang beroperasi tepat waktu ditambah tambahan kapasitas menengah, pembagi biaya premi ditetapkan 2027, dan pengumpulan jelantah penuh sehingga 5 persen tercapai pada 2030.",
+     "en": "The refinery starts on time with some extra capacity, premium cost sharing is set in 2027 and used oil collection reaches potential, so 5 percent is met in 2030."
+    },
+    "ubah": {
+     "tambah_kapasitas_kl_tahun": 72000,
+     "jelantah_tersedia_t": 715000,
+     "kadar_target": 0.05,
+     "tahun_target": 2030
+    }
+   }
+  ]
+ },
+ "celah": [
+  {
+   "id": "Lampiran resmi Kepmen 113/2026 tidak dibuka di JDIH ESDM; isi diambil dari ringkasan hukum dan media, yang berbeda tentang tahun awal 1 persen (2026 atau 2027).",
+   "en": "The official annex of Decree 113/2026 was not opened on the ministry database; content comes from legal and media summaries that differ on the start year of 1 percent (2026 or 2027)."
+  },
+  {
+   "id": "Volume avtur di Soekarno-Hatta dan Ngurah Rai, khususnya penerbangan internasional, tidak ditemukan; Ngurah Rai hanya angka harian sekitar 1.495 kiloliter. Kebutuhan wajib sebenarnya belum bisa dihitung.",
+   "en": "Jet fuel volume at Soekarno-Hatta and Ngurah Rai, especially international flights, was not found; only about 1,495 kilolitres a day for Ngurah Rai. The real obligated volume cannot yet be computed."
+  },
+  {
+   "id": "Produksi SAF bersih belum bisa dipastikan: perkiraan resmi 5.075 kiloliter per tahun, sementara sekitar 11 juta liter pada Oktober adalah avtur campuran hasil pengolahan bersama (porsi jelantah maksimum 5 persen; Dumai dilaporkan sudah mencapai 5 persen), bukan SAF bersih.",
+   "en": "Neat SAF output is uncertain: the official estimate is 5,075 kilolitres a year, while the roughly 11 million litres in October is co-processed blended jet fuel (used cooking oil share at most 5 percent; Dumai reportedly reached 5 percent), not neat SAF."
+  },
+  {
+   "id": "Status kilang Cilacap bertentangan: paparan di COP31 menyebut tahap konstruksi, sedangkan keterangan September menyebut keputusan investasi belum selesai dan konstruksi 2027.",
+   "en": "Cilacap status conflicts: a COP31 presentation says under construction, while September statements say the investment decision is pending with construction from 2027."
+  },
+  {
+   "id": "Volume produksi HVO tahunan, kapasitas HVO terpisah, dan jadwal Plaju tidak ditemukan.",
+   "en": "Annual HVO output, separate HVO capacity and a Plaju schedule were not found."
+  },
+  {
+   "id": "Harga acuan bioavtur dan sumber penutup selisih harga belum ditemukan.",
+   "en": "No bio-jet reference price or premium funding source was found."
+  },
+  {
+   "id": "MoU pabrik 1 juta ton dengan perusahaan Tiongkok hanya dari buletin sekunder; nilai, lokasi, dan bahan baku tidak diketahui sehingga tidak dimasukkan ke model.",
+   "en": "The 1 million tonne plant MoU with Chinese firms comes only from a secondary bulletin; value, site and feedstock are unknown so it is excluded from the model."
+  },
+  {
+   "id": "Indonesia tercatat sebagai pendukung ikrar Belem 4x per 28 September 2026 menurut laporan IEA yang diluncurkan di COP31 (32 negara). Tidak ditemukan keputusan resmi COP31 tentang SAF, sehingga dorongan SAF di peta jalan tidak ditulis sebagai hasil COP.",
+   "en": "Indonesia is listed as a Belem 4x endorser as of 28 September 2026 in the IEA report launched at COP31 (32 countries). No formal COP31 decision on SAF was found, so the roadmap's SAF push is not presented as a COP outcome."
+  },
+  {
+   "id": "Halaman UNFCCC tidak bisa dibaca (kosong); hasil COP31 diambil dari UN News.",
+   "en": "UNFCCC pages could not be read (empty); the COP31 outcome comes from UN News."
+  },
+  {
+   "id": "Laporan USDA Biofuels Annual 2026 dan beberapa laman menolak akses sehingga tidak dipakai.",
+   "en": "The USDA 2026 biofuels report and some pages refused access and were not used."
+  },
+  {
+   "id": "Angka pengumpulan jelantah dan minyak POME adalah kajian dengan metode berbeda, bukan statistik resmi.",
+   "en": "Used oil and POME oil quantities are study estimates with different methods, not official statistics."
+  },
+  {
+   "id": "Nilai kalor dan densitas untuk emisi avtur per liter adalah asumsi teknis, bukan dari sumber yang dibuka.",
+   "en": "The heating value and density used for emissions per litre are technical assumptions, not from an opened source."
+  },
+  {
+   "id": "Kapasitas kilang baru Cilacap berbeda antar sumber: 860 sampai 887 kiloliter per hari, sedangkan paparan Pertamina di COP31 menyebut sekitar 185.000 kiloliter SAF campuran per tahun. Peta jalan SAF nasional, dikutip ICCT, memperkirakan 1 persen pada 2027 setara 60.000 kiloliter.",
+   "en": "Figures for the new Cilacap refinery differ: 860 to 887 kilolitres a day, while Pertamina's COP31 presentation cited about 185,000 kilolitres of blended SAF a year. The national SAF roadmap, as cited by ICCT, puts 1 percent in 2027 at 60,000 kilolitres."
+  }
+ ],
+ "sumber": {
+  "a1": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025 (tabel 6.2.4 penjualan BBM)",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  },
+  "a2": {
+   "judul": "Ringkasan Kepmen ESDM 113.K/EK.05/MEM.E/2026 tentang penahapan pemanfaatan bahan bakar nabati",
+   "penerbit": "Veritask",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://veritask.ai/id/artikel/badan-usaha-wajib-terapkan-pencampuran-bahan-bakar-nabati-secara-bertahap-berdasarkan-keputusan-menteri-energi-dan-sumber-daya-mineral-nomor-113-k-ek-05-mem-e-2026"
+  },
+  "a3": {
+   "judul": "Mandatori bioavtur 1% dimulai 2027 di Bandara Soetta, Ngurah Rai",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026-04-14",
+   "url": "https://www.bloombergtechnoz.com/detail-news/106033/mandatori-bioavtur-1-dimulai-2027-di-bandara-soetta-ngurah-rai"
+  },
+  "a4": {
+   "judul": "Advancing SAF deployment in the Asia and Pacific region (DGCA/61 DP/07/02, disampaikan Indonesia)",
+   "penerbit": "ICAO, Ditjen Perhubungan Udara Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-07",
+   "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2026/2026%20DGCA61/Agenda%20Item07-Aviation%20and%20Environment/61-DP-07-02-IDN-ADVANCING-SAF-DEPLOYMENT-IN-THE-ASIA-AND-PACIFIC-REGION.pdf"
+  },
+  "a5": {
+   "judul": "Tinjau pengembangan SAF di Cilacap",
+   "penerbit": "Sekretariat Wakil Presiden RI",
+   "tahun": 2026,
+   "tanggal": "2026-10-26",
+   "url": "https://wapresri.go.id/tinjau-pengembangan-saf-di-cilacap-wapres-dorong-inovasi-energi-ramah-lingkungan-dan-pemberdayaan-perempuan/"
+  },
+  "a6": {
+   "judul": "Pertamina Patra Niaga olah jelantah jadi 11 juta liter bioavtur",
+   "penerbit": "Sawit Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-10-27",
+   "url": "https://sawitindonesia.com/tinjau-kilang-cilacap-bersama-wapres-gibran-pertamina-patra-niaga-olah-jelantah-jadi-11-juta-liter-bioavtur"
+  },
+  "a7": {
+   "judul": "Pertamina targetkan proyek biorefinery Cilacap Rp19 triliun beroperasi 2029",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-11",
+   "url": "https://katadata.co.id/berita/energi/6aa338c250f04/pertamina-targetkan-proyek-biorefinery-cilacap-rp19-triliun-beroperasi-2029"
+  },
+  "a8": {
+   "judul": "Investasi US$1,1 miliar, biorefinery Cilacap ditargetkan produksi 887 KL biofuel per hari",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-09-10",
+   "url": "https://investortrust.id/business/115854/investasi-us-1-1-miliar-biorefinery-cilacap-ditargetkan-produksi-887-kl-biofuel-per-hari"
+  },
+  "a9": {
+   "judul": "Pertamina siapkan kilang Cilacap-Dumai untuk produksi avtur hijau",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-16",
+   "url": "https://www.cnbcindonesia.com/news/20261216180616-4-794874/pertamina-siapkan-kilang-cilacap-dumai-untuk-produksi-avtur-hijau"
+  },
+  "a10": {
+   "judul": "Setelah Cilacap, Pertamina bidik green refinery di Plaju",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-10",
+   "url": "https://wartaekonomi.co.id/read646876/setelah-cilacap-pertamina-bidik-green-refinery-di-plaju"
+  },
+  "a11": {
+   "judul": "Dua kilang Pertamina raih sertifikasi internasional untuk produksi SAF",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-02-28",
+   "url": "https://wartaekonomi.co.id/read602646/dua-kilang-pertamina-raih-sertifikasi-internasional-untuk-produksi-saf"
+  },
+  "a12": {
+   "judul": "Program insentif fiskal untuk memproduksi bioavtur dari minyak jelantah di Indonesia (ID 513)",
+   "penerbit": "ICCT",
+   "tahun": 2025,
+   "tanggal": "2025-11",
+   "url": "https://theicct.org/wp-content/uploads/2025/11/ID-513-%E2%80%93-Indonesia-SAF-BH_brief_final.pdf"
+  },
+  "a13": {
+   "judul": "Indonesia's bio feedstock potential for sustainable aviation fuel",
+   "penerbit": "ECADIN",
+   "tahun": 2025,
+   "tanggal": "2025-10-26",
+   "url": "https://ecadin.org/indonesias-bio-feedstock-potential-for-sustainable-aviation-fuel-saf/"
+  },
+  "a14": {
+   "judul": "CORSIA default life cycle emissions values for CORSIA eligible fuels (November 2026)",
+   "penerbit": "ICAO",
+   "tahun": 2026,
+   "tanggal": "2026-11",
+   "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Fuels/ICAO-document-06-Default-Life-Cycle-Emissions-November-2026.pdf"
+  },
+  "a15": {
+   "judul": "CORSIA methodology for calculating actual life cycle emissions values (June 2022)",
+   "penerbit": "ICAO",
+   "tahun": 2022,
+   "tanggal": "2022-06",
+   "url": "https://www.icao.int/sites/default/files/sp-files/environmental-protection/CORSIA/Documents/CORSIA_Eligible_Fuels/ICAO%20document%2007%20-%20Methodology%20for%20Actual%20Life%20Cycle%20Emissions%20-%20June%202022.pdf"
+  },
+  "a16": {
+   "judul": "IATA Fuel fact sheet (diperbarui Desember 2026)",
+   "penerbit": "IATA",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-fuel/"
+  },
+  "a17": {
+   "judul": "Financing Sustainable Aviation Fuels: case studies and implications",
+   "penerbit": "World Economic Forum",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://reports.weforum.org/docs/WEF_Financing_Sustainable_Aviation_Fuels_2025.pdf"
+  },
+  "a18": {
+   "judul": "Study on supply and demand potential of SAF in ASEAN, final report",
+   "penerbit": "NEDO Jepang",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.nedo.go.jp/content/800053990.pdf"
+  },
+  "a19": {
+   "judul": "Sustainable aviation fuels in Southeast Asia",
+   "penerbit": "IRENA",
+   "tahun": 2024,
+   "tanggal": "2024-12",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Dec/IRENA_Sustainable_aviation_fuel_Southeast_asia_2024.pdf"
+  },
+  "a20": {
+   "judul": "Permendag 16 Tahun 2026 tentang ekspor komoditas sumber daya alam strategis (produk turunan sawit)",
+   "penerbit": "Kementerian Perdagangan",
+   "tahun": 2026,
+   "tanggal": "2026-06-01",
+   "url": "https://jdih.kemendag.go.id/uploads/peraturan/2026/1787187597_d6e07d34ef2be4cc41b6.pdf"
+  },
+  "a21": {
+   "judul": "Permendag baru batasi ekspor minyak jelantah dan residu sawit (Permendag 2/2025)",
+   "penerbit": "Kompas.com",
+   "tahun": 2025,
+   "tanggal": "2025-01-12",
+   "url": "https://money.kompas.com/read/2025/01/12/120519626/permendag-baru-pemerintah-batasi-ekspor-minyak-jelantah-dan-residu-sawit"
+  },
+  "a22": {
+   "judul": "Kopdes jadi titik kumpul minyak jelantah",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-10-29",
+   "url": "https://finance.detik.com/energi/d-8730274/kopdes-jadi-titik-kumpul-minyak-jelantah-sebelum-disulap-jadi-bioavtur"
+  },
+  "a23": {
+   "judul": "Menabung berkelanjutan dengan minyak jelantah (mengutip BRIN April 2025)",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "tanggal": "2026-12-07",
+   "url": "https://esgnow.republika.co.id/berita/tpom0i483/menabung-berkelanjutan-berdayakan-pengusaha-ultramikro-legat-minyak-jelantah"
+  },
+  "a24": {
+   "judul": "Target bioavtur 5% pada 2029, Garuda soroti kesenjangan harga dan pasokan SAF",
+   "penerbit": "Ecobiz Asia",
+   "tahun": 2026,
+   "tanggal": "2026-11-28",
+   "url": "https://ecobiz.asia/target-bioavtur-5-pada-2029-garuda-soroti-kesenjangan-harga-dan-pasokan-saf/"
+  },
+  "a25": {
+   "judul": "RI targetkan 1% penerbangan internasional pakai avtur ramah lingkungan di 2027",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-06-26",
+   "url": "https://katadata.co.id/berita/energi/6a3df9d2a430b/ri-targetkan-1-penerbangan-internasional-pakai-avtur-ramah-lingkungan-di-2027"
+  },
+  "a26": {
+   "judul": "Pertamina supplies first SAF to Virgin Australia",
+   "penerbit": "Argus Media",
+   "tahun": 2024,
+   "tanggal": "2024-09-19",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2609726-pertamina-supplies-first-saf-to-virgin-australia"
+  },
+  "a27": {
+   "judul": "COP31 ends without climate pact",
+   "penerbit": "UN News",
+   "tahun": 2026,
+   "tanggal": "2026-11-22",
+   "url": "https://news.un.org/en/story/2026/11/1168855"
+  },
+  "a28": {
+   "judul": "Policy is key for COP30 sustainable fuels pledge (Belem 4x)",
+   "penerbit": "Argus Media",
+   "tahun": 2025,
+   "tanggal": "2025-12-23",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2769232-policy-is-key-for-cop-30-sustainable-fuels-pledge"
+  },
+  "a29": {
+   "judul": "South-East Asia's SAF market prepares for liftoff",
+   "penerbit": "The Star",
+   "tahun": 2026,
+   "tanggal": "2026-03-27",
+   "url": "https://www.thestar.com.my/esg/2026/03/27/south-east-asias-saf-market-prepares-for-liftoff"
+  },
+  "a30": {
+   "judul": "Chinese company to build a 1-million-ton SAF plant in Indonesia",
+   "penerbit": "China Hydrogen Bulletin (Substack)",
+   "tahun": 2026,
+   "tanggal": "2026-11-23",
+   "url": "https://chinahydrogen.substack.com/p/chinese-company-to-build-a-1-million"
+  },
+  "a31": {
+   "judul": "Kurs acuan USD/IDR 24 Desember 2026",
+   "penerbit": "Frankfurter (kurs acuan Bank Sentral Eropa)",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://api.frankfurter.dev/v1/2026-12-24?from=USD&to=IDR"
+  },
+  "a32": {
+   "judul": "Komut Pertamina tinjau pasokan avtur di Bali",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-06-14",
+   "url": "https://www.cnbcindonesia.com/news/20260614112307-4-742671/komut-pertamina-tinjau-pasokan-avtur-di-bali-jelang-peningkatan-trafik"
+  },
+  "a33": {
+   "judul": "Pertamina strengthens SAF ecosystem ahead of 2027 launching",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-09-15",
+   "url": "https://gapki.id/en/news/2026/09/15/pertamina-strengthens-saf-ecosystem-ahead-of-2027-launching/"
+  },
+  "a34": {
+   "judul": "COP30 Belém Sustainable Fuels Pledge: tracking report",
+   "penerbit": "International Energy Agency",
+   "tahun": 2026,
+   "tanggal": "2026-11",
+   "url": "https://www.iea.org/files/e0485e00-dc39-49d9-b072-e3657dde83b2/COP30BelemSustainableFuelsPledge_TrackingReport.pdf"
+  }
+ }
+}

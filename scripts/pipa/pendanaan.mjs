@@ -2,6 +2,7 @@
 //   node scripts/pipa/pendanaan.mjs <tgl>
 // Masukan: pendanaan_internasional, jetp_cipp, obligasi_hijau, karbon_proyek, insentif, keuangan (public/data) + data/pendanaan/skema_kurasi.json.
 // Nilai proyek memakai kurs Rp per US$ bertanggal (sama dengan layar Direktori); tiap baris wajib bersumber (KP D5).
+import { pasang, buangBaris, bacaPelengkap } from './pelengkap.mjs';
 import { tanpaAntara } from './buang_antara.mjs';
 import { KURS_USD_IDR, KURS_TANGGAL, KURS_SUMBER } from '../../public/inti/kurs.js';
 import fs from 'node:fs';
@@ -253,6 +254,7 @@ export function rakit(tgl) {
   tautkanNama(proyek, baca('public/data/proyek.json').baris);
   if (fs.existsSync(ft)) terapkanTautan(proyek, baca('data/pendanaan/tautan_proyek.json'));
   proyek = proyek.map((p) => JSON.parse(JSON.stringify(p).replace(/\s*[—–]\s*/g, ' - '))).sort((a, b) => a.id.localeCompare(b.id));
+  for (const p of bacaPelengkap('pendanaan.json')) { pasang({ skema, proyek }, p); buangBaris(proyek, p); }   // isian dan koreksi bersumber
   skema.sort((a, b) => JENIS_SKEMA.indexOf(a.jenis) - JENIS_SKEMA.indexOf(b.jenis) || a.id.localeCompare(b.id));
   const sumber = [...pi.sumber, ...jt.sumber, ...ob.sumber, ...kb.sumber, ...ins.sumber, ...ke.sumber].map(({ id, judul, penerbit, url: u, lisensi }) => ({ id, judul, penerbit, url: u, lisensi }));
   return { skema, proyek, negara: rakitNegara(proyek), ringkasan: ringkasan(skema, proyek), pendana: rakitPendana(proyek, baca('public/data/proyek.json').baris, Object.fromEntries(jt.baris.filter((j) => j.ebt === true && Number.isFinite(j.kapasitas_mw)).map((j) => ['pd_' + j.id, j.kapasitas_mw]))), sumber: [...new Map(sumber.map((s) => [s.id + s.url, s])).values()] };
