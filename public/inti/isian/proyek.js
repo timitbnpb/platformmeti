@@ -161,7 +161,7 @@ const lelang = jenisBaru({
   susun: (isi, meta) => ({
     id: meta.id, kapasitas_mw: null, kapasitas_satuan: "MW", lokasi: { teks: "", kode_bps: [] }, pemenang: [], peserta: [], peserta_jumlah: null, harga: null, investasi_usd_juta: null,
     proyek_id: [], program_id: [], regulasi_id: [], catatan: "", ...barisLelang(isi, meta), tahun: +isi.tanggal.slice(0, 4),
-    riwayat: [{ tahap: isi.tahap, tanggal: isi.tanggal, presisi: "hari", catatan: "", sumber_id: meta.id }], sumber_id: meta.id, tingkat_bukti: meta.bukti,
+    riwayat: [{ tahap: isi.tahap, tanggal: isi.tanggal, presisi: "hari", catatan: "", sumber_id: meta.id }], sumber_id: meta.id, tingkat_bukti: meta.bukti, tanggal_cek: meta.tanggal,
   }),
   urai: uraiLelang,
   terap(b, beda, meta) {

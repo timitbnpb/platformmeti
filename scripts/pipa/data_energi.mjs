@@ -112,8 +112,8 @@ export function bangunPltsAtap(seed, bt) {
       permintaan_data: { status: 'draf', disusun: '2026-12-29', dikirim: null },
       keterangan: 'Kuota PLTS atap PLN per regional (Tabel 2.6 RUPTL 2025-2034; kerangka Permen ESDM 2/2024: kuota per periode 5 tahun, dievaluasi tahunan, dipublikasikan IUPTLU). Kuota per UP3/klaster tidak dipublikasikan di dokumen ini.',
       celah: [
-        'Realisasi (MW) dan jumlah pelanggan PLTS atap belum ditemukan pada sumber resmi yang boleh dipanen (laman EBTKE tidak menyediakan data terbuka); kolom dikosongkan.',
-        'Kuota per sistem/UP3 (aplikasi PLN Mobile) tidak dipanen; hanya 4 regional dari RUPTL.',
+        'Realisasi (MW) dan jumlah pelanggan PLTS atap belum kami temukan di sumber resmi terbuka; kolom dikosongkan.',
+        'Kuota per sistem atau UP3 hanya ada di aplikasi PLN Mobile; di sini hanya empat regional dari RUPTL.',
         'Angka kuota RUPTL dapat berubah (dievaluasi tiap tahun); ini angka dokumen 2025.',
       ],
     },

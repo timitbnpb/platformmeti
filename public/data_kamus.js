@@ -8,7 +8,7 @@ export function artiKolom(kam, kolom, bahasa = "id") {
   const i = BHS[bahasa] ?? 0, ruas = kolom.split(".").map((r) => kam.kolom[r]?.split("|"));
   if (ruas.some((r) => !r)) return null;
   const kode = ruas.at(-1)[3]; // kode satuan di luar daftar ditulis apa adanya (MW, GWh)
-  return { arti: ruas.map((r) => r[i]).join(" · "), satuan: kam.satuan[kode]?.split("|")[i] ?? kode };
+  return { arti: ruas.map((r) => r[i]).join(", "), satuan: kam.satuan[kode]?.split("|")[i] ?? kode };
 }
 /** [[kolom, arti, satuan]] untuk kolom CSV sebuah kumpulan utama; [] untuk berkas lain. rows = baris yang diunduh. */
 export function kamusBerkas(kam, berkas, rows, bahasa) {

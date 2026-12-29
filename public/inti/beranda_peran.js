@@ -24,8 +24,8 @@ function modul(d, baru, statis) {
   const adm = d.peran === "admin" || d.peran === "super", m = [];
   // "Yang menunggu Anda": tiap butir tautan ke tindakannya; tanpa butir kartunya tidak digambar
   const tg = tagihanBuka(statis.tagihan);
-  const butir = (ik, label, ket, href, ekor = "") => `<li><a href="${esc(href)}">${ikon(ik, 16)}<span><small>${esc(label)}</small> ${esc(ket)}</span>${ekor}</a></li>`;
-  const tunggu = (d.menunggu || []).map((x) => butir(IK_TUNGGU[x.jenis] || "daftar", t("bp.tunggu." + x.jenis), x.nama, x.tautan, x.tgl ? `<small>${esc(tanggal(x.tgl))}</small>` : ""));
+  const butir = (ik, label, ket, href, tgl = "") => `<li><a href="${esc(href)}">${ikon(ik, 16)}<span><small>${esc(label)}</small> ${esc(ket)}</span>${tgl ? `<small>${esc(tgl)}</small>` : ""}</a></li>`;
+  const tunggu = (d.menunggu || []).map((x) => butir(IK_TUNGGU[x.jenis] || "daftar", t("bp.tunggu." + x.jenis), x.nama, x.tautan, x.tgl ? tanggal(x.tgl) : ""));
   if (tg) tunggu.push(butir("transaksi", t("sy3.iuran." + tg.st), t(tg.jatuhTempo ? "sy3.iuran.tagihan_s" : "sy3.iuran.tagihan_s0", { tahun: tg.tahun, nominal: rupiah(tg.nominal), tgl: tg.jatuhTempo ? tanggal(tg.jatuhTempo) : "" }) + (tg.lain ? " " + t("sy3.iuran.lain", { n: angka(tg.lain) }) : ""), "/kta#tagihan"));
   if (tunggu.length) m.push(kartu({ ik: "jam", judul: t("bp.tunggu.j"), kelas: "bp-lebar", isiHtml: `<ul class="bp-antre">${tunggu.join("")}</ul>` }));
   // keanggotaan: status KTA, atau satu kartu tenang "Cara menjadi anggota" (Q-18) bila belum punya

@@ -105,6 +105,6 @@ export function bangun(tgl = new Date().toISOString().slice(0, 10)) {
   };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const d = bangun(process.argv[2]); fs.writeFileSync(AKAR + 'public/data/lokasi_hijau.json', JSON.stringify(d) + '\n');
+  const d = bangun(process.argv[2]?.replace(/^--tanggal=/, '')); fs.writeFileSync(AKAR + 'public/data/lokasi_hijau.json', JSON.stringify(d) + '\n');
   console.log(d.meta.jumlah, 'kawasan;', d.meta.jumlah_titik_tepat, 'titik tepat;', d.meta.jumlah_jaringan, 'dengan jarak jaringan;', d.ppa.length, 'PPA terpetakan');
 }
