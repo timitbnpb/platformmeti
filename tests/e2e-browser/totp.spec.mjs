@@ -129,6 +129,16 @@ test("TOTP 3. kode pemulihan sekali pakai: dipakai ulang ditolak dengan pesan, k
 });
 }); // serial
 
+test("persetujuan yang dicentang sebelum skrip halaman siap tidak hilang", async ({ page }) => {
+  let lepas; const tahan = new Promise((r) => { lepas = r; });
+  await page.route("**/api/saya", async (r) => { await tahan; await r.continue(); });   // skrip /masuk menunggu jawaban ini
+  await page.goto("/masuk", { waitUntil: "domcontentloaded" });
+  await page.locator("#setuju").check();
+  lepas();
+  await expect(page.locator("#kirim")).toHaveAttribute("aria-disabled", "false");
+  await expect(page.locator("#setuju")).toBeChecked();
+});
+
 test("fragmen #totp= (alur Google): tiket dibuang dari bilah alamat, langkah kedua tampil, tiket rusak diabaikan", async ({ page }) => {
   await page.goto("/masuk?ke=%2Fdirektori#totp=" + "a".repeat(64));
   await expect(page.locator("#form2")).toBeVisible();
