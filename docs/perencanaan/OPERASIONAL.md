@@ -24,6 +24,8 @@ Dari `main`, satu perintah untuk menyamakan, mendorong, dan memastikan situs tay
 4. Push yang terputus dicoba sekali lagi lewat HTTP/1.1.
 5. Menunggu Workers Builds selesai, lalu memeriksa `/api/status`. Tiga jawaban 5xx berarti versi sebelumnya dipasang kembali.
 
+Bila gagal di langkah mana pun: `docs/perencanaan/RANJAU-DEPLOY.md`.
+
 Memeriksa tanpa mendorong: `npm run dorong -- periksa`. Bila Workers Builds mati: `npm run dorong -- terbit` (menerbitkan `origin/main` dari komputer ini). Uji penuh tetap jalan di CI. Penjaga: `tests/dorong.test.mjs`.
 
 ## (b) Cadangan dan latihan pulih

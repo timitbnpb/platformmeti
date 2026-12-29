@@ -21,6 +21,8 @@ Lalu ucapkan kontrak kerja: CAKUPAN (berkas yang disentuh), DI LUAR (yang tidak)
 | `tests/**` | RENCANA-UJI | `gerbang` |
 | `package.json`, `wrangler.jsonc`, CI, `scripts/agents/**`, `.claude/**` | DT §8.6 | `mekanik` |
 
+Push, CI, atau tayang gagal: `docs/perencanaan/RANJAU-DEPLOY.md` dulu (skill `beresin-gagal-deploy`). Data sumber berubah: `npm run turunan`.
+
 Daftar lengkap berikut bisa/tidak bisa: **`.claude/ilmu-agent/KATALOG.md`** (generate).
 
 ### Rantai otoritas dokumen

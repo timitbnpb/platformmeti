@@ -6,6 +6,8 @@
 akar=$(git rev-parse --show-toplevel) && cd "$akar" || exit 1
 umum=$(cd "$(git rev-parse --git-common-dir)" && pwd) || exit 1
 situs=${SITUS:-https://direktori.metiires.or.id}; repo=timitbnpb/platformmeti; wr="$akar/node_modules/wrangler/bin/wrangler.js"
+# Klon yang belum pernah `npm install` tidak punya gerbang push sama sekali (RANJAU-DEPLOY.md R-02)
+[ "$(git config core.hooksPath)" = .githooks ] || { git config core.hooksPath .githooks; echo "Gerbang push belum terpasang di sini, dipasang sekarang."; }
 # satu dorongan sekaligus per repo: sesi kedua diberi tahu, bukan saling menimpa
 kunci="$umum/dorong.kunci"
 if ! mkdir "$kunci" 2>/dev/null; then

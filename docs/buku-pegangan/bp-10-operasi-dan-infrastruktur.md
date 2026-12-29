@@ -1193,6 +1193,7 @@ Variabel yang hanya dibaca skrip terminal (bukan Worker): `SEED_SANDI`, `WORKER_
 | `npm run uji:browser` | Playwright terhadap Worker lokal sungguhan |
 | `npm run uji:live` | uji asap GET terhadap produksi |
 | `npm run dorong` | samakan dengan GitHub, dorong `main`, tunggu tayang, periksa situs (bagian 9) |
+| `npm run turunan` | bangun ulang data turunan memakai urutan yang benar, sesudah data sumber berubah; gagal push, CI, atau tayang: `docs/perencanaan/RANJAU-DEPLOY.md` |
 | `npm run prepare` | memasang `.githooks` (otomatis saat `npm install`) |
 | `npm run agents:build`, `npm run agents:check` | bangkitkan dan periksa definisi agent |
 | `npm run token:ukur` | ukur token pembacaan agent |

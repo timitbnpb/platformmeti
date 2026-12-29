@@ -14,6 +14,7 @@
     "dev": "wrangler dev",
     "prepare": "git config core.hooksPath .githooks || true",
     "dorong": "sh scripts/agents/dorong.sh",
+    "turunan": "sh scripts/mesin/turunan.sh",
     "agents:build": "node scripts/agents/build.mjs",
     "agents:check": "node scripts/agents/build.mjs --cek",
     "token:ukur": "node scripts/token-ukur.mjs",
