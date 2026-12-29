@@ -20,6 +20,8 @@
   "pembangkitan_gwh": "Listrik yang dibangkitkan|Electricity generated|发电量|GWh",
   "sumber_id": "Kode sumber di berkas|Source code within the file|文件内来源编号|k",
   "tingkat_bukti": "Tingkat bukti sumber|Evidence level of the source|来源证据等级|t",
+  "cek": "Pemeriksaan kabar proyek|Project news check|项目消息核查|t",
+  "sejak": "Kabar terakhir yang ditemukan|Latest news found|最近找到的消息|d",
   "tanggal": "Tanggal data dicatat atau diperiksa|Date recorded or checked|记录或核查日期|d",
   "id": "Kode pengenal baris|Row identifier|行标识|k",
   "nama": "Nama|Name|名称|t",

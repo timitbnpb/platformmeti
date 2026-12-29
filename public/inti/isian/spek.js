@@ -123,7 +123,8 @@ export function gabungIsian(nama, data, daftar) {
         } catch (e) { console.error("isian-gabung", kode, d.id, e?.message); }
       }
       hasil = pasang(hasil, b.jalur, baris);
-      if (b.jalur.length === 1 && hasil.jumlah === lama.length) hasil.jumlah = baris.length;
+      // hanya larik utama: daftar ikutan (mis. sumber) yang kebetulan sama panjang tidak boleh menaikkan jumlah lagi
+      if (b === SPEK.get(kode) && b.jalur.length === 1 && hasil.jumlah === lama.length) hasil.jumlah = baris.length;
     }
   }
   return hasil;

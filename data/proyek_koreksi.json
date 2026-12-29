@@ -2773,6 +2773,7 @@
   {"id": "pj_0173", "medan": "tek", "nilai": null, "sumber": "https://petrominer.com/pln-rampungkan-pembangunan-pltmg-luwuk-40-mw/", "tanggal": "2025-01-11", "catatan": "Mesin gas, bukan hidro (RUPTL menulis PLTMG di halaman lain dokumen yang sama)"},
   {"id": "pj_0165", "medan": "status", "nilai": "konstruksi", "sumber": "https://www.dunia-energi.com/dukung-target-swasembada-energi-arkora-hydro-kebut-konstruksi-dua-pembangkit-listrik/", "tanggal": "2024-12-20", "catatan": "Konstruksi 12,2 persen per November 2024. Dicek 29 Desember 2026."},
   {"id": "pj_0165", "medan": "cod_terbaru", "nilai": 2026, "sumber": "https://www.dunia-energi.com/dukung-target-swasembada-energi-arkora-hydro-kebut-konstruksi-dua-pembangkit-listrik/", "tanggal": "2024-12-20", "catatan": "Target Arkora Hydro semester II 2026"},
+  {"id": "pj_0362", "medan": "cek", "nilai": {"tanggal": "2026-12-29", "sejak": "2026-02"}},
   {"id": "pj_0330", "medan": "cek", "nilai": {"tanggal": "2026-12-29", "sejak": "2025-05"}},
   {"id": "pj_0199", "medan": "cek", "nilai": {"tanggal": "2026-12-29", "sejak": "2025-05"}},
   {"id": "rp_1c290dd1", "medan": "cek", "nilai": {"tanggal": "2026-12-29", "sejak": "2025-05"}},
