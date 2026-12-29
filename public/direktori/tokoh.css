@@ -1,3 +1,6 @@
+/* dipindah dari direktori.css: hanya dipakai modul ini; harus di ATAS supaya aturan modul di bawahnya tetap menang */
+.jm-pk-foto .ak-foto.besar{width:96px;height:96px;object-fit:cover;object-position:center 20%}
+.jm-pk-org span{overflow-wrap:anywhere;text-align:left}
 /* /direktori, gaya modul "tokoh": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
    Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
 
@@ -37,6 +40,3 @@ button.jm-pk-org{cursor:pointer}
 
 /* tombol klaim/perbaiki profil di kepala panel orang */
 .jm-rv-aksi{margin-top:8px;align-self:flex-start}
-/* dipindah dari direktori.css: hanya dipakai modul ini */
-.jm-pk-foto .ak-foto.besar{width:96px;height:96px;object-fit:cover;object-position:center 20%}
-.jm-pk-org span{overflow-wrap:anywhere;text-align:left}

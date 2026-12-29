@@ -295,6 +295,8 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
       if (r.galat) return kabar(tt("skn." + r.galat));
       kabar(tt(simpanDaftar(r.daftar) ? "skn.disimpan" : "kabar.gagal", { n: r.daftar.length }));
     }
+    // daftar digambar ulang: tombol hapus yang ditekan hilang, jadi fokus papan ketik dikembalikan ke tombol simpan skenario
+    if (hapus !== undefined) wadah.querySelector('[data-hit="skenario"]')?.focus();
     nanti(gambarSkenario);
   }
 

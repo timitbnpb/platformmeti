@@ -51,6 +51,7 @@ export function pasang(wadah, { t, N, esc, ikon, ex, sumberHtml, ambilTitik }) {
       return unduhBlob(new Blob([keCsv(barisBanding(daftar, t, N), bahasa())], { type: "text/csv;charset=utf-8" }), "meti-banding-lokasi.csv");
     } else return;
     gambar();
+    wadah.querySelector("[data-simpan]")?.focus(); // kartu digambar ulang: fokus papan ketik tidak boleh jatuh ke body
   };
   gambar();
 }

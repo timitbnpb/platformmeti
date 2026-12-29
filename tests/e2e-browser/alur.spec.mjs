@@ -97,6 +97,15 @@ test("5. direktori: ganti tab lalu isi panel berubah", async ({ page }) => {
   await expect(page.locator("#akLL")).toContainText("ABB");   // lembaga dari berkas terbitan, bukan contoh
 });
 
+// Gaya peta tersebar di public/direktori.css dan public/direktori/lembaga.css; urutan yang salah membuat peta selebar 2px di ponsel tanpa galat apa pun.
+for (const lebar of [1440, 390]) test(`peta organisasi selebar layar di ${lebar}px`, async ({ page }) => {
+  await page.setViewportSize({ width: lebar, height: 844 });
+  await masukApi(page, ANGGOTA);
+  await page.goto("/direktori?tampil=lembaga");
+  await page.getByRole("group", { name: "Sub-tampilan lembaga" }).getByRole("button", { name: "Peta" }).click();
+  await expect.poll(async () => (await page.locator("#akv-lembaga .ak-pta").boundingBox())?.width ?? 0).toBeGreaterThan(lebar - 20);
+});
+
 test("6. paginasi bernomor: halaman 2 mengubah daftar dan aria-current", async ({ page }) => {
   await masukApi(page, ANGGOTA);
   await page.goto("/direktori");

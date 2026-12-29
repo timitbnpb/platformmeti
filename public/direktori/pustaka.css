@@ -1,3 +1,36 @@
+/* dipindah dari direktori.css: hanya dipakai modul ini; harus di ATAS supaya aturan modul di bawahnya tetap menang */
+.ak-brlist{display:grid;gap:12px}
+.ak-tgl{display:grid;gap:4px;font-size:var(--t-kecil);font-weight:700;color:var(--ink2)}
+.ak .ak-tgl input{padding-left:14px;min-height:44px}
+.ak-dokl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ak-dokr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.ak-dikon{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--surface);color:var(--brand2)}
+.ak-dikon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.ak-dokm{display:grid;gap:6px;min-width:0}
+.ak-dokm b a{color:var(--ink);text-decoration:none}
+.ak-bk3{display:grid;align-content:start;gap:6px;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;min-width:0}
+.ak-bk3-smp{all:unset;display:block;cursor:pointer;width:100%;box-sizing:border-box}
+.ak-bk3-besar{width:120px;flex:none;cursor:default}
+.ak-bsmp{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;aspect-ratio:2/3;padding:12px 11px;border-radius:6px 10px 10px 6px;overflow:hidden;color:var(--on-brand);background:linear-gradient(155deg,color-mix(in oklch,var(--w0) 85%,var(--paper)),color-mix(in oklch,var(--w0) 70%,var(--ink)));box-shadow:0 6px 14px color-mix(in srgb,var(--ink) 19%,transparent),inset 5px 0 6px -3px color-mix(in srgb,var(--ink) 27%,transparent);text-align:left}
+.ak-bsmp b{font-family:var(--display);font-size:var(--t-body);line-height:var(--lh-judul);font-weight:700;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;position:relative}
+.ak-bsmp small{font-size:var(--t-label);letter-spacing:0;opacity:.85;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;position:relative}
+.ak-bk3 h4{margin:4px 0 0;font-size:var(--t-body);line-height:var(--lh-rapat)}
+.ak-bk3 h4 button{all:unset;cursor:pointer;font-weight:700;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ak-bk3-pn{margin:0;font-size:var(--t-kecil);color:var(--ink2)}
+.ak-bk3{overflow:hidden}
+.ak-bk3 .ak-pil>*{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ak-bsmp b{overflow-wrap:break-word;word-break:normal;hyphens:auto}
+@media (max-width:700px){
+.ak-bk3{padding:10px}
+.ak-bsmp{padding:9px 8px}
+.ak-bsmp b{font-size:var(--t-kecil);-webkit-line-clamp:6}
+.ak-bsmp small{font-size:var(--t-label)}
+.ak-bkgrid>*{min-width:0}
+.ak-bk3 .ak-pil>*{font-size:var(--t-label);padding-inline:8px;flex:0 1 auto;min-width:0}
+}
+.ak-pnl img,.ak-pnl > svg{width:20px;height:20px;border-radius:50%;object-fit:contain;background:var(--paper);flex:none}
+.ak-bk3-smp img{max-height:280px;object-fit:cover}
+.ak-brk2-x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9}
 /* /direktori, gaya modul "pustaka": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
    Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */.ak-dokm b a:hover{color:var(--brand2)}
 @media (max-width:600px) {.ak-dokr{grid-template-columns:auto minmax(0,1fr)}
@@ -39,36 +72,3 @@ button.ak-pnl{cursor:pointer}button.ak-pnl:hover{border-color:var(--brand2)}
 .ak-lbr dd.ak-dd-lg{display:flex;align-items:center;gap:8px}
 /* L16: kartu buku dan baris dokumen utuh bisa diklik */
 .ak-bk3[data-bk],.ak-dokr[data-href]{cursor:pointer}.ak-bk3[data-bk]:hover,.ak-dokr[data-href]:hover{border-color:var(--brand2)}
-/* dipindah dari direktori.css: hanya dipakai modul ini */
-.ak-brlist{display:grid;gap:12px}
-.ak-tgl{display:grid;gap:4px;font-size:var(--t-kecil);font-weight:700;color:var(--ink2)}
-.ak .ak-tgl input{padding-left:14px;min-height:44px}
-.ak-dokl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ak-dokr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.ak-dikon{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--surface);color:var(--brand2)}
-.ak-dikon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
-.ak-dokm{display:grid;gap:6px;min-width:0}
-.ak-dokm b a{color:var(--ink);text-decoration:none}
-.ak-bk3{display:grid;align-content:start;gap:6px;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;min-width:0}
-.ak-bk3-smp{all:unset;display:block;cursor:pointer;width:100%;box-sizing:border-box}
-.ak-bk3-besar{width:120px;flex:none;cursor:default}
-.ak-bsmp{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;aspect-ratio:2/3;padding:12px 11px;border-radius:6px 10px 10px 6px;overflow:hidden;color:var(--on-brand);background:linear-gradient(155deg,color-mix(in oklch,var(--w0) 85%,var(--paper)),color-mix(in oklch,var(--w0) 70%,var(--ink)));box-shadow:0 6px 14px color-mix(in srgb,var(--ink) 19%,transparent),inset 5px 0 6px -3px color-mix(in srgb,var(--ink) 27%,transparent);text-align:left}
-.ak-bsmp b{font-family:var(--display);font-size:var(--t-body);line-height:var(--lh-judul);font-weight:700;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;position:relative}
-.ak-bsmp small{font-size:var(--t-label);letter-spacing:0;opacity:.85;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;position:relative}
-.ak-bk3 h4{margin:4px 0 0;font-size:var(--t-body);line-height:var(--lh-rapat)}
-.ak-bk3 h4 button{all:unset;cursor:pointer;font-weight:700;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.ak-bk3-pn{margin:0;font-size:var(--t-kecil);color:var(--ink2)}
-.ak-bk3{overflow:hidden}
-.ak-bk3 .ak-pil>*{max-width:100%;overflow:hidden;text-overflow:ellipsis}
-.ak-bsmp b{overflow-wrap:break-word;word-break:normal;hyphens:auto}
-@media (max-width:700px){
-.ak-bk3{padding:10px}
-.ak-bsmp{padding:9px 8px}
-.ak-bsmp b{font-size:var(--t-kecil);-webkit-line-clamp:6}
-.ak-bsmp small{font-size:var(--t-label)}
-.ak-bkgrid>*{min-width:0}
-.ak-bk3 .ak-pil>*{font-size:var(--t-label);padding-inline:8px;flex:0 1 auto;min-width:0}
-}
-.ak-pnl img,.ak-pnl > svg{width:20px;height:20px;border-radius:50%;object-fit:contain;background:var(--paper);flex:none}
-.ak-bk3-smp img{max-height:280px;object-fit:cover}
-.ak-brk2-x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9}

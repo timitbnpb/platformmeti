@@ -1,3 +1,22 @@
+/* dipindah dari direktori.css: hanya dipakai modul ini; harus di ATAS supaya aturan modul di bawahnya tetap menang */
+.ak-tipw-j{font-size:var(--t-kecil);font-weight:700;color:var(--ink2)}
+.ak-tipw-u{font-size:var(--t-kecil);color:var(--ink2)}
+.ak-tipw-u b{font-size:var(--t-h2);font-weight:700;color:var(--ink);line-height:1;margin-right:2px}
+.ak-kj2-ik svg{width:20px;height:20px;fill:none;stroke:var(--on-brand);stroke-width:1.9}
+.ak-kj2-l span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-kj2-l svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor}
+.ak-kj2-u>div{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:6px;align-items:center;padding:6px 10px;border-radius:10px;background:var(--surface)}
+.ak-kj2-u svg{grid-row:1/3;width:16px;height:16px;fill:none;stroke:var(--isi-data);stroke-width:1.9}
+.ak-kj2-u b{font-size:var(--t-body);line-height:var(--lh-judul);color:var(--ink)}
+.ak-ubl2 b{font-size:var(--t-kecil);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-ubl2 small{font-size:var(--t-label);color:var(--ink2)}
+.ak-jj-dmp a{display:grid;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--card)}
+.ak-jj-dmp b{font-size:var(--t-h2);color:var(--data1);font-variant-numeric:tabular-nums}
+.ak-jj-dmp small{font-size:var(--t-kecil);color:var(--line-ctl)}
+.ak-jj-rs li{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:grid;gap:4px}
+.ak-jj-rsk small{flex:none;font-size:var(--t-kecil);color:var(--ink2)}
+.ak-kj2-u>div{flex:1 1 calc(50% - 8px);min-width:0}
+.ak-kj2-p svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.9}
 /* /direktori, gaya modul "riset": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
    Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
 .ak-ublg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
@@ -169,22 +188,3 @@
 .ak-pk2-top ol:has(.ak-pk2-tr:hover) .ak-pk2-tr:not(:hover){opacity:.55}
 @media (max-width:700px) {.ak-pk2-top ol{grid-template-columns:minmax(0,1fr)}
 }
-/* dipindah dari direktori.css: hanya dipakai modul ini */
-.ak-tipw-j{font-size:var(--t-kecil);font-weight:700;color:var(--ink2)}
-.ak-tipw-u{font-size:var(--t-kecil);color:var(--ink2)}
-.ak-tipw-u b{font-size:var(--t-h2);font-weight:700;color:var(--ink);line-height:1;margin-right:2px}
-.ak-kj2-ik svg{width:20px;height:20px;fill:none;stroke:var(--on-brand);stroke-width:1.9}
-.ak-kj2-l span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ak-kj2-l svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor}
-.ak-kj2-u>div{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:6px;align-items:center;padding:6px 10px;border-radius:10px;background:var(--surface)}
-.ak-kj2-u svg{grid-row:1/3;width:16px;height:16px;fill:none;stroke:var(--isi-data);stroke-width:1.9}
-.ak-kj2-u b{font-size:var(--t-body);line-height:var(--lh-judul);color:var(--ink)}
-.ak-ubl2 b{font-size:var(--t-kecil);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ak-ubl2 small{font-size:var(--t-label);color:var(--ink2)}
-.ak-jj-dmp a{display:grid;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--card)}
-.ak-jj-dmp b{font-size:var(--t-h2);color:var(--data1);font-variant-numeric:tabular-nums}
-.ak-jj-dmp small{font-size:var(--t-kecil);color:var(--line-ctl)}
-.ak-jj-rs li{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:grid;gap:4px}
-.ak-jj-rsk small{flex:none;font-size:var(--t-kecil);color:var(--ink2)}
-.ak-kj2-u>div{flex:1 1 calc(50% - 8px);min-width:0}
-.ak-kj2-p svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.9}
