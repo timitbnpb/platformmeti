@@ -12,7 +12,9 @@ import "/inti/sejajar.js";
 /* Halaman akun tidak menggambar kepala situs, jadi inti/kepala.js (dan 20-an modul navigasi, cari, dan akun yang ikut terimpor)
    tidak dimuat. Empat baris di bawah setara cabang fokusAkun di mulaiHalaman(): sesi, bahasa, lalu kerangka situs dilepas.
    Kalau cabang itu berubah di inti/kepala.js, samakan di sini (dijaga tests/muat-malas.test.mjs). */
-const saya = await api("/api/saya").catch(() => ({ masuk: false, galat: true }));
+const [saya, status] = await Promise.all([api("/api/saya").catch(() => ({ masuk: false, galat: true })),
+  // hanya /masuk: tombol Google digambar bersama isi lain (tidak menggeser halaman); lewat 1,5 detik, halaman tampil tanpa tombol itu
+  document.body.dataset.halaman === "masuk" ? fetch("/api/status", { signal: AbortSignal.timeout?.(1500) }).then((r) => r.json()).catch(() => ({})) : {}]);
 await mulaiBahasa(saya.bahasa);
 document.documentElement.classList.add("jm-fokus-akun");
 /* server memastikan tidak ada sesi (habis, dicabut, baru keluar, atau akun akan berganti): KTA offline, cache, dan service worker akun sebelumnya
@@ -159,6 +161,8 @@ if (halaman === "masuk") {
   };
   setuju.addEventListener("change", segarkan);
   document.addEventListener("click", (e) => { if (!setuju.checked && e.target.closest(".jm-tbl-google")) { e.preventDefault(); tampilPesan("galat", () => t("masuk.setuju_perlu")); } });
+  // Masuk dengan Google: tampil hanya bila server menyatakan aktif
+  if (status.google) document.querySelector(".jm-atau")?.insertAdjacentHTML("beforebegin", `<a class="jm-tbl jm-tbl-google" href="/api/masuk/google?ke=${encodeURIComponent(ke)}"><svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span data-i18n="masuk.google">${t("masuk.google")}</span></a>`);
   segarkan();
   if (saya.masuk && params.get("keluar") === "1") { // tombol Keluar gagal di tengah jalan: ulangi sekali, jangan tampilkan "sudah masuk"
     await api("/api/keluar", { metode: "POST" }).catch(() => {});
@@ -236,15 +240,10 @@ if (halaman === "masuk") {
   const tiketG = /^#totp=([0-9a-f]{64})$/.exec(location.hash)?.[1];
   if (location.hash.startsWith("#totp=")) history.replaceState(null, "", location.pathname + location.search);
   if (tiketG && !saya.masuk) langkahDua(tiketG);
-  // Masuk dengan Google: tampil hanya bila server menyatakan aktif; galat balik dari Google lewat ?galat=
+  // galat balik dari Google lewat ?galat=
   const galatG = params.get("galat");
   if (params.get("keluar")) tampilPesan("ok", () => t("masuk.sudah_keluar"));
   if (/^google_[a-z_]+$/.test(galatG || "") && t("masuk." + galatG) !== "masuk." + galatG) tampilPesan("galat", () => t("masuk." + galatG));
-  fetch("/api/status").then((r) => r.json()).then((s) => {
-    const sep = document.querySelector(".jm-atau");
-    if (!s.google || !sep) return;
-    sep.insertAdjacentHTML("beforebegin", `<a class="jm-tbl jm-tbl-google" href="/api/masuk/google?ke=${encodeURIComponent(ke)}"><svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span data-i18n="masuk.google">${t("masuk.google")}</span></a>`);
-  }).catch(() => {});
 } else if (halaman === "aktivasi") {
   // token dari ?token= atau #t=; langsung dihapus dari bilah alamat supaya tidak tersimpan di riwayat
   const hash = new URLSearchParams(location.hash.slice(1));

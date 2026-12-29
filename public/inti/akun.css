@@ -9,6 +9,7 @@
 .jm-ig-atas{display:flex;align-items:center;justify-content:center;gap:12px}
 .jm-ig-logo{display:block;flex:none;align-self:center;margin-bottom:0}
 .jm-ig-logo img{display:block;height:48px;width:auto;max-width:none}
+html:not(.jm-fokus-akun) .jm-ig-isi::before{content:"";flex:none;height:48px} /* tempat logo sampai logonya digambar masuk.js */
 .jm-ig-bahasa img{width:24px;height:24px;border-radius:var(--r-pil);object-fit:cover}
 .jm-ig-bahasa{display:flex;gap:2px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-pil)}
 .jm-ig-bahasa button{display:grid;place-items:center;width:var(--target);height:var(--target);padding:0;border:0;border-radius:var(--r-pil);background:transparent;color:var(--ink2);font:600 var(--t-tombol)/1 var(--font);cursor:pointer}
@@ -125,6 +126,7 @@
   .jm-pg-pil span,.jm-pg-pil small,.jm-pg-info,.jm-pg-kredit{display:none}
   .jm-pg-pil{left:50%;top:auto;bottom:6px;translate:-50% 0;padding:4px;max-width:none}
   .jm-ig-kiri{min-height:0;display:flex;flex-direction:column;padding:16px}
+  .jm-ig-atas{min-height:50px} /* tempat pilihan bahasa, supaya kartu tidak turun saat pilihannya digambar */
   .jm-ig-kiri>.jm-ig-atas,.jm-ig-kiri>.jm-ig-kaki{position:relative;inset:auto;margin-inline:auto;width:100%;max-width:440px}
   .jm-ig-isi{padding:24px 20px;margin:12px auto}
 }
