@@ -134,15 +134,15 @@
   "riwayat": {
    "hari": 30,
    "awal": "2026-11-07",
-   "jumlah": 4882,
+   "jumlah": 4634,
    "per": {
-    "proyek": 663,
+    "proyek": 655,
     "pendanaan": 344,
     "regulasi": 733,
-    "orang": 565,
-    "organisasi": 1715,
+    "orang": 563,
+    "organisasi": 1606,
     "inovasi": 76,
-    "berita": 786
+    "berita": 657
    }
   },
   "rapor": {

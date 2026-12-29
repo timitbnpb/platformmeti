@@ -6,7 +6,7 @@ X-WR-CALNAME:Kalender METI
 X-WR-TIMEZONE:Asia/Jakarta
 BEGIN:VEVENT
 UID:kd_munas_meti_viii_2022@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20220622
 DTEND;VALUE=DATE:20220623
 SUMMARY:Musyawarah Nasional (METI) VIII
@@ -15,70 +15,85 @@ URL:https://www.youtube.com/watch?v=n6a5q4YXRsA
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_001@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250103
 DTEND;VALUE=DATE:20250104
-SUMMARY:KEPPRES 1/2025: Satuan Tugas Percepatan Hilirisasi dan Ketahanan Energi Nasional
+SUMMARY:KEPPRES 1/2025: Satuan Tugas Percepatan Hilirisasi dan Ketahanan En
+ ergi Nasional
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/311880
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_038@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250106
 DTEND;VALUE=DATE:20250107
-SUMMARY:PERMEN 1/2025: Tata Cara Penyelenggaraan Nilai Ekonomi Karbon Sektor Kelautan
+SUMMARY:PERMEN 1/2025: Tata Cara Penyelenggaraan Nilai Ekonomi Karbon Sekto
+ r Kelautan
 DESCRIPTION:Kementerian Kelautan dan Perikanan
 URL:https://peraturan.bpk.go.id/Details/314428
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_039@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250107
 DTEND;VALUE=DATE:20250108
-SUMMARY:PERMEN 5/2025: Tata Cara Pemberian dan Pelaksanaan Penjaminan Pemerintah Serta Penanggungan Risiko dalam Rangka Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik
+SUMMARY:PERMEN 5/2025: Tata Cara Pemberian dan Pelaksanaan Penjaminan Pemer
+ intah Serta Penanggungan Risiko dalam Rangka Percepatan Pengembangan Energ
+ i Terbarukan untuk Penyediaan Tenaga Listrik
 DESCRIPTION:Kementerian Keuangan
 URL:https://peraturan.bpk.go.id/Details/313153
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_040@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250108
 DTEND;VALUE=DATE:20250109
-SUMMARY:PERMEN 2/2025: Perubahan Kedua atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)
+SUMMARY:PERMEN 2/2025: Perubahan Kedua atas Peraturan Menteri Energi dan Su
+ mber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan B
+ iaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan List
+ rik Negara (Persero)
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/328927
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_041@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
-SUMMARY:PERDA 6/2025: Tata Cara Pemberian Persetujuan Terhadap Lokasi dalam Rangka Kegiatan Perdagangan Karbon Sektor Kehutanan di Provinsi Kalimantan Timur
+SUMMARY:PERGUB 6/2025: Tata Cara Pemberian Persetujuan Terhadap Lokasi dala
+ m Rangka Kegiatan Perdagangan Karbon Sektor Kehutanan di Provinsi Kalimant
+ an Timur
 DESCRIPTION:Pemerintah Provinsi Kalimantan Timur
 URL:https://peraturan.bpk.go.id/Details/325885
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_042@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
-SUMMARY:PERMEN 3/2025: Konservasi Energi Oleh Pemerintah dan Pemerintah Daerah
+SUMMARY:PERMEN 3/2025: Konservasi Energi Oleh Pemerintah dan Pemerintah Dae
+ rah
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/317655
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_002@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250204
 DTEND;VALUE=DATE:20250205
-SUMMARY:PERMEN 12/2025: Pajak Pertambahan Nilai Atas Kendaraan Bermotor Listrik Berbasis Baterai Roda Empat Tertentu dan Kendaraan Bermotor Listrik Berbasis Baterai Bus Tertentu Serta Pajak Penjualan Atas Barang Mewah Atas Penyerahan Barang Kena Pajak Yang Tergolong Mewah Berupa Kendaraan Bermotor Roda Empat Emisi Karbon Rendah Listrik Tertentu Yang Ditanggung Pemerintah Tahun Anggaran 2025
+SUMMARY:PERMEN 12/2025: Pajak Pertambahan Nilai Atas Kendaraan Bermotor Lis
+ trik Berbasis Baterai Roda Empat Tertentu dan Kendaraan Bermotor Listrik B
+ erbasis Baterai Bus Tertentu Serta Pajak Penjualan Atas Barang Mewah Atas 
+ Penyerahan Barang Kena Pajak Yang Tergolong Mewah Berupa Kendaraan Bermoto
+ r Roda Empat Emisi Karbon Rendah Listrik Tertentu Yang Ditanggung Pemerint
+ ah Tahun Anggaran 2025
 DESCRIPTION:Kementerian Keuangan
 URL:https://peraturan.bpk.go.id/Details/313577
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_043@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250219
 DTEND;VALUE=DATE:20250220
 SUMMARY:PERMEN 4/2025: Pengusahaan dan Pemanfaatan Bahan Bakar Nabati
@@ -87,79 +102,90 @@ URL:https://peraturan.bpk.go.id/Details/317626
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_044@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250227
 DTEND;VALUE=DATE:20250228
-SUMMARY:PERMEN 5/2025: Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan
+SUMMARY:PERMEN 5/2025: Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pem
+ bangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/317619
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_045@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250303
 DTEND;VALUE=DATE:20250304
-SUMMARY:PERDA 14/2025: Pemanfaatan dan Penyaluran Bonus Produksi Panas Bumi
+SUMMARY:PERBUP 14/2025: Pemanfaatan dan Penyaluran Bonus Produksi Panas Bum
+ i
 DESCRIPTION:Pemerintah Kabupaten Banjarnegara
 URL:https://peraturan.bpk.go.id/Details/318943
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_046@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250304
 DTEND;VALUE=DATE:20250305
-SUMMARY:PERDA 17/2025: Tata Cara Pemberian Persetujuan Lokasi untuk Kegiatan Perdagangan Karbon Sektor Kehutanan pada Kawasan Gambut dan Kawasan Mangrove yang Berada di Luar Kawasan Hutan
+SUMMARY:PERBUP 17/2025: Tata Cara Pemberian Persetujuan Lokasi untuk Kegiat
+ an Perdagangan Karbon Sektor Kehutanan pada Kawasan Gambut dan Kawasan Man
+ grove yang Berada di Luar Kawasan Hutan
 DESCRIPTION:Pemerintah Kabupaten Kutai Kertanegara
 URL:https://peraturan.bpk.go.id/Details/324990
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_047@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250305
 DTEND;VALUE=DATE:20250306
-SUMMARY:KEPMEN 85.K/TL.01/MEM.L/2025: Rencana Umum Ketenagalistrikan Nasional
+SUMMARY:KEPMEN 85.K/TL.01/MEM.L/2025: Rencana Umum Ketenagalistrikan Nasion
+ al
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://jdih.esdm.go.id/dokumen/view?id=2561
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_048@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250305
 DTEND;VALUE=DATE:20250306
-SUMMARY:PERMEN 20/2025: Tata Cara Penyediaan\, Penghitungan\, Pembayaran dan Pertanggungjawaban Subsidi Listrik
+SUMMARY:PERMEN 20/2025: Tata Cara Penyediaan\, Penghitungan\, Pembayaran da
+ n Pertanggungjawaban Subsidi Listrik
 DESCRIPTION:Kementerian Keuangan
 URL:https://peraturan.bpk.go.id/Details/316100
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_049@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
-SUMMARY:PERMEN 10/2025: Peta Jalan (Road Map) Transisi Energi Sektor Ketenagalistrikan
+SUMMARY:PERMEN 10/2025: Peta Jalan (Road Map) Transisi Energi Sektor Ketena
+ galistrikan
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/317729
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_050@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250425
 DTEND;VALUE=DATE:20250426
-SUMMARY:PERMEN 13/2025: Ruang Bebas Jaringan Transmisi Tenaga Listrik dan Kompensasi atas Tanah\, Bangunan\, dan/atau Tanaman yang Berada di Bawah Ruang Bebas Jaringan Transmisi Tenaga Listrik
+SUMMARY:PERMEN 13/2025: Ruang Bebas Jaringan Transmisi Tenaga Listrik dan K
+ ompensasi atas Tanah\, Bangunan\, dan/atau Tanaman yang Berada di Bawah Ru
+ ang Bebas Jaringan Transmisi Tenaga Listrik
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/328930
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_051@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250526
 DTEND;VALUE=DATE:20250527
-SUMMARY:KEPMEN 188.K/TL.03/MEM.L/2025: Pengesahan Rencana Usaha Penyediaan Tenaga Listrik PT Perusahaan Listrik Negara (Persero) Tahun 2025 sampai dengan Tahun 2034
+SUMMARY:KEPMEN 188.K/TL.03/MEM.L/2025: Pengesahan Rencana Usaha Penyediaan 
+ Tenaga Listrik PT Perusahaan Listrik Negara (Persero) Tahun 2025 sampai de
+ ngan Tahun 2034
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://jdih.esdm.go.id/dokumen/view?id=2584
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_004@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250605
 DTEND;VALUE=DATE:20250606
 SUMMARY:PP 28/2025: Penyelenggaraan Perizinan Berusaha Berbasis Risiko
@@ -168,52 +194,58 @@ URL:https://peraturan.bpk.go.id/Details/319773
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_052@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250702
 DTEND;VALUE=DATE:20250703
-SUMMARY:PERDA 29/2025: Pencabutan Peraturan Wali Kota Semarang Nomor 69 Tahun 2018 tentang Penugasan Pengelolaan Fasilitas Pengolahan Sampah menjadi Gas Metana yang Diproses menjadi Energi Listrik di Tempat Pemrosesan Akhir Jatibarang kepada PT Bhumi Pandanaran Sejahtera (Perseroda)
+SUMMARY:PERWALI 29/2025: Pencabutan Peraturan Wali Kota Semarang Nomor 69 T
+ ahun 2018 tentang Penugasan Pengelolaan Fasilitas Pengolahan Sampah menjad
+ i Gas Metana yang Diproses menjadi Energi Listrik di Tempat Pemrosesan Akh
+ ir Jatibarang kepada PT Bhumi Pandanaran Sejahtera (Perseroda)
 DESCRIPTION:Pemerintah Kota Semarang
 URL:https://peraturan.bpk.go.id/Details/322522
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_053@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250721
 DTEND;VALUE=DATE:20250722
-SUMMARY:PERDA 24/2025: Penyediaan Tenaga Listrik Di Desa/Kelurahan
+SUMMARY:PERGUB 24/2025: Penyediaan Tenaga Listrik Di Desa/Kelurahan
 DESCRIPTION:Pemerintah Provinsi Jawa Barat
 URL:https://peraturan.bpk.go.id/Details/333520
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_005@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250805
 DTEND;VALUE=DATE:20250806
-SUMMARY:INPRES 14/2025: Percepatan Pembangunan Kawasan Swasembada Pangan\, Energi\, dan Air Nasional
+SUMMARY:INPRES 14/2025: Percepatan Pembangunan Kawasan Swasembada Pangan\, 
+ Energi\, dan Air Nasional
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/328144
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_006@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250805
 DTEND;VALUE=DATE:20250806
-SUMMARY:KEPPRES 19/2025: Tim Koordinasi Percepatan Pembangunan Kawasan Swasembada Pangan\, Energi\, dan Air Nasional
+SUMMARY:KEPPRES 19/2025: Tim Koordinasi Percepatan Pembangunan Kawasan Swas
+ embada Pangan\, Energi\, dan Air Nasional
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/328141
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_007@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250902
 DTEND;VALUE=DATE:20250903
-SUMMARY:PERPRES 89/2025: Perubahan Kedua atas Peraturan Presiden Nomor 4 Tahun 2016 tentang Percepatan Pembangunan Infrastruktur Ketenagalistrikan
+SUMMARY:PERPRES 89/2025: Perubahan Kedua atas Peraturan Presiden Nomor 4 Ta
+ hun 2016 tentang Percepatan Pembangunan Infrastruktur Ketenagalistrikan
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/328989
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_008@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250915
 DTEND;VALUE=DATE:20250916
 SUMMARY:PP 40/2025: Kebijakan Energi Nasional
@@ -222,79 +254,96 @@ URL:https://peraturan.bpk.go.id/Details/328789
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_009@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20250919
 DTEND;VALUE=DATE:20250920
-SUMMARY:INPRES 16/2025: Penguatan Percepatan Pembangunan Kawasan Swasembada Pangan\, Energi\, dan Air Nasional
+SUMMARY:INPRES 16/2025: Penguatan Percepatan Pembangunan Kawasan Swasembada
+  Pangan\, Energi\, dan Air Nasional
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/337872
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_010@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251010
 DTEND;VALUE=DATE:20251011
-SUMMARY:PERPRES 109/2025: Penanganan Sampah Perkotaan Melalui Pengolahan Sampah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan
+SUMMARY:PERPRES 109/2025: Penanganan Sampah Perkotaan Melalui Pengolahan Sa
+ mpah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/334718
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_011@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251010
 DTEND;VALUE=DATE:20251011
-SUMMARY:PERPRES 110/2025: Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional
+SUMMARY:PERPRES 110/2025: Penyelenggaraan Instrumen Nilai Ekonomi Karbon da
+ n Pengendalian Emisi Gas Rumah Kaca Nasional
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/334733
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_054@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
-SUMMARY:PERMEN 73/2025: Tata Cara Penyediaan\, Penghitungan\, Pembayaran dan Pertanggungjawaban Dana Kompensasi Atas Kekuarangan Penerimaan Badan Usaha Akibat Kebijakan Penetapan Harga Jual Ecer Bahan Bakar Minyak dan Tarif Tenaga Listrik
+SUMMARY:PERMEN 73/2025: Tata Cara Penyediaan\, Penghitungan\, Pembayaran da
+ n Pertanggungjawaban Dana Kompensasi Atas Kekuarangan Penerimaan Badan Usa
+ ha Akibat Kebijakan Penetapan Harga Jual Ecer Bahan Bakar Minyak dan Tarif
+  Tenaga Listrik
 DESCRIPTION:Kementerian Keuangan
 URL:https://peraturan.bpk.go.id/Details/333927
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_055@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251112
 DTEND;VALUE=DATE:20251113
-SUMMARY:PERMEN 39/2025: Pencabutan Peraturan Menteri Perindustrian Nomor 15/M-IND/PER/3/2016 tentang Standar Spesifikasi dan Standar Harga Tower Transmisi dan Konduktor Produk Dalam Negeri dalam Rangka Percepatan Pembangunan Infrastruktur Ketenagalistrikan sebagaimana Telah Beberapa Kali Diubah Terakhir dengan Peraturan Menteri Perindustrian Nomor 24 Tahun 2020 tentang Perubahan Kedua Atas Peraturan Menteri Perindustrian Nomor 15/M-IND/PER/3/2016 tentang Standar Spesifikasi dan Standar Harga Tower Transmisi dan Konduktor Produk Dalam Negeri dalam Rangka Percepatan Pembangunan Infrastruktur Ketenagalistrikan
+SUMMARY:PERMEN 39/2025: Pencabutan Peraturan Menteri Perindustrian Nomor 15
+ /M-IND/PER/3/2016 tentang Standar Spesifikasi dan Standar Harga Tower Tran
+ smisi dan Konduktor Produk Dalam Negeri dalam Rangka Percepatan Pembanguna
+ n Infrastruktur Ketenagalistrikan sebagaimana Telah Beberapa Kali Diubah T
+ erakhir dengan Peraturan Menteri Perindustrian Nomor 24 Tahun 2020 tentang
+  Perubahan Kedua Atas Peraturan Menteri Perindustrian Nomor 15/M-IND/PER/3
+ /2016 tentang Standar Spesifikasi dan Standar Harga Tower Transmisi dan Ko
+ nduktor Produk Dalam Negeri dalam Rangka Percepatan Pembangunan Infrastruk
+ tur Ketenagalistrikan
 DESCRIPTION:Kementerian Perindustrian
 URL:https://peraturan.bpk.go.id/Details/343106
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_012@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251125
 DTEND;VALUE=DATE:20251126
-SUMMARY:PERDA 42/2025: Tata Cara Penyusunan Rencana Umum Ketenagalistrikan Daerah Daerah Istimewa Yogyakarta
+SUMMARY:PERGUB 42/2025: Tata Cara Penyusunan Rencana Umum Ketenagalistrikan
+  Daerah Daerah Istimewa Yogyakarta
 DESCRIPTION:Pemerintah Provinsi Daerah Istimewa Yogyakarta
 URL:https://peraturan.bpk.go.id/Details/343074
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_056@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251215
 DTEND;VALUE=DATE:20251216
-SUMMARY:PERDA 36/2025: Rencana Pembangunan Rendah Karbon Dan Berketahanan Iklim Daerah Provinsi Bengkulu Tahun 2025-2045
+SUMMARY:PERGUB 36/2025: Rencana Pembangunan Rendah Karbon Dan Berketahanan 
+ Iklim Daerah Provinsi Bengkulu Tahun 2025-2045
 DESCRIPTION:Pemerintah Provinsi Bengkulu
 URL:https://peraturan.bpk.go.id/Details/343423
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_057@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251217
 DTEND;VALUE=DATE:20251218
-SUMMARY:PERDA 57/2025: Perhitungan Nilai Jual Tenaga Listrik Yang Dihasilkan Sendiri
+SUMMARY:PERBUP 57/2025: Perhitungan Nilai Jual Tenaga Listrik Yang Dihasilk
+ an Sendiri
 DESCRIPTION:Pemerintah Kabupaten Karimun
 URL:https://peraturan.bpk.go.id/Details/350262
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_058@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251219
 DTEND;VALUE=DATE:20251220
 SUMMARY:PERMEN 19/2025: Pembangkit Listrik Tenaga HIbrida
@@ -303,25 +352,29 @@ URL:https://peraturan.bpk.go.id/Details/350292
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_013@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251222
 DTEND;VALUE=DATE:20251223
-SUMMARY:PERDA 13/2025: Penyelenggaraan Perizinan Berusaha Berbasis Risiko Di Daerah
+SUMMARY:PERDA 13/2025: Penyelenggaraan Perizinan Berusaha Berbasis Risiko D
+ i Daerah
 DESCRIPTION:Pemerintah Kota Salatiga
 URL:https://peraturan.bpk.go.id/Details/348943
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_059@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251223
 DTEND;VALUE=DATE:20251224
-SUMMARY:PERMEN 28/2025: Besaran Nilai A\, Nilai B1\, Nilai B2\, dan Nilai B3 pada Penerimaan Negara Bukan Pajak Pungutan atas Kegiatan Perizinan Berusaha Pemanfaatan Jasa Lingkungan Panas Bumi Tahap Eksploitasi dan Pemanfaatan pada Kawasan Konservasi
+SUMMARY:PERMEN 28/2025: Besaran Nilai A\, Nilai B1\, Nilai B2\, dan Nilai B
+ 3 pada Penerimaan Negara Bukan Pajak Pungutan atas Kegiatan Perizinan Beru
+ saha Pemanfaatan Jasa Lingkungan Panas Bumi Tahap Eksploitasi dan Pemanfaa
+ tan pada Kawasan Konservasi
 DESCRIPTION:Kementerian Kehutanan
 URL:https://peraturan.bpk.go.id/Details/341119
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_014@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251229
 DTEND;VALUE=DATE:20251230
 SUMMARY:PERDA 8/2025: Rencana Umum Energi Daerah Tahun 2025–2034
@@ -330,16 +383,18 @@ URL:https://peraturan.bpk.go.id/Details/356665
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_015@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20251230
 DTEND;VALUE=DATE:20251231
-SUMMARY:PERDA 36/2025: Penggunaan Kendaraan Bermotor Listrik Berbasis Baterai dan Penyediaan Infrastruktur pengisian Listrik Bagi Kendaraan Bermotor Listrik di Lingkungan Pemerintah Daerah
+SUMMARY:PERWALI 36/2025: Penggunaan Kendaraan Bermotor Listrik Berbasis Bat
+ erai dan Penyediaan Infrastruktur pengisian Listrik Bagi Kendaraan Bermoto
+ r Listrik di Lingkungan Pemerintah Daerah
 DESCRIPTION:Pemerintah Kota Bekasi
 URL:https://peraturan.bpk.go.id/Details/351309
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_060@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260105
 DTEND;VALUE=DATE:20260106
 SUMMARY:PERMEN 1/2026: Usaha Jasa Konservasi Energi
@@ -348,79 +403,89 @@ URL:https://peraturan.bpk.go.id/Details/350156
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_061@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
-SUMMARY:PERATURAN 1/2026: Sistem Proteksi Fisik Instalasi Nuklir dan Bahan Nuklir
+SUMMARY:PERATURAN 1/2026: Sistem Proteksi Fisik Instalasi Nuklir dan Bahan 
+ Nuklir
 DESCRIPTION:Badan Pengawas Tenaga Nuklir
 URL:https://peraturan.bpk.go.id/Details/344440
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_016@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
-SUMMARY:PERMEN 3/2026: Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Terhadap Usaha Bioenergi Kelapa Sawit
+SUMMARY:PERMEN 3/2026: Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Ter
+ hadap Usaha Bioenergi Kelapa Sawit
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/350242
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_062@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260206
-SUMMARY:PERDA 5/2026: Efisiensi Energi Dan Air Pada Bangunan Gedung
+SUMMARY:PERGUB 5/2026: Efisiensi Energi Dan Air Pada Bangunan Gedung
 DESCRIPTION:Pemerintah Provinsi Daerah Khusus Ibukota Jakarta
 URL:https://peraturan.bpk.go.id/Details/345755
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_063@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:PERDA 13/2026: Pemanfaatan dan Pembagian Bonus Produksi Panas Bumi
+SUMMARY:PERBUP 13/2026: Pemanfaatan dan Pembagian Bonus Produksi Panas Bumi
 DESCRIPTION:Pemerintah Kabupaten Bondowoso
 URL:https://peraturan.bpk.go.id/Details/350217
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_064@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
-SUMMARY:PERMEN 6/2026: Tata Cara Perdagangan Karbon Melalui Offset Emisi Gas Rumah Kaca Sektor Kehutanan
+SUMMARY:PERMEN 6/2026: Tata Cara Perdagangan Karbon Melalui Offset Emisi Ga
+ s Rumah Kaca Sektor Kehutanan
 DESCRIPTION:Kementerian Kehutanan
 URL:https://peraturan.bpk.go.id/Details/350948
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_017@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
-SUMMARY:PERPRES 26/2026: Pengadaan Minyak Bumi\, Bahan Bakar Minyak\, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional
+SUMMARY:PERPRES 26/2026: Pengadaan Minyak Bumi\, Bahan Bakar Minyak\, dan/a
+ tau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional
 DESCRIPTION:Pemerintah Pusat
 URL:https://peraturan.bpk.go.id/Details/349426
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_065@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260608
 DTEND;VALUE=DATE:20260609
-SUMMARY:PERMEN 7/2026: Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral
+SUMMARY:PERMEN 7/2026: Standar Kegiatan Usaha pada Penyelenggaraan Perizina
+ n Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
 URL:https://peraturan.bpk.go.id/Details/350238
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_066@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
-SUMMARY:KEPMEN 257.K/EK.01/MEM.E/2026: Kewajiban Pencampuran Bahan Bakar Nabati Jenis Biodiesel dengan Bahan Bakar Minyak berupa Minyak Solar sebesar 50% dalam Kerangka Pembiayaan oleh Badan Pengelola Dana Perkebunan
+SUMMARY:KEPMEN 257.K/EK.01/MEM.E/2026: Kewajiban Pencampuran Bahan Bakar Na
+ bati Jenis Biodiesel dengan Bahan Bakar Minyak berupa Minyak Solar sebesar
+  50% dalam Kerangka Pembiayaan oleh Badan Pengelola Dana Perkebunan
 DESCRIPTION:Kementerian Energi dan Sumber Daya Mineral
-URL:https://ebtke.esdm.go.id/artikel/pengumuman/keputusan-menteri-esdm-tentang-kewajiban-pencampuran-bahan-bakar-nabati-jenis-biodiesel-dengan-bahan-bakar-minyak-berupa-minyak-solar-sebesar-50-dalam-kerangka-pembiayaan-oleh-badan-pengelola-dana-perkebunan
+URL:https://ebtke.esdm.go.id/artikel/pengumuman/keputusan-menteri-esdm-tent
+ ang-kewajiban-pencampuran-bahan-bakar-nabati-jenis-biodiesel-dengan-bahan-
+ bakar-minyak-berupa-minyak-solar-sebesar-50-dalam-kerangka-pembiayaan-oleh
+ -badan-pengelola-dana-perkebunan
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_018@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:Bincang Energi: Menuju 100 GWp PLTS
@@ -429,53 +494,61 @@ URL:https://www.youtube.com/watch?v=GK4WEAJWWKE
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_067@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:PERMEN 10/2026: Sistem Registri Unit Karbon
-DESCRIPTION:Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup
+DESCRIPTION:Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidu
+ p
 URL:https://peraturan.bpk.go.id/Details/353184
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_068@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
-SUMMARY:PERMEN 9/2026: Penyelenggaraan Program Pengendalian Perubahan Iklim Berbasis Masyarakat
-DESCRIPTION:Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup
+SUMMARY:PERMEN 9/2026: Penyelenggaraan Program Pengendalian Perubahan Iklim
+  Berbasis Masyarakat
+DESCRIPTION:Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidu
+ p
 URL:https://peraturan.bpk.go.id/Details/353183
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_069@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
-SUMMARY:POJK 10/2026: Perubahan Atas Peraturan Otoritas Jasa Keuangan Nomor 14 Tahun 2023 tentang Perdagangan Karbon Melalui Bursa Karbon
+SUMMARY:POJK 10/2026: Perubahan Atas Peraturan Otoritas Jasa Keuangan Nomor
+  14 Tahun 2023 tentang Perdagangan Karbon Melalui Bursa Karbon
 DESCRIPTION:Otoritas Jasa Keuangan
 URL:https://peraturan.bpk.go.id/Details/352355
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_070@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
-SUMMARY:PERMEN 56/2026: Tata Cara Penyediaan\, Pembayaran dan Pertanggungjawaban Dana untuk Diskon Biaya Listrik Tahun 2025
+SUMMARY:PERMEN 56/2026: Tata Cara Penyediaan\, Pembayaran dan Pertanggungja
+ waban Dana untuk Diskon Biaya Listrik Tahun 2025
 DESCRIPTION:Kementerian Keuangan
 URL:https://peraturan.bpk.go.id/Details/353646
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_019@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Indonesia Hydropower Summit
-DESCRIPTION:PLN\,Danantara Indonesia\,PT Arkora Hydro Tbk (sponsor)\,PT Poso Energy (sponsor)
+DESCRIPTION:PLN\,Danantara Indonesia\,PT Arkora Hydro Tbk (sponsor)\,PT Pos
+ o Energy (sponsor)
 LOCATION:Auditorium PT PLN (Persero)\, Jakarta
-URL:https://api.metiires.or.id/api/news/indonesia-hydropower-summit-2026-dorong-akselerasi-16-gw-energi-hidro-sebagai-pilar-keandalan-sistem-kelistrikan-indonesia-2
+URL:https://api.metiires.or.id/api/news/indonesia-hydropower-summit-2026-do
+ rong-akselerasi-16-gw-energi-hidro-sebagai-pilar-keandalan-sistem-kelistri
+ kan-indonesia-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_020@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:FGD Mapping Non-State Actors untuk SSTC energi (Kamboja\, Mozambik)
@@ -483,64 +556,70 @@ DESCRIPTION:Kemlu\, Ditjen EBTKE KESDM\, Kemendag\, GIZ
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_071@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
-SUMMARY:PERDA 18/2026: Sinergi Pemanfaatan Energi Terbarukan Berbasis Potensi Lokal dan Partisipasi Masyarakat
+SUMMARY:PERGUB 18/2026: Sinergi Pemanfaatan Energi Terbarukan Berbasis Pote
+ nsi Lokal dan Partisipasi Masyarakat
 DESCRIPTION:Pemerintah Provinsi Jawa Tengah
 URL:https://peraturan.bpk.go.id/Details/353668
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_021@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
-SUMMARY:Suplai energi hijau untuk dekarbonisasi baja (hidrogen hijau\, DRI-EAF)
+SUMMARY:Suplai energi hijau untuk dekarbonisasi baja (hidrogen hijau\, DRI-
+ EAF)
 DESCRIPTION:AEER
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_022@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:Peluncuran Program PLTS 100 GWp\, Gilimanuk\, Bali
 DESCRIPTION:
 LOCATION:Gilimanuk\, Kabupaten Jembrana\, Bali
-URL:https://koran-jakarta.com/2026-08-26/kurangi-bbm-impor-di-bali-pln-maksimalkan-plts-dan-bess
+URL:https://koran-jakarta.com/2026-08-26/kurangi-bbm-impor-di-bali-pln-maks
+ imalkan-plts-dan-bess
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_023@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260905
 SUMMARY:IndoEBTKE ConEx ke-12\, JIEXPO\, 2-4 Sep
 DESCRIPTION:Kementerian ESDM (dukungan)
 LOCATION:Convention Grand Ballroom\, JIExpo Kemayoran\, Jakarta
-URL:https://eventguide.id/2026/09/02/indoebtke-conex-2026-di-jiexpo-percepat-implementasi-transisi-energi-di-indonesia/
+URL:https://eventguide.id/2026/09/02/indoebtke-conex-2026-di-jiexpo-percepa
+ t-implementasi-transisi-energi-di-indonesia/
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_024@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:Audiensi/RDPU: 22 substansi pokok RUU EBET dalam 5 pilar
 DESCRIPTION:METI
 LOCATION:Jakarta
-URL:https://www.ruangenergi.com/meti-dorong-ruu-ebet-tak-sekadar-jadi-payung-hukum-tapi-mesin-percepatan-investasi-energi-bersih/
+URL:https://www.ruangenergi.com/meti-dorong-ruu-ebet-tak-sekadar-jadi-payun
+ g-hukum-tapi-mesin-percepatan-investasi-energi-bersih/
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_025@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:Panel "Waste Not\, Watt Not"
 DESCRIPTION:
-LOCATION:Indonesia Convention Exhibition (ICE) BSD City\, Tangerang\, Banten
+LOCATION:Indonesia Convention Exhibition (ICE) BSD City\, Tangerang\, Bante
+ n
 URL:https://www.enlit-asia.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_026@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:Diskusi pemanfaatan bendungan PU untuk EBT
@@ -548,15 +627,16 @@ DESCRIPTION:DJPI Kementerian PU\, AESI\, APLSI\, APPLTA
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Scoping Mission SSTC energi Kamboja-Indonesia-Jerman\, Phnom Penh (28 Sep-1 Okt)
+SUMMARY:Scoping Mission SSTC energi Kamboja-Indonesia-Jerman\, Phnom Penh (
+ 28 Sep-1 Okt)
 DESCRIPTION:GIZ\, KESDM\, Kemlu\, Bappenas\, Kemenkeu\, Kamboja
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_028@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Pelantikan pengurus dan seminar METI Wilayah (panduan Oktober 2026)
@@ -564,7 +644,7 @@ DESCRIPTION:METI Wilayah
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_029@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 SUMMARY:Audiensi: kemandirian energi dan air
@@ -572,7 +652,7 @@ DESCRIPTION:Wakil Ketua MPR RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_030@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261017
 SUMMARY:Scoping Mission SSTC Indonesia-Mozambik-Jerman\, Bogor 15-16 Okt
@@ -580,7 +660,7 @@ DESCRIPTION:GIZ\, Ditjen EBTKE KESDM\, ARENE Mozambik
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_031@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:REACT: Green Energy Revolution
@@ -588,7 +668,7 @@ DESCRIPTION:SRE Telkom University
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_032@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:Guest lecture Jurisdictional Crediting (STEPS)
@@ -596,27 +676,30 @@ DESCRIPTION:Landscape Indonesia\, SUSTAINABILITAS
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_033@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Courtesy call: peran METI
 DESCRIPTION:Utusan Khusus Presiden Bidang Iklim dan Energi
 LOCATION:Jakarta
-URL:https://api.metiires.or.id/api/news/courtesy-meeting-pengurus-harian-meti-dengan-utusan-khusus-presiden-bidang-iklim-dan-energi-bapak-hashim-djojohadikusumo
+URL:https://api.metiires.or.id/api/news/courtesy-meeting-pengurus-harian-me
+ ti-dengan-utusan-khusus-presiden-bidang-iklim-dan-energi-bapak-hashim-djoj
+ ohadikusumo
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_034@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Sarasehan Nasional Executive Business Forum
 DESCRIPTION:METI (pembicara)
 LOCATION:Gedung Dakwah Muhammadiyah\, Jakarta
-URL:https://api.metiires.or.id/api/news/meti-dorong-peluang-ekonomi-energi-terbarukan-yang-melibatkan-masyarakat
+URL:https://api.metiires.or.id/api/news/meti-dorong-peluang-ekonomi-energi-
+ terbarukan-yang-melibatkan-masyarakat
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_035@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261107
 SUMMARY:Kick-off DRE Demonstration Plants Improvement\, Yogyakarta 5-6 Nov
@@ -624,55 +707,61 @@ DESCRIPTION:GIZ\, Ditjen EBTKE KESDM\, UGM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_036@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261121
 SUMMARY:COP31 Antalya 9-20 Nov
 DESCRIPTION:
 LOCATION:Antalya\, Turki
-URL:https://kemenlh.go.id/news/detail/indonesia-hadir-di-cop31-unfccc-2026-perkuat-diplomasi-iklim-dan-transisi-energi-berkelanjutan
+URL:https://kemenlh.go.id/news/detail/indonesia-hadir-di-cop31-unfccc-2026-
+ perkuat-diplomasi-iklim-dan-transisi-energi-berkelanjutan
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_037@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
-SUMMARY:Workshop Roadmap Pemanfaatan EBT 2026-2028 di prasarana penerbangan Polri\, Pondok Cabe
+SUMMARY:Workshop Roadmap Pemanfaatan EBT 2026-2028 di prasarana penerbangan
+  Polri\, Pondok Cabe
 DESCRIPTION:Ditpoludara Korpolairud Baharkam Polri
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_webinar_3t_2026@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-SUMMARY:Webinar Nasional: Elektrifikasi Daerah 3T\, Perbatasan\, dan Fasilitas Vital Terpencil (Sistem Microgrid/Hybrid)
+SUMMARY:Webinar Nasional: Elektrifikasi Daerah 3T\, Perbatasan\, dan Fasili
+ tas Vital Terpencil (Sistem Microgrid/Hybrid)
 DESCRIPTION:Techminar\, METI\, Onesia
 LOCATION:Daring via Zoom
 URL:https://event.onesia.id/index.php?event=elektrifikasi_daerah
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_fgd_ikpln_2026@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-SUMMARY:FGD IKPLN 2026: Peran Strategis Sektor Distribusi dan Microgrid EBT Mandiri dalam Mendukung Ketahanan Energi Nasional
+SUMMARY:FGD IKPLN 2026: Peran Strategis Sektor Distribusi dan Microgrid EBT
+  Mandiri dalam Mendukung Ketahanan Energi Nasional
 DESCRIPTION:IKPLN\, PT PLN (Persero)
 LOCATION:Auditorium PT PLN (Persero) Kantor Pusat\, Jakarta Selatan
 URL:https://web.pln.co.id/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_lokakarya_lpem_subsidi_listrik_2026@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Lokakarya Penelitian LPEM FEB UI & CETEX LSE: Energy Subsidy Reform\, Scenario\, Pathway\, and Policy Design for Electricity Sector in Indonesia
+SUMMARY:Lokakarya Penelitian LPEM FEB UI & CETEX LSE: Energy Subsidy Reform
+ \, Scenario\, Pathway\, and Policy Design for Electricity Sector in Indone
+ sia
 DESCRIPTION:LPEM FEB UI\, CETEX LSE
 LOCATION:Ruang Seminar Lt. 7\, LPEM FEB UI\, Kampus Salemba\, Jakarta Pusat
 URL:https://www.lpem.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_golf_meti_2026@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:The 1st METI Challenge Trophy Golf Tournament 2026
@@ -682,7 +771,7 @@ URL:https://api.metiires.or.id/api/events
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_climate_technopreneurship_2026@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Launching Climate Technopreneurship Programme
@@ -692,7 +781,7 @@ URL:https://www.instagram.com/metiires/
 END:VEVENT
 BEGIN:VEVENT
 UID:ac_072@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:PERMEN 13/2026: Tata Cara Perdagangan Karbon Sektor Energi
@@ -701,17 +790,18 @@ URL:https://peraturan.go.id/id/permen-esdm-no-13-tahun-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_irena_assembly_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:IRENA Assembly ke-17
 DESCRIPTION:IRENA
 LOCATION:Abu Dhabi\, Uni Emirat Arab
-URL:https://renewables.az/en/news/irena-to-appoint-new-director-general-in-january-2027
+URL:https://renewables.az/en/news/irena-to-appoint-new-director-general-in-
+ january-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_wfes_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:World Future Energy Summit 2027
@@ -721,7 +811,7 @@ URL:https://www.worldfutureenergysummit.com/en-gb.html
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_stanford_geothermal_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:52nd Stanford Geothermal Workshop
@@ -731,7 +821,7 @@ URL:https://geothermal.stanford.edu/events/workshop
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_wsed_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:World Sustainable Energy Days 2027
@@ -741,7 +831,7 @@ URL:https://www.wsed.at/information/wsed-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_asee_bangkok_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:ASEAN Smart Energy & Energy Storage Expo 2027
@@ -751,17 +841,18 @@ URL:https://www.aseancleanenergyexpo.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_world_hydropower_congress_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:World Hydropower Congress 2027
 DESCRIPTION:International Hydropower Association
 LOCATION:Sydney\, Australia
-URL:https://www.hydropower.org/news/the-next-world-hydropower-congress-will-be-held-in-2027-in-sydney-australia
+URL:https://www.hydropower.org/news/the-next-world-hydropower-congress-will
+ -be-held-in-2027-in-sydney-australia
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_ssl_malaysia_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Solar & Storage Live Malaysia 2027
@@ -771,7 +862,7 @@ URL:https://www.terrapinn.com/exhibition/energy-series-asia/index.stm
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_solartech_indonesia_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Solartech Indonesia 2027
@@ -781,7 +872,7 @@ URL:https://solartech-exhibition.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd_world-energy-congress-2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270430
 SUMMARY:World Energy Congress 2027
@@ -791,7 +882,7 @@ URL:https://www.worldenergy.org/congress
 END:VEVENT
 BEGIN:VEVENT
 UID:fd_bnef-summit-new-york-2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270429
 SUMMARY:BNEF Summit New York 2027
@@ -801,37 +892,41 @@ URL:https://about.bnef.com/events/summit-agenda-newyork-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_feex_hanoi_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Future Energy Expo & Conference (FEEX) 2027
-DESCRIPTION:FEEX 2027 Organizing Committee\, Viet Nam Clean Energy Association
+DESCRIPTION:FEEX 2027 Organizing Committee\, Viet Nam Clean Energy Associat
+ ion
 LOCATION:Vietnam Exhibition Center\, Hanoi\, Vietnam
-URL:https://en.mae.gov.vn/environment/feex-2027-to-expand-energy-partnerships-in-viet-nam-9534.htm
+URL:https://en.mae.gov.vn/environment/feex-2027-to-expand-energy-partnershi
+ ps-in-viet-nam-9534.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_ssl_philippines_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Solar & Storage Live Philippines 2027
 DESCRIPTION:Terrapinn
 LOCATION:SMX Convention Center\, Manila\, Filipina
-URL:https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index.stm
+URL:https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index
+ .stm
 END:VEVENT
 BEGIN:VEVENT
 UID:fd_iea-annual-global-conference-on-energy-efficiency-2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270526
 SUMMARY:IEA Annual Global Conference on Energy Efficiency 2027
 DESCRIPTION:IEA
 LOCATION:Dublin
-URL:https://www.iea.org/news/global-energy-leaders-to-gather-in-dublin-in-may-2027-for-ieas-annual-energy-efficiency-conference
+URL:https://www.iea.org/news/global-energy-leaders-to-gather-in-dublin-in-m
+ ay-2027-for-ieas-annual-energy-efficiency-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_windenergy_apac_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:WindEnergy Asia-Pacific 2027
@@ -841,7 +936,7 @@ URL:https://www.windenergyhamburg.com/the-event/windenergyapac
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_intersolar_europe_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Intersolar Europe 2027
@@ -851,7 +946,7 @@ URL:https://www.intersolar.de/home
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_ssl_vietnam_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Solar & Storage Live Vietnam 2027
@@ -861,7 +956,7 @@ URL:https://www.terrapinn.com/exhibition/energy-series-asia/index.stm
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_asew_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:ASIA Sustainable Energy Week 2027
@@ -871,7 +966,7 @@ URL:https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_indo_renergy_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Indo Renergy & Electric 2027
@@ -881,7 +976,7 @@ URL:https://indorenergy.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_electric_power_indonesia_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Electric & Power Indonesia 2027
@@ -891,7 +986,7 @@ URL:https://www.electricindonesia.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd_world-nuclear-symposium-2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:World Nuclear Symposium 2027
@@ -901,7 +996,7 @@ URL:https://www.wna-symposium.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_enlit_asia_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Enlit Asia 2027
@@ -910,8 +1005,9 @@ LOCATION:BITEC\, Bangkok\, Thailand
 URL:https://www.enlit-asia.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:fd_hydro-international-conference-and-exhibition-on-hydropower-2027@meti
-DTSTAMP:20261230T000000Z
+UID:fd_hydro-international-conference-and-exhibition-on-hydropower-2027@met
+ i
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271021
 SUMMARY:HYDRO (International Conference and Exhibition on Hydropower) 2027
@@ -920,7 +1016,7 @@ URL:https://hydropower-dams.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_geothermal_rising_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:2027 Geothermal Rising Conference
@@ -930,27 +1026,29 @@ URL:https://geothermal.org/events/2027-geothermal-rising-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_cop32_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:COP32 (Konferensi Perubahan Iklim PBB)
 DESCRIPTION:UNFCCC\, Pemerintah Ethiopia
 LOCATION:Addis Ababa\, Ethiopia
-URL:https://unfccc.int/sites/default/files/resource/COP31_2g_dates_venues_auv..pdf
+URL:https://unfccc.int/sites/default/files/resource/COP31_2g_dates_venues_a
+ uv..pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:kd_ssl_indonesia_2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:Solar & Storage Live Indonesia 2027
 DESCRIPTION:Terrapinn
 LOCATION:Indonesia Convention Exhibition (ICE)\, Tangerang
-URL:https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index.stm
+URL:https://www.terrapinn.com/exhibition/solar-storage-live-indonesia/index
+ .stm
 END:VEVENT
 BEGIN:VEVENT
 UID:fd_world-nuclear-exhibition-2027@meti
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271210
 SUMMARY:World Nuclear Exhibition 2027
