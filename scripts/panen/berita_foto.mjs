@@ -58,7 +58,8 @@ async function kerja() {
     const a = sisa[i++];
     try {
       if (!/^https:/.test(a.url) || !(await boleh(a.url))) continue;
-      const h = await ambil(a.url); const u = peta[a.id] ? '' : https(ogImage(h), a.url); if (u) { peta[a.id] = u; og++; } if (!(a.id in ringkas)) ringkas[a.id] = deskripsi(h);
+      const h = await ambil(a.url); const g = peta[a.id] ? '' : ogImage(h), u = g && https(g, a.url); // tanpa og:image jangan diurai: alamat kosong menjadi alamat artikelnya
+      if (u) { peta[a.id] = u; og++; } if (!(a.id in ringkas)) ringkas[a.id] = deskripsi(h);
     } catch { /* lewati */ }
     if (++tulis % 25 === 0) { writeFileSync(KELUAR, JSON.stringify(peta)); mkdirSync(AKAR + 'data-panen/berita', { recursive: true }); writeFileSync(RINGKAS, JSON.stringify(ringkas)); }
   }

@@ -83,7 +83,7 @@ test("workflow pantau dan tautan: minimum, dipin, terjadwal", () => {
   assert.deepEqual([...cekWorkflow(p), ...cekWorkflow(t)], []);
   assert.match(p, /workflows: \["panen-harian"\]/);
   assert.doesNotMatch(p, /uses:/); // tanpa checkout atau action apa pun
-  for (const x of ["/masuk 200", "/api/status 200", "/ 200", "/direktori 302"]) assert.ok(p.includes(`"${x}"`), x);
+  for (const x of ["/masuk 200", "/api/status 200", "/ 200", "/berita 302"]) assert.ok(p.includes(`"${x}"`), x);
   assert.match(t, /workflows: \["panen-mingguan"\]/);
   for (const x of [p, t]) assert.doesNotMatch(x, /cron:/, "jatah cron dijaga t-bot-workflow");
   assert.match(t, /upload-artifact/);

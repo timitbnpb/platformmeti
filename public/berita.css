@@ -225,7 +225,7 @@ button.brt-bb-r:hover .brt-bb-n{color:var(--accent)}
 #bagian #ex-sorotan>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.92),rgb(7 22 33/.7) 55%,rgb(7 22 33/.3)),url(/img/beranda/surya-cirata.webp);background-size:cover;background-position:center}
 #bagian #ex-surya>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.92),rgb(7 22 33/.7) 55%,rgb(7 22 33/.3)),url(/img/beranda/surya-cirata.webp);background-size:cover;background-position:center}
 #bagian #ex-panas>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.92),rgb(7 22 33/.7) 55%,rgb(7 22 33/.3)),url(/img/beranda/panas-bumi-sibayak-800.webp);background-size:cover;background-position:center}
-#bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.92),rgb(7 22 33/.7) 55%,rgb(7 22 33/.3)),url(/img/beranda/bioenergi-sawit-800.webp);background-size:cover;background-position:center}
+#bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.92),rgb(7 22 33/.7) 55%,rgb(7 22 33/.3)),url(/img/beranda/bioenergi-sawit-640.webp);background-size:cover;background-position:center}
 #bagian .jm-ex .jm-ex-ey{background:rgb(255 255 255/.16);color:var(--on-brand)}
 #bagian .jm-ex .jm-ex-j{color:var(--on-brand);font-size:var(--t-h1)}
 #bagian .jm-ex .jm-hl{color:var(--sorot);text-decoration:none}
@@ -293,7 +293,7 @@ button.brt-an-k:focus-visible,.brt-an-dlg button:focus-visible{outline:2px solid
 #bagian .jm-ex>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.75))}
 #bagian #ex-sorotan>.jm-ex-hd,#bagian #ex-surya>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/surya-cirata.webp)}
 #bagian #ex-panas>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/panas-bumi-sibayak-800.webp)}
-#bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/bioenergi-sawit-800.webp)}
+#bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/bioenergi-sawit-640.webp)}
 @media (max-width:639px){#bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/bioenergi-sawit-480.webp)}}
 .brt-semua{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 10px 0 16px}
 .brt-semua .jm-ik{flex:none}
