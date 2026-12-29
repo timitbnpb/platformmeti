@@ -161,7 +161,7 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
 
   // tinggi akhir wadah yang isinya datang belakangan (dicatat tests/e2e-browser/geser.spec.mjs): tempatnya disiapkan supaya isi halaman tidak meloncat
   const tinggi = JSON.parse(readFileSync(join(AKAR, "data/tinggi_wadah.json"), "utf8")), MEDIA = { hp: "(max-width:639px)", lebar: "(min-width:1024px)" };
-  const gayaTinggi = (n) => Object.entries(tinggi[n] || {}).map(([l, w]) => `@media ${MEDIA[l]}{${Object.entries(w).map(([s, t]) => `html:not(.jm-siap) ${s === "kepala" ? `body:not(:has(#remah)){padding-top:calc(var(--top) + ${t}px)}` : s === "kaki" ? "#kaki{visibility:hidden}" : `${s}{min-height:${t}px}`}`).join("")}}`).join("");
+  const gayaTinggi = (n) => Object.entries(tinggi[n] || {}).map(([l, w]) => `@media ${MEDIA[l]}{${Object.entries(w).map(([s, t]) => `html:not(.jm-tinggi-lepas) ${s === "kepala" ? `body:not(:has(#remah)){padding-top:calc(var(--top) + ${t}px)}` : s === "kaki" ? "#kaki{visibility:hidden}" : `${s}{min-height:${t}px}`}`).join("")}}`).join("");
   const ringkas = [];
   for (const { p, isi } of html) {
     const nama = jalur(p).slice(1, -5), gt = gayaTinggi(nama), tautTinggi = gt ? `<link rel="stylesheet" href="${tulis(`t_${nama}-${sidik(gt)}.css`, gt)}">` : "";

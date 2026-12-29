@@ -1,5 +1,5 @@
 // Isi halaman tidak boleh meloncat saat dimuat (Cumulative Layout Shift). Tempat isi yang datang belakangan disiapkan lebih dulu: tinggi akhirnya dicatat
-// di data/tinggi_wadah.json, lalu scripts/mesin/bangun.mjs menjadikannya min-height sampai halaman selesai dimuat (kelas jm-siap, public/tema.js).
+// di data/tinggi_wadah.json, lalu scripts/mesin/bangun.mjs menjadikannya min-height sampai halaman selesai dimuat (kelas jm-tinggi-lepas, public/tema.js).
 // Catat ulang sesudah susunan halaman berubah: TULIS_TINGGI=1 npm run uji:browser -- --project=geser
 import { test, expect } from "@playwright/test";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
