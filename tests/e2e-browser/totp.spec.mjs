@@ -129,15 +129,13 @@ test("TOTP 3. kode pemulihan sekali pakai: dipakai ulang ditolak dengan pesan, k
 });
 }); // serial
 
-// Sebab gagal "locator.click: Test timeout" di CI: isian dan centang sudah diisi sebelum masuk.js selesai, lalu skrip
-// menimpa centang dengan nilai tersimpan (kosong) sehingga tombol Masuk aria-disabled selamanya. Di sini skripnya ditahan.
-test("centang persetujuan sebelum skrip halaman selesai dimuat tidak dibuang", async ({ page }) => {
+test("persetujuan yang dicentang sebelum skrip halaman siap tidak hilang", async ({ page }) => {
   let lepas; const tahan = new Promise((r) => { lepas = r; });
-  await page.route("**/masuk.js", async (r) => { await tahan; await r.continue(); });
-  await page.goto("/masuk", { waitUntil: "commit" });
+  await page.route("**/api/saya", async (r) => { await tahan; await r.continue(); });   // skrip /masuk menunggu jawaban ini
+  await page.goto("/masuk", { waitUntil: "domcontentloaded" });
   await page.locator("#setuju").check();
   lepas();
-  await expect(page.locator("#kirim")).toBeEnabled();
+  await expect(page.locator("#kirim")).toHaveAttribute("aria-disabled", "false");
   await expect(page.locator("#setuju")).toBeChecked();
 });
 
