@@ -1,7 +1,7 @@
 /* Kepala situs navy bersama + pita draf + kaki (DS §5). Dipakai semua halaman buatan layar:
    const saya = await mulaiHalaman();
    Halaman memberi <header class="top" id="kepala"></header>, opsional <div id="pita"></div> dan <footer class="jm-kaki" id="kaki"></footer>. */
-import { SITUS, rumah, kodeHal } from "/inti/peta_situs.js";
+import { SITUS, SEMUA, rumah, kodeHal } from "/inti/peta_situs.js";
 import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
 import { t, angka, mulaiBahasa, pindahBahasa, bahasa, pilihBahasa } from "/i18n.js";
 import { api, esc, ikon, nanti, galatHtml } from "/inti/umum.js";
@@ -70,20 +70,27 @@ function gambarKepala(el, saya) {
   const jalur = location.pathname;
   const kini = rumah(jalur), CARET = '<svg class="jm-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   const teks = (k) => `<span data-i18n="${k}">${t(k)}</span>`;
-  /* butir menu: ubin ikon, nama, keterangan satu baris (diisi menu_ket.js saat menu didekati); utama = kartu halaman ringkasan grup */
-  const butirHtml = (x, utama) => { const k = kodeHal(x[0]); return `<a class="jm-mn-a${utama ? " jm-mn-utama" : ""}" href="${x[0]}"${kini?.jalur === x[0] ? ' aria-current="page"' : ""}><span class="jm-mn-u jm-mn-w-${k}">${ikon(x[1], utama ? 22 : 18)}</span><span class="jm-mn-t"><b data-i18n="ps.h.${esc(k)}">${t("ps.h." + k)}</b><small data-ket="${esc(k)}"></small></span>${utama ? ikon("panah-kanan", 18) : ""}</a>`; };
-  /* menu dari peta situs: satu grup satu panel. Halaman pertama grup jadi kartu utama; sisa subkelompok pertama mendampinginya bila hanya satu atau dua,
-     selebihnya tiap subkelompok satu bagian berkisi. Panel berbutir sedikit memakai dua lajur. Grup pintu dan akun tidak masuk menu. */
-  const tab = `<a class="jm-nav-a" href="/"${kini?.jalur === "/" ? ' aria-current="page"' : ""}>${ikon("beranda", 18)}${teks("ps.g.pintu")}</a>` + SITUS.filter((g) => g.k !== "pintu" && g.k !== "akun").map((g) => {
-    const id = "grup-" + g.k, sub = g.sub.map((s) => [s, s.hal.filter((x) => x[2]?.menu !== 0)]).filter(([, h]) => h.length);
-    const [utama, ...sisa] = sub[0][1], dekat = sisa.length < 3, bagian = dekat ? sub.slice(1) : [[sub[0][0], sisa], ...sub.slice(1)];
-    const lajur = bagian.reduce((n, [, h]) => n + h.length, 0) > 6 ? 4 : 2;
-    return `<div class="jm-grup"><button type="button" class="jm-nav-a jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${kini?.grup === g.k ? ' aria-current="true"' : ""}>${ikon(g.ikon, 18)}${teks("ps.g." + g.k)}${CARET}</button><div class="jm-sub" id="${id}" data-kolom="${lajur}" hidden><div class="jm-mn-sisi">${butirHtml(utama, true)}${dekat ? sisa.map((x) => butirHtml(x)).join("") : ""}</div><div class="jm-mn-isi">${bagian.map(([s, h]) => `<div class="jm-sub-k${h.length < lajur ? " jm-mn-s" + h.length : ""}"><p class="jm-sub-j" data-i18n="ps.s.${s.k}">${t("ps.s." + s.k)}</p>${h.map((x) => butirHtml(x)).join("")}</div>`).join("")}</div></div></div>`;
-  }).join("");
+  /* butir menu: ubin ikon, nama, keterangan satu baris (diisi menu_ket.js saat menu didekati); utama = pintu pertama grup */
+  const butirHtml = (x, utama, keluarga) => {
+    const k = kodeHal(x[0]), nama = keluarga ? "ps.s." + keluarga.k : "ps.h." + k, kiniIni = kini?.jalur === x[0] ? "page" : keluarga && kini?.sub === keluarga.k && kini.menu ? "true" : "";
+    const ket = keluarga ? `<small>${esc(keluarga.hal.filter(tampil).map((h) => t("ps.h." + kodeHal(h[0]))).join(", "))}</small>` : `<small data-ket="${esc(k)}"></small>`;   // pintu keluarga menyebut isi di dalamnya
+    return `<a class="jm-mn-a${utama ? " jm-mn-utama" : ""}" href="${x[0]}"${kiniIni ? ` aria-current="${kiniIni}"` : ""}><span class="jm-mn-u jm-mn-w-${k}">${ikon(x[1], utama ? 22 : 18)}</span><span class="jm-mn-t"><b data-i18n="${esc(nama)}">${t(nama)}</b>${ket}</span>${utama ? ikon("panah-kanan", 18) : ""}</a>`;
+  };
+  const tampil = (x) => x[2]?.menu !== 0;
+  /* menu dari peta situs: satu grup satu panel. Keluarga halaman (satu: 1) cukup satu pintu; subkelompok lain mendaftar halamannya, dan yang lebih dari dua diberi judul.
+     Grup pintu dan akun tidak masuk menu. Tamu hanya melihat halaman yang memang bisa ia buka. */
+  const berandaHtml = `<a class="jm-nav-a" href="/"${kini?.jalur === "/" ? ' aria-current="page"' : ""}>${ikon("beranda", 18)}${teks("ps.g.pintu")}</a>`;
+  const penuh = saya.masuk || !!saya.galat;   // status akun tidak terbaca: jangan menyembunyikan menu orang yang sebenarnya sudah masuk
+  const tab = berandaHtml + (penuh ? SITUS.filter((g) => g.k !== "pintu" && g.k !== "akun").map((g) => {
+    const id = "grup-" + g.k, sub = g.sub.map((s) => [s, s.hal.filter(tampil)]).filter(([, h]) => h.length), berjudul = sub.filter(([s, h]) => !s.satu && h.length > 2);
+    const [utama, ...pintu] = sub.filter((x) => !berjudul.includes(x)).flatMap(([s, h]) => (s.satu ? [[h[0], s]] : h.map((x) => [x])));
+    const dekat = berjudul.length > 0, bagian = dekat ? berjudul : [[null, pintu]], isi = (x) => butirHtml(x[0], false, x[1]);
+    return `<div class="jm-grup"><button type="button" class="jm-nav-a jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${kini?.grup === g.k ? ' aria-current="true"' : ""}>${ikon(g.ikon, 18)}${teks("ps.g." + g.k)}${CARET}</button><div class="jm-sub" id="${id}" data-kolom="${dekat ? 4 : 2}" hidden><div class="jm-mn-sisi">${butirHtml(utama[0], true, utama[1])}${dekat ? pintu.map(isi).join("") : ""}</div><div class="jm-mn-isi">${bagian.map(([s, h]) => `<div class="jm-sub-k jm-mn-s${Math.min(h.length, 4)}">${s ? `<p class="jm-sub-j" data-i18n="ps.s.${s.k}">${t("ps.s." + s.k)}</p>` : ""}${h.map(s ? (x) => butirHtml(x) : isi).join("")}</div>`).join("")}</div></div></div>`;
+  }).join("") : SEMUA.filter((x) => x.publik && x.menu && x.jalur !== "/").map((x) => `<a class="jm-nav-a" href="${x.jalur}"${kini === x ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}${teks("ps.h." + kodeHal(x.jalur))}</a>`).join(""));
   const b = bahasa();
   const akun = saya.masuk
     ? akunMenuHtml(saya)
-    : `<a class="iconbtn jm-akun" href="/masuk?ke=${encodeURIComponent(jalur === "/masuk" ? "/" : jalur)}" data-i18n-attr="aria-label:jm.masuk;title:jm.masuk" aria-label="${t("jm.masuk")}" title="${t("jm.masuk")}">${ikon("masuk", 22)}<span class="jm-teks" data-i18n="jm.masuk">${t("jm.masuk")}</span></a>`;
+    : `${jalur.startsWith("/daftar") ? "" : `<a class="jm-tbl jm-tbl-utama jm-kp-daftar" href="/daftar">${ikon("daftar", 18)}<span data-i18n="ps.h.daftar">${t("ps.h.daftar")}</span></a>`}<a class="iconbtn jm-akun" href="/masuk?ke=${encodeURIComponent(jalur === "/masuk" ? "/" : jalur)}" data-i18n-attr="aria-label:jm.masuk;title:jm.masuk" aria-label="${t("jm.masuk")}" title="${t("jm.masuk")}">${ikon("masuk", 22)}<span class="jm-teks" data-i18n="jm.masuk">${t("jm.masuk")}</span></a>`;
   el.innerHTML = `
     <a class="jm-lewati" href="#${esc(sasaranIsi(el))}" data-i18n="jm.lewati">${t("jm.lewati")}</a>
     <button type="button" class="iconbtn" id="burger" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:jm.menu;title:jm.menu" aria-label="${t("jm.menu")}" title="${t("jm.menu")}">${ikon("burger", 22)}</button>
@@ -159,13 +166,14 @@ const KOLOM = [
   ["ps.g.data", ["/insight", "/ruang-analisis", "/data", "/metode"]],
   ["ps.g.pelaku", ["/direktori", "/proyek", "/regulasi", "/daftar"]],
 ];
+const KOLOM_TAMU = [["ps.s.sesi", ["/daftar", "/masuk", "/langganan", "/sponsor"]]]; // hanya yang bisa dibuka tanpa akun
 const KONTAK = [
   ["jm.kaki.kantor", "PSW Tower, Lt. 2, Jl. Pangeran Antasari No. 75, Jakarta Selatan 12150", IK.pin, "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("PSW Tower, Jl. Pangeran Antasari No. 75, Jakarta Selatan")],
   ["jm.kaki.surel", "meti.ires@gmail.com", IK.surel, "mailto:meti.ires@gmail.com"],
   ["jm.kaki.situs", "www.metiires.or.id", IK.web, "https://www.metiires.or.id"],
 ];
-function kakiHtml() {
-  const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map((j) => { const k = "ps.h." + kodeHal(j); return `<li><a href="${j}">${ikon(rumah(j).ikon, 16)}<span data-i18n="${k}">${t(k)}</span></a></li>`; }).join("")}</ul></nav>`).join("");
+function kakiHtml(saya) {
+  const penuh = saya.masuk || !!saya.galat, kol = (penuh ? KOLOM : KOLOM_TAMU).map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map((j) => { const k = "ps.h." + kodeHal(j); return `<li><a href="${j}">${ikon(rumah(j).ikon, 16)}<span data-i18n="${k}">${t(k)}</span></a></li>`; }).join("")}</ul></nav>`).join("");
   const kontak = KONTAK.map(([k, v, ik, u]) => `<li><span class="jm-kaki-ik">${SVG(ik, 16)}</span><span><small data-i18n="${k}">${t(k)}</small><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${v}</a></span></li>`).join("");
   return `<div class="jm-kaki-isi jm-wadah">
     <div class="jm-kaki-k1"><div class="jm-kaki-merek"><span class="jm-kaki-logo"><img src="/img/logo-meti-tanda-96.webp" width="40" height="38" alt=""></span><div><strong>METI</strong><span data-i18n="jm.kaki_org_pendek">${t("jm.kaki_org_pendek")}</span></div></div>
@@ -175,7 +183,7 @@ function kakiHtml() {
   <div class="jm-kaki-kontak jm-wadah">
     <nav class="jm-kaki-kol jm-kaki-hub" aria-labelledby="jm-kaki-hubungi"><h2 id="jm-kaki-hubungi" data-i18n="jm.kaki.hubungi">${t("jm.kaki.hubungi")}</h2><ul>${kontak}<li class="jm-kaki-lgli"><a class="jm-tbl jm-kaki-lg" href="/langganan">${SVG(IK.surel, 16)}<span data-i18n="jm.kaki.langganan">${t("jm.kaki.langganan")}</span></a><div class="jm-kaki-sos">${sosmedHtml()}</div></li></ul></nav>
   </div>
-  <div class="jm-kaki-bawah jm-wadah"><p>&copy; 2026 METI</p><a href="/kredit-foto" data-i18n="jm.kaki.kredit_foto">${t("jm.kaki.kredit_foto")}</a><a href="${MI}/policy/membership" target="_blank" rel="noopener noreferrer" data-i18n="jm.kaki.kebijakan">${t("jm.kaki.kebijakan")}</a>
+  <div class="jm-kaki-bawah jm-wadah"><p>&copy; ${new Date().getFullYear()} METI</p>${penuh ? `<a href="/kredit-foto" data-i18n="jm.kaki.kredit_foto">${t("jm.kaki.kredit_foto")}</a>` : ""}<a href="${MI}/policy/membership" target="_blank" rel="noopener noreferrer" data-i18n="jm.kaki.kebijakan">${t("jm.kaki.kebijakan")}</a>
     <button type="button" class="jm-kaki-atas" id="kakiAtas" aria-label="${t("jm.kaki.atas")}" title="${t("jm.kaki.atas")}" data-i18n-attr="aria-label:jm.kaki.atas;title:jm.kaki.atas">${SVG(IK.atas, 16)}</button></div>`;
 }
 /* angka kaki: hanya yang bersumber; ringkas.json (lapis sesuai peran) bila sudah masuk; title = sumber dan tanggal bangun */
@@ -321,7 +329,7 @@ export async function mulaiHalaman() {
   }
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
-  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|sponsor|index\.html)?$/.test(location.pathname));
+  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|sponsor|daftar(\/.*)?|index\.html)?$/.test(location.pathname));
   /* server memastikan tidak ada sesi (habis, dicabut, atau baru keluar): KTA offline dan cache akun sebelumnya tidak boleh tertinggal di perangkat ini */
   if (saya?.masuk === false && !saya?.galat) navigator.serviceWorker?.getRegistration().then((r) => r && bersihkanPerangkat()).catch(() => {});
   if (fokusAkun) {
@@ -346,7 +354,7 @@ export async function mulaiHalaman() {
     pita.innerHTML = `${ikon("info", 18)}<span data-i18n="jm.pita">${t("jm.pita")}</span>`;
   }
   const kaki = document.getElementById("kaki");
-  if (kaki) { kaki.innerHTML = kakiHtml(); kakiIsi(kaki, saya); }
+  if (kaki) { kaki.innerHTML = kakiHtml(saya); kakiIsi(kaki, saya); }
   pasangRel();
   pasangGerak();
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk

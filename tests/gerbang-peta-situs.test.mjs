@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { SITUS, SEMUA, kodeHal, rumah, saudara } from "../public/inti/peta_situs.js";
+import { SITUS, SEMUA, induk, kodeHal, rumah, saudara } from "../public/inti/peta_situs.js";
 
 const html = readdirSync("public").filter((f) => f.endsWith(".html") && !f.startsWith("_")).map((f) => (f === "index.html" ? "/" : "/" + f.slice(0, -5)));
 test("tiap public/*.html punya tepat satu rumah, tanpa entri fiktif", () => {
@@ -30,4 +30,16 @@ test("rute turunan ikut induknya", () => {
   assert.equal(rumah("/tidak-ada"), null);
   assert.ok(saudara("/surya").some((x) => x.jalur === "/angin"));
   assert.ok(!saudara("/surya").some((x) => x.jalur === "/gas"));
+});
+test("S-1: menu paling banyak 50 pintu, keluarga halaman paling banyak enam tab, dan pintunya halaman menu", () => {
+  const tampil = (x) => x[2]?.menu !== 0, menu = SITUS.filter((g) => g.k !== "akun").flatMap((g) => g.sub.map((s) => (s.satu ? 1 : s.hal.filter(tampil).length)));
+  assert.ok(menu.reduce((a, n) => a + n, 0) <= 50, "butir menu bertambah: gabungkan ke keluarga yang ada");
+  for (const s of SITUS.flatMap((g) => g.sub).filter((s) => s.satu)) { assert.ok(tampil(s.hal[0]), s.k); assert.ok(s.hal.filter(tampil).length <= 6, s.k + ": lebih dari enam tab"); }
+  assert.deepEqual(induk("/atlas").keluarga, { sub: "daerah", jalur: "/wilayah" }); assert.equal(induk("/wilayah").keluarga, null);
+  assert.deepEqual(saudara("/saya").map((x) => x.jalur).slice(0, 2), ["/saya", "/kta"], "ruang saya bertab tanpa masuk menu utama");
+});
+test("S-2: halaman bertanda publik memang lolos gerbang tamu di Worker", () => {
+  const PUBLIK = new RegExp(/^const PUBLIK = \/(.+)\/[a-z]*;/m.exec(readFileSync("src/worker.js", "utf8"))[1]);
+  // cangkang verifikasi dibuka lewat /kta/v/<token>, bukan jalurnya sendiri
+  assert.deepEqual(SEMUA.filter((x) => x.publik && x.sub !== "verifikasi" && !PUBLIK.test(x.jalur)).map((x) => x.jalur), []);
 });

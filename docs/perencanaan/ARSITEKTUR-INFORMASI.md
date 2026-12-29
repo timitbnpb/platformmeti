@@ -216,8 +216,10 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Beranda | Cari dan tanya | `/cari` | Pencarian | tidak | tidak |
 | Beranda | Cari dan tanya | `/tanya` | Tanya AI | tidak | tidak |
 | Beranda | Cari dan tanya | `/baru` | Apa yang baru | tidak | tidak |
-| Teknologi | Semua teknologi | `/teknologi` | Ringkasan teknologi | ya | tidak |
-| Teknologi | Semua teknologi | `/penerapan` | Energi per sektor | ya | tidak |
+| Teknologi | Ringkasan teknologi | `/teknologi` | Ringkasan teknologi | ya | tidak |
+| Teknologi | Ringkasan teknologi | `/penerapan` | Energi per sektor | ya | tidak |
+| Teknologi | Model 3D | `/alat-3d` | Alat 3D | ya | tidak |
+| Teknologi | Model 3D | `/jenis-pembangkit` | Jenis pembangkit 3D | ya | tidak |
 | Teknologi | Energi terbarukan | `/surya` | Surya | ya | tidak |
 | Teknologi | Energi terbarukan | `/angin` | Angin | ya | tidak |
 | Teknologi | Energi terbarukan | `/hidro` | Air | ya | tidak |
@@ -230,119 +232,117 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Teknologi | Energi baru dan transisi | `/baterai-ev` | Baterai dan kendaraan listrik | ya | tidak |
 | Teknologi | Energi baru dan transisi | `/gas` | Gas transisi | ya | tidak |
 | Teknologi | Energi baru dan transisi | `/transisi-pltu` | Transisi PLTU | ya | tidak |
-| Wilayah | Peta dan daerah | `/peta` | Peta nasional | ya | tidak |
-| Wilayah | Peta dan daerah | `/wilayah` | Provinsi | ya | tidak |
-| Wilayah | Peta dan daerah | `/atlas` | Atlas wilayah | ya | tidak |
-| Wilayah | Peta dan daerah | `/cek-lokasi` | Cek titik lokasi | ya | tidak |
-| Wilayah | Peta dan daerah | `/radar` | Radar potensi | ya | tidak |
-| Wilayah | Peta dan daerah | `/kawasan` | Kawasan industri | ya | tidak |
-| Wilayah | Peta dan daerah | `/pemda` | Pemerintah daerah | ya | tidak |
-| Wilayah | Peta dan daerah | `/potensi` | Potensi Indonesia | ya | tidak |
-| Wilayah | Sistem kelistrikan | `/sistem` | Sistem PLN | ya | tidak |
-| Wilayah | Sistem kelistrikan | `/jaringan` | Jaringan transmisi | ya | tidak |
-| Wilayah | Sistem kelistrikan | `/keandalan` | Keandalan | ya | tidak |
-| Wilayah | Sistem kelistrikan | `/kinerja` | Kinerja pembangkit | ya | tidak |
-| Wilayah | Akses dan tapak | `/akses-energi` | Akses energi | ya | tidak |
-| Wilayah | Akses dan tapak | `/desa-energi` | Desa energi | ya | tidak |
-| Wilayah | Akses dan tapak | `/air-energi` | Air dan energi | ya | tidak |
-| Wilayah | Akses dan tapak | `/risiko` | Risiko tapak | ya | tidak |
-| Proyek | Proyek dan pengadaan | `/proyek` | Daftar proyek | ya | tidak |
-| Proyek | Proyek dan pengadaan | `/lelang` | Lelang | ya | tidak |
-| Proyek | Proyek dan pengadaan | `/berkas-proyek` | Berkas proyek | ya | tidak |
-| Proyek | Proyek dan pengadaan | `/p` | Rincian proyek | tidak | tidak |
+| Wilayah | Peta dan lokasi | `/peta` | Peta nasional | ya | tidak |
+| Wilayah | Peta dan lokasi | `/cek-lokasi` | Cek titik lokasi | ya | tidak |
+| Wilayah | Provinsi dan kabupaten | `/wilayah` | Provinsi | ya | tidak |
+| Wilayah | Provinsi dan kabupaten | `/atlas` | Atlas wilayah | ya | tidak |
+| Wilayah | Provinsi dan kabupaten | `/radar` | Radar potensi | ya | tidak |
+| Wilayah | Provinsi dan kabupaten | `/pemda` | Pemerintah daerah | ya | tidak |
+| Wilayah | Provinsi dan kabupaten | `/potensi` | Potensi Indonesia | ya | tidak |
+| Wilayah | Sistem listrik | `/sistem` | Sistem PLN | ya | tidak |
+| Wilayah | Sistem listrik | `/jaringan` | Jaringan transmisi | ya | tidak |
+| Wilayah | Sistem listrik | `/keandalan` | Keandalan | ya | tidak |
+| Wilayah | Sistem listrik | `/kinerja` | Kinerja pembangkit | ya | tidak |
+| Wilayah | Akses energi dan air | `/akses-energi` | Akses energi | ya | tidak |
+| Wilayah | Akses energi dan air | `/desa-energi` | Desa energi | ya | tidak |
+| Wilayah | Akses energi dan air | `/air-energi` | Air dan energi | ya | tidak |
+| Proyek | Proyek | `/proyek` | Daftar proyek | ya | tidak |
+| Proyek | Proyek | `/risiko` | Risiko tapak | ya | tidak |
+| Proyek | Proyek | `/berkas-proyek` | Berkas proyek | ya | tidak |
+| Proyek | Proyek | `/p` | Rincian proyek | tidak | tidak |
+| Proyek | Pengadaan | `/lelang` | Lelang | ya | tidak |
 | Proyek | Investasi dan pasar | `/investasi` | Investasi | ya | tidak |
 | Proyek | Investasi dan pasar | `/transaksi` | Transaksi | ya | tidak |
-| Proyek | Investasi dan pasar | `/karbon` | Karbon | ya | tidak |
-| Proyek | Investasi dan pasar | `/pasar-listrik-hijau` | Pasar listrik hijau | ya | tidak |
-| Proyek | Industri dan pasokan | `/industri` | Industri dalam negeri | ya | tidak |
-| Proyek | Industri dan pasokan | `/rantai-global` | Rantai pasok global | ya | tidak |
-| Kebijakan | Aturan dan izin | `/regulasi` | Regulasi | ya | tidak |
-| Kebijakan | Aturan dan izin | `/kebijakan` | Pelacak kebijakan | ya | tidak |
-| Kebijakan | Aturan dan izin | `/perizinan` | Alur perizinan | ya | tidak |
-| Kebijakan | Aturan dan izin | `/sertifikasi` | Sertifikasi | ya | tidak |
+| Proyek | Investasi dan pasar | `/pasar` | Pusat data pasar | ya | tidak |
+| Proyek | Karbon dan listrik hijau | `/karbon` | Karbon | ya | tidak |
+| Proyek | Karbon dan listrik hijau | `/pasar-listrik-hijau` | Pasar listrik hijau | ya | tidak |
+| Proyek | Industri dan rantai pasok | `/industri` | Industri dalam negeri | ya | tidak |
+| Proyek | Industri dan rantai pasok | `/kawasan` | Kawasan industri | ya | tidak |
+| Proyek | Industri dan rantai pasok | `/rantai-global` | Rantai pasok global | ya | tidak |
+| Kebijakan | Regulasi dan kebijakan | `/regulasi` | Regulasi | ya | tidak |
+| Kebijakan | Regulasi dan kebijakan | `/kebijakan` | Pelacak kebijakan | ya | tidak |
+| Kebijakan | Izin dan sertifikasi | `/perizinan` | Alur perizinan | ya | tidak |
+| Kebijakan | Izin dan sertifikasi | `/sertifikasi` | Sertifikasi | ya | tidak |
 | Kebijakan | Target dan program | `/target` | Target dan realisasi | ya | tidak |
 | Kebijakan | Target dan program | `/program` | Program nasional | ya | tidak |
 | Kebijakan | Target dan program | `/kajian-program` | Kajian program | ya | tidak |
 | Kebijakan | Target dan program | `/jalan-uruguay` | Pelajaran negara | ya | tidak |
-| Kebijakan | Isu dan politik | `/isu` | Isu | ya | tidak |
-| Kebijakan | Isu dan politik | `/dpr-energi` | DPR dan energi | ya | tidak |
-| Kebijakan | Isu dan politik | `/sikap` | Sikap METI | ya | tidak |
+| Kebijakan | Isu dan sikap | `/isu` | Isu | ya | tidak |
+| Kebijakan | Isu dan sikap | `/dpr-energi` | DPR dan energi | ya | tidak |
+| Kebijakan | Isu dan sikap | `/sikap` | Sikap METI | ya | tidak |
 | Stakeholder | Direktori | `/direktori` | Direktori pelaku | ya | tidak |
+| Stakeholder | Direktori | `/jejaring` | Jejaring | ya | tidak |
 | Stakeholder | Direktori | `/o` | Profil organisasi | tidak | tidak |
 | Stakeholder | Direktori | `/anggota` | Profil anggota | tidak | tidak |
-| Stakeholder | Peta pelaku | `/sektor` | Peta sektor | ya | tidak |
-| Stakeholder | Peta pelaku | `/korporat` | Komitmen korporat | ya | tidak |
-| Stakeholder | Peta pelaku | `/inovasi` | Inovasi perusahaan | ya | tidak |
-| Stakeholder | Peta pelaku | `/jejaring` | Jejaring | ya | tidak |
+| Stakeholder | Sektor dan inovasi | `/sektor` | Peta sektor | ya | tidak |
+| Stakeholder | Sektor dan inovasi | `/korporat` | Komitmen korporat | ya | tidak |
+| Stakeholder | Sektor dan inovasi | `/inovasi` | Inovasi perusahaan | ya | tidak |
 | Stakeholder | Tenaga kerja | `/kerja` | Lowongan hijau | ya | tidak |
-| Data | Temuan dan indeks | `/pasar` | Pusat data pasar | ya | tidak |
-| Data | Temuan dan indeks | `/insight` | Sorotan | ya | tidak |
-| Data | Temuan dan indeks | `/ruang-analisis` | Ruang analisis | ya | tidak |
-| Data | Temuan dan indeks | `/analisis-lima` | Lima analisis besar | ya | tidak |
-| Data | Temuan dan indeks | `/indeks` | Indeks terbuka | ya | tidak |
-| Data | Temuan dan indeks | `/banding` | Banding | ya | tidak |
-| Data | Temuan dan indeks | `/cerita` | Cerita data | ya | tidak |
-| Data | Temuan dan indeks | `/kalkulator-dampak` | Kalkulator dampak | ya | tidak |
-| Data | Data dan metode | `/data` | Katalog data | ya | tidak |
-| Data | Data dan metode | `/dokumen-data` | Dokumen data | ya | tidak |
-| Data | Data dan metode | `/metode` | Metode | ya | tidak |
-| Data | Terbitan dan rujukan | `/pustaka` | Pustaka | ya | tidak |
-| Data | Terbitan dan rujukan | `/topik` | Topik mendalam | ya | tidak |
-| Data | Terbitan dan rujukan | `/sejarah` | Sejarah | ya | tidak |
-| Data | Terbitan dan rujukan | `/setor-dokumen` | Setor dokumen | ya | tidak |
-| Data | Terbitan dan rujukan | `/pustaka_kebijakan` | Naskah kebijakan | tidak | tidak |
-| Data | Belajar dan alat | `/kenapa` | Kenapa energi terbarukan | ya | tidak |
-| Data | Belajar dan alat | `/pengetahuan` | Pusat pengetahuan | ya | tidak |
-| Data | Belajar dan alat | `/kebutuhan` | Jawaban per kebutuhan | ya | tidak |
-| Data | Belajar dan alat | `/panduan` | Panduan | ya | tidak |
-| Data | Belajar dan alat | `/panduan-proyek` | Panduan proyek | ya | tidak |
-| Data | Belajar dan alat | `/alat` | Kotak alat | ya | tidak |
-| Data | Belajar dan alat | `/alat-3d` | Alat 3D | ya | tidak |
-| Data | Belajar dan alat | `/jenis-pembangkit` | Jenis pembangkit 3D | ya | tidak |
-| Data | Belajar dan alat | `/hitung` | Alat hitung terpandu | ya | tidak |
-| Kabar | Kabar | `/berita` | Berita | ya | tidak |
-| Kabar | Kabar | `/siaran-pers` | Siaran pers | ya | tidak |
-| Kabar | Kabar | `/diskusi` | Diskusi | ya | tidak |
-| Kabar | Kabar | `/siaran-pers-rinci` | Rincian siaran pers | tidak | tidak |
-| Kabar | Kabar | `/media` | Tulisan | ya | tidak |
-| Kabar | Kabar | `/media_baca` | Baca tulisan | tidak | tidak |
-| Kabar | Kabar | `/media_tulis` | Tulis tulisan | tidak | tidak |
-| Kabar | Agenda | `/kalender` | Kalender acara | ya | tidak |
-| Kabar | Agenda | `/event_detail` | Rincian acara | tidak | tidak |
-| Kabar | Agenda | `/acara` | Ruang acara | ya | tidak |
+| Data | Analisis | `/ruang-analisis` | Ruang analisis | ya | tidak |
+| Data | Analisis | `/insight` | Sorotan | ya | tidak |
+| Data | Analisis | `/analisis-lima` | Lima analisis besar | ya | tidak |
+| Data | Analisis | `/cerita` | Cerita data | ya | tidak |
+| Data | Hitung | `/alat` | Kotak alat | ya | tidak |
+| Data | Hitung | `/hitung` | Alat hitung terpandu | ya | tidak |
+| Data | Hitung | `/kalkulator-dampak` | Kalkulator dampak | ya | tidak |
+| Data | Peringkat dan banding | `/indeks` | Indeks terbuka | ya | tidak |
+| Data | Peringkat dan banding | `/banding` | Banding | ya | tidak |
+| Data | Data terbuka | `/data` | Katalog data | ya | tidak |
+| Data | Data terbuka | `/dokumen-data` | Dokumen data | ya | tidak |
+| Data | Data terbuka | `/metode` | Metode | ya | tidak |
+| Data | Pustaka | `/pustaka` | Pustaka | ya | tidak |
+| Data | Pustaka | `/topik` | Topik mendalam | ya | tidak |
+| Data | Pustaka | `/pengetahuan` | Pusat pengetahuan | ya | tidak |
+| Data | Pustaka | `/sejarah` | Sejarah | ya | tidak |
+| Data | Pustaka | `/setor-dokumen` | Setor dokumen | ya | tidak |
+| Data | Pustaka | `/pustaka_kebijakan` | Naskah kebijakan | tidak | tidak |
+| Data | Panduan | `/panduan` | Panduan | ya | tidak |
+| Data | Panduan | `/panduan-proyek` | Panduan proyek | ya | tidak |
+| Data | Panduan | `/kebutuhan` | Jawaban per kebutuhan | ya | tidak |
+| Data | Panduan | `/kenapa` | Kenapa energi terbarukan | ya | tidak |
+| Kabar | Berita | `/berita` | Berita | ya | tidak |
+| Kabar | Berita | `/siaran-pers` | Siaran pers | ya | tidak |
+| Kabar | Berita | `/media` | Tulisan | ya | tidak |
+| Kabar | Berita | `/diskusi` | Diskusi | ya | tidak |
+| Kabar | Berita | `/siaran-pers-rinci` | Rincian siaran pers | tidak | tidak |
+| Kabar | Berita | `/media_baca` | Baca tulisan | tidak | tidak |
+| Kabar | Berita | `/media_tulis` | Tulis tulisan | tidak | tidak |
+| Kabar | Kalender dan acara | `/kalender` | Kalender acara | ya | tidak |
+| Kabar | Kalender dan acara | `/acara` | Ruang acara | ya | tidak |
+| Kabar | Kalender dan acara | `/event_detail` | Rincian acara | tidak | tidak |
 | Kabar | Dokumentasi | `/galeri` | Galeri | ya | tidak |
 | Kabar | Dokumentasi | `/video_detail` | Rincian video | tidak | tidak |
 | Kabar | Dokumentasi | `/kredit-foto` | Kredit foto | tidak | tidak |
-| METI | Profil dan arah | `/tentang` | Tentang METI | ya | ya |
-| METI | Profil dan arah | `/roadmap` | Peta jalan | ya | tidak |
-| METI | Kerja organisasi | `/bidang` | Bidang | tidak | tidak |
-| METI | Kerja organisasi | `/produk-meti` | Produk METI | ya | tidak |
-| METI | Kerja organisasi | `/meti-wilayah` | METI Wilayah | ya | tidak |
-| METI | Kerja organisasi | `/program-kerja` | Program kerja | ya | tidak |
-| METI | Kerja organisasi | `/ad-art` | AD dan ART | ya | tidak |
-| METI | Kerja organisasi | `/isi-data` | Isi data | ya | tidak |
-| METI | Kerja organisasi | `/berkas` | Berkas resmi | ya | tidak |
-| METI | Kerja organisasi | `/arsip` | Arsip dokumen | ya | tidak |
-| METI | Kerja organisasi | `/mitra` | Mitra dan kerja sama | ya | tidak |
-| METI | Kerja organisasi | `/sponsor` | Jadi sponsor | ya | ya |
+| METI | Tentang METI | `/tentang` | Tentang METI | ya | tidak |
+| METI | Tentang METI | `/roadmap` | Peta jalan | ya | tidak |
+| METI | Tentang METI | `/produk-meti` | Produk METI | ya | tidak |
+| METI | Program dan wilayah | `/program-kerja` | Program kerja | ya | tidak |
+| METI | Program dan wilayah | `/meti-wilayah` | METI Wilayah | ya | tidak |
+| METI | Program dan wilayah | `/bidang` | Bidang | tidak | tidak |
+| METI | Dokumen METI | `/berkas` | Berkas resmi | ya | tidak |
+| METI | Dokumen METI | `/arsip` | Arsip dokumen | ya | tidak |
+| METI | Dokumen METI | `/ad-art` | AD dan ART | ya | tidak |
+| METI | Mitra dan sponsor | `/mitra` | Mitra dan kerja sama | ya | tidak |
+| METI | Mitra dan sponsor | `/sponsor` | Jadi sponsor | ya | ya |
 | Akun | Masuk dan daftar | `/masuk` | Masuk | tidak | ya |
 | Akun | Masuk dan daftar | `/daftar` | Daftar anggota | tidak | ya |
 | Akun | Masuk dan daftar | `/aktivasi` | Aktivasi akun | tidak | ya |
 | Akun | Masuk dan daftar | `/ganti-sandi` | Ganti sandi | tidak | ya |
 | Akun | Masuk dan daftar | `/langganan` | Langganan buletin | tidak | ya |
-| Akun | Ruang anggota | `/saya` | Ruang saya | tidak | tidak |
-| Akun | Ruang anggota | `/profil-saya` | Profil saya | tidak | tidak |
-| Akun | Ruang anggota | `/diikuti` | Yang diikuti | tidak | tidak |
-| Akun | Ruang anggota | `/kotak-masuk` | Kotak masuk | tidak | tidak |
-| Akun | Ruang anggota | `/pemungutan-suara` | Pemungutan suara | tidak | tidak |
-| Akun | Ruang anggota | `/ruang-kerja` | Ruang kerja | tidak | tidak |
-| Akun | Ruang anggota | `/pokja` | Kelompok kerja | tidak | tidak |
-| Akun | Ruang anggota | `/direktori-anggota` | Direktori anggota | tidak | tidak |
-| Akun | Ruang anggota | `/saran` | Saran dan masukan | tidak | tidak |
-| Akun | Ruang anggota | `/buat-event` | Acara saya | tidak | tidak |
-| Akun | Ruang anggota | `/kta` | Kartu anggota | tidak | tidak |
-| Akun | Ruang anggota | `/manfaat` | Manfaat anggota | tidak | tidak |
-| Akun | Ruang anggota | `/calon-pengurus` | Calon pengurus | tidak | tidak |
+| Akun | Ruang saya | `/saya` | Ruang saya | tidak | tidak |
+| Akun | Ruang saya | `/kta` | Kartu anggota | tidak | tidak |
+| Akun | Ruang saya | `/ruang-kerja` | Ruang kerja | tidak | tidak |
+| Akun | Ruang saya | `/pemungutan-suara` | Pemungutan suara | tidak | tidak |
+| Akun | Ruang saya | `/direktori-anggota` | Direktori anggota | tidak | tidak |
+| Akun | Ruang saya | `/saran` | Saran dan masukan | tidak | tidak |
+| Akun | Ruang saya | `/profil-saya` | Profil saya | tidak | tidak |
+| Akun | Ruang saya | `/diikuti` | Yang diikuti | tidak | tidak |
+| Akun | Ruang saya | `/kotak-masuk` | Kotak masuk | tidak | tidak |
+| Akun | Ruang saya | `/pokja` | Kelompok kerja | tidak | tidak |
+| Akun | Ruang saya | `/buat-event` | Acara saya | tidak | tidak |
+| Akun | Ruang saya | `/manfaat` | Manfaat anggota | tidak | tidak |
+| Akun | Ruang saya | `/calon-pengurus` | Calon pengurus | tidak | tidak |
+| Akun | Ruang saya | `/isi-data` | Isi data | tidak | tidak |
 | Akun | Verifikasi | `/kta_v` | Cek kartu anggota | tidak | ya |
 | Akun | Verifikasi | `/sertifikat_v` | Cek sertifikat | tidak | ya |
 | Akun | Verifikasi | `/surat_v` | Cek keaslian surat | tidak | ya |

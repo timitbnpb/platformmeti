@@ -61,7 +61,8 @@ export function remahHtml(jalur) {
   const kiniHtml = (label, rinci) => `<li>${ikon("panah-kanan", 14)}<span${rinci ? ' id="remahKini"' : ""} aria-current="page">${esc(label)}</span></li>`;
   const grupHtml = () => r.grup === "pintu" ? "" : taut(r.awal, t("ps.g." + r.grup));
   const tengahHtml = () => (r.rinci || !r.hal.menu ? (r.daftar && r.daftar.jalur !== r.awal ? taut(r.daftar.jalur, nama(r.daftar)) : "") : "");
-  return `<nav class="jm-remah" id="remah" aria-label="${esc(t("oj.remah"))}"><ol><li><a href="/">${ikon("beranda", 16)}<span>${esc(t("oj.r.beranda"))}</span></a></li>${grupHtml()}${tengahHtml()}${r.rinci ? kiniHtml("", true) : kiniHtml(nama(r.hal))}</ol></nav>`;
+  const keluargaHtml = () => (r.keluarga ? taut(r.keluarga.jalur, t("ps.s." + r.keluarga.sub)) : "");
+  return `<nav class="jm-remah" id="remah" aria-label="${esc(t("oj.remah"))}"><ol><li><a href="/">${ikon("beranda", 16)}<span>${esc(t("oj.r.beranda"))}</span></a></li>${grupHtml()}${keluargaHtml()}${tengahHtml()}${r.rinci ? kiniHtml("", true) : kiniHtml(nama(r.hal))}</ol></nav>`;
 }
 
 /* Sumber: ikon info dalam lingkaran. Klik membuka jendela bersama (inti/jendela.js); isi tetap di DOM untuk cetak, unduh, dan sitasi.
