@@ -2,6 +2,7 @@
 // D1 hanya lewat hak.baca/hak.tulis; foto di R2 (agenda/<32 hex>.<ext>), dokumen di R2 (agenda-dok/<32 hex>.<tipe>), tidak pernah di repo atau public/.
 // 8 Nov 2026: semua TULIS hanya admin dan super; kurator baca saja.
 import * as hak from "./hak.js";
+import { acaraMeti } from "../public/inti/unit.js";
 import { bacaPotret, acak, bacaBiner, bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const BACA = ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
@@ -19,9 +20,7 @@ const BATAS_LAJU = 300;
 // Bantu ----------------------------------------------------------------------------------------------------------
 const lajuLewat = async (env, akun) => (await hak.catatLaju(env, "kurasi:" + akun.id)) > BATAS_LAJU;
 
-// Acara METI di kalender.json: arsip internal (sumber.label "arsip-meti") atau acara ac_* bersumber situs METI. Galat baca = 503.
-const acaraMeti = (b) => b?.sumber?.label === "arsip-meti" || (/^ac_/.test(b.id) && Array.isArray(b.sumber) && b.sumber.some((x) => x?.label === "situs-meti"));
-// Baris arsip kalender.json; galat baca = 503.
+// Baris acara METI di kalender.json; galat baca = 503.
 async function barisArsip(env, req) {
   const k = await bacaPotret(env, req, "kalender");
   if (!k) throw new Galat("layanan");

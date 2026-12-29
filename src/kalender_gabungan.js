@@ -1,13 +1,12 @@
 // kalender_gabungan.js: satu kalender untuk semua sumber (SURAT-ANGGOTA-UNIT.md P-12): kalender.json, agenda, usulan acara tayang, acara sponsor,
 // kegiatan wilayah, rapat pokja, program kerja, dan kewajiban. Akses disaring per sumber, ganda digabung, bentrok ditandai. Baca saja; D1 lewat hak.js.
 import * as hak from "./hak.js";
-import { batasKewajiban, geserHari, tandaiBentrok, tanpaGanda, tglSah, UNIT_KODE } from "../public/inti/unit.js";
+import { acaraMeti, batasKewajiban, geserHari, tandaiBentrok, tanpaGanda, tglSah, UNIT_KODE } from "../public/inti/unit.js";
 import { bacaPotret, json, perlu, PRIVAT } from "./util.js";
 import { MASUK, salahMedan } from "./unit.js";
 
 export const JENIS = ["acara", "rapat", "program", "kewajiban", "tenggat"];
 const BESAR = ["munas", "pleno", "gabungan", "rakernas"];
-const metiBaris = (b) => b.sumber?.label === "arsip-meti" || (/^ac_/.test(b.id) && Array.isArray(b.sumber) && b.sumber.some((x) => x?.label === "situs-meti"));
 const butir = (sumber, ref, judul, mulai, selesai, jenis, tautan, lain = {}) =>
   ({ id: `${sumber}:${ref}`, judul, mulai, selesai: selesai && selesai > mulai ? selesai : mulai, unit: null, jenis, sumber, tautan, akses: "akun", besar: false, kegiatan: jenis === "acara" || jenis === "rapat", ...lain });
 
@@ -16,7 +15,7 @@ export function rakitKalender(arsip, d, dari, sampai) {
   const semua = [
     // acara di luar METI tampil, tetapi tidak dihitung bentrok
     ...arsip.filter((b) => tglSah(b.tanggal) && b.tanggal >= dari && b.tanggal <= sampai).map((b) =>
-      butir("kalender", b.id, b.judul, b.tanggal, null, "acara", `/kalender#acara-${encodeURIComponent(b.id)}`, { kegiatan: metiBaris(b), besar: metiBaris(b) && b.jenis === "konferensi" })),
+      butir("kalender", b.id, b.judul, b.tanggal, null, "acara", `/kalender#acara-${encodeURIComponent(b.id)}`, { kegiatan: acaraMeti(b), besar: acaraMeti(b) && b.jenis === "konferensi" })),
     ...(d.agenda_kegiatan ?? []).map((r) => butir("agenda", r.ref, r.judul, r.mulai, r.selesai, "acara", `/kalender#acara-${r.ref}`)),
     ...(d.event_usul ?? []).map((r) => butir("usul", r.slug, r.judul, r.mulai, r.selesai, "acara", `/kalender#acara-${r.slug}`, { besar: r.jenis === "konferensi", akses: r.terlihat === "undangan" ? "undangan" : "akun" })),
     ...(d.acara_ruang ?? []).map((r) => butir("ruang", r.kode, r.judul, r.mulai, r.selesai, "acara", `/acara/${r.kode}`,

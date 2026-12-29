@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-12-29",
+ "dibangun_pada": "2026-12-30",
  "angka": [
   {
    "kode": "kapasitas",
@@ -68,7 +68,7 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 17,
+   "nilai": 16,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
@@ -134,14 +134,15 @@
   "riwayat": {
    "hari": 30,
    "awal": "2026-11-07",
-   "jumlah": 1999,
+   "jumlah": 4882,
    "per": {
-    "proyek": 309,
-    "regulasi": 69,
-    "organisasi": 894,
-    "orang": 214,
-    "program": 9,
-    "berita": 504
+    "proyek": 663,
+    "pendanaan": 344,
+    "regulasi": 733,
+    "orang": 565,
+    "organisasi": 1715,
+    "inovasi": 76,
+    "berita": 786
    }
   },
   "rapor": {

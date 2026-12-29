@@ -207,10 +207,12 @@ export function gabung(masuk) {
   const peg = new Map(hasil.map((h) => [h.id, h]));
   for (const h of hasil) for (const t of h.terkait) { const o = peg.get(t); if (o && !o.terkait.includes(h.id) && o.terkait.length < 6) o.terkait.push(h.id); }
   // tanpa terkait tertulis: istilah yang namanya (singkatan atau >= 5 huruf) disebut dalam arti ini, atau sebaliknya
-  const sebut = (teks, o) => [o.nama, ...o.alias].some((n) => (adaSingkatan(n) || n.length >= 5) && !/[\/,]/.test(n) && new RegExp(`(?<![\\p{L}\\p{N}])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}])`, "iu").test(teks));
+  const pola = new Map(hasil.map((o) => [o, [o.nama, ...o.alias].filter((n) => (adaSingkatan(n) || n.length >= 5) && !/[\/,]/.test(n)).map((n) => [n.toLowerCase(), new RegExp(`(?<![\\p{L}\\p{N}])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}])`, "iu")])]));
+  const kecil = new Map(hasil.map((h) => [h, h.arti.id.toLowerCase()]));   // disaring dulu dengan includes: jutaan pasangan, hampir semuanya tidak cocok
+  const sebut = (h, o) => pola.get(o).some(([n, re]) => kecil.get(h).includes(n) && re.test(h.arti.id));
   for (const h of hasil) {
     if (h.terkait.length) continue;
-    h.terkait = hasil.filter((o) => o !== h && (sebut(h.arti.id, o) || sebut(o.arti.id, h))).slice(0, 4).map((o) => o.id);
+    h.terkait = hasil.filter((o) => o !== h && (sebut(h, o) || sebut(o, h))).slice(0, 4).map((o) => o.id);
   }
   return hasil.sort((a, b) => a.nama.localeCompare(b.nama, "id"));
 }

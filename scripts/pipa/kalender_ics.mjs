@@ -12,8 +12,9 @@ const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 const d8 = (s) => s.replaceAll('-', '');
 const esc = (x) => String(x).replace(/\\/g, '\\\\').replace(/[;,]/g, (m) => '\\' + m).replace(/\r?\n/g, '\\n');
 
-/** Rentang hanya ada di judul ("COP31 Antalya 9-20 Nov"); sama dengan akhirDari() di public/kalender.js. */
+/** Rentang ada di tanggal_selesai atau di judul ("COP31 Antalya 9-20 Nov"); sama dengan akhirDari() di public/kalender.js. */
 export function akhirDari(b) {
+  if (b.tanggal_selesai && b.tanggal_selesai >= b.tanggal) return b.tanggal_selesai;
   const m = /\b(\d{1,2})\s*-\s*(\d{1,2})\s+(jan|feb|mar|apr|mei|jun|jul|agu|agt|sep|okt|nov|des)\w*/i.exec(b.judul);
   if (!m || +m[1] !== +b.tanggal.slice(8) || +m[2] <= +m[1]) return b.tanggal;
   return BLN[m[3].toLowerCase()] === +b.tanggal.slice(5, 7) ? `${b.tanggal.slice(0, 7)}-${m[2].padStart(2, '0')}` : b.tanggal;
@@ -23,10 +24,10 @@ export function bangun(d) {
   const stamp = `${d8(d.dibangun_pada)}T000000Z`;
   const out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//METI//Direktori METI//ID', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Kalender METI', 'X-WR-TIMEZONE:Asia/Jakarta'];
   for (const b of d.baris) {
-    const url = /^https?:\/\//i.test(b.sumber?.url || '') ? b.sumber.url : '';
+    const url = [].concat(b.sumber ?? []).find((s) => /^https?:\/\//i.test(s.url || ''))?.url, tempat = [b.lokasi?.tempat, b.lokasi?.kota].filter(Boolean).join(', ');
     out.push('BEGIN:VEVENT', `UID:${b.id}@meti`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d8(b.tanggal)}`, `DTEND;VALUE=DATE:${d8(iso(hari(akhirDari(b)) + 864e5))}`, `SUMMARY:${esc(b.judul)}`);
     if (b.mitra) out.push(`DESCRIPTION:${esc(b.mitra)}`);
-    if (b.lokasi) out.push(`LOCATION:${esc(b.lokasi)}`);
+    if (tempat) out.push(`LOCATION:${esc(tempat)}`);
     if (url) out.push(`URL:${url}`);
     out.push('END:VEVENT');
   }

@@ -134,7 +134,7 @@
   {"berkas":"jetp_cipp.json","cara":"panen","skrip":"scripts/pipa/jetp_cipp.mjs","sumber":["jetp_sekretariat"],"jadwal":null,"basi_hari":120,"catatan":"","belum":"skrip ada tetapi tidak terjadwal"},
   {"berkas":"kabkota/*","cara":"turunan","skrip":"scripts/pipa/potret_pengguna.mjs","sumber":[],"jadwal":"mingguan","basi_hari":45,"catatan":""},
   {"berkas":"kalender_rilis.json","cara":"turunan","skrip":"scripts/pipa/kalender_rilis.mjs","sumber":[],"jadwal":"harian","basi_hari":3,"catatan":""},
-  {"berkas":"kalender.json","cara":"turunan","skrip":"scripts/pipa/potret_kalender.mjs","sumber":[],"jadwal":null,"basi_hari":7,"catatan":"","belum":"skrip ada tetapi tidak terjadwal"},
+  {"berkas":"kalender.json","cara":"turunan","skrip":"scripts/pipa/potret_kalender.mjs","sumber":[],"jadwal":"mingguan","basi_hari":14,"catatan":""},
   {"berkas":"kapasitas_tren.json","cara":"panen","skrip":"scripts/pipa/kapasitas_tren.mjs","sumber":["irena_pxweb"],"jadwal":null,"basi_hari":400,"catatan":"","belum":"skrip ada tetapi tidak terjadwal"},
   {"berkas":"karbon_pasar.json","cara":"panen","skrip":"scripts/pipa/karbon_registri.mjs","sumber":["idxcarbon","climate_trace"],"jadwal":"bulanan","basi_hari":45,"catatan":"","belum":"terjadwal tetapi butuh argumen atau berkas mentah yang tidak diberikan bot, tidak memperbarui apa pun di runner"},
   {"berkas":"karbon_proyek.json","cara":"panen","skrip":"scripts/pipa/karbon_proyek.mjs","sumber":[],"jadwal":null,"basi_hari":60,"catatan":"","belum":"skrip ada tetapi tidak terjadwal"},

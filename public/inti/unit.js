@@ -9,6 +9,9 @@ export const PROKER_STATUS = ["usulan", "disahkan", "berjalan", "selesai", "tert
 export const PROKER_JALAN = ["disahkan", "berjalan", "selesai", "tertunda"]; // status yang boleh dipilih pimpinan unit sesudah program disahkan admin
 export const KEWAJIBAN_KODE = ["munas", "pleno", "gabungan", "rakernas", "tutup-buku", "laporan-tahunan", "laporan-triwulan", "lain"];
 
+/** Acara METI di kalender.json: nomor ac_ hanya diberikan scripts/pipa/potret_kalender.mjs untuk arsip kegiatan METI dan terbitan peraturan. Sumber barisnya boleh berganti. */
+export const acaraMeti = (b) => /^ac_/.test(b?.id || "") && !["regulasi", "tenggat"].includes(b.jenis);
+
 export const tglSah = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + "T00:00:00Z")) && new Date(s + "T00:00:00Z").toISOString().startsWith(s);
 export const geserHari = (t, n) => new Date(Date.parse(t + "T00:00:00Z") + n * 86400e3).toISOString().slice(0, 10);
 const iso = (y, b, h) => new Date(Date.UTC(y, b - 1, h)).toISOString().slice(0, 10);

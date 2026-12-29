@@ -98,7 +98,6 @@ Diuji di salinan bersih (tanpa data-panen, tanpa jaringan).
 | dataset_pendanaan, data_pemerintah | tanpa mentah, baris hilang; sekarang menolak menulis (exit 1) |
 | proyek_peristiwa | pencocokan judul keliru: berita pabrik baterai di Karawang tercatat sebagai PLTS Karawang beroperasi. Perbaiki pencocoknya dulu |
 | data_pengembang | pemilik di `proyek_terpadu` menimpa pengembang yang lebih tepat (PLTA Batang Toru), beberapa baris RUPTL hilang karena id berpindah |
-| potret_kalender | id acara diberi menurut urutan, jadi bergeser tiap ada peraturan baru; catatan yang disunting ikut hilang |
 | penyedia_teknologi | berhenti dengan galat (`surel` dari nilai kosong) |
 | riwayat, riwayat_angka | potret riwayat (`data/riwayat*`) tidak ikut tersimpan di PR bot, perubahan akan tercatat ulang tiap putaran |
 | data_energi | tanpa `ruptl.jsonl` tidak menulis apa pun; koreksi baris RUPTL ada di `data/ruptl_koreksi.json`, dipasang dengan `data_energi.mjs ruptl-koreksi` |

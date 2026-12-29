@@ -2,7 +2,7 @@
  "sumber": "Global Coal Plant Tracker",
  "rilis": "2026-07",
  "lisensi": "CC BY 4.0",
- "atribusi": "Global Energy Monitor, Global Coal Plant Tracker, 2026-07, CC BY 4.0; diunduh pemilik, diolah METI 2026-11-08",
+ "atribusi": "Global Energy Monitor, Global Coal Plant Tracker, 2026-07, CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin); diunduh pemilik, diolah METI 2026-11-08",
  "halaman": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/",
  "tanggal_ambil": "2026-11-08",
  "catatan": "unit batubara Indonesia termasuk captive industri; status di luar operating/construction/pre-construction = tidak aktif; karbon_id menaut ke public/data/karbon.json (Climate TRACE) bila jaraknya cocok",

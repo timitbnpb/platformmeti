@@ -8,8 +8,6 @@ const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..',
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf-8'));
 const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-12-25').slice(10);
 const URL_OK = (u) => (/^https:\/\//.test(u || '') ? u : null);
-// kalender mencatat RDPU 8 Sep 2026 tanpa tautan yang boleh dipakai; pemberitaan atas peristiwa yang sama (dibaca 25 Des 2026)
-const LIPUTAN_RDPU = { url: 'https://www.ruangenergi.com/meti-dorong-ruu-ebet-tak-sekadar-jadi-payung-hukum-tapi-mesin-percepatan-investasi-energi-bersih/', label: 'Ruangenergi' };
 const DAMPAK = {
   harga: 'tarif dan harga pembelian listrik', perizinan: 'perizinan dan waktu proyek', insentif: 'insentif fiskal dan nonfiskal', jaringan: 'jaringan dan interkoneksi',
   karbon: 'nilai ekonomi karbon', perencanaan: 'perencanaan dan target', penyimpanan: 'penyimpanan energi', kendaraan_listrik: 'kendaraan listrik', bioenergi: 'bioenergi', surya: 'tenaga surya',
@@ -37,8 +35,7 @@ export function bangun(d) {
   const masukan = [];
   for (const k of d.kalender.baris.filter((x) => x.jenis === 'audiensi')) {
     const s = (Array.isArray(k.sumber) ? k.sumber : [k.sumber]).filter(Boolean)[0] || {};
-    const g = !URL_OK(s.url) && /22 substansi/.test(k.judul) ? LIPUTAN_RDPU : s;
-    masukan.push({ tanggal: k.tanggal, judul: k.judul, mitra: [].concat(k.mitra || []).filter((m) => m !== 'METI'), url: URL_OK(g.url), label: g.label || null, bukti: s.tingkat_bukti || null });
+    masukan.push({ tanggal: k.tanggal, judul: k.judul, mitra: [].concat(k.mitra || []).filter((m) => m !== 'METI'), url: URL_OK(s.url), label: k.berita?.find((b) => b.url === s.url)?.label || s.label || null, bukti: s.tingkat_bukti || null });
   }
   const posisi = [];
   for (const p of d.program_analisis.baris) for (const m of p.posisi_meti || []) if (m.teks?.id) posisi.push({ program: p.kode, teks: m.teks, sumber: m.sumber });

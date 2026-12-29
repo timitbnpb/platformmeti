@@ -44,7 +44,7 @@ Gejala bertanda *risiko* belum pernah terjadi di repo ini. Asalnya pelajaran pan
 
 | Kode | Gejala | Sebenarnya | Tindakan | Dijaga oleh |
 | --- | --- | --- | --- | --- |
-| R-01 | `berkas terbit sama dengan keluaran skrip`, `potret segar`, `sinkron dengan skrip`, atau `basi` | Berkas sumber berubah, turunannya belum dibangun ulang. `pendanaan.json` dan `proyek_terpadu.json` disebut di lebih dari 25 pembangun | `npm run turunan`, periksa selisihnya, commit bersama sumbernya. Masih merah: jalankan skrip yang disebut ujinya | uji kesegaran tiap turunan, dipilih `scripts/agents/uji-pilih.mjs`; urutan bangun: `scripts/mesin/turunan.sh` |
+| R-01 | `berkas terbit sama dengan keluaran skrip`, `potret segar`, `sinkron dengan skrip`, atau `basi` | Berkas sumber berubah, turunannya belum dibangun ulang. `pendanaan.json` dan `proyek_terpadu.json` disebut di lebih dari 25 pembangun | `npm run turunan`, periksa selisihnya, commit bersama sumbernya | uji kesegaran tiap turunan, dipilih `scripts/agents/uji-pilih.mjs`; daftar dan urutannya `data/rangkai.json`, dijalankan `scripts/mesin/turunan.mjs` |
 | R-02 | Push selalu lolos tanpa satu baris pun dari `uji-pilih`, lalu CI merah | Dua sebab yang bertumpuk. `core.hooksPath` kosong, karena skrip `prepare` hanya jalan saat `npm install`. Lalu berkas hook tersimpan di git tanpa izin jalan, sehingga Mac dan Linux mengabaikannya (`hook was ignored because it's not set as executable`). Pemindai rahasia ikut tidak jalan | `npm run prepare`, lalu `git config core.hooksPath` harus menjawab `.githooks` dan push berikutnya mencetak baris `uji-pilih` | `scripts/agents/dorong.sh` memasangnya sendiri, `tests/gerbang-ranjau.test.mjs` menagih pemasangan dan izin jalannya; `git push` langsung: L-1 |
 | R-03 | `Push dibatalkan: node tidak ditemukan` dari GitHub Desktop, padahal di terminal ada | `node` pasangan sendiri hanya dikenal shell interaktif, dan aplikasi yang dibuka dari Finder tidak membaca `.zshrc` | Hook menanyakannya ke shell pemakai. Bila tetap tidak ketemu, dorong dari terminal | `.githooks/pre-push`, `tests/dorong.test.mjs` |
 | R-04 | `Uji push lain sedang jalan di repo ini, menunggu giliran`, padahal tidak ada push lain | Push sebelumnya dibunuh dan kuncinya tertinggal. Dulu ditunggu 30 menit | Tidak perlu apa-apa: kunci milik proses yang sudah mati langsung diambil alih | `.githooks/pre-push`, `tests/dorong.test.mjs` |
@@ -85,7 +85,8 @@ Gejala bertanda *risiko* belum pernah terjadi di repo ini. Asalnya pelajaran pan
 | R-23 | `uji:live` melaporkan galat keamanan `static.cloudflareinsights.com` | Beacon Cloudflare ditolak CSP. Situs tidak terganggu | Abaikan bila hanya itu yang gagal | belum ada penjaga (L-5) |
 | R-24 | *Risiko.* Situs menjawab 5xx sesudah tayang | Rilis rusak | `npx wrangler rollback`; `npm run dorong` melakukannya sendiri sesudah tiga kali 5xx | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
 | R-25 | *Risiko.* Alamat cadangan `workers.dev` tidak terbuka di sebagian ponsel, padahal deploy sukses | Ada operator seluler yang memblokir semua subdomain `workers.dev` | Bagikan alamat `metiires.or.id`, bukan `workers.dev` | belum ada penjaga (L-7) |
-| R-26 | CI hijau, tetapi halaman menampilkan data lama (30 Des 2026: 35 peraturan tahun 2025 di `regulasi.json` belum masuk kalender) | Pembangunnya tidak punya uji kesegaran, jadi R-01 tidak pernah menyala | Jalankan pembangunnya di folder yang punya semua masukannya, lalu tinjau baris yang **hilang**, bukan hanya yang baru. `potret_kalender.mjs` tanpa `data-panen/` menghapus 20 acara METI tanpa galat | belum ada penjaga (L-8) |
+| R-26 | CI hijau, tetapi halaman menampilkan data lama (30 Des 2026: 35 peraturan belum masuk kalender, skor izin 10 provinsi memakai daftar WKP yang lama) | Pembangunnya tidak punya uji kesegaran, jadi R-01 tidak pernah menyala | `npm run turunan`. Tinjau baris yang **hilang**, bukan hanya yang baru | `tests/segar-turunan.test.mjs` (CI) |
+| R-28 | *Risiko.* Notulen, foto, atau daftar hadir menempel ke acara lain sesudah kalender dibangun ulang | Nomor `ac_` dulu diberikan menurut urutan tanggal, padahal D1, tautan `/kalender#acara-`, dan langganan kalender menyimpannya | Nomor yang sudah terbit tidak pernah diganti; baris baru memakai nomor berikutnya | `tests/kalender-bangun.test.mjs` |
 
 ## 4. Aturan terkunci
 
@@ -118,10 +119,10 @@ Baris pertama harus `.githooks`. Kosong berarti R-02.
 | L-5 | Beacon Cloudflare selalu dihitung gagal di `uji:live` | Pilihannya mematikan beacon di dasbor atau mengizinkannya di CSP; keputusan pemilik |
 | L-6 | Uji yang bergantung jam baru ketahuan bila dijalankan pada jam itu | SQLite memakai jam komputer, jadi jam palsu Node tidak menjangkaunya. 30 Des 2026: 252 uji bertanggal lain sudah dijalankan antara jam 00.22 dan 00.32 WIB dan lulus |
 | L-7 | Alamat cadangan memakai `workers.dev` | Penggantinya domain kedua; keputusan pemilik. Blokirnya belum dicek untuk alamat ini |
-| L-8 | 13 dari 120 pembangun yang dicoba tanpa internet menghasilkan isi yang berbeda dari berkas terbit | Isinya harus ditinjau satu per satu dulu, supaya uji barunya tidak langsung merah dan tidak ada isian yang hilang |
 
 ## 7. Riwayat
 
+- 30 Des 2026: R-26 ditutup. 13 berkas data yang tertinggal dibangun ulang, dan `npm run turunan` memakai daftar resmi yang sama dengan bot.
 - 30 Des 2026: `npm run dorong` tidak lagi membaca kegagalan build cabang sebagai hasil `main`, dan tidak mengulang uji yang gagal.
 - 30 Des 2026: hook diberi izin jalan, mencari `node` untuk GitHub Desktop, mengambil alih kunci yang mati, dan tahan disunting selagi jalan. R-12 ditangkap hook itu pada putaran pertamanya.
 - 29 Des 2026: berkas dibuat. R-02 ditemukan saat menelusuri kenapa R-01 selalu lolos sampai CI.

@@ -234,7 +234,8 @@ export function susunKeluaran(rantaiPerDs, tanggal, hari = 30) {
   const awal = {};
   for (const [ds, rantai] of Object.entries(rantaiPerDs)) {
     if (rantai.length) awal[ds] = rantai[0].tgl;
-    semua.push(...perubahanRantai(ds, rantai));
+    // orang yang sudah keluar dari direktori tidak menyisakan jejak di berkas publik (nama, jabatan, atau tautannya)
+    semua.push(...perubahanRantai(ds, rantai).filter((c) => ds !== 'orang' || c.id in rantai.at(-1).snap.baris));
   }
   const urut = (a, b) => b.t.localeCompare(a.t) || b.w - a.w || a.d.localeCompare(b.d) || a.id.localeCompare(b.id) || (a.m || '').localeCompare(b.m || '');
   semua.sort(urut);

@@ -8,7 +8,7 @@ import { aktif, barisRinci, terbarukan } from '../../public/inti/agregat_proyek.
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf-8'));
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || '2026-11-08')).slice(10);
 
 export const BOBOT = { rued_ada: 0.2, rued_capaian: 0.2, elektrifikasi: 0.2, pipeline: 0.2, kelembagaan: 0.2 };
 export const AMBANG = { siap: 0.75, berkembang: 0.5 };

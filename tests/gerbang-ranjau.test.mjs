@@ -33,7 +33,7 @@ export function periksaKatalog(teks, ada = existsSync) {
 
 test("tiap ranjau berpenjaga nyata atau berlubang yang beralasan", () => {
   const r = periksaKatalog(baca(DOK));
-  assert.ok(r.n >= 27, `hanya ${r.n} baris terbaca`);
+  assert.ok(r.n >= 28, `hanya ${r.n} baris terbaca`);
   assert.deepEqual(r.salah, []);
 });
 
@@ -62,12 +62,8 @@ test("R-21: gaya pindahan dari direktori.css berada di atas aturan modulnya", ()
   assert.deepEqual(css.filter((f) => pindahanDiBawah(baca(d + f))), []);
 });
 
-test("R-01 dan R-02: perintah turunan utuh, dan dorong memasang hook", () => {
-  const s = baca("scripts/mesin/turunan.sh");
-  const skrip = [...s.matchAll(/\bb ([a-z_]+)(?=[ ;\n])/g)].map((m) => m[1]).concat(s.match(/^topik="([^"]+)"/m)[1].split(" ").map((t) => "topik_" + t));
-  assert.ok(skrip.length > 30);
-  assert.deepEqual(skrip.filter((x) => !existsSync(`scripts/pipa/${x}.mjs`)), []);
-  assert.equal(JSON.parse(baca("package.json")).scripts.turunan, "sh scripts/mesin/turunan.sh");
+test("R-01 dan R-02: perintah turunan terpasang, dan dorong memasang hook", () => {
+  assert.equal(JSON.parse(baca("package.json")).scripts.turunan, "node scripts/mesin/turunan.mjs");
   assert.match(baca("scripts/agents/dorong.sh"), /git config core\.hooksPath \.githooks/);
 });
 

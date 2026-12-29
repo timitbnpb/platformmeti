@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aktif, barisRinci } from '../../public/inti/agregat_proyek.js';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const KELOMPOK = ['regulator', 'pelaksana', 'pengembang', 'pendana', 'pemda', 'masyarakat'];
@@ -103,6 +104,7 @@ function utama() {
     proyek: barisRinci(pub('proyek_terpadu'), pub('proyek')), regulasi: pub('regulasi').baris, organisasi: pub('organisasi').baris, orang: pub('orang').baris,
     berita: pub('berita').baris, berita_foto: pub('berita_foto'), siaran: pub('siaran_pers').baris,
   });
+  for (const p of bacaPelengkap('program_analisis.json')) pasang(hasil, p); // dibangun sesudah pelengkap.mjs, jadi isian bersumbernya dipasang di sini
   fs.writeFileSync(path.join(ROOT, 'public/data/program_analisis.json'), JSON.stringify(hasil) + '\n');
   console.log(`program_analisis: ${hasil.jumlah} program, regulasi tak ada di basis: ${hasil.meta.catatan_regulasi.length}`);
 }

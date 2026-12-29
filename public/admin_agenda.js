@@ -2,6 +2,7 @@
    INP: klik baris/tombol mengubah chrome seketika; kisi foto dan tabel dirender lewat nanti(). */
 import { t, ada, angka, tanggal } from "/i18n.js";
 import { cariHtml, pilihHtml, hitungHtml } from "/inti/komponen.js";
+import { acaraMeti } from "/inti/unit.js";
 import { esc, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml, GalatApi } from "/inti/umum.js";
 
 const MAKS_NOTULEN = 30000;
@@ -44,7 +45,7 @@ export function panelAgenda(el, saya) {
         fetch("/data/kalender.json", { signal: S.ctl.signal }).then((r) => { if (!r.ok) throw new GalatApi("layanan", r.status); return r.json(); }),
         api("/api/agenda", { signal: S.ctl.signal }),
       ]);
-      const arsip = (kal.baris || []).filter((b) => b.sumber && (b.sumber.label === "arsip-meti" || (/^ac_/.test(b.id || "") && Array.isArray(b.sumber) && b.sumber.some((x) => x && x.label === "situs-meti")))).map((b) => ({ ...b, sumber_tipe: "arsip" }));
+      const arsip = (kal.baris || []).filter(acaraMeti).map((b) => ({ ...b, sumber_tipe: "arsip" }));
       const ada = new Set(arsip.map((b) => b.id));
       const tambahan = butirAgenda(ag).filter((x) => (x.sumber === "admin" || /^k-/.test(x.ref)) && !ada.has(x.ref))
         .map((x) => ({ id: x.ref, judul: x.judul, tanggal: x.tanggal, tanggal_selesai: x.tanggal_selesai, jenis: x.jenis, tempat: x.tempat, sumber_tipe: "admin" }));

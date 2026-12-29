@@ -58,3 +58,9 @@ test('kesegaran: umur dan status segar/perlu/basi menurut ambang', () => {
   assert.equal(per.berita.status, 'basi');
   assert.deepEqual(per.proyek.sumber, [{ domain: 'a.example', baris: 1 }]);
 });
+
+test('orang yang keluar dari direktori tidak disebut lagi di keluaran publik; yang masih ada tetap tercatat', () => {
+  const p = (tgl, baris) => ({ nama: tgl, tgl, snap: { baris } }), o = (jabatan) => ({ n: 'Contoh', h: jabatan, f: { jabatan }, u: 'https://example.org/profil' });
+  const r = susunKeluaran({ orang: [p('2026-12-01', { a: o('Direktur'), b: o('Manajer') }), p('2026-12-10', { a: o('Komisaris'), b: o('Kepala') }), p('2026-12-20', { a: o('Komisaris') })] }, '2026-12-20', 30);
+  assert.deepEqual(Object.keys(r.entitas.orang), ['a']); assert.ok(r.terbaru.perubahan.every((c) => c.id === 'a')); assert.equal(r.terbaru.jumlah_jenis.orang.hapus, 0);
+});

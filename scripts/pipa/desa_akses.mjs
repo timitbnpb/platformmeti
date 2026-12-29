@@ -9,7 +9,7 @@ import { DOK } from './izin_kontrak.mjs';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf-8'));
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || '2026-11-08')).slice(10);
 const bi = (id, en) => ({ id, en });
 const p = (dok, pasal) => ({ dok, pasal });
 export const BATAS_HIDRO_KECIL_MW = 10;
