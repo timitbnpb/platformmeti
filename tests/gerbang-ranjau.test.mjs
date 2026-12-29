@@ -2,7 +2,7 @@
 // Ditambah penjaga dua ranjau yang belum punya rumah: panjang baris _headers (R-13) dan letak gaya pindahan (R-16).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { accessSync, constants, existsSync, readFileSync, readdirSync } from "node:fs";
 
 const baca = (f) => readFileSync(f, "utf8");
 const DOK = "docs/perencanaan/RANJAU-DEPLOY.md";
@@ -65,4 +65,8 @@ test("R-01 dan R-02: perintah turunan utuh, dan dorong memasang hook", () => {
   assert.deepEqual(skrip.filter((x) => !existsSync(`scripts/pipa/${x}.mjs`)), []);
   assert.equal(JSON.parse(baca("package.json")).scripts.turunan, "sh scripts/mesin/turunan.sh");
   assert.match(baca("scripts/agents/dorong.sh"), /git config core\.hooksPath \.githooks/);
+});
+
+test("R-02: hook punya izin jalan; tanpa itu git mengabaikannya diam-diam", { skip: process.platform === "win32" && "Windows tidak mengenal izin jalan" }, () => {
+  for (const h of ["pre-push", "pindai-rahasia"]) assert.doesNotThrow(() => accessSync(`.githooks/${h}`, constants.X_OK), h);
 });
