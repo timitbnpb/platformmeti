@@ -127,3 +127,11 @@ test("regulasi.ringkas.json: baris sama, kolom berat hilang, dan hanya halaman y
   for (const p of ["/", "/proyek", "/p/pj_1", "/direktori-anggota"]) assert.equal(minta(p, "/data/regulasi.json"), "/data/regulasi.ringkas.json?v=x", p);
   assert.equal(minta("/proyek", "/data/organisasi.json?ringkas"), "/data/organisasi.ringkas.json?v=x");
 });
+
+test("penanda pelepas tinggi cadangan di <html> tidak dipakai gaya lain", () => {
+  // 29 Des 2026: namanya sama dengan kotak info di inti/siap.css, sehingga seluruh halaman ikut diberi jarak dan garis tepi
+  const kelas = /documentElement\.classList\.add\("([\w-]+)"\)/.exec(readFileSync("public/tema.js", "utf8"))[1];
+  assert.ok(readFileSync("scripts/mesin/bangun.mjs", "utf8").includes(`html:not(.${kelas})`), "tema.js dan bangun.mjs harus memakai nama yang sama");
+  const bentrok = readdirSync("public", { recursive: true }).filter((f) => f.endsWith(".css") && new RegExp(`\\.${kelas}(?![\\w-])`).test(readFileSync(`public/${f}`, "utf8")));
+  assert.deepEqual(bentrok, []);
+});
