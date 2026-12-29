@@ -108,6 +108,7 @@ Satu berkas satu urusan. Modul rute mengekspor `rute` lalu digabung di `src/work
 | `src/ringkas_pasal.js` | Ringkasan per peraturan, fungsi murni |
 | `src/tanya.js` | Tanya data: pencarian bersitasi |
 | `src/tanya_alat.js` | Jawaban angka dari data terstruktur tanpa model |
+| `src/tanya_bahasa.js` | Padanan Inggris dan Mandarin untuk aturan alat data Tanya |
 | `src/tanya_spek.js` | Fungsi murni pemeriksa jawaban |
 | `src/ai_pintu.js` | Satu pintu Workers AI, plafon harian, catatan tanpa isi |
 | `src/kelayakan.js` | Proksi klimatologi NASA POWER |

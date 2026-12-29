@@ -134,7 +134,7 @@
 .ak-kmenu button[aria-pressed="true"]::after{content:"\2713";font-weight:700;color:var(--accent)}
 .ak-kchips button small{background:var(--surface);border-radius:999px;padding:0 6px;font-size:var(--t-label);line-height:16px}
 .ak-kchips button[aria-pressed="true"] small{background:var(--brand);color:var(--on-brand)}
-@media (max-width:700px) {.ak-ptaisi > .ak-kchips{left:12px;right:12px;top:58px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 6px;pointer-events:auto}.ak-ptaisi > .ak-kchips button{flex:0 0 auto}.ak-kmenu{top:100px;right:12px;left:12px;width:auto}
+@media (max-width:700px) {.ak-ptaisi > .ak-kchips::-webkit-scrollbar{display:none}.ak-ptaisi > .ak-kchips{left:12px;right:12px;top:58px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 6px;pointer-events:auto}.ak-ptaisi > .ak-kchips button{flex:0 0 auto}.ak-kmenu{top:100px;right:12px;left:12px;width:auto}
 #akv-lembaga.ak-lbpeta .ak-pta > .ak-side{top:auto;bottom:0;height:46%}#akv-lembaga.ak-lbpeta .ak-side-label{top:106px}
 }
 /* panel kiri: kotak lapisan kosong disembunyikan; daftar provinsi */
@@ -317,14 +317,12 @@
 .ak-pta > .ak-side{width:340px}
 .ak-lbpeta .ak-segmeng,.ak-ptaisi > .ak-segmeng{left:372px}
 @media (max-width:700px){
+.ak-grip{display:none}
 .ak-lbpeta .ak-segmeng,.ak-ptaisi > .ak-segmeng{left:12px;top:12px}
 }
 .ak-grip::after{content:"";position:absolute;top:50%;left:3px;width:4px;height:44px;margin-top:-22px;border-radius:4px;background:var(--line)}
 .ak-grip:hover::after{background:var(--brand2)}
 .ak-drawer{max-width:60vw;min-width:300px}
-@media (max-width:700px){
-.ak-grip{display:none}
-}
 .ak-drawer .ak-dk-atas{padding-right:100px}
 @container (min-width:560px){
 .ak-drawer .ak-bgrup>.ak-bl2:nth-child(even){border-left:1px solid var(--line)!important}
@@ -367,13 +365,11 @@
 }
 .ak-tw-u{display:flex;align-items:baseline;gap:6px}
 .ak-tw-u span{font-size:var(--t-kecil);color:color-mix(in srgb,var(--paper) 70%,transparent)}
-@media (max-width:700px){
-.ak-ptpanel{display:none!important}
-}
 .ak-side{overflow-x:hidden}
 .ak-legbawah b{font-weight:700;margin-right:4px}
 .ak-legbawah span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 @media (max-width:700px){
+.ak-ptpanel{display:none!important}
 .ak-legbawah{border-radius:14px;bottom:auto;top:8px;gap:8px;font-size:var(--t-label)}
 }
 .ak-side-label.lipat{cursor:pointer}
@@ -441,9 +437,6 @@
 .ak-kmenu button[aria-pressed="true"]{background:color-mix(in srgb,var(--brand) 12%,var(--card));border-color:var(--brand)}
 .ak-kmenu small{color:var(--ink2)}
 .ak-ptaisi > .ak-kchips button{pointer-events:auto;box-shadow:var(--shadow);background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(8px)}
-@media (max-width:700px){
-.ak-ptaisi > .ak-kchips::-webkit-scrollbar{display:none}
-}
 .ak-sdp-p b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
 .ak-tw-h b{font-size:var(--t-body);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ak-tw-u div{background:var(--surface);border-radius:10px;padding:6px 8px;display:grid}
