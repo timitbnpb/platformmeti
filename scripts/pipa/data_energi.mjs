@@ -108,6 +108,8 @@ export function bangunPltsAtap(seed, bt) {
   return {
     meta: {
       diperbarui: '2026-11-07', jumlah: baris.length,
+      // realisasi per regional tidak diumumkan: status permintaan resminya dicatat di sini (draf di docs/perencanaan/SURAT-PERMINTAAN-DATA.md)
+      permintaan_data: { status: 'draf', disusun: '2026-12-29', dikirim: null },
       keterangan: 'Kuota PLTS atap PLN per regional (Tabel 2.6 RUPTL 2025-2034; kerangka Permen ESDM 2/2024: kuota per periode 5 tahun, dievaluasi tahunan, dipublikasikan IUPTLU). Kuota per UP3/klaster tidak dipublikasikan di dokumen ini.',
       celah: [
         'Realisasi (MW) dan jumlah pelanggan PLTS atap belum ditemukan pada sumber resmi yang boleh dipanen (laman EBTKE tidak menyediakan data terbuka); kolom dikosongkan.',

@@ -191,7 +191,7 @@ export async function isiLengkap(akar, w, { cetak = false, kelola = false } = {}
   ]);
   if (!akar.isConnected) return null;
   if (!L.galat) L.boleh.kelola = kelola; // tombol "Isi" hanya untuk admin wilayah provinsi ini; halaman kelola memang hanya untuknya
-  const keadaan = (g) => (g === "fitur_belum_aktif" ? siapHtml("mwl.belum_aktif") : galatHtml(g));
+  const keadaan = (g) => (g === "fitur_belum_aktif" ? siapHtml("mwl.belum_aktif") : galatHtml(g, true));
   if (L.galat) for (const id of ["masa-isi", "laporan-isi", "isu-isi", "dokumen-isi"]) { const el = $(id); if (el) el.innerHTML = keadaan(L.galat); }
   else {
     const sk = $("sk"); if (sk) sk.outerHTML = skHtml(w, L.sk, w.tahap);

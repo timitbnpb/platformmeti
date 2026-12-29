@@ -28,7 +28,7 @@ export function panelKeamanan(panel, saya) {
   /* ---------- sesi aktif ---------- */
   async function muatSesi() {
     let d;
-    try { d = await api("/api/admin/keamanan/sesi"); } catch (e) { $("kamSesiIsi").innerHTML = keadaan(e.kode || "umum"); return; }
+    try { d = await api("/api/admin/keamanan/sesi"); } catch (e) { $("kamSesiIsi").innerHTML = keadaan(e.kode || "umum", true); return; }
     sesi = d.baris || [];
     ubinSesi();
     nanti(gambarSesi);
@@ -60,7 +60,7 @@ export function panelKeamanan(panel, saya) {
   /* ---------- gagal masuk ---------- */
   async function muatGagal() {
     let d;
-    try { d = await api("/api/admin/keamanan/gagal"); } catch (e) { $("kamGagalIsi").innerHTML = keadaan(e.kode || "umum"); return; }
+    try { d = await api("/api/admin/keamanan/gagal"); } catch (e) { $("kamGagalIsi").innerHTML = keadaan(e.kode || "umum", true); return; }
     kini.gagal = d.total || 0; ubinSesi();
     nanti(() => {
       const el = $("kamGagalIsi");
@@ -83,7 +83,7 @@ export function panelKeamanan(panel, saya) {
   /* ---------- matriks hak ---------- */
   async function muatMatriks() {
     let d;
-    try { d = await api("/api/admin/keamanan/matriks"); } catch (e) { $("kamMatriksIsi").innerHTML = keadaan(e.kode || "umum"); return; }
+    try { d = await api("/api/admin/keamanan/matriks"); } catch (e) { $("kamMatriksIsi").innerHTML = keadaan(e.kode || "umum", true); return; }
     nanti(() => {
       const el = $("kamMatriksIsi");
       if (!el) return;

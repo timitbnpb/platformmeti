@@ -23,7 +23,7 @@ export async function panelMetiWilayah(el) {
   async function muat() {
     try {
       [D, kat] = await Promise.all([api("/api/admin/meti-wilayah"), kat || fetch("/data/meti-wilayah.json").then((r) => r.json())]);
-    } catch (e) { host.innerHTML = keadaan(e.kode || "umum"); return; }
+    } catch (e) { host.innerHTML = keadaan(e.kode || "umum", true); return; }
     nanti(gambar);
   }
   const nama = (k) => kat.provinsi.find((p) => p.kode === k)?.nama || k;

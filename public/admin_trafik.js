@@ -6,7 +6,7 @@ import { kepalaTab, keadaan } from "/admin_umum.js";
 import { pasangTabel } from "/admin_tabel.js";
 
 const JENIS = ["orang", "agen", "bot"], IK = { semua: "orang", orang: "orang", agen: "laptop", bot: "globe" };
-const keadaanHtml = (k) => keadaan(k);
+const keadaanHtml = (k) => keadaan(k, true);
 const nol = { sesi: 0, pengunjung: 0, tampilan: 0, aktif: 0, total: 0 };
 const menit = (s) => t("atr.menit", { n: angka(s / 60, { desimal: 1 }) });
 const bagi = (a, b) => (b ? a / b : null);

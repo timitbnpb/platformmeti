@@ -42,6 +42,7 @@ const PIL = { terbuka: "jm-pil-warn", menunggu: "", lunas: "jm-pil-ok", dibatalk
 const MAKS_BUKTI = 3 * 1024 * 1024, TIPE_BUKTI = "image/jpeg,image/png,image/webp,application/pdf";
 const tagihanHtml = (r) => `<li><div class="kg-bar"><span class="kg-sel"><b>${esc(t("kgu.tg.tahun", { tahun: r.tahun }))}</b><small>${esc(r.nomor)}, ${esc(label("itg.kat.", r.kategori))}</small></span><span class="jm-pil ${PIL[r.status] ?? ""}">${esc(t("itg.s." + r.status))}</span></div>
   <dl class="kg-dl"><div><dt>${esc(t("itg.k.nominal"))}</dt><dd>${esc(rupiah(r.nominal))}</dd></div><div><dt>${esc(t("itg.k.jatuh_tempo"))}</dt><dd>${r.jatuh_tempo ? esc(tanggal(r.jatuh_tempo, { gaya: "panjang" })) : "-"}</dd></div>${r.dibayar_pada ? `<div><dt>${esc(t("itg.f.dibayar"))}</dt><dd>${esc(tanggal(r.dibayar_pada, { gaya: "panjang" }))}</dd></div>` : ""}</dl>
+  ${r.status === "dibatalkan" ? "" : `<div class="jm-aksi">${tombolHtml({ cetak: Number(r.id) }, "pdf", r.status === "lunas" ? "tc.b_kuitansi" : "tc.b_surat")}</div>`}
   ${r.catatan ? `<p class="jm-bantu">${esc(r.catatan)}</p>` : ""}${r.status === "menunggu" ? `<p class="jm-bantu">${esc(t("kgu.tg.menunggu"))}</p>` : ""}
   ${["terbuka", "menunggu"].includes(r.status) ? `<div class="jm-aksi">${salinHtml(r.nominal, "kgu.tg.salin_jumlah")}${salinHtml(r.nomor, "kgu.tg.salin_nomor")}<label class="jm-tbl jm-tbl-kecil${r.status === "terbuka" ? " jm-tbl-utama" : ""}">${ikon("unggah", 16)}<span>${esc(t(r.ada_bukti ? "kgu.tg.ganti_bukti" : "kgu.tg.unggah_bukti"))}</span><input class="sr" type="file" accept="${TIPE_BUKTI}" data-bukti="${Number(r.id)}"></label>${r.ada_bukti ? `<a class="jm-tbl jm-tbl-kecil" href="/api/iuran-tagihan/${Number(r.id)}/bukti" download>${ikon("unduh", 16)}<span>${esc(t("kgu.tg.lihat_bukti"))}</span></a>` : ""}</div><div data-bukti-st="${Number(r.id)}" aria-live="polite"></div>` : ""}</li>`;
 const suaraHtml = (d) => (d.berhak === null ? "" : `<p class="kg-status">${ikon("survei", 20)}<span class="jm-pil ${d.berhak ? "jm-pil-ok" : d.mode === "tegakkan" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(t(d.berhak ? "kgu.hs.berhak" : d.mode === "tegakkan" ? "kgu.hs.tidak" : "kgu.hs.catatan"))}</span></p><p>${esc(t(d.berhak ? "kgu.hs.berhak_d" : d.mode === "tegakkan" ? "kgu.hs.tidak_d" : "kgu.hs.catatan_d"))}</p>`);
@@ -54,8 +55,8 @@ const rekeningHtml = (r) => (r ? `<dl class="kg-dl"><div><dt>${esc(t("kgu.rek.ba
 
 /** Bagian tagihan dan hak suara di halaman anggota. Tidak tampil sama sekali bagi akun yang bukan anggota dan tanpa tagihan. */
 export function pasangTagihan(el) {
+  let d;
   async function muat() {
-    let d;
     try { d = await api("/api/iuran-tagihan"); } catch (e) { el.innerHTML = e.kode === "fitur_belum_aktif" ? "" : exHtml({ ikon: "transaksi", topik: t("kgu.ey"), judulHtml: esc(t("kgu.tg.j")), isiHtml: galatHtml(e.kode || "umum") }); return; }
     if (!d.anggota && !d.tagihan.length) { el.innerHTML = ""; return; }
     nanti(() => {
@@ -75,6 +76,8 @@ export function pasangTagihan(el) {
   });
   el.addEventListener("click", async (e) => {
     if (e.target.closest('[data-aksi="ulang"]')) { el.innerHTML = hantuHtml(2); muat(); return; }
+    const c = e.target.closest("[data-cetak]");
+    if (c) return void import("/tagihan_cetak.js").then((m) => m.cetakTagihan(d.tagihan.find((r) => r.id === Number(c.dataset.cetak)), d.rekening));
     const s = e.target.closest("[data-salin]");
     if (!s) return;
     let ok = true;

@@ -117,7 +117,9 @@ const rutePemilik = {
   },
   "GET /api/status": async (req, env) => {
     const db = await hak.ping(env).then(() => "ok", () => "galat");
-    return json({ versi: env.VERSI || "dev", db, google: googleAktif(env) }, db === "ok" ? 200 : 503, { "cache-control": "no-store" });
+    // tugas_sehat false = ada tugas harian yang tidak sukses lebih dari 36 jam (dibaca .github/workflows/pantau.yml); gagal baca = null.
+    const t = await hak.tugasHarianSukses(env).catch(() => null);
+    return json({ versi: env.CF_VERSION_METADATA?.id || env.VERSI || "dev", db, google: googleAktif(env), tugas_terakhir: t, tugas_sehat: t === null || Date.now() / 1000 - t <= 36 * 3600 }, db === "ok" ? 200 : 503, { "cache-control": "no-store" });
   },
 };
 

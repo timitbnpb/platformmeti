@@ -1,5 +1,6 @@
 /* Alat investor: B04, B05, B07, B11. */
-import { barisPatokan, hargaPatokan, lcoeCepat, spklu } from "../inti/alat_rumus.js";
+import { barisPatokan, hargaPatokan, lcoeCepat, spklu, karbonBersih } from "../inti/alat_rumus.js";
+import { alat as KARBON } from "../hitung/alat/karbon.js";
 import { keRpKwh } from "../inti/kelayakan_rumus.js";
 import { hitungHindar } from "../inti/karbon_rumus.js";
 import { faktorF } from "../lelang_hitung.js";
@@ -10,6 +11,10 @@ export const grid = (D) => ({ k: "grid", nilai: "jawa-bali", opsi: D.karbon_pasa
 export const faktorGrid = (D, id) => D.karbon_pasar.faktor_emisi.grid_est.find((g) => g.id === id);
 export const SUMBER_GRID = (D) => [{ judul: "RUPTL PT PLN (Persero) 2025-2034", tahun: 2025, url: "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf" }];
 /* preset LCOE: baris biaya_bangun.json yang capex-nya bersumber */
+const asalHitung = (D, k) => {
+  const a = D.hitung_asumsi.asumsi[k], s = D.hitung_asumsi.sumber.find((x) => x.id === a.sumber_id);
+  return { nilai: a.nilai, asal: a.tingkat_bukti === "hipotesis" ? { hipotesis: true, tahun: a.tanggal.slice(0, 4) } : { sumber: s.judul, tahun: a.tanggal.slice(0, 4), url: s.url, tingkat: a.tingkat_bukti } };
+};
 const PRESET = ["plts-utilitas-dunia", "pltb-dunia", "pltp-indonesia", "plta-dunia", "pltm-asia-lain"];
 const preset = (D, id) => D.biaya_bangun.skala.find((s) => s.id === id);
 /* nilai yang tidak tertulis di sumber (titik tengah rentang, atau persen dikali biaya pasang) berlabel perkiraan, bukan resmi */
@@ -68,25 +73,36 @@ export const ALAT_INVESTOR = [
     sumber: () => [],
   },
   {
-    id: "B07", ikon: "karbon", untuk: "investor", data: ["karbon_pasar", "alat_asumsi"], rumus: 2,
+    id: "B07", ikon: "karbon", untuk: "investor", data: ["karbon_pasar", "alat_asumsi", "hitung_asumsi"], rumus: 4,
     medan: (D) => {
       const b = D.karbon_pasar.idxcarbon.bulanan.at(-1), A = D.alat_asumsi.asumsi;
       return [
         { k: "mw", nilai: 10, sat: "mw" }, { k: "fk", nilai: A.fk_plts.nilai, sat: "persen", maks: 100, asal: A.fk_plts }, grid(D),
         { k: "harga", nilai: b.harga_rata, sat: "rp_t", asal: { sumber: "IDXCarbon, " + b.periode, tahun: b.periode.slice(0, 4), url: b.url } },
         { k: "umur", nilai: A.umur_kredit.nilai, sat: "tahun", maks: 100, asal: A.umur_kredit },
+        { k: "dokumen", nilai: KARBON.isian.find((i) => i.id === "dokumen").asal().nilai, sat: "usd", asal: { hipotesis: true, tahun: D.hitung_asumsi.dibangun_pada.slice(0, 4) } },
+        { k: "verifikator", ...asalHitung(D, "karbon_biaya_verifikator"), sat: "usd" },
       ];
     },
     hitung: (v, D) => {
       const g = faktorGrid(D, v.grid), r = hitungHindar({ mw: v.mw, fk: v.fk, fe: g?.intensitas_t_per_mwh, hargaKarbon: v.harga });
-      if (r.nilaiKarbon == null) return null;
+      const H = D.hitung_asumsi.asumsi, biaya = (k) => H["karbon_biaya_" + k].nilai;
+      const b = r.nilaiKarbon == null ? null : karbonBersih({
+        mw: v.mw, fk: v.fk, fe: g.intensitas_t_per_mwh, harga: v.harga, umur: v.umur, kurs: D.alat_asumsi.asumsi.kurs.nilai,
+        periode: H.karbon_periode_verifikasi.nilai, buffer: H.karbon_buffer.nilai,
+        biaya: { dokumen: v.dokumen, verifikator: v.verifikator, tinjau: biaya("tinjau_awal"), registrasi: biaya("registrasi"), akun: biaya("akun"), kinerja: biaya("kinerja"), terbit: biaya("terbit") },
+      });
+      /* masa kredit kosong: biaya sekali tidak bisa dibagi, hanya nilai kotor */
+      if (!b && !(v.umur > 0) && r.nilaiKarbon != null) return { utama: ["nilai_tahun", r.nilaiKarbon, "rp"], rinci: [["tco2", r.tco2, "t_tahun", 0], ["nilai_umur", null, "rp"]], catatan: [["kredit_syarat"]] };
+      if (!b) return null;
       return {
-        utama: ["nilai_tahun", r.nilaiKarbon, "rp"],
-        rinci: [["mwh", r.mwh, "mwh_tahun", 0], ["tco2", r.tco2, "t_tahun", 0], ["fe", g.intensitas_t_per_mwh, "tco2_mwh", 2], ["nilai_umur", v.umur > 0 ? r.nilaiKarbon * v.umur : null, "rp"]],
-        catatan: [["kredit_syarat"]],
+        utama: ["nilai_bersih", b.bersih, "rp"],
+        rinci: [["nilai_tahun", r.nilaiKarbon, "rp"], ["biaya_tahun", b.biaya, "rp"], ["impas_mw", b.impasMw, "mw", 2], ["mwh", r.mwh, "mwh_tahun", 0], ["tco2", r.tco2, "t_tahun", 0], ["fe", g.intensitas_t_per_mwh, "tco2_mwh", 2], ["nilai_umur", r.nilaiKarbon * v.umur, "rp"]],
+        batang: { judul: "per_tahun", sat: "rp", baris: [["nilai_tahun", r.nilaiKarbon], ["biaya_tahun", b.biaya]] },
+        catatan: [["kredit_syarat"], ["biaya_karbon"], b.bersih < 0 && ["karbon_rugi"], b.impasMw == null && ["karbon_tak_impas"]].filter(Boolean),
       };
     },
-    sumber: SUMBER_GRID,
+    sumber: (D) => [...SUMBER_GRID(D), ...D.hitung_asumsi.sumber.filter((s) => s.id === D.hitung_asumsi.asumsi.karbon_biaya_akun.sumber_id)],
   },
   {
     id: "B11", ikon: "mobil", untuk: "investor", data: ["alat_asumsi"], rumus: 3,

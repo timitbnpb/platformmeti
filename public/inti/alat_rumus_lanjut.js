@@ -1,7 +1,7 @@
 /* Rumus murni alat lanjutan (/alat C01 sampai C12): tanpa DOM, diuji dengan hitungan tangan di tests/alat-lanjut.test.mjs.
    Masukan kosong, negatif, atau tak masuk akal menghasilkan null, tidak pernah 0 karangan. Persen ditulis 0 sampai 100. */
 import { npv } from "./model_keuangan_rumus.js";
-import { UMUR_MAKS } from "./alat_rumus.js";
+import { UMUR_MAKS, kwpPanel } from "./alat_rumus.js";
 
 const ada = (...x) => x.every((v) => typeof v === "number" && Number.isFinite(v) && v >= 0);
 const lebih0 = (...x) => ada(...x) && x.every((v) => v > 0);
@@ -128,7 +128,7 @@ export function iuranDesa({ operator, rawat, baterai, umurBat, kk, ringan, porsi
 export function pompaSurya({ debit, head, eta, psh, effs, hari, sfc, solar }) {
   if (!ada(debit, head, hari, sfc, solar) || !lebih0(eta, psh, effs) || !persen(eta, effs) || psh > 24 || hari > 366) return null;
   const kwhHari = (9.81 * debit * head) / 3600 / (eta / 100), liter = kwhHari * hari * sfc;
-  return { kwhHari, kwp: kwhHari / (psh * (effs / 100)), kw: kwhHari / psh, liter, hemat: liter * solar };
+  return { kwhHari, kwp: kwpPanel(kwhHari, psh * 365, effs / 100), kw: kwhHari / psh, liter, hemat: liter * solar };
 }
 
 /** Penawaran vendor: tiap penawaran { harga, kwp }. Kosong seluruhnya dilewati; terisi sebelah = null. */

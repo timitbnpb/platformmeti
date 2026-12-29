@@ -76,4 +76,4 @@ try {
   gambarKepala();
   const tab = tabHalaman("jruTab", { label: "jru.tab", tab: PANEL.map(([k, ik], i) => ({ k, ikon: ik, teks: "jru.tab." + k, panel: "jruP" + (i + 1), muat: () => isiPanel(k, i) })) });
   document.addEventListener("jm:bahasa", () => nanti(() => { gambarKepala(); siap.clear(); tab.buka($("jruTab").querySelector('[aria-selected="true"]').dataset.tab); }));
-} catch { $("jruUkur").innerHTML = belumHtml(); $("jruP1").innerHTML = galatHtml("umum"); }
+} catch { $("jruUkur").innerHTML = belumHtml(); $("jruP1").innerHTML = galatHtml("umum", true); }

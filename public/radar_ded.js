@@ -7,7 +7,7 @@ import { aksiHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { batang, garis } from "/grafik.js";
 import { muatTeks, tt } from "/info_kerangka.js";
-import { hemat, hargaImpas, ASUMSI, tingkatPrioritas } from "/radar_rumus.js";
+import { hemat, hargaImpas, ASUMSI, tingkatPrioritas, tautanDesa } from "/radar_rumus.js";
 import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
@@ -90,7 +90,7 @@ function tabel() {
   const tr = semua.slice((S.hal - 1) * PER, S.hal * PER).map(({ b, h }) => {
     const pr = b.proyek.length ? `<small class="rd2-ruptl" title="${esc(b.proyek.map((p) => p.nama + " " + N(p.mw, 1) + " MW").join("; "))}">${ikon("proyek", 12)}${esc(t("rd2.d.ruptl", { mw: N(b.proyek_mw, 1) }))}</small>` : "";
     const hasil = h.bersih_miliar;
-    return `<tr>${td(0, `<div class="rd2-sel"><span class="jm-pel-pj">${lambang(b.kode)}<a href="/wilayah/${esc(b.kode)}">${esc(b.provinsi)}</a></span>${pr}</div>`)}${td(1, N(b.pltd_mw), "jm-num")}${td(2, N(b.pangsa_pltd, 1), "jm-num")}${td(3, b.bpp_maks_terisolasi === null ? "-" : N(b.bpp_maks_terisolasi), "jm-num")}${td(4, N(h.bbm_miliar, 1), "jm-num")}${td(5, `<span class="jm-pil ${hasil >= 0 ? "jm-pil-ok" : "jm-pil-bad"}">${esc(N(hasil, 1))}</span>`, "jm-num")}${td(6, h.mwp === null ? "-" : N(h.mwp), "jm-num")}${td(7, pilPrio(b.prioritas), "jm-num")}</tr>`;
+    return `<tr>${td(0, `<div class="rd2-sel"><span class="jm-pel-pj">${lambang(b.kode)}<a href="/wilayah/${esc(b.kode)}">${esc(b.provinsi)}</a></span>${pr}<a class="jm-tbl jm-tbl-kecil" href="${esc(tautanDesa(b.kode))}" aria-label="${esc(t("rd2.d.rancang_di", { prov: b.provinsi }))}">${ikon("kalkulator", 14)}<span>${esc(t("rd2.d.rancang"))}</span></a></div>`)}${td(1, N(b.pltd_mw), "jm-num")}${td(2, N(b.pangsa_pltd, 1), "jm-num")}${td(3, b.bpp_maks_terisolasi === null ? "-" : N(b.bpp_maks_terisolasi), "jm-num")}${td(4, N(h.bbm_miliar, 1), "jm-num")}${td(5, `<span class="jm-pil ${hasil >= 0 ? "jm-pil-ok" : "jm-pil-bad"}">${esc(N(hasil, 1))}</span>`, "jm-num")}${td(6, h.mwp === null ? "-" : N(h.mwp), "jm-num")}${td(7, pilPrio(b.prioritas), "jm-num")}</tr>`;
   }).join("");
   const nTotal = D.baris.length, nPltd = semua.length;
   kepala("dedTabel", { ikon: "tabel", topik: t("rd2.d.ex.tabel"), judulHtml: `${hl(N(nPltd))} ${esc(t("rd2.d.ex.tabel.j"))}`, subHtml: `${esc(t("rd2.d.ex.tabel.s", { n: N(nTotal) }))} ${hipPil()}`, aksiHtml: aksiHtml({ csv: true }) + src() });

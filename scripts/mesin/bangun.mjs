@@ -150,14 +150,19 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   const kamusInti = berkas("inti", inti), kamusHal = new Map(kunciHal.map(([p, k]) => [p, berkas(jalur(p).slice(1, -5).replaceAll("/", "_"), [...k].filter((x) => !inti.has(x)))]));
   const kamusMalas = new Map(kunciHal.filter(([, k]) => k.size).map(([p, k]) => [p, Object.fromEntries(malasHal(jalur(p)).map((j) => [j, berkas(j.slice(1, -3).replaceAll("/", "_"), [...kunciModul(p, [j], new Set(), [])].filter((x) => !inti.has(x) && !k.has(x)))]))]));
 
-  // versi data: satu sidik untuk /data dan /geo; berubah hanya bila datanya berubah
-  const hV = createHash("sha256").update(KOLOM_BERAT.join() + KOLOM_BERAT_REGULASI.join()); for (const p of [...jelajah(join(sumber, "data"), /json$/), ...jelajah(join(sumber, "geo"), /json$/)].sort()) hV.update(jalur(p)).update(readFileSync(p));
-  const versi = hV.digest("hex").slice(0, 10);
-
   const org = JSON.parse(readFileSync(join(sumber, "data/organisasi.json"), "utf8"));
   writeFileSync(join(tujuan, "data/organisasi.ringkas.json"), JSON.stringify({ ...org, baris: org.baris.map((o) => Object.fromEntries(Object.entries(o).filter(([k]) => !KOLOM_BERAT.includes(k)))) }));
   const reg = JSON.parse(readFileSync(join(sumber, "data/regulasi.json"), "utf8"));
   writeFileSync(join(tujuan, "data/regulasi.ringkas.json"), JSON.stringify({ ...reg, baris: reg.baris.map((r) => Object.fromEntries(Object.entries(r).filter(([k]) => !KOLOM_BERAT_REGULASI.includes(k)))) }));
+
+  /* versi data per berkas (REKOMENDASI-150 90): satu berkas berubah hanya sidik berkas itu, jadi peramban tidak mengunduh ulang sisanya.
+     Peta ada di /data/ (di balik masuk, sebab nama berkas memuat id); hanya sidik berkas data publik yang ditanam di HTML untuk tamu.
+     ponytail: satu peta untuk ~2.000 berkas (puluhan KB gzip, sekali per perubahan data); pecah per folder bila memberatkan. */
+  const petaV = Object.fromEntries([...jelajah(join(tujuan, "data"), /json$/), ...jelajah(join(tujuan, "geo"), /json$/)]
+    .map((p) => ["/" + p.slice(tujuan.length + 1).replaceAll("\\", "/"), sidik(readFileSync(p))]).sort());
+  const petaTeks = JSON.stringify(petaV), versi = sidik(petaTeks);
+  writeFileSync(join(tujuan, "data/versi.json"), petaTeks);
+  const versiPublik = JSON.stringify(Object.fromEntries(["beranda", "beranda_peta", "angka_kunci", "keanggotaan"].map((n) => `/data/${n}.json`).filter((j) => j in petaV).map((j) => [j, petaV[j]]))).replaceAll('"', "&quot;");
 
   // tinggi akhir wadah yang isinya datang belakangan (dicatat tests/e2e-browser/geser.spec.mjs): tempatnya disiapkan supaya isi halaman tidak meloncat
   const tinggi = JSON.parse(readFileSync(join(AKAR, "data/tinggi_wadah.json"), "utf8")), MEDIA = { hp: "(max-width:639px)", lebar: "(min-width:1024px)" };
@@ -171,7 +176,7 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
     const peta = JSON.stringify(Object.fromEntries(BAHASA.map((b) => [b, [kamusInti[b], kh[b]]]))).replaceAll('"', "&quot;");
     const malas = kamusMalas.has(p) ? ` data-kamus-malas="${JSON.stringify(kamusMalas.get(p)).replaceAll('"', "&quot;")}"` : "";
     const jadi = gantiSisip(gantiCss(isi)).replace(/<link rel="modulepreload"[^>]*>\n?/g, "").replace(/(<script src=")([^"]+)"/g, (m, a, j) => (klasik.has(j) ? a + klasik.get(j) + '"' : m)).replace(/(<script type="module" src=")([^"?]+)"/g, (m, a, j) => (jsHtml.has(j) ? a + jsHtml.get(j) + '"' : m))
-      .replace(/<html\b/, `<html data-v="${versi}" data-kamus="${peta}"${malas}`).replace("</head>", tautTinggi + muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
+      .replace(/<html\b/, `<html data-v="${versi}" data-vp="${versiPublik}" data-kamus="${peta}"${malas}`).replace("</head>", tautTinggi + muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
     writeFileSync(join(tujuan, jalur(p)), jadi);
     ringkas.push({ hal: jalur(p), berkas: awal.size + modul.length, js: [...awal, ...modul.map((j) => pintuKe.get(j))].reduce((n, o) => n + statSync(join(tujuan, o)).size, 0), kamus: statSync(join(tujuan, kh.id)).size + statSync(join(tujuan, kamusInti.id)).size });
   }

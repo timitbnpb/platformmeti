@@ -140,6 +140,7 @@
   ]},
   {"id": "akhir", "syarat": [], "skrip": [
    {"skrip": "scripts/pipa/riwayat.mjs", "args": ["--kesegaran"], "jadwal": ["harian", "mingguan", "bulanan", "kuartalan", "manual"]},
+   {"skrip": "scripts/pipa/riwayat.mjs", "args": ["--awal-git"], "jadwal": ["harian", "mingguan", "bulanan", "kuartalan", "manual"]},
    {"skrip": "scripts/pipa/potret_pengguna.mjs", "jadwal": ["harian", "mingguan", "bulanan", "kuartalan", "manual"]}
   ]}
  ],

@@ -2,6 +2,7 @@
 // Pantau sumber data kurasi (data/cakupan_panen.json): TIDAK PERNAH mengubah angka. Keluaran hanya daftar yang perlu ditinjau orang.
 //   node scripts/panen/pantau_sumber.mjs [--batas=500] [--menit=20]   periksa satu giliran URL sumber (jaringan, lewat _bot.mjs)
 //   node scripts/panen/pantau_sumber.mjs --kering                     hitung saja, tanpa jaringan dan tanpa menulis
+//   node scripts/panen/pantau_sumber.mjs --basi                       peringatan data lewat batas umur (tanpa jaringan, selalu exit 0)
 // data/bot/pantau_sumber.json = sidik per URL (memori antar putaran); data/bot/perlu_ditinjau.json = hasil. Tanggal tidak dicatat
 // pada pemeriksaan yang hasilnya sama, supaya putaran tanpa perubahan tidak membengkakkan riwayat git. Giliran dihitung dari tanggal.
 import fs from 'node:fs';
@@ -144,6 +145,13 @@ export function susunTinjauan({ berkas, urlBerkas, keadaan, kini }) {
   return { sumber_berubah, sumber_mati, sumber_blokir, data_basi };
 }
 
+/** Laporan harian data_basi sebagai peringatan: tanggal tidak pernah membuat job merah. */
+export function laporanBasi(data_basi, kini) {
+  const b = data_basi.map((x) => ({ ...x, umur: Math.floor((Date.parse(kini) - Date.parse(x.tanggal)) / 864e5) })).sort((a, z) => z.umur - z.basi_hari - (a.umur - a.basi_hari));
+  if (!b.length) return 'data lewat batas umur: tidak ada';
+  return [`::warning title=data basi::${b.length} berkas lewat batas umur, terlama ${b[0].berkas} (${b[0].umur} hari)`, ...b.map((x) => `- ${x.berkas}: tanggal ${x.tanggal}, umur ${x.umur} hari, batas ${x.basi_hari}`)].join('\n');
+}
+
 const tulisAtomik = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f + '.tmp', JSON.stringify(o, null, 1) + '\n'); fs.renameSync(f + '.tmp', f); };
 
 export async function pantau({ akar = ROOT, kini, batas = 500, menit = 20, bot = botBerbatas(), sekarang = () => Date.now(), kering = false }) {
@@ -180,6 +188,15 @@ export async function pantau({ akar = ROOT, kini, batas = 500, menit = 20, bot =
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const a = process.argv.slice(2), angka = (k, d) => Number((a.find((x) => x.startsWith(k + '=')) || '').split('=')[1]) || d;
+  const kini = process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10);
+  if (a.includes('--basi')) {
+    const baca = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf-8'));
+    const { berkas, urlBerkas } = kumpulkan({ cakupan: baca('data/cakupan_panen.json'), registri: baca('data/sumber_jadwal.json').sumber });
+    const teks = laporanBasi(susunTinjauan({ berkas, urlBerkas, keadaan: {}, kini }).data_basi, kini);
+    console.log(teks);
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, teks.replace(/^::warning title=data basi::/, '') + '\n');
+    process.exit(0);
+  }
   const r = await pantau({ kini: process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10), batas: angka('--batas', 500), menit: angka('--menit', 20), kering: a.includes('--kering') });
   console.log(`pantau sumber: ${r.url} URL, giliran ${r.antre}, diperiksa ${r.diperiksa}; ` + Object.entries(r.tinjau).map(([k, v]) => `${k} ${v.length}`).join(', '));
 }

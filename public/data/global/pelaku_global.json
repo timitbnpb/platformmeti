@@ -1,7 +1,7 @@
 {
  "lapis": "publik",
  "dibangun_pada": "2026-11-08",
- "sumber": "Wikidata (CC0), Wikipedia (CC BY-SA), beranda resmi, proyek.json, Global Energy Monitor (CC BY 4.0)",
+ "sumber": "Wikidata (CC0), Wikipedia (CC BY-SA), beranda resmi, proyek.json, Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
  "jumlah": 84,
  "belum_terverifikasi": [
   "Quantum Power Asia",
@@ -737,7 +737,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 60,
      "status": "construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Saguling_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -748,7 +748,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 50,
      "status": "pre-construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Singkarak_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -759,7 +759,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 100,
      "status": "cancelled",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/West_Kalimantan_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -885,7 +885,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 192,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Cirata_Reservoir_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -1046,7 +1046,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 225,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Muarah_Laboh_geothermal_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -1057,7 +1057,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 220,
      "status": "construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Rajabasa_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -1068,7 +1068,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 225,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Rantau_Dedep_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -1300,7 +1300,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 1000,
      "status": "cancelled",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Batam_Bintan_Karimun_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -1311,7 +1311,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 50,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Nusantara_Capital_City_Solar_Power_Plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -1733,7 +1733,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 225,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Rantau_Dedep_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -2046,7 +2046,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 47,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Rajamandala_hydroelectric_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -2464,7 +2464,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 50,
      "status": "cancelled",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Bali-1_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2475,7 +2475,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 2000,
      "status": "announced",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Riau_(Vena_Energy)_solar_power_project",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2486,7 +2486,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 72,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Tolo_wind_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -2941,7 +2941,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 110,
      "status": "construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Hululais_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2952,7 +2952,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 235,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Kamojang_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2963,7 +2963,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 30,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Karaha_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2974,7 +2974,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 110,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Lumut_Balai_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2985,7 +2985,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 110,
      "status": "construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Sungai_Penuh_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -2996,7 +2996,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 220,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Ulubelu_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3007,7 +3007,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 120,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Lahendong_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3018,7 +3018,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 10,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Sibayak_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3029,7 +3029,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 90,
      "status": "announced",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Bukit_Daun_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3040,7 +3040,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 55,
      "status": "announced",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Gunung_Tiga-Ulubelu_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -3196,7 +3196,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 274,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Darajat_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3207,7 +3207,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 377.5,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Gunung_Salak_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3218,7 +3218,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 308.9,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Wayang_Windu_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3229,7 +3229,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 15.5,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Salak_Binary_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -3347,7 +3347,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 64,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Blawan_Ijen_geothermal_project",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3358,7 +3358,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 25,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Bali-2_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3369,7 +3369,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 670,
      "status": "pre-construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Pulau_Bulan_solar_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -3807,7 +3807,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 120,
      "status": "pre-construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Peusangan_4_hydroelectric_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -8481,7 +8481,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 140,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Balambano_hydroelectric_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -8492,7 +8492,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 165,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Larona_hydroelectric_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }

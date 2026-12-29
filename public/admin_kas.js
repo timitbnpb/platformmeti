@@ -35,7 +35,7 @@ export function panelKas(panel) {
         ringkas.innerHTML = ringkasHtml(r.bulan);
         buku.innerHTML = r.total ? bukuHtml(r.baris) + paginasiHtml({ hal, total: r.total, per: r.per }) : kosongHtml("kas.kosong");
       });
-    } catch (e) { ringkas.innerHTML = keadaan(e.kode); buku.innerHTML = ""; }
+    } catch (e) { ringkas.innerHTML = keadaan(e.kode, true); buku.innerHTML = ""; }
   };
   panel.onclick = (e) => {
     const h = e.target.closest("[data-hal]"), b = e.target.closest("[data-balik]");

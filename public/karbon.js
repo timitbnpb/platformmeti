@@ -379,7 +379,7 @@ document.addEventListener("jm:bahasa", () => { gambarStatus(); gambarPenerbit();
 try {
   [R, P] = await Promise.all([muatJson("/data/karbon_registri.json"), muatJson("/data/karbon_pasar.json")]);
 } catch {
-  document.getElementById("panelRegistri").innerHTML = galatHtml("layanan");
+  document.getElementById("panelRegistri").innerHTML = galatHtml("layanan", true);
   throw new Error("karbon");
 }
 for (const r of R.baris) r._cari = norm([r.nama, r.pengembang, r.lokasi.provinsi, r.metodologi, ...r.registri.map((x) => x.id)].filter(Boolean).join(" "));

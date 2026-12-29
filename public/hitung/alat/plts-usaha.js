@@ -20,6 +20,10 @@ export const alat = {
   data: ["potensi_atlas", "plts_atap"],
   untuk: ["usaha", "pabrik"], tujuan: ["tagihan-turun", "emisi-turun"],
   batas: ["tarif", "harga_kwp"],
+  /* CSV pemakaian: total jadi pemakaian per bulan; data per jam juga mengisi porsi siang jam 07 sampai 16 */
+  profil: (r, m, D, { porsiJam }) => ({
+    isi: { pakai_bulan: Math.round(r.tahunan / 12), ...(r.jam ? { siang: Math.min(95, Math.max(10, Math.round(porsiJam(r.jam, 7, 17) * 1000) / 10)) } : {}) },
+  }),
   isian: [
     { id: "prov", tahap: "lokasi", jenis: "provinsi", ringkas: true, asal: contoh("32") },
     { id: "pvout", tahap: "lokasi", jenis: "angka", satuan: "kWh/kWp", min: 800, maks: 2200, asal: (D, m) => ({ nilai: prov(D, m).pvout_kwh_per_kwp_tahun, sumber: "potensi_atlas", bukti: prov(D, m).tingkat_bukti }) },

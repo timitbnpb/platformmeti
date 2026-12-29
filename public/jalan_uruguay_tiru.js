@@ -68,6 +68,6 @@ function pihak(el) {
 
 export async function pasang(el, _ctx, k) {
   [T, DP] = await Promise.all([muatUru("terjemahan"), muatUru("dampak")]);
-  if (!T) { el.innerHTML = galatHtml("umum"); return; }
+  if (!T) { el.innerHTML = galatHtml("umum", true); return; }
   (k === "pihak" ? pihak : tiru)(el);
 }

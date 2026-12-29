@@ -57,6 +57,8 @@ jobs:
           if [ -n "$SUMBER" ]; then args+=("--sumber=$SUMBER"); fi
           if [ "$PAKSA" = "true" ]; then args+=(--paksa); fi
           node scripts/pipa/rangkai.mjs "${args[@]}"
+      - name: Peringatan data lewat batas umur (tidak menggagalkan job)
+        run: node scripts/panen/pantau_sumber.mjs --basi
       - name: Kemas berkas berubah (putih-daftar saja)
         run: |
           git ls-files --modified --others --exclude-standard -- public/data data/direktori data/bot hukum > "$RUNNER_TEMP/berubah.txt"

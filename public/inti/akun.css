@@ -39,7 +39,7 @@ html:not(.jm-fokus-akun) .jm-ig-isi::before{content:"";flex:none;height:48px} /*
 .jm-ambang.jm-ber-ikon .jm-isian{padding-left:46px}
 .jm-ik-medan{position:absolute;left:16px;top:17px;color:var(--ink2);pointer-events:none}
 .jm-ambang.jm-ber-ikon label{left:47px;max-width:calc(100% - 100px)}
-.jm-ambang .jm-isian:focus-visible{outline:0;border-color:color-mix(in srgb,var(--ink) 45%,transparent)}
+.jm-ambang .jm-isian:focus-visible{outline:2px solid var(--fokus);outline-offset:2px;border-color:color-mix(in srgb,var(--ink) 45%,transparent)}
 .jm-ambang label{position:absolute;left:17px;top:27px;max-width:calc(100% - 64px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
   font:400 var(--t-h3)/var(--lh-judul) var(--font);color:var(--ink2);pointer-events:none;transform:translateY(-50%);transform-origin:left top;transition:transform .15s ease-out,top .15s ease-out}
 .jm-ambang .jm-isian:focus-visible~label,.jm-ambang:focus-within label,.jm-ambang.terisi label,.jm-ambang .jm-isian:not(:placeholder-shown)~label,.jm-ambang .jm-isian:-webkit-autofill~label,.jm-ambang .jm-isian:autofill~label{top:11px;transform:scale(.72);font-weight:600}

@@ -10,7 +10,20 @@ import { tabelData, L } from "/inti/analisis_grafik.js";
 import { katalogData } from "/inti/papan_sumber.js";
 import { muatData } from "/analisis.js";
 
-export const tombolPaketHtml = (kode) => `<button type="button" class="jm-tbl" data-paket="${esc(kode)}">${ikon("unduh", 16)}<span>${esc(t("pp.unduh"))}</span></button>`;
+export const tombolPaketHtml = (kode) => `<button type="button" class="jm-tbl" data-paket="${esc(kode)}">${ikon("unduh", 16)}<span>${esc(t("pp.unduh"))}</span></button><button type="button" class="jm-tbl" data-paket-csv="${esc(kode)}">${ikon("csv", 16)}<span>${esc(t("pp.csv"))}</span></button>`;
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest?.("button[data-paket-csv]");
+  if (!b || b.disabled) return;
+  b.disabled = true;
+  try {
+    const { keCsv, paketProvinsi } = await import("/data_unduh.js");
+    const [w, capaian, emisi, kelistrikan, terpadu] = await Promise.all(["wilayah", "rued_capaian", "emisi_provinsi", "kelistrikan", "proyek_terpadu"].map((f) => muatData(f + ".json")));
+    const p = w.baris.find((x) => x.kode === b.dataset.paketCsv);
+    unduhBlob(new Blob([keCsv(paketProvinsi(p, { capaian, emisi, kelistrikan, terpadu }, (k) => t("pp.lis." + k)))], { type: "text/csv;charset=utf-8" }), `meti-provinsi-${p.kode}.csv`);
+    kabar(t("aksi.selesai"));
+  } catch (x) { console.error(x); kabar(t("pp.gagal")); }
+  b.disabled = false;
+});
 document.addEventListener("click", async (e) => {
   const b = e.target.closest?.("button[data-paket]");
   if (!b || b.disabled) return;

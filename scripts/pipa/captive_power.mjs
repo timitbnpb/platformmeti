@@ -2,6 +2,7 @@
 //   node scripts/pipa/captive_power.mjs            (tulis berkas; tanpa jaringan, membaca data/strategis/pltu.json dan potret publik)
 //   node scripts/pipa/captive_power.mjs --selftest
 // Semua angka turunan berlabel EST; parameter terbuka di keluaran (parameter). Tanpa em dash.
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -152,9 +153,9 @@ export function bangun({ pltu, karbon, gem, proyek, korporat, tanggal, orgDari =
   return {
     lapis: 'captive_power', dibangun_pada: tanggal, parameter: PARAMETER,
     sumber: [
-      { id: 'gem-coal', judul: 'Global Coal Plant Tracker (unit berkolom captive), via data PLTU METI', penerbit: 'Global Energy Monitor', url: 'https://globalenergymonitor.org/projects/global-coal-plant-tracker/', lisensi: 'CC BY 4.0', tingkat_bukti: 'via-pihak-ketiga' },
+      { id: 'gem-coal', judul: 'Global Coal Plant Tracker (unit berkolom captive), via data PLTU METI', penerbit: 'Global Energy Monitor', url: 'https://globalenergymonitor.org/projects/global-coal-plant-tracker/', lisensi: LISENSI_GEM, tingkat_bukti: 'via-pihak-ketiga' },
       { id: 'ct', judul: 'Climate TRACE v6 (aktivitas dan emisi aset pembangkit 2024), public/data/karbon.json', penerbit: 'Climate TRACE', url: 'https://climatetrace.org/', lisensi: 'CC BY 4.0', tingkat_bukti: 'via-pihak-ketiga' },
-      { id: 'gem-ebt', judul: 'GEM Solar/Hydropower/Wind Tracker (proyek EBT dalam radius zona), public/data/gem_pembangkit.json', penerbit: 'Global Energy Monitor', url: 'https://globalenergymonitor.org/', lisensi: 'CC BY 4.0', tingkat_bukti: 'via-pihak-ketiga' },
+      { id: 'gem-ebt', judul: 'GEM Solar/Hydropower/Wind Tracker (proyek EBT dalam radius zona), public/data/gem_pembangkit.json', penerbit: 'Global Energy Monitor', url: 'https://globalenergymonitor.org/', lisensi: LISENSI_GEM, tingkat_bukti: 'via-pihak-ketiga' },
       { id: 'kor', judul: 'PPA korporat (data komitmen korporat), pengumuman ASX Nickel Industries 9 Okt 2023', penerbit: 'Nickel Industries Limited', url: 'https://announcements.asx.com.au/asxpdf/20231009/pdf/05vtqtfg19hgfc.pdf', tingkat_bukti: 'kata-pihak' },
     ],
     meta: {

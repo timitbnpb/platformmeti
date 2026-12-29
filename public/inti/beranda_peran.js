@@ -14,6 +14,7 @@ import { rupiah } from "/inti/umum.js";
 const KE_ADMIN = { koreksi: "/admin?tab=koreksi", pendaftar: "/admin?tab=persetujuan", perkenalan: "/admin?tab=perkenalan", naskah: "/otorisasi#tunggu", klub: "/admin?tab=klub", portal: "/admin?tab=portal" };
 const KE_LAIN = { koreksi: "/otorisasi#koreksi", perkenalan: "/otorisasi#perkenalan", naskah: "/otorisasi#tunggu" };
 const IK_ANTRE = { koreksi: "ubah", pendaftar: "daftar", perkenalan: "sambung", naskah: "perisai", klub: "petir", portal: "gedung", ajuan_wilayah: "wilayah" };
+const IK_TUNGGU = { acara: "tiket", undangan: "surel", suara: "centang", tugas: "daftar" };
 const KELAS_TENGGAT = { kritis: "jm-pil-bad", dekat: "jm-pil-warn", ada: "jm-pil-ok" };
 
 const kartu = ({ ik, judul, isiHtml, href, aksi, kelas = "" }) => { const isi = () => isiHtml; return `<article class="bp-kartu ${esc(kelas)}"><header class="bp-kh"><span class="bp-ik">${ikon(ik, 18)}</span><h3>${esc(judul)}</h3></header><div class="bp-isi">${isi()}</div>${href ? `<a class="bp-taut" href="${esc(href)}">${esc(aksi)}${ikon("panah-kanan", 14)}</a>` : ""}</article>`; };
@@ -21,9 +22,12 @@ const angkaHtml = (n, satuan) => `<p class="bp-angka"><b>${esc(n)}</b><span>${es
 
 function modul(d, baru, statis) {
   const adm = d.peran === "admin" || d.peran === "super", m = [];
+  // "Yang menunggu Anda": tiap butir tautan ke tindakannya; tanpa butir kartunya tidak digambar
   const tg = tagihanBuka(statis.tagihan);
-  if (tg) m.push(kartu({ ik: "transaksi", judul: t("sy3.iuran"), href: "/kta#tagihan", aksi: t(tg.st === "tagihan" ? "sy3.iuran.bayar" : "sy3.iuran.buka"),
-    isiHtml: `<p class="bp-baris"><span class="jm-pil jm-pil-warn">${esc(t("sy3.iuran." + tg.st))}</span></p><p class="bp-ket">${esc(t(tg.jatuhTempo ? "sy3.iuran.tagihan_s" : "sy3.iuran.tagihan_s0", { tahun: tg.tahun, nominal: rupiah(tg.nominal), tgl: tg.jatuhTempo ? tanggal(tg.jatuhTempo) : "" }))}${tg.lain ? " " + esc(t("sy3.iuran.lain", { n: angka(tg.lain) })) : ""}</p>` }));
+  const butir = (ik, label, ket, href, ekor = "") => `<li><a href="${esc(href)}">${ikon(ik, 16)}<span><small>${esc(label)}</small> ${esc(ket)}</span>${ekor}</a></li>`;
+  const tunggu = (d.menunggu || []).map((x) => butir(IK_TUNGGU[x.jenis] || "daftar", t("bp.tunggu." + x.jenis), x.nama, x.tautan, x.tgl ? `<small>${esc(tanggal(x.tgl))}</small>` : ""));
+  if (tg) tunggu.push(butir("transaksi", t("sy3.iuran." + tg.st), t(tg.jatuhTempo ? "sy3.iuran.tagihan_s" : "sy3.iuran.tagihan_s0", { tahun: tg.tahun, nominal: rupiah(tg.nominal), tgl: tg.jatuhTempo ? tanggal(tg.jatuhTempo) : "" }) + (tg.lain ? " " + t("sy3.iuran.lain", { n: angka(tg.lain) }) : ""), "/kta#tagihan"));
+  if (tunggu.length) m.push(kartu({ ik: "jam", judul: t("bp.tunggu.j"), kelas: "bp-lebar", isiHtml: `<ul class="bp-antre">${tunggu.join("")}</ul>` }));
   // keanggotaan: status KTA, atau satu kartu tenang "Cara menjadi anggota" (Q-18) bila belum punya
   if (d.kta) {
     const st = d.kta.status;

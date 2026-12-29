@@ -48,6 +48,7 @@
       "DELETE /api/org/:oid/undangan/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/pengingat/langganan": "tests/pengingat.test.mjs",
       "DELETE /api/perkenalan/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/profil/saya/unduh": "tests/unduh-data.test.mjs",
       "DELETE /api/profil/saya/foto": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/profil/saya/riwayat/:rid": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/profil/saya/sesi/:sid": "tests/e2e/rute-peran.test.mjs",
@@ -846,7 +847,8 @@
       "PUT /api/proker/:id": "tests/unit-proker.test.mjs",
       "PUT /api/sekretariat/laporan/:tahun/:triwulan": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/unit/:kode": "tests/unit-proker.test.mjs",
-      "PUT /api/unit/:kode/pimpinan": "tests/unit-proker.test.mjs"
+      "PUT /api/unit/:kode/pimpinan": "tests/unit-proker.test.mjs",
+      "POST /api/galeri/foto/:id/turunkan": "tests/acara-150.test.mjs"
     },
     "dikecualikan": {},
     "belum": {
@@ -5320,6 +5322,7 @@
           "tamu"
         ]
       },
+      "GET /api/profil/saya/unduh": {"benar": ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"], "salah": ["tamu"]},
       "GET /api/profil/saya": {
         "benar": [
           "anggota",
@@ -11817,6 +11820,19 @@
           "kurator",
           "wilayah"
         ]
+      },
+      "POST /api/galeri/foto/:id/turunkan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
       }
     },
     "publik": {
@@ -11849,7 +11865,7 @@
       "POST /api/wa/pengumuman": "Tanpa sesi karena dipanggil mesin bot WA; dijaga pintuBot (token bot) di src/wa.js, hanya pengumuman bertanda WA.",
       "POST /api/wa/tanya": "Bot WhatsApp 24 Des (E-18): tanpa sesi, dijaga secret WA_RAHASIA dan batas laju (API_PUBLIK)."
     },
-    "jumlah_minimal": 824,
+    "jumlah_minimal": 825,
     "belum_batas": 1
   }
 }

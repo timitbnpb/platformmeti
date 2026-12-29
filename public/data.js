@@ -7,7 +7,7 @@ import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { kabar, unduhBlob } from "/inti/aksi_ex.js";
 import { perLayar } from "/inti/paginasi.js";
 import { muatTeks, L, num, seksi, catatan, narasi, tabel, saatBahasa } from "/info_kerangka.js";
-import { keCsv, barisDari, bahanSitasi, kolomTampil, teksSel } from "/data_unduh.js";
+import { keCsv, barisDari, bahanSitasi, kolomTampil, teksSel, rataUnduh } from "/data_unduh.js";
 import { kesegaranBagian, riwayatBagian } from "/data_kesegaran.js";
 
 const $ = (id) => document.getElementById(id);
@@ -18,6 +18,9 @@ const cocok = (b, q) => !q || [b.berkas, b.judul.id, b.judul.en, b.deskripsi.id,
 /* daftar awal tanpa tema Pelaku (ratusan berkas profil); muncul saat temanya dipilih atau saat mencari */
 const saring = () => K.berkas.filter((b) => (st.tema ? b.tema === st.tema : st.q.trim() || b.tema !== "pelaku") && cocok(b, st.q.trim().toLowerCase()));
 const sitasi = (b) => { const x = bahanSitasi(b, { origin: location.origin, akses: new Date().toISOString().slice(0, 10), bahasa: bahasa() }); return t("kdt.sit.fmt", { sumber: x.sumber, tahun: x.tahun ?? t("kdt.sit.tt"), judul: x.judul, tgl: x.tanggal ? tanggal(x.tanggal) : t("kdt.sit.tgl_tak"), url: x.url, akses: tanggal(x.akses) }); };
+/* lisensi: tanda perlu izin / belum dicek diterjemahkan, nama lisensinya apa adanya */
+const lisTeks = (b) => (b.izin === "perlu" ? `${t("kdt.lis.perlu")}: ${b.lisensi}` : b.izin === "belum_dicek" || !b.lisensi ? t("kdt.lis.belum") : b.lisensi);
+const lisHtml = (b) => `<p class="jm-bantu">${esc(t("kdt.k.lisensi"))}: ${esc(lisTeks(b))}</p>`;
 const ukuran = (n) => (n >= 1048576 ? `${num(n / 1048576, 1)} MB` : `${num(Math.max(1, Math.round(n / 1024)))} KB`);
 
 function ubin() {
@@ -73,7 +76,7 @@ async function bukaIsi(b) {
   d.showModal();
   const wadah = d.querySelector("#kdtDlgT");
   try {
-    const rows = barisDari(await muatData(b.berkas), b.csv);
+    const rows = rataUnduh(b.berkas, barisDari(await muatData(b.berkas), b.csv));
     const nama = (k) => { const u = "kdt.kol." + k; if (ada(u)) return t(u); const s = k.replaceAll("_", " ").replace(/\b(mwp?|gwh?|kwh|usd|idr|pln|ruptl|url)\b/g, (x) => ({ mw: "MW", mwp: "MWp", gw: "GW", gwh: "GWh", kwh: "kWh" })[x] ?? x.toUpperCase()); return s[0].toUpperCase() + s.slice(1); };
     wadah.replaceChildren();
     tabel(wadah, { baris: rows, per: 10, label: L(b.judul), kolom: kolomTampil(rows).map((k) => {
@@ -81,13 +84,23 @@ async function bukaIsi(b) {
       return { k, label: nama(k), num: angkaKah, v: (r) => (typeof r?.[k] === "number" ? r[k] : teksSel(r?.[k]) || null),
         f: (r) => { const x = teksSel(r?.[k]); return /^https?:\/\//.test(x) ? `<a href="${esc(x)}" target="_blank" rel="noopener noreferrer">${esc(new URL(x).hostname)}</a>` : esc(angkaKah && !tahun && x ? num(r[k], Number.isInteger(r[k]) ? 0 : 2) : /^[a-z]+([_-][a-z]+)*$/.test(x) ? (x[0].toUpperCase() + x.slice(1)).replace(/[_-]/g, " ") : x || "-"); } };
     }) });
+    const kamus = await kamusUntuk(b.berkas, rows);
+    if (kamus.length) wadah.insertAdjacentHTML("beforeend", `<details class="kdt-an kdt-kamus"><summary>${esc(t("kdt.kamus.t"))}</summary><div class="jm-gulir" tabindex="0"><table class="jm-tabel"><thead><tr><th>${esc(t("kdt.kamus.kolom"))}</th><th>${esc(t("kdt.kamus.arti"))}</th><th>${esc(t("kdt.kamus.satuan"))}</th></tr></thead><tbody>${kamus.map((r) => `<tr>${r.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>`);
   } catch { tampilGalat(wadah, () => { d.close(); bukaIsi(b); }); }
 }
+/* pelengkap: kamus gagal dimuat tidak menghalangi tabel atau unduhan */
+const kamusUntuk = async (berkas, rows) => { try { const m = await import("/data_kamus.js"); return m.BERKAS_KAMUS.includes(berkas) ? m.kamusBerkas(await m.muatKamus(), berkas, rows, bahasa()) : []; } catch { return []; } };
+/* tiap CSV membawa sumber, lisensi, dan tanggalnya; kumpulan utama juga arti kolomnya */
+const kakiCsv = (b, kamus) => [
+  [t("aksi.kutip.sumber"), [b.sumber.nama, b.sumber.url].filter(Boolean).join(" ")], [t("kdt.k.lisensi"), lisTeks(b)], [t("aksi.kutip.per"), b.dibangun ? tanggal(b.dibangun) : "-"],
+  [t("tbl.diunduh"), tanggal(new Date().toISOString().slice(0, 10))], [t("tbl.tautan"), `${location.origin}/data/${b.berkas}`],
+  ...(kamus.length ? [[], [t("kdt.kamus.kolom"), t("kdt.kamus.arti"), t("kdt.kamus.satuan")], ...kamus] : []),
+];
 let csvFn = null;
 function pasangCsv() { // dipasang ulang sesudah tiap tabel baru agar terakhir berjalan dan menimpa CSV kolom mentah tabel
   const ex = $("katalog");
   if (csvFn) ex.removeEventListener("jm:csv", csvFn);
-  csvFn = (e) => { e.detail.baris = [[t("kdt.k.berkas"), t("kdt.k.judul"), t("kdt.k.tema"), t("kdt.k.baris"), t("kdt.k.sumber"), t("kdt.k.dibangun"), t("kdt.k.lisensi"), t("kdt.k.halaman")], ...saring().map((b) => [b.berkas, L(b.judul), t("kdt.tema." + b.tema), b.baris ?? "", b.sumber.nama ?? "", b.dibangun ?? "", b.lisensi ?? "", b.halaman.join(" ")])]; };
+  csvFn = (e) => { e.detail.baris = [[t("kdt.k.berkas"), t("kdt.k.judul"), t("kdt.k.tema"), t("kdt.k.baris"), t("kdt.k.sumber"), t("kdt.k.dibangun"), t("kdt.k.lisensi"), t("kdt.k.halaman")], ...saring().map((b) => [b.berkas, L(b.judul), t("kdt.tema." + b.tema), b.baris ?? "", b.sumber.nama ?? "", b.dibangun ?? "", lisTeks(b), b.halaman.join(" ")])]; };
   ex.addEventListener("jm:csv", csvFn);
 }
 function isiTabel() {
@@ -101,7 +114,7 @@ function isiTabel() {
     { k: "berkas", label: t("kdt.k.berkas"), v: (b) => L(b.judul), f: (b) => `<div class="kdt-brk"><b>${esc(L(b.judul))}</b><code>${esc(b.berkas)}</code><p>${esc(L(b.deskripsi))}</p></div>` },
     { k: "tema", label: t("kdt.k.tema"), tengah: true, v: (b) => t("kdt.tema." + b.tema), f: (b) => `<span class="kdt-tp">${ikon(ikTema(b.tema), 14)}${esc(t("kdt.tema." + b.tema))}</span>` },
     { k: "baris", label: t("kdt.k.baris"), num: true, v: (b) => b.baris, f: (b) => (b.baris == null ? `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_baris"))}">-</span>` : num(b.baris)) },
-    { k: "sumber", label: t("kdt.k.sumber"), v: (b) => b.sumber.nama, f: (b) => (b.sumber.nama ? (b.sumber.url ? `<a href="${esc(b.sumber.url)}" target="_blank" rel="noopener noreferrer">${esc(b.sumber.nama)}</a>` : esc(b.sumber.nama)) : `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_sumber"))}">-</span>`) },
+    { k: "sumber", label: t("kdt.k.sumber"), v: (b) => b.sumber.nama, f: (b) => (b.sumber.nama ? (b.sumber.url ? `<a href="${esc(b.sumber.url)}" target="_blank" rel="noopener noreferrer">${esc(b.sumber.nama)}</a>` : esc(b.sumber.nama)) : `<span class="jm-bantu" title="${esc(t("kdt.k.tanpa_sumber"))}">-</span>`) + lisHtml(b) },
     { k: "dibangun", label: t("kdt.k.dibangun"), tengah: true, v: (b) => b.dibangun, f: (b) => (b.dibangun ? esc(tanggal(b.dibangun)) : `<span class="jm-bantu">-</span>`) },
     { k: "halaman", label: t("kdt.k.halaman"), v: (b) => b.halaman.length, f: halHtml },
     { k: "unduh", label: t("kdt.k.unduh"), tengah: true, v: (b) => b.ukuran, f: unduhHtml },
@@ -125,8 +138,9 @@ function katalog() {
     else if (c) {
       const b = K.berkas.find((x) => x.berkas === c.dataset.csv); c.disabled = true;
       try {
-        const rows = barisDari(await muatData(b.berkas), b.csv);
-        unduhBlob(new Blob([keCsv(rows)], { type: "text/csv;charset=utf-8" }), b.berkas.replace(/\.json$/, "").replace(/\//g, "-") + ".csv");
+        const rows = rataUnduh(b.berkas, barisDari(await muatData(b.berkas), b.csv));
+        const kamus = await kamusUntuk(b.berkas, rows);
+        unduhBlob(new Blob([keCsv(rows, kakiCsv(b, kamus))], { type: "text/csv;charset=utf-8" }), b.berkas.replace(/\.json$/, "").replace(/\//g, "-") + ".csv");
       } catch { kabar(t("kdt.csv.gagal")); }
       c.disabled = false;
     }

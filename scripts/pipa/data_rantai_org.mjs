@@ -21,7 +21,7 @@ export function bangunTautan({ gem, pendanaan, manual }) {
   const t = [];
   for (const g of gem) for (const r of g.baris) for (const o of r.operator || []) for (const p of r.pemilik || [])
     if (norm(o.nama) !== norm(p.nama) && !/to be determined|unnamed/i.test(p.nama + o.nama) && r.url_wiki)
-      t.push({ pemasok: o.nama, pelanggan: p.nama, kategori: 'om', jenis_dokumen: 'media', label_bukti: 'dataset-terbuka', tanggal_dokumen: r.diriset || null, url_dokumen: r.url_wiki, kutipan: null, angka: r.kapasitas_mw != null ? { nilai: r.kapasitas_mw, satuan: 'MW' } : null, proyek: r.nama, catatan: 'GEM ' + g.sumber + ' (' + g.rilis + '), operator dan pemilik proyek; CC BY 4.0' });
+      t.push({ pemasok: o.nama, pelanggan: p.nama, kategori: 'om', jenis_dokumen: 'media', label_bukti: 'dataset-terbuka', tanggal_dokumen: r.diriset || null, url_dokumen: r.url_wiki, kutipan: null, angka: r.kapasitas_mw != null ? { nilai: r.kapasitas_mw, satuan: 'MW' } : null, proyek: r.nama, catatan: 'GEM ' + g.sumber + ' (' + g.rilis + '), operator dan pemilik proyek; CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)' });
   for (const b of pendanaan) if (b.pemberi && b.penerima && /^https?:/.test(b.sumber_url || ''))
     t.push({ pemasok: b.pemberi, pelanggan: b.penerima, kategori: 'pendana', jenis_dokumen: 'media', label_bukti: 'dataset-terbuka', tanggal_dokumen: b.tanggal, url_dokumen: b.sumber_url, kutipan: null, angka: b.nilai_usd != null ? { nilai: b.nilai_usd, satuan: 'USD' } : null, proyek: b.nama, catatan: 'IATI via d-portal' });
   for (const m of manual) t.push(m);

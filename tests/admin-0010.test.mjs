@@ -112,3 +112,40 @@ test("toleransi tabel hilang: 503 fitur_belum_aktif, konten publik tetap 200", a
     assert.equal((await panggil("/api/konten-beranda", "GET", "admin")).sorotan, null);
   } finally { E = E0; await t2(); }
 });
+
+// uji sebelumnya mencabut sesi admin: dua uji di bawah memakai sesi baru
+const sesiBaru = async (peran) => {
+  const token = acak(32);
+  await E.DB.prepare("INSERT INTO sesi (id_hash, akun_id, sampai) SELECT ?, id, ? FROM akun WHERE peran = ?").bind(await sha(token), Math.floor(Date.now() / 1000) + 3600, peran).run();
+  sesi[peran] = "sesi=" + token;
+};
+
+test("statistik: kata cari tanpa hasil ditandai, ambang privasi tetap, tak mengubah angka lain (REKOMENDASI-150 116)", async () => {
+  const kirim = (b, ip) => worker.fetch(minta("/api/statistik", { metode: "POST", badan: b, ip, cookie: sesi.anggota }), E, {});
+  const baca = () => panggil("/api/admin/statistik?hari=30", "GET", "admin");
+  await sesiBaru("admin"); await sesiBaru("anggota");
+  const awal = await baca();
+  for (let i = 1; i <= 3; i++) assert.equal((await kirim({ jenis: "cari", kunci: "kata hampa", kosong: 1 }, `203.0.113.${100 + i}`)).status, 204);
+  await kirim({ jenis: "cari", kunci: "hampa sendirian", kosong: 1 }, "203.0.113.110"); // < 3 koneksi: tidak tampil
+  await kirim({ jenis: "cari", kunci: "\u0001kata hampa", kosong: 1 }, "203.0.113.111"); // penanda tidak bisa dipalsukan dari kata cari
+  const r = await baca();
+  assert.deepEqual(r.kosong, [{ kunci: "kata hampa", jumlah: 4 }]);
+  assert.equal(r.cari.find((x) => x.kunci === "kata hampa").jumlah, 4);
+  assert.ok(!r.cari.some((x) => x.kunci.startsWith("\u0001") || x.kunci === "hampa sendirian"));
+  const hari = (x) => x.harian.reduce((n, h) => n + h.cari, 0);
+  assert.equal(hari(r) - hari(awal), 4, "penanda tidak ikut dihitung sebagai pencarian");
+  assert.equal((await panggil("/api/admin/statistik", "GET", "anggota")).status, 403);
+});
+
+test("statistik: ringkasan AI hanya angka (REKOMENDASI-150 100)", async () => {
+  const nilai = (naik, alasan, jalur) => E.DB.prepare("INSERT INTO ai_nilai (sidik, naik, alasan, jalur) VALUES ('0123456789abcdef', ?, ?, ?)").bind(naik, alasan, jalur).run();
+  await nilai(0, "salah", "/tanya"); await nilai(0, "salah", "/"); await nilai(0, "usang", "/tanya"); await nilai(1, null, "/tanya");
+  await E.DB.prepare("INSERT INTO ai_nilai (waktu, sidik, naik, alasan) VALUES (unixepoch() - 31 * 86400, '0123456789abcdef', 0, 'sulit')").run();
+  await E.DB.prepare("INSERT INTO ai_log (fitur, model, ok) VALUES ('tanya', 'm1', 0), ('tanya', 'm1', 1), ('ringkas', 'm2', 1)").run();
+  for (let i = 0; i < 3; i++) await (await import("../src/hak.js")).sistem.catatLaju(E, "ringkasan-ai:ai-semua", 86400);
+  const { ai } = await panggil("/api/admin/statistik", "GET", "admin");
+  assert.deepEqual(ai.alasan, [{ kunci: "salah", jumlah: 2 }, { kunci: "usang", jumlah: 1 }]);
+  assert.deepEqual(ai.halaman, [{ kunci: "/tanya", jumlah: 2 }, { kunci: "/", jumlah: 1 }]);
+  assert.deepEqual(ai.galat, [{ fitur: "tanya", model: "m1", panggil: 2, galat: 1 }]);
+  assert.deepEqual([ai.hari_ini, ai.plafon], [3, 1000]);
+});

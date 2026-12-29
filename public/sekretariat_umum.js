@@ -31,7 +31,7 @@ export function teksGalat(e, awalan = "sek.g.") {
   const nama = [...new Set((e.medan || []).map(namaMedan).filter(Boolean))];
   return nama.length ? dasar + " " + t("sek.g.medan", { medan: nama.join(", ") }) : dasar;
 }
-export const gagalHtml = (e) => (e.status === 403 ? kosongHtml("jm.akses.ditolak") : galatHtml(e.kode === "fitur_belum_aktif" ? e.kode : e.status === 404 ? "tidak_ditemukan" : "layanan"));
+export const gagalHtml = (e) => (e.status === 403 ? kosongHtml("jm.akses.ditolak") : galatHtml(e.kode === "fitur_belum_aktif" ? e.kode : e.status === 401 ? "belum-masuk" : e.status === 404 ? "tidak_ditemukan" : "layanan"));
 export const tglHtml = (v) => (v ? `<span class="sek-angka">${esc(tanggal(typeof v === "number" ? tanggalDariUnix(v) : String(v).slice(0, 10)))}</span>` : '<span class="jm-bantu">-</span>');
 export const pilHtml = (kelas, teks) => `<span class="jm-pil ${esc(kelas)}">${esc(teks)}</span>`;
 /** Tombol beratribut data-<nama>="<nilai>"; pendengar wadah mengenalinya dari atribut itu. */

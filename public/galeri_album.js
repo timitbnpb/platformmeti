@@ -1,7 +1,7 @@
 /* /galeri tab Album: album foto per acara (ARSIP-GALERI G-6, G-7). Hanya foto yang sudah diberi izin tayang yang dikirim server.
    #album = daftar album, #album-<id> = satu album. Kisi memakai versi kecil; versi besar baru diambil saat foto dibuka. */
 import { t, angka, tanggal } from "/i18n.js";
-import { esc, api, nanti, debounce, ikon, hantuHtml, kosongHtml, galatHtml } from "/inti/umum.js";
+import { esc, api, nanti, debounce, ikon, hantuHtml, kosongHtml, galatHtml, galatTeks, pesanHtml } from "/inti/umum.js";
 import { navLokal as navLokalHtml, pasangLokal } from "/inti/paginasi.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { norm } from "/publik.js";
@@ -54,7 +54,16 @@ function dialog() {
   d.id = "albDlg"; d.className = "gal-dlg"; d.setAttribute("aria-labelledby", "albDlgJ"); d.setAttribute("closedby", "any");
   document.body.append(d);
   d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-tutup]")) d.close(); const g = e.target.closest("[data-geser]"); if (g) lompat(Number(g.dataset.geser)); });
-  d.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") lompat(-1); else if (e.key === "ArrowRight") lompat(1); });
+  d.addEventListener("keydown", (e) => { if (e.target.closest("form")) return; if (e.key === "ArrowLeft") lompat(-1); else if (e.key === "ArrowRight") lompat(1); });
+  d.addEventListener("submit", async (e) => {
+    const form = e.target.closest("[data-turun]");
+    if (!form) return;
+    e.preventDefault();
+    const tbl = form.querySelector("button"), st = form.querySelector("[role=status]");
+    tbl.disabled = true;
+    try { await api(`/api/galeri/foto/${Number(form.dataset.turun)}/turunkan`, { metode: "POST", badan: { alasan: form.querySelector("textarea").value } }); st.innerHTML = pesanHtml("ok", t("alb.turun.ok")); }
+    catch (x) { tbl.disabled = false; st.innerHTML = pesanHtml("galat", galatTeks(x.kode || "umum")); }
+  });
   return d;
 }
 function lightbox() {
@@ -63,7 +72,10 @@ function lightbox() {
   const d = dialog(), banyak = BUKA.foto.length > 1;
   d.innerHTML = `<div class="gal-lb"><button type="button" class="ev-bulat gal-x" data-tutup aria-label="${esc(t("jm.tutup"))}">${ikon("tutup", 20)}</button>
     <div class="gal-lb-gambar">${banyak ? `<button type="button" class="ev-bulat ev-panah ev-p-kiri" data-geser="-1" aria-label="${esc(t("kal.sebelumnya"))}">${ikon("panah-kiri", 22)}</button>` : ""}<img src="/api/galeri/foto/${Number(f.id)}" alt="${esc(f.keterangan || BUKA.judul)}" width="${Number(f.lebar)}" height="${Number(f.tinggi)}">${banyak ? `<button type="button" class="ev-bulat ev-panah ev-p-kanan" data-geser="1" aria-label="${esc(t("kal.berikutnya"))}">${ikon("panah-kanan", 22)}</button>` : ""}</div>
-    <div class="gal-lb-ket"><h2 id="albDlgJ">${esc(f.keterangan || BUKA.judul)}</h2><p class="jm-bantu">${esc(t("gal.n_dari", { n: angka(I + 1), total: angka(BUKA.foto.length) }))}${f.kredit ? ", " + esc(t("alb.kredit", { nama: f.kredit })) : ""}</p></div></div>`;
+    <div class="gal-lb-ket"><h2 id="albDlgJ">${esc(f.keterangan || BUKA.judul)}</h2><p class="jm-bantu">${esc(t("gal.n_dari", { n: angka(I + 1), total: angka(BUKA.foto.length) }))}${f.kredit ? ", " + esc(t("alb.kredit", { nama: f.kredit })) : ""}</p>
+    <details class="alb-turun"><summary class="jm-tbl jm-tbl-kecil">${ikon("peringatan", 16)}<span>${esc(t("alb.turun"))}</span></summary>
+      <form data-turun="${Number(f.id)}"><div class="jm-medan"><label for="albAlasan">${esc(t("alb.turun.alasan"))}</label><textarea class="jm-isian" id="albAlasan" rows="3" minlength="5" maxlength="500" required></textarea></div>
+        <p class="jm-bantu">${esc(t("alb.turun.bantu"))}</p><button type="submit" class="jm-tbl jm-tbl-utama">${esc(t("alb.turun.kirim"))}</button><div role="status" aria-live="polite"></div></form></details></div></div>`;
   if (!d.open) d.showModal();
 }
 function lompat(n) { I = (I + n + BUKA.foto.length) % BUKA.foto.length; lightbox(); }

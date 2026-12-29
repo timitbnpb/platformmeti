@@ -71,11 +71,16 @@ Object.assign(koreksiDaftar, {
 
 export const BATAS_KATA_BARU = 500, MIN_UNIK_CARI = 3;
 // unik = 1 bila koneksi ini baru bagi kunci hari ini (diputuskan pemanggil lewat laju). Kata cari baru dibatasi per hari.
-export async function statistikHit(env, jenis, kunci, unik = 0) {
+/* Kata cari tanpa hasil (REKOMENDASI-150 116) = baris penanda kedua berkunci char(1)+kata, unik 0: tanpa kolom baru, tidak ikut daftar kata
+   teratas maupun grafik (keduanya menagih unik), dan hanya ada bila baris katanya ada. Ambang privasi memakai unik baris katanya. */
+export async function statistikHit(env, jenis, kunci, unik = 0, kosong = false) {
   return tanpaTabel(async () => {
     const tgl = new Date().toISOString().slice(0, 10);
-    await env.DB.prepare("INSERT INTO statistik_harian (tanggal, jenis, kunci, unik) SELECT ?1, ?2, ?3, ?4 WHERE ?2 <> 'cari' OR EXISTS (SELECT 1 FROM statistik_harian WHERE tanggal = ?1 AND jenis = 'cari' AND kunci = ?3) OR (SELECT COUNT(*) FROM statistik_harian WHERE tanggal = ?1 AND jenis = 'cari') < ?5 ON CONFLICT (tanggal, jenis, kunci) DO UPDATE SET jumlah = jumlah + 1, unik = unik + ?4")
-      .bind(tgl, jenis, kunci, unik ? 1 : 0, BATAS_KATA_BARU).run();
+    await env.DB.batch([
+      env.DB.prepare("INSERT INTO statistik_harian (tanggal, jenis, kunci, unik) SELECT ?1, ?2, ?3, ?4 WHERE ?2 <> 'cari' OR EXISTS (SELECT 1 FROM statistik_harian WHERE tanggal = ?1 AND jenis = 'cari' AND kunci = ?3) OR (SELECT COUNT(*) FROM statistik_harian WHERE tanggal = ?1 AND jenis = 'cari' AND substr(kunci, 1, 1) <> char(1)) < ?5 ON CONFLICT (tanggal, jenis, kunci) DO UPDATE SET jumlah = jumlah + 1, unik = unik + ?4")
+        .bind(tgl, jenis, kunci, unik ? 1 : 0, BATAS_KATA_BARU),
+      ...(kosong ? [env.DB.prepare("INSERT INTO statistik_harian (tanggal, jenis, kunci) SELECT ?1, 'cari', char(1) || ?2 WHERE EXISTS (SELECT 1 FROM statistik_harian WHERE tanggal = ?1 AND jenis = 'cari' AND kunci = ?2) ON CONFLICT (tanggal, jenis, kunci) DO UPDATE SET jumlah = jumlah + 1").bind(tgl, kunci)] : []),
+    ]);
     return true;
   });
 }
@@ -84,9 +89,10 @@ export async function statistikAdmin(env, akun, hari = 30) {
   const dari = new Date(Date.now() - (Math.min(Math.max(Number(hari) || 30, 1), 90) - 1) * 86400000).toISOString().slice(0, 10);
   const top = (j) => env.DB.prepare("SELECT kunci, SUM(jumlah) AS jumlah FROM statistik_harian WHERE jenis = ? AND tanggal >= ? GROUP BY kunci HAVING ? = 'halaman' OR SUM(unik) >= ? ORDER BY jumlah DESC, kunci LIMIT 20").bind(j, dari, j, MIN_UNIK_CARI);
   return tanpaTabel(async () => {
-    const [h, c, d] = await env.DB.batch([top("halaman"), top("cari"),
-      env.DB.prepare("SELECT tanggal, SUM(CASE WHEN jenis = 'halaman' THEN jumlah ELSE 0 END) AS halaman, SUM(CASE WHEN jenis = 'cari' AND unik >= 3 THEN jumlah ELSE 0 END) AS cari FROM statistik_harian WHERE tanggal >= ? GROUP BY tanggal ORDER BY tanggal").bind(dari)]);
-    return { halaman: h.results, cari: c.results, harian: d.results };
+    const [h, c, d, k] = await env.DB.batch([top("halaman"), top("cari"),
+      env.DB.prepare("SELECT tanggal, SUM(CASE WHEN jenis = 'halaman' THEN jumlah ELSE 0 END) AS halaman, SUM(CASE WHEN jenis = 'cari' AND unik >= 3 THEN jumlah ELSE 0 END) AS cari FROM statistik_harian WHERE tanggal >= ? GROUP BY tanggal ORDER BY tanggal").bind(dari),
+      env.DB.prepare("SELECT substr(m.kunci, 2) AS kunci, SUM(m.jumlah) AS jumlah FROM statistik_harian m WHERE m.jenis = 'cari' AND m.tanggal >= ?1 AND substr(m.kunci, 1, 1) = char(1) GROUP BY m.kunci HAVING (SELECT SUM(b.unik) FROM statistik_harian b WHERE b.jenis = 'cari' AND b.tanggal >= ?1 AND b.kunci = substr(m.kunci, 2)) >= ?2 ORDER BY jumlah DESC, kunci LIMIT 20").bind(dari, MIN_UNIK_CARI)]);
+    return { halaman: h.results, cari: c.results, harian: d.results, kosong: k.results };
   });
 }
 

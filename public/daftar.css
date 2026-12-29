@@ -151,3 +151,5 @@ body.jm-hal-dft .jm-kh .jm-kh-lead{text-align:left;hyphens:none;-webkit-hyphens:
   .dft-tabel tbody th[scope="row"]{display:block;min-width:0;padding:12px 14px;background:var(--soft-hijau)}
 }
 @media (max-width:639px){#dft-ubin>.jm-kh-ub:last-child:nth-child(odd){grid-column:1/-1}}
+.dft-salah{margin:6px 0 0;padding-inline:4px;color:var(--bad);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.dft-form .jm-ambang .jm-isian[aria-invalid="true"],.dft-form input[aria-invalid="true"]{border-color:var(--bad)}

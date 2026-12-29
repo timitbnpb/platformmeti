@@ -173,7 +173,7 @@ async function muatDaftar() {
   ubin();
   gambar();
 }
-const galat = () => { akar.innerHTML = galatHtml("layanan"); };
+const galat = () => { akar.innerHTML = galatHtml("layanan", true); };
 document.addEventListener("jm:bahasa", () => { if (K.length) muatDaftar().catch(galat); });
 
 await muatDaftar().catch(galat);

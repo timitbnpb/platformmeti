@@ -10,7 +10,7 @@ const berkas = { sumber: [], asumsi: Object.fromEntries(Object.entries({
   plts_rumah_harga_kwp: 15000000, plts_rumah_om_persen: 1, plts_rumah_pakai_sendiri: 70, plts_rumah_porsi_siang: 100, plts_degradasi: 0.5, plts_umur: 25,
   plts_inverter_ganti_tahun: 12, plts_inverter_ganti_persen: 8, plts_luas_per_kwp: 6, plts_rasio_dc_ac: 1.2,
   plts_rugi_arah_timur_barat: 3, plts_rugi_arah_belakang: 6, tarif_r1_rumah: 1445, tarif_r2: 1700, tarif_r3: 1700, kenaikan_tarif: 0, diskonto_rumah: 8,
-  bunga_bank: 11, faktor_emisi_grid: 0.8, baterai_harga_kwh: 7000000, baterai_dod: 80, baterai_efisiensi: 90, baterai_umur: 10,
+  bunga_bank: 11, faktor_emisi_grid_jawa_bali: 0.8, baterai_harga_kwh: 7000000, baterai_dod: 80, baterai_efisiensi: 90, baterai_umur: 10,
 }).map(([k, v]) => [k, a(v)])) };
 const data = {
   potensi_atlas: { baris: [{ kode: "32", provinsi: "Jawa Barat", titik: { lat: -6.9 }, pvout_kwh_per_kwp_tahun: 1400 }] },
@@ -55,7 +55,8 @@ test("ditolak: atap sempit, di luar rentang, pilihan tak dikenal", () => {
 
 test("daya kecil memakai tarif R-1; batas layak, kepekaan, dan tautan", () => {
   assert.equal(awal({ daya: 1300 }).tarif, 1445);
-  const m = awal({ tagihan: 500000 });
+  // prabayar: tanpa rekening minimum, sehingga susut modul tetap memengaruhi hemat pada pemakaian sekecil ini
+  const m = awal({ tagihan: 500000, prabayar: true });
   const b = batasLayak(alat, m, data, berkas, "harga_kwp");
   assert.equal(b.arah, "bawah");
   assert.ok(Math.abs(jalankan(alat, { ...m, harga_kwp: b.nilai }, D).ukuran.npv) < 1);

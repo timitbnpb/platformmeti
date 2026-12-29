@@ -32,7 +32,7 @@ test("41: kueri Mandarin menemukan, kueri yang tak ada tetap kosong; Latin berak
   const item = (j) => ({ g: "p", judul: j, j: norm(j), h: jerami(j) });
   const ix = ["地热发电项目", "Cirata 光伏电站", "PLTP Kamojang"].map(item);
   const temu = (q) => (cari(ix, q, 9).get("p") || []).map((x) => x.judul);
-  assert.deepEqual(temu("地热"), ["地热发电项目"]);
+  assert.deepEqual(temu("地热").sort(), ["PLTP Kamojang", "地热发电项目"], "padanan Mandarin juga menemukan data berbahasa Indonesia");
   assert.deepEqual(temu("光伏"), ["Cirata 光伏电站"]);
   assert.deepEqual(temu("电站"), ["Cirata 光伏电站"], "potongan di tengah");
   assert.deepEqual(temu("核电"), []);

@@ -94,7 +94,13 @@
   "lanjut.pendanaan": "Banding cara membayar biaya yang sama.",
   "lanjut.baterai": "Hitung baterai lebih rinci.",
   "lanjut.karbon": "Nilai emisi yang dihindari.",
-  "dokumen": "Rekening atau riwayat pembelian listrik 12 bulan|Foto dan ukuran atap|Diagram satu garis dari pemasang|Permohonan PLTS atap ke PLN pada periode pendaftaran|Sertifikat laik operasi"
+  "dokumen": "Rekening atau riwayat pembelian listrik 12 bulan|Foto dan ukuran atap|Diagram satu garis dari pemasang|Permohonan PLTS atap ke PLN pada periode pendaftaran|Sertifikat laik operasi",
+  "isian.prabayar": "Listrik prabayar (token)",
+  "bantu.prabayar": "Biarkan kosong bila pascabayar: tagihan punya rekening minimum, 40 jam nyala x daya.",
+  "isian.ppj": "Pajak penerangan jalan",
+  "bantu.ppj": "Persen yang ikut di tagihan; lihat rekening atau struk token. Isi 0 bila tidak ingin dihitung.",
+  "hasil.sesudah": "Tagihan sesudah PLTS per bulan",
+  "ingat.minimum": "Rekening minimum Rp {rp} per bulan (40 jam nyala x daya). Tagihan pascabayar tidak turun di bawah angka ini."
  },
  "en": {
   "asumsi.plts_degradasi": "Yearly panel degradation",
@@ -191,6 +197,12 @@
   "lanjut.pendanaan": "Compare ways to pay the same cost.",
   "lanjut.baterai": "Size the battery in more detail.",
   "lanjut.karbon": "Value the avoided emissions.",
-  "dokumen": "Twelve months of electricity bills or prepaid history|Roof photos and measurements|Single-line diagram from the installer|Rooftop solar application to PLN during the registration window|Operating worthiness certificate"
+  "dokumen": "Twelve months of electricity bills or prepaid history|Roof photos and measurements|Single-line diagram from the installer|Rooftop solar application to PLN during the registration window|Operating worthiness certificate",
+  "isian.prabayar": "Prepaid electricity (token)",
+  "bantu.prabayar": "Leave off if postpaid: the bill has a minimum charge, 40 operating hours x capacity.",
+  "isian.ppj": "Street lighting tax",
+  "bantu.ppj": "Percentage included in your bill; see the bill or token receipt. Enter 0 to leave it out.",
+  "hasil.sesudah": "Monthly bill after solar",
+  "ingat.minimum": "Minimum charge Rp {rp} per month (40 operating hours x capacity). A postpaid bill does not fall below this."
  }
 }

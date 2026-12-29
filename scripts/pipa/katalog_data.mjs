@@ -4,6 +4,8 @@
 // berkas yang memuat nama di daftar itu ikut dikecualikan. Pakai: node scripts/pipa/katalog_data.mjs [--tanggal=YYYY-MM-DD]
 import fs from 'node:fs';
 import path from 'node:path';
+import { BERKAS_RATA } from '../../public/data_unduh.js';
+import { lisensiBerkas } from './lisensi.mjs';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const DATA = path.join(AKAR, 'public/data'), PUB = path.join(AKAR, 'public');
@@ -200,9 +202,9 @@ export function bangun() {
     if (memuatNamaTolak(teks, tolak) || (!tolak && ditahan.has(rel))) { dikecualikan.push({ berkas: rel, alasan: 'daftar-tolak' }); continue; }
     const m = d && typeof d === 'object' && !Array.isArray(d) ? d : {};
     const { jalur, baris, kamus } = barisDari(d);
-    const csv = jalur != null && datar(baris) ? jalur : null;
+    const csv = jalur != null && (datar(baris) || BERKAS_RATA.includes(rel)) ? jalur : null; // berkas bersarang diratakan saat diunduh
     const tgl = [m.dibangun_pada, m.diperbarui, m.tanggal_ambil, m.diambil, m.meta?.dibangun_pada, m.meta?.diperbarui, m.meta?.tanggal_ambil, m.sumber?.diambil, m.sumber?.tanggal_ambil].find((x) => typeof x === 'string' && TGL.test(x));
-    const lis = m.lisensi ?? m.meta?.lisensi ?? m.sumber?.lisensi;
+    const lis = lisensiBerkas(d, teks);
     const layak = (v) => { const b = bi(v); return b && b.id.length >= 40 && !/[a-z]_[a-z]|\s=\s/.test(b.id) ? b : null; };
     const asli = layak(m.deskripsi) || layak(m.lead) || layak(m.meta?.deskripsi) || layak(m.catatan) || layak(m.metode) || layak(m.meta?.catatan);
     const kolom = baris.length && baris[0] && typeof baris[0] === 'object' && !Array.isArray(baris[0]) ? Object.keys(baris[0]).slice(0, 6) : [];
@@ -218,7 +220,8 @@ export function bangun() {
       ukuran: Buffer.byteLength(teks),
       sumber: lp ? { nama: lp.penerbit, url: /^https:/.test(lp.url || '') ? lp.url : null } : sumberDari(d),
       dibangun: tgl ? tgl.slice(0, 10) : null,
-      lisensi: typeof lis === 'string' ? potong(lis, 120) : null,
+      lisensi: lis.lisensi ?? 'Syarat belum dicek',
+      izin: lis.izin,
       halaman: [...pemakai.get(rel)].sort(),
     });
   }
@@ -228,8 +231,8 @@ export function bangun() {
     daftar_tolak_diperiksa: !!tolak,
     tema: TEMA.map((t) => ({ id: t.id, ikon: t.ikon })),
     kebijakan: {
-      id: 'Katalog hanya memuat data tentang energi, proyek, kebijakan, dan lembaga. Data kontak perorangan dan akun tidak diterbitkan. Lisensi yang kosong berarti sumbernya tidak mencantumkan lisensi; ikuti ketentuan sumber asli.',
-      en: 'The catalogue covers energy, project, policy and organisation data only. Personal contact and account data are not published. An empty licence means the source states none; follow the original source terms.',
+      id: 'Katalog hanya memuat data tentang energi, proyek, kebijakan, dan lembaga. Data kontak perorangan dan akun tidak diterbitkan. Tanda perlu izin atau syarat belum dicek berarti jangan menganggap data itu bebas pakai; ikuti ketentuan sumber asli.',
+      en: 'The catalogue covers energy, project, policy and organisation data only. Personal contact and account data are not published. A permission required or terms not checked mark means the data must not be treated as free to use; follow the original source terms.',
     },
     dikecualikan,
     berkas,

@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { kodeProvinsi } from './_panen_umum.mjs';
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import { barisRinci } from '../../public/inti/agregat_proyek.js';
 import { mwProyek, proyekProvinsi } from './potret_wilayah.mjs';
 import { pasang, bacaPelengkap } from './pelengkap.mjs';
@@ -256,7 +257,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     const st = (g.pencocokan || {}).status;
     if (st !== 'dicatat' && st !== 'ragu') continue;
     const pv = provDari(g.provinsi);
-    tambahan.push({ id: g.id, nama: g.nama, tek: GEM_TEK[g.tracker] || null, status: GEM_STATUS[g.status] || 'tidak-diketahui', status_sumber: { jenis: 'gem', tanggal: rilis[g.tracker] || '', url: g.url_wiki || '' }, mw: g.kapasitas_mw ?? null, ...pv, lat: g.lat ?? null, lng: g.lon ?? null, presisi: g.akurasi === 'exact' ? 'titik_persis' : 'kabupaten', cod_rencana: null, cod_terbaru: g.tahun_mulai || null, cod_jenis: g.tahun_mulai ? (g.status === 'operating' ? 'aktual' : 'perkiraan') : null, pemilik: pemilikDari(g.pemilik, io), asal: ['gem'], url: g.url_wiki || '', gem_id: g.id, ragu_dengan: st === 'ragu' ? g.pencocokan.proyek_id : undefined });
+    tambahan.push({ id: g.id, nama: g.nama, tek: GEM_TEK[g.tracker] || null, status: GEM_STATUS[g.status] || 'tidak-diketahui', status_sumber: { jenis: 'gem', tanggal: rilis[g.tracker] || '', url: g.url_wiki || '' }, mw: g.kapasitas_mw ?? null, ...pv, lat: g.lat ?? null, lng: g.lon ?? null, presisi: g.akurasi === 'exact' ? 'titik_persis' : 'kabupaten', cod_rencana: null, cod_terbaru: g.tahun_mulai || null, cod_jenis: g.tahun_mulai ? (g.status === 'operating' ? 'aktual' : 'perkiraan') : null, pemilik: pemilikDari(g.pemilik, io), asal: ['gem'], url: g.url_wiki || '', gem_id: g.id, transitionzero: g.transitionzero, ragu_dengan: st === 'ragu' ? g.pencocokan.proyek_id : undefined });
   }
   for (const t of tambahan) {
     if (!t.tek) continue;
@@ -339,7 +340,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
       ambang_gabung: AMBANG_GABUNG, ambang_ragu: AMBANG_RAGU,
       aturan_status: 'berita terbit setelah rilis GEM > GEM > RUPTL atau proyek.json',
       aturan_telat: 'aktual - rencana bila beroperasi; perkiraan GEM - rencana bila belum; tahun data - rencana bila jadwal lewat tanpa kabar',
-      sumber: ['RUPTL PLN 2025-2034 (COD skenario RE Base)', 'Global Energy Monitor trackers (CC BY 4.0)', 'proyek.json METI (Wikipedia, Wikidata, berita)', 'proyek_peristiwa.json (judul berita)'],
+      sumber: ['RUPTL PLN 2025-2034 (COD skenario RE Base)', `Global Energy Monitor trackers (${LISENSI_GEM})`, 'proyek.json METI (Wikipedia, Wikidata, berita)', 'proyek_peristiwa.json (judul berita)'],
     },
     ringkasan: { per_tek: perTek, per_status: perStatus },
     antrean_tinjau: antrean,

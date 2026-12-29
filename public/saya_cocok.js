@@ -139,6 +139,14 @@ export function ringkasAnggota({ kta, iuran, tagihan, akademi, event, kalender =
   return out;
 }
 
+/** Tiga langkah awal anggota baru dari data akun: [kunci, selesai, tautan]. null = semua selesai, atau salah satu sumbernya gagal
+    dibaca (kta undefined, event/ikut null) sehingga status tidak dikarang. */
+export function langkahAwal({ kta, ikut, event }) {
+  if (kta === undefined || !ikut || !event) return null;
+  const l = [["kta", !!kta, "/kta"], ["ikuti", ikut.some((x) => x.jenis === "topik" || x.jenis === "provinsi"), "/topik"], ["acara", (event.saya || []).some((x) => x.status === "terdaftar"), "/kalender"]];
+  return l.every((x) => x[1]) ? null : l;
+}
+
 /** Urutan seksi /saya. Akun yang belum mengikuti apa pun melihat saran ikuti dan kabar lebih dulu; selainnya urutan biasa (saran terakhir). */
 export function urutanSeksi(belumIkut) {
   return belumIkut ? ["saran", "baru", "anggota", "ikuti", "untuk", "cocok", "koreksi", "surel"] : ["anggota", "baru", "ikuti", "untuk", "cocok", "koreksi", "surel", "saran"];

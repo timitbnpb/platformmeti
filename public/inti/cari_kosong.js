@@ -1,6 +1,6 @@
 /* Hasil kosong (B41): ejaan terdekat, sinonim, tautan ke Tanya, dan "Catat kebutuhan data" lewat rute koreksi data yang sudah ada
    (entitas "dataset", kolom kebutuhan_data: masuk antrean kurator, tanpa tabel baru). */
-import { t } from "/i18n.js";
+import { t, bahasa } from "/i18n.js";
 import { esc, ikon, api, galatTeks, pesanHtml } from "/inti/umum.js";
 import { kata, satuan, saranEjaan } from "/inti/cari_rumus.js";
 
@@ -24,7 +24,7 @@ export function kosongCari(indeks, q) {
   const el = document.createElement("div");
   el.className = "jm-cari-kosong";
   const ejaan = saranEjaan(indeks, q);
-  const lain = [...new Set(satuan(kata(q)).flatMap((u) => u.lain))].slice(0, 6);
+  const lain = [...new Set(satuan(kata(q)).flatMap((u) => u.lain))].filter((x) => bahasa() === "zh" || !/\p{Script=Han}/u.test(x)).slice(0, 6);
   const chipHtml = (label, isi) => (isi.length ? `<div class="jm-cari-contoh jm-cari-saran"><span class="jm-cari-saran-l">${esc(label)}</span>${isi.map((x) => `<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>` : "");
   el.innerHTML = `<p class="jm-cari-info">${ikon("cari2", 28)}<span>${esc(t("cari.kosong", { q }))}</span></p>
     ${chipHtml(t("cari.maksud"), ejaan ? [ejaan] : [])}${chipHtml(t("cari.sinonim"), lain)}

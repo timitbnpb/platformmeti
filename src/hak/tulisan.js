@@ -180,15 +180,3 @@ export async function tulisanKoreksi(env, akun, id, isi) {
   });
 }
 
-// Lonceng: kabar putusan untuk penulis, dan antrean kiriman untuk redaksi.
-export async function tulisanKabar(env, akun, dari) {
-  gerbang(akun);
-  return (await tanpaTabel(async () => {
-    const hasil = await env.DB.batch([
-      env.DB.prepare("SELECT 'tulisan_' || status AS jenis, COUNT(*) AS n, MAX(diubah) AS w FROM tulisan WHERE oleh = ?1 AND status IN ('terbit','perbaikan','ditolak','ditarik') AND diubah >= ?2 GROUP BY status").bind(akun.id, dari),
-      ...(TULISAN_STAF.includes(akun.peran) ? [env.DB.prepare("SELECT 'tulisan' AS jenis, COUNT(*) AS n, MAX(diubah) AS w FROM tulisan WHERE status = 'dikirim' AND oleh <> ?").bind(akun.id)] : []),
-    ]);
-    return hasil.flatMap((h) => h.results).filter((r) => r.n > 0)
-      .map((r) => ({ kunci: `${r.jenis}:${r.n}`, jenis: r.jenis, jumlah: r.n, tautan: r.jenis === "tulisan" ? "/otorisasi#redaksi" : "/media/tulis", waktu: r.w }));
-  }, true)) ?? [];
-}

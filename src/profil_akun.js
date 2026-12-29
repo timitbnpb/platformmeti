@@ -131,6 +131,14 @@ export const rute = {
     return r ? json(r, 200, PRIVAT) : NONAKTIF();
   },
 
+  // Unduh data saya (REKOMENDASI-150 91): hanya baris akun sesi, sebagai berkas JSON. 5 kali per jam.
+  "GET /api/profil/saya/unduh": async (req, env, ctx, p) => {
+    const akun = perlu(p);
+    if ((await hak.catatLaju(env, "koreksi:unduh" + akun.id)) > 5) return gagal("laju_terlampaui");
+    const r = await hak.dataSaya(env, akun);
+    return r ? json({ diunduh_pada: new Date().toISOString(), ...r }, 200, { ...PRIVAT, "content-disposition": 'attachment; filename="data-saya-meti.json"' }) : NONAKTIF();
+  },
+
   "PUT /api/profil/saya": async (req, env, ctx, p) => {
     const akun = perlu(p);
     const d = periksaProfil(await bacaBody(req, 8192));

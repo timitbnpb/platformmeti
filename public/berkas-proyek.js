@@ -10,7 +10,7 @@ import { batang } from "/grafik.js";
 import { buatD, nilaiAwal, jalankan, kepekaan, keAlamat } from "/hitung/nalar.js";
 
 const isi = document.getElementById("isi"), SIMPAN = new Map(), L = (o) => (typeof o === "string" ? o : o?.[bahasa()] || o?.id || "");
-const TAB = [["alasan", "ringkasan"], ["teknologi", "kajian"], ["biaya", "kalkulator"], ["pihak", "sambung"], ["jalan", "centang"]], DAMPAK = "dampak";
+const TAB = [["alasan", "ringkasan"], ["teknologi", "kajian"], ["biaya", "kalkulator"], ["pihak", "sambung"], ["jalan", "centang"]], DAMPAK = "dampak", PROYEK = "proyek";
 let DAFTAR = [], kini = "", tabKini = TAB[0][0];
 const ambil = (u) => { if (!SIMPAN.has(u)) SIMPAN.set(u, fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); }).catch((e) => { SIMPAN.delete(u); throw e; })); return SIMPAN.get(u); };
 const aman = (u) => (/^(https:\/\/|\/(?!\/))/.test(u || "") ? u : "");
@@ -108,6 +108,7 @@ async function tab() {
 async function berkas() {
   const w = document.getElementById("bpIsi"), k = kini;
   w.innerHTML = hantuHtml(6);
+  if (k === PROYEK) { try { const [m, d] = await Promise.all([import("/berkas-proyek_saya.js"), ambil("/data/plts_atap_hitung.json")]); if (k === kini) await m.gambarProyek(w, d.provinsi); } catch (e) { console.error(e); w.innerHTML = galatHtml("umum"); } return; }
   if (k === DAMPAK) { try { const dalamHtml = await dampakHtml(); if (k === kini) w.innerHTML = dalamHtml; } catch (e) { console.error(e); w.innerHTML = galatHtml("umum"); } return; }
   const b = DAFTAR.find((x) => x.id === k);
   w.innerHTML = `<div class="bp-kepala"><h2 id="bpJ" tabindex="-1">${esc(L(b.nama))}</h2><button type="button" class="jm-tbl" data-cetak>${ikon("pdf", 18)}<span>${esc(t("bp.cetak"))}</span></button></div><p class="kn-jawab">${esc(L(b.ringkas))}</p>
@@ -116,13 +117,13 @@ async function berkas() {
 }
 function gambar() {
   const tombolHtml = (k, ik, nama, ket) => `<li><button type="button" data-k="${esc(k)}" aria-pressed="${k === kini ? "true" : "false"}">${ikon(ik, 20)}<span><b>${esc(nama)}</b>${ket ? `<small>${esc(ket)}</small>` : ""}</span></button></li>`;
-  isi.innerHTML = `<div class="kb-tata"><ul class="kb-pilih" aria-label="${esc(t("bp.jenis"))}">${DAFTAR.map((b) => tombolHtml(b.id, b.ikon, L(b.nama))).join("")}${tombolHtml(DAMPAK, "transaksi", t("bp.dampak"), t("bp.dampak_kecil"))}</ul><div id="bpIsi" class="kb-isi"></div></div>`;
+  isi.innerHTML = `<div class="kb-tata"><ul class="kb-pilih" aria-label="${esc(t("bp.jenis"))}">${DAFTAR.map((b) => tombolHtml(b.id, b.ikon, L(b.nama))).join("")}${tombolHtml(DAMPAK, "transaksi", t("bp.dampak"), t("bp.dampak_kecil"))}${tombolHtml(PROYEK, "ubah", t("py.judul"), t("py.kecil"))}</ul><div id="bpIsi" class="kb-isi"></div></div>`;
   return berkas();
 }
-const simpanHash = () => history.replaceState(null, "", "#" + kini + (kini !== DAMPAK && tabKini !== TAB[0][0] ? "/" + tabKini : ""));
+const simpanHash = () => history.replaceState(null, "", "#" + kini + (kini !== DAMPAK && kini !== PROYEK && tabKini !== TAB[0][0] ? "/" + tabKini : ""));
 function dariHash() {
   const [k, tb] = decodeURIComponent(location.hash.slice(1)).split("/");
-  if (k !== DAMPAK && !DAFTAR.some((b) => b.id === k)) return false;
+  if (k !== DAMPAK && k !== PROYEK && !DAFTAR.some((b) => b.id === k)) return false;
   kini = k; tabKini = TAB.some(([x]) => x === tb) ? tb : TAB[0][0]; return true;
 }
 /** Cetak: kelima tab digambar berurutan, sumber dibuka, lalu tampilan semula dikembalikan. */

@@ -80,6 +80,8 @@
   .hit-samping .hit-utama>div:nth-child(n+3){display:none}
 }
 @media (max-width:599px){.hit-grafik .hit-sumbu{font-size:var(--t-h2)}}
+.hit-profil{display:grid;gap:8px;grid-column:1/-1;border:1px solid var(--line);border-radius:var(--r);padding:12px;min-width:0}
+.hit-profil input,.hit-profil textarea,.hit-profil button{max-width:100%;min-height:var(--target)}
 @media print{
   .top,.jm-kaki,.jm-kh,.hit-kepala,.hit-kepala+nav,.hit-samping,.hit-nav,.hit-aksi,#subnav{display:none!important}
   .hit-isi{display:block}

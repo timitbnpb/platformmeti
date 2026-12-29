@@ -85,7 +85,7 @@ export function bangun(proyek, organisasi, F, tanggal, terpadu) {
     // sumber tidak memuat tanggal pembatalan: tahun = tahun pencatatan sumber, tanggal dikosongkan
     const tgl = '';
     berhenti.push({ id: p.id, nama: p.nama, tek: p.teknologi || '', prov: (p.lokasi || {}).provinsi || '', mw: k ? k.mw : null, sat: k ? k.sat : '', jenis,
-      tahun: jenis === 'mundur' ? codMin(p) : Number(s.tanggal.slice(0, 4)), tanggal: tgl, cod: codMin(p), bukti: p.tingkat_bukti, dilaporkan_media: p.tingkat_bukti === 'media', sumber_url: s.url, sumber_jenis: s.jenis, status_asli: asli });
+      tahun: jenis === 'mundur' ? codMin(p) : Number(s.tanggal.slice(0, 4)), tanggal: tgl, cod: codMin(p), bukti: p.tingkat_bukti, dilaporkan_media: p.tingkat_bukti === 'media', sumber_url: s.url, sumber_jenis: s.jenis, status_asli: asli, ...(p.cek && { cek: p.cek }) });
   }
   const pt = new Map();
   for (const b of berhenti) { const g = pt.get(b.tahun) || { tahun: b.tahun, jumlah: 0, mw: 0 }; g.jumlah++; g.mw += b.mw || 0; pt.set(b.tahun, g); }

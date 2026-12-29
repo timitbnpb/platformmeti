@@ -38,9 +38,9 @@ export function yakin(b) {
 }
 
 /** Galat 503 fitur_belum_aktif tampil sebagai keadaan rapi, bukan alarm. */
-export const keadaan = (kode) => (kode === "fitur_belum_aktif"
+export const keadaan = (kode, muatUlang) => (kode === "fitur_belum_aktif"
   ? `<div class="jm-kosong" role="status">${ikon("kunci", 32)}<p><strong>${esc(t("adm.belum_aktif"))}</strong></p><p class="jm-bantu">${esc(t("adm.belum_aktif.d"))}</p></div>`
-  : galatHtml(kode));
+  : galatHtml(kode, muatUlang));
 
 export const aman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 /** waktu dari server: detik unix, angka teks, atau ISO. */

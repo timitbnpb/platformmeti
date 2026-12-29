@@ -51,4 +51,4 @@ export function panelSuara(panel) {
   muat(); periksa();
 }
 const hantuTemuanHtml = () => `<div id="svaTemuan" class="jm-kisi">${hantuHtml(3)}</div>`;
-const keadaanHtml = (k) => keadaan(k);
+const keadaanHtml = (k) => keadaan(k, true);

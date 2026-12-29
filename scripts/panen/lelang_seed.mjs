@@ -4,7 +4,14 @@
    Sumber yang gagal dibaca langsung (HTTP 403) hanya dipakai untuk fakta yang tampil di ringkasan hasil pencarian dan ditandai di catatan. */
 export const TGL_AMBIL = "2026-11-08";
 
+// Sumber hasil cek ulang 29 Desember 2026 (REKOMENDASI-150 nomor 81 dan 85).
+const CEK_TGL = "2026-12-29";
+const DE = "https://www.dunia-energi.com/";
 export const SUMBER = [
+  { id: "s-dunia-bali-ppa", judul: "Harga listrik PLTS Medco di Bali di bawah US$6 sen per kWh", penerbit: "Dunia Energi", url: DE + "harga-listrik-plts-medco-di-bali-dibawah-us6-sen-per-kwh/", terbit: "2022-03-24", tanggal_ambil: CEK_TGL },
+  { id: "s-dunia-bali-timur", judul: "Medco mulai operasikan PLTS 25 MWp di Bali Timur", penerbit: "Dunia Energi", url: DE + "medco-mulai-operasikan-plts-25mwp-di-bali-timur/", terbit: "2025-06-18", tanggal_ambil: CEK_TGL },
+  { id: "s-ruang-pspe2026", judul: "ESDM ultimatum pemenang lelang panas bumi: setor jaminan atau gugur", penerbit: "Ruang Energi", url: "https://www.ruangenergi.com/esdm-ultimatum-pemenang-lelang-panas-bumi-setor-jaminan-atau-gugur-ini-rinciannya/", terbit: "2026-01-16", tanggal_ambil: CEK_TGL },
+  { id: "s-dunia-wkp14", judul: "Pemerintah buka lelang 14 wilayah kerja panas bumi", penerbit: "Dunia Energi", url: DE + "pemerintah-buka-lelang-14-wilayah-kerja-panas-bumi-ada-gunung-argopuro-dan-ciremai/", terbit: "2026-08-20", tanggal_ambil: CEK_TGL },
   { id: "s-kontan-telaga-ranu", judul: "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera", terbit: "2026-02-18", tanggal_ambil: "2026-12-25" },
   { id: "s-kontan-giga1", judul: "PLN luncurkan Giga One PLTS 1,22 GW, catat jadwal tender dan target proyeknya", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya", terbit: "2026-05-04" },
   { id: "s-pvmag-giga1", judul: "Indonesia tenders 1.2 GW of solar", penerbit: "pv magazine", url: "https://www.pv-magazine.com/2026/05/05/indonesia-tenders-1-2-gw-of-solar/", terbit: "2026-05-05" },
@@ -45,6 +52,20 @@ const L = (teks, kode_bps = []) => ({ teks, kode_bps });
    riwayat[].tentatif=true: tanggal jadwal/target yang dikutip, bukan peristiwa yang sudah terjadi. */
 /* Hasil yang ditetapkan sesudah baris tender.json dibuat; ditimpa ke baris turunan menurut id. */
 export const HASIL_TENDER = {
+  lel_tdw_pspe_cisurupan_kertasari: {
+    tahap: "pemenang", pemenang: [{ nama: "PT Daya Mas Papandayan Geothermal", org_id: null, negara: "id" }],
+    riwayat: { tahap: "pemenang", tanggal: "2026-01-12", presisi: "hari", catatan: "Diumumkan Ditjen EBTKE sebagai calon pelaksana survei dan eksplorasi, wajib menempatkan komitmen eksplorasi.", sumber_id: "s-ruang-pspe2026" },
+    catatan: "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+  },
+  lel_tdw_pspe_kadidia: {
+    tahap: "pemenang", pemenang: [{ nama: "PT Unggul Dinamika Utama", org_id: null, negara: "id" }],
+    riwayat: { tahap: "pemenang", tanggal: "2026-01-12", presisi: "hari", catatan: "Diumumkan Ditjen EBTKE sebagai pelaksana survei dan eksplorasi di Kabupaten Sigi.", sumber_id: "s-ruang-pspe2026" },
+    catatan: "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+  },
+  lel_tdw_wkp_songgoriti: {
+    riwayat: { tahap: "pengumuman", tanggal: "2026-08-20", presisi: "hari", catatan: "Ditawarkan lagi dalam lelang 14 wilayah kerja panas bumi.", sumber_id: "s-dunia-wkp14" },
+    catatan: "Berasal dari data lelang WKP/PSPE 2025; pemenang belum diumumkan.",
+  },
   lel_tdw_wkp_telaga_ranau: {
     tahap: "pemenang", pemenang: [{ nama: "PT Ormat Geothermal Indonesia", org_id: null, negara: "id" }],
     riwayat: { tahap: "pemenang", tanggal: "2026-01-08", presisi: "hari", catatan: "Ditetapkan lewat Keputusan Menteri ESDM 8.K/EK.04/MEM.E/2026 (ditulis Telaga Ranu pada sumber).", sumber_id: "s-kontan-telaga-ranu" },
@@ -86,17 +107,20 @@ export const PUTARAN = [
     investasi_usd_juta: 129, proyek_id: ["pj_0334"], program_id: ["plts-100gw"], regulasi_id: [],
     sumber_id: "s-nse-cirata", tingkat_bukti: "media", catatan: "Pengadaan melalui pemilihan langsung berdasarkan Permen ESDM 50/2017 (PLN wajib membeli EBT lewat pemilihan langsung). Nama tujuh peserta lain tidak diumumkan. Investasi US$129 juta adalah perkiraan awal 2019; saat pendanaan tuntas (Agustus 2021) disebut US$145 juta (CNBC Indonesia)." },
 
-  { id: "lel_bali_barat_2019", nama: "PLTS Bali Barat", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 25, kapasitas_satuan: "MW", lokasi: L("Bali Barat", ["51"]), skema: "pemilihan_langsung", tahap: "pemenang", tahun: 2019,
+  { id: "lel_bali_barat_2019", nama: "PLTS Bali Barat", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 25, kapasitas_satuan: "MW", lokasi: L("Bali Barat", ["51"]), skema: "pemilihan_langsung", tahap: "ppa", tahun: 2019,
     riwayat: [
       { tahap: "pemenang", tanggal: "2019", presisi: "tahun", catatan: "PLN menyatakan sudah punya pemenang tetapi tidak membuka nama IPP; per Agustus 2020 PPA belum ditandatangani dan pemenang menyusun studi kelayakan.", sumber_id: "s-kontan-bali" },
+      { tahap: "ppa", tanggal: "2022-03-24", presisi: "hari", catatan: "Medco Power dan PLN menandatangani perjanjian jual beli listrik.", sumber_id: "s-dunia-bali-ppa" },
     ],
-    peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: 22.23, proyek_id: ["pj_0330"], program_id: [], regulasi_id: [],
-    sumber_id: "s-kontan-bali", tingkat_bukti: "media", catatan: "Skema 2017-2020 menurut IESR: pemilihan langsung berbasis kuota PLN dengan prakualifikasi DPT (Bali 2 x 25 MWp). Harga tawar tidak diumumkan." },
-  { id: "lel_bali_timur_2019", nama: "PLTS Bali Timur", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 25, kapasitas_satuan: "MW", lokasi: L("Bali Timur", ["51"]), skema: "pemilihan_langsung", tahap: "pemenang", tahun: 2019,
+    peserta_jumlah: null, peserta: [], pemenang: [], harga: { jenis: "ppa", usd_sen_kwh: 5.9248, tahun_harga: 2022, basis: "PPA 24 Maret 2022; sumber menulis US$ per kWh, dibaca sen karena disebut di bawah US$6 sen", sumber_id: "s-dunia-bali-ppa" }, investasi_usd_juta: 22.23, proyek_id: ["pj_0330"], program_id: [], regulasi_id: [],
+    sumber_id: "s-kontan-bali", tingkat_bukti: "media", catatan: "Skema 2017-2020 menurut IESR: pemilihan langsung berbasis kuota PLN dengan prakualifikasi DPT (Bali 2 x 25 MWp). Harga yang dicatat adalah harga PPA, bukan harga tawar peserta." },
+  { id: "lel_bali_timur_2019", nama: "PLTS Bali Timur", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 25, kapasitas_satuan: "MW", lokasi: L("Bali Timur", ["51"]), skema: "pemilihan_langsung", tahap: "cod", tahun: 2019,
     riwayat: [
       { tahap: "pemenang", tanggal: "2019", presisi: "tahun", catatan: "Sama dengan Bali Barat: pemenang tidak disebut, PPA belum ditandatangani per Agustus 2020.", sumber_id: "s-kontan-bali" },
+      { tahap: "ppa", tanggal: "2022-03-24", presisi: "hari", catatan: "Medco Power dan PLN menandatangani perjanjian jual beli listrik.", sumber_id: "s-dunia-bali-ppa" },
+      { tahap: "cod", tanggal: "2025-06-17", presisi: "hari", catatan: "Medco Power mengumumkan PLTS 25 MWp di Karangasem mulai operasi komersial.", sumber_id: "s-dunia-bali-timur" },
     ],
-    peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: 21.3, proyek_id: [], program_id: [], regulasi_id: [],
+    peserta_jumlah: null, peserta: [], pemenang: [], harga: { jenis: "ppa", usd_sen_kwh: 5.5922, tahun_harga: 2022, basis: "PPA 24 Maret 2022; sumber menulis US$ per kWh, dibaca sen karena disebut di bawah US$6 sen", sumber_id: "s-dunia-bali-ppa" }, investasi_usd_juta: 21.3, proyek_id: [], program_id: [], regulasi_id: [],
     sumber_id: "s-kontan-bali", tingkat_bukti: "media", catatan: "Nilai proyek sekitar US$21,3 juta menurut Kontan; bukan harga jual listrik." },
 
   { id: "lel_hijaunesia_2023", nama: "Hijaunesia 2023 (mitra investasi PLTS dan PLTB, program 1.055 MW)", kategori: "anak_usaha", penyelenggara: PLNIP, teknologi: "campuran", kapasitas_mw: 1055, kapasitas_satuan: "MW", lokasi: L("Jawa-Bali dan Aceh", []), skema: "kerja_sama_anak_usaha", tahap: "pemenang", tahun: 2023,
@@ -200,3 +224,9 @@ export const PERISTIWA = [
   { id: "ev_2025_permen5", tanggal: "2025-03", presisi: "bulan", judul: "Permen ESDM 5/2025: pedoman PJBL pembangkit EBT", teks: "Menurut Listrik Indonesia, PLN menargetkan RFP 4,1 GW pada 2025 (1,5 GW pada 2024); batas 180 hari untuk pemilihan langsung dan 90 hari untuk penunjukan langsung dikutip dari satu sumber dan perlu dicek ke teks Permen.", regulasi_id: "permen-esdm-5-2025", sumber_id: "s-listrik-permen5", tingkat_bukti: "media" },
   { id: "ev_2025_18gw", tanggal: "2025-04", presisi: "bulan", judul: "PLN: 18 GW EBT dalam proses pengadaan (86 persen dari target RUPTL 2021-2030)", teks: "Dari target 20,9 GW: beroperasi 1,6 GW, konstruksi 3,3 GW, pengadaan 8,5 GW, pendanaan 4,7 GW, perencanaan 2,8 GW.", regulasi_id: null, sumber_id: "s-cnbc-18gw", tingkat_bukti: "media" },
 ];
+
+/** Putaran yang kabarnya dicek ulang pada tanggal ini; putaran baru tidak otomatis ikut. */
+export const CEK = {
+  tanggal: CEK_TGL,
+  id: ["tdw_wkp_telaga_ranau", "tdw_pspe_cubudak_panti", "tdw_wkp_danau_ranau", "cirata_2019", "bali_barat_2019", "bali_timur_2019", "hijaunesia_2023", "hijaunesia_500", "hijaunesia_adb300", "jatigede_2025", "cirata_ii", "singkarak_2023", "saguling_2023", "tobelo_2025", "giga_mentari1", "giga_hidro_sumatra", "giga_hidro_sulbase1", "giga_hidro_sulbase2", "giga_hidro_kalbase", "giga_hidro_kalpeaker", "hidro_sulawesi_2024", "pltb_sulbagsel_2025", "plts7_pemerintah_2026", "tdw_pspe_bandar_baru_sepa", "tdw_pspe_cisurupan_kertasari", "tdw_pspe_gunung_tampomas", "tdw_pspe_jenawi", "tdw_pspe_kadidia", "tdw_pspe_tuang", "tdw_wkp_songgoriti"].map((x) => "lel_" + x),
+};

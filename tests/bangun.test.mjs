@@ -2,7 +2,7 @@
 import { test, before, after } from "node:test";
 import { runInNewContext } from "node:vm";
 import assert from "node:assert/strict";
-import { mkdtempSync, rmSync, readFileSync, existsSync, readdirSync } from "node:fs";
+import { mkdtempSync, rmSync, readFileSync, existsSync, readdirSync, cpSync, writeFileSync, realpathSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
@@ -111,21 +111,43 @@ test("hanya modul yang sudah diperiksa yang meminta ?ringkas, dan barisnya tidak
   for (const f of daftar) if (f !== "inti/tautan.js") assert.doesNotMatch(baca(f), berat, f);
 });
 
-test("regulasi.ringkas.json: baris sama, kolom berat hilang, dan hanya halaman yang tidak membaca ringkasan yang memintanya", () => {
+test("regulasi.ringkas.json: baris sama, kolom berat hilang, dan hanya halaman yang tidak membaca ringkasan yang memintanya", async () => {
   const baca = (f) => JSON.parse(readFileSync(join(dir, "data", f), "utf8")), utuh = baca("regulasi.json"), r = baca("regulasi.ringkas.json");
   assert.deepEqual(r.baris.map((o) => o.id), utuh.baris.map((o) => o.id));
   assert.deepEqual(r.baris.flatMap((o) => Object.keys(o).filter((k) => KOLOM_BERAT_REGULASI.includes(k))), []);
   const tema = readFileSync(new URL("../public/tema.js", import.meta.url), "utf8");
-  const minta = (pathname, u) => {
-    let dapat;
-    const window = { fetch: (x) => { dapat = x; } };
-    runInNewContext(tema, { window, addEventListener() {}, location: { pathname }, localStorage: { getItem: () => null }, document: { documentElement: { dataset: { v: "x" } }, head: { insertAdjacentHTML() {} } } });
-    window.fetch(u);
-    return dapat;
+  const PETA = { "/data/regulasi.json": "r1", "/data/regulasi.ringkas.json": "r2", "/data/organisasi.ringkas.json": "o1" };
+  const minta = async (pathname, u, { peta = PETA, vp = "{}" } = {}) => {
+    const semua = [], window = { fetch: async (x) => { semua.push(x); return { ok: !!peta, json: async () => peta }; } };
+    runInNewContext(tema, { window, addEventListener() {}, location: { pathname }, localStorage: { getItem: () => null, removeItem() {} }, document: { documentElement: { dataset: { v: "x", vp } }, head: { insertAdjacentHTML() {} } } });
+    await window.fetch(u);
+    return semua;
   };
-  for (const p of ["/regulasi", "/transisi-pltu", "/direktori", "/admin", "/isi-data"]) assert.equal(minta(p, "/data/regulasi.json"), "/data/regulasi.json?v=x", p);
-  for (const p of ["/", "/proyek", "/p/pj_1", "/direktori-anggota"]) assert.equal(minta(p, "/data/regulasi.json"), "/data/regulasi.ringkas.json?v=x", p);
-  assert.equal(minta("/proyek", "/data/organisasi.json?ringkas"), "/data/organisasi.ringkas.json?v=x");
+  const akhir = async (...a) => (await minta(...a)).at(-1);
+  for (const p of ["/regulasi", "/transisi-pltu", "/direktori", "/admin", "/isi-data"]) assert.equal(await akhir(p, "/data/regulasi.json"), "/data/regulasi.json?v=r1", p);
+  for (const p of ["/", "/proyek", "/p/pj_1", "/direktori-anggota"]) assert.equal(await akhir(p, "/data/regulasi.json"), "/data/regulasi.ringkas.json?v=r2", p);
+  assert.deepEqual(await minta("/proyek", "/data/organisasi.json?ringkas"), ["/data/versi.json?v=x", "/data/organisasi.ringkas.json?v=o1"]);
+  // berkas publik memakai sidik yang ditanam (tanpa mengambil peta); di luar peta atau peta gagal = tanpa sidik; alamat lain tidak disentuh
+  assert.deepEqual(await minta("/", "/data/beranda.json", { vp: '{"/data/beranda.json":"b1"}' }), ["/data/beranda.json?v=b1"]);
+  assert.equal(await akhir("/", "/data/baru.json"), "/data/baru.json");
+  assert.equal(await akhir("/", "/data/organisasi.ringkas.json", { peta: null }), "/data/organisasi.ringkas.json");
+  assert.deepEqual(await minta("/", "/api/saya"), ["/api/saya"]);
+});
+
+test("versi data per berkas: mengubah satu berkas hanya mengubah sidik berkas itu", async () => {
+  const sumber = realpathSync(mkdtempSync(join(tmpdir(), "meti-sumber-"))), tujuan = realpathSync(mkdtempSync(join(tmpdir(), "meti-bangun2-")));
+  try {
+    cpSync("public", sumber, { recursive: true });
+    const f = join(sumber, "data/beranda.json");
+    writeFileSync(f, readFileSync(f, "utf8") + "\n");
+    await bangun({ sumber, tujuan, diam: true });
+    const peta = (d) => JSON.parse(readFileSync(join(d, "data/versi.json"), "utf8")), lama = peta(dir), baru = peta(tujuan);
+    assert.deepEqual(Object.keys(baru), Object.keys(lama));
+    assert.ok(Object.keys(lama).length > 1000);
+    assert.deepEqual(Object.keys(baru).filter((k) => baru[k] !== lama[k]), ["/data/beranda.json"]);
+    assert.match(readFileSync(join(tujuan, "index.html"), "utf8"), new RegExp(`data-vp="[^"]*${baru["/data/beranda.json"]}`));
+    for (const v of Object.values(baru)) assert.match(v, /^[0-9a-f]{10}$/); // bentuk yang diterima src/worker.js
+  } finally { rmSync(sumber, { recursive: true, force: true }); rmSync(tujuan, { recursive: true, force: true }); }
 });
 
 test("penanda pelepas tinggi cadangan di <html> tidak dipakai gaya lain", () => {

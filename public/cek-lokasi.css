@@ -21,6 +21,14 @@
 .cl-form .cl-bantu{grid-column:1/-1;color:var(--bad)}
 .cl-form .cl-bantu[hidden]{display:none}
 
+.cl-tek{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:16px}
+.cl-lap table{width:100%;margin-top:12px;border-collapse:collapse;font:400 var(--t-label)/var(--lh-rapat) var(--font)}
+.cl-lap th,.cl-lap td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+@media screen{.cl-lap{max-height:320px;overflow:auto}}
+.cl-lap th:nth-child(1){width:14%}.cl-lap th:nth-child(2){width:20%}.cl-lap th:nth-child(3){width:30%}
+/* cetak laporan: kira-kira dua halaman A4; bilah tab (display:grid!important di jm.css) ikut disembunyikan */
+@media print{.cl-lap table{table-layout:fixed}.cl-lap th,.cl-lap td{padding:1px 4px;line-height:1.25}body:has(.jm-cetak-aktif){padding:0;min-height:0}#clLaporan.jm-cetak-aktif{break-inside:auto;padding:0;margin:0}body:has(.jm-cetak-aktif) .jm-cetak-sembunyi.jm-cetak-sembunyi.jm-cetak-sembunyi{display:none!important}}
+
 /* peta */
 .cl-peta{position:relative;height:max(420px,56vh);margin-bottom:12px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);overflow:clip}
 .cl-kanvas{position:absolute;inset:0;width:100%;height:100%}

@@ -3,6 +3,8 @@
 export const norm = (s) => String(s ?? "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").normalize("NFC").replace(/\p{Script=Han}+/gu, " $& ").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
 /* Mandarin tanpa spasi: kata Han cocok sebagai potongan di dalam kata, bukan hanya awalan. */
 const HAN = /\p{Script=Han}/u;
+/* layak disimpan di riwayat: satu huruf Han sudah satu kata, Latin butuh dua */
+export const layakRiwayat = (q) => norm(q).length >= (HAN.test(q) ? 1 : 2);
 export const awalanCocok = (n, k) => n.startsWith(k) || (HAN.test(k) && n.includes(k));
 
 /* singkatan -> frasa panjang (dua arah: "surya" menemukan PLTS, "plts" menemukan "pembangkit listrik tenaga surya") */
@@ -22,20 +24,31 @@ export const kata = (s) => norm(s).split(" ").filter(Boolean);
 
 /* sinonim energi dua arah (B38): tiap anggota menemukan anggota lain, sebagai frasa utuh */
 export const SINONIM = [
-  ["plts", "surya", "panel surya", "solar panel", "solar", "fotovoltaik", "photovoltaic"],
-  ["pltb", "angin", "bayu", "wind"],
-  ["pltp", "panas bumi", "geothermal", "geotermal"],
-  ["plta", "hidro", "tenaga air", "pltm", "pltmh"],
-  ["ebt", "energi terbarukan", "renewable"],
-  ["baterai", "penyimpanan", "bess", "battery"],
-  ["cpo", "biodiesel", "minyak sawit"],
+  ["plts", "surya", "panel surya", "solar panel", "solar", "fotovoltaik", "photovoltaic", "光伏", "太阳能", "光伏电站", "太阳能电站"],
+  ["pltb", "angin", "bayu", "wind", "风电", "风能", "风力发电"],
+  ["pltp", "panas bumi", "geothermal", "geotermal", "地热", "地热能", "地热发电"],
+  ["plta", "hidro", "tenaga air", "pltm", "pltmh", "水电", "水力发电", "水电站"],
+  ["ebt", "energi terbarukan", "renewable", "可再生能源"],
+  ["baterai", "penyimpanan", "bess", "battery", "储能", "电池"],
+  ["cpo", "biodiesel", "minyak sawit", "生物柴油", "棕榈油"],
   ["cod", "beroperasi"],
-  ["pltsa", "sampah energi", "waste to energy", "wte"],
-  ["nuklir", "pltn"],
-  ["hidrogen", "hydrogen"],
-  ["ev", "kendaraan listrik", "mobil listrik"],
-  ["bioenergi", "biomassa"],
-  ["pltu", "batubara", "batu bara"],
+  ["pltsa", "sampah energi", "waste to energy", "wte", "垃圾发电", "垃圾焚烧发电"],
+  ["nuklir", "pltn", "核电", "核能"],
+  ["hidrogen", "hydrogen", "氢能", "氢"],
+  ["ev", "kendaraan listrik", "mobil listrik", "电动汽车", "电动车"],
+  ["bioenergi", "biomassa", "生物质", "生物质能", "生物能源"],
+  ["pltu", "batubara", "batu bara", "煤电", "煤炭"],
+  /* provinsi: nama Mandarin (dari data/nama_zh.json, dengan dan tanpa 省) menemukan nama Indonesia */
+  ["aceh", "亚齐", "亚齐省"], ["sumatera utara", "北苏门答腊", "北苏门答腊省"], ["sumatera barat", "西苏门答腊", "西苏门答腊省"], ["riau", "廖内", "廖内省"],
+  ["jambi", "占碑", "占碑省"], ["sumatera selatan", "南苏门答腊", "南苏门答腊省"], ["bengkulu", "明古鲁", "明古鲁省"], ["lampung", "楠榜", "楠榜省"],
+  ["kepulauan bangka belitung", "邦加-勿里洞群岛", "邦加-勿里洞群岛省"], ["kepulauan riau", "廖内群岛", "廖内群岛省"], ["jakarta", "雅加达"], ["jawa barat", "西爪哇", "西爪哇省"],
+  ["jawa tengah", "中爪哇", "中爪哇省"], ["yogyakarta", "日惹", "日惹特区"], ["jawa timur", "东爪哇", "东爪哇省"], ["banten", "万丹", "万丹省"],
+  ["bali", "巴厘", "巴厘省"], ["nusa tenggara barat", "西努沙登加拉", "西努沙登加拉省"], ["nusa tenggara timur", "东努沙登加拉", "东努沙登加拉省"], ["kalimantan barat", "西加里曼丹", "西加里曼丹省"],
+  ["kalimantan tengah", "中加里曼丹", "中加里曼丹省"], ["kalimantan selatan", "南加里曼丹", "南加里曼丹省"], ["kalimantan timur", "东加里曼丹", "东加里曼丹省"], ["kalimantan utara", "北加里曼丹", "北加里曼丹省"],
+  ["sulawesi utara", "北苏拉威西", "北苏拉威西省"], ["sulawesi tengah", "中苏拉威西", "中苏拉威西省"], ["sulawesi selatan", "南苏拉威西", "南苏拉威西省"], ["sulawesi tenggara", "东南苏拉威西", "东南苏拉威西省"],
+  ["gorontalo", "哥伦打洛", "哥伦打洛省"], ["sulawesi barat", "西苏拉威西", "西苏拉威西省"], ["maluku", "马鲁古", "马鲁古省"], ["maluku utara", "北马鲁古", "北马鲁古省"],
+  ["papua", "巴布亚", "巴布亚省"], ["papua barat", "西巴布亚", "西巴布亚省"], ["papua selatan", "南巴布亚", "南巴布亚省"], ["papua tengah", "中巴布亚", "中巴布亚省"],
+  ["papua pegunungan", "山地巴布亚", "山地巴布亚省"], ["papua barat daya", "西南巴布亚", "西南巴布亚省"],
 ];
 /* "solar" sebagai bahan bakar bukan surya */
 const BBM = new Set(["subsidi", "nonsubsidi", "bbm", "minyak", "bersubsidi"]);

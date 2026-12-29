@@ -29,7 +29,7 @@ export function panelHalaman(wadah) {
       S.d = await api("/api/admin/halaman?status=" + encodeURIComponent(S.status) + "&hal=" + Number(S.hal));
       await Promise.all(S.d.baris.map(async (r) => { r.nama = await namaLembaga(r.jenis, r.ref); }));
     }
-    catch (e) { el.innerHTML = keadaan(e.kode || "umum"); $("haHal").innerHTML = ""; return; }
+    catch (e) { el.innerHTML = keadaan(e.kode || "umum", true); $("haHal").innerHTML = ""; return; }
     nanti(() => {
       el.innerHTML = S.d.baris.length ? `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${KOLOM.map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${S.d.baris.map((r) => `<tr>
         <td data-l="${esc(t("hl.a.halaman"))}"><a href="${esc(lihatUrl(r))}">${esc(r.nama)}</a><small>${esc(t("hl.a.j." + r.jenis))}</small>${r.catatan ? `<small>${esc(r.catatan)}</small>` : ""}</td>
@@ -43,7 +43,7 @@ export function panelHalaman(wadah) {
   async function buka(id) {
     dlg.innerHTML = hantuHtml(5); dlg.showModal();
     let d;
-    try { d = await api("/api/admin/halaman/" + Number(id)); } catch (e) { dlg.innerHTML = keadaan(e.kode || "umum") + `<button type="button" class="jm-tbl" data-tutup>${esc(t("hl.a.tutup"))}</button>`; return; }
+    try { d = await api("/api/admin/halaman/" + Number(id)); } catch (e) { dlg.innerHTML = keadaan(e.kode || "umum", true) + `<button type="button" class="jm-tbl" data-tutup>${esc(t("hl.a.tutup"))}</button>`; return; }
     d.nama = await namaLembaga(d.jenis, d.ref);
     S.pilih = d;
     const terbit = S.status === "terbit";

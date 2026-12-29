@@ -11,7 +11,7 @@ import { ikonTek } from "/inti/ikon_tek.js";
 import { BATAS_ID } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { batang } from "/grafik.js";
-import { TEK, BOBOT_SEMUA, BOBOT_TEK, skorTek, komponen, skor as hitungSkor, tingkatSkor, gabungTitik, buktiKomponen } from "/radar_rumus.js";
+import { TEK, BOBOT_SEMUA, BOBOT_TEK, skorTek, komponen, skor as hitungSkor, tingkatSkor, gabungTitik, buktiKomponen, tautanKab } from "/radar_rumus.js";
 import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
@@ -161,6 +161,10 @@ function tabel() {
 }
 
 /* ---------- rincian satu kabupaten (dialog) ---------- */
+function tautanKabHtml(b) {
+  const x = tautanKab(b, S.tek), tb = (href, ik, teks) => `<a class="jm-tbl jm-tbl-utama" href="${esc(href)}">${ikon(ik, 16)}<span>${esc(teks)}</span></a>`;
+  return (x.periksa ? tb(x.periksa, "sasaran", t("rd2.periksa")) : "") + x.hitung.map((h) => tb(h.href, "kalkulator", t("rd2.hitung_tek", { tek: labTek(h.tek) }))).join("");
+}
 const NILAI_FMT = { angin: (v) => `${N(v, 1)} m/s`, pvout: (v) => `${N(v)} kWh/kWp`, celah: (v) => `${N(v)} MW`, bpp: (v) => `Rp${N(v)}/kWh`, harga: (v) => `F ${N(v, 2)}`, akses: (v) => `${N(v, 1)}%`, pasar: (v) => `${N(v)} MW`, amdal: (v) => N(v), perda: (v) => N(v) };
 function rincian(kode) {
   const b = D.baris.find((x) => x.kode === kode); if (!b) return;
@@ -178,6 +182,7 @@ function rincian(kode) {
     <ul class="rd2-komp">${ada.map((id) => `<li><span class="jm-pil jm-pil-${tkt(id) === "kab" ? "ok" : "est"}">${esc(t("rd2.tingkat." + tkt(id)))}</span><b>${esc(t("rd2.k." + id))}</b><span>${esc(nilai(id))}</span><small>${esc(t("rd2.bobot", { w: N(hasil.bobot[id] * 100, 0) }))}</small></li>`).join("")}</ul>
     ${tanpa.length ? `<p class="jm-bantu">${ikon("peringatan", 14)} ${esc(t("rd2.dikeluarkan", { daftar: tanpa.map((id) => t("rd2.k." + id)).join(", ") }))}</p>` : ""}
     <p class="jm-bantu">${esc(tt(b.kab ? "wil.radar.dasar_pk" : "wil.radar.dasar_p"))}</p>
+    <div class="jm-aksi">${tautanKabHtml(b)}</div>
     <p><a class="jm-tbl" href="/wilayah?kab=${encodeURIComponent(b.kode)}">${ikon("tautan", 16)}<span>${esc(t("rd2.profil", { nama: b.nama }))}</span></a></p>`;
   dlg.showModal();
 }
@@ -240,7 +245,7 @@ export async function mulai(data) {
   const [, T, G] = await Promise.all([muatTeks("wilayah"), ambil("/data/radar_titik.json"), ambil("/geo/kabupaten_jalur.json")]);
   isi = $("rdKabIsi"); D = T ? gabungTitik(data, T) : data;
   GEO = G;
-  if (!GEO || !T) { isi.innerHTML = galatHtml("layanan"); return; }
+  if (!GEO || !T) { isi.innerHTML = galatHtml("layanan", true); return; }
   if (!terpasang) { terpasang = true; pasang(); }
   semua();
 }

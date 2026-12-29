@@ -274,7 +274,7 @@ isi.addEventListener("click", (e) => {
 isi.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.id === "balik") { e.preventDefault(); balik(); } });
 document.addEventListener("jm:bahasa", () => nanti(tampil));
 
-if (!saya.masuk) location.replace("/masuk?ke=" + encodeURIComponent("/kta"));
+if (!saya.masuk) location.replace("/masuk?ke=" + encodeURIComponent("/kta" + location.hash));
 else {
   muat(); import("/iuran_ingat.js").then((m) => m.pasangIngatIuran(document.getElementById("ingatIuran")));
   // tagihan iuran, status hak suara, dan mitra diskon (SURAT-ANGGOTA-UNIT.md §4): tidak bergantung pada keadaan kartu

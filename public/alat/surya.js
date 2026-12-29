@@ -28,14 +28,15 @@ const catatanKuota = (D, kode) => {
 };
 /* B01 memakai rumus /hitung PLTS atap rumah, jadi isian yang sama memberi hasil yang sama */
 function atapRumah(v, D) {
-  if (!(lengkap(v) && v.tagihan > 0 && v.luas > 0 && v.siang > 0)) return null;
+  if (!(lengkap(v) && v.tagihan > 0 && v.luas > 0)) return null;
   const data = { potensi_atlas: D.potensi_atlas, plts_atap: D.plts_atap }, Dh = buatD(data, D.hitung_asumsi);
-  const isi = { prov: v.prov, tagihan: v.tagihan, daya: v.daya, luas: v.luas, tarif: golRumah(D, v.gol).tarif_idr_per_kwh, harga_kwp: v.harga, porsi: v.porsi, siang: v.siang };
+  const isi = { prov: v.prov, tagihan: v.tagihan, daya: v.daya, luas: v.luas, tarif: golRumah(D, v.gol).tarif_idr_per_kwh, harga_kwp: v.harga, porsi: v.porsi, siang: v.siang, prabayar: v.bayar === "pra", ppj: v.ppj };
   const { m } = nilaiAwal(ATAP_RUMAH, Dh, isi), r = ATAP_RUMAH.hitung(m, Dh);
   if (r.tolak.length) return null;
   const kwp = r.utama[1].nilai, pakai = r.grafik[0].seri[0].y[0];
+  const min = r.peringatan.find((p) => p.kunci === "ingat.minimum");
   return {
-    penghematanTahun: r.utama[0].nilai * 12, kwp, luasM2: kwp * Dh.asumsi("plts_luas_per_kwp").nilai, produksiKwhTahun: r.produksi.tahunan_kwh,
+    rekeningMinimumBulan: min?.nilai.rp ?? 0, penghematanTahun: r.utama[0].nilai * 12, kwp, luasM2: kwp * Dh.asumsi("plts_luas_per_kwp").nilai, produksiKwhTahun: r.produksi.tahunan_kwh,
     pakaiSendiriKwhTahun: pakai, capex: r.capex.total, omTahun: r.opex.total, penghematanBersihTahun: r.utama[0].nilai * 12 - r.opex.total,
     balikModalTahun: r.ukuran.balik, melebihiDaya: kwp * 1000 > v.daya, terbatasAtap: r.peringatan.some((p) => p.kunci === "ingat.atap"),
   };
@@ -43,17 +44,20 @@ function atapRumah(v, D) {
 /* asumsi plts_atap_hitung dengan dua nilai yang boleh diubah pengguna */
 const asumsiUbah = (D, kel, v) => {
   const a = D.plts_atap_hitung.asumsi;
-  return { ...a, [kel]: { ...a[kel], harga_per_kwp_idr: v.harga, pakai_sendiri_persen: v.porsi } };
+  return { ...a, [kel]: { ...a[kel], harga_per_kwp_idr: v.harga, pakai_sendiri_persen: v.porsi, porsi_siang_persen: v.siang } };
 };
 const medanAsumsi = (D, kel) => {
   const a = D.plts_atap_hitung.asumsi[kel], tahun = D.plts_atap_hitung.dibangun_pada.slice(0, 4);
   return [
     { k: "harga", nilai: a.harga_per_kwp_idr.nilai, sat: "rp_kwp", asal: { ...HIP, tahun } },
     { k: "porsi", nilai: a.pakai_sendiri_persen.nilai, sat: "persen", maks: 100, asal: { ...HIP, tahun } },
+    { k: "siang", nilai: a.porsi_siang_persen.nilai, sat: "persen", maks: 100, asal: { ...HIP, tahun } },
+    { k: "bayar", nilai: "pasca", opsi: ["pasca", "pra"].map((x) => ({ v: x, k: "bayar_" + x })) },
+    { k: "ppj", nilai: 0, sat: "persen", maks: 20 },
   ];
 };
 /* isian kosong atau negatif bukan 0: tanpa biaya, porsi pakai, dan daya tersambung tidak ada hasil */
-const lengkap = (v) => v.harga > 0 && v.porsi > 0 && v.daya > 0;
+const lengkap = (v) => v.harga > 0 && v.porsi > 0 && v.siang > 0 && v.daya > 0 && v.ppj != null;
 function hasilPlts(r, tagihan, catatan = []) {
   if (!r) return null;
   const sesudah = Math.max(0, tagihan - r.penghematanTahun / 12);
@@ -63,6 +67,7 @@ function hasilPlts(r, tagihan, catatan = []) {
       ["kwp", r.kwp, "kwp", 1], ["luas", r.luasM2, "m2", 0], ["produksi", r.produksiKwhTahun, "kwh_tahun", 0],
       ["pakai_sendiri", r.pakaiSendiriKwhTahun, "kwh_tahun", 0], ["capex", r.capex, "rp"], ["om", r.omTahun, "rp_tahun"],
       ["hemat_bersih", r.penghematanBersihTahun, "rp_tahun"], ["balik", r.balikModalTahun, "tahun", 1],
+      ["tagihan_sesudah", sesudah, "rp_bulan"], ...(r.rekeningMinimumBulan ? [["rek_minimum", r.rekeningMinimumBulan, "rp_bulan"]] : []),
     ],
     batang: { judul: "tagihan_bulan", sat: "rp", baris: [["sebelum", tagihan], ["sesudah", sesudah]] },
     catatan: [...catatan, r.melebihiDaya && ["lewat_daya"], r.terbatasAtap && ["dibatasi_atap"], r.balikModalTahun == null && ["tak_balik"]].filter(Boolean),
@@ -77,7 +82,6 @@ export const ALAT_SURYA = [
       { k: "tagihan", nilai: 1500000, sat: "rp_bulan" },
       { k: "daya", nilai: dayaGol(golRumah(D, v?.gol)), sat: "va", ikut: "gol" },
       prov(D), { k: "luas", nilai: contohAtap("luas"), sat: "m2" }, ...medanAsumsi(D, "rumah"),
-      { k: "siang", nilai: D.plts_atap_hitung.asumsi.rumah.porsi_siang_persen.nilai, sat: "persen", maks: 100, asal: { ...HIP, tahun: D.plts_atap_hitung.dibangun_pada.slice(0, 4) } },
     ],
     hitung: (v, D) => hasilPlts(atapRumah(v, D), v.tagihan, [["seperti_hitung"], catatanKuota(D, v.prov)]),
     sumber: (D) => [{ k: "tarif_esdm", tahun: 2026, url: tarifRumah(D)[0].sumber_url }, ...SUMBER_PLTS(D)],
@@ -96,7 +100,7 @@ export const ALAT_SURYA = [
     },
     hitung: (v, D) => hasilPlts(lengkap(v) && v.luas > 0 && hitungPltsAtap({
       tarif: v.tarif, luas: v.luas, tagihan: v.tagihan, pvout: pvout(D, v.prov), asumsi: asumsiUbah(D, "industri", v), kelompok: "industri",
-      daya: v.daya * 1000,
+      daya: v.daya * 1000, minimum: v.bayar !== "pra", ppj: v.ppj,
     }), v.tagihan, [catatanKuota(D, v.prov)]),
     sumber: SUMBER_PLTS,
   },

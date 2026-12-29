@@ -1,13 +1,14 @@
 /* /panduan-proyek: tahap, cara membuat, studi kelayakan, FEPCOM dan tim, konsorsium, dan istilah proyek energi terbarukan.
    Energi terpilih (?energi=) berlaku untuk semua tab. Data /data/panduan_proyek/ dipecah scripts/pipa/panduan_proyek.mjs:
    hanya ringkas + energi terpilih diunduh di awal; tiap tab mengunduh berkasnya saat dibuka. */
-import { t, angka, tanggal } from "/i18n.js";
+import { t, angka, tanggal, bahasa, bahasaData } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { esc, ikon, nanti, galatHtml } from "/inti/umum.js";
 import { estPil, hipPil } from "/inti/bukti.js";
 import { muatCentang, simpanCentang, hitungCentang } from "/inti/centang.js";
 import { cariHtml } from "/inti/komponen.js";
+import { hitungPanduan } from "/inti/panduan_taut.js";
 import { L, ada, nf, rujukHtml, buktiPilHtml, bolaHtml } from "/kajian_program_alat.js";
 
 const $ = (id) => document.getElementById(id);
@@ -52,6 +53,27 @@ const hitungCekTeks = (grup) => { const semua = [...document.querySelectorAll(`[
 const cekRingkasHtml = (grup) => `<p class="jm-bantu" role="status" data-hitung="${esc(grup)}"></p>`;
 const tulisHitung = () => { for (const el of document.querySelectorAll("[data-hitung]")) el.textContent = hitungCekTeks(el.dataset.hitung); };
 
+/* ---------- hitung dan unduh ---------- */
+const unduhHtml = () => `<p><button type="button" class="jm-tbl" data-unduh-rencana>${ikon("csv", 16)}<span>${esc(t("pp.csv.unduh", { nama: L(R.energi[energi].nama) }))}</span></button></p>`;
+async function unduhRencana() {
+  const [studi, konsorsium, D, { barisRencana }, { keCsv }, { unduhBlob }] = await Promise.all([muat("studi"), muat("konsorsium"), muat("energi/" + energi), import("/inti/panduan_rencana.js"), import("/inti/tabel_data.js"), import("/inti/aksi_ex.js")]);
+  const rows = barisRencana({ studi, konsorsium, energi: D, skala, centang: { studi: muatCentang("pp-studi"), kons: muatCentang("pp-kons") }, L, t });
+  unduhBlob(new Blob([keCsv(rows, bahasa())], { type: "text/csv;charset=utf-8" }), `meti-rencana-kerja-${energi}.csv`);
+}
+/* tombol hitung: nama alat dari kamus /hitung (_umum.json), berkas proyek dari indeksnya */
+let namaHitung = null;
+async function taruhHitung(e) {
+  const x = hitungPanduan(e), ambil = (u) => fetch(u, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  namaHitung ??= Promise.all([ambil("/data/hitung/_umum.json"), ambil("/data/berkas_proyek/indeks.json")]);
+  const [umum, berkas] = await namaHitung, el = $("ppHitung");
+  if (!el || e !== energi) return;
+  if (!x.alat.length && !x.berkas.length) { el.innerHTML = `<p class="jm-bantu">${esc(t("pp.hitung_kosong"))}</p>`; return; }
+  const nama = umum?.[bahasaData()] ?? umum?.id ?? {};
+  const taut = (href, ik, teks) => `<a class="jm-tbl" href="${esc(href)}">${ikon(ik, 16)}<span>${esc(teks)}</span></a>`;
+  el.innerHTML = x.alat.map((id) => taut("/hitung#" + id, "kalkulator", nama[["alat", id, "nama"].join(".")] ?? id)).join("")
+    + x.berkas.map((id) => { const b = berkas?.baris.find((y) => y.id === id); return b ? taut("/berkas-proyek#" + id, "daftar2", t("pp.berkas", { nama: L(b.nama) })) : ""; }).join("");
+}
+
 /* ---------- kartu karakter dan perbandingan ---------- */
 function kartu(D) {
   const e = R.energi[energi], k = e.karakter, cocok = e.cocok.filter((c) => c.tingkat === "cocok").map((c) => t("pp.peran." + c.peran).toLowerCase());
@@ -62,10 +84,11 @@ function kartu(D) {
   const cakupanHtml = () => angkaUtama.filter(([x]) => k[x] && ada(k[x].tipikal)).map(([x, label]) => butirHtml(t(label), esc(L(k[x].cakupan)))).join("");
   /* di ponsel angka dilipat supaya enam tab tampak di layar pertama */
   const ringkasHtml = (isiHtml) => (matchMedia("(max-width: 700px)").matches ? `<details><summary>${esc(t("pp.angka_utama"))}</summary>${sisipHtml(isiHtml)}</details>` : sisipHtml(isiHtml));
-  $("ppKartu").innerHTML = `<h2>${esc(L(e.nama))} ${pilHtml(t("pp.atur." + ATUR[k.bisa_diatur]), "ok")}</h2><p class="pp-jawab">${esc(jawab)}</p>
+  $("ppKartu").innerHTML = `<h2>${esc(L(e.nama))} ${pilHtml(t("pp.atur." + ATUR[k.bisa_diatur]), "ok")}</h2><p class="pp-jawab">${esc(jawab)}</p><div class="jm-aksi" id="ppHitung"></div>
     ${ringkasHtml(`<div class="pp-kisi pp-angka">${angkaUtama.map(([x, label]) => angkaKarakterHtml(k[x], t(label), R.sumber)).join("")}</div>`)}
     ${lipatHtml(esc(t("pp.rinci")), `<p>${esc(L(k.tanda))}</p><dl>${cakupanHtml()}${["pola_harian", "pola_musim", "bantu_jaringan", "ukuran_umum", "lokasi"].map((x) => butirHtml(t("pp.k." + x), esc(L(k[x])))).join("")}</dl><h3>${esc(t("pp.cocok"))}</h3><ul>${D.cocok.map((c) => `<li><b>${esc(t("pp.peran." + c.peran))}</b> ${pilHtml(t("pp.tingkat." + c.tingkat), c.tingkat === "cocok" ? "ok" : c.tingkat === "kurang" ? "mati" : "warn")} ${esc(L(c.alasan))} ${esc(L(c.batas))} ${tandaHtml(c.bukti)} ${rujukHtml(c.sumber, D.sumber)}</li>`).join("")}</ul>`)}
     <details><summary>${esc(t("pp.banding"))}</summary>${bandingHtml()}</details>${diperiksaHtml(R)}`;
+  taruhHitung(energi);
 }
 
 /* ---------- tab 1: tahap dan waktu ---------- */
@@ -116,7 +139,7 @@ async function tabStudi(el) {
   const komponenHtml = (k) => lipatHtml(esc(L(k.nama)), `<p>${esc(L(k.pertanyaan))}</p><dl>${butirHtml(t("pp.data"), daftarHtml(k.data))}${butirHtml(t("pp.dokumen"), daftarHtml(k.dokumen))}${butirHtml(t("pp.siapa"), daftarHtml(k.pelaksana))}${butirHtml(t("pp.tolok"), k.tolok_ukur?.length ? daftarHtml(k.tolok_ukur, (x) => `${esc(L(x.teks))} ${tandaHtml(x.bukti)} ${rujukHtml(x.sumber, D.sumber)}`) : belumHtml(L(k.tolok_ukur_alasan)))}${k.khas?.[energi] ? butirHtml(t("pp.khas", { nama: L(R.energi[energi].nama) }), nyatakanHtml(k.khas[energi], D.sumber)) : ""}${butirHtml(t("pp.salah"), daftarHtml(k.kesalahan_umum?.butir) + tandaHtml(k.kesalahan_umum?.bukti))}</dl>
     <h3>${esc(t("pp.periksa"))}</h3>${k.daftar_periksa.map((x) => cekHtml("pp-studi", set, x.id, L(x))).join("")}`);
   el.innerHTML = `<h2>${esc(t("pp.j.beda"))}</h2><p>${esc(L(D.beda.catatan))}</p><div class="pp-kisi">${D.beda.butir.map((b) => `<div class="pp-butir"><h3>${esc(L(b.nama))}</h3><p>${esc(L(b.tujuan))}</p><p class="jm-bantu">${esc(L(b.ketelitian))}</p><p>${esc(L(b.hasil))} ${rujukHtml(b.sumber, D.sumber)}</p></div>`).join("")}</div>
-    <h2>${esc(t("pp.j.komponen", { n: angka(D.komponen.length) }))}</h2>${cekRingkasHtml("pp-studi")}${D.komponen.map((k) => komponenHtml(k)).join("")}${diperiksaHtml(D)}`;
+    <h2>${esc(t("pp.j.komponen", { n: angka(D.komponen.length) }))}</h2>${unduhHtml()}${cekRingkasHtml("pp-studi")}${D.komponen.map((k) => komponenHtml(k)).join("")}${diperiksaHtml(D)}`;
   tulisHitung();
 }
 
@@ -161,7 +184,7 @@ async function tabKonsorsium(el) {
     <h3>${esc(t("pp.psel1"))}</h3><div class="pp-kisi">${[...ps.tahap_1, ...ps.jalur_lama].map((x) => psHtml(x)).join("")}</div>
     <h3>${esc(t("pp.psel2"))}</h3><p>${esc(L(ps.tahap_2.status))} ${rujukHtml(ps.tahap_2.sumber, S)}</p><ul>${ps.tahap_2.daftar.map((x) => `<li><b>${esc(x.lokasi)}</b>: ${esc(x.konsorsium)}${x.nama_dalam_kurung ? " (" + esc(x.nama_dalam_kurung) + ")" : ""}${x.catatan ? ". " + esc(L(x.catatan)) : ""} ${proyekHtml(x.proyek_id)}</li>`).join("")}</ul>
     <h2>${esc(t("pp.j.kasus"))}</h2><div class="pp-kisi">${D.kasus.map((k) => `<div class="pp-butir"><h3>${esc(k.judul)}</h3>${pihakHtml(k.siapa)}<p>${esc(L(k.sampai))} ${rujukHtml(k.sumber, S)}</p><p><b>${esc(t("pp.pelajaran"))}</b> ${esc(L(k.pelajaran))} ${tandaHtml(k.pelajaran.status)}</p></div>`).join("")}</div>
-    <h2>${esc(t("pp.periksa"))}</h2>${cekRingkasHtml("pp-kons")}${D.daftar_periksa.map((x) => cekHtml("pp-kons", set, x.id, L(x))).join("")}${diperiksaHtml(D)}`;
+    <h2>${esc(t("pp.periksa"))}</h2>${unduhHtml()}${cekRingkasHtml("pp-kons")}${D.daftar_periksa.map((x) => cekHtml("pp-kons", set, x.id, L(x))).join("")}${diperiksaHtml(D)}`;
   tulisHitung();
 }
 
@@ -202,6 +225,7 @@ try {
   await gambarKartu();
   tab = tabHalaman("ppTab", { label: "pp.tab", tab: TAB.map(([k, ik], i) => ({ k, ikon: ik, teks: "pp.tab." + k, panel: "ppP" + (i + 1), muat: () => isi(k, i) })) });
   document.querySelector("main").addEventListener("click", (e) => {
+    if (e.target.closest("[data-unduh-rencana]")) { unduhRencana().catch(() => import("/inti/aksi_ex.js").then((m) => m.kabar(t("galat.umum")))); return; }
     const b = e.target.closest("[data-energi],[data-skala],[data-cara]"); if (!b) return;
     for (const x of b.parentElement.children) x.setAttribute("aria-pressed", String(x === b)); // chrome urgent
     if (b.dataset.energi) {

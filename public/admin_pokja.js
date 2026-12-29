@@ -21,7 +21,7 @@ export function panelPokja(panel) {
     try {
       baris = (await api("/api/admin/pokja")).baris;
       nanti(() => { const baru = el.cloneNode(false); el.replaceWith(baru); el = baru; pasangTabel(el, { kolom: kolom(), baris, kosong: "pokja.kosong" }); });
-    } catch (e) { el.innerHTML = keadaan(e.kode); }
+    } catch (e) { el.innerHTML = keadaan(e.kode, true); }
   };
   panel.onclick = (e) => {
     const u = e.target.closest("[data-ubah]"), x = u && baris.find((y) => y.id === Number(u.dataset.ubah));

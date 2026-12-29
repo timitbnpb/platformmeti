@@ -2,14 +2,16 @@
 import * as hak from "./hak.js";
 import { lipat } from "./kalender_ics.js";
 import { pintuBot } from "./wa.js";
-import { acak, bacaBody, gagal, json, perlu, PRIVAT, sha } from "./util.js";
+import { acak, bacaBody, bacaPotret, gagal, json, perlu, PRIVAT, sha } from "./util.js";
 import { lajuLewat, periksa, salahMedan } from "./unit.js";
 
 const RE_KODE = /^[a-z0-9-]{2,60}$/;
 const GESER = { WIB: 7, WITA: 8, WIT: 9 };
 /** Saluran yang penyedianya aktif. Surel: belum ada pengirim (K19); baris 'antre' menunggu pengirim bila SUREL_PENYEDIA dipasang. */
 export const saluranAktif = (env) => ["situs", env.SUREL_PENYEDIA && "surel", env.WA_RAHASIA?.trim() && "wa"].filter(Boolean);
-export const jalankanPengingatAcara = (env, kini = Date.now()) => hak.sistem.pengingatAcara(env, saluranAktif(env), kini);
+// acara kalender (potret statis); regulasi dan tenggat bukan acara yang bisa didaftari
+const acaraKalender = async (env) => ((await bacaPotret(env, "https://aset.internal", "kalender"))?.baris ?? []).filter((b) => b?.slug && !["regulasi", "tenggat"].includes(b.jenis));
+export const jalankanPengingatAcara = async (env, kini = Date.now()) => hak.sistem.pengingatAcara(env, saluranAktif(env), kini, await acaraKalender(env));
 
 const esc = (s) => String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
 const cap = (ms) => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
@@ -27,7 +29,8 @@ export function susunIcs(baris, asal, kini = Date.now()) {
     const t = rentang(r), jenis = t.harian ? ";VALUE=DATE" : "";
     return ["BEGIN:VEVENT", `UID:ruang-${r.id}@meti`, `DTSTAMP:${cap(kini)}`, `DTSTART${jenis}:${t.mulai}`, `DTEND${jenis}:${t.selesai}`, `SUMMARY:${esc(r.nama)}`,
       ...(r.tempat ? [`LOCATION:${esc(r.tempat)}`] : []), `URL:${asal}/acara/${r.kode}`,
-      ...["-P7D", "-P1D", "-PT2H"].flatMap((x) => ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(r.nama)}`, `TRIGGER:${x}`, "END:VALARM"]), "END:VEVENT"];
+      // acara batal tetap dikirim dengan STATUS:CANCELLED (tanpa alarm) supaya kalender pelanggan ikut membatalkannya
+      ...(r.status === "batal" ? ["STATUS:CANCELLED"] : ["-P7D", "-P1D", "-PT2H"].flatMap((x) => ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(r.nama)}`, `TRIGGER:${x}`, "END:VALARM"])), "END:VEVENT"];
   });
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//METI//Ruang acara//ID", "CALSCALE:GREGORIAN", ...acara.flat(), "END:VCALENDAR", ""].map((x) => lipat(x)).join("\r\n");
 }
@@ -53,7 +56,14 @@ const ruangBerjadwal = async (env, p) => {
 };
 
 export const rute = {
-  "GET /api/pengingat": async (req, env, ctx, p) => json({ ...(await hak.pengingatSaya(env, perlu(p))), tersedia: saluranAktif(env) }, 200, PRIVAT),
+  "GET /api/pengingat": async (req, env, ctx, p) => {
+    const d = await hak.pengingatSaya(env, perlu(p));
+    if (d.kabar?.some((k) => k.slug && !k.nama)) {
+      const kal = new Map((await acaraKalender(env)).map((b) => [b.slug, b]));
+      d.kabar = d.kabar.map((k) => (k.slug && !k.nama ? { ...k, nama: kal.get(k.slug)?.judul ?? k.slug, mulai: kal.get(k.slug)?.tanggal ?? null } : k));
+    }
+    return json({ ...d, tersedia: saluranAktif(env) }, 200, PRIVAT);
+  },
   // { situs?, surel?, wa? (boolean), nomor_wa? }
   "PUT /api/pengingat": async (req, env, ctx, p) => {
     const akun = perlu(p);

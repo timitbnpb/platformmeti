@@ -57,7 +57,7 @@ async function main() {
   const isi = document.getElementById("isi");
   isi.innerHTML = hantuHtml(6);
   let D;
-  try { D = await muatVideo(); } catch { isi.innerHTML = galatHtml("layanan"); return; }
+  try { D = await muatVideo(); } catch { isi.innerHTML = galatHtml("layanan", true); return; }
   const v = D.semua.find((x) => x.id === id);
   if (!v) { document.getElementById("judul").textContent = t("vid.tidak_ada"); isi.innerHTML = kosongHtml("vid.tidak_ada_isi"); return; }
   // kuis rekaman (F65-205): wadah di luar #isi supaya tidak ikut tergambar ulang saat ganti bahasa; kosong bila rekaman tanpa bank soal

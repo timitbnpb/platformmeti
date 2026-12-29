@@ -18,7 +18,7 @@ export function cocokProyek(alias, proyek, gem) {
     tambah(pj.id + kunci, { proyek_id: pj.id, nama: pj.nama, peran: PERAN_PIHAK[kunci] || kunci, sumber: 'proyek.json', sumber_url: s?.url, tingkat_bukti: pj.tingkat_bukti });
   }
   for (const g of gem) if ((g.pemilik || []).some((n) => re.test(n)))
-    tambah(g.id, { proyek_id: g.pencocokan?.status === 'cocok' ? g.pencocokan.proyek_id : null, gem_id: g.id, nama: g.nama, peran: 'pemilik/mitra (daftar pemilik GEM)', kapasitas_mw: g.kapasitas_mw, status: g.status, sumber: 'Global Energy Monitor (CC BY 4.0)', sumber_url: g.url_wiki, tingkat_bukti: 'via-pihak-ketiga' });
+    tambah(g.id, { proyek_id: g.pencocokan?.status === 'cocok' ? g.pencocokan.proyek_id : null, gem_id: g.id, nama: g.nama, peran: 'pemilik/mitra (daftar pemilik GEM)', kapasitas_mw: g.kapasitas_mw, status: g.status, sumber: 'Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))', sumber_url: g.url_wiki, tingkat_bukti: 'via-pihak-ketiga' });
   return [...out.values()].filter((x) => x.sumber_url);
 }
 export const kunciNama = (n) => String(n).toLowerCase().replace(/\b(pt|tbk|persero|ltd|inc|gmbh|ag|asa|corporation|co|group)\b\.?/g, '').replace(/[^a-z0-9]+/g, '');
@@ -89,7 +89,7 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
     const tgl = process.argv[2]; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('tanggal YYYY-MM-DD wajib');
     const { semua, lengkap, tunda } = bangun(tgl); const hl = bacaJson(path.join(ROOT, 'data/global/lain/hulu_lokal.json'));
     const medan = { negara: (p) => p.negara_iso2, produk: (p) => p.produk.length, halaman_indonesia: (p) => p.halaman_indonesia, proyek_indonesia: (p) => p.proyek_indonesia.length, logo: (p) => p.logo, tahun_berdiri: (p) => p.tahun_berdiri };
-    tulisJson(path.join(ROOT, 'public/data/global/pemasok_lain.json'), { lapis: 'publik', dibangun_pada: tgl, sumber: 'Wikidata (CC0), beranda resmi perusahaan, proyek.json, Global Energy Monitor (CC BY 4.0)', jumlah: lengkap.length, belum_lengkap: tunda, kelengkapan_persen: kelengkapan(lengkap, medan), catatan: 'Kapasitas produksi, pangsa dunia, kantor atau pabrik ASEAN, dan mitra lokal sengaja kosong: belum ada sumber publik yang dibaca.', rantai: rantai(lengkap), ...hulu(hl, bacaJson(path.join(ROOT, 'public/data/organisasi.json')).baris, lengkap), baris: lengkap });
+    tulisJson(path.join(ROOT, 'public/data/global/pemasok_lain.json'), { lapis: 'publik', dibangun_pada: tgl, sumber: 'Wikidata (CC0), beranda resmi perusahaan, proyek.json, Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))', jumlah: lengkap.length, belum_lengkap: tunda, kelengkapan_persen: kelengkapan(lengkap, medan), catatan: 'Kapasitas produksi, pangsa dunia, kantor atau pabrik ASEAN, dan mitra lokal sengaja kosong: belum ada sumber publik yang dibaca.', rantai: rantai(lengkap), ...hulu(hl, bacaJson(path.join(ROOT, 'public/data/organisasi.json')).baris, lengkap), baris: lengkap });
     const gh = gabungPelakuHulu(hl, tgl);
     const g = gabungEntitasTambah('global_lain', lengkap, { kepakaran: ['penyedia teknologi global'], peran: ['manufaktur'], tanggal: tgl });
     console.log(gh, 'pelaku hulu;', lengkap.length, 'perusahaan;', 'tunda:', tunda.join(', ') || '-', ';', g);

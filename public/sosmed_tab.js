@@ -54,7 +54,7 @@ export async function mulai() {
       const v = (await muatVideo().catch(() => ({ semua: [] }))).semua.filter((x) => x.segmen === "meti").slice(0, 12);
       semua.push(...v.map((x) => ({ platform: "youtube", uid: x.id, judul: x.judul, tanggal: x.tanggal, url: "https://www.youtube.com/watch?v=" + x.id })));
     }
-  } catch { isi.innerHTML = galatHtml("layanan"); return; }
+  } catch { isi.innerHTML = galatHtml("layanan", true); return; }
   semua.sort((a, b) => b.tanggal.localeCompare(a.tanggal));
 
   const S = { seg: "semua", hal: 1, tampil: [] };

@@ -2,6 +2,7 @@
 // "Agen" hanya dari tanda yang bisa diperiksa: peramban mengaku dikendalikan alat (navigator.webdriver), nama di User-Agent, atau klik buatan skrip. Tidak ada tebakan nama produk.
 import * as hak from "./hak.js";
 import { klasifikasi } from "./lalin.js";
+import { normalisasiHalaman } from "./admin.js";
 import { bacaBiner, Galat, gagal, ipHash, json, perlu, PRIVAT, sha } from "./util.js";
 
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -18,8 +19,9 @@ export function jenisSesi(ua, cf, bahasa, { w, k }) {
 const bulat = (v, maks) => { if (!Number.isInteger(v) || v < 0 || v > maks) throw new Galat("masukan_salah", 422); return v; };
 export function periksaBeacon(b) {
   if (!b || typeof b !== "object" || !/^[0-9a-f]{16}$/.test(b.s ?? "") || typeof b.r !== "string" || !/^([had]\d{1,4}){0,24}$/.test(b.r)) throw new Galat("masukan_salah", 422);
+  if (b.p !== undefined && (typeof b.p !== "string" || b.p.length > 120)) throw new Galat("masukan_salah", 422);
   const total = bulat(b.t, 7200);
-  return { s: b.s, ruas: b.r, tampilan: bulat(b.v, 1), aktif: Math.min(bulat(b.a, 7200), total), total, w: b.w === 1, k: b.k === 1 };
+  return { s: b.s, ruas: b.r, tampilan: bulat(b.v, 1), aktif: Math.min(bulat(b.a, 7200), total), total, w: b.w === 1, k: b.k === 1, hal: normalisasiHalaman(b.p) };
 }
 
 export const rute = {
@@ -30,6 +32,7 @@ export const rute = {
     if ((await hak.sistem.catatLaju(env, "cari:tf" + ip, 60)) > 60) return gagal("laju_terlampaui");
     const ua = req.headers.get("user-agent") || "", h = (await sha((await hak.trafikGaram(env)) + "|" + (req.headers.get("cf-connecting-ip") || "") + "|" + ua)).slice(0, 16);
     await hak.trafikCatat(env, { ...d, h, ...jenisSesi(ua, req.cf, req.headers.get("accept-language"), d) });
+    if (d.hal) await hak.statistikHit(env, "halaman", d.hal);   // beacon pertama membawa halaman yang dibuka (pengganti POST /api/statistik terpisah)
     return new Response(null, { status: 204 });
   },
   "GET /api/admin/trafik": async (req, env, ctx, p) => {

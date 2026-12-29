@@ -46,7 +46,7 @@ function arsipHtml(arsip) {
 
 export async function mulai(panel) {
   let d;
-  try { const r = await fetch("/data/papan_tender.json", { credentials: "same-origin" }); if (!r.ok) throw new Error("papan"); d = await r.json(); } catch { panel.innerHTML = galatHtml("umum"); return; }
+  try { const r = await fetch("/data/papan_tender.json", { credentials: "same-origin" }); if (!r.ok) throw new Error("papan"); d = await r.json(); } catch { panel.innerHTML = galatHtml("umum", true); return; }
   const kini = hariIni(), { papan, arsip } = pisahTender(d.baris, kini), buka = papan.filter((b) => statusTender(b, kini) === "terbuka").length;
   panel.innerHTML = exHtml({ id: "papan", ikon: "lelang", topik: t("lel.tab.papan"), judulHtml: esc(t("ptd.j", { n: angka(buka), m: angka(papan.length - buka) })), subHtml: esc(t("ptd.s", { tgl: tanggal(kini) })),
     isiHtml: (papan.length ? `<div class="pt-kisi">${papan.map((b) => kartuHtml(b, kini)).join("")}</div>` : kosongHtml("ptd.kosong"))

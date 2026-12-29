@@ -60,7 +60,7 @@ function pasangSimulasi(el, d, m) {
 
 export async function pasang(el) {
   let d;
-  try { d = await fetch("/data/karbon_pajak.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan"); return; }
+  try { d = await fetch("/data/karbon_pajak.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan", true); return; }
   const m = { ...d.pajak.simulasi.skenario[0].masukan };
   const gambar = () => { el.innerHTML = pajakHtml(d); pasangBar(el); pasangSimulasi(el, d, m); };
   gambar();

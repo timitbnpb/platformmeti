@@ -3,7 +3,7 @@
 Pakai: python3 -I scripts/panen/gem_xlsx.py <folder-xlsx> <folder-keluaran>
 Berkas unduhan = data tak tepercaya: hanya dibaca sebagai zip+XML, tidak dieksekusi.
 Keluaran: <keluar>/<kunci>.json = {"berkas","lembar":{nama:{"kolom":[...],"baris":[{kolom:nilai}]}}}
-Lisensi GEM: CC BY 4.0 (atribusi wajib). Data mentah tidak masuk repo (data-panen/gem/).
+Lisensi GEM: CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin) (atribusi wajib). Data mentah tidak masuk repo (data-panen/gem/).
 """
 import sys, os, re, json, zipfile
 import xml.etree.ElementTree as ET

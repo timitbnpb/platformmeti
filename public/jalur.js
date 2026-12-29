@@ -106,7 +106,7 @@ function kerangka() {
 export async function mulai(panel) {
   el = panel;
   const ambil = async (f) => { const r = await fetch("/data/" + f); if (!r.ok) throw new Error(f); return r.json(); };
-  try { [J, EV] = await Promise.all([ambil("jalur_dagang.json"), ambil("baterai_ev.json").catch(() => null), muatTeks("jalur")]); } catch { el.innerHTML = galatHtml("layanan"); return; }
+  try { [J, EV] = await Promise.all([ambil("jalur_dagang.json"), ambil("baterai_ev.json").catch(() => null), muatTeks("jalur")]); } catch { el.innerHTML = galatHtml("layanan", true); return; }
   for (const k of ["barang", "arah", "tahun"]) S[k] = urlGet("j" + k) || S[k];
   el.innerHTML = `<div class="jm-saring" id="jl-saring"></div><div id="jl-hasil"></div>`;
   el.addEventListener("change", (e) => {

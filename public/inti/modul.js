@@ -47,7 +47,7 @@ export function tabModul({ kode, tab }) {
       try {
         if (d.muat) await d.muat(panel);
         else { const m = await import(d.mod); panel.replaceChildren(); await m.mulai(panel, d.k); }
-      } catch (e) { console.error(e); panel.innerHTML = galatHtml("layanan"); siap.delete(d.k); }
+      } catch (e) { console.error(e); panel.innerHTML = galatHtml("layanan", true); siap.delete(d.k); }
     }
     dispatchEvent(new Event("resize")); // grafik dan peta yang dibuat saat tersembunyi menyesuaikan ukuran
   };

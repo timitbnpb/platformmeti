@@ -38,7 +38,7 @@ export function pusatHtml(d) {
 
 export async function pasang(el) {
   let d;
-  try { d = await fetch("/data/pusat_data.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan"); return; }
+  try { d = await fetch("/data/pusat_data.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan", true); return; }
   const gambar = async () => {
     el.innerHTML = pusatHtml(d); pasangBar(el);
     const tarif = d.biaya_per_kwh[0].nilai, ref = { ref: tarif, refNama: t("rs.pd.tarif") };

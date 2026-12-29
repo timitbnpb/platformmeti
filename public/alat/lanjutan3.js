@@ -97,7 +97,7 @@ export const ALAT_LANJUTAN3 = [
       return [
         ...BEBAN.flatMap(([b, kw, siang, malam]) => [{ k: b + "_kw", nilai: kw, sat: "kw" }, { k: b + "_siang", nilai: siang, sat: "jam_hari", maks: 24 }, { k: b + "_malam", nilai: malam, sat: "jam_hari", maks: 24 }]),
         { k: "kk", nilai: 50, sat: "kk", lb: "kk_desa" }, dari(A, "kwh_kk", "kwh_kk_hari", "kwh_hari"), dari(A, "rumah_malam", "rumah_malam", "persen", { maks: 100 }), prov(D),
-        dari(A, "hari", "otonomi", "hari"), dari(A, "dod", "dod", "persen", { maks: 100 }), dari(A, "effs", "eff_sistem", "persen", { maks: 100 }), dari(A, "effb", "eff_baterai", "persen", { maks: 100 }),
+        dari(A, "hari", "otonomi", "hari"), dari(A, "dod", "dod", "persen", { maks: 100 }), dari(A, "effs", "eff_kendali", "persen", { lb: "effk", maks: 100 }), dari(A, "effb", "eff_baterai", "persen", { maks: 100 }),
       ];
     },
     hitung: (v, D) => {

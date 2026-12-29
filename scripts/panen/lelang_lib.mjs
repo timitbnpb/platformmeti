@@ -37,11 +37,11 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
   const hasil = {
     lapis: "publik", dibangun_pada: tanggal || seed.TGL_AMBIL, jumlah: putaran.length,
     meta: {
-      metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
+      metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 29 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
       celah: [
         "Data tender 2018 sampai 2024 belum tersedia.",
         "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE memerlukan login; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan secara terbuka.",
-        "Hanya satu putaran (Cirata) yang harga PPA-nya diumumkan; harga tawar peserta kalah tidak ditemukan.",
+        "Hanya tiga putaran (Cirata, Bali Barat, Bali Timur) yang harga PPA-nya diumumkan; harga tawar peserta kalah tidak ditemukan.",
         "Pengadaan PLTS/PLTMH oleh pemerintah daerah dan kementerian lain belum tercatat.",
         "Putaran 2015-2018 (mis. PLTB Sidrap, Tolo, PLTS kecil) belum tercatat karena belum ada sumber terbuka yang lengkap; kejadian skema 2013-2017 ada di linimasa, dari kajian IESR.",
       ],
@@ -50,6 +50,8 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
     sumber, putaran, dpt: seed.DPT, peristiwa,
   };
   for (const x of bacaPelengkap("lelang.json")) pasang(hasil.putaran, x);
+  const dicek = new Set(seed.CEK?.id);
+  for (const p of hasil.putaran) if (dicek.has(p.id)) p.tanggal_cek = seed.CEK.tanggal;
   return hasil;
 }
 

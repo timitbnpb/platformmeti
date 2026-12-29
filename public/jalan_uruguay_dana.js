@@ -30,7 +30,7 @@ const kpiHtml = (nilai, label, ket = "") => `<div><dd><b>${esc(nilai)}</b></dd><
 
 export async function pasang(el, { U }) {
   [K, M] = await Promise.all([muatUru("dana-kerja"), muatUru("model")]);
-  if (!K) { el.innerHTML = galatHtml("umum"); return; }
+  if (!K) { el.innerHTML = galatHtml("umum", true); return; }
   const siap = modelSiap(M), j = siap ? hitungJalan(M) : null, a = j?.baris[0], z = j?.baris.at(-1), miliar = (v) => uang(v * 1e9);
   const kondisi = siap ? `<p class="kjp-catatan">${hipPil()} <span>${esc(t("jru.dampak_ket", { tahun: z.tahun, p: pct(O.porsi, 0) }))} <a href="#hitung">${esc(t("jru.ubah_kendali"))}</a></span></p>` : "";
   el.innerHTML = kondisi

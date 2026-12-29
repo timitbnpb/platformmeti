@@ -26,4 +26,5 @@ jobs:
             echo "$jalur $kode (harap $harap)"
             [ "$kode" = "$harap" ] || gagal=1
           done
+          if curl -s --max-time 20 "$BASIS/api/status" | grep -q '"tugas_sehat":false'; then echo "tugas harian terjadwal tidak sukses lebih dari 36 jam"; gagal=1; fi
           exit $gagal

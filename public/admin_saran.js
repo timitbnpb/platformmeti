@@ -7,7 +7,7 @@ import { kepalaTab, keadaan } from "/admin_umum.js";
 import { jendelaBorang } from "/inti/borang.js";
 
 const STATUS = ["baru", "ditinjau", "dikerjakan", "selesai", "tidak"];
-const keadaanHtml = (k) => keadaan(k);
+const keadaanHtml = (k) => keadaan(k, true);
 const butirHtml = (x) => `<li class="bo-butir"><h3>${esc(x.judul)}</h3><p class="bo-meta"><span>${esc(t("sr.jns." + x.jenis))}</span><span>${esc(t("sr.tpk." + x.topik))}</span><span>${esc(x.nama)}${x.tampil_nama ? "" : `, ${esc(t("asr.anonim"))}`}</span><span>${esc(tanggal(tanggalDariUnix(x.dibuat)))}</span><span>${esc(t("sr.dukung", { n: angka(x.dukung) }))}</span></p><p class="bo-isi">${esc(x.isi)}</p>${x.tanggapan ? `<p class="bo-tanggapan">${esc(x.tanggapan)}</p>` : ""}<div class="bo-aksi"><button type="button" class="jm-tbl" data-tanggapi="${Number(x.id)}">${ikon("ubah", 16)}<span>${esc(t("asr.tanggapi"))}</span></button></div></li>`;
 export function panelSaran(panel) {
   const S = { status: "baru", hal: 1, baris: [] };

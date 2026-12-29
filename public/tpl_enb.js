@@ -209,7 +209,7 @@ export async function mulai(panel) {
   PAN = panel; panel.classList.add("enb-halaman"); P = B.pltu;
   // nuklir dan hidrogen punya halaman sendiri: di sini cukup tautan
   E = B.enb && { ...B.enb, baris: B.enb.baris.filter((b) => b.bagian !== "nuklir" && b.bagian !== "hidrogen") };
-  if (!E) { panel.innerHTML = galatHtml("layanan"); return; }
+  if (!E) { panel.innerHTML = galatHtml("layanan", true); return; }
   await siapTautan("org", "regulasi", "proyek");
   SUMBER_E = new Map(E.sumber.map((s) => [s.id, s]));
   PL = new Map((P?.baris || []).map((p) => [p.id, p]));

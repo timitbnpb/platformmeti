@@ -34,7 +34,7 @@ export function bukaIngat({ kode = "", nama = "" } = {}) {
     <div class="jm-aksi ing-aksi"><button type="button" class="jm-tbl" data-aksi="langgan">${ikon(S.atur.langganan ? "daur" : "tambah", 16)}<span>${esc(t(S.atur.langganan ? "ing.ganti" : "ing.buat"))}</span></button>
       ${S.atur.langganan ? `<button type="button" class="jm-tbl" data-aksi="matikan">${ikon("silang", 16)}<span>${esc(t("ing.matikan"))}</span></button><span class="jm-pil jm-pil-ok">${esc(t("ing.langganan_aktif"))}</span>` : ""}</div></section>`;
   const kabarHtml = () => `<section class="ing-bag"><h3>${esc(t("ing.kabar"))}</h3>${S.kabar.length ? `<ul class="ing-daftar">${S.kabar.slice(0, 8).map((k) =>
-    `<li><a href="/acara/${esc(k.kode)}">${esc(k.nama)}</a><small>${esc(t("ing.j." + k.jenis))}, ${esc(tanggal(tanggalDariUnix(k.kirim_pada)))}</small></li>`).join("")}</ul>` : `<p class="jm-bantu">${esc(t("ing.kabar_kosong"))}</p>`}</section>`;
+    `<li><a href="${esc(k.kode ? "/acara/" + k.kode : "/event/" + k.slug)}">${esc(k.nama)}</a><small>${esc(t("ing.j." + k.jenis))}, ${esc(tanggal(tanggalDariUnix(k.kirim_pada)))}</small></li>`).join("")}</ul>` : `<p class="jm-bantu">${esc(t("ing.kabar_kosong"))}</p>`}</section>`;
   function gambar() {
     const fokus = d.querySelector(":focus")?.dataset;
     d.innerHTML = `<div class="ing-kepala"><h2 id="${esc(id)}">${esc(t(kode ? "ing.tombol" : "ing.atur"))}</h2><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="tutup">${esc(t("jm.tutup"))}</button></div>

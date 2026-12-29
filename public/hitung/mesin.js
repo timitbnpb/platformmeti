@@ -5,7 +5,8 @@
    Kunci teks per alat (public/data/hitung/<id>.json): isian.<id>, bantu.<id>, pilihan.<isian>.<nilai>, hasil.<id>, rancang.<id>,
    biaya.<id>, grafik.<id>, seri.<id>, asumsi.<kunci> (nama di uji kepekaan), dokumen (dipisah "|"), serta kunci yang disebut hasil (tolak.*, ingat.*, ket.*) dan lanjut.*.
    Kunci yang sama di _umum.json dipakai bila alat tidak menulisnya. Teks tampil tidak ditulis di JS. */
-import { bahasaData, angka, tanggal } from "/i18n.js";
+import { bahasaData, angka, tanggal, t } from "/i18n.js";
+import { bacaProyek, isiDariProyek, catatanProyekHtml } from "/inti/proyek_saya.js";
 import { esc, ikon, nanti, debounce, hantuHtml } from "/inti/umum.js";
 import { sumberHtml, exHtml } from "/inti/komponen.js";
 import { hipPil } from "/inti/bukti.js";
@@ -52,7 +53,10 @@ export async function bukaAlat(wadah, id, query, { umum, ada, hidup }) {
   try { simpanan = JSON.parse(localStorage.getItem(kunciSimpan)) || {}; } catch {}
   const dariUrl = dariAlamat(alat, query);
   if (dariUrl.prov && !data.potensi_atlas.baris.some((p) => p.kode === dariUrl.prov)) delete dariUrl.prov;
-  let ubahan = Object.keys(dariUrl).length ? dariUrl : simpanan.m || {};
+  /* proyek aktif menang atas simpanan alat, kalah dari alamat */
+  const proyek = bacaProyek(), isiProyek = isiDariProyek(proyek, alat.isian.map((i) => ({ k: i.id, sat: i.satuan ?? i.jenis, angka: ANGKA.has(i.jenis) })));
+  const dariProyek = !Object.keys(dariUrl).length && Object.keys(isiProyek).length > 0;
+  let ubahan = Object.keys(dariUrl).length ? dariUrl : { ...simpanan.m, ...isiProyek };
   let rinci = !!simpanan.rinci, tahap = TAHAP[0], m, info, h, peka = null, batas = [];
   const hitungUlang = () => {
     ({ m, info } = nilaiAwal(alat, D, ubahan));
@@ -86,7 +90,26 @@ export async function bukaAlat(wadah, id, query, { umum, ada, hidup }) {
 <p class="hit-label"><label for="h-${esc(i.id)}">${esc(tt("isian." + i.id))}${i.satuan ? ` <small>${esc(sat(i.satuan))}</small>` : i.jenis === "persen" ? " <small>%</small>" : i.jenis === "rupiah" ? " <small>Rp</small>" : ""}</label><span data-sumber></span></p>
 ${kontrolHtml(i)}<p class="jm-bantu" id="h-${esc(i.id)}-bantu"><span data-baca></span> ${esc(tt("bantu." + i.id))}</p><p class="hit-err" id="h-${esc(i.id)}-err" role="alert" hidden></p></div>`;
 
-  const formHtml = (t) => alat.isian.filter((x) => x.tahap === t).map(isianHtml).join("");
+  /* CSV pemakaian, dibaca di peramban saja; hanya alat yang punya alat.profil */
+  let profilPesan = "";
+  const profilHtml = () => `<fieldset class="hit-profil"><legend>${esc(t("csvb.judul"))}</legend><p class="jm-bantu" id="pbBantu">${esc(t("csvb.bantu"))}</p>
+<label for="pbBerkas">${esc(t("csvb.berkas"))}</label><input type="file" id="pbBerkas" accept=".csv,.txt,text/csv,text/plain">
+<label for="pbTeks">${esc(t("csvb.tempel"))}</label><textarea class="jm-isian" id="pbTeks" rows="4" aria-describedby="pbBantu"></textarea>
+<button type="button" class="jm-tbl" data-profil>${esc(t("csvb.pakai"))}</button><p class="jm-bantu" role="status">${esc(profilPesan)}</p></fieldset>`;
+  async function pakaiProfil() {
+    const berkas_ = wadah.querySelector("#pbBerkas").files[0], lib = await import("/inti/profil_beban.js");
+    const r = berkas_ && berkas_.size > lib.BATAS_BYTE ? { galat: "besar" } : lib.uraiProfil(berkas_ ? await berkas_.text() : wadah.querySelector("#pbTeks").value);
+    if (!hidup()) return;
+    if (r.galat) profilPesan = t("csvb.galat." + r.galat);
+    else {
+      const { isi } = alat.profil(r, m, D, lib);
+      Object.assign(ubahan, isi);
+      profilPesan = t("csvb.hasil." + r.jenis, { kwh: angka(r.tahunan, { desimal: 0 }) });
+      hitungUlang();
+    }
+    rangka();
+  }
+  const formHtml = (x) => alat.isian.filter((i) => i.tahap === x).map(isianHtml).join("") + (x === "kebutuhan" && alat.profil ? profilHtml() : "");
 
   /* ---------- keluaran ---------- */
   const tabel = (kepala, baris, label) => `<div class="jm-gulir"><table class="jm-tabel" aria-label="${esc(label)}"><thead><tr>${kepala.map((k) => `<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>${baris.map((r) => `<tr>${r.map((c, i) => `<td data-label="${esc(kepala[i])}"${i ? ' class="jm-num"' : ""}>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
@@ -199,6 +222,7 @@ ${arusHtml()}${(h.grafik || []).map((g, i) => exHtml({ id: "hit-g" + i, judulHtm
     wadah.innerHTML = `<div class="hit-alat${rinci ? " hit-mode-rinci" : ""}">
 <header class="hit-kepala"><a class="jm-tbl" href="#">${esc(tt("nav.galeri"))}</a><h2>${ikon(alat.ikon, 24)} ${esc(tt(`alat.${id}.nama`))}</h2>
 <div class="jm-seg" role="group" aria-label="${esc(tt("mode.label"))}">${[["ringkas", !rinci], ["rinci", rinci]].map(([k, on]) => `<button type="button" data-mode="${esc(k)}" aria-pressed="${esc(on)}">${esc(tt("mode." + k))}</button>`).join("")}</div></header>
+${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
 <nav aria-label="${esc(tt("tahap.label"))}"><ol class="hit-tahap">${TAHAP.map((t, i) => `<li><button type="button" data-tahap="${esc(t)}"${t === tahap ? ' aria-current="step"' : ""}><b>${esc(i + 1)}</b> ${esc(tt("tahap." + t))}</button></li>`).join("")}</ol></nav>
 <div class="hit-isi"><div class="hit-utamaan">${panelHtml()}</div><aside class="hit-samping" aria-live="polite" aria-label="${esc(tt("kotak.ringkas"))}"></aside></div></div>`;
     segarkan();
@@ -281,7 +305,8 @@ ${arusHtml()}${(h.grafik || []).map((g, i) => exHtml({ id: "hit-g" + i, judulHtm
   };
   wadah.onclick = (e) => {
     const t = e.target.closest("[data-tahap]"), md = e.target.closest("[data-mode]"), a = e.target.closest("button[data-hit]");
-    if (t) keTahap(t.dataset.tahap, !t.closest(".hit-tahap"));
+    if (e.target.closest("[data-profil]")) pakaiProfil().catch((x) => { console.error(x); kabar(tt("kabar.gagal")); });
+    else if (t) keTahap(t.dataset.tahap, !t.closest(".hit-tahap"));
     else if (md) {
       rinci = md.dataset.mode === "rinci";
       for (const b of md.parentElement.children) b.setAttribute("aria-pressed", b === md);

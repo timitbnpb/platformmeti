@@ -29,7 +29,7 @@ function bagianRuang(host, panel) {
       K("akses", (r) => esc(t("acr.akses." + r.akses)), { nilai: (r) => t("acr.akses." + r.akses) }),
       K("status", (r) => pilHtml("acr.status.", r.status), { nilai: (r) => t("acr.status." + r.status) }),
     ] });
-  }), (e) => { isi.innerHTML = keadaan(e.kode || "umum"); });
+  }), (e) => { isi.innerHTML = keadaan(e.kode || "umum", true); });
 }
 
 function bagianSponsor(host, panel) {
@@ -45,7 +45,7 @@ function bagianSponsor(host, panel) {
       K("jumlah", (b) => esc(angka(b.n)), { num: true, nilai: (b) => b.n }),
       K("nilai", (b) => esc(rupiah(b.nilai_idr)), { num: true, nilai: (b) => b.nilai_idr }),
     ] });
-  }), (e) => { isi.innerHTML = keadaan(e.kode || "umum"); });
+  }), (e) => { isi.innerHTML = keadaan(e.kode || "umum", true); });
 }
 
 function bagianMuat(host) {
@@ -81,14 +81,14 @@ function bagianMuat(host) {
       hasil.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr>${["aac.k.bagian", "aac.k.ruang", "aac.k.dibaca", "aac.k.baru", "aac.k.ganda", "aac.k.catatan"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${langkah.map((l) => barisHtml(l)).join("")}</tbody></table></div>
         ${!galat && !baru.length ? pesanHtml("galat", t("umu.tak_baru")) : ""}`;
       if (!galat && baru.length) { siap = { dasar, langkah: baru }; kirim.disabled = false; }
-    } catch (e) { hasil.innerHTML = e.kode === "fitur_belum_aktif" ? keadaan(e.kode) : pesanHtml("galat", galatTeks(e.kode || "jaringan")); }
+    } catch (e) { hasil.innerHTML = e.kode === "fitur_belum_aktif" ? keadaan(e.kode, true) : pesanHtml("galat", galatTeks(e.kode || "jaringan")); }
   }
   async function riwayat() {
     try {
       const { baris } = await api(url);
       riw.innerHTML = baris.length ? `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr><th scope="col">${esc(t("umu.r.berkas"))}</th><th scope="col">${esc(t("umu.r.jumlah"))}</th><th scope="col">${esc(t("umu.r.waktu"))}</th><th scope="col">${esc(t("umu.r.status"))}</th><th scope="col"><span class="sr">${esc(t("umu.r.aksi"))}</span></th></tr></thead><tbody>${baris.map((b) =>
         `<tr><td data-label="${esc(t("umu.r.berkas"))}">${esc(b.nama_berkas)}</td><td data-label="${esc(t("umu.r.jumlah"))}">${esc(angka(b.jumlah))}</td><td data-label="${esc(t("umu.r.waktu"))}">${esc(waktu(b.dibuat))}</td><td data-label="${esc(t("umu.r.status"))}"><span class="jm-pil${b.status === "aktif" ? " jm-pil-ok" : ""}">${esc(t("umu.s." + b.status))}</span></td><td>${b.status === "aktif" ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-batal="${Number(b.id)}">${ikon("silang", 14)}<span>${esc(t("umu.batalkan"))}</span></button>` : ""}</td></tr>`).join("")}</tbody></table></div>` : `<p class="jm-bantu">${esc(t("umu.riwayat_kosong"))}</p>`;
-    } catch (e) { riw.innerHTML = keadaan(e.kode || "umum"); }
+    } catch (e) { riw.innerHTML = keadaan(e.kode || "umum", true); }
   }
   form.querySelector("#aacBerkas").addEventListener("change", (e) => pratinjau(e.target.files[0]));
   form.addEventListener("submit", async (e) => {

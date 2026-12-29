@@ -29,6 +29,7 @@ khUbin("phAngka", [
 
 const bukti = (r) => (r.jenis === "mundur" ? `<span class="jm-bantu">${esc(t("ph.bukti.mundur"))}</span> ${estPil()}`
   : r.dilaporkan_media ? `<span class="jm-pil jm-pil-warn">${esc(t("ph.bukti.media"))}</span>` : `<span class="jm-bantu">${esc(t("ph.bukti.resmi"))}</span>`);
+const cekTeks = (r) => (r.cek ? `<small class="jm-bantu">${esc(t("ph.cek", { tgl: tanggal(r.cek.tanggal), sejak: r.cek.sejak }))}</small>` : "");
 const jenisPil = (r) => `<span class="jm-pil ph-${r.jenis}">${esc(t("ph.j." + r.jenis))}</span>`;
 const tanggalSel = (r) => (r.tanggal ? esc(tgl(r.tanggal)) : r.cod ? esc(t("ph.target", { tahun: r.cod })) : "-");
 const sumberSel = (r) => { const u = urlAman(r.sumber_url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(r.sumber_jenis || t("pb.sumber"))}</a>` : "-"; };
@@ -43,7 +44,7 @@ pasangTabel($("phTahun"), [["tahun", "ph.c.tahun", (r) => String(r.tahun), "jm-t
 pasangTabel($("phBesar"), [
   ["nama", "pj.c.nama", (r) => selNamaProyek(r) + (r.prov ? `<div class="pb-prov">${selProv(r.prov)}</div>` : "")], ["tek", "pj.c.tek", (r) => pilTek(r.tek), "jm-tengah"], ["jenis", "ph.c.jenis", jenisPil, "jm-tengah"],
   ["mw", "pj.c.kap", (r) => (r.mw === null ? "-" : `${num(r.mw)} <span class="jm-pj-sat">${esc(r.sat)}</span>`), "jm-num"],
-  ["tanggal", "ph.c.tanggal", tanggalSel, "jm-tengah"], [null, "ph.c.bukti", bukti, "pb-c-bukti"], [null, "pj.c.sumber", sumberSel, "jm-tengah"],
+  ["tanggal", "ph.c.tanggal", tanggalSel, "jm-tengah"], [null, "ph.c.bukti", (r) => bukti(r) + cekTeks(r), "pb-c-bukti"], [null, "pj.c.sumber", sumberSel, "jm-tengah"],
   [null, "ph.c.koreksi", (r) => tombolKoreksi({ entitas: "proyek", id: r.id, nama: r.nama }), "jm-tengah pb-c-koreksi"],
 ], rows, { k: "mw", arah: -1, hal: 1, turun: ["mw"] });
 

@@ -3,7 +3,7 @@
    Geometri: inti/geo_titik.js; skor: cek_lokasi_hitung.js (Hipotesis, rumus di /metode#cek-lokasi).
    INP: peta, kolom, dan penanda berubah seketika; hitung berat (titik-dalam-poligon, jarak ke 2.700 saluran) menyusul lewat nanti(). */
 import { muatTeks, tt } from "/info_kerangka.js";
-import { t, angka } from "/i18n.js";
+import { t, angka, bahasa } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, rupiah } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { exHtml, pilihHtml, sumberHtml } from "/inti/komponen.js";
@@ -15,7 +15,8 @@ import { pilTek } from "/inti/ikon_tek.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { batang } from "/grafik.js";
 import { jarakKm, jarakGarisKm, fiturMemuat, dalamGeometri, terdekat, terdekatN, dalamKotak, titikSah } from "/inti/geo_titik.js";
-import { BOBOT, LAHAN, skorLokasi, indeksBahaya, kelasBahaya, kelasSkor, kmSambung, tautanHitung } from "/cek_lokasi_hitung.js";
+import { BOBOT, LAHAN, TEKNOLOGI, skorSumberTek, skorLokasi, indeksBahaya, kelasBahaya, kelasSkor, kmSambung, tautanHitung } from "/cek_lokasi_hitung.js";
+import { bacaProyek } from "/inti/proyek_saya.js";
 import { hitungInterkoneksi } from "/inti/interkoneksi_rumus.js";
 
 const $ = (id) => document.getElementById(id);
@@ -52,6 +53,8 @@ const muatGardu = () => muat("gardu", () => ambil("/geo/gardu.json"));
 const muatSaluran = () => muat("saluran", () => ambil("/geo/transmisi.json"));
 const muatLahan = (id, u) => muat("lahan:" + id, () => ambil(u));
 const muatProyek = () => muat("proyek", () => ambil("/data/proyek.json"));
+const muatTitik = () => muat("titik", () => ambil("/data/radar_titik.json")); /* angin 100 m per kabupaten/kota */
+const muatWkp = () => muat("wkp", () => ambil("/data/wkp.json"));
 const muatBahaya = () => muat("bahaya", () => new Promise((ok, gagal) => {
   const g = new Image();
   g.onload = () => { const c = document.createElement("canvas"); c.width = g.naturalWidth; c.height = g.naturalHeight; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(g, 0, 0); ok({ x, w: c.width, h: c.height }); };
@@ -106,7 +109,7 @@ async function proyekDi(p) {
   if (!d) return { galat: true };
   const bertitik = d.baris.filter((b) => b.lokasi?.lat != null && b.lokasi.presisi && b.lokasi.presisi !== "provinsi");
   const dekat = terdekatN(bertitik, (b) => jarakKm(p, b.lokasi), JUMLAH_PROYEK).filter((x) => x.km <= KM_PROYEK_MAKS);
-  return { daftar: dekat, dicari: bertitik.length };
+  return { daftar: dekat, dicari: bertitik.length, tanggal: d.dibangun_pada };
 }
 
 /* ---------- kerangka ---------- */
@@ -114,7 +117,8 @@ const hip = () => buktiHtml("hipotesis");
 const est = () => buktiHtml("est");
 const ex = (o) => exHtml({ tingkat: "h2", ...o });
 let peta = null, petaSiap = false;
-const S = { lat: null, lng: null, kab: "", jalan: 0 };
+const S = { lat: null, lng: null, kab: "", jalan: 0, tek: "surya", dariProv: "" };
+let H = null; /* hasil muatan titik ini, dipakai ulang saat teknologi atau kabupaten diganti */
 
 khUbin("clUbin", [
   { ikon: "wilayah", nilai: N(LH.provinsi.length), label: t("cl.u1") },
@@ -133,6 +137,7 @@ function rangka() {
           <button type="submit" class="jm-tbl jm-tbl-utama cl-cek">${ikon("cari", 16)}<span>${esc(t("cl.f.cek"))}</span></button>
           <p class="cl-bantu" id="clGalatForm" role="alert" hidden>${esc(t("cl.f.salah"))}</p>
         </form>
+        <div class="cl-tek"><p class="cl-fl">${esc(t("cl.tek"))}</p>${pilihHtml({ id: "clTek", ikon: "tek-surya", label: t("cl.tek"), nilai: S.tek, opsi: TEKNOLOGI.map((k) => [k, t("pj.tek." + k), "tek:" + k]) })}</div>
         <div class="cl-peta" id="clPetaW"><div id="clKanvas" class="cl-kanvas" role="application" aria-label="${esc(t("cl.peta.label"))}"></div></div>
         <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.peta.ajak"))}</span></p>` }),
     `<div id="clHasil" class="cl-hasil" aria-live="polite"><div class="cl-kosong">${ikon("sasaran", 28)}<p>${esc(t("cl.kosong"))}</p></div></div>`,
@@ -141,26 +146,35 @@ function rangka() {
         <div class="cl-celah"><h3>${ikon("peringatan", 18)}<span>${esc(t("cl.celah"))}</span></h3><ul>${[1, 2, 3, 4, 5].map((i) => `<li>${ikon("info", 14)}<span>${esc(t("cl.celah." + i))}</span></li>`).join("")}</ul></div>` }),
   ].join("");
   $("clForm").addEventListener("submit", (e) => { e.preventDefault(); kirimForm(); });
+  $("clTek").addEventListener("change", () => { S.tek = $("clTek").value; tulisUrl(); nanti(gambarTek); });
   pasangPilih();
 }
+{ const k = new URLSearchParams(location.search).get("tek"); if (TEKNOLOGI.includes(k)) S.tek = k; }
 rangka();
 
 /* ---------- masukan ---------- */
 function kirimForm() {
   const p = titikSah($("clLat").value.replace(",", "."), $("clLng").value.replace(",", "."));
   $("clGalatForm").hidden = !!p;
-  if (p) setTitik(p.lat, p.lng, { geser: true });
+  if (p) { S.dariProv = ""; setTitik(p.lat, p.lng, { geser: true }); }
 }
 function setTitik(lat, lng, { geser = false } = {}) {
   S.lat = lat; S.lng = lng; S.kab = "";
   $("clLat").value = String(lat); $("clLng").value = String(lng);
   $("clGalatForm").hidden = true;
-  try { history.replaceState(null, "", `?lat=${lat}&lng=${lng}`); } catch (e) { /* abaikan */ }
+  H = null;
+  tulisUrl();
   perbaruiPenanda(geser);
   $("clHasil").innerHTML = hantuHtml(4);
   const jalan = ++S.jalan;
   nanti(() => hitung(jalan));
 }
+
+const tulisUrl = () => {
+  const q = new URLSearchParams(S.lat == null ? {} : { lat: S.lat, lng: S.lng });
+  if (S.tek !== "surya") q.set("tek", S.tek);
+  try { history.replaceState(null, "", "?" + q + location.hash); } catch (e) { /* abaikan */ }
+};
 
 /* ---------- hasil ---------- */
 const kartu = (id, ikonNama, judul, isiHtml, taut = "", bukti = "") =>
@@ -186,13 +200,38 @@ function atlasTerdekat(a, p, kode) {
   const k = (a?.baris ?? []).filter((b) => b.kode_provinsi === kode && b.surya).sort((x, y) => d(x) - d(y))[0];
   return k ? { ...k.surya, kab: k.nama } : ATLAS_PROV.get(kode);
 }
-function kartuSumber(kode, a) {
-  if (!a) return kartu("sumber", "tek-surya", t("cl.kom.sumber"), kosongKartu("cl.tanpa_data"), tautan("/surya?tab=dasar", "topik", "cl.taut.surya"));
-  return kartu("sumber", "tek-surya", t("cl.kom.sumber"),
-    `<p class="cl-angka"><b>${N(a.pvout_kwh_per_kwp_tahun)}</b><span>${esc(t("cl.sat.pvout"))}</span></p>
-     <dl class="cl-d">${baris(t("cl.f.ghi"), N(a.ghi_kwh_per_m2_tahun) + " kWh/m2")}${baris(t("cl.f.sudut"), N(a.sudut_optimal_derajat) + " derajat")}${baris(t("cl.f.angin"), esc(t("cl.f.angin.tanpa")))}</dl>
-     <p class="cl-bantu">${ikon("info", 14)}<span>${esc(a.kab ? tt("wil.cek.atlas", { kab: a.kab }) : t("cl.catatan.atlas"))}</span></p>`,
-    tautan("/surya?tab=dasar", "topik", "cl.taut.surya") + tautan("/investasi#biaya", "kalkulator", "cl.taut.biaya"), buktiHtml("kajian"));
+/* angin di titik pusat kabupaten terpilih; tanpa pilihan: pusat kabupaten terdekat di provinsi itu */
+function anginDi(kode) {
+  const T = H.titik?.titik;
+  if (!T) return null;
+  const jauh = (k) => (T[k][0] - H.p.lat) ** 2 + ((T[k][1] - H.p.lng) * Math.cos((H.p.lat * Math.PI) / 180)) ** 2;
+  const k = T[S.kab] ? S.kab : KABUPATEN.map((x) => x.kode).filter((x) => x.startsWith(kode) && T[x]).sort((a, b) => jauh(a) - jauh(b))[0];
+  return T[k]?.[2] == null ? null : { ms: T[k][2], norma: T[k][3], kab: KABUPATEN.find((x) => x.kode === k)?.nama ?? "" };
+}
+const potensiSemua = (tek) => LH.provinsi.map((p) => p.potensi_mw?.[tek]).filter((x) => x != null);
+/* sumber daya untuk teknologi terpilih: skor (null = tidak ada data) dan nilai tampil */
+function sumberTek() {
+  const { kode, atlas } = H, angin = anginDi(kode), potensi = LH_PROV.get(kode)?.potensi_mw?.[S.tek] ?? null;
+  const skor = skorSumberTek(S.tek, { pvout: atlas?.pvout_kwh_per_kwp_tahun, anginNorma: angin?.norma, potensi, potensiSemua: potensiSemua(S.tek) });
+  let wkp = null;
+  if (S.tek === "panas-bumi" && H.wkp) { const d = terdekat(H.wkp.baris.filter((w) => w.lat != null), (w) => jarakKm(H.p, w)); if (d) wkp = { nama: d.item.nama, km: d.km, presisi: d.item.presisi }; }
+  return { skor, atlas, angin, potensi, wkp };
+}
+const tanpaData = () => `<i>${esc(t("cl.tanpa"))}</i>`;
+function kartuSumber(x) {
+  const { atlas: a, angin, potensi, wkp } = x, anginHtml = () => (angin ? `${angka(angin.ms, { desimal: 1 })} m/s (${esc(angin.kab)})` : tanpaData());
+  const judul = t("cl.kom.sumber") + ": " + t("pj.tek." + S.tek);
+  const taut = tautan({ surya: "/surya?tab=dasar", bayu: "/angin", hidro: "/hidro", "panas-bumi": "/panas-bumi", bioenergi: "/bioenergi" }[S.tek], "topik", "cl.taut.topik") + tautan("/investasi#biaya", "kalkulator", "cl.taut.biaya");
+  let isiHtml;
+  if (S.tek === "surya") isiHtml = a ? `<p class="cl-angka"><b>${N(a.pvout_kwh_per_kwp_tahun)}</b><span>${esc(t("cl.sat.pvout"))}</span></p>
+     <dl class="cl-d">${baris(t("cl.f.ghi"), N(a.ghi_kwh_per_m2_tahun) + " kWh/m2")}${baris(t("cl.f.sudut"), N(a.sudut_optimal_derajat) + " derajat")}${baris(t("cl.f.angin"), anginHtml())}</dl>
+     <p class="cl-bantu">${ikon("info", 14)}<span>${esc(a.kab ? tt("wil.cek.atlas", { kab: a.kab }) : t("cl.catatan.atlas"))}</span></p>` : kosongKartu("cl.tanpa_data");
+  else if (S.tek === "bayu") isiHtml = angin ? `<p class="cl-angka"><b>${angka(angin.ms, { desimal: 1 })}</b><span>m/s</span></p>
+     <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.catatan.angin", { kab: angin.kab }))}</span></p>` : kosongKartu("cl.tanpa_data");
+  else isiHtml = (potensi != null ? `<p class="cl-angka"><b>${angka(potensi, { desimal: 0 })}</b><span>${esc(t("cl.sat.potensi"))}</span></p>
+     <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.catatan.potensi"))}</span></p>` : kosongKartu("cl.tanpa_data"))
+    + (S.tek === "panas-bumi" ? `<dl class="cl-d">${baris(t("cl.f.wkp"), wkp ? `<b>${angka(wkp.km, { desimal: 1 })} km</b> ${esc(wkp.nama)}` : tanpaData())}</dl>` : "");
+  return kartu("sumber", { surya: "tek-surya", bayu: "angin" }[S.tek] ?? S.tek, judul, isiHtml, taut, buktiHtml("kajian"));
 }
 function kartuJaringan(j) {
   if (j.galat) return kartu("jaringan", "petir", t("cl.kom.jaringan"), galatKartu());
@@ -262,19 +301,21 @@ function kartuInter(j) {
 }
 
 function kartuHitung(kode, a, j) {
-  const daftar = tautanHitung({ prov: kode, pvout: a?.pvout_kwh_per_kwp_tahun, km: j.tercakup ? j.km : null });
+  const daftar = tautanHitung({ prov: kode, pvout: a?.pvout_kwh_per_kwp_tahun, km: j.tercakup ? j.km : null, tek: S.tek });
   return ex({ id: "clHitung", ikon: "kalkulator", topik: t("cl.hitung.ey"), judulHtml: esc(t("cl.hitung.j")), subHtml: esc(t("cl.hitung.sub")),
     isiHtml: '<div class="cl-aksi">' + daftar.map((x) => tautan(x.href, "kalkulator", "cl.hitung." + x.alat)).join("") + "</div>" });
 }
 function kartuSkor(r, kode) {
-  if (r.skor == null) return ex({ id: "clSkor", ikon: "kalkulator", topik: t("cl.ey.skor"), judulHtml: esc(t("cl.t.skor0")) + " " + hip(), subHtml: esc(t("cl.s.skor0")), isiHtml: "" });
+  const kurang = KOM.filter((k) => !r.kom[k]).map((k) => t("cl.kom." + k));
+  const celahHtml = () => (kurang.length ? `<p class="cl-peringatan">${ikon("peringatan", 14)}<span>${esc(t("cl.skor.tanpa", { daftar: kurang.join(", ") }))}</span></p>` : "");
+  if (r.skor == null) return ex({ id: "clSkor", ikon: "kalkulator", topik: t("cl.ey.skor"), judulHtml: esc(t("cl.t.skor0")) + " " + hip(), subHtml: esc(t("cl.s.skor0")), isiHtml: celahHtml() });
   const rows = KOM.filter((k) => r.kom[k]).map((k) => ({ label: t("cl.kom." + k), v: Math.max(0.5, r.kom[k].skor), teks: N(r.kom[k].skor), sorot: false }));
   rows.reduce((m, x) => (x.v < m.v ? x : m), rows[0]).sorot = true; // sorot = komponen terlemah
   const kelas = kelasSkor(r.skor);
   const gf = batang(rows, { maks: 100, label: t("cl.grafik.label") });
   return ex({ id: "clSkor", ikon: "kalkulator", topik: t("cl.ey.skor"), judulHtml: hlHtml("cl.t.skor", N(r.skor), { kelas: t("cl.skor." + kelas) }) + " " + hip(), subHtml: esc(t("cl.s.skor", { p: N(r.dasar) })),
     isiHtml: `<div class="cl-skor"><span class="jm-pil cl-skor-p ${KELAS_PIL[kelas]}"><b>${N(r.skor)}</b><span>${esc(t("cl.skor." + kelas))}</span></span><div class="cl-grafik">${gf}</div></div>
-      <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.skor.peringatan"))}</span></p>
+      ${celahHtml()}<p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.skor.peringatan"))}</span></p>
       <div class="cl-aksi">${tautan("/cek-lokasi#kawasan-hijau", "denah", "cl.taut.hijau")}${tautan("/radar", "berlian", "cl.taut.radar")}${tautan("/investasi?prov=" + kode + "#peluang", "kompas", "cl.taut.peluang")}${tautan("/metode#cek-lokasi", "metode", "cl.cara.tautan")}</div>` });
 }
 
@@ -290,18 +331,47 @@ async function hitung(jalan) {
   }
   if (jalan !== S.jalan) return;
   if (!kode) { el.innerHTML = `<div class="cl-kosong">${ikon("peringatan", 28)}<p>${esc(t("cl.luar"))}</p></div>`; return; }
-  el.innerHTML = [ex({ id: "clHasilDetail", ikon: "lokasi", topik: t("cl.ey.hasil"), judulHtml: hlHtml("cl.t.hasil", `${N(p.lat, 4)}, ${N(p.lng, 4)}`) + " " + est(), subHtml: esc(t("cl.s.hasil", { prov: NAMA_PROV.get(kode) })), isiHtml: `<div class="cl-grid" id="clGrid">${hantuHtml(3)}</div>` })].join("");
-  const [j, l, b, pj, ak, kb] = await Promise.all([jaringanDi(p), lahanDi(p), bahayaDi(p), proyekDi(p), atlasKab(), kabupatenDi(p, kode)]);
+  el.innerHTML = [ex({ id: "clHasilDetail", ikon: "lokasi", topik: t("cl.ey.hasil"), judulHtml: hlHtml("cl.t.hasil", `${N(p.lat, 4)}, ${N(p.lng, 4)}`) + " " + est(), subHtml: esc(t("cl.s.hasil", { prov: NAMA_PROV.get(kode) }) + (S.dariProv ? " " + t("cl.dari_prov", { prov: S.dariProv }) : "")), isiHtml: `<div class="cl-grid" id="clGrid">${hantuHtml(3)}</div>` })].join("");
+  const [j, l, b, pj, ak, kb, titik, wkp] = await Promise.all([jaringanDi(p), lahanDi(p), bahayaDi(p), proyekDi(p), atlasKab(), kabupatenDi(p, kode), muatTitik(), muatWkp()]);
   if (jalan !== S.jalan) return;
   S.kab = kb;
-  const lp = LH_PROV.get(kode), atlas = atlasTerdekat(ak, p, kode);
-  const r = skorLokasi({ pvout: atlas?.pvout_kwh_per_kwp_tahun ?? null, jaringanKm: j.tercakup ? j.km : null, lahan: l.galat ? null : l.kelas, bahaya: b.galat ? null : b.indeks, bpp: lp?.bpp?.rp_kwh ?? null, bppSemua: BPP_SEMUA });
-  $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(kode, atlas), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
-  el.insertAdjacentHTML("beforeend", kartuHitung(kode, atlas, j) + kartuSkor(r, kode) + kartuInter(j));
+  H = { p, kode, j, l, b, pj, titik, wkp, atlas: atlasTerdekat(ak, p, kode) };
+  const x = sumberTek(), r = skorTitik(x);
+  $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(x), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
+  el.insertAdjacentHTML("beforeend", kartuHitung(kode, H.atlas, j) + kartuSkor(r, kode) + kartuInter(j) + kartuLaporan());
   $("clInter").addEventListener("input", hitungInter);
+  $("clLaporan").addEventListener("click", (e) => { const a = e.target.closest("[data-laporan]"); if (a) laporan(a.dataset.laporan); });
   pasangPilih();
-  $("clKab")?.addEventListener("change", () => { S.kab = $("clKab").value; kabHasil(); });
+  $("clKab")?.addEventListener("change", () => { S.kab = $("clKab").value; kabHasil(); nanti(gambarTek); });
   kabHasil();
+}
+function skorTitik(x) {
+  const { kode, j, l, b } = H;
+  return skorLokasi({ sumber: x.skor, jaringanKm: j.tercakup ? j.km : null, lahan: l.galat ? null : l.kelas, bahaya: b.galat ? null : b.indeks, bpp: LH_PROV.get(kode)?.bpp?.rp_kwh ?? null, bppSemua: BPP_SEMUA });
+}
+/* hanya bagian yang bergantung pada teknologi/kabupaten; isian penaksir biaya tidak disentuh */
+function gambarTek() {
+  if (!H || !$("clSkor")) return;
+  const x = sumberTek();
+  $("clGrid").querySelector(".cl-tk-sumber").outerHTML = kartuSumber(x);
+  $("clHitung").outerHTML = kartuHitung(H.kode, H.atlas, H.j);
+  $("clSkor").outerHTML = kartuSkor(skorTitik(x), H.kode);
+}
+
+/* ---------- laporan pra-studi (CSV dan cetak; modul dimuat saat tombol ditekan) ---------- */
+function kartuLaporan() {
+  const tombol = (jenis, ik) => `<button type="button" class="jm-tbl" data-laporan="${esc(jenis)}">${ikon(ik, 16)}<span>${esc(t("cl.lap." + jenis))}</span></button>`;
+  return ex({ id: "clLaporan", ikon: "daftar2", topik: t("cl.lap.ey"), judulHtml: esc(t("cl.lap.j")), subHtml: esc(t("cl.lap.sub")),
+    isiHtml: `<div class="cl-aksi">${tombol("csv", "csv")}${tombol("cetak", "pdf")}</div><div id="clLapIsi" class="cl-lap"></div>` });
+}
+async function laporan(jenis) {
+  const x = sumberTek();
+  const [{ barisLaporan }, { keCsv }, { unduhBlob, cetak }] = await Promise.all([import("/cek_lokasi_laporan.js"), import("/inti/tabel_data.js"), import("/inti/aksi_ex.js")]);
+  const rows = barisLaporan({ t, N, tek: S.tek, H, x, r: skorTitik(x), kab: KABUPATEN.find((k) => k.kode === S.kab), prov: NAMA_PROV.get(H.kode), bpp: LH_PROV.get(H.kode)?.bpp,
+    tgl: { atlas: ATLAS.meta.diperbarui, angin: H.titik?.sumber?.find((s) => s.id === "angin-kab")?.tanggal, potensi: LH.dibangun_pada, wkp: H.wkp?.meta?.diperbarui, proyek: H.pj.tanggal, hari: new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), alamat: location.href } });
+  if (jenis === "csv") return unduhBlob(new Blob([keCsv(rows, bahasa())], { type: "text/csv;charset=utf-8" }), `meti-pra-studi-${S.tek}-${H.p.lat}_${H.p.lng}.csv`);
+  $("clLapIsi").innerHTML = `<table><thead><tr>${rows[0].map((v) => `<th scope="col">${esc(v)}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map((r) => `<tr>${r.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  cetak($("clLaporan"));
 }
 function kabHasil() {
   const el = $("clKabHasil"), k = KABUPATEN.find((x) => x.kode === S.kab);
@@ -343,7 +413,11 @@ function bukaPeta() {
 /* ---------- mulai ---------- */
 bukaPeta();
 {
-  const q = new URLSearchParams(location.search), p = q.has("lat") && q.has("lng") ? titikSah(q.get("lat"), q.get("lng")) : null;
+  const q = new URLSearchParams(location.search), py = bacaProyek();
+  const p = q.has("lat") && q.has("lng") ? titikSah(q.get("lat"), q.get("lng")) : py?.lat != null && py?.lng != null ? titikSah(py.lat, py.lng) : null;
+  /* ?prov= tanpa koordinat (tautan dari /potensi): titik ibu kota provinsi, sama dengan titik atlas */
+  const ibu = !p && ATLAS_PROV.get(q.get("prov"));
   if (p) setTitik(p.lat, p.lng);
+  else if (ibu) { S.dariProv = ibu.provinsi; setTitik(ibu.titik.lat, ibu.titik.lng, { geser: true }); }
 }
 document.addEventListener("jm:bahasa", () => location.reload());

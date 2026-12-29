@@ -289,7 +289,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const a = process.argv.slice(2);
   const nilai = (k, d) => (a.includes(k) ? a[a.indexOf(k) + 1] : d);
   const tanggal = nilai('--tanggal', process.env.TANGGAL_BANGUN || new Date().toLocaleDateString('sv-SE'));
-  // --kesegaran: hanya laporan kesegaran (dipakai bot; potret riwayat tidak tersimpan di runner, jadi tidak dibuat di sana).
+  // --kesegaran: hanya laporan kesegaran. Bot juga menjalankan --awal-git: potret sebelumnya dibangun ulang dari riwayat git, jadi tidak perlu disimpan.
   if (a.includes('--kesegaran')) console.log('kesegaran:', JSON.stringify(tulisKesegaran(tanggal).ringkas));
   else for (const l of jalankan({ tanggal, awalGit: a.includes('--awal-git'), hari: Number(nilai('--hari', 30)) })) console.log(l);
 }

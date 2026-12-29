@@ -7,7 +7,7 @@ import { pilihHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
 import { unggahHtml } from "/inti/unggah.js";
 import { PROV } from "/inti/prov_singkat.js";
-import { susunDraf, simpanDraf, bacaDraf, hapusDraf, kirimFoto } from "/inti/daftar_draf.js";
+import { susunDraf, simpanDraf, bacaDraf, hapusDraf, kirimFoto, salahLangkah, catatLangkah } from "/inti/daftar_draf.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 
 await mulaiHalaman();
@@ -24,7 +24,6 @@ const ukuran = (b) => (b >= 1048576 ? angka(b / 1048576, { desimal: 1 }) + " MB"
 const centang = '<svg class="dft-cek" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "nuklir", "penyimpanan"];
 const SEKTOR = Array.from({ length: 14 }, (_, i) => i + 1);
-const RE_SUREL = /^[^\s@]{1,64}@[^\s@.]+(\.[^\s@.]+)+$/;
 const RE_LACAK = /^[0-9a-f]{64}$/;
 const tx = (k) => `data-i18n="${k}"`;
 const medan = (id, kunci, { tipe = "text", maks = 120, auto = "off", perlu = false, mode = "" } = {}) =>
@@ -85,11 +84,14 @@ function bentuk() {
     if (e.target.id === "prov") mw();
   });
   f.addEventListener("input", simpan); f.addEventListener("change", simpan);
+  // begitu kolom yang ditandai diubah, tandanya hilang
+  for (const jenis of ["input", "change"]) f.addEventListener(jenis, (e) => { if (e.target.getAttribute("aria-invalid")) { $(e.target.getAttribute("aria-describedby"))?.remove(); e.target.removeAttribute("aria-invalid"); e.target.removeAttribute("aria-describedby"); } });
   $("dft-lanjut").addEventListener("click", () => { if (valid(S.langkah)) ke(S.langkah + 1); });
-  $("dft-balik").addEventListener("click", () => ke(S.langkah - 1));
+  $("dft-balik").addEventListener("click", () => (history.state?.dft > 1 && history.state.dft === S.langkah ? history.back() : ke(S.langkah - 1)));
   f.addEventListener("submit", (e) => { e.preventDefault(); if (valid(4)) kirim(); });
   org(); ke(1); S.siap = true;
 }
+addEventListener("popstate", (e) => { if ($("dft-form") && !S.terkirim) ke(e.state?.dft || 1, false); });
 /* muat ulang atau tab ditutup ponsel: isian dan langkah kembali */
 function pulihkan() {
   const d = bacaDraf(toko());
@@ -111,7 +113,7 @@ function mw() {
   p.hidden = !k;
   if (k) p.querySelector("span").textContent = t("dft.mw", { nama: PROV[k][0] });
 }
-function ke(n) {
+function ke(n, catat = true) {
   S.langkah = Math.min(4, Math.max(1, n));
   for (const s of isi.querySelectorAll("fieldset[data-langkah]")) s.hidden = +s.dataset.langkah !== S.langkah;
   for (const li of isi.querySelectorAll(".dft-langkah li")) { li.classList.toggle("on", +li.dataset.l === S.langkah); li.classList.toggle("selesai", +li.dataset.l < S.langkah); if (+li.dataset.l === S.langkah) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current"); }
@@ -119,24 +121,28 @@ function ke(n) {
   $("dft-lanjut").hidden = S.langkah === 4;
   $("dft-kirim").hidden = S.langkah !== 4;
   pesan("galat", "");
-  if (S.siap) isi.querySelector(".dft-langkah").scrollIntoView({ block: "nearest" });
+  if (S.siap) { isi.querySelector(".dft-langkah").scrollIntoView({ block: "nearest" }); if (catat) catatLangkah(history, S.langkah); }
   simpan();
 }
 const nilai = (id) => ($(id)?.value || "").trim();
-function valid(n) {
-  let salah = "";
-  if (n === 2) {
-    if (nilai("nama").length < 2) salah = "dft.salah.nama";
-    else if (!RE_SUREL.test(nilai("surel"))) salah = "dft.salah.surel";
-    else if (!/^\+?\d{6,18}$/.test(nilai("hp").replace(/[\s().-]/g, ""))) salah = "dft.salah.hp";
-  } else if (n === 3 && kat(S.jenis)?.organisasi && (!nilai("badan_nama") || !nilai("pj_nama") || !nilai("pj_kontak"))) salah = "dft.salah.org";
-  else if (n === 4) {
-    if (nilai("alasan").length < 10) salah = "dft.salah.alasan";
-    else if (!$("setuju").checked) salah = "dft.salah.setuju";
+function tandaiSalah(daftar) {
+  const f = $("dft-form");
+  for (const p of f.querySelectorAll(".dft-salah")) p.remove();
+  for (const el of f.querySelectorAll("[aria-invalid]")) { el.removeAttribute("aria-invalid"); el.removeAttribute("aria-describedby"); }
+  for (const [id, k] of daftar) {
+    const el = $(id), p = document.createElement("p");
+    el.setAttribute("aria-invalid", "true"); el.setAttribute("aria-describedby", id + "-salah");
+    p.className = "dft-salah"; p.id = id + "-salah"; p.setAttribute("data-i18n", k); p.textContent = t(k);
+    const wadah = el.closest(".jm-medan");
+    if (wadah) wadah.append(p); else el.closest("label").after(p);
   }
-  pesan("galat", salah ? t(salah) : "");
-  if (salah) $("dft-pesan").scrollIntoView({ block: "nearest" });
-  return !salah;
+  if (daftar.length) $(daftar[0][0]).focus();
+}
+function valid(n) {
+  const salah = salahLangkah(n, nilai, { organisasi: kat(S.jenis)?.organisasi, setuju: n === 4 && $("setuju").checked });
+  pesan("galat", "");
+  tandaiSalah(salah);
+  return !salah.length;
 }
 const nol = (v) => (v === "" ? null : v);
 async function kirim() {

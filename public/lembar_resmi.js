@@ -37,7 +37,7 @@ function kartuHtml(x) {
 export async function gambarResmi(el) {
   if (!D) {
     el.innerHTML = hantuHtml(4);
-    try { const r = await fetch("/data/angka_kunci.json"); if (!r.ok) throw new Error("angka"); D = await r.json(); } catch { el.innerHTML = galatHtml("umum"); return; }
+    try { const r = await fetch("/data/angka_kunci.json"); if (!r.ok) throw new Error("angka"); D = await r.json(); } catch { el.innerHTML = galatHtml("umum", true); return; }
   }
   const b = bahasaData(), f = fUntuk(b), hari = kini(), butir = D.angka.filter(dariSumberLuar).map((a) => butirAngka(a, b, f, hari));
   const n = (s) => butir.filter((x) => x.status === s).length;

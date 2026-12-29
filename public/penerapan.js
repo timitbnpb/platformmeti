@@ -139,10 +139,10 @@ try {
   } else {
     /* indeks bertab: sektor pengguna, katalog inovasi terapan, dan bahasan hibrida surya angin; dua yang terakhir dimuat saat dibuka */
     tabHalaman("pnrTabI", { label: "int.tab_label", tab: [
-      { k: "sektor", ikon: "pabrik", teks: "int.tab_sektor", panel: "pnrIndeks", muat: async () => { if (I) return; try { I = await muat("indeks"); gambarIndeks(); } catch { $("pnrIndeks").innerHTML = galatHtml("umum"); } } },
+      { k: "sektor", ikon: "pabrik", teks: "int.tab_sektor", panel: "pnrIndeks", muat: async () => { if (I) return; try { I = await muat("indeks"); gambarIndeks(); } catch { $("pnrIndeks").innerHTML = galatHtml("umum", true); } } },
       { k: "inovasi", ikon: "labu", teks: "int.tab", panel: "pnrInov", muat: pasangSekali("/inovasi_terapan.js", "pnrInov") },
       { k: "hibrida", ikon: "angin", teks: "hbr.tab", panel: "pnrHib", muat: pasangSekali("/hibrida_layar.js", "pnrHib") },
     ] });
     document.addEventListener("jm:bahasa", () => nanti(() => { if (I) gambarIndeks(); }));
   }
-} catch (e) { $("pnrIndeks").hidden = false; $("pnrRinci").hidden = true; $("pnrIndeks").innerHTML = kode ? `${kosongHtml("pnr.tak_ada")}<p class="pnr-taut pnr-tengah"><a class="jm-tbl" href="/penerapan">${esc(t("pnr.l.semua"))}</a></p>` : galatHtml("umum"); }
+} catch (e) { $("pnrIndeks").hidden = false; $("pnrRinci").hidden = true; $("pnrIndeks").innerHTML = kode ? `${kosongHtml("pnr.tak_ada")}<p class="pnr-taut pnr-tengah"><a class="jm-tbl" href="/penerapan">${esc(t("pnr.l.semua"))}</a></p>` : galatHtml("umum", true); }

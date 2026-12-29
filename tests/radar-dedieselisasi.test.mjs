@@ -17,7 +17,7 @@ test('hemat(): hitungan tangan 100 GWh, pangsa 50%, solar Rp20.000, skenario das
   dekat(h.bbm_miliar, 280);
   dekat(h.biaya_miliar, 165.861); /* kurs 18.429 */
   dekat(h.bersih_miliar, 114.139);
-  assert.equal(Math.round(h.mwp), Math.round(50e6 / (1400 * 0.8) / 1000)); /* 45 MWp */
+  assert.equal(Math.round(h.mwp), Math.round(50e6 / (1400 * 0.88) / 1000)); /* 41 MWp; hanya rugi baterai dan pengendali */
 });
 test('hemat(): skenario biaya naik, hemat bersih turun; pangsa naik, hemat BBM naik linear', () => {
   const a = hemat({ pltdGwh: 10, s: 0.5, hargaL: 23700, skenario: 'rendah' }), b = hemat({ pltdGwh: 10, s: 0.5, hargaL: 23700, skenario: 'tinggi' });

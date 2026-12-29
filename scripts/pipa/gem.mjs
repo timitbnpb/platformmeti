@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// Global Energy Monitor (CC BY 4.0, atribusi wajib) -> ringkasan Indonesia, pencocokan proyek, PLTU, kandidat lembaga.
+// Global Energy Monitor (atribusi wajib; lisensi: LISENSI_GEM) -> ringkasan Indonesia, pencocokan proyek, PLTU, kandidat lembaga.
 //   python3 -I scripts/panen/gem_xlsx.py <folder-xlsx> data-panen/gem/raw     (baca xlsx tak tepercaya, stdlib saja)
 //   node scripts/pipa/gem.mjs --bangun      raw -> data/gem/*.json, data/proyek_gem.json, data/strategis/pltu.json,
 //                                           data/direktori/kandidat_lembaga_gem.json
 //   node scripts/pipa/gem.mjs --terapkan    data/proyek_gem.json -> data-panen/proyek/{proyek,sumber}.jsonl (idempoten)
 //   node scripts/pipa/gem.mjs --selftest
 // Lalu: node scripts/pipa/potret.mjs. Tanpa jaringan. Tidak menimpa status bersumber lain: beda dicatat di beda_status.
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -14,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const RAW = path.join(ROOT, 'data-panen/gem/raw');
 const TGL_AMBIL = '2026-11-08';
-const LISENSI = 'CC BY 4.0';
+const LISENSI = LISENSI_GEM;
 // rilis dari nama berkas unduhan pemilik
 export const TRACKER = {
   solar: { nama: 'Global Solar Power Tracker', rilis: '2026-02', teknologi: 'surya', halaman: 'https://globalenergymonitor.org/projects/global-solar-power-tracker/' },
@@ -71,6 +72,7 @@ export function ringkasBaris(t, r, lembar) {
     nama: g(k.n), fase: g(k.f), nama_lokal: g(k.lokal), nama_lain: g(k.lain), kapasitas_mw: num(r[k.cap]), status: st, status_asli: g('Status'),
     tahun_mulai: tahun(r[k.mulai]), tahun_pensiun: tahun(r[k.akhir]), pemilik: pisahPihak(r[k.pemilik]), operator: k.operator ? pisahPihak(r[k.operator]) : [],
     provinsi: prov, wilayah_asli: kasar, kota: g(k.kota) || g('Location') || g('City') || g('City 1'),
+    transitionzero: g('TZ ID') ? true : null, // rekaman TransitionZero CC BY-NC: ditandai agar bisa dipisah
     lat, lon, akurasi: g(k.akur), gem_id: g(k.id), lokasi_id: g(k.lok), url_wiki: g('Wiki URL'), diriset: k.tgl ? tglGem(r[k.tgl]) : null,
   };
   if (lembar) o.lembar = lembar;
@@ -220,7 +222,7 @@ function bangun() {
     else dicatat.push({ tracker: t, gem_lokasi_id: g.lokasi_id, nama: g.nama, status: g.status, kapasitas_mw: g.kapasitas_mw, url_wiki: g.url_wiki });
   }
   const urut = (a, b) => (a.id || a.gem_lokasi_id).localeCompare(b.id || b.gem_lokasi_id);
-  tulis('data/proyek_gem.json', { _catatan: 'Hasil pencocokan GEM (CC BY 4.0) ke proyek kita. perkaya = isi ke baris yang ada (hanya bidang kosong/lemah; status berbeda TIDAK ditimpa, lihat beda_status); baru = kandidat berstatus operating/construction/pre-construction; dicatat = announced/shelved/cancelled. Diterapkan scripts/pipa/gem.mjs --terapkan.', tanggal: TGL_AMBIL, sumber: sumber.sort(urut), perkaya: perkaya.sort((a, b) => a.proyek_id.localeCompare(b.proyek_id)), beda_status, baru: baru.sort(urut), dicatat: dicatat.sort(urut) });
+  tulis('data/proyek_gem.json', { _catatan: 'Hasil pencocokan GEM (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)) ke proyek kita. perkaya = isi ke baris yang ada (hanya bidang kosong/lemah; status berbeda TIDAK ditimpa, lihat beda_status); baru = kandidat berstatus operating/construction/pre-construction; dicatat = announced/shelved/cancelled. Diterapkan scripts/pipa/gem.mjs --terapkan.', tanggal: TGL_AMBIL, sumber: sumber.sort(urut), perkaya: perkaya.sort((a, b) => a.proyek_id.localeCompare(b.proyek_id)), beda_status, baru: baru.sort(urut), dicatat: dicatat.sort(urut) });
   // PLTU
   const kar = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/karbon.json'), 'utf8')).baris.filter((c) => c.kelompok === 'pembangkit' && /coal/.test(c.jenis_aset) && c.lat != null);
   const plantGroups = kelompok(hasil.coal); const pakaiK = new Set(); const pembangkit = [];

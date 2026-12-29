@@ -1,4 +1,5 @@
 // GEM (CC BY 4.0): skema ringkasan, jumlah cocok, atribusi, PLTU, kandidat lembaga. Selftest pencocokan ada di scripts/pipa/gem.mjs.
+import { LISENSI_GEM } from '../public/data_unduh.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -14,7 +15,7 @@ test('gem.mjs --selftest', () => { assert.match(execFileSync('node', ['scripts/p
 for (const t of TRACKER) {
   test(`data/gem/${t}.json: skema dan atribusi`, () => {
     const d = j(`data/gem/${t}.json`);
-    assert.equal(d.lisensi, 'CC BY 4.0'); assert.match(d.atribusi, /Global Energy Monitor/); assert.match(d.rilis, /^2026-\d\d$/);
+    assert.equal(d.lisensi, LISENSI_GEM); assert.match(d.atribusi, /Global Energy Monitor/); assert.match(d.rilis, /^2026-\d\d$/);
     assert.equal(d.jumlah, JUMLAH[t]); assert.equal(d.baris.length, JUMLAH[t]);
     const ids = new Set();
     for (const b of d.baris) {
@@ -31,7 +32,7 @@ test('proyek_gem.json: jumlah cocok, sumber kajian beratribusi, status beda tida
   const d = j('data/proyek_gem.json');
   assert.ok(d.perkaya.length >= 60, 'cocok ' + d.perkaya.length); assert.ok(d.baru.length >= 100);
   const sid = new Map(d.sumber.map((s) => [s.id, s]));
-  for (const s of d.sumber) { assert.equal(s.tingkat_bukti, 'kajian'); assert.equal(s.lisensi, 'CC BY 4.0'); assert.match(s.url, /^https:\/\//); assert.match(s.atribusi, /Global Energy Monitor/); assert.match(s.tanggal_rilis, /^2026-\d\d$/); }
+  for (const s of d.sumber) { assert.equal(s.tingkat_bukti, 'kajian'); assert.equal(s.lisensi, LISENSI_GEM); assert.match(s.url, /^https:\/\//); assert.match(s.atribusi, /Global Energy Monitor/); assert.match(s.tanggal_rilis, /^2026-\d\d$/); }
   for (const c of d.perkaya) { assert.ok(sid.has(c.sumber_id)); assert.ok(!c.perubahan.status || !d.beda_status.some((b) => b.proyek_id === c.proyek_id), 'status diisi hanya bila kosong'); }
   for (const b of d.baru) { assert.equal(b.kandidat, true); assert.equal(b.tingkat_bukti, 'kajian'); assert.ok(['beroperasi', 'konstruksi', 'rencana'].includes(b.status[0].nilai)); assert.ok(sid.has(b.sumber_ids[0])); }
   for (const x of d.dicatat) assert.ok(['announced', 'shelved', 'cancelled', 'retired'].includes(x.status));
@@ -42,7 +43,7 @@ test('potret publik membawa sumber GEM dan kandidat', () => {
   const p = j('public/data/proyek.json'); const g = p.baris.filter((x) => (x.sumber || []).some((s) => /^gem-/.test(s.jenis)));
   assert.ok(g.length >= 150, 'baris dengan sumber GEM ' + g.length);
   assert.ok(p.baris.filter((x) => x.kandidat).length >= 100);
-  for (const x of g) for (const s of x.sumber.filter((s) => /^gem-/.test(s.jenis))) assert.ok(s.atribusi && s.url && s.lisensi === 'CC BY 4.0');
+  for (const x of g) for (const s of x.sumber.filter((s) => /^gem-/.test(s.jenis))) assert.ok(s.atribusi && s.url && s.lisensi === LISENSI_GEM);
 });
 
 test('pltu.json: unit lengkap, tertaut karbon, pensiun terbaca', () => {

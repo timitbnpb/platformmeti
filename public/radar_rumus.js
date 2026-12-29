@@ -1,6 +1,9 @@
 /* Rumus murni radar kabupaten dan dedieselisasi (tanpa DOM): dipakai pipa (scripts/pipa/*.mjs), halaman /radar, dan uji.
    Semua bobot dan asumsi di sini adalah HIPOTESIS terbuka, bukan prakiraan pasar. */
 import { KURS_USD_IDR } from "./inti/kurs.js";
+import { kwpPanel } from "./inti/alat_rumus.js";
+import { tautanHitung } from "./cek_lokasi_hitung.js";
+
 export const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi"];
 export const BOBOT_SEMUA = { pvout: 0.2, celah: 0.2, bpp: 0.2, harga: 0.1, akses: 0.1, pasar: 0.1, amdal: 0.05, perda: 0.05 };
 export const BOBOT_TEK = { sumber: 0.4, bpp: 0.2, harga: 0.1, akses: 0.1, pasar: 0.1, amdal: 0.05, perda: 0.05 };
@@ -60,7 +63,7 @@ export const skorTek = (tek, pn, kn) => skor(komponen(tek, pn, kn), tek === "sem
 export const ASUMSI = {
   sfc_l_kwh: 0.28, // konsumsi spesifik PLTD, kisaran 0,25 sampai 0,32 liter per kWh
   kurs: KURS_USD_IDR, // Rp per USD
-  efisiensi_sistem: 0.8, // rugi baterai, inverter, dan kotoran modul pada hitungan MWp
+  efisiensi_sistem: 0.88, // rugi baterai dan pengendali saja (Hipotesis); rugi inverter, kabel, dan debu sudah ada di PVOUT
   biaya_sen_usd_kwh: { rendah: 14, dasar: 18, tinggi: 24 }, // biaya PLTS + baterai di pulau terisolasi
   pangsa: [0.25, 0.5, 0.75],
 };
@@ -70,7 +73,7 @@ export function hemat({ pltdGwh, s, hargaL, skenario = "dasar", pvout = null, as
   const liter = kwh * asumsi.sfc_l_kwh;
   const bbm = liter * hargaL; // Rp
   const biaya = kwh * (asumsi.biaya_sen_usd_kwh[skenario] / 100) * asumsi.kurs; // Rp
-  return { kwh, liter, bbm_miliar: bbm / 1e9, biaya_miliar: biaya / 1e9, bersih_miliar: (bbm - biaya) / 1e9, mwp: pvout ? kwh / (pvout * asumsi.efisiensi_sistem) / 1000 : null };
+  return { kwh, liter, bbm_miliar: bbm / 1e9, biaya_miliar: biaya / 1e9, bersih_miliar: (bbm - biaya) / 1e9, mwp: pvout ? kwpPanel(kwh / 365, pvout, asumsi.efisiensi_sistem) / 1000 : null };
 }
 
 /** Harga solar (Rp/liter) saat nilai solar yang dihemat sama dengan biaya PLTS + baterai: di bawahnya penggantian rugi. */
@@ -79,3 +82,11 @@ export const hargaImpas = (skenario = "dasar", asumsi = ASUMSI) => ((asumsi.biay
 /** Tingkat skor tetap (HIPOTESIS): tinggi 55 ke atas, sedang 35 ke atas, selebihnya rendah. */
 export const tingkatSkor = (x) => (x === null || x === undefined ? null : x >= 55 ? "t" : x >= 35 ? "s" : "r");
 export const tingkatPrioritas = (x) => (x === null || x === undefined ? null : x >= 66 ? "t" : x >= 40 ? "s" : "r");
+
+/** Tautan dari satu kabupaten/kota ke /cek-lokasi (titik pusatnya) dan alat /hitung (provinsi terisi). Skor "semua": PLTS dan PLTB. */
+export function tautanKab(b, tek) {
+  const q = b.titik ? new URLSearchParams({ lat: b.titik[0], lng: b.titik[1], ...(tek === "semua" || tek === "surya" ? {} : { tek }) }) : null;
+  return { periksa: q ? "/cek-lokasi?" + q : null, hitung: (tek === "semua" ? ["surya", "bayu"] : [tek]).map((k) => ({ tek: k, href: tautanHitung({ prov: b.prov, pvout: b.pvout, tek: k })[0].href })) };
+}
+/** Rancangan desa mandiri dengan provinsi terisi; produksi PLTD provinsi tidak dibawa (bukan kebutuhan satu desa). */
+export const tautanDesa = (kode) => `/hitung#desa-mandiri?${new URLSearchParams({ prov: kode })}`;

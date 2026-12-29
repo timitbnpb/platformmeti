@@ -65,6 +65,7 @@ export function panelStatistik(panel) {
     <div class="sta-lama"><h3 class="jm-adm-sub">${ikon("cari", 20)}${esc(t("lal.lama"))}</h3>
     <div class="jm-bar jm-adm-bar1"><select data-ikon="tahun" class="jm-pilih" id="sHari" aria-label="${esc(t("sta.rentang"))}">${HARI.map((h) => `<option value="${h}"${h === S.hari ? " selected" : ""}>${esc(t("sta.hari", { n: h }))}</option>`).join("")}</select></div>
     <div id="sIsi" aria-live="polite"></div></div>
+    <div class="sta-lama" id="sAi" hidden></div>
     <div class="sta-lama"><h3 class="jm-adm-sub">${ikon("blokir", 20)}${esc(t("lal.tp.j"))}</h3><p class="jm-bantu sta-tp-ket">${esc(t("lal.tp.d"))}</p>
     <div class="jm-tab sta-seg" role="tablist" aria-label="${esc(t("sta.rentang"))}">${TAK_HARI.map((h) => `<button type="button" role="tab" data-tp="${Number(h)}" aria-selected="${h === S.tp ? "true" : "false"}" tabindex="${h === S.tp ? "0" : "-1"}">${esc(t("sta.hari", { n: h }))}</button>`).join("")}</div>
     <div id="sTak" aria-live="polite"></div></div>`;
@@ -168,6 +169,19 @@ export function panelStatistik(panel) {
       { k: "n", judul: t("lal.c.jumlah"), num: true, nilai: (r) => r.n, tampil: (r) => esc(angka(r.n)) }] });
   }
 
+  /* ---------- Tanya dan kuota AI (30 hari; pemakaian hari ini terhadap plafon) ---------- */
+  function gambarAi(ai) {
+    const el = panel.querySelector("#sAi");
+    el.hidden = !ai;
+    if (!ai) return;
+    el.innerHTML = `<h3 class="jm-adm-sub">${ikon("info", 20)}${esc(t("sta.ai.j"))}</h3><p class="jm-bantu">${esc(t("sta.ai.kuota", { n: angka(Math.min(ai.hari_ini, ai.plafon)), p: angka(ai.plafon) }))}${ai.hari_ini > ai.plafon ? ` <span class="jm-pil jm-pil-warn">${esc(t("sta.ai.habis"))}</span>` : ""}</p>
+      <div class="sta-masonry">${tabelKartu("sAiAlasan", "sta.ai.alasan", "info")}${tabelKartu("sAiHal", "sta.ai.halaman", "berita")}${tabelKartu("sAiGalat", "sta.ai.galat", "blokir")}</div>`;
+    const pasang = (id, kolomK, a, f) => pasangTabel(el.querySelector("#" + id), { kolom: kolom2(kolomK), baris: a.map(f), per: 10, satuan: "jm.pag.u.data" });
+    pasang("sAiAlasan", "lal.c.alasan", ai.alasan, (r) => [lab("thal.a.", r.kunci), r.jumlah]);
+    pasang("sAiHal", "sta.c.halaman", ai.halaman, (r) => [r.kunci, r.jumlah]);
+    pasang("sAiGalat", "sta.ai.model", ai.galat, (r) => [`${r.fitur}: ${r.model}`, r.galat]);
+  }
+
   /* ---------- statistik lama: halaman dan pencarian ---------- */
   async function muatLama() {
     if (S.ctl2) S.ctl2.abort();
@@ -181,8 +195,12 @@ export function panelStatistik(panel) {
       isi.innerHTML = `<div class="jm-adm-dua">${kartuGrafik("sta.halaman", "berita", titik("halaman"), "sta-g1")}${kartuGrafik("sta.cari", "cari", titik("cari"), "sta-g2")}</div>
         <div class="sta-masonry">${tabelKartu("sHal", "sta.top_halaman", "berita")}${tabelKartu("sCari", "sta.top_cari", "cari")}</div>`;
       const baris = (a, f) => (a || []).map((r) => [f(r.kunci), r.jumlah]);
+      gambarAi(d.ai);
       pasangTabel(isi.querySelector("#sHal"), { kolom: kolom2("sta.c.halaman"), baris: baris(d.halaman, String), per: 10, satuan: "jm.pag.u.data" });
-      pasangTabel(isi.querySelector("#sCari"), { kolom: kolom2("sta.c.kata"), baris: baris(d.cari, (k) => samar(String(k))), per: 10, satuan: "jm.pag.u.data" });
+      const tabelCari = (a) => pasangTabel(isi.querySelector("#sCariT"), { kolom: kolom2("sta.c.kata"), baris: baris(a, (k) => samar(String(k))), per: 10, satuan: "jm.pag.u.data" });
+      isi.querySelector("#sCari").innerHTML = `<label class="jm-centang"><input type="checkbox" id="sKosong"><span>${esc(t("sta.kosong_saja"))}</span></label><div id="sCariT"></div>`;
+      isi.querySelector("#sKosong").addEventListener("change", (e) => nanti(() => tabelCari(e.target.checked ? d.kosong : d.cari)));
+      tabelCari(d.cari);
     });
   }
 }

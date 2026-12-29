@@ -8,9 +8,14 @@ concurrency:
   group: uji-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
+  # node --test dibagi 4 tugas paralel: tiap berkas uji jatuh di tepat satu bagian (dijaga tests/operasional-rilis.test.mjs)
   uji:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        bagian: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
@@ -18,9 +23,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run uji
+      - run: node --test --test-concurrency=4 --test-shard=${{ matrix.bagian }}/4 tests/*.test.mjs tests/e2e/*.test.mjs
   browser:
-    needs: uji
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

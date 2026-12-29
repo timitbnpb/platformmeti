@@ -9,6 +9,7 @@ import { barisCari } from "/inti/cari_baris.js";
 import { riwayatHtml, simpan, hapusSatu, lupa } from "/inti/cari_riwayat.js";
 import { kartuAngka } from "/inti/cari_jawab.js";
 import { kosongCari } from "/inti/cari_kosong.js";
+import { catatCari } from "/inti/statistik.js";
 import { exHtml, cariHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { khUbin } from "/inti/kh.js";
@@ -44,6 +45,7 @@ function render() {
   aktif = -1; sinkronUrl();
   const jawaban = ada ? kartuAngka(S.q) : null;
   $("cariJawab").replaceChildren(...(jawaban ? [jawaban] : []));
+  if (ada && !sedangMuat) catatNanti(S.q, !total && !jawaban); // ganti jenis atau halaman dengan kata yang sama tidak dicatat ulang
   if (!ada || !total) {
     if (!ada) hasil.innerHTML = `${riwayatHtml()}<div class="jm-cari-contoh">${["cari.c1", "cari.c2", "cari.c3", "cari.c4", "cari.c5"].map((k) => `<button type="button" data-q="${esc(t(k))}">${esc(t(k))}</button>`).join("")}</div>`;
     else if (sedangMuat) hasil.innerHTML = `<p class="jm-cari-info">${ikon("cari2", 28)}<span>${esc(t("cari.memuat"))}</span></p>`;
@@ -70,6 +72,8 @@ function render() {
   }
   hasil.replaceChildren(frag);
 }
+let tercatat = "";
+const catatNanti = debounce((q, kosong) => { if (q !== tercatat) { tercatat = q; catatCari(q, kosong); } }, 1500);
 const susul = debounce(() => nanti(render), 60);
 const pilih = (i) => { const o = [...$("cariHasil").querySelectorAll("[role=option]")]; if (!o.length) return; aktif = (i + o.length) % o.length; o.forEach((e, k) => e.setAttribute("aria-selected", String(k === aktif))); o[aktif].scrollIntoView({ block: "nearest" }); };
 

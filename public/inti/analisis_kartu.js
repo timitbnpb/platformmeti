@@ -162,7 +162,7 @@ export function kartuAnalisis(id, el, param = {}) {
       });
     } catch (e) {
       console.error(e);
-      if (n === urut) el.innerHTML = galatHtml("layanan");
+      if (n === urut) el.innerHTML = galatHtml("layanan", true);
     }
   }
   return gambar();

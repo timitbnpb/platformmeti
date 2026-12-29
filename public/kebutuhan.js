@@ -47,4 +47,4 @@ try {
   const r = await fetch("/data/kebutuhan.json"); if (!r.ok) throw new Error(String(r.status));
   D = await r.json(); kini = dariHash() || D.kelompok[0].k;
   gambar(); if (location.hash) (document.getElementById(location.hash.slice(1)) || document.getElementById("kbIsi")).scrollIntoView();
-} catch (e) { isi.innerHTML = galatHtml("umum"); }
+} catch (e) { isi.innerHTML = galatHtml("umum", true); }

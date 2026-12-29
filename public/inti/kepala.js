@@ -230,7 +230,7 @@ if (typeof window !== "undefined" && !window.__jmPageshow) {
   addEventListener("pageshow", (e) => {
     if (!e.persisted || /^\/$|^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|sponsor|kta\/v\/)/.test(location.pathname)) return;
     fetch("/api/saya", { credentials: "same-origin", cache: "no-store" }).then((r) => r.json()).then((s) => {
-      if (s && s.masuk === false) location.replace("/masuk?ke=" + encodeURIComponent(location.pathname + location.search));
+      if (s && s.masuk === false) location.replace("/masuk?ke=" + encodeURIComponent(location.pathname + location.search + location.hash));
     }).catch(() => {});
   });
 }

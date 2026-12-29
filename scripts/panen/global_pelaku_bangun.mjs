@@ -92,7 +92,7 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
     const lengkap = semua.filter((p) => p.terverifikasi && p.negara_iso2), tunda = semua.filter((p) => !lengkap.includes(p)).map((p) => p.nama);
     const salah = lengkap.flatMap(validasi); if (salah.length) throw new Error(salah.join('; '));
     const medan = { negara: (p) => p.negara_iso2, tahun_berdiri: (p) => p.tahun_berdiri, halaman_indonesia: (p) => p.halaman_indonesia, kehadiran_indonesia: (p) => p.kehadiran_indonesia.length, portofolio: (p) => p.portofolio.length, minat_komitmen: (p) => p.minat_komitmen.length, proyek_indonesia: (p) => p.proyek_id.length, logo: (p) => p.logo };
-    tulisJson(path.join(ROOT, 'public/data/global/pelaku_global.json'), { lapis: 'publik', dibangun_pada: tgl, sumber: 'Wikidata (CC0), Wikipedia (CC BY-SA), beranda resmi, proyek.json, Global Energy Monitor (CC BY 4.0)', jumlah: lengkap.length, belum_terverifikasi: tunda, kelengkapan_persen: kelengkapan(lengkap, medan), ...indeks(lengkap), baris: lengkap.map(({ kategori, kepakaran, peran_rantai, terverifikasi, ...p }) => p) });
+    tulisJson(path.join(ROOT, 'public/data/global/pelaku_global.json'), { lapis: 'publik', dibangun_pada: tgl, sumber: 'Wikidata (CC0), Wikipedia (CC BY-SA), beranda resmi, proyek.json, Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))', jumlah: lengkap.length, belum_terverifikasi: tunda, kelengkapan_persen: kelengkapan(lengkap, medan), ...indeks(lengkap), baris: lengkap.map(({ kategori, kepakaran, peran_rantai, terverifikasi, ...p }) => p) });
     console.log(lengkap.length, 'pelaku; tunda:', tunda.join(', ') || '-', gabung(lengkap, tgl), JSON.stringify(kelengkapan(lengkap, medan)));
   }
 }

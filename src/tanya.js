@@ -4,7 +4,7 @@
 // Pertanyaan angka dijawab lebih dulu oleh alat data (tanya_alat.js) tanpa model; semua panggilan model lewat ai_pintu.js.
 import * as hak from "./hak.js";
 import { bacaBody, Galat, json, perlu, PRIVAT, sha } from "./util.js";
-import { kataKunci, verifikasiJawaban } from "./tanya_spek.js";
+import { kataKunci, pakaiTerjemahan, verifikasiJawaban } from "./tanya_spek.js";
 import { norm, jerami, skor } from "../public/inti/cari_rumus.js";
 import { aiJalan, uraiJson } from "./ai_pintu.js";
 import { jawabHalaman, konteksHalaman, maksudDari, rata, teksKonteks } from "./tanya_alat.js";
@@ -21,6 +21,18 @@ const SISTEM = "Kamu asisten data wiki energi terbarukan Indonesia. Jawab pertan
   "Pecah jawaban jadi klaim pendek berbahasa Indonesia. Tiap klaim WAJIB punya kutipan: nomor potongan (isi field segmen) dan teks yang disalin PERSIS (kata per kata) dari potongan itu, 1-2 kalimat. " +
   "Tiap angka dalam klaim harus tertulis di potongan yang dikutip; jangan menghitung, membulatkan, atau menambah pengetahuan di luar potongan. Bila potongan tidak menjawab, kembalikan klaim kosong. " +
   "Balas JSON: {\"klaim\":[{\"pernyataan\":\"...\",\"kutipan\":{\"segmen\":1,\"teks\":\"...\"}}]}.";
+
+// Bahasa jawaban = bahasa antarmuka. Kutipan selalu disalin persis dari sumber (Indonesia); pernyataan Indonesia tetap diperiksa mesin.
+const BAHASA_JAWAB = { en: "Inggris", zh: "Mandarin (aksara sederhana)" };
+export const perintah = (bahasa) => {
+  const b = BAHASA_JAWAB[bahasa];
+  return !b ? SISTEM : SISTEM + ` Pengguna memakai bahasa ${b}: tambahkan pada tiap klaim field "terjemahan" berisi pernyataan itu dalam bahasa ${b}, dengan angka yang sama persis ditulis sebagai digit. Field pernyataan tetap bahasa Indonesia dan kutipan.teks tetap disalin persis, tidak diterjemahkan.`;
+};
+const skema = (bahasa) => {
+  if (!BAHASA_JAWAB[bahasa]) return SKEMA;
+  const k = SKEMA.properties.klaim.items;
+  return { ...SKEMA, properties: { klaim: { type: "array", items: { ...k, properties: { ...k.properties, terjemahan: { type: "string" } }, required: [...k.required, "terjemahan"] } } } };
+};
 
 // Penanda potongan tak boleh dipalsukan oleh teks data.
 const netral = (s) => String(s ?? "").replace(/\[\s*POTONGAN/gi, "(POTONGAN").replace(/[\u0000-\u001f\u007f]/g, " ");
@@ -87,12 +99,12 @@ export async function muatData(env) {
 
 // Cache API per pertanyaan ternormalisasi + sidik data (tanggal bangun berkas + versi terpasang). Hanya jawaban model.
 const UMUR_CACHE = 21600;
-const kunciCache = async (env, data, q, sebelum, hal) => new Request("https://aset.internal/tanya-cache/" + await sha(JSON.stringify([rata(q), rata(sebelum), hal, data.sidik, env.CF_VERSION_METADATA?.id || ""])));
+const kunciCache = async (env, data, q, sebelum, hal, bahasa) => new Request("https://aset.internal/tanya-cache/" + await sha(JSON.stringify([rata(q), rata(sebelum), hal, bahasa, data.sidik, env.CF_VERSION_METADATA?.id || ""])));
 
 const SARAN_UMUM = ["Berapa bauran energi terbarukan?", "Proyek panas bumi di Jawa Barat", "Regulasi PLTS atap yang berlaku"];
 
-export async function tanya(env, akun, pertanyaan, sebelumnya, halaman) {
-  const q = bersih(pertanyaan);
+export async function tanya(env, akun, pertanyaan, sebelumnya, halaman, bahasaAntar) {
+  const q = bersih(pertanyaan), bahasa = BAHASA_JAWAB[bahasaAntar] ? bahasaAntar : "id";
   const sebelum = typeof sebelumnya === "string" ? sebelumnya.replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, 300) : "";
   if ((await hak.catatLaju(env, "ringkasan-ai:ty" + akun.id, 3600)) > BATAS_JAM || (await hak.catatLaju(env, "ringkasan-ai:hr" + akun.id, 86400)) > BATAS_HARI) throw new Galat("laju_terlampaui");
   const data = await muatData(env);
@@ -100,7 +112,7 @@ export async function tanya(env, akun, pertanyaan, sebelumnya, halaman) {
   const alat = jawabHalaman(data, q, sebelum, konteks);
   if (alat) return { pertanyaan: q, status: "jawab", ...alat, dibuang: 0, mode: "data", model: null };
   const maksud = maksudDari(sebelum, q, data.wilayah || []);
-  const cache = globalThis.caches?.default, kunci = cache && await kunciCache(env, data, q, sebelum, hal);
+  const cache = globalThis.caches?.default, kunci = cache && await kunciCache(env, data, q, sebelum, hal, bahasa);
   const simpanan = cache && await cache.match(kunci);
   if (simpanan) return { ...(await simpanan.json()), pertanyaan: q, dari_cache: true };
   const cari = [q, sebelum, hal].filter(Boolean).join(" ").slice(0, 300);
@@ -110,15 +122,16 @@ export async function tanya(env, akun, pertanyaan, sebelumnya, halaman) {
   const dasar = { pertanyaan: q, maksud, status: semua.length ? "potongan" : "kosong", jawaban: null, klaim: [], potongan: semua, dibuang: 0, mode: vek.length ? "vektor" : "kata", model: null, saran: SARAN_UMUM };
   if (!semua.length) return dasar;
   const hasil = await aiJalan(env, { fitur: "tanya", model: MODEL_TANYA, tanya: q,
-    masukan: { max_tokens: 900, temperature: 0.1, response_format: { type: "json_schema", json_schema: SKEMA },
-      messages: [{ role: "system", content: SISTEM }, { role: "user", content: (hal ? `HALAMAN YANG DIBUKA: ${netral(hal)}\n` : "") + (sebelum ? `PERTANYAAN SEBELUMNYA: ${netral(sebelum)}\n` : "") + `PERTANYAAN: ${netral(q)}\n\n` + semua.map((x) => `[POTONGAN ${x.n}] ${x.jenis}: ${x.judul}\n${x.teks}`).join("\n\n") }] },
+    masukan: { max_tokens: bahasa === "id" ? 900 : 1600, temperature: 0.1, response_format: { type: "json_schema", json_schema: skema(bahasa) },
+      messages: [{ role: "system", content: perintah(bahasa) }, { role: "user", content: (hal ? `HALAMAN YANG DIBUKA: ${netral(hal)}\n` : "") + (sebelum ? `PERTANYAAN SEBELUMNYA: ${netral(sebelum)}\n` : "") + `PERTANYAAN: ${netral(q)}\n\n` + semua.map((x) => `[POTONGAN ${x.n}] ${x.jenis}: ${x.judul}\n${x.teks}`).join("\n\n") }] },
     periksa: (mentah) => {
       const out = uraiJson(mentah);
       if (!Array.isArray(out?.klaim)) return {};
       // Keluaran model tak dipercaya: bentuk dipaksa, jumlah dan panjang dibatasi sebelum pemeriksa mesin.
       const rapi = out.klaim.slice(0, MAKS_KLAIM).filter((k) => typeof k?.pernyataan === "string" && k.pernyataan.length <= MAKS_PERNYATAAN
         && Number.isInteger(k.kutipan?.segmen) && typeof k.kutipan.teks === "string" && k.kutipan.teks.length <= 700);   // keluaran model tak berbentuk: potongan saja, bukan "tidak ditemukan"
-      const v = verifikasiJawaban(rapi, new Map(semua.map((x) => [x.n, x.teks])));
+      const kirim = new Map(semua.map((x) => [x.n, x.teks])), v = verifikasiJawaban(rapi, kirim);
+      if (bahasa !== "id") v.sah = pakaiTerjemahan(v.sah, rapi, kirim);
       return { nilai: v, sah: v.sah.length, dibuang: v.dibuang };
     } });
   if (!hasil) return dasar;   // AI tak tersedia, plafon, galat, atau keluaran tak berbentuk: potongan saja
@@ -143,6 +156,6 @@ export const rute = {
   "POST /api/tanya/nilai": async (req, env, ctx, p) => json(await nilai(env, perlu(p), await bacaBody(req, 2400)), 200, PRIVAT),
   "POST /api/tanya": async (req, env, ctx, p) => {
     const akun = perlu(p), b = await bacaBody(req, 2400);
-    return json(await tanya(env, akun, b.pertanyaan, b.sebelum, b.halaman), 200, PRIVAT);
+    return json(await tanya(env, akun, b.pertanyaan, b.sebelum, b.halaman, b.bahasa), 200, PRIVAT);
   },
 };

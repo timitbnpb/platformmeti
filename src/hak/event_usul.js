@@ -83,6 +83,8 @@ export async function eventUsulUbah(env, akun, id, d) {
         env.DB.prepare(`UPDATE event_usul SET ${kolom.map((k) => k + " = ?").join(", ")}, kuota = ?, status = ?, versi = versi + ?, dikirim_pada = CASE WHEN ? = 'menunggu' THEN unixepoch() ELSE dikirim_pada END, diubah = unixepoch() WHERE id = ? AND status = ? AND versi = ?`)
           .bind(...kolom.map((k) => n[k]), n.kuota, status, berubah ? 1 : 0, status, u.id, u.status, u.versi),
         jejak(env, akun, "ubah", "event_usul", u.id, status === u.status ? "event disunting" : "event disunting, " + status),
+        // REKOMENDASI-150 57: jadwal atau tempat berubah = kabar ke pendaftar (WHERE changes() > 0 di jejak(), jadi mengikuti UPDATE).
+        ...(["tanggal", "akhir", "jam_mulai", "jam_selesai", "mode", "lokasi", "tautan"].some((k) => (n[k] ?? null) !== (u[k] ?? null)) ? [jejak(env, akun, "ubah", "acara_kabar", u.slug, "jadwal")] : []),
         env.DB.prepare("UPDATE event_atur SET kuota = ?, diubah = unixepoch() WHERE event_id = ? AND ? = 'tayang' AND changes() > 0").bind(n.kuota, u.slug, status),
         jejak(env, akun, "ubah", "event_atur", u.slug, "kuota dari pembuat event"),
       ]);
@@ -113,6 +115,7 @@ export async function eventUsulBatal(env, akun, id) {
     const [r] = await env.DB.batch([
       env.DB.prepare("UPDATE event_usul SET status = 'batal', diubah = unixepoch() WHERE id = ? AND status = ?").bind(u.id, u.status),
       jejak(env, akun, "cabut", "event_usul", u.id, "event dibatalkan pembuat"),
+      jejak(env, akun, "cabut", "acara_kabar", u.slug, "batal"),
     ]);
     return r.meta.changes ? { status: "batal" } : { konflik: true };
   });

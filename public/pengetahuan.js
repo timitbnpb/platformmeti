@@ -50,12 +50,12 @@ async function daftar() {
     w.innerHTML = n ? D.map((d) => { const b = tampil.filter(([x]) => x === d).map(([, y]) => y); return b.length ? `${q.length ? `<h2>${esc(L(d.nama))}</h2>` : ""}${kelompokHtml(d, b)}` : ""; }).join("")
       + paginasiHtml({ hal: S.hal, total: n, per: PER, satuan: "pgt.u" }) + (!q.length && !S.tema && !S.st ? D[0].tabel.map((x) => tabelHtml(x)).join("") : "") : kosongHtml("pgt.kosong");
     document.getElementById("pgN").textContent = t(q.length ? "pgt.n_semua" : "pgt.n", { n: angka(n) });
-  } catch { w.innerHTML = galatHtml("umum"); }
+  } catch { w.innerHTML = galatHtml("umum", true); }
 }
 async function buku() {
   const w = document.getElementById("pgBuku"), k = kini;
   w.innerHTML = hantuHtml(5);
-  let d; try { d = await muat(k); } catch { w.innerHTML = galatHtml("umum"); return; }
+  let d; try { d = await muat(k); } catch { w.innerHTML = galatHtml("umum", true); return; }
   if (k !== kini) return;
   const hit = (s) => d.butir.filter((b) => b.periksa === s).length, ada = STATUS.filter((s) => hit(s));
   let x = 0;
@@ -84,7 +84,7 @@ async function tab() {
     w.innerHTML = hantuHtml(4);
     const f = await ambil("periksa/" + k).catch(() => null);
     if (k !== kini || S.tab !== "periksa") return;
-    w.innerHTML = f ? `<p class="pg-dg-kaki">${esc(t("pgt.dp.simpan"))}</p><div class="pg-galeri pg-satu">${f.daftar.map((x) => periksaHtml(x)).join("")}</div>` : galatHtml("umum");
+    w.innerHTML = f ? `<p class="pg-dg-kaki">${esc(t("pgt.dp.simpan"))}</p><div class="pg-galeri pg-satu">${f.daftar.map((x) => periksaHtml(x)).join("")}</div>` : galatHtml("umum", true);
     return;
   }
   w.innerHTML = `<div class="bo-saring">${cariHtml({ id: "pgQ", label: t("pgt.cari") })}${pilihHtml({ id: "pgT", ikon: "topik", label: t("pgt.tema"), nilai: S.tema, opsi: [["", t("pgt.semua_tema")], ...d.tema.map((x) => [x.k, L(x.nama)])] })}${pilihHtml({ id: "pgS", ikon: "centang", label: t("pgt.status"), nilai: S.st, opsi: [["", t("pgt.semua_status")], ...STATUS.map((s) => [s, t("pgt.st." + s)])] })}</div>

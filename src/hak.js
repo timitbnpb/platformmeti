@@ -24,13 +24,12 @@ export {
   URUT_AKUN, akunDaftarAdmin, akunSasaran, akunSasaranKelola, akunSandiSementara, sandiSementaraLewat, akunGantiSurel, gantiSurelSaya, gantiSurelAjukan,
   gantiSurelAntrean, gantiSurelPutus, akunMatikanTotp, gagalMasukCatat, sapuGagalMasuk, riwayatMasuk, saranNamaSurel, surelUsul
 } from "./hak/akun.js";
-// lonceng = kabar akun + kabar tulisan (media)
-import { pemberitahuan as kabarAkun } from "./hak/akun.js";
-import { tulisanKabar } from "./hak/tulisan.js";
+// lonceng (src/hak/kabar.js) + pengingat acara
+import { pemberitahuan as kabarAkun } from "./hak/kabar.js";
 import { pengingatKabar } from "./hak/pengingat.js";
 export async function pemberitahuan(env, akun, sejak, sekarang) {
   const r = await kabarAkun(env, akun, sejak, sekarang);
-  const lain = [...(await tulisanKabar(env, akun, r.sejak)), ...(await pengingatKabar(env, akun, r.sejak))];
+  const lain = await pengingatKabar(env, akun, r.sejak);
   return { ...r, butir: [...r.butir, ...lain], jumlah: r.jumlah + lain.reduce((a, x) => a + x.jumlah, 0) };
 }
 export {
@@ -48,7 +47,7 @@ export {
   pesanAdminBalas, pesanAdminStatus
 } from "./hak/pesan.js";
 export {
-  eventHitung, eventPeserta, BUTIR_SURVEI_EVENT, eventTiketSaya, eventHadirSaya, eventDaftarUntukToken, eventHadirCatat,
+  eventHitung, eventPeserta, BUTIR_SURVEI_EVENT, eventTiketSaya, eventHadirSaya, eventDaftarUntukToken, eventHadirCatat, eventPembuat, eventKelolaSaya, eventHadirPembuat, eventTutupPembuat,
   eventTutupAtur, periksaSurveiEvent, eventSurveiJawab, eventLaporan
 } from "./hak/event.js";
 export {
@@ -70,6 +69,7 @@ export {
   BAGIAN_PRIVASI, JENIS_RIWAYAT, MAKS_RIWAYAT, profilBaca, profilSimpan, profilFotoKunci, profilFotoSet,
   profilRiwayatTambah, profilRiwayatUbah, profilRiwayatHapus, sesiSayaDaftar, sesiSayaCabut, sesiSayaCabutLain
 } from "./hak/profil.js";
+export { dataSaya } from "./hak/profil.js";
 export {
   KOTAK_JENIS, kotakAdmin, kotakHitung, kotakAmbil, kotakLepas
 } from "./hak/kotak.js";
@@ -177,8 +177,8 @@ export {
 export {
   SURVEI_TAHUNAN, tahunSurvei, periksaSurveiTahunan, surveiSaya, surveiJawab, surveiAgregat
 } from "./hak/survei.js";
-export { aiCatat, aiNilaiCatat } from "./hak/ai.js";
-export { pantauGalat, pantauCepat, tugasCatat, pantauAdmin } from "./hak/kesehatan.js";
+export { aiCatat, aiNilaiCatat, aiRingkas } from "./hak/ai.js";
+export { pantauGalat, pantauCepat, tugasCatat, tugasHarianSukses, pantauAdmin } from "./hak/kesehatan.js";
 export * from "./hak/setoran.js";
 export * from "./hak/halaman_lembaga.js";
 export * from "./hak/surat.js";

@@ -114,7 +114,7 @@ export function panelKotak(panel) {
     return `<div class="jm-sel-aksi"><a class="jm-tbl jm-tbl-kecil jm-tbl-utama" href="${esc(alat)}" ${alat.startsWith("/admin?tab=") ? ` data-ke="${esc(alat.slice(11))}"` : ""}${luar ? ' target="_blank" rel="noopener noreferrer"' : ""}>${ikon("panah-kanan", 16)}${esc(t("kt.a.buka"))}</a>${tombol}</div>`;
   };
   function gambar() {
-    if (S.galat) { $("ktDaftar").innerHTML = keadaan(S.galat); return; }
+    if (S.galat) { $("ktDaftar").innerHTML = keadaan(S.galat, true); return; }
     const sekarang = kini();
     tabel = pasangTabel($("ktDaftar"), { baris: S.butir, per: 25, cari: true, url: true, kosong: "kt.kosong", satuan: "kt.pag", awal: { k: "umur", arah: -1 }, kelas: "jm-adm-tabel-k",
       idBaris: (x) => x.jenis + "|" + x.id,

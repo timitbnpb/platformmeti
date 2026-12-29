@@ -29,7 +29,7 @@ export function bursaHtml(d) {
 export async function pasang(el) {
   let d;
   const gambar = () => { el.innerHTML = bursaHtml(d); pasangBar(el); };
-  try { d = await fetch("/data/karbon_bursa.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan"); return; }
+  try { d = await fetch("/data/karbon_bursa.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan", true); return; }
   gambar();
   document.addEventListener("jm:bahasa", gambar);
 }

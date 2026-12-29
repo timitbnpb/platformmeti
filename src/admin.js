@@ -1,5 +1,6 @@
 // admin.js: koreksi publik + putusan, statistik agregat, konten beranda, jejak admin (migrasi 0010). Semua D1 lewat hak.js.
 import * as hak from "./hak.js";
+import { PLAFON_AI } from "./ai_pintu.js";
 import { petaHalaman } from "./lalin.js";
 import { acak, bacaBiner, bacaBody, bacaPotret, cacheTepi, formTerbatas, gagal, ipHash, json, perlu, PRIVAT, sha } from "./util.js";
 import { adaMetadata, disposisi } from "./agenda.js";
@@ -32,7 +33,7 @@ const RE_ID = /^[A-Za-z0-9_.:-]{1,80}$/, RE_KOLOM = /^[a-z0-9_]{1,60}$/, RE_BERK
 // Kata cari: huruf kecil, spasi dirapatkan, maks 60; dibuang bila mirip surel/telepon (>= 8 digit) atau < 2 huruf.
 export function normalisasiCari(v) {
   if (typeof v !== "string") return null;
-  const k = v.toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60).trim();
+  const k = v.toLowerCase().replace(/[\s\u0000-\u001F]+/g, " ").trim().slice(0, 60).trim();   // karakter kendali dibuang: \u0001 = penanda "tanpa hasil" (hak/admin.js)
   if (k.length < 2 || k.includes("@") || (k.match(/\d/g) || []).length >= 8 || /^https?:/.test(k)) return null;
   return k;
 }
@@ -126,7 +127,9 @@ export const rute = {
   "GET /api/admin/statistik": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);
     const r = await hak.statistikAdmin(env, akun, new URL(req.url).searchParams.get("hari") ?? 30);
-    return r ? json(r, 200, PRIVAT) : NONAKTIF();
+    if (!r) return NONAKTIF();
+    const ai = await hak.aiRingkas(env, akun);   // null = tabel AI belum ada: statistik lain tetap tampil
+    return json({ ...r, ai: ai && { ...ai, hari_ini: await hak.bacaLaju(env, "ringkasan-ai:ai-semua", 86400), plafon: PLAFON_AI } }, 200, PRIVAT);
   },
 
   // Lalu lintas orang vs AI (0020): GET /api/admin/lalin?r=24j|7h|30h|semua; r=kini hanya "sedang membaca" untuk penyegaran berkala
@@ -159,7 +162,7 @@ export const rute = {
     if ((await hak.sistem.catatLaju(env, "cari:st" + ip, 60)) > 120) return gagal("laju_terlampaui");
     // unik harian: kunci laju = hash(ip|kata) pada jendela sehari; hit pertama = koneksi baru. Hash tak masuk statistik_harian.
     const unik = b.jenis === "cari" && (await hak.sistem.catatLaju(env, "cari:u" + (await sha(ip + "|" + kunci)).slice(0, 24), 86400)) === 1;
-    await hak.statistikHit(env, b.jenis, kunci, unik);
+    await hak.statistikHit(env, b.jenis, kunci, unik, b.jenis === "cari" && b.kosong === 1);
     return new Response(null, { status: 204 });
   },
 

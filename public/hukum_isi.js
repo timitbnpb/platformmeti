@@ -78,7 +78,7 @@ async function jalankanCari() {
   hasil.innerHTML = hantuHtml(4);
   const u = new URLSearchParams({ q: S.q.trim(), hal: S.hal }); for (const k of ["jenis", "tahun", "status"]) if (S[k]) u.set(k, S[k]);
   let d;
-  try { d = await ambil("/api/hukum/cari?" + u); } catch (e) { hasil.innerHTML = e.status === 422 ? kosongHtml("hk.cari.kosong") : galatHtml(e.kode); return; }
+  try { d = await ambil("/api/hukum/cari?" + u); } catch (e) { hasil.innerHTML = e.status === 422 ? kosongHtml("hk.cari.kosong") : galatHtml(e.kode, true); return; }
   if (!d) { hasil.innerHTML = tidakAktif(); return; }
   saringHtml(d.per_jenis); el("hhapus").hidden = !adaFilter();
   if (!d.hasil.length) { hasil.innerHTML = kosongHtml("hk.cari.kosong"); hal.replaceChildren(); return; }
@@ -125,7 +125,7 @@ async function tampilDokumen(id, seg) {
   const w = el("panelDokumen");
   w.innerHTML = `<div class="hk-panel">${hantuHtml(6)}</div>`;
   let d;
-  try { d = await ambil("/api/hukum/dok?id=" + encodeURIComponent(id)); } catch (e) { w.innerHTML = `<div class="hk-panel">${e.status === 404 ? kosongHtml("hk.dok.tak_ada", { data: "balik", kunci: "hk.dok.balik" }) : galatHtml(e.kode)}</div>`; return; }
+  try { d = await ambil("/api/hukum/dok?id=" + encodeURIComponent(id)); } catch (e) { w.innerHTML = `<div class="hk-panel">${e.status === 404 ? kosongHtml("hk.dok.tak_ada", { data: "balik", kunci: "hk.dok.balik" }) : galatHtml(e.kode, true)}</div>`; return; }
   if (!d) { w.innerHTML = tidakAktif(); return; }
   const o = d.dok, pdf = (o.pdf || []).map(urlAman).find(Boolean), kat = KAT || await muatKatalog().catch(() => null);
   const info = [[t("hk.dok.jenis"), label("hk.j.", o.singkatan)], [t("hk.dok.nomor"), `${o.nomor ?? "-"}/${o.tahun ?? "-"}`], [t("hk.dok.tetap"), o.tgl_tetap ? tanggal(o.tgl_tetap) : "-"], [t("hk.dok.sumberdom"), o.sumber || "-"],
@@ -235,7 +235,7 @@ async function kirimTanya(q) {
   if (q.length < 5) { out.innerHTML = kosongHtml("hk.tanya.pendek"); return; }
   out.innerHTML = hantuHtml(3);
   let d;
-  try { d = await ambil("/api/hukum/tanya", { metode: "POST", badan: { pertanyaan: q } }); } catch (e) { out.innerHTML = e.status === 429 ? kosongHtml("hk.tanya.laju") : e.status === 422 ? kosongHtml("hk.tanya.pendek") : galatHtml(e.kode); return; }
+  try { d = await ambil("/api/hukum/tanya", { metode: "POST", badan: { pertanyaan: q } }); } catch (e) { out.innerHTML = e.status === 429 ? kosongHtml("hk.tanya.laju") : e.status === 422 ? kosongHtml("hk.tanya.pendek") : galatHtml(e.kode, true); return; }
   if (!d) { out.innerHTML = tidakAktif(); return; }
   out.innerHTML = `<div class="hk-jawab" id="hj"></div>`;
   const j = el("hj");

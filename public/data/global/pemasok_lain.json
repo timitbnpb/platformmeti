@@ -1,7 +1,7 @@
 {
  "lapis": "publik",
  "dibangun_pada": "2026-11-08",
- "sumber": "Wikidata (CC0), beranda resmi perusahaan, proyek.json, Global Energy Monitor (CC BY 4.0)",
+ "sumber": "Wikidata (CC0), beranda resmi perusahaan, proyek.json, Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
  "jumlah": 74,
  "belum_lengkap": [],
  "kelengkapan_persen": {
@@ -2564,7 +2564,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 70,
      "status": "pre-construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Bantaeng_wind_farm",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -3204,7 +3204,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 64,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Blawan_Ijen_geothermal_project",
      "tingkat_bukti": "via-pihak-ketiga"
     },
@@ -3215,7 +3215,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 40,
      "status": "pre-construction",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Toka_Tindung_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }
@@ -3977,7 +3977,7 @@
      "peran": "pemilik/mitra (daftar pemilik GEM)",
      "kapasitas_mw": 223,
      "status": "operating",
-     "sumber": "Global Energy Monitor (CC BY 4.0)",
+     "sumber": "Global Energy Monitor (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))",
      "sumber_url": "https://www.gem.wiki/Sorik_Marapi_geothermal_power_plant",
      "tingkat_bukti": "via-pihak-ketiga"
     }

@@ -45,6 +45,12 @@ export function amanKe(ke) {
   return typeof ke === "string" && /^\/(?![/\\])/.test(ke) && !/[\u0000-\u001f]/.test(ke) ? ke : "/";
 }
 
+/** Tujuan sesudah masuk: bagian halaman (#konsultasi) ikut bila parameter ke belum memuatnya. Fragmen tiket TOTP tidak pernah ikut. Tetap hanya jalur dalam situs. */
+export function tujuanKe(ke, hash = "") {
+  const u = amanKe(ke);
+  return u !== "/" && !u.includes("#") && /^#(?!totp=)[^\s\\]+$/.test(hash) ? u + hash : u;
+}
+
 /* ---------- API (DT §4.3) ---------- */
 
 export class GalatApi extends Error {
@@ -93,7 +99,13 @@ export function kosongHtml(kunciPesan, aksi) {
   return `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(t(kunciPesan))}</p>${tombol}</div>`;
 }
 
-export const galatHtml = (kode) => `<div class="jm-galat" role="alert">${ikon("peringatan", 32)}<p>${esc(galatTeks(kode))}</p><button type="button" class="jm-tbl" data-aksi="ulang">${esc(t("jm.galat.ulang"))}</button></div>`;
+/* Sesi berakhir: "Coba lagi" akan gagal terus, jadi tawarkan Masuk yang kembali ke halaman ini.
+   muatUlang: pemanggil tidak memasang pendengar klik sendiri, pendengar di bawah yang memuat ulang halaman. */
+export function galatHtml(kode, muatUlang = false) {
+  return `<div class="jm-galat" role="alert">${ikon("peringatan", 32)}<p>${esc(galatTeks(kode))}</p>${/^belum[-_]masuk$/.test(kode)
+    ? `<a class="jm-tbl jm-tbl-utama" href="/masuk?ke=${encodeURIComponent(location.pathname + location.search + location.hash)}">${esc(t("jm.masuk"))}</a>`
+    : `<button type="button" class="jm-tbl" data-aksi="ulang"${muatUlang ? " data-muat-ulang" : ""}>${esc(t("jm.galat.ulang"))}</button>`}</div>`;
+}
 
 /** Pesan dalam formulir: jenis "galat" atau "ok". */
 export function pesanHtml(jenis, teks) {
@@ -124,6 +136,7 @@ export function rupiah(n, { ringkas = false, desimal } = {}) {
 /* ---------- tab: panah dan roving tabindex untuk SEMUA role="tablist" (satu pendengar, tanpa salinan per layar) ---------- */
 
 if (typeof document !== "undefined") {
+  document.addEventListener("click", (e) => { if (e.target.closest?.("[data-muat-ulang]")) location.reload(); });
   const tabDi = (l) => [...l.querySelectorAll('[role="tab"]')].filter((b) => b.closest('[role="tablist"]') === l && !b.disabled && !b.hidden);
   const putar = (l) => { const s = tabDi(l), on = s.find((b) => b.getAttribute("aria-selected") === "true") || s[0]; for (const b of s) b.tabIndex = b === on ? 0 : -1; return on; };
   let tikus = false;

@@ -1,11 +1,11 @@
 /* /tanya: percakapan tanya jawab atas data wiki. Riwayat HANYA di sessionStorage peramban (hilang saat tab ditutup, tidak pernah ke server). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
-import { esc, ikon, api } from "/inti/umum.js";
+import { esc, ikon } from "/inti/umum.js";
 import { exHtml, cariHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
 import { saatBahasa } from "/analisis.js";
-import { kartuJawab, tanyaMuat, tanyaRusak } from "/inti/tanya_kartu.js";
+import { kartuJawab, tanyaKirim, tanyaMuat, tanyaRusak } from "/inti/tanya_kartu.js";
 
 const $ = (id) => document.getElementById(id), KUNCI = "jm.tanya.riwayat", MAKS = 20;
 // Contoh per jenis pertanyaan (saling lepas). Teksnya di kamus, sama di tiap bahasa karena data dan alatnya berbahasa Indonesia.
@@ -46,7 +46,7 @@ async function tanya(q) {
   tunggu.innerHTML = tanyaMuat();
   $("tnyHasil").querySelector(".tny-tunggu")?.remove(); tunggu.className = "tny-tunggu"; $("tnyHasil").append(tunggu);
   try {
-    const d = await api("/api/tanya", { metode: "POST", badan: { pertanyaan: q, sebelum }, signal: ctl.signal });
+    const d = await tanyaKirim(q, ctl.signal, { sebelum });
     riwayat = [d, ...riwayat.filter((r) => r.pertanyaan !== d.pertanyaan)].slice(0, MAKS); simpan(riwayat);
     gambar(); $("tnyQ").value = "";
     $("tnyHasil").lastElementChild?.scrollIntoView({ block: "start" });

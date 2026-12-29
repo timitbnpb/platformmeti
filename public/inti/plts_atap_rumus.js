@@ -17,13 +17,17 @@ export const kelompokAsumsi = (kelompok) => (kelompok === "rumah tangga" ? "ruma
 
 const nilai = (a) => (a && typeof a === "object" ? a.nilai : a);
 
+/** Rekening minimum pelanggan pascabayar dalam kWh per bulan: 40 jam nyala x daya tersambung (VA). Aturan PLN, belum dicocokkan ke naskah resmi. */
+export const kwhMinimum = (dayaVA) => (dayaVA > 0 ? (40 * dayaVA) / 1000 : 0);
+
 /**
  * hitungPltsAtap({ tarif, tagihan, pvout, asumsi, kelompok?, daya? })
  *  tarif   Rp/kWh (objek golongan juga boleh: { tarif_idr_per_kwh, golongan, kelompok, subsidi })
+ *  minimum true = pascabayar: tagihan sesudah PLTS tidak turun di bawah rekening minimum (perlu daya). ppj persen: pajak penerangan jalan di dalam tagihan.
  *  luas m2 atap (opsional, membatasi kWp); tagihan Rp/bulan; pvout kWh/kWp/tahun; asumsi = bagian "asumsi" dari plts_atap_hitung.json.
  * Mengembalikan null bila masukan tidak valid.
  */
-export function hitungPltsAtap({ tarif, tagihan, pvout, asumsi, kelompok, daya, luas }) {
+export function hitungPltsAtap({ tarif, tagihan, pvout, asumsi, kelompok, daya, luas, minimum = false, ppj = 0 }) {
   const g = tarif && typeof tarif === "object" ? tarif : { tarif_idr_per_kwh: tarif };
   const harga = Number(g.tarif_idr_per_kwh);
   kelompok = kelompok || g.kelompok;
@@ -36,7 +40,9 @@ export function hitungPltsAtap({ tarif, tagihan, pvout, asumsi, kelompok, daya, 
   const degr = nilai(um.degradasi_persen_per_tahun) / 100, naik = nilai(um.kenaikan_tarif_persen_per_tahun) / 100, umur = nilai(um.umur_tahun);
   const inv = { tahun: nilai(um.ganti_inverter_tahun), persen: nilai(um.ganti_inverter_persen_capex) / 100 };
 
-  const kwhBulan = tagihan / harga, kwhTahun = kwhBulan * 12;
+  const pajak = 1 + (ppj > 0 ? ppj / 100 : 0);
+  const kwhBulan = tagihan / pajak / harga, kwhTahun = kwhBulan * 12;
+  const minBulan = minimum ? kwhMinimum(daya) : 0, maksHemat = minBulan ? Math.max(0, kwhBulan - minBulan) * 12 : Infinity;
   const ideal = Math.ceil(((kwhTahun * siang) / (pvout * porsi)) * 10) / 10;
   const batas = daya ? daya / 1000 : null;
   const atap = luas > 0 ? luas / nilai(um.luas_per_kwp_m2) : Infinity;
@@ -47,16 +53,16 @@ export function hitungPltsAtap({ tarif, tagihan, pvout, asumsi, kelompok, daya, 
   let kum = -capex, balik = null;
   for (let y = 1; y <= umur; y++) {
     const pakai = Math.min(produksi * (1 - degr) ** (y - 1) * porsi, kwhTahun * siang);
-    const arus = pakai * harga * (1 + naik) ** (y - 1) - omTahun - (y === inv.tahun ? capex * inv.persen : 0);
+    const arus = Math.min(pakai, maksHemat) * harga * pajak * (1 + naik) ** (y - 1) - omTahun - (y === inv.tahun ? capex * inv.persen : 0);
     if (balik === null && kum + arus >= 0) balik = y - 1 + -kum / arus;
     kum += arus;
   }
   const pakai1 = Math.min(produksi * porsi, kwhTahun * siang);
-  const hemat = pakai1 * harga, bersih = hemat - omTahun;
+  const hemat = Math.min(pakai1, maksHemat) * harga * pajak, bersih = hemat - omTahun;
   return {
     kwhBulan, kwhTahun, kwp, kwpIdeal: ideal, terbatasAtap: ideal > atap, melebihiDaya: batas !== null && kwp > batas, dayaKwp: batas,
     produksiKwhTahun: produksi, pakaiSendiriKwhTahun: pakai1, penghematanTahun: hemat, penghematanBersihTahun: bersih,
-    persenTagihan: Math.min(100, (pakai1 / kwhTahun) * 100), capex, omTahun, balikModalTahun: balik, labaBersihUmur: kum, subsidi: !!g.subsidi,
+    persenTagihan: Math.min(100, (hemat / (tagihan * 12)) * 100), rekeningMinimumBulan: minBulan * harga * pajak, capex, omTahun, balikModalTahun: balik, labaBersihUmur: kum, subsidi: !!g.subsidi,
     luasM2: kwp * nilai(um.luas_per_kwp_m2),
   };
 }

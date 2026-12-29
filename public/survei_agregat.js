@@ -24,7 +24,7 @@ export async function pasangSurveiAgregat(el, { tahun } = {}) {
   el.innerHTML = bungkus("", hantuHtml(4));
   let d;
   try { d = await api("/api/survei-tahunan/agregat" + (tahun ? "?tahun=" + encodeURIComponent(tahun) : "")); }
-  catch (e) { el.innerHTML = e.status === 403 || e.kode === "fitur_belum_aktif" ? "" : bungkus("", galatHtml(e.kode || "umum")); return; }
+  catch (e) { el.innerHTML = e.status === 403 || e.kode === "fitur_belum_aktif" ? "" : bungkus("", galatHtml(e.kode || "umum", true)); return; }
   if (d.tersembunyi) { el.innerHTML = bungkus(esc(t("svt.ag.th", { th: d.tahun })), `<div class="jm-kosong">${ikon("kunci", 32)}<p>${esc(t("svt.ag.sembunyi", { k: angka(d.k) }))}</p></div>${drafHtml()}`); return; }
   el.innerHTML = bungkus(esc(t("svt.ag.sub", { th: d.tahun, n: angka(d.n) })), `${drafHtml()}<div class="sva-kisi">${BUTIR.map((b) => tabelHtml(b, d)).join("")}</div><p class="jm-bantu">${esc(t("svt.ag.catatan", { k: angka(d.k) }))}</p>`);
 }

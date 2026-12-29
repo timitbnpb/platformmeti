@@ -14,7 +14,7 @@ export async function pasang(el) {
   try {
     const ambil = async (f) => { const r = await fetch("/data/" + f); if (!r.ok) throw new Error(f); return r.json(); };
     [D, P] = await Promise.all([ambil("dunia10.json"), ambil("teks_dunia10.json"), muatTeks("dunia10")]);
-  } catch { el.innerHTML = galatHtml("layanan"); return; }
+  } catch { el.innerHTML = galatHtml("layanan", true); return; }
   let k = new URLSearchParams(location.search).get("tek");
   if (!TEK.some((x) => x[0] === k)) k = "surya";
 

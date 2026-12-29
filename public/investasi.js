@@ -1,7 +1,7 @@
 /* /investasi "Ruang investasi": proyek EBT rencana dan berizin yang dinilai kesiapan pendanaannya (scripts/pipa/investasi.mjs -> data/investasi.json).
    Skor, model keuangan, dan kecocokan pendana adalah Hipotesis terbuka (rumus: /inti/investasi_rumus.js, dijelaskan di /metode#investasi); bukan rekomendasi investasi.
    INP: saringan, urut, dan banding menyalakan chrome seketika (aria-pressed, hitungan); grid kartu dan lembar menyusul lewat nanti(). */
-import { t, angka, tanggal } from "/i18n.js";
+import { t, angka, tanggal, bahasa } from "/i18n.js";
 import { esc, nanti, debounce, ikon, galatHtml, hantuHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { batangHtml, pasangBar } from "/analisis.js";
@@ -85,6 +85,11 @@ function daftar() {
   $("ivPag").innerHTML = paginasiHtml({ hal: S.hal, total: semua.length, per: PER, satuan: "iv.satuan" });
 }
 const tunda = () => nanti(daftar);
+/* CSV mengikuti saringan dan urutan aktif; modul dimuat saat tombol ditekan */
+async function unduh() {
+  const [{ barisProyek }, { keCsv }, { unduhBlob }] = await Promise.all([import("/inv_unduh.js"), import("/inti/tabel_data.js"), import("/inti/aksi_ex.js")]);
+  unduhBlob(new Blob([keCsv(barisProyek(saring(), D, t, KOMP), bahasa())], { type: "text/csv;charset=utf-8" }), "meti-proyek-investasi.csv");
+}
 
 /* ---------- kerangka ---------- */
 const opsiTek = () => [["", t("iv.f.tek"), "tek:surya"], ...["surya", "hidro", "bayu", "panas-bumi", "bioenergi"].filter((k) => D.baris.some((b) => b.tek === k)).map((k) => [k, t("pj.tek." + k), "tek:" + k, D.baris.filter((b) => b.tek === k).length])];
@@ -102,7 +107,7 @@ function kerangka() {
     isiHtml: `<div class="jm-saring iv-saring">${cariHtml({ id: "ivQ", label: t("iv.f.cari"), placeholder: t("iv.f.cari") })}
       ${pilihHtml({ id: "ivTek", ikon: "tek:surya", label: t("iv.f.tek"), opsi: opsiTek(), nilai: S.tek })}${pilihHtml({ id: "ivProv", ikon: "peta", label: t("iv.f.prov"), opsi: opsiProv(), nilai: S.prov })}
       ${pilihHtml({ id: "ivUkuran", ikon: "petir", label: t("iv.f.ukuran"), opsi: opsiUkuran(), nilai: S.ukuran })}${pilihHtml({ id: "ivSkor", ikon: "grafik", label: t("iv.f.skor"), opsi: opsiSkor(), nilai: S.skor })}
-      ${pilihHtml({ id: "ivUrut", ikon: "tabel", label: t("iv.f.urut"), opsi: opsiUrut(), nilai: S.uk })}${hapusHtml({ id: "ivHapus", label: t("jm.hapus_filter") })}${hitungHtml({ id: "ivHitung", teks: "" })}</div>
+      ${pilihHtml({ id: "ivUrut", ikon: "tabel", label: t("iv.f.urut"), opsi: opsiUrut(), nilai: S.uk })}${hapusHtml({ id: "ivHapus", label: t("jm.hapus_filter") })}${hitungHtml({ id: "ivHitung", teks: "" })}<button type="button" class="jm-tbl" id="ivUnduh">${ikon("csv", 16)}<span>${esc(t("iv.csv.unduh"))}</span></button></div>
       <div class="iv-grafik" id="ivGrafik"></div><div class="iv-grid" id="ivGrid"></div><div id="ivPag"></div>` })}${metode()}`;
   $("ivQ").value = S.q;
   daftar();
@@ -165,7 +170,7 @@ function pasang() {
     S[kunci] = e.target.value; S.hal = 1; tunda();
   });
   document.addEventListener("click", (e) => {
-    const a = e.target.closest("[data-lembar],[data-banding],[data-cetak],[data-buka-banding],[data-kosong],[data-tutup],#ivHapus,.jm-pag-b,#ivGrafik .jm-bar-aksi");
+    const a = e.target.closest("[data-lembar],[data-banding],[data-cetak],[data-buka-banding],[data-kosong],[data-tutup],#ivUnduh,#ivHapus,.jm-pag-b,#ivGrafik .jm-bar-aksi");
     if (!a) { if (e.target === dlg()) dlg().close(); return; }
     if (a.matches(".jm-bar-aksi")) {
       S.prov = S.prov === a.dataset.id ? "" : a.dataset.id; S.hal = 1; $("ivProv").value = S.prov;
@@ -178,6 +183,7 @@ function pasang() {
     if (a.hasAttribute("data-buka-banding")) return bukaBanding();
     if (a.hasAttribute("data-kosong")) { S.banding = []; for (const b of document.querySelectorAll(".iv-bd-tb")) b.setAttribute("aria-pressed", "false"); return tray(); }
     if (a.hasAttribute("data-tutup")) return dlg().close();
+    if (a.id === "ivUnduh") return unduh().catch(() => kabar(t("galat.umum")));
     if (a.id === "ivHapus") {
       Object.assign(S, { q: "", tek: "", prov: "", ukuran: "", skor: "", hal: 1 });
       $("ivQ").value = ""; for (const [id, v] of [["ivTek", ""], ["ivProv", ""], ["ivUkuran", ""], ["ivSkor", ""]]) { $(id).value = v; }

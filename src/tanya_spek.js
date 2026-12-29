@@ -21,3 +21,13 @@ export function verifikasiJawaban(klaim, kirim) {
   }
   return { sah: baik, dibuang: buang };
 }
+
+/* Jawaban selain bahasa Indonesia: pemeriksa kata di atas tetap berjalan pada pernyataan Indonesia, terjemahannya hanya dipakai bila
+   angkanya pun ada di potongan yang dikutip. Terjemahan kosong atau berangka karangan: kalimat Indonesia yang sudah sah dipakai. */
+export function pakaiTerjemahan(sah, mentah, kirim) {
+  const t = new Map(mentah.map((k) => [k.pernyataan.trim().slice(0, 600), typeof k.terjemahan === "string" ? k.terjemahan.trim() : ""]));
+  return sah.map((k) => {
+    const x = t.get(k.pernyataan), ada = new Set(angkaDi(kirim.get(k.n)));
+    return x && x.length <= 600 && angkaDi(x).every((a) => ada.has(a)) ? { ...k, pernyataan: x } : k;
+  });
+}

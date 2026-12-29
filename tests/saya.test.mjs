@@ -130,3 +130,25 @@ test("tanpa KTA dan tanpa riwayat, status iuran tidak disimpulkan", async () => 
   const { ringkasAnggota } = await import("../public/saya_cocok.js");
   assert.equal(ringkasAnggota({ iuran: { kta: null, boleh: false, riwayat: [] }, hariIni: "2026-12-25" }).iuran, undefined);
 });
+
+test("langkahAwal (104): status dari data akun; hilang bila ketiganya selesai; sumber gagal tidak dikarang", () => {
+  const kosong = { kta: null, ikut: [{ jenis: "organisasi", ref: "x" }], event: { saya: [{ status: "batal" }] } };
+  assert.deepEqual(C.langkahAwal(kosong).map((x) => x[1]), [false, false, false]);
+  const penuh = { kta: { status: "aktif" }, ikut: [{ jenis: "provinsi", ref: "31" }], event: { saya: [{ status: "terdaftar" }] } };
+  assert.equal(C.langkahAwal(penuh), null);
+  assert.deepEqual(C.langkahAwal({ ...penuh, event: { saya: [] } }).map((x) => x[1]), [true, true, false]);
+  for (const gagal of [{ kta: undefined }, { ikut: null }, { event: null }]) assert.equal(C.langkahAwal({ ...kosong, ...gagal }), null);
+});
+
+test("/saya (111): API gagal dicatat terpisah dan tampil sebagai galat, bukan keadaan kosong", () => {
+  const s = readFileSync(new URL("../public/saya.js", import.meta.url), "utf8");
+  const potongan = s.slice(s.indexOf("async function catat"), s.indexOf("async function muat()"));
+  const S = { gagal: {} }, api = async (j) => { if (j === "/mati") throw { kode: "jaringan" }; if (j === "/belum") throw { kode: "fitur_belum_aktif" }; return { baris: [] }; };
+  const catat = new Function("S", "api", potongan + "return catat;")(S, api);
+  return (async () => {
+    assert.equal(await catat("ikut", "/mati"), null); assert.equal(S.gagal.ikut, "jaringan");
+    await catat("kerja", "/belum"); assert.equal(S.gagal.kerja, undefined);
+    await catat("ikut", "/hidup"); assert.equal(S.gagal.ikut, undefined);
+    for (const k of ["ikut", "ringkas", "kerja", "kons", "profil", "koreksi"]) assert.match(s, new RegExp(`S\\.gagal\\.${k}\\b[^\\n]*galatHtml|galatHtml\\(S\\.gagal\\.${k}\\)|S\\.gagal\\.${k} : `), k);
+  })();
+});

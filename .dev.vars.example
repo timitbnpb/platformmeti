@@ -39,7 +39,7 @@ IG_USER_ID=
 OPENALEX_KEY=
 OPENALEX_MAILTO=
 
-# Lain-lain. SAMPEL_BOT = catat 1 dari N kunjungan bot (bawaan 10). VERSI = label versi di /api/sehat.
+# Lain-lain. SAMPEL_BOT = catat 1 dari N kunjungan bot (bawaan 10). VERSI = label versi di /api/status bila CF_VERSION_METADATA kosong (lokal).
 SAMPEL_BOT=
 VERSI=
 # "1" = pendaftaran yang ditolak lebih dari 90 hari dihapus permanen beserta foto dan buktinya. Kosong = tidak dihapus.

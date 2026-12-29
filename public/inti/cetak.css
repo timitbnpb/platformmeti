@@ -1,0 +1,15 @@
+/* Dokumen cetak (inti/cetak.js): tidak tampil di layar; saat dicetak hanya dokumennya, hitam di putih. */
+#cetakDok{display:none}
+@media print{
+  .cetak-dok,.cetak-dok body{background:white!important}
+  .cetak-dok body>*:not(#cetakDok){display:none!important}
+  #cetakDok{display:block;padding:0;font:400 11pt/1.5 var(--font);color:black}
+  #cetakDok :is(h1,h2,p,th,td,dt,dd){color:black}
+  #cetakDok h1{margin:12pt 0;font-size:14pt;text-align:center}
+  #cetakDok .cd-kop{border-bottom:2px solid black;padding-bottom:6pt;font-weight:700}
+  #cetakDok table{width:100%;border-collapse:collapse;margin:8pt 0}
+  #cetakDok :is(th,td){border:1px solid black;padding:4pt 8pt;text-align:start;vertical-align:top}
+  #cetakDok .cd-ttd{display:flex;justify-content:space-between;gap:24pt;margin-top:24pt;break-inside:avoid;text-align:center}
+  #cetakDok .cd-ttd>div{flex:1}
+  #cetakDok .cd-ttd i{display:block;height:56pt}
+}

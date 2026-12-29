@@ -347,6 +347,7 @@ function kartu(j, o) {
   ge("jr-pn-isi").innerHTML = `${jejak}<h3 class="jr-pn-j">${esc(nm(j, o))}</h3><p class="jr-pn-m"><span class="rg3-lain">${esc(t("kj.peta.jenis." + j))}</span>${(j === "pb" || j === "sis") && o.captive ? `<span class="rg3-lain">${esc(t("kj.peta.captive"))}</span>` : ""}${j === "sis" && o.potongan ? `<span class="rg3-lain">${esc(t("kj.sis.potongan"))}</span>` : ""}</p>
     <div class="kj-angs">${TILE[j].concat(j === "gi" ? ["pvout", "angin_100m"].filter((k) => fk(o, k)) : []).map((k) => tile(o, k)).join("")}</div>
     ${j === "pb" ? `<p class="jr-pn-t">${esc(t("kj.peta.pemilik"))}: ${esc(o.pemilik || "-")}${o.gi ? `, ${esc(IDX.get(o.gi)?.o?.nama || "")}` : ""}</p>${o.catatan ? `<p class="kj-cat">${esc(o.catatan)}</p>` : ""}` : ""}
+    ${j === "gi" && GPT.has(o.id) ? cekHtml(GPT.get(o.id)[1], GPT.get(o.id)[0]) : ""}
     ${j === "sis" || j === "prov" ? `<p class="kj-cat">${esc(t(j === "sis" ? "kj.peta.mva_sis_cat" : "kj.peta.mva_prov_cat"))}</p>` : ""}
     ${blokEnergi(j, o)}${blokPutus(j, o)}${j === "gi" ? blokRisiko(risiko) : ""}
     <section class="kj-menunggu"><h4>${esc(t("kj.st.menunggu"))}</h4><ul>${mg.map((k) => `<li><span>${esc(t("kj.peta.m." + k))}</span>${chipSt("menunggu")}</li>`).join("")}</ul>${tm ? `<p class="kj-tgl">${esc(t("kj.per", { tgl: tglTeks(tm) }))}</p>` : ""}</section>
@@ -418,6 +419,11 @@ async function pasangOsm() {
     peta.on("mousemove", idL, (e) => { const p = e.features?.[0]?.properties; if (!p) return; peta.getCanvas().style.cursor = "pointer"; pop.setLngLat(e.lngLat).setHTML(`<div class="rg3-tipm"><b>${esc(p.n || t(ket))}</b><span><em>${esc(t(ket))}</em><strong>${p.kv ? esc(num(p.kv)) + " kV" : "-"}</strong></span><small>OpenStreetMap</small></div>`).addTo(peta); });
     peta.on("mouseleave", idL, () => { peta.getCanvas().style.cursor = ""; pop.remove(); });
   }
+  if (peta.getLayer("jr-gi")) peta.on("click", "jr-gi", (e) => {
+    const f = e.features?.[0]; if (!f) return;
+    const [lng, lat] = f.geometry.coordinates;
+    new maplibregl.Popup({ offset: 8, className: "rg3-pop" }).setLngLat([lng, lat]).setHTML(`<div class="rg3-tipm"><b>${esc(f.properties.n || t("jr.gardu"))}</b>${cekHtml(lat, lng)}</div>`).addTo(peta);
+  });
   const sudahMati = [...document.querySelectorAll("#jr-lapis [data-lp][aria-pressed=false]")].map((b) => b.dataset.lp);
   for (const k of sudahMati) nyala(k, false);
 }
@@ -463,6 +469,8 @@ async function muatLP() {
   for (const o of L.kawasan) IDX.set(o.id, { j: "kaw", o });
   pasangLP(); segarLegenda();
 }
+/* dari gardu ke /cek-lokasi di titiknya: jarak sambungan di sana dihitung ke gardu terdekat */
+const cekHtml = (lat, lng) => `<p class="kj-tautan"><a class="kj-lnk" href="/cek-lokasi?lat=${esc(Number(lat.toFixed(5)))}&lng=${esc(Number(lng.toFixed(5)))}">${esc(t("jr.gardu.cek"))}<small>${esc(t("jr.gardu.cek_ket"))}</small></a></p>`;
 const gl = (g, lb) => (g ? `<li><span>${esc(lb)}</span>${IDX.has(g.id) ? `<button type="button" class="kj-lnk2" data-pilih="${esc(g.id)}">${esc(g.nama)}</button>` : `<span>${esc(g.nama)}</span>`}<b>${esc(num(g.km, 1))} km${g.kv ? ` <small>${esc(g.kv)} kV</small>` : ""}</b></li>` : "");
 const ang = (v, sat, lb) => `<div class="kj-ang"><b>${v == null ? "-" : esc(num(v, Number.isInteger(v) ? 0 : 1))}${v != null && sat ? ` <small>${esc(sat)}</small>` : ""}</b><span>${esc(lb)}</span></div>`;
 const kakiLP = (o) => `<p class="kj-kaki">${chipSt(o.st)}${[].concat(o.src || []).map(chipSrc).join("")}<span class="kj-tgl">${esc(t("kj.per", { tgl: /^\d{4}(-\d{2})?$/.test(o.tgl_data || "") ? o.tgl_data : tglTeks(o.tgl) }))}</span></p>`;

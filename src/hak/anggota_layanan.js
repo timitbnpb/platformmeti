@@ -35,7 +35,7 @@ export async function tagihanSaya(env, akun) {
   gerbangMasuk(akun);
   return tanpaTabel(async () => {
     const [t, g, h] = await env.DB.batch([
-      env.DB.prepare(`SELECT ${KOLOM_TAGIHAN} FROM iuran_tagihan WHERE akun_id = ?1 OR anggota_id IN (${MILIK}) ORDER BY tahun DESC`).bind(akun.id),
+      env.DB.prepare(`SELECT ${KOLOM_TAGIHAN}, (SELECT nama FROM anggota_basis b WHERE b.id = iuran_tagihan.anggota_id) AS nama FROM iuran_tagihan WHERE akun_id = ?1 OR anggota_id IN (${MILIK}) ORDER BY tahun DESC`).bind(akun.id),
       env.DB.prepare(`SELECT tahun, ke, tanggal, cara FROM iuran_teguran WHERE anggota_id IN (${MILIK}) ORDER BY tahun, ke`).bind(akun.id),
       env.DB.prepare(`SELECT COUNT(*) AS n, COALESCE(SUM(${hilangSuara("m.id")}), 0) AS hilang FROM (${MILIK}) m`).bind(akun.id),
     ]);

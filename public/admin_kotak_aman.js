@@ -12,7 +12,7 @@ const selHtml = (utama, kecil) => `<span class="kg-sel"><b>${esc(utama)}</b>${ke
 const kunciHtml = (kunci, kunciIsi, aksiHtml = "") => `<div class="jm-kosong" role="status">${ikon("kunci", 32)}<p><strong>${esc(t(kunci))}</strong></p><p class="jm-bantu">${esc(t(kunciIsi))}</p>` + aksiHtml + "</div>";
 /* 503 = kunci penyandian belum dipasang; totp_wajib = admin ini belum memasang masuk dua langkah */
 const keadaanHtml = (kode) => (kode === "fitur_belum_aktif" ? kunciHtml("aka.mati", "aka.mati_d")
-  : kode === "totp_wajib" ? kunciHtml("aka.totp", "aka.totp_d", `<a class="jm-tbl jm-tbl-utama" href="/profil-saya#keamanan">${ikon("perisai", 16)}<span>${esc(t("aka.totp_buka"))}</span></a>`) : galatHtml(kode));
+  : kode === "totp_wajib" ? kunciHtml("aka.totp", "aka.totp_d", `<a class="jm-tbl jm-tbl-utama" href="/profil-saya#keamanan">${ikon("perisai", 16)}<span>${esc(t("aka.totp_buka"))}</span></a>`) : galatHtml(kode, true));
 
 export function panelKotakAman(panel) {
   let baris = [], tabel = null;

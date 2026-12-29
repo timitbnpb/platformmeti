@@ -1,20 +1,8 @@
 /* Tautan dari halaman teknologi ke alat /hitung yang cocok. Satu baris <script> per halaman; daftar dan teksnya di sini dan di _umum.json. */
 import { bahasaData } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
+import { ALAT_HALAMAN as PETA } from "/inti/panduan_taut.js";
 
-const PETA = {
-  "/surya": ["plts-rumah", "plts-usaha", "plts-darat", "plts-terapung", "pompa-surya"],
-  "/hidro": ["pltmh"],
-  "/angin": ["pltb"],
-  "/panas-bumi": ["pltp"],
-  "/bioenergi": ["biogas", "biomassa"],
-  "/sampah-energi": ["sampah"],
-  "/baterai-ev": ["baterai", "kendaraan"],
-  "/hidrogen": ["hidrogen"],
-  "/investasi": ["pendanaan", "karbon"],
-  "/desa-energi": ["desa-mandiri", "tarif"],
-  "/energi-laut": [],
-};
 /* Panduan interaktif per energi (/hitung#panduan-<id>, data/panduan_energi.json) */
 const PANDUAN = { "/surya": "surya", "/angin": "angin", "/hidro": "air", "/panas-bumi": "panas-bumi", "/bioenergi": "bioenergi", "/energi-laut": "laut", "/desa-energi": "hibrida", "/baterai-ev": "penyimpanan" };
 

@@ -40,5 +40,5 @@ function gambar() {
 await mulaiHalaman();
 document.getElementById("pmIsi").innerHTML = hantuHtml(4);
 D = await muatProduk();
-if (!D.baris.length) document.getElementById("pmIsi").innerHTML = galatHtml();
+if (!D.baris.length) document.getElementById("pmIsi").innerHTML = galatHtml("umum", true);
 else { gambar(); document.addEventListener("jm:bahasa", gambar); }

@@ -56,6 +56,19 @@ export const rute = {
     return new Response(o.body, { headers: { ...PRIVAT, "content-type": CT[r.kunci.split(".").pop()], "content-disposition": "inline", "x-content-type-options": "nosniff", "content-security-policy": "default-src 'none'; sandbox" } });
   },
 
+  // { alasan }: orang yang terfoto meminta foto diturunkan. Masuk antrean saran (keluhan); admin menyembunyikannya lewat izin tayang di tab Galeri.
+  "POST /api/galeri/foto/:id/turunkan": async (req, env, ctx, p) => {
+    const akun = perlu(p), id = idSah(p), b = await bacaBody(req, 2048);
+    hanya(b, ["alasan"]);
+    const alasan = bersih(b.alasan, 500);
+    if (!alasan || alasan.length < 5) throw SALAH();
+    const f = await hak.fotoBerkas(env, akun, id, true); // hanya foto yang boleh ia lihat
+    if (!f) return gagal("tidak_ditemukan");
+    if ((await hak.catatLaju(env, "koreksi:sr" + akun.id, 86400)) > 10) return gagal("laju_terlampaui");
+    const r = await hak.saranBaru(env, akun, { jenis: "keluhan", topik: "layanan", judul: `Minta foto diturunkan: foto #${id}`, isi: `Foto #${id} di album /galeri#album-${f.album_id}\nAlasan: ${alasan}`, tampil_nama: false });
+    return r ? json({ ok: true }, 201, PRIVAT) : gagal("layanan");
+  },
+
   "POST /api/admin/galeri/album": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM), d = periksaAlbum(await bacaBody(req, 4096));
     if (!d.judul) throw SALAH();

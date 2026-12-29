@@ -75,17 +75,19 @@ export const rute = {
       hak.baca(env, akun, "event_atur", {}), hak.eventHitung(env, akun),
       hak.baca(env, akun, "event_daftar", { where: { akun_id: akun.id } }), hak.eventHadirSaya(env, akun), hak.eventUsulLihat(env, akun), hak.eventUsulTautan(env, akun),
     ]);
+    const kelola = await hak.eventKelolaSaya(env, akun);
     // Event buatan anggota yang bukan untuk akun ini tidak boleh terlihat keberadaannya, juga lewat pengaturan dan jumlah pendaftar.
     const lihat = new Set((usul ?? []).map((x) => x.slug)), ruang = await hak.ruangSlugTerlihat(env, akun);
     const boleh = (id) => (id.startsWith("u-") ? lihat.has(id) : id.startsWith("ruang-") ? ruang.has(id) : true);
     const atur = semua.filter((a) => boleh(a.event_id)), hitung = Object.fromEntries(Object.entries(hitungSemua).filter(([id]) => boleh(id)));
     // hadir_pada dan URL verifikasi sertifikat (hadir + acara ditutup, sama dengan /tiket); selain itu null.
-    const sert = async (d) => { const h = hadir[d.id]; return h?.ditutup && d.status === "terdaftar" ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", h)), req.url).href : null; };
+    const sert = async (d) => { const h = hadir[d.id]; return h?.disahkan && d.status === "terdaftar" ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", h)), req.url).href : null; };
     // Acara berbayar: tautan rapat baru keluar sesudah lunas, sama seperti kode tiket.
     for (const id of Object.keys(tautan)) { const tg = await hak.acaraTagihan(env, id, akun.id); if (tg && !tg.lunas) delete tautan[id]; }
     return json({
       atur: Object.fromEntries(atur.map((a) => [a.event_id, { ...tampilAtur(a), terdaftar: hitung[a.event_id] ?? 0 }])),
       terdaftar: hitung,
+      kelola,
       saya: await Promise.all(saya.map(async (d) => ({ event_id: d.event_id, jumlah: d.jumlah, instansi: d.instansi, telepon: d.telepon, catatan: d.catatan, status: d.status, waktu: d.waktu,
         hadir_pada: (d.status === "terdaftar" && hadir[d.id]?.hadir_pada) || null, sertifikat: await sert(d), tautan: tautan[d.event_id] ?? null }))),
       akun: { nama: akun.nama, surel: akun.surel },
@@ -179,23 +181,27 @@ export const rute = {
     // acara berbayar: kode tiket baru keluar sesudah lunas (0072; tabel belum ada = null = seperti acara gratis)
     const tg = await hak.acaraTagihan(env, p.params.id, akun.id);
     if (tg && !tg.lunas) return json({ terdaftar: false, belum_lunas: true }, 200, PRIVAT);
-    const selesai = !!d.hadir_pada && !!d.ditutup;
+    const selesai = !!d.hadir_pada && !!d.ditutup, sah = selesai && !!d.disahkan;
     return json({
       terdaftar: true, jumlah: d.jumlah, kode: await tokenEvent(env, "tiket", d), hadir_pada: d.hadir_pada ?? null, ditutup: !!d.ditutup,
-      sertifikat: selesai ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", d)), req.url).href : null,
+      tinjauan: selesai && !sah,
+      sertifikat: sah ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", d)), req.url).href : null,
       survei: { boleh: selesai && !d.sudah_survei, sudah: !!d.sudah_survei, butir: hak.BUTIR_SURVEI_EVENT },
     }, 200, PRIVAT);
   },
 
   // POST /api/event/:id/hadir {kode}: admin memindai atau mengetik kode tiket. Dicatat sekali; pindai kedua mengembalikan jam pindai pertama (baru: false).
   // Kode salah, kode acara lain, dan pendaftaran yang dibatalkan = 404 seragam.
-  // Selain admin: hanya panitia pengelola ruang acara, dan hanya untuk event 'ruang-<kode>' ruangnya sendiri (diperiksa sebelum kode tiket disentuh).
+  // Selain admin: panitia pengelola ruang acara untuk event 'ruang-<kode>' ruangnya, atau pembuat event anggota 'u-...' yang tayang untuk acaranya sendiri
+  // (diperiksa sebelum kode tiket disentuh). Pembuat tidak bisa menambah hadir sesudah acara ditutup (409).
   "POST /api/event/:id/hadir": async (req, env, ctx, p) => {
     const akun = perlu(p), adm = ADM.includes(akun.peran);
     const id = p.params.id;
     const b = await bacaBody(req, 512);
     if (!RE_SLUG.test(id)) return gagal("tidak_ditemukan");
-    if (!adm) {
+    const pembuat = !adm && id.startsWith("u-");
+    if (pembuat) { if (!(await hak.eventPembuat(env, akun, id))) return gagal("dilarang"); }
+    else if (!adm) {
       if (!id.startsWith("ruang-")) return gagal("dilarang");
       const h = await hak.ruangHak(env, akun, id.slice(6));
       if (!h) return gagal("tidak_ditemukan");
@@ -207,21 +213,26 @@ export const rute = {
     if (!d || d.event_id !== id || d.status !== "terdaftar") return gagal("tidak_ditemukan");
     const tg = await hak.acaraTagihan(env, id, d.akun_id);
     if (tg && !tg.lunas) return json({ galat: "Pembayaran belum lunas.", kode: "belum_lunas" }, 409, PRIVAT);
-    const r = adm ? await hak.eventHadirCatat(env, akun, d.id, id) : await hak.ruangHadirCatat(env, akun, d.id, id);
+    const catat = adm ? hak.eventHadirCatat : pembuat ? hak.eventHadirPembuat : hak.ruangHadirCatat;
+    const r = await catat(env, akun, d.id, id);
     if (r === null) return NONAKTIF();
     if (!r) return gagal("tidak_ditemukan");
+    if (r.ditutup) return gagal("konflik");
     return json({ baru: r.baru, hadir_pada: r.hadir_pada, nama: d.nama, jumlah: d.jumlah }, 200, PRIVAT);
   },
 
   // PUT /api/event/:id/tutup {tutup}: admin menutup acara (membuka sertifikat dan survei bagi yang hadir) atau membukanya lagi.
+  // Pembuat event anggota yang tayang boleh menutup acaranya sendiri (survei terbuka), tetapi sertifikat baru terbit sesudah admin mengesahkan.
   "PUT /api/event/:id/tutup": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = perlu(p), adm = ADM.includes(akun.peran);
+    if (!adm && !(p.params.id.startsWith("u-") && (await hak.eventPembuat(env, akun, p.params.id)))) return gagal("dilarang");
     const b = await bacaBody(req, 256);
     if (typeof b.tutup !== "boolean") return gagal("masukan_salah", 422);
     if (!(await acara(env, req, p.params.id, akun))) return gagal("tidak_ditemukan");
     if (await lajuLewat(env, akun)) return gagal("laju_terlampaui");
-    const r = await hak.eventTutupAtur(env, akun, p.params.id, b.tutup);
-    return r === null ? NONAKTIF() : json({ ditutup: r.ditutup }, 200, PRIVAT);
+    const r = await (adm ? hak.eventTutupAtur : hak.eventTutupPembuat)(env, akun, p.params.id, b.tutup);
+    if (r === null) return NONAKTIF();
+    return r.dikunci ? gagal("konflik") : json({ ditutup: r.ditutup }, 200, PRIVAT);
   },
 
   /* ---------- F65-202: sertifikat kehadiran (verifikasi publik) ---------- */
@@ -229,7 +240,7 @@ export const rute = {
   "GET /api/event/sertifikat/:token": async (req, env, ctx, p) => {
     if ((await hak.sistem.catatLaju(env, "koreksi:sv|" + (await ipHash(env, req)), 3600)) > 120) return gagal("laju_terlampaui");
     const d = await daftarDariToken(env, "sert", p.params.token);
-    if (!d || d.status !== "terdaftar" || !d.hadir_pada || !d.ditutup) return gagal("tidak_ditemukan");
+    if (!d || d.status !== "terdaftar" || !d.hadir_pada || !d.disahkan) return gagal("tidak_ditemukan");
     // token sudah cocok: event buatan anggota dibaca tanpa sesi, hanya judul dan tanggalnya
     const ac = d.event_id.startsWith("u-") ? await hak.eventUsulSertifikat(env, d.event_id) : d.event_id.startsWith("ruang-") ? await hak.ruangSertifikat(env, d.event_id) : await acara(env, req, d.event_id);
     if (!ac) return gagal("tidak_ditemukan");

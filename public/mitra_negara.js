@@ -40,7 +40,7 @@ export async function pasangMitra(el) {
     const [r] = await Promise.all([fetch("/data/mitra_negara.json"), muatTeks("mitra_negara")]);
     if (!r.ok) throw new Error("mitra");
     d = await r.json();
-  } catch { el.innerHTML = galatHtml("layanan"); return; }
+  } catch { el.innerHTML = galatHtml("layanan", true); return; }
   const urut = d.negara.filter((n) => n.iati).sort((a, b) => b.iati.usd - a.iati.usd);
   const judul = tt("mt.judul", { a: negara(urut[0].iso2), v: juta(urut[0].iati.usd) });
   el.innerHTML = seksi({ id: "ex-mitra", ik: "globe", topik: tt("mt.topik"), judul, turunan: false, sub: tt("mt.sub"),

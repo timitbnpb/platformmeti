@@ -31,7 +31,7 @@ async function gambar() {
   const w = document.getElementById("panelKewenangan");
   w.innerHTML = hantuHtml(4);
   let d;
-  try { d = await muat("kewenangan"); } catch (e) { w.innerHTML = galatHtml("layanan"); return; }
+  try { d = await muat("kewenangan"); } catch (e) { w.innerHTML = galatHtml("layanan", true); return; }
   const ada = d.urusan.filter((u) => u.dasar).length;
   w.innerHTML = `<p class="kw-cat">${ikon("info", 16)}<span>${esc(t("kw.catatan", { ada: angka(ada), total: angka(d.urusan.length) }))}</span></p>${d.urusan.map((u) => urusanHtml(u, d)).join("")}`;
   /* navigasi bawah (rel.js) membaca data-rel-label: tanpa ini keempat kartu bernama sama */

@@ -27,6 +27,12 @@ export const tugasCatat = (env, x) => tanpaTabel(() => env.DB.batch([
   env.DB.prepare("DELETE FROM pantau_cepat WHERE hari < ?").bind(sejak(90)),
 ]), true);
 
+/* Kapan semua tugas harian terakhir sukses: yang paling tua di antara sukses terakhir tiap tugas (detik epoch). null = belum pernah ada catatan;
+   0 = ada tugas yang tidak pernah sukses. pengingat-acara jalan tiap jam, jadi tidak dihitung.
+   ponytail: tugas yang dihapus dari cron masih dihitung sampai catatannya terpangkas (30 hari). */
+export const tugasHarianSukses = (env) => tanpaTabel(async () => (await env.DB.prepare(
+  "SELECT MIN(t) AS t FROM (SELECT COALESCE(MAX(CASE WHEN ok = 1 THEN mulai END), 0) AS t FROM tugas_jalan WHERE nama <> 'pengingat-acara' GROUP BY nama)").first()).t, true);
+
 export async function pantauAdmin(env, akun) {
   if (!["admin", "super"].includes(akun?.peran)) throw tolak("hanya admin");
   return tanpaTabel(async () => {

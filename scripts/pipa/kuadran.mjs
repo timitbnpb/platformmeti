@@ -2,6 +2,7 @@
 // Membaca: organisasi.json, proyek.json, berita.json, pendanaan.json (kurs), data/gem/*.json, data/direktori/profil_org.json,
 // data/kuadran/skor_kurasi.json. Menulis: public/data/kuadran.json. Aturan: tanpa sumber = null ("tanpa angka terbit"), bukan nol.
 // Jalankan: node scripts/pipa/kuadran.mjs   (uji: node scripts/pipa/kuadran.mjs --selftest)
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import fs from 'node:fs';
 import { logoOrg } from '../../public/inti/logo_org.js';
 
@@ -134,7 +135,7 @@ export function bangun({ organisasi, proyek, berita, kurs, gem, profil, kurasi, 
   const sebaran = (k) => A.map((e) => e.m[k]).filter((v) => v != null);
   const SK = {};
   const set = (e, k, skor, mentah, satuan, id, en, sumber, est = false) => { (SK[e.id] ||= {})[k] = { skor: skor == null ? null : bulat(skor), mentah: mentah == null ? null : bulat(mentah, 4), satuan, alasan: { id, en }, sumber: [...new Map(sumber.map((s) => [s.url + s.judul, s])).values()], est }; };
-  const sumGem = (e) => { const s = [...(sumberGem[e.id] || [])].filter((f) => f !== 'coal').map((f) => ({ judul: 'Global Energy Monitor, ' + f + ' tracker (CC BY 4.0)', url: GEM_URL[f], tanggal: gem[f].rilis })); const w = e.baris.sort((a, z) => z.mw - a.mw).slice(0, 2).filter((r) => r.url).map((r) => ({ judul: 'Global Energy Monitor Wiki', url: r.url, tanggal: gem[r.f].rilis })); return [...s, ...w]; };
+  const sumGem = (e) => { const s = [...(sumberGem[e.id] || [])].filter((f) => f !== 'coal').map((f) => ({ judul: 'Global Energy Monitor, ' + f + ` tracker (${LISENSI_GEM})`, url: GEM_URL[f], tanggal: gem[f].rilis })); const w = e.baris.sort((a, z) => z.mw - a.mw).slice(0, 2).filter((r) => r.url).map((r) => ({ judul: 'Global Energy Monitor Wiki', url: r.url, tanggal: gem[r.f].rilis })); return [...s, ...w]; };
   const sumPr = (e) => [{ judul: 'Data proyek METI (RUPTL dan program)', url: '/data/proyek.json', tanggal: TGL }, ...[...new Set(sumProy[e.id] || [])].filter((u) => /^https:/.test(u || '')).slice(0, 2).map((u) => ({ judul: 'Dokumen sumber proyek', url: u, tanggal: TGL }))];
   const f1 = (n) => (Math.round(n * 10) / 10).toLocaleString('en-US');
   for (const e of A) {
@@ -145,7 +146,7 @@ export function bangun({ organisasi, proyek, berita, kurs, gem, profil, kurasi, 
       else set(e, k, 5 * p, m[k], 'MW', `${f1(m[k])} MW ${k === 'kapasitas' ? 'terpasang' : 'dalam pipeline (konstruksi, pra-konstruksi, diumumkan, rencana)'}; skor 5 x persentil di antara ${sebaran(k).length} pemain.`, `${f1(m[k])} MW ${k === 'kapasitas' ? 'operating' : 'in pipeline (construction, pre-construction, announced, planned)'}; score 5 x percentile among ${sebaran(k).length} players.`, [...gs, ...(e.pr ? sumPr(e).slice(0, 1) : [])], est);
     }
     if (m.porsi == null) set(e, 'porsi', null, null, '%', 'Tidak ada pembangkit beroperasi tercatat (energi terbarukan atau batubara) untuk pemain ini.', 'No operating plant (renewable or coal) is recorded for this player.', []);
-    else set(e, 'porsi', 5 * m.porsi, m.porsi * 100, '%', `Energi terbarukan ${f1((m.kapasitas || 0))} MW dari ${f1((m.kapasitas || 0) + e.coal)} MW (energi terbarukan ditambah batubara) = ${f1(m.porsi * 100)} persen. Gas dan minyak belum tercatat.`, `Renewables ${f1(m.kapasitas || 0)} MW of ${f1((m.kapasitas || 0) + e.coal)} MW (renewables plus coal) = ${f1(m.porsi * 100)} percent. Gas and oil not yet recorded.`, [...gs, { judul: 'Global Energy Monitor, coal tracker (CC BY 4.0)', url: GEM_URL.coal, tanggal: gem.coal.rilis }], est);
+    else set(e, 'porsi', 5 * m.porsi, m.porsi * 100, '%', `Energi terbarukan ${f1((m.kapasitas || 0))} MW dari ${f1((m.kapasitas || 0) + e.coal)} MW (energi terbarukan ditambah batubara) = ${f1(m.porsi * 100)} persen. Gas dan minyak belum tercatat.`, `Renewables ${f1(m.kapasitas || 0)} MW of ${f1((m.kapasitas || 0) + e.coal)} MW (renewables plus coal) = ${f1(m.porsi * 100)} percent. Gas and oil not yet recorded.`, [...gs, { judul: `Global Energy Monitor, coal tracker (${LISENSI_GEM})`, url: GEM_URL.coal, tanggal: gem.coal.rilis }], est);
     const pr = persentil(sebaran('prioritas'), m.prioritas);
     if (pr == null) set(e, 'prioritas', null, null, 'poin', 'Tidak ada proyek pemain ini yang tertaut ke RUPTL atau program prioritas (PSN, JETP, PLTS 100 GW, WTE) di data proyek METI.', 'No project of this player is linked to RUPTL or a priority programme (PSN, JETP, 100 GW solar, WTE) in METI project data.', []);
     else set(e, 'prioritas', 5 * pr, m.prioritas, 'poin', `${e.n_ruptl} proyek tertaut RUPTL (1 poin) dan ${e.n_prog} proyek tertaut program prioritas (2 poin) = ${m.prioritas} poin; skor 5 x persentil.`, `${e.n_ruptl} projects linked to RUPTL (1 point) and ${e.n_prog} to priority programmes (2 points) = ${m.prioritas} points; score 5 x percentile.`, sumPr(e));
@@ -217,7 +218,7 @@ export function bangun({ organisasi, proyek, berita, kurs, gem, profil, kurasi, 
     pasangan: [['kapasitas', 'pipeline'], ['porsi', 'kapasitas'], ['keuangan', 'prioritas'], ['keaktifan', 'keterbukaan'], ['risiko', 'prioritas']],
     entitas, sisi, simpul_luar,
     sumber: [
-      ...Object.entries(GEM_URL).map(([f, url]) => ({ id: 'gem-' + f, judul: 'Global Energy Monitor, ' + f + ' tracker', url, lisensi: 'CC BY 4.0', rilis: gem[f].rilis })),
+      ...Object.entries(GEM_URL).map(([f, url]) => ({ id: 'gem-' + f, judul: 'Global Energy Monitor, ' + f + ' tracker', url, lisensi: LISENSI_GEM, rilis: gem[f].rilis })),
       { id: 'proyek', judul: 'Data proyek METI', url: '/data/proyek.json', tanggal: TGL }, { id: 'organisasi', judul: 'Sensus organisasi METI', url: '/data/organisasi.json', tanggal: TGL },
     ],
   };

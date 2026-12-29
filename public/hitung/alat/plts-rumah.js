@@ -1,5 +1,8 @@
 /* Alat 1: PLTS atap rumah. Nilai awal dari data repo (PVOUT, tarif) dan hitung_asumsi.json; sisanya contoh. */
-import { hitung } from "../rumus/plts-rumah.js";
+import { hitung, faktorArah } from "../rumus/plts-rumah.js";
+import { bentukSurya } from "../rumus/plts-usaha.js";
+import { kwhMinimum } from "../../inti/plts_atap_rumus.js";
+import { anuitas } from "../../inti/model_keuangan_rumus.js";
 
 const contoh = (nilai) => () => ({ nilai, sumber: null, bukti: "contoh" });
 const asumsi = (kunci) => (D) => D.asumsi(kunci);
@@ -12,6 +15,23 @@ export const alat = {
   data: ["potensi_atlas", "plts_atap"],
   untuk: ["rumah"], tujuan: ["tagihan-turun"],
   batas: ["tarif", "harga_kwp"],
+  /* CSV pemakaian: total jadi tagihan. Data per jam: ukuran terbaik dicari per jam, lalu "siang" diisi bagian pemakaian yang dipenuhi panel dan
+     "porsi" bagian produksi yang terpakai, sehingga rumus alat memberi kWp dan energi terpakai yang sama. */
+  profil: (r, m, D, { ukuranTerbaik }) => {
+    const pajak = 1 + (m.ppj || 0) / 100, isi = { tagihan: Math.round((r.tahunan / 12) * m.tarif * pajak) };
+    if (!r.jam) return { isi };
+    const A = (k) => D.asumsi(k).nilai, skala = r.tahunan / ((r.jam.reduce((a, b) => a + b, 0) / r.jam.length) * 8760);
+    const titik = D.data.potensi_atlas.baris.find((p) => p.kode === m.prov)?.titik;
+    const perKwp = m.pvout * faktorArah(m.arah, m.miring, titik?.lat ?? -6, { timurBarat: A("plts_rugi_arah_timur_barat"), belakang: A("plts_rugi_arah_belakang") }) * (1 - m.bayangan / 100);
+    const u = ukuranTerbaik({
+      jam: r.jam.map((x) => x * skala), bentuk: bentukSurya(), perKwp, nilaiKwh: m.tarif * pajak,
+      biayaKwp: anuitas(m.harga_kwp, m.diskonto / 100, A("plts_umur")) + (m.harga_kwp * m.om) / 100,
+      batasKwp: m.luas / A("plts_luas_per_kwp"), maksKwh: m.prabayar ? Infinity : Math.max(0, r.tahunan - kwhMinimum(m.daya) * 12),
+    });
+    if (!u || !(u.terpakai > 0)) return { isi };
+    const persen = (x) => Math.min(100, Math.max(10, Math.round(x * 1000) / 10));
+    return { isi: { ...isi, siang: persen(u.terpakai / r.tahunan), porsi: persen(u.terpakai / u.produksi) } };
+  },
   isian: [
     { id: "prov", tahap: "lokasi", jenis: "provinsi", ringkas: true, asal: contoh("32") },
     { id: "pvout", tahap: "lokasi", jenis: "angka", satuan: "kWh/kWp", min: 800, maks: 2200, asal: (D, m) => {
@@ -21,6 +41,8 @@ export const alat = {
     { id: "tagihan", tahap: "kebutuhan", jenis: "rupiah", min: 50000, maks: 100000000, ringkas: true, asal: contoh(1000000) },
     { id: "daya", tahap: "kebutuhan", jenis: "angka", satuan: "VA", min: 900, maks: 200000, ringkas: true, asal: contoh(3500) },
     { id: "tarif", tahap: "kebutuhan", jenis: "angka", satuan: "Rp/kWh", min: 400, maks: 4000, asal: (D, m) => D.asumsi(tarifDaya(m.daya)) },
+    { id: "prabayar", tahap: "kebutuhan", jenis: "saklar", ringkas: true, asal: contoh(false) },
+    { id: "ppj", tahap: "kebutuhan", jenis: "persen", min: 0, maks: 20, asal: contoh(0) },
     { id: "luas", tahap: "rancangan", jenis: "angka", satuan: "m2", min: 3, maks: 2000, ringkas: true, asal: contoh(40) },
     { id: "arah", tahap: "rancangan", jenis: "pilihan", pilihan: ["utara", "timur", "barat", "selatan"], ringkas: true, asal: contoh("utara") },
     { id: "miring", tahap: "rancangan", jenis: "angka", satuan: "derajat", min: 0, maks: 45, asal: contoh(15) },

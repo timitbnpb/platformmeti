@@ -26,3 +26,25 @@ export async function kirimFoto(token, berkas, ambil = fetch) {
   if (res.ok) return "";
   return (await res.json().catch(() => null))?.kode || "umum";
 }
+
+/* Kolom yang salah per langkah: [[id, kunci pesan]], urut sesuai layar. nilai(id) = isian yang sudah dipangkas. */
+const RE_SUREL = /^[^\s@]{1,64}@[^\s@.]+(\.[^\s@.]+)+$/;
+export function salahLangkah(n, nilai, { organisasi = false, setuju = false } = {}) {
+  const s = [];
+  if (n === 2) {
+    if (nilai("nama").length < 2) s.push(["nama", "dft.salah.nama"]);
+    if (!RE_SUREL.test(nilai("surel"))) s.push(["surel", "dft.salah.surel"]);
+    if (!/^\+?\d{6,18}$/.test(nilai("hp").replace(/[\s().-]/g, ""))) s.push(["hp", "dft.salah.hp"]);
+  } else if (n === 3 && organisasi) {
+    for (const id of ["badan_nama", "pj_nama", "pj_kontak"]) if (!nilai(id)) s.push([id, "dft.salah.org"]);
+  } else if (n === 4) {
+    if (nilai("alasan").length < 10) s.push(["alasan", "dft.salah.alasan"]);
+    if (!setuju) s.push(["setuju", "dft.salah.setuju"]);
+  }
+  return s;
+}
+
+/** Catat langkah 2..n ke riwayat peramban (yang sudah tercatat tidak diulang), supaya tombol Kembali mundur satu langkah. */
+export function catatLangkah(riwayat, n) {
+  for (let l = (riwayat.state?.dft || 1) + 1; l <= n; l++) riwayat.pushState({ ...riwayat.state, dft: l }, "");
+}

@@ -22,7 +22,7 @@ export function wtpHtml(d) {
 
 export async function pasang(el) {
   let d;
-  try { d = await fetch("/data/wtp.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan"); return; }
+  try { d = await fetch("/data/wtp.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); } catch { el.innerHTML = galatHtml("layanan", true); return; }
   const gambar = async () => {
     el.innerHTML = wtpHtml(d); pasangBar(el);
     await gambarRentang(el.querySelector('[data-grafik="wtp"]'), { baris: d.banding.filter((b) => b.rp_kwh).map((b) => ({ label: L(b.label_pendek ?? b.butir), a: b.rp_kwh[0], b: b.rp_kwh.at(-1) })) }, { satuan: "Rp/kWh", judul: "Rp/kWh" });

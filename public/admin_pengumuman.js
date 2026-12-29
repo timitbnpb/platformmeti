@@ -11,7 +11,7 @@ const waktu = (u) => `${tanggal(tanggalDariUnix(u))}, ${jam(u)}`;
 const opsi = (awalan, daftar) => daftar.map((k) => [k, t(awalan + k)]);
 const keadaanKini = (x, w = Date.now() / 1000) => (x.dicabut_pada ? "dicabut" : w < x.mulai ? "nanti" : w < x.selesai ? "tayang" : "habis");
 const butirHtml = (x, prov) => { const k = keadaanKini(x); return `<li class="bo-butir"><h3>${esc(x.judul)}</h3><p class="bo-meta"><span class="jm-pil ${esc(PIL[k])}">${esc(t("apn.st." + k))}</span><span>${esc(t("apn.t." + x.tingkat))}</span>${prov ? "" : `<span>${esc(x.kode_prov ? PROV[x.kode_prov]?.[0] || x.kode_prov : t("apn.s." + x.sasaran))}</span>`}${x.wa ? `<span>${esc(t("apn.lewat_wa"))}</span>` : ""}<span>${esc(t("sv.masa", { a: waktu(x.mulai), b: waktu(x.selesai) }))}</span><span>${esc(t("apn.dibaca", { n: angka(x.dibaca) }))}</span></p><p class="bo-isi">${esc(x.isi)}</p>${["tayang", "nanti"].includes(k) ? `<div class="bo-aksi"><button type="button" class="jm-tbl" data-cabut="${Number(x.id)}">${ikon("silang", 16)}<span>${esc(t("apn.cabut"))}</span></button></div>` : ""}</li>`; };
-const keadaanHtml = (k) => keadaan(k);
+const keadaanHtml = (k) => keadaan(k, true);
 
 /** prov = pengumuman satu provinsi (admin METI Wilayah): tanpa sasaran dan WhatsApp, alamat API dari dasar. */
 export function panelPengumuman(panel, { dasar = "/api/admin/pengumuman", prov = false, kepala = ["apn.ey", "apn.j", "apn.d"] } = {}) {

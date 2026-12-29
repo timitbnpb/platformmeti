@@ -12,7 +12,7 @@ export function panelDirektoriAnggota(panel) {
     const lama = panel.querySelector("#dangTabel"), el = lama.cloneNode(false); // wadah baru: pasangTabel memasang pendengarnya sendiri
     lama.replaceWith(el);
     let baris;
-    try { baris = (await api("/api/admin/direktori-anggota/sertifikat")).baris; } catch (e) { el.innerHTML = keadaan(e.kode); return; }
+    try { baris = (await api("/api/admin/direktori-anggota/sertifikat")).baris; } catch (e) { el.innerHTML = keadaan(e.kode, true); return; }
     nanti(() => pasangTabel(el, { baris, per: 15, kosong: "dang.a.kosong", kolom: [
       { k: "pemilik", judul: t("dang.a.pemilik") }, { k: "nama", judul: t("dang.s.nama") }, { k: "penerbit", judul: t("dang.s.penerbit") }, { k: "nomor", judul: t("dang.s.nomor") },
       { k: "berlaku_sampai", judul: t("dang.s.sampai"), tampil: (r) => (r.berlaku_sampai ? esc(tanggal(r.berlaku_sampai)) : "-") },

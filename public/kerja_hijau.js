@@ -70,7 +70,7 @@ export async function pasang(el) {
   el.dataset.siap = "1";
   if (!D) {
     el.innerHTML = hantuHtml(4);
-    try { const r = await fetch("/data/kerja_hijau.json", { credentials: "same-origin" }); if (!r.ok) throw new Error("hijau"); D = await r.json(); } catch { el.innerHTML = galatHtml("umum"); delete el.dataset.siap; return; }
+    try { const r = await fetch("/data/kerja_hijau.json", { credentials: "same-origin" }); if (!r.ok) throw new Error("hijau"); D = await r.json(); } catch { el.innerHTML = galatHtml("umum", true); delete el.dataset.siap; return; }
   }
   el.innerHTML = bagianJabatan() + bagianAngka() + bagianProyeksi() + bagianInvestasi() + bagianPelatihan();
   gambarJabatan(el);

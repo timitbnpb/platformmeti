@@ -7,10 +7,14 @@ import { npv, irr, balikModal, anuitas } from "./model_keuangan_rumus.js";
 const ada = (...x) => x.every((v) => typeof v === "number" && Number.isFinite(v) && v >= 0);
 const lebih0 = (...x) => ada(...x) && x.every((v) => v > 0);
 
-/** PLTS + baterai di luar jaringan. effSistem dan effBaterai pecahan; dod pecahan; pvout kWh/kWp/tahun. */
+/** Ukuran panel untuk satu kebutuhan harian. PVOUT sudah memuat rugi inverter, kabel, dan debu, jadi eff hanya rugi di luar itu
+    (baterai dan pengendali), pecahan. Dipakai B03, B09, C11, dan dedieselisasi. */
+export const kwpPanel = (kwhHari, pvout, eff) => kwhHari / ((pvout / 365) * eff);
+
+/** PLTS + baterai di luar jaringan. effSistem (rugi baterai dan pengendali) dan effBaterai pecahan; dod pecahan; pvout kWh/kWp/tahun. */
 export function offGrid({ kwhHari, pvout, hari, dod, effSistem, effBaterai }) {
   if (!lebih0(kwhHari, pvout, dod, effSistem, effBaterai) || !ada(hari)) return null;
-  return { kwp: kwhHari / ((pvout / 365) * effSistem), kwhBaterai: (kwhHari * hari) / (dod * effBaterai) };
+  return { kwp: kwpPanel(kwhHari, pvout, effSistem), kwhBaterai: (kwhHari * hari) / (dod * effBaterai) };
 }
 
 /** Batas atas MW dari teks kapasitas lampiran ("s.d. 1 MW", ">1-3 MW", ">100 MW", "semua"). */
@@ -136,4 +140,14 @@ export function targetDaerah({ persen, tahun, dasar, total, ebt, tumbuh }) {
   if (!ada(persen, tahun, dasar, total, ebt, tumbuh) || persen > 100 || !(tahun > dasar)) return null;
   const sisaTahun = tahun - dasar, totalAkhir = total * (1 + tumbuh / 100) ** sisaTahun, target = (totalAkhir * persen) / 100, tambah = Math.max(0, target - ebt);
   return { totalAkhir, target, tambah, perTahun: tambah / sisaTahun, sisaTahun };
+}
+
+/** Kredit karbon setahun sesudah biaya. biaya (USD): sekali { dokumen, tinjau, registrasi } dibagi umur; akun per tahun; verifikator + kinerja
+    tiap periode verifikasi; terbit per kredit. Tanpa diskonto dan pajak. impasMw null = harga tidak menutup biaya terbit. */
+export function karbonBersih({ mw, fk, fe, harga, umur, kurs, periode, buffer = 0, biaya }) {
+  if (!lebih0(mw, fk, fe, harga, umur, kurs, periode) || !ada(buffer, ...Object.values(biaya))) return null;
+  const perMw = (8760 * fk * fe * (1 - buffer / 100)) / 100, kredit = mw * perMw;
+  const tetap = (biaya.akun + (biaya.verifikator + biaya.kinerja) / periode + (biaya.dokumen + biaya.tinjau + biaya.registrasi) / umur) * kurs;
+  const margin = harga - biaya.terbit * kurs, kotor = kredit * harga;
+  return { kotor, biaya: tetap + kredit * biaya.terbit * kurs, bersih: kredit * margin - tetap, impasMw: margin > 0 ? tetap / (perMw * margin) : null };
 }

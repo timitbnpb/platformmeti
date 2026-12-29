@@ -3,7 +3,7 @@
 import { esc } from "/inti/umum.js";
 
 /* nama -> varian 800 ada; karbon asalnya sudah 800 dan lebih kecil daripada hasil kompres ulang */
-const VARIAN = { "bayu-sidrap": true, "bioenergi-sawit": true, "hidro-saguling": true, karbon: false, "panas-bumi-sibayak": true, "pembiayaan-hijau": true };
+const VARIAN = { "surya-cirata": true, "bayu-sidrap": true, "bioenergi-sawit": true, "hidro-saguling": true, karbon: false, "panas-bumi-sibayak": true, "pembiayaan-hijau": true };
 
 export function fotoAttrHtml(url, sizes) {
   const nama = /^\/img\/beranda\/([\w-]+)\.webp$/.exec(url)?.[1];

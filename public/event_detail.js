@@ -73,7 +73,7 @@ function formHtml() {
 async function muatApi() { try { API = await api("/api/event"); } catch { API = null; } }
 async function bukaForm() {
   if (!API) await muatApi();
-  if (!API) { const d = dialog(); d.innerHTML = galatHtml("layanan"); d.showModal(); return; }
+  if (!API) { const d = dialog(); d.innerHTML = galatHtml("layanan", true); d.showModal(); return; }
   const d = dialog(); d.innerHTML = formHtml(); d.showModal(); d.querySelector("#rInstansi")?.focus();
 }
 async function kirim(e) {
@@ -108,22 +108,30 @@ function tiketHtml(d) {
     ? `<p class="ev-tk-st ev-tk-ok">${ikon("centang", 18)}<span>${esc(t("ev.tk.hadir", { waktu: `${tanggal(tanggalDariUnix(d.hadir_pada))} ${jam(d.hadir_pada)}` }))}</span></p>`
     : `<p class="ev-tk-st">${ikon("info", 18)}<span>${esc(t("ev.tk.belum"))}</span></p>`;
   const sert = d.sertifikat ? `<a class="jm-tbl jm-tbl-utama" href="${esc(new URL(d.sertifikat).pathname)}" target="_blank" rel="noopener">${ikon("perisai", 18)}<span>${esc(t("ev.tk.sertifikat"))}</span></a>`
-    : d.hadir_pada ? `<p class="jm-bantu">${esc(t("ev.tk.sert_tunggu"))}</p>` : "";
+    : d.hadir_pada ? `<p class="jm-bantu">${esc(t(d.tinjauan ? "ev.tk.sert_tinjau" : "ev.tk.sert_tunggu"))}</p>` : "";
   const skala = (k) => `<fieldset class="ev-sv-b"><legend>${esc(t("ev.sv.b." + k))}</legend><div class="ev-sv-skala">${[1, 2, 3, 4, 5].map((n) => `<label><input type="radio" name="sv-${k}" value="${n}" required><span>${n}</span></label>`).join("")}</div></fieldset>`;
   const survei = d.survei.sudah ? `<p class="ev-tk-st ev-tk-ok">${ikon("centang", 18)}<span>${esc(t("ev.sv.sudah"))}</span></p>`
     : d.survei.boleh ? `<form class="ev-sv" id="evSurvei" novalidate><h3>${esc(t("ev.sv.j"))}</h3><p class="jm-bantu">${esc(t("ev.sv.bantu"))}</p>${BUTIR_SV.map(skala).join("")}<p class="ev-dlg-galat" id="evSvGalat" role="alert" hidden></p><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("panah-kanan", 18)}<span>${esc(t("ev.sv.kirim"))}</span></button></form>` : "";
-  return `<div class="ev-blok ev-tk"><h3>${ikon("kalender-bintang", 18)}<span>${esc(t("ev.tk.j"))}</span></h3><div class="ev-qr" id="evTkQr"></div><p class="ev-tk-kode"><small>${esc(t("ev.tk.kode"))}</small><code>${esc(d.kode)}</code></p>${hadir}${sert}${survei}</div>`;
+  return `<div class="ev-blok ev-tk"><h3>${ikon("kalender-bintang", 18)}<span>${esc(t("ev.tk.j"))}</span></h3><div class="ev-qr" id="evTkQr"></div><p class="ev-tk-kode"><small>${esc(t("ev.tk.kode"))}</small><code>${esc(d.kode)}</code></p><p class="jm-bantu" data-tk-simpan hidden>${esc(t("ev.tk.disimpan"))}</p>${hadir}${sert}${survei}</div>`;
 }
 async function muatTiket() {
   const el = document.getElementById("evTiket");
   if (!el) return;
   const mine = sayaDaftar();
-  if (!mine || mine.status !== "terdaftar") { el.replaceChildren(); return; }
+  const dompet = () => import("/kta_dompet.js");
+  const lupakan = () => { el.replaceChildren(); dompet().then((m) => m.hapusTiket(slug)).catch(() => {}); }; // batal atau belum lunas: salinan di perangkat ikut dibuang
+  if (!mine || mine.status !== "terdaftar") { if (API) lupakan(); else el.replaceChildren(); return; }
   let d;
   try { d = await api(`/api/event/${encodeURIComponent(slug)}/tiket`); } catch { el.replaceChildren(); return; } // fitur belum aktif atau layanan: panel RSVP tetap utuh
-  if (!d.terdaftar || !el.isConnected) { el.replaceChildren(); return; }
+  if (!d.terdaftar) return lupakan();
+  if (!el.isConnected) return;
   el.innerHTML = tiketHtml(d);
-  qrSvg(d.kode).then((svg) => { const q = document.getElementById("evTkQr"); if (q) q.innerHTML = svg; }, () => {});
+  qrSvg(d.kode).then((svg) => {
+    const q = document.getElementById("evTkQr");
+    if (q) q.innerHTML = svg;
+    dompet().then((m) => m.simpanTiket({ slug, judul: B.judulTampil, tanggal: B.tanggal, akhir: B.akhir || B.tanggal, lokasi: lokasiTeks(B), nama: API.akun.nama, jumlah: d.jumlah, kode: d.kode, svg, disimpan: new Date().toISOString() }))
+      .then(() => { const n = el.querySelector("[data-tk-simpan]"); if (n) n.hidden = false; }, () => {});
+  }, () => {});
 }
 async function kirimSurvei(e) {
   const f = e.target.closest("#evSurvei");
@@ -220,6 +228,7 @@ async function gambar() {
   isi.innerHTML = `<div class="ev-detail-kisi"><div class="ev-utama"><figure class="ev-besar">${posterHtml(B, "ev-poster-besar")}${B.poster ? `<figcaption class="jm-bantu">${esc(t("ev.poster.hak", { hak: B.poster.hak }))}${urlAman(B.poster.url_sumber) ? ` <a href="${esc(B.poster.url_sumber)}" target="_blank" rel="noopener noreferrer">${esc(t("ev.poster.sumber"))}</a>` : ""}</figcaption>` : ""}</figure><div id="evBagian">${hantuHtml(3)}</div></div>${panelHtml()}</div>`;
   document.querySelector(".ev-rsvp").outerHTML = rsvpHtml() || '<div class="ev-rsvp"></div>';
   document.querySelector(".ev-rsvp").insertAdjacentHTML("afterend", '<div id="evAcara"></div><div id="evTiket" aria-live="polite"></div>'); nanti(muatTiket); nanti(muatAcm);
+  if (B.usul && B.milik) { document.getElementById("evTiket").insertAdjacentHTML("afterend", '<div id="evKelola"></div>'); import("/event_pembuat.js").then((m) => m.pasangPembuat(document.getElementById("evKelola"), slug, API)).catch(() => {}); }
   tik(); clearInterval(WAKTU); WAKTU = setInterval(tik, 1000);
   qrSvg(urlMutlak(B)).then((s) => { const q = document.getElementById("evQr"); if (q) q.innerHTML = s; }, () => {});
   for (const [id, daftar] of [["evPen", B.daftarPen], ["evMit", B.daftarMitra]]) {
@@ -238,7 +247,7 @@ async function main() {
   isi.innerHTML = hantuHtml(6);
   pasangSalin(); pasangPemutar();
   let semua;
-  try { semua = await muatAcara(); } catch { isi.innerHTML = galatHtml("layanan"); return; }
+  try { semua = await muatAcara(); } catch { isi.innerHTML = galatHtml("layanan", true); return; }
   B = semua.find((b) => b.slug === slug);
   if (!B) { document.getElementById("judul").textContent = t("ev.tidak_ada"); isi.innerHTML = kosongHtml("ev.tidak_ada_isi", { kunci: "ev.semua", data: "semua" }); return; }
   if (!saya || saya.masuk !== false) await muatApi();

@@ -44,7 +44,7 @@ async function papan(el) {
   nanti(() => {
     if (!el.isConnected) return;
     el.innerHTML = tampil.map(([k, ik]) => exHtml({ ikon: ik, topik: t("keh.p.ey"), tingkat: "h3", judulHtml: esc(t("keh.p." + k)), subHtml: esc(t(`keh.p.${k}.sub`)), isiHtml: `<div data-papan="${esc(k)}"></div>` })).join("")
-      + (srv.galat_kode && srv.galat_kode !== "dilarang" ? keadaan(srv.galat_kode) : "");
+      + (srv.galat_kode && srv.galat_kode !== "dilarang" ? keadaan(srv.galat_kode, true) : "");
     for (const [k] of tampil) pasangTabel(el.querySelector(`[data-papan="${k}"]`), { kolom: KOLOM[k](), baris: isi[k], per: 5, kosong: `keh.p.${k}.kosong` });
   });
 }
@@ -83,7 +83,7 @@ export async function panelKesehatan(panel) {
     const d = await Promise.all([data("organisasi"), data("proyek"), data("regulasi"), data("berita"), data("berita_foto").catch(() => ({}))]);
     M = hitung(d);
     M.__tgl = d[0].dibangun_pada;
-  } catch (e) { badan.innerHTML = keadaan("umum"); return; }
+  } catch (e) { badan.innerHTML = keadaan("umum", true); return; }
   let pilih = (MASALAH.find(([k]) => M[k].length) || MASALAH[0])[0], halM = 1;
   nanti(gambar);
   panel.addEventListener("click", (e) => {

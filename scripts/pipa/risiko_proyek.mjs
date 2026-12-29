@@ -1,6 +1,7 @@
 // Skor risiko sosial-lingkungan per proyek (F2 butir 3): menggabungkan titik proyek terpadu dengan nilai lapisan publik
 // (data/risiko/mentah.json, dipanen scripts/panen/risiko_panen.mjs) jadi public/data/risiko_proyek.json.
 // Komponen tanpa data dikeluarkan dan bobot sisa dinormalkan; bobot dan ambang berstatus Hipotesis, hasil berlabel EST.
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -75,7 +76,7 @@ export function bangun() {
         { id: 'gambut', judul: 'Global peatland extent (gfw_peatlands v20230302)', penerbit: 'Global Forest Watch / Greifswald Mire Centre dan mitra', url: mentah.lapis.gambut.url, lisensi: mentah.lapis.gambut.lisensi },
         { id: 'adat', judul: 'Indigenous Peoples and local communities lands (LandMark)', penerbit: 'LandMark', url: mentah.lapis.adat.url, lisensi: mentah.lapis.adat.lisensi },
         { id: 'bahaya', judul: 'Indeks bahaya multi-bencana dan lapisan bahaya (InaRISK)', penerbit: 'BNPB', url: 'https://inarisk.bnpb.go.id/', lisensi: 'data publik BNPB; layanan ArcGIS terbuka, diizinkan situs' },
-        { id: 'proyek', judul: 'Pelacak proyek terpadu METI (RUPTL, Global Energy Monitor CC BY 4.0)', penerbit: 'METI', url: '/proyek#terpadu', lisensi: 'CC BY 4.0 (GEM)' },
+        { id: 'proyek', judul: `Pelacak proyek terpadu METI (RUPTL, Global Energy Monitor ${LISENSI_GEM})`, penerbit: 'METI', url: '/proyek#terpadu', lisensi: LISENSI_GEM },
       ],
       celah: ['Gambut tidak dinilai di Jawa dan Bali karena peta global yang dipakai salah menandai lokasi di sana.', 'Wilayah adat: BRWA tidak menyediakan unduhan publik ; dipakai LandMark (agregat, belum lengkap).', 'Gambut: peta KLHK/BRG tidak dapat diakses saat data diambil; dipakai peta gambut global GFW (piksel sekitar 150 m).', 'Rawan bencana: indeks InaRISK raster 100 m; bukan penilaian tapak.'],
     },

@@ -54,7 +54,7 @@ const bisaPilih = (a) => a.terdaftar && !a.sudah && a.tahap === "berjalan";
 const tahapHtml = (a) => a.tahap === "batal" ? pesanHtml("galat", t("sv.batal_alasan", { a: a.alasan || "" })) : a.tahap === "terjadwal" ? pesanHtml("ok", t(a.terdaftar ? "sv.nanti" : "sv.hak.tidak")) : a.tahap === "berjalan" && (!a.terdaftar || a.sudah) ? pesanHtml("ok", t(hakKunci(a))) : "";
 const calonHtml = (a) => a.tahap === "terjadwal" || (a.tahap === "berjalan" && (!a.terdaftar || a.sudah)) ? `<ul class="bo-daftar">${a.calon.map((c) => `<li class="bo-butir"><h3>${esc(c.nama)}</h3>${c.uraian ? `<p class="bo-isi">${esc(c.uraian)}</p>` : ""}</li>`).join("")}</ul>` : "";
 function acaraHtml(a) {
-  return `<div class="bo-susun">${metaHtml(a)}<p class="bo-isi">${esc(a.uraian)}</p>${tahapHtml(a)}<div id="svIsi" class="bo-susun">${bisaPilih(a) ? kertasHtml(a) : ""}${calonHtml(a)}${a.hasil ? hasilHtml(a) : ""}${a.tahap === "selesai" && a.sudah ? cekHtml() : ""}</div></div>`;
+  return `<div class="bo-susun">${metaHtml(a)}<p class="bo-isi">${esc(a.uraian)}</p>${tahapHtml(a)}<div id="svIsi" class="bo-susun">${bisaPilih(a) ? kertasHtml(a) : ""}${calonHtml(a)}${a.hasil ? hasilHtml(a) + `<div class="jm-aksi"><button type="button" class="jm-tbl" data-cetak-ba>${ikon("pdf", 16)}<span>${esc(t("sv.ba.cetak"))}</span></button></div>` : ""}${a.tahap === "selesai" && a.sudah ? cekHtml() : ""}</div></div>`;
 }
 const buktiHtml = (kode) => `${pesanHtml("ok", t("sv.terkirim"))}<div class="jm-medan"><b>${esc(t("sv.kode"))}</b><code class="bo-kode">${esc(kode)}</code><p class="jm-bantu">${esc(t("sv.kode_d"))}</p></div><div class="jm-aksi"><button type="button" class="jm-tbl" data-salin="${esc(kode)}">${ikon("salin", 16)}<span>${esc(t("sv.salin"))}</span></button></div>`;
 
@@ -79,6 +79,7 @@ akar.addEventListener("submit", (e) => {
 });
 akar.addEventListener("click", async (e) => {
   if (e.target.closest("[data-aksi=ulang]")) return void mulai();
+  if (e.target.closest("[data-cetak-ba]")) return void import("/suara_cetak.js").then((m) => m.cetakBeritaAcara(A));
   const s = e.target.closest("[data-salin]");
   if (s) { try { await navigator.clipboard.writeText(s.dataset.salin); s.querySelector("span").textContent = t("sv.tersalin"); } catch { s.querySelector("span").textContent = galatTeks("umum"); } }
 });

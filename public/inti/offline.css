@@ -6,4 +6,8 @@
 .of-panel :is(h2,p){margin:0}
 .of-panel h2{font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
 .of-kta img{width:100%;max-width:560px;height:auto;border-radius:var(--r);box-shadow:var(--shadow)}
+.of-tiket ul{display:grid;gap:20px;width:100%;margin:0;padding:0;list-style:none}
+.of-tiket li{display:grid;gap:8px;justify-items:center}
+.of-tiket h3{margin:0;font:700 var(--t-body)/var(--lh-judul) var(--display);color:var(--head)}
+.of-tiket code{overflow-wrap:anywhere;font-size:var(--t-kecil)}
 .of-cap{margin:0;max-width:60ch;font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink2)}

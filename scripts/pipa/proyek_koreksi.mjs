@@ -1,6 +1,6 @@
 // Koreksi proyek yang ditulis tangan (data/proyek_koreksi.json) dan perapian nama hasil urai RUPTL.
 // Dibaca pipa (data_energi.mjs untuk ruptl.json, proyek_terpadu.mjs untuk proyek.json dan daftar terpadu) supaya bangun ulang tidak mengembalikan kesalahan.
-// Bentuk baris: {id, medan, nilai, sumber, tanggal, catatan}. medan: nama, status, mw, cod_rencana, cod_terbaru, tek, ragu, gabung_ke, beda (diputuskan bukan proyek ganda), lokasi, tambah, nilai_investasi, sumber (hanya menambah sumber bercatatan ke profil).
+// Bentuk baris: {id, medan, nilai, sumber, tanggal, catatan}. medan: nama, status, mw, cod_rencana, cod_terbaru, tek, ragu, gabung_ke, beda (diputuskan bukan proyek ganda), lokasi, cek (dicek ulang tanpa kabar: {tanggal, sejak}), tambah, nilai_investasi, sumber (hanya menambah sumber bercatatan ke profil).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -45,6 +45,7 @@ export function terapkanProyek(baris, koreksi) {
     else if (k.medan === 'nilai_investasi') p.nilai_investasi = [{ ...p.nilai_investasi?.[0], nilai: k.nilai, catatan: k.catatan }];
     else if (k.medan === 'tek') p.teknologi = k.nilai;
     else if (k.medan === 'ragu') p.ragu = k.nilai;
+    else if (k.medan === 'cek') p.cek = k.nilai;
     else if (k.medan === 'gabung_ke') p.gabung_ke = k.nilai;
     else if (k.medan === 'lokasi' && p.lokasi) { p.lokasi.titik_asli ??= { lat: p.lokasi.lat, lng: p.lokasi.lng, presisi: p.lokasi.presisi }; Object.assign(p.lokasi, k.nilai); }
   }

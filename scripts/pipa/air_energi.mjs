@@ -5,6 +5,7 @@
 // (SPI/HTH/kelembapan tanah per sel 0,5 derajat; hulu: NASA POWER, Open-Meteo CC BY 4.0, ERA5-Land Copernicus).
 // Pakai:  POSKO_DIR=/jalur/ke/poskokarhutla node scripts/pipa/air_energi.mjs [--segar]
 // Cache mentah: data-panen/air_energi/ (di-ignore git). Tanpa --segar memakai cache bila ada.
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -351,7 +352,7 @@ async function bangun() {
     { id: 'ember', judul: 'Ember Yearly Electricity Data, hidro Indonesia (lewat data bulanan Ember)', penerbit: 'Ember', lisensi: 'CC BY 4.0', url: 'https://ember-energy.org/data/yearly-electricity-data/' },
     { id: 'posko', judul: `Potret kekeringan Centurisk97 Posko Karhutla (SPI-3 ${posko.spiBulan || ''}, HTH ${posko.hthTgl}, persentil kelembapan tanah), sel 0,5 derajat`, penerbit: 'Posko Karhutla (hulu: NASA POWER domain publik; Open-Meteo CC BY 4.0, API gratis non-komersial; ERA5-Land Copernicus, atribusi)', lisensi: 'turunan data terbuka; hanya nilai per sel yang disalin', url: 'https://open-meteo.com/' },
     { id: 'macknick', judul: 'Operational Water Consumption and Withdrawal Factors for Electricity Generating Technologies (NREL/TP-6A20-50900)', penerbit: 'Macknick dkk. 2012, NREL', lisensi: 'laporan publik pemerintah AS', url: 'https://www.nrel.gov/docs/fy11osti/50900.pdf' },
-    { id: 'proyek', judul: 'Pelacak proyek METI (basis proyek terpadu METI): RUPTL, Global Energy Monitor (CC BY 4.0), Wikipedia', penerbit: 'METI', lisensi: 'sesuai tiap sumber', url: '/proyek#terpadu' },
+    { id: 'proyek', judul: `Pelacak proyek METI (basis proyek terpadu METI): RUPTL, Global Energy Monitor (${LISENSI_GEM}), Wikipedia`, penerbit: 'METI', lisensi: 'sesuai tiap sumber', url: '/proyek#terpadu' },
   ];
   const metode = 'Tiap pembangkit hidro ditempatkan pada sub-DAS HydroBASINS level 07 lewat titik koordinatnya (pembangkit berpresisi provinsi tidak dipetakan ke DAS). Skor kerentanan air 0-100 = rerata berbobot enam komponen: kepekaan hujan kemarau terhadap El Nino setempat (lereng regresi hujan Jun-Okt terhadap ONI 1991-2025 setelah tren dibuang, bobot 25), kekeringan kini (SPI-3 dan SPI-6, 20), hari tanpa hujan (10), kelembapan tanah rendah (10), ketiadaan tampungan (run-of-river tertinggi, waduk besar terendah, 25), dan tekanan pemakai lain di DAS (jumlah pembangkit dan waduk irigasi atau air baku, 10). Komponen tanpa data dikeluarkan dan bobot dinormalkan ulang. Skor DAS = rerata skor komponen pembangkit di dalamnya berbobot MW. Rawan kering = skor 45 atau lebih. Bobot dan ambang adalah Hipotesis, tidak dikalibrasi terhadap kejadian.';
   return {

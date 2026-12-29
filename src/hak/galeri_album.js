@@ -36,7 +36,7 @@ export async function albumRinci(env, akun, id) {
 
 export async function fotoBerkas(env, akun, id, kecil) {
   const a = adm(akun);
-  return tanpaTabel(async () => (await env.DB.prepare(`SELECT f.${kecil ? "kunci_kecil" : "kunci"} AS kunci FROM galeri_foto f JOIN galeri_album g ON g.id = f.album_id WHERE f.id = ? ${a ? "" : "AND f.izin = 'tayang' AND g.status = 'aktif'"}`).bind(id).first()) ?? null);
+  return tanpaTabel(async () => (await env.DB.prepare(`SELECT f.${kecil ? "kunci_kecil" : "kunci"} AS kunci, f.album_id FROM galeri_foto f JOIN galeri_album g ON g.id = f.album_id WHERE f.id = ? ${a ? "" : "AND f.izin = 'tayang' AND g.status = 'aktif'"}`).bind(id).first()) ?? null);
 }
 
 export async function albumSimpan(env, akun, id, d) {

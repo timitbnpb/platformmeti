@@ -194,3 +194,32 @@ export async function sesiSayaCabutLain(env, akun, idHashIni) {
   ]);
   return { dicabut: r.meta.changes };
 }
+
+/* Unduh data saya (REKOMENDASI-150 91; KEAMANAN-PRIVASI 3.3 portabilitas). DAFTAR PUTIH kolom: tanpa sandi, garam, hash, token, kunci R2, kunci TOTP,
+   catatan internal dan id pemutus. Tiap pernyataan disaring akun sesi (?1); tidak ada id dari klien. Bagian baru = tambah baris di sini. */
+const MILIK_ANGGOTA = "SELECT id FROM anggota_basis WHERE akun_id = ?1";
+const UNDUH = {
+  akun: "SELECT id, surel, nama, peran, bahasa, status, telepon, cakupan_prov, masuk_terakhir, dibuat FROM akun WHERE id = ?1",
+  profil: "SELECT gelar, jabatan, instansi, organisasi_id, kota, kode_prov, bio, keahlian, tautan, telepon, privasi, diubah FROM profil WHERE akun_id = ?1",
+  riwayat: "SELECT jenis, isi, urut, diubah FROM profil_riwayat WHERE akun_id = ?1 ORDER BY jenis, urut",
+  direktori_anggota: "SELECT ikut, subsektor, keahlian, provinsi, peran, cari_peran, cari_subsektor, cari, diubah FROM dir_profil WHERE akun_id = ?1",
+  kartu_anggota: "SELECT nomor_kta, tahun_masuk, jenis, nama_cetak, instansi, berlaku_sampai, status, dibuat FROM kta WHERE akun_id = ?1",
+  pendaftaran: "SELECT jenis, status, nama, surel, hp, organisasi, kota, prov, rinci, setuju_pdp, bayar, iuran, dibuat, diputus_pada FROM pendaftaran WHERE akun_id = ?1",
+  iuran_tagihan: `SELECT nomor, tahun, kategori, nominal, jatuh_tempo, status, dibayar_pada, dibuat FROM iuran_tagihan WHERE akun_id = ?1 OR anggota_id IN (${MILIK_ANGGOTA}) ORDER BY tahun`,
+  iuran_bayar: "SELECT jalur, jenis, gross, status, berlaku_sampai, dibuat, diputus_pada FROM iuran_bayar WHERE akun_id = ?1 ORDER BY dibuat",
+  pendaftaran_acara: "SELECT event_id, jumlah, instansi, telepon, catatan, status, waktu FROM event_daftar WHERE akun_id = ?1 ORDER BY waktu",
+  survei_acara: "SELECT event_id, k_puas, k_relevan, k_selenggara, k_minat, dibuat FROM event_survei WHERE akun_id = ?1",
+  bayar_acara: "SELECT event_id, jumlah, status, dibuat FROM acara_bayar WHERE akun_id = ?1",
+  usulan_acara: "SELECT judul, jenis, tanggal, akhir, mode, lokasi, uraian, status, dibuat FROM event_usul WHERE akun_id = ?1",
+  survei_tahunan: "SELECT tahun, kepuasan, rekomendasi, tantangan, manfaat, prioritas, dibuat FROM survei_tahunan WHERE akun_id = ?1",
+  langganan: "SELECT surel, nama, instansi, minat, status, dibuat FROM langganan WHERE akun_id = ?1",
+  ikuti: "SELECT jenis, ref, dibuat FROM ikuti WHERE akun_id = ?1 ORDER BY dibuat",
+  ikuti_surel: "SELECT jenis, ref, dibuat FROM ikuti_surel WHERE akun_id = ?1 ORDER BY dibuat",
+};
+export async function dataSaya(env, akun) {
+  gerbangMasuk(akun);
+  return tanpaTabel(async () => {
+    const r = await env.DB.batch(Object.values(UNDUH).map((s) => env.DB.prepare(s).bind(akun.id)));
+    return Object.fromEntries(Object.keys(UNDUH).map((k, i) => [k, r[i].results]));
+  });
+}

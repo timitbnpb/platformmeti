@@ -1,6 +1,6 @@
 // public/data/ruptl_pengembang.json: nama perusahaan pengembang untuk baris RUPTL berlabel IPP / SH-PLN.
 //   node scripts/pipa/data_pengembang.mjs bangun <tgl>      (tanpa jaringan; tanggal dari masukan)
-// Urutan sumber: (1) pemilik non-status pada proyek tertaut (public/data/proyek.json), (2) GEM (data/gem/*, CC BY 4.0),
+// Urutan sumber: (1) pemilik non-status pada proyek tertaut (public/data/proyek.json), (2) GEM (data/gem/*, CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)),
 // (3) kurasi tertulis (data/ruptl_pengembang_kurasi.json, tiap baris wajib sumber_url). Yang ambigu TIDAK dicocokkan.
 import fs from 'node:fs';
 import path from 'node:path';

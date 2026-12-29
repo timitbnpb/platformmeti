@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Inventaris PLTU + transisi + dampak udara -> public/data/pltu.json.
-// Masukan lokal (tanpa jaringan): data/strategis/pltu.json (GEM Global Coal Plant Tracker 2026-07, CC BY 4.0, diunduh pemilik),
+// Masukan lokal (tanpa jaringan): data/strategis/pltu.json (GEM Global Coal Plant Tracker 2026-07, CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin), diunduh pemilik),
 // public/data/karbon.json (Climate TRACE), organisasi.json (org_id), wilayah.json + geo/provinsi.json (provinsi dari koordinat).
 // Angka dampak kesehatan = kutipan laporan CREA (publik) bertanggal; alokasi per provinsi = EST proporsional MW, BUKAN hasil CREA.
 // Pakai: node scripts/panen/pltu.mjs --bangun | --selftest
@@ -40,7 +40,7 @@ export function provDari(lon, lat, geo) {
 }
 
 const SUMBER = [
-  { id: 'gem-gcpt', judul: 'Global Coal Plant Tracker (rilis 2026-07)', penerbit: 'Global Energy Monitor', url: 'https://globalenergymonitor.org/projects/global-coal-plant-tracker/', lisensi: 'CC BY 4.0', tingkat_bukti: 'via-pihak-ketiga', tanggal: '2026-11-08' },
+  { id: 'gem-gcpt', judul: 'Global Coal Plant Tracker (rilis 2026-07)', penerbit: 'Global Energy Monitor', url: 'https://globalenergymonitor.org/projects/global-coal-plant-tracker/', lisensi: 'CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)', tingkat_bukti: 'via-pihak-ketiga', tanggal: '2026-11-08' },
   { id: 'ct', judul: 'Climate TRACE v6 (aset sektor listrik, tahun 2024)', penerbit: 'Climate TRACE', url: 'https://climatetrace.org/', lisensi: 'CC BY 4.0', tingkat_bukti: 'est', tanggal: '2026-11-07' },
   { id: 'crea-2023', judul: 'Health Benefits of Just Energy Transition and Coal Phase-out in Indonesia', penerbit: 'CREA dan IESR', url: 'https://energyandcleanair.org/wp/wp-content/uploads/2023/07/CREA_IESR_Health-Benefits-of-Just-Energy-Transition-and-Coal-Phase-out-in-Indonesia_EN_07.2023.pdf', tahun: 2023, tingkat_bukti: 'kajian', tanggal: '2026-11-08' },
   { id: 'crea-t20', judul: 'Toxic Twenty: Unmasking Indonesia\'s most toxic coal-fired power plants', penerbit: 'CREA, CELIOS, Trend Asia', url: 'https://energyandcleanair.org/publication/toxic-twenty-unmasking-indonesias-most-toxic-coal-fired-power-plants/', tahun: 2025, tingkat_bukti: 'kajian', tanggal: '2026-11-08' },

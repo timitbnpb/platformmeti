@@ -120,7 +120,7 @@ async function bukaButir(id) {
     aksiHtml: " ", isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-saring" id="saring"></div><div id="daftar" role="tabpanel"></div>` });
   document.getElementById("daftar").innerHTML = hantuHtml(6);
   // iklan ditunggu bersama data supaya slotnya tidak menyisip sesudah kartu tampil (muatIklan tidak pernah gagal)
-  try { [D, IK] = await Promise.all([muatSiaran(), muatIklan()]); } catch { document.getElementById("daftar").innerHTML = galatHtml(); return; }
+  try { [D, IK] = await Promise.all([muatSiaran(), muatIklan()]); } catch { document.getElementById("daftar").innerHTML = galatHtml("umum", true); return; }
   muatBaca().then(() => segarkanBaca());
   document.addEventListener("jm:bahasa", () => segarkanBaca());
   pasangPopup(IK.popup);

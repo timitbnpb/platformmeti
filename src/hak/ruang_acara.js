@@ -94,7 +94,12 @@ export async function ruangUbah(env, akun, kode, d) {
   return jalan(async () => {
     const k = RUANG_KOLOM.filter((x) => d[x] !== undefined && x !== "templat");
     const geser = ["mulai", "zona"].some((x) => d[x] !== undefined && d[x] !== h.r[x]);
+    // REKOMENDASI-150 57: penanda kabar peserta (dibaca src/hak/kabar.js). Hanya bila benar-benar batal, atau jadwal/tempat acara yang sudah diumumkan berubah.
+    const status = d.status ?? h.r.status;
+    const kabar = status === "batal" ? (h.r.status !== "batal" ? "batal" : null)
+      : h.r.status !== "rancangan" && (h.r.status === "batal" || ["mulai", "selesai", "zona", "tempat"].some((x) => d[x] !== undefined && (d[x] || null) !== (h.r[x] ?? null))) ? "jadwal" : null;
     await env.DB.batch([
+      ...(kabar ? [jejakAdm(env, akun, "ubah", "acara_kabar", "ruang-" + kode, kabar)] : []),
       env.DB.prepare(`UPDATE acara_ruang SET ${k.map((x) => x + " = ?").join(", ")}, diubah = unixepoch() WHERE id = ?`).bind(...k.map((x) => simpanNilai(x, d[x])), h.r.id),
       ...(geser ? [
         env.DB.prepare(`UPDATE acara_tugas SET tenggat = (SELECT date(substr(mulai, 1, 10), printf('%+d days', -acara_tugas.hari_sebelum)) FROM acara_ruang WHERE id = ?1)

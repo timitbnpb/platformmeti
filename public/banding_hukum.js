@@ -89,7 +89,7 @@ async function banding() {
   isi.innerHTML = hantuHtml(4);
   let lama, baru;
   try { [lama, baru] = await Promise.all([S.a, S.b].map((id) => api("/api/hukum/dok?id=" + encodeURIComponent(id)))); }
-  catch (e) { if (gilir === S.gilir) isi.innerHTML = e.status === 503 ? kosongHtml("hk.belum") : e.status === 404 ? kosongHtml("rgb.tak_ada") : galatHtml(e.kode); return; }
+  catch (e) { if (gilir === S.gilir) isi.innerHTML = e.status === 503 ? kosongHtml("hk.belum") : e.status === 404 ? kosongHtml("rgb.tak_ada") : galatHtml(e.kode, true); return; }
   if (gilir !== S.gilir) return;
   /* peraturan perubahan hanya memuat pasal yang diubahnya: pasal lain tetap berlaku. Selain itu dua dokumen dibandingkan utuh. */
   const perubahan = K.kat.relasi.some((r) => r.dari === S.b && r.ke === S.a && r.jenis === "mengubah");

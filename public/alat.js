@@ -10,6 +10,7 @@ import { hipPil, buktiHtml } from "/inti/bukti.js";
 import { unduhBlob, kabar } from "/inti/aksi_ex.js";
 import { ALAT, KELOMPOK, nilaiMedan } from "/alat/registri.js";
 import { terpandu } from "/alat/padanan.js";
+import { bacaProyek, isiDariProyek, catatanProyekHtml } from "/inti/proyek_saya.js";
 
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
@@ -17,6 +18,13 @@ const alat = ALAT.find((x) => x.id === q.get("a"));
 const isian = Object.fromEntries(q);
 delete isian.a;
 let D = null;
+const proyek = bacaProyek();
+let dariProyek = false;
+/* nilai proyek hanya mengisi medan yang tidak dibawa alamat; dipanggil sekali sesudah data dimuat */
+function pakaiProyek() {
+  const isi = isiDariProyek(proyek, alat.medan(D, nilaiMedan(alat, D, isian)).map((m) => ({ k: m.k, sat: m.sat })));
+  for (const [k, x] of Object.entries(isi)) if (!(k in isian)) { isian[k] = x; dariProyek = true; }
+}
 
 const teksSatuan = (s) => (s === "SBM" ? t("alat.sbm") : s);   // setara barel minyak: BOE di en
 const teksSat = (s) => (!s ? "" : s[0] === "=" ? teksSatuan(s.slice(1)) : t("alat.sat." + s));
@@ -187,6 +195,7 @@ function gambarAlat() {
     { ikon: "info", label: t("alat.ubin.status"), nilai: t("alat.ubin.hip") },
   ] });
   $("isiAlat").innerHTML = `<p><a class="jm-tbl" href="/alat">${ikon("panah-kiri", 18)}<span>${esc(t("alat.semua"))}</span></a>${terpanduHtml()}</p>
+    ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
     <div class="al-grid">
       ${exHtml({ kelas: "al-ex-isi", ikon: "ubah", topik: t("alat.masukan"), judulHtml: esc(t("alat." + alat.id + ".judul")), isiHtml: `<form class="al-form" id="alForm" novalidate><div class="al-medan" id="alMedan"></div></form>` })}
       ${exHtml({ kelas: "al-ex-hasil", ikon: "kalkulator", topik: t("alat.hasil_judul"), judulHtml: esc(t("alat.hasil_sub")), isiHtml: `<div id="alHasil" aria-live="polite"></div>
@@ -229,6 +238,7 @@ async function mulai() {
     tampilGalat($("isiAlat"), mulai);
     return;
   }
+  if (alat.medan) pakaiProyek();
   const gambar = alat.periksa ? gambarPeriksa : gambarAlat;
   gambar();
   saatBahasa(gambar);

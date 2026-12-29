@@ -1,12 +1,12 @@
 # Draf surat permintaan data dan izin
 
-Tiga draf untuk rekomendasi 27, 29, 36, dan 39. Belum ada yang dikirim. Pengurus METI yang memeriksa, melengkapi tanda kurung siku, menandatangani, dan mengirim. Nama, nomor, dan alamat pribadi jangan ditulis di berkas ini karena repo ini publik.
+Tiga draf untuk rekomendasi 27, 29, 36, 39, dan 82. Belum ada yang dikirim. Pengurus METI yang memeriksa, melengkapi tanda kurung siku, menandatangani, dan mengirim. Nama, nomor, dan alamat pribadi jangan ditulis di berkas ini karena repo ini publik.
 
 | Rekomendasi | Surat | Yang harus diputuskan lebih dulu |
 |---|---|---|
 | 27. Wilayah adat di sekitar proyek | A, ke Badan Registrasi Wilayah Adat (BRWA) | Pengurus menyetujui isi dan batas pemakaian |
 | 29. Konflik proyek dan penyelesaiannya | B, ke perusahaan atau pihak yang disebut | Pengurus menunjuk redaksi yang memeriksa tiap kasus |
-| 36 dan 39. Pemasang PLTS berizin dan data yang masih tertutup | C, ke badan publik pemegang data | Pengurus memilih data yang diminta lebih dulu |
+| 36, 39, dan 82. Pemasang PLTS berizin dan data yang masih tertutup | C, ke badan publik pemegang data | Pengurus memilih data yang diminta lebih dulu |
 
 ## Surat A. Izin memakai peta wilayah adat (BRWA)
 
@@ -118,3 +118,4 @@ Urutan ini usulan, dari yang paling banyak dipakai di situs.
 | 5 | Kapasitas dan produksi pembangkit diesel per sistem terisolasi | PLN, Kementerian ESDM | Per sistem, MW, MWh, dan liter solar | Angka per provinsi |
 | 6 | Daftar badan usaha pemasang PLTS yang izinnya berlaku (rekomendasi 36) | Kementerian ESDM | Nama usaha, nomor izin, masa berlaku, kualifikasi, dan provinsi | Situs SI UJANG hanya bisa dibuka satu per satu dan menolak pengambilan otomatis |
 | 7 | Koordinat batas wilayah kerja panas bumi | Kementerian ESDM | Per wilayah kerja, berkas peta | Nama dan luas wilayah |
+| 8 | Realisasi PLTS atap dan jumlah pelanggan per wilayah, untuk menghitung sisa kuota (rekomendasi 82) | PLN, Kementerian ESDM (Ditjen Ketenagalistrikan) | Per regional atau sistem dan per tahun sejak 2025, kapasitas tersambung (MWp), antrean, dan jumlah pelanggan | Kuota per regional dari RUPTL; realisasi per wilayah tidak diumumkan (dicek 29 Desember 2026) |

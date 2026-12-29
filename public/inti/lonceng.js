@@ -5,7 +5,9 @@ import { t, ada, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
 import { esc, api, ikon, nanti, galatHtml, kosongHtml, hantuHtml } from "/inti/umum.js";
 import { rapikanDibaca, belumDibaca, jumlahBelum, teksLencana } from "/inti/pesan_umum.js";
 
-const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", perkenalan_masuk: "sambung", minat_lowongan: "koper", mentor_minta: "orang", wil_pendaftaran: "orang", wil_acara: "tiket", wil_dokumen: "unduh", wil_lowongan: "koper", suara_buka: "centang", suara_tutup: "centang", naskah: "daftar", ikuti: "lonceng" };
+const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", perkenalan_masuk: "sambung", minat_lowongan: "koper", mentor_minta: "orang", wil_pendaftaran: "orang", wil_acara: "tiket", wil_dokumen: "unduh", wil_lowongan: "koper", bukti_iuran: "kartu", tagihan_bukti: "kartu", klaim_kta: "kartu", lowongan: "koper", usul_acara: "tiket", minat_sponsor: "berlian", ajakan_mitra: "sambung", lapor_diskusi: "diskusi", minta_arsip: "salin",
+  iuran_lunas: "kartu", iuran_ditolak: "peringatan", klaim_setuju: "kartu", klaim_ditolak: "peringatan", lowongan_terbit: "koper", lowongan_tolak: "koper", bayar_acara_setuju: "tiket", bayar_acara_tolak: "peringatan",
+  disposisi: "surel", disposisi_tenggat: "jam", tugas_baru: "daftar", tugas_tenggat: "jam", wakil_tugas: "orang", wakil_tenggat: "jam", acara_ingat: "tiket", acara_batal: "peringatan", acara_ubah: "tiket", suara_buka: "centang", suara_tutup: "centang", naskah: "daftar", ikuti: "lonceng" };
 const ikonJenis = (j) => IKON[j] || (j.startsWith("surel_") || j.startsWith("gantisurel_") ? "surel" : j.startsWith("ajuan_") ? "centang" : j.startsWith("tulisan") ? "daftar" : "info");
 const nama = (j) => (ada("lc.j." + j) ? t("lc.j." + j) : t("lc.j.lain"));
 
@@ -25,7 +27,7 @@ export function pasangLonceng(kepala, saya) {
     tombol.setAttribute("aria-label", label); tombol.title = label;
   };
   const satuHtml = (b) => {
-    const isiHtml = () => `${ikon(ikonJenis(b.jenis), 20)}<span class="jm-lc-teks"><b>${esc(nama(b.jenis))}</b>${b.waktu ? `<small>${esc(tanggal(tanggalDariUnix(b.waktu)))}, ${esc(jam(b.waktu))}</small>` : ""}</span><span class="jm-lc-n">${esc(angka(b.jumlah))}</span>`;
+    const isiHtml = () => `${ikon(ikonJenis(b.jenis), 20)}<span class="jm-lc-teks"><b>${esc(nama(b.jenis))}</b>${b.alasan ? `<small>${esc(t("lc.alasan", { a: b.alasan }))}</small>` : ""}${b.waktu ? `<small>${esc(tanggal(tanggalDariUnix(b.waktu)))}, ${esc(jam(b.waktu))}</small>` : ""}</span><span class="jm-lc-n">${esc(angka(b.jumlah))}</span>`;
     return `<li>${b.tautan ? `<a href="${esc(b.tautan)}">${isiHtml()}</a>` : `<div>${isiHtml()}</div>`}<button type="button" class="iconbtn" data-lc="${esc(b.kunci)}" aria-label="${esc(t("lc.baca_satu", { j: nama(b.jenis) }))}" title="${esc(t("lc.baca"))}">${ikon("centang", 18)}</button></li>`;
   };
   const gambar = () => {

@@ -2,6 +2,7 @@
 // data/gem/*.json + data/proyek_gem.json -> public/data/gem_pembangkit.json (ringkas, publik, per lokasi/pembangkit).
 // Tanpa jaringan. Pencocokan ke proyek.json: cocok (skor >= 0,8), ragu (< 0,8: ANTREAN TINJAU, tidak digabung otomatis),
 // baru (kandidat hidup belum ada di proyek), dicatat (rencana/ditunda/batal). Pakai: --bangun | --selftest
+import { LISENSI_GEM } from '../../public/data_unduh.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -34,13 +35,13 @@ export function bangun() {
       const o = {
         id: `gem-${t}-${g.lokasi_id}`, tracker: t, nama: g.nama, kapasitas_mw: g.kapasitas_mw, status: g.status, jumlah_unit: g.fase.length,
         tahun_mulai: g.fase.map((f) => f.tahun_mulai).filter(Boolean).sort()[0], pemilik: (ut?.pemilik || []).slice(0, 4).map((x) => x.nama),
-        provinsi: g.provinsi, lat: g.lat, lon: g.lon, akurasi: g.akurasi, url_wiki: g.url_wiki, pencocokan: cocokan,
+        provinsi: g.provinsi, transitionzero: g.fase.some((x) => x.transitionzero) || null, lat: g.lat, lon: g.lon, akurasi: g.akurasi, url_wiki: g.url_wiki, pencocokan: cocokan,
       };
       baris.push(Object.fromEntries(Object.entries(o).filter(([, v]) => v != null && !(Array.isArray(v) && !v.length))));
     }
   }
   baris.sort((a, b) => a.id.localeCompare(b.id));
-  const hasil = { lapis: 'publik', tanggal_akses: '2026-11-08', lisensi: 'CC BY 4.0 (Global Energy Monitor; atribusi wajib)', sumber, ambang_cocok: AMBANG_COCOK,
+  const hasil = { lapis: 'publik', tanggal_akses: '2026-11-08', lisensi: `Global Energy Monitor: ${LISENSI_GEM}; atribusi wajib`, sumber, ambang_cocok: AMBANG_COCOK,
     catatan: 'Satu baris per lokasi/pembangkit (unit digabung). Baris yang diragukan sama tidak digabung otomatis. Rincian unit batubara ada di halaman PLTU.',
     meta: { jumlah: baris.length, pencocokan: hitung }, baris };
   fs.writeFileSync(path.join(ROOT, 'public/data/gem_pembangkit.json'), JSON.stringify(hasil) + '\n', 'utf8');

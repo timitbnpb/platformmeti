@@ -74,9 +74,9 @@ export function bangun(tgl, { proyek = baca('public/data/proyek.json'), org = ba
       for (const h of hit) catat(h.id, { proyek_id: p.id, peran: PERAN[k] || k, nama_di_sumber: h.nama, cocok: h.cara, sumber: 'proyek.json pihak.' + k, sumber_url: sumber(v.sumber_id) });
     }
   }
-  for (const x of gem.perkaya) { // pemilik GEM (CC BY 4.0) untuk proyek yang GEM-nya sudah dicocokkan ke proyek kita
+  for (const x of gem.perkaya) { // pemilik GEM (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)) untuk proyek yang GEM-nya sudah dicocokkan ke proyek kita
     if (!pid.has(x.proyek_id)) continue;
-    for (const n of gem.pemilik.get(x.gem_lokasi_id) || []) for (const h of cari(n, idx)) catat(h.id, { proyek_id: x.proyek_id, peran: 'pemilik', nama_di_sumber: n, cocok: h.cara, sumber: 'Global Energy Monitor ' + x.tracker + ' ' + x.gem_lokasi_id + ' (CC BY 4.0)', sumber_url: 'https://www.gem.wiki/' + encodeURIComponent(x.gem_nama.replace(/ /g, '_')) });
+    for (const n of gem.pemilik.get(x.gem_lokasi_id) || []) for (const h of cari(n, idx)) catat(h.id, { proyek_id: x.proyek_id, peran: 'pemilik', nama_di_sumber: n, cocok: h.cara, sumber: 'Global Energy Monitor ' + x.tracker + ' ' + x.gem_lokasi_id + ' (CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin))', sumber_url: 'https://www.gem.wiki/' + encodeURIComponent(x.gem_nama.replace(/ /g, '_')) });
   }
   const rBy = new Map(ruptl.baris.map((r) => [r.id, r]));
   for (const [rid, v] of Object.entries(rp.baris || {})) {

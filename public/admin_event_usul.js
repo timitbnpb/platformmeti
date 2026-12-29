@@ -7,7 +7,7 @@ import { kepalaTab, keadaan } from "/admin_umum.js";
 import { jendelaBorang } from "/inti/borang.js";
 
 const STATUS = ["menunggu", "tayang", "ditolak", "batal"];
-const keadaanHtml = (k) => keadaan(k);
+const keadaanHtml = (k) => keadaan(k, true);
 const tblHtml = (x, putusan, ik, kelas) => `<button type="button" class="jm-tbl ${esc(kelas)}" data-putus="${esc(putusan)}" data-id="${Number(x.id)}">${ikon(ik, 16)}<span>${esc(t("aeu.p." + putusan))}</span></button>`;
 const aksiHtml = (x) => (x.milik ? `<p class="jm-bantu">${esc(t("aeu.sendiri"))}</p>`
   : x.status === "menunggu" ? `<div class="bo-aksi">${x.lewat ? "" : tblHtml(x, "setuju", "centang", "jm-tbl-utama")}${tblHtml(x, "tolak", "silang", "jm-tbl-bahaya")}</div>`

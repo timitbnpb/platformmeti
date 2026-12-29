@@ -1,7 +1,7 @@
 /* "Tanya data": komponen bersama halaman /tanya dan tab "Tanya" di palet cari. Mengirim pertanyaan ke POST /api/tanya dan
    menggambar kartu jawaban: tiap klaim membawa sitasi bertaut ke entitas sumber; yang tak bersitasi tidak pernah tampil sebagai jawaban.
    Semua teks dari server lewat textContent / esc (bukan HTML). */
-import { t, tanggal } from "/i18n.js";
+import { t, tanggal, bahasa } from "/i18n.js";
 import { esc, ikon, api, galatTeks } from "/inti/umum.js";
 
 export function muatGayaTanya() {
@@ -11,7 +11,7 @@ export function muatGayaTanya() {
   document.head.append(l);
 }
 
-export const tanyaKirim = (pertanyaan, signal, { sebelum, halaman } = {}) => api("/api/tanya", { metode: "POST", badan: { pertanyaan, sebelum, halaman }, signal });
+export const tanyaKirim = (pertanyaan, signal, { sebelum, halaman } = {}) => api("/api/tanya", { metode: "POST", badan: { pertanyaan, sebelum, halaman, bahasa: bahasa() }, signal });
 /* Kode galat -> kalimat kamus (laju dan masukan punya kalimat sendiri). */
 export const tanyaGalat = (e) => (e?.status === 429 ? t("tny.laju") : e?.status === 422 ? t("tny.pendek") : galatTeks(e?.kode));
 

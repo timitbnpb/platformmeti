@@ -92,7 +92,7 @@ export const ALAT_LANJUTAN2 = [
       return [
         { k: "debit_hari", nilai: 50, sat: "m3_hari" }, { k: "angkat", nilai: 30, sat: "m" }, prov(D),
         { k: "psh", nilai: pv == null ? null : Math.round((pv / 365) * 100) / 100, sat: "jam_hari", maks: 24, ikut: "prov", asal: { sumber: GSA.judul, url: GSA.url, tingkat: "est" } },
-        dari(A, "eta_pompa", "eff_pompa", "persen", { maks: 100 }), dari(A, "effs", "eff_sistem", "persen", { maks: 100 }), { k: "hari_pakai", nilai: 300, sat: "hari_tahun", maks: 366 },
+        dari(A, "eta_pompa", "eff_pompa", "persen", { maks: 100 }), dari(A, "effs", "eff_kendali", "persen", { lb: "effk", maks: 100 }), { k: "hari_pakai", nilai: 300, sat: "hari_tahun", maks: 366 },
         { k: "sfc", nilai: d.asumsi.sfc_l_kwh, sat: "l_kwh", asal }, { k: "solar", nilai: d.harga_solar.rp_per_liter, sat: "rp_liter", asal },
       ];
     },

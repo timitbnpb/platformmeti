@@ -103,4 +103,4 @@ try {
     gambarIndeks();
     document.addEventListener("jm:bahasa", () => nanti(gambarIndeks));
   }
-} catch (e) { $("kjpIndeks").hidden = false; $("kjpRinci").hidden = true; $("kjpIndeks").innerHTML = kode ? `${kosongHtml("kjp.tak_ada")}<p class="pnr-taut pnr-tengah"><a class="jm-tbl" href="/kajian-program">${esc(t("kjp.semua"))}</a></p>` : galatHtml("umum"); }
+} catch (e) { $("kjpIndeks").hidden = false; $("kjpRinci").hidden = true; $("kjpIndeks").innerHTML = kode ? `${kosongHtml("kjp.tak_ada")}<p class="pnr-taut pnr-tengah"><a class="jm-tbl" href="/kajian-program">${esc(t("kjp.semua"))}</a></p>` : galatHtml("umum", true); }

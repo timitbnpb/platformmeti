@@ -95,9 +95,10 @@ export function panelEvent(el) {
       const L = await api(`/api/event/${encodeURIComponent(S.slug)}/laporan`);
       if (!w.isConnected) return;
       w.innerHTML = laporanHtml(L);
-      tb.dataset.tutup = L.ditutup ? "0" : "1"; tb.hidden = false;
-      tb.querySelector("span").textContent = t(L.ditutup ? "adm.event.h.buka_lagi" : "adm.event.h.tutup");
-      dlg.querySelector("#evTutupKet").textContent = L.ditutup ? t("adm.event.h.ditutup_pada", { waktu: jam(L.ditutup) }) : t("adm.event.h.tutup_bantu");
+      const sahkan = L.tinjauan; // ditutup pembuat: tombol ini mengesahkan (menutup ulang atas nama admin)
+      tb.dataset.tutup = L.ditutup && !sahkan ? "0" : "1"; tb.hidden = false;
+      tb.querySelector("span").textContent = t(sahkan ? "adm.event.h.sahkan" : L.ditutup ? "adm.event.h.buka_lagi" : "adm.event.h.tutup");
+      dlg.querySelector("#evTutupKet").textContent = sahkan ? t("adm.event.h.tinjau_bantu", { waktu: jam(L.ditutup) }) : L.ditutup ? t("adm.event.h.ditutup_pada", { waktu: jam(L.ditutup) }) : t("adm.event.h.tutup_bantu");
     } catch (err) { if (w.isConnected) w.innerHTML = galatHtml(err.kode || "umum"); }
   }
   function bukaHadir(slug) {

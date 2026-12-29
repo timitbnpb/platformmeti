@@ -3,7 +3,7 @@ import { fotoAttrHtml } from "/inti/foto.js";
 import { t, gantiBahasa, bahasa, mulaiBahasa } from "/i18n.js";
 import { SOSMED, sosmedHtml, svgSosmed } from "/inti/sosmed.js";
 import { tautanAdmin } from "/inti/hubungi_admin.js";
-import { api, galatTeks, amanKe, pesanHtml, nanti, esc } from "/inti/umum.js";
+import { api, galatTeks, amanKe, tujuanKe, pesanHtml, nanti, esc } from "/inti/umum.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
@@ -25,7 +25,7 @@ const halaman = document.body.dataset.halaman;
 // penanda untuk inti/kepala.js: halaman pertama sesudah masuk (sandi, TOTP, atau Google) memeriksa tur pengenalan sekali, di mana pun mendaratnya
 if (halaman === "masuk" && !saya.masuk) try { sessionStorage.setItem("jm-tur-cek", "1"); } catch { /* tanpa penyimpanan: tur tetap tampil di beranda */ }
 const params = new URLSearchParams(location.search);
-const ke = params.get("ke") ? amanKe(params.get("ke")) : "/saya"; // tanpa tujuan: halaman pertama setelah masuk = METI untuk saya
+const ke = params.get("ke") ? tujuanKe(params.get("ke"), location.hash) : "/saya"; // tanpa tujuan: halaman pertama setelah masuk = METI untuk saya
 const $ = (id) => document.getElementById(id);
 const form = $("form");
 const pesan = $("pesan");
@@ -34,7 +34,7 @@ const MIN = 12, MAKS = 128;
 
 const MI = "https://metiires.or.id";
 // kerangka bersama tiga halaman akun: logo + bahasa, panggung kanan, kaki tipis (teks lewat data-i18n)
-document.querySelector(".jm-ig-isi").insertAdjacentHTML("afterbegin", `<a href="${MI}" class="jm-ig-logo" aria-label="METI"><img src="/img/logo/meti-vertikal-611.png" alt="METI" width="611" height="835"></a>`);
+document.querySelector(".jm-ig-isi").insertAdjacentHTML("afterbegin", `<a href="${MI}" class="jm-ig-logo" aria-label="METI"><img src="/img/logo-meti-vertikal.png" alt="METI" width="105" height="144"></a>`);
 $("atas").innerHTML = `<div class="jm-ig-bahasa" role="group" aria-label="${t("masuk.bahasa")}">${[["id", "Bahasa Indonesia", "id"], ["zh", "中文", "cn"], ["en", "English", "gb"]].map(([b, n, f]) => `<button type="button" data-b="${b}" aria-label="${n}" title="${n}" aria-pressed="${bahasa() === b}"><img src="/img/bendera/${f}.svg" alt="" width="24" height="24"></button>`).join("")}</div>`;
 $("atas").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-b]"); if (!b) return;
@@ -51,7 +51,7 @@ const PITA = [
 ];
 const pitaHtml = () => PITA.map(([f, ik, lab, lok, pencipta, lis], i) => {
   const lisensi = lis.startsWith("beranda") ? t(lis) : lis;
-  return `<div class="jm-pg-pita"><img ${fotoAttrHtml(`/img/beranda/${f}.webp`, "(min-width:900px) 800px, 240px")} alt="" width="800" height="600" loading="eager" decoding="async"><span class="jm-pg-pil">${IKON_TEK[ik]}<span>${esc(t(lab))}</span><small>${esc(t(lok))}</small></span><button type="button" class="jm-pg-info" aria-expanded="false" aria-controls="kr-${Number(i)}" aria-label="${esc(t("tn.kredit.judul"))}">i</button><p class="jm-pg-kredit" id="kr-${Number(i)}" hidden>${esc(t("tn.kredit.baris", { judul: t(lok), pencipta, lisensi }))}</p></div>`;
+  return `<div class="jm-pg-pita"><img ${fotoAttrHtml(`/img/beranda/${f}.webp`, "(min-width:900px) 400px, 240px")} alt="" width="800" height="600" loading="${i ? "lazy" : "eager"}" decoding="async"><span class="jm-pg-pil">${IKON_TEK[ik]}<span>${esc(t(lab))}</span><small>${esc(t(lok))}</small></span><button type="button" class="jm-pg-info" aria-expanded="false" aria-controls="kr-${Number(i)}" aria-label="${esc(t("tn.kredit.judul"))}">i</button><p class="jm-pg-kredit" id="kr-${Number(i)}" hidden>${esc(t("tn.kredit.baris", { judul: t(lok), pencipta, lisensi }))}</p></div>`;
 }).join("");
 $("panggung").innerHTML = `<div class="jm-pg-pitas">${pitaHtml()}</div>
 `;
@@ -155,7 +155,8 @@ async function kirimForm(fn) {
 if (halaman === "masuk") {
   // persetujuan kebijakan privasi: diingat per peramban; tombol Masuk dan Google tampak nonaktif sampai dicentang
   const setuju = $("setuju"), KS = "meti_privasi";
-  try { setuju.checked = localStorage.getItem(KS) === "1"; } catch (e) {}
+  // ||=: centang yang dipasang orang sebelum skrip ini selesai dimuat (jaringan lambat) tidak boleh dibuang
+  try { setuju.checked ||= localStorage.getItem(KS) === "1"; } catch (e) {}
   const segarkan = () => {
     for (const b of document.querySelectorAll("#kirim, .jm-tbl-google")) b.setAttribute("aria-disabled", String(!setuju.checked));
     try { setuju.checked ? localStorage.setItem(KS, "1") : localStorage.removeItem(KS); } catch (e) {}
@@ -249,7 +250,10 @@ if (halaman === "masuk") {
 } else if (halaman === "aktivasi") {
   // token dari ?token= atau #t=; langsung dihapus dari bilah alamat supaya tidak tersimpan di riwayat
   const hash = new URLSearchParams(location.hash.slice(1));
-  const token = hash.get("t") || hash.get("token") || params.get("token") || "";
+  // disimpan di sessionStorage (hanya tab ini) sampai aktivasi berhasil, supaya muat ulang tidak menghilangkan tautannya
+  const KT = "jm.aktivasi";
+  let token = hash.get("t") || hash.get("token") || params.get("token") || "";
+  try { if (token) sessionStorage.setItem(KT, token); else token = sessionStorage.getItem(KT) || ""; } catch (e) { /* tanpa penyimpanan: perilaku lama */ }
   try { const u = new URL(location.href); u.searchParams.delete("token"); u.hash = ""; history.replaceState(null, "", u); } catch (e) {}
   if (!token) tampilPesan("galat", () => t("aktivasi.tanpa_token"));
   // undangan akun dari admin: tandai tautannya sudah dibuka (jawaban server selalu sama, gagal pun tidak mengganggu)
@@ -261,6 +265,7 @@ if (halaman === "masuk") {
     if (salah) return tampilPesan("galat", () => t(salah));
     kirimForm(async () => {
       await api("/api/aktivasi", { metode: "POST", badan: { token, sandi: baru } });
+      try { sessionStorage.removeItem(KT); } catch (e) { /* abaikan */ }
       form.hidden = true;
       $("selesai").hidden = false;
     });

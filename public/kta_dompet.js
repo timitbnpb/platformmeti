@@ -34,3 +34,11 @@ async function jalan(mode, fn) {
 export const simpanKta = (rekaman) => jalan("readwrite", (s) => s.put(rekaman, KUNCI));
 export const bacaKta = () => (globalThis.indexedDB ? jalan("readonly", (s) => s.get(KUNCI)).catch(() => null) : Promise.resolve(null));
 export const hapusKta = () => jalan("readwrite", (s) => s.delete(KUNCI));
+
+/* Tiket acara untuk dibuka tanpa sinyal (REKOMENDASI-150 nomor 105): satu rekaman per acara di toko yang sama, jadi ikut terhapus saat keluar akun
+   (pwa.js menghapus seluruh basis data). Isinya hanya yang sudah tampil di /event bagi pemiliknya. */
+export const simpanTiket = (t) => jalan("readwrite", (s) => s.put(t, "tiket:" + t.slug));
+export const hapusTiket = (slug) => jalan("readwrite", (s) => s.delete("tiket:" + slug));
+/** Tiket acara yang belum lewat (tanggal akhir >= hari ini, WIB). */
+export const bacaTiket = () => (globalThis.indexedDB ? jalan("readonly", (s) => s.getAll(IDBKeyRange.bound("tiket:", "tiket:\uffff"))).then(
+  (r) => (r ?? []).filter((t) => t.akhir >= new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)), () => []) : Promise.resolve([]));

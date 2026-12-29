@@ -91,10 +91,12 @@ function pasang() {
     penuh.href = ada ? "/cari?q=" + encodeURIComponent(q.trim()) : "/cari";
     const tot = (g) => (per.get(g) || []).length;
     chips.forEach((c) => { const g = c.dataset.fil, n = g === "semua" ? [...per.values()].reduce((x, y) => x + y.length, 0) : tot(g); c.querySelector("[data-n]").textContent = ada ? angka(n) : ""; c.hidden = ada && g !== "semua" && !n && g !== fil; });
-    clearTimeout(tCatat); tCatat = setTimeout(() => catatCari(q), 1500);
+    clearTimeout(tCatat);
     if (!ada) { awal(); return; }
     const gr = GRUP.filter(([g]) => per.has(g) && (fil === "semua" || fil === g));
     const jawaban = kartuAngka(q);
+    const kosong = !per.size && !jawaban && !sedangMuat; // penanda "tanpa hasil" (statistik admin); indeks masih dimuat = belum tahu
+    tCatat = setTimeout(() => catatCari(q, kosong), 1500);
     if (!gr.length) {
       if (sedangMuat) pesan("cari.memuat"); else hasil.replaceChildren(kosongCari(indeks, q));
       if (jawaban) hasil.prepend(jawaban);

@@ -22,7 +22,7 @@ export function panelSikap(panel, saya) {
 
   async function muat() {
     $("askDaftar").innerHTML = hantuHtml(4);
-    try { S.baris = (await api("/api/sikap?status=semua")).baris || []; } catch (e) { $("askDaftar").innerHTML = galatHtml(e.kode || "umum"); return; }
+    try { S.baris = (await api("/api/sikap?status=semua")).baris || []; } catch (e) { $("askDaftar").innerHTML = galatHtml(e.kode || "umum", true); return; }
     if (!S.isu.length) S.isu = await fetch("/data/isu.json").then((r) => (r.ok ? r.json() : { baris: [] })).then((d) => d.baris || []).catch(() => []);
     nanti(gambar);
   }

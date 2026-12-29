@@ -3,11 +3,11 @@
  "dibangun_pada": "2026-11-08",
  "jumlah": 30,
  "meta": {
-  "metode": "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
+  "metode": "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 29 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
   "celah": [
    "Data tender 2018 sampai 2024 belum tersedia.",
    "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE memerlukan login; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan secara terbuka.",
-   "Hanya satu putaran (Cirata) yang harga PPA-nya diumumkan; harga tawar peserta kalah tidak ditemukan.",
+   "Hanya tiga putaran (Cirata, Bali Barat, Bali Timur) yang harga PPA-nya diumumkan; harga tawar peserta kalah tidak ditemukan.",
    "Pengadaan PLTS/PLTMH oleh pemerintah daerah dan kementerian lain belum tercatat.",
    "Putaran 2015-2018 (mis. PLTB Sidrap, Tolo, PLTS kecil) belum tercatat karena belum ada sumber terbuka yang lengkap; kejadian skema 2013-2017 ada di linimasa, dari kajian IESR."
   ]
@@ -33,6 +33,38 @@
   }
  },
  "sumber": [
+  {
+   "tanggal_ambil": "2026-12-29",
+   "id": "s-dunia-bali-ppa",
+   "judul": "Harga listrik PLTS Medco di Bali di bawah US$6 sen per kWh",
+   "penerbit": "Dunia Energi",
+   "url": "https://www.dunia-energi.com/harga-listrik-plts-medco-di-bali-dibawah-us6-sen-per-kwh/",
+   "terbit": "2022-03-24"
+  },
+  {
+   "tanggal_ambil": "2026-12-29",
+   "id": "s-dunia-bali-timur",
+   "judul": "Medco mulai operasikan PLTS 25 MWp di Bali Timur",
+   "penerbit": "Dunia Energi",
+   "url": "https://www.dunia-energi.com/medco-mulai-operasikan-plts-25mwp-di-bali-timur/",
+   "terbit": "2025-06-18"
+  },
+  {
+   "tanggal_ambil": "2026-12-29",
+   "id": "s-ruang-pspe2026",
+   "judul": "ESDM ultimatum pemenang lelang panas bumi: setor jaminan atau gugur",
+   "penerbit": "Ruang Energi",
+   "url": "https://www.ruangenergi.com/esdm-ultimatum-pemenang-lelang-panas-bumi-setor-jaminan-atau-gugur-ini-rinciannya/",
+   "terbit": "2026-01-16"
+  },
+  {
+   "tanggal_ambil": "2026-12-29",
+   "id": "s-dunia-wkp14",
+   "judul": "Pemerintah buka lelang 14 wilayah kerja panas bumi",
+   "penerbit": "Dunia Energi",
+   "url": "https://www.dunia-energi.com/pemerintah-buka-lelang-14-wilayah-kerja-panas-bumi-ada-gunung-argopuro-dan-ciremai/",
+   "terbit": "2026-08-20"
+  },
   {
    "tanggal_ambil": "2026-12-25",
    "id": "s-kontan-telaga-ranu",
@@ -303,7 +335,8 @@
    "sumber_id": "s-kontan-telaga",
    "tingkat_bukti": "media",
    "catatan": "CNBC menulis 40 MW; Kontan menulis potensi setara sekitar 85 MW.",
-   "tanggal": "2026-01-08"
+   "tanggal": "2026-01-08",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_cubudak_panti",
@@ -367,7 +400,8 @@
    "tanggal": "2026-01",
    "sumber_isian": {
     "peserta": "https://bcasekuritas.co.id/latest-news/news/pge-siap-dorong-pengembangan-panas-bumi-nasional"
-   }
+   },
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_wkp_danau_ranau",
@@ -427,7 +461,8 @@
    "tanggal": "2026-12-21",
    "sumber_isian": {
     "investasi_usd_juta": "https://industri.kontan.co.id/news/kementerian-esdm-buka-lelang-wkp-danau-ranau-tawarkan-pengembangan-panas-bumi-40-mwe"
-   }
+   },
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_cirata_2019",
@@ -526,7 +561,8 @@
    "sumber_id": "s-nse-cirata",
    "tingkat_bukti": "media",
    "catatan": "Pengadaan melalui pemilihan langsung berdasarkan Permen ESDM 50/2017 (PLN wajib membeli EBT lewat pemilihan langsung). Nama tujuh peserta lain tidak diumumkan. Investasi US$129 juta adalah perkiraan awal 2019; saat pendanaan tuntas (Agustus 2021) disebut US$145 juta (CNBC Indonesia).",
-   "tanggal": "2023-11"
+   "tanggal": "2023-11",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_bali_barat_2019",
@@ -546,7 +582,7 @@
     ]
    },
    "skema": "pemilihan_langsung",
-   "tahap": "pemenang",
+   "tahap": "ppa",
    "tahun": 2019,
    "riwayat": [
     {
@@ -555,6 +591,13 @@
      "presisi": "tahun",
      "catatan": "PLN menyatakan sudah punya pemenang tetapi tidak membuka nama IPP; per Agustus 2020 PPA belum ditandatangani dan pemenang menyusun studi kelayakan.",
      "sumber_id": "s-kontan-bali"
+    },
+    {
+     "tahap": "ppa",
+     "tanggal": "2022-03-24",
+     "presisi": "hari",
+     "catatan": "Medco Power dan PLN menandatangani perjanjian jual beli listrik.",
+     "sumber_id": "s-dunia-bali-ppa"
     }
    ],
    "peserta_jumlah": 60,
@@ -584,7 +627,13 @@
      "negara": "ph"
     }
    ],
-   "harga": null,
+   "harga": {
+    "jenis": "ppa",
+    "usd_sen_kwh": 5.9248,
+    "tahun_harga": 2022,
+    "basis": "PPA 24 Maret 2022; sumber menulis US$ per kWh, dibaca sen karena disebut di bawah US$6 sen",
+    "sumber_id": "s-dunia-bali-ppa"
+   },
    "investasi_usd_juta": 22.23,
    "proyek_id": [
     "pj_0330"
@@ -593,13 +642,14 @@
    "regulasi_id": [],
    "sumber_id": "s-kontan-bali",
    "tingkat_bukti": "media",
-   "catatan": "Skema 2017-2020 menurut IESR: pemilihan langsung berbasis kuota PLN dengan prakualifikasi DPT (Bali 2 x 25 MWp). Harga tawar tidak diumumkan.",
-   "tanggal": "2019",
+   "catatan": "Skema 2017-2020 menurut IESR: pemilihan langsung berbasis kuota PLN dengan prakualifikasi DPT (Bali 2 x 25 MWp). Harga yang dicatat adalah harga PPA, bukan harga tawar peserta.",
+   "tanggal": "2022-03-24",
    "sumber_isian": {
     "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
     "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
     "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
-   }
+   },
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_bali_timur_2019",
@@ -619,7 +669,7 @@
     ]
    },
    "skema": "pemilihan_langsung",
-   "tahap": "pemenang",
+   "tahap": "cod",
    "tahun": 2019,
    "riwayat": [
     {
@@ -628,6 +678,20 @@
      "presisi": "tahun",
      "catatan": "Sama dengan Bali Barat: pemenang tidak disebut, PPA belum ditandatangani per Agustus 2020.",
      "sumber_id": "s-kontan-bali"
+    },
+    {
+     "tahap": "ppa",
+     "tanggal": "2022-03-24",
+     "presisi": "hari",
+     "catatan": "Medco Power dan PLN menandatangani perjanjian jual beli listrik.",
+     "sumber_id": "s-dunia-bali-ppa"
+    },
+    {
+     "tahap": "cod",
+     "tanggal": "2025-06-17",
+     "presisi": "hari",
+     "catatan": "Medco Power mengumumkan PLTS 25 MWp di Karangasem mulai operasi komersial.",
+     "sumber_id": "s-dunia-bali-timur"
     }
    ],
    "peserta_jumlah": 60,
@@ -657,7 +721,13 @@
      "negara": "ph"
     }
    ],
-   "harga": null,
+   "harga": {
+    "jenis": "ppa",
+    "usd_sen_kwh": 5.5922,
+    "tahun_harga": 2022,
+    "basis": "PPA 24 Maret 2022; sumber menulis US$ per kWh, dibaca sen karena disebut di bawah US$6 sen",
+    "sumber_id": "s-dunia-bali-ppa"
+   },
    "investasi_usd_juta": 21.3,
    "proyek_id": [],
    "program_id": [],
@@ -665,12 +735,13 @@
    "sumber_id": "s-kontan-bali",
    "tingkat_bukti": "media",
    "catatan": "Nilai proyek sekitar US$21,3 juta menurut Kontan; bukan harga jual listrik.",
-   "tanggal": "2019",
+   "tanggal": "2025-06-17",
    "sumber_isian": {
     "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
     "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
     "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
-   }
+   },
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_hijaunesia_2023",
@@ -733,7 +804,8 @@
    "sumber_id": "s-solarq-hijaunesia",
    "tingkat_bukti": "media",
    "catatan": "Total 1.055 MW terdiri atas 12 PLTS dan 1 PLTB (sumber Dunia Energi). PLN IP bermaksud menguasai saham mayoritas tiap proyek; penasihat: KPMG Siddharta Advisory, GHP, AFRY, PLN Enjiniring.",
-   "tanggal": "2025-04"
+   "tanggal": "2025-04",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_hijaunesia_500",
@@ -779,7 +851,8 @@
    "sumber_id": "s-dunia-hijaunesia",
    "tingkat_bukti": "media",
    "catatan": "Lima lokasi masing-masing 100 MW, tiga di antaranya terapung. Hasil akhir paket ini tidak ditemukan pada sumber terbuka yang dibaca.",
-   "tanggal": "2024-04-06"
+   "tanggal": "2024-04-06",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_hijaunesia_adb300",
@@ -871,7 +944,8 @@
    "tanggal": "2025-11-04",
    "sumber_isian": {
     "peserta": "https://www.cnbcindonesia.com/news/20251104152449-4-682209/pln-gandeng-adb-garap-3-plts-berkapasitas-300-mw"
-   }
+   },
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_jatigede_2025",
@@ -926,7 +1000,8 @@
    "tanggal": "2025-04-14",
    "sumber_isian": {
     "pemenang": "https://www.pv-tech.org/masdar-pln-sign-two-indonesian-floating-pv-deals/"
-   }
+   },
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_cirata_ii",
@@ -978,7 +1053,8 @@
    "sumber_id": "s-pvtech-masdar",
    "tingkat_bukti": "media",
    "catatan": "Kapasitas 'hingga 500 MW' berasal dari NS Energy; PV Tech tidak menyebut angka. Skema dicatat penunjukan langsung karena berupa perjanjian prinsip dengan pengembang eksisting, bukan tender terbuka. Waduk Cirata (1.250 MWp) juga ditawarkan ke IPP pada 26 Agustus 2026; hubungannya dengan perjanjian ini belum diumumkan.",
-   "tanggal": "2025-04-14"
+   "tanggal": "2025-04-14",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_singkarak_2023",
@@ -1020,7 +1096,8 @@
    "sumber_id": "s-cnbc-lelang2proyek",
    "tingkat_bukti": "media",
    "catatan": "Hasil lelang tidak ditemukan.",
-   "tanggal": "2023-11-09"
+   "tanggal": "2023-11-09",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_saguling_2023",
@@ -1066,7 +1143,8 @@
    "sumber_id": "s-cnbc-lelang2proyek",
    "tingkat_bukti": "media",
    "catatan": "Proyek yang kemudian tercatat di /p/pj_0339 berkapasitas 92 MWp; hubungannya dengan lelang 2023 tidak dinyatakan sumber.",
-   "tanggal": "2023-11-09"
+   "tanggal": "2023-11-09",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tobelo_2025",
@@ -1123,7 +1201,8 @@
    "sumber_id": "s-warta-tobelo",
    "tingkat_bukti": "media",
    "catatan": "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA tidak diumumkan. Proyek ini adalah BESS Tobelo 10 MW.",
-   "tanggal": "2026-01-19"
+   "tanggal": "2026-01-19",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_giga_mentari1",
@@ -1217,7 +1296,8 @@
    "sumber_id": "s-kontan-giga1",
    "tingkat_bukti": "media",
    "catatan": "Hasil penawaran dan peserta belum ditemukan pada sumber terbuka sampai 25 Desember 2026.",
-   "tanggal": "2026-04-30"
+   "tanggal": "2026-04-30",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_giga_hidro_sumatra",
@@ -1264,7 +1344,8 @@
    "sumber_id": "s-petro-sumatra",
    "tingkat_bukti": "media",
    "catatan": "Bagian dari program GIGA ONE Hydro 7 GW. Tender Sumatera peaker 1.000 MW sudah diluncurkan lebih dulu.",
-   "tanggal": "2026-08"
+   "tanggal": "2026-08",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_giga_hidro_sulbase1",
@@ -1304,7 +1385,8 @@
    "sumber_id": "s-petro-sumatra",
    "tingkat_bukti": "media",
    "catatan": "",
-   "tanggal": "2026-08-05"
+   "tanggal": "2026-08-05",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_giga_hidro_sulbase2",
@@ -1344,7 +1426,8 @@
    "sumber_id": "s-petro-sumatra",
    "tingkat_bukti": "media",
    "catatan": "",
-   "tanggal": "2026-08-05"
+   "tanggal": "2026-08-05",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_giga_hidro_kalbase",
@@ -1384,7 +1467,8 @@
    "sumber_id": "s-petro-sumatra",
    "tingkat_bukti": "media",
    "catatan": "",
-   "tanggal": "2026-08-05"
+   "tanggal": "2026-08-05",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_giga_hidro_kalpeaker",
@@ -1424,7 +1508,8 @@
    "sumber_id": "s-petro-sumatra",
    "tingkat_bukti": "media",
    "catatan": "",
-   "tanggal": "2026-08-05"
+   "tanggal": "2026-08-05",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_hidro_sulawesi_2024",
@@ -1464,7 +1549,8 @@
    "sumber_id": "s-petro-sulawesi",
    "tingkat_bukti": "media",
    "catatan": "Jumlah pembangkit dan jadwal tidak terbaca.",
-   "tanggal": "2024-06-15"
+   "tanggal": "2024-06-15",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_pltb_sulbagsel_2025",
@@ -1532,7 +1618,8 @@
    "sumber_id": "s-rmol-sulsel",
    "tingkat_bukti": "media",
    "catatan": "Dua proyek di Jeneponto dikembangkan bersama Vena Energy. Proses lelang resmi tidak terkonfirmasi.",
-   "tanggal": "2026-12-06"
+   "tanggal": "2026-12-06",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_plts7_pemerintah_2026",
@@ -1612,7 +1699,8 @@
    "sumber_id": "s-listrik-7plts",
    "tingkat_bukti": "media",
    "catatan": "Cirata dan Jatigede dalam daftar ini juga disebut dalam perjanjian PLN-Masdar April 2025; hubungannya belum diumumkan. Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi. Pembanding: Kontan (20 Oktober 2026) menyebut enam proyek siap ditenderkan, total 4.548,92 MWp, tanpa Buleleng.",
-   "tanggal": "2026-08-26"
+   "tanggal": "2026-08-26",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_bandar_baru_sepa",
@@ -1654,7 +1742,8 @@
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
    "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "tanggal": "2025-09-17",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_cisurupan_kertasari",
@@ -1674,7 +1763,7 @@
     ]
    },
    "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
+   "tahap": "pemenang",
    "tahun": 2025,
    "riwayat": [
     {
@@ -1683,20 +1772,34 @@
      "presisi": "hari",
      "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
      "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-01-12",
+     "presisi": "hari",
+     "catatan": "Diumumkan Ditjen EBTKE sebagai calon pelaksana survei dan eksplorasi, wajib menempatkan komitmen eksplorasi.",
+     "sumber_id": "s-ruang-pspe2026"
     }
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [],
+   "pemenang": [
+    {
+     "nama": "PT Daya Mas Papandayan Geothermal",
+     "org_id": null,
+     "negara": "id"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [],
    "program_id": [],
    "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
+   "sumber_id": "s-ruang-pspe2026",
    "tingkat_bukti": "media",
-   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "catatan": "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+   "tanggal": "2026-01-12",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_gunung_tampomas",
@@ -1738,7 +1841,8 @@
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
    "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "tanggal": "2025-09-17",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_jenawi",
@@ -1780,7 +1884,8 @@
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
    "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "tanggal": "2025-09-17",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_kadidia",
@@ -1800,7 +1905,7 @@
     ]
    },
    "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
+   "tahap": "pemenang",
    "tahun": 2025,
    "riwayat": [
     {
@@ -1809,20 +1914,34 @@
      "presisi": "hari",
      "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
      "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-01-12",
+     "presisi": "hari",
+     "catatan": "Diumumkan Ditjen EBTKE sebagai pelaksana survei dan eksplorasi di Kabupaten Sigi.",
+     "sumber_id": "s-ruang-pspe2026"
     }
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [],
+   "pemenang": [
+    {
+     "nama": "PT Unggul Dinamika Utama",
+     "org_id": null,
+     "negara": "id"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [],
    "program_id": [],
    "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
+   "sumber_id": "s-ruang-pspe2026",
    "tingkat_bukti": "media",
-   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "catatan": "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+   "tanggal": "2026-01-12",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_pspe_tuang",
@@ -1864,7 +1983,8 @@
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
    "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "tanggal": "2025-09-17",
+   "tanggal_cek": "2026-12-29"
   },
   {
    "id": "lel_tdw_wkp_songgoriti",
@@ -1893,6 +2013,13 @@
      "presisi": "hari",
      "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
      "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2026-08-20",
+     "presisi": "hari",
+     "catatan": "Ditawarkan lagi dalam lelang 14 wilayah kerja panas bumi.",
+     "sumber_id": "s-dunia-wkp14"
     }
    ],
    "peserta_jumlah": null,
@@ -1903,10 +2030,11 @@
    "proyek_id": [],
    "program_id": [],
    "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
+   "sumber_id": "s-dunia-wkp14",
    "tingkat_bukti": "media",
-   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025; pemenang belum diumumkan.",
+   "tanggal": "2026-08-20",
+   "tanggal_cek": "2026-12-29"
   }
  ],
  "dpt": [

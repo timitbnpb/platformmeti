@@ -104,4 +104,4 @@ try {
   if (!r.ok) throw new Error(String(r.status));
   D = await r.json();
   gambar();
-} catch (e) { isi.innerHTML = galatHtml("umum"); }
+} catch (e) { isi.innerHTML = galatHtml("umum", true); }

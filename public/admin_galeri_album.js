@@ -79,7 +79,7 @@ export function panelGaleriAlbum(wadah) {
   }
   const tampil = () => S.album.foto.filter((f) => !S.saring || f.izin === S.saring);
   const fotoHtml = (f, i) => `<li${i >= PER ? " hidden" : ""}><label class="aga-foto"><input type="checkbox" data-pilih="${Number(f.id)}"${S.pilih.has(f.id) ? " checked" : ""}><img src="${esc(kecil(f.id))}" alt="${esc(f.keterangan || t("aga.foto.alt", { n: Number(f.id) }))}" loading="lazy" decoding="async" width="${Number(f.lebar)}" height="${Number(f.tinggi)}">
-    <span class="aga-tanda"><span class="jm-pil ${esc(PIL_IZIN[f.izin] || "")}">${esc(t("aga.izin." + f.izin))}</span>${f.kembar_dari ? `<span class="jm-pil jm-pil-warn">${esc(t("aga.mirip"))}</span>` : ""}</span></label></li>`;
+    <span class="aga-tanda"><span class="jm-pil">#${Number(f.id)}</span><span class="jm-pil ${esc(PIL_IZIN[f.izin] || "")}">${esc(t("aga.izin." + f.izin))}</span>${f.kembar_dari ? `<span class="jm-pil jm-pil-warn">${esc(t("aga.mirip"))}</span>` : ""}</span></label></li>`;
   const fotoMiripHtml = (f, lain) => `<figure class="aga-banding"><img src="${esc(kecil(f?.id ?? lain))}" alt="${esc(t("aga.foto.alt", { n: Number(f?.id ?? lain) }))}" loading="lazy" decoding="async">
     <figcaption>${f ? `<span class="jm-pil ${esc(PIL_IZIN[f.izin] || "")}">${esc(t("aga.izin." + f.izin))}</span><small>${esc(angka(f.lebar))} x ${esc(angka(f.tinggi))}</small><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-buang="${Number(f.id)}">${ikon("silang", 14)}<span>${esc(t("aga.buang"))}</span></button>` : `<small>${esc(t("aga.mirip.lain"))}</small>`}</figcaption></figure>`;
   function miripHtml() {

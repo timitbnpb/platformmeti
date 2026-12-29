@@ -3,7 +3,8 @@
   "asumsi": {
     "otonomi": {"nilai": 2, "satuan": "hari", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
     "dod": {"nilai": 85, "satuan": "%", "sumber": "Technology Data for the Indonesian Power Sector 2024 (katalog teknologi, Maret 2024)", "tahun": "2024", "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf", "tingkat": "est"},
-    "eff_sistem": {"nilai": 80, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+    "eff_sistem": {"nilai": 88, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+    "eff_kendali": {"nilai": 95, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
     "eff_baterai": {"nilai": 90, "satuan": "%", "sumber": "Technology Data for the Indonesian Power Sector 2024 (katalog teknologi, Maret 2024)", "tahun": "2024", "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf", "tingkat": "est"},
     "om_diesel": {"nilai": 500, "satuan": "Rp/kWh", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
     "kurs": {"nilai":18429,"satuan":"Rp/USD","sumber":"Bank Sentral Eropa, kurs acuan 2026-12-24","tahun":"2026","url":"https://frankfurter.dev/","tingkat":"resmi"},

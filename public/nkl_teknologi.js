@@ -32,7 +32,7 @@ export function mulai(el) {
   ].join("");
   tabVendor();
   const mikro = el.querySelector("#nkl-mikro");
-  import("/nkl_mikro.js").then((m) => m.mulai(mikro)).catch((e) => { console.error(e); mikro.innerHTML = galatHtml("umum"); });
+  import("/nkl_mikro.js").then((m) => m.mulai(mikro)).catch((e) => { console.error(e); mikro.innerHTML = galatHtml("umum", true); });
   el.querySelector(".rg3-chips").addEventListener("click", (e) => {
     const b = e.target.closest("[data-jn]"); if (!b) return;
     jn = b.dataset.jn; for (const x of el.querySelectorAll("[data-jn]")) x.setAttribute("aria-pressed", String(x.dataset.jn === jn));

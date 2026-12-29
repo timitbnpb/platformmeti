@@ -80,7 +80,7 @@ const infoSumber = (r) => {
   const u = urlAman(r.status_sumber.url), j = t(jenisKunci(r.status_sumber.jenis)), media = r.status_sumber.media ? ` (${esc(r.status_sumber.media)})` : "";
   const tgl = r.status_sumber.tanggal ? ` ${esc(/^\d{4}-\d{2}-\d{2}$/.test(r.status_sumber.tanggal) ? tanggal(r.status_sumber.tanggal) : r.status_sumber.tanggal)}` : "";
   const cod = r.cod_rencana ? `<br>${esc(t("pt2.s.cod", { r: r.cod_rencana, t: r.cod_terbaru ?? "-" }))}` : "";
-  return `<b>${esc(t("pt2.s.status"))}</b> ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(j)}</a>` : esc(j)}${media}${tgl}${cod}<br>${esc(t("pt2.s.asal"))} ${esc(r.asal.map((a) => t(jenisKunci(a))).join(", "))}`;
+  return `<b>${esc(t("pt2.s.status"))}</b> ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(j)}</a>` : esc(j)}${media}${tgl}${cod}${r.cek ? `<br>${esc(t("pt2.s.cek", { tgl: tanggal(r.cek.tanggal), sejak: r.cek.sejak }))}` : ""}<br>${esc(t("pt2.s.asal"))} ${esc(r.asal.map((a) => t(jenisKunci(a))).join(", "))}`;
 };
 const KOLOM = [
   ["nama", "pj.c.nama", selNama],
