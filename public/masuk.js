@@ -155,7 +155,8 @@ async function kirimForm(fn) {
 if (halaman === "masuk") {
   // persetujuan kebijakan privasi: diingat per peramban; tombol Masuk dan Google tampak nonaktif sampai dicentang
   const setuju = $("setuju"), KS = "meti_privasi";
-  try { setuju.checked = localStorage.getItem(KS) === "1"; } catch (e) {}
+  // ||=: centang yang dipasang orang sebelum skrip ini selesai dimuat (jaringan lambat) tidak boleh dibuang
+  try { setuju.checked ||= localStorage.getItem(KS) === "1"; } catch (e) {}
   const segarkan = () => {
     for (const b of document.querySelectorAll("#kirim, .jm-tbl-google")) b.setAttribute("aria-disabled", String(!setuju.checked));
     try { setuju.checked ? localStorage.setItem(KS, "1") : localStorage.removeItem(KS); } catch (e) {}
