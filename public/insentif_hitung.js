@@ -32,7 +32,7 @@ export async function pasang(wadah) {
     const baris = [["inh.irr", persen(r.tanpa.irrProyek), persen(r.dengan.irrProyek)], ["inh.npv", rupiah(r.tanpa.npvProyek, { ringkas: true }), rupiah(r.dengan.npvProyek, { ringkas: true })],
       ["inh.capex", rupiah(r.tanpa.capex, { ringkas: true }), rupiah(r.dengan.capex, { ringkas: true })]];
     el.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak" aria-label="${esc(t("inh.hasil"))}"><thead><tr><th scope="col">${esc(t("inh.ukuran"))}</th><th scope="col">${esc(t("inh.tanpa"))}</th><th scope="col">${esc(t("inh.dengan"))}</th></tr></thead><tbody>${baris.map(([k, a, b]) => `<tr><td data-label="${esc(t("inh.ukuran"))}">${esc(t(k))}</td><td class="jm-num" data-label="${esc(t("inh.tanpa"))}">${esc(a)}</td><td class="jm-num" data-label="${esc(t("inh.dengan"))}">${esc(b)}</td></tr>`).join("")}</tbody></table></div>
-      ${isi.porsiImpor > 0 && isi.beaMasuk > 0 ? "" : `<p class="jm-bantu">${esc(t("inh.isi_bea"))}</p>`}
+      ${(isi.porsiImpor > 0 && isi.beaMasuk > 0) || r.tanpa.capex !== r.dengan.capex ? "" : `<p class="jm-bantu">${esc(t("inh.isi_bea"))}</p>`}
       <p><a class="jm-tbl" href="${esc(tautanModel(tek, r.tanpa.v))}">${ikon("kalkulator", 16)}<span>${esc(t("inh.model_tanpa"))}</span></a> <a class="jm-tbl jm-tbl-utama" href="${esc(tautanModel(tek, r.dengan.v))}">${ikon("kalkulator", 16)}<span>${esc(t("inh.model_dengan"))}</span></a></p>`;
   }
   function rangka() {

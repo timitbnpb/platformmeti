@@ -29,6 +29,7 @@ export const KATALOG = {
   kuota_penuh: [409, "Kuota acara sudah penuh."],
   jatah_penuh: [409, "Ruang dokumen kelompok kerja ini sudah penuh."],
   pendaftaran_tutup: [409, "Pendaftaran acara ini tidak dibuka."],
+  sponsor_lunas_admin: [403, "Hanya admin yang boleh menandai sponsor lunas, mengubah nilai atau status sponsor lunas, atau menghapusnya."],
   totp_wajib: [403, "Aktifkan masuk dua langkah di halaman profil, lalu ulangi."],
   laju_terlampaui: [429, "Terlalu sering. Coba lagi nanti."],
   server: [500, "Terjadi kesalahan di server."],

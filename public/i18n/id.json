@@ -33326,7 +33326,7 @@
  "lc.j.event_tutup": "Sertifikat acara menunggu persetujuan",
  "tny.terjemahan": "Terjemahan mesin, belum diperiksa",
  "kor.proyek.buka": "Antrean pencocokan proyek",
- "kor.proyek.ket": "{n} pasangan proyek menunggu putusan. Putusan masuk ke data pada bangun berikutnya, sesudah hasil ekspor ditambahkan ke data/proyek_koreksi.json.",
+ "kor.proyek.ket": "{n} pasangan proyek menunggu putusan. Putusan tampil di situs sesudah hasil ekspornya dimasukkan ke data koreksi proyek.",
  "kor.proyek.skor": "Skor kemiripan {skor}",
  "kor.proyek.sumber": "Sumber (alamat https, wajib)",
  "kor.proyek.sama": "Terima: proyek yang sama",
@@ -33479,5 +33479,6 @@
  "gf.angka.nama": "Nama",
  "gf.angka.dasar": "Bagian dasar",
  "cl.bd.sumber": "Nilai tiap titik diambil dari hasil cek lokasi pada tanggal simpan (baris terakhir), dengan sumber data dan rumus yang sama.",
- "alat.c.target_cf": "Faktor kapasitas air dan panas bumi yang Anda ubah tidak ikut ke halaman bauran daerah. Halaman itu memakai nilai bawaan, jadi MW-nya bisa berbeda."
+ "alat.c.target_cf": "Faktor kapasitas air dan panas bumi yang Anda ubah tidak ikut ke halaman bauran daerah. Halaman itu memakai nilai bawaan, jadi MW-nya bisa berbeda.",
+ "galat.sponsor_lunas_admin": "Hanya admin yang boleh menandai sponsor lunas, mengubah nilai atau status sponsor lunas, atau menghapusnya."
 }

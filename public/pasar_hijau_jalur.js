@@ -25,7 +25,7 @@ export async function pasang(wadah) {
     const pv = atap.provinsi.find((p) => p.kode === isi.prov).pvout_kwh_per_kwp_tahun;
     const r = jalurHijau({ ...isi, hargaRec: alat.asumsi.harga_rec.nilai, pvout: pv, plts }), el = wadah.querySelector("#jhHasil");
     if (!r) { el.innerHTML = `<p class="jm-bantu">${esc(t("pm.jh.lengkapi"))}</p>`; return; }
-    const x = { kwh: Math.round(isi.kwh), mwh: Math.round(isi.kwh / 1000), kwp: Math.round(r.kwp), prov: isi.prov, tarifPpa: isi.tarifPpa };
+    const x = { kwh: Math.round(isi.kwh), mwh: Math.ceil(isi.kwh / 1000), kwp: Math.round(r.kwp), prov: isi.prov, tarifPpa: isi.tarifPpa };
     el.innerHTML = `<p>${esc(t("pm.jh.pln", { rp: rp(r.pln) }))}</p><ul class="hit-jalur al-asal">${r.jalur.map((j) => `<li><h3>${esc(t("pm.jh." + j.id))}</h3><p><b>${esc(rp(j.biaya))}</b> ${esc(t("pm.jh." + j.id + ".biaya"))}</p><p>${esc(t("pm.jh.total", { rp: rp(j.total) }))}</p><p class="jm-bantu">${esc(t("pm.jh." + j.id + ".ket", { kwp: angka(r.kwp, { desimal: 0 }), m2: angka(r.kwp * A.umum.luas_per_kwp_m2.nilai, { desimal: 0 }) }))}</p><p>${TAUT[j.id](x).map(([a, href]) => `<a class="jm-tbl" href="${esc(href)}">${ikon("kalkulator", 16)}<span>${esc(t("alat." + a + ".judul"))}</span></a>`).join(" ")}</p></li>`).join("")}</ul>`;
   }
   function rangka() {

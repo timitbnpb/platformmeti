@@ -33326,7 +33326,7 @@
  "lc.j.event_tutup": "活动证书待审批",
  "tny.terjemahan": "机器翻译，未经核实",
  "kor.proyek.buka": "项目匹配待审队列",
- "kor.proyek.ket": "{n} 组项目待裁定。将导出内容加入 data/proyek_koreksi.json 后，裁定会在下次构建时生效。",
+ "kor.proyek.ket": "{n} 组项目待裁定。将导出内容加入项目更正数据后，裁定才会显示在网站上。",
  "kor.proyek.skor": "相似度得分 {skor}",
  "kor.proyek.sumber": "来源（https 网址，必填）",
  "kor.proyek.sama": "接受：同一项目",
@@ -33479,5 +33479,6 @@
  "gf.angka.nama": "名称",
  "gf.angka.dasar": "基础部分",
  "cl.bd.sumber": "各点数值取自保存当天（见最后一行）的选址结果，数据来源和公式相同。",
- "alat.c.target_cf": "您修改的水电和地热容量系数不会带到区域能源结构页面。该页面使用默认值，因此 MW 可能不同。"
+ "alat.c.target_cf": "您修改的水电和地热容量系数不会带到区域能源结构页面。该页面使用默认值，因此 MW 可能不同。",
+ "galat.sponsor_lunas_admin": "只有管理员可以将赞助标记为已付款、修改已付款赞助的金额或状态，或将其删除。"
 }

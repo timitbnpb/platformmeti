@@ -33326,7 +33326,7 @@
  "lc.j.event_tutup": "Event certificates awaiting approval",
  "tny.terjemahan": "Machine translation, not verified",
  "kor.proyek.buka": "Project matching queue",
- "kor.proyek.ket": "{n} project pairs are waiting for a decision. Decisions reach the data at the next build, after the export is added to data/proyek_koreksi.json.",
+ "kor.proyek.ket": "{n} project pairs are waiting for a decision. Decisions appear on the site after the export is added to the project corrections.",
  "kor.proyek.skor": "Similarity score {skor}",
  "kor.proyek.sumber": "Source (https address, required)",
  "kor.proyek.sama": "Accept: same project",
@@ -33479,5 +33479,6 @@
  "gf.angka.nama": "Name",
  "gf.angka.dasar": "Base part",
  "cl.bd.sumber": "Each point holds the site check result on the date saved (last row), with the same data sources and formulas.",
- "alat.c.target_cf": "Your changed hydro and geothermal capacity factors are not carried to the regional mix page. That page uses the default values, so its MW may differ."
+ "alat.c.target_cf": "Your changed hydro and geothermal capacity factors are not carried to the regional mix page. That page uses the default values, so its MW may differ.",
+ "galat.sponsor_lunas_admin": "Only an admin can mark a sponsor as paid, change the amount or status of a paid sponsor, or delete it."
 }

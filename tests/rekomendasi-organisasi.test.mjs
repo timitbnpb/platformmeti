@@ -34,7 +34,7 @@ test("117: daftar bukti pendaftaran yang menunggu lintas status; anggota dan tam
 
 test("119: hanya tagihan terbuka lewat 30 Juni tahun berikutnya, belum dua teguran, belum ditegur pada tanggal itu", () => {
   const t = (anggota_id, tahun, status = "terbuka") => ({ anggota_id, tahun, status });
-  const baris = [t("a", 2025), t("b", 2026), t("c", 2025, "menunggu"), t("d", 2025), t("e", 2025), t("f", 2025, "lunas"), { ...t("g", 2025), bukti_menunggu: 1 }];
+  const baris = [t("a", 2025), t("b", 2026), t("c", 2025, "menunggu"), t("d", 2025), t("e", 2025), t("f", 2025, "lunas"), { ...t("g", 2025), bukti_menunggu: 1 }, { ...t("h", 2025), sudah_bayar: 1 }];
   const g = [{ anggota_id: "d", tahun: 2025, tanggal: "2026-08-01" }, { anggota_id: "d", tahun: 2025, tanggal: "2026-09-01" }, { anggota_id: "e", tahun: 2025, tanggal: "2026-12-29" }];
   assert.deepEqual(calonTegur(baris, g, "2026-12-29").map((x) => [x.anggota_id, x.ke]), [["a", 1]]);
   assert.deepEqual(calonTegur(baris, g, "2026-06-30"), []);
@@ -92,4 +92,18 @@ test("122: sponsor lunas masuk kas sekali dengan sumbernya; sisa kuota turun saa
   assert.deepEqual(k.map((x) => [x.jumlah, x.kategori, x.arah, x.uraian]), [[5000, "acara", "masuk", "PT Uji (uji-spo)"]]);
   assert.match(k[0].tanggal, /^\d{4}-\d{2}-\d{2}$/);
   assert.equal((await api(P.anggota, "/api/admin/kas")).status, 403);
+  // impor massal: tanpa diubah dan jejak per baris, ruang tanpa jadwal atau berjadwal jauh ke depan: tanggal = dibuat ruang
+  const depan = await isi("INSERT INTO acara_ruang (kode, nama, templat, mulai) VALUES ('uji-depan', 'Acara depan', 'seminar', '2099-01-01')");
+  for (const r of [ruang, depan]) await q("INSERT INTO acara_sponsor (ruang_id, nama, nilai_idr, status) VALUES (?, 'PT Impor', 7, 'lunas')", r).run();
+  const { hari } = await q("SELECT date('now', '+7 hours') AS hari").first();
+  assert.deepEqual((await acara()).filter((x) => x.jumlah === 7).map((x) => x.tanggal), [hari, hari]);
+});
+
+test("119: tagihan yang tahunnya sudah ditandai lunas di basis anggota bukan calon teguran", async () => {
+  for (const [id, iuran] of [["tg-lunas", '{"2024":"1"}'], ["tg-belum", '{"2024":"0"}']]) {
+    await q("INSERT INTO anggota_basis (id, nama, jenis, iuran) VALUES (?, ?, 'individu', ?)", id, id, iuran).run();
+    await q("INSERT INTO iuran_tagihan (nomor, anggota_id, tahun, kategori, nominal, jatuh_tempo) VALUES (?, ?, 2024, 'individu', 1000, '2024-03-31')", "TG-" + id, id).run();
+  }
+  const d = await api(P.admin, "/api/iuran-tagihan/admin?status=terbuka");
+  assert.deepEqual(calonTegur(d.baris, d.teguran, "2026-12-29").map((x) => x.anggota_id), ["tg-belum"]);
 });

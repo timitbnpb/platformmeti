@@ -215,7 +215,7 @@ function gambarUnit() {
   const el = document.getElementById("kbUnit"); if (!el) return;
   const b = P.idxcarbon.bulanan, s = seriUnit(b), z = b.at(-1), num = (v) => (Number.isFinite(v) ? angka(v) : "-"), label = s.periode.map(blnPendek), nama = [t("kig.un.tersedia"), t("kig.un.pensiun")];
   el.innerHTML = exHtml({ id: "ex-unit", ikon: "grafik", topik: t("kig.un.ey"), judulHtml: hlHtml("kig.un.j", num(z.unit_tersedia), { bulan: BLN(z.periode), pensiun: num(z.unit_pensiun) }), subHtml: esc(t("kig.un.sub", { n: angka(b.length), awal: BLN(b[0].periode), akhir: BLN(z.periode) })), aksiHtml: sumberHtml(esc(t("kb2.sumber.pasar", { tanggal: tanggal(P.dibangun_pada) }))),
-    isiHtml: garis(label, [{ nama: nama[0], v: s.tersedia, sorot: true }, { nama: nama[1], v: s.pensiun }], { d: 1, label: t("kig.un.label") }) + `<p class="jm-bantu">${esc(t("kig.un.sat", { bulan: BLN(z.periode) }))}</p>` });
+    isiHtml: garis(label, [{ nama: nama[0], v: s.tersedia, sorot: true }, { nama: nama[1], v: s.pensiun }], { d: 1, label: t("kig.un.label"), satuan: "tCO2e", sel: (v) => num(v == null ? v : v * 1000) }) + `<p class="jm-bantu">${esc(t("kig.un.sat", { bulan: BLN(z.periode) }))}</p>` });
   /* sebelum tip_grafik memindahkan <title> ke data-tip */
   const tip = tipUnit(b, label, nama, angka);
   for (const x of el.querySelectorAll("circle title")) x.textContent = tip.get(x.textContent.slice(0, x.textContent.lastIndexOf(": ") + 2)) ?? x.textContent;

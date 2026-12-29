@@ -107,7 +107,7 @@ export const ALAT_USAHA = [
       return [
         { k: "prov", nilai: "31", opsi: daerah(D).map((x) => ({ v: x.kode, teks: x.provinsi })) },
         { k: "porsi_target", nilai: t?.persen ?? null, sat: "persen", maks: 100, ikut: "prov", asal: t && perda },
-        { k: "tahun", nilai: t?.tahun ?? null, min: 2025, maks: 2100, bulat: true, ikut: "prov", asal: t && perda },
+        { k: "tahun", nilai: t?.tahun ?? null, min: 2030, maks: 2100, bulat: true, ikut: "prov", asal: t && perda },
         { k: "gwh_jual", nilai: Math.round(bebanDasar(kode, D).gwh), sat: "gwh_tahun", ikut: "prov", asal: stat },
         { k: "ebt_listrik", nilai: Math.round(ebtAwal(kode, D) * 10) / 10, sat: "persen", maks: 100, ikut: "prov", asal: stat },
         dari(D.alat_asumsi.asumsi, "tumbuh", "tumbuh_listrik", "persen_tahun"),

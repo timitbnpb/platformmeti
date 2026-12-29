@@ -63,7 +63,7 @@ const kiri = (mx, d, fs) => Math.max(38, Math.ceil(fmt(mx, d).length * (fs - 1) 
 
 /* Kolom: items [{label, v, sorot?, tip?}]. Puncak diberi pil, sorot default = puncak. rata: garis putus-putus. */
 export const kolom = (...a) => bungkus((W) => gambar_kolom(W, ...a), () => tabel_kolom(...a));
-const tabel_kolom = (items, { d = 0, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), NILAI()], baris: items.map((x) => [x.label, angkaSel(x.v, d)]) });
+const tabel_kolom = (items, { d = 0, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), NILAI()], baris: items.map((x) => [x.nama ?? x.label, angkaSel(x.v, d)]) });
 function gambar_kolom(W, items, { rata = null, teksRata = "", d = 0, label = "", nilai = true } = {}) {
   const { M, fs } = ukuran(W), H = M ? 240 : 220, R = 10, T = 34, B = H - 28, n = items.length;
   const mx = Math.max(1, ...items.map((x) => x.v), rata ?? 0), L = kiri(mx, d, fs), gap = (W - L - R) / n, bw = gap * 0.68, Y = (v) => B - (v / mx) * (B - T);
@@ -125,7 +125,7 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
 
 /* Garis waktu: labels [str], seri [{nama, v:[angka|null], sorot?}]. Seri sorot hijau, lainnya abu; label langsung di ujung kanan, titik akhir ditebalkan. */
 export const garis = (...a) => bungkus((W) => gambar_garis(W, ...a), () => tabel_garis(...a));
-const tabel_garis = (labels, seri, { d = 0, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), ...seri.map((s) => s.nama)], baris: labels.map((l, i) => [l, ...seri.map((s) => angkaSel(s.v[i], d))]) });
+const tabel_garis = (labels, seri, { d = 0, label = "", sel = (v) => angkaSel(v, d), satuan = "" } = {}) => ({ judul: label, kepala: [NAMA(), ...seri.map((s) => (satuan ? `${s.nama} (${satuan})` : s.nama))], baris: labels.map((l, i) => [l, ...seri.map((s) => sel(s.v[i]))]) });
 function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAkhir = true } = {}) {
   const { M, fs } = ukuran(W), H = M ? 240 : 220, T = 14, B = H - 28, n = labels.length;
   // tepi kanan mengikuti teks ujung terpanjang supaya tidak terpotong

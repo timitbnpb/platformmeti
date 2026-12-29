@@ -85,8 +85,8 @@ async function mulai() {
   gambar();
   saatBahasa(gambar);
   pasangDetail($("isi"));
-  // "Mau listrik hijau?": tiga jalur dengan biaya per tahun (modul dan datanya dimuat sesudah halaman tampil)
-  $("isi").insertAdjacentHTML("beforebegin", '<div id="jhW"></div>');
+  // "Mau listrik hijau?": tiga jalur dengan biaya per tahun (dimuat sesudah halaman tampil; ditaruh di bawah isi supaya isi tidak meloncat)
+  $("isi").insertAdjacentHTML("afterend", '<div id="jhW"></div>');
   import("/pasar_hijau_jalur.js").then((m) => m.pasang($("jhW"))).catch((e) => console.error(e));
   // grafik di dalam lipatan baru punya lebar sesudah dibuka
   $("isi").addEventListener("toggle", (e) => { if (e.target.id === "gppd" && e.target.open) nanti(bagan); if (e.target.id === "wtpLipat") muatWtp(); }, true);

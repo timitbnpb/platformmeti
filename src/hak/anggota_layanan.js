@@ -47,7 +47,8 @@ export async function tagihanDaftar(env, akun, { tahun = null, status = null } =
   gerbangAdm(akun);
   return tanpaTabel(async () => {
     const [t, g] = await env.DB.batch([
-      env.DB.prepare(`SELECT ${KOLOM_TAGIHAN}, (SELECT nama FROM anggota_basis b WHERE b.id = iuran_tagihan.anggota_id) AS nama, ${buktiMenungguSql("iuran_tagihan")} AS bukti_menunggu FROM iuran_tagihan WHERE (?1 IS NULL OR tahun = ?1) AND (?2 IS NULL OR status = ?2) ORDER BY id DESC LIMIT 5000`).bind(tahun, status),
+      env.DB.prepare(`SELECT ${KOLOM_TAGIHAN}, (SELECT nama FROM anggota_basis b WHERE b.id = iuran_tagihan.anggota_id) AS nama, ${buktiMenungguSql("iuran_tagihan")} AS bukti_menunggu,
+        (SELECT json_extract(b.iuran, '$."' || iuran_tagihan.tahun || '"') FROM anggota_basis b WHERE b.id = iuran_tagihan.anggota_id) = '1' AS sudah_bayar FROM iuran_tagihan WHERE (?1 IS NULL OR tahun = ?1) AND (?2 IS NULL OR status = ?2) ORDER BY id DESC LIMIT 5000`).bind(tahun, status),
       env.DB.prepare("SELECT anggota_id, tahun, ke, tanggal, cara FROM iuran_teguran WHERE (?1 IS NULL OR tahun = ?1) LIMIT 10000").bind(tahun),
     ]);
     return { baris: t.results, teguran: g.results };

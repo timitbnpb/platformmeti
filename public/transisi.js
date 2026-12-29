@@ -404,7 +404,7 @@ const BM = {
 };
 /* label sumbu kolom: kosongkan label yang bertabrakan dengan label terakhir (grafik.js menampilkan tiap langkah dan yang terakhir) */
 const rapikan = (items) => { const n = items.length, lk = Math.max(1, Math.ceil(n / (innerWidth < 640 ? 6 : 10))); return items.map((x, i) => (i % lk === 0 && i !== n - 1 && n - 1 - i < lk ? { ...x, label: "" } : x)); };
-const itemsBursa = (b) => { const m = BM[ST.bursa]; return rapikan(b.map((x) => ({ label: BLN(x.periode), v: m.f(x), sorot: x === b.at(-1), tip: `${BLN(x.periode)}: ${m.tip(x)}` }))); };
+const itemsBursa = (b) => { const m = BM[ST.bursa]; return rapikan(b.map((x) => ({ nama: BLN(x.periode), label: BLN(x.periode), v: m.f(x), sorot: x === b.at(-1), tip: `${BLN(x.periode)}: ${m.tip(x)}` }))); };
 function tBursa() {
   const b = bursa(), z = b.at(-1), m = BM[ST.bursa];
   const tab = daftarTabel("bursa", [

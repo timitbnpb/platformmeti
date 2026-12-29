@@ -140,3 +140,4 @@ Belum ada kasus. Tambahkan lewat ilmu.mjs kasus.
 - 2026-12-29 · Tombol Coba lagi dari galatHtml diam kecuali berkas memasang pendengar sendiri; yang tidak memasang wajib memanggil galatHtml(kode, true) / keadaan(kode, true). Gerbang: tests/galat-ulang.test.mjs.
 - 2026-12-29 · node --test dengan $(ls ...glob) yang gagal di zsh menjalankan SELURUH suite: sebut berkas uji satu per satu
 - 2026-12-29 · model_keuangan.js memanggil terap({simpan:false}) saat mulai sehingga semua isian dari alamat (?capex, ?fk) dibuang diam-diam. Cara tahu: buka tautan di Chrome (scripts/mesin/_peramban.mjs) dan baca nilai kolom, bukan hanya uji rumus.
+- 2026-12-29 · Argumen tanggal scripts/pipa/pendanaan.mjs menjadi tanggal_periksa entri kurasi: memberi tanggal hari ini mengklaim pemeriksaan yang tidak terjadi; pakai dibangun_pada berkas yang ada, lalu bangun juga cocok_pendana_profil.mjs.

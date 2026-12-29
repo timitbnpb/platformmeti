@@ -9,6 +9,7 @@ const jalan = (fn) => tanpaTabel(async () => { try { return await fn(); } catch 
   const m = String(e?.message ?? e), p = PEMICU.find(([re]) => re.test(m));
   throw p ? mk(p[1], 409, m) : terjemah(e);
 } });
+const khususAdmin = () => mk("sponsor_lunas_admin", 403, "sponsor lunas: hanya admin");
 const DALAM = ["pengurus", ...ADM_HAK];
 
 /* anak ruang yang ditulis lewat satu pasang fungsi: kolom daftar putih, hak penulis, rujukan yang harus di ruang sama */
@@ -186,9 +187,11 @@ export async function ruangAnakSimpan(env, akun, kode, bagian, rowId, d) {
     const tabel = "acara_" + bagian;
     const lama = rowId == null ? null : await env.DB.prepare(`SELECT * FROM ${tabel} WHERE id = ? AND ruang_id = ?`).bind(rowId, h.r.id).first();
     if (rowId != null && !lama) return null;
-    // sponsor lunas sudah terhitung di kas pusat (kas.js): nilai dan statusnya hanya admin; diubah = tanggal kas, hanya bergerak bila status berubah
+    // sponsor lunas langsung terhitung di kas pusat (kas.js): menjadikan lunas serta mengubah nilai atau statusnya hanya admin; diubah = tanggal kas, hanya bergerak bila status berubah
     const sponsor = bagian === "sponsor" && lama;
-    if (sponsor && !h.adm && lama.status === "lunas" && ["status", "nilai_idr"].some((x) => d[x] !== undefined && d[x] !== lama[x])) throw tolak("sponsor lunas: hanya admin yang mengubah nilai atau status");
+    const jadiLunas = bagian === "sponsor" && d.status === "lunas" && lama?.status !== "lunas";
+    const ubahLunas = sponsor && lama.status === "lunas" && ["status", "nilai_idr"].some((x) => d[x] !== undefined && d[x] !== lama[x]);
+    if (!h.adm && (jadiLunas || ubahLunas)) throw khususAdmin();
     const diubah = sponsor && (d.status === undefined || d.status === lama.status) ? "diubah" : "unixepoch()";
     if (bagian === "undangan") {
       // butir 60: undangan bersyarat ditahan sampai ada bukti; yang ditahan belum bisa dijawab atau diberi kursi
@@ -214,7 +217,7 @@ export async function ruangAnakHapus(env, akun, kode, bagian, rowId) {
   const h = await wajib(env, akun, kode, RUANG_ANAK[bagian].hak);
   if (!h) return null;
   return jalan(async () => {
-    if (bagian === "sponsor" && !h.adm && (await env.DB.prepare("SELECT status FROM acara_sponsor WHERE id = ? AND ruang_id = ?").bind(rowId, h.r.id).first("status")) === "lunas") throw tolak("sponsor lunas: hanya admin yang menghapus");
+    if (bagian === "sponsor" && !h.adm && (await env.DB.prepare("SELECT status FROM acara_sponsor WHERE id = ? AND ruang_id = ?").bind(rowId, h.r.id).first("status")) === "lunas") throw khususAdmin();
     const r = await env.DB.prepare(`DELETE FROM acara_${bagian} WHERE id = ? AND ruang_id = ?`).bind(rowId, h.r.id).run();
     if (!r.meta.changes) return null;
     await jejakAdm(env, akun, "hapus", "acara_" + bagian, rowId, kode).run();
