@@ -70,7 +70,7 @@ function temuanHtml(f) {
 
 function berubahHtml(p) {
   const r = p.riwayat, per = Object.entries(r.per || {}).filter(([, n]) => n > 0).sort((x, y) => y[1] - x[1]);
-  const ikJenis = { proyek: "proyek", regulasi: "regulasi", organisasi: "gedung", orang: "orang", program: "bintang", berita: "berita", keuangan: "kartu", karbon: "globe", video: "video" };
+  const ikJenis = { proyek: "proyek", regulasi: "regulasi", organisasi: "gedung", orang: "orang", program: "bintang", berita: "berita", keuangan: "kartu", karbon: "globe", video: "video", pendanaan: "transaksi", inovasi: "mahkota" };
   const ubin = per.map(([k, n]) => `<li class="re-ub"><span class="re-ub-ik">${ikon(ikJenis[k] || "tabel", 18)}</span><b>${esc(fmt(n))}</b><span>${esc(t("re2.jenis." + k))}</span></li>`).join("");
   const rp = p.rapor, sel = (a) => (a[0] - a[1]);
   const baris = rp ? [["berita", "berita", rp.berita], ["regulasi", "regulasi", rp.regulasi], ["tender", "palu", rp.tender]].map(([k, ik, a]) => { const d = sel(a); return `<li class="re-rp">${ikon(ik, 16)}<span>${esc(t("re2.rapor." + k))}</span><b>${esc(fmt(a[0]))}</b><span class="jm-pil ${d > 0 ? "jm-pil-ok" : d < 0 ? "jm-pil-bad" : ""}">${d > 0 ? "+" : ""}${esc(fmt(d))}</span></li>`; }).join("") : "";

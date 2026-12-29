@@ -40,7 +40,7 @@ export const KOMPONEN = [
   { id: 'organisasi', bobot: 10, mode: 'persentil', sumber: ['Data wilayah'], deskripsi: 'Jumlah organisasi (pengembang, koperasi, lembaga) tercatat di provinsi.', mentah: (c) => c.org },
   { id: 'rued', bobot: 7, mode: 'biner', sumber: ['Data wilayah (regulasi)'], deskripsi: 'Perda RUED terbit: 100. Tidak ditemukan: tidak diketahui (belum tercatat atau belum terbit), bukan nol.', mentah: (c) => (c.wil?.rued?.perda ? 1 : null) },
   { id: 'plts_atap', bobot: 4, mode: 'persentil', sumber: ['PLTS atap (RUPTL tabel 2.6)'], deskripsi: 'Kuota PLTS atap 2025-2034 (MW) pada regional PLN provinsi itu; angka tingkat regional, bukan provinsi.', mentah: (c) => c.atap },
-  { id: 'wkp', bobot: 4, mode: 'persentil', sumber: ['Data wilayah kerja panas bumi'], deskripsi: 'Jumlah WKP panas bumi terkurasi. Daftar tidak lengkap, jadi provinsi tanpa WKP ditandai tak diketahui.', mentah: (c) => c.wkp || null },
+  { id: 'wkp', bobot: 4, mode: 'persentil', sumber: ['Data wilayah kerja panas bumi'], deskripsi: 'Jumlah wilayah panas bumi tercatat: WKP dan penugasan survei (PSPE). Provinsi tanpa wilayah tercatat ditandai tak diketahui.', mentah: (c) => c.wkp || null },
 ];
 
 export function indeksProvinsi({ peluang, kelistrikan, ruptl, wilayah, proyek, plts_atap, wkp }) {

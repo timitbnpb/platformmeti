@@ -4,6 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { lokasiTeks, sumberDaftar } from '../../public/kalender_fmt.js';
+import { lipat } from '../../src/kalender_ics.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BLN = { jan: 1, feb: 2, mar: 3, apr: 4, mei: 5, jun: 6, jul: 7, agu: 8, agt: 8, sep: 9, okt: 10, nov: 11, des: 12 };
@@ -24,7 +26,7 @@ export function bangun(d) {
   const stamp = `${d8(d.dibangun_pada)}T000000Z`;
   const out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//METI//Direktori METI//ID', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Kalender METI', 'X-WR-TIMEZONE:Asia/Jakarta'];
   for (const b of d.baris) {
-    const url = [].concat(b.sumber ?? []).find((s) => /^https?:\/\//i.test(s.url || ''))?.url, tempat = [b.lokasi?.tempat, b.lokasi?.kota].filter(Boolean).join(', ');
+    const url = sumberDaftar(b.sumber).find((s) => s.url)?.url, tempat = lokasiTeks(b.lokasi);
     out.push('BEGIN:VEVENT', `UID:${b.id}@meti`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d8(b.tanggal)}`, `DTEND;VALUE=DATE:${d8(iso(hari(akhirDari(b)) + 864e5))}`, `SUMMARY:${esc(b.judul)}`);
     if (b.mitra) out.push(`DESCRIPTION:${esc(b.mitra)}`);
     if (tempat) out.push(`LOCATION:${esc(tempat)}`);
@@ -32,7 +34,7 @@ export function bangun(d) {
     out.push('END:VEVENT');
   }
   out.push('END:VCALENDAR');
-  return out.join('\r\n') + '\r\n';
+  return out.map((b) => lipat(b)).join('\r\n') + '\r\n';
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

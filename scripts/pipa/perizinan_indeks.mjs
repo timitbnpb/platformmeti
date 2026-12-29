@@ -54,10 +54,14 @@ const baris = wilayah.map((w) => {
     berita: ber.length ? { skor: Math.max(0, 100 - 40 * ber.length), nilai: { n: ber.length, daftar: ber.slice(0, 3) } } : { skor: null, nilai: null, catatan: 'tidak ada berita kendala izin' },
     oss: { skor: null, nilai: null, catatan: 'belum ada data publik' },
   };
-  let b = 0, s = 0;
-  for (const [k, v] of Object.entries(komp)) if (v.skor != null) { b += BOBOT[k]; s += v.skor * BOBOT[k]; }
-  const bukti = Object.values(komp).filter((v) => v.skor != null).length >= 2; // satu komponen saja belum cukup untuk memeringkat
-  return { kode: w.kode, nama: w.nama, skor: bukti ? Math.round(s / b) : null, bobot_terpakai: b, komponen: komp };
+  const hitung = (tanpa) => {
+    let b = 0, s = 0, n = 0;
+    for (const [k, v] of Object.entries(komp)) if (v.skor != null && k !== tanpa) { b += BOBOT[k]; s += v.skor * BOBOT[k]; n++; }
+    return { b, skor: n >= 2 ? Math.round(s / b) : null }; // satu komponen saja belum cukup untuk memeringkat
+  };
+  const semua = hitung();
+  // lelang panas bumi tidak berarti apa-apa bagi proyek surya atau bayu: investasi.mjs dan lokasi_hijau.mjs memakai skor kedua untuk selain panas bumi
+  return { kode: w.kode, nama: w.nama, skor: semua.skor, skor_non_panas_bumi: hitung('wkp').skor, bobot_terpakai: semua.b, komponen: komp };
 });
 // Tanpa peringkat: bobot terisi berbeda antarprovinsi. /perizinan hanya menampilkan ada atau tidaknya dokumen; skor tinggal sebagai masukan Hipotesis pipa lain.
 const out = {

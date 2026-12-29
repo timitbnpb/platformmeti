@@ -153,7 +153,10 @@ export function muatRantai(dataset, akar = RIWAYAT) {
 export function perubahanRantai(dataset, rantai) {
   const semua = [];
   for (let i = 1; i < rantai.length; i++) {
-    for (const c of bandingkan(rantai[i - 1].snap, rantai[i].snap)) semua.push({ t: rantai[i].tgl, d: dataset, ...c, w: bobot(dataset, c.j, c.m, c.a, c.b) });
+    for (const c of bandingkan(rantai[i - 1].snap, rantai[i].snap)) {
+      for (const k of ['a', 'b', 'u']) if (/antaranews\.com|^\s*antara\s*$/i.test(c[k] || '')) c[k] = ''; // rujukan Antara tidak pernah terbit (gerbang S04), juga dari potret lama
+      semua.push({ t: rantai[i].tgl, d: dataset, ...c, w: bobot(dataset, c.j, c.m, c.a, c.b) });
+    }
   }
   return semua;
 }
@@ -168,6 +171,9 @@ function titikGit(dataset, hari, tanggal) {
   const log = git('log', `--since=${sejak}`, '--format=%H\t%cI', '--', jalur).toString().trim().split('\n').filter(Boolean).map((l) => l.split('\t'));
   const perHari = new Map();
   for (const [sha, iso] of log) if (iso.slice(0, 10) < tanggal && !perHari.has(iso.slice(0, 10))) perHari.set(iso.slice(0, 10), sha); // log terbaru dulu
+  // keadaan sebelum jendela ikut jadi titik: tanpa itu, perubahan yang lebih tua dicap tanggal commit pertama di dalam jendela
+  const [sha, iso] = git('log', '-1', `--before=${sejak}`, '--format=%H\t%cI', '--', jalur).toString().trim().split('\t');
+  if (sha) perHari.set(iso.slice(0, 10), sha);
   return [...perHari].sort().map(([tgl, sha]) => [sha, tgl]);
 }
 function awalDariGit(hari, tanggal) {
@@ -228,14 +234,15 @@ export function susunKesegaran(tanggal, baca = (f) => JSON.parse(readFileSync(jo
 /* ---------- keluaran ---------- */
 
 const BATAS_BYTE = 220 * 1024;
-export function susunKeluaran(rantaiPerDs, tanggal, hari = 30) {
+export function susunKeluaran(rantaiPerDs, tanggal, hari = 30, digabung = {}) {
   const sejak = new Date(Date.parse(tanggal) - hari * 86400000).toISOString().slice(0, 10);
   const semua = [];
   const awal = {};
   for (const [ds, rantai] of Object.entries(rantaiPerDs)) {
     if (rantai.length) awal[ds] = rantai[0].tgl;
     // orang yang sudah keluar dari direktori tidak menyisakan jejak di berkas publik (nama, jabatan, atau tautannya)
-    semua.push(...perubahanRantai(ds, rantai).filter((c) => ds !== 'orang' || c.id in rantai.at(-1).snap.baris));
+    // lembaga yang dilebur ke lembaga lain bukan "dicabut"
+    semua.push(...perubahanRantai(ds, rantai).filter((c) => (ds !== 'orang' || c.id in rantai.at(-1).snap.baris) && !(c.j === 'hapus' && c.id in digabung)));
   }
   const urut = (a, b) => b.t.localeCompare(a.t) || b.w - a.w || a.d.localeCompare(b.d) || a.id.localeCompare(b.id) || (a.m || '').localeCompare(b.m || '');
   semua.sort(urut);
@@ -249,7 +256,7 @@ export function susunKeluaran(rantaiPerDs, tanggal, hari = 30) {
   while (pilih.length > 20 && JSON.stringify(bungkus(pilih)).length > BATAS_BYTE) pilih = pilih.slice(0, Math.floor(pilih.length * 0.85));
   const entitas = {};
   for (const c of semua) {
-    if (c.d === 'berita') continue;
+    if (c.d === 'berita' || c.m === 'lain') continue; // "lain" tidak menyebut apa yang berubah: hanya menambah unduhan halaman profil
     const ds = (entitas[c.d] ||= {});
     const arr = (ds[c.id] ||= []);
     if (arr.length < 30) arr.push([c.t, c.j, c.m || '', c.a || '', c.b || '', c.u || '']);
@@ -278,7 +285,7 @@ export function jalankan({ tanggal, awalGit = false, hari = 30 }) {
     tulisGz(join(RIWAYAT, tanggal, ds + '.json.gz'), ps);
   }
   const rantai = Object.fromEntries(NAMA_DATASET.map((ds) => [ds, muatRantai(ds)]));
-  const { terbaru, entitas, awal } = susunKeluaran(rantai, tanggal, hari);
+  const { terbaru, entitas, awal } = susunKeluaran(rantai, tanggal, hari, JSON.parse(readFileSync(join(DATA, 'organisasi.json'), 'utf8')).alias);
   tulisJson(join(KELUAR, 'perubahan_terbaru.json'), terbaru);
   for (const [ds, e] of Object.entries(entitas)) tulisJson(join(KELUAR, 'entitas', ds + '.json'), { lapis: 'riwayat_entitas', jenis: ds, dibangun_pada: tanggal, awal: awal[ds] || tanggal, entitas: bersihGambar(e) });
   const kes = tulisKesegaran(tanggal);

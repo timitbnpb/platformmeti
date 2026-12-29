@@ -58,9 +58,11 @@ jobs:
           if [ -n "$SUMBER" ]; then args+=("--sumber=$SUMBER"); fi
           if [ "$PAKSA" = "true" ]; then args+=(--paksa); fi
           node scripts/pipa/rangkai.mjs "${args[@]}"
+      - name: Bangun ulang semua turunan (daftar yang sama dengan npm run turunan, sampai stabil)
+        run: npm run -s turunan
       - name: Kemas berkas berubah (putih-daftar saja)
         run: |
-          git ls-files --modified --others --exclude-standard -- public/data data/direktori data/bot hukum > "$RUNNER_TEMP/berubah.txt"
+          git ls-files --modified --others --exclude-standard -- public/data public/kalender.ics data/direktori data/bot data/riwayat_angka_kunci.json hukum > "$RUNNER_TEMP/berubah.txt"
           if [ -f data/bot/status.json ]; then echo data/bot/status.json >> "$RUNNER_TEMP/berubah.txt"; fi
           sort -u -o "$RUNNER_TEMP/berubah.txt" "$RUNNER_TEMP/berubah.txt"
           tar --ignore-failed-read -czf "$RUNNER_TEMP/hasil-panen.tgz" -T "$RUNNER_TEMP/berubah.txt" || true

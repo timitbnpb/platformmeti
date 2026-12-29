@@ -45,7 +45,8 @@ export function bangun({ potret, judul = {}, halaman = {}, sebelumnya = null, ba
     for (const [berkas, [tgl, n]] of Object.entries(ringkas)) {
       const l = lama[berkas];
       if (l && l[0] === tgl && l[1] === n) continue;
-      if (bantu && (bantu.test(berkas) || n == null || (l && l[1] === n))) continue; // hanya jumlah baris yang berubah atau kumpulan baru
+      // kabar bagi pembaca: hanya kumpulan yang jumlah barisnya berubah atau baru, punya halaman untuk dibuka, dan punya tanggalnya sendiri
+      if (bantu && (bantu.test(berkas) || n == null || (l && l[1] === n) || !halaman[berkas] || !tgl)) continue;
       baru.push({
         id: berkas + '@' + (tgl ?? tanggalMaks) + (n != null ? '#' + n : ''), jenis: 'data', berkas, judul: judul[berkas] ?? { id: manusia(berkas), en: manusia(berkas) },
         halaman: halaman[berkas] ? '/' + halaman[berkas] : null, tanggal: tgl ?? tanggalMaks, baris: n, baris_sebelumnya: l ? l[1] : null,
@@ -54,7 +55,7 @@ export function bangun({ potret, judul = {}, halaman = {}, sebelumnya = null, ba
     }
   }
   const sudah = new Set(baru.map((b) => b.id));
-  const butir = [...baru, ...(sebelumnya?.butir ?? []).filter((b) => !sudah.has(b.id))]
+  const butir = [...baru, ...(sebelumnya?.butir ?? []).filter((b) => !sudah.has(b.id) && (!bantu || b.halaman))]
     .sort((a, b) => (a.tanggal < b.tanggal ? 1 : a.tanggal > b.tanggal ? -1 : a.berkas < b.berkas ? -1 : a.berkas > b.berkas ? 1 : a.id < b.id ? -1 : 1))
     .slice(0, MAKS_BUTIR);
   return {

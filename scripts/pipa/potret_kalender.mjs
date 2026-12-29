@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { gabung } from './kalender_perkaya.mjs';
 import { tenggatDari } from './data_konsultasi.mjs';
 import { pasang, bacaPelengkap } from './pelengkap.mjs';
+import { sumberDaftar } from '../../public/kalender_fmt.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const AGENDA = path.join(ROOT, 'data-panen/arsip-meti/agenda.jsonl'), TENGGAT = path.join(ROOT, 'data-panen/arsip-meti/tenggat.jsonl');
@@ -31,30 +32,34 @@ export function jenisAcara(topik) {
   return 'seminar';
 }
 
+const namaSumber = (u) => { const h = new URL(u).hostname.replace(/^www\./, ''); return h === 'peraturan.bpk.go.id' ? 'bpk' : h; }; // 'bpk' punya terjemahan; domain lain ditulis apa adanya
 const NAMA_JENIS = { ojk: 'POJK', lainnya: 'PERATURAN' };
 /** Nomor ac_ dipakai catatan rapat dan daftar hadir di D1 (src/agenda.js), tautan /kalender#acara-, UID kalender.ics, dan data/pelengkap/kalender.json.
     Baris yang sudah terbit mempertahankan nomornya; baris baru memakai nomor sesudah yang terbesar. */
-export function nomori(baris, lama = []) {
+export function nomori(baris, lama = [], terbesar = 0) {
   const kunci = (b) => b.regulasi_id || `${b.tanggal} ${b.judul}`, ada = new Map(lama.filter((b) => /^ac_\d+$/.test(b.id)).map((b) => [kunci(b), b.id]));
-  let n = Math.max(0, ...[...ada.values()].map((id) => Number(id.slice(3))));
-  for (const b of baris) b.id = ada.get(kunci(b)) ?? 'ac_' + String(++n).padStart(3, '0');
+  let n = Math.max(terbesar, ...[...ada.values()].map((id) => Number(id.slice(3))));
+  // acara yang tanggalnya dikoreksi tetap acara yang sama, selama judulnya hanya dipakai satu kali
+  const tunggal = (d) => new Map(d.filter((b) => !b.regulasi_id && d.filter((x) => x.judul === b.judul).length === 1).map((b) => [b.judul, b])), dulu = tunggal(lama), kini = tunggal(baris);
+  for (const b of baris) b.id = ada.get(kunci(b)) ?? (kini.has(b.judul) && !b.regulasi_id && /^ac_/.test(dulu.get(b.judul)?.id) ? dulu.get(b.judul).id : 'ac_' + String(++n).padStart(3, '0'));
   return baris;
 }
 /** Acara dari arsip METI yang sudah terbit. Arsipnya (data-panen) tidak ikut repo; di komputer tanpa arsip itu, acara yang sudah terbit dipertahankan, bukan dihapus. */
 export const acaraTerbit = (lama) => lama.filter((b) => /^ac_\d+$/.test(b.id) && !['regulasi', 'tenggat'].includes(b.jenis));
 
-export function bangun(agenda, regulasi, tenggat, tanggalBangun, lama = []) {
+export function bangun(agenda, regulasi, tenggat, tanggalBangun, lama = [], terbesar = 0) {
   const baris = agenda ? [] : acaraTerbit(lama);
   for (const a of agenda || []) baris.push({ tanggal: a.tanggal, judul: judulPublik(a.topik), mitra: mitraPublik(a.mitra), jenis: jenisAcara(a.topik), sumber: { label: 'arsip-meti', tanggal: tanggalBangun } });
   for (const r of regulasi) {
     if (!r.tanggal_ditetapkan || r.tanggal_ditetapkan < '2025-01-01' || !r.url_sumber) continue;
-    baris.push({ tanggal: r.tanggal_ditetapkan, judul: `${NAMA_JENIS[r.jenis] ?? String(r.jenis).toUpperCase()} ${r.nomor}/${r.tahun}: ${r.judul}`, mitra: r.instansi_penerbit, jenis: 'regulasi', regulasi_id: r.id, sumber: { label: 'bpk', url: r.url_sumber, tanggal: r.tanggal_ambil || tanggalBangun } });
+    baris.push({ tanggal: r.tanggal_ditetapkan, judul: `${NAMA_JENIS[r.jenis] ?? String(r.bentuk || r.jenis).toUpperCase()} ${r.nomor}/${r.tahun}: ${r.judul}`, mitra: r.instansi_penerbit, jenis: 'regulasi', regulasi_id: r.id, sumber: { label: namaSumber(r.url_sumber), url: r.url_sumber, tanggal: r.tanggal_ambil || tanggalBangun } });
   }
   for (const t of tenggat) baris.push({ tanggal: t.tanggal, judul: t.judul, mitra: t.mitra || '', jenis: 'tenggat', sumber: { label: 'tenggat', url: t.url, tanggal: tanggalBangun } });
   baris.sort((x, y) => x.tanggal.localeCompare(y.tanggal) || x.judul.localeCompare(y.judul));
   // "Surya Sembada" adalah perusahaan air minum, bukan energi
-  const tampil = nomori(baris.filter((b) => !/perusahaan (umum )?daerah air minum/i.test(b.judul)), lama);
-  return { lapis: 'publik', dibangun_pada: tanggalBangun, jumlah: tampil.length, baris: tampil };
+  const tampil = nomori(baris.filter((b) => !/perusahaan (umum )?daerah air minum/i.test(b.judul)), lama, terbesar);
+  // nomor yang barisnya hilang tidak dipakai lagi oleh peraturan lain
+  return { lapis: 'publik', dibangun_pada: tanggalBangun, jumlah: tampil.length, nomor_terbesar: Math.max(terbesar, 0, ...tampil.map((b) => Number(b.id.slice(3)))), baris: tampil };
 }
 
 /** Edisi forum dunia berikutnya (Indonesia, ASEAN, global) yang belum ada di kalender. Ganda = mulai berselisih paling banyak 3 hari
@@ -100,12 +105,14 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(`kalender.json: ${h.jumlah} baris (${h.baris.filter((b) => b.id.startsWith('fd_')).length} dari forum dunia)`);
   } else {
     selftest();
-    const reg = JSON.parse(fs.readFileSync(REGULASI, 'utf8')), lama = JSON.parse(fs.readFileSync(KELUAR, 'utf8')).baris;
-    const hasil = bangun(fs.existsSync(AGENDA) ? baca(AGENDA) : null, reg.baris, [...baca(TENGGAT), ...tenggatDari(fs.existsSync(KONSUL) ? JSON.parse(fs.readFileSync(KONSUL, 'utf8')) : { baris: [] }).map((t) => ({ tanggal: t.tanggal, judul: t.judul, mitra: t.mitra, url: t.sumber.url }))], process.env.TANGGAL_BANGUN || reg.dibangun_pada, lama);
+    const reg = JSON.parse(fs.readFileSync(REGULASI, 'utf8')), terbit = JSON.parse(fs.readFileSync(KELUAR, 'utf8'));
+    const hasil = bangun(fs.existsSync(AGENDA) ? baca(AGENDA) : null, reg.baris, [...baca(TENGGAT), ...tenggatDari(fs.existsSync(KONSUL) ? JSON.parse(fs.readFileSync(KONSUL, 'utf8')) : { baris: [] }).map((t) => ({ tanggal: t.tanggal, judul: t.judul, mitra: t.mitra, url: t.sumber.url }))], process.env.TANGGAL_BANGUN || reg.dibangun_pada, terbit.baris, terbit.nomor_terbesar);
     const perkaya = path.join(ROOT, 'data/kalender_perkaya.json');
     const akhir = fs.existsSync(perkaya) ? gabung(hasil, JSON.parse(fs.readFileSync(perkaya, 'utf8'))) : hasil;
     const h = dariForum(akhir, forumDunia(), process.env.TANGGAL_BANGUN || reg.dibangun_pada);
     for (const p of bacaPelengkap('kalender.json')) pasang(h, p);
+    // umur kalender mengikuti sumber terbarunya, bukan hari bangun: kalau tidak, peringatan basi tidak pernah menyala
+    h.dibangun_pada = h.baris.flatMap((b) => sumberDaftar(b.sumber).map((s) => s.tanggal)).concat(reg.dibangun_pada).filter((t) => /^\d{4}-\d{2}-\d{2}$/.test(t)).sort().at(-1);
     fs.writeFileSync(KELUAR, JSON.stringify(h));
     console.log(`kalender.json: ${h.jumlah} baris`);
   }

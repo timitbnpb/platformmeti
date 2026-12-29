@@ -64,6 +64,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const ACUAN = (process.argv.find((a) => a.startsWith('--acuan=')) || '--acuan=HEAD').slice(8);   // sebelum terbit: --acuan=origin/main, yaitu yang terakhir dilihat pembaca
   const ubah = git('diff', '--name-only', '--diff-filter=M', ACUAN, '--', 'public/data').split('\n').filter((f) => /^public\/data\/[^/]+\.json$/.test(f) && !LEWATI.has(f.split('/').at(-1)) && fs.existsSync(AKAR + f));
   const pasangan = ubah.map((f) => ({ berkas: f.slice('public/data/'.length), lama: JSON.parse(git('show', ACUAN + ':' + f)), kini: JSON.parse(fs.readFileSync(AKAR + f, 'utf8')) }));
+  // orang yang sudah keluar dari direktori tidak disebut lagi
+  for (const p of pasangan) if (p.berkas === 'orang.json') { const ada = new Set(p.kini.baris.map((r) => r.id)); p.lama.baris = p.lama.baris.filter((r) => ada.has(r.id)); }
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10))).slice(10, 20);
   const [sha, tgl] = git('log', '-1', '--format=%h %cs', ACUAN).trim().split(' ');
   const judul = Object.fromEntries(JSON.parse(fs.readFileSync(AKAR + 'public/data/katalog_data.json', 'utf8')).berkas.map((b) => [b.berkas, b.judul]));

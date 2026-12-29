@@ -19,6 +19,9 @@ test("tanpa arsip METI, acara terbit utuh; dengan arsip, acara yang sama memakai
   assert.deepEqual(bangun(null, [], [], "2026-12-30", lama).baris, [lama[1]]);
   const h = bangun([{ tanggal: "2026-08-01", topik: "Rapat koordinasi energi METI: rincian", mitra: "METI" }, { tanggal: "2026-07-01", topik: "Audiensi baru dengan mitra", mitra: "METI" }], [], [], "2026-12-30", lama);
   assert.deepEqual(h.baris.map((b) => b.id), ["ac_004", "ac_003"]);
+  assert.deepEqual(bangun([{ tanggal: "2026-08-02", topik: "Rapat koordinasi energi METI: rincian", mitra: "METI" }], [], [], "2026-12-30", lama).baris.map((b) => b.id), ["ac_003"], "tanggal dikoreksi, nomornya tetap");
+  // nomor yang barisnya hilang tidak dipakai lagi oleh peraturan lain
+  const tanpa = bangun(null, [reg("r1", "2025-02-01")], [], "2026-12-30", [], 9); assert.deepEqual([tanpa.baris[0].id, tanpa.nomor_terbesar], ["ac_010", 10]);
 });
 test("jenis peraturan ditulis dengan nama yang dikenal pembaca", () => {
   const h = bangun(null, [reg("b", "2026-01-12", { jenis: "lainnya", tahun: 2026 }), reg("o", "2026-07-02", { jenis: "ojk", tahun: 2026 })], [], "2026-12-30", []);

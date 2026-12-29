@@ -49,7 +49,7 @@ export function kesegaranPublik(k = J('kesegaran.json')) {
 /* ---------- butir 53: riwayat perubahan ---------- */
 const DS_PRIBADI = new Set(['orang']);
 export function riwayatPublik(r = J('riwayat/perubahan_terbaru.json'), batas = 500) {
-  const ok = (c) => !DS_PRIBADI.has(c.d) && !POLA_PRIBADI.test(`${c.n} ${c.a} ${c.b}`) && (!c.u || /^https:\/\//.test(c.u));
+  const ok = (c) => !DS_PRIBADI.has(c.d) && c.m !== 'lain' && !POLA_PRIBADI.test(`${c.n} ${c.a} ${c.b}`) && (!c.u || /^https:\/\//.test(c.u));
   const baris = r.perubahan.filter(ok).slice(0, batas).map((c) => ({
     dataset: c.d, id: c.id, nama: c.n, jenis: c.j, kolom: c.m || null, lama: c.a || null, baru: c.b || null, tanggal: c.t, sumber: c.u || null,
   }));

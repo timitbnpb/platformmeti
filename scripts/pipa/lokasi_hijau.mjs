@@ -60,7 +60,7 @@ export function bangun(tgl = new Date().toISOString().slice(0, 10)) {
     return { kode: w.kode, nama: w.nama, pulau: pulauDari(w.kode), pvout: atlas.get(w.kode)?.pvout_kwh_per_kwp_tahun ?? null,
       potensi_mw: { surya: pm('surya'), bayu: pm('bayu'), hidro: pm('hidro'), 'panas-bumi': pm('panas_bumi'), bioenergi: pm('bioenergi') },
       bpp: sis.length ? { rp_kwh: bulat(rata(sis.map((s) => s.rp_kwh))), tahun: Math.max(...sis.map((s) => s.tahun)), sistem: sis.map((s) => s.nama) } : null,
-      izin: izin.get(w.kode)?.skor ?? null,
+      izin: izin.get(w.kode)?.skor_non_panas_bumi ?? null,
       proyek: Object.fromEntries(TEK.map((k) => { const a = pr.filter((p) => p.tek === k); return [k, { n: a.length, mw: bulat(a.reduce((x, p) => x + (p.mw || 0), 0)) }]; })) };
   });
 

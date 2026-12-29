@@ -18,13 +18,17 @@ const langkah = JSON.parse(fs.readFileSync("data/rangkai.json", "utf8")).langkah
 const JAM = "data:text/javascript," + encodeURIComponent(`const A=Date,t=A.parse("${T}T05:00:00Z");globalThis.Date=class extends A{constructor(...a){a.length?super(...a):super(t)}static now(){return t}}`);
 const env = { ...process.env, TANGGAL_BANGUN: T, NODE_OPTIONS: `${process.env.NODE_OPTIONS || ""} --import=${JAM}`.trim() };
 
-/** Sama selain cap tanggal bangun. ponytail: tanggal data yang kebetulan hari ini, bila itu satu-satunya perubahan di berkasnya, ikut dianggap cap; terbaca benar pada putaran hari berikutnya. */
-const sama = (a, b) => a === b || (b === T && TGL.test(a)) || (!!a && !!b && typeof a === "object" && typeof b === "object" && Object.keys(a).length === Object.keys(b).length && Object.keys(b).every((k) => k in a && sama(a[k], b[k])));
+/** Sama selain cap tanggal bangun. Hanya kunci cap yang dikenal ("tanggal" hanya di tingkat teratas): tanggal lain yang kebetulan hari ini adalah data, dan perubahannya nyata. */
+const CAP = new Set(["dibangun_pada", "dibangun", "diperbarui", "dibekukan"]);
+const sama = (a, b, atas = true) => a === b || (!!a && !!b && typeof a === "object" && typeof b === "object" && Object.keys(a).length === Object.keys(b).length
+  && Object.keys(b).every((k) => k in a && (((CAP.has(k) || (atas && k === "tanggal")) && b[k] === T && TGL.test(a[k])) || sama(a[k], b[k], false))));
 const hanyaCap = (a, b) => { try { return sama(JSON.parse(a), JSON.parse(b)); } catch { return false; } };
 const berkas = () => ["data", "public/data"].flatMap((d) => fs.readdirSync(d, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => path.join(e.parentPath, e.name))).concat("public/kalender.ics");
 
 // ponytail: seluruh data (sekitar 100 MB) disimpan di memori supaya berkas yang hanya berganti cap bisa dikembalikan
 const baca = () => new Map(berkas().map((f) => [f, fs.readFileSync(f)])), asal = baca();
+// berkas yang dihapus pembangun juga perubahan
+const beda = (a, b) => [...new Set([...a.keys(), ...b.keys()])].filter((f) => !a.has(f) || !b.has(f) || !a.get(f).equals(b.get(f)));
 let awal = asal, sisa = 1;
 for (let putaran = 1; sisa && putaran <= (cek ? 1 : 5); putaran++) {
   for (const k of langkah) {
@@ -39,9 +43,9 @@ for (let putaran = 1; sisa && putaran <= (cek ? 1 : 5); putaran++) {
     }
   }
   // dibandingkan di akhir putaran: sebagian berkas ditulis mentah dulu, lalu isian bersumbernya dipasang lagi oleh pelengkap.mjs
-  const kini = baca(); sisa = [...kini].filter(([f, b]) => !awal.get(f)?.equals(b)).length; awal = kini;
+  const kini = baca(); sisa = beda(awal, kini).length; awal = kini;
 }
-const berubah = [...awal].filter(([f, b]) => !asal.get(f)?.equals(b)).map(([f]) => f).sort();
+const berubah = beda(asal, awal).sort();
 console.log(`Turunan selesai. ${berubah.length} berkas berubah isinya.`);
 for (const f of berubah.slice(0, 60)) console.log("  " + f);
 if (sisa && !cek) { console.error("Belum stabil sesudah 5 putaran: ada turunan yang saling mengubah."); process.exit(1); }

@@ -81,7 +81,7 @@ export function bangun(D) {
     const dana = (D.pembiayaan.per_proyek[x.id] || []).length ? 'tercatat' : x.asal.includes('jetp-portfolio') ? 'jetp'
       : pl.some((p) => p.peran === 'pengembang') || x.pemilik?.org_id ? 'pengembang' : x.pemilik?.nama ? 'pemilik' : x.asal.includes('ruptl') ? 'ruptl' : 'tidak';
     const sumber = prov ? komponenRadar(x.tek, radar[prov].norma, null).sumber : null;
-    const masuk = { status: x.status, izinProv: iz?.skor ?? null, risiko: rk?.skor ?? null, jarakKm: bulat(jarak, 6), rasioHarga: bulat(m.rasioHarga ?? null, 6), sumber: sumber ?? null, dana };
+    const izinSkor = (x.tek === 'panas-bumi' ? iz?.skor : iz?.skor_non_panas_bumi) ?? null, masuk = { status: x.status, izinProv: izinSkor, risiko: rk?.skor ?? null, jarakKm: bulat(jarak, 6), rasioHarga: bulat(m.rasioHarga ?? null, 6), sumber: sumber ?? null, dana };
     const k = komponenSkor(masuk), s = skorKesiapan(k);
     const negara = negaraPemilik(x.pemilik, pelakuOrg);
     const cocok = m.capexUsd ? pendana.map((p) => ({ p, c: cocokPendana({ tek: x.tek, capexUsd: m.capexUsd, negara }, p) })).filter((q) => q.c)
@@ -100,7 +100,7 @@ export function bangun(D) {
       risiko: rk && rk.skor != null ? { skor: rk.skor, kelas: rk.kelas, komponen: rk.komponen, dikeluarkan: rk.dikeluarkan || [] } : null,
       isu: ps ? (ps.isu || []).map((i) => ({ jenis: i.jenis, teks: i.teks })) : [],
       psn: ps ? { id: ps.id, nama: ps.nama } : null,
-      izin: { prov_skor: iz?.skor ?? null, perda_n: iz?.komponen?.perda?.nilai?.n ?? null, amdal: am ? { tanggal: am.amdal_tanggal, bulan: am.bulan, url: am.amdal_url } : null, lelang: ll ? ll.map((p) => ({ id: p.id, nama: p.nama, tahap: p.tahap, tahun: p.tahun })) : [] },
+      izin: { prov_skor: izinSkor, perda_n: iz?.komponen?.perda?.nilai?.n ?? null, amdal: am ? { tanggal: am.amdal_tanggal, bulan: am.bulan, url: am.amdal_url } : null, lelang: ll ? ll.map((p) => ({ id: p.id, nama: p.nama, tahap: p.tahap, tahun: p.tahun })) : [] },
     };
   }).sort((a, z) => (z.skor ?? -1) - (a.skor ?? -1) || z.mw - a.mw || a.nama.localeCompare(z.nama));
   const dipakai = new Set(baris.flatMap((b) => b.pendana.map((p) => p.i)));

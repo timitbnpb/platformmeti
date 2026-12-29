@@ -38,13 +38,13 @@ const jenisHtml = (j) => `<span class="jm-rw-j jm-rw-${esc(JENIS[j] ? j : "ubah"
 const dsTeks = (d) => (ada("rw.d." + d) ? t("rw.d." + d) : String(d ?? "-"));
 const dsHtml = (d) => `<span class="kdt-tp">${ikon(IKON_DS[d] || "tabel", 14)}${esc(dsTeks(d))}</span>`;
 function entitasHtml(b) {
-  const href = hrefEntitas(b.dataset, b.id), nama = b.nama || b.id || "";
+  const href = b.jenis === "hapus" ? "" : hrefEntitas(b.dataset, b.id), nama = b.nama || b.id || "";
   if (!nama) return stripHtml("kdt.rw.tanpa_nama");
   return `<div class="kdt-rw-e">${href ? `<a href="${esc(href)}">${esc(nama)}</a>` : `<span>${esc(nama)}</span>`}${ubahHtml(b)}</div>`;
 }
 /* nilai lama dan baru hanya untuk baris "ubah" yang membawa kolomnya */
 function ubahHtml(b) {
-  return b.jenis === "ubah" && b.kolom ? `<p class="kdt-rw-ubah"><span>${esc(b.kolom)}</span><del>${esc(b.lama ?? t("rw.v.kosong"))}</del>${ikon("panah-kanan", 14)}<ins>${esc(b.baru ?? t("rw.v.kosong"))}</ins></p>` : "";
+  return b.jenis === "ubah" && b.kolom ? `<p class="kdt-rw-ubah"><span>${esc(ada("rw.m." + b.kolom) ? t("rw.m." + b.kolom) : b.kolom)}</span><del>${esc(b.lama ?? t("rw.v.kosong"))}</del>${ikon("panah-kanan", 14)}<ins>${esc(b.baru ?? t("rw.v.kosong"))}</ins></p>` : "";
 }
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const sumberTautHtml = (b) => (/^https?:\/\//.test(b.sumber || "") && host(b.sumber) ? `<a class="kdt-rw-s" href="${esc(b.sumber)}" target="_blank" rel="noopener noreferrer">${esc(host(b.sumber))}</a>` : stripHtml("kdt.rw.tanpa_sumber"));

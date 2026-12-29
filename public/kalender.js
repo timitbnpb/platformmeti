@@ -70,8 +70,8 @@ function tulisUrl() {
 /* ---------- kepala ---------- */
 const tombolTampil = (v, ik) => `<button type="button" data-tampil="${v}" aria-pressed="${S.tampil === v}">${ikon(ik, 18)}<span>${esc(t("kal.tampil." + v))}</span></button>`;
 function gambarAngkaKunci() {
-  const bln = KINI.slice(0, 7);
-  khUbin("khUbin", [{ ikon: "kalender", nilai: angka(D.baris.length), label: t("kal.n.total") }, { ikon: "tahun", nilai: angka(D.baris.filter((b) => bulanDari(b.tanggal) === bln).length), label: t("kal.n.bulan") }, { ikon: "linimasa", nilai: angka(D.baris.filter((b) => b.tanggal >= KINI).length), label: t("kal.n.depan") }]);
+  const bln = KINI.slice(0, 7), acara = D.baris.filter((b) => b.jenis !== "regulasi"); // terbitan peraturan bukan acara
+  khUbin("khUbin", [{ ikon: "kalender", nilai: angka(acara.length), label: t("kal.n.total") }, { ikon: "tahun", nilai: angka(acara.filter((b) => bulanDari(b.tanggal) === bln).length), label: t("kal.n.bulan") }, { ikon: "linimasa", nilai: angka(D.baris.filter((b) => b.tanggal >= KINI).length), label: t("kal.n.depan") }]);
 }
 function gambarKepala() {
   gambarAngkaKunci();

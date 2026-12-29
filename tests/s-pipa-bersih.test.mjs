@@ -76,7 +76,7 @@ test('S06: teks antarmuka tidak memuat catatan kerja internal', () => {
 test('S06: blok kosong tercatat dan konsisten dengan isinya', () => {
   const k = baca('blok_kosong.json');
   assert.equal(k.alasan_baku.length, 4);
-  assert.deepEqual(k.blok.map((b) => b.berkas).sort(), ['emisi_provinsi', 'paten', 'podcast', 'sosmed_pilihan']);
+  assert.deepEqual(k.blok.map((b) => b.berkas).sort(), ['podcast', 'sosmed_pilihan']);
   assert.ok(k.blok.every((b) => k.alasan_baku.includes(b.alasan) && b.sembunyikan));
 });
 

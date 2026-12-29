@@ -1,8 +1,8 @@
 // Turunan yang tertinggal dari sumbernya (docs/perencanaan/RANJAU-DEPLOY.md R-26). Satu uji untuk semua pembangun di data/rangkai.json,
-// termasuk yang tidak punya uji kesegaran sendiri. Putaran penuh hanya di CI: lebih dari seratus proses, sampai dua menit di Mac 8 GB.
+// termasuk yang tidak punya uji kesegaran sendiri. Putaran penuh hanya di CI: lebih dari seratus proses, beberapa menit di Mac 8 GB yang sibuk.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
@@ -28,24 +28,29 @@ test("turunan: diulang sampai stabil, cap tanggal saja dikembalikan, langkah ber
   assert.equal(r.status, 0, r.stderr); assert.match(r.stdout, /2 berkas berubah isinya\.\n {2}public\/data\/a\.json\n {2}public\/data\/b\.json\n$/);
   assert.deepEqual(m.baca("b.json"), { dibangun_pada: "2026-02-03", n: 2 }); assert.deepEqual(m.baca("c.json"), { dibangun_pada: "2026-01-01", n: 7 });
   assert.equal(lari(m.d, "2026-02-04", "--cek").status, 0, "sesudah dibangun, tidak ada lagi yang tertinggal");
+  // tanggal data yang kebetulan sama dengan hari bangun bukan cap: perubahannya dilaporkan
+  const t = mini({ "s/c.mjs": 'import fs from "node:fs"; fs.writeFileSync("public/data/c.json", JSON.stringify({ dibangun_pada: "2026-01-01", n: 7, sumber: { tanggal: "2026-02-03" } }));', "public/data/c.json": '{"dibangun_pada":"2026-01-01","n":7,"sumber":{"tanggal":"2025-12-01"}}' });
+  assert.match(lari(t.d, "2026-02-03").stdout, /public\/data\/c\.json/);
 });
 test("turunan DITOLAK: --cek menyebut berkas yang tertinggal; pembangun yang gagal dan tanggal salah menghentikan putaran", () => {
   const r = lari(mini().d, "2026-02-03", "--cek"); assert.equal(r.status, 1); assert.match(r.stdout, /public\/data\/a\.json/);
   const g = lari(mini({ "s/c.mjs": 'console.error("sumber hilang"); process.exit(3);' }).d, "2026-02-03"); assert.equal(g.status, 1); assert.match(g.stderr, /sumber hilang[\s\S]*Berhenti di s\/c\.mjs/);
   assert.equal(lari(mini().d, "besok").status, 1);
+  const h = lari(mini({ "s/c.mjs": 'import fs from "node:fs"; fs.rmSync("public/data/c.json", { force: true });' }).d, "2026-02-03", "--cek"); assert.equal(h.status, 1); assert.match(h.stdout, /public\/data\/c\.json/, "berkas yang hilang disebut");
 });
 test("langkah yang dilewati turunan beralasan tetap", () => {
   const semua = J("data/rangkai.json").langkah.flatMap((l) => l.skrip);
   assert.deepEqual([...new Set(semua.filter((k) => k.butuh).map((k) => k.butuh))].sort(), ["git", "internet", "mentah"]);
 });
 
-const T = J("public/data/kesegaran.json").dibangun_pada, bot = existsSync("data/bot/rangkai.json") ? J("data/bot/rangkai.json") : null;
-const lewati = !process.env.CI ? "hanya di CI; di komputer sendiri: npm run turunan"
-  : bot?.jadwal === "harian" && bot.tanggal === T && "putaran harian bot hanya membangun turunan berita; sisanya menunggu putaran mingguan";
-test("R-26: tidak ada turunan yang tertinggal dari sumbernya", { skip: lewati, timeout: 600e3 }, () => {
-  const d = mkdtempSync(join(tmpdir(), "segar-"));
+// D25: berita digabung otomatis tanpa turunannya (hanya BERITA_BOLEH), jadi berkas ini boleh menunggu PR data berikutnya. Berlaku hanya bila berita.json memang lebih baru dari bangun penuh terakhir.
+const KABAR = /^public\/data\/(angka_bicara|apa_baru_data|beranda|beranda_rinci|cari\/berita|indeks|analisis_siap|investasi|katalog_data|kesegaran|kesegaran_publik|konsistensi|lokasi_hijau|perizinan_provinsi|program_analisis|ringkas|isu|kuadran|ringkasan_eksekutif|target_realisasi|topik\/(dasar-[a-z-]+|indeks))\.json$/;
+test("R-26: tidak ada turunan yang tertinggal dari sumbernya", { skip: !process.env.CI && "hanya di CI; di komputer sendiri: npm run turunan", timeout: 900e3 }, () => {
+  const d = mkdtempSync(join(tmpdir(), "segar-")), T = J("public/data/kesegaran.json").dibangun_pada;
+  const kabarBaru = J("public/data/katalog_data.json").berkas.find((b) => b.berkas === "berita.json").ukuran !== statSync("public/data/berita.json").size;
   try {
     cpSync(".", d, { recursive: true, filter: (f) => !/^(node_modules|\.git|\.wrangler|\.claude|dist)(\/|$)/.test(f) }); symlinkSync(resolve("node_modules"), join(d, "node_modules"), "dir");
-    const r = lari(d, T, "--cek"); assert.equal(r.status, 0, `Jalankan npm run turunan, tinjau selisihnya, lalu commit.\n${r.stdout}${r.stderr}`);
+    const r = lari(d, T, "--cek"), tertinggal = [...r.stdout.matchAll(/^ {2}(\S+)$/gm)].map((m) => m[1]).filter((f) => !(kabarBaru && KABAR.test(f)));
+    assert.match(r.stdout, /berkas berubah isinya/, r.stderr); assert.deepEqual(tertinggal, [], "Jalankan npm run turunan, tinjau selisihnya, lalu commit.");
   } finally { rmSync(d, { recursive: true, force: true }); }
 });

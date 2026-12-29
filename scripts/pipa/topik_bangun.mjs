@@ -49,7 +49,7 @@ function irisTopik(T) {
   rg = urut(rg, (r) => r.tanggal_ditetapkan || "").slice(0, T.batasReg || 60);
   const iv = inov.filter((i) => sama(i.sektor, T.kep));
   const br = urut(berita.filter((b) => sama(b.kepakaran, T.kep) || T.kata.test(b.judul)), (b) => b.terbit || "");
-  const ac = urut(kal.filter((k) => T.kata.test(k.judul + " " + (k.deskripsi || ""))), (k) => k.tanggal || "");
+  const ac = urut(kal.filter((k) => !k.regulasi_id && T.kata.test(k.judul + " " + (k.deskripsi || ""))), (k) => k.tanggal || "");
   const pk = urut(pus.filter((p) => sama(p.kepakaran, T.kep) && !String(p.id).startsWith("pk-reg-")), (p) => String(p.tanggal || ""));
   const pr = urut(pakar.filter((p) => sama(p.sektor, T.kep)), (p) => p.karya || 0);
   const ps = studi.filter((s) => (s.fokus || []).some((f) => T.kep.some((k) => f.toLowerCase().replace(/ /g, "-") === k || (k === "panas-bumi" && /panas bumi/i.test(f)))));
@@ -64,7 +64,7 @@ const rinci = {
   regulasi: (r) => ({ id: r.id, jenis: r.jenis, nomor: r.nomor, tahun: r.tahun, judul: r.judul, status: r.status, tanggal: r.tanggal_ditetapkan, url: r.url_sumber, pdf: r.url_pdf || null, diambil: r.tanggal_ambil }),
   inovasi: (i) => ({ id: i.id, nama: i.nama, jenis: i.jenis, status: i.status, tahun: i.tahun, ringkasan: i.ringkasan, pembuat: (i.pembuat || []).map((x) => x.nama), trl: i.trl, url: i.sumber?.[0]?.url || null, tanggal: i.sumber?.[0]?.tanggal || null }),
   berita: (b) => ({ id: b.id, judul: b.judul, url: b.url, media: b.media, terbit: (b.terbit || "").slice(0, 10), diambil: b.tanggal_ambil }),
-  acara: (k) => ({ id: k.id, slug: k.slug || null, judul: k.judul, tanggal: k.tanggal, mitra: k.mitra, jenis: k.jenis, url: k.sumber?.[0]?.url || null, diperiksa: k.sumber?.[0]?.tanggal_periksa || null }),
+  acara: (k) => ({ id: k.id, slug: k.slug || null, judul: k.judul, tanggal: k.tanggal, mitra: k.mitra, jenis: k.jenis, url: [].concat(k.sumber ?? [])[0]?.url || null, diperiksa: [].concat(k.sumber ?? [])[0]?.tanggal_periksa || null }), // terbitan peraturan tidak ikut: halaman topik sudah punya blok regulasi
   pustaka: (p) => ({ id: p.id, judul: p.judul, jenis: p.jenis, penerbit: p.penerbit, tanggal: String(p.tanggal || ""), ringkasan: (p.ringkasan || "").slice(0, 260) }),
   pakar: (p) => ({ id: p.id, nama: p.nama, kampus: p.kampus, prov: p.prov, karya: p.karya, url: p.sumber_url, diperiksa: p.tanggal_periksa }),
   studi: (s) => ({ id: s.id, nama: s.nama, singkatan: s.singkatan, kota: s.kota, web: s.web, logo: s.logo || null, diperiksa: s.diperiksa, ...(ADA_PROFIL.has(s.id) ? {} : { profil: false }) }),
