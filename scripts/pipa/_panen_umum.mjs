@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 
 export const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 export const UA = `METI-Network-research/0.1 (+${ASAL})`;
-export const TANGGAL = (process.argv.find(a => a.startsWith('--tanggal=')) || '--tanggal=2026-11-07').slice(10);
+export const TANGGAL = (process.argv.find(a => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || '2026-11-07')).slice(10);
 export const tidur = ms => new Promise(r => setTimeout(r, ms));
 
 export const norma = s => String(s).toLowerCase().replace(/[^a-z]/g, '').replace(/^diy/, 'diy');

@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const DATA = path.join(AKAR, 'public/data'), PUB = path.join(AKAR, 'public');
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || '2026-11-08')).slice(10);
 const DIRI = 'katalog_data.json';
 
 // Delapan tema = kode grup public/inti/peta_situs.js yang punya data (pintu dan akun tidak). Tiap berkas tepat satu tema,

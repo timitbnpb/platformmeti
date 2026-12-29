@@ -10,7 +10,7 @@ import { exHtml, pilihHtml, sumberHtml } from "/inti/komponen.js";
 import { hlHtml } from "/inti/aksi_ex.js";
 import { buktiHtml } from "/inti/bukti.js";
 import { muatMapLibre } from "/inti/maplibre.js";
-import { rapikanPeta, pasangBatas, BATAS_ID } from "/inti/peta_indonesia.js";
+import { rapikanPeta, pasangBatas, geoProvinsi, BATAS_ID } from "/inti/peta_indonesia.js";
 import { pilTek } from "/inti/ikon_tek.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { batang } from "/grafik.js";
@@ -31,9 +31,9 @@ const BAHAYA_GAMBAR = { url: "/img/risiko/bahaya_multi.png", barat: 95, utara: 6
 
 const isi = $("clIsi");
 isi.innerHTML = hantuHtml(6);
-let PROV, ATLAS, LH, RADAR;
+let ATLAS, LH, RADAR; /* batas provinsi (terberat) menyusul saat titik dipilih atau peta terpasang: geoProvinsi() */
 try {
-  [PROV, ATLAS, LH, RADAR] = await Promise.all([ambil("/geo/provinsi.json"), ambil("/data/potensi_atlas.json"), ambil("/data/lokasi_hijau.json"), ambil("/data/radar_kabupaten.json")]);
+  [ATLAS, LH, RADAR] = await Promise.all([ambil("/data/potensi_atlas.json"), ambil("/data/lokasi_hijau.json"), ambil("/data/radar_kabupaten.json")]);
 } catch (e) {
   isi.innerHTML = galatHtml(navigator.onLine ? "layanan" : "jaringan");
   isi.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
@@ -60,8 +60,9 @@ const muatBahaya = () => muat("bahaya", () => new Promise((ok, gagal) => {
 }));
 
 /* ---------- hitung per aspek (murni terhadap data yang dimuat) ---------- */
-function provinsiDi(p) {
-  return PROV.features.find((x) => dalamGeometri(p.lng, p.lat, x.geometry))?.properties.kode ?? null;
+async function provinsiDi(p) {
+  const g = await geoProvinsi(); if (!g) throw new Error("batas provinsi");
+  return g.features.find((x) => dalamGeometri(p.lng, p.lat, x.geometry))?.properties.kode ?? null;
 }
 /* kabupaten dari batas BPS 2020 yang disederhanakan (geo/kab/<provinsi>.json); di tepi pantai atau perbatasan bisa kosong, pengguna memilih sendiri */
 async function kabupatenDi(p, kode) {
@@ -116,7 +117,7 @@ let peta = null, petaSiap = false;
 const S = { lat: null, lng: null, kab: "", jalan: 0 };
 
 khUbin("clUbin", [
-  { ikon: "wilayah", nilai: N(PROV.features.length), label: t("cl.u1") },
+  { ikon: "wilayah", nilai: N(LH.provinsi.length), label: t("cl.u1") },
   { ikon: "tek-surya", nilai: N(ATLAS.baris.length), label: t("cl.u2") },
   { ikon: "peta", nilai: N(LAPIS_LAHAN.length), label: t("cl.u3") },
   { ikon: "proyek", nilai: N(KABUPATEN.length), label: t("cl.u4") },
@@ -273,8 +274,14 @@ function kartuSkor(r, kode) {
 
 async function hitung(jalan) {
   const p = { lat: S.lat, lng: S.lng };
-  const kode = provinsiDi(p);
   const el = $("clHasil");
+  let kode;
+  try { kode = await provinsiDi(p); } catch {
+    if (jalan !== S.jalan) return;
+    el.innerHTML = galatHtml(navigator.onLine ? "layanan" : "jaringan");
+    el.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => hitung(jalan));
+    return;
+  }
   if (jalan !== S.jalan) return;
   if (!kode) { el.innerHTML = `<div class="cl-kosong">${ikon("peringatan", 28)}<p>${esc(t("cl.luar"))}</p></div>`; return; }
   el.innerHTML = [ex({ id: "clHasilDetail", ikon: "lokasi", topik: t("cl.ey.hasil"), judulHtml: hlHtml("cl.t.hasil", `${N(p.lat, 4)}, ${N(p.lng, 4)}`) + " " + est(), subHtml: esc(t("cl.s.hasil", { prov: NAMA_PROV.get(kode) })), isiHtml: `<div class="cl-grid" id="clGrid">${hantuHtml(3)}</div>` })].join("");
