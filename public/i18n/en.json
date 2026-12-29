@@ -33325,7 +33325,9 @@
  "pf.unduh_data": "Download my data",
  "lel.harga_belum": "Price not announced",
  "lel.dicek": "News on this round was checked on {tgl}.",
- "ph.cek": "Checked {tgl}: no news since {sejak}",
- "pt2.s.cek": "Checked {tgl}: no news since {sejak}",
- "sur.p.permintaan": "Uptake by region has not been published. A data request letter was drafted on {tgl} and has not been sent."
+ "ph.cek": "Checked {tgl}: we found no new reports since {sejak} (search limited to the sources on record)",
+ "pt2.s.cek": "Checked {tgl}: we found no new reports since {sejak} (search limited to the sources on record)",
+ "sur.p.permintaan": "Uptake by region has not been published. A data request letter was drafted on {tgl} and has not been sent.",
+ "lc.j.event_tutup": "Event certificates awaiting approval",
+ "tny.terjemahan": "Machine translation, not verified"
 }

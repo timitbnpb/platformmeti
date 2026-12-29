@@ -3,7 +3,7 @@
  "periode": "2026-T3",
  "mulai": "2026-07-01",
  "akhir": "2026-09-30",
- "dibekukan": "2026-12-25",
+ "dibekukan": "2026-12-29",
  "berjalan": false,
  "sebelumnya": "2026-T2",
  "ambang": {
@@ -148,7 +148,7 @@
   {
    "kode": "pengadaan",
    "angka": {
-    "nilai": 6,
+    "nilai": 7,
     "satuan": "tahap",
     "label": "2026-T3",
     "sumber": {
@@ -162,17 +162,23 @@
    "banding": {
     "sebelum": 2,
     "label_sebelum": "2026-T2",
-    "sekarang": 6,
+    "sekarang": 7,
     "label_sekarang": "2026-T3"
    },
    "seri": null,
-   "jumlah_peristiwa": 6,
+   "jumlah_peristiwa": 7,
    "peristiwa": [
     {
      "tanggal": "2026-08-26",
      "judul": "Tujuh PLTS pemerintah ditawarkan ke IPP (Purwakarta, Jatiluhur, Cirata, Jatigede, Madura, Gilimanuk, Buleleng): Bila penawaran tidak kompetitif atau swasta tidak berminat, pemerintah membangun lewat Danantara. Tarif, jadwal, dan biaya proyek tidak disebut.",
      "url": "https://listrikindonesia.com/detail/21012/bahlil-buka-7-proyek-plts-untuk-swasta-ini-daftarnya",
      "sumber": "Listrik Indonesia"
+    },
+    {
+     "tanggal": "2026-08-20",
+     "judul": "Lelang WKP panas bumi Songgoriti: Ditawarkan lagi dalam lelang 14 wilayah kerja panas bumi.",
+     "url": "https://www.dunia-energi.com/pemerintah-buka-lelang-14-wilayah-kerja-panas-bumi-ada-gunung-argopuro-dan-ciremai/",
+     "sumber": "Dunia Energi"
     },
     {
      "tanggal": "2026-08-05",

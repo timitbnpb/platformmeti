@@ -2,6 +2,8 @@
    SEMUA bobot dan ambang adalah HIPOTESIS (EST): penyaring awal, bukan studi kelayakan. Komponen tanpa data dikeluarkan dan bobot dibagi ulang;
    skor hanya keluar bila minimal tiga komponen ada. Rumus tampil di /metode#cek-lokasi (kunci kamus cl.m.*). */
 import { AMBANG, persentil } from "./lokasi_hijau_hitung.js";
+import { ALAT_TEK, tautanHitung } from "./cek_lokasi_taut.js";
+import { titikSah } from "./inti/geo_titik.js";
 
 /* bobot (jumlah 100), Hipotesis */
 export const BOBOT = { sumber: 25, jaringan: 25, lahan: 25, bahaya: 15, bpp: 10 };
@@ -70,13 +72,12 @@ export const kelasSkor = (s) => (s == null ? null : s >= 70 ? "tinggi" : s >= 45
 /** Sambungan diukur ke gardu: saluran tegangan tinggi tidak bisa disambung tanpa gardu baru. null = tidak ada data gardu. */
 export const kmSambung = (j) => (j?.gardu && Number.isFinite(j.gardu.km) ? j.gardu.km : null);
 
-/** Alat /hitung per teknologi. */
-export const ALAT_TEK = { surya: ["plts-darat", "pltb", "plts-usaha", "plts-rumah"], bayu: ["pltb"], hidro: ["pltmh"], "panas-bumi": ["pltp"], bioenergi: ["biomassa", "biogas"] };
+export { ALAT_TEK, tautanHitung };
 
-/** Tautan kalkulator dengan isian titik ini. PVOUT hanya ke alat berisian pvout (bukan gti); jarak jaringan hanya ke PLTS darat. */
-export function tautanHitung({ prov, pvout, km, tek = "surya" }) {
-  const ada = (x, min, maks) => Number.isFinite(x) && x >= min && x <= maks;
-  const p = ada(pvout, 800, 2200) ? { pvout: String(Math.round(pvout)) } : {};
-  const isi = { "plts-darat": ada(km, 0, 100) ? { jarak: String(Math.round(km * 10) / 10) } : {}, "plts-usaha": p, "plts-rumah": p };
-  return ALAT_TEK[tek].map((alat) => ({ alat, href: `/hitung#${alat}?${new URLSearchParams({ prov, ...isi[alat] })}` }));
+/** Titik awal halaman: koordinat di alamat, lalu ?prov= yang dikenal (ibu kota provinsi), baru koordinat "Proyek saya". */
+export function titikAwal(q, proyek, atlasProv) {
+  if (q.has("lat") && q.has("lng")) { const p = titikSah(q.get("lat"), q.get("lng")); if (p) return { p }; }
+  const ibu = atlasProv.get(q.get("prov"));
+  if (ibu) return { ibu };
+  return { p: proyek?.lat != null && proyek?.lng != null ? titikSah(proyek.lat, proyek.lng) : null };
 }

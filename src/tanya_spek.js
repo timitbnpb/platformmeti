@@ -22,12 +22,17 @@ export function verifikasiJawaban(klaim, kirim) {
   return { sah: baik, dibuang: buang };
 }
 
-/* Jawaban selain bahasa Indonesia: pemeriksa kata di atas tetap berjalan pada pernyataan Indonesia, terjemahannya hanya dipakai bila
-   angkanya pun ada di potongan yang dikutip. Terjemahan kosong atau berangka karangan: kalimat Indonesia yang sudah sah dipakai. */
+/* Pengali (pangkat sepuluh) yang disebut sebuah kalimat. 兆 tidak ikut (兆瓦 = MW); 千瓦, 千米, 千克 adalah satuan. */
+const PENGALI = [[3, /\bribu(an)?\b|\bthousands?\b|千(?![瓦米克万])/i], [4, /(?<![百千])万/], [6, /\bjuta(an)?\b|\bmillions?\b|\bmn\b|百万/i], [7, /千万/], [8, /(?<!十)亿/],
+  [9, /\bmil(i|y)ar(an)?\b|\bbillions?\b|\bbn\b|十亿/i], [12, /\btriliun(an)?\b|\btrillions?\b/i]];
+const pengali = (s) => PENGALI.filter(([, re]) => re.test(s)).map(([p]) => p);
+
+/* Jawaban selain bahasa Indonesia: pemeriksa di atas berjalan pada pernyataan Indonesia, dan kalimat itu TETAP ditampilkan. Terjemahan hanya
+   menemani (layar menandainya terjemahan mesin), dan dibuang bila kosong, berangka karangan, atau menambah pengali yang tak ada di pernyataan. */
 export function pakaiTerjemahan(sah, mentah, kirim) {
   const t = new Map(mentah.map((k) => [k.pernyataan.trim().slice(0, 600), typeof k.terjemahan === "string" ? k.terjemahan.trim() : ""]));
   return sah.map((k) => {
-    const x = t.get(k.pernyataan), ada = new Set(angkaDi(kirim.get(k.n)));
-    return x && x.length <= 600 && angkaDi(x).every((a) => ada.has(a)) ? { ...k, pernyataan: x } : k;
+    const x = t.get(k.pernyataan), ada = new Set(angkaDi(kirim.get(k.n))), asal = pengali(k.pernyataan);
+    return x && x.length <= 600 && angkaDi(x).every((a) => ada.has(a)) && pengali(x).every((p) => asal.includes(p)) ? { ...k, terjemahan: x } : k;
   });
 }

@@ -33325,7 +33325,9 @@
  "pf.unduh_data": "Unduh data saya",
  "lel.harga_belum": "Harga belum diumumkan",
  "lel.dicek": "Kabar putaran ini dicek pada {tgl}.",
- "ph.cek": "Dicek {tgl}: tidak ada kabar sejak {sejak}",
- "pt2.s.cek": "Dicek {tgl}: tidak ada kabar sejak {sejak}",
- "sur.p.permintaan": "Realisasi per wilayah belum diumumkan. Surat permintaan datanya disusun pada {tgl} dan belum dikirim."
+ "ph.cek": "Dicek {tgl}: tidak kami temukan kabar baru sejak {sejak} (pencarian terbatas pada sumber yang tercatat)",
+ "pt2.s.cek": "Dicek {tgl}: tidak kami temukan kabar baru sejak {sejak} (pencarian terbatas pada sumber yang tercatat)",
+ "sur.p.permintaan": "Realisasi per wilayah belum diumumkan. Surat permintaan datanya disusun pada {tgl} dan belum dikirim.",
+ "lc.j.event_tutup": "Sertifikat acara menunggu persetujuan",
+ "tny.terjemahan": "Terjemahan mesin, belum diperiksa"
 }

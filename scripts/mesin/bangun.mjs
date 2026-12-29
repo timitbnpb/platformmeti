@@ -23,8 +23,8 @@ export const HAL_ANALISIS = new Set([...Object.keys(SISIP), "/ruang-analisis", "
 const hanya = (s) => HANYA.get(s) ?? (s.startsWith("/analisis/") && s !== "/analisis/alat.js" ? HAL_ANALISIS : null);
 /** Modul yang baru dimuat saat tabnya dibuka dan teksnya besar: kamusnya berkas sendiri, diambil kamusMalas() di i18n.js. Halaman => modul. */
 const KAMUS_MALAS = new Map([["/admin.html", ["/admin_iklan.js", "/admin_isian.js", "/admin_impor_chat.js", "/admin_unit.js", "/admin_acara.js", "/admin_anggota_muat.js", "/admin_anggota_kelola.js", "/admin_iuran_tagihan.js", "/admin_mitra_pengurus.js", "/admin_pengetahuan_mitra.js", "/admin_pengurus_jabatan.js", "/admin_anggota_putusan.js", "/admin_kotak_aman.js", "/persuratan.js", "/admin_arsip.js"]]]);
-/** Keterangan menu dipakai semua halaman tetapi baru dibaca saat menu didekati. */
-const malasHal = (hal) => [...(KAMUS_MALAS.get(hal) ?? []), "/inti/menu_ket.js"];
+/** Keterangan menu dan nama kabar lonceng dipakai semua halaman tetapi baru dibaca saat menu didekati atau ada kabar. */
+const malasHal = (hal) => [...(KAMUS_MALAS.get(hal) ?? []), "/inti/menu_ket.js", "/inti/lonceng.js"];
 const LUAR = new Set(["/sw.js", "/offline.js"]);      // halaman luring memakai berkas asli yang disimpan service worker
 /** Kolom berat organisasi yang tidak ikut /data/organisasi.ringkas.json (diminta halaman lewat ?ringkas, lihat public/tema.js). */
 export const KOLOM_BERAT = ["sumber", "sumber_isian", "profil", "pengurus", "deskripsi", "relasi", "teknis"];

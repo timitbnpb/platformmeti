@@ -63,13 +63,14 @@ export const TERBUKA = [
   [/wikipedia/i, "CC BY-SA 4.0 (Wikipedia)"], [/wikidata/i, "CC0 (Wikidata)"], [/power\.larc|NASA POWER/, "CC BY 4.0 (NASA POWER)"],
   [/geoboundaries/i, "CC BY 3.0 IGO (geoBoundaries, BPS, OCHA)"], [/global-power-plant-database|Global Power Plant/i, "CC BY 4.0 (World Resources Institute)"],
 ];
+const urlGem = (...u) => /gem\.wiki|globalenergymonitor/.test(u.join(" "));
 /* ---------- tampilan datar: satu nilai terpilih per baris berikut sumbernya ---------- */
 const satu = (a) => (Array.isArray(a) ? a[0] : a) ?? {};
 function rataProyek(rows) {
   return rows.map((p) => {
     const src = new Map((p.sumber || []).map((s) => [s.id, s])), st = satu(p.status), kap = satu(p.kapasitas), s = src.get(st.sumber_id) ?? satu(p.sumber), k = src.get(kap.sumber_id) ?? {};
     return { id: p.id, nama: p.nama, teknologi: p.teknologi, provinsi: p.lokasi?.provinsi, status: st.nilai, status_sumber_url: s.url, status_sumber_tanggal: s.tanggal || s.tanggal_ambil,
-      kapasitas: kap.nilai, kapasitas_satuan: kap.satuan, kapasitas_sumber_url: k.url, tingkat_bukti: p.tingkat_bukti, lisensi_sumber: gabungLisensi([s, k]) };
+      kapasitas: kap.nilai, kapasitas_satuan: kap.satuan, kapasitas_sumber_url: k.url, tingkat_bukti: p.tingkat_bukti, lisensi_sumber: gabungLisensi([s, k, urlGem(s.url, k.url) ? { lisensi: LISENSI_GEM } : {}]) };
   });
 }
 const gabungLisensi = (a) => [...new Set(a.map((s) => s.lisensi).filter(Boolean))].join("; ");
@@ -87,7 +88,7 @@ function rataWilayah(rows) {
   });
 }
 /* proyek_terpadu sudah datar; hanya ditambah kolom lisensi agar baris GEM bisa dipisah */
-const dariGem = (r) => r.asal?.includes("gem") || r.status_sumber?.jenis === "gem" || /gem\.wiki|globalenergymonitor/.test(`${r.url} ${r.status_sumber?.url}`);
+const dariGem = (r) => r.asal?.includes("gem") || r.status_sumber?.jenis === "gem" || urlGem(r.url, r.status_sumber?.url, JSON.stringify(r.sumber_isian));
 const rataTerpadu = (rows) => rows.map((r) => ({ ...r, lisensi: dariGem(r) ? LISENSI_GEM : "" }));
 const RATA = { "proyek.json": rataProyek, "wilayah.json": rataWilayah, "proyek_terpadu.json": rataTerpadu };
 export const rataUnduh = (berkas, rows) => RATA[berkas]?.(rows) ?? rows;

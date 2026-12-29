@@ -1,5 +1,6 @@
 // tanya-rute.test.mjs: POST /api/tanya lewat worker.fetch utuh dengan D1 lokal NYATA; AI dan Vectorize ditiru (jaringan tak ada di uji).
 import { test, before, after } from "node:test";
+import { pakaiTerjemahan } from "../src/tanya_spek.js";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { buatEnv } from "./_bantu.mjs";
@@ -127,7 +128,11 @@ test("bahasa antarmuka sampai ke perintah model; kutipan palsu tetap ditolak, te
   const d = await (await panggil({ pertanyaan: "Capacity of PLTU Suralaya units?", bahasa: "en" })).json();
   assert.match(dikirim[0].messages[0].content, /bahasa Inggris/);
   assert.ok(dikirim[0].response_format.json_schema.properties.klaim.items.required.includes("terjemahan"));
-  assert.deepEqual(d.klaim.map((k) => k.pernyataan), ["Banten Suralaya coal plant runs 6,025 MW in 10 units", "PLTU Banten Suralaya punya 10 unit"]);
+  assert.deepEqual(d.klaim.map((k) => [k.pernyataan, k.terjemahan]), [["PLTU Banten Suralaya beroperasi dengan 6025 MW dan 10 unit", "Banten Suralaya coal plant runs 6,025 MW in 10 units"], ["PLTU Banten Suralaya punya 10 unit", undefined]]);
+  // Pengali yang tidak ada di kalimat Indonesia (万, billion) = terjemahan dibuang; 兆瓦 (MW) dan padanan sah tetap lolos.
+  const uji = (pernyataan, terjemahan) => pakaiTerjemahan([{ pernyataan, n: 1 }], [{ pernyataan, terjemahan }], new Map([[1, "3 juta MW 6025"]]))[0];
+  for (const x of ["该光伏项目装机 3 万兆瓦，已取消", "Capacity 3 billion MW"]) assert.equal(uji("Kapasitas PLTS 3 MW", x).terjemahan, undefined, x);
+  for (const [p, x] of [["Kapasitas PLTS 3 MW", "光伏装机 3 兆瓦"], ["Kapasitas 6025 kW", "装机 6025 千瓦"], ["Ada 3 juta rumah", "3 百万户"], ["Ada 3 juta rumah", "3 million homes"]]) assert.equal(uji(p, x).terjemahan, x, x);
   assert.ok(d.klaim.every((k) => CHUNK.includes(k.teks)), "kutipan disalin persis dari sumber");
   assert.equal(d.dibuang, 1);
   // bahasa tak dikenal (dan suntikan teks) jatuh ke Indonesia

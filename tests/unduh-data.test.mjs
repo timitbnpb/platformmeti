@@ -43,3 +43,14 @@ test("laju: lebih dari 5 kali sejam ditolak, akun lain tidak ikut kena", async (
   assert.equal(s, 429);
   assert.equal((await unduh(orang.bbb.kue)).status, 200);
 });
+
+test("unduh: koreksi ber-URL GEM dan isian GEM tetap berlisensi GEM; tanda cek yang dihapus ikut hilang", async () => {
+  const { rataUnduh, LISENSI_GEM } = await import("../public/data_unduh.js");
+  const { terapkanProyek, terapkanTerpadu } = await import("../scripts/pipa/proyek_koreksi.mjs");
+  const [r] = rataUnduh("proyek.json", [{ status: [{ nilai: "beroperasi", sumber_id: "k" }], sumber: [{ id: "k", url: "https://www.gem.wiki/Darajat" }] }]);
+  assert.equal(r.lisensi_sumber, LISENSI_GEM);
+  const [u] = rataUnduh("proyek_terpadu.json", [{ url: "https://x.id", sumber_isian: { lat: "https://www.gem.wiki/A" } }]);
+  assert.equal(u.lisensi, LISENSI_GEM);
+  assert.equal(terapkanProyek([{ id: "a", nama: "A", cek: {} }], [])[0].cek, undefined);
+  assert.equal(terapkanTerpadu([{ id: "a", nama: "A", cek: {} }], [])[0].cek, undefined);
+});

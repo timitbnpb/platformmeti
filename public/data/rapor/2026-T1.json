@@ -3,7 +3,7 @@
  "periode": "2026-T1",
  "mulai": "2026-01-01",
  "akhir": "2026-03-31",
- "dibekukan": "2026-12-25",
+ "dibekukan": "2026-12-29",
  "berjalan": false,
  "sebelumnya": "2025-T4",
  "ambang": {
@@ -142,7 +142,7 @@
   {
    "kode": "pengadaan",
    "angka": {
-    "nilai": 3,
+    "nilai": 5,
     "satuan": "tahap",
     "label": "2026-T1",
     "sumber": {
@@ -151,22 +151,34 @@
      "tanggal": "2026-11-08"
     }
    },
-   "arah": "tetap",
+   "arah": "naik",
    "alasan": null,
    "banding": {
     "sebelum": 2,
     "label_sebelum": "2025-T4",
-    "sekarang": 3,
+    "sekarang": 5,
     "label_sekarang": "2026-T1"
    },
    "seri": null,
-   "jumlah_peristiwa": 3,
+   "jumlah_peristiwa": 5,
    "peristiwa": [
     {
      "tanggal": "2026-01-19",
      "judul": "PLTS Tobelo 10 MW dengan baterai 8,4 MWh: PJBL 20 tahun diteken; nilai proyek sekitar US$25 juta dan target operasi komersial triwulan I 2027.",
      "url": "https://investasi.kontan.co.id/news/kencana-energi-lestari-keen-teken-kontrak-dengan-pln-untuk-proyek-plts-tobelo",
      "sumber": "Kontan"
+    },
+    {
+     "tanggal": "2026-01-12",
+     "judul": "Lelang PSPE panas bumi Cisurupan Kertasari: Diumumkan Ditjen EBTKE sebagai calon pelaksana survei dan eksplorasi, wajib menempatkan komitmen eksplorasi.",
+     "url": "https://www.ruangenergi.com/esdm-ultimatum-pemenang-lelang-panas-bumi-setor-jaminan-atau-gugur-ini-rinciannya/",
+     "sumber": "Ruang Energi"
+    },
+    {
+     "tanggal": "2026-01-12",
+     "judul": "Lelang PSPE panas bumi Kadidia: Diumumkan Ditjen EBTKE sebagai pelaksana survei dan eksplorasi di Kabupaten Sigi.",
+     "url": "https://www.ruangenergi.com/esdm-ultimatum-pemenang-lelang-panas-bumi-setor-jaminan-atau-gugur-ini-rinciannya/",
+     "sumber": "Ruang Energi"
     },
     {
      "tanggal": "2026-01-08",

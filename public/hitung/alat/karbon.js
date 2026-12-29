@@ -22,7 +22,7 @@ export const alat = {
     { id: "periode", tahap: "rancangan", jenis: "angka", satuan: "tahun", min: 1, maks: 21, ringkas: true, asal: hipotesis(10) },
     { id: "verifikasi", tahap: "rancangan", jenis: "angka", satuan: "tahun", min: 1, maks: 5, tampil: kredit, asal: asumsi("karbon_periode_verifikasi") },
     { id: "buffer", tahap: "rancangan", jenis: "persen", min: 0, maks: 40, tampil: kredit, asal: asumsi("karbon_buffer") },
-    { id: "dokumen", tahap: "biaya", jenis: "angka", satuan: "USD", min: 0, maks: 500000, tampil: kredit, asal: hipotesis(20000) },
+    { id: "dokumen", tahap: "biaya", jenis: "angka", satuan: "USD", min: 0, maks: 500000, tampil: kredit, asal: asumsi("karbon_biaya_dokumen") },
     { id: "tinjau", tahap: "biaya", jenis: "angka", satuan: "USD", min: 0, maks: 50000, tampil: kredit, asal: asumsi("karbon_biaya_tinjau_awal") },
     { id: "registrasi", tahap: "biaya", jenis: "angka", satuan: "USD", min: 0, maks: 50000, tampil: kredit, asal: asumsi("karbon_biaya_registrasi") },
     { id: "akun", tahap: "biaya", jenis: "angka", satuan: "USD", min: 0, maks: 20000, tampil: kredit, asal: asumsi("karbon_biaya_akun") },

@@ -1,6 +1,5 @@
 /* Alat investor: B04, B05, B07, B11. */
 import { barisPatokan, hargaPatokan, lcoeCepat, spklu, karbonBersih } from "../inti/alat_rumus.js";
-import { alat as KARBON } from "../hitung/alat/karbon.js";
 import { keRpKwh } from "../inti/kelayakan_rumus.js";
 import { hitungHindar } from "../inti/karbon_rumus.js";
 import { faktorF } from "../lelang_hitung.js";
@@ -80,7 +79,7 @@ export const ALAT_INVESTOR = [
         { k: "mw", nilai: 10, sat: "mw" }, { k: "fk", nilai: A.fk_plts.nilai, sat: "persen", maks: 100, asal: A.fk_plts }, grid(D),
         { k: "harga", nilai: b.harga_rata, sat: "rp_t", asal: { sumber: "IDXCarbon, " + b.periode, tahun: b.periode.slice(0, 4), url: b.url } },
         { k: "umur", nilai: A.umur_kredit.nilai, sat: "tahun", maks: 100, asal: A.umur_kredit },
-        { k: "dokumen", nilai: KARBON.isian.find((i) => i.id === "dokumen").asal().nilai, sat: "usd", asal: { hipotesis: true, tahun: D.hitung_asumsi.dibangun_pada.slice(0, 4) } },
+        { k: "dokumen", ...asalHitung(D, "karbon_biaya_dokumen"), sat: "usd" },
         { k: "verifikator", ...asalHitung(D, "karbon_biaya_verifikator"), sat: "usd" },
       ];
     },

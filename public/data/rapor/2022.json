@@ -1,7 +1,7 @@
 {
  "jenis": "tahunan",
  "periode": "2022",
- "dibekukan": "2026-12-25",
+ "dibekukan": "2026-12-29",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
@@ -23,12 +23,12 @@
    20
   ],
   "tender": [
-   0,
+   1,
    0
   ],
   "mw_baru": [
    223.9,
-   421.4
+   433.4
   ]
  },
  "kapasitas_baru": [
@@ -89,7 +89,15 @@
   }
  ],
  "berita": [],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_bali_barat_2019",
+   "judul": "PLTS Bali Barat",
+   "tahap": "ppa",
+   "tanggal": "2022-03-24",
+   "mw": 25
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,
@@ -326,10 +334,26 @@
   },
   "terbuka": {
    "total": 548,
-   "dengan_nilai": 67,
+   "dengan_nilai": 97,
    "dengan_ppa": 0,
    "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
    "baris": [
+    {
+     "id": "gem_hydropower_L100000602132",
+     "nama": "PLTA Mentarang",
+     "nilai": 2600000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": 1375
+    },
+    {
+     "id": "pj_0362",
+     "nama": "PLTS Terapung Batam",
+     "nilai": 2000000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": 2200
+    },
     {
      "id": "wb_P115199",
      "nama": "Public Expenditure Support Facility (DPL-DDO)",
@@ -337,6 +361,30 @@
      "satuan": "USD",
      "jenis": "dilaporkan",
      "mw": null
+    },
+    {
+     "id": "pj_0066",
+     "nama": "PLTA Batang Toru",
+     "nilai": 1670000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": 510
+    },
+    {
+     "id": "gem_geothermal_L100000700157",
+     "nama": "PLTP Sarulla",
+     "nilai": 1600000000,
+     "satuan": "USD",
+     "jenis": "perkiraan",
+     "mw": 330
+    },
+    {
+     "id": "pj_0078",
+     "nama": "PLTA Kerinci Merangin",
+     "nilai": 903703300,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": 350
     },
     {
      "id": "wb_P172439",
@@ -353,6 +401,14 @@
      "satuan": "USD",
      "jenis": "dilaporkan",
      "mw": null
+    },
+    {
+     "id": "gem_geothermal_L100000700146",
+     "nama": "PLTP Rantau Dedap",
+     "nilai": 700000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": 91.2
     },
     {
      "id": "wb_P107163",
@@ -398,54 +454,6 @@
      "id": "wb_P154291",
      "nama": "Indonesia Energy Sector DPL",
      "nilai": 500000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "wb_P171353",
-     "nama": "Indonesia Energy Transition Development Policy Loan",
-     "nilai": 500000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "wb_P003916",
-     "nama": "Suralaya Thermal Power",
-     "nilai": 423600000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "pj_0043",
-     "nama": "Energi asal sampah Bandung (PSN nomor 154)",
-     "nilai": 400000000,
-     "satuan": "USD",
-     "jenis": "perkiraan",
-     "mw": 40.79
-    },
-    {
-     "id": "wb_P003979",
-     "nama": "Rural Electrification Project (02) (P003979)",
-     "nilai": 398000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "wb_P040524",
-     "nama": "Java Power Distribution Project",
-     "nilai": 395000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "wb_P004021",
-     "nama": "Second Power Transmission and Distribution Project",
-     "nilai": 373000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
      "mw": null

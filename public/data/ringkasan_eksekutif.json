@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-11-07",
+ "dibangun_pada": "2026-12-29",
  "angka": [
   {
    "kode": "kapasitas",
@@ -48,15 +48,15 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 61,
+   "nilai": 58,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 35,
-    "dasar": 261,
+    "terlambat": 32,
+    "dasar": 258,
     "total": 572,
-    "beroperasi": 153
+    "beroperasi": 156
    },
    "sumber": {
     "judul": "Proyek terlacak (572); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
@@ -68,7 +68,7 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 23,
+   "nilai": 17,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
@@ -189,9 +189,9 @@
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 35,
-    "dari": 261,
-    "persen": 13,
+    "lambat": 32,
+    "dari": 258,
+    "persen": 12,
     "tahun": 2026
    }
   },

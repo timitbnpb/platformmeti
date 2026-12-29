@@ -33,3 +33,12 @@ test("lonceng dimuat malas: kepala.js hanya lewat import() dan tambahannya di ba
   const tambahan = kepala.split("\n").filter((l) => /lonceng|lc\.judul|lcN/i.test(l)).join("\n");
   assert.ok(gzipSync(tambahan).length < 2048);
 });
+
+test("catatCari: kata yang baru saja dicatat (kotak global lalu /cari?q=) tidak dikirim dua kali", async () => {
+  const kirim = [], simpan = new Map();
+  Object.defineProperty(globalThis, "navigator", { value: { sendBeacon: (u) => kirim.push(u) }, configurable: true });
+  globalThis.window = {}; globalThis.sessionStorage = { getItem: (k) => simpan.get(k) ?? null, setItem: (k, v) => simpan.set(k, v) };
+  const { catatCari } = await import("../public/inti/statistik.js");
+  for (const q of ["Surya Atap", "surya  atap ", "panas bumi", "surya atap"]) catatCari(q);
+  assert.equal(kirim.length, 3);
+});

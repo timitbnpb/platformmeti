@@ -66,7 +66,7 @@ export function kartuJawab(d) {
   let isi;
   if (d.status === "jawab" && d.klaim?.length) {
     const rujuk = [...new Set(d.klaim.map((k) => k.n))].filter((n) => pot.has(n));
-    isi = `${labelMesin}<div class="tny-jawab">${d.klaim.map((k) => `<p class="tny-klaim">${esc(k.pernyataan)} ${pot.has(k.n) ? tautanHtml(pot.get(k.n).url, esc(k.n), "tny-sit") : ""}</p>`).join("")}</div>
+    isi = `${labelMesin}<div class="tny-jawab">${d.klaim.map((k) => `<p class="tny-klaim">${esc(k.pernyataan)} ${pot.has(k.n) ? tautanHtml(pot.get(k.n).url, esc(k.n), "tny-sit") : ""}${k.terjemahan ? `<br><small class="jm-bantu">${esc(t("tny.terjemahan"))}: ${esc(k.terjemahan)}</small>` : ""}</p>`).join("")}</div>
       <h4 class="tny-h">${ikon("tautan", 16)}<span>${esc(t("tny.sumber"))}</span></h4>
       <ol class="tny-daftar">${rujuk.map((n) => { const q = d.klaim.find((k) => k.n === n)?.teks; return butirSumber(pot.get(n), kalimat.has(q) ? null : q); }).join("")}</ol>`;
   } else if (d.status === "potongan" && d.potongan?.length) {

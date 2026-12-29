@@ -3,13 +3,12 @@
    Masukan tak sah (kosong, negatif, bukan angka) menghasilkan null, tidak pernah 0 karangan. */
 import { lcoe, keRpKwh, dayaMikrohidro, fkBayu, anginHub, ALFA_GESER, JAM_TAHUN } from "./kelayakan_rumus.js";
 import { npv, irr, balikModal, anuitas } from "./model_keuangan_rumus.js";
+import { kwpPanel } from "./panel.js";
 
 const ada = (...x) => x.every((v) => typeof v === "number" && Number.isFinite(v) && v >= 0);
 const lebih0 = (...x) => ada(...x) && x.every((v) => v > 0);
 
-/** Ukuran panel untuk satu kebutuhan harian. PVOUT sudah memuat rugi inverter, kabel, dan debu, jadi eff hanya rugi di luar itu
-    (baterai dan pengendali), pecahan. Dipakai B03, B09, C11, dan dedieselisasi. */
-export const kwpPanel = (kwhHari, pvout, eff) => kwhHari / ((pvout / 365) * eff);
+export { kwpPanel };
 
 /** PLTS + baterai di luar jaringan. effSistem (rugi baterai dan pengendali) dan effBaterai pecahan; dod pecahan; pvout kWh/kWp/tahun. */
 export function offGrid({ kwhHari, pvout, hari, dod, effSistem, effBaterai }) {

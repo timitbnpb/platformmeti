@@ -23,7 +23,7 @@
    "judul": "Global Coal Plant Tracker (unit berkolom captive), via data PLTU METI",
    "penerbit": "Global Energy Monitor",
    "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/",
-   "lisensi": "CC BY 4.0",
+   "lisensi": "CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)",
    "tingkat_bukti": "via-pihak-ketiga"
   },
   {
@@ -39,7 +39,7 @@
    "judul": "GEM Solar/Hydropower/Wind Tracker (proyek EBT dalam radius zona), public/data/gem_pembangkit.json",
    "penerbit": "Global Energy Monitor",
    "url": "https://globalenergymonitor.org/",
-   "lisensi": "CC BY 4.0",
+   "lisensi": "CC BY 4.0, sebagian rekaman CC BY-NC 4.0 (perlu izin)",
    "tingkat_bukti": "via-pihak-ketiga"
   },
   {

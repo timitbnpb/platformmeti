@@ -1,8 +1,8 @@
 /* Rumus murni radar kabupaten dan dedieselisasi (tanpa DOM): dipakai pipa (scripts/pipa/*.mjs), halaman /radar, dan uji.
    Semua bobot dan asumsi di sini adalah HIPOTESIS terbuka, bukan prakiraan pasar. */
 import { KURS_USD_IDR } from "./inti/kurs.js";
-import { kwpPanel } from "./inti/alat_rumus.js";
-import { tautanHitung } from "./cek_lokasi_hitung.js";
+import { kwpPanel } from "./inti/panel.js";
+import { tautanHitung } from "./cek_lokasi_taut.js";
 
 export const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi"];
 export const BOBOT_SEMUA = { pvout: 0.2, celah: 0.2, bpp: 0.2, harga: 0.1, akses: 0.1, pasar: 0.1, amdal: 0.05, perda: 0.05 };

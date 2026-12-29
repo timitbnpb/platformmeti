@@ -84,9 +84,13 @@ export async function eventUsulUbah(env, akun, id, d) {
           .bind(...kolom.map((k) => n[k]), n.kuota, status, berubah ? 1 : 0, status, u.id, u.status, u.versi),
         jejak(env, akun, "ubah", "event_usul", u.id, status === u.status ? "event disunting" : "event disunting, " + status),
         // REKOMENDASI-150 57: jadwal atau tempat berubah = kabar ke pendaftar (WHERE changes() > 0 di jejak(), jadi mengikuti UPDATE).
-        ...(["tanggal", "akhir", "jam_mulai", "jam_selesai", "mode", "lokasi", "tautan"].some((k) => (n[k] ?? null) !== (u[k] ?? null)) ? [jejak(env, akun, "ubah", "acara_kabar", u.slug, "jadwal")] : []),
         env.DB.prepare("UPDATE event_atur SET kuota = ?, diubah = unixepoch() WHERE event_id = ? AND ? = 'tayang' AND changes() > 0").bind(n.kuota, u.slug, status),
         jejak(env, akun, "ubah", "event_atur", u.slug, "kuota dari pembuat event"),
+        // REKOMENDASI-150 57: jadwal atau tempat event yang PERNAH tayang (punya event_atur) berubah = ditandai; kabarnya dikirim saat admin
+        // menyetujui ulang (eventUsulPutus), supaya pendaftar tidak diarahkan ke event yang sedang tidak tampil.
+        ...(["tanggal", "akhir", "jam_mulai", "jam_selesai", "mode", "lokasi", "tautan"].some((k) => (n[k] ?? null) !== (u[k] ?? null)) ? [env.DB.prepare(
+          "INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?1, ?2, 'ubah', 'acara_tunda', ?3, '{\"ringkas\":\"jadwal\"}' WHERE EXISTS (SELECT 1 FROM event_atur WHERE event_id = ?3) AND EXISTS (SELECT 1 FROM event_usul WHERE id = ?4 AND versi = ?5)")
+          .bind(akun.id, akun.peran, u.slug, u.id, u.versi + 1)] : []),
       ]);
       return r.meta.changes ? { status, posterLama: u.poster !== n.poster ? u.poster : null } : { konflik: true };
     } catch (e) { throw terjemah(e); }
@@ -223,7 +227,11 @@ export async function eventUsulPutus(env, akun, id, { putusan, alasan, versi }, 
     if (putusan === "setuju") q.push(
       env.DB.prepare(`INSERT INTO event_atur (event_id, terbuka, kuota, kontak_nama, kontak_setuju, oleh) SELECT u.slug, 1, u.kuota, substr(COALESCE(u.organisasi_nama, a.nama), 1, 120), 1, ?1 FROM event_usul u JOIN akun a ON a.id = u.akun_id WHERE u.id = ?2 AND changes() > 0
         ON CONFLICT (event_id) DO UPDATE SET terbuka = 1, kuota = excluded.kuota, diubah = unixepoch()`).bind(akun.id, Number(id)),
-      jejak(env, akun, "ubah", "event_atur", u.slug, "pendaftaran dibuka saat event disetujui"));
+      jejak(env, akun, "ubah", "event_atur", u.slug, "pendaftaran dibuka saat event disetujui"),
+      // Persetujuan pertama sesudah jadwal berubah (hanya persetujuan barusan yang lebih baru dari penandanya).
+      env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?1, ?2, 'ubah', 'acara_kabar', ?3, '{"ringkas":"jadwal"}' WHERE changes() > 0
+        AND (SELECT COUNT(*) FROM jejak WHERE tabel = 'event_usul' AND baris_id = ?4 AND ke = '{"ringkas":"event setuju"}'
+          AND id > (SELECT MAX(id) FROM jejak WHERE tabel = 'acara_tunda' AND baris_id = ?3)) = 1`).bind(akun.id, akun.peran, u.slug, String(Number(id))));
     try { return { ubah: (await env.DB.batch(q))[0].meta.changes }; } catch (e) { throw terjemah(e); }
   });
 }

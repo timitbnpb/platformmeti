@@ -13,7 +13,7 @@ import { hipPil } from "/inti/bukti.js";
 import { unduhBlob, unduhPng, kabar } from "/inti/aksi_ex.js";
 import { batang, garis, kolom } from "/grafik.js";
 import { arus, tumpuk, donat, airTerjun } from "/hitung/grafik.js";
-import { TAHAP, ANGKA, buatD, nilaiAwal, jalankan, kepekaan, batasLayak, keAlamat, dariAlamat } from "/hitung/nalar.js";
+import { TAHAP, ANGKA, buatD, nilaiAwal, jalankan, kepekaan, batasLayak, keAlamat, dariAlamat, gabungProyek } from "/hitung/nalar.js";
 
 export const ambilJson = async (u) => { const r = await fetch(u, { credentials: "same-origin" }); if (!r.ok) throw new Error(u); return r.json(); };
 const cadang = (p, kosong) => p.catch(() => kosong);
@@ -53,10 +53,11 @@ export async function bukaAlat(wadah, id, query, { umum, ada, hidup }) {
   try { simpanan = JSON.parse(localStorage.getItem(kunciSimpan)) || {}; } catch {}
   const dariUrl = dariAlamat(alat, query);
   if (dariUrl.prov && !data.potensi_atlas.baris.some((p) => p.kode === dariUrl.prov)) delete dariUrl.prov;
-  /* proyek aktif menang atas simpanan alat, kalah dari alamat */
+  /* urutan menang: alamat, simpanan alat, lalu proyek aktif */
   const proyek = bacaProyek(), isiProyek = isiDariProyek(proyek, alat.isian.map((i) => ({ k: i.id, sat: i.satuan ?? i.jenis, angka: ANGKA.has(i.jenis) })));
-  const dariProyek = !Object.keys(dariUrl).length && Object.keys(isiProyek).length > 0;
-  let ubahan = Object.keys(dariUrl).length ? dariUrl : { ...simpanan.m, ...isiProyek };
+  const awal = Object.keys(dariUrl).length ? { ubahan: dariUrl, dariProyek: false } : gabungProyek(alat.isian, isiProyek, simpanan.m);
+  const dariProyek = awal.dariProyek;
+  let ubahan = awal.ubahan;
   let rinci = !!simpanan.rinci, tahap = TAHAP[0], m, info, h, peka = null, batas = [];
   const hitungUlang = () => {
     ({ m, info } = nilaiAwal(alat, D, ubahan));
@@ -272,7 +273,7 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
     nanti(() => { if (!hidup()) return; gambarTahap(); if (fokus) wadah.querySelector(`#hit-j-${t}`)?.focus({ preventScroll: false }); });
   };
 
-  const simpan = () => { try { localStorage.setItem(kunciSimpan, JSON.stringify({ m: ubahan, rinci })); return true; } catch { return false; } };
+  const simpan = () => { try { localStorage.setItem(kunciSimpan, JSON.stringify({ m: Object.fromEntries(Object.entries(ubahan).filter(([k, v]) => isiProyek[k] !== v)), rinci })); return true; } catch { return false; } };
   const alamat = () => `${location.origin}${location.pathname}#${id}?${keAlamat(ubahan)}`;
   const csv = () => {
     const baris = [[tt("csv.isian"), tt("kol.nilai")], ...alat.isian.filter((i) => !i.tampil || i.tampil(m)).map((i) => [tt("isian." + i.id), Array.isArray(m[i.id]) ? m[i.id].join(" ") : m[i.id]])];

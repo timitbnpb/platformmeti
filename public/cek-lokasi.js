@@ -15,7 +15,7 @@ import { pilTek } from "/inti/ikon_tek.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { batang } from "/grafik.js";
 import { jarakKm, jarakGarisKm, fiturMemuat, dalamGeometri, terdekat, terdekatN, dalamKotak, titikSah } from "/inti/geo_titik.js";
-import { BOBOT, LAHAN, TEKNOLOGI, skorSumberTek, skorLokasi, indeksBahaya, kelasBahaya, kelasSkor, kmSambung, tautanHitung } from "/cek_lokasi_hitung.js";
+import { BOBOT, LAHAN, TEKNOLOGI, skorSumberTek, skorLokasi, indeksBahaya, kelasBahaya, kelasSkor, kmSambung, tautanHitung, titikAwal } from "/cek_lokasi_hitung.js";
 import { bacaProyek } from "/inti/proyek_saya.js";
 import { hitungInterkoneksi } from "/inti/interkoneksi_rumus.js";
 
@@ -414,9 +414,8 @@ function bukaPeta() {
 bukaPeta();
 {
   const q = new URLSearchParams(location.search), py = bacaProyek();
-  const p = q.has("lat") && q.has("lng") ? titikSah(q.get("lat"), q.get("lng")) : py?.lat != null && py?.lng != null ? titikSah(py.lat, py.lng) : null;
   /* ?prov= tanpa koordinat (tautan dari /potensi): titik ibu kota provinsi, sama dengan titik atlas */
-  const ibu = !p && ATLAS_PROV.get(q.get("prov"));
+  const { p, ibu } = titikAwal(q, py, ATLAS_PROV);
   if (p) setTitik(p.lat, p.lng);
   else if (ibu) { S.dariProv = ibu.provinsi; setTitik(ibu.titik.lat, ibu.titik.lng, { geser: true }); }
 }

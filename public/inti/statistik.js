@@ -8,7 +8,13 @@ let sudah = false;
 /* Halaman dibuka menumpang beacon sesi pertama (pantauSesi): satu permintaan dan satu tulisan laju lebih sedikit (REKOMENDASI-150 89). */
 let hal = null;
 export function catatHalaman() { if (sudah) return; sudah = true; if (!location.pathname.startsWith("/admin")) hal = location.pathname.slice(0, 120); }
-export const catatCari = (q, kosong) => { const k = String(q || "").trim().toLowerCase().replace(/\s+/g, " "); if (k.length >= 3) kirim("cari", k.slice(0, 80), kosong && { kosong: 1 }); };
+// Kata terakhir diingat per tab: "lihat semua" dari kotak global membuka /cari?q= dengan kata yang sama, dan tidak dihitung dua kali.
+export const catatCari = (q, kosong) => {
+  const k = String(q || "").trim().toLowerCase().replace(/\s+/g, " ").slice(0, 80);
+  if (k.length < 3) return;
+  try { if (sessionStorage.getItem("jm-cari-catat") === k) return; sessionStorage.setItem("jm-cari-catat", k); } catch (e) { /* penyimpanan dilarang: tetap dicatat */ }
+  kirim("cari", k, kosong && { kosong: 1 });
+};
 
 /* Kunjungan per sesi tab untuk tab Trafik /admin: tampilan, waktu aktif, dan tanda alat otomatis. Tanpa akun, tanpa isi layar, tanpa rekaman. */
 const JEDA = 5, DIAM = 30e3, KIRIM = 60;

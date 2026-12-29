@@ -2128,14 +2128,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 1031,
-     "wkp": "Jaboi, Seulawah Agam, Geureudong",
      "nama": "Geureudong",
      "jenis": "PSPE",
      "pemegang": "PT Hitay Bumi Energy",
      "status": "Rencana Pengembangan: 50 MW (SK PSPE 6 Agustus 2018 kepada PT Hitay Bumi Energy)",
      "rencana_mw": 50,
      "bukti": "resmi",
-     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi"
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Jaboi, Seulawah Agam, Geureudong"
     },
     {
      "provinsi": "Sumatera Utara",
@@ -2211,14 +2211,14 @@
      "operasi_mw": 146,
      "terpasang_mw": 213,
      "potensi_mw": 1450,
-     "wkp": "Lumut Balai - Margabayur, Rantau Dedap, Tanjung Sakti",
      "nama": "Tanjung Sakti",
      "jenis": "PSPE",
      "pemegang": "PT Hitay Tanjung Sakti Energy",
      "status": "Rencana Pengembangan: 20 MW (SK PSPE 21 Juni 2018 kepada Hitay Tanjung Sakti Energy)",
      "rencana_mw": 20,
      "bukti": "resmi",
-     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi"
+     "url_sumber": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+     "wkp": "Lumut Balai - Margabayur, Rantau Dedap, Tanjung Sakti"
     },
     {
      "provinsi": "Bengkulu",

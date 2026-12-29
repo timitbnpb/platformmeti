@@ -28,7 +28,7 @@ export function hitung(m, D) {
   const pendapatan = tahun.map((t, i) => jual[i] * harga0 * (1 + m.naik / 100) ** (t - 1));
 
   const baris = kredit
-    ? [{ id: "dokumen", nilai: m.dokumen * kurs }, { id: "tinjau", nilai: m.tinjau * kurs, asumsi: "karbon_biaya_tinjau_awal" }, { id: "registrasi", nilai: m.registrasi * kurs, asumsi: "karbon_biaya_registrasi" }]
+    ? [{ id: "dokumen", nilai: m.dokumen * kurs, asumsi: "karbon_biaya_dokumen" }, { id: "tinjau", nilai: m.tinjau * kurs, asumsi: "karbon_biaya_tinjau_awal" }, { id: "registrasi", nilai: m.registrasi * kurs, asumsi: "karbon_biaya_registrasi" }]
     : [{ id: "rec_daftar", nilai: m.rec_daftar * kurs }];
   const capex = baris.reduce((s, b) => s + b.nilai, 0);
   const akun = tahun.map(() => (kredit ? m.akun * kurs : 0));

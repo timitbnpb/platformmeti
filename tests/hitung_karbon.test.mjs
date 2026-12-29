@@ -9,7 +9,7 @@ const a = (nilai) => ({ nilai, rendah: nilai, tinggi: nilai, tingkat_bukti: "hip
 const D = buatD({ potensi_atlas: { baris: [] } }, { sumber: [], asumsi: Object.fromEntries(Object.entries({
   plts_degradasi: 0, faktor_emisi_grid_jawa_bali: 1, karbon_periode_verifikasi: 2, karbon_buffer: 0, karbon_biaya_tinjau_awal: 1000,
   karbon_biaya_registrasi: 2000, karbon_biaya_akun: 1000, karbon_biaya_verifikator: 10000, karbon_biaya_kinerja: 2000,
-  karbon_biaya_terbit: 0.25, harga_karbon_idx: 80000, rec_harga: 35000, kurs_rp_usd: 16000, pajak_badan: 0, diskonto: 0,
+  karbon_biaya_terbit: 0.25, karbon_biaya_dokumen: 20000, harga_karbon_idx: 80000, rec_harga: 35000, kurs_rp_usd: 16000, pajak_badan: 0, diskonto: 0,
   pltd_sfc: 0.28, faktor_emisi_solar: 2.7, pajak_karbon_min: 30,
 }).map(([k, v]) => [k, a(v)])) });
 const awal = (ubah) => nilaiAwal(alat, D, { periode: 4, dokumen: 7000, ...ubah }).m;

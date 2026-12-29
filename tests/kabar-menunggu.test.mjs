@@ -51,6 +51,14 @@ test("50: tiap antrean baru menaikkan angka lonceng admin; bukan admin tidak men
   }
   for (const k of ["anggota", "pengurus", "kurator", "wilayah"]) assert.ok(!(await lonceng(P[k])).some((x) => Object.keys(antrean).includes(x.jenis)), k);
   assert.equal((await satu(P.admin, "bukti_iuran")).tautan, "/admin?tab=iuran");
+  // Antrean bukti tagihan: waktu = kirim bukti (jejak), bukan id tagihan; bukti baru pada tagihan lama mengubah kunci.
+  const t = (await q("SELECT id FROM iuran_tagihan WHERE nomor = 'TG-UJI-1'").first()).id;
+  const unggah = (kapan) => isi("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, kapan) VALUES (?, 'anggota', 'ubah', 'iuran_tagihan', ?, ?)", lain.id, String(t), kapan);
+  await unggah(1900000000);
+  const lama = await satu(P.admin, "tagihan_bukti");
+  assert.equal(lama.waktu, 1900000000);
+  await unggah(1900000100);
+  assert.notEqual((await satu(P.admin, "tagihan_bukti")).kunci, lama.kunci);
 });
 
 test("51: putusan sampai ke pengaju saja, alasan penolakan hanya ke orangnya", async () => {

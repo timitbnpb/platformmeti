@@ -183,6 +183,31 @@ test("poster: hanya gambar tanpa metadata; jejak hanya memakai aksi yang dikenal
   assert.ok((await q("SELECT COUNT(*) AS n FROM jejak WHERE tabel IN ('event_usul','event_undang')").first()).n > 20);
 });
 
+test("kabar 'acara berubah' baru sampai ke pendaftar sesudah event disetujui ulang", async () => {
+  const { id, slug } = await tayang(A);
+  await j(B, "POST", `/api/event/${slug}/daftar`, { jumlah: 1 });
+  const kabar = async () => (await j(B, "GET", "/api/pemberitahuan")).json.butir.filter((x) => x.jenis === "acara_ubah").map((x) => x.tautan);
+  assert.equal((await j(A, "PUT", `/api/event-usul/${id}`, { ...ISI, lokasi: "Bandung, Gedung Uji" })).json.status, "menunggu");
+  assert.deepEqual(await kabar(), [], "belum ditinjau");
+  assert.equal((await setuju(id)).status, 200);
+  assert.deepEqual(await kabar(), [`/kalender#acara-${slug}`]);
+  const tanda = async () => (await q("SELECT COUNT(*) AS n FROM jejak WHERE tabel = 'acara_kabar' AND baris_id = ?", slug).first()).n;
+  assert.equal((await j(A, "PUT", `/api/event-usul/${id}`, { ...ISI, lokasi: "Bandung, Gedung Uji", judul: "Judul lain" })).json.status, "menunggu");
+  assert.equal((await setuju(id)).status, 200);
+  assert.equal(await tanda(), 1, "judul saja: tidak ada kabar baru");
+});
+
+test("acara anggota yang ditutup pembuatnya masuk antrean lonceng admin sampai disahkan", async () => {
+  const { slug } = await tayang(A);
+  const antre = async () => (await j(P.admin, "GET", "/api/pemberitahuan")).json.butir.find((x) => x.jenis === "event_tutup");
+  assert.equal(await antre(), undefined);
+  await q("INSERT INTO event_tutup (event_id, oleh) VALUES (?, ?)", slug, A.id).run();
+  const b = await antre();
+  assert.deepEqual([b.jumlah, b.tautan, b.waktu > 1e9], [1, "/admin?tab=event", true]);
+  await q("UPDATE event_tutup SET oleh = ? WHERE event_id = ?", P.admin.id, slug).run();
+  assert.equal(await antre(), undefined);
+});
+
 test("tabel belum ada: 503 di rute baru, /api/event tetap jalan", async () => {
   await q("DROP TABLE event_undang").run(); await q("DROP TABLE event_usul").run();
   for (const u of ["", "/tayang", "/undangan", "/1/peserta"]) { const r = await j(A, "GET", U + u); assert.deepEqual([r.status, r.json.galat?.kode ?? r.json.kode ?? r.json.galat], [503, "fitur_belum_aktif"], u); }

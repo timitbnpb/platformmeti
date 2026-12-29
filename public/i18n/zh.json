@@ -33325,7 +33325,9 @@
  "pf.unduh_data": "下载我的数据",
  "lel.harga_belum": "价格尚未公布",
  "lel.dicek": "本轮招标的最新消息已于{tgl}核查。",
- "ph.cek": "{tgl}核查：自{sejak}以来无新消息",
- "pt2.s.cek": "{tgl}核查：自{sejak}以来无新消息",
- "sur.p.permintaan": "各地区实际装机量尚未公布。数据申请函已于{tgl}起草，尚未发出。"
+ "ph.cek": "{tgl}核查：未发现{sejak}以来的新消息（检索仅限于已记录的来源）",
+ "pt2.s.cek": "{tgl}核查：未发现{sejak}以来的新消息（检索仅限于已记录的来源）",
+ "sur.p.permintaan": "各地区实际装机量尚未公布。数据申请函已于{tgl}起草，尚未发出。",
+ "lc.j.event_tutup": "活动证书待审批",
+ "tny.terjemahan": "机器翻译，未经核实"
 }

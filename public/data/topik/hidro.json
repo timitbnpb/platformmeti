@@ -1890,7 +1890,7 @@
      "u": "/wilayah?prov=18",
      "proyek": 4,
      "mw": 177,
-     "operasi_mw": 147,
+     "operasi_mw": 149,
      "terpasang_mw": 209,
      "potensi_mw": null,
      "potensi2_mw": 352
@@ -1945,7 +1945,7 @@
      "u": "/wilayah?prov=33",
      "proyek": 9,
      "mw": 410,
-     "operasi_mw": 181,
+     "operasi_mw": 191,
      "terpasang_mw": 373,
      "potensi_mw": 813,
      "potensi2_mw": 1044
@@ -2086,8 +2086,8 @@
      "prov": "Sulawesi Tengah",
      "kode": "72",
      "u": "/wilayah?prov=72",
-     "proyek": 13,
-     "mw": 1222,
+     "proyek": 12,
+     "mw": 1182,
      "operasi_mw": 410,
      "terpasang_mw": 645,
      "potensi_mw": null,
@@ -2760,7 +2760,7 @@
      "relevansi": "pemilik proyek",
      "negara": "ID",
      "proyek": 93,
-     "mw": 2801
+     "mw": 2761
     },
     {
      "nama": "IGIS Asset Management",
@@ -4086,20 +4086,6 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTM Luwuk",
-     "id": "pj_0173",
-     "u": "/p/pj_0173",
-     "prov": "Sulawesi Tengah",
-     "kode": "72",
-     "mw": 40,
-     "status": "konstruksi",
-     "cod": 2025,
-     "pemilik": "PLN",
-     "id_organisasi": "su_ed074ff5",
-     "uo": "/o/su_ed074ff5",
-     "bukti": "resmi"
-    },
-    {
      "nama": "PLTA Hasang",
      "id": "gem_hydropower_L100001064159",
      "u": "/p/gem_hydropower_L100001064159",
@@ -4224,6 +4210,20 @@
      "id_organisasi": "p_5a2e7d0c63",
      "uo": "/o/p_5a2e7d0c63",
      "bukti": "media"
+    },
+    {
+     "nama": "PLTA Watunohu",
+     "id": "pj_0175",
+     "u": "/p/pj_0175",
+     "prov": "Sulawesi Tenggara",
+     "kode": "74",
+     "mw": 22,
+     "status": "rencana",
+     "cod": 2028,
+     "pemilik": "SH-PLN",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
     }
    ],
    "catatan": {

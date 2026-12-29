@@ -31,7 +31,7 @@ export function urutkanStatus(status = []) {
 /** Terapkan koreksi ke baris proyek.json (mengubah di tempat, aman dijalankan berulang). Baris gabung tetap ada supaya /p/<id> terbuka. */
 export function terapkanProyek(baris, koreksi) {
   const per = new Map(baris.map((p) => [p.id, p]));
-  for (const p of baris) { const asli = p.nama; p.nama = rapikanNama(p.nama); if (p.nama !== asli) p.nama_asal ??= asli; if (p.status) p.status = urutkanStatus(p.status); }
+  for (const p of baris) { const asli = p.nama; p.nama = rapikanNama(p.nama); delete p.cek; if (p.nama !== asli) p.nama_asal ??= asli; if (p.status) p.status = urutkanStatus(p.status); }
   for (const [i, k] of koreksi.entries()) {
     const p = per.get(k.id);
     if (!p) continue;
@@ -65,7 +65,7 @@ export function terapkanTerpadu(baris, koreksi) {
     a.id_kembar = [...new Set([...(a.id_kembar || []), b.id, ...(b.id_kembar || [])])];
   }
   const per = new Map(baris.map((r) => [r.id, r]));
-  for (const r of baris) r.nama = rapikanNama(r.nama);
+  for (const r of baris) { r.nama = rapikanNama(r.nama); delete r.cek; } // cek hanya dari koreksi: tanda yang dihapus harus ikut hilang
   for (const k of koreksi) {
     const r = per.get(k.id);
     if (!r || ['gabung_ke', 'beda', 'tambah', 'sumber', 'nilai_investasi'].includes(k.medan)) continue;

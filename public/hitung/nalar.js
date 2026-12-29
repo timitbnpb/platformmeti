@@ -127,6 +127,15 @@ export function batasLayak(alat, m, data, berkas, id) {
 /** Isian di alamat: hanya yang diubah pengguna. Larik bulanan dipisah koma. */
 export const keAlamat = (ubahan) => new URLSearchParams(Object.entries(ubahan).map(([k, v]) => [k, Array.isArray(v) ? v.join(",") : String(v)])).toString();
 
+/** Isian awal tanpa isian dari alamat: "Proyek saya" hanya mengisi yang belum disimpan pengguna, dan hanya bila di dalam rentang isian. */
+export function gabungProyek(isian, isiProyek, simpanan) {
+  const pakai = Object.fromEntries(Object.entries(isiProyek).filter(([k, v]) => {
+    const i = isian.find((x) => x.id === k);
+    return !(k in (simpanan ?? {})) && (!ANGKA.has(i?.jenis) || (v >= (i.min ?? 0) && v <= (i.maks ?? Infinity)));
+  }));
+  return { ubahan: { ...pakai, ...simpanan }, dariProyek: Object.keys(pakai).length > 0 };
+}
+
 export function dariAlamat(alat, teks) {
   const q = new URLSearchParams(teks), out = {};
   for (const i of alat.isian) {

@@ -1,15 +1,19 @@
 /* Lonceng di kepala (hanya pengguna masuk). Dimuat malas oleh kepala.js sesudah halaman siap; tombolnya sudah ada di kepala supaya tidak ada geser.
    Panel = <dialog> modal: Esc bawaan, klik latar menutup, fokus kembali ke tombol; di HP jadi lembar bawah (lonceng.css).
    INP: buka, tandai dibaca, dan angka berubah seketika; ambil data menyusul lewat nanti(). */
-import { t, ada, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
+import { t, ada, angka, tanggal, tanggalDariUnix, jam, kamusMalas } from "/i18n.js";
 import { esc, api, ikon, nanti, galatHtml, kosongHtml, hantuHtml } from "/inti/umum.js";
 import { rapikanDibaca, belumDibaca, jumlahBelum, teksLencana } from "/inti/pesan_umum.js";
 
-const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", perkenalan_masuk: "sambung", minat_lowongan: "koper", mentor_minta: "orang", wil_pendaftaran: "orang", wil_acara: "tiket", wil_dokumen: "unduh", wil_lowongan: "koper", bukti_iuran: "kartu", tagihan_bukti: "kartu", klaim_kta: "kartu", lowongan: "koper", usul_acara: "tiket", minat_sponsor: "berlian", ajakan_mitra: "sambung", lapor_diskusi: "diskusi", minta_arsip: "salin",
+const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", perkenalan_masuk: "sambung", minat_lowongan: "koper", mentor_minta: "orang", wil_pendaftaran: "orang", wil_acara: "tiket", wil_dokumen: "unduh", wil_lowongan: "koper", bukti_iuran: "kartu", tagihan_bukti: "kartu", klaim_kta: "kartu", lowongan: "koper", usul_acara: "tiket", minat_sponsor: "berlian", ajakan_mitra: "sambung", lapor_diskusi: "diskusi", minta_arsip: "salin", event_tutup: "tiket",
   iuran_lunas: "kartu", iuran_ditolak: "peringatan", klaim_setuju: "kartu", klaim_ditolak: "peringatan", lowongan_terbit: "koper", lowongan_tolak: "koper", bayar_acara_setuju: "tiket", bayar_acara_tolak: "peringatan",
   disposisi: "surel", disposisi_tenggat: "jam", tugas_baru: "daftar", tugas_tenggat: "jam", wakil_tugas: "orang", wakil_tenggat: "jam", acara_ingat: "tiket", acara_batal: "peringatan", acara_ubah: "tiket", suara_buka: "centang", suara_tutup: "centang", naskah: "daftar", ikuti: "lonceng" };
 const ikonJenis = (j) => IKON[j] || (j.startsWith("surel_") || j.startsWith("gantisurel_") ? "surel" : j.startsWith("ajuan_") ? "centang" : j.startsWith("tulisan") ? "daftar" : "info");
 const nama = (j) => (ada("lc.j." + j) ? t("lc.j." + j) : t("lc.j.lain"));
+
+/* Nama kabar ada di kamus sendiri (malasHal di bangun.mjs): diambil hanya bila ada kabar atau panel dibuka. */
+let kamus;
+const teks = () => (kamus ??= kamusMalas("/inti/lonceng.js"));
 
 export function pasangLonceng(kepala, saya) {
   const tombol = kepala.querySelector("#lonceng");
@@ -48,6 +52,7 @@ export function pasangLonceng(kepala, saya) {
     try {
       butir = (await api("/api/pemberitahuan")).butir; galat = null;
       simpan(rapikanDibaca(butir, baca()));
+      if (butir.length) await teks();
     } catch (e) { galat = e.kode || "umum"; diambil = 0; }
     gambar();
   };
@@ -73,10 +78,10 @@ export function pasangLonceng(kepala, saya) {
   tombol.addEventListener("click", () => {
     if (!dlg) bangun();
     dibaca = baca(); // tab lain mungkin sudah menandai
-    gambar();
     tombol.setAttribute("aria-expanded", "true");
+    dlg.setAttribute("aria-label", t("lc.judul"));
     dlg.showModal();
-    nanti(muat);
+    teks().then(() => { gambar(); nanti(muat); });
   });
   document.addEventListener("jm:bahasa", () => nanti(gambar));
   muat();

@@ -41,7 +41,8 @@ const ANTRE = {
   perkenalan: (t) => antre("perkenalan", t, "perkenalan WHERE status IN ('baru','ditinjau','disetujui_target','diteruskan')", "MAX(diubah)"),
   naskah: (t) => antre("naskah", t, "naskah WHERE status = 'menunggu'", "MAX(diubah)"),
   bukti_iuran: (t) => antre("bukti_iuran", t, "iuran_bayar WHERE jalur = 'bukti' AND status = 'menunggu'", "MAX(dibuat)", true),
-  tagihan_bukti: (t) => antre("tagihan_bukti", t, "iuran_tagihan WHERE status = 'menunggu'", "MAX(id)", true),
+  tagihan_bukti: (t) => antre("tagihan_bukti", t, "iuran_tagihan i WHERE status = 'menunggu'",
+    "MAX((SELECT MAX(kapan) FROM jejak j WHERE j.tabel = 'iuran_tagihan' AND j.baris_id = CAST(i.id AS TEXT) AND j.aksi = 'ubah'))", true), // waktu kirim bukti
   klaim_kta: (t) => antre("klaim_kta", t, "kta WHERE status = 'tertunda' AND akun_id IS NOT NULL", "MAX(dibuat)", true),
   lowongan: (t) => antre("lowongan", t, "lowongan WHERE status = 'menunggu'", "MAX(dibuat)", true),
   usul_acara: (t) => antre("usul_acara", t, "event_usul WHERE status = 'menunggu'", "MAX(dikirim_pada)", true),
@@ -49,11 +50,13 @@ const ANTRE = {
   ajakan_mitra: (t) => antre("ajakan_mitra", t, "mitra_masuk WHERE status = 'baru'", "MAX(dibuat)", true),
   lapor_diskusi: (t) => antre("lapor_diskusi", t, "diskusi_lapor WHERE selesai = 0", "MAX(dibuat)", true, "COUNT(DISTINCT komentar_id)"),
   minta_arsip: (t) => antre("minta_arsip", t, "arsip_minta WHERE status = 'baru'", "MAX(dibuat)", true),
+  // Acara anggota yang ditutup pembuatnya: sertifikat tertahan sampai admin menutup lagi (syarat sama dengan DISAHKAN di event.js).
+  event_tutup: (t) => antre("event_tutup", t, "event_tutup c JOIN event_usul u ON u.slug = c.event_id AND u.akun_id = c.oleh AND u.status = 'tayang' JOIN akun k ON k.id = u.akun_id WHERE k.peran NOT IN ('admin','super')", "MAX(c.ditutup)", true),
 };
 // Tujuan per peran (null = tanpa halaman; /admin hanya admin dan super).
 const ADM_TUJU = { koreksi: "/admin?tab=koreksi", pendaftaran: "/admin?tab=persetujuan", bukti: "/admin?tab=persetujuan", portal: "/admin?tab=portal", surel: "/admin?tab=surel",
   gantisurel: "/admin?tab=akun", pesan: "/admin?tab=pesan", perkenalan: "/admin?tab=perkenalan", bukti_iuran: "/admin?tab=iuran", tagihan_bukti: "/admin?tab=iuran", klaim_kta: "/admin?tab=kta",
-  lowongan: "/kerja?status=menunggu", usul_acara: "/admin?tab=eventusul", minat_sponsor: "/admin?tab=sponsor", ajakan_mitra: "/admin?tab=mitra", lapor_diskusi: "/admin?tab=diskusi", minta_arsip: "/admin?tab=arsip" };
+  lowongan: "/kerja?status=menunggu", usul_acara: "/admin?tab=eventusul", minat_sponsor: "/admin?tab=sponsor", ajakan_mitra: "/admin?tab=mitra", lapor_diskusi: "/admin?tab=diskusi", minta_arsip: "/admin?tab=arsip", event_tutup: "/admin?tab=event" };
 const TUGAS_PERAN = { admin: ADM_TUJU, super: ADM_TUJU, pengurus: { pendaftaran: null, perkenalan: "/otorisasi#perkenalan", naskah: "/otorisasi#tunggu" }, kurator: { koreksi: "/otorisasi#koreksi" } };
 
 /* ---------- kabar pribadi ---------- */
