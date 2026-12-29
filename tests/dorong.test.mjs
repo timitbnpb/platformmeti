@@ -2,12 +2,12 @@
 // pemilih menjalankan uji yang terdampak dan jatuh ke PENUH bila ragu, rahasia ditolak, dan dorong.sh menolak keadaan yang berbahaya.
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {mkdtempSync, writeFileSync, mkdirSync, readFileSync} from "node:fs";
+import {existsSync, mkdtempSync, writeFileSync, mkdirSync, readFileSync, symlinkSync} from "node:fs";
 import {spawnSync, execFileSync} from "node:child_process";
 // hook pre-push menjalankan uji dengan GIT_DIR dan kawan-kawan menunjuk repo utama; repo mini di bawah harus memakai .git miliknya sendiri
 for (const k of Object.keys(process.env)) if (k.startsWith("GIT_")) delete process.env[k];
 import {tmpdir} from "node:os";
-import {join} from "node:path";
+import {dirname, join} from "node:path";
 import {pilih, gabung} from "../scripts/agents/uji-pilih.mjs";
 
 const e = (baca = [], x = {}) => ({baca, dir: [], pdir: [], daftar: false, git: false, gagal: 0, ...x});
@@ -118,4 +118,40 @@ test("pindai-rahasia: kunci di commit menolak push tanpa mencetak isinya", () =>
   const cwd = m.git("saya", "rev-parse", "--show-toplevel"), r = spawnSync("sh", [f, "origin/main"], {cwd, encoding: "utf8"});
   assert.equal(r.status, 1); assert.match(r.stdout, /d\.txt/); assert.ok(!r.stdout.includes(k));
   assert.equal(spawnSync("sh", [f, "HEAD"], {cwd}).status, 0);
+});
+
+/* hook sungguhan di repo mini: tanpa uji-pilih ia jatuh ke `npm run uji`, yang di sini hanya mencatat bahwa ia jalan */
+function berhook() {
+  const m = mini(), di = m.git("saya", "rev-parse", "--show-toplevel"), umum = join(di, ".git");
+  mkdirSync(join(di, ".githooks"));
+  for (const f of ["pre-push", "pindai-rahasia"]) writeFileSync(join(di, ".githooks", f), readFileSync(new URL(`../.githooks/${f}`, import.meta.url)), {mode: 0o755});
+  m.tulis("saya", "package.json", JSON.stringify({scripts: {uji: "echo '# pass 1'"}})); m.git("saya", "config", "core.hooksPath", ".githooks");
+  return {...m, di, umum, dorong: (x = {}) => { const r = spawnSync("git", ["push", "origin", "main"], {cwd: di, encoding: "utf8", timeout: 60e3, env: {...process.env, ...x}}); return {status: r.status, teks: r.stdout + r.stderr}; }};
+}
+const mati = () => { const r = spawnSync("sh", ["-c", "echo $$"], {encoding: "utf8"}); return r.stdout.trim(); };
+test("pre-push: uji jalan sebelum push, dan kunci milik proses yang sudah mati diambil alih tanpa menunggu", () => {
+  const m = berhook(), kunci = join(m.umum, "uji-push.kunci"); mkdirSync(kunci);
+  writeFileSync(join(kunci, "waktu"), String(Math.floor(Date.now() / 1000))); writeFileSync(join(kunci, "pid"), mati());
+  const r = m.dorong(); assert.equal(r.status, 0, r.teks); assert.match(r.teks, /# pass 1/); assert.doesNotMatch(r.teks, /menunggu giliran/);
+  assert.equal(m.git("saya", "rev-parse", "HEAD"), m.git("github", "rev-parse", "main")); assert.ok(!existsSync(kunci), "kunci dilepas sesudah selesai");
+});
+test("pre-push DITOLAK: uji gagal tidak pernah sampai ke GitHub", () => {
+  const m = berhook(), awal = m.git("github", "rev-parse", "main"); m.tulis("saya", "package.json", JSON.stringify({scripts: {uji: "echo 'not ok 1 - sengaja'; exit 1"}}));
+  const r = m.dorong(); assert.notEqual(r.status, 0); assert.match(r.teks, /not ok 1 - sengaja[\s\S]*Push dibatalkan: uji gagal/); assert.equal(m.git("github", "rev-parse", "main"), awal);
+});
+test("pre-push: hook yang berubah selagi push jalan tidak menggeser sisa skripnya", () => {
+  const m = berhook(), hook = join(m.di, ".githooks/pre-push"), sisip = "xx-bukan-perintah\n".repeat(400);
+  m.tulis("saya", "ubah.cjs", 'const f = process.env.HOOK, fs = require("fs"); fs.writeFileSync(f, process.env.SISIP + fs.readFileSync(f, "utf8"));');
+  m.tulis("saya", "package.json", JSON.stringify({scripts: {uji: "node ubah.cjs"}}));
+  const r = m.dorong({HOOK: hook, SISIP: sisip}); assert.equal(r.status, 0, r.teks); assert.doesNotMatch(r.teks, /not found|syntax error/);
+  assert.match(readFileSync(hook, "utf8"), /^xx-bukan-perintah/, "hook memang berubah di tengah push");
+});
+test("pre-push dari aplikasi tanpa node di PATH: dicari lewat shell pemakai; tidak ketemu = ditolak dengan pesan yang jelas", () => {
+  const m = berhook(), d = mkdtempSync(join(tmpdir(), "shell-")), awal = m.git("github", "rev-parse", "main"), hook = join(m.di, ".githooks/pre-push");
+  // hanya bagian pencari node yang diuji: PATH kosong, shell pemakai diganti skrip yang menjawab folder node (atau tidak menjawab)
+  const cari = readFileSync(hook, "utf8").split("\nsh \"$(dirname")[0].replace(/^\{$/m, "") + '\necho "ketemu $(command -v node)"\n', tail = execFileSync("sh", ["-c", "command -v tail"], {encoding: "utf8"}).trim();
+  mkdirSync(join(d, "bin")); symlinkSync(tail, join(d, "bin/tail")); writeFileSync(join(d, "ada"), `#!/bin/sh\necho pembuka .zshrc\necho ${dirname(process.execPath)}\n`, {mode: 0o755}); writeFileSync(join(d, "nihil"), "#!/bin/sh\nexit 1\n", {mode: 0o755});
+  const jalan = (sh) => spawnSync("/bin/sh", ["-c", cari], {cwd: m.di, encoding: "utf8", env: {PATH: join(d, "bin"), SHELL: join(d, sh)}});
+  const ya = jalan("ada"); assert.equal(ya.status, 0, ya.stderr); assert.match(ya.stdout, /^ketemu .*node/m);
+  const tidak = jalan("nihil"); assert.equal(tidak.status, 1); assert.match(tidak.stderr, /node tidak ditemukan/); assert.equal(m.git("github", "rev-parse", "main"), awal);
 });

@@ -7,7 +7,9 @@ import { buatAkun, buatSesi, semuaPeran, panggil } from "./fixture/gelombang4.mj
 import { jalankanPengingatAcara } from "../src/pengingat.js";
 
 const tgl = (n) => new Date(Date.now() + 7 * 3600e3 + n * 864e5).toISOString().slice(0, 10);
-const KALENDER = { baris: [{ slug: "forum-besok", judul: "Forum besok", jenis: "seminar", tanggal: tgl(1) }, { slug: "tenggat-besok", judul: "Tenggat", jenis: "tenggat", tanggal: tgl(1) }] };
+// Acara mulai 09.00 WIB dan H-1 berlaku 24 jam sebelumnya. Sebelum jam 9 pagi, acara dalam 24 jam ke depan jatuh hari ini, bukan besok (RANJAU-DEPLOY.md R-12).
+const BESOK = tgl(15 / 24);
+const KALENDER = { baris: [{ slug: "forum-besok", judul: "Forum besok", jenis: "seminar", tanggal: BESOK }, { slug: "tenggat-besok", judul: "Tenggat", jenis: "tenggat", tanggal: BESOK }] };
 let E, tutup, P, pembuat, lain, tamu;
 const q = (s, ...b) => E.DB.prepare(s).bind(...b);
 const semua = async (s, ...b) => (await q(s, ...b).all()).results;
@@ -15,7 +17,7 @@ const j = (o, m, u, badan) => panggil(E, o?.cookie ?? null, u, { metode: m, bada
 const orang = async () => { const a = await buatAkun(E); a.cookie = await buatSesi(E, a); return a; };
 let n = 0;
 async function eventAnggota(akun, isi = {}) {
-  const d = { slug: `u-uji-karangan-${++n}`, akun_id: akun.id, judul: "Bincang uji " + n, jenis: "seminar", tanggal: tgl(1), akhir: tgl(1), mode: "tatap_muka", lokasi: "Jakarta", uraian: "Uraian karangan acara.", terlihat: "akun", ...isi };
+  const d = { slug: `u-uji-karangan-${++n}`, akun_id: akun.id, judul: "Bincang uji " + n, jenis: "seminar", tanggal: BESOK, akhir: BESOK, mode: "tatap_muka", lokasi: "Jakarta", uraian: "Uraian karangan acara.", terlihat: "akun", ...isi };
   const { sampai, ...baris } = d, k = Object.keys(baris);
   await q(`INSERT INTO event_usul (${k.join(",")}) VALUES (${k.map(() => "?").join(",")})`, ...k.map((x) => baris[x])).run();
   for (const st of ["menunggu", "tayang"].slice(0, isi.sampai ?? 2)) await q("UPDATE event_usul SET status = ?, diputus_oleh = ?, diputus_pada = unixepoch() WHERE slug = ?", st, st === "tayang" ? P.admin.id : null, d.slug).run();

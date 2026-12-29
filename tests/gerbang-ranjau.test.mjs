@@ -1,7 +1,8 @@
 // Katalog ranjau deploy (docs/perencanaan/RANJAU-DEPLOY.md): tiap baris punya penjaga yang benar-benar ada, atau lubang yang beralasan.
-// Ditambah penjaga dua ranjau yang belum punya rumah: panjang baris _headers (R-13) dan letak gaya pindahan (R-16).
+// Ditambah penjaga dua ranjau yang belum punya rumah: panjang baris _headers (R-18) dan letak gaya pindahan (R-21).
 import test from "node:test";
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { accessSync, constants, existsSync, readFileSync, readdirSync } from "node:fs";
 
 const baca = (f) => readFileSync(f, "utf8");
@@ -31,7 +32,7 @@ export function periksaKatalog(teks, ada = existsSync) {
 
 test("tiap ranjau berpenjaga nyata atau berlubang yang beralasan", () => {
   const r = periksaKatalog(baca(DOK));
-  assert.ok(r.n >= 19, `hanya ${r.n} baris terbaca`);
+  assert.ok(r.n >= 26, `hanya ${r.n} baris terbaca`);
   assert.deepEqual(r.salah, []);
 });
 
@@ -45,13 +46,13 @@ test("pemeriksa katalog memang menolak", () => {
   assert.equal(s("| R-01 | a | b | c | belum ada penjaga (L-1) |\n| L-1 | x | sebab |"), 0);
 });
 
-test("R-13: tiap baris public/_headers di bawah batas 2.000 karakter Cloudflare", () => {
+test("R-18: tiap baris public/_headers di bawah batas 2.000 karakter Cloudflare", () => {
   assert.deepEqual(baca("public/_headers").split("\n").flatMap((b, i) => (b.length >= 2000 ? [`baris ${i + 1}: ${b.length}`] : [])), []);
 });
 
 const TANDA = "/* dipindah dari direktori.css";
 const pindahanDiBawah = (css) => css.includes(TANDA) && css.slice(0, css.indexOf(TANDA)).includes("{");
-test("R-16: gaya pindahan dari direktori.css berada di atas aturan modulnya", () => {
+test("R-21: gaya pindahan dari direktori.css berada di atas aturan modulnya", () => {
   assert.ok(pindahanDiBawah(`.a { width: 100vw }\n${TANDA} */\n.a { width: 100% }`), "pemeriksa harus menolak");
   const d = "public/direktori/", css = readdirSync(d).filter((f) => f.endsWith(".css"));
   assert.ok(css.some((f) => baca(d + f).includes(TANDA)));
@@ -69,4 +70,7 @@ test("R-01 dan R-02: perintah turunan utuh, dan dorong memasang hook", () => {
 
 test("R-02: hook punya izin jalan; tanpa itu git mengabaikannya diam-diam", { skip: process.platform === "win32" && "Windows tidak mengenal izin jalan" }, () => {
   for (const h of ["pre-push", "pindai-rahasia"]) assert.doesNotThrow(() => accessSync(`.githooks/${h}`, constants.X_OK), h);
+});
+test("R-02: klon ini memasang gerbang push", { skip: !existsSync(".git") && "bukan klon git" }, () => {
+  assert.equal(spawnSync("git", ["config", "core.hooksPath"], { encoding: "utf8" }).stdout.trim(), ".githooks", "gerbang push tidak jalan di klon ini. Jalankan: npm run prepare");
 });

@@ -29,53 +29,62 @@ Dari 267 putaran CI, 7 Nov sampai 29 Des 2026: 73 lulus, 179 gagal, 14 dibatalka
 
 | Sebab | Putaran |
 | --- | --- |
-| Data turunan belum dibangun ulang | 29 |
+| Data turunan belum dibangun ulang | 28 |
 | Gerbang gaya, teks, dan kelengkapan | 19 |
 | Uji peramban | 16 |
 | Uji lain | 8 |
 
-Sebagian besar bisa tertangkap gerbang 1. Gerbang itu ternyata tidak terpasang di komputer yang dipakai mendorong (R-02).
+Gerbang 1 menangkap semua sebab ini kecuali uji peramban, dalam hitungan menit di komputer sendiri. Sampai 29 Des 2026 gerbang itu tidak pernah jalan di Mac yang dipakai mendorong (R-02).
 
 ## 3. Katalog
+
+Gejala bertanda *risiko* belum pernah terjadi di repo ini. Asalnya pelajaran pangantara atau batas platform.
 
 ### 3.1 Sebelum dan saat push
 
 | Kode | Gejala | Sebenarnya | Tindakan | Dijaga oleh |
 | --- | --- | --- | --- | --- |
-| R-01 | `berkas terbit sama dengan keluaran skrip`, `potret segar`, `sinkron dengan skrip`, atau `basi` | Berkas sumber berubah, turunannya belum dibangun ulang. `pendanaan.json` dan `proyek_terpadu.json` dibaca belasan pembangun | `npm run turunan`, periksa selisihnya, commit bersama sumbernya. Berkas yang masih merah: jalankan skrip yang disebut ujinya | uji kesegaran tiap turunan, dipilih `scripts/agents/uji-pilih.mjs`; urutan: `scripts/mesin/turunan.sh` |
-| R-02 | Push selalu lolos tanpa satu baris pun dari `uji-pilih`, lalu CI merah | Dua sebab yang bertumpuk. `core.hooksPath` kosong, karena skrip `prepare` hanya jalan saat `npm install`. Lalu berkas hook tersimpan di git tanpa izin jalan, sehingga Mac dan Linux mengabaikannya (`hook was ignored because it's not set as executable`). Pemindai rahasia ikut tidak jalan | `npm run prepare`, lalu `git config core.hooksPath` harus menjawab `.githooks` dan push berikutnya mencetak baris `uji-pilih` | `scripts/agents/dorong.sh` memasangnya sendiri, `tests/gerbang-ranjau.test.mjs` menagih izin jalannya; `git push` langsung: L-1 |
-| R-03 | `[rejected] main -> main (fetch first)` | Sesi lain sudah mendorong lebih dulu | `npm run dorong`: commit GitHub digabung dulu | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
-| R-04 | `Push dibatalkan: ada yang mirip rahasia` | Kunci atau token ikut ter-commit. Repo ini publik | Hapus dari commit, simpan sebagai secret, **cabut kuncinya** | `.githooks/pindai-rahasia` |
-| R-05 | Layar baru menjawab 500 sesudah tayang, `no such column` | Kode tayang satu menit sesudah push, migrasi tidak ikut | Terapkan migrasi dulu: `docs/perencanaan/OPERASIONAL.md` bagian (d) | `scripts/agents/dorong.sh` menahan push |
+| R-01 | `berkas terbit sama dengan keluaran skrip`, `potret segar`, `sinkron dengan skrip`, atau `basi` | Berkas sumber berubah, turunannya belum dibangun ulang. `pendanaan.json` dan `proyek_terpadu.json` disebut di lebih dari 25 pembangun | `npm run turunan`, periksa selisihnya, commit bersama sumbernya. Masih merah: jalankan skrip yang disebut ujinya | uji kesegaran tiap turunan, dipilih `scripts/agents/uji-pilih.mjs`; urutan bangun: `scripts/mesin/turunan.sh` |
+| R-02 | Push selalu lolos tanpa satu baris pun dari `uji-pilih`, lalu CI merah | Dua sebab yang bertumpuk. `core.hooksPath` kosong, karena skrip `prepare` hanya jalan saat `npm install`. Lalu berkas hook tersimpan di git tanpa izin jalan, sehingga Mac dan Linux mengabaikannya (`hook was ignored because it's not set as executable`). Pemindai rahasia ikut tidak jalan | `npm run prepare`, lalu `git config core.hooksPath` harus menjawab `.githooks` dan push berikutnya mencetak baris `uji-pilih` | `scripts/agents/dorong.sh` memasangnya sendiri, `tests/gerbang-ranjau.test.mjs` menagih pemasangan dan izin jalannya; `git push` langsung: L-1 |
+| R-03 | `Push dibatalkan: node tidak ditemukan` dari GitHub Desktop, padahal di terminal ada | `node` pasangan sendiri hanya dikenal shell interaktif, dan aplikasi yang dibuka dari Finder tidak membaca `.zshrc` | Hook menanyakannya ke shell pemakai. Bila tetap tidak ketemu, dorong dari terminal | `.githooks/pre-push`, `tests/dorong.test.mjs` |
+| R-04 | `Uji push lain sedang jalan di repo ini, menunggu giliran`, padahal tidak ada push lain | Push sebelumnya dibunuh dan kuncinya tertinggal. Dulu ditunggu 30 menit | Tidak perlu apa-apa: kunci milik proses yang sudah mati langsung diambil alih | `.githooks/pre-push`, `tests/dorong.test.mjs` |
+| R-05 | *Risiko.* `line N: ...: command not found` dari hook yang kemarin baik | Hook disunting atau di-merge selagi push jalan. `sh` membaca berkas sambil menjalankannya, jadi sisa skripnya bergeser | Ulangi push. Isi hook dibungkus kurung kurawal supaya dibaca utuh dulu; jangan dilepas | `tests/dorong.test.mjs` |
+| R-06 | `[rejected] main -> main (fetch first)` | Sesi lain sudah mendorong lebih dulu | `npm run dorong`: commit GitHub digabung dulu | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
+| R-07 | `Recv failure: Connection reset by peer` atau `RPC failed` | Jaringan memutus sambungan | `npm run dorong` mencoba sekali lagi lewat HTTP/1.1. Uji yang sudah lolos tidak diulang | `scripts/agents/dorong.sh` |
+| R-08 | *Risiko.* `Push dibatalkan: ada yang mirip rahasia` | Kunci atau token ikut ter-commit. Repo ini publik | Hapus dari commit, simpan sebagai secret, **cabut kuncinya** | `.githooks/pindai-rahasia`, `tests/dorong.test.mjs` |
+| R-09 | *Risiko.* Layar baru menjawab 500 sesudah tayang, `no such column` | Kode tayang satu menit sesudah push, migrasi tidak ikut | Terapkan migrasi dulu: `docs/perencanaan/OPERASIONAL.md` bagian (d) | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
 
 ### 3.2 CI merah
 
 | Kode | Gejala | Sebenarnya | Tindakan | Dijaga oleh |
 | --- | --- | --- | --- | --- |
-| R-06 | `SR-002`, `SR-004`, `SR-005`, atau `SR-008 ... tidak lebih dari N` | Tombol, pil, warna, atau breakpoint baru dibuat di luar komponen inti | Pakai komponen di `public/inti/`. **Jangan naikkan N** | `tests/seragam.test.mjs` |
-| R-07 | `kamus dan teks halaman bebas nama berkas`, `gaya tulis di luar SISA` | Teks layar menyebut berkas internal atau melanggar GAYA-TULIS | Tulis ulang teksnya dalam tiga bahasa | `tests/gerbang-tulisan.test.mjs`, `tests/gerbang-teks-internal.test.mjs` |
-| R-08 | `S04: ... tidak ada rujukan Antara` | Data baru mengutip sumber yang dilarang | Cari sumber primer; kosongkan nilainya bila tidak ada | `tests/gerbang-sumber.test.mjs` |
-| R-09 | `[geser] isi halaman tidak meloncat saat dimuat` | Kartu baru disisipkan di atas isi yang sudah tampil | Sisipkan sesudah isi, atau pesan tingginya lebih dulu | `tests/e2e-browser/geser.spec.mjs` |
-| R-10 | `[ukuran]` atau `[anggaran]` melewati batas | Kamus penuh atau data besar ikut terunduh saat halaman dibuka | Impor saat dipakai, atau pecah datanya. **Jangan naikkan batas** | `tests/e2e-browser/ukuran.spec.mjs`, `tests/e2e-browser/anggaran.spec.mjs` |
-| R-11 | `[totp]` gagal acak, lulus saat diulang | Uji berat lain berjalan bersamaan sehingga kode 30 detik kedaluwarsa | Beri ketergantungan antarproyek; jangan menambah pengulangan | `tests/e2e-browser/playwright.config.mjs` |
-| R-12 | Putaran CI cabang menunggu lama tanpa mulai | Satu cabang satu putaran; putaran usang masih jalan | `gh run cancel <id>` untuk putaran usang milik sendiri | belum ada penjaga (L-2) |
+| R-10 | `SR-002`, `SR-004`, `SR-005`, atau `SR-008 ... tidak lebih dari N` | Tombol, pil, warna, atau breakpoint baru dibuat di luar komponen inti | Pakai komponen di `public/inti/`. **Jangan naikkan N** | `tests/seragam.test.mjs` |
+| R-11 | `kamus dan teks halaman bebas nama berkas`, `gaya tulis di luar SISA` | Teks layar menyebut berkas internal atau melanggar GAYA-TULIS | Tulis ulang teksnya dalam tiga bahasa | `tests/gerbang-tulisan.test.mjs`, `tests/gerbang-teks-internal.test.mjs` |
+| R-12 | Uji lulus di siang hari, merah antara tengah malam dan jam 9 pagi WIB | Uji menghitung "besok" dari jam sekarang, sedangkan aturannya menghitung mundur dari jam 09.00 WIB. Tanggal UTC dan WIB juga berbeda sampai jam 7 pagi | Turunkan tanggal uji dari batas aturannya, seperti `BESOK` di uji itu. Buktikan pada jam yang sama | `tests/acara-150.test.mjs`; uji lain: L-6 |
+| R-13 | `S04: ... tidak ada rujukan Antara` | Data baru mengutip sumber yang dilarang | Cari sumber primer; kosongkan nilainya bila tidak ada | `tests/gerbang-sumber.test.mjs` |
+| R-14 | `[geser] isi halaman tidak meloncat saat dimuat` | Kartu baru disisipkan di atas isi yang sudah tampil | Sisipkan sesudah isi, atau pesan tingginya lebih dulu | `tests/e2e-browser/geser.spec.mjs` |
+| R-15 | `[ukuran]` atau `[anggaran]` melewati batas | Kamus penuh atau data besar ikut terunduh saat halaman dibuka | Impor saat dipakai, atau pecah datanya. **Jangan naikkan batas** | `tests/e2e-browser/ukuran.spec.mjs`, `tests/e2e-browser/anggaran.spec.mjs` |
+| R-16 | `[totp]` gagal acak, lulus saat diulang | Uji berat lain berjalan bersamaan sehingga kode 30 detik kedaluwarsa | Beri ketergantungan antarproyek; jangan menambah pengulangan | `tests/e2e-browser/playwright.config.mjs` |
+| R-17 | Putaran CI cabang menunggu lama tanpa mulai | Satu cabang satu putaran; putaran usang masih jalan | `gh run cancel <id>` untuk putaran usang milik sendiri | belum ada penjaga (L-2) |
 
 ### 3.3 Workers Builds dan Cloudflare
 
 | Kode | Gejala | Sebenarnya | Tindakan | Dijaga oleh |
 | --- | --- | --- | --- | --- |
-| R-13 | Deploy ditolak sesudah `public/_headers` diubah | Satu baris `_headers` dibatasi 2.000 karakter; daftar CSP terlalu panjang (7 Nov 2026, `86e7eb1d`) | Pendekkan daftar sumber | `tests/gerbang-ranjau.test.mjs` |
-| R-14 | Check-run Workers Builds menunjukkan satu `failure` dan satu `success` untuk commit yang sama | Yang gagal adalah build saat commit itu didorong ke cabang; yang sukses build `main`. Build cabang selalu gagal dalam 30 detik dan tidak menyentuh situs | Baca yang waktunya sesudah push ke `main`, lalu pastikan id versi di `/api/status` berubah | belum ada penjaga (L-3) |
-| R-15 | `wrangler deploy` gagal menyebut index atau bucket | Binding di `wrangler.jsonc` menunjuk sumber daya yang belum dibuat | Pemilik membuat sumber dayanya dulu, baru kode didorong | belum ada penjaga (L-4) |
+| R-18 | Deploy ditolak sesudah `public/_headers` diubah | Satu baris `_headers` dibatasi 2.000 karakter; daftar CSP terlalu panjang (7 Nov 2026, `86e7eb1d`) | Pendekkan daftar sumber | `tests/gerbang-ranjau.test.mjs` |
+| R-19 | Check-run Workers Builds menunjukkan satu `failure` dan satu `success` untuk commit yang sama | Yang gagal adalah build saat commit itu didorong ke cabang; yang sukses build `main`. Semua build cabang yang diperiksa gagal dalam 30 detik, dan tidak menyentuh situs | Baca yang waktunya sesudah push ke `main`, lalu pastikan id versi di `/api/status` berubah | belum ada penjaga (L-3) |
+| R-20 | *Risiko.* `wrangler deploy` gagal menyebut index atau bucket | Binding di `wrangler.jsonc` menunjuk sumber daya yang belum dibuat | Pemilik membuat sumber dayanya dulu, baru kode didorong | belum ada penjaga (L-4) |
 
 ### 3.4 Semua hijau, situs tetap salah
 
 | Kode | Gejala | Sebenarnya | Tindakan | Dijaga oleh |
 | --- | --- | --- | --- | --- |
-| R-16 | Peta organisasi selebar 2 piksel di ponsel, tanpa galat (29 Des 2026) | Gaya yang dipindah dari `direktori.css` ditempel di akhir berkas modul, sehingga menimpa aturan modul | Gaya pindahan ditaruh di atas | `tests/gerbang-ranjau.test.mjs`, `tests/e2e-browser/alur.spec.mjs` |
-| R-17 | Centang atau isian hilang sesaat sesudah halaman terbuka | Skrip selesai dimuat lalu menggambar ulang isian | Baca keadaan yang sudah ada sebelum menggambar | `tests/centang.test.mjs`, `tests/formulir-sandi.test.mjs` |
-| R-18 | `uji:live` melaporkan galat keamanan `static.cloudflareinsights.com` | Beacon Cloudflare ditolak CSP. Situs tidak terganggu | Abaikan bila hanya itu yang gagal | belum ada penjaga (L-5) |
-| R-19 | Situs menjawab 5xx sesudah tayang | Rilis rusak | `npx wrangler rollback`; `npm run dorong` melakukannya sendiri sesudah tiga kali 5xx | `scripts/agents/dorong.sh` |
+| R-21 | Peta organisasi selebar 2 piksel di ponsel, tanpa galat (29 Des 2026) | Gaya yang dipindah dari `direktori.css` ditempel di akhir berkas modul, sehingga menimpa aturan modul | Gaya pindahan ditaruh di atas | `tests/gerbang-ranjau.test.mjs`, `tests/e2e-browser/alur.spec.mjs` |
+| R-22 | Centang atau isian hilang sesaat sesudah halaman terbuka | Skrip selesai dimuat lalu menggambar ulang isian | Baca keadaan yang sudah ada sebelum menggambar | `tests/centang.test.mjs`, `tests/formulir-sandi.test.mjs` |
+| R-23 | `uji:live` melaporkan galat keamanan `static.cloudflareinsights.com` | Beacon Cloudflare ditolak CSP. Situs tidak terganggu | Abaikan bila hanya itu yang gagal | belum ada penjaga (L-5) |
+| R-24 | *Risiko.* Situs menjawab 5xx sesudah tayang | Rilis rusak | `npx wrangler rollback`; `npm run dorong` melakukannya sendiri sesudah tiga kali 5xx | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
+| R-25 | *Risiko.* Alamat cadangan `workers.dev` tidak terbuka di sebagian ponsel, padahal deploy sukses | Ada operator seluler yang memblokir semua subdomain `workers.dev` | Bagikan alamat `metiires.or.id`, bukan `workers.dev` | belum ada penjaga (L-7) |
+| R-26 | CI hijau, tetapi halaman menampilkan data lama (30 Des 2026: 35 peraturan tahun 2025 di `regulasi.json` belum masuk kalender) | Pembangunnya tidak punya uji kesegaran, jadi R-01 tidak pernah menyala | Jalankan pembangunnya di folder yang punya semua masukannya, lalu tinjau baris yang **hilang**, bukan hanya yang baru. `potret_kalender.mjs` tanpa `data-panen/` menghapus 20 acara METI tanpa galat | belum ada penjaga (L-8) |
 
 ## 4. Aturan terkunci
 
@@ -101,12 +110,16 @@ Baris pertama harus `.githooks`. Kosong berarti R-02.
 
 | Kode | Lubang | Kenapa belum ditutup |
 | --- | --- | --- |
-| L-1 | `git push` langsung di klon yang belum pernah `npm install` tidak menjalankan hook | Git tidak menjalankan apa pun dari repo sebelum hook dipasang. Penahan sebenarnya: proteksi cabang `main` di GitHub, dan itu keputusan pemilik |
+| L-1 | `git push` langsung di klon yang belum pernah `npm install` tidak menjalankan hook | Git tidak menjalankan apa pun dari repo sebelum hook dipasang; ujinya baru menegur saat dijalankan. Penahan sebenarnya proteksi cabang `main` di GitHub, dan itu keputusan pemilik |
 | L-2 | Putaran usang di cabang tidak dibatalkan sendiri | Membatalkan otomatis juga akan memotong putaran `main` yang dipakai sebagai bukti rilis |
 | L-3 | Build cabang di Workers Builds selalu gagal | Lognya hanya ada di dasbor Cloudflare. Pemilik bisa membaca sebabnya, atau mematikan build untuk cabang selain `main` di Settings, Builds |
 | L-4 | Keberadaan binding tidak diperiksa sebelum push | Butuh kunci Cloudflare di CI (`docs/perencanaan/OPERASIONAL.md` bagian a) |
 | L-5 | Beacon Cloudflare selalu dihitung gagal di `uji:live` | Pilihannya mematikan beacon di dasbor atau mengizinkannya di CSP; keputusan pemilik |
+| L-6 | Uji yang bergantung jam baru ketahuan bila dijalankan pada jam itu | SQLite memakai jam komputer, jadi jam palsu Node tidak menjangkaunya. 30 Des 2026: 252 uji bertanggal lain sudah dijalankan antara jam 00.22 dan 00.32 WIB dan lulus |
+| L-7 | Alamat cadangan memakai `workers.dev` | Penggantinya domain kedua; keputusan pemilik. Blokirnya belum dicek untuk alamat ini |
+| L-8 | 13 dari 120 pembangun yang dicoba tanpa internet menghasilkan isi yang berbeda dari berkas terbit | Isinya harus ditinjau satu per satu dulu, supaya uji barunya tidak langsung merah dan tidak ada isian yang hilang |
 
 ## 7. Riwayat
 
+- 30 Des 2026: hook diberi izin jalan, mencari `node` untuk GitHub Desktop, mengambil alih kunci yang mati, dan tahan disunting selagi jalan. R-12 ditangkap hook itu pada putaran pertamanya.
 - 29 Des 2026: berkas dibuat. R-02 ditemukan saat menelusuri kenapa R-01 selalu lolos sampai CI.

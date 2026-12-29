@@ -11,7 +11,7 @@
    .githooks/pre-push, atau berkas pemilih dan pencatat ini. Gagal ke arah PENUH: yang dikorbankan waktu, bukan mutu. */
 import {execFileSync, spawnSync} from "node:child_process";
 import {existsSync, globSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync} from "node:fs";
-import {availableParallelism, tmpdir, totalmem} from "node:os";
+import {availableParallelism, setPriority, tmpdir, totalmem} from "node:os";
 import {join, posix, resolve} from "node:path";
 import {pathToFileURL, fileURLToPath} from "node:url";
 
@@ -90,11 +90,12 @@ if (process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import
   // dipanggil dari uji yang sedang dicatat (pre-push): tanpa ini tiap uji di sini tercatat atas nama uji luar sebagai proses anak (20 Nov 2026, semua push ditolak)
   delete env.UJI_JEJAK_UJI; delete env.UJI_JEJAK_ANAK;
   // Laptop Windows 16 GB (17 Des 2026): bawaan node memakai 17 proses uji sekaligus, RAM habis dan push serta Claude jadi lamban.
-  // Satu proses uji kira-kira 100 MB ditambah anaknya; batasi menurut RAM, bisa ditimpa UJI_PARALEL=n.
-  if (!flag.some(k => k.startsWith("--test-concurrency"))) {
-    const n = Number(process.env.UJI_PARALEL) || Math.max(2, Math.min(availableParallelism() - 1, Math.floor(totalmem() / 2 ** 31)));
-    flag.push(`--test-concurrency=${n}`);
-  }
+  // Mac 8 GB (30 Des 2026): empat proses bersama sesi lain membuat beban 158 dan swap 6 GB. Satu proses uji membawa workerd, jadi dihitung 3 GB per proses.
+  // Angka di skrip npm hanya diturunkan, tidak dinaikkan. Bisa ditimpa UJI_PARALEL=n. Prioritas rendah supaya pekerjaan lain tetap lancar.
+  const paksa = Number(process.env.UJI_PARALEL), n = paksa || Math.max(2, Math.min(availableParallelism() - 1, Math.floor(totalmem() / 3e9)));
+  const i = flag.findIndex(k => k.startsWith("--test-concurrency=")), kini = i < 0 ? Infinity : Number(flag[i].split("=")[1]);
+  flag.splice(i < 0 ? flag.length : i, i < 0 ? 0 : 1, `--test-concurrency=${paksa || Math.min(kini, n)}`);
+  try { setPriority(10); } catch {}
   const j = spawnSync(process.execPath, [...flag, ...r.uji], {cwd: AKAR, stdio: "inherit", env});
   if (petaF) {
     try {
