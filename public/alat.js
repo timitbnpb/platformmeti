@@ -2,7 +2,7 @@
    Alat hanya data + hitung murni (/alat/registri.js); berkas ini satu-satunya layarnya. Data /data/*.json dimuat per alat. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, ikon, hantuHtml, debounce, rupiah } from "/inti/umum.js";
-import { t, angka } from "/i18n.js";
+import { t, angka, bahasa } from "/i18n.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, saatBahasa } from "/analisis.js";
 import { khSisi } from "/inti/kh.js";
 import { exHtml, cariHtml } from "/inti/komponen.js";
@@ -88,7 +88,7 @@ function hitung() {
   const [k, n, sat, d] = r.utama, [a, s] = pisah(n, sat, d);
   $("alHasil").innerHTML = `<p class="al-label">${esc(t("alat.h." + k))} ${hipPil()}</p><p class="al-utama"><b>${esc(a)}</b> <span>${esc(s)}</span></p>
     <dl class="al-rinci">${r.rinci.map(([rk, x, rs, rd]) => `<div><dt>${esc(rs && rs[0] === "=" && rk[0] === "=" ? teksSatuan(rk.slice(1)) : t("alat.h." + rk))}</dt><dd>${esc(x == null && rk === "balik" ? t("alat.tak_kembali") : tulis(x, rs, rd))}</dd></div>`).join("")}</dl>
-    ${batangBlokHtml(r.batang)}${r.catatan.map(([c]) => `<p class="jm-bantu">${esc(t("alat.c." + c))}</p>`).join("")}`;
+    ${batangBlokHtml(r.batang)}${r.catatan.map(([c, p]) => `<p class="jm-bantu">${esc(t("alat.c." + c, p?.wilayah ? { ...p, wilayah: p.wilayah[bahasa()] } : p))}</p>`).join("")}`;
   pasangBar($("alHasil"));
   return v;
 }

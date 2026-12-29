@@ -1,7 +1,7 @@
 // anggota_layanan.js: tagihan iuran dan teguran, hak suara, manfaat mitra, peran anggota, calon pengurus dan SK (SURAT-ANGGOTA-UNIT.md). D1 hanya lewat hak.js.
 import { adaMetadata, tglSah } from "./agenda.js";
 import * as hak from "./hak.js";
-import { tarifTahunan } from "./iuran.js";
+import { rekeningMeti, tarifTahunan } from "./iuran.js";
 import { acak, bacaBiner, bacaBody, Galat, gagal, json, perlu, PRIVAT, tipeBerkas } from "./util.js";
 
 const ADM = ["admin", "super"];
@@ -43,16 +43,26 @@ async function alirkan(env, kunci, header = {}) {
 
 /* ---------- tagihan ---------- */
 const KATEGORI_JENIS = { individu: "individu", utama: "utama", organisasi: "ngo", "baru-registrasi": "individu" }; // perusahaan dan koperasi harus dipilih admin
+const JENIS_KATEGORI = { pelajar: ["individu"], individu: ["individu"], utama: ["utama"], ngo: ["organisasi", "koperasi"], usaha_kecil: ["perusahaan", "koperasi"], usaha_besar: ["perusahaan", "koperasi"] };
+/** Kategori tagihan satu anggota. r = { jenis, daftar, lalu }; kategori yang tidak cocok lagi dengan jenis di basis (diubah admin) diabaikan. Tagihan terakhir menang atas jenis pendaftaran
+    (bekas pelajar yang sudah dikoreksi admin). cadangan = pilihan admin untuk seluruh jenis itu, bagi yang tanpa data pendaftaran. */
+export function kategoriTagihan(r, cadangan = null) {
+  if (!r) return null;
+  const cocok = (k) => (k && (!r.jenis || r.jenis === "baru-registrasi" || JENIS_KATEGORI[k]?.includes(r.jenis)) ? k : null);
+  return (cocok(r.daftar) && cocok(r.lalu)) ?? cocok(r.daftar) ?? cadangan ?? cocok(r.lalu) ?? KATEGORI_JENIS[r.jenis] ?? null;
+}
 async function buatTagihan(req, env, ctx, p) {
   const akun = perlu(p, ADM);
   const b = await bacaBody(req, 32768);
   const tahun = tahunSah(b.tahun), jatuh = tanggal(b.jatuh_tempo);
   if (!Array.isArray(b.butir) || !b.butir.length || b.butir.length > 200) throw SALAH();
-  const tarif = await tarifTahunan(env, req), jenis = new Map((await hak.basisSemua(env, akun)).map((r) => [r.id, r.jenis])), butir = [], tanpaTarif = [];
   for (const x of b.butir) {
     if (!x || typeof x.anggota_id !== "string" || x.anggota_id.length > 80) throw SALAH();
-    const kategori = x.kategori ?? KATEGORI_JENIS[jenis.get(x.anggota_id)];
-    if (kategori != null && !hak.JENIS_DAFTAR.includes(kategori)) throw SALAH();
+    for (const k of [x.kategori, x.kategori_cadangan]) if (k != null && !hak.JENIS_DAFTAR.includes(k)) throw SALAH();
+  }
+  const tarif = await tarifTahunan(env, req), bahan = await hak.tagihanKategori(env, akun, b.butir.map((x) => x.anggota_id)), butir = [], tanpaTarif = [];
+  for (const x of b.butir) {
+    const kategori = x.kategori ?? kategoriTagihan(bahan.get(x.anggota_id), x.kategori_cadangan);
     const nominal = x.nominal ?? tarif[kategori];
     if (!kategori || !Number.isInteger(nominal) || nominal <= 0 || nominal > 1e10) { tanpaTarif.push(x.anggota_id); continue; }
     butir.push({ anggota_id: x.anggota_id, kategori, nominal });
@@ -77,8 +87,9 @@ export function periksaManfaat(b, baru) {
 
 export const rute = {
   "GET /api/iuran-tagihan": async (req, env, ctx, p) => {
-    const akun = perlu(p);
-    return json({ ...(await hak.tagihanSaya(env, akun)), mode: await hak.modeHakSuara(env) }, 200, PRIVAT);
+    const akun = perlu(p), d = await hak.tagihanSaya(env, akun);
+    const rekening = d.tagihan.some((t) => ["terbuka", "menunggu"].includes(t.status)) ? await rekeningMeti(env) : null;
+    return json({ ...d, rekening, mode: await hak.modeHakSuara(env) }, 200, PRIVAT);
   },
   "GET /api/iuran-tagihan/admin": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM), q = new URL(req.url).searchParams;
@@ -109,8 +120,14 @@ export const rute = {
   "PATCH /api/iuran-tagihan/:id": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM), id = idRute(p);
     const b = await bacaBody(req, 1024);
-    if (!["lunas", "tolak", "batal"].includes(b.aksi)) throw SALAH();
-    return ya(await hak.tagihanAksi(env, akun, id, b.aksi, { catatan: teks(b.catatan, 300), dibayar_pada: tanggalLampau(b.dibayar_pada) }));
+    if (!["lunas", "tolak", "batal", "kategori"].includes(b.aksi)) throw SALAH();
+    let koreksi = {};
+    if (b.aksi === "kategori") {
+      koreksi = { kategori: b.kategori, nominal: hak.JENIS_DAFTAR.includes(b.kategori) ? (await tarifTahunan(env, req))[b.kategori] : null };
+      if (!koreksi.nominal) throw SALAH();
+    }
+    const r = await hak.tagihanAksi(env, akun, id, b.aksi, { catatan: teks(b.catatan, 300), dibayar_pada: tanggalLampau(b.dibayar_pada), ...koreksi });
+    return r.ubah ? json({ ok: true, ...(b.aksi === "lunas" && { kta_sampai: r.kta_sampai }) }, 200, PRIVAT) : gagal("konflik");
   },
   "PUT /api/iuran-tagihan/:id/bukti": async (req, env, ctx, p) => {
     const akun = perlu(p), id = idRute(p);

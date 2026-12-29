@@ -352,6 +352,8 @@ export async function mulaiHalaman() {
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
   if (saya.masuk) { catatHalaman(); pantauSesi(); }
+  /* tur pengenalan di halaman pertama sesudah masuk (penanda dari masuk.js); server yang memutuskan perlu tampil atau tidak */
+  try { if (saya.masuk && sessionStorage.getItem("jm-tur-cek")) { sessionStorage.removeItem("jm-tur-cek"); import("/inti/tur.js").then((m) => m.pasangTur()).catch(() => {}); } } catch { /* tanpa penyimpanan */ }
   const jalurIni = location.pathname.replace(/\/$/, "");
   if (saya.masuk && JALUR_ANALISIS.has(jalurIni)) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(jalurIni)).catch(() => {});
   if (PANDUAN.test(jalurIni)) import("/inti/panduan_taut.js").then((m) => m.pasangPanduanTaut()).catch(() => {});

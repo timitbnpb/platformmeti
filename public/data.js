@@ -17,7 +17,7 @@ const ikTema = (id) => K.tema.find((x) => x.id === id)?.ikon ?? "tabel";
 const cocok = (b, q) => !q || [b.berkas, b.judul.id, b.judul.en, b.deskripsi.id, b.deskripsi.en, b.sumber.nama, ...b.halaman].some((s) => s && String(s).toLowerCase().includes(q));
 /* daftar awal tanpa tema Pelaku (ratusan berkas profil); muncul saat temanya dipilih atau saat mencari */
 const saring = () => K.berkas.filter((b) => (st.tema ? b.tema === st.tema : st.q.trim() || b.tema !== "pelaku") && cocok(b, st.q.trim().toLowerCase()));
-const sitasi = (b) => { const x = bahanSitasi(b, { origin: location.origin, akses: new Date().toISOString().slice(0, 10), bahasa: bahasa() }); return t("kdt.sit.fmt", { sumber: x.sumber, tahun: x.tahun, judul: x.judul, tgl: tanggal(x.tanggal), url: x.url, akses: tanggal(x.akses) }); };
+const sitasi = (b) => { const x = bahanSitasi(b, { origin: location.origin, akses: new Date().toISOString().slice(0, 10), bahasa: bahasa() }); return t("kdt.sit.fmt", { sumber: x.sumber, tahun: x.tahun ?? t("kdt.sit.tt"), judul: x.judul, tgl: x.tanggal ? tanggal(x.tanggal) : t("kdt.sit.tgl_tak"), url: x.url, akses: tanggal(x.akses) }); };
 const ukuran = (n) => (n >= 1048576 ? `${num(n / 1048576, 1)} MB` : `${num(Math.max(1, Math.round(n / 1024)))} KB`);
 
 function ubin() {

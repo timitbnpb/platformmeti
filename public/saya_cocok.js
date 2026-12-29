@@ -1,5 +1,7 @@
-/* saya_cocok.js: logika murni dasbor "METI untuk saya" (/saya). Tanpa DOM dan tanpa impor, jadi diuji langsung oleh tests/saya.test.mjs.
+/* saya_cocok.js: logika murni dasbor "METI untuk saya" (/saya). Tanpa DOM (impor hanya modul murni), jadi diuji langsung oleh tests/saya.test.mjs.
    Cocok = aturan sederhana yang bisa dijelaskan ke pengguna (alasan ikut dikembalikan): sasaran dari kategori organisasi, sektor dari kepakaran + keahlian + topik yang diikuti. */
+
+import { tagihanBuka } from "./inti/tagihan_buka.js";
 
 // Kategori organisasi (organisasi.json kategori.kode) -> sasaran pemohon di skema pendanaan (pendanaan.json sasaran[]).
 export const SASARAN_KATEGORI = {
@@ -107,7 +109,7 @@ export function terbaruPerEntitas(items) {
     Sumber yang tak tersedia (undefined/null jawaban) tidak menghasilkan kunci, sehingga kartunya tidak tampil; tidak ada status karangan.
     kta: undefined = API gagal, null = akun belum terhubung ke kartu. hariIni "YYYY-MM-DD". Ambang "segera habis" 60 hari. */
 export const AMBANG_KTA_HARI = 60;
-export function ringkasAnggota({ kta, iuran, akademi, event, kalender = [], hariIni }) {
+export function ringkasAnggota({ kta, iuran, tagihan, akademi, event, kalender = [], hariIni }) {
   const sisa = (tgl) => { const n = (Date.parse(tgl) - Date.parse(hariIni)) / 864e5; return tgl && Number.isFinite(n) ? Math.round(n) : null; };
   const out = {};
   if (kta === null) out.kta = { st: "belum" };
@@ -119,6 +121,10 @@ export function ringkasAnggota({ kta, iuran, akademi, event, kalender = [], hari
     const rw = Array.isArray(iuran.riwayat) ? iuran.riwayat : [], lunas = rw.find((r) => r.status === "lunas"), n = sisa(iuran.kta?.berlaku_sampai);
     out.iuran = { st: rw.some((r) => r.status === "menunggu") ? "menunggu" : !iuran.boleh ? (lunas ? "lunas" : "tanpa") : n != null && n <= AMBANG_KTA_HARI ? "perlu" : lunas ? "lunas" : "belum", tarif: iuran.tarif ?? null, lunasPada: lunas?.dibuat ?? null };
   }
+  // tagihan terbuka mengalahkan status perpanjangan mandiri; tagihan tidak terbaca (null) = jangan pernah bilang lunas
+  const buka = tagihanBuka(tagihan);
+  if (buka) out.iuran = buka;
+  else if (tagihan === null && out.iuran?.st === "lunas") delete out.iuran;
   if (akademi) out.sertifikat = { lulus: akademi.lulus || 0, wajib: akademi.wajib || 0, url: typeof akademi.sertifikat === "string" && akademi.sertifikat.startsWith("/sertifikat/") ? akademi.sertifikat : null };
   if (event) {
     const per = new Map(kalender.filter((k) => k.slug).map((k) => [k.slug, k]));
@@ -131,4 +137,9 @@ export function ringkasAnggota({ kta, iuran, akademi, event, kalender = [], hari
     out.acara = { n: d.length, lalu: d.filter((x) => x.tanggal && x.tanggal < hariIni).length, berikut: depan[0] || null, hadir };
   }
   return out;
+}
+
+/** Urutan seksi /saya. Akun yang belum mengikuti apa pun melihat saran ikuti dan kabar lebih dulu; selainnya urutan biasa (saran terakhir). */
+export function urutanSeksi(belumIkut) {
+  return belumIkut ? ["saran", "baru", "anggota", "ikuti", "untuk", "cocok", "koreksi", "surel"] : ["anggota", "baru", "ikuti", "untuk", "cocok", "koreksi", "surel", "saran"];
 }

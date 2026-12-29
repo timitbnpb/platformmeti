@@ -7,6 +7,7 @@ import { pilTek } from "/inti/ikon_tek.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { uangHtml } from "/inti/uang.js";
 import { pasangTabel } from "/admin_tabel.js";
+import { tautanWa } from "/inti/hubungi_admin.js";
 
 const STATUS = ["menunggu", "disetujui", "ditolak"], JENIS = ["pelajar", "individu", "ngo", "usaha_kecil", "usaha_besar", "utama"];
 const KUNCI_ATUR = ["iuran_pelajar", "iuran_individu", "iuran_ngo", "iuran_usaha_kecil", "iuran_usaha_besar", "iuran_utama", "rekening_bank", "rekening_nomor", "rekening_nama", "rekening_catatan"];
@@ -73,7 +74,9 @@ export function panelPersetujuan(panel, { boleh = false, dasar = "/api/admin/pen
     try { d = await api(dasar + "/" + id); } catch (e) { dlg.innerHTML = `<div class="pd-dlg-isi">${pesanHtml("galat", galatTeks(e.kode || "umum"))}<button type="button" class="jm-tbl" data-d="tutup">${esc(t("pd.tutup"))}</button></div>`; return; }
     gambarRincian(d);
   }
+  let dibuka = null; // rincian yang sedang tampil: nomor dan nama untuk tombol WhatsApp sesudah disetujui
   function gambarRincian(d) {
+    dibuka = d;
     const r = d.rinci || {}, p = PROV[d.prov];
     const tautan = (u) => (aman(u) ? `<a href="${esc(aman(u))}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>` : esc(u || ""));
     const bukti = d.bukti.length ? `<ul class="pd-bukti">${d.bukti.map((b) => `<li>${ikon(b.tipe === "application/pdf" ? "pdf" : "gambar", 18)}<span>${esc(tanggalDariUnix(b.dibuat))}</span><span class="jm-pil ${PIL_BUKTI[b.status]}">${esc(t("pd.bukti." + b.status))}</span>${wilayah ? "" : `
@@ -123,9 +126,10 @@ export function panelPersetujuan(panel, { boleh = false, dasar = "/api/admin/pen
       b.disabled = true;
       try {
         const d = await api(`${dasar}/${id}/setujui`, { metode: "POST", badan: {} });
+        const wa = d.tautan_aktivasi && tautanWa(dibuka?.hp, t("pd.wa.pesan", { nama: dibuka?.nama ?? "", tautan: d.tautan_aktivasi }));
         // admin wilayah: balasan { aktivasi: "pusat" } tanpa tautan; METI Pusat yang mengirimnya
         dlg.querySelector("#pdPutus").innerHTML = `${pesanHtml("ok", t("pd.setuju_ok"))}${d.tautan_aktivasi ? `<p class="jm-bantu">${esc(t("pd.tautan.d"))}</p>
-          <div class="pd-tautan"><input class="jm-isian" id="pdTautan" readonly value="${esc(d.tautan_aktivasi)}" aria-label="${esc(t("pd.tautan"))}"><button type="button" class="jm-tbl" data-d="salin">${ikon("salin", 16)}<span>${esc(t("dft.salin"))}</span></button></div>` : `<p class="jm-bantu">${esc(t("wa.pd.aktivasi_pusat"))}</p>`}
+          <div class="pd-tautan"><input class="jm-isian" id="pdTautan" readonly value="${esc(d.tautan_aktivasi)}" aria-label="${esc(t("pd.tautan"))}"><button type="button" class="jm-tbl" data-d="salin">${ikon("salin", 16)}<span>${esc(t("dft.salin"))}</span></button></div>${wa ? `<div class="pd-aksi"><a class="jm-tbl" href="${esc(wa)}" target="_blank" rel="noopener noreferrer">${ikon("whatsapp", 16)}<span>${esc(t("pd.wa.kirim"))}</span></a></div>` : ""}` : `<p class="jm-bantu">${esc(t("wa.pd.aktivasi_pusat"))}</p>`}
           <div class="pd-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-d="selesai">${esc(t("pd.selesai"))}</button></div>`;
       } catch (er) { pesan.innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); b.disabled = false; }
     }

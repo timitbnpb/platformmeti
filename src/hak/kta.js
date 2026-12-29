@@ -139,14 +139,20 @@ export async function ktaAksi(env, akun, id, aksi, d = {}, ipHash = null) {
     } catch (e) { throw terjemah(e); }
   });
 }
-// Atur masa berlaku massal: semua KTA aktif/kedaluwarsa (opsional satu jenis). Satu jejak berisi jumlah kartu.
-export async function ktaMasa(env, akun, { berlaku_sampai, jenis = null, ipHash = null }) {
+// Masa berlaku massal (opsional satu jenis): hanya menaikkan tanggal, tidak pernah memendekkan; yang sudah lewat ikut hanya bila lewat = true.
+// pratinjau = hitung saja: { diubah, lewat } (lewat = kartu kedaluwarsa yang akan ikut atau dilewati). Satu jejak berisi jumlah kartu.
+export async function ktaMasa(env, akun, { berlaku_sampai, jenis = null, lewat = false, pratinjau = false, ipHash = null }) {
   gerbangAdm(akun);
   if (!tglSah(berlaku_sampai)) throw salah("tanggal tidak sah");
   if (jenis !== null && !JENIS_KTA.includes(jenis)) throw salah("jenis tidak sah");
+  const NAIK = "status IN ('aktif','kedaluwarsa') AND berlaku_sampai < ?1 AND (?2 IS NULL OR jenis = ?2)", LEWAT = "(status = 'kedaluwarsa' OR berlaku_sampai < date('now'))";
   return tanpaTabel(async () => {
+    if (pratinjau) {
+      const r = await env.DB.prepare(`SELECT COUNT(*) AS n, COALESCE(SUM(${LEWAT}), 0) AS lewat FROM kta WHERE ${NAIK}`).bind(berlaku_sampai, jenis).first();
+      return { diubah: lewat ? r.n : r.n - r.lewat, lewat: r.lewat };
+    }
     const [h] = await env.DB.batch([
-      env.DB.prepare(`UPDATE kta SET berlaku_sampai = ?1, diubah = unixepoch() WHERE status IN ('aktif','kedaluwarsa')${jenis ? " AND jenis = ?2" : ""}`).bind(...(jenis ? [berlaku_sampai, jenis] : [berlaku_sampai])),
+      env.DB.prepare(`UPDATE kta SET berlaku_sampai = ?1, status = 'aktif', diubah = unixepoch() WHERE ${NAIK} AND (?3 = 1 OR NOT ${LEWAT})`).bind(berlaku_sampai, jenis, lewat ? 1 : 0),
       env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke, ip_hash) VALUES (?, ?, 'ubah', 'kta', 'massal', json_object('ringkas', 'masa berlaku massal sampai ' || ? || ', ' || changes() || ' kartu'), ?)")
         .bind(akun.id, akun.peran, berlaku_sampai, ip16(ipHash)),
     ]);

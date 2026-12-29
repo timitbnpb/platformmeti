@@ -21,7 +21,7 @@ const NAMA = {
   organisasi: ['Direktori organisasi', 'Organization directory'], orang: ['Direktori pakar dan tokoh', 'Experts and figures directory'],
   proyek: ['Proyek energi', 'Energy projects'], regulasi: ['Regulasi', 'Regulations'], pendanaan: ['Pendanaan', 'Funding'], berita: ['Berita', 'News'],
   inovasi: ['Inovasi', 'Innovation'], program: ['Program nasional', 'National programmes'], pendanaan_internasional: ['Pendanaan internasional', 'International funding'],
-  kalender: ['Kalender acara', 'Events calendar'], karbon: ['Karbon', 'Carbon'], keuangan: ['Tarif, BPP, dan pembiayaan hijau', 'Tariffs, BPP and green finance'],
+  kalender: ['Kalender acara', 'Events calendar'], tarif_harga: ['Tarif listrik', 'Electricity tariffs'], karbon: ['Karbon', 'Carbon'], keuangan: ['Tarif, BPP, dan pembiayaan hijau', 'Tariffs, BPP and green finance'],
   kebijakan_info: ['Informasi kebijakan', 'Policy information'], insentif: ['Insentif', 'Incentives'], kapasitas_tren: ['Tren kapasitas pembangkit', 'Generation capacity trend'],
 };
 const STATUS = { segar: 'segar', perlu: 'lambat', basi: 'gagal' };

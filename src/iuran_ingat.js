@@ -19,6 +19,6 @@ export const rute = {
     const r = await hak.iuranIngatDaftar(env, perlu(p, ADM));
     if (!r) return NONAKTIF();
     const tarif = await tarifTahunan(env, req);
-    return json({ baris: r.map((x) => ({ ...x, tahap: tahapIuran(x.hari), tagihan: nomorTagihan(x), tarif: tarif[hak.JENIS_IURAN[x.jenis]] ?? null })) }, 200, PRIVAT);
+    return json({ baris: r.map((x) => ({ ...x, tahap: tahapIuran(x.hari), tagihan: nomorTagihan(x), tarif: tarif[hak.kategoriKta(x)] ?? null })) }, 200, PRIVAT);
   },
 };

@@ -42,9 +42,9 @@ test('berkas terbit sama dengan keluaran skrip (kecuali tanggal bangun)', { skip
 });
 
 import { keCsv, barisDari, bahanSitasi } from '../public/data_unduh.js';
-test('keCsv: BOM, kutip koma dan tanda kutip, larik skalar digabung, objek bersarang dibuang', () => {
+test('keCsv: BOM, kutip koma dan tanda kutip, larik skalar digabung, objek diratakan', () => {
   const c = keCsv([{ a: 1, b: 'x,y', c: ['p', 'q'], d: { z: 1 } }, { a: 2, b: 'say "hi"', c: null }]);
-  assert.equal(c, '﻿a,b,c\r\n1,"x,y",p; q\r\n2,"say ""hi""",\r\n');
+  assert.equal(c, '﻿a,b,c,d.z\r\n1,"x,y",p; q,1\r\n2,"say ""hi""",,\r\n');
 });
 test('barisDari: akar atau kunci; bahanSitasi memakai tanggal bangun dan tautan berkas', () => {
   assert.deepEqual(barisDari([1], ''), [1]); assert.deepEqual(barisDari({ baris: [2] }, 'baris'), [2]);

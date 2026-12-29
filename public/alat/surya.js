@@ -1,5 +1,8 @@
 /* Alat surya dan diesel: B01, B02, B03, B09. Data saja + hitung murni; layar di /alat.js. */
-import { hitungPltsAtap, dayaVA } from "../inti/plts_atap_rumus.js";
+import { hitungPltsAtap, dayaVA, kuotaAtap } from "../inti/plts_atap_rumus.js";
+import { alat as ATAP_RUMAH } from "../hitung/alat/plts-rumah.js";
+import { alat as ATAP_USAHA } from "../hitung/alat/plts-usaha.js";
+import { buatD, nilaiAwal } from "../hitung/nalar.js";
 import { hitungDiesel } from "../inti/diesel_rumus.js";
 import { offGrid } from "../inti/alat_rumus.js";
 
@@ -11,6 +14,32 @@ const SUMBER_PLTS = (D) => [
   { judul: "Global Solar Atlas, PVOUT", url: "https://globalsolaratlas.info/" },
 ];
 const tarifRumah = (D) => D.plts_atap_hitung.tarif.filter((x) => x.kelompok === "rumah tangga");
+/* daya dari nama golongan; "6.600 VA ke atas" memakai batas bawahnya */
+const dayaGol = (g) => dayaVA(g.golongan) ?? dayaVA(g.golongan.replace(/\s*(di|ke) atas.*/i, ""));
+/* bawaan R-2 (3.500 VA), sama dengan daya bawaan /hitung */
+const golAwal = (D) => tarifRumah(D).find((x) => /^R-2/.test(x.golongan)) ?? tarifRumah(D)[0];
+const golRumah = (D, id) => D.plts_atap_hitung.tarif.find((x) => x.id === id) ?? golAwal(D);
+const contoh = (alat) => (id) => alat.isian.find((i) => i.id === id).asal().nilai;
+const contohAtap = contoh(ATAP_RUMAH), contohUsaha = contoh(ATAP_USAHA);
+/* sisa kuota tidak ada di data: hanya kuota tahun berjalan, atau dikatakan tidak diketahui */
+const catatanKuota = (D, kode) => {
+  const tahun = new Date().getFullYear(), k = kuotaAtap(D.plts_atap, kode, tahun);
+  return k?.mw == null ? ["kuota_tak_tahu", { tahun: String(tahun) }] : ["kuota", { wilayah: k.wilayah, tahun: String(tahun), mw: String(k.mw) }];
+};
+/* B01 memakai rumus /hitung PLTS atap rumah, jadi isian yang sama memberi hasil yang sama */
+function atapRumah(v, D) {
+  if (!(lengkap(v) && v.tagihan > 0 && v.luas > 0 && v.siang > 0)) return null;
+  const data = { potensi_atlas: D.potensi_atlas, plts_atap: D.plts_atap }, Dh = buatD(data, D.hitung_asumsi);
+  const isi = { prov: v.prov, tagihan: v.tagihan, daya: v.daya, luas: v.luas, tarif: golRumah(D, v.gol).tarif_idr_per_kwh, harga_kwp: v.harga, porsi: v.porsi, siang: v.siang };
+  const { m } = nilaiAwal(ATAP_RUMAH, Dh, isi), r = ATAP_RUMAH.hitung(m, Dh);
+  if (r.tolak.length) return null;
+  const kwp = r.utama[1].nilai, pakai = r.grafik[0].seri[0].y[0];
+  return {
+    penghematanTahun: r.utama[0].nilai * 12, kwp, luasM2: kwp * Dh.asumsi("plts_luas_per_kwp").nilai, produksiKwhTahun: r.produksi.tahunan_kwh,
+    pakaiSendiriKwhTahun: pakai, capex: r.capex.total, omTahun: r.opex.total, penghematanBersihTahun: r.utama[0].nilai * 12 - r.opex.total,
+    balikModalTahun: r.ukuran.balik, melebihiDaya: kwp * 1000 > v.daya, terbatasAtap: r.peringatan.some((p) => p.kunci === "ingat.atap"),
+  };
+}
 /* asumsi plts_atap_hitung dengan dua nilai yang boleh diubah pengguna */
 const asumsiUbah = (D, kel, v) => {
   const a = D.plts_atap_hitung.asumsi;
@@ -36,37 +65,39 @@ function hasilPlts(r, tagihan, catatan = []) {
       ["hemat_bersih", r.penghematanBersihTahun, "rp_tahun"], ["balik", r.balikModalTahun, "tahun", 1],
     ],
     batang: { judul: "tagihan_bulan", sat: "rp", baris: [["sebelum", tagihan], ["sesudah", sesudah]] },
-    catatan: [...catatan, r.dibatasiDaya && ["dibatasi_daya"], r.balikModalTahun == null && ["tak_balik"]].filter(Boolean),
+    catatan: [...catatan, r.melebihiDaya && ["lewat_daya"], r.terbatasAtap && ["dibatasi_atap"], r.balikModalTahun == null && ["tak_balik"]].filter(Boolean),
   };
 }
 
 export const ALAT_SURYA = [
   {
-    id: "B01", ikon: "panel-surya", untuk: "warga", data: ["plts_atap_hitung"], rumus: 3,
-    medan: (D) => [
-      { k: "gol", nilai: tarifRumah(D)[0].id, opsi: tarifRumah(D).map((x) => ({ v: x.id, teks: x.golongan })) },
+    id: "B01", ikon: "panel-surya", untuk: "warga", data: ["plts_atap_hitung", "hitung_asumsi", "potensi_atlas", "plts_atap"], rumus: 3,
+    medan: (D, v) => [
+      { k: "gol", nilai: golAwal(D).id, opsi: tarifRumah(D).map((x) => ({ v: x.id, teks: x.golongan })) },
       { k: "tagihan", nilai: 1500000, sat: "rp_bulan" },
-      { k: "daya", nilai: dayaVA(tarifRumah(D)[0].golongan) || 5500, sat: "va" },
-      prov(D), ...medanAsumsi(D, "rumah"),
+      { k: "daya", nilai: dayaGol(golRumah(D, v?.gol)), sat: "va", ikut: "gol" },
+      prov(D), { k: "luas", nilai: contohAtap("luas"), sat: "m2" }, ...medanAsumsi(D, "rumah"),
+      { k: "siang", nilai: D.plts_atap_hitung.asumsi.rumah.porsi_siang_persen.nilai, sat: "persen", maks: 100, asal: { ...HIP, tahun: D.plts_atap_hitung.dibangun_pada.slice(0, 4) } },
     ],
-    hitung: (v, D) => hasilPlts(lengkap(v) && hitungPltsAtap({
-      tarif: D.plts_atap_hitung.tarif.find((x) => x.id === v.gol), tagihan: v.tagihan, pvout: pvout(D, v.prov),
-      asumsi: asumsiUbah(D, "rumah", v), daya: v.daya,
-    }), v.tagihan),
+    hitung: (v, D) => hasilPlts(atapRumah(v, D), v.tagihan, [["seperti_hitung"], catatanKuota(D, v.prov)]),
     sumber: (D) => [{ k: "tarif_esdm", tahun: 2026, url: tarifRumah(D)[0].sumber_url }, ...SUMBER_PLTS(D)],
   },
   {
-    id: "B02", ikon: "pabrik", untuk: "industri", data: ["plts_atap_hitung"], rumus: 3,
-    medan: (D) => { const p2 = D.plts_atap_hitung.tarif.find((x) => /^P-2/.test(x.golongan)); return [
-      { k: "tagihan", nilai: 500000000, sat: "rp_bulan" },
-      { k: "tarif", nilai: p2.tarif_idr_per_kwh, sat: "rp_kwh", asal: { sumber: `Kementerian ESDM, ${p2.golongan}`, tahun: "2026", url: p2.sumber_url, tingkat: "est" } },
-      { k: "daya", nilai: 1000, sat: "kva" },
-      prov(D), ...medanAsumsi(D, "industri"),
-    ]; },
-    hitung: (v, D) => hasilPlts(lengkap(v) && hitungPltsAtap({
-      tarif: v.tarif, tagihan: v.tagihan, pvout: pvout(D, v.prov), asumsi: asumsiUbah(D, "industri", v), kelompok: "industri",
+    id: "B02", ikon: "pabrik", untuk: "industri", data: ["plts_atap_hitung", "hitung_asumsi", "plts_atap"], rumus: 3,
+    medan: (D, v) => {
+      const a = D.hitung_asumsi.asumsi["tarif_" + (v?.gol ?? "i3")], s = D.hitung_asumsi.sumber.find((x) => x.id === a.sumber_id);
+      return [
+        { k: "gol", nilai: "i3", opsi: [{ v: "i3", teks: "I-3" }, { v: "i4", teks: "I-4" }] },
+        { k: "tagihan", nilai: 500000000, sat: "rp_bulan" },
+        { k: "tarif", nilai: a.nilai, sat: "rp_kwh", ikut: "gol", asal: { sumber: s.judul, tahun: a.tanggal.slice(0, 4), url: s.url, tingkat: a.tingkat_bukti } },
+        { k: "daya", nilai: 1000, sat: "kva" },
+        prov(D), { k: "luas", nilai: contohUsaha("luas"), sat: "m2" }, ...medanAsumsi(D, "industri"),
+      ];
+    },
+    hitung: (v, D) => hasilPlts(lengkap(v) && v.luas > 0 && hitungPltsAtap({
+      tarif: v.tarif, luas: v.luas, tagihan: v.tagihan, pvout: pvout(D, v.prov), asumsi: asumsiUbah(D, "industri", v), kelompok: "industri",
       daya: v.daya * 1000,
-    }), v.tagihan, [["tarif_p2"]]),
+    }), v.tagihan, [catatanKuota(D, v.prov)]),
     sumber: SUMBER_PLTS,
   },
   {

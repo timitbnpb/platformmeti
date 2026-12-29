@@ -17,7 +17,7 @@ function inverterAwal(D, m) {
 
 export const alat = {
   id: "plts-usaha", ikon: "tek-surya", kelompok: "atap", teknologi: "surya",
-  data: ["potensi_atlas"],
+  data: ["potensi_atlas", "plts_atap"],
   untuk: ["usaha", "pabrik"], tujuan: ["tagihan-turun", "emisi-turun"],
   batas: ["tarif", "harga_kwp"],
   isian: [

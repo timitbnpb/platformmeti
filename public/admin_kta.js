@@ -108,7 +108,7 @@ export function panelKta(panel) {
       isi = `${kepala("adm.kta.d.perpanjang")}${tgl(akhirTahun(Math.max(th, tahunIni) + 1))}${kaki("adm.kta.a.perpanjang")}`;
     } else if (aksi === "massal") {
       isi = `${kepala("adm.kta.d.massal")}<p class="jm-bantu">${esc(t("adm.kta.d.massal_isi"))}</p>
-        <div class="jm-medan"><label for="dJenis">${esc(t("adm.kta.f.jenis"))}</label><select data-ikon="jenis" class="jm-pilih" id="dJenis">${opsiJenis("", true)}</select></div>${tgl(akhirTahun(tahunIni + 1))}${kaki("adm.kta.massal")}`;
+        <div class="jm-medan"><label for="dJenis">${esc(t("adm.kta.f.jenis"))}</label><select data-ikon="jenis" class="jm-pilih" id="dJenis">${opsiJenis("", true)}</select></div>${tgl(akhirTahun(tahunIni + 1))}<div class="jm-medan"><label class="jm-ag-cek"><input type="checkbox" id="dLewat"><span>${esc(t("adm.kta.f.lewat"))}</span></label></div>${kaki("adm.kta.massal_hitung")}`;
     } else {
       isi = `${kepala(aksi === "cabut" ? "adm.kta.d.cabut" : "adm.kta.d.tolak")}<p>${esc(t(aksi === "cabut" ? "adm.kta.d.cabut_isi" : "adm.kta.d.tolak_isi", { nama: r.nama }))}</p>${kaki("adm.kta.d.ya", true)}`;
     }
@@ -126,7 +126,18 @@ export function panelKta(panel) {
     try {
       let d = null;
       if (aksi === "terbit") d = await api("/api/admin/kta", { metode: "POST", badan: { anggota_id: r.id, jenis: v("dJenis"), berlaku_sampai: tgl, ...(v("dAkun") ? { akun_surel: v("dAkun") } : {}) } });
-      else if (aksi === "massal") d = await api("/api/admin/kta/masa", { metode: "POST", badan: { berlaku_sampai: tgl, ...(v("dJenis") ? { jenis: v("dJenis") } : {}) } });
+      else if (aksi === "massal") {
+        // dua langkah: kiriman pertama hanya menghitung kartu, kiriman kedua menyimpan; isian berubah = hitung ulang
+        const badan = { berlaku_sampai: tgl, lewat: f.querySelector("#dLewat").checked, ...(v("dJenis") ? { jenis: v("dJenis") } : {}) }, sidik = JSON.stringify(badan);
+        if (f.dataset.yakin !== sidik) {
+          const h = await api("/api/admin/kta/masa", { metode: "POST", badan: { ...badan, pratinjau: true } });
+          f.querySelector("#dPesan").innerHTML = pesanHtml("info", [t("adm.kta.massal_pra", { n: angka(h.diubah) }), h.lewat && !badan.lewat ? t("adm.kta.massal_pra_lewat", { n: angka(h.lewat) }) : ""].join(" ").trim());
+          kirim.disabled = !h.diubah; kirim.setAttribute("aria-busy", "false");
+          if (h.diubah) { f.dataset.yakin = sidik; kirim.textContent = t("adm.kta.massal_yakin", { n: angka(h.diubah) }); }
+          return;
+        }
+        d = await api("/api/admin/kta/masa", { metode: "POST", badan });
+      }
       else d = await api("/api/admin/kta/" + r.kta.id, { metode: "PATCH", badan: { aksi, ...(aksi === "setujui" ? { jenis: v("dJenis"), berlaku_sampai: tgl } : {}), ...(aksi === "perpanjang" ? { berlaku_sampai: tgl } : {}) } });
       dlg.close();
       kabari("ok", aksi === "massal" ? t("adm.kta.massal_ok", { n: angka(d.diubah) }) : t("adm.kta.berhasil"));
@@ -148,6 +159,12 @@ export function panelKta(panel) {
   });
   dlg.addEventListener("click", (e) => { if (e.target.closest('[data-d="batal"]')) dlg.close(); });
   dlg.addEventListener("submit", kirimDialog);
+  dlg.addEventListener("change", (e) => {
+    const f = e.target.closest('[data-aksi="massal"]');
+    if (!f) return;
+    delete f.dataset.yakin; f.querySelector("#dPesan").innerHTML = "";
+    const b = f.querySelector("#dKirim"); b.disabled = false; b.textContent = t("adm.kta.massal_hitung");
+  });
   panel.addEventListener("input", debounce((e) => { if (e.target.id === "kCari") { S.cari = e.target.value; S.hal = 1; nanti(() => { saring(); gambar(); }); } }, 200));
   panel.addEventListener("change", (e) => { if (e.target.id === "kStatus") { S.status = e.target.value; S.hal = 1; nanti(() => { saring(); gambar(); }); } });
   muat();

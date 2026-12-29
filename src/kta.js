@@ -184,9 +184,9 @@ export const rute = {
   "POST /api/admin/kta/masa": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);
     const b = await bacaBody(req, 1024);
-    if (typeof b.berlaku_sampai !== "string" || (b.jenis != null && typeof b.jenis !== "string")) return gagal("masukan_salah", 422);
-    const h = await hak.ktaMasa(env, akun, { berlaku_sampai: b.berlaku_sampai, jenis: b.jenis ?? null, ipHash: await ipHash(env, req) });
-    return h ? json({ ok: true, diubah: h.diubah }, 200, PRIVAT) : NONAKTIF();
+    if (typeof b.berlaku_sampai !== "string" || (b.jenis != null && typeof b.jenis !== "string") || [b.lewat, b.pratinjau].some((x) => x !== undefined && typeof x !== "boolean")) return gagal("masukan_salah", 422);
+    const h = await hak.ktaMasa(env, akun, { berlaku_sampai: b.berlaku_sampai, jenis: b.jenis ?? null, lewat: b.lewat, pratinjau: b.pratinjau, ipHash: await ipHash(env, req) });
+    return h ? json({ ok: true, ...h }, 200, PRIVAT) : NONAKTIF();
   },
 
   // aksi: setujui | tolak | perpanjang | cabut

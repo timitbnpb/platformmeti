@@ -50,3 +50,9 @@ test("jawaban angka: dari angka_kunci dan daftar proyek, diam bila ragu", async 
   assert.equal(eb.nilai, d.proyek.baris.filter((x) => !x.ragu && x.prov_kode === "32" && !/^(penyimpanan|baterai|nuklir)/.test(x.tek)).length);
   for (const q of ["proyek surya tahun ini", "proyek besar di Jawa Barat", "surya", "bauran 2019", "berapa kapasitas surya di Bali", "proyek surya belum beroperasi", "harga solar subsidi", "proyek cirata", "berapa gaji direktur"]) assert.equal(jawab(q, d), null, q);
 });
+
+test("norm: CO₂ dan m² sama dengan co2 dan m2; Latin dan Mandarin tidak berubah", async () => {
+  const { norm } = await import("../public/inti/cari_rumus.js");
+  assert.equal(norm("CO₂ per m²"), "co2 per m2");
+  assert.equal(norm("Énergi Surya 太阳能发电"), "energi surya 太阳能发电");
+});

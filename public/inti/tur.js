@@ -8,7 +8,7 @@ import { api, esc, ikon, nanti } from "/inti/umum.js";
 
 const MAKS = 6;
 const dalamSitus = (u) => (typeof u === "string" && /^\/[^/\\]/.test(u) ? u : "");
-let dlg = null, S = null;
+let dlg = null, S = null, meminta = false;
 
 function gambar() {
   const l = S.langkah[S.i], z = bahasa(), b = bahasaData(), akhir = S.i === S.langkah.length - 1, tautan = dalamSitus(l.tautan);
@@ -46,11 +46,13 @@ function siapkan() {
 
 /** Buka tur. Tanpa argumen: jalur pertama yang belum selesai pada versi terbaru (tidak ada = diam). { ulang: true }: jalur dasar lagi, tanpa mencatat. */
 export async function bukaTur({ ulang = false } = {}) {
-  if (dlg?.open) return;
+  if (dlg?.open || meminta) return;
+  meminta = true; // beranda dan kepala halaman bisa memanggil bersamaan
   let tur, teks;
-  try { [tur, teks] = await Promise.all([api("/api/tur"), fetch("/data/teks_tur.json").then((r) => (r.ok ? r.json() : null))]); } catch { return; }
+  try { [tur, teks] = await Promise.all([api("/api/tur"), fetch("/data/teks_tur.json").then((r) => (r.ok ? r.json() : null))]); } catch { meminta = false; return; }
   const pilih = ulang ? (tur.tur || [])[0] : (tur.tur || []).find((x) => x.tampil);
   const langkah = (teks?.langkah?.[pilih?.tur] || []).slice(0, MAKS);
+  meminta = false;
   if (!pilih || !langkah.length) return;
   siapkan();
   S = { tur: pilih.tur, versi: pilih.versi, langkah, i: 0, ulang, tercatat: false };

@@ -24,7 +24,7 @@ export function panelTagihan(host) {
   const teguranKe = (r) => S.teguran.filter((g) => g.anggota_id === r.anggota_id && g.tahun === r.tahun).length;
   const K = (k, tampil, lain = {}) => ({ k, judul: t("itg.k." + k), tampil, ...lain });
   const aksiHtml = (r) => (["terbuka", "menunggu"].includes(r.status)
-    ? `<span class="jm-aksi">${aksiBtnHtml({ "lunas": Number(r.id) }, "centang", "itg.a.lunas")}${r.status === "menunggu" ? aksiBtnHtml({ "tolak": Number(r.id) }, "silang", "itg.a.tolak") : ""}${teguranKe(r) < 2 ? aksiBtnHtml({ "tegur": Number(r.id) }, "surel", "itg.a.tegur") : ""}${aksiBtnHtml({ "batal": Number(r.id) }, "blokir", "itg.a.batal", "jm-tbl-bahaya")}</span>` : (r.catatan ? `<small class="jm-bantu">${esc(r.catatan)}</small>` : ""));
+    ? `<span class="jm-aksi">${aksiBtnHtml({ "lunas": Number(r.id) }, "centang", "itg.a.lunas")}${aksiBtnHtml({ "kategori": Number(r.id) }, "ubah", "itg.a.kategori")}${r.status === "menunggu" ? aksiBtnHtml({ "tolak": Number(r.id) }, "silang", "itg.a.tolak") : ""}${teguranKe(r) < 2 ? aksiBtnHtml({ "tegur": Number(r.id) }, "surel", "itg.a.tegur") : ""}${aksiBtnHtml({ "batal": Number(r.id) }, "blokir", "itg.a.batal", "jm-tbl-bahaya")}</span>` : (r.catatan ? `<small class="jm-bantu">${esc(r.catatan)}</small>` : ""));
   function gambar() {
     pasangTabel(el, {
       baris: S.baris, per: 20, cari: true, kosong: "itg.kosong", galatHtml: keadaan, csv: { nama: "tagihan-iuran-" + S.tahun, kepala: ["nomor", "nama", "tahun", "kategori", "nominal", "jatuh_tempo", "status", "dibayar_pada"], baris: (r) => [r.nomor, r.nama, r.tahun, r.kategori, r.nominal, r.jatuh_tempo, r.status, r.dibayar_pada] },
@@ -44,7 +44,7 @@ export function panelTagihan(host) {
     catch (e) { el.innerHTML = keadaan(e.kode || "umum"); return; }
     nanti(gambar);
   }
-  const aksi = async (id, badan, pesan) => { await api("/api/iuran-tagihan/" + id, { metode: "PATCH", badan }); kabari("ok", t(pesan)); muat(); };
+  const aksi = async (id, badan, pesan) => { await api("/api/iuran-tagihan/" + id, { metode: "PATCH", badan }).then((h) => kabari("ok", [t(pesan), "kta_sampai" in h ? (h.kta_sampai ? t("itg.a.lunas_kta", { tanggal: tanggal(h.kta_sampai, { gaya: "panjang" }) }) : t("itg.a.lunas_tanpa_kta")) : ""].join(" ").trim())); muat(); };
 
   /* buat tagihan: baris basis dikirim 200 per kiriman, kemajuan ditulis sebagai teks */
   function bukaBuat() {
@@ -56,7 +56,7 @@ export function panelTagihan(host) {
       kirim: async (isi) => {
         const maju = d.querySelector(".bo-status");
         const basis = (await api("/api/admin/anggota-basis")).baris.filter((r) => !r.tanda && r.status !== "wafat" && r.iuran?.[isi.tahun] !== "1");
-        const butir = basis.flatMap((r) => (JENIS_OTOMATIS.includes(r.jenis) ? [{ anggota_id: r.id }] : JENIS_PILIH.includes(r.jenis) && isi["kat_" + r.jenis] ? [{ anggota_id: r.id, kategori: isi["kat_" + r.jenis] }] : []));
+        const butir = basis.flatMap((r) => (JENIS_OTOMATIS.includes(r.jenis) ? [{ anggota_id: r.id }] : JENIS_PILIH.includes(r.jenis) && isi["kat_" + r.jenis] ? [{ anggota_id: r.id, kategori_cadangan: isi["kat_" + r.jenis] }] : []));
         if (!butir.length) throw { teks: t("itg.b.tak_ada") };
         const h = { dibuat: 0, dilewati: 0, tanpa: 0 };
         for (let i = 0; i < butir.length; i += 200) {
@@ -76,11 +76,12 @@ export function panelTagihan(host) {
   host.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
-    const d = b.dataset, r = S.baris.find((x) => x.id === Number(d.lunas || d.tolak || d.batal || d.tegur));
+    const d = b.dataset, r = S.baris.find((x) => x.id === Number(d.lunas || d.kategori || d.tolak || d.batal || d.tegur));
     if ("buat" in d) bukaBuat();
     else if (d.aksi === "ulang") { el.innerHTML = hantuHtml(4); muat(); }
     else if (!r) return;
-    else if (d.lunas) jendelaBorang({ judul: t("itg.a.lunas_j", { nomor: r.nomor }), tombol: t("itg.a.lunas"), medan: [{ nama: "dibayar_pada", label: "itg.f.dibayar", jenis: "tanggal", wajib: true, nilai: hariIni() }, { nama: "catatan", label: "itg.f.catatan", jenis: "teks", maks: 300, penuh: true }], kirim: (isi) => aksi(r.id, { aksi: "lunas", ...isi }, "itg.a.lunas_ok") });
+    else if (d.lunas) jendelaBorang({ judul: t("itg.a.lunas_j", { nomor: r.nomor }), tombol: t("itg.a.lunas"), isiHtml: () => `<p class="jm-bantu">${esc(t("itg.a.lunas_d"))}</p>`, medan: [{ nama: "dibayar_pada", label: "itg.f.dibayar", jenis: "tanggal", wajib: true, nilai: hariIni() }, { nama: "catatan", label: "itg.f.catatan", jenis: "teks", maks: 300, penuh: true }], kirim: (isi) => aksi(r.id, { aksi: "lunas", ...isi }, "itg.a.lunas_ok") });
+    else if (d.kategori) jendelaBorang({ judul: t("itg.a.kategori_j", { nomor: r.nomor }), tombol: t("itg.a.kategori"), ikonTombol: "ubah", isiHtml: () => `<p class="jm-bantu">${esc(t("itg.a.kategori_d"))}</p>`, medan: [{ nama: "kategori", label: "itg.k.kategori", jenis: "pilih", wajib: true, nilai: r.kategori, opsi: KATEGORI.map((k) => [k, t("itg.kat." + k)]) }], kirim: (isi) => aksi(r.id, { aksi: "kategori", ...isi }, "itg.a.kategori_ok") });
     else if (d.tolak) jendelaBorang({ judul: t("itg.a.tolak_j", { nomor: r.nomor }), tombol: t("itg.a.tolak"), ikonTombol: "silang", medan: [{ nama: "catatan", label: "itg.f.alasan", jenis: "teks", wajib: true, min: 3, maks: 300, penuh: true }], kirim: (isi) => aksi(r.id, { aksi: "tolak", ...isi }, "itg.a.tolak_ok") });
     else if (d.batal) jendelaBorang({ judul: t("itg.a.batal_j", { nomor: r.nomor }), tombol: t("itg.a.batal"), ikonTombol: "blokir", isiHtml: () => `<p class="jm-bantu">${esc(t("itg.a.batal_d"))}</p>`, medan: [{ nama: "catatan", label: "itg.f.alasan", jenis: "teks", wajib: true, min: 3, maks: 300, penuh: true }], kirim: (isi) => aksi(r.id, { aksi: "batal", ...isi }, "itg.a.batal_ok") });
     else if (d.tegur) jendelaBorang({ judul: t("itg.a.tegur_j", { nama: r.nama || r.nomor, n: angka(teguranKe(r) + 1) }), tombol: t("itg.a.tegur"), ikonTombol: "surel", isiHtml: () => `<p class="jm-bantu">${esc(t("itg.a.tegur_d"))}</p>`,

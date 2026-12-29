@@ -14,6 +14,7 @@ import { geserPanel } from "/inti/panel_geser.js";
 import { PROV } from "/penerbit.js";
 import { estPil, hipPil } from "/inti/bukti.js";
 import { mwProyek } from "/inti/mw.js";
+import { regionalDari } from "/inti/plts_atap_rumus.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -83,7 +84,6 @@ for (const r of RUPTL.baris) {
 }
 
 /* regional kuota PLTS atap menurut kode provinsi */
-const regionalDari = (kode) => { const d = Number(String(kode).slice(0, 2)); return d >= 11 && d <= 21 ? "sum" : (d >= 31 && d <= 36) || d === 51 ? "jmb" : d >= 61 && d <= 65 ? "kal" : "smpnt"; };
 
 /* ---------- kerangka ---------- */
 const hl = (n) => `<span class="jm-hl">${esc(n)}</span>`;

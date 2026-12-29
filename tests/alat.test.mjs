@@ -76,9 +76,10 @@ test("B12 biogas", () => {
 });
 
 test("B01, B02, B09 memakai mesin yang ada dan data asli", () => {
-  // tagihan / tarif = kWh sebulan; panel dibatasi daya tersambung
-  const r = hitung("B01", { tagihan: "1500000", daya: "1300" });
-  dekat(angka(r, "kwp"), 1.3); assert.ok(r.catatan.some((c) => c[0] === "dibatasi_daya"));
+  // ukuran mengikuti pemakaian siang (bawaan contoh 40%); daya tersambung hanya peringatan; pada 100% atap 40 m2 membatasi 12 panel 550 Wp
+  const r = hitung("B01", { tagihan: "1500000", daya: "1300", siang: "100" });
+  dekat(angka(hitung("B01", { tagihan: "1500000" }), "hemat_bulan"), 600000, 1);
+  dekat(angka(r, "kwp"), 6.6); assert.ok(r.catatan.some((c) => c[0] === "lewat_daya"));
   assert.ok(angka(hitung("B02", {}), "hemat_bulan") > 0);
   // 500 kWh/hari: diesel 20000 x 0,28 + 500 = 6.100; EBT 2.880; hemat (3.220) x 182.500 = 587,65 juta
   dekat(angka(hitung("B09", { kwh: "500", solar: "20000", sfc: "0.28", om: "500", ebt: "2880" }), "hemat_tahun"), 587650000, 1);

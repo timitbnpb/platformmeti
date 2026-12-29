@@ -35,12 +35,12 @@ function hasilHtml() {
   const umur = um.umur_tahun.nilai;
   const balik = h.balikModalTahun === null ? t("plts.balik_lebih", { n: angka(umur) }) : t("plts.tahun", { n: angka(h.balikModalTahun, { desimal: 1 }) });
   const peringatan = [
-    h.dibatasiDaya ? t("plts.cap", { ideal: angka(h.kwpIdeal, { desimal: 1 }), batas: angka(h.batasKwp, { desimal: 1 }) }) : "",
+    h.melebihiDaya ? t("plts.cap", { ideal: angka(h.kwp, { desimal: 1 }), batas: angka(h.dayaKwp, { desimal: 1 }) }) : "",
     h.subsidi ? t("plts.subsidi") : "",
   ].filter(Boolean).map((p) => `<p class="jm-pa-war">${ikon("peringatan", 18)}<span>${esc(p)}</span></p>`).join("");
   const langkah = [
     ["kalkulator", "f1", t("plts.l1", { tagihan: rp(S.tagihan), tarif: angka(g.tarif_idr_per_kwh, { desimal: 2 }), kwh: angka(h.kwhBulan) })],
-    ["tek-surya", "f2", t("plts.l2", { kwh: angka(h.kwhTahun), pv: angka(pv.pvout_kwh_per_kwp_tahun), porsi: angka(a.pakai_sendiri_persen.nilai), kwp: angka(h.kwpIdeal, { desimal: 1 }) })],
+    ["tek-surya", a.porsi_siang_persen ? "f2s" : "f2", t(a.porsi_siang_persen ? "plts.l2s" : "plts.l2", { siang: angka(a.porsi_siang_persen?.nilai), kwh: angka(h.kwhTahun), pv: angka(pv.pvout_kwh_per_kwp_tahun), porsi: angka(a.pakai_sendiri_persen.nilai), kwp: angka(h.kwpIdeal, { desimal: 1 }) })],
     ["perisai", "f3", t("plts.l3", { kwp: angka(h.kwp, { desimal: 1 }), prod: angka(h.produksiKwhTahun) })],
     ["grafik", "f4", t("plts.l4", { pakai: angka(h.pakaiSendiriKwhTahun), tarif: angka(g.tarif_idr_per_kwh, { desimal: 2 }), hemat: rp(h.penghematanTahun), om: rp(h.omTahun), bersih: rp(h.penghematanBersihTahun) })],
     ["kalender", "f5", t("plts.l5", { capex: rp(h.capex), harga: rp(a.harga_per_kwp_idr.nilai), degr: angka(um.degradasi_persen_per_tahun.nilai, { desimal: 1 }), inv: angka(um.ganti_inverter_tahun.nilai), balik })],

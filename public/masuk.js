@@ -22,6 +22,8 @@ document.documentElement.classList.add("jm-fokus-akun");
 if (saya.masuk === false && !saya.galat) navigator.serviceWorker?.getRegistration().then((r) => r && import("/inti/pwa.js").then((m) => m.bersihkanPerangkat())).catch(() => {});
 for (const id of ["kepala", "kaki", "pita", "subnav"]) document.getElementById(id)?.remove();
 const halaman = document.body.dataset.halaman;
+// penanda untuk inti/kepala.js: halaman pertama sesudah masuk (sandi, TOTP, atau Google) memeriksa tur pengenalan sekali, di mana pun mendaratnya
+if (halaman === "masuk" && !saya.masuk) try { sessionStorage.setItem("jm-tur-cek", "1"); } catch { /* tanpa penyimpanan: tur tetap tampil di beranda */ }
 const params = new URLSearchParams(location.search);
 const ke = params.get("ke") ? amanKe(params.get("ke")) : "/saya"; // tanpa tujuan: halaman pertama setelah masuk = METI untuk saya
 const $ = (id) => document.getElementById(id);

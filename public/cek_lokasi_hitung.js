@@ -55,3 +55,14 @@ export function skorLokasi(i) {
 }
 
 export const kelasSkor = (s) => (s == null ? null : s >= 70 ? "tinggi" : s >= 45 ? "sedang" : "rendah");
+
+/** Sambungan diukur ke gardu: saluran tegangan tinggi tidak bisa disambung tanpa gardu baru. null = tidak ada data gardu. */
+export const kmSambung = (j) => (j?.gardu && Number.isFinite(j.gardu.km) ? j.gardu.km : null);
+
+/** Tautan kalkulator dengan isian titik ini. PVOUT hanya ke alat berisian pvout (bukan gti); jarak jaringan hanya ke PLTS darat. */
+export function tautanHitung({ prov, pvout, km }) {
+  const ada = (x, min, maks) => Number.isFinite(x) && x >= min && x <= maks;
+  const buat = (alat, isi) => ({ alat, href: `/hitung#${alat}?${new URLSearchParams({ prov, ...isi })}` });
+  const p = ada(pvout, 800, 2200) ? { pvout: String(Math.round(pvout)) } : {};
+  return [buat("plts-darat", ada(km, 0, 100) ? { jarak: String(Math.round(km * 10) / 10) } : {}), buat("pltb", {}), buat("plts-usaha", p), buat("plts-rumah", p)];
+}

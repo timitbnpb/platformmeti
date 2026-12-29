@@ -1,6 +1,6 @@
 /* /biaya-listrik, bagian pasar listrik: HBA batubara, harga dan volume DMO, tarif per golongan, subsidi, biaya bahan bakar PLTU lawan EBT (EST). Data statis /data/pasar_listrik.json. */
 import { esc, nanti, hantuHtml, debounce, ikon, rupiah } from "/inti/umum.js";
-import { t, angka } from "/i18n.js";
+import { t, angka, tanggal } from "/i18n.js";
 import { exHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { buktiHtml } from "/inti/bukti.js";
@@ -16,6 +16,11 @@ const rp = (v) => rupiah(v, { desimal: Number.isInteger(v) ? 0 : 2 });
 const bukti = (k) => buktiHtml(k, { tag: "span" });
 const src = (...id) => sumberLipat(id.map((i) => { const s = d.sumber.find((x) => x.id === i); return { sumber: s.penerbit, halaman: s.judul, url: s.url, tanggal: s.tanggal_akses }; }));
 const akhir = (a) => a.at(-1);
+/* periode dan dasar hukum tarif berlaku; bila periodenya sudah lewat, katakan terus terang */
+const berlakuTeks = () => {
+  const b = d.tarif.berlaku, tgl = (x) => tanggal(x, { gaya: "panjang" }), hari = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10); /* tanggal WIB */
+  return t("psl.s.berlaku", { dari: tgl(b.dari), sampai: tgl(b.sampai), dasar: b.dasar_hukum }) + (hari > b.sampai ? " " + t("psl.s.berakhir") : "");
+};
 const x = (th) => { const [y, q] = th.split("-Q").map(Number); return y + (q - 1) / 4; };
 const thIni = () => thBbm || akhir(d.analisis.tahunan).tahun;
 
@@ -32,7 +37,7 @@ function rangka() {
     ex({ id: "dmo", ikon: "tabel", topik: t("psl.ey.dmo"), judulHtml: hlHtml("psl.t.dmo", "USD 70", { th: d.dmo.tidak_berubah_sejak, mt: n1(v1.ke_pembangkit_listrik_t / 1e6, 0), tahun: v1.tahun }), subHtml: esc(t("psl.s.dmo")), csv: true,
       isiHtml: `<div id="tb-dmo" class="ih-tabel"></div><h3 class="jm-ex-sj">${esc(t("psl.j.volume"))}</h3><div id="g-vol" class="ih-bagan"></div><div id="tb-vol" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("psl.n.dmo"))}</p>${src("kepmen-1395-2018", "esdm-dmo-2020", "kepmen-255-2020", "warta-dmo-267", "bisnis-dmo-2026-02", "cnbc-dmo-2026-06", "hessi-2024")}` }),
     ex({ id: "tarif", ikon: "kalkulator", topik: t("psl.ey.tarif"), judulHtml: hlHtml("psl.t.tarif", rp(1444.7), { th: "2020 Q4", n: SERI.length }) + est, subHtml: esc(t("psl.s.tarif")), csv: true,
-      isiHtml: `${legendaHtml(SERI.map((k) => ({ id: k, kelas: KLS[k], label: t("psl.seri." + k) })))}<div id="g-tarif" class="ih-bagan"></div><h3 class="jm-ex-sj">${esc(t("psl.j.golongan"))}</h3><div id="tb-tarif" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("psl.n.tarif"))}</p>${src("stat-gatrik-2024", "esdm-tarif-2019q1", "esdm-tarif-2020q1", "esdm-tarif-2020q4", "esdm-tarif-2022q3", "katadata-tarif-2025q4", "detik-900va-2017")}` }),
+      isiHtml: `${legendaHtml(SERI.map((k) => ({ id: k, kelas: KLS[k], label: t("psl.seri." + k) })))}<div id="g-tarif" class="ih-bagan"></div><h3 class="jm-ex-sj">${esc(t("psl.j.berlaku"))}</h3><p class="jm-bantu">${esc(berlakuTeks())}</p><div id="tb-berlaku" class="ih-tabel"></div><h3 class="jm-ex-sj">${esc(t("psl.j.golongan"))}</h3><div id="tb-tarif" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("psl.n.tarif"))}</p>${src("pln-tariff-adjustment-2026q4", "stat-gatrik-2024", "esdm-tarif-2019q1", "esdm-tarif-2020q1", "esdm-tarif-2020q4", "esdm-tarif-2022q3", "katadata-tarif-2025q4", "detik-900va-2017")}` }),
     ex({ id: "subsidi", ikon: "kartu", topik: t("psl.ey.subsidi"), judulHtml: hlHtml("psl.t.subsidi", `Rp${n1(s1.subsidi_rp_triliun, 2)} T`, { a: `Rp${n1(s0.subsidi_rp_triliun, 2)} T`, ta: s0.tahun, tb: s1.tahun }), subHtml: esc(t("psl.s.subsidi")), csv: true,
       isiHtml: `<div id="g-sub" class="ih-bagan"></div><div id="tb-sub" class="ih-tabel"></div><h3 class="jm-ex-sj">${esc(t("psl.j.pagu"))}</h3><div id="tb-pagu" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("psl.n.subsidi"))}</p>${src("stat-gatrik-2024", "listrikindonesia-subsidi-2024", "investortrust-subsidi-2026", "katadata-subsidi-2026")}` }),
     ex({ id: "bbm-ebt", ikon: "analisis", topik: t("psl.ey.bbm"), judulHtml: hlHtml("psl.t.bbm", `${n1(ts.selisih_sen_kwh, 2)} ${t("psl.sat")}`, { tahun: ts.tahun, dmo: n1(ts.biaya_bbm_dmo_sen_kwh, 2), hba: n1(ts.biaya_bbm_hba_sen_kwh, 2), pk: `USD ${n1(pk.subsidi_tersirat_usd_miliar, 1)}`, tp: pk.tahun }) + est, subHtml: esc(t("psl.s.bbm")), csv: true,
@@ -75,6 +80,10 @@ function tabelTabel() {
   ], baris: vol });
   const i24 = d.tarif.tahun.indexOf(2024);
   const disp = (g) => (1 - g.tarif_rp_kwh[i24] / g.keekonomian_rp_kwh[i24]) * 100;
+  tabel($("tb-berlaku"), { satuan: "psl.u.golongan", per: 13, urutAwal: 0, menurun: false, kolom: [
+    { label: t("psl.c.golongan"), v: (r) => r.i, f: (r) => esc([r.kode, r.batas_daya].filter(Boolean).join(", ")) },
+    { label: t("psl.c.berlaku"), num: true, v: (r) => r.rp_kwh, f: (r) => esc(rp(r.rp_kwh)) + (r.jenis === "tunggal" ? "" : ` <span class="jm-bantu">${esc(t("psl.tarif." + r.jenis))}</span>`) },
+  ], baris: d.tarif.berlaku.golongan.map((r, i) => ({ ...r, i })) });
   tabel($("tb-tarif"), { satuan: "psl.u.golongan", per: 10, urutAwal: 5, kolom: [
     { label: t("psl.c.golongan"), v: (r) => r.kode, f: (r) => `<span class="ih-ti"><span class="${r.subsidi ? "ih-s3" : "ih-s1"}">${ikon(r.subsidi ? "orang" : "kalkulator", 20)}</span><span>${esc(r.nama)} (${esc(r.kode)})</span></span>` },
     { label: t("psl.c.jenis"), v: (r) => (r.subsidi ? 1 : 0), f: (r) => esc(t(r.subsidi ? "psl.jn.sub" : "psl.jn.non")) },

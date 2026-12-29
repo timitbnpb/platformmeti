@@ -6,6 +6,10 @@ import { grid, faktorGrid, SUMBER_GRID } from "./investor.js";
 const dari = (A, k, a, sat, lain) => ({ k, nilai: A[a].nilai, sat, asal: A[a], ...lain });
 const daerah = (D) => D.rued.baris.filter((b) => b.realisasi);
 
+function kalorBatubara(D) {
+  const a = D.hitung_asumsi.asumsi.nilai_kalor_batubara, s = D.hitung_asumsi.sumber.find((x) => x.id === a.sumber_id);
+  return { k: "kalor", nilai: a.nilai, sat: "gj_t", asal: { sumber: s.judul, tahun: a.tanggal.slice(0, 4), url: s.url, tingkat: a.tingkat_bukti } };
+}
 export const ALAT_USAHA = [
   {
     id: "B17", ikon: "perisai", untuk: "investor", data: ["alat_asumsi"], rumus: 2,
@@ -55,14 +59,15 @@ export const ALAT_USAHA = [
     sumber: () => [],
   },
   {
-    id: "B23", ikon: "industri", untuk: "industri", data: ["karbon_pasar"], rumus: 4,
+    id: "B23", ikon: "industri", untuk: "industri", data: ["karbon_pasar", "hitung_asumsi"], rumus: 4,
     medan: (D, v) => [
       { k: "produksi", nilai: 100000, sat: "t_produk" }, { k: "listrik", nilai: 50000, sat: "mwh_tahun" }, { k: "bersih", nilai: 0, sat: "mwh_tahun" }, grid(D),
       { k: "bahan", nilai: "batubara", opsi: Object.keys(BAHAN_BAKAR).map((x) => ({ v: x, k: "bakar_" + x })) },
+      ...((v.bahan ?? "batubara") === "batubara" ? [kalorBatubara(D)] : []),
       { k: "pakai", nilai: 0, sat: "bakar_" + (v.bahan ?? "batubara") }, { k: "proses", nilai: 0, sat: "t_tahun" },
     ],
     hitung: (v, D) => {
-      const r = emisiProduk({ ...v, fe: faktorGrid(D, v.grid)?.intensitas_t_per_mwh });
+      const r = emisiProduk({ ...v, fe: faktorGrid(D, v.grid)?.intensitas_t_per_mwh, efBatubara: D.hitung_asumsi.asumsi.faktor_emisi_batubara.nilai });
       return r && {
         utama: ["emisi_per_ton", r.perTon, "tco2_t", 3],
         rinci: [["emisi_total", r.total, "t_tahun", 0], ["emisi_listrik", r.dariListrik, "t_tahun", 0], ["emisi_bakar", r.dariBakar, "t_tahun", 0]],

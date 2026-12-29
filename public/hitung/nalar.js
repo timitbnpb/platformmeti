@@ -132,9 +132,13 @@ export function dariAlamat(alat, teks) {
   for (const i of alat.isian) {
     const s = q.get(i.id);
     if (s == null || s === "") continue;
-    if (ANGKA.has(i.jenis)) out[i.id] = Number(s);
+    /* alamat bisa ditulis siapa saja: angka dibatasi ke rentang isian, nilai tak dikenal dibuang */
+    const batas = (x) => Math.min(i.maks ?? Infinity, Math.max(i.min ?? 0, x));
+    if (ANGKA.has(i.jenis)) { if (Number.isFinite(Number(s))) out[i.id] = batas(Number(s)); }
     else if (i.jenis === "saklar") out[i.id] = s === "true";
-    else if (i.jenis === "bulanan") out[i.id] = s.split(",").map(Number);
+    else if (i.jenis === "bulanan") { const a = s.split(",").map(Number); if (a.length === 12 && a.every(Number.isFinite)) out[i.id] = a.map(batas); }
+    else if (i.jenis === "pilihan") { if (i.pilihan.includes(s)) out[i.id] = s; }
+    else if (i.jenis === "provinsi") { if (/^\d{2}$/.test(s)) out[i.id] = s; }
     else out[i.id] = s;
   }
   return out;

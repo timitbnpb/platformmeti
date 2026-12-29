@@ -57,6 +57,7 @@ export function panelAkun(panel, { peran: peranSaya, kabari }) {
 
   panel.innerHTML = `<div id="tabAkun">${kepalaTab("orang", "ak.ey", "ak.j", "ak.d")}
     <section id="akAju" aria-live="polite"></section>
+    <section id="akLepas" aria-live="polite"></section>
     <div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-a="baru">${ikon("tambah", 18)}<span>${esc(t("admin.buat"))}</span></button></div>
     <div id="akDaftar"></div>
     <dialog class="jm-lembar jm-ak-lembar" id="akLaci" aria-labelledby="akJ"></dialog>
@@ -122,6 +123,26 @@ export function panelAkun(panel, { peran: peranSaya, kabari }) {
       const h = await api("/api/admin/surel-usul", { metode: "POST", badan: { butir: d.usul.map((u) => ({ akun_id: u.akun_id, nama: u.nama })) } });
       kabari("ok", t("ak.usul_hasil", { n: angka(h.usul.length) }));
     } catch (e) { kabari("galat", galatTeks(e.kode || "umum")); }
+  }
+
+  /* ---------- akun pengurus tanpa jabatan aktif (menurut SK); turunkan selalu lewat tombol, tidak otomatis ---------- */
+  let lepas = [];
+  async function muatLepas() {
+    const el = $("akLepas");
+    let d;
+    try { d = await api("/api/admin/akun?tanpa_jabatan=1&urut=nama"); } catch (e) { el.innerHTML = e.kode === "fitur_belum_aktif" ? "" : pesanHtml("galat", galatTeks(e.kode || "umum")); return; }
+    lepas = d.akun;
+    el.innerHTML = lepas.length ? `<details class="jm-ak-lipat"><summary>${ikon("orang", 18)}<span>${esc(t("ak.lepas", { n: angka(d.total) }))}</span></summary><p class="jm-bantu">${esc(t("ak.lepas_d"))}</p><div class="jm-ak-aju"><ul>${lepas.map((a) => `<li><div><strong>${esc(a.nama)}</strong><small>${esc(a.surel)}</small></div><div class="jm-sel-aksi">${tombolHtml("silang", "ak.turunkan", "jm-tbl-bahaya", () => `type="button" data-a="turunkan" data-id="${esc(a.id)}"`)}</div></li>`).join("")}</ul></div></details>` : "";
+  }
+  async function turunkan(id) {
+    const a = lepas.find((x) => String(x.id) === id);
+    if (!a || (await konfirmasi({ judul: t("ak.turunkan"), tombol: t("ak.turunkan"), bahaya: true, isiHtml: () => `<p>${esc(t("ak.turunkan_tanya", { nama: a.nama }))}</p>` })) === null) return;
+    try {
+      await api("/api/admin/akun/" + a.id, { metode: "PATCH", badan: { peran: "anggota" } });
+      kabari("ok", t("admin.tersimpan"));
+      tabel.muatUlang();
+    } catch (e) { kabari("galat", galatTeks(e.kode || "umum")); }
+    muatLepas();
   }
 
   /* ---------- pengajuan ganti surel ---------- */
@@ -338,4 +359,5 @@ export function panelAkun(panel, { peran: peranSaya, kabari }) {
   });
 
   muatAju();
+  muatLepas();
 }

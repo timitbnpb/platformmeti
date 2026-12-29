@@ -1,6 +1,6 @@
 /* Baris hasil cari bersama (palet + /cari): lambang/logo/ikon jenis, judul dengan sorotan lewat DOM (bukan innerHTML), sub, label bukti. */
 import { ikon } from "/inti/umum.js";
-import { kata, norm } from "/inti/cari_rumus.js";
+import { kata, norm, awalanCocok } from "/inti/cari_rumus.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { buktiHtml } from "/inti/bukti.js";
 
@@ -12,7 +12,7 @@ export function sorotDom(el, teks, q) {
   for (const m of s.split(/(\p{L}[\p{L}\p{N}]*|\p{N}+)/u)) {
     if (!m) continue;
     const n = norm(m);
-    if (n && qk.some((k) => n.startsWith(k))) { const mk = document.createElement("mark"); mk.textContent = m; el.append(mk); } else el.append(m);
+    if (n && qk.some((k) => awalanCocok(n, k))) { const mk = document.createElement("mark"); mk.textContent = m; el.append(mk); } else el.append(m);
   }
   return el;
 }

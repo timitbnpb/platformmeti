@@ -84,7 +84,7 @@ export {
   orangRevisi, orgTerbit
 } from "./hak/klaim.js";
 export {
-  TEK_KERJA, JENJANG_KERJA, kerjaTerbit, kerjaSaya, kerjaPasang, kerjaAntrean, kerjaPutus
+  TEK_KERJA, JENJANG_KERJA, kerjaTerbit, kerjaSaya, kerjaPasang, kerjaAntrean, kerjaPutus, kerjaTurunkan, kerjaTutup
 } from "./hak/kerja.js";
 export {
   JENIS_WILAYAH, wilayahKode, wilayahAkunDaftar, wilayahAkunTaut, wilayahAkunLepas, wilayahAjuanBaru, wilayahSaya,
@@ -143,7 +143,7 @@ export {
   lencanaOrganisasi, laporanProyek, PLAFON_PENGINGAT, surelKeluarRingkas, buletinPutus
 } from "./hak/surel_keluar.js";
 export {
-  JENIS_IURAN, iuranSaya, iuranBuat, iuranAntrean, iuranBuktiBerkas, iuranPutus, iuranBuktiBayar
+  JENIS_IURAN, kategoriKta, iuranSaya, iuranBuat, iuranAntrean, iuranBuktiBerkas, iuranPutus, iuranBuktiBayar
 } from "./hak/iuran.js";
 export {
   PERWAKILAN, PERAN_ORG, MASA_UNDANGAN, orgPeran, orgSayaDaftar, orgDaftar, orgUndang, orgBatalUndangan, orgTerima,

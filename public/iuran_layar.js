@@ -18,7 +18,7 @@ export async function pasangIuran(w, dlg) {
   if (!d.boleh && !d.riwayat.length) { w.replaceChildren(); return; }
   const menunggu = d.riwayat.find((r) => r.status === "menunggu" && r.jalur === "bukti");
   const bayar = !d.boleh ? "" : `<dl class="kta-dl"><div><dt>${esc(t("kta.kartu.berlaku"))}</dt><dd>${esc(tanggal(d.kta.berlaku_sampai, { gaya: "panjang" }))}</dd></div><div><dt>${esc(t("iu.tarif"))}</dt><dd><b>${esc(rp(d.tarif))}</b></dd></div></dl>
-    <p class="kta-bantu">${esc(t("iu.ket"))}</p>
+    <p class="kta-bantu">${esc(t("iu.ket"))} ${esc(t("iu.tahun", { tahun: d.kta.tahun_iuran }))}</p>
     ${d.online ? `<div class="kta-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-iu="online">${ikon("kartu", 18)}<span>${esc(t("iu.online"))}</span></button></div>` : ""}
     ${!d.bukti ? "" : menunggu ? `<p class="kta-bantu" role="status">${pilStatus("menunggu")} ${esc(t("iu.bukti.menunggu"))}</p>` : `<div class="iu-bukti"><h3>${esc(t("iu.bukti.j"))}</h3>
       <p class="kta-bantu">${esc(t("iu.bukti.rek", { bank: d.rekening.bank || "-", nomor: d.rekening.nomor, nama: d.rekening.nama || "-", jumlah: rp(d.tarif) }))}${d.rekening.catatan ? " " + esc(d.rekening.catatan) : ""}</p>

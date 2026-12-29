@@ -1,6 +1,6 @@
 /* /admin tab Buku kas (0071): ringkasan 12 bulan, kepatuhan iuran, catat, dan batalkan dengan baris balik. */
 import { t, angka, tanggal, namaBulan } from "/i18n.js";
-import { api, esc, ikon, nanti, hantuHtml, kosongHtml } from "/inti/umum.js";
+import { api, esc, ikon, nanti, hantuHtml, kosongHtml, pesanHtml } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
 import { jendelaBorang } from "/inti/borang.js";
@@ -14,7 +14,7 @@ function ringkasHtml(bulan) {
   const J = [t("kas.bulan"), t("kas.masuk"), t("kas.dari_situs"), t("kas.keluar"), t("kas.saldo")];
   return tabelHtml(J, bulan.toReversed(), (b) => `<tr>${selHtml(J[0], esc(`${namaBulan(b.bulan + "-01", "panjang")} ${b.bulan.slice(0, 4)}`))}${selHtml(J[1], esc(rp(b.masuk)), 1)}${selHtml(J[2], esc(rp(b.sistem)), 1)}${selHtml(J[3], esc(rp(b.keluar)), 1)}${selHtml(J[4], esc(rp(b.saldo)), 1)}</tr>`);
 }
-const uraianHtml = (x) => (x.sumber === "buku" ? esc(x.uraian) + (x.balik_dari ? `<br><small>${esc(t("kas.balik_ket", { alasan: x.alasan }))}</small>` : "") + (x.dibalik ? ` <span class="jm-pil jm-pil-warn">${esc(t("kas.dibatalkan"))}</span>` : "") : esc(t("kas.iuran_otomatis")));
+const uraianHtml = (x) => (x.sumber === "buku" ? esc(x.uraian) + (x.balik_dari ? `<br><small>${esc(t("kas.balik_ket", { alasan: x.alasan }))}</small>` : "") + (x.dibalik ? ` <span class="jm-pil jm-pil-warn">${esc(t("kas.dibatalkan"))}</span>` : "") + (x.mungkin_ganda ? ` <span class="jm-pil jm-pil-warn">${esc(t("kas.ganda"))}</span>` : "") : esc([t(x.kategori === "acara" ? "kas.acara_otomatis" : "kas.iuran_otomatis"), x.uraian].filter(Boolean).join(" ")));
 const aksiHtml = (x) => (x.ada_bukti ? `<a class="jm-tbl jm-tbl-kecil" href="/api/admin/kas/${Number(x.id)}/bukti" download>${ikon("unduh", 16)}<span>${esc(t("kas.bukti"))}</span></a>` : "")
   + (x.sumber === "buku" && !x.balik_dari && !x.dibalik ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-balik="${Number(x.id)}">${ikon("tutup", 16)}<span>${esc(t("kas.batalkan"))}</span></button>` : "");
 function bukuHtml(baris) {
@@ -23,7 +23,7 @@ function bukuHtml(baris) {
 }
 export function panelKas(panel) {
   let hal = 1;
-  panel.innerHTML = `${kepalaTab("grafik", "kas.ey", "kas.j", "kas.d")}<div class="bo-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-catat>${ikon("tambah", 16)}<span>${esc(t("kas.catat"))}</span></button></div><h3>${esc(t("kas.ringkas"))}</h3><div class="kas-ringkas">${hantuHtml(4)}</div><h3>${esc(t("kas.buku"))}</h3><div class="kas-buku">${hantuHtml(4)}</div>`;
+  panel.innerHTML = `${kepalaTab("grafik", "kas.ey", "kas.j", "kas.d")}<div class="bo-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-catat>${ikon("tambah", 16)}<span>${esc(t("kas.catat"))}</span></button></div><div class="kas-ingat" aria-live="polite"></div><h3>${esc(t("kas.ringkas"))}</h3><div class="kas-ringkas">${hantuHtml(4)}</div><h3>${esc(t("kas.buku"))}</h3><div class="kas-buku">${hantuHtml(4)}</div>`;
   const ringkas = panel.querySelector(".kas-ringkas"), buku = panel.querySelector(".kas-buku");
   const muat = async () => {
     try {
@@ -31,6 +31,7 @@ export function panelKas(panel) {
       nanti(() => {
         const { berlaku, terbit } = r.patuh;
         ubinKepala(panel, [{ ikon: "grafik", nilai: rp(r.bulan.at(-1).saldo), label: t("kas.saldo") }, { ikon: "kartu", nilai: terbit ? angka((berlaku / terbit) * 100) + "%" : "-", label: t("kas.patuh", { n: angka(berlaku), total: angka(terbit) }) }]);
+        panel.querySelector(".kas-ingat").innerHTML = (r.ganda ? pesanHtml("info", t("kas.ganda_d", { n: angka(r.ganda) })) : "") + (r.tanpa_jumlah ? pesanHtml("info", t("kas.tanpa_jumlah", { n: angka(r.tanpa_jumlah) })) : "");
         ringkas.innerHTML = ringkasHtml(r.bulan);
         buku.innerHTML = r.total ? bukuHtml(r.baris) + paginasiHtml({ hal, total: r.total, per: r.per }) : kosongHtml("kas.kosong");
       });

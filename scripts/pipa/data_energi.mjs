@@ -116,7 +116,7 @@ export function bangunPltsAtap(seed, bt) {
       ],
     },
     sumber: [SUMBER['ruptl-2025'], SUMBER['permen-esdm-2-2024'], ...berita],
-    regional: a.regional.map(({ kode, nama }) => ({ kode, nama })),
+    regional: a.regional.map(({ kode, nama, nama_en, nama_zh }) => ({ kode, nama, nama_en, nama_zh })),
     kuota_sampai_2024_mw: { nilai: a.kuota_sampai_2024_mw, tahun: 2024, sumber_id: 'ruptl-2025', halaman: a.halaman },
     total: { per_tahun: Object.fromEntries(a.tahun.map((y, i) => [y, a.total_tabel.mw[i]])), jumlah_mw: a.total_tabel.total, sumber_id: 'ruptl-2025', halaman: a.halaman },
     baris,

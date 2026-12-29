@@ -120,11 +120,14 @@ export function kebutuhanRec({ mwh, target, sendiri, harga }) {
   const perlu = (mwh * target) / 100, rec = Math.ceil(Math.max(0, perlu - sendiri));
   return { perlu, rec, biaya: rec * harga };
 }
-/** Faktor emisi IPCC 2006 (tCO2/TJ) dan isi energi GJ per satuan pakai (liter solar, ton batu bara, MMBTU gas). Solar 43,0 GJ/t dengan massa jenis asumsi 0,84 kg/liter. */
-export const BAHAN_BAKAR = { solar: { ef: 74.1, gj: 0.0361 }, batubara: { ef: 94.6, gj: 25.8 }, gas: { ef: 56.1, gj: 1.055056 } };
-export function emisiProduk({ produksi, listrik, bersih, fe, bahan, pakai, proses }) {
+/** Batu bara: nilai kalor (GJ/ton) dan faktor emisi diisi pemanggil dari hitung_asumsi.json (argumen kalor dan efBatubara).
+    Faktor emisi IPCC 2006 (tCO2/TJ) dan isi energi GJ per satuan pakai (liter solar, ton batu bara, MMBTU gas). Solar 43,0 GJ/t dengan massa jenis asumsi 0,84 kg/liter. */
+export const BAHAN_BAKAR = { solar: { ef: 74.1, gj: 0.0361 }, batubara: {}, gas: { ef: 56.1, gj: 1.055056 } };
+export function emisiProduk({ produksi, listrik, bersih, fe, bahan, pakai, proses, kalor, efBatubara }) {
   if (!lebih0(produksi) || !ada(listrik, bersih, fe, pakai, proses) || !BAHAN_BAKAR[bahan]) return null;
-  const b = BAHAN_BAKAR[bahan], dariListrik = Math.max(0, listrik - bersih) * fe, dariBakar = (pakai * b.gj * b.ef) / 1000;
+  const b = bahan === "batubara" ? { gj: kalor, ef: efBatubara } : BAHAN_BAKAR[bahan];
+  if (!lebih0(b.gj, b.ef)) return null;
+  const dariListrik = Math.max(0, listrik - bersih) * fe, dariBakar = (pakai * b.gj * b.ef) / 1000;
   const total = dariListrik + dariBakar + proses;
   return { dariListrik, dariBakar, total, perTon: total / produksi };
 }

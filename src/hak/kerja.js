@@ -1,5 +1,5 @@
 // src/hak/kerja.js: fungsi domain kerja di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
-import { HALAMAN_ADM, RE_ID, gerbangLingkup, gerbangMasuk, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { HALAMAN_ADM, RE_ID, gerbangAdm, gerbangLingkup, gerbangMasuk, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { RE_ID_ORG } from "./ikuti.js";
 import { jejakOrg, orgTerhubung } from "./klaim.js";
 
@@ -57,6 +57,31 @@ export async function kerjaPutus(env, akun, id, aksi, catatan, prov = null) {
       env.DB.prepare("UPDATE lowongan SET status = ?1, catatan_admin = ?2, diputus_pada = ?3, diputus_oleh = ?4 WHERE id = ?5 AND status = 'menunggu' AND (?6 IS NULL OR (kode_prov = ?6 AND akun_id <> ?4))").bind(aksi, catatan ?? null, kini(), akun.id, Number(id), prov),
       env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tinjau', 'lowongan', ?, ? WHERE changes() > 0")
         .bind(akun.id, akun.peran, String(id), JSON.stringify({ ringkas: "lowongan " + aksi })),
+    ]);
+    return { ubah: u.meta.changes };
+  });
+}
+
+// Butir 14 (tanpa migrasi). Tutup oleh pemasang = batas dimundurkan ke kemarin (hilang dari daftar dan minat); hanya miliknya yang masih tayang.
+// Turunkan oleh admin pusat = status 'tolak' dengan alasan, yang terlihat oleh pemasang.
+export async function kerjaTutup(env, akun, id) {
+  gerbangMasuk(akun);
+  if (!RE_ID.test(String(id))) throw salah("lowongan tidak sah");
+  return tanpaTabel(async () => {
+    const [u] = await env.DB.batch([
+      env.DB.prepare("UPDATE lowongan SET batas = date('now', '-1 day') WHERE id = ? AND akun_id = ? AND status = 'terbit' AND (batas IS NULL OR batas >= date('now'))").bind(Number(id), akun.id),
+      env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'cabut', 'lowongan', ?, ? WHERE changes() > 0").bind(akun.id, akun.peran, String(id), JSON.stringify({ ringkas: "tutup lowongan" })),
+    ]);
+    return { ubah: u.meta.changes };
+  });
+}
+export async function kerjaTurunkan(env, akun, id, catatan) {
+  gerbangAdm(akun);
+  if (!RE_ID.test(String(id)) || !catatan) throw salah("putusan tidak sah");
+  return tanpaTabel(async () => {
+    const [u] = await env.DB.batch([
+      env.DB.prepare("UPDATE lowongan SET status = 'tolak', catatan_admin = ?, diputus_pada = ?, diputus_oleh = ? WHERE id = ? AND status = 'terbit'").bind(catatan, kini(), akun.id, Number(id)),
+      env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'cabut', 'lowongan', ?, ? WHERE changes() > 0").bind(akun.id, akun.peran, String(id), JSON.stringify({ ringkas: "turunkan lowongan" })),
     ]);
     return { ubah: u.meta.changes };
   });

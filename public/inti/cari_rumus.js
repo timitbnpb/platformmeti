@@ -1,5 +1,9 @@
 /* Rumus pencarian global (murni, tanpa DOM): normalisasi tanpa aksen/huruf besar, awalan kata, singkatan, peringkat. */
-export const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+/* Huruf dan angka semua aksara dipertahankan (Mandarin ikut dicari); aksen Latin dilepas; deret Han dipisah dari huruf lain supaya jadi kata sendiri. */
+export const norm = (s) => String(s ?? "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").normalize("NFC").replace(/\p{Script=Han}+/gu, " $& ").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+/* Mandarin tanpa spasi: kata Han cocok sebagai potongan di dalam kata, bukan hanya awalan. */
+const HAN = /\p{Script=Han}/u;
+export const awalanCocok = (n, k) => n.startsWith(k) || (HAN.test(k) && n.includes(k));
 
 /* singkatan -> frasa panjang (dua arah: "surya" menemukan PLTS, "plts" menemukan "pembangkit listrik tenaga surya") */
 export const ALIAS = {
@@ -86,7 +90,7 @@ function cocokKata(q, kata) {
   let m = 0;
   for (const w of kata) {
     if (w === q) return 1;
-    if (m < 0.7 && w.startsWith(q)) m = 0.7;
+    if (m < 0.7 && awalanCocok(w, q)) m = 0.7;
     else if (m < 0.45 && q.length >= 5 && w.length >= 4 && mirip1(q, w)) m = 0.45;
   }
   return m;
@@ -187,7 +191,7 @@ export function sorot(teks, q) {
   let o = "";
   for (const m of s.split(/(\p{L}[\p{L}\p{N}]*|\p{N}+)/u)) {
     const n = norm(m);
-    o += n && qk.some((k) => n.startsWith(k)) ? `<mark>${E(m)}</mark>` : E(m);
+    o += n && qk.some((k) => awalanCocok(n, k)) ? `<mark>${E(m)}</mark>` : E(m);
   }
   return o;
 }

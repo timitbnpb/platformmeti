@@ -1,5 +1,6 @@
 // src/hak/anggota_layanan.js: tagihan iuran, teguran, hak suara, manfaat mitra, peran anggota, calon pengurus dan SK (0081). Modul lain hanya mengimpor ../hak.js.
 import { ADM_HAK, gerbangAdm, gerbangMasuk, jejakAdm, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { buktiMenungguSql, kategoriSql, PANJANG_SQL, sudahBayarSql, TAHUN_INI_SQL } from "./iuran.js";
 
 /* ---------- hak suara (AD/ART menurut naskah) ----------
    Hilang hanya bila ada teguran pertama yang sah (sesudah 30 Juni tahun berikutnya) untuk tahun yang iurannya belum lunas. x = ekspresi SQL id anggota. */
@@ -52,6 +53,12 @@ export async function tagihanDaftar(env, akun, { tahun = null, status = null } =
     return { baris: t.results, teguran: g.results };
   });
 }
+// Bahan kategori tagihan per anggota: jenis di basis, jenis pendaftaran yang tertaut (daftar), kategori tagihan terakhir (lalu). Map id -> baris.
+export async function tagihanKategori(env, akun, ids) {
+  gerbangAdm(akun);
+  const AKUN = "COALESCE(b.akun_id, (SELECT k.akun_id FROM kta k WHERE k.anggota_id = b.id AND k.status IN ('aktif','kedaluwarsa')))";
+  return tanpaTabel(async () => new Map((await env.DB.prepare(`SELECT b.id, b.jenis, ${kategoriSql(AKUN, "b.id")} FROM anggota_basis b WHERE b.id IN (SELECT value FROM json_each(?))`).bind(JSON.stringify(ids)).all()).results.map((r) => [r.id, r])));
+}
 // butir: [{anggota_id, kategori, nominal}]. Yang sudah punya tagihan tahun itu atau sudah lunas di basis dilewati.
 export async function tagihanBuat(env, akun, tahun, jatuhTempo, butir) {
   gerbangAdm(akun);
@@ -64,20 +71,31 @@ export async function tagihanBuat(env, akun, tahun, jatuhTempo, butir) {
     return r.slice(0, -1).reduce((n, x) => n + (x.meta.changes ? 1 : 0), 0);
   });
 }
-// aksi: lunas | tolak (menunggu kembali terbuka) | batal.
-export async function tagihanAksi(env, akun, id, aksi, { catatan = null, dibayar_pada = null } = {}) {
+// aksi: lunas | tolak (menunggu kembali terbuka) | batal | kategori (koreksi kategori dan jumlah tagihan yang belum lunas). { ubah, kta_sampai }.
+// Lunas: SATU batch; langkah berikutnya hanya jalan bila tagihannya memang baru berubah. Tagihan tahun berjalan atau sesudahnya memperpanjang KTA anggota itu (aturan sama
+// dengan perpanjangan mandiri), kecuali tahun itu sudah dibayar lewat perpanjangan mandiri. Tagihan milik peninjau sendiri tidak bisa ia lunasi.
+// Selama anggota itu punya bukti perpanjangan yang belum diputus, lunas ditolak (iuran_bukti_menunggu): satu transfer tidak boleh dihitung dua kali.
+export async function tagihanAksi(env, akun, id, aksi, { catatan = null, dibayar_pada = null, kategori = null, nominal = null } = {}) {
   gerbangAdm(akun);
   return tanpaTabel(async () => {
     try {
       const s = {
-        lunas: env.DB.prepare("UPDATE iuran_tagihan SET status = 'lunas', dibayar_pada = COALESCE(?, date('now')), catatan = COALESCE(?, catatan) WHERE id = ? AND status IN ('terbuka','menunggu')").bind(dibayar_pada, catatan, id),
+        lunas: env.DB.prepare(`UPDATE iuran_tagihan SET status = 'lunas', dibayar_pada = COALESCE(?3, date('now', '+7 hours')), catatan = COALESCE(?4, catatan), bayar_id = COALESCE(${sudahBayarSql("iuran_tagihan")}, 0) WHERE id = ?2 AND status IN ('terbuka','menunggu')
+          AND akun_id IS NOT ?1 AND anggota_id NOT IN (${MILIK}) AND NOT ${buktiMenungguSql("iuran_tagihan")}`).bind(akun.id, id, dibayar_pada, catatan),
+        kategori: env.DB.prepare("UPDATE iuran_tagihan SET kategori = ?, nominal = ? WHERE id = ? AND status IN ('terbuka','menunggu')").bind(kategori, nominal, id),
         tolak: env.DB.prepare("UPDATE iuran_tagihan SET status = 'terbuka', catatan = ? WHERE id = ? AND status = 'menunggu'").bind(catatan, id),
         batal: env.DB.prepare("UPDATE iuran_tagihan SET status = 'dibatalkan', catatan = ? WHERE id = ? AND status IN ('terbuka','menunggu')").bind(catatan, id),
       }[aksi];
-      const [r] = await env.DB.batch([s, jejakAdm(env, akun, "tinjau", "iuran_tagihan", id, aksi),
-        ...(aksi === "lunas" ? [env.DB.prepare(`UPDATE anggota_basis SET iuran = json_set(iuran, '$."' || (SELECT tahun FROM iuran_tagihan WHERE id = ?1) || '"', '1'), diubah = unixepoch(), sebelum = NULL
+      const jejak = (tabel, baris, ringkas, b) => env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tinjau', '${tabel}', ${baris}, ? WHERE changes() > 0`).bind(akun.id, akun.peran, ...b, JSON.stringify({ ringkas }));
+      const [r, , k] = await env.DB.batch([s, jejak("iuran_tagihan", "?", aksi === "kategori" ? `kategori ${kategori}, ${nominal}` : aksi, [String(id)]),
+        ...(aksi === "lunas" ? [
+          env.DB.prepare(`UPDATE kta SET berlaku_sampai = ${PANJANG_SQL}, status = 'aktif', diubah = unixepoch() WHERE changes() > 0 AND status IN ('aktif','kedaluwarsa') AND berlaku_sampai IS NOT NULL
+            AND anggota_id = (SELECT x.anggota_id FROM iuran_tagihan x WHERE x.id = ? AND x.tahun >= ${TAHUN_INI_SQL} AND x.bayar_id = 0) RETURNING berlaku_sampai`).bind(id),
+          jejak("kta", "(SELECT CAST(k.id AS TEXT) FROM kta k JOIN iuran_tagihan x ON x.anggota_id = k.anggota_id WHERE x.id = ?)", "diperpanjang dari tagihan iuran", [id]),
+          env.DB.prepare(`UPDATE anggota_basis SET iuran = json_set(iuran, '$."' || (SELECT tahun FROM iuran_tagihan WHERE id = ?1) || '"', '1'), diubah = unixepoch(), sebelum = NULL
           WHERE id = (SELECT anggota_id FROM iuran_tagihan WHERE id = ?1 AND status = 'lunas')`).bind(id)] : [])]);
-      return r.meta.changes;
+      if (aksi === "lunas" && !r.meta.changes && (await env.DB.prepare(`SELECT 1 AS x FROM iuran_tagihan t WHERE t.id = ? AND t.status IN ('terbuka','menunggu') AND ${buktiMenungguSql("t")}`).bind(id).first())) throw mk("iuran_bukti_menunggu", 409, "bukti perpanjangan belum diputus");
+      return { ubah: r.meta.changes, kta_sampai: k?.results[0]?.berlaku_sampai ?? null };
     } catch (e) { throw terjemah(e); }
   });
 }

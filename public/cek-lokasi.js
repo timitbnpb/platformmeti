@@ -15,7 +15,7 @@ import { pilTek } from "/inti/ikon_tek.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { batang } from "/grafik.js";
 import { jarakKm, jarakGarisKm, fiturMemuat, dalamGeometri, terdekat, terdekatN, dalamKotak, titikSah } from "/inti/geo_titik.js";
-import { BOBOT, LAHAN, skorLokasi, indeksBahaya, kelasBahaya, kelasSkor } from "/cek_lokasi_hitung.js";
+import { BOBOT, LAHAN, skorLokasi, indeksBahaya, kelasBahaya, kelasSkor, kmSambung, tautanHitung } from "/cek_lokasi_hitung.js";
 import { hitungInterkoneksi } from "/inti/interkoneksi_rumus.js";
 
 const $ = (id) => document.getElementById(id);
@@ -75,7 +75,7 @@ async function jaringanDi(p) {
   const tercakup = (g.meta.cakupan_bbox || []).some((b) => dalamKotak(p.lat, p.lng, b));
   const gd = terdekat(g.gardu, (x) => jarakKm(p, x));
   const sl = terdekat(s.garis, (x) => jarakGarisKm(p, x.koordinat));
-  return { tercakup, gardu: gd, saluran: sl, km: Math.min(gd?.km ?? Infinity, sl?.km ?? Infinity) };
+  return { tercakup, gardu: gd, saluran: sl, km: kmSambung({ gardu: gd }) };
 }
 async function lahanDi(p) {
   const hasil = await Promise.all(LAPIS_LAHAN.map(async ([id, u]) => [id, await muatLahan(id, u)]));
@@ -201,6 +201,7 @@ function kartuJaringan(j) {
   if (j.saluran) bagian.push(baris(t("cl.f.saluran"), `<b>${N(j.saluran.km, 1)} km</b> ${esc(j.saluran.item.nama || t("cl.f.tanpa_nama"))} (${N(j.saluran.item.teg_kv)} kV)`));
   return kartu("jaringan", "petir", t("cl.kom.jaringan"),
     `${j.tercakup ? "" : `<p class="cl-peringatan">${ikon("peringatan", 14)}<span>${esc(t("cl.jaringan.luar"))}</span></p>`}<dl class="cl-d">${bagian.join("")}</dl>
+     ${j.saluran ? `<p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.jaringan.perlu_gardu"))}</span></p>` : ""}
      <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.catatan.osm"))}</span></p>`,
     tautan("/peta", "peta", "cl.taut.peta") + tautan("/keandalan", "jam", "cl.taut.keandalan"), buktiHtml("kajian"));
 }
@@ -260,6 +261,11 @@ function kartuInter(j) {
       <div class="cl-aksi">${tautan("/metode#biaya-interkoneksi", "metode", "cl.cara.tautan")}</div>` });
 }
 
+function kartuHitung(kode, a, j) {
+  const daftar = tautanHitung({ prov: kode, pvout: a?.pvout_kwh_per_kwp_tahun, km: j.tercakup ? j.km : null });
+  return ex({ id: "clHitung", ikon: "kalkulator", topik: t("cl.hitung.ey"), judulHtml: esc(t("cl.hitung.j")), subHtml: esc(t("cl.hitung.sub")),
+    isiHtml: '<div class="cl-aksi">' + daftar.map((x) => tautan(x.href, "kalkulator", "cl.hitung." + x.alat)).join("") + "</div>" });
+}
 function kartuSkor(r, kode) {
   if (r.skor == null) return ex({ id: "clSkor", ikon: "kalkulator", topik: t("cl.ey.skor"), judulHtml: esc(t("cl.t.skor0")) + " " + hip(), subHtml: esc(t("cl.s.skor0")), isiHtml: "" });
   const rows = KOM.filter((k) => r.kom[k]).map((k) => ({ label: t("cl.kom." + k), v: Math.max(0.5, r.kom[k].skor), teks: N(r.kom[k].skor), sorot: false }));
@@ -291,7 +297,7 @@ async function hitung(jalan) {
   const lp = LH_PROV.get(kode), atlas = atlasTerdekat(ak, p, kode);
   const r = skorLokasi({ pvout: atlas?.pvout_kwh_per_kwp_tahun ?? null, jaringanKm: j.tercakup ? j.km : null, lahan: l.galat ? null : l.kelas, bahaya: b.galat ? null : b.indeks, bpp: lp?.bpp?.rp_kwh ?? null, bppSemua: BPP_SEMUA });
   $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(kode, atlas), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
-  el.insertAdjacentHTML("beforeend", kartuSkor(r, kode) + kartuInter(j));
+  el.insertAdjacentHTML("beforeend", kartuHitung(kode, atlas, j) + kartuSkor(r, kode) + kartuInter(j));
   $("clInter").addEventListener("input", hitungInter);
   pasangPilih();
   $("clKab")?.addEventListener("change", () => { S.kab = $("clKab").value; kabHasil(); });

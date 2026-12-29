@@ -5,6 +5,7 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aktif, terbarukan, agregat, kanonik } from '../../public/inti/agregat_proyek.js';
+import { bacaKoreksi } from './proyek_koreksi.mjs';
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = join(AKAR, 'public', 'data');
@@ -59,7 +60,7 @@ const SUMBER = ['proyek', 'organisasi', 'orang', 'regulasi', 'program', 'pendana
 
 const norm = (s) => String(s ?? '').toLowerCase().replace(/\s+/g, ' ').trim();
 
-export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p))) {
+export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)), koreksi = bacaKoreksi()) {
   const gagal = { tautan_mati: [], selisih_ringkas: [] };
   const peringatan = { angka_bertentangan: [], duplikat: [], beda_definisi: [] };
 
@@ -164,8 +165,12 @@ export function periksa(d, adaBerkas = (p) => existsSync(join(AKAR, 'public', p)
     for (const x of arr) { const k = f(x); (m.get(k) ?? m.set(k, []).get(k)).push(x.id); }
     return [...m].filter(([, v]) => v.length > 1);
   };
-  for (const [k, ids] of peta(daftar(d.proyek), (p) => [norm(p.nama), p.teknologi, mw(p), norm(p.lokasi?.provinsi)].join('|'))) {
-    peringatan.duplikat.push({ jenis: 'proyek', kunci: k, ids });
+  // proyek: diperiksa pada daftar terpadu (yang dihitung situs). Pasang yang sudah diputuskan berbeda (koreksi "beda") tidak dilaporkan lagi.
+  const proyek = d.proyek_terpadu ? kanonik(d.proyek_terpadu).map((r) => ({ id: r.id, k: [norm(r.nama), r.tek, r.mw || 0, norm(r.prov)] }))
+    : daftar(d.proyek).map((p) => ({ id: p.id, k: [norm(p.nama), p.teknologi, mw(p), norm(p.lokasi?.provinsi)] }));
+  const beda = (a, b) => koreksi.some((x) => x.medan === 'beda' && ((x.id === a && x.nilai === b) || (x.id === b && x.nilai === a)));
+  for (const [k, ids] of peta(proyek, (p) => p.k.join('|'))) {
+    if (ids.some((a, i) => ids.slice(i + 1).some((b) => !beda(a, b)))) peringatan.duplikat.push({ jenis: 'proyek', kunci: k, ids });
   }
   for (const [k, ids] of peta(daftar(d.organisasi), (o) => norm(o.nama))) {
     peringatan.duplikat.push({ jenis: 'organisasi', kunci: k, ids });
@@ -186,7 +191,7 @@ export function ringkasLaporan(h) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const h = periksa(muat());
-  const out = { lapis: 'admin', dibangun_pada: new Date().toISOString().slice(0, 10), jumlah: ringkasLaporan(h), ...h };
+  const out = { lapis: 'admin', dibangun_pada: process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10), jumlah: ringkasLaporan(h), ...h };
   writeFileSync(join(DATA, 'konsistensi.json'), JSON.stringify(out) + '\n');
   console.log(JSON.stringify(out.jumlah));
 }

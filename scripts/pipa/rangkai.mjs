@@ -54,7 +54,7 @@ export async function rangkai({ jadwal, sumber, kini, paksa = false, kering = fa
   }
   let rantaiPutus = false;
   for (const l of rj.langkah) {
-    const turunan = l.id !== 'bangun';
+    const turunan = l.id !== 'bangun' && l.id !== 'akhir'; // akhir (laporan kesegaran) tetap jalan walau ada yang gagal
     for (const k of l.skrip.filter((x) => x.jadwal.includes(jadwal))) {
       const kunci = l.id + ':' + path.basename(k.skrip) + (k.args ? ' ' + k.args.join(' ') : '');
       if (turunan && rantaiPutus) { laporan[kunci] = 'dilewati: langkah sebelumnya gagal'; continue; }

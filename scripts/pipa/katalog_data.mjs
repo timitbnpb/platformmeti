@@ -201,7 +201,7 @@ export function bangun() {
     const m = d && typeof d === 'object' && !Array.isArray(d) ? d : {};
     const { jalur, baris, kamus } = barisDari(d);
     const csv = jalur != null && datar(baris) ? jalur : null;
-    const tgl = [m.dibangun_pada, m.diperbarui, m.tanggal_ambil, m.meta?.dibangun_pada, m.meta?.diperbarui, m.meta?.tanggal_ambil, m.sumber?.diambil, m.sumber?.tanggal_ambil].find((x) => typeof x === 'string' && TGL.test(x));
+    const tgl = [m.dibangun_pada, m.diperbarui, m.tanggal_ambil, m.diambil, m.meta?.dibangun_pada, m.meta?.diperbarui, m.meta?.tanggal_ambil, m.sumber?.diambil, m.sumber?.tanggal_ambil].find((x) => typeof x === 'string' && TGL.test(x));
     const lis = m.lisensi ?? m.meta?.lisensi ?? m.sumber?.lisensi;
     const layak = (v) => { const b = bi(v); return b && b.id.length >= 40 && !/[a-z]_[a-z]|\s=\s/.test(b.id) ? b : null; };
     const asli = layak(m.deskripsi) || layak(m.lead) || layak(m.meta?.deskripsi) || layak(m.catatan) || layak(m.metode) || layak(m.meta?.catatan);

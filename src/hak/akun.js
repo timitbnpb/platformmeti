@@ -1,9 +1,11 @@
 // src/hak/akun.js: kelola akun oleh admin, pengajuan ganti surel, riwayat masuk, usul surel METI, pemberitahuan (0075). Modul lain hanya mengimpor ../hak.js.
 import { samarSurel } from "../util.js";
-import { HALAMAN_ADM, gerbangAdm, gerbangMasuk, ip16, jagaSasaran, jejakAdm, kini, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { HALAMAN_ADM, gerbangAdm, gerbangMasuk, ip16, jagaSasaran, jejakAdm, kini, kodeWilayah, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { ikutiPerubahan } from "./ikuti.js";
 import { periksaNamaSurel } from "./surel.js";
 
+// Pemegang jabatan menurut SK yang masih berjalan (sama dengan DPT pengurus di suara.js).
+const JABATAN_AKTIF = "SELECT akun_id FROM pengurus_jabatan WHERE akun_id IS NOT NULL AND batal = 0 AND mulai <= date('now', '+7 hours') AND (selesai IS NULL OR selesai >= date('now', '+7 hours'))";
 const HARI = 86400, MASA_SEMENTARA = 72 * 3600, SIMPAN_GAGAL = 90 * HARI;
 const tabelTiada = (e) => /no such table/i.test(String(e?.message) + String(e?.cause?.message));
 const jejakAkun = (env, akun, aksi, id, ringkas, syarat = "1", ...b) =>
@@ -12,7 +14,7 @@ const jejakAkun = (env, akun, aksi, id, ringkas, syarat = "1", ...b) =>
 
 /* ---------- daftar akun ---------- */
 export const URUT_AKUN = ["nama", "surel", "peran", "status", "masuk_terakhir", "dibuat"];
-export async function akunDaftarAdmin(env, akun, { cari, peran, status, prov, urut = "-dibuat", hal = 1 } = {}) {
+export async function akunDaftarAdmin(env, akun, { cari, peran, status, prov, tanpaJabatan, urut = "-dibuat", hal = 1 } = {}) {
   gerbangAdm(akun);
   const kolom = String(urut).replace(/^-/, "");
   if (!URUT_AKUN.includes(kolom)) throw salah("kolom urut di luar daftar putih");
@@ -23,6 +25,7 @@ export async function akunDaftarAdmin(env, akun, { cari, peran, status, prov, ur
     const teks = "%" + String(cari).slice(0, 100).replace(/[\\%_]/g, "\\$&") + "%";
     dasar.push("(a.surel LIKE ? ESCAPE '\\' OR a.nama LIKE ? ESCAPE '\\')"); bd.push(teks, teks);
   }
+  if (tanpaJabatan) dasar.push(`a.peran = 'pengurus' AND a.status <> 'nonaktif' AND a.id NOT IN (${JABATAN_AKTIF})`);
   if (prov) { dasar.push("COALESCE(a.cakupan_prov, p.kode_prov) = ?"); bd.push(prov); }
   const dari = "FROM akun a LEFT JOIN profil p ON p.akun_id = a.id";
   const di = (xs) => (xs.length ? " WHERE " + xs.join(" AND ") : "");
@@ -270,13 +273,27 @@ const KABAR = [
   ["SELECT 'gantisurel_' || status AS jenis, COUNT(*) AS n, MAX(diputus_pada) AS w FROM ganti_surel WHERE akun_id = ?1 AND status IN ('setuju','tolak') AND diputus_pada >= ?2 GROUP BY status", "/saya"],
   ["SELECT 'ajuan_' || status AS jenis, COUNT(*) AS n, MAX(diputus_pada) AS w FROM org_ajuan WHERE akun_id = ?1 AND status <> 'baru' AND diputus_pada >= ?2 GROUP BY status", "/portal"],
   ["SELECT 'pesan_balasan' AS jenis, COUNT(*) AS n, MAX(diubah) AS w FROM pesan_utas WHERE akun_id = ?1 AND dibaca_akun = 0 AND ?2 >= 0", "/saya"],
+  // Butir 15. Kunci memuat waktu (unik = true) supaya kejadian baru berjumlah sama tidak dianggap sudah dibaca.
+  ["SELECT 'perkenalan_masuk' AS jenis, COUNT(*) AS n, MAX(diubah) AS w FROM perkenalan WHERE target_akun = ?1 AND status = 'menunggu_target' AND ?2 >= 0", "/saya?pkn=masuk#syPerkenalan", true],
+  ["SELECT 'minat_lowongan' AS jenis, COUNT(*) AS n, MAX(m.dibuat) AS w FROM kerja_minat m JOIN lowongan l ON l.id = m.lowongan_id WHERE l.akun_id = ?1 AND l.status = 'terbit' AND (l.batas IS NULL OR l.batas >= date('now')) AND m.dibuat >= ?2", "/kerja#pasang", true],
+  ["SELECT 'mentor_minta' AS jenis, COUNT(*) AS n, MAX(q.diputus_pada) AS w FROM mentor_minta q JOIN mentor m ON m.id = q.mentor_id WHERE m.akun_id = ?1 AND m.status = 'disetujui' AND q.status = 'disetujui' AND q.diputus_pada >= ?2", "/portal#mentorPortal", true],
 ];
+
+// Butir 12: antrean admin METI Wilayah, disaring provinsi akun itu (?1) dan bukan kirimannya sendiri (?2). [jenis, SQL, tab kelola]
+const TUGAS_WILAYAH = [
+  ["wil_pendaftaran", "SELECT COUNT(*) AS n, MAX(dibuat) AS w FROM pendaftaran WHERE status = 'menunggu' AND prov = ?1 AND ?2 > 0", "pendaftar"],
+  ["wil_acara", "SELECT COUNT(*) AS n, MAX(dikirim_pada) AS w FROM event_usul WHERE status = 'menunggu' AND prov = ?1 AND akun_id <> ?2", "acara"],
+  ["wil_dokumen", "SELECT COUNT(*) AS n, MAX(dibuat) AS w FROM setoran WHERE status = 'menunggu' AND prov = ?1 AND akun_id <> ?2", "dokumen"],
+  ["wil_lowongan", "SELECT COUNT(*) AS n, MAX(dibuat) AS w FROM lowongan WHERE status = 'menunggu' AND kode_prov = ?1 AND akun_id <> ?2", "lowongan"],
+];
+// Butir 13: hanya pemilih terdaftar yang belum memilih; tidak menyentuh isi kertas suara.
+const SUARA_BELUM = "SELECT a.id, a.mulai, a.selesai FROM suara_acara a JOIN suara_pemilih p ON p.acara_id = a.id AND p.akun_id = ?1 WHERE a.status = 'sah' AND a.disahkan_pada IS NOT NULL AND p.sudah = 0 AND a.mulai <= ?2 AND a.selesai > ?2 ORDER BY a.selesai LIMIT 20";
 
 export async function pemberitahuan(env, akun, sejak, sekarang = kini()) {
   gerbangMasuk(akun);
   const dari = Math.min(Math.max(Math.floor(Number(sejak) || sekarang - 14 * HARI), sekarang - 30 * HARI), sekarang);
   const butir = [];
-  const tambah = (jenis, n, tautan, waktu) => { if (n > 0) butir.push({ kunci: `${jenis}:${n}`, jenis, jumlah: n, tautan, waktu: waktu ?? null }); };
+  const tambah = (jenis, n, tautan, waktu, kunci = `${jenis}:${n}`) => { if (n > 0) butir.push({ kunci, jenis, jumlah: n, tautan, waktu: waktu ?? null }); };
   const kosong = () => [];
   const aman = (fn) => tanpaTabel(fn, true).then((r) => r ?? kosong());
   const tugas = Object.entries(TUGAS_PERAN[akun.peran] ?? {});
@@ -286,7 +303,17 @@ export async function pemberitahuan(env, akun, sejak, sekarang = kini()) {
     aman(() => ikutiPerubahan(env, akun, dari)),
   ]);
   tugas.forEach(([jenis, tautan], i) => tambah(jenis, t[i][0]?.n, tautan, t[i][0]?.w));
-  p.forEach((baris, i) => baris.forEach((r) => tambah(r.jenis, r.n, KABAR[i][1], r.w)));
+  p.forEach((baris, i) => baris.forEach((r) => tambah(r.jenis, r.n, KABAR[i][1], r.w, KABAR[i][2] ? `${r.jenis}:${r.n}:${r.w}` : undefined)));
+  // Admin pusat punya antreannya sendiri; yang lain dapat antrean provinsi bila ia admin METI Wilayah.
+  const prov = ["admin", "super"].includes(akun.peran) ? false : await kodeWilayah(env, akun).catch(() => false);
+  if (prov) {
+    const w = await Promise.all(TUGAS_WILAYAH.map(([, sql]) => aman(async () => (await env.DB.prepare(sql).bind(prov, akun.id).all()).results)));
+    TUGAS_WILAYAH.forEach(([jenis, , tab], i) => tambah(jenis, w[i][0]?.n, `/meti-wilayah/${prov}/kelola?tab=${tab}`, w[i][0]?.w));
+  }
+  for (const a of await aman(async () => (await env.DB.prepare(SUARA_BELUM).bind(akun.id, sekarang).all()).results)) {
+    const tutup = a.selesai - sekarang <= HARI, jenis = tutup ? "suara_tutup" : "suara_buka";
+    tambah(jenis, 1, "/pemungutan-suara", tutup ? a.selesai - HARI : a.mulai, `${jenis}:${a.id}`);
+  }
   tambah("ikuti", ikut.length, "/saya", ikut[0]?.waktu);
   return { butir, jumlah: butir.reduce((a, x) => a + x.jumlah, 0), sejak: dari };
 }

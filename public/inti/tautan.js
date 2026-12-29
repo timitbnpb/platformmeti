@@ -11,7 +11,7 @@ import { IKON_TEK } from "/inti/ikon_tek.js";
 import { namaProyek } from "/inti/nama_proyek.js";
 export { tautkanOrg } from "/inti/tautan_org.js";
 
-const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const norm = (s) => String(s ?? "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").normalize("NFC").replace(/\p{Script=Han}+/gu, " $& ").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim(); // sama dengan inti/cari_rumus.js
 export const TEKNOLOGI = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "penyimpanan", "hidrogen", "nuklir"];
 const SUMBER = { proyek: "proyek", org: "organisasi", orang: "orang", regulasi: "regulasi", event: "kalender", dokumen: "pustaka", program: "program", siaran: "siaran_pers", berita: "berita", isu: "isu" };
 const RUTE = { isu: (k) => "/isu#" + encodeURIComponent(k), proyek: (k) => "/p/" + k, org: (k) => "/o/" + k, regulasi: (k) => "/regulasi?id=" + encodeURIComponent(k), provinsi: (k) => "/wilayah/" + k, teknologi: (k) => rumahTek(k), program: (k) => "/program/" + k, event: (k) => "/event/" + k, dokumen: (k) => "/pustaka?id=" + encodeURIComponent(k), siaran: (k) => "/siaran-pers/" + k };

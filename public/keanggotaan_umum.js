@@ -43,9 +43,14 @@ const MAKS_BUKTI = 3 * 1024 * 1024, TIPE_BUKTI = "image/jpeg,image/png,image/web
 const tagihanHtml = (r) => `<li><div class="kg-bar"><span class="kg-sel"><b>${esc(t("kgu.tg.tahun", { tahun: r.tahun }))}</b><small>${esc(r.nomor)}, ${esc(label("itg.kat.", r.kategori))}</small></span><span class="jm-pil ${PIL[r.status] ?? ""}">${esc(t("itg.s." + r.status))}</span></div>
   <dl class="kg-dl"><div><dt>${esc(t("itg.k.nominal"))}</dt><dd>${esc(rupiah(r.nominal))}</dd></div><div><dt>${esc(t("itg.k.jatuh_tempo"))}</dt><dd>${r.jatuh_tempo ? esc(tanggal(r.jatuh_tempo, { gaya: "panjang" })) : "-"}</dd></div>${r.dibayar_pada ? `<div><dt>${esc(t("itg.f.dibayar"))}</dt><dd>${esc(tanggal(r.dibayar_pada, { gaya: "panjang" }))}</dd></div>` : ""}</dl>
   ${r.catatan ? `<p class="jm-bantu">${esc(r.catatan)}</p>` : ""}${r.status === "menunggu" ? `<p class="jm-bantu">${esc(t("kgu.tg.menunggu"))}</p>` : ""}
-  ${["terbuka", "menunggu"].includes(r.status) ? `<div class="jm-aksi"><label class="jm-tbl jm-tbl-kecil${r.status === "terbuka" ? " jm-tbl-utama" : ""}">${ikon("unggah", 16)}<span>${esc(t(r.ada_bukti ? "kgu.tg.ganti_bukti" : "kgu.tg.unggah_bukti"))}</span><input class="sr" type="file" accept="${TIPE_BUKTI}" data-bukti="${Number(r.id)}"></label>${r.ada_bukti ? `<a class="jm-tbl jm-tbl-kecil" href="/api/iuran-tagihan/${Number(r.id)}/bukti" download>${ikon("unduh", 16)}<span>${esc(t("kgu.tg.lihat_bukti"))}</span></a>` : ""}</div><div data-bukti-st="${Number(r.id)}" aria-live="polite"></div>` : ""}</li>`;
+  ${["terbuka", "menunggu"].includes(r.status) ? `<div class="jm-aksi">${salinHtml(r.nominal, "kgu.tg.salin_jumlah")}${salinHtml(r.nomor, "kgu.tg.salin_nomor")}<label class="jm-tbl jm-tbl-kecil${r.status === "terbuka" ? " jm-tbl-utama" : ""}">${ikon("unggah", 16)}<span>${esc(t(r.ada_bukti ? "kgu.tg.ganti_bukti" : "kgu.tg.unggah_bukti"))}</span><input class="sr" type="file" accept="${TIPE_BUKTI}" data-bukti="${Number(r.id)}"></label>${r.ada_bukti ? `<a class="jm-tbl jm-tbl-kecil" href="/api/iuran-tagihan/${Number(r.id)}/bukti" download>${ikon("unduh", 16)}<span>${esc(t("kgu.tg.lihat_bukti"))}</span></a>` : ""}</div><div data-bukti-st="${Number(r.id)}" aria-live="polite"></div>` : ""}</li>`;
 const suaraHtml = (d) => (d.berhak === null ? "" : `<p class="kg-status">${ikon("survei", 20)}<span class="jm-pil ${d.berhak ? "jm-pil-ok" : d.mode === "tegakkan" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(t(d.berhak ? "kgu.hs.berhak" : d.mode === "tegakkan" ? "kgu.hs.tidak" : "kgu.hs.catatan"))}</span></p><p>${esc(t(d.berhak ? "kgu.hs.berhak_d" : d.mode === "tegakkan" ? "kgu.hs.tidak_d" : "kgu.hs.catatan_d"))}</p>`);
 const teguranHtml = (g) => (g.length ? `<p class="jm-bantu">${esc(g.map((x) => t("kgu.tg.teguran", { n: angka(x.ke), tahun: x.tahun, tanggal: tanggal(x.tanggal), cara: x.cara })).join(" "))}</p>` : "");
+
+const salinHtml = (teks, kunci) => tombolHtml({ salin: teks }, "salin", kunci);
+/** Rekening tujuan di atas tagihan yang belum lunas; belum diisi = hubungi sekretariat. */
+const rekeningHtml = (r) => (r ? `<dl class="kg-dl"><div><dt>${esc(t("kgu.rek.bank"))}</dt><dd>${esc(r.bank || "-")}</dd></div><div><dt>${esc(t("kgu.rek.nomor"))}</dt><dd>${esc(r.nomor)}</dd></div><div><dt>${esc(t("kgu.rek.nama"))}</dt><dd>${esc(r.nama || "-")}</dd></div></dl>
+  ${r.catatan ? `<p class="jm-bantu">${esc(r.catatan)}</p>` : ""}<div class="jm-aksi">${salinHtml(r.nomor, "kgu.rek.salin")}</div>` : pesanHtml("info", t("kgu.rek.kosong")));
 
 /** Bagian tagihan dan hak suara di halaman anggota. Tidak tampil sama sekali bagi akun yang bukan anggota dan tanpa tagihan. */
 export function pasangTagihan(el) {
@@ -55,7 +60,7 @@ export function pasangTagihan(el) {
     if (!d.anggota && !d.tagihan.length) { el.innerHTML = ""; return; }
     nanti(() => {
       el.innerHTML = exHtml({ id: "tagihan", ikon: "transaksi", topik: t("kgu.ey"), judulHtml: esc(t("kgu.tg.j")), subHtml: esc(t("kgu.tg.d")),
-        isiHtml: d.tagihan.length ? `<ul class="kg-tautan">${d.tagihan.map((r) => tagihanHtml(r)).join("")}</ul>${teguranHtml(d.teguran)}` : `<p class="jm-bantu">${esc(t("kgu.tg.kosong"))}</p>` })
+        isiHtml: d.tagihan.length ? `${d.tagihan.some((r) => ["terbuka", "menunggu"].includes(r.status)) ? rekeningHtml(d.rekening) : ""}<ul class="kg-tautan">${d.tagihan.map((r) => tagihanHtml(r)).join("")}</ul>${teguranHtml(d.teguran)}` : `<p class="jm-bantu">${esc(t("kgu.tg.kosong"))}</p>` })
         + (d.berhak === null ? "" : exHtml({ id: "hak-suara", ikon: "survei", topik: t("kgu.ey"), judulHtml: esc(t("kgu.hs.j")), isiHtml: suaraHtml(d) }));
     });
   }
@@ -68,7 +73,14 @@ export function pasangTagihan(el) {
     try { await kirimBerkas(`/api/iuran-tagihan/${Number(inp.dataset.bukti)}/bukti`, f); await muat(); }
     catch (x) { st.innerHTML = pesanHtml("galat", x.kode === "masukan_salah" ? t("kgu.tg.bukti_salah") : galatTeks(x.kode || "jaringan")); inp.value = ""; }
   });
-  el.addEventListener("click", (e) => { if (e.target.closest('[data-aksi="ulang"]')) { el.innerHTML = hantuHtml(2); muat(); } });
+  el.addEventListener("click", async (e) => {
+    if (e.target.closest('[data-aksi="ulang"]')) { el.innerHTML = hantuHtml(2); muat(); return; }
+    const s = e.target.closest("[data-salin]");
+    if (!s) return;
+    let ok = true;
+    try { await navigator.clipboard.writeText(s.dataset.salin); } catch { ok = false; }
+    s.lastElementChild.setAttribute("role", "status"); s.lastElementChild.textContent = ok ? t("kgu.tersalin") : s.dataset.salin;
+  });
   muat();
 }
 

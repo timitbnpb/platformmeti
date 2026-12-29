@@ -1,10 +1,10 @@
 /* PLTS atap usaha dan pabrik. Murni. Satuan: energi kWh, daya kWp (modul) dan kW (inverter), luas m2, uang Rp; persen ditulis 0..100.
    Alur: pemakaian per bulan dibagi ke 24 jam (jam 07 sampai 16 memuat porsi "siang"), produksi surya berbentuk sinus jam 06 sampai 18.
    Terpakai sendiri = jumlah per jam min(produksi, beban), dipisah hari kerja dan hari libur. Tanpa ekspor (Permen ESDM 2/2024).
-   kWp = puncak beban siang yang bisa diserap x target, dibatasi daya tersambung dan luas atap, dibulatkan ke jumlah modul.
+   kWp = puncak beban siang yang bisa diserap x target, dibatasi luas atap, dibulatkan ke jumlah modul. Daya tersambung hanya jadi peringatan.
    Skema: tunai, pinjaman, sewa (cicilan tetap selama kontrak lalu milik sendiri), ppa (bayar per kWh selama kontrak lalu milik sendiri). */
 import { arusKas, jadwalUtang, tahunGanti } from "../uang.js";
-import { jumlahModul } from "./plts-rumah.js";
+import { jumlahModul, ingatKuota } from "./plts-rumah.js";
 import { kunciEmisi } from "./kendaraan.js";
 
 export const SKEMA = ["tunai", "pinjaman", "sewa", "ppa"];
@@ -28,20 +28,20 @@ export function terpakaiSetahun(produksi, kwhTahun, { siang, hari, libur }) {
   return { terpakai: nKerja * sehari(1) + nLibur * sehari(libur / 100), bebanKerja: b.map((x) => x * lk), suryaHari: s.map((x) => x * pv) };
 }
 
-/** Ukuran sistem: kWp ideal menurut beban siang, lalu jumlah modul setelah dibatasi daya tersambung dan atap. */
+/** Ukuran sistem: kWp ideal menurut beban siang, lalu jumlah modul setelah dibatasi atap. */
 export function ukuranSistem(m, luasPerKwp) {
   const kwhTahun = m.pakai_bulan * 12, perKwp = m.pvout * (1 - m.bayangan / 100);
   const lk = kwhTahun / ((365 * m.hari) / 7 + (m.libur / 100) * (365 - (365 * m.hari) / 7));
   // kWp yang produksi jam puncaknya pas sama dengan beban jam itu pada hari kerja
   const ideal = (Math.min(...bentukBeban(m.siang).slice(11, 13)) * lk) / ((perKwp / 365) * Math.max(...bentukSurya())) * (m.target / 100);
-  const batasDaya = m.daya, batasAtap = m.luas / luasPerKwp;
-  return { ideal, batasDaya, batasAtap, perKwp, modul: jumlahModul(ideal, Math.min(batasDaya, batasAtap), m.modul_wp) };
+  const batasAtap = m.luas / luasPerKwp;
+  return { ideal, batasAtap, perKwp, modul: jumlahModul(ideal, batasAtap, m.modul_wp) };
 }
 
 export function hitung(m, D) {
   const A = (k) => D.asumsi(k).nilai;
   const kwhTahun = m.pakai_bulan * 12, luasPerKwp = A("plts_luas_per_kwp");
-  const { ideal, batasDaya, batasAtap, perKwp, modul } = ukuranSistem(m, luasPerKwp);
+  const { ideal, batasAtap, perKwp, modul } = ukuranSistem(m, luasPerKwp);
   if (!modul) return { tolak: [{ isian: "luas", kunci: "tolak.luas" }] };
 
   const kwp = (modul * m.modul_wp) / 1000, produksi = kwp * perKwp;
@@ -83,8 +83,9 @@ export function hitung(m, D) {
 
   const perString = Math.floor(A("plts_tegangan_maks") / (A("plts_modul_voc") * 1.05));
   const kwAc = kwp / A("plts_rasio_dc_ac"), luas = kwp * luasPerKwp;
-  const peringatan = [{ kunci: "ingat.kuota", nilai: {} }];
-  if (modul < Math.ceil((ideal * 1000) / m.modul_wp - 1e-9)) peringatan.unshift({ kunci: batasAtap <= batasDaya ? "ingat.atap" : "ingat.daya", nilai: { ideal } });
+  const peringatan = [ingatKuota(D, m.prov)];
+  if (modul < Math.ceil((ideal * 1000) / m.modul_wp - 1e-9)) peringatan.unshift({ kunci: "ingat.atap", nilai: { ideal } });
+  if (kwp > m.daya) peringatan.unshift({ kunci: "ingat.daya", nilai: { kwp } });
   if (pakai / produksi < 0.85) peringatan.push({ kunci: "ingat.buang", nilai: { persen: (1 - pakai / produksi) * 100 } });
 
   // arus modal sendiri tahun 1 negatif: cicilan pinjaman atau sewa lebih besar dari penghematan

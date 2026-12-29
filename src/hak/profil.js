@@ -11,6 +11,12 @@ const KOLOM_PROFIL = ["gelar", "jabatan", "instansi", "organisasi_id", "kota", "
 export const uraiP = (s, bawaan) => { try { const v = JSON.parse(s); return v && typeof v === "object" ? v : bawaan; } catch { return bawaan; } };
 export const privasiPenuh = (s) => ({ ...PRIVASI_BAWAAN, ...Object.fromEntries(Object.entries(uraiP(s, {})).filter(([k, v]) => k in PRIVASI_BAWAAN && (v === "semua" || v === "admin"))) });
 
+// Baris profil + instansi dan telepon dari akun_profil (Pustaka) selama kolomnya masih kosong: baris profil bisa dibuat pendaftaran atau foto, tanpa keduanya.
+async function asalProfil(env, id, row) {
+  const ap = await tanpaTabel(() => env.DB.prepare("SELECT instansi, telepon FROM akun_profil WHERE akun_id = ?").bind(id).first());
+  return { ...row, instansi: row?.instansi ?? ap?.instansi ?? null, telepon: row?.telepon ?? ap?.telepon ?? null };
+}
+
 // Satu profil: { ada:false } bila akun tak ada/nonaktif. Bidang yang tak boleh dilihat peminta TIDAK ikut dikirim (bukan disamarkan).
 export async function profilBaca(env, akun, id) {
   gerbangMasuk(akun);
@@ -23,7 +29,7 @@ export async function profilBaca(env, akun, id) {
     ]);
     const row = p.results[0] ?? null;
     const kta = await tanpaTabel(() => env.DB.prepare("SELECT jenis, tahun_masuk, nomor_kta FROM kta WHERE akun_id = ? AND status = 'aktif'").bind(id).first());
-    const asal = row ?? (await tanpaTabel(() => env.DB.prepare("SELECT instansi, telepon FROM akun_profil WHERE akun_id = ?").bind(id).first())) ?? {};
+    const asal = await asalProfil(env, id, row);
     const diri = a.id === akun.id, penuh = diri || ADM_HAK.includes(akun.peran);
     const pv = privasiPenuh(row?.privasi);
     const lihat = (b) => penuh || pv[b] === "semua";
@@ -52,7 +58,7 @@ export async function profilSimpan(env, akun, d) {
   gerbangMasuk(akun);
   return tanpaTabel(async () => {
     const lama = await env.DB.prepare("SELECT * FROM profil WHERE akun_id = ?").bind(akun.id).first();
-    const dasar = lama ?? (await tanpaTabel(() => env.DB.prepare("SELECT instansi, telepon FROM akun_profil WHERE akun_id = ?").bind(akun.id).first())) ?? {};
+    const dasar = await asalProfil(env, akun.id, lama);
     const b = { ...dasar, ...d };
     const kunci = Object.keys(d);
     // Nama akun: anti-peniruan, nama baru wajib berbagi minimal satu kata (>= 3 huruf, tanpa beda besar-kecil) dengan nama lama.

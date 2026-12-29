@@ -6,6 +6,7 @@
 //   public/data/kesegaran.json                   (umur + ambang segar/basi per dataset)
 // Jalankan SESUDAH semua skrip yang menulis public/data (paling akhir, sesudah konsistensi.mjs).
 //   node scripts/pipa/riwayat.mjs                 potret hari ini + keluaran
+//   node scripts/pipa/riwayat.mjs --kesegaran     hanya kesegaran.json (langkah "akhir" bot)
 //   node scripts/pipa/riwayat.mjs --awal-git      isi dulu titik sejarah dari git log berkas data
 //   opsi: --tanggal YYYY-MM-DD  --hari N (jendela git, bawaan 30; commit terakhir tiap hari)
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
@@ -190,7 +191,7 @@ function awalDariGit(hari, tanggal) {
 const AMBANG = {
   organisasi: [14, 45], orang: [30, 90], proyek: [14, 45], regulasi: [30, 90], pendanaan: [14, 45], berita: [3, 10], inovasi: [30, 90], program: [30, 90],
   pendanaan_internasional: [30, 90], kalender: [7, 21], karbon: [30, 90], keuangan: [30, 90], kelistrikan: [30, 90], kebijakan_info: [30, 90],
-  hibah_riset: [30, 90], ember_bulanan: [45, 90], berita_foto: [3, 10], insentif: [30, 90], kapasitas_tren: [30, 90], konsistensi: [7, 21],
+  hibah_riset: [30, 90], tarif_harga: [45, 90], ember_bulanan: [45, 90], berita_foto: [3, 10], insentif: [30, 90], kapasitas_tren: [30, 90], konsistensi: [7, 21],
 };
 const domainDari = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const selisihHari = (dari, ke) => Math.round((Date.parse(ke) - Date.parse(dari)) / 86400000);
@@ -201,6 +202,9 @@ export function gagalBeruntun(berkas = join(AKAR, 'data', 'bot', 'status.json'))
   const st = JSON.parse(readFileSync(berkas, 'utf8')).sumber || {};
   return Object.keys(st).filter((k) => st[k].status === 'gagal' && st[k].gagal_beruntun >= 3).sort().map((kode) => ({ kode, n: st[kode].gagal_beruntun }));
 }
+
+// Tarif listrik berlaku per triwulan: data muda pun basi bila masa berlakunya sudah lewat (peringatan di /data dan admin, bukan uji gagal).
+const tarifLewat = (kunci, rows, tanggal) => kunci === 'tarif_harga' && !rows.some((r) => r.kelompok === 'tarif_listrik' && r.berlaku_sampai >= tanggal);
 
 export function susunKesegaran(tanggal, baca = (f) => JSON.parse(readFileSync(join(DATA, f), 'utf8')), gagal = gagalBeruntun()) {
   const dataset = [];
@@ -214,7 +218,7 @@ export function susunKesegaran(tanggal, baca = (f) => JSON.parse(readFileSync(jo
     const dom = new Map();
     for (const r of rows) { const h = domainDari(sumberDari(r)); if (h) dom.set(h, (dom.get(h) || 0) + 1); }
     const umur = Math.max(0, selisihHari(dibangun, tanggal));
-    dataset.push({ kunci, dibangun, umur, baris: n, sumber: [...dom].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 4).map(([h, c]) => ({ domain: h, baris: c })), segar, basi, status: umur <= segar ? 'segar' : umur <= basi ? 'perlu' : 'basi', utama: !!DATASET[kunci] });
+    dataset.push({ kunci, dibangun, umur, baris: n, sumber: [...dom].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 4).map(([h, c]) => ({ domain: h, baris: c })), segar, basi, status: tarifLewat(kunci, rows, tanggal) || umur > basi ? 'basi' : umur <= segar ? 'segar' : 'perlu', utama: !!DATASET[kunci] });
   }
   const ringkas = { segar: 0, perlu: 0, basi: 0 };
   for (const x of dataset) ringkas[x.status]++;
@@ -257,6 +261,12 @@ const gambarAda = (u) => typeof u !== 'string' || !u.startsWith('/img/') || exis
 const bersihGambar = (e) => Object.fromEntries(Object.entries(e).map(([k, v]) => [k, v.filter((x) => x.every(gambarAda))]).filter(([, v]) => v.length));
 function tulisJson(jalur, obj) { mkdirSync(dirname(jalur), { recursive: true }); writeFileSync(jalur, JSON.stringify(obj) + '\n'); }
 
+export function tulisKesegaran(tanggal) {
+  const kes = susunKesegaran(tanggal);
+  tulisJson(join(DATA, 'kesegaran.json'), kes);
+  return kes;
+}
+
 export function jalankan({ tanggal, awalGit = false, hari = 30 }) {
   const log = [];
   if (awalGit) log.push(`titik git: ${awalDariGit(hari, tanggal)} potret baru`);
@@ -270,8 +280,7 @@ export function jalankan({ tanggal, awalGit = false, hari = 30 }) {
   const { terbaru, entitas, awal } = susunKeluaran(rantai, tanggal, hari);
   tulisJson(join(KELUAR, 'perubahan_terbaru.json'), terbaru);
   for (const [ds, e] of Object.entries(entitas)) tulisJson(join(KELUAR, 'entitas', ds + '.json'), { lapis: 'riwayat_entitas', jenis: ds, dibangun_pada: tanggal, awal: awal[ds] || tanggal, entitas: bersihGambar(e) });
-  const kes = susunKesegaran(tanggal);
-  tulisJson(join(DATA, 'kesegaran.json'), kes);
+  const kes = tulisKesegaran(tanggal);
   log.push(`perubahan 30 hari: ${terbaru.jumlah_total} (dimuat ${terbaru.perubahan.length}); kesegaran: ${JSON.stringify(kes.ringkas)}`);
   return log;
 }
@@ -279,6 +288,8 @@ export function jalankan({ tanggal, awalGit = false, hari = 30 }) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const a = process.argv.slice(2);
   const nilai = (k, d) => (a.includes(k) ? a[a.indexOf(k) + 1] : d);
-  const tanggal = nilai('--tanggal', new Date().toLocaleDateString('sv-SE'));
-  for (const l of jalankan({ tanggal, awalGit: a.includes('--awal-git'), hari: Number(nilai('--hari', 30)) })) console.log(l);
+  const tanggal = nilai('--tanggal', process.env.TANGGAL_BANGUN || new Date().toLocaleDateString('sv-SE'));
+  // --kesegaran: hanya laporan kesegaran (dipakai bot; potret riwayat tidak tersimpan di runner, jadi tidak dibuat di sana).
+  if (a.includes('--kesegaran')) console.log('kesegaran:', JSON.stringify(tulisKesegaran(tanggal).ringkas));
+  else for (const l of jalankan({ tanggal, awalGit: a.includes('--awal-git'), hari: Number(nilai('--hari', 30)) })) console.log(l);
 }

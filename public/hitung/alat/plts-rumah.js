@@ -4,10 +4,12 @@ import { hitung } from "../rumus/plts-rumah.js";
 const contoh = (nilai) => () => ({ nilai, sumber: null, bukti: "contoh" });
 const asumsi = (kunci) => (D) => D.asumsi(kunci);
 const pinjam = (m) => m.skema === "pinjaman";
+/** Kunci asumsi tarif nonsubsidi menurut daya tersambung (VA): R-1 900, R-1 1.300/2.200, R-2 3.500-5.500, R-3 6.600 ke atas. */
+export const tarifDaya = (va) => (va >= 6600 ? "tarif_r3" : va >= 3500 ? "tarif_r2" : va < 1300 ? "tarif_r1_900" : "tarif_r1_rumah");
 
 export const alat = {
   id: "plts-rumah", ikon: "tek-surya", kelompok: "atap", teknologi: "surya",
-  data: ["potensi_atlas", "plts_atap_hitung"],
+  data: ["potensi_atlas", "plts_atap"],
   untuk: ["rumah"], tujuan: ["tagihan-turun"],
   batas: ["tarif", "harga_kwp"],
   isian: [
@@ -18,17 +20,13 @@ export const alat = {
     } },
     { id: "tagihan", tahap: "kebutuhan", jenis: "rupiah", min: 50000, maks: 100000000, ringkas: true, asal: contoh(1000000) },
     { id: "daya", tahap: "kebutuhan", jenis: "angka", satuan: "VA", min: 900, maks: 200000, ringkas: true, asal: contoh(3500) },
-    { id: "tarif", tahap: "kebutuhan", jenis: "angka", satuan: "Rp/kWh", min: 400, maks: 4000, asal: (D, m) => {
-      // ponytail: data tarif repo hanya golongan rumah tangga 3.500 VA ke atas; di bawahnya pakai asumsi R-1
-      if (m.daya < 3500) return D.asumsi("tarif_r1_rumah");
-      const t = D.data.plts_atap_hitung.tarif.find((x) => x.kelompok === "rumah tangga");
-      return { nilai: t.tarif_idr_per_kwh, sumber: "plts_atap_hitung", url: t.sumber_url, bukti: "resmi", tanggal: t.berlaku_sejak };
-    } },
+    { id: "tarif", tahap: "kebutuhan", jenis: "angka", satuan: "Rp/kWh", min: 400, maks: 4000, asal: (D, m) => D.asumsi(tarifDaya(m.daya)) },
     { id: "luas", tahap: "rancangan", jenis: "angka", satuan: "m2", min: 3, maks: 2000, ringkas: true, asal: contoh(40) },
     { id: "arah", tahap: "rancangan", jenis: "pilihan", pilihan: ["utara", "timur", "barat", "selatan"], ringkas: true, asal: contoh("utara") },
     { id: "miring", tahap: "rancangan", jenis: "angka", satuan: "derajat", min: 0, maks: 45, asal: contoh(15) },
     { id: "bayangan", tahap: "rancangan", jenis: "persen", min: 0, maks: 60, asal: contoh(5) },
     { id: "modul_wp", tahap: "rancangan", jenis: "angka", satuan: "Wp", min: 300, maks: 750, asal: contoh(550) },
+    { id: "siang", tahap: "kebutuhan", jenis: "persen", min: 10, maks: 100, ringkas: true, asal: asumsi("plts_rumah_porsi_siang") },
     { id: "porsi", tahap: "rancangan", jenis: "persen", min: 10, maks: 100, asal: asumsi("plts_rumah_pakai_sendiri") },
     { id: "baterai", tahap: "rancangan", jenis: "saklar", ringkas: true, asal: contoh(false) },
     { id: "baterai_kwh", tahap: "rancangan", jenis: "angka", satuan: "kWh", min: 1, maks: 100, ringkas: true, tampil: (m) => m.baterai, asal: contoh(5) },

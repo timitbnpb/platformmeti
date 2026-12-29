@@ -146,6 +146,9 @@ export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, ak
       jejakPend(env, akun.id, akun.peran, "tinjau", id, { ringkas: lingkup ? SETUJU_WILAYAH : "pendaftaran setuju" }, "WHERE changes() > 0"),
       env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tambah', 'akun', CAST(akun_id AS TEXT), ? FROM pendaftaran WHERE id = ? AND akun_id IS NOT NULL AND changes() > 0")
         .bind(akun.id, akun.peran, JSON.stringify({ peran: "anggota", dari: "pendaftaran" }), Number(id)),
+      // Provinsi dan kota dari formulir masuk ke profil supaya anggota terbaca METI Wilayah; profil yang sudah ada tidak disentuh.
+      env.DB.prepare(`INSERT INTO profil (akun_id, kota, kode_prov) SELECT p.akun_id, NULLIF(trim(p.kota), ''), p.prov FROM pendaftaran p WHERE p.id = ?1 AND p.status = 'disetujui' AND p.diputus_oleh = ?2 AND p.diputus_pada = ?3 AND p.akun_id IS NOT NULL
+        AND (p.prov IS NOT NULL OR NULLIF(trim(p.kota), '') IS NOT NULL) ON CONFLICT (akun_id) DO NOTHING`).bind(Number(id), akun.id, n),
       ...basis]);
     return { ubah: u.meta.changes };
   } catch (e) { throw terjemah(e); }

@@ -61,7 +61,7 @@ document.addEventListener("click", (e) => { const b = e.target.closest("[data-pe
 
 /* ---------- /saya: kartu Perkenalan ---------- */
 export async function pasangPerkenalanSaya(el) {
-  const S = { tab: "keluar", keluar: [], masuk: [], kuota: null, terima: true, galat: null };
+  const S = { tab: new URLSearchParams(location.search).get("pkn") === "masuk" ? "masuk" : "keluar", keluar: [], masuk: [], kuota: null, terima: true, galat: null };
   const bungkus = (isiHtml) => exHtml({ id: "syPerkenalan", ikon: "sambung", topik: t("pkn.topik"), judulHtml: esc(t("pkn.j")), subHtml: esc(t("pkn.sub")), isiHtml });
   const tabHtml = () => `<div class="sy-seg pkn-seg" role="tablist" aria-label="${esc(t("pkn.tab.label"))}">${["keluar", "masuk"].map((k) => `<button type="button" role="tab" id="pknTab-${esc(k)}" data-pkn-tab="${esc(k)}" aria-controls="pknDaftar" aria-selected="${esc(k === S.tab)}"${k === S.tab ? "" : ' tabindex="-1"'}>${ikon(k === "keluar" ? "panah-kanan" : "panah-kiri", 16)}<span>${esc(t("pkn.tab." + k))}</span><b>${esc(angka(S[k].length))}</b></button>`).join("")}</div>`;
   async function muat() {

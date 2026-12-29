@@ -28,7 +28,7 @@ export async function bukaAlat(wadah, id, query, { umum, ada, hidup }) {
 
   const tt = (k, p) => {
     const b = bahasaData(), s = teksAlat[b]?.[k] ?? umum[b]?.[k] ?? teksAlat.id?.[k] ?? umum.id?.[k] ?? k;
-    return p ? s.replace(/\{(\w+)\}/g, (m, n) => (p[n] === undefined ? m : typeof p[n] === "number" ? angka(p[n], { desimal: Number.isInteger(p[n]) ? 0 : 2 }) : p[n])) : s;
+    return p ? s.replace(/\{(\w+)\}/g, (m, n) => (p[n] === undefined ? m : typeof p[n] === "number" ? angka(p[n], { desimal: Number.isInteger(p[n]) ? 0 : 2 }) : p[n]?.[b] ?? p[n])) : s;
   };
   const ada_ = (k) => tt(k) !== k;
   const des = (v) => (Math.abs(v) >= 100 || Number.isInteger(v) ? 0 : Math.abs(v) >= 10 ? 1 : 2);
@@ -51,6 +51,7 @@ export async function bukaAlat(wadah, id, query, { umum, ada, hidup }) {
   let simpanan = {};
   try { simpanan = JSON.parse(localStorage.getItem(kunciSimpan)) || {}; } catch {}
   const dariUrl = dariAlamat(alat, query);
+  if (dariUrl.prov && !data.potensi_atlas.baris.some((p) => p.kode === dariUrl.prov)) delete dariUrl.prov;
   let ubahan = Object.keys(dariUrl).length ? dariUrl : simpanan.m || {};
   let rinci = !!simpanan.rinci, tahap = TAHAP[0], m, info, h, peka = null, batas = [];
   const hitungUlang = () => {

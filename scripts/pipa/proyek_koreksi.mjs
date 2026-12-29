@@ -1,6 +1,6 @@
 // Koreksi proyek yang ditulis tangan (data/proyek_koreksi.json) dan perapian nama hasil urai RUPTL.
 // Dibaca pipa (data_energi.mjs untuk ruptl.json, proyek_terpadu.mjs untuk proyek.json dan daftar terpadu) supaya bangun ulang tidak mengembalikan kesalahan.
-// Bentuk baris: {id, medan, nilai, sumber, tanggal, catatan}. medan: nama, status, mw, cod_rencana, cod_terbaru, tek, ragu, gabung_ke, lokasi, tambah, nilai_investasi, sumber (hanya menambah sumber bercatatan ke profil).
+// Bentuk baris: {id, medan, nilai, sumber, tanggal, catatan}. medan: nama, status, mw, cod_rencana, cod_terbaru, tek, ragu, gabung_ke, beda (diputuskan bukan proyek ganda), lokasi, tambah, nilai_investasi, sumber (hanya menambah sumber bercatatan ke profil).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -67,7 +67,7 @@ export function terapkanTerpadu(baris, koreksi) {
   for (const r of baris) r.nama = rapikanNama(r.nama);
   for (const k of koreksi) {
     const r = per.get(k.id);
-    if (!r || ['gabung_ke', 'tambah', 'sumber', 'nilai_investasi'].includes(k.medan)) continue;
+    if (!r || ['gabung_ke', 'beda', 'tambah', 'sumber', 'nilai_investasi'].includes(k.medan)) continue;
     if (k.medan === 'status') { r.status = k.nilai; r.status_sumber = { jenis: 'koreksi', tanggal: k.tanggal, url: k.sumber }; }
     else if (k.medan === 'cod_terbaru') { r.cod_terbaru = k.nilai; r.cod_jenis = r.status === 'beroperasi' ? 'aktual' : 'perkiraan'; }
     else if (k.medan === 'lokasi') Object.assign(r, { prov: k.nilai.provinsi, prov_kode: k.nilai.prov_kode, lat: k.nilai.lat ?? null, lng: k.nilai.lng ?? null, presisi: k.nilai.presisi || 'provinsi' });

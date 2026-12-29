@@ -25,6 +25,7 @@ export const KATALOG = {
   persetujuan_wajib: [422, "Pilih tujuan penggunaan dan setujui ketentuan unduh."],
   berkas_belum_ada: [404, "Berkas belum tersedia."],
   sumber_wajib: [422, "Fakta dan ikatan wajib bersumber."],
+  iuran_bukti_menunggu: [409, "Anggota ini punya bukti perpanjangan yang belum diputus. Putuskan bukti itu dulu."],
   kuota_penuh: [409, "Kuota acara sudah penuh."],
   jatah_penuh: [409, "Ruang dokumen kelompok kerja ini sudah penuh."],
   pendaftaran_tutup: [409, "Pendaftaran acara ini tidak dibuka."],

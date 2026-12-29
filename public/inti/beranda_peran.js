@@ -7,6 +7,8 @@ import { api, esc, ikon, nanti } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { K_ANON_STAT } from "/inti/anon.js";
 import { jumlahBaru } from "/inti/baru_hitung.js";
+import { tagihanBuka } from "/inti/tagihan_buka.js";
+import { rupiah } from "/inti/umum.js";
 
 /* ke mana tiap antrean dibuka, menurut peran. /admin hanya admin dan super (pemilik 7 Nov 2026); peran lain memakai /otorisasi. Tanpa tujuan = angka saja. */
 const KE_ADMIN = { koreksi: "/admin?tab=koreksi", pendaftar: "/admin?tab=persetujuan", perkenalan: "/admin?tab=perkenalan", naskah: "/otorisasi#tunggu", klub: "/admin?tab=klub", portal: "/admin?tab=portal" };
@@ -19,6 +21,9 @@ const angkaHtml = (n, satuan) => `<p class="bp-angka"><b>${esc(n)}</b><span>${es
 
 function modul(d, baru, statis) {
   const adm = d.peran === "admin" || d.peran === "super", m = [];
+  const tg = tagihanBuka(statis.tagihan);
+  if (tg) m.push(kartu({ ik: "transaksi", judul: t("sy3.iuran"), href: "/kta#tagihan", aksi: t(tg.st === "tagihan" ? "sy3.iuran.bayar" : "sy3.iuran.buka"),
+    isiHtml: `<p class="bp-baris"><span class="jm-pil jm-pil-warn">${esc(t("sy3.iuran." + tg.st))}</span></p><p class="bp-ket">${esc(t(tg.jatuhTempo ? "sy3.iuran.tagihan_s" : "sy3.iuran.tagihan_s0", { tahun: tg.tahun, nominal: rupiah(tg.nominal), tgl: tg.jatuhTempo ? tanggal(tg.jatuhTempo) : "" }))}${tg.lain ? " " + esc(t("sy3.iuran.lain", { n: angka(tg.lain) })) : ""}</p>` }));
   // keanggotaan: status KTA, atau satu kartu tenang "Cara menjadi anggota" (Q-18) bila belum punya
   if (d.kta) {
     const st = d.kta.status;
@@ -54,10 +59,10 @@ export async function pasangBerandaPeran(wadah, saya) {
   if (!document.querySelector('link[href="/inti/beranda_peran.css"]')) document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/inti/beranda_peran.css">');
   const ambil = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const kurasi = ["kurator", "admin", "super"].includes(saya.peran);
-  let d, baru, rekon, macet;
-  try { [d, baru, rekon, macet] = await Promise.all([api("/api/beranda/saya"), jumlahBaru(), kurasi ? ambil("/data/rekonsiliasi.json") : null, kurasi ? ambil("/data/proyek_macet.json") : null]); } catch { return; } // gagal = beranda biasa, tanpa galat
+  let d, baru, rekon, macet, tagihan;
+  try { [d, baru, rekon, macet, tagihan] = await Promise.all([api("/api/beranda/saya"), jumlahBaru(), kurasi ? ambil("/data/rekonsiliasi.json") : null, kurasi ? ambil("/data/proyek_macet.json") : null, api("/api/iuran-tagihan").then((x) => x.tagihan, () => [])]); } catch { return; } // gagal = beranda biasa, tanpa galat
   const gambar = () => {
-    const m = modul(d, baru, { rekon, macet });
+    const m = modul(d, baru, { rekon, macet, tagihan });
     wadah.hidden = !m.length;
     if (!m.length) return;
     wadah.querySelector("#bpIsi").innerHTML = exHtml({ id: "bp", ikon: "mahkota", topik: t("peran." + d.peran), judulHtml: esc(t("bp.j", { nama: saya.nama })), subHtml: esc(t("bp.sub")),

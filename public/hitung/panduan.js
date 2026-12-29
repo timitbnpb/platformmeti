@@ -46,7 +46,7 @@ export async function bukaPanduan(wadah, id, { umum, hidup }) {
   };
   const tt = (k, p) => {
     const b = bahasaData(), s = muatan.teks[b]?.[k] ?? umum[b]?.[k] ?? muatan.teks.id?.[k] ?? umum.id?.[k] ?? k;
-    return p ? s.replace(/\{(\w+)\}/g, (m, n) => (p[n] === undefined ? m : typeof p[n] === "number" ? angka(p[n], { desimal: Number.isInteger(p[n]) ? 0 : 2 }) : p[n])) : s;
+    return p ? s.replace(/\{(\w+)\}/g, (m, n) => (p[n] === undefined ? m : typeof p[n] === "number" ? angka(p[n], { desimal: Number.isInteger(p[n]) ? 0 : 2 }) : p[n]?.[b] ?? p[n])) : s;
   };
   const des = (v, d0) => d0 ?? (Math.abs(v) >= 100 || Number.isInteger(v) ? 0 : Math.abs(v) >= 10 ? 1 : 2);
   const sat = (s) => (tt("satuan." + s) !== "satuan." + s ? tt("satuan." + s) : s ?? "");

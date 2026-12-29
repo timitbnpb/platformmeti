@@ -37,3 +37,13 @@ test('kalkulator PLTS atap: tarif triwulan berjalan masih berlaku saat data diba
   assert.ok(h.tarif.every((t) => t.berlaku_sampai >= h.dibangun_pada));
   assert.equal(h.tarif.find((t) => t.golongan === 'R-1/TR 2.200 VA').tarif_idr_per_kwh, 1444.7);
 });
+
+test('tarif sama di asumsi, tarif_harga triwulan terbaru, dan penetapan PLN di pasar_listrik; kVArh bukan tarif kWh', () => {
+  const baca = (n) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', n + '.json'), 'utf8'));
+  const A = baca('hitung_asumsi').asumsi, pln = baca('pasar_listrik').tarif.berlaku.golongan;
+  const rp = (kode) => pln.find((g) => g.kode.startsWith(kode + '/')).rp_kwh;
+  for (const [k, kode] of [['b3', 'B-3'], ['i3', 'I-3'], ['i4', 'I-4'], ['p2', 'P-2'], ['r2', 'R-2'], ['p1', 'P-1']]) assert.equal(A['tarif_' + k].nilai, rp(kode), kode);
+  const akhir = d.baris.filter((b) => b.kelompok === 'tarif_listrik').reduce((m, b) => (b.periode > m ? b.periode : m), '');
+  for (const b of d.baris.filter((x) => x.periode === akhir && x.kelompok === 'tarif_listrik')) assert.equal(b.tarif_idr_per_kwh, rp(b.golongan.split('/')[0]), b.golongan);
+  assert.equal(rp('P-2'), 1415.01); assert.equal(rp('I-3'), 1035.78);
+});

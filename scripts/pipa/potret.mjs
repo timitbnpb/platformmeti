@@ -23,6 +23,7 @@ import { bangunOrang, orangDari, bangunLembaga, lembagaDari } from '../panen/ber
 
 import { periksaLonjakan, gerbangLonjakan } from './jaga_lonjakan.mjs';
 import { gabungOrg } from './org_gabung.mjs';
+import { turunanIkatan } from './regulasi_koreksi.mjs';
 import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');
@@ -637,7 +638,7 @@ export function bangun(masukan = {}) {
   for (const r of regRows.sort((a, b) => (a.id < b.id ? -1 : 1))) {
     const ruu = r.status === 'rancangan' && /Energi Baru dan Energi Terbarukan/i.test(r.judul); if (ruu) ruuId = r.id;
     if (!adaUrl(r.url_sumber) && !adaUrl(r.url_pdf) && !ruu) { regOut.pengurus.push(bersih({ id: r.id, baru: true, ditahan: 'tanpa-sumber-url', nama: r.judul, sumber_posisi: r.sumber_posisi })); if (r.posisi_meti) regOut.anggota.push({ id: r.id, baru: true, nama: r.judul, posisi_meti: r.posisi_meti }); continue; }
-    regOut.publik.push(bersih({ id: r.id, tahap: ruu ? 'dalam pembahasan DPR' : null, catatan_sumber: ruu && !adaUrl(r.url_sumber) ? 'tanpa URL publik; tahap menurut arsip METI (audiensi Komisi XII 8 Sep 2026)' : null, jenis: r.jenis, nomor: r.nomor, tahun: r.tahun, judul: r.judul, instansi_penerbit: r.instansi_penerbit, status: r.status, tanggal_ditetapkan: r.tanggal_ditetapkan, tanggal_diundangkan: r.tanggal_diundangkan, topik: r.topik, ringkasan: r.ringkasan, pasal_kunci: r.pasal_kunci, url_sumber: r.url_sumber, url_pdf: r.url_pdf, ikatan: ikatan.get(r.id), diikat_oleh: diikat.get(r.id), program_ids: progPerReg.get(r.id), proyek_ids: proyekPerReg.get(r.id), berita_ids: bTerbaru('regulasi', r.id), tanggal_ambil: r.tanggal_ambil }));
+    regOut.publik.push(turunanIkatan(bersih({ id: r.id, tahap: ruu ? 'dalam pembahasan DPR' : null, catatan_sumber: ruu && !adaUrl(r.url_sumber) ? 'tanpa URL publik; tahap menurut arsip METI (audiensi Komisi XII 8 Sep 2026)' : null, jenis: r.jenis, nomor: r.nomor, tahun: r.tahun, judul: r.judul, instansi_penerbit: r.instansi_penerbit, status: r.status, tanggal_ditetapkan: r.tanggal_ditetapkan, tanggal_diundangkan: r.tanggal_diundangkan, topik: r.topik, ringkasan: r.ringkasan, pasal_kunci: r.pasal_kunci, url_sumber: r.url_sumber, url_pdf: r.url_pdf, ikatan: ikatan.get(r.id), diikat_oleh: diikat.get(r.id), program_ids: progPerReg.get(r.id), proyek_ids: proyekPerReg.get(r.id), berita_ids: bTerbaru('regulasi', r.id), tanggal_ambil: r.tanggal_ambil })));
     if (r.posisi_meti) regOut.anggota.push({ id: r.id, posisi_meti: r.posisi_meti });
     if (r.sumber_posisi) regOut.pengurus.push({ id: r.id, sumber_posisi: path.basename(String(r.sumber_posisi)) });
   }

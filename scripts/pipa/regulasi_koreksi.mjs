@@ -38,6 +38,14 @@ export function judulWajar(j) {
   });
 }
 
+/** Kolom datar mencabut, mengubah, dicabut_oleh, diubah_oleh dari ikatan (maju) dan diikat_oleh (balik), untuk JSON dan CSV. Dipakai juga potret.mjs. */
+export function turunanIkatan(r) {
+  const dari = (a, jenis, k) => [...new Set((a || []).filter((x) => x.jenis === jenis).map((x) => x[k]))];
+  const kolom = { mencabut: dari(r.ikatan, 'mencabut', 'ke'), mengubah: dari(r.ikatan, 'mengubah', 'ke'), dicabut_oleh: dari(r.diikat_oleh, 'mencabut', 'dari'), diubah_oleh: dari(r.diikat_oleh, 'mengubah', 'dari') };
+  for (const [k, v] of Object.entries(kolom)) if (v.length) r[k] = [...new Set([...[r[k] || []].flat(), ...v])];
+  return r;
+}
+
 /** Pasang koreksi ke isi regulasi.json (diubah di tempat). */
 export function koreksi(data, k) {
   data.baris = data.baris.filter((r) => !k.keluar[r.id]);
@@ -48,8 +56,9 @@ export function koreksi(data, k) {
     const { sumber, ...isi } = k.isi[r.id] || {};
     if (r.jenis === 'perda') { const b = bentukDaerah(r); if (b) r.bentuk = b; }
     Object.assign(r, isi);
+    turunanIkatan(r);
     r.judul = judulWajar(r.judul);
-    for (const m of ['diubah_oleh', 'mencabut', 'mengubah']) if (Array.isArray(r[m])) r[m] = r[m].filter((x) => !k.keluar[typeof x === 'string' ? x : x?.id]);
+    for (const m of ['diubah_oleh', 'mencabut', 'mengubah', 'dicabut_oleh']) if (Array.isArray(r[m])) r[m] = r[m].filter((x) => !k.keluar[typeof x === 'string' ? x : x?.id]);
     if (sumber) r.sumber_isian = { ...r.sumber_isian, status: sumber };
   }
   if (typeof data.jumlah === 'number') data.jumlah = data.baris.length;

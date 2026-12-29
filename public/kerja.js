@@ -68,7 +68,7 @@ function kartu(r) {
     <header>${logoHtml(r)}<div><h3>${esc(r.judul)}</h3><p class="kj-org">${esc(r.org)}</p></div></header>
     <div class="kj-pil">${r.tek ? pilTek(r.tek) : ""}${r.jenjang ? `<span class="kj-jj kj-jj-${esc(r.jenjang)}">${ikon("tingkat", 14)}<span>${esc(t("kj.jj." + r.jenjang))}</span></span>` : ""}</div>
     <div class="kj-meta">${lokasiHtml(r)}<span class="kj-tgl">${ikon("kalender", 16)}<span>${esc(r.tanggal ? tanggal(r.tanggal) : t("kj.tgl.kosong"))}</span></span><span class="kj-tgl">${ikon("jam", 16)}<span>${esc(r.batas ? t("kj.tutup", { tgl: tanggal(r.batas) }) : t("kj.tutup.kosong"))}</span></span></div>
-    <footer>${tautan ? `<a class="jm-tbl jm-tbl-utama" href="${esc(tautan)}" target="_blank" rel="noopener noreferrer nofollow">${ikon("tautan", 16)}<span>${esc(t("kj.buka"))}</span></a>` : ""}<span class="jm-pil ${r.asal === "anggota" ? "jm-pil-ok" : ""}">${esc(t("kj.asal." + r.asal))}</span></footer>${r.lid ? slotMinat(r.lid) : ""}
+    <footer>${tautan ? `<a class="jm-tbl jm-tbl-utama" href="${esc(tautan)}" target="_blank" rel="noopener noreferrer nofollow">${ikon("tautan", 16)}<span>${esc(t("kj.buka"))}</span></a>` : ""}<span class="jm-pil ${r.asal === "anggota" ? "jm-pil-ok" : ""}">${esc(t("kj.asal." + r.asal))}</span></footer>${r.lid ? slotMinat(r.lid) : ""}${r.lid && saya_admin ? `<button type="button" class="jm-tbl" data-kj-turun="${esc(r.lid)}">${ikon("silang", 16)}<span>${esc(t("kj.turunkan"))}</span></button>` : ""}
   </article>`;
 }
 function gambarDaftar() {
@@ -233,6 +233,9 @@ const bungkus = (ik, isi, kelas = "") => `<div class="pt-in${kelas}">${ikon(ik, 
 const isian = (id, { tipe = "text", maks = 160, wajib = false, ph = "", ik = "" } = {}) => bungkus(ik, `<input class="jm-isian" id="${id}" type="${tipe}" maxlength="${maks}" autocomplete="off"${wajib ? " required" : ""}${ph ? ` placeholder="${esc(ph)}"` : ""}>`);
 const pilihan = (id, opsi, ik) => `<select class="jm-pilih" id="${id}" data-ikon="${ik}">${opsi.map(([v, l, i]) => `<option value="${esc(v)}"${i ? ` data-ikon="${esc(i)}"` : ""}>${esc(l)}</option>`).join("")}</select>`;
 const pilStatus = (s) => `<span class="jm-pil ${s === "terbit" ? "jm-pil-ok" : s === "tolak" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(t(s === "menunggu" ? "kj.moderasi" : "kj.st." + s))}</span>`;
+// Tayang = terbit dan batas belum lewat (hari UTC, sama dengan server).
+const tayang = (m) => m.status === "terbit" && (!m.batas || m.batas >= new Date().toISOString().slice(0, 10));
+const aksiSayaHtml = (m) => (tayang(m) ? slotMinat(esc(m.id)) + `<button type="button" class="jm-tbl" data-kj-tutup="${esc(m.id)}">${ikon("silang", 16)}<span>${esc(t("kj.tutup_aksi"))}</span></button>` : "");
 
 function bagianPasang() {
   const setuju = (saya?.klaim || []).filter((k) => k.status === "setuju");
@@ -255,7 +258,7 @@ function bagianPasang() {
     <p class="pt-bantu">${ikon("info", 16)}<span>${esc(t("kj.pasang.bantu"))}</span></p><div id="kjPesan" aria-live="polite"></div>
     <div class="jm-aksi pt-aksi"><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("tambah", 16)}<span>${esc(t("kj.pasang.kirim"))}</span></button></div></form>`;
   const milik = (saya.lowongan || []);
-  const daftar = milik.length ? `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["kj.c.judul", "kj.c.org", "kj.c.status"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${milik.map((m) => `<tr><td data-l="${esc(t("kj.c.judul"))}">${esc(m.judul)}</td><td data-l="${esc(t("kj.c.org"))}">${esc(m.organisasi_nama)}</td><td data-l="${esc(t("kj.c.status"))}">${pilStatus(m.status)}${m.catatan_admin ? `<small>${esc(m.catatan_admin)}</small>` : ""}</td></tr>`).join("")}</tbody></table></div>` : "";
+  const daftar = milik.length ? `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["kj.c.judul", "kj.c.org", "kj.c.status"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${milik.map((m) => `<tr><td data-l="${esc(t("kj.c.judul"))}">${esc(m.judul)}</td><td data-l="${esc(t("kj.c.org"))}">${esc(m.organisasi_nama)}</td><td data-l="${esc(t("kj.c.status"))}">${m.status === "terbit" && !tayang(m) ? `<span class="jm-pil jm-pil-warn">${esc(t("kj.st.ditutup"))}</span>` : pilStatus(m.status)}${m.catatan_admin ? `<small>${esc(m.catatan_admin)}</small>` : ""}${aksiSayaHtml(m)}</td></tr>`).join("")}</tbody></table></div>` : "";
   return exHtml({ id: "pasang", ikon: "tambah", topik: t("kj.ey.pasang"), judulHtml: esc(t("kj.t.pasang")), subHtml: esc(t("kj.s.pasang")), isiHtml: form + daftar });
 }
 async function kirimLowongan(e) {
@@ -270,7 +273,20 @@ async function kirimLowongan(e) {
     await muatSaya(); $("kjPasangW").innerHTML = bagianPasang(); pasangForm();
   } catch (err) { pesan.innerHTML = `<p class="jm-pesan jm-pesan-galat" role="alert">${esc(galatTeks(err.kode))}</p>`; }
 }
-function pasangForm() { $("fKerja")?.addEventListener("submit", kirimLowongan); import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {}); }
+async function tutupSaya(b) {
+  if (!confirm(t("kj.tutup_tanya"))) return;
+  b.disabled = true;
+  try { await api(`/api/kerja/${b.dataset.kjTutup}/tutup`, { metode: "POST", badan: {} }); await muat(); }
+  catch (err) { b.disabled = false; $("kjPesan").innerHTML = `<p class="jm-pesan jm-pesan-galat" role="alert">${esc(galatTeks(err.kode))}</p>`; }
+}
+async function turunkan(b) {
+  const catatan = prompt(t("kj.turunkan_tanya"))?.trim();
+  if (!catatan) return;
+  b.disabled = true;
+  try { await api(`/api/admin/kerja/${b.dataset.kjTurun}`, { metode: "POST", badan: { aksi: "turunkan", catatan } }); await muat(); }
+  catch (err) { b.disabled = false; alert(galatTeks(err.kode)); }
+}
+function pasangForm() { segarkanMinat($("kjPasangW")); $("fKerja")?.addEventListener("submit", kirimLowongan); import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {}); }
 
 /* ---------- moderasi admin ---------- */
 function kartuAntre(r) {
@@ -416,6 +432,9 @@ async function muat() {
   const milik = () => new Set((saya?.lowongan || []).map((x) => x.id));
   // Tanpa lowongan, bagianLowongan() tidak membuat #kjDaftar dan saringannya.
   if ($("kjDaftar")) { pasangMinat($("kjDaftar"), milik); gambarDaftar(); pasangLowongan(); }
+  pasangMinat($("kjPasangW"), milik);
+  $("kjPasangW").addEventListener("click", (e) => { const b = e.target.closest("[data-kj-tutup]"); if (b) tutupSaya(b); });
+  for (const id of ["kjP-lowongan", "kjP-magang"]) $(id).addEventListener("click", (e) => { const b = e.target.closest("[data-kj-turun]"); if (b) turunkan(b); });
   pasangMinat($("kjP-magang"), milik); pasangProgram(); pasangSegmen(); pasangForm(); segarkanMinat($("kjP-magang"));
   if (saya_admin) { muatAntrean(); $("kjAntre").addEventListener("click", (e) => { const b = e.target.closest("[data-aksi]"); if (b) putus(b); }); }
   import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {});

@@ -634,6 +634,7 @@
       "POST /api/keluar": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja/:id/minat": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/kerja/:id/tutup": "tests/kabar-150.test.mjs",
       "POST /api/keyakinan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/klub/gabung": "tests/e2e/rute-peran.test.mjs",
       "POST /api/klub/keluar": "tests/e2e/rute-peran.test.mjs",
@@ -9049,6 +9050,19 @@
         ]
       },
       "POST /api/kerja/:id/minat": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/kerja/:id/tutup": {
         "benar": [
           "anggota",
           "pengurus",

@@ -21,6 +21,13 @@ export async function tarifTahunan(env, req) {
   } catch { /* tanpa tarif: perpanjangan mandiri tidak tersedia */ }
   return {};
 }
+// Rekening METI dari pengaturan pendaftaran; null = belum diisi.
+export async function rekeningMeti(env) {
+  const at = await hak.pengaturanDaftarBaca(env);
+  return at.rekening_nomor ? { bank: at.rekening_bank, nomor: at.rekening_nomor, nama: at.rekening_nama, catatan: at.rekening_catatan } : null;
+}
+// Jumlah untuk KTA ini: tagihan yang masih terbuka, atau tarif kategori aslinya.
+const tarifKta = (tarif, k) => (k && hak.JENIS_IURAN[k.jenis] ? k.tagihan_nominal ?? tarif[hak.kategoriKta(k)] ?? null : null);
 const hasilBuat = (r) => (!r ? NONAKTIF() : r.tanpaKta || r.tanpaTarif ? gagal("tidak_ditemukan") : gagal("konflik"));
 
 // Dipanggil rute notifikasi Midtrans SESUDAH tanda tangan diverifikasi di sana. f = pembaca kolom notifikasi. Jumlah dicocokkan dengan D1.
@@ -40,10 +47,9 @@ export const rute = {
     const akun = perlu(p);
     const d = await hak.iuranSaya(env, akun);
     if (!d) return NONAKTIF();
-    const tarif = d.kta && hak.JENIS_IURAN[d.kta.jenis] ? (await tarifTahunan(env, req))[hak.JENIS_IURAN[d.kta.jenis]] ?? null : null;
-    const at = await hak.pengaturanDaftarBaca(env), rekening = at.rekening_nomor ? { bank: at.rekening_bank, nomor: at.rekening_nomor, nama: at.rekening_nama, catatan: at.rekening_catatan } : null;
-    const boleh = !!tarif;
-    return json({ kta: d.kta ? { jenis: d.kta.jenis, nomor_kta: d.kta.nomor_kta, berlaku_sampai: d.kta.berlaku_sampai } : null, tarif, boleh,
+    const tarif = d.kta ? tarifKta(await tarifTahunan(env, req), d.kta) : null;
+    const rekening = await rekeningMeti(env), boleh = !!tarif;
+    return json({ kta: d.kta ? { jenis: d.kta.jenis, nomor_kta: d.kta.nomor_kta, berlaku_sampai: d.kta.berlaku_sampai, tahun_iuran: d.kta.tahun_iuran } : null, tarif, boleh,
       online: boleh && !!env.MIDTRANS_SERVER_KEY, bukti: boleh && !!env.BERKAS && !!rekening, rekening: boleh ? rekening : null, riwayat: d.riwayat }, 200, PRIVAT);
   },
 
@@ -74,7 +80,7 @@ export const rute = {
     const tarif = await tarifTahunan(env, req);
     const pra = await hak.iuranSaya(env, akun);
     if (!pra) return NONAKTIF();
-    if (!pra.kta || !tarif[hak.JENIS_IURAN[pra.kta.jenis]]) return gagal("tidak_ditemukan");   // SEBELUM apa pun ditulis ke R2
+    if (!tarifKta(tarif, pra.kta)) return gagal("tidak_ditemukan");   // SEBELUM apa pun ditulis ke R2
     const badan = new Uint8Array(await bacaBiner(req, MAKS_BUKTI));
     const t = tipeBerkas(badan);
     if (!badan.length || !t) return gagal("masukan_salah", 415);

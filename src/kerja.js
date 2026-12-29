@@ -45,8 +45,9 @@ export async function kerjaPutusRute(req, env, akun, p, prov = null) {
   if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
   const b = await bacaBody(req, 2048);
   const catatan = teks(b.catatan, 500);
-  if (!["terbit", "tolak"].includes(b.aksi) || (b.aksi === "tolak" && !catatan)) return gagal("masukan_salah", 422);
-  const r = await hak.kerjaPutus(env, akun, p.params.id, b.aksi, catatan, prov);
+  const turun = b.aksi === "turunkan" && prov === null; // hanya admin pusat
+  if (!(turun || ["terbit", "tolak"].includes(b.aksi)) || (b.aksi !== "terbit" && !catatan)) return gagal("masukan_salah", 422);
+  const r = turun ? await hak.kerjaTurunkan(env, akun, p.params.id, catatan) : await hak.kerjaPutus(env, akun, p.params.id, b.aksi, catatan, prov);
   if (!r) return NONAKTIF();
   return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
 }
@@ -73,6 +74,16 @@ export const rute = {
     d.organisasiNama = await namaOrganisasi(env, req, d.organisasiId);
     const r = await hak.kerjaPasang(env, akun, d);
     return r ? json({ id: r.id }, 201, PRIVAT) : NONAKTIF();
+  },
+
+  // Pemasang menutup lowongannya sendiri. Bukan miliknya, belum terbit, atau sudah tutup = 404 seragam.
+  "POST /api/kerja/:id/tutup": async (req, env, ctx, p) => {
+    const akun = perlu(p);
+    if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
+    if ((await hak.catatLaju(env, "koreksi:kj" + akun.id, 3600)) > 30) return gagal("laju_terlampaui");
+    const r = await hak.kerjaTutup(env, akun, p.params.id);
+    if (!r) return NONAKTIF();
+    return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("tidak_ditemukan");
   },
 
   /* ---------- F65-212 (C-03): minat lowongan tanpa CV. Akun selalu dari sesi; peminat hanya terlihat pemasang lowongan itu dan admin. ---------- */

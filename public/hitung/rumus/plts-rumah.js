@@ -1,7 +1,9 @@
 /* PLTS atap rumah. Murni. Satuan: energi kWh, daya kWp, luas m2, uang Rp; isian dan asumsi "persen" ditulis 0..100.
-   Alur: tagihan / tarif = kebutuhan kWh. kWp ideal = kebutuhan setahun / (hasil per kWp x porsi pakai sendiri),
-   dibatasi daya tersambung (Permen ESDM 2/2024: paling tinggi 100%) dan luas atap, lalu dibulatkan ke jumlah modul.
-   Energi yang tidak dipakai sendiri tidak dihargai (tanpa ekspor). Baterai menyimpan kelebihan siang untuk malam. */
+   Alur: tagihan / tarif = kebutuhan kWh. kWp ideal = pemakaian siang setahun / (hasil per kWp x porsi pakai sendiri),
+   dibatasi luas atap, lalu dibulatkan ke jumlah modul. Daya tersambung tidak memotong ukuran (Permen ESDM 2/2024; ringkasan belum dicocokkan
+   ke naskah resmi), hanya jadi peringatan.
+   Tanpa ekspor, energi terpakai = min(produksi x porsi pakai sendiri, pemakaian x porsi siang). Baterai menyimpan kelebihan siang untuk malam. */
+import { kuotaAtap } from "../../inti/plts_atap_rumus.js";
 import { arusKas, tahunGanti } from "../uang.js";
 
 /** Susut produksi karena arah atap: rugi tabel berlaku pada kemiringan 15 derajat, sebanding dengan kemiringan.
@@ -12,7 +14,13 @@ export function faktorArah(arah, miring, lat, { timurBarat, belakang }) {
   return 1 - (rugi / 100) * (miring / 15);
 }
 
-/** Jumlah modul: cukup untuk ideal, tidak melewati batas daya maupun atap. */
+/** Kuota tahun berjalan untuk sistem provinsi itu; sisa kuota tidak ada di data. */
+export function ingatKuota(D, prov, tahun = new Date().getFullYear()) {
+  const k = kuotaAtap(D.data.plts_atap, prov, tahun);
+  return k?.mw == null ? { kunci: "ingat.kuota_tak_tahu", nilai: { tahun: String(tahun) } } : { kunci: "ingat.kuota", nilai: { wilayah: k.wilayah, tahun: String(tahun), mw: k.mw } };
+}
+
+/** Jumlah modul: cukup untuk ideal, tidak melewati batas atap. */
 export function jumlahModul(idealKwp, batasKwp, wp) {
   return Math.max(0, Math.min(Math.ceil((idealKwp * 1000) / wp - 1e-9), Math.floor((batasKwp * 1000) / wp + 1e-9)));
 }
@@ -20,13 +28,13 @@ export function jumlahModul(idealKwp, batasKwp, wp) {
 export function hitung(m, D) {
   const A = (k) => D.asumsi(k).nilai;
   const titik = D.data.potensi_atlas.baris.find((p) => p.kode === m.prov)?.titik;
-  const luasPerKwp = A("plts_luas_per_kwp"), porsi = m.porsi / 100;
+  const luasPerKwp = A("plts_luas_per_kwp"), porsi = m.porsi / 100, siang = m.siang / 100;
   const arah = faktorArah(m.arah, m.miring, titik?.lat ?? -6, { timurBarat: A("plts_rugi_arah_timur_barat"), belakang: A("plts_rugi_arah_belakang") });
   const perKwp = m.pvout * arah * (1 - m.bayangan / 100);
   const kwhTahun = (m.tagihan / m.tarif) * 12;
-  const ideal = kwhTahun / (perKwp * porsi), batasDaya = m.daya / 1000, batasAtap = m.luas / luasPerKwp;
-  const modul = jumlahModul(ideal, Math.min(batasDaya, batasAtap), m.modul_wp);
-  if (!modul) return { tolak: [batasAtap <= batasDaya ? { isian: "luas", kunci: "tolak.luas" } : { isian: "daya", kunci: "tolak.daya" }] };
+  const ideal = (kwhTahun * siang) / (perKwp * porsi), batasAtap = m.luas / luasPerKwp;
+  const modul = jumlahModul(ideal, batasAtap, m.modul_wp);
+  if (!modul) return { tolak: [{ isian: "luas", kunci: "tolak.luas" }] };
 
   const kwp = (modul * m.modul_wp) / 1000, produksi = kwp * perKwp;
   const baterai = m.baterai ? m.baterai_kwh : 0;
@@ -34,7 +42,7 @@ export function hitung(m, D) {
   const dod = baterai ? A("baterai_dod") / 100 : 0, efisiensi = baterai ? A("baterai_efisiensi") / 100 : 0;
   const prodTahun = (y) => produksi * (1 - degr) ** (y - 1);
   const terpakai = (y) => {
-    const p = prodTahun(y), langsung = Math.min(p * porsi, kwhTahun);
+    const p = prodTahun(y), langsung = Math.min(p * porsi, kwhTahun * siang);
     const simpan = Math.min(baterai * dod * 365, p - langsung) * efisiensi;
     return Math.min(langsung + Math.max(0, simpan), kwhTahun);
   };
@@ -50,8 +58,9 @@ export function hitung(m, D) {
   });
   const pakai = terpakai(1), hemat = pakai * m.tarif;
   const peringatan = [];
-  if (modul < Math.ceil((ideal * 1000) / m.modul_wp - 1e-9)) peringatan.push({ kunci: batasAtap <= batasDaya ? "ingat.atap" : "ingat.daya", nilai: { ideal } });
-  peringatan.push({ kunci: "ingat.kuota", nilai: {} });
+  if (modul < Math.ceil((ideal * 1000) / m.modul_wp - 1e-9)) peringatan.push({ kunci: "ingat.atap", nilai: { ideal } });
+  if (kwp * 1000 > m.daya) peringatan.push({ kunci: "ingat.daya", nilai: { kwp } });
+  peringatan.push(ingatKuota(D, m.prov));
 
   return {
     tolak: [],

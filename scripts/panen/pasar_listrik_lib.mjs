@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 export const TGL = '2026-11-08';
 const baca = (f) => JSON.parse(fs.readFileSync(AKAR + 'public/data/' + f, 'utf8'));
-const BARU = { 'li-hba-2026-12': '2026-12-25', 'esdm-hba-2026-12': '2026-12-25' }; // dibaca sesudah TGL
+const BARU = { 'pln-tariff-adjustment-2026q4': '2026-11-25', 'li-hba-2026-12': '2026-12-25', 'esdm-hba-2026-12': '2026-12-25' }; // dibaca sesudah TGL
 const S = (id, penerbit, judul, tahun, url, tingkat_bukti, catatan) => ({ id, penerbit, judul, tahun, url, tingkat_bukti, tanggal_akses: BARU[id] || TGL, ...(catatan ? { catatan } : {}) });
 const HESSI = 'https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2024.pdf';
 const STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
@@ -36,6 +36,7 @@ export const SUMBER = [
   S('esdm-tarif-2020q1', 'Kementerian ESDM', 'Tarif Listrik Triwulan I 2020 Tetap (siaran pers 004.Pers/04/SJI/2020, 2 Januari 2020)', 2020, 'https://esdm.go.id/en/media-center/news-archives/tarif-listrik-triwulan-i-2020-tetap', 'resmi'),
   S('esdm-tarif-2020q4', 'Kementerian ESDM', 'Menteri ESDM Tetapkan Tarif Listrik Pelanggan Tegangan Rendah Nonsubsidi Turun (siaran pers 264.Pers/04/SJI/2020, 1 September 2020; periode Oktober-Desember 2020)', 2020, 'https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-tetapkan-tarif-listrik-pelanggan-tegangan-rendah-nonsubsidi-turun', 'resmi'),
   S('esdm-tarif-2022q3', 'Kementerian ESDM', 'Pemerintah Terapkan Penyesuaian Tarif Listrik kepada Golongan Masyarakat Mampu Berdaya 3.500 VA ke Atas dan Golongan Pemerintah (siaran pers 227.Pers/04/SJI/2022, 13 Juni 2022; surat Menteri T-162/TL.04/MEM.L/2022)', 2022, 'https://esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah', 'resmi'),
+  S('pln-tariff-adjustment-2026q4', 'PT PLN (Persero)', 'Penetapan Penyesuaian Tarif Tenaga Listrik (Tariff Adjustment) Bulan Oktober - Desember 2026', 2026, 'https://www.pln.co.id/webapi/media/file/webkorp/asset/TARIFF-ADJUSTMENT-Okt-Des-2026.pdf', 'resmi'),
   S('pln-tarif-2026q4', 'PLN', 'Tarif Triwulan IV 2026 Tetap, PLN Jaga Pertumbuhan Ekonomi Masyarakat Indonesia (siaran pers, 3 November 2026)', 2026, 'https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap', 'resmi'),
   S('katadata-tarif-2025q4', 'Katadata', 'Pemerintah Putuskan Tarif Listrik sampai Akhir 2025 Tidak Naik (25 September 2025; pernyataan Plt. Dirjen Ketenagalistrikan)', 2025, 'https://katadata.co.id/amp/berita/energi/68d4c59e06b7f/pemerintah-putuskan-tarif-listrik-sampai-akhir-2025-tidak-naik/', 'media'),
   S('detik-900va-2017', 'Detik Finance', 'Tarif Listrik 18,7 Juta Pelanggan PLN 900 VA akan Naik Bertahap 3 Kali (jadwal 1 Januari, 1 Maret, 1 Mei 2017: Rp605 ke 791, 1.034, 1.352 per kWh)', 2017, 'https://finance.detik.com/energi/d-3322612/tarif-listrik-18-7-juta-pelanggan-pln-900-va-akan-naik-bertahap-3-kali', 'media', 'Angka dari ringkasan hasil pencarian; halaman tidak dibuka. Nilai akhir 1.352 sama dengan siaran pers ESDM 2019 dan 2020.'),
@@ -127,6 +128,13 @@ function deretTriwulan() {
 // ---------- 4. Subsidi ----------
 const SUBSIDI = { 2020: [47.99, 59002450857], 2021: [49.8, 61915963054], 2022: [58.83, 62247852488], 2023: [68.64, 66033828125], 2024: [77.04, 70807353149] };
 
+// Tarif berlaku per golongan nonsubsidi (periode + dasar hukum), disalin dari data/kembaran/tarif.json (penetapan PLN).
+const tarifBerlaku = () => {
+  const k = JSON.parse(fs.readFileSync(AKAR + 'data/kembaran/tarif.json', 'utf8')), id = 'pln-tariff-adjustment-2026q4';
+  return { dari: k.meta.berlaku.dari, sampai: k.meta.berlaku.sampai, dasar_hukum: 'Permen ESDM 7/2024', sumber_id: id,
+    golongan: k.golongan.map((g) => ({ kode: g.kode, batas_daya: g.batas_daya, rp_kwh: g.rp_per_kwh ?? g.lwbp_rp_per_kwh ?? g.dasar_rp_per_kwh, jenis: g.rp_per_kwh != null ? 'tunggal' : g.lwbp_rp_per_kwh != null ? 'lwbp' : 'dasar', ...mk(id, 'resmi') })) };
+};
+
 export function bangun() {
   const kea = baca('keandalan.json'), bb = baca('biaya_bangun.json'), kp = baca('karbon_pasar.json'), sp = baca('sistem_pln.json'), th = baca('tarif_harga.json');
   const hbaBulanan = HBA_2015.map((v, i) => ({ periode: `2015-${String(i + 1).padStart(2, '0')}`, usd_ton: v, ...mk('esdm-hba-2015', 'resmi') }));
@@ -159,7 +167,7 @@ export function bangun() {
     hba: { satuan: 'USD per ton, FOB vessel, kelas kalori acuan 6.322 kcal/kg GAR', tahunan: hbaTahunan, bulanan: hbaBulanan, periode: HBA_PERIODE.map(([p, v, kep, sid, tb]) => ({ periode: p, usd_ton: v, keputusan: kep, ...mk(sid, tb) })),
       catatan: 'HBA berubah rumus berkali-kali (rata-rata tahunan 2014-2024 dari Ditjen Minerba; sejak 2025 terbit dua kali sebulan). Angka 2025 dan 2026 hanya periode yang dibaca; bukan deret lengkap.' },
     dmo: { harga_usd_ton: 70, tidak_berubah_sejak: 2018, aturan: DMO_ATURAN, volume, regulasi: [{ id: 'permen-esdm-19-2017', peran: 'Pemanfaatan batubara untuk pembangkit listrik dan pembelian kelebihan tenaga listrik (Permen 19/2017)' }] },
-    tarif: { golongan: TARIF, tahun: TARIF_TAHUN, seri, triwulan: deretTriwulan(), tingkat_triwulan: 'EST', catatan_triwulan: 'Nilai pada hari pertama triwulan = peristiwa tarif terakhir yang diketahui dibawa maju. Dasar: siaran pers ESDM bahwa tarif nonsubsidi tidak berubah sejak 2017 sampai penurunan Q4 2020 dan kenaikan Q3 2022, dan keputusan "tetap" Q4 2025 sampai Q3 2026. Untuk Q4 2026, PLN menyatakan tarif tetap (3 November 2026).' },
+    tarif: { berlaku: tarifBerlaku(), golongan: TARIF, tahun: TARIF_TAHUN, seri, triwulan: deretTriwulan(), tingkat_triwulan: 'EST', catatan_triwulan: 'Nilai pada hari pertama triwulan = peristiwa tarif terakhir yang diketahui dibawa maju. Dasar: siaran pers ESDM bahwa tarif nonsubsidi tidak berubah sejak 2017 sampai penurunan Q4 2020 dan kenaikan Q3 2022, dan keputusan "tetap" Q4 2025 sampai Q3 2026. Untuk Q4 2026, PLN menyatakan tarif tetap (3 November 2026).' },
     subsidi: {
       realisasi: Object.entries(SUBSIDI).map(([y, [t, kwh]]) => ({ tahun: +y, subsidi_rp_triliun: t, energi_bersubsidi_kwh: kwh, ...mk('stat-gatrik-2024', 'resmi') })),
       pagu_vs_realisasi: [
@@ -179,7 +187,7 @@ export function bangun() {
       catatan: ['HBA acuan 6.322 kcal/kg GAR (kalori tinggi); batubara PLTU umumnya berkalori lebih rendah dan lebih murah, sehingga selisih HBA - 70 dan subsidi tersirat adalah batas atas, bukan kerugian penambang yang terukur.', 'Biaya bahan bakar saja dibanding LCOE penuh EBT (modal + operasi + bahan bakar): tidak sebanding apel dengan apel; hanya menunjukkan seberapa jauh bahan bakar PLTU di bawah harga EBT.', 'HBA nominal USD tahun berjalan; LCOE EBT harga tetap USD 2024/2025.', 'Keputusan menetapkan USD 70 untuk spesifikasi acuan; pada 2020 HBA (58,17) di bawah 70 sehingga harga keputusan justru di atas HBA dan subsidi tersirat ditulis 0, bukan negatif. Plafon USD 70 berlaku sejak 9 Maret 2018; subsidi tersirat 2018 dihitung penuh setahun (melebih-lebihkan sedikit).'],
     },
     tautan: { kode_bps: ['00'], sistem_id: kea.sistem.map((s) => s.id), org_id: ['l_7278e0528a', 'l_7b43a2574c', 'su_ed074ff5'], regulasi_id: ['uu-30-2009', 'permen-esdm-19-2017'], berkas_terkait: ['biaya_listrik.json', 'biaya_bangun.json', 'keandalan.json', 'sistem_pln.json', 'statistik_pln.json', 'pltu.json', 'karbon_pasar.json', 'tarif_harga.json'], rujukan_hukum_belum_ada: ['Permen ESDM 28 Tahun 2016 (tarif tenaga listrik PLN)', 'Permen ESDM 3 Tahun 2020 dan 7 Tahun 2024 (tariff adjustment)', 'Kepmen ESDM 1395 K/30/MEM/2018, 261 K/30/MEM/2019, 255 K/30/MEM/2020, 267.K/MB.01/MEM.B/2022 (DMO)', 'Kepmen ESDM 72, 80, 268 Tahun 2025 (pedoman HBA)'], kode_bps_catatan: '00 = nasional. Per wilayah: sistem_id menunjuk keandalan.json dengan kode_bps provinsinya.' },
-    meta: { diperbarui: TGL, tarif_harga_q3_2026_cocok: th.baris.filter((b) => b.kelompok === 'tarif_listrik').length,
+    meta: { diperbarui: TGL, tarif_harga_q3_2026_cocok: th.baris.filter((b) => b.kelompok === 'tarif_listrik' && b.periode === '2026-Q3').length,
       celah: [
         'HBA bulanan 2016 sampai 2024 tidak dimuat: portal minerba.esdm.go.id dalam perbaikan (halaman HBA tidak berisi data) dan keputusan bulanan tidak ditemukan terkumpul; hanya rata-rata tahunan Handbook ESDM 2014-2024, bulanan 2015, dan beberapa periode 2025-2026.',
         'Seri HBA 2025-2026 hanya periode yang tertangkap berita dan siaran pers; kelas kalori tinggi 2026 menurut judul berita; periode lain tidak ada.',

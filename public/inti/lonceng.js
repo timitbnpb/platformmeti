@@ -5,7 +5,7 @@ import { t, ada, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
 import { esc, api, ikon, nanti, galatHtml, kosongHtml, hantuHtml } from "/inti/umum.js";
 import { rapikanDibaca, belumDibaca, jumlahBelum, teksLencana } from "/inti/pesan_umum.js";
 
-const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", naskah: "daftar", ikuti: "lonceng" };
+const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", perkenalan_masuk: "sambung", minat_lowongan: "koper", mentor_minta: "orang", wil_pendaftaran: "orang", wil_acara: "tiket", wil_dokumen: "unduh", wil_lowongan: "koper", suara_buka: "centang", suara_tutup: "centang", naskah: "daftar", ikuti: "lonceng" };
 const ikonJenis = (j) => IKON[j] || (j.startsWith("surel_") || j.startsWith("gantisurel_") ? "surel" : j.startsWith("ajuan_") ? "centang" : j.startsWith("tulisan") ? "daftar" : "info");
 const nama = (j) => (ada("lc.j." + j) ? t("lc.j." + j) : t("lc.j.lain"));
 

@@ -26,6 +26,8 @@
   "BESS ajo dan lokasi lain)": "BESS Labuan Bajo dan lokasi lain"
  },
  "baris": [
+  {"id": "pj_0003", "medan": "beda", "nilai": "pj_0002", "sumber": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831", "tanggal": "2026-12-29", "catatan": "RUPTL 2025-2034 mendaftar dua baris PLTB Banten 100 MW: COD 2028 (hlm 830) dan COD 2029 (hlm 831, PLTB Banten kedua). Tidak digabung."},
+  {"id": "pj_0277", "medan": "beda", "nilai": "pj_0276", "sumber": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831", "tanggal": "2026-12-29", "catatan": "RUPTL 2025-2034 Tabel B2 mendaftar dua baris BESS Smoothing 100 MW Banten dengan tahun COD berbeda (2028 dan 2032). Tidak digabung; dasar hanya kedua baris itu."},
   {
    "id": "jica_hululais",
    "medan": "gabung_ke",

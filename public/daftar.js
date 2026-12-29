@@ -7,6 +7,7 @@ import { pilihHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
 import { unggahHtml } from "/inti/unggah.js";
 import { PROV } from "/inti/prov_singkat.js";
+import { susunDraf, simpanDraf, bacaDraf, hapusDraf, kirimFoto } from "/inti/daftar_draf.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 
 await mulaiHalaman();
@@ -33,6 +34,9 @@ const pesan = (jenis, teks) => { const p = $("dft-pesan"); if (p) p.innerHTML = 
 
 /* ======================================== formulir bertahap ======================================== */
 const S = { langkah: 1, jenis: "ngo", kepakaran: new Set() };
+const KUNCI_FOTO = "jm-daftar-foto"; // penanda unggah foto gagal, dibaca halaman lacak
+const toko = () => { try { return sessionStorage; } catch { return null; } };
+const simpan = () => { if (S.siap && !S.terkirim) simpanDraf(toko(), susunDraf($("dft-form").querySelectorAll("input,textarea,select"), S.langkah, S.undangan)); };
 const LANGKAH = ["dft.l1", "dft.l2", "dft.l3", "dft.l4"];
 
 function bentuk() {
@@ -80,10 +84,21 @@ function bentuk() {
     if (e.target.name === "jenis") { S.jenis = e.target.value; org(); }
     if (e.target.id === "prov") mw();
   });
+  f.addEventListener("input", simpan); f.addEventListener("change", simpan);
   $("dft-lanjut").addEventListener("click", () => { if (valid(S.langkah)) ke(S.langkah + 1); });
   $("dft-balik").addEventListener("click", () => ke(S.langkah - 1));
   f.addEventListener("submit", (e) => { e.preventDefault(); if (valid(4)) kirim(); });
   org(); ke(1); S.siap = true;
+}
+/* muat ulang atau tab ditutup ponsel: isian dan langkah kembali */
+function pulihkan() {
+  const d = bacaDraf(toko());
+  if (!d) return;
+  if (RE_LACAK.test(d.undangan || "")) S.undangan = d.undangan;
+  if (kat(d.jenis)) { S.jenis = d.jenis; const r = isi.querySelector(`input[name="jenis"][value="${S.jenis}"]`); if (r) r.checked = true; }
+  for (const [id, v] of Object.entries(d.nilai)) { const el = $(id); if (el && el.closest("#dft-form") && el.type !== "file") el.value = v; }
+  for (const x of isi.querySelectorAll('input[name="kepakaran"]')) x.checked = d.kepakaran.includes(x.value);
+  org(); mw(); isi.hidden = false; ke(Number(d.langkah) || 1);
 }
 function org() {
   $("dft-org").hidden = !kat(S.jenis)?.organisasi;
@@ -105,6 +120,7 @@ function ke(n) {
   $("dft-kirim").hidden = S.langkah !== 4;
   pesan("galat", "");
   if (S.siap) isi.querySelector(".dft-langkah").scrollIntoView({ block: "nearest" });
+  simpan();
 }
 const nilai = (id) => ($(id)?.value || "").trim();
 function valid(n) {
@@ -132,8 +148,9 @@ async function kirim() {
   if (kat(S.jenis)?.organisasi) Object.assign(badan, { badan_nama: nilai("badan_nama"), badan_sektor: nol($("badan_sektor").value), badan_situs: nol(nilai("badan_situs")), badan_alamat: nol(nilai("badan_alamat")), pj_nama: nilai("pj_nama"), pj_kontak: nilai("pj_kontak") });
   try {
     const { token } = await api("/api/daftar", { metode: "POST", badan });
-    const berkas = $("foto").files[0];
-    if (berkas) { const fd = new FormData(); fd.set("token", token); fd.set("berkas", berkas); await fetch("/api/daftar/foto", { method: "POST", credentials: "same-origin", headers: { "x-pb": "1" }, body: fd }).catch(() => {}); }
+    S.terkirim = true; hapusDraf(toko());
+    const berkas = $("foto").files[0], gagal = berkas ? await kirimFoto(token, berkas) : "";
+    if (gagal) try { sessionStorage.setItem(KUNCI_FOTO, gagal); } catch { /* halaman lacak tetap menyediakan unggah ulang */ }
     location.assign("/daftar/lacak#" + token);
   } catch (e) {
     pesan("galat", galatTeks(e.kode || "umum"));
@@ -169,16 +186,35 @@ async function lacak(token) {
       ${p.status === "ditolak" ? "" : (bisaBayar ? sebelumHtml() : "") + rek}
       ${bisaBayar ? `<div id="dft-pesan" aria-live="polite"></div>${unggahHtml({ id: "bukti", terima: "image/jpeg,image/png,image/webp,application/pdf", maks: 5 * 1024 * 1024, bantu: t("dft.bukti.bantu", { n: d.bukti_maks }), ikon: "unduh" })}
         <div class="dft-aksi"><button type="button" class="jm-tbl jm-tbl-utama" id="dft-unggah" disabled>${ikon("unduh", 18)}<span ${tx("dft.bukti.kirim")}>${esc(t("dft.bukti.kirim"))}</span></button>${d.online ? `<button type="button" class="jm-tbl" id="dft-online">${ikon("kartu", 18)}<span ${tx("dft.online")}>${esc(t("dft.online"))}</span></button>` : ""}</div>` : ""}
-      ${bukti}</section></div>
+      ${bukti}</section>${p.status === "menunggu" ? `
+    <section class="dft-blok"><h2>${ikon("gambar", 20)}<span ${tx("dft.foto")}>${esc(t("dft.foto"))}</span></h2>
+      <p class="dft-kecil" ${tx("dft.foto.ulang")}>${esc(t("dft.foto.ulang"))}</p>
+      <div id="dft-foto-pesan" aria-live="polite"></div>
+      ${unggahHtml({ id: "foto", terima: "image/jpeg,image/png,image/webp", maks: 2 * 1024 * 1024, bantu: t("dft.foto.bantu"), ikon: "gambar" })}
+      <div class="dft-aksi"><button type="button" class="jm-tbl" id="dft-foto-kirim" disabled>${ikon("gambar", 18)}<span ${tx("dft.foto.kirim")}>${esc(t("dft.foto.kirim"))}</span></button></div></section>` : ""}</div>
     <p class="dft-kecil dft-simpan">${ikon("kunci", 14)}<span ${tx("dft.simpan_tautan")}>${esc(t("dft.simpan_tautan"))}</span></p>`;
   $("dft-salin")?.addEventListener("click", async (e) => {
     const b = e.currentTarget, no = $("dft-no").textContent;
     try { await navigator.clipboard.writeText(no); } catch { const r2 = document.createRange(); r2.selectNodeContents($("dft-no")); getSelection().removeAllRanges(); getSelection().addRange(r2); document.execCommand?.("copy"); }
     b.querySelector("span").textContent = t("dft.tersalin"); setTimeout(() => { b.querySelector("span").textContent = t("dft.salin"); }, 2000);
   });
+  const fotoTbl = $("dft-foto-kirim");
+  if (fotoTbl) {
+    const kabar = (kode) => { $("dft-foto-pesan").innerHTML = !kode ? pesanHtml("ok", t("dft.foto.terkirim")) : pesanHtml("galat", kode === "tidak_ditemukan" ? t("dft.foto.sudah") : `${t("dft.foto.gagal")} ${galatTeks(kode)}`); };
+    let gagal = ""; try { gagal = sessionStorage.getItem(KUNCI_FOTO) || ""; sessionStorage.removeItem(KUNCI_FOTO); } catch { /* tanpa penyimpanan */ }
+    if (gagal) kabar(gagal);
+    $("foto").parentElement.addEventListener("unggah:ubah", (e) => { fotoTbl.disabled = !e.detail; });
+    fotoTbl.addEventListener("click", async () => {
+      const b = $("foto").files[0]; if (!b) return;
+      fotoTbl.disabled = true;
+      const kode = await kirimFoto(token, b);
+      kabar(kode);
+      fotoTbl.disabled = !kode || kode === "tidak_ditemukan";
+    });
+  }
   const unggah = $("dft-unggah");
   if (unggah) {
-    document.addEventListener("unggah:ubah", (e) => { if (e.target.closest("#dft-isi")) unggah.disabled = !e.detail; });
+    $("bukti").parentElement.addEventListener("unggah:ubah", (e) => { unggah.disabled = !e.detail; });
     unggah.addEventListener("click", async () => {
       const f = $("bukti").files[0]; if (!f) return;
       unggah.disabled = true;
@@ -265,7 +301,7 @@ function landing() {
 }
 
 const m = location.pathname === "/daftar/lacak" ? RE_LACAK.exec(location.hash.slice(1)) : null;
-if (m) { $("dft-tarif").hidden = true; lacak(m[0]); } else { bentuk(); isi.hidden = true; landing(); undangan(); }
+if (m) { $("dft-tarif").hidden = true; lacak(m[0]); } else { bentuk(); isi.hidden = true; landing(); pulihkan(); undangan(); }
 
 /* /daftar#undangan=<token> (fragmen, supaya token tidak tercatat di log server): tautan lengkapi data dari sekretariat (SURAT-ANGGOTA-UNIT.md P-7). Isian awal diambil dengan token di BADAN permintaan;
    token dihapus dari bilah alamat supaya tidak tersimpan di riwayat. Orangnya tetap memeriksa, melengkapi, dan menyetujui sendiri. */
@@ -280,6 +316,7 @@ async function undangan() {
   S.undangan = token;
   const isiMedan = (id, v) => { const el = $(id); if (el && v && !el.value) el.value = String(v).slice(0, el.maxLength > 0 ? el.maxLength : 200); };
   isiMedan("nama", c.nama); isiMedan("gelar", [c.gelar_depan, c.gelar_belakang].filter(Boolean).join(", ")); isiMedan("jabatan", c.jabatan); isiMedan("surel", c.surel); isiMedan("hp", c.telepon);
+  simpan();
   pesan("ok", t("dfu.terisi", { nama: c.nama }));
   isi.scrollIntoView({ block: "start" });
 }

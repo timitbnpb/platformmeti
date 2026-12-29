@@ -30,7 +30,7 @@ export const rute = {
     const q = new URL(req.url).searchParams;
     const peran = q.get("peran") || null, status = q.get("status") || null, prov = q.get("provinsi") || null, urut = q.get("urut") || "-dibuat";
     if ((peran && !PERAN_AKUN.includes(peran)) || (status && !STATUS.includes(status)) || (prov && !RE_PROV.test(prov)) || !hak.URUT_AKUN.includes(urut.replace(/^-/, ""))) return gagal("masukan_salah", 422);
-    const d = await hak.akunDaftarAdmin(env, akun, { cari: q.get("cari"), peran, status, prov, urut, hal: q.get("hal") ?? 1 });
+    const d = await hak.akunDaftarAdmin(env, akun, { cari: q.get("cari"), peran, status, prov, tanpaJabatan: q.get("tanpa_jabatan") === "1", urut, hal: q.get("hal") ?? 1 });
     return json({ ...d, saya: akun.id }, 200, PRIVAT); // saya: layar menyembunyikan tindakan atas akun sendiri
   },
 

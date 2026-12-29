@@ -157,7 +157,7 @@ function seksiCocok() {
 }
 
 /* ---------- seksi: status keanggotaan (butir 61): iuran, KTA, sertifikat, acara dari API yang sudah ada ---------- */
-const NADA_ANG = { aktif: "ok", lunas: "ok", segera: "warn", perlu: "warn", menunggu: "warn", tertunda: "warn", habis: "bad", dicabut: "bad" };
+const NADA_ANG = { tagihan: "warn", aktif: "ok", lunas: "ok", segera: "warn", perlu: "warn", menunggu: "warn", tertunda: "warn", habis: "bad", dicabut: "bad" };
 function kartuAnggota(ik, kunci, { utama, sub = "", nada = "", href, aksi, ekstraHtml = () => "" }) {
   return `<li class="sy-ang-k${nada ? " sy-ang-" + esc(nada) : ""}"><span class="sy-ang-ik">${ikon(ik, 22)}</span><div class="sy-ang-tx"><small>${esc(t(kunci))}</small><b>${esc(utama)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}${ekstraHtml()}</div>
     <a class="jm-tbl jm-tbl-kecil" href="${esc(href)}">${ikon("panah-kanan", 16)}<span>${esc(t(aksi))}</span></a></li>`;
@@ -166,7 +166,9 @@ function kartuAnggota(ik, kunci, { utama, sub = "", nada = "", href, aksi, ekstr
 const hadirHtml = (daftar) => daftar.length ? `<ul class="sy-ang-hadir">${daftar.map((h) => `<li><a href="/event/${esc(encodeURIComponent(h.slug))}">${esc(h.judul)}</a><span>${ikon("centang", 14)}${esc(t("ev.tk.hadir", { waktu: `${tanggal(tanggalDariUnix(h.hadir_pada))} ${jam(h.hadir_pada)}` }))}</span>${h.sertifikat ? `<a href="${esc(h.sertifikat)}" target="_blank" rel="noopener">${ikon("perisai", 14)}${esc(t("ev.tk.sertifikat"))}</a>` : ""}</li>`).join("")}</ul>` : "";
 function seksiAnggota() {
   const A = C.ringkasAnggota({ ...S.ang, kalender: S.kal, hariIni: hariIni() }), k = [];
-  if (A.iuran) { const x = A.iuran; k.push(kartuAnggota("kalender", "sy3.iuran", { utama: t("sy3.iuran." + x.st), nada: NADA_ANG[x.st],
+  if (A.iuran && "tahun" in A.iuran) { const x = A.iuran, p = { tahun: x.tahun, nominal: rupiah(x.nominal), tgl: x.jatuhTempo ? tanggal(x.jatuhTempo) : "" }; k.push(kartuAnggota("kalender", "sy3.iuran", { utama: t("sy3.iuran." + x.st), nada: NADA_ANG[x.st],
+    sub: t(x.jatuhTempo ? "sy3.iuran.tagihan_s" : "sy3.iuran.tagihan_s0", p) + (x.lain ? " " + t("sy3.iuran.lain", { n: angka(x.lain) }) : ""), href: "/kta#tagihan", aksi: x.st === "tagihan" ? "sy3.iuran.bayar" : "sy3.iuran.buka" })); }
+  else if (A.iuran) { const x = A.iuran; k.push(kartuAnggota("kalender", "sy3.iuran", { utama: t("sy3.iuran." + x.st), nada: NADA_ANG[x.st],
     sub: x.st === "lunas" && x.lunasPada ? t("sy3.iuran.lunas_s", { tgl: tanggal(tanggalDariUnix(x.lunasPada)) }) : (x.st === "perlu" || x.st === "belum") && x.tarif ? t("sy3.iuran.tarif_s", { tarif: rupiah(x.tarif) }) : x.st === "menunggu" ? t("sy3.iuran.menunggu_s") : x.st === "tanpa" ? t("sy3.iuran.tanpa_s") : "", href: "/kta#kta-iuran", aksi: "sy3.iuran.buka" })); }
   if (A.kta) { const x = A.kta, tgl2 = x.sampai ? tanggal(x.sampai) : "-"; k.push(kartuAnggota("kartu", "sy3.kta", { utama: x.st === "aktif" || x.st === "segera" ? t("sy3.kta.sampai", { tgl: tgl2 }) : x.st === "habis" ? t("sy3.kta.habis", { tgl: tgl2 }) : t("sy3.kta." + x.st), nada: NADA_ANG[x.st],
     sub: x.st === "segera" ? t("sy3.kta.segera_s", { n: angka(x.sisa) }) : x.st === "aktif" ? (x.nomor ? t("sy3.kta.nomor_s", { nomor: x.nomor }) : "") : t("sy3.kta." + x.st + "_s"), href: "/kta", aksi: x.st === "belum" ? "sy3.kta.hubungkan" : "sy3.kta.buka" })); }
@@ -237,7 +239,8 @@ function hitung() {
 function gambar() {
   hitung();
   gambarKepala();
-  akar.innerHTML = seksiAnggota() + seksiBaru() + seksiIkuti() + seksiUntuk() + seksiCocok() + seksiKoreksi() + seksiSurelHtml(S.surel) + seksiSaran();
+  const seksi = { anggota: seksiAnggota, baru: seksiBaru, ikuti: seksiIkuti, untuk: seksiUntuk, cocok: seksiCocok, koreksi: seksiKoreksi, surel: () => seksiSurelHtml(S.surel), saran: seksiSaran };
+  akar.innerHTML = C.urutanSeksi(S.belumIkut).map((k) => seksi[k]()).join("");
   pasangIkuti(akar);
 }
 const ulang = (id) => {
@@ -254,10 +257,12 @@ async function muat() {
     muatJson("organisasi?ringkas"), muatJson("pendanaan"), muatJson("kalender"), muatJson("proyek"), muatJson("meti-wilayah"), muatJson("topik/indeks"), muatJson("regulasi"), ambil("/api/surel/saya")]);
   S.pabrikan = new Set(((await muatJson("tkdn_produk"))?.baris || []).map((x) => x.pabrikan_org_id).filter(Boolean)); // pabrikan bersertifikat TKDN = pemasok
   /* status keanggotaan: empat API yang sudah ada, paralel; gagal atau belum aktif = undefined (kartunya tidak tampil) */
-  const [kt, iu, ak, ev] = await Promise.all([api("/api/kta/saya").then((d) => d.kta, () => undefined), ambil("/api/iuran"), ambil("/api/akademi/nilai"), ambil("/api/event")]);
-  S.ang = { kta: kt, iuran: iu, akademi: ak, event: ev };
+  const [kt, iu, ak, ev, tg] = await Promise.all([api("/api/kta/saya").then((d) => d.kta, () => undefined), ambil("/api/iuran"), ambil("/api/akademi/nilai"), ambil("/api/event"),
+    api("/api/iuran-tagihan").then((d) => d.tagihan, (e) => (e.kode === "fitur_belum_aktif" ? [] : null))]);
+  S.ang = { kta: kt, iuran: iu, tagihan: tg, akademi: ak, event: ev };
   S.surel = sr?.baris ?? null; // null = fitur belum aktif: seksi tidak tampil
   S.p = p || {}; S.ikut = ik?.baris || []; S.r = rg || { item: [], baru: 0 }; S.kerja = kj?.baris || []; S.kons = ks?.baris || [];
+  S.belumIkut ??= !!ik && !S.ikut.length; // dibekukan saat pertama dimuat: urutan tidak meloncat begitu satu saran diikuti
   S.org = org?.baris || []; S.skema = sk?.pendanaan || []; S.kal = Array.isArray(kal) ? kal : kal?.baris || []; S.proyek = pj?.baris || [];
   S.prov = wl?.provinsi || []; S.topik = tp?.topik || []; S.reg = reg?.baris || [];
   S.koreksi = (await ambil("/api/koreksi/saya"))?.baris || [];
