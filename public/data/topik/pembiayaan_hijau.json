@@ -3046,12 +3046,20 @@
      "id": "sk_ins_bea_masuk_pembangkit"
     },
     {
-     "nama": "PPN dibebaskan atas impor barang kontraktor panas bumi",
+     "nama": "PPN tidak dipungut atas impor barang kontraktor panas bumi",
      "pemberi": "Kementerian Keuangan",
      "jenis": "insentif fiskal",
      "status": "berjalan",
      "url": "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022",
      "id": "sk_ins_ppn_panas_bumi"
+    },
+    {
+     "nama": "Tax allowance (pengurangan penghasilan neto untuk penanaman modal tertentu)",
+     "pemberi": "Kementerian Keuangan",
+     "jenis": "insentif fiskal",
+     "status": "berjalan",
+     "url": "https://peraturan.bpk.go.id/Details/126141/pp-no-78-tahun-2019",
+     "id": "sk_ins_tax_allowance_pp78"
     },
     {
      "nama": "Tax holiday (pengurangan PPh badan)",

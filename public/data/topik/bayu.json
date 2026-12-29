@@ -5252,7 +5252,7 @@
      "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015"
     },
     {
-     "nama": "PPN dibebaskan atas impor barang kontraktor panas bumi",
+     "nama": "PPN tidak dipungut atas impor barang kontraktor panas bumi",
      "id": "sk_ins_ppn_panas_bumi",
      "pemberi": "Kementerian Keuangan",
      "jenis": "insentif fiskal",
@@ -5260,6 +5260,16 @@
      "nilai_usd": null,
      "iso2": "ID",
      "url": "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022"
+    },
+    {
+     "nama": "Tax allowance (pengurangan penghasilan neto untuk penanaman modal tertentu)",
+     "id": "sk_ins_tax_allowance_pp78",
+     "pemberi": "Kementerian Keuangan",
+     "jenis": "insentif fiskal",
+     "status": "berjalan",
+     "nilai_usd": null,
+     "iso2": "ID",
+     "url": "https://peraturan.bpk.go.id/Details/126141/pp-no-78-tahun-2019"
     },
     {
      "nama": "Tax holiday (pengurangan PPh badan)",

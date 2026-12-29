@@ -22,7 +22,7 @@ const sumber = {
   perpres112: S("Perpres 112/2022 Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik, Lampiran I (harga patokan tertinggi)", "JDIH BPK", "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022", 2022, "resmi", "Dokumen publik pemerintah"),
   uu21: S("UU 21/2014 tentang Panas Bumi", "JDIH BPK", "https://peraturan.bpk.go.id/Details/38684", 2014, "resmi", "Dokumen publik pemerintah"),
   pp7: S("PP 7/2017 tentang Panas Bumi untuk Pemanfaatan Tidak Langsung", "JDIH BPK", "https://peraturan.bpk.go.id/Details/5827", 2017, "resmi", "Dokumen publik pemerintah"),
-  pp49: S("PP 49/2022 (Bab VI, Pasal 28), PPN dibebaskan atas impor barang kontraktor panas bumi", "JDIH BPK", "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022", 2022, "resmi", "Dokumen publik pemerintah"),
+  pp49: S("PP 49/2022 (Bab VI, Pasal 28), PPN tidak dipungut atas impor barang kontraktor panas bumi", "JDIH BPK", "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022", 2022, "resmi", "Dokumen publik pemerintah"),
   wkp: S("Daftar kurasi WKP/PSPE panas bumi METI", "METI Network", "/data/wkp.json", 2026, "editorial", "CC BY 4.0 (METI)"),
   proyek: S("Data proyek METI (Wikipedia/Wikidata/GEM/RUPTL)", "METI Network", "/data/proyek.json", 2026, "editorial", "CC BY 4.0 (METI)"),
   lelang: S("Investasi capai US$ 1,99 miliar, Kementerian ESDM lelang 3 WKP Panas Bumi dan 7 PSP", "Kontan", "https://industri.kontan.co.id/news/investasi-capai-us-199-miliar-kementerian-esdm-lelang-3-wkp-panas-bumi-dan-7-psp", 2025, "media"),
