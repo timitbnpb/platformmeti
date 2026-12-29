@@ -19,6 +19,8 @@
   ],
   "r2_buckets": [{ "binding": "BERKAS", "bucket_name": "jaringan-meti" }],
   "ai": { "binding": "AI" },
+  // Foto berita dikecilkan (src/foto_berita.js). Paket gratis: 5.000 ubahan unik per bulan, lewat itu galat tanpa tagihan.
+  "images": { "binding": "IMAGES" },
   // Id versi terpasang untuk /api/status (env.CF_VERSION_METADATA.id).
   "version_metadata": { "binding": "CF_VERSION_METADATA" },
   // "Tanya data": pemilik wajib membuat index lebih dulu (npx wrangler vectorize create meti-tanya --dimensions=1024 --metric=cosine); tanpa index, deploy gagal.
@@ -35,6 +37,7 @@
         { "binding": "DB", "database_name": "jaringan-meti-pratinjau", "database_id": "4aca1930-b82c-46f5-a66f-4b66d44477b5", "migrations_dir": "migrations" }
       ],
       "ai": { "binding": "AI" },
+      "images": { "binding": "IMAGES" },
       "r2_buckets": [{ "binding": "BERKAS", "bucket_name": "jaringan-meti-pratinjau" }]
     }
   }

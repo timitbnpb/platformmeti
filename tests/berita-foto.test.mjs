@@ -20,6 +20,10 @@ test("F2 url foto https bernama; CSP tanpa host berita (dilayani Worker)", () =>
     assert.ok(!csp.includes("https://" + x.host) || ["i.ytimg.com"].includes(x.host), x.host);
   }
 });
+test("F4 url foto bukan alamat artikelnya sendiri", () => {
+  const url = new Map(JSON.parse(baca("public/data/berita.json")).baris.map((b) => [b.id, b.url.replace(/\/$/, "")]));
+  for (const [id, u] of Object.entries(foto)) assert.notEqual(u.replace(/\/$/, ""), url.get(id), id);
+});
 test("F3 baris CSP muat batas 2000 karakter _headers", () => {
   assert.ok(baca("public/_headers").split("\n").every((l) => l.length <= 2000));
 });

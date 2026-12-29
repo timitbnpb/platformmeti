@@ -30,3 +30,15 @@ test("id dikenal: fetch hanya ke url tercatat, header benar, non-gambar 404", as
     assert.equal((await panggil("/api/foto-berita/" + id)).status, 404);
   } finally { globalThis.fetch = fetchAsli; }
 });
+test("foto besar dikecilkan lewat binding IMAGES; galat kuota menyajikan byte asli", async () => {
+  const besar = new Uint8Array(100 * 1024);
+  const tiruan = (hasil) => ({ input: () => ({ transform: (o) => { assert.equal(o.width, 800); return { output: async () => { if (!hasil) throw new Error("9422"); return { response: () => new Response(hasil) }; } }; } }) });
+  const minta = (IMAGES) => worker.fetch(new Request("https://x.test/api/foto-berita/" + id, { headers: { cookie: COOKIE_PALSU } }), { ...env, IMAGES }, {});
+  globalThis.fetch = async () => new Response(besar, { headers: { "content-type": "image/jpeg" } });
+  try {
+    const a = await minta(tiruan("KECIL"));
+    assert.equal(a.headers.get("content-type"), "image/webp"); assert.equal(await a.text(), "KECIL");
+    const b = await minta(tiruan(null));
+    assert.equal(b.headers.get("content-type"), "image/jpeg"); assert.equal((await b.arrayBuffer()).byteLength, besar.length);
+  } finally { globalThis.fetch = fetchAsli; }
+});
