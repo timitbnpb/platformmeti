@@ -50,9 +50,10 @@ Gejala bertanda *risiko* belum pernah terjadi di repo ini. Asalnya pelajaran pan
 | R-04 | `Uji push lain sedang jalan di repo ini, menunggu giliran`, padahal tidak ada push lain | Push sebelumnya dibunuh dan kuncinya tertinggal. Dulu ditunggu 30 menit | Tidak perlu apa-apa: kunci milik proses yang sudah mati langsung diambil alih | `.githooks/pre-push`, `tests/dorong.test.mjs` |
 | R-05 | *Risiko.* `line N: ...: command not found` dari hook yang kemarin baik | Hook disunting atau di-merge selagi push jalan. `sh` membaca berkas sambil menjalankannya, jadi sisa skripnya bergeser | Ulangi push. Isi hook dibungkus kurung kurawal supaya dibaca utuh dulu; jangan dilepas | `tests/dorong.test.mjs` |
 | R-06 | `[rejected] main -> main (fetch first)` | Sesi lain sudah mendorong lebih dulu | `npm run dorong`: commit GitHub digabung dulu | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
-| R-07 | `Recv failure: Connection reset by peer` atau `RPC failed` | Jaringan memutus sambungan | `npm run dorong` mencoba sekali lagi lewat HTTP/1.1. Uji yang sudah lolos tidak diulang | `scripts/agents/dorong.sh` |
+| R-07 | `Recv failure: Connection reset by peer` atau `RPC failed` | Jaringan memutus sambungan | `npm run dorong` mencoba sekali lagi lewat HTTP/1.1, tanpa menguji ulang. Push yang ditolak karena uji gagal tidak dicoba lagi | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
 | R-08 | *Risiko.* `Push dibatalkan: ada yang mirip rahasia` | Kunci atau token ikut ter-commit. Repo ini publik | Hapus dari commit, simpan sebagai secret, **cabut kuncinya** | `.githooks/pindai-rahasia`, `tests/dorong.test.mjs` |
 | R-09 | *Risiko.* Layar baru menjawab 500 sesudah tayang, `no such column` | Kode tayang satu menit sesudah push, migrasi tidak ikut | Terapkan migrasi dulu: `docs/perencanaan/OPERASIONAL.md` bagian (d) | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
+| R-27 | Push tampak diam lama, terutama dari GitHub Desktop | Pengaman sedang menguji. Push pertama menguji semuanya karena catatan ujinya belum ada, begitu juga sesudah `package.json` atau pengamannya sendiri berubah | Tunggu. Kemajuannya ada di berkas log yang disebut di baris pertama. Push berikutnya hanya menguji yang terdampak | `.githooks/pre-push`, `tests/dorong.test.mjs` |
 
 ### 3.2 CI merah
 
@@ -72,7 +73,7 @@ Gejala bertanda *risiko* belum pernah terjadi di repo ini. Asalnya pelajaran pan
 | Kode | Gejala | Sebenarnya | Tindakan | Dijaga oleh |
 | --- | --- | --- | --- | --- |
 | R-18 | Deploy ditolak sesudah `public/_headers` diubah | Satu baris `_headers` dibatasi 2.000 karakter; daftar CSP terlalu panjang (7 Nov 2026, `86e7eb1d`) | Pendekkan daftar sumber | `tests/gerbang-ranjau.test.mjs` |
-| R-19 | Check-run Workers Builds menunjukkan satu `failure` dan satu `success` untuk commit yang sama | Yang gagal adalah build saat commit itu didorong ke cabang; yang sukses build `main`. Semua build cabang yang diperiksa gagal dalam 30 detik, dan tidak menyentuh situs | Baca yang waktunya sesudah push ke `main`, lalu pastikan id versi di `/api/status` berubah | belum ada penjaga (L-3) |
+| R-19 | Workers Builds `failure` padahal situsnya sehat, atau satu `failure` dan satu `success` untuk commit yang sama | Yang gagal adalah build saat commit itu didorong ke cabang; yang sukses build `main`. Semua build cabang yang diperiksa gagal dalam 30 detik, dan tidak menyentuh situs | Baca hanya build yang mulai sesudah push ke `main`; `npm run dorong` sudah begitu. Pastikan id versi di `/api/status` berubah | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs`; sebab build cabang gagal: L-3 |
 | R-20 | *Risiko.* `wrangler deploy` gagal menyebut index atau bucket | Binding di `wrangler.jsonc` menunjuk sumber daya yang belum dibuat | Pemilik membuat sumber dayanya dulu, baru kode didorong | belum ada penjaga (L-4) |
 
 ### 3.4 Semua hijau, situs tetap salah
@@ -121,5 +122,6 @@ Baris pertama harus `.githooks`. Kosong berarti R-02.
 
 ## 7. Riwayat
 
+- 30 Des 2026: `npm run dorong` tidak lagi membaca kegagalan build cabang sebagai hasil `main`, dan tidak mengulang uji yang gagal.
 - 30 Des 2026: hook diberi izin jalan, mencari `node` untuk GitHub Desktop, mengambil alih kunci yang mati, dan tahan disunting selagi jalan. R-12 ditangkap hook itu pada putaran pertamanya.
 - 29 Des 2026: berkas dibuat. R-02 ditemukan saat menelusuri kenapa R-01 selalu lolos sampai CI.

@@ -42,6 +42,7 @@ trap 'rm -rf "$d" "$d.log" "$kunci"' EXIT
 trap 'exit 130' INT TERM HUP
 git clone -q --shared --no-checkout -c core.autocrlf=false -c core.hooksPath=.githooks "$akar" "$d" && git -C "$d" checkout -q --detach "$sha" && node -e 'require("fs").symlinkSync(process.argv[1], process.argv[2], "junction")' "$akar/node_modules" "$d/node_modules" && echo node_modules >> "$d/.git/info/exclude" || { echo "Push dibatalkan: gagal menyiapkan salinan HEAD untuk uji." >&2; exit 1; }
 cd "$d" || exit 1
+echo "Menguji commit ini sebelum didorong. Push pertama menguji semuanya (bisa satu jam di Mac 8 GB), berikutnya hanya yang terdampak. Kemajuan: tail -f $d.log" >&2
 if [ -f scripts/agents/uji-pilih.mjs ]; then
   node scripts/agents/uji-pilih.mjs uji ${dasar:+--dasar "$dasar"} --sampai "$sha" --peta "$umum/uji-peta.json" >"$d.log" 2>&1
 else

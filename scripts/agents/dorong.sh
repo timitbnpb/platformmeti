@@ -40,7 +40,12 @@ if [ "$1" != terbit ]; then
   fi
   if [ "$1" = periksa ]; then echo "Siap didorong: $(git rev-list --count origin/main..HEAD) commit."; exit 0; fi
   # Jaringan kantor kadang memutus push HTTP/2 yang besar: dicoba sekali lagi lewat HTTP/1.1. Uji yang sudah lolos tidak diulang.
-  git -c http.postBuffer=524288000 push origin main || { echo "Push gagal, dicoba sekali lagi lewat HTTP/1.1."; git -c http.version=HTTP/1.1 -c http.postBuffer=524288000 push origin main; } || exit 1
+  # Ditolak pengaman sendiri bukan urusan jaringan: mengulangnya berarti menjalankan seluruh uji dua kali.
+  sejak=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+  git -c http.postBuffer=524288000 push origin main || {
+    [ ! -x .githooks/pre-push ] || grep -qx "$(git rev-parse 'HEAD^{tree}')" "$umum/uji-lolos" 2>/dev/null || exit 1
+    echo "Push gagal, dicoba sekali lagi lewat HTTP/1.1."; git -c http.version=HTTP/1.1 -c http.postBuffer=524288000 push origin main
+  } || exit 1
 fi
 sha=$(git rev-parse origin/main)
 
@@ -52,7 +57,8 @@ else
   echo "Terdorong. Menunggu Workers Builds..."
   hasil=; i=0
   while [ $i -lt 40 ]; do
-    hasil=$(gh api "repos/$repo/commits/$sha/check-runs" --jq '.check_runs[] | select(.name | startswith("Workers Builds")) | .conclusion // "jalan"' 2>/dev/null | head -n 1)
+    # Commit yang lebih dulu didorong ke cabang sudah membawa build cabang yang gagal: hanya build sesudah push ini yang dibaca (RANJAU-DEPLOY.md R-19)
+    hasil=$(gh api "repos/$repo/commits/$sha/check-runs" --jq '.check_runs[] | select(.name | startswith("Workers Builds")) | (.started_at // "") + " " + (.conclusion // "jalan")' 2>/dev/null | awk -v s="$sejak" '$1 >= s {print $2; exit}')
     case "$hasil" in ''|jalan) ;; *) break;; esac
     i=$((i + 1)); sleep 6
   done

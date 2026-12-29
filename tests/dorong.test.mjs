@@ -86,7 +86,8 @@ function mini() {
   const git = (di, ...a) => execFileSync("git", a, {cwd: join(d, di), encoding: "utf8", env, stdio: ["ignore", "pipe", "pipe"]}).trim();
   mkdirSync(join(d, "bin")); mkdirSync(join(d, "saya/scripts/agents"), {recursive: true}); mkdirSync(join(d, "saya/migrations"));
   const palsu = (f, isi) => writeFileSync(join(d, "bin", f), "#!/bin/sh\n" + isi + "\n", {mode: 0o755});
-  palsu("gh", 'echo "$BUILDS"'); palsu("curl", 'printf %s "$KODE"'); palsu("sleep", ":");
+  palsu("gh", 'echo "2020-01-01T00:00:00Z failure"; echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) $BUILDS"'); // baris pertama = build cabang yang gagal sebelum push ini
+  palsu("curl", 'printf %s "$KODE"'); palsu("sleep", ":");
   writeFileSync(join(d, "saya/scripts/agents/dorong.sh"), readFileSync(new URL("../scripts/agents/dorong.sh", import.meta.url)));
   writeFileSync(join(d, "saya/a.txt"), "1\n"); writeFileSync(join(d, "saya/.gitignore"), "node_modules\n");
   const w = join(d, "saya/node_modules/wrangler/bin"); mkdirSync(w, {recursive: true});
@@ -128,11 +129,17 @@ function berhook() {
   m.tulis("saya", "package.json", JSON.stringify({scripts: {uji: "echo '# pass 1'"}})); m.git("saya", "config", "core.hooksPath", ".githooks");
   return {...m, di, umum, dorong: (x = {}) => { const r = spawnSync("git", ["push", "origin", "main"], {cwd: di, encoding: "utf8", timeout: 60e3, env: {...process.env, ...x}}); return {status: r.status, teks: r.stdout + r.stderr}; }};
 }
+test("dorong: uji yang gagal tidak diulang; jaringan putus dicoba sekali lagi tanpa menguji ulang", () => {
+  const m = berhook(), n = join(m.umum, "hitung"), kali = () => (existsSync(n) ? readFileSync(n, "utf8").length : 0), uji = (k) => m.tulis("saya", "package.json", JSON.stringify({scripts: {uji: `printf x >> '${n}'; exit ${k}`}}));
+  uji(1); let r = m.jalan(); assert.equal(r.status, 1, r.teks); assert.equal(kali(), 1, "uji yang gagal dijalankan dua kali"); assert.doesNotMatch(r.teks, /HTTP\/1\.1/);
+  const h = join(m.git("github", "rev-parse", "--absolute-git-dir"), "hooks"); mkdirSync(h, {recursive: true}); writeFileSync(join(h, "pre-receive"), "#!/bin/sh\n[ -f ulang ] || { touch ulang; exit 1; }\n", {mode: 0o755});
+  uji(0); r = m.jalan(); assert.equal(r.status, 0, r.teks); assert.match(r.teks, /HTTP\/1\.1[\s\S]*Situs sehat/); assert.equal(kali(), 2, "uji yang sudah lolos diulang");
+});
 const mati = () => { const r = spawnSync("sh", ["-c", "echo $$"], {encoding: "utf8"}); return r.stdout.trim(); };
 test("pre-push: uji jalan sebelum push, dan kunci milik proses yang sudah mati diambil alih tanpa menunggu", () => {
   const m = berhook(), kunci = join(m.umum, "uji-push.kunci"); mkdirSync(kunci);
   writeFileSync(join(kunci, "waktu"), String(Math.floor(Date.now() / 1000))); writeFileSync(join(kunci, "pid"), mati());
-  const r = m.dorong(); assert.equal(r.status, 0, r.teks); assert.match(r.teks, /# pass 1/); assert.doesNotMatch(r.teks, /menunggu giliran/);
+  const r = m.dorong(); assert.equal(r.status, 0, r.teks); assert.match(r.teks, /Menguji commit ini sebelum didorong[\s\S]*# pass 1/); assert.doesNotMatch(r.teks, /menunggu giliran/);
   assert.equal(m.git("saya", "rev-parse", "HEAD"), m.git("github", "rev-parse", "main")); assert.ok(!existsSync(kunci), "kunci dilepas sesudah selesai");
 });
 test("pre-push DITOLAK: uji gagal tidak pernah sampai ke GitHub", () => {

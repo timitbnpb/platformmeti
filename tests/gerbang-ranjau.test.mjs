@@ -16,7 +16,8 @@ export function periksaKatalog(teks, ada = existsSync) {
   ranjau.forEach((r, i) => {
     const [kode, , , , jaga = ""] = r;
     if (r.length !== 5 || r.some((x) => !x)) salah.push(`${kode}: lima kolom wajib terisi`);
-    if (kode !== `R-${String(i + 1).padStart(2, "0")}`) salah.push(`${kode}: nomor tidak urut atau ganda`);
+    // kode dirujuk dari komentar kode, jadi baris baru memakai nomor berikutnya di tabel mana pun ia ditaruh
+    if (ranjau.findIndex((x) => x[0] === kode) !== i || !(Number(kode.slice(2)) <= ranjau.length)) salah.push(`${kode}: nomor ganda atau terlewat`);
     const berkas = [...jaga.matchAll(/`([^`]+\.[a-z]+|\.githooks\/[\w-]+)`/g)].map((m) => m[1]);
     const l = [...jaga.matchAll(/L-\d+/g)].map((m) => m[0]);
     for (const x of l) { dirujuk.add(x); if (!kodeL.has(x)) salah.push(`${kode}: ${x} tidak ada di §6`); }
@@ -32,7 +33,7 @@ export function periksaKatalog(teks, ada = existsSync) {
 
 test("tiap ranjau berpenjaga nyata atau berlubang yang beralasan", () => {
   const r = periksaKatalog(baca(DOK));
-  assert.ok(r.n >= 26, `hanya ${r.n} baris terbaca`);
+  assert.ok(r.n >= 27, `hanya ${r.n} baris terbaca`);
   assert.deepEqual(r.salah, []);
 });
 
@@ -41,6 +42,8 @@ test("pemeriksa katalog memang menolak", () => {
   assert.equal(s("| R-01 | a | b | c | `tests/ada.mjs` |"), 0);
   assert.equal(s("| R-01 | a | b | c | `tests/hilang.mjs` |"), 1);
   assert.equal(s("| R-01 | a | b | c | nanti saja |"), 1);
+  assert.equal(s("| R-01 | a | b | c | `tests/ada.mjs` |\n| R-01 | a | b | c | `tests/ada.mjs` |"), 1, "kode ganda");
+  assert.equal(s("| R-01 | a | b | c | `tests/ada.mjs` |\n| R-03 | a | b | c | `tests/ada.mjs` |"), 1, "kode terlewat");
   assert.equal(s("| R-01 | a | b | | `tests/ada.mjs` |"), 1);
   assert.equal(s("| R-01 | a | b | c | belum ada penjaga (L-1) |"), 1);
   assert.equal(s("| R-01 | a | b | c | belum ada penjaga (L-1) |\n| L-1 | x | sebab |"), 0);
