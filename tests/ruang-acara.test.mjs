@@ -63,6 +63,17 @@ test("tim: kelola tidak melihat uang, keuangan tidak mengatur acara", async () =
   const kel = await ok("kurator", K);
   assert.equal(JSON.stringify(kel).includes("nilai_idr"), false);
   await ok("kurator", K + "/isi/sesi", "POST", { judul: "Pleno karangan", mulai: "2027-05-20T10:00" }, 201);
+  // sponsor lunas masuk kas pusat: tim keuangan tidak mengubah nilai/status atau menghapus, dan suntingan catatan tidak menggeser tanggal kas
+  const J = S + "/isi/sponsor/" + sp.id, baris = () => E.DB.prepare("SELECT status, nilai_idr, diubah FROM acara_sponsor WHERE id = ?").bind(sp.id).first();
+  await ok("wilayah", J, "PUT", { status: "lunas" });
+  await E.DB.prepare("UPDATE acara_sponsor SET diubah = 1000 WHERE id = ?").bind(sp.id).run();
+  for (const b of [{ nilai_idr: 6 }, { status: "pasti" }]) assert.equal((await api("wilayah", J, "PUT", b)).status, 403, JSON.stringify(b));
+  assert.equal((await api("wilayah", J, "DELETE")).status, 403);
+  await ok("wilayah", J, "PUT", { status: "lunas", nilai_idr: 5, catatan: "kuitansi" });
+  await ok("admin", J, "PUT", { nilai_idr: 6 });
+  assert.deepEqual(await baris(), { status: "lunas", nilai_idr: 6, diubah: 1000 });
+  await ok("admin", J, "PUT", { status: "pasti" });
+  assert.ok((await baris()).diubah > 1000);
 });
 
 test("undangan: tamu hanya melihat miliknya, ditahan tak tampak, kuota wilayah, kursi unik, jawab", async () => {

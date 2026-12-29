@@ -134,11 +134,17 @@ export function emisiProduk({ produksi, listrik, bersih, fe, bahan, pakai, prose
   const total = dariListrik + dariBakar + proses;
   return { dariListrik, dariBakar, total, perTon: total / produksi };
 }
-/** Target daerah: porsi target diperlakukan sebagai porsi kapasitas (ukuran berbeda, hipotesis). tumbuh persen per tahun. */
-export function targetDaerah({ persen, tahun, dasar, total, ebt, tumbuh }) {
-  if (!ada(persen, tahun, dasar, total, ebt, tumbuh) || persen > 100 || !(tahun > dasar)) return null;
-  const sisaTahun = tahun - dasar, totalAkhir = total * (1 + tumbuh / 100) ** sisaTahun, target = (totalAkhir * persen) / 100, tambah = Math.max(0, target - ebt);
-  return { totalAkhir, target, tambah, perTahun: tambah / sisaTahun, sisaTahun };
+/** Target daerah dalam energi (sektor listrik saja): porsi target (energi primer RUED) dipakai sebagai porsi listrik yang dibangkitkan.
+    beban GWh = penjualan tahun dasar; porsi dan cf = { surya, hidro, ... } (bobot bauran; cf persen). MW = GWh tambahan / (8760 x cf). */
+export function targetDaerah({ persen, tahun, dasar, beban, ebtAwal, tumbuh, rugi, porsi, cf }) {
+  if (!ada(persen, tahun, dasar, beban, ebtAwal, tumbuh, rugi) || persen > 100 || ebtAwal > 100 || rugi >= 100 || !(tahun > dasar)) return null;
+  const sisaTahun = tahun - dasar, kini = beban / (1 - rugi / 100), akhir = kini * (1 + tumbuh / 100) ** sisaTahun;
+  const lama = (ebtAwal / 100) * kini, target = (akhir * persen) / 100, baru = Math.max(0, target - lama);
+  const dipakai = Object.keys(porsi).filter((k) => porsi[k] > 0), bobot = dipakai.reduce((s, k) => s + porsi[k], 0);
+  if (!(bobot > 0) || !dipakai.every((k) => ada(porsi[k], cf[k]) && cf[k] > 0 && cf[k] <= 100)) return null;
+  const tek = dipakai.map((id) => { const gwh = (baru * porsi[id]) / bobot; return { id, mwh: gwh * 1000, mw: (gwh * 1000) / (8760 * (cf[id] / 100)) }; });
+  const mw = tek.reduce((s, x) => s + x.mw, 0);
+  return { akhirMwh: akhir * 1000, targetMwh: target * 1000, lamaMwh: lama * 1000, tambahMwh: baru * 1000, tek, mw, perTahun: mw / sisaTahun, sisaTahun };
 }
 
 /** Kredit karbon setahun sesudah biaya. biaya (USD): sekali { dokumen, tinjau, registrasi } dibagi umur; akun per tahun; verifikator + kinerja

@@ -24,3 +24,7 @@ img.ak-in-olg{background:var(--on-brand)}
 .ak-in-tl time{font-size:var(--t-label);font-weight:700;color:var(--ink2)}
 .ak-in-pb{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ak-in-pb li{display:flex;gap:8px;align-items:flex-start;font-size:var(--t-tombol)}
 .ak-in-jn{position:static}.ak-in-mini{width:100%}
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.ak-prod-lok svg{width:14px;height:14px;flex:none}
+.ak-in-org>div{display:grid;min-width:0;font-size:var(--t-tombol);font-weight:600;line-height:1.35}
+.ak-in-pb svg{width:16px;height:16px;flex:none;margin-top:2px}

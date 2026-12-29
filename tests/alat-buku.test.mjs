@@ -72,6 +72,17 @@ test("D06 sampai lokasi: tarif kosong tidak jadi nol", () => {
   assert.equal(hitung("D06").utama[0], "cif"); assert.equal(hitung("D06", { bm: "0", ppn: "11", pph: "2.5" }).utama[0], "sampai_lokasi");
 });
 
+test("D06: memilih barang mengisi tarif resmi bertaut sumber; barang lain tetap kosong", () => {
+  const x = ALAT.find((a) => a.id === "D06"), D = Object.fromEntries(x.data.map((n) => [n, baca(n)]));
+  for (const [barang, bm] of [["modul", 5], ["inverter", 10], ["baterai", 10]]) {
+    const v = nilaiMedan(x, D, { barang }); assert.deepEqual([v.bm, v.ppn, v.pph], [bm, 11, 2.5], barang);
+    assert.equal(x.hitung(v, D).utama[0], "sampai_lokasi");
+    for (const m of x.medan(D, v).filter((m) => ["bm", "ppn", "pph"].includes(m.k))) assert.ok(/^https:\/\/peraturan\.bpk\.go\.id\//.test(m.asal.url) && m.asal.sumber.includes("diperiksa 2026-"), m.k);
+  }
+  for (const isian of [{}, { barang: "mobil" }]) { const v = nilaiMedan(x, D, isian); assert.deepEqual([v.bm, v.ppn, v.pph], [null, null, null]); assert.equal(x.hitung(v, D).utama[0], "cif"); }
+  assert.equal(nilaiMedan(x, D, { barang: "modul", bm: "0" }).bm, 0);
+});
+
 test("alat D: tiap medan dikosongkan tidak membuat NaN atau tak hingga; tiap kunci hasil berkamus", () => {
   const kamus = ["id", "en", "zh"].map((b) => JSON.parse(readFileSync(`public/i18n/${b}.json`, "utf8")));
   assert.equal(BUKU.length, 6);

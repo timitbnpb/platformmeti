@@ -4,7 +4,7 @@
    SVG digambar ulang selebar wadah nyata (<jm-grafik>), jadi viewBox = piksel layar dan teks tidak pernah mengecil di bawah 12px. */
 import { esc } from "/inti/umum.js";
 import "/inti/tip_grafik.js";
-import { angka } from "/i18n.js";
+import { t, angka } from "/i18n.js";
 
 const fmt = (n, d = 0) => angka(n, { desimal: d });
 const potong = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
@@ -15,24 +15,42 @@ const svg = (W, H, isi, label) => `<svg class="jm-gf" viewBox="0 0 ${W} ${H}" ro
 
 const antre = new Map();
 let urut = 0;
-function bungkus(gambar) {
+function bungkus(gambar, data) {
   const isiHtml = gambar(lebarAwal());
   if (!isiHtml) return "";
-  antre.set(String(++urut), gambar);
+  antre.set(String(++urut), { gambar, data });
   return `<jm-grafik data-g="${Number(urut)}">${isiHtml}</jm-grafik>`;
 }
 if (globalThis.customElements && !customElements.get("jm-grafik")) {
   customElements.define("jm-grafik", class extends HTMLElement {
     connectedCallback() {
-      this.gambar ||= antre.get(this.dataset.g);
+      this.isian ||= antre.get(this.dataset.g);
       antre.delete(this.dataset.g);
-      if (!this.gambar) return;
-      this.ro = new ResizeObserver(([e]) => { const w = Math.round(e.contentRect.width); if (w && w !== this.lebar) this.innerHTML = this.gambar((this.lebar = w)); });
+      if (!this.isian) return;
+      this.angka ||= tombolAngka(this.isian.data);
+      this.append(this.angka);
+      this.ro = new ResizeObserver(([e]) => { const w = Math.round(e.contentRect.width); if (w && w !== this.lebar) { this.innerHTML = this.isian.gambar((this.lebar = w)); this.append(this.angka); } });
       this.ro.observe(this);
     }
     disconnectedCallback() { this.ro?.disconnect(); }
   });
 }
+
+/* "Lihat angka": padanan tabel tiap grafik (pembaca layar, salin angka). <details> asli: bisa dipakai papan ketik tanpa kode tambahan.
+   Tabel baru disusun saat pertama kali dibuka, dari data yang sama dengan gambarnya. */
+function tombolAngka(data) {
+  const d = document.createElement("details"), s = document.createElement("summary");
+  d.className = "jm-gf-angka";
+  s.textContent = t("gf.angka.tombol");
+  d.append(s);
+  d.addEventListener("toggle", () => { if (d.open && !d.querySelector("table")) d.insertAdjacentHTML("beforeend", tabelHtml(data())); });
+  d.addEventListener("click", (e) => e.stopPropagation()); // grafik di dalam kartu yang bisa diklik
+  return d;
+}
+/* kepala [str], baris [[label, ...nilai]] */
+export const tabelHtml = ({ judul = "", kepala, baris }) => `<div class="jm-gulir"><table class="jm-tabel"${judul ? ` aria-label="${esc(judul)}"` : ""}><thead><tr>${kepala.map((k) => `<th scope="col">${esc(k)}</th>`).join("")}</tr></thead><tbody>${baris.map(([l, ...sel]) => `<tr><th scope="row">${esc(l)}</th>${sel.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+const angkaSel = (v, d) => (Number.isFinite(v) ? fmt(v, d) : "-");
+const NAMA = () => t("gf.angka.nama"), NILAI = () => t("gf.pn.nilai");
 
 /* pil bernilai: [svg, lebar]; anchor start|middle|end */
 export function pil(x, y, teks, { fs = 12, anchor = "start", kelas = "jm-gf-pil" } = {}) {
@@ -44,7 +62,8 @@ export function pil(x, y, teks, { fs = 12, anchor = "start", kelas = "jm-gf-pil"
 const kiri = (mx, d, fs) => Math.max(38, Math.ceil(fmt(mx, d).length * (fs - 1) * 0.62) + 12);
 
 /* Kolom: items [{label, v, sorot?, tip?}]. Puncak diberi pil, sorot default = puncak. rata: garis putus-putus. */
-export const kolom = (...a) => bungkus((W) => gambar_kolom(W, ...a));
+export const kolom = (...a) => bungkus((W) => gambar_kolom(W, ...a), () => tabel_kolom(...a));
+const tabel_kolom = (items, { d = 0, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), NILAI()], baris: items.map((x) => [x.label, angkaSel(x.v, d)]) });
 function gambar_kolom(W, items, { rata = null, teksRata = "", d = 0, label = "", nilai = true } = {}) {
   const { M, fs } = ukuran(W), H = M ? 240 : 220, R = 10, T = 34, B = H - 28, n = items.length;
   const mx = Math.max(1, ...items.map((x) => x.v), rata ?? 0), L = kiri(mx, d, fs), gap = (W - L - R) / n, bw = gap * 0.68, Y = (v) => B - (v / mx) * (B - T);
@@ -63,7 +82,11 @@ function gambar_kolom(W, items, { rata = null, teksRata = "", d = 0, label = "",
 }
 
 /* Batang horizontal tipis: rows [{label, v, v0?, teks?, sorot?}]; v0 = bagian dasar abu, v = bagian sorot yang ditumpuk. ref: garis putus-putus vertikal. */
-export const batang = (...a) => bungkus((W) => gambar_batang(W, ...a));
+export const batang = (...a) => bungkus((W) => gambar_batang(W, ...a), () => tabel_batang(...a));
+const tabel_batang = (rows, { label = "" } = {}) => {
+  const dasar = rows.some((r) => r.v0);
+  return { judul: label, kepala: [NAMA(), ...(dasar ? [t("gf.angka.dasar")] : []), NILAI()], baris: rows.map((r) => [r.label, ...(dasar ? [fmt(r.v0 ?? 0)] : []), r.teks ?? fmt(r.v)]) };
+};
 function gambar_batang(W, rows, { maks, ref = null, teksRef = "", label = "" } = {}) {
   const { M, fs, L: kiri } = ukuran(W), tumpuk = rows.some((r) => r.label.length * fs * 0.58 > kiri - (r.img ? 34 : 10));
   const L = tumpuk ? 0 : kiri, rh = tumpuk ? 42 : M ? 34 : 28, R = Math.max(M ? 70 : 84, ...rows.map((r) => String(r.teks ?? fmt(r.v)).length * fs * 0.62 + 12)), T = ref != null ? 18 : 4, H = T + rows.length * rh + 4;
@@ -83,7 +106,8 @@ function gambar_batang(W, rows, { maks, ref = null, teksRef = "", label = "" } =
 }
 
 /* Dumbbell: rows [{label, a, b, sorot?, tekA?, tekB?}]; titik abu = a (dulu), titik sorot = b (kini). kepA/kepB = judul kecil di atas. */
-export const dumbbell = (...a) => bungkus((W) => gambar_dumbbell(W, ...a));
+export const dumbbell = (...a) => bungkus((W) => gambar_dumbbell(W, ...a), () => tabel_dumbbell(...a));
+const tabel_dumbbell = (rows, { kepA = "A", kepB = "B", d = 0, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), kepA, kepB], baris: rows.map((r) => [r.label, r.tekA ?? fmt(r.a, d), r.tekB ?? fmt(r.b, d)]) });
 function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = {}) {
   const { M, fs, L } = ukuran(W), rh = M ? 34 : 30, R = 18, T = 26, H = T + rows.length * rh + 4, pad = 34;
   const mx = Math.max(1, ...rows.flatMap((r) => [r.a, r.b])), X = (v) => L + pad + (v / mx) * (W - L - R - 2 * pad);
@@ -100,7 +124,8 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
 }
 
 /* Garis waktu: labels [str], seri [{nama, v:[angka|null], sorot?}]. Seri sorot hijau, lainnya abu; label langsung di ujung kanan, titik akhir ditebalkan. */
-export const garis = (...a) => bungkus((W) => gambar_garis(W, ...a));
+export const garis = (...a) => bungkus((W) => gambar_garis(W, ...a), () => tabel_garis(...a));
+const tabel_garis = (labels, seri, { d = 0, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), ...seri.map((s) => s.nama)], baris: labels.map((l, i) => [l, ...seri.map((s) => angkaSel(s.v[i], d))]) });
 function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAkhir = true } = {}) {
   const { M, fs } = ukuran(W), H = M ? 240 : 220, T = 14, B = H - 28, n = labels.length;
   // tepi kanan mengikuti teks ujung terpanjang supaya tidak terpotong
@@ -155,7 +180,8 @@ export function susunTreemap(items, w, h) {
 
 /* Treemap: items [{label, v, tip?, href?}], satu satuan untuk semua. Nama lengkap dan nilai ada di <title>; label hanya di kotak yang muat.
    href (jalur internal atau https) membungkus petak dengan tautan. */
-export const treemap = (...a) => bungkus((W) => gambar_treemap(W, ...a));
+export const treemap = (...a) => bungkus((W) => gambar_treemap(W, ...a), () => tabel_treemap(...a));
+const tabel_treemap = (items, { label = "", satuan = "", d = 0 } = {}) => ({ judul: label, kepala: [NAMA(), satuan ? `${NILAI()} (${satuan})` : NILAI()], baris: items.filter((x) => Number.isFinite(x.v) && x.v > 0).toSorted((a, b) => b.v - a.v).map((x) => [x.label, fmt(x.v, d)]) });
 function gambar_treemap(W, items, { label = "", satuan = "", d = 0 } = {}) {
   const { M, fs } = ukuran(W), H = M ? 440 : 360;
   const g = susunTreemap(items, W, H).map((k) => {
@@ -176,7 +202,8 @@ const rapi = (v) => { const p = 10 ** Math.floor(Math.log10(v)); return (Math.ce
 
 /* Sebar: titik [{label, x, y, tip?}], sumbu mulai nol, garis median, `terluar` titik terjauh dari median diberi label langsung.
    Titik tanpa angka tidak digambar (pemanggil yang menyebutnya). */
-export const sebar = (...a) => bungkus((W) => gambar_sebar(W, ...a));
+export const sebar = (...a) => bungkus((W) => gambar_sebar(W, ...a), () => tabel_sebar(...a));
+const tabel_sebar = (titik, { kepX = "X", kepY = "Y", d = 1, label = "" } = {}) => ({ judul: label, kepala: [NAMA(), kepX, kepY], baris: titik.filter((p) => Number.isFinite(p.x) && Number.isFinite(p.y) && p.x >= 0 && p.y >= 0).map((p) => [p.label, fmt(p.x, d), fmt(p.y, d)]) });
 function gambar_sebar(W, titik, { kepX = "", kepY = "", d = 1, terluar = 6, label = "" } = {}) {
   const sah = titik.filter((p) => Number.isFinite(p.x) && Number.isFinite(p.y) && p.x >= 0 && p.y >= 0);
   if (!sah.length) return "";
@@ -201,7 +228,8 @@ function gambar_sebar(W, titik, { kepX = "", kepY = "", d = 1, terluar = 6, labe
 
 /* Linimasa (gantt): baris [{label, rentang:[{mulai, selesai, tip?}]}] dalam tahun desimal; selesai null = sampai `sampai`.
    Rentang yang masih berjalan disorot, yang sudah berakhir abu. Batang memakai <path> supaya tooltip tidak membandingkan lebarnya dengan rata-rata. */
-export const gantt = (baris, opsi = {}) => bungkus((W) => gambar_gantt(W, baris, opsi));
+export const gantt = (baris, opsi = {}) => bungkus((W) => gambar_gantt(W, baris, opsi), () => tabel_gantt(baris, opsi));
+const tabel_gantt = (baris, { label = "" }) => ({ judul: label, kepala: [NAMA(), NILAI()], baris: baris.map((r) => [r.label, r.rentang.filter((q) => Number.isFinite(q.mulai)).map((q) => q.tip ?? `${Math.floor(q.mulai)}-${q.selesai == null ? "" : Math.floor(q.selesai)}`).join("; ")]).filter((r) => r[1]) });
 function gambar_gantt(W, baris, { dari, sampai, label = "" }) {
   if (!(sampai > dari)) return "";
   const rows = baris.map((r) => ({ label: r.label, rentang: r.rentang.filter((q) => Number.isFinite(q.mulai)).map((q) => ({ ...q, a: Math.max(q.mulai, dari), b: Math.min(q.selesai ?? sampai, sampai) })).filter((q) => q.b >= q.a) })).filter((r) => r.rentang.length);

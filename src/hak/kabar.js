@@ -3,6 +3,8 @@
 import { gerbangMasuk, kini, tanpaTabel } from "./inti.js";
 import { ikutiPerubahan } from "./ikuti.js";
 import { TULISAN_STAF } from "./tulisan.js";
+import { SURAT_LONCENG } from "./surat.js";
+import { kBoleh } from "./konsultasi.js";
 
 const HARI = 86400;
 
@@ -101,6 +103,16 @@ const KABAR = [
     ) e JOIN jejak j ON j.id = (SELECT MAX(id) FROM jejak WHERE tabel = 'acara_kabar' AND baris_id = e.ev) WHERE j.kapan >= ?2`)} ORDER BY j.kapan DESC LIMIT 10)`,
 ];
 
+// REKOMENDASI-150 nomor 120: balasan atas komentar saya dan pesan kotak masuk, satu butir per utas; x = id terbaru supaya balasan baru muncul lagi.
+const UTAS = (jenis, n, w, x, tautan, dari, grup) => `SELECT * FROM (${suku(`'${jenis}'`, n, `MAX(${w})`, `MAX(${x})`, tautan, dari)} GROUP BY ${grup} ORDER BY MAX(${w}) DESC LIMIT 10)`;
+const DISKUSI = UTAS("diskusi_balas", "COUNT(*)", "b.dibuat", "b.id", "'/diskusi?jenis=' || b.jenis || '&id=' || b.sasaran_id",
+  "diskusi_komentar b JOIN diskusi_komentar i ON i.id = b.induk_id WHERE i.akun_id = ?1 AND b.akun_id <> ?1 AND b.tersembunyi = 0 AND b.dihapus = 0 AND b.dibuat >= ?2", "b.jenis, b.sasaran_id");
+const SURAT = UTAS("surat_baru", "COUNT(*)", "waktu", "pid", "'/kotak-masuk?c=' || id", `(${SURAT_LONCENG})`, "id");
+// Putusan atas usulan konsultasi saya, hanya bila dokumennya masih boleh saya baca (sama dengan konsBaca).
+const USUL = (akun) => (kBoleh(akun, "tambah", "konsultasi") ? [PUTUS("'usul_' || u.status", `kons_utas u JOIN kons_dokumen d ON d.id = u.dokumen_id WHERE u.akun_id = ?1 AND u.status IN ('diterima','ditolak','digabung')
+  AND u.tersembunyi = 0 AND u.diputus_oleh <> ?1 AND u.diputus_pada >= ?2${kBoleh(akun, "ubah", "konsultasi_putus") ? "" : " AND d.status = 'terbit'"}`,
+  "'/regulasi?kd=' || d.id || COALESCE('&kb=' || u.bagian_id, '') || '#konsultasi'", "u.putusan", "u.diputus_pada", "u.id || ':' || u.diputus_pada")] : []);
+
 // Butir 12: antrean admin METI Wilayah, disaring provinsi akun itu dan bukan kirimannya sendiri. Bukan admin wilayah = provinsi NULL = nol.
 const PROV = "COALESCE((SELECT kode_prov FROM wilayah_akun WHERE akun_id = ?1), ?4)";
 const wil = (jenis, tab, dari, w = "MAX(dibuat)") => suku(`'${jenis}'`, "COUNT(*)", w, "NULL", `'/meti-wilayah/' || ${PROV} || '/kelola?tab=${tab}'`, dari);
@@ -123,7 +135,7 @@ export async function pemberitahuan(env, akun, sejak, sekarang = kini()) {
   const pusat = ["admin", "super"].includes(akun.peran); // admin pusat punya antreannya sendiri; yang lain dapat antrean provinsi bila ia admin METI Wilayah
   const daftar = [
     ...Object.entries(TUGAS_PERAN[akun.peran] ?? {}).map(([j, t]) => ANTRE[j](t, akun)),
-    ...KABAR, ...(pusat ? [] : WILAYAH), SUARA, TULISAN, ...(TULISAN_STAF.includes(akun.peran) ? [TULISAN_ANTRE] : []),
+    ...KABAR, DISKUSI, SURAT, ...USUL(akun), ...(pusat ? [] : WILAYAH), SUARA, TULISAN, ...(TULISAN_STAF.includes(akun.peran) ? [TULISAN_ANTRE] : []),
   ];
   const [baris, ikut] = await Promise.all([
     kueriGabung(env, daftar, [akun.id, dari, sekarang, (akun.peran === "wilayah" && akun.cakupan_prov) || null]),

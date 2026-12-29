@@ -16,15 +16,15 @@ const AMBANG = { js: 75_250, css: 93_960 };
 // Berkas sisa: sudah di atas ambang umum saat anggaran dipasang. Hanya boleh menyusut (angka = ukuran 2 Des 2026); turunkan angkanya tiap kali dipecah.
 const SISA = {
   'direktori.js': 315_216, // port direktori satu berkas; pecah per tab lewat import() malas
-  'direktori.css': 272_120, // gaya port direktori; pecah per tab bersama direktori.js
+  'direktori.css': 232_722, // gaya port direktori; pecah per tab bersama direktori.js
 };
 // Data: berkas public/data di atas 1,5 MB wajib tercatat di salah satu daftar di bawah, dengan alasan.
 const BATAS_DATA = 1_500_000;
 const DIMUAT_LAYAR = { // pengecualian: masih diunduh utuh oleh layar; hanya boleh menyusut
-  'data/hukum/katalog.json': 3_110_159, // dimuat hukum_isi.js; sedang dipecah di tiket lain (butir 17, pustaka hukum)
   'data/riset.json': 1_716_097, // tab Riset direktori (direktori.js memuat /data/<nama>.json); belum dipecah
 };
 const SUMBER_PIPA = [ // berkas utuh, sumber kebenaran pipa dan uji; layar memuat potongannya (scripts/pipa/potong_data.mjs)
+  'data/hukum/katalog.json', // layar: data/hukum_indeks.json
   'data/istilah.json', // layar: data/istilah/indeks.json + p-<n>.json
   'data/kembaran/objek-fakta.json', // layar: data/kembaran/fakta/<ember>.json
 ];

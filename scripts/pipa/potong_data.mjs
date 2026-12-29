@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Potongan data untuk layar: berkas besar tidak lagi diunduh utuh. Murni dan deterministik (masukan sama = keluaran sama byte demi byte).
+//   public/data/hukum/katalog.json      -> hukum_indeks.json (kolom yang dibaca tab Pustaka hukum; relasi hanya "mengubah" antar naskah katalog, untuk tab Banding)
 //   public/data/istilah.json            -> istilah/indeks.json (nama, alias, kategori) + istilah/p-<n>.json (arti, sumber, terkait; PER butir per potongan)
 //   public/data/organisasi.json         -> organisasi_nama.json ([id, nama, ...nama lain dan singkatan]) untuk layar yang hanya butuh nama dan tautan
 //   public/data/organisasi.json         -> organisasi_ringkas.json (id, nama, nama lain, singkatan, logo, kategori, kepakaran, peran rantai, negara) untuk sel organisasi di halaman topik dan tab ringkasan modul energi
@@ -28,6 +29,15 @@ export function potongIstilah(d) {
   return o;
 }
 
+const KOLOM_HUKUM = ['id', 'singkatan', 'nomor', 'tahun', 'judul', 'status', 'tgl_tetap', 'halaman', 'halaman_ocr'];
+export function potongHukum(k) {
+  const ada = new Set(k.dok.map((d) => d.id));
+  return { 'hukum_indeks.json': {
+    dok: k.dok.map((d) => Object.fromEntries(KOLOM_HUKUM.map((x) => [x, d[x]]))),
+    ubah: k.relasi.filter((r) => r.jenis === 'mengubah' && ada.has(r.dari) && ada.has(r.ke)).map((r) => [r.dari, r.ke]),
+  } };
+}
+
 export const potongNama = (d) => ({ 'organisasi_nama.json': { baris: d.baris.map((o) => [o.id, o.nama, ...(o.nama_lain || []), ...(o.singkatan ? [o.singkatan] : [])]) } });
 
 // Hanya bidang yang dibaca layar: logo (logoHtml), label kategori dan nama lain (topik_wujud). Bidang kosong tidak ditulis.
@@ -46,8 +56,8 @@ export function potongKembaran(inti, f) {
 /** Semua potongan: { jalur relatif public/data: teks JSON }. Sumber yang belum dibangun dilewati. */
 export function bangun() {
   const baca = (f) => (fs.existsSync(path.join(DATA, f)) ? JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf-8')) : null);
-  const ist = baca('istilah.json'), org = baca('organisasi.json'), inti = baca('kembaran/objek-inti.json'), fakta = baca('kembaran/objek-fakta.json');
-  const o = { ...(ist ? potongIstilah(ist) : {}), ...(org ? { ...potongNama(org), ...potongRingkas(org) } : {}), ...(inti && fakta ? potongKembaran(inti, fakta) : {}) };
+  const hk = baca('hukum/katalog.json'), ist = baca('istilah.json'), org = baca('organisasi.json'), inti = baca('kembaran/objek-inti.json'), fakta = baca('kembaran/objek-fakta.json');
+  const o = { ...(hk ? potongHukum(hk) : {}), ...(ist ? potongIstilah(ist) : {}), ...(org ? { ...potongNama(org), ...potongRingkas(org) } : {}), ...(inti && fakta ? potongKembaran(inti, fakta) : {}) };
   return Object.fromEntries(Object.keys(o).sort().map((k) => [k, JSON.stringify(o[k]) + '\n']));
 }
 

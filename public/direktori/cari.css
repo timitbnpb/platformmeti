@@ -1,0 +1,5 @@
+/* Gaya modul /direktori "cari": dimuat bersama modulnya (muatModul), disisipkan tepat sesudah direktori.css. */
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.ak-cr-g{display:grid;gap:6px;padding:6px 0}
+.ak-cr-g h3{margin:0;font-size:var(--t-kecil);letter-spacing:normal;text-transform:none;color:var(--ink2);display:flex;align-items:center;gap:8px}
+.ak-cr-g h3 small{background:var(--surface);border-radius:999px;padding:0 7px;font-size:var(--t-label)}

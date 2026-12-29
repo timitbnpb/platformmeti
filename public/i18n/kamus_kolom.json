@@ -1,5 +1,8 @@
 {
  "kolom": {
+  "titik_cocok": "Titik lokasi dicocokkan|Matched map point|匹配的位置点|t",
+  "cara": "Cara pencocokan|Matching method|匹配方法|t",
+  "keyakinan": "Tingkat keyakinan|Confidence level|可信度|t",
   "2016": "Tahun 2016|Year 2016|2016年|tCO2e",
   "2017": "Tahun 2017|Year 2017|2017年|tCO2e",
   "2018": "Tahun 2018|Year 2018|2018年|tCO2e",

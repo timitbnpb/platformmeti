@@ -18,7 +18,7 @@ function cetak(baris) {
   setTimeout(() => print(), 200); // beri waktu stylesheet dimuat
 }
 
-const BAGIAN = [["ingat", "lonceng"], ["tagihan", "transaksi"], ["suara", "survei"]];
+const BAGIAN = [["ingat", "lonceng"], ["bukti", "kartu"], ["tagihan", "transaksi"], ["suara", "survei"]];
 export function panelIuran(panel, saya) {
   panel.innerHTML = `${kepalaTab("kalender", "ii.a.ey", "ii.a.j", "ii.a.d")}<div class="jm-tab jm-tab-rata" role="tablist" aria-label="${esc(t("itg.tab"))}">${BAGIAN.map(([k, ik]) => `<button type="button" role="tab" data-itg-bagian="${esc(k)}" aria-selected="${esc(k === "ingat")}">${ikon(ik, 16)}<span>${esc(t("itg.t." + k))}</span></button>`).join("")}</div><div data-itg-host></div>`;
   const host = panel.querySelector("[data-itg-host]");
@@ -27,9 +27,9 @@ export function panelIuran(panel, saya) {
     const isi = document.createElement("div");
     host.replaceChildren(isi);
     if (k === "ingat") { nanti(() => bagianIngat(isi)); return; }
-    // tagihan dan hak suara dimuat saat dibuka, bersama kamusnya
+    // bukti, tagihan, dan hak suara dimuat saat dibuka, bersama kamusnya
     isi.innerHTML = hantuHtml(4);
-    Promise.all([import("/admin_iuran_tagihan.js"), kamusMalas("/admin_iuran_tagihan.js")]).then(([m]) => { if (isi.isConnected) { isi.replaceChildren(); if (k === "tagihan") m.panelTagihan(isi); else m.panelHakSuara(isi, saya); } }, () => { if (isi.isConnected) isi.innerHTML = keadaan("jaringan"); });
+    Promise.all([import("/admin_iuran_tagihan.js"), kamusMalas("/admin_iuran_tagihan.js")]).then(([m]) => { if (isi.isConnected) { isi.replaceChildren(); if (k === "bukti") m.panelBukti(isi); else if (k === "tagihan") m.panelTagihan(isi); else m.panelHakSuara(isi, saya); } }, () => { if (isi.isConnected) isi.innerHTML = keadaan("jaringan"); });
   }
   let kini = "ingat";
   panel.addEventListener("click", (e) => {

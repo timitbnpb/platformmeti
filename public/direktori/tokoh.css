@@ -37,3 +37,6 @@ button.jm-pk-org{cursor:pointer}
 
 /* tombol klaim/perbaiki profil di kepala panel orang */
 .jm-rv-aksi{margin-top:8px;align-self:flex-start}
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.jm-pk-foto .ak-foto.besar{width:96px;height:96px;object-fit:cover;object-position:center 20%}
+.jm-pk-org span{overflow-wrap:anywhere;text-align:left}

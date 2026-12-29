@@ -186,6 +186,10 @@ export async function ruangAnakSimpan(env, akun, kode, bagian, rowId, d) {
     const tabel = "acara_" + bagian;
     const lama = rowId == null ? null : await env.DB.prepare(`SELECT * FROM ${tabel} WHERE id = ? AND ruang_id = ?`).bind(rowId, h.r.id).first();
     if (rowId != null && !lama) return null;
+    // sponsor lunas sudah terhitung di kas pusat (kas.js): nilai dan statusnya hanya admin; diubah = tanggal kas, hanya bergerak bila status berubah
+    const sponsor = bagian === "sponsor" && lama;
+    if (sponsor && !h.adm && lama.status === "lunas" && ["status", "nilai_idr"].some((x) => d[x] !== undefined && d[x] !== lama[x])) throw tolak("sponsor lunas: hanya admin yang mengubah nilai atau status");
+    const diubah = sponsor && (d.status === undefined || d.status === lama.status) ? "diubah" : "unixepoch()";
     if (bagian === "undangan") {
       // butir 60: undangan bersyarat ditahan sampai ada bukti; yang ditahan belum bisa dijawab atau diberi kursi
       const b = { ...lama, ...d };
@@ -202,7 +206,7 @@ export async function ruangAnakSimpan(env, akun, kode, bagian, rowId, d) {
       return { id: r.meta.last_row_id };
     }
     if (!k.length) throw salah("tidak ada yang diubah");
-    await env.DB.batch([env.DB.prepare(`UPDATE ${tabel} SET ${k.map((x) => x + " = ?").join(", ")}, diubah = unixepoch() WHERE id = ?`).bind(...k.map((x) => d[x]), rowId), jejak(rowId)]);
+    await env.DB.batch([env.DB.prepare(`UPDATE ${tabel} SET ${k.map((x) => x + " = ?").join(", ")}, diubah = ${diubah} WHERE id = ?`).bind(...k.map((x) => d[x]), rowId), jejak(rowId)]);
     return { id: rowId };
   });
 }
@@ -210,6 +214,7 @@ export async function ruangAnakHapus(env, akun, kode, bagian, rowId) {
   const h = await wajib(env, akun, kode, RUANG_ANAK[bagian].hak);
   if (!h) return null;
   return jalan(async () => {
+    if (bagian === "sponsor" && !h.adm && (await env.DB.prepare("SELECT status FROM acara_sponsor WHERE id = ? AND ruang_id = ?").bind(rowId, h.r.id).first("status")) === "lunas") throw tolak("sponsor lunas: hanya admin yang menghapus");
     const r = await env.DB.prepare(`DELETE FROM acara_${bagian} WHERE id = ? AND ruang_id = ?`).bind(rowId, h.r.id).run();
     if (!r.meta.changes) return null;
     await jejakAdm(env, akun, "hapus", "acara_" + bagian, rowId, kode).run();

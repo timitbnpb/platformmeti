@@ -128,3 +128,20 @@ export function paketProvinsi(p, { capaian, emisi, kelistrikan, terpadu } = {}, 
   }
   return baris;
 }
+
+/* daftar /data: folder berisi banyak berkas sejenis jadi satu entri {folder, anggota}; pencarian tetap menampilkan berkasnya satu per satu */
+export const FOLDER_GABUNG = ["laporan", "rapor", "kabkota", "wilayah"];
+export function gabungFolder(berkas) {
+  const grup = new Map(), lain = [];
+  for (const b of berkas) {
+    const [f, ekor] = b.berkas.split("/");
+    if (!ekor || !FOLDER_GABUNG.includes(f)) lain.push(b);
+    else if (grup.has(f)) grup.get(f).push(b);
+    else grup.set(f, [b]);
+  }
+  return [...lain, ...[...grup].map(([folder, anggota]) => ({
+    folder, anggota, berkas: folder + "/", tema: anggota[0].tema,
+    baris: anggota.reduce((s, b) => s + (b.baris || 0), 0) || null, ukuran: anggota.reduce((s, b) => s + (b.ukuran || 0), 0),
+    dibangun: anggota.map((b) => b.dibangun).filter(Boolean).sort().at(-1) ?? null, halaman: [...new Set(anggota.flatMap((b) => b.halaman))].sort(),
+  }))];
+}

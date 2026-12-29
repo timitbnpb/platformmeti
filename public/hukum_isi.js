@@ -1,4 +1,4 @@
-/* Tab "Pustaka hukum" di /regulasi (dimuat malas). Empat subtab (hash): #hukum (cari), #hdokumen / #hd=<id>&s=<segmen>, #htanya, #hrelasi. Data dari /api/hukum/* dan /data/hukum/katalog.json. */
+/* Tab "Pustaka hukum" di /regulasi (dimuat malas). Empat subtab (hash): #hukum (cari), #hdokumen / #hd=<id>&s=<segmen>, #htanya, #hrelasi. Data dari /api/hukum/* dan /data/hukum_indeks.json (potong_data.mjs). */
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, judulHuruf, ikon, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml } from "/inti/umum.js";
 import { cariHtml, pilihHtml, exHtml, sumberHtml } from "/inti/komponen.js";
@@ -46,8 +46,8 @@ async function ambil(jalur, opsi) {
 }
 async function muatKatalog() {
   if (KAT) return KAT;
-  const r = await fetch("/data/hukum/katalog.json", { credentials: "same-origin" });
-  KAT = r.ok ? await r.json() : { dok: [], relasi: [], definisi: [] };
+  const r = await fetch("/data/hukum_indeks.json", { credentials: "same-origin" });
+  KAT = r.ok ? await r.json() : { dok: [], ubah: [] };
   KAT.byId = new Map(KAT.dok.map((d) => [d.id, d]));
   return KAT;
 }

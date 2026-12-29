@@ -2,12 +2,21 @@
 import { tagihanWaktu, faktorDaya, pjbl, desaBeban, tenagaKerja, sampaiLokasi } from "../inti/alat_rumus_buku.js";
 import { barisPatokan, hargaPatokan } from "../inti/alat_rumus.js";
 import { faktorF } from "../lelang_hitung.js";
+import { tautanModel } from "../inti/model_tautan.js";
 import { dari, prov, pvout, GSA } from "./lanjutan.js";
 
+/* id teknologi Perpres 112 ke id /investasi#model */
+const TEK_MODEL = { PLTS: "surya-utilitas", PLTA: "plta", PLTB: "bayu", PLTP: "panas-bumi", PLTM: "pltm", PLTBm: "biomassa", PLTBg: "biogas-pome" };
+const UU_HPP = { sumber: "UU 7/2021 HPP", tahun: "2021", url: "https://peraturan.bpk.go.id/Details/185162" };
 const PERMEN_TARIF = { judul: "Permen ESDM 7/2024", tahun: 2024, url: "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%207%20Tahun%202024.pdf" };
 /* tarif I-3 sama dengan B-3 di atas 200 kVA */
 const i3 = (D) => D["kembaran/deret"].tarif.golongan.find((g) => /^I-3/.test(g.kode));
 const asalPln = (D) => ({ sumber: "PLN, B-3, I-3", tahun: String(D["kembaran/deret"].tarif.berlaku.tahun), url: "https://www.pln.co.id/webapi/media/file/webkorp/asset/TARIFF-ADJUSTMENT-Okt-Des-2026.pdf" });
+/* tarif resmi per barang (alat_asumsi: PMK 26/2022, 131/2024, 51/2025); "lain" tetap kosong untuk diisi sendiri */
+const BM_BARANG = { modul: "bm_modul", inverter: "bm_inverter", baterai: "bm_baterai" };
+const tarifImpor = (D, barang) => ["bm", "ppn", "pph"].map((k) => (BM_BARANG[barang]
+  ? dari(D.alat_asumsi.asumsi, k, k === "bm" ? BM_BARANG[barang] : k + "_impor", "persen", { maks: 100, ikut: "barang" })
+  : { k, nilai: null, sat: "persen", maks: 100, ikut: "barang" }));
 const BEBAN = [["giling", 7.5, 6, 0], ["pompa", 3, 5, 0], ["dingin", 2, 8, 8]];
 /* hanya patokan dua tahap; excess power dan hibah tidak punya harga tahun ke-11 */
 const patokan = (D) => D.keuangan.baris.filter((b) => b.kelompok === "tarif" && b.teknologi && b.thn_11_dst != null);
@@ -76,15 +85,18 @@ export const ALAT_LANJUTAN3 = [
         { k: "opex", nilai: opex, sat: "usd_kw_tahun", ikut: "tek", asal: asal(s?.opex?.usd_kw_tahun || s?.opex?.persen_capex_per_tahun, "est") },
         { k: "kontrak", nilai: sd, sat: "tahun", min: 1, maks: sd ?? 100, ikut: "tek", asal: t && { sumber: t.dasar_hukum, tahun: "2022", url: t.sumber_url, tingkat: t.tingkat_bukti } }, dari(A, "porsi_utang", "porsi_utang", "persen", { maks: 100 }),
         dari(A, "bunga", "wacc", "persen"), dari(A, "tenor_utang", "tenor_utang", "tahun", { min: 1, maks: 100 }), dari(A, "kurs", "kurs", "rp_usd"),
+        { k: "degr", nilai: tek === "PLTS" ? D.plts_atap_hitung.asumsi.umum.degradasi_persen_per_tahun.nilai : 0, sat: "persen_tahun", maks: 100, ikut: "tek", asal: tek === "PLTS" ? { hipotesis: true, tahun: D.plts_atap_hitung.dibangun_pada.slice(0, 4) } : undefined },
+        { k: "pajak_badan", nilai: 22, sat: "persen", maks: 100, asal: UU_HPP },
       ];
     },
     hitung: (v, D) => {
       const b = barisPatokan(D.keuangan.baris, v.tek, v.varian, v.mw), h = hargaPatokan(b, faktorF(D.peluang, v.prov));
       if (!h) return null;
-      const r = pjbl({ mw: v.mw, fk: v.fk, awal: h.awal, lanjut: h.lanjut, capex: v.capex, opex: v.opex, kontrak: v.kontrak, utang: v.porsi_utang, bunga: v.bunga, tenor: v.tenor_utang, kurs: v.kurs });
+      const r = pjbl({ mw: v.mw, fk: v.fk, awal: h.awal, lanjut: h.lanjut, capex: v.capex, opex: v.opex, kontrak: v.kontrak, utang: v.porsi_utang, bunga: v.bunga, tenor: v.tenor_utang, kurs: v.kurs, degr: v.degr, pajak: v.pajak_badan });
       return r && {
         utama: ["irr", r.irr, "persen", 1],
-        rinci: [["dscr_min", r.dscr, "kali", 2], ["tahap1_sen", h.awal, "sen_kwh", 2], ["tahap2_sen", h.lanjut, "sen_kwh", 2], ["modal", r.modal, "rp"], ["pendapatan_awal", r.pendapatan, "rp_tahun"], ["pendapatan_lanjut", r.pendapatanLanjut, "rp_tahun"], ["om_tahun", r.om, "rp_tahun"], ["cicilan", r.cicilan, "rp_tahun"], ["npv", r.npv, "rp"]],
+        taut: TEK_MODEL[v.tek] ? [["model", tautanModel(TEK_MODEL[v.tek], r.v)]] : [],
+        rinci: [["irr_ekuitas", r.irrEkuitas, "persen", 1], ["dscr_min", r.dscr, "kali", 2], ["tahap1_sen", h.awal, "sen_kwh", 2], ["tahap2_sen", h.lanjut, "sen_kwh", 2], ["modal", r.modal, "rp"], ["pendapatan_awal", r.pendapatan, "rp_tahun"], ["pendapatan_lanjut", r.pendapatanLanjut, "rp_tahun"], ["om_tahun", r.om, "rp_tahun"], ["cicilan", r.cicilan, "rp_tahun"], ["npv", r.npv, "rp"]],
         catatan: [["patokan_batas"], ["pjbl_sederhana"]],
       };
     },
@@ -135,9 +147,10 @@ export const ALAT_LANJUTAN3 = [
   },
   {
     id: "D06", ikon: "kapal", untuk: "industri", data: ["alat_asumsi"], rumus: 3,
-    medan: (D) => [
+    medan: (D, v) => [
+      { k: "barang", nilai: "lain", opsi: ["lain", ...Object.keys(BM_BARANG)].map((x) => ({ v: x, k: "imp_" + x })) },
       { k: "harga_usd", nilai: 100000, sat: "usd" }, { k: "ongkos_usd", nilai: 8000, sat: "usd" }, dari(D.alat_asumsi.asumsi, "kurs", "kurs", "rp_usd"),
-      { k: "bm", nilai: null, sat: "persen", maks: 100 }, { k: "ppn", nilai: null, sat: "persen", maks: 100 }, { k: "pph", nilai: null, sat: "persen", maks: 100 },
+      ...tarifImpor(D, v?.barang),
       { k: "biaya_lokal", nilai: 0, sat: "rp" }, { k: "ukuran_kwp", nilai: 1000, sat: "kwp" },
     ],
     hitung: (v) => {
@@ -148,7 +161,7 @@ export const ALAT_LANJUTAN3 = [
         utama: ["sampai_lokasi", r.total, "rp"],
         rinci: [["cif", r.cif, "rp"], ["bea_masuk", r.bea, "rp"], ["nilai_impor", r.nilai, "rp"], ["ppn_impor", r.ppn, "rp"], ["pph_impor", r.pph, "rp"], ["biaya_lokal", r.lokal, "rp"], ["per_wp", r.perWp, "rp_wp", 0]],
         batang: { judul: "susunan_biaya", sat: "rp", baris: [["cif", r.cif], ["bea_masuk", r.bea], ["ppn_impor", r.ppn], ["pph_impor", r.pph], ["biaya_lokal", r.lokal]] },
-        catatan: [["impor_kredit"], ["impor_periksa"]],
+        catatan: [BM_BARANG[v.barang] && ["impor_tarif"], ["impor_kredit"], ["impor_periksa"]].filter(Boolean),
       };
     },
     sumber: () => [],

@@ -55,8 +55,12 @@ export function terapkanProyek(baris, koreksi) {
 /** Terapkan ke daftar terpadu: gabung dulu (asal dan id lama ikut ke baris yang dipertahankan), lalu isian. */
 export function terapkanTerpadu(baris, koreksi) {
   for (const k of koreksi) if (k.medan === 'tambah' && !baris.some((r) => r.id === k.id)) baris.push({ id: k.id, profil: false, ...k.nilai, status_sumber: { jenis: 'koreksi', tanggal: k.tanggal, url: k.sumber }, url: k.sumber });
+  // putusan berantai (A ke B, B ke C): A langsung dilebur ke sasaran akhir, apa pun urutan barisnya
+  const ke = new Map(koreksi.filter((k) => k.medan === 'gabung_ke').map((k) => [k.id, k.nilai]));
+  const ada = new Set(baris.map((r) => r.id));
+  const akhir = (id, lewat) => { let t = ke.get(id); for (lewat = new Set([id, t]); ada.has(ke.get(t)) && !lewat.has(ke.get(t)); lewat.add(t)) t = ke.get(t); return t; };
   for (const k of koreksi) if (k.medan === 'gabung_ke') {
-    const j = baris.findIndex((r) => r.id === k.id), a = baris.find((r) => r.id === k.nilai);
+    const t = akhir(k.id), j = baris.findIndex((r) => r.id === k.id), a = baris.find((r) => r.id === t);
     if (j < 0 || !a) continue;
     const [b] = baris.splice(j, 1);
     for (const m of ['prov', 'prov_kode', 'pemilik', 'mw', 'cod_rencana', 'cod_terbaru', 'cod_jenis', 'gem_id']) if (a[m] == null && b[m] != null) a[m] = b[m];

@@ -19,7 +19,7 @@ export const alat = {
     { id: "penjualan", tahap: "kebutuhan", jenis: "pilihan", pilihan: ["pln", "lokal"], ringkas: true, asal: contoh("pln") },
     { id: "tarif", tahap: "kebutuhan", jenis: "angka", satuan: "Rp/kWh", min: 200, maks: 10000, tampil: lokal, asal: (D, m) => {
       const b = D.data.peluang.baris.find((x) => x.kode === m.prov);
-      return { nilai: b?.bpp?.nilai_rp_kwh ?? D.asumsi("bpp_nasional").nilai, sumber: "peluang", bukti: "resmi" };
+      return { nilai: b?.bpp?.nilai_rp_kwh ?? D.asumsi("bpp_nasional").nilai, sumber: "peluang", bukti: "resmi", bpp: b?.bpp?.tahun_bpp ?? 2020 };
     } },
     { id: "porsi", tahap: "kebutuhan", jenis: "persen", min: 10, maks: 100, tampil: lokal, asal: contoh(70) },
     { id: "andalan", tahap: "rancangan", jenis: "persen", min: 20, maks: 95, asal: contoh(50) },

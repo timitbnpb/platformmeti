@@ -54,7 +54,7 @@ export function panelSponsor(panel) {
       K("nama", (r) => selHtml(r.nama, t("adm.spo.jumlah_manfaat", { n: angka(r.manfaat.length) })), { nilai: (r) => r.nama }),
       K("acara", (r) => esc(acaraNama(r.acara_id) || t("adm.spo.tanpa_acara")), { nilai: (r) => acaraNama(r.acara_id) }),
       K("harga", (r) => (r.harga_idr == null ? "-" : esc(rupiah(r.harga_idr))), { nilai: (r) => r.harga_idr, num: true }),
-      K("kuota", (r) => (r.kuota ? esc(angka(r.kuota)) : "-"), { num: true }), K("urutan", (r) => esc(angka(r.urutan)), { num: true }), kStatus("adm.spo.s.", STATUS), kAksi(),
+      K("kuota", (r) => (r.kuota ? `${esc(angka(r.sisa))} / ${esc(angka(r.kuota))}` : "-"), { num: true }), K("urutan", (r) => esc(angka(r.urutan)), { num: true }), kStatus("adm.spo.s.", STATUS), kAksi(),
     ],
     logo: () => [
       K("nama", (r) => selHtml(r.nama, [acaraNama(r.acara_id), r.tahun].filter(Boolean).join(", ")), { nilai: (r) => r.nama }),

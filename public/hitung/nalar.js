@@ -52,6 +52,10 @@ export function periksa(alat, m) {
   return tolak;
 }
 
+/** Isian yang sedang memakai BPP sebagai nilai bawaan (asal().bpp = tahun BPP): [{isian, tahun, nilai}]. Hasil wajib menyebut tahunnya. */
+export const pakaiBpp = (alat, m, info, ubahan = {}) =>
+  alat.isian.filter((i) => info[i.id]?.bpp && tampil(i, m) && ubahan[i.id] === undefined).map((i) => ({ isian: i.id, tahun: info[i.id].bpp, nilai: m[i.id] }));
+
 /** periksa lalu hitung; selalu mengembalikan objek ber-larik tolak. */
 export function jalankan(alat, m, D) {
   const tolak = periksa(alat, m);

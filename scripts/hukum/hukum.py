@@ -1009,6 +1009,7 @@ def urai():
     bersih_k = lambda o: ({k: bersih_k(v) for k, v in o.items()} if isinstance(o, dict) else [bersih_k(v) for v in o] if isinstance(o, list)
                           else re.sub("[\u00b7\u2022]", ",", re.sub("[\u2013\u2014]", "-", o)) if isinstance(o, str) else o)   # gerbang repo: tanpa em dash dan titik tengah di public/**
     json.dump(bersih_k(kat), open(KATALOG, "w"), ensure_ascii=False, separators=(",", ":"))
+    subprocess.run(["node", "scripts/pipa/potong_data.mjs"], cwd=AKAR, check=True)   # hukum_indeks.json untuk layar
     for lama in glob.glob(os.path.join(os.path.dirname(SEED), "seed*.sql")):
         os.remove(lama)
     berkas = tulis_seed(kat, segmen, int(time.time() * 1000))

@@ -65,6 +65,7 @@ export function balikModal(arus) {
  * p: mw, capexUsdKw, opexUsdKwThn, kurs, fk, degr, umur, tarif (Rp/kWh tahun 1), tarifTahun2 (Rp/kWh mulai tahun tarifGanti, atau null),
  *    tarifGanti (tahun ke-), eskTarif, eskOpex, porsiBayar (0..1: bagian energi yang dibayar/dihemat), sewaRpKwp (Rp/kWp/tahun, biaya),
  *    recRpMwh, karbonRpT (Rp/tCO2e), emisiTMwh, utang (0..1 dari capex total), bunga, tenor, pajak, libur, susut (tahun),
+ *    tjPorsi (0..1 capex per tahun, tax allowance: pengurang penghasilan neto), tjTahun,
  *    ppn, ppnPorsi (0..1), ppnDtp (bool), gantiTahun, gantiPersen (0..1 capex), diskonto.
  *    Pembiayaan campuran (F65-106, semua opsional, bawaan 0): hibah (0..1 capex, tidak dikembalikan), utangLunak (0..1 capex), bungaLunak, tenorLunak.
  *    utang + utangLunak + hibah wajib <= 1 (dijaga keParam); ekuitas = sisa. Arus proyek tidak berubah (sebelum pendanaan); hibah hanya mengurangi setoran ekuitas.
@@ -90,7 +91,8 @@ export function hitungModel(p) {
     const ganti = p.gantiTahun && y === Math.round(p.gantiTahun) ? capexDasar * (p.gantiPersen || 0) : 0;
     const opex = opexTetap + ganti, e = pendTarif + pendLain - opex;
     const dep = y <= susut ? capex / susut : 0, j = jadwal[y - 1];
-    ebitda.push(e); ebtU.push(e - dep); ebtL.push(e - dep - j.bunga);
+    const tj = y <= (p.tjTahun || 0) ? capex * (p.tjPorsi || 0) : 0;
+    ebitda.push(e); ebtU.push(e - dep - tj); ebtL.push(e - dep - j.bunga - tj);
     baris.push({ tahun: y, energi, tarif, pendapatan: pendTarif + pendLain, opex, ebitda: e, susut: dep, bunga: j.bunga, pokok: j.pokok, cicilan: j.cicilan, saldo: j.saldo });
   }
   const pjU = pajakTahunan(ebtU, p.pajak || 0, p.libur || 0), pjL = pajakTahunan(ebtL, p.pajak || 0, p.libur || 0);

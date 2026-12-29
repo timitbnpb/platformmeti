@@ -1,0 +1,34 @@
+/* Gaya modul /direktori "kampus": dimuat bersama modulnya (muatModul), disisipkan tepat sesudah direktori.css. */
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.ak-bh{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ak-bh h3{margin:0}
+.ak-bh{display:grid;gap:10px}
+.ak-bh-j{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ak-bh-j h3{margin:0}
+.ak-prgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 24px}
+@media (max-width:700px){
+.ak-prgrid{grid-template-columns:minmax(0,1fr)}
+}
+.ak-prb{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(40px,1fr) auto;align-items:center;gap:10px;padding:6px 6px;border-radius:10px;cursor:pointer}
+.ak-prb:hover,.ak-prb:focus-visible{background:var(--surface)}
+.ak-prb-n{font-size:var(--t-tombol);font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-prb-b{display:block;height:6px;border-radius:999px;background:var(--surface)}
+.ak-prb-b u{display:block;height:100%;border-radius:999px;background:var(--brand2)}
+.ak-prb b{font-size:var(--t-kecil);font-variant-numeric:tabular-nums;color:var(--ink)}
+.ak-dkepala .ak-kaksi .ak-ib:first-of-type{margin-left:auto}
+.ak-bh{display:flex;flex-wrap:wrap;gap:10px}
+.ak-kaksi a.ak-ptl-lok:hover{background:oklch(100% 0 0 / .22)}
+.ak-pk2-kk .ak-dk-atas{align-items:center}
+.ak-pk2-lbbesar b{font-size:var(--t-h2)}
+.ak-pk2-lbbesar img{padding:10px}
+.ak-pk2-kk .ak-bw{position:relative;display:inline-flex}
+.ak-pk2-kk .ak-bw .ak-bintang{position:absolute;right:-6px;top:-6px}
+.ak-pk2-kk .ak-metrik b{white-space:nowrap}
+.ak-pk2-kk .ak-ib[aria-pressed="true"]{background:var(--on-brand);color:var(--brand)}
+.ak-pk2-bars{gap:2px}
+.ak-pk2-br .ak-bt{background:transparent;height:14px;overflow:visible}
+.ak-pk2-br .ak-bt i{border-radius:3px 999px 999px 3px;background:linear-gradient(90deg,color-mix(in oklch,var(--w0) 62%,var(--card)),var(--w0))}
+.ak-pk2-br .ak-bl .ak-ikon{stroke:var(--w0)}
+.ak-pk2-bars:has(.ak-pk2-br:hover) .ak-pk2-br:not(:hover),.ak-pk2-bars:has(.ak-pk2-br:focus-visible) .ak-pk2-br:not(:focus-visible),.ak-pk2-bars:has(.ak-bsel) .ak-pk2-br:not(.ak-bsel){opacity:.5}
+.ak-pk2-tb{table-layout:fixed;width:100%}
+.ak-pk2-tb th,.ak-pk2-tb td{text-align:center;overflow-wrap:anywhere}

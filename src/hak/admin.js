@@ -55,6 +55,23 @@ export async function koreksiPutus(env, akun, id, aksi, catatan) {
     return { ubah: u.meta.changes };
   });
 }
+// Antrean pencocokan proyek: putusan peninjau langsung berstatus 'setuju' di koreksi_usul (kolom gabung_ke | beda), sekali per pasangan, dua arah.
+koreksiPutus.pasangan = async (env, akun, { a, b, aksi, sumber_url, catatan }) => {
+  gerbangAdm(akun, KURASI_HAK);
+  if (!["gabung_ke", "beda"].includes(aksi)) throw salah("aksi tidak dikenal");
+  if (!/^https:\/\//.test(sumber_url || "")) throw salah("sumber wajib");
+  return tanpaTabel(async () => {
+    const [u] = await env.DB.batch([
+      env.DB.prepare(`INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, sumber_url, status, diputus_pada, diputus_oleh)
+        SELECT 'proyek', ?1, ?2, ?3, ?4, ?5, 'setuju', ?6, ?7 WHERE NOT EXISTS (SELECT 1 FROM koreksi_usul WHERE entitas = 'proyek' AND status = 'setuju' AND kolom IN ('gabung_ke', 'beda')
+        AND ((entitas_id = ?1 AND nilai_usulan = ?3) OR (entitas_id = ?3 AND nilai_usulan = ?1)))`)
+        .bind(a, aksi, b, catatan || "Tinjauan antrean pencocokan proyek", sumber_url, kini(), akun.id),
+      env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tinjau', 'koreksi_usul', CAST(last_insert_rowid() AS TEXT), ? WHERE changes() > 0")
+        .bind(akun.id, akun.peran, JSON.stringify({ ringkas: "pasangan proyek " + aksi })),
+    ]);
+    return { ubah: u.meta.changes };
+  });
+};
 // Tiga bacaan koreksi menumpang pada koreksiDaftar: daftar ekspor admin di hak.js disebut satu per satu, jadi tidak ada ekspor baru.
 Object.assign(koreksiDaftar, {
   saya: (env, akun) => (gerbangMasuk(akun), tanpaTabel(async () => (await env.DB.prepare(`SELECT k.id, k.entitas, k.entitas_id, k.kolom, k.nilai_usulan, k.sumber_url, k.status, k.catatan_admin, k.dibuat_pada, k.diputus_pada, b.nama AS dokumen_nama

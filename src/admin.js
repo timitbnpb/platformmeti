@@ -124,6 +124,19 @@ export const rute = {
     return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik"); // tak ada / sudah diputus
   },
 
+  // Putusan antrean pencocokan proyek (proyek_terpadu.antrean_tinjau): gabung = `a` dilebur ke `b`, beda = bukan proyek yang sama. Sumber wajib (D5).
+  "POST /api/admin/pasangan-proyek": async (req, env, ctx, p) => {
+    const akun = perlu(p, KURASI);
+    const b = await bacaBody(req, 2048);
+    hanyaKunci(b, ["a", "b", "aksi", "sumber_url", "catatan"]);
+    if (!["gabung_ke", "beda"].includes(b.aksi) || b.a === b.b || ![b.a, b.b].every((x) => typeof x === "string" && RE_ID.test(x)) || (b.catatan != null && !str(b.catatan, 0, 500))) return gagal("masukan_salah", 422);
+    const catatan = b.catatan?.trim() || null;
+    if (catatan && adaDataPribadi(catatan)) return gagal("masukan_salah", 422);
+    const r = await hak.koreksiPutus.pasangan(env, akun, { a: b.a, b: b.b, aksi: b.aksi, sumber_url: bukti(b.sumber_url, true), catatan });
+    if (!r) return NONAKTIF();
+    return r.ubah ? json({ ok: true }, 201, PRIVAT) : gagal("konflik"); // pasangan ini sudah diputus
+  },
+
   "GET /api/admin/statistik": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);
     const r = await hak.statistikAdmin(env, akun, new URL(req.url).searchParams.get("hari") ?? 30);

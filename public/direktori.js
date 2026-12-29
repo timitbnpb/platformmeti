@@ -1860,7 +1860,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
      Menambah modul atau pintu: daftarkan di MODUL_PINTU + rintisannya; nama inti yang dipakai modul masuk konteks() (yang nilainya
      berubah pakai get/set, dibaca modul sebagai INTI.<nama>); view tab masuk MODUL_VIEW. Dijaga tests/muat-malas.test.mjs. */
   const MODUL_PINTU = {rinci: ["buka"], kampus: ["profilKampus", "bandingkanKp"], lembaga: ["bangunLembaga", "bangunPeta", "bangunDaftarLb", "bangunProyek", "gambarLb", "gambarPj", "subLb"], org: ["bukaLb", "bukaDrawer"], inovasi: ["bangunInovasi", "sheetIn"], sistem_data: ["bangunSd", "sheetSd"], tokoh: ["sheetTk"], pendanaan: ["bangunDana", "lembarSkema", "gambarPd"], pustaka: ["bangunPustaka", "bangunBerita", "sheetBk"], riset: ["bangunRiset", "bangunKej", "bangunPs", "bangunPakarRiset", "bangunHibahRiset", "bangunDatasetRiset", "sheetRiset", "sheetKej", "sheetPs"], proyek: ["bangunProyekBaru", "sheetProyek"], regulasi: ["bangunRegulasi", "sheetReg"], wilayah: ["bangunWilayah"], cari: ["jalankanCari", "bukaHasilCari"], cetak: ["cetakDp", "eksporDp", "cetakDpl", "cetakTabel"], terhubung: ["terhubungDi", "grupSheet"]};
-  const MODUL_CSS = new Set(["rinci","lembaga","org","inovasi","sistem_data","tokoh","pendanaan","pustaka","riset"]), modul = {}, modulJanji = {};
+  const MODUL_CSS = new Set(["cari","kampus","proyek","terhubung","rinci","lembaga","org","inovasi","sistem_data","tokoh","pendanaan","pustaka","riset"]), modul = {}, modulJanji = {};
   let konteksIsi = null;
   function konteks() {
     return konteksIsi ||= {

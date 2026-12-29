@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { mikrohidro, turbinAngin, cofiring, lahanPlts, lindungNilai, utangMaks, tkdnGabung, kebutuhanRec, emisiProduk, targetDaerah, offGrid, batasAtas, barisPatokan, hargaPatokan, lcoeCepat, konversi, biayaKendaraan, spklu, biogasTernak, biogasPome } from "../public/inti/alat_rumus.js";
 import { ALAT, KELOMPOK, nilaiMedan } from "../public/alat/registri.js";
+import { TAHUN_DATA } from "../public/hitung/rumus/bauran-daerah.js";
 
 const baca = (n) => JSON.parse(readFileSync(`public/data/${n}.json`, "utf8"));
 const dekat = (a, b, e = 0.01) => assert.ok(Math.abs(a - b) <= e, `${a} bukan ${b}`);
@@ -163,8 +164,32 @@ test("B22 sampai B24: REC, emisi produk, target daerah", () => {
   // listrik (100-50) x 1 = 50 t; solar 1000 liter x 0,0361 GJ x 74,1 / 1000 = 2,675 t; proses 7,325 -> 60 t / 10 t = 6
   dekat(emisiProduk({ produksi: 10, listrik: 100, bersih: 50, fe: 1, bahan: "solar", pakai: 1000, proses: 7.325 }).perTon, 6, 1e-3);
   // 1000 MW tetap; 20% = 200; kini 100; 10 tahun -> 10 MW/th
-  dekat(targetDaerah({ persen: 20, tahun: 2034, dasar: 2024, total: 1000, ebt: 100, tumbuh: 0 }).perTahun, 10);
+  // 900 GWh terjual, rugi 10% -> 1000 GWh dibangkitkan; 20% = 200; kini 10% = 100; tambahan 100 GWh, separuh surya (cf 20%) separuh air (cf 50%)
+  const td = targetDaerah({ persen: 20, tahun: 2034, dasar: 2024, beban: 900, ebtAwal: 10, tumbuh: 0, rugi: 10, porsi: { surya: 50, hidro: 50, bumi: 0 }, cf: { surya: 20, hidro: 50 } });
+  dekat(td.tambahMwh, 100000, 1e-6); dekat(td.tek[0].mw, 50000 / 1752, 1e-6); dekat(td.tek[1].mw, 50000 / 4380, 1e-6); dekat(td.perTahun, td.mw / 10, 1e-9);
+  const dasarTd = { persen: 20, tahun: 2034, dasar: 2024, beban: 900, ebtAwal: 10, tumbuh: 0, rugi: 10, porsi: { surya: 100 }, cf: { surya: 20 } };
+  assert.equal(targetDaerah({ ...dasarTd, porsi: { surya: 0 } }), null);
+  assert.equal(targetDaerah({ ...dasarTd, cf: { surya: 0 } }), null);
+  assert.equal(targetDaerah({ ...dasarTd, tahun: 2024 }), null);
+  const b24 = hitung("B24", { prov: "32" });
+  assert.ok(b24.rinci.some(([k]) => k.startsWith("mwh_")) && b24.rinci.some(([k]) => k.startsWith("mw_")) && angka(b24, "tambah_mwh") > 0);
+  assert.ok(hitung("B24", { prov: "32", cf_surya: "25" }).utama[1] !== b24.utama[1] || b24.rinci.every(([k]) => k !== "mw_surya"), "faktor kapasitas bisa diubah");
+  assert.match(b24.taut[0][1], /^\/hitung#bauran-daerah\?prov=32&target=/);
   const x = ALAT.find((a) => a.id === "B24"), D = data(x);
+  /* isian yang sama harus memberi hasil yang sama di /hitung#bauran-daerah, termasuk tahun dasar */
+  const bawa = Object.fromEntries(new URLSearchParams(b24.taut[0][1].split("?")[1]));
+  const dasarHitung = TAHUN_DATA, vb = nilaiMedan(x, D, { prov: "32" });
+  assert.equal(b24.rinci.find(([k]) => k === "dari_tahun")[1], String(dasarHitung));
+  const lama = (+bawa.ebt_awal / 100) * (+bawa.beban / (1 - bawa.rugi / 100));
+  const baru = (bawa.target / 100) * (+bawa.beban * (1 + bawa.tumbuh / 100) ** (bawa.tahun_akhir - dasarHitung) / (1 - bawa.rugi / 100)) - lama;
+  dekat(angka(b24, "tambah_mwh"), baru * 1000, 1e-3);
+  for (const k of ["surya", "bayu", "bio"]) assert.equal(+bawa["cf_" + k], vb["cf_" + k], k);
+  for (const k of ["gwh_jual", "ebt_listrik"]) {
+    const m = x.medan(D, vb).find((m) => m.k === k);
+    assert.deepEqual([m.asal.tahun, m.asal.url], [String(D.statistik_pln.tahun), D.statistik_pln.url], k);
+  }
+  const catat = (isian) => hitung("B24", { prov: "32", ...isian }).catatan.some(([k]) => k === "target_cf");
+  assert.ok(!catat({}) && catat({ cf_hidro: "40" }) && !catat({ cf_surya: "25" }));
   const tanpa = D.rued.baris.find((b) => b.realisasi && !b.target);
   assert.equal(nilaiMedan(x, D, { prov: tanpa.kode }).porsi_target, null);
   assert.equal(hitung("B24", { prov: tanpa.kode }), null);

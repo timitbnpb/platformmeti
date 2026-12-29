@@ -47,7 +47,7 @@ export async function tagihanDaftar(env, akun, { tahun = null, status = null } =
   gerbangAdm(akun);
   return tanpaTabel(async () => {
     const [t, g] = await env.DB.batch([
-      env.DB.prepare(`SELECT ${KOLOM_TAGIHAN}, (SELECT nama FROM anggota_basis b WHERE b.id = iuran_tagihan.anggota_id) AS nama FROM iuran_tagihan WHERE (?1 IS NULL OR tahun = ?1) AND (?2 IS NULL OR status = ?2) ORDER BY id DESC LIMIT 5000`).bind(tahun, status),
+      env.DB.prepare(`SELECT ${KOLOM_TAGIHAN}, (SELECT nama FROM anggota_basis b WHERE b.id = iuran_tagihan.anggota_id) AS nama, ${buktiMenungguSql("iuran_tagihan")} AS bukti_menunggu FROM iuran_tagihan WHERE (?1 IS NULL OR tahun = ?1) AND (?2 IS NULL OR status = ?2) ORDER BY id DESC LIMIT 5000`).bind(tahun, status),
       env.DB.prepare("SELECT anggota_id, tahun, ke, tanggal, cara FROM iuran_teguran WHERE (?1 IS NULL OR tahun = ?1) LIMIT 10000").bind(tahun),
     ]);
     return { baris: t.results, teguran: g.results };
@@ -120,9 +120,11 @@ export async function teguranCatat(env, akun, d) {
   gerbangAdm(akun);
   return tanpaTabel(async () => {
     const b = await env.DB.prepare(`SELECT (SELECT json_extract(iuran, '$."' || ?2 || '"') FROM anggota_basis WHERE id = ?1) AS bayar, (SELECT 1 FROM anggota_basis WHERE id = ?1) AS ada,
-      (SELECT status FROM iuran_tagihan WHERE anggota_id = ?1 AND tahun = ?2) AS tagihan, (SELECT MAX(ke) FROM iuran_teguran WHERE anggota_id = ?1 AND tahun = ?2) AS ke`).bind(d.anggota_id, d.tahun).first();
+      (SELECT status FROM iuran_tagihan WHERE anggota_id = ?1 AND tahun = ?2) AS tagihan, (SELECT MAX(ke) FROM iuran_teguran WHERE anggota_id = ?1 AND tahun = ?2) AS ke,
+      (SELECT 1 FROM (SELECT id AS anggota_id, akun_id FROM anggota_basis WHERE id = ?1) a WHERE ${buktiMenungguSql("a")}) AS bukti`).bind(d.anggota_id, d.tahun).first();
     if (!b.ada) throw mk("tidak_ditemukan", 404, "anggota tidak ada");
     if (b.bayar === "1" || ["lunas", "dibatalkan"].includes(b.tagihan)) throw mk("konflik", 409, "iuran tahun itu sudah lunas atau dibatalkan");
+    if (b.bukti) throw mk("konflik", 409, "bukti perpanjangan anggota ini belum diputus");
     const ke = (b.ke ?? 0) + 1;
     if (ke > 2) throw mk("konflik", 409, "sudah dua teguran");
     try {

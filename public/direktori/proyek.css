@@ -1,0 +1,4 @@
+/* Gaya modul /direktori "proyek": dimuat bersama modulnya (muatModul), disisipkan tepat sesudah direktori.css. */
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.ak-ptn{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);z-index:5;margin:0;padding:3px 10px;border-radius:var(--r-pil);background:var(--card);color:var(--ink);font-size:var(--t-kecil);box-shadow:var(--shadow);pointer-events:none}
+.ak-ptn{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);z-index:5;margin:0;padding:3px 10px;border-radius:var(--r-pil);background:var(--card);color:var(--ink);font-size:var(--t-kecil);box-shadow:var(--shadow);pointer-events:none}

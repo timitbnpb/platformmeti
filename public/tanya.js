@@ -8,7 +8,7 @@ import { saatBahasa } from "/analisis.js";
 import { kartuJawab, tanyaKirim, tanyaMuat, tanyaRusak } from "/inti/tanya_kartu.js";
 
 const $ = (id) => document.getElementById(id), KUNCI = "jm.tanya.riwayat", MAKS = 20;
-// Contoh per jenis pertanyaan (saling lepas). Teksnya di kamus, sama di tiap bahasa karena data dan alatnya berbahasa Indonesia.
+// Contoh per jenis pertanyaan (saling lepas), diterjemahkan di kamus; server memahami padanannya (src/tanya_bahasa.js).
 const CONTOH = [
   ["tny.k.nasional", ["tny.q.nasional1", "tny.q.nasional2", "tny.q.nasional3"]],
   ["tny.k.provinsi", ["tny.q.provinsi1", "tny.q.provinsi2", "tny.q.provinsi3"]],

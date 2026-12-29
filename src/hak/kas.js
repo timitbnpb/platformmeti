@@ -8,12 +8,16 @@ export const KAS_KATEGORI = ["iuran", "acara", "donasi", "hibah", "operasional",
 const PER = 20;
 const wib = (kol) => `date(${kol}, 'unixepoch', '+7 hours')`;
 const BUKTI_DAFTAR = `p.bayar = 'lunas' AND EXISTS (SELECT 1 FROM pendaftaran_bukti b WHERE b.pendaftaran_id = p.id AND b.status = 'diterima') AND NOT EXISTS (SELECT 1 FROM pembayaran_online o WHERE o.pendaftaran_id = p.id AND o.status = 'lunas')`;
-const SISTEM = `SELECT NULL AS id, ${wib("COALESCE(diputus_pada, dibuat)")} AS tanggal, 'masuk' AS arah, 'iuran' AS kategori, gross AS jumlah, NULL AS uraian, 0 AS ada_bukti, NULL AS balik_dari, NULL AS alasan, 0 AS dibalik, 'iuran' AS sumber, id AS urut FROM iuran_bayar WHERE status = 'lunas'
+const SISTEM_DASAR = `SELECT NULL AS id, ${wib("COALESCE(diputus_pada, dibuat)")} AS tanggal, 'masuk' AS arah, 'iuran' AS kategori, gross AS jumlah, NULL AS uraian, 0 AS ada_bukti, NULL AS balik_dari, NULL AS alasan, 0 AS dibalik, 'iuran' AS sumber, id AS urut FROM iuran_bayar WHERE status = 'lunas'
   UNION ALL SELECT NULL, ${wib("COALESCE(diubah, dibuat)")}, 'masuk', 'iuran', gross, NULL, 0, NULL, NULL, 0, 'daftar', rowid FROM pembayaran_online WHERE status = 'lunas'
   UNION ALL SELECT NULL, ${wib("COALESCE((SELECT MIN(b.diputus_pada) FROM pendaftaran_bukti b WHERE b.pendaftaran_id = p.id AND b.status = 'diterima'), p.diputus_pada, p.dibuat)")}, 'masuk', 'iuran', p.iuran, NULL, 0, NULL, NULL, 0, 'daftar_bukti', p.id FROM pendaftaran p
     WHERE p.iuran > 0 AND ${BUKTI_DAFTAR}
   UNION ALL SELECT NULL, COALESCE(t.dibayar_pada, ${wib("t.dibuat")}), 'masuk', 'iuran', t.nominal, t.nomor, 0, NULL, NULL, 0, 'tagihan', t.id FROM iuran_tagihan t WHERE t.status = 'lunas' AND (t.bayar_id = 0 OR (t.bayar_id IS NULL AND ${sudahBayarSql("t")} IS NULL))
   UNION ALL SELECT NULL, ${wib("COALESCE(diputus_pada, dibuat)")}, 'masuk', 'acara', jumlah, NULL, 0, NULL, NULL, 0, 'acara', id FROM acara_bayar WHERE status = 'setuju'`;
+// Sponsor acara yang lunas (REKOMENDASI-150 nomor 122). Disarangkan karena D1 membatasi 5 suku.
+// ponytail: tanggal = perubahan status terakhir baris sponsor (ruang_acara.js menjaganya); bila perlu tanggal bayar tetap, butuh kolom baru (migrasi).
+const SISTEM = `SELECT * FROM (${SISTEM_DASAR}) UNION ALL SELECT NULL, COALESCE(${wib("s.diubah")}, ${wib("(SELECT MIN(j.kapan) FROM jejak j WHERE j.tabel = 'acara_sponsor' AND j.baris_id = CAST(s.id AS TEXT))")}, substr(r.mulai, 1, 10)), 'masuk', 'acara', s.nilai_idr, s.nama || ' (' || r.kode || ')', 0, NULL, NULL, 0, 'sponsor', s.id
+  FROM acara_sponsor s JOIN acara_ruang r ON r.id = s.ruang_id WHERE s.status = 'lunas' AND s.nilai_idr > 0`;
 // Catatan pengurus yang mungkin menyalin penerimaan situs: kategori dan jumlah sama, tanggal berselisih paling banyak 7 hari. Hanya peringatan.
 const GANDA = `SELECT k.id FROM kas k WHERE k.arah = 'masuk' AND k.balik_dari IS NULL AND k.kategori IN ('iuran','acara') AND NOT EXISTS (SELECT 1 FROM kas b WHERE b.balik_dari = k.id)
   AND EXISTS (SELECT 1 FROM (${SISTEM}) s WHERE s.kategori = k.kategori AND s.jumlah = k.jumlah AND abs(julianday(s.tanggal) - julianday(k.tanggal)) <= 7) ORDER BY k.id DESC LIMIT 1000`;

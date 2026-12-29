@@ -96,7 +96,7 @@ export const RINCI = {
   if_ppn_panas_bumi_pp49: {
     besaran: bi('PPN tidak dipungut atas impor barang untuk kegiatan panas bumi pemanfaatan tidak langsung.', 'VAT not collected on imports of goods for indirect-use geothermal activities.'),
     ambang: bi('Barang dipakai kontraktor kontrak kerja sama, dari survei pendahuluan sampai pemanfaatan.', 'Goods used by cooperation-contract contractors, from preliminary survey to utilisation.'),
-    pasal: 'Pasal 25 ayat (1) huruf h',
+    pasal: 'Pasal 28 ayat (3) huruf h',
   },
   if_ppn_dtp_kbl_12_2025: {
     besaran: bi('PPN ditanggung pemerintah 10% dari harga jual (mobil listrik dan bus, TKDN paling rendah 40%) atau 5% (bus TKDN 20% sampai di bawah 40%).', 'Government-borne VAT of 10% of the sale price (electric cars and buses with at least 40% local content) or 5% (buses with 20% to below 40%).'),

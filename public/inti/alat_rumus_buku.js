@@ -1,6 +1,6 @@
 /* Rumus murni alat D01 sampai D06: tanpa DOM, diuji dengan hitungan tangan di tests/alat-buku.test.mjs.
    Masukan kosong, negatif, atau tak masuk akal menghasilkan null, tidak pernah 0 karangan. Persen ditulis 0 sampai 100. */
-import { irr, anuitas, npv } from "./model_keuangan_rumus.js";
+import { hitungModel } from "./model_keuangan_rumus.js";
 import { UMUR_MAKS } from "./alat_rumus.js";
 
 const ada = (...x) => x.every((v) => typeof v === "number" && Number.isFinite(v) && v >= 0);
@@ -37,17 +37,16 @@ export function tagihanWaktu({ wbp, lwbp, k, tarif, kvarh, tarifKvarh, plts }) {
   return { tanpa, dengan, hemat: tanpa.total - dengan.total, pltsLebih: Math.max(0, plts - lwbp) };
 }
 
-/** PJBL: harga dua tahap (tahun 1 sampai 10, lalu tahun 11 dst). Arus proyek sebelum pajak, tanpa degradasi dan eskalasi. Harga sen USD/kWh. */
-export function pjbl({ mw, fk, awal, lanjut, capex, opex, kontrak, utang, bunga, tenor, kurs }) {
-  if (!lebih0(mw, fk, awal, lanjut, capex, kurs) || !ada(opex, bunga) || !persen(fk, utang) || !lebih0(kontrak, tenor) || kontrak > UMUR_MAKS || tenor > kontrak) return null;
+/** PJBL: harga dua tahap (tahun 1 sampai 10, lalu tahun 11 dst) dalam sen USD/kWh, dihitung oleh model keuangan (/investasi#model) yang sama,
+    termasuk penurunan produksi dan pajak badan. v = isian model (satuan antarmuka) untuk tautan; NPV didiskonto memakai bunga. */
+export function pjbl({ mw, fk, awal, lanjut, capex, opex, kontrak, utang, bunga, tenor, kurs, degr = 0, pajak = 0 }) {
+  if (!lebih0(mw, fk, awal, lanjut, capex, kurs) || !ada(opex, bunga) || !persen(fk, utang, degr, pajak) || !lebih0(kontrak, tenor) || kontrak > UMUR_MAKS || tenor > kontrak) return null;
   const n = Math.round(kontrak), m = Math.round(tenor);
   if (!n || !m) return null;
-  const kwh = mw * 1000 * 8760 * (fk / 100), modal = mw * 1000 * capex * kurs, om = mw * 1000 * opex * kurs;
-  const bersih = (t) => kwh * ((t <= 10 ? awal : lanjut) / 100) * kurs - om;
-  const arus = [-modal, ...Array.from({ length: n }, (_, i) => bersih(i + 1))];
-  const pinjaman = modal * (utang / 100), cicilan = anuitas(pinjaman, bunga / 100, m), i = irr(arus);
-  const dscr = cicilan > 0 ? Math.min(...arus.slice(1, m + 1).map((x) => x / cicilan)) : null;
-  return { modal, kwh, om, pendapatan: bersih(1) + om, pendapatanLanjut: bersih(11) + om, cicilan: cicilan || null, dscr, irr: i == null ? null : i * 100, npv: npv(bunga / 100, arus) };
+  const v = { mw, capexUsdKw: capex, opexUsdKwThn: opex, kurs, fk, degr, umur: n, susut: n, tarif: (awal / 100) * kurs, tarifTahun2: (lanjut / 100) * kurs, tarifGanti: 11, porsiBayar: 100, utang, bunga, tenor: m, pajak, diskonto: bunga };
+  const { baris, ringkas: r } = hitungModel({ ...v, fk: fk / 100, degr: degr / 100, porsiBayar: 1, utang: utang / 100, bunga: bunga / 100, pajak: pajak / 100, diskonto: bunga / 100 });
+  const persen100 = (x) => (x == null ? null : x * 100);
+  return { v, modal: r.capex, kwh: r.energiTahun1, om: mw * 1000 * opex * kurs, pendapatan: baris[1].pendapatan, pendapatanLanjut: baris[11]?.pendapatan ?? 0, cicilan: baris[1].cicilan || null, dscr: r.dscrMin, irr: persen100(r.irrProyek), irrEkuitas: persen100(r.irrEkuitas), npv: r.npvProyek };
 }
 
 /** PLTS dan baterai desa dari beban produktif. beban: { kw, siang, malam } jam per hari. pvout kWh/kWp/tahun; sisanya persen. */

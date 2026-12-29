@@ -144,13 +144,14 @@ export const KOREKSI_LOKASI = {
 /** Profil dan peta /proyek memakai titik yang sama dengan daftar terpadu: titik yang ditolak atau dikoreksi disalin ke proyek.json,
     titik sumbernya disimpan di lokasi.titik_asli supaya bangun ulang tetap membaca masukan yang sama. Mengembalikan jumlah baris berubah. */
 export function samakanTitik(baris, d, koreksi = []) {
-  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI), ...koreksi.filter((k) => k.medan === 'lokasi').map((k) => k.id)]);
+  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI), ...koreksi.filter((k) => k.medan === 'lokasi').map((k) => k.id), ...d.baris.filter((r) => r.titik_cocok).map((r) => r.id)]);
   let n = 0;
   for (const p of baris) {
     const r = ubah.has(p.id) && per.get(p.id), L = p.lokasi;
     if (!r || !L || r.lat == null || (L.lat === r.lat && L.lng === r.lng && L.presisi === r.presisi)) continue;
     L.titik_asli ??= { lat: L.lat, lng: L.lng, presisi: L.presisi };
     Object.assign(L, { lat: r.lat, lng: r.lng, presisi: r.presisi }); n++;
+    if (r.titik_cocok) L.sumber_lokasi = { jenis: r.titik_cocok.sumber, url: r.titik_cocok.url, catatan: `dicocokkan dari ${r.titik_cocok.cara}; keyakinan ${r.titik_cocok.keyakinan}` };
   }
   return n;
 }
@@ -164,8 +165,34 @@ function leburKembar(a, b) {
   a.id_kembar = [...(a.id_kembar || []), b.id, ...(b.id_kembar || [])];
 }
 
+/* Titik perkiraan dinaikkan ke titik tepat hanya bila OSM atau GEM mencatat pembangkit yang sama: nama sama (tanpa kata jenis pembangkit
+   dan isi kurung), jenis sama, titik di provinsinya, kapasitas beda <= 20% (keduanya terisi), dan semua calon setitik (< 1 km).
+   Titik yang sudah tepat tidak disentuh. */
+const TEK_TITIK = { hydro: 'hidro', solar: 'surya', wind: 'bayu', geothermal: 'panas-bumi', biomass: 'bioenergi' };
+const kunciTitik = (n) => [...new Set(kunciKembar(String(n || '').replace(/\([^)]*\)/g, ' ')).split(' ').filter((x) => !['terapung', 'floating', 'pv', 'pltmg', 'pembangkit', 'listrik', 'tenaga', 'air', 'surya', 'bayu', 'panas', 'bumi', 'desa', 'pt'].includes(x)))].join(' ');
+export function cocokkanTitik(baris, { osm = [], gem = [] }, batas) {
+  const calon = new Map();
+  const catat = (sumber, id, nama, tek, mw, lat, lng, url) => { const k = kunciTitik(nama); if (k && tek && mw && lat != null && lng != null) (calon.get(`${tek}|${k}`) || calon.set(`${tek}|${k}`, []).get(`${tek}|${k}`)).push({ sumber, id, nama, mw, lat, lng, url }); };
+  for (const o of osm) catat('osm', o.osm_id, o.nama, TEK_TITIK[o.sumber], o.kapasitas_mw, o.lat, o.lng, `https://www.openstreetmap.org/${o.osm_id}`);
+  for (const g of gem) if (g.akurasi === 'exact') catat('gem', g.id, g.nama, GEM_TEK[g.tracker], g.kapasitas_mw, g.lat, g.lon, g.url_wiki);
+  let n = 0;
+  for (const r of baris) {
+    if (r.presisi === 'titik_persis' || r.ragu || !r.mw || !batas?.has(r.prov_kode)) continue;
+    const beda = (c) => Math.abs(c.mw - r.mw) / Math.max(c.mw, r.mw);
+    const kena = [...new Set([r.nama, r.nama_sumber].map(kunciTitik))].flatMap((k) => calon.get(`${r.tek}|${k}`) || [])
+      .filter((c) => beda(c) <= 0.2 && jarakKeWilayah([c.lng, c.lat], batas.get(r.prov_kode)) <= BATAS_LUAR_KM)
+      .sort((a, b) => beda(a) - beda(b));
+    const c = kena[0];
+    if (!c || kena.some((x) => jarakKm(c, x) >= 1)) continue;
+    Object.assign(r, { lat: c.lat, lng: c.lng, presisi: 'titik_persis', titik_cocok: { sumber: c.sumber, id: c.id, nama: c.nama, url: c.url, cara: 'nama, jenis, kapasitas, provinsi', keyakinan: beda(c) <= 0.05 ? 'tinggi' : 'sedang' } });
+    for (const k of ['lat', 'lng', 'presisi']) delete r.sumber_isian?.[k];
+    n++;
+  }
+  return n;
+}
+
 /** masukan: {proyek, ruptl, gem, peristiwa, organisasi}; kembalikan objek keluaran. */
-export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [], pelengkap = [], alias = {} }, tanggal) {
+export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [], pelengkap = [], alias = {}, osm = { baris: [] } }, tanggal) {
   const tahunData = Number(String(tanggal).slice(0, 4));
   const io = indeksOrganisasi(organisasi, alias);
   const rilis = Object.fromEntries((gem.sumber || []).map((s) => [s.tracker, s.rilis]));
@@ -179,6 +206,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
 
   const lama = new Map((sebelum?.baris || []).map((r) => [r.id, r]));
   const baris = []; const antrean = []; let tolak = 0;
+  const diputusBeda = (a, b) => koreksi.some((k) => k.medan === 'beda' && ((k.id === a && k.nilai === b) || (k.id === b && k.nilai === a)));
   // ---- 1. baris dasar: proyek.json bertipe pembangkit/penyimpanan (pembiayaan multilateral tanpa teknologi dikeluarkan)
   for (const p of proyek.baris) {
     if (!p.teknologi || p.asal === 'worldbank') { tolak++; continue; }   // program pinjaman multilateral bukan proyek berkapasitas
@@ -273,7 +301,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
       }
       continue;
     }
-    if (terbaik && (t.ragu_dengan || nilai >= AMBANG_RAGU)) {   // tidak digabung: tinjau manusia
+    if (terbaik && (t.ragu_dengan || nilai >= AMBANG_RAGU) && !diputusBeda(t.id, terbaik.id)) {   // tidak digabung: tinjau manusia
       antrean.push({ a: t.id, a_nama: t.nama, b: terbaik.id, b_nama: terbaik.nama, skor: nilai, alasan: t.ragu_dengan ? 'ragu-pipeline-gem' : 'skor-menengah' });
       t.ragu = true;
     }
@@ -297,7 +325,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
   const dasar = baris.filter((r) => !r.ragu);
   for (let i = 0; i < dasar.length; i++) for (let j = i + 1; j < dasar.length; j++) {
     const s = skor(dasar[i], dasar[j]);
-    if (s >= AMBANG_RAGU && !antrean.some((q) => (q.a === dasar[i].id && q.b === dasar[j].id) || (q.a === dasar[j].id && q.b === dasar[i].id))) antrean.push({ a: dasar[i].id, a_nama: dasar[i].nama, b: dasar[j].id, b_nama: dasar[j].nama, skor: s, alasan: 'kemiripan-dalam-data' });
+    if (s >= AMBANG_RAGU && !diputusBeda(dasar[i].id, dasar[j].id) && !antrean.some((q) => (q.a === dasar[i].id && q.b === dasar[j].id) || (q.a === dasar[j].id && q.b === dasar[i].id))) antrean.push({ a: dasar[i].id, a_nama: dasar[i].nama, b: dasar[j].id, b_nama: dasar[j].nama, skor: s, alasan: 'kemiripan-dalam-data' });
   }
 
   // perusahaannya belum tercatat, tetapi RUPTL menyebut siapa yang membangun: PLN atau pengembang swasta (IPP)
@@ -309,6 +337,8 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     if (j) r.pemilik_jenis = j;
   }
 
+  // titik tepat dari OSM/GEM untuk baris yang baru punya titik perkiraan
+  cocokkanTitik(baris, { osm: osm.baris, gem: gem.baris }, batas);
   // titik yang jatuh jauh di luar provinsinya dikosongkan supaya jatuh ke pusat provinsi, dan dicatat untuk ditinjau
   const titikDitolak = [];
   for (const r of baris) Object.assign(r, KOREKSI_LOKASI[r.id]);
@@ -340,10 +370,10 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
       ambang_gabung: AMBANG_GABUNG, ambang_ragu: AMBANG_RAGU,
       aturan_status: 'berita terbit setelah rilis GEM > GEM > RUPTL atau proyek.json',
       aturan_telat: 'aktual - rencana bila beroperasi; perkiraan GEM - rencana bila belum; tahun data - rencana bila jadwal lewat tanpa kabar',
-      sumber: ['RUPTL PLN 2025-2034 (COD skenario RE Base)', `Global Energy Monitor trackers (${LISENSI_GEM})`, 'proyek.json METI (Wikipedia, Wikidata, berita)', 'proyek_peristiwa.json (judul berita)'],
+      sumber: ['RUPTL PLN 2025-2034 (COD skenario RE Base)', `Global Energy Monitor trackers (${LISENSI_GEM})`, 'proyek.json METI (Wikipedia, Wikidata, berita)', 'proyek_peristiwa.json (judul berita)', 'OpenStreetMap, (c) kontributor OSM, ODbL 1.0 (titik lokasi yang dicocokkan)'],
     },
     ringkasan: { per_tek: perTek, per_status: perStatus },
-    antrean_tinjau: antrean,
+    antrean_tinjau: antrean.filter((q) => !koreksi.some((k) => k.medan === 'gabung_ke' && (k.id === q.a || k.id === q.b))),
     titik_ditolak: titikDitolak,
     baris,
   };
@@ -390,7 +420,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + new Date().toISOString().slice(0, 10)).slice(10);
   const P = J('public/data/proyek.json'), koreksi = bacaKoreksi();
   terapkanProyek(P.baris, koreksi);
-  const d = bangun({ proyek: P, koreksi, alias: J('data/pemilik_alias.json'), pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
+  const d = bangun({ proyek: P, koreksi, alias: J('data/pemilik_alias.json'), pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), osm: J('public/data/pembangkit_osm.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
   for (const p of bacaPelengkap('proyek_terpadu.json')) pasang(d, p); // nama pemilik bersumber menang atas nama baku; pembangun hilir membaca hasil yang sudah terisi
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
   samakanTitik(P.baris, d, koreksi);

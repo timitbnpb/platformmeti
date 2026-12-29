@@ -13,7 +13,7 @@ import { hipPil } from "/inti/bukti.js";
 import { unduhBlob, unduhPng, kabar } from "/inti/aksi_ex.js";
 import { batang, garis, kolom } from "/grafik.js";
 import { arus, tumpuk, donat, airTerjun } from "/hitung/grafik.js";
-import { TAHAP, ANGKA, buatD, nilaiAwal, jalankan, kepekaan, batasLayak, keAlamat, dariAlamat, gabungProyek } from "/hitung/nalar.js";
+import { TAHAP, ANGKA, buatD, nilaiAwal, jalankan, kepekaan, batasLayak, keAlamat, dariAlamat, gabungProyek, pakaiBpp } from "/hitung/nalar.js";
 
 export const ambilJson = async (u) => { const r = await fetch(u, { credentials: "same-origin" }); if (!r.ok) throw new Error(u); return r.json(); };
 const cadang = (p, kosong) => p.catch(() => kosong);
@@ -117,7 +117,10 @@ ${kontrolHtml(i)}<p class="jm-bantu" id="h-${esc(i.id)}-bantu"><span data-baca><
   const kotakHtml = (judulKunci, isiHtml, idx) => (isiHtml ? exHtml({ id: idx, judulHtml: esc(tt(judulKunci)), isiHtml, tingkat: "h3" }) : "");
   const tolakHtml = () => (h.tolak.length ? `<div class="jm-galat" role="alert">${ikon("peringatan", 24)}<ul>${h.tolak.map((t) => `<li>${esc(tt("isian." + t.isian))}: ${esc(tt(t.kunci, t.param))}</li>`).join("")}</ul></div>` : "");
   const utamaHtml = (besar) => `<dl class="hit-utama">${(h.utama || []).slice(0, besar).map((u) => `<div><dt>${esc(tt("hasil." + u.id))}</dt><dd>${esc(nilaiTeks(u.nilai, u.satuan, u.desimal))}</dd></div>`).join("")}</dl>`;
-  const ingatHtml = () => (h.peringatan?.length ? `<ul class="hit-ingat">${h.peringatan.map((p) => `<li>${ikon("peringatan", 16)}<span>${esc(tt(p.kunci, p.nilai))}</span></li>`).join("")}</ul>` : "");
+  const ingatHtml = () => {
+    const teks = [...pakaiBpp(alat, m, info, ubahan).map((b) => tt("ingat.bpp", { isian: tt("isian." + b.isian), tahun: String(b.tahun), nilai: angka(b.nilai, { desimal: 1 }) })), ...(h.peringatan ?? []).map((p) => tt(p.kunci, p.nilai))];
+    return teks.length ? `<ul class="hit-ingat">${teks.map((x) => `<li>${ikon("peringatan", 16)}<span>${esc(x)}</span></li>`).join("")}</ul>` : "";
+  };
 
   const grafikHtml = (g) => {
     // kolom dan garis menulis angkanya sendiri: rupiah diringkas ke juta/miliar/triliun supaya terbaca
@@ -178,7 +181,8 @@ ${kontrolHtml(i)}<p class="jm-bantu" id="h-${esc(i.id)}-bantu"><span data-baca><
   };
   const hasilHtml = () => `${tolakHtml()}${h.tolak.length ? "" : `<div id="hit-cetak">${exHtml({ id: "hit-ringkas", judulHtml: esc(tt("kotak.hasil")), tingkat: "h3", isiHtml: utamaHtml(5) + ukuranHtml() + ingatHtml() })}
 ${arusHtml()}${(h.grafik || []).map((g, i) => exHtml({ id: "hit-g" + i, judulHtml: esc(tt("grafik." + g.id)), tingkat: "h3", isiHtml: grafikHtml(g) })).join("")}<div id="hit-peka-wadah">${pekaHtml()}</div></div>
-<div class="hit-aksi">${["bagi", "cetak", "csv", "png", "simpan", "ulang"].map((a) => `<button type="button" class="jm-tbl" data-hit="${esc(a)}">${esc(tt("aksi." + a))}</button>`).join("")}</div>`}<p class="jm-bantu">${esc(tt("perkiraan"))}</p>`;
+<div id="hit-skn"></div>
+<div class="hit-aksi">${["bagi", "cetak", "csv", "png", "simpan", "skenario", "ulang"].map((a) => `<button type="button" class="jm-tbl" data-hit="${esc(a)}">${esc(tt("aksi." + a))}</button>`).join("")}</div>`}<p class="jm-bantu">${esc(tt("perkiraan"))}</p>`;
 
   /* ---------- tahap 7: izin, pemasok, pendana dari data repo ---------- */
   let dataLangkah = null;
@@ -258,6 +262,7 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
     el.innerHTML = tahap === "rancangan" ? tolakHtml() + (h.tolak.length ? "" : rancanganHtml()) : tahap === "biaya" ? tolakHtml() + (h.tolak.length ? "" : biayaHtml()) : tahap === "hasil" ? hasilHtml() : tahap === "langkah" ? langkahHtml() : "";
     if (tahap === "rancangan" && !h.tolak.length) alat.gambar?.(el.querySelector("#hit-gambar"), h, m, tt);
     if (tahap === "langkah" && !dataLangkah) muatLangkah();
+    if (tahap === "hasil" && !h.tolak.length && skenarioAda()) gambarSkenario();
     if (tahap === "hasil" && !h.tolak.length && !peka) nanti(() => {
       if (!hidup() || peka) return;
       peka = kepekaan(alat, m, data, berkas);
@@ -266,6 +271,33 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
       if (w) w.innerHTML = pekaHtml();
     });
   };
+  /* ---------- skenario tersimpan (maks 3, di perangkat): modul dimuat saat dipakai ---------- */
+  const kunciSkenario = "jm-skenario-" + id;
+  const skenarioAda = () => { try { return !!localStorage.getItem(kunciSkenario); } catch { return false; } };
+  const bacaSkenario = () => { try { const a = JSON.parse(localStorage.getItem(kunciSkenario)); return Array.isArray(a) ? a : []; } catch { return []; } };
+  async function gambarSkenario() {
+    const lib = await import("/hitung/skenario.js"), el = hidup() && wadah.querySelector("#hit-skn");
+    if (!el) return;
+    const daftar = bacaSkenario(), tab = lib.tabelSkenario(daftar, (nilai) => { const n = nilaiAwal(alat, D, nilai); return jalankan(alat, n.m, D); });
+    el.innerHTML = daftar.length ? lib.skenarioHtml(tab, { tt, esc, nilaiTeks, exHtml }) : "";
+  }
+  const simpanDaftar = (daftar) => { try { daftar.length ? localStorage.setItem(kunciSkenario, JSON.stringify(daftar)) : localStorage.removeItem(kunciSkenario); return true; } catch { return false; } };
+  async function aksiSkenario(hapus) {
+    const lib = await import("/hitung/skenario.js");
+    if (!hidup()) return;
+    if (hapus === "csv") {
+      const tab = lib.tabelSkenario(bacaSkenario(), (nilai) => jalankan(alat, nilaiAwal(alat, D, nilai).m, D));
+      return unduhCsv(lib.barisCsv(tab, tt), `meti-hitung-${id}-skenario.csv`);
+    }
+    if (hapus !== undefined) simpanDaftar(bacaSkenario().filter((_, i) => i !== Number(hapus)));
+    else {
+      const r = lib.tambahSkenario(bacaSkenario(), m);
+      if (r.galat) return kabar(tt("skn." + r.galat));
+      kabar(tt(simpanDaftar(r.daftar) ? "skn.disimpan" : "kabar.gagal", { n: r.daftar.length }));
+    }
+    nanti(gambarSkenario);
+  }
+
   const keTahap = (t, fokus) => {
     tahap = t;
     for (const b of wadah.querySelectorAll(".hit-tahap [data-tahap]")) b.toggleAttribute("aria-current", false), b.dataset.tahap === t && b.setAttribute("aria-current", "step");
@@ -280,9 +312,12 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
     for (const j of ["capex", "opex"]) if (h[j]) baris.push([], [tt("kotak." + j), "Rp"], ...h[j].baris.map((b) => [tt("biaya." + b.id), Math.round(b.nilai)]), [tt("kol.total"), Math.round(h[j].total)]);
     if (h.arus) baris.push([], [tt("kol.tahun"), tt("kol.proyek"), tt("kol.ekuitas"), tt("kol.kumulatif")], ...h.arus.kumulatif.map((v, t) => [t, Math.round(h.arus.proyek[t]), Math.round(h.arus.ekuitas[t]), Math.round(v)]));
     baris.push([], [tt("perkiraan")]);
+    unduhCsv(baris, `meti-hitung-${id}.csv`);
+  };
+  const unduhCsv = (baris, nama) => {
     // desimal mengikuti bahasa (Excel Indonesia memakai koma), pemisah ";"
     const sel = (c) => `"${String(typeof c === "number" && bahasaData() === "id" ? String(c).replace(".", ",") : c ?? "").replace(/"/g, '""')}"`;
-    unduhBlob(new Blob(["\uFEFF" + baris.map((r) => r.map(sel).join(";")).join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }), `meti-hitung-${id}.csv`);
+    unduhBlob(new Blob(["\uFEFF" + baris.map((r) => r.map(sel).join(";")).join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }), nama);
   };
   const aksi = {
     async bagi() { try { await navigator.clipboard.writeText(alamat()); kabar(tt("kabar.disalin")); } catch { kabar(alamat()); } },
@@ -290,6 +325,7 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
     csv,
     async png() { kabar(tt("kabar.menyiapkan")); try { await unduhPng(wadah.querySelector("#hit-cetak")); kabar(tt("kabar.selesai")); } catch { kabar(tt("kabar.gagal")); } },
     simpan() { kabar(tt(simpan() ? "kabar.disimpan" : "kabar.gagal")); },
+    skenario() { aksiSkenario().catch((x) => { console.error(x); kabar(tt("kabar.gagal")); }); },
     ulang() { ubahan = {}; try { localStorage.removeItem(kunciSimpan); } catch {} hitungUlang(); nanti(rangka); },
   };
 
@@ -305,8 +341,9 @@ ${dariProyek ? catatanProyekHtml(proyek, t, esc) : ""}
     olahUlang();
   };
   wadah.onclick = (e) => {
-    const t = e.target.closest("[data-tahap]"), md = e.target.closest("[data-mode]"), a = e.target.closest("button[data-hit]");
-    if (e.target.closest("[data-profil]")) pakaiProfil().catch((x) => { console.error(x); kabar(tt("kabar.gagal")); });
+    const t = e.target.closest("[data-tahap]"), md = e.target.closest("[data-mode]"), a = e.target.closest("button[data-hit]"), sk = e.target.closest("button[data-skn]");
+    if (sk) aksiSkenario(sk.dataset.skn).catch((x) => { console.error(x); kabar(tt("kabar.gagal")); });
+    else if (e.target.closest("[data-profil]")) pakaiProfil().catch((x) => { console.error(x); kabar(tt("kabar.gagal")); });
     else if (t) keTahap(t.dataset.tahap, !t.closest(".hit-tahap"));
     else if (md) {
       rinci = md.dataset.mode === "rinci";

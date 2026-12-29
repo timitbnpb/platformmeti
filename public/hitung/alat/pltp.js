@@ -31,7 +31,7 @@ export const alat = {
     { id: "tarif_mode", tahap: "uang", jenis: "pilihan", pilihan: ["patokan", "sendiri"], ringkas: true, asal: contoh("patokan") },
     { id: "tarif", tahap: "uang", jenis: "angka", satuan: "Rp/kWh", min: 200, maks: 10000, tampil: (m) => m.tarif_mode === "sendiri", asal: (D, m) => {
       const b = D.data.peluang.baris.find((x) => x.kode === m.prov);
-      return { nilai: b?.bpp?.nilai_rp_kwh ?? D.asumsi("bpp_nasional").nilai, sumber: "peluang", bukti: "resmi" };
+      return { nilai: b?.bpp?.nilai_rp_kwh ?? D.asumsi("bpp_nasional").nilai, sumber: "peluang", bukti: "resmi", bpp: b?.bpp?.tahun_bpp ?? 2020 };
     } },
     { id: "skema", tahap: "uang", jenis: "pilihan", pilihan: ["tunai", "pinjaman"], ringkas: true, asal: contoh("pinjaman") },
     { id: "porsi_utang", tahap: "uang", jenis: "persen", min: 0, maks: 90, tampil: pinjam, asal: asumsi("porsi_pinjaman") },

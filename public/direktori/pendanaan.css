@@ -106,3 +106,31 @@
 #akPdSrc[hidden]{display:none!important}
 @media (max-width:640px) {.ak-ng-tb .ak-pd-uang .jm-uang{width:100%}.ak-ng-r{grid-template-columns:22px minmax(0,1fr) minmax(0,110px);row-gap:4px}.ak-ng-r .ak-ng-tr{grid-column:2/-1;grid-row:2}.ak-ng-r .ak-ng-v{grid-column:3;grid-row:1}
 }
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.ak-katj{margin-top:14px}
+.ak-katj svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9}
+.ak-stk-jn{margin-bottom:10px}
+.ak-stk-leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-size:var(--t-kecil);color:var(--ink2)}
+.ak-stk-n{display:flex;align-items:center;gap:8px;min-width:0}
+.ak-stk-n b{font-size:var(--t-tombol);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
+.ak-stk-s{all:unset;box-sizing:border-box;height:100%;cursor:pointer;min-width:3px}
+.ak-stk-v b{font-size:var(--t-tombol);font-variant-numeric:tabular-nums}
+.ak-stk-v small{font-size:var(--t-label);color:var(--ink2)}
+.ak-stk-jn button{flex:none!important;min-width:auto!important}
+.ak-stk-jn button{flex:1 1 0!important;justify-content:center}
+.ak-thn-k{flex:1 1 0;min-width:10px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;cursor:default;outline:none}
+.ak-thn-k small{position:absolute;bottom:-18px;font-size:var(--t-label);color:var(--ink2)}
+.ak-thn-k b{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:var(--t-label);font-weight:700;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:3px 7px;box-shadow:0 6px 16px rgb(15 30 60 / .12);opacity:0;pointer-events:none;transition:opacity .12s;z-index:2}
+.ak-pn-tek svg{width:18px;height:18px}
+.ak-tl li{counter-increment:tl;position:relative;padding-left:22px}
+.ak-pd-donat svg{width:100%;height:100%;display:block}
+.ak-pd-dn b{font:700 var(--t-h1)/1 var(--font);font-variant-numeric:tabular-nums}
+.ak-pd-ubi svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ak-pd-ubn b{font:700 var(--t-h2)/1 var(--font);font-variant-numeric:tabular-nums}
+.ak-pd-jenis svg{width:15px;height:15px;color:var(--w0);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ak-pd-fi svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ak-pd-chip svg{width:13px;height:13px;color:var(--accent);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ak-pd-ubin>div{align-content:start;row-gap:6px}
+.ak-pd-ubin .ak-fk-i{grid-row:1}
+.ak-pd-cta svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ak-pd-web svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}

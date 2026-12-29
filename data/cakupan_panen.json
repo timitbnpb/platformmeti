@@ -108,6 +108,7 @@
   {"berkas":"hilirisasi.json","cara":"turunan","skrip":"scripts/pipa/hilirisasi.mjs","sumber":[],"jadwal":"mingguan","basi_hari":120,"catatan":"isian bersumber dipasang ulang oleh pelengkap.mjs sesudah dibangun"},
   {"berkas":"hitung_asumsi.json","cara":"kurasi","skrip":"scripts/pipa/hitung_asumsi.mjs","sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":""},
   {"berkas":"hitung/**","cara":"kurasi","skrip":"scripts/pipa/kembaran_tambahan.mjs","sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"asumsi kalkulator bersumber"},
+  {"berkas":"hukum_indeks.json","cara":"turunan","skrip":"scripts/pipa/potong_data.mjs","sumber":[],"jadwal":"mingguan","basi_hari":90,"catatan":"indeks layar dari hukum/katalog.json"},
   {"berkas":"hukum/*","cara":"turunan","skrip":"scripts/hukum/hukum.py","sumber":[],"jadwal":null,"basi_hari":45,"catatan":"","belum":"skrip ada tetapi tidak terjadwal"},
   {"berkas":"indeks_grafik.json","cara":"turunan","skrip":"scripts/pipa/indeks_analisis.mjs","sumber":[],"jadwal":"mingguan","basi_hari":45,"catatan":""},
   {"berkas":"indeks.json","cara":"turunan","skrip":"scripts/pipa/indeks.mjs","sumber":[],"jadwal":"mingguan","basi_hari":45,"catatan":""},

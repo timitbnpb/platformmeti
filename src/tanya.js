@@ -8,6 +8,7 @@ import { kataKunci, pakaiTerjemahan, verifikasiJawaban } from "./tanya_spek.js";
 import { norm, jerami, skor } from "../public/inti/cari_rumus.js";
 import { aiJalan, uraiJson } from "./ai_pintu.js";
 import { jawabHalaman, konteksHalaman, maksudDari, rata, teksKonteks } from "./tanya_alat.js";
+import { keIndonesia, masihHan, saranBahasa } from "./tanya_bahasa.js";
 import { rumah } from "../public/inti/peta_situs.js";
 
 export const MODEL_TANYA = "@cf/meta/llama-3.3-70b-instruct-fp8-fast", MODEL_EMBED = "@cf/baai/bge-m3";
@@ -109,17 +110,19 @@ export async function tanya(env, akun, pertanyaan, sebelumnya, halaman, bahasaAn
   if ((await hak.catatLaju(env, "ringkasan-ai:ty" + akun.id, 3600)) > BATAS_JAM || (await hak.catatLaju(env, "ringkasan-ai:hr" + akun.id, 86400)) > BATAS_HARI) throw new Galat("laju_terlampaui");
   const data = await muatData(env);
   const konteks = konteksHalaman(halaman, data), hal = teksKonteks(konteks);
-  const alat = jawabHalaman(data, q, sebelum, konteks);
-  if (alat) return { pertanyaan: q, status: "jawab", ...alat, dibuang: 0, mode: "data", model: null };
-  const maksud = maksudDari(sebelum, q, data.wilayah || []);
+  // Inggris/Mandarin: alat dan pencarian bekerja atas padanan Indonesia; sisa aksara Han = ada yang tak dipahami, alat diam.
+  const qi = keIndonesia(q), si = keIndonesia(sebelum);
+  const alat = masihHan(qi) ? null : jawabHalaman(data, qi, si, konteks);
+  if (alat) return { pertanyaan: q, status: "jawab", ...(qi !== q && { maksud: qi }), ...alat, saran: saranBahasa(alat.saran, bahasa), dibuang: 0, mode: "data", model: null };
+  const maksud = maksudDari(si, qi, data.wilayah || []);
   const cache = globalThis.caches?.default, kunci = cache && await kunciCache(env, data, q, sebelum, hal, bahasa);
   const simpanan = cache && await cache.match(kunci);
   if (simpanan) return { ...(await simpanan.json()), pertanyaan: q, dari_cache: true };
-  const cari = [q, sebelum, hal].filter(Boolean).join(" ").slice(0, 300);
-  const [vek, kat] = await Promise.all([cariVektor(env, q), cariKata(env, q).then((a) => (a.length || cari === q ? a : cariKata(env, cari)))]);
+  const cari = [qi, si, hal].filter(Boolean).join(" ").slice(0, 300);
+  const [vek, kat] = await Promise.all([cariVektor(env, q), cariKata(env, qi).then((a) => (a.length || cari === qi ? a : cariKata(env, cari)))]);
   const lihat = new Set(), semua = [];
   for (const x of [...vek, ...kat]) { const k = x.url + "|" + x.judul; if (!lihat.has(k) && semua.length < MAKS_TOTAL) { lihat.add(k); semua.push({ ...x, n: semua.length + 1 }); } }
-  const dasar = { pertanyaan: q, maksud, status: semua.length ? "potongan" : "kosong", jawaban: null, klaim: [], potongan: semua, dibuang: 0, mode: vek.length ? "vektor" : "kata", model: null, saran: SARAN_UMUM };
+  const dasar = { pertanyaan: q, maksud, status: semua.length ? "potongan" : "kosong", jawaban: null, klaim: [], potongan: semua, dibuang: 0, mode: vek.length ? "vektor" : "kata", model: null, saran: saranBahasa(SARAN_UMUM, bahasa) };
   if (!semua.length) return dasar;
   const hasil = await aiJalan(env, { fitur: "tanya", model: MODEL_TANYA, tanya: q,
     masukan: { max_tokens: bahasa === "id" ? 900 : 1600, temperature: 0.1, response_format: { type: "json_schema", json_schema: skema(bahasa) },

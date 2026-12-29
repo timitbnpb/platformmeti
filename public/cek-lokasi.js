@@ -263,7 +263,7 @@ function kartuBpp(kode) {
   if (!p?.bpp) return kartu("bpp", "tag", t("cl.kom.bpp"), kosongKartu("cl.tanpa_data"), tautan("/investasi#biaya", "kalkulator", "cl.taut.biaya"));
   return kartu("bpp", "tag", t("cl.kom.bpp"),
     `<p class="cl-angka"><b>${N(p.bpp.rp_kwh)}</b><span>Rp/kWh</span></p>
-     <dl class="cl-d">${baris(t("cl.f.sistem"), esc((p.bpp.sistem || []).join(", ") || "-"))}${baris(t("cl.f.tahun"), N(p.bpp.tahun))}${r?.harga != null ? baris(t("cl.f.faktor"), N(r.harga, 1)) : ""}</dl>
+     <dl class="cl-d">${baris(t("cl.f.sistem"), esc((p.bpp.sistem || []).join(", ") || "-"))}${baris(t("cl.f.tahun"), esc(p.bpp.tahun))}${r?.harga != null ? baris(t("cl.f.faktor"), N(r.harga, 1)) : ""}</dl>
      <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.catatan.bpp"))}</span></p>`,
     tautan("/investasi#biaya", "kalkulator", "cl.taut.biaya") + tautan("/panduan#istilah-bpp", "kamus", "cl.taut.istilah_bpp") + tautan("/perizinan", "lencana", "cl.taut.izin"), buktiHtml("resmi"));
 }
@@ -338,7 +338,8 @@ async function hitung(jalan) {
   H = { p, kode, j, l, b, pj, titik, wkp, atlas: atlasTerdekat(ak, p, kode) };
   const x = sumberTek(), r = skorTitik(x);
   $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(x), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
-  el.insertAdjacentHTML("beforeend", kartuHitung(kode, H.atlas, j) + kartuSkor(r, kode) + kartuInter(j) + kartuLaporan());
+  el.insertAdjacentHTML("beforeend", kartuHitung(kode, H.atlas, j) + kartuSkor(r, kode) + kartuInter(j) + `<div id="clBanding"></div>` + kartuLaporan());
+  pasangBanding();
   $("clInter").addEventListener("input", hitungInter);
   $("clLaporan").addEventListener("click", (e) => { const a = e.target.closest("[data-laporan]"); if (a) laporan(a.dataset.laporan); });
   pasangPilih();
@@ -348,6 +349,15 @@ async function hitung(jalan) {
 function skorTitik(x) {
   const { kode, j, l, b } = H;
   return skorLokasi({ sumber: x.skor, jaringanKm: j.tercakup ? j.km : null, lahan: l.galat ? null : l.kelas, bahaya: b.galat ? null : b.indeks, bpp: LH_PROV.get(kode)?.bpp?.rp_kwh ?? null, bppSemua: BPP_SEMUA });
+}
+/* ---------- banding sampai empat titik (disimpan di perangkat; modul dimuat sesudah hasil tampil) ---------- */
+function pasangBanding() {
+  const wadah = $("clBanding");
+  import("/cek_lokasi_banding.js").then((m) => wadah.isConnected && m.pasang(wadah, { t, N, esc, ikon, ex, sumberHtml, ambilTitik: () => {
+    const x = sumberTek(), r = skorTitik(x), { p, kode, j, pj } = H;
+    return { lat: p.lat, lng: p.lng, tek: S.tek, prov: NAMA_PROV.get(kode), skor: r.skor, kom: Object.fromEntries(Object.entries(r.kom).map(([k, v]) => [k, v.skor])),
+      gardu_km: j.gardu?.km ?? null, saluran_km: j.saluran?.km ?? null, proyek_km: pj.daftar?.[0]?.km ?? null, tanggal: new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10) };
+  } })).catch((e) => console.error(e));
 }
 /* hanya bagian yang bergantung pada teknologi/kabupaten; isian penaksir biaya tidak disentuh */
 function gambarTek() {

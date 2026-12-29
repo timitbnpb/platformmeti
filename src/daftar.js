@@ -116,7 +116,7 @@ const URL_SNAP = (env) => (env.MIDTRANS_PRODUKSI === "1" ? "https://app.midtrans
 export async function pendaftaranAntreanRute(req, env, akun, lingkup = null) {
   const q = new URL(req.url).searchParams, status = q.get("status") || "menunggu", jenis = q.get("jenis") || "", prov = q.get("prov") || "";
   if (!["menunggu", "disetujui", "ditolak"].includes(status) || (jenis && !hak.JENIS_DAFTAR.includes(jenis)) || (prov && !/^\d{2}$/.test(prov))) return gagal("masukan_salah", 422);
-  const r = await hak.pendaftaranDaftar(env, akun, { status, jenis, prov, hal: q.get("hal") ?? 1 }, lingkup);
+  const r = await hak.pendaftaranDaftar(env, akun, { status, jenis, prov, hal: q.get("hal") ?? 1, bukti: q.get("bukti") === "menunggu" }, lingkup);
   return r ? json(r, 200, PRIVAT) : gagal("layanan", 503, PRIVAT);
 }
 export async function pendaftaranRinciRute(env, akun, p, lingkup = null) {

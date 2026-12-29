@@ -13,6 +13,9 @@ export const SPONSOR_MINAT_STATUS = ["baru", "dihubungi", "sepakat", "tidak"];
 const URUT = "ORDER BY urutan, id";
 const ACARA_TERBIT = (id) => `EXISTS (SELECT 1 FROM sponsor_acara a WHERE a.id = ${id} AND a.status = 'terbit')`;
 const PAKET_TERBIT = `p.status = 'terbit' AND (p.acara_id IS NULL OR ${ACARA_TERBIT("p.acara_id")})`; // paket milik acara draf ikut tersembunyi
+// Sisa kuota: satu minat dihitung sekali, bila sepakat atau sponsor acara turunannya sudah pasti/lunas. NULL = paket tanpa kuota.
+const SISA = (p) => `CASE WHEN ${p}.kuota IS NOT NULL THEN MAX(${p}.kuota - (SELECT COUNT(*) FROM sponsor_minat m WHERE m.paket_id = ${p}.id
+  AND (m.status = 'sepakat' OR EXISTS (SELECT 1 FROM acara_sponsor s WHERE s.minat_id = m.id AND s.status IN ('pasti','lunas')))), 0) END AS sisa`;
 const paketUrai = (r) => ({ ...r, manfaat: JSON.parse(r.manfaat) });
 const jejak = (env, akun, aksi, tabel, id, ringkas) => env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, ?, ?, ${id == null ? "CAST(last_insert_rowid() AS TEXT)" : "?"}, ? WHERE changes() > 0`)
   .bind(...[akun.id, akun.peran, aksi, tabel, id == null ? undefined : String(id), JSON.stringify({ ringkas })].filter((x) => x !== undefined));
@@ -22,7 +25,7 @@ export async function sponsorTerbit(env) {
   return tanpaTabel(async () => {
     const [a, p, l] = await env.DB.batch([
       env.DB.prepare(`SELECT id, nama, tanggal, tempat, ringkas, CASE WHEN proposal_kunci IS NOT NULL THEN proposal_nama END AS proposal_nama, proposal_kunci IS NOT NULL AS ada FROM sponsor_acara WHERE status = 'terbit' ${URUT}`),
-      env.DB.prepare(`SELECT p.id, p.acara_id, p.nama, p.harga_idr, p.catatan_harga, p.manfaat, p.kuota FROM sponsor_paket p WHERE ${PAKET_TERBIT} ORDER BY p.urutan, p.id`),
+      env.DB.prepare(`SELECT p.id, p.acara_id, p.nama, p.harga_idr, p.catatan_harga, p.manfaat, p.kuota, ${SISA("p")} FROM sponsor_paket p WHERE ${PAKET_TERBIT} ORDER BY p.urutan, p.id`),
       env.DB.prepare(`SELECT id, nama, situs, tahun, CASE WHEN ${ACARA_TERBIT("sponsor_logo.acara_id")} THEN acara_id END AS acara_id, logo_kunci IS NOT NULL AS ada FROM sponsor_logo WHERE status = 'terbit' ${URUT}`),
     ]);
     return { acara: a.results, paket: p.results.map(paketUrai), logo: l.results };
@@ -56,7 +59,7 @@ export async function sponsorAdmin(env, akun) {
   return tanpaTabel(async () => {
     const [a, p, l, m] = await env.DB.batch([
       env.DB.prepare(`SELECT id, nama, tanggal, tempat, ringkas, proposal_nama, proposal_kunci IS NOT NULL AS ada, urutan, status, diubah FROM sponsor_acara ${URUT}`),
-      env.DB.prepare(`SELECT id, acara_id, nama, harga_idr, catatan_harga, manfaat, kuota, urutan, status, diubah FROM sponsor_paket ${URUT}`),
+      env.DB.prepare(`SELECT id, acara_id, nama, harga_idr, catatan_harga, manfaat, kuota, ${SISA("sponsor_paket")}, urutan, status, diubah FROM sponsor_paket ${URUT}`),
       env.DB.prepare(`SELECT id, nama, situs, acara_id, tahun, izin_catatan, logo_kunci IS NOT NULL AS ada, urutan, status, diubah FROM sponsor_logo ${URUT}`),
       // ponytail: 500 minat terbaru, paginasi server bila melewatinya
       env.DB.prepare("SELECT m.id, m.lembaga, m.nama, m.jabatan, m.surel, m.telepon, m.acara_id, m.paket_id, m.bentuk, m.pesan, m.status, m.catatan, m.dibuat, m.diubah, k.nama AS penangan FROM sponsor_minat m LEFT JOIN akun k ON k.id = m.oleh ORDER BY m.id DESC LIMIT 500"),

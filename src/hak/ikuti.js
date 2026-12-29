@@ -82,7 +82,7 @@ export async function ikutiPerubahan(env, akun, sejak, batas = 60) {
       "(a.proyek_id IS NOT NULL AND EXISTS (SELECT 1 FROM ikuti i WHERE i.akun_id = ? AND i.jenis = 'proyek' AND i.ref = a.proyek_id))) ORDER BY a.diputus_pada DESC, a.id DESC LIMIT ?")
       .bind(dari, akun.id, akun.id, n).all();
     const koreksi = await tanpaTabel(() => env.DB.prepare(
-      "SELECT 'koreksi' AS tipe, k.id, k.entitas, k.entitas_id, k.kolom, k.diputus_pada AS waktu FROM koreksi_usul k WHERE k.status = 'setuju' AND k.diputus_pada >= ? AND " +
+      "SELECT 'koreksi' AS tipe, k.id, k.entitas, k.entitas_id, k.kolom, k.diputus_pada AS waktu FROM koreksi_usul k WHERE k.status = 'setuju' AND k.kolom NOT IN ('gabung_ke', 'beda') AND k.diputus_pada >= ? AND " +
       "EXISTS (SELECT 1 FROM ikuti i WHERE i.akun_id = ? AND i.jenis = k.entitas AND i.ref = k.entitas_id) ORDER BY k.diputus_pada DESC, k.id DESC LIMIT ?")
       .bind(dari, akun.id, n).all(), true);
     const kons = (await konsKabar(env, akun, dari, n)) ?? [];

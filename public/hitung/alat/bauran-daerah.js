@@ -52,7 +52,7 @@ export const alat = {
     { id: "kurs", tahap: "biaya", jenis: "angka", satuan: "Rp/USD", min: 10000, maks: 30000, asal: asumsi("kurs_rp_usd") },
     { id: "nilai_listrik", tahap: "uang", jenis: "angka", satuan: "Rp/kWh", min: 200, maks: 6000, ringkas: true, asal: (D, m) => {
       const t = D.data.banding_provinsi.baris.find((b) => b.kode === kodeSah(D, m))?.tarif;
-      return t?.bpp_rp_kwh ? { nilai: t.bpp_rp_kwh, sumber: "banding_provinsi", bukti: "resmi", tanggal: `${t.tahun_bpp}-12-31` } : D.asumsi("bpp_nasional");
+      return t?.bpp_rp_kwh ? { nilai: t.bpp_rp_kwh, sumber: "banding_provinsi", bukti: "resmi", tanggal: `${t.tahun_bpp}-12-31`, bpp: t.tahun_bpp } : { ...D.asumsi("bpp_nasional"), bpp: 2020 };
     } },
     { id: "diskonto", tahap: "uang", jenis: "persen", min: 0, maks: 30, asal: asumsi("diskonto") },
   ],

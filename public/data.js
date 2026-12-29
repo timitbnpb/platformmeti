@@ -7,7 +7,7 @@ import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { kabar, unduhBlob } from "/inti/aksi_ex.js";
 import { perLayar } from "/inti/paginasi.js";
 import { muatTeks, L, num, seksi, catatan, narasi, tabel, saatBahasa } from "/info_kerangka.js";
-import { keCsv, barisDari, bahanSitasi, kolomTampil, teksSel, rataUnduh } from "/data_unduh.js";
+import { keCsv, barisDari, bahanSitasi, kolomTampil, teksSel, rataUnduh, gabungFolder } from "/data_unduh.js";
 import { kesegaranBagian, riwayatBagian } from "/data_kesegaran.js";
 
 const $ = (id) => document.getElementById(id);
@@ -16,7 +16,14 @@ const st = { q: "", tema: "" };
 const ikTema = (id) => K.tema.find((x) => x.id === id)?.ikon ?? "tabel";
 const cocok = (b, q) => !q || [b.berkas, b.judul.id, b.judul.en, b.deskripsi.id, b.deskripsi.en, b.sumber.nama, ...b.halaman].some((s) => s && String(s).toLowerCase().includes(q));
 /* daftar awal tanpa tema Pelaku (ratusan berkas profil); muncul saat temanya dipilih atau saat mencari */
-const saring = () => K.berkas.filter((b) => (st.tema ? b.tema === st.tema : st.q.trim() || b.tema !== "pelaku") && cocok(b, st.q.trim().toLowerCase()));
+const saring = () => {
+  const a = K.berkas.filter((b) => (st.tema ? b.tema === st.tema : st.q.trim() || b.tema !== "pelaku") && cocok(b, st.q.trim().toLowerCase()));
+  return st.q.trim() ? a : gabungFolder(a).map((b) => (b.folder ? entriGrup(b) : b));
+};
+const entriGrup = (g) => {
+  const dua = (s) => ({ id: s, en: s });
+  return { ...g, judul: dua(t("kdt.grup." + g.folder, { n: num(g.anggota.length) })), deskripsi: dua(t("kdt.grup.d")), sumber: { nama: t("kdt.grup.per"), url: null }, lisensi: t("kdt.grup.per") };
+};
 const sitasi = (b) => { const x = bahanSitasi(b, { origin: location.origin, akses: new Date().toISOString().slice(0, 10), bahasa: bahasa() }); return t("kdt.sit.fmt", { sumber: x.sumber, tahun: x.tahun ?? t("kdt.sit.tt"), judul: x.judul, tgl: x.tanggal ? tanggal(x.tanggal) : t("kdt.sit.tgl_tak"), url: x.url, akses: tanggal(x.akses) }); };
 /* lisensi: tanda perlu izin / belum dicek diterjemahkan, nama lisensinya apa adanya */
 const lisTeks = (b) => (b.izin === "perlu" ? `${t("kdt.lis.perlu")}: ${b.lisensi}` : b.izin === "belum_dicek" || !b.lisensi ? t("kdt.lis.belum") : b.lisensi);
@@ -58,6 +65,7 @@ function halHtml(b) {
   return `<div class="kdt-hal">${b.halaman.slice(0, 4).map(chip).join("")}${lebih}</div>${anHtml(b)}`;
 }
 function unduhHtml(b) {
+  if (b.folder) return `<div class="kdt-aksi"><button type="button" data-grup="${esc(b.berkas)}" aria-label="${esc(t("kdt.grup.buka"))}: ${esc(L(b.judul))}">${ikon("daftar2", 14)}${esc(t("kdt.grup.buka"))}</button></div>`;
   const nm = esc(b.berkas), judulJ = esc(t("kdt.json.u", { ukuran: ukuran(b.ukuran) }));
   const csv = b.csv == null ? "" : `<button type="button" data-csv="${nm}" aria-label="${esc(t("kdt.csv.u"))}: ${nm}">${ikon("csv", 14)}CSV</button>`;
   const sit = `<button type="button" data-sit="${nm}" aria-label="${esc(t("kdt.sit.salin"))}: ${nm}">${ikon("tag", 14)}${esc(t("kdt.sit.k"))}</button>`;
@@ -130,9 +138,10 @@ function katalog() {
   const ulang = debounce(() => isiTabel(), 150);
   ex.addEventListener("input", (e) => { if (e.target.id === "kdtQ") { st.q = e.target.value; ulang(); } });
   ex.addEventListener("click", async (e) => {
-    const tm = e.target.closest("[data-tema]"), hp = e.target.closest("#kdtHapus"), c = e.target.closest("[data-csv]"), s = e.target.closest("[data-sit]"), li = e.target.closest("[data-isi]");
+    const tm = e.target.closest("[data-tema]"), hp = e.target.closest("#kdtHapus"), c = e.target.closest("[data-csv]"), s = e.target.closest("[data-sit]"), li = e.target.closest("[data-isi]"), gr = e.target.closest("[data-grup]");
     if (tm) { st.tema = tm.dataset.tema; for (const b of ex.querySelectorAll("[data-tema]")) b.setAttribute("aria-pressed", String(b.dataset.tema === st.tema)); ulang(); }
     else if (hp) { st.q = ""; st.tema = ""; $("kdtQ").value = ""; for (const b of ex.querySelectorAll("[data-tema]")) b.setAttribute("aria-pressed", String(b.dataset.tema === "")); isiTabel(); }
+    else if (gr) { st.q = gr.dataset.grup; $("kdtQ").value = st.q; isiTabel(); $("kdtQ").focus(); }
     else if (li) bukaIsi(K.berkas.find((x) => x.berkas === li.dataset.isi));
     else if (s) { const b = K.berkas.find((x) => x.berkas === s.dataset.sit); try { await navigator.clipboard.writeText(sitasi(b)); kabar(t("kdt.sit.disalin")); } catch { kabar(sitasi(b)); } }
     else if (c) {

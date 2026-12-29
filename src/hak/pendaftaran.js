@@ -71,8 +71,10 @@ export async function pendaftaranBuktiTambah(env, tokenHash, { kunci, tipe, ukur
   return a.meta.changes === 1;
 }
 
-export async function pendaftaranDaftar(env, akun, { status = "menunggu", jenis = "", prov = "", hal = 1 } = {}, lingkup = null) {
+export async function pendaftaranDaftar(env, akun, { status = "menunggu", jenis = "", prov = "", hal = 1, bukti = false } = {}, lingkup = null) {
   gerbangLingkup(akun, lingkup, gerbangPend);
+  // Antrean bukti bayar lintas status (REKOMENDASI-150 nomor 117): bukti diputus di pusat, jadi admin wilayah tidak menerimanya.
+  if (bukti && !lingkup) return tanpaTabel(async () => ({ baris: (await env.DB.prepare("SELECT b.id AS bid, p.id, p.nama, p.iuran, b.dibuat FROM pendaftaran_bukti b JOIN pendaftaran p ON p.id = b.pendaftaran_id WHERE b.status = 'menunggu' ORDER BY b.id LIMIT 500").all()).results }));
   if (lingkup) prov = lingkup;
   const w = ["status = ?"], b = [status];
   if (jenis) { w.push("jenis = ?"); b.push(jenis); }

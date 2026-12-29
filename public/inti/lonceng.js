@@ -7,7 +7,8 @@ import { rapikanDibaca, belumDibaca, jumlahBelum, teksLencana } from "/inti/pesa
 
 const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", perkenalan_masuk: "sambung", minat_lowongan: "koper", mentor_minta: "orang", wil_pendaftaran: "orang", wil_acara: "tiket", wil_dokumen: "unduh", wil_lowongan: "koper", bukti_iuran: "kartu", tagihan_bukti: "kartu", klaim_kta: "kartu", lowongan: "koper", usul_acara: "tiket", minat_sponsor: "berlian", ajakan_mitra: "sambung", lapor_diskusi: "diskusi", minta_arsip: "salin", event_tutup: "tiket",
   iuran_lunas: "kartu", iuran_ditolak: "peringatan", klaim_setuju: "kartu", klaim_ditolak: "peringatan", lowongan_terbit: "koper", lowongan_tolak: "koper", bayar_acara_setuju: "tiket", bayar_acara_tolak: "peringatan",
-  disposisi: "surel", disposisi_tenggat: "jam", tugas_baru: "daftar", tugas_tenggat: "jam", wakil_tugas: "orang", wakil_tenggat: "jam", acara_ingat: "tiket", acara_batal: "peringatan", acara_ubah: "tiket", suara_buka: "centang", suara_tutup: "centang", naskah: "daftar", ikuti: "lonceng" };
+  disposisi: "surel", disposisi_tenggat: "jam", tugas_baru: "daftar", tugas_tenggat: "jam", wakil_tugas: "orang", wakil_tenggat: "jam", acara_ingat: "tiket", acara_batal: "peringatan", acara_ubah: "tiket", suara_buka: "centang", suara_tutup: "centang", naskah: "daftar", ikuti: "lonceng",
+  diskusi_balas: "diskusi", surat_baru: "surel", usul_diterima: "centang", usul_ditolak: "peringatan", usul_digabung: "sambung" };
 const ikonJenis = (j) => IKON[j] || (j.startsWith("surel_") || j.startsWith("gantisurel_") ? "surel" : j.startsWith("ajuan_") ? "centang" : j.startsWith("tulisan") ? "daftar" : "info");
 const nama = (j) => (ada("lc.j." + j) ? t("lc.j." + j) : t("lc.j.lain"));
 

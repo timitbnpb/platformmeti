@@ -92,7 +92,7 @@ async function banding() {
   catch (e) { if (gilir === S.gilir) isi.innerHTML = e.status === 503 ? kosongHtml("hk.belum") : e.status === 404 ? kosongHtml("rgb.tak_ada") : galatHtml(e.kode, true); return; }
   if (gilir !== S.gilir) return;
   /* peraturan perubahan hanya memuat pasal yang diubahnya: pasal lain tetap berlaku. Selain itu dua dokumen dibandingkan utuh. */
-  const perubahan = K.kat.relasi.some((r) => r.dari === S.b && r.ke === S.a && r.jenis === "mengubah");
+  const perubahan = K.kat.ubah.some(([dari, ke]) => dari === S.b && ke === S.a);
   const { pasangan, tetap } = pasangPasal(lama.segmen, baru.segmen);
   S.pasangan = perubahan ? pasangan : [...pasangan, ...pasalHilang(lama.segmen, baru.segmen)].sort((x, y) => urutPasal(x.pasal, y.pasal));
   for (const p of S.pasangan) p.st = statusPasal(p);

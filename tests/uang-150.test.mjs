@@ -303,3 +303,16 @@ test("9: provinsi dan kota pendaftar masuk profil dan terlihat admin wilayahnya 
   const tanpa = await satu("SELECT COUNT(*) AS n FROM pendaftaran p JOIN profil f ON f.akun_id = p.akun_id WHERE p.prov IS NULL");
   assert.equal(tanpa.n, 0);
 });
+
+test("119: anggota dengan bukti perpanjangan yang belum diputus tidak ditegur, per baris maupun sekaligus", async () => {
+  const a = await anggota();
+  await tagih(a, TH - 2);
+  await kirimBukti(a);
+  const tegur = () => j(P.admin, "POST", "/api/iuran-tagihan/teguran", { anggota_id: a.aid, tahun: TH - 2, tanggal: `${TH - 1}-07-02`, cara: "surel" });
+  const d = (await j(P.admin, "GET", "/api/iuran-tagihan/admin?status=terbuka")).json;
+  assert.equal(d.baris.find((r) => r.anggota_id === a.aid).bukti_menunggu, 1);
+  assert.equal((await tegur()).status, 409);
+  assert.equal((await satu("SELECT COUNT(*) AS n FROM iuran_teguran WHERE anggota_id = ?", a.aid)).n, 0);
+  await q("UPDATE iuran_bayar SET status = 'ditolak', diputus_pada = unixepoch(), alasan = 'uji' WHERE akun_id = ?", a.id).run();
+  assert.equal((await tegur()).status, 201);
+});

@@ -17,7 +17,7 @@ const butirHtml = (ik, kunci) => `<li class="spo-butir"><span class="jm-kpi-ik">
 const paketHtml = (p) => `<li class="spo-paket"><h4>${esc(p.nama)}</h4>
   <p class="spo-harga">${p.harga_idr == null ? esc(t("spo.harga_tanya")) : esc(rupiah(p.harga_idr))}</p>${p.catatan_harga ? `<p class="jm-bantu">${esc(p.catatan_harga)}</p>` : ""}
   ${p.manfaat.length ? `<ul class="spo-manfaat">${p.manfaat.map((m) => `<li>${ikon("centang", 16)}<span>${esc(m)}</span></li>`).join("")}</ul>` : ""}
-  ${p.kuota ? `<p class="jm-bantu">${esc(t("spo.kuota", { n: angka(p.kuota) }))}</p>` : ""}
+  ${p.kuota ? `<p class="jm-bantu">${esc(t("spo.kuota", { n: angka(p.sisa), total: angka(p.kuota) }))}</p>` : ""}
   <button type="button" class="jm-tbl spo-pilih" data-pilih="p${Number(p.id)}">${ikon("surel", 16)}<span>${esc(t("spo.paket.minat"))}</span></button></li>`;
 const kisiPaketHtml = (daftar) => `<ul class="spo-paket-kisi">${daftar.map((p) => paketHtml(p)).join("")}</ul>`;
 function acaraHtml(a) {

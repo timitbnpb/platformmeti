@@ -1,6 +1,11 @@
 {
   "dibangun_pada": "2026-12-25",
   "asumsi": {
+    "bm_modul": {"nilai": 5, "satuan": "%", "sumber": "PMK 26/PMK.010/2022 Lampiran III, HS 8541.43.00 (diperiksa 2026-12-29)", "tahun": "2022", "url": "https://peraturan.bpk.go.id/Download/209374/26_PMK.010_2022.pdf#page=591", "tingkat": "resmi"},
+    "bm_inverter": {"nilai": 10, "satuan": "%", "sumber": "PMK 26/PMK.010/2022 Lampiran III, HS 8504.40.40 (diperiksa 2026-12-29)", "tahun": "2022", "url": "https://peraturan.bpk.go.id/Download/209374/26_PMK.010_2022.pdf#page=565", "tingkat": "resmi"},
+    "bm_baterai": {"nilai": 10, "satuan": "%", "sumber": "PMK 26/PMK.010/2022 Lampiran III, HS 8507.60.90 (diperiksa 2026-12-29)", "tahun": "2022", "url": "https://peraturan.bpk.go.id/Download/209374/26_PMK.010_2022.pdf#page=567", "tingkat": "resmi"},
+    "ppn_impor": {"nilai": 11, "satuan": "%", "sumber": "PMK 131/2024 Pasal 3: 12% x 11/12 dari nilai impor (diperiksa 2026-12-29)", "tahun": "2024", "url": "https://peraturan.bpk.go.id/Download/372221/131%20th%202024.pdf", "tingkat": "resmi"},
+    "pph_impor": {"nilai": 2.5, "satuan": "%", "sumber": "PMK 51/2025 Pasal 3, importir berangka pengenal impor (diperiksa 2026-12-29)", "tahun": "2025", "url": "https://peraturan.bpk.go.id/Download/388104/51%20th%202025.pdf", "tingkat": "resmi"},
     "otonomi": {"nilai": 2, "satuan": "hari", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
     "dod": {"nilai": 85, "satuan": "%", "sumber": "Technology Data for the Indonesian Power Sector 2024 (katalog teknologi, Maret 2024)", "tahun": "2024", "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf", "tingkat": "est"},
     "eff_sistem": {"nilai": 88, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},

@@ -3,6 +3,7 @@
 @media print{
   .cetak-dok,.cetak-dok body{background:white!important}
   .cetak-dok body>*:not(#cetakDok){display:none!important}
+  #cetakDok .cd-halaman+.cd-halaman{break-before:page}
   #cetakDok{display:block;padding:0;font:400 11pt/1.5 var(--font);color:black}
   #cetakDok :is(h1,h2,p,th,td,dt,dd){color:black}
   #cetakDok h1{margin:12pt 0;font-size:14pt;text-align:center}

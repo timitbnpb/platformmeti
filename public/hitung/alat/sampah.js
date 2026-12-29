@@ -32,7 +32,7 @@ export const alat = {
     { id: "tipping", tahap: "uang", jenis: "rupiah", min: 0, maks: 2000000, ringkas: true, asal: asumsi("tipping_fee") },
     { id: "tarif", tahap: "uang", jenis: "angka", satuan: "Rp/kWh", min: 300, maks: 6000, ringkas: true, tampil: listrik, asal: (D, m) => {
       // Perpres 109/2025 hanya untuk 1.000 ton per hari ke atas; di bawahnya dipakai biaya pokok nasional
-      if (m.ton_hari < 1000) return D.asumsi("bpp_nasional");
+      if (m.ton_hari < 1000) return { ...D.asumsi("bpp_nasional"), bpp: 2020 };
       const a = D.asumsi("tarif_psel"), k = D.asumsi("kurs_rp_usd").nilai / 100;
       return { ...a, nilai: a.nilai * k, rendah: a.rendah * k, tinggi: a.tinggi * k };
     } },

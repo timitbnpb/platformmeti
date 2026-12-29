@@ -138,3 +138,5 @@ Belum ada kasus. Tambahkan lewat ilmu.mjs kasus.
 - 2026-12-29 · Cetak satu seksi (aksi_ex cetak): seksi panjang butuh break-inside:auto dan body padding/min-height 0, kalau tidak muncul halaman kosong; bilah tab display:grid!important lolos dari jm-cetak-sembunyi. Cara tahu: page.pdf lalu hitung halaman.
 - 2026-12-29 · Skrip i18n menimpa kunci yang sudah ada (awalan pb.* dipakai /proyek): sebelum memilih awalan kunci baru, grep awalan itu di id.json. Dan jangan memberi node --test daftar berkas dari substitusi yang bisa kosong: tanpa argumen ia menjalankan suite penuh.
 - 2026-12-29 · Tombol Coba lagi dari galatHtml diam kecuali berkas memasang pendengar sendiri; yang tidak memasang wajib memanggil galatHtml(kode, true) / keadaan(kode, true). Gerbang: tests/galat-ulang.test.mjs.
+- 2026-12-29 · node --test dengan $(ls ...glob) yang gagal di zsh menjalankan SELURUH suite: sebut berkas uji satu per satu
+- 2026-12-29 · model_keuangan.js memanggil terap({simpan:false}) saat mulai sehingga semua isian dari alamat (?capex, ?fk) dibuang diam-diam. Cara tahu: buka tautan di Chrome (scripts/mesin/_peramban.mjs) dan baca nilai kolom, bukan hanya uji rumus.

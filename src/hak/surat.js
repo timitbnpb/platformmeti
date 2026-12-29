@@ -129,6 +129,11 @@ const KOTAK = {
 };
 export const SURAT_KOTAK = Object.keys(KOTAK);
 
+// Untuk lonceng (kabar.js): aturan peserta dan "belum dibaca" sama dengan suratBelum. ?1 = akun, ?2 = sejak. k = surat_keadaan akun itu.
+export const SURAT_LONCENG = `SELECT c.id, m.id AS pid, m.waktu FROM surat_percakapan c JOIN surat_pesan m ON m.percakapan_id = c.id
+  LEFT JOIN surat_keadaan k ON k.percakapan_id = c.id AND k.akun_id = ?1 WHERE ${PESERTA.replaceAll("?", "?1")} AND m.sisi <> ${SISI.replaceAll("?", "?1")} AND m.id > COALESCE(k.dibaca, 0) AND COALESCE(k.arsip,0) = 0
+  AND (c.status IN ('aktif','ditutup') OR (c.status = 'ditolak' AND c.pembuat = ?1) OR (c.status = 'permintaan' AND c.pembuat <> ?1)) AND m.waktu >= ?2`;
+
 export async function suratDaftar(env, akun, kotak, hal = 1) {
   gerbangMasuk(akun);
   return tanpaTabel(async () => {

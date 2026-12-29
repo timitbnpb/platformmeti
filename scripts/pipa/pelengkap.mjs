@@ -30,6 +30,7 @@ export function pasang(data, pelengkap) {
     for (const [k, v] of Object.entries(b.isi || {})) {
       if (kosong(v) || !URL_SAH.test(b.sumber?.[k] || "")) continue;
       if (!kosong(r[k]) && !(b.ganti || []).includes(k)) continue;
+      if (r.titik_cocok && /^(lat|lng|presisi)$/.test(k)) continue;   // titik tepat OSM/GEM tidak diturunkan lagi
       if (JSON.stringify(r[k]) === JSON.stringify(v)) continue;
       r[k] = v;
       if (k === "ringkasan") delete r.ringkasan_otomatis;   // ringkasan bersumber tidak dibangun ulang oleh orang_bersih.mjs

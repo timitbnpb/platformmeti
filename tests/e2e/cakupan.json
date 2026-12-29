@@ -518,6 +518,7 @@
       "POST /api/admin/meti-wilayah/ajuan/:id/tahap": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/mitra/:id/logo": "tests/mitra.test.mjs",
       "POST /api/admin/mitra/masuk/:id": "tests/mitra.test.mjs",
+      "POST /api/admin/pasangan-proyek": "tests/pasangan-proyek.test.mjs",
       "POST /api/admin/muat/acara-ruang": "tests/ruang-acara.test.mjs",
       "POST /api/admin/muat/acara-ruang/:id/batal": "tests/ruang-acara.test.mjs",
       "POST /api/admin/muat/adart": "tests/adart.test.mjs",
@@ -7446,6 +7447,19 @@
           "anggota",
           "pengurus",
           "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/pasangan-proyek": {
+        "benar": [
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
           "wilayah"
         ]
       },

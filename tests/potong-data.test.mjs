@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { bangun, potongIstilah, potongKembaran, emberFakta, PER, DIR } from '../scripts/pipa/potong_data.mjs';
+import { bangun, potongHukum, potongIstilah, potongKembaran, emberFakta, PER, DIR } from '../scripts/pipa/potong_data.mjs';
 
 const DATA = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../public/data');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf-8'));
@@ -70,4 +70,17 @@ test('rumus ember di layar (public/jr_kj.js) sama dengan pipa', () => {
 test('layar tidak lagi mengunduh berkas utuh', () => {
   const s = ['istilah.js', 'jr_kj.js', 'jr_peta.js', 'jr_bauran.js', 'jr_ontologi.js'].map((f) => fs.readFileSync(path.join(DATA, '..', f), 'utf-8')).join('\n');
   for (const f of ['"istilah.json"', 'objek-inti.json"', 'objek-fakta.json"']) assert.ok(!s.includes(f), f);
+});
+
+test('hukum: indeks memuat tiap naskah katalog, berurutan, dengan kolom yang dipakai layar; hasil cari dan cek "mengubah" sama', () => {
+  const k = baca('hukum/katalog.json'), ix = baca('hukum_indeks.json');
+  // sama dengan saringan daftarDok di hukum_isi.js
+  const cari = (dok, q) => dok.filter((d) => `${d.judul} ${d.singkatan} ${d.nomor ?? ''}/${d.tahun ?? ''} ${d.id}`.toLowerCase().includes(q)).map((d) => d.id);
+  for (const q of ['', 'energi', 'uu 30/2009', '2026', 'tidak-ada-xyz']) assert.deepEqual(cari(ix.dok, q), cari(k.dok, q), q);
+  for (const [i, d] of ix.dok.entries()) for (const [kol, v] of Object.entries(d)) assert.deepEqual(v, k.dok[i][kol], `${d.id}.${kol}`);
+  const layar = fs.readFileSync(new URL('../public/hukum_isi.js', import.meta.url), 'utf-8') + fs.readFileSync(new URL('../public/banding_hukum.js', import.meta.url), 'utf-8');
+  assert.ok(!layar.includes('hukum/katalog.json'), 'layar tidak boleh mengunduh katalog utuh');
+  assert.ok(ix.ubah.length > 0 && ix.ubah.every(([a, b]) => k.relasi.some((r) => r.dari === a && r.ke === b && r.jenis === 'mengubah')));
+  const p = potongHukum({ dok: [{ id: 'a' }, { id: 'b' }], relasi: [{ dari: 'a', ke: 'b', jenis: 'mencabut' }, { dari: 'b', ke: 'luar', jenis: 'mengubah' }] });
+  assert.deepEqual(p['hukum_indeks.json'].ubah, [], 'relasi lain jenis dan ke luar katalog tidak ikut');
 });

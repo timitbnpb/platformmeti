@@ -11,6 +11,7 @@ import { muatData, sumberLipat, pil, saatBahasa } from "/analisis.js";
 import { hitungModel, tornado, skenario } from "/inti/model_keuangan_rumus.js";
 import { TEK, BISNIS, SKALA, bawaan, keParam } from "/model_keuangan_data.js";
 import { hitungBaterai } from "/inti/baterai_rumus.js";
+import { KUNCI_MODEL } from "/inti/model_tautan.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -20,22 +21,24 @@ const GRUP = [
   ["produksi", "petir", ["fk", "degr"]],
   ["tarif", "transaksi", ["tarif", "tarifTahun2", "tarifGanti", "eskTarif", "porsiBayar", "sewaRpKwp", "recRpMwh", "karbonRpT", "emisiTMwh"]],
   ["dana", "kartu", ["utang", "bunga", "tenor", "utangLunak", "bungaLunak", "tenorLunak", "hibah"]],
-  ["pajak", "regulasi", ["pajak", "libur", "susut", "ppnPorsi", "diskonto"]],
+  ["pajak", "regulasi", ["pajak", "libur", "susut", "tjPorsi", "tjTahun", "ppnPorsi", "diskonto"]],
 ];
 const DESIMAL = { mw: 3, capexUsdKw: 0, opexUsdKwThn: 1, fk: 1, degr: 2, eskOpex: 1, eskTarif: 1, bunga: 2, bungaLunak: 2, pajak: 1, diskonto: 1, emisiTMwh: 3, kurs: 0 };
 const SATUAN = { mw: "MW", capexUsdKw: "USD/kW", opexUsdKwThn: "USD/kW", kurs: "Rp/USD", tarif: "Rp/kWh", tarifTahun2: "Rp/kWh", sewaRpKwp: "Rp/kWp", recRpMwh: "Rp/MWh", karbonRpT: "Rp/tCO2e", emisiTMwh: "tCO2e/MWh" };
-const SATUAN_T = new Set(["umur", "gantiTahun", "tarifGanti", "tenor", "tenorLunak", "libur", "susut"]);
-const PERSEN = new Set(["eskOpex", "gantiPersen", "fk", "degr", "eskTarif", "porsiBayar", "utang", "bunga", "utangLunak", "bungaLunak", "hibah", "pajak", "ppnPorsi", "diskonto"]);
+const SATUAN_T = new Set(["tjTahun", "umur", "gantiTahun", "tarifGanti", "tenor", "tenorLunak", "libur", "susut"]);
+const PERSEN = new Set(["tjPorsi", "eskOpex", "gantiPersen", "fk", "degr", "eskTarif", "porsiBayar", "utang", "bunga", "utangLunak", "bungaLunak", "hibah", "pajak", "ppnPorsi", "diskonto"]);
 const S = { tek: "surya-atap-rumah", skala: "plts-atap-rumah", bis: "netmeter", prov: "31", lok: 1, acuan: null, gol: "", bpp: "", grid: "jawa-bali", v: {}, sum: {}, diubah: new Set(), wT: 20, wS: 10, ppnDtp: false };
 /* ?tek=<id model | teknologi patokan>: dari halaman teknologi/profil; id tak dikenal diabaikan */
 { const q = new URLSearchParams(location.search).get("tek"), x = q && (TEK.find((e) => e.id === q) || TEK.find((e) => e.patokan === q)); if (x) { S.tek = x.id; S.skala = (SKALA[x.id] || [])[0] || ""; S.bis = x.bisnis[0]; } }
+const dariTautan = (q) => { for (const k of KUNCI_MODEL) { const s = q.get(k), v = +s; if (s && v >= 0 && v < 1e12) { S.v[k] = v; S.diubah.add(k); } } if (S.diubah.has("tarif")) S.acuan = "manual"; };
 /* ?mw= &prov= &lok= &skala= (+ capex= opex= fk= bila sel biaya diisi titik tengah): dari lembar proyek /investasi; nilai tak sah diabaikan */
 { const q = new URLSearchParams(location.search), mw = +q.get("mw"), prov = q.get("prov"), lok = q.get("lok"), sk = q.get("skala");
   if (mw > 0 && mw < 1e5) { S.mwTetap = mw; S.v.mw = mw; S.diubah.add("mw"); }
   if (/^\d{2}$/.test(prov || "")) S.prov = prov;
   if (/^\d{1,2}$/.test(lok || "")) S.lok = +lok;
   if (sk && (SKALA[S.tek] || []).includes(sk)) S.skala = sk;
-  for (const [par, k] of [["capex", "capexUsdKw"], ["opex", "opexUsdKwThn"], ["fk", "fk"]]) { const v = +q.get(par); if (q.get(par) && v > 0 && v < 1e6) { S.v[k] = v; S.diubah.add(k); } } }
+  for (const [par, k] of [["capex", "capexUsdKw"], ["opex", "opexUsdKwThn"], ["fk", "fk"]]) { const v = +q.get(par); if (q.get(par) && v > 0 && v < 1e6) { S.v[k] = v; S.diubah.add(k); } }
+  dariTautan(q); }
 const D = {};
 let hasil = null;
 
@@ -296,7 +299,7 @@ try {
   const [peluang, atap, karbon, listrik] = await Promise.all(["peluang.json", "plts_atap_hitung.json", "karbon_pasar.json", "biaya_listrik.json"].map(muatData));
   Object.assign(D, { peluang, atap, karbon, listrik, bangun: await muatData("biaya_bangun.json").catch(() => null) });
   S.gol = (atap.tarif.find((g) => /r_1_tr_2_200/.test(g.id)) || atap.tarif[0]).id; S.bpp = listrik.bpp_sistem[0].kunci;
-  rangka(); terap({ simpan: false }); sajikan();
+  rangka(); terap(); sajikan(); // terap() mempertahankan isian yang dibawa alamat (S.diubah)
   pasang();
   /* isian kartu baterai milik pengguna: disimpan sebelum gambar ulang lalu dikembalikan, supaya ganti bahasa tidak menghapusnya */
   saatBahasa(() => { const bt = BT_F.map(([k]) => [k, $("mkBt-" + k)?.value ?? ""]); rangka(); terap(); sajikan(); let ada = false; for (const [k, v] of bt) { const el = $("mkBt-" + k); if (el && v !== "") { el.value = v; ada = true; } } if (ada) hitungBt(); });

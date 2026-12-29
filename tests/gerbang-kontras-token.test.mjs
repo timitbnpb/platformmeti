@@ -27,7 +27,7 @@ const BUKAN_TEKS = {
   "proyek.css|.jm-pj-logo": "lencana ikon aria-hidden",
   "topik.css|.jm-tp-tl-titik": "titik linimasa berisi ikon",
   "analisis.css|.jm-wp-uk-ik": "kotak ikon di samping label",
-  "direktori.css|.ak-dikon": "ikon dokumen aria-hidden",
+  "direktori/pustaka.css|.ak-dikon": "ikon dokumen aria-hidden",
   "direktori.css|.ak-lw0": "pin peta pengganti foto (ikon)",
   "event.css|.ev-kartu-p": "kartu poster; teksnya di .ev-pita yang dinilai sendiri",
   "rapor.css|.rp-lg": "kotak logo atau ikon; huruf pengganti memakai .rp-mono",

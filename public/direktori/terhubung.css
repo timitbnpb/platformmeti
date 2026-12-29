@@ -1,0 +1,16 @@
+/* Gaya modul /direktori "terhubung": dimuat bersama modulnya (muatModul), disisipkan tepat sesudah direktori.css. */
+/* dipindah dari direktori.css: hanya dipakai modul ini */
+.ak-ptl2{color:var(--ink2);background:var(--surface)}
+.ak-terh-g h4{margin:0}
+.ak-terh-g h4 small{background:var(--surface);border-radius:999px;padding:0 7px;font-size:var(--t-label);margin-left:4px}
+.ak-terh>h3{margin:4px 2px 10px}
+#akDIsi>.ak-terh{padding:4px 24px 22px!important}
+.ak-grup-cari{margin-bottom:8px;max-width:420px}
+.ak-terh-g .ak-bkr{min-height:0}
+.ak-ib-saring{position:absolute;top:14px;right:62px;width:36px;height:36px;background:oklch(100% 0 0 / .14)!important}
+.ak-sheet .ak-terh{display:grid;gap:12px;border:0;background:none;padding:0}
+.ak-sheet .ak-terh>h3{margin:0;font-size:var(--t-label);font-weight:700;letter-spacing:normal;text-transform:none;color:var(--ink2)}
+.ak-sheet .ak-terh-g{padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;min-width:0}
+.ak-terh{display:grid;gap:12px}
+.ak-terh-g{padding:14px 16px!important;background:var(--card);border:1px solid var(--line);border-radius:14px;min-width:0;margin:0!important}
+.ak-terh-g>h4{margin:0 0 4px!important}

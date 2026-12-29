@@ -47,7 +47,7 @@ export function panelKoreksi(panel) {
   const S = { baris: [], ctl: null, P: {}, pilih: null };
   let tabel = null;
   panel.innerHTML = `${kepalaTab("ubah", "kor.tab.ey", "kor.tab.j", "kor.tab.d")}
-    <div id="kKabar" aria-live="polite"></div><div id="kDaftar" aria-live="polite"></div>
+    <div id="kKabar" aria-live="polite"></div><details id="kProyek"><summary class="jm-tbl">${esc(t("kor.proyek.buka"))}</summary><div></div></details><div id="kDaftar" aria-live="polite"></div>
     <dialog class="jm-dlg" id="kTinjau" aria-labelledby="kTinjauJ"></dialog>`;
   const $ = (i) => panel.querySelector("#" + i), dlg = $("kTinjau");
   $("kDaftar").addEventListener("click", (e) => {
@@ -58,6 +58,16 @@ export function panelKoreksi(panel) {
   });
   dlg.addEventListener("click", (e) => { if (e.target.closest('[data-aksi="batal"]')) dlg.close(); });
   dlg.addEventListener("submit", kirim);
+  $("kProyek").addEventListener("toggle", async (e) => {
+    const d = e.currentTarget;
+    if (!d.open || d.dataset.muat) return;
+    d.dataset.muat = "1";
+    const isi = d.querySelector("div");
+    try {
+      const [m] = await Promise.all([import("/admin_koreksi_proyek.js"), kamusMalas("/admin_koreksi_proyek.js")]);
+      await m.pasang(isi);
+    } catch (err) { delete d.dataset.muat; isi.innerHTML = pesanHtml("galat", galatTeks(err.kode || "umum")); }
+  });
   muat();
 
   async function muat() {
@@ -78,7 +88,7 @@ export function panelKoreksi(panel) {
   const labelEnt = (v) => (ada("kor.e." + v) ? t("kor.e." + v) : v);
   const bandingHtml = (r) => `<div class="jm-adm-banding"><span><small>${esc(t("kor.f.sekarang"))}</small>${esc(sekarang(r) || t("kor.kosong"))}</span><span class="jm-adm-usul"><small>${esc(t("kor.f.usulan"))}</small>${esc(r.nilai_usulan)}</span></div>`;
   const sumberHtml = (r) => { const u = aman(r.sumber_url); const dok = r.dokumen_nama ? `<a class="jm-tbl jm-tbl-kecil" href="/api/koreksi/${encodeURIComponent(r.id)}/dokumen" target="_blank" rel="noopener">${ikon("tautan", 16)}${esc(t("kor.dok_buka"))}</a>` : ""; return (u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40))}</a>` : "-") + dok; };
-  const terapHtml = (r) => (r.status === "setuju" && BERKAS[r.entitas] ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="terap" data-id="${esc(r.id)}">${ikon("ubah", 16)}${esc(t("kor.terap"))}</button>` : "");
+  const terapHtml = (r) => (r.status === "setuju" && BERKAS[r.entitas] && !["gabung_ke", "beda"].includes(r.kolom) ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="terap" data-id="${esc(r.id)}">${ikon("ubah", 16)}${esc(t("kor.terap"))}</button>` : "");
   const putusHtml = (r) => (r.status !== "baru" ? '<div class="jm-sel-aksi">' + pilSt(r.status) + terapHtml(r) + "</div>" : `<div class="jm-sel-aksi"><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-aksi="setuju" data-id="${esc(r.id)}">${ikon("centang", 16)}${esc(t("kor.setujui"))}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-aksi="tolak" data-id="${esc(r.id)}">${ikon("silang", 16)}${esc(t("kor.tolak"))}</button></div>`);
   function gambar() {
     const el = $("kDaftar"); if (!el) return;

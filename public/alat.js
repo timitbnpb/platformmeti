@@ -96,7 +96,7 @@ function hitung() {
   const [k, n, sat, d] = r.utama, [a, s] = pisah(n, sat, d);
   $("alHasil").innerHTML = `<p class="al-label">${esc(t("alat.h." + k))} ${hipPil()}</p><p class="al-utama"><b>${esc(a)}</b> <span>${esc(s)}</span></p>
     <dl class="al-rinci">${r.rinci.map(([rk, x, rs, rd]) => `<div><dt>${esc(rs && rs[0] === "=" && rk[0] === "=" ? teksSatuan(rk.slice(1)) : t("alat.h." + rk))}</dt><dd>${esc(x == null && rk === "balik" ? t("alat.tak_kembali") : tulis(x, rs, rd))}</dd></div>`).join("")}</dl>
-    ${batangBlokHtml(r.batang)}${r.catatan.map(([c, p]) => `<p class="jm-bantu">${esc(t("alat.c." + c, p?.wilayah ? { ...p, wilayah: p.wilayah[bahasa()] } : p))}</p>`).join("")}`;
+    ${batangBlokHtml(r.batang)}${(r.taut ?? []).map(([k, href]) => `<p><a class="jm-tbl" href="${esc(href)}">${ikon("kalkulator", 18)}<span>${esc(t("alat.taut." + k))}</span></a></p>`).join("")}${r.catatan.map(([c, p]) => `<p class="jm-bantu">${esc(t("alat.c." + c, p?.wilayah ? { ...p, wilayah: p.wilayah[bahasa()] } : p))}</p>`).join("")}`;
   pasangBar($("alHasil"));
   return v;
 }

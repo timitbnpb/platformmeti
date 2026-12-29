@@ -284,6 +284,7 @@ async function mulai() {
   /* legenda kolom: chrome (aria-pressed) sinkron, grafik digambar ulang sesudah satu bingkai */
   $("kgIsi").addEventListener("click", (e) => {
     if (icKlik(e)) return;
+    if (e.target.closest("[data-inh]")) { const w_ = $("inhW"); import("/insentif_hitung.js").then((m) => m.pasang(w_)).catch(() => tampilGalat(w_, () => location.reload())); return; }
     const b = e.target.closest(".kg-leg-b"); if (!b) return;
     const k = b.dataset.seri, mati = !HID.has(k);
     if (mati && HID.size >= KEL.length - 1) return;
@@ -356,6 +357,7 @@ function rangka2() {
     ex({ id: "insentif-cek", ikon: "centang", topik: t("ic.ey"), judulHtml: esc(t("ic.j")), subHtml: esc(t("ic.sub")), isiHtml: icHtml() }) +
     ex({ id: "insentif", ikon: "kalkulator", topik: t("kg2.ey.insentif"), judulHtml: hlHtml("kg2.t.insentif", String(B.length), { n: ber }), subHtml: esc(t("kg2.s.insentif")),
       isiHtml: `<ul class="kg2-kartu">${urut.map(kartuIf).join("")}</ul>${srcDari(dIf, t("kg2.cat.insentif"))}` }) +
+    ex({ id: "insentif-hitung", ikon: "kalkulator", topik: t("inh.ey"), judulHtml: esc(t("inh.j")), subHtml: esc(t("inh.sub")), isiHtml: `<div id="inhW"><button type="button" class="jm-tbl jm-tbl-utama" data-inh>${ikon("kalkulator", 16)}<span>${esc(t("inh.buka"))}</span></button></div>` }) +
     ex({ id: "taksonomi", ikon: "perisai", topik: t("kg2.ey.taks"), judulHtml: hlHtml("kg2.t.taks", String(TB.length), { h: hj }), subHtml: esc(t("kg2.s.taks")),
       isiHtml: `<div class="kg2-legenda"><div class="kg2-lg"><small>${esc(t("kg2.leg.hasil"))}</small><span class="kg2-lgp">${hasil}</span></div>${leg("kg2.leg.eo", kr.tujuan_lingkungan || [], "kg2-eo")}${leg("kg2.leg.ec", kr.kriteria_esensial || [], "kg2-ec")}<p class="jm-bantu">${esc(t("kg2.leg.versi"))}: ${esc(kr.versi || "")}</p></div><div id="tb-taks" class="ih-tabel kg-tb"></div>${srcDari(dTk, t("kg2.cat.taks"))}` }));
   const kls = (x) => (adaKls(x) ? 1 : 0), pilH = (r) => (adaKls(r.klasifikasi_hijau_eo1) ? pilKHtml("kg2-h", ikon("centang", 14), t("kg2.hijau")) : "-"), pilT = (r) => (adaKls(r.klasifikasi_transisi_eo1) ? pilKHtml("kg2-t", ikon("peringatan", 14), t("kg2.transisi")) : "-");
