@@ -28,6 +28,7 @@ export default defineConfig({
     { name: "peta-startup", testMatch: "peta_startup.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "ukuran", testMatch: "ukuran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "geser", testMatch: "geser.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
-    { name: "totp", testMatch: "totp.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    // sesudah geser dan ukuran: keduanya menyapu semua halaman beberapa menit dan membuat server lokal lambat, sehingga alur masuk melewati batas tunggu
+    { name: "totp", testMatch: "totp.spec.mjs", dependencies: ["chromium", "geser", "ukuran"], use: { browserName: "chromium" } },
   ],
 });

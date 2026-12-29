@@ -42,9 +42,9 @@ test('S04: keluaran berita, tarif, obligasi, dedieselisasi, plts_atap bebas Anta
   assert.ok(b.baris.every((r) => bukanAntara(r)));
 });
 
-test('S04: tarif_harga hanya memuat baris bersumber dokumen resmi ESDM', () => {
+test('S04: tarif_harga hanya memuat baris bersumber dokumen resmi ESDM atau penetapan tarif PLN', () => {
   const d = baca('tarif_harga.json');
-  assert.ok(d.baris.length > 0 && d.baris.every((b) => ['resmi', 'turunan'].includes(b.tingkat_bukti) && (b.kelompok !== 'tarif_listrik' || b.tingkat_bukti === 'turunan') && /^https:\/\/www\.esdm\.go\.id\/id\/media-center\/arsip-berita\/./.test(b.sumber_url)));
+  assert.ok(d.baris.length > 0 && d.baris.every((b) => ['resmi', 'turunan'].includes(b.tingkat_bukti) && (b.kelompok !== 'tarif_listrik' || b.tingkat_bukti === 'turunan') && (/^https:\/\/www\.esdm\.go\.id\/id\/media-center\/arsip-berita\/./.test(b.sumber_url) || (b.kelompok === 'tarif_listrik' && /^https:\/\/www\.pln\.co\.id\/webapi\/media\/file\/webkorp\/asset\/TARIFF-ADJUSTMENT-[\w-]+\.pdf$/.test(b.sumber_url)))));
   assert.ok(!d.baris.some((b) => b.kelompok === 'harga_bbm'));
 });
 

@@ -17,10 +17,10 @@ jobs:
     env:
       BASIS: https://direktori.metiires.or.id
     steps:
-      - name: Beranda, halaman masuk, status DB, dan gerbang tamu
+      - name: Halaman masuk, status DB, beranda publik, dan gerbang tamu
         run: |
           gagal=0
-          for pasang in "/ 200" "/masuk 200" "/api/status 200" "/direktori 302"; do
+          for pasang in "/masuk 200" "/api/status 200" "/ 200" "/berita 302"; do
             read -r jalur harap <<< "$pasang"
             kode=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 --retry 2 --retry-delay 5 --retry-all-errors "$BASIS$jalur" || true)
             echo "$jalur $kode (harap $harap)"
