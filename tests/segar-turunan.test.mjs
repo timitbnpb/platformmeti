@@ -34,7 +34,7 @@ test("turunan: diulang sampai stabil, cap tanggal saja dikembalikan, langkah ber
 });
 test("turunan: cap yang diwarisi dari sumber ikut berubah; cap dari jam pembangunnya tidak, termasuk yang ditulis langkah panen sebelum turunan", () => {
   // "c" tanpa jam: isinya tetap 7, capnya cap "a". Bila capnya dikembalikan, uji yang membandingkan c.json dengan pembangunnya merah.
-  const waris = { "s/c.mjs": 'import fs from "node:fs"; const a = JSON.parse(fs.readFileSync("public/data/a.json", "utf8")); fs.writeFileSync("public/data/c.json", JSON.stringify({ dibangun_pada: a.dibangun_pada, n: 7 }));' };
+  const waris = { "s/c.mjs": 'import fs from "node:fs"; const TANGGAL = /x/; const a = JSON.parse(fs.readFileSync("public/data/a.json", "utf8")); fs.writeFileSync("public/data/c.json", JSON.stringify({ dibangun_pada: a.dibangun_pada, n: 7 }));' };
   const m = mini(waris); assert.equal(lari(m.d, "2026-02-03").status, 0);
   assert.deepEqual(m.baca("c.json"), { dibangun_pada: "2026-02-03", n: 7 }); assert.equal(lari(m.d, "2026-02-04", "--cek").status, 0, "sumbernya tidak berubah: tidak ada cap baru");
   const p = mini(), git = (...a) => spawnSync("git", ["-c", "user.name=u", "-c", "user.email=u@example.org", ...a], { cwd: p.d, encoding: "utf8" });

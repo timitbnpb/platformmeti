@@ -23,8 +23,8 @@ const CAP = new Set(["dibangun_pada", "dibangun", "diperbarui", "dibekukan"]);
 const sama = (a, b, atas = true) => a === b || (!!a && !!b && typeof a === "object" && typeof b === "object" && Object.keys(a).length === Object.keys(b).length
   && Object.keys(b).every((k) => k in a && (((CAP.has(k) || (atas && k === "tanggal")) && b[k] === T && TGL.test(a[k])) || sama(a[k], b[k], false))));
 const hanyaCap = (a, b) => { try { return sama(JSON.parse(a), JSON.parse(b)); } catch { return false; } };
-// Yang dikembalikan hanya cap dari jam pembangunnya. Pembangun tanpa jam mewarisi cap sumbernya: itu isi, dan uji tiap turunan membandingkannya.
-const JAM_SENDIRI = /TANGGAL|new Date\(\)|Date\.now/, berjam = new Set();
+// Yang dikembalikan hanya cap dari jam pembangunnya. Pembangun tanpa jam mewarisi cap sumbernya: itu isi, dan uji tiap turunan membandingkannya. Konstanta bernama TANGGAL bukan jam, kecuali yang diimpor dari _panen_umum.mjs.
+const JAM_SENDIRI = /TANGGAL_BANGUN|import\s*\{[^}]*\bTANGGAL\b[^}]*\}|new Date\(\)|Date\.now/, berjam = new Set();
 const berkas = () => ["data", "public/data"].flatMap((d) => fs.readdirSync(d, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => path.join(e.parentPath, e.name))).concat("public/kalender.ics");
 
 // Alur panen menulis cap hari ini sebelum langkah ini: berkas yang isinya masih sama dengan commit dikembalikan dulu.
